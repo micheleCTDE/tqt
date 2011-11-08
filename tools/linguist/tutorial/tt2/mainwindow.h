@@ -1,0 +1,19 @@
+/****************************************************************
+**
+** Definition of MainWindow class, translation tutorial 2
+**
+****************************************************************/
+
+#ifndef MAINWINDOW_H
+#define MAINWINDOW_H
+
+#include <qmainwindow.h>
+
+class MainWindow : public TQMainWindow
+{
+    Q_OBJECT
+public:
+    MainWindow( TQWidget *parent = 0, const char *name = 0 );
+};
+
+#endif
