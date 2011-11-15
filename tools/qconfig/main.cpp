@@ -306,7 +306,7 @@ Main::Main()
     file->insertSeparator();
     file->insertItem( "&Test all", this, SLOT(testAll()), CTRL+Key_T );
     file->insertSeparator();
-    file->insertItem( "E&xit",  qApp, SLOT(tquit()), CTRL+Key_Q );
+    file->insertItem( "E&xit",  qApp, SLOT(quit()), CTRL+Key_Q );
 
     menuBar()->insertItem( "&File",file );
 

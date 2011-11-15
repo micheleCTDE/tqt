@@ -93,7 +93,7 @@ ApplicationWindow::ApplicationWindow()
              SLOT( close() ) );
 
     fileQuitAction = new TQAction( "Quit", "&Quit", CTRL+Key_Q, this,
-                                  "tquit" );
+                                  "quit" );
     connect( fileQuitAction, SIGNAL( activated() ) , qApp,
              SLOT( closeAllWindows() ) );
 

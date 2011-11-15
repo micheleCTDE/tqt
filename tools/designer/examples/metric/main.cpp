@@ -7,6 +7,6 @@ int main( int argc, char ** argv )
     ConversionForm *w = new ConversionForm;
     w->show();
     a.setMainWidget( w );
-    a.connect( &a, SIGNAL( lastWindowClosed() ), &a, SLOT( tquit() ) );
+    a.connect( &a, SIGNAL( lastWindowClosed() ), &a, SLOT( quit() ) );
     return a.exec();
 }

@@ -123,7 +123,7 @@
                 </spacer>
                 <widget class="TQPushButton">
                     <property name="name">
-                        <cstring>tquitButton</cstring>
+                        <cstring>quitButton</cstring>
                     </property>
                     <property name="text">
                         <string>&amp;Quit</string>
@@ -135,7 +135,7 @@
 </widget>
 <connections>
     <connection>
-        <sender>tquitButton</sender>
+        <sender>quitButton</sender>
         <signal>clicked()</signal>
         <receiver>RemoteCtrl</receiver>
         <slot>close()</slot>

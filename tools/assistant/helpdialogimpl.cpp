@@ -292,7 +292,7 @@ void HelpDialog::timerEvent(TQTimerEvent *e)
     help->setWindowOpacity((opacity-=4)/255.0);
     if (opacity<=0)
 #endif
-	qApp->tquit();
+	qApp->quit();
 }
 
 

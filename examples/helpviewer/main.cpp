@@ -35,7 +35,7 @@ int main( int argc, char ** argv )
 	help->showMaximized();
 
     TQObject::connect( &a, SIGNAL(lastWindowClosed()),
-                      &a, SLOT(tquit()) );
+                      &a, SLOT(quit()) );
 
     return a.exec();
 }

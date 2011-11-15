@@ -447,7 +447,7 @@ static TQString accelerate( const TQString& gtkLabel )
 {
     TQString qtLabel = gtkLabel;
     qtLabel.replace( '&', TQString("&&") );
-    // close but not tquite right
+    // close but not quite right
     qtLabel.replace( TQChar('_'), TQChar('&') );
     return qtLabel;
 }

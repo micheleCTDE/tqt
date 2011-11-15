@@ -98,12 +98,12 @@ public:
 	TQLabel *lb = new TQLabel( itext, this );
 	lb->setAlignment( AlignHCenter );
 	infoText = new TQTextView( this );
-	TQPushButton *tquit = new TQPushButton( "tquit" , this );
+	TQPushButton *quit = new TQPushButton( "quit" , this );
 
 	connect( httpd, SIGNAL(newConnect()), SLOT(newConnect()) );
 	connect( httpd, SIGNAL(endConnect()), SLOT(endConnect()) );
 	connect( httpd, SIGNAL(wroteToClient()), SLOT(wroteToClient()) );
-	connect( tquit, SIGNAL(pressed()), qApp, SLOT(tquit()) );
+	connect( quit, SIGNAL(pressed()), qApp, SLOT(quit()) );
     }
 
     ~HttpInfo()

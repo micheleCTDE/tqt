@@ -11,7 +11,7 @@ also contains additional features to support Qt development.
 
 \e qmake generates a makefile based on the information in a project
 file.  Project files are created by the developer. Project files are
-usually simple, but can be tquite sophisticated if retquired.
+usually simple, but can be quite sophisticated if retquired.
 \e qmake can also generate projects for Microsoft Visual studio
 without having to change the project file.  
 

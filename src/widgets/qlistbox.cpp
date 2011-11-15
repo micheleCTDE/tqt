@@ -892,7 +892,7 @@ int TQListBoxPixmap::rtti() const
 
     New items can be inserted using insertItem(), insertStrList() or
     insertStringList(). inSort() is obsolete because this method is
-    tquite inefficient. It's preferable to insert the items normally
+    quite inefficient. It's preferable to insert the items normally
     and call sort() afterwards, or to insert a sorted TQStringList().
 
     By default, vertical and horizontal scroll bars are added and
@@ -3963,7 +3963,7 @@ TQRect TQListBox::itemRect( TQListBoxItem *item ) const
 /*!
   \obsolete
 
-  Using this method is tquite inefficient. We suggest to use insertItem()
+  Using this method is quite inefficient. We suggest to use insertItem()
   for inserting and sort() afterwards.
 
   Inserts \a lbi at its sorted position in the list box and returns the
@@ -3995,7 +3995,7 @@ int TQListBox::inSort( const TQListBoxItem * lbi )
 /*!
   \obsolete
   \overload
-  Using this method is tquite inefficient. We suggest to use insertItem()
+  Using this method is quite inefficient. We suggest to use insertItem()
   for inserting and sort() afterwards.
 
   Inserts a new item of \a text at its sorted position in the list box and

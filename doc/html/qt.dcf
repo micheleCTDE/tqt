@@ -185,7 +185,7 @@
     <keyword ref="qapplication.html#polish">polish</keyword>
     <keyword ref="qapplication.html#postEvent">postEvent</keyword>
     <keyword ref="qapplication.html#processEvents">processEvents</keyword>
-    <keyword ref="qapplication.html#tquit">tquit</keyword>
+    <keyword ref="qapplication.html#quit">quit</keyword>
     <keyword ref="qapplication.html#qwsDecoration">qwsDecoration</keyword>
     <keyword ref="qapplication.html#qwsEventFilter">qwsEventFilter</keyword>
     <keyword ref="qapplication.html#qwsSetCustomColors">qwsSetCustomColors</keyword>

@@ -160,7 +160,7 @@ const <a href="qstring.html">TQString</a> APP_KEY = "/Chart/";
     <a href="qobject.html#connect">connect</a>( optionsSetOptionsAction, SIGNAL( <a href="qaction.html#activated">activated</a>() ),
              this, SLOT( optionsSetOptions() ) );
 
-    fileQuitAction = new <a href="qaction.html">TQAction</a>( "Quit", "&amp;Quit", CTRL+Key_Q, this, "tquit" );
+    fileQuitAction = new <a href="qaction.html">TQAction</a>( "Quit", "&amp;Quit", CTRL+Key_Q, this, "quit" );
     <a href="qobject.html#connect">connect</a>( fileQuitAction, SIGNAL( <a href="qaction.html#activated">activated</a>() ), this, SLOT( fileQuit() ) );
 
 

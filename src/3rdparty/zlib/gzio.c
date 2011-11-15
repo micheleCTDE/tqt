@@ -333,7 +333,7 @@ local void check_header(s)
     if ((flags & EXTRA_FIELD) != 0) { /* skip the extra field */
         len  =  (uInt)get_byte(s);
         len += ((uInt)get_byte(s))<<8;
-        /* len is garbage if EOF but the loop below will tquit anyway */
+        /* len is garbage if EOF but the loop below will quit anyway */
         while (len-- != 0 && get_byte(s) != EOF) ;
     }
     if ((flags & ORIG_NAME) != 0) { /* skip the original file name */

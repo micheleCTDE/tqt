@@ -16,7 +16,7 @@ int main( int argc, char ** argv ) {
     a.setMainWidget(mw);
     mw->setCaption( "TQt Example - Multiple Documents Interface (MDI)" );
     mw->show();
-    a.connect( &a, SIGNAL(lastWindowClosed()), &a, SLOT(tquit()) );
+    a.connect( &a, SIGNAL(lastWindowClosed()), &a, SLOT(quit()) );
     int res = a.exec();
     return res;
 }

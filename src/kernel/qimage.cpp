@@ -2949,7 +2949,7 @@ TQImage TQImage::scaleHeight( int h ) const
 #ifndef QT_NO_IMAGE_TRANSFORMATION
 TQImage TQImage::xForm( const TQWMatrix &matrix ) const
 {
-    // This function uses the same algorithm as (and steals tquite some
+    // This function uses the same algorithm as (and steals quite some
     // code from) TQPixmap::xForm().
 
     if ( isNull() )

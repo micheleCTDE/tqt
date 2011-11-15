@@ -195,7 +195,7 @@
     and not to delete them if \a enable is FALSE.
 
     If auto-deleting is turned on, all the items in a queue are
-    deleted when the queue itself is deleted. This can be tquite
+    deleted when the queue itself is deleted. This can be quite
     convenient if the queue has the only pointer to the items.
     
     The default setting is FALSE, for safety. If you turn it on, be

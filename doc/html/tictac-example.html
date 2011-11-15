@@ -126,7 +126,7 @@ private:
 // --------------------------------------------------------------------------
 // TicTacToe implements the complete game.
 // TicTacToe is a composite widget that contains a TicTacGameBoard and
-// two push buttons for starting the game and tquitting.
+// two push buttons for starting the game and quitting.
 //
 
 class TicTacToe : public <a href="qwidget.html">TQWidget</a>
@@ -141,7 +141,7 @@ private:
     void        newState();
     <a href="qcombobox.html">TQComboBox</a>   *whoStarts;
     <a href="qpushbutton.html">TQPushButton</a> *newGame;
-    <a href="qpushbutton.html">TQPushButton</a> *tquit;
+    <a href="qpushbutton.html">TQPushButton</a> *quit;
     <a href="qlabel.html">TQLabel</a>      *message;
     TicTacGameBoard *board;
 };
@@ -478,12 +478,12 @@ void <a name="f195"></a>TicTacGameBoard::computerMove()
 
     newGame = new <a href="qpushbutton.html">TQPushButton</a>( "Play!", this );
     <a href="qobject.html#connect">connect</a>( newGame, SIGNAL(<a href="qbutton.html#clicked">clicked</a>()), SLOT(newGameClicked()) );
-    tquit = new <a href="qpushbutton.html">TQPushButton</a>( "Quit", this );
-    <a href="qobject.html#connect">connect</a>( tquit, SIGNAL(<a href="qbutton.html#clicked">clicked</a>()), qApp, SLOT(<a href="qapplication.html#tquit">tquit</a>()) );
+    quit = new <a href="qpushbutton.html">TQPushButton</a>( "Quit", this );
+    <a href="qobject.html#connect">connect</a>( quit, SIGNAL(<a href="qbutton.html#clicked">clicked</a>()), qApp, SLOT(<a href="qapplication.html#quit">quit</a>()) );
     <a href="qhboxlayout.html">TQHBoxLayout</a> * b = new <a href="qhboxlayout.html">TQHBoxLayout</a>;
 <a name="x19"></a>    l-&gt;<a href="qboxlayout.html#addLayout">addLayout</a>( b );
     b-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( newGame );
-    b-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( tquit );
+    b-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( quit );
 
     newState();
 }

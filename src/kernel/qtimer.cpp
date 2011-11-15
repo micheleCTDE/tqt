@@ -308,7 +308,7 @@ bool TQSingleShotTimer::event( TQEvent * )
 	int main( int argc, char **argv )
 	{
 	    TQApplication a( argc, argv );
-	    TQTimer::singleShot( 10*60*1000, &a, SLOT(tquit()) );
+	    TQTimer::singleShot( 10*60*1000, &a, SLOT(quit()) );
 		... // create and show your widgets
 	    return a.exec();
 	}

@@ -32,16 +32,16 @@ public slots:
 private:
     TQProcess *proc;
     TQTextView *output;
-    TQPushButton *tquitButton;
+    TQPushButton *quitButton;
 };
 
 UicManager::UicManager()
 {
     // Layout
     output = new TQTextView( this );
-    tquitButton = new TQPushButton( tr("Quit"), this );
-    connect( tquitButton, SIGNAL(clicked()),
-	    qApp, SLOT(tquit()) );
+    quitButton = new TQPushButton( tr("Quit"), this );
+    connect( quitButton, SIGNAL(clicked()),
+	    qApp, SLOT(quit()) );
     resize( 500, 500 );
 
     // TQProcess related code

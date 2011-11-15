@@ -118,12 +118,12 @@ public:
 	TQLabel *lb = new TQLabel( itext, this );
 	lb->setAlignment( AlignHCenter );
 	infoText = new TQTextView( this );
-	TQPushButton *tquit = new TQPushButton( tr("Quit") , this );
+	TQPushButton *quit = new TQPushButton( tr("Quit") , this );
 
 	connect( server, SIGNAL(newConnect(ClientSocket*)),
 		SLOT(newConnect(ClientSocket*)) );
-	connect( tquit, SIGNAL(clicked()), qApp,
-		SLOT(tquit()) );
+	connect( quit, SIGNAL(clicked()), qApp,
+		SLOT(quit()) );
     }
 
     ~ServerInfo()

@@ -147,7 +147,7 @@ to create a local TQTimer object.
         int main( int argc, char **argv )
         {
             <a href="qapplication.html">TQApplication</a> a( argc, argv );
-            TQTimer::<a href="#singleShot">singleShot</a>( 10*60*1000, &amp;a, SLOT(<a href="qapplication.html#tquit">tquit</a>()) );
+            TQTimer::<a href="#singleShot">singleShot</a>( 10*60*1000, &amp;a, SLOT(<a href="qapplication.html#quit">quit</a>()) );
                 ... // create and show your widgets
             return a.<a href="qapplication.html#exec">exec</a>();
         }

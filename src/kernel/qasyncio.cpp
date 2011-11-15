@@ -309,7 +309,7 @@ void TQIODeviceSource::rewind()
   and a sink, and data will be moved during subsequent event processing.
 
   Note that each source can only provide data to one sink and each sink
-  can only receive data from one source (although it is tquite possible
+  can only receive data from one source (although it is quite possible
   to write a multiplexing sink that is multiple sources).
 */
 

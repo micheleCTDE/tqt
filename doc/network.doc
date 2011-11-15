@@ -84,7 +84,7 @@ digital camera using a serial connection.
 
 \section1 Working Network Protocol independently with QUrlOperator and QNetworkOperation
 
-It is tquite easy to just use existing network protocol implementations
+It is quite easy to just use existing network protocol implementations
 and operate on URLs. For example, downloading a file from an FTP
 server to the local filesystem can be done with following code:
 

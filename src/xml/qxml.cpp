@@ -2969,7 +2969,7 @@ bool TQXmlSimpleReader::parse( const TQXmlInputSource *input, bool incremental )
 
     If the input source returns an empty string for the function
     TQXmlInputSource::data(), then this means that the end of the XML
-    file has been reached; this is tquite important, especially if you
+    file has been reached; this is quite important, especially if you
     want to use the reader to parse more than one XML file.
 
     The case of the end of the XML file being reached without having

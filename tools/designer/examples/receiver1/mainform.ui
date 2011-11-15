@@ -27,7 +27,7 @@
         </property>
         <widget class="TQPushButton" row="0" column="1">
             <property name="name">
-                <cstring>tquitPushButton</cstring>
+                <cstring>quitPushButton</cstring>
             </property>
             <property name="text">
                 <string>&amp;Quit</string>
@@ -67,7 +67,7 @@
         <slot>creditDialog()</slot>
     </connection>
     <connection>
-        <sender>tquitPushButton</sender>
+        <sender>quitPushButton</sender>
         <signal>clicked()</signal>
         <receiver>MainForm</receiver>
         <slot>accept()</slot>

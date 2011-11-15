@@ -466,7 +466,7 @@ Since it also deals with common command line arguments, it is usually a good ide
 .PP
 <center>.nf
 .TS
-l - l. Groups of functions System settings desktopSettingsAware(), setDesktopSettingsAware(), cursorFlashTime(), setCursorFlashTime(), doubleClickInterval(), setDoubleClickInterval(), wheelScrollLines(), setWheelScrollLines(), palette(), setPalette(), font(), setFont(), fontMetrics(). Event handling exec(), processEvents(), enter_loop(), exit_loop(), exit(), tquit(). sendEvent(), postEvent(), sendPostedEvents(), removePostedEvents(), hasPendingEvents(), notify(), macEventFilter(), qwsEventFilter(), x11EventFilter(), x11ProcessEvent(), winEventFilter(). GUI Styles style(), setStyle(), polish(). Color usage colorSpec(), setColorSpec(), qwsSetCustomColors(). Text handling installTranslator(), removeTranslator() translate(). Widgets mainWidget(), setMainWidget(), allWidgets(), topLevelWidgets(), desktop(), activePopupWidget(), activeModalWidget(), clipboard(), focusWidget(), winFocus(), activeWindow(), widgetAt(). Advanced cursor handling hasGlobalMouseTracking(), setGlobalMouseTracking(), overrideCursor(), setOverrideCursor(), restoreOverrideCursor(). X Window System synchronization flushX(), syncX(). Session management isSessionRestored(), sessionId(), commitData(), saveState(). Threading lock(), unlock(), locked(), tryLock(), wakeUpGuiThread() Miscellaneous
+l - l. Groups of functions System settings desktopSettingsAware(), setDesktopSettingsAware(), cursorFlashTime(), setCursorFlashTime(), doubleClickInterval(), setDoubleClickInterval(), wheelScrollLines(), setWheelScrollLines(), palette(), setPalette(), font(), setFont(), fontMetrics(). Event handling exec(), processEvents(), enter_loop(), exit_loop(), exit(), quit(). sendEvent(), postEvent(), sendPostedEvents(), removePostedEvents(), hasPendingEvents(), notify(), macEventFilter(), qwsEventFilter(), x11EventFilter(), x11ProcessEvent(), winEventFilter(). GUI Styles style(), setStyle(), polish(). Color usage colorSpec(), setColorSpec(), qwsSetCustomColors(). Text handling installTranslator(), removeTranslator() translate(). Widgets mainWidget(), setMainWidget(), allWidgets(), topLevelWidgets(), desktop(), activePopupWidget(), activeModalWidget(), clipboard(), focusWidget(), winFocus(), activeWindow(), widgetAt(). Advanced cursor handling hasGlobalMouseTracking(), setGlobalMouseTracking(), overrideCursor(), setOverrideCursor(), restoreOverrideCursor(). X Window System synchronization flushX(), syncX(). Session management isSessionRestored(), sessionId(), commitData(), saveState(). Threading lock(), unlock(), locked(), tryLock(), wakeUpGuiThread() Miscellaneous
 .TE
 .fi
 </center>
@@ -629,11 +629,11 @@ This is useful for inclusion in the Help menu of an application. See the example
 .PP
 This function is a convenience slot for QMessageBox::aboutQt().
 .SH "void QApplication::aboutToQuit ()\fC [signal]\fR"
-This signal is emitted when the application is about to tquit the main event loop, e.g. when the event loop level drops to zero. This may happen either after a call to tquit() from inside the application or when the users shuts down the entire desktop session.
+This signal is emitted when the application is about to quit the main event loop, e.g. when the event loop level drops to zero. This may happen either after a call to quit() from inside the application or when the users shuts down the entire desktop session.
 .PP
 The signal is particularly useful if your application has to do some last-second cleanup. Note that no user interaction is possible in this state.
 .PP
-See also tquit().
+See also quit().
 .SH "QWidget * QApplication::activeModalWidget ()\fC [static]\fR"
 Returns the active modal widget.
 .PP
@@ -795,15 +795,15 @@ This function is particularly useful for applications with many top-level window
     file->insertItem( "&Quit", qApp, SLOT(closeAllWindows()), CTRL+Key_Q );
 .br
 .br
-    // when the last window is closed, the application should tquit
+    // when the last window is closed, the application should quit
 .br
-    connect( qApp, SIGNAL( lastWindowClosed() ), qApp, SLOT( tquit() ) );
+    connect( qApp, SIGNAL( lastWindowClosed() ), qApp, SLOT( quit() ) );
 .br
 .fi
 .PP
 The windows are closed in random order, until one window does not accept the close event.
 .PP
-See also QWidget::close(), QWidget::closeEvent(), lastWindowClosed(), tquit(), topLevelWidgets(), and QWidget::isTopLevel.
+See also QWidget::close(), QWidget::closeEvent(), lastWindowClosed(), quit(), topLevelWidgets(), and QWidget::isTopLevel.
 .PP
 Examples:
 .)l action/application.cpp, application/application.cpp, helpviewer/helpwindow.cpp, mdi/application.cpp, and qwerty/qwerty.cpp.
@@ -883,7 +883,7 @@ See also QEventLoop.
 .PP
 Example: distributor/distributor.ui.h.
 .SH "int QApplication::exec ()"
-Enters the main event loop and waits until exit() is called or the main widget is destroyed, and returns the value that was set to exit() (which is 0 if exit() is called via tquit()).
+Enters the main event loop and waits until exit() is called or the main widget is destroyed, and returns the value that was set to exit() (which is 0 if exit() is called via quit()).
 .PP
 It is necessary to call this function to start event handling. The main event loop receives events from the window system and dispatches these to the application widgets.
 .PP
@@ -891,7 +891,7 @@ Generally speaking, no user interaction can take place before calling exec(). As
 .PP
 To make your application perform idle processing, i.e. executing a special function whenever there are no pending events, use a QTimer with 0 timeout. More advanced idle processing schemes can be achieved using processEvents().
 .PP
-See also tquit(), exit(), processEvents(), and setMainWidget().
+See also quit(), exit(), processEvents(), and setMainWidget().
 .PP
 Examples:
 .)l helpsystem/main.cpp, life/main.cpp, network/archivesearch/main.cpp, network/ftpclient/main.cpp, opengl/main.cpp, t1/main.cpp, and t4/main.cpp.
@@ -904,7 +904,7 @@ By convention, a \fIretcode\fR of 0 means success, and any non-zero value indica
 .PP
 Note that unlike the C library function of the same name, this function \fIdoes\fR return to the caller -- it is event processing that stops.
 .PP
-See also tquit() and exec().
+See also quit() and exec().
 .PP
 Examples:
 .)l chart/chartform.cpp, extension/mainform.ui.h, and picture/picture.cpp.
@@ -982,7 +982,7 @@ See also sessionId(), commitData(), and saveState().
 .SH "void QApplication::lastWindowClosed ()\fC [signal]\fR"
 This signal is emitted when the user has closed the last top level window.
 .PP
-The signal is very useful when your application has many top level widgets but no main widget. You can then connect it to the tquit() slot.
+The signal is very useful when your application has many top level widgets but no main widget. You can then connect it to the quit() slot.
 .PP
 For convenience, this signal is \fInot\fR emitted for transient top level widgets such as popup menus and dialogs.
 .PP
@@ -1120,18 +1120,18 @@ This function is useful for adapting Qt to situations where the event processing
 Using this function in new applications may be an indication of design problems.
 .PP
 See also processEvents(), exec(), and QTimer.
-.SH "void QApplication::tquit ()\fC [slot]\fR"
+.SH "void QApplication::quit ()\fC [slot]\fR"
 Tells the application to exit with return code 0 (success). Equivalent to calling QApplication::exit( 0 ).
 .PP
-It's common to connect the lastWindowClosed() signal to tquit(), and you also often connect e.g. QButton::clicked() or signals in QAction, QPopupMenu or QMenuBar to it.
+It's common to connect the lastWindowClosed() signal to quit(), and you also often connect e.g. QButton::clicked() or signals in QAction, QPopupMenu or QMenuBar to it.
 .PP
 Example:
 .PP
 .nf
 .br
-    QPushButton *tquitButton = new QPushButton( "Quit" );
+    QPushButton *quitButton = new QPushButton( "Quit" );
 .br
-    connect( tquitButton, SIGNAL(clicked()), qApp, SLOT(tquit()) );
+    connect( quitButton, SIGNAL(clicked()), qApp, SLOT(quit()) );
 .br
 .fi
 .PP
@@ -1404,11 +1404,11 @@ Sets the application's main widget to \fImainWidget\fR.
 .PP
 In most respects the main widget is like any other widget, except that if it is closed, the application exits. Note that QApplication does \fInot\fR take ownership of the \fImainWidget\fR, so if you create your main widget on the heap you must delete it yourself.
 .PP
-You need not have a main widget; connecting lastWindowClosed() to tquit() is an alternative.
+You need not have a main widget; connecting lastWindowClosed() to quit() is an alternative.
 .PP
 For X11, this function also resizes and moves the main widget according to the \fI-geometry\fR command-line option, so you should set the default geometry (using QWidget::setGeometry()) before calling setMainWidget().
 .PP
-See also mainWidget(), exec(), and tquit().
+See also mainWidget(), exec(), and quit().
 .PP
 Examples:
 .)l chart/main.cpp, helpsystem/main.cpp, life/main.cpp, network/ftpclient/main.cpp, opengl/main.cpp, t1/main.cpp, and t4/main.cpp.

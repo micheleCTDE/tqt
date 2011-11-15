@@ -86,7 +86,7 @@ Themes::Themes( TQWidget *parent, const char *name, WFlags f )
     }
     ag->addTo(style);
     style->insertSeparator();
-    style->insertItem("&Quit", qApp, SLOT( tquit() ), CTRL | Key_Q );
+    style->insertItem("&Quit", qApp, SLOT( quit() ), CTRL | Key_Q );
 
     TQPopupMenu * help = new TQPopupMenu( this );
     menuBar()->insertSeparator();

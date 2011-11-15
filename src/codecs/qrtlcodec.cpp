@@ -388,7 +388,7 @@ static TQChar::Direction findBasicDirection(TQString str)
     reordering only takes place within one line of text, whereas
     line breaks are determined in visual order.
 
-    Visually ordered Hebrew is still used tquite often in some places,
+    Visually ordered Hebrew is still used quite often in some places,
     mainly in email communication (since most email programs still
     don't understand logically ordered Hebrew) and on web pages. The
     use on web pages is rapidly decreasing, due to the availability of

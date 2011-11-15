@@ -59,10 +59,10 @@ public:
 <a name="f553"></a>MyWidget::MyWidget( <a href="qwidget.html">TQWidget</a> *parent, const char *name )
         : <a href="qvbox.html">TQVBox</a>( parent, name )
 {
-    <a href="qpushbutton.html">TQPushButton</a> *tquit = new <a href="qpushbutton.html">TQPushButton</a>( "Quit", this, "tquit" );
-    tquit-&gt;<a href="qwidget.html#setFont">setFont</a>( TQFont( "Times", 18, TQFont::Bold ) );
+    <a href="qpushbutton.html">TQPushButton</a> *quit = new <a href="qpushbutton.html">TQPushButton</a>( "Quit", this, "quit" );
+    quit-&gt;<a href="qwidget.html#setFont">setFont</a>( TQFont( "Times", 18, TQFont::Bold ) );
 
-    <a href="qobject.html#connect">connect</a>( tquit, SIGNAL(<a href="qbutton.html#clicked">clicked</a>()), qApp, SLOT(<a href="qapplication.html#tquit">tquit</a>()) );
+    <a href="qobject.html#connect">connect</a>( quit, SIGNAL(<a href="qbutton.html#clicked">clicked</a>()), qApp, SLOT(<a href="qapplication.html#quit">quit</a>()) );
 
     <a href="qlcdnumber.html">TQLCDNumber</a> *lcd  = new <a href="qlcdnumber.html">TQLCDNumber</a>( 2, this, "lcd" );
 
@@ -152,7 +152,7 @@ makefile and build the application.)
 buttons to set the number base.
 <p> You can also change the slider's range.
 <p> Perhaps it would have been better to use <a href="qspinbox.html">TQSpinBox</a> than a slider?
-<p> Try to make the application tquit when the LCD number overflows.
+<p> Try to make the application quit when the LCD number overflows.
 <p> You're now ready for <a href="tutorial1-06.html">Chapter 6.</a>
 <p> [<a href="tutorial1-04.html">Previous tutorial</a>]
 [<a href="tutorial1-06.html">Next tutorial</a>]

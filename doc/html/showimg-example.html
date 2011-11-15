@@ -195,7 +195,7 @@ private slots:
     si = file-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( "Save image", saveimage );
     sp = file-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( "Save pixmap", savepixmap );
 <a name="x1328"></a>    file-&gt;<a href="qmenudata.html#insertSeparator">insertSeparator</a>();
-    file-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( "E&amp;xit", qApp,  SLOT(<a href="qapplication.html#tquit">tquit</a>()), CTRL+Key_Q );
+    file-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( "E&amp;xit", qApp,  SLOT(<a href="qapplication.html#quit">quit</a>()), CTRL+Key_Q );
 
     edit =  new <a href="qpopupmenu.html">TQPopupMenu</a>( menubar );
     menubar-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( "&amp;Edit", edit );
@@ -865,7 +865,7 @@ int main( int argc, char **argv )
         }
     }
 
-    TQObject::<a href="qobject.html#connect">connect</a>(qApp, SIGNAL(<a href="qapplication.html#lastWindowClosed">lastWindowClosed</a>()), qApp, SLOT(<a href="qapplication.html#tquit">tquit</a>()));
+    TQObject::<a href="qobject.html#connect">connect</a>(qApp, SIGNAL(<a href="qapplication.html#lastWindowClosed">lastWindowClosed</a>()), qApp, SLOT(<a href="qapplication.html#quit">quit</a>()));
 
     return a.<a href="qapplication.html#exec">exec</a>();
 }

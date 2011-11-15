@@ -244,7 +244,7 @@ Returns TRUE if this is a valid socket; otherwise returns FALSE.
 .PP
 See also socket().
 .SH "bool QSocketDevice::listen ( int backlog )\fC [virtual]\fR"
-Specifies how many pending connections a server socket can have. Returns TRUE if the operation was successful; otherwise returns FALSE. A \fIbacklog\fR value of 50 is tquite common.
+Specifies how many pending connections a server socket can have. Returns TRUE if the operation was successful; otherwise returns FALSE. A \fIbacklog\fR value of 50 is quite common.
 .PP
 The listen() call only applies to sockets where type() is Stream, i.e. not to Datagram sockets. listen() must not be called before bind() or after accept().
 .PP

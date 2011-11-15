@@ -1133,7 +1133,7 @@ static TQPixmap grabChildWidgets( TQWidget * w )
 		 !((TQWidget *)child)->isHidden() &&
                  !((TQWidget *)child)->isTopLevel() &&
 		 ((TQWidget *)child)->geometry().intersects( w->rect() ) ) {
-		// those conditions aren't tquite right, it's possible
+		// those conditions aren't quite right, it's possible
 		// to have a grandchild completely outside its
 		// grandparent, but partially inside its parent.  no
 		// point in optimizing for that.

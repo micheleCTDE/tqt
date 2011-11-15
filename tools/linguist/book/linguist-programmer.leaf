@@ -181,8 +181,8 @@ and
 Ctrl key accelerators are also translatable:
 
 \quotefile tt3/mainwindow.cpp
-\skipto tquit()
-\printline tquit()
+\skipto quit()
+\printline quit()
 \printuntil Quit
 
 It is strongly recommended that the two argument form of \c tr() is used
@@ -649,8 +649,8 @@ once for the accelerator.
 \index Ctrl Key
 \index Alt Key
 
-\skipto tquit()
-\printline tquit()
+\skipto quit()
+\printline quit()
 \printuntil Ctrl+Q
 
 Note the use of \c tr() to support different keys in other languages.
@@ -903,8 +903,8 @@ user-visible source texts that must be marked for translation.
 
 We must translate the window's caption.
 
-\skipto tquit
-\printline tquit
+\skipto quit
+\printline quit
 \printuntil Help
 
 We also need to translate the menu items. Note that the two argument
@@ -991,7 +991,7 @@ these are not correct for the second occurrence of each word, but they
 provide a good starting point.
 
 Change the second "Ativado" into "Ativadas" and the second
-"Desativado" into "Desativadas", then save and tquit. Run \l lrelease
+"Desativado" into "Desativadas", then save and quit. Run \l lrelease
 to obtain an up-to-date binary \c tt3_pt.qm file, and run Troll Print
 (or rather Troll Imprimir).
 
@@ -1103,7 +1103,7 @@ Translate "\<b\>TROLL PRINT\</b\>" as "\<b\>TROLL IMPRIMIR\</b\>".
 When you're translating "Two-sided", press the \e {Guess Again}
 button to translate "Two-sided", but change the "2" into "Dois".
 
-Save and tquit, then run \l lrelease. The Portuguese version
+Save and quit, then run \l lrelease. The Portuguese version
 should look like this:
 
 \img tt3_11_pt.png

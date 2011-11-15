@@ -332,7 +332,7 @@ int main( int argc, char ** argv )
     else if ( file.isEmpty() )
 	mw->showLinks( links );
 
-    a.connect( &a, SIGNAL( lastWindowClosed() ), &a, SLOT( tquit() ) );
+    a.connect( &a, SIGNAL( lastWindowClosed() ), &a, SLOT( quit() ) );
 
     int appExec = a.exec();
     delete (MainWindow*)mw;

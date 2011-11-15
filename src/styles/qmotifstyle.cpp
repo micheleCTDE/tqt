@@ -226,7 +226,7 @@ void TQMotifStyle::drawPrimitive( PrimitiveElement pe,
 	int cx = r.width()/2 - 1;
 	int cy = r.height()/2;
 	int e = r.width()/2 - 1;
-	for ( int i = 0; i < 3; i++ ) { //penWidth 2 doesn't tquite work
+	for ( int i = 0; i < 3; i++ ) { //penWidth 2 doesn't quite work
 	    a.setPoints( 4, cx-e, cy, cx, cy-e,  cx+e, cy,  cx, cy+e );
 	    p->drawPolygon( a );
 	    e--;

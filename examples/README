@@ -285,7 +285,7 @@ qfd
 
 qmag
     This is a simple magnifier-type program. It shows how one can do
-    some tquite low-level operations portably using Qt.
+    some quite low-level operations portably using Qt.
 
 qwerty
     Simple text editor for testing different character encodings.

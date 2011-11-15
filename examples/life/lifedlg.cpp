@@ -55,7 +55,7 @@ LifeDialog::LifeDialog( int scale, TQWidget * parent, const char * name )
     life->move( SIDEBORDER, TOPBORDER );
 
 
-    connect( qb, SIGNAL(clicked()), qApp, SLOT(tquit()) );
+    connect( qb, SIGNAL(clicked()), qApp, SLOT(quit()) );
     qb->setGeometry( SIDEBORDER, SIDEBORDER, qb->sizeHint().width(), 25 );
     timer = new LifeTimer( this );
 

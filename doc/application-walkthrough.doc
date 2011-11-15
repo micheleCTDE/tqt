@@ -95,7 +95,7 @@ system caption to "Document 1", and \e show() it.
 \target close
 \printline connect
 
-When the application's last window is closed, it should tquit. Both
+When the application's last window is closed, it should quit. Both
 the signal and the slot are predefined members of QApplication.
 
 \printline exec
@@ -111,7 +111,7 @@ that QApplication returns when it leaves the event loop.
 
 \quotefile application/application.cpp
 
-Since the implementation is tquite large (almost 300 lines) we 
+Since the implementation is quite large (almost 300 lines) we 
 won't list the whole thing. (The source code is included in the
 examples/application directory.) Before we start with the constructor
 there are three \c{#include}s worth mentioning:

@@ -456,7 +456,7 @@ int TQDialog::exec()
   last window closed, the TQApplication::lastWindowClosed() signal is
   emitted.
 
-  \sa accept(), reject(), TQApplication::mainWidget(), TQApplication::tquit()
+  \sa accept(), reject(), TQApplication::mainWidget(), TQApplication::quit()
 */
 
 void TQDialog::done( int r )
@@ -487,7 +487,7 @@ void TQDialog::done( int r )
 	    emit qApp->lastWindowClosed();
     }
     if ( isMain )
-	qApp->tquit();
+	qApp->quit();
     else if ( testWFlags(WDestructiveClose) ) {
 	clearWFlags(WDestructiveClose);
 	deleteLater();

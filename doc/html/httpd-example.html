@@ -140,12 +140,12 @@ public:
         <a href="qlabel.html">TQLabel</a> *lb = new <a href="qlabel.html">TQLabel</a>( itext, this );
         lb-&gt;<a href="qlabel.html#setAlignment">setAlignment</a>( AlignHCenter );
         infoText = new <a href="qtextview.html">TQTextView</a>( this );
-        <a href="qpushbutton.html">TQPushButton</a> *tquit = new <a href="qpushbutton.html">TQPushButton</a>( "tquit" , this );
+        <a href="qpushbutton.html">TQPushButton</a> *quit = new <a href="qpushbutton.html">TQPushButton</a>( "quit" , this );
 
         connect( httpd, SIGNAL(newConnect()), SLOT(newConnect()) );
         connect( httpd, SIGNAL(endConnect()), SLOT(endConnect()) );
         connect( httpd, SIGNAL(wroteToClient()), SLOT(wroteToClient()) );
-<a name="x724"></a>        connect( tquit, SIGNAL(<a href="qbutton.html#pressed">pressed</a>()), qApp, SLOT(<a href="qapplication.html#tquit">tquit</a>()) );
+<a name="x724"></a>        connect( quit, SIGNAL(<a href="qbutton.html#pressed">pressed</a>()), qApp, SLOT(<a href="qapplication.html#quit">quit</a>()) );
     }
 
     ~HttpInfo()

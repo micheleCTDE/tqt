@@ -277,7 +277,7 @@
                 </spacer>
                 <widget class="TQPushButton">
                     <property name="name">
-                        <cstring>tquitButton</cstring>
+                        <cstring>quitButton</cstring>
                     </property>
                     <property name="text">
                         <string>&amp;Quit</string>
@@ -295,7 +295,7 @@
         <slot>clear()</slot>
     </connection>
     <connection>
-        <sender>tquitButton</sender>
+        <sender>quitButton</sender>
         <signal>clicked()</signal>
         <receiver>ConversionForm</receiver>
         <slot>close()</slot>
@@ -350,7 +350,7 @@
     <tabstop>decimalsSpinBox</tabstop>
     <tabstop>clearButton</tabstop>
     <tabstop>calculateButton</tabstop>
-    <tabstop>tquitButton</tabstop>
+    <tabstop>quitButton</tabstop>
 </tabstops>
 <includes>
     <include location="local" impldecl="in implementation">metric.ui.h</include>

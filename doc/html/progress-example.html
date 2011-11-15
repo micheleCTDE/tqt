@@ -192,7 +192,7 @@ public:
             file-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( drawItemText(i), i );
 <a name="x67"></a>        connect( menubar, SIGNAL(<a href="qmenubar.html#activated">activated</a>(int)), this, SLOT(doMenuItem(int)) );
 <a name="x69"></a>        file-&gt;<a href="qmenudata.html#insertSeparator">insertSeparator</a>();
-        file-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( "Quit", qApp,  SLOT(<a href="qapplication.html#tquit">tquit</a>()) );
+        file-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( "Quit", qApp,  SLOT(<a href="qapplication.html#quit">quit</a>()) );
 
         options = new <a href="qpopupmenu.html">TQPopupMenu</a>();
         <a href="qapplication.html#Q_CHECK_PTR">Q_CHECK_PTR</a>( options );

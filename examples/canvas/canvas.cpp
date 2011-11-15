@@ -319,7 +319,7 @@ Main::Main(TQCanvas& c, TQWidget* parent, const char* name, WFlags f) :
     file->insertSeparator();
     file->insertItem("&Print...", this, SLOT(print()), CTRL+Key_P);
     file->insertSeparator();
-    file->insertItem("E&xit", qApp, SLOT(tquit()), CTRL+Key_Q);
+    file->insertItem("E&xit", qApp, SLOT(quit()), CTRL+Key_Q);
     menu->insertItem("&File", file);
 
     TQPopupMenu* edit = new TQPopupMenu( menu );

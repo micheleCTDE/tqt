@@ -215,7 +215,7 @@ int main( int argc, char **argv )
 #ifndef QT_NO_WIDGET_TOPEXTRA   // for TQt/Embedded minimal build
     h.<a href="qwidget.html#setCaption">setCaption</a>( "TQt says hello" );
 #endif
-    TQObject::<a href="qobject.html#connect">connect</a>( &amp;h, SIGNAL(clicked()), &amp;a, SLOT(<a href="qapplication.html#tquit">tquit</a>()) );
+    TQObject::<a href="qobject.html#connect">connect</a>( &amp;h, SIGNAL(clicked()), &amp;a, SLOT(<a href="qapplication.html#quit">quit</a>()) );
 <a name="x1650"></a>    h.<a href="qwidget.html#setFont">setFont</a>( TQFont("times",32,TQFont::Bold) );         // default font
 <a name="x1648"></a>    h.<a href="qwidget.html#setBackgroundColor">setBackgroundColor</a>( TQt::white );                  // default bg color
     a.<a href="qapplication.html#setMainWidget">setMainWidget</a>( &amp;h );

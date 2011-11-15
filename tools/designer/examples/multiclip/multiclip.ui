@@ -101,7 +101,7 @@
                 </spacer>
                 <widget class="TQPushButton" row="7" column="1">
                     <property name="name">
-                        <cstring>tquitPushButton</cstring>
+                        <cstring>quitPushButton</cstring>
                     </property>
                     <property name="text">
                         <string>&amp;Quit</string>
@@ -163,7 +163,7 @@
 </widget>
 <connections>
     <connection language="C++">
-        <sender>tquitPushButton</sender>
+        <sender>quitPushButton</sender>
         <signal>clicked()</signal>
         <receiver>MulticlipForm</receiver>
         <slot>accept()</slot>
@@ -201,6 +201,6 @@
     <tabstop>addPushButton</tabstop>
     <tabstop>copyPushButton</tabstop>
     <tabstop>deletePushButton</tabstop>
-    <tabstop>tquitPushButton</tabstop>
+    <tabstop>quitPushButton</tabstop>
 </tabstops>
 </UI>

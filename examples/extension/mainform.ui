@@ -29,7 +29,7 @@
         </widget>
         <widget class="TQPushButton">
             <property name="name">
-                <cstring>tquitPushButton</cstring>
+                <cstring>quitPushButton</cstring>
             </property>
             <property name="text">
                 <string>&amp;Quit</string>
@@ -45,10 +45,10 @@
         <slot>optionsDlg()</slot>
     </connection>
     <connection>
-        <sender>tquitPushButton</sender>
+        <sender>quitPushButton</sender>
         <signal>clicked()</signal>
         <receiver>MainForm</receiver>
-        <slot>tquit()</slot>
+        <slot>quit()</slot>
     </connection>
 </connections>
 <includes>
@@ -64,7 +64,7 @@
 </variables>
 <slots>    
     <slot>optionsDlg()</slot>
-    <slot>tquit()</slot>
+    <slot>quit()</slot>
 </slots>
 <functions>
     <function access="private">init()</function>

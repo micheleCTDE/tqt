@@ -644,7 +644,7 @@ You may optionally define:
     mng_processsave, mng_processseek
 
 Note that the mng_processheader() callback is optional but will
-be tquite significant for proper operation!
+be quite significant for proper operation!
 
 Displaying an image will fail if you are creating a file or already
 displaying one. Yes, you can't display it twice!
@@ -979,7 +979,7 @@ by using the mng_getlasterror() function:
 
 Please note that you must have a pretty good understanding of the chunk
 specification. Unlike the read functions, there are virtually no checks,
-so it is tquite possible to write completely wrong files.
+so it is quite possible to write completely wrong files.
 It is a good practice to read back your file into the library to verify
 its integrity.
 

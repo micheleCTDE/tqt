@@ -978,7 +978,7 @@ OS 8 addendum.\endlink
 
 <b>The Microsoft Windows User Experience</b>, ISBN 1-55615-679-0,
 is Microsoft's look and feel Bible.  Indispensable for everyone who
-has customers that worship Microsoft, and it's tquite good, too.
+has customers that worship Microsoft, and it's quite good, too.
 \link http://www.amazon.com/exec/obidos/ASIN/0735605661/trolltech/t 
 (Read more or buy it.)\endlink
 
@@ -1073,7 +1073,7 @@ Furthermore, a toolkit cannot simply place windows on the screen. All
 Qt can do is to send certain hints to the window manager. The window
 manager, a separate process, may either obey, ignore or misunderstand
 them. Due to the partially unclear Inter-Client Communication
-Conventions Manual (ICCCM), window placement is handled tquite
+Conventions Manual (ICCCM), window placement is handled quite
 differently in existing window managers.
 
 X11 provides no standard or easy way to get the frame geometry once

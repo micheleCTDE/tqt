@@ -20,7 +20,7 @@ int main( int argc, char ** argv )
     a.setMainWidget( mw );
     mw->show();
 
-    a.connect( &a, SIGNAL( lastWindowClosed() ), &a, SLOT( tquit() ) );
+    a.connect( &a, SIGNAL( lastWindowClosed() ), &a, SLOT( quit() ) );
     int result = a.exec();
     delete mw;
     return result;

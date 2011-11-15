@@ -106,7 +106,7 @@ static void qtDialogCallback( Widget, XtPointer client_data, XtPointer )
     mw-&gt;showTQtDialog();
 }
 
-static void tquitCallback( Widget, XtPointer client_data, XtPointer )
+static void quitCallback( Widget, XtPointer client_data, XtPointer )
 {
     MainWindow *mw = (MainWindow *) client_data;
 <a name="x2708"></a>    mw-&gt;<a href="qwidget.html#close">close</a>();
@@ -140,7 +140,7 @@ static void tquitCallback( Widget, XtPointer client_data, XtPointer )
                                     xmPushButtonGadgetClass, filemenu,
                                     XmNmnemonic, 'x',
                                     NULL );
-    XtAddCallback( item, XmNactivateCallback, tquitCallback, this );
+    XtAddCallback( item, XmNactivateCallback, quitCallback, this );
 
     XmString str = XmStringCreateLocalized( "File" );
     item = XtVaCreateManagedWidget( "File",

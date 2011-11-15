@@ -92,7 +92,7 @@ void PictureDisplay::keyPressEvent( TQKeyEvent *k )
 	    pict->load( name );
 	    update();
 	    break;
-	case 'q':				// tquit
+	case 'q':				// quit
 	    TQApplication::exit();
 	    break;
     }

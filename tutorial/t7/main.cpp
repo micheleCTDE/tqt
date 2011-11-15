@@ -24,10 +24,10 @@ public:
 MyWidget::MyWidget( TQWidget *parent, const char *name )
         : TQVBox( parent, name )
 {
-    TQPushButton *tquit = new TQPushButton( "Quit", this, "tquit" );
-    tquit->setFont( TQFont( "Times", 18, TQFont::Bold ) );
+    TQPushButton *quit = new TQPushButton( "Quit", this, "quit" );
+    quit->setFont( TQFont( "Times", 18, TQFont::Bold ) );
 
-    connect( tquit, SIGNAL(clicked()), qApp, SLOT(tquit()) );
+    connect( quit, SIGNAL(clicked()), qApp, SLOT(quit()) );
 
     TQGrid *grid = new TQGrid( 4, this );
 

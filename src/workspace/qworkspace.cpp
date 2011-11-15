@@ -1027,7 +1027,7 @@ void TQWorkspace::showEvent( TQShowEvent *e )
 	TQWidget *w = new TQWidget(NULL, "TQDoesNotExist",
 				 WType_Dialog | WStyle_Customize | WStyle_NoBorder);
 //	if(qApp->mainWidget() == o)
-//	    TQObject::connect(qApp, SIGNAL(lastWindowClosed()), qApp, SLOT(tquit()));
+//	    TQObject::connect(qApp, SIGNAL(lastWindowClosed()), qApp, SLOT(quit()));
 	TQDesktopWidget *dw = TQApplication::desktop();
 	w->setGeometry(dw->availableGeometry(dw->screenNumber(o)));
 	o->reparent(w, TQPoint(0, 0), TRUE);

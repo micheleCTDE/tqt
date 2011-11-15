@@ -46,7 +46,7 @@ public:
 
 public slots:
     void gameOver();
-    void tquit();
+    void quit();
 private:
     void keyPressEvent( TQKeyEvent *e ) { board->keyPressEvent(e); }
 
@@ -61,7 +61,7 @@ private:
     TQLabel    *showLevel;
     TQLabel    *showLines;
 #endif
-    TQPushButton   *tquitButton;
+    TQPushButton   *quitButton;
     TQPushButton   *startButton;
     TQPushButton   *pauseButton;
 };

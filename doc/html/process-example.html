@@ -74,16 +74,16 @@ public slots:
 private:
     <a href="qprocess.html">TQProcess</a> *proc;
     <a href="qtextview.html">TQTextView</a> *output;
-    <a href="qpushbutton.html">TQPushButton</a> *tquitButton;
+    <a href="qpushbutton.html">TQPushButton</a> *quitButton;
 };
 
 <a name="f204"></a>UicManager::UicManager()
 {
     // Layout
     output = new <a href="qtextview.html">TQTextView</a>( this );
-    tquitButton = new <a href="qpushbutton.html">TQPushButton</a>( <a href="qobject.html#tr">tr</a>("Quit"), this );
-    <a href="qobject.html#connect">connect</a>( tquitButton, SIGNAL(<a href="qbutton.html#clicked">clicked</a>()),
-            qApp, SLOT(<a href="qapplication.html#tquit">tquit</a>()) );
+    quitButton = new <a href="qpushbutton.html">TQPushButton</a>( <a href="qobject.html#tr">tr</a>("Quit"), this );
+    <a href="qobject.html#connect">connect</a>( quitButton, SIGNAL(<a href="qbutton.html#clicked">clicked</a>()),
+            qApp, SLOT(<a href="qapplication.html#quit">quit</a>()) );
     <a href="qwidget.html#resize">resize</a>( 500, 500 );
 
     // TQProcess related code

@@ -126,7 +126,7 @@ ChartForm::ChartForm( const TQString& filename )
     connect( optionsSetOptionsAction, SIGNAL( activated() ),
 	     this, SLOT( optionsSetOptions() ) );
 
-    fileQuitAction = new TQAction( "Quit", "&Quit", CTRL+Key_Q, this, "tquit" );
+    fileQuitAction = new TQAction( "Quit", "&Quit", CTRL+Key_Q, this, "quit" );
     connect( fileQuitAction, SIGNAL( activated() ), this, SLOT( fileQuit() ) );
 
 

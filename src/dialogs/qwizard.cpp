@@ -166,7 +166,7 @@ TQWizard::TQWizard( TQWidget *parent, const char *name, bool modal,
     : TQDialog( parent, name, modal, f )
 {
     d = new TQWizardPrivate();
-    d->current = 0; // not tquite true, but...
+    d->current = 0; // not quite true, but...
     d->ws = new TQWidgetStack( this, "qt_widgetstack" );
     d->pages.setAutoDelete( TRUE );
     d->title = new TQLabel( this, "title label" );

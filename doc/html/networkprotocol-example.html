@@ -199,7 +199,7 @@ void <a name="f289"></a>Nntp::close()
 {
     // close the command socket
     if ( commandSocket-&gt;<a href="qiodevice.html#isOpen">isOpen</a>() ) {
-        commandSocket-&gt;<a href="qsocket.html#writeBlock">writeBlock</a>( "tquit\r\n", strlen( "tquit\r\n" ) );
+        commandSocket-&gt;<a href="qsocket.html#writeBlock">writeBlock</a>( "quit\r\n", strlen( "quit\r\n" ) );
 <a name="x679"></a>        commandSocket-&gt;<a href="qsocket.html#close">close</a>();
     }
 }

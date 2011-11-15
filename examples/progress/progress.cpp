@@ -151,7 +151,7 @@ public:
 	    file->insertItem( drawItemText(i), i );
 	connect( menubar, SIGNAL(activated(int)), this, SLOT(doMenuItem(int)) );
 	file->insertSeparator();
-	file->insertItem( "Quit", qApp,  SLOT(tquit()) );
+	file->insertItem( "Quit", qApp,  SLOT(quit()) );
 
 	options = new TQPopupMenu();
 	Q_CHECK_PTR( options );

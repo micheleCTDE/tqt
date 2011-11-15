@@ -17,7 +17,7 @@ int main(int argc, char **argv)
     ad.show();
 
     TQObject::connect( &a, SIGNAL(lastWindowClosed()),
-		      &a, SLOT(tquit()) );
+		      &a, SLOT(quit()) );
     
     return a.exec();
 }

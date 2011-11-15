@@ -213,7 +213,7 @@ Closes the dialog and sets its result code to \fIr\fR. If this dialog is shown w
 .PP
 As with QWidget::close(), done() deletes the dialog if the WDestructiveClose flag is set. If the dialog is the application's main widget, the application terminates. If the dialog is the last window closed, the QApplication::lastWindowClosed() signal is emitted.
 .PP
-See also accept(), reject(), QApplication::mainWidget(), and QApplication::tquit().
+See also accept(), reject(), QApplication::mainWidget(), and QApplication::quit().
 .SH "int QDialog::exec ()\fC [slot]\fR"
 Shows the dialog as a modal dialog, blocking until the user closes it. The function returns a DialogCode result.
 .PP

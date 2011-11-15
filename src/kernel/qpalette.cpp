@@ -163,7 +163,7 @@
     \value NColorRoles Internal.
 
     Note that text colors can be used for things other than just
-    words; text colors are \e usually used for text, but it's tquite
+    words; text colors are \e usually used for text, but it's quite
     common to use the text color roles for lines, icons, etc.
 
     This image shows most of the color roles in use:

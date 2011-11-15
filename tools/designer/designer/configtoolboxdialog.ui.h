@@ -102,7 +102,7 @@ void ConfigToolboxDialog::addTool()
 		listViewCommon->ensureItemVisible( i );
 	    } else if ( !addKids ) {
 		// Children processing not set, so set it
-		// Also find the item were we shall tquit
+		// Also find the item were we shall quit
 		// processing children...if any such item
 		addKids = TRUE;
 		nextSibling = (*it)->nextSibling();

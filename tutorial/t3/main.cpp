@@ -16,10 +16,10 @@ int main( int argc, char **argv )
     TQVBox box;
     box.resize( 200, 120 );
 
-    TQPushButton tquit( "Quit", &box );
-    tquit.setFont( TQFont( "Times", 18, TQFont::Bold ) );
+    TQPushButton quit( "Quit", &box );
+    quit.setFont( TQFont( "Times", 18, TQFont::Bold ) );
 
-    TQObject::connect( &tquit, SIGNAL(clicked()), &a, SLOT(tquit()) );
+    TQObject::connect( &quit, SIGNAL(clicked()), &a, SLOT(quit()) );
 
     a.setMainWidget( &box );
     box.show();

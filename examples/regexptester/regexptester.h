@@ -28,7 +28,7 @@ public:
     TQTable *resultTable;
     TQPushButton *executePushButton;
     TQPushButton *copyPushButton;
-    TQPushButton *tquitPushButton;
+    TQPushButton *quitPushButton;
     TQStatusBar *statusBar;
 
 public slots:

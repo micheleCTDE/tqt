@@ -589,7 +589,7 @@ prefix \e fnord that is declared in the \e book:author element.
 
 Clearly the \e fnord namespace has the same namespace URI as the
 default namespace. So why didn't we simply use the default namespace
-we'd already declared? The answer is tquite complex:
+we'd already declared? The answer is quite complex:
 \list
 \i attributes without a prefix don't belong to any XML namespace at
 all, not even to the default namespace;

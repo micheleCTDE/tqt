@@ -19,7 +19,7 @@ MainWindow::MainWindow( TQWidget *parent, const char *name )
     setCentralWidget( ap );
 
     TQPopupMenu *file = new TQPopupMenu( this );
-    file->insertItem( tr("E&xit"), qApp, SLOT(tquit()),
+    file->insertItem( tr("E&xit"), qApp, SLOT(quit()),
 		      tr("Ctrl+Q", "Quit") );
     menuBar()->insertItem( tr("&File"), file );
     menuBar()->setSeparator( TQMenuBar::InWindowsStyle );

@@ -2627,7 +2627,7 @@ void TQPSPrinterFontTTF::download(TQTextStream& s,bool global)
     s << Trademark;
     s << ") def\n";
 
-    /* This information is not tquite correct. */
+    /* This information is not quite correct. */
     s << "/Weight (";
     s << Style;
     s << ") def\n";

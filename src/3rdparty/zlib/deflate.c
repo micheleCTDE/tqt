@@ -123,7 +123,7 @@ local  void check_match OF((deflate_state *s, IPos start, IPos match,
 typedef struct config_s {
    ush good_length; /* reduce lazy search above this match length */
    ush max_lazy;    /* do not perform lazy search above this match length */
-   ush nice_length; /* tquit search above this match length */
+   ush nice_length; /* quit search above this match length */
    ush max_chain;
    compress_func func;
 } config;

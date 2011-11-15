@@ -22,11 +22,11 @@ MyWidget::MyWidget( TQWidget *parent, const char *name )
     setMinimumSize( 200, 120 );
     setMaximumSize( 200, 120 );
 
-    TQPushButton *tquit = new TQPushButton( "Quit", this, "tquit" );
-    tquit->setGeometry( 62, 40, 75, 30 );
-    tquit->setFont( TQFont( "Times", 18, TQFont::Bold ) );
+    TQPushButton *quit = new TQPushButton( "Quit", this, "quit" );
+    quit->setGeometry( 62, 40, 75, 30 );
+    quit->setFont( TQFont( "Times", 18, TQFont::Bold ) );
 
-    connect( tquit, SIGNAL(clicked()), qApp, SLOT(tquit()) );
+    connect( quit, SIGNAL(clicked()), qApp, SLOT(quit()) );
 }
 
 

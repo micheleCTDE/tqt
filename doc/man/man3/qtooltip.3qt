@@ -125,7 +125,7 @@ To add a tip to a widget, call the \fIstatic\fR function QToolTip::add() with th
 .PP
 .nf
 .br
-        QToolTip::add( tquitButton, "Leave the application" );
+        QToolTip::add( quitButton, "Leave the application" );
 .br
 .fi
 .PP
@@ -133,7 +133,7 @@ This is the simplest and most common use of QToolTip. The tip will be deleted au
 .PP
 .nf
 .br
-        QToolTip::remove( tquitButton );
+        QToolTip::remove( quitButton );
 .br
 .fi
 .PP
@@ -141,7 +141,7 @@ You can also display another text (typically in a status bar), courtesy of QTool
 .PP
 .nf
 .br
-        QToolTip::add( tquitButton, "Leave the application", grp,
+        QToolTip::add( quitButton, "Leave the application", grp,
 .br
                        "Leave the application, prompting to save if necessary" );
 .br

@@ -6,7 +6,7 @@
   \title QMag
 
   This is a simple magnifier-type program.  It shows how one can do
-  some tquite low-level operations in a portable way using Qt.
+  some quite low-level operations in a portable way using Qt.
 
   Run it, click in the magnifier window, then click where you want to
   magnify or drag out a rectangle.  Two combo boxes let you select

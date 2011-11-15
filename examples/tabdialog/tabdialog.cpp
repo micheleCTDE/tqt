@@ -25,7 +25,7 @@ TabDialog::TabDialog( TQWidget *parent, const char *name, const TQString &_filen
     setupTab2();
     setupTab3();
 
-    connect( this, SIGNAL( applyButtonPressed() ), qApp, SLOT( tquit() ) );
+    connect( this, SIGNAL( applyButtonPressed() ), qApp, SLOT( quit() ) );
 }
 
 void TabDialog::setupTab1()

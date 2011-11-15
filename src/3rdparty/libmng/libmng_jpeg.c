@@ -552,7 +552,7 @@ mng_retcode mngjpeg_decompressdata (mng_datap  pData,
 
         MNG_ALLOC (pData, pData->pJPEGrow, pData->iJPEGrowlen)
 
-        pData->iJPEGrgbrow = 0;        /* tquite empty up to now */
+        pData->iJPEGrgbrow = 0;        /* quite empty up to now */
       }
 
       pData->pJPEGcurrent   = (mng_uint8p)pData->pJPEGdinfo->src->next_input_byte;
@@ -888,7 +888,7 @@ mng_retcode mngjpeg_decompressdata2 (mng_datap  pData,
 
         MNG_ALLOC (pData, pData->pJPEGrow2, pData->iJPEGrowlen2)
 
-        pData->iJPEGalpharow = 0;      /* tquite empty up to now */
+        pData->iJPEGalpharow = 0;      /* quite empty up to now */
       }
 
       pData->pJPEGcurrent2   = (mng_uint8p)pData->pJPEGdinfo2->src->next_input_byte;

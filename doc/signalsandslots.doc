@@ -273,10 +273,10 @@ may connect signals to. This is intended for very tightly connected
 classes, where even subclasses aren't trusted to get the connections
 right.
 
-You can also define slots to be virtual, which we have found tquite
+You can also define slots to be virtual, which we have found quite
 useful in practice.
 
-The signals and slots mechanism is efficient, but not tquite as fast as
+The signals and slots mechanism is efficient, but not quite as fast as
 "real" callbacks. Signals and slots are slightly slower because of the
 increased flexibility they provide, although the difference for real
 applications is insignificant. In general, emitting a signal that is

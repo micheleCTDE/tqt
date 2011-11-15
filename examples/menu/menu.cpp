@@ -137,7 +137,7 @@ MenuExample::MenuExample( TQWidget *parent, const char *name )
     file->insertSeparator();
     file->insertItem( "&Print", print, CTRL+Key_P );
     file->insertSeparator();
-    file->insertItem( "E&xit",  qApp, SLOT(tquit()), CTRL+Key_Q );
+    file->insertItem( "E&xit",  qApp, SLOT(quit()), CTRL+Key_Q );
 
     TQPopupMenu *edit = new TQPopupMenu( this );
     Q_CHECK_PTR( edit );

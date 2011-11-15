@@ -43,7 +43,7 @@ previous translations. Each has a keyboard shortcut, e.g.
 guess into the Translation area. (Mouse users can double click a
 phrase or guess to move it into the Translation area.) At the end of
 the session choose \Menu File|Save from the menu bar and then
-\Menu File|Exit to tquit.
+\Menu File|Exit to quit.
 
 \section1 Qt Linguist's Main Window
 

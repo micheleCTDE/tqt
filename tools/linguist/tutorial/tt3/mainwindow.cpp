@@ -22,7 +22,7 @@ MainWindow::MainWindow( TQWidget *parent, const char *name )
     setCentralWidget( pp );
 
     TQPopupMenu *file = new TQPopupMenu( this );
-    file->insertItem( tr("E&xit"), qApp, SLOT(tquit()),
+    file->insertItem( tr("E&xit"), qApp, SLOT(quit()),
 		      tr("Ctrl+Q", "Quit") );
     TQPopupMenu *help = new TQPopupMenu( this );
     help->insertItem( tr("&About"), this, SLOT(about()), Key_F1 );

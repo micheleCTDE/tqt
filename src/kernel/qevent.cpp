@@ -1447,7 +1447,7 @@ void TQFocusEvent::resetReason()
 
     \sa TQWidget::close(), TQWidget::hide(), TQObject::destroyed(),
     TQApplication::setMainWidget(), TQApplication::lastWindowClosed(),
-    TQApplication::exec(), TQApplication::tquit()
+    TQApplication::exec(), TQApplication::quit()
 */
 
 /*!

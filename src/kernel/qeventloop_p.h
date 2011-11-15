@@ -108,15 +108,15 @@ public:
 
     void reset() {
 	looplevel = 0;
-	tquitcode = 0;
-	tquitnow = FALSE;
+	quitcode = 0;
+	quitnow = FALSE;
 	exitloop = FALSE;
 	shortcut = FALSE;
     }
 
     int looplevel;
-    int tquitcode;
-    unsigned int tquitnow  : 1;
+    int quitcode;
+    unsigned int quitnow  : 1;
     unsigned int exitloop : 1;
     unsigned int shortcut : 1;
 

@@ -57,7 +57,7 @@
     versions of the Common Desktop Environment (CDE). The main
     differences are thinner frames and more modern radio buttons and
     checkboxes. Together with a dark background and a bright
-    text/foreground color, the style looks tquite attractive (at least
+    text/foreground color, the style looks quite attractive (at least
     for Motif fans).
 
     Note that the functions provided by TQCDEStyle are

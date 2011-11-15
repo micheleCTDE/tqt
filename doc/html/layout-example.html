@@ -76,7 +76,7 @@ public:
 <a name="x540"></a>    menubar-&gt;<a href="qmenubar.html#setSeparator">setSeparator</a>( TQMenuBar::InWindowsStyle );
     <a href="qpopupmenu.html">TQPopupMenu</a>* popup;
     popup = new <a href="qpopupmenu.html">TQPopupMenu</a>( this );
-    popup-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( "&amp;Quit", qApp, SLOT(<a href="qapplication.html#tquit">tquit</a>()) );
+    popup-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( "&amp;Quit", qApp, SLOT(<a href="qapplication.html#quit">quit</a>()) );
     menubar-&gt;<a href="qmenudata.html#insertItem">insertItem</a>( "&amp;File", popup );
 
     // ...and tell the layout about it.

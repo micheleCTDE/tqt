@@ -135,7 +135,7 @@ int main( int argc, char** argv )
 		    MyWidget* w = showLang((const char*)qm[i]);
 
 		    if( w == 0 ) exit( 0 );
-		    TQObject::connect(w, SIGNAL(closed()), qApp, SLOT(tquit()));
+		    TQObject::connect(w, SIGNAL(closed()), qApp, SLOT(quit()));
 		    w->setGeometry(x,y,197,356);
 		    w->show();
 		    if ( tight ) {

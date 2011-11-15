@@ -2402,7 +2402,7 @@ static inline KhmerCharClass getKhmerCharClass(const TQChar &uc)
 //  eliminating it would very much complicate the table, and it does not create typing
 //  problems, as the case above.
 //
-//  The table is tquite complex, in order to limit the number of coeng consonants
+//  The table is quite complex, in order to limit the number of coeng consonants
 //  to 2 (by means of the table).
 //
 //  There a peculiarity, as far as Unicode is concerned:

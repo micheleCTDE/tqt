@@ -57,7 +57,7 @@ ImageViewer::ImageViewer( TQWidget *parent, const char *name, int wFlags )
     si = file->insertItem( "Save image", saveimage );
     sp = file->insertItem( "Save pixmap", savepixmap );
     file->insertSeparator();
-    file->insertItem( "E&xit", qApp,  SLOT(tquit()), CTRL+Key_Q );
+    file->insertItem( "E&xit", qApp,  SLOT(quit()), CTRL+Key_Q );
 
     edit =  new TQPopupMenu( menubar );
     menubar->insertItem( "&Edit", edit );

@@ -271,7 +271,7 @@ it. The correct idiom is
 
 \code
     QPopupMenu *file = new QPopupMenu( this );
-    file->insertItem( tr("&Quit"), this, SLOT(tquit()),
+    file->insertItem( tr("&Quit"), this, SLOT(quit()),
                       QKeySequence(tr("Ctrl+Q", "File|Quit")) );
 \endcode
 

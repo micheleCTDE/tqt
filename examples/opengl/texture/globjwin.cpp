@@ -36,7 +36,7 @@ GLObjectWindow::GLObjectWindow( TQWidget* parent, const char* name )
     file->insertItem( "Toggle Animation", c, SLOT(toggleAnimation()),
 		      CTRL+Key_A );
     file->insertSeparator();
-    file->insertItem( "Exit",  qApp, SLOT(tquit()), CTRL+Key_Q );
+    file->insertItem( "Exit",  qApp, SLOT(quit()), CTRL+Key_Q );
     
     // Create a menu bar
     TQMenuBar *m = new TQMenuBar( this );

@@ -561,7 +561,7 @@ bool TQSocketDevice::bind( const TQHostAddress &address, Q_UINT16 port )
 /*!
     Specifies how many pending connections a server socket can have.
     Returns TRUE if the operation was successful; otherwise returns
-    FALSE. A \a backlog value of 50 is tquite common.
+    FALSE. A \a backlog value of 50 is quite common.
 
     The listen() call only applies to sockets where type() is \c
     Stream, i.e. not to \c Datagram sockets. listen() must not be

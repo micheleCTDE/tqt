@@ -569,7 +569,7 @@ If not, it will be a child of <em>parent</em>, and be constrained by <em>parent<
 <a href="qt.html#WidgetFlags">widget flag</a>).
 <li> <tt>const char *name = 0</tt> is the widget name of the new
 widget. You can access it using <a href="qobject.html#name">name</a>(). The widget name is little
-used by programmers but is tquite useful with GUI builders such as
+used by programmers but is quite useful with GUI builders such as
 <em>TQt Designer</em> (you can name a widget in <em>TQt Designer</em>, and
 <a href="qobject.html#connect">connect</a>() to it using the name in your code). The <a href="qobject.html#dumpObjectTree">dumpObjectTree</a>()
 debugging function also uses it.
@@ -606,10 +606,10 @@ somewhere else, then releases, <em>your</em> widget receives the release
 event. There is one exception: if a popup menu appears while the
 mouse button is held down, this popup immediately steals the mouse
 events.
-<p> <li> <a href="#mouseDoubleClickEvent">mouseDoubleClickEvent</a>() - not tquite as obvious as it might seem.
+<p> <li> <a href="#mouseDoubleClickEvent">mouseDoubleClickEvent</a>() - not quite as obvious as it might seem.
 If the user double-clicks, the widget receives a mouse press event
 (perhaps a mouse move event or two if they don't hold the mouse
-tquite steady), a mouse release event and finally this event. It is
+quite steady), a mouse release event and finally this event. It is
 <em>not possible</em> to distinguish a click from a double click until you've
 seen whether the second click arrives. (This is one reason why most GUI
 books recommend that double clicks be an extension of single clicks,
@@ -855,7 +855,7 @@ no matter if the widget is visible or not.
 last visible top level widget is closed.
 <p> Note that closing the <a href="qapplication.html#mainWidget">TQApplication::mainWidget</a>() terminates the
 application.
-<p> <p>See also <a href="#closeEvent">closeEvent</a>(), <a href="qcloseevent.html">TQCloseEvent</a>, <a href="#hide">hide</a>(), <a href="qapplication.html#tquit">TQApplication::tquit</a>(), <a href="qapplication.html#setMainWidget">TQApplication::setMainWidget</a>(), and <a href="qapplication.html#lastWindowClosed">TQApplication::lastWindowClosed</a>().
+<p> <p>See also <a href="#closeEvent">closeEvent</a>(), <a href="qcloseevent.html">TQCloseEvent</a>, <a href="#hide">hide</a>(), <a href="qapplication.html#quit">TQApplication::quit</a>(), <a href="qapplication.html#setMainWidget">TQApplication::setMainWidget</a>(), and <a href="qapplication.html#lastWindowClosed">TQApplication::lastWindowClosed</a>().
 
 <h3 class=fn>void <a name="closeEvent"></a>TQWidget::closeEvent ( <a href="qcloseevent.html">TQCloseEvent</a>&nbsp;*&nbsp;e )<tt> [virtual protected]</tt>
 </h3>

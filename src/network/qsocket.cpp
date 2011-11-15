@@ -274,7 +274,7 @@ void TQSocketPrivate::setSocketDevice( TQSocket *q, TQSocketDevice *device )
     also for reading. The match isn't perfect, since the TQIODevice
     API is designed for devices that are controlled by the same
     machine, and an asynchronous peer-to-peer network connection isn't
-    tquite like that. For example, there is nothing that matches
+    quite like that. For example, there is nothing that matches
     TQIODevice::size() exactly. The documentation for open(), close(),
     flush(), size(), at(), atEnd(), readBlock(), writeBlock(),
     getch(), putch(), ungetch() and readLine() describes the

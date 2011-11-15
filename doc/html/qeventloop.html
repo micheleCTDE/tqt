@@ -165,7 +165,7 @@ exec() to start a local event loop.
 special function whenever there are no pending events, use a
 <a href="qtimer.html">TQTimer</a> with 0 timeout. More advanced idle processing schemes can
 be achieved using <a href="#processEvents">processEvents</a>().
-<p> <p>See also <a href="qapplication.html#tquit">TQApplication::tquit</a>(), <a href="#exit">exit</a>(), and <a href="#processEvents">processEvents</a>().
+<p> <p>See also <a href="qapplication.html#quit">TQApplication::quit</a>(), <a href="#exit">exit</a>(), and <a href="#processEvents">processEvents</a>().
 
 <h3 class=fn>void <a name="exit"></a>TQEventLoop::exit ( int&nbsp;retcode = 0 )<tt> [virtual]</tt>
 </h3> 
@@ -177,7 +177,7 @@ value indicates an error.
 <p> Note that unlike the C library function of the same name, this
 function <em>does</em> return to the caller -- it is event processing that
 stops.
-<p> <p>See also <a href="qapplication.html#tquit">TQApplication::tquit</a>() and <a href="#exec">exec</a>().
+<p> <p>See also <a href="qapplication.html#quit">TQApplication::quit</a>() and <a href="#exec">exec</a>().
 
 <h3 class=fn>void <a name="exitLoop"></a>TQEventLoop::exitLoop ()<tt> [virtual]</tt>
 </h3> 

@@ -573,7 +573,7 @@ select_colors (j_decompress_ptr cinfo, int desired_colors)
  * We re-use the histogram space as an "inverse color map", essentially a
  * cache for the results of nearest-color searches.  All colors within a
  * histogram cell will be mapped to the same colormap entry, namely the one
- * closest to the cell's center.  This may not be tquite the closest entry to
+ * closest to the cell's center.  This may not be quite the closest entry to
  * the actual input color, but it's almost as good.  A zero in the cache
  * indicates we haven't found the nearest color for that cell yet; the array
  * is cleared to zeroes before starting the mapping pass.  When we find the

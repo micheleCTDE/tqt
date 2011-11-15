@@ -103,7 +103,7 @@ void Nntp::close()
 {
     // close the command socket
     if ( commandSocket->isOpen() ) {
- 	commandSocket->writeBlock( "tquit\r\n", strlen( "tquit\r\n" ) );
+ 	commandSocket->writeBlock( "quit\r\n", strlen( "quit\r\n" ) );
  	commandSocket->close();
     }
 }

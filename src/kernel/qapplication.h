@@ -307,7 +307,7 @@ signals:
     void	     guiThreadAwake();
 
 public slots:
-    void	     tquit();
+    void	     quit();
     void	     closeAllWindows();
     void	     aboutTQt();
 
@@ -357,8 +357,8 @@ private:
 
     int		     app_argc;
     char	   **app_argv;
-    bool	     tquit_now;
-    int		     tquit_code;
+    bool	     quit_now;
+    int		     quit_code;
     static TQStyle   *app_style;
     static int	     app_cspec;
 #ifndef QT_NO_PALETTE

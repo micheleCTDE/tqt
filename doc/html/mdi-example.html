@@ -582,7 +582,7 @@ int main( int argc, char ** argv ) {
     a.<a href="qapplication.html#setMainWidget">setMainWidget</a>(mw);
     mw-&gt;<a href="qwidget.html#setCaption">setCaption</a>( "TQt Example - Multiple Documents Interface (MDI)" );
     mw-&gt;<a href="qwidget.html#show">show</a>();
-<a name="x2097"></a><a name="x2096"></a>    a.<a href="qobject.html#connect">connect</a>( &amp;a, SIGNAL(<a href="qapplication.html#lastWindowClosed">lastWindowClosed</a>()), &amp;a, SLOT(<a href="qapplication.html#tquit">tquit</a>()) );
+<a name="x2097"></a><a name="x2096"></a>    a.<a href="qobject.html#connect">connect</a>( &amp;a, SIGNAL(<a href="qapplication.html#lastWindowClosed">lastWindowClosed</a>()), &amp;a, SLOT(<a href="qapplication.html#quit">quit</a>()) );
     int res = a.<a href="qapplication.html#exec">exec</a>();
     return res;
 }

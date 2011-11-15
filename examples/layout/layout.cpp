@@ -36,7 +36,7 @@ ExampleWidget::ExampleWidget( TQWidget *parent, const char *name )
     menubar->setSeparator( TQMenuBar::InWindowsStyle );
     TQPopupMenu* popup;
     popup = new TQPopupMenu( this );
-    popup->insertItem( "&Quit", qApp, SLOT(tquit()) );
+    popup->insertItem( "&Quit", qApp, SLOT(quit()) );
     menubar->insertItem( "&File", popup );
 
     // ...and tell the layout about it.

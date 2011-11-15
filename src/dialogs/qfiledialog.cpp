@@ -4063,7 +4063,7 @@ void TQFileDialog::listBoxSelectionChanged()
 		// click on the item.  Perhaps at some point we should have a call to
 		// updateFileNameEdit(TQListViewItem) which also emits fileHighlighted() for
 		// ExistingFiles.  For better or for worse, this clones the behaivor of the
-		// "Details" view tquite well.
+		// "Details" view quite well.
 		if ( mcitem->isSelected() && i != d->lastEFSelected ) {
 		    TQUrl u( d->url, TQFileDialogPrivate::encodeFileName( ((TQFileDialogPrivate::File*)(mcitem)->i)->info.name()) );
 		    d->lastEFSelected = i;

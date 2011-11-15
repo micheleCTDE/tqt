@@ -24,10 +24,10 @@ public:
 MyWidget::MyWidget( TQWidget *parent, const char *name )
         : TQWidget( parent, name )
 {
-    TQPushButton *tquit = new TQPushButton( "&Quit", this, "tquit" );
-    tquit->setFont( TQFont( "Times", 18, TQFont::Bold ) );
+    TQPushButton *quit = new TQPushButton( "&Quit", this, "quit" );
+    quit->setFont( TQFont( "Times", 18, TQFont::Bold ) );
 
-    connect( tquit, SIGNAL(clicked()), qApp, SLOT(tquit()) );
+    connect( quit, SIGNAL(clicked()), qApp, SLOT(quit()) );
 
     LCDRange *angle = new LCDRange( this, "angle" );
     angle->setRange( 5, 70 );
@@ -53,7 +53,7 @@ MyWidget::MyWidget( TQWidget *parent, const char *name )
     connect( shoot, SIGNAL(clicked()), cannonField, SLOT(shoot()) );
 
     TQGridLayout *grid = new TQGridLayout( this, 2, 2, 10 );
-    grid->addWidget( tquit, 0, 0 );
+    grid->addWidget( quit, 0, 0 );
     grid->addWidget( cannonField, 1, 1 );
     grid->setColStretch( 1, 10 );
 

@@ -45,6 +45,6 @@ int main( int argc, char ** argv )
     if ( !w )
 	return 0;
     w->show();
-    a.connect( &a, SIGNAL(lastWindowClosed()), &a, SLOT(tquit()) );
+    a.connect( &a, SIGNAL(lastWindowClosed()), &a, SLOT(quit()) );
     return a.exec();
 }

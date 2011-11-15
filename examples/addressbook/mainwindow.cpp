@@ -47,7 +47,7 @@ void ABMainWindow::setupMenuBar()
     file->insertItem( TQPixmap( "fileprint.xpm" ), "Print...", this, SLOT( filePrint() ), CTRL + Key_P );
     file->insertSeparator();
     file->insertItem( "Close", this, SLOT( closeWindow() ), CTRL + Key_W );
-    file->insertItem( "Quit", qApp, SLOT( tquit() ), CTRL + Key_Q );
+    file->insertItem( "Quit", qApp, SLOT( quit() ), CTRL + Key_Q );
 }
 
 void ABMainWindow::setupFileTools()

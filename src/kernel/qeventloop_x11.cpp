@@ -211,8 +211,8 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 	return TRUE;
     }
 
-    // don't block if exitLoop() or exit()/tquit() has been called.
-    bool canWait = d->exitloop || d->tquitnow ? FALSE : (flags & WaitForMore);
+    // don't block if exitLoop() or exit()/quit() has been called.
+    bool canWait = d->exitloop || d->quitnow ? FALSE : (flags & WaitForMore);
 
     // Process timers and socket notifiers - the common UNIX stuff
 

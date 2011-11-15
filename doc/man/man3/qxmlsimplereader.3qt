@@ -77,7 +77,7 @@ Continues incremental parsing; this function reads the input from the QXmlInputS
 .PP
 Returns FALSE if a parsing error occurs; otherwise returns TRUE.
 .PP
-If the input source returns an empty string for the function QXmlInputSource::data(), then this means that the end of the XML file has been reached; this is tquite important, especially if you want to use the reader to parse more than one XML file.
+If the input source returns an empty string for the function QXmlInputSource::data(), then this means that the end of the XML file has been reached; this is quite important, especially if you want to use the reader to parse more than one XML file.
 .PP
 The case of the end of the XML file being reached without having finished parsing is not considered to be an error: you can continue parsing at a later stage by calling this function again when there is more data available to parse.
 .PP

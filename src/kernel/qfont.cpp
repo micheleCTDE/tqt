@@ -458,7 +458,7 @@ TQFontEngineData::~TQFontEngineData()
     \value Sinhala is used for Sri Lanka's majority language Sinhala
 	   and is also employed to write Pali, Sanskrit, and Tamil.
     \value Thai is used to write Thai and other Southeast Asian languages.
-    \value Lao is a language and script tquite similar to Thai.
+    \value Lao is a language and script quite similar to Thai.
     \value Tibetan is the script used to write Tibetan in several
 	   countries like Tibet, the bordering Indian regions and
 	   Nepal. It is also used in the Buddist philosophy and

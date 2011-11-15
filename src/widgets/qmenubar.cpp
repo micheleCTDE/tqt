@@ -168,10 +168,10 @@ extern int qt_xfocusout_grab_counter; // defined in qapplication_x11.cpp
     \row \i config, options, setup, settings or preferences
 	 \i Application Menu | Preferences
 	 \i If this entry is not found the Settings item will be disabled
-    \row \i tquit or exit
+    \row \i quit or exit
 	 \i Application Menu | Quit <application name>
 	 \i If this entry is not found a default Quit item will be
-	    created to call TQApplication::tquit()
+	    created to call TQApplication::quit()
     \endtable
 
     \link menu-example.html menu/menu.cpp\endlink is an example of

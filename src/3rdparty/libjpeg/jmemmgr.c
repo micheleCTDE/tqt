@@ -329,7 +329,7 @@ alloc_small (j_common_ptr cinfo, int pool_id, size_t sizeofobject)
  *
  * The external semantics of these are the same as "small" objects,
  * except that FAR pointers are used on 80x86.  However the pool
- * management heuristics are tquite different.  We assume that each
+ * management heuristics are quite different.  We assume that each
  * request is large enough that it may as well be passed directly to
  * jpeg_get_large; the pool management just links everything together
  * so that we can free it all on demand.

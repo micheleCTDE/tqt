@@ -83,7 +83,7 @@ private:
 // --------------------------------------------------------------------------
 // TicTacToe implements the complete game.
 // TicTacToe is a composite widget that contains a TicTacGameBoard and
-// two push buttons for starting the game and tquitting.
+// two push buttons for starting the game and quitting.
 //
 
 class TicTacToe : public TQWidget
@@ -98,7 +98,7 @@ private:
     void	newState();
     TQComboBox	*whoStarts;
     TQPushButton *newGame;
-    TQPushButton *tquit;
+    TQPushButton *quit;
     TQLabel	*message;
     TicTacGameBoard *board;
 };

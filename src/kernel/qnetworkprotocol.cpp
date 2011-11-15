@@ -503,7 +503,7 @@ void TQNetworkProtocol::setUrl( TQUrlOperator *u )
 
 /*!
     For processing operations the network protocol base class calls
-    this method tquite often. This should be reimplemented by new
+    this method quite often. This should be reimplemented by new
     network protocols. It should return TRUE if the connection is OK
     (open); otherwise it should return FALSE. If the connection is not
     open the protocol should open it.

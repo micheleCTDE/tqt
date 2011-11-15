@@ -53,10 +53,10 @@ int main( int argc, char **argv )
     <a href="qvbox.html">TQVBox</a> box;
     box.<a href="qwidget.html#resize">resize</a>( 200, 120 );
 
-    <a href="qpushbutton.html">TQPushButton</a> tquit( "Quit", &amp;box );
-    tquit.<a href="qwidget.html#setFont">setFont</a>( TQFont( "Times", 18, TQFont::Bold ) );
+    <a href="qpushbutton.html">TQPushButton</a> quit( "Quit", &amp;box );
+    quit.<a href="qwidget.html#setFont">setFont</a>( TQFont( "Times", 18, TQFont::Bold ) );
 
-    TQObject::<a href="qobject.html#connect">connect</a>( &amp;tquit, SIGNAL(<a href="qbutton.html#clicked">clicked</a>()), &amp;a, SLOT(<a href="qapplication.html#tquit">tquit</a>()) );
+    TQObject::<a href="qobject.html#connect">connect</a>( &amp;quit, SIGNAL(<a href="qbutton.html#clicked">clicked</a>()), &amp;a, SLOT(<a href="qapplication.html#quit">quit</a>()) );
 
     a.<a href="qapplication.html#setMainWidget">setMainWidget</a>( &amp;box );
     box.<a href="qwidget.html#show">show</a>();
@@ -80,7 +80,7 @@ space according to each child's <a href="qwidget.html#sizePolicy">TQWidget::size
 <p> <pre>    <a name="x2300"></a>    box.<a href="qwidget.html#resize">resize</a>( 200, 120 );
 </pre>
 <p> We set its width to 200 pixels and the height to 120 pixels.
-<p> <pre>        <a href="qpushbutton.html">TQPushButton</a> tquit( "Quit", &amp;box );
+<p> <pre>        <a href="qpushbutton.html">TQPushButton</a> quit( "Quit", &amp;box );
 </pre>
 <p> A child is born.
 <p> This <a href="qpushbutton.html">TQPushButton</a> is created with both a text ("Quit") and a parent

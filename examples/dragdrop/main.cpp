@@ -68,6 +68,6 @@ int main( int argc, char ** argv )
     mw3.setCaption( "TQt Example - Drag and Drop" );
     mw3.show();
 
-    TQObject::connect(qApp,SIGNAL(lastWindowClosed()),qApp,SLOT(tquit()));
+    TQObject::connect(qApp,SIGNAL(lastWindowClosed()),qApp,SLOT(quit()));
     return a.exec();
 }

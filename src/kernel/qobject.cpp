@@ -1156,7 +1156,7 @@ const TQObjectList *TQObject::objectTrees()
 
     Note that \a inheritsClass uses single inheritance from TQObject,
     the way inherits() does. According to inherits(), TQMenuBar
-    inherits TQWidget but not TQMenuData. This does not tquite match
+    inherits TQWidget but not TQMenuData. This does not quite match
     reality, but is the best that can be done on the wide variety of
     compilers TQt supports.
 

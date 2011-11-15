@@ -512,7 +512,7 @@ bool TQGLContext::chooseContext( const TQGLContext* shareContext )
   visual that matches the format, reducing the demands if the original
   request cannot be met.
 
-  The algorithm for reducing the demands of the format is tquite
+  The algorithm for reducing the demands of the format is quite
   simple-minded, so override this method in your subclass if your
   application has spcific retquirements on visual selection.
 

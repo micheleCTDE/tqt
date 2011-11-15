@@ -83,7 +83,7 @@ public:
 	Show = 17,				// widget is shown
 	Hide = 18,				// widget is hidden
 	Close = 19,				// request to close widget
-	Quit = 20,				// request to tquit application
+	Quit = 20,				// request to quit application
 	Reparent = 21,				// widget has been reparented
 	ShowMinimized = 22,		       	// widget is shown minimized
 	ShowNormal = 23,	       		// widget is shown normal

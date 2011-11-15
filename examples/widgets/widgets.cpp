@@ -181,7 +181,7 @@ WidgetView::WidgetView( TQWidget *parent, const char *name )
     id = popup->insertItem( openIcon, "&Open...", this, SLOT( open() ) );
 
     popup->insertSeparator();
-    popup->insertItem( "Quit", qApp, SLOT(tquit()), CTRL+Key_Q );
+    popup->insertItem( "Quit", qApp, SLOT(quit()), CTRL+Key_Q );
 
     textStylePopup = popup = new TQPopupMenu( this );
     menuBar()->insertItem( "&Edit", popup );

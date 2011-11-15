@@ -40,7 +40,7 @@ void MainForm::optionsDlg()
 }
 
 
-void MainForm::tquit()
+void MainForm::quit()
 {
     TQApplication::exit( 0 );
 }

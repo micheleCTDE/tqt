@@ -28,7 +28,7 @@ ClientInfo::ClientInfo( TQWidget *parent, const char *name ) :
     connect( infoList, SIGNAL(selected(const TQString&)), SLOT(selectItem(const TQString&)) );
     connect( btnConnect, SIGNAL(clicked()), SLOT(connectToServer()) );
     connect( btnBack, SIGNAL(clicked()), SLOT(stepBack()) );
-    connect( btnQuit, SIGNAL(clicked()), qApp, SLOT(tquit()) );
+    connect( btnQuit, SIGNAL(clicked()), qApp, SLOT(quit()) );
 }
 
 

@@ -356,7 +356,7 @@ void TQScrollViewData::viewportResized( int w, int h )
 
     The TQScrollView is a large canvas - potentially larger than the
     coordinate system normally supported by the underlying window
-    system. This is important because it is tquite easy to go beyond
+    system. This is important because it is quite easy to go beyond
     these limitations (e.g. many web pages are more than 32000 pixels
     high). Additionally, the TQScrollView can have TQWidgets positioned
     on it that scroll around with the drawn content. These sub-widgets
@@ -2610,7 +2610,7 @@ void TQScrollView::enableClipper(bool y)
     or a scrolling background if \a y is FALSE. By default, the
     background is scrolling.
 
-    Be aware that this mode is tquite slow, as a full repaint of the
+    Be aware that this mode is quite slow, as a full repaint of the
     visible area has to be triggered on every contents move.
 
     \sa hasStaticBackground()
