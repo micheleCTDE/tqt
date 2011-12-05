@@ -72,9 +72,9 @@ void SqlEx::dbConnect()
 	TQSqlRecordInfo ri = db->recordInfo ( *it );
 	for ( TQSqlRecordInfo::Iterator it = ri.begin(); it != ri.end(); ++it ) {
 	    TQString req;
-	    if ( (*it).isRetquired() > 0 ) {
+	    if ( (*it).isRequired() > 0 ) {
 		req = "Yes";
-	    } else if ( (*it).isRetquired() == 0 ) {
+	    } else if ( (*it).isRequired() == 0 ) {
 		req = "No";
 	    } else {
 		req = "?";

@@ -130,7 +130,7 @@ public:
     bool operator==( const TQSqlFieldInfo& f ) const;
 
     TQSqlField		toField() const;
-    int			isRetquired() const;
+    int			isRequired() const;
     TQVariant::Type	type() const;
     int			length() const;
     int			precision() const;

@@ -815,7 +815,7 @@ contact Trolltech if you want to upgrade to the Enterprise Edition.</source>
         <translation>طراز</translation>
     </message>
     <message>
-        <source>Retquired</source>
+        <source>Required</source>
         <translation>مطلوب</translation>
     </message>
     <message>

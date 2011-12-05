@@ -647,7 +647,7 @@ void Main::showInfo(TQListViewItem* i)
 	}
 	TQStringList rdeps = rdependencies[choice->id];
 	if ( !rdeps.isEmpty() ) {
-	    i += "<h3>Retquired for:</h3><ul>";
+	    i += "<h3>Required for:</h3><ul>";
 	    for (TQStringList::ConstIterator it = rdeps.begin();
 		    it != rdeps.end(); ++it)
 	    {

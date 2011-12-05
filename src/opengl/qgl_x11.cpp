@@ -623,7 +623,7 @@ void *TQGLContext::tryVisual( const TQGLFormat& f, int bufDepth )
 	useTranspExtChecked = TRUE;
     }
     if ( f.plane() && useTranspExt ) {
-	// Retquired to avoid non-transparent overlay visual(!) on some systems
+	// Required to avoid non-transparent overlay visual(!) on some systems
 	spec[i++] = GLX_TRANSPARENT_TYPE_EXT;
 	spec[i++] = f.rgba() ? GLX_TRANSPARENT_RGB_EXT : GLX_TRANSPARENT_INDEX_EXT;
     }

@@ -91,7 +91,7 @@ public:
 };
 
 
-// UPDATED COMMENT RETQUIRED -- 2004-07-08 YamaKen
+// UPDATED COMMENT REQUIRED -- 2004-07-08 YamaKen
 /*!
     \class TQInputContext qinputcontext.h
     \brief The TQInputContext class abstracts the input method dependent data and composing state.

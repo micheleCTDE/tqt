@@ -7035,7 +7035,7 @@
     <keyword ref="qsqlfieldinfo.html#defaultValue">defaultValue</keyword>
     <keyword ref="qsqlfieldinfo.html#isCalculated">isCalculated</keyword>
     <keyword ref="qsqlfieldinfo.html#isGenerated">isGenerated</keyword>
-    <keyword ref="qsqlfieldinfo.html#isRetquired">isRetquired</keyword>
+    <keyword ref="qsqlfieldinfo.html#isRequired">isRequired</keyword>
     <keyword ref="qsqlfieldinfo.html#isTrim">isTrim</keyword>
     <keyword ref="qsqlfieldinfo.html#length">length</keyword>
     <keyword ref="qsqlfieldinfo.html#name">name</keyword>

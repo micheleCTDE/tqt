@@ -1838,7 +1838,7 @@ TQString TQXmlInputSource::fromRawData( const TQByteArray &data, bool beginning 
     and the name of the attribute in \a aName. It passes a string that
     represents the attribute type in \a type and a string that
     represents the attribute default in \a valueDefault. This string
-    is one of "#IMPLIED", "#RETQUIRED", "#FIXED" or TQString::null (if
+    is one of "#IMPLIED", "#REQUIRED", "#FIXED" or TQString::null (if
     none of the others applies). The reader passes the attribute's
     default value in \a value. If no default value is specified in the
     XML file, \a value is TQString::null.
@@ -5068,7 +5068,7 @@ bool TQXmlSimpleReader::parseAttlistDecl()
     const signed char Atttype          =  7; // parse the AttType
     const signed char Ws3              =  8; // whitespace read
     const signed char DDecH            =  9; // DefaultDecl with #
-    const signed char DefReq           = 10; // parse the string "RETQUIRED"
+    const signed char DefReq           = 10; // parse the string "REQUIRED"
     const signed char DefImp           = 11; // parse the string "IMPLIED"
     const signed char DefFix           = 12; // parse the string "FIXED"
     const signed char Attval           = 13; // parse the AttValue
@@ -5207,7 +5207,7 @@ bool TQXmlSimpleReader::parseAttlistDecl()
 		next();
 		break;
 	    case DefReq:
-		d->parseString_s = "RETQUIRED";
+		d->parseString_s = "REQUIRED";
 		if ( !parseString() ) {
 		    parseFailed( &TQXmlSimpleReader::parseAttlistDecl, state );
 		    return FALSE;

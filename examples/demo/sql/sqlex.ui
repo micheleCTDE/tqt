@@ -64,7 +64,7 @@
                     </column>
                     <column>
                         <property name="text">
-                            <string>Retquired</string>
+                            <string>Required</string>
                         </property>
                         <property name="clickable">
                             <bool>true</bool>

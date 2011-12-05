@@ -610,7 +610,7 @@ contact Trolltech if you want to upgrade to the Enterprise Edition.</source>
         <translation>סוג</translation>
     </message>
     <message encoding="UTF-8">
-        <source>Retquired</source>
+        <source>Required</source>
         <translation>נדרש</translation>
     </message>
     <message encoding="UTF-8">

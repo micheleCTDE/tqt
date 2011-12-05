@@ -4009,7 +4009,7 @@ void TQWidget::show()
 	TQApplication::postEvent( parentWidget(),
 				 new TQEvent(TQEvent::LayoutHint) );
 
-    // Retquired for Mac, not sure whether we should always do that
+    // Required for Mac, not sure whether we should always do that
     if( isTopLevel() )
 	TQApplication::sendPostedEvents(0, TQEvent::LayoutHint);
 

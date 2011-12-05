@@ -44,7 +44,7 @@ body { background: #ffffff; color: black; }
 <li class=fn>TQSqlFieldInfo &amp; <a href="#operator-eq"><b>operator=</b></a> ( const&nbsp;TQSqlFieldInfo&nbsp;&amp;&nbsp;other )</li>
 <li class=fn>bool <a href="#operator-eq-eq"><b>operator==</b></a> ( const&nbsp;TQSqlFieldInfo&nbsp;&amp;&nbsp;f ) const</li>
 <li class=fn>TQSqlField <a href="#toField"><b>toField</b></a> () const</li>
-<li class=fn>int <a href="#isRetquired"><b>isRetquired</b></a> () const</li>
+<li class=fn>int <a href="#isRequired"><b>isRequired</b></a> () const</li>
 <li class=fn>TQVariant::Type <a href="#type"><b>type</b></a> () const</li>
 <li class=fn>int <a href="#length"><b>length</b></a> () const</li>
 <li class=fn>int <a href="#precision"><b>precision</b></a> () const</li>
@@ -67,7 +67,7 @@ The TQSqlFieldInfo class stores meta data associated with a SQL field.
 <p> TQSqlFieldInfo objects only store meta data; field values are
 stored in <a href="qsqlfield.html">TQSqlField</a> objects.
 <p> All values must be set in the constructor, and may be retrieved
-using <a href="#isRetquired">isRetquired</a>(), <a href="#type">type</a>(), <a href="#length">length</a>(), <a href="#precision">precision</a>(), <a href="#defaultValue">defaultValue</a>(),
+using <a href="#isRequired">isRequired</a>(), <a href="#type">type</a>(), <a href="#length">length</a>(), <a href="#precision">precision</a>(), <a href="#defaultValue">defaultValue</a>(),
 <a href="#name">name</a>(), <a href="#isGenerated">isGenerated</a>() and <a href="#typeID">typeID</a>().
 <p>See also <a href="database.html">Database Classes</a>.
 
@@ -135,7 +135,7 @@ Returns TRUE if the field should be included in auto-generated
 SQL statments, e.g. in <a href="qsqlcursor.html">TQSqlCursor</a>; otherwise returns FALSE.
 <p> <p>See also <a href="#setGenerated">setGenerated</a>().
 
-<h3 class=fn>int <a name="isRetquired"></a>TQSqlFieldInfo::isRetquired () const
+<h3 class=fn>int <a name="isRequired"></a>TQSqlFieldInfo::isRequired () const
 </h3>
 Returns a value greater than 0 if the field is retquired (NULL
 values are not allowed), 0 if it isn't retquired (NULL values are

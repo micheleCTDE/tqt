@@ -5972,7 +5972,7 @@
 "QSqlFieldInfo::defaultValue" qsqlfieldinfo.html#defaultValue
 "QSqlFieldInfo::isCalculated" qsqlfieldinfo.html#isCalculated
 "QSqlFieldInfo::isGenerated" qsqlfieldinfo.html#isGenerated
-"QSqlFieldInfo::isRetquired" qsqlfieldinfo.html#isRetquired
+"QSqlFieldInfo::isRequired" qsqlfieldinfo.html#isRequired
 "QSqlFieldInfo::isTrim" qsqlfieldinfo.html#isTrim
 "QSqlFieldInfo::length" qsqlfieldinfo.html#length
 "QSqlFieldInfo::name" qsqlfieldinfo.html#name

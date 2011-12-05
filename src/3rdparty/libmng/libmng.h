@@ -779,7 +779,7 @@ MNG_EXT mng_retcode MNG_DECL mng_set_doprogressive   (mng_handle        hHandle,
     system-defined default.
 
     TO RECAP: for sRGB systems (Windows, Linux) no action retquired!
-              for non-sRGB systems (SGI, Mac, Next) ACTION RETQUIRED!
+              for non-sRGB systems (SGI, Mac, Next) ACTION REQUIRED!
 
     Please visit http://www.srgb.com, http://www.color.org and
     http://www.littlecms.com for more info.

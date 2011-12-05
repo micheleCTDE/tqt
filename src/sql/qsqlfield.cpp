@@ -316,7 +316,7 @@ struct TQSqlFieldInfoPrivate
     stored in TQSqlField objects.
 
     All values must be set in the constructor, and may be retrieved
-    using isRetquired(), type(), length(), precision(), defaultValue(),
+    using isRequired(), type(), length(), precision(), defaultValue(),
     name(), isGenerated() and typeID().
 */
 
@@ -453,7 +453,7 @@ TQSqlField TQSqlFieldInfo::toField() const
     allowed) or less than 0 if it cannot be determined whether the
     field is retquired or not.
 */
-int TQSqlFieldInfo::isRetquired() const
+int TQSqlFieldInfo::isRequired() const
 { return d->retquired; }
 
 /*!
