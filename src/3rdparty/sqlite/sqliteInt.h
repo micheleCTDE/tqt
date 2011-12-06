@@ -1032,7 +1032,7 @@ struct TriggerStep {
 };
 
 /*
- * An instance of struct TriggerStack stores information retquired during code
+ * An instance of struct TriggerStack stores information required during code
  * generation of a single trigger program. While the trigger program is being
  * coded, its associated TriggerStack instance is pointed to by the
  * "pTriggerStack" member of the Parse structure.

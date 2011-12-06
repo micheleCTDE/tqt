@@ -107,7 +107,7 @@ the plugin. The default returns 0, indicating no class.
 <p> If you override this class, you must also override
 <a href="#unuseJavaClass">TQNPlugin::unuseJavaClass</a>().
 <p> The return value is actually a <tt>jref</tt>; we use <tt>void*</tt> so as to
-avoid burdening plugins which do not retquire Java.
+avoid burdening plugins which do not require Java.
 <p> <p>See also <a href="#getJavaEnv">getJavaEnv</a>() and <a href="qnpinstance.html#getJavaPeer">TQNPInstance::getJavaPeer</a>().
 
 <h3 class=fn>void * <a name="getJavaEnv"></a>TQNPlugin::getJavaEnv () const
@@ -115,7 +115,7 @@ avoid burdening plugins which do not retquire Java.
 Returns a pointer to the Java execution environment, or 0 if
 either Java is disabled or an error occurred.
 <p> The return value is actually a <tt>JRIEnv*</tt>; we use <tt>void*</tt> so as
-to avoid burdening plugins which do not retquire Java.
+to avoid burdening plugins which do not require Java.
 <p> <p>See also <a href="#getJavaClass">getJavaClass</a>() and <a href="qnpinstance.html#getJavaPeer">TQNPInstance::getJavaPeer</a>().
 
 <h3 class=fn>const char * <a name="getMIMEDescription"></a>TQNPlugin::getMIMEDescription () const<tt> [pure virtual]</tt>

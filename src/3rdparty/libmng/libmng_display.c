@@ -482,7 +482,7 @@ mng_retcode load_bkgdlayer (mng_datap pData)
 
       /* TODO: determine color correction; this is tricky;
          the BACK color is treated differently as the image;
-         it probably retquires a rewrite of the logic here... */
+         it probably requires a rewrite of the logic here... */
 
 
                                        /* get a temporary row-buffer */
@@ -626,7 +626,7 @@ mng_retcode next_frame (mng_datap  pData,
   if (!pData->iBreakpoint)             /* no previous break here ? */
   {
     mng_uint8 iOldmode = pData->iFramemode;
-                                       /* interframe delay retquired ? */
+                                       /* interframe delay required ? */
     if ((iOldmode == 2) || (iOldmode == 4))
     {
 /* changed here because FRAM 1/3 will delay themselves before each image */
@@ -768,7 +768,7 @@ mng_retcode next_layer (mng_datap pData)
 #endif
 
   if (!pData->iBreakpoint)             /* no previous break here ? */
-  {                                    /* interframe delay retquired ? */
+  {                                    /* interframe delay required ? */
     if ((pData->eImagetype == mng_it_mng) && (pData->iLayerseq) &&
         ((pData->iFramemode == 1) || (pData->iFramemode == 3)))
       iRetcode = interframe_delay (pData);

@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -180,7 +180,7 @@
     default setting is big endian (MSB first). Changing it to little
     endian breaks the portability (unless the reader also changes to
     little endian). We recommend keeping this setting unless you have
-    special retquirements.
+    special requirements.
 
     \target raw
     \section1 Reading and writing raw binary data
@@ -405,7 +405,7 @@ void TQDataStream::unsetDevice()
     TQDataStream::LittleEndian.
 
     The default setting is big endian. We recommend leaving this
-    setting unless you have special retquirements.
+    setting unless you have special requirements.
 
     \sa byteOrder()
 */

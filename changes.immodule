@@ -52,7 +52,7 @@ Build & Install
 + configure options have been changed for internal reasons. See 'How
   to install' section of README.immodule
 
-- This version of immodule retquires corresponding version of each
+- This version of immodule requires corresponding version of each
   input method plugins (i.e. update your additional input method
   plugins)
 
@@ -93,7 +93,7 @@ New features
 - QInputContext proxying
 
   Some methods of QInputContext have been changed to enable
-  QInputContext proxying. This feature is retquired to implement
+  QInputContext proxying. This feature is required to implement
   pluggable input method switcher.
 
 
@@ -102,7 +102,7 @@ General
 
 + QInputContext has been source compatible with Qt4 version. Basic
   input method plugin can be source compatible without #ifdef. Only
-  pluggable popup menu retquires #ifdef'ed different code. In addition,
+  pluggable popup menu requires #ifdef'ed different code. In addition,
   be careful about use of classes that is deprecated in Qt4.
 
 - Our two development tree for Qt3 'Binary Compatible' and 'ALL' have
@@ -146,7 +146,7 @@ API Changes in qt-x11-immodule-unified-qt3.3.3-20040910
   * QInputContext()
 
     Added 'parent' arg to be compatible with Qt4. Since the arg
-    defaults to 0, no modification of plugins are retquired.
+    defaults to 0, no modification of plugins are required.
 
   * language()
   * identifierName()

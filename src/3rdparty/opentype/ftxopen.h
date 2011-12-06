@@ -47,7 +47,7 @@ extern "C" {
   struct  TTO_LangSys_
   {
     FT_UShort   LookupOrderOffset;      /* always 0 for TT Open 1.0  */
-    FT_UShort   ReqFeatureIndex;        /* retquired FeatureIndex     */
+    FT_UShort   ReqFeatureIndex;        /* required FeatureIndex     */
     FT_UShort   FeatureCount;           /* number of Feature indices */
     FT_UShort*  FeatureIndex;           /* array of Feature indices  */
   };

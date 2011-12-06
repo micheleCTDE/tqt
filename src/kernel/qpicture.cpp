@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -226,7 +226,7 @@ void TQPicture::setData( const char* data, uint size )
 
     Currently, the only external format supported is the \link
     http://www.w3.org/Graphics/SVG/ W3C SVG \endlink format which
-    retquires the \link xml.html TQt XML module \endlink. The
+    requires the \link xml.html TQt XML module \endlink. The
     corresponding \a format string is "svg".
 
     \sa save()
@@ -281,7 +281,7 @@ bool TQPicture::load( TQIODevice *dev, const char *format )
 
     Currently, the only external format supported is the \link
     http://www.w3.org/Graphics/SVG/ W3C SVG \endlink format which
-    retquires the \link xml.html TQt XML module \endlink. The
+    requires the \link xml.html TQt XML module \endlink. The
     corresponding \a format string is "svg".
 
     \sa load()

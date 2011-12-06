@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -569,7 +569,7 @@
 #  define Q_WS_MAC9
 #elif defined(Q_OS_MSDOS)
 #  define Q_WS_WIN16
-#  error "TQt retquires Win32 and does not work with Windows 3.x"
+#  error "TQt requires Win32 and does not work with Windows 3.x"
 #elif defined(_WIN32_X11_)
 #  define Q_WS_X11
 #elif defined(Q_OS_WIN32)
@@ -1084,7 +1084,7 @@ Q_EXPORT const char *qInstallPathSysconf();
 
 /*
  compilers which follow outdated template instantiation rules
- retquire a class to have a comparison operator to exist when
+ require a class to have a comparison operator to exist when
  a TQValueList of this type is instantiated. It's not actually
  used in the list, though. Hence the dummy implementation.
  Just in case other code relies on it we better trigger a warning

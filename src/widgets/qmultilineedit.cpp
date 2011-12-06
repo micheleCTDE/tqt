@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -80,7 +80,7 @@
   It revealed too much of the internal data structure.
 
   Applications which made normal and reasonable use of TQMultiLineEdit
-  should still work without problems. Some odd usage will retquire some
+  should still work without problems. Some odd usage will require some
   porting. In these cases, it may be better to use \l TQTextEdit now.
 
   <img src=qmlined-m.png> <img src=qmlined-w.png>

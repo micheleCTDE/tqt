@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -891,7 +891,7 @@ void TQMenuBar::fontChange( const TQFont & f )
     negative, it updates the irects member for the current width and
     resizes. Otherwise, it does the same calculations for the GIVEN
     width and returns the height to which it WOULD have resized. A bit
-    tricky, but both operations retquire almost identical steps.
+    tricky, but both operations require almost identical steps.
 */
 int TQMenuBar::calculateRects( int max_width )
 {

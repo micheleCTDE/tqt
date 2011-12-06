@@ -243,7 +243,7 @@ mng_retcode init_full_cms (mng_datap pData)
     mng_uint8 iIntent;
 
     if (pData->bIssRGB)                /* sRGB system ? */
-      return MNG_NOERROR;              /* no conversion retquired */
+      return MNG_NOERROR;              /* no conversion required */
 
     if (!pData->hProf3)                /* sRGB profile not defined ? */
     {                                  /* then create it implicitly !! */
@@ -435,7 +435,7 @@ mng_retcode init_full_cms_object (mng_datap pData)
   if (pBuf->bHasSRGB)
   {
     if (pData->bIssRGB)                /* sRGB system ? */
-      return MNG_NOERROR;              /* no conversion retquired */
+      return MNG_NOERROR;              /* no conversion required */
 
     if (!pData->hProf3)                /* sRGB profile not defined ? */
     {                                  /* then create it implicitly !! */

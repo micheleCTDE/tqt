@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -5636,7 +5636,7 @@ bool TQWidget::qwsEvent( TQWSEvent * )
 
     at the end of your event handlers. This is true for all member
     functions that change the appearance of the widget in a way that
-    retquires a recalculation of the mask.
+    requires a recalculation of the mask.
 
     While being a technically appealing concept, masks have a big
     drawback: when using complex masks that cannot be expressed easily

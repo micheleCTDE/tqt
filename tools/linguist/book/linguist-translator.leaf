@@ -32,7 +32,7 @@ then click on one of the phrases that appears in the Source text area
 (middle right). Click under the word 'Translation' and type in the
 translation. Click \Key Ctrl+Enter (Done \& Next) to confirm that you
 have completed the translation and to move on to the next phrase that
-retquires translation.
+requires translation.
 
 The cycle of entering a translation then pressing \Key Ctrl+Enter can
 be repeated until all the translations are done or until you finish
@@ -291,7 +291,7 @@ Click the \e Save button (press Alt+S) and then click the \e Close
 button (press Esc) once you've finished adding (and removing) phrases.
 
 When a phrase or set of phrases appears in the phrase book double
-clicking the retquired target phrase will copy it to the translation
+clicking the required target phrase will copy it to the translation
 pane at the text cursor position. If you want to \e replace the text
 in the translation pane with the target phrase, click the translation
 pane, choose \Menu {Edit|Select All} (press \Key Alt+A) and then

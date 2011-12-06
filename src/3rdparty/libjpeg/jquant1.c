@@ -546,7 +546,7 @@ quantize_ord_dither (j_decompress_ptr cinfo, JSAMPARRAY input_buf,
 	 * Range-limiting need not be done explicitly, as we have extended
 	 * the colorindex table to produce the right answers for out-of-range
 	 * inputs.  The maximum dither is +- MAXJSAMPLE; this sets the
-	 * retquired amount of padding.
+	 * required amount of padding.
 	 */
 	*output_ptr += colorindex_ci[GETJSAMPLE(*input_ptr)+dither[col_index]];
 	input_ptr += nc;
@@ -671,7 +671,7 @@ quantize_fs_dither (j_decompress_ptr cinfo, JSAMPARRAY input_buf,
 	 */
 	cur = RIGHT_SHIFT(cur + errorptr[dir] + 8, 4);
 	/* Form pixel value + error, and range-limit to 0..MAXJSAMPLE.
-	 * The maximum error is +- MAXJSAMPLE; this sets the retquired size
+	 * The maximum error is +- MAXJSAMPLE; this sets the required size
 	 * of the range_limit array.
 	 */
 	cur += GETJSAMPLE(*input_ptr);

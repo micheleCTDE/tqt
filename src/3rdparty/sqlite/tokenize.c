@@ -508,7 +508,7 @@ abort_parse:
 /*
 ** Return TRUE if the given SQL string ends in a semicolon.
 **
-** Special handling is retquire for CREATE TRIGGER statements.
+** Special handling is require for CREATE TRIGGER statements.
 ** Whenever the CREATE TRIGGER keywords are seen, the statement
 ** must end with ";END;".
 **

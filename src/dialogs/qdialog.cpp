@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -159,7 +159,7 @@
     \section1 Return value (modal dialogs)
 
     Modal dialogs are often used in situations where a return value is
-    retquired, e.g. to indicate whether the user pressed "OK" or
+    required, e.g. to indicate whether the user pressed "OK" or
     "Cancel". A dialog can be closed by calling the accept() or the
     reject() slots, and exec() will return \c Accepted or \c Rejected
     as appropriate. The exec() call returns the result of the dialog.

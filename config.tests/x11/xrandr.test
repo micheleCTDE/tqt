@@ -78,7 +78,7 @@ if [ "$XRANDR" = "yes" ]; then
     elif [ "$XRANDR_MAJOR" != "1" -o "$XRANDR_MINOR" -lt "1" ]; then
         XRANDR=no
 	[ "$VERBOSE" = "yes" ] && \
-	    echo "  Found XRandR version $XRANDR_MAJOR.$XRANDR_MINOR, version 1.1 or higher retquired."
+	    echo "  Found XRandR version $XRANDR_MAJOR.$XRANDR_MINOR, version 1.1 or higher required."
     else
 	[ "$VERBOSE" = "yes" ] && \
 	    echo "  Found XRandR version $XRANDR_MAJOR.$XRANDR_MINOR"

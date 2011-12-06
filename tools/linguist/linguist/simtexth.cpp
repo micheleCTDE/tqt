@@ -13,7 +13,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -71,7 +71,7 @@ typedef TQValueList<MetaTranslatorMessage> TML;
 
 /*
   Every character is assigned to one of 20 buckets so that the co-occurrence
-  matrix retquires only 20 * 20 = 400 bits, not 256 * 256 = 65536 bits or even
+  matrix requires only 20 * 20 = 400 bits, not 256 * 256 = 65536 bits or even
   more if we want the whole Unicode.  Which character falls in which bucket is
   arbitrary.
 
@@ -130,7 +130,7 @@ static const int bitCount[256] = {
 struct CoMatrix
 {
     /*
-      The matrix has 20 * 20 = 400 entries.  This retquires 50 bytes, or 13
+      The matrix has 20 * 20 = 400 entries.  This requires 50 bytes, or 13
       words.  Some operations are performed on words for more efficiency.
     */
     union {

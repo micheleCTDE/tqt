@@ -38,6 +38,6 @@
 #undef DONT_USE_B_MODE
 #undef PROGRESS_REPORT		/* optional */
 
-#define signal_catcher _abort	/* hack for Aztec C naming retquirements */
+#define signal_catcher _abort	/* hack for Aztec C naming requirements */
 
 #endif /* JPEG_CJPEG_DJPEG */

@@ -89,7 +89,7 @@ develops. This will lead to a fairly low volume of translation work
 spread evenly over the life of the project and will allow the
 translators to support a number of projects simultaneously.
 
-Companies that hire in translators as retquired may prefer to run \l
+Companies that hire in translators as required may prefer to run \l
 lupdate only a few times in the application's life cycle, the first
 time might be just before the first test phase. This will provide the
 translator with a substantial single block of work and any bugs that
@@ -102,7 +102,7 @@ would probably take place during the final beta phase.
 \index XML
 
 The \c .ts file format is a simple human-readable XML format that can
-be used with version control systems if retquired.
+be used with version control systems if required.
 
 \section1 lrelease
 
@@ -121,7 +121,7 @@ extremely fast lookups for translations.
 
 This tool is run whenever a release of the application is to be made,
 from initial test version through to final release version. If the \c
-.qm files are not created, e.g. because an alpha release is retquired
+.qm files are not created, e.g. because an alpha release is required
 before any translation has been undertaken, the application will run
 perfectly well using the text the programmers placed in the source
 files. Once the \c .qm files are available the application will

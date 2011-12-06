@@ -93,7 +93,7 @@ them using either the <tt>*x</tt> or the <tt>x-&gt;member</tt> notation.
 <p> A guarded pointer will automatically cast to an X*, so you can
 freely mix guarded and unguarded pointers. This means that if you
 have a TQGuardedPtr<TQWidget>, you can pass it to a function that
-retquires a <a href="qwidget.html">TQWidget</a>*. For this reason, it is of little value to
+requires a <a href="qwidget.html">TQWidget</a>*. For this reason, it is of little value to
 declare functions to take a TQGuardedPtr as a parameter; just use
 normal pointers. Use a TQGuardedPtr when you are storing a pointer
 over time.
@@ -139,7 +139,7 @@ there is no referenced object; otherwise returns FALSE.
 
 <p> Cast operator; implements pointer semantics. Because of this
 function you can pass a TQGuardedPtr&lt;X&gt; to a function where an X*
-is retquired.
+is required.
 
 <h3 class=fn>bool <a name="operator!-eq"></a>TQGuardedPtr::operator!= ( const&nbsp;<a href="qguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp;&nbsp;p ) const
 </h3>

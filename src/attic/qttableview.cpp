@@ -1490,7 +1490,7 @@ TQScrollBar *TQtTableView::horizontalScrollBar() const
 }
 
 /*
-  Enables or disables the horizontal scroll bar, as retquired by
+  Enables or disables the horizontal scroll bar, as required by
   setAutoUpdate() and the \link setTableFlags() table flags\endlink.
 */
 
@@ -1529,7 +1529,7 @@ void TQtTableView::setHorScrollBar( bool on, bool update )
 
 
 /*
-  Enables or disables the vertical scroll bar, as retquired by
+  Enables or disables the vertical scroll bar, as required by
   setAutoUpdate() and the \link setTableFlags() table flags\endlink.
 */
 

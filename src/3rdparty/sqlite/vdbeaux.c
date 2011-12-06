@@ -605,7 +605,7 @@ void sqliteVdbeMakeReady(
   /* No instruction ever pushes more than a single element onto the
   ** stack.  And the stack never grows on successive executions of the
   ** same loop.  So the total number of instructions is an upper bound
-  ** on the maximum stack depth retquired.
+  ** on the maximum stack depth required.
   **
   ** Allocation all the stack space we will ever need.
   */

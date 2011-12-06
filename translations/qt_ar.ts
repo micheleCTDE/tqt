@@ -290,7 +290,7 @@
         <translation>RTL</translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; retquires Qt %2, found Qt %3.</source>
+        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
         <translation>البرنامج &apos;%1&apos; يتطلّب Qt %2، تمّ إيجاد Qt %3.</translation>
     </message>
     <message>

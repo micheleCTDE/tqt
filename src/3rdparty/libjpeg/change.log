@@ -71,7 +71,7 @@ Version 6a  7-Feb-96
 
 Library initialization sequence modified to detect version mismatches
 and struct field packing mismatches between library and calling application.
-This change retquires applications to be recompiled, but does not retquire
+This change requires applications to be recompiled, but does not require
 any application source code change.
 
 All routine declarations changed to the style "GLOBAL(type) name ...",

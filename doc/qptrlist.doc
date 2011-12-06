@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -1182,7 +1182,7 @@
     \i \< 0 (negative integer) if \a item1 \< \a item2
     \endlist
 
-    inSort() retquires that compareItems() is implemented as described
+    inSort() requires that compareItems() is implemented as described
     here.
 
     This function should not modify the list because some const

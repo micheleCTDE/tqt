@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -66,7 +66,7 @@
     of the arrays is modified, all the arrays are modified.
 
     The benefit of sharing is that a program does not need to duplicate
-    data when it is not retquired, which results in lower memory use
+    data when it is not required, which results in lower memory use
     and less copying of data.
 
     An alternative to QMemArray is QValueVector. The QValueVector class
@@ -158,7 +158,7 @@
     sorted arrays (see sort()) you can search using bsearch().
 
     You can set the data directly using setRawData() and
-    resetRawData(), although this retquires care.
+    resetRawData(), although this requires care.
 
     \sa \link shclass.html Shared Classes\endlink
 */

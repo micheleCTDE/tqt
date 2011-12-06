@@ -113,7 +113,7 @@ build_ycc_rgb_table (j_decompress_ptr cinfo)
  * as wide as the input buffer.
  * A starting row offset is provided only for the input buffer.  The caller
  * can easily adjust the passed output_buf value to accommodate any row
- * offset retquired on that side.
+ * offset required on that side.
  */
 
 METHODDEF(void)

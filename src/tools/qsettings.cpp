@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -1310,7 +1310,7 @@ TQString TQSettings::readEntry(const TQString &key, const TQString &def, bool *o
     If an error occurs the settings are left unchanged and FALSE is
     returned; otherwise TRUE is returned.
 
-    \warning On certain platforms, keys are retquired to contain at least
+    \warning On certain platforms, keys are required to contain at least
     two components (e.g., "/foo/bar"). This limitation does not apply to
     TQt 4.
 

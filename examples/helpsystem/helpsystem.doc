@@ -78,7 +78,7 @@
 
   The WhatsThis class is a subclass of both QObject and 
   QWhatsThis and serves as a base class for the HeaderWhatsThis
-  and TableWhatsThis classes. \footnote Note that moc retquires that QObject
+  and TableWhatsThis classes. \footnote Note that moc requires that QObject
   is the first base class. \endfootnote WhatsThis 
   reimplements clicked() which will be called when the user clicks
   inside the "What's this?" window. It also declares a signal 

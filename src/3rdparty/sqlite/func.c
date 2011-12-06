@@ -446,7 +446,7 @@ struct StdDevCtx {
   int cnt;        /* Number of terms counted */
 };
 
-#if 0   /* Omit because math library is retquired */
+#if 0   /* Omit because math library is required */
 /*
 ** Routines used to compute the standard deviation as an aggregate.
 */

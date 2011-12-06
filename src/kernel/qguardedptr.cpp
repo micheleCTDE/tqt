@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -89,7 +89,7 @@
     A guarded pointer will automatically cast to an X*, so you can
     freely mix guarded and unguarded pointers. This means that if you
     have a TQGuardedPtr<TQWidget>, you can pass it to a function that
-    retquires a TQWidget*. For this reason, it is of little value to
+    requires a TQWidget*. For this reason, it is of little value to
     declare functions to take a TQGuardedPtr as a parameter; just use
     normal pointers. Use a TQGuardedPtr when you are storing a pointer
     over time.
@@ -188,7 +188,7 @@
 
     Cast operator; implements pointer semantics. Because of this
     function you can pass a TQGuardedPtr\<X\> to a function where an X*
-    is retquired.
+    is required.
 */
 
 

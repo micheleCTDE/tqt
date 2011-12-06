@@ -31,7 +31,7 @@
 ** on Ptr(N+1) and its subpages have values greater than Key(N).  And
 ** so forth.
 **
-** Finding a particular key retquires reading O(log(M)) pages from the 
+** Finding a particular key requires reading O(log(M)) pages from the 
 ** disk where M is the number of entries in the tree.
 **
 ** In this implementation, a single file can hold one or more separate 
@@ -100,7 +100,7 @@ typedef struct FreelistInfo FreelistInfo;
 ** All structures on a database page are aligned to 4-byte boundries.
 ** This routine rounds up a number of bytes to the next multiple of 4.
 **
-** This might need to change for computer architectures that retquire
+** This might need to change for computer architectures that require
 ** and 8-byte alignment boundry for structures.
 */
 #define ROUNDUP(X)  ((X+3) & ~3)

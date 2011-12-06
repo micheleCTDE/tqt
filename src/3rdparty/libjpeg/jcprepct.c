@@ -10,7 +10,7 @@
  * and edge expansion steps.
  *
  * Most of the complexity here is associated with buffering input rows
- * as retquired by the downsampler.  See the comments at the head of
+ * as required by the downsampler.  See the comments at the head of
  * jcsample.c for the downsampler's needs.
  */
 

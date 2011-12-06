@@ -290,7 +290,7 @@
         <translation>QT_LAYOUT_DIRECTION</translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; retquires Qt %2, found Qt %3.</source>
+        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
         <translation>実行可能ファイル「%1」には Qt %2 が必要です。Qt %3 が見つかりました。</translation>
     </message>
     <message>

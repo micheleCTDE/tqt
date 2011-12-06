@@ -8,7 +8,7 @@
    support for reading pkgconfig (.pkg) files
 
    PWD added as an automatic variable to mean the directory
-   the file being parsed is in (this change retquired that the
+   the file being parsed is in (this change required that the
    directory be set to the file being parsed as well, function
    tests that query relative paths will need to be relative the
    file being parsed).

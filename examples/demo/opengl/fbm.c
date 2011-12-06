@@ -67,7 +67,7 @@ double fBm( Vector point, double H, double lacunarity, double octaves,
     if ( init ) {
 	start = 1;
 	srand( time(0) );
-	/* seize retquired memory for exponent_array */
+	/* seize required memory for exponent_array */
 	frequency = 1.0;
 	for (i=0; i<=octaves; i++) {
 	    /* compute weight for each frequency */

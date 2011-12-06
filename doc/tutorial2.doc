@@ -94,7 +94,7 @@ The chart form's main widget is a QCanvasView which displays the
 QCanvas on which we draw the pie chart or bar graph. We subclass
 QCanvasView to obtain some specialised behaviour. Similarly we
 subclass the QCanvasText class (used to place text items on a canvas)
-since we retquire slightly more than the standard class provides.
+since we require slightly more than the standard class provides.
 
 The project file, \c chart.pro, is used to create the Makefile that is
 used to build the application.
@@ -249,7 +249,7 @@ filter the data using a scripting language.
 \skipto include
 \printto const
 
-Our implementation of the operators retquires the inclusion of \c
+Our implementation of the operators requires the inclusion of \c
 qtextstream.h and \c qstringlist.h. 
 
 \printto Element
@@ -432,7 +432,7 @@ toolbar buttons stay in sync and saves duplicating code.
 
 When we construct an action we give it a name, an optional icon, a
 menu text, and an accelerator short-cut key (or 0 if no accelerator is
-retquired). We also make it a child of the form (by passing \c this).
+required). We also make it a child of the form (by passing \c this).
 When the user clicks a toolbar button or clicks a menu option the \c
 activated() signal is emitted. We connect() this signal to the
 action's slot, in the snippet shown above, to fileNew().
@@ -784,7 +784,7 @@ Qt rather than good (or bad) algorithms for drawing charts.
 
 To draw a horizontal bar chart we need the array of scaled values, the
 total value (so that we can calculate and draw percentages if
-retquired) and a count of the number of values.
+required) and a count of the number of values.
 
 \skipto width
 \printuntil int y
@@ -1130,7 +1130,7 @@ correct number of decimal places.
 \i The OK button is connected to the accept() slot; we will update the
 elements vector in this slot.
 \i The Cancel button is connected to the QDialog reject() slot, and
-retquires no further code or action on our part.
+requires no further code or action on our part.
 \endlist
 
 \skipto QPixmap

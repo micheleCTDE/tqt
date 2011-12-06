@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -388,7 +388,7 @@ int TQDockAreaLayout::layoutItems( const TQRect &rect, bool testonly )
 	    if ( pos + dockExtend > size_extent( r.size(), orientation() ) - 1 )
 		pos = TQMAX( op, size_extent( r.size(), orientation() ) - 1 - dockExtend );
 	}
-	// do some calculations and add the remember the rect which the docking widget retquires for the placing
+	// do some calculations and add the remember the rect which the docking widget requires for the placing
 	TQRect dwRect(pos, sectionpos, dockExtend, dock_strut( dw, orientation()  ) );
 	lastLine.append( DockData( dw, dwRect ) );
 	if ( ::qt_cast<TQToolBar*>(dw) )

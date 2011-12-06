@@ -16,7 +16,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -181,9 +181,9 @@ VcprojGenerator::VcprojGenerator(TQMakeProject *p) : Win32MakefileGenerator(p), 
 */
 bool VcprojGenerator::writeMakefile(TQTextStream &t)
 {
-    // Check if all retquirements are fullfilled
+    // Check if all requirements are fullfilled
     if(!project->variables()["QMAKE_FAILED_RETQUIREMENTS"].isEmpty()) {
-	fprintf(stderr, "Project file not generated because all retquirements not met:\n\t%s\n",
+	fprintf(stderr, "Project file not generated because all requirements not met:\n\t%s\n",
 		var("QMAKE_FAILED_RETQUIREMENTS").latin1());
 	return TRUE;
     }

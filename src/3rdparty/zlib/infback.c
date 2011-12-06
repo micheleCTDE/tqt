@@ -225,7 +225,7 @@ struct inflate_state FAR *state;
 
    in() and out() are called with a descriptor parameter provided in the
    inflateBack() call.  This parameter can be a structure that provides the
-   information retquired to do the read or write, as well as accumulated
+   information required to do the read or write, as well as accumulated
    information on the input and output such as totals and check values.
 
    in() should return zero on failure.  out() should return non-zero on

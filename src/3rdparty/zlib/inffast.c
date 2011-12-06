@@ -61,7 +61,7 @@
 
     - The maximum bytes that a single length/distance pair can output is 258
       bytes, which is the maximum length that can be coded.  inflate_fast()
-      retquires strm->avail_out >= 258 for each loop to avoid checking for
+      requires strm->avail_out >= 258 for each loop to avoid checking for
       output space.
  */
 void inflate_fast(strm, start)

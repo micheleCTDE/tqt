@@ -815,7 +815,7 @@ void sqliteParserTrace(FILE *TraceFILE, char *zTracePrompt){
 
 #ifndef NDEBUG
 /* For tracing shifts, the names of all terminals and nonterminals
-** are retquired.  The following table supplies these names */
+** are required.  The following table supplies these names */
 static const char *yyTokenName[] = { 
   "$",             "END_OF_FILE",   "ILLEGAL",       "SPACE",       
   "UNCLOSED_STRING",  "COMMENT",       "FUNCTION",      "COLUMN",      
@@ -876,7 +876,7 @@ static const char *yyTokenName[] = {
 #endif /* NDEBUG */
 
 #ifndef NDEBUG
-/* For tracing reduce actions, the names of all rules are retquired.
+/* For tracing reduce actions, the names of all rules are required.
 */
 static const char *yyRuleName[] = {
  /*   0 */ "input ::= cmdlist",

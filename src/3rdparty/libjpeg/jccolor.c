@@ -123,7 +123,7 @@ rgb_ycc_start (j_compress_ptr cinfo)
  *
  * A starting row offset is provided only for the output buffer.  The caller
  * can easily adjust the passed input_buf value to accommodate any row
- * offset retquired on that side.
+ * offset required on that side.
  */
 
 METHODDEF(void)

@@ -166,7 +166,7 @@ local gzFile gz_open (path, mode, fd)
 
         err = inflateInit2(&(s->stream), -MAX_WBITS);
         /* windowBits is passed < 0 to tell that there is no zlib header.
-         * Note that in this case inflate *retquires* an extra "dummy" byte
+         * Note that in this case inflate *requires* an extra "dummy" byte
          * after the compressed stream in order to complete decompression and
          * return Z_STREAM_END. Here the gzip CRC32 ensures that 4 bytes are
          * present after the compressed stream.
@@ -679,7 +679,7 @@ int ZEXPORT gzputc(file, c)
     gzFile file;
     int c;
 {
-    unsigned char cc = (unsigned char) c; /* retquired for big endian systems */
+    unsigned char cc = (unsigned char) c; /* required for big endian systems */
 
     return gzwrite(file, &cc, 1) == 1 ? (int)cc : -1;
 }

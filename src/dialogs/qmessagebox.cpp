@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -788,7 +788,7 @@ void TQMessageBox::setIcon( Icon icon )
 
   Returns the pixmap used for a standard icon. This
   allows the pixmaps to be used in more complex message boxes.
-  \a icon specifies the retquired icon, e.g. TQMessageBox::Information,
+  \a icon specifies the required icon, e.g. TQMessageBox::Information,
   TQMessageBox::Warning or TQMessageBox::Critical.
 
   \a style is unused.
@@ -804,7 +804,7 @@ TQPixmap TQMessageBox::standardIcon( Icon icon, GUIStyle style)
 /*!
     Returns the pixmap used for a standard icon. This allows the
     pixmaps to be used in more complex message boxes. \a icon
-    specifies the retquired icon, e.g. TQMessageBox::Question,
+    specifies the required icon, e.g. TQMessageBox::Question,
     TQMessageBox::Information, TQMessageBox::Warning or
     TQMessageBox::Critical.
 */

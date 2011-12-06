@@ -509,7 +509,7 @@ void GLLandscape::averageNormals()
 						 normals[i-1][k-1].l[t] +
 						 normals[i-1][k].l[t] )/6.0;
 	    } else {
-		// Vertices that are on the edge of the height field retquire
+		// Vertices that are on the edge of the height field require
 		// special attention..
 		if ( i == 0 && k == 0 ) {
 		    for ( int t = 0; t < 3; t++ )

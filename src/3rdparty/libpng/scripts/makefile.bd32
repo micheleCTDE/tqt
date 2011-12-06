@@ -5,7 +5,7 @@
 # $(ZLIBDIR) directory.
 
 # The object files here are compiled with the "stdcall" calling convention.
-# This DLL retquires zlib32bd.lib to be compiled in the same way.
+# This DLL requires zlib32bd.lib to be compiled in the same way.
 
 # Note that png32bd.dll exports the zlib functions adler32, crc32 and
 # the deflate... and inflate... functions. It does not export the

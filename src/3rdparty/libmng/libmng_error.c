@@ -75,7 +75,7 @@
     {MNG_NOERROR,          "No error"},
     {MNG_OUTOFMEMORY,      "Out of memory"},
     {MNG_INVALIDHANDLE,    "The handle is invalid"},
-    {MNG_NOCALLBACK,       "A retquired callback is not defined"},
+    {MNG_NOCALLBACK,       "A required callback is not defined"},
     {MNG_UNEXPECTEDEOF,    "Encountered unexpected end-of-file"},
     {MNG_ZLIBERROR,        "zlib encountered an error"},
     {MNG_JPEGERROR,        "ijgsrc6b encountered an error"},

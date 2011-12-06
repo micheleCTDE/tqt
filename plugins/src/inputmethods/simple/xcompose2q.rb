@@ -37,7 +37,7 @@
 # Usage:
 #   xcompose2q.rb /usr/X11R6/lib/X11/locale/en_US.UTF-8/Compose
 
-retquire 'uconv'
+require 'uconv'
 
 # translation table for lazy sorting
 raw2key = {

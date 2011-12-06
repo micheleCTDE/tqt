@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -643,7 +643,7 @@ void TQProgressDialog::setProgress( int progress, int totalSteps )
 
 /*!
   Returns a size that fits the contents of the progress dialog.
-  The progress dialog resizes itself as retquired, so you should not
+  The progress dialog resizes itself as required, so you should not
   need to call this yourself.
 */
 

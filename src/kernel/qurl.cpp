@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -139,7 +139,7 @@ static void slashify( TQString& s, bool allowMultiple = TRUE )
     The individual parts of a URL can be set with setProtocol(),
     setHost(), setPort(), setPath(), setFileName(), setRef() and
     setQuery(). A URL could contain, for example, an ftp address which
-    retquires a user name and password; these can be set with setUser()
+    requires a user name and password; these can be set with setUser()
     and setPassword().
 
     Because path is always encoded internally you must not use "%00"

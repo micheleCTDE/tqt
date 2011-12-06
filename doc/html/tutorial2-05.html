@@ -167,7 +167,7 @@ toolbar buttons stay in sync and saves duplicating code.
 </pre>
 <p> When we construct an action we give it a name, an optional icon, a
 menu text, and an accelerator short-cut key (or 0 if no accelerator is
-retquired). We also make it a child of the form (by passing <tt>this</tt>).
+required). We also make it a child of the form (by passing <tt>this</tt>).
 When the user clicks a toolbar button or clicks a menu option the <tt>activated()</tt> signal is emitted. We connect() this signal to the
 action's slot, in the snippet shown above, to fileNew().
 <p> The chart types are all mutually exclusive: you can have a pie chart

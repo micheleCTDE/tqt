@@ -900,7 +900,7 @@ READ_CHUNK (read_idat)
                                        /* can only be empty in BASI-block! */
   if ((iRawlen == 0) && (!pData->bHasBASI))
     MNG_ERROR (pData, MNG_INVALIDLENGTH)
-                                       /* indexed-color retquires PLTE */
+                                       /* indexed-color requires PLTE */
   if ((pData->bHasIHDR) && (pData->iColortype == 3) && (!pData->bHasPLTE))
     MNG_ERROR (pData, MNG_PLTEMISSING)
 
@@ -959,7 +959,7 @@ READ_CHUNK (read_iend)
   if ((!pData->bHasIHDR) && (!pData->bHasBASI) && (!pData->bHasDHDR))
 #endif
     MNG_ERROR (pData, MNG_SETQUENCEERROR)
-                                       /* IHDR-block retquires IDAT */
+                                       /* IHDR-block requires IDAT */
   if ((pData->bHasIHDR) && (!pData->bHasIDAT))
     MNG_ERROR (pData, MNG_IDATMISSING)
 
@@ -3958,7 +3958,7 @@ READ_CHUNK (read_fram)
 
     if (iRemain)
     {
-      iRequired = 4;                   /* calculate and check retquired remaining length */
+      iRequired = 4;                   /* calculate and check required remaining length */
 
       if (*(pTemp+1)) { iRequired += 4; }
       if (*(pTemp+2)) { iRequired += 4; }
@@ -6620,7 +6620,7 @@ WRITE_CHUNK (write_iccp)
     {
       pRawdata = pData->pWritebuf+8;   /* init output buffer & size */
       iRawlen  = pICCP->iNamesize + 2 + iReallen;
-                                       /* retquires large buffer ? */
+                                       /* requires large buffer ? */
       if (iRawlen > pData->iWritebufsize)
         MNG_ALLOC (pData, pRawdata, iRawlen)
 
@@ -6675,7 +6675,7 @@ WRITE_CHUNK (write_text)
 
   pRawdata = pData->pWritebuf+8;       /* init output buffer & size */
   iRawlen  = pTEXT->iKeywordsize + 1 + pTEXT->iTextsize;
-                                       /* retquires large buffer ? */
+                                       /* requires large buffer ? */
   if (iRawlen > pData->iWritebufsize)
     MNG_ALLOC (pData, pRawdata, iRawlen)
 
@@ -6732,7 +6732,7 @@ WRITE_CHUNK (write_ztxt)
   {
     pRawdata = pData->pWritebuf+8;     /* init output buffer & size */
     iRawlen  = pZTXT->iKeywordsize + 2 + iReallen;
-                                       /* retquires large buffer ? */
+                                       /* requires large buffer ? */
     if (iRawlen > pData->iWritebufsize)
       MNG_ALLOC (pData, pRawdata, iRawlen)
 
@@ -6804,7 +6804,7 @@ WRITE_CHUNK (write_itxt)
       iRawlen = iRawlen + iReallen;
     else
       iRawlen = iRawlen + pITXT->iTextsize;
-                                       /* retquires large buffer ? */
+                                       /* requires large buffer ? */
     if (iRawlen > pData->iWritebufsize)
       MNG_ALLOC (pData, pRawdata, iRawlen)
 
@@ -7090,7 +7090,7 @@ WRITE_CHUNK (write_splt)
   pRawdata    = pData->pWritebuf+8;    /* init output buffer & size */
   iEntrieslen = ((pSPLT->iSampledepth >> 3) * 4 + 2) * pSPLT->iEntrycount;
   iRawlen     = pSPLT->iNamesize + 2 + iEntrieslen;
-                                       /* retquires large buffer ? */
+                                       /* requires large buffer ? */
   if (iRawlen > pData->iWritebufsize)
     MNG_ALLOC (pData, pRawdata, iRawlen)
 
@@ -7551,7 +7551,7 @@ WRITE_CHUNK (write_past)
 
   pRawdata = pData->pWritebuf+8;       /* init output buffer & size */
   iRawlen  = 11 + (30 * pPAST->iCount);
-                                       /* retquires large buffer ? */
+                                       /* requires large buffer ? */
   if (iRawlen > pData->iWritebufsize)
     MNG_ALLOC (pData, pRawdata, iRawlen)
                                        /* fill the output buffer */

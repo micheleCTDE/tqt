@@ -5,7 +5,7 @@
  * This file is part of the Independent JPEG Group's software.
  * For conditions of distribution and use, see the accompanying README file.
  *
- * This file documents the configuration options that are retquired to
+ * This file documents the configuration options that are required to
  * customize the JPEG software for a particular system.
  *
  * The actual configuration options for a particular installation are stored

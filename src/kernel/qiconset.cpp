@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -220,7 +220,7 @@ TQIconSetIcon *TQIconSetPrivate::icon( const TQIconSet *iconSet,
   particular action.
 
   The simplest use of TQIconSet is to create one from a TQPixmap and then
-  use it, allowing TQt to work out all the retquired icon styles and
+  use it, allowing TQt to work out all the required icon styles and
   sizes. For example:
 
   \code
@@ -316,7 +316,7 @@ TQIconSetIcon *TQIconSetPrivate::icon( const TQIconSet *iconSet,
 
   If a Small pixmap is not set by TQIconSet::setPixmap(), the Large
   pixmap will be automatically scaled down to the size of a small pixmap
-  to generate the Small pixmap when retquired.  Similarly, a Small pixmap
+  to generate the Small pixmap when required.  Similarly, a Small pixmap
   will be automatically scaled up to generate a Large pixmap. The
   preferred sizes for large/small generated icons can be set using
   setIconSize().

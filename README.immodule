@@ -99,7 +99,7 @@ immodule for Qt
 
   - set "iiimqcf" that has its own input method switching framework as
     default, and disable input method selection menu in the context
-    menu. Such configuration is retquired by some system integrators to
+    menu. Such configuration is required by some system integrators to
     provide unified user interface for global input method switching
     over the desktop
 

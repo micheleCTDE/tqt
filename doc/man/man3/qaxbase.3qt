@@ -263,7 +263,7 @@ If you reimplement this function you must also reimplement the destructor to cal
 .SH "QString QAxBase::control () const"
 Returns the name of the COM object wrapped by this QAxBase object. See the "control" property for details.
 .SH "void QAxBase::disableClassInfo ()"
-Disables the class info generation for this ActiveX container. If you don't retquire any class information about the ActiveX control use this function to speed up the meta object generation.
+Disables the class info generation for this ActiveX container. If you don't require any class information about the ActiveX control use this function to speed up the meta object generation.
 .PP
 Note that this function must be called immediately after construction of the object (without passing an object identifier), and before calling QAxWidget->setControl().
 .SH "void QAxBase::disableEventSink ()"

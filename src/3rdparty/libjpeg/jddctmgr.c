@@ -67,7 +67,7 @@ typedef union {
 } multiplier_table;
 
 
-/* The current scaled-IDCT routines retquire ISLOW-style multiplier tables,
+/* The current scaled-IDCT routines require ISLOW-style multiplier tables,
  * so be sure to compile that code if either ISLOW or SCALING is requested.
  */
 #ifdef DCT_ISLOW_SUPPORTED

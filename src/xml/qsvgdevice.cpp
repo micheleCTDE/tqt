@@ -16,7 +16,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -1378,7 +1378,7 @@ void TQSvgDevice::drawPath( const TQString &data )
 	    }
 	}
 
-	// read in the retquired number of arguments
+	// read in the required number of arguments
 	const int maxArgs = 7;
 	double arg[ maxArgs ];
 	int numArgs = cmdArgs[ cmd ];

@@ -378,7 +378,7 @@ maintainer-clean-am:  maintainer-clean-libLTLIBRARIES \
 		maintainer-clean-tags maintainer-clean-generic \
 		distclean-am
 	@echo "This command is intended for maintainers to use;"
-	@echo "it deletes files that may retquire special tools to rebuild."
+	@echo "it deletes files that may require special tools to rebuild."
 
 maintainer-clean: maintainer-clean-am
 	-rm -f config.status

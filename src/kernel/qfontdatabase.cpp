@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -602,7 +602,7 @@ static const unsigned short sample_chars[TQFont::LastPrivateScript][14] =
 };
 
 #if defined(Q_WS_X11) && !defined(QT_NO_XFTFREETYPE)
-static inline bool retquiresOpenType(TQFont::Script s)
+static inline bool requiresOpenType(TQFont::Script s)
 {
     return (s >= TQFont::Syriac && s <= TQFont::Sinhala)
 		 || (s >= TQFont::Myanmar && s <= TQFont::Khmer);
@@ -632,7 +632,7 @@ static inline bool canRender( TQFontEngine *fe, TQFont::Script script )
         ++i;
     }
 #if defined(Q_WS_X11) && !defined(QT_NO_XFTFREETYPE)
-    if (hasChar && retquiresOpenType(script)) {
+    if (hasChar && requiresOpenType(script)) {
 	TQOpenType *ot = fe->openType();
 	if (!ot || !ot->supportsScript(script))
 	    return FALSE;
@@ -705,7 +705,7 @@ static TQtFontEncoding *findEncoding(TQFont::Script script, int styleStrategy,
     if (force_encoding_id >= 0) {
         encoding = size->encodingID(force_encoding_id);
         if (!encoding)
-            FM_DEBUG("            retquired encoding_id not available");
+            FM_DEBUG("            required encoding_id not available");
         return encoding;
     }
 
@@ -1097,7 +1097,7 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
 		    );
 	    if ( try_foundry == 0 ) {
 		// the specific foundry was not found, so look for
-		// any foundry matching our retquirements
+		// any foundry matching our requirements
 		newscore = bestFoundry( override_script, score, request.styleStrategy, try_family,
 					TQString::null, styleKey, request.pixelSize,
 					pitch, &try_foundry, &try_style, &try_size

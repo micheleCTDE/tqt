@@ -176,7 +176,7 @@ void sqliteDetach(Parse *pParse, Token *pDbname){
 ** Initialize a DbFixer structure.  This routine must be called prior
 ** to passing the structure to one of the sqliteFixAAAA() routines below.
 **
-** The return value indicates whether or not fixation is retquired.  TRUE
+** The return value indicates whether or not fixation is required.  TRUE
 ** means we do need to fix the database references, FALSE means we do not.
 */
 int sqliteFixInit(

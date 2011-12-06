@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -592,7 +592,7 @@ void write_jpeg_image(TQImageIO* iio)
 void qInitJpegIO()
 {
     // Not much to go on - just 3 bytes: 0xFF, M_SOI, 0xFF
-    // Even the third is not strictly specified as retquired.
+    // Even the third is not strictly specified as required.
     TQImageIO::defineIOHandler("JPEG", "^\377\330\377", 0, read_jpeg_image, write_jpeg_image);
 }
 

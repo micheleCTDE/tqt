@@ -22,7 +22,7 @@
  * and then cleaned up by hand.  See http://hermes.terminal.at/intel2gas/ .
  *
  * NOTE:  A sufficiently recent version of GNU as (or as.exe under DOS/Windows)
- *        is retquired to assemble the newer MMX instructions such as movq.
+ *        is required to assemble the newer MMX instructions such as movq.
  *        For djgpp, see
  *
  *           ftp://ftp.simtel.net/pub/simtelnet/gnu/djgpp/v2gnu/bnu281b.zip
@@ -81,7 +81,7 @@
  *  - Brennan's Guide notwithstanding, gcc under Linux does *not*
  *     want globals prefixed by underscores when referencing them--
  *     i.e., if the variable is const4, then refer to it as const4,
- *     not _const4.  This seems to be a djgpp-specific retquirement.
+ *     not _const4.  This seems to be a djgpp-specific requirement.
  *     Also, such variables apparently *must* be declared outside
  *     of functions; neither static nor automatic variables work if
  *     defined within the scope of a single function, but both

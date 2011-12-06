@@ -166,7 +166,7 @@ mng_retcode read_databuffer (mng_datap    pData,
       }
       else
       {
-        if (iTemp < iRemain)           /* suspension retquired ? */
+        if (iTemp < iRemain)           /* suspension required ? */
         {
           pData->pReadbufnext = pData->pReadbufnext + iTemp;
           pData->bSuspended   = MNG_TRUE;
@@ -216,7 +216,7 @@ mng_retcode read_databuffer (mng_datap    pData,
           pData->iSuspendbufleft = 0;
         }
         else
-        {                              /* suspension retquired ? */
+        {                              /* suspension required ? */
           if ((iSize > pData->iSuspendbufleft) && (iTemp < MNG_SUSPENDRETQUESTSIZE))
             pData->bSuspended = MNG_TRUE;
 
@@ -240,7 +240,7 @@ mng_retcode read_databuffer (mng_datap    pData,
   {
     if (!pData->fReaddata (((mng_handle)pData), (mng_ptr)pBuf, iSize, iRead))
     {
-      if (*iRead == 0)                 /* suspension retquired ? */
+      if (*iRead == 0)                 /* suspension required ? */
         pData->bSuspended = MNG_TRUE;
       else
         MNG_ERROR (pData, MNG_APPIOERROR);

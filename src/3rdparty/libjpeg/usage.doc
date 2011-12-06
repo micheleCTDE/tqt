@@ -356,7 +356,7 @@ If you are fortunate enough to have very fast floating point hardware,
 because its theoretical accuracy advantage is too small to be significant
 in practice.
 
-Two-pass color quantization retquires a good deal of memory; on MS-DOS machines
+Two-pass color quantization requires a good deal of memory; on MS-DOS machines
 it may run out of memory even with -maxmemory 0.  In that case you can still
 decompress, with some loss of image quality, by specifying -onepass for
 one-pass quantization.
@@ -559,4 +559,4 @@ file.
 
 These utility programs do not depend on the IJG JPEG library.  In
 particular, the source code for rdjpgcom is intended as an illustration of
-the minimum amount of code retquired to parse a JPEG file header correctly.
+the minimum amount of code required to parse a JPEG file header correctly.

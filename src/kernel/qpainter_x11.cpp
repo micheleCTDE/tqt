@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -100,7 +100,7 @@ void qt_erase_region( TQWidget* w, const TQRegion& region)
         if ( unclipped )
             ((TQWFlagWidget*)w)->clearWFlags( TQt::WPaintUnclipped );
         TQPainter p( w );
-        p.setClipRegion( region ); // automatically includes paintEventDevice if retquired
+        p.setClipRegion( region ); // automatically includes paintEventDevice if required
         if ( w->backgroundPixmap() )
             p.drawTiledPixmap( 0, 0, w->width(), w->height(),
                                *w->backgroundPixmap(), ox, oy );

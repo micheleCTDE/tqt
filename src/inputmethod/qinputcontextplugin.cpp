@@ -82,7 +82,7 @@
     \fn TQInputContext* TQInputContextPlugin::create( const TQString& key )
 
     Creates and returns a TQInputContext instance for the input context key \a key.
-    The input context key is usually the class name of the retquired input method.
+    The input context key is usually the class name of the required input method.
 
     \sa keys()
 */

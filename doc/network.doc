@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -355,7 +355,7 @@ change the state of the \c QNetworkOperation during processing. You
 can also get and set \c QNetworkOperation arguments as the operation
 progresses.
 
-It may occur that the network protocol you implement only retquires a
+It may occur that the network protocol you implement only requires a
 subset of these operations. In such cases, simply reimplement the
 operations which are supported by the protocol. Additionally you must
 specify which operations you support. This is achieved by

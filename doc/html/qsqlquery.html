@@ -138,13 +138,13 @@ by name. (The <a href="qsqlcursor.html">TQSqlCursor</a> class provides a higher-
 with field access by name and automatic SQL generation.)
 <p> TQSqlQuery supports prepared query execution and the binding of
 parameter values to placeholders. Some databases don't support
-these features, so for them TQt emulates the retquired
+these features, so for them TQt emulates the required
 functionality. For example, the Oracle and ODBC drivers have
 proper prepared query support, and TQt makes use of it; but for
 databases that don't have this support, TQt implements the feature
 itself, e.g. by replacing placeholders with actual values when a
 query is executed. The exception is positional binding using named
-placeholders, which retquires that the database supports prepared
+placeholders, which requires that the database supports prepared
 queries.
 <p> Oracle databases identify placeholders by using a colon-name
 syntax, e.g <tt>:name</tt>. ODBC simply uses <tt>?</tt> characters. TQt

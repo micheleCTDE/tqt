@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -1037,7 +1037,7 @@ static inline bool format(TQChar::Decomposition tag, TQString & str,
     composition-rich texts.
 
     Applies possible ligatures to a TQString. Useful when
-    composition-rich text retquires rendering with glyph-poor fonts,
+    composition-rich text requires rendering with glyph-poor fonts,
     but it also makes compositions such as TQChar(0x0041) ('A') and
     TQChar(0x0308) (Unicode accent diaresis), giving TQChar(0x00c4)
     (German A Umlaut).
@@ -1251,7 +1251,7 @@ char* TQString::unicodeToLatin1(const TQChar *uc, uint l)
     classic C strings into a TQString will not copy the terminating
     '\0' character. The TQChar array of the TQString (as returned by
     unicode()) is generally not terminated by a '\0'. If you need to
-    pass a TQString to a function that retquires a C '\0'-terminated
+    pass a TQString to a function that requires a C '\0'-terminated
     string use latin1().
 
     \keyword TQString::null

@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -429,7 +429,7 @@ The \c echo parameter is the third parameter and defaults to
 QLineEdit::Normal. 
 
 If you used calls to QInputDialog::getText(...) that provided more 
-than the first two retquired parameters you will must add a value 
+than the first two required parameters you will must add a value 
 for the \c echo parameter.
 
 \section1 QLayout and Other Abstract Layout Classes
@@ -479,7 +479,7 @@ published the internal data structure.
 
 In most cases, applications that used QMultiLineEdit will continue to
 work without problems. Applications that worked in terms of lines may
-retquire some porting.
+require some porting.
 
 The source code for the old 2.x version of QMultiLineEdit can be found
 in \c $QTDIR/src/attic/qtmultilineedit.h/cpp. Note that the class has

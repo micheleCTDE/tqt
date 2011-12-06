@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -2109,7 +2109,7 @@ void TQTextDocument::setRichTextMarginsInternal( TQPtrList< TQPtrVector<TQStyleS
 	}
 	stylesPar->ldepth = numLists;
 	if ( stylesPar->next() && nextStyle ) {
-	    // also set the depth of the next paragraph, retquired for the margin calculation
+	    // also set the depth of the next paragraph, required for the margin calculation
 	    numLists = 0;
 	    for ( i = 0; i < (int)nextStyle->size(); ++i ) {
 		if ( (*nextStyle)[ i ]->displayMode() == TQStyleSheetItem::DisplayBlock
@@ -4274,7 +4274,7 @@ void TQTextParagraph::move( int &dy )
     if ( p )
 	p->lastInFrame = TRUE;
 
-    // do page breaks if retquired
+    // do page breaks if required
     if ( hasdoc && document()->isPageBreakEnabled() ) {
 	int shift;
 	if ( ( shift = document()->formatter()->formatVertically(  document(), this ) ) ) {
@@ -4364,7 +4364,7 @@ void TQTextParagraph::format( int start, bool doMove )
 	}
     }
 
-    // do page breaks if retquired
+    // do page breaks if required
     if ( hasdoc && document()->isPageBreakEnabled() ) {
         int shift = document()->formatter()->formatVertically( document(), this );
         if ( shift && !formattedAgain ) {

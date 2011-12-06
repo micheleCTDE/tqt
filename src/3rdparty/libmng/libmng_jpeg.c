@@ -596,7 +596,7 @@ mng_retcode mngjpeg_decompressdata (mng_datap  pData,
         {
           pData->bJPEGscanstarted = MNG_TRUE;
 
-          /* adjust output decompression parameters if retquired */
+          /* adjust output decompression parameters if required */
           /* nop */
 
           /* start a new output pass */
@@ -932,7 +932,7 @@ mng_retcode mngjpeg_decompressdata2 (mng_datap  pData,
         {
           pData->bJPEGscanstarted2 = MNG_TRUE;
 
-          /* adjust output decompression parameters if retquired */
+          /* adjust output decompression parameters if required */
           /* nop */
 
           /* start a new output pass */

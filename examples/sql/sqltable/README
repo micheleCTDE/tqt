@@ -1,4 +1,4 @@
-This SQL table example retquires a connection to a SQL database.
+This SQL table example requires a connection to a SQL database.
 Modify main.cpp to connect to your specific database.  
 
 This example program expects a table called 'simpletable' to exist in

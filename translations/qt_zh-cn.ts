@@ -290,7 +290,7 @@
         <translation></translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; retquires Qt %2, found Qt %3.</source>
+        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
         <translation>可执行文件"%1"需要 Qt %2 建立 Qt %3。</translation>
     </message>
     <message>

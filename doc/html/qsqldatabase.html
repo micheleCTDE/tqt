@@ -562,7 +562,7 @@ database client used:
 <li> connect_timeout
 <li> options
 <li> tty
-<li> retquiressl
+<li> requiressl
 <li> service
 </ul>
 <tr bgcolor="#a2c511"> <th valign="top">DB2 <th valign="top">OCI <th valign="top">TDS
@@ -588,7 +588,7 @@ database client used:
     }
     ...
     // PostgreSQL connection
-    db-&gt;setConnectOptions( "retquiressl=1" ); // enable PostgreSQL SSL connections
+    db-&gt;setConnectOptions( "requiressl=1" ); // enable PostgreSQL SSL connections
     if ( !db-&gt;open() ) {
         db-&gt;setConnectOptions(); // clear options
         ...
@@ -627,7 +627,7 @@ entry in the ODBC manager:
     ...
     </pre>
  
-("FIL" is the retquired spelling in Microsoft's API.)
+("FIL" is the required spelling in Microsoft's API.)
 <p> There is no default value.
 
 <p>Set this property's value with <a href="#setDatabaseName">setDatabaseName</a>() and get this property's value with <a href="#databaseName">databaseName</a>().

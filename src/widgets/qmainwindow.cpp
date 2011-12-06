@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -668,7 +668,7 @@ void TQHideToolTip::maybeTip( const TQPoint &pos )
     dock window on the pop up dock window menu. This menu lists the
     names of every dock window; visible dock windows have a tick
     beside their names. The dock window menu is created automatically
-    as retquired by createDockWindowMenu(). Since it may not always be
+    as required by createDockWindowMenu(). Since it may not always be
     appropriate for a dock window to appear on this menu the
     setAppropriate() function is used to inform the main window
     whether or not the dock window menu should include a particular

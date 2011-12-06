@@ -13,7 +13,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -77,7 +77,7 @@
 #include <qsplitter.h>
 
 // FormWindow should be able to work to some limited degree
-// (existance, loading) without a MainWindow. Functions which retquire
+// (existance, loading) without a MainWindow. Functions which require
 // a MainWindow in theory should never be called if no MainWindow
 // exists. These macros are used to let us know if that happens anyway
 // and to ensure that we don't crash

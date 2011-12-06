@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -159,7 +159,7 @@ static TQCleanupHandler<TQGLFormat> qgl_cleanup_format;
     if ( !w->format().stereo() ) {
 	// ok, goggles off
 	if ( !w->format().hasOverlay() ) {
-	    qFatal( "Cool hardware retquired" );
+	    qFatal( "Cool hardware required" );
 	}
     }
     \endcode
@@ -1663,7 +1663,7 @@ void TQGLWidget::updateGL()
     paintGL() or resizeGL(), and then once whenever the widget has
     been assigned a new TQGLContext. Reimplement it in a subclass.
 
-    This function should set up any retquired OpenGL context rendering
+    This function should set up any required OpenGL context rendering
     flags, defining display lists, etc.
 
     There is no need to call makeCurrent() because this has already
@@ -1712,7 +1712,7 @@ void TQGLWidget::resizeGL( int, int )
     is called once before the first call to paintOverlayGL() or
     resizeOverlayGL(). Reimplement it in a subclass.
 
-    This function should set up any retquired OpenGL context rendering
+    This function should set up any required OpenGL context rendering
     flags, defining display lists, etc. for the overlay context.
 
     There is no need to call makeOverlayCurrent() because this has
@@ -2294,7 +2294,7 @@ it will include the TQt OpenGL module in the TQt library. (If your
 OpenGL headers or libraries are placed in a non-standard directory,
 you may need to change the QMAKE_INCDIR_OPENGL and/or
 QMAKE_LIBDIR_OPENGL in the config file for your system). Some
-configurations retquire threading to be enabled for OpenGL, so if
+configurations require threading to be enabled for OpenGL, so if
 OpenGL is not detected, try \c{configure -thread}.
 
 When you install TQt for Windows, the TQt OpenGL module is always
@@ -2302,7 +2302,7 @@ included.
 
 The TQt OpenGL module is not licensed for use with the TQt Professional
 Edition. Consider upgrading to the TQt Enterprise Edition if you
-retquire OpenGL support.
+require OpenGL support.
 
 Note about using Mesa on X11: Mesa versions earlier than 3.1 would use
 the name "MesaGL" and "MesaGLU" for the libraries, instead of "GL" and

@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -59,7 +59,7 @@
   \endlist
 
   It might sometimes be practical to have direct access to the list nodes
-  in a TQPtrList, but it is seldom retquired.
+  in a TQPtrList, but it is seldom required.
 
   Be very careful if you want to access the list nodes. The heap can
   easily get corrupted if you make a mistake.

@@ -16,7 +16,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -3995,7 +3995,7 @@ static Q_LLONG qstrtoll(const char *nptr, const char **endptr, register int base
  *
  * Modifications:
  *
- *        1. We only retquire IEEE, IBM, or VAX double-precision
+ *        1. We only require IEEE, IBM, or VAX double-precision
  *                arithmetic (not IEEE double-extended).
  *        2. We get by with floating-point arithmetic in a case that
  *                Clinger missed -- when we're computing d * 10^n

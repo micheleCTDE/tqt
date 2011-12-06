@@ -516,7 +516,7 @@ options
 .TP
 tty
 .TP
-retquiressl
+requiressl
 .TP
 service DB2 OCI TDS
 .TP
@@ -551,7 +551,7 @@ Example of usage:
 .br
     // PostgreSQL connection
 .br
-    db->setConnectOptions( "retquiressl=1" ); // enable PostgreSQL SSL connections
+    db->setConnectOptions( "requiressl=1" ); // enable PostgreSQL SSL connections
 .br
     if ( !db->open() ) {
 .br
@@ -606,7 +606,7 @@ For the QODBC3 driver it can either be a DSN, a DSN filename (the file must have
     ...
 .br
 .fi
-("FIL" is the retquired spelling in Microsoft's API.)
+("FIL" is the required spelling in Microsoft's API.)
 .PP
 There is no default value.
 .PP

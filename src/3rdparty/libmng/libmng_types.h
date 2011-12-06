@@ -209,7 +209,7 @@
 /* *                                                                        * */
 /* ************************************************************************** */
 
-/* TODO: this may retquire some elaboration for other platforms;
+/* TODO: this may require some elaboration for other platforms;
    only works with BCB for now */
 
 #ifndef MNG_DLL

@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -79,7 +79,7 @@
     \fn TQStyle* TQStylePlugin::create( const TQString& key )
 
     Creates and returns a TQStyle object for the style key \a key. The
-    style key is usually the class name of the retquired style.
+    style key is usually the class name of the required style.
 
     \sa keys()
 */

@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -114,7 +114,7 @@
   <li> \< 0 (negative integer) if \a d1 \< \a d2
   </ul>
 
-  The TQPtrVector::sort() and TQPtrVector::bsearch() functions retquire that
+  The TQPtrVector::sort() and TQPtrVector::bsearch() functions require that
   compareItems() is implemented as described here.
 
   This function should not modify the vector because some const

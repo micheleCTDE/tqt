@@ -7,7 +7,7 @@
 ** below to "#define QT_BUILTIN_GIF_READER 0".
 **
 ** WARNING:
-**      A separate license from Unisys may be retquired to use the gif
+**      A separate license from Unisys may be required to use the gif
 **      reader. See http://www.unisys.com/about__unisys/lzw/
 **      for information from Unisys
 **
@@ -25,7 +25,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:

@@ -46,7 +46,7 @@
 
 #define QT_NO_SEMIMODAL
 
-/* #define QT_NO_STYLE //will retquire substantial work... */
+/* #define QT_NO_STYLE //will require substantial work... */
 
 #define QT_NO_EFFECTS
 #define QT_NO_COP

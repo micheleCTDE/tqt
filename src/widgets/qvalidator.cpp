@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -64,7 +64,7 @@
     \c Invalid, \c Intermediate or \c Acceptable depending on whether
     its argument is valid (for the subclass's definition of valid).
 
-    These three states retquire some explanation. An \c Invalid string
+    These three states require some explanation. An \c Invalid string
     is \e clearly invalid. \c Intermediate is less obvious: the
     concept of validity is slippery when the string is incomplete
     (still being edited). TQValidator defines \c Intermediate as the

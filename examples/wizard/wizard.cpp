@@ -72,7 +72,7 @@ void Wizard::setupPage2()
     info->setText( "\n"
                    "Enter your personal\n"
                    "data here.\n\n"
-                   "The retquired fields are\n"
+                   "The required fields are\n"
                    "First Name, Last Name \n"
                    "and E-Mail.\n" );
     info->setMaximumWidth( info->sizeHint().width() );

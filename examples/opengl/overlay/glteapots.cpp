@@ -57,7 +57,7 @@
 /*!
   Create a GLTeapots widget.
 
-  Specifies the following frame buffer retquirements to the TQGLWidget
+  Specifies the following frame buffer requirements to the TQGLWidget
   constructor:
   <ul>
   <li> HasOverlay - we want an overlay context to draw the rubber-band in

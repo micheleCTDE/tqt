@@ -75,7 +75,7 @@ if [ "$XCURSOR" = "yes" ]; then
     elif [ "$XCURSOR_MAJOR" != "1" ]; then
         XCURSOR=no
 	[ "$VERBOSE" = "yes" ] && \
-	    echo "  Found Xcursor version $XCURSOR_MAJOR.$XCURSOR_MINOR, version 1.0 or higher retquired."
+	    echo "  Found Xcursor version $XCURSOR_MAJOR.$XCURSOR_MINOR, version 1.0 or higher required."
     else
 	[ "$VERBOSE" = "yes" ] && \
 	    echo "  Found Xcursor version $XCURSOR_MAJOR.$XCURSOR_MINOR"	

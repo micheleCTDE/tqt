@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -1750,7 +1750,7 @@ int TQHttp::request( const TQHttpRequestHeader &header, const TQByteArray &data,
     For the requests issued with get(), post() and head(), TQHttp sets
     the connection to be keep-alive. You can also do this using the
     header you pass to the request() function. TQHttp only closes the
-    connection to the HTTP server if the response header retquires it
+    connection to the HTTP server if the response header requires it
     to do so.
 
     The function does not block and returns immediately. The request

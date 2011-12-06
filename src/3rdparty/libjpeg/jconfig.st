@@ -33,7 +33,7 @@
 
 #define TWO_FILE_COMMANDLINE	/* optional -- undef if you like Unix style */
 /* Note: if you undef TWO_FILE_COMMANDLINE, you may need to define
- * USE_SETMODE.  Some Atari compilers retquire it, some do not.
+ * USE_SETMODE.  Some Atari compilers require it, some do not.
  */
 #define NEED_SIGNAL_CATCHER	/* needed if you use jmemname.c */
 #undef DONT_USE_B_MODE

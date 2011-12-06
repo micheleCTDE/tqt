@@ -13,7 +13,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -107,7 +107,7 @@ static const char *interface_text =
 "on and /usr/tmp is a symlink to /var/tmp, entering the /usr/tmp directory "
 "will cause the file dialog to change to /var/tmp.  With this setting turned "
 "off, symlinks are not resolved or followed.</p>"
-"<p>The Global Strut setting is useful for people who retquire a "
+"<p>The Global Strut setting is useful for people who require a "
 "minimum size for all widgets (e.g. when using a touch panel or for users "
 "who are visually impaired).  Leaving the Global Strut width and height "
 "at 0 will disable the Global Strut feature</p>"

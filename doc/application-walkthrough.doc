@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -244,7 +244,7 @@ will implement later.
 
 Now that we have done the File menu we shift our focus back to the
 menu bar and insert a separator. From now on further menu bar entries
-will be aligned to the right if the windows system style retquires it.
+will be aligned to the right if the windows system style requires it.
 
 \printline help
 \printuntil whatsThis

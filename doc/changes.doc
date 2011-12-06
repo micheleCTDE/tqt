@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -207,7 +207,7 @@ existing code which uses these classes will continue to work.
 \section2 Regular Expressions
 
 Qt has always provided regular expression support, but that support
-was pretty much limited to what was retquired in common GUI control
+was pretty much limited to what was required in common GUI control
 elements such as file dialogs. Qt 3.0 introduces a new regular
 expression engine, QRegExp, that supports most of Perl's regex
 features and is Unicode based. The most useful additions are support

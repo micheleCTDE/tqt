@@ -76,7 +76,7 @@
   \printto cbBehaviorPopup
   A toplevel widget can stay on top of the whole desktop if the 
   window manager supports this functionality. 
-  \footnote Unfortunately some X11 window managers also retquire the \c
+  \footnote Unfortunately some X11 window managers also require the \c
   WX11BypassWM flag to be set in addition; but some other X11 window
   managers will have problems if this flag is set. \endfootnote
 

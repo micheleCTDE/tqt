@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -129,7 +129,7 @@ typically 2-20KB in size; they can be mmap'd direct from disk in order
 to save memory). If a QPF font is found which matches a font request
 no new QRenderedFont need be created for it. It's possible to strip out
 all QFontFactory support and simply use QPFs if your font needs are modest
-(for instance, if you only retquire a few fixed point sizes). Note that
+(for instance, if you only require a few fixed point sizes). Note that
 no best-match loading is performed with QPFs, as opposed to those
 loaded via QFontManager, so if you don't have the correct QPF for a point
 size, text in that size will simply not be displayed. 

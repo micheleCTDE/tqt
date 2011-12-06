@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -1300,7 +1300,7 @@ const char* TQClipboardWatcher::format( int n ) const
 
     if (! formatList.count()) {
 	// get the list of targets from the current clipboard owner - we do this
-	// once so that multiple calls to this function don't retquire multiple
+	// once so that multiple calls to this function don't require multiple
 	// server round trips...
 	static Atom xa_targets = *qt_xdnd_str_to_atom( "TARGETS" );
 

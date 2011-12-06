@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -101,7 +101,7 @@ public:
 #elif defined(Q_WS_X11)
     Region handle() const { if(!data->rgn) updateX11Region(); return data->rgn; }
 #elif defined(Q_WS_MAC)
-    RgnHandle handle(bool retquire_rgn=FALSE) const;
+    RgnHandle handle(bool require_rgn=FALSE) const;
 #elif defined(Q_WS_QWS)
     // TQGfx_QWS needs this for region drawing
     void * handle() const { return data->rgn; }

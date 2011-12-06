@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -178,7 +178,7 @@ TQString qWhereClause( TQSqlRecord* rec, const TQString& prefix, const TQString&
     functions also return a pointer to the edit buffer and prepare it
     for insert, update and delete respectively. Edit operations only
     affect a single row at a time. Note that update() and del()
-    retquire that the table or view contain a primaryIndex() to ensure
+    require that the table or view contain a primaryIndex() to ensure
     that edit operations affect a unique record within the database.
 
     For example:

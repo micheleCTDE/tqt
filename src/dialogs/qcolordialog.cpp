@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -1428,7 +1428,7 @@ void TQColorDialogPrivate::addCustom()
 
     The static functions provide modal color dialogs.
     \omit
-    If you retquire a modeless dialog, use the TQColorDialog constructor.
+    If you require a modeless dialog, use the TQColorDialog constructor.
     \endomit
 
     The static getColor() function shows the dialog and allows the

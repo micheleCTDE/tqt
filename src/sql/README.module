@@ -21,7 +21,7 @@ library, configure Qt like this:
 	./configure -qt-sql-psql
 
 In addition, you may need to specify an extra include path, as some
-database drivers retquire headers for the database they are using,
+database drivers require headers for the database they are using,
 for example:
 
 	./configure -qt-sql-psql -I/usr/local/include

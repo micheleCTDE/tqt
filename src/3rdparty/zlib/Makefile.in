@@ -4,7 +4,7 @@
 
 # To compile and test, type:
 #    ./configure; make test
-# The call of configure is optional if you don't have special retquirements
+# The call of configure is optional if you don't have special requirements
 # If you wish to build zlib as a shared library, use: ./configure -s
 
 # To use the asm code, type:

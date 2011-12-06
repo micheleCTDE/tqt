@@ -807,7 +807,7 @@ static int memRbtreeInsert(
       pCur->pTree->pHead = pNode;
     }
 
-    /* Point the cursor at the node just inserted, as per SQLite retquirements */
+    /* Point the cursor at the node just inserted, as per SQLite requirements */
     pCur->pNode = pNode;
 
     /* A new node has just been inserted, so run the balancing code */
@@ -1235,7 +1235,7 @@ static int memRbtreeUpdateMeta(Rbtree* tree, int* aMeta)
 }
 
 /*
- * Check that each table in the Rbtree meets the retquirements for a red-black
+ * Check that each table in the Rbtree meets the requirements for a red-black
  * binary tree. If an error is found, return an explanation of the problem in 
  * memory obtained from sqliteMalloc(). Parameters aRoot and nRoot are ignored. 
  */

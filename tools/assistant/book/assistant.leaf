@@ -488,7 +488,7 @@ describes the contents in the About dialog that is opened for the
 to the location of the profile. The property name is \c abouturl
 
 \i \QA Documentation- This property describes the location of
-the \QA documentation. This is retquired since \QA provides
+the \QA documentation. This is required since \QA provides
 self help, such as the full text search help and the \QA
 Manual option in the \Menu Help menu. The location is a directory
 relative to the location of the profile. The property name is \c

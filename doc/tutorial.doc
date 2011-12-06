@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -1050,7 +1050,7 @@ loop upon the first change of one of the values.
 \printline QGridLayout
 \printline 2x2
 
-So far we have used the no-assembly-retquired QVBox and QGrid widgets
+So far we have used the no-assembly-required QVBox and QGrid widgets
 for geometry management. Now, however, we want to have a little more
 control over the layout, and we switch to the more powerful QGridLayout
 class. QGridLayout isn't a widget; it is a different class that can

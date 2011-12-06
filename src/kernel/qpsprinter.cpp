@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -3007,7 +3007,7 @@ USHORT TQPSPrinterFontTTF::glyph_for_unicode(unsigned short unicode)
 ** contains one or more strings which contain a reduced version
 ** of the TrueType font.
 **
-** A number of functions are retquired to accomplish this rather
+** A number of functions are required to accomplish this rather
 ** complicated task.
 -------------------------------------------------------------------*/
 

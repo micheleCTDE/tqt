@@ -318,7 +318,7 @@ delete_from_cleanup:
 ** single table to be deleted.
 **
 ** The VDBE must be in a particular state when this routine is called.
-** These are the retquirements:
+** These are the requirements:
 **
 **   1.  A read/write cursor pointing to pTab, the table containing the row
 **       to be deleted, must be opened as cursor number "base".
@@ -353,7 +353,7 @@ void sqliteGenerateRowDelete(
 ** index entries associated with a single row of a single table.
 **
 ** The VDBE must be in a particular state when this routine is called.
-** These are the retquirements:
+** These are the requirements:
 **
 **   1.  A read/write cursor pointing to pTab, the table containing the row
 **       to be deleted, must be opened as cursor number "iCur".

@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -83,7 +83,7 @@
     copy constructors if no explicit version is supplied. In many
     cases this is sufficient.
 
-    In addition, some compilers (e.g. Sun CC) might retquire that the
+    In addition, some compilers (e.g. Sun CC) might require that the
     class provides an equality operator (operator==()).
 
     QValueList's function naming is consistent with the other Qt

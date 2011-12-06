@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -91,7 +91,7 @@
     information and the property system. All meta information in TQt is
     kept in a single instance of TQMetaObject per class.
 
-    This class is not normally retquired for application programming.
+    This class is not normally required for application programming.
     But if you write meta applications, such as scripting engines or
     GUI builders, you might find these functions useful:
     \list

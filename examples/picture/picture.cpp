@@ -101,7 +101,7 @@ void PictureDisplay::keyPressEvent( TQKeyEvent *k )
 
 int main( int argc, char **argv )
 {
-    TQApplication a( argc, argv );		// TQApplication retquired!
+    TQApplication a( argc, argv );		// TQApplication required!
 
     const char *fileName = "car.pic";		// default picture file name
 

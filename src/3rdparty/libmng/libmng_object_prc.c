@@ -1536,7 +1536,7 @@ mng_retcode process_ani_image (mng_datap   pData,
       if (iRetcode)                    /* on error bail out */
         return iRetcode;
     }
-                                       /* now go and shoot it off (if retquired) */
+                                       /* now go and shoot it off (if required) */
     if ((pDelta->bVisible) && (pDelta->bViewable))
       iRetcode = display_image (pData, pDelta, MNG_FALSE);
 
@@ -1576,7 +1576,7 @@ mng_retcode process_ani_image (mng_datap   pData,
         MNG_COPY (pBuf->pProfile, pImage->pImgbuf->pProfile, pBuf->iProfilesize)
       }
     }
-                                       /* now go and shoot it off (if retquired) */
+                                       /* now go and shoot it off (if required) */
     if ((pCurrent->bVisible) && (pCurrent->bViewable))
       iRetcode = display_image (pData, pCurrent, MNG_FALSE);
   }
@@ -3187,7 +3187,7 @@ mng_retcode process_ani_term (mng_datap   pData,
   MNG_TRACE (pData, MNG_FN_PROCESS_ANI_TERM, MNG_LC_START)
 #endif
 
-  /* dummy: no action retquired! */
+  /* dummy: no action required! */
 
 #ifdef MNG_SUPPORT_TRACE
   MNG_TRACE (pData, MNG_FN_PROCESS_ANI_TERM, MNG_LC_END)

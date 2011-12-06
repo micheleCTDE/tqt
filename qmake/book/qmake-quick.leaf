@@ -24,7 +24,7 @@ until later on in the manual.
 \endcode
 
 This line specifies the source files that implement the application. In this
-case there is just one file, \e hello.cpp. Most applications retquire
+case there is just one file, \e hello.cpp. Most applications require
 multiple files; this situation is dealt with by listing all the files
 on the same line space separated, like this:
 \code

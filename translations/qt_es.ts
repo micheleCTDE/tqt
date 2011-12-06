@@ -290,7 +290,7 @@
         <translation>LTR</translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; retquires Qt %2, found Qt %3.</source>
+        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
         <translation>El programa &apos;%1&apos; retquiere Qt %2, se encontró Qt %3.</translation>
     </message>
     <message>

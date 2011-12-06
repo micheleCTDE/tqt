@@ -1,5 +1,5 @@
 /* Sample program for configure to test IPv6 support on target
-platforms. We check for the retquired IPv6 data structures. */
+platforms. We check for the required IPv6 data structures. */
 
 #if defined(__hpux)
 #define _HPUX_SOURCE

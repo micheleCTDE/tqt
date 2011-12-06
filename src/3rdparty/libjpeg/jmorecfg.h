@@ -177,7 +177,7 @@ typedef unsigned int JDIMENSION;
  * You could modify them if you need to change function linkage conventions;
  * in particular, you'll need to do that to make the library a Windows DLL.
  * Another application is to make all functions global for use with debuggers
- * or code profilers that retquire it.
+ * or code profilers that require it.
  */
 
 /* a function called through method pointers: */

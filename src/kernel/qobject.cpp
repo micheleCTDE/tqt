@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -540,7 +540,7 @@ TQObject::~TQObject()
     slots. Every class that contains the Q_OBJECT macro will also have
     a meta object.
 
-    The meta object information is retquired by the signal/slot
+    The meta object information is required by the signal/slot
     connection mechanism and the property system. The functions isA()
     and inherits() also make use of the meta object.
 */

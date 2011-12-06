@@ -17,7 +17,7 @@ widgets in overlay planes.
 
 In the typical case, X11 overlays can easily be used together with the
 current version of Qt and the Qt OpenGL Extension. The following
-retquirements apply:
+requirements apply:
 
 1) Your X server and graphics card/hardware must support overlays (of
    course). For many X servers, overlay support can be turned on with

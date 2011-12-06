@@ -133,7 +133,7 @@ png_write_info(png_structp png_ptr, png_infop info_ptr)
       png_write_PLTE(png_ptr, info_ptr->palette,
          (png_uint_32)info_ptr->num_palette);
    else if (info_ptr->color_type == PNG_COLOR_TYPE_PALETTE)
-      png_error(png_ptr, "Valid palette retquired for paletted images\n");
+      png_error(png_ptr, "Valid palette required for paletted images\n");
 
 #if defined(PNG_WRITE_tRNS_SUPPORTED)
    if (info_ptr->valid & PNG_INFO_tRNS)

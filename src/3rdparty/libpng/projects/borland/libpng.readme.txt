@@ -11,7 +11,7 @@ Z_PREFIX
 
 3) add libpng.lib or libpngstat.lib to the project.
 
-If you are using libpng.dll, libpng.dll and zlib.dll will be retquired for the code to run.
+If you are using libpng.dll, libpng.dll and zlib.dll will be required for the code to run.
 
 Alternatively, the libpng.dll can be built using zlibstat.lib to produce one dll containing both the zlib and png code.
 

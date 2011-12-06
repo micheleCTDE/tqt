@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -177,7 +177,7 @@ TQLibrary::~TQLibrary()
     \endcode
 
     The symbol must be exported as a C-function from the library. This
-    retquires the \c {extern "C"} notation if the library is compiled
+    requires the \c {extern "C"} notation if the library is compiled
     with a C++ compiler. On Windows you also have to explicitly export
     the function from the DLL using the \c {__declspec(dllexport)}
     compiler directive.

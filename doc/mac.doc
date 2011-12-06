@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -100,7 +100,7 @@ libraries inside /usr/lib and similar default locations.
 
 We still strongly recommend to build static applications where the library
 code is incorporated into the Mac OS X binary. However, in case you ship
-applications that retquire plugin support,then you need to use dynamic
+applications that require plugin support,then you need to use dynamic
 libraries as part of your application.
 
 
@@ -187,7 +187,7 @@ Do not forget to enclosure this in an #if defined(Q_OS_MACX) macro statement.
 \section2 Translating the Application Menu and native dialogs
 
 You need to do a little extra to get the Application Menu and native dialogs
-localized. This is a retquirement of Mac OS X and not of Qt.
+localized. This is a requirement of Mac OS X and not of Qt.
 
 First, you must add a localized resource folder inside the Bundle see:
 

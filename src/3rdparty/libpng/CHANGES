@@ -796,7 +796,7 @@ version 1.0.7beta18 [June 23, 2000]
   Updated contrib/visupng/cexcept.h to version 1.0.0.
   Fixed bugs in pngwrite.c and pngwutil.c that prevented writing iCCP chunks.
 version 1.0.7rc2 [June 28, 2000]
-  Updated license to include disclaimers retquired by UCITA.
+  Updated license to include disclaimers required by UCITA.
   Fixed "DJBPP" typo in pnggccrd.c introduced in beta18.
 version 1.0.7 [July 1, 2000]
   Revised the definition of "trans_values" in libpng.3/libpng.txt

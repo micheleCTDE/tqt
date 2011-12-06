@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -402,7 +402,7 @@ TQSocket::State TQSocket::state() const
     state. If there is an error at any point, it emits error().
 
     \a host may be an IP address in string form, or it may be a DNS
-    name. TQSocket will do a normal DNS lookup if retquired. Note that
+    name. TQSocket will do a normal DNS lookup if required. Note that
     \a port is in native byte order, unlike some other libraries.
 
     \sa state()

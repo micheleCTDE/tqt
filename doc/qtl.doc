@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -75,7 +75,7 @@ checking than a speed-optimized value based container.
 
 If you have objects that implement value semantics, and the STL is not
 available on your target platform, the Qt Template Library can be used
-instead. Value semantics retquire at least:
+instead. Value semantics require at least:
 \list 
 \i a copy constructor; 
 \i an assignment operator;
@@ -138,7 +138,7 @@ The same concept applies to the other container classes:
 
 There are two kind of iterators, the volatile iterator shown in the
 examples above and a version that returns a const reference to its
-current object, the ConstIterator. Const iterators are retquired
+current object, the ConstIterator. Const iterators are required
 whenever the container itself is const, such as a member variable
 inside a const function. Assigning a ConstIterator to a normal
 Iterator is not allowed as it would violate const semantics.

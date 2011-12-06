@@ -41,8 +41,8 @@
 /* *                                                                        * */
 /* * Parts of this software have been adapted from the libpng package.      * */
 /* * Although this library supports all features from the PNG specification * */
-/* * (as MNG descends from it) it does not retquire the libpng package.      * */
-/* * It does retquire the zlib library and optionally the IJG jpeg library,  * */
+/* * (as MNG descends from it) it does not require the libpng package.      * */
+/* * It does require the zlib library and optionally the IJG jpeg library,  * */
 /* * and/or the "little-cms" library by Marti Maria (depending on the       * */
 /* * inclusion of support for JNG and Full-Color-Management respectively.   * */
 /* *                                                                        * */

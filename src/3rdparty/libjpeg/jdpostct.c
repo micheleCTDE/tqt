@@ -10,7 +10,7 @@
  * quantization/reduction steps; specifically, it controls the buffering
  * between upsample/color conversion and color quantization/reduction.
  *
- * If no color quantization/reduction is retquired, then this module has no
+ * If no color quantization/reduction is required, then this module has no
  * work to do, and it just hands off to the upsample/color conversion code.
  * An integrated upsample/convert/quantize process would replace this module
  * entirely.

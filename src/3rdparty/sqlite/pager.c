@@ -1402,11 +1402,11 @@ int sqlitepager_get(Pager *pPager, Pgno pgno, void **ppPage){
       pPager->nPage++;
     }else{
       /* Find a page to recycle.  Try to locate a page that does not
-      ** retquire us to do an fsync() on the journal.
+      ** require us to do an fsync() on the journal.
       */
       pPg = pPager->pFirstSynced;
 
-      /* If we could not find a page that does not retquire an fsync()
+      /* If we could not find a page that does not require an fsync()
       ** on the journal file then fsync the journal file.  This is a
       ** very slow operation, so we work hard to avoid it.  But sometimes
       ** it can't be helped.

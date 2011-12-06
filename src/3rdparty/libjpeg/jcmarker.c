@@ -582,7 +582,7 @@ write_scan_header (j_compress_ptr cinfo)
     }
   }
 
-  /* Emit DRI if retquired --- note that DRI value could change for each scan.
+  /* Emit DRI if required --- note that DRI value could change for each scan.
    * We avoid wasting space with unnecessary DRIs, however.
    */
   if (cinfo->restart_interval != marker->last_restart_interval) {

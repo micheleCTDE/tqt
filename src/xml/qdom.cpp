@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -925,7 +925,7 @@ uint TQDomNodeListPrivate::length() const
     \ingroup xml-tools
 
     Lists can be obtained by TQDomDocument::elementsByTagName() and
-    TQDomNode::childNodes(). The Document Object Model (DOM) retquires
+    TQDomNode::childNodes(). The Document Object Model (DOM) requires
     these lists to be "live": whenever you change the underlying
     document, the contents of the list will get updated.
 
@@ -6239,7 +6239,7 @@ bool TQDomDocument::setContent( const TQString& text, bool namespaceProcessing, 
 /*!
     This function parses the XML document from the byte array \a
     buffer and sets it as the content of the document. It tries to
-    detect the encoding of the document as retquired by the XML
+    detect the encoding of the document as required by the XML
     specification.
 
     If \a namespaceProcessing is TRUE, the parser recognizes

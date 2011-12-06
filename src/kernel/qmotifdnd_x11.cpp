@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -60,7 +60,7 @@ in doc/dnd.doc, where the documentation system can see it. */
 
 /***********************************************************/
 /* Motif Drag&Drop Dynamic Protocol messaging API code */
-/* Only retquires Xlib layer - not MT safe */
+/* Only requires Xlib layer - not MT safe */
 /* Author: Daniel Dardailler, daniel@x.org */
 /* Adapted by : Matt Koss, koss@napri.sk */
 /* Further adaptions by : Trolltech ASA */

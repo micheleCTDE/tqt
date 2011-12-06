@@ -290,7 +290,7 @@
         <translation>DIREZIONE_LAYOUT_QT</translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; retquires Qt %2, found Qt %3.</source>
+        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
         <translation>Il file eseguibile &apos;%1&apos; richiede Qt %2, trovato Qt %3.</translation>
     </message>
     <message>

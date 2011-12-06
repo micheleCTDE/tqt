@@ -291,7 +291,7 @@
       <translation>QT_LAYOUT_DIRECTION</translation>
     </message>
     <message>
-      <source>Executable '%1' retquires Qt %2, found Qt %3.</source>
+      <source>Executable '%1' requires Qt %2, found Qt %3.</source>
       <translation>proměnná '%1' vyžaduje Qt %2, nalezena Qt %3.</translation>
     </message>
     <message>

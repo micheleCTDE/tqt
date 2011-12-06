@@ -16,7 +16,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -715,7 +715,7 @@ void TQTipManager::setWakeUpDelay ( int i )
     can supply a \c{TQToolTipGroup *} and another text if you want.
 
     Both of these are one-liners and cover the majority of cases. The
-    third and most general way to use TQToolTip retquires you to
+    third and most general way to use TQToolTip requires you to
     reimplement a pure virtual function to decide whether to pop up a
     tool tip. The \c tooltip/tooltip.cpp example demonstrates this
     too. This mode can be used to implement tips for text that can

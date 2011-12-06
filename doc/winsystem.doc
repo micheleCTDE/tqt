@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -77,7 +77,7 @@ if you have queries.}
 
 \section2 Microsoft Visual Studio 2005 Deployment Issues
 
-Executables compiled with Microsoft Visual Studio 2005 retquire
+Executables compiled with Microsoft Visual Studio 2005 require
 a manifest file that points to the C and C++ runtime libraries that
 Qt and the application itself depend on. The manifest file is
 automatically generated for you, but it always needs to be located

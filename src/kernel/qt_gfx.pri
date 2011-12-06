@@ -29,10 +29,10 @@ mng {
 		  3rdparty/libmng/libmng_zlib.c
         }
 	no-jpeg {
-		message(Use of mng retquires support for jpeg)
+		message(Use of mng requires support for jpeg)
 		CONFIG += jpeg
 	} else:!jpeg {
-		message(Use of mng retquires support for jpeg)
+		message(Use of mng requires support for jpeg)
 		CONFIG += jpeg
 	}
 }

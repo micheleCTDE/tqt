@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -865,7 +865,7 @@ bool TQSqlDatabase::rollback()
     }
     ...
     \endcode
-    ("FIL" is the retquired spelling in Microsoft's API.)
+    ("FIL" is the required spelling in Microsoft's API.)
 
     There is no default value.
 */
@@ -1136,7 +1136,7 @@ TQSqlRecordInfo TQSqlDatabase::recordInfo( const TQSqlQuery& query ) const
     \i connect_timeout
     \i options
     \i tty
-    \i retquiressl
+    \i requiressl
     \i service
     \endlist
 
@@ -1168,7 +1168,7 @@ TQSqlRecordInfo TQSqlDatabase::recordInfo( const TQSqlQuery& query ) const
     }
     ...
     // PostgreSQL connection
-    db->setConnectOptions( "retquiressl=1" ); // enable PostgreSQL SSL connections
+    db->setConnectOptions( "requiressl=1" ); // enable PostgreSQL SSL connections
     if ( !db->open() ) {
         db->setConnectOptions(); // clear options
 	...

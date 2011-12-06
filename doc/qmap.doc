@@ -16,7 +16,7 @@
 ** and the KDE Free Qt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -83,7 +83,7 @@
     copy constructors if no explicit version is supplied. In many
     cases, this is sufficient.
 
-    The class used for the key retquires that the \c operator< is
+    The class used for the key requires that the \c operator< is
     implemented to define ordering of the keys.
 
     QMap's function naming is consistent with the other Qt classes

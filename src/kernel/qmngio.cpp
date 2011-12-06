@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -249,7 +249,7 @@ TODO: decide on this point.  gIFg gives disposal types, so it can be done.
   \ingroup io
 
   This subclass of TQImageFormatType recognizes MNG
-  format images, creating a TQMNGFormat when retquired.  An instance
+  format images, creating a TQMNGFormat when required.  An instance
   of this class is created automatically before any other factories,
   so you should have no need for such objects.
 */

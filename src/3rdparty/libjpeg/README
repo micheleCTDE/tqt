@@ -91,7 +91,7 @@ considerable functionality beyond the bare JPEG coding/decoding capability;
 for example, the color quantization modules are not strictly part of JPEG
 decoding, but they are essential for output to colormapped file formats or
 colormapped displays.  These extra functions can be compiled out of the
-library if not retquired for a particular application.  We have also included
+library if not required for a particular application.  We have also included
 "jpegtran", a utility for lossless transcoding between different JPEG
 processes, and "rdjpgcom" and "wrjpgcom", two simple applications for
 inserting and extracting textual comments in JFIF files.
@@ -104,7 +104,7 @@ be reliable, portable, industrial-strength code.  We do not claim to have
 achieved that goal in every aspect of the software, but we strive for it.
 
 We welcome the use of this software as a component of commercial products.
-No royalty is retquired, but we do ask for an acknowledgement in product
+No royalty is required, but we do ask for an acknowledgement in product
 documentation, as described under LEGAL ISSUES.
 
 
@@ -189,7 +189,7 @@ been removed altogether, and the GIF writer has been simplified to produce
 resulting GIF files are larger than usual, but are readable by all standard
 GIF decoders.
 
-We are retquired to state that
+We are required to state that
     "The Graphics Interchange Format(c) is the Copyright property of
     CompuServe Incorporated.  GIF(sm) is a Service Mark property of
     CompuServe Incorporated."

@@ -14,7 +14,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -694,7 +694,7 @@ static CppFunction matchFunctionPrototype( bool stripParamNames )
   function's job is to count braces and make sure "int n;" is not
   counted as part of the body.
 
-  Cases where the closing brace of the body is missing retquire no
+  Cases where the closing brace of the body is missing require no
   special processing.
 */
 static void setBody( CppFunction *func, const TQString& somewhatBody )

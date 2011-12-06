@@ -14,7 +14,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -2559,7 +2559,7 @@ static bool khmer_shape_syllable(TQOpenType *openType, TQShaperItem *item)
 
     // write a pre vowel or the pre part of a split vowel first
     // and look out for coeng + ro. RO is the only vowel of type 2, and
-    // therefore the only one that retquires saving space before the base.
+    // therefore the only one that requires saving space before the base.
     //
     int coengRo = -1;  // There is no Coeng Ro, if found this value will change
     int i;

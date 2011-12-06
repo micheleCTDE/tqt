@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -104,7 +104,7 @@ public:
     \ingroup multimedia
     \mainclass
 
-    TQt provides the most commonly retquired audio operation in GUI
+    TQt provides the most commonly required audio operation in GUI
     applications: asynchronously playing a sound file. This is most
     easily accomplished with a single call:
     \code

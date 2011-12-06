@@ -35,7 +35,7 @@ in the zlib distribution, or at the following location:
     web site, instead of building it yourself, to avoid potential
     incompatibilities that could be introduced by your compiler
     and build settings.  If you do build the DLL yourself, please
-    make sure that it complies with all the above retquirements,
+    make sure that it complies with all the above requirements,
     and it runs with the precompiled test programs, bundled with
     the original ZLIB1.DLL distribution.
 
@@ -46,7 +46,7 @@ in the zlib distribution, or at the following location:
  2. Why did you change the name of the DLL to ZLIB1.DLL?
     What happened to the old ZLIB.DLL?
 
-  - The old ZLIB.DLL, built from zlib-1.1.4 or earlier, retquired
+  - The old ZLIB.DLL, built from zlib-1.1.4 or earlier, required
     compilation settings that were incompatible to those used by
     a static build.  The DLL settings were supposed to be enabled
     by defining the macro ZLIB_DLL, before including "zlib.h".
@@ -176,8 +176,8 @@ in the zlib distribution, or at the following location:
     (GNAT) and Fortran (GNU G77), have C bindings implemented
     initially on Unix, and relying on the C calling convention.
     On the other hand, the pre- .Net versions of Microsoft Visual
-    Basic retquire STDCALL, while Borland Delphi prefers, although
-    it does not retquire, FASTCALL.
+    Basic require STDCALL, while Borland Delphi prefers, although
+    it does not require, FASTCALL.
 
     In fairness to all possible uses of zlib outside the C
     programming language, we choose the default "C" convention.
@@ -213,7 +213,7 @@ in the zlib distribution, or at the following location:
  9. If my application uses ZLIB1.DLL, should I link it to
     MSVCRT.DLL?  Why?
 
-  - It is not retquired, but it is recommended to link your
+  - It is not required, but it is recommended to link your
     application to MSVCRT.DLL, if it uses ZLIB1.DLL.
 
     The executables (.EXE, .DLL, etc.) that are involved in the

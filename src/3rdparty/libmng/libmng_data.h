@@ -410,7 +410,7 @@ typedef struct mng_data_struct {
            mng_uint32        iRequesttime;
            mng_bool          bSearching;
 
-           mng_bool          bRestorebkgd;       /* flags restore retquired before IDAT/JDAT */
+           mng_bool          bRestorebkgd;       /* flags restore required before IDAT/JDAT */
 
            mng_uint32        iRuntime;           /* millisecs since start */
            mng_uint32        iSynctime;          /* tickcount at last framesync */

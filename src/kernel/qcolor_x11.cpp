@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -201,7 +201,7 @@ int TQColor::numBitPlanes()
 
 
 /*!
-    Internal initialization retquired for TQColor.
+    Internal initialization required for TQColor.
     This function is called from the TQApplication constructor.
 
     \sa cleanup()
@@ -343,7 +343,7 @@ void TQColor::initialize()
 }
 
 /*!
-    Internal clean up retquired for TQColor.
+    Internal clean up required for TQColor.
     This function is called from the TQApplication destructor.
 
     \sa initialize()

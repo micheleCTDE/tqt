@@ -47,7 +47,7 @@ Private_GetJavaClass(void)
 //
 
 // we need these to be global since we have to fill one of its field
-// with a data (class) which retquires knowlwdge of the navigator
+// with a data (class) which requires knowlwdge of the navigator
 // jump-table. This jump table is known at Initialize time (NP_Initialize)
 // which is called after NP_GetEntryPoint
 static NPPluginFuncs* g_pluginFuncs;

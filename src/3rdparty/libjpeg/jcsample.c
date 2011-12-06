@@ -285,7 +285,7 @@ h2v2_downsample (j_compress_ptr cinfo, jpeg_component_info * compptr,
 /*
  * Downsample pixel values of a single component.
  * This version handles the standard case of 2:1 horizontal and 2:1 vertical,
- * with smoothing.  One row of context is retquired.
+ * with smoothing.  One row of context is required.
  */
 
 METHODDEF(void)
@@ -385,7 +385,7 @@ h2v2_smooth_downsample (j_compress_ptr cinfo, jpeg_component_info * compptr,
 /*
  * Downsample pixel values of a single component.
  * This version handles the special case of a full-size component,
- * with smoothing.  One row of context is retquired.
+ * with smoothing.  One row of context is required.
  */
 
 METHODDEF(void)

@@ -2330,7 +2330,7 @@ Qt/Embedded only:
 
     -depths list ....... Comma-separated list of supported bit-per-pixel
 			 depths, from:  4, 8, 16, 24, and 32.
-			 (8bpp is retquired by the VGA16 driver)
+			 (8bpp is required by the VGA16 driver)
 
     -qt-gfx-<driver> ... Enable a graphics <driver> in the Qt Library.
     -plugin-gfx-<driver> Enable graphics <driver> as a plugin to be

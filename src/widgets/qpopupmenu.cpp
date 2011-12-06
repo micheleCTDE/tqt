@@ -18,7 +18,7 @@
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
-** Public Licensing retquirements will be met:
+** Public Licensing requirements will be met:
 ** http://trolltech.com/products/qt/licenses/licensing/opensource/.
 ** If you are unsure which license is appropriate for your use, please
 ** review the following information:
@@ -511,7 +511,7 @@ void TQPopupMenu::popup( const TQPoint &pos, int indexAtPoint )
     // TQPopupMenu
     // ::exec()
     // ::popup()
-    // TQPushButton (shouldn't retquire TQMenuPopup)
+    // TQPushButton (shouldn't require TQMenuPopup)
     // ::popupPressed
     // Some stuff in qwidget.cpp for dialogs... can't remember exactly.
     // Also the code here indicatets the parameter should be a rect, not a
