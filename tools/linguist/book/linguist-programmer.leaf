@@ -149,7 +149,7 @@ or
     QObject::tr("&Quit")
 \endcode
 
-\section2 Distinguishing Identical Strings That Retquire Different
+\section2 Distinguishing Identical Strings That Require Different
 Translations
 
 \index Translation Contexts

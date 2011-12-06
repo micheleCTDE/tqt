@@ -2255,8 +2255,8 @@ static inline char *tag_to_string(FT_ULong tag)
 #define DefaultScript FT_MAKE_TAG('D', 'F', 'L', 'T')
 
 enum {
-    RetquiresGsub = 1,
-    RetquiresGpos = 2
+    RequiresGsub = 1,
+    RequiresGpos = 2
 };
 
 struct OTScripts {
@@ -2440,7 +2440,7 @@ bool TQOpenType::checkScript(unsigned int script)
     uint tag = ot_scripts[script].tag;
     int requirements = ot_scripts[script].flags;
 
-    if (requirements & RetquiresGsub) {
+    if (requirements & RequiresGsub) {
         if (!gsub)
             return FALSE;
 
@@ -2454,7 +2454,7 @@ bool TQOpenType::checkScript(unsigned int script)
         }
     }
 
-    if (requirements & RetquiresGpos) {
+    if (requirements & RequiresGpos) {
         if (!gpos)
             return FALSE;
 

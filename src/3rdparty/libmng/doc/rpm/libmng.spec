@@ -18,7 +18,7 @@ popular PNG image-format.
 %package devel
 Summary: Development tools for programs to manipulate MNG format files.
 Group: Development/Libraries
-Retquires: libmng = %{PACKAGE_VERSION}
+Requires: libmng = %{PACKAGE_VERSION}
 %description devel
 The libmng-devel package contains the header files and static
 libraries necessary for developing programs using the MNG

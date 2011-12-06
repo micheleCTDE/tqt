@@ -448,7 +448,7 @@ TQMakeProject::parse(const TQString &t, TQMap<TQString, TQStringList> &place)
 		varlist.remove((*valit));
 	}
     }
-    if(var == "RETQUIRES") /* special case to get communicated to backends! */
+    if(var == "REQUIRES") /* special case to get communicated to backends! */
 	doProjectCheckReqs(vallist, place);
 
     return TRUE;
@@ -1050,7 +1050,7 @@ TQMakeProject::doProjectCheckReqs(const TQStringList &deps, TQMap<TQString, TQSt
 	    int rparen = chk.findRev(')');
 	    if(rparen == -1) {
 		TQCString error;
-		error.sprintf("Function (in RETQUIRES) missing right paren: %s", chk.latin1());
+		error.sprintf("Function (in REQUIRES) missing right paren: %s", chk.latin1());
 		qmake_error_msg(error);
 	    } else {
 		TQString func = chk.left(lparen);
@@ -1064,9 +1064,9 @@ TQMakeProject::doProjectCheckReqs(const TQStringList &deps, TQMap<TQString, TQSt
 	    test = !test;
 	}
 	if(!test) {
-	    debug_msg(1, "Project Parser: %s:%d Failed test: RETQUIRES = %s",
+	    debug_msg(1, "Project Parser: %s:%d Failed test: REQUIRES = %s",
 		      parser.file.latin1(), parser.line_no, chk.latin1());
-	    place["QMAKE_FAILED_RETQUIREMENTS"].append(chk);
+	    place["QMAKE_FAILED_REQUIREMENTS"].append(chk);
 	    ret = FALSE;
 	}
     }

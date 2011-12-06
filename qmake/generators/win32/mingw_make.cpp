@@ -59,10 +59,10 @@ bool
 MingwMakefileGenerator::writeMakefile(TQTextStream &t)
 {
     writeHeader(t);
-    if(!project->variables()["QMAKE_FAILED_RETQUIREMENTS"].isEmpty()) {
+    if(!project->variables()["QMAKE_FAILED_REQUIREMENTS"].isEmpty()) {
 	t << "all clean:" << "\n\t"
 	  << "@echo \"Some of the required modules ("
-	  << var("QMAKE_FAILED_RETQUIREMENTS") << ") are not available.\"" << "\n\t"
+	  << var("QMAKE_FAILED_REQUIREMENTS") << ") are not available.\"" << "\n\t"
 	  << "@echo \"Skipped.\"" << endl << endl;
 	writeMakeQmake(t);
 	return TRUE;

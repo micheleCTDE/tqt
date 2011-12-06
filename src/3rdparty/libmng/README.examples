@@ -6,7 +6,7 @@ The samples are in platform-specific directories.
 bcb - Borland C++ Builder (3.0)
 -------------------------------
 
-win32dll - sample project to create a Windows dll. Retquires zlib1.1.3, 
+win32dll - sample project to create a Windows dll. Requires zlib1.1.3, 
            IJG jpgsrc6b and lcms1.0.6. The directories containing these
            libraries must be at the same level as the libmng directory.
            So if you're in the directory with this file and the libmng

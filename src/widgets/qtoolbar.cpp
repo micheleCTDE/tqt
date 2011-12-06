@@ -369,7 +369,7 @@ TQToolBar::TQToolBar( TQMainWindow * parent, const char * name )
 /*!
     \internal
 
-  Common initialization code. Retquires that \c mw and \c o are set.
+  Common initialization code. Requires that \c mw and \c o are set.
   Does not call TQMainWindow::addDockWindow().
 */
 void TQToolBar::init()

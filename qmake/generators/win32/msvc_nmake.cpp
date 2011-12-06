@@ -53,7 +53,7 @@ bool
 NmakeMakefileGenerator::writeMakefile(TQTextStream &t)
 {
     writeHeader(t);
-    if(!project->variables()["QMAKE_FAILED_RETQUIREMENTS"].isEmpty()) {
+    if(!project->variables()["QMAKE_FAILED_REQUIREMENTS"].isEmpty()) {
 	{ //write the extra unix targets..
 	    TQStringList &qut = project->variables()["QMAKE_EXTRA_WIN_TARGETS"];
 	    for(TQStringList::ConstIterator it = qut.begin(); it != qut.end(); ++it)
@@ -61,7 +61,7 @@ NmakeMakefileGenerator::writeMakefile(TQTextStream &t)
 	}
 	t << "all clean:" << "\n\t"
 	  << "@echo \"Some of the required modules ("
-	  << var("QMAKE_FAILED_RETQUIREMENTS") << ") are not available.\"" << "\n\t"
+	  << var("QMAKE_FAILED_REQUIREMENTS") << ") are not available.\"" << "\n\t"
 	  << "@echo \"Skipped.\"" << endl << endl;
 	writeMakeQmake(t);
 	return TRUE;

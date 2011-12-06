@@ -52,7 +52,7 @@ UnixMakefileGenerator::init()
 	return;
     init_flag = TRUE;
 
-    if(!project->isEmpty("QMAKE_FAILED_RETQUIREMENTS")) /* no point */
+    if(!project->isEmpty("QMAKE_FAILED_REQUIREMENTS")) /* no point */
 	return;
 
     TQStringList &configs = project->variables()["CONFIG"];

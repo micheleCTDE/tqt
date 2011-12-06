@@ -182,9 +182,9 @@ VcprojGenerator::VcprojGenerator(TQMakeProject *p) : Win32MakefileGenerator(p), 
 bool VcprojGenerator::writeMakefile(TQTextStream &t)
 {
     // Check if all requirements are fullfilled
-    if(!project->variables()["QMAKE_FAILED_RETQUIREMENTS"].isEmpty()) {
+    if(!project->variables()["QMAKE_FAILED_REQUIREMENTS"].isEmpty()) {
 	fprintf(stderr, "Project file not generated because all requirements not met:\n\t%s\n",
-		var("QMAKE_FAILED_RETQUIREMENTS").latin1());
+		var("QMAKE_FAILED_REQUIREMENTS").latin1());
 	return TRUE;
     }
 

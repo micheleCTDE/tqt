@@ -226,7 +226,7 @@ See \link makeqpf.html tools/makeqpf\endlink for a tool that helps
 produce QPF files from the TTF and BDF, or just run your application
 with the \c -savefonts option.
 
-\section1 Memory Retquirements
+\section1 Memory Requirements
 
 With TTF fonts, each character in the font at a given point size is
 only rendered when first used in a drawing or metrics operation. With

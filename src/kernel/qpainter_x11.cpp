@@ -2813,7 +2813,7 @@ void TQPainter::drawTiledPixmap( int x, int y, int w, int h,
     else
         sy = sy % sh;
     /*
-      Retquirements for optimizing tiled pixmaps:
+      Requirements for optimizing tiled pixmaps:
       - not an external device
       - not scale or rotshear
       - not mono pixmap

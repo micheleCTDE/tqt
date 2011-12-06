@@ -253,7 +253,7 @@ The basic command line switches for djpeg are:
 			gray-scale or if -grayscale is specified; otherwise
 			PPM is emitted.
 
-	-rle		Select RLE output format.  (Retquires URT library.)
+	-rle		Select RLE output format.  (Requires URT library.)
 
 	-targa		Select Targa output format.  Gray-scale format is
 			emitted if the JPEG file is gray-scale or if

@@ -73,7 +73,7 @@ UnixMakefileGenerator::writeMakefile(TQTextStream &t)
 {
 
     writeHeader(t);
-    if(!project->variables()["QMAKE_FAILED_RETQUIREMENTS"].isEmpty()) {
+    if(!project->variables()["QMAKE_FAILED_REQUIREMENTS"].isEmpty()) {
 	t << "QMAKE    = "	<< (project->isEmpty("QMAKE_QMAKE") ? TQString("qmake") : var("QMAKE_QMAKE")) << endl;
 	{ //write the extra unix targets..
 	    TQStringList &qut = project->variables()["QMAKE_EXTRA_UNIX_TARGETS"];
@@ -82,7 +82,7 @@ UnixMakefileGenerator::writeMakefile(TQTextStream &t)
 	}
 	t << "all clean install distclean mocables uninstall uicables:" << "\n\t"
 	  << "@echo \"Some of the required modules ("
-	  << var("QMAKE_FAILED_RETQUIREMENTS") << ") are not available.\"" << "\n\t"
+	  << var("QMAKE_FAILED_REQUIREMENTS") << ") are not available.\"" << "\n\t"
 	  << "@echo \"Skipped.\"" << endl << endl;
 	writeMakeQmake(t);
 	return TRUE;
@@ -690,7 +690,7 @@ UnixMakefileGenerator::writeMakeParts(TQTextStream &t)
     }
 
     writeMakeQmake(t);
-    if(project->isEmpty("QMAKE_FAILED_RETQUIREMENTS") && !project->isActiveConfig("no_autoqmake")) {
+    if(project->isEmpty("QMAKE_FAILED_REQUIREMENTS") && !project->isActiveConfig("no_autoqmake")) {
 	TQString meta_files;
 	if(project->isActiveConfig("create_libtool") && project->first("TEMPLATE") == "lib" &&
 	   !project->isActiveConfig("compile_libtool")) { //libtool

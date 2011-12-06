@@ -60,10 +60,10 @@ ProjectBuilderMakefileGenerator::ProjectBuilderMakefileGenerator(TQMakeProject *
 bool
 ProjectBuilderMakefileGenerator::writeMakefile(TQTextStream &t)
 {
-    if(!project->variables()["QMAKE_FAILED_RETQUIREMENTS"].isEmpty()) {
+    if(!project->variables()["QMAKE_FAILED_REQUIREMENTS"].isEmpty()) {
 	/* for now just dump, I need to generated an empty xml or something.. */
 	fprintf(stderr, "Project file not generated because all requirements not met:\n\t%s\n",
-		var("QMAKE_FAILED_RETQUIREMENTS").latin1());
+		var("QMAKE_FAILED_REQUIREMENTS").latin1());
 	return TRUE;
     }
 
