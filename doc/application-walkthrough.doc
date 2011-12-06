@@ -420,7 +420,7 @@ simple.
 Last but not least we implement the slots used by the help menu entries.
 
 \printline ::about
-\printuntil aboutQt
+\printuntil aboutTQt
 \printuntil }
 
 These two slots use ready-made "about" functions to provide some

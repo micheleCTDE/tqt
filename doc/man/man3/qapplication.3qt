@@ -175,7 +175,7 @@ Inherits QObject.
 .BI "void \fBcloseAllWindows\fR ()"
 .br
 .ti -1c
-.BI "void \fBaboutQt\fR ()"
+.BI "void \fBaboutTQt\fR ()"
 .br
 .in -1c
 .SS "Signals"
@@ -622,12 +622,12 @@ Create an application, given an already open display \fIdpy\fR and using \fIargc
 This is available only on X11.
 .SH "QApplication::~QApplication ()\fC [virtual]\fR"
 Cleans up any window system resources that were allocated by this application. Sets the global variable \fCqApp\fR to 0.
-.SH "void QApplication::aboutQt ()\fC [slot]\fR"
+.SH "void QApplication::aboutTQt ()\fC [slot]\fR"
 Displays a simple message box about Qt. The message includes the version number of Qt being used by the application.
 .PP
 This is useful for inclusion in the Help menu of an application. See the examples/menu/menu.cpp example.
 .PP
-This function is a convenience slot for QMessageBox::aboutQt().
+This function is a convenience slot for QMessageBox::aboutTQt().
 .SH "void QApplication::aboutToQuit ()\fC [signal]\fR"
 This signal is emitted when the application is about to quit the main event loop, e.g. when the event loop level drops to zero. This may happen either after a call to quit() from inside the application or when the users shuts down the entire desktop session.
 .PP

@@ -1125,7 +1125,7 @@ QMessageBox::warning(QWidget *, const char *, const char *, int, int, int)
 QMessageBox::critical(QWidget *, const char *, const char *, const char *, const char *, const char *, int, int)
 QMessageBox::critical(QWidget *, const char *, const char *, int, int, int)
 QMessageBox::about(QWidget *, const char *, const char *)
-QMessageBox::aboutQt(QWidget *, const char *)
+QMessageBox::aboutTQt(QWidget *, const char *)
 QMessageBox::message(const char *, const char *, const char *, QWidget *, const char *)
 QMessageBox::buttonText(void) const
 QMessageBox::query(const char *, const char *, const char *, const char *, QWidget *, const char *)

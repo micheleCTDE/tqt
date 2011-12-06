@@ -135,7 +135,7 @@
     <keyword ref="qapplication.html#ColorSpec">ColorSpec</keyword>
     <keyword ref="qapplication.html#Encoding">Encoding</keyword>
     <keyword ref="qapplication.html#Type">Type</keyword>
-    <keyword ref="qapplication.html#aboutQt">aboutQt</keyword>
+    <keyword ref="qapplication.html#aboutTQt">aboutTQt</keyword>
     <keyword ref="qapplication.html#aboutToQuit">aboutToQuit</keyword>
     <keyword ref="qapplication.html#activeModalWidget">activeModalWidget</keyword>
     <keyword ref="qapplication.html#activePopupWidget">activePopupWidget</keyword>
@@ -4822,7 +4822,7 @@
     <keyword ref="qmessagebox.html">QMessageBox</keyword>
     <keyword ref="qmessagebox.html#Icon">Icon</keyword>
     <keyword ref="qmessagebox.html#about">about</keyword>
-    <keyword ref="qmessagebox.html#aboutQt">aboutQt</keyword>
+    <keyword ref="qmessagebox.html#aboutTQt">aboutTQt</keyword>
     <keyword ref="qmessagebox.html#adjustSize">adjustSize</keyword>
     <keyword ref="qmessagebox.html#buttonText">buttonText</keyword>
     <keyword ref="qmessagebox.html#critical">critical</keyword>

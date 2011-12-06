@@ -237,7 +237,7 @@
 "QApplication::ColorSpec" qapplication.html#ColorSpec
 "QApplication::Encoding" qapplication.html#Encoding
 "QApplication::Type" qapplication.html#Type
-"QApplication::aboutQt" qapplication.html#aboutQt
+"QApplication::aboutTQt" qapplication.html#aboutTQt
 "QApplication::aboutToQuit" qapplication.html#aboutToQuit
 "QApplication::activeModalWidget" qapplication.html#activeModalWidget
 "QApplication::activePopupWidget" qapplication.html#activePopupWidget
@@ -4150,7 +4150,7 @@
 "QMessageBox" qmessagebox.html
 "QMessageBox::Icon" qmessagebox.html#Icon
 "QMessageBox::about" qmessagebox.html#about
-"QMessageBox::aboutQt" qmessagebox.html#aboutQt
+"QMessageBox::aboutTQt" qmessagebox.html#aboutTQt
 "QMessageBox::adjustSize" qmessagebox.html#adjustSize
 "QMessageBox::buttonText" qmessagebox.html#buttonText
 "QMessageBox::critical" qmessagebox.html#critical
