@@ -55,7 +55,7 @@ class TQWidget;
 class TQWidgetFactoryPrivate;
 class UibStrTable;
 
-class TQWidgetFactory
+class Q_EXPORT TQWidgetFactory
 {
 public:
     TQWidgetFactory();
