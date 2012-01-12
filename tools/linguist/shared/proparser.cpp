@@ -207,6 +207,7 @@ TQMap<TQString, TQString> proFileTagMap( const TQString& text )
 		    buff[read_in] = '\0';
 		    after += buff;
 		}
+		pclose( proc );
 		(*it).replace( i, callToSystem.matchedLength(), after );
 		i += after.length();
 	    }
