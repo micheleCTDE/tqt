@@ -805,7 +805,7 @@ void sqliteRealToSortable(double r, char *z){
   ** This means we can not use the traditional base-64 digit set. */
   static const char zDigit[] = 
      "0123456789"
-     "ABCDEFGHIJKLMNOPTQRSTUVWXYZ"
+     "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
      "abcdefghijklmnopqrstuvwxyz"
      "|~";
   if( r<0.0 ){

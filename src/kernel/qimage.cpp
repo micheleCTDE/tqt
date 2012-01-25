@@ -5867,7 +5867,7 @@ static const char* xpm_color_name( int cpp, int index )
 {
     static char returnable[5];
     static const char code[] = ".#abcdefghijklmnopqrstuvwxyzABCD"
-			       "EFGHIJKLMNOPTQRSTUVWXYZ0123456789";
+			       "EFGHIJKLMNOPQRSTUVWXYZ0123456789";
     // cpp is limited to 4 and index is limited to 64^cpp
     if ( cpp > 1 ) {
 	if ( cpp > 2 ) {
