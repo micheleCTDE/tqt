@@ -776,6 +776,25 @@ TQSize qt_naturalWidgetSize( TQWidget *w ) {
 */
 
 /*!
+    \enum TQt::NETWMFlags
+
+    \keyword NETWM flag
+
+    This enum type is used to specify various NETWM properties
+    under X11 and similar systems.
+
+    The main types are
+
+    \value WX11DisableMove
+    \value WX11DisableClose
+    \value WX11DisableResize
+    \value WX11DisableMinimize
+    \value WX11DisableMaximize
+    \value WX11DisableShade
+
+*/
+
+/*!
     \enum TQt::WidgetState
 
     Internal flags.
@@ -874,6 +893,7 @@ TQWidget::TQWidget( TQWidget *parent, const char *name, WFlags f )
     winid = 0;					// default attributes
     widget_state = 0;
     widget_flags = f;
+    netwm_flags = 0;
     focus_policy = 0;
     own_font = 0;
     own_palette = 0;

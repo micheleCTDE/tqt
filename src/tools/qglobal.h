@@ -43,11 +43,11 @@
 
 #define TQT_REAL_TQT 1
 
-#define QT_VERSION_STR   "3.3.8d"
+#define QT_VERSION_STR   "3.4.0"
 /*
    QT_VERSION is (major << 16) + (minor << 8) + patch.
  */
-#define QT_VERSION 0x030308
+#define QT_VERSION 0x030400
 
 /*
    The operating system, must be one of: (Q_OS_x)
