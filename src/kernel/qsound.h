@@ -101,7 +101,7 @@ public:
     virtual ~TQAuBucket();
 };
 
-class TQAuServer : public TQObject {
+class Q_EXPORT TQAuServer : public TQObject {
     Q_OBJECT
 
 public:
