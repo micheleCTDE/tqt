@@ -36,13 +36,13 @@
 **
 **********************************************************************/
 
-#include "qsplashscreen.h"
+#include "ntqsplashscreen.h"
 
 #ifndef QT_NO_SPLASHSCREEN
 
-#include "qapplication.h"
-#include "qpainter.h"
-#include "qpixmap.h"
+#include "ntqapplication.h"
+#include "ntqpainter.h"
+#include "ntqpixmap.h"
 
 class TQSplashScreenPrivate
 {
@@ -54,7 +54,7 @@ public:
 };
 
 /*!
-   \class TQSplashScreen qsplashscreen.h
+   \class TQSplashScreen ntqsplashscreen.h
    \brief The TQSplashScreen widget provides a splash screen that can
    be shown during application startup.
 

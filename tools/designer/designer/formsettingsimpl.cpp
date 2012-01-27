@@ -39,13 +39,13 @@
 #include "mainwindow.h"
 #include "project.h"
 
-#include <qmultilineedit.h>
-#include <qpushbutton.h>
-#include <qcombobox.h>
-#include <qradiobutton.h>
-#include <qlineedit.h>
-#include <qspinbox.h>
-#include <qcheckbox.h>
+#include <ntqmultilineedit.h>
+#include <ntqpushbutton.h>
+#include <ntqcombobox.h>
+#include <ntqradiobutton.h>
+#include <ntqlineedit.h>
+#include <ntqspinbox.h>
+#include <ntqcheckbox.h>
 
 FormSettings::FormSettings( TQWidget *parent, FormWindow *fw )
     : FormSettingsBase( parent, 0, TRUE ), formwindow( fw )

@@ -33,11 +33,11 @@
 
 #include "colorbutton.h"
 
-#include <qapplication.h>
-#include <qcolordialog.h>
-#include <qpainter.h>
-#include <qdragobject.h>
-#include <qstyle.h>
+#include <ntqapplication.h>
+#include <ntqcolordialog.h>
+#include <ntqpainter.h>
+#include <ntqdragobject.h>
+#include <ntqstyle.h>
 
 
 ColorButton::ColorButton(TQWidget *parent, const char *name)

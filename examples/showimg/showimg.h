@@ -10,8 +10,8 @@
 #ifndef SHOWIMG_H
 #define SHOWIMG_H
 
-#include <qwidget.h>
-#include <qimage.h>
+#include <ntqwidget.h>
+#include <ntqimage.h>
 
 
 class TQLabel;

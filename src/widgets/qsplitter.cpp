@@ -38,19 +38,19 @@
 **
 **********************************************************************/
 
-#include "qsplitter.h"
+#include "ntqsplitter.h"
 #ifndef QT_NO_SPLITTER
 
-#include "qlayout.h"
+#include "ntqlayout.h"
 #include "../kernel/qlayoutengine_p.h"
-#include "qapplication.h"
-#include "qbitmap.h"
-#include "qdrawutil.h"
-#include "qmemarray.h"
-#include "qobjectlist.h"
-#include "qpainter.h"
-#include "qptrlist.h"
-#include "qstyle.h"
+#include "ntqapplication.h"
+#include "ntqbitmap.h"
+#include "ntqdrawutil.h"
+#include "ntqmemarray.h"
+#include "ntqobjectlist.h"
+#include "ntqpainter.h"
+#include "ntqptrlist.h"
+#include "ntqstyle.h"
 
 const uint Default = QT_QSPLITTER_DEFAULT;
 

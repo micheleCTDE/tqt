@@ -38,14 +38,14 @@
 **
 **********************************************************************/
 
-#include "qbitarray.h"
-#include "qdatastream.h"
+#include "ntqbitarray.h"
+#include "ntqdatastream.h"
 
 #define SHBLOCK	 ((bitarr_data*)(sharedBlock()))
 
 
 /*!
-    \class TQBitVal qbitarray.h
+    \class TQBitVal ntqbitarray.h
     \reentrant
     \brief The TQBitVal class is an internal class, used with TQBitArray.
 
@@ -84,7 +84,7 @@
 
 
 /*!
-    \class TQBitArray qbitarray.h
+    \class TQBitArray ntqbitarray.h
     \reentrant
     \brief The TQBitArray class provides an array of bits.
 

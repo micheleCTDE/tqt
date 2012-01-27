@@ -572,9 +572,9 @@ Note that this attribute is not supported on many windowing systems and will hav
     </connection>
 </connections>
 <includes>
-    <include location="global" impldecl="in declaration">qguardedptr.h</include>
-    <include location="global" impldecl="in declaration">qvbox.h</include>
-    <include location="global" impldecl="in implementation">qfiledialog.h</include>
+    <include location="global" impldecl="in declaration">ntqguardedptr.h</include>
+    <include location="global" impldecl="in declaration">ntqvbox.h</include>
+    <include location="global" impldecl="in implementation">ntqfiledialog.h</include>
 </includes>
 <variables>
     <variable access="private">TQGuardedPtr&lt;TQVBox&gt; widget;</variable>

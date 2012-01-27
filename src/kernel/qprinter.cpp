@@ -38,13 +38,13 @@
 **
 **********************************************************************/
 
-#include "qprinter.h"
+#include "ntqprinter.h"
 #include "qprinter_p.h"
 
 #ifndef QT_NO_PRINTER
 
 /*!
-    \class TQPrinter qprinter.h
+    \class TQPrinter ntqprinter.h
     \brief The TQPrinter class is a paint device that paints on a printer.
 
     \ingroup images

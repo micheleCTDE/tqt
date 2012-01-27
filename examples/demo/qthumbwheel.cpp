@@ -41,9 +41,9 @@
 #include "qthumbwheel.h"
 
 #ifndef QT_NO_THUMBWHEEL
-#include <qpainter.h>
-#include <qdrawutil.h>
-#include <qpixmap.h>
+#include <ntqpainter.h>
+#include <ntqdrawutil.h>
+#include <ntqpixmap.h>
 #include <math.h>
 
 static const double m_pi = 3.14159265358979323846;

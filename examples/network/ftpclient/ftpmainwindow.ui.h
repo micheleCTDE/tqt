@@ -18,14 +18,14 @@
 **
 *****************************************************************************/
 
-#include <qftp.h>
-#include <qlineedit.h>
-#include <qspinbox.h>
-#include <qstatusbar.h>
-#include <qmessagebox.h>
-#include <qfiledialog.h>
-#include <qprogressdialog.h>
-#include <qapplication.h>
+#include <ntqftp.h>
+#include <ntqlineedit.h>
+#include <ntqspinbox.h>
+#include <ntqstatusbar.h>
+#include <ntqmessagebox.h>
+#include <ntqfiledialog.h>
+#include <ntqprogressdialog.h>
+#include <ntqapplication.h>
 
 #include "connectdialog.h"
 #include "ftpviewitem.h"

@@ -7,10 +7,10 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qdatetime.h>
-#include <qsqldatabase.h>
-#include <qsqlcursor.h>
+#include <ntqapplication.h>
+#include <ntqdatetime.h>
+#include <ntqsqldatabase.h>
+#include <ntqsqlcursor.h>
 #include "../connection.h"
 
 class TQSqlRecord;

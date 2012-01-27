@@ -40,16 +40,16 @@
 #include "listboxdnd.h"
 #include "listboxrename.h"
 
-#include <qlistview.h>
-#include <qheader.h>
-#include <qlistbox.h>
-#include <qlineedit.h>
-#include <qcheckbox.h>
-#include <qlabel.h>
-#include <qtabwidget.h>
-#include <qspinbox.h>
-#include <qpushbutton.h>
-#include <qptrstack.h>
+#include <ntqlistview.h>
+#include <ntqheader.h>
+#include <ntqlistbox.h>
+#include <ntqlineedit.h>
+#include <ntqcheckbox.h>
+#include <ntqlabel.h>
+#include <ntqtabwidget.h>
+#include <ntqspinbox.h>
+#include <ntqpushbutton.h>
+#include <ntqptrstack.h>
 
 ListViewEditor::ListViewEditor( TQWidget *parent, TQListView *lv, FormWindow *fw )
     : ListViewEditorBase( parent, 0, TRUE ), listview( lv ), formwindow( fw )

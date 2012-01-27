@@ -43,12 +43,12 @@
 #include <math.h>
 #include <stdlib.h>
 
-#include "qlocale.h"
+#include "ntqlocale.h"
 #include "qlocale_p.h"
-#include "qnamespace.h"
+#include "ntqnamespace.h"
 
 #ifdef QT_QLOCALE_USES_FCVT
-# include <qmutex.h>
+# include <ntqmutex.h>
 # include <private/qmutexpool_p.h>
 #endif
 

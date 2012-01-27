@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 #include "qip.h"
 #include "client.h"

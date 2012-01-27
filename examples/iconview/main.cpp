@@ -7,13 +7,13 @@
 **
 *****************************************************************************/
 
-#include <qiconview.h>
-#include <qapplication.h>
-#include <qdragobject.h>
-#include <qpixmap.h>
-#include <qiconset.h>
+#include <ntqiconview.h>
+#include <ntqapplication.h>
+#include <ntqdragobject.h>
+#include <ntqpixmap.h>
+#include <ntqiconset.h>
 
-#include <qmime.h>
+#include <ntqmime.h>
 #include <stdio.h>
 
 class ListenDND : public TQObject

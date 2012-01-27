@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "qsqldriverplugin.h"
+#include "ntqsqldriverplugin.h"
 
 #ifndef QT_NO_SQL
 #ifndef QT_NO_COMPONENT
@@ -46,7 +46,7 @@
 #include "qsqldriverinterface_p.h"
 
 /*!
-    \class TQSqlDriverPlugin qsqldriverplugin.h
+    \class TQSqlDriverPlugin ntqsqldriverplugin.h
     \brief The TQSqlDriverPlugin class provides an abstract base for custom TQSqlDriver plugins.
 
     \ingroup plugins

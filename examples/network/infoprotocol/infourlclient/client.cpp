@@ -7,10 +7,10 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qtextedit.h>
-#include <qpushbutton.h>
-#include <qfiledialog.h>
+#include <ntqapplication.h>
+#include <ntqtextedit.h>
+#include <ntqpushbutton.h>
+#include <ntqfiledialog.h>
 
 #include "qip.h"
 #include "client.h"

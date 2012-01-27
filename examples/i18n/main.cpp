@@ -7,17 +7,17 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qtranslator.h>
-#include <qfileinfo.h>
-#include <qmessagebox.h>
-#include <qcheckbox.h>
-#include <qvbox.h>
-#include <qlayout.h>
-#include <qbuttongroup.h>
-#include <qpushbutton.h>
-#include <qsignalmapper.h>
-#include <qtextcodec.h>
+#include <ntqapplication.h>
+#include <ntqtranslator.h>
+#include <ntqfileinfo.h>
+#include <ntqmessagebox.h>
+#include <ntqcheckbox.h>
+#include <ntqvbox.h>
+#include <ntqlayout.h>
+#include <ntqbuttongroup.h>
+#include <ntqpushbutton.h>
+#include <ntqsignalmapper.h>
+#include <ntqtextcodec.h>
 #include <stdlib.h>
 
 #if defined(Q_OS_UNIX)

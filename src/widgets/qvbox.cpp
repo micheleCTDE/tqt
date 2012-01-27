@@ -39,11 +39,11 @@
 **********************************************************************/
 
 
-#include "qvbox.h"
+#include "ntqvbox.h"
 #ifndef QT_NO_VBOX
 
 /*!
-    \class TQVBox qvbox.h
+    \class TQVBox ntqvbox.h
     \brief The TQVBox widget provides vertical geometry management of
     its child widgets.
 

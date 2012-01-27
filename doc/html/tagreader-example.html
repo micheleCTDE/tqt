@@ -54,7 +54,7 @@ indented corresponding to their nesting
 #ifndef STRUCTUREPARSER_H
 #define STRUCTUREPARSER_H
 
-#include &lt;<a href="qxml-h.html">qxml.h</a>&gt;
+#include &lt;<a href="qxml-h.html">ntqxml.h</a>&gt;
 
 class TQString;
 
@@ -62,12 +62,12 @@ class StructureParser : public <a href="qxmldefaulthandler.html">TQXmlDefaultHan
 {
 public:
     bool startDocument();
-    bool startElement( const <a href="qstring.html">TQString</a>&amp;, const <a href="qstring.html">TQString</a>&amp;, const <a href="qstring.html">TQString</a>&amp; ,
+    bool startElement( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp; ,
                        const <a href="qxmlattributes.html">TQXmlAttributes</a>&amp; );
-    bool endElement( const <a href="qstring.html">TQString</a>&amp;, const <a href="qstring.html">TQString</a>&amp;, const <a href="qstring.html">TQString</a>&amp; );
+    bool endElement( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp; );
 
 private:
-    <a href="qstring.html">TQString</a> indent;
+    <a href="ntqstring.html">TQString</a> indent;
 };
 
 #endif
@@ -88,7 +88,7 @@ private:
 #include "structureparser.h"
 
 #include &lt;stdio.h&gt;
-#include &lt;<a href="qstring-h.html">qstring.h</a>&gt;
+#include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
 
 <a name="x1903"></a>bool StructureParser::<a href="qxmlcontenthandler.html#startDocument">startDocument</a>()
 {
@@ -96,8 +96,8 @@ private:
     return TRUE;
 }
 
-<a name="x1904"></a>bool StructureParser::<a href="qxmlcontenthandler.html#startElement">startElement</a>( const <a href="qstring.html">TQString</a>&amp;, const <a href="qstring.html">TQString</a>&amp;,
-                                    const <a href="qstring.html">TQString</a>&amp; qName,
+<a name="x1904"></a>bool StructureParser::<a href="qxmlcontenthandler.html#startElement">startElement</a>( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;,
+                                    const <a href="ntqstring.html">TQString</a>&amp; qName,
                                     const <a href="qxmlattributes.html">TQXmlAttributes</a>&amp; )
 {
     printf( "%s%s\n", (const char*)indent, (const char*)qName );
@@ -105,7 +105,7 @@ private:
     return TRUE;
 }
 
-<a name="x1902"></a>bool StructureParser::<a href="qxmlcontenthandler.html#endElement">endElement</a>( const <a href="qstring.html">TQString</a>&amp;, const <a href="qstring.html">TQString</a>&amp;, const <a href="qstring.html">TQString</a>&amp; )
+<a name="x1902"></a>bool StructureParser::<a href="qxmlcontenthandler.html#endElement">endElement</a>( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp; )
 {
     indent.remove( (uint)0, 4 );
     return TRUE;
@@ -125,9 +125,9 @@ private:
 *****************************************************************************/
 
 #include "structureparser.h"
-#include &lt;<a href="qfile-h.html">qfile.h</a>&gt;
-#include &lt;<a href="qxml-h.html">qxml.h</a>&gt;
-#include &lt;<a href="qwindowdefs-h.html">qwindowdefs.h</a>&gt;
+#include &lt;<a href="qfile-h.html">ntqfile.h</a>&gt;
+#include &lt;<a href="qxml-h.html">ntqxml.h</a>&gt;
+#include &lt;<a href="qwindowdefs-h.html">ntqwindowdefs.h</a>&gt;
 
 int main( int argc, char **argv )
 {
@@ -139,7 +139,7 @@ int main( int argc, char **argv )
     <a href="qxmlsimplereader.html">TQXmlSimpleReader</a> reader;
 <a name="x1906"></a>    reader.<a href="qxmlreader.html#setContentHandler">setContentHandler</a>( &amp;handler );
     for ( int i=1; i &lt; argc; i++ ) {
-        <a href="qfile.html">TQFile</a> xmlFile( argv[i] );
+        <a href="ntqfile.html">TQFile</a> xmlFile( argv[i] );
         <a href="qxmlinputsource.html">TQXmlInputSource</a> source( &amp;xmlFile );
 <a name="x1905"></a>        reader.<a href="qxmlsimplereader.html#parse">parse</a>( source );
     }

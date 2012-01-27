@@ -13,8 +13,8 @@
 // distribution.
 //
 
-#include <qgl.h>
-#include <qapplication.h>
+#include <ntqgl.h>
+#include <ntqapplication.h>
 #include <math.h>
 
 #if defined(Q_CC_MSVC)

@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "qtextview.h"
+#include "ntqtextview.h"
 
 #ifndef QT_NO_TEXTVIEW
 

@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qvbuttongroup.h"
+#include "ntqvbuttongroup.h"
 #ifndef QT_NO_VBUTTONGROUP
 
 /*!
-  \class TQVButtonGroup qvbuttongroup.h
+  \class TQVButtonGroup ntqvbuttongroup.h
   \brief The TQVButtonGroup widget organizes TQButton widgets in a
   vertical column.
 

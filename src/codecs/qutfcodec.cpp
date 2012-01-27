@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "qutfcodec.h"
+#include "ntqutfcodec.h"
 
 #ifndef QT_NO_TEXTCODEC
 

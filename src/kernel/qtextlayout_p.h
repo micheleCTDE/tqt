@@ -38,9 +38,9 @@
 #define TQTEXTLAYOUT_P_H
 
 #ifndef QT_H
-#include "qstring.h"
-#include "qnamespace.h"
-#include "qrect.h"
+#include "ntqstring.h"
+#include "ntqnamespace.h"
+#include "ntqrect.h"
 #endif // QT_H
 
 class TQTextEngine;

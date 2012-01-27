@@ -31,12 +31,12 @@
 **
 **********************************************************************/
 
-#include <qfile.h>
-#include <qtextstream.h>
-#include <qvaluelist.h>
-#include <qstrlist.h>
-#include <qmetaobject.h>
-#include <qapplication.h>
+#include <ntqfile.h>
+#include <ntqtextstream.h>
+#include <ntqvaluelist.h>
+#include <ntqstrlist.h>
+#include <ntqmetaobject.h>
+#include <ntqapplication.h>
 
 // STEP1: Include header files of the widgets for which a description
 // should be created here. If you have a widget which is defined in

@@ -7,12 +7,12 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qlabel.h>
-#include <qsplitter.h>
-#include <qmultilineedit.h>
+#include <ntqapplication.h>
+#include <ntqlabel.h>
+#include <ntqsplitter.h>
+#include <ntqmultilineedit.h>
 
-#include <qpainter.h>
+#include <ntqpainter.h>
 
 
 class Test : public TQWidget {

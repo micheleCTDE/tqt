@@ -38,24 +38,24 @@
 **
 **********************************************************************/
 
-#include "qtabwidget.h"
+#include "ntqtabwidget.h"
 #ifndef QT_NO_TABWIDGET
-#include "qobjectlist.h"
-#include "qtabbar.h"
-#include "qapplication.h"
-#include "qwidgetstack.h"
-#include "qbitmap.h"
-#include "qaccel.h"
-#include "qstyle.h"
-#include "qpainter.h"
-#include "qtoolbutton.h"
+#include "ntqobjectlist.h"
+#include "ntqtabbar.h"
+#include "ntqapplication.h"
+#include "ntqwidgetstack.h"
+#include "ntqbitmap.h"
+#include "ntqaccel.h"
+#include "ntqstyle.h"
+#include "ntqpainter.h"
+#include "ntqtoolbutton.h"
 
 #ifdef Q_OS_MACX
 #include <qmacstyle_mac.h>
 #endif
 
 /*!
-    \class TQTabWidget qtabwidget.h
+    \class TQTabWidget ntqtabwidget.h
     \brief The TQTabWidget class provides a stack of tabbed widgets.
 
     \ingroup organizers

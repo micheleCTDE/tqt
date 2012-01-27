@@ -1,7 +1,7 @@
 #ifndef STARTUP_H
 #define STARTUP_H
 
-#include <qobject.h>
+#include <ntqobject.h>
 
 class TQSocket;
 class RemoteCtrlImpl;

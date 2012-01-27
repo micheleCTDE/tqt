@@ -6,16 +6,16 @@
 ** program may be used, distributed and modified without limitation.
 **
 *****************************************************************************/
-#include <qapplication.h>
-#include <qwidget.h>
-#include <qpushbutton.h>
-#include <qmultilineedit.h>
-#include <qthread.h>
-#include <qsemaphore.h>
-#include <qmutex.h>
-#include <qlayout.h>
-#include <qmessagebox.h>
-#include <qlabel.h>
+#include <ntqapplication.h>
+#include <ntqwidget.h>
+#include <ntqpushbutton.h>
+#include <ntqmultilineedit.h>
+#include <ntqthread.h>
+#include <ntqsemaphore.h>
+#include <ntqmutex.h>
+#include <ntqlayout.h>
+#include <ntqmessagebox.h>
+#include <ntqlabel.h>
 
 #if defined(QT_NO_THREAD)
 #  error Thread support not enabled.

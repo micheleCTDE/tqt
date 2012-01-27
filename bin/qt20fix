@@ -195,7 +195,7 @@ sub parseline{
 );
 
 if ( defined( $ENV{"QTDIR"} ) &&
-     open( I, "< ". $ENV{"QTDIR"} . "/src/kernel/q1xcompatibility.h" ) ) {
+     open( I, "< ". $ENV{"QTDIR"} . "/src/kernel/ntq1xcompatibility.h" ) ) {
     while( <I> ) {
 	if ( /\#define\s+([a-zA-Z0-9_]+)\s+(\S+)/ ) {
 	    if ( !defined( $globals{$1} ) ) {

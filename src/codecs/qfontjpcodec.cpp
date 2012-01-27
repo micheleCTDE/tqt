@@ -42,7 +42,7 @@
 
 #ifndef QT_NO_CODECS
 #ifndef QT_NO_BIG_CODECS
-#include "qjpunicode.h"
+#include "ntqjpunicode.h"
 
 
 // JIS X 0201

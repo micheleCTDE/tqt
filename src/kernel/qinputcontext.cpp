@@ -35,15 +35,15 @@
 
 //#define QT_NO_IM_PREEDIT_RELOCATION
 
-#include "qinputcontext.h"
+#include "ntqinputcontext.h"
 
 #ifndef QT_NO_IM
 
 #include "qplatformdefs.h"
 
-#include "qapplication.h"
-#include "qwidget.h"
-#include "qpopupmenu.h"
+#include "ntqapplication.h"
+#include "ntqwidget.h"
+#include "ntqpopupmenu.h"
 
 #include <stdlib.h>
 #include <limits.h>
@@ -93,7 +93,7 @@ public:
 
 // UPDATED COMMENT REQUIRED -- 2004-07-08 YamaKen
 /*!
-    \class TQInputContext qinputcontext.h
+    \class TQInputContext ntqinputcontext.h
     \brief The TQInputContext class abstracts the input method dependent data and composing state.
 
     \ingroup i18n

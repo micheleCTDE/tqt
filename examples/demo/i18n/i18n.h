@@ -1,7 +1,7 @@
 #ifndef I18N_H
 #define I18N_H
 
-#include <qmainwindow.h>
+#include <ntqmainwindow.h>
 
 class TQWorkspace;
 class TQAction;

@@ -12,7 +12,7 @@
 #ifndef GEAR_H
 #define GEAR_H
 
-#include <qgl.h>
+#include <ntqgl.h>
 
 class GearWidget : public TQGLWidget
 {

@@ -34,18 +34,18 @@
 #ifndef PROJECT_H
 #define PROJECT_H
 
-#include <qfeatures.h>
+#include <ntqfeatures.h>
 
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qptrlist.h>
-#include <qmap.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqptrlist.h>
+#include <ntqmap.h>
 #include <private/qpluginmanager_p.h>
 #include "../interfaces/projectsettingsiface.h"
 #include "sourcefile.h"
 #include "formfile.h"
-#include <qobjectlist.h>
-#include <qptrdict.h>
+#include <ntqobjectlist.h>
+#include <ntqptrdict.h>
 #include "formfile.h"
 
 class TQObjectList;

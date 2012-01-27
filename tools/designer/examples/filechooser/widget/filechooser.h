@@ -1,8 +1,8 @@
 #ifndef FILECHOOSER_H
 #define FILECHOOSER_H
 
-#include <qwidget.h>
-#include <qwidgetplugin.h>
+#include <ntqwidget.h>
+#include <ntqwidgetplugin.h>
 
 class TQLineEdit;
 class TQPushButton;

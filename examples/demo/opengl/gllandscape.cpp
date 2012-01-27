@@ -1,4 +1,4 @@
-#include <qimage.h>
+#include <ntqimage.h>
 #include "gllandscape.h"
 
 

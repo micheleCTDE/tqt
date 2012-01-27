@@ -13,9 +13,9 @@
 
 #ifndef POPUP_H
 #define POPUP_H
-#include <qlabel.h>
-#include <qpushbutton.h>
-#include <qlineedit.h>
+#include <ntqlabel.h>
+#include <ntqpushbutton.h>
+#include <ntqlineedit.h>
 
 class FancyPopup : public TQLabel
 {

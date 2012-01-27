@@ -7,8 +7,8 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qstylefactory.h>
+#include <ntqapplication.h>
+#include <ntqstylefactory.h>
 #include "widgets.h"
 
 class MyWidgetView : public WidgetView

@@ -34,8 +34,8 @@
 #ifndef MULTILINEEDITORIMPL_H
 #define MULTILINEEDITORIMPL_H
 
-#include <qaction.h>
-#include <qtextedit.h>
+#include <ntqaction.h>
+#include <ntqtextedit.h>
 #include <private/qrichtext_p.h>
 #include "multilineeditor.h"
 

@@ -21,25 +21,25 @@
 #      undef _GLIBCPP_FULLY_COMPLIANT_HEADERS  // Makes qlocale.cpp compile
 #    endif
 #  endif
-#include <qmap.h>		    // I must be first!
+#include <ntqmap.h>		    // I must be first!
 #include <private/qucomextra_p.h>  // All moc genereated code has this include
-#include <qapplication.h>
-#include <qbitmap.h>
-#include <qcursor.h>
-#include <qdatetime.h>
-#include <qglobal.h>
-#include <qimage.h>
-#include <qmetaobject.h>  // All moc genereated code has this include
-#include <qobject.h>
-#include <qpainter.h>
-#include <qpixmap.h>
+#include <ntqapplication.h>
+#include <ntqbitmap.h>
+#include <ntqcursor.h>
+#include <ntqdatetime.h>
+#include <ntqglobal.h>
+#include <ntqimage.h>
+#include <ntqmetaobject.h>  // All moc genereated code has this include
+#include <ntqobject.h>
+#include <ntqpainter.h>
+#include <ntqpixmap.h>
 #include <qplatformdefs.h>
-#include <qptrlist.h>
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qstyle.h>
-#include <qtimer.h>
-#include <qwidget.h>
+#include <ntqptrlist.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqstyle.h>
+#include <ntqtimer.h>
+#include <ntqwidget.h>
 
 #include <limits.h>
 #include <stdlib.h>

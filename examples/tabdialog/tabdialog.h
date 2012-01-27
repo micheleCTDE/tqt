@@ -10,9 +10,9 @@
 #ifndef TABDIALOG_H
 #define TABDIALOG_H
 
-#include <qtabdialog.h>
-#include <qstring.h>
-#include <qfileinfo.h>
+#include <ntqtabdialog.h>
+#include <ntqstring.h>
+#include <ntqfileinfo.h>
 
 class TabDialog : public TQTabDialog
 {

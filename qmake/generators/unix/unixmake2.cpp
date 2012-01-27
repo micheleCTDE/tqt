@@ -39,9 +39,9 @@
 #include "unixmake.h"
 #include "option.h"
 #include "meta.h"
-#include <qregexp.h>
-#include <qfile.h>
-#include <qdir.h>
+#include <ntqregexp.h>
+#include <ntqfile.h>
+#include <ntqdir.h>
 #include <time.h>
 
 TQString mkdir_p_asstring(const TQString &dir);

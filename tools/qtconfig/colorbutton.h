@@ -34,7 +34,7 @@
 #ifndef COLORBUTTON_H
 #define COLORBUTTON_H
 
-#include <qbutton.h>
+#include <ntqbutton.h>
 
 
 class ColorButton : public TQButton

@@ -34,10 +34,10 @@
 #ifndef INDEX_H
 #define INDEX_H
 
-#include <qstringlist.h>
-#include <qdict.h>
-#include <qdatastream.h>
-#include <qobject.h>
+#include <ntqstringlist.h>
+#include <ntqdict.h>
+#include <ntqdatastream.h>
+#include <ntqobject.h>
 
 struct Document {
     Document( int d, int f ) : docNumber( d ), frequency( f ) {}

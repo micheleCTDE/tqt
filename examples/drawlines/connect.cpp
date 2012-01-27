@@ -7,9 +7,9 @@
 **
 *****************************************************************************/
 
-#include <qwidget.h>
-#include <qpainter.h>
-#include <qapplication.h>
+#include <ntqwidget.h>
+#include <ntqpainter.h>
+#include <ntqapplication.h>
 #include <stdlib.h>
 
 

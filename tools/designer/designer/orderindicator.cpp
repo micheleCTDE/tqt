@@ -31,14 +31,14 @@
 **
 **********************************************************************/
 
-#include <qvariant.h> // HP-UX compiler need this here
+#include <ntqvariant.h> // HP-UX compiler need this here
 
 #include "orderindicator.h"
 #include "formwindow.h"
 
-#include <qpainter.h>
-#include <qbitmap.h>
-#include <qapplication.h>
+#include <ntqpainter.h>
+#include <ntqbitmap.h>
+#include <ntqapplication.h>
 
 OrderIndicator::OrderIndicator( int i, TQWidget* w, FormWindow *fw )
     : TQWidget( fw, "order_indicator", WMouseNoMask ), formWindow( fw )

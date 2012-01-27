@@ -294,7 +294,7 @@
  *****************************************************************************/
 
 /*!
-    \class QCacheIterator qcache.h
+    \class QCacheIterator ntqcache.h
     \brief The QCacheIterator class provides an iterator for QCache collections.
 
     \ingroup collection

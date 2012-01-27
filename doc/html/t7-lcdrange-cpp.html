@@ -40,30 +40,30 @@ body { background: #ffffff; color: black; }
 
 #include "lcdrange.h"
 
-#include &lt;<a href="qslider-h.html">qslider.h</a>&gt;
-#include &lt;<a href="qlcdnumber-h.html">qlcdnumber.h</a>&gt;
+#include &lt;<a href="qslider-h.html">ntqslider.h</a>&gt;
+#include &lt;<a href="qlcdnumber-h.html">ntqlcdnumber.h</a>&gt;
 
-<a name="f26"></a>LCDRange::LCDRange( <a href="qwidget.html">TQWidget</a> *parent, const char *name )
-        : <a href="qvbox.html">TQVBox</a>( parent, name )
+<a name="f26"></a>LCDRange::LCDRange( <a href="ntqwidget.html">TQWidget</a> *parent, const char *name )
+        : <a href="ntqvbox.html">TQVBox</a>( parent, name )
 {
-    <a href="qlcdnumber.html">TQLCDNumber</a> *lcd  = new <a href="qlcdnumber.html">TQLCDNumber</a>( 2, this, "lcd"  );
-    slider = new <a href="qslider.html">TQSlider</a>( Horizontal, this, "slider" );
-    slider-&gt;<a href="qrangecontrol.html#setRange">setRange</a>( 0, 99 );
-    slider-&gt;<a href="qslider.html#setValue">setValue</a>( 0 );
-    <a href="qobject.html#connect">connect</a>( slider, SIGNAL(<a href="qslider.html#valueChanged">valueChanged</a>(int)),
-             lcd, SLOT(<a href="qlcdnumber.html#display">display</a>(int)) );
-    <a href="qobject.html#connect">connect</a>( slider, SIGNAL(<a href="qslider.html#valueChanged">valueChanged</a>(int)),
+    <a href="ntqlcdnumber.html">TQLCDNumber</a> *lcd  = new <a href="ntqlcdnumber.html">TQLCDNumber</a>( 2, this, "lcd"  );
+    slider = new <a href="ntqslider.html">TQSlider</a>( Horizontal, this, "slider" );
+    slider-&gt;<a href="ntqrangecontrol.html#setRange">setRange</a>( 0, 99 );
+    slider-&gt;<a href="ntqslider.html#setValue">setValue</a>( 0 );
+    <a href="ntqobject.html#connect">connect</a>( slider, SIGNAL(<a href="ntqslider.html#valueChanged">valueChanged</a>(int)),
+             lcd, SLOT(<a href="ntqlcdnumber.html#display">display</a>(int)) );
+    <a href="ntqobject.html#connect">connect</a>( slider, SIGNAL(<a href="ntqslider.html#valueChanged">valueChanged</a>(int)),
              SIGNAL(valueChanged(int)) );
 }
 
 int <a name="f27"></a>LCDRange::value() const
 {
-    return slider-&gt;<a href="qslider.html#value">value</a>();
+    return slider-&gt;<a href="ntqslider.html#value">value</a>();
 }
 
 void <a name="f28"></a>LCDRange::setValue( int value )
 {
-    slider-&gt;<a href="qslider.html#setValue">setValue</a>( value );
+    slider-&gt;<a href="ntqslider.html#setValue">setValue</a>( value );
 }
 </pre><!-- eof -->
 <p><address><hr><div align=center>

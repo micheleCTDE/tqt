@@ -132,7 +132,7 @@
   SUCH DAMAGE.
 */
 
-#include "qjiscodec.h"
+#include "ntqjiscodec.h"
 
 #ifndef QT_NO_BIG_CODECS
 

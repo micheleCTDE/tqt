@@ -38,18 +38,18 @@
 **
 **********************************************************************/
 
-#include "qscrollbar.h"
+#include "ntqscrollbar.h"
 #ifndef QT_NO_SCROLLBAR
-#include "qpainter.h"
-#include "qbitmap.h"
-#include "qapplication.h"
-#include "qtimer.h"
-#include "qstyle.h"
+#include "ntqpainter.h"
+#include "ntqbitmap.h"
+#include "ntqapplication.h"
+#include "ntqtimer.h"
+#include "ntqstyle.h"
 #ifndef QT_NO_CURSOR
-#include <qcursor.h>
+#include <ntqcursor.h>
 #endif
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "qaccessible.h"
+#include "ntqaccessible.h"
 #endif
 #include <limits.h>
 

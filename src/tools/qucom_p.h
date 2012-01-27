@@ -54,8 +54,8 @@
 //
 
 #ifndef QT_H
-#include "qstring.h"
-#include "quuid.h"
+#include "ntqstring.h"
+#include "ntquuid.h"
 #endif // QT_H
 
 #ifdef check

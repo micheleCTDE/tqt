@@ -38,12 +38,12 @@
 **
 **********************************************************************/
 
-#include "qtimer.h"
-#include "qsignal.h"
-#include "qobjectlist.h"
+#include "ntqtimer.h"
+#include "ntqsignal.h"
+#include "ntqobjectlist.h"
 
 /*!
-    \class TQTimer qtimer.h
+    \class TQTimer ntqtimer.h
     \brief The TQTimer class provides timer signals and single-shot timers.
 
     \ingroup time
@@ -302,8 +302,8 @@ bool TQSingleShotTimer::event( TQEvent * )
 
     Example:
     \code
-	#include <qapplication.h>
-	#include <qtimer.h>
+	#include <ntqapplication.h>
+	#include <ntqtimer.h>
 
 	int main( int argc, char **argv )
 	{

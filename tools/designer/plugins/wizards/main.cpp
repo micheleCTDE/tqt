@@ -32,14 +32,14 @@
 **********************************************************************/
 
 #include <designerinterface.h>
-#include <qfeatures.h>
-#include <qwidget.h>
+#include <ntqfeatures.h>
+#include <ntqwidget.h>
 #include <templatewizardiface.h>
 #ifndef QT_NO_SQL
 #include "sqlformwizardimpl.h"
 #endif
 #include "mainwindowwizard.h"
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 class StandardTemplateWizardInterface : public TemplateWizardInterface, public TQLibraryInterface
 {

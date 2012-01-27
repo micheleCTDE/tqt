@@ -38,25 +38,25 @@
 **
 **********************************************************************/
 
-#include "qcolordialog.h"
+#include "ntqcolordialog.h"
 
 #ifndef QT_NO_COLORDIALOG
 
-#include "qpainter.h"
-#include "qlayout.h"
-#include "qlabel.h"
-#include "qpushbutton.h"
-#include "qlineedit.h"
-#include "qimage.h"
-#include "qpixmap.h"
-#include "qdrawutil.h"
-#include "qvalidator.h"
-#include "qdragobject.h"
-#include "qgridview.h"
-#include "qapplication.h"
-#include "qstyle.h"
-#include "qsettings.h"
-#include "qpopupmenu.h"
+#include "ntqpainter.h"
+#include "ntqlayout.h"
+#include "ntqlabel.h"
+#include "ntqpushbutton.h"
+#include "ntqlineedit.h"
+#include "ntqimage.h"
+#include "ntqpixmap.h"
+#include "ntqdrawutil.h"
+#include "ntqvalidator.h"
+#include "ntqdragobject.h"
+#include "ntqgridview.h"
+#include "ntqapplication.h"
+#include "ntqstyle.h"
+#include "ntqsettings.h"
+#include "ntqpopupmenu.h"
 
 #ifdef Q_WS_MAC
 TQRgb macGetRgba( TQRgb initial, bool *ok, TQWidget *parent, const char* name );
@@ -1416,7 +1416,7 @@ void TQColorDialogPrivate::addCustom()
 
 
 /*!
-    \class TQColorDialog qcolordialog.h
+    \class TQColorDialog ntqcolordialog.h
     \brief The TQColorDialog class provides a dialog widget for specifying colors.
     \mainclass
     \ingroup dialogs

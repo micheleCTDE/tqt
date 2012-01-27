@@ -38,25 +38,25 @@
 **
 **********************************************************************/
 
-#include "qpushbutton.h"
+#include "ntqpushbutton.h"
 #ifndef QT_NO_PUSHBUTTON
-#include "qdialog.h"
-#include "qfontmetrics.h"
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qpixmap.h"
-#include "qbitmap.h"
-#include "qpopupmenu.h"
-#include "qguardedptr.h"
-#include "qapplication.h"
-#include "qtoolbar.h"
-#include "qstyle.h"
+#include "ntqdialog.h"
+#include "ntqfontmetrics.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqpixmap.h"
+#include "ntqbitmap.h"
+#include "ntqpopupmenu.h"
+#include "ntqguardedptr.h"
+#include "ntqapplication.h"
+#include "ntqtoolbar.h"
+#include "ntqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "qaccessible.h"
+#include "ntqaccessible.h"
 #endif
 
 /*!
-    \class TQPushButton qpushbutton.h
+    \class TQPushButton ntqpushbutton.h
     \brief The TQPushButton widget provides a command button.
 
     \ingroup basic

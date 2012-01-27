@@ -37,14 +37,14 @@
 **********************************************************************/
 
 #include "qeventloop_p.h" // includes qplatformdefs.h
-#include "qeventloop.h"
-#include "qapplication.h"
-#include "qbitarray.h"
+#include "ntqeventloop.h"
+#include "ntqapplication.h"
+#include "ntqbitarray.h"
 #include "qcolor_p.h"
 #include "qt_x11_p.h"
 
 #if defined(QT_THREAD_SUPPORT)
-#  include "qmutex.h"
+#  include "ntqmutex.h"
 #endif // QT_THREAD_SUPPORT
 
 #include <errno.h>

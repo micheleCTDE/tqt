@@ -9,25 +9,25 @@
 
 #include "application.h"
 
-#include <qimage.h>
-#include <qpixmap.h>
-#include <qtoolbar.h>
-#include <qtoolbutton.h>
-#include <qpopupmenu.h>
-#include <qmenubar.h>
-#include <qtextedit.h>
-#include <qfile.h>
-#include <qfiledialog.h>
-#include <qstatusbar.h>
-#include <qmessagebox.h>
-#include <qprinter.h>
-#include <qapplication.h>
-#include <qaccel.h>
-#include <qtextstream.h>
-#include <qpainter.h>
-#include <qpaintdevicemetrics.h>
-#include <qwhatsthis.h>
-#include <qsimplerichtext.h>
+#include <ntqimage.h>
+#include <ntqpixmap.h>
+#include <ntqtoolbar.h>
+#include <ntqtoolbutton.h>
+#include <ntqpopupmenu.h>
+#include <ntqmenubar.h>
+#include <ntqtextedit.h>
+#include <ntqfile.h>
+#include <ntqfiledialog.h>
+#include <ntqstatusbar.h>
+#include <ntqmessagebox.h>
+#include <ntqprinter.h>
+#include <ntqapplication.h>
+#include <ntqaccel.h>
+#include <ntqtextstream.h>
+#include <ntqpainter.h>
+#include <ntqpaintdevicemetrics.h>
+#include <ntqwhatsthis.h>
+#include <ntqsimplerichtext.h>
 
 #include "filesave.xpm"
 #include "fileopen.xpm"

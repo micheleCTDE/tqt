@@ -1,10 +1,10 @@
 
 #include "viewer.h"
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qtextview.h>
-#include <qpushbutton.h>
-#include <qlayout.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqtextview.h>
+#include <ntqpushbutton.h>
+#include <ntqlayout.h>
 
 Viewer::Viewer()
        :TQWidget()

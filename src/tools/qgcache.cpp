@@ -38,13 +38,13 @@
 **
 **********************************************************************/
 
-#include "qgcache.h"
-#include "qptrlist.h"
-#include "qdict.h"
-#include "qstring.h"
+#include "ntqgcache.h"
+#include "ntqptrlist.h"
+#include "ntqdict.h"
+#include "ntqstring.h"
 
 /*!
-  \class TQGCache qgcache.h
+  \class TQGCache ntqgcache.h
   \reentrant
   \ingroup shared
   \ingroup collection
@@ -672,7 +672,7 @@ void TQGCache::statistics() const
  *****************************************************************************/
 
 /*!
-  \class TQGCacheIterator qgcache.h
+  \class TQGCacheIterator ntqgcache.h
   \reentrant
   \ingroup shared
   \ingroup collection

@@ -6,9 +6,9 @@
 
 #include "printpanel.h"
 
-#include <qlabel.h>
-#include <qradiobutton.h>
-#include <qhbuttongroup.h>
+#include <ntqlabel.h>
+#include <ntqradiobutton.h>
+#include <ntqhbuttongroup.h>
 
 PrintPanel::PrintPanel( TQWidget *parent, const char *name )
     : TQVBox( parent, name )

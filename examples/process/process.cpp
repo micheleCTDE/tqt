@@ -7,13 +7,13 @@
 **
 *****************************************************************************/
 
-#include <qobject.h>
-#include <qprocess.h>
-#include <qvbox.h>
-#include <qtextview.h>
-#include <qpushbutton.h>
-#include <qapplication.h>
-#include <qmessagebox.h>
+#include <ntqobject.h>
+#include <ntqprocess.h>
+#include <ntqvbox.h>
+#include <ntqtextview.h>
+#include <ntqpushbutton.h>
+#include <ntqapplication.h>
+#include <ntqmessagebox.h>
 
 #include <stdlib.h>
 

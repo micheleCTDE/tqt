@@ -1,11 +1,11 @@
 /*!
-    \class QObjectList qobjectlist.h
+    \class QObjectList ntqobjectlist.h
     \brief The QObjectList class is a QPtrList of QObjects.
 
     \ingroup collection
     \ingroup tools
 
-    A QObjectList is a \link qptrlist.html
+    A QObjectList is a \link ntqptrlist.html
     QPtrList\<QObject\>\endlink. The list can be traversed using
     inherited functions, e.g. getFirst(), next(), etc., or using a
     QObjectListIterator iterator.
@@ -53,7 +53,7 @@
 
 
 /*!
-    \class QObjectListIterator qobjectlist.h
+    \class QObjectListIterator ntqobjectlist.h
     \brief The QObjectListIterator class provides an iterator for
     QObjectLists.
 

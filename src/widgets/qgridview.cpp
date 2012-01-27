@@ -39,14 +39,14 @@
 **********************************************************************/
 
 
-#include "qgridview.h"
+#include "ntqgridview.h"
 
 #ifndef QT_NO_GRIDVIEW
 
-#include "qpainter.h"
+#include "ntqpainter.h"
 
 /*!
-    \class TQGridView qgridview.h
+    \class TQGridView ntqgridview.h
     \brief The TQGridView class provides an abstract base for
     fixed-size grids.
 

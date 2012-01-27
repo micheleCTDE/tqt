@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "qsqlresult.h"
+#include "ntqsqlresult.h"
 #include "private/qsqlextension_p.h"
 
 #ifndef QT_NO_SQL

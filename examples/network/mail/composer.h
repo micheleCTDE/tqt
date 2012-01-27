@@ -10,7 +10,7 @@
 #ifndef COMPOSER_H
 #define COMPOSER_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 
 class TQLineEdit;

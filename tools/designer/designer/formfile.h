@@ -34,7 +34,7 @@
 #ifndef FORMFILE_H
 #define FORMFILE_H
 
-#include <qobject.h>
+#include <ntqobject.h>
 #include "timestamp.h"
 #include "metadatabase.h"
 

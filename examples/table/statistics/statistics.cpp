@@ -9,10 +9,10 @@
 
 #include "statistics.h"
 
-#include <qdir.h>
-#include <qstringlist.h>
-#include <qheader.h>
-#include <qcombobox.h>
+#include <ntqdir.h>
+#include <ntqstringlist.h>
+#include <ntqheader.h>
+#include <ntqcombobox.h>
 #include <stdlib.h>
 
 const char* dirs[] = {

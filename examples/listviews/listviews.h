@@ -10,12 +10,12 @@
 #ifndef LISTVIEWS_H
 #define LISTVIEWS_H
 
-#include <qsplitter.h>
-#include <qstring.h>
-#include <qobject.h>
-#include <qdatetime.h>
-#include <qptrlist.h>
-#include <qlistview.h>
+#include <ntqsplitter.h>
+#include <ntqstring.h>
+#include <ntqobject.h>
+#include <ntqdatetime.h>
+#include <ntqptrlist.h>
+#include <ntqlistview.h>
 
 class TQListView;
 class TQLabel;

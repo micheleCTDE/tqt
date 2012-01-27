@@ -10,8 +10,8 @@
 #ifndef FTPVIEWITEM_H
 #define FTPVIEWITEM_H
 
-#include <qlistview.h>
-#include <qdatetime.h>
+#include <ntqlistview.h>
+#include <ntqdatetime.h>
 
 class FtpViewItem : public TQListViewItem
 {

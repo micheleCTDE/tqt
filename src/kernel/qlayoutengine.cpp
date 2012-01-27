@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "qlayout.h"
+#include "ntqlayout.h"
 #include "private/qlayoutengine_p.h"
 
 #ifndef QT_NO_LAYOUT

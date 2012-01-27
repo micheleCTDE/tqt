@@ -42,7 +42,7 @@
 \title Qt Editions
 
 The Qt Professional and Enterprise Editions are the commercial
-versions of \link aboutqt.html Qt\endlink.
+versions of \link aboutntqt.html Qt\endlink.
 
 Qt Open Source Edition is the non-commercial version of Qt. It is freely
 available for download.
@@ -119,7 +119,7 @@ Editions.
     <td width="100" align="center"><b>X</b></td>
   </tr>
   <tr>
-    <td><a href="activeqt.html"><b>ActiveQt extension</b></a><br>
+    <td><a href="activentqt.html"><b>ActiveQt extension</b></a><br>
       Support for building and hosting ActiveX controls on Windows.</td>
     <td width="100" align="center"><br>
     </td>

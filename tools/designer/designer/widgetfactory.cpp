@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <qvariant.h> // HP-UX compiler need this here
+#include <ntqvariant.h> // HP-UX compiler need this here
 #include "widgetfactory.h"
 #include <widgetdatabase.h>
 #include "metadatabase.h"
@@ -52,56 +52,56 @@
 #include "menubareditor.h"
 #include "popupmenueditor.h"
 
-#include <qfeatures.h>
+#include <ntqfeatures.h>
 
-#include <qpixmap.h>
-#include <qgroupbox.h>
-#include <qiconview.h>
+#include <ntqpixmap.h>
+#include <ntqgroupbox.h>
+#include <ntqiconview.h>
 #ifndef QT_NO_TABLE
-#include <qtable.h>
+#include <ntqtable.h>
 #endif
 #ifndef QT_NO_SQL
-#include <qdatatable.h>
+#include <ntqdatatable.h>
 #endif
-#include <qdatetimeedit.h>
-#include <qlineedit.h>
-#include <qspinbox.h>
-#include <qmultilineedit.h>
-#include <qtextedit.h>
-#include <qlabel.h>
-#include <qlayout.h>
-#include <qwidgetstack.h>
-#include <qcombobox.h>
-#include <qtabbar.h>
-#include <qlistbox.h>
-#include <qlistview.h>
-#include <qobjectlist.h>
-#include <qlcdnumber.h>
-#include <qslider.h>
-#include <qdial.h>
-#include <qprogressbar.h>
-#include <qtextview.h>
-#include <qtextbrowser.h>
-#include <qframe.h>
-#include <qmetaobject.h>
-#include <qwidgetstack.h>
-#include <qwizard.h>
-#include <qvaluelist.h>
-#include <qtimer.h>
-#include <qscrollbar.h>
-#include <qmainwindow.h>
-#include <qmenubar.h>
-#include <qapplication.h>
-#include <qsplitter.h>
-#include <qtoolbox.h>
-#include <qsizegrip.h>
+#include <ntqdatetimeedit.h>
+#include <ntqlineedit.h>
+#include <ntqspinbox.h>
+#include <ntqmultilineedit.h>
+#include <ntqtextedit.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
+#include <ntqwidgetstack.h>
+#include <ntqcombobox.h>
+#include <ntqtabbar.h>
+#include <ntqlistbox.h>
+#include <ntqlistview.h>
+#include <ntqobjectlist.h>
+#include <ntqlcdnumber.h>
+#include <ntqslider.h>
+#include <ntqdial.h>
+#include <ntqprogressbar.h>
+#include <ntqtextview.h>
+#include <ntqtextbrowser.h>
+#include <ntqframe.h>
+#include <ntqmetaobject.h>
+#include <ntqwidgetstack.h>
+#include <ntqwizard.h>
+#include <ntqvaluelist.h>
+#include <ntqtimer.h>
+#include <ntqscrollbar.h>
+#include <ntqmainwindow.h>
+#include <ntqmenubar.h>
+#include <ntqapplication.h>
+#include <ntqsplitter.h>
+#include <ntqtoolbox.h>
+#include <ntqsizegrip.h>
 #ifndef QT_NO_SQL
 #include "database.h"
 #endif
 
 #define NO_STATIC_COLORS
 #include <globaldefs.h>
-#include <qobject.h>
+#include <ntqobject.h>
 
 FormWindow *find_formwindow( TQWidget *w )
 {

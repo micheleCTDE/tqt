@@ -7,7 +7,7 @@
 #ifndef GAMEBRD_H
 #define GAMEBRD_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 class TQPushButton;
 class LCDRange;

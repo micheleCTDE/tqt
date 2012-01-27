@@ -42,24 +42,24 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">qapplication.h</a>&gt;
-#include &lt;<a href="qsqldatabase-h.html">qsqldatabase.h</a>&gt;
-#include &lt;<a href="qsqlcursor-h.html">qsqlcursor.h</a>&gt;
+#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="qsqldatabase-h.html">ntqsqldatabase.h</a>&gt;
+#include &lt;<a href="qsqlcursor-h.html">ntqsqlcursor.h</a>&gt;
 #include "../connection.h"
 
 int main( int argc, char *argv[] )
 {
-    <a href="qapplication.html">TQApplication</a> app( argc, argv, FALSE );
+    <a href="ntqapplication.html">TQApplication</a> app( argc, argv, FALSE );
 
     if ( createConnections() ) {
-        <a href="qsqlcursor.html">TQSqlCursor</a> cur( "staff" );
-        <a href="qstringlist.html">TQStringList</a> fields = TQStringList() &lt;&lt; "surname" &lt;&lt; "forename";
-        <a href="qsqlindex.html">TQSqlIndex</a> order = cur.<a href="qsqlcursor.html#index">index</a>( fields );
-        cur.<a href="qsqlcursor.html#select">select</a>( order );
-        while ( cur.<a href="qsqlquery.html#next">next</a>() ) {
-            <a href="qapplication.html#qDebug">qDebug</a>( cur.<a href="qsqlquery.html#value">value</a>( "id" ).toString() + ": " +
-                    cur.<a href="qsqlquery.html#value">value</a>( "surname" ).toString() + " " +
-                    cur.<a href="qsqlquery.html#value">value</a>( "forename" ).toString() );
+        <a href="ntqsqlcursor.html">TQSqlCursor</a> cur( "staff" );
+        <a href="ntqstringlist.html">TQStringList</a> fields = TQStringList() &lt;&lt; "surname" &lt;&lt; "forename";
+        <a href="ntqsqlindex.html">TQSqlIndex</a> order = cur.<a href="ntqsqlcursor.html#index">index</a>( fields );
+        cur.<a href="ntqsqlcursor.html#select">select</a>( order );
+        while ( cur.<a href="ntqsqlquery.html#next">next</a>() ) {
+            <a href="ntqapplication.html#qDebug">qDebug</a>( cur.<a href="ntqsqlquery.html#value">value</a>( "id" ).toString() + ": " +
+                    cur.<a href="ntqsqlquery.html#value">value</a>( "surname" ).toString() + " " +
+                    cur.<a href="ntqsqlquery.html#value">value</a>( "forename" ).toString() );
         }
     }
 

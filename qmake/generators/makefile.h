@@ -40,7 +40,7 @@
 
 #include "option.h"
 #include "project.h"
-#include <qtextstream.h>
+#include <ntqtextstream.h>
 
 #ifdef Q_OS_WIN32
 #define QT_POPEN _popen

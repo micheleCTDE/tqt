@@ -37,7 +37,7 @@
 #include "editfunctions.h"
 #include "hierarchyview.h"
 #include "metadatabase.h"
-#include <qmap.h>
+#include <ntqmap.h>
 
 class FormWindow;
 class TQListViewItem;

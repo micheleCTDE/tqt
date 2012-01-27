@@ -40,23 +40,23 @@
 #include "widgetfactory.h"
 #include "widgetdatabase.h"
 
-#include <qlistbox.h>
-#include <qpushbutton.h>
-#include <qlineedit.h>
-#include <qcombobox.h>
-#include <qspinbox.h>
-#include <qlabel.h>
-#include <qmessagebox.h>
-#include <qfiledialog.h>
-#include <qmessagebox.h>
-#include <qtimer.h>
-#include <qapplication.h>
-#include <qlistview.h>
-#include <qfile.h>
-#include <qtextstream.h>
-#include <qdom.h>
-#include <qtextcodec.h>
-#include <qcheckbox.h>
+#include <ntqlistbox.h>
+#include <ntqpushbutton.h>
+#include <ntqlineedit.h>
+#include <ntqcombobox.h>
+#include <ntqspinbox.h>
+#include <ntqlabel.h>
+#include <ntqmessagebox.h>
+#include <ntqfiledialog.h>
+#include <ntqmessagebox.h>
+#include <ntqtimer.h>
+#include <ntqapplication.h>
+#include <ntqlistview.h>
+#include <ntqfile.h>
+#include <ntqtextstream.h>
+#include <ntqdom.h>
+#include <ntqtextcodec.h>
+#include <ntqcheckbox.h>
 
 CustomWidgetEditor::CustomWidgetEditor( TQWidget *parent, MainWindow *mw )
     : CustomWidgetEditorBase( parent, 0, TRUE ), mainWindow( mw )

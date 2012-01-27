@@ -36,14 +36,14 @@
 
 #include "glade2ui.h"
 
-#include <qapplication.h>
-#include <qfile.h>
-#include <qimage.h>
-#include <qprogressdialog.h>
-#include <qmessagebox.h>
-#include <qrect.h>
-#include <qregexp.h>
-#include <qsizepolicy.h>
+#include <ntqapplication.h>
+#include <ntqfile.h>
+#include <ntqimage.h>
+#include <ntqprogressdialog.h>
+#include <ntqmessagebox.h>
+#include <ntqrect.h>
+#include <ntqregexp.h>
+#include <ntqsizepolicy.h>
 
 #include <ctype.h>
 

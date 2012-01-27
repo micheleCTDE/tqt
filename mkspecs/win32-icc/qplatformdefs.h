@@ -9,7 +9,7 @@
 
 // Get TQt defines/settings
 
-#include "qglobal.h"
+#include "ntqglobal.h"
 
 #define _POSIX_
 #include <limits.h>

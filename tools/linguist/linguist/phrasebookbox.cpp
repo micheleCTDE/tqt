@@ -40,13 +40,13 @@
 #include "phrasebookbox.h"
 #include "phraselv.h"
 
-#include <qapplication.h>
-#include <qlabel.h>
-#include <qlayout.h>
-#include <qlineedit.h>
-#include <qmessagebox.h>
-#include <qpushbutton.h>
-#include <qwhatsthis.h>
+#include <ntqapplication.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
+#include <ntqlineedit.h>
+#include <ntqmessagebox.h>
+#include <ntqpushbutton.h>
+#include <ntqwhatsthis.h>
 
 PhraseBookBox::PhraseBookBox( const TQString& filename,
 			      const PhraseBook& phraseBook, TQWidget *parent,

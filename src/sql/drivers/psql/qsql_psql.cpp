@@ -43,10 +43,10 @@
 
 #include <math.h>
 
-#include <qpointarray.h>
-#include <qsqlrecord.h>
-#include <qregexp.h>
-#include <qdatetime.h>
+#include <ntqpointarray.h>
+#include <ntqsqlrecord.h>
+#include <ntqregexp.h>
+#include <ntqdatetime.h>
 // PostgreSQL header <utils/elog.h> included by <postgres.h> redefines DEBUG.
 #if defined(DEBUG)
 # undef DEBUG

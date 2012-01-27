@@ -38,16 +38,16 @@
 **
 **********************************************************************/
 
-#include "qapplication.h"
+#include "ntqapplication.h"
 #ifndef QT_NO_EFFECTS
-#include "qwidget.h"
+#include "ntqwidget.h"
 #include "qeffects_p.h"
-#include "qpixmap.h"
-#include "qimage.h"
-#include "qtimer.h"
-#include "qdatetime.h"
-#include "qguardedptr.h"
-#include "qscrollview.h"
+#include "ntqpixmap.h"
+#include "ntqimage.h"
+#include "ntqtimer.h"
+#include "ntqdatetime.h"
+#include "ntqguardedptr.h"
+#include "ntqscrollview.h"
 
 /*
   Internal class to get access to protected TQWidget-members

@@ -9,8 +9,8 @@
 
 #include "qtetrixb.h"
 #include "qtetrix.h"
-#include <qtimer.h>
-#include <qpainter.h>
+#include <ntqtimer.h>
+#include <ntqpainter.h>
 
 const int waitAfterLineTime = 500;
 

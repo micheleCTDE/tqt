@@ -34,13 +34,13 @@
 #ifndef DATABASE2_H
 #define DATABASE2_H
 
-#include "qfeatures.h"
+#include "ntqfeatures.h"
 
 #ifndef QT_NO_SQL
-#include <qdataview.h>
-#include <qdatabrowser.h>
-#include <qsqlcursor.h>
-#include <qstring.h>
+#include <ntqdataview.h>
+#include <ntqdatabrowser.h>
+#include <ntqsqlcursor.h>
+#include <ntqstring.h>
 
 class TQSqlDatabase;
 class TQSqlForm;

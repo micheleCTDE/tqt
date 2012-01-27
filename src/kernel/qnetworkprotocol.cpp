@@ -38,15 +38,15 @@
 **
 **********************************************************************/
 
-#include "qnetworkprotocol.h"
+#include "ntqnetworkprotocol.h"
 
 #ifndef QT_NO_NETWORKPROTOCOL
 
-#include "qlocalfs.h"
-#include "qurloperator.h"
-#include "qtimer.h"
-#include "qmap.h"
-#include "qptrqueue.h"
+#include "ntqlocalfs.h"
+#include "ntqurloperator.h"
+#include "ntqtimer.h"
+#include "ntqmap.h"
+#include "ntqptrqueue.h"
 
 //#define TQNETWORKPROTOCOL_DEBUG
 #define NETWORK_OP_DELAY 1000
@@ -99,7 +99,7 @@ public:
 };
 
 /*!
-    \class TQNetworkProtocol qnetworkprotocol.h
+    \class TQNetworkProtocol ntqnetworkprotocol.h
     \brief The TQNetworkProtocol class provides a common API for network protocols.
 \if defined(commercial)
     It is part of the <a href="commercialeditions.html">TQt Enterprise Edition</a>.

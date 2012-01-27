@@ -13,7 +13,7 @@
 #ifndef RUBBERBANDWIDGET_H
 #define RUBBERBANDWIDGET_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 
 class RubberbandWidget : public TQWidget

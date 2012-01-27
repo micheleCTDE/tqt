@@ -10,8 +10,8 @@
 #ifndef MYWIDGET_H
 #define MYWIDGET_H
 
-#include <qmainwindow.h>
-#include <qstring.h>
+#include <ntqmainwindow.h>
+#include <ntqstring.h>
 
 class MyWidget : public TQMainWindow
 {

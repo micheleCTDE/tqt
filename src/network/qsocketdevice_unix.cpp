@@ -80,11 +80,11 @@ static inline int qt_socket_socket(int domain, int type, int protocol)
 # undef socket
 #endif
 
-#include "qsocketdevice.h"
+#include "ntqsocketdevice.h"
 
 #ifndef QT_NO_NETWORK
 
-#include "qwindowdefs.h"
+#include "ntqwindowdefs.h"
 
 #include <errno.h>
 #include <sys/types.h>

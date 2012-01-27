@@ -40,7 +40,7 @@
 
 
 /*!
-    \class TQSql qsql.h
+    \class TQSql ntqsql.h
     \brief The TQSql class is a namespace for TQt SQL identifiers that
     need to be global-like.
 

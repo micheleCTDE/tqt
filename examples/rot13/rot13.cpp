@@ -9,10 +9,10 @@
 
 #include "rot13.h"
 
-#include <qmultilineedit.h>
-#include <qpushbutton.h>
-#include <qapplication.h>
-#include <qlayout.h>
+#include <ntqmultilineedit.h>
+#include <ntqpushbutton.h>
+#include <ntqapplication.h>
+#include <ntqlayout.h>
 
 Rot13::Rot13()
 {

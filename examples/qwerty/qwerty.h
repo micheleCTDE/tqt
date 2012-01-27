@@ -10,10 +10,10 @@
 #ifndef TQWERTY_H
 #define TQWERTY_H
 
-#include <qwidget.h>
-#include <qmenubar.h>
-#include <qmultilineedit.h>
-#include <qprinter.h>
+#include <ntqwidget.h>
+#include <ntqmenubar.h>
+#include <ntqmultilineedit.h>
+#include <ntqprinter.h>
 
 class Editor : public TQWidget
 {

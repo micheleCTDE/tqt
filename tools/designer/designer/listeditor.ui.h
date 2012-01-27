@@ -6,8 +6,8 @@
 ** a constructor, and a destroy() slot in place of a destructor.
 *****************************************************************************/
 
-#include <qheader.h>
-#include <qapplication.h>
+#include <ntqheader.h>
+#include <ntqapplication.h>
 
 void ListEditor::init()
 {

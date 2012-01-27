@@ -1,5 +1,5 @@
-#include <qimage.h>
-#include <qcolor.h>
+#include <ntqimage.h>
+#include <ntqcolor.h>
 
 static inline int blendComponent( int v, int av, int s, int as )
 {

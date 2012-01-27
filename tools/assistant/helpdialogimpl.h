@@ -39,14 +39,14 @@
 #include "helpwindow.h"
 #include "docuparser.h"
 
-#include <qlistbox.h>
-#include <qlistview.h>
-#include <qmap.h>
-#include <qstringlist.h>
-#include <qvalidator.h>
-#include <qpopupmenu.h>
-#include <qdict.h>
-#include <qpopupmenu.h>
+#include <ntqlistbox.h>
+#include <ntqlistview.h>
+#include <ntqmap.h>
+#include <ntqstringlist.h>
+#include <ntqvalidator.h>
+#include <ntqpopupmenu.h>
+#include <ntqdict.h>
+#include <ntqpopupmenu.h>
 
 class TQProgressBar;
 class MainWindow;

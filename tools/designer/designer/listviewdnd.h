@@ -34,8 +34,8 @@
 #ifndef LISTVIEWDND_H
 #define LISTVIEWDND_H
 
-#include <qptrlist.h>
-#include <qlistview.h>
+#include <ntqptrlist.h>
+#include <ntqlistview.h>
 #include "listdnd.h"
 
 class TQWidget;

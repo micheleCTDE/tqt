@@ -10,9 +10,9 @@
 #ifndef IMAGEFIP_H
 #define IMAGEFIP_H
 
-#include <qfiledialog.h>
-#include <qstrlist.h>
-#include <qpixmap.h>
+#include <ntqfiledialog.h>
+#include <ntqstrlist.h>
+#include <ntqpixmap.h>
 
 class ImageIconProvider : public TQFileIconProvider
 {

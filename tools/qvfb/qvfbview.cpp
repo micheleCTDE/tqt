@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include "qglobal.h"
+#include "ntqglobal.h"
 #if !defined( Q_WS_QWS ) || defined( QT_NO_QWS_MULTIPROCESS )
 #define TQLock TQWSSemaphore
 #undef QT_NO_QWS_MULTIPROCESS
@@ -41,16 +41,16 @@
 #endif
 
 #include "qvfbview.h"
-#include "qvfbhdr.h"
+#include "ntqvfbhdr.h"
 
 #define TQTE_PIPE "TQtEmbedded-%1"
 
-#include <qapplication.h>
-#include <qimage.h>
-#include <qbitmap.h>
-#include <qtimer.h>
-#include <qwmatrix.h>
-#include <qpainter.h>
+#include <ntqapplication.h>
+#include <ntqimage.h>
+#include <ntqbitmap.h>
+#include <ntqtimer.h>
+#include <ntqwmatrix.h>
+#include <ntqpainter.h>
 #include "qanimationwriter.h"
 
 #include <unistd.h>

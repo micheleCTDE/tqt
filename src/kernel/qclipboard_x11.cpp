@@ -60,19 +60,19 @@
 # undef open
 #endif
 
-#include "qclipboard.h"
+#include "ntqclipboard.h"
 
 #ifndef QT_NO_CLIPBOARD
 
-#include "qapplication.h"
-#include "qeventloop.h"
-#include "qbitmap.h"
-#include "qdatetime.h"
-#include "qdragobject.h"
-#include "qbuffer.h"
-#include "qtextcodec.h"
-#include "qvaluelist.h"
-#include "qmap.h"
+#include "ntqapplication.h"
+#include "ntqeventloop.h"
+#include "ntqbitmap.h"
+#include "ntqdatetime.h"
+#include "ntqdragobject.h"
+#include "ntqbuffer.h"
+#include "ntqtextcodec.h"
+#include "ntqvaluelist.h"
+#include "ntqmap.h"
 #include "qt_x11_p.h"
 #include "qapplication_p.h"
 

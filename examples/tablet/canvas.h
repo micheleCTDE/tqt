@@ -7,11 +7,11 @@
 **
 *****************************************************************************/
 
-#include <qpen.h>
-#include <qpixmap.h>
-#include <qpoint.h>
-#include <qpointarray.h>
-#include <qwidget.h>
+#include <ntqpen.h>
+#include <ntqpixmap.h>
+#include <ntqpoint.h>
+#include <ntqpointarray.h>
+#include <ntqwidget.h>
 
 
 #ifndef _MY_CANVAS_

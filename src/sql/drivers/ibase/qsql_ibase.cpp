@@ -14,7 +14,7 @@
 
 #include "qsql_ibase.h"
 
-#include <qdatetime.h>
+#include <ntqdatetime.h>
 #include <private/qsqlextension_p.h>
 
 #include <ibase.h>

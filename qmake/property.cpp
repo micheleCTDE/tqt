@@ -38,10 +38,10 @@
 
 #include "property.h"
 #include "option.h"
-#include <qsettings.h>
-#include <qdir.h>
-#include <qmap.h>
-#include <qstringlist.h>
+#include <ntqsettings.h>
+#include <ntqdir.h>
+#include <ntqmap.h>
+#include <ntqstringlist.h>
 #include <stdio.h>
 
 TQStringList qmake_mkspec_paths(); //project.cpp

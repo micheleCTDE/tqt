@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qclipboard.h"
+#include "ntqclipboard.h"
 
 #ifndef QT_NO_CLIPBOARD
 
-#include "qapplication.h"
+#include "ntqapplication.h"
 #include "qapplication_p.h"
-#include "qdragobject.h"
-#include "qpixmap.h"
+#include "ntqdragobject.h"
+#include "ntqpixmap.h"
 
 /*!
-    \class TQClipboard qclipboard.h
+    \class TQClipboard ntqclipboard.h
     \brief The TQClipboard class provides access to the window system clipboard.
 
     \ingroup io

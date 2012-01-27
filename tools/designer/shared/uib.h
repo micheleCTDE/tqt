@@ -34,7 +34,7 @@
 #ifndef UIB_H
 #define UIB_H
 
-#include <qdatastream.h>
+#include <ntqdatastream.h>
 
 const Q_UINT32 UibMagic = 0xb77c61d8;
 

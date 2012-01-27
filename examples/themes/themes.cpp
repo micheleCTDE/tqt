@@ -19,16 +19,16 @@
 #include "../rangecontrols/rangecontrols.h"
 #include "../richtext/richtext.h"
 
-#include <qtabwidget.h>
-#include <qapplication.h>
-#include <qpopupmenu.h>
-#include <qmenubar.h>
-#include <qmessagebox.h>
-#include <qfont.h>
-#include <qstylefactory.h>
-#include <qaction.h>
-#include <qsignalmapper.h>
-#include <qdict.h>
+#include <ntqtabwidget.h>
+#include <ntqapplication.h>
+#include <ntqpopupmenu.h>
+#include <ntqmenubar.h>
+#include <ntqmessagebox.h>
+#include <ntqfont.h>
+#include <ntqstylefactory.h>
+#include <ntqaction.h>
+#include <ntqsignalmapper.h>
+#include <ntqdict.h>
 
 Themes::Themes( TQWidget *parent, const char *name, WFlags f )
     : TQMainWindow( parent, name, f )

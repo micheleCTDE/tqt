@@ -73,7 +73,7 @@ part: we include all the classes we need:
 
 \skipto include
 \printline structureparser.h
-\printuntil qlabel.h
+\printuntil ntqlabel.h
 
 \link #structureparser.h structureparser.h \endlink contains the API of 
 the XML parser that we implement in \link #structureparser.cpp 
@@ -261,7 +261,7 @@ relevant functions.
 
 \quotefile xml/tagreader-with-features/structureparser.cpp   
 \skipto include
-\printuntil qlistview.h
+\printuntil ntqlistview.h
 
 \printline StructureParser
 \printuntil { 

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "main.h"
-#include <qdatatable.h>
+#include <ntqdatatable.h>
 
 StatusPicker::StatusPicker( TQWidget *parent, const char *name )
     : TQComboBox( parent, name )

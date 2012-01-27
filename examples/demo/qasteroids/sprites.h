@@ -7,7 +7,7 @@
 #ifndef __SPRITES_H__
 #define __SPRITES_H__
 
-#include <qcanvas.h>
+#include <ntqcanvas.h>
 
 #define ID_ROCK_LARGE           1024
 #define ID_ROCK_MEDIUM          1025

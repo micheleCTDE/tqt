@@ -33,7 +33,7 @@
 **********************************************************************/
 
 #include <filterinterface.h>
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 #include "dlg2ui.h"
 

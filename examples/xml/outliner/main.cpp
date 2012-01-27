@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
+#include <ntqapplication.h>
 #include "outlinetree.h"
 
 int main( int argc, char **argv )

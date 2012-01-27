@@ -10,7 +10,7 @@
 #ifndef LIFE_H
 #define LIFE_H
 
-#include <qframe.h>
+#include <ntqframe.h>
 
 
 class LifeWidget : public TQFrame

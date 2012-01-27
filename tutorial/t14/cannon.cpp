@@ -5,10 +5,10 @@
 ****************************************************************/
 
 #include "cannon.h"
-#include <qtimer.h>
-#include <qpainter.h>
-#include <qpixmap.h>
-#include <qdatetime.h>
+#include <ntqtimer.h>
+#include <ntqpainter.h>
+#include <ntqpixmap.h>
+#include <ntqdatetime.h>
 
 #include <math.h>
 #include <stdlib.h>

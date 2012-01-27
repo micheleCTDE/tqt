@@ -38,16 +38,16 @@
 **
 **********************************************************************/
 
-#include "qsyntaxhighlighter.h"
+#include "ntqsyntaxhighlighter.h"
 #include "private/qsyntaxhighlighter_p.h"
 
 #ifndef QT_NO_SYNTAXHIGHLIGHTER
 #include "../kernel/qrichtext_p.h"
-#include "qtextedit.h"
-#include "qtimer.h"
+#include "ntqtextedit.h"
+#include "ntqtimer.h"
 
 /*!
-    \class TQSyntaxHighlighter qsyntaxhighlighter.h
+    \class TQSyntaxHighlighter ntqsyntaxhighlighter.h
     \brief The TQSyntaxHighlighter class is a base class for
     implementing TQTextEdit syntax highlighters.
 

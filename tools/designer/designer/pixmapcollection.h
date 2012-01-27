@@ -34,9 +34,9 @@
 #ifndef PIXMAPCOLLECTION_H
 #define PIXMAPCOLLECTION_H
 
-#include <qstring.h>
-#include <qpixmap.h>
-#include <qvaluelist.h>
+#include <ntqstring.h>
+#include <ntqpixmap.h>
+#include <ntqvaluelist.h>
 #include "designerappiface.h"
 
 class TQMimeSourceFactory;

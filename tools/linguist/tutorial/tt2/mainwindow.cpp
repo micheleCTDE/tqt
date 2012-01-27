@@ -7,10 +7,10 @@
 #include "arrowpad.h"
 #include "mainwindow.h"
 
-#include <qaccel.h>
-#include <qapplication.h>
-#include <qmenubar.h>
-#include <qpopupmenu.h>
+#include <ntqaccel.h>
+#include <ntqapplication.h>
+#include <ntqmenubar.h>
+#include <ntqpopupmenu.h>
 
 MainWindow::MainWindow( TQWidget *parent, const char *name )
     : TQMainWindow( parent, name )

@@ -34,7 +34,7 @@ body { background: #ffffff; color: black; }
 <p>The TQTextEncoder class provides a state-based encoder.
 <a href="#details">More...</a>
 <p>All the functions in this class are <a href="threads.html#reentrant">reentrant</a> when TQt is built with thread support.</p>
-<p><tt>#include &lt;<a href="qtextcodec-h.html">qtextcodec.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="qtextcodec-h.html">ntqtextcodec.h</a>&gt;</tt>
 <p><a href="qtextencoder-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -49,18 +49,18 @@ The TQTextEncoder class provides a state-based encoder.
 
 <p> The encoder converts Unicode into another format, remembering any
 state that is required between calls.
-<p> <p>See also <a href="qtextcodec.html#makeEncoder">TQTextCodec::makeEncoder</a>() and <a href="i18n.html">Internationalization with TQt</a>.
+<p> <p>See also <a href="ntqtextcodec.html#makeEncoder">TQTextCodec::makeEncoder</a>() and <a href="i18n.html">Internationalization with TQt</a>.
 
 <hr><h2>Member Function Documentation</h2>
 <h3 class=fn><a name="~TQTextEncoder"></a>TQTextEncoder::~TQTextEncoder ()<tt> [virtual]</tt>
 </h3>
 Destroys the encoder.
 
-<h3 class=fn><a href="qcstring.html">TQCString</a> <a name="fromUnicode"></a>TQTextEncoder::fromUnicode ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;uc, int&nbsp;&amp;&nbsp;lenInOut )<tt> [pure virtual]</tt>
+<h3 class=fn><a href="ntqcstring.html">TQCString</a> <a name="fromUnicode"></a>TQTextEncoder::fromUnicode ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;uc, int&nbsp;&amp;&nbsp;lenInOut )<tt> [pure virtual]</tt>
 </h3>
 
 <p> Converts <em>lenInOut</em> characters (not bytes) from <em>uc</em>, producing
-a <a href="qcstring.html">TQCString</a>. <em>lenInOut</em> will be set to the <a href="qcstring.html#length">length</a> of the result (in bytes).
+a <a href="ntqcstring.html">TQCString</a>. <em>lenInOut</em> will be set to the <a href="ntqcstring.html#length">length</a> of the result (in bytes).
 <p> The encoder is free to record state to use when subsequent calls
 are made to this function (for example, it might change modes with
 escape sequences if needed during the encoding of one string, then

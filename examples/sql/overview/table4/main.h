@@ -7,15 +7,15 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qcombobox.h>
-#include <qmap.h>
-#include <qpainter.h>
-#include <qsqldatabase.h>
-#include <qsqlcursor.h>
-#include <qsqleditorfactory.h>
-#include <qsqlpropertymap.h>
-#include <qdatatable.h>
+#include <ntqapplication.h>
+#include <ntqcombobox.h>
+#include <ntqmap.h>
+#include <ntqpainter.h>
+#include <ntqsqldatabase.h>
+#include <ntqsqlcursor.h>
+#include <ntqsqleditorfactory.h>
+#include <ntqsqlpropertymap.h>
+#include <ntqdatatable.h>
 #include "../connection.h"
 
 class StatusPicker : public TQComboBox

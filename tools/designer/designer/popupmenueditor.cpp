@@ -31,18 +31,18 @@
 **
 **********************************************************************/
 
-#include <qapplication.h>
-#include <qcstring.h>
-#include <qdatastream.h>
-#include <qdragobject.h>
-#include <qlineedit.h>
-#include <qobjectlist.h>
-#include <qpainter.h>
-#include <qpopupmenu.h>
-#include <qrect.h>
-#include <qsize.h>
-#include <qstyle.h>
-#include <qtimer.h>
+#include <ntqapplication.h>
+#include <ntqcstring.h>
+#include <ntqdatastream.h>
+#include <ntqdragobject.h>
+#include <ntqlineedit.h>
+#include <ntqobjectlist.h>
+#include <ntqpainter.h>
+#include <ntqpopupmenu.h>
+#include <ntqrect.h>
+#include <ntqsize.h>
+#include <ntqstyle.h>
+#include <ntqtimer.h>
 #include "actiondnd.h"
 #include "actioneditorimpl.h"
 #include "command.h"

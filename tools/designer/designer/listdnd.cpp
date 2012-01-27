@@ -32,8 +32,8 @@
 **********************************************************************/
 
 #include "listdnd.h"
-#include <qwidget.h>
-#include <qpainter.h>
+#include <ntqwidget.h>
+#include <ntqpainter.h>
 
 ListDnd::ListDnd( TQScrollView * eventSource, const char * name )
     : TQObject( eventSource, name ),

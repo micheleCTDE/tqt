@@ -38,9 +38,9 @@
 **
 **********************************************************************/
 
-#include "qwmatrix.h"
-#include "qdatastream.h"
-#include "qregion.h"
+#include "ntqwmatrix.h"
+#include "ntqdatastream.h"
+#include "ntqregion.h"
 #if defined(Q_WS_X11)
 double qsincos( double, bool calcCos );		// defined in qpainter_x11.cpp
 #else
@@ -52,7 +52,7 @@ double qsincos( double, bool calcCos );		// defined in qpainter_x11.cpp
 #ifndef QT_NO_WMATRIX
 
 /*!
-    \class TQWMatrix qwmatrix.h
+    \class TQWMatrix ntqwmatrix.h
     \brief The TQWMatrix class specifies 2D transformations of a
     coordinate system.
 

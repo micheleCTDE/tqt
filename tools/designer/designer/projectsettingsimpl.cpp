@@ -41,15 +41,15 @@
 #include "sourcefile.h"
 #include "workspace.h"
 
-#include <qlineedit.h>
-#include <qtextedit.h>
-#include <qcheckbox.h>
-#include <qfiledialog.h>
-#include <qcombobox.h>
-#include <qobjectlist.h>
-#include <qheader.h>
-#include <qpushbutton.h>
-#include <qlabel.h>
+#include <ntqlineedit.h>
+#include <ntqtextedit.h>
+#include <ntqcheckbox.h>
+#include <ntqfiledialog.h>
+#include <ntqcombobox.h>
+#include <ntqobjectlist.h>
+#include <ntqheader.h>
+#include <ntqpushbutton.h>
+#include <ntqlabel.h>
 
 /*
  *  Constructs a ProjectSettings which is a child of 'parent', with the

@@ -1,5 +1,5 @@
-#include <qradiobutton.h>
-#include <qspinbox.h>
+#include <ntqradiobutton.h>
+#include <ntqspinbox.h>
 #include "creditform.h"
 
 CreditForm::CreditForm( TQWidget* parent, const char* name, 

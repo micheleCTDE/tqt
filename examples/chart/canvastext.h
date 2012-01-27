@@ -1,7 +1,7 @@
 #ifndef CANVASTEXT_H
 #define CANVASTEXT_H
 
-#include <qcanvas.h>
+#include <ntqcanvas.h>
 
 class TQFont;
 

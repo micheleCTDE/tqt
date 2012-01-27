@@ -10,7 +10,7 @@
 #ifndef HELLO_H
 #define HELLO_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 
 class Hello : public TQWidget

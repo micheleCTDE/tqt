@@ -9,8 +9,8 @@
 #ifndef PLAY_H
 #define PLAY_H
 
-#include "qsound.h"
-#include <qmainwindow.h>
+#include "ntqsound.h"
+#include <ntqmainwindow.h>
 
 class SoundPlayer : public TQMainWindow {
     Q_OBJECT

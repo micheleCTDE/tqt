@@ -35,7 +35,7 @@
 #define ASCIIVALIDATOR_H
 
 
-#include <qvalidator.h>
+#include <ntqvalidator.h>
 
 
 class AsciiValidator: public TQValidator

@@ -1,7 +1,7 @@
 #ifndef GLLANDSCAPE_H
 #define GLLANDSCAPE_H
 
-#include <qgl.h>
+#include <ntqgl.h>
 
 class GLLandscape : public TQGLWidget
 {

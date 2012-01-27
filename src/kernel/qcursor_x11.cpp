@@ -38,12 +38,12 @@
 **
 **********************************************************************/
 
-#include "qcursor.h"
-#include "qbitmap.h"
-#include "qimage.h"
-#include "qapplication.h"
-#include "qdatastream.h"
-#include "qnamespace.h"
+#include "ntqcursor.h"
+#include "ntqbitmap.h"
+#include "ntqimage.h"
+#include "ntqapplication.h"
+#include "ntqdatastream.h"
+#include "ntqnamespace.h"
 #include "qt_x11_p.h"
 #include <X11/cursorfont.h>
 

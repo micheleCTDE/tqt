@@ -1,4 +1,4 @@
-#include <qdragobject.h>
+#include <ntqdragobject.h>
 
 #include "dnd.h"
 #include "iconview.h"

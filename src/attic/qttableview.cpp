@@ -13,9 +13,9 @@
 
 #include "qttableview.h"
 #ifndef QT_NO_QTTABLEVIEW
-#include "qscrollbar.h"
-#include "qpainter.h"
-#include "qdrawutil.h"
+#include "ntqscrollbar.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
 #include <limits.h>
 
 enum ScrollBarDirtyFlags {

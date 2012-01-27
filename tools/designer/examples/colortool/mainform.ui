@@ -527,23 +527,23 @@
 </connections>
 <includes>
     <include location="local" impldecl="in declaration">findform.h</include>
-    <include location="local" impldecl="in implementation">qsettings.h</include>
-    <include location="local" impldecl="in implementation">qradiobutton.h</include>
-    <include location="local" impldecl="in implementation">qcheckbox.h</include>
+    <include location="local" impldecl="in implementation">ntqsettings.h</include>
+    <include location="local" impldecl="in implementation">ntqradiobutton.h</include>
+    <include location="local" impldecl="in implementation">ntqcheckbox.h</include>
     <include location="local" impldecl="in implementation">colornameform.h</include>
-    <include location="local" impldecl="in implementation">qcolordialog.h</include>
-    <include location="local" impldecl="in implementation">qregexp.h</include>
-    <include location="local" impldecl="in implementation">qfile.h</include>
-    <include location="local" impldecl="in implementation">qfiledialog.h</include>
-    <include location="local" impldecl="in implementation">qapplication.h</include>
-    <include location="local" impldecl="in implementation">qcolor.h</include>
-    <include location="local" impldecl="in implementation">qstring.h</include>
-    <include location="local" impldecl="in implementation">qpainter.h</include>
-    <include location="local" impldecl="in implementation">qstatusbar.h</include>
-    <include location="local" impldecl="in implementation">qmessagebox.h</include>
-    <include location="local" impldecl="in implementation">qclipboard.h</include>
-    <include location="local" impldecl="in implementation">qlabel.h</include>
-    <include location="local" impldecl="in implementation">qlineedit.h</include>
+    <include location="local" impldecl="in implementation">ntqcolordialog.h</include>
+    <include location="local" impldecl="in implementation">ntqregexp.h</include>
+    <include location="local" impldecl="in implementation">ntqfile.h</include>
+    <include location="local" impldecl="in implementation">ntqfiledialog.h</include>
+    <include location="local" impldecl="in implementation">ntqapplication.h</include>
+    <include location="local" impldecl="in implementation">ntqcolor.h</include>
+    <include location="local" impldecl="in implementation">ntqstring.h</include>
+    <include location="local" impldecl="in implementation">ntqpainter.h</include>
+    <include location="local" impldecl="in implementation">ntqstatusbar.h</include>
+    <include location="local" impldecl="in implementation">ntqmessagebox.h</include>
+    <include location="local" impldecl="in implementation">ntqclipboard.h</include>
+    <include location="local" impldecl="in implementation">ntqlabel.h</include>
+    <include location="local" impldecl="in implementation">ntqlineedit.h</include>
     <include location="local" impldecl="in implementation">optionsform.h</include>
     <include location="local" impldecl="in implementation">mainform.ui.h</include>
 </includes>

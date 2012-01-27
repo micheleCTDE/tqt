@@ -68,7 +68,7 @@ typedef pthread_mutex_t     Q_MUTEX_T;
 #  undef  Q_RECURSIVE_MUTEX_TYPE
 #endif
 
-#include "qmutex.h"
+#include "ntqmutex.h"
 #include "qmutex_p.h"
 
 #include <errno.h>
@@ -334,7 +334,7 @@ int TQRecursiveMutexPrivate::type() const
 
 
 /*!
-    \class TQMutex qmutex.h
+    \class TQMutex ntqmutex.h
     \threadsafe
     \brief The TQMutex class provides access serialization between threads.
 
@@ -512,7 +512,7 @@ bool TQMutex::tryLock()
 }
 
 /*!
-    \class TQMutexLocker qmutex.h
+    \class TQMutexLocker ntqmutex.h
     \brief The TQMutexLocker class simplifies locking and unlocking TQMutexes.
 
     \threadsafe

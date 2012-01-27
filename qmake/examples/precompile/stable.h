@@ -4,7 +4,7 @@
 /* Add C++ includes here */
 
 # include <iostream>
-# include <qapplication.h>
-# include <qpushbutton.h>
-# include <qlabel.h>
+# include <ntqapplication.h>
+# include <ntqpushbutton.h>
+# include <ntqlabel.h>
 #endif

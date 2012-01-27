@@ -1,15 +1,15 @@
 #include "optionsform.h"
 
-#include <qbuttongroup.h>
-#include <qcombobox.h>
-#include <qfontdialog.h>
-#include <qframe.h>
-#include <qimage.h>
-#include <qlabel.h>
-#include <qlayout.h>
-#include <qpushbutton.h>
-#include <qradiobutton.h>
-#include <qspinbox.h>
+#include <ntqbuttongroup.h>
+#include <ntqcombobox.h>
+#include <ntqfontdialog.h>
+#include <ntqframe.h>
+#include <ntqimage.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
+#include <ntqpushbutton.h>
+#include <ntqradiobutton.h>
+#include <ntqspinbox.h>
 
 #include "images/options_horizontalbarchart.xpm"
 #include "images/options_piechart.xpm"

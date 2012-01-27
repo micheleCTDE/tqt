@@ -51,7 +51,7 @@
 //
 //
 
-#include <qstring.h>
+#include <ntqstring.h>
 
 struct TQLocalePrivate
 {

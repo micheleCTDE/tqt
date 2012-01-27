@@ -8,15 +8,15 @@
 *****************************************************************************/
 
 #include "qdragapp.h"
-#include "qptrlist.h"
-#include "qintdict.h"
-#include "qpopupmenu.h"
-#include "qguardedptr.h"
-#include "qcolor.h"
-#include "qwidget.h"
-#include "qfontmetrics.h"
-#include "qcursor.h"
-#include "qobjectlist.h"
+#include "ntqptrlist.h"
+#include "ntqintdict.h"
+#include "ntqpopupmenu.h"
+#include "ntqguardedptr.h"
+#include "ntqcolor.h"
+#include "ntqwidget.h"
+#include "ntqfontmetrics.h"
+#include "ntqcursor.h"
+#include "ntqobjectlist.h"
 
 TQWidget *cursorWidget( TQPoint * = 0 );
 

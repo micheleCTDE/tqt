@@ -42,34 +42,34 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">qapplication.h</a>&gt;
-#include &lt;<a href="qsqldatabase-h.html">qsqldatabase.h</a>&gt;
-#include &lt;<a href="qsqlcursor-h.html">qsqlcursor.h</a>&gt;
-#include &lt;<a href="qdatatable-h.html">qdatatable.h</a>&gt;
+#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="qsqldatabase-h.html">ntqsqldatabase.h</a>&gt;
+#include &lt;<a href="qsqlcursor-h.html">ntqsqlcursor.h</a>&gt;
+#include &lt;<a href="qdatatable-h.html">ntqdatatable.h</a>&gt;
 #include "../connection.h"
 
 int main( int argc, char *argv[] )
 {
-    <a href="qapplication.html">TQApplication</a> app( argc, argv );
+    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
 
     if ( createConnections() ) {
-        <a href="qsqlcursor.html">TQSqlCursor</a> staffCursor( "staff" );
+        <a href="ntqsqlcursor.html">TQSqlCursor</a> staffCursor( "staff" );
 
-        <a href="qdatatable.html">TQDataTable</a> *staffTable = new <a href="qdatatable.html">TQDataTable</a>( &amp;staffCursor );
+        <a href="ntqdatatable.html">TQDataTable</a> *staffTable = new <a href="ntqdatatable.html">TQDataTable</a>( &amp;staffCursor );
 
-        app.<a href="qapplication.html#setMainWidget">setMainWidget</a>( staffTable );
+        app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( staffTable );
 
-        staffTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "forename", "Forename" );
-        staffTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "surname",  "Surname" );
-        staffTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "salary",   "Annual Salary" );
+        staffTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "forename", "Forename" );
+        staffTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "surname",  "Surname" );
+        staffTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "salary",   "Annual Salary" );
 
-        <a href="qstringlist.html">TQStringList</a> order = TQStringList() &lt;&lt; "surname" &lt;&lt; "forename";
-        staffTable-&gt;<a href="qdatatable.html#setSort">setSort</a>( order );
+        <a href="ntqstringlist.html">TQStringList</a> order = TQStringList() &lt;&lt; "surname" &lt;&lt; "forename";
+        staffTable-&gt;<a href="ntqdatatable.html#setSort">setSort</a>( order );
 
-        staffTable-&gt;<a href="qdatatable.html#refresh">refresh</a>();
-        staffTable-&gt;<a href="qwidget.html#show">show</a>();
+        staffTable-&gt;<a href="ntqdatatable.html#refresh">refresh</a>();
+        staffTable-&gt;<a href="ntqwidget.html#show">show</a>();
 
-        return app.<a href="qapplication.html#exec">exec</a>();
+        return app.<a href="ntqapplication.html#exec">exec</a>();
     }
 
     return 1;

@@ -7,15 +7,15 @@
 **
 *****************************************************************************/
 
-#include <qsocket.h>
-#include <qapplication.h>
-#include <qvbox.h>
-#include <qhbox.h>
-#include <qtextview.h>
-#include <qlineedit.h>
-#include <qlabel.h>
-#include <qpushbutton.h>
-#include <qtextstream.h>
+#include <ntqsocket.h>
+#include <ntqapplication.h>
+#include <ntqvbox.h>
+#include <ntqhbox.h>
+#include <ntqtextview.h>
+#include <ntqlineedit.h>
+#include <ntqlabel.h>
+#include <ntqpushbutton.h>
+#include <ntqtextstream.h>
 
 
 class Client : public TQVBox

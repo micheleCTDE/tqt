@@ -38,24 +38,24 @@
 **
 **********************************************************************/
 
-#include "qmultilineedit.h"
+#include "ntqmultilineedit.h"
 #ifndef QT_NO_MULTILINEEDIT
-#include "qpainter.h"
-#include "qscrollbar.h"
-#include "qcursor.h"
-#include "qclipboard.h"
-#include "qpixmap.h"
-#include "qregexp.h"
-#include "qapplication.h"
-#include "qdragobject.h"
-#include "qpopupmenu.h"
-#include "qtimer.h"
-#include "qdict.h"
+#include "ntqpainter.h"
+#include "ntqscrollbar.h"
+#include "ntqcursor.h"
+#include "ntqclipboard.h"
+#include "ntqpixmap.h"
+#include "ntqregexp.h"
+#include "ntqapplication.h"
+#include "ntqdragobject.h"
+#include "ntqpopupmenu.h"
+#include "ntqtimer.h"
+#include "ntqdict.h"
 #include "../kernel/qrichtext_p.h"
 
 
 /*!
-  \class TQMultiLineEdit qmultilineedit.h
+  \class TQMultiLineEdit ntqmultilineedit.h
   \obsolete
 
   \brief The TQMultiLineEdit widget is a simple editor for inputting text.

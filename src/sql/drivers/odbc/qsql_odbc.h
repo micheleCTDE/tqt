@@ -41,12 +41,12 @@
 #ifndef TQSQL_ODBC_H
 #define TQSQL_ODBC_H
 
-#include <qmap.h>
-#include <qstring.h>
-#include <qsqldriver.h>
-#include <qsqlfield.h>
-#include <qsqlresult.h>
-#include <qsqlindex.h>
+#include <ntqmap.h>
+#include <ntqstring.h>
+#include <ntqsqldriver.h>
+#include <ntqsqlfield.h>
+#include <ntqsqlresult.h>
+#include <ntqsqlindex.h>
 
 #if defined (Q_OS_WIN32)
 #include <qt_windows.h>

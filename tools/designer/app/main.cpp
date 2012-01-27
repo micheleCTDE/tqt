@@ -43,11 +43,11 @@
 
 #include "designerapp.h"
 
-#include <qtextstream.h>
-#include <qobjectlist.h>
-#include <qsettings.h>
-#include <qsplashscreen.h>
-#include <qdir.h>
+#include <ntqtextstream.h>
+#include <ntqobjectlist.h>
+#include <ntqsettings.h>
+#include <ntqsplashscreen.h>
+#include <ntqdir.h>
 
 #include <stdlib.h>
 #include <signal.h>

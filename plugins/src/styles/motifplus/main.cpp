@@ -1,5 +1,5 @@
-#include <qstyleplugin.h>
-#include <qmotifplusstyle.h>
+#include <ntqstyleplugin.h>
+#include <ntqmotifplusstyle.h>
 
 class MotifPlusStyle : public TQStylePlugin
 {

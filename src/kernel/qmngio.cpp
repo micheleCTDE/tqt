@@ -42,14 +42,14 @@
 #define QT_CLEAN_NAMESPACE
 #endif
 
-#include "qdatetime.h"
+#include "ntqdatetime.h"
 
 #ifndef QT_NO_IMAGEIO_MNG
 
-#include "qimage.h"
-#include "qasyncimageio.h"
-#include "qiodevice.h"
-#include "qmngio.h"
+#include "ntqimage.h"
+#include "ntqasyncimageio.h"
+#include "ntqiodevice.h"
+#include "ntqmngio.h"
 
 // Define XMD_H prohibits the included headers of libmng.h to typedef INT32.
 // This is needed for Borland with STL support, since in that case, INT32 is
@@ -209,7 +209,7 @@ class TQMNGFormatType : public TQImageFormatType
 
 
 /*
-  \class TQMNGFormat qmngio.h
+  \class TQMNGFormat ntqmngio.h
   \brief Incremental image decoder for MNG image format.
 
   \ingroup images
@@ -241,7 +241,7 @@ TODO: decide on this point.  gIFg gives disposal types, so it can be done.
 */
 
 /*
-  \class TQMNGFormatType qasyncimageio.h
+  \class TQMNGFormatType ntqasyncimageio.h
   \brief Incremental image decoder for MNG image format.
 
   \ingroup images

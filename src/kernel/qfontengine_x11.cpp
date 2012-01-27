@@ -40,20 +40,20 @@
 
 // #define FONTENGINE_DEBUG
 
-#include <qwidget.h>
-#include <qcstring.h>
-#include <qtextcodec.h>
+#include <ntqwidget.h>
+#include <ntqcstring.h>
+#include <ntqtextcodec.h>
 
-#include "qbitmap.h"
-#include "qfontdatabase.h"
-#include "qpaintdevice.h"
-#include "qpaintdevicemetrics.h"
-#include "qpainter.h"
-#include "qimage.h"
+#include "ntqbitmap.h"
+#include "ntqfontdatabase.h"
+#include "ntqpaintdevice.h"
+#include "ntqpaintdevicemetrics.h"
+#include "ntqpainter.h"
+#include "ntqimage.h"
 
 #include "qt_x11_p.h"
 
-#include "qfont.h"
+#include "ntqfont.h"
 #include "qtextengine_p.h"
 
 #include <private/qunicodetables_p.h>

@@ -9,14 +9,14 @@
 
 #include "wizard.h"
 
-#include <qwidget.h>
-#include <qhbox.h>
-#include <qvbox.h>
-#include <qlabel.h>
-#include <qlineedit.h>
-#include <qpushbutton.h>
-#include <qvalidator.h>
-#include <qapplication.h>
+#include <ntqwidget.h>
+#include <ntqhbox.h>
+#include <ntqvbox.h>
+#include <ntqlabel.h>
+#include <ntqlineedit.h>
+#include <ntqpushbutton.h>
+#include <ntqvalidator.h>
+#include <ntqapplication.h>
 
 Wizard::Wizard( TQWidget *parent, const char *name )
     : TQWizard( parent, name, TRUE )

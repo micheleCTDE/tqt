@@ -14,8 +14,8 @@
 #ifndef CARD_H
 #define CARD_H
 
-#include <qlayout.h>
-#include <qptrlist.h>
+#include <ntqlayout.h>
+#include <ntqptrlist.h>
 
 class CardLayout : public TQLayout
 {

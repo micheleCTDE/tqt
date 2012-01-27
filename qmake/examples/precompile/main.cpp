@@ -1,6 +1,6 @@
-#include <qapplication.h>
-#include <qpushbutton.h>
-#include <qlabel.h>
+#include <ntqapplication.h>
+#include <ntqpushbutton.h>
+#include <ntqlabel.h>
 #include "myobject.h"
 #include "mydialog.h"
 

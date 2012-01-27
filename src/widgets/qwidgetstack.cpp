@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qwidgetstack.h"
-#include "qlayout.h"
+#include "ntqwidgetstack.h"
+#include "ntqlayout.h"
 #include "../kernel/qlayoutengine_p.h"
 #ifndef QT_NO_WIDGETSTACK
 
-#include "qobjectlist.h"
-#include "qfocusdata.h"
-#include "qbutton.h"
-#include "qbuttongroup.h"
+#include "ntqobjectlist.h"
+#include "ntqfocusdata.h"
+#include "ntqbutton.h"
+#include "ntqbuttongroup.h"
 
-#include "qapplication.h"
+#include "ntqapplication.h"
 
 class TQWidgetStackPrivate {
 public:

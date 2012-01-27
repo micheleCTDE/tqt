@@ -36,7 +36,7 @@
 
 class FormWindow;
 
-#include <qtable.h>
+#include <ntqtable.h>
 
 class SenderItem;
 class ReceiverItem;

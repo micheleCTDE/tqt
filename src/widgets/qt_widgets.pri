@@ -3,66 +3,66 @@
 widgets {
 	WIDGETS_P	= widgets
 
-	HEADERS += $$WIDGETS_H/qbuttongroup.h \
-		  $$WIDGETS_H/qbutton.h \
+	HEADERS += $$WIDGETS_H/ntqbuttongroup.h \
+		  $$WIDGETS_H/ntqbutton.h \
 		  $$WIDGETS_P/qdialogbuttons_p.h \
-		  $$WIDGETS_H/qcheckbox.h \
-		  $$WIDGETS_H/qcombobox.h \
+		  $$WIDGETS_H/ntqcheckbox.h \
+		  $$WIDGETS_H/ntqcombobox.h \
 		  $$WIDGETS_P/qwidgetresizehandler_p.h \
-		  $$WIDGETS_H/qdial.h \
-		  $$WIDGETS_H/qdockarea.h \
-		  $$WIDGETS_H/qdockwindow.h \
-		  $$WIDGETS_H/qframe.h \
-		  $$WIDGETS_H/qgrid.h \
-		  $$WIDGETS_H/qgridview.h \
-		  $$WIDGETS_H/qgroupbox.h \
-		  $$WIDGETS_H/qhbuttongroup.h \
-		  $$WIDGETS_H/qheader.h \
-		  $$WIDGETS_H/qhgroupbox.h \
-		  $$WIDGETS_H/qhbox.h \
-		  $$WIDGETS_H/qlabel.h \
-		  $$WIDGETS_H/qlcdnumber.h \
-		  $$WIDGETS_H/qlineedit.h \
-		  $$WIDGETS_H/qlistbox.h \
-		  $$WIDGETS_H/qlistview.h \
-		  $$WIDGETS_H/qmainwindow.h \
-		  $$WIDGETS_H/qmenubar.h \
-		  $$WIDGETS_H/qmenudata.h \
-		  $$WIDGETS_H/qmultilineedit.h \
-		  $$WIDGETS_H/qpopupmenu.h \
-		  $$WIDGETS_H/qprogressbar.h \
-		  $$WIDGETS_H/qpushbutton.h \
-		  $$WIDGETS_H/qradiobutton.h \
-		  $$WIDGETS_H/qrangecontrol.h \
-		  $$WIDGETS_H/qscrollbar.h \
-		  $$WIDGETS_H/qscrollview.h \
-		  $$WIDGETS_H/qslider.h \
-		  $$WIDGETS_H/qsplashscreen.h \
-		  $$WIDGETS_H/qspinbox.h \
-		  $$WIDGETS_H/qsplitter.h \
-		  $$WIDGETS_H/qstatusbar.h \
-		  $$WIDGETS_H/qtabbar.h \
-		  $$WIDGETS_H/qsyntaxhighlighter.h \
+		  $$WIDGETS_H/ntqdial.h \
+		  $$WIDGETS_H/ntqdockarea.h \
+		  $$WIDGETS_H/ntqdockwindow.h \
+		  $$WIDGETS_H/ntqframe.h \
+		  $$WIDGETS_H/ntqgrid.h \
+		  $$WIDGETS_H/ntqgridview.h \
+		  $$WIDGETS_H/ntqgroupbox.h \
+		  $$WIDGETS_H/ntqhbuttongroup.h \
+		  $$WIDGETS_H/ntqheader.h \
+		  $$WIDGETS_H/ntqhgroupbox.h \
+		  $$WIDGETS_H/ntqhbox.h \
+		  $$WIDGETS_H/ntqlabel.h \
+		  $$WIDGETS_H/ntqlcdnumber.h \
+		  $$WIDGETS_H/ntqlineedit.h \
+		  $$WIDGETS_H/ntqlistbox.h \
+		  $$WIDGETS_H/ntqlistview.h \
+		  $$WIDGETS_H/ntqmainwindow.h \
+		  $$WIDGETS_H/ntqmenubar.h \
+		  $$WIDGETS_H/ntqmenudata.h \
+		  $$WIDGETS_H/ntqmultilineedit.h \
+		  $$WIDGETS_H/ntqpopupmenu.h \
+		  $$WIDGETS_H/ntqprogressbar.h \
+		  $$WIDGETS_H/ntqpushbutton.h \
+		  $$WIDGETS_H/ntqradiobutton.h \
+		  $$WIDGETS_H/ntqrangecontrol.h \
+		  $$WIDGETS_H/ntqscrollbar.h \
+		  $$WIDGETS_H/ntqscrollview.h \
+		  $$WIDGETS_H/ntqslider.h \
+		  $$WIDGETS_H/ntqsplashscreen.h \
+		  $$WIDGETS_H/ntqspinbox.h \
+		  $$WIDGETS_H/ntqsplitter.h \
+		  $$WIDGETS_H/ntqstatusbar.h \
+		  $$WIDGETS_H/ntqtabbar.h \
+		  $$WIDGETS_H/ntqsyntaxhighlighter.h \
 		  $$WIDGETS_P/qsyntaxhighlighter_p.h \
-		  $$WIDGETS_H/qtabwidget.h \
+		  $$WIDGETS_H/ntqtabwidget.h \
 		  $$WIDGETS_P/qtitlebar_p.h \
-		  $$WIDGETS_H/qtoolbar.h \
-		  $$WIDGETS_H/qtoolbox.h \
-		  $$WIDGETS_H/qtoolbutton.h \
-		  $$WIDGETS_H/qtooltip.h \
-		  $$WIDGETS_H/qvalidator.h \
-		  $$WIDGETS_H/qvbox.h \
-		  $$WIDGETS_H/qvbuttongroup.h \
-		  $$WIDGETS_H/qvgroupbox.h \
-		  $$WIDGETS_H/qwhatsthis.h \
-		  $$WIDGETS_H/qwidgetstack.h \
-		  $$WIDGETS_H/qaction.h \
-		  $$WIDGETS_H/qdatetimeedit.h \
-		  $$WIDGETS_H/qtextview.h \
-		  $$WIDGETS_H/qtextbrowser.h \
-		  $$WIDGETS_H/qtextedit.h \
+		  $$WIDGETS_H/ntqtoolbar.h \
+		  $$WIDGETS_H/ntqtoolbox.h \
+		  $$WIDGETS_H/ntqtoolbutton.h \
+		  $$WIDGETS_H/ntqtooltip.h \
+		  $$WIDGETS_H/ntqvalidator.h \
+		  $$WIDGETS_H/ntqvbox.h \
+		  $$WIDGETS_H/ntqvbuttongroup.h \
+		  $$WIDGETS_H/ntqvgroupbox.h \
+		  $$WIDGETS_H/ntqwhatsthis.h \
+		  $$WIDGETS_H/ntqwidgetstack.h \
+		  $$WIDGETS_H/ntqaction.h \
+		  $$WIDGETS_H/ntqdatetimeedit.h \
+		  $$WIDGETS_H/ntqtextview.h \
+		  $$WIDGETS_H/ntqtextbrowser.h \
+		  $$WIDGETS_H/ntqtextedit.h \
 		  $$WIDGETS_P/qwidgetinterface_p.h \
-		  $$WIDGETS_H/qwidgetplugin.h
+		  $$WIDGETS_H/ntqwidgetplugin.h
 
 	SOURCES += $$WIDGETS_CPP/qbuttongroup.cpp \
 		  $$WIDGETS_CPP/qbutton.cpp \
@@ -134,6 +134,6 @@ wince-* {
 	SOURCES -= $$WIDGETS_CPP/qsyntaxhighlighter.cpp \
 		   $$WIDGETS_CPP/qsplashscreen.cpp
 
-	HEADERS -= $$WIDGETS_H/qsyntaxhighlighter.h \
-		   $$WIDGETS_H/qsplashscreen.h
+	HEADERS -= $$WIDGETS_H/ntqsyntaxhighlighter.h \
+		   $$WIDGETS_H/ntqsplashscreen.h
 }

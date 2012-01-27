@@ -7,15 +7,15 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qlabel.h>
-#include <qcolor.h>
-#include <qpushbutton.h>
-#include <qlayout.h>
-#include <qlineedit.h>
-#include <qmultilineedit.h>
-#include <qmenubar.h>
-#include <qpopupmenu.h>
+#include <ntqapplication.h>
+#include <ntqlabel.h>
+#include <ntqcolor.h>
+#include <ntqpushbutton.h>
+#include <ntqlayout.h>
+#include <ntqlineedit.h>
+#include <ntqmultilineedit.h>
+#include <ntqmenubar.h>
+#include <ntqpopupmenu.h>
 
 class ExampleWidget : public TQWidget
 {

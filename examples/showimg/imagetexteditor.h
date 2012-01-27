@@ -10,7 +10,7 @@
 #ifndef IMAGETEXTEDITOR_H
 #define IMAGETEXTEDITOR_H
 
-#include <qdialog.h>
+#include <ntqdialog.h>
 
 class TQImage;
 class TQComboBox;

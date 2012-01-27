@@ -6,5 +6,5 @@ DEPENDPATH	= ../../include
 
 REQUIRES	= full-config
 
-HEADERS		= qdir.h ../dirview/dirview.h
+HEADERS		= ntqdir.h ../dirview/dirview.h
 SOURCES		= qdir.cpp ../dirview/dirview.cpp

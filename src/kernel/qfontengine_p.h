@@ -38,12 +38,12 @@
 #define TQFONTENGINE_P_H
 
 #ifndef QT_H
-#include "qglobal.h"
+#include "ntqglobal.h"
 #endif // QT_H
 
 #ifdef Q_WS_WIN
 #include "qt_windows.h"
-#include "qptrdict.h"
+#include "ntqptrdict.h"
 #endif
 
 #include "qtextengine_p.h"
@@ -529,8 +529,8 @@ private:
 
 #elif defined( Q_WS_MAC )
 #include "qt_mac.h"
-#include <qmap.h>
-#include <qcache.h>
+#include <ntqmap.h>
+#include <ntqcache.h>
 
 class TQFontEngineMac : public TQFontEngine
 {

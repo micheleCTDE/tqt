@@ -52,20 +52,20 @@ static inline int qt_open(const char *pathname, int flags, mode_t mode)
 # undef truncate
 #endif
 
-#include "qtranslator.h"
+#include "ntqtranslator.h"
 
 #ifndef QT_NO_TRANSLATION
 
-#include "qfileinfo.h"
-#include "qwidgetlist.h"
-#include "qintdict.h"
-#include "qstring.h"
-#include "qapplication.h"
-#include "qfile.h"
-#include "qbuffer.h"
-#include "qdatastream.h"
-#include "qmap.h"
-#include "qtl.h"
+#include "ntqfileinfo.h"
+#include "ntqwidgetlist.h"
+#include "ntqintdict.h"
+#include "ntqstring.h"
+#include "ntqapplication.h"
+#include "ntqfile.h"
+#include "ntqbuffer.h"
+#include "ntqdatastream.h"
+#include "ntqmap.h"
+#include "ntqtl.h"
 
 #if defined(Q_OS_UNIX)
 #define QT_USE_MMAP

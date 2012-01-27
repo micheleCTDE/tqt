@@ -38,13 +38,13 @@
 **
 **********************************************************************/
 
-#include "qdatabrowser.h"
+#include "ntqdatabrowser.h"
 
 #ifndef QT_NO_SQL_VIEW_WIDGETS
 
-#include "qsqlform.h"
+#include "ntqsqlform.h"
 #include "qsqlmanager_p.h"
-#include "qsqlresult.h"
+#include "ntqsqlresult.h"
 
 class TQDataBrowserPrivate
 {
@@ -58,7 +58,7 @@ public:
 };
 
 /*!
-    \class TQDataBrowser qdatabrowser.h
+    \class TQDataBrowser ntqdatabrowser.h
     \brief The TQDataBrowser class provides data manipulation and
     navigation for data entry forms.
 

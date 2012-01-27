@@ -1,9 +1,9 @@
-#include <qapplication.h>
-#include <qwidget.h>
-#include <qimage.h>
-#include <qpixmap.h>
-#include <qbitmap.h>
-#include <qfile.h>
+#include <ntqapplication.h>
+#include <ntqwidget.h>
+#include <ntqimage.h>
+#include <ntqpixmap.h>
+#include <ntqbitmap.h>
+#include <ntqfile.h>
 
 #include <stdlib.h>
 

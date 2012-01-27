@@ -42,7 +42,7 @@
  *****************************************************************************/
 
 /*!
-    \class QIntDict qintdict.h
+    \class QIntDict ntqintdict.h
     \brief The QIntDict class is a template class that provides a dictionary based on long keys.
 
     \ingroup collection
@@ -315,7 +315,7 @@
  *****************************************************************************/
 
 /*!
-    \class QIntDictIterator qintdict.h
+    \class QIntDictIterator ntqintdict.h
     \brief The QIntDictIterator class provides an iterator for QIntDict collections.
 
     \ingroup collection

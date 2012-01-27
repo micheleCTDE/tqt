@@ -470,18 +470,18 @@
     <tabstop>checkParenMatching</tabstop>
 </tabstops>
 <includes>
-    <include location="global" impldecl="in declaration">qmap.h</include>
+    <include location="global" impldecl="in declaration">ntqmap.h</include>
     <include location="local" impldecl="in declaration">conf.h</include>
-    <include location="global" impldecl="in implementation">qpalette.h</include>
-    <include location="global" impldecl="in implementation">qlineedit.h</include>
-    <include location="global" impldecl="in implementation">qpixmap.h</include>
-    <include location="global" impldecl="in implementation">qcombobox.h</include>
-    <include location="global" impldecl="in implementation">qfontdatabase.h</include>
+    <include location="global" impldecl="in implementation">ntqpalette.h</include>
+    <include location="global" impldecl="in implementation">ntqlineedit.h</include>
+    <include location="global" impldecl="in implementation">ntqpixmap.h</include>
+    <include location="global" impldecl="in implementation">ntqcombobox.h</include>
+    <include location="global" impldecl="in implementation">ntqfontdatabase.h</include>
     <include location="local" impldecl="in implementation">editor.h</include>
-    <include location="global" impldecl="in implementation">qpushbutton.h</include>
-    <include location="global" impldecl="in implementation">qcheckbox.h</include>
-    <include location="global" impldecl="in implementation">qcolordialog.h</include>
-    <include location="global" impldecl="in implementation">qsettings.h</include>
+    <include location="global" impldecl="in implementation">ntqpushbutton.h</include>
+    <include location="global" impldecl="in implementation">ntqcheckbox.h</include>
+    <include location="global" impldecl="in implementation">ntqcolordialog.h</include>
+    <include location="global" impldecl="in implementation">ntqsettings.h</include>
     <include location="local" impldecl="in implementation">preferences.ui.h</include>
 </includes>
 <variables>

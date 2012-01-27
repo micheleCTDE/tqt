@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <qscrollview.h>
+#include <ntqscrollview.h>
 
 class TQImage;
 class TQTimer;

@@ -7,18 +7,18 @@
 **
 *****************************************************************************/
 
-#include <qscrollview.h>
-#include <qapplication.h>
-#include <qmenubar.h>
-#include <qpopupmenu.h>
-#include <qpushbutton.h>
-#include <qpainter.h>
-#include <qpixmap.h>
-#include <qmessagebox.h>
-#include <qlayout.h>
-#include <qlabel.h>
-#include <qmultilineedit.h>
-#include <qsizegrip.h>
+#include <ntqscrollview.h>
+#include <ntqapplication.h>
+#include <ntqmenubar.h>
+#include <ntqpopupmenu.h>
+#include <ntqpushbutton.h>
+#include <ntqpainter.h>
+#include <ntqpixmap.h>
+#include <ntqmessagebox.h>
+#include <ntqlayout.h>
+#include <ntqlabel.h>
+#include <ntqmultilineedit.h>
+#include <ntqsizegrip.h>
 #include <stdlib.h>
 
 

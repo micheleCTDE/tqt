@@ -7,13 +7,13 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qpainter.h>
-#include <qpicture.h>
-#include <qpixmap.h>
-#include <qwidget.h>
-#include <qmessagebox.h>
-#include <qfile.h>
+#include <ntqapplication.h>
+#include <ntqpainter.h>
+#include <ntqpicture.h>
+#include <ntqpixmap.h>
+#include <ntqwidget.h>
+#include <ntqmessagebox.h>
+#include <ntqfile.h>
 #include <ctype.h>
 
 

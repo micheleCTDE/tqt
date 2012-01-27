@@ -42,21 +42,21 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">qapplication.h</a>&gt;
-#include &lt;<a href="qsqldatabase-h.html">qsqldatabase.h</a>&gt;
-#include &lt;<a href="qsqlcursor-h.html">qsqlcursor.h</a>&gt;
+#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="qsqldatabase-h.html">ntqsqldatabase.h</a>&gt;
+#include &lt;<a href="qsqlcursor-h.html">ntqsqlcursor.h</a>&gt;
 #include "../connection.h"
 
 int main( int argc, char *argv[] )
 {
-    <a href="qapplication.html">TQApplication</a> app( argc, argv, FALSE );
+    <a href="ntqapplication.html">TQApplication</a> app( argc, argv, FALSE );
 
     if ( createConnections() ) {
-        <a href="qsqlcursor.html">TQSqlCursor</a> cur( "prices" );
-        cur.<a href="qsqlcursor.html#select">select</a>( "id=999" );
-        if ( cur.<a href="qsqlquery.html#next">next</a>() ) {
-            cur.<a href="qsqlcursor.html#primeDelete">primeDelete</a>();
-            cur.<a href="qsqlcursor.html#del">del</a>();
+        <a href="ntqsqlcursor.html">TQSqlCursor</a> cur( "prices" );
+        cur.<a href="ntqsqlcursor.html#select">select</a>( "id=999" );
+        if ( cur.<a href="ntqsqlquery.html#next">next</a>() ) {
+            cur.<a href="ntqsqlcursor.html#primeDelete">primeDelete</a>();
+            cur.<a href="ntqsqlcursor.html#del">del</a>();
         }
     }
 

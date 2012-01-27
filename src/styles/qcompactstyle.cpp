@@ -38,16 +38,16 @@
 **
 **********************************************************************/
 
-#include "qcompactstyle.h"
+#include "ntqcompactstyle.h"
 
 #if !defined(QT_NO_STYLE_COMPACT) || defined(QT_PLUGIN)
 
-#include "qfontmetrics.h"
-#include "qpalette.h"
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qmenudata.h"
-#include "qpopupmenu.h"
+#include "ntqfontmetrics.h"
+#include "ntqpalette.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqmenudata.h"
+#include "ntqpopupmenu.h"
 
 TQCompactStyle::TQCompactStyle()
 : TQWindowsStyle()

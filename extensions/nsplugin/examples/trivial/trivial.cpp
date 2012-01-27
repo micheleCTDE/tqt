@@ -1,7 +1,7 @@
 // TQt stuff
-#include "qnp.h"
-#include <qpainter.h>
-#include <qmessagebox.h>
+#include "ntqnp.h"
+#include <ntqpainter.h>
+#include <ntqmessagebox.h>
 
 class Trivial : public TQNPWidget {
     Q_OBJECT

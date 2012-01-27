@@ -42,8 +42,8 @@
 #define TQTHUMBWHEEL_H
 
 #ifndef QT_H
-#include "qframe.h"
-#include "qrangecontrol.h"
+#include "ntqframe.h"
+#include "ntqrangecontrol.h"
 #endif // QT_H
 
 #ifndef QT_NO_THUMBWHEEL

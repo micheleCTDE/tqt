@@ -38,16 +38,16 @@
 **
 **********************************************************************/
 
-#include "qsqlform.h"
+#include "ntqsqlform.h"
 
 #ifndef QT_NO_SQL_FORM
 
-#include "qsqlfield.h"
-#include "qsqlpropertymap.h"
-#include "qsqlrecord.h"
-#include "qstringlist.h"
-#include "qwidget.h"
-#include "qdict.h"
+#include "ntqsqlfield.h"
+#include "ntqsqlpropertymap.h"
+#include "ntqsqlrecord.h"
+#include "ntqstringlist.h"
+#include "ntqwidget.h"
+#include "ntqdict.h"
 
 class TQSqlFormPrivate
 {

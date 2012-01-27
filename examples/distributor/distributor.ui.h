@@ -7,16 +7,16 @@
 ** place of a destructor.
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qcursor.h>
-#include <qeventloop.h>
-#include <qfile.h>
-#include <qfiledialog.h>
-#include <qfileinfo.h>
-#include <qlineedit.h>
-#include <qmessagebox.h>
-#include <qpushbutton.h>
-#include <qtimer.h>
+#include <ntqapplication.h>
+#include <ntqcursor.h>
+#include <ntqeventloop.h>
+#include <ntqfile.h>
+#include <ntqfiledialog.h>
+#include <ntqfileinfo.h>
+#include <ntqlineedit.h>
+#include <ntqmessagebox.h>
+#include <ntqpushbutton.h>
+#include <ntqtimer.h>
 
 
 void Distributor::init()

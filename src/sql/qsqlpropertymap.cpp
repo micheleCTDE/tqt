@@ -38,14 +38,14 @@
 **
 **********************************************************************/
 
-#include "qsqlpropertymap.h"
+#include "ntqsqlpropertymap.h"
 
 #ifndef QT_NO_SQL_FORM
 
-#include "qwidget.h"
-#include "qcleanuphandler.h"
-#include "qmetaobject.h"
-#include "qmap.h"
+#include "ntqwidget.h"
+#include "ntqcleanuphandler.h"
+#include "ntqmetaobject.h"
+#include "ntqmap.h"
 
 class TQSqlPropertyMapPrivate
 {
@@ -55,7 +55,7 @@ public:
 };
 
 /*!
-    \class TQSqlPropertyMap qsqlpropertymap.h
+    \class TQSqlPropertyMap ntqsqlpropertymap.h
     \brief The TQSqlPropertyMap class is used to map widgets to SQL fields.
 
     \ingroup database

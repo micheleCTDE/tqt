@@ -6,8 +6,8 @@
 
 #include "lcdrange.h"
 
-#include <qslider.h>
-#include <qlcdnumber.h>
+#include <ntqslider.h>
+#include <ntqlcdnumber.h>
 
 LCDRange::LCDRange( TQWidget *parent, const char *name )
         : TQVBox( parent, name )

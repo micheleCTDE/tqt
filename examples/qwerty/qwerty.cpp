@@ -8,18 +8,18 @@
 *****************************************************************************/
 
 #include "qwerty.h"
-#include <qapplication.h>
-#include <qfile.h>
-#include <qfiledialog.h>
-#include <qpopupmenu.h>
-#include <qtextstream.h>
-#include <qpainter.h>
-#include <qmessagebox.h>
-#include <qpaintdevicemetrics.h>
-#include <qptrlist.h>
-#include <qfontdialog.h>
+#include <ntqapplication.h>
+#include <ntqfile.h>
+#include <ntqfiledialog.h>
+#include <ntqpopupmenu.h>
+#include <ntqtextstream.h>
+#include <ntqpainter.h>
+#include <ntqmessagebox.h>
+#include <ntqpaintdevicemetrics.h>
+#include <ntqptrlist.h>
+#include <ntqfontdialog.h>
 
-#include <qtextcodec.h>
+#include <ntqtextcodec.h>
 
 const bool no_writing = FALSE;
 

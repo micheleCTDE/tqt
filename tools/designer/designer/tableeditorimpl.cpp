@@ -33,20 +33,20 @@
 
 #include "tableeditorimpl.h"
 #ifndef QT_NO_TABLE
-#include <qtable.h>
+#include <ntqtable.h>
 #endif
 #include "formwindow.h"
-#include <qlabel.h>
-#include <qcombobox.h>
-#include <qheader.h>
-#include <qlistbox.h>
-#include <qlineedit.h>
-#include <qpushbutton.h>
+#include <ntqlabel.h>
+#include <ntqcombobox.h>
+#include <ntqheader.h>
+#include <ntqlistbox.h>
+#include <ntqlineedit.h>
+#include <ntqpushbutton.h>
 #include "pixmapchooser.h"
 #include "command.h"
-#include <qvaluelist.h>
-#include <qtabwidget.h>
-#include <qdatatable.h>
+#include <ntqvaluelist.h>
+#include <ntqtabwidget.h>
+#include <ntqdatatable.h>
 #include "project.h"
 #include "metadatabase.h"
 #include "mainwindow.h"

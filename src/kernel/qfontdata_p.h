@@ -53,9 +53,9 @@
 //
 //
 
-#include "qobject.h"
-#include "qfont.h"
-#include "qpaintdevicemetrics.h"
+#include "ntqobject.h"
+#include "ntqfont.h"
+#include "ntqpaintdevicemetrics.h"
 
 // forwards
 class TQFontEngine;

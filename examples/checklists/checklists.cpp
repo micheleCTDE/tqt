@@ -9,13 +9,13 @@
 
 #include "checklists.h"
 
-#include <qlistview.h>
-#include <qvbox.h>
-#include <qlabel.h>
-#include <qvaluelist.h>
-#include <qstring.h>
-#include <qpushbutton.h>
-#include <qlayout.h>
+#include <ntqlistview.h>
+#include <ntqvbox.h>
+#include <ntqlabel.h>
+#include <ntqvaluelist.h>
+#include <ntqstring.h>
+#include <ntqpushbutton.h>
+#include <ntqlayout.h>
 
 /*
  * Constructor

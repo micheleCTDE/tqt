@@ -38,13 +38,13 @@
 **
 **********************************************************************/
 
-#include "qsqlfield.h"
+#include "ntqsqlfield.h"
 
 #ifndef QT_NO_SQL
 
 
 /*!
-    \class TQSqlField qsqlfield.h
+    \class TQSqlField ntqsqlfield.h
     \brief The TQSqlField class manipulates the fields in SQL database tables
     and views.
 
@@ -306,7 +306,7 @@ struct TQSqlFieldInfoPrivate
 };
 
 /*!
-    \class TQSqlFieldInfo qsqlfield.h
+    \class TQSqlFieldInfo ntqsqlfield.h
     \brief The TQSqlFieldInfo class stores meta data associated with a SQL field.
 
     \ingroup database

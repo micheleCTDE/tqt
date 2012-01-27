@@ -7,8 +7,8 @@
 #ifndef __LEDMETER_H__
 #define __LEDMETER_H__
 
-#include <qframe.h>
-#include <qptrlist.h>
+#include <ntqframe.h>
+#include <ntqptrlist.h>
 
 
 class KALedMeter : public TQFrame

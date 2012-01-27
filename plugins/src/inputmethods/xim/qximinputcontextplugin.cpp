@@ -43,8 +43,8 @@
 #ifndef QT_NO_IM
 #include "qximinputcontext.h"
 #include "qximinputcontextplugin.h"
-#include <qinputcontextplugin.h>
-#include <qstringlist.h>
+#include <ntqinputcontextplugin.h>
+#include <ntqstringlist.h>
 
 
 TQXIMInputContextPlugin::TQXIMInputContextPlugin()

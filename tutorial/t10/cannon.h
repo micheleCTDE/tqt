@@ -7,7 +7,7 @@
 #ifndef CANNON_H
 #define CANNON_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 
 class CannonField : public TQWidget

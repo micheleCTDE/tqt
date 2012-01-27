@@ -38,9 +38,9 @@
 
 #include "msvc_objectmodel.h"
 #include "msvc_vcproj.h"
-#include <qtextstream.h>
-#include <qstringlist.h>
-#include <qfileinfo.h>
+#include <ntqtextstream.h>
+#include <ntqstringlist.h>
+#include <ntqfileinfo.h>
 
 extern DotNET which_dotnet_version();
 

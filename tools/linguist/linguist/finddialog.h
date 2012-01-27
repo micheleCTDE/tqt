@@ -34,7 +34,7 @@
 #ifndef FINDDIALOG_H
 #define FINDDIALOG_H
 
-#include <qdialog.h>
+#include <ntqdialog.h>
 
 class TQCheckBox;
 class TQLineEdit;

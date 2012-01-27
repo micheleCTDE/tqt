@@ -1,4 +1,4 @@
-#include <qobjectlist.h>
+#include <ntqobjectlist.h>
 
 void WidgetsBase::init()
 {

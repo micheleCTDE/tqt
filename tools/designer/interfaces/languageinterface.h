@@ -48,10 +48,10 @@
 //
 
 #include <private/qcom_p.h>
-#include <qvaluelist.h>
-#include <qstringlist.h>
-#include <qmap.h>
-#include <qstrlist.h>
+#include <ntqvaluelist.h>
+#include <ntqstringlist.h>
+#include <ntqmap.h>
+#include <ntqstrlist.h>
 
 // {f208499a-6f69-4883-9219-6e936e55a330}
 #ifndef IID_Language

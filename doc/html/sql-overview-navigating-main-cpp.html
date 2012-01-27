@@ -42,26 +42,26 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">qapplication.h</a>&gt;
-#include &lt;<a href="qsqldatabase-h.html">qsqldatabase.h</a>&gt;
-#include &lt;<a href="qsqlquery-h.html">qsqlquery.h</a>&gt;
+#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="qsqldatabase-h.html">ntqsqldatabase.h</a>&gt;
+#include &lt;<a href="qsqlquery-h.html">ntqsqlquery.h</a>&gt;
 #include "../connection.h"
 
 int main( int argc, char *argv[] )
 {
-    <a href="qapplication.html">TQApplication</a> app( argc, argv, FALSE );
+    <a href="ntqapplication.html">TQApplication</a> app( argc, argv, FALSE );
 
     if ( createConnections() ) {
-        <a href="qsqlquery.html">TQSqlQuery</a> query( "SELECT id, name FROM people ORDER BY name" );
-        if ( ! query.<a href="qsqlquery.html#isActive">isActive</a>() ) return 1; // Query failed
+        <a href="ntqsqlquery.html">TQSqlQuery</a> query( "SELECT id, name FROM people ORDER BY name" );
+        if ( ! query.<a href="ntqsqlquery.html#isActive">isActive</a>() ) return 1; // Query failed
         int i;
-        i = query.<a href="qsqlquery.html#size">size</a>();               // In this example we have 9 records; i == 9.
-        query.<a href="qsqlquery.html#first">first</a>();                  // Moves to the first record.
-        i = query.<a href="qsqlquery.html#at">at</a>();                 // i == 0
-        query.<a href="qsqlquery.html#last">last</a>();                   // Moves to the last record.
-        i = query.<a href="qsqlquery.html#at">at</a>();                 // i == 8
-        query.<a href="qsqlquery.html#seek">seek</a>( query.<a href="qsqlquery.html#size">size</a>() / 2 ); // Moves to the middle record.
-        i = query.<a href="qsqlquery.html#at">at</a>();                 // i == 4
+        i = query.<a href="ntqsqlquery.html#size">size</a>();               // In this example we have 9 records; i == 9.
+        query.<a href="ntqsqlquery.html#first">first</a>();                  // Moves to the first record.
+        i = query.<a href="ntqsqlquery.html#at">at</a>();                 // i == 0
+        query.<a href="ntqsqlquery.html#last">last</a>();                   // Moves to the last record.
+        i = query.<a href="ntqsqlquery.html#at">at</a>();                 // i == 8
+        query.<a href="ntqsqlquery.html#seek">seek</a>( query.<a href="ntqsqlquery.html#size">size</a>() / 2 ); // Moves to the middle record.
+        i = query.<a href="ntqsqlquery.html#at">at</a>();                 // i == 4
     }
 
     return 0;

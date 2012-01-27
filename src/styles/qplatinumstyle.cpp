@@ -38,23 +38,23 @@
 **
 **********************************************************************/
 
-#include "qplatinumstyle.h"
+#include "ntqplatinumstyle.h"
 
 #if !defined(QT_NO_STYLE_PLATINUM) || defined(QT_PLUGIN)
 
-#include "qapplication.h"
-#include "qcombobox.h"
-#include "qdrawutil.h"
-#include "qpainter.h"
-#include "qpalette.h"
-#include "qpixmap.h"
-#include "qpushbutton.h"
-#include "qscrollbar.h"
-#include "qslider.h"
+#include "ntqapplication.h"
+#include "ntqcombobox.h"
+#include "ntqdrawutil.h"
+#include "ntqpainter.h"
+#include "ntqpalette.h"
+#include "ntqpixmap.h"
+#include "ntqpushbutton.h"
+#include "ntqscrollbar.h"
+#include "ntqslider.h"
 #include <limits.h>
 
 /*!
-    \class TQPlatinumStyle qplatinumstyle.h
+    \class TQPlatinumStyle ntqplatinumstyle.h
     \brief The TQPlatinumStyle class provides Mac/Platinum look and feel.
 
     \ingroup appearance

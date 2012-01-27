@@ -95,7 +95,7 @@ press.
 </h3>
 Implemented in subclasses to reset the state of the input method.
 
-<h3 class=fn>void <a name="sendIMEvent"></a>TQWSInputMethod::sendIMEvent ( TQWSServer::IMState&nbsp;state, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;txt, int&nbsp;cpos, int&nbsp;selLen = 0 )<tt> [protected]</tt>
+<h3 class=fn>void <a name="sendIMEvent"></a>TQWSInputMethod::sendIMEvent ( TQWSServer::IMState&nbsp;state, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;txt, int&nbsp;cpos, int&nbsp;selLen = 0 )<tt> [protected]</tt>
 </h3>
 
 <p> Causes a <a href="qimevent.html">TQIMEvent</a> to be sent to the focus widget. <em>state</em> may be
@@ -106,7 +106,7 @@ is <tt>IMEnd</tt>). <em>cpos</em> is the current cursor position.
 the composition string (starting at <em>cpos</em>) that should be
 marked as selected by the input widget receiving the event.
 
-<h3 class=fn>void <a name="setFont"></a>TQWSInputMethod::setFont ( const&nbsp;<a href="qfont.html">TQFont</a>&nbsp;&amp; )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="setFont"></a>TQWSInputMethod::setFont ( const&nbsp;<a href="ntqfont.html">TQFont</a>&nbsp;&amp; )<tt> [virtual]</tt>
 </h3>
 Implemented in subclasses to handle font changes in the focus
 widget.

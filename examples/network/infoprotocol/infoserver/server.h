@@ -10,8 +10,8 @@
 #ifndef SERVER_H
 #define SERVER_H
 
-#include <qsocket.h>
-#include <qserversocket.h>
+#include <ntqsocket.h>
+#include <ntqserversocket.h>
 
 #include "infodata.h"
 #include "serverbase.h"

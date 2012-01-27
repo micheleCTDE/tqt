@@ -1,6 +1,6 @@
 # Qt table module
 
 table {
-	HEADERS += $$TABLE_H/qtable.h
+	HEADERS += $$TABLE_H/ntqtable.h
 	SOURCES += $$TABLE_CPP/qtable.cpp
 }

@@ -10,7 +10,7 @@
 #ifndef CHECKLISTS_H
 #define CHECKLISTS_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 class TQListView;
 class TQLabel;

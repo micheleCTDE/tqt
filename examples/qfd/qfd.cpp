@@ -9,10 +9,10 @@
 
 #include "fontdisplayer.h"
 
-#include <qapplication.h>
-#include <qslider.h>
-#include <qpainter.h>
-#include <qstatusbar.h>
+#include <ntqapplication.h>
+#include <ntqslider.h>
+#include <ntqpainter.h>
+#include <ntqstatusbar.h>
 
 
 

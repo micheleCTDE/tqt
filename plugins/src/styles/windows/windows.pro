@@ -4,7 +4,7 @@ TARGET	 = qwindowsstyle
 CONFIG  += qt warn_off release plugin
 DESTDIR	 = ../../../styles
 
-HEADERS		= ../../../../include/qwindowsstyle.h
+HEADERS		= ../../../../include/ntqwindowsstyle.h
 SOURCES		= main.cpp \
 		  ../../../../src/styles/qwindowsstyle.cpp
 

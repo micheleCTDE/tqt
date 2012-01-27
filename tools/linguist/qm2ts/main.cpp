@@ -33,9 +33,9 @@
 
 #include <metatranslator.h>
 
-#include <qregexp.h>
-#include <qstring.h>
-#include <qtranslator.h>
+#include <ntqregexp.h>
+#include <ntqstring.h>
+#include <ntqtranslator.h>
 
 typedef TQValueList<TQTranslatorMessage> TML;
 

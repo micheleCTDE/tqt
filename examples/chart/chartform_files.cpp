@@ -1,11 +1,11 @@
 #include "canvasview.h"
 #include "chartform.h"
 
-#include <qfile.h>
-#include <qfiledialog.h>
-#include <qpainter.h>
-#include <qprinter.h>
-#include <qstatusbar.h>
+#include <ntqfile.h>
+#include <ntqfiledialog.h>
+#include <ntqpainter.h>
+#include <ntqprinter.h>
+#include <ntqstatusbar.h>
 
 
 void ChartForm::load( const TQString& filename )

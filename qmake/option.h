@@ -40,9 +40,9 @@
 #define __OPTION_H__
 
 #include "project.h"
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qfile.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqfile.h>
 
 #define QMAKE_VERSION_MAJOR 1
 #define QMAKE_VERSION_MINOR 7

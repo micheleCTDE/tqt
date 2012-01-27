@@ -9,10 +9,10 @@
 
 #include "canvas.h"
 
-#include <qapplication.h>
-#include <qpainter.h>
-#include <qevent.h>
-#include <qrect.h>
+#include <ntqapplication.h>
+#include <ntqpainter.h>
+#include <ntqevent.h>
+#include <ntqrect.h>
 
 const bool no_writing = FALSE;
 

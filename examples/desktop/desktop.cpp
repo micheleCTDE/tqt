@@ -7,12 +7,12 @@
 **
 *****************************************************************************/
 
-#include <qimage.h>
-#include <qbitmap.h>
-#include <qpainter.h>
-#include <qapplication.h>
-#include <qdropsite.h>
-#include <qdragobject.h>
+#include <ntqimage.h>
+#include <ntqbitmap.h>
+#include <ntqpainter.h>
+#include <ntqapplication.h>
+#include <ntqdropsite.h>
+#include <ntqdragobject.h>
 #include <stdio.h>
 
 

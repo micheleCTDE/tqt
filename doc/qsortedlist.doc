@@ -37,7 +37,7 @@
 **********************************************************************/
 
 /*!
-  \class QSortedList qsortedlist.h
+  \class QSortedList ntqsortedlist.h
   \brief The QSortedList class provides a list sorted by operator< and operator==.
 
   \obsolete

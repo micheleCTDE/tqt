@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qcdestyle.h"
+#include "ntqcdestyle.h"
 
 #if !defined(QT_NO_STYLE_CDE) || defined(QT_PLUGIN)
 
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qbutton.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqbutton.h"
 #include <limits.h>
 
 /*!
-    \class TQCDEStyle qcdestyle.h
+    \class TQCDEStyle ntqcdestyle.h
     \brief The TQCDEStyle class provides a CDE look and feel.
 
     \ingroup appearance

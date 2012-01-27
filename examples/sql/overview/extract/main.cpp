@@ -7,9 +7,9 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qsqldatabase.h>
-#include <qsqlcursor.h>
+#include <ntqapplication.h>
+#include <ntqsqldatabase.h>
+#include <ntqsqlcursor.h>
 #include "../connection.h"
 
 int main( int argc, char *argv[] )

@@ -8,8 +8,8 @@
 *****************************************************************************/
 
 #include "tabdialog.h"
-#include <qapplication.h>
-#include <qstring.h>
+#include <ntqapplication.h>
+#include <ntqstring.h>
 
 int main( int argc, char **argv )
 {

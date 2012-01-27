@@ -35,7 +35,7 @@
 **
 **********************************************************************/
 
-/*! \class TQGb18030Codec qgb18030codec.h
+/*! \class TQGb18030Codec ntqgb18030codec.h
   \reentrant
   \ingroup i18n
 
@@ -115,10 +115,10 @@
   SUCH DAMAGE.
 */
 
-#include "qgb18030codec.h"
+#include "ntqgb18030codec.h"
 
 #if (QT_VERSION-0 >= 0x040000)
-#error "move obsolete header <qgbkcodec.h> into the src/compat directory"
+#error "move obsolete header <ntqgbkcodec.h> into the src/compat directory"
 #endif
 
 #ifndef QT_NO_BIG_CODECS

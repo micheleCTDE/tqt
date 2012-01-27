@@ -39,22 +39,22 @@
 **********************************************************************/
 
 #undef QT_NO_COMPAT
-#include "qbutton.h"
+#include "ntqbutton.h"
 #ifndef QT_NO_BUTTON
-#include "qbuttongroup.h"
-#include "qbitmap.h"
-#include "qpainter.h"
-#include "qtimer.h"
-#include "qaccel.h"
-#include "qpixmapcache.h"
-#include "qapplication.h"
-#include "qpushbutton.h"
-#include "qradiobutton.h"
-#include "qguardedptr.h"
+#include "ntqbuttongroup.h"
+#include "ntqbitmap.h"
+#include "ntqpainter.h"
+#include "ntqtimer.h"
+#include "ntqaccel.h"
+#include "ntqpixmapcache.h"
+#include "ntqapplication.h"
+#include "ntqpushbutton.h"
+#include "ntqradiobutton.h"
+#include "ntqguardedptr.h"
 #include "../kernel/qinternal_p.h"
 
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "qaccessible.h"
+#include "ntqaccessible.h"
 #endif
 
 #define AUTO_REPEAT_DELAY  300
@@ -127,7 +127,7 @@ TQTimer *TQButton::timer()
 
 
 /*!
-    \class TQButton qbutton.h
+    \class TQButton ntqbutton.h
     \brief The TQButton class is the abstract base class of button
     widgets, providing functionality common to buttons.
 

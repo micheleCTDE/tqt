@@ -32,8 +32,8 @@
 **********************************************************************/
 
 #include "timestamp.h"
-#include <qfile.h>
-#include <qfileinfo.h>
+#include <ntqfile.h>
+#include <ntqfileinfo.h>
 
 class TQTimer;
 

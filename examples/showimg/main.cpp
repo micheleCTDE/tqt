@@ -9,8 +9,8 @@
 
 #include "showimg.h"
 #include "imagefip.h"
-#include <qapplication.h>
-#include <qimage.h>
+#include <ntqapplication.h>
+#include <ntqimage.h>
 
 int main( int argc, char **argv )
 {

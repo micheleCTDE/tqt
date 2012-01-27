@@ -33,8 +33,8 @@
 
 #include <metatranslator.h>
 
-#include <qcstring.h>
-#include <qmap.h>
+#include <ntqcstring.h>
+#include <ntqmap.h>
 
 typedef TQMap<TQCString, MetaTranslatorMessage> TMM;
 typedef TQValueList<MetaTranslatorMessage> TML;

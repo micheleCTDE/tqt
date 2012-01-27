@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "qvalidator.h"
+#include "ntqvalidator.h"
 #ifndef QT_NO_VALIDATOR
 
 #include <limits.h>

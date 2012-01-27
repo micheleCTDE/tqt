@@ -5,8 +5,8 @@
 ** update this file, preserving your code. Create an init() slot in place of
 ** a constructor, and a destroy() slot in place of a destructor.
 *****************************************************************************/
-#include <qcolordialog.h>
-#include <qfontdatabase.h>
+#include <ntqcolordialog.h>
+#include <ntqfontdatabase.h>
 
 void RichTextFontDialog::init()
 {

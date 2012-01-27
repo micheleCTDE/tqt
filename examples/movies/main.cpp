@@ -7,14 +7,14 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qfiledialog.h>
-#include <qpushbutton.h>
-#include <qlabel.h>
-#include <qpainter.h>
-#include <qmessagebox.h>
-#include <qmovie.h>
-#include <qvbox.h>
+#include <ntqapplication.h>
+#include <ntqfiledialog.h>
+#include <ntqpushbutton.h>
+#include <ntqlabel.h>
+#include <ntqpainter.h>
+#include <ntqmessagebox.h>
+#include <ntqmovie.h>
+#include <ntqvbox.h>
 
 
 class MovieScreen : public TQFrame {

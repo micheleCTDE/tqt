@@ -38,15 +38,15 @@
 **
 **********************************************************************/
 
-#include "qsqlcursor.h"
+#include "ntqsqlcursor.h"
 
 #ifndef QT_NO_SQL
 
-#include "qsqldriver.h"
-#include "qsqlresult.h"
-#include "qdatetime.h"
-#include "qsqldatabase.h"
-#include "qsql.h"
+#include "ntqsqldriver.h"
+#include "ntqsqlresult.h"
+#include "ntqdatetime.h"
+#include "ntqsqldatabase.h"
+#include "ntqsql.h"
 
 class TQSqlCursorPrivate
 {
@@ -124,7 +124,7 @@ TQString qWhereClause( TQSqlRecord* rec, const TQString& prefix, const TQString&
 }
 
 /*!
-    \class TQSqlCursor qsqlcursor.h
+    \class TQSqlCursor ntqsqlcursor.h
     \brief The TQSqlCursor class provides browsing and editing of SQL
     tables and views.
 

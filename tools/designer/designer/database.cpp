@@ -44,10 +44,10 @@
 #include "mainwindow.h"
 #endif
 
-#include <qsqldatabase.h>
-#include <qsqlform.h>
-#include <qsqlcursor.h>
-#include <qsqlrecord.h>
+#include <ntqsqldatabase.h>
+#include <ntqsqlform.h>
+#include <ntqsqlcursor.h>
+#include <ntqsqlrecord.h>
 
 DatabaseSupport::DatabaseSupport()
 {

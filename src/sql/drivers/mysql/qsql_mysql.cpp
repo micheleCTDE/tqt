@@ -41,9 +41,9 @@
 #include "qsql_mysql.h"
 #include <private/qsqlextension_p.h>
 
-#include <qdatetime.h>
-#include <qvaluevector.h>
-#include <qsqlrecord.h>
+#include <ntqdatetime.h>
+#include <ntqvaluevector.h>
+#include <ntqsqlrecord.h>
 
 #define TQMYSQL_DRIVER_NAME "TQMYSQL3"
 

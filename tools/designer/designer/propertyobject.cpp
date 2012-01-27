@@ -33,10 +33,10 @@
 
 #include "propertyobject.h"
 #include "metadatabase.h"
-#include <qptrvector.h>
-#include <qptrlist.h>
-#include <qmetaobject.h>
-#include <qvariant.h>
+#include <ntqptrvector.h>
+#include <ntqptrlist.h>
+#include <ntqmetaobject.h>
+#include <ntqvariant.h>
 
 PropertyObject::PropertyObject( const TQWidgetList &objs )
     : TQObject(), objects( objs ), mobj( 0 )

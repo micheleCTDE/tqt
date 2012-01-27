@@ -41,10 +41,10 @@
 #ifndef TQSQL_MYSQL_H
 #define TQSQL_MYSQL_H
 
-#include <qsqldriver.h>
-#include <qsqlresult.h>
-#include <qsqlfield.h>
-#include <qsqlindex.h>
+#include <ntqsqldriver.h>
+#include <ntqsqlresult.h>
+#include <ntqsqlfield.h>
+#include <ntqsqlindex.h>
 
 #if defined (Q_OS_WIN32)
 #include <qt_windows.h>

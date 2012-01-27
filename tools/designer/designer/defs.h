@@ -34,8 +34,8 @@
 #ifndef DEFS_H
 #define DEFS_H
 
-#include <qsizepolicy.h>
-#include <qstring.h>
+#include <ntqsizepolicy.h>
+#include <ntqstring.h>
 
 #define POINTER_TOOL 32000
 #define CONNECT_TOOL 32001

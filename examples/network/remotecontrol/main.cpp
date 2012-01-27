@@ -1,4 +1,4 @@
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 #include "startup.h"
 

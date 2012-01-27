@@ -10,8 +10,8 @@
 #ifndef APPLICATION_H
 #define APPLICATION_H
 
-#include <qmainwindow.h>
-#include <qptrlist.h>
+#include <ntqmainwindow.h>
+#include <ntqptrlist.h>
 
 class TQTextEdit;
 class TQToolBar;

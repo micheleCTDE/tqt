@@ -32,11 +32,11 @@
 **********************************************************************/
 
 #include "uic.h"
-#include <qfile.h>
-#include <qimage.h>
-#include <qstringlist.h>
-#include <qdatetime.h>
-#include <qfileinfo.h>
+#include <ntqfile.h>
+#include <ntqimage.h>
+#include <ntqstringlist.h>
+#include <ntqdatetime.h>
+#include <ntqfileinfo.h>
 #include <stdio.h>
 #include <ctype.h>
 
@@ -143,10 +143,10 @@ void Uic::embed( TQTextStream& out, const char* project, const TQStringList& ima
     out << "****************************************************************************/\n";
     out << "\n";
 
-    out << "#include <qimage.h>\n";
-    out << "#include <qdict.h>\n";
-    out << "#include <qmime.h>\n";
-    out << "#include <qdragobject.h>\n";
+    out << "#include <ntqimage.h>\n";
+    out << "#include <ntqdict.h>\n";
+    out << "#include <ntqmime.h>\n";
+    out << "#include <ntqdragobject.h>\n";
     out << "\n";
 
     TQPtrList<EmbedImage> list_image;

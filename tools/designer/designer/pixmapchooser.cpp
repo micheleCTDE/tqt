@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <qvariant.h> // HP-UX compiler needs this here
+#include <ntqvariant.h> // HP-UX compiler needs this here
 
 #include "pixmapchooser.h"
 #include "formwindow.h"
@@ -44,13 +44,13 @@
 #include "pixmapcollection.h"
 #include "project.h"
 
-#include <qapplication.h>
-#include <qimage.h>
-#include <qpainter.h>
-#include <qlabel.h>
-#include <qlineedit.h>
-#include <qpushbutton.h>
-#include <qiconview.h>
+#include <ntqapplication.h>
+#include <ntqimage.h>
+#include <ntqpainter.h>
+#include <ntqlabel.h>
+#include <ntqlineedit.h>
+#include <ntqpushbutton.h>
+#include <ntqiconview.h>
 
 #if defined(DESIGNER)
 static ImageIconProvider *imageIconProvider = 0;

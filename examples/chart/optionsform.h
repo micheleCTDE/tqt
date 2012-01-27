@@ -1,7 +1,7 @@
 #ifndef OPTIONSFORM_H
 #define OPTIONSFORM_H
 
-#include <qdialog.h>
+#include <ntqdialog.h>
 
 class TQButtonGroup;
 class TQComboBox;

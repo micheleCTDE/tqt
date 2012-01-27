@@ -42,26 +42,26 @@
 #include "phraselv.h"
 #include "simtexth.h"
 
-#include <qapplication.h>
-#include <qcheckbox.h>
-#include <qclipboard.h>
-#include <qlabel.h>
-#include <qlayout.h>
-#include <qtextedit.h>
-#include <qpalette.h>
-#include <qpushbutton.h>
-#include <qstring.h>
-#include <qtextview.h>
-#include <qwhatsthis.h>
-#include <qvbox.h>
-#include <qmainwindow.h>
-#include <qheader.h>
-#include <qregexp.h>
-#include <qdockarea.h>
-#include <qdockwindow.h>
-#include <qscrollview.h>
-#include <qfont.h>
-#include <qaccel.h>
+#include <ntqapplication.h>
+#include <ntqcheckbox.h>
+#include <ntqclipboard.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
+#include <ntqtextedit.h>
+#include <ntqpalette.h>
+#include <ntqpushbutton.h>
+#include <ntqstring.h>
+#include <ntqtextview.h>
+#include <ntqwhatsthis.h>
+#include <ntqvbox.h>
+#include <ntqmainwindow.h>
+#include <ntqheader.h>
+#include <ntqregexp.h>
+#include <ntqdockarea.h>
+#include <ntqdockwindow.h>
+#include <ntqscrollview.h>
+#include <ntqfont.h>
+#include <ntqaccel.h>
 #include <private/qrichtext_p.h>
 
 static const int MaxCandidates = 5;

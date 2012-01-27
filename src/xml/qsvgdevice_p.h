@@ -54,9 +54,9 @@
 //
 
 #ifndef QT_H
-#include "qpaintdevice.h"
-#include "qrect.h"
-#include "qdom.h"
+#include "ntqpaintdevice.h"
+#include "ntqrect.h"
+#include "ntqdom.h"
 #endif // QT_H
 
 #if !defined(QT_MODULE_XML) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_XML )

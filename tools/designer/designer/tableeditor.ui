@@ -801,7 +801,7 @@
     <tabstop>buttonHelp</tabstop>
 </tabstops>
 <includes>
-    <include location="global" impldecl="in implementation">qtable.h</include>
+    <include location="global" impldecl="in implementation">ntqtable.h</include>
 </includes>
 <slots>
     <slot access="protected">init()</slot>

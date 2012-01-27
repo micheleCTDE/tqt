@@ -6,7 +6,7 @@
 ** program may be used, distributed and modified without limitation.
 **
 *****************************************************************************/
-#include <qsqldatabase.h>
+#include <ntqsqldatabase.h>
 #include "connection.h"
 
 bool createConnections()

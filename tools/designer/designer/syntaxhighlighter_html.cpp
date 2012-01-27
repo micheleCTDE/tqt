@@ -33,9 +33,9 @@
 **********************************************************************/
 
 #include "syntaxhighlighter_html.h"
-#include "qstring.h"
-#include "qmap.h"
-#include "qapplication.h"
+#include "ntqstring.h"
+#include "ntqmap.h"
+#include "ntqapplication.h"
 
 
 SyntaxHighlighter_HTML::SyntaxHighlighter_HTML()

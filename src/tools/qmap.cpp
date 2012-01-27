@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "qmap.h"
+#include "ntqmap.h"
 
 typedef TQMapNodeBase* NodePtr;
 typedef TQMapNodeBase Node;

@@ -7,7 +7,7 @@
 #ifndef PRINTPANEL_H
 #define PRINTPANEL_H
 
-#include <qvbox.h>
+#include <ntqvbox.h>
 
 class PrintPanel : public TQVBox
 {

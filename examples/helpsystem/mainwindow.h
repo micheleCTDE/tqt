@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <qmainwindow.h>
+#include <ntqmainwindow.h>
 
 class HeaderToolTip;
 class TableToolTip;

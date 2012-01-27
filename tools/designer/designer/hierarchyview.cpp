@@ -49,21 +49,21 @@
 #include "popupmenueditor.h"
 #include "menubareditor.h"
 
-#include <qpalette.h>
-#include <qobjectlist.h>
-#include <qheader.h>
-#include <qpopupmenu.h>
-#include <qtabwidget.h>
-#include <qwizard.h>
-#include <qwidgetstack.h>
-#include <qtabbar.h>
-#include <qfeatures.h>
-#include <qapplication.h>
-#include <qtimer.h>
+#include <ntqpalette.h>
+#include <ntqobjectlist.h>
+#include <ntqheader.h>
+#include <ntqpopupmenu.h>
+#include <ntqtabwidget.h>
+#include <ntqwizard.h>
+#include <ntqwidgetstack.h>
+#include <ntqtabbar.h>
+#include <ntqfeatures.h>
+#include <ntqapplication.h>
+#include <ntqtimer.h>
 #include "../interfaces/languageinterface.h"
-#include <qworkspace.h>
-#include <qaccel.h>
-#include <qmessagebox.h>
+#include <ntqworkspace.h>
+#include <ntqaccel.h>
+#include <ntqmessagebox.h>
 
 #include <stdlib.h>
 

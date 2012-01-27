@@ -4,12 +4,12 @@
 #define QT_CLEAN_NAMESPACE
 #include "qtkdeintegration_x11_p.h"
 
-#include <qcolordialog.h>
-#include <qfiledialog.h>
-#include <qfontdialog.h>
-#include <qlibrary.h>
-#include <qregexp.h>
-#include <qmessagebox.h>
+#include <ntqcolordialog.h>
+#include <ntqfiledialog.h>
+#include <ntqfontdialog.h>
+#include <ntqlibrary.h>
+#include <ntqregexp.h>
+#include <ntqmessagebox.h>
 #include <stdlib.h>
 
 bool TQKDEIntegration::inited = false;

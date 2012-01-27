@@ -38,10 +38,10 @@
 **
 **********************************************************************/
 
-#include "qptrcollection.h"
+#include "ntqptrcollection.h"
 
 /*!
-    \class TQPtrCollection qptrcollection.h
+    \class TQPtrCollection ntqptrcollection.h
     \reentrant
     \brief The TQPtrCollection class is the base class of most pointer-based TQt collections.
 

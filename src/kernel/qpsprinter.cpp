@@ -56,23 +56,23 @@
 
 #undef Q_PRINTER_USE_TYPE42
 
-#include "qpainter.h"
-#include "qapplication.h"
-#include "qpaintdevicemetrics.h"
-#include "qimage.h"
-#include "qdatetime.h"
-#include "qstring.h"
-#include "qdict.h"
-#include "qmemarray.h"
-#include "qfile.h"
-#include "qbuffer.h"
-#include "qintdict.h"
-#include "qtextcodec.h"
-#include "qsettings.h"
-#include "qmap.h"
-#include "qfontdatabase.h"
-#include "qregexp.h"
-#include "qbitmap.h"
+#include "ntqpainter.h"
+#include "ntqapplication.h"
+#include "ntqpaintdevicemetrics.h"
+#include "ntqimage.h"
+#include "ntqdatetime.h"
+#include "ntqstring.h"
+#include "ntqdict.h"
+#include "ntqmemarray.h"
+#include "ntqfile.h"
+#include "ntqbuffer.h"
+#include "ntqintdict.h"
+#include "ntqtextcodec.h"
+#include "ntqsettings.h"
+#include "ntqmap.h"
+#include "ntqfontdatabase.h"
+#include "ntqregexp.h"
+#include "ntqbitmap.h"
 #include <private/qunicodetables_p.h>
 
 #if defined(Q_OS_WIN32)
@@ -5355,7 +5355,7 @@ static void emitBits( char *out, int & byte, int & bit,
 
 //#define DEBUG_COMPRESS
 #ifdef DEBUG_COMPRESS
-#include <qdatetime.h>
+#include <ntqdatetime.h>
 #endif
 
 static TQByteArray compress( const TQImage & image, bool gray ) {

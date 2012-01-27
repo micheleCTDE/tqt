@@ -1,8 +1,8 @@
 #include "qaccessiblemenu.h"
 
-#include <qpopupmenu.h>
-#include <qmenubar.h>
-#include <qstyle.h>
+#include <ntqpopupmenu.h>
+#include <ntqmenubar.h>
+#include <ntqstyle.h>
 
 class MyPopupMenu : public TQPopupMenu
 {

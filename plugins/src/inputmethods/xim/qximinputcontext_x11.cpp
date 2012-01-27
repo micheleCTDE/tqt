@@ -45,12 +45,12 @@ const int XKeyRelease = KeyRelease;
 
 #include "qplatformdefs.h"
 
-#include "qapplication.h"
-#include "qwidget.h"
-#include "qstring.h"
-#include "qptrlist.h"
-#include "qintdict.h"
-#include "qtextcodec.h"
+#include "ntqapplication.h"
+#include "ntqwidget.h"
+#include "ntqstring.h"
+#include "ntqptrlist.h"
+#include "ntqintdict.h"
+#include "ntqtextcodec.h"
 
 #include <stdlib.h>
 #include <limits.h>

@@ -7,8 +7,8 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qsqldatabase.h>
+#include <ntqapplication.h>
+#include <ntqsqldatabase.h>
 #include "../connection.h"
 
 

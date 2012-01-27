@@ -70,7 +70,7 @@
   string literals are removed beforehand.
 */
 
-#include <qregexp.h>
+#include <ntqregexp.h>
 
 /* qmake ignore Q_OBJECT */
 
@@ -1106,8 +1106,8 @@ int indentForBottomLine( const TQStringList& program, TQChar typedIn )
   Test driver.
 */
 
-#include <qfile.h>
-#include <qtextstream.h>
+#include <ntqfile.h>
+#include <ntqtextstream.h>
 
 #include <errno.h>
 

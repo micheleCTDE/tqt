@@ -34,17 +34,17 @@
 #ifndef PROPERTYEDITOR_H
 #define PROPERTYEDITOR_H
 
-#include <qfeatures.h>
-#include <qvariant.h>
-#include <qlistview.h>
-#include <qptrlist.h>
-#include <qguardedptr.h>
-#include <qtabwidget.h>
-#include <qmodules.h>
-#include <qptrlist.h>
-#include <qlayout.h>
-#include <qcheckbox.h>
-#include <qcombobox.h>
+#include <ntqfeatures.h>
+#include <ntqvariant.h>
+#include <ntqlistview.h>
+#include <ntqptrlist.h>
+#include <ntqguardedptr.h>
+#include <ntqtabwidget.h>
+#include <ntqmodules.h>
+#include <ntqptrlist.h>
+#include <ntqlayout.h>
+#include <ntqcheckbox.h>
+#include <ntqcombobox.h>
 #include "hierarchyview.h"
 #include "metadatabase.h"
 

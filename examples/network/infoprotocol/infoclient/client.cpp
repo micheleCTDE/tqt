@@ -7,14 +7,14 @@
 **
 *****************************************************************************/
 
-#include <qsocket.h>
-#include <qapplication.h>
-#include <qtextedit.h>
-#include <qlineedit.h>
-#include <qlabel.h>
-#include <qpushbutton.h>
-#include <qtextstream.h>
-#include <qlistbox.h>
+#include <ntqsocket.h>
+#include <ntqapplication.h>
+#include <ntqtextedit.h>
+#include <ntqlineedit.h>
+#include <ntqlabel.h>
+#include <ntqpushbutton.h>
+#include <ntqtextstream.h>
+#include <ntqlistbox.h>
 
 #include "client.h"
 

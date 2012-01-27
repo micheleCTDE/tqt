@@ -1,7 +1,7 @@
 #ifndef GLWORKSPACE_H
 #define GLWORKSPACE_H
 
-#include <qmainwindow.h>
+#include <ntqmainwindow.h>
 
 class TQWorkspace;
 class TQPrinter;

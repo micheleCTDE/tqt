@@ -7,9 +7,9 @@
 **
 *****************************************************************************/
 
-#include <qlabel.h>
-#include <qlayout.h>
-#include <qpainter.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
+#include <ntqpainter.h>
 #include <math.h>
 
 #include "tabletstats.h"

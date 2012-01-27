@@ -38,14 +38,14 @@
 **
 **********************************************************************/
 
-#include "qasyncio.h"
-#include "qiodevice.h"
+#include "ntqasyncio.h"
+#include "ntqiodevice.h"
 #include <stdlib.h>
 
 #ifndef QT_NO_ASYNC_IO
 
 /*!
-  \class TQAsyncIO qasyncio.h
+  \class TQAsyncIO ntqasyncio.h
   \obsolete
   \brief The TQAsyncIO class encapsulates I/O asynchronicity.
 
@@ -86,7 +86,7 @@ void TQAsyncIO::ready()
 
 
 /*!
-  \class TQDataSink qasyncio.h
+  \class TQDataSink ntqasyncio.h
   \obsolete
   \brief The TQDataSink class is an asynchronous consumer of data.
 
@@ -132,7 +132,7 @@ void TQDataSink::maybeReady()
 
 
 /*!
-  \class TQDataSource qasyncio.h
+  \class TQDataSource ntqasyncio.h
   \obsolete
   \brief The TQDataSource class is an asynchronous producer of data.
 
@@ -209,7 +209,7 @@ void TQDataSource::rewind()
 }
 
 /*!
-  \class TQIODeviceSource qasyncio.h
+  \class TQIODeviceSource ntqasyncio.h
   \obsolete
   \brief The TQIODeviceSource class is a TQDataSource that draws data from a TQIODevice.
 
@@ -297,7 +297,7 @@ void TQIODeviceSource::rewind()
 
 
 /*!
-  \class TQDataPump qasyncio.h
+  \class TQDataPump ntqasyncio.h
   \obsolete
   \brief The TQDataPump class moves data from a TQDataSource to a TQDataSink during event processing.
 

@@ -38,26 +38,26 @@
 **
 **********************************************************************/
 
-#include "qsgistyle.h"
+#include "ntqsgistyle.h"
 
 #if !defined(QT_NO_STYLE_SGI) || defined(QT_PLUGIN)
 
-#include "qpopupmenu.h"
-#include "qapplication.h"
-#include "qbutton.h"
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qpixmap.h"
-#include "qpalette.h"
-#include "qwidget.h"
-#include "qpushbutton.h"
-#include "qscrollbar.h"
-#include "qcombobox.h"
-#include "qslider.h"
-#include "qtextedit.h"
-#include "qtoolbar.h"
-#include "qlineedit.h"
-#include "qmenubar.h"
+#include "ntqpopupmenu.h"
+#include "ntqapplication.h"
+#include "ntqbutton.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqpixmap.h"
+#include "ntqpalette.h"
+#include "ntqwidget.h"
+#include "ntqpushbutton.h"
+#include "ntqscrollbar.h"
+#include "ntqcombobox.h"
+#include "ntqslider.h"
+#include "ntqtextedit.h"
+#include "ntqtoolbar.h"
+#include "ntqlineedit.h"
+#include "ntqmenubar.h"
 #include <limits.h>
 
 #ifndef QT_NO_SLIDER
@@ -97,7 +97,7 @@ public:
 };
 
 /*!
-    \class TQSGIStyle qsgistyle.h
+    \class TQSGIStyle ntqsgistyle.h
     \brief The TQSGIStyle class provides SGI/Irix look and feel.
 
     \ingroup appearance

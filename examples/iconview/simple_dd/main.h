@@ -7,12 +7,12 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qcursor.h>
-#include <qsplitter.h>
-#include <qlistbox.h>
-#include <qiconview.h>
-#include <qpixmap.h>
+#include <ntqapplication.h>
+#include <ntqcursor.h>
+#include <ntqsplitter.h>
+#include <ntqlistbox.h>
+#include <ntqiconview.h>
+#include <ntqpixmap.h>
 
 class TQDragEnterEvent;
 class TQDragDropEvent;

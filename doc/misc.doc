@@ -59,7 +59,7 @@ machine\endlink
     \i \link #qtsrc Developers building for two versions of Qt on Unix - Qt sources\endlink
     \endlist
 \i \link #nowinman Using Qt on X11 without a window manager\endlink
-\i \link distributingqt.html Distributing Qt Applications\endlink
+\i \link distributingntqt.html Distributing Qt Applications\endlink
 \endlist
 
 \target linkerror
@@ -808,7 +808,7 @@ headquarters in Oslo, the capital of Norway, and with offices
 in Brisbane, Australia, and Redwood City, California.
 
 Our flagship product is \link
-http://www.trolltech.com/products/qt.html Qt\endlink, the
+http://www.trolltech.com/products/ntqt.html Qt\endlink, the
 multi-platform C++ GUI toolkit. Qt enables you to build professional,
 efficient, portable and maintainable GUI applications tquickly and
 easily.

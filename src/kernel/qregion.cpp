@@ -38,14 +38,14 @@
 **
 **********************************************************************/
 
-#include "qregion.h"
-#include "qpointarray.h"
-#include "qbuffer.h"
-#include "qdatastream.h"
+#include "ntqregion.h"
+#include "ntqpointarray.h"
+#include "ntqbuffer.h"
+#include "ntqdatastream.h"
 
 // BEING REVISED: paul
 /*!
-    \class TQRegion qregion.h
+    \class TQRegion ntqregion.h
     \brief The TQRegion class specifies a clip region for a painter.
 
     \ingroup images

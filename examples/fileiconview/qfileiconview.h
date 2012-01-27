@@ -11,12 +11,12 @@
 #define TQTFILEICONVIEW_H
 
 
-#include <qiconset.h>
-#include <qstring.h>
-#include <qfileinfo.h>
-#include <qdir.h>
-#include <qtimer.h>
-#include <qiconview.h>
+#include <ntqiconset.h>
+#include <ntqstring.h>
+#include <ntqfileinfo.h>
+#include <ntqdir.h>
+#include <ntqtimer.h>
+#include <ntqiconview.h>
 
 class TQtFileIconView;
 class TQDragObject;

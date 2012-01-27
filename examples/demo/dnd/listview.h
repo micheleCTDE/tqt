@@ -1,4 +1,4 @@
-#include <qlistview.h>
+#include <ntqlistview.h>
 
 class ListViewItem : public TQListViewItem
 {

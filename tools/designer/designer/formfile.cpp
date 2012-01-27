@@ -41,14 +41,14 @@
 #include "../interfaces/languageinterface.h"
 #include "resource.h"
 #include "workspace.h"
-#include <qmessagebox.h>
-#include <qfile.h>
-#include <qstatusbar.h>
+#include <ntqmessagebox.h>
+#include <ntqfile.h>
+#include <ntqstatusbar.h>
 #include "propertyeditor.h"
-#include <qworkspace.h>
+#include <ntqworkspace.h>
 #include <stdlib.h>
 #include "designerappiface.h"
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 static TQString make_func_pretty( const TQString &s )
 {

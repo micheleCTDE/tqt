@@ -4,11 +4,11 @@
 **
 ****************************************************************/
 
-#include <qapplication.h>
-#include <qpushbutton.h>
-#include <qlcdnumber.h>
-#include <qfont.h>
-#include <qlayout.h>
+#include <ntqapplication.h>
+#include <ntqpushbutton.h>
+#include <ntqlcdnumber.h>
+#include <ntqfont.h>
+#include <ntqlayout.h>
 
 #include "lcdrange.h"
 #include "cannon.h"

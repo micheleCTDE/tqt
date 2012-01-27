@@ -1,5 +1,5 @@
 #include <iostream>
-#include <qobject.h>
+#include <ntqobject.h>
 #include "myobject.h"
 
 MyObject::MyObject()

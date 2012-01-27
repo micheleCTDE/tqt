@@ -39,9 +39,9 @@
 #ifndef __META_H__
 #define __META_H__
 
-#include <qmap.h>
-#include <qstringlist.h>
-#include <qstring.h>
+#include <ntqmap.h>
+#include <ntqstringlist.h>
+#include <ntqstring.h>
 
 class TQMakeMetaInfo 
 {

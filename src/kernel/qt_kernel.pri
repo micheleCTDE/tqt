@@ -2,104 +2,104 @@
 
 kernel {
 	KERNEL_P	= kernel
-	HEADERS += $$KERNEL_H/qabstractlayout.h \
-		  $$KERNEL_H/qaccel.h \
+	HEADERS += $$KERNEL_H/ntqabstractlayout.h \
+		  $$KERNEL_H/ntqaccel.h \
 		  $$KERNEL_P/qucomextra_p.h \
-		  $$KERNEL_H/qapplication.h \
+		  $$KERNEL_H/ntqapplication.h \
 		  $$KERNEL_P/qapplication_p.h \
-		  $$KERNEL_H/qasyncimageio.h \
-		  $$KERNEL_H/qasyncio.h \
-		  $$KERNEL_H/qbitmap.h \
-		  $$KERNEL_H/qbrush.h \
-		  $$KERNEL_H/qclipboard.h \
-		  $$KERNEL_H/qcolor.h \
+		  $$KERNEL_H/ntqasyncimageio.h \
+		  $$KERNEL_H/ntqasyncio.h \
+		  $$KERNEL_H/ntqbitmap.h \
+		  $$KERNEL_H/ntqbrush.h \
+		  $$KERNEL_H/ntqclipboard.h \
+		  $$KERNEL_H/ntqcolor.h \
 		  $$KERNEL_P/qcolor_p.h \
-		  $$KERNEL_H/qconnection.h \
-		  $$KERNEL_H/qcursor.h \
-		  $$KERNEL_H/qdesktopwidget.h \
-		  $$KERNEL_H/qdragobject.h \
-		  $$KERNEL_H/qdrawutil.h \
-		  $$KERNEL_H/qdropsite.h \
-		  $$KERNEL_H/qevent.h \
-		  $$KERNEL_H/qeventloop.h\
+		  $$KERNEL_H/ntqconnection.h \
+		  $$KERNEL_H/ntqcursor.h \
+		  $$KERNEL_H/ntqdesktopwidget.h \
+		  $$KERNEL_H/ntqdragobject.h \
+		  $$KERNEL_H/ntqdrawutil.h \
+		  $$KERNEL_H/ntqdropsite.h \
+		  $$KERNEL_H/ntqevent.h \
+		  $$KERNEL_H/ntqeventloop.h\
 		  $$KERNEL_P/qeventloop_p.h \
-		  $$KERNEL_H/qfocusdata.h \
-		  $$KERNEL_H/qfont.h \
+		  $$KERNEL_H/ntqfocusdata.h \
+		  $$KERNEL_H/ntqfont.h \
 		  $$KERNEL_P/qfontdata_p.h \
-		  $$KERNEL_H/qfontinfo.h \
-		  $$KERNEL_H/qfontmetrics.h \
-		  $$KERNEL_H/qguardedptr.h \
-		  $$KERNEL_H/qgif.h \
-		  $$KERNEL_H/qiconset.h \
-		  $$KERNEL_H/qimage.h \
+		  $$KERNEL_H/ntqfontinfo.h \
+		  $$KERNEL_H/ntqfontmetrics.h \
+		  $$KERNEL_H/ntqguardedptr.h \
+		  $$KERNEL_H/ntqgif.h \
+		  $$KERNEL_H/ntqiconset.h \
+		  $$KERNEL_H/ntqimage.h \
 		  $$KERNEL_P/qimageformatinterface_p.h \
-		  $$KERNEL_H/qimageformatplugin.h \
-		  $$KERNEL_H/qkeycode.h \
-		  $$KERNEL_H/qkeysequence.h \
-		  $$KERNEL_H/qlayout.h \
+		  $$KERNEL_H/ntqimageformatplugin.h \
+		  $$KERNEL_H/ntqkeycode.h \
+		  $$KERNEL_H/ntqkeysequence.h \
+		  $$KERNEL_H/ntqlayout.h \
 		  $$KERNEL_P/qlayoutengine_p.h \
-		  $$KERNEL_H/qtranslator.h \
-		  $$KERNEL_H/qmetaobject.h \
-		  $$KERNEL_H/qmime.h \
-		  $$KERNEL_H/qmovie.h \
-		  $$KERNEL_H/qnamespace.h \
-		  $$KERNEL_H/qnetworkprotocol.h \
-		  $$KERNEL_H/qobject.h \
- 		  $$KERNEL_H/qobjectcleanuphandler.h \
-		  $$KERNEL_H/qobjectdefs.h \
-		  $$KERNEL_H/qobjectdict.h \
-		  $$KERNEL_H/qobjectlist.h \
-		  $$KERNEL_H/qpaintdevice.h \
-		  $$KERNEL_H/qpaintdevicedefs.h \
-		  $$KERNEL_H/qpainter.h \
+		  $$KERNEL_H/ntqtranslator.h \
+		  $$KERNEL_H/ntqmetaobject.h \
+		  $$KERNEL_H/ntqmime.h \
+		  $$KERNEL_H/ntqmovie.h \
+		  $$KERNEL_H/ntqnamespace.h \
+		  $$KERNEL_H/ntqnetworkprotocol.h \
+		  $$KERNEL_H/ntqobject.h \
+ 		  $$KERNEL_H/ntqobjectcleanuphandler.h \
+		  $$KERNEL_H/ntqobjectdefs.h \
+		  $$KERNEL_H/ntqobjectdict.h \
+		  $$KERNEL_H/ntqobjectlist.h \
+		  $$KERNEL_H/ntqpaintdevice.h \
+		  $$KERNEL_H/ntqpaintdevicedefs.h \
+		  $$KERNEL_H/ntqpainter.h \
 		  $$KERNEL_P/qpainter_p.h \
-		  $$KERNEL_H/qpalette.h \
-		  $$KERNEL_H/qpaintdevicemetrics.h \
-		  $$KERNEL_H/qpen.h \
-		  $$KERNEL_H/qpicture.h \
-		  $$KERNEL_H/qpixmap.h \
-		  $$KERNEL_H/qpixmapcache.h \
-		  $$KERNEL_H/qpointarray.h \
-		  $$KERNEL_H/qpoint.h \
-		  $$KERNEL_H/qpolygonscanner.h \
-		  $$KERNEL_H/qprinter.h \
-		  $$KERNEL_H/qprocess.h \
-		  $$KERNEL_H/qrect.h \
-		  $$KERNEL_H/qregion.h \
-		  $$KERNEL_H/qsessionmanager.h \
-		  $$KERNEL_H/qsignal.h \
-		  $$KERNEL_H/qsignalmapper.h \
-		  $$KERNEL_H/qsignalslotimp.h \
-		  $$KERNEL_H/qsize.h \
-		  $$KERNEL_H/qsizegrip.h \
-		  $$KERNEL_H/qsizepolicy.h \
-		  $$KERNEL_H/qsocketnotifier.h \
-		  $$KERNEL_H/qsound.h \
-		  $$KERNEL_H/qstyle.h \
-		  $$KERNEL_H/qstylesheet.h \
-		  $$KERNEL_H/qthread.h \
-		  $$KERNEL_H/qtimer.h \
-		  $$KERNEL_H/qurl.h \
-		  $$KERNEL_H/qlocalfs.h \
-		  $$KERNEL_H/qurloperator.h \
-		  $$KERNEL_H/qurlinfo.h \
-		  $$KERNEL_H/qwidget.h \
-		  $$KERNEL_H/qwidgetintdict.h \
-		  $$KERNEL_H/qwidgetlist.h \
-		  $$KERNEL_H/qwindowdefs.h \
-		  $$KERNEL_H/qwmatrix.h \
-		  $$KERNEL_H/qvariant.h \
+		  $$KERNEL_H/ntqpalette.h \
+		  $$KERNEL_H/ntqpaintdevicemetrics.h \
+		  $$KERNEL_H/ntqpen.h \
+		  $$KERNEL_H/ntqpicture.h \
+		  $$KERNEL_H/ntqpixmap.h \
+		  $$KERNEL_H/ntqpixmapcache.h \
+		  $$KERNEL_H/ntqpointarray.h \
+		  $$KERNEL_H/ntqpoint.h \
+		  $$KERNEL_H/ntqpolygonscanner.h \
+		  $$KERNEL_H/ntqprinter.h \
+		  $$KERNEL_H/ntqprocess.h \
+		  $$KERNEL_H/ntqrect.h \
+		  $$KERNEL_H/ntqregion.h \
+		  $$KERNEL_H/ntqsessionmanager.h \
+		  $$KERNEL_H/ntqsignal.h \
+		  $$KERNEL_H/ntqsignalmapper.h \
+		  $$KERNEL_H/ntqsignalslotimp.h \
+		  $$KERNEL_H/ntqsize.h \
+		  $$KERNEL_H/ntqsizegrip.h \
+		  $$KERNEL_H/ntqsizepolicy.h \
+		  $$KERNEL_H/ntqsocketnotifier.h \
+		  $$KERNEL_H/ntqsound.h \
+		  $$KERNEL_H/ntqstyle.h \
+		  $$KERNEL_H/ntqstylesheet.h \
+		  $$KERNEL_H/ntqthread.h \
+		  $$KERNEL_H/ntqtimer.h \
+		  $$KERNEL_H/ntqurl.h \
+		  $$KERNEL_H/ntqlocalfs.h \
+		  $$KERNEL_H/ntqurloperator.h \
+		  $$KERNEL_H/ntqurlinfo.h \
+		  $$KERNEL_H/ntqwidget.h \
+		  $$KERNEL_H/ntqwidgetintdict.h \
+		  $$KERNEL_H/ntqwidgetlist.h \
+		  $$KERNEL_H/ntqwindowdefs.h \
+		  $$KERNEL_H/ntqwmatrix.h \
+		  $$KERNEL_H/ntqvariant.h \
 		  $$KERNEL_P/qrichtext_p.h \
 		  $$KERNEL_P/qinternal_p.h \
-		  $$KERNEL_H/qgplugin.h \
-		  $$KERNEL_H/qsimplerichtext.h \
+		  $$KERNEL_H/ntqgplugin.h \
+		  $$KERNEL_H/ntqsimplerichtext.h \
 		  $$KERNEL_CPP/qscriptengine_p.h \
 		  $$KERNEL_CPP/qtextengine_p.h \
 		  $$KERNEL_CPP/qfontengine_p.h \
 		  $$KERNEL_CPP/qtextlayout_p.h
 
 	unix:x11 {
-		HEADERS += $$KERNEL_H/qinputcontext.h
+		HEADERS += $$KERNEL_H/ntqinputcontext.h
 	} else {
 		HEADERS += $$KERNEL_P/qinputcontext_p.h
 	}
@@ -252,13 +252,13 @@ kernel {
 		  $$KERNEL_CPP/qtextengine.cpp
 
 	unix:HEADERS   += $$KERNEL_P/qpsprinter_p.h \
-			  $$KERNEL_H/qfontdatabase.h
+			  $$KERNEL_H/ntqfontdatabase.h
 
 	embedded:SOURCES += $$KERNEL_CPP/qsharedmemory_p.cpp \
 		  	    $$KERNEL_CPP/qfontengine_qws.cpp
 
 	accessibility {
-	      HEADERS += $$KERNEL_H/qaccessible.h
+	      HEADERS += $$KERNEL_H/ntqaccessible.h
 	      SOURCES += $$KERNEL_CPP/qaccessible.cpp
 
 	      !embedded:!x11:mac:SOURCES += $$KERNEL_CPP/qaccessible_mac.cpp

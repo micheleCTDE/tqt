@@ -31,14 +31,14 @@
 **
 **********************************************************************/
 
-#include <qaction.h>
-#include <qapplication.h>
-#include <qbitmap.h>
-#include <qdragobject.h>
-#include <qlineedit.h>
-#include <qmainwindow.h>
-#include <qpainter.h>
-#include <qstyle.h>
+#include <ntqaction.h>
+#include <ntqapplication.h>
+#include <ntqbitmap.h>
+#include <ntqdragobject.h>
+#include <ntqlineedit.h>
+#include <ntqmainwindow.h>
+#include <ntqpainter.h>
+#include <ntqstyle.h>
 #include "command.h"
 #include "formwindow.h"
 #include "menubareditor.h"

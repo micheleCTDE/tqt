@@ -10,7 +10,7 @@
 #ifndef WHATSTHIS_H
 #define WHATSTHIS_H
 
-#include <qwhatsthis.h> 
+#include <ntqwhatsthis.h> 
 
 class TQHeader;
 class TQTable;

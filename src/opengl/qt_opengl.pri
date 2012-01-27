@@ -1,8 +1,8 @@
 # Qt opengl module
 
 opengl {
-	HEADERS += $$OPENGL_H/qgl.h \
-		   $$OPENGL_H/qglcolormap.h
+	HEADERS += $$OPENGL_H/ntqgl.h \
+		   $$OPENGL_H/ntqglcolormap.h
 	SOURCES	+= $$OPENGL_CPP/qgl.cpp \
 		   $$OPENGL_CPP/qglcolormap.cpp
 	x11 {

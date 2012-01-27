@@ -10,7 +10,7 @@
 #ifndef LISTBOX_COMBO_H
 #define LISTBOX_COMBO_H
 
-#include <qvbox.h>
+#include <ntqvbox.h>
 
 class TQListBox;
 class TQLabel;

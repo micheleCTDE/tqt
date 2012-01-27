@@ -38,20 +38,20 @@
 **
 **********************************************************************/
 
-#include "qspinbox.h"
+#include "ntqspinbox.h"
 #ifndef QT_NO_SPINBOX
 
-#include "qcursor.h"
-#include "qpushbutton.h"
-#include "qpainter.h"
-#include "qbitmap.h"
-#include "qlineedit.h"
-#include "qvalidator.h"
-#include "qpixmapcache.h"
-#include "qapplication.h"
-#include "qstyle.h"
+#include "ntqcursor.h"
+#include "ntqpushbutton.h"
+#include "ntqpainter.h"
+#include "ntqbitmap.h"
+#include "ntqlineedit.h"
+#include "ntqvalidator.h"
+#include "ntqpixmapcache.h"
+#include "ntqapplication.h"
+#include "ntqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "qaccessible.h"
+#include "ntqaccessible.h"
 #endif
 
 static bool sumOutOfRange(int current, int add)

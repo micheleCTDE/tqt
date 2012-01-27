@@ -2,10 +2,10 @@
 
 styles {
 	STYLES_P = styles
-	HEADERS +=$$STYLES_H/qstylefactory.h \
+	HEADERS +=$$STYLES_H/ntqstylefactory.h \
 		  $$STYLES_P/qstyleinterface_p.h \
-		  $$STYLES_H/qstyleplugin.h \
-		  $$STYLES_H/qcommonstyle.h
+		  $$STYLES_H/ntqstyleplugin.h \
+		  $$STYLES_H/ntqcommonstyle.h
 	SOURCES +=$$STYLES_CPP/qstylefactory.cpp \
 		  $$STYLES_CPP/qstyleplugin.cpp \
 		  $$STYLES_CPP/qcommonstyle.cpp
@@ -44,7 +44,7 @@ styles {
 	else:DEFINES += QT_NO_STYLE_AQUA
 
 	contains( styles, cde ) {
-		HEADERS +=$$STYLES_H/qcdestyle.h
+		HEADERS +=$$STYLES_H/ntqcdestyle.h
 		SOURCES +=$$STYLES_CPP/qcdestyle.cpp
 
 		!contains( styles, motif ) {
@@ -55,7 +55,7 @@ styles {
 	else:DEFINES += QT_NO_STYLE_CDE
 
 	contains( styles, motifplus ) {
-		HEADERS +=$$STYLES_H/qmotifplusstyle.h
+		HEADERS +=$$STYLES_H/ntqmotifplusstyle.h
 		SOURCES +=$$STYLES_CPP/qmotifplusstyle.cpp
 		!contains( styles, motif ) {
 			message( motifplus requires motif )
@@ -65,7 +65,7 @@ styles {
 	else:DEFINES += QT_NO_STYLE_MOTIFPLUS
 
 	contains( styles, interlace ) {
-		HEADERS +=$$STYLES_H/qinterlacestyle.h
+		HEADERS +=$$STYLES_H/ntqinterlacestyle.h
 		SOURCES +=$$STYLES_CPP/qinterlacestyle.cpp
 		!contains( styles, windows ) {
 			message( interlace requires windows )
@@ -75,7 +75,7 @@ styles {
 	else:DEFINES += QT_NO_STYLE_INTERLACE
 
 	contains( styles, platinum ) {
-		HEADERS +=$$STYLES_H/qplatinumstyle.h
+		HEADERS +=$$STYLES_H/ntqplatinumstyle.h
 		SOURCES +=$$STYLES_CPP/qplatinumstyle.cpp
 		!contains( styles, windows ) {
 			message( platinum requires windows )
@@ -95,7 +95,7 @@ styles {
         else:DEFINES += QT_NO_STYLE_WINDOWSXP
 
 	contains( styles, sgi ) {
-		HEADERS +=$$STYLES_H/qsgistyle.h
+		HEADERS +=$$STYLES_H/ntqsgistyle.h
 		SOURCES +=$$STYLES_CPP/qsgistyle.cpp
 		!contains( styles, motif ) {
 			message( sgi requires motif )
@@ -105,7 +105,7 @@ styles {
 	else:DEFINES += QT_NO_STYLE_SGI
 
 	contains( styles, compact ) {
-		HEADERS +=$$STYLES_H/qcompactstyle.h
+		HEADERS +=$$STYLES_H/ntqcompactstyle.h
 		SOURCES +=$$STYLES_CPP/qcompactstyle.cpp
 		!contains( styles, windows ) {
 			message( compact requires windows )
@@ -127,13 +127,13 @@ styles {
         else:DEFINES += QT_NO_STYLE_POCKETPC
         
 	contains( styles, windows ) {
-		HEADERS +=$$STYLES_H/qwindowsstyle.h
+		HEADERS +=$$STYLES_H/ntqwindowsstyle.h
 		SOURCES +=$$STYLES_CPP/qwindowsstyle.cpp
 	}
 	else:DEFINES += QT_NO_STYLE_WINDOWS
 
 	contains( styles, motif ) {
-		HEADERS +=$$STYLES_H/qmotifstyle.h
+		HEADERS +=$$STYLES_H/ntqmotifstyle.h
 		SOURCES +=$$STYLES_CPP/qmotifstyle.cpp
 	}
 	else:DEFINES += QT_NO_STYLE_MOTIF

@@ -1899,8 +1899,8 @@ static void indic_attributes(int script, const TQString &text, int from, int len
 //
 // --------------------------------------------------------------------------------------------------------------------------------------------
 
-#include <qtextcodec.h>
-#include <qlibrary.h>
+#include <ntqtextcodec.h>
+#include <ntqlibrary.h>
 
 
 static void thaiWordBreaks(const TQChar *string, const int len, TQCharAttributes *attributes)

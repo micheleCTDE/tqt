@@ -40,7 +40,7 @@
 // and is included in TQt with the author's permission, and the grateful
 // thanks of the Trolltech team.
 
-/*! \class TQTsciiCodec qtsciicodec.h
+/*! \class TQTsciiCodec ntqtsciicodec.h
     \reentrant
     \ingroup i18n
 
@@ -92,7 +92,7 @@
   SUCH DAMAGE.
 */
 
-#include "qtsciicodec.h"
+#include "ntqtsciicodec.h"
 
 #ifndef QT_NO_CODECS
 

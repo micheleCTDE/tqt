@@ -4,7 +4,7 @@
 #include "element.h"
 #include "canvastext.h"
 
-#include <qcanvas.h>
+#include <ntqcanvas.h>
 
 
 class TQPoint;

@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qsqldriver.h"
+#include "ntqsqldriver.h"
 
 #ifndef QT_NO_SQL
 
-#include "qdatetime.h"
+#include "ntqdatetime.h"
 #include "qsqlextension_p.h"
 
 // database states
@@ -54,7 +54,7 @@ TQPtrDict<TQSqlDriverExtension> *qSqlDriverExtDict();
 TQPtrDict<TQSqlOpenExtension> *qSqlOpenExtDict();
 
 /*!
-    \class TQSqlDriver qsqldriver.h
+    \class TQSqlDriver ntqsqldriver.h
     \brief The TQSqlDriver class is an abstract base class for accessing
     SQL databases.
 

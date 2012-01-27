@@ -33,12 +33,12 @@
 
 #include "editor.h"
 #include "parenmatcher.h"
-#include <qfile.h>
+#include <ntqfile.h>
 #include <private/qrichtext_p.h>
 #include "conf.h"
-#include <qapplication.h>
-#include <qpopupmenu.h>
-#include <qaccel.h>
+#include <ntqapplication.h>
+#include <ntqpopupmenu.h>
+#include <ntqaccel.h>
 
 Editor::Editor( const TQString &fn, TQWidget *parent, const char *name )
     : TQTextEdit( parent, name ), hasError( FALSE )

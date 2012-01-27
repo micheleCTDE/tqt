@@ -33,13 +33,13 @@
 
 #include "phrase.h"
 
-#include <qapplication.h>
-#include <qcstring.h>
-#include <qfile.h>
-#include <qmessagebox.h>
-#include <qregexp.h>
-#include <qtextstream.h>
-#include <qxml.h>
+#include <ntqapplication.h>
+#include <ntqcstring.h>
+#include <ntqfile.h>
+#include <ntqmessagebox.h>
+#include <ntqregexp.h>
+#include <ntqtextstream.h>
+#include <ntqxml.h>
 
 static TQString protect( const TQString& str )
 {

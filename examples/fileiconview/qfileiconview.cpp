@@ -8,18 +8,18 @@
 *****************************************************************************/
 
 #include "qfileiconview.h"
-#include <qpainter.h>
-#include <qstringlist.h>
-#include <qpixmap.h>
-#include <qmime.h>
-#include <qstrlist.h>
-#include <qdragobject.h>
-#include <qmessagebox.h>
-#include <qevent.h>
-#include <qpopupmenu.h>
-#include <qcursor.h>
-#include <qapplication.h>
-#include <qwmatrix.h>
+#include <ntqpainter.h>
+#include <ntqstringlist.h>
+#include <ntqpixmap.h>
+#include <ntqmime.h>
+#include <ntqstrlist.h>
+#include <ntqdragobject.h>
+#include <ntqmessagebox.h>
+#include <ntqevent.h>
+#include <ntqpopupmenu.h>
+#include <ntqcursor.h>
+#include <ntqapplication.h>
+#include <ntqwmatrix.h>
 
 #include <stdlib.h>
 

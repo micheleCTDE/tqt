@@ -1,7 +1,7 @@
 #ifndef REGEXPTESTER_H
 #define REGEXPTESTER_H
 
-#include <qdialog.h>
+#include <ntqdialog.h>
 
 class TQCheckBox;
 class TQComboBox;

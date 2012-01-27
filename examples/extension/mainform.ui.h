@@ -7,9 +7,9 @@
 *****************************************************************************/
 #include "dialogform.h"
 #include "extension.h"
-#include <qapplication.h>
-#include <qcheckbox.h>
-#include <qlineedit.h>
+#include <ntqapplication.h>
+#include <ntqcheckbox.h>
+#include <ntqlineedit.h>
 
 void MainForm::init()
 {

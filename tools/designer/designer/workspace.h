@@ -34,7 +34,7 @@
 #ifndef WORKSPACE_H
 #define WORKSPACE_H
 
-#include <qlistview.h>
+#include <ntqlistview.h>
 
 class FormWindow;
 class TQResizeEvent;

@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "qrtlcodec.h"
+#include "ntqrtlcodec.h"
 #include <private/qtextengine_p.h>
 
 #ifndef QT_NO_CODEC_HEBREW
@@ -359,7 +359,7 @@ static TQChar::Direction findBasicDirection(TQString str)
 
 
 /*!
-    \class TQHebrewCodec qrtlcodec.h
+    \class TQHebrewCodec ntqrtlcodec.h
     \reentrant
     \ingroup i18n
 

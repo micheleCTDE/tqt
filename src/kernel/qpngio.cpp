@@ -38,12 +38,12 @@
 **
 **********************************************************************/
 
-#include "qpngio.h"
+#include "ntqpngio.h"
 
 #ifndef QT_NO_IMAGEIO_PNG
 
-#include "qasyncimageio.h"
-#include "qiodevice.h"
+#include "ntqasyncimageio.h"
+#include "ntqiodevice.h"
 
 #include <png.h>
 #if PNG_LIBPNG_VER_MAJOR>1 || ( PNG_LIBPNG_VER_MAJOR==1 && PNG_LIBPNG_VER_MINOR>=5 )
@@ -764,7 +764,7 @@ void write_png_image(TQImageIO* iio)
 }
 
 /*!
-    \class TQPNGImagePacker qpngio.h
+    \class TQPNGImagePacker ntqpngio.h
     \brief The TQPNGImagePacker class creates well-compressed PNG animations.
 
     \ingroup images
@@ -979,7 +979,7 @@ class TQPNGFormatType : public TQImageFormatType
 
 
 /*
-  \class TQPNGFormat qpngio.h
+  \class TQPNGFormat ntqpngio.h
   \brief The TQPNGFormat class provides an incremental image decoder for PNG
   image format.
 
@@ -1012,7 +1012,7 @@ class TQPNGFormatType : public TQImageFormatType
 */
 
 /*
-  \class TQPNGFormatType qasyncimageio.h
+  \class TQPNGFormatType ntqasyncimageio.h
   \brief The TQPNGFormatType class provides an incremental image decoder
   for PNG image format.
 

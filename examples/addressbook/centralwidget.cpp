@@ -9,17 +9,17 @@
 
 #include "centralwidget.h"
 
-#include <qtabwidget.h>
-#include <qlistview.h>
-#include <qlayout.h>
-#include <qwidget.h>
-#include <qlabel.h>
-#include <qpushbutton.h>
-#include <qlineedit.h>
-#include <qlabel.h>
-#include <qcheckbox.h>
-#include <qfile.h>
-#include <qtextstream.h>
+#include <ntqtabwidget.h>
+#include <ntqlistview.h>
+#include <ntqlayout.h>
+#include <ntqwidget.h>
+#include <ntqlabel.h>
+#include <ntqpushbutton.h>
+#include <ntqlineedit.h>
+#include <ntqlabel.h>
+#include <ntqcheckbox.h>
+#include <ntqfile.h>
+#include <ntqtextstream.h>
 
 ABCentralWidget::ABCentralWidget( TQWidget *parent, const char *name )
     : TQWidget( parent, name )

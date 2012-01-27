@@ -7,9 +7,9 @@
 #ifndef __KAST_TOPLEVEL_H__
 #define __KAST_TOPLEVEL_H__
 
-#include <qmainwindow.h>
-#include <qdict.h>
-#include <qmap.h>
+#include <ntqmainwindow.h>
+#include <ntqdict.h>
+#include <ntqmap.h>
 
 #include "view.h"
 

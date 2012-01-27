@@ -10,8 +10,8 @@
 #ifndef TEXTEDIT_H
 #define TEXTEDIT_H
 
-#include <qmainwindow.h>
-#include <qmap.h>
+#include <ntqmainwindow.h>
+#include <ntqmap.h>
 
 class TQAction;
 class TQComboBox;

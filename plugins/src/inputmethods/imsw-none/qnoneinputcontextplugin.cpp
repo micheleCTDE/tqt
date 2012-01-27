@@ -42,8 +42,8 @@
 
 #ifndef QT_NO_IM
 #include "qnoneinputcontextplugin.h"
-#include <qinputcontextfactory.h>
-#include <qsettings.h>
+#include <ntqinputcontextfactory.h>
+#include <ntqsettings.h>
 #include <cstdlib>
 
 

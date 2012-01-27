@@ -1,10 +1,10 @@
 #include "ipcserver.h"
 
-#include <qsocket.h>
-#include <qvariant.h>
-#include <qimage.h>
-#include <qpalette.h>
-#include <qapplication.h>
+#include <ntqsocket.h>
+#include <ntqvariant.h>
+#include <ntqimage.h>
+#include <ntqpalette.h>
+#include <ntqapplication.h>
 
 class IpcSocket : public TQSocket
 {

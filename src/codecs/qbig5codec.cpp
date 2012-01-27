@@ -39,7 +39,7 @@
 **********************************************************************/
 
 /*!
-    \class TQBig5Codec qbig5codec.h
+    \class TQBig5Codec ntqbig5codec.h
     \ingroup i18n
 
     \brief The TQBig5Codec class provides conversion to and from the Big5 encoding.
@@ -98,7 +98,7 @@
   SUCH DAMAGE.
 */
 
-#include "qbig5codec.h"
+#include "ntqbig5codec.h"
 
 #ifndef QT_NO_BIG_CODECS
 

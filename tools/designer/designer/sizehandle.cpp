@@ -31,15 +31,15 @@
 **
 **********************************************************************/
 
-#include <qvariant.h>  // HP-UX compiler needs this here
+#include <ntqvariant.h>  // HP-UX compiler needs this here
 
 #include "sizehandle.h"
 #include "formwindow.h"
 #include "widgetfactory.h"
 
-#include <qwidget.h>
-#include <qapplication.h>
-#include <qlabel.h>
+#include <ntqwidget.h>
+#include <ntqapplication.h>
+#include <ntqlabel.h>
 
 SizeHandle::SizeHandle( FormWindow *parent, Direction d, WidgetSelection *s )
     : TQWidget( parent )

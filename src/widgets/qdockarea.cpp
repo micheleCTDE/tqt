@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qdockarea.h"
+#include "ntqdockarea.h"
 
 #ifndef QT_NO_MAINWINDOW
-#include "qsplitter.h"
-#include "qlayout.h"
-#include "qptrvector.h"
-#include "qapplication.h"
-#include "qpainter.h"
-#include "qwidgetlist.h"
-#include "qmap.h"
-#include "qmainwindow.h"
+#include "ntqsplitter.h"
+#include "ntqlayout.h"
+#include "ntqptrvector.h"
+#include "ntqapplication.h"
+#include "ntqpainter.h"
+#include "ntqwidgetlist.h"
+#include "ntqmap.h"
+#include "ntqmainwindow.h"
 
 //#define TQDOCKAREA_DEBUG
 
@@ -451,7 +451,7 @@ int TQDockAreaLayout::widthForHeight( int h ) const
 
 
 /*!
-    \class TQDockArea qdockarea.h
+    \class TQDockArea ntqdockarea.h
     \brief The TQDockArea class manages and lays out TQDockWindows.
 
     \ingroup application

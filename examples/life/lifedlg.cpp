@@ -8,12 +8,12 @@
 *****************************************************************************/
 
 #include "lifedlg.h"
-#include <qapplication.h>
-#include <qpushbutton.h>
-#include <qlabel.h>
-#include <qslider.h>
-#include <qcombobox.h>
-#include <qdatetime.h>
+#include <ntqapplication.h>
+#include <ntqpushbutton.h>
+#include <ntqlabel.h>
+#include <ntqslider.h>
+#include <ntqcombobox.h>
+#include <ntqdatetime.h>
 #include <stdlib.h>
 
 #include "patterns.cpp"

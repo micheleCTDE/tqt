@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include <qsqldriverplugin.h>
+#include <ntqsqldriverplugin.h>
 #include "../../../../src/sql/drivers/psql/qsql_psql.h"
 
 class TQPSQLDriverPlugin : public TQSqlDriverPlugin

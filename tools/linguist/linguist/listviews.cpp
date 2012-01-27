@@ -33,7 +33,7 @@
 
 #include "listviews.h"
 
-#include <qpainter.h>
+#include <ntqpainter.h>
 
 static const int Text0MaxLen = 150;
 static const int Text1MaxLen = 150;

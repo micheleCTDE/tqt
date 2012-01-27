@@ -38,10 +38,10 @@
 **
 **********************************************************************/
 
-#include "qiodevice.h"
+#include "ntqiodevice.h"
 
 /*!
-    \class TQIODevice qiodevice.h
+    \class TQIODevice ntqiodevice.h
     \reentrant
 
     \brief The TQIODevice class is the base class of I/O devices.

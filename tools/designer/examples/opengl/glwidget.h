@@ -35,7 +35,7 @@
 #ifndef GLWIDGET_H
 #define GLWIDGET_H
 
-#include <qgl.h>
+#include <ntqgl.h>
 
 class GLWidget : public TQGLWidget
 {

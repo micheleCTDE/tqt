@@ -33,7 +33,7 @@
 **********************************************************************/
 
 #include "rc2ui.h"
-#include <qdir.h>
+#include <ntqdir.h>
 
 /// some little helpers ///
 
@@ -845,8 +845,8 @@ bool RC2UI::makeStringTable()
 	*out << "#ifndef STRINGTABLE_H" << endl;
 	*out << "#define STRINGTABLE_H" << endl;
 	*out << endl;
-	*out << "#include <qstring.h>" << endl;
-	*out << "#include <qobject.h>" << endl;
+	*out << "#include <ntqstring.h>" << endl;
+	*out << "#include <ntqobject.h>" << endl;
 	*out << endl;
 
 	TQString ID;

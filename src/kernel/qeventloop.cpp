@@ -37,9 +37,9 @@
 **********************************************************************/
 
 #include "qeventloop_p.h" // includes qplatformdefs.h
-#include "qeventloop.h"
-#include "qapplication.h"
-#include "qdatetime.h"
+#include "ntqeventloop.h"
+#include "ntqapplication.h"
+#include "ntqdatetime.h"
 
 /*!
     \class TQEventLoop

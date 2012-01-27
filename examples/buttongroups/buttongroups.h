@@ -10,7 +10,7 @@
 #ifndef BUTTONS_GROUPS_H
 #define BUTTONS_GROUPS_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 class TQCheckBox;
 class TQRadioButton;

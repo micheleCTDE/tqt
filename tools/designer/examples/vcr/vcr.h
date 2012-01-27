@@ -1,6 +1,6 @@
 #ifndef VCR_H
 #define VCR_H
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 class Vcr : public TQWidget
 {

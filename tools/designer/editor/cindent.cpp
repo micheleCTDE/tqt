@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include "cindent.h"
-#include "qregexp.h"
+#include "ntqregexp.h"
 
 extern int indentForBottomLine( const TQStringList& program, TQChar typedIn );
 extern void setTabSize( int s );

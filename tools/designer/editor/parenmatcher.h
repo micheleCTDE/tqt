@@ -34,8 +34,8 @@
 #ifndef PARENMATCHER_H
 #define PARENMATCHER_H
 
-#include <qstring.h>
-#include <qvaluelist.h>
+#include <ntqstring.h>
+#include <ntqvaluelist.h>
 
 class TQTextCursor;
 

@@ -9,11 +9,11 @@
 
 #include "life.h"
 
-#include <qpainter.h>
-#include <qdrawutil.h>
-#include <qcheckbox.h>
-#include <qevent.h>
-#include <qapplication.h>
+#include <ntqpainter.h>
+#include <ntqdrawutil.h>
+#include <ntqcheckbox.h>
+#include <ntqevent.h>
+#include <ntqapplication.h>
 
 // The main game of life widget
 

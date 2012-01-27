@@ -42,7 +42,7 @@
 #define TQLAYOUTENGINE_P_H
 
 #ifndef TQLAYOUT_H
-    #error "Need to include qlayout.h before including qlayoutengine_p.h"
+    #error "Need to include ntqlayout.h before including qlayoutengine_p.h"
 #endif
 
 //
@@ -60,7 +60,7 @@
 
 
 #ifndef QT_H
-#include "qabstractlayout.h"
+#include "ntqabstractlayout.h"
 #endif // QT_H
 
 #ifndef QT_NO_LAYOUT

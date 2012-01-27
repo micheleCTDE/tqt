@@ -63,7 +63,7 @@ It declares a class that inherits \l QMainWindow, with slots and private
 variables. The class pre-declaration of \l QTextEdit at the beginning
 (instead of an include) helps to speed up compilation. With this
 trick, \c{make depend} won't insist on recompiling every \c .cpp file that
-includes \c application.h when \c qtextedit.h changes.
+includes \c application.h when \c ntqtextedit.h changes.
 
 \target simplemain
 \section1 A simple main()

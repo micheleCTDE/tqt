@@ -3,7 +3,7 @@
 
 #include "element.h"
 
-#include <qdialog.h>
+#include <ntqdialog.h>
 
 class TQHBoxLayout;
 class TQPushButton;

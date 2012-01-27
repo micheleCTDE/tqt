@@ -38,12 +38,12 @@
 #include "project.h"
 #include "mainwindow.h"
 #include "../interfaces/languageinterface.h"
-#include <qregexp.h>
+#include <ntqregexp.h>
 #include "project.h"
 #include "sourcefile.h"
 #include "hierarchyview.h"
-#include <qmessagebox.h>
-#include <qtextstream.h>
+#include <ntqmessagebox.h>
+#include <ntqtextstream.h>
 
 SourceEditor::SourceEditor( TQWidget *parent, EditorInterface *iface, LanguageInterface *liface )
     : TQVBox( parent, 0, WDestructiveClose ), iFace( iface ), lIface( liface ), obj( 0 ), pro( 0 )

@@ -38,10 +38,10 @@
 **
 **********************************************************************/
 
-#include "qdatastream.h"
+#include "ntqdatastream.h"
 
 #ifndef QT_NO_DATASTREAM
-#include "qbuffer.h"
+#include "ntqbuffer.h"
 #include <stdio.h>
 #include <ctype.h>
 #include <stdlib.h>
@@ -52,7 +52,7 @@
 #endif
 
 /*!
-    \class TQDataStream qdatastream.h
+    \class TQDataStream ntqdatastream.h
     \reentrant
     \brief The TQDataStream class provides serialization of binary data
     to a TQIODevice.

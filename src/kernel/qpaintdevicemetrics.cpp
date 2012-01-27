@@ -38,10 +38,10 @@
 **
 **********************************************************************/
 
-#include "qpaintdevicemetrics.h"
+#include "ntqpaintdevicemetrics.h"
 
 /*!
-    \class TQPaintDeviceMetrics qpaintdevicemetrics.h
+    \class TQPaintDeviceMetrics ntqpaintdevicemetrics.h
     \brief The TQPaintDeviceMetrics class provides information about a
     paint device.
 

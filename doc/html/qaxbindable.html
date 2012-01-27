@@ -54,11 +54,11 @@ TQWidget and an ActiveX client.
 <li class=fn>IUnknown * <a href="#clientSite"><b>clientSite</b></a> () const</li>
 </ul>
 <hr><a name="details"></a><h2>Detailed Description</h2>
-<p> This class is defined in the <b>TQt <a href="activeqt.html#ActiveTQt">ActiveTQt</a> Extension</b>, which can be found in the <tt>qt/extensions</tt> directory. It is not included in the main TQt API.
+<p> This class is defined in the <b>TQt <a href="activentqt.html#ActiveTQt">ActiveTQt</a> Extension</b>, which can be found in the <tt>qt/extensions</tt> directory. It is not included in the main TQt API.
 <p>
 
 The TQAxBindable class provides an interface between a
-<a href="qwidget.html">TQWidget</a> and an ActiveX client.
+<a href="ntqwidget.html">TQWidget</a> and an ActiveX client.
 
 <p> 
 
@@ -68,12 +68,12 @@ your control class from both TQWidget (directly or indirectly) and
 this class to get access to this class's functions. The <a href="moc.html">meta object compiler</a> requires you to inherit from
 TQWidget <em>first</em>.
 <p> <pre>
-    class MyActiveX : public <a href="qwidget.html">TQWidget</a>, public TQAxBindable
+    class MyActiveX : public <a href="ntqwidget.html">TQWidget</a>, public TQAxBindable
     {
         <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
         Q_PROPERTY( int value READ value WRITE setValue )
     public:
-        MyActiveX( <a href="qwidget.html">TQWidget</a> *parent = 0, const char *name = 0 );
+        MyActiveX( <a href="ntqwidget.html">TQWidget</a> *parent = 0, const char *name = 0 );
         ...
 
         int value() const;
@@ -124,7 +124,7 @@ ActiveX control that the property <em>property</em> has been changed.
 function.
 <p> <p>See also <a href="#requestPropertyChange">requestPropertyChange</a>().
 
-<h3 class=fn>void <a name="reportError"></a>TQAxBindable::reportError ( int&nbsp;code, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;src, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;desc, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;context = TQString::null )<tt> [static]</tt>
+<h3 class=fn>void <a name="reportError"></a>TQAxBindable::reportError ( int&nbsp;code, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;src, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;desc, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;context = TQString::null )<tt> [static]</tt>
 </h3>
 
 <p> Reports an error to the client application. <em>code</em> is a
@@ -143,7 +143,7 @@ Returns TRUE if the client allows the change; otherwise returns
 FALSE.
 <p> This function is usually called first in the write function for <em>property</em>, and writing is abandoned if the function returns FALSE.
 <p> <pre>
-    void MyActiveTQt::setText( const <a href="qstring.html">TQString</a> &amp;text )
+    void MyActiveTQt::setText( const <a href="ntqstring.html">TQString</a> &amp;text )
     {
         if ( !requestPropertyChange( "text" ) )
             return;

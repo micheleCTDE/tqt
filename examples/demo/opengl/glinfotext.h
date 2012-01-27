@@ -1,6 +1,6 @@
-#include <qlayout.h>
-#include <qtextview.h>
-#include <qfont.h>
+#include <ntqlayout.h>
+#include <ntqtextview.h>
+#include <ntqfont.h>
 #include "glinfo.h"
 
 class GLInfoText : public TQWidget

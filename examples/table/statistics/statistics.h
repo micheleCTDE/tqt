@@ -10,8 +10,8 @@
 #ifndef STATISTICS_H
 #define STATISTICS_H
 
-#include <qtable.h>
-#include <qcombobox.h>
+#include <ntqtable.h>
+#include <ntqcombobox.h>
 
 class TableItem : public TQTableItem
 {

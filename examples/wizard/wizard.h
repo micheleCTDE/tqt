@@ -10,7 +10,7 @@
 #ifndef WIZARD_H
 #define WIZARD_H
 
-#include <qwizard.h>
+#include <ntqwizard.h>
 
 class TQWidget;
 class TQHBox;

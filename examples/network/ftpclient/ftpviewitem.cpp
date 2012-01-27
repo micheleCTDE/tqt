@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <qpixmap.h>
+#include <ntqpixmap.h>
 
 #include "ftpviewitem.h"
 

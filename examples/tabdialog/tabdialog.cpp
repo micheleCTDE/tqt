@@ -9,14 +9,14 @@
 
 #include "tabdialog.h"
 
-#include <qvbox.h>
-#include <qlabel.h>
-#include <qlineedit.h>
-#include <qdatetime.h>
-#include <qbuttongroup.h>
-#include <qcheckbox.h>
-#include <qlistbox.h>
-#include <qapplication.h>
+#include <ntqvbox.h>
+#include <ntqlabel.h>
+#include <ntqlineedit.h>
+#include <ntqdatetime.h>
+#include <ntqbuttongroup.h>
+#include <ntqcheckbox.h>
+#include <ntqlistbox.h>
+#include <ntqapplication.h>
 
 TabDialog::TabDialog( TQWidget *parent, const char *name, const TQString &_filename )
     : TQTabDialog( parent, name ), filename( _filename ), fileinfo( filename )

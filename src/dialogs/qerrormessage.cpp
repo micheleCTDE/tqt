@@ -38,20 +38,20 @@
 **
 **********************************************************************/
 
-#include "qerrormessage.h"
+#include "ntqerrormessage.h"
 
 #ifndef QT_NO_ERRORMESSAGE
 
-#include "qapplication.h"
-#include "qcheckbox.h"
-#include "qdict.h"
-#include "qlabel.h"
-#include "qlayout.h"
-#include "qmessagebox.h"
-#include "qpushbutton.h"
-#include "qstringlist.h"
-#include "qstylesheet.h"
-#include "qtextview.h"
+#include "ntqapplication.h"
+#include "ntqcheckbox.h"
+#include "ntqdict.h"
+#include "ntqlabel.h"
+#include "ntqlayout.h"
+#include "ntqmessagebox.h"
+#include "ntqpushbutton.h"
+#include "ntqstringlist.h"
+#include "ntqstylesheet.h"
+#include "ntqtextview.h"
 
 #include <stdio.h>
 #include <stdlib.h>

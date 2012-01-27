@@ -33,13 +33,13 @@
 
 #include "metatranslator.h"
 
-#include <qapplication.h>
-#include <qcstring.h>
-#include <qfile.h>
-#include <qmessagebox.h>
-#include <qtextcodec.h>
-#include <qtextstream.h>
-#include <qxml.h>
+#include <ntqapplication.h>
+#include <ntqcstring.h>
+#include <ntqfile.h>
+#include <ntqmessagebox.h>
+#include <ntqtextcodec.h>
+#include <ntqtextstream.h>
+#include <ntqxml.h>
 
 static bool encodingIsUtf8( const TQXmlAttributes& atts )
 {

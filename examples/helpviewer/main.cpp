@@ -8,8 +8,8 @@
 *****************************************************************************/
 
 #include "helpwindow.h"
-#include <qapplication.h>
-#include <qdir.h>
+#include <ntqapplication.h>
+#include <ntqdir.h>
 #include <stdlib.h>
 
 

@@ -8,9 +8,9 @@
 *****************************************************************************/
 
 #include "aclock.h"
-#include <qtimer.h>
-#include <qpainter.h>
-#include <qbitmap.h>
+#include <ntqtimer.h>
+#include <ntqpainter.h>
+#include <ntqbitmap.h>
 
 //
 // Constructs an analog clock widget that uses an internal TQTimer.

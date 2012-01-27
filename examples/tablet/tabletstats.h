@@ -10,8 +10,8 @@
 #ifndef _TABLET_STATS_
 #define _TABLET_STATS_
 
-#include <qwidget.h>
-#include <qframe.h>
+#include <ntqwidget.h>
+#include <ntqframe.h>
 #include "canvas.h"
 #include "tabletstatsbase.h"
 

@@ -10,13 +10,13 @@
 #include "mainwindow.h"
 #include "centralwidget.h"
 
-#include <qtoolbar.h>
-#include <qtoolbutton.h>
-#include <qpopupmenu.h>
-#include <qmenubar.h>
-#include <qstatusbar.h>
-#include <qapplication.h>
-#include <qfiledialog.h>
+#include <ntqtoolbar.h>
+#include <ntqtoolbutton.h>
+#include <ntqpopupmenu.h>
+#include <ntqmenubar.h>
+#include <ntqstatusbar.h>
+#include <ntqapplication.h>
+#include <ntqfiledialog.h>
 
 ABMainWindow::ABMainWindow()
     : TQMainWindow( 0, "example addressbook application" ),

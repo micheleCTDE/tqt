@@ -36,9 +36,9 @@
 
 #include "qscriptengine_p.h"
 
-#include "qstring.h"
-#include "qrect.h"
-#include "qfont.h"
+#include "ntqstring.h"
+#include "ntqrect.h"
+#include "ntqfont.h"
 #include <private/qunicodetables_p.h>
 #include "qtextengine_p.h"
 #include "qfontengine_p.h"

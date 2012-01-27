@@ -8,19 +8,19 @@
 ****************************************************************************/
 #include "creditformbase.h"
 
-#include <qvariant.h>   // first for gcc 2.7.2
-#include <qbuttongroup.h>
-#include <qpushbutton.h>
-#include <qradiobutton.h>
-#include <qspinbox.h>
-#include <qmime.h>
-#include <qdragobject.h>
-#include <qlayout.h>
-#include <qtooltip.h>
-#include <qwhatsthis.h>
+#include <ntqvariant.h>   // first for gcc 2.7.2
+#include <ntqbuttongroup.h>
+#include <ntqpushbutton.h>
+#include <ntqradiobutton.h>
+#include <ntqspinbox.h>
+#include <ntqmime.h>
+#include <ntqdragobject.h>
+#include <ntqlayout.h>
+#include <ntqtooltip.h>
+#include <ntqwhatsthis.h>
 #include "creditformbase.ui.h"
-#include <qimage.h>
-#include <qpixmap.h>
+#include <ntqimage.h>
+#include <ntqpixmap.h>
 
 static TQPixmap uic_load_pixmap_CreditFormBase( const TQString &name )
 {

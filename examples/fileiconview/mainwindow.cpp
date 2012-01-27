@@ -11,16 +11,16 @@
 #include "qfileiconview.h"
 #include "../dirview/dirview.h"
 
-#include <qsplitter.h>
-#include <qprogressbar.h>
-#include <qlabel.h>
-#include <qstatusbar.h>
-#include <qtoolbar.h>
-#include <qcombobox.h>
-#include <qpixmap.h>
-#include <qtoolbutton.h>
-#include <qdir.h>
-#include <qfileinfo.h>
+#include <ntqsplitter.h>
+#include <ntqprogressbar.h>
+#include <ntqlabel.h>
+#include <ntqstatusbar.h>
+#include <ntqtoolbar.h>
+#include <ntqcombobox.h>
+#include <ntqpixmap.h>
+#include <ntqtoolbutton.h>
+#include <ntqdir.h>
+#include <ntqfileinfo.h>
 
 static const char* cdtoparent_xpm[]={
     "15 13 3 1",

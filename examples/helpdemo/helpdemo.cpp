@@ -1,12 +1,12 @@
-#include <qassistantclient.h>
-#include <qmessagebox.h>
-#include <qlineedit.h>
-#include <qaction.h>
-#include <qpopupmenu.h>
-#include <qcheckbox.h>
-#include <qprocess.h>
-#include <qpushbutton.h>
-#include <qdir.h>
+#include <ntqassistantclient.h>
+#include <ntqmessagebox.h>
+#include <ntqlineedit.h>
+#include <ntqaction.h>
+#include <ntqpopupmenu.h>
+#include <ntqcheckbox.h>
+#include <ntqprocess.h>
+#include <ntqpushbutton.h>
+#include <ntqdir.h>
 
 #include "helpdemo.h"
 

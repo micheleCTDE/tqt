@@ -35,11 +35,11 @@
 #include "qvfb.h"
 #include "qvfbview.h"
 
-#include <qbitmap.h>
-#include <qpixmap.h>
-#include <qtextstream.h>
-#include <qfile.h>
-#include <qpainter.h>
+#include <ntqbitmap.h>
+#include <ntqpixmap.h>
+#include <ntqtextstream.h>
+#include <ntqfile.h>
+#include <ntqpainter.h>
 #ifdef Q_WS_MAC
 # include <qt_mac.h>
 #endif

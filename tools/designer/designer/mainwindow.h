@@ -46,12 +46,12 @@
 #include "../interfaces/sourcetemplateiface.h"
 #include "sourceeditor.h"
 
-#include <qaction.h>
-#include <qmainwindow.h>
-#include <qmap.h>
-#include <qguardedptr.h>
+#include <ntqaction.h>
+#include <ntqmainwindow.h>
+#include <ntqmap.h>
+#include <ntqguardedptr.h>
 #include <private/qpluginmanager_p.h>
-#include <qobjectlist.h>
+#include <ntqobjectlist.h>
 
 class TQToolBox;
 class PropertyEditor;
@@ -75,7 +75,7 @@ class FormFile;
 class TQAssistantClient;
 
 #if defined(Q_FULL_TEMPLATE_INSTANTIATION)
-#include <qtoolbar.h>
+#include <ntqtoolbar.h>
 #else
 class TQToolBar;
 #endif

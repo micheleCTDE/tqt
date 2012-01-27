@@ -3,8 +3,8 @@
 #define VIEWER_H     
 
 
-#include <qwidget.h>
-#include <qfont.h>
+#include <ntqwidget.h>
+#include <ntqfont.h>
 
 class TQTextView;
 class TQPushButton;

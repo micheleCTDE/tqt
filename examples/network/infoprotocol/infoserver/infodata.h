@@ -10,8 +10,8 @@
 #ifndef INFODATA_H
 #define INFODATA_H
 
-#include <qdict.h>
-#include <qstringlist.h>
+#include <ntqdict.h>
+#include <ntqstringlist.h>
 
 
 // The InfoData class manages data, organized in tree structure.

@@ -38,26 +38,26 @@
 **
 **********************************************************************/
 
-#include "qpopupmenu.h"
+#include "ntqpopupmenu.h"
 #ifndef QT_NO_POPUPMENU
-#include "qmenubar.h"
-#include "qaccel.h"
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qapplication.h"
-#include "qpixmap.h"
-#include "qpixmapcache.h"
-#include "qtimer.h"
-#include "qwhatsthis.h"
-#include "qobjectlist.h"
-#include "qguardedptr.h"
+#include "ntqmenubar.h"
+#include "ntqaccel.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqapplication.h"
+#include "ntqpixmap.h"
+#include "ntqpixmapcache.h"
+#include "ntqtimer.h"
+#include "ntqwhatsthis.h"
+#include "ntqobjectlist.h"
+#include "ntqguardedptr.h"
 #include "qeffects_p.h"
-#include "qcursor.h"
-#include "qstyle.h"
-#include "qtimer.h"
-#include "qdatetime.h"
+#include "ntqcursor.h"
+#include "ntqstyle.h"
+#include "ntqtimer.h"
+#include "ntqdatetime.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "qaccessible.h"
+#include "ntqaccessible.h"
 #endif
 
 //#define ANIMATED_POPUP
@@ -129,7 +129,7 @@ static TQMenuItem* whatsThisItem = 0;
 #endif
 
 /*!
-    \class TQPopupMenu qpopupmenu.h
+    \class TQPopupMenu ntqpopupmenu.h
     \brief The TQPopupMenu class provides a popup menu widget.
 
     \ingroup application

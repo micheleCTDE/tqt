@@ -48,7 +48,7 @@
 //
 
 #include <private/qcom_p.h>
-#include <qobject.h>
+#include <ntqobject.h>
 class TQListView;
 
 // {4ede3c32-ae96-4b7a-9e38-9f1d93592391}

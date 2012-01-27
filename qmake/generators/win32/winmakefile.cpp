@@ -40,12 +40,12 @@
 #include "option.h"
 #include "project.h"
 #include "meta.h"
-#include <qtextstream.h>
-#include <qstring.h>
-#include <qdict.h>
-#include <qregexp.h>
-#include <qstringlist.h>
-#include <qdir.h>
+#include <ntqtextstream.h>
+#include <ntqstring.h>
+#include <ntqdict.h>
+#include <ntqregexp.h>
+#include <ntqstringlist.h>
+#include <ntqdir.h>
 
 
 Win32MakefileGenerator::Win32MakefileGenerator(TQMakeProject *p) : MakefileGenerator(p)

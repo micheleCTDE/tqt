@@ -36,7 +36,7 @@
 
 #include "phrase.h"
 
-#include <qlistview.h>
+#include <ntqlistview.h>
 
 class TQWhatsThis;
 

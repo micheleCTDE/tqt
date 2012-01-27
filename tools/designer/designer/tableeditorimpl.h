@@ -35,7 +35,7 @@
 #define TABLEEDITORIMPL_H
 
 #include "tableeditor.h"
-#include <qmap.h>
+#include <ntqmap.h>
 
 class TQListBoxItem;
 class TQTable;

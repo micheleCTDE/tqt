@@ -42,7 +42,7 @@
 
 
 /*!
-    \class QPair qpair.h
+    \class QPair ntqpair.h
     \brief The QPair class is a value-based template class that provides a pair of elements.
 
     \ingroup qtl
@@ -83,7 +83,7 @@
     cases this is sufficient.
 
     QPair uses an STL-like syntax to manipulate and address the
-    objects it contains. See the \link qtl.html QTL
+    objects it contains. See the \link ntqtl.html QTL
     documentation\endlink for more information.
 
     Functions that need to return two values can use a QPair.

@@ -49,7 +49,7 @@ following fields:
 \row \i \c{unicode}
      \i Unicode value
 \row \i \c{keycode}
-     \i Qt keycode value as defined in \c qnamespace.h
+     \i Qt keycode value as defined in \c ntqnamespace.h
 \row \i \c{modifier}
      \i A bitfield consisting of some of \c Qt::ShiftButton,
 	\c Qt::ControlButton, and \c Qt::AltButton.

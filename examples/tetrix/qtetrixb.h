@@ -11,7 +11,7 @@
 #define TQTETRIXB_H
 
 #include "gtetrix.h"
-#include <qframe.h>
+#include <ntqframe.h>
 
 class TQTimer;
 

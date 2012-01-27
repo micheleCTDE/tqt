@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qserversocket.h"
+#include "ntqserversocket.h"
 
 #ifndef QT_NO_NETWORK
 
-#include "qsocketnotifier.h"
+#include "ntqsocketnotifier.h"
 
 class TQServerSocketPrivate {
 public:
@@ -54,7 +54,7 @@ public:
 
 
 /*!
-    \class TQServerSocket qserversocket.h
+    \class TQServerSocket ntqserversocket.h
     \brief The TQServerSocket class provides a TCP-based server.
 \if defined(commercial)
     It is part of the <a href="commercialeditions.html">TQt Enterprise Edition</a>.

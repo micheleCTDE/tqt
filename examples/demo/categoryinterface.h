@@ -1,9 +1,9 @@
 #ifndef CATEGORYINTERFACE_H
 #define CATEGORYINTERFACE_H
 
-#include <qstring.h>
-#include <qiconset.h>
-#include <qobject.h>
+#include <ntqstring.h>
+#include <ntqiconset.h>
+#include <ntqobject.h>
 
 class TQWidgetStack;
 

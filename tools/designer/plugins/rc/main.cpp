@@ -34,7 +34,7 @@
 
 #include <filterinterface.h>
 
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 #include "rc2ui.h"
 

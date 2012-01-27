@@ -17,7 +17,7 @@
 #ifndef GLOBJWIN_H
 #define GLOBJWIN_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 class GLBox;
 
 class GLObjectWindow : public TQWidget

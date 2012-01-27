@@ -34,7 +34,7 @@
 #ifndef BROWSER_H
 #define BROWSER_H
 
-#include <qobject.h>
+#include <ntqobject.h>
 
 class Editor;
 class TQTextCursor;

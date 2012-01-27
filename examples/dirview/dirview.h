@@ -10,11 +10,11 @@
 #ifndef DIRVIEW_H
 #define DIRVIEW_H
 
-#include <qlistview.h>
-#include <qstring.h>
-#include <qfile.h>
-#include <qfileinfo.h>
-#include <qtimer.h>
+#include <ntqlistview.h>
+#include <ntqstring.h>
+#include <ntqfile.h>
+#include <ntqfileinfo.h>
+#include <ntqtimer.h>
 
 class TQWidget;
 class TQDragEnterEvent;

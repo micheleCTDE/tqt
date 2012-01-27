@@ -7,7 +7,7 @@ CONFIG		+= staticlib
 CONFIG		-= dll
 
 SOURCES		= qassistantclient.cpp
-HEADERS         += $$QT_SOURCE_TREE/include/qassistantclient.h
+HEADERS         += $$QT_SOURCE_TREE/include/ntqassistantclient.h
 
 
 DEFINES		+= QT_INTERNAL_NETWORK

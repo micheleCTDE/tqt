@@ -34,9 +34,9 @@
 #ifndef POPUPMENUEDITOR_H
 #define POPUPMENUEDITOR_H
 
-#include <qwidget.h>
-#include <qptrlist.h>
-#include <qaction.h>
+#include <ntqwidget.h>
+#include <ntqptrlist.h>
+#include <ntqaction.h>
 
 class PopupMenuEditor;
 class TQMenuItem;
@@ -102,7 +102,7 @@ class FormWindow;
 class MainWindow;
 class TQLineEdit;
 
-#include <qpopupmenu.h>
+#include <ntqpopupmenu.h>
 
 class PopupMenuEditor : public TQWidget
 {

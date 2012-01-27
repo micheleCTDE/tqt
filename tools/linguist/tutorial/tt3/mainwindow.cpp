@@ -7,11 +7,11 @@
 #include "mainwindow.h"
 #include "printpanel.h"
 
-#include <qaccel.h>
-#include <qapplication.h>
-#include <qmenubar.h>
-#include <qmessagebox.h>
-#include <qpopupmenu.h>
+#include <ntqaccel.h>
+#include <ntqapplication.h>
+#include <ntqmenubar.h>
+#include <ntqmessagebox.h>
+#include <ntqpopupmenu.h>
 
 MainWindow::MainWindow( TQWidget *parent, const char *name )
     : TQMainWindow( parent, name )

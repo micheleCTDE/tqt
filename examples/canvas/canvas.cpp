@@ -1,14 +1,14 @@
-#include <qdatetime.h>
-#include <qmainwindow.h>
-#include <qstatusbar.h>
-#include <qmessagebox.h>
-#include <qmenubar.h>
-#include <qapplication.h>
-#include <qpainter.h>
-#include <qprinter.h>
-#include <qlabel.h>
-#include <qimage.h>
-#include <qprogressdialog.h>
+#include <ntqdatetime.h>
+#include <ntqmainwindow.h>
+#include <ntqstatusbar.h>
+#include <ntqmessagebox.h>
+#include <ntqmenubar.h>
+#include <ntqapplication.h>
+#include <ntqpainter.h>
+#include <ntqprinter.h>
+#include <ntqlabel.h>
+#include <ntqimage.h>
+#include <ntqprogressdialog.h>
 #include "canvas.h"
 
 #include <stdlib.h>

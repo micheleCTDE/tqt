@@ -15,7 +15,7 @@ class TQSpinBox;
 class TQListBox;
 class TQButtonGroup;
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 
 class ListBoxDemo: public TQWidget

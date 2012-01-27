@@ -36,11 +36,11 @@
 #include "mainwindow.h"
 #include "pixmapchooser.h"
 
-#include <qlineedit.h>
-#include <qlabel.h>
-#include <qiconview.h>
-#include <qpushbutton.h>
-#include <qcheckbox.h>
+#include <ntqlineedit.h>
+#include <ntqlabel.h>
+#include <ntqiconview.h>
+#include <ntqpushbutton.h>
+#include <ntqcheckbox.h>
 
 IconViewEditor::IconViewEditor( TQWidget *parent, TQWidget *editWidget, FormWindow *fw )
     : IconViewEditorBase( parent, 0, TRUE ), formwindow( fw )

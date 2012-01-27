@@ -34,9 +34,9 @@ body { background: #ffffff; color: black; }
  
 
 The ActiveX controls in this example are the standard button
-classes <a href="qpushbutton.html">TQPushButton</a>, <a href="qcheckbox.html">TQCheckBox</a> and <a href="qradiobutton.html">TQRadioButton</a> as provided by 
+classes <a href="ntqpushbutton.html">TQPushButton</a>, <a href="ntqcheckbox.html">TQCheckBox</a> and <a href="ntqradiobutton.html">TQRadioButton</a> as provided by 
 TQt.
-<p> It demonstrates how to export existing <a href="qwidget.html">TQWidget</a> classes as ActiveX
+<p> It demonstrates how to export existing <a href="ntqwidget.html">TQWidget</a> classes as ActiveX
 controls, and the use of <a href="qaxfactory.html">TQAxFactory</a> together with the <a href="qaxfactory.html#TQAXFACTORY_EXPORT">TQAXFACTORY_EXPORT</a>
 macro.
 <p> 
@@ -44,12 +44,12 @@ macro.
 <pre>    class ActiveTQtFactory : public <a href="qaxfactory.html">TQAxFactory</a>
     {
     public:
-        ActiveTQtFactory( const <a href="quuid.html">TQUuid</a> &amp;lib, const <a href="quuid.html">TQUuid</a> &amp;app )
+        ActiveTQtFactory( const <a href="ntquuid.html">TQUuid</a> &amp;lib, const <a href="ntquuid.html">TQUuid</a> &amp;app )
             : <a href="qaxfactory.html">TQAxFactory</a>( lib, app )
         {}
-        <a href="qstringlist.html">TQStringList</a> featureList() const
+        <a href="ntqstringlist.html">TQStringList</a> featureList() const
         {
-            <a href="qstringlist.html">TQStringList</a> list;
+            <a href="ntqstringlist.html">TQStringList</a> list;
             list &lt;&lt; "TQButton";
             list &lt;&lt; "TQCheckBox";
             list &lt;&lt; "TQRadioButton";
@@ -57,25 +57,25 @@ macro.
             list &lt;&lt; "TQToolButton";
             return list;
         }
-        <a href="qwidget.html">TQWidget</a> *create( const <a href="qstring.html">TQString</a> &amp;key, TQWidget *parent, const char *name )
+        <a href="ntqwidget.html">TQWidget</a> *create( const <a href="ntqstring.html">TQString</a> &amp;key, TQWidget *parent, const char *name )
         {
             if ( key == "TQButton" )
-                return new <a href="qbutton.html">TQButton</a>( parent, name );
+                return new <a href="ntqbutton.html">TQButton</a>( parent, name );
             if ( key == "TQCheckBox" )
-                return new <a href="qcheckbox.html">TQCheckBox</a>( parent, name );
+                return new <a href="ntqcheckbox.html">TQCheckBox</a>( parent, name );
             if ( key == "TQRadioButton" )
-                return new <a href="qradiobutton.html">TQRadioButton</a>( parent, name );
+                return new <a href="ntqradiobutton.html">TQRadioButton</a>( parent, name );
             if ( key == "TQPushButton" )
-                return new <a href="qpushbutton.html">TQPushButton</a>( parent, name );
+                return new <a href="ntqpushbutton.html">TQPushButton</a>( parent, name );
             if ( key == "TQToolButton" ) {
-                <a href="qtoolbutton.html">TQToolButton</a> *tb = new <a href="qtoolbutton.html">TQToolButton</a>( parent, name );
-    <a name="x2518"></a>            tb-&gt;<a href="qbutton.html#setPixmap">setPixmap</a>( TQPixmap(fileopen) );
+                <a href="ntqtoolbutton.html">TQToolButton</a> *tb = new <a href="ntqtoolbutton.html">TQToolButton</a>( parent, name );
+    <a name="x2518"></a>            tb-&gt;<a href="ntqbutton.html#setPixmap">setPixmap</a>( TQPixmap(fileopen) );
                 return tb;
             }
 
             return 0;
         }
-        <a href="qmetaobject.html">TQMetaObject</a> *metaObject( const <a href="qstring.html">TQString</a> &amp;key ) const
+        <a href="ntqmetaobject.html">TQMetaObject</a> *metaObject( const <a href="ntqstring.html">TQString</a> &amp;key ) const
         {
             if ( key == "TQButton" )
                 return TQButton::staticMetaObject();
@@ -90,7 +90,7 @@ macro.
 
             return 0;
         }
-        <a href="quuid.html">TQUuid</a> classID( const <a href="qstring.html">TQString</a> &amp;key ) const
+        <a href="ntquuid.html">TQUuid</a> classID( const <a href="ntqstring.html">TQString</a> &amp;key ) const
         {
             if ( key == "TQButton" )
                 return "{23F5012A-7333-43D3-BCA8-836AABC61B4A}";
@@ -105,7 +105,7 @@ macro.
 
             return TQUuid();
         }
-        <a href="quuid.html">TQUuid</a> interfaceID( const <a href="qstring.html">TQString</a> &amp;key ) const
+        <a href="ntquuid.html">TQUuid</a> interfaceID( const <a href="ntqstring.html">TQString</a> &amp;key ) const
         {
             if ( key == "TQButton" )
                 return "{6DA689FB-928F-423C-8632-678C3D3606DB}";
@@ -120,7 +120,7 @@ macro.
 
             return TQUuid();
         }
-        <a href="quuid.html">TQUuid</a> eventsID( const <a href="qstring.html">TQString</a> &amp;key ) const
+        <a href="ntquuid.html">TQUuid</a> eventsID( const <a href="ntqstring.html">TQString</a> &amp;key ) const
         {
             if ( key == "TQButton" )
                 return "{73A5D03F-8ADE-4D84-9AE0-A93B4F85A130}";

@@ -38,7 +38,7 @@ body { background: #ffffff; color: black; }
 #include "element.h"
 #include "canvastext.h"
 
-#include &lt;<a href="qcanvas-h.html">qcanvas.h</a>&gt;
+#include &lt;<a href="qcanvas-h.html">ntqcanvas.h</a>&gt;
 
 
 class TQPoint;
@@ -48,8 +48,8 @@ class CanvasView : public <a href="qcanvasview.html">TQCanvasView</a>
 {
     Q_OBJECT
 public:
-    CanvasView( <a href="qcanvas.html">TQCanvas</a> *canvas, ElementVector *elements,
-                <a href="qwidget.html">TQWidget</a>* parent = 0, const char* name = "canvas view",
+    CanvasView( <a href="ntqcanvas.html">TQCanvas</a> *canvas, ElementVector *elements,
+                <a href="ntqwidget.html">TQWidget</a>* parent = 0, const char* name = "canvas view",
                 WFlags f = 0 )
         : <a href="qcanvasview.html">TQCanvasView</a>( canvas, parent, name, f ), m_movingItem(0),
           m_elements( elements ) {}
@@ -62,7 +62,7 @@ protected:
 
 private:
     <a href="qcanvasitem.html">TQCanvasItem</a> *m_movingItem;
-    <a href="qpoint.html">TQPoint</a> m_pos;
+    <a href="ntqpoint.html">TQPoint</a> m_pos;
     ElementVector *m_elements;
 };
 

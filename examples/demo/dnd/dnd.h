@@ -1,5 +1,5 @@
-#include <qpixmap.h>
-#include <qmap.h>
+#include <ntqpixmap.h>
+#include <ntqmap.h>
 #include "dndbase.h"
 
 #ifndef DNDDEMO_H

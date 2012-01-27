@@ -38,19 +38,19 @@
 **
 **********************************************************************/
 
-#include "qcleanuphandler.h"
-#include "qlabel.h"
-#include "qlineedit.h"
-#include "qspinbox.h"
-#include "qcombobox.h"
+#include "ntqcleanuphandler.h"
+#include "ntqlabel.h"
+#include "ntqlineedit.h"
+#include "ntqspinbox.h"
+#include "ntqcombobox.h"
 
-#include "qeditorfactory.h"
-#include "qdatetimeedit.h"
+#include "ntqeditorfactory.h"
+#include "ntqdatetimeedit.h"
 
 #ifndef QT_NO_SQL_EDIT_WIDGETS
 
 /*!
-    \class TQEditorFactory qeditorfactory.h
+    \class TQEditorFactory ntqeditorfactory.h
     \brief The TQEditorFactory class is used to create editor widgets
     for TQVariant data types.
 

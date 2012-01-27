@@ -38,23 +38,23 @@
 **
 **********************************************************************/
 
-#include "qtabdialog.h"
+#include "ntqtabdialog.h"
 
 #ifndef QT_NO_TABDIALOG
 
-#include "qobjectlist.h"
-#include "qtabbar.h"
-#include "qtabwidget.h"
-#include "qpushbutton.h"
-#include "qpainter.h"
-#include "qpixmap.h"
-#include "qapplication.h"
-#include "qtabwidget.h"
-#include "qwidgetstack.h"
-#include "qlayout.h"
+#include "ntqobjectlist.h"
+#include "ntqtabbar.h"
+#include "ntqtabwidget.h"
+#include "ntqpushbutton.h"
+#include "ntqpainter.h"
+#include "ntqpixmap.h"
+#include "ntqapplication.h"
+#include "ntqtabwidget.h"
+#include "ntqwidgetstack.h"
+#include "ntqlayout.h"
 
 /*!
-  \class TQTabDialog qtabdialog.h
+  \class TQTabDialog ntqtabdialog.h
 
   \brief The TQTabDialog class provides a stack of tabbed widgets.
 

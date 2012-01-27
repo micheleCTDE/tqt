@@ -4,9 +4,9 @@
 **
 ****************************************************************/
 
-#include <qapplication.h>
-#include <qpushbutton.h>
-#include <qtranslator.h>
+#include <ntqapplication.h>
+#include <ntqpushbutton.h>
+#include <ntqtranslator.h>
 
 
 int main( int argc, char **argv )

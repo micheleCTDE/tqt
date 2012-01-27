@@ -1,8 +1,8 @@
 #include "canvastext.h"
 #include "chartform.h"
 
-#include <qbrush.h>
-#include <qcanvas.h>
+#include <ntqbrush.h>
+#include <ntqcanvas.h>
 
 #include <math.h> // sin, cos
 

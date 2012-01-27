@@ -7,14 +7,14 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qdialog.h>
-#include <qlabel.h>
-#include <qlayout.h>
-#include <qlineedit.h>
-#include <qsqldatabase.h>
-#include <qsqlcursor.h>
-#include <qsqlform.h>
+#include <ntqapplication.h>
+#include <ntqdialog.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
+#include <ntqlineedit.h>
+#include <ntqsqldatabase.h>
+#include <ntqsqlcursor.h>
+#include <ntqsqlform.h>
 #include "../connection.h"
 
 class FormDialog : public TQDialog

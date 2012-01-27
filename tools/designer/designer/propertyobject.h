@@ -1,9 +1,9 @@
 #ifndef PROPERTYOBJECT_H
 #define PROPERTYOBJECT_H
 
-#include <qobject.h>
-#include <qwidgetlist.h>
-#include <qcursor.h>
+#include <ntqobject.h>
+#include <ntqwidgetlist.h>
+#include <ntqcursor.h>
 
 class PropertyObject : public TQObject
 {

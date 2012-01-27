@@ -38,18 +38,18 @@
 **
 **********************************************************************/
 
-#include "qpalette.h"
+#include "ntqpalette.h"
 
 #ifndef QT_NO_PALETTE
-#include "qdatastream.h"
-#include "qcleanuphandler.h"
+#include "ntqdatastream.h"
+#include "ntqcleanuphandler.h"
 
 /*****************************************************************************
   TQColorGroup member functions
  *****************************************************************************/
 
 /*!
-    \class TQColorGroup qpalette.h
+    \class TQColorGroup ntqpalette.h
     \brief The TQColorGroup class contains a group of widget colors.
 
     \ingroup appearance
@@ -513,7 +513,7 @@ bool TQColorGroup::operator==( const TQColorGroup &g ) const
  *****************************************************************************/
 
 /*!
-    \class TQPalette qpalette.h
+    \class TQPalette ntqpalette.h
 
     \brief The TQPalette class contains color groups for each widget state.
 

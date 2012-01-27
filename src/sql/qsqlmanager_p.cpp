@@ -42,14 +42,14 @@
 
 #ifndef QT_NO_SQL
 
-#include "qapplication.h"
-#include "qwidget.h"
-#include "qsqlcursor.h"
-#include "qsqlform.h"
-#include "qsqldriver.h"
-#include "qstring.h"
-#include "qmessagebox.h"
-#include "qbitarray.h"
+#include "ntqapplication.h"
+#include "ntqwidget.h"
+#include "ntqsqlcursor.h"
+#include "ntqsqlform.h"
+#include "ntqsqldriver.h"
+#include "ntqstring.h"
+#include "ntqmessagebox.h"
+#include "ntqbitarray.h"
 
 //#define QT_DEBUG_DATAMANAGER
 

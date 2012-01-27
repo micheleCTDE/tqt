@@ -42,9 +42,9 @@
 
 #include "qsimpleinputcontext.h"
 
-#include <qnamespace.h>
-#include <qevent.h>
-#include <qglobal.h>
+#include <ntqnamespace.h>
+#include <ntqevent.h>
+#include <ntqglobal.h>
 #include <algorithm>
 
 static const int ignoreKeys[] = {

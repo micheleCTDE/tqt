@@ -33,11 +33,11 @@
 **********************************************************************/
 
 #include "languageinterfaceimpl.h"
-#include <qobject.h>
+#include <ntqobject.h>
 #include <designerinterface.h>
-#include <qfile.h>
+#include <ntqfile.h>
 #include "yyreg.h"
-#include <qmetaobject.h>
+#include <ntqmetaobject.h>
 
 LanguageInterfaceImpl::LanguageInterfaceImpl( TQUnknownInterface *outer )
     : parent( outer ), ref( 0 )

@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qpointarray.h"
-#include "qrect.h"
-#include "qdatastream.h"
-#include "qwmatrix.h"
+#include "ntqpointarray.h"
+#include "ntqrect.h"
+#include "ntqdatastream.h"
+#include "ntqwmatrix.h"
 #include <stdarg.h>
 
 const double Q_PI = 3.14159265358979323846;   // pi // one more useful comment
 
 
 /*!
-    \class TQPointArray qpointarray.h
+    \class TQPointArray ntqpointarray.h
     \brief The TQPointArray class provides an array of points.
 
     \ingroup images

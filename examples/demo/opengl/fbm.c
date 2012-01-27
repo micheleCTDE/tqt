@@ -10,7 +10,7 @@
 ******************************************************************/
 
 #if defined (_MSC_VER)
-#include <qglobal.h>
+#include <ntqglobal.h>
 #endif
 
 #include <time.h>

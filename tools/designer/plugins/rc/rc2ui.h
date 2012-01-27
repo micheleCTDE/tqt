@@ -35,9 +35,9 @@
 #ifndef RC2UI_H
 #define RC2UI_H
 
-#include <qtextstream.h>
-#include <qfile.h>
-#include <qstringlist.h>
+#include <ntqtextstream.h>
+#include <ntqfile.h>
+#include <ntqstringlist.h>
 
 class RC2UI
 {

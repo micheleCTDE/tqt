@@ -1,5 +1,5 @@
-#include <qstyleplugin.h>
-#include <qwindowsstyle.h>
+#include <ntqstyleplugin.h>
+#include <ntqwindowsstyle.h>
 
 class WindowsStyle : public TQStylePlugin
 {

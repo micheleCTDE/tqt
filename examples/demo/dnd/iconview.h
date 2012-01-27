@@ -1,5 +1,5 @@
-#include <qiconview.h>
-#include <qstring.h>
+#include <ntqiconview.h>
+#include <ntqstring.h>
 
 #include "dnd.h"
 

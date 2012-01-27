@@ -33,12 +33,12 @@
 
 #include "proparser.h"
 
-#include <qdir.h>
-#include <qfile.h>
-#include <qfileinfo.h>
-#include <qregexp.h>
-#include <qstringlist.h>
-#include <qtextstream.h>
+#include <ntqdir.h>
+#include <ntqfile.h>
+#include <ntqfileinfo.h>
+#include <ntqregexp.h>
+#include <ntqstringlist.h>
+#include <ntqtextstream.h>
 
 #ifdef Q_OS_UNIX
 #include <unistd.h>

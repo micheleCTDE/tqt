@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qsimplerichtext.h"
+#include "ntqsimplerichtext.h"
 
 #ifndef QT_NO_RICHTEXT
 #include "qrichtext_p.h"
-#include "qapplication.h"
+#include "ntqapplication.h"
 
 class TQSimpleRichTextData
 {
@@ -76,7 +76,7 @@ void TQSimpleRichTextData::adjustSize(TQPainter *p) {
 }
 
 /*!
-    \class TQSimpleRichText qsimplerichtext.h
+    \class TQSimpleRichText ntqsimplerichtext.h
     \brief The TQSimpleRichText class provides a small displayable piece of rich text.
 
     \ingroup text

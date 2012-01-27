@@ -1,6 +1,6 @@
 #include "vcr.h"
-#include <qpushbutton.h>
-#include <qlayout.h>
+#include <ntqpushbutton.h>
+#include <ntqlayout.h>
 
 static const char * rewind_xpm[] = {
 "16 16 3 1",

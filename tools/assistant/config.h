@@ -36,10 +36,10 @@
 
 #include "profile.h"
 
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qpixmap.h>
-#include <qmap.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqpixmap.h>
+#include <ntqmap.h>
 
 class Profile;
 

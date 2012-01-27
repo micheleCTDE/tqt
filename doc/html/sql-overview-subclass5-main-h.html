@@ -42,21 +42,21 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">qapplication.h</a>&gt;
-#include &lt;<a href="qdatetime-h.html">qdatetime.h</a>&gt;
-#include &lt;<a href="qsqldatabase-h.html">qsqldatabase.h</a>&gt;
-#include &lt;<a href="qsqlcursor-h.html">qsqlcursor.h</a>&gt;
+#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="qdatetime-h.html">ntqdatetime.h</a>&gt;
+#include &lt;<a href="qsqldatabase-h.html">ntqsqldatabase.h</a>&gt;
+#include &lt;<a href="qsqlcursor-h.html">ntqsqlcursor.h</a>&gt;
 #include "../connection.h"
 
 class TQSqlRecord;
 
-class InvoiceItemCursor : public <a href="qsqlcursor.html">TQSqlCursor</a>
+class InvoiceItemCursor : public <a href="ntqsqlcursor.html">TQSqlCursor</a>
 {
     public:
         InvoiceItemCursor();
-        <a href="qsqlrecord.html">TQSqlRecord</a> *primeInsert();
+        <a href="ntqsqlrecord.html">TQSqlRecord</a> *primeInsert();
     protected:
-        <a href="qvariant.html">TQVariant</a> calculateField( const <a href="qstring.html">TQString</a> &amp; name );
+        <a href="ntqvariant.html">TQVariant</a> calculateField( const <a href="ntqstring.html">TQString</a> &amp; name );
 };
 </pre><!-- eof -->
 <p><address><hr><div align=center>

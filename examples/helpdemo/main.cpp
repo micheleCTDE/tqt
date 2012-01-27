@@ -1,4 +1,4 @@
-#include <qapplication.h>
+#include <ntqapplication.h>
 #include "helpdemo.h"
 
 int main( int argc, char ** argv )

@@ -31,13 +31,13 @@
 **
 **********************************************************************/
 
-#include "qassistantclient.h"
+#include "ntqassistantclient.h"
 
-#include <qsocket.h>
-#include <qtextstream.h>
-#include <qprocess.h>
-#include <qtimer.h>
-#include <qfileinfo.h>
+#include <ntqsocket.h>
+#include <ntqtextstream.h>
+#include <ntqprocess.h>
+#include <ntqtimer.h>
+#include <ntqfileinfo.h>
 
 class TQAssistantClientPrivate
 {

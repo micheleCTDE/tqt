@@ -34,7 +34,7 @@
 #ifndef CONNECTIONTABLE_H
 #define CONNECTIONTABLE_H
 
-#include <qtable.h>
+#include <ntqtable.h>
 
 class ConnectionTable : public TQTable
 {

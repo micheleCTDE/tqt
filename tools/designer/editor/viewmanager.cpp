@@ -34,12 +34,12 @@
 #include "viewmanager.h"
 #include "editor.h"
 #include "markerwidget.h"
-#include <qlayout.h>
+#include <ntqlayout.h>
 #include <private/qrichtext_p.h>
 #include "paragdata.h"
-#include <qobjectlist.h>
-#include <qlabel.h>
-#include <qtimer.h>
+#include <ntqobjectlist.h>
+#include <ntqlabel.h>
+#include <ntqtimer.h>
 
 ViewManager::ViewManager( TQWidget *parent, const char *name )
     : TQWidget( parent, name ), curView( 0 )

@@ -6,7 +6,7 @@
 ** a constructor, and a destroy() slot in place of a destructor.
 *****************************************************************************/
 
-#include <qsqldatabase.h>
+#include <ntqsqldatabase.h>
 
 void ConnectDialog::init()
 {

@@ -10,7 +10,7 @@
 #ifndef MAINWIN_H
 #define MAINWIN_H
 
-#include <qmainwindow.h>
+#include <ntqmainwindow.h>
 
 class TQtFileIconView;
 class DirectoryView;

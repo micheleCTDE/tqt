@@ -4,13 +4,13 @@ TARGET	 = qcompactstyle
 CONFIG  += qt warn_off release plugin
 DESTDIR	 = ../../../styles
 
-HEADERS		= ../../../../include/qcompactstyle.h
+HEADERS		= ../../../../include/ntqcompactstyle.h
 
 SOURCES		= main.cpp \
 		  ../../../../src/styles/qcompactstyle.cpp
 
 !contains(styles, windows) {
-	HEADERS += ../../../../include/qwindowsstyle.h
+	HEADERS += ../../../../include/ntqwindowsstyle.h
 	SOURCES += ../../../../src/styles/qwindowsstyle.cpp
 }
 

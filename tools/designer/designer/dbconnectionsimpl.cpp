@@ -32,18 +32,18 @@
 **********************************************************************/
 
 #include "dbconnectionsimpl.h"
-#include <qptrlist.h>
-#include <qgroupbox.h>
-#include <qlayout.h>
+#include <ntqptrlist.h>
+#include <ntqgroupbox.h>
+#include <ntqlayout.h>
 #include "project.h"
-#include <qlistbox.h>
-#include <qcombobox.h>
-#include <qspinbox.h>
-#include <qlineedit.h>
-#include <qpushbutton.h>
-#include <qsqldatabase.h>
-#include <qmessagebox.h>
-#include <qapplication.h>
+#include <ntqlistbox.h>
+#include <ntqcombobox.h>
+#include <ntqspinbox.h>
+#include <ntqlineedit.h>
+#include <ntqpushbutton.h>
+#include <ntqsqldatabase.h>
+#include <ntqmessagebox.h>
+#include <ntqapplication.h>
 #include "mainwindow.h"
 #include "asciivalidator.h"
 

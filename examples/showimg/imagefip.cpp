@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "imagefip.h"
-#include <qimage.h>
+#include <ntqimage.h>
 
 /* XPM */
 static const char *image_xpm[] = {

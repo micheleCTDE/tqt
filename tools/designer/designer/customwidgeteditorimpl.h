@@ -37,8 +37,8 @@
 #include "customwidgeteditor.h"
 #include "metadatabase.h"
 
-#include <qmap.h>
-#include <qobjectlist.h>
+#include <ntqmap.h>
+#include <ntqobjectlist.h>
 
 class TQTimer;
 class TQListBoxItem;

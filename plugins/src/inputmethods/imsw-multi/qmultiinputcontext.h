@@ -45,11 +45,11 @@
 
 #ifndef QT_NO_IM
 
-#include <qnamespace.h>
-#include <qwidget.h>
-#include <qinputcontext.h>
-#include <qguardedptr.h>
-#include <qintdict.h>
+#include <ntqnamespace.h>
+#include <ntqwidget.h>
+#include <ntqinputcontext.h>
+#include <ntqguardedptr.h>
+#include <ntqintdict.h>
 
 class TQPopupMenu;
 

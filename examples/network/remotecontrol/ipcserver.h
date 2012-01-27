@@ -1,7 +1,7 @@
 #ifndef IPCSERVER_H
 #define IPCSERVER_H
 
-#include <qserversocket.h>
+#include <ntqserversocket.h>
 
 class IpcServer : public TQServerSocket
 {

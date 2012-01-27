@@ -38,12 +38,12 @@
 **
 **********************************************************************/
 
-#include "qpoint.h"
-#include "qdatastream.h"
+#include "ntqpoint.h"
+#include "ntqdatastream.h"
 
 
 /*!
-    \class TQPoint qpoint.h
+    \class TQPoint ntqpoint.h
     \brief The TQPoint class defines a point in the plane.
 
     \ingroup images

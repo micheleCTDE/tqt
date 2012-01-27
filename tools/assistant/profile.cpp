@@ -31,11 +31,11 @@
 **
 **********************************************************************/
 #include "profile.h"
-#include <qxml.h>
-#include <qtextcodec.h>
-#include <qfileinfo.h>
-#include <qregexp.h>
-#include <qdir.h>
+#include <ntqxml.h>
+#include <ntqtextcodec.h>
+#include <ntqfileinfo.h>
+#include <ntqregexp.h>
+#include <ntqdir.h>
 
 #define QT_TITLE "TQt Reference Documentation"
 #define DESIGNER_TITLE "TQt Designer Manual"

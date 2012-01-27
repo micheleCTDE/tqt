@@ -42,7 +42,7 @@
  *****************************************************************************/
 
 /*!
-    \class QIntCache qintcache.h
+    \class QIntCache ntqintcache.h
     \brief The QIntCache class is a template class that provides a cache based on long keys.
 
     \ingroup collection
@@ -282,7 +282,7 @@
  *****************************************************************************/
 
 /*!
-    \class QIntCacheIterator qcache.h
+    \class QIntCacheIterator ntqcache.h
     \brief The QIntCacheIterator class provides an iterator for QIntCache collections.
 
     \ingroup collection

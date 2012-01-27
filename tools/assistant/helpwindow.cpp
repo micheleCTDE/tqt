@@ -37,19 +37,19 @@
 #include "helpdialogimpl.h"
 #include "config.h"
 
-#include <qapplication.h>
-#include <qclipboard.h>
-#include <qurl.h>
-#include <qmessagebox.h>
-#include <qdir.h>
-#include <qfile.h>
-#include <qprocess.h>
-#include <qpopupmenu.h>
-#include <qaction.h>
-#include <qfileinfo.h>
-#include <qevent.h>
-#include <qtextstream.h>
-#include <qtextcodec.h>
+#include <ntqapplication.h>
+#include <ntqclipboard.h>
+#include <ntqurl.h>
+#include <ntqmessagebox.h>
+#include <ntqdir.h>
+#include <ntqfile.h>
+#include <ntqprocess.h>
+#include <ntqpopupmenu.h>
+#include <ntqaction.h>
+#include <ntqfileinfo.h>
+#include <ntqevent.h>
+#include <ntqtextstream.h>
+#include <ntqtextcodec.h>
 
 #if defined(Q_OS_WIN32)
 #include <windows.h>

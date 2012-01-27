@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "hello.h"
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 
 /*

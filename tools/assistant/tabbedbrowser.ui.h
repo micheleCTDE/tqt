@@ -7,12 +7,12 @@
 ** place of a destructor.
 *****************************************************************************/
 
-#include <qfileinfo.h>
-#include <qtoolbutton.h>
-#include <qpixmap.h>
-#include <qiconset.h>
-#include <qstyle.h>
-#include <qtimer.h>
+#include <ntqfileinfo.h>
+#include <ntqtoolbutton.h>
+#include <ntqpixmap.h>
+#include <ntqiconset.h>
+#include <ntqstyle.h>
+#include <ntqtimer.h>
 
 #include "config.h"
 

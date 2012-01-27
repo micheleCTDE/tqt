@@ -38,33 +38,33 @@
 **
 **********************************************************************/
 
-#include "qwindowdefs.h"
+#include "ntqwindowdefs.h"
 
 #ifndef QT_NO_FONTDIALOG
 
-#include "qfontdialog.h"
+#include "ntqfontdialog.h"
 
-#include "qlineedit.h"
-#include "qlistbox.h"
-#include "qpushbutton.h"
-#include "qcheckbox.h"
-#include "qcombobox.h"
-#include "qlayout.h"
-#include "qvgroupbox.h"
-#include "qhgroupbox.h"
-#include "qlabel.h"
-#include "qapplication.h"
-#include "qfontdatabase.h"
-#include "qstyle.h"
+#include "ntqlineedit.h"
+#include "ntqlistbox.h"
+#include "ntqpushbutton.h"
+#include "ntqcheckbox.h"
+#include "ntqcombobox.h"
+#include "ntqlayout.h"
+#include "ntqvgroupbox.h"
+#include "ntqhgroupbox.h"
+#include "ntqlabel.h"
+#include "ntqapplication.h"
+#include "ntqfontdatabase.h"
+#include "ntqstyle.h"
 #include <private/qfontdata_p.h>
-#include <qvalidator.h>
+#include <ntqvalidator.h>
 
 #ifdef Q_WS_X11
 #include "private/qtkdeintegration_x11_p.h"
 #endif
 
 /*!
-  \class TQFontDialog qfontdialog.h
+  \class TQFontDialog ntqfontdialog.h
   \ingroup dialogs
   \mainclass
   \brief The TQFontDialog class provides a dialog widget for selecting a font.
@@ -470,7 +470,7 @@ bool TQFontDialog::eventFilter( TQObject * o , TQEvent * e )
 #endif
 
 #ifdef SHOW_FONTS_IN_FAMILIES
-#include "qpainter.h"
+#include "ntqpainter.h"
 #include <sizeedit.h>
 
 class TQListBoxFontText : public TQListBoxText

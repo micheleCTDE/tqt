@@ -14,9 +14,9 @@
 //
 
 #include "sound.h"
-#include <qapplication.h>
-#include <qmessagebox.h>
-#include <qmenubar.h>
+#include <ntqapplication.h>
+#include <ntqmessagebox.h>
+#include <ntqmenubar.h>
 
 SoundPlayer::SoundPlayer() :
     TQMainWindow(),

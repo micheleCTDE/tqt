@@ -3,17 +3,17 @@
 #include "glgear.h"
 #include "gltexobj.h"
 
-#include <qworkspace.h>
-#include <qdialog.h>
-#include <qtoolbar.h>
-#include <qpopupmenu.h>
-#include <qmenubar.h>
-#include <qaction.h>
-#include <qprinter.h>
-#include <qpainter.h>
-#include <qcheckbox.h>
-#include <qvbox.h>
-#include <qimage.h>
+#include <ntqworkspace.h>
+#include <ntqdialog.h>
+#include <ntqtoolbar.h>
+#include <ntqpopupmenu.h>
+#include <ntqmenubar.h>
+#include <ntqaction.h>
+#include <ntqprinter.h>
+#include <ntqpainter.h>
+#include <ntqcheckbox.h>
+#include <ntqvbox.h>
+#include <ntqimage.h>
 #include "printpreview.h"
 
 

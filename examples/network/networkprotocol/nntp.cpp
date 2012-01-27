@@ -8,11 +8,11 @@
 *****************************************************************************/
 
 #include "nntp.h"
-#include <qurlinfo.h>
+#include <ntqurlinfo.h>
 #include <stdlib.h>
-#include <qurloperator.h>
-#include <qstringlist.h>
-#include <qregexp.h>
+#include <ntqurloperator.h>
+#include <ntqstringlist.h>
+#include <ntqregexp.h>
 
 Nntp::Nntp()
     : TQNetworkProtocol(), connectionReady( FALSE ),

@@ -38,16 +38,16 @@
 **
 **********************************************************************/
 
-#include "qrangecontrol.h"
+#include "ntqrangecontrol.h"
 #ifndef QT_NO_RANGECONTROL
-#include "qglobal.h"
+#include "ntqglobal.h"
 #include <limits.h>
 
 static bool sumOutOfRange(int current, int add);
 
 
 /*!
-    \class TQRangeControl qrangecontrol.h
+    \class TQRangeControl ntqrangecontrol.h
     \brief The TQRangeControl class provides an integer value within a range.
 
     \ingroup misc

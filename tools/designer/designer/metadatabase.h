@@ -34,15 +34,15 @@
 #ifndef METADATABASE_H
 #define METADATABASE_H
 
-#include <qvariant.h>
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qmap.h>
-#include <qptrlist.h>
-#include <qsizepolicy.h>
-#include <qsize.h>
-#include <qwidgetlist.h>
-#include <qcursor.h>
+#include <ntqvariant.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqmap.h>
+#include <ntqptrlist.h>
+#include <ntqsizepolicy.h>
+#include <ntqsize.h>
+#include <ntqwidgetlist.h>
+#include <ntqcursor.h>
 
 #include "pixmapchooser.h"
 #include "../interfaces/languageinterface.h"

@@ -40,8 +40,8 @@
 
 #include "qplatformdefs.h"
 #include <private/qlibrary_p.h>
-#include <qstringlist.h>
-#include <qfile.h>
+#include <ntqstringlist.h>
+#include <ntqfile.h>
 
 #ifndef QT_NO_LIBRARY
 
@@ -69,7 +69,7 @@ TQLibraryPrivate::TQLibraryPrivate( TQLibrary *lib )
 
 
 /*!
-    \class TQLibrary qlibrary.h
+    \class TQLibrary ntqlibrary.h
     \reentrant
     \brief The TQLibrary class provides a wrapper for handling shared libraries.
 

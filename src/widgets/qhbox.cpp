@@ -34,15 +34,15 @@
 **
 **********************************************************************/
 
-#include "qhbox.h"
+#include "ntqhbox.h"
 #ifndef QT_NO_HBOX
-#include "qlayout.h"
-#include "qapplication.h"
-#include "qobjectlist.h"
+#include "ntqlayout.h"
+#include "ntqapplication.h"
+#include "ntqobjectlist.h"
 
 
 /*!
-    \class TQHBox qhbox.h
+    \class TQHBox ntqhbox.h
     \brief The TQHBox widget provides horizontal geometry management
     for its child widgets.
 

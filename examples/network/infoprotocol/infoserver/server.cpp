@@ -7,11 +7,11 @@
 **
 *****************************************************************************/
 
-#include <qtextview.h>
-#include <qpushbutton.h>
-#include <qtextstream.h>
-#include <qapplication.h>
-#include <qmessagebox.h>
+#include <ntqtextview.h>
+#include <ntqpushbutton.h>
+#include <ntqtextstream.h>
+#include <ntqapplication.h>
+#include <ntqmessagebox.h>
 #include <stdlib.h>
 
 #include "server.h"

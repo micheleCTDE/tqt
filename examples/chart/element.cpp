@@ -1,7 +1,7 @@
 #include "element.h"
 
-#include <qstringlist.h>
-#include <qtextstream.h>
+#include <ntqstringlist.h>
+#include <ntqtextstream.h>
 
 const char FIELD_SEP = ':';
 const char PROPOINT_SEP = ';';

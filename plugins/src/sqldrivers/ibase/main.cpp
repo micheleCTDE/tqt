@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include <qsqldriverplugin.h>
+#include <ntqsqldriverplugin.h>
 #include "../../../../src/sql/drivers/ibase/qsql_ibase.h"
 
 class TQIBaseDriverPlugin : public TQSqlDriverPlugin

@@ -31,8 +31,8 @@
 **
 **********************************************************************/
 
-#include <qmenubar.h>
-#include <qpopupmenu.h>
+#include <ntqmenubar.h>
+#include <ntqpopupmenu.h>
 #include "designerappiface.h"
 #include "mainwindow.h"
 #include "project.h"
@@ -42,14 +42,14 @@
 #include "command.h"
 #include "outputwindow.h"
 #include "../shared/widgetdatabase.h"
-#include <qvariant.h>
-#include <qlistview.h>
-#include <qtextedit.h>
-#include <qstatusbar.h>
+#include <ntqvariant.h>
+#include <ntqlistview.h>
+#include <ntqtextedit.h>
+#include <ntqstatusbar.h>
 #include "pixmapcollection.h"
 #include "hierarchyview.h"
 #include <stdlib.h>
-#include <qmetaobject.h>
+#include <ntqmetaobject.h>
 #include "popupmenueditor.h"
 #include "menubareditor.h"
 

@@ -38,12 +38,12 @@
 **
 **********************************************************************/
 
-#include "qtextcodecplugin.h"
+#include "ntqtextcodecplugin.h"
 #ifndef QT_NO_TEXTCODECPLUGIN
 #include "qtextcodecinterface_p.h"
 
 /*!
-    \class TQTextCodecPlugin qtextcodecplugin.h
+    \class TQTextCodecPlugin ntqtextcodecplugin.h
     \brief The TQTextCodecPlugin class provides an abstract base for custom TQTextCodec plugins.
     \reentrant
     \ingroup plugins

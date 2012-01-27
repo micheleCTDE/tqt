@@ -38,9 +38,9 @@
 **
 **********************************************************************/
 
-#include "qsignalmapper.h"
+#include "ntqsignalmapper.h"
 #ifndef QT_NO_SIGNALMAPPER
-#include "qptrdict.h"
+#include "ntqptrdict.h"
 
 struct TQSignalMapperRec {
     TQSignalMapperRec()
@@ -67,7 +67,7 @@ public:
 };
 
 /*!
-    \class TQSignalMapper qsignalmapper.h
+    \class TQSignalMapper ntqsignalmapper.h
     \brief The TQSignalMapper class bundles signals from identifiable senders.
 
     \ingroup io

@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 void FindDialog::init()
 {

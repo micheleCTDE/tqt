@@ -38,10 +38,10 @@
 
 #include "projectgenerator.h"
 #include "option.h"
-#include <qdir.h>
-#include <qfile.h>
-#include <qfileinfo.h>
-#include <qregexp.h>
+#include <ntqdir.h>
+#include <ntqfile.h>
+#include <ntqfileinfo.h>
+#include <ntqregexp.h>
 
 TQString project_builtin_regx() //calculate the builtin regular expression..
 { 
@@ -274,7 +274,7 @@ ProjectGenerator::init()
 			if(!h_ext.isEmpty()) {
 			    if((*dep_it).left(1).lower() == "q") {
 				TQString qhdr = (*dep_it).lower();
-				if(file_no_path == "qthread.h")
+				if(file_no_path == "ntqthread.h")
 				    addConfig("thread");
 			    }
 			    for(TQStringList::Iterator cppit = Option::cpp_ext.begin();

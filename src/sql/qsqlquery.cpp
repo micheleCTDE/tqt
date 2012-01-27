@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qsqlquery.h"
+#include "ntqsqlquery.h"
 
 #ifndef QT_NO_SQL
 
 //#define QT_DEBUG_SQL
 
-#include "qsqlresult.h"
-#include "qsqldriver.h"
-#include "qsqldatabase.h"
-#include "qsql.h"
-#include "qregexp.h"
+#include "ntqsqlresult.h"
+#include "ntqsqldriver.h"
+#include "ntqsqldatabase.h"
+#include "ntqsql.h"
+#include "ntqregexp.h"
 #include "private/qsqlextension_p.h"
 
 
@@ -81,7 +81,7 @@ void TQSqlResultShared::slotResultDestroyed()
 }
 
 /*!
-    \class TQSqlQuery qsqlquery.h
+    \class TQSqlQuery ntqsqlquery.h
     \brief The TQSqlQuery class provides a means of executing and
     manipulating SQL statements.
 

@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qbuttongroup.h"
+#include "ntqbuttongroup.h"
 #ifndef QT_NO_BUTTONGROUP
-#include "qbutton.h"
-#include "qptrlist.h"
-#include "qapplication.h"
-#include "qradiobutton.h"
+#include "ntqbutton.h"
+#include "ntqptrlist.h"
+#include "ntqapplication.h"
+#include "ntqradiobutton.h"
 
 
 
 /*!
-    \class TQButtonGroup qbuttongroup.h
+    \class TQButtonGroup ntqbuttongroup.h
     \brief The TQButtonGroup widget organizes TQButton widgets in a group.
 
     \ingroup organizers

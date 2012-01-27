@@ -51,11 +51,11 @@
 //
 //
 
-#include <qglobal.h>
-#include <qvariant.h>
-#include <qptrvector.h>
-#include <qvaluevector.h>
-#include <qsqlresult.h>
+#include <ntqglobal.h>
+#include <ntqvariant.h>
+#include <ntqptrvector.h>
+#include <ntqvaluevector.h>
+#include <ntqsqlresult.h>
 
 #if !defined( QT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )
 #define TQM_EXPORT_SQL

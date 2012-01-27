@@ -38,13 +38,13 @@
 **
 **********************************************************************/
 
-#include "qframe.h"
+#include "ntqframe.h"
 #ifndef QT_NO_FRAME
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qframe.h"
-#include "qbitmap.h"
-#include "qstyle.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqframe.h"
+#include "ntqbitmap.h"
+#include "ntqstyle.h"
 
 /*!
     \class TQFrame

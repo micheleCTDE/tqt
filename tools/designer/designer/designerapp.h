@@ -36,7 +36,7 @@
 
 class TQSplashScreen;
 
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 class DesignerApplication : public TQApplication
 {

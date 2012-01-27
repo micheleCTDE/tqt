@@ -7,9 +7,9 @@
 **
 *****************************************************************************/
 
-#include <qtimer.h>
-#include <qpainter.h>
-#include <qapplication.h>
+#include <ntqtimer.h>
+#include <ntqpainter.h>
+#include <ntqapplication.h>
 #include <stdlib.h>				// defines rand() function
 
 #include "forever.h"

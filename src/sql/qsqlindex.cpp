@@ -38,14 +38,14 @@
 **
 **********************************************************************/
 
-#include "qsqlindex.h"
+#include "ntqsqlindex.h"
 
 #ifndef QT_NO_SQL
 
-#include "qsqlcursor.h"
+#include "ntqsqlcursor.h"
 
 /*!
-    \class TQSqlIndex qsqlindex.h
+    \class TQSqlIndex ntqsqlindex.h
     \brief The TQSqlIndex class provides functions to manipulate and
     describe TQSqlCursor and TQSqlDatabase indexes.
 

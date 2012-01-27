@@ -42,7 +42,7 @@
 // a.k.a. Junji Takagi, and is included in TQt with the author's permission,
 // and the grateful thanks of the Trolltech team.
 
-/*! \class TQEucJpCodec qeucjpcodec.h
+/*! \class TQEucJpCodec ntqeucjpcodec.h
     \reentrant
     \ingroup i18n
 
@@ -114,7 +114,7 @@
  * SUCH DAMAGE.
  */
 
-#include "qeucjpcodec.h"
+#include "ntqeucjpcodec.h"
 
 #ifndef QT_NO_BIG_CODECS
 

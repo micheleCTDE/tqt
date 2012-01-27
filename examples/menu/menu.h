@@ -10,9 +10,9 @@
 #ifndef MENU_H
 #define MENU_H
 
-#include <qwidget.h>
-#include <qmenubar.h>
-#include <qlabel.h>
+#include <ntqwidget.h>
+#include <ntqmenubar.h>
+#include <ntqlabel.h>
 
 
 class MenuExample : public TQWidget

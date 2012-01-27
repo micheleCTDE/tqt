@@ -10,9 +10,9 @@
 #ifndef VIEW_H
 #define VIEW_H
 
-#include <qvbox.h>
-#include <qcstring.h>
-#include <qurloperator.h>
+#include <ntqvbox.h>
+#include <ntqcstring.h>
+#include <ntqurloperator.h>
 
 class TQMultiLineEdit;
 

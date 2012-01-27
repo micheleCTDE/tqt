@@ -11,7 +11,7 @@
 *****************************************************************************/
 
 #include "rubberbandwidget.h"
-#include <qpainter.h>
+#include <ntqpainter.h>
 
 
 RubberbandWidget::RubberbandWidget( TQColor transparentColor, TQWidget *parent, 

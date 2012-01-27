@@ -36,15 +36,15 @@
 
 #include <domtool.h>
 
-#include <qcolor.h>
-#include <qcursor.h>
-#include <qdatetime.h>
-#include <qdom.h>
-#include <qfile.h>
-#include <qfont.h>
-#include <qobject.h>
-#include <qrect.h>
-#include <qsizepolicy.h>
+#include <ntqcolor.h>
+#include <ntqcursor.h>
+#include <ntqdatetime.h>
+#include <ntqdom.h>
+#include <ntqfile.h>
+#include <ntqfont.h>
+#include <ntqobject.h>
+#include <ntqrect.h>
+#include <ntqsizepolicy.h>
 
 /*
     The .uib file format is the binary counterpart of the .ui file

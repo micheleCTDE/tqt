@@ -38,19 +38,19 @@
 **
 **********************************************************************/
 
-#include "qlabel.h"
+#include "ntqlabel.h"
 #ifndef QT_NO_LABEL
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qaccel.h"
-#include "qmovie.h"
-#include "qimage.h"
-#include "qbitmap.h"
-#include "qpicture.h"
-#include "qapplication.h"
-#include "qsimplerichtext.h"
-#include "qstylesheet.h"
-#include "qstyle.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqaccel.h"
+#include "ntqmovie.h"
+#include "ntqimage.h"
+#include "ntqbitmap.h"
+#include "ntqpicture.h"
+#include "ntqapplication.h"
+#include "ntqsimplerichtext.h"
+#include "ntqstylesheet.h"
+#include "ntqstyle.h"
 
 class TQLabelPrivate
 {
@@ -67,7 +67,7 @@ public:
 
 
 /*!
-    \class TQLabel qlabel.h
+    \class TQLabel ntqlabel.h
     \brief The TQLabel widget provides a text or image display.
 
     \ingroup basic

@@ -38,15 +38,15 @@
 **
 **********************************************************************/
 
-#include "qheader.h"
+#include "ntqheader.h"
 #ifndef QT_NO_HEADER
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qpixmap.h"
-#include "qbitarray.h"
-#include "qptrvector.h"
-#include "qapplication.h"
-#include "qstyle.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqpixmap.h"
+#include "ntqbitarray.h"
+#include "ntqptrvector.h"
+#include "ntqapplication.h"
+#include "ntqstyle.h"
 
 class TQHeaderData
 {
@@ -136,7 +136,7 @@ public:
 
 
 /*!
-    \class TQHeader qheader.h
+    \class TQHeader ntqheader.h
     \brief The TQHeader class provides a header row or column, e.g. for
     tables and listviews.
 

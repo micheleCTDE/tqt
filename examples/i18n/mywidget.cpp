@@ -7,19 +7,19 @@
 **
 *****************************************************************************/
 
-#include <qbuttongroup.h>
-#include <qradiobutton.h>
-#include <qlabel.h>
-#include <qlistbox.h>
-#include <qcombobox.h>
-#include <qlabel.h>
-#include <qhbox.h>
-#include <qvbox.h>
-#include <qaccel.h>
-#include <qpopupmenu.h>
-#include <qmenubar.h>
-#include <qstatusbar.h>
-#include <qapplication.h>
+#include <ntqbuttongroup.h>
+#include <ntqradiobutton.h>
+#include <ntqlabel.h>
+#include <ntqlistbox.h>
+#include <ntqcombobox.h>
+#include <ntqlabel.h>
+#include <ntqhbox.h>
+#include <ntqvbox.h>
+#include <ntqaccel.h>
+#include <ntqpopupmenu.h>
+#include <ntqmenubar.h>
+#include <ntqstatusbar.h>
+#include <ntqapplication.h>
 
 #include "mywidget.h"
 

@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qglobal.h"
+#include "ntqglobal.h"
 #if defined(Q_CC_BOR)
 // needed for qsort() because of a std namespace problem on Borland
 #include "qplatformdefs.h"
 #endif
 
 #define	 TQGVECTOR_CPP
-#include "qgvector.h"
-#include "qglist.h"
-#include "qstring.h"
-#include "qdatastream.h"
+#include "ntqgvector.h"
+#include "ntqglist.h"
+#include "ntqstring.h"
+#include "ntqdatastream.h"
 #include <stdlib.h>
 
 #ifdef QT_THREAD_SUPPORT

@@ -38,13 +38,13 @@
 **
 **********************************************************************/
 
-#include "qlayout.h"
+#include "ntqlayout.h"
 
 #ifndef QT_NO_LAYOUT
-#include "qapplication.h"
+#include "ntqapplication.h"
 #include "qlayoutengine_p.h"
-#include "qmenubar.h"
-#include "qtoolbar.h"
+#include "ntqmenubar.h"
+#include "ntqtoolbar.h"
 
 static int menuBarHeightForWidth( TQMenuBar *menubar, int w )
 {

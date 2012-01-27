@@ -9,24 +9,24 @@
 
 #include "textedit.h"
 
-#include <qtextedit.h>
-#include <qaction.h>
-#include <qmenubar.h>
-#include <qpopupmenu.h>
-#include <qtoolbar.h>
-#include <qtabwidget.h>
-#include <qapplication.h>
-#include <qfontdatabase.h>
-#include <qcombobox.h>
-#include <qlineedit.h>
-#include <qfileinfo.h>
-#include <qfile.h>
-#include <qfiledialog.h>
-#include <qprinter.h>
-#include <qpaintdevicemetrics.h>
-#include <qsimplerichtext.h>
-#include <qcolordialog.h>
-#include <qpainter.h>
+#include <ntqtextedit.h>
+#include <ntqaction.h>
+#include <ntqmenubar.h>
+#include <ntqpopupmenu.h>
+#include <ntqtoolbar.h>
+#include <ntqtabwidget.h>
+#include <ntqapplication.h>
+#include <ntqfontdatabase.h>
+#include <ntqcombobox.h>
+#include <ntqlineedit.h>
+#include <ntqfileinfo.h>
+#include <ntqfile.h>
+#include <ntqfiledialog.h>
+#include <ntqprinter.h>
+#include <ntqpaintdevicemetrics.h>
+#include <ntqsimplerichtext.h>
+#include <ntqcolordialog.h>
+#include <ntqpainter.h>
 
 TextEdit::TextEdit( TQWidget *parent, const char *name )
     : TQMainWindow( parent, name, 0 )

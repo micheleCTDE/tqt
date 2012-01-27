@@ -1,15 +1,15 @@
 // Include TQt Netscape Plugin classes.
-#include "qnp.h"
+#include "ntqnp.h"
 
 // Include other TQt classes.
-#include <qpainter.h>
-#include <qtextstream.h>
-#include <qbuffer.h>
-#include <qpixmap.h>
-#include <qmenubar.h>
-#include <qpushbutton.h>
-#include <qptrlist.h>
-#include <qmessagebox.h>
+#include <ntqpainter.h>
+#include <ntqtextstream.h>
+#include <ntqbuffer.h>
+#include <ntqpixmap.h>
+#include <ntqmenubar.h>
+#include <ntqpushbutton.h>
+#include <ntqptrlist.h>
+#include <ntqmessagebox.h>
 
 // Include some C library functions.
 #include <math.h>

@@ -1,10 +1,10 @@
-#include <qtextcodecplugin.h>
-#include <qtextcodec.h>
-#include <qptrlist.h>
+#include <ntqtextcodecplugin.h>
+#include <ntqtextcodec.h>
+#include <ntqptrlist.h>
 
-#include <qeucjpcodec.h>
-#include <qjiscodec.h>
-#include <qsjiscodec.h>
+#include <ntqeucjpcodec.h>
+#include <ntqjiscodec.h>
+#include <ntqsjiscodec.h>
 #include <private/qfontcodecs_p.h>
 
 

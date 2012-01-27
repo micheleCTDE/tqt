@@ -46,22 +46,22 @@
 #include "menubareditor.h"
 #include "popupmenueditor.h"
 
-#include <qfeatures.h>
-#include <qwidget.h>
-#include <qmetaobject.h>
-#include <qapplication.h>
-#include <qlayout.h>
-#include <qmessagebox.h>
-#include <qlistbox.h>
-#include <qiconview.h>
-#include <qtextedit.h>
-#include <qptrstack.h>
-#include <qheader.h>
-#include <qsplitter.h>
+#include <ntqfeatures.h>
+#include <ntqwidget.h>
+#include <ntqmetaobject.h>
+#include <ntqapplication.h>
+#include <ntqlayout.h>
+#include <ntqmessagebox.h>
+#include <ntqlistbox.h>
+#include <ntqiconview.h>
+#include <ntqtextedit.h>
+#include <ntqptrstack.h>
+#include <ntqheader.h>
+#include <ntqsplitter.h>
 #ifndef QT_NO_TABLE
-#include <qtable.h>
+#include <ntqtable.h>
 #endif
-#include <qaction.h>
+#include <ntqaction.h>
 
 CommandHistory::CommandHistory( int s )
     : current( -1 ), steps( s ), savedAt( -1 )

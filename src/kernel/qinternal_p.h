@@ -53,11 +53,11 @@
 //
 //
 #ifndef QT_H
-#include "qnamespace.h"
-#include "qrect.h"
-#include "qptrlist.h"
-#include "qcstring.h"
-#include "qiodevice.h"
+#include "ntqnamespace.h"
+#include "ntqrect.h"
+#include "ntqptrlist.h"
+#include "ntqcstring.h"
+#include "ntqiodevice.h"
 #endif // QT_H
 
 class TQWidget;

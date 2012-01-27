@@ -35,10 +35,10 @@
 #ifndef DLG2UI_H
 #define DLG2UI_H
 
-#include <qdom.h>
-#include <qmap.h>
-#include <qstring.h>
-#include <qvariant.h>
+#include <ntqdom.h>
+#include <ntqmap.h>
+#include <ntqstring.h>
+#include <ntqvariant.h>
 
 typedef TQMap<TQString, TQString> AttributeMap;
 

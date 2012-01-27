@@ -10,7 +10,7 @@
 #ifndef CLIENT_H
 #define CLIENT_H
 
-#include <qurloperator.h>
+#include <ntqurloperator.h>
 
 #include "clientbase.h"
 

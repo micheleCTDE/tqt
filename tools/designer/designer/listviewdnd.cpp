@@ -32,11 +32,11 @@
 **********************************************************************/
 
 #include "listviewdnd.h"
-#include <qwidget.h>
-#include <qheader.h>
-#include <qpainter.h>
-#include <qdragobject.h>
-#include <qvaluelist.h>
+#include <ntqwidget.h>
+#include <ntqheader.h>
+#include <ntqpainter.h>
+#include <ntqdragobject.h>
+#include <ntqvaluelist.h>
 
 // The Dragobject Declaration ---------------------------------------
 class ListViewItemDrag : public TQStoredDrag

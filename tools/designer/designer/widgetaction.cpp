@@ -32,11 +32,11 @@
 **********************************************************************/
 
 #include "widgetaction.h"
-#include <qwidget.h>
-#include <qtoolbutton.h>
+#include <ntqwidget.h>
+#include <ntqtoolbutton.h>
 #include "mainwindow.h"
-#include <qstylefactory.h>
-#include <qstyle.h>
+#include <ntqstylefactory.h>
+#include <ntqstyle.h>
 
 static TQStyle *windowsStyle = 0;
 

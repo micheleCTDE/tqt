@@ -7,8 +7,8 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qwindowsstyle.h>
+#include <ntqapplication.h>
+#include <ntqwindowsstyle.h>
 #include "themes.h"
 
 #include "metal.h"

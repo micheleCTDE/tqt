@@ -10,7 +10,7 @@
 #ifndef RANGECONTROLS_H
 #define RANGECONTROLS_H
 
-#include <qvbox.h>
+#include <ntqvbox.h>
 
 class TQCheckBox;
 

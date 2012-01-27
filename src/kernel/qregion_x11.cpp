@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qregion.h"
-#include "qpointarray.h"
-#include "qbuffer.h"
-#include "qimage.h"
-#include "qbitmap.h"
+#include "ntqregion.h"
+#include "ntqpointarray.h"
+#include "ntqbuffer.h"
+#include "ntqimage.h"
+#include "ntqbitmap.h"
 #include "qt_x11_p.h"
 
 #include <stdlib.h>

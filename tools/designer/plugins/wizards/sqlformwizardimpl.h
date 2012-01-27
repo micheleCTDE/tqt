@@ -37,7 +37,7 @@
 #include "sqlformwizard.h"
 #include <templatewizardiface.h>
 #include <designerinterface.h>
-#include <qvaluelist.h>
+#include <ntqvaluelist.h>
 
 class SqlFormWizard : public SqlFormWizardBase
 {

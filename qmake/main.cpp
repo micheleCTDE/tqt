@@ -40,9 +40,9 @@
 #include "property.h"
 #include "option.h"
 #include "makefile.h"
-#include <qnamespace.h>
-#include <qregexp.h>
-#include <qdir.h>
+#include <ntqnamespace.h>
+#include <ntqregexp.h>
+#include <ntqdir.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <ctype.h>

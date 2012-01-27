@@ -4,7 +4,7 @@
 #ifndef TQKDEINTEGRATION_H
 #define TQKDEINTEGRATION_H
 
-#include <qstringlist.h>
+#include <ntqstringlist.h>
 
 class TQLibrary;
 class TQWidget;

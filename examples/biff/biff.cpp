@@ -8,9 +8,9 @@
 *****************************************************************************/
 
 #include "biff.h"
-#include <qstring.h>
-#include <qfileinfo.h>
-#include <qpainter.h>
+#include <ntqstring.h>
+#include <ntqfileinfo.h>
+#include <ntqpainter.h>
 
 #include <unistd.h>
 #include <stdlib.h>

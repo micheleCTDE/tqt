@@ -34,9 +34,9 @@
 #ifndef DOCUPARSER_H
 #define DOCUPARSER_H
 
-#include <qxml.h>
-#include <qptrlist.h>
-#include <qmap.h>
+#include <ntqxml.h>
+#include <ntqptrlist.h>
+#include <ntqmap.h>
 
 class Profile;
 

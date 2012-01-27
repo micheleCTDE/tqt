@@ -40,20 +40,20 @@
 
 #include "qplatformdefs.h"
 
-#include "qapplication.h"
+#include "ntqapplication.h"
 
 #ifndef QT_NO_DRAGANDDROP
 
-#include "qwidget.h"
-#include "qintdict.h"
-#include "qdatetime.h"
-#include "qdict.h"
-#include "qguardedptr.h"
-#include "qdragobject.h"
-#include "qobjectlist.h"
-#include "qcursor.h"
-#include "qbitmap.h"
-#include "qpainter.h"
+#include "ntqwidget.h"
+#include "ntqintdict.h"
+#include "ntqdatetime.h"
+#include "ntqdict.h"
+#include "ntqguardedptr.h"
+#include "ntqdragobject.h"
+#include "ntqobjectlist.h"
+#include "ntqcursor.h"
+#include "ntqbitmap.h"
+#include "ntqpainter.h"
 
 #include "qt_x11_p.h"
 
@@ -1484,7 +1484,7 @@ bool qt_xdnd_handle_badwindow()
 
 
 /*!
-    \class TQDragMoveEvent qevent.h
+    \class TQDragMoveEvent ntqevent.h
     \ingroup events
     \ingroup draganddrop
     \brief The TQDragMoveEvent class provides an event which is sent while a drag and drop is in progress.
@@ -1658,7 +1658,7 @@ bool qt_dnd_enable( TQWidget* w, bool on )
 
 
 /*!
-    \class TQDropEvent qevent.h
+    \class TQDropEvent ntqevent.h
     \ingroup events
     \ingroup draganddrop
 

@@ -39,9 +39,9 @@
 #ifndef __PROJECT_H__
 #define __PROJECT_H__
 
-#include <qstringlist.h>
-#include <qstring.h>
-#include <qmap.h>
+#include <ntqstringlist.h>
+#include <ntqstring.h>
+#include <ntqmap.h>
 
 class TQMakeProperty;
 

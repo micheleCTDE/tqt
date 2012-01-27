@@ -31,8 +31,8 @@
 **
 **********************************************************************/
 
-#include <qvbox.h>
-#include <qpainter.h>
+#include <ntqvbox.h>
+#include <ntqpainter.h>
 
 #include "previewframe.h"
 

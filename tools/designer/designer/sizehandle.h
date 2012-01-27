@@ -34,9 +34,9 @@
 #ifndef SIZEHANDLE_H
 #define SIZEHANDLE_H
 
-#include <qwidget.h>
-#include <qintdict.h>
-#include <qptrdict.h>
+#include <ntqwidget.h>
+#include <ntqintdict.h>
+#include <ntqptrdict.h>
 
 class TQMouseEvent;
 class FormWindow;

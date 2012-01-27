@@ -46,9 +46,9 @@ This tiny example shows a <a href="qvaluelistiterator.html">TQValueListIterator<
 **
 *****************************************************************************/
 
-#include &lt;<a href="qvaluelist-h.html">qvaluelist.h</a>&gt;
-#include &lt;<a href="qstring-h.html">qstring.h</a>&gt;
-#include &lt;<a href="qwindowdefs-h.html">qwindowdefs.h</a>&gt;
+#include &lt;<a href="qvaluelist-h.html">ntqvaluelist.h</a>&gt;
+#include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
+#include &lt;<a href="qwindowdefs-h.html">ntqwindowdefs.h</a>&gt;
 #include &lt;stdio.h&gt;
 
 
@@ -56,10 +56,10 @@ class Employee
 {
 public:
     Employee(): s(0) {}
-    Employee( const <a href="qstring.html">TQString</a>&amp; name, int salary )
+    Employee( const <a href="ntqstring.html">TQString</a>&amp; name, int salary )
         : n(name), s(salary) {}
 
-    <a href="qstring.html">TQString</a> name() const { return n; }
+    <a href="ntqstring.html">TQString</a> name() const { return n; }
 
     int salary() const { return s; }
     void setSalary( int salary ) { s = salary; }
@@ -68,7 +68,7 @@ public:
     Q_DUMMY_COMPARISON_OPERATOR( Employee )
 
 private:
-    <a href="qstring.html">TQString</a> n;
+    <a href="ntqstring.html">TQString</a> n;
     int s;
 };
 

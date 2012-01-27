@@ -39,8 +39,8 @@
 **********************************************************************/
 
 #define	 TQRECT_C
-#include "qrect.h"
-#include "qdatastream.h"
+#include "ntqrect.h"
+#include "ntqdatastream.h"
 
 /*!
     \class TQRect
@@ -54,7 +54,7 @@
     a bottom-right corner, but it is normally expressed as an
     upper-left corner and a size.
 
-    The coordinate type is TQCOORD (defined in \c qwindowdefs.h as \c
+    The coordinate type is TQCOORD (defined in \c ntqwindowdefs.h as \c
     int). The minimum value of TQCOORD is TQCOORD_MIN (-2147483648) and
     the maximum value is  TQCOORD_MAX (2147483647).
 

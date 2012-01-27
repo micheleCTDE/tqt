@@ -51,7 +51,7 @@ providing a grid of editable cells. QTable can also be subclassed in a
 straightforward way to provide very large sparse tables, e.g. one
 million by one million cells.
 
-\link qtable.html <img src="qtable.png" alt="Screenshot of QTable"> \endlink
+\link ntqtable.html <img src="qtable.png" alt="Screenshot of QTable"> \endlink
 
 The table module provides the following classes:
 \list

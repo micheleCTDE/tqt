@@ -36,7 +36,7 @@
 #define CPPCOMPLETION_H
 
 #include <completion.h>
-#include <qguardedptr.h>
+#include <ntqguardedptr.h>
 
 class CppEditorCompletion : public EditorCompletion
 {

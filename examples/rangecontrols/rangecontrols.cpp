@@ -9,13 +9,13 @@
 
 #include "rangecontrols.h"
 
-#include <qhbox.h>
-#include <qlcdnumber.h>
-#include <qspinbox.h>
-#include <qlabel.h>
-#include <qstring.h>
-#include <qslider.h>
-#include <qcheckbox.h>
+#include <ntqhbox.h>
+#include <ntqlcdnumber.h>
+#include <ntqspinbox.h>
+#include <ntqlabel.h>
+#include <ntqstring.h>
+#include <ntqslider.h>
+#include <ntqcheckbox.h>
 
 #include <limits.h>
 

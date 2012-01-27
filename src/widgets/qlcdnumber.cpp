@@ -38,14 +38,14 @@
 **
 **********************************************************************/
 
-#include "qlcdnumber.h"
+#include "ntqlcdnumber.h"
 #ifndef QT_NO_LCDNUMBER
-#include "qbitarray.h"
-#include "qpainter.h"
+#include "ntqbitarray.h"
+#include "ntqpainter.h"
 
 
 /*!
-    \class TQLCDNumber qlcdnumber.h
+    \class TQLCDNumber ntqlcdnumber.h
 
     \brief The TQLCDNumber widget displays a number with LCD-like digits.
 

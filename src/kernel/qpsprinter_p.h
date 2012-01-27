@@ -58,8 +58,8 @@
 
 
 #ifndef QT_H
-#include "qprinter.h"
-#include "qtextstream.h"
+#include "ntqprinter.h"
+#include "ntqtextstream.h"
 #endif // QT_H
 
 #ifndef QT_NO_PRINTER

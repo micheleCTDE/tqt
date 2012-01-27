@@ -3,8 +3,8 @@
 #include "maindialog.h"
 #include "ipcserver.h"
 
-#include <qsocket.h>
-#include <qlabel.h>
+#include <ntqsocket.h>
+#include <ntqlabel.h>
 
 static const Q_UINT16 ipcPort = 54923;
 

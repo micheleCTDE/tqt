@@ -7,9 +7,9 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qsqldatabase.h>
-#include <qsqlquery.h>
+#include <ntqapplication.h>
+#include <ntqsqldatabase.h>
+#include <ntqsqlquery.h>
 #include "../connection.h"
 
 bool createConnections();

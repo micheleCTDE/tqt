@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-/*! \class TQJpUnicodeConv qjpunicode.h
+/*! \class TQJpUnicodeConv ntqjpunicode.h
     \reentrant
     \ingroup i18n
 
@@ -82,9 +82,9 @@
   SUCH DAMAGE.
 */
 
-#include "qjpunicode.h"
+#include "ntqjpunicode.h"
 #ifndef QT_NO_BIG_CODECS
-#include "qcstring.h"
+#include "ntqcstring.h"
 #ifdef Q_OS_TEMP
 #include "qwinfunctions_wce.h"
 #endif

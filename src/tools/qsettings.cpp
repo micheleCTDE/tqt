@@ -52,16 +52,16 @@ static inline int qt_open( const char *pathname, int flags, mode_t mode )
 # undef truncate
 #endif
 
-#include "qsettings.h"
+#include "ntqsettings.h"
 
 #ifndef QT_NO_SETTINGS
 
-#include "qdir.h"
-#include "qfile.h"
-#include "qfileinfo.h"
-#include "qmap.h"
-#include "qtextstream.h"
-#include "qregexp.h"
+#include "ntqdir.h"
+#include "ntqfile.h"
+#include "ntqfileinfo.h"
+#include "ntqmap.h"
+#include "ntqtextstream.h"
+#include "ntqregexp.h"
 #include <private/qsettings_p.h>
 #ifndef NO_ERRNO_H
 #include <errno.h>
@@ -447,7 +447,7 @@ void TQSettingsHeading::parseLine(TQTextStream &stream)
 
 #ifdef Q_WS_WIN // for homedirpath reading from registry
 #include "qt_windows.h"
-#include "qlibrary.h"
+#include "ntqlibrary.h"
 
 #ifndef CSIDL_APPDATA
 #define CSIDL_APPDATA                   0x001a        // <user name>\Application Data

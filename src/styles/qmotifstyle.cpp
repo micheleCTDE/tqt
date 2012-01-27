@@ -38,29 +38,29 @@
 **
 **********************************************************************/
 
-#include "qmotifstyle.h"
+#include "ntqmotifstyle.h"
 
 #if !defined(QT_NO_STYLE_MOTIF) || defined(QT_PLUGIN)
 
-#include "qpopupmenu.h"
-#include "qapplication.h"
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qpixmap.h"
-#include "qpalette.h"
-#include "qwidget.h"
-#include "qpushbutton.h"
-#include "qscrollbar.h"
-#include "qtabbar.h"
-#include "qtabwidget.h"
-#include "qlistview.h"
-#include "qsplitter.h"
-#include "qslider.h"
-#include "qcombobox.h"
-#include "qdockwindow.h"
-#include "qdockarea.h"
-#include "qprogressbar.h"
-#include "qimage.h"
+#include "ntqpopupmenu.h"
+#include "ntqapplication.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqpixmap.h"
+#include "ntqpalette.h"
+#include "ntqwidget.h"
+#include "ntqpushbutton.h"
+#include "ntqscrollbar.h"
+#include "ntqtabbar.h"
+#include "ntqtabwidget.h"
+#include "ntqlistview.h"
+#include "ntqsplitter.h"
+#include "ntqslider.h"
+#include "ntqcombobox.h"
+#include "ntqdockwindow.h"
+#include "ntqdockarea.h"
+#include "ntqprogressbar.h"
+#include "ntqimage.h"
 #include <limits.h>
 
 
@@ -77,7 +77,7 @@ static const int motifCheckMarkSpace    = 12;
 
 
 /*!
-    \class TQMotifStyle qmotifstyle.h
+    \class TQMotifStyle ntqmotifstyle.h
     \brief The TQMotifStyle class provides Motif look and feel.
 
     \ingroup appearance

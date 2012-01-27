@@ -1,7 +1,7 @@
-#include <qapplication.h>
-#include <qmainwindow.h>
-#include <qtoolbar.h>
-#include <qaction.h>
+#include <ntqapplication.h>
+#include <ntqmainwindow.h>
+#include <ntqtoolbar.h>
+#include <ntqaction.h>
 
 #include "labelonoff.xpm"
 

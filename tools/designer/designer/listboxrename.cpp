@@ -31,9 +31,9 @@
 **
 **********************************************************************/
 
-#include <qheader.h>
-#include <qlineedit.h>
-#include <qtimer.h>
+#include <ntqheader.h>
+#include <ntqlineedit.h>
+#include <ntqtimer.h>
 #include "listboxrename.h"
 
 class EditableListBoxItem : public TQListBoxItem

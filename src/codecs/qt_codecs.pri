@@ -5,21 +5,21 @@ tools {
 	CODECS_P		= codecs
 	HEADERS += \
 #$$CODECS_H/qasmocodec.h \
-		$$CODECS_H/qbig5codec.h \
-		  $$CODECS_H/qeucjpcodec.h \
-		  $$CODECS_H/qeuckrcodec.h \
+		$$CODECS_H/ntqbig5codec.h \
+		  $$CODECS_H/ntqeucjpcodec.h \
+		  $$CODECS_H/ntqeuckrcodec.h \
 		  $$CODECS_P/qisciicodec_p.h \
-		  $$CODECS_H/qgb18030codec.h \
-		  $$CODECS_H/qjiscodec.h \
-		  $$CODECS_H/qjpunicode.h \
-		  $$CODECS_H/qrtlcodec.h \
-		  $$CODECS_H/qsjiscodec.h \
-		  $$CODECS_H/qtextcodec.h \
-		  $$CODECS_H/qtsciicodec.h \
-		  $$CODECS_H/qutfcodec.h \
+		  $$CODECS_H/ntqgb18030codec.h \
+		  $$CODECS_H/ntqjiscodec.h \
+		  $$CODECS_H/ntqjpunicode.h \
+		  $$CODECS_H/ntqrtlcodec.h \
+		  $$CODECS_H/ntqsjiscodec.h \
+		  $$CODECS_H/ntqtextcodec.h \
+		  $$CODECS_H/ntqtsciicodec.h \
+		  $$CODECS_H/ntqutfcodec.h \
 		  $$CODECS_P/qtextcodecinterface_p.h \
-		  $$CODECS_H/qtextcodecfactory.h \
-		  $$CODECS_H/qtextcodecplugin.h
+		  $$CODECS_H/ntqtextcodecfactory.h \
+		  $$CODECS_H/ntqtextcodecplugin.h
 
 	SOURCES += \
 #$$CODECS_CPP/qasmocodec.cpp \

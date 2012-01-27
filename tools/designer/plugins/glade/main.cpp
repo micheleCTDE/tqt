@@ -33,7 +33,7 @@
 **********************************************************************/
 
 #include <filterinterface.h>
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 #include "glade2ui.h"
 

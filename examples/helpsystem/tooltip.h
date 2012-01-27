@@ -10,7 +10,7 @@
 #ifndef TOOLTIP_H
 #define TOOLTIP_H
 
-#include <qtooltip.h>
+#include <ntqtooltip.h>
 
 
 class TQTable;

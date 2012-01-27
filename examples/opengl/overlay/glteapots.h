@@ -17,7 +17,7 @@
 #ifndef GLBOX_H
 #define GLBOX_H
 
-#include <qgl.h>
+#include <ntqgl.h>
 
 
 class GLTeapots : public TQGLWidget

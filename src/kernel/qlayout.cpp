@@ -38,14 +38,14 @@
 **
 **********************************************************************/
 
-#include "qlayout.h"
+#include "ntqlayout.h"
 
 #ifndef QT_NO_LAYOUT
 
-#include "qapplication.h"
-#include "qwidget.h"
-#include "qptrlist.h"
-#include "qsizepolicy.h"
+#include "ntqapplication.h"
+#include "ntqwidget.h"
+#include "ntqptrlist.h"
+#include "ntqsizepolicy.h"
 
 #include "qlayoutengine_p.h"
 

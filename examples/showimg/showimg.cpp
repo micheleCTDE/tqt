@@ -9,14 +9,14 @@
 
 #include "showimg.h"
 #include "imagetexteditor.h"
-#include <qmenubar.h>
-#include <qfiledialog.h>
-#include <qmessagebox.h>
-#include <qpopupmenu.h>
-#include <qlabel.h>
-#include <qpainter.h>
-#include <qapplication.h>
-#include <qclipboard.h>
+#include <ntqmenubar.h>
+#include <ntqfiledialog.h>
+#include <ntqmessagebox.h>
+#include <ntqpopupmenu.h>
+#include <ntqlabel.h>
+#include <ntqpainter.h>
+#include <ntqapplication.h>
+#include <ntqclipboard.h>
 
 
 /*

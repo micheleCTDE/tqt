@@ -2,72 +2,72 @@
 
 tools {
 	TOOLS_P		= tools
-	HEADERS +=  $$TOOLS_H/qmemarray.h \
-		  $$TOOLS_H/qasciicache.h \
-		  $$TOOLS_H/qasciidict.h \
-		  $$TOOLS_H/qbitarray.h \
-		  $$TOOLS_H/qbuffer.h \
-		  $$TOOLS_H/qcache.h \
-		  $$TOOLS_H/qcleanuphandler.h \
+	HEADERS +=  $$TOOLS_H/ntqmemarray.h \
+		  $$TOOLS_H/ntqasciicache.h \
+		  $$TOOLS_H/ntqasciidict.h \
+		  $$TOOLS_H/ntqbitarray.h \
+		  $$TOOLS_H/ntqbuffer.h \
+		  $$TOOLS_H/ntqcache.h \
+		  $$TOOLS_H/ntqcleanuphandler.h \
 		  $$TOOLS_P/qcomponentfactory_p.h \
 		  $$TOOLS_P/qcomlibrary_p.h \
-		  $$TOOLS_H/qcstring.h \
-		  $$TOOLS_H/qdatastream.h \
-		  $$TOOLS_H/qdatetime.h \
-		  $$TOOLS_H/qdeepcopy.h \
-		  $$TOOLS_H/qdict.h \
-		  $$TOOLS_H/qdir.h \
+		  $$TOOLS_H/ntqcstring.h \
+		  $$TOOLS_H/ntqdatastream.h \
+		  $$TOOLS_H/ntqdatetime.h \
+		  $$TOOLS_H/ntqdeepcopy.h \
+		  $$TOOLS_H/ntqdict.h \
+		  $$TOOLS_H/ntqdir.h \
 		  $$TOOLS_P/qdir_p.h \
-		  $$TOOLS_H/qfile.h \
+		  $$TOOLS_H/ntqfile.h \
 		  $$TOOLS_P/qfiledefs_p.h \
-		  $$TOOLS_H/qfileinfo.h \
-		  $$TOOLS_H/qgarray.h \
-		  $$TOOLS_H/qgcache.h \
-		  $$TOOLS_H/qgdict.h \
-		  $$TOOLS_H/qgeneric.h \
-		  $$TOOLS_H/qglist.h \
-		  $$TOOLS_H/qglobal.h \
+		  $$TOOLS_H/ntqfileinfo.h \
+		  $$TOOLS_H/ntqgarray.h \
+		  $$TOOLS_H/ntqgcache.h \
+		  $$TOOLS_H/ntqgdict.h \
+		  $$TOOLS_H/ntqgeneric.h \
+		  $$TOOLS_H/ntqglist.h \
+		  $$TOOLS_H/ntqglobal.h \
 		  $$TOOLS_P/qgpluginmanager_p.h \
-		  $$TOOLS_H/qgvector.h \
-		  $$TOOLS_H/qintcache.h \
-		  $$TOOLS_H/qintdict.h \
-		  $$TOOLS_H/qiodevice.h \
-		  $$TOOLS_H/qlibrary.h \
+		  $$TOOLS_H/ntqgvector.h \
+		  $$TOOLS_H/ntqintcache.h \
+		  $$TOOLS_H/ntqintdict.h \
+		  $$TOOLS_H/ntqiodevice.h \
+		  $$TOOLS_H/ntqlibrary.h \
 		  $$TOOLS_P/qlibrary_p.h \
-		  $$TOOLS_H/qlocale.h \
+		  $$TOOLS_H/ntqlocale.h \
 		  $$TOOLS_P/qlocale_p.h \
-		  $$TOOLS_H/qptrlist.h \
-		  $$TOOLS_H/qmap.h \
-		  $$TOOLS_H/qmutex.h \
+		  $$TOOLS_H/ntqptrlist.h \
+		  $$TOOLS_H/ntqmap.h \
+		  $$TOOLS_H/ntqmutex.h \
 		  $$TOOLS_P/qmutex_p.h \
 		  $$TOOLS_P/qmutexpool_p.h \
 		  $$TOOLS_P/qpluginmanager_p.h \
-		  $$TOOLS_H/qptrcollection.h \
-		  $$TOOLS_H/qptrdict.h \
-		  $$TOOLS_H/qptrqueue.h \
-		  $$TOOLS_H/qregexp.h \
-		  $$TOOLS_H/qsemaphore.h \
-		  $$TOOLS_H/qsettings.h \
+		  $$TOOLS_H/ntqptrcollection.h \
+		  $$TOOLS_H/ntqptrdict.h \
+		  $$TOOLS_H/ntqptrqueue.h \
+		  $$TOOLS_H/ntqregexp.h \
+		  $$TOOLS_H/ntqsemaphore.h \
+		  $$TOOLS_H/ntqsettings.h \
 		  $$TOOLS_P/qsettings_p.h \
-		  $$TOOLS_H/qshared.h \
-		  $$TOOLS_H/qsortedlist.h \
-		  $$TOOLS_H/qptrstack.h \
-		  $$TOOLS_H/qstring.h \
-		  $$TOOLS_H/qstringlist.h \
-		  $$TOOLS_H/qstrlist.h \
-		  $$TOOLS_H/qstrvec.h \
-		  $$TOOLS_H/qtextstream.h \
+		  $$TOOLS_H/ntqshared.h \
+		  $$TOOLS_H/ntqsortedlist.h \
+		  $$TOOLS_H/ntqptrstack.h \
+		  $$TOOLS_H/ntqstring.h \
+		  $$TOOLS_H/ntqstringlist.h \
+		  $$TOOLS_H/ntqstrlist.h \
+		  $$TOOLS_H/ntqstrvec.h \
+		  $$TOOLS_H/ntqtextstream.h \
 		  $$TOOLS_P/qthreadinstance_p.h \
-		  $$TOOLS_H/qthreadstorage.h\
+		  $$TOOLS_H/ntqthreadstorage.h\
 		  $$TOOLS_P/qunicodetables_p.h \
-		  $$TOOLS_H/qptrvector.h \
-	          $$TOOLS_H/qvaluelist.h \
-		  $$TOOLS_H/qvaluestack.h \
-		  $$TOOLS_H/qvaluevector.h \
-		  $$TOOLS_H/qwaitcondition.h \
+		  $$TOOLS_H/ntqptrvector.h \
+	          $$TOOLS_H/ntqvaluelist.h \
+		  $$TOOLS_H/ntqvaluestack.h \
+		  $$TOOLS_H/ntqvaluevector.h \
+		  $$TOOLS_H/ntqwaitcondition.h \
 		  $$TOOLS_P/qcom_p.h \
 		  $$TOOLS_P/qucom_p.h \
-		  $$TOOLS_H/quuid.h
+		  $$TOOLS_H/ntquuid.h
 
 	win32:SOURCES += $$TOOLS_CPP/qdir_win.cpp \
 	 	  $$TOOLS_CPP/qfile_win.cpp \

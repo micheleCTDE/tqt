@@ -9,22 +9,22 @@
 
 #include "frame.h"
 
-#include <qapplication.h>
-#include <qpopupmenu.h>
-#include <qmenubar.h>
-#include <qaccel.h>
-#include <qtoolbox.h>
-#include <qpainter.h>
-#include <qwidgetstack.h>
-#include <qstylefactory.h>
-#include <qaction.h>
-#include <qsignalmapper.h>
-#include <qdict.h>
-#include <qdir.h>
-#include <qtextcodec.h>
+#include <ntqapplication.h>
+#include <ntqpopupmenu.h>
+#include <ntqmenubar.h>
+#include <ntqaccel.h>
+#include <ntqtoolbox.h>
+#include <ntqpainter.h>
+#include <ntqwidgetstack.h>
+#include <ntqstylefactory.h>
+#include <ntqaction.h>
+#include <ntqsignalmapper.h>
+#include <ntqdict.h>
+#include <ntqdir.h>
+#include <ntqtextcodec.h>
 #include <stdlib.h>
-#include <qbuttongroup.h>
-#include <qtoolbutton.h>
+#include <ntqbuttongroup.h>
+#include <ntqtoolbutton.h>
 
 static TQTranslator *translator = 0;
 static TQTranslator *qt_translator = 0;

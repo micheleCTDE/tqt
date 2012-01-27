@@ -54,8 +54,8 @@
 #ifdef QT_THREAD_SUPPORT
 
 #ifndef QT_H
-#include "qmutex.h"
-#include "qmemarray.h"
+#include "ntqmutex.h"
+#include "ntqmemarray.h"
 #endif // QT_H
 
 class Q_EXPORT TQMutexPool

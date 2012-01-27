@@ -34,11 +34,11 @@
 #ifndef RESOURCE_H
 #define RESOURCE_H
 
-#include <qstring.h>
-#include <qtextstream.h>
-#include <qvariant.h>
-#include <qvaluelist.h>
-#include <qimage.h>
+#include <ntqstring.h>
+#include <ntqtextstream.h>
+#include <ntqvariant.h>
+#include <ntqvaluelist.h>
+#include <ntqimage.h>
 #include "actiondnd.h"
 
 #include "metadatabase.h"

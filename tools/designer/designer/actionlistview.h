@@ -34,7 +34,7 @@
 #ifndef ACTIONLISTVIEW_H
 #define ACTIONLISTVIEW_H
 
-#include <qlistview.h>
+#include <ntqlistview.h>
 #include "actiondnd.h"
 
 class ActionItem : public TQListViewItem

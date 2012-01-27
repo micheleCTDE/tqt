@@ -40,10 +40,10 @@
 #define TQGPLUGINMANAGER_P_H
 
 #ifndef QT_H
-#include "qdict.h"
-#include "qlibrary.h"
-#include "quuid.h"
-#include "qstringlist.h"
+#include "ntqdict.h"
+#include "ntqlibrary.h"
+#include "ntquuid.h"
+#include "ntqstringlist.h"
 #include "qcom_p.h"
 #endif // QT_H
 

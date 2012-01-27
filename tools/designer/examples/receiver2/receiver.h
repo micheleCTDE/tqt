@@ -1,5 +1,5 @@
-#include <qobject.h>
-#include <qdialog.h>
+#include <ntqobject.h>
+#include <ntqdialog.h>
 
 class Receiver : public TQObject
 {

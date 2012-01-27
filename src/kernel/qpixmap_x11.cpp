@@ -67,11 +67,11 @@
 #undef QT_MITSHM_XFORM
 #endif
 
-#include "qbitmap.h"
-#include "qpaintdevicemetrics.h"
-#include "qimage.h"
-#include "qwmatrix.h"
-#include "qapplication.h"
+#include "ntqbitmap.h"
+#include "ntqpaintdevicemetrics.h"
+#include "ntqimage.h"
+#include "ntqwmatrix.h"
+#include "ntqapplication.h"
 #include "qt_x11_p.h"
 
 #include <stdlib.h>

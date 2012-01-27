@@ -1,7 +1,7 @@
 #ifndef GLCONTROLWIDGET_H
 #define GLCONTROLWIDGET_H
 
-#include <qgl.h>
+#include <ntqgl.h>
 
 class GLControlWidget : public TQGLWidget
 {

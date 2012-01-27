@@ -35,23 +35,23 @@
 #include "docuparser.h"
 #include "config.h"
 
-#include <qapplication.h>
-#include <qpushbutton.h>
-#include <qcheckbox.h>
-#include <qcolordialog.h>
-#include <qdir.h>
-#include <qfiledialog.h>
-#include <qfileinfo.h>
-#include <qlineedit.h>
-#include <qlistbox.h>
-#include <qlistview.h>
-#include <qmessagebox.h>
-#include <qptrstack.h>
-#include <qsettings.h>
-#include <qtimer.h>
-#include <qtoolbutton.h>
-#include <qtabwidget.h>
-#include <qmap.h>
+#include <ntqapplication.h>
+#include <ntqpushbutton.h>
+#include <ntqcheckbox.h>
+#include <ntqcolordialog.h>
+#include <ntqdir.h>
+#include <ntqfiledialog.h>
+#include <ntqfileinfo.h>
+#include <ntqlineedit.h>
+#include <ntqlistbox.h>
+#include <ntqlistview.h>
+#include <ntqmessagebox.h>
+#include <ntqptrstack.h>
+#include <ntqsettings.h>
+#include <ntqtimer.h>
+#include <ntqtoolbutton.h>
+#include <ntqtabwidget.h>
+#include <ntqmap.h>
 
 
 SettingsDialog::SettingsDialog( TQWidget *parent, const char* name )

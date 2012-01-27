@@ -44,15 +44,15 @@
 #include "projectsettingsimpl.h"
 #include "sourcefile.h"
 
-#include <qiconview.h>
-#include <qlabel.h>
-#include <qfileinfo.h>
-#include <qdir.h>
-#include <qpushbutton.h>
+#include <ntqiconview.h>
+#include <ntqlabel.h>
+#include <ntqfileinfo.h>
+#include <ntqdir.h>
+#include <ntqpushbutton.h>
 #include <stdlib.h>
-#include <qcombobox.h>
-#include <qworkspace.h>
-#include <qmessagebox.h>
+#include <ntqcombobox.h>
+#include <ntqworkspace.h>
+#include <ntqmessagebox.h>
 
 static int forms = 0;
 

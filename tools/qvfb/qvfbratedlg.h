@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <qdialog.h>
+#include <ntqdialog.h>
 
 class TQLabel;
 class TQSlider;

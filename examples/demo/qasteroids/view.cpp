@@ -6,10 +6,10 @@
 
 #include <stdlib.h>
 #include <math.h>
-#include <qapplication.h>
-#include <qkeycode.h>
-#include <qaccel.h>
-#include <qmessagebox.h>
+#include <ntqapplication.h>
+#include <ntqkeycode.h>
+#include <ntqaccel.h>
+#include <ntqmessagebox.h>
 
 #include "view.h"
 

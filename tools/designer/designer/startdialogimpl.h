@@ -34,12 +34,12 @@
 #ifndef STARTDIALOGIMPL_H
 #define STARTDIALOGIMPL_H
 
-#include <qiconview.h>
-#include <qlistview.h>
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qfiledialog.h>
-#include <qmap.h>
+#include <ntqiconview.h>
+#include <ntqlistview.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqfiledialog.h>
+#include <ntqmap.h>
 
 #include "newformimpl.h"
 #include "startdialog.h"

@@ -34,7 +34,7 @@
 #ifndef WIDGETACTION_H
 #define WIDGETACTION_H
 
-#include <qaction.h>
+#include <ntqaction.h>
 
 class WidgetAction : public TQAction
 {

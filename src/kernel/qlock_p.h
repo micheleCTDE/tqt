@@ -52,7 +52,7 @@
 //
 
 #ifndef QT_H
-#include "qstring.h"
+#include "ntqstring.h"
 #endif // QT_H
 
 class TQLockData;

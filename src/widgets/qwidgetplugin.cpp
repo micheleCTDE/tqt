@@ -38,18 +38,18 @@
 **
 **********************************************************************/
 
-#include "qwidgetplugin.h"
+#include "ntqwidgetplugin.h"
 
 #ifndef QT_NO_WIDGETPLUGIN
 #include "qwidgetinterface_p.h"
-#include "qobjectcleanuphandler.h"
-#include "qwidget.h"
+#include "ntqobjectcleanuphandler.h"
+#include "ntqwidget.h"
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
-#include "qwidgetlist.h"
+#include "ntqwidgetlist.h"
 #endif
 
 /*!
-    \class TQWidgetPlugin qwidgetplugin.h
+    \class TQWidgetPlugin ntqwidgetplugin.h
     \brief The TQWidgetPlugin class provides an abstract base for custom TQWidget plugins.
 
     \ingroup plugins
@@ -440,7 +440,7 @@ bool TQWidgetPlugin::isContainer( const TQString & ) const
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
 
 /*!
-    \class TQWidgetContainerPlugin qwidgetplugin.h
+    \class TQWidgetContainerPlugin ntqwidgetplugin.h
     \brief The TQWidgetContainerPlugin class provides an abstract base
     for complex custom container TQWidget plugins.
 

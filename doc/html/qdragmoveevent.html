@@ -33,7 +33,7 @@ body { background: #ffffff; color: black; }
 
 <p>The TQDragMoveEvent class provides an event which is sent while a drag and drop is in progress.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qevent-h.html">qevent.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="qevent-h.html">ntqevent.h</a>&gt;</tt>
 <p>Inherits <a href="qdropevent.html">TQDropEvent</a>.
 <p>Inherited by <a href="qdragenterevent.html">TQDragEnterEvent</a>.
 <p><a href="qdragmoveevent-members.html">List of all member functions.</a>
@@ -50,7 +50,7 @@ body { background: #ffffff; color: black; }
 
 
 The TQDragMoveEvent class provides an event which is sent while a drag and drop is in progress.
-<p> When a widget <a href="qwidget.html#setAcceptDrops">accepts drop
+<p> When a widget <a href="ntqwidget.html#setAcceptDrops">accepts drop
     events</a>, it will receive this event repeatedly while the
 drag is within the widget's boundaries. The widget should examine
 the event to see what data it <a href="qdropevent.html#provides">provides</a>, and <a href="#accept">accept</a>() the drop if appropriate.
@@ -59,7 +59,7 @@ the event to see what data it <a href="qdropevent.html#provides">provides</a>, a
 <p>See also <a href="draganddrop.html">Drag And Drop Classes</a> and <a href="events.html">Event Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQDragMoveEvent"></a>TQDragMoveEvent::TQDragMoveEvent ( const&nbsp;<a href="qpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;pos, <a href="qevent.html#Type-enum">Type</a>&nbsp;type = DragMove )
+<h3 class=fn><a name="TQDragMoveEvent"></a>TQDragMoveEvent::TQDragMoveEvent ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;pos, <a href="ntqevent.html#Type-enum">Type</a>&nbsp;type = DragMove )
 </h3>
 
 <p> Creates a TQDragMoveEvent for which the mouse is at point <em>pos</em>,
@@ -67,28 +67,28 @@ and the event is of type <em>type</em>.
 <p> <b>Warning:</b> Do not create a TQDragMoveEvent yourself since these
 objects rely on TQt's internal state.
 
-<h3 class=fn>void <a name="accept"></a>TQDragMoveEvent::accept ( const&nbsp;<a href="qrect.html">TQRect</a>&nbsp;&amp;&nbsp;r )
+<h3 class=fn>void <a name="accept"></a>TQDragMoveEvent::accept ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r )
 </h3>
 
 <p> The same as <a href="#accept">accept</a>(), but also notifies that future moves will
 also be acceptable if they remain within the rectangle <em>r</em> on the
 widget: this can improve performance, but may also be ignored by
 the underlying system.
-<p> If the rectangle is <a href="qrect.html#isEmpty">empty</a>, then
+<p> If the rectangle is <a href="ntqrect.html#isEmpty">empty</a>, then
 drag move events will be sent continuously. This is useful if the
 source is scrolling in a timer event.
 
 <p>Examples: <a href="desktop-example.html#x1727">desktop/desktop.cpp</a> and <a href="dirview-example.html#x1668">dirview/dirview.cpp</a>.
-<h3 class=fn><a href="qrect.html">TQRect</a> <a name="answerRect"></a>TQDragMoveEvent::answerRect () const
+<h3 class=fn><a href="ntqrect.html">TQRect</a> <a name="answerRect"></a>TQDragMoveEvent::answerRect () const
 </h3>
 
 <p> Returns the rectangle for which the acceptance of the move event
 applies.
 
-<h3 class=fn>void <a name="ignore"></a>TQDragMoveEvent::ignore ( const&nbsp;<a href="qrect.html">TQRect</a>&nbsp;&amp;&nbsp;r )
+<h3 class=fn>void <a name="ignore"></a>TQDragMoveEvent::ignore ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r )
 </h3>
 
-<p> The opposite of <a href="#accept">accept</a>(const <a href="qrect.html">TQRect</a>&), i.e. says that moves within
+<p> The opposite of <a href="#accept">accept</a>(const <a href="ntqrect.html">TQRect</a>&), i.e. says that moves within
 rectangle <em>r</em> are not acceptable (will be ignored).
 
 <p>Example: <a href="dirview-example.html#x1669">dirview/dirview.cpp</a>.

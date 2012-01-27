@@ -38,19 +38,19 @@
 **
 **********************************************************************/
 
-#include "qsizegrip.h"
+#include "ntqsizegrip.h"
 
 #ifndef QT_NO_SIZEGRIP
 
-#include "qpainter.h"
-#include "qapplication.h"
-#include "qstyle.h"
+#include "ntqpainter.h"
+#include "ntqapplication.h"
+#include "ntqstyle.h"
 
 #if defined(Q_WS_X11)
 #include "qt_x11_p.h"
 extern Atom qt_sizegrip;			// defined in qapplication_x11.cpp
 #elif defined (Q_WS_WIN )
-#include "qobjectlist.h"
+#include "ntqobjectlist.h"
 #include "qt_windows.h"
 #elif defined(Q_WS_MAC)
 bool qt_mac_update_sizer(TQWidget *, int); //qwidget_mac.cpp
@@ -79,7 +79,7 @@ static TQWidget* qt_sizegrip_workspace( TQWidget* w )
 
 
 /*!
-    \class TQSizeGrip qsizegrip.h
+    \class TQSizeGrip ntqsizegrip.h
 
     \brief The TQSizeGrip class provides a corner-grip for resizing a top-level window.
 

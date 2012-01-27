@@ -36,14 +36,14 @@
 **
 **********************************************************************/
 
-#include "qinputcontext.h"
+#include "ntqinputcontext.h"
 
 #ifndef QT_NO_IM
 
 #include "qplatformdefs.h"
 
-#include "qapplication.h"
-#include "qwidget.h"
+#include "ntqapplication.h"
+#include "ntqwidget.h"
 
 #include "qt_x11_p.h"
 

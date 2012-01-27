@@ -40,7 +40,7 @@
 
 #include "qplatformdefs.h"
 
-#include "qthreadstorage.h"
+#include "ntqthreadstorage.h"
 #include <private/qthreadinstance_p.h>
 
 #include <string.h>

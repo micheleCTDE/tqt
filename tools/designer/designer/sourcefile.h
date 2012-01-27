@@ -34,7 +34,7 @@
 #ifndef SOURCEFILE_H
 #define SOURCEFILE_H
 
-#include <qobject.h>
+#include <ntqobject.h>
 #include "timestamp.h"
 
 struct DesignerSourceFile;

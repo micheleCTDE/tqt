@@ -17,9 +17,9 @@
 // 
 
 #include "globjwin.h"
-#include <qapplication.h>
-#include <qgl.h>
-#include <qmessagebox.h>
+#include <ntqapplication.h>
+#include <ntqgl.h>
+#include <ntqmessagebox.h>
 
 /*
   The main program is here. 

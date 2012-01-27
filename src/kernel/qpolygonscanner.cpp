@@ -38,8 +38,8 @@
 **
 **********************************************************************/
 
-#include "qpolygonscanner.h"
-#include "qpointarray.h"
+#include "ntqpolygonscanner.h"
+#include "ntqpointarray.h"
 #include <stdlib.h>
 
 

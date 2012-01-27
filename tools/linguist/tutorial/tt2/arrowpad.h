@@ -7,7 +7,7 @@
 #ifndef ARROWPAD_H
 #define ARROWPAD_H
 
-#include <qgrid.h>
+#include <ntqgrid.h>
 
 class ArrowPad : public TQGrid
 {

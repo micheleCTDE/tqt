@@ -33,10 +33,10 @@
 
 #include "qvfbratedlg.h"
 
-#include <qlayout.h>
-#include <qlabel.h>
-#include <qslider.h>
-#include <qpushbutton.h>
+#include <ntqlayout.h>
+#include <ntqlabel.h>
+#include <ntqslider.h>
+#include <ntqpushbutton.h>
 
 TQVFbRateDialog::TQVFbRateDialog( int rate, TQWidget *parent, const char *name,
     bool modal )

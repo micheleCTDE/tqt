@@ -40,19 +40,19 @@
 #include "widgetfactory.h"
 #include "hierarchyview.h"
 
-#include <qaction.h>
-#include <qapplication.h>
-#include <qbitmap.h>
-#include <qdragobject.h>
-#include <qinputdialog.h>
-#include <qlayout.h>
-#include <qmainwindow.h>
-#include <qmenudata.h>
-#include <qmessagebox.h>
-#include <qobjectlist.h>
-#include <qpainter.h>
-#include <qstyle.h>
-#include <qtimer.h>
+#include <ntqaction.h>
+#include <ntqapplication.h>
+#include <ntqbitmap.h>
+#include <ntqdragobject.h>
+#include <ntqinputdialog.h>
+#include <ntqlayout.h>
+#include <ntqmainwindow.h>
+#include <ntqmenudata.h>
+#include <ntqmessagebox.h>
+#include <ntqobjectlist.h>
+#include <ntqpainter.h>
+#include <ntqstyle.h>
+#include <ntqtimer.h>
 
 TQAction *ActionDrag::the_action = 0;
 

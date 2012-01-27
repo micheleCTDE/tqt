@@ -1,7 +1,7 @@
 #include "glcontrolwidget.h"
 
-#include <qcursor.h>
-#include <qtimer.h>
+#include <ntqcursor.h>
+#include <ntqtimer.h>
 
 #include <math.h>
 

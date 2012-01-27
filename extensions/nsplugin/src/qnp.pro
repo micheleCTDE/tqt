@@ -7,8 +7,8 @@ DESTDIR	 = ../../../lib
 VERSION	 = 0.4
 
 SOURCES		= qnp.cpp
-unix:HEADERS   += qnp.h
-win32:HEADERS	= ../../../include/qnp.h
+unix:HEADERS   += ntqnp.h
+win32:HEADERS	= ../../../include/ntqnp.h
 win32:LIBS     += -lqtmain
 MOC_DIR		= .
 DESTINCDIR	= ../../../include

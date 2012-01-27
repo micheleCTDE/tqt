@@ -15,7 +15,7 @@
 #define TQTTABLEVIEW_H
 
 #ifndef QT_H
-#include "qframe.h"
+#include "ntqframe.h"
 #endif // QT_H
 
 #ifndef QT_NO_QTTABLEVIEW

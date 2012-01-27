@@ -44,19 +44,19 @@
 
 #ifndef QT_NO_TITLEBAR
 
-#include <qcursor.h>
-#include "qapplication.h"
-#include "qstyle.h"
-#include "qdatetime.h"
+#include <ntqcursor.h>
+#include "ntqapplication.h"
+#include "ntqstyle.h"
+#include "ntqdatetime.h"
 #include "private/qapplication_p.h"
-#include "qtooltip.h"
-#include "qimage.h"
-#include "qtimer.h"
-#include "qpainter.h"
-#include "qstyle.h"
+#include "ntqtooltip.h"
+#include "ntqimage.h"
+#include "ntqtimer.h"
+#include "ntqpainter.h"
+#include "ntqstyle.h"
 #include "private/qinternal_p.h"
 #ifndef QT_NO_WORKSPACE
-#include "qworkspace.h"
+#include "ntqworkspace.h"
 #endif
 #if defined(Q_WS_WIN)
 #include "qt_windows.h"

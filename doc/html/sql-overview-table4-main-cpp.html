@@ -45,16 +45,16 @@ body { background: #ffffff; color: black; }
 #include "main.h"
 
 
-<a name="f12"></a>StatusPicker::StatusPicker( <a href="qwidget.html">TQWidget</a> *parent, const char *name )
-    : <a href="qcombobox.html">TQComboBox</a>( parent, name )
+<a name="f12"></a>StatusPicker::StatusPicker( <a href="ntqwidget.html">TQWidget</a> *parent, const char *name )
+    : <a href="ntqcombobox.html">TQComboBox</a>( parent, name )
 {
-    <a href="qsqlcursor.html">TQSqlCursor</a> cur( "status" );
-    cur.<a href="qsqlcursor.html#select">select</a>( cur.<a href="qsqlcursor.html#index">index</a>( "name" ) );
+    <a href="ntqsqlcursor.html">TQSqlCursor</a> cur( "status" );
+    cur.<a href="ntqsqlcursor.html#select">select</a>( cur.<a href="ntqsqlcursor.html#index">index</a>( "name" ) );
 
     int i = 0;
-    while ( cur.<a href="qsqlquery.html#next">next</a>() ) {
-        <a href="qcombobox.html#insertItem">insertItem</a>( cur.<a href="qsqlquery.html#value">value</a>( "name" ).toString(), i );
-        index2id[i] = cur.<a href="qsqlquery.html#value">value</a>( "id" ).toInt();
+    while ( cur.<a href="ntqsqlquery.html#next">next</a>() ) {
+        <a href="ntqcombobox.html#insertItem">insertItem</a>( cur.<a href="ntqsqlquery.html#value">value</a>( "name" ).toString(), i );
+        index2id[i] = cur.<a href="ntqsqlquery.html#value">value</a>( "id" ).toInt();
         i++;
     }
 }
@@ -78,31 +78,31 @@ void <a name="f14"></a>StatusPicker::setStatusId( int statusid )
 }
 
 
-void CustomTable::<a href="qdatatable.html#paintField">paintField</a>( <a href="qpainter.html">TQPainter</a> * p, const <a href="qsqlfield.html">TQSqlField</a>* field,
-                              const <a href="qrect.html">TQRect</a> &amp; cr, bool b)
+void CustomTable::<a href="ntqdatatable.html#paintField">paintField</a>( <a href="ntqpainter.html">TQPainter</a> * p, const <a href="ntqsqlfield.html">TQSqlField</a>* field,
+                              const <a href="ntqrect.html">TQRect</a> &amp; cr, bool b)
 {
     if ( !field )
         return;
-    if ( field-&gt;<a href="qsqlfield.html#name">name</a>() == "statusid" ) {
-        <a href="qsqlquery.html">TQSqlQuery</a> query( "SELECT name FROM status WHERE id=" +
-                     field-&gt;<a href="qsqlfield.html#value">value</a>().toString() );
-        <a href="qstring.html">TQString</a> text;
-        if ( query.<a href="qsqlquery.html#next">next</a>() ) {
-            text = query.<a href="qsqlquery.html#value">value</a>( 0 ).toString();
+    if ( field-&gt;<a href="ntqsqlfield.html#name">name</a>() == "statusid" ) {
+        <a href="ntqsqlquery.html">TQSqlQuery</a> query( "SELECT name FROM status WHERE id=" +
+                     field-&gt;<a href="ntqsqlfield.html#value">value</a>().toString() );
+        <a href="ntqstring.html">TQString</a> text;
+        if ( query.<a href="ntqsqlquery.html#next">next</a>() ) {
+            text = query.<a href="ntqsqlquery.html#value">value</a>( 0 ).toString();
         }
-        p-&gt;<a href="qpainter.html#drawText">drawText</a>( 2,2, cr.<a href="qrect.html#width">width</a>()-4, cr.<a href="qrect.html#height">height</a>()-4, fieldAlignment( field ), text );
+        p-&gt;<a href="ntqpainter.html#drawText">drawText</a>( 2,2, cr.<a href="ntqrect.html#width">width</a>()-4, cr.<a href="ntqrect.html#height">height</a>()-4, fieldAlignment( field ), text );
     }
     else {
-        TQDataTable::<a href="qdatatable.html#paintField">paintField</a>( p, field, cr, b) ;
+        TQDataTable::<a href="ntqdatatable.html#paintField">paintField</a>( p, field, cr, b) ;
     }
 }
 
 
-TQWidget *CustomSqlEditorFactory::<a href="qsqleditorfactory.html#createEditor">createEditor</a>(
-    <a href="qwidget.html">TQWidget</a> *parent, const <a href="qsqlfield.html">TQSqlField</a> *field )
+TQWidget *CustomSqlEditorFactory::<a href="ntqsqleditorfactory.html#createEditor">createEditor</a>(
+    <a href="ntqwidget.html">TQWidget</a> *parent, const <a href="ntqsqlfield.html">TQSqlField</a> *field )
 {
-    if ( field-&gt;<a href="qsqlfield.html#name">name</a>() == "statusid" ) {
-        <a href="qwidget.html">TQWidget</a> *editor = new StatusPicker( parent );
+    if ( field-&gt;<a href="ntqsqlfield.html#name">name</a>() == "statusid" ) {
+        <a href="ntqwidget.html">TQWidget</a> *editor = new StatusPicker( parent );
         return editor;
     }
 
@@ -112,32 +112,32 @@ TQWidget *CustomSqlEditorFactory::<a href="qsqleditorfactory.html#createEditor">
 
 int main( int argc, char *argv[] )
 {
-    <a href="qapplication.html">TQApplication</a> app( argc, argv );
+    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
 
     if ( createConnections() ) {
-        <a href="qsqlcursor.html">TQSqlCursor</a> staffCursor( "staff" );
+        <a href="ntqsqlcursor.html">TQSqlCursor</a> staffCursor( "staff" );
 
         CustomTable             *staffTable     = new CustomTable( &amp;staffCursor );
-        <a href="qsqlpropertymap.html">TQSqlPropertyMap</a>         *propMap        = new <a href="qsqlpropertymap.html">TQSqlPropertyMap</a>();
+        <a href="ntqsqlpropertymap.html">TQSqlPropertyMap</a>         *propMap        = new <a href="ntqsqlpropertymap.html">TQSqlPropertyMap</a>();
         CustomSqlEditorFactory  *editorFactory  = new CustomSqlEditorFactory();
-        propMap-&gt;<a href="qsqlpropertymap.html#insert">insert</a>( "StatusPicker", "statusid" );
-        staffTable-&gt;<a href="qdatatable.html#installPropertyMap">installPropertyMap</a>( propMap );
-        staffTable-&gt;<a href="qdatatable.html#installEditorFactory">installEditorFactory</a>( editorFactory );
+        propMap-&gt;<a href="ntqsqlpropertymap.html#insert">insert</a>( "StatusPicker", "statusid" );
+        staffTable-&gt;<a href="ntqdatatable.html#installPropertyMap">installPropertyMap</a>( propMap );
+        staffTable-&gt;<a href="ntqdatatable.html#installEditorFactory">installEditorFactory</a>( editorFactory );
 
-        app.<a href="qapplication.html#setMainWidget">setMainWidget</a>( staffTable );
+        app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( staffTable );
 
-        staffTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "forename", "Forename" );
-        staffTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "surname",  "Surname" );
-        staffTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "salary",   "Annual Salary" );
-        staffTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "statusid", "Status" );
+        staffTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "forename", "Forename" );
+        staffTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "surname",  "Surname" );
+        staffTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "salary",   "Annual Salary" );
+        staffTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "statusid", "Status" );
 
-        <a href="qstringlist.html">TQStringList</a> order = TQStringList() &lt;&lt; "surname" &lt;&lt; "forename";
-        staffTable-&gt;<a href="qdatatable.html#setSort">setSort</a>( order );
+        <a href="ntqstringlist.html">TQStringList</a> order = TQStringList() &lt;&lt; "surname" &lt;&lt; "forename";
+        staffTable-&gt;<a href="ntqdatatable.html#setSort">setSort</a>( order );
 
-        staffTable-&gt;<a href="qdatatable.html#refresh">refresh</a>();
-        staffTable-&gt;<a href="qwidget.html#show">show</a>();
+        staffTable-&gt;<a href="ntqdatatable.html#refresh">refresh</a>();
+        staffTable-&gt;<a href="ntqwidget.html#show">show</a>();
 
-        return app.<a href="qapplication.html#exec">exec</a>();
+        return app.<a href="ntqapplication.html#exec">exec</a>();
     }
 
     return 1;

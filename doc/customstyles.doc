@@ -83,7 +83,7 @@ so we need to re-implement that function. We need the following class
 declaration:
 
 \code
-#include <qwindowsstyle.h>
+#include <ntqwindowsstyle.h>
 
 class CustomStyle : public QWindowsStyle {
     Q_OBJECT

@@ -6,14 +6,14 @@
 
 #include "gamebrd.h"
 
-#include <qfont.h>
-#include <qapplication.h>
-#include <qlabel.h>
-#include <qaccel.h>
-#include <qpushbutton.h>
-#include <qlcdnumber.h>
-#include <qlayout.h>
-#include <qvbox.h>
+#include <ntqfont.h>
+#include <ntqapplication.h>
+#include <ntqlabel.h>
+#include <ntqaccel.h>
+#include <ntqpushbutton.h>
+#include <ntqlcdnumber.h>
+#include <ntqlayout.h>
+#include <ntqvbox.h>
 
 #include "lcdrange.h"
 #include "cannon.h"

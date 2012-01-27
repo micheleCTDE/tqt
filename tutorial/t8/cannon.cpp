@@ -5,7 +5,7 @@
 ****************************************************************/
 
 #include "cannon.h"
-#include <qpainter.h>
+#include <ntqpainter.h>
 
 
 CannonField::CannonField( TQWidget *parent, const char *name )

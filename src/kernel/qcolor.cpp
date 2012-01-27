@@ -38,15 +38,15 @@
 **
 **********************************************************************/
 
-#include "qcolor.h"
-#include "qnamespace.h"
-#include "qdatastream.h"
+#include "ntqcolor.h"
+#include "ntqnamespace.h"
+#include "ntqdatastream.h"
 
 #include <stdio.h>
 
 
 /*!
-    \class TQColor qcolor.h
+    \class TQColor ntqcolor.h
     \brief The TQColor class provides colors based on RGB or HSV values.
 
     \ingroup images

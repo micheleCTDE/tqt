@@ -39,14 +39,14 @@
 #include "syntaxhighlighter_html.h"
 #include "widgetfactory.h"
 
-#include <qtextedit.h>
+#include <ntqtextedit.h>
 #include <./private/qrichtext_p.h>
-#include <qpushbutton.h>
-#include <qlayout.h>
-#include <qtoolbutton.h>
-#include <qapplication.h>
-#include <qaction.h>
-#include <qmetaobject.h>
+#include <ntqpushbutton.h>
+#include <ntqlayout.h>
+#include <ntqtoolbutton.h>
+#include <ntqapplication.h>
+#include <ntqaction.h>
+#include <ntqmetaobject.h>
 
 ToolBarItem::ToolBarItem( TQWidget *parent, TQWidget *toolBar,
 			  const TQString &label, const TQString &tagstr,

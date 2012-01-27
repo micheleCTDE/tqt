@@ -58,7 +58,7 @@
 # undef raise
 #endif
 
-#include "qwindowdefs.h"
+#include "ntqwindowdefs.h"
 
 class TQSocketNotifier;
 #ifdef Q_OS_MAC
@@ -66,7 +66,7 @@ class TQMacSockNotPrivate;
 #endif
 
 #if defined(Q_OS_UNIX) || defined (Q_WS_WIN)
-#include "qptrlist.h"
+#include "ntqptrlist.h"
 #endif // Q_OS_UNIX || Q_WS_WIN
 
 #if defined(Q_OS_UNIX)

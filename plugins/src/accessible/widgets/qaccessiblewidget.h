@@ -1,7 +1,7 @@
 #ifndef TQACCESSIBLEWIDGET_H
 #define TQACCESSIBLEWIDGET_H
 
-#include <qaccessible.h>
+#include <ntqaccessible.h>
 
 class TQButton;
 class TQScrollView;

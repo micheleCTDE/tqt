@@ -32,7 +32,7 @@
 **
 **********************************************************************/
 
-#include <qregexp.h>
+#include <ntqregexp.h>
 
 #include <ctype.h>
 #include <stdio.h>

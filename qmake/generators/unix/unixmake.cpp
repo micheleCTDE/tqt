@@ -38,10 +38,10 @@
 
 #include "unixmake.h"
 #include "option.h"
-#include <qregexp.h>
-#include <qfile.h>
-#include <qdict.h>
-#include <qdir.h>
+#include <ntqregexp.h>
+#include <ntqfile.h>
+#include <ntqdict.h>
+#include <ntqdir.h>
 #include <time.h>
 
 

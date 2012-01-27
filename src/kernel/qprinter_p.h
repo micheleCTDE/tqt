@@ -43,9 +43,9 @@
 #ifndef QT_NO_PRINTER
 
 #ifndef QT_H
-#include <qshared.h>
-#include <qstring.h>
-#include <qsize.h>
+#include <ntqshared.h>
+#include <ntqstring.h>
+#include <ntqsize.h>
 #endif // QT_H
 
 class TQPrinterPrivate

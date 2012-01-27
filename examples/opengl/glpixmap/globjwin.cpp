@@ -14,18 +14,18 @@
 ****************************************************************************/
 
 
-#include <qpushbutton.h>
-#include <qslider.h>
-#include <qlayout.h>
-#include <qframe.h>
-#include <qlabel.h>
-#include <qmenubar.h>
-#include <qpopupmenu.h>
-#include <qapplication.h>
-#include <qkeycode.h>
-#include <qpixmap.h>
-#include <qimage.h>
-#include <qpainter.h>
+#include <ntqpushbutton.h>
+#include <ntqslider.h>
+#include <ntqlayout.h>
+#include <ntqframe.h>
+#include <ntqlabel.h>
+#include <ntqmenubar.h>
+#include <ntqpopupmenu.h>
+#include <ntqapplication.h>
+#include <ntqkeycode.h>
+#include <ntqpixmap.h>
+#include <ntqimage.h>
+#include <ntqpainter.h>
 #include "globjwin.h"
 #include "glbox.h"
 

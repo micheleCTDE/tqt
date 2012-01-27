@@ -38,14 +38,14 @@
 **
 **********************************************************************/
 
-#include "qsqlrecord.h"
+#include "ntqsqlrecord.h"
 
 #ifndef QT_NO_SQL
 
-#include "qregexp.h"
-#include "qvaluevector.h"
-#include "qshared.h"
-#include "qnamespace.h"
+#include "ntqregexp.h"
+#include "ntqvaluevector.h"
+#include "ntqshared.h"
+#include "ntqnamespace.h"
 
 class TQSqlRecordPrivate
 {
@@ -153,7 +153,7 @@ TQSqlRecordShared::~TQSqlRecordShared()
 }
 
 /*!
-    \class TQSqlRecord qsqlfield.h
+    \class TQSqlRecord ntqsqlfield.h
     \brief The TQSqlRecord class encapsulates a database record, i.e. a
     set of database fields.
 
@@ -688,7 +688,7 @@ void TQSqlRecord::setValue( const TQString& name, const TQVariant& val )
 /******************************************/
 
 /*!
-    \class TQSqlRecordInfo qsqlrecord.h
+    \class TQSqlRecordInfo ntqsqlrecord.h
     \brief The TQSqlRecordInfo class encapsulates a set of database field meta data.
 
     \ingroup database

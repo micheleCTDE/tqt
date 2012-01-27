@@ -42,7 +42,7 @@
  *****************************************************************************/
 
 /*!
-    \class QMemArray qmemarray.h
+    \class QMemArray ntqmemarray.h
     \reentrant
     \brief The QMemArray class is a template class that provides arrays of simple types.
 
@@ -77,7 +77,7 @@
 
     Example:
     \code
-    #include <qmemarray.h>
+    #include <ntqmemarray.h>
     #include <stdio.h>
 
     QMemArray<int> fib( int num ) // returns fibonacci array

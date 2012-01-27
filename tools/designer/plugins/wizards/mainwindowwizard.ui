@@ -33,10 +33,10 @@
 **
 *********************************************************************</comment>
 <include location="global" impldecl="in implementation">designerinterface.h</include>
-<include location="global" impldecl="in implementation">qiconset.h</include>
-<include location="global" impldecl="in implementation">qaction.h</include>
-<include location="global" impldecl="in implementation">qpixmap.h</include>
-<include location="global" impldecl="in implementation">qdict.h</include>
+<include location="global" impldecl="in implementation">ntqiconset.h</include>
+<include location="global" impldecl="in implementation">ntqaction.h</include>
+<include location="global" impldecl="in implementation">ntqpixmap.h</include>
+<include location="global" impldecl="in implementation">ntqdict.h</include>
 <include location="local" implDecl="in declaration">mainwindowwizard.ui.h</include>
 <forward>struct DesignerFormWindow;</forward>
 <forward>struct DesignerInterface;</forward>

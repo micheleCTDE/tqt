@@ -10,8 +10,8 @@
 #ifndef PROGRESSBAR_H
 #define PROGRESSBAR_H
 
-#include <qbuttongroup.h>
-#include <qtimer.h>
+#include <ntqbuttongroup.h>
+#include <ntqtimer.h>
 
 class TQRadioButton;
 class TQPushButton;

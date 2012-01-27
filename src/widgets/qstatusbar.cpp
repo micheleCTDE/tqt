@@ -38,19 +38,19 @@
 **
 **********************************************************************/
 
-#include "qstatusbar.h"
+#include "ntqstatusbar.h"
 #ifndef QT_NO_STATUSBAR
 
-#include "qptrlist.h"
-#include "qlayout.h"
-#include "qpainter.h"
-#include "qtimer.h"
-#include "qdrawutil.h"
-#include "qstyle.h"
-#include "qsizegrip.h"
+#include "ntqptrlist.h"
+#include "ntqlayout.h"
+#include "ntqpainter.h"
+#include "ntqtimer.h"
+#include "ntqdrawutil.h"
+#include "ntqstyle.h"
+#include "ntqsizegrip.h"
 
 /*!
-    \class TQStatusBar qstatusbar.h
+    \class TQStatusBar ntqstatusbar.h
     \brief The TQStatusBar class provides a horizontal bar suitable for
     presenting status information.
 

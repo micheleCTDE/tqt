@@ -35,7 +35,7 @@ body { background: #ffffff; color: black; }
 the TQXmlErrorHandler interface.
 <a href="#details">More...</a>
 <p>All the functions in this class are <a href="threads.html#reentrant">reentrant</a> when TQt is built with thread support.</p>
-<p><tt>#include &lt;<a href="qxml-h.html">qxml.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="qxml-h.html">ntqxml.h</a>&gt;</tt>
 <p><a href="qxmlparseexception-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -62,7 +62,7 @@ occurred using <a href="#systemId">systemId</a>(), <a href="#publicId">publicId<
 <p> <p>See also <a href="qxmlerrorhandler.html">TQXmlErrorHandler</a>, <a href="qxmlreader.html">TQXmlReader</a>, and <a href="xml-tools.html">XML</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQXmlParseException"></a>TQXmlParseException::TQXmlParseException ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;name = "", int&nbsp;c = -1, int&nbsp;l = -1, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;p = "", const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;s = "" )
+<h3 class=fn><a name="TQXmlParseException"></a>TQXmlParseException::TQXmlParseException ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;name = "", int&nbsp;c = -1, int&nbsp;l = -1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;p = "", const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s = "" )
 </h3>
 
 <p> Constructs a parse exception with the error string <em>name</em> for
@@ -77,15 +77,15 @@ Returns the column number where the error occurred.
 </h3>
 Returns the line number where the error occurred.
 
-<h3 class=fn><a href="qstring.html">TQString</a> <a name="message"></a>TQXmlParseException::message () const
+<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="message"></a>TQXmlParseException::message () const
 </h3>
 Returns the error message.
 
-<h3 class=fn><a href="qstring.html">TQString</a> <a name="publicId"></a>TQXmlParseException::publicId () const
+<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="publicId"></a>TQXmlParseException::publicId () const
 </h3>
 Returns the public identifier where the error occurred.
 
-<h3 class=fn><a href="qstring.html">TQString</a> <a name="systemId"></a>TQXmlParseException::systemId () const
+<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="systemId"></a>TQXmlParseException::systemId () const
 </h3>
 Returns the system identifier where the error occurred.
 

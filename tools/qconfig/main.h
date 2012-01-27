@@ -31,10 +31,10 @@
 **
 **********************************************************************/
 
-#include <qmainwindow.h>
-#include <qmap.h>
-#include <qstringlist.h>
-#include <qtextbrowser.h>
+#include <ntqmainwindow.h>
+#include <ntqmap.h>
+#include <ntqstringlist.h>
+#include <ntqtextbrowser.h>
 
 class ChoiceItem;
 class TQListViewItem;

@@ -1,14 +1,14 @@
 # Qt network module
 
 network {
-	HEADERS += $$NETWORK_H/qdns.h \
-		    $$NETWORK_H/qftp.h \
-		    $$NETWORK_H/qhttp.h \
-		    $$NETWORK_H/qhostaddress.h \
-		    $$NETWORK_H/qnetwork.h \
-		    $$NETWORK_H/qserversocket.h \
-		    $$NETWORK_H/qsocket.h \
-		    $$NETWORK_H/qsocketdevice.h
+	HEADERS += $$NETWORK_H/ntqdns.h \
+		    $$NETWORK_H/ntqftp.h \
+		    $$NETWORK_H/ntqhttp.h \
+		    $$NETWORK_H/ntqhostaddress.h \
+		    $$NETWORK_H/ntqnetwork.h \
+		    $$NETWORK_H/ntqserversocket.h \
+		    $$NETWORK_H/ntqsocket.h \
+		    $$NETWORK_H/ntqsocketdevice.h
 	NETWORK_SOURCES	= $$NETWORK_CPP/qdns.cpp \
 		    $$NETWORK_CPP/qftp.cpp \
 		    $$NETWORK_CPP/qhttp.cpp \

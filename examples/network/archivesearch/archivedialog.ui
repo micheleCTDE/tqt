@@ -112,12 +112,12 @@
     </vbox>
 </widget>
 <includes>
-    <include location="global" impldecl="in declaration">qhttp.h</include>
-    <include location="global" impldecl="in declaration">qurl.h</include>
-    <include location="global" impldecl="in declaration">qmessagebox.h</include>
-    <include location="global" impldecl="in declaration">qapplication.h</include>
-    <include location="global" impldecl="in declaration">qcursor.h</include>
-    <include location="global" impldecl="in declaration">qregexp.h</include>
+    <include location="global" impldecl="in declaration">ntqhttp.h</include>
+    <include location="global" impldecl="in declaration">ntqurl.h</include>
+    <include location="global" impldecl="in declaration">ntqmessagebox.h</include>
+    <include location="global" impldecl="in declaration">ntqapplication.h</include>
+    <include location="global" impldecl="in declaration">ntqcursor.h</include>
+    <include location="global" impldecl="in declaration">ntqregexp.h</include>
     <include location="local" impldecl="in implementation">archivedialog.ui.h</include>
 </includes>
 <variables>

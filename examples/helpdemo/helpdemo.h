@@ -1,7 +1,7 @@
 #ifndef HELPDEMO_H
 #define HELPDEMO_H
 
-#include <qptrdict.h>
+#include <ntqptrdict.h>
 
 #include "helpdemobase.h"
 

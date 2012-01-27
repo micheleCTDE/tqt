@@ -41,16 +41,16 @@ body { background: #ffffff; color: black; }
 #ifndef CANNON_H
 #define CANNON_H
 
-#include &lt;<a href="qwidget-h.html">qwidget.h</a>&gt;
+#include &lt;<a href="qwidget-h.html">ntqwidget.h</a>&gt;
 
 
-class CannonField : public <a href="qwidget.html">TQWidget</a>
+class CannonField : public <a href="ntqwidget.html">TQWidget</a>
 {
     Q_OBJECT
 public:
-    CannonField( <a href="qwidget.html">TQWidget</a> *parent=0, const char *name=0 );
+    CannonField( <a href="ntqwidget.html">TQWidget</a> *parent=0, const char *name=0 );
 
-    <a href="qsizepolicy.html">TQSizePolicy</a> sizePolicy() const;
+    <a href="ntqsizepolicy.html">TQSizePolicy</a> sizePolicy() const;
 
     int   angle() const { return ang; }
     int   force() const { return f; }
@@ -67,7 +67,7 @@ protected:
     void  paintEvent( <a href="qpaintevent.html">TQPaintEvent</a> * );
 
 private:
-    <a href="qrect.html">TQRect</a> cannonRect() const;
+    <a href="ntqrect.html">TQRect</a> cannonRect() const;
 
     int ang;
     int f;

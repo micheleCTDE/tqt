@@ -9,8 +9,8 @@
 
 #include "scribble.h"
 #include "tabletstats.h"
-#include <qapplication.h>
-#include <qtabwidget.h>
+#include <ntqapplication.h>
+#include <ntqtabwidget.h>
 
 
 int main( int argc, char **argv )

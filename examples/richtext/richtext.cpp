@@ -9,12 +9,12 @@
 
 #include "richtext.h"
 
-#include <qhbox.h>
-#include <qhbox.h>
-#include <qpushbutton.h>
-#include <qtextview.h>
-#include <qbrush.h>
-#include <qapplication.h>
+#include <ntqhbox.h>
+#include <ntqhbox.h>
+#include <ntqpushbutton.h>
+#include <ntqtextview.h>
+#include <ntqbrush.h>
+#include <ntqapplication.h>
 
 static const char* sayings[] = {
     "<b>Saying 1:</b><br>"

@@ -35,11 +35,11 @@
 **********************************************************************/
 
 #include "dlg2ui.h"
-#include <qfile.h>
-#include <qframe.h>
-#include <qmessagebox.h>
-#include <qregexp.h>
-#include <qtextstream.h>
+#include <ntqfile.h>
+#include <ntqframe.h>
+#include <ntqmessagebox.h>
+#include <ntqregexp.h>
+#include <ntqtextstream.h>
 
 /*
   Possible improvements:

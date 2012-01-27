@@ -16,7 +16,7 @@
 #ifndef GLBOX_H
 #define GLBOX_H
 
-#include <qgl.h>
+#include <ntqgl.h>
 
 
 class GLBox : public TQGLWidget

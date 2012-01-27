@@ -47,14 +47,14 @@ static inline int qt_open(const char *pathname, int flags, mode_t mode)
 # undef open
 #endif
 
-#include "qprinter.h"
+#include "ntqprinter.h"
 
 #ifndef QT_NO_PRINTER
 
-#include "qpaintdevicemetrics.h"
+#include "ntqpaintdevicemetrics.h"
 #include "qpsprinter_p.h"
-#include "qprintdialog.h"
-#include "qapplication.h"
+#include "ntqprintdialog.h"
+#include "ntqapplication.h"
 #include "qprinter_p.h"
 
 #include <unistd.h> // For ::sleep()

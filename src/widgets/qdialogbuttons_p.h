@@ -41,7 +41,7 @@
 
 #ifndef QT_H
 #ifndef QT_H
-#include "qwidget.h"
+#include "ntqwidget.h"
 #endif // QT_H
 #endif
 

@@ -82,7 +82,7 @@ You can create your own custom configuration by adding new files
 a little-endian machine (e.g. x86) for a big-endian processor
 (e.g. PowerPC) will use the host's endianness instead of the
 target's. Workaround: after running configure, and before running
-make, edit \c $QTDIR/include/qconfig.h and change the definition of
+make, edit \c $QTDIR/include/ntqconfig.h and change the definition of
 \c Q_BYTE_ORDER.
 
 \i Enable framebuffer support.

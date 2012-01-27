@@ -38,9 +38,9 @@
 **
 **********************************************************************/
 
-#include "qconnection.h"
+#include "ntqconnection.h"
 
-/*! \class TQConnection qconnection.h
+/*! \class TQConnection ntqconnection.h
   \brief The TQConnection class is an internal class, used in the signal/slot mechanism.
 
   \internal

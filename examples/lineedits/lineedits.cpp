@@ -9,13 +9,13 @@
 
 #include "lineedits.h"
 
-#include <qlineedit.h>
-#include <qcombobox.h>
-#include <qframe.h>
-#include <qvalidator.h>
-#include <qlabel.h>
-#include <qlayout.h>
-#include <qhbox.h>
+#include <ntqlineedit.h>
+#include <ntqcombobox.h>
+#include <ntqframe.h>
+#include <ntqvalidator.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
+#include <ntqhbox.h>
 
 /*
  * Constructor

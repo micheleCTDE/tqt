@@ -36,10 +36,10 @@
 #include <viewmanager.h>
 #include "cppeditor.h"
 #include <private/qrichtext_p.h>
-#include <qapplication.h>
+#include <ntqapplication.h>
 #include "completion.h"
 #include <designerinterface.h>
-#include <qtimer.h>
+#include <ntqtimer.h>
 
 EditorInterfaceImpl::EditorInterfaceImpl()
     : EditorInterface(), viewManager( 0 ), dIface( 0 )

@@ -8,15 +8,15 @@
 *****************************************************************************/
 
 #include "fontdisplayer.h"
-#include <qapplication.h>
-#include <qslider.h>
-#include <qspinbox.h>
-#include <qpainter.h>
-#include <qtoolbar.h>
-#include <qstatusbar.h>
-#include <qlabel.h>
-#include <qpushbutton.h>
-#include <qfontdialog.h>
+#include <ntqapplication.h>
+#include <ntqslider.h>
+#include <ntqspinbox.h>
+#include <ntqpainter.h>
+#include <ntqtoolbar.h>
+#include <ntqstatusbar.h>
+#include <ntqlabel.h>
+#include <ntqpushbutton.h>
+#include <ntqfontdialog.h>
 #include <stdlib.h>
 
 

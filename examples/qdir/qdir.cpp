@@ -8,26 +8,26 @@
 *****************************************************************************/
 
 #include "../dirview/dirview.h"
-#include "qdir.h"
+#include "ntqdir.h"
 
-#include <qapplication.h>
-#include <qtextview.h>
-#include <qfileinfo.h>
-#include <qfile.h>
-#include <qtextstream.h>
-#include <qhbox.h>
-#include <qspinbox.h>
-#include <qlabel.h>
-#include <qmultilineedit.h>
-#include <qheader.h>
-#include <qevent.h>
-#include <qpainter.h>
-#include <qpopupmenu.h>
-#include <qpushbutton.h>
-#include <qtoolbutton.h>
-#include <qfile.h>
-#include <qtextstream.h>
-#include <qtooltip.h>
+#include <ntqapplication.h>
+#include <ntqtextview.h>
+#include <ntqfileinfo.h>
+#include <ntqfile.h>
+#include <ntqtextstream.h>
+#include <ntqhbox.h>
+#include <ntqspinbox.h>
+#include <ntqlabel.h>
+#include <ntqmultilineedit.h>
+#include <ntqheader.h>
+#include <ntqevent.h>
+#include <ntqpainter.h>
+#include <ntqpopupmenu.h>
+#include <ntqpushbutton.h>
+#include <ntqtoolbutton.h>
+#include <ntqfile.h>
+#include <ntqtextstream.h>
+#include <ntqtooltip.h>
 
 #include <stdlib.h>
 

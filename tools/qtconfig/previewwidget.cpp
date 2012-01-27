@@ -33,7 +33,7 @@
 
 #include "previewwidget.h"
 
-#include <qobjectlist.h>
+#include <ntqobjectlist.h>
 
 PreviewWidget::PreviewWidget( TQWidget *parent, const char *name )
     : PreviewWidgetBase( parent, name )

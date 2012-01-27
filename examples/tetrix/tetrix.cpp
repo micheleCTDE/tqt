@@ -9,7 +9,7 @@
 
 #include "qtetrix.h"
 #include "qdragapp.h"
-#include "qfont.h"
+#include "ntqfont.h"
 
 int main( int argc, char **argv )
 {

@@ -64,45 +64,45 @@
 # undef truncate
 #endif
 
-#include "qapplication.h"
+#include "ntqapplication.h"
 #include "qapplication_p.h"
 #include "qcolor_p.h"
-#include "qcursor.h"
-#include "qwidget.h"
+#include "ntqcursor.h"
+#include "ntqwidget.h"
 #include "qwidget_p.h"
-#include "qobjectlist.h"
-#include "qwidgetlist.h"
-#include "qwidgetintdict.h"
-#include "qbitarray.h"
-#include "qpainter.h"
-#include "qpixmapcache.h"
-#include "qdatetime.h"
-#include "qtextcodec.h"
-#include "qdatastream.h"
-#include "qbuffer.h"
-#include "qsocketnotifier.h"
-#include "qsessionmanager.h"
-#include "qvaluelist.h"
-#include "qdict.h"
-#include "qguardedptr.h"
-#include "qclipboard.h"
-#include "qwhatsthis.h" // ######## dependency
-#include "qsettings.h"
-#include "qstylefactory.h"
-#include "qfileinfo.h"
+#include "ntqobjectlist.h"
+#include "ntqwidgetlist.h"
+#include "ntqwidgetintdict.h"
+#include "ntqbitarray.h"
+#include "ntqpainter.h"
+#include "ntqpixmapcache.h"
+#include "ntqdatetime.h"
+#include "ntqtextcodec.h"
+#include "ntqdatastream.h"
+#include "ntqbuffer.h"
+#include "ntqsocketnotifier.h"
+#include "ntqsessionmanager.h"
+#include "ntqvaluelist.h"
+#include "ntqdict.h"
+#include "ntqguardedptr.h"
+#include "ntqclipboard.h"
+#include "ntqwhatsthis.h" // ######## dependency
+#include "ntqsettings.h"
+#include "ntqstylefactory.h"
+#include "ntqfileinfo.h"
 
 // Input method stuff - UNFINISHED
 #ifndef QT_NO_IM
-#include "qinputcontext.h"
+#include "ntqinputcontext.h"
 #endif // QT_NO_IM
 #include "qinternal_p.h" // shared double buffer cleanup
 
 #if defined(QT_THREAD_SUPPORT)
-# include "qthread.h"
+# include "ntqthread.h"
 #endif
 
 #if defined(QT_DEBUG) && defined(Q_OS_LINUX)
-# include "qfile.h"
+# include "ntqfile.h"
 #endif
 
 #include "qt_x11_p.h"
@@ -1636,7 +1636,7 @@ static Visual *find_truecolor_visual( Display *dpy, int scr, int *depth, int *nc
 #include <X11/keysymdef.h>
 
 // ### This should be static but it isn't because of the friend declaration
-// ### in qpaintdevice.h which then should have a static too but can't have
+// ### in ntqpaintdevice.h which then should have a static too but can't have
 // ### it because "storage class specifiers invalid in friend function
 // ### declarations" :-) Ideas anyone?
 void qt_init_internal( int *argcptr, char **argv,

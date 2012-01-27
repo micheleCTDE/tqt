@@ -1,5 +1,5 @@
-#include <qglobal.h>
-#include <qconfig.h>
+#include <ntqglobal.h>
+#include <ntqconfig.h>
 
 #ifndef QT_POINTER_SIZE
 # ifdef Q_OS_WIN32

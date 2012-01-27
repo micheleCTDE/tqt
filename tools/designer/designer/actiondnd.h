@@ -34,15 +34,15 @@
 #ifndef ACTIONDND_H
 #define ACTIONDND_H
 
-#include <qaction.h>
-#include <qdragobject.h>
-#include <qmap.h>
-#include <qmenubar.h>
-#include <qpixmap.h>
-#include <qpopupmenu.h>
-#include <qptrlist.h>
-#include <qtoolbar.h>
-#include <qguardedptr.h>
+#include <ntqaction.h>
+#include <ntqdragobject.h>
+#include <ntqmap.h>
+#include <ntqmenubar.h>
+#include <ntqpixmap.h>
+#include <ntqpopupmenu.h>
+#include <ntqptrlist.h>
+#include <ntqtoolbar.h>
+#include <ntqguardedptr.h>
 #include "../shared/widgetdatabase.h"
 
 //class TQDesignerPopupMenu;

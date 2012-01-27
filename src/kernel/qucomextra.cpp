@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "qucomextra_p.h"
-#include <qvariant.h>
+#include <ntqvariant.h>
 
 
 #ifndef QT_NO_VARIANT

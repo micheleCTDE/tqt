@@ -41,9 +41,9 @@
 #ifndef TQSQL_PSQL_H
 #define TQSQL_PSQL_H
 
-#include <qsqlresult.h>
-#include <qsqlfield.h>
-#include <qsqldriver.h>
+#include <ntqsqlresult.h>
+#include <ntqsqlfield.h>
+#include <ntqsqldriver.h>
 #include <libpq-fe.h>
 
 #ifdef QT_PLUGIN

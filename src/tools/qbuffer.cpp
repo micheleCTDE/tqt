@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qbuffer.h"
+#include "ntqbuffer.h"
 #include <stdlib.h>
 
 /*!
-    \class TQBuffer qbuffer.h
+    \class TQBuffer ntqbuffer.h
     \reentrant
     \brief The TQBuffer class is an I/O device that operates on a TQByteArray.
 

@@ -34,7 +34,7 @@
 #include "qanimationwriter.h"
 
 #define QT_CLEAN_NAMESPACE
-#include <qfile.h>
+#include <ntqfile.h>
 
 #include <png.h>
 #include <netinet/in.h> // for htonl

@@ -38,19 +38,19 @@
 **
 **********************************************************************/
 
-#include "qinputdialog.h"
+#include "ntqinputdialog.h"
 
 #ifndef QT_NO_INPUTDIALOG
 
-#include "qlayout.h"
-#include "qlabel.h"
-#include "qlineedit.h"
-#include "qpushbutton.h"
-#include "qspinbox.h"
-#include "qcombobox.h"
-#include "qwidgetstack.h"
-#include "qvalidator.h"
-#include "qapplication.h"
+#include "ntqlayout.h"
+#include "ntqlabel.h"
+#include "ntqlineedit.h"
+#include "ntqpushbutton.h"
+#include "ntqspinbox.h"
+#include "ntqcombobox.h"
+#include "ntqwidgetstack.h"
+#include "ntqvalidator.h"
+#include "ntqapplication.h"
 
 class TQInputDialogPrivate
 {

@@ -9,19 +9,19 @@
 
 #include "dirview.h"
 
-#include <qdir.h>
-#include <qfile.h>
-#include <qfileinfo.h>
-#include <qpixmap.h>
-#include <qevent.h>
-#include <qpoint.h>
-#include <qmessagebox.h>
-#include <qdragobject.h>
-#include <qmime.h>
-#include <qstrlist.h>
-#include <qstringlist.h>
-#include <qapplication.h>
-#include <qheader.h>
+#include <ntqdir.h>
+#include <ntqfile.h>
+#include <ntqfileinfo.h>
+#include <ntqpixmap.h>
+#include <ntqevent.h>
+#include <ntqpoint.h>
+#include <ntqmessagebox.h>
+#include <ntqdragobject.h>
+#include <ntqmime.h>
+#include <ntqstrlist.h>
+#include <ntqstringlist.h>
+#include <ntqapplication.h>
+#include <ntqheader.h>
 
 static const char* folder_closed_xpm[]={
     "16 16 9 1",

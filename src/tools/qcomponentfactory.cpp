@@ -41,10 +41,10 @@
 #include "qcomponentfactory_p.h"
 
 #ifndef QT_NO_COMPONENT
-#include "qsettings.h"
+#include "ntqsettings.h"
 #include <private/qcomlibrary_p.h>
-#include "qdir.h"
-#include "qapplication.h"
+#include "ntqdir.h"
+#include "ntqapplication.h"
 
 /*!
   \class TQComponentFactory qcomponentfactory.h

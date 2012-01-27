@@ -10,8 +10,8 @@
 #ifndef AB_CENTRALWIDGET_H
 #define AB_CENTRALWIDGET_H
 
-#include <qwidget.h>
-#include <qstring.h>
+#include <ntqwidget.h>
+#include <ntqstring.h>
 
 class TQTabWidget;
 class TQListView;

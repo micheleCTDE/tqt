@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qhbuttongroup.h"
+#include "ntqhbuttongroup.h"
 #ifndef QT_NO_HBUTTONGROUP
 
 /*!
-    \class TQHButtonGroup qhbuttongroup.h
+    \class TQHButtonGroup ntqhbuttongroup.h
     \brief The TQHButtonGroup widget organizes TQButton widgets in a
     group with one horizontal row.
 

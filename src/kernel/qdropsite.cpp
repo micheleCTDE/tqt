@@ -36,16 +36,16 @@
 **
 **********************************************************************/
 
-#include "qdropsite.h"
+#include "ntqdropsite.h"
 
 #ifndef QT_NO_DRAGANDDROP
 
-#include "qwidget.h"
+#include "ntqwidget.h"
 
 
 // NOT REVISED
 /*!
-  \class TQDropSite qdropsite.h
+  \class TQDropSite ntqdropsite.h
   \brief The TQDropSite class provides nothing and does nothing.
 
   \obsolete

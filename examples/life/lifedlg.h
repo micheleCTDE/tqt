@@ -10,8 +10,8 @@
 #ifndef LIFEDLG_H
 #define LIFEDLG_H
 
-#include <qtimer.h>
-#include <qwidget.h>
+#include <ntqtimer.h>
+#include <ntqwidget.h>
 
 class TQSlider;
 class TQPushButton;

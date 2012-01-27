@@ -1,8 +1,8 @@
-#include <qstatusbar.h>
-#include <qmessagebox.h>
-#include <qmenubar.h>
-#include <qapplication.h>
-#include <qimage.h>
+#include <ntqstatusbar.h>
+#include <ntqmessagebox.h>
+#include <ntqmenubar.h>
+#include <ntqapplication.h>
+#include <ntqimage.h>
 
 #include "canvas.h"
 

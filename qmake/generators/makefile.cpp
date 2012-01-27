@@ -39,11 +39,11 @@
 #include "makefile.h"
 #include "option.h"
 #include "meta.h"
-#include <qdir.h>
-#include <qfile.h>
-#include <qtextstream.h>
-#include <qregexp.h>
-#include <qdict.h>
+#include <ntqdir.h>
+#include <ntqfile.h>
+#include <ntqtextstream.h>
+#include <ntqregexp.h>
+#include <ntqdict.h>
 #if defined(Q_OS_UNIX)
 #include <unistd.h>
 #else

@@ -1,10 +1,10 @@
 #ifndef EXAMPLE_H
 #define EXAMPLE_H
 
-#include <qpopupmenu.h>
-#include <qmainwindow.h>
-#include <qintdict.h>
-#include <qcanvas.h>
+#include <ntqpopupmenu.h>
+#include <ntqmainwindow.h>
+#include <ntqintdict.h>
+#include <ntqcanvas.h>
 
 class BouncyLogo : public TQCanvasSprite {
     void initPos();

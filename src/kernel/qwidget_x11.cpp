@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qapplication.h"
+#include "ntqapplication.h"
 #include "qapplication_p.h"
-#include "qnamespace.h"
-#include "qpaintdevicemetrics.h"
-#include "qpainter.h"
-#include "qbitmap.h"
-#include "qobjectlist.h"
-#include "qlayout.h"
-#include "qtextcodec.h"
-#include "qdatetime.h"
-#include "qcursor.h"
+#include "ntqnamespace.h"
+#include "ntqpaintdevicemetrics.h"
+#include "ntqpainter.h"
+#include "ntqbitmap.h"
+#include "ntqobjectlist.h"
+#include "ntqlayout.h"
+#include "ntqtextcodec.h"
+#include "ntqdatetime.h"
+#include "ntqcursor.h"
 #include "qt_x11_p.h"
 #include <stdlib.h>
 
@@ -65,8 +65,8 @@ bool qt_wstate_iconified( WId );
 void qt_updated_rootinfo();
 
 #ifndef QT_NO_IM
-#include "qinputcontext.h"
-#include "qinputcontextfactory.h"
+#include "ntqinputcontext.h"
+#include "ntqinputcontextfactory.h"
 #endif
 
 // Paint event clipping magic

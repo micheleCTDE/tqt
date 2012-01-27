@@ -40,7 +40,7 @@
 
 #ifdef QT_THREAD_SUPPORT
 
-#include <qthread.h>
+#include <ntqthread.h>
 
 Q_EXPORT TQMutexPool *qt_global_mutexpool = 0;
 

@@ -56,8 +56,8 @@
 
 
 #ifndef QT_H
-#include "qbutton.h"
-#include "qlabel.h"
+#include "ntqbutton.h"
+#include "ntqlabel.h"
 #endif // QT_H
 
 #if !defined(QT_NO_TITLEBAR)

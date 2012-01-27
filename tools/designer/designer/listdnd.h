@@ -34,8 +34,8 @@
 #ifndef LISTDND_H
 #define LISTDND_H
 
-#include <qobject.h>
-#include <qscrollview.h>
+#include <ntqobject.h>
+#include <ntqscrollview.h>
 
 class ListDnd : public TQObject
 {

@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qstyleplugin.h"
+#include "ntqstyleplugin.h"
 
 #ifndef QT_NO_STYLE
 #ifndef QT_NO_COMPONENT
 
 #include "qstyleinterface_p.h"
-#include "qobjectcleanuphandler.h"
-#include "qstyle.h"
+#include "ntqobjectcleanuphandler.h"
+#include "ntqstyle.h"
 
 /*!
-    \class TQStylePlugin qstyleplugin.h
+    \class TQStylePlugin ntqstyleplugin.h
     \brief The TQStylePlugin class provides an abstract base for custom TQStyle plugins.
 
     \ingroup plugins

@@ -39,23 +39,23 @@
 **********************************************************************/
 
 #undef QT_NO_COMPAT
-#include "qtoolbutton.h"
+#include "ntqtoolbutton.h"
 #ifndef QT_NO_TOOLBUTTON
 
-#include "qdrawutil.h"
-#include "qpainter.h"
-#include "qpixmap.h"
-#include "qwmatrix.h"
-#include "qapplication.h"
-#include "qstyle.h"
-#include "qmainwindow.h"
-#include "qtooltip.h"
-#include "qtoolbar.h"
-#include "qimage.h"
-#include "qiconset.h"
-#include "qtimer.h"
-#include "qpopupmenu.h"
-#include "qguardedptr.h"
+#include "ntqdrawutil.h"
+#include "ntqpainter.h"
+#include "ntqpixmap.h"
+#include "ntqwmatrix.h"
+#include "ntqapplication.h"
+#include "ntqstyle.h"
+#include "ntqmainwindow.h"
+#include "ntqtooltip.h"
+#include "ntqtoolbar.h"
+#include "ntqimage.h"
+#include "ntqiconset.h"
+#include "ntqtimer.h"
+#include "ntqpopupmenu.h"
+#include "ntqguardedptr.h"
 
 class TQToolButtonPrivate
 {
@@ -76,7 +76,7 @@ public:
 
 
 /*!
-    \class TQToolButton qtoolbutton.h
+    \class TQToolButton ntqtoolbutton.h
     \brief The TQToolButton class provides a tquick-access button to
     commands or options, usually used inside a TQToolBar.
 

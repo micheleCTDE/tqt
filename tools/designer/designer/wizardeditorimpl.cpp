@@ -38,10 +38,10 @@
 #include "listboxdnd.h"
 #include "listboxrename.h"
 
-#include <qwizard.h>
-#include <qlistbox.h>
-#include <qpushbutton.h>
-#include <qinputdialog.h>
+#include <ntqwizard.h>
+#include <ntqlistbox.h>
+#include <ntqpushbutton.h>
+#include <ntqinputdialog.h>
 
 WizardEditor::WizardEditor( TQWidget *parent, TQWizard *w, FormWindow *fw )
     : WizardEditorBase( parent, 0 ), formwindow( fw ), wizard( w ), draggedItem( 0 )

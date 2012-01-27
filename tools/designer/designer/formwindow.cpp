@@ -51,30 +51,30 @@
 
 #include <stdlib.h>
 
-#include <qevent.h>
-#include <qpainter.h>
-#include <qpen.h>
-#include <qlabel.h>
-#include <qobjectlist.h>
-#include <qtimer.h>
-#include <qapplication.h>
-#include <qlayout.h>
-#include <qspinbox.h>
-#include <qstatusbar.h>
-#include <qapplication.h>
-#include <qpalette.h>
-#include <qmessagebox.h>
-#include <qpopupmenu.h>
-#include <qsizegrip.h>
-#include <qpushbutton.h>
-#include <qwhatsthis.h>
-#include <qmetaobject.h>
-#include <qtooltip.h>
-#include <qfeatures.h>
-#include <qaccel.h>
-#include <qpixmapcache.h>
-#include <qbitmap.h>
-#include <qsplitter.h>
+#include <ntqevent.h>
+#include <ntqpainter.h>
+#include <ntqpen.h>
+#include <ntqlabel.h>
+#include <ntqobjectlist.h>
+#include <ntqtimer.h>
+#include <ntqapplication.h>
+#include <ntqlayout.h>
+#include <ntqspinbox.h>
+#include <ntqstatusbar.h>
+#include <ntqapplication.h>
+#include <ntqpalette.h>
+#include <ntqmessagebox.h>
+#include <ntqpopupmenu.h>
+#include <ntqsizegrip.h>
+#include <ntqpushbutton.h>
+#include <ntqwhatsthis.h>
+#include <ntqmetaobject.h>
+#include <ntqtooltip.h>
+#include <ntqfeatures.h>
+#include <ntqaccel.h>
+#include <ntqpixmapcache.h>
+#include <ntqbitmap.h>
+#include <ntqsplitter.h>
 
 // FormWindow should be able to work to some limited degree
 // (existance, loading) without a MainWindow. Functions which require

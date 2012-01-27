@@ -1,12 +1,12 @@
 #include "setdataform.h"
 #include "chartform.h"
 
-#include <qcolordialog.h>
-#include <qcombobox.h>
-#include <qlayout.h>
-#include <qpixmap.h>
-#include <qpushbutton.h>
-#include <qtable.h>
+#include <ntqcolordialog.h>
+#include <ntqcombobox.h>
+#include <ntqlayout.h>
+#include <ntqpixmap.h>
+#include <ntqpushbutton.h>
+#include <ntqtable.h>
 
 #include "images/pattern01.xpm"
 #include "images/pattern02.xpm"

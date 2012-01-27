@@ -1,9 +1,9 @@
-#include <qtextcodecplugin.h>
-#include <qtextcodec.h>
-#include <qptrlist.h>
-#include <qapplication.h>
+#include <ntqtextcodecplugin.h>
+#include <ntqtextcodec.h>
+#include <ntqptrlist.h>
+#include <ntqapplication.h>
 
-#include <qgb18030codec.h>
+#include <ntqgb18030codec.h>
 #include <private/qfontcodecs_p.h>
 
 

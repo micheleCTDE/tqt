@@ -8,12 +8,12 @@
 *****************************************************************************/
 
 #include "menu.h"
-#include <qcursor.h>
-#include <qpopupmenu.h>
-#include <qapplication.h>
-#include <qmessagebox.h>
-#include <qpixmap.h>
-#include <qpainter.h>
+#include <ntqcursor.h>
+#include <ntqpopupmenu.h>
+#include <ntqapplication.h>
+#include <ntqmessagebox.h>
+#include <ntqpixmap.h>
+#include <ntqpainter.h>
 
 /* XPM */
 static const char * p1_xpm[] = {

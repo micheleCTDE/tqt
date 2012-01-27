@@ -37,7 +37,7 @@
 class TQWizard;
 class FormWindow;
 
-#include <qptrlist.h>
+#include <ntqptrlist.h>
 
 #include "wizardeditor.h"
 #include "command.h"

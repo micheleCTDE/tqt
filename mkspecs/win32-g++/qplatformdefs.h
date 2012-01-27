@@ -9,7 +9,7 @@
 
 // Get TQt defines/settings
 
-#include "qglobal.h"
+#include "ntqglobal.h"
 
 #include <tchar.h>
 #include <io.h>

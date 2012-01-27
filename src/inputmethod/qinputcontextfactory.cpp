@@ -36,12 +36,12 @@
 **********************************************************************/
 
 #include "qinputcontextinterface_p.h" // up here for GCC 2.7.* compatibility
-#include "qinputcontextfactory.h"
-#include "qinputcontext.h"
+#include "ntqinputcontextfactory.h"
+#include "ntqinputcontext.h"
 
 #ifndef QT_NO_IM
 
-#include "qapplication.h"
+#include "ntqapplication.h"
 
 #ifdef QT_THREAD_SUPPORT
 #include <private/qmutexpool_p.h>
@@ -49,7 +49,7 @@
 
 #include <stdlib.h>
 
-#include "qcleanuphandler.h"
+#include "ntqcleanuphandler.h"
 #include <private/qpluginmanager_p.h>
 #ifndef QT_NO_COMPONENT
 

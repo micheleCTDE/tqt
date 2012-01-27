@@ -10,8 +10,8 @@
 #ifndef FontDisplayer_H
 #define FontDisplayer_H
 
-#include <qframe.h>
-#include <qmainwindow.h>
+#include <ntqframe.h>
+#include <ntqmainwindow.h>
 
 class TQSlider;
 

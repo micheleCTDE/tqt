@@ -38,16 +38,16 @@
 **
 **********************************************************************/
 
-#include "qslider.h"
+#include "ntqslider.h"
 #ifndef QT_NO_SLIDER
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qtimer.h"
-#include "qbitmap.h"
-#include "qapplication.h"
-#include "qstyle.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqtimer.h"
+#include "ntqbitmap.h"
+#include "ntqapplication.h"
+#include "ntqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "qaccessible.h"
+#include "ntqaccessible.h"
 #endif
 
 static const int thresholdTime = 300;

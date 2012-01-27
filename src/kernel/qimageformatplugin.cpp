@@ -36,13 +36,13 @@
 **
 **********************************************************************/
 
-#include "qimageformatplugin.h"
+#include "ntqimageformatplugin.h"
 #ifndef QT_NO_IMAGEFORMATPLUGIN
 #include "qimageformatinterface_p.h"
-#include "qimage.h"
+#include "ntqimage.h"
 
 /*!
-    \class TQImageFormatPlugin qimageformatplugin.h
+    \class TQImageFormatPlugin ntqimageformatplugin.h
     \brief The TQImageFormatPlugin class provides an abstract base for custom image format plugins.
 
     \ingroup plugins

@@ -10,13 +10,13 @@
 #ifndef SCRIBBLE_H
 #define SCRIBBLE_H
 
-#include <qmainwindow.h>
-#include <qpen.h>
-#include <qpoint.h>
-#include <qpixmap.h>
-#include <qwidget.h>
-#include <qstring.h>
-#include <qpointarray.h>
+#include <ntqmainwindow.h>
+#include <ntqpen.h>
+#include <ntqpoint.h>
+#include <ntqpixmap.h>
+#include <ntqwidget.h>
+#include <ntqstring.h>
+#include <ntqpointarray.h>
 
 class TQMouseEvent;
 class TQResizeEvent;

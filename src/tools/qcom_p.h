@@ -52,8 +52,8 @@
 //
 
 #ifndef QT_H
-#include "qstringlist.h"
-#include "quuid.h"
+#include "ntqstringlist.h"
+#include "ntquuid.h"
 #endif // QT_H
 
 #if __GNUC__ - 0 > 3
@@ -289,7 +289,7 @@ public:		   \
 #endif
 #endif
 
-// this is duplicated at Q_PLUGIN_VERIFICATION_DATA in qgplugin.h
+// this is duplicated at Q_PLUGIN_VERIFICATION_DATA in ntqgplugin.h
 // NOTE: if you change pattern, you MUST change the pattern in
 // qcomlibrary.cpp as well.  changing the pattern will break all
 // backwards compatibility as well (no old plugins will be loaded).

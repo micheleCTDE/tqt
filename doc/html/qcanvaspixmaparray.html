@@ -33,7 +33,7 @@ body { background: #ffffff; color: black; }
 
 <p>The TQCanvasPixmapArray class provides an array of TQCanvasPixmaps.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qcanvas-h.html">qcanvas.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="qcanvas-h.html">ntqcanvas.h</a>&gt;</tt>
 <p><a href="qcanvaspixmaparray-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -80,7 +80,7 @@ Constructs an invalid array (i.e. <a href="#isValid">isValid</a>() will return F
 You must call <a href="#readPixmaps">readPixmaps</a>() before being able to use this
 TQCanvasPixmapArray.
 
-<h3 class=fn><a name="TQCanvasPixmapArray-2"></a>TQCanvasPixmapArray::TQCanvasPixmapArray ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;datafilenamepattern, int&nbsp;fc = 0 )
+<h3 class=fn><a name="TQCanvasPixmapArray-2"></a>TQCanvasPixmapArray::TQCanvasPixmapArray ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;datafilenamepattern, int&nbsp;fc = 0 )
 </h3>
 Constructs a TQCanvasPixmapArray from files.
 <p> The <em>fc</em> parameter sets the number of frames to be loaded for
@@ -96,14 +96,14 @@ the first (and only) frame.
 an image, or some other error occurs, the array ends up empty and
 <a href="#isValid">isValid</a>() returns FALSE.
 
-<h3 class=fn><a name="TQCanvasPixmapArray-3"></a>TQCanvasPixmapArray::TQCanvasPixmapArray ( <a href="qptrlist.html">TQPtrList</a>&lt;TQPixmap&gt;&nbsp;list, <a href="qptrlist.html">TQPtrList</a>&lt;TQPoint&gt;&nbsp;hotspots )
+<h3 class=fn><a name="TQCanvasPixmapArray-3"></a>TQCanvasPixmapArray::TQCanvasPixmapArray ( <a href="ntqptrlist.html">TQPtrList</a>&lt;TQPixmap&gt;&nbsp;list, <a href="ntqptrlist.html">TQPtrList</a>&lt;TQPoint&gt;&nbsp;hotspots )
 </h3>
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
-<p> Use <a href="#TQCanvasPixmapArray">TQCanvasPixmapArray::TQCanvasPixmapArray</a>( <a href="qvaluelist.html">TQValueList</a><TQPixmap>, <a href="qpointarray.html">TQPointArray</a> )
+<p> Use <a href="#TQCanvasPixmapArray">TQCanvasPixmapArray::TQCanvasPixmapArray</a>( <a href="ntqvaluelist.html">TQValueList</a><TQPixmap>, <a href="ntqpointarray.html">TQPointArray</a> )
 instead.
 <p> Constructs a TQCanvasPixmapArray from the list of TQPixmaps <em>list</em>. The <em>hotspots</em> list has to be of the same size as <em>list</em>.
 
-<h3 class=fn><a name="TQCanvasPixmapArray-4"></a>TQCanvasPixmapArray::TQCanvasPixmapArray ( <a href="qvaluelist.html">TQValueList</a>&lt;TQPixmap&gt;&nbsp;list, <a href="qpointarray.html">TQPointArray</a>&nbsp;hotspots = TQPointArray ( ) )
+<h3 class=fn><a name="TQCanvasPixmapArray-4"></a>TQCanvasPixmapArray::TQCanvasPixmapArray ( <a href="ntqvaluelist.html">TQValueList</a>&lt;TQPixmap&gt;&nbsp;list, <a href="ntqpointarray.html">TQPointArray</a>&nbsp;hotspots = TQPointArray ( ) )
 </h3>
 Constructs a TQCanvasPixmapArray from the list of TQPixmaps in the
 <em>list</em>. Each pixmap will get a hotspot according to the <em>hotspots</em> array. If no hotspots are specified, each one is set to
@@ -136,7 +136,7 @@ FALSE.
 <p> Use <a href="#isValid">isValid</a>() instead.
 <p> This returns FALSE if the array is valid, and TRUE if it is not.
 
-<h3 class=fn>bool <a name="readCollisionMasks"></a>TQCanvasPixmapArray::readCollisionMasks ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;filename )
+<h3 class=fn>bool <a name="readCollisionMasks"></a>TQCanvasPixmapArray::readCollisionMasks ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename )
 </h3>
 Reads new collision masks for the array.
 <p> By default, <a href="qcanvassprite.html">TQCanvasSprite</a> uses the image mask of a sprite to
@@ -154,7 +154,7 @@ the array will be flagged as invalid; otherwise this function
 returns TRUE.
 <p> <p>See also <a href="#isValid">isValid</a>().
 
-<h3 class=fn>bool <a name="readPixmaps"></a>TQCanvasPixmapArray::readPixmaps ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;filenamepattern, int&nbsp;fc = 0 )
+<h3 class=fn>bool <a name="readPixmaps"></a>TQCanvasPixmapArray::readPixmaps ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;filenamepattern, int&nbsp;fc = 0 )
 </h3>
 Reads one or more pixmaps into the pixmap array.
 <p> If <em>fc</em> is not 0, <em>filenamepattern</em> should contain "%1", e.g.

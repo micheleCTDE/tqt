@@ -7,16 +7,16 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qassistantclient.h>
-#include <qfiledialog.h>
-#include <qmenubar.h>
-#include <qpopupmenu.h>
-#include <qstatusbar.h>
-#include <qtable.h>
-#include <qtoolbar.h>
-#include <qtoolbutton.h>
-#include <qtooltip.h>
+#include <ntqapplication.h>
+#include <ntqassistantclient.h>
+#include <ntqfiledialog.h>
+#include <ntqmenubar.h>
+#include <ntqpopupmenu.h>
+#include <ntqstatusbar.h>
+#include <ntqtable.h>
+#include <ntqtoolbar.h>
+#include <ntqtoolbutton.h>
+#include <ntqtooltip.h>
 
 #include "mainwindow.h"
 #include "tooltip.h"
@@ -114,5 +114,5 @@ MainWindow::~MainWindow()
 void MainWindow::assistantSlot()
 {
     TQString docsPath = TQDir("../../doc").absPath();
-    assistant->showPage( TQString("%1/html/qassistantclient.html").arg(docsPath) );
+    assistant->showPage( TQString("%1/html/ntqassistantclient.html").arg(docsPath) );
 }

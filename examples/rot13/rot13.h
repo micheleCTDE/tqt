@@ -14,7 +14,7 @@
 #ifndef ROT13_H
 #define ROT13_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 class TQMultiLineEdit;
 

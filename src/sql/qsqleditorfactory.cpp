@@ -38,20 +38,20 @@
 **
 **********************************************************************/
 
-#include "qsqleditorfactory.h"
+#include "ntqsqleditorfactory.h"
 
 #ifndef QT_NO_SQL_EDIT_WIDGETS
 
-#include "qsqlfield.h"
-#include "qcleanuphandler.h"
-#include "qlabel.h"
-#include "qlineedit.h"
-#include "qspinbox.h"
-#include "qcombobox.h"
-#include "qdatetimeedit.h"
+#include "ntqsqlfield.h"
+#include "ntqcleanuphandler.h"
+#include "ntqlabel.h"
+#include "ntqlineedit.h"
+#include "ntqspinbox.h"
+#include "ntqcombobox.h"
+#include "ntqdatetimeedit.h"
 
 /*!
-    \class TQSqlEditorFactory qsqleditorfactory.h
+    \class TQSqlEditorFactory ntqsqleditorfactory.h
     \brief The TQSqlEditorFactory class is used to create the editors
     used by TQDataTable and TQSqlForm.
 

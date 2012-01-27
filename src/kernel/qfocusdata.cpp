@@ -38,10 +38,10 @@
 **
 **********************************************************************/
 
-#include "qfocusdata.h"
+#include "ntqfocusdata.h"
 
 /*!
-    \class TQFocusData qfocusdata.h
+    \class TQFocusData ntqfocusdata.h
     \brief The TQFocusData class maintains the list of widgets in the focus
     chain.
 

@@ -42,7 +42,7 @@
  *****************************************************************************/
 
 /*!
-    \class QAsciiDict qasciidict.h
+    \class QAsciiDict ntqasciidict.h
     \brief The QAsciiDict class is a template class that provides a dictionary based on char* keys.
 
     \ingroup collection
@@ -338,7 +338,7 @@
  *****************************************************************************/
 
 /*!
-    \class QAsciiDictIterator qasciidict.h
+    \class QAsciiDictIterator ntqasciidict.h
     \brief The QAsciiDictIterator class provides an iterator for QAsciiDict collections.
 
     \ingroup collection

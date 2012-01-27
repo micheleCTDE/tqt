@@ -183,11 +183,11 @@ wince-* {
 	CONFIG -= incremental
 	message( ...removing plugin stuff... (not permanent) )
 	HEADERS -= $$TOOLS_CPP/qcomlibrary.h \
-		   $$KERNEL_CPP/qgplugin.h \
-		   $$KERNEL_CPP/qimageformatplugin.h \
-		   $$STYLES_CPP/qstyleplugin.h \
-		   $$CODECS_CPP/qtextcodecplugin.h \
-		   $$WIDGETS_CPP/qwidgetplugin.h
+		   $$KERNEL_CPP/ntqgplugin.h \
+		   $$KERNEL_CPP/ntqimageformatplugin.h \
+		   $$STYLES_CPP/ntqstyleplugin.h \
+		   $$CODECS_CPP/ntqtextcodecplugin.h \
+		   $$WIDGETS_CPP/ntqwidgetplugin.h
 
 	SOURCES -= $$TOOLS_CPP/qcomlibrary.cpp \
 		   $$KERNEL_CPP/qgplugin.cpp \

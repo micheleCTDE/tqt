@@ -2,7 +2,7 @@
 #define TQISCIICODEC_H
 
 #ifndef QT_H
-#include "qtextcodec.h"
+#include "ntqtextcodec.h"
 #endif // QT_H
 
 #ifndef QT_NO_CODECS

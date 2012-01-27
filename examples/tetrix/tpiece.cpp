@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "tpiece.h"
-#include "qstring.h"
+#include "ntqstring.h"
 #include <stdlib.h>
 
 void TetrixPiece::rotateLeft()

@@ -38,8 +38,8 @@
 **
 **********************************************************************/
 
-#include "qhostaddress.h"
-#include "qstringlist.h"
+#include "ntqhostaddress.h"
+#include "ntqstringlist.h"
 
 #ifndef QT_NO_NETWORK
 class TQHostAddressPrivate
@@ -83,7 +83,7 @@ TQHostAddressPrivate::TQHostAddressPrivate(const Q_IPV6ADDR &a_) : a(0), isIp4(F
 }
 
 /*!
-    \class TQHostAddress qhostaddress.h
+    \class TQHostAddress ntqhostaddress.h
     \brief The TQHostAddress class provides an IP address.
 \if defined(commercial)
     It is part of the <a href="commercialeditions.html">TQt Enterprise Edition</a>.

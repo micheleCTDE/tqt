@@ -33,7 +33,7 @@ body { background: #ffffff; color: black; }
 
    
 <p> 
-This example displays a <a href="qtable.html">TQTable</a> and some <a href="qtableitem.html">TQTableItem</a>s.
+This example displays a <a href="ntqtable.html">TQTable</a> and some <a href="qtableitem.html">TQTableItem</a>s.
 <p> <hr>
 <p> Implementation:
 <p> <pre>/****************************************************************************
@@ -46,11 +46,11 @@ This example displays a <a href="qtable.html">TQTable</a> and some <a href="qtab
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">qapplication.h</a>&gt;
-#include &lt;<a href="qtable-h.html">qtable.h</a>&gt;
-#include &lt;<a href="qimage-h.html">qimage.h</a>&gt;
-#include &lt;<a href="qpixmap-h.html">qpixmap.h</a>&gt;
-#include &lt;<a href="qstringlist-h.html">qstringlist.h</a>&gt;
+#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="qtable-h.html">ntqtable.h</a>&gt;
+#include &lt;<a href="qimage-h.html">ntqimage.h</a>&gt;
+#include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
+#include &lt;<a href="qstringlist-h.html">ntqstringlist.h</a>&gt;
 
 // TQt logo: static const char *qtlogo_xpm[]
 #include "qtlogo.xpm"
@@ -64,35 +64,35 @@ const int numCols = 10;
 
 int main( int argc, char **argv )
 {
-    <a href="qapplication.html">TQApplication</a> app( argc, argv );
+    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
 
-    <a href="qtable.html">TQTable</a> table( numRows, numCols );
+    <a href="ntqtable.html">TQTable</a> table( numRows, numCols );
 
-<a name="x2800"></a>    <a href="qheader.html">TQHeader</a> *header = table.<a href="qtable.html#horizontalHeader">horizontalHeader</a>();
-<a name="x2798"></a>    header-&gt;<a href="qheader.html#setLabel">setLabel</a>( 0, TQObject::tr( "Tiny" ), 40 );
-    header-&gt;<a href="qheader.html#setLabel">setLabel</a>( 1, TQObject::tr( "Checkboxes" ) );
-    header-&gt;<a href="qheader.html#setLabel">setLabel</a>( 5, TQObject::tr( "Combos" ) );
-<a name="x2802"></a>    table.<a href="qtable.html#setColumnMovingEnabled">setColumnMovingEnabled</a>(TRUE);
+<a name="x2800"></a>    <a href="ntqheader.html">TQHeader</a> *header = table.<a href="ntqtable.html#horizontalHeader">horizontalHeader</a>();
+<a name="x2798"></a>    header-&gt;<a href="ntqheader.html#setLabel">setLabel</a>( 0, TQObject::tr( "Tiny" ), 40 );
+    header-&gt;<a href="ntqheader.html#setLabel">setLabel</a>( 1, TQObject::tr( "Checkboxes" ) );
+    header-&gt;<a href="ntqheader.html#setLabel">setLabel</a>( 5, TQObject::tr( "Combos" ) );
+<a name="x2802"></a>    table.<a href="ntqtable.html#setColumnMovingEnabled">setColumnMovingEnabled</a>(TRUE);
 
-    <a href="qimage.html">TQImage</a> img( qtlogo_xpm );
-<a name="x2801"></a><a name="x2799"></a>    <a href="qpixmap.html">TQPixmap</a> pix = img.<a href="qimage.html#scaleHeight">scaleHeight</a>( table.<a href="qtable.html#rowHeight">rowHeight</a>(3) );
-<a name="x2804"></a>    table.<a href="qtable.html#setPixmap">setPixmap</a>( 3, 2, pix );
-<a name="x2805"></a>    table.<a href="qtable.html#setText">setText</a>( 3, 2, "A Pixmap" );
+    <a href="ntqimage.html">TQImage</a> img( qtlogo_xpm );
+<a name="x2801"></a><a name="x2799"></a>    <a href="ntqpixmap.html">TQPixmap</a> pix = img.<a href="ntqimage.html#scaleHeight">scaleHeight</a>( table.<a href="ntqtable.html#rowHeight">rowHeight</a>(3) );
+<a name="x2804"></a>    table.<a href="ntqtable.html#setPixmap">setPixmap</a>( 3, 2, pix );
+<a name="x2805"></a>    table.<a href="ntqtable.html#setText">setText</a>( 3, 2, "A Pixmap" );
 
-    <a href="qstringlist.html">TQStringList</a> comboEntries;
+    <a href="ntqstringlist.html">TQStringList</a> comboEntries;
     comboEntries &lt;&lt; "one" &lt;&lt; "two" &lt;&lt; "three" &lt;&lt; "four";
 
     for ( int i = 0; i &lt; numRows; ++i ){
         <a href="qcombotableitem.html">TQComboTableItem</a> * item = new <a href="qcombotableitem.html">TQComboTableItem</a>( &amp;table, comboEntries, FALSE );
 <a name="x2797"></a>        item-&gt;<a href="qcombotableitem.html#setCurrentItem">setCurrentItem</a>( i % 4 );
-<a name="x2803"></a>        table.<a href="qtable.html#setItem">setItem</a>( i, 5, item );
+<a name="x2803"></a>        table.<a href="ntqtable.html#setItem">setItem</a>( i, 5, item );
     }
     for ( int j = 0; j &lt; numRows; ++j )
-        table.<a href="qtable.html#setItem">setItem</a>( j, 1, new <a href="qchecktableitem.html">TQCheckTableItem</a>( &amp;table, "Check me" ) );
+        table.<a href="ntqtable.html#setItem">setItem</a>( j, 1, new <a href="qchecktableitem.html">TQCheckTableItem</a>( &amp;table, "Check me" ) );
 
-    app.<a href="qapplication.html#setMainWidget">setMainWidget</a>( &amp;table );
-    table.<a href="qwidget.html#show">show</a>();
-    return app.<a href="qapplication.html#exec">exec</a>();
+    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;table );
+    table.<a href="ntqwidget.html#show">show</a>();
+    return app.<a href="ntqapplication.html#exec">exec</a>();
 }
 </pre>
 

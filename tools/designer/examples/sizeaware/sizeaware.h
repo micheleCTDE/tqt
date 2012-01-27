@@ -1,6 +1,6 @@
 #ifndef SIZEAWARE_H
 #define SIZEAWARE_H
-#include <qdialog.h>
+#include <ntqdialog.h>
 
 class SizeAware : public TQDialog
 {

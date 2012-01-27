@@ -1,11 +1,11 @@
 #include "remotectrlimpl.h"
 
-#include <qpushbutton.h>
-#include <qlineedit.h>
-#include <qsocket.h>
-#include <qfiledialog.h>
-#include <qcolordialog.h>
-#include <qimage.h>
+#include <ntqpushbutton.h>
+#include <ntqlineedit.h>
+#include <ntqsocket.h>
+#include <ntqfiledialog.h>
+#include <ntqcolordialog.h>
+#include <ntqimage.h>
 
 RemoteCtrlImpl::RemoteCtrlImpl( TQSocket *s )
 {

@@ -7,11 +7,11 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qtable.h>
-#include <qimage.h>
-#include <qpixmap.h>
-#include <qstringlist.h>
+#include <ntqapplication.h>
+#include <ntqtable.h>
+#include <ntqimage.h>
+#include <ntqpixmap.h>
+#include <ntqstringlist.h>
 
 // TQt logo: static const char *qtlogo_xpm[]
 #include "qtlogo.xpm"

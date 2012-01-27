@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qhgroupbox.h"
+#include "ntqhgroupbox.h"
 #ifndef QT_NO_HGROUPBOX
 
 /*!
-    \class TQHGroupBox qhgroupbox.h
+    \class TQHGroupBox ntqhgroupbox.h
 
     \brief The TQHGroupBox widget organizes widgets in a group with one
     horizontal row.

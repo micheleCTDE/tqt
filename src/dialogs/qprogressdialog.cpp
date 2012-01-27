@@ -38,19 +38,19 @@
 **
 **********************************************************************/
 
-#include "qprogressdialog.h"
+#include "ntqprogressdialog.h"
 
 #ifndef QT_NO_PROGRESSDIALOG
 
-#include "qaccel.h"
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qdatetime.h"
-#include "qapplication.h"
-#include "qstyle.h"
-#include "qpushbutton.h"
-#include "qcursor.h"
-#include "qtimer.h"
+#include "ntqaccel.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqdatetime.h"
+#include "ntqapplication.h"
+#include "ntqstyle.h"
+#include "ntqpushbutton.h"
+#include "ntqcursor.h"
+#include "ntqtimer.h"
 #include <limits.h>
 
 // If the operation is expected to take this long (as predicted by
@@ -100,7 +100,7 @@ public:
 
 
 /*!
-  \class TQProgressDialog qprogressdialog.h
+  \class TQProgressDialog ntqprogressdialog.h
   \brief The TQProgressDialog class provides feedback on the progress of a slow operation.
   \ingroup dialogs
   \mainclass

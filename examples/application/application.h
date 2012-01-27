@@ -10,7 +10,7 @@
 #ifndef APPLICATION_H
 #define APPLICATION_H
 
-#include <qmainwindow.h>
+#include <ntqmainwindow.h>
 
 class TQTextEdit;
 

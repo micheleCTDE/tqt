@@ -7,7 +7,7 @@
 #ifndef LCDRANGE_H
 #define LCDRANGE_H
 
-#include <qvbox.h>
+#include <ntqvbox.h>
 
 class TQSlider;
 

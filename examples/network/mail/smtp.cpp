@@ -9,13 +9,13 @@
 
 #include "smtp.h"
 
-#include <qtextstream.h>
-#include <qsocket.h>
-#include <qdns.h>
-#include <qtimer.h>
-#include <qapplication.h>
-#include <qmessagebox.h>
-#include <qregexp.h>
+#include <ntqtextstream.h>
+#include <ntqsocket.h>
+#include <ntqdns.h>
+#include <ntqtimer.h>
+#include <ntqapplication.h>
+#include <ntqmessagebox.h>
+#include <ntqregexp.h>
 
 
 Smtp::Smtp( const TQString &from, const TQString &to,

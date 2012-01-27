@@ -38,13 +38,13 @@
 **
 **********************************************************************/
 
-#include "qsqlerror.h"
-#include <qmessagebox.h>
+#include "ntqsqlerror.h"
+#include <ntqmessagebox.h>
 
 #ifndef QT_NO_SQL
 
 /*!
-    \class TQSqlError qsqlerror.h
+    \class TQSqlError ntqsqlerror.h
     \brief The TQSqlError class provides SQL database error information.
 
     \ingroup database

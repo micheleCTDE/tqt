@@ -34,10 +34,10 @@
 #ifndef OUTPUTWINDOW_H
 #define OUTPUTWINDOW_H
 
-#include <qtabwidget.h>
-#include <qstringlist.h>
-#include <qvaluelist.h>
-#include <qlistview.h>
+#include <ntqtabwidget.h>
+#include <ntqstringlist.h>
+#include <ntqvaluelist.h>
+#include <ntqlistview.h>
 
 struct DesignerOutputDock;
 class TQTextEdit;

@@ -38,19 +38,19 @@
 **
 **********************************************************************/
 
-#include "qmessagebox.h"
+#include "ntqmessagebox.h"
 
 #ifndef QT_NO_MESSAGEBOX
 
-#include "qaccel.h"
-#include "qlabel.h"
-#include "qpushbutton.h"
-#include "qimage.h"
-#include "qapplication.h"
-#include "qstyle.h"
-#include "qobjectlist.h"
+#include "ntqaccel.h"
+#include "ntqlabel.h"
+#include "ntqpushbutton.h"
+#include "ntqimage.h"
+#include "ntqapplication.h"
+#include "ntqstyle.h"
+#include "ntqobjectlist.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "qaccessible.h"
+#include "ntqaccessible.h"
 #endif
 #if defined QT_NON_COMMERCIAL
 #include "qnc_win.h"

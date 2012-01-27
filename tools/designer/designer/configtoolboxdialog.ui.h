@@ -34,7 +34,7 @@
 #include "mainwindow.h"
 #include "widgetaction.h"
 #include "listviewdnd.h"
-#include <qlistview.h>
+#include <ntqlistview.h>
 
 void ConfigToolboxDialog::init()
 {

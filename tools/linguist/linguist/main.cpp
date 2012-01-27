@@ -33,14 +33,14 @@
 
 #include "trwindow.h"
 
-#include <qapplication.h>
-#include <qlabel.h>
-#include <qpixmap.h>
-#include <qtimer.h>
-#include <qtextcodec.h>
-#include <qtranslator.h>
-#include <qsettings.h>
-#include <qsplashscreen.h>
+#include <ntqapplication.h>
+#include <ntqlabel.h>
+#include <ntqpixmap.h>
+#include <ntqtimer.h>
+#include <ntqtextcodec.h>
+#include <ntqtranslator.h>
+#include <ntqsettings.h>
+#include <ntqsplashscreen.h>
 
 int main( int argc, char **argv )
 {

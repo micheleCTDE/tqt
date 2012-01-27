@@ -39,10 +39,10 @@
 #include "qtextengine_p.h"
 
 #include "qscriptengine_p.h"
-#include <qfont.h>
+#include <ntqfont.h>
 #include "qfontdata_p.h"
 #include "qfontengine_p.h"
-#include <qstring.h>
+#include <ntqstring.h>
 #include <private/qunicodetables_p.h>
 #include <stdlib.h>
 

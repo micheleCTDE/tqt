@@ -34,7 +34,7 @@
 #ifndef HELPWINDOW_H
 #define HELPWINDOW_H
 
-#include <qtextbrowser.h>
+#include <ntqtextbrowser.h>
 
 class MainWindow;
 class TQKeyEvent;

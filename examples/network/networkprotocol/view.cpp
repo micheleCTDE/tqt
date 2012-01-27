@@ -9,10 +9,10 @@
 
 #include "view.h"
 
-#include <qlabel.h>
-#include <qpushbutton.h>
-#include <qmultilineedit.h>
-#include <qfiledialog.h>
+#include <ntqlabel.h>
+#include <ntqpushbutton.h>
+#include <ntqmultilineedit.h>
+#include <ntqfiledialog.h>
 
 View::View()
     : TQVBox()

@@ -2,20 +2,20 @@
 #include "wrapper.h"
 #include "../textdrawing/textedit.h"
 
-#include <qaction.h>
-#include <qlayout.h>
-#include <qvbox.h>
-#include <qworkspace.h>
-#include <qpopupmenu.h>
-#include <qmenubar.h>
-#include <qtoolbar.h>
-#include <qtoolbutton.h>
-#include <qpixmap.h>
-#include <qiconset.h>
-#include <qapplication.h>
-#include <qwidgetlist.h>
-#include <qlabel.h>
-#include <qtextedit.h>
+#include <ntqaction.h>
+#include <ntqlayout.h>
+#include <ntqvbox.h>
+#include <ntqworkspace.h>
+#include <ntqpopupmenu.h>
+#include <ntqmenubar.h>
+#include <ntqtoolbar.h>
+#include <ntqtoolbutton.h>
+#include <ntqpixmap.h>
+#include <ntqiconset.h>
+#include <ntqapplication.h>
+#include <ntqwidgetlist.h>
+#include <ntqlabel.h>
+#include <ntqtextedit.h>
 
 
 static int windowIdNumber = 5000;

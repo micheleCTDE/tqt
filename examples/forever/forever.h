@@ -14,7 +14,7 @@
 #ifndef FOREVER_H
 #define FOREVER_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 
 const int numColors = 120;

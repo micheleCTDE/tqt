@@ -31,11 +31,11 @@
 **
 **********************************************************************/
 
-#include <qlistview.h>
-#include <qgroupbox.h>
-#include <qlineedit.h>
-#include <qcombobox.h>
-#include <qmessagebox.h>
+#include <ntqlistview.h>
+#include <ntqgroupbox.h>
+#include <ntqlineedit.h>
+#include <ntqcombobox.h>
+#include <ntqmessagebox.h>
 
 #include "metadatabase.h"
 #include "formwindow.h"

@@ -8,17 +8,17 @@
 *****************************************************************************/
 
 #include "imagetexteditor.h"
-#include <qimage.h>
-#include <qlayout.h>
-#include <qgrid.h>
-#include <qvbox.h>
-#include <qhbox.h>
-#include <qcombobox.h>
-#include <qmultilineedit.h>
-#include <qlabel.h>
-#include <qlineedit.h>
-#include <qlistbox.h>
-#include <qpushbutton.h>
+#include <ntqimage.h>
+#include <ntqlayout.h>
+#include <ntqgrid.h>
+#include <ntqvbox.h>
+#include <ntqhbox.h>
+#include <ntqcombobox.h>
+#include <ntqmultilineedit.h>
+#include <ntqlabel.h>
+#include <ntqlineedit.h>
+#include <ntqlistbox.h>
+#include <ntqpushbutton.h>
 
 
 ImageTextEditor::ImageTextEditor( TQImage& i, TQWidget *parent, const char *name, WFlags f ) :

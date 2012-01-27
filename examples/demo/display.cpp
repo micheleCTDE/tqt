@@ -9,15 +9,15 @@
 
 #include "display.h"
 
-#include <qpainter.h>
-#include <qlayout.h>
-#include <qtimer.h>
-#include <qpushbutton.h>
-#include <qframe.h>
-#include <qdial.h>
-#include <qlcdnumber.h>
-#include <qprogressbar.h>
-#include <qspinbox.h>
+#include <ntqpainter.h>
+#include <ntqlayout.h>
+#include <ntqtimer.h>
+#include <ntqpushbutton.h>
+#include <ntqframe.h>
+#include <ntqdial.h>
+#include <ntqlcdnumber.h>
+#include <ntqprogressbar.h>
+#include <ntqspinbox.h>
 
 #include <math.h>
 

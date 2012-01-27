@@ -1,5 +1,5 @@
 #include "sizeaware.h"
-#include <qsettings.h>
+#include <ntqsettings.h>
 
 
 SizeAware::SizeAware( TQDialog *parent, const char *name, bool modal )

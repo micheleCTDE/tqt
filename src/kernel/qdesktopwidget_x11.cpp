@@ -36,9 +36,9 @@
 **
 **********************************************************************/
 
-#include "qdesktopwidget.h"
-#include "qapplication.h"
-#include "qobjectlist.h"
+#include "ntqdesktopwidget.h"
+#include "ntqapplication.h"
+#include "ntqobjectlist.h"
 #include "qt_x11_p.h"
 #include <cstdlib>
 

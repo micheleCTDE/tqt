@@ -10,9 +10,9 @@
 #ifndef BIFF_H
 #define BIFF_H
 
-#include <qwidget.h>
-#include <qdatetime.h>
-#include <qpixmap.h>
+#include <ntqwidget.h>
+#include <ntqdatetime.h>
+#include <ntqpixmap.h>
 
 
 class Biff : public TQWidget

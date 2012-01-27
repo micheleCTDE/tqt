@@ -34,9 +34,9 @@
 #ifndef CONF_H
 #define CONF_H
 
-#include <qfont.h>
-#include <qcolor.h>
-#include <qmap.h>
+#include <ntqfont.h>
+#include <ntqcolor.h>
+#include <ntqmap.h>
 
 struct ConfigStyle
 {

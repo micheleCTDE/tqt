@@ -8,9 +8,9 @@
 *****************************************************************************/
 
 #include "qtetrix.h"
-#include <qapplication.h>
-#include <qlabel.h>
-#include <qdatetime.h>
+#include <ntqapplication.h>
+#include <ntqlabel.h>
+#include <ntqdatetime.h>
 
 
 void drawTetrixButton( TQPainter *p, int x, int y, int w, int h,

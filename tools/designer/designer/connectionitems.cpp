@@ -37,13 +37,13 @@
 #include "metadatabase.h"
 #include "widgetfactory.h"
 #include "project.h"
-#include <qpainter.h>
-#include <qcombobox.h>
-#include <qmetaobject.h>
-#include <qcombobox.h>
-#include <qlistbox.h>
-#include <qaction.h>
-#include <qdatabrowser.h>
+#include <ntqpainter.h>
+#include <ntqcombobox.h>
+#include <ntqmetaobject.h>
+#include <ntqcombobox.h>
+#include <ntqlistbox.h>
+#include <ntqaction.h>
+#include <ntqdatabrowser.h>
 
 static const char* const ignore_slots[] = {
     "destroyed()",

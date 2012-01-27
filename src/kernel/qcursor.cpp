@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qcursor.h"
+#include "ntqcursor.h"
 
 #ifndef QT_NO_CURSOR
 
-#include "qbitmap.h"
-#include "qimage.h"
-#include "qdatastream.h"
+#include "ntqbitmap.h"
+#include "ntqimage.h"
+#include "ntqdatastream.h"
 
 
 /*!
-    \class TQCursor qcursor.h
+    \class TQCursor ntqcursor.h
 
     \brief The TQCursor class provides a mouse cursor with an arbitrary
     shape.

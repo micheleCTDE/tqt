@@ -7,7 +7,7 @@
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
 
-#include <qmainwindow.h>
+#include <ntqmainwindow.h>
 
 class MainWindow : public TQMainWindow
 {

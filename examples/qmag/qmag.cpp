@@ -7,17 +7,17 @@
 **
 *****************************************************************************/
 
-#include <qcombobox.h>
-#include <qpushbutton.h>
-#include <qpixmap.h>
-#include <qimage.h>
-#include <qlabel.h>
-#include <qfiledialog.h>
-#include <qregexp.h>
+#include <ntqcombobox.h>
+#include <ntqpushbutton.h>
+#include <ntqpixmap.h>
+#include <ntqimage.h>
+#include <ntqlabel.h>
+#include <ntqfiledialog.h>
+#include <ntqregexp.h>
 
-#include <qapplication.h>
-#include <qpainter.h>
-#include <qwmatrix.h>
+#include <ntqapplication.h>
+#include <ntqpainter.h>
+#include <ntqwmatrix.h>
 
 
 class MagWidget : public TQWidget

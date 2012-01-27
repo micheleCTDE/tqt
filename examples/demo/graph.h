@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 class TQStyle;
 class TQListBox;
 class TQListBoxItem;

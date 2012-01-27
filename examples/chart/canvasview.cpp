@@ -1,10 +1,10 @@
 #include "canvasview.h"
 #include "chartform.h"
 
-#include <qcursor.h>
-#include <qpoint.h>
-#include <qpopupmenu.h>
-#include <qstatusbar.h>
+#include <ntqcursor.h>
+#include <ntqpoint.h>
+#include <ntqpopupmenu.h>
+#include <ntqstatusbar.h>
 
 
 void CanvasView::contentsContextMenuEvent( TQContextMenuEvent * )

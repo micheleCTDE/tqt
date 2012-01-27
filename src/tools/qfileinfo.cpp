@@ -40,11 +40,11 @@
 
 #include "qplatformdefs.h"
 
-#include "qfileinfo.h"
-#include "qdatetime.h"
-#include "qdir.h"
+#include "ntqfileinfo.h"
+#include "ntqdatetime.h"
+#include "ntqdir.h"
 #include "qfiledefs_p.h"
-#include "qdeepcopy.h"
+#include "ntqdeepcopy.h"
 #if defined(QT_LARGEFILE_SUPPORT) && !defined(QT_ABI_QT4)
 #include <limits.h>
 #endif

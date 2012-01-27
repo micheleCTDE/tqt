@@ -39,7 +39,7 @@
 **********************************************************************/
 
 /*!
-    \class TQGLColormap qglcolormap.h
+    \class TQGLColormap ntqglcolormap.h
     \brief The TQGLColormap class is used for installing custom colormaps into
     TQGLWidgets.
 \if defined(commercial)
@@ -73,8 +73,8 @@
 
     Example of use:
     \code
-    #include <qapplication.h>
-    #include <qglcolormap.h>
+    #include <ntqapplication.h>
+    #include <ntqglcolormap.h>
 
     int main()
     {
@@ -97,8 +97,8 @@
     \sa TQGLWidget::setColormap(), TQGLWidget::colormap()
 */
 
-#include "qglcolormap.h"
-#include "qmemarray.h"
+#include "ntqglcolormap.h"
+#include "ntqmemarray.h"
 
 
 /*!

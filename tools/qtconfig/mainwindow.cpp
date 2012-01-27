@@ -36,24 +36,24 @@
 #include "previewframe.h"
 #include "paletteeditoradvanced.h"
 
-#include <qlabel.h>
-#include <qapplication.h>
-#include <qcombobox.h>
-#include <qstylefactory.h>
-#include <qinputcontextfactory.h>
-#include <qobjectlist.h>
-#include <qfontdatabase.h>
-#include <qlineedit.h>
-#include <qlistbox.h>
-#include <qspinbox.h>
-#include <qcheckbox.h>
-#include <qfiledialog.h>
-#include <qaction.h>
-#include <qstatusbar.h>
-#include <qsettings.h>
-#include <qmessagebox.h>
-#include <qtextview.h>
-#include <qstyle.h>
+#include <ntqlabel.h>
+#include <ntqapplication.h>
+#include <ntqcombobox.h>
+#include <ntqstylefactory.h>
+#include <ntqinputcontextfactory.h>
+#include <ntqobjectlist.h>
+#include <ntqfontdatabase.h>
+#include <ntqlineedit.h>
+#include <ntqlistbox.h>
+#include <ntqspinbox.h>
+#include <ntqcheckbox.h>
+#include <ntqfiledialog.h>
+#include <ntqaction.h>
+#include <ntqstatusbar.h>
+#include <ntqsettings.h>
+#include <ntqmessagebox.h>
+#include <ntqtextview.h>
+#include <ntqstyle.h>
 
 #include <stdlib.h>
 

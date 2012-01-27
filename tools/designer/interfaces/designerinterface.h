@@ -48,12 +48,12 @@
 //
 
 #include <private/qcom_p.h>
-#include <qptrlist.h>
-#include <qstring.h>
-#include <qmap.h>
-#include <qstringlist.h>
-#include <qwidgetlist.h>
-#include <qobjectlist.h>
+#include <ntqptrlist.h>
+#include <ntqstring.h>
+#include <ntqmap.h>
+#include <ntqstringlist.h>
+#include <ntqwidgetlist.h>
+#include <ntqobjectlist.h>
 
 struct DesignerProject;
 struct DesignerDatabase;

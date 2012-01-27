@@ -5,9 +5,9 @@
 ** update this file, preserving your code. Create an init() function in place
 ** of a constructor, and a destroy() function in place of a destructor.
 *****************************************************************************/
-#include <qcolor.h>
-#include <qmap.h>
-#include <qstring.h>
+#include <ntqcolor.h>
+#include <ntqmap.h>
+#include <ntqstring.h>
 
 TQMap<TQString,TQColor> m_colors;
 

@@ -35,18 +35,18 @@
 #include "helpdialogimpl.h"
 #include "config.h"
 
-#include <qapplication.h>
-#include <qserversocket.h>
-#include <qsocket.h>
-#include <qpixmap.h>
-#include <qptrlist.h>
-#include <qstringlist.h>
-#include <qdir.h>
-#include <qmessagebox.h>
-#include <qguardedptr.h>
+#include <ntqapplication.h>
+#include <ntqserversocket.h>
+#include <ntqsocket.h>
+#include <ntqpixmap.h>
+#include <ntqptrlist.h>
+#include <ntqstringlist.h>
+#include <ntqdir.h>
+#include <ntqmessagebox.h>
+#include <ntqguardedptr.h>
 #include <stdlib.h>
 #include <stdio.h>
-#include <qtextcodec.h>
+#include <ntqtextcodec.h>
 
 #ifdef Q_WS_WIN
 #define INDEX_CHECK( text ) if( i+1 >= argc ) { TQMessageBox::information( 0, "TQt Assistant", text ); return 1; }

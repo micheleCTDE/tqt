@@ -11,8 +11,8 @@
 #define TICTAC_H
 
 
-#include <qpushbutton.h>
-#include <qptrvector.h>
+#include <ntqpushbutton.h>
+#include <ntqptrvector.h>
 
 class TQComboBox;
 class TQLabel;

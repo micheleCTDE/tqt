@@ -37,9 +37,9 @@
 **********************************************************************/
 
 #include "qeventloop_p.h" // includes qplatformdefs.h
-#include "qeventloop.h"
-#include "qapplication.h"
-#include "qbitarray.h"
+#include "ntqeventloop.h"
+#include "ntqapplication.h"
+#include "ntqbitarray.h"
 #include <stdlib.h>
 #include <sys/types.h>
 

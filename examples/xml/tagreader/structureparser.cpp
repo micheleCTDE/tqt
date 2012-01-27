@@ -10,7 +10,7 @@
 #include "structureparser.h"
 
 #include <stdio.h>
-#include <qstring.h>
+#include <ntqstring.h>
  
 bool StructureParser::startDocument()
 {

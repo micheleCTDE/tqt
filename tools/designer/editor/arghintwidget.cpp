@@ -32,11 +32,11 @@
 **********************************************************************/
 
 #include "arghintwidget.h"
-#include <qbutton.h>
-#include <qlabel.h>
-#include <qlayout.h>
-#include <qpainter.h>
-#include <qpixmap.h>
+#include <ntqbutton.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
+#include <ntqpainter.h>
+#include <ntqpixmap.h>
 
 static const char * left_xpm[] = {
 "16 16 3 1",

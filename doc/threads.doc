@@ -71,7 +71,7 @@ library.
 On both platforms, you should compile with the macro \c
 QT_THREAD_SUPPORT defined (e.g. compile with
 \c{-DQT_THREAD_SUPPORT}). On Windows, this is usually done by an
-entry in \c{qconfig.h}.
+entry in \c{ntqconfig.h}.
 
 \section1 The Thread Classes
 

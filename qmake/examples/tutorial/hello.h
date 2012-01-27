@@ -1,4 +1,4 @@
-#include <qpushbutton.h>
+#include <ntqpushbutton.h>
 
 class MyPushButton : public TQPushButton
 {

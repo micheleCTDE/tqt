@@ -31,18 +31,18 @@
 **
 **********************************************************************/
 
-#include <qapplication.h>
-#include <qtextstream.h>
-#include <qscrollview.h>
-#include <qfile.h>
-#include <qfont.h>
-#include <qvbox.h>
-#include <qlabel.h>
-#include <qstringlist.h>
-#include <qlistview.h>
-#include <qmainwindow.h>
-#include <qmessagebox.h>
-#include <qpainter.h>
+#include <ntqapplication.h>
+#include <ntqtextstream.h>
+#include <ntqscrollview.h>
+#include <ntqfile.h>
+#include <ntqfont.h>
+#include <ntqvbox.h>
+#include <ntqlabel.h>
+#include <ntqstringlist.h>
+#include <ntqlistview.h>
+#include <ntqmainwindow.h>
+#include <ntqmessagebox.h>
+#include <ntqpainter.h>
 #ifdef Q_WS_QWS
 #include <qmemorymanager_qws.h>
 #endif

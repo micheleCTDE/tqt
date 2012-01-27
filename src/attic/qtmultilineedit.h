@@ -16,8 +16,8 @@
 
 #ifndef QT_H
 #include "qttableview.h"
-#include "qstring.h"
-#include "qptrlist.h"
+#include "ntqstring.h"
+#include "ntqptrlist.h"
 #endif // QT_H
 
 #ifndef QT_NO_QTMULTILINEEDIT

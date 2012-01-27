@@ -42,11 +42,11 @@
 
 #ifndef QT_NO_IM
 #include "qmultiinputcontext.h"
-#include <qinputcontextfactory.h>
-#include <qstringlist.h>
-#include <qpopupmenu.h>
+#include <ntqinputcontextfactory.h>
+#include <ntqstringlist.h>
+#include <ntqpopupmenu.h>
 #ifndef QT_NO_IM_EXTENSIONS
-#include <qsettings.h>
+#include <ntqsettings.h>
 #endif
 
 #include <cstdlib>

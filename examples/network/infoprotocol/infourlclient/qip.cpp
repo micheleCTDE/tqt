@@ -7,10 +7,10 @@
 **
 *****************************************************************************/
 
-#include <qsocket.h>
-#include <qurlinfo.h>
-#include <qurloperator.h>
-#include <qtextstream.h>
+#include <ntqsocket.h>
+#include <ntqurlinfo.h>
+#include <ntqurloperator.h>
+#include <ntqtextstream.h>
 
 #include "qip.h"
 

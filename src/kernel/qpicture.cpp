@@ -38,23 +38,23 @@
 **
 **********************************************************************/
 
-#include "qpicture.h"
+#include "ntqpicture.h"
 
 #ifndef QT_NO_PICTURE
 
-#include "qpainter.h"
-#include "qpixmap.h"
-#include "qimage.h"
-#include "qfile.h"
-#include "qdatastream.h"
-#include "qpaintdevicemetrics.h"
+#include "ntqpainter.h"
+#include "ntqpixmap.h"
+#include "ntqimage.h"
+#include "ntqfile.h"
+#include "ntqdatastream.h"
+#include "ntqpaintdevicemetrics.h"
 
 #ifndef QT_NO_SVG
 #include "private/qsvgdevice_p.h"
 #endif
 
 /*!
-    \class TQPicture qpicture.h
+    \class TQPicture ntqpicture.h
     \brief The TQPicture class is a paint device that records and
     replays TQPainter commands.
 

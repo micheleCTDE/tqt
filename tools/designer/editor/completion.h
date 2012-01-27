@@ -34,10 +34,10 @@
 #ifndef COMPLETION_H
 #define COMPLETION_H
 
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qobject.h>
-#include <qmap.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqobject.h>
+#include <ntqmap.h>
 
 class TQTextDocument;
 class Editor;

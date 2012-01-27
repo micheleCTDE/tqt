@@ -6,10 +6,10 @@
 
 #include "mainwindow.h"
 
-#include <qapplication.h>
-#include <qstring.h>
-#include <qtextcodec.h>
-#include <qtranslator.h>
+#include <ntqapplication.h>
+#include <ntqstring.h>
+#include <ntqtextcodec.h>
+#include <ntqtranslator.h>
 
 int main( int argc, char **argv )
 {

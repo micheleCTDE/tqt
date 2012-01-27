@@ -3,8 +3,8 @@
 
 #include "structureparser.h"
 
-#include <qstring.h>
-#include <qlistview.h>
+#include <ntqstring.h>
+#include <ntqlistview.h>
 
 StructureParser::StructureParser( TQListView * t )
                 : TQXmlDefaultHandler()

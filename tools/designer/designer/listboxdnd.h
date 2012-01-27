@@ -34,8 +34,8 @@
 #ifndef LISTBOXDND_H
 #define LISTBOXDND_H
 
-#include <qptrlist.h>
-#include <qlistbox.h>
+#include <ntqptrlist.h>
+#include <ntqlistbox.h>
 #include "listdnd.h"
 
 typedef TQPtrList<TQListBoxItem> ListBoxItemList;

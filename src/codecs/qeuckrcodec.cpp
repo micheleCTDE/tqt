@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-/*! \class TQEucKrCodec qeuckrcodec.h
+/*! \class TQEucKrCodec ntqeuckrcodec.h
     \reentrant
     \ingroup i18n
 
@@ -92,7 +92,7 @@
     int heuristicNameMatch(const char* hint) const;
 */
 
-#include "qeuckrcodec.h"
+#include "ntqeuckrcodec.h"
 
 #ifndef QT_NO_BIG_CODECS
 

@@ -32,10 +32,10 @@
 **********************************************************************/
 
 #include "qcompletionedit.h"
-#include <qlistbox.h>
-#include <qsizegrip.h>
-#include <qapplication.h>
-#include <qvbox.h>
+#include <ntqlistbox.h>
+#include <ntqsizegrip.h>
+#include <ntqapplication.h>
+#include <ntqvbox.h>
 
 TQCompletionEdit::TQCompletionEdit( TQWidget *parent, const char *name )
     : TQLineEdit( parent, name ), aAdd( FALSE ), caseSensitive( FALSE )

@@ -31,13 +31,13 @@
 **
 **********************************************************************/
 
-#include <qapplication.h>
+#include <ntqapplication.h>
 #include <private/qpluginmanager_p.h>
-#include <qstringlist.h>
-#include <qdir.h>
+#include <ntqstringlist.h>
+#include <ntqdir.h>
 #include <stdio.h>
 #include "filterinterface.h"
-#include <qfileinfo.h>
+#include <ntqfileinfo.h>
 
 class Conv2ui {
 public:

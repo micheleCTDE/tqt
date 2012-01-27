@@ -38,10 +38,10 @@
 **
 **********************************************************************/
 
-#include "qdeepcopy.h"
+#include "ntqdeepcopy.h"
 
 /*!
-    \class TQDeepCopy qdeepcopy.h
+    \class TQDeepCopy ntqdeepcopy.h
     \brief The TQDeepCopy class is a template class which ensures that
     implicitly shared and explicitly shared classes reference unique
     data.

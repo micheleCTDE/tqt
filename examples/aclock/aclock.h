@@ -10,8 +10,8 @@
 #ifndef ACLOCK_H
 #define ACLOCK_H
 
-#include <qwidget.h>
-#include <qdatetime.h>
+#include <ntqwidget.h>
+#include <ntqdatetime.h>
 
 class TQTimer;
 class AnalogClock : public TQWidget		// analog clock widget

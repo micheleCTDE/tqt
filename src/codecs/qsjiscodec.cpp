@@ -42,7 +42,7 @@
 // a.k.a. Junji Takagi, and is included in TQt with the author's permission,
 // and the grateful thanks of the Trolltech team.
 
-/*! \class TQSjisCodec qsjiscodec.h
+/*! \class TQSjisCodec ntqsjiscodec.h
     \reentrant
     \ingroup i18n
   \brief The TQSjisCodec class provides conversion to and from Shift-JIS.
@@ -90,7 +90,7 @@
   SUCH DAMAGE.
 */
 
-#include "qsjiscodec.h"
+#include "ntqsjiscodec.h"
 
 #ifndef QT_NO_BIG_CODECS
 

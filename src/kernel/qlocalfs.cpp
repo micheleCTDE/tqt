@@ -38,22 +38,22 @@
 **
 **********************************************************************/
 
-#include "qlocalfs.h"
+#include "ntqlocalfs.h"
 
 #ifndef QT_NO_NETWORKPROTOCOL
 
-#include "qfileinfo.h"
-#include "qfile.h"
-#include "qurlinfo.h"
-#include "qapplication.h"
-#include "qurloperator.h"
-#include "qguardedptr.h"
+#include "ntqfileinfo.h"
+#include "ntqfile.h"
+#include "ntqurlinfo.h"
+#include "ntqapplication.h"
+#include "ntqurloperator.h"
+#include "ntqguardedptr.h"
 
 //#define TQLOCALFS_DEBUG
 
 
 /*!
-    \class TQLocalFs qlocalfs.h
+    \class TQLocalFs ntqlocalfs.h
     \brief The TQLocalFs class is an implementation of a
     TQNetworkProtocol that works on the local file system.
 \if defined(commercial)

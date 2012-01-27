@@ -41,8 +41,8 @@
 **********************************************************************/
 
 #ifndef QT_NO_IM
-#include <qinputcontextplugin.h>
-#include <qstringlist.h>
+#include <ntqinputcontextplugin.h>
+#include <ntqstringlist.h>
 
 
 class TQNoneInputContextPlugin : public TQInputContextPlugin

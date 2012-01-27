@@ -41,21 +41,21 @@
 #include "project.h"
 #include "mainwindow.h"
 
-#include <qapplication.h>
-#include <qobject.h>
-#include <qlayout.h>
-#include <qptrdict.h>
-#include <qobjectlist.h>
-#include <qstrlist.h>
-#include <qmetaobject.h>
-#include <qwidgetlist.h>
-#include <qmainwindow.h>
-#include <qregexp.h>
+#include <ntqapplication.h>
+#include <ntqobject.h>
+#include <ntqlayout.h>
+#include <ntqptrdict.h>
+#include <ntqobjectlist.h>
+#include <ntqstrlist.h>
+#include <ntqmetaobject.h>
+#include <ntqwidgetlist.h>
+#include <ntqmainwindow.h>
+#include <ntqregexp.h>
 #include <private/qpluginmanager_p.h>
-#include <qdatetime.h>
-#include <qfile.h>
-#include <qfileinfo.h>
-#include <qtextstream.h>
+#include <ntqdatetime.h>
+#include <ntqfile.h>
+#include <ntqfileinfo.h>
+#include <ntqtextstream.h>
 
 #include <stdlib.h>
 

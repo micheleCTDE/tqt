@@ -35,12 +35,12 @@
 #include "profile.h"
 #include "docuparser.h"
 
-#include <qapplication.h>
-#include <qdir.h>
-#include <qfile.h>
-#include <qfileinfo.h>
-#include <qsettings.h>
-#include <qxml.h>
+#include <ntqapplication.h>
+#include <ntqdir.h>
+#include <ntqfile.h>
+#include <ntqfileinfo.h>
+#include <ntqsettings.h>
+#include <ntqxml.h>
 
 static Config *static_configuration = 0;
 

@@ -42,7 +42,7 @@
  *****************************************************************************/
 
 /*!
-    \class QPtrVector qptrvector.h
+    \class QPtrVector ntqptrvector.h
     \brief The QPtrVector class is a template collection class that
     provides a vector (array).
 

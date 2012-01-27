@@ -41,7 +41,7 @@
 \title Qt Commercial Editions
 
 The Qt Professional and Enterprise Editions are the commercial
-versions of \link aboutqt.html Qt\endlink.
+versions of \link aboutntqt.html Qt\endlink.
 
 You may only write commercial, proprietary and non-free software if
 you have purchased the Professional Edition or the Enterprise
@@ -152,7 +152,7 @@ Phone, Norway office (for others): <strong>+47&nbsp;2160&nbsp;4800</strong>
     <td width="100" align="center"><b>X</b></td>
   </tr>
   <tr>
-    <td><a href="activeqt.html"><b>ActiveQt extension</b></a><br>
+    <td><a href="activentqt.html"><b>ActiveQt extension</b></a><br>
       Support for building and hosting ActiveX controls on Windows.</td>
     <td width="100" align="center"><br>
     </td>

@@ -35,8 +35,8 @@
 #define SOURCEEDITOR_H
 
 #include "../interfaces/editorinterface.h"
-#include <qvbox.h>
-#include <qguardedptr.h>
+#include <ntqvbox.h>
+#include <ntqguardedptr.h>
 
 class FormWindow;
 class TQCloseEvent;

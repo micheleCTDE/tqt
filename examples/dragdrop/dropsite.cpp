@@ -13,11 +13,11 @@
 
 #include "dropsite.h"
 #include "secret.h"
-#include <qevent.h>
-#include <qpixmap.h>
-#include <qdragobject.h>
-#include <qimage.h>
-#include <qdir.h>
+#include <ntqevent.h>
+#include <ntqpixmap.h>
+#include <ntqdragobject.h>
+#include <ntqimage.h>
+#include <ntqdir.h>
 
 
 DropSite::DropSite( TQWidget * parent, const char * name )

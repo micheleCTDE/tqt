@@ -10,7 +10,7 @@
 #ifndef GLINFO_H
 #define GLINFO_H
 
-#include <qstring.h>
+#include <ntqstring.h>
 
 class GLInfo
 {

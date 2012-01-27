@@ -33,9 +33,9 @@
 **********************************************************************/
 
 #include "kdevdlg2ui.h"
-#include <qdir.h>
-#include <qstring.h>
-#include <qptrstack.h>
+#include <ntqdir.h>
+#include <ntqstring.h>
+#include <ntqptrstack.h>
 
 /// some little helpers ///
 

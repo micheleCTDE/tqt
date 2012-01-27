@@ -4,12 +4,12 @@
 **
 ****************************************************************/
 
-#include <qapplication.h>
-#include <qpushbutton.h>
-#include <qlcdnumber.h>
-#include <qfont.h>
-#include <qvbox.h>
-#include <qgrid.h>
+#include <ntqapplication.h>
+#include <ntqpushbutton.h>
+#include <ntqlcdnumber.h>
+#include <ntqfont.h>
+#include <ntqvbox.h>
+#include <ntqgrid.h>
 
 #include "lcdrange.h"
 

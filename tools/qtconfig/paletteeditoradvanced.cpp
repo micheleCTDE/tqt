@@ -34,13 +34,13 @@
 #include "paletteeditoradvanced.h"
 #include "colorbutton.h"
 
-#include <qcheckbox.h>
-#include <qcombobox.h>
-#include <qapplication.h>
-#include <qpushbutton.h>
-#include <qlistbox.h>
-#include <qpainter.h>
-#include <qgroupbox.h>
+#include <ntqcheckbox.h>
+#include <ntqcombobox.h>
+#include <ntqapplication.h>
+#include <ntqpushbutton.h>
+#include <ntqlistbox.h>
+#include <ntqpainter.h>
+#include <ntqgroupbox.h>
 
 /*!
     Class used by PaletteEditor for bold combobox items

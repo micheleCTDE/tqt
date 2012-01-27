@@ -34,25 +34,25 @@
 #include "mainwindow.h"
 
 #include <stdlib.h>
-#include <qaction.h>
-#include <qwhatsthis.h>
-#include <qpopupmenu.h>
-#include <qmenubar.h>
-#include <qlineedit.h>
-#include <qtooltip.h>
-#include <qapplication.h>
-#include <qsignalmapper.h>
-#include <qstylefactory.h>
-#include <qworkspace.h>
-#include <qmessagebox.h>
-#include <qstatusbar.h>
-#include <qlistbox.h>
-#include <qclipboard.h>
-#include <qcombobox.h>
-#include <qspinbox.h>
-#include <qinputdialog.h>
-#include <qdatetimeedit.h>
-#include <qtextedit.h>
+#include <ntqaction.h>
+#include <ntqwhatsthis.h>
+#include <ntqpopupmenu.h>
+#include <ntqmenubar.h>
+#include <ntqlineedit.h>
+#include <ntqtooltip.h>
+#include <ntqapplication.h>
+#include <ntqsignalmapper.h>
+#include <ntqstylefactory.h>
+#include <ntqworkspace.h>
+#include <ntqmessagebox.h>
+#include <ntqstatusbar.h>
+#include <ntqlistbox.h>
+#include <ntqclipboard.h>
+#include <ntqcombobox.h>
+#include <ntqspinbox.h>
+#include <ntqinputdialog.h>
+#include <ntqdatetimeedit.h>
+#include <ntqtextedit.h>
 
 #include "defs.h"
 #include "project.h"
@@ -79,7 +79,7 @@
 #include "dbconnectionimpl.h"
 #endif
 #include "widgetaction.h"
-#include <qtoolbox.h>
+#include <ntqtoolbox.h>
 #include "startdialogimpl.h"
 #include "designerappiface.h"
 #include "connectiondialog.h"

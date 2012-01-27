@@ -42,7 +42,7 @@
  *****************************************************************************/
 
 /*!
-    \class QPtrStack qptrstack.h
+    \class QPtrStack ntqptrstack.h
     \brief The QPtrStack class is a template class that provides a stack.
 
     \ingroup tools

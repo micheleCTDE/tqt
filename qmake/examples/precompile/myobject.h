@@ -1,4 +1,4 @@
-#include <qobject.h>
+#include <ntqobject.h>
 
 class MyObject : public TQObject
 {

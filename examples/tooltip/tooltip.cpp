@@ -8,8 +8,8 @@
 *****************************************************************************/
 
 #include "tooltip.h"
-#include <qapplication.h>
-#include <qpainter.h>
+#include <ntqapplication.h>
+#include <ntqpainter.h>
 #include <stdlib.h>
 
 

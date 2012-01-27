@@ -68,11 +68,11 @@ in doc/dnd.doc, where the documentation system can see it. */
 
 #include "qplatformdefs.h"
 
-#include "qapplication.h"
+#include "ntqapplication.h"
 
 #ifndef QT_NO_DRAGANDDROP
 
-#include "qwidget.h"
+#include "ntqwidget.h"
 #include "qt_x11_p.h"
 
 #include <stdlib.h>

@@ -38,8 +38,8 @@
 
 #include "mingw_make.h"
 #include "option.h"
-#include <qregexp.h>
-#include <qdir.h>
+#include <ntqregexp.h>
+#include <ntqdir.h>
 #include <stdlib.h>
 #include <time.h>
 

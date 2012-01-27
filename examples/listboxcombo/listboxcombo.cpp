@@ -9,16 +9,16 @@
 
 #include "listboxcombo.h"
 
-#include <qcombobox.h>
-#include <qlistbox.h>
-#include <qhbox.h>
-#include <qpushbutton.h>
-#include <qstring.h>
-#include <qpixmap.h>
-#include <qlabel.h>
-#include <qimage.h>
-#include <qpainter.h>
-#include <qstyle.h>
+#include <ntqcombobox.h>
+#include <ntqlistbox.h>
+#include <ntqhbox.h>
+#include <ntqpushbutton.h>
+#include <ntqstring.h>
+#include <ntqpixmap.h>
+#include <ntqlabel.h>
+#include <ntqimage.h>
+#include <ntqpainter.h>
+#include <ntqstyle.h>
 
 
 class MyListBoxItem : public TQListBoxItem

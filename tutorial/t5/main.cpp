@@ -4,13 +4,13 @@
 **
 ****************************************************************/
 
-#include <qapplication.h>
-#include <qpushbutton.h>
-#include <qslider.h>
-#include <qlcdnumber.h>
-#include <qfont.h>
+#include <ntqapplication.h>
+#include <ntqpushbutton.h>
+#include <ntqslider.h>
+#include <ntqlcdnumber.h>
+#include <ntqfont.h>
 
-#include <qvbox.h>
+#include <ntqvbox.h>
 
 class MyWidget : public TQVBox
 {

@@ -14,9 +14,9 @@
 #ifndef WIDGETS_H
 #define WIDGETS_H
 
-#include <qmainwindow.h>
-#include <qmovie.h>
-#include <qlistview.h>
+#include <ntqmainwindow.h>
+#include <ntqmovie.h>
+#include <ntqlistview.h>
 class TQLabel;
 class TQCheckBox;
 class TQProgressBar;

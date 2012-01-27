@@ -54,8 +54,8 @@
 #ifdef QT_THREAD_SUPPORT
 
 #ifndef QT_H
-#include "qmutex.h"
-#include "qwindowdefs.h"
+#include "ntqmutex.h"
+#include "ntqwindowdefs.h"
 #endif // QT_H
 
 #ifdef Q_OS_UNIX

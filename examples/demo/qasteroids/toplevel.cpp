@@ -4,13 +4,13 @@
  * Part of the KDE project
  */
 //	--- toplevel.cpp ---
-#include <qaccel.h>
-#include <qlabel.h>
-#include <qlayout.h>
-#include <qlcdnumber.h>
-#include <qpushbutton.h>
+#include <ntqaccel.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
+#include <ntqlcdnumber.h>
+#include <ntqpushbutton.h>
 
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 #include "toplevel.h"
 #include "ledmeter.h"

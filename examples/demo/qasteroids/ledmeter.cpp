@@ -4,7 +4,7 @@
  * Part of the KDE project
  */
 
-#include <qpainter.h>
+#include <ntqpainter.h>
 #include "ledmeter.h"
 
 KALedMeter::KALedMeter( TQWidget *parent ) : TQFrame( parent )

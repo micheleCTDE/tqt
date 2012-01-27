@@ -38,15 +38,15 @@
 **
 **********************************************************************/
 
-#include "qmetaobject.h"
-#include "qasciidict.h"
+#include "ntqmetaobject.h"
+#include "ntqasciidict.h"
 
 #ifdef QT_THREAD_SUPPORT
 #include <private/qmutexpool_p.h>
 #endif // QT_THREAD_SUPPORT
 
 /*!
-  \class TQMetaData qmetaobject.h
+  \class TQMetaData ntqmetaobject.h
   \reentrant
 
   \brief The TQMetaData class provides information about a member function that is known to the meta object system.
@@ -64,7 +64,7 @@
  */
 
 /*!
-  \class TQClassInfo qmetaobject.h
+  \class TQClassInfo ntqmetaobject.h
 
   \brief The TQClassInfo class provides a struct that stores some basic information about a single class.
 
@@ -81,7 +81,7 @@
 
 
 /*!
-    \class TQMetaObject qmetaobject.h
+    \class TQMetaObject ntqmetaobject.h
     \brief The TQMetaObject class contains meta information about TQt objects.
 
     \ingroup objectmodel
@@ -845,7 +845,7 @@ bool TQMetaObject::qt_static_property( TQObject* o, int id, int f, TQVariant* v)
 
 
 /*!
-    \class TQMetaProperty qmetaobject.h
+    \class TQMetaProperty ntqmetaobject.h
 
     \brief The TQMetaProperty class stores meta data about a property.
 

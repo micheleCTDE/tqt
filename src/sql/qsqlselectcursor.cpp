@@ -38,8 +38,8 @@
 **
 **********************************************************************/
 
-#include "qsqlselectcursor.h"
-#include "qsqldriver.h"
+#include "ntqsqlselectcursor.h"
+#include "ntqsqldriver.h"
 
 #ifndef QT_NO_SQL
 
@@ -52,7 +52,7 @@ public:
 };
 
 /*!
-    \class TQSqlSelectCursor qsqlselectcursor.h
+    \class TQSqlSelectCursor ntqsqlselectcursor.h
     \brief The TQSqlSelectCursor class provides browsing of general SQL
     SELECT statements.
 

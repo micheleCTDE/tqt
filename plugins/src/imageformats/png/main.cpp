@@ -1,7 +1,7 @@
 #ifndef QT_CLEAN_NAMESPACE
 #define QT_CLEAN_NAMESPACE
 #endif
-#include <qimageformatplugin.h>
+#include <ntqimageformatplugin.h>
 
 #ifndef QT_NO_IMAGEFORMATPLUGIN
 

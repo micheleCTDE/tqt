@@ -38,15 +38,15 @@
 **
 **********************************************************************/
 
-#include "qgl.h"
+#include "ntqgl.h"
 
 #if defined(Q_WS_X11)
 
-#include "qmap.h"
-#include "qpixmap.h"
-#include "qapplication.h"
+#include "ntqmap.h"
+#include "ntqpixmap.h"
+#include "ntqapplication.h"
 
-#include "qintdict.h"
+#include "ntqintdict.h"
 #include "private/qfontengine_p.h"
 
 #define INT8  dummy_INT8
@@ -74,7 +74,7 @@ extern "C" {
 
 #include "qgl_x11_p.h"
 #ifdef QT_DLOPEN_OPENGL
-#include "qlibrary.h"
+#include "ntqlibrary.h"
 
 extern "C" {
 _glCallLists qt_glCallLists;

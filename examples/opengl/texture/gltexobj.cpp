@@ -17,8 +17,8 @@
 ****************************************************************************/
 
 #include "gltexobj.h"
-#include <qimage.h>
-#include <qtimer.h>
+#include <ntqimage.h>
+#include <ntqtimer.h>
 
 
 const int redrawWait = 50;

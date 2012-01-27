@@ -39,10 +39,10 @@
 **********************************************************************/
 
 #include "private/qinternal_p.h"
-#include "qwidget.h"
-#include "qpixmap.h"
-#include "qpainter.h"
-#include "qcleanuphandler.h"
+#include "ntqwidget.h"
+#include "ntqpixmap.h"
+#include "ntqpainter.h"
+#include "ntqcleanuphandler.h"
 
 // Modern systems (year 2011) have very large screens in excess of 1000 pixels wide
 // Some may even have screens in excess of 4000 pixels wide(!)

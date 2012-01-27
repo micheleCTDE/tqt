@@ -38,12 +38,12 @@
 **
 **********************************************************************/
 
-#include "qsocket.h"
+#include "ntqsocket.h"
 #ifndef QT_NO_NETWORK
-#include "qptrlist.h"
-#include "qtimer.h"
-#include "qsocketdevice.h"
-#include "qdns.h"
+#include "ntqptrlist.h"
+#include "ntqtimer.h"
+#include "ntqsocketdevice.h"
+#include "ntqdns.h"
 #include "private/qinternal_p.h"
 
 #include <string.h>
@@ -224,7 +224,7 @@ void TQSocketPrivate::setSocketDevice( TQSocket *q, TQSocketDevice *device )
 }
 
 /*!
-    \class TQSocket qsocket.h
+    \class TQSocket ntqsocket.h
     \brief The TQSocket class provides a buffered TCP connection.
 \if defined(commercial)
     It is part of the <a href="commercialeditions.html">TQt Enterprise Edition</a>.

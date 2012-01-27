@@ -9,14 +9,14 @@
 
 #include "listbox.h"
 
-#include <qlabel.h>
-#include <qradiobutton.h>
-#include <qcheckbox.h>
-#include <qspinbox.h>
-#include <qlistbox.h>
-#include <qbuttongroup.h>
-#include <qlayout.h>
-#include <qpushbutton.h>
+#include <ntqlabel.h>
+#include <ntqradiobutton.h>
+#include <ntqcheckbox.h>
+#include <ntqspinbox.h>
+#include <ntqlistbox.h>
+#include <ntqbuttongroup.h>
+#include <ntqlayout.h>
+#include <ntqpushbutton.h>
 
 
 ListBoxDemo::ListBoxDemo()

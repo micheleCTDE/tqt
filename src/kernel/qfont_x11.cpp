@@ -44,15 +44,15 @@
 
 #include "qplatformdefs.h"
 
-#include "qfont.h"
-#include "qapplication.h"
-#include "qcleanuphandler.h"
-#include "qfontinfo.h"
-#include "qfontdatabase.h"
-#include "qfontmetrics.h"
-#include "qpaintdevice.h"
-#include "qpaintdevicemetrics.h"
-#include "qtextcodec.h"
+#include "ntqfont.h"
+#include "ntqapplication.h"
+#include "ntqcleanuphandler.h"
+#include "ntqfontinfo.h"
+#include "ntqfontdatabase.h"
+#include "ntqfontmetrics.h"
+#include "ntqpaintdevice.h"
+#include "ntqpaintdevicemetrics.h"
+#include "ntqtextcodec.h"
 
 #include <private/qfontcodecs_p.h>
 #include <private/qunicodetables_p.h>

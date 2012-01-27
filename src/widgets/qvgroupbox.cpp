@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qvgroupbox.h"
+#include "ntqvgroupbox.h"
 #ifndef QT_NO_VGROUPBOX
 
 /*!
-  \class TQVGroupBox qvgroupbox.h
+  \class TQVGroupBox ntqvgroupbox.h
   \brief The TQVGroupBox widget organizes a group of widgets in a
   vertical column.
 

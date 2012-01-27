@@ -40,15 +40,15 @@
 #include "hierarchyview.h"
 #include "formfile.h"
 
-#include <qaction.h>
-#include <qlineedit.h>
-#include <qlabel.h>
-#include <qtoolbutton.h>
-#include <qlistview.h>
-#include <qcheckbox.h>
-#include <qpushbutton.h>
-#include <qpopupmenu.h>
-#include <qobjectlist.h>
+#include <ntqaction.h>
+#include <ntqlineedit.h>
+#include <ntqlabel.h>
+#include <ntqtoolbutton.h>
+#include <ntqlistview.h>
+#include <ntqcheckbox.h>
+#include <ntqpushbutton.h>
+#include <ntqpopupmenu.h>
+#include <ntqobjectlist.h>
 
 ActionEditor::ActionEditor( TQWidget* parent,  const char* name, WFlags fl )
     : ActionEditorBase( parent, name, fl ), currentAction( 0 ), formWindow( 0 ),

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "dclock.h"
-#include <qdatetime.h>
+#include <ntqdatetime.h>
 
 
 //

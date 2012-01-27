@@ -33,7 +33,7 @@ body { background: #ffffff; color: black; }
 
 <p>The TQSqlRecordInfo class encapsulates a set of database field meta data.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qsqlrecord-h.html">qsqlrecord.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="qsqlrecord-h.html">ntqsqlrecord.h</a>&gt;</tt>
 <p><a href="qsqlrecordinfo-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -50,11 +50,11 @@ body { background: #ffffff; color: black; }
 The TQSqlRecordInfo class encapsulates a set of database field meta data.
 <p> 
 
-<p> This class is a <a href="qvaluelist.html">TQValueList</a> that holds a set of database field meta
+<p> This class is a <a href="ntqvaluelist.html">TQValueList</a> that holds a set of database field meta
 data. Use <a href="#contains">contains</a>() to see if a given field name exists in the
 record, and use <a href="#find">find</a>() to get a <a href="qsqlfieldinfo.html">TQSqlFieldInfo</a> record for a named
 field.
-<p> <p>See also <a href="qvaluelist.html">TQValueList</a>, <a href="qsqlfieldinfo.html">TQSqlFieldInfo</a>, and <a href="database.html">Database Classes</a>.
+<p> <p>See also <a href="ntqvaluelist.html">TQValueList</a>, <a href="qsqlfieldinfo.html">TQSqlFieldInfo</a>, and <a href="database.html">Database Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
 <h3 class=fn><a name="TQSqlRecordInfo"></a>TQSqlRecordInfo::TQSqlRecordInfo ()
@@ -67,25 +67,25 @@ field.
 
 <p> Constructs a copy of <em>other</em>.
 
-<h3 class=fn><a name="TQSqlRecordInfo-3"></a>TQSqlRecordInfo::TQSqlRecordInfo ( const&nbsp;<a href="qsqlrecord.html">TQSqlRecord</a>&nbsp;&amp;&nbsp;other )
+<h3 class=fn><a name="TQSqlRecordInfo-3"></a>TQSqlRecordInfo::TQSqlRecordInfo ( const&nbsp;<a href="ntqsqlrecord.html">TQSqlRecord</a>&nbsp;&amp;&nbsp;other )
 </h3>
 Constructs a TQSqlRecordInfo object based on the fields in the
-<a href="qsqlrecord.html">TQSqlRecord</a> <em>other</em>.
+<a href="ntqsqlrecord.html">TQSqlRecord</a> <em>other</em>.
 
-<h3 class=fn>size_type <a name="contains"></a>TQSqlRecordInfo::contains ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;fieldName ) const
+<h3 class=fn>size_type <a name="contains"></a>TQSqlRecordInfo::contains ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;fieldName ) const
 </h3>
 Returns the number of times a field called <em>fieldName</em> occurs in
 the record. Returns 0 if no field by that name could be found.
 
-<h3 class=fn><a href="qsqlfieldinfo.html">TQSqlFieldInfo</a> <a name="find"></a>TQSqlRecordInfo::find ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;fieldName ) const
+<h3 class=fn><a href="qsqlfieldinfo.html">TQSqlFieldInfo</a> <a name="find"></a>TQSqlRecordInfo::find ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;fieldName ) const
 </h3>
 Returns a <a href="qsqlfieldinfo.html">TQSqlFieldInfo</a> object for the first field in the record
 which has the field name <em>fieldName</em>. If no matching field is
 found then an empty TQSqlFieldInfo object is returned.
 
-<h3 class=fn><a href="qsqlrecord.html">TQSqlRecord</a> <a name="toRecord"></a>TQSqlRecordInfo::toRecord () const
+<h3 class=fn><a href="ntqsqlrecord.html">TQSqlRecord</a> <a name="toRecord"></a>TQSqlRecordInfo::toRecord () const
 </h3>
-Returns an empty <a href="qsqlrecord.html">TQSqlRecord</a> based on the field information
+Returns an empty <a href="ntqsqlrecord.html">TQSqlRecord</a> based on the field information
 in this TQSqlRecordInfo.
 
 <!-- eof -->

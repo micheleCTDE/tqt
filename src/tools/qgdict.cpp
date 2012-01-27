@@ -38,10 +38,10 @@
 **
 **********************************************************************/
 
-#include "qgdict.h"
-#include "qptrlist.h"
-#include "qstring.h"
-#include "qdatastream.h"
+#include "ntqgdict.h"
+#include "ntqptrlist.h"
+#include "ntqstring.h"
+#include "ntqdatastream.h"
 #include <ctype.h>
 
 /*!
@@ -997,7 +997,7 @@ TQDataStream& TQGDict::write( TQDataStream &s ) const
  *****************************************************************************/
 
 /*!
-  \class TQGDictIterator qgdict.h
+  \class TQGDictIterator ntqgdict.h
   \reentrant
   \ingroup collection
   \brief The TQGDictIterator class is an internal class for implementing TQDictIterator and TQIntDictIterator.

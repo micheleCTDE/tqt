@@ -39,11 +39,11 @@
 #include "project.h"
 #include "property.h"
 #include "option.h"
-#include <qfile.h>
-#include <qdir.h>
-#include <qregexp.h>
-#include <qtextstream.h>
-#include <qvaluestack.h>
+#include <ntqfile.h>
+#include <ntqdir.h>
+#include <ntqregexp.h>
+#include <ntqtextstream.h>
+#include <ntqvaluestack.h>
 #ifdef Q_OS_UNIX
 # include <unistd.h>
 #endif

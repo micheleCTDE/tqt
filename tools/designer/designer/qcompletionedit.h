@@ -34,8 +34,8 @@
 #ifndef TQCOMPLETIONEDIT_H
 #define TQCOMPLETIONEDIT_H
 
-#include <qlineedit.h>
-#include <qstringlist.h>
+#include <ntqlineedit.h>
+#include <ntqstringlist.h>
 
 class TQListBox;
 class TQVBox;

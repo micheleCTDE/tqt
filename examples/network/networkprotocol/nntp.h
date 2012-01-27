@@ -10,8 +10,8 @@
 #ifndef NNTP_H
 #define NNTP_H
 
-#include <qsocket.h>
-#include <qnetworkprotocol.h>
+#include <ntqsocket.h>
+#include <ntqnetworkprotocol.h>
 
 class Nntp : public TQNetworkProtocol
 {

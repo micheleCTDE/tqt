@@ -9,13 +9,13 @@
 
 #include "buttongroups.h"
 
-#include <qpopupmenu.h>
-#include <qbuttongroup.h>
-#include <qlayout.h>
-#include <qradiobutton.h>
-#include <qcheckbox.h>
-#include <qgroupbox.h>
-#include <qpushbutton.h>
+#include <ntqpopupmenu.h>
+#include <ntqbuttongroup.h>
+#include <ntqlayout.h>
+#include <ntqradiobutton.h>
+#include <ntqcheckbox.h>
+#include <ntqgroupbox.h>
+#include <ntqpushbutton.h>
 
 /*
  * Constructor

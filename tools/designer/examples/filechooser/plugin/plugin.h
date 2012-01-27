@@ -1,4 +1,4 @@
-#include <qwidgetplugin.h>
+#include <ntqwidgetplugin.h>
 
 class CustomWidgetPlugin : public TQWidgetPlugin
 {

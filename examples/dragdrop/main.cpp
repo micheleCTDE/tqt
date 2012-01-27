@@ -9,13 +9,13 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
+#include <ntqapplication.h>
 #include "dropsite.h"
 #include "secret.h"
-#include <qlayout.h>
-#include <qcombobox.h>
-#include <qlabel.h>
-#include <qpixmap.h>
+#include <ntqlayout.h>
+#include <ntqcombobox.h>
+#include <ntqlabel.h>
+#include <ntqpixmap.h>
 
 static void addStuff( TQWidget * parent, bool image, bool secret = FALSE )
 {

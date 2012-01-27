@@ -1,5 +1,5 @@
-#include <qdragobject.h>
-#include <qapplication.h>
+#include <ntqdragobject.h>
+#include <ntqapplication.h>
 #include "listview.h"
 #include "dnd.h"
 

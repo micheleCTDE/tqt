@@ -6,7 +6,7 @@ DESTDIR  = ../../../codecs
 
 REQUIRES = !bigcodecs
 
-HEADERS  = ../../../../include/qbig5codec.h \
+HEADERS  = ../../../../include/ntqbig5codec.h \
 	   ../../../../include/private/qfontcodecs_p.h
 SOURCES  = ../../../../src/codecs/qbig5codec.cpp \
 	   ../../../../src/codecs/qfonttwcodec.cpp \

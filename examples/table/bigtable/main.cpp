@@ -7,8 +7,8 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qtable.h>
+#include <ntqapplication.h>
+#include <ntqtable.h>
 
 // Table size
 

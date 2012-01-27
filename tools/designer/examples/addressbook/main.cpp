@@ -1,4 +1,4 @@
-#include <qapplication.h>
+#include <ntqapplication.h>
 #include "addressbook.h"
 
 int main( int argc, char ** argv )

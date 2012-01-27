@@ -7,9 +7,9 @@
 **
 *****************************************************************************/
 
-#include <qvaluelist.h>
-#include <qstring.h>
-#include <qwindowdefs.h>
+#include <ntqvaluelist.h>
+#include <ntqstring.h>
+#include <ntqwindowdefs.h>
 #include <stdio.h>
 
 

@@ -41,10 +41,10 @@
 #include "qwidgetresizehandler_p.h"
 
 #ifndef QT_NO_RESIZEHANDLER
-#include "qframe.h"
-#include "qapplication.h"
-#include "qcursor.h"
-#include "qsizegrip.h"
+#include "ntqframe.h"
+#include "ntqapplication.h"
+#include "ntqcursor.h"
+#include "ntqsizegrip.h"
 #if defined(Q_WS_WIN)
 #include "qt_windows.h"
 #endif

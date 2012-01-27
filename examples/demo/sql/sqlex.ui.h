@@ -5,16 +5,16 @@
 ** update this file, preserving your code. Create an init() slot in place of
 ** a constructor, and a destroy() slot in place of a destructor.
 *****************************************************************************/
-#include <qsqldriver.h>
-#include <qmessagebox.h>
-#include <qsqldatabase.h>
-#include <qlineedit.h>
-#include <qcombobox.h>
-#include <qspinbox.h>
-#include <qsqlerror.h>
-#include <qsqlcursor.h>
-#include <qsqlselectcursor.h>
-#include <qdatatable.h>
+#include <ntqsqldriver.h>
+#include <ntqmessagebox.h>
+#include <ntqsqldatabase.h>
+#include <ntqlineedit.h>
+#include <ntqcombobox.h>
+#include <ntqspinbox.h>
+#include <ntqsqlerror.h>
+#include <ntqsqlcursor.h>
+#include <ntqsqlselectcursor.h>
+#include <ntqdatatable.h>
 #include "connect.h"
 
 static void showError( const TQSqlError& err, TQWidget* parent = 0 )

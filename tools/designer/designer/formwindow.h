@@ -39,11 +39,11 @@
 #include "sizehandle.h"
 #include "actiondnd.h"
 
-#include <qwidget.h>
-#include <qptrdict.h>
-#include <qpixmap.h>
-#include <qwidgetlist.h>
-#include <qmap.h>
+#include <ntqwidget.h>
+#include <ntqptrdict.h>
+#include <ntqpixmap.h>
+#include <ntqwidgetlist.h>
+#include <ntqmap.h>
 
 class TQPaintEvent;
 class TQMouseEvent;

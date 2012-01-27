@@ -39,14 +39,14 @@
 **********************************************************************/
 
 #include "qplatformdefs.h"
-#include "qdir.h"
+#include "ntqdir.h"
 
 #ifndef QT_NO_DIR
 
 #include "qdir_p.h"
-#include "qfileinfo.h"
-#include "qregexp.h"
-#include "qstringlist.h"
+#include "ntqfileinfo.h"
+#include "ntqregexp.h"
+#include "ntqstringlist.h"
 
 #ifdef QT_THREAD_SUPPORT
 #  include <private/qmutexpool_p.h>

@@ -39,14 +39,14 @@
 
 #include <metatranslator.h>
 
-#include <qsplitter.h>
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qvaluelist.h>
-#include <qscrollview.h>
-#include <qpixmap.h>
-#include <qbitmap.h>
-#include <qtooltip.h>
+#include <ntqsplitter.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqvaluelist.h>
+#include <ntqscrollview.h>
+#include <ntqpixmap.h>
+#include <ntqbitmap.h>
+#include <ntqtooltip.h>
 
 class TQAccel;
 class TQDockArea;

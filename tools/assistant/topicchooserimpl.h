@@ -36,7 +36,7 @@
 
 #include "topicchooser.h"
 
-#include <qstringlist.h>
+#include <ntqstringlist.h>
 
 class TopicChooser : public TopicChooserBase
 {

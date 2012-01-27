@@ -33,7 +33,7 @@ body { background: #ffffff; color: black; }
 
 <p>The TQCanvasSpline class provides multi-bezier splines on a TQCanvas.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qcanvas-h.html">qcanvas.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="qcanvas-h.html">ntqcanvas.h</a>&gt;</tt>
 <p>Inherits <a href="qcanvaspolygon.html">TQCanvasPolygon</a>.
 <p><a href="qcanvasspline-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
@@ -48,7 +48,7 @@ body { background: #ffffff; color: black; }
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQCanvasSpline class provides multi-bezier splines on a <a href="qcanvas.html">TQCanvas</a>.
+The TQCanvasSpline class provides multi-bezier splines on a <a href="ntqcanvas.html">TQCanvas</a>.
 
 <p> 
 
@@ -70,7 +70,7 @@ coordinates with <a href="qcanvasitem.html#setX">TQCanvasItem::setX</a>(), <a hr
 <p> <p>See also <a href="graphics.html">Graphics Classes</a> and <a href="images.html">Image Processing Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQCanvasSpline"></a>TQCanvasSpline::TQCanvasSpline ( <a href="qcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
+<h3 class=fn><a name="TQCanvasSpline"></a>TQCanvasSpline::TQCanvasSpline ( <a href="ntqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
 </h3>
 Create a spline with no control points on the canvas <em>canvas</em>.
 <p> <p>See also <a href="#setControlPoints">setControlPoints</a>().
@@ -84,7 +84,7 @@ Destroy the spline.
 Returns TRUE if the control points are a closed set; otherwise
 returns FALSE.
 
-<h3 class=fn><a href="qpointarray.html">TQPointArray</a> <a name="controlPoints"></a>TQCanvasSpline::controlPoints () const
+<h3 class=fn><a href="ntqpointarray.html">TQPointArray</a> <a name="controlPoints"></a>TQCanvasSpline::controlPoints () const
 </h3>
 Returns the current set of control points.
 <p> <p>See also <a href="#setControlPoints">setControlPoints</a>() and <a href="#closed">closed</a>().
@@ -95,7 +95,7 @@ Returns 8 (TQCanvasItem::Rtti_Spline).
 <p> <p>See also <a href="qcanvasitem.html#rtti">TQCanvasItem::rtti</a>().
 
 <p>Reimplemented from <a href="qcanvaspolygon.html#rtti">TQCanvasPolygon</a>.
-<h3 class=fn>void <a name="setControlPoints"></a>TQCanvasSpline::setControlPoints ( <a href="qpointarray.html">TQPointArray</a>&nbsp;ctrl, bool&nbsp;close = TRUE )
+<h3 class=fn>void <a name="setControlPoints"></a>TQCanvasSpline::setControlPoints ( <a href="ntqpointarray.html">TQPointArray</a>&nbsp;ctrl, bool&nbsp;close = TRUE )
 </h3>
 Set the spline control points to <em>ctrl</em>.
 <p> If <em>close</em> is TRUE, then the first point in <em>ctrl</em> will be

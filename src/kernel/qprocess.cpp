@@ -41,11 +41,11 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "qprocess.h"
+#include "ntqprocess.h"
 
 #ifndef QT_NO_PROCESS
 
-#include "qapplication.h"
+#include "ntqapplication.h"
 #include "private/qinternal_p.h"
 
 
@@ -53,7 +53,7 @@
 
 
 /*!
-    \class TQProcess qprocess.h
+    \class TQProcess ntqprocess.h
 
     \brief The TQProcess class is used to start external programs and
     to communicate with them.

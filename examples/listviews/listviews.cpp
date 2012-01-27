@@ -9,13 +9,13 @@
 
 #include "listviews.h"
 
-#include <qlabel.h>
-#include <qpainter.h>
-#include <qpalette.h>
-#include <qobjectlist.h>
-#include <qpopupmenu.h>
-#include <qheader.h>
-#include <qregexp.h>
+#include <ntqlabel.h>
+#include <ntqpainter.h>
+#include <ntqpalette.h>
+#include <ntqobjectlist.h>
+#include <ntqpopupmenu.h>
+#include <ntqheader.h>
+#include <ntqregexp.h>
 
 // -----------------------------------------------------------------
 

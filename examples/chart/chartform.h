@@ -3,8 +3,8 @@
 
 #include "element.h"
 
-#include <qmainwindow.h>
-#include <qstringlist.h>
+#include <ntqmainwindow.h>
+#include <ntqstringlist.h>
 
 
 class CanvasView;

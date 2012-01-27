@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qcolor.h"
+#include "ntqcolor.h"
 #include "qcolor_p.h"
 #include "string.h"
-#include "qpaintdevice.h"
-#include "qapplication.h"
+#include "ntqpaintdevice.h"
+#include "ntqapplication.h"
 #include "qapplication_p.h"
 #include "qt_x11_p.h"
 
@@ -58,7 +58,7 @@
   this TQt application.
  *****************************************************************************/
 
-#include "qintdict.h"
+#include "ntqintdict.h"
 
 struct TQColorData {
     uint pix;					// allocated pixel value

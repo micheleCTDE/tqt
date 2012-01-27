@@ -38,23 +38,23 @@
 **
 **********************************************************************/
 
-#include "qpixmap.h"
+#include "ntqpixmap.h"
 
-#include "qbitmap.h"
-#include "qimage.h"
-#include "qwidget.h"
-#include "qpainter.h"
-#include "qdatastream.h"
-#include "qbuffer.h"
-#include "qobjectlist.h"
-#include "qapplication.h"
+#include "ntqbitmap.h"
+#include "ntqimage.h"
+#include "ntqwidget.h"
+#include "ntqpainter.h"
+#include "ntqdatastream.h"
+#include "ntqbuffer.h"
+#include "ntqobjectlist.h"
+#include "ntqapplication.h"
 #include <private/qinternal_p.h>
-#include "qmime.h"
-#include "qdragobject.h"
-#include "qfile.h"
+#include "ntqmime.h"
+#include "ntqdragobject.h"
+#include "ntqfile.h"
 
 /*!
-    \class TQPixmap qpixmap.h
+    \class TQPixmap ntqpixmap.h
     \brief The TQPixmap class is an off-screen, pixel-based paint device.
 
     \ingroup graphics

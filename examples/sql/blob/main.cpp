@@ -7,11 +7,11 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qsqldatabase.h>
-#include <qsqlquery.h>
-#include <qsqlcursor.h>
-#include <qfile.h>
+#include <ntqapplication.h>
+#include <ntqsqldatabase.h>
+#include <ntqsqlquery.h>
+#include <ntqsqlcursor.h>
+#include <ntqfile.h>
 
 #define DRIVER       "TQPSQL7" /* see the TQt SQL documentation for a list of available drivers */
 #define DATABASE     "" /* the name of your database */

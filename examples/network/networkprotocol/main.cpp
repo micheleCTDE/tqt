@@ -7,8 +7,8 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qnetwork.h>
+#include <ntqapplication.h>
+#include <ntqnetwork.h>
 
 #include "nntp.h"
 #include "view.h"

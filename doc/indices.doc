@@ -86,7 +86,7 @@ Solutions\endlink
 </td>
 <td valign="top">
 \list
-\i \link how-to-learn-qt.html How to Learn Qt\endlink
+\i \link how-to-learn-ntqt.html How to Learn Qt\endlink
 \i \link http://www.trolltech.com/products/qt/readyforqt4.html Getting Ready for Qt 4\endlink
 \i \link tutorial.html Tutorial #1\endlink, 
 \link tutorial2.html Tutorial #2\endlink
@@ -96,7 +96,7 @@ Solutions\endlink
 </td>
 <td valign="top">
 \list
-\i \link aboutqt.html About Qt\endlink
+\i \link aboutntqt.html About Qt\endlink
 \i \link commercialeditions.html Commercial Editions\endlink
 \i \link opensourceedition.html Open Source Edition\endlink
 \i \link troll.html About Trolltech\endlink
@@ -169,7 +169,7 @@ Licenses &amp; Credits
 <td valign="top">
 \list
 \i \link winsystem.html Window system specific notes\endlink
-\i \link activeqt.html ActiveQt Framework\endlink
+\i \link activentqt.html ActiveQt Framework\endlink
 \i \link motif-extension.html Motif Extension\endlink
 \i \link mac-differences.html Mac OS X development\endlink
 \i \link porting.html Porting from Qt 2.x to Qt 3.x\endlink
@@ -317,7 +317,7 @@ images.html Image Processing\endlink)
 \i Ready-made dialogs for file, font, color selection and more.
 
 \row
-\i \link qtl.html Template Library\endlink
+\i \link ntqtl.html Template Library\endlink
 \i Qt's template library container classes.
 
 \row
@@ -590,7 +590,7 @@ and with Qt plugins.
 See the \link plugins-howto.html plugins documentation\endlink.
 
 
-See also the \link activeqt.html ActiveQt framework\endlink for
+See also the \link activentqt.html ActiveQt framework\endlink for
 Windows.
 
 */

@@ -8,10 +8,10 @@
 *****************************************************************************/
 
 #include "hello.h"
-#include <qpushbutton.h>
-#include <qtimer.h>
-#include <qpainter.h>
-#include <qpixmap.h>
+#include <ntqpushbutton.h>
+#include <ntqtimer.h>
+#include <ntqpainter.h>
+#include <ntqpixmap.h>
 
 
 /*

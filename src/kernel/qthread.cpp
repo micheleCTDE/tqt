@@ -40,11 +40,11 @@
 
 #include "qplatformdefs.h"
 
-#include "qthread.h"
+#include "ntqthread.h"
 #include <private/qthreadinstance_p.h>
 
 #ifndef QT_H
-#  include "qapplication.h"
+#  include "ntqapplication.h"
 #endif // QT_H
 
 #if QT_VERSION >= 0x040000
@@ -53,7 +53,7 @@
 
 
 /*!
-    \class TQThread qthread.h
+    \class TQThread ntqthread.h
     \threadsafe
     \brief The TQThread class provides platform-independent threads.
 

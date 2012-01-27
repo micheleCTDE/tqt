@@ -34,7 +34,7 @@
 #ifndef ORDERINDICATOR_H
 #define ORDERINDICATOR_H
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 class FormWindow;
 

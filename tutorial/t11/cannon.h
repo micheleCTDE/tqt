@@ -10,7 +10,7 @@
 class TQTimer;
 
 
-#include <qwidget.h>
+#include <ntqwidget.h>
 
 
 class CannonField : public TQWidget

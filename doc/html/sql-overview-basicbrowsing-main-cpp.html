@@ -42,26 +42,26 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">qapplication.h</a>&gt;
-#include &lt;<a href="qsqldatabase-h.html">qsqldatabase.h</a>&gt;
-#include &lt;<a href="qsqlquery-h.html">qsqlquery.h</a>&gt;
+#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="qsqldatabase-h.html">ntqsqldatabase.h</a>&gt;
+#include &lt;<a href="qsqlquery-h.html">ntqsqlquery.h</a>&gt;
 #include "../connection.h"
 
 int main( int argc, char *argv[] )
 {
-    <a href="qapplication.html">TQApplication</a> app( argc, argv, FALSE );
+    <a href="ntqapplication.html">TQApplication</a> app( argc, argv, FALSE );
 
     if ( createConnections() ) {
-        <a href="qsqldatabase.html">TQSqlDatabase</a> *oracledb = TQSqlDatabase::<a href="qsqldatabase.html#database">database</a>( "ORACLE" );
+        <a href="ntqsqldatabase.html">TQSqlDatabase</a> *oracledb = TQSqlDatabase::<a href="ntqsqldatabase.html#database">database</a>( "ORACLE" );
         // Copy data from the oracle database to the ODBC (default)
         // database
-        <a href="qsqlquery.html">TQSqlQuery</a> target;
-        <a href="qsqlquery.html">TQSqlQuery</a> query( "SELECT id, name FROM people", oracledb );
-        if ( query.<a href="qsqlquery.html#isActive">isActive</a>() ) {
-            while ( query.<a href="qsqlquery.html#next">next</a>() ) {
-                target.<a href="qsqlquery.html#exec">exec</a>( "INSERT INTO people ( id, name ) VALUES ( " +
-                              query.<a href="qsqlquery.html#value">value</a>(0).toString() +
-                              ", '" + query.<a href="qsqlquery.html#value">value</a>(1).toString() +  "' )" );
+        <a href="ntqsqlquery.html">TQSqlQuery</a> target;
+        <a href="ntqsqlquery.html">TQSqlQuery</a> query( "SELECT id, name FROM people", oracledb );
+        if ( query.<a href="ntqsqlquery.html#isActive">isActive</a>() ) {
+            while ( query.<a href="ntqsqlquery.html#next">next</a>() ) {
+                target.<a href="ntqsqlquery.html#exec">exec</a>( "INSERT INTO people ( id, name ) VALUES ( " +
+                              query.<a href="ntqsqlquery.html#value">value</a>(0).toString() +
+                              ", '" + query.<a href="ntqsqlquery.html#value">value</a>(1).toString() +  "' )" );
             }
         }
     }

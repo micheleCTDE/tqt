@@ -34,7 +34,7 @@
 #ifndef EDITOR_H
 #define EDITOR_H
 
-#include <qtextedit.h>
+#include <ntqtextedit.h>
 
 struct Config;
 class ParenMatcher;

@@ -38,30 +38,30 @@
 **
 **********************************************************************/
 
-#include "qmainwindow.h"
+#include "ntqmainwindow.h"
 #ifndef QT_NO_MAINWINDOW
 
-#include "qtimer.h"
-#include "qlayout.h"
-#include "qobjectlist.h"
-#include "qintdict.h"
-#include "qapplication.h"
-#include "qptrlist.h"
-#include "qmap.h"
-#include "qcursor.h"
-#include "qpainter.h"
-#include "qmenubar.h"
-#include "qpopupmenu.h"
-#include "qtoolbar.h"
-#include "qstatusbar.h"
-#include "qscrollview.h"
-#include "qtooltip.h"
-#include "qdatetime.h"
-#include "qwhatsthis.h"
-#include "qbitmap.h"
-#include "qdockarea.h"
-#include "qstringlist.h"
-#include "qstyle.h"
+#include "ntqtimer.h"
+#include "ntqlayout.h"
+#include "ntqobjectlist.h"
+#include "ntqintdict.h"
+#include "ntqapplication.h"
+#include "ntqptrlist.h"
+#include "ntqmap.h"
+#include "ntqcursor.h"
+#include "ntqpainter.h"
+#include "ntqmenubar.h"
+#include "ntqpopupmenu.h"
+#include "ntqtoolbar.h"
+#include "ntqstatusbar.h"
+#include "ntqscrollview.h"
+#include "ntqtooltip.h"
+#include "ntqdatetime.h"
+#include "ntqwhatsthis.h"
+#include "ntqbitmap.h"
+#include "ntqdockarea.h"
+#include "ntqstringlist.h"
+#include "ntqstyle.h"
 #ifdef Q_WS_MACX
 #  include "qt_mac.h"
 #endif
@@ -507,7 +507,7 @@ void TQHideToolTip::maybeTip( const TQPoint &pos )
 #endif
 
 /*!
-    \class TQMainWindow qmainwindow.h
+    \class TQMainWindow ntqmainwindow.h
     \brief The TQMainWindow class provides a main application window,
     with a menu bar, dock windows (e.g. for toolbars), and a status
     bar.

@@ -31,9 +31,9 @@
 **
 **********************************************************************/
 
-#include <qfile.h>
-#include <qbuffer.h>
-#include <qtextstream.h>
+#include <ntqfile.h>
+#include <ntqbuffer.h>
+#include <ntqtextstream.h>
 
 #include <stdio.h>
 #include <stdlib.h>

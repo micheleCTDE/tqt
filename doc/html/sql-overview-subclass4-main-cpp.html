@@ -43,46 +43,46 @@ body { background: #ffffff; color: black; }
 *****************************************************************************/
 
 #include "main.h"
-#include &lt;<a href="qdatatable-h.html">qdatatable.h</a>&gt;
+#include &lt;<a href="qdatatable-h.html">ntqdatatable.h</a>&gt;
 
 <a name="f24"></a>InvoiceItemCursor::InvoiceItemCursor() :
-    <a href="qsqlcursor.html">TQSqlCursor</a>( "invoiceitem" )
+    <a href="ntqsqlcursor.html">TQSqlCursor</a>( "invoiceitem" )
 {
     <a href="qsqlfieldinfo.html">TQSqlFieldInfo</a> productName( "productname", TQVariant::String );
-    <a href="qsqlcursor.html#append">append</a>( productName );
-    <a href="qsqlcursor.html#setCalculated">setCalculated</a>( productName.<a href="qsqlfieldinfo.html#name">name</a>(), TRUE );
+    <a href="ntqsqlcursor.html#append">append</a>( productName );
+    <a href="ntqsqlcursor.html#setCalculated">setCalculated</a>( productName.<a href="qsqlfieldinfo.html#name">name</a>(), TRUE );
 
     <a href="qsqlfieldinfo.html">TQSqlFieldInfo</a> productPrice( "price", TQVariant::Double );
-    <a href="qsqlcursor.html#append">append</a>( productPrice );
-    <a href="qsqlcursor.html#setCalculated">setCalculated</a>( productPrice.<a href="qsqlfieldinfo.html#name">name</a>(), TRUE );
+    <a href="ntqsqlcursor.html#append">append</a>( productPrice );
+    <a href="ntqsqlcursor.html#setCalculated">setCalculated</a>( productPrice.<a href="qsqlfieldinfo.html#name">name</a>(), TRUE );
 
     <a href="qsqlfieldinfo.html">TQSqlFieldInfo</a> productCost( "cost", TQVariant::Double );
-    <a href="qsqlcursor.html#append">append</a>( productCost );
-    <a href="qsqlcursor.html#setCalculated">setCalculated</a>( productCost.<a href="qsqlfieldinfo.html#name">name</a>(), TRUE );
+    <a href="ntqsqlcursor.html#append">append</a>( productCost );
+    <a href="ntqsqlcursor.html#setCalculated">setCalculated</a>( productCost.<a href="qsqlfieldinfo.html#name">name</a>(), TRUE );
 }
 
 
-TQVariant InvoiceItemCursor::<a href="qsqlcursor.html#calculateField">calculateField</a>( const <a href="qstring.html">TQString</a> &amp; name )
+TQVariant InvoiceItemCursor::<a href="ntqsqlcursor.html#calculateField">calculateField</a>( const <a href="ntqstring.html">TQString</a> &amp; name )
 {
 
     if ( name == "productname" ) {
-        <a href="qsqlquery.html">TQSqlQuery</a> query( "SELECT name FROM prices WHERE id=" +
-                     <a href="qsqlrecord.html#field">field</a>( "pricesid" )-&gt;value().toString() );
-        if ( query.<a href="qsqlquery.html#next">next</a>() )
-            return query.<a href="qsqlquery.html#value">value</a>( 0 );
+        <a href="ntqsqlquery.html">TQSqlQuery</a> query( "SELECT name FROM prices WHERE id=" +
+                     <a href="ntqsqlrecord.html#field">field</a>( "pricesid" )-&gt;value().toString() );
+        if ( query.<a href="ntqsqlquery.html#next">next</a>() )
+            return query.<a href="ntqsqlquery.html#value">value</a>( 0 );
     }
     else if ( name == "price" ) {
-        <a href="qsqlquery.html">TQSqlQuery</a> query( "SELECT price FROM prices WHERE id=" +
-                     <a href="qsqlrecord.html#field">field</a>( "pricesid" )-&gt;value().toString() );
-        if ( query.<a href="qsqlquery.html#next">next</a>() )
-            return query.<a href="qsqlquery.html#value">value</a>( 0 );
+        <a href="ntqsqlquery.html">TQSqlQuery</a> query( "SELECT price FROM prices WHERE id=" +
+                     <a href="ntqsqlrecord.html#field">field</a>( "pricesid" )-&gt;value().toString() );
+        if ( query.<a href="ntqsqlquery.html#next">next</a>() )
+            return query.<a href="ntqsqlquery.html#value">value</a>( 0 );
     }
     else if ( name == "cost" ) {
-        <a href="qsqlquery.html">TQSqlQuery</a> query( "SELECT price FROM prices WHERE id=" +
-                     <a href="qsqlrecord.html#field">field</a>( "pricesid" )-&gt;value().toString() );
-        if ( query.<a href="qsqlquery.html#next">next</a>() )
-            return TQVariant( query.<a href="qsqlquery.html#value">value</a>( 0 ).toDouble() *
-                             <a href="qsqlquery.html#value">value</a>( "quantity").toDouble() );
+        <a href="ntqsqlquery.html">TQSqlQuery</a> query( "SELECT price FROM prices WHERE id=" +
+                     <a href="ntqsqlrecord.html#field">field</a>( "pricesid" )-&gt;value().toString() );
+        if ( query.<a href="ntqsqlquery.html#next">next</a>() )
+            return TQVariant( query.<a href="ntqsqlquery.html#value">value</a>( 0 ).toDouble() *
+                             <a href="ntqsqlquery.html#value">value</a>( "quantity").toDouble() );
     }
 
     return TQVariant( TQString::null );
@@ -91,25 +91,25 @@ TQVariant InvoiceItemCursor::<a href="qsqlcursor.html#calculateField">calculateF
 
 int main( int argc, char *argv[] )
 {
-    <a href="qapplication.html">TQApplication</a> app( argc, argv );
+    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
 
     if ( createConnections() ) {
         InvoiceItemCursor invoiceItemCursor;
 
-        <a href="qdatatable.html">TQDataTable</a> *invoiceItemTable = new <a href="qdatatable.html">TQDataTable</a>( &amp;invoiceItemCursor );
+        <a href="ntqdatatable.html">TQDataTable</a> *invoiceItemTable = new <a href="ntqdatatable.html">TQDataTable</a>( &amp;invoiceItemCursor );
 
-        app.<a href="qapplication.html#setMainWidget">setMainWidget</a>( invoiceItemTable );
+        app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( invoiceItemTable );
 
-        invoiceItemTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "productname", "Product" );
-        invoiceItemTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "price",       "Price" );
-        invoiceItemTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "quantity",    "Quantity" );
-        invoiceItemTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "cost",        "Cost" );
-        invoiceItemTable-&gt;<a href="qdatatable.html#addColumn">addColumn</a>( "paiddate",    "Paid" );
+        invoiceItemTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "productname", "Product" );
+        invoiceItemTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "price",       "Price" );
+        invoiceItemTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "quantity",    "Quantity" );
+        invoiceItemTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "cost",        "Cost" );
+        invoiceItemTable-&gt;<a href="ntqdatatable.html#addColumn">addColumn</a>( "paiddate",    "Paid" );
 
-        invoiceItemTable-&gt;<a href="qdatatable.html#refresh">refresh</a>();
-        invoiceItemTable-&gt;<a href="qwidget.html#show">show</a>();
+        invoiceItemTable-&gt;<a href="ntqdatatable.html#refresh">refresh</a>();
+        invoiceItemTable-&gt;<a href="ntqwidget.html#show">show</a>();
 
-        return app.<a href="qapplication.html#exec">exec</a>();
+        return app.<a href="ntqapplication.html#exec">exec</a>();
     }
 
     return 1;

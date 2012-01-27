@@ -40,13 +40,13 @@
 
 #include "qplatformdefs.h"
 
-#include "qfont.h"
-#include "qpainter.h"
-#include "qwidget.h"
-#include "qbitmap.h"
-#include "qpixmapcache.h"
-#include "qtextcodec.h"
-#include "qpaintdevicemetrics.h"
+#include "ntqfont.h"
+#include "ntqpainter.h"
+#include "ntqwidget.h"
+#include "ntqbitmap.h"
+#include "ntqpixmapcache.h"
+#include "ntqtextcodec.h"
+#include "ntqpaintdevicemetrics.h"
 
 #include "qt_x11_p.h"
 
@@ -137,7 +137,7 @@ static const TQt::HANDLE rendhd = 0;
 #endif
 
 // hack, so we don't have to make TQRegion::clipRectangles() public or include
-// X11 headers in qregion.h
+// X11 headers in ntqregion.h
 inline void *qt_getClipRects( const TQRegion &r, int &num )
 {
     return r.clipRectangles( num );
@@ -435,8 +435,8 @@ static void init_gc_cache()
 
 // #define GC_CACHE_STAT
 #if defined(GC_CACHE_STAT)
-#include "qtextstream.h"
-#include "qbuffer.h"
+#include "ntqtextstream.h"
+#include "ntqbuffer.h"
 
 static int g_numhits    = 0;
 static int g_numcreates = 0;

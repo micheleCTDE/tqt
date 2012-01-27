@@ -36,13 +36,13 @@
 #include "metadatabase.h"
 #include "mainwindow.h"
 
-#include <qlistview.h>
-#include <qtextedit.h>
-#include <qapplication.h>
-#include <qheader.h>
+#include <ntqlistview.h>
+#include <ntqtextedit.h>
+#include <ntqapplication.h>
+#include <ntqheader.h>
 #include <stdlib.h>
 #include <stdio.h>
-#include <qpainter.h>
+#include <ntqpainter.h>
 
 static TQTextEdit *debugoutput = 0;
 bool debugToStderr = FALSE;

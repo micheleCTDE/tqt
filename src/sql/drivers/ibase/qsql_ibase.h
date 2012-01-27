@@ -41,8 +41,8 @@
 #ifndef TQSQL_IBASE_H
 #define TQSQL_IBASE_H
 
-#include "qsqlresult.h"
-#include "qsqldriver.h"
+#include "ntqsqlresult.h"
+#include "ntqsqldriver.h"
 #include "../cache/qsqlcachedresult.h"
 
 

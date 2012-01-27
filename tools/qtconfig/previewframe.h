@@ -36,8 +36,8 @@
 
 #include "previewwidget.h"
 
-#include <qvbox.h>
-#include <qworkspace.h>
+#include <ntqvbox.h>
+#include <ntqworkspace.h>
 
 class Workspace : public TQWorkspace
 {

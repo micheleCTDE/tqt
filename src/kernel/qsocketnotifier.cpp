@@ -38,10 +38,10 @@
 **
 **********************************************************************/
 
-#include "qsocketnotifier.h"
-#include "qapplication.h"
-#include "qevent.h"
-#include "qeventloop.h"
+#include "ntqsocketnotifier.h"
+#include "ntqapplication.h"
+#include "ntqevent.h"
+#include "ntqeventloop.h"
 #include "qplatformdefs.h"
 
 #if defined(Q_OS_UNIX)
@@ -50,7 +50,7 @@
 
 
 /*!
-    \class TQSocketNotifier qsocketnotifier.h
+    \class TQSocketNotifier ntqsocketnotifier.h
     \brief The TQSocketNotifier class provides support for socket callbacks.
 
     \ingroup io

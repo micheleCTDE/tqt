@@ -10,7 +10,7 @@
 #ifndef LINEDITS_H
 #define LINEDITS_H
 
-#include <qgroupbox.h>
+#include <ntqgroupbox.h>
 
 class TQLineEdit;
 class TQComboBox;

@@ -9,7 +9,7 @@
 .SH NAME
 QRect \- Defines a rectangle in the plane
 .SH SYNOPSIS
-\fC#include <qrect.h>\fR
+\fC#include <ntqrect.h>\fR
 .PP
 .SS "Public Members"
 .in +1c
@@ -229,7 +229,7 @@ The QRect class defines a rectangle in the plane.
 .PP
 A rectangle is internally represented as an upper-left corner and a bottom-right corner, but it is normally expressed as an upper-left corner and a size.
 .PP
-The coordinate type is QCOORD (defined in qwindowdefs.h as \fCint\fR). The minimum value of QCOORD is QCOORD_MIN (-2147483648) and the maximum value is QCOORD_MAX (2147483647).
+The coordinate type is QCOORD (defined in ntqwindowdefs.h as \fCint\fR). The minimum value of QCOORD is QCOORD_MIN (-2147483648) and the maximum value is QCOORD_MAX (2147483647).
 .PP
 Note that the size (width and height) of a rectangle might be different from what you are used to. If the top-left corner and the bottom-right corner are the same, the height and the width of the rectangle will both be 1.
 .PP
@@ -637,7 +637,7 @@ Reads a QRect from the stream \fIs\fR into rect \fIr\fR and returns a reference 
 See also Format of the QDataStream operators.
 
 .SH "SEE ALSO"
-.BR http://doc.trolltech.com/qrect.html
+.BR http://doc.trolltech.com/ntqrect.html
 .BR http://www.trolltech.com/faq/tech.html
 .SH COPYRIGHT
 Copyright 1992-2007 Trolltech ASA, http://www.trolltech.com.  See the

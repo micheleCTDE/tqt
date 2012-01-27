@@ -33,9 +33,9 @@
 
 #include "qvfb.h"
 
-#include <qapplication.h>
-#include <qpainter.h>
-#include <qregexp.h>
+#include <ntqapplication.h>
+#include <ntqpainter.h>
+#include <ntqregexp.h>
 
 #include <stdlib.h>
 #include <stdio.h>

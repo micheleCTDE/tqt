@@ -10,8 +10,8 @@
 #ifndef OUTLINETREE_H
 #define OUTLINETREE_H
 
-#include <qlistview.h>
-#include <qdom.h>
+#include <ntqlistview.h>
+#include <ntqdom.h>
 
 class OutlineTree : public TQListView
 {

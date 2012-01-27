@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "main.h"
-#include <qdatatable.h>
+#include <ntqdatatable.h>
 
 InvoiceItemCursor::InvoiceItemCursor() :
     TQSqlCursor( "invoiceitem" )

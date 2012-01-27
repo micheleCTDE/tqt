@@ -17,7 +17,7 @@
 ****************************************************************************/
 
 #include "gltexobj.h"
-#include <qimage.h>
+#include <ntqimage.h>
 
 /*!
   Create a GLTexobj widget

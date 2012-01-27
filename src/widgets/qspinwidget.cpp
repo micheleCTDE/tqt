@@ -36,14 +36,14 @@
 **
 **********************************************************************/
 
-#include "qrangecontrol.h"
+#include "ntqrangecontrol.h"
 
 #ifndef QT_NO_SPINWIDGET
 
-#include "qrect.h"
-#include "qtimer.h"
-#include "qstyle.h"
-#include "qpainter.h"
+#include "ntqrect.h"
+#include "ntqtimer.h"
+#include "ntqstyle.h"
+#include "ntqpainter.h"
 
 class TQSpinWidgetPrivate
 {

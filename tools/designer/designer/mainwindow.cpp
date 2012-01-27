@@ -54,12 +54,12 @@
 #include "actiondnd.h"
 #include "project.h"
 #include "projectsettingsimpl.h"
-#include "qwidgetfactory.h"
+#include "ntqwidgetfactory.h"
 #include "pixmapcollection.h"
 #include "qcompletionedit.h"
 #include "sourcefile.h"
 #include "orderindicator.h"
-#include <qtoolbox.h>
+#include <ntqtoolbox.h>
 #include "widgetaction.h"
 #include "propertyobject.h"
 #include "popupmenueditor.h"
@@ -87,37 +87,37 @@
 #include "replacedialog.h"
 #include "gotolinedialog.h"
 
-#include <qinputdialog.h>
-#include <qtoolbar.h>
-#include <qfeatures.h>
-#include <qmetaobject.h>
-#include <qaction.h>
-#include <qpixmap.h>
-#include <qworkspace.h>
-#include <qfiledialog.h>
-#include <qclipboard.h>
-#include <qmessagebox.h>
-#include <qbuffer.h>
-#include <qdir.h>
-#include <qstyle.h>
-#include <qlabel.h>
-#include <qstatusbar.h>
-#include <qfile.h>
-#include <qcheckbox.h>
-#include <qwhatsthis.h>
-#include <qwizard.h>
-#include <qtimer.h>
-#include <qlistbox.h>
-#include <qdockwindow.h>
-#include <qstylefactory.h>
-#include <qvbox.h>
-#include <qprocess.h>
-#include <qsettings.h>
-#include <qaccel.h>
-#include <qtooltip.h>
-#include <qsizegrip.h>
-#include <qtextview.h>
-#include <qassistantclient.h>
+#include <ntqinputdialog.h>
+#include <ntqtoolbar.h>
+#include <ntqfeatures.h>
+#include <ntqmetaobject.h>
+#include <ntqaction.h>
+#include <ntqpixmap.h>
+#include <ntqworkspace.h>
+#include <ntqfiledialog.h>
+#include <ntqclipboard.h>
+#include <ntqmessagebox.h>
+#include <ntqbuffer.h>
+#include <ntqdir.h>
+#include <ntqstyle.h>
+#include <ntqlabel.h>
+#include <ntqstatusbar.h>
+#include <ntqfile.h>
+#include <ntqcheckbox.h>
+#include <ntqwhatsthis.h>
+#include <ntqwizard.h>
+#include <ntqtimer.h>
+#include <ntqlistbox.h>
+#include <ntqdockwindow.h>
+#include <ntqstylefactory.h>
+#include <ntqvbox.h>
+#include <ntqprocess.h>
+#include <ntqsettings.h>
+#include <ntqaccel.h>
+#include <ntqtooltip.h>
+#include <ntqsizegrip.h>
+#include <ntqtextview.h>
+#include <ntqassistantclient.h>
 #include <stdlib.h>
 
 static bool mblockNewForms = FALSE;
@@ -774,10 +774,10 @@ void MainWindow::helpContents()
 	    } else if ( cp == "layoutSpacing" ) {
 		source = propertyDocumentation[ "TQLayout/spacing" ];
 	    } else if ( cp == "toolTip" ) {
-		source = "qtooltip.html#details";
+		source = "ntqtooltip.html#details";
 	    } else if ( mo && qstrcmp( mo->className(), "Spacer" ) == 0 ) {
 		if ( cp != "name" )
-		    source = "qsizepolicy.html#SizeType";
+		    source = "ntqsizepolicy.html#SizeType";
 		else
 		    source = propertyDocumentation[ "TQObject/name" ];
 	    } else {
@@ -832,7 +832,7 @@ void MainWindow::helpAboutTQt()
 
 #if defined(_WS_WIN_)
 #include <qt_windows.h>
-#include <qprocess.h>
+#include <ntqprocess.h>
 #endif
 
 void MainWindow::helpRegister()

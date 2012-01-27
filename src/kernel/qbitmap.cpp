@@ -38,12 +38,12 @@
 **
 **********************************************************************/
 
-#include "qbitmap.h"
-#include "qimage.h"
+#include "ntqbitmap.h"
+#include "ntqimage.h"
 
 
 /*!
-    \class TQBitmap qbitmap.h
+    \class TQBitmap ntqbitmap.h
     \brief The TQBitmap class provides monochrome (1-bit depth) pixmaps.
 
     \ingroup graphics

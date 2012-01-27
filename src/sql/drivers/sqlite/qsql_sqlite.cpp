@@ -14,18 +14,18 @@
 
 #include "qsql_sqlite.h"
 
-#include <qdatetime.h>
-#include <qregexp.h>
-#include <qfile.h>
+#include <ntqdatetime.h>
+#include <ntqregexp.h>
+#include <ntqfile.h>
 
 #if (QT_VERSION-0 < 0x030000)
-#  include <qvector.h>
+#  include <ntqvector.h>
 #  if !defined Q_WS_WIN32
 #    include <unistd.h>
 #  endif
 #  include "../../../3rdparty/libraries/sqlite/sqlite.h"
 #else
-#  include <qptrvector.h>
+#  include <ntqptrvector.h>
 #  if !defined Q_WS_WIN32
 #    include <unistd.h>
 #  endif

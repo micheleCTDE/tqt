@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qpaintdevice.h"
-#include "qpaintdevicemetrics.h"
-#include "qpainter.h"
-#include "qwidget.h"
-#include "qbitmap.h"
-#include "qapplication.h"
+#include "ntqpaintdevice.h"
+#include "ntqpaintdevicemetrics.h"
+#include "ntqpainter.h"
+#include "ntqwidget.h"
+#include "ntqbitmap.h"
+#include "ntqapplication.h"
 #include "qt_x11_p.h"
 
 
 /*!
-    \class TQPaintDevice qpaintdevice.h
+    \class TQPaintDevice ntqpaintdevice.h
     \brief The TQPaintDevice class is the base class of objects that
     can be painted.
 
@@ -270,8 +270,8 @@ TQPaintDeviceX11Data* TQPaintDevice::getX11Data( bool def ) const
     Returns the window system handle of the paint device, for
     low-level access. Using this function is not portable.
 
-    The HANDLE type varies with platform; see \c qpaintdevice.h and
-    \c qwindowdefs.h for details.
+    The HANDLE type varies with platform; see \c ntqpaintdevice.h and
+    \c ntqwindowdefs.h for details.
 
     \sa x11Display()
 */

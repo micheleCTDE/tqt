@@ -10,7 +10,7 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
+#include <ntqapplication.h>
 #include "gearwidget.h"
 #include "rubberbandwidget.h"
 

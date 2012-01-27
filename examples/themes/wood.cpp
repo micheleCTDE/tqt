@@ -11,21 +11,21 @@
 
 #ifndef QT_NO_STYLE_WINDOWS
 
-#include "qapplication.h"
-#include "qcombobox.h"
-#include "qpainter.h"
-#include "qdrawutil.h" // for now
-#include "qpixmap.h" // for now
-#include "qpalette.h" // for now
-#include "qwidget.h"
-#include "qlabel.h"
-#include "qimage.h"
-#include "qpushbutton.h"
-#include "qwidget.h"
-#include "qrangecontrol.h"
-#include "qscrollbar.h"
+#include "ntqapplication.h"
+#include "ntqcombobox.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h" // for now
+#include "ntqpixmap.h" // for now
+#include "ntqpalette.h" // for now
+#include "ntqwidget.h"
+#include "ntqlabel.h"
+#include "ntqimage.h"
+#include "ntqpushbutton.h"
+#include "ntqwidget.h"
+#include "ntqrangecontrol.h"
+#include "ntqscrollbar.h"
 #include <limits.h>
-#include "qstylefactory.h"
+#include "ntqstylefactory.h"
 
 /* XPM */
 static const char *polish_xpm[] = {

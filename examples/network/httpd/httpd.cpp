@@ -7,16 +7,16 @@
 **
 *****************************************************************************/
 #include <stdlib.h>
-#include <qsocket.h>
-#include <qregexp.h>
-#include <qserversocket.h>
-#include <qapplication.h>
-#include <qmainwindow.h>
-#include <qtextstream.h>
-#include <qvbox.h>
-#include <qlabel.h>
-#include <qtextview.h>
-#include <qpushbutton.h>
+#include <ntqsocket.h>
+#include <ntqregexp.h>
+#include <ntqserversocket.h>
+#include <ntqapplication.h>
+#include <ntqmainwindow.h>
+#include <ntqtextstream.h>
+#include <ntqvbox.h>
+#include <ntqlabel.h>
+#include <ntqtextview.h>
+#include <ntqpushbutton.h>
 
 // HttpDaemon is the the class that implements the simple HTTP server.
 class HttpDaemon : public TQServerSocket

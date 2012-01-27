@@ -12,7 +12,7 @@
 *****************************************************************************/
 
 #include "secret.h"
-#include <qevent.h>
+#include <ntqevent.h>
 
 
 //create the object withe the secret byte

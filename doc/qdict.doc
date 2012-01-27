@@ -411,7 +411,7 @@
  *****************************************************************************/
 
 /*!
-    \class QDictIterator qdict.h
+    \class QDictIterator ntqdict.h
     \brief The QDictIterator class provides an iterator for QDict collections.
 
     \ingroup collection

@@ -38,13 +38,13 @@
 **
 **********************************************************************/
 
-#include "qtextcodecfactory.h"
+#include "ntqtextcodecfactory.h"
 
 #ifndef QT_NO_TEXTCODEC
 
 #ifndef QT_NO_COMPONENT
-#include "qapplication.h"
-#include "qcleanuphandler.h"
+#include "ntqapplication.h"
+#include "ntqcleanuphandler.h"
 #include <private/qpluginmanager_p.h>
 #include "qtextcodecinterface_p.h"
 

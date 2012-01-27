@@ -40,13 +40,13 @@
 
 #define QT_CLEAN_NAMESPACE
 
-#include "qsound.h"
+#include "ntqsound.h"
 
 #ifndef QT_NO_SOUND
 
-#include "qptrdict.h"
-#include "qsocketnotifier.h"
-#include "qapplication.h"
+#include "ntqptrdict.h"
+#include "ntqsocketnotifier.h"
+#include "ntqapplication.h"
 
 
 #ifdef QT_NAS_SUPPORT

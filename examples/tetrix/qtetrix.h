@@ -11,11 +11,11 @@
 #define TQTETRIX_H
 
 #include "qtetrixb.h"
-#include <qframe.h>
-#include <qlcdnumber.h>
-#include <qlabel.h>
-#include <qpushbutton.h>
-#include <qpainter.h>
+#include <ntqframe.h>
+#include <ntqlcdnumber.h>
+#include <ntqlabel.h>
+#include <ntqpushbutton.h>
+#include <ntqpainter.h>
 
 
 class ShowNextPiece : public TQFrame

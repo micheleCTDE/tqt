@@ -54,13 +54,13 @@
 //
 
 #ifndef QT_H
-#include "qglobal.h"
-#include "qstring.h"
-#include "qstringlist.h"
-#include "qsql.h"
-#include "qsqlerror.h"
-#include "qsqlindex.h"
-#include "qsqlcursor.h"
+#include "ntqglobal.h"
+#include "ntqstring.h"
+#include "ntqstringlist.h"
+#include "ntqsql.h"
+#include "ntqsqlerror.h"
+#include "ntqsqlindex.h"
+#include "ntqsqlcursor.h"
 #endif // QT_H
 
 #if !defined( QT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )

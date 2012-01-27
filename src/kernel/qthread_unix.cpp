@@ -42,11 +42,11 @@
 
 typedef pthread_mutex_t Q_MUTEX_T;
 
-#include "qthread.h"
+#include "ntqthread.h"
 #include <private/qthreadinstance_p.h>
 #include <private/qmutex_p.h>
 #include <private/qmutexpool_p.h>
-#include <qthreadstorage.h>
+#include <ntqthreadstorage.h>
 
 #include <errno.h>
 #include <sched.h>

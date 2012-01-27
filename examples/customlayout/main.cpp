@@ -13,13 +13,13 @@
 #include "border.h"
 #include "card.h"
 
-#include <qapplication.h>
-#include <qlabel.h>
-#include <qcolor.h>
-#include <qgroupbox.h>
-#include <qpushbutton.h>
-#include <qmultilineedit.h>
-#include <qcolor.h>
+#include <ntqapplication.h>
+#include <ntqlabel.h>
+#include <ntqcolor.h>
+#include <ntqgroupbox.h>
+#include <ntqpushbutton.h>
+#include <ntqmultilineedit.h>
+#include <ntqcolor.h>
 
 int main( int argc, char **argv )
 {

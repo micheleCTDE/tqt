@@ -34,10 +34,10 @@
 #ifndef HIRARCHYVIEW_H
 #define HIRARCHYVIEW_H
 
-#include <qvariant.h>
-#include <qlistview.h>
-#include <qtabwidget.h>
-#include <qguardedptr.h>
+#include <ntqvariant.h>
+#include <ntqlistview.h>
+#include <ntqtabwidget.h>
+#include <ntqguardedptr.h>
 #include <private/qcom_p.h>
 #include "../interfaces/classbrowserinterface.h"
 

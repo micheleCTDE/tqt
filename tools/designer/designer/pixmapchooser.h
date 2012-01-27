@@ -34,10 +34,10 @@
 #ifndef PIXMAPCHOOSER_H
 #define PIXMAPCHOOSER_H
 
-#include <qfiledialog.h>
-#include <qscrollview.h>
-#include <qpixmap.h>
-#include <qurl.h>
+#include <ntqfiledialog.h>
+#include <ntqscrollview.h>
+#include <ntqpixmap.h>
+#include <ntqurl.h>
 
 class FormWindow;
 

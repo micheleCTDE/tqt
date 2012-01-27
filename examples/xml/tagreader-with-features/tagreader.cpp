@@ -8,13 +8,13 @@
 *****************************************************************************/
 
 #include "structureparser.h"
-#include <qapplication.h>
-#include <qfile.h>
-#include <qxml.h>
-#include <qlistview.h>
-#include <qgrid.h>
-#include <qmainwindow.h>
-#include <qlabel.h>
+#include <ntqapplication.h>
+#include <ntqfile.h>
+#include <ntqxml.h>
+#include <ntqlistview.h>
+#include <ntqgrid.h>
+#include <ntqmainwindow.h>
+#include <ntqlabel.h>
 
 int main( int argc, char **argv )
 {

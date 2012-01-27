@@ -320,7 +320,7 @@
  *****************************************************************************/
 
 /*!
-    \class QPtrDictIterator qptrdict.h
+    \class QPtrDictIterator ntqptrdict.h
     \brief The QPtrDictIterator class provides an iterator for QPtrDict collections.
 
     \ingroup collection

@@ -38,19 +38,19 @@
 **
 **********************************************************************/
 
-#include "qdatetimeedit.h"
+#include "ntqdatetimeedit.h"
 
 #ifndef QT_NO_DATETIMEEDIT
 
 #include "../kernel/qinternal_p.h"
 #include "../kernel/qrichtext_p.h"
-#include "qrangecontrol.h"
-#include "qapplication.h"
-#include "qpixmap.h"
-#include "qapplication.h"
-#include "qvaluelist.h"
-#include "qstring.h"
-#include "qstyle.h"
+#include "ntqrangecontrol.h"
+#include "ntqapplication.h"
+#include "ntqpixmap.h"
+#include "ntqapplication.h"
+#include "ntqvaluelist.h"
+#include "ntqstring.h"
+#include "ntqstyle.h"
 
 #if defined(Q_WS_WIN)
 #include "qt_windows.h"
@@ -845,7 +845,7 @@ public:
 
 
 /*!
-    \class TQDateEdit qdatetimeedit.h
+    \class TQDateEdit ntqdatetimeedit.h
     \brief The TQDateEdit class provides a date editor.
 
     \ingroup advanced
@@ -1781,7 +1781,7 @@ public:
 };
 
 /*!
-    \class TQTimeEdit qdatetimeedit.h
+    \class TQTimeEdit ntqdatetimeedit.h
     \brief The TQTimeEdit class provides a time editor.
 
     \ingroup advanced
@@ -2600,7 +2600,7 @@ public:
 };
 
 /*!
-    \class TQDateTimeEdit qdatetimeedit.h
+    \class TQDateTimeEdit ntqdatetimeedit.h
     \brief The TQDateTimeEdit class combines a TQDateEdit and TQTimeEdit
     widget into a single widget for editing datetimes.
 

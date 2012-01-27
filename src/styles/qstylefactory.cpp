@@ -39,18 +39,18 @@
 **********************************************************************/
 
 #include "qstyleinterface_p.h" // up here for GCC 2.7.* compatibility
-#include "qstylefactory.h"
+#include "ntqstylefactory.h"
 
 #ifndef QT_NO_STYLE
 
-#include "qapplication.h"
-#include "qwindowsstyle.h"
-#include "qmotifstyle.h"
-#include "qcdestyle.h"
-#include "qmotifplusstyle.h"
-#include "qplatinumstyle.h"
-#include "qsgistyle.h"
-#include "qcompactstyle.h"
+#include "ntqapplication.h"
+#include "ntqwindowsstyle.h"
+#include "ntqmotifstyle.h"
+#include "ntqcdestyle.h"
+#include "ntqmotifplusstyle.h"
+#include "ntqplatinumstyle.h"
+#include "ntqsgistyle.h"
+#include "ntqcompactstyle.h"
 #ifndef QT_NO_STYLE_WINDOWSXP
 #include "qwindowsxpstyle.h"
 #endif
@@ -99,7 +99,7 @@ TQStyleFactoryPrivate::~TQStyleFactoryPrivate()
 #endif //QT_NO_COMPONENT
 
 /*!
-    \class TQStyleFactory qstylefactory.h
+    \class TQStyleFactory ntqstylefactory.h
     \brief The TQStyleFactory class creates TQStyle objects.
 
     The style factory creates a TQStyle object for a given key with

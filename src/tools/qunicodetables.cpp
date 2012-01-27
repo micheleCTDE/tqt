@@ -13112,8 +13112,8 @@ enum Script {
     UnknownScript = NScripts
 };
 
-// copied form qfont.h, as we can't include it in tools. Do not modify without
-// changing the script enum in qfont.h aswell.
+// copied form ntqfont.h, as we can't include it in tools. Do not modify without
+// changing the script enum in ntqfont.h aswell.
 const unsigned char TQUnicodeTables::otherScripts [128] = {
 #define SCRIPTS_02 0
     0xaf, Latin, 0xff, SpacingModifiers, 			// row 0x02, index 0

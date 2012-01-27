@@ -1,5 +1,5 @@
-#include <qplatinumstyle.h>
-#include <qstyleplugin.h>
+#include <ntqplatinumstyle.h>
+#include <ntqstyleplugin.h>
 
 class PlatinumStyle : public TQStylePlugin
 {

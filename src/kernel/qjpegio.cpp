@@ -42,12 +42,12 @@
 #define QT_CLEAN_NAMESPACE
 #endif
 
-#include "qimage.h"
+#include "ntqimage.h"
 
 #ifndef QT_NO_IMAGEIO_JPEG
 
-#include "qiodevice.h"
-#include "qjpegio.h"
+#include "ntqiodevice.h"
+#include "ntqjpegio.h"
 
 #include <stdio.h>      // jpeglib needs this to be pre-included
 #include <setjmp.h>

@@ -35,12 +35,12 @@
 
 #include <metatranslator.h>
 
-#include <qcstring.h>
-#include <qdict.h>
-#include <qmap.h>
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qvaluelist.h>
+#include <ntqcstring.h>
+#include <ntqdict.h>
+#include <ntqmap.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqvaluelist.h>
 
 #include <string.h>
 

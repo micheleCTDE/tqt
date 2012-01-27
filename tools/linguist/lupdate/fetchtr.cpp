@@ -33,12 +33,12 @@
 
 #include <metatranslator.h>
 
-#include <qfile.h>
-#include <qregexp.h>
-#include <qstring.h>
-#include <qtextstream.h>
-#include <qvaluestack.h>
-#include <qxml.h>
+#include <ntqfile.h>
+#include <ntqregexp.h>
+#include <ntqstring.h>
+#include <ntqtextstream.h>
+#include <ntqvaluestack.h>
+#include <ntqxml.h>
 
 #include <ctype.h>
 #include <errno.h>

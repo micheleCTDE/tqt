@@ -36,12 +36,12 @@
 **
 **********************************************************************/
 
-#include "quuid.h"
+#include "ntquuid.h"
 
-#include "qdatastream.h"
+#include "ntqdatastream.h"
 
 /*!
-    \class TQUuid quuid.h
+    \class TQUuid ntquuid.h
     \brief The TQUuid class defines a Universally Unique Identifier (UUID).
 
     \reentrant
@@ -389,7 +389,7 @@ TQUuid TQUuid::createUuid()
     return result;
 }
 #else // !Q_OS_WIN32
-#include "qdatetime.h"
+#include "ntqdatetime.h"
 #include "stdlib.h" // For srand/rand
 TQUuid TQUuid::createUuid()
 {

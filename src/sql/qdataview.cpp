@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "qdataview.h"
+#include "ntqdataview.h"
 
 #ifndef QT_NO_SQL_VIEW_WIDGETS
 
@@ -53,7 +53,7 @@ public:
 
 
 /*!
-    \class TQDataView qdataview.h
+    \class TQDataView ntqdataview.h
     \brief The TQDataView class provides read-only SQL forms.
 
     \ingroup database

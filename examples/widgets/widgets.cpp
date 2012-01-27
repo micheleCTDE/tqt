@@ -7,47 +7,47 @@
 **
 *****************************************************************************/
 
-#include <qmessagebox.h>
-#include <qpixmap.h>
-#include <qlayout.h>
-#include <qapplication.h>
+#include <ntqmessagebox.h>
+#include <ntqpixmap.h>
+#include <ntqlayout.h>
+#include <ntqapplication.h>
 
 // Standard TQt widgets
 
-#include <qtoolbar.h>
-#include <qmenubar.h>
-#include <qpopupmenu.h>
-#include <qbuttongroup.h>
-#include <qcheckbox.h>
-#include <qcombobox.h>
-#include <qframe.h>
-#include <qgroupbox.h>
-#include <qlabel.h>
-#include <qlcdnumber.h>
-#include <qmultilineedit.h>
-#include <qlineedit.h>
-#include <qlistbox.h>
-#include <qpushbutton.h>
-#include <qradiobutton.h>
-#include <qslider.h>
-#include <qtooltip.h>
-#include <qspinbox.h>
-#include <qstatusbar.h>
-#include <qwhatsthis.h>
-#include <qtoolbutton.h>
-#include <qvbox.h>
-#include <qtabbar.h>
-#include <qtabwidget.h>
-#include <qwidgetstack.h>
-#include <qprogressbar.h>
-#include <qsplitter.h>
-#include <qlistview.h>
-#include <qheader.h>
-#include <qtextbrowser.h>
-#include <qfiledialog.h>
-#include <qaccel.h>
-#include <qmetaobject.h>
-#include <qpainter.h>
+#include <ntqtoolbar.h>
+#include <ntqmenubar.h>
+#include <ntqpopupmenu.h>
+#include <ntqbuttongroup.h>
+#include <ntqcheckbox.h>
+#include <ntqcombobox.h>
+#include <ntqframe.h>
+#include <ntqgroupbox.h>
+#include <ntqlabel.h>
+#include <ntqlcdnumber.h>
+#include <ntqmultilineedit.h>
+#include <ntqlineedit.h>
+#include <ntqlistbox.h>
+#include <ntqpushbutton.h>
+#include <ntqradiobutton.h>
+#include <ntqslider.h>
+#include <ntqtooltip.h>
+#include <ntqspinbox.h>
+#include <ntqstatusbar.h>
+#include <ntqwhatsthis.h>
+#include <ntqtoolbutton.h>
+#include <ntqvbox.h>
+#include <ntqtabbar.h>
+#include <ntqtabwidget.h>
+#include <ntqwidgetstack.h>
+#include <ntqprogressbar.h>
+#include <ntqsplitter.h>
+#include <ntqlistview.h>
+#include <ntqheader.h>
+#include <ntqtextbrowser.h>
+#include <ntqfiledialog.h>
+#include <ntqaccel.h>
+#include <ntqmetaobject.h>
+#include <ntqpainter.h>
 
 #include "widgets.h"
 

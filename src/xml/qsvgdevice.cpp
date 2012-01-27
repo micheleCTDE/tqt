@@ -40,15 +40,15 @@
 
 #ifndef QT_NO_SVG
 
-#include "qpainter.h"
-#include "qpaintdevicemetrics.h"
-#include "qfile.h"
-#include "qmap.h"
-#include "qregexp.h"
-#include "qvaluelist.h"
-#include "qtextstream.h"
-#include "qimage.h"
-#include "qpixmap.h"
+#include "ntqpainter.h"
+#include "ntqpaintdevicemetrics.h"
+#include "ntqfile.h"
+#include "ntqmap.h"
+#include "ntqregexp.h"
+#include "ntqvaluelist.h"
+#include "ntqtextstream.h"
+#include "ntqimage.h"
+#include "ntqpixmap.h"
 
 #include <math.h>
 

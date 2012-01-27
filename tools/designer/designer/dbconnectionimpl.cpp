@@ -35,12 +35,12 @@
 #include "dbconnection.h"
 #include "project.h"
 #include "asciivalidator.h"
-#include <qgroupbox.h>
-#include <qcombobox.h>
-#include <qspinbox.h>
-#include <qlineedit.h>
-#include <qlayout.h>
-#include <qsqldatabase.h>
+#include <ntqgroupbox.h>
+#include <ntqcombobox.h>
+#include <ntqspinbox.h>
+#include <ntqlineedit.h>
+#include <ntqlayout.h>
+#include <ntqsqldatabase.h>
 
 DatabaseConnectionEditor::DatabaseConnectionEditor( DatabaseConnection* connection, TQWidget* parent,
 						    const char* name, bool modal, WFlags fl )

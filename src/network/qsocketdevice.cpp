@@ -38,10 +38,10 @@
 **
 **********************************************************************/
 
-#include "qsocketdevice.h"
+#include "ntqsocketdevice.h"
 #ifndef QT_NO_NETWORK
 
-#include "qwindowdefs.h"
+#include "ntqwindowdefs.h"
 #include <string.h>
 
 
@@ -60,7 +60,7 @@ public:
 
 
 /*!
-    \class TQSocketDevice qsocketdevice.h
+    \class TQSocketDevice ntqsocketdevice.h
     \brief The TQSocketDevice class provides a platform-independent low-level socket API.
 \if defined(commercial)
     It is part of the <a href="commercialeditions.html">TQt Enterprise Edition</a>.

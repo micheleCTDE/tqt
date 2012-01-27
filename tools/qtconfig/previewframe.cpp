@@ -33,8 +33,8 @@
 
 #include "previewframe.h"
 
-#include <qvbox.h>
-#include <qpainter.h>
+#include <ntqvbox.h>
+#include <ntqpainter.h>
 
 PreviewFrame::PreviewFrame( TQWidget *parent, const char *name )
     : TQVBox( parent, name )

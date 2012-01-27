@@ -38,12 +38,12 @@
 **
 **********************************************************************/
 
-#include "qsignal.h"
-#include "qmetaobject.h"
-#include "qguardedptr.h"
+#include "ntqsignal.h"
+#include "ntqmetaobject.h"
+#include "ntqguardedptr.h"
 
 /*!
-    \class TQSignal qsignal.h
+    \class TQSignal ntqsignal.h
     \brief The TQSignal class can be used to send signals for classes
     that don't inherit TQObject.
 
@@ -67,7 +67,7 @@
 
     Example:
     \code
-	#include <qsignal.h>
+	#include <ntqsignal.h>
 
 	class MyClass
 	{

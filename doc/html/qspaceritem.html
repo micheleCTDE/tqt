@@ -33,7 +33,7 @@ body { background: #ffffff; color: black; }
 
 <p>The TQSpacerItem class provides blank space in a layout.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qlayout-h.html">qlayout.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;</tt>
 <p>Inherits <a href="qlayoutitem.html">TQLayoutItem</a>.
 <p><a href="qspaceritem-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
@@ -54,10 +54,10 @@ body { background: #ffffff; color: black; }
 
 The TQSpacerItem class provides blank space in a layout.
 <p> This class is used by custom layouts.
-<p> <p>See also <a href="qlayout.html">TQLayout</a>, <a href="qlayoutitem.html#spacerItem">TQLayout::spacerItem</a>(), <a href="appearance.html">Widget Appearance and Style</a>, and <a href="geomanagement.html">Layout Management</a>.
+<p> <p>See also <a href="ntqlayout.html">TQLayout</a>, <a href="qlayoutitem.html#spacerItem">TQLayout::spacerItem</a>(), <a href="appearance.html">Widget Appearance and Style</a>, and <a href="geomanagement.html">Layout Management</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQSpacerItem"></a>TQSpacerItem::TQSpacerItem ( int&nbsp;w, int&nbsp;h, <a href="qsizepolicy.html#SizeType-enum">TQSizePolicy::SizeType</a>&nbsp;hData = TQSizePolicy::Minimum, <a href="qsizepolicy.html#SizeType-enum">TQSizePolicy::SizeType</a>&nbsp;vData = TQSizePolicy::Minimum )
+<h3 class=fn><a name="TQSpacerItem"></a>TQSpacerItem::TQSpacerItem ( int&nbsp;w, int&nbsp;h, <a href="ntqsizepolicy.html#SizeType-enum">TQSizePolicy::SizeType</a>&nbsp;hData = TQSizePolicy::Minimum, <a href="ntqsizepolicy.html#SizeType-enum">TQSizePolicy::SizeType</a>&nbsp;vData = TQSizePolicy::Minimum )
 </h3>
 
 <p> Constructs a spacer item with preferred width <em>w</em>, preferred
@@ -66,7 +66,7 @@ policy <em>vData</em>.
 <p> The default values provide a gap that is able to stretch if
 nothing else wants the space.
 
-<h3 class=fn>void <a name="changeSize"></a>TQSpacerItem::changeSize ( int&nbsp;w, int&nbsp;h, <a href="qsizepolicy.html#SizeType-enum">TQSizePolicy::SizeType</a>&nbsp;hData = TQSizePolicy::Minimum, <a href="qsizepolicy.html#SizeType-enum">TQSizePolicy::SizeType</a>&nbsp;vData = TQSizePolicy::Minimum )
+<h3 class=fn>void <a name="changeSize"></a>TQSpacerItem::changeSize ( int&nbsp;w, int&nbsp;h, <a href="ntqsizepolicy.html#SizeType-enum">TQSizePolicy::SizeType</a>&nbsp;hData = TQSizePolicy::Minimum, <a href="ntqsizepolicy.html#SizeType-enum">TQSizePolicy::SizeType</a>&nbsp;vData = TQSizePolicy::Minimum )
 </h3>
 Changes this spacer item to have preferred width <em>w</em>, preferred
 height <em>h</em>, horizontal size policy <em>hData</em> and vertical size
@@ -74,10 +74,10 @@ policy <em>vData</em>.
 <p> The default values provide a gap that is able to stretch if
 nothing else wants the space.
 
-<h3 class=fn><a href="qsizepolicy.html#ExpandData-enum">TQSizePolicy::ExpandData</a> <a name="expanding"></a>TQSpacerItem::expanding () const<tt> [virtual]</tt>
+<h3 class=fn><a href="ntqsizepolicy.html#ExpandData-enum">TQSizePolicy::ExpandData</a> <a name="expanding"></a>TQSpacerItem::expanding () const<tt> [virtual]</tt>
 </h3>
 Returns the direction in which this spacer item will expand.
-<p> <p>See also <a href="qsizepolicy.html#ExpandData-enum">TQSizePolicy::ExpandData</a>.
+<p> <p>See also <a href="ntqsizepolicy.html#ExpandData-enum">TQSizePolicy::ExpandData</a>.
 
 <p>Reimplemented from <a href="qlayoutitem.html#expanding">TQLayoutItem</a>.
 <h3 class=fn>bool <a name="isEmpty"></a>TQSpacerItem::isEmpty () const<tt> [virtual]</tt>
@@ -85,23 +85,23 @@ Returns the direction in which this spacer item will expand.
 Returns TRUE because a spacer item never contains widgets.
 
 <p>Reimplemented from <a href="qlayoutitem.html#isEmpty">TQLayoutItem</a>.
-<h3 class=fn><a href="qsize.html">TQSize</a> <a name="maximumSize"></a>TQSpacerItem::maximumSize () const<tt> [virtual]</tt>
+<h3 class=fn><a href="ntqsize.html">TQSize</a> <a name="maximumSize"></a>TQSpacerItem::maximumSize () const<tt> [virtual]</tt>
 </h3>
 Returns the maximum size of this spacer item.
 
 <p>Reimplemented from <a href="qlayoutitem.html#maximumSize">TQLayoutItem</a>.
-<h3 class=fn><a href="qsize.html">TQSize</a> <a name="minimumSize"></a>TQSpacerItem::minimumSize () const<tt> [virtual]</tt>
+<h3 class=fn><a href="ntqsize.html">TQSize</a> <a name="minimumSize"></a>TQSpacerItem::minimumSize () const<tt> [virtual]</tt>
 </h3>
 Returns the minimum size of this spacer item.
 
 <p>Reimplemented from <a href="qlayoutitem.html#minimumSize">TQLayoutItem</a>.
-<h3 class=fn>void <a name="setGeometry"></a>TQSpacerItem::setGeometry ( const&nbsp;<a href="qrect.html">TQRect</a>&nbsp;&amp;&nbsp;r )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="setGeometry"></a>TQSpacerItem::setGeometry ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r )<tt> [virtual]</tt>
 </h3>
 Stores the spacer item's rect <em>r</em> so that it can be returned by
 <a href="qlayoutitem.html#geometry">geometry</a>().
 
 <p>Reimplemented from <a href="qlayoutitem.html#setGeometry">TQLayoutItem</a>.
-<h3 class=fn><a href="qsize.html">TQSize</a> <a name="sizeHint"></a>TQSpacerItem::sizeHint () const<tt> [virtual]</tt>
+<h3 class=fn><a href="ntqsize.html">TQSize</a> <a name="sizeHint"></a>TQSpacerItem::sizeHint () const<tt> [virtual]</tt>
 </h3>
 Returns the preferred size of this spacer item.
 

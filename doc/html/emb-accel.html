@@ -74,8 +74,8 @@ access the accelerator at once and possibly locking up the machine.
 It's possible that your source data is not on the graphics card so you
 should check in such cases and fall back to software if necessary.
 Note that <tt>TQGfxRaster</tt> supports some features not directly supported
-by <a href="qpainter.html">TQPainter</a> (for instance, alpha channels in 32-bit data and
-stretchBlt's). These features are used by TQt; stretchBlt speeds up <a href="qpixmap.html#xForm">TQPixmap::xForm</a>() and <tt>drawPixmap()</tt> into a transformed <a href="qpainter.html">TQPainter</a>,
+by <a href="ntqpainter.html">TQPainter</a> (for instance, alpha channels in 32-bit data and
+stretchBlt's). These features are used by TQt; stretchBlt speeds up <a href="ntqpixmap.html#xForm">TQPixmap::xForm</a>() and <tt>drawPixmap()</tt> into a transformed <a href="ntqpainter.html">TQPainter</a>,
 alpha channel acceleration is supported for 32-bit pixmaps.
 <p> <li>
 If you wish, define an accelerated descendant of <tt>TQScreenCursor</tt>. <tt>restoreUnder()</tt>, <tt>saveUnder()</tt>, <tt>drawCursor()</tt> and <tt>draw()</tt> should

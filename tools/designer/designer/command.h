@@ -37,15 +37,15 @@
 #include "metadatabase.h"
 #include "layout.h"
 
-#include <qstring.h>
-#include <qrect.h>
-#include <qvaluelist.h>
-#include <qvariant.h>
-#include <qobject.h>
-#include <qlistview.h>
-#include <qptrlist.h>
-#include <qmap.h>
-#include <qiconset.h>
+#include <ntqstring.h>
+#include <ntqrect.h>
+#include <ntqvaluelist.h>
+#include <ntqvariant.h>
+#include <ntqobject.h>
+#include <ntqlistview.h>
+#include <ntqptrlist.h>
+#include <ntqmap.h>
+#include <ntqiconset.h>
 
 class TQWizard;
 class TQTabWidget;

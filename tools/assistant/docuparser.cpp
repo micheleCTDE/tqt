@@ -34,12 +34,12 @@
 #include "docuparser.h"
 #include "profile.h"
 
-#include <qdir.h>
-#include <qfile.h>
-#include <qfileinfo.h>
-#include <qregexp.h>
-#include <qstring.h>
-#include <qxml.h>
+#include <ntqdir.h>
+#include <ntqfile.h>
+#include <ntqfileinfo.h>
+#include <ntqregexp.h>
+#include <ntqstring.h>
+#include <ntqxml.h>
 
 TQDataStream &operator>>( TQDataStream &s, ContentItem &ci )
 {

@@ -9,8 +9,8 @@
 
 #define QT_CLEAN_NAMESPACE // avoid clashes with Xmd.h
 
-#include <qstringlist.h>
-#include <qgl.h>
+#include <ntqstringlist.h>
+#include <ntqgl.h>
 #include "glinfo.h"
 
 #include <GL/glx.h>

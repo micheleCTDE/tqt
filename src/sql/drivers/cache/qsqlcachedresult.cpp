@@ -38,7 +38,7 @@
 **********************************************************************/
 
 #include "qsqlcachedresult.h"
-#include <qdatetime.h>
+#include <ntqdatetime.h>
 
 #ifndef QT_NO_SQL
 static const uint initial_cache_size = 128;

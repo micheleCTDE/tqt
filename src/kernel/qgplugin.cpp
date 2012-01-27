@@ -36,7 +36,7 @@
 **
 **********************************************************************/
 
-#include "qgplugin.h"
+#include "ntqgplugin.h"
 
 #ifndef QT_NO_COMPONENT
 

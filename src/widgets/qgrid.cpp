@@ -35,13 +35,13 @@
 **********************************************************************/
 
 
-#include "qgrid.h"
+#include "ntqgrid.h"
 #ifndef QT_NO_GRID
-#include "qlayout.h"
-#include "qapplication.h"
+#include "ntqlayout.h"
+#include "ntqapplication.h"
 
 /*!
-    \class TQGrid qgrid.h
+    \class TQGrid ntqgrid.h
     \brief The TQGrid widget provides simple geometry management of its children.
 
     \ingroup geomanagement

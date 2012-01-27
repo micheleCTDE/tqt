@@ -4,12 +4,12 @@ TARGET	 = qplatinumstyle
 CONFIG  += qt warn_off release plugin
 DESTDIR  = ../../../styles
 
-HEADERS		= ../../../../include/qplatinumstyle.h
+HEADERS		= ../../../../include/ntqplatinumstyle.h
 SOURCES		= main.cpp \
 		  ../../../../src/styles/qplatinumstyle.cpp
 
 !contains(styles, windows) {
-	HEADERS += ../../../../include/qwindowsstyle.h
+	HEADERS += ../../../../include/ntqwindowsstyle.h
 	SOURCES += ../../../../src/styles/qwindowsstyle.cpp
 }
 

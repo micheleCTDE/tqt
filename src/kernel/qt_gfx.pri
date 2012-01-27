@@ -1,7 +1,7 @@
 # Qt graphics 
 
 #mng support
-HEADERS += $$KERNEL_H/qmngio.h
+HEADERS += $$KERNEL_H/ntqmngio.h
 SOURCES += $$KERNEL_CPP/qmngio.cpp
 mng {
         system-mng {
@@ -39,7 +39,7 @@ mng {
 else:DEFINES += QT_NO_IMAGEIO_MNG
 
 #jpeg support..
-HEADERS += $$KERNEL_H/qjpegio.h 
+HEADERS += $$KERNEL_H/ntqjpegio.h 
 SOURCES += $$KERNEL_CPP/qjpegio.cpp
 jpeg {
         system-jpeg {
@@ -98,7 +98,7 @@ jpeg {
 else:DEFINES += QT_NO_IMAGEIO_JPEG
 
 #png support
-HEADERS+=$$KERNEL_H/qpngio.h
+HEADERS+=$$KERNEL_H/ntqpngio.h
 SOURCES+=$$KERNEL_CPP/qpngio.cpp
 png {
         system-png {

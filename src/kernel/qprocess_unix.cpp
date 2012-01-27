@@ -45,17 +45,17 @@
 #undef connect
 #endif
 
-#include "qprocess.h"
+#include "ntqprocess.h"
 
 #ifndef QT_NO_PROCESS
 
-#include "qapplication.h"
-#include "qptrqueue.h"
-#include "qptrlist.h"
-#include "qsocketnotifier.h"
-#include "qtimer.h"
-#include "qcleanuphandler.h"
-#include "qregexp.h"
+#include "ntqapplication.h"
+#include "ntqptrqueue.h"
+#include "ntqptrlist.h"
+#include "ntqsocketnotifier.h"
+#include "ntqtimer.h"
+#include "ntqcleanuphandler.h"
+#include "ntqregexp.h"
 #include "private/qinternal_p.h"
 
 #include <stdlib.h>

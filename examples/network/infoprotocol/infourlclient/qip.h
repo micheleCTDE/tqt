@@ -10,7 +10,7 @@
 #ifndef TQIP_H
 #define TQIP_H
 
-#include <qnetworkprotocol.h>
+#include <ntqnetworkprotocol.h>
 
 class TQSocket;
 

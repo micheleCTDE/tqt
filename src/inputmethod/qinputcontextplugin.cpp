@@ -35,7 +35,7 @@
 **
 **********************************************************************/
 
-#include "qinputcontextplugin.h"
+#include "ntqinputcontextplugin.h"
 
 #ifndef QT_NO_IM
 #ifndef QT_NO_COMPONENT
@@ -43,7 +43,7 @@
 #include "qinputcontextinterface_p.h"
 
 /*!
-    \class TQInputContextPlugin qinputcontextplugin.h
+    \class TQInputContextPlugin ntqinputcontextplugin.h
     \brief The TQInputContextPlugin class provides an abstract base for custom TQInputContext plugins.
     \reentrant
     \ingroup plugins

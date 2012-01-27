@@ -10,8 +10,8 @@
 #ifndef SMTP_H
 #define SMTP_H
 
-#include <qobject.h>
-#include <qstring.h>
+#include <ntqobject.h>
+#include <ntqstring.h>
 
 class TQSocket;
 class TQTextStream;

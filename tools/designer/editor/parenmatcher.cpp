@@ -34,9 +34,9 @@
 #include "parenmatcher.h"
 #include "paragdata.h"
 
-#include "qtextedit.h"
+#include "ntqtextedit.h"
 #include <private/qrichtext_p.h>
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 ParenMatcher::ParenMatcher()
 {

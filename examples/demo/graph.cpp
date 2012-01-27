@@ -1,12 +1,12 @@
 #include "graph.h"
-#include <qcanvas.h>
+#include <ntqcanvas.h>
 #include <stdlib.h>
-#include <qdatetime.h>
-#include <qhbox.h>
-#include <qpushbutton.h>
-#include <qslider.h>
-#include <qlabel.h>
-#include <qlayout.h>
+#include <ntqdatetime.h>
+#include <ntqhbox.h>
+#include <ntqpushbutton.h>
+#include <ntqslider.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
 
 const int bounce_rtti = 1234;
 

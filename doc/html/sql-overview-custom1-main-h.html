@@ -42,34 +42,34 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">qapplication.h</a>&gt;
-#include &lt;<a href="qdialog-h.html">qdialog.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">qlabel.h</a>&gt;
-#include &lt;<a href="qlayout-h.html">qlayout.h</a>&gt;
-#include &lt;<a href="qlineedit-h.html">qlineedit.h</a>&gt;
-#include &lt;<a href="qpushbutton-h.html">qpushbutton.h</a>&gt;
-#include &lt;<a href="qsqldatabase-h.html">qsqldatabase.h</a>&gt;
-#include &lt;<a href="qsqlcursor-h.html">qsqlcursor.h</a>&gt;
-#include &lt;<a href="qsqlform-h.html">qsqlform.h</a>&gt;
-#include &lt;<a href="qsqlpropertymap-h.html">qsqlpropertymap.h</a>&gt;
+#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="qdialog-h.html">ntqdialog.h</a>&gt;
+#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
+#include &lt;<a href="qlineedit-h.html">ntqlineedit.h</a>&gt;
+#include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
+#include &lt;<a href="qsqldatabase-h.html">ntqsqldatabase.h</a>&gt;
+#include &lt;<a href="qsqlcursor-h.html">ntqsqlcursor.h</a>&gt;
+#include &lt;<a href="qsqlform-h.html">ntqsqlform.h</a>&gt;
+#include &lt;<a href="qsqlpropertymap-h.html">ntqsqlpropertymap.h</a>&gt;
 #include "../connection.h"
 
-class CustomEdit : public <a href="qlineedit.html">TQLineEdit</a>
+class CustomEdit : public <a href="ntqlineedit.html">TQLineEdit</a>
 {
     Q_OBJECT
     Q_PROPERTY( TQString upperLine READ upperLine WRITE setUpperLine )
     public:
-        CustomEdit( <a href="qwidget.html">TQWidget</a> *parent=0, const char *name=0 );
-        <a href="qstring.html">TQString</a> upperLine() const;
-        void setUpperLine( const <a href="qstring.html">TQString</a> &amp;line );
+        CustomEdit( <a href="ntqwidget.html">TQWidget</a> *parent=0, const char *name=0 );
+        <a href="ntqstring.html">TQString</a> upperLine() const;
+        void setUpperLine( const <a href="ntqstring.html">TQString</a> &amp;line );
     public slots:
-        void changed( const <a href="qstring.html">TQString</a> &amp;line );
+        void changed( const <a href="ntqstring.html">TQString</a> &amp;line );
     private:
-        <a href="qstring.html">TQString</a> upperLineText;
+        <a href="ntqstring.html">TQString</a> upperLineText;
 };
 
 
-class FormDialog : public <a href="qdialog.html">TQDialog</a>
+class FormDialog : public <a href="ntqdialog.html">TQDialog</a>
 {
     Q_OBJECT
     public:
@@ -78,10 +78,10 @@ class FormDialog : public <a href="qdialog.html">TQDialog</a>
     public slots:
         void save();
     private:
-        <a href="qsqlcursor.html">TQSqlCursor</a> *staffCursor;
-        <a href="qsqlform.html">TQSqlForm</a> *sqlForm;
-        <a href="qsqlpropertymap.html">TQSqlPropertyMap</a> *propMap;
-        <a href="qsqlindex.html">TQSqlIndex</a> idIndex;
+        <a href="ntqsqlcursor.html">TQSqlCursor</a> *staffCursor;
+        <a href="ntqsqlform.html">TQSqlForm</a> *sqlForm;
+        <a href="ntqsqlpropertymap.html">TQSqlPropertyMap</a> *propMap;
+        <a href="ntqsqlindex.html">TQSqlIndex</a> idIndex;
 };
 
 

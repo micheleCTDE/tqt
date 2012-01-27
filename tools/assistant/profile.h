@@ -34,10 +34,10 @@
 #ifndef PROFILE_H
 #define PROFILE_H
 
-#include <qfileinfo.h>
-#include <qstring.h>
-#include <qstringlist.h>
-#include <qmap.h>
+#include <ntqfileinfo.h>
+#include <ntqstring.h>
+#include <ntqstringlist.h>
+#include <ntqmap.h>
 
 class DocuParser;
 

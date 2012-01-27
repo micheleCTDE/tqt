@@ -6,10 +6,10 @@ DESTDIR	 = ../../../codecs
 
 REQUIRES	= !bigcodecs
 
-HEADERS		= ../../../../include/qeucjpcodec.h \
-		  ../../../../include/qjiscodec.h \
-		  ../../../../include/qsjiscodec.h \
-		  ../../../../include/qjpunicode.h \
+HEADERS		= ../../../../include/ntqeucjpcodec.h \
+		  ../../../../include/ntqjiscodec.h \
+		  ../../../../include/ntqsjiscodec.h \
+		  ../../../../include/ntqjpunicode.h \
 		  ../../../../include/private/qfontcodecs_p.h
 
 SOURCES		= ../../../../src/codecs/qeucjpcodec.cpp \

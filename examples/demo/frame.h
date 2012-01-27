@@ -7,8 +7,8 @@
 **
 *****************************************************************************/
 
-#include <qmainwindow.h>
-#include <qintdict.h>
+#include <ntqmainwindow.h>
+#include <ntqintdict.h>
 #include "categoryinterface.h"
 
 class TQToolBox;

@@ -42,8 +42,8 @@
 
 #ifndef QT_NO_IM
 #include "qmultiinputcontext.h"
-#include <qinputcontextplugin.h>
-#include <qstringlist.h>
+#include <ntqinputcontextplugin.h>
+#include <ntqstringlist.h>
 
 
 class TQMultiInputContextPlugin : public TQInputContextPlugin

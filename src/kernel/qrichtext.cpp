@@ -43,25 +43,25 @@
 #ifndef QT_NO_RICHTEXT
 
 
-#include "qstringlist.h"
-#include "qfont.h"
-#include "qtextstream.h"
-#include "qfile.h"
-#include "qapplication.h"
-#include "qmap.h"
-#include "qfileinfo.h"
-#include "qstylesheet.h"
-#include "qmime.h"
-#include "qimage.h"
-#include "qdragobject.h"
-#include "qpaintdevicemetrics.h"
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qcursor.h"
-#include "qptrstack.h"
-#include "qptrdict.h"
-#include "qstyle.h"
-#include "qcleanuphandler.h"
+#include "ntqstringlist.h"
+#include "ntqfont.h"
+#include "ntqtextstream.h"
+#include "ntqfile.h"
+#include "ntqapplication.h"
+#include "ntqmap.h"
+#include "ntqfileinfo.h"
+#include "ntqstylesheet.h"
+#include "ntqmime.h"
+#include "ntqimage.h"
+#include "ntqdragobject.h"
+#include "ntqpaintdevicemetrics.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqcursor.h"
+#include "ntqptrstack.h"
+#include "ntqptrdict.h"
+#include "ntqstyle.h"
+#include "ntqcleanuphandler.h"
 #include "qtextengine_p.h"
 #include <private/qunicodetables_p.h>
 
@@ -6694,8 +6694,8 @@ void TQTextImage::adjustToPainter( TQPainter* p )
 }
 
 #if !defined(Q_WS_X11)
-#include <qbitmap.h>
-#include <qcleanuphandler.h>
+#include <ntqbitmap.h>
+#include <ntqcleanuphandler.h>
 static TQPixmap *qrt_selection = 0;
 static TQSingleCleanupHandler<TQPixmap> qrt_cleanup_pixmap;
 static void qrt_createSelectionPixmap( const TQColorGroup &cg )

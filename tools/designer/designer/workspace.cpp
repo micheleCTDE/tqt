@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <qvariant.h>  // HP-UX compiler needs this here
+#include <ntqvariant.h>  // HP-UX compiler needs this here
 #include "workspace.h"
 #include "formwindow.h"
 #include "mainwindow.h"
@@ -43,16 +43,16 @@
 #include "sourceeditor.h"
 #include "propertyeditor.h"
 
-#include <qheader.h>
-#include <qdragobject.h>
-#include <qfileinfo.h>
-#include <qapplication.h>
-#include <qpainter.h>
-#include <qpen.h>
-#include <qobjectlist.h>
-#include <qworkspace.h>
-#include <qpopupmenu.h>
-#include <qtextstream.h>
+#include <ntqheader.h>
+#include <ntqdragobject.h>
+#include <ntqfileinfo.h>
+#include <ntqapplication.h>
+#include <ntqpainter.h>
+#include <ntqpen.h>
+#include <ntqobjectlist.h>
+#include <ntqworkspace.h>
+#include <ntqpopupmenu.h>
+#include <ntqtextstream.h>
 #include "qcompletionedit.h"
 
 WorkspaceItem::WorkspaceItem( TQListView *parent, Project* p )

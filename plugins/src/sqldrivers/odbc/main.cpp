@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include <qsqldriverplugin.h>
+#include <ntqsqldriverplugin.h>
 #include "../../../../src/sql/drivers/odbc/qsql_odbc.h"
 
 class TQODBCDriverPlugin : public TQSqlDriverPlugin

@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "qsound.h"
+#include "ntqsound.h"
 
 #ifndef QT_NO_SOUND
 
-#include "qptrlist.h"
+#include "ntqptrlist.h"
 
 static TQPtrList<TQAuServer> *servers=0;
 
@@ -98,7 +98,7 @@ public:
 };
 
 /*!
-    \class TQSound qsound.h
+    \class TQSound ntqsound.h
     \brief The TQSound class provides access to the platform audio facilities.
 
     \ingroup multimedia

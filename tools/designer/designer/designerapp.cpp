@@ -36,10 +36,10 @@
 #include "mainwindow.h"
 #include "formwindow.h"
 
-#include <qfile.h>
-#include <qdir.h>
-#include <qsettings.h>
-#include <qsplashscreen.h>
+#include <ntqfile.h>
+#include <ntqdir.h>
+#include <ntqsettings.h>
+#include <ntqsplashscreen.h>
 
 #ifdef Q_WS_WIN
 #include <qt_windows.h>

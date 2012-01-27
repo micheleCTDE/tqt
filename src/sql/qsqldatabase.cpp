@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "qsqldatabase.h"
+#include "ntqsqldatabase.h"
 
 #ifndef QT_NO_SQL
 
@@ -72,16 +72,16 @@
 #include "drivers/ibase/qsql_ibase.h"
 #endif
 
-#include "qapplication.h"
-#include "qsqlresult.h"
-#include "qsqldriver.h"
+#include "ntqapplication.h"
+#include "ntqsqlresult.h"
+#include "ntqsqldriver.h"
 #include "qsqldriverinterface_p.h"
 #include <private/qpluginmanager_p.h>
 #include <private/qsqlextension_p.h>
-#include "qobject.h"
-#include "qguardedptr.h"
-#include "qcleanuphandler.h"
-#include "qdict.h"
+#include "ntqobject.h"
+#include "ntqguardedptr.h"
+#include "ntqcleanuphandler.h"
+#include "ntqdict.h"
 #include <stdlib.h>
 
 QT_STATIC_CONST_IMPL char * const TQSqlDatabase::defaultConnection = "qt_sql_default_connection";
@@ -356,7 +356,7 @@ public:
 };
 
 /*!
-    \class TQSqlDatabase qsqldatabase.h
+    \class TQSqlDatabase ntqsqldatabase.h
     \brief The TQSqlDatabase class is used to create SQL database
     connections and to provide transaction handling.
 

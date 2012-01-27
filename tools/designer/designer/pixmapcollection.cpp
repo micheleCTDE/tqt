@@ -34,11 +34,11 @@
 #include "pixmapcollection.h"
 #include "project.h"
 #include "mainwindow.h"
-#include <qmime.h>
-#include <qdir.h>
-#include <qfileinfo.h>
-#include <qtextstream.h>
-#include <qimage.h>
+#include <ntqmime.h>
+#include <ntqdir.h>
+#include <ntqfileinfo.h>
+#include <ntqtextstream.h>
+#include <ntqimage.h>
 
 PixmapCollection::PixmapCollection( Project *pro )
     : project( pro )

@@ -38,15 +38,15 @@
 **
 **********************************************************************/
 
-#include "qpixmapcache.h"
-#include "qcache.h"
-#include "qobject.h"
-#include "qcleanuphandler.h"
+#include "ntqpixmapcache.h"
+#include "ntqcache.h"
+#include "ntqobject.h"
+#include "ntqcleanuphandler.h"
 
 
 // REVISED: paul
 /*!
-    \class TQPixmapCache qpixmapcache.h
+    \class TQPixmapCache ntqpixmapcache.h
 
     \brief The TQPixmapCache class provides an application-global cache for
     pixmaps.

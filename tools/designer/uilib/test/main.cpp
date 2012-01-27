@@ -31,8 +31,8 @@
 **
 **********************************************************************/
 
-#include <qapplication.h>
-#include "../qwidgetfactory.h"
+#include <ntqapplication.h>
+#include "../ntqwidgetfactory.h"
 
 int main( int argc, char ** argv )
 {

@@ -40,25 +40,25 @@
 #include "dbconnectionimpl.h"
 #endif
 #include "resource.h"
-#include <qwidgetfactory.h>
+#include <ntqwidgetfactory.h>
 #include "outputwindow.h"
 
-#include <qfile.h>
-#include <qtextstream.h>
-#include <qurl.h>
-#include <qobjectlist.h>
-#include <qfeatures.h>
-#include <qtextcodec.h>
-#include <qdom.h>
-#include <qmessagebox.h>
-#include <qapplication.h>
+#include <ntqfile.h>
+#include <ntqtextstream.h>
+#include <ntqurl.h>
+#include <ntqobjectlist.h>
+#include <ntqfeatures.h>
+#include <ntqtextcodec.h>
+#include <ntqdom.h>
+#include <ntqmessagebox.h>
+#include <ntqapplication.h>
 #include "mainwindow.h"
-#include <qworkspace.h>
+#include <ntqworkspace.h>
 
 #ifndef QT_NO_SQL
-#include <qsqldatabase.h>
-#include <qsqlrecord.h>
-#include <qdatatable.h>
+#include <ntqsqldatabase.h>
+#include <ntqsqlrecord.h>
+#include <ntqdatatable.h>
 #endif
 
 #include <stdlib.h>

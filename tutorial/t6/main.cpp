@@ -4,13 +4,13 @@
 **
 ****************************************************************/
 
-#include <qapplication.h>
-#include <qpushbutton.h>
-#include <qslider.h>
-#include <qlcdnumber.h>
-#include <qfont.h>
-#include <qvbox.h>
-#include <qgrid.h>
+#include <ntqapplication.h>
+#include <ntqpushbutton.h>
+#include <ntqslider.h>
+#include <ntqlcdnumber.h>
+#include <ntqfont.h>
+#include <ntqvbox.h>
+#include <ntqgrid.h>
 
 class LCDRange : public TQVBox
 {

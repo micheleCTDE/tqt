@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include <qsqldriverplugin.h>
+#include <ntqsqldriverplugin.h>
 #include "../../../../src/sql/drivers/sqlite/qsql_sqlite.h"
 
 class TQSQLiteDriverPlugin : public TQSqlDriverPlugin

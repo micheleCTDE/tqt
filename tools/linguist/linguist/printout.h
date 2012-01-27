@@ -34,12 +34,12 @@
 #ifndef PRINTOUT_H
 #define PRINTOUT_H
 
-#include <qfont.h>
-#include <qpaintdevicemetrics.h>
-#include <qpainter.h>
-#include <qrect.h>
-#include <qvaluelist.h>
-#include <qdatetime.h>
+#include <ntqfont.h>
+#include <ntqpaintdevicemetrics.h>
+#include <ntqpainter.h>
+#include <ntqrect.h>
+#include <ntqvaluelist.h>
+#include <ntqdatetime.h>
 
 class TQPrinter;
 class TQFontMetrics;

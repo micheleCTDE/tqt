@@ -60,7 +60,7 @@ with each Edition.
 \i \link table.html Table Module\endlink
 \i \link workspace.html Workspace (MDI) Module\endlink
 \i \link xml.html XML Module\endlink
-\i \link activeqt.html ActiveQt Framework\endlink:
+\i \link activentqt.html ActiveQt Framework\endlink:
     \list
     \i \link qaxserver.html QAxServer Module\endlink
     \i \link qaxcontainer.html QAxContainer Module\endlink
@@ -81,9 +81,9 @@ The icon view module provides a powerful visualization widget called
 \l QListBox. It contains optionally labelled pixmap items that the user
 can select, drag around, rename, delete, etc.
 
-<center><a href="qiconview.html"><img src="qiconview-w.png" alt="Screenshot of QIconVIew"></a></center>
+<center><a href="ntqiconview.html"><img src="qiconview-w.png" alt="Screenshot of QIconVIew"></a></center>
 
-Please see the \link qiconview.html class documentation \endlink for
+Please see the \link ntqiconview.html class documentation \endlink for
 details.
 
 */
@@ -98,7 +98,7 @@ decorated document windows for Multiple Document Interfaces (MDI).
 
 It is implemented in a single class \l QWorkspace.
 
-Please see the \link qworkspace.html class documentation \endlink for
+Please see the \link ntqworkspace.html class documentation \endlink for
 details.
 
 */

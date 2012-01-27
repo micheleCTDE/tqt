@@ -39,9 +39,9 @@
 
 #include "phraselv.h"
 
-#include <qregexp.h>
-#include <qwhatsthis.h>
-#include <qheader.h>
+#include <ntqregexp.h>
+#include <ntqwhatsthis.h>
+#include <ntqheader.h>
 
 class WhatPhrase : public TQWhatsThis
 {

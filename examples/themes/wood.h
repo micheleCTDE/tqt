@@ -15,11 +15,11 @@
 #define WOOD_H
 
 
-#include <qpalette.h>
+#include <ntqpalette.h>
 
 #ifndef QT_NO_STYLE_WINDOWS
 
-#include <qwindowsstyle.h>
+#include <ntqwindowsstyle.h>
 
 
 class NorwegianWoodStyle : public TQWindowsStyle

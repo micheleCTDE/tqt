@@ -993,7 +993,7 @@ long buf_size_total = 0, buf_index = 0;
      }
 #endif
 
-#include "qstring.h"
+#include "ntqstring.h"
 
 
 #define input yyinput				// yyinput in C++

@@ -38,20 +38,20 @@
 **
 **********************************************************************/
 
-#include "qradiobutton.h"
+#include "ntqradiobutton.h"
 #ifndef QT_NO_RADIOBUTTON
-#include "qbuttongroup.h"
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qpixmap.h"
-#include "qpixmapcache.h"
-#include "qbitmap.h"
-#include "qtextstream.h"
-#include "qapplication.h"
-#include "qstyle.h"
+#include "ntqbuttongroup.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqpixmap.h"
+#include "ntqpixmapcache.h"
+#include "ntqbitmap.h"
+#include "ntqtextstream.h"
+#include "ntqapplication.h"
+#include "ntqstyle.h"
 
 /*!
-    \class TQRadioButton qradiobutton.h
+    \class TQRadioButton ntqradiobutton.h
     \brief The TQRadioButton widget provides a radio button with a text or pixmap label.
 
     \ingroup basic

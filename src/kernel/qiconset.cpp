@@ -38,15 +38,15 @@
 **
 **********************************************************************/
 
-#include "qiconset.h"
+#include "ntqiconset.h"
 
 #ifndef QT_NO_ICONSET
 
-#include "qapplication.h"
-#include "qbitmap.h"
-#include "qcleanuphandler.h"
-#include "qimage.h"
-#include "qpainter.h"
+#include "ntqapplication.h"
+#include "ntqbitmap.h"
+#include "ntqcleanuphandler.h"
+#include "ntqimage.h"
+#include "ntqpainter.h"
 
 enum { NumSizes = 2, NumModes = 3, NumStates = 2 };
 

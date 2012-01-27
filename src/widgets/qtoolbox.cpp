@@ -38,23 +38,23 @@
 **
 **********************************************************************/
 
-#include "qtoolbox.h"
+#include "ntqtoolbox.h"
 
 #ifndef QT_NO_TOOLBOX
 
-#include <qbutton.h>
-#include <qlayout.h>
-#include <qscrollview.h>
-#include <qpainter.h>
-#include <qstyle.h>
-#include <qobjectlist.h>
-#include <qapplication.h>
-#include <qwidgetlist.h>
-#include <qlayout.h>
-#include <qvaluelist.h>
-#include <qtooltip.h>
-#include <qeventloop.h>
-#include <qdatetime.h>
+#include <ntqbutton.h>
+#include <ntqlayout.h>
+#include <ntqscrollview.h>
+#include <ntqpainter.h>
+#include <ntqstyle.h>
+#include <ntqobjectlist.h>
+#include <ntqapplication.h>
+#include <ntqwidgetlist.h>
+#include <ntqlayout.h>
+#include <ntqvaluelist.h>
+#include <ntqtooltip.h>
+#include <ntqeventloop.h>
+#include <ntqdatetime.h>
 
 class TQToolBoxButton : public TQButton
 {

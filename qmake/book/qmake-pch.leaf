@@ -56,9 +56,9 @@ like this:
 	#include <stdlib>
 	#include <iostream>
 	#include <vector>
-	#include <qapplication.h> // Qt includes
-	#include <qpushbutton.h>
-	#include <qlabel.h>
+	#include <ntqapplication.h> // Qt includes
+	#include <ntqpushbutton.h>
+	#include <ntqlabel.h>
 	#include "thirdparty/include/libmain.h"
 	#include "my_stable_class.h"
 	...

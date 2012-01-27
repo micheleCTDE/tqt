@@ -7,9 +7,9 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qfileinfo.h>
-#include <qdir.h>
+#include <ntqapplication.h>
+#include <ntqfileinfo.h>
+#include <ntqdir.h>
 #include "dirview.h"
 
 int main( int argc, char ** argv )

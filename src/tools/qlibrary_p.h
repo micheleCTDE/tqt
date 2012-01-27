@@ -53,12 +53,12 @@
 //
 //
 
-#include "qlibrary.h"
+#include "ntqlibrary.h"
 
 #ifndef QT_NO_LIBRARY
 
 #ifndef QT_H
-#include "qwindowdefs.h"
+#include "ntqwindowdefs.h"
 #endif // QT_H
 
 class TQLibraryPrivate

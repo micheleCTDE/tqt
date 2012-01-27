@@ -1,9 +1,9 @@
 #include "qaccessiblewidget.h"
 #include "qaccessiblemenu.h"
 
-#include <qtoolbutton.h>
-#include <qtoolbar.h>
-#include <qvariant.h>
+#include <ntqtoolbutton.h>
+#include <ntqtoolbar.h>
+#include <ntqvariant.h>
 
 class AccessibleFactory : public TQAccessibleFactoryInterface, public TQLibraryInterface
 {

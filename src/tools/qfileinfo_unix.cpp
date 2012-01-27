@@ -39,10 +39,10 @@
 **********************************************************************/
 
 #include "qplatformdefs.h"
-#include "qfileinfo.h"
+#include "ntqfileinfo.h"
 #include "qfiledefs_p.h"
-#include "qdatetime.h"
-#include "qdir.h"
+#include "ntqdatetime.h"
+#include "ntqdir.h"
 
 #include <limits.h>
 #if !defined(TQWS) && defined(Q_OS_MAC)

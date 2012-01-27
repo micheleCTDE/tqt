@@ -39,12 +39,12 @@
 #include "msvc_vcproj.h"
 #include "option.h"
 #include "qtmd5.h" // SG's MD5 addon
-#include <qdir.h>
-#include <qregexp.h>
-#include <qdict.h>
-#include <quuid.h>
+#include <ntqdir.h>
+#include <ntqregexp.h>
+#include <ntqdict.h>
+#include <ntquuid.h>
 #include <stdlib.h>
-#include <qsettings.h>
+#include <ntqsettings.h>
 
 //#define DEBUG_SOLUTION_GEN
 //#define DEBUG_PROJECT_GEN

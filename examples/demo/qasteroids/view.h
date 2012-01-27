@@ -7,11 +7,11 @@
 #ifndef __AST_VIEW_H__
 #define __AST_VIEW_H__
 
-#include <qwidget.h>
-#include <qptrlist.h>
-#include <qintdict.h>
-#include <qtimer.h>
-#include <qcanvas.h>
+#include <ntqwidget.h>
+#include <ntqptrlist.h>
+#include <ntqintdict.h>
+#include <ntqtimer.h>
+#include <ntqcanvas.h>
 #include "sprites.h"
 
 #define MAX_POWER_LEVEL          1000

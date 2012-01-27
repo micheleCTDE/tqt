@@ -38,39 +38,39 @@
 **
 **********************************************************************/
 
-#include "qglobal.h"
+#include "ntqglobal.h"
 #if defined(Q_CC_BOR)
 // needed for qsort() because of a std namespace problem on Borland
 #include "qplatformdefs.h"
 #endif
 
-#include "qiconview.h"
+#include "ntqiconview.h"
 
 #ifndef QT_NO_ICONVIEW
 
-#include "qfontmetrics.h"
-#include "qpainter.h"
-#include "qevent.h"
-#include "qpalette.h"
-#include "qmime.h"
-#include "qimage.h"
-#include "qpen.h"
-#include "qbrush.h"
-#include "qtimer.h"
-#include "qcursor.h"
-#include "qapplication.h"
-#include "qtextedit.h"
-#include "qmemarray.h"
-#include "qptrlist.h"
-#include "qvbox.h"
-#include "qtooltip.h"
-#include "qbitmap.h"
-#include "qpixmapcache.h"
-#include "qptrdict.h"
-#include "qstringlist.h"
-#include "qcleanuphandler.h"
+#include "ntqfontmetrics.h"
+#include "ntqpainter.h"
+#include "ntqevent.h"
+#include "ntqpalette.h"
+#include "ntqmime.h"
+#include "ntqimage.h"
+#include "ntqpen.h"
+#include "ntqbrush.h"
+#include "ntqtimer.h"
+#include "ntqcursor.h"
+#include "ntqapplication.h"
+#include "ntqtextedit.h"
+#include "ntqmemarray.h"
+#include "ntqptrlist.h"
+#include "ntqvbox.h"
+#include "ntqtooltip.h"
+#include "ntqbitmap.h"
+#include "ntqpixmapcache.h"
+#include "ntqptrdict.h"
+#include "ntqstringlist.h"
+#include "ntqcleanuphandler.h"
 #include "private/qrichtext_p.h"
-#include "qstyle.h"
+#include "ntqstyle.h"
 
 #include <limits.h>
 #include <stdlib.h>
@@ -499,7 +499,7 @@ void TQIconViewItemLineEdit::focusOutEvent( TQFocusEvent *e )
 
 
 /*!
-    \class TQIconDragItem qiconview.h
+    \class TQIconDragItem ntqiconview.h
     \ingroup draganddrop
 
     \brief The TQIconDragItem class encapsulates a drag item.
@@ -587,7 +587,7 @@ bool TQIconDragData::operator==( const TQIconDragData &i ) const
 
 
 /*!
-    \class TQIconDrag qiconview.h
+    \class TQIconDrag ntqiconview.h
 
     \brief The TQIconDrag class supports drag and drop operations
     within a TQIconView.
@@ -802,7 +802,7 @@ void TQIconDragData::setTextRect( const TQRect &r )
 
 
 /*!
-    \class TQIconViewItem qiconview.h
+    \class TQIconViewItem ntqiconview.h
     \brief The TQIconViewItem class provides a single item in a TQIconView.
 
     \ingroup advanced
@@ -2294,7 +2294,7 @@ void TQIconViewItem::checkRect()
 
 
 /*!
-    \class TQIconView qiconview.h
+    \class TQIconView ntqiconview.h
     \brief The TQIconView class provides an area with movable labelled icons.
 
     \module iconview

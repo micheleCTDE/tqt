@@ -7,11 +7,11 @@
 **
 *****************************************************************************/
 
-#include <qprogressdialog.h>
-#include <qapplication.h>
-#include <qmenubar.h>
-#include <qpopupmenu.h>
-#include <qpainter.h>
+#include <ntqprogressdialog.h>
+#include <ntqapplication.h>
+#include <ntqmenubar.h>
+#include <ntqpopupmenu.h>
+#include <ntqpainter.h>
 #include <stdlib.h>
 
 class AnimatedThingy : public TQLabel {

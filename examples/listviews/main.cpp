@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "listviews.h"
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 int main( int argc, char **argv )
 {

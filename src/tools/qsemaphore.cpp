@@ -40,13 +40,13 @@
 
 #if defined(QT_THREAD_SUPPORT)
 
-#include "qsemaphore.h"
-#include "qmutex.h"
-#include "qwaitcondition.h"
+#include "ntqsemaphore.h"
+#include "ntqmutex.h"
+#include "ntqwaitcondition.h"
 
 
 /*!
-    \class TQSemaphore qsemaphore.h
+    \class TQSemaphore ntqsemaphore.h
     \threadsafe
     \brief The TQSemaphore class provides a robust integer semaphore.
 

@@ -10,8 +10,8 @@
 #ifndef AB_MAINWINDOW_H
 #define AB_MAINWINDOW_H
 
-#include <qmainwindow.h>
-#include <qstring.h>
+#include <ntqmainwindow.h>
+#include <ntqstring.h>
 
 class TQToolBar;
 class TQPopupMenu;

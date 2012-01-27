@@ -7,9 +7,9 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qgridview.h>
-#include <qpainter.h>
+#include <ntqapplication.h>
+#include <ntqgridview.h>
+#include <ntqpainter.h>
 
 // Grid size
 const int numRows = 100;

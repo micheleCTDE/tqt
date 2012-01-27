@@ -48,8 +48,8 @@
 //
 
 #include <private/qcom_p.h>
-#include <qmap.h>
-#include <qvaluelist.h>
+#include <ntqmap.h>
+#include <ntqvaluelist.h>
 
 class TQWidget;
 class TQObjectList;

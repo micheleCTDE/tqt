@@ -7,11 +7,11 @@
 **
 *****************************************************************************/
 
-#include <qapplication.h>
-#include <qsqldatabase.h>
-#include <qdatatable.h>
-#include <qsqlcursor.h>
-#include <qmessagebox.h>
+#include <ntqapplication.h>
+#include <ntqsqldatabase.h>
+#include <ntqdatatable.h>
+#include <ntqsqlcursor.h>
+#include <ntqmessagebox.h>
 
 /* Modify the following to match your environment */
 #define DRIVER       "TQSQLITE"  /* see the TQt SQL documentation for a list of available drivers */

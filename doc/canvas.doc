@@ -61,7 +61,7 @@ on the same canvas at the same time. Every view can use an arbitrary
 transformation matrix on the canvas which makes it easy to implement
 features such as zooming.
 
-<center><a href="qcanvas.html">
+<center><a href="ntqcanvas.html">
 <img src="qcanvas.png" alt="Screenshot of a canvas"></a></center>
 
 Qt provides a number of predefined \l QCanvas items as listed below.

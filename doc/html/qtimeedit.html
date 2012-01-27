@@ -33,7 +33,7 @@ body { background: #ffffff; color: black; }
 
 <p>The TQTimeEdit class provides a time editor.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qdatetimeedit-h.html">qdatetimeedit.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="qdatetimeedit-h.html">ntqdatetimeedit.h</a>&gt;</tt>
 <p>Inherits <a href="qdatetimeeditbase.html">TQDateTimeEditBase</a>.
 <p><a href="qtimeedit-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
@@ -109,7 +109,7 @@ for the hour, minute and second. You can change the separator
 character using <a href="#setSeparator">setSeparator</a>(), by default the separator is read
 from the system's settings.
 <p> <center><img src="datetimewidgets.png" alt="Date Time Widgets"></center> 
-<p> <p>See also <a href="qtime.html">TQTime</a>, <a href="qdateedit.html">TQDateEdit</a>, <a href="qdatetimeedit.html">TQDateTimeEdit</a>, <a href="advanced.html">Advanced Widgets</a>, and <a href="time.html">Time and Date</a>.
+<p> <p>See also <a href="qtime.html">TQTime</a>, <a href="qdateedit.html">TQDateEdit</a>, <a href="ntqdatetimeedit.html">TQDateTimeEdit</a>, <a href="advanced.html">Advanced Widgets</a>, and <a href="time.html">Time and Date</a>.
 
 <hr><h2>Member Type Documentation</h2>
 <h3 class=fn><a name="Display-enum"></a>TQTimeEdit::Display</h3>
@@ -123,11 +123,11 @@ from the system's settings.
 </ul><p> The values can be or'ed together to show any combination.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQTimeEdit"></a>TQTimeEdit::TQTimeEdit ( <a href="qwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQTimeEdit"></a>TQTimeEdit::TQTimeEdit ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 Constructs an empty time edit with parent <em>parent</em> and called <em>name</em>.
 
-<h3 class=fn><a name="TQTimeEdit-2"></a>TQTimeEdit::TQTimeEdit ( const&nbsp;<a href="qtime.html">TQTime</a>&nbsp;&amp;&nbsp;time, <a href="qwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQTimeEdit-2"></a>TQTimeEdit::TQTimeEdit ( const&nbsp;<a href="qtime.html">TQTime</a>&nbsp;&amp;&nbsp;time, <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Constructs a time edit with the initial time value, <em>time</em>,
@@ -149,13 +149,13 @@ See the <a href="qtimeedit.html#maxValue-prop">"maxValue"</a> property for detai
 <h3 class=fn><a href="qtime.html">TQTime</a> <a name="minValue"></a>TQTimeEdit::minValue () const
 </h3><p>Returns the minimum time value.
 See the <a href="qtimeedit.html#minValue-prop">"minValue"</a> property for details.
-<h3 class=fn><a href="qstring.html">TQString</a> <a name="sectionFormattedText"></a>TQTimeEdit::sectionFormattedText ( int&nbsp;sec )<tt> [virtual protected]</tt>
+<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="sectionFormattedText"></a>TQTimeEdit::sectionFormattedText ( int&nbsp;sec )<tt> [virtual protected]</tt>
 </h3>
 Returns the formatted number for section <em>sec</em>. This will
 correspond to either the hour, minute or second section, depending
 on <em>sec</em>.
 
-<h3 class=fn><a href="qstring.html">TQString</a> <a name="separator"></a>TQTimeEdit::separator () const
+<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="separator"></a>TQTimeEdit::separator () const
 </h3>
 Returns the editor's separator.
 
@@ -191,7 +191,7 @@ Similarly, if <em>max</em> is invalid no maximum time is set.
 Sets the second to <em>s</em>, which must be a valid second, i.e. in the
 range 0..59.
 
-<h3 class=fn>void <a name="setSeparator"></a>TQTimeEdit::setSeparator ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;s )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="setSeparator"></a>TQTimeEdit::setSeparator ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )<tt> [virtual]</tt>
 </h3>
 Sets the separator to <em>s</em>. Note that currently only the first
 character of <em>s</em> is used.

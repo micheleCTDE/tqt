@@ -36,9 +36,9 @@
 
 #include "settingsdialog.h"
 
-#include <qstringlist.h>
-#include <qptrlist.h>
-#include <qlistview.h>
+#include <ntqstringlist.h>
+#include <ntqptrlist.h>
+#include <ntqlistview.h>
 
 class SettingsDialog : public SettingsDialogBase
 {

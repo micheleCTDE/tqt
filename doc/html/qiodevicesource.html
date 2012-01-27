@@ -33,7 +33,7 @@ body { background: #ffffff; color: black; }
 
 <p>The TQIODeviceSource class is a TQDataSource that draws data from a TQIODevice.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qasyncio-h.html">qasyncio.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="qasyncio-h.html">ntqasyncio.h</a>&gt;</tt>
 <p>Inherits <a href="qdatasource.html">TQDataSource</a>.
 <p><a href="qiodevicesource-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
@@ -50,13 +50,13 @@ body { background: #ffffff; color: black; }
 
 
 <b>This class is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
-<p> The TQIODeviceSource class is a TQDataSource that draws data from a <a href="qiodevice.html">TQIODevice</a>.
-<p> This class encapsulates retrieving data from a TQIODevice (such as a <a href="qfile.html">TQFile</a>).
+<p> The TQIODeviceSource class is a TQDataSource that draws data from a <a href="ntqiodevice.html">TQIODevice</a>.
+<p> This class encapsulates retrieving data from a TQIODevice (such as a <a href="ntqfile.html">TQFile</a>).
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQIODeviceSource"></a>TQIODeviceSource::TQIODeviceSource ( <a href="qiodevice.html">TQIODevice</a>&nbsp;*&nbsp;device, int&nbsp;buffer_size = 4096 )
+<h3 class=fn><a name="TQIODeviceSource"></a>TQIODeviceSource::TQIODeviceSource ( <a href="ntqiodevice.html">TQIODevice</a>&nbsp;*&nbsp;device, int&nbsp;buffer_size = 4096 )
 </h3>
-Constructs a TQIODeviceSource from the <a href="qiodevice.html">TQIODevice</a> <em>device</em>.  The TQIODevice
+Constructs a TQIODeviceSource from the <a href="ntqiodevice.html">TQIODevice</a> <em>device</em>.  The TQIODevice
 <em>must</em> be dynamically allocated, becomes owned by the TQIODeviceSource,
 and will be deleted when the TQIODeviceSource is destroyed. <em>buffer_size</em>
 determines the size of buffering to use between asynchronous operations.
@@ -65,7 +65,7 @@ the operation will be with other processing.
 
 <h3 class=fn><a name="~TQIODeviceSource"></a>TQIODeviceSource::~TQIODeviceSource ()
 </h3>
-Destroys the TQIODeviceSource, deleting the <a href="qiodevice.html">TQIODevice</a> from which it was
+Destroys the TQIODeviceSource, deleting the <a href="ntqiodevice.html">TQIODevice</a> from which it was
 constructed.
 
 <h3 class=fn>void <a name="enableRewind"></a>TQIODeviceSource::enableRewind ( bool&nbsp;on )<tt> [virtual]</tt>
@@ -82,7 +82,7 @@ Ready until end-of-file.
 <p>Reimplemented from <a href="qdatasource.html#readyToSend">TQDataSource</a>.
 <h3 class=fn>void <a name="rewind"></a>TQIODeviceSource::rewind ()<tt> [virtual]</tt>
 </h3>
-Calls reset() on the <a href="qiodevice.html">TQIODevice</a>.
+Calls reset() on the <a href="ntqiodevice.html">TQIODevice</a>.
 
 <p>Reimplemented from <a href="qdatasource.html#rewind">TQDataSource</a>.
 <h3 class=fn>bool <a name="rewindable"></a>TQIODeviceSource::rewindable () const<tt> [virtual]</tt>

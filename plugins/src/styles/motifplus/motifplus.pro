@@ -4,12 +4,12 @@ TARGET	 = qmotifplusstyle
 CONFIG  += qt warn_off release plugin
 DESTDIR	 = ../../../styles
 
-HEADERS		= ../../../../include/qmotifplusstyle.h
+HEADERS		= ../../../../include/ntqmotifplusstyle.h
 SOURCES		= main.cpp \
 		  ../../../../src/styles/qmotifplusstyle.cpp
 
 !contains(styles, motif) {
-	HEADERS += ../../../../include/qmotifstyle.h
+	HEADERS += ../../../../include/ntqmotifstyle.h
 	SOURCES += ../../../../src/styles/qmotifstyle.cpp
 }
 

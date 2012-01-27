@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "lifedlg.h"
-#include <qapplication.h>
+#include <ntqapplication.h>
 #include <stdlib.h>
  
 void usage()

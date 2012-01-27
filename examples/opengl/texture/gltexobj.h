@@ -16,7 +16,7 @@
 #ifndef GLTEXOBJ_H
 #define GLTEXOBJ_H
 
-#include <qgl.h>
+#include <ntqgl.h>
 
 
 class GLTexobj : public TQGLWidget

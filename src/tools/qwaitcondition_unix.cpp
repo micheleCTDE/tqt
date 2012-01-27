@@ -44,8 +44,8 @@
 
 typedef pthread_mutex_t Q_MUTEX_T;
 
-#include "qwaitcondition.h"
-#include "qmutex.h"
+#include "ntqwaitcondition.h"
+#include "ntqmutex.h"
 #include "qmutex_p.h"
 
 #include <errno.h>
@@ -58,7 +58,7 @@ struct TQWaitConditionPrivate {
 
 
 /*!
-    \class TQWaitCondition qwaitcondition.h
+    \class TQWaitCondition ntqwaitcondition.h
     \threadsafe
     \brief The TQWaitCondition class allows waiting/waking for conditions between threads.
 

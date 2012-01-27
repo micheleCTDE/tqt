@@ -38,20 +38,20 @@
 **
 **********************************************************************/
 
-#include "qprogressbar.h"
+#include "ntqprogressbar.h"
 #ifndef QT_NO_PROGRESSBAR
-#include "qpainter.h"
-#include "qdrawutil.h"
-#include "qpixmap.h"
-#include "qstyle.h"
+#include "ntqpainter.h"
+#include "ntqdrawutil.h"
+#include "ntqpixmap.h"
+#include "ntqstyle.h"
 #include "../kernel/qinternal_p.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "qaccessible.h"
+#include "ntqaccessible.h"
 #endif
 #include <limits.h>
 
 /*!
-    \class TQProgressBar qprogressbar.h
+    \class TQProgressBar ntqprogressbar.h
     \brief The TQProgressBar widget provides a horizontal progress bar.
 
     \ingroup advanced

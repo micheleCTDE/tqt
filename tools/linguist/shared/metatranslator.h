@@ -34,10 +34,10 @@
 #ifndef METATRANSLATOR_H
 #define METATRANSLATOR_H
 
-#include <qmap.h>
-#include <qstring.h>
-#include <qtranslator.h>
-#include <qvaluelist.h>
+#include <ntqmap.h>
+#include <ntqstring.h>
+#include <ntqtranslator.h>
+#include <ntqvaluelist.h>
 
 class TQTextCodec;
 

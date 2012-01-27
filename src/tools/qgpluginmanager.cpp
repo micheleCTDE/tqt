@@ -39,8 +39,8 @@
 #include "qgpluginmanager_p.h"
 #ifndef QT_NO_COMPONENT
 #include "qcomlibrary_p.h"
-#include "qmap.h"
-#include "qdir.h"
+#include "ntqmap.h"
+#include "ntqdir.h"
 
 /*
   The following co-occurrence code is borrowed from TQt Linguist.
@@ -287,7 +287,7 @@ static int similarity( const TQString& s1, const TQString& s2 )
 
 
 
-#include <qptrlist.h>
+#include <ntqptrlist.h>
 
 TQGPluginManager::TQGPluginManager( const TQUuid& id, const TQStringList& paths, const TQString &suffix, bool cs )
     : interfaceId( id ), plugDict( 17, cs ), casesens( cs ), autounload( TRUE )

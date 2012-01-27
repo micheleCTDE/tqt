@@ -39,13 +39,13 @@
 **********************************************************************/
 
 #include "qsql_odbc.h"
-#include <qsqlrecord.h>
+#include <ntqsqlrecord.h>
 
 #if defined (Q_OS_WIN32)
 #include <qt_windows.h>
-#include <qapplication.h>
+#include <ntqapplication.h>
 #endif
-#include <qdatetime.h>
+#include <ntqdatetime.h>
 #include <private/qsqlextension_p.h>
 #include <private/qinternal_p.h>
 #include <stdlib.h>

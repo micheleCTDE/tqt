@@ -1,17 +1,17 @@
-#include <qthread.h>
-#include <qwaitcondition.h>
-#include <qmutex.h>
-#include <qapplication.h>
-#include <qwidget.h>
-#include <qpushbutton.h>
-#include <qcheckbox.h>
-#include <qprogressbar.h>
-#include <qlayout.h>
-#include <qevent.h>
-#include <qlabel.h>
-#include <qcstring.h>
-#include <qtextstream.h>
-#include <qfile.h>
+#include <ntqthread.h>
+#include <ntqwaitcondition.h>
+#include <ntqmutex.h>
+#include <ntqapplication.h>
+#include <ntqwidget.h>
+#include <ntqpushbutton.h>
+#include <ntqcheckbox.h>
+#include <ntqprogressbar.h>
+#include <ntqlayout.h>
+#include <ntqevent.h>
+#include <ntqlabel.h>
+#include <ntqcstring.h>
+#include <ntqtextstream.h>
+#include <ntqfile.h>
 
 #include <stdio.h>
 

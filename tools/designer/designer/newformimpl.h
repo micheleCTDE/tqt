@@ -35,7 +35,7 @@
 #define NEWFORMIMPL_H
 
 #include "newform.h"
-#include <qiconview.h>
+#include <ntqiconview.h>
 
 class Project;
 

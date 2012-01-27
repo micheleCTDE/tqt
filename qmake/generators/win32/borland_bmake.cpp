@@ -38,8 +38,8 @@
 
 #include "borland_bmake.h"
 #include "option.h"
-#include <qdir.h>
-#include <qregexp.h>
+#include <ntqdir.h>
+#include <ntqregexp.h>
 #include <time.h>
 #include <stdlib.h>
 

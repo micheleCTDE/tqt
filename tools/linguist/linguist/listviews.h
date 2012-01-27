@@ -36,10 +36,10 @@
 
 #include "msgedit.h"
 
-#include <qstring.h>
-#include <qptrlist.h>
-#include <qregexp.h>
-#include <qlistview.h>
+#include <ntqstring.h>
+#include <ntqptrlist.h>
+#include <ntqregexp.h>
+#include <ntqlistview.h>
 
 class LVI : public TQListViewItem
 {

@@ -26,7 +26,7 @@
  * other special, indirect and consequential damages.
  *****************************************************************************/
 
-//#include <qglobal.h>
+//#include <ntqglobal.h>
 
 
 #define NUMPTS	63

@@ -35,7 +35,7 @@ body { background: #ffffff; color: black; }
 <a href="#details">More...</a>
 <p>This class is part of the <b>TQt ActiveTQt Extension</b>.
 <p><tt>#include &lt;<a href="qaxscript-h.html">qaxscript.h</a>&gt;</tt>
-<p>Inherits <a href="qobject.html">TQObject</a>.
+<p>Inherits <a href="ntqobject.html">TQObject</a>.
 <p><a href="qaxscript-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -60,7 +60,7 @@ body { background: #ffffff; color: black; }
 <li class=fn>void <a href="#error"><b>error</b></a> ( int&nbsp;code, const&nbsp;TQString&nbsp;&amp;&nbsp;description, int&nbsp;sourcePosition, const&nbsp;TQString&nbsp;&amp;&nbsp;sourceText )</li>
 </ul>
 <hr><a name="details"></a><h2>Detailed Description</h2>
-<p> This class is defined in the <b>TQt <a href="activeqt.html#ActiveTQt">ActiveTQt</a> Extension</b>, which can be found in the <tt>qt/extensions</tt> directory. It is not included in the main TQt API.
+<p> This class is defined in the <b>TQt <a href="activentqt.html#ActiveTQt">ActiveTQt</a> Extension</b>, which can be found in the <tt>qt/extensions</tt> directory. It is not included in the main TQt API.
 <p>
 
 The TQAxScript class provides a wrapper around script code.
@@ -86,7 +86,7 @@ compilers.
 <li><tt>TQAxScript::FunctionSignatures</tt> - Returns the functions with signatures.
 </ul>
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQAxScript"></a>TQAxScript::TQAxScript ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;name, <a href="qaxscriptmanager.html">TQAxScriptManager</a>&nbsp;*&nbsp;manager )
+<h3 class=fn><a name="TQAxScript"></a>TQAxScript::TQAxScript ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;name, <a href="qaxscriptmanager.html">TQAxScriptManager</a>&nbsp;*&nbsp;manager )
 </h3>
 Constructs a TQAxScript object called <em>name</em> and registers
 it with the <a href="qaxscriptmanager.html">TQAxScriptManager</a> <em>manager</em>. This is usually done by the
@@ -100,17 +100,17 @@ takes ownership of the object.
 </h3>
 Destroys the object, releasing all allocated resources.
 
-<h3 class=fn><a href="qvariant.html">TQVariant</a> <a name="call"></a>TQAxScript::call ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;function, const&nbsp;<a href="qvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var1 = TQVariant ( ), const&nbsp;<a href="qvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var2 = TQVariant ( ), const&nbsp;<a href="qvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var3 = TQVariant ( ), const&nbsp;<a href="qvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var4 = TQVariant ( ), const&nbsp;<a href="qvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var5 = TQVariant ( ), const&nbsp;<a href="qvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var6 = TQVariant ( ), const&nbsp;<a href="qvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var7 = TQVariant ( ), const&nbsp;<a href="qvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var8 = TQVariant ( ) )
+<h3 class=fn><a href="ntqvariant.html">TQVariant</a> <a name="call"></a>TQAxScript::call ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;function, const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var1 = TQVariant ( ), const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var2 = TQVariant ( ), const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var3 = TQVariant ( ), const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var4 = TQVariant ( ), const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var5 = TQVariant ( ), const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var6 = TQVariant ( ), const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var7 = TQVariant ( ), const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;var8 = TQVariant ( ) )
 </h3>
 Calls <em>function</em>, passing the parameters <em>var1</em>, <em>var1</em>, 
 <em>var2</em>, <em>var3</em>, <em>var4</em>, <em>var5</em>, <em>var6</em>, <em>var7</em> and <em>var8</em>
 as arguments and returns the value returned by the function, or an 
-invalid <a href="qvariant.html">TQVariant</a> if the function does not return a value or when 
+invalid <a href="ntqvariant.html">TQVariant</a> if the function does not return a value or when 
 the function call failed.
 <p> See <a href="qaxscriptmanager.html#call">TQAxScriptManager::call</a>() for more information about how to call
 script functions.
 
-<h3 class=fn><a href="qvariant.html">TQVariant</a> <a name="call-2"></a>TQAxScript::call ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;function, <a href="qvaluelist.html">TQValueList</a>&lt;TQVariant&gt;&nbsp;&amp;&nbsp;arguments )
+<h3 class=fn><a href="ntqvariant.html">TQVariant</a> <a name="call-2"></a>TQAxScript::call ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;function, <a href="ntqvaluelist.html">TQValueList</a>&lt;TQVariant&gt;&nbsp;&amp;&nbsp;arguments )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Calls <em>function</em> passing <em>arguments</em> as parameters, and returns
@@ -122,7 +122,7 @@ script functions.
 </h3> 
 <p> This signal is emitted when a script engine has started executing code.
 
-<h3 class=fn>void <a name="error"></a>TQAxScript::error ( int&nbsp;code, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;description, int&nbsp;sourcePosition, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;sourceText )<tt> [signal]</tt>
+<h3 class=fn>void <a name="error"></a>TQAxScript::error ( int&nbsp;code, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;description, int&nbsp;sourcePosition, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;sourceText )<tt> [signal]</tt>
 </h3>
 
 <p> This signal is emitted when an execution error occured while
@@ -134,17 +134,17 @@ contain information about the execution error.
 </h3> 
 <p> This signal is emitted when a script engine has finished executing code.
 
-<h3 class=fn>void <a name="finished-2"></a>TQAxScript::finished ( const&nbsp;<a href="qvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;result )<tt> [signal]</tt>
+<h3 class=fn>void <a name="finished-2"></a>TQAxScript::finished ( const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;result )<tt> [signal]</tt>
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <em>result</em> contains the script's result. This will be an invalid
-<a href="qvariant.html">TQVariant</a> if the script has no return value.
+<a href="ntqvariant.html">TQVariant</a> if the script has no return value.
 
-<h3 class=fn>void <a name="finished-3"></a>TQAxScript::finished ( int&nbsp;code, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;source, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;description, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;help )<tt> [signal]</tt>
+<h3 class=fn>void <a name="finished-3"></a>TQAxScript::finished ( int&nbsp;code, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;source, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;description, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;help )<tt> [signal]</tt>
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <em>code</em>, <em>source</em>, <em>description</em> and <em>help</em> contain exception information
 when the script terminated.
 
-<h3 class=fn><a href="qstringlist.html">TQStringList</a> <a name="functions"></a>TQAxScript::functions ( <a href="qaxscript.html#FunctionFlags-enum">FunctionFlags</a>&nbsp;flags = FunctionNames ) const
+<h3 class=fn><a href="ntqstringlist.html">TQStringList</a> <a name="functions"></a>TQAxScript::functions ( <a href="qaxscript.html#FunctionFlags-enum">FunctionFlags</a>&nbsp;flags = FunctionNames ) const
 </h3>
 Returns a list of all the functions in this script if the respective
 script engine supports introspection; otherwise returns an empty list.
@@ -152,7 +152,7 @@ The functions are either provided with full prototypes or only as
 names, depending on the value of <em>flags</em>.
 <p> <p>See also <a href="qaxscriptengine.html#hasIntrospection">TQAxScriptEngine::hasIntrospection</a>().
 
-<h3 class=fn>bool <a name="load"></a>TQAxScript::load ( const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;code, const&nbsp;<a href="qstring.html">TQString</a>&nbsp;&amp;&nbsp;language = TQString::null )
+<h3 class=fn>bool <a name="load"></a>TQAxScript::load ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;code, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;language = TQString::null )
 </h3>
 Loads the script source <em>code</em> written in language <em>language</em>
 into the script engine. Returns TRUE if <em>code</em> was successfully
@@ -165,7 +165,7 @@ TQAxScript::registerEngine().
 <p> This function can only be called once for each TQAxScript object,
 which is done automatically when using <a href="qaxscriptmanager.html#load">TQAxScriptManager::load</a>().
 
-<h3 class=fn><a href="qstring.html">TQString</a> <a name="scriptCode"></a>TQAxScript::scriptCode () const
+<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="scriptCode"></a>TQAxScript::scriptCode () const
 </h3> 
 Returns the script's code, or the null-string if no
 code has been loaded yet.
@@ -177,7 +177,7 @@ Returns a pointer to the script engine.
 <p> You can use the object returned to connect signals to the 
 script functions, or to access the script engine directly.
 
-<h3 class=fn><a href="qstring.html">TQString</a> <a name="scriptName"></a>TQAxScript::scriptName () const
+<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="scriptName"></a>TQAxScript::scriptName () const
 </h3> 
 Returns the name of the script.
 

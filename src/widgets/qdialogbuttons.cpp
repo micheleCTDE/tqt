@@ -39,17 +39,17 @@
 #include "qdialogbuttons_p.h"
 #ifndef QT_NO_DIALOGBUTTONS
 
-#include <qapplication.h>
-#include <qpushbutton.h>
-#include <qguardedptr.h>
-#include <qmap.h>
-#include <qvariant.h>
+#include <ntqapplication.h>
+#include <ntqpushbutton.h>
+#include <ntqguardedptr.h>
+#include <ntqmap.h>
+#include <ntqvariant.h>
 #ifndef QT_NO_DIALOG
-#include <qdialog.h>
+#include <ntqdialog.h>
 #endif // QT_NO_DIALOG
-#include <qlayout.h>
-#include <qstyle.h>
-#include <qmap.h>
+#include <ntqlayout.h>
+#include <ntqstyle.h>
+#include <ntqmap.h>
 
 struct TQDialogButtonsPrivate
 {

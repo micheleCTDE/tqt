@@ -51,10 +51,10 @@
 
 #if !defined(Q_NO_IM)
 
-#include "qglobal.h"
-#include <qinputcontext.h>
-#include <qfont.h>
-#include <qcstring.h>
+#include "ntqglobal.h"
+#include <ntqinputcontext.h>
+#include <ntqfont.h>
+#include <ntqcstring.h>
 
 class TQKeyEvent;
 class TQWidget;
@@ -63,8 +63,8 @@ class TQString;
 
 
 #ifdef Q_WS_X11
-#include "qarray.h"
-#include "qwindowdefs.h"
+#include "ntqarray.h"
+#include "ntqwindowdefs.h"
 #include <private/qt_x11_p.h>
 #endif
 

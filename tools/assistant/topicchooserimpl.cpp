@@ -33,9 +33,9 @@
 
 #include "topicchooserimpl.h"
 
-#include <qlabel.h>
-#include <qlistbox.h>
-#include <qpushbutton.h>
+#include <ntqlabel.h>
+#include <ntqlistbox.h>
+#include <ntqpushbutton.h>
 
 TopicChooser::TopicChooser( TQWidget *parent, const TQStringList &lnkNames,
 			    const TQStringList &lnks, const TQString &title )

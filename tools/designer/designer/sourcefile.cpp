@@ -32,14 +32,14 @@
 **********************************************************************/
 
 #include "sourcefile.h"
-#include <qfile.h>
-#include <qtextstream.h>
+#include <ntqfile.h>
+#include <ntqtextstream.h>
 #include "designerappiface.h"
 #include "sourceeditor.h"
 #include "metadatabase.h"
 #include "../interfaces/languageinterface.h"
-#include <qfiledialog.h>
-#include <qmessagebox.h>
+#include <ntqfiledialog.h>
+#include <ntqmessagebox.h>
 #include "mainwindow.h"
 #include "workspace.h"
 #include <stdlib.h>

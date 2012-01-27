@@ -9,12 +9,12 @@
 
 #include "progressbar.h"
 
-#include <qradiobutton.h>
-#include <qpushbutton.h>
-#include <qprogressbar.h>
-#include <qlayout.h>
+#include <ntqradiobutton.h>
+#include <ntqpushbutton.h>
+#include <ntqprogressbar.h>
+#include <ntqlayout.h>
 
-#include <qmotifstyle.h>
+#include <ntqmotifstyle.h>
 
 /*
  * Constructor

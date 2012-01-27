@@ -38,12 +38,12 @@
 **
 **********************************************************************/
 
-#include "qstyle.h"
+#include "ntqstyle.h"
 #ifndef QT_NO_STYLE
-#include "qapplication.h"
-#include "qpainter.h"
-#include "qbitmap.h"
-#include "qpixmapcache.h"
+#include "ntqapplication.h"
+#include "ntqpainter.h"
+#include "ntqbitmap.h"
+#include "ntqpixmapcache.h"
 
 #include <limits.h>
 
@@ -57,7 +57,7 @@ public:
 };
 
 /*!
-    \class TQStyleOption qstyle.h
+    \class TQStyleOption ntqstyle.h
     \brief The TQStyleOption class specifies optional parameters for TQStyle functions.
     \ingroup appearance
 
@@ -307,7 +307,7 @@ public:
 */
 
 /*!
-    \class TQStyle qstyle.h
+    \class TQStyle ntqstyle.h
     \brief The TQStyle class specifies the look and feel of a GUI.
     \ingroup appearance
 

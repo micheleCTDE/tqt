@@ -54,11 +54,11 @@
 //
 
 #ifndef QT_H
-#include "qmap.h"
-#include "qvaluevector.h"
-#include "qstring.h"
-#include "qvariant.h"
-#include "qsql.h"
+#include "ntqmap.h"
+#include "ntqvaluevector.h"
+#include "ntqstring.h"
+#include "ntqvariant.h"
+#include "ntqsql.h"
 #endif // QT_H
 
 #ifndef QT_NO_SQL
@@ -87,7 +87,7 @@ struct Holder {
 };
 
 #define Q_DEFINED_QSQLEXTENSION
-#include "qwinexport.h"
+#include "ntqwinexport.h"
 
 class TQM_EXPORT_SQL TQSqlExtension {
 public:

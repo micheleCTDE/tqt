@@ -4,7 +4,7 @@
 **
 ****************************************************************/
 
-#include <qapplication.h>
+#include <ntqapplication.h>
 
 #include "gamebrd.h"
 

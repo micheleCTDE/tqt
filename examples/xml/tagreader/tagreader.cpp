@@ -8,9 +8,9 @@
 *****************************************************************************/
 
 #include "structureparser.h"
-#include <qfile.h>
-#include <qxml.h>
-#include <qwindowdefs.h>
+#include <ntqfile.h>
+#include <ntqxml.h>
+#include <ntqwindowdefs.h>
 
 int main( int argc, char **argv )
 {

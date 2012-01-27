@@ -91,7 +91,7 @@ often useful even without names.
 
 \section1 Debugging Macros
 
-The header file \c qglobal.h contains many debugging macros and
+The header file \c ntqglobal.h contains many debugging macros and
 \c{#define}s.
 
 Two important macros are:

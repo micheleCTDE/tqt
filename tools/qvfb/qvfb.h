@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <qmainwindow.h>
+#include <ntqmainwindow.h>
 
 class TQVFbView;
 class TQVFbRateDialog;

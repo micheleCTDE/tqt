@@ -1,10 +1,10 @@
 #ifndef ELEMENT_H
 #define ELEMENT_H
 
-#include <qcolor.h>
-#include <qnamespace.h>
-#include <qstring.h>
-#include <qvaluevector.h>
+#include <ntqcolor.h>
+#include <ntqnamespace.h>
+#include <ntqstring.h>
+#include <ntqvaluevector.h>
 
 class Element;
 

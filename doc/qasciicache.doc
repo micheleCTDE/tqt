@@ -42,7 +42,7 @@
  *****************************************************************************/
 
 /*!
-    \class QAsciiCache qasciicache.h
+    \class QAsciiCache ntqasciicache.h
 
     \brief The QAsciiCache class is a template class that provides a cache based on char* keys.
 
@@ -301,7 +301,7 @@
  *****************************************************************************/
 
 /*!
-    \class QAsciiCacheIterator qasciicache.h
+    \class QAsciiCacheIterator ntqasciicache.h
     \brief The QAsciiCacheIterator class provides an iterator for QAsciiCache collections.
 
     \ingroup collection

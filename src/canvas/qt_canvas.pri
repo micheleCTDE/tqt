@@ -1,6 +1,6 @@
 # Qt canvas module
 
 canvas {
-	HEADERS += $$CANVAS_H/qcanvas.h
+	HEADERS += $$CANVAS_H/ntqcanvas.h
 	SOURCES += $$CANVAS_CPP/qcanvas.cpp
 }

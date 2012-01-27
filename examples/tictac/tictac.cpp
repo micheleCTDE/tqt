@@ -8,15 +8,15 @@
 *****************************************************************************/
 
 #include "tictac.h"
-#include <qapplication.h>
-#include <qpainter.h>
-#include <qdrawutil.h>
-#include <qcombobox.h>
-#include <qcheckbox.h>
-#include <qlabel.h>
-#include <qlayout.h>
+#include <ntqapplication.h>
+#include <ntqpainter.h>
+#include <ntqdrawutil.h>
+#include <ntqcombobox.h>
+#include <ntqcheckbox.h>
+#include <ntqlabel.h>
+#include <ntqlayout.h>
 #include <stdlib.h>				// rand() function
-#include <qdatetime.h>				// seed for rand()
+#include <ntqdatetime.h>				// seed for rand()
 
 
 //***************************************************************************

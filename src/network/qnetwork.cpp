@@ -38,17 +38,17 @@
 **
 **********************************************************************/
 
-#include "qnetwork.h"
+#include "ntqnetwork.h"
 
 #ifndef QT_NO_NETWORK
 
-#include "qnetworkprotocol.h"
+#include "ntqnetworkprotocol.h"
 
 // protocols
-#include "qftp.h"
-#include "qhttp.h"
+#include "ntqftp.h"
+#include "ntqhttp.h"
 
-/*! \file qnetwork.h */
+/*! \file ntqnetwork.h */
 /*!
     \relates TQUrlOperator
 
@@ -56,7 +56,7 @@
     You must call this function before you use TQUrlOperator for
     these protocols.
 
-    This function is declared in \l qnetwork.h.
+    This function is declared in \l ntqnetwork.h.
 */
 void qInitNetworkProtocols()
 {

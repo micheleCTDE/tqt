@@ -38,16 +38,16 @@
 **
 **********************************************************************/
 
-#include "qurloperator.h"
+#include "ntqurloperator.h"
 
 #ifndef QT_NO_NETWORKPROTOCOL
 
-#include "qurlinfo.h"
-#include "qnetworkprotocol.h"
-#include "qmap.h"
-#include "qdir.h"
-#include "qptrdict.h"
-#include "qguardedptr.h"
+#include "ntqurlinfo.h"
+#include "ntqnetworkprotocol.h"
+#include "ntqmap.h"
+#include "ntqdir.h"
+#include "ntqptrdict.h"
+#include "ntqguardedptr.h"
 
 //#define TQURLOPERATOR_DEBUG
 
@@ -89,7 +89,7 @@ public:
 };
 
 /*!
-    \class TQUrlOperator qurloperator.h
+    \class TQUrlOperator ntqurloperator.h
 
     \brief The TQUrlOperator class provides common operations on URLs.
 \if defined(commercial)

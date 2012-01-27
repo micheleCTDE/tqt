@@ -38,13 +38,13 @@
 
 #include <metatranslator.h>
 
-#include <qmainwindow.h>
-#include <qptrlist.h>
-#include <qdict.h>
-#include <qprinter.h>
-#include <qstringlist.h>
-#include <qpixmap.h>
-#include <qlistview.h>
+#include <ntqmainwindow.h>
+#include <ntqptrlist.h>
+#include <ntqdict.h>
+#include <ntqprinter.h>
+#include <ntqstringlist.h>
+#include <ntqpixmap.h>
+#include <ntqlistview.h>
 
 class TQAction;
 class TQDialog;
