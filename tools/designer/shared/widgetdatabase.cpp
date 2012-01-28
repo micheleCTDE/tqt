@@ -723,7 +723,7 @@ TQString WidgetDatabase::includeFile( int id )
 	TQString rq = r->name;
 	if ( rq[ 0 ] == 'T' && rq[ 1 ] == 'Q')
 	    rq = rq.mid(1);
-	return rq.lower() + ".h";
+	return "nt" + rq.lower() + ".h";
     }
     return r->includeFile;
 }
