@@ -5822,10 +5822,6 @@ TQIconViewItem *TQIconView::makeRowLayout( TQIconViewItem *begin, int &y, bool &
     while (begin->next && (begin->isVisible() == FALSE)) {
 	begin = begin->next;
     }
-    if (!begin->next) {
-	changed = TRUE;
-	return begin;
-    }
 
     bool reverse = TQApplication::reverseLayout();
     changed = FALSE;
