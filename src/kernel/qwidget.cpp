@@ -847,7 +847,7 @@ TQSize qt_naturalWidgetSize( TQWidget *w ) {
 
 /*!
     Constructs a widget which is a child of \a parent, with the name
-    \a name and widget flags set to \a f.
+    \a name, widget flags set to \a f, and NETWM flags set to \a n.
 
     If \a parent is 0, the new widget becomes a top-level window. If
     \a parent is another widget, this widget becomes a child window
@@ -877,7 +877,7 @@ TQSize qt_naturalWidgetSize( TQWidget *w ) {
     \endcode
 */
 
-TQWidget::TQWidget( TQWidget *parent, const char *name, WFlags f )
+TQWidget::TQWidget( TQWidget *parent, const char *name, WFlags f, NFlags n )
     : TQObject( parent, name ), TQPaintDevice( TQInternal::Widget )
 {
 #if defined(QT_CHECK_STATE) && !defined(Q_WS_WIN)
@@ -893,7 +893,7 @@ TQWidget::TQWidget( TQWidget *parent, const char *name, WFlags f )
     winid = 0;					// default attributes
     widget_state = 0;
     widget_flags = f;
-    netwm_flags = 0;
+    netwm_flags = n;
     focus_policy = 0;
     own_font = 0;
     own_palette = 0;
