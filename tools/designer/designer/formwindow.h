@@ -71,7 +71,7 @@ class OrderIndicator;
 
 class FormWindow : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( TQString fileName READ fileName WRITE setFileName )
 
 public:

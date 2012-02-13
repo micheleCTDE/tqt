@@ -58,7 +58,7 @@ class Q_EXPORT TQUrlOperator : public TQObject, public TQUrl
 {
     friend class TQNetworkProtocol;
 
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQUrlOperator();

@@ -87,7 +87,7 @@ public:
 };
 
 class TQAuServerNAS : public TQAuServer {
-    Q_OBJECT
+    TQ_OBJECT
 
     TQSocketNotifier* sn;
 

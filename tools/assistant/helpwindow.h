@@ -43,7 +43,7 @@ class TQMouseEvent;
 
 class HelpWindow : public TQTextBrowser
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     HelpWindow( MainWindow *m, TQWidget *parent = 0, const char *name = 0 );
     void setSource( const TQString &name );

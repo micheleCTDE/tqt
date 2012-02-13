@@ -138,7 +138,7 @@ void TQDesignerAction::remove()
 
 class TQDesignerIndicatorWidget : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQDesignerIndicatorWidget( TQWidget *p )

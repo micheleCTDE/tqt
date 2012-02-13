@@ -74,7 +74,7 @@ specified. You can send single lines to the server.
 */
 class ClientSocket : public <a href="ntqsocket.html">TQSocket</a>
 {
-    <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+    <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
 public:
     ClientSocket( int sock, TQObject *parent=0, const char *name=0 ) :
         <a href="ntqsocket.html">TQSocket</a>( parent, name )
@@ -121,7 +121,7 @@ private:
 */
 class SimpleServer : public <a href="ntqserversocket.html">TQServerSocket</a>
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     SimpleServer( <a href="ntqobject.html">TQObject</a>* parent=0 ) :
         <a href="ntqserversocket.html">TQServerSocket</a>( 4242, 1, parent )
@@ -153,7 +153,7 @@ signals:
 */
 class ServerInfo : public <a href="ntqvbox.html">TQVBox</a>
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ServerInfo()
     {
@@ -235,7 +235,7 @@ int main( int argc, char** argv )
 
 class Client : public <a href="ntqvbox.html">TQVBox</a>
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     Client( const <a href="ntqstring.html">TQString</a> &amp;host, Q_UINT16 port )
     {

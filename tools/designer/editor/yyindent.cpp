@@ -72,7 +72,7 @@
 
 #include <ntqregexp.h>
 
-/* qmake ignore Q_OBJECT */
+/* qmake ignore TQ_OBJECT */
 
 /*
   The indenter avoids getting stuck in almost infinite loops by
@@ -629,9 +629,9 @@ static bool isUnfinishedLine()
     if ( TQString("{};").find(lastCh) == -1 && !yyLine->endsWith("...") ) {
 	/*
 	  It doesn't end with ';' or similar. If it's neither
-	  "Q_OBJECT" nor "if ( x )", it must be an unfinished line.
+	  "TQ_OBJECT" nor "if ( x )", it must be an unfinished line.
 	*/
-	unf = ( yyLine->contains("Q_OBJECT") == 0 &&
+	unf = ( yyLine->contains("TQ_OBJECT") == 0 &&
 		!matchBracelessControlStatement() );
     } else if ( lastCh == TQChar(';') ) {
 	if ( lastParen(*yyLine) == TQChar('(') ) {

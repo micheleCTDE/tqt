@@ -22,7 +22,7 @@ static const Q_UINT16 infoPort = 42417;
 
 class ClientInfo : public ClientInfoBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ClientInfo( TQWidget *parent = 0, const char *name = 0 );
 

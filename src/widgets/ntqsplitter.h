@@ -69,7 +69,7 @@ public:
     int handleWidth;
 };
 
-class TQSplitterLayoutStruct : public TQt
+class Q_EXPORT TQSplitterLayoutStruct : public TQt
 {
 public:
     TQCOORD sizer;
@@ -85,7 +85,7 @@ public:
 
 class Q_EXPORT TQSplitter : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
     Q_PROPERTY( bool opaqueResize READ opaqueResize WRITE setOpaqueResize )
     Q_PROPERTY( int handleWidth READ handleWidth WRITE setHandleWidth )
@@ -179,7 +179,7 @@ public: //private:
     friend class TQTextStream;
 
 private:
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQSplitter( const TQSplitter & );
     TQSplitter& operator=( const TQSplitter & );
 #endif
@@ -190,9 +190,9 @@ Q_EXPORT TQTextStream& operator<<( TQTextStream&, const TQSplitter& );
 Q_EXPORT TQTextStream& operator>>( TQTextStream&, TQSplitter& );
 #endif
 
-class TQSplitterHandle : public TQWidget
+class Q_EXPORT TQSplitterHandle : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQSplitterHandle( Orientation o,
 		     TQSplitter *parent, const char* name=0 );

@@ -104,7 +104,7 @@ private:
 
 class Q_EXPORT TQTranslator: public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQTranslator( TQObject * parent = 0, const char * name = 0 );
     ~TQTranslator();
@@ -152,7 +152,7 @@ public:
     bool isEmpty() const;
 
 private:
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQTranslator( const TQTranslator & );
     TQTranslator &operator=( const TQTranslator & );
 #endif

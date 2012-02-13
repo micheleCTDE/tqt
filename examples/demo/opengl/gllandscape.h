@@ -5,7 +5,7 @@
 
 class GLLandscape : public TQGLWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     GLLandscape( TQWidget * parent = 0, const char * name = 0 );

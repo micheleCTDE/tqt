@@ -21,7 +21,7 @@
 
 class GLTexobj : public TQGLWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
 

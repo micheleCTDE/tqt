@@ -23,7 +23,7 @@ class TQCheckBox;
 
 class ABCentralWidget : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ABCentralWidget( TQWidget *parent, const char *name = 0 );

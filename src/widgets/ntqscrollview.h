@@ -51,7 +51,7 @@ class TQScrollViewData;
 
 class Q_EXPORT TQScrollView : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( ResizePolicy ScrollBarMode )
     Q_PROPERTY( ResizePolicy resizePolicy READ resizePolicy WRITE setResizePolicy )
     Q_PROPERTY( ScrollBarMode vScrollBarMode READ vScrollBarMode WRITE setVScrollBarMode )
@@ -253,7 +253,7 @@ private slots:
 #endif
 
 private: // Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQScrollView( const TQScrollView & );
     TQScrollView &operator=( const TQScrollView & );
 #endif

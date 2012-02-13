@@ -244,8 +244,8 @@ void TQSimpleRichText::setWidth( TQPainter *p, int w )
     if ( w == d->cachedWidth  && d->cachedWidthWithPainter )
 	return;
     d->doc->formatter()->setAllowBreakInWords( d->doc->isPageBreakEnabled() ||
-		       p && p->device() &&
-		     p->device()->devType() == TQInternal::Printer );
+		       (p && p->device() &&
+		     (p->device()->devType() == TQInternal::Printer)) );
     p->save();
     d->cachedWidth = w;
     d->cachedWidthWithPainter = TRUE;

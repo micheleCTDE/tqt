@@ -50,7 +50,7 @@ class TQImageFormatPluginPrivate;
 
 class Q_EXPORT TQImageFormatPlugin : public TQGPlugin
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQImageFormatPlugin();
     ~TQImageFormatPlugin();

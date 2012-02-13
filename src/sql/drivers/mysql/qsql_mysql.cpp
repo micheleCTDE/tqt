@@ -305,7 +305,7 @@ bool TQMYSQLResult::reset ( const TQString& query )
     cleanup();
 
     const char *encQuery = query.ascii();
-    if ( mysql_real_query( d->mysql, encQuery, qstrlen(encQuery) ) ) {
+    if ( mysql_real_query( d->mysql, encQuery, tqstrlen(encQuery) ) ) {
 	setLastError( qMakeError("Unable to execute query", TQSqlError::Statement, d ) );
 	return FALSE;
     }

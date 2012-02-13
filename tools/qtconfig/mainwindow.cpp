@@ -490,7 +490,7 @@ void MainWindow::fileSave()
 
 	TQStringList libpath = TQApplication::libraryPaths();
 	TQString libpathkey =
-	    TQString("/qt/%1.%2/libraryPath").arg( QT_VERSION >> 16 ).arg( (QT_VERSION & 0xff00 ) >> 8 );
+	    TQString("/qt/%1.%2/libraryPath").arg( TQT_VERSION >> 16 ).arg( (TQT_VERSION & 0xff00 ) >> 8 );
 	settings.writeEntry(libpathkey, libpath, ':');
 	settings.writeEntry("/qt/fontPath", fontpaths, ':');
 	settings.writeEntry("/qt/embedFonts", fontembeddingcheckbox->isChecked() );

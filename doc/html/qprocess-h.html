@@ -91,7 +91,7 @@ class TQMembuf;
 
 class Q_EXPORT TQProcess : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQProcess( TQObject *parent=0, const char *name=0 );
     TQProcess( const TQString&amp; arg0, TQObject *parent=0, const char *name=0 );
@@ -203,7 +203,7 @@ private:
     friend class TQProc;
 #endif
 
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQProcess( const TQProcess &amp; );
     TQProcess &amp;operator=( const TQProcess &amp; );
 #endif

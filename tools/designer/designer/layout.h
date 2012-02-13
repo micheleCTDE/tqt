@@ -47,7 +47,7 @@ class TQPaintEvent;
 
 class Layout : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Layout( const TQWidgetList &wl, TQWidget *p, FormWindow *fw, TQWidget *lb, bool doSetup = TRUE, bool splitter = FALSE );
@@ -124,7 +124,7 @@ protected:
 
 class Spacer : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
     Q_OVERRIDE( TQCString name )
     Q_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
@@ -168,7 +168,7 @@ protected:
 
 class TQDesignerGridLayout : public TQGridLayout
 {
-   Q_OBJECT
+   TQ_OBJECT
 public:
     TQDesignerGridLayout( TQWidget *parent ) : TQGridLayout( parent ){};
     TQDesignerGridLayout( TQLayout *parentLayout ) : TQGridLayout( parentLayout ){};

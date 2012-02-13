@@ -4,7 +4,7 @@
 #include <ntqmessagebox.h>
 
 class Trivial : public TQNPWidget {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     void mouseReleaseEvent(TQMouseEvent* event)
     {
@@ -22,7 +22,7 @@ public:
 };
 
 class TrivialInstance : public TQNPInstance {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQNPWidget* newWindow()
     {

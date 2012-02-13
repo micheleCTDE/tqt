@@ -53,7 +53,7 @@ class TQSessionManagerData;
 
 class Q_EXPORT  TQSessionManager : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
     TQSessionManager( TQApplication *app, TQString &id, TQString &key );
     ~TQSessionManager();
 public:

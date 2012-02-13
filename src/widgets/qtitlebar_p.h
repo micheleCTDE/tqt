@@ -68,7 +68,7 @@ class TQPixmap;
 
 class Q_EXPORT TQTitleBar : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( bool autoRaise READ autoRaise WRITE setAutoRaise )
     Q_PROPERTY( bool movable READ isMovable WRITE setMovable )
 
@@ -129,7 +129,7 @@ private:
     void readColors();
 
     TQTitleBarPrivate *d;
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQTitleBar( const TQTitleBar & );
     TQTitleBar &operator=( const TQTitleBar & );
 #endif

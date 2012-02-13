@@ -48,7 +48,7 @@ public:
 //
 
 class Graph : public TQNPWidget {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     // Constructs a Graph to display a GraphModel
     //
@@ -376,7 +376,7 @@ const char* Graph::styleName[] = { "Pie", "Bar", 0 };
 //
 
 class Grapher : public TQNPInstance, GraphModel {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     // Create a Grapher - all Grapher plugins are created
     // by one GrapherPlugin object.

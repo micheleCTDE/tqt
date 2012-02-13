@@ -63,7 +63,7 @@ class Statistics;
 
 class TrWindow : public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     static TQPixmap * pxOn;
     static TQPixmap * pxOff;

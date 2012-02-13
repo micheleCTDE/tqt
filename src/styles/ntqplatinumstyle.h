@@ -57,7 +57,7 @@ class TQPalette;
 
 class Q_EXPORT_STYLE_PLATINUM TQPlatinumStyle : public TQWindowsStyle
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQPlatinumStyle();
     virtual ~TQPlatinumStyle();
@@ -106,7 +106,7 @@ protected:
     void drawRiffles( TQPainter* p,  int x, int y, int w, int h,
 		      const TQColorGroup &g, bool horizontal ) const;
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQPlatinumStyle( const TQPlatinumStyle & );
     TQPlatinumStyle& operator=( const TQPlatinumStyle & );
 #endif

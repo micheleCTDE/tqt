@@ -100,7 +100,7 @@ public:
     TQUrlInfo();
     TQUrlInfo( const TQUrlOperator &amp;path, const TQString &amp;file );
     TQUrlInfo( const TQUrlInfo &amp;ui );
-#if (QT_VERSION-0 &gt;= 0x040000)
+#if (TQT_VERSION-0 &gt;= 0x040000)
 #error "TQUrlInfo::TQUrlInfo() should accept TQIODevice::Offset instead of uint"
 #elif defined(QT_ABI_QT4)
     TQUrlInfo( const TQString &amp;name, int permissions, const TQString &amp;owner,
@@ -130,7 +130,7 @@ public:
     virtual void setSymLink( bool b );
     virtual void setOwner( const TQString &amp;s );
     virtual void setGroup( const TQString &amp;s );
-#if (QT_VERSION-0 &gt;= 0x040000)
+#if (TQT_VERSION-0 &gt;= 0x040000)
 #error "TQUrlInfo::setSize() should accept TQIODevice::Offset instead of uint"
 #elif defined(QT_ABI_QT4)
     virtual void setSize( TQIODevice::Offset size );
@@ -148,7 +148,7 @@ public:
     int permissions() const;
     TQString owner() const;
     TQString group() const;
-#if (QT_VERSION-0 &gt;= 0x040000)
+#if (TQT_VERSION-0 &gt;= 0x040000)
 #error "TQUrlInfo::size() should return TQIODevice::Offset instead of uint"
 #elif defined(QT_ABI_QT4)
     TQIODevice::Offset size() const;

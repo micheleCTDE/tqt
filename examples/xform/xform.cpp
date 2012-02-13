@@ -39,7 +39,7 @@ public:
 
 class XFormControl : public TQVBox, public ModeNames
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     XFormControl( const TQFont &initialFont, TQWidget *parent=0, const char *name=0 );
    ~XFormControl() {}
@@ -83,7 +83,7 @@ private:
 
 class ShowXForm : public TQWidget, public ModeNames
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ShowXForm( const TQFont &f, TQWidget *parent=0, const char *name=0 );
    ~ShowXForm() {}
@@ -434,7 +434,7 @@ void ShowXForm::showIt()
 
 class XFormCenter : public TQHBox, public ModeNames
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     XFormCenter( TQWidget *parent=0, const char *name=0 );
 public slots:

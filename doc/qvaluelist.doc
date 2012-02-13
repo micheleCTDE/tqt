@@ -154,12 +154,12 @@
     returned by end().
 
     Another way to find an item in the list is by using the \link
-    ntqtl.html#qFind qFind()\endlink algorithm. For example:
+    ntqtl.html#qFind tqFind()\endlink algorithm. For example:
 
     \code
     QValueList<int> list;
     ...
-    QValueList<int>::iterator it = qFind( list.begin(), list.end(), 3 );
+    QValueList<int>::iterator it = tqFind( list.begin(), list.end(), 3 );
     if ( it != list.end() )
 	// it points to the found item
     \endcode

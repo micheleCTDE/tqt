@@ -54,7 +54,7 @@ class TQButtonList;
 
 class Q_EXPORT TQButtonGroup : public TQGroupBox
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( bool exclusive READ isExclusive WRITE setExclusive )
     Q_PROPERTY( bool radioButtonExclusive READ isRadioButtonExclusive WRITE setRadioButtonExclusive )
     Q_PROPERTY( int selectedId READ selectedId WRITE setButton )
@@ -109,7 +109,7 @@ private:
     TQButtonList *buttons;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQButtonGroup( const TQButtonGroup & );
     TQButtonGroup &operator=( const TQButtonGroup & );
 #endif

@@ -47,7 +47,7 @@ class TQTimer;
 
 class ViewManager : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ViewManager( TQWidget *parent, const char *name );

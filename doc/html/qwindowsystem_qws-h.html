@@ -183,7 +183,7 @@ class TQWSSoundServer;
 class TQWSSoundServerData;
 
 class TQWSSoundServer : public TQObject {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQWSSoundServer(TQObject* parent);
     ~TQWSSoundServer();
@@ -222,7 +222,7 @@ class TQWSServer : public TQObject
     friend class TQWSWindow;
     friend class TQWSDisplay;
     friend class TQWSInputMethod;
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQWSServer( int flags = 0, TQObject *parent=0, const char *name=0 );
@@ -568,7 +568,7 @@ typedef TQMap&lt;int, TQWSCursor*&gt; TQWSCursorMap;
 
 class TQWSClient : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQWSClient( TQObject* parent, int socket, int id );
     ~TQWSClient();

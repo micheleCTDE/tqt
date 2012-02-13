@@ -96,7 +96,7 @@ private:
     TQRangeControlPrivate * d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQRangeControl( const TQRangeControl & );
     TQRangeControl &operator=( const TQRangeControl & );
 #endif
@@ -129,7 +129,7 @@ inline int TQRangeControl::pageStep() const
 class TQSpinWidgetPrivate;
 class Q_EXPORT TQSpinWidget : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQSpinWidget( TQWidget* parent=0, const char* name=0 );
     ~TQSpinWidget();
@@ -183,7 +183,7 @@ private:
     void updateDisplay();
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQSpinWidget( const TQSpinWidget& );
     TQSpinWidget& operator=( const TQSpinWidget& );
 #endif

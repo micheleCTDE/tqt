@@ -355,7 +355,7 @@ void TQFontPrivate::load( TQFont::Script script )
 #endif // QT_CHECK_STATE
 
     TQFontDef req = request;
-    req.pixelSize = qRound(pixelSize(req, paintdevice, screen));
+    req.pixelSize = tqRound(pixelSize(req, paintdevice, screen));
     req.pointSize = 0;
 
     if ( ! engineData ) {

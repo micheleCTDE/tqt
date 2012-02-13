@@ -128,7 +128,7 @@ public:
 
 class TQMainWindowLayout : public TQLayout
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQMainWindowLayout( TQMainWindow *mw, TQLayout* parent = 0 );
@@ -299,7 +299,7 @@ public:
 
 class TQHideDock : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQHideDock( TQMainWindow *parent ) : TQWidget( parent, "qt_hide_dock" ) {

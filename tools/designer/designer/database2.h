@@ -65,7 +65,7 @@ protected:
 
 class TQDesignerDataBrowser2 : public TQDataBrowser, public DatabaseSupport2
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQDesignerDataBrowser2( TQWidget *parent, const char *name );
@@ -76,7 +76,7 @@ protected:
 
 class TQDesignerDataView2 : public TQDataView, public DatabaseSupport2
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQDesignerDataView2( TQWidget *parent, const char *name );

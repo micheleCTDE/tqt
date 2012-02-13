@@ -474,7 +474,7 @@ public:
     TQValueList( const std::list&lt;T&gt;&amp; l )
     {
 	sh = new TQValueListPrivate&lt;T&gt;;
-	qCopy( l.begin(), l.end(), std::back_inserter( *this ) );
+	tqCopy( l.begin(), l.end(), std::back_inserter( *this ) );
     }
 #endif
     ~TQValueList() { sh-&gt;derefAndDelete(); }
@@ -490,7 +490,7 @@ public:
     TQValueList&lt;T&gt;&amp; operator= ( const std::list&lt;T&gt;&amp; l )
     {
 	detach();
-	qCopy( l.begin(), l.end(), std::back_inserter( *this ) );
+	tqCopy( l.begin(), l.end(), std::back_inserter( *this ) );
 	return *this;
     }
     bool operator== ( const std::list&lt;T&gt;&amp; l ) const

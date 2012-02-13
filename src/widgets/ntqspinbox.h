@@ -54,7 +54,7 @@ class TQSpinBoxPrivate;
 
 class Q_EXPORT TQSpinBox: public TQWidget, public TQRangeControl
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( ButtonSymbols )
     Q_PROPERTY( TQString text READ text )
     Q_PROPERTY( TQString prefix READ prefix WRITE setPrefix )
@@ -160,7 +160,7 @@ private:
     void arrangeWidgets();
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQSpinBox( const TQSpinBox& );
     TQSpinBox& operator=( const TQSpinBox& );
 #endif

@@ -41,7 +41,7 @@ struct TQVFbHeader;
 
 class TQVFbView : public TQScrollView
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQVFbView( int display_id, int w, int h, int d, TQWidget *parent = 0,
 		const char *name = 0, uint wflags = 0 );

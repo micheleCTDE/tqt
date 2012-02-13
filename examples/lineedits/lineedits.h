@@ -17,7 +17,7 @@ class TQComboBox;
 
 class LineEdits : public TQGroupBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     LineEdits( TQWidget *parent = 0, const char *name = 0 );

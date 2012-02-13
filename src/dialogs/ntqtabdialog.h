@@ -54,7 +54,7 @@ class  TQTabDialogPrivate;
 
 class Q_EXPORT TQTabDialog : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQTabDialog( TQWidget* parent=0, const char* name=0, bool modal=FALSE,
 		WFlags f=0 );
@@ -135,7 +135,7 @@ private:
 
     TQTabDialogPrivate *d;
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQTabDialog( const TQTabDialog & );
     TQTabDialog& operator=( const TQTabDialog & );
 #endif

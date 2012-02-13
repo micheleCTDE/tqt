@@ -43,7 +43,7 @@ class TQActionGroup;
 
 class MenuBarEditorItem : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
     friend class MenuBarEditor;
 
@@ -87,7 +87,7 @@ class FormWindow;
 
 class MenuBarEditor : public TQMenuBar
 {
-    Q_OBJECT
+    TQ_OBJECT
     
 public:
     MenuBarEditor( FormWindow * fw, TQWidget * parent = 0, const char * name = 0 );

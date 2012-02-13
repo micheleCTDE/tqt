@@ -24,7 +24,7 @@ class Screen;
 class Curve;
 
 class DisplayWidget : public TQWidget {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     DisplayWidget( TQWidget *parent=0, const char *name=0 );
 
@@ -51,7 +51,7 @@ private:
 };
 
 class Screen : public TQFrame {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     enum { FrameWidth = 3 };
     Screen( TQWidget *parent=0, const char *name=0 );
@@ -74,7 +74,7 @@ private:
 };
 
 class Curve : public TQFrame {
-    Q_OBJECT
+    TQ_OBJECT
     enum { FrameWidth = 3 };
 public:
     Curve( TQWidget *parent=0, const char *name=0 );

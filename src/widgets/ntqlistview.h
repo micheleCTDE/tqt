@@ -240,7 +240,7 @@ class Q_EXPORT TQListView: public TQScrollView
     friend class TQCheckListItem;
     friend class TQListViewToolTip;
 
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( SelectionMode ResizeMode RenameAction )
     Q_PROPERTY( int columns READ columns )
     Q_PROPERTY( bool multiSelection READ isMultiSelection WRITE setMultiSelection DESIGNABLE false )
@@ -460,7 +460,7 @@ private:
     TQListViewPrivate * d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQListView( const TQListView & );
     TQListView &operator=( const TQListView & );
 #endif

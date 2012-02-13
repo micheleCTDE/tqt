@@ -366,7 +366,7 @@ conventional document-centric style.
 \printuntil };
 
 We create a \c ChartForm subclass of QMainWindow. Our subclass uses
-the \c Q_OBJECT macro to support Qt's \link signalsandslots.html
+the \c TQ_OBJECT macro to support Qt's \link signalsandslots.html
 signals and slots\endlink mechanism. 
 
 The public interface is very small; the type of chart being displayed

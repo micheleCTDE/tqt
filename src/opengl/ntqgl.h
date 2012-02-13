@@ -46,7 +46,7 @@
 #include "ntqglcolormap.h"
 #endif // QT_H
 
-#if !defined( QT_MODULE_OPENGL ) || defined( QT_LICENSE_PROFESSIONAL )
+#if !defined( TQT_MODULE_OPENGL ) || defined( QT_LICENSE_PROFESSIONAL )
 #define TQM_EXPORT_OPENGL
 #else
 #define TQM_EXPORT_OPENGL Q_EXPORT
@@ -274,7 +274,7 @@ private:	// Disabled copy constructor and operator=
 
 class TQM_EXPORT_OPENGL TQGLWidget : public TQWidget, public TQGL
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQGLWidget( TQWidget* parent=0, const char* name=0,
 	       const TQGLWidget* shareWidget = 0, WFlags f=0 );
@@ -367,7 +367,7 @@ private:
 #endif
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQGLWidget( const TQGLWidget& );
     TQGLWidget& operator=( const TQGLWidget& );
 #endif

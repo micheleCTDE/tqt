@@ -908,7 +908,7 @@ int TQMenuBar::calculateRects( int max_width )
 	    irects = 0;
 	} else {
 	    irects = new TQRect[ i ];
-	    Q_CHECK_PTR( irects );
+	    TQ_CHECK_PTR( irects );
 	}
 	max_width = width();
     }
@@ -1545,7 +1545,7 @@ void TQMenuBar::setupAccelerators()
 	    if ( i ) {
 		if ( !autoaccel ) {
 		    autoaccel = new TQAccel( this );
-		    Q_CHECK_PTR( autoaccel );
+		    TQ_CHECK_PTR( autoaccel );
 		    autoaccel->setIgnoreWhatsThis( TRUE );
 		    connect( autoaccel, SIGNAL(activated(int)),
 			     SLOT(accelActivated(int)) );

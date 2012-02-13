@@ -44,7 +44,7 @@ class FormWindow;
 
 class ListViewEditor : public ListViewEditorBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ListViewEditor( TQWidget *parent, TQListView *lv, FormWindow *fw );

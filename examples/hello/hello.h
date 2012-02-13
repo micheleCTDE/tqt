@@ -15,7 +15,7 @@
 
 class Hello : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     Hello( const char *text, TQWidget *parent=0, const char *name=0 );
 signals:

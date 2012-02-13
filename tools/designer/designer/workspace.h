@@ -93,7 +93,7 @@ private:
 
 class Workspace : public TQListView
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Workspace( TQWidget *parent , MainWindow *mw );

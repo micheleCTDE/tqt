@@ -222,7 +222,7 @@ but source compatibility should not be affected if the macro variable
 <tt>QT_CLEAN_NAMESPACE</tt> is not defined:
 <p> <ul>
 <li> <tt>ASSERT</tt> becomes <tt>Q_ASSERT</tt>
-<li> <tt>CHECK_PTR</tt> becomes <tt>Q_CHECK_PTR</tt>
+<li> <tt>CHECK_PTR</tt> becomes <tt>TQ_CHECK_PTR</tt>
 </ul>
 <p> For the record, undocumented macro variables that are not part of the API
 have been changed:
@@ -386,10 +386,10 @@ new code.
 </ul>
 <p> Additionally, these preprocessor directives have been removed:
 <p> <ul>
-<li> <tt>#define strlen qstrlen</tt>
+<li> <tt>#define strlen tqstrlen</tt>
 <li> <tt>#define strcpy qstrcpy</tt>
 <li> <tt>#define strcmp qstrcmp</tt>
-<li> <tt>#define strncmp qstrncmp</tt>
+<li> <tt>#define strncmp tqstrncmp</tt>
 <li> <tt>#define stricmp qstricmp</tt>
 <li> <tt>#define strnicmp qstrnicmp</tt>
 </ul>

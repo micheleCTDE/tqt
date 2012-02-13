@@ -25,7 +25,7 @@ static const Q_UINT16 infoPort = 42417;
 */
 class ServerInfo : public ServerInfoBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ServerInfo( Q_UINT16 port = infoPort, TQWidget *parent = 0, const char *name = 0 );
 
@@ -36,7 +36,7 @@ private slots:
 
 class SimpleServer : public TQServerSocket
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     SimpleServer( Q_UINT16 port = infoPort, TQObject* parent = 0, const char *name = 0 );
     void newConnection( int socket );
@@ -51,7 +51,7 @@ private:
 
 class ClientSocket : public TQSocket
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ClientSocket( int sock, InfoData *i, TQObject *parent = 0, const char *name = 0 );
 

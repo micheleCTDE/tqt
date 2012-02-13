@@ -17,7 +17,7 @@ class TQTabWidget;
 
 class Themes: public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Themes( TQWidget *parent = 0, const char *name = 0, WFlags f = WType_TopLevel );

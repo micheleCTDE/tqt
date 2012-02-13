@@ -51,7 +51,7 @@ class TQColorDialogPrivate;
 
 class Q_EXPORT TQColorDialog : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     static TQColor getColor( const TQColor& init = white, TQWidget* parent=0, const char* name=0 );
@@ -82,7 +82,7 @@ private:	// Disabled copy constructor and operator=
     friend class TQColorDialogPrivate;
     friend class TQColorShower;
 
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQColorDialog( const TQColorDialog & );
     TQColorDialog& operator=( const TQColorDialog & );
 #endif

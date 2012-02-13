@@ -50,7 +50,7 @@ Implementation:
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 
 class Trivial : public <a href="qnpwidget.html">TQNPWidget</a> {
-    <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+    <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
 public:
     void mouseReleaseEvent(TQMouseEvent* event)
     {
@@ -68,7 +68,7 @@ public:
 };
 
 class TrivialInstance : public <a href="qnpinstance.html">TQNPInstance</a> {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     <a href="qnpwidget.html">TQNPWidget</a>* newWindow()
     {

@@ -17,7 +17,7 @@ class TQTable;
 
 class WhatsThis : public TQObject, public TQWhatsThis
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     WhatsThis( TQWidget *w, TQWidget *watch = 0 );
 

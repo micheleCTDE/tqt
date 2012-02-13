@@ -27,7 +27,7 @@ class TQPopupMenu;
 
 class MyListView : public TQListView
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     MyListView( TQWidget * parent = 0, const char *name = 0 )
 	: TQListView( parent, name ), selected(0)
@@ -64,7 +64,7 @@ private:
 
 class WidgetView : public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     WidgetView( TQWidget *parent=0, const char *name=0 );
 

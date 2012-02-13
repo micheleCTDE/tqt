@@ -48,7 +48,7 @@
 #include "ntqstringlist.h"
 #endif // QT_H
 
-#if !defined( QT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )
+#if !defined( TQT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )
 #define TQM_EXPORT_SQL
 #else
 #define TQM_EXPORT_SQL Q_EXPORT
@@ -78,7 +78,7 @@ public:
 
 class TQM_EXPORT_SQL TQSqlDatabase : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( TQString databaseName  READ databaseName WRITE setDatabaseName )
     Q_PROPERTY( TQString userName  READ userName WRITE setUserName )
     Q_PROPERTY( TQString password  READ password WRITE setPassword )
@@ -144,7 +144,7 @@ protected:
 private:
     void 	init( const TQString& type, const TQString& name );
     TQSqlDatabasePrivate* d;
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQSqlDatabase( const TQSqlDatabase & );
     TQSqlDatabase &operator=( const TQSqlDatabase & );
 #endif

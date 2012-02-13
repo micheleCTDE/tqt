@@ -7,7 +7,7 @@ class TQSocket;
 
 class RemoteCtrlImpl : public RemoteCtrl
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     RemoteCtrlImpl( TQSocket * );

@@ -17,7 +17,7 @@ class TQPushButton;
 
 class MyRichText : public TQVBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     MyRichText( TQWidget *parent = 0, const char *name = 0 );

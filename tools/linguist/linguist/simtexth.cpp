@@ -191,7 +191,7 @@ CandidateList similarTextHeuristicCandidates( const MetaTranslator *tor,
     TQValueList<int> scores;
     CandidateList candidates;
     CoMatrix cmTarget( text );
-    int targetLen = qstrlen( text );
+    int targetLen = tqstrlen( text );
 
     TML all = tor->translatedMessages();
     TML::Iterator it;

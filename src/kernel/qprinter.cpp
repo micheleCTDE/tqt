@@ -973,13 +973,16 @@ TQPrinter::PaperSource TQPrinter::paperSource() const
 */
 void TQPrinter::setPrintRange( PrintRange range )
 {
-    if( range != AllPages )
+    if( range != AllPages ) {
 	if( range == Selection
-	    && !isOptionEnabled( PrintSelection ) )
+	    && !isOptionEnabled( PrintSelection ) ) {
 	    setOptionEnabled( PrintSelection, TRUE );
+	}
 	else if( range == PageRange
-		 && !isOptionEnabled( PrintPageRange ) )
+		 && !isOptionEnabled( PrintPageRange ) ) {
 	    setOptionEnabled( PrintPageRange, TRUE );
+	}
+    }
     d->printRange = range;
 }
 

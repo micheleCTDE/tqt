@@ -79,7 +79,7 @@ protected:
 
 class Folder : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Folder( Folder *parent, const TQString &name );
@@ -138,7 +138,7 @@ protected:
 
 class ListViews : public TQSplitter
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ListViews( TQWidget *parent = 0, const char *name = 0 );

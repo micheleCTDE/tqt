@@ -11,7 +11,7 @@ class Wrapper;
 
 class I18nDemo : public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     I18nDemo(TQWidget *, const char * = 0);

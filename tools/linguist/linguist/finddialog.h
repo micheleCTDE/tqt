@@ -41,7 +41,7 @@ class TQLineEdit;
 
 class FindDialog : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     enum { SourceText = 0x1, Translations = 0x2, Comments = 0x4 };
 

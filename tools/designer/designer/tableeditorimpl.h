@@ -43,7 +43,7 @@ class FormWindow;
 
 class TableEditor : public TableEditorBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TableEditor( TQWidget* parent = 0, TQWidget *editWidget = 0, FormWindow *fw = 0,

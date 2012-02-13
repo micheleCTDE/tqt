@@ -238,7 +238,7 @@ static TQClipboardData *clipboardData()
 {
     if ( internalCbData == 0 ) {
 	internalCbData = new TQClipboardData;
-	Q_CHECK_PTR( internalCbData );
+	TQ_CHECK_PTR( internalCbData );
 	qAddPostRoutine( cleanupClipboardData );
     }
     return internalCbData;
@@ -260,7 +260,7 @@ static TQClipboardData *selectionData()
 {
     if (internalSelData == 0) {
 	internalSelData = new TQClipboardData;
-	Q_CHECK_PTR(internalSelData);
+	TQ_CHECK_PTR(internalSelData);
 	qAddPostRoutine(cleanupSelectionData);
     }
     return internalSelData;

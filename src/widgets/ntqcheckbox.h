@@ -49,7 +49,7 @@
 
 class Q_EXPORT TQCheckBox : public TQButton
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( bool checked READ isChecked WRITE setChecked )
     Q_PROPERTY( bool tristate READ isTristate WRITE setTristate )
     Q_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
@@ -77,7 +77,7 @@ protected:
     void    updateMask();
     bool    hitButton( const TQPoint &pos ) const;
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQCheckBox( const TQCheckBox & );
     TQCheckBox &operator=( const TQCheckBox & );
 #endif

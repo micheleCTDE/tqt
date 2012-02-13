@@ -72,7 +72,7 @@ extern Q_EXPORT TQApplication *qApp;		// global application object
 
 class Q_EXPORT TQApplication : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQApplication( int &argc, char **argv );
     TQApplication( int &argc, char **argv, bool GUIenabled );
@@ -439,7 +439,7 @@ private:
     friend class TQInputContext;
 #endif
 private: // Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQApplication( const TQApplication & );
     TQApplication &operator=( const TQApplication & );
 #endif

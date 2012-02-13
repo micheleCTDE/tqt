@@ -45,7 +45,7 @@ struct DesignerInterface;
 
 class EditorInterfaceImpl : public TQObject, public EditorInterface
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     EditorInterfaceImpl();

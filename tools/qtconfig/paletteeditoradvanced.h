@@ -38,7 +38,7 @@
 
 class PaletteEditorAdvanced : public PaletteEditorAdvancedBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     PaletteEditorAdvanced( TQWidget * parent=0, const char * name=0,
 			   bool modal=FALSE, WFlags f=0 );

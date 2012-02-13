@@ -53,7 +53,7 @@ class TQLCDNumberPrivate;
 
 class Q_EXPORT TQLCDNumber : public TQFrame		// LCD number widget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( Mode SegmentStyle )
     Q_PROPERTY( bool smallDecimalPoint READ smallDecimalPoint WRITE setSmallDecimalPoint )
     Q_PROPERTY( int numDigits READ numDigits WRITE setNumDigits )
@@ -128,7 +128,7 @@ private:
     TQLCDNumberPrivate * d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQLCDNumber( const TQLCDNumber & );
     TQLCDNumber &operator=( const TQLCDNumber & );
 #endif

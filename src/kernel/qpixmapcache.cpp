@@ -244,7 +244,7 @@ bool TQPixmapCache::insert( const TQString &key, TQPixmap *pm )
 {
     if ( !pm_cache ) {				// create pixmap cache
 	pm_cache = new TQPMCache;
-	Q_CHECK_PTR( pm_cache );
+	TQ_CHECK_PTR( pm_cache );
 	qpm_cleanup_cache.set( &pm_cache );
     }
     return pm_cache->insert( key, pm, pm->width()*pm->height()*pm->depth()/8 );
@@ -271,7 +271,7 @@ bool TQPixmapCache::insert( const TQString &key, const TQPixmap& pm )
 {
     if ( !pm_cache ) {				// create pixmap cache
 	pm_cache = new TQPMCache;
-	Q_CHECK_PTR( pm_cache );
+	TQ_CHECK_PTR( pm_cache );
 	qpm_cleanup_cache.set( &pm_cache );
     }
     TQPixmap *p = new TQPixmap(pm);

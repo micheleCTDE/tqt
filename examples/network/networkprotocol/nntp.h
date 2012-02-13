@@ -15,7 +15,7 @@
 
 class Nntp : public TQNetworkProtocol
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Nntp();

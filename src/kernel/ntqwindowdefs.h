@@ -180,7 +180,7 @@ const TQCOORD TQCOORD_MIN = -TQCOORD_MAX - 1;
 
 typedef unsigned int TQRgb;			// RGB triplet
 
-Q_EXPORT const char *qAppName();		// get application name
+Q_EXPORT const char *tqAppName();		// get application name
 
 // Misc functions
 

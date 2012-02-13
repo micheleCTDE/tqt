@@ -214,7 +214,7 @@ TQRect <a name="f84"></a>CannonField::shotRect() const
     double y         = y0 + vely*time - 0.5*gravity*time*time;
 
     <a href="ntqrect.html">TQRect</a> r = TQRect( 0, 0, 6, 6 );
-    r.<a href="ntqrect.html#moveCenter">moveCenter</a>( TQPoint( qRound(x), height() - 1 - qRound(y) ) );
+    r.<a href="ntqrect.html#moveCenter">moveCenter</a>( TQPoint( tqRound(x), height() - 1 - tqRound(y) ) );
     return r;
 }
 

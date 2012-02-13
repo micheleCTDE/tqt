@@ -49,7 +49,7 @@ class TQInputContextPluginPrivate;
 
 class Q_EXPORT TQInputContextPlugin : public TQGPlugin
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQInputContextPlugin();
     ~TQInputContextPlugin();

@@ -5,7 +5,7 @@
 
 class GLControlWidget : public TQGLWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     GLControlWidget( TQWidget *parent, const char *name = 0, TQGLWidget *share = 0, WFlags f = 0 );

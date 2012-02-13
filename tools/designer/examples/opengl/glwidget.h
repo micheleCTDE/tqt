@@ -39,7 +39,7 @@
 
 class GLWidget : public TQGLWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( double xRot READ xRot WRITE setXRot )
     Q_PROPERTY( double yRot READ yRot WRITE setYRot )
     Q_PROPERTY( double zRot READ zRot WRITE setZRot )

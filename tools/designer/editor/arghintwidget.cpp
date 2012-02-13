@@ -128,7 +128,7 @@ static const char * right_disabled_xpm[] = {
 
 class ArrowButton : public TQButton
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     enum Dir { Left, Right };

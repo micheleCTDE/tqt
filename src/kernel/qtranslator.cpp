@@ -826,7 +826,7 @@ void TQTranslator::squeeze( SaveMode mode )
 	    } else {
 		hTable[i] = (Q_UINT16) ( upto >> 1 );
 		do {
-		    uint len = (uint) qstrlen( con );
+		    uint len = (uint) tqstrlen( con );
 		    len = TQMIN( len, 255 );
 		    t << (Q_UINT8) len;
 		    t.writeRawBytes( con, len );

@@ -2,7 +2,7 @@
 
 class CreditForm : public CreditFormBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     CreditForm( TQWidget* parent = 0, const char* name = 0, 
 		bool modal = FALSE, WFlags fl = 0 );

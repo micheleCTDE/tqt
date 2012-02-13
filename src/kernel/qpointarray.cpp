@@ -955,8 +955,8 @@ TQPointArray TQPointArray::cubicBezier() const
     m -= 2;
 
     while ( m-- ) {
-	pd->rx() = (TQCOORD)qRound( ((ax * t + bx) * t + cx) * t + x0 );
-	pd->ry() = (TQCOORD)qRound( ((ay * t + by) * t + cy) * t + y0 );
+	pd->rx() = (TQCOORD)tqRound( ((ax * t + bx) * t + cx) * t + x0 );
+	pd->ry() = (TQCOORD)tqRound( ((ay * t + by) * t + cy) * t + y0 );
 	pd++;
 	t += dt;
     }
@@ -988,8 +988,8 @@ TQPointArray TQPointArray::cubicBezier() const
 	TQPointArray pa((len/2)+1); // one extra point for last point on line
 	int j=0;
 	for (i=0; j<len; i++) {
-	    int x = qRound(p[j++]);
-	    int y = qRound(p[j++]);
+	    int x = tqRound(p[j++]);
+	    int y = tqRound(p[j++]);
 	    pa[i] = TQPoint(x,y);
 	}
 	// add last pt on the line, which will be at the last control pt

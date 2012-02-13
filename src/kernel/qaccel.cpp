@@ -802,7 +802,7 @@ bool TQAccel::connectItem( int id, const TQObject *receiver, const char *member 
     if ( item ) {
 	if ( !item->signal ) {
 	    item->signal = new TQSignal;
-	    Q_CHECK_PTR( item->signal );
+	    TQ_CHECK_PTR( item->signal );
 	}
 	return item->signal->connect( receiver, member );
     }

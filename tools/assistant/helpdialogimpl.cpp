@@ -288,7 +288,7 @@ void HelpDialog::timerEvent(TQTimerEvent *e)
 {
     static int opacity = 255;
     // To allow patching of 3.2.3 assistant for qsa.
-#if QT_VERSION >= 0x030300
+#if TQT_VERSION >= 0x030300
     help->setWindowOpacity((opacity-=4)/255.0);
     if (opacity<=0)
 #endif

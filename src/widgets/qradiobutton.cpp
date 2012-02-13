@@ -230,7 +230,7 @@ void TQRadioButton::drawButton( TQPainter *paint )
     int wx, wy;
     if ( use_pm ) {
 	pm = new TQPixmap( irect.size() );	// create new pixmap
-	Q_CHECK_PTR( pm );
+	TQ_CHECK_PTR( pm );
 	pm->fill(paletteBackgroundColor());
 	TQPainter::redirect(this, pm);
 	pmpaint.begin(this);

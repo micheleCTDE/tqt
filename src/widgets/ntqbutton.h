@@ -55,7 +55,7 @@ class TQButtonData;
 
 class Q_EXPORT TQButton : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( ToggleType ToggleState )
     Q_PROPERTY( TQString text READ text WRITE setText )
     Q_PROPERTY( TQPixmap pixmap READ pixmap WRITE setPixmap )
@@ -164,7 +164,7 @@ private:
     void	nextState();
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQButton( const TQButton & );
     TQButton &operator=( const TQButton & );
 #endif

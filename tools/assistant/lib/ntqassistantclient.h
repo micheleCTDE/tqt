@@ -41,7 +41,7 @@ class TQProcess;
 
 class TQAssistantClient : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( bool open READ isOpen )
 
 public:

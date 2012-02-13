@@ -27,7 +27,7 @@ class TQPopupMenu;
 
 class PixmapView : public TQScrollView
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PixmapView( TQWidget *parent );
@@ -41,7 +41,7 @@ private:
 
 class Preview : public TQWidgetStack
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Preview( TQWidget *parent );
@@ -57,7 +57,7 @@ private:
 class PreviewWidget : public TQVBox,
 		      public TQFilePreview
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PreviewWidget( TQWidget *parent );
@@ -71,7 +71,7 @@ private:
 
 class CustomFileDialog : public TQFileDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     CustomFileDialog();

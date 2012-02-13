@@ -112,7 +112,7 @@ private:
     TQMenuItemData* extra();
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQMenuItem( const TQMenuItem & );
     TQMenuItem &operator=( const TQMenuItem & );
 #endif
@@ -274,7 +274,7 @@ private:
     TQMenuDataData *d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQMenuData( const TQMenuData & );
     TQMenuData &operator=( const TQMenuData & );
 #endif

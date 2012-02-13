@@ -386,7 +386,7 @@ void TQGList::inSort( TQPtrCollection::Item d )
 void TQGList::prepend( TQPtrCollection::Item d )
 {
     register TQLNode *n = new TQLNode( newItem(d) );
-    Q_CHECK_PTR( n );
+    TQ_CHECK_PTR( n );
     n->prev = 0;
     if ( (n->next = firstNode) )		// list is not empty
 	firstNode->prev = n;
@@ -405,7 +405,7 @@ void TQGList::prepend( TQPtrCollection::Item d )
 void TQGList::append( TQPtrCollection::Item d )
 {
     register TQLNode *n = new TQLNode( newItem(d) );
-    Q_CHECK_PTR( n );
+    TQ_CHECK_PTR( n );
     n->next = 0;
     if ( (n->prev = lastNode) )			// list is not empty
 	lastNode->next = n;
@@ -435,7 +435,7 @@ bool TQGList::insertAt( uint index, TQPtrCollection::Item d )
 	return FALSE;
     TQLNode *prevNode = nextNode->prev;
     register TQLNode *n = new TQLNode( newItem(d) );
-    Q_CHECK_PTR( n );
+    TQ_CHECK_PTR( n );
     nextNode->prev = n;
     prevNode->next = n;
     n->prev = prevNode;				// link new node into list
@@ -1025,11 +1025,11 @@ TQDataStream &TQGList::read( TQDataStream &s )
     while ( num-- ) {				// read all items
 	Item d;
 	read( s, d );
-	Q_CHECK_PTR( d );
+	TQ_CHECK_PTR( d );
 	if ( !d )				// no memory
 	    break;
 	TQLNode *n = new TQLNode( d );
-	Q_CHECK_PTR( n );
+	TQ_CHECK_PTR( n );
 	if ( !n )				// no memory
 	    break;
 	n->next = 0;
@@ -1102,7 +1102,7 @@ TQGListIterator::TQGListIterator( const TQGList &l )
     curNode = list->firstNode;			// set to first node
     if ( !list->iterators ) {
 	list->iterators = new TQGListIteratorList;		// create iterator list
-	Q_CHECK_PTR( list->iterators );
+	TQ_CHECK_PTR( list->iterators );
     }
     list->iterators->add( this );		// attach iterator to list
 }

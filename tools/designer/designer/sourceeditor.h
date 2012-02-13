@@ -46,7 +46,7 @@ class SourceFile;
 
 class SourceEditor : public TQVBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     SourceEditor( TQWidget *parent, EditorInterface *iface, LanguageInterface *liface );

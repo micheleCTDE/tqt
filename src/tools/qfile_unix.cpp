@@ -321,7 +321,7 @@ bool TQFile::open( int m )
     {
 	TQFile f;
 	f.open( IO_WriteOnly, stderr );
-	f.writeBlock( msg, qstrlen(msg) );	// write to stderr
+	f.writeBlock( msg, tqstrlen(msg) );	// write to stderr
 	f.close();
     }
   \endcode

@@ -203,7 +203,7 @@ public:
 TQKeySequence::TQKeySequence()
 {
     d = new TQKeySequencePrivate();
-    Q_CHECK_PTR( d );
+    TQ_CHECK_PTR( d );
 }
 
 /*!
@@ -232,7 +232,7 @@ TQKeySequence::TQKeySequence()
 TQKeySequence::TQKeySequence( const TQString& key )
 {
     d = new TQKeySequencePrivate();
-    Q_CHECK_PTR( d );
+    TQ_CHECK_PTR( d );
     assign( key );
 }
 
@@ -248,7 +248,7 @@ TQKeySequence::TQKeySequence( const TQString& key )
 TQKeySequence::TQKeySequence( int key )
 {
     d = new TQKeySequencePrivate();
-    Q_CHECK_PTR( d );
+    TQ_CHECK_PTR( d );
     d->key[0] = key;
 }
 
@@ -263,7 +263,7 @@ TQKeySequence::TQKeySequence( int key )
 TQKeySequence::TQKeySequence( int k1, int k2, int k3, int k4 )
 {
     d = new TQKeySequencePrivate();
-    Q_CHECK_PTR( d );
+    TQ_CHECK_PTR( d );
     d->key[0] = k1;
     d->key[1] = k2;
     d->key[2] = k3;

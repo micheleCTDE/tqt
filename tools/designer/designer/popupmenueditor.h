@@ -43,7 +43,7 @@ class TQMenuItem;
 
 class PopupMenuEditorItem : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
     friend class PopupMenuEditor;
 
@@ -106,7 +106,7 @@ class TQLineEdit;
 
 class PopupMenuEditor : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
     friend class PopupMenuEditorItem;
     friend class MenuBarEditor;

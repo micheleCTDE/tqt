@@ -18,7 +18,7 @@ class TQMultiLineEdit;
 
 class View : public TQVBox
 {
-    Q_OBJECT
+    TQ_OBJECT
     
 public:
     View();

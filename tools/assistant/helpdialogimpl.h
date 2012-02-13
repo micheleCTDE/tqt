@@ -66,7 +66,7 @@ private:
 
 class SearchValidator : public TQValidator
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     SearchValidator( TQObject *parent, const char *name = 0 )
 	: TQValidator( parent, name ) {}
@@ -89,7 +89,7 @@ private:
 
 class HelpDialog : public HelpDialogBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     HelpDialog( TQWidget *parent, MainWindow *h );

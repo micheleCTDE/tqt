@@ -109,7 +109,7 @@ void TQFontJis0201Codec::fromUnicode(const TQChar *in, unsigned short *out, int 
 
 int TQFontJis0201Codec::heuristicNameMatch(const char* hint) const
 {
-    if ( qstrncmp( hint, "jisx0201", 8 ) == 0 )
+    if ( tqstrncmp( hint, "jisx0201", 8 ) == 0 )
 	return 20;
     return -1;
 
@@ -137,7 +137,7 @@ int TQFontJis0208Codec::heuristicContentMatch(const char *, int) const
 
 int TQFontJis0208Codec::heuristicNameMatch(const char *hint) const
 {
-    if ( qstrncmp( hint, "jisx0208.", 9 ) == 0 )
+    if ( tqstrncmp( hint, "jisx0208.", 9 ) == 0 )
 	return 20;
     return -1;
 }

@@ -55,7 +55,7 @@ template<class type> class TQDict;
 
 
 class Q_EXPORT TQErrorMessage: public TQDialog {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQErrorMessage( TQWidget* parent, const char* name=0 );
     ~TQErrorMessage();
@@ -78,7 +78,7 @@ private:
 
     bool nextPending();
 
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQErrorMessage( const TQErrorMessage & );
     TQErrorMessage &operator=( const TQErrorMessage & );
 #endif

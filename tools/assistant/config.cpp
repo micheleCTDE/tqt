@@ -46,8 +46,8 @@ static Config *static_configuration = 0;
 
 inline TQString getVersionString()
 {
-    return TQString::number( (QT_VERSION >> 16) & 0xff )
-	+ "." + TQString::number( (QT_VERSION >> 8) & 0xff );
+    return TQString::number( (TQT_VERSION >> 16) & 0xff )
+	+ "." + TQString::number( (TQT_VERSION >> 8) & 0xff );
 }
 
 Config::Config()
@@ -193,7 +193,7 @@ void Config::loadDefaultProfile()
 {
     TQSettings settings;
     settings.insertSearchPath( TQSettings::Windows, "/Trolltech" );
-    const TQString key = "/TQt Assistant/" + TQString(QT_VERSION_STR) + "/Profile";
+    const TQString key = "/TQt Assistant/" + TQString(TQT_VERSION_STR) + "/Profile";
     const TQString profKey = key + "/default/";
 
     if( settings.entryList( key + "/default" ).count() == 0 ) {
@@ -242,7 +242,7 @@ void Config::saveProfile( Profile *profile )
     TQSettings settings;
     settings.insertSearchPath( TQSettings::Windows, "/Trolltech" );
     TQString versionString = (profile->props["name"] == "default")
-	? TQString(QT_VERSION_STR)
+	? TQString(TQT_VERSION_STR)
 	: getVersionString();
     const TQString key = "/TQt Assistant/" + versionString + "/";
     const TQString profKey = key + "Profile/" + profile->props["name"] + "/";

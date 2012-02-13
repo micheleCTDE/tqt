@@ -44,7 +44,7 @@ class FormWindow;
 class PixmapView : public TQScrollView,
 		   public TQFilePreview
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PixmapView( TQWidget *parent );
@@ -59,7 +59,7 @@ private:
 
 class ImageIconProvider : public TQFileIconProvider
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ImageIconProvider( TQWidget *parent = 0, const char *name = 0 );

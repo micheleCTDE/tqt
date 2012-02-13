@@ -156,7 +156,7 @@ private:
 
 class CommandHistory : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     CommandHistory( int s );

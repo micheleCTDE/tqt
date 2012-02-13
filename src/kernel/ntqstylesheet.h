@@ -207,7 +207,7 @@ class TQTextCustomItem;
 
 class Q_EXPORT TQStyleSheet : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQStyleSheet( TQObject *parent=0, const char *name=0 );
     virtual ~TQStyleSheet();
@@ -242,7 +242,7 @@ private:
     TQDict<TQStyleSheetItem> styles;
     TQStyleSheetItem* nullstyle;
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQStyleSheet( const TQStyleSheet & );
     TQStyleSheet &operator=( const TQStyleSheet & );
 #endif

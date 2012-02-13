@@ -54,7 +54,7 @@ class TQTextBrowserData;
 
 class Q_EXPORT TQTextBrowser : public TQTextEdit
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( TQString source READ source WRITE setSource )
     Q_OVERRIDE( int undoDepth DESIGNABLE false SCRIPTABLE false )
     Q_OVERRIDE( bool overwriteMode DESIGNABLE false SCRIPTABLE false )
@@ -96,7 +96,7 @@ private:
     TQTextBrowserData *d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQTextBrowser( const TQTextBrowser & );
     TQTextBrowser& operator=( const TQTextBrowser & );
 #endif

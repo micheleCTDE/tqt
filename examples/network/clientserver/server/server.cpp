@@ -26,7 +26,7 @@
 */
 class ClientSocket : public TQSocket
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ClientSocket( int sock, TQObject *parent=0, const char *name=0 ) :
 	TQSocket( parent, name )
@@ -73,7 +73,7 @@ private:
 */
 class SimpleServer : public TQServerSocket
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     SimpleServer( TQObject* parent=0 ) :
 	TQServerSocket( 4242, 1, parent )
@@ -105,7 +105,7 @@ signals:
 */
 class ServerInfo : public TQVBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ServerInfo()
     {

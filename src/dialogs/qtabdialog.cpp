@@ -187,14 +187,14 @@ TQTabDialog::TQTabDialog( TQWidget *parent, const char *name, bool modal,
     : TQDialog( parent, name, modal, f )
 {
     d = new TQTabDialogPrivate;
-    Q_CHECK_PTR( d );
+    TQ_CHECK_PTR( d );
 
     d->tw = new TQTabWidget( this, "tab widget" );
     connect ( d->tw, SIGNAL ( selected(const TQString&) ), this, SIGNAL( selected(const TQString&) ) );
     connect ( d->tw, SIGNAL ( currentChanged(TQWidget*) ), this, SIGNAL( currentChanged(TQWidget*) ) );
 
     d->ok = new TQPushButton( this, "ok" );
-    Q_CHECK_PTR( d->ok );
+    TQ_CHECK_PTR( d->ok );
     d->ok->setText( tr("OK") );
     d->ok->setDefault( TRUE );
     connect( d->ok, SIGNAL(clicked()),

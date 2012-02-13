@@ -58,7 +58,7 @@ class TQDataBrowserPrivate;
 
 class Q_EXPORT TQDataBrowser : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( bool boundaryChecking READ boundaryChecking WRITE setBoundaryChecking )
     Q_PROPERTY( TQString filter READ filter WRITE setFilter )
     Q_PROPERTY( TQStringList sort READ sort WRITE setSort )
@@ -166,7 +166,7 @@ private:
     void nav( Nav nav );
     TQDataBrowserPrivate* d;
 
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQDataBrowser( const TQDataBrowser & );
     TQDataBrowser &operator=( const TQDataBrowser & );
 #endif

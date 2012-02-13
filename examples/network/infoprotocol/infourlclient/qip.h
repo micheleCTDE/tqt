@@ -19,7 +19,7 @@ static const Q_UINT16 infoPort = 42417;
 
 class Qip : public TQNetworkProtocol
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Qip();

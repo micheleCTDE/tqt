@@ -41,7 +41,7 @@
 
 class Workspace : public TQWorkspace
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Workspace( TQWidget* parent = 0, const char* name = 0 )
@@ -54,7 +54,7 @@ protected:
 
 class PreviewFrame : public TQVBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PreviewFrame( TQWidget *parent = 0, const char *name = 0 );

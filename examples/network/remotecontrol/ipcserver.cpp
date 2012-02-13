@@ -8,7 +8,7 @@
 
 class IpcSocket : public TQSocket
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     IpcSocket( TQObject *parent) : TQSocket( parent )

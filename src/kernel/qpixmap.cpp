@@ -1384,8 +1384,8 @@ bool qt_xForm_helper( const TQWMatrix &trueMat, int xoffset,
     int m12 = int(trueMat.m12()*65536.0 + 1.);
     int m21 = int(trueMat.m21()*65536.0 + 1.);
     int m22 = int(trueMat.m22()*65536.0 + 1.);
-    int dx  = qRound(trueMat.dx() *65536.0);
-    int dy  = qRound(trueMat.dy() *65536.0);
+    int dx  = tqRound(trueMat.dx() *65536.0);
+    int dy  = tqRound(trueMat.dy() *65536.0);
 
     int m21ydx = dx + (xoffset<<16);
     int m22ydy = dy;

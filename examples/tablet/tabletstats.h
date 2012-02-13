@@ -19,7 +19,7 @@ class TQLabel;
 
 class MyOrientation : public TQFrame  
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     MyOrientation( TQWidget *parent = 0, const char *name = 0 );
     virtual ~MyOrientation();
@@ -31,7 +31,7 @@ public slots:
 
 class StatsCanvas : public Canvas
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     StatsCanvas( TQWidget *parent = 0, const char* name = 0 );
     ~StatsCanvas();
@@ -54,7 +54,7 @@ private:
 
 class TabletStats : public TabletStatsBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TabletStats( TQWidget *parent, const char* name );
     ~TabletStats();

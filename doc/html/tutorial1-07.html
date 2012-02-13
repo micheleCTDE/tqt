@@ -75,11 +75,11 @@ header file has changed, fewer files need to be recompiled. It can
 often speed up big compilations by a factor of two or more.
 <p> <pre>    class LCDRange : public <a href="ntqvbox.html">TQVBox</a>
     {
-        <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+        <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
     public:
         LCDRange( <a href="ntqwidget.html">TQWidget</a> *parent=0, const char *name=0 );
 </pre>
-<p> Note the Q_OBJECT. This macro must be included in <em>all</em> classes that
+<p> Note the TQ_OBJECT. This macro must be included in <em>all</em> classes that
 contain signals and/or slots. If you are curious, it defines the
 functions that are implemented in the
 <a href="metaobjects.html">meta object file</a>.

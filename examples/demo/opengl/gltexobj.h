@@ -20,7 +20,7 @@
 
 class GLTexobj : public GLControlWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     GLTexobj( TQWidget* parent, const char* name = 0, WFlags f = 0 );

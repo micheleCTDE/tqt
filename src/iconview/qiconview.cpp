@@ -441,7 +441,7 @@ protected:
     TQIconViewItem *item;
     TQString startText;
 private:
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQIconViewItemLineEdit( const TQIconViewItemLineEdit & );
     TQIconViewItemLineEdit &operator=( const TQIconViewItemLineEdit & );
 #endif

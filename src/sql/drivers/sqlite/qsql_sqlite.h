@@ -21,7 +21,7 @@
 #include <ntqsqlindex.h>
 #include "../cache/qsqlcachedresult.h"
 
-#if (QT_VERSION-0 >= 0x030000)
+#if (TQT_VERSION-0 >= 0x030000)
 typedef TQVariant TQSqlVariant;
 #endif
 

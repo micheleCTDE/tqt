@@ -25,7 +25,7 @@ class TQPopupMenu;
 
 class GLObjectWindow : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     GLObjectWindow( TQWidget* parent = 0, const char* name = 0 );
 

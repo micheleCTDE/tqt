@@ -149,7 +149,7 @@ private:
 
 class NewForm : public NewFormBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     NewForm( TQIconView *templateView, const TQString &templatePath );

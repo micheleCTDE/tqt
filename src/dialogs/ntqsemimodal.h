@@ -49,13 +49,13 @@
 #ifndef QT_NO_SEMIMODAL
 class Q_EXPORT TQSemiModal : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQSemiModal( TQWidget* parent=0, const char* name=0, bool modal=FALSE, WFlags f=0 )
 	: TQDialog( parent, name, modal, f ) { }
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQSemiModal( const TQSemiModal & );
     TQSemiModal &operator=( const TQSemiModal & );
 #endif

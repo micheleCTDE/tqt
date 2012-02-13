@@ -774,7 +774,7 @@ Q_TEMPLATE_EXTERN template class Q_EXPORT TQPtrList<TQTextDocument>;
 
 class Q_EXPORT TQTextDocument : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 #ifndef QT_NO_TEXTCUSTOMITEM
     friend class TQTextTableCell;
@@ -1040,7 +1040,7 @@ private:
     double scaleFontsFactor;
 
     short list_tm,list_bm, list_lm, li_tm, li_bm, par_tm, par_bm;
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQTextDocument( const TQTextDocument & );
     TQTextDocument &operator=( const TQTextDocument & );
 #endif

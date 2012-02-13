@@ -21,7 +21,7 @@
 
 class CustomEdit : public TQLineEdit
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( TQString upperLine READ upperLine WRITE setUpperLine )
     public:
 	CustomEdit( TQWidget *parent=0, const char *name=0 );
@@ -36,7 +36,7 @@ class CustomEdit : public TQLineEdit
 
 class FormDialog : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
     public:
 	FormDialog();
 	~FormDialog();

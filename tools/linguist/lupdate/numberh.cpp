@@ -98,7 +98,7 @@ static TQString translationAttempt( const TQString& oldTranslation,
 				   const char *newSource )
 {
     int p = zeroKey( oldSource ).contains( '0' );
-    int oldSourceLen = qstrlen( oldSource );
+    int oldSourceLen = tqstrlen( oldSource );
     TQString attempt;
     TQStringList oldNumbers;
     TQStringList newNumbers;

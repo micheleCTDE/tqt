@@ -83,7 +83,7 @@ class Preferences;
 
 class MainWindow : public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     enum LineMode { Error, Step, StackFrame };
@@ -481,7 +481,7 @@ public:
 
 class SenderObject : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     SenderObject( TQUnknownInterface *i ) : iface( i ) { iface->addRef(); }

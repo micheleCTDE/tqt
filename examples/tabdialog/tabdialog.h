@@ -16,7 +16,7 @@
 
 class TabDialog : public TQTabDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TabDialog( TQWidget *parent, const char *name, const TQString &_filename );

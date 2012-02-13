@@ -206,7 +206,7 @@ TQRect CannonField::shotRect() const
     double y         = y0 + vely*time - 0.5*gravity*time*time;
 
     TQRect r = TQRect( 0, 0, 6, 6 );
-    r.moveCenter( TQPoint( qRound(x), height() - 1 - qRound(y) ) );
+    r.moveCenter( TQPoint( tqRound(x), height() - 1 - tqRound(y) ) );
     return r;
 }
 

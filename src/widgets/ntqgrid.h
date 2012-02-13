@@ -47,7 +47,7 @@ class TQGridLayout;
 
 class Q_EXPORT TQGrid : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQGrid( int n, TQWidget* parent=0, const char* name=0, WFlags f = 0 );
     TQGrid( int n, Orientation orient, TQWidget* parent=0, const char* name=0,
@@ -66,7 +66,7 @@ protected:
 private:
     TQGridLayout *lay;
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQGrid( const TQGrid & );
     TQGrid& operator=( const TQGrid & );
 #endif

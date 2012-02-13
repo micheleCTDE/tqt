@@ -38,7 +38,7 @@
 
 class ConnectionTable : public TQTable
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ConnectionTable( TQWidget *parent, const char *name );

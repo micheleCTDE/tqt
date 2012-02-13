@@ -48,7 +48,7 @@ class TQDesktopWidgetPrivate; /* Don't touch! */
 
 class Q_EXPORT TQDesktopWidget : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQDesktopWidget();
     ~TQDesktopWidget();
@@ -89,7 +89,7 @@ protected:
 private:
     TQDesktopWidgetPrivate *d;
 
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQDesktopWidget( const TQDesktopWidget & );
     TQDesktopWidget &operator=( const TQDesktopWidget & );
 #endif

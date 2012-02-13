@@ -48,7 +48,7 @@
 // ### 4.0: rename to something without Private in it. Not really internal.
 class Q_EXPORT TQGuardedPtrPrivate : public TQObject, public TQShared
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQGuardedPtrPrivate( TQObject* );
     ~TQGuardedPtrPrivate();
@@ -61,7 +61,7 @@ private slots:
 
 private:
     TQObject* obj;
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQGuardedPtrPrivate( const TQGuardedPtrPrivate & );
     TQGuardedPtrPrivate &operator=( const TQGuardedPtrPrivate & );
 #endif

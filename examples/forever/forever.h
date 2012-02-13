@@ -22,7 +22,7 @@ const int numColors = 120;
 
 class Forever : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     Forever( TQWidget *parent=0, const char *name=0 );
 protected:

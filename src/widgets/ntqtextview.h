@@ -49,7 +49,7 @@
 
 class Q_EXPORT TQTextView : public TQTextEdit
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_OVERRIDE( int undoDepth DESIGNABLE false SCRIPTABLE false )
     Q_OVERRIDE( bool overwriteMode DESIGNABLE false SCRIPTABLE false )
     Q_OVERRIDE( bool modified SCRIPTABLE false)
@@ -64,7 +64,7 @@ public:
     virtual ~TQTextView();
 
 private:
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQTextView( const TQTextView & );
     TQTextView &operator=( const TQTextView & );
 #endif

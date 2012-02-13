@@ -20,7 +20,7 @@ class TQTextEdit;
 
 class TextEdit : public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TextEdit( TQWidget *parent = 0, const char *name = 0 );

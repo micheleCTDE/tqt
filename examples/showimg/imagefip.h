@@ -16,7 +16,7 @@
 
 class ImageIconProvider : public TQFileIconProvider
 {
-    Q_OBJECT
+    TQ_OBJECT
     TQStrList fmts;
     TQPixmap imagepm;
 

@@ -130,7 +130,7 @@ A small Qt class might read:
 \code
     class Foo : public QObject
     {
-	Q_OBJECT
+	TQ_OBJECT
     public:
 	Foo();
 	int value() const { return val; }
@@ -149,7 +149,7 @@ signals and slots: this class can tell the outside world that its state
 has changed by emitting a signal, \c{valueChanged()}, and it has
 a slot which other objects can send signals to.
 
-All classes that contain signals or slots must mention Q_OBJECT in
+All classes that contain signals or slots must mention TQ_OBJECT in
 their declaration.
 
 Slots are implemented by the application programmer.
@@ -335,10 +335,10 @@ declarations.
 
 \code
     {
-	Q_OBJECT
+	TQ_OBJECT
 \endcode
 
-Q_OBJECT is expanded by the preprocessor to declare several member
+TQ_OBJECT is expanded by the preprocessor to declare several member
 functions that are implemented by the moc; if you get compiler errors
 along the lines of "virtual function QButton::className not defined"
 you have probably forgotten to \link moc.html run the moc\endlink or to

@@ -294,7 +294,7 @@ static TQPluginManager<TQAccessibleFactoryInterface> *qAccessibleManager = 0;
 
 class AccessibleCache : public TQObject, public TQPtrDict<TQAccessibleInterface>
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     AccessibleCache()
         : TQPtrDict<TQAccessibleInterface>(73)

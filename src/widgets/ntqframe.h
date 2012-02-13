@@ -49,7 +49,7 @@
 
 class Q_EXPORT TQFrame : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( Shape Shadow )
     Q_PROPERTY( int frameWidth READ frameWidth )
     Q_PROPERTY( TQRect contentsRect READ contentsRect )
@@ -131,7 +131,7 @@ private:
 
     void * d;
 private:        // Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQFrame( const TQFrame & );
     TQFrame &operator=( const TQFrame & );
 #endif

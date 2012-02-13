@@ -42,7 +42,7 @@ class TQTextParagraph;
 
 class MarkerWidget : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     MarkerWidget( ViewManager *parent, const char*name );

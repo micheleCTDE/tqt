@@ -145,7 +145,7 @@ the cell, and use <a href="ntqtooltip.html#tip">TQToolTip::tip</a>() to display 
 in a tooltip and to provide text for the <a href="qtooltipgroup.html">TQToolTipGroup</a> as before. 
 <pre>    class WhatsThis : public <a href="ntqobject.html">TQObject</a>, public TQWhatsThis
     {
-        <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+        <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
     public:
         WhatsThis( <a href="ntqwidget.html">TQWidget</a> *w, TQWidget *watch = 0 );
 
@@ -303,7 +303,7 @@ and return a string accordingly.
 
 <pre>    class MainWindow : public <a href="ntqmainwindow.html">TQMainWindow</a>
     {
-        Q_OBJECT
+        TQ_OBJECT
     public:
         MainWindow();
         ~MainWindow();

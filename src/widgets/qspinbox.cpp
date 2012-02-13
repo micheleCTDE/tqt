@@ -195,7 +195,7 @@ TQValidator::State TQSpinBoxValidator::validate( TQString& str, int& pos ) const
     \code
 	class MySpinBox : public TQSpinBox
 	{
-	    Q_OBJECT
+	    TQ_OBJECT
 	public:
 	    ...
 

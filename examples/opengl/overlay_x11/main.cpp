@@ -28,7 +28,7 @@ TQColor findOverlayTransparentColor()
     Visual* appVisual;
 
     // The static methods are called 'App' in TQt 2.x
-#if QT_VERSION < 200
+#if TQT_VERSION < 200
     appDisplay = TQPaintDevice::x__Display();
     appVisual = (Visual*)TQPaintDevice::x11Visual();
 #else

@@ -25,7 +25,7 @@ class TQDragger;
 
 class DropWindow : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     void paintEvent( TQPaintEvent * );
     void closeEvent( TQCloseEvent * );
@@ -50,7 +50,7 @@ struct DraggedInfo {
 
 class TQDragger : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQDragger();
     ~TQDragger();

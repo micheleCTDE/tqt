@@ -44,7 +44,7 @@ typedef TQPtrList<TQListViewItem> ListViewItemList;
 
 class ListViewDnd : public ListDnd
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     enum DragMode { Flat = 16 }; // see ListDnd::DragMode
 

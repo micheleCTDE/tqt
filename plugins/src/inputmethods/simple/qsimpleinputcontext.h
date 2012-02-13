@@ -61,7 +61,7 @@ struct TQComposeTable {
 
 
 class TQSimpleInputContext : public TQInputContext {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQSimpleInputContext();
     ~TQSimpleInputContext();

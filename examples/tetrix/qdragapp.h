@@ -16,7 +16,7 @@ class TQDragger;
 
 class TQDragApplication : public TQApplication
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQDragApplication( int &argc, char **argv );
     virtual ~TQDragApplication();

@@ -43,11 +43,11 @@ the <a href="qaxfactory.html#TQAXFACTORY_BEGIN">TQAXFACTORY_BEGIN</a>, <a href="
 
 <pre>    class TQAxWidget1 : public <a href="ntqwidget.html">TQWidget</a>
     {
-        <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+        <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
         Q_CLASSINFO("ClassID", "{1D9928BD-4453-4bdd-903D-E525ED17FDE5}")
         Q_CLASSINFO("InterfaceID", "{99F6860E-2C5A-42ec-87F2-43396F4BE389}")
         Q_CLASSINFO("EventsID", "{0A3E9F27-E4F1-45bb-9E47-63099BCCD0E3}")
-</pre>The class declaration includes the Q_OBJECT macro to activate TQt's <a href="metaobjects.html#meta-object">meta object</a> system, and sets COM identifiers for the class using the 
+</pre>The class declaration includes the TQ_OBJECT macro to activate TQt's <a href="metaobjects.html#meta-object">meta object</a> system, and sets COM identifiers for the class using the 
 Q_CLASSINFO macro.
 <pre>        Q_PROPERTY( TQColor fillColor READ fillColor WRITE setFillColor )
     public:
@@ -84,7 +84,7 @@ property using the Q_PROPERTY macro.
 
 <pre>    class TQAxWidget2 : public <a href="ntqwidget.html">TQWidget</a>
     {
-        Q_OBJECT
+        TQ_OBJECT
         Q_CLASSINFO("ClassID", "{58139D56-6BE9-4b17-937D-1B1EDEDD5B71}")
         Q_CLASSINFO("InterfaceID", "{B66280AB-08CC-4dcc-924F-58E6D7975B7D}")
         Q_CLASSINFO("EventsID", "{D72BACBA-03C4-4480-B4BB-DE4FE3AA14A0}")

@@ -19,7 +19,7 @@
 
 class FancyPopup : public TQLabel
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     FancyPopup( TQWidget* parent = 0, const char*  name=0);
     
@@ -37,7 +37,7 @@ private:
 
  class Frame : public TQFrame
  {
-     Q_OBJECT
+     TQ_OBJECT
  public:
      Frame( TQWidget *parent=0, const char*  name=0);
 

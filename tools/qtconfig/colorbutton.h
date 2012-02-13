@@ -39,7 +39,7 @@
 
 class ColorButton : public TQButton
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ColorButton(TQWidget *, const char * = 0);

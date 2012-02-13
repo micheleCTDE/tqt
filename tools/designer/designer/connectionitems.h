@@ -48,7 +48,7 @@ class ConnectionContainer;
 class ConnectionItem : public TQObject,
 		       public TQComboTableItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ConnectionItem( TQTable *table, FormWindow *fw );
@@ -83,7 +83,7 @@ private:
 
 class SenderItem : public ConnectionItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     SenderItem( TQTable *table, FormWindow *fw );
@@ -102,7 +102,7 @@ private slots:
 
 class ReceiverItem : public ConnectionItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ReceiverItem( TQTable *table, FormWindow *fw );
@@ -121,7 +121,7 @@ private slots:
 
 class SignalItem : public ConnectionItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     SignalItem( TQTable *table, FormWindow *fw );
@@ -138,7 +138,7 @@ signals:
 
 class SlotItem : public ConnectionItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     SlotItem( TQTable *table, FormWindow *fw );
@@ -166,7 +166,7 @@ private:
 
 class ConnectionContainer : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ConnectionContainer( TQObject *parent, SenderItem *i1, SignalItem *i2,

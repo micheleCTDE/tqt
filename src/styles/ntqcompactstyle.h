@@ -64,7 +64,7 @@ public:
 		      const TQColorGroup &cg, SFlags how = Style_Default, const TQStyleOption& = TQStyleOption::Default );
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQCompactStyle( const TQCompactStyle & );
     TQCompactStyle& operator=( const TQCompactStyle & );
 #endif

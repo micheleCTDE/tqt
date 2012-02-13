@@ -41,7 +41,7 @@ class ArrowButton;
 
 class ArgHintWidget : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ArgHintWidget( TQWidget *parent, const char*name );

@@ -52,7 +52,7 @@ class TQAccelPrivate;
 
 class Q_EXPORT TQAccel : public TQObject			// accelerator class
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQAccel( TQWidget *parent, const char *name=0 );
     TQAccel( TQWidget* watch, TQObject *parent, const char *name=0 );
@@ -98,7 +98,7 @@ private:
     TQAccelPrivate * d;
 
 private:
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQAccel( const TQAccel & );
     TQAccel &operator=( const TQAccel & );
 #endif

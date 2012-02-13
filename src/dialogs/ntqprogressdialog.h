@@ -55,7 +55,7 @@ class TQProgressDialogData;
 
 class Q_EXPORT TQProgressDialog : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( bool wasCancelled READ wasCancelled DESIGNABLE false STORED false ) // ### remove in 4.0
     Q_PROPERTY( bool wasCanceled READ wasCanceled )
     Q_PROPERTY( int totalSteps READ totalSteps WRITE setTotalSteps )
@@ -130,7 +130,7 @@ private:
     TQTimer	  *forceTimer;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQProgressDialog( const TQProgressDialog & );
     TQProgressDialog &operator=( const TQProgressDialog & );
 #endif

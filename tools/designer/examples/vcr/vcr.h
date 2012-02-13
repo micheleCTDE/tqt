@@ -4,7 +4,7 @@
 
 class Vcr : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     Vcr( TQWidget *parent = 0, const char *name = 0 );
     ~Vcr() {}

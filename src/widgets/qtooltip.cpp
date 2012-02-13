@@ -61,7 +61,7 @@ static inline TQRect entireWidget()
 
 class TQTipLabel : public TQLabel
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQTipLabel( TQWidget* parent, const TQString& text) : TQLabel( parent, "toolTipTip",
 	     WStyle_StaysOnTop | WStyle_Customize | WStyle_NoBorder | WStyle_Tool | WX11BypassWM )
@@ -84,7 +84,7 @@ public:
 
 class TQTipManager : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQTipManager();
    ~TQTipManager();
@@ -150,7 +150,7 @@ static void initTipManager()
 {
     if ( !tipManager ) {
 	tipManager = new TQTipManager;
-	Q_CHECK_PTR( tipManager );
+	TQ_CHECK_PTR( tipManager );
     }
 }
 
@@ -523,7 +523,7 @@ void TQTipManager::showTip()
 	label = new TQTipLabel( TQApplication::desktop()->screen( scr ), t->text);
 	if ( t->geometry != TQRect( -1, -1, -1, -1 ) )
 	    label->resize( t->geometry.size() );
-	Q_CHECK_PTR( label );
+	TQ_CHECK_PTR( label );
 	connect( label, SIGNAL(destroyed()), SLOT(labelDestroyed()) );
     }
     // the above deletion and creation of a TQTipLabel causes events to be sent. We had reports that the widget

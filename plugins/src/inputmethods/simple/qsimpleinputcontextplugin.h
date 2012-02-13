@@ -48,7 +48,7 @@
 
 class TQSimpleInputContextPlugin : public TQInputContextPlugin
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQSimpleInputContextPlugin();
     ~TQSimpleInputContextPlugin();

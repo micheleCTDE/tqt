@@ -19,7 +19,7 @@
 
 class UicManager : public TQVBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     UicManager();

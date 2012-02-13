@@ -71,7 +71,7 @@ public:
 
 class TQAlphaWidget: public TQWidget, private TQEffects
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQAlphaWidget( TQWidget* w, WFlags f = 0 );
 
@@ -338,7 +338,7 @@ void TQAlphaWidget::alphaBlend()
 
 class TQRollEffect : public TQWidget, private TQEffects
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQRollEffect( TQWidget* w, WFlags f, DirFlags orient );
 

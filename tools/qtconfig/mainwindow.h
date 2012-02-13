@@ -39,7 +39,7 @@
 
 class MainWindow : public MainWindowBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     MainWindow();

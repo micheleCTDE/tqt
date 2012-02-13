@@ -94,7 +94,7 @@ class TQPalette;
 
 class Q_EXPORT_STYLE_MOTIF TQMotifStyle : public TQCommonStyle
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQMotifStyle( bool useHighlightCols=FALSE );
     virtual ~TQMotifStyle();
@@ -161,7 +161,7 @@ private:
     bool highlightCols;
 
     // Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQMotifStyle( const TQMotifStyle &amp; );
     TQMotifStyle&amp; operator=( const TQMotifStyle &amp; );
 #endif

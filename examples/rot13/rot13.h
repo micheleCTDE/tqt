@@ -19,7 +19,7 @@
 class TQMultiLineEdit;
 
 class Rot13: public TQWidget {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     Rot13();
 

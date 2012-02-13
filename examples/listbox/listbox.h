@@ -20,7 +20,7 @@ class TQButtonGroup;
 
 class ListBoxDemo: public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ListBoxDemo();
     ~ListBoxDemo();

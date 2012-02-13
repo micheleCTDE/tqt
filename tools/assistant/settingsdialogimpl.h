@@ -42,7 +42,7 @@
 
 class SettingsDialog : public SettingsDialogBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     SettingsDialog( TQWidget *parent, const char* name = 0 );

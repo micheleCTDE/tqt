@@ -15,7 +15,7 @@
 
 class DigitalClock : public TQLCDNumber		// digital clock widget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     DigitalClock( TQWidget *parent=0, const char *name=0 );
 

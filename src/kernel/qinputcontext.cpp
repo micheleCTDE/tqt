@@ -793,7 +793,7 @@ TQString TQInputContext::language()
 }
 
 
-#if (QT_VERSION-0 >= 0x040000)
+#if (TQT_VERSION-0 >= 0x040000)
 /*!
     This is a preliminary interface for TQt4
  */

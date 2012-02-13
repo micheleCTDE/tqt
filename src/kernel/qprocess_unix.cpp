@@ -176,7 +176,7 @@ public:
  **********************************************************************/
 class TQProcessManager : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQProcessManager();

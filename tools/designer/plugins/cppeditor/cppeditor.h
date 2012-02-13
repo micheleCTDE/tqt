@@ -44,7 +44,7 @@ class CIndent;
 
 class  CppEditor : public Editor
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     CppEditor( const TQString &fn, TQWidget *parent, const char *name, DesignerInterface *i );

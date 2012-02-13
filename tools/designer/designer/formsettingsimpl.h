@@ -40,7 +40,7 @@ class FormWindow;
 
 class FormSettings : public FormSettingsBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     FormSettings( TQWidget *parent, FormWindow *fw );

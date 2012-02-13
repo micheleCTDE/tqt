@@ -41,7 +41,7 @@ class Project;
 
 class DatabaseConnectionsEditor : public DatabaseConnectionBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     DatabaseConnectionsEditor( Project *pro, TQWidget* parent = 0,

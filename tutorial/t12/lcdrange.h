@@ -15,7 +15,7 @@ class TQLabel;
 
 class LCDRange : public TQVBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     LCDRange( TQWidget *parent=0, const char *name=0 );
     LCDRange( const char *s, TQWidget *parent=0,

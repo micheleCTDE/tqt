@@ -47,7 +47,7 @@ class TQObjectList;
 
 class Q_EXPORT TQObjectCleanupHandler : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQObjectCleanupHandler();

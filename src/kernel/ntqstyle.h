@@ -123,7 +123,7 @@ class TQStyleHintReturn; // not defined yet
 
 class Q_EXPORT TQStyle: public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQStyle();
@@ -748,7 +748,7 @@ public:
 private:
     TQStylePrivate * d;
 
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQStyle( const TQStyle & );
     TQStyle& operator=( const TQStyle & );
 #endif

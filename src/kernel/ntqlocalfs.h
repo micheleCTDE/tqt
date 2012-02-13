@@ -50,7 +50,7 @@
 
 class Q_EXPORT TQLocalFs : public TQNetworkProtocol
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQLocalFs();

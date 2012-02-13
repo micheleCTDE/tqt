@@ -137,7 +137,7 @@ void I18nDemo::newSlot(int id)
 		   "portability across Windows 95/98/NT/2000, Mac OS X, Linux, Solaris, "
 		   "HP-UX and many other versions of Unix with X11.</p>"
 		   "<p>See <tt>http://www.trolltech.com/qt/</tt> for more "
-		   "information.</p>").arg(QT_VERSION_STR));
+		   "information.</p>").arg(TQT_VERSION_STR));
 
     qApp->removeTranslator(&wrapper->translator);
 

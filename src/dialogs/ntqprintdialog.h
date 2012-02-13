@@ -53,7 +53,7 @@ class TQListView;
 
 class Q_EXPORT TQPrintDialog : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQPrintDialog( TQPrinter *, TQWidget* parent=0, const char* name=0 );
     ~TQPrintDialog();
@@ -92,7 +92,7 @@ private:
     TQGroupBox * setupPrinterSettings();
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQPrintDialog( const TQPrintDialog & );
     TQPrintDialog &operator=( const TQPrintDialog & );
 #endif

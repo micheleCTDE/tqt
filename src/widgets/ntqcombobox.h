@@ -58,7 +58,7 @@ class TQWheelEvent;
 
 class Q_EXPORT TQComboBox : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( Policy )
     Q_PROPERTY( bool editable READ editable WRITE setEditable )
     Q_PROPERTY( int count READ count )
@@ -194,7 +194,7 @@ private:
     TQComboBoxData	*d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQComboBox( const TQComboBox & );
     TQComboBox &operator=( const TQComboBox & );
 #endif

@@ -38,7 +38,7 @@
 
 class WidgetAction : public TQAction
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     WidgetAction( const TQString &grp, TQObject* parent,

@@ -59,7 +59,7 @@ class TQSqlDatabase;
 
 class Q_EXPORT TQSqlResultShared : public TQObject, public TQShared
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQSqlResultShared( TQSqlResult* result );
     virtual ~TQSqlResultShared();

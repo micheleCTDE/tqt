@@ -47,7 +47,7 @@
 
 class TQNoneInputContextPlugin : public TQInputContextPlugin
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQNoneInputContextPlugin();
     ~TQNoneInputContextPlugin();

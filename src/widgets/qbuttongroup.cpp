@@ -196,7 +196,7 @@ TQButtonGroup::TQButtonGroup( int strips, Orientation orientation,
 void TQButtonGroup::init()
 {
     buttons = new TQButtonList;
-    Q_CHECK_PTR( buttons );
+    TQ_CHECK_PTR( buttons );
     buttons->setAutoDelete( TRUE );
     excl_grp = FALSE;
     radio_excl = TRUE;
@@ -255,7 +255,7 @@ int TQButtonGroup::insert( TQButton *button, int id )
 
     static int seq_no = -2;
     TQButtonItem *bi = new TQButtonItem;
-    Q_CHECK_PTR( bi );
+    TQ_CHECK_PTR( bi );
 
     if ( id < -1 )
 	bi->id = seq_no--;

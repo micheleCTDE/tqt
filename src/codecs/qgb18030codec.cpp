@@ -117,7 +117,7 @@
 
 #include "ntqgb18030codec.h"
 
-#if (QT_VERSION-0 >= 0x040000)
+#if (TQT_VERSION-0 >= 0x040000)
 #error "move obsolete header <ntqgbkcodec.h> into the src/compat directory"
 #endif
 

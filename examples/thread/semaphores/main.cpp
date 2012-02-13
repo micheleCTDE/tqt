@@ -141,7 +141,7 @@ void GreenThread::stop()
 
 class SemaphoreExample : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     SemaphoreExample();
     ~SemaphoreExample();

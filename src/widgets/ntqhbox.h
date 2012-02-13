@@ -50,7 +50,7 @@ class TQBoxLayout;
 
 class Q_EXPORT TQHBox : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQHBox( TQWidget* parent=0, const char* name=0, WFlags f=0 );
 
@@ -65,7 +65,7 @@ protected:
 private:
     TQBoxLayout *lay;
 
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQHBox( const TQHBox & );
     TQHBox &operator=( const TQHBox & );
 #endif

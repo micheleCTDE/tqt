@@ -21,7 +21,7 @@ class TQPopupMenu;
 
 class HelpWindow : public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     HelpWindow( const TQString& home_,  const TQString& path, TQWidget* parent = 0, const char *name=0 );
     ~HelpWindow();

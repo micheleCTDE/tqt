@@ -49,7 +49,7 @@ class TQSplashScreenPrivate;
 
 class Q_EXPORT TQSplashScreen : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQSplashScreen( const TQPixmap &pixmap = TQPixmap(), WFlags f = 0 );
     virtual ~TQSplashScreen();

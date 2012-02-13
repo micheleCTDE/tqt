@@ -18,7 +18,7 @@ class TQString;
 
 class ChartForm: public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     enum { MAX_ELEMENTS = 100 };
     enum { MAX_RECENTFILES = 9 }; // Must not exceed 9

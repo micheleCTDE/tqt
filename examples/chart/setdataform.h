@@ -13,7 +13,7 @@ class TQVBoxLayout;
 
 class SetDataForm: public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     SetDataForm( ElementVector *elements, int decimalPlaces,
 		 TQWidget *parent = 0, const char *name = "set data form",

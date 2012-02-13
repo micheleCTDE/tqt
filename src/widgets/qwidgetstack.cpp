@@ -67,7 +67,7 @@ public:
 };
 
 
-#if (QT_VERSION-0 >= 0x040000)
+#if (TQT_VERSION-0 >= 0x040000)
 #if defined(Q_CC_GNU)
 #warning "Remove TQWidgetStackEventFilter"
 #endif

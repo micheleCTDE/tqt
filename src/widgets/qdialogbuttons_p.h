@@ -51,7 +51,7 @@ struct TQDialogButtonsPrivate;
 class
 TQDialogButtons : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     enum Button { None=0, Accept=0x01, Reject=0x02, Help=0x04, Apply=0x08, All=0x10, Abort=0x20, Retry=0x40, Ignore=0x80 };
 #ifndef QT_NO_DIALOG

@@ -58,7 +58,7 @@ class TQTextCursor;
 
 class Q_EXPORT TQLineEdit : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( EchoMode )
     Q_PROPERTY( TQString text READ text WRITE setText )
     Q_PROPERTY( int maxLength READ maxLength WRITE setMaxLength )
@@ -220,7 +220,7 @@ private:
     TQLineEditPrivate * d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQLineEdit( const TQLineEdit & );
     TQLineEdit &operator=( const TQLineEdit & );
 #endif

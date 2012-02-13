@@ -41,7 +41,7 @@
 
 class SqlFormWizard : public SqlFormWizardBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     SqlFormWizard( TQUnknownInterface *aIface, TQWidget *w, TQWidget* parent = 0, DesignerFormWindow *fw = 0,

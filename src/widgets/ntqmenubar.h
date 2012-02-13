@@ -53,7 +53,7 @@ class TQPopupMenu;
 
 class Q_EXPORT TQMenuBar : public TQFrame, public TQMenuData
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( Separator )
     Q_PROPERTY( Separator separator READ separator WRITE setSeparator DESIGNABLE false )
     Q_PROPERTY( bool defaultUp READ isDefaultUp WRITE setDefaultUp )
@@ -193,7 +193,7 @@ private:
 
 private:	// Disabled copy constructor and operator=
 
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQMenuBar( const TQMenuBar & );
     TQMenuBar &operator=( const TQMenuBar & );
 #endif

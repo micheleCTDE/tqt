@@ -73,7 +73,7 @@ public:
 		 TQPtrListIterator<TQObject>::operator=( i ); }
 };
 
-#if (QT_VERSION-0 >= 0x040000)
+#if (TQT_VERSION-0 >= 0x040000)
 #if defined(Q_CC_GNU)
 #warning "remove the TQObjectListIt class"
 #warning "remove the typedef too, maybe"

@@ -197,13 +197,13 @@
     QTL\endlink. 
 
     Another way to find an element in the vector is by using the
-    std::find() or \link ntqtl.html#qFind qFind()\endlink algorithms.
+    std::find() or \link ntqtl.html#qFind tqFind()\endlink algorithms.
     For example:
 
     \code
     QValueVector<int> vec;
     ...
-    QValueVector<int>::const_iterator it = qFind( vec.begin(), vec.end(), 3 );
+    QValueVector<int>::const_iterator it = tqFind( vec.begin(), vec.end(), 3 );
     if ( it != vector.end() )
 	// 'it' points to the found element
     \endcode

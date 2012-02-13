@@ -8101,7 +8101,7 @@
 "QXtWidget::xtWidget" qxtwidget.html#xtWidget
 "QXtWidget::~QXtWidget" qxtwidget.html#~QXtWidget
 "Q_ASSERT" ntqapplication.html#Q_ASSERT
-"Q_CHECK_PTR" ntqapplication.html#Q_CHECK_PTR
+"TQ_CHECK_PTR" ntqapplication.html#TQ_CHECK_PTR
 "Qt" ntqt.html
 "Qt Commercial Editions" commercialeditions.html
 "Qt Demo" demo-example.html

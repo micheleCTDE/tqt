@@ -49,7 +49,7 @@
 
 class Q_EXPORT TQVGroupBox : public TQGroupBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQVGroupBox( TQWidget* parent=0, const char* name=0 );
     TQVGroupBox( const TQString &title, TQWidget* parent=0, const char* name=0 );
@@ -57,7 +57,7 @@ public:
     ~TQVGroupBox();
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQVGroupBox( const TQVGroupBox & );
     TQVGroupBox &operator=( const TQVGroupBox & );
 #endif

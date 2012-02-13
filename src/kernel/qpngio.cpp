@@ -1280,7 +1280,7 @@ int TQPNGFormat::user_chunk(png_structp png,
 	return 1;
     } else if ( 0==qstrcmp((char*)png->chunk_name, "gIFx")
 	    && length == 13 ) {
-	if ( qstrncmp((char*)data,"NETSCAPE2.0",11)==0 ) {
+	if ( tqstrncmp((char*)data,"NETSCAPE2.0",11)==0 ) {
 	    int looping = (data[0xC]<<8)|data[0xB];
 	    consumer->setLooping(looping);
 	    return 1;

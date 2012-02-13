@@ -16,7 +16,7 @@ class TQTextEdit;
 
 class ApplicationWindow: public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ApplicationWindow();

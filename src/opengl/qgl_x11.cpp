@@ -974,7 +974,7 @@ void TQGLContext::generateFontDisplayLists( const TQFont & fnt, int listBase )
 
 class TQGLOverlayWidget : public TQGLWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQGLOverlayWidget( const TQGLFormat& format, TQGLWidget* parent,
 		      const char* name=0, const TQGLWidget* shareWidget=0 );
@@ -988,7 +988,7 @@ private:
     TQGLWidget*		realWidget;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQGLOverlayWidget( const TQGLOverlayWidget& );
     TQGLOverlayWidget&	operator=( const TQGLOverlayWidget& );
 #endif

@@ -20,7 +20,7 @@ class CannonField;
 
 class GameBoard : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     GameBoard( TQWidget *parent=0, const char *name=0 );
 

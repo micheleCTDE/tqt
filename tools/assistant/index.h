@@ -63,7 +63,7 @@ TQDataStream &operator<<( TQDataStream &s, const Document &l );
 
 class Index : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     struct Entry {
 	Entry( int d ) { documents.append( Document( d, 1 ) ); }

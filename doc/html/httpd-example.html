@@ -63,7 +63,7 @@ sending the page, it closes the connection.
 // HttpDaemon is the the class that implements the simple HTTP server.
 class HttpDaemon : public <a href="ntqserversocket.html">TQServerSocket</a>
 {
-    <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+    <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
 public:
     HttpDaemon( <a href="ntqobject.html">TQObject</a>* parent=0 ) :
         <a href="ntqserversocket.html">TQServerSocket</a>(8080,1,parent)
@@ -126,7 +126,7 @@ private slots:
 // the actions of the server.
 class HttpInfo : public <a href="ntqvbox.html">TQVBox</a>
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     HttpInfo()
     {

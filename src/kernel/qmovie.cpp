@@ -130,7 +130,7 @@
 class TQMoviePrivate : public TQObject, public TQShared,
 		      private TQDataSink, private TQImageConsumer
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public: // for TQMovie
 

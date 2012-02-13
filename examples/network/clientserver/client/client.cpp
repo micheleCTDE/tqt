@@ -20,7 +20,7 @@
 
 class Client : public TQVBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     Client( const TQString &host, Q_UINT16 port )
     {

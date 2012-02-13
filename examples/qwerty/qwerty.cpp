@@ -34,7 +34,7 @@ Editor::Editor( TQWidget * parent , const char * name )
     m = new TQMenuBar( this, "menu" );
 
     TQPopupMenu * file = new TQPopupMenu();
-    Q_CHECK_PTR( file );
+    TQ_CHECK_PTR( file );
     m->insertItem( "&File", file );
 
     file->insertItem( "&New",   this, SLOT(newDoc()),   ALT+Key_N );
@@ -59,7 +59,7 @@ Editor::Editor( TQWidget * parent , const char * name )
     rebuildCodecList();
 
     TQPopupMenu * edit = new TQPopupMenu();
-    Q_CHECK_PTR( edit );
+    TQ_CHECK_PTR( edit );
     m->insertItem( "&Edit", edit );
 
     edit->insertItem( "To &Uppercase",   this, SLOT(toUpper()),   ALT+Key_U );

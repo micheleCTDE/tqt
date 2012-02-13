@@ -59,7 +59,7 @@ class TQPopupMenu;
 
 class Q_EXPORT TQMainWindow: public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( bool rightJustification READ rightJustification WRITE setRightJustification DESIGNABLE false )
     Q_PROPERTY( bool usesBigPixmaps READ usesBigPixmaps WRITE setUsesBigPixmaps )
     Q_PROPERTY( bool usesTextLabel READ usesTextLabel WRITE setUsesTextLabel )
@@ -202,7 +202,7 @@ private:
     friend class TQToolBar;
     friend class TQMainWindowLayout;
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQMainWindow( const TQMainWindow & );
     TQMainWindow& operator=( const TQMainWindow & );
 #endif

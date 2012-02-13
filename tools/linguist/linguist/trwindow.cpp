@@ -859,7 +859,7 @@ void TrWindow::manual()
 void TrWindow::about()
 {
     AboutDialog about( this, 0, TRUE );
-    about.versionLabel->setText( tr("Version %1").arg(QT_VERSION_STR) );
+    about.versionLabel->setText( tr("Version %1").arg(TQT_VERSION_STR) );
     about.exec();
 }
 
@@ -1847,8 +1847,8 @@ bool TrWindow::danger( const TQString& source, const TQString& translation,
 void TrWindow::readConfig()
 {
     TQString keybase( "/TQt Linguist/" +
-		     TQString::number( (QT_VERSION >> 16) & 0xff ) +
-		     "." + TQString::number( (QT_VERSION >> 8) & 0xff ) + "/" );
+		     TQString::number( (TQT_VERSION >> 16) & 0xff ) +
+		     "." + TQString::number( (TQT_VERSION >> 8) & 0xff ) + "/" );
     TQSettings config;
 
     config.insertSearchPath( TQSettings::Windows, "/Trolltech" );
@@ -1918,8 +1918,8 @@ void TrWindow::readConfig()
 void TrWindow::writeConfig()
 {
     TQString keybase( "/TQt Linguist/" +
-		     TQString::number( (QT_VERSION >> 16) & 0xff ) +
-		     "." + TQString::number( (QT_VERSION >> 8) & 0xff ) + "/" );
+		     TQString::number( (TQT_VERSION >> 16) & 0xff ) +
+		     "." + TQString::number( (TQT_VERSION >> 8) & 0xff ) + "/" );
     TQSettings config;
 
     config.insertSearchPath( TQSettings::Windows, "/Trolltech" );

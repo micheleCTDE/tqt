@@ -21,7 +21,7 @@ class TQPushButton;
 
 class Composer : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Composer( TQWidget *parent = 0 );

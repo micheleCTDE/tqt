@@ -20,7 +20,7 @@ class TQMultiLineEdit;
 
 class ImageTextEditor : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ImageTextEditor( TQImage& i, TQWidget *parent=0, const char *name=0, WFlags f=0 );
     ~ImageTextEditor();

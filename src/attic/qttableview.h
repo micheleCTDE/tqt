@@ -26,7 +26,7 @@ class TQCornerSquare;
 
 class TQtTableView : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     virtual void setBackgroundColor( const TQColor & );
     virtual void setPalette( const TQPalette & );
@@ -168,7 +168,7 @@ private:
     TQCornerSquare *cornerSquare;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQtTableView( const TQtTableView & );
     TQtTableView &operator=( const TQtTableView & );
 #endif

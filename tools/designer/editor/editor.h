@@ -44,7 +44,7 @@ class TQAccel;
 
 class Editor : public TQTextEdit
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     enum Selection {

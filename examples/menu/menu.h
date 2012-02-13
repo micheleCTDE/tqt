@@ -17,7 +17,7 @@
 
 class MenuExample : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     MenuExample( TQWidget *parent=0, const char *name=0 );
 

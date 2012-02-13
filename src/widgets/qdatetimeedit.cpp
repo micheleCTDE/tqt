@@ -380,7 +380,7 @@ private:
 
 class TQDateTimeEditor : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQDateTimeEditor( TQDateTimeEditBase * widget, TQWidget *parent,
 		       const char * name=0 );

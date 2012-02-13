@@ -52,7 +52,7 @@ class TQPopupMenu;
 
 class ActionDrag : public TQStoredDrag
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ActionDrag(const TQString &type, TQAction *action, TQWidget *source);
@@ -74,7 +74,7 @@ private:
 
 class TQDesignerActionGroup : public TQActionGroup
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQDesignerActionGroup( TQObject *parent )
@@ -109,7 +109,7 @@ private:
 
 class TQDesignerAction : public TQAction
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQDesignerAction( TQObject *parent )
@@ -145,7 +145,7 @@ private:
 
 class TQDesignerToolBarSeparator : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQDesignerToolBarSeparator( Orientation, TQToolBar *parent, const char* name=0 );
@@ -164,7 +164,7 @@ private:
 
 class TQSeparatorAction : public TQAction
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQSeparatorAction( TQObject *parent );
@@ -183,7 +183,7 @@ private:
 
 class TQDesignerToolBar : public TQToolBar
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQDesignerToolBar( TQMainWindow *mw );

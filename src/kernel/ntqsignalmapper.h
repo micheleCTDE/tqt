@@ -50,7 +50,7 @@ struct TQSignalMapperRec;
 
 
 class Q_EXPORT TQSignalMapper : public TQObject {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQSignalMapper( TQObject* parent, const char* name=0 );
     ~TQSignalMapper();

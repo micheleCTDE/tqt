@@ -253,7 +253,7 @@ TQFileInfo &TQFileInfo::operator=( const TQFileInfo &fi )
     } else {
 	if ( !fic ) {
 	    fic = new TQFileInfoCache;
-	    Q_CHECK_PTR( fic );
+	    TQ_CHECK_PTR( fic );
 	}
 	*fic = *fi.fic;
     }

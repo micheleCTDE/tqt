@@ -225,7 +225,7 @@ void TQCheckBox::drawButton( TQPainter *paint )
     int wx = 0, wy = 0;
     if ( use_pm ) {
 	pm = new TQPixmap( irect.size() );	// create new pixmap
-	Q_CHECK_PTR( pm );
+	TQ_CHECK_PTR( pm );
 	pm->fill( cg.background() );
 	TQPainter::redirect(this, pm);
 	pmpaint.begin(this);

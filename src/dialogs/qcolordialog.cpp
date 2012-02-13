@@ -73,7 +73,7 @@ struct TQWellArrayData;
 
 class TQWellArray : public TQGridView
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( int selectedColumn READ selectedColumn )
     Q_PROPERTY( int selectedRow READ selectedRow )
 
@@ -120,7 +120,7 @@ private:
     TQWellArrayData *d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQWellArray( const TQWellArray & );
     TQWellArray& operator=( const TQWellArray & );
 #endif
@@ -632,7 +632,7 @@ void TQColorWell::mouseReleaseEvent( TQMouseEvent *e )
 
 class TQColorPicker : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQColorPicker(TQWidget* parent=0, const char* name=0);
     ~TQColorPicker();
@@ -666,7 +666,7 @@ static int pHeight = 200;
 
 class TQColorLuminancePicker : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQColorLuminancePicker(TQWidget* parent=0, const char* name=0);
     ~TQColorLuminancePicker();
@@ -928,7 +928,7 @@ public:
 
 class TQColorShower : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQColorShower( TQWidget *parent, const char *name=0 );
 
@@ -968,7 +968,7 @@ private:
 
 class TQColorShowLabel : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQColorShowLabel( TQWidget *parent ) : TQFrame( parent, "qt_colorshow_lbl" ) {
@@ -1229,7 +1229,7 @@ void TQColorShower::setHsv( int h, int s, int v )
 
 class TQColorDialogPrivate : public TQObject
 {
-Q_OBJECT
+TQ_OBJECT
 public:
     TQColorDialogPrivate( TQColorDialog *p );
     TQRgb currentColor() const { return cs->currentColor(); }
@@ -1539,7 +1539,7 @@ TQRgb TQColorDialog::getRgba( TQRgb initial, bool *ok,
     int allocContext = TQColor::enterAllocContext();
     TQColorDialog *dlg = new TQColorDialog( parent, name, TRUE );  //modal
 
-    Q_CHECK_PTR( dlg );
+    TQ_CHECK_PTR( dlg );
 #ifndef QT_NO_WIDGET_TOPEXTRA
     dlg->setCaption( TQColorDialog::tr( "Select color" ) );
 #endif

@@ -59,7 +59,7 @@ class TQMutex;
 
 class Q_EXPORT TQEventLoop : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQEventLoop( TQObject *parent = 0, const char *name = 0 );

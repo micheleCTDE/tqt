@@ -42,7 +42,7 @@ class Config;
 
 class TQVFb: public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQVFb( int display_id, int w, int h, int d, const TQString &skin, TQWidget *parent = 0,
 		const char *name = 0, uint wflags = 0 );

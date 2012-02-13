@@ -18,7 +18,7 @@ private:
 
 class IconView : public TQIconView
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     IconView( TQWidget* parent = 0, const char* name = 0 );

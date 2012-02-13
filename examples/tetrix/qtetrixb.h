@@ -17,7 +17,7 @@ class TQTimer;
 
 class TQTetrixBoard : public TQFrame, public GenericTetrix
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQTetrixBoard( TQWidget *parent=0, const char *name=0 );
 

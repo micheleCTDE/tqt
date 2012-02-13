@@ -40,7 +40,7 @@ class FormWindow;
 
 class PaletteEditor : public PaletteEditorBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PaletteEditor( FormWindow *fw, TQWidget * parent=0, const char * name=0, bool modal=FALSE, WFlags f=0 );

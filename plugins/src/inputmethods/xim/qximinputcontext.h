@@ -70,7 +70,7 @@ class TQString;
 
 class TQXIMInputContext : public TQInputContext
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
 #ifdef Q_WS_X11
     TQXIMInputContext();

@@ -68,7 +68,7 @@ private:
 
 class OutputWindow : public TQTabWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     OutputWindow( TQWidget *parent );

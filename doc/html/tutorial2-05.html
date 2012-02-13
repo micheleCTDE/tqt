@@ -42,7 +42,7 @@ conventional document-centric style.
 
 <pre>    class ChartForm: public <a href="ntqmainwindow.html">TQMainWindow</a>
     {
-        <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+        <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
     public:
         enum { MAX_ELEMENTS = 100 };
         enum { MAX_RECENTFILES = 9 }; // Must not exceed 9
@@ -110,7 +110,7 @@ conventional document-centric style.
     };
 </pre>
 <p> We create a <tt>ChartForm</tt> subclass of <a href="ntqmainwindow.html">TQMainWindow</a>. Our subclass uses
-the <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a> macro to support TQt's <a href="signalsandslots.html">signals and slots</a> mechanism. 
+the <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a> macro to support TQt's <a href="signalsandslots.html">signals and slots</a> mechanism. 
 <p> The public interface is very small; the type of chart being displayed
 can be retrieved, the chart can be marked 'changed' (so that the user
 will be prompted to save on exit), and the chart can be asked to draw

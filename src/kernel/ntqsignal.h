@@ -49,7 +49,7 @@
 
 class Q_EXPORT TQSignal : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQSignal( TQObject *parent=0, const char *name=0 );
@@ -84,7 +84,7 @@ private:
     TQVariant val;
 #endif
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQSignal( const TQSignal & );
     TQSignal &operator=( const TQSignal & );
 #endif

@@ -14,7 +14,7 @@ class TQPushButton;
 
 class QT_WIDGET_PLUGIN_EXPORT FileChooser : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
     Q_ENUMS( Mode )
     Q_PROPERTY( Mode mode READ mode WRITE setMode )

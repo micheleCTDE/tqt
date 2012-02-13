@@ -106,7 +106,7 @@ public:
 private:
     TQMutexPrivate * d;
 
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQMutex( const TQMutex &amp; );
     TQMutex &amp;operator=( const TQMutex &amp; );
 #endif
@@ -123,7 +123,7 @@ public:
 private:
     TQMutex *mtx;
 
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQMutexLocker( const TQMutexLocker &amp; );
     TQMutexLocker &amp;operator=( const TQMutexLocker &amp; );
 #endif

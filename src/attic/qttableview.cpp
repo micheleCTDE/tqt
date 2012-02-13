@@ -1072,7 +1072,7 @@ void TQtTableView::coverCornerSquare( bool enable )
     coveringCornerSquare = enable;
     if ( !cornerSquare && enable ) {
 	cornerSquare = new TQCornerSquare( this );
-	Q_CHECK_PTR( cornerSquare );
+	TQ_CHECK_PTR( cornerSquare );
 	cornerSquare->setGeometry( maxViewX() + frameWidth() + 1,
 				   maxViewY() + frameWidth() + 1,
                                    VSBEXT,
@@ -1442,7 +1442,7 @@ TQScrollBar *TQtTableView::verticalScrollBar() const
 	sb->setCursor( arrowCursor );
 #endif
         sb->resize( sb->sizeHint() ); // height is irrelevant
-	Q_CHECK_PTR(sb);
+	TQ_CHECK_PTR(sb);
 	sb->setTracking( FALSE );
 	sb->setFocusPolicy( NoFocus );
 	connect( sb, SIGNAL(valueChanged(int)),
@@ -1474,7 +1474,7 @@ TQScrollBar *TQtTableView::horizontalScrollBar() const
 #endif
 	sb->resize( sb->sizeHint() ); // width is irrelevant
 	sb->setFocusPolicy( NoFocus );
-	Q_CHECK_PTR(sb);
+	TQ_CHECK_PTR(sb);
 	sb->setTracking( FALSE );
 	connect( sb, SIGNAL(valueChanged(int)),
 		 SLOT(horSbValue(int)));

@@ -86,7 +86,7 @@ declaration:
 #include <ntqwindowsstyle.h>
 
 class CustomStyle : public QWindowsStyle {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     CustomStyle();
     ~CustomStyle();

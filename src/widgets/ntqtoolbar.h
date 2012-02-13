@@ -54,7 +54,7 @@ class TQToolBarPrivate;
 
 class Q_EXPORT TQToolBar: public TQDockWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( TQString label READ label WRITE setLabel )
 
 public:
@@ -106,7 +106,7 @@ private:
     friend class TQMainWindow;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQToolBar( const TQToolBar & );
     TQToolBar& operator=( const TQToolBar & );
 #endif

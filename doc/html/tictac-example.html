@@ -67,7 +67,7 @@ class TQLabel;
 
 class TicTacButton : public <a href="ntqpushbutton.html">TQPushButton</a>
 {
-    <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+    <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
 public:
     TicTacButton( <a href="ntqwidget.html">TQWidget</a> *parent );
     enum Type { Blank, Circle, Cross };
@@ -98,7 +98,7 @@ typedef TQMemArray&lt;int&gt;          TicTacArray;
 
 class TicTacGameBoard : public <a href="ntqwidget.html">TQWidget</a>
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TicTacGameBoard( int n, TQWidget *parent=0, const char *name=0 );
    ~TicTacGameBoard();
@@ -131,7 +131,7 @@ private:
 
 class TicTacToe : public <a href="ntqwidget.html">TQWidget</a>
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TicTacToe( int boardSize=3, TQWidget *parent=0, const char *name=0 );
 private slots:

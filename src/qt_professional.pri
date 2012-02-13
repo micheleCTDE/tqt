@@ -12,7 +12,7 @@
 	}
 	INCLUDEPATH += $$QT_SOURCE_TREE/src/xml
 	include( $$QT_SOURCE_TREE/src/xml/qt_xml.pri )
-	DEFINES     *= QT_MODULE_XML 
+	DEFINES     *= TQT_MODULE_XML 
 }
 
 !network:contains( DEFINES, QT_INTERNAL_NETWORK) {
@@ -28,7 +28,7 @@
 	mac:INCLUDEPATH += $$QT_SOURCE_TREE/src/3rdparty/dlcompat
 	INCLUDEPATH += $$QT_SOURCE_TREE/src/network
 	include( $$QT_SOURCE_TREE/src/network/qt_network.pri )
-	DEFINES     *= QT_MODULE_NETWORK
+	DEFINES     *= TQT_MODULE_NETWORK
 }
 
 !workspace:contains( DEFINES, QT_INTERNAL_WORKSPACE ) {
@@ -43,7 +43,7 @@
 	}
 	INCLUDEPATH += $$QT_SOURCE_TREE/src/workspace
 	include( $$QT_SOURCE_TREE/src/workspace/qt_workspace.pri )
-	DEFINES     *= QT_MODULE_WORKSPACE
+	DEFINES     *= TQT_MODULE_WORKSPACE
 }
 
 !iconview:contains( DEFINES, QT_INTERNAL_ICONVIEW ) {
@@ -58,7 +58,7 @@
 	}
 	INCLUDEPATH += $$QT_SOURCE_TREE/src/iconview
 	include( $$QT_SOURCE_TREE/src/iconview/qt_iconview.pri )
-	DEFINES     *= QT_MODULE_ICONVIEW
+	DEFINES     *= TQT_MODULE_ICONVIEW
 }
 
 !canvas:contains( DEFINES, QT_INTERNAL_CANVAS ) {
@@ -73,7 +73,7 @@
 	}
 	INCLUDEPATH += $$QT_SOURCE_TREE/src/canvas
 	include( $$QT_SOURCE_TREE/src/canvas/qt_canvas.pri )
-	DEFINES     *= QT_MODULE_CANVAS
+	DEFINES     *= TQT_MODULE_CANVAS
 }
 
 !table:contains( DEFINES, QT_INTERNAL_TABLE ) {
@@ -88,7 +88,7 @@
 	}
 	INCLUDEPATH += $$QT_SOURCE_TREE/src/table
 	include( $$QT_SOURCE_TREE/src/table/qt_table.pri )
-	DEFINES     *= QT_MODULE_TABLE
+	DEFINES     *= TQT_MODULE_TABLE
 }
 
 contains(QT_PRODUCT,qt-professional) {

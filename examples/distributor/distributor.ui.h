@@ -121,7 +121,7 @@ static char *find_pattern( char *h, const char *n, ulong hlen )
 
 	if ( nlen > hlen )
 	    return 0;
-    } while ( qstrncmp( h, n, nlen ) != 0 );
+    } while ( tqstrncmp( h, n, nlen ) != 0 );
     return h + nlen;
 }
 

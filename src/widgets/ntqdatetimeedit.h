@@ -51,7 +51,7 @@
 
 class Q_EXPORT TQDateTimeEditBase : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQDateTimeEditBase( TQWidget* parent=0, const char* name=0 )
 	: TQWidget( parent, name ) {}
@@ -66,7 +66,7 @@ public slots:
     virtual void stepDown() = 0;
 
 private:
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQDateTimeEditBase( const TQDateTimeEditBase & );
     TQDateTimeEditBase &operator=( const TQDateTimeEditBase & );
 #endif
@@ -76,7 +76,7 @@ class TQDateEditPrivate;
 
 class Q_EXPORT TQDateEdit : public TQDateTimeEditBase
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( Order )
     Q_PROPERTY( Order order READ order WRITE setOrder )
     Q_PROPERTY( TQDate date READ date WRITE setDate )
@@ -146,7 +146,7 @@ private:
     TQString sectionText( int sec ) const;
     TQDateEditPrivate* d;
 
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQDateEdit( const TQDateEdit & );
     TQDateEdit &operator=( const TQDateEdit & );
 #endif
@@ -156,7 +156,7 @@ class TQTimeEditPrivate;
 
 class Q_EXPORT TQTimeEdit : public TQDateTimeEditBase
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_SETS( Display )
     Q_PROPERTY( TQTime time READ time WRITE setTime )
     Q_PROPERTY( bool autoAdvance READ autoAdvance WRITE setAutoAdvance )
@@ -229,7 +229,7 @@ private:
     TQString sectionText( int sec );
     TQTimeEditPrivate* d;
 
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQTimeEdit( const TQTimeEdit & );
     TQTimeEdit &operator=( const TQTimeEdit & );
 #endif
@@ -240,7 +240,7 @@ class TQDateTimeEditPrivate;
 
 class Q_EXPORT TQDateTimeEdit : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( TQDateTime dateTime READ dateTime WRITE setDateTime )
 
 public:
@@ -283,7 +283,7 @@ private:
     TQTimeEdit* te;
     TQDateTimeEditPrivate* d;
 
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQDateTimeEdit( const TQDateTimeEdit & );
     TQDateTimeEdit &operator=( const TQDateTimeEdit & );
 #endif

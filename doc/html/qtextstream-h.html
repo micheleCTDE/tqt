@@ -226,7 +226,7 @@ private:
     TQTextStream &amp;writeBlock( const TQChar* p, uint len );
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQTextStream( const TQTextStream &amp; );
     TQTextStream &amp;operator=( const TQTextStream &amp; );
 #endif
@@ -244,7 +244,7 @@ public:
 	TQTextStream(f,IO_ReadOnly) { }
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQTextIStream( const TQTextIStream &amp; );
     TQTextIStream &amp;operator=( const TQTextIStream &amp; );
 #endif
@@ -260,7 +260,7 @@ public:
 	TQTextStream(f,IO_WriteOnly) { }
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQTextOStream( const TQTextOStream &amp; );
     TQTextOStream &amp;operator=( const TQTextOStream &amp; );
 #endif

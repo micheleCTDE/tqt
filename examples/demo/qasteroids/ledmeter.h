@@ -13,7 +13,7 @@
 
 class KALedMeter : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     KALedMeter( TQWidget *parent );
 

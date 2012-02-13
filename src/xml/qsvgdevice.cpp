@@ -1165,7 +1165,7 @@ int TQSvgDevice::lenToInt( const TQDomNamedNodeMap &map, const TQString &attr,
 	bool ok;
 	double dbl = parseLen( map.namedItem( attr ).nodeValue(), &ok );
 	if ( ok )
-	    return qRound( dbl );
+	    return tqRound( dbl );
     }
     return def;
 }

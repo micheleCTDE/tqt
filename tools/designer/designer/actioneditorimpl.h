@@ -42,7 +42,7 @@ class ActionItem;
 
 class ActionEditor : public ActionEditorBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ActionEditor( TQWidget* parent = 0, const char* name = 0, WFlags fl = 0 );

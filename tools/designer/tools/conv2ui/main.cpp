@@ -149,7 +149,7 @@ void printHelpMessage( TQStringList & formats )
 
 void printVersion()
 {
-    printf( "TQt user interface file converter for TQt version %s\n", QT_VERSION_STR );
+    printf( "TQt user interface file converter for TQt version %s\n", TQT_VERSION_STR );
 }
 
 int main( int argc, char ** argv )

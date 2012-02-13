@@ -56,7 +56,7 @@
 
 class Q_EXPORT_STYLE_WINDOWS TQWindowsStyle : public TQCommonStyle
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQWindowsStyle();
     ~TQWindowsStyle();
@@ -124,7 +124,7 @@ private:
     Private *d;
 
     // Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQWindowsStyle( const TQWindowsStyle & );
     TQWindowsStyle& operator=( const TQWindowsStyle & );
 #endif

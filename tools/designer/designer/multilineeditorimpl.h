@@ -45,7 +45,7 @@ class TQTextDocument;
 
 class TextEdit : public TQTextEdit
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TextEdit( TQWidget *parent = 0, const char *name = 0 );
@@ -56,7 +56,7 @@ public:
 
 class ToolBarItem : public TQAction
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ToolBarItem( TQWidget *parent, TQWidget *toolBar,
@@ -75,7 +75,7 @@ private:
 
 class MultiLineEditor : public MultiLineEditorBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     MultiLineEditor( bool call_static, bool richtextMode, TQWidget *parent, TQWidget *editWidget,

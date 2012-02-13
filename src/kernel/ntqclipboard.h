@@ -52,7 +52,7 @@ class TQMimeSource;
 
 class Q_EXPORT TQClipboard : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 private:
     TQClipboard( TQObject *parent=0, const char *name=0 );
     ~TQClipboard();
@@ -123,7 +123,7 @@ private:
 #endif
 
     // Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQClipboard( const TQClipboard & );
     TQClipboard &operator=( const TQClipboard & );
 #endif

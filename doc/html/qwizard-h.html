@@ -89,7 +89,7 @@ class TQWizardPrivate;
 
 class Q_EXPORT TQWizard : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( TQFont titleFont READ titleFont WRITE setTitleFont )
 
 public:
@@ -167,7 +167,7 @@ private:
     TQWizardPrivate *d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQWizard( const TQWizard &amp; );
     TQWizard&amp; operator=( const TQWizard &amp; );
 #endif

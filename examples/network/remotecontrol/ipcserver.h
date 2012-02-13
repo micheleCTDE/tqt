@@ -5,7 +5,7 @@
 
 class IpcServer : public TQServerSocket
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     IpcServer( Q_UINT16 port, TQObject *parent );

@@ -100,7 +100,7 @@ public:
 
 class TQToolBarSeparator : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQToolBarSeparator( Orientation, TQToolBar *parent, const char* name=0 );
 
@@ -118,7 +118,7 @@ private:
 
 class TQToolBarExtensionWidget : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQToolBarExtensionWidget( TQWidget *w );

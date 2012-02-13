@@ -56,7 +56,7 @@ class TQWidgetStack;
 
 class Q_EXPORT TQTabWidget : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( TabPosition )
     Q_ENUMS( TabShape )
     Q_PROPERTY( TabPosition tabPosition READ tabPosition WRITE setTabPosition )
@@ -151,7 +151,7 @@ private:
     friend class TQTabDialog;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQTabWidget( const TQTabWidget & );
     TQTabWidget& operator=( const TQTabWidget & );
 #endif

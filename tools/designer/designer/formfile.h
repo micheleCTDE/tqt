@@ -44,7 +44,7 @@ class SourceEditor;
 
 class FormFile : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
     friend class SourceEditor;
 
 public:

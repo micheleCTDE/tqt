@@ -88,7 +88,7 @@ functions in use:
 <p> <pre>
     class MyClass : public <a href="ntqobject.html">TQObject</a>
     {
-        <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+        <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
     public:
         MyClass( <a href="ntqobject.html">TQObject</a> * parent=0, const char * name=0 );
         ~MyClass();
@@ -132,7 +132,7 @@ final class declaration including the property related declarations:
 <p> <pre>
     class MyClass : public <a href="ntqobject.html">TQObject</a>
     {
-        Q_OBJECT
+        TQ_OBJECT
         Q_PROPERTY( Priority priority READ priority WRITE setPriority )
         Q_ENUMS( Priority )
     public:

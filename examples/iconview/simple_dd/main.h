@@ -20,7 +20,7 @@ class TQDragDropEvent;
 
 class DDListBox : public TQListBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     DDListBox( TQWidget * parent = 0, const char * name = 0, WFlags f = 0 );
     // Low-level drag and drop
@@ -48,7 +48,7 @@ public:
 
 class DDIconView : public TQIconView
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     DDIconView( TQWidget * parent = 0, const char * name = 0, WFlags f = 0 ) :
 	TQIconView( parent, name, f ) {}

@@ -46,7 +46,7 @@
 #endif // QT_H
 #ifndef QT_NO_DIALOG
 #if 0
-Q_OBJECT
+TQ_OBJECT
 #endif
 
 class TQPushButton;
@@ -55,7 +55,7 @@ class TQDialogPrivate;
 class Q_EXPORT TQDialog : public TQWidget
 {
 friend class TQPushButton;
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( bool sizeGripEnabled READ isSizeGripEnabled WRITE setSizeGripEnabled )
     Q_PROPERTY( bool modal READ isModal WRITE setModal )
 
@@ -131,7 +131,7 @@ private:
     TQDialogPrivate* d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQDialog( const TQDialog & );
     TQDialog &operator=( const TQDialog & );
 #endif

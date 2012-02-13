@@ -56,7 +56,7 @@
 
 class Q_EXPORT_STYLE_CDE TQCDEStyle : public TQMotifStyle
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
 
     TQCDEStyle( bool useHighlightCols = FALSE );

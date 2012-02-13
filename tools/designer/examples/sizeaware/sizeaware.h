@@ -4,7 +4,7 @@
 
 class SizeAware : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( TQString company READ company WRITE setCompany )
     Q_PROPERTY( TQString settingsFile READ settingsFile WRITE setSettingsFile )
 public:

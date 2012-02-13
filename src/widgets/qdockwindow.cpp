@@ -72,7 +72,7 @@ class TQDockWindowPrivate
 
 class TQDockWindowResizeHandle : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQDockWindowResizeHandle( TQt::Orientation o, TQWidget *parent, TQDockWindow *w, const char* /*name*/=0 );
@@ -307,7 +307,7 @@ static TQPoint realWidgetPos( TQDockWindow *w )
 
 class TQDockWindowHandle : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( TQString caption READ caption )
     friend class TQDockWindow;
     friend class TQDockWindowTitleBar;
@@ -357,7 +357,7 @@ private:
 
 class TQDockWindowTitleBar : public TQTitleBar
 {
-    Q_OBJECT
+    TQ_OBJECT
     friend class TQDockWindow;
     friend class TQDockWindowHandle;
 

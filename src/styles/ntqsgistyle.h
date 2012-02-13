@@ -59,7 +59,7 @@ class TQSGIStylePrivate;
 
 class Q_EXPORT_STYLE_SGI TQSGIStyle: public TQMotifStyle
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQSGIStyle( bool useHighlightCols = FALSE );
     virtual ~TQSGIStyle();
@@ -121,7 +121,7 @@ private:
     TQSGIStylePrivate *d;
 
     uint isApplicationStyle :1;
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQSGIStyle( const TQSGIStyle & );
     TQSGIStyle& operator=( const TQSGIStyle & );
 #endif

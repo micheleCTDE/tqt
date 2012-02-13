@@ -502,7 +502,7 @@ void TQPopupMenu::popup( const TQPoint &pos, int indexAtPoint )
 	return;
 #endif
 
-#if (QT_VERSION-0 >= 0x040000)
+#if (TQT_VERSION-0 >= 0x040000)
 #error "Fix this now"
     // #### should move to TQWidget - anything might need this functionality,
     // #### since anything can have WType_Popup window flag.

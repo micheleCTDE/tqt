@@ -63,7 +63,7 @@ class TQWidget;
 
 class Q_EXPORT TQWidgetPlugin : public TQGPlugin
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQWidgetPlugin();
     ~TQWidgetPlugin();

@@ -17,7 +17,7 @@ class TQVBoxLayout;
 
 class OptionsForm : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     OptionsForm( TQWidget* parent = 0, const char* name = "options form",
 		 bool modal = FALSE, WFlags f = 0 );

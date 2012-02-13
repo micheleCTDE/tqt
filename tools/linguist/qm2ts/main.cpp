@@ -64,7 +64,7 @@ int main( int argc, char **argv )
 	    verbose = TRUE;
 	    continue;
 	} else if ( qstrcmp(argv[i], "-version") == 0 ) {
-	    fprintf( stderr, "qm2ts version %s\n", QT_VERSION_STR );
+	    fprintf( stderr, "qm2ts version %s\n", TQT_VERSION_STR );
 	    return 0;
 	}
 

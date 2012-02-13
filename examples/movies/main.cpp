@@ -18,7 +18,7 @@
 
 
 class MovieScreen : public TQFrame {
-    Q_OBJECT
+    TQ_OBJECT
     TQMovie movie;
     TQString filename;
     TQSize sh;
@@ -218,7 +218,7 @@ public:
 // A TQFileDialog that chooses movies.
 //
 class MovieStarter: public TQFileDialog {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     MovieStarter(const char *dir);
 

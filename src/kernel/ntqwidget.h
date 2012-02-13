@@ -66,7 +66,7 @@ class TQStyle;
 
 class Q_EXPORT TQWidget : public TQObject, public TQPaintDevice
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( BackgroundMode FocusPolicy BackgroundOrigin )
     Q_PROPERTY( bool isTopLevel READ isTopLevel )
     Q_PROPERTY( bool isDialog READ isDialog )
@@ -746,7 +746,7 @@ private:
     friend class TQLayout;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQWidget( const TQWidget & );
     TQWidget &operator=( const TQWidget & );
 #endif

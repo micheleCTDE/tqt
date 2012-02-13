@@ -120,7 +120,7 @@ int main( int argc, char **argv )
 	    verbose = TRUE;
 	    continue;
 	} else if ( qstrcmp(argv[i], "-version") == 0 ) {
-	    fprintf( stderr, "lrelease version %s\n", QT_VERSION_STR );
+	    fprintf( stderr, "lrelease version %s\n", TQT_VERSION_STR );
 	    return 0;
 	} else if ( qstrcmp(argv[i], "-qm") == 0 ) {
 	    if ( i == argc - 1 ) {

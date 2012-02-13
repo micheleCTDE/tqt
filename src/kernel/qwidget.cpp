@@ -1019,7 +1019,7 @@ int TQWidget::maxInstances = 0;     // Maximum number of widget instances
 void TQWidget::createMapper()
 {
     mapper = new TQWidgetMapper;
-    Q_CHECK_PTR( mapper );
+    TQ_CHECK_PTR( mapper );
 }
 
 /*!
@@ -1048,7 +1048,7 @@ void TQWidget::destroyMapper()
 static TQWidgetList *wListInternal( TQWidgetMapper *mapper, bool onlyTopLevel )
 {
     TQWidgetList *list = new TQWidgetList;
-    Q_CHECK_PTR( list );
+    TQ_CHECK_PTR( list );
     if ( mapper ) {
 	TQWidget *w;
 	TQWidgetIntDictIt it( *((TQWidgetIntDict*)mapper) );
@@ -1167,7 +1167,7 @@ void TQWidget::createExtra()
 {
     if ( !extra ) {				// if not exists
 	extra = new TQWExtra;
-	Q_CHECK_PTR( extra );
+	TQ_CHECK_PTR( extra );
 	extra->minw = extra->minh = 0;
 	extra->maxw = extra->maxh = TQWIDGETSIZE_MAX;
 	extra->bg_pix = 0;

@@ -17,7 +17,7 @@ public:
 
 
 class FigureEditor : public TQCanvasView {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     FigureEditor(TQCanvas&, TQWidget* parent=0, const char* name=0, WFlags f=0);
@@ -36,7 +36,7 @@ private:
 };
 
 class Main : public TQMainWindow {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Main(TQCanvas&, TQWidget* parent=0, const char* name=0, WFlags f=0);

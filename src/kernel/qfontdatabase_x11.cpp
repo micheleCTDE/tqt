@@ -618,7 +618,7 @@ bool qt_fillFontDef( const TQCString &xlfd, TQFontDef *fd, int screen )
 	fd->family +=
 	    TQString::fromLatin1(" [") + foundry + TQString::fromLatin1("]");
 
-    if ( qstrlen( tokens[AddStyle] ) > 0 )
+    if ( tqstrlen( tokens[AddStyle] ) > 0 )
 	fd->addStyle = TQString::fromLatin1(tokens[AddStyle]);
     else
 	fd->addStyle = TQString::null;
@@ -638,10 +638,10 @@ bool qt_fillFontDef( const TQCString &xlfd, TQFontDef *fd, int screen )
     if ( r && fd->pixelSize && TQPaintDevice::x11AppDpiY( screen ) &&
 	 r != TQPaintDevice::x11AppDpiY( screen ) ) {
 	// calculate actual pointsize for display DPI
-	fd->pointSize = qRound(qt_pointSize(fd->pixelSize, 0, screen) * 10.);
+	fd->pointSize = tqRound(qt_pointSize(fd->pixelSize, 0, screen) * 10.);
     } else if ( fd->pixelSize == 0 && fd->pointSize ) {
 	// calculate pixel size from pointsize/dpi
-	fd->pixelSize = qRound(qt_pixelSize(fd->pointSize / 10., 0, screen));
+	fd->pixelSize = tqRound(qt_pixelSize(fd->pointSize / 10., 0, screen));
     }
 
     return TRUE;
@@ -1977,7 +1977,7 @@ static TQFontEngine *loadFontConfigFont(const TQFontPrivate *fp, const TQFontDef
 
             double px;
             if (XftPatternGetDouble(xft->pattern(), XFT_PIXEL_SIZE, 0, &px) == XftResultMatch)
-                xft->fontDef.pixelSize = qRound(px);
+                xft->fontDef.pixelSize = tqRound(px);
 
             int weight = XFT_WEIGHT_MEDIUM;
             XftPatternGetInteger(xft->pattern(), XFT_WEIGHT, 0, &weight);

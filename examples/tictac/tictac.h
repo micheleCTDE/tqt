@@ -24,7 +24,7 @@ class TQLabel;
 
 class TicTacButton : public TQPushButton
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TicTacButton( TQWidget *parent );
     enum Type { Blank, Circle, Cross };
@@ -55,7 +55,7 @@ typedef TQMemArray<int>		TicTacArray;
 
 class TicTacGameBoard : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TicTacGameBoard( int n, TQWidget *parent=0, const char *name=0 );
    ~TicTacGameBoard();
@@ -88,7 +88,7 @@ private:
 
 class TicTacToe : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TicTacToe( int boardSize=3, TQWidget *parent=0, const char *name=0 );
 private slots:

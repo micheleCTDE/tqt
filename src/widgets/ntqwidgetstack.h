@@ -55,7 +55,7 @@ class TQWidgetStackPrivate;
 
 class Q_EXPORT TQWidgetStack: public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQWidgetStack( TQWidget* parent=0, const char* name=0 );
     TQWidgetStack( TQWidget* parent, const char* name, WFlags f);
@@ -101,7 +101,7 @@ private:
     TQWidget * invisible;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQWidgetStack( const TQWidgetStack & );
     TQWidgetStack& operator=( const TQWidgetStack & );
 #endif

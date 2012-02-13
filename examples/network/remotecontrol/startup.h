@@ -9,7 +9,7 @@ class MainDialog;
 
 class StartUp : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     StartUp();

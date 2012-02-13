@@ -98,7 +98,7 @@ class TQDockAreaPrivate;
 
 class Q_EXPORT TQDockAreaLayout : public TQLayout
 {
-    Q_OBJECT
+    TQ_OBJECT
     friend class TQDockArea;
 
 public:
@@ -133,7 +133,7 @@ private:
     TQWidget *parentWidget;
     TQValueList&lt;TQRect&gt; lines;
     TQPtrList&lt;TQDockWindow&gt; ls;
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQDockAreaLayout( const TQDockAreaLayout &amp; );
     TQDockAreaLayout &amp;operator=( const TQDockAreaLayout &amp; );
 #endif
@@ -141,7 +141,7 @@ private:
 
 class Q_EXPORT TQDockArea : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( HandlePosition )
     Q_PROPERTY( Orientation orientation READ orientation )
     Q_PROPERTY( int count READ count )
@@ -208,7 +208,7 @@ private:
     TQDockAreaPrivate *d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQDockArea( const TQDockArea &amp; );
     TQDockArea&amp; operator=( const TQDockArea &amp; );
 #endif

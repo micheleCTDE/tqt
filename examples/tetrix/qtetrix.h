@@ -20,7 +20,7 @@
 
 class ShowNextPiece : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
     friend class TQTetrix;
 public:
     ShowNextPiece( TQWidget *parent=0, const char *name=0  );
@@ -39,7 +39,7 @@ private:
 
 class TQTetrix : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQTetrix( TQWidget *parent=0, const char *name=0 );
     void startGame() { board->startGame(); }

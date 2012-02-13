@@ -119,10 +119,10 @@ private:
     TQThreadInstance * d;
     friend class TQThreadInstance;
 
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQThread( const TQThread & );
     TQThread &operator=( const TQThread & );
-#endif // Q_DISABLE_COPY
+#endif // TQ_DISABLE_COPY
 };
 
 #endif // QT_THREAD_SUPPORT

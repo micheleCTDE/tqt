@@ -20,7 +20,7 @@
 
 class StatusPicker : public TQComboBox
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( int statusid READ statusId WRITE setStatusId )
 public:
     StatusPicker( TQWidget *parent=0, const char *name=0 );
@@ -33,7 +33,7 @@ private:
 
 class CustomTable : public TQDataTable
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     CustomTable( 
 	    TQSqlCursor *cursor, bool autoPopulate = FALSE, 
@@ -47,7 +47,7 @@ public:
 
 class CustomSqlEditorFactory : public TQSqlEditorFactory
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQWidget *createEditor( TQWidget *parent, const TQSqlField *field );
 };

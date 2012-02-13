@@ -3,7 +3,7 @@
 
 class Receiver : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     void setParent( TQDialog *parent );
 public slots:

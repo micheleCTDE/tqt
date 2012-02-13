@@ -25,7 +25,7 @@ private:
 
 class DnDDemo : public DnDDemoBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     DnDDemo( TQWidget* parent = 0, const char* name = 0 );

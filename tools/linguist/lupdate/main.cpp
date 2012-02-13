@@ -126,7 +126,7 @@ int main( int argc, char **argv )
 	    verbose = TRUE;
 	    continue;
 	} else if ( qstrcmp(argv[i], "-version") == 0 ) {
-	    fprintf( stderr, "lupdate version %s\n", QT_VERSION_STR );
+	    fprintf( stderr, "lupdate version %s\n", TQT_VERSION_STR );
 	    return 0;
 	} else if ( qstrcmp(argv[i], "-ts") == 0 ) {
 	    metTsFlag = TRUE;

@@ -104,7 +104,7 @@ private:
 
 class HierarchyList : public TQListView
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     HierarchyList( TQWidget *parent, FormWindow *fw, bool doConnects = TRUE );
@@ -156,7 +156,7 @@ protected:
 
 class FormDefinitionView : public HierarchyList
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     FormDefinitionView( TQWidget *parent, FormWindow *fw );
@@ -189,7 +189,7 @@ private:
 
 class HierarchyView : public TQTabWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     HierarchyView( TQWidget *parent );

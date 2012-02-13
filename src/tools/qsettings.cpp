@@ -882,7 +882,7 @@ void TQSettings::removeSearchPath( System s, const TQString &path)
 TQSettings::TQSettings()
 {
     d = new TQSettingsPrivate( Native );
-    Q_CHECK_PTR(d);
+    TQ_CHECK_PTR(d);
 
 #if !defined(TQWS) && (defined(Q_WS_WIN) || defined(Q_OS_MAC))
     d->sysd = 0;
@@ -902,7 +902,7 @@ TQSettings::TQSettings()
 TQSettings::TQSettings( Format format )
 {
     d = new TQSettingsPrivate( format );
-    Q_CHECK_PTR(d);
+    TQ_CHECK_PTR(d);
 
 #if !defined(TQWS) && (defined(Q_WS_WIN) || defined(Q_OS_MAC))
     d->sysd = 0;

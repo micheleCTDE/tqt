@@ -7779,7 +7779,7 @@ void TQListViewItemIterator::addToListView()
     if ( listView ) {
 	if ( !listView->d->iterators ) {
 	    listView->d->iterators = new TQPtrList<TQListViewItemIterator>;
-	    Q_CHECK_PTR( listView->d->iterators );
+	    TQ_CHECK_PTR( listView->d->iterators );
 	}
 	listView->d->iterators->append( this );
     }

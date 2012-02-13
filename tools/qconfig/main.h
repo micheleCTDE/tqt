@@ -42,7 +42,7 @@ class TQListView;
 class TQLabel;
 
 class Info : public TQTextBrowser {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     Info( TQWidget* parent, const char* name=0 );
 
@@ -54,7 +54,7 @@ public slots:
 };
 
 class Main : public TQMainWindow {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     Main();
     void loadFeatures(const TQString& filename);

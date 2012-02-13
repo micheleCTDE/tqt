@@ -40,7 +40,7 @@
 
 class TopicChooser : public TopicChooserBase
 {
-    Q_OBJECT
+    TQ_OBJECT
     
 public:
     TopicChooser( TQWidget *parent, const TQStringList &lnkNames,

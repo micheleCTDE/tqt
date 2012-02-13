@@ -39,7 +39,7 @@
 
 class CppEditorBrowser : public EditorBrowser
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     CppEditorBrowser( Editor *e );

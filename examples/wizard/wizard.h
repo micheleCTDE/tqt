@@ -19,7 +19,7 @@ class TQLabel;
 
 class Wizard : public TQWizard
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Wizard( TQWidget *parent = 0, const char *name = 0 );

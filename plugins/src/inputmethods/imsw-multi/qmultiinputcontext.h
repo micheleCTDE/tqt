@@ -55,7 +55,7 @@ class TQPopupMenu;
 
 class TQMultiInputContext : public TQInputContext
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQMultiInputContext();
     ~TQMultiInputContext();
@@ -78,7 +78,7 @@ public:
     bool isComposing() const;
     bool isPreeditRelocationEnabled();
     
-#if (QT_VERSION-0 >= 0x040000)
+#if (TQT_VERSION-0 >= 0x040000)
     TQPtrList<TQMenu> *qt4menus();
 #endif
     TQPtrList<TQInputContextMenu> *menus();

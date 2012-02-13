@@ -55,7 +55,7 @@ body { background: #ffffff; color: black; }
 
 class Editor : public <a href="ntqwidget.html">TQWidget</a>
 {
-    <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+    <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
 public:
     Editor( <a href="ntqwidget.html">TQWidget</a> *parent=0, const char *name="qwerty" );
    ~Editor();
@@ -135,7 +135,7 @@ enum { Uni = 0, MBug = 1, Lat1 = 2, Local = 3, Guess = 4, Codec = 5 };
     m = new <a href="ntqmenubar.html">TQMenuBar</a>( this, "menu" );
 
     <a href="ntqpopupmenu.html">TQPopupMenu</a> * file = new <a href="ntqpopupmenu.html">TQPopupMenu</a>();
-    <a href="ntqapplication.html#Q_CHECK_PTR">Q_CHECK_PTR</a>( file );
+    <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( file );
 <a name="x371"></a>    m-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;File", file );
 
     file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;New",   this, SLOT(newDoc()),   ALT+Key_N );
@@ -160,7 +160,7 @@ enum { Uni = 0, MBug = 1, Lat1 = 2, Local = 3, Guess = 4, Codec = 5 };
     rebuildCodecList();
 
     <a href="ntqpopupmenu.html">TQPopupMenu</a> * edit = new <a href="ntqpopupmenu.html">TQPopupMenu</a>();
-    <a href="ntqapplication.html#Q_CHECK_PTR">Q_CHECK_PTR</a>( edit );
+    <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( edit );
     m-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Edit", edit );
 
     edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "To &amp;Uppercase",   this, SLOT(toUpper()),   ALT+Key_U );

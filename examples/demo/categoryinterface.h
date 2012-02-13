@@ -9,7 +9,7 @@ class TQWidgetStack;
 
 class CategoryInterface : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     CategoryInterface( TQWidgetStack *s ) : stack( s ) {}

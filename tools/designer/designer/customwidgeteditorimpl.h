@@ -46,7 +46,7 @@ class MainWindow;
 
 class CustomWidgetEditor : public CustomWidgetEditorBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     CustomWidgetEditor( TQWidget *parent , MainWindow *mw);

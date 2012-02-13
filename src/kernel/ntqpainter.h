@@ -427,7 +427,7 @@ protected:
     friend class TQPrinter;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQPainter( const TQPainter & );
     TQPainter &operator=( const TQPainter & );
 #endif

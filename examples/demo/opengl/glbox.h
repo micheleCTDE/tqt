@@ -20,7 +20,7 @@
 
 class GLBox : public GLControlWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
 

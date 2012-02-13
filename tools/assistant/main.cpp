@@ -58,7 +58,7 @@ static bool allowFirstRun = TRUE;
 
 class AssistantSocket : public TQSocket
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     AssistantSocket( int sock, TQObject *parent = 0 );
     ~AssistantSocket() {}
@@ -74,7 +74,7 @@ private slots:
 
 class AssistantServer : public TQServerSocket
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     AssistantServer( TQObject* parent = 0 );
     void newConnection( int socket );

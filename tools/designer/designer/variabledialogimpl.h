@@ -41,7 +41,7 @@ class TQListView;
 
 class VariableDialog : public VariableDialogBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     VariableDialog( FormWindow *fw, TQWidget* parent = 0 );
     ~VariableDialog();

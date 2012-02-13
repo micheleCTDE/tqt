@@ -284,7 +284,7 @@ public:
 
     TQScriptItemArrayPrivate *d;
 private:
-#ifdef Q_DISABLE_COPY
+#ifdef TQ_DISABLE_COPY
     TQScriptItemArray( const TQScriptItemArray & );
     TQScriptItemArray &operator = ( const TQScriptItemArray & );
 #endif

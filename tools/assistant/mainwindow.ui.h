@@ -253,7 +253,7 @@ void MainWindow::about()
 {
     TQMessageBox box( this );
     box.setText( "<center><img src=\"splash.png\">"
-		 "<p>Version " + TQString(QT_VERSION_STR) + "</p>"
+		 "<p>Version " + TQString(TQT_VERSION_STR) + "</p>"
 		 "<p>Copyright (C) 2000-2008 Trolltech ASA. All rights reserved."
 		 "</p></center><p></p>"
 		 "<p>TQt Commercial Edition license holders: This program is"

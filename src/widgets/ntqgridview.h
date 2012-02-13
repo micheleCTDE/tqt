@@ -51,7 +51,7 @@ class TQGridViewPrivate;
 
 class Q_EXPORT TQGridView : public TQScrollView
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( int numRows READ numRows WRITE setNumRows )
     Q_PROPERTY( int numCols READ numCols WRITE setNumCols )
     Q_PROPERTY( int cellWidth READ cellWidth WRITE setCellWidth )
@@ -101,7 +101,7 @@ private:
     TQGridViewPrivate* d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQGridView( const TQGridView & );
     TQGridView &operator=( const TQGridView & );
 #endif

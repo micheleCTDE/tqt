@@ -138,7 +138,7 @@ static bool inCaptionChange = FALSE;
 
 class TQWorkspaceChild : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
 
     friend class TQWorkspace;
     friend class TQTitleBar;
@@ -209,7 +209,7 @@ private:
     bool shademode	    :1;
     bool snappedRight	    :1;
     bool snappedDown	    :1;
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQWorkspaceChild( const TQWorkspaceChild & );
     TQWorkspaceChild &operator=( const TQWorkspaceChild & );
 #endif

@@ -52,7 +52,7 @@ class TQPopupMenu;
 
 class Q_EXPORT TQPushButton : public TQButton
 {
-    Q_OBJECT
+    TQ_OBJECT
 
     Q_PROPERTY( bool autoDefault READ autoDefault WRITE setAutoDefault )
     Q_PROPERTY( bool default READ isDefault WRITE setDefault )
@@ -137,7 +137,7 @@ private:
     friend class TQDialog;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQPushButton( const TQPushButton & );
     TQPushButton &operator=( const TQPushButton & );
 #endif

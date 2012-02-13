@@ -23,7 +23,7 @@ protected:
 
 class TellMe : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TellMe( TQWidget * parent = 0, const char * name = 0 );
     ~TellMe();

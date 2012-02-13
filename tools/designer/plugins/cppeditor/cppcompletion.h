@@ -40,7 +40,7 @@
 
 class CppEditorCompletion : public EditorCompletion
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     CppEditorCompletion( Editor *e );

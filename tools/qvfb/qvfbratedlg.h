@@ -38,7 +38,7 @@ class TQSlider;
 
 class TQVFbRateDialog : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQVFbRateDialog( int value, TQWidget *parent=0, const char *name=0,
 		    bool modal=FALSE );

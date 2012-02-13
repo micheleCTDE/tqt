@@ -48,7 +48,7 @@
 
 class Q_EXPORT TQSocketNotifier : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     enum Type { Read, Write, Exception };
 
@@ -73,7 +73,7 @@ private:
     bool	 snenabled;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQSocketNotifier( const TQSocketNotifier & );
     TQSocketNotifier &operator=( const TQSocketNotifier & );
 #endif

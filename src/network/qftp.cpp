@@ -64,7 +64,7 @@ class TQFtpPI;
 
 class TQFtpDTP : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     enum ConnectState {
@@ -158,7 +158,7 @@ private:
 
 class TQFtpPI : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQFtpPI( TQObject *parent = 0 );

@@ -55,7 +55,7 @@ class TQInputDialogPrivate;
 
 class Q_EXPORT TQInputDialog : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 private:
     enum Type { LineEdit, SpinBox, ComboBox, EditableComboBox };
@@ -95,7 +95,7 @@ private:
     friend class TQInputDialogPrivate; /* to avoid 'has no friends' warnings... */
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQInputDialog( const TQInputDialog & );
     TQInputDialog &operator=( const TQInputDialog & );
 #endif

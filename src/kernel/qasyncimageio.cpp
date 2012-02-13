@@ -346,7 +346,7 @@ TQImageDecoder::TQImageDecoder(TQImageConsumer* c)
 {
     qt_init_image_handlers();
     d = new TQImageDecoderPrivate;
-    Q_CHECK_PTR(d);
+    TQ_CHECK_PTR(d);
     consumer = c;
     actual_decoder = 0;
 }
@@ -1138,7 +1138,7 @@ int TQGIFFormat::decode(TQImage& img, TQImageConsumer* consumer,
 	    if (count<11) hold[count]=ch;
 	    count++;
 	    if (count==hold[0]+1) {
-		if (qstrncmp((char*)(hold+1), "NETSCAPE", 8)==0) {
+		if (tqstrncmp((char*)(hold+1), "NETSCAPE", 8)==0) {
 		    // Looping extension
 		    state=NetscapeExtensionBlockSize;
 		} else {

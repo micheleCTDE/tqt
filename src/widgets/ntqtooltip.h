@@ -55,7 +55,7 @@ class TQListViewToolTip;
 
 class Q_EXPORT TQToolTipGroup: public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( bool delay READ delay WRITE setDelay )
     Q_PROPERTY( bool enabled READ enabled WRITE setEnabled )
 
@@ -81,7 +81,7 @@ private:
     friend class TQTipManager;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQToolTipGroup( const TQToolTipGroup & );
     TQToolTipGroup& operator=( const TQToolTipGroup & );
 #endif

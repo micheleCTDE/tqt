@@ -137,7 +137,7 @@ class Q_EXPORT TQTextEdit : public TQScrollView
     friend class TQTextBrowser;
     friend class TQSyntaxHighlighter;
 
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( WordWrap WrapPolicy )
     Q_SETS( AutoFormatting )
     Q_PROPERTY( TextFormat textFormat READ textFormat WRITE setTextFormat )
@@ -458,7 +458,7 @@ protected:
 protected slots:
     virtual void doChangeInterval();
     void sliderReleased(); // ### make virtual in 4.0
-#if (QT_VERSION >= 0x040000)
+#if (TQT_VERSION >= 0x040000)
 #error "Some functions need to be changed to virtual for TQt 4.0"
 #endif
 
@@ -591,7 +591,7 @@ private:
     bool overWrite : 1;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQTextEdit( const TQTextEdit & );
     TQTextEdit &operator=( const TQTextEdit & );
 #endif

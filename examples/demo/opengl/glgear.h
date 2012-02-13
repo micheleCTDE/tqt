@@ -5,7 +5,7 @@
 
 class GLGear : public GLControlWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     GLGear( TQWidget *parent = 0, const char *name = 0, WFlags f = 0 );

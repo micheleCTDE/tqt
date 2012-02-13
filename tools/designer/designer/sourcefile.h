@@ -43,7 +43,7 @@ class Project;
 
 class SourceFile : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     SourceFile( const TQString &fn, bool temp, Project *p );

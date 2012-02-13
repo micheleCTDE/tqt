@@ -236,7 +236,7 @@ void Uic::embed( TQTextStream& out, const char* project, const TQStringList& ima
 	    "	if ( TQString::fromUtf8(embed_image_vec[i].name) == name ) {\n"
 #ifndef QT_NO_IMAGE_COLLECTION_COMPRESSION
 	    "	    TQByteArray baunzip;\n"
-	    "	    baunzip = qUncompress( embed_image_vec[i].data, \n"
+	    "	    baunzip = tqUncompress( embed_image_vec[i].data, \n"
 	    "		embed_image_vec[i].compressed );\n"
 	    "	    TQImage img((uchar*)baunzip.data(),\n"
 	    "			embed_image_vec[i].width,\n"

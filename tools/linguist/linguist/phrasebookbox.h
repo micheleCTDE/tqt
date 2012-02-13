@@ -47,7 +47,7 @@ class PhraseLV;
 
 class PhraseBookBox : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     PhraseBookBox( const TQString& filename, const PhraseBook& phraseBook,
 		   TQWidget *parent = 0, const char *name = 0,

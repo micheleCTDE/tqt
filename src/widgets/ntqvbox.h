@@ -49,12 +49,12 @@
 
 class Q_EXPORT TQVBox : public TQHBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQVBox( TQWidget* parent=0, const char* name=0, WFlags f=0 );
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQVBox( const TQVBox & );
     TQVBox& operator=( const TQVBox & );
 #endif

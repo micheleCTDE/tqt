@@ -67,7 +67,7 @@ private:
     int	     nargs;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQConnection( const TQConnection & );
     TQConnection &operator=( const TQConnection & );
 #endif

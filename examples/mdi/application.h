@@ -22,7 +22,7 @@ class TQMovie;
 
 class MDIWindow: public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     MDIWindow( TQWidget* parent, const char* name, int wflags );
     ~MDIWindow();
@@ -47,7 +47,7 @@ private:
 
 class ApplicationWindow: public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ApplicationWindow();
     ~ApplicationWindow();

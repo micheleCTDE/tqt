@@ -40,7 +40,7 @@
 
 class TimeStamp : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TimeStamp( TQObject *parent, const TQString &f );

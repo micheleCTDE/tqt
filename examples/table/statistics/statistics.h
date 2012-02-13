@@ -35,7 +35,7 @@ private:
 
 class Table : public TQTable
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Table();

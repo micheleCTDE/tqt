@@ -46,7 +46,7 @@
 
 class FileDialog : public TQFileDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     FileDialog( const TQString &dir, TQWidget *parent );
@@ -61,7 +61,7 @@ signals:
 
 class StartDialog : public StartDialogBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     StartDialog( TQWidget *parent, const TQString &templatePath );

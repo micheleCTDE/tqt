@@ -5901,7 +5901,7 @@ void TQPSPrinterPrivate::emitHeader( bool finished )
     TQString title = printer->docName();
     TQString creator = printer->creator();
     if ( !creator )                             // default creator
-        creator = TQString::fromLatin1("TQt " QT_VERSION_STR);
+        creator = TQString::fromLatin1("TQt " TQT_VERSION_STR);
     outDevice = new TQFile();
     (void)((TQFile *)outDevice)->open( IO_WriteOnly, fd );
     outStream.setDevice( outDevice );

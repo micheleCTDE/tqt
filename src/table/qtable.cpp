@@ -80,7 +80,7 @@ void qt_set_table_clipper_enabled( bool enabled )
 class TQM_EXPORT_TABLE TQTableHeader : public TQHeader
 {
     friend class TQTable;
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     enum SectionState {

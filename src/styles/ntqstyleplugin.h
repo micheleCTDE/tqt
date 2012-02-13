@@ -54,7 +54,7 @@ class TQStylePluginPrivate;
 
 class Q_EXPORT TQStylePlugin : public TQGPlugin
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQStylePlugin();
     ~TQStylePlugin();

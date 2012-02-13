@@ -48,7 +48,7 @@
 
 class TQXIMInputContextPlugin : public TQInputContextPlugin
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQXIMInputContextPlugin();
     ~TQXIMInputContextPlugin();

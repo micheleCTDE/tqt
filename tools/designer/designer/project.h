@@ -117,7 +117,7 @@ private:
 
 class Project : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
     friend class DatabaseConnection;
 
 public:

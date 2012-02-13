@@ -49,7 +49,7 @@
 class TQSoundData;
 
 class Q_EXPORT TQSound : public TQObject {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     static bool isAvailable();
     static void play(const TQString& filename);
@@ -102,7 +102,7 @@ public:
 };
 
 class Q_EXPORT TQAuServer : public TQObject {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQAuServer(TQObject* parent, const char* name);

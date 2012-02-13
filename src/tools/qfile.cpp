@@ -371,7 +371,7 @@ Q_LONG TQFile::readLine( char *p, Q_ULONG maxlen )
     if ( maxlen == 0 )				// application bug?
 	return 0;
 #if defined(QT_CHECK_STATE)
-    Q_CHECK_PTR( p );
+    TQ_CHECK_PTR( p );
     if ( !isOpen() ) {				// file not open
 	qWarning( "TQFile::readLine: File not open" );
 	return -1;
@@ -387,7 +387,7 @@ Q_LONG TQFile::readLine( char *p, Q_ULONG maxlen )
     } else {					// buffered file
 	p = fgets( p, maxlen, fh );
 	if ( p ) {
-	    nread = qstrlen( p );
+	    nread = tqstrlen( p );
 	    if ( !isSequentialAccess() )
 		ioIndex += nread;
 	} else {

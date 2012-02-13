@@ -40,7 +40,7 @@ class FormWindow;
 
 class IconViewEditor : public IconViewEditorBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     IconViewEditor( TQWidget *parent, TQWidget *editWidget, FormWindow *fw );

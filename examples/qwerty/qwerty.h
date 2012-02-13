@@ -17,7 +17,7 @@
 
 class Editor : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     Editor( TQWidget *parent=0, const char *name="qwerty" );
    ~Editor();

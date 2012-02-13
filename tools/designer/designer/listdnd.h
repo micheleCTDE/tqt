@@ -39,7 +39,7 @@
 
 class ListDnd : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     enum DragMode { None = 0, External = 1, Internal = 2, Both = 3, Move = 4, NullDrop = 8 };
     ListDnd( TQScrollView * eventSource, const char * name = 0 );

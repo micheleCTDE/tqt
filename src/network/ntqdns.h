@@ -48,7 +48,7 @@
 #include "ntqstringlist.h"
 #endif // QT_H
 
-#if !defined( QT_MODULE_NETWORK ) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_NETWORK )
+#if !defined( TQT_MODULE_NETWORK ) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_NETWORK )
 #define TQM_EXPORT_DNS
 #else
 #define TQM_EXPORT_DNS Q_EXPORT
@@ -61,7 +61,7 @@
 class TQDnsPrivate;
 
 class TQM_EXPORT_DNS TQDns: public TQObject {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     enum RecordType {
 	None,
@@ -153,7 +153,7 @@ private:
 // TQDnsSocket are sockets that are used for DNS lookup
 
 class TQDnsSocket: public TQObject {
-    Q_OBJECT
+    TQ_OBJECT
     // note: Private not public.  This class contains NO public API.
 protected:
     TQDnsSocket( TQObject *, const char * );

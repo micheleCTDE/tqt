@@ -23,7 +23,7 @@ class TQComboBox;
 
 class LifeTimer : public TQTimer
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     LifeTimer( TQWidget *parent );
     enum { MAXSPEED = 1000 };
@@ -39,7 +39,7 @@ private:
 
 class LifeDialog : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     LifeDialog( int scale = 10, TQWidget *parent = 0, const char *name = 0 );
 public slots:

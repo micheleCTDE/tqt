@@ -40,7 +40,7 @@ class FormWindow;
 
 class OrderIndicator : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     OrderIndicator( int i, TQWidget* w, FormWindow* fw );

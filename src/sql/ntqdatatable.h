@@ -52,7 +52,7 @@
 #include "ntqiconset.h"
 #endif // QT_H
 
-#if !defined( QT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )
+#if !defined( TQT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )
 #define TQM_EXPORT_SQL
 #else
 #define TQM_EXPORT_SQL Q_EXPORT
@@ -67,7 +67,7 @@ class TQDataTablePrivate;
 
 class TQM_EXPORT_SQL TQDataTable : public TQTable
 {
-    Q_OBJECT
+    TQ_OBJECT
 
     Q_PROPERTY( TQString nullText READ nullText WRITE setNullText )
     Q_PROPERTY( TQString trueText READ trueText WRITE setTrueText )
@@ -234,7 +234,7 @@ private:
     void         endUpdate();
     TQDataTablePrivate* d;
 
-#if defined(Q_DISABLE_COPY) // Disabled copy constructor and operator=
+#if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQDataTable( const TQDataTable & );
     TQDataTable &operator=( const TQDataTable & );
 #endif

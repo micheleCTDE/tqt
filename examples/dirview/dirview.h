@@ -71,7 +71,7 @@ private:
 
 class DirectoryView : public TQListView
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     DirectoryView( TQWidget *parent = 0, const char *name = 0, bool sdo = FALSE );

@@ -730,7 +730,7 @@ void TQProcess::closeStdinLaunch()
 void TQProcess::writeToStdin( const TQString& buf )
 {
     TQByteArray tmp = buf.local8Bit();
-    tmp.resize( qstrlen( tmp.data() ) );
+    tmp.resize( tqstrlen( tmp.data() ) );
     writeToStdin( tmp );
 }
 

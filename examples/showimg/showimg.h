@@ -20,7 +20,7 @@ class TQPopupMenu;
 
 class ImageViewer : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ImageViewer( TQWidget *parent=0, const char *name=0, int wFlags=0 );
     ~ImageViewer();

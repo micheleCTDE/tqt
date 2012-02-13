@@ -11,7 +11,7 @@
 
 class MainWindow : public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     MainWindow( TQWidget *parent = 0, const char *name = 0 );
 

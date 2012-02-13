@@ -145,7 +145,7 @@ private:
 class PropertyTextItem : public TQObject,
 			 public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyTextItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -181,7 +181,7 @@ private:
 class PropertyBoolItem : public TQObject,
 			 public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyBoolItem( PropertyList *l, PropertyItem *after, PropertyItem *prop, const TQString &propName );
@@ -205,7 +205,7 @@ private:
 class PropertyIntItem : public TQObject,
 			public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyIntItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -230,7 +230,7 @@ private:
 class PropertyLayoutItem : public TQObject,
 			public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyLayoutItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -254,7 +254,7 @@ private:
 class PropertyDoubleItem : public TQObject,
 			public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyDoubleItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -277,7 +277,7 @@ private:
 class PropertyListItem : public TQObject,
 			 public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyListItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -312,7 +312,7 @@ private:
 class PropertyFontItem : public TQObject,
 			 public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyFontItem( PropertyList *l, PropertyItem *after, PropertyItem *prop, const TQString &propName );
@@ -341,7 +341,7 @@ private:
 class PropertyCoordItem : public TQObject,
 			  public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     enum Type { Rect, Size, Point };
@@ -370,7 +370,7 @@ private:
 class PropertyColorItem : public TQObject,
 			  public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyColorItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -404,7 +404,7 @@ private:
 class PropertyPixmapItem : public TQObject,
 			   public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     enum Type { Pixmap, IconSet, Image };
@@ -436,7 +436,7 @@ private:
 class PropertySizePolicyItem : public TQObject,
 			  public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertySizePolicyItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -462,7 +462,7 @@ private:
 class PropertyPaletteItem : public TQObject,
 			    public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyPaletteItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -490,7 +490,7 @@ private:
 class PropertyCursorItem : public TQObject,
 			   public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyCursorItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -514,7 +514,7 @@ private:
 class PropertyKeysequenceItem : public TQObject,
 				public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyKeysequenceItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -544,7 +544,7 @@ private:
 class PropertyDatabaseItem : public TQObject,
 			     public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyDatabaseItem( PropertyList *l, PropertyItem *after, PropertyItem *prop, const TQString &propName, bool wField );
@@ -581,7 +581,7 @@ struct EnumItem {
 
 class EnumPopup : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     EnumPopup( TQWidget *parent, const char *name, WFlags f=0 );
@@ -605,7 +605,7 @@ private:
 
 class EnumBox : public TQComboBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     EnumBox( TQWidget *parent, const char *name = 0 );
@@ -639,7 +639,7 @@ private:
 class PropertyEnumItem : public TQObject,
 			 public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyEnumItem( PropertyList *l, PropertyItem *after, PropertyItem *prop,
@@ -665,7 +665,7 @@ private:
 
 class PropertyList : public TQListView
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyList( PropertyEditor *e );
@@ -727,7 +727,7 @@ private:
 
 class EventList : public HierarchyList
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     EventList( TQWidget *parent, FormWindow *fw, PropertyEditor *e );
@@ -754,7 +754,7 @@ private:
 
 class PropertyEditor : public TQTabWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyEditor( TQWidget *parent );
@@ -805,7 +805,7 @@ private:
 class PropertyDateItem : public TQObject,
 			 public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyDateItem( PropertyList *l, PropertyItem *after, PropertyItem *prop, const TQString &propName );
@@ -828,7 +828,7 @@ private:
 class PropertyTimeItem : public TQObject,
 			 public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyTimeItem( PropertyList *l, PropertyItem *after, PropertyItem *prop, const TQString &propName );
@@ -851,7 +851,7 @@ private:
 class PropertyDateTimeItem : public TQObject,
 			 public PropertyItem
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     PropertyDateTimeItem( PropertyList *l, PropertyItem *after, PropertyItem *prop, const TQString &propName );

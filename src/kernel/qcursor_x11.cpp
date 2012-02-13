@@ -220,7 +220,7 @@ TQCursor::TQCursor( HANDLE cursor )
 	initialize();
 
     data = new TQCursorData;
-    Q_CHECK_PTR( data );
+    TQ_CHECK_PTR( data );
     data->hcurs = cursor;
 }
 
@@ -242,7 +242,7 @@ void TQCursor::setBitmap( const TQBitmap &bitmap, const TQBitmap &mask,
 	return;
     }
     data = new TQCursorData;
-    Q_CHECK_PTR( data );
+    TQ_CHECK_PTR( data );
     data->bm  = new TQBitmap( bitmap );
     data->bmm = new TQBitmap( mask );
     data->hcurs = 0;

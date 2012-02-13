@@ -97,7 +97,7 @@ bool TQFontDef::operator==( const TQFontDef &other ) const
     } else if (pointSize != -1 && other.pointSize != -1) {
 	if (pointSize != other.pointSize
 	    && (TQABS(pointSize - other.pointSize) >= 5
-		|| qRound(pointSize/10.) != qRound(other.pointSize/10.)))
+		|| tqRound(pointSize/10.) != tqRound(other.pointSize/10.)))
 	    return FALSE;
     } else {
 	return FALSE;
@@ -535,7 +535,7 @@ TQFontEngineData::~TQFontEngineData()
 TQFont::TQFont( TQFontPrivate *data, TQPaintDevice *pd )
 {
     d = new TQFontPrivate( *data );
-    Q_CHECK_PTR( d );
+    TQ_CHECK_PTR( d );
     d->paintdevice = pd;
 
     // now a single reference
@@ -604,7 +604,7 @@ TQFont::TQFont( const TQString &family, int pointSize, int weight, bool italic )
 {
 
     d = new TQFontPrivate;
-    Q_CHECK_PTR( d );
+    TQ_CHECK_PTR( d );
 
     d->mask = TQFontPrivate::Family;
 
@@ -765,7 +765,7 @@ void TQFont::setPointSizeFloat( float pointSize )
 
     detach();
 
-    d->request.pointSize = qRound(pointSize * 10.0);
+    d->request.pointSize = tqRound(pointSize * 10.0);
     d->request.pixelSize = -1;
 
     d->mask |= TQFontPrivate::Size;
@@ -1403,7 +1403,7 @@ static void initFontSubst()
 	return;
 
     fontSubst = new TQFontSubst(17, FALSE);
-    Q_CHECK_PTR( fontSubst );
+    TQ_CHECK_PTR( fontSubst );
     fontSubst->setAutoDelete( TRUE );
     qfont_cleanup_fontsubst.set(&fontSubst);
 
@@ -1929,7 +1929,7 @@ TQFontMetrics::TQFontMetrics( const TQPainter *p )
 #if defined(Q_WS_X11)
     if ( d->screen != p->scrn ) {
 	TQFontPrivate *new_d = new TQFontPrivate( *d );
-	Q_CHECK_PTR( new_d );
+	TQ_CHECK_PTR( new_d );
 	d = new_d;
 	d->screen = p->scrn;
 	d->count = 1;

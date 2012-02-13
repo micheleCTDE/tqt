@@ -56,7 +56,7 @@
 
 class Q_EXPORT_STYLE_MOTIFPLUS TQMotifPlusStyle : public TQMotifStyle
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQMotifPlusStyle(bool hoveringHighlight = TRUE);

@@ -44,7 +44,7 @@ class TQListViewItem;
 
 class EditFunctions : public EditFunctionsBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     EditFunctions( TQWidget *parent, FormWindow *fw, bool showOnlySlots = FALSE );

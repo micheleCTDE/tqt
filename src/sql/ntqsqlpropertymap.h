@@ -66,7 +66,7 @@ public:
     static void installDefaultMap( TQSqlPropertyMap * map );
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQSqlPropertyMap( const TQSqlPropertyMap & );
     TQSqlPropertyMap &operator=( const TQSqlPropertyMap & );
 #endif

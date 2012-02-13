@@ -1165,7 +1165,7 @@ bool TQGLContext::create( const TQGLContext* shareContext )
     \code
     class MyGLDrawer : public TQGLWidget
     {
-	Q_OBJECT	// must include this if you use TQt signals/slots
+	TQ_OBJECT	// must include this if you use TQt signals/slots
 
     public:
 	MyGLDrawer( TQWidget *parent, const char *name )
@@ -2220,7 +2220,7 @@ void TQGLWidget::renderText( int x, int y, const TQString & str, const TQFont & 
     glBitmap(0, 0, 0, 0, x, -y, NULL);
     glListBase( displayListBase( fnt, listBase ) );
     const char *cstr = str.latin1();
-    glCallLists( qstrlen(cstr), GL_UNSIGNED_BYTE, cstr );
+    glCallLists( tqstrlen(cstr), GL_UNSIGNED_BYTE, cstr );
 
     // restore the matrix stacks and GL state
     glPopMatrix();
@@ -2246,7 +2246,7 @@ void TQGLWidget::renderText( double x, double y, double z, const TQString & str,
     glPushAttrib( GL_LIST_BIT );
     glListBase( displayListBase( fnt, listBase ) );
     const char *cstr = str.latin1();
-    glCallLists( qstrlen(cstr), GL_UNSIGNED_BYTE, cstr );
+    glCallLists( tqstrlen(cstr), GL_UNSIGNED_BYTE, cstr );
     glPopAttrib();
 }
 

@@ -48,7 +48,7 @@
 #endif // QT_H
 #ifndef QT_NO_NETWORK
 
-#if !defined( QT_MODULE_NETWORK ) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_NETWORK )
+#if !defined( TQT_MODULE_NETWORK ) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_NETWORK )
 #define TQM_EXPORT_NETWORK
 #else
 #define TQM_EXPORT_NETWORK Q_EXPORT
@@ -59,7 +59,7 @@ class TQServerSocketPrivate;
 
 class TQM_EXPORT_NETWORK TQServerSocket : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQServerSocket( Q_UINT16 port, int backlog = 1,
 		   TQObject *parent=0, const char *name=0 );

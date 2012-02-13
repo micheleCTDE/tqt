@@ -42,7 +42,7 @@ class TQBrush;
 
 class StyledButton : public TQButton
 {
-    Q_OBJECT
+    TQ_OBJECT
 
     Q_PROPERTY( TQColor color READ color WRITE setColor )
     Q_PROPERTY( TQPixmap pixmap READ pixmap WRITE setPixmap )

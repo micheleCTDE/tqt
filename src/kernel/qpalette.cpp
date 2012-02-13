@@ -621,7 +621,7 @@ TQPalette::TQPalette()
 TQPalette::TQPalette( const TQColor &button )
 {
     data = new TQPalData;
-    Q_CHECK_PTR( data );
+    TQ_CHECK_PTR( data );
     data->ser_no = palette_count++;
     TQColor bg = button, btn = button, fg, base, disfg;
     int h, s, v;
@@ -651,7 +651,7 @@ TQPalette::TQPalette( const TQColor &button )
 TQPalette::TQPalette( const TQColor &button, const TQColor &background )
 {
     data = new TQPalData;
-    Q_CHECK_PTR( data );
+    TQ_CHECK_PTR( data );
     data->ser_no = palette_count++;
     TQColor bg = background, btn = button, fg, base, disfg;
     int h, s, v;
@@ -686,7 +686,7 @@ TQPalette::TQPalette( const TQColorGroup &active, const TQColorGroup &disabled,
 		    const TQColorGroup &inactive )
 {
     data = new TQPalData;
-    Q_CHECK_PTR( data );
+    TQ_CHECK_PTR( data );
     data->ser_no = palette_count++;
     data->active = active;
     data->disabled = disabled;

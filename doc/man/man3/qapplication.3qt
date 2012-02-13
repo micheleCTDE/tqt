@@ -409,7 +409,7 @@ Inherits QObject.
 .BI "void \fBQ_ASSERT\fR ( bool test )"
 .br
 .ti -1c
-.BI "void \fBQ_CHECK_PTR\fR ( void * p )"
+.BI "void \fBTQ_CHECK_PTR\fR ( void * p )"
 .br
 .ti -1c
 .BI "QtMsgHandler \fBqInstallMsgHandler\fR ( QtMsgHandler h )"
@@ -1705,7 +1705,7 @@ If \fCb\fR is zero, the Q_ASSERT statement will output the following message usi
 .fi
 .PP
 See also qWarning() and Debugging.
-.SH "void Q_CHECK_PTR ( void * p )"
+.SH "void TQ_CHECK_PTR ( void * p )"
 If \fIp\fR is 0, prints a warning message containing the source code file name and line number, saying that the program ran out of memory.
 .PP
 This is really a macro defined in ntqglobal.h.
@@ -1717,12 +1717,12 @@ Example:
         int *a;
 .br
 .br
-        Q_CHECK_PTR( a = new int[80] );  // WRONG!
+        TQ_CHECK_PTR( a = new int[80] );  // WRONG!
 .br
 .br
         a = new (nothrow) int[80];       // Right
 .br
-        Q_CHECK_PTR( a );
+        TQ_CHECK_PTR( a );
 .br
 .fi
 .PP
@@ -1934,7 +1934,7 @@ This function does nothing when Qt is built with \fCQT_NO_DEBUG\fR defined.
 .SH "const char * qVersion ()"
 Returns the Qt version number as a string, for example, "2.3.0" or" 3.0.5".
 .PP
-The \fCQT_VERSION\fR define has the numeric value in the form: 0xmmiibb (m = major, i = minor, b = bugfix). For example, Qt 3.0.5's \fCQT_VERSION\fR is 0x030005.
+The \fCTQT_VERSION\fR define has the numeric value in the form: 0xmmiibb (m = major, i = minor, b = bugfix). For example, Qt 3.0.5's \fCTQT_VERSION\fR is 0x030005.
 .SH "void qWarning ( const char * msg, ... )"
 Prints a warning message \fImsg\fR, or calls the message handler (if it has been installed).
 .PP

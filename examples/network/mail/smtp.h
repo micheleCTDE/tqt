@@ -19,7 +19,7 @@ class TQDns;
 
 class Smtp : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Smtp( const TQString &from, const TQString &to,

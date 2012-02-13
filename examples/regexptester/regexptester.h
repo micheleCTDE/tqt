@@ -12,7 +12,7 @@ class TQTable;
 
 class RegexpTester : public TQDialog
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     RegexpTester(TQWidget* parent=0, const char* name=0, bool modal=false,

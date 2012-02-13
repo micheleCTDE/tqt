@@ -511,7 +511,7 @@ TQMemberDict *TQMetaObject::init( const TQMetaData * data, int n )
     if ( n == 0 )				// nothing, then make no dict
 	return 0;
     TQMemberDict *dict = new TQMemberDict( optDictSize(n), TRUE, FALSE );
-    Q_CHECK_PTR( dict );
+    TQ_CHECK_PTR( dict );
     while ( n-- ) {				// put all members into dict
 	dict->insert( data->name, data );
 	data++;

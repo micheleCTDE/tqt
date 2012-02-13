@@ -49,7 +49,7 @@
 
 class Q_EXPORT TQCommonStyle: public TQStyle
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQCommonStyle();
@@ -124,7 +124,7 @@ public:
 
 private:
     // Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQCommonStyle( const TQCommonStyle & );
     TQCommonStyle &operator=( const TQCommonStyle & );
 #endif

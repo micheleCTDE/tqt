@@ -21,7 +21,7 @@
 // HttpDaemon is the the class that implements the simple HTTP server.
 class HttpDaemon : public TQServerSocket
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     HttpDaemon( TQObject* parent=0 ) :
 	TQServerSocket(8080,1,parent)
@@ -84,7 +84,7 @@ private slots:
 // the actions of the server.
 class HttpInfo : public TQVBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     HttpInfo()
     {

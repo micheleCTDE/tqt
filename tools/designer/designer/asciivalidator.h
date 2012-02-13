@@ -40,7 +40,7 @@
 
 class AsciiValidator: public TQValidator
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     AsciiValidator( TQObject * parent, const char *name = 0 );
     AsciiValidator( bool funcName, TQObject * parent, const char *name = 0 );

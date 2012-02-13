@@ -18,7 +18,7 @@
 
 class ListenDND : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ListenDND( TQWidget *w )

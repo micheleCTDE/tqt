@@ -63,8 +63,8 @@ void Uic::createSubDecl( const TQDomElement &e, const TQString& subClass )
     out << "class " << subClass << " : public " << nameOfClass << endl;
     out << "{" << endl;
 
-/* tmake ignore Q_OBJECT */
-    out << "    Q_OBJECT" << endl;
+/* tmake ignore TQ_OBJECT */
+    out << "    TQ_OBJECT" << endl;
     out << endl;
     out << "public:" << endl;
 

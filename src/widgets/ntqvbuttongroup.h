@@ -49,7 +49,7 @@
 
 class Q_EXPORT TQVButtonGroup : public TQButtonGroup
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQVButtonGroup( TQWidget* parent=0, const char* name=0 );
     TQVButtonGroup( const TQString &title, TQWidget* parent=0, const char* name=0 );
@@ -57,7 +57,7 @@ public:
     ~TQVButtonGroup();
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQVButtonGroup( const TQVButtonGroup & );
     TQVButtonGroup &operator=( const TQVButtonGroup & );
 #endif

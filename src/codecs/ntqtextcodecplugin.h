@@ -52,7 +52,7 @@ class TQTextCodecPluginPrivate;
 
 class Q_EXPORT TQTextCodecPlugin : public TQGPlugin
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQTextCodecPlugin();
     ~TQTextCodecPlugin();

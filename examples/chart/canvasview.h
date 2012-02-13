@@ -12,7 +12,7 @@ class TQPoint;
 
 class CanvasView : public TQCanvasView
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     CanvasView( TQCanvas *canvas, ElementVector *elements,
 		TQWidget* parent = 0, const char* name = "canvas view",

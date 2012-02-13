@@ -237,7 +237,7 @@
     <keyword ref="ntqapplication.html#x11ProcessEvent">x11ProcessEvent</keyword>
     <keyword ref="ntqapplication.html#~QApplication">~QApplication</keyword>
     <keyword ref="ntqapplication.html#Q_ASSERT">Q_ASSERT</keyword>
-    <keyword ref="ntqapplication.html#Q_CHECK_PTR">Q_CHECK_PTR</keyword>
+    <keyword ref="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</keyword>
     <keyword ref="ntqapplication.html#qAddPostRoutine">qAddPostRoutine</keyword>
     <keyword ref="ntqapplication.html#qDebug">qDebug</keyword>
     <keyword ref="ntqapplication.html#qFatal">qFatal</keyword>

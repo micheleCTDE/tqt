@@ -64,7 +64,7 @@ struct CompletionEntry
 
 class EditorCompletion : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     EditorCompletion( Editor *e );

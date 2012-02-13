@@ -145,7 +145,7 @@
 TQBitArray::TQBitArray() : TQByteArray( 0, 0 )
 {
     bitarr_data *x = new bitarr_data;
-    Q_CHECK_PTR( x );
+    TQ_CHECK_PTR( x );
     x->nbits = 0;
     setSharedBlock( x );
 }
@@ -159,7 +159,7 @@ TQBitArray::TQBitArray() : TQByteArray( 0, 0 )
 TQBitArray::TQBitArray( uint size ) : TQByteArray( 0, 0 )
 {
     bitarr_data *x = new bitarr_data;
-    Q_CHECK_PTR( x );
+    TQ_CHECK_PTR( x );
     x->nbits = 0;
     setSharedBlock( x );
     resize( size );

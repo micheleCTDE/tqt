@@ -16,7 +16,7 @@ class TQCheckBox;
 
 class RangeControls : public TQVBox
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     RangeControls( TQWidget *parent = 0, const char *name = 0 );

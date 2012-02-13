@@ -59,7 +59,7 @@ The Movies example displays MNG and animated GIF files using the <a href="ntqmov
 
 
 class MovieScreen : public <a href="ntqframe.html">TQFrame</a> {
-    <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+    <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
     <a href="ntqmovie.html">TQMovie</a> movie;
     <a href="ntqstring.html">TQString</a> filename;
     <a href="ntqsize.html">TQSize</a> sh;
@@ -259,7 +259,7 @@ public:
 // A TQFileDialog that chooses movies.
 //
 class MovieStarter: public <a href="ntqfiledialog.html">TQFileDialog</a> {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     MovieStarter(const char *dir);
 

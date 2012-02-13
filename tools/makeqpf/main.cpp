@@ -139,7 +139,7 @@ public:
 
 class MakeTQPF : public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
     TQListView* view;
 public:
     MakeTQPF()

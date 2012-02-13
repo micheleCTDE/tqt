@@ -22,7 +22,7 @@ class TQDragObject;
 
 class DropSite: public TQLabel
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     DropSite( TQWidget * parent = 0, const char * name = 0 );
     ~DropSite();
@@ -42,7 +42,7 @@ protected:
 };
 
 class DragMoviePlayer : public TQObject {
-    Q_OBJECT
+    TQ_OBJECT
     TQDragObject* dobj;
     TQMovie movie;
 public:

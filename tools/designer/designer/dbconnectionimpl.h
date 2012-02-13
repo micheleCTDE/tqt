@@ -42,7 +42,7 @@ class TQGridLayout;
 
 class DatabaseConnectionEditor : public DatabaseConnectionEditorBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     DatabaseConnectionEditor( DatabaseConnection* connection, TQWidget* parent = 0,

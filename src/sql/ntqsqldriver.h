@@ -53,7 +53,7 @@
 #include "ntqmap.h"
 #endif // QT_H
 
-#if !defined( QT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )
+#if !defined( TQT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )
 #define TQM_EXPORT_SQL
 #else
 #define TQM_EXPORT_SQL Q_EXPORT
@@ -68,7 +68,7 @@ class TQSqlDatabase;
 class TQM_EXPORT_SQL TQSqlDriver : public TQObject
 {
     friend class TQSqlDatabase;
-    Q_OBJECT
+    TQ_OBJECT
 public:
     enum DriverFeature { Transactions, QuerySize, BLOB, Unicode, PreparedQueries,
 			 NamedPlaceholders, PositionalPlaceholders };
@@ -115,7 +115,7 @@ private:
     // ### This class needs a d-pointer in 4.0.
     int		          dbState;
     TQSqlError	          error;
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQSqlDriver( const TQSqlDriver & );
     TQSqlDriver &operator=( const TQSqlDriver & );
 #endif

@@ -53,7 +53,7 @@ class TQMultiLineEditData;
 
 class Q_EXPORT TQMultiLineEdit : public TQTextEdit
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( int numLines READ numLines )
     Q_PROPERTY( bool atBeginning READ atBeginning )
     Q_PROPERTY( bool atEnd READ atEnd )
@@ -130,7 +130,7 @@ private:
     TQMultiLineEditData *d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQMultiLineEdit( const TQMultiLineEdit & );
     TQMultiLineEdit &operator=( const TQMultiLineEdit & );
 #endif

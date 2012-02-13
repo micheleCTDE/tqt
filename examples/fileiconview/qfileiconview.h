@@ -30,7 +30,7 @@ class TQResizeEvent;
 
 class TQtFileIconDrag : public TQIconDrag
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQtFileIconDrag( TQWidget * dragSource, const char* name = 0 );
@@ -53,7 +53,7 @@ private:
 class TQtFileIconViewItem;
 class TQtFileIconView : public TQIconView
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     TQtFileIconView( const TQString &dir, TQWidget *parent = 0, const char *name = 0 );

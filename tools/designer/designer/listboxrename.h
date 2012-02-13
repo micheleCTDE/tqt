@@ -41,7 +41,7 @@ class TQLineEdit;
 
 class ListBoxRename : public TQObject
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ListBoxRename( TQListBox * eventSource, const char * name = 0 );
     bool eventFilter( TQObject *, TQEvent * event );

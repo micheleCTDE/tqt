@@ -612,7 +612,7 @@ bool TQPicture::exec( TQPainter *painter, TQDataStream &s, int nrecords )
 		    painter->setTabArray( 0 );
 		} else {
 		    int *ta = new int[i_16];
-		    Q_CHECK_PTR( ta );
+		    TQ_CHECK_PTR( ta );
 		    for ( int i=0; i<i_16; i++ ) {
 			s >> i1_16;
 			ta[i] = i1_16;

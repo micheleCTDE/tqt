@@ -26,7 +26,7 @@ class TQSpinBox;
 
 class Canvas : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Canvas( TQWidget *parent = 0, const char *name = 0 );
@@ -65,7 +65,7 @@ protected:
 
 class Scribble : public TQMainWindow
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     Scribble( TQWidget *parent = 0, const char *name = 0 );

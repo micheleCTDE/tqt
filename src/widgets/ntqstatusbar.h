@@ -53,7 +53,7 @@ class TQStatusBarPrivate;
 
 class Q_EXPORT TQStatusBar: public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_PROPERTY( bool sizeGripEnabled READ isSizeGripEnabled WRITE setSizeGripEnabled )
 
 public:
@@ -85,7 +85,7 @@ protected:
 private:
     TQStatusBarPrivate * d;
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQStatusBar( const TQStatusBar & );
     TQStatusBar& operator=( const TQStatusBar & );
 #endif

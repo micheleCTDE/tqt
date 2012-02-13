@@ -225,7 +225,7 @@ Option::internalParseCommandLine(int argc, char **argv, int skip)
 	    } else if(opt == "d") {
 		Option::debug_level++;
 	    } else if(opt == "version" || opt == "v" || opt == "-version") {
-		fprintf(stderr, "Qmake version: %s (TQt %s)\n", qmake_version(), QT_VERSION_STR);
+		fprintf(stderr, "Qmake version: %s (TQt %s)\n", qmake_version(), TQT_VERSION_STR);
 		fprintf(stderr, "Qmake is free software from Trolltech ASA.\n");
 		return QMAKE_CMDLINE_BAIL;
 	    } else if(opt == "h" || opt == "help") {

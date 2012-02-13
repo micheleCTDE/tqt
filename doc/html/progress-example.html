@@ -160,7 +160,7 @@ private:
 
 class CPUWaster : public <a href="ntqwidget.html">TQWidget</a>
 {
-    <a href="metaobjects.html#Q_OBJECT">Q_OBJECT</a>
+    <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
 
     enum { first_draw_item = 1000, last_draw_item = 1006 };
 
@@ -183,10 +183,10 @@ public:
         pb(0)
     {
         menubar = new <a href="ntqmenubar.html">TQMenuBar</a>( this, "menu" );
-        <a href="ntqapplication.html#Q_CHECK_PTR">Q_CHECK_PTR</a>( menubar );
+        <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( menubar );
 
         <a href="ntqpopupmenu.html">TQPopupMenu</a>* file = new <a href="ntqpopupmenu.html">TQPopupMenu</a>();
-        <a href="ntqapplication.html#Q_CHECK_PTR">Q_CHECK_PTR</a>( file );
+        <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( file );
         menubar-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;File", file );
         for (int i=first_draw_item; i&lt;=last_draw_item; i++)
             file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( drawItemText(i), i );
@@ -195,7 +195,7 @@ public:
         file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "Quit", qApp,  SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
 
         options = new <a href="ntqpopupmenu.html">TQPopupMenu</a>();
-        <a href="ntqapplication.html#Q_CHECK_PTR">Q_CHECK_PTR</a>( options );
+        <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( options );
         menubar-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Options", options );
         td_id = options-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "Timer driven", this, SLOT(timerDriven()) );
         ld_id = options-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "Loop driven", this, SLOT(loopDriven()) );

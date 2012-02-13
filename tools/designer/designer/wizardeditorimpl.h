@@ -44,7 +44,7 @@ class FormWindow;
 
 class WizardEditor : public WizardEditorBase
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     WizardEditor( TQWidget *parent, TQWizard *wizard, FormWindow *fw );

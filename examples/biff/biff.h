@@ -17,7 +17,7 @@
 
 class Biff : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     Biff( TQWidget *parent=0, const char *name=0 );
 

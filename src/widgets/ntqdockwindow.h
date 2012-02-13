@@ -64,7 +64,7 @@ class TQWindowsXPStyle;
 
 class Q_EXPORT TQDockWindow : public TQFrame
 {
-    Q_OBJECT
+    TQ_OBJECT
     Q_ENUMS( CloseMode Place )
     Q_PROPERTY( int closeMode READ closeMode  WRITE setCloseMode ) //### this shouldn't be of type int?!
     Q_PROPERTY( bool resizeEnabled READ isResizeEnabled  WRITE setResizeEnabled )
@@ -219,7 +219,7 @@ private:
     TQDockWindowPrivate *d;
 
 private:	// Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQDockWindow( const TQDockWindow & );
     TQDockWindow& operator=( const TQDockWindow & );
 #endif

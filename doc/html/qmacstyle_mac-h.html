@@ -95,7 +95,7 @@ class TQMacStylePrivate;
 
 class Q_EXPORT_STYLE_MAC TQMacStyle : public TQWindowsStyle
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQMacStyle( );
     virtual ~TQMacStyle();
@@ -171,7 +171,7 @@ protected:
     bool event(TQEvent *);
 
 private:        // Disabled copy constructor and operator=
-#if defined(Q_DISABLE_COPY)
+#if defined(TQ_DISABLE_COPY)
     TQMacStyle( const TQMacStyle &amp; );
     TQMacStyle&amp; operator=( const TQMacStyle &amp; );
 #endif

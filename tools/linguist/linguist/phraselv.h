@@ -69,7 +69,7 @@ private:
 
 class PhraseLV : public TQListView
 {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     PhraseLV( TQWidget *parent, const char *name );
     ~PhraseLV();

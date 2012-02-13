@@ -81,7 +81,7 @@ private:
 };
 
 class TQNPWidget : public TQWidget {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     TQNPWidget();
     ~TQNPWidget();
@@ -98,7 +98,7 @@ private:
 };
 
 class TQNPInstance : public TQObject {
-    Q_OBJECT
+    TQ_OBJECT
 public:
     ~TQNPInstance();
 

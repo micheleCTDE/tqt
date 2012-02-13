@@ -2435,7 +2435,7 @@ TQRegion::TQRegion()
     if ( !empty_region ) {			// avoid too many allocs
 	qAddPostRoutine( cleanup_empty_region );
 	empty_region = new TQRegion( TRUE );
-	Q_CHECK_PTR( empty_region );
+	TQ_CHECK_PTR( empty_region );
     }
     data = empty_region->data;
     data->ref();
@@ -2448,7 +2448,7 @@ TQRegion::TQRegion()
 TQRegion::TQRegion( bool is_null )
 {
     data = new TQRegionData;
-    Q_CHECK_PTR( data );
+    TQ_CHECK_PTR( data );
     data->region = new TQRegionPrivate;
     data->is_null = is_null;
     data->rgn = 0;
@@ -2471,13 +2471,13 @@ TQRegion::TQRegion( const TQRect &r, RegionType t )
 	if ( !empty_region ) {			// avoid too many allocs
 	    qAddPostRoutine( cleanup_empty_region );
 	    empty_region = new TQRegion( TRUE );
-	    Q_CHECK_PTR( empty_region );
+	    TQ_CHECK_PTR( empty_region );
 	}
 	data = empty_region->data;
 	data->ref();
     } else {
 	data = new TQRegionData;
-	Q_CHECK_PTR( data );
+	TQ_CHECK_PTR( data );
 	data->is_null = FALSE;
 	data->rgn = 0;
 	data->xrectangles = 0;
@@ -2508,7 +2508,7 @@ TQRegion::TQRegion( const TQPointArray &a, bool winding )
 {
     if (a.size() > 2) {
 	data = new TQRegionData;
-	Q_CHECK_PTR( data );
+	TQ_CHECK_PTR( data );
 	data->is_null = FALSE;
 	data->rgn = 0;
 	data->xrectangles = 0;
@@ -2518,7 +2518,7 @@ TQRegion::TQRegion( const TQPointArray &a, bool winding )
 	if ( !empty_region ) {
 	    qAddPostRoutine( cleanup_empty_region );
 	    empty_region = new TQRegion( TRUE );
-	    Q_CHECK_PTR( empty_region );
+	    TQ_CHECK_PTR( empty_region );
 	}
 	data = empty_region->data;
 	data->ref();
@@ -2553,13 +2553,13 @@ TQRegion::TQRegion( const TQBitmap & bm )
 	if ( !empty_region ) {			// avoid too many allocs
 	    qAddPostRoutine( cleanup_empty_region );
 	    empty_region = new TQRegion( TRUE );
-	    Q_CHECK_PTR( empty_region );
+	    TQ_CHECK_PTR( empty_region );
 	}
 	data = empty_region->data;
 	data->ref();
     } else {
 	data = new TQRegionData;
-	Q_CHECK_PTR( data );
+	TQ_CHECK_PTR( data );
 	data->is_null = FALSE;
 	data->rgn = 0;
 	data->xrectangles = 0;

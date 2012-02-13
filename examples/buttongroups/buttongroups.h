@@ -17,7 +17,7 @@ class TQRadioButton;
 
 class ButtonsGroups : public TQWidget
 {
-    Q_OBJECT
+    TQ_OBJECT
 
 public:
     ButtonsGroups( TQWidget *parent = 0, const char *name = 0 );
