@@ -1328,7 +1328,7 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 		if(d->newdocks.count() == 1)
 		    TQTimer::singleShot(0, this, SLOT(dockWindowsShow()));
 	    }
-	} else if(e->type() == TQEvent::Hide && !e->spontaneous() && !qstrncmp(o->name(), "TQMagicDock_", 11)) {
+	} else if(e->type() == TQEvent::Hide && !e->spontaneous() && !tqstrncmp(o->name(), "TQMagicDock_", 11)) {
 //	    d->mainwindow->close();
 	}
 	return TQWidget::eventFilter(o, e);
