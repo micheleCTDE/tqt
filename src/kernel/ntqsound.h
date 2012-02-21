@@ -96,7 +96,7 @@ private:
   TQAuBucket is whatever you want.
 */
 
-class TQAuBucket {
+class Q_EXPORT TQAuBucket {
 public:
     virtual ~TQAuBucket();
 };
