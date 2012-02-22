@@ -52,7 +52,7 @@
 
 class TQSqlRecordPrivate;
 
-class TQSqlRecordShared : public TQShared
+class Q_EXPORT TQSqlRecordShared : public TQShared
 {
 public:
     TQSqlRecordShared( TQSqlRecordPrivate* sqlRecordPrivate )
