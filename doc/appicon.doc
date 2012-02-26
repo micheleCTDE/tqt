@@ -142,12 +142,12 @@ the icon path.
 
 Application icons can be installed for use by all users, or on a per-user basis.
 A user currently logged into their KDE desktop can discover these locations
-by using \link http://developer.kde.org/documentation/other/kde-config.html
-kde-config\endlink, for example,
+by using \link http://developer.kde.org/documentation/other/tde-config.html
+tde-config\endlink, for example,
 by typing the following in a terminal window:
 
 \code
-kde-config --path icon
+tde-config --path icon
 \endcode
 
 Typically, the list of colon-separated paths printed to stdout includes the
