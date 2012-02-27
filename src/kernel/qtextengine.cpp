@@ -150,7 +150,7 @@ static TQChar::Direction basicDirection( const TQString &str )
 }
 
 
-static void qAppendItems(TQTextEngine *engine, int &start, int &stop, BidiControl &control, TQChar::Direction dir )
+static void tqAppendItems(TQTextEngine *engine, int &start, int &stop, BidiControl &control, TQChar::Direction dir )
 {
     TQScriptItemArray &items = engine->items;
     const TQChar *text = engine->string.unicode();
@@ -244,7 +244,7 @@ static void qAppendItems(TQTextEngine *engine, int &start, int &stop, BidiContro
 }
 
 typedef void (* fAppendItems)(TQTextEngine *, int &start, int &stop, BidiControl &control, TQChar::Direction dir);
-static fAppendItems appendItems = qAppendItems;
+static fAppendItems appendItems = tqAppendItems;
 
 // creates the next TQScript items.
 static void bidiItemize( TQTextEngine *engine, bool rightToLeft, int mode )

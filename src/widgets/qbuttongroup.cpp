@@ -499,7 +499,7 @@ void TQButtonGroup::setRadioButtonExclusive( bool on)
 
 void TQButtonGroup::moveFocus( int key )
 {
-    TQWidget * f = qApp->focusWidget();
+    TQWidget * f = tqApp->focusWidget();
 
     TQButtonItem * i;
     i = buttons->first();

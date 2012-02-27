@@ -353,7 +353,7 @@ void TQCheckBox::updateMask()
 bool TQCheckBox::hitButton( const TQPoint &pos ) const
 {
     TQRect r = TQStyle::visualRect( style().subRect( TQStyle::SR_CheckBoxFocusRect, this ), this );
-    if ( qApp->reverseLayout() ) {
+    if ( tqApp->reverseLayout() ) {
 	r.setRight( width() );
     } else {
 	r.setLeft( 0 );

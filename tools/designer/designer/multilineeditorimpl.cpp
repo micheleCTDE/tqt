@@ -265,7 +265,7 @@ int MultiLineEditor::exec()
 {
     res = 1;
     show();
-    qApp->enter_loop();
+    tqApp->enter_loop();
     return res;
 }
 
@@ -315,7 +315,7 @@ void MultiLineEditor::cancelClicked()
 
 void MultiLineEditor::closeEvent( TQCloseEvent *e )
 {
-    qApp->exit_loop();
+    tqApp->exit_loop();
     MultiLineEditorBase::closeEvent( e );
 }
 

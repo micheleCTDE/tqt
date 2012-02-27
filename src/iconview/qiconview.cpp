@@ -5434,7 +5434,7 @@ void TQIconView::focusOutEvent( TQFocusEvent* )
     if (style().styleHint( TQStyle::SH_ItemView_ChangeHighlightOnFocus, this )) {
 	d->inMenuMode =
 	    TQFocusEvent::reason() == TQFocusEvent::Popup ||
- 	    (qApp->focusWidget() && qApp->focusWidget()->inherits("TQMenuBar"));
+ 	    (tqApp->focusWidget() && tqApp->focusWidget()->inherits("TQMenuBar"));
  	if ( !d->inMenuMode )
 	    repaintSelectedItems();
     }

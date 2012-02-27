@@ -208,7 +208,7 @@ directly:
     void same_global_function( LoginWidget *logwid )
     {
         QLabel *label = new QLabel(
-                qApp->translate("LoginWidget", "Password:"),
+                tqApp->translate("LoginWidget", "Password:"),
                 logwid );
     }
 \endcode
@@ -245,7 +245,7 @@ Example of QT_TRANSLATE_NOOP():
 
     QString global_greeting( int greet_type )
     {
-        return qApp->translate( "FriendlyConversation",
+        return tqApp->translate( "FriendlyConversation",
                                 greeting_strings[greet_type] );
     }
 \endcode

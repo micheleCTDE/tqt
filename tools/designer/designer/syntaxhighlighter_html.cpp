@@ -41,12 +41,12 @@
 SyntaxHighlighter_HTML::SyntaxHighlighter_HTML()
     : TQTextPreProcessor(), lastFormat( 0 ), lastFormatId( -1 )
 {
-    TQFont f( qApp->font() );
+    TQFont f( tqApp->font() );
 
-    addFormat(Standard, new TQTextFormat(f, qApp->palette().color(TQPalette::Active, TQColorGroup::Text)));
-    addFormat(Keyword, new TQTextFormat(f, qApp->palette().color(TQPalette::Active, TQColorGroup::Dark)));
-    addFormat(Attribute, new TQTextFormat(f, qApp->palette().color(TQPalette::Active, TQColorGroup::Link)));
-    addFormat(AttribValue, new TQTextFormat(f, qApp->palette().color(TQPalette::Active, TQColorGroup::LinkVisited)));
+    addFormat(Standard, new TQTextFormat(f, tqApp->palette().color(TQPalette::Active, TQColorGroup::Text)));
+    addFormat(Keyword, new TQTextFormat(f, tqApp->palette().color(TQPalette::Active, TQColorGroup::Dark)));
+    addFormat(Attribute, new TQTextFormat(f, tqApp->palette().color(TQPalette::Active, TQColorGroup::Link)));
+    addFormat(AttribValue, new TQTextFormat(f, tqApp->palette().color(TQPalette::Active, TQColorGroup::LinkVisited)));
 }
 
 SyntaxHighlighter_HTML::~SyntaxHighlighter_HTML()

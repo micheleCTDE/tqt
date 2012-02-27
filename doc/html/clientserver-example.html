@@ -170,7 +170,7 @@ public:
 
         connect( server, SIGNAL(newConnect(ClientSocket*)),
                 SLOT(newConnect(ClientSocket*)) );
-        connect( quit, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), qApp,
+        connect( quit, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), tqApp,
                 SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
     }
 
@@ -249,7 +249,7 @@ public:
 
 <a name="x792"></a>        connect( send, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), SLOT(sendToServer()) );
         connect( close, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), SLOT(closeConnection()) );
-        connect( quit, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), qApp, SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+        connect( quit, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), tqApp, SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
 
         // create the socket and connect various of its signals
         socket = new <a href="ntqsocket.html">TQSocket</a>( this );

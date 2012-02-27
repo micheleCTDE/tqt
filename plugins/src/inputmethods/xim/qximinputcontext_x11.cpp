@@ -628,8 +628,8 @@ bool TQXIMInputContext::x11FilterEvent( TQWidget *keywidget, XEvent *event )
 	        if ( focus_widget )
 		    keywidget = (TQETWidget*)focus_widget;
 	        if ( !keywidget ) {
-		    if ( qApp->inPopupMode() ) // no focus widget, see if we have a popup
-		        keywidget = (TQETWidget*) qApp->activePopupWidget();
+		    if ( tqApp->inPopupMode() ) // no focus widget, see if we have a popup
+		        keywidget = (TQETWidget*) tqApp->activePopupWidget();
 		    else if ( widget )
 		        keywidget = (TQETWidget*)widget->topLevelWidget();
 	        }

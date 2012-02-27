@@ -515,7 +515,7 @@ MessageEditor::MessageEditor( MetaTranslator * t, TQWidget * parent,
 	     this, SIGNAL(cutAvailable(bool)) );
     connect( editorPage->translationMed, SIGNAL(copyAvailable(bool)),
 	     this, SIGNAL(copyAvailable(bool)) );
-    connect( qApp->clipboard(), SIGNAL(dataChanged()),
+    connect( tqApp->clipboard(), SIGNAL(dataChanged()),
 	     this, SLOT(updateCanPaste()) );
     connect( phraseLv, SIGNAL(doubleClicked(TQListViewItem *)),
 	     this, SLOT(insertPhraseInTranslation(TQListViewItem *)) );
@@ -814,7 +814,7 @@ void MessageEditor::updateCanPaste()
 {
     bool oldCanPaste = canPaste;
     canPaste = ( !editorPage->translationMed->isReadOnly() &&
-		 !qApp->clipboard()->text().isNull() );
+		 !tqApp->clipboard()->text().isNull() );
     if ( canPaste != oldCanPaste )
 	emit pasteAvailable( canPaste );
 }

@@ -4308,7 +4308,7 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
 		    bool close = i->isOpen();
 		    setOpen( i, !close );
 		    // ### Looks dangerous, removed because of reentrance problems
-		    // qApp->processEvents();
+		    // tqApp->processEvents();
 		    if ( !d->focusItem ) {
 			d->focusItem = i;
 			repaintItem( d->focusItem );
@@ -4518,7 +4518,7 @@ void TQListView::contentsMouseReleaseEventEx( TQMouseEvent * e )
 		bool close = i->isOpen();
 		setOpen( i, !close );
 		// ### Looks dangerous, removed because of reentrance problems
-		// qApp->processEvents();
+		// tqApp->processEvents();
 		if ( !d->focusItem ) {
 		    d->focusItem = i;
 		    repaintItem( d->focusItem );
@@ -4845,7 +4845,7 @@ void TQListView::focusOutEvent( TQFocusEvent* )
     if ( style().styleHint( TQStyle::SH_ItemView_ChangeHighlightOnFocus, this ) ) {
 	d->inMenuMode =
 	    TQFocusEvent::reason() == TQFocusEvent::Popup
-	    || (qApp->focusWidget() && qApp->focusWidget()->inherits("TQMenuBar"));
+	    || (tqApp->focusWidget() && tqApp->focusWidget()->inherits("TQMenuBar"));
 	if ( !d->inMenuMode ) {
 	    bool db = d->useDoubleBuffer;
 	    d->useDoubleBuffer = TRUE;

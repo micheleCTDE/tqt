@@ -30,7 +30,7 @@ void ListEditor::addItem()
 {
     TQListViewItem *i = new TQListViewItem( listview, listview->lastItem() );
     i->setRenameEnabled( 0, TRUE );
-    qApp->processEvents();
+    tqApp->processEvents();
     i->startRename( 0 );
 }
 

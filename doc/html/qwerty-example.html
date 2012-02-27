@@ -153,7 +153,7 @@ enum { Uni = 0, MBug = 1, Lat1 = 2, Local = 3, Guess = 4, Codec = 5 };
 #endif
     file-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
     file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Close", this, SLOT(<a href="ntqwidget.html#close">close</a>()),ALT+Key_W );
-<a name="x358"></a>    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Quit",  qApp, SLOT(<a href="ntqapplication.html#closeAllWindows">closeAllWindows</a>()),     ALT+Key_Q );
+<a name="x358"></a>    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Quit",  tqApp, SLOT(<a href="ntqapplication.html#closeAllWindows">closeAllWindows</a>()),     ALT+Key_Q );
 
 <a name="x386"></a>    <a href="ntqobject.html#connect">connect</a>( save_as, SIGNAL(<a href="ntqpopupmenu.html#activated">activated</a>(int)), this, SLOT(saveAsEncoding(int)) );
     <a href="ntqobject.html#connect">connect</a>( open_as, SIGNAL(<a href="ntqpopupmenu.html#activated">activated</a>(int)), this, SLOT(openAsEncoding(int)) );
@@ -231,8 +231,8 @@ void <a name="f236"></a>Editor::rebuildCodecList()
 void <a name="f237"></a>Editor::newDoc()
 {
     Editor *ed = new Editor;
-    if ( qApp-&gt;<a href="ntqapplication.html#desktop">desktop</a>()-&gt;size().width() &lt; 450
-         || qApp-&gt;<a href="ntqapplication.html#desktop">desktop</a>()-&gt;size().height() &lt; 450 ) {
+    if ( tqApp-&gt;<a href="ntqapplication.html#desktop">desktop</a>()-&gt;size().width() &lt; 450
+         || tqApp-&gt;<a href="ntqapplication.html#desktop">desktop</a>()-&gt;size().height() &lt; 450 ) {
 <a name="x413"></a>        ed-&gt;<a href="ntqwidget.html#showMaximized">showMaximized</a>();
     } else {
         ed-&gt;<a href="ntqwidget.html#resize">resize</a>( 400, 400 );
@@ -476,8 +476,8 @@ int main( int argc, char **argv )
     <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
 
 
-<a name="x414"></a>    bool isSmall =  qApp-&gt;<a href="ntqapplication.html#desktop">desktop</a>()-&gt;size().width() &lt; 450
-                  || qApp-&gt;<a href="ntqapplication.html#desktop">desktop</a>()-&gt;size().height() &lt; 450;
+<a name="x414"></a>    bool isSmall =  tqApp-&gt;<a href="ntqapplication.html#desktop">desktop</a>()-&gt;size().width() &lt; 450
+                  || tqApp-&gt;<a href="ntqapplication.html#desktop">desktop</a>()-&gt;size().height() &lt; 450;
 
     int i;
     for ( i= argc &lt;= 1 ? 0 : 1; i&lt;argc; i++ ) {

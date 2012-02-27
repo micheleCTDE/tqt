@@ -324,7 +324,7 @@ TicTacToe::TicTacToe( int boardSize, TQWidget *parent, const char *name )
     newGame = new TQPushButton( "Play!", this );
     connect( newGame, SIGNAL(clicked()), SLOT(newGameClicked()) );
     quit = new TQPushButton( "Quit", this );
-    connect( quit, SIGNAL(clicked()), qApp, SLOT(quit()) );
+    connect( quit, SIGNAL(clicked()), tqApp, SLOT(quit()) );
     TQHBoxLayout * b = new TQHBoxLayout;
     l->addLayout( b );
     b->addWidget( newGame );

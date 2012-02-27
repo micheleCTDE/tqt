@@ -86,7 +86,7 @@
 	// This will fill the colormap with colors ranging from
 	// black to white.
 	for ( int i = 0; i < colormap.size(); i++ )
-	    colormap.setEntry( i, qRgb( i, i, i ) );
+	    colormap.setEntry( i, tqRgb( i, i, i ) );
 
 	widget.setColormap( colormap );
 	widget.show();
@@ -273,15 +273,15 @@ int TQGLColormap::findNearest( TQRgb color ) const
 	return idx;
     int mapSize = size();
     int mindist = 200000;
-    int r = qRed( color );
-    int g = qGreen( color );
-    int b = qBlue( color );
+    int r = tqRed( color );
+    int g = tqGreen( color );
+    int b = tqBlue( color );
     int rx, gx, bx, dist;
     for ( int i=0; i < mapSize; i++ ) {
 	TQRgb ci = d->cells[i];
-	rx = r - qRed( ci );
-	gx = g - qGreen( ci );
-	bx = b - qBlue( ci );
+	rx = r - tqRed( ci );
+	gx = g - tqGreen( ci );
+	bx = b - tqBlue( ci );
 	dist = rx*rx + gx*gx + bx*bx;	// calculate distance
 	if ( dist < mindist ) {		// minimal?
 	    mindist = dist;

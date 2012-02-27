@@ -50,7 +50,7 @@ int main( int argc, char **argv )
 	}
     }
 
-    TQObject::connect(qApp, SIGNAL(lastWindowClosed()), qApp, SLOT(quit()));
+    TQObject::connect(tqApp, SIGNAL(lastWindowClosed()), tqApp, SLOT(quit()));
 
     return a.exec();
 }

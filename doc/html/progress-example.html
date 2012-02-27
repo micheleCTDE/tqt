@@ -192,7 +192,7 @@ public:
             file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( drawItemText(i), i );
 <a name="x67"></a>        connect( menubar, SIGNAL(<a href="ntqmenubar.html#activated">activated</a>(int)), this, SLOT(doMenuItem(int)) );
 <a name="x69"></a>        file-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
-        file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "Quit", qApp,  SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+        file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "Quit", tqApp,  SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
 
         options = new <a href="ntqpopupmenu.html">TQPopupMenu</a>();
         <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( options );

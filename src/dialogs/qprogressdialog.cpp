@@ -143,7 +143,7 @@ TQProgressDialog progress( "Copying files...", "Abort Copy", numFiles,
                           this, "progress", TRUE );
 for ( int i = 0; i < numFiles; i++ ) {
     progress.setProgress( i );
-    qApp->processEvents();
+    tqApp->processEvents();
 
     if ( progress.wasCanceled() )
         break;
@@ -580,7 +580,7 @@ void TQProgressDialog::setProgress( int progress )
 
     if ( d->shown_once ) {
 	if (testWFlags(WShowModal))
-	    qApp->processEvents();
+	    tqApp->processEvents();
     } else {
 	if ( progress == 0 ) {
 #ifndef QT_NO_CURSOR

@@ -316,7 +316,7 @@ void TextEdit::fileClose()
 
 void TextEdit::fileExit()
 {
-    qApp->quit();
+    tqApp->quit();
 }
 
 void TextEdit::editUndo()

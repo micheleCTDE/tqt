@@ -132,10 +132,10 @@ void Frame::setStyle( const TQString& style )
 void Frame::updateTranslators()
 {
     if ( !qt_translator ) {
-	qt_translator = new TQTranslator( qApp );
-	translator = new TQTranslator( qApp );
-	qApp->installTranslator( qt_translator );
-	qApp->installTranslator( translator );
+	qt_translator = new TQTranslator( tqApp );
+	translator = new TQTranslator( tqApp );
+	tqApp->installTranslator( qt_translator );
+	tqApp->installTranslator( translator );
     }
 
     TQString base = TQDir("../../translations").absPath();

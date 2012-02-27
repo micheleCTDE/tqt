@@ -371,7 +371,7 @@ void TQAnimationWriter::appendFrame(const TQImage& frm, const TQPoint& offset)
 			if ( i == alignx ) {
 			    // All the same
 			    for (i=0; i<alignx; i++) {
-				ld[x+i] = qRgba(0,0,0,0);
+				ld[x+i] = tqRgba(0,0,0,0);
 			    }
 			} else {
 			    // Some different
@@ -385,7 +385,7 @@ void TQAnimationWriter::appendFrame(const TQImage& frm, const TQPoint& offset)
 			if ( li[x] != lp[x] )
 			    ld[x] = 0xff000000 | li[x];
 			else
-			    ld[x] = qRgba(0,0,0,0);
+			    ld[x] = tqRgba(0,0,0,0);
 		    }
 		}
 	    }

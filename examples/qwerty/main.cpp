@@ -16,8 +16,8 @@ int main( int argc, char **argv )
     TQApplication a( argc, argv );
 
     
-    bool isSmall =  qApp->desktop()->size().width() < 450 
-		  || qApp->desktop()->size().height() < 450;
+    bool isSmall =  tqApp->desktop()->size().width() < 450 
+		  || tqApp->desktop()->size().height() < 450;
     
     int i;
     for ( i= argc <= 1 ? 0 : 1; i<argc; i++ ) {

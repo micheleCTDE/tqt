@@ -100,7 +100,7 @@ MyRichText::MyRichText( TQWidget *parent, const char *name )
 
     bPrev->setEnabled( FALSE );
 
-    connect( bClose, SIGNAL( clicked() ), qApp, SLOT( quit() ) );
+    connect( bClose, SIGNAL( clicked() ), tqApp, SLOT( quit() ) );
     connect( bPrev, SIGNAL( clicked() ), this, SLOT( prev() ) );
     connect( bNext, SIGNAL( clicked() ), this, SLOT( next() ) );
 

@@ -210,7 +210,7 @@ int TQEventLoop::enterLoop()
 	d->quitnow  = FALSE;
 	d->exitloop = FALSE;
 	d->shortcut = FALSE;
-	emit qApp->aboutToQuit();
+	emit tqApp->aboutToQuit();
 
 	// send deferred deletes
 	TQApplication::sendPostedEvents( 0, TQEvent::DeferredDelete );

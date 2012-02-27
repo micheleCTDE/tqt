@@ -66,7 +66,7 @@ HelpWindow::HelpWindow( const TQString& home_, const TQString& _path,
     file->insertItem( tr("&Print"), this, SLOT( print() ), CTRL+Key_P );
     file->insertSeparator();
     file->insertItem( tr("&Close"), this, SLOT( close() ), CTRL+Key_Q );
-    file->insertItem( tr("E&xit"), qApp, SLOT( closeAllWindows() ), CTRL+Key_X );
+    file->insertItem( tr("E&xit"), tqApp, SLOT( closeAllWindows() ), CTRL+Key_X );
 
     // The same three icons are used twice each.
     TQIconSet icon_back( TQPixmap("back.xpm") );

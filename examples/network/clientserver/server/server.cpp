@@ -122,7 +122,7 @@ public:
 
 	connect( server, SIGNAL(newConnect(ClientSocket*)),
 		SLOT(newConnect(ClientSocket*)) );
-	connect( quit, SIGNAL(clicked()), qApp,
+	connect( quit, SIGNAL(clicked()), tqApp,
 		SLOT(quit()) );
     }
 

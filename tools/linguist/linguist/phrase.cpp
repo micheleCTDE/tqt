@@ -130,7 +130,7 @@ bool QphHandler::fatalError( const TQXmlParseException& exception )
 	msg.sprintf( "Parse error at line %d, column %d (%s).",
 		     exception.lineNumber(), exception.columnNumber(),
 		     exception.message().latin1() );
-	TQMessageBox::information( qApp->mainWidget(),
+	TQMessageBox::information( tqApp->mainWidget(),
 				  TQObject::tr("TQt Linguist"), msg );
     }
     return FALSE;

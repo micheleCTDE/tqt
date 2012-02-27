@@ -192,7 +192,7 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 		}
 
 		nevents++;
-		if ( qApp->x11ProcessEvent( &event ) == 1 )
+		if ( tqApp->x11ProcessEvent( &event ) == 1 )
 		    return TRUE;
 	    }
 	}
@@ -301,7 +301,7 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 
     // we are awake, broadcast it
     emit awake();
-    emit qApp->guiThreadAwake();
+    emit tqApp->guiThreadAwake();
 
     if (nsel == -1) {
 	if (errno == EBADF) {

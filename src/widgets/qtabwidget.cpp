@@ -961,7 +961,7 @@ bool TQTabWidget::eventFilter( TQObject *o, TQEvent * e)
 			page = 0;
 		}
 		setCurrentPage( page );
-		if ( !qApp->focusWidget() )
+		if ( !tqApp->focusWidget() )
 		    d->tabs->setFocus();
 		return TRUE;
 	    }

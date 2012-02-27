@@ -229,7 +229,7 @@ void TQTextBrowser::setSource(const TQString& name)
 {
 #ifndef QT_NO_CURSOR
     if ( isVisible() )
-	qApp->setOverrideCursor( waitCursor );
+	tqApp->setOverrideCursor( waitCursor );
 #endif
     d->textOrSourceChanged = TRUE;
     TQString source = name;
@@ -263,7 +263,7 @@ void TQTextBrowser::setSource(const TQString& name)
 	    if ( firstTag.left( 3 ) == "<qt" && firstTag.contains( "type" ) && firstTag.contains( "detail" ) ) {
 		popupDetail( txt, TQCursor::pos() );
 #ifndef QT_NO_CURSOR
-		qApp->restoreOverrideCursor();
+		tqApp->restoreOverrideCursor();
 #endif
 		return;
 	    }
@@ -304,7 +304,7 @@ void TQTextBrowser::setSource(const TQString& name)
 
 #ifndef QT_NO_CURSOR
     if ( isVisible() )
-	qApp->restoreOverrideCursor();
+	tqApp->restoreOverrideCursor();
 #endif
     
     emit sourceChanged( url );

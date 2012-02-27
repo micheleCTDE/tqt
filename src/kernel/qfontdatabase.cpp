@@ -2170,7 +2170,7 @@ TQString TQFontDatabase::scriptName(TQFont::Script script)
 	break;
     }
 
-    return qApp ? qApp->translate("TQFont", name) : TQString::fromLatin1(name);
+    return tqApp ? tqApp->translate("TQFont", name) : TQString::fromLatin1(name);
 }
 
 

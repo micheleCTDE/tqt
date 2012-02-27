@@ -132,7 +132,7 @@ public:
     {
 #if defined(Q_DNS_SYNCHRONOUS)
 #if defined(Q_OS_UNIX)
-	noEventLoop = qApp==0 || qApp->loopLevel()==0;
+	noEventLoop = tqApp==0 || tqApp->loopLevel()==0;
 #else
 	noEventLoop = FALSE;
 #endif
@@ -922,7 +922,7 @@ void TQDnsUgleHack::ugle( bool emitAnyway)
 
 
 TQDnsManager::TQDnsManager()
-    : TQDnsSocket( qApp, "Internal DNS manager" ),
+    : TQDnsSocket( tqApp, "Internal DNS manager" ),
       queries( TQPtrVector<TQDnsQuery>( 0 ) ),
       cache( TQDict<TQDnsDomain>( 83, FALSE ) ),
       ipv4Socket( new TQSocketDevice( TQSocketDevice::Datagram, TQSocketDevice::IPv4, 0 ) )

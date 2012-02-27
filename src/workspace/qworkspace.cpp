@@ -601,7 +601,7 @@ void TQWorkspace::place( TQWidget* w)
     TQRect r2(0, 0, 0, 0);
     TQRect maxRect = rect();
     if(d->wmode == TopLevel) {
-	const TQDesktopWidget *dw = qApp->desktop();
+	const TQDesktopWidget *dw = tqApp->desktop();
 	maxRect = dw->availableGeometry(dw->screenNumber(topLevelWidget()));
     }
     int x = maxRect.left(), y = maxRect.top();
@@ -800,7 +800,7 @@ void TQWorkspace::resizeEvent( TQResizeEvent * )
 
 void TQWorkspace::handleUndock(TQDockWindow *w)
 {
-    const TQDesktopWidget *dw = qApp->desktop();
+    const TQDesktopWidget *dw = tqApp->desktop();
     TQRect maxRect = dw->availableGeometry(dw->screenNumber(d->mainwindow));
     TQPoint wpos(maxRect.left(), maxRect.top());
     int possible = 0;
@@ -1026,8 +1026,8 @@ void TQWorkspace::showEvent( TQShowEvent *e )
 
 	TQWidget *w = new TQWidget(NULL, "TQDoesNotExist",
 				 WType_Dialog | WStyle_Customize | WStyle_NoBorder);
-//	if(qApp->mainWidget() == o)
-//	    TQObject::connect(qApp, SIGNAL(lastWindowClosed()), qApp, SLOT(quit()));
+//	if(tqApp->mainWidget() == o)
+//	    TQObject::connect(tqApp, SIGNAL(lastWindowClosed()), tqApp, SLOT(quit()));
 	TQDesktopWidget *dw = TQApplication::desktop();
 	w->setGeometry(dw->availableGeometry(dw->screenNumber(o)));
 	o->reparent(w, TQPoint(0, 0), TRUE);
@@ -1197,9 +1197,9 @@ void TQWorkspace::maximizeWindow( TQWidget* w)
 	c->adjustToFullscreen();
 	c->show();
 	c->internalRaise();
-	qApp->sendPostedEvents( c, TQEvent::Resize );
-	qApp->sendPostedEvents( c, TQEvent::Move );
-	qApp->sendPostedEvents( c, TQEvent::ShowWindowRequest );
+	tqApp->sendPostedEvents( c, TQEvent::Resize );
+	tqApp->sendPostedEvents( c, TQEvent::Move );
+	tqApp->sendPostedEvents( c, TQEvent::ShowWindowRequest );
 	if ( d->maxWindow != c ) {
 	    if ( d->maxWindow )
 		d->maxWindow->setGeometry( d->maxRestore );
@@ -1892,7 +1892,7 @@ void TQWorkspace::cascade()
 	int h = prefSize.height();
 
 	child->showNormal();
-	qApp->sendPostedEvents( 0, TQEvent::ShowNormal );
+	tqApp->sendPostedEvents( 0, TQEvent::ShowNormal );
 	if ( y + h > height() )
 	    y = 0;
 	if ( x + w > width() )
@@ -1987,7 +1987,7 @@ void TQWorkspace::tile()
 		c->TQFrame::move( p );
 	} else {
 	    c->showNormal();
-	    qApp->sendPostedEvents( 0, TQEvent::ShowNormal );
+	    tqApp->sendPostedEvents( 0, TQEvent::ShowNormal );
 	    used[row*cols+col] = TRUE;
             TQSize sz(w, h);
             TQSize bsize(c->baseSize());
@@ -2731,9 +2731,9 @@ void TQWorkspaceChild::adjustToFullscreen()
     if ( !childWidget )
 	return;
 
-    qApp->sendPostedEvents( this, TQEvent::Resize );
-    qApp->sendPostedEvents( childWidget, TQEvent::Resize );
-    qApp->sendPostedEvents( childWidget, TQEvent::Move );
+    tqApp->sendPostedEvents( this, TQEvent::Resize );
+    tqApp->sendPostedEvents( childWidget, TQEvent::Resize );
+    tqApp->sendPostedEvents( childWidget, TQEvent::Move );
     if( style().styleHint(TQStyle::SH_Workspace_FillSpaceOnMaximize, this) ) {
 	setGeometry( 0, 0, parentWidget()->width(), parentWidget()->height());
     } else {

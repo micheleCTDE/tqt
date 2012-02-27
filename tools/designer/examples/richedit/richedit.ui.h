@@ -17,7 +17,7 @@ void EditorForm::init()
 void EditorForm::fileExit()
 {
     if ( saveAndContinue( "Exit" ) )
-	qApp->exit();
+	tqApp->exit();
 }
 
 void EditorForm::fileNew()

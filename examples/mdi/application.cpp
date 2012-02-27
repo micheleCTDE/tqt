@@ -107,7 +107,7 @@ ApplicationWindow::ApplicationWindow()
 #endif
     file->insertSeparator();
     file->insertItem( "&Close", this, SLOT(closeWindow()), CTRL+Key_W );
-    file->insertItem( "&Quit", qApp, SLOT( closeAllWindows() ), CTRL+Key_Q );
+    file->insertItem( "&Quit", tqApp, SLOT( closeAllWindows() ), CTRL+Key_Q );
 
     windowsMenu = new TQPopupMenu( this );
     windowsMenu->setCheckable( TRUE );

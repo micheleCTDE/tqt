@@ -329,7 +329,7 @@ TrWindow::TrWindow()
 			    "are marked with a warning.") );
     showNewCurrent( 0 );
 
-    TQSize as( qApp->desktop()->size() );
+    TQSize as( tqApp->desktop()->size() );
     as -= TQSize( 30, 30 );
     resize( TQSize( 1000, 800 ).boundedTo( as ) );
     readConfig();
@@ -349,7 +349,7 @@ void TrWindow::openFile( const TQString& name )
 {
     if ( !name.isEmpty() ) {
 	statusBar()->message( tr("Loading...") );
-	qApp->processEvents();
+	tqApp->processEvents();
 	tor.clear();
 	if ( tor.load(name) ) {
 	    slv->clear();
@@ -376,7 +376,7 @@ void TrWindow::openFile( const TQString& name )
 	    srcChars = 0;
 	    srcCharsSpc = 0;
 	    for ( it = all.begin(); it != all.end(); ++it ) {
-		qApp->processEvents();
+		tqApp->processEvents();
 		ContextLVI *c = contexts.find( TQString((*it).context()) );
 		if ( c == 0 ) {
 		    c = new ContextLVI( lv, tor.toUnicode((*it).context(),
@@ -682,7 +682,7 @@ void TrWindow::findAgain()
 
     slv->setUpdatesEnabled( TRUE );
     slv->triggerUpdate();
-    qApp->beep();
+    tqApp->beep();
     TQMessageBox::warning( this, tr("TQt Linguist"),
 			  TQString( tr("Cannot find the string '%1'.") ).arg(findText) );
     foundItem   = 0;
@@ -1038,7 +1038,7 @@ void TrWindow::updateFinished( bool finished )
 			  danger(m->sourceText(), m->translation(),
 			  !oldDanger) );
 	    if ( !oldDanger && m->danger() )
-		qApp->beep();
+		tqApp->beep();
 	    tor.insert( m->message() );
 	    if ( !dirty ) {
 		dirty = TRUE;
@@ -1066,7 +1066,7 @@ void TrWindow::doneAndNext()
 	    dirty = TRUE;
 	    updateCaption();
 	}
-	qApp->beep();
+	tqApp->beep();
     }
     updateStatistics();
 }
@@ -1090,7 +1090,7 @@ void TrWindow::toggleFinished( TQListViewItem *item, const TQPoint& /* p */,
 	    m->setDanger( danger(m->sourceText(), m->translation(),
 				 !oldDanger) );
 	    if ( !oldDanger && m->danger() )
-		qApp->beep();
+		tqApp->beep();
 	    tor.insert( m->message() );
 	    if ( !dirty ) {
 		dirty = TRUE;
@@ -1115,7 +1115,7 @@ void TrWindow::nextUnfinished()
 	    if( (cItem == 0) && !(cItem = lv->firstChild()) ) {
 		statusBar()->message( tr("No phrase to translate."),
 				      MessageMS );
-		qApp->beep();
+		tqApp->beep();
 		return;
 	    } else {
 		showNewScope( cItem );
@@ -1130,7 +1130,7 @@ void TrWindow::nextUnfinished()
 		} else {
 		    statusBar()->message( tr("No phrase to translate."),
 					  MessageMS );
-		    qApp->beep();
+		    tqApp->beep();
 		    return;
 		}
 	    }
@@ -1182,7 +1182,7 @@ void TrWindow::nextUnfinished()
     // If no Unfinished message is left, the user has finished the job.  We
     // congratulate on a job well done with this ringing bell.
     statusBar()->message( tr("No untranslated phrases left."), MessageMS );
-    qApp->beep();
+    tqApp->beep();
 }
 
 static TQListViewItem * lastChild( TQListView * view )
@@ -1214,7 +1214,7 @@ void TrWindow::prevUnfinished()
 	    if( (cItem == 0) && !(cItem = lv->firstChild()) ) {
 		statusBar()->message( tr("No phrase to translate."),
 				      MessageMS );
-		qApp->beep();
+		tqApp->beep();
 		return;
 	    } else {
 		showNewScope( cItem );
@@ -1229,7 +1229,7 @@ void TrWindow::prevUnfinished()
 		} else {
 		    statusBar()->message( tr("No phrase to translate."),
 					  MessageMS );
-		    qApp->beep();
+		    tqApp->beep();
 		    return;
 		}
 	    }
@@ -1275,7 +1275,7 @@ void TrWindow::prevUnfinished()
 	} while ( q != 0 );
     }
     statusBar()->message( tr("No untranslated phrases left."), MessageMS );
-    qApp->beep();
+    tqApp->beep();
 }
 
 void TrWindow::prev()

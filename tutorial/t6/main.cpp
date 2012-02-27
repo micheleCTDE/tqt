@@ -41,7 +41,7 @@ MyWidget::MyWidget( TQWidget *parent, const char *name )
     TQPushButton *quit = new TQPushButton( "Quit", this, "quit" );
     quit->setFont( TQFont( "Times", 18, TQFont::Bold ) );
 
-    connect( quit, SIGNAL(clicked()), qApp, SLOT(quit()) );
+    connect( quit, SIGNAL(clicked()), tqApp, SLOT(quit()) );
 
     TQGrid *grid = new TQGrid( 4, this );
 

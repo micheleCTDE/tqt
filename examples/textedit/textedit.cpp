@@ -40,11 +40,11 @@ TextEdit::TextEdit( TQWidget *parent, const char *name )
 	     this, SLOT( editorChanged( TQWidget * ) ) );
     setCentralWidget( tabWidget );
 
-    if ( qApp->argc() == 1 ) {
+    if ( tqApp->argc() == 1 ) {
 	load( "example.html" );
     } else {
-	for ( int i = 1; i < qApp->argc(); ++i )
-	    load( qApp->argv()[ i ] );
+	for ( int i = 1; i < tqApp->argc(); ++i )
+	    load( tqApp->argv()[ i ] );
     }
 }
 
@@ -315,7 +315,7 @@ void TextEdit::fileClose()
 
 void TextEdit::fileExit()
 {
-    qApp->quit();
+    tqApp->quit();
 }
 
 void TextEdit::editUndo()

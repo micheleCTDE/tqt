@@ -67,7 +67,7 @@ class TQMutex;
 
 
 class TQApplication;
-extern Q_EXPORT TQApplication *qApp;		// global application object
+extern Q_EXPORT TQApplication *tqApp;		// global application object
 
 
 class Q_EXPORT TQApplication : public TQObject
@@ -520,10 +520,10 @@ inline TQSize TQApplication::globalStrut()
 }
 
 inline bool TQApplication::sendEvent( TQObject *receiver, TQEvent *event )
-{  if ( event ) event->spont = FALSE; return qApp ? qApp->notify( receiver, event ) : FALSE; }
+{  if ( event ) event->spont = FALSE; return tqApp ? tqApp->notify( receiver, event ) : FALSE; }
 
 inline bool TQApplication::sendSpontaneousEvent( TQObject *receiver, TQEvent *event )
-{ if ( event ) event->spont = TRUE; return qApp ? qApp->notify( receiver, event ) : FALSE; }
+{ if ( event ) event->spont = TRUE; return tqApp ? tqApp->notify( receiver, event ) : FALSE; }
 
 #ifdef QT_NO_TRANSLATION
 // Simple versions

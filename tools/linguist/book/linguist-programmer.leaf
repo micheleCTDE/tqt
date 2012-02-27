@@ -253,7 +253,7 @@ QApplication::translate() function directly:
     void same_global_function( LoginWidget *logwid )
     {
         QLabel *label = new QLabel(
-                qApp->translate("LoginWidget", "Password:"),
+                tqApp->translate("LoginWidget", "Password:"),
                 logwid );
     }
 \endcode
@@ -291,7 +291,7 @@ Example of QT_TRANSLATE_NOOP():
 
     QString global_greeting( int greet_type )
     {
-        return qApp->translate( "FriendlyConversation",
+        return tqApp->translate( "FriendlyConversation",
                                 greeting_strings[greet_type] );
     }
 \endcode
@@ -597,7 +597,7 @@ The \c TQ_OBJECT macro defines \c tr(x) in \c ArrowPad like this
 \index translate()!QApplication
 
 \code
-    qApp->translate( "ArrowPad", x )
+    tqApp->translate( "ArrowPad", x )
 \endcode
 
 Knowing which class each source text appears in enables \e {Qt

@@ -189,7 +189,7 @@ private:
 
     fileQuitAction = new <a href="ntqaction.html">TQAction</a>( "Quit", "&amp;Quit", CTRL+Key_Q, this,
                                   "quit" );
-<a name="x1127"></a>    <a href="ntqobject.html#connect">connect</a>( fileQuitAction, SIGNAL( <a href="ntqaction.html#activated">activated</a>() ) , qApp,
+<a name="x1127"></a>    <a href="ntqobject.html#connect">connect</a>( fileQuitAction, SIGNAL( <a href="ntqaction.html#activated">activated</a>() ) , tqApp,
              SLOT( <a href="ntqapplication.html#closeAllWindows">closeAllWindows</a>() ) );
 
     // populate a tool bar with some actions

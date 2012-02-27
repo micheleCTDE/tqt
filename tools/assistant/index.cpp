@@ -69,7 +69,7 @@ Index::Index( const TQString &dp, const TQString &hp )
 {
     alreadyHaveDocList = FALSE;
     lastWindowClosed = FALSE;
-    connect( qApp, SIGNAL( lastWindowClosed() ),
+    connect( tqApp, SIGNAL( lastWindowClosed() ),
 	     this, SLOT( setLastWinClosed() ) );
 }
 
@@ -79,7 +79,7 @@ Index::Index( const TQStringList &dl, const TQString &hp )
     docList = dl;
     alreadyHaveDocList = TRUE;
     lastWindowClosed = FALSE;
-    connect( qApp, SIGNAL( lastWindowClosed() ),
+    connect( tqApp, SIGNAL( lastWindowClosed() ),
 	     this, SLOT( setLastWinClosed() ) );
 }
 

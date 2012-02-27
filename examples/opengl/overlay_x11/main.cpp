@@ -77,7 +77,7 @@ TQColor findOverlayTransparentColor()
     for ( uint i = 0; i < nItems/4; i++ ) {
 	if ( (VisualID)overlayProp[i].visual == XVisualIDFromVisual(appVisual)
 	     && overlayProp[i].type == 1 )
-	    return TQColor( qRgb( 1, 2, 3 ), overlayProp[i].value );
+	    return TQColor( tqRgb( 1, 2, 3 ), overlayProp[i].value );
     }
 
     qWarning( "Default visual is not in overlay plane" );

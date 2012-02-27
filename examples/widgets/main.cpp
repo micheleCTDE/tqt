@@ -26,7 +26,7 @@ public:
 	TQStringList styles = TQStyleFactory::keys();
 
 	s = (++s)%styles.count();
-	qApp->setStyle( styles[ s] );
+	tqApp->setStyle( styles[ s] );
 	WidgetView::button1Clicked();
     }
 };

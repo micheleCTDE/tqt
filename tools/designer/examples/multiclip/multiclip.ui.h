@@ -35,7 +35,7 @@ void MulticlipForm::init()
     lengthLCDNumber->setBackgroundColor( darkBlue );
     currentLineEdit->setFocus();
 
-    cb = qApp->clipboard();
+    cb = tqApp->clipboard();
     connect( cb, SIGNAL( dataChanged() ), SLOT( dataChanged() ) );
     if ( cb->supportsSelection() )
 	connect( cb, SIGNAL( selectionChanged() ), SLOT( selectionChanged() ) );

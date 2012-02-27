@@ -114,7 +114,7 @@ static void debugMessageOutput( TQtMsgType type, const char *msg )
 	abort();
     }
 
-    qApp->flush();
+    tqApp->flush();
 }
 
 void OutputWindow::setupDebug()

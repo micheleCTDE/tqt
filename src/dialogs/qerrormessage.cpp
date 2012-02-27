@@ -226,8 +226,8 @@ TQErrorMessage * TQErrorMessage::qtHandler()
 	qtMessageHandler = new TQErrorMessage( 0, "automatic message handler" );
 	qAddPostRoutine( deleteStaticcTQErrorMessage ); // clean up
 #ifndef QT_NO_WIDGET_TOPEXTRA
-	if ( qApp->mainWidget() )
-	    qtMessageHandler->setCaption( qApp->mainWidget()->caption() );
+	if ( tqApp->mainWidget() )
+	    qtMessageHandler->setCaption( tqApp->mainWidget()->caption() );
 #endif
 	qInstallMsgHandler( jump );
     }

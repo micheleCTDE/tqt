@@ -2192,7 +2192,7 @@ TQStringList Glade2Ui::convertGladeFile( const TQString& fileName )
 	    yyOut = TQString::null;
 	    widgetNo++;
 
-	    qApp->processEvents();
+	    tqApp->processEvents();
 	    if ( fremskritt.wasCancelled() )
 		break;
 	    fremskritt.setProgress( widgetNo );

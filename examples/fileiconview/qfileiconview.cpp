@@ -554,7 +554,7 @@ void TQtFileIconView::newDirectory()
 	item->setSelected( TRUE, TRUE );
 	setCurrentItem( item );
 	repaintItem( item );
-	qApp->processEvents();
+	tqApp->processEvents();
 	item->rename();
     }
     setAutoArrange( TRUE );

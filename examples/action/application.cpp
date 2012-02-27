@@ -94,7 +94,7 @@ ApplicationWindow::ApplicationWindow()
 
     fileQuitAction = new TQAction( "Quit", "&Quit", CTRL+Key_Q, this,
                                   "quit" );
-    connect( fileQuitAction, SIGNAL( activated() ) , qApp,
+    connect( fileQuitAction, SIGNAL( activated() ) , tqApp,
              SLOT( closeAllWindows() ) );
 
     // populate a tool bar with some actions

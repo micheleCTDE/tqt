@@ -659,7 +659,7 @@ bool TQSpinBox::eventFilter( TQObject* o, TQEvent* ev )
 		return FALSE;
 	    if ( edited )
 		interpretText();
-	    qApp->sendEvent( this, ev );
+	    tqApp->sendEvent( this, ev );
 	    retval = TRUE;
 	} if ( k->key() == Key_Up ) {
 	    stepUp();

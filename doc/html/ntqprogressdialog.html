@@ -126,7 +126,7 @@ TQProgressDialog progress( "Copying files...", "Abort Copy", numFiles,
                           this, "progress", TRUE );
 for ( int i = 0; i &lt; numFiles; i++ ) {
     progress.setProgress( i );
-    qApp-&gt;<a href="ntqapplication.html#processEvents">processEvents</a>();
+    tqApp-&gt;<a href="ntqapplication.html#processEvents">processEvents</a>();
 
     if ( progress.wasCanceled() )
         break;

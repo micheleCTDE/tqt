@@ -915,7 +915,7 @@ void TQToolButton::popupTimerDone()
 	horizontal = FALSE;
 #endif
     TQPoint p;
-    TQRect screen = qApp->desktop()->availableGeometry( this );
+    TQRect screen = tqApp->desktop()->availableGeometry( this );
     if ( horizontal ) {
 	if ( TQApplication::reverseLayout() ) {
 	    if ( mapToGlobal( TQPoint( 0, rect().bottom() ) ).y() + d->popup->sizeHint().height() <= screen.height() ) {

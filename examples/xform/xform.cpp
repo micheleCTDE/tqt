@@ -287,7 +287,7 @@ void XFormControl::changeMode(int m)
 	else
 	    rb_pic->setChecked(TRUE);
     }
-    qApp->flushX();
+    tqApp->flushX();
 }
 
 ShowXForm::ShowXForm( const TQFont &initialFont,

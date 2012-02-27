@@ -23,7 +23,7 @@ Canvas::Canvas( TQWidget *parent, const char *name, WFlags fl )
       buffer( width(), height() )
 {
 
-    if ((qApp->argc() > 0) && !buffer.load(qApp->argv()[1]))
+    if ((tqApp->argc() > 0) && !buffer.load(tqApp->argv()[1]))
 	buffer.fill( colorGroup().base() );
     setBackgroundMode( TQWidget::PaletteBase );
 #ifndef QT_NO_CURSOR

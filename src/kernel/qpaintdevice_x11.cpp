@@ -131,7 +131,7 @@ bool	 *TQPaintDevice::x_appdefvisual_arr;
 
 TQPaintDevice::TQPaintDevice( uint devflags )
 {
-    if ( !qApp ) {				// global constructor
+    if ( !tqApp ) {				// global constructor
 #if defined(QT_CHECK_STATE)
 	qFatal( "TQPaintDevice: Must construct a TQApplication before a "
 		"TQPaintDevice" );

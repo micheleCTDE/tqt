@@ -59,7 +59,7 @@
 
 static void qdemo_set_caption( CategoryInterface *c, int i )
 {
-    TQWidget *w = qApp->mainWidget();
+    TQWidget *w = tqApp->mainWidget();
     if ( !w )
 	return;
     TQString title = Frame::tr( "TQt Demo Collection" );

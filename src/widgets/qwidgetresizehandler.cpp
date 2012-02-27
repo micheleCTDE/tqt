@@ -64,7 +64,7 @@ TQWidgetResizeHandler::TQWidgetResizeHandler( TQWidget *parent, TQWidget *cw, co
     range = frame ? frame->frameWidth() : RANGE;
     range = TQMAX( RANGE, range );
     activeForMove = activeForResize = TRUE;
-    qApp->installEventFilter( this );
+    tqApp->installEventFilter( this );
 }
 
 void TQWidgetResizeHandler::setActive( Action ac, bool b )
@@ -116,7 +116,7 @@ bool TQWidgetResizeHandler::eventFilter( TQObject *o, TQEvent *ee )
 #ifndef QT_NO_SIZEGRIP
 	 || ::qt_cast<TQSizeGrip*>(o)
 #endif
-	 || qApp->activePopupWidget() ) {
+	 || tqApp->activePopupWidget() ) {
 	if ( buttonDown && ee->type() == TQEvent::MouseButtonRelease )
 	    buttonDown = FALSE;
 	return FALSE;

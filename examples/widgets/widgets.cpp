@@ -156,7 +156,7 @@ WidgetView::WidgetView( TQWidget *parent, const char *name )
 		     "about widgets on the screen.");
 
     // Install an application-global event filter to catch control+leftbutton
-    qApp->installEventFilter( this );
+    tqApp->installEventFilter( this );
 
     //make a central widget to contain the other widgets
     central = new TQWidget( this );
@@ -181,7 +181,7 @@ WidgetView::WidgetView( TQWidget *parent, const char *name )
     id = popup->insertItem( openIcon, "&Open...", this, SLOT( open() ) );
 
     popup->insertSeparator();
-    popup->insertItem( "Quit", qApp, SLOT(quit()), CTRL+Key_Q );
+    popup->insertItem( "Quit", tqApp, SLOT(quit()), CTRL+Key_Q );
 
     textStylePopup = popup = new TQPopupMenu( this );
     menuBar()->insertItem( "&Edit", popup );
@@ -733,15 +733,15 @@ void WidgetView::mySelectionChanged( TQListViewItem* /*item*/ )
 
 void WidgetView::showProperties()
 {
-    if ( !qApp->focusWidget() )
+    if ( !tqApp->focusWidget() )
 	return;
     TQCString output;
     output.sprintf( "Properties for class '%s'",
-		    qApp->focusWidget()->className() );
+		    tqApp->focusWidget()->className() );
     int i = 0;
-    while( i < (int) qApp->focusWidget()->metaObject()->numProperties( TRUE ) ) {
+    while( i < (int) tqApp->focusWidget()->metaObject()->numProperties( TRUE ) ) {
 	const TQMetaProperty* p
-	    = qApp->focusWidget()->metaObject()->property( i, TRUE );
+	    = tqApp->focusWidget()->metaObject()->property( i, TRUE );
 	TQCString tmp;
 	tmp.sprintf( "\n %2d: %s (read-%s, %s)", ++i, p->name(),
 		     p->writable() ? "write" : "only", p->type() );

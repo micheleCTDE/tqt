@@ -41,7 +41,7 @@ UicManager::UicManager()
     output = new TQTextView( this );
     quitButton = new TQPushButton( tr("Quit"), this );
     connect( quitButton, SIGNAL(clicked()),
-	    qApp, SLOT(quit()) );
+	    tqApp, SLOT(quit()) );
     resize( 500, 500 );
 
     // TQProcess related code

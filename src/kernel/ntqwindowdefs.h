@@ -154,7 +154,7 @@ Q_EXPORT WId	 qt_xrootwin( int scrn ); // ### 4.0 add default arg of -1
 Q_EXPORT GC	 qt_xget_readonly_gc( int scrn, bool monochrome );
 Q_EXPORT GC	 qt_xget_temp_gc( int scrn, bool monochrome );
 
-Q_EXPORT const char *qAppClass();		// get application class
+Q_EXPORT const char *tqAppClass();		// get application class
 
 #endif // Q_WS_X11
 

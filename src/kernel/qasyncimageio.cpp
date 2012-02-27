@@ -844,7 +844,7 @@ int TQGIFFormat::decode(TQImage& img, TQImageConsumer* consumer,
 	  case GlobalColorMap: case LocalColorMap:
 	    hold[count++]=ch;
 	    if (count==3) {
-		TQRgb rgb = qRgb(hold[0], hold[1], hold[2]);
+		TQRgb rgb = tqRgb(hold[0], hold[1], hold[2]);
 		if ( state == LocalColorMap ) {
 		    if ( ccount < lncols )
 			localcmap[ccount] =  rgb;

@@ -112,7 +112,7 @@ ApplicationWindow::ApplicationWindow()
 
     file->insertItem( "&Close", this, SLOT(close()), CTRL+Key_W );
 
-    file->insertItem( "&Quit", qApp, SLOT( closeAllWindows() ), CTRL+Key_Q );
+    file->insertItem( "&Quit", tqApp, SLOT( closeAllWindows() ), CTRL+Key_Q );
 
     menuBar()->insertSeparator();
 

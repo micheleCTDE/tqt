@@ -2434,8 +2434,8 @@ void TQPainter::drawImage( int x, int y, const TQImage & image,
 	// This is a bit dubious
 	if(image2.depth()==1) {
 	    image2.setNumColors( 2 );
-	    image2.setColor( 0, qRgb(255,255,255) );
-	    image2.setColor( 1, qRgb(0,0,0) );
+	    image2.setColor( 0, tqRgb(255,255,255) );
+	    image2.setColor( 1, tqRgb(0,0,0) );
 	}
 	if ( image2.hasAlphaBuffer() )
 	    gfx->setAlphaType(TQGfx::InlineAlpha);

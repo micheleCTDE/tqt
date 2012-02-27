@@ -765,7 +765,7 @@ TQColor TQGLContext::overlayTransparentColor() const
 		uchar r = (uchar)((col.red / 65535.0) * 255.0 + 0.5);
 		uchar g = (uchar)((col.green / 65535.0) * 255.0 + 0.5);
 		uchar b = (uchar)((col.blue / 65535.0) * 255.0 + 0.5);
-		return TQColor(qRgb(r,g,b), trans_colors[i].color);
+		return TQColor(tqRgb(r,g,b), trans_colors[i].color);
 	    }
 	}
     }
@@ -823,9 +823,9 @@ uint TQGLContext::colorIndex( const TQColor& c ) const
 	    XColor col;
 	    col.flags = DoRed | DoGreen | DoBlue;
 	    col.pixel = color_map_entry;
-	    col.red   = (ushort)((qRed(c.rgb()) / 255.0) * 65535.0 + 0.5);
-	    col.green = (ushort)((qGreen(c.rgb()) / 255.0) * 65535.0 + 0.5);
-	    col.blue  = (ushort)((qBlue(c.rgb()) / 255.0) * 65535.0 + 0.5);
+	    col.red   = (ushort)((tqRed(c.rgb()) / 255.0) * 65535.0 + 0.5);
+	    col.green = (ushort)((tqGreen(c.rgb()) / 255.0) * 65535.0 + 0.5);
+	    col.blue  = (ushort)((tqBlue(c.rgb()) / 255.0) * 65535.0 + 0.5);
 	    XStoreColor(TQPaintDevice::x11AppDisplay(), x->cmap, &col);
 
 	    cmap->insert(color_map_entry, target);
@@ -1275,9 +1275,9 @@ static void qStoreColors( TQWidget * tlw, Colormap cmap,
     for ( int i = 0; i < cols.size(); i++ ) {
 	color = cols.entryRgb( i );
 	c.pixel = i;
-	c.red   = (ushort)( (qRed( color ) / 255.0) * 65535.0 + 0.5 );
-	c.green = (ushort)( (qGreen( color ) / 255.0) * 65535.0 + 0.5 );
-	c.blue  = (ushort)( (qBlue( color ) / 255.0) * 65535.0 + 0.5 );
+	c.red   = (ushort)( (tqRed( color ) / 255.0) * 65535.0 + 0.5 );
+	c.green = (ushort)( (tqGreen( color ) / 255.0) * 65535.0 + 0.5 );
+	c.blue  = (ushort)( (tqBlue( color ) / 255.0) * 65535.0 + 0.5 );
 	c.flags = DoRed | DoGreen | DoBlue;
 	XStoreColor( tlw->x11Display(), cmap, &c );
     }

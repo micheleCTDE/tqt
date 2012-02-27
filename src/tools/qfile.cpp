@@ -681,7 +681,7 @@ void TQFile::setDecodingFunction( DecoderFn f )
 	    TQMessageBox::critical(
 		this,
 		tr("Open failed"),
-		tr("Could not open file for reading: %1").arg( qApp->translate("TQFile",f.errorString()) )
+		tr("Could not open file for reading: %1").arg( tqApp->translate("TQFile",f.errorString()) )
 		);
 	    return;
 	}

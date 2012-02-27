@@ -51,7 +51,7 @@ static void init_colors()
 	return;
 
 #if 0 // a calculated alternative for backColor1
-    TQColorGroup myCg = qApp->palette().active();
+    TQColorGroup myCg = tqApp->palette().active();
     int h1, s1, v1;
     int h2, s2, v2;
     myCg.color( TQColorGroup::Base ).hsv( &h1, &s1, &v1 );

@@ -1841,7 +1841,7 @@ void TQPainter::drawWinFocusRect( int x, int y, int w, int h,
             setPen( white );
         setRasterOp( XorROP );
     } else {
-        if ( qGray( bgColor.rgb() ) < 128 )
+        if ( tqGray( bgColor.rgb() ) < 128 )
             setPen( white );
         else
             setPen( black );

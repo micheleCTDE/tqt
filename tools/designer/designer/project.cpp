@@ -1594,5 +1594,5 @@ TQString Project::locationOfObject( TQObject *o )
 
 bool Project::hasGUI() const
 {
-    return qApp->type() != TQApplication::Tty;
+    return tqApp->type() != TQApplication::Tty;
 }

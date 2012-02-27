@@ -479,7 +479,7 @@ void <a name="f195"></a>TicTacGameBoard::computerMove()
     newGame = new <a href="ntqpushbutton.html">TQPushButton</a>( "Play!", this );
     <a href="ntqobject.html#connect">connect</a>( newGame, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), SLOT(newGameClicked()) );
     quit = new <a href="ntqpushbutton.html">TQPushButton</a>( "Quit", this );
-    <a href="ntqobject.html#connect">connect</a>( quit, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), qApp, SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    <a href="ntqobject.html#connect">connect</a>( quit, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), tqApp, SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
     <a href="qhboxlayout.html">TQHBoxLayout</a> * b = new <a href="qhboxlayout.html">TQHBoxLayout</a>;
 <a name="x19"></a>    l-&gt;<a href="qboxlayout.html#addLayout">addLayout</a>( b );
     b-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( newGame );

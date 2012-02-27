@@ -585,7 +585,7 @@ void TQTabBar::paint( TQPainter * p, TQTab * t, bool selected ) const
 
     if (isEnabled() && t->isEnabled())
 	flags |= TQStyle::Style_Enabled;
-    if (topLevelWidget() == qApp->activeWindow())
+    if (topLevelWidget() == tqApp->activeWindow())
 	flags |= TQStyle::Style_Active;
     if ( selected )
 	flags |= TQStyle::Style_Selected;

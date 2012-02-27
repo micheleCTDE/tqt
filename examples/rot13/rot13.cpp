@@ -23,7 +23,7 @@ Rot13::Rot13()
 
     TQPushButton * quit = new TQPushButton( "&Quit", this );
     quit->setFocusPolicy( NoFocus );
-    connect( quit, SIGNAL(clicked()), qApp, SLOT(quit()) );
+    connect( quit, SIGNAL(clicked()), tqApp, SLOT(quit()) );
 
     TQGridLayout * l = new TQGridLayout( this, 2, 2, 5 );
     l->addWidget( left, 0, 0 );

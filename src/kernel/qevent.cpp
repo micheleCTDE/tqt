@@ -2566,6 +2566,6 @@ TQCustomEvent::TQCustomEvent( int type )
 
 TQEvent::~TQEvent()
 {
-    if ( posted && qApp )
+    if ( posted && tqApp )
 	TQApplication::removePostedEvent( this );
 }

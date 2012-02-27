@@ -50,7 +50,7 @@ SoundPlayer::SoundPlayer() :
     file->insertItem("Play 3 and 4 together",  this, SLOT(doPlay34()));
     file->insertItem("Play all together",  this, SLOT(doPlay1234()));
     file->insertSeparator();
-    file->insertItem("E&xit",  qApp, SLOT(quit()));
+    file->insertItem("E&xit",  tqApp, SLOT(quit()));
     menuBar()->insertItem("&File", file);
 }
 

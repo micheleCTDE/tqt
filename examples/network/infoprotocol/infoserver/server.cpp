@@ -23,7 +23,7 @@ ServerInfo::ServerInfo( Q_UINT16 port, TQWidget *parent, const char *name ) :
 {
     SimpleServer *server = new SimpleServer( port, this, "simple server" );
     connect( server, SIGNAL(newConnect()), SLOT(newConnect()) );
-    connect( btnQuit, SIGNAL(clicked()), qApp, SLOT(quit()) );
+    connect( btnQuit, SIGNAL(clicked()), tqApp, SLOT(quit()) );
 }
 
 void ServerInfo::newConnect()

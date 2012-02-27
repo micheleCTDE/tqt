@@ -822,7 +822,7 @@ void MenuBarEditor::keyPressEvent( TQKeyEvent * e )
 
 void MenuBarEditor::focusOutEvent( TQFocusEvent * e )
 {
-    TQWidget * fw = qApp->focusWidget();
+    TQWidget * fw = tqApp->focusWidget();
     if ( e->lostFocus() && !::qt_cast<PopupMenuEditor*>(fw) )
 	hideItem();
     update();

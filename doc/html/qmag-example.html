@@ -173,7 +173,7 @@ static const int timer[] = {
 
     quitButton = new <a href="ntqpushbutton.html">TQPushButton</a>( this );
     <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>(quitButton);
-    <a href="ntqobject.html#connect">connect</a>( quitButton, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), qApp, SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    <a href="ntqobject.html#connect">connect</a>( quitButton, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), tqApp, SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
     quitButton-&gt;<a href="ntqbutton.html#setText">setText</a>( "Quit" );
     quitButton-&gt;<a href="ntqwidget.html#setGeometry">setGeometry</a>( multiSaveButton-&gt;<a href="ntqwidget.html#geometry">geometry</a>().right() + 2, 2,
                              10+quitButton-&gt;<a href="ntqwidget.html#fontMetrics">fontMetrics</a>().width("Quit"), 20 );
@@ -379,8 +379,8 @@ void <a name="f490"></a>MagWidget::grabAround(TQPoint pos)
         {
 <a name="x1776"></a>            TQRgb px = image.<a href="ntqimage.html#pixel">pixel</a>(x,y);
 <a name="x1795"></a>            pixelinfo.<a href="ntqstring.html#sprintf">sprintf</a>(" %3d,%3d,%3d  #%02x%02x%02x",
-                <a href="ntqcolor.html#qRed">qRed</a>(px), qGreen(px), qBlue(px),
-                <a href="ntqcolor.html#qRed">qRed</a>(px), qGreen(px), qBlue(px));
+                <a href="ntqcolor.html#qRed">qRed</a>(px), tqGreen(px), tqBlue(px),
+                <a href="ntqcolor.html#qRed">qRed</a>(px), tqGreen(px), tqBlue(px));
         }
         <a href="ntqstring.html">TQString</a> label;
         label.<a href="ntqstring.html#sprintf">sprintf</a>( "x=%d, y=%d %s",

@@ -198,7 +198,7 @@ public:
 	TQListViewItem* c = view->firstChild();
 	while ( c ) {
 	    renderAndSave(c);
-	    qApp->processEvents();
+	    tqApp->processEvents();
 	    c = c->nextSibling();
 	}
     }

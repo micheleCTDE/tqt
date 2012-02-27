@@ -264,7 +264,7 @@ TQDragManager * qt_dnd_manager = 0;
 
 
 TQDragManager::TQDragManager()
-    : TQObject( qApp, "global drag manager" )
+    : TQObject( tqApp, "global drag manager" )
 {
     n_cursor = 3;
     pm_cursor = new TQPixmap[n_cursor];
@@ -312,7 +312,7 @@ TQDragObject::TQDragObject( TQWidget * dragSource, const char * name )
     d = new TQDragObjectData();
     d->pm_cursor = 0;
 #ifndef QT_NO_DRAGANDDROP
-    if ( !qt_dnd_manager && qApp )
+    if ( !qt_dnd_manager && tqApp )
 	(void)new TQDragManager();
 #endif
 }

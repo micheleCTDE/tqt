@@ -192,10 +192,10 @@ bool TsHandler::fatalError( const TQXmlParseException& exception )
 	msg.sprintf( "Parse error at line %d, column %d (%s).",
 		     exception.lineNumber(), exception.columnNumber(),
 		     exception.message().latin1() );
-	if ( qApp == 0 )
+	if ( tqApp == 0 )
 	    fprintf( stderr, "XML error: %s\n", msg.latin1() );
 	else
-	    TQMessageBox::information( qApp->mainWidget(),
+	    TQMessageBox::information( tqApp->mainWidget(),
 				      TQObject::tr("TQt Linguist"), msg );
     }
     return FALSE;

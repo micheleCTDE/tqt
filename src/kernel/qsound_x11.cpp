@@ -157,7 +157,7 @@ void TQAuServerNAS::play(const TQString& filename)
 	AuFlush(nas);
 	dataReceived();
 	AuFlush(nas);
-	qApp->flushX();
+	tqApp->flushX();
     }
 }
 
@@ -207,7 +207,7 @@ void TQAuServerNAS::play(TQSound* s)
 	AuFlush(nas);
 	dataReceived();
 	AuFlush(nas);
-	qApp->flushX();
+	tqApp->flushX();
     }
 }
 
@@ -219,7 +219,7 @@ void TQAuServerNAS::stop(TQSound* s)
         AuFlush(nas);
 	dataReceived();
 	AuFlush(nas);
-	qApp->flushX();
+	tqApp->flushX();
     }
 }
 
@@ -270,14 +270,14 @@ TQAuServerNull::TQAuServerNull(TQObject* parent) :
 TQAuServer* qt_new_audio_server()
 {
 #ifdef QT_NAS_SUPPORT
-    TQAuServer* s=new TQAuServerNAS(qApp);
+    TQAuServer* s=new TQAuServerNAS(tqApp);
     if (s->okay()) {
 	return s;
     } else {
 	delete s;
     }
 #endif
-    return new TQAuServerNull(qApp);
+    return new TQAuServerNull(tqApp);
 }
 
 #endif // QT_NO_SOUND

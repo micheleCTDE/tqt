@@ -34,7 +34,7 @@ public:
 
 	connect( send, SIGNAL(clicked()), SLOT(sendToServer()) );
 	connect( close, SIGNAL(clicked()), SLOT(closeConnection()) );
-	connect( quit, SIGNAL(clicked()), qApp, SLOT(quit()) );
+	connect( quit, SIGNAL(clicked()), tqApp, SLOT(quit()) );
 
 	// create the socket and connect various of its signals
 	socket = new TQSocket( this );

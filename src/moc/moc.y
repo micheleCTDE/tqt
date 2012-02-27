@@ -2962,8 +2962,8 @@ void generateClass()		      // generate C++ source code for a class
     fprintf( out, "#ifndef QT_NO_TRANSLATION\n" );
     fprintf( out, "TQString %s::tr( const char *s, const char *c )\n{\n",
 	     (const char*)qualifiedClassName() );
-    fprintf( out, "    if ( qApp )\n" );
-    fprintf( out, "\treturn qApp->translate( \"%s\", s, c,"
+    fprintf( out, "    if ( tqApp )\n" );
+    fprintf( out, "\treturn tqApp->translate( \"%s\", s, c,"
 		  " TQApplication::DefaultCodec );\n",
 	     (const char*)qualifiedClassName() );
     fprintf( out, "    else\n" );
@@ -2972,8 +2972,8 @@ void generateClass()		      // generate C++ source code for a class
     fprintf( out, "#ifndef QT_NO_TRANSLATION_UTF8\n" );
     fprintf( out, "TQString %s::trUtf8( const char *s, const char *c )\n{\n",
 	     (const char*)qualifiedClassName() );
-    fprintf( out, "    if ( qApp )\n" );
-    fprintf( out, "\treturn qApp->translate( \"%s\", s, c,"
+    fprintf( out, "    if ( tqApp )\n" );
+    fprintf( out, "\treturn tqApp->translate( \"%s\", s, c,"
 		  " TQApplication::UnicodeUTF8 );\n",
 	     (const char*)qualifiedClassName() );
     fprintf( out, "    else\n" );

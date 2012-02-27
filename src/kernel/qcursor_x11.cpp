@@ -176,7 +176,7 @@ void TQCursor::initialize()
 TQCursor::TQCursor()
 {
     if ( !initialized ) {
-	if ( qApp->startingUp() ) {
+	if ( tqApp->startingUp() ) {
 	    data = 0;
 	    return;
 	}

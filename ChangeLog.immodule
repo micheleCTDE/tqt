@@ -1782,7 +1782,7 @@
 	    excessive invalid QInputContext::unsetFocus().
 	    QWidget::deactivateWidgetCleanup() handles
 	    unfocusInputContext() appropriately via
-	    qApp->setActiveWindow( 0 ).
+	    tqApp->setActiveWindow( 0 ).
 
 2004-06-08  YamaKen  <yamaken@bp.iij4u.or.jp>
 

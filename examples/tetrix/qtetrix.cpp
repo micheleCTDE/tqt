@@ -172,5 +172,5 @@ void TQTetrix::gameOver()
 
 void TQTetrix::quit()
 {
-    qApp->quit();
+    tqApp->quit();
 }

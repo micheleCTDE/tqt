@@ -2604,7 +2604,7 @@ void TQTextEdit::contentsMouseDoubleClickEvent( TQMouseEvent * e )
 
 	repaintChanged();
 
-	d->trippleClickTimer->start( qApp->doubleClickInterval(), TRUE );
+	d->trippleClickTimer->start( tqApp->doubleClickInterval(), TRUE );
 	d->trippleClickPoint = e->globalPos();
     }
     inDoubleClick = TRUE;

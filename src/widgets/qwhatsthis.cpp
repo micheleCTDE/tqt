@@ -475,7 +475,7 @@ void TQWhatsThisButton::mouseReleased()
 	TQApplication::setOverrideCursor( whatsThisCursor, FALSE );
 #endif
 	wt->state = TQWhatsThisPrivate::Waiting;
-	qApp->installEventFilter( wt );
+	tqApp->installEventFilter( wt );
     }
 }
 
@@ -502,7 +502,7 @@ TQWhatsThisPrivate::TQWhatsThisPrivate()
 TQWhatsThisPrivate::~TQWhatsThisPrivate()
 {
 #ifndef QT_NO_CURSOR
-    if ( state == Waiting && qApp )
+    if ( state == Waiting && tqApp )
 	TQApplication::restoreOverrideCursor();
 #endif
     // the two straight-and-simple dicts
@@ -643,7 +643,7 @@ void TQWhatsThisPrivate::leaveWhatsThisMode()
 	TQApplication::restoreOverrideCursor();
 #endif
 	state = Inactive;
-	qApp->removeEventFilter( this );
+	tqApp->removeEventFilter( this );
     }
 }
 
@@ -923,7 +923,7 @@ void TQWhatsThis::enterWhatsThisMode()
 	TQApplication::setOverrideCursor( whatsThisCursor, FALSE );
 #endif
 	wt->state = TQWhatsThisPrivate::Waiting;
-	qApp->installEventFilter( wt );
+	tqApp->installEventFilter( wt );
     }
 }
 

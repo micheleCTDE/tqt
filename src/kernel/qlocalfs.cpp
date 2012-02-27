@@ -312,7 +312,7 @@ void TQLocalFs::operationGet( TQNetworkOperation *op )
 		    emit dataTransferProgress( f.size() - remaining, f.size(), op );
 		    remaining -= remaining;
 		}
-                qApp->processEvents();
+                tqApp->processEvents();
 	    }
 	    if (!that)
 		return;
@@ -365,7 +365,7 @@ void TQLocalFs::operationPut( TQNetworkOperation *op )
 	    emit dataTransferProgress( i + blockSize, ba.size(), op );
 	    i += blockSize;
 	    TQGuardedPtr<TQObject> that = this;
-            qApp->processEvents();
+            tqApp->processEvents();
             if (!that)
                 return;
 	}

@@ -403,7 +403,7 @@ void CustomWidgetEditor::checkWidgetName()
 				      "to rename this widget with this name." ).arg( s ) );
 	if ( i != boxWidgets->item( boxWidgets->currentItem() ) ) {
 	    boxWidgets->setCurrentItem( i );
-	    qApp->processEvents();
+	    tqApp->processEvents();
 	}
 	editClass->setText( w->className );
 	classNameChanged( w->className );

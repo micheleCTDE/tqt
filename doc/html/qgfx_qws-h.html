@@ -113,9 +113,9 @@ inline ushort qt_convRgbTo16( const int r, const int g, const int b )
 
 inline ushort qt_convRgbTo16( TQRgb c )
 {
-    const int tr = qRed(c) &lt;&lt; qt_red_shift;
-    const int tg = qGreen(c) &lt;&lt; qt_green_shift;
-    const int tb = qBlue(c) &gt;&gt; qt_neg_blue_shift;
+    const int tr = tqRed(c) &lt;&lt; qt_red_shift;
+    const int tg = tqGreen(c) &lt;&lt; qt_green_shift;
+    const int tb = tqBlue(c) &gt;&gt; qt_neg_blue_shift;
 
     return (tb &amp; qt_blue_mask) | (tg &amp; qt_green_mask) | (tr &amp; qt_red_mask);
 }
@@ -129,7 +129,7 @@ inline TQRgb qt_conv16ToRgb( ushort c )
     const int tg = g &gt;&gt; qt_green_shift;
     const int tb = b &lt;&lt; qt_neg_blue_shift;
 
-    return qRgb(tr,tg,tb);
+    return tqRgb(tr,tg,tb);
 }
 
 inline void qt_conv16ToRgb( ushort c, int&amp; r, int&amp; g, int&amp; b )

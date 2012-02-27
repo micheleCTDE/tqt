@@ -67,7 +67,7 @@ void ColorButton::setColor(const TQColor &c)
 
 void ColorButton::changeColor()
 {
-    TQColor c = TQColorDialog::getColor(col, qApp->activeWindow());
+    TQColor c = TQColorDialog::getColor(col, tqApp->activeWindow());
 
     if (c.isValid()) {
 	setColor(c);

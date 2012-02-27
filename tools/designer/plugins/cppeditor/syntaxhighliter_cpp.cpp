@@ -134,7 +134,7 @@ static TQMap<int, TQMap<TQString, int > > *wordMap = 0;
 SyntaxHighlighter_CPP::SyntaxHighlighter_CPP()
     : TQTextPreProcessor(), lastFormat( 0 ), lastFormatId( -1 )
 {
-    TQFont f( qApp->font() );
+    TQFont f( tqApp->font() );
 
     addFormat( Standard, new TQTextFormat( f, TQt::black ) );
     addFormat( Number, new TQTextFormat( f, TQt::darkBlue ) );

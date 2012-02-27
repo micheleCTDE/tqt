@@ -218,7 +218,7 @@ bool FormFile::save( bool withMsgBox, bool ignoreModified )
 		    TQCString data( f.size() );
 		    f.readBlock( data.data(), f.size() );
 		    f2.writeBlock( data );
-		} else if ( qApp->type() != TQApplication::Tty ) {
+		} else if ( tqApp->type() != TQApplication::Tty ) {
 		    TQMessageBox::warning( MainWindow::self, "Save", "The file " +
 					  codeFile() + " could not be saved" );
 		}

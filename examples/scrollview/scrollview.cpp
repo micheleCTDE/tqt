@@ -43,7 +43,7 @@ public:
 	for (int y=0; y<2000-h; y+=h+10) {
 	    if (y == 0) {
 		TQButton* q=new TQPushButton("Quit", this);
-		connect(q, SIGNAL(clicked()), qApp, SLOT(quit()));
+		connect(q, SIGNAL(clicked()), tqApp, SLOT(quit()));
 	    } else {
 		TQString str;
 		if ( b > 0 ) {
@@ -207,7 +207,7 @@ public:
 	TQPopupMenu* file = new TQPopupMenu( menubar );
 	TQ_CHECK_PTR( file );
 	menubar->insertItem( "&File", file );
-	file->insertItem( "Quit", qApp,  SLOT(quit()) );
+	file->insertItem( "Quit", tqApp,  SLOT(quit()) );
 
 	vp_options = new TQPopupMenu( menubar );
 	TQ_CHECK_PTR( vp_options );
@@ -433,7 +433,7 @@ int main( int argc, char **argv )
     ve3.setCaption("TQt Example - Scrollviews");
     ve3.show();
 
-    TQObject::connect(qApp, SIGNAL(lastWindowClosed()), qApp, SLOT(quit()));
+    TQObject::connect(tqApp, SIGNAL(lastWindowClosed()), tqApp, SLOT(quit()));
 
     return a.exec();
 }

@@ -112,7 +112,7 @@ void AddressBook::fileSaveAs()
 
 void AddressBook::fileExit()
 {
-    qApp->exit();
+    tqApp->exit();
 }
 
 void AddressBook::editFind()

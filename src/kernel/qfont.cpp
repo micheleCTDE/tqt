@@ -2943,7 +2943,7 @@ static TQSingleCleanupHandler<TQFontCache> cleanup_fontcache;
 
 
 TQFontCache::TQFontCache()
-    : TQObject( qApp, "global font cache" ), total_cost( 0 ), max_cost( min_cost ),
+    : TQObject( tqApp, "global font cache" ), total_cost( 0 ), max_cost( min_cost ),
       current_timestamp( 0 ), fast( FALSE ), timer_id( -1 )
 {
     Q_ASSERT( instance == 0 );

@@ -2096,8 +2096,8 @@ int TQWindowsStyle::styleHint( StyleHint hint,
 			ret = 1;
 		    } else if (d->altDown()) {
 			ret = 1;
-		    } else if (qApp->focusWidget() && qApp->focusWidget()->isPopup()) {
-			popupMenu = ::qt_cast<TQPopupMenu*>(qApp->focusWidget());
+		    } else if (tqApp->focusWidget() && tqApp->focusWidget()->isPopup()) {
+			popupMenu = ::qt_cast<TQPopupMenu*>(tqApp->focusWidget());
 			TQMenuData *pm = popupMenu ? (TQMenuData*)popupMenu->qt_cast("TQMenuData") : 0;
 			if (pm && ((FriendlyMenuData*)pm)->parentMenu == menuBar) {
 			    if (d->hasSeenAlt(menuBar))

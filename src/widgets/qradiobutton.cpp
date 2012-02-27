@@ -179,7 +179,7 @@ bool TQRadioButton::hitButton( const TQPoint &pos ) const
     TQRect r =
 	TQStyle::visualRect( style().subRect( TQStyle::SR_RadioButtonFocusRect,
 					     this ), this );
-    if ( qApp->reverseLayout() ) {
+    if ( tqApp->reverseLayout() ) {
 	r.setRight( width() );
     } else {
 	r.setLeft( 0 );

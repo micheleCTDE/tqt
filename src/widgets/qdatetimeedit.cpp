@@ -495,7 +495,7 @@ bool TQDateTimeEditor::event( TQEvent *e )
 {
     if ( e->type() == TQEvent::FocusIn || e->type() == TQEvent::FocusOut ) {
  	if ( e->type() == TQEvent::FocusOut )
-  	    qApp->sendEvent( cw, e );
+  	    tqApp->sendEvent( cw, e );
 	update( rect() );
     } else if ( e->type() == TQEvent::AccelOverride ) {
 	TQKeyEvent* ke = (TQKeyEvent*) e;
@@ -648,7 +648,7 @@ bool TQDateTimeEditor::eventFilter( TQObject *o, TQEvent *e )
 			}
 		    }
 
-		    qApp->sendEvent( w, e );
+		    tqApp->sendEvent( w, e );
 		    return TRUE;
 		}
 	    } break;
@@ -1547,7 +1547,7 @@ void TQDateEdit::addNumber( int sec, int num )
 	emit valueChanged( date() );
     }
     d->overwrite = overwrite;
-    d->timerId = startTimer( qApp->doubleClickInterval()*4 );
+    d->timerId = startTimer( tqApp->doubleClickInterval()*4 );
     d->ed->repaint( d->ed->rect(), FALSE );
 }
 
@@ -2459,7 +2459,7 @@ void TQTimeEdit::addNumber( int sec, int num )
     if ( accepted )
 	emit valueChanged( time() );
     d->overwrite = overwrite;
-    d->timerId = startTimer( qApp->doubleClickInterval()*4 );
+    d->timerId = startTimer( tqApp->doubleClickInterval()*4 );
     d->ed->repaint( d->ed->rect(), FALSE );
 }
 

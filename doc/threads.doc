@@ -255,7 +255,7 @@ are examples of simple GUI operations:
 
 \code
     ...
-    qApp->lock();
+    tqApp->lock();
 
     QPainter p;
     p.begin( mywidget );
@@ -263,7 +263,7 @@ are examples of simple GUI operations:
     p.drawLine( 0,0,100,100 );
     p.end();
 
-    qApp->unlock();
+    tqApp->unlock();
     ...
 \endcode
 

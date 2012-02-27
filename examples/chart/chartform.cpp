@@ -368,7 +368,7 @@ void ChartForm::fileQuit()
 {
     if ( okToClear() ) {
 	saveOptions();
-        qApp->exit( 0 );
+        tqApp->exit( 0 );
     }
 }
 

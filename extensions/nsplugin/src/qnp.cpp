@@ -218,9 +218,9 @@ static HHOOK hhook = 0;
 
 LRESULT CALLBACK FilterProc( int nCode, WPARAM wParam, LPARAM lParam )
 {
-    if ( qApp ) {
-	qApp->sendPostedEvents();
-	qApp->eventLoop()->activateSocketNotifiers();
+    if ( tqApp ) {
+	tqApp->sendPostedEvents();
+	tqApp->eventLoop()->activateSocketNotifiers();
 	qWinProcessConfigRequests();
     }
 
@@ -326,7 +326,7 @@ NPP_Shutdown(void)
     if ( original_x_errhandler )
     	XSetErrorHandler( original_x_errhandler );
 #endif
-    if ( qApp) {
+    if ( tqApp) {
 #ifdef Q_WS_WIN32
 	if ( hhook )
 	    UnhookWindowsHookEx( hhook );
@@ -469,7 +469,7 @@ NPP_SetWindow(NPP instance, NPWindow* window)
     This->height = window->height;
 
 
-    if (!qApp) {
+    if (!tqApp) {
 #ifdef Q_WS_X11
 	// We are the first TQt-based plugin to arrive
 	event_loop = new TQNPXt( "qnp", XtDisplayToApplicationContext(This->display) );
@@ -1734,7 +1734,7 @@ Boolean qnpxt_event_dispatcher( XEvent *event )
 	do_deliver = FALSE;
 
     last_xevent = event;
-    bool delivered = do_deliver && ( qApp->x11ProcessEvent( event ) != -1 );
+    bool delivered = do_deliver && ( tqApp->x11ProcessEvent( event ) != -1 );
     last_xevent = 0;
     if ( qnpxt ) {
 	switch ( event->type ) {
@@ -1887,15 +1887,15 @@ void TQNPXt::appStartingUp()
 	XtFree( (char *) displays );
 
     if ( ! display_found ) {
-	int argc = qApp->argc();
+	int argc = tqApp->argc();
 	XtDisplayInitialize( d->appContext,
 			     TQPaintDevice::x11AppDisplay(),
-			     qApp->name(),
+			     tqApp->name(),
 			     d->applicationClass,
 			     d->options,
 			     d->numOptions,
 			     &argc,
-			     qApp->argv() );
+			     tqApp->argv() );
     }
 
     d->hookMeUp();

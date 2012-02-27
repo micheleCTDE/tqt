@@ -145,7 +145,7 @@ public:
         connect( httpd, SIGNAL(newConnect()), SLOT(newConnect()) );
         connect( httpd, SIGNAL(endConnect()), SLOT(endConnect()) );
         connect( httpd, SIGNAL(wroteToClient()), SLOT(wroteToClient()) );
-<a name="x724"></a>        connect( quit, SIGNAL(<a href="ntqbutton.html#pressed">pressed</a>()), qApp, SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+<a name="x724"></a>        connect( quit, SIGNAL(<a href="ntqbutton.html#pressed">pressed</a>()), tqApp, SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
     }
 
     ~HttpInfo()

@@ -204,7 +204,7 @@ directly:
     void same_global_function( LoginWidget *logwid )
     {
         <a href="ntqlabel.html">TQLabel</a> *label = new <a href="ntqlabel.html">TQLabel</a>(
-                qApp-&gt;<a href="ntqapplication.html#translate">translate</a>("LoginWidget", "Password:"),
+                tqApp-&gt;<a href="ntqapplication.html#translate">translate</a>("LoginWidget", "Password:"),
                 logwid );
     }
 </pre>
@@ -240,7 +240,7 @@ The macros expand to just the text (without the context).
 
     <a href="ntqstring.html">TQString</a> global_greeting( int greet_type )
     {
-        return qApp-&gt;<a href="ntqapplication.html#translate">translate</a>( "FriendlyConversation",
+        return tqApp-&gt;<a href="ntqapplication.html#translate">translate</a>( "FriendlyConversation",
                                 greeting_strings[greet_type] );
     }
 </pre>

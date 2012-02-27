@@ -116,7 +116,7 @@ void Smtp::readyRead()
 	return;
     } else {
 	// something broke.
-	TQMessageBox::warning( qApp->activeWindow(),
+	TQMessageBox::warning( tqApp->activeWindow(),
 			      tr( "TQt Mail Example" ),
 			      tr( "Unexpected reply from SMTP server:\n\n" ) +
 			      response );

@@ -1637,7 +1637,7 @@ void Resource::saveProperty( TQObject *w, const TQString &name, const TQVariant 
     case TQVariant::Font: {
 	TQVariant v( value );
 	ts << makeIndent( indent ) << "<font>" << endl;
-	TQFont f( qApp->font() );
+	TQFont f( tqApp->font() );
 	if ( w && w->isWidgetType() && ((TQWidget*)w)->parentWidget() )
 	    f = ((TQWidget*)w)->parentWidget()->font();
 	TQFont f2( v.toFont() );
@@ -2188,7 +2188,7 @@ void Resource::setObjectProperty( TQObject* obj, const TQString &prop, const TQD
     
     TQVariant defVarient;
     if ( e.tagName() == "font" ) {
-	TQFont f( qApp->font() );
+	TQFont f( tqApp->font() );
 	if ( obj->isWidgetType() && ( (TQWidget*)obj )->parentWidget() )
 	    f = ( (TQWidget*)obj )->parentWidget()->font();
 	defVarient = TQVariant( f );

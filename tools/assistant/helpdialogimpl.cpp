@@ -230,7 +230,7 @@ void HelpDialog::initialize()
     listContents->header()->hide();
     listContents->header()->setStretchEnabled( TRUE );
     framePrepare->hide();
-    connect( qApp, SIGNAL(lastWindowClosed()), SLOT(lastWinClosed()) );
+    connect( tqApp, SIGNAL(lastWindowClosed()), SLOT(lastWinClosed()) );
 
     termsEdit->setValidator( new SearchValidator( termsEdit ) );
 
@@ -254,7 +254,7 @@ void HelpDialog::initialize()
 
 void HelpDialog::processEvents()
 {
-    qApp->eventLoop()->processEvents( TQEventLoop::ExcludeUserInput );
+    tqApp->eventLoop()->processEvents( TQEventLoop::ExcludeUserInput );
 }
 
 
@@ -292,7 +292,7 @@ void HelpDialog::timerEvent(TQTimerEvent *e)
     help->setWindowOpacity((opacity-=4)/255.0);
     if (opacity<=0)
 #endif
-	qApp->quit();
+	tqApp->quit();
 }
 
 

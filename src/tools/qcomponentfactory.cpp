@@ -180,7 +180,7 @@ TQRESULT TQComponentFactory::createInstance( const TQString &cid, const TQUuid &
 	res = library->queryInterface( iid, iface );
     }
     TQLibraryInterface *libiface = 0;
-    if ( library->queryInterface( IID_QLibrary, (TQUnknownInterface**)&libiface ) != TQS_OK || !qApp ) {
+    if ( library->queryInterface( IID_QLibrary, (TQUnknownInterface**)&libiface ) != TQS_OK || !tqApp ) {
 	delete library; // only deletes the object, thanks to TQLibrary::Manual
     } else {
 	libiface->release();

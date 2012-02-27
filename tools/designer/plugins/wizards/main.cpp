@@ -106,12 +106,12 @@ void StandardTemplateWizardInterface::setup( const TQString &templ, TQWidget *wi
 	 templ == "TQDataView" ||
 	 templ == "TQDataBrowser" ||
 	 templ == "TQDataTable" ) {
-	SqlFormWizard wizard( aIface, widget, qApp->mainWidget(), fw, 0, TRUE );
+	SqlFormWizard wizard( aIface, widget, tqApp->mainWidget(), fw, 0, TRUE );
 	wizard.exec();
     }
 #endif
     if ( templ == "TQMainWindow" ) {
-	MainWindowWizardBase wizard( qApp->mainWidget(), 0, TRUE );
+	MainWindowWizardBase wizard( tqApp->mainWidget(), 0, TRUE );
 	wizard.setAppInterface( aIface, fw, widget );
 	wizard.exec();
     }

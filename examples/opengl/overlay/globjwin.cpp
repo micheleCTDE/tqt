@@ -22,7 +22,7 @@ GLObjectWindow::GLObjectWindow( TQWidget* parent, const char* name )
 {
     // Create a menu
     TQPopupMenu *file = new TQPopupMenu( this );
-    file->insertItem( "Exit",  qApp, SLOT(quit()), CTRL+Key_Q );
+    file->insertItem( "Exit",  tqApp, SLOT(quit()), CTRL+Key_Q );
 
     // Create a menu bar
     TQMenuBar *m = new TQMenuBar( this );
@@ -39,7 +39,7 @@ GLObjectWindow::GLObjectWindow( TQWidget* parent, const char* name )
 
     // Check if we obtained an overlay
     if ( !c->format().hasOverlay() ) {
-	TQMessageBox::warning( 0, qApp->argv()[0], 
+	TQMessageBox::warning( 0, tqApp->argv()[0], 
 			      "Failed to get an OpenGL overlay",
 			      "OK" );
     }

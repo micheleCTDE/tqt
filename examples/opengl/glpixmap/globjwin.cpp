@@ -46,7 +46,7 @@ GLObjectWindow::GLObjectWindow( TQWidget* parent, const char* name )
     insertMenuItemId = file->insertItem( "Insert Pixmap Here", this, 
 					 SLOT(makePixmapForMenu()) );
     file->insertSeparator();
-    file->insertItem( "Exit",  qApp, SLOT(quit()), CTRL+Key_Q );
+    file->insertItem( "Exit",  tqApp, SLOT(quit()), CTRL+Key_Q );
 
     // Create a menu bar
     TQMenuBar *m = new TQMenuBar( this );

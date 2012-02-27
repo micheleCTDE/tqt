@@ -22,7 +22,7 @@ ClientInfo::ClientInfo( TQWidget *parent, const char *name ) :
     ClientInfoBase( parent, name )
 {
     connect( btnOpen, SIGNAL(clicked()), SLOT(downloadFile()) );
-    connect( btnQuit, SIGNAL(clicked()), qApp, SLOT(quit()) );
+    connect( btnQuit, SIGNAL(clicked()), tqApp, SLOT(quit()) );
     connect( &op, SIGNAL( data( const TQByteArray &, TQNetworkOperation * ) ),
 	     this, SLOT( newData( const TQByteArray & ) ) );
 }

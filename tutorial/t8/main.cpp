@@ -27,7 +27,7 @@ MyWidget::MyWidget( TQWidget *parent, const char *name )
     TQPushButton *quit = new TQPushButton( "Quit", this, "quit" );
     quit->setFont( TQFont( "Times", 18, TQFont::Bold ) );
 
-    connect( quit, SIGNAL(clicked()), qApp, SLOT(quit()) );
+    connect( quit, SIGNAL(clicked()), tqApp, SLOT(quit()) );
 
     LCDRange *angle = new LCDRange( this, "angle" );
     angle->setRange( 5, 70 );

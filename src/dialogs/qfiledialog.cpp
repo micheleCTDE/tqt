@@ -616,7 +616,7 @@ static void makeVariables() {
 	detailViewMode = FALSE;
 #if defined(Q_WS_WIN)
 	if ( !fileIconProvider )
-	    fileIconProvider = new TQWindowsIconProvider( qApp );
+	    fileIconProvider = new TQWindowsIconProvider( tqApp );
 #endif
     }
 }
@@ -3498,12 +3498,12 @@ TQString TQFileDialog::getOpenFileName( const TQString & startWith,
 	return TQKDEIntegration::getOpenFileNames( filter, workingDirectory, parent, name,
 				    caption, selectedFilter, false ).first();
 #elif defined(Q_WS_WIN)
-    if ( qt_use_native_dialogs && qApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle )
+    if ( qt_use_native_dialogs && tqApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle )
 	return winGetOpenFileName( initialSelection, filter, workingDirectory,
 				   parent, name, caption, selectedFilter );
 #elif defined(Q_WS_MAC)
-    if (qt_use_native_dialogs && (qApp->style().inherits(TQMAC_DEFAULT_STYLE)
-                                  || qApp->style().inherits("TQMacStyle")))
+    if (qt_use_native_dialogs && (tqApp->style().inherits(TQMAC_DEFAULT_STYLE)
+                                  || tqApp->style().inherits("TQMacStyle")))
         return qt_mac_precomposeFileName(macGetOpenFileNames(filter,
                                          startWith.isEmpty() ? 0 : workingDirectory,
                                          parent, name, caption, selectedFilter, FALSE).first());
@@ -3623,12 +3623,12 @@ TQString TQFileDialog::getSaveFileName( const TQString & startWith,
 	return TQKDEIntegration::getSaveFileName( initialSelection, filter, workingDirectory,
 				   parent, name, caption, selectedFilter );
 #elif defined(Q_WS_WIN)
-    if ( qt_use_native_dialogs && qApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle )
+    if ( qt_use_native_dialogs && tqApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle )
 	return winGetSaveFileName( initialSelection, filter, workingDirectory,
 				   parent, name, caption, selectedFilter );
 #elif defined(Q_WS_MAC)
-    if (qt_use_native_dialogs && (qApp->style().inherits(TQMAC_DEFAULT_STYLE)
-                                  || qApp->style().inherits("TQMacStyle")))
+    if (qt_use_native_dialogs && (tqApp->style().inherits(TQMAC_DEFAULT_STYLE)
+                                  || tqApp->style().inherits("TQMacStyle")))
         return qt_mac_precomposeFileName(macGetSaveFileName(initialSelection, filter,
                                          startWith.isEmpty() ? 0 : workingDirectory, parent, name,
                                          caption, selectedFilter));
@@ -4530,7 +4530,7 @@ TQString TQFileDialog::getExistingDirectory( const TQString & dir,
 	    initialDir = dir;
     } else
 	initialDir = TQString::null;
-    if ( qt_use_native_dialogs && qApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle && dirOnly )
+    if ( qt_use_native_dialogs && tqApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle && dirOnly )
         return winGetExistingDirectory( initialDir, parent, name, caption );
 #endif
 #if defined(Q_WS_MAC)
@@ -4540,8 +4540,8 @@ TQString TQFileDialog::getExistingDirectory( const TQString & dir,
         if (TQFileInfo(u.path()).isDir())
             initialDir = (TQString *)&dir;
     }
-    if( qt_use_native_dialogs && (qApp->style().inherits(TQMAC_DEFAULT_STYLE)
-                                  || qApp->style().inherits("TQMacStyle")))
+    if( qt_use_native_dialogs && (tqApp->style().inherits(TQMAC_DEFAULT_STYLE)
+                                  || tqApp->style().inherits("TQMacStyle")))
 	return qt_mac_precomposeFileName(macGetOpenFileNames("", initialDir, parent, name,
                                                       caption, 0, FALSE, TRUE).first());
 #endif
@@ -5690,11 +5690,11 @@ TQStringList TQFileDialog::getOpenFileNames( const TQString & filter,
     if ( qt_use_native_dialogs && TQKDEIntegration::enabled())
 	return TQKDEIntegration::getOpenFileNames( filter, workingDirectory, parent, name, caption, selectedFilter, true );
 #elif defined(Q_WS_WIN)
-    if ( qt_use_native_dialogs && qApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle )
+    if ( qt_use_native_dialogs && tqApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle )
 	return winGetOpenFileNames( filter, workingDirectory, parent, name, caption, selectedFilter );
 #elif defined(Q_WS_MAC)
-    if (qt_use_native_dialogs && (qApp->style().inherits(TQMAC_DEFAULT_STYLE)
-                                  || qApp->style().inherits("TQMacStyle"))) {
+    if (qt_use_native_dialogs && (tqApp->style().inherits(TQMAC_DEFAULT_STYLE)
+                                  || tqApp->style().inherits("TQMacStyle"))) {
         TQStringList sl = macGetOpenFileNames(filter, dir.isEmpty() ? 0 : workingDirectory, parent,
                                              name, caption, selectedFilter);
         TQStringList::iterator it = sl.begin();
@@ -6375,7 +6375,7 @@ void TQFileDialog::doMimeTypeLookup()
 
 	    // evil hack to avoid much too much repaints!
 	    TQGuardedPtr<TQFileDialog> that( this ); // this may be deleted by an event handler
-	    qApp->processEvents();
+	    tqApp->processEvents();
 	    if ( that.isNull() )
 		return;
 	    files->setUpdatesEnabled( FALSE );
@@ -6383,7 +6383,7 @@ void TQFileDialog::doMimeTypeLookup()
 	    if ( item != d->pendingItems.first() )
 		return;
 	    item->setPixmap( 0, *p );
-	    qApp->processEvents();
+	    tqApp->processEvents();
 	    if ( that.isNull() )
 		return;
 	    files->setUpdatesEnabled( TRUE );

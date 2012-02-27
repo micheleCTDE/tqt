@@ -89,7 +89,7 @@ void PixmapView::previewUrl( const TQUrl &u )
 
 static void buildImageFormatList( TQString &filter, TQString &all )
 {
-    all = qApp->translate( "qChoosePixmap", "All Pixmaps (" );
+    all = tqApp->translate( "qChoosePixmap", "All Pixmaps (" );
     for ( uint i = 0; i < TQImageIO::outputFormats().count(); i++ ) {
 	TQString outputFormat = TQImageIO::outputFormats().at( i );
 	TQString outputExtension;
@@ -97,12 +97,12 @@ static void buildImageFormatList( TQString &filter, TQString &all )
 	   outputExtension = outputFormat.lower();
 	else
 	    outputExtension = "jpg;*.jpeg";
-	filter += qApp->translate( "qChoosePixmap", "%1-Pixmaps (%2)\n" ).
+	filter += tqApp->translate( "qChoosePixmap", "%1-Pixmaps (%2)\n" ).
 		  arg( outputFormat ).arg( "*." + outputExtension);
 	all += "*." + outputExtension + ";";
     }
-    filter.prepend( all + qApp->translate( "qChoosePixmap", ")\n" ) );
-    filter += qApp->translate( "qChoosePixmap", "All Files (*)" );
+    filter.prepend( all + tqApp->translate( "qChoosePixmap", ")\n" ) );
+    filter += tqApp->translate( "qChoosePixmap", "All Files (*)" );
 
 }
 TQStringList qChoosePixmaps( TQWidget *parent )
@@ -121,7 +121,7 @@ TQStringList qChoosePixmaps( TQWidget *parent )
     fd.setContentsPreview( pw, pw );
     fd.setViewMode( TQFileDialog::List );
     fd.setPreviewMode( TQFileDialog::Contents );
-    fd.setCaption( qApp->translate( "qChoosePixmap", "Choose Images..." ) );
+    fd.setCaption( tqApp->translate( "qChoosePixmap", "Choose Images..." ) );
     if ( fd.exec() == TQDialog::Accepted )
 	return fd.selectedFiles();
     return TQStringList();
@@ -144,7 +144,7 @@ TQPixmap qChoosePixmap( TQWidget *parent, FormWindow *fw, const TQPixmap &old, T
 	fd.setContentsPreview( pw, pw );
 	fd.setViewMode( TQFileDialog::List );
 	fd.setPreviewMode( TQFileDialog::Contents );
-	fd.setCaption( qApp->translate( "qChoosePixmap", "Choose a Pixmap..." ) );
+	fd.setCaption( tqApp->translate( "qChoosePixmap", "Choose a Pixmap..." ) );
 	if ( fd.exec() == TQDialog::Accepted ) {
 	    TQPixmap pix( fd.selectedFile() );
 	    if ( fn )

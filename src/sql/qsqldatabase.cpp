@@ -211,12 +211,12 @@ TQSqlDatabaseManager* TQSqlDatabaseManager::instance()
 {
     static TQGuardedPtr<TQSqlDatabaseManager> sqlConnection = 0;
     if ( !sqlConnection ) {
-	if( qApp == 0 ){
+	if( tqApp == 0 ){
 	    qFatal( "TQSqlDatabaseManager: A TQApplication object has to be "
 		    "instantiated in order to use the SQL module." );
 	    return 0;
 	}
-	sqlConnection = new TQSqlDatabaseManager( qApp, "database manager" );
+	sqlConnection = new TQSqlDatabaseManager( tqApp, "database manager" );
     }
     return (TQSqlDatabaseManager*)sqlConnection;
 }

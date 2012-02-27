@@ -198,13 +198,13 @@ TQTextFormat::~TQTextFormat()
 }
 
 TQTextFormat::TQTextFormat()
-    : fm( TQFontMetrics( fn ) ), linkColor( TRUE ), logicalFontSize( 3 ), stdSize( qApp->font().pointSize() )
+    : fm( TQFontMetrics( fn ) ), linkColor( TRUE ), logicalFontSize( 3 ), stdSize( tqApp->font().pointSize() )
 {
     ref = 0;
 
     usePixelSizes = FALSE;
     if ( stdSize == -1 ) {
-	stdSize = qApp->font().pixelSize();
+	stdSize = tqApp->font().pixelSize();
 	usePixelSizes = TRUE;
     }
 
@@ -214,13 +214,13 @@ TQTextFormat::TQTextFormat()
 }
 
 TQTextFormat::TQTextFormat( const TQStyleSheetItem *style )
-    : fm( TQFontMetrics( fn ) ), linkColor( TRUE ), logicalFontSize( 3 ), stdSize( qApp->font().pointSize() )
+    : fm( TQFontMetrics( fn ) ), linkColor( TRUE ), logicalFontSize( 3 ), stdSize( tqApp->font().pointSize() )
 {
     ref = 0;
 
     usePixelSizes = FALSE;
     if ( stdSize == -1 ) {
-	stdSize = qApp->font().pixelSize();
+	stdSize = tqApp->font().pixelSize();
 	usePixelSizes = TRUE;
     }
 

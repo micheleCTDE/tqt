@@ -135,7 +135,7 @@ void TQVFb::createMenu(TQMenuData *menu)
     file->insertItem( "&Save image...", this, SLOT(saveImage()), ALT+CTRL+Key_S );
     file->insertItem( "&Animation...", this, SLOT(toggleAnimation()), ALT+CTRL+Key_A );
     file->insertSeparator();
-    file->insertItem( "&Quit", qApp, SLOT(quit()) );
+    file->insertItem( "&Quit", tqApp, SLOT(quit()) );
 
     menu->insertItem( "&File", file );
 

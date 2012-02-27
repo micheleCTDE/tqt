@@ -606,7 +606,7 @@ void FormWindow::handleMousePress( TQMouseEvent *e, TQWidget *w )
 			delete l;
 		    }
 		}
-		qApp->processEvents();
+		tqApp->processEvents();
 	    }
 	    if ( ( ( e->state() & ControlButton ) || ( e->state() & ShiftButton ) ) &&
 		 sel && e->button() == LeftButton ) { // control pressed and selected, unselect widget
@@ -860,7 +860,7 @@ void FormWindow::handleMouseMove( TQMouseEvent *e, TQWidget *w )
 	break;
     case CONNECT_TOOL:
 	restoreConnectionLine();
-	wid = qApp->widgetAt( e->globalPos(), TRUE );
+	wid = tqApp->widgetAt( e->globalPos(), TRUE );
 	if ( wid )
 	    wid = designerWidget( wid );
 	if ( wid && ( isMainContainer( wid ) || insertedWidgets.find( wid ) ) && wid->isVisibleTo( this ) )
@@ -874,7 +874,7 @@ void FormWindow::handleMouseMove( TQMouseEvent *e, TQWidget *w )
 	mainWindow()->statusBar()->message( tr( "Connect '%1' to '%2'" ).arg( startWidget->name() ).
 					    arg( endWidget->name() ) );
 	currentPos = mapFromGlobal( e->globalPos() );
-	qApp->processEvents();
+	tqApp->processEvents();
 	if ( drawRecRect )
 	    restoreRect( TQRect( mapToForm( ( (TQWidget*)oldendWidget )->parentWidget(), ( (TQWidget*)oldendWidget )->pos() ),
 			 ( (TQWidget*)oldendWidget )->size() ) );
@@ -884,7 +884,7 @@ void FormWindow::handleMouseMove( TQMouseEvent *e, TQWidget *w )
 	if ( !validForBuddy )
 	    break;
 	restoreConnectionLine();
-	wid = qApp->widgetAt( e->globalPos(), TRUE );
+	wid = tqApp->widgetAt( e->globalPos(), TRUE );
 	if ( wid )
 	    wid = designerWidget( wid );
 	if ( wid && canBeBuddy( wid ) && wid->isVisibleTo( this ) )
@@ -904,7 +904,7 @@ void FormWindow::handleMouseMove( TQMouseEvent *e, TQWidget *w )
 	else
 	    mainWindow()->statusBar()->message( tr( "Set buddy '%1' to ..." ).arg( startWidget->name() ) );
 	currentPos = mapFromGlobal( e->globalPos() );
-	qApp->processEvents();
+	tqApp->processEvents();
 	if ( drawRecRect && oldendWidget )
 	    restoreRect( TQRect( mapToForm( ( (TQWidget*)oldendWidget )->parentWidget(), ( (TQWidget*)oldendWidget )->pos() ),
 			 ( (TQWidget*)oldendWidget )->size() ) );
@@ -1035,7 +1035,7 @@ void FormWindow::handleMouseRelease( TQMouseEvent *e, TQWidget *w )
 					   ( (TQWidget*)endWidget )->pos() ),
 				( (TQWidget*)endWidget )->size() ) );
 	endUnclippedPainter();
-	qApp->processEvents();
+	tqApp->processEvents();
 
 	if ( startWidget && endWidget ) {
 	    if ( currTool == CONNECT_TOOL )

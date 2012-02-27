@@ -41,10 +41,10 @@ TQMap<TQString, ConfigStyle> Config::defaultStyles()
 {
     ConfigStyle s;
     TQMap<TQString, ConfigStyle> styles;
-    int normalSize =  qApp->font().pointSize();
-    TQString normalFamily = qApp->font().family();
+    int normalSize =  tqApp->font().pointSize();
+    TQString normalFamily = tqApp->font().family();
     TQString commentFamily = "times";
-    int normalWeight = qApp->font().weight();
+    int normalWeight = tqApp->font().weight();
 
     s.font = TQFont( normalFamily, normalSize, normalWeight );
     s.color = TQt::black;

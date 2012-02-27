@@ -103,7 +103,7 @@ public:
 	connect( httpd, SIGNAL(newConnect()), SLOT(newConnect()) );
 	connect( httpd, SIGNAL(endConnect()), SLOT(endConnect()) );
 	connect( httpd, SIGNAL(wroteToClient()), SLOT(wroteToClient()) );
-	connect( quit, SIGNAL(pressed()), qApp, SLOT(quit()) );
+	connect( quit, SIGNAL(pressed()), tqApp, SLOT(quit()) );
     }
 
     ~HttpInfo()

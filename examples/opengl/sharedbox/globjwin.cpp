@@ -26,7 +26,7 @@ GLObjectWindow::GLObjectWindow( TQWidget* parent, const char* name )
     TQPopupMenu *file = new TQPopupMenu( this );
     file->insertItem( "Delete Left TQGLWidget", this, 
 		      SLOT(deleteFirstWidget()) );
-    file->insertItem( "Exit",  qApp, SLOT(quit()), CTRL+Key_Q );
+    file->insertItem( "Exit",  tqApp, SLOT(quit()), CTRL+Key_Q );
 
     // Create a menu bar
     TQMenuBar *m = new TQMenuBar( this );

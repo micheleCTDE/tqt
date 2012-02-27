@@ -1379,7 +1379,7 @@ void TQComboBox::mousePressEvent( TQMouseEvent *e )
 
 	if ( d->usingListBox() ) {
 	    listBox()->blockSignals( TRUE );
-	    qApp->sendEvent( listBox(), e ); // trigger the listbox's autoscroll
+	    tqApp->sendEvent( listBox(), e ); // trigger the listbox's autoscroll
 	    listBox()->setCurrentItem(d->current);
 	    listBox()->blockSignals( FALSE );
 	    popup();

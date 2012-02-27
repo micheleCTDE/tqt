@@ -2493,7 +2493,7 @@ static void dumpRecursive( int level, TQObject *object )
 	    buf += "    ";
 	const char *name = object->name();
 	TQString flags="";
-	if ( qApp->focusWidget() == object )
+	if ( tqApp->focusWidget() == object )
 	    flags += 'F';
 	if ( object->isWidgetType() ) {
 	    TQWidget * w = (TQWidget *)object;

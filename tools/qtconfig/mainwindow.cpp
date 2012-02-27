@@ -572,7 +572,7 @@ void MainWindow::fileSave()
 
 void MainWindow::fileExit()
 {
-    qApp->closeAllWindows();
+    tqApp->closeAllWindows();
 }
 
 
@@ -1123,7 +1123,7 @@ void MainWindow::closeEvent(TQCloseEvent *e)
 				    tr("Save changes to settings?"),
 				    tr("&Yes"), tr("&No"), tr("&Cancel"), 0, 2)) {
 	case 0: // save
-	    qApp->processEvents();
+	    tqApp->processEvents();
 	    fileSave();
 
 	    // fall through intended

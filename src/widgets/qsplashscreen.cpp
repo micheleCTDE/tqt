@@ -115,10 +115,10 @@ public:
    splash->show();
    ... // Loading some items
    splash->message( "Loaded modules" );
-   qApp->processEvents();
+   tqApp->processEvents();
    ... // Establishing connections
    splash->message( "Established connections" );
-   qApp->processEvents();
+   tqApp->processEvents();
    \endcode
 
 */

@@ -1082,7 +1082,7 @@ void MainWindow::fileQuit()
 {
     close();
     if ( !singleProjectMode() )
-	qApp->closeAllWindows();
+	tqApp->closeAllWindows();
 }
 
 void MainWindow::fileClose()
@@ -1531,7 +1531,7 @@ void MainWindow::editCopy()
 	return;
     }
     if ( formWindow() )
-	qApp->clipboard()->setText( formWindow()->copy() );
+	tqApp->clipboard()->setText( formWindow()->copy() );
 }
 
 void MainWindow::editPaste()
@@ -1555,7 +1555,7 @@ void MainWindow::editPaste()
     }
 
     if ( w && WidgetFactory::layoutType( w ) == WidgetFactory::NoLayout ) {
-	formWindow()->paste( qApp->clipboard()->text(), WidgetFactory::containerOfWidget( w ) );
+	formWindow()->paste( tqApp->clipboard()->text(), WidgetFactory::containerOfWidget( w ) );
 	hierarchyView->widgetInserted( 0 );
 	formWindow()->commandHistory()->setModified( TRUE );
     } else {
@@ -2048,8 +2048,8 @@ void MainWindow::showStartDialog()
 {
     if ( singleProjectMode() )
 	return;
-    for ( int i = 1; i < qApp->argc(); ++i ) {
-	TQString arg = qApp->argv()[i];
+    for ( int i = 1; i < tqApp->argc(); ++i ) {
+	TQString arg = tqApp->argv()[i];
 	if ( arg[0] != '-' )
 	    return;
     }

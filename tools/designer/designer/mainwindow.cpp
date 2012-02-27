@@ -185,7 +185,7 @@ MainWindow::MainWindow( bool asClient, bool single, const TQString &plgDir )
     setupPluginManagers();
 
     if ( !single )
-	qApp->setMainWidget( this );
+	tqApp->setMainWidget( this );
     TQWidgetFactory::addWidgetFactory( new CustomWidgetFactory );
 #ifndef Q_WS_MACX
     setIcon( TQPixmap::fromMimeSource( "designer_appicon.png" ) );
@@ -247,13 +247,13 @@ MainWindow::MainWindow( bool asClient, bool single, const TQString &plgDir )
     emit hasActiveWindow( FALSE );
 
     lastPressWidget = 0;
-    qApp->installEventFilter( this );
+    tqApp->installEventFilter( this );
 
-    TQSize as( qApp->desktop()->size() );
+    TQSize as( tqApp->desktop()->size() );
     as -= TQSize( 30, 30 );
     resize( TQSize( 1200, 1000 ).boundedTo( as ) );
 
-    connect( qApp->clipboard(), SIGNAL( dataChanged() ),
+    connect( tqApp->clipboard(), SIGNAL( dataChanged() ),
 	     this, SLOT( clipboardChanged() ) );
     clipboardChanged();
     layoutChilds = FALSE;
@@ -734,7 +734,7 @@ void MainWindow::previewForm( const TQString & style )
 
 void MainWindow::helpContents()
 {
-    TQWidget *focusWidget = qApp->focusWidget();
+    TQWidget *focusWidget = tqApp->focusWidget();
     bool showClassDocu = TRUE;
     while ( focusWidget ) {
 	if ( focusWidget->isA( "PropertyList" ) ) {
@@ -1525,7 +1525,7 @@ void MainWindow::popupFormWindowMenu( const TQPoint & gp, FormWindow *fw )
     setupRMBSpecialCommands( ids, commands, fw );
     setupRMBProperties( ids, commands, fw );
 
-    qApp->processEvents();
+    tqApp->processEvents();
     int r = rmbFormWindow->exec( gp );
 
     handleRMBProperties( r, commands, fw );
@@ -1543,7 +1543,7 @@ void MainWindow::popupWidgetMenu( const TQPoint &gp, FormWindow * /*fw*/, TQWidg
     setupRMBSpecialCommands( ids, commands, w );
     setupRMBProperties( ids, commands, w );
 
-    qApp->processEvents();
+    tqApp->processEvents();
     int r = rmbWidgets->exec( gp );
 
     handleRMBProperties( r, commands, w );
@@ -1997,7 +1997,7 @@ void MainWindow::handleRMBSpecialCommands( int id, TQMap<TQString, int> &command
 
 void MainWindow::clipboardChanged()
 {
-    TQString text( qApp->clipboard()->text() );
+    TQString text( tqApp->clipboard()->text() );
     if (qWorkspace()->activeWindow() && ::qt_cast<SourceEditor*>(qWorkspace()->activeWindow())) {
         actionEditPaste->setEnabled(!text.isEmpty());
     } else {
@@ -3355,7 +3355,7 @@ void MainWindow::showSourceLine( TQObject *o, int line, LineMode lm )
 		    fw->showNormal();
 		    fw->setFocus();
 		    lastActiveFormWindow = fw;
-		    qApp->processEvents();
+		    tqApp->processEvents();
 		    se = editSource();
 		    if ( se ) {
 			switch ( lm ) {
@@ -3430,7 +3430,7 @@ void MainWindow::showSourceLine( TQObject *o, int line, LineMode lm )
 	openFormWindow( currentProject->makeAbsolute( *qwf_forms->find( (TQWidget*)o ) ) );
     else
 	fw->formFile()->showEditor( FALSE );
-    qApp->processEvents(); // give all views the chance to get the formwindow
+    tqApp->processEvents(); // give all views the chance to get the formwindow
     SourceEditor *se = editSource();
     if ( se ) {
 	switch ( lm ) {
