@@ -162,7 +162,7 @@ MagWidget::MagWidget( TQWidget *parent, const char *name )
 
     setMouseTracking( TRUE );	// and do let me know what pixel I'm at, eh?
 
-    grabAround( TQPoint(grabx=qApp->desktop()->width()/2, graby=qApp->desktop()->height()/2) );
+    grabAround( TQPoint(grabx=tqApp->desktop()->width()/2, graby=tqApp->desktop()->height()/2) );
 }
 
 
