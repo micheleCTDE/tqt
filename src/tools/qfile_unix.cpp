@@ -75,7 +75,7 @@ bool TQFile::remove( const TQString &fileName )
 {
     if ( fileName.isEmpty() ) {
 #if defined(QT_CHECK_NULL)
-	qWarning( "TQFile::remove: Empty or null file name" );
+	tqWarning( "TQFile::remove: Empty or null file name" );
 #endif
 	return FALSE;
     }
@@ -168,13 +168,13 @@ bool TQFile::open( int m )
 {
     if ( isOpen() ) {				// file already open
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQFile::open: File already open" );
+	tqWarning( "TQFile::open: File already open" );
 #endif
 	return FALSE;
     }
     if ( fn.isEmpty() ) {			// no file name defined
 #if defined(QT_CHECK_NULL)
-	qWarning( "TQFile::open: No file name specified" );
+	tqWarning( "TQFile::open: No file name specified" );
 #endif
 	return FALSE;
     }
@@ -182,7 +182,7 @@ bool TQFile::open( int m )
     setMode( m );
     if ( !(isReadable() || isWritable()) ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQFile::open: File access not specified" );
+	tqWarning( "TQFile::open: File access not specified" );
 #endif
 	return FALSE;
     }
@@ -340,7 +340,7 @@ bool TQFile::open( int m, FILE *f )
 {
     if ( isOpen() ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQFile::open: File already open" );
+	tqWarning( "TQFile::open: File already open" );
 #endif
 	return FALSE;
     }
@@ -412,7 +412,7 @@ bool TQFile::open( int m, int f )
 {
     if ( isOpen() ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQFile::open: File already open" );
+	tqWarning( "TQFile::open: File already open" );
 #endif
 	return FALSE;
     }
@@ -508,7 +508,7 @@ bool TQFile::at( Offset pos )
 {
     if ( !isOpen() ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQFile::at: File is not open" );
+	tqWarning( "TQFile::at: File is not open" );
 #endif
 	return FALSE;
     }
@@ -535,9 +535,9 @@ bool TQFile::at( Offset pos )
 #if defined(QT_CHECK_RANGE)
     else
 #if defined(QT_ABI_QT4)
-	qWarning( "TQFile::at: Cannot set file position %lld", pos );
+	tqWarning( "TQFile::at: Cannot set file position %lld", pos );
 #else
-	qWarning( "TQFile::at: Cannot set file position %lu", pos );
+	tqWarning( "TQFile::at: Cannot set file position %lu", pos );
 #endif
 #endif
     return ok;
@@ -560,15 +560,15 @@ Q_LONG TQFile::readBlock( char *p, Q_ULONG len )
 
 #if defined(QT_CHECK_NULL)
     if ( !p )
-	qWarning( "TQFile::readBlock: Null pointer error" );
+	tqWarning( "TQFile::readBlock: Null pointer error" );
 #endif
 #if defined(QT_CHECK_STATE)
     if ( !isOpen() ) {
-	qWarning( "TQFile::readBlock: File not open" );
+	tqWarning( "TQFile::readBlock: File not open" );
 	return -1;
     }
     if ( !isReadable() ) {
-	qWarning( "TQFile::readBlock: Read operation not permitted" );
+	tqWarning( "TQFile::readBlock: Read operation not permitted" );
 	return -1;
     }
 #endif
@@ -629,15 +629,15 @@ Q_LONG TQFile::writeBlock( const char *p, Q_ULONG len )
 
 #if defined(QT_CHECK_NULL)
     if ( p == 0 && len != 0 )
-	qWarning( "TQFile::writeBlock: Null pointer error" );
+	tqWarning( "TQFile::writeBlock: Null pointer error" );
 #endif
 #if defined(QT_CHECK_STATE)
     if ( !isOpen() ) {				// file not open
-	qWarning( "TQFile::writeBlock: File not open" );
+	tqWarning( "TQFile::writeBlock: File not open" );
 	return -1;
     }
     if ( !isWritable() ) {			// writing not permitted
-	qWarning( "TQFile::writeBlock: Write operation not permitted" );
+	tqWarning( "TQFile::writeBlock: Write operation not permitted" );
 	return -1;
     }
 #endif

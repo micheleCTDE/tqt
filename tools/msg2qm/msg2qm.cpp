@@ -110,7 +110,7 @@ void addTranslation( TQTranslator* translator, const TQString& msgid, const TQSt
 	    scope = *defaultScope;
 
 	if (translator->contains( scope.ascii(), id.ascii() ) ) {
-	    qWarning("Error: \"%s\" already in use", msgid.ascii() );
+	    tqWarning("Error: \"%s\" already in use", msgid.ascii() );
 	}
 	else {
 	    translator->insert( scope.latin1(), id.latin1(), msgstr );

@@ -50,8 +50,8 @@
 #define DBState_OpenError	0x0002
 
 // ### This needs to go in 4.0!
-TQPtrDict<TQSqlDriverExtension> *qSqlDriverExtDict();
-TQPtrDict<TQSqlOpenExtension> *qSqlOpenExtDict();
+TQPtrDict<TQSqlDriverExtension> *tqSqlDriverExtDict();
+TQPtrDict<TQSqlOpenExtension> *tqSqlOpenExtDict();
 
 /*!
     \class TQSqlDriver ntqsqldriver.h
@@ -132,8 +132,8 @@ TQSqlDriver::~TQSqlDriver()
 
 bool TQSqlDriver::isOpen() const
 {
-    if ( !qSqlDriverExtDict()->isEmpty() ) {
-	TQSqlDriverExtension *ext = qSqlDriverExtDict()->find( (TQSqlDriver *) this );
+    if ( !tqSqlDriverExtDict()->isEmpty() ) {
+	TQSqlDriverExtension *ext = tqSqlDriverExtDict()->find( (TQSqlDriver *) this );
 	if ( ext )
 	    return ext->isOpen();
     }
@@ -498,8 +498,8 @@ bool TQSqlDriver::open( const TQString& db,
 		       int port,
 		       const TQString& connOpts )
 {
-    if ( !qSqlOpenExtDict()->isEmpty() ) {
-	TQSqlOpenExtension *ext = qSqlOpenExtDict()->find( (TQSqlDriver *) this );
+    if ( !tqSqlOpenExtDict()->isEmpty() ) {
+	TQSqlOpenExtension *ext = tqSqlOpenExtDict()->find( (TQSqlDriver *) this );
 	if ( ext )
 	    return ext->open( db, user, password, host, port, connOpts );
     }

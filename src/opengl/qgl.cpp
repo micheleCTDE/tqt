@@ -159,7 +159,7 @@ static TQCleanupHandler<TQGLFormat> qgl_cleanup_format;
     if ( !w->format().stereo() ) {
 	// ok, goggles off
 	if ( !w->format().hasOverlay() ) {
-	    qFatal( "Cool hardware required" );
+	    tqFatal( "Cool hardware required" );
 	}
     }
     \endcode
@@ -211,9 +211,9 @@ TQGLFormat::TQGLFormat()
 	: TQGLWidget( TQGLFormat( StencilBuffer | AlphaChannel ), parent, name )
     {
 	if ( !format().stencil() )
-	    qWarning( "Could not get stencil buffer; results will be suboptimal" );
+	    tqWarning( "Could not get stencil buffer; results will be suboptimal" );
 	if ( !format().alphaChannel() )
-	    qWarning( "Could not get alpha channel; results will be suboptimal" );
+	    tqWarning( "Could not get alpha channel; results will be suboptimal" );
 	...
     }
     \endcode
@@ -877,7 +877,7 @@ void TQGLContext::setDevice( TQPaintDevice *pDev )
     if ( d->paintDevice && (d->paintDevice->devType() != TQInternal::Widget
 			&& d->paintDevice->devType() != TQInternal::Pixmap) ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQGLContext: Unsupported paint device type" );
+	tqWarning( "TQGLContext: Unsupported paint device type" );
 #endif
     }
 }

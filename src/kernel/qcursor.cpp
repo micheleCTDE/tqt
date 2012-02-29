@@ -165,7 +165,7 @@ TQDataStream &operator<<( TQDataStream &s, const TQCursor &c )
 	s << *c.bitmap() << *c.mask();
 	s << c.hotSpot();
 #else
-	qWarning("No Image Cursor I/O");
+	tqWarning("No Image Cursor I/O");
 #endif
     }
     return s;
@@ -189,7 +189,7 @@ TQDataStream &operator>>( TQDataStream &s, TQCursor &c )
 	s >> bm >> bmm >> hot;
 	c = TQCursor( bm, bmm, hot.x(), hot.y() );
 #else
-	qWarning("No Image Cursor I/O");
+	tqWarning("No Image Cursor I/O");
 #endif
     } else {
 	c.setShape( (int)shape );		// create cursor with shape

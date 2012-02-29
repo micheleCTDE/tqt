@@ -408,7 +408,7 @@ void TQVariant::Private::clear()
     TQDataStream in(...);      // (opening the previously written stream)
     in >> v;                  // Reads an Int variant
     int z = v.toInt();        // z = 123
-    qDebug("Type is %s",      // prints "Type is int"
+    tqDebug("Type is %s",      // prints "Type is int"
 	    v.typeName());
     v.asInt() += 100;	      // The variant now hold the value 223.
     v = TQVariant( TQStringList() );

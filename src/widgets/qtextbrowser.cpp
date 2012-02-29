@@ -251,11 +251,11 @@ void TQTextBrowser::setSource(const TQString& name)
 	const TQMimeSource* m =
 		    mimeSourceFactory()->data( source, context() );
 	if ( !m ){
-	    qWarning("TQTextBrowser: no mimesource for %s", source.latin1() );
+	    tqWarning("TQTextBrowser: no mimesource for %s", source.latin1() );
 	}
 	else {
 	    if ( !TQTextDrag::decode( m, txt ) ) {
-		qWarning("TQTextBrowser: cannot decode %s", source.latin1() );
+		tqWarning("TQTextBrowser: cannot decode %s", source.latin1() );
 	    }
 	}
 	if ( isVisible() ) {

@@ -376,7 +376,7 @@
 void TQPoint::warningDivByZero()
 {
 #if defined(QT_CHECK_MATH)
-    qWarning( "TQPoint: Division by zero error" );
+    tqWarning( "TQPoint: Division by zero error" );
 #endif
 }
 

@@ -141,7 +141,7 @@ bool TQSimpleInputContext::filterEvent( const TQEvent *event )
         // only one character. See description of
         // TQInputContext::filterEvent() about key compression.
         val = text[0].unicode();
-       // qDebug( "str = %s", (const char*)keyevent->text().local8Bit() );
+       // tqDebug( "str = %s", (const char*)keyevent->text().local8Bit() );
     }
 
     // Store value
@@ -165,13 +165,13 @@ bool TQSimpleInputContext::filterEvent( const TQEvent *event )
 
 void TQSimpleInputContext::setFocus()
 {
-    //qDebug( "TQSimpleInputContext: %p->setFocus(), focusWidget()=%p",
+    //tqDebug( "TQSimpleInputContext: %p->setFocus(), focusWidget()=%p",
             //this, focusWidget() );
 }
 
 void TQSimpleInputContext::unsetFocus()
 {
-    //qDebug( "TQSimpleInputContext: %p->unsetFocus(), focusWidget()=%p",
+    //tqDebug( "TQSimpleInputContext: %p->unsetFocus(), focusWidget()=%p",
             //this, focusWidget() );
     reset();
 }
@@ -189,7 +189,7 @@ void TQSimpleInputContext::mouseHandler( int x, TQEvent::Type type,
     case TQEvent::MouseButtonRelease:
     case TQEvent::MouseButtonDblClick:
     case TQEvent::MouseMove:
-       // qDebug( "TQSimpleInputContext::mouseHandler: "
+       // tqDebug( "TQSimpleInputContext::mouseHandler: "
                // "x=%d, type=%d, button=%d, state=%d", x, type, button, state );
         break;
     default:
@@ -241,7 +241,7 @@ bool TQSimpleInputContext::checkComposeTable( uint* composeBuffer, const TQCompo
 
     // no entries were found
     if ( p == composeTable->data + composeTable->size ) {
-       // qDebug( "no match" );
+       // tqDebug( "no match" );
         clearComposeBuffer();
         return FALSE;
     }
@@ -251,18 +251,18 @@ bool TQSimpleInputContext::checkComposeTable( uint* composeBuffer, const TQCompo
 
         // check if partial match
         if ( composeBuffer[i] == 0 && p->keys[i] ) {
-            // qDebug("partial match");
+            // tqDebug("partial match");
             return TRUE;
         }
 
         if ( composeBuffer[i] != p->keys[i] ) {
-          // qDebug("different entry");
+          // tqDebug("different entry");
             clearComposeBuffer();
             return i!=0;
         }
     }
 
-   // qDebug("match exactly");
+   // tqDebug("match exactly");
 
     // match exactly
     commitChar( p->value );

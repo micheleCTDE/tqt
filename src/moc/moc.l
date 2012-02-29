@@ -264,13 +264,13 @@ STRING		{ALMOSTSTRING}\"
 
 <QT_DEF>[_a-zA-Z][_a-zA-Z0-9]* {
 			  X;
-			  yylval.string = qstrdup(yytext);
+			  yylval.string = tqstrdup(yytext);
 			  return IDENTIFIER;
 			}
 
 <IN_PROPERTY>[_a-zA-Z][_a-zA-Z0-9]* {
 			  X;
-			  yylval.string = qstrdup(yytext);
+			  yylval.string = tqstrdup(yytext);
 			  return IDENTIFIER;
 			}
 
@@ -280,7 +280,7 @@ STRING		{ALMOSTSTRING}\"
 
 <IN_CLASSINFO>{ALMOSTSTRING} {
 			  X;
-			  yylval.string = qstrdup( yytext + 1 );
+			  yylval.string = tqstrdup( yytext + 1 );
 			  input();		/* discard the '"' */
 			  return STRING;
 			}
@@ -317,7 +317,7 @@ STRING		{ALMOSTSTRING}\"
 
 <QT_DEF>{ALMOSTSTRING} {
 			  X;
-			  yylval.string = qstrdup( yytext + 1 );
+			  yylval.string = tqstrdup( yytext + 1 );
 			  input();		/* discard the '"' */
 			  return STRING;
 			}

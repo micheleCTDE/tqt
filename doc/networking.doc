@@ -68,7 +68,7 @@ must register them before you can use QUrlOperator. For example, put
 the following call in your \c main() function, after creating your
 QApplication object:
 \code
-    qInitNetworkProtocols();
+    tqInitNetworkProtocols();
 \endcode
 
 \section1 Network- and Protocol-Transparent Operations
@@ -325,7 +325,7 @@ But, before we can use our new protocol, we have to register it first, so QUrlOp
 \skipto register
 \printline register
 
-This registers Qip protocol and bonds it to prefix "qip". You can use qInitNetworkProtocols() which registers pre coded Ftp (for "ftp") and Http ("http") protocols. Local file system (QLocalFs) is always registered.
+This registers Qip protocol and bonds it to prefix "qip". You can use tqInitNetworkProtocols() which registers pre coded Ftp (for "ftp") and Http ("http") protocols. Local file system (QLocalFs) is always registered.
 
 Client implementation (\c network/infoprotocol/infourlclient/client.cpp):
 

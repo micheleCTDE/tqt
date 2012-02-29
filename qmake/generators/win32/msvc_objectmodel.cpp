@@ -481,15 +481,15 @@ bool VCCLCompilerTool::parseOption( const char* option )
     switch ( first ) {
     case '?':
     case 'h':
-	qWarning( "Generator: Option '/?', '/help': MSVC.NET projects do not support outputting help info" );
+	tqWarning( "Generator: Option '/?', '/help': MSVC.NET projects do not support outputting help info" );
 	found = FALSE;
 	break;
     case '@':
-	qWarning( "Generator: Option '/@': MSVC.NET projects do not support the use of a response file" );
+	tqWarning( "Generator: Option '/@': MSVC.NET projects do not support the use of a response file" );
 	found = FALSE;
 	break;
     case 'l':
-	qWarning( "Generator: Option '/link': qmake generator does not support passing link options through the compiler tool" );
+	tqWarning( "Generator: Option '/link': qmake generator does not support passing link options through the compiler tool" );
 	found = FALSE;
 	break;
     case 'A':
@@ -585,7 +585,7 @@ bool VCCLCompilerTool::parseOption( const char* option )
 	switch ( second ) {
 	case '3':
 	case '4':
-	    qWarning( "Option '/G3' and '/G4' were phased out in Visual C++ 5.0" );
+	    tqWarning( "Option '/G3' and '/G4' were phased out in Visual C++ 5.0" );
 	    found = FALSE; break;
         case '5':
 	    OptimizeForProcessor = procOptimizePentium;
@@ -773,7 +773,7 @@ bool VCCLCompilerTool::parseOption( const char* option )
 	} else if ( second == 'P' ) {
 	    CompileAs = compileAsCPlusPlus;
 	} else {
-	    qWarning( "Generator: Options '/Tp<filename>' and '/Tc<filename>' are not supported by qmake" );
+	    tqWarning( "Generator: Options '/Tp<filename>' and '/Tc<filename>' are not supported by qmake" );
 	    found = FALSE; break;
 	}
 	break;

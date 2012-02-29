@@ -345,7 +345,7 @@ void Uic::writeFunctionsSubImpl( const TQStringList &fuLst, const TQStringList &
 	out << " */" << endl;
 	out << type << " " << subClass << "::" << (*it) << endl;
 	out << "{" << endl;
-	out << "    qWarning( \"" << subClass << "::" << (*it) << " not yet implemented!\" );" << endl;
+	out << "    tqWarning( \"" << subClass << "::" << (*it) << " not yet implemented!\" );" << endl;
 	out << "}" << endl << endl;
     }
     out << endl;

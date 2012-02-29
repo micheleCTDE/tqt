@@ -122,7 +122,7 @@ public:
 
     A TQUrlOperator can be used like this, for example to download a
     file (and assuming that the FTP protocol is \link
-    qInitNetworkProtocols() registered\endlink):
+    tqInitNetworkProtocols() registered\endlink):
     \code
     TQUrlOperator *op = new TQUrlOperator();
     op->copy( TQString("ftp://ftp.trolltech.com/qt/source/qt-2.1.0.tar.gz"),
@@ -148,7 +148,7 @@ public:
     handling deals with this problem.
 
     To register the available network protocols, use the
-    qInitNetworkProtocols() function. The protocols currently
+    tqInitNetworkProtocols() function. The protocols currently
     supported are:
     \list
     \i \link TQFtp FTP\endlink,
@@ -293,7 +293,7 @@ TQUrlOperator::TQUrlOperator()
     : TQUrl()
 {
 #ifdef TQURLOPERATOR_DEBUG
-    qDebug( "TQUrlOperator: cstr 1" );
+    tqDebug( "TQUrlOperator: cstr 1" );
 #endif
     d = new TQUrlOperatorPrivate;
 }
@@ -309,7 +309,7 @@ TQUrlOperator::TQUrlOperator( const TQString &url )
     : TQUrl( url )
 {
 #ifdef TQURLOPERATOR_DEBUG
-    qDebug( "TQUrlOperator: cstr 2" );
+    tqDebug( "TQUrlOperator: cstr 2" );
 #endif
     d = new TQUrlOperatorPrivate;
     getNetworkProtocol();
@@ -323,7 +323,7 @@ TQUrlOperator::TQUrlOperator( const TQUrlOperator& url )
     : TQObject(), TQUrl( url )
 {
 #ifdef TQURLOPERATOR_DEBUG
-    qDebug( "TQUrlOperator: cstr 3" );
+    tqDebug( "TQUrlOperator: cstr 3" );
 #endif
     d = new TQUrlOperatorPrivate;
     *d = *url.d;
@@ -345,7 +345,7 @@ TQUrlOperator::TQUrlOperator( const TQUrlOperator& url, const TQString& relUrl, 
     : TQUrl( url, relUrl, checkSlash )
 {
 #ifdef TQURLOPERATOR_DEBUG
-    qDebug( "TQUrlOperator: cstr 4" );
+    tqDebug( "TQUrlOperator: cstr 4" );
 #endif
     d = new TQUrlOperatorPrivate;
     if ( relUrl == "." )
@@ -363,7 +363,7 @@ TQUrlOperator::TQUrlOperator( const TQUrlOperator& url, const TQString& relUrl, 
 TQUrlOperator::~TQUrlOperator()
 {
 #ifdef TQURLOPERATOR_DEBUG
-    qDebug( "TQUrlOperator: dstr" );
+    tqDebug( "TQUrlOperator: dstr" );
 #endif
     delete d;
 }
@@ -570,7 +570,7 @@ const TQNetworkOperation *TQUrlOperator::rename( const TQString &oldname, const 
 TQPtrList<TQNetworkOperation> TQUrlOperator::copy( const TQString &from, const TQString &to, bool move, bool toPath )
 {
 #ifdef TQURLOPERATOR_DEBUG
-    qDebug( "TQUrlOperator: copy %s %s %d", from.latin1(), to.latin1(), move );
+    tqDebug( "TQUrlOperator: copy %s %s %d", from.latin1(), to.latin1(), move );
 #endif
 
     TQPtrList<TQNetworkOperation> ops;
@@ -644,7 +644,7 @@ TQPtrList<TQNetworkOperation> TQUrlOperator::copy( const TQString &from, const T
 	    gProt->setAutoDelete( TRUE );
 	}
 #ifdef TQURLOPERATOR_DEBUG
-	qDebug( "TQUrlOperator: copy operation should start now..." );
+	tqDebug( "TQUrlOperator: copy operation should start now..." );
 #endif
 	return ops;
     } else {
@@ -1063,7 +1063,7 @@ bool TQUrlOperator::checkValid()
 void TQUrlOperator::copyGotData( const TQByteArray &data_, TQNetworkOperation *op )
 {
 #ifdef TQURLOPERATOR_DEBUG
-    qDebug( "TQUrlOperator: copyGotData: %d new bytes", data_.size() );
+    tqDebug( "TQUrlOperator: copyGotData: %d new bytes", data_.size() );
 #endif
     TQNetworkOperation *put = d->getOpPutOpMap[ (void*)op ];
     if ( put ) {
@@ -1089,7 +1089,7 @@ void TQUrlOperator::continueCopy( TQNetworkOperation *op )
 
 #ifdef TQURLOPERATOR_DEBUG
     if ( op->state() != TQNetworkProtocol::StFailed ) {
-	qDebug( "TQUrlOperator: continue copy (get finished, put will start)" );
+	tqDebug( "TQUrlOperator: continue copy (get finished, put will start)" );
     }
 #endif
 
@@ -1134,7 +1134,7 @@ void TQUrlOperator::continueCopy( TQNetworkOperation *op )
 void TQUrlOperator::finishedCopy()
 {
 #ifdef TQURLOPERATOR_DEBUG
-    qDebug( "TQUrlOperator: finished copy (finished putting)" );
+    tqDebug( "TQUrlOperator: finished copy (finished putting)" );
 #endif
 
     if ( d->waitingCopies.isEmpty() )

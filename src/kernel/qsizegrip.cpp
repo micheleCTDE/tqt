@@ -123,7 +123,7 @@ TQSizeGrip::TQSizeGrip( TQWidget * parent, const char* name )
 #if defined(Q_WS_X11)
     if ( !qt_sizegrip_workspace( this ) ) {
 	WId id = winId();
-	XChangeProperty(qt_xdisplay(), topLevelWidget()->winId(),
+	XChangeProperty(tqt_xdisplay(), topLevelWidget()->winId(),
 			qt_sizegrip, XA_WINDOW, 32, PropModeReplace,
 			(unsigned char *)&id, 1);
     }
@@ -143,7 +143,7 @@ TQSizeGrip::~TQSizeGrip()
 #if defined(Q_WS_X11)
     if ( !TQApplication::closingDown() && parentWidget() ) {
 	WId id = None;
- 	XChangeProperty(qt_xdisplay(), topLevelWidget()->winId(),
+ 	XChangeProperty(tqt_xdisplay(), topLevelWidget()->winId(),
  			qt_sizegrip, XA_WINDOW, 32, PropModeReplace,
  			(unsigned char *)&id, 1);
     }

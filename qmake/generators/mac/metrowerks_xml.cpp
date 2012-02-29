@@ -70,7 +70,7 @@ MetrowerksMakefileGenerator::writeMakefile(TQTextStream &t)
     }
     else if(project->first("TEMPLATE") == "subdirs") {
 	writeHeader(t);
-	qDebug("Not supported!");
+	tqDebug("Not supported!");
 	return TRUE;
     }
     return FALSE;
@@ -641,9 +641,9 @@ MetrowerksMakefileGenerator::createFork(const TQString &f)
 	    if(FSGetCatalogInfo(&fref, kFSCatInfoNone, NULL, NULL, &fileSpec, NULL) == noErr) 
 		FSpCreateResFile(&fileSpec, 'CUTE', 'TEXT', smSystemScript);
 	    else 
-		qDebug("bogus %d", __LINE__);
+		tqDebug("bogus %d", __LINE__);
 	} else 
-	    qDebug("bogus %d", __LINE__);
+	    tqDebug("bogus %d", __LINE__);
 	fclose(o);
 	if(perms)
 	    chmod(f.latin1(), perms);

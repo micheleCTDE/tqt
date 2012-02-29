@@ -90,19 +90,19 @@ TQStringList qmake_mkspec_paths()
     ret << (QT_INSTALL_PREFIX + concat);
 #endif
 #if defined(HAVE_QCONFIG_CPP)
-    ret << (qInstallPath() + concat);
+    ret << (tqInstallPath() + concat);
 #endif
 #ifdef QT_INSTALL_DATA
     ret << (QT_INSTALL_DATA + concat);
 #endif
 #if defined(HAVE_QCONFIG_CPP)
-    ret << (qInstallPathData() + concat);
+    ret << (tqInstallPathData() + concat);
 #endif
 
     /* prefer $QTDIR if it is set */
     if (getenv("QTDIR"))
 	ret << getenv("QTDIR");
-    ret << qInstallPathData();
+    ret << tqInstallPathData();
     return ret;
 }
 
@@ -931,13 +931,13 @@ TQMakeProject::doProjectTest(const TQString& func, TQStringList args, TQMap<TQSt
 		feature_roots << (QT_INSTALL_PREFIX + concat);
 #endif
 #if defined(HAVE_QCONFIG_CPP)
-		feature_roots << (qInstallPath() + concat);
+		feature_roots << (tqInstallPath() + concat);
 #endif
 #ifdef QT_INSTALL_DATA
 		feature_roots << (QT_INSTALL_DATA + concat);
 #endif
 #if defined(HAVE_QCONFIG_CPP)
-		feature_roots << (qInstallPathData() + concat);
+		feature_roots << (tqInstallPathData() + concat);
 #endif
 		for(TQStringList::Iterator it = feature_roots.begin(); it != feature_roots.end(); ++it) {
 		    TQString prf = (*it) + TQDir::separator() + file;

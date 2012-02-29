@@ -27,7 +27,7 @@ public:
 	TQServerSocket(8080,1,parent)
     {
 	if ( !ok() ) {
-	    qWarning("Failed to bind to port 8080");
+	    tqWarning("Failed to bind to port 8080");
 	    exit( 1 );
 	}
     }

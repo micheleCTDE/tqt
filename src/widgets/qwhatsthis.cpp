@@ -417,7 +417,7 @@ void TQWhatsThat::paintEvent( TQPaintEvent* )
 TQWhatsThisPrivate::WhatsThisItem::~WhatsThisItem()
 {
     if ( count )
-	qFatal( "TQWhatsThis: Internal error (%d)", count );
+	tqFatal( "TQWhatsThis: Internal error (%d)", count );
     delete whatsthis;
 }
 
@@ -617,7 +617,7 @@ void TQWhatsThisPrivate::setUpWhatsThis()
 	// It is necessary to use a post routine, because
 	// the destructor deletes pixmaps and other stuff that
 	// needs a working X connection under X11.
-	qAddPostRoutine( qWhatsThisPrivateCleanup );
+	tqAddPostRoutine( qWhatsThisPrivateCleanup );
     }
 }
 

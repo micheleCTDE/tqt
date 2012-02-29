@@ -54,7 +54,7 @@
 #undef main
 #ifdef Q_OS_MAC
 // for qurl
-bool qt_resolve_symlinks = FALSE;
+bool tqt_resolve_symlinks = FALSE;
 #endif
 
 #if defined(Q_WS_WIN)

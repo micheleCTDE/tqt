@@ -138,9 +138,9 @@ TQLock::TQLock( const TQString &filename, char id, bool create )
     }
 #endif
     if ( data->id == -1 ) {
-	qWarning( "Cannot %s semaphore %s \'%c\'",
+	tqWarning( "Cannot %s semaphore %s \'%c\'",
 	    create ? "create" : "get", filename.latin1(), id );
-	qDebug("Error %d %s\n",errno,strerror(errno));
+	tqDebug("Error %d %s\n",errno,strerror(errno));
     }
 #endif
 }
@@ -211,7 +211,7 @@ void TQLock::lock( Type t )
 	for( int rv=1; rv; ) {
 	    rv = flock(data->id, op);
 	    if (rv == -1 && errno != EINTR)
-		qDebug("Semop lock failure %s",strerror(errno));
+		tqDebug("Semop lock failure %s",strerror(errno));
 	}
 #else
 	sembuf sops;
@@ -230,7 +230,7 @@ void TQLock::lock( Type t )
 	do {
 	    rv = semop(data->id,&sops,1);
 	    if (rv == -1 && errno != EINTR)
-		qDebug("Semop lock failure %s",strerror(errno));
+		tqDebug("Semop lock failure %s",strerror(errno));
 	} while ( rv == -1 && errno == EINTR );
 #endif
     }
@@ -256,7 +256,7 @@ void TQLock::unlock()
 	    for( int rv=1; rv; ) {
 		rv = flock(data->id, LOCK_UN);
 		if (rv == -1 && errno != EINTR)
-		    qDebug("Semop lock failure %s",strerror(errno));
+		    tqDebug("Semop lock failure %s",strerror(errno));
 	    }
 #else
 	    sembuf sops;
@@ -270,12 +270,12 @@ void TQLock::unlock()
 	    do {
 		rv = semop(data->id,&sops,1);
 		if (rv == -1 && errno != EINTR)
-		    qDebug("Semop unlock failure %s",strerror(errno));
+		    tqDebug("Semop unlock failure %s",strerror(errno));
 	    } while ( rv == -1 && errno == EINTR );
 #endif
 	}
     } else {
-	qDebug("Unlock without corresponding lock");
+	tqDebug("Unlock without corresponding lock");
     }
 #endif
 }

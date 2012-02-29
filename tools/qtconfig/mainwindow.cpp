@@ -60,7 +60,7 @@
 
 // from qapplication.cpp and qapplication_x11.cpp - These are NOT for
 // external use ignore them
-extern bool Q_EXPORT qt_resolve_symlinks;
+extern bool Q_EXPORT tqt_resolve_symlinks;
 
 
 static const char *appearance_text =
@@ -290,7 +290,7 @@ MainWindow::MainWindow()
     dcispin->setValue(TQApplication::doubleClickInterval());
     cfispin->setValue(TQApplication::cursorFlashTime());
     wslspin->setValue(TQApplication::wheelScrollLines());
-    resolvelinks->setChecked(qt_resolve_symlinks);
+    resolvelinks->setChecked(tqt_resolve_symlinks);
 
     effectcheckbox->setChecked(TQApplication::isEffectEnabled(UI_General));
     effectbase->setEnabled(effectcheckbox->isChecked());

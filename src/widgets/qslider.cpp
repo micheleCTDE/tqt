@@ -601,7 +601,7 @@ void TQSlider::resetState()
     case Idle:
 	break;
     default:
-	qWarning("TQSlider: (%s) in wrong state", name( "unnamed" ) );
+	tqWarning("TQSlider: (%s) in wrong state", name( "unnamed" ) );
     }
     state = Idle;
 }

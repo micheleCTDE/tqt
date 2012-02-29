@@ -468,9 +468,9 @@ void TQGridLayoutData::add( TQGridBox *box, int row1, int row2, int col1,
 {
 #ifdef QT_CHECK_RANGE
     if ( row2 >= 0 && row2 < row1 )
-	qWarning( "TQGridLayout: Multi-cell fromRow greater than toRow" );
+	tqWarning( "TQGridLayout: Multi-cell fromRow greater than toRow" );
     if ( col2 >= 0 && col2 < col1 )
-	qWarning( "TQGridLayout: Multi-cell fromCol greater than toCol" );
+	tqWarning( "TQGridLayout: Multi-cell fromCol greater than toCol" );
 #endif
     if ( row1 == row2 && col1 == col2 ) {
 	add( box, row1, col1 );
@@ -1216,7 +1216,7 @@ static bool checkWidget( TQLayout *l, TQWidget *w )
 {
     if ( !w ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQLayout: Cannot add null widget to %s/%s", l->className(),
+	tqWarning( "TQLayout: Cannot add null widget to %s/%s", l->className(),
 		  l->name() );
 #endif
 	return FALSE;
@@ -1224,12 +1224,12 @@ static bool checkWidget( TQLayout *l, TQWidget *w )
     if ( w->parentWidget() != l->mainWidget() && l->mainWidget() ) {
 #if defined(QT_CHECK_STATE)
 	if ( w->parentWidget() )
-	    qWarning( "TQLayout: Adding %s/%s (child of %s/%s) to layout for "
+	    tqWarning( "TQLayout: Adding %s/%s (child of %s/%s) to layout for "
 		      "%s/%s", w->className(), w->name(),
 		      w->parentWidget()->className(), w->parentWidget()->name(),
 		      l->mainWidget()->className(), l->mainWidget()->name() );
 	else
-	    qWarning( "TQLayout: Adding %s/%s (top-level widget) to layout for"
+	    tqWarning( "TQLayout: Adding %s/%s (top-level widget) to layout for"
 		      " %s/%s", w->className(), w->name(),
 		      l->mainWidget()->className(), l->mainWidget()->name() );
 #endif
@@ -1264,7 +1264,7 @@ void TQGridLayout::addWidget( TQWidget *w, int row, int col, int alignment )
 	return;
     if ( row < 0 || col < 0 ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQGridLayout: Cannot add %s/%s to %s/%s at row %d col %d",
+	tqWarning( "TQGridLayout: Cannot add %s/%s to %s/%s at row %d col %d",
 		  w->className(), w->name(), className(), name(), row, col );
 #endif
 	return;

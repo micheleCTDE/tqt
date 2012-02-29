@@ -882,7 +882,7 @@ TQWidget::TQWidget( TQWidget *parent, const char *name, WFlags f, NFlags n )
 {
 #if defined(QT_CHECK_STATE) && !defined(Q_WS_WIN)
     if ( tqApp->type() == TQApplication::Tty ) {
-	qWarning( "TQWidget: Cannot create a TQWidget when no GUI "
+	tqWarning( "TQWidget: Cannot create a TQWidget when no GUI "
 		  "is being used" );
     }
 #endif
@@ -954,7 +954,7 @@ TQWidget::~TQWidget()
 {
 #if defined (QT_CHECK_STATE)
     if ( paintingActive() )
-	qWarning( "%s (%s): deleted while being painted", className(), name() );
+	tqWarning( "%s (%s): deleted while being painted", className(), name() );
 #endif
 
     // Remove myself and all children from the can-take-focus list
@@ -2671,7 +2671,7 @@ void TQWidget::setBackgroundMode( BackgroundMode m, BackgroundMode visual )
 	setBackgroundEmpty();
     } else if ( m == FixedColor || m == FixedPixmap ) {
 #if defined(QT_DEBUG)
-	qWarning( "TQWidget::setBackgroundMode: FixedColor or FixedPixmap makes"
+	tqWarning( "TQWidget::setBackgroundMode: FixedColor or FixedPixmap makes"
 		  " no sense" );
 #endif
 	return;
@@ -3181,7 +3181,7 @@ void TQWidget::setFocusProxy( TQWidget * w )
     for ( TQWidget* fp  = w; fp; fp = fp->focusProxy() ) {
 	if ( fp == this ) {
 #if defined (QT_CHECK_STATE)
-	    qWarning( "%s (%s): already in focus proxy chain", className(), name() );
+	    tqWarning( "%s (%s): already in focus proxy chain", className(), name() );
 #endif
 	    return;
 	}
@@ -3443,8 +3443,8 @@ bool TQWidget::focusNextPrevChild( bool next )
     TQWidget *startingPoint = f->it.current();
     TQWidget *candidate = 0;
     TQWidget *w = next ? f->focusWidgets.last() : f->focusWidgets.first();
-    extern bool qt_tab_all_widgets;
-    uint focus_flag = qt_tab_all_widgets ? TabFocus : StrongFocus;
+    extern bool tqt_tab_all_widgets;
+    uint focus_flag = tqt_tab_all_widgets ? TabFocus : StrongFocus;
     do {
 	if ( w && w != startingPoint &&
 	     ( ( w->focusPolicy() & focus_flag ) == focus_flag )

@@ -86,7 +86,7 @@ int main( int argc, char *argv[] )
 	displayId = displaySpec.mid( m+1, rx.matchedLength()-1 ).toInt();
     }
 
-    qDebug( "Using display %d", displayId );
+    tqDebug( "Using display %d", displayId );
 
     TQVFb mw( displayId, width, height, depth, skin );
     app.setMainWidget( &mw );

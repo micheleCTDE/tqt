@@ -183,7 +183,7 @@ bool TQSharedDoubleBufferCleaner::event( TQEvent *e )
     }
 #ifdef QT_CHECK_STATE
     else {
-	qWarning( "TQSharedDoubleBufferCleaner::event: invalid timer event received." );
+	tqWarning( "TQSharedDoubleBufferCleaner::event: invalid timer event received." );
 	return FALSE;
     }
 #endif // QT_CHECK_STATE
@@ -335,7 +335,7 @@ bool TQSharedDoubleBuffer::begin( TQPainter* painter, int x, int y, int w, int h
 {
     if ( isActive() ) {
 #if defined(QT_CHECK_STATE)
-        qWarning( "TQSharedDoubleBuffer::begin: Buffer is already active."
+        tqWarning( "TQSharedDoubleBuffer::begin: Buffer is already active."
                   "\n\tYou must end() the buffer before a second begin()" );
 #endif // QT_CHECK_STATE
         return FALSE;
@@ -390,7 +390,7 @@ bool TQSharedDoubleBuffer::begin( TQWidget* widget, int x, int y, int w, int h )
 {
     if ( isActive() ) {
 #if defined(QT_CHECK_STATE)
-        qWarning( "TQSharedDoubleBuffer::begin: Buffer is already active."
+        tqWarning( "TQSharedDoubleBuffer::begin: Buffer is already active."
                   "\n\tYou must end() the buffer before a second begin()" );
 #endif // QT_CHECK_STATE
         return FALSE;
@@ -447,7 +447,7 @@ bool TQSharedDoubleBuffer::end()
 {
     if ( ! isActive() ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQSharedDoubleBuffer::end: Buffer is not active."
+	tqWarning( "TQSharedDoubleBuffer::end: Buffer is not active."
 		  "\n\tYou must call begin() before calling end()." );
 #endif // QT_CHECK_STATE
 	return FALSE;
@@ -584,7 +584,7 @@ void TQSharedDoubleBuffer::releasePixmap()
 	// sanity check
 
 #ifdef QT_CHECK_STATE
-	qWarning( "TQSharedDoubleBuffer::releasePixmap: internal error."
+	tqWarning( "TQSharedDoubleBuffer::releasePixmap: internal error."
 		  "\n\t%p does not own shared pixmap, %p does.",
 		  (void*)this, (void*)qdb_owner );
 #endif // QT_CHECK_STATE

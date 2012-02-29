@@ -56,7 +56,7 @@
 #define TQGL_VERSION	450
 #define TQGL_VERSION_STR	"4.5"
 TQM_EXPORT_OPENGL inline const char *qGLVersion() {
-    qObsolete( 0, "qGLVersion", "qVersion" );
+    tqObsolete( 0, "qGLVersion", "qVersion" );
     return TQGL_VERSION_STR;
 }
 #endif

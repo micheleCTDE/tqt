@@ -133,7 +133,7 @@ MainWindow *MainWindow::self = 0;
 
 TQString assistantPath()
 {
-    TQString path = TQDir::cleanDirPath( TQString( qInstallPathBins() ) +
+    TQString path = TQDir::cleanDirPath( TQString( tqInstallPathBins() ) +
 				       TQDir::separator() );
     return path;
 }
@@ -2794,7 +2794,7 @@ void MainWindow::setSnapGrid( bool b )
 
 TQString MainWindow::documentationPath() const
 {
-    return TQString( qInstallPathDocs() ) + "/html/";
+    return TQString( tqInstallPathDocs() ) + "/html/";
 }
 
 void MainWindow::windowsMenuActivated( int id )
@@ -3421,7 +3421,7 @@ void MainWindow::showSourceLine( TQObject *o, int line, LineMode lm )
 	fw = ff->formWindow();
 
     if ( !fw && !qwf_forms ) {
-	qWarning( "MainWindow::showSourceLine: qwf_forms is NULL!" );
+	tqWarning( "MainWindow::showSourceLine: qwf_forms is NULL!" );
 	return;
     }
 

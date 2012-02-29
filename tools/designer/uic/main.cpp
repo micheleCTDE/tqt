@@ -265,7 +265,7 @@ int main( int argc, char * argv[] )
     if ( !outputFile.isEmpty() ) {
 	fileOut.setName( outputFile );
 	if (!fileOut.open( IO_WriteOnly ) ) {
-	    qWarning( "uic: Could not open output file '%s'", outputFile.data() );
+	    tqWarning( "uic: Could not open output file '%s'", outputFile.data() );
 	    return 1;
 	}
     } else {
@@ -283,7 +283,7 @@ int main( int argc, char * argv[] )
 
     TQFile file( fileName );
     if ( !file.open( IO_ReadOnly ) ) {
-	qWarning( "uic: Could not open file '%s'", fileName );
+	tqWarning( "uic: Could not open file '%s'", fileName );
 	return 1;
     }
 
@@ -291,13 +291,13 @@ int main( int argc, char * argv[] )
     TQString errMsg;
     int errLine;
     if ( !doc.setContent( &file, &errMsg, &errLine ) ) {
-	qWarning( TQString("uic: Failed to parse %s: ") + errMsg + TQString (" in line %d"), fileName, errLine );
+	tqWarning( TQString("uic: Failed to parse %s: ") + errMsg + TQString (" in line %d"), fileName, errLine );
 	return 1;
     }
 
     TQDomElement e = doc.firstChild().toElement();
     if ( e.hasAttribute("version") && e.attribute("version").toDouble() > 3.3 ) {
-	qWarning( TQString("uic: File generated with too recent version of TQt Designer (%s vs. %s)"),
+	tqWarning( TQString("uic: File generated with too recent version of TQt Designer (%s vs. %s)"),
 		  e.attribute("version").latin1(), TQT_VERSION_STR );
 	return 1;
     }
@@ -350,7 +350,7 @@ int main( int argc, char * argv[] )
 	out << "#endif // " << protector << endl;
     }
     if ( fileOut.status() != IO_Ok ) {
-	qWarning( "uic: Error writing to file" );
+	tqWarning( "uic: Error writing to file" );
 	if ( !outputFile.isEmpty() )
 	    remove( outputFile );
     }

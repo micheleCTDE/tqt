@@ -152,7 +152,7 @@ void MetaDataBase::setPropertyChanged( TQObject *o, const TQString &property, bo
     }
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -191,7 +191,7 @@ bool MetaDataBase::isPropertyChanged( TQObject *o, const TQString &property )
 	return ( (PropertyObject*)o )->mdIsPropertyChanged( property );
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return FALSE;
     }
@@ -204,7 +204,7 @@ TQStringList MetaDataBase::changedProperties( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQStringList();
     }
@@ -222,7 +222,7 @@ void MetaDataBase::setPropertyComment( TQObject *o, const TQString &property, co
     }
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -237,7 +237,7 @@ TQString MetaDataBase::propertyComment( TQObject *o, const TQString &property )
 	return ( (PropertyObject*)o )->mdPropertyComment( property );
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQString::null;
     }
@@ -254,7 +254,7 @@ void MetaDataBase::setFakeProperty( TQObject *o, const TQString &property, const
     }
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -268,7 +268,7 @@ TQVariant MetaDataBase::fakeProperty( TQObject * o, const TQString &property)
 	return ( (PropertyObject*)o )->mdFakeProperty( property );
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQVariant();
     }
@@ -284,7 +284,7 @@ TQMap<TQString,TQVariant>* MetaDataBase::fakeProperties( TQObject* o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return 0;
     }
@@ -298,7 +298,7 @@ void MetaDataBase::setSpacing( TQObject *o, int spacing )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r || !o->isWidgetType() ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -326,7 +326,7 @@ int MetaDataBase::spacing( TQObject *o )
 	o = ( (TQMainWindow*)o )->centralWidget();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r || !o->isWidgetType() ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return -1;
     }
@@ -341,7 +341,7 @@ void MetaDataBase::setMargin( TQObject *o, int margin )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r || !o->isWidgetType() ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -383,7 +383,7 @@ int MetaDataBase::margin( TQObject *o )
 	o = ( (TQMainWindow*)o )->centralWidget();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r || !o->isWidgetType() ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return -1;
     }
@@ -397,7 +397,7 @@ void MetaDataBase::setResizeMode( TQObject *o, const TQString &mode )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r || !o->isWidgetType() ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -414,7 +414,7 @@ TQString MetaDataBase::resizeMode( TQObject *o )
 	o = ( (TQMainWindow*)o )->centralWidget();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r || !o->isWidgetType() ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQString::null;
     }
@@ -427,7 +427,7 @@ void MetaDataBase::addConnection( TQObject *o, TQObject *sender, const TQCString
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -461,7 +461,7 @@ void MetaDataBase::removeConnection( TQObject *o, TQObject *sender, const TQCStr
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -490,7 +490,7 @@ void MetaDataBase::setupConnections( TQObject *o, const TQValueList<LanguageInte
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -538,7 +538,7 @@ bool MetaDataBase::hasConnection( TQObject *o, TQObject *sender, const TQCString
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return FALSE;
     }
@@ -560,7 +560,7 @@ TQValueList<MetaDataBase::Connection> MetaDataBase::connections( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQValueList<Connection>();
     }
@@ -573,7 +573,7 @@ TQValueList<MetaDataBase::Connection> MetaDataBase::connections( TQObject *o, TQ
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQValueList<Connection>();
     }
@@ -595,7 +595,7 @@ TQValueList<MetaDataBase::Connection> MetaDataBase::connections( TQObject *o, TQ
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQValueList<Connection>();
     }
@@ -616,7 +616,7 @@ void MetaDataBase::doConnections( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -670,7 +670,7 @@ bool MetaDataBase::hasSlot( TQObject *o, const TQCString &slot, bool onlyCustom 
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return FALSE;
     }
@@ -714,7 +714,7 @@ bool MetaDataBase::isSlotUsed( TQObject *o, const TQCString &slot )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 	          o, o->name(), o->className() );
 	return FALSE;
     }
@@ -735,7 +735,7 @@ void MetaDataBase::addFunction( TQObject *o, const TQCString &function, const TQ
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -759,7 +759,7 @@ void MetaDataBase::setFunctionList( TQObject *o, const TQValueList<Function> &fu
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -773,7 +773,7 @@ void MetaDataBase::removeFunction( TQObject *o, const TQCString &function, const
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -797,7 +797,7 @@ void MetaDataBase::removeFunction( TQObject *o, const TQString &function )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -815,7 +815,7 @@ TQValueList<MetaDataBase::Function> MetaDataBase::functionList( TQObject *o, boo
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQValueList<Function>();
     }
@@ -834,7 +834,7 @@ TQValueList<MetaDataBase::Function> MetaDataBase::slotList( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQValueList<Function>();
     }
@@ -852,7 +852,7 @@ void MetaDataBase::changeFunction( TQObject *o, const TQString &function, const 
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -876,7 +876,7 @@ void MetaDataBase::changeFunctionAttributes( TQObject *o, const TQString &oldNam
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -900,7 +900,7 @@ bool MetaDataBase::hasFunction( TQObject *o, const TQCString &function, bool onl
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return FALSE;
     }
@@ -944,7 +944,7 @@ TQString MetaDataBase::languageOfFunction( TQObject *o, const TQCString &functio
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQString::null;
     }
@@ -1038,7 +1038,7 @@ void MetaDataBase::setTabOrder( TQWidget *w, const TQWidgetList &order )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*) w );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  w, w->name(), w->className() );
 	return;
     }
@@ -1051,7 +1051,7 @@ TQWidgetList MetaDataBase::tabOrder( TQWidget *w )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*) w );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  w, w->name(), w->className() );
 	return TQWidgetList();
     }
@@ -1064,7 +1064,7 @@ void MetaDataBase::setIncludes( TQObject *o, const TQValueList<Include> &incs )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1077,7 +1077,7 @@ TQValueList<MetaDataBase::Include> MetaDataBase::includes( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQValueList<Include>();
     }
@@ -1090,7 +1090,7 @@ void MetaDataBase::setForwards( TQObject *o, const TQStringList &fwds )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1103,7 +1103,7 @@ TQStringList MetaDataBase::forwards( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQStringList();
     }
@@ -1116,7 +1116,7 @@ void MetaDataBase::setVariables( TQObject *o, const TQValueList<Variable> &vars 
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1129,7 +1129,7 @@ void MetaDataBase::addVariable( TQObject *o, const TQString &name, const TQStrin
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1144,7 +1144,7 @@ void MetaDataBase::removeVariable( TQObject *o, const TQString &name )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1162,7 +1162,7 @@ TQValueList<MetaDataBase::Variable> MetaDataBase::variables( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQValueList<MetaDataBase::Variable>();
     }
@@ -1175,7 +1175,7 @@ bool MetaDataBase::hasVariable( TQObject *o, const TQString &name )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return FALSE;
     }
@@ -1203,7 +1203,7 @@ void MetaDataBase::setSignalList( TQObject *o, const TQStringList &sigs )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1236,7 +1236,7 @@ TQStringList MetaDataBase::signalList( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQStringList();
     }
@@ -1249,7 +1249,7 @@ void MetaDataBase::setMetaInfo( TQObject *o, MetaInfo mi )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1262,7 +1262,7 @@ MetaDataBase::MetaInfo MetaDataBase::metaInfo( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return MetaInfo();
     }
@@ -1308,7 +1308,7 @@ void MetaDataBase::setCursor( TQWidget *w, const TQCursor &c )
     }
     MetaDataBaseRecord *r = db->find( (void*)w );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  w, w->name(), w->className() );
 	return;
     }
@@ -1399,7 +1399,7 @@ void MetaDataBase::setPixmapArgument( TQObject *o, int pixmap, const TQString &a
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1415,7 +1415,7 @@ TQString MetaDataBase::pixmapArgument( TQObject *o, int pixmap )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQString::null;
     }
@@ -1430,7 +1430,7 @@ void MetaDataBase::clearPixmapArguments( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1450,7 +1450,7 @@ void MetaDataBase::setPixmapKey( TQObject *o, int pixmap, const TQString &arg )
     }
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1468,7 +1468,7 @@ TQString MetaDataBase::pixmapKey( TQObject *o, int pixmap )
 	return ( (PropertyObject*)o )->mdPixmapKey( pixmap );
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQString::null;
     }
@@ -1491,7 +1491,7 @@ void MetaDataBase::clearPixmapKeys( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1508,7 +1508,7 @@ void MetaDataBase::setColumnFields( TQObject *o, const TQMap<TQString, TQString>
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1523,7 +1523,7 @@ TQMap<TQString, TQString> MetaDataBase::columnFields( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQMap<TQString, TQString>();
     }
@@ -1589,7 +1589,7 @@ void MetaDataBase::setBreakPoints( TQObject *o, const TQValueList<uint> &l )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1612,7 +1612,7 @@ TQValueList<uint> MetaDataBase::breakPoints( TQObject *o )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQValueList<uint>();
     }
@@ -1627,7 +1627,7 @@ void MetaDataBase::setBreakPointCondition( TQObject *o, int line, const TQString
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1641,7 +1641,7 @@ TQString MetaDataBase::breakPointCondition( TQObject *o, int line )
     setupDataBase();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return TQString::null;
     }
@@ -1662,7 +1662,7 @@ void MetaDataBase::setExportMacro( TQObject *o, const TQString &macro )
     }
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return;
     }
@@ -1679,7 +1679,7 @@ TQString MetaDataBase::exportMacro( TQObject *o )
 	return ( (PropertyObject*)o )->mdExportMacro();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r ) {
-	qWarning( "No entry for %p (%s, %s) found in MetaDataBase",
+	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
 	return "";
     }

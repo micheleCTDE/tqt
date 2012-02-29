@@ -20,7 +20,7 @@ int main( int argc, char *argv[] )
 	TQSqlQuery query( "SELECT id, surname FROM staff" );
 	if ( query.isActive() ) {
 	    while ( query.next() ) {
-		qDebug( query.value(0).toString() + ": " +
+		tqDebug( query.value(0).toString() + ": " +
 		        query.value(1).toString() );
 	    }
 	}

@@ -277,7 +277,7 @@ TQSqlIndex TQSqlIndex::fromStringList( const TQStringList& l, const TQSqlCursor*
 	if ( field )
 	    newSort.append( *field, desc );
 	else
-	    qWarning( "TQSqlIndex::fromStringList: unknown field: '%s'", f.latin1());
+	    tqWarning( "TQSqlIndex::fromStringList: unknown field: '%s'", f.latin1());
     }
     return newSort;
 }

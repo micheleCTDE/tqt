@@ -22,7 +22,7 @@ int main( int argc, char *argv[] )
         TQSqlIndex order = cur.index( fields );
         cur.select( order ); 
         while ( cur.next() ) {
-	    qDebug( cur.value( "id" ).toString() + ": " +
+	    tqDebug( cur.value( "id" ).toString() + ": " +
 		    cur.value( "surname" ).toString() + " " +
 		    cur.value( "forename" ).toString() );
         }

@@ -1981,7 +1981,7 @@ inline void TQTextParagraph::setParagId( int i )
 inline int TQTextParagraph::paragId() const
 {
     if ( id == -1 )
-	qWarning( "invalid parag id!!!!!!!! (%p)", (void*)this );
+	tqWarning( "invalid parag id!!!!!!!! (%p)", (void*)this );
     return id;
 }
 

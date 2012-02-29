@@ -13,7 +13,7 @@
  
 void usage()
 {
-    qWarning( "Usage: life [-scale scale]" );
+    tqWarning( "Usage: life [-scale scale]" );
 }
 
 int main( int argc, char **argv )

@@ -251,7 +251,7 @@ bool KDEVDLG2UI::parse()
 	TQString outputFile = TQString( className ) + ".ui";
 	fileOut.setName( outputFile );
 	if (!fileOut.open( IO_WriteOnly ) )
-	    qFatal( "kdevdlg2ui: Could not open output file '%s'", outputFile.latin1() );
+	    tqFatal( "kdevdlg2ui: Could not open output file '%s'", outputFile.latin1() );
 	out = new TQTextStream( &fileOut );
 	targetFiles.append( outputFile );
     } else {
@@ -515,7 +515,7 @@ bool KDEVDLG2UI::writeDialog( const TQString& name )
 	   writeColor( "paletteBackgroundColor", color );
 	} //else {
 	    //if ( line.length() )
-	    //qDebug( "IGNORED: %s", line.latin1() );
+	    //tqDebug( "IGNORED: %s", line.latin1() );
 	//}
     }
     *out << "</UI>" << endl;

@@ -3,5 +3,5 @@
 MyPushButton::MyPushButton( const TQString& text ) 
     : TQPushButton( text, 0, "mypushbutton" )
 {
-    qDebug( "My PushButton has been constructed" );
+    tqDebug( "My PushButton has been constructed" );
 }

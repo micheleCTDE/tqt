@@ -381,7 +381,7 @@ void TQSize::scale( const TQSize &s, ScaleMode mode )
 void TQSize::warningDivByZero()
 {
 #if defined(QT_CHECK_MATH)
-    qWarning( "TQSize: Division by zero error" );
+    tqWarning( "TQSize: Division by zero error" );
 #endif
 }
 

@@ -764,7 +764,7 @@ void CustomWidgetEditor::loadDescription()
     TQString errMsg;
     int errLine;
     if ( !doc.setContent( &f, &errMsg, &errLine ) ) {
-	qDebug( TQString("Parse error: ") + errMsg + TQString(" in line %d"), errLine );
+	tqDebug( TQString("Parse error: ") + errMsg + TQString(" in line %d"), errLine );
 	return;
     }
 

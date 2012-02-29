@@ -348,8 +348,8 @@ Additionally, these preprocessor directives have been removed:
 \i \c {#define strcpy qstrcpy}
 \i \c {#define strcmp qstrcmp}
 \i \c {#define strncmp tqstrncmp}
-\i \c {#define stricmp qstricmp}
-\i \c {#define strnicmp qstrnicmp}
+\i \c {#define stricmp tqstricmp}
+\i \c {#define strnicmp tqstrnicmp}
 \endlist
 
 See the changes-3.0.0 document for an explanation of why this had to be done.

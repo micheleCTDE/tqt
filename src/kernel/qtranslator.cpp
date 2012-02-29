@@ -492,13 +492,13 @@ bool TQTranslator::load( const TQString & filename, const TQString & directory,
 
     f = qt_open( TQFile::encodeName(realname), O_RDONLY, 0666 );
     if ( f < 0 ) {
-	// qDebug( "can't open %s: %s", realname.ascii(), strerror( errno ) );
+	// tqDebug( "can't open %s: %s", realname.ascii(), strerror( errno ) );
 	return FALSE;
     }
 
     struct stat st;
     if ( fstat( f, &st ) ) {
-	// qDebug( "can't stat %s: %s", realname.ascii(), strerror( errno ) );
+	// tqDebug( "can't stat %s: %s", realname.ascii(), strerror( errno ) );
 	return FALSE;
     }
     char * tmp;
@@ -507,7 +507,7 @@ bool TQTranslator::load( const TQString & filename, const TQString & directory,
 		       MAP_FILE | MAP_PRIVATE, // swap-backed map from file
 		       f, 0 ); // from offset 0 of f
     if ( !tmp || tmp == (char*)MAP_FAILED ) {
-	// qDebug( "can't mmap %s: %s", filename.ascii(), strerror( errno ) );
+	// tqDebug( "can't mmap %s: %s", filename.ascii(), strerror( errno ) );
 	return FALSE;
     }
 
@@ -845,7 +845,7 @@ void TQTranslator::squeeze( SaveMode mode )
 	delete [] hTable;
 
 	if ( upto > 131072 ) {
-	    qWarning( "TQTranslator::squeeze: Too many contexts" );
+	    tqWarning( "TQTranslator::squeeze: Too many contexts" );
 	    delete d->contextArray;
 	    d->contextArray = 0;
 	}
@@ -1029,7 +1029,7 @@ TQTranslatorMessage TQTranslator::findMessage( const char* context,
 	return TQTranslatorMessage();
 
     if ( systemWordSize == 0 )
-	qSysInfo( &systemWordSize, &systemBigEndian );
+	tqSysInfo( &systemWordSize, &systemBigEndian );
 
     for ( ;; ) {
 	Q_UINT32 h = elfHash( TQCString(sourceText) + comment );

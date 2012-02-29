@@ -564,7 +564,7 @@ void TQColor::setNamedColor( const TQString &name )
 	    d.d32.argb = Invalid;
 	    d.d32.pix = Dirt;
 #if defined(QT_CHECK_RANGE)
-	    qWarning( "TQColor::setNamedColor: could not parse color '%s'",
+	    tqWarning( "TQColor::setNamedColor: could not parse color '%s'",
 		      name.local8Bit().data() );
 #endif
 	} else {
@@ -668,7 +668,7 @@ void TQColor::setHsv( int h, int s, int v )
 {
     if ( h < -1 || (uint)s > 255 || (uint)v > 255 ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQColor::setHsv: HSV parameters out of range" );
+	tqWarning( "TQColor::setHsv: HSV parameters out of range" );
 #endif
 	return;
     }
@@ -745,7 +745,7 @@ void TQColor::setRgb( int r, int g, int b )
 {
     if ( (uint)r > 255 || (uint)g > 255 || (uint)b > 255 ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQColor::setRgb: RGB parameter(s) out of range" );
+	tqWarning( "TQColor::setRgb: RGB parameter(s) out of range" );
 #endif
 	return;
     }

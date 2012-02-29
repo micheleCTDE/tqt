@@ -412,7 +412,7 @@ void MainWindow::showLinkFromClient( const TQString &link )
 void MainWindow::showLink( const TQString &link )
 {
     if( link.isEmpty() ) {
-	qWarning( "The link is empty!" );
+	tqWarning( "The link is empty!" );
     }
 
     int find = link.find( '#' );
@@ -441,7 +441,7 @@ void MainWindow::showLink( const TQString &link )
 void MainWindow::showLinks( const TQStringList &links )
 {
     if ( links.size() == 0 ) {
-	qWarning( "MainWindow::showLinks() - Empty link" );
+	tqWarning( "MainWindow::showLinks() - Empty link" );
 	return;
     }
 
@@ -482,7 +482,7 @@ void MainWindow::timerEvent(TQTimerEvent *e)
 
 void MainWindow::showTQtHelp()
 {
-    showLink( TQString( qInstallPathDocs() ) + "/html/index.html" );
+    showLink( TQString( tqInstallPathDocs() ) + "/html/index.html" );
 }
 
 void MainWindow::showSettingsDialog()

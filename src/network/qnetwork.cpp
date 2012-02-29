@@ -1,6 +1,6 @@
 /****************************************************************************
 **
-** Implementation of qInitNetworkProtocols function.
+** Implementation of tqInitNetworkProtocols function.
 **
 ** Created : 970521
 **
@@ -58,7 +58,7 @@
 
     This function is declared in \l ntqnetwork.h.
 */
-void qInitNetworkProtocols()
+void tqInitNetworkProtocols()
 {
 #ifndef QT_NO_NETWORKPROTOCOL_FTP
     TQNetworkProtocol::registerNetworkProtocol( "ftp", new TQNetworkProtocolFactory< TQFtp > );

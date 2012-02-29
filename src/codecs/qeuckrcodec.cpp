@@ -212,11 +212,11 @@ int TQEucKrCodec::heuristicNameMatch(const char* hint) const
 {
   int score = 0;
   bool ko = FALSE;
-  if (qstrnicmp(hint, "ko_KR", 5) == 0 ||
-      qstrnicmp(hint, "korean", 5) == 0) {
+  if (tqstrnicmp(hint, "ko_KR", 5) == 0 ||
+      tqstrnicmp(hint, "korean", 5) == 0) {
     score += 3;
     ko = TRUE;
-  } else if (qstrnicmp(hint, "ko", 2) == 0) {
+  } else if (tqstrnicmp(hint, "ko", 2) == 0) {
     score += 2;
     ko = TRUE;
   }
@@ -231,10 +231,10 @@ int TQEucKrCodec::heuristicNameMatch(const char* hint) const
     p = hint;
   }
   if (p) {
-    if (qstricmp(p, "eucKR") == 0) {
+    if (tqstricmp(p, "eucKR") == 0) {
       return score + 4;
     }
-    else if (qstricmp(p, "euc") == 0 && ko) {
+    else if (tqstricmp(p, "euc") == 0 && ko) {
       return score + 4;
     }
   }

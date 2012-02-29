@@ -1883,7 +1883,7 @@ YY_RULE_SETUP
 #line 265 "moc.l"
 {
 			  X;
-			  yylval.string = qstrdup(yytext);
+			  yylval.string = tqstrdup(yytext);
 			  return IDENTIFIER;
 			}
 	YY_BREAK
@@ -1892,7 +1892,7 @@ YY_RULE_SETUP
 #line 271 "moc.l"
 {
 			  X;
-			  yylval.string = qstrdup(yytext);
+			  yylval.string = tqstrdup(yytext);
 			  return IDENTIFIER;
 			}
 	YY_BREAK
@@ -1917,7 +1917,7 @@ YY_RULE_SETUP
 #line 281 "moc.l"
 {
 			  X;
-			  yylval.string = qstrdup( yytext + 1 );
+			  yylval.string = tqstrdup( yytext + 1 );
 			  input();		/* discard the '"' */
 			  return STRING;
 			}
@@ -1988,7 +1988,7 @@ YY_RULE_SETUP
 #line 318 "moc.l"
 {
 			  X;
-			  yylval.string = qstrdup( yytext + 1 );
+			  yylval.string = tqstrdup( yytext + 1 );
 			  input();		/* discard the '"' */
 			  return STRING;
 			}

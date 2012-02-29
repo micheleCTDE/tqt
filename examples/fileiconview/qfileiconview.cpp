@@ -471,7 +471,7 @@ TQtFileIconView::TQtFileIconView( const TQString &dir, TQWidget *parent, const c
     : TQIconView( parent, name ), viewDir( dir ), newFolderNum( 0 )
 {
     if ( !iconFolderLockedLarge ) {
-	qAddPostRoutine( cleanup );
+	tqAddPostRoutine( cleanup );
 	TQWMatrix m;
 	m.scale( 0.6, 0.6 );
 	TQPixmap iconpix( folder_locked_icon );

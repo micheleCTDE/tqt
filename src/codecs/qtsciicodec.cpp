@@ -183,7 +183,7 @@ int TQTsciiCodec::heuristicNameMatch(const char* hint) const
         p++;
     else
         p = hint;
-    if (qstricmp(p, "TSCII") == 0)
+    if (tqstricmp(p, "TSCII") == 0)
       	return 4;
     return TQTextCodec::heuristicNameMatch(hint);
 }

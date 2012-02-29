@@ -112,7 +112,7 @@ static void cleanup()
 static void popupSubMenuLater( int msec, TQPopupMenu * receiver ) {
     if ( !singleSingleShot ) {
 	singleSingleShot = new TQTimer( tqApp, "popup submenu timer" );
-	qAddPostRoutine( cleanup );
+	tqAddPostRoutine( cleanup );
     }
 
     singleSingleShot->disconnect( SIGNAL(timeout()) );
@@ -1163,7 +1163,7 @@ TQSize TQPopupMenu::updateSize(bool force_update, bool do_resize)
 #if defined(QT_CHECK_NULL)
 		if ( mi->text().isNull() && !mi->pixmap() && !mi->iconSet() &&
 		     !mi->isSeparator() && !mi->widget() && !mi->custom() )
-		    qWarning( "TQPopupMenu: (%s) Popup has invalid menu item",
+		    tqWarning( "TQPopupMenu: (%s) Popup has invalid menu item",
 			      name( "unnamed" ) );
 #endif
 	    }

@@ -153,7 +153,7 @@ TQWaitCondition::TQWaitCondition()
 
 #ifdef QT_CHECK_RANGE
     if (ret)
-	qWarning( "Wait condition init failure: %s", strerror( ret ) );
+	tqWarning( "Wait condition init failure: %s", strerror( ret ) );
 #endif
 }
 
@@ -167,7 +167,7 @@ TQWaitCondition::~TQWaitCondition()
 
     if (ret) {
 #ifdef QT_CHECK_RANGE
-	qWarning( "Wait condition destroy failure: %s", strerror( ret ) );
+	tqWarning( "Wait condition destroy failure: %s", strerror( ret ) );
 #endif
 
 	// seems we have threads waiting on us, lets wake them up
@@ -190,7 +190,7 @@ void TQWaitCondition::wakeOne()
 
 #ifdef QT_CHECK_RANGE
     if (ret)
-	qWarning("Wait condition wakeOne failure: %s", strerror(ret));
+	tqWarning("Wait condition wakeOne failure: %s", strerror(ret));
 #endif
 }
 
@@ -207,7 +207,7 @@ void TQWaitCondition::wakeAll()
 
 #ifdef QT_CHECK_RANGE
     if (ret)
-	qWarning("Wait condition wakeAll failure: %s", strerror(ret));
+	tqWarning("Wait condition wakeAll failure: %s", strerror(ret));
 #endif
 }
 
@@ -246,7 +246,7 @@ bool TQWaitCondition::wait(unsigned long time)
 
 #ifdef QT_CHECK_RANGE
     if (ret && ret != ETIMEDOUT)
-	qWarning("Wait condition wait failure: %s",strerror(ret));
+	tqWarning("Wait condition wait failure: %s",strerror(ret));
 #endif
 
     pthread_mutex_unlock( &mutex );
@@ -285,7 +285,7 @@ bool TQWaitCondition::wait(TQMutex *mutex, unsigned long time)
 
     if (mutex->d->type() == Q_MUTEX_RECURSIVE) {
 #ifdef QT_CHECK_RANGE
-	qWarning("Wait condition warning: using recursive mutexes with\n"
+	tqWarning("Wait condition warning: using recursive mutexes with\n"
 		 "                        wait conditions is undefined!");
 #endif
 	return FALSE;
@@ -307,7 +307,7 @@ bool TQWaitCondition::wait(TQMutex *mutex, unsigned long time)
 
 #ifdef QT_CHECK_RANGE
     if (ret && ret != ETIMEDOUT)
-	qWarning("Wait condition wait failure: %s",strerror(ret));
+	tqWarning("Wait condition wait failure: %s",strerror(ret));
 #endif
 
     return (ret == 0);

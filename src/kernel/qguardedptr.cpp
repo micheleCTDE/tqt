@@ -68,7 +68,7 @@
 	if ( label)
 	    label->show();
 	else
-	    qDebug("The label has been destroyed");
+	    tqDebug("The label has been destroyed");
     \endcode
 
     The program will output \c{The label has been destroyed} rather

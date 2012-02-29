@@ -149,7 +149,7 @@ If you want to be notified about success/failure, progress, etc., you can connec
 .PP
 The class uses the functionality of registered network protocols to perform these operations. Depending of the protocol of the URL, it uses an appropriate network protocol class for the operations. Each of the operation functions of QUrlOperator creates a QNetworkOperation object that describes the operation and puts it into the operation queue for the network protocol used. If no suitable protocol could be found (because no implementation of the necessary network protocol is registered), the URL operator emits errors. Not every protocol supports every operation, but error handling deals with this problem.
 .PP
-To register the available network protocols, use the qInitNetworkProtocols() function. The protocols currently supported are:
+To register the available network protocols, use the tqInitNetworkProtocols() function. The protocols currently supported are:
 .TP
 FTP,
 .TP
@@ -348,7 +348,7 @@ See also copy().
 .SH "void QUrlOperator::stop ()\fC [virtual]\fR"
 Stops the current network operation and removes all this QUrlOperator's waiting network operations.
 .SH RELATED FUNCTION DOCUMENTATION
-.SH "void qInitNetworkProtocols ()"
+.SH "void tqInitNetworkProtocols ()"
 This function registers the network protocols for FTP and HTTP. You must call this function before you use QUrlOperator for these protocols.
 .PP
 This function is declared in ntqnetwork.h.

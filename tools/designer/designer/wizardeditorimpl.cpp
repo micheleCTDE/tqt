@@ -252,7 +252,7 @@ void WizardEditor::itemDropped( TQListBoxItem * i )
     // Assumes that only one item has been moved.
     int droppedItem = listBox->index( i );
 
-    //qDebug( "Moving page %d -> %d", draggedItem, droppedItem );
+    //tqDebug( "Moving page %d -> %d", draggedItem, droppedItem );
     MoveWizardPageCommand *cmd = new MoveWizardPageCommand( tr( "Move page %1 to %2 in %3" ).arg( draggedItem ).arg( droppedItem ).arg( wizard->name() ), formwindow, wizard, draggedItem, droppedItem );
     commands.append( cmd );
 }

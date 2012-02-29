@@ -770,7 +770,7 @@ The following example shows how we could create a 'status' string when processin
 .PP
 It is generally fine to use filenames and numbers as we have done in the example above. But note that using arg() to construct natural language sentences does not usually translate well into other languages because sentence structure and word order often differ between languages.
 .PP
-If there is no place marker (\fC%1\fR, \fC%2\fR, etc.), a warning message (qWarning()) is output and the result is undefined.
+If there is no place marker (\fC%1\fR, \fC%2\fR, etc.), a warning message (tqWarning()) is output and the result is undefined.
 .PP
 \fBWarning:\fR If any placeholder occurs more than once, the result is undefined.
 .SH "QString QString::arg ( long a, int fieldWidth = 0, int base = 10 ) const"

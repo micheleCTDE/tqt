@@ -19,7 +19,7 @@ int main( int argc, char **argv )
     if ( argc == 2 )				// get board size n
         n = atoi(argv[1]);
     if ( n < 3 || n > 10 ) {			// out of range
-        qWarning( "%s: Board size must be from 3x3 to 10x10", argv[0] );
+        tqWarning( "%s: Board size must be from 3x3 to 10x10", argv[0] );
         return 1;
     }
     TicTacToe ttt( n );				// create game

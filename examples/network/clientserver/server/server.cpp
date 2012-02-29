@@ -79,7 +79,7 @@ public:
 	TQServerSocket( 4242, 1, parent )
     {
 	if ( !ok() ) {
-	    qWarning("Failed to bind to port 4242");
+	    tqWarning("Failed to bind to port 4242");
 	    exit(1);
 	}
     }

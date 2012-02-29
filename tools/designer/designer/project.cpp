@@ -1048,7 +1048,7 @@ void Project::loadConnections()
 		dbConnections.append( conn );
 	    }
 	} else {
-	    qDebug( TQString("Parse error: ") + errMsg + TQString(" in line %d"), errLine );
+	    tqDebug( TQString("Parse error: ") + errMsg + TQString(" in line %d"), errLine );
 	}
 	f.close();
     }
@@ -1583,7 +1583,7 @@ TQString Project::locationOfObject( TQObject *o )
 
     extern TQMap<TQWidget*, TQString> *qwf_forms;
     if ( !qwf_forms ) {
-	qWarning( "Project::locationOfObject: qwf_forms is NULL!" );
+	tqWarning( "Project::locationOfObject: qwf_forms is NULL!" );
 	return TQString::null;
     }
 

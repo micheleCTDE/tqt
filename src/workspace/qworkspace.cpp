@@ -976,7 +976,7 @@ void TQWorkspace::showEvent( TQShowEvent *e )
 			    dw->move(dw->mapToGlobal(TQPoint(0, 0)));
 			    d->newdocks.append(dw);
 			} else {
-			    qDebug("not sure what to do with %s %s", (*dock_it)->className(),
+			    tqDebug("not sure what to do with %s %s", (*dock_it)->className(),
 				   (*dock_it)->name());
 			}
 		    }
@@ -1316,7 +1316,7 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 	    ::qt_cast<TQDockArea*>(o) && !((TQWidget*)o)->isVisible()) {
 	    TQChildEvent *ce = (TQChildEvent*)e;
 	    if(!::qt_cast<TQDockWindow*>(ce->child())) {
-		qDebug("No idea what to do..");
+		tqDebug("No idea what to do..");
 		return FALSE;
 	    }
 	    TQDockWindow *w = (TQDockWindow*)ce->child();

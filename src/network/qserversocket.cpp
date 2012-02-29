@@ -176,7 +176,7 @@ void TQServerSocket::init( const TQHostAddress & address, Q_UINT16 port, int bac
 	connect( d->n, SIGNAL(activated(int)),
 		 this, SLOT(incomingConnection(int)) );
     } else {
-	qWarning( "TQServerSocket: failed to bind or listen to the socket" );
+	tqWarning( "TQServerSocket: failed to bind or listen to the socket" );
 	delete d->s;
 	d->s = 0;
     }

@@ -304,7 +304,7 @@ public:
 	    gif_decoder_factory = new TQGIFFormatType;
 #endif
 	    qt_init_image_handlers();
-	    qAddPostRoutine( cleanup );
+	    tqAddPostRoutine( cleanup );
 	}
     }
 
@@ -438,7 +438,7 @@ TQImageFormatType* TQImageDecoder::format( const char* name )
 	f;
 	f = TQImageDecoderPrivate::factories->next())
     {
-	if ( qstricmp(name,f->formatName())==0 )
+	if ( tqstricmp(name,f->formatName())==0 )
 	    return f;
     }
     return 0;

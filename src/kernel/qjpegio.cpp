@@ -80,7 +80,7 @@ void my_error_exit (j_common_ptr cinfo)
     my_error_mgr* myerr = (my_error_mgr*) cinfo->err;
     char buffer[JMSG_LENGTH_MAX];
     (*cinfo->err->format_message)(cinfo, buffer);
-    qWarning(buffer);
+    tqWarning(buffer);
     longjmp(myerr->setjmp_buffer, 1);
 }
 
@@ -249,13 +249,13 @@ void read_jpeg_image(TQImageIO* iio)
 	    } else if ( sModeTQStr == "ScaleMax" ) {
 		sMode = TQImage::ScaleMax;
 	    } else {
-		qDebug("read_jpeg_image: invalid scale mode \"%s\", see TQImage::ScaleMode documentation", sModeStr);
+		tqDebug("read_jpeg_image: invalid scale mode \"%s\", see TQImage::ScaleMode documentation", sModeStr);
 		sMode = TQImage::ScaleFree;
 	    }
 
-//	    qDebug( "Parameters ask to scale the image to %i x %i ScaleMode: %s", sWidth, sHeight, sModeStr );
+//	    tqDebug( "Parameters ask to scale the image to %i x %i ScaleMode: %s", sWidth, sHeight, sModeStr );
 	    scaleSize( sWidth, sHeight, cinfo.output_width, cinfo.output_height, sMode );
-//	    qDebug( "Scaling the jpeg to %i x %i", sWidth, sHeight, sModeStr );
+//	    tqDebug( "Scaling the jpeg to %i x %i", sWidth, sHeight, sModeStr );
 
 	    bool created = FALSE;
 	    if ( cinfo.output_components == 3 || cinfo.output_components == 4) {

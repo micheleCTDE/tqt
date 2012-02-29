@@ -219,7 +219,7 @@
 #if defined(QT_CHECK_STATE)
 #undef  CHECK_STREAM_PRECOND
 #define CHECK_STREAM_PRECOND  if ( !dev ) {				\
-				qWarning( "TQDataStream: No device" );	\
+				tqWarning( "TQDataStream: No device" );	\
 				return *this; }
 #else
 #define CHECK_STREAM_PRECOND
@@ -248,7 +248,7 @@ static const int DefaultStreamVersion = 6;
 TQDataStream::TQDataStream()
 {
     if ( systemWordSize == 0 )			// get system features
-	qSysInfo( &systemWordSize, &systemBigEndian );
+	tqSysInfo( &systemWordSize, &systemBigEndian );
     dev	      = 0;				// no device set
     owndev    = FALSE;
     byteorder = BigEndian;			// default byte order
@@ -272,7 +272,7 @@ TQDataStream::TQDataStream()
 TQDataStream::TQDataStream( TQIODevice *d )
 {
     if ( systemWordSize == 0 )			// get system features
-	qSysInfo( &systemWordSize, &systemBigEndian );
+	tqSysInfo( &systemWordSize, &systemBigEndian );
     dev	      = d;				// set device
     owndev    = FALSE;
     byteorder = BigEndian;			// default byte order
@@ -303,7 +303,7 @@ TQDataStream::TQDataStream( TQIODevice *d )
 TQDataStream::TQDataStream( TQByteArray a, int mode )
 {
     if ( systemWordSize == 0 )			// get system features
-	qSysInfo( &systemWordSize, &systemBigEndian );
+	tqSysInfo( &systemWordSize, &systemBigEndian );
     dev	      = new TQBuffer( a );		// create device
     ((TQBuffer *)dev)->open( mode );		// open device
     owndev    = TRUE;

@@ -631,7 +631,7 @@ void TQButton::setState( ToggleState s )
 {
     if ( !toggleTyp ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQButton::setState() / setOn: (%s) Only toggle buttons "
+	tqWarning( "TQButton::setState() / setOn: (%s) Only toggle buttons "
 		 "may be switched", name( "unnamed" ) );
 #endif
 	return;

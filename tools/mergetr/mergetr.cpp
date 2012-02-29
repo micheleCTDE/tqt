@@ -186,7 +186,7 @@ void writecomment( TQTextStream &str, const TQString &s )
     while ( idx < len ) {
 	int nl = s.find( '\n', idx );
 	if ( nl < 0 ) {
-	    qWarning( "writecomment: string lacks newline" );
+	    tqWarning( "writecomment: string lacks newline" );
 	    str << "# " << s.mid( idx ) << '\n';
 	    return;
 	}

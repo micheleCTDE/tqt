@@ -116,7 +116,7 @@ static TQPtrList<TQComLibrary> *liblist()
     if ( !libraries ) {
 	libraries = new TQPtrList<TQComLibrary>();
 	libraries->setAutoDelete( TRUE );
-	qAddPostRoutine( cleanup );
+	tqAddPostRoutine( cleanup );
     }
     return libraries;
 }

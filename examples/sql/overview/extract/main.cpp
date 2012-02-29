@@ -33,7 +33,7 @@ int main( int argc, char *argv[] )
 	    int id = cur.value( "id" ).toInt();
 	    TQString name = cur.value( "forename" ).toString() + " " +
 			   cur.value( "surname" ).toString();
-	    qDebug( TQString::number( id ) + ": " + name );
+	    tqDebug( TQString::number( id ) + ": " + name );
 	}
     }
 

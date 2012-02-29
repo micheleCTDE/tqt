@@ -180,7 +180,7 @@ void GLObjectWindow::drawOnPixmap( TQPixmap* pm )
     // Draw some text on the pixmap to differentiate it from the GL window
 
     if ( pm->isNull() ) {
-	qWarning("Cannot draw on null pixmap");
+	tqWarning("Cannot draw on null pixmap");
 	return;
     }
     else {

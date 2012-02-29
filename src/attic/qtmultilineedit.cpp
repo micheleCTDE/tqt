@@ -725,7 +725,7 @@ static void cleanupMLBuffer()
 static TQPixmap *getCacheBuffer( TQSize sz )
 {
     if ( !buffer ) {
-	qAddPostRoutine( cleanupMLBuffer );
+	tqAddPostRoutine( cleanupMLBuffer );
 	buffer = new TQPixmap;
     }
 
@@ -744,7 +744,7 @@ void TQtMultiLineEdit::paintCell( TQPainter *painter, int row, int )
     TQFontMetrics fm( painter->font() );
     TQString s = stringShown(row);
     if ( s.isNull() ) {
-	qWarning( "TQtMultiLineEdit::paintCell: (%s) no text at line %d",
+	tqWarning( "TQtMultiLineEdit::paintCell: (%s) no text at line %d",
 		  name( "unnamed" ), row );
 	return;
     }
@@ -2157,8 +2157,8 @@ void TQtMultiLineEdit::mousePressEvent( TQMouseEvent *e )
 	    if ( !isReadOnly() ) {
 		const char* fmt;
 		for (int i=0; !ps && (fmt=ms->format(i)); i++) {
-		    ps = qstrnicmp(fmt,"text/",5)==0
-		      && qstrnicmp(fmt+5,"plain",5)!=0;
+		    ps = tqstrnicmp(fmt,"text/",5)==0
+		      && tqstrnicmp(fmt+5,"plain",5)!=0;
 		}
 	    }
 	}

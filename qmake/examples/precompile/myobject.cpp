@@ -10,5 +10,5 @@ MyObject::MyObject()
 
 MyObject::~MyObject()
 {
-    qDebug("MyObject::~MyObject()");
+    tqDebug("MyObject::~MyObject()");
 }

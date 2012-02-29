@@ -69,7 +69,7 @@
 #define TQFONTLOADER_DEBUG
 #define TQFONTLOADER_DEBUG_VERBOSE
 
-Q_EXPORT bool qt_has_xft = FALSE;
+Q_EXPORT bool tqt_has_xft = FALSE;
 
 #ifndef QT_NO_XFTFREETYPE
 TQt::HANDLE qt_xft_handle(const TQFont &font)
@@ -350,7 +350,7 @@ void TQFontPrivate::load( TQFont::Script script )
 #ifdef QT_CHECK_STATE
     // sanity checks
     if (!TQFontCache::instance)
-	qWarning("Must construct a TQApplication before a TQFont");
+	tqWarning("Must construct a TQApplication before a TQFont");
     Q_ASSERT( script >= 0 && script < TQFont::LastPrivateScript );
 #endif // QT_CHECK_STATE
 
@@ -521,7 +521,7 @@ void TQFont::setRawName( const TQString &name )
 
     if ( ! qt_fillFontDef( qt_fixXLFD( name.latin1() ), &d->request, d->screen ) ) {
 #ifdef QT_CHECK_STATE
-	qWarning("TQFont::setRawName(): Invalid XLFD: \"%s\"", name.latin1());
+	tqWarning("TQFont::setRawName(): Invalid XLFD: \"%s\"", name.latin1());
 #endif // QT_CHECK_STATE
 
 	setFamily( name );
@@ -650,7 +650,7 @@ TQString TQFont::lastResortFont() const
     }
 
 #if defined(CHECK_NULL)
-    qFatal( "TQFontPrivate::lastResortFont: Cannot find any reasonable font" );
+    tqFatal( "TQFontPrivate::lastResortFont: Cannot find any reasonable font" );
 #endif
 
     return last;

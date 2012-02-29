@@ -748,28 +748,28 @@ void TQProcess::writeToStdin( const TQString& buf )
 void TQProcess::connectNotify( const char * signal )
 {
 #if defined(QT_QPROCESS_DEBUG)
-    qDebug( "TQProcess::connectNotify(): signal %s has been connected", signal );
+    tqDebug( "TQProcess::connectNotify(): signal %s has been connected", signal );
 #endif
     if ( !ioRedirection )
 	if ( qstrcmp( signal, SIGNAL(readyReadStdout()) )==0 ||
 		qstrcmp( signal, SIGNAL(readyReadStderr()) )==0
 	   ) {
 #if defined(QT_QPROCESS_DEBUG)
-	    qDebug( "TQProcess::connectNotify(): set ioRedirection to TRUE" );
+	    tqDebug( "TQProcess::connectNotify(): set ioRedirection to TRUE" );
 #endif
 	    setIoRedirection( TRUE );
 	    return;
 	}
     if ( !notifyOnExit && qstrcmp( signal, SIGNAL(processExited()) )==0 ) {
 #if defined(QT_QPROCESS_DEBUG)
-	qDebug( "TQProcess::connectNotify(): set notifyOnExit to TRUE" );
+	tqDebug( "TQProcess::connectNotify(): set notifyOnExit to TRUE" );
 #endif
 	setNotifyOnExit( TRUE );
 	return;
     }
     if ( !wroteToStdinConnected && qstrcmp( signal, SIGNAL(wroteToStdin()) )==0 ) {
 #if defined(QT_QPROCESS_DEBUG)
-	qDebug( "TQProcess::connectNotify(): set wroteToStdinConnected to TRUE" );
+	tqDebug( "TQProcess::connectNotify(): set wroteToStdinConnected to TRUE" );
 #endif
 	setWroteStdinConnected( TRUE );
 	return;
@@ -785,19 +785,19 @@ void TQProcess::disconnectNotify( const char * )
 	    receivers( SIGNAL(readyReadStderr()) ) ==0
 	    ) {
 #if defined(QT_QPROCESS_DEBUG)
-	qDebug( "TQProcess::disconnectNotify(): set ioRedirection to FALSE" );
+	tqDebug( "TQProcess::disconnectNotify(): set ioRedirection to FALSE" );
 #endif
 	setIoRedirection( FALSE );
     }
     if ( notifyOnExit && receivers( SIGNAL(processExited()) ) == 0 ) {
 #if defined(QT_QPROCESS_DEBUG)
-	qDebug( "TQProcess::disconnectNotify(): set notifyOnExit to FALSE" );
+	tqDebug( "TQProcess::disconnectNotify(): set notifyOnExit to FALSE" );
 #endif
 	setNotifyOnExit( FALSE );
     }
     if ( wroteToStdinConnected && receivers( SIGNAL(wroteToStdin()) ) == 0 ) {
 #if defined(QT_QPROCESS_DEBUG)
-	qDebug( "TQProcess::disconnectNotify(): set wroteToStdinConnected to FALSE" );
+	tqDebug( "TQProcess::disconnectNotify(): set wroteToStdinConnected to FALSE" );
 #endif
 	setWroteStdinConnected( FALSE );
     }

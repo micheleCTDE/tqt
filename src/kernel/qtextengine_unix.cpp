@@ -96,10 +96,10 @@ void TQTextEngine::shape( int item ) const
         shaper_item.has_positioning = FALSE;
 
         while (1) {
-//         qDebug("    . num_glyphs=%d, used=%d, item.num_glyphs=%d", num_glyphs, used, shaper_item.num_glyphs);
+//         tqDebug("    . num_glyphs=%d, used=%d, item.num_glyphs=%d", num_glyphs, used, shaper_item.num_glyphs);
             ensureSpace(shaper_item.num_glyphs);
             shaper_item.num_glyphs = num_glyphs - used;
-//          qDebug("    .. num_glyphs=%d, used=%d, item.num_glyphs=%d", num_glyphs, used, shaper_item.num_glyphs);
+//          tqDebug("    .. num_glyphs=%d, used=%d, item.num_glyphs=%d", num_glyphs, used, shaper_item.num_glyphs);
             shaper_item.glyphs = glyphs(&si);
             shaper_item.advances = advances(&si);
             shaper_item.offsets = offsets(&si);
@@ -118,7 +118,7 @@ void TQTextEngine::shape( int item ) const
     advance_t *advances = this->advances( &si );
     advance_t *end = advances + si.num_glyphs;
     while ( advances < end ) {
-//         qDebug("advances[%d] = %d", advances - this->advances(&si), *advances);
+//         tqDebug("advances[%d] = %d", advances - this->advances(&si), *advances);
 	si.width += *(advances++);
     }
 

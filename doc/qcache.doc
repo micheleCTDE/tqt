@@ -98,7 +98,7 @@
 
   \internal
 
-  Do not use. A QCache cannot be copied. Calls qFatal() in debug version.
+  Do not use. A QCache cannot be copied. Calls tqFatal() in debug version.
 */
 
 
@@ -136,7 +136,7 @@
 
   \internal
 
-  Do not use. A QCache cannot be copied. Calls qFatal() in debug version.
+  Do not use. A QCache cannot be copied. Calls tqFatal() in debug version.
 */
 
 /*!
@@ -285,7 +285,7 @@
     \fn void QCache::statistics() const
 
     A debug-only utility function. Prints out cache usage, hit/miss,
-    and distribution information using qDebug(). This function does
+    and distribution information using tqDebug(). This function does
     nothing in the release library.
 */
 

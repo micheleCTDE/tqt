@@ -380,7 +380,7 @@ bool RC2UI::makeDialog()
 	    TQString outputFile = TQString(className) + ".ui";
 	    fileOut.setName( outputFile );
 	    if (!fileOut.open( IO_WriteOnly ) )
-		qFatal( "rc2ui: Could not open output file '%s'", outputFile.latin1() );
+		tqFatal( "rc2ui: Could not open output file '%s'", outputFile.latin1() );
 	    out = new TQTextStream( &fileOut );
 	    targetFiles.append( outputFile );
 	} else {
@@ -838,7 +838,7 @@ bool RC2UI::makeStringTable()
 	if (outputFile ) {
 	    fileOut.setName( outputFile );
 	    if (!fileOut.open( IO_WriteOnly ) )
-		qFatal( "rc2ui: Could not open output file '%s'", outputFile.latin1() );
+		tqFatal( "rc2ui: Could not open output file '%s'", outputFile.latin1() );
 	    out = new TQTextStream( &fileOut );
 	}
 

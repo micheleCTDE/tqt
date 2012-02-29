@@ -1,6 +1,6 @@
 /****************************************************************************
 **
-** Definition of qInitNetworkProtocols function.
+** Definition of tqInitNetworkProtocols function.
 **
 ** Created : 970521
 **
@@ -53,7 +53,7 @@
 
 #ifndef QT_NO_NETWORK
 
-TQM_EXPORT_NETWORK void qInitNetworkProtocols();
+TQM_EXPORT_NETWORK void tqInitNetworkProtocols();
 
 #endif
 

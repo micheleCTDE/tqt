@@ -194,7 +194,7 @@ void TQStatusBar::addWidget( TQWidget * widget, int stretch, bool permanent )
 {
     if ( !widget ) {
 #if defined(QT_CHECK_NULL)
-	qWarning( "TQStatusBar::addWidget(): Cannot add null widget" );
+	tqWarning( "TQStatusBar::addWidget(): Cannot add null widget" );
 #endif
 	return;
     }
@@ -246,7 +246,7 @@ void TQStatusBar::removeWidget( TQWidget* widget )
 	reformat();
 #if defined(QT_DEBUG)
     else
-	qDebug( "TQStatusBar::removeWidget(): Widget not found." );
+	tqDebug( "TQStatusBar::removeWidget(): Widget not found." );
 #endif
 }
 

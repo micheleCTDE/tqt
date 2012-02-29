@@ -45,7 +45,7 @@
 
 Profile *Profile::createDefaultProfile( const TQString &docPath )
 {
-    TQString path = qInstallPathDocs();
+    TQString path = tqInstallPathDocs();
     if ( !docPath.isEmpty() )
         path = docPath;        
     path = path + "/html/";
@@ -116,9 +116,9 @@ void Profile::removeDocFileEntry( const TQString &docfile )
     }
 
 #ifdef ASSISTANT_DEBUG   
-    qDebug( "docs:\n  - " + docs.join( "\n  - " ) );
-    qDebug( "titles:\n  - " + titles.join( "\n  - " ) );    
-    qDebug( "keys:\n  - " + ( (TQStringList*) &(dcfTitles.keys()) )->join( "\n  - " ) );
-    qDebug( "values:\n  - " + ( (TQStringList*) &(dcfTitles.values()) )->join( "\n  - " ) );
+    tqDebug( "docs:\n  - " + docs.join( "\n  - " ) );
+    tqDebug( "titles:\n  - " + titles.join( "\n  - " ) );    
+    tqDebug( "keys:\n  - " + ( (TQStringList*) &(dcfTitles.keys()) )->join( "\n  - " ) );
+    tqDebug( "values:\n  - " + ( (TQStringList*) &(dcfTitles.values()) )->join( "\n  - " ) );
 #endif
 }

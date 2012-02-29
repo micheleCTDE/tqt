@@ -344,7 +344,7 @@ TQWidget *TQWidgetFactory::create( TQIODevice *dev, TQObject *connector, TQWidge
 	    if ( doc.setContent( dev, &errMsg, &errLine ) ) {
 		w = widgetFactory->createFromUiFile( doc, connector, parent, name );
 	    } else {
-		// qDebug( TQString("Parse error: ") + errMsg + TQString(" in line %d"), errLine );
+		// tqDebug( TQString("Parse error: ") + errMsg + TQString(" in line %d"), errLine );
 	    }
 	}
 	if ( !w ) {
@@ -701,7 +701,7 @@ void TQWidgetFactory::inputSpacer( const UibStrTable& strings, TQDataStream& in,
 	    }
 	    break;
 	default:
-	    qFatal( "Corrupt" );
+	    tqFatal( "Corrupt" );
 	}
 	in >> objectTag;
     }
@@ -768,7 +768,7 @@ void TQWidgetFactory::inputColumnOrRow( const UibStrTable& strings,
 	    }
 	    break;
 	default:
-	    qFatal( "Corrupt" );
+	    tqFatal( "Corrupt" );
 	}
 	in >> objectTag;
     }
@@ -833,7 +833,7 @@ void TQWidgetFactory::inputItem( const UibStrTable& strings, TQDataStream& in,
 		pixmaps << value.asPixmap();
 	    break;
 	default:
-	    qFatal( "Corrupt" );
+	    tqFatal( "Corrupt" );
 	}
 	in >> objectTag;
     }
@@ -904,7 +904,7 @@ void TQWidgetFactory::inputMenuItem( TQObject **objects,
 	    popupMenu->insertSeparator();
 	    break;
 	default:
-	    qFatal( "Corrupt" );
+	    tqFatal( "Corrupt" );
 	}
 	in >> objectTag;
     }
@@ -1091,7 +1091,7 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 					     TQBrush(color, value.asPixmap()) );
 			break;
 		    default:
-			qFatal( "Corrupt" );
+			tqFatal( "Corrupt" );
 		    }
 		    in >> paletteTag;
 		}
@@ -1156,7 +1156,7 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 	    }
 	    break;
 	default:
-	    qFatal( "Corrupt" );
+	    tqFatal( "Corrupt" );
 	}
 	in >> objectTag;
 	metAttribute--;
@@ -1193,14 +1193,14 @@ TQWidget *TQWidgetFactory::createFromUibFile( TQDataStream& in,
     in >> lf;
     in >> cr;
     if ( lf != '\n' || cr != '\r' ) {
-	qWarning( "File corrupted" );
+	tqWarning( "File corrupted" );
 	return 0;
     }
 
     Q_UINT8 qdatastreamVersion;
     in >> qdatastreamVersion;
     if ( (int) qdatastreamVersion > in.version() ) {
-	qWarning( "Incompatible version of TQt" );
+	tqWarning( "Incompatible version of TQt" );
 	return 0;
     }
     in.setVersion( qdatastreamVersion );
@@ -1259,7 +1259,7 @@ TQWidget *TQWidgetFactory::createFromUibFile( TQDataStream& in,
 			unpackStringSplit( strings, in, slot );
 		    // ###
 #if 0
-		    qWarning( "connect( %p, %s, %p, %s )", objects[senderNo],
+		    tqWarning( "connect( %p, %s, %p, %s )", objects[senderNo],
 			      signal.latin1(), objects[receiverNo],
 			      slot.latin1() );
 #endif
@@ -1268,7 +1268,7 @@ TQWidget *TQWidgetFactory::createFromUibFile( TQDataStream& in,
 	    break;
 	case Block_Functions:
 	    // ###
-	    qWarning( "Block_Functions not supported" );
+	    tqWarning( "Block_Functions not supported" );
 	    in.device()->at( nextBlock );
 	    break;
 	case Block_Images:
@@ -1350,7 +1350,7 @@ TQWidget *TQWidgetFactory::createFromUibFile( TQDataStream& in,
 	    break;
 	case Block_Variables:
 	    // ###
-	    qWarning( "Block_Variables not supported" );
+	    tqWarning( "Block_Variables not supported" );
 	    in.device()->at( nextBlock );
 	    break;
 	case Block_Widget:
@@ -1361,7 +1361,7 @@ TQWidget *TQWidgetFactory::createFromUibFile( TQDataStream& in,
 		toplevel->setName( name );
 	    break;
 	default:
-	    qWarning( "Version error" );
+	    tqWarning( "Version error" );
 	    return 0;
 	}
 	in >> blockType;
@@ -1640,7 +1640,7 @@ TQWidget *TQWidgetFactory::createWidgetInternal( const TQDomElement &e, TQWidget
     TQString parentClassName = parent ? parent->className() : 0;
     bool isPlugin = parent ? !!d->customWidgets.find( parent->className() ) : FALSE;
     if ( isPlugin )
-	qWarning( "####### loading custom container widgets without page support not implemented!" );
+	tqWarning( "####### loading custom container widgets without page support not implemented!" );
     // ### TODO loading for custom container widgets without pages
 #endif
     

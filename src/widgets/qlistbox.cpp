@@ -3789,14 +3789,14 @@ void TQListBox::viewportPaintEvent( TQPaintEvent * e )
 	// this stuff has been useful enough times that from now I'm
 	//  leaving it in the source.
 	uint i = 0;
-	qDebug( "%s/%s: %i rects", className(), name(), r.rects().size() );
+	tqDebug( "%s/%s: %i rects", className(), name(), r.rects().size() );
 	while( i < r.rects().size() ) {
-	    qDebug( "rect %d: %d, %d, %d, %d", i,
+	    tqDebug( "rect %d: %d, %d, %d, %d", i,
 		   r.rects()[i].left(), r.rects()[i].top(),
 		   r.rects()[i].width(), r.rects()[i].height() );
 	    i++;
 	}
-	qDebug( "" );
+	tqDebug( "" );
     }
 #endif
 
@@ -3977,7 +3977,7 @@ TQRect TQListBox::itemRect( TQListBoxItem *item ) const
 */
 int TQListBox::inSort( const TQListBoxItem * lbi )
 {
-    qObsolete( "TQListBox", "inSort", "insertItem" );
+    tqObsolete( "TQListBox", "inSort", "insertItem" );
     if ( !lbi )
 	return -1;
 
@@ -4009,7 +4009,7 @@ int TQListBox::inSort( const TQListBoxItem * lbi )
 */
 int TQListBox::inSort( const TQString& text )
 {
-    qObsolete( "TQListBox", "inSort", "insertItem" );
+    tqObsolete( "TQListBox", "inSort", "insertItem" );
     return inSort( new TQListBoxText(text) );
 }
 
@@ -4160,7 +4160,7 @@ void TQListBox::showEvent( TQShowEvent * )
 */
 bool TQListBox::itemYPos( int index, int *yPos ) const
 {
-    qObsolete( "TQListBox", "itemYPos" );
+    tqObsolete( "TQListBox", "itemYPos" );
     TQListBoxItem* i = item(index);
     if ( !i )
 	return FALSE;

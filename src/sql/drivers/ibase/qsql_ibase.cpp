@@ -411,7 +411,7 @@ TQIBaseResult::~TQIBaseResult()
 
 bool TQIBaseResult::prepare(const TQString& query)
 {
-    //qDebug("prepare: %s", query.ascii());
+    //tqDebug("prepare: %s", query.ascii());
     if (!driver() || !driver()->isOpen() || driver()->isOpenError())
 	return FALSE;
     d->cleanup();
@@ -471,7 +471,7 @@ bool TQIBaseResult::exec()
     if (d->inda && extension()->index.count() > 0) {
 	TQMap<int, TQString>::ConstIterator it;
 	if ((int)extension()->index.count() > d->inda->sqld) {
-	    qWarning("TQIBaseResult::exec: Parameter mismatch, expected %d, got %d parameters", d->inda->sqld, extension()->index.count());
+	    tqWarning("TQIBaseResult::exec: Parameter mismatch, expected %d, got %d parameters", d->inda->sqld, extension()->index.count());
 	    return FALSE;
 	}
 	int para = 0;
@@ -560,7 +560,7 @@ bool TQIBaseResult::exec()
 
 bool TQIBaseResult::reset (const TQString& query)
 {
-//    qDebug("reset: %s", query.ascii());
+//    tqDebug("reset: %s", query.ascii());
     if (!driver() || !driver()->isOpen() || driver()->isOpenError())
 	return FALSE;
     d->cleanup();

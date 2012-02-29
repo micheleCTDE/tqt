@@ -300,7 +300,7 @@ void TQKeySequence::setKey( int key, int index )
 {
 #ifdef QT_CHECK_STATE
     if ( 0 > index && 4 < index ) {
-	qWarning( "TQKeySequence::setKey: index %u out of range", index );
+	tqWarning( "TQKeySequence::setKey: index %u out of range", index );
 	return;
     }
 #endif // QT_CHECK_STATE
@@ -620,7 +620,7 @@ int TQKeySequence::operator[]( uint index ) const
 {
 #ifdef QT_CHECK_STATE
     if ( index > 4 ) {
-	qWarning( "TQKeySequence::operator[]: index %u out of range", index );
+	tqWarning( "TQKeySequence::operator[]: index %u out of range", index );
 	return 0;
     }
 #endif // QT_CHECK_STATE
@@ -707,7 +707,7 @@ TQDataStream &operator>>( TQDataStream &s, TQKeySequence &keysequence )
 
 #ifdef QT_CHECK_STATE
     if ( 1 != list.count() && 4 != list.count() ) {
-	qWarning( "Invalid TQKeySequence data in the datastream." );
+	tqWarning( "Invalid TQKeySequence data in the datastream." );
 	return s;
     }
 #endif

@@ -81,7 +81,7 @@ static bool verifyDirectory(const TQString &str)
     if (!dirInfo.exists())
 	return TQDir().mkdir(str);
     if (!dirInfo.isDir()) {
-	qWarning("'%s' exists but is not a directory", str.latin1());
+	tqWarning("'%s' exists but is not a directory", str.latin1());
 	return FALSE;
     }
     return TRUE;
@@ -268,7 +268,7 @@ void HelpDialog::removeOldCacheFiles()
 {
     TQString dir = cacheFilesPath; // ### remove the last '/' ?
     if (!verifyDirectory(cacheFilesPath)) {
-	qWarning( "Failed to created assistant directory" );
+	tqWarning( "Failed to created assistant directory" );
 	return;
     }
     TQString pname = "." + Config::configuration()->profileName();

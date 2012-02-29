@@ -17,7 +17,7 @@ int main( int argc, char **argv )
 {
     TQApplication a( argc, argv );
 
-    qInitNetworkProtocols();
+    tqInitNetworkProtocols();
     TQNetworkProtocol::registerNetworkProtocol( "nntp", new TQNetworkProtocolFactory<Nntp> );
     
     View v;

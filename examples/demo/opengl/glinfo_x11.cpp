@@ -236,7 +236,7 @@ GLInfo::GLInfo()
 
     dpy = gl.x11Display();
     if ( !dpy ) {
-        qWarning( "Error: unable to open display %s\n", displayName );
+        tqWarning( "Error: unable to open display %s\n", displayName );
     }
 
     numScreens = ScreenCount( dpy );

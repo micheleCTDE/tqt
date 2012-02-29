@@ -387,17 +387,17 @@ const char* TQJisCodec::mimeName() const
 /*! \internal */
 int TQJisCodec::heuristicNameMatch(const char* hint) const
 {
-    if ( qstrnicmp( hint, "ISO-2022-JP", 11 ) == 0 )
+    if ( tqstrnicmp( hint, "ISO-2022-JP", 11 ) == 0 )
 	return 10000;
     if ( simpleHeuristicNameMatch( "ISO-2022-JP-2", hint ) > 0 )
 	return 10;
 
     int score = 0;
     bool ja = FALSE;
-    if (qstrnicmp(hint, "ja_JP", 5) == 0 || qstrnicmp(hint, "japan", 5) == 0) {
+    if (tqstrnicmp(hint, "ja_JP", 5) == 0 || tqstrnicmp(hint, "japan", 5) == 0) {
 	score += 3;
 	ja = TRUE;
-    } else if (qstrnicmp(hint, "ja", 2) == 0) {
+    } else if (tqstrnicmp(hint, "ja", 2) == 0) {
 	score += 2;
 	ja = TRUE;
     }
@@ -412,8 +412,8 @@ int TQJisCodec::heuristicNameMatch(const char* hint) const
 	p = hint;
     }
     if (p) {
-	if ((qstricmp(p, "JIS") == 0) ||
-	    (qstricmp(p, "JIS7") == 0) ||
+	if ((tqstricmp(p, "JIS") == 0) ||
+	    (tqstricmp(p, "JIS7") == 0) ||
 	    (simpleHeuristicNameMatch("ISO-2022-JP", p) > 0)) {
 	    return score + 4;
 	}

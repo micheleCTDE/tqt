@@ -159,7 +159,7 @@ void Graph::timerEvent(TQTimerEvent*)
 void Graph::setStyle(const char* stext)
 {
     for ( Style s = Pie; styleName[s]; s = Style(s+1) ) {
-	if ( qstricmp(stext,styleName[s])==0 ) {
+	if ( tqstricmp(stext,styleName[s])==0 ) {
 	    setStyle(s);
 	    return;
 	}

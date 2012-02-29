@@ -20,7 +20,7 @@ int main( int argc, char *argv[] )
 	TQSqlCursor cur( "staff" ); // Specify the table/view name
 	cur.select(); // We'll retrieve every record
 	while ( cur.next() ) {
-	    qDebug( cur.value( "id" ).toString() + ": " +
+	    tqDebug( cur.value( "id" ).toString() + ": " +
 		    cur.value( "surname" ).toString() + " " +
 		    cur.value( "salary" ).toString() );
 	}

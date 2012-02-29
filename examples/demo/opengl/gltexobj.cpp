@@ -100,7 +100,7 @@ void GLTexobj::initializeGL()
     TQImage tex1, tex2, buf;
 
     if ( !buf.load( "opengl/gllogo.bmp" ) ) {	// Load first image from file
-	qWarning( "Could not read image file, using single-color instead." );
+	tqWarning( "Could not read image file, using single-color instead." );
 	TQImage dummy( 128, 128, 32 );
 	dummy.fill( TQt::green.rgb() );
 	buf = dummy;
@@ -108,7 +108,7 @@ void GLTexobj::initializeGL()
     tex1 = TQGLWidget::convertToGLFormat( buf );  // flipped 32bit RGBA
 
     if ( !buf.load( "opengl/qtlogo.bmp" ) ) {	// Load first image from file
-	qWarning( "Could not read image file, using single-color instead." );
+	tqWarning( "Could not read image file, using single-color instead." );
 	TQImage dummy( 128, 128, 32 );
 	dummy.fill( TQt::red.rgb() );
 	buf = dummy;

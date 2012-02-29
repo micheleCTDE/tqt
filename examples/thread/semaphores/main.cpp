@@ -255,7 +255,7 @@ void SemaphoreExample::customEvent(TQCustomEvent *event) {
 
     default:
 	{
-	    qWarning("Unknown custom event type: %d", event->type());
+	    tqWarning("Unknown custom event type: %d", event->type());
 	}
     }
 }

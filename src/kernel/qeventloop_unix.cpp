@@ -184,7 +184,7 @@ static void insertTimer( const TimerInfo *ti )	// insert timer info into list
     timerList->insert( index, ti );		// inserts sorted
 #if defined(QT_DEBUG)
     if ( dangerCount > 16 )
-	qDebug( "TQObject: %d timers now exist for object %s::%s",
+	tqDebug( "TQObject: %d timers now exist for object %s::%s",
 	       dangerCount, ti->obj->className(), ti->obj->name() );
 #endif
 }
@@ -367,7 +367,7 @@ void TQEventLoop::registerSocketNotifier( TQSocketNotifier *notifier )
     int type = notifier->type();
     if ( sockfd < 0 || sockfd >= FD_SETSIZE || type < 0 || type > 2 || notifier == 0 ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQSocketNotifier: Internal error" );
+	tqWarning( "TQSocketNotifier: Internal error" );
 #endif
 	return;
     }
@@ -399,7 +399,7 @@ void TQEventLoop::registerSocketNotifier( TQSocketNotifier *notifier )
 #if defined(QT_CHECK_STATE)
 	if ( p && p->fd == sockfd ) {
 	    static const char *t[] = { "read", "write", "exception" };
-	    qWarning( "TQSocketNotifier: Multiple socket notifiers for "
+	    tqWarning( "TQSocketNotifier: Multiple socket notifiers for "
 		      "same socket %d and type %s", sockfd, t[type] );
 	}
 #endif
@@ -419,7 +419,7 @@ void TQEventLoop::unregisterSocketNotifier( TQSocketNotifier *notifier )
     int type = notifier->type();
     if ( sockfd < 0 || type < 0 || type > 2 || notifier == 0 ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQSocketNotifier: Internal error" );
+	tqWarning( "TQSocketNotifier: Internal error" );
 #endif
 	return;
     }
@@ -456,7 +456,7 @@ void TQEventLoop::setSocketNotifierPending( TQSocketNotifier *notifier )
     int type = notifier->type();
     if ( sockfd < 0 || type < 0 || type > 2 || notifier == 0 ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQSocketNotifier: Internal error" );
+	tqWarning( "TQSocketNotifier: Internal error" );
 #endif
 	return;
     }

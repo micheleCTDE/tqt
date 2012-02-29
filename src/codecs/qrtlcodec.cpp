@@ -217,7 +217,7 @@ static TQString reverseLine(const TQString &str, unsigned int from, unsigned int
 		case TQChar::DirL:
 		    if ( runDir != TQChar::DirL && runDir != TQChar::DirON ) {
 			out += run( str, from, pos, runDir );
-			qDebug( "out = %s", out.latin1() );
+			tqDebug( "out = %s", out.latin1() );
 			from = pos;
 		    }
 		    runDir = TQChar::DirL;
@@ -233,7 +233,7 @@ static TQString reverseLine(const TQString &str, unsigned int from, unsigned int
 		case TQChar::DirEN:
 		    if ( runDir != TQChar::DirR && runDir != TQChar::DirON ) {
 			out += run( str, from, pos, runDir );
-			qDebug( "out = %s", out.latin1() );
+			tqDebug( "out = %s", out.latin1() );
 			from = pos;
 		    }
 		    runDir = TQChar::DirR;
@@ -243,7 +243,7 @@ static TQString reverseLine(const TQString &str, unsigned int from, unsigned int
 	    pos++;
 	}
 	out += run( str, from, pos, runDir );
-	qDebug( "out = %s", out.latin1() );
+	tqDebug( "out = %s", out.latin1() );
 	// second reversing for numbers
 	TQString in = out;
 	out = "";
@@ -259,7 +259,7 @@ static TQString reverseLine(const TQString &str, unsigned int from, unsigned int
 		case TQChar::DirR:
 		    if ( runDir == TQChar::DirEN && runDir != TQChar::DirON ) {
 			out += run( in, from, pos, TQChar::DirR ); //DirR ensures reversing
-			qDebug( "out = %s", out.latin1() );
+			tqDebug( "out = %s", out.latin1() );
 			runDir = TQChar::DirR;
 			from = pos;
 		    }
@@ -269,7 +269,7 @@ static TQString reverseLine(const TQString &str, unsigned int from, unsigned int
 		case TQChar::DirEN:
 		    if ( runDir != TQChar::DirEN && runDir != TQChar::DirON ) {
 			out += in.mid(from, pos-from+1);
-			qDebug( "out = %s", out.latin1() );
+			tqDebug( "out = %s", out.latin1() );
 			from = pos;
 		    }
 		    runDir = TQChar::DirEN;
@@ -437,7 +437,7 @@ static TQString visualOrder(TQString logical, TQChar::Direction basicDir)
     }
     int i;
     for (i = 0; i < nitems; ++i) {
-	//qDebug("item %d bidiLevel=%d", i,  e.items[i].analysis.bidiLevel);
+	//tqDebug("item %d bidiLevel=%d", i,  e.items[i].analysis.bidiLevel);
 	levels[i] = e.items[i].analysis.bidiLevel;
     }
     e.bidiReorder(nitems, levels, visualOrder);

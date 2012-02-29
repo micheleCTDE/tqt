@@ -176,7 +176,7 @@ static int getToken()
 		break;
 	    case 'T':
 		// TR() for when all else fails
-		if ( qstricmp(yyIdent + 1, "R") == 0 )
+		if ( tqstricmp(yyIdent + 1, "R") == 0 )
 		    return Tok_tr;
 		break;
 	    case 'c':
@@ -350,7 +350,7 @@ static int getToken()
 		yyString[yyStringLen] = '\0';
 
 		if ( yyCh != '"' )
-		    qWarning( "%s:%d: Unterminated C++ string",
+		    tqWarning( "%s:%d: Unterminated C++ string",
 			      (const char *) yyFileName, yyLineNo );
 
 		if ( yyCh == EOF ) {
@@ -551,7 +551,7 @@ static void parse( MetaTranslator *tor, const char *initialContext,
 						       TQString::null, utf8) );
 
 		    if ( lacks_TQ_OBJECT.contains(context) ) {
-			qWarning( "%s:%d: Class '%s' lacks TQ_OBJECT macro",
+			tqWarning( "%s:%d: Class '%s' lacks TQ_OBJECT macro",
 				  (const char *) yyFileName, yyLineNo,
 				  (const char *) context );
 			lacks_TQ_OBJECT.remove( context );
@@ -622,7 +622,7 @@ static void parse( MetaTranslator *tor, const char *initialContext,
 	case Tok_Arrow:
 	    yyTok = getToken();
 	    if ( yyTok == Tok_tr || yyTok == Tok_trUtf8 )
-		qWarning( "%s:%d: Cannot invoke tr() like this",
+		tqWarning( "%s:%d: Cannot invoke tr() like this",
 			  (const char *) yyFileName, yyLineNo );
 	    break;
 	case Tok_Gulbrandsen:
@@ -639,7 +639,7 @@ static void parse( MetaTranslator *tor, const char *initialContext,
 	    if ( yyBraceDepth == (int) namespaces.count() ) {
 		if ( missing_TQ_OBJECT ) {
 		    if ( needs_TQ_OBJECT.contains(functionContext) ) {
-			qWarning( "%s:%d: Class '%s' lacks TQ_OBJECT macro",
+			tqWarning( "%s:%d: Class '%s' lacks TQ_OBJECT macro",
 				  (const char *) yyFileName, yyLineNo,
 				  (const char *) functionContext );
 		    } else {

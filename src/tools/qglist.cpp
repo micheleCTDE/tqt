@@ -516,7 +516,7 @@ bool TQGList::removeNode( TQLNode *n )
 #if defined(QT_CHECK_NULL)
     if ( n == 0 || (n->prev && n->prev->next != n) ||
 	 (n->next && n->next->prev != n) ) {
-	qWarning( "TQGList::removeNode: Corrupted node" );
+	tqWarning( "TQGList::removeNode: Corrupted node" );
 	return FALSE;
     }
 #endif
@@ -618,7 +618,7 @@ TQPtrCollection::Item TQGList::takeNode( TQLNode *n )
 #if defined(QT_CHECK_NULL)
     if ( n == 0 || (n->prev && n->prev->next != n) ||
 	 (n->next && n->next->prev != n) ) {
-	qWarning( "TQGList::takeNode: Corrupted node" );
+	tqWarning( "TQGList::takeNode: Corrupted node" );
 	return 0;
     }
 #endif
@@ -1171,7 +1171,7 @@ TQPtrCollection::Item TQGListIterator::toFirst()
 {
     if ( !list ) {
 #if defined(QT_CHECK_NULL)
-	qWarning( "TQGListIterator::toFirst: List has been deleted" );
+	tqWarning( "TQGListIterator::toFirst: List has been deleted" );
 #endif
 	return 0;
     }
@@ -1187,7 +1187,7 @@ TQPtrCollection::Item TQGListIterator::toLast()
 {
     if ( !list ) {
 #if defined(QT_CHECK_NULL)
-	qWarning( "TQGListIterator::toLast: List has been deleted" );
+	tqWarning( "TQGListIterator::toLast: List has been deleted" );
 #endif
 	return 0;
     }

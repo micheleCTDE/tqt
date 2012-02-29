@@ -2118,7 +2118,7 @@ void TQTimeEdit::stepUp()
     default:
 	accepted = FALSE;
 #ifdef QT_CHECK_RANGE
-	qWarning( "TQTimeEdit::stepUp: Focus section out of range!" );
+	tqWarning( "TQTimeEdit::stepUp: Focus section out of range!" );
 #endif
 	break;
     }
@@ -2170,7 +2170,7 @@ void TQTimeEdit::stepDown()
     default:
 	accepted = FALSE;
 #ifdef QT_CHECK_RANGE
-	qWarning( "TQTimeEdit::stepDown: Focus section out of range!" );
+	tqWarning( "TQTimeEdit::stepDown: Focus section out of range!" );
 #endif
 	break;
     }

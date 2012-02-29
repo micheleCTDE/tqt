@@ -86,7 +86,7 @@ void qDrawShadeLine( TQPainter *p, int x1, int y1, int x2, int y2,
 {
     if (!( p && lineWidth >= 0 && midLineWidth >= 0 ) )	{
 #if defined(QT_CHECK_RANGE)
-	qWarning( "qDrawShadeLine invalid parameters." );
+	tqWarning( "qDrawShadeLine invalid parameters." );
 #endif
 	return;
     }
@@ -209,7 +209,7 @@ void qDrawShadeRect( TQPainter *p, int x, int y, int w, int h,
 	return;
     if ( ! ( w > 0 && h > 0 && lineWidth >= 0 && midLineWidth >= 0 ) ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "qDrawShadeRect(): Invalid parameters" );
+	tqWarning( "qDrawShadeRect(): Invalid parameters" );
 #endif
 	return;
     }
@@ -309,7 +309,7 @@ void qDrawShadePanel( TQPainter *p, int x, int y, int w, int h,
 	return;
     if ( !( w > 0 && h > 0 && lineWidth >= 0 ) ) {
 #if defined(QT_CHECK_RANGE)
-    	qWarning( "qDrawShadePanel() Invalid parameters." );
+    	tqWarning( "qDrawShadePanel() Invalid parameters." );
 #endif
     }
     TQColor shade = g.dark();
@@ -538,7 +538,7 @@ void qDrawPlainRect( TQPainter *p, int x, int y, int w, int h, const TQColor &c,
 	return;
     if ( !( w > 0 && h > 0 && lineWidth >= 0 ) ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "qDrawPlainRect() Invalid parameters." );
+	tqWarning( "qDrawPlainRect() Invalid parameters." );
 #endif
     }
     TQPen   oldPen   = p->pen();
@@ -948,7 +948,7 @@ void qDrawArrow( TQPainter *p, TQt::ArrowType type, TQt::GUIStyle style, bool do
 #endif
 	default:
 #if defined(QT_CHECK_RANGE)
-	    qWarning( "qDrawArrow: Requested GUI style not supported" );
+	    tqWarning( "qDrawArrow: Requested GUI style not supported" );
 #else
 	    ;
 #endif

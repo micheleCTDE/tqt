@@ -78,7 +78,7 @@ static TQString convertToCIdentifier( const char *s )
 static ulong embedData( TQTextStream& out, const uchar* input, int nbytes )
 {
 #ifndef QT_NO_IMAGE_COLLECTION_COMPRESSION
-    TQByteArray bazip( qCompress( input, nbytes ) );
+    TQByteArray bazip( tqCompress( input, nbytes ) );
     ulong len = bazip.size();
 #else
     ulong len = nbytes;

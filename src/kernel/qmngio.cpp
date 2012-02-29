@@ -122,7 +122,7 @@ public:
 		   mng_int32   iExtra2,
 		   mng_pchar   zErrortext )
     {
-	qWarning("MNG error %d: %s; chunk %c%c%c%c; subcode %d:%d",
+	tqWarning("MNG error %d: %s; chunk %c%c%c%c; subcode %d:%d",
 	    iErrorcode, zErrortext ? zErrortext : "",
 	    (iChunkname>>24)&0xff,
 	    (iChunkname>>16)&0xff,
@@ -456,7 +456,7 @@ void qInitMngIO()
 	done = TRUE;
 #ifndef QT_NO_ASYNC_IMAGE_IO
 	globalMngFormatTypeObject = new TQMNGFormatType;
-	qAddPostRoutine( qCleanupMngIO );
+	tqAddPostRoutine( qCleanupMngIO );
 #endif
     }
 }

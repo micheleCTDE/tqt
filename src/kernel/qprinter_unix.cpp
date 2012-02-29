@@ -226,7 +226,7 @@ void TQPrinter::setPrinterName( const TQString &name )
 {
     if ( state != 0 ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQPrinter::setPrinterName: Cannot do this during printing" );
+	tqWarning( "TQPrinter::setPrinterName: Cannot do this during printing" );
 #endif
 	return;
     }
@@ -258,7 +258,7 @@ bool TQPrinter::setup( TQWidget * parent )
     if ( result ) {
 	if ( !globalPrinterDefaults ) {
 	    globalPrinterDefaults = new PrinterDefaults;
-	    qAddPostRoutine( deleteGlobalPrinterDefaults );
+	    tqAddPostRoutine( deleteGlobalPrinterDefaults );
 	}
 	globalPrinterDefaults->printerName = printerName();
 	globalPrinterDefaults->outputToFile = outputToFile();
@@ -331,7 +331,7 @@ bool TQPrinter::cmd( int c, TQPainter *paint, TQPDevCmdParam *p )
 		TQApplication::flushX();
 		int fds[2];
 		if ( pipe( fds ) != 0 ) {
-		    qWarning( "TQPSPrinter: could not open pipe to print" );
+		    tqWarning( "TQPSPrinter: could not open pipe to print" );
 		    state = PST_ERROR;
 		    return FALSE;
 		}
@@ -587,7 +587,7 @@ int TQPrinter::metric( int m ) const
     default:
 	val = 0;
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQPixmap::metric: Invalid metric command" );
+	tqWarning( "TQPixmap::metric: Invalid metric command" );
 #endif
     }
     return val;

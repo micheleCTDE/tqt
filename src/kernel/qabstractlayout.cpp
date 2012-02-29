@@ -606,7 +606,7 @@ TQLayout::TQLayout( TQWidget *parent, int margin, int spacing, const char *name 
     init();
     if ( parent ) {
 	if ( parent->layout() ) {
-	    qWarning( "TQLayout \"%s\" added to %s \"%s\", which already has a"
+	    tqWarning( "TQLayout \"%s\" added to %s \"%s\", which already has a"
 		      " layout", TQObject::name(), parent->className(),
 		      parent->name() );
 	    parent->removeChild( this );
@@ -1063,7 +1063,7 @@ void TQLayout::addChildLayout( TQLayout *l )
 {
     if ( l->parent() ) {
 #if defined(QT_CHECK_NULL)
-	qWarning( "TQLayout::addChildLayout: layout already has a parent" );
+	tqWarning( "TQLayout::addChildLayout: layout already has a parent" );
 #endif
 	return;
     }
@@ -1189,7 +1189,7 @@ bool TQLayout::activate()
     TQWidget *mw = mainWidget();
     if (!mw) {
 #if defined( QT_CHECK_NULL )
-	qWarning( "TQLayout::activate: %s \"%s\" does not have a main widget",
+	tqWarning( "TQLayout::activate: %s \"%s\" does not have a main widget",
 		  TQObject::className(), TQObject::name() );
 #endif
 	return FALSE;

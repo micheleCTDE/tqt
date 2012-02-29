@@ -911,7 +911,7 @@ static HierarchyItem::Type getChildType( int type )
 {
     switch ( (HierarchyItem::Type)type ) {
     case HierarchyItem::Widget:
-	qWarning( "getChildType: Inserting childs dynamically to Widget or SlotParent is not allowed!" );
+	tqWarning( "getChildType: Inserting childs dynamically to Widget or SlotParent is not allowed!" );
 	break;
     case HierarchyItem::SlotParent:
     case HierarchyItem::SlotPublic:

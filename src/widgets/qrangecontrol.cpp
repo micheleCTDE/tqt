@@ -348,7 +348,7 @@ void TQRangeControl::setRange( int minValue, int maxValue )
 {
     if ( minValue > maxValue ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQRangeControl::setRange: minValue %d > maxValue %d",
+	tqWarning( "TQRangeControl::setRange: minValue %d > maxValue %d",
 		  minValue, maxValue );
 #endif
 	maxValue = minValue;

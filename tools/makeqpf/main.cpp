@@ -242,16 +242,16 @@ private slots:
 
 static void usage()
 {
-    qWarning("Usage: makeqpf [-A] [-f spec-file] [font ...]");
-    qWarning("");
-    qWarning("   Saves TQPF font files by rendering and saving fonts.");
-    qWarning("");
-    qWarning("         -A = Render and save all fonts in fontdir");
-    qWarning("         -f = File of lines:");
-    qWarning("                fontname character-ranges");
-    qWarning("              eg.");
-    qWarning("                smoothtimes 0-ff,20a0-20af");
-    qWarning("       font = Font to render and save");
+    tqWarning("Usage: makeqpf [-A] [-f spec-file] [font ...]");
+    tqWarning("");
+    tqWarning("   Saves TQPF font files by rendering and saving fonts.");
+    tqWarning("");
+    tqWarning("         -A = Render and save all fonts in fontdir");
+    tqWarning("         -f = File of lines:");
+    tqWarning("                fontname character-ranges");
+    tqWarning("              eg.");
+    tqWarning("                smoothtimes 0-ff,20a0-20af");
+    tqWarning("       font = Font to render and save");
 }
 
 int main(int argc, char** argv)
@@ -303,7 +303,7 @@ int main(int argc, char** argv)
 		    m.save(family);
 		}
 	    } else {
-		qWarning("Cannot open %s",specfile.latin1());
+		tqWarning("Cannot open %s",specfile.latin1());
 	    }
 	} else {
 	    while (*argv)

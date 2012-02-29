@@ -178,7 +178,7 @@ int TQSemaphore::operator+=(int n)
 
     if ( n < 0 || n > d->max ) {
 #ifdef QT_CHECK_RANGE
-	qWarning( "TQSemaphore::operator+=: paramter %d out of range", n );
+	tqWarning( "TQSemaphore::operator+=: paramter %d out of range", n );
 #endif // QT_CHECK_RANGE
 	n = n < 0 ? 0 : d->max;
     }
@@ -201,7 +201,7 @@ int TQSemaphore::operator-=(int n)
 
     if ( n < 0 || n > d->value ) {
 #ifdef QT_CHECK_RANGE
-	qWarning( "TQSemaphore::operator-=: paramter %d out of range", n );
+	tqWarning( "TQSemaphore::operator-=: paramter %d out of range", n );
 #endif // QT_CHECK_RANGE
 	n = n < 0 ? 0 : d->value;
     }

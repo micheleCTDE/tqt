@@ -225,7 +225,7 @@ public:
     static bool networkOrdered() {
 	int wordSize;
 	bool bigEndian = FALSE;
-	qSysInfo( &wordSize, &bigEndian );
+	tqSysInfo( &wordSize, &bigEndian );
 	return bigEndian;
     }
 

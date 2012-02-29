@@ -272,7 +272,7 @@ void TQtTableView::setNumRows( int rows )
 {
     if ( rows < 0 ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQtTableView::setNumRows: (%s) Negative argument %d.",
+	tqWarning( "TQtTableView::setNumRows: (%s) Negative argument %d.",
 		 name( "unnamed" ), rows );
 #endif
 	return;
@@ -314,7 +314,7 @@ void TQtTableView::setNumCols( int cols )
 {
     if ( cols < 0 ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQtTableView::setNumCols: (%s) Negative argument %d.",
+	tqWarning( "TQtTableView::setNumCols: (%s) Negative argument %d.",
 		 name( "unnamed" ), cols );
 #endif
 	return;
@@ -580,7 +580,7 @@ void TQtTableView::setCellWidth( int cellWidth )
 	return;
 #if defined(QT_CHECK_RANGE)
     if ( cellWidth < 0 || cellWidth > SHRT_MAX ) {
-	qWarning( "TQtTableView::setCellWidth: (%s) Argument out of range (%d)",
+	tqWarning( "TQtTableView::setCellWidth: (%s) Argument out of range (%d)",
 		 name( "unnamed" ), cellWidth );
 	return;
     }
@@ -634,7 +634,7 @@ void TQtTableView::setCellHeight( int cellHeight )
 	return;
 #if defined(QT_CHECK_RANGE)
     if ( cellHeight < 0 || cellHeight > SHRT_MAX ) {
-	qWarning( "TQtTableView::setCellHeight: (%s) Argument out of range (%d)",
+	tqWarning( "TQtTableView::setCellHeight: (%s) Argument out of range (%d)",
 		 name( "unnamed" ), cellHeight );
 	return;
     }
@@ -1578,7 +1578,7 @@ int TQtTableView::findRawRow( int yPos, int *cellMaxY, int *cellMinY,
     if ( goOutsideView || yPos >= minViewY() && yPos <= maxViewY() ) {
 	if ( yPos < minViewY() ) {
 #if defined(QT_CHECK_RANGE)
-	    qWarning( "TQtTableView::findRawRow: (%s) internal error: "
+	    tqWarning( "TQtTableView::findRawRow: (%s) internal error: "
 		     "yPos < minViewY() && goOutsideView "
 		     "not supported. (%d,%d)",
 		     name( "unnamed" ), yPos, yOffs );
@@ -1625,7 +1625,7 @@ int TQtTableView::findRawCol( int xPos, int *cellMaxX, int *cellMinX ,
     if ( goOutsideView || xPos >= minViewX() && xPos <= maxViewX() ) {
 	if ( xPos < minViewX() ) {
 #if defined(QT_CHECK_RANGE)
-	    qWarning( "TQtTableView::findRawCol: (%s) internal error: "
+	    tqWarning( "TQtTableView::findRawCol: (%s) internal error: "
 		     "xPos < minViewX() && goOutsideView "
 		     "not supported. (%d,%d)",
 		     name( "unnamed" ), xPos, xOffs );

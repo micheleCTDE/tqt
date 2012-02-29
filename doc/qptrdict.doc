@@ -292,7 +292,7 @@
     \fn void QPtrDict::statistics() const
 
     Debugging-only function that prints out the dictionary
-    distribution using qDebug().
+    distribution using tqDebug().
 */
 
 /*!

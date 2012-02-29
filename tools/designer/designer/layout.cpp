@@ -774,7 +774,7 @@ void GridLayout::doLayout()
 		( (TQLayoutWidget*)w )->updateSizePolicy();
 	    w->show();
 	} else {
-	    qWarning("ooops, widget '%s' does not fit in layout", w->name() );
+	    tqWarning("ooops, widget '%s' does not fit in layout", w->name() );
 	}
     }
     finishLayout( needMove, layout );

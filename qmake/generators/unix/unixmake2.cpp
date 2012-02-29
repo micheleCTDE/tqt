@@ -1511,7 +1511,7 @@ UnixMakefileGenerator::pkgConfigPrefix() const
 {
     if(!project->isEmpty("QMAKE_PKGCONFIG_PREFIX"))
 	return project->first("QMAKE_PKGCONFIG_PREFIX");
-    return qInstallPath();
+    return tqInstallPath();
 }
 
 TQString

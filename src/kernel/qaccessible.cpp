@@ -385,7 +385,7 @@ TQRESULT TQAccessible::queryAccessibleInterface( TQObject *object, TQAccessibleI
     if ( !qAccessibleManager ) {
 	qAccessibleManager = new TQPluginManager<TQAccessibleFactoryInterface>( IID_QAccessibleFactory, TQApplication::libraryPaths(), "/accessible" );
 	if ( !cleanupAdded ) {
-	    qAddPostRoutine( qAccessibleCleanup );
+	    tqAddPostRoutine( qAccessibleCleanup );
 	    cleanupAdded = TRUE;
 	}
     }
@@ -652,7 +652,7 @@ TQAccessibleObject::TQAccessibleObject( TQObject *object )
     if ( !qAccessibleInterface ) {
 	qAccessibleInterface = new AccessibleCache;
 	if ( !cleanupAdded ) {
-	    qAddPostRoutine( qAccessibleCleanup );
+	    tqAddPostRoutine( qAccessibleCleanup );
 	    cleanupAdded = TRUE;
 	}
     }
@@ -703,7 +703,7 @@ TQObject *TQAccessibleObject::object() const
 {
 #if defined(QT_CHECK_RANGE)
     if ( !isValid() )
-	qWarning( "TQAccessibleInterface is invalid. Crash pending..." );
+	tqWarning( "TQAccessibleInterface is invalid. Crash pending..." );
 #endif
     return object_;
 }

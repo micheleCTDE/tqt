@@ -65,7 +65,7 @@ int main( int*, char**)
 #endif    
     *img = img->smoothScale( w/2, h/2 );
 
-    qDebug( "saving out.png");
+    tqDebug( "saving out.png");
     img->save( "out.png", "PNG" );
     
     w = img->width();

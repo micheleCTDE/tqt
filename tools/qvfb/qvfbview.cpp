@@ -88,7 +88,7 @@ TQVFbView::TQVFbView( int display_id, int w, int h, int d, TQWidget *parent,
 	    break;
 
 	default:
-	    qFatal( "Unsupported bit depth %d\n", d );
+	    tqFatal( "Unsupported bit depth %d\n", d );
     }
 
     mousePipe = TQString(QT_VFB_MOUSE_PIPE).arg(display_id);
@@ -99,14 +99,14 @@ TQVFbView::TQVFbView( int display_id, int w, int h, int d, TQWidget *parent,
 
     mouseFd = open( mousePipe.latin1(), O_RDWR | O_NDELAY );
     if ( mouseFd == -1 ) {
-	qFatal( "Cannot open mouse pipe" );
+	tqFatal( "Cannot open mouse pipe" );
     }
 
     unlink( keyboardPipe );
     mkfifo( keyboardPipe, 0666 );
     keyboardFd = open( keyboardPipe, O_RDWR | O_NDELAY );
     if ( keyboardFd == -1 ) {
-	qFatal( "Cannot open keyboard pipe" );
+	tqFatal( "Cannot open keyboard pipe" );
     }
 
     key_t key = ftok( mousePipe.latin1(), 'b' );
@@ -129,7 +129,7 @@ TQVFbView::TQVFbView( int display_id, int w, int h, int d, TQWidget *parent,
     }
 
     if ( (long)data == -1 )
-	qFatal( "Cannot attach to shared memory" );
+	tqFatal( "Cannot attach to shared memory" );
 
     hdr = (TQVFbHeader *)data;
     hdr->width = w;
@@ -215,7 +215,7 @@ void TQVFbView::setGamma(double gr, double gg, double gb)
 	if ( g > 255 ) g = 255;
 	if ( b > 255 ) b = 255;
 	gammatable[i] = tqRgb(r,g,b);
-//qDebug("%d: %d,%d,%d",i,r,g,b);
+//tqDebug("%d: %d,%d,%d",i,r,g,b);
     }
 
     setDirty(rect());
@@ -282,25 +282,25 @@ static TQString qws_dataDir()
     TQString dataDir = "/tmp/qtembedded-" + username;
     if ( mkdir( dataDir.latin1(), 0700 ) ) {
 	if ( errno != EEXIST ) {
-	    qFatal( TQString("Cannot create TQt/Embedded data directory: %1")
+	    tqFatal( TQString("Cannot create TQt/Embedded data directory: %1")
 		    .arg( dataDir ) );
 	}
     }
 
     struct stat buf;
     if ( lstat( dataDir.latin1(), &buf ) )
-	qFatal( TQString( "stat failed for TQt/Embedded data directory: %1" )
+	tqFatal( TQString( "stat failed for TQt/Embedded data directory: %1" )
 		.arg( dataDir ) );
 
     if ( !S_ISDIR( buf.st_mode ) )
-	qFatal( TQString( "%1 is not a directory" ).arg( dataDir ) );
+	tqFatal( TQString( "%1 is not a directory" ).arg( dataDir ) );
 
     if ( buf.st_uid != getuid() )
-	qFatal( TQString( "TQt/Embedded data directory is not owned by user %1" )
+	tqFatal( TQString( "TQt/Embedded data directory is not owned by user %1" )
 		.arg( getuid() ) );
 
     if ( (buf.st_mode & 0677) != 0600 )
-	qFatal( TQString( "TQt/Embedded data directory has incorrect permissions: %1" )
+	tqFatal( TQString( "TQt/Embedded data directory has incorrect permissions: %1" )
 		.arg( dataDir ) );
 
     dataDir += "/";
@@ -485,7 +485,7 @@ void TQVFbView::drawScreen()
     TQRect r( hdr->update );
     hdr->dirty = FALSE;
     hdr->update = TQRect();
-    // qDebug( "update %d, %d, %dx%d", r.y(), r.x(), r.width(), r.height() );
+    // tqDebug( "update %d, %d, %dx%d", r.y(), r.x(), r.width(), r.height() );
     r = r.intersect( TQRect(0, 0, hdr->width, hdr->height ) );
     if ( !r.isEmpty() )  {
 	if ( int(zm) != zm ) {

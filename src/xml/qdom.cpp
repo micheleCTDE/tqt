@@ -3686,7 +3686,7 @@ static TQString encodeAttr( const TQString& str )
 	    i += 4;
         } else if (!isXmlChar(tmp[(int)i])) {
             TQString repl = "&#x" + TQString::number(tmp[(int)i].unicode(), 16) + ';';
-            qWarning("TQDom: saving invalid character %s, the document will not be well-formed", repl.latin1());
+            tqWarning("TQDom: saving invalid character %s, the document will not be well-formed", repl.latin1());
             tmp.replace(i, 1, repl);
             len += repl.length() - 1;
             i += repl.length();
@@ -4651,7 +4651,7 @@ TQDomNodePrivate* TQDomTextPrivate::cloneNode( bool deep)
 TQDomTextPrivate* TQDomTextPrivate::splitText( int offset )
 {
     if ( !parent() ) {
-	qWarning( "TQDomText::splitText  The node has no parent. So I can not split" );
+	tqWarning( "TQDomText::splitText  The node has no parent. So I can not split" );
 	return 0;
     }
 

@@ -18,9 +18,9 @@ bool createConnections()
     defaultDB->setPassword( DB_BOOKS_PASSWD );
     defaultDB->setHostName( DB_BOOKS_HOST );
     if ( ! defaultDB->open() ) { 
-	qWarning( "Failed to open books database: " + 
+	tqWarning( "Failed to open books database: " + 
 		  defaultDB->lastError().driverText() );
-	qWarning( defaultDB->lastError().databaseText() );
+	tqWarning( defaultDB->lastError().databaseText() );
 	return FALSE;
     }
 

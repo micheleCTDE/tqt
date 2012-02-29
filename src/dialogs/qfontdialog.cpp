@@ -391,13 +391,13 @@ TQFont TQFontDialog::getFont( bool *ok, TQWidget *parent,const char* name)
     return getFont( ok, 0, parent, name );
 }
 
-extern bool qt_use_native_dialogs;
+extern bool tqt_use_native_dialogs;
 
 TQFont TQFontDialog::getFont( bool *ok, const TQFont *def,
 			    TQWidget *parent, const char* name)
 {
 #if defined(Q_WS_X11)
-    if ( qt_use_native_dialogs && TQKDEIntegration::enabled())
+    if ( tqt_use_native_dialogs && TQKDEIntegration::enabled())
         return TQKDEIntegration::getFont( ok, def, parent, name );
 #endif
     TQFont result;

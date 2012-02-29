@@ -453,7 +453,7 @@ retrieve data from it.
 \quotefile sql/overview/retrieve1/main.cpp
 \skipto if (
 \printline if (
-\printuntil qDebug 
+\printuntil tqDebug 
 \printline
 \printline
 \printline
@@ -644,7 +644,7 @@ setValue() to ensure that the value used is the one we want.
 \quotefile sql/overview/extract/main.cpp
 \skipto QSqlCursor
 \printline QSqlCursor
-\printuntil qDebug
+\printuntil tqDebug
 \printline
 \caption From \l sql/overview/extract/main.cpp
 
@@ -668,7 +668,7 @@ in the \c{ORDER BY} clause.
 
 Now we iterate through each matching record (if any). We retrieve the
 contents of the id, forename and surname fields and pass them on to
-some processing function, in this example a simple qDebug() call.
+some processing function, in this example a simple tqDebug() call.
 
 \target Manipulating_Records
 \section2 Manipulating Records

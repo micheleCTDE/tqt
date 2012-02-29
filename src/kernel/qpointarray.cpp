@@ -915,7 +915,7 @@ TQPointArray TQPointArray::cubicBezier() const
 #ifdef USE_SIMPLE_QBEZIER_CODE
     if ( size() != 4 ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQPointArray::bezier: The array must have 4 control points" );
+	tqWarning( "TQPointArray::bezier: The array must have 4 control points" );
 #endif
 	TQPointArray p;
 	return p;
@@ -969,7 +969,7 @@ TQPointArray TQPointArray::cubicBezier() const
 
     if ( size() != 4 ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQPointArray::bezier: The array must have 4 control points" );
+	tqWarning( "TQPointArray::bezier: The array must have 4 control points" );
 #endif
 	TQPointArray pa;
 	return pa;

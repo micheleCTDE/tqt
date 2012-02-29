@@ -814,7 +814,7 @@ TQTextCodec* findcodec(const TQMimeSource* e)
     const char* f;
     int i;
     for ( i=0; (f=e->format(i)); i++ ) {
-	bool html = !qstrnicmp(f, "text/html", 9);
+	bool html = !tqstrnicmp(f, "text/html", 9);
 	if (html)
 	    r = codecForHTML(TQCString(e->encodedData(f)));
 	if (!r)
@@ -833,7 +833,7 @@ TQTextCodec* findcodec(const TQMimeSource* e)
 TQByteArray TQTextDrag::encodedData(const char* mime) const
 {
     TQCString r;
-    if ( 0==qstrnicmp(mime,"text/",5) ) {
+    if ( 0==tqstrnicmp(mime,"text/",5) ) {
 	TQCString m(mime);
 	m = m.lower();
 	TQTextCodec *codec = qt_findcharset(m);
@@ -872,7 +872,7 @@ bool TQTextDrag::canDecode( const TQMimeSource* e )
 {
     const char* f;
     for (int i=0; (f=e->format(i)); i++) {
-	if ( 0==qstrnicmp(f,"text/",5) ) {
+	if ( 0==tqstrnicmp(f,"text/",5) ) {
 	    return findcodec(e) != 0;
 	}
     }
@@ -912,7 +912,7 @@ bool TQTextDrag::decode( const TQMimeSource* e, TQString& str, TQCString& subtyp
 
     const char* mime;
     for (int i=0; (mime = e->format(i)); i++) {
-	if ( 0==qstrnicmp(mime,"text/",5) ) {
+	if ( 0==tqstrnicmp(mime,"text/",5) ) {
 	    TQCString m(mime);
 	    m = m.lower();
 	    int semi = m.find(';');
@@ -920,7 +920,7 @@ bool TQTextDrag::decode( const TQMimeSource* e, TQString& str, TQCString& subtyp
 		semi = m.length();
 	    TQCString foundst = m.mid(5,semi-5);
 	    if ( subtype.isNull() || foundst == subtype ) {
-		bool html = !qstrnicmp(mime, "text/html", 9);
+		bool html = !tqstrnicmp(mime, "text/html", 9);
 		TQTextCodec* codec = 0;
                 if (html) {
                     TQByteArray bytes = e->encodedData(mime);
@@ -1087,7 +1087,7 @@ const char * TQImageDrag::format(int i) const
 */
 TQByteArray TQImageDrag::encodedData(const char* fmt) const
 {
-    if ( qstrnicmp( fmt, "image/", 6 )==0 ) {
+    if ( tqstrnicmp( fmt, "image/", 6 )==0 ) {
 	TQCString f = fmt+6;
 	TQByteArray data;
 	TQBuffer w( data );
@@ -1233,7 +1233,7 @@ TQStoredDrag::TQStoredDrag( const char* mimeType, TQWidget * dragSource, const c
     TQDragObject(dragSource,name)
 {
     d = new TQStoredDragData();
-    d->fmt = qstrdup(mimeType);
+    d->fmt = tqstrdup(mimeType);
 }
 
 /*!
@@ -1278,7 +1278,7 @@ void TQStoredDrag::setEncodedData( const TQByteArray & encodedData )
 */
 TQByteArray TQStoredDrag::encodedData(const char* m) const
 {
-    if ( !qstricmp(m,d->fmt) )
+    if ( !tqstricmp(m,d->fmt) )
 	return d->enc;
     else
 	return TQByteArray();
@@ -1588,7 +1588,7 @@ TQString TQUriDrag::uriToLocalFile(const char* uri)
 
     if (!uri)
 	return file;
-    if (0==qstrnicmp(uri,"file:/",6)) // It is a local file uri
+    if (0==tqstrnicmp(uri,"file:/",6)) // It is a local file uri
 	uri += 6;
     else if (TQString(uri).find(":/") != -1) // It is a different scheme uri
 	return file;

@@ -28,7 +28,7 @@ int main( int argc, char **argv )
     TQApplication a(argc,argv);
 
     if ( !TQGLFormat::hasOpenGL() ) {
-	qWarning( "This system has no OpenGL support. Exiting." );
+	tqWarning( "This system has no OpenGL support. Exiting." );
 	return -1;
     }
     

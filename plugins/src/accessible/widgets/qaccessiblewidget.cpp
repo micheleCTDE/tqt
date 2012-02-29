@@ -164,7 +164,7 @@ TQRect	TQAccessibleWidget::rect( int control ) const
 {
 #if defined(QT_DEBUG)
     if ( control )
-	qWarning( "TQAccessibleWidget::rect: This implementation does not support subelements! (ID %d unknown for %s)", control, widget()->className() );
+	tqWarning( "TQAccessibleWidget::rect: This implementation does not support subelements! (ID %d unknown for %s)", control, widget()->className() );
 #else
     Q_UNUSED(control)
 #endif
@@ -179,7 +179,7 @@ int TQAccessibleWidget::navigate( NavDirection dir, int startControl ) const
 {
 #if defined(QT_DEBUG)
     if ( startControl )
-	qWarning( "TQAccessibleWidget::navigate: This implementation does not support subelements! (ID %d unknown for %s)", startControl, widget()->className() );
+	tqWarning( "TQAccessibleWidget::navigate: This implementation does not support subelements! (ID %d unknown for %s)", startControl, widget()->className() );
 #else
     Q_UNUSED(startControl);
 #endif
@@ -249,7 +249,7 @@ int TQAccessibleWidget::navigate( NavDirection dir, int startControl ) const
 	    return ( index != -1 ) ? index+1 : -1;
 	}
     default:
-	qWarning( "TQAccessibleWidget::navigate: unhandled request" );
+	tqWarning( "TQAccessibleWidget::navigate: unhandled request" );
 	break;
     };
     return -1;
@@ -297,7 +297,7 @@ bool TQAccessibleWidget::doDefaultAction( int control )
 {
 #if defined(QT_DEBUG)
     if ( control )
-	qWarning( "TQAccessibleWidget::doDefaultAction: This implementation does not support subelements! (ID %d unknown for %s)", control, widget()->className() );
+	tqWarning( "TQAccessibleWidget::doDefaultAction: This implementation does not support subelements! (ID %d unknown for %s)", control, widget()->className() );
 #else
     Q_UNUSED(control)
 #endif
@@ -407,7 +407,7 @@ bool TQAccessibleWidget::setFocus( int control )
 {
 #if defined(QT_DEBUG)
     if ( control )
-	qWarning( "TQAccessibleWidget::setFocus: This implementation does not support subelements! (ID %d unknown for %s)", control, widget()->className() );
+	tqWarning( "TQAccessibleWidget::setFocus: This implementation does not support subelements! (ID %d unknown for %s)", control, widget()->className() );
 #else
     Q_UNUSED(control)
 #endif
@@ -422,7 +422,7 @@ bool TQAccessibleWidget::setFocus( int control )
 bool TQAccessibleWidget::setSelected( int, bool, bool )
 {
 #if defined(QT_DEBUG)
-    qWarning( "TQAccessibleWidget::setSelected: This function not supported for simple widgets." );
+    tqWarning( "TQAccessibleWidget::setSelected: This function not supported for simple widgets." );
 #endif
     return FALSE;
 }
@@ -431,7 +431,7 @@ bool TQAccessibleWidget::setSelected( int, bool, bool )
 void TQAccessibleWidget::clearSelection()
 {
 #if defined(QT_DEBUG)
-    qWarning( "TQAccessibleWidget::clearSelection: This function not supported for simple widgets." );
+    tqWarning( "TQAccessibleWidget::clearSelection: This function not supported for simple widgets." );
 #endif
 }
 

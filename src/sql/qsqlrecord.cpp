@@ -302,7 +302,7 @@ int TQSqlRecord::position( const TQString& name ) const
 	    return i;
     }
 #ifdef QT_CHECK_RANGE
-    qWarning( "TQSqlRecord::position: unable to find field %s", name.latin1() );
+    tqWarning( "TQSqlRecord::position: unable to find field %s", name.latin1() );
 #endif
     return -1;
 }
@@ -317,7 +317,7 @@ TQSqlField* TQSqlRecord::field( int i )
     checkDetach();
     if ( !sh->d->contains( i ) ) {
 #ifdef QT_CHECK_RANGE
-	qWarning( "TQSqlRecord::field: index out of range: %d", i );
+	tqWarning( "TQSqlRecord::field: index out of range: %d", i );
 #endif
 	return 0;
     }
@@ -348,7 +348,7 @@ const TQSqlField* TQSqlRecord::field( int i ) const
 {
     if ( !sh->d->contains( i ) ) {
 #ifdef QT_CHECK_RANGE
-	qWarning( "TQSqlRecord::field: index out of range: %d", i  );
+	tqWarning( "TQSqlRecord::field: index out of range: %d", i  );
 #endif // QT_CHECK_RANGE
 	return 0;
     }

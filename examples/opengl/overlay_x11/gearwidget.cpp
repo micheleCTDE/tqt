@@ -250,7 +250,7 @@ void GearWidget::resizeGL( int width, int height )
 
 void GearWidget::paintGL()
 {
-    qDebug( "GearWidget: Doing GL rendering." );
+    tqDebug( "GearWidget: Doing GL rendering." );
 #if defined (Q_GLX)
     static bool doneIt = FALSE;
     if ( !doneIt ) {
@@ -259,7 +259,7 @@ void GearWidget::paintGL()
 	// simpler in future versions of TQt!
 	XWindowAttributes a;
 	XGetWindowAttributes( x11Display(), winId(), &a );
-	qDebug( "TQGLWidget: using Visual ID: 0x%x.",
+	tqDebug( "TQGLWidget: using Visual ID: 0x%x.",
 	       (int)XVisualIDFromVisual( a.visual ) );
     }
 #endif

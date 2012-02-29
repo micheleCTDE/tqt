@@ -640,7 +640,7 @@ void TQColor::setSystemNamedColor( const TQString& name )
 	}
     } else if ( !color_init ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQColor::setSystemNamedColor: Cannot perform this operation "
+	tqWarning( "TQColor::setSystemNamedColor: Cannot perform this operation "
 		  "because TQApplication does not exist" );
 #endif
 	// set color to invalid
@@ -737,7 +737,7 @@ int TQColor::enterAllocContext()
     init_context_stack();
     if ( context_ptr+1 == MAX_CONTEXTS ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQColor::enterAllocContext: Context stack overflow" );
+	tqWarning( "TQColor::enterAllocContext: Context stack overflow" );
 #endif
 	return 0;
     }
@@ -759,7 +759,7 @@ void TQColor::leaveAllocContext()
     init_context_stack();
     if ( context_ptr == 0 ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQColor::leaveAllocContext: Context stack underflow" );
+	tqWarning( "TQColor::leaveAllocContext: Context stack underflow" );
 #endif
 	return;
     }

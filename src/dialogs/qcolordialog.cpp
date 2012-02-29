@@ -366,7 +366,7 @@ void TQWellArray::setCellBrush( int row, int col, const TQBrush &b )
 	d->brush[row*numCols()+col] = b;
 #ifdef QT_CHECK_RANGE
     else
-	qWarning( "TQWellArray::setCellBrush( %d, %d ) out of range", row, col );
+	tqWarning( "TQWellArray::setCellBrush( %d, %d ) out of range", row, col );
 #endif
 }
 
@@ -471,7 +471,7 @@ TQRgb TQColorDialog::customColor( int i )
     initRGB();
     if ( i < 0 || i >= customCount() ) {
 #ifdef QT_CHECK_RANGE
-	qWarning( "TQColorDialog::customColor() index %d out of range", i );
+	tqWarning( "TQColorDialog::customColor() index %d out of range", i );
 #endif
 	i = 0;
     }
@@ -486,7 +486,7 @@ void TQColorDialog::setCustomColor( int i, TQRgb c )
     initRGB();
     if ( i < 0 || i >= customCount() ) {
 #ifdef QT_CHECK_RANGE
-	qWarning( "TQColorDialog::setCustomColor() index %d out of range", i );
+	tqWarning( "TQColorDialog::setCustomColor() index %d out of range", i );
 #endif
 	return;
     }
@@ -503,7 +503,7 @@ void TQColorDialog::setStandardColor( int i, TQRgb c )
     initRGB();
     if ( i < 0 || i >= 6*8 ) {
 #ifdef QT_CHECK_RANGE
-	qWarning( "TQColorDialog::setStandardColor() index %d out of range", i );
+	tqWarning( "TQColorDialog::setStandardColor() index %d out of range", i );
 #endif
 	return;
     }

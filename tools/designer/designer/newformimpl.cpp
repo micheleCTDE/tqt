@@ -289,7 +289,7 @@ void NewForm::insertTemplates( TQIconView *tView,
 	const char *qtdir = getenv( "QTDIR" );
 	if(qtdir)
 	    templRoots << qtdir;
-	templRoots << qInstallPathData();
+	templRoots << tqInstallPathData();
 	if(qtdir) //try the tools/designer directory last!
 	    templRoots << (TQString(qtdir) + "/tools/designer");
 	for ( TQStringList::Iterator it = templRoots.begin(); it != templRoots.end(); ++it ) {

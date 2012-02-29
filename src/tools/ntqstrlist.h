@@ -64,7 +64,7 @@ public:
     TQStrList& operator=( const TQStrList & );
 
 private:
-    TQPtrCollection::Item newItem( TQPtrCollection::Item d ) { return dc ? qstrdup( (const char*)d ) : d; }
+    TQPtrCollection::Item newItem( TQPtrCollection::Item d ) { return dc ? tqstrdup( (const char*)d ) : d; }
     void deleteItem( TQPtrCollection::Item d ) { if ( del_item ) delete[] (char*)d; }
     int compareItems( TQPtrCollection::Item s1, TQPtrCollection::Item s2 ) { return qstrcmp((const char*)s1,
 							 (const char*)s2); }
@@ -85,7 +85,7 @@ public:
     ~TQStrIList()			{ clear(); }
 private:
     int	  compareItems( TQPtrCollection::Item s1, TQPtrCollection::Item s2 )
-				{ return qstricmp((const char*)s1,
+				{ return tqstricmp((const char*)s1,
 						    (const char*)s2); }
 };
 

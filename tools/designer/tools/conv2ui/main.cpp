@@ -76,12 +76,12 @@ bool Conv2ui::reinit()
 bool Conv2ui::convert( const TQString & filename, const TQDir & dest )
 {
     if ( !importFiltersManager ) {
-	qWarning( "Conv2ui: no TQPluginManager was found" );
+	tqWarning( "Conv2ui: no TQPluginManager was found" );
 	return FALSE;
     }
 
     if ( !TQFile::exists( absName( filename ) ) ) {
-	qWarning( "Conv2ui: can not find file %s", filename.latin1() );
+	tqWarning( "Conv2ui: can not find file %s", filename.latin1() );
 	return FALSE;
     }
 

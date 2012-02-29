@@ -36,7 +36,7 @@ TQColor findOverlayTransparentColor()
     appVisual = (Visual*)TQPaintDevice::x11AppVisual();
 #endif
 
-    qDebug( "Default Visual ID: 0x%x", (int)XVisualIDFromVisual(appVisual) );
+    tqDebug( "Default Visual ID: 0x%x", (int)XVisualIDFromVisual(appVisual) );
 
     typedef struct OverlayProp {
 	long  visual;
@@ -80,11 +80,11 @@ TQColor findOverlayTransparentColor()
 	    return TQColor( tqRgb( 1, 2, 3 ), overlayProp[i].value );
     }
 
-    qWarning( "Default visual is not in overlay plane" );
+    tqWarning( "Default visual is not in overlay plane" );
     return invalidColor;
 
 #else // defined(Q_WS_X11)
-    qWarning( "Wrong window system - Only X11 has overlay support." );
+    tqWarning( "Wrong window system - Only X11 has overlay support." );
     return invalidColor;
 #endif
 }
@@ -96,13 +96,13 @@ int main( int argc, char **argv )
     TQApplication a( argc, argv );
 
     if ( !TQGLFormat::hasOpenGL() ) {
-	qWarning( "This system has no OpenGL support. Exiting." );
+	tqWarning( "This system has no OpenGL support. Exiting." );
 	return -1;
     }
 
     TQColor transparentColor = findOverlayTransparentColor();
     if ( !transparentColor.isValid() ) {
-	qWarning( "Failed to get transparent color for overlay. Exiting." );
+	tqWarning( "Failed to get transparent color for overlay. Exiting." );
 	return -1;
     }
 

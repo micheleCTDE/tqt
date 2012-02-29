@@ -418,7 +418,7 @@ void TQDialog::hideSpecial()
 int TQDialog::exec()
 {
     if ( in_loop ) {
-	qWarning( "TQDialog::exec: Recursive call detected" );
+	tqWarning( "TQDialog::exec: Recursive call detected" );
 	return -1;
     }
 

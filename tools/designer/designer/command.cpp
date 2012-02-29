@@ -2220,7 +2220,7 @@ void AddMenuCommand::execute()
 void AddMenuCommand::unexecute()
 {
     if ( !item ) {
-	qWarning( "The AddMenuCommand was created without a menu item." );
+	tqWarning( "The AddMenuCommand was created without a menu item." );
 	return;
     }
     item->menu()->hide();

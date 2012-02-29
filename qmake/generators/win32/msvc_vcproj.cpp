@@ -395,7 +395,7 @@ void VcprojGenerator::writeSubDirs(TQTextStream &t)
 			    }
 			}
 #ifdef DEBUG_SOLUTION_GEN
-			qDebug( "Deps for %20s: [%s]", newDep->target.latin1(), newDep->dependencies.join(" :: " ).latin1() );
+			tqDebug( "Deps for %20s: [%s]", newDep->target.latin1(), newDep->dependencies.join(" :: " ).latin1() );
 #endif
 			solution_cleanup.append(newDep);
   			solution_depends.insert(newDep->target, newDep);
@@ -1533,9 +1533,9 @@ void VcprojGenerator::processPrlVariable(const TQString &var, const TQStringList
 void VcprojGenerator::outputVariables()
 {
 #if 0
-    qDebug( "Generator: MSVC.NET: List of current variables:" );
+    tqDebug( "Generator: MSVC.NET: List of current variables:" );
     for ( TQMap<TQString, TQStringList>::ConstIterator it = project->variables().begin(); it != project->variables().end(); ++it) {
-	qDebug( "Generator: MSVC.NET: %s => %s", it.key().latin1(), it.data().join(" | ").latin1() );
+	tqDebug( "Generator: MSVC.NET: %s => %s", it.key().latin1(), it.data().join(" | ").latin1() );
     }
 #endif
 }

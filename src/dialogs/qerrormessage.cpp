@@ -95,7 +95,7 @@ message() slot, or connect signals to it.
 
 \i For developers. In this context the static qtHandler() installs
 a message handler using qInstallMsgHandler() and creates a TQErrorMessage
-that displays qDebug(), qWarning() and qFatal() messages.
+that displays tqDebug(), tqWarning() and tqFatal() messages.
 \endlist
 
 In both cases TQErrorMessage will queue pending messages, and display
@@ -224,7 +224,7 @@ TQErrorMessage * TQErrorMessage::qtHandler()
 {
     if ( !qtMessageHandler ) {
 	qtMessageHandler = new TQErrorMessage( 0, "automatic message handler" );
-	qAddPostRoutine( deleteStaticcTQErrorMessage ); // clean up
+	tqAddPostRoutine( deleteStaticcTQErrorMessage ); // clean up
 #ifndef QT_NO_WIDGET_TOPEXTRA
 	if ( tqApp->mainWidget() )
 	    qtMessageHandler->setCaption( tqApp->mainWidget()->caption() );

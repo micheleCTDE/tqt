@@ -264,7 +264,7 @@ void TQWizard::addPage( TQWidget * page, const TQString & title )
 	return;
     if ( d->page( page ) ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQWizard::addPage(): already added %s/%s to %s/%s",
+	tqWarning( "TQWizard::addPage(): already added %s/%s to %s/%s",
 		  page->className(), page->name(),
 		  className(), name() );
 #endif
@@ -293,7 +293,7 @@ void TQWizard::insertPage( TQWidget * page, const TQString & title, int index )
 	return;
     if ( d->page( page ) ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQWizard::insertPage(): already added %s/%s to %s/%s",
+	tqWarning( "TQWizard::insertPage(): already added %s/%s to %s/%s",
 		  page->className(), page->name(),
 		  className(), name() );
 #endif

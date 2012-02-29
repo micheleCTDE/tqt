@@ -1100,13 +1100,13 @@ const TQBrush &TQPalette::directBrush( ColorGroup gr, TQColorGroup::ColorRole r 
 {
     if ( (uint)gr > (uint)TQPalette::NColorGroups ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQPalette::directBrush: colorGroup(%i) out of range", gr );
+	tqWarning( "TQPalette::directBrush: colorGroup(%i) out of range", gr );
 #endif
 	return data->active.br[TQColorGroup::Foreground];
     }
     if ( (uint)r >= (uint)TQColorGroup::NColorRoles ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQPalette::directBrush: colorRole(%i) out of range", r );
+	tqWarning( "TQPalette::directBrush: colorRole(%i) out of range", r );
 #endif
 	return data->active.br[TQColorGroup::Foreground];
     }
@@ -1124,7 +1124,7 @@ const TQBrush &TQPalette::directBrush( ColorGroup gr, TQColorGroup::ColorRole r 
 	break;
     }
 #if defined(QT_CHECK_RANGE)
-    qWarning( "TQPalette::directBrush: colorGroup(%i) internal error", gr );
+    tqWarning( "TQPalette::directBrush: colorGroup(%i) internal error", gr );
 #endif
     return data->active.br[TQColorGroup::Foreground]; // Satisfy compiler
 }
@@ -1133,13 +1133,13 @@ void TQPalette::directSetBrush( ColorGroup gr, TQColorGroup::ColorRole r, const 
 {
     if ( (uint)gr > (uint)TQPalette::NColorGroups ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQPalette::directBrush: colorGroup(%i) out of range", gr );
+	tqWarning( "TQPalette::directBrush: colorGroup(%i) out of range", gr );
 #endif
 	return;
     }
     if ( (uint)r >= (uint)TQColorGroup::NColorRoles ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQPalette::directBrush: colorRole(%i) out of range", r );
+	tqWarning( "TQPalette::directBrush: colorRole(%i) out of range", r );
 #endif
 	return;
     }
@@ -1155,7 +1155,7 @@ void TQPalette::directSetBrush( ColorGroup gr, TQColorGroup::ColorRole r, const 
 	break;
     default:
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQPalette::directBrush: colorGroup(%i) internal error", gr );
+	tqWarning( "TQPalette::directBrush: colorGroup(%i) internal error", gr );
 #endif
 	break;
     }

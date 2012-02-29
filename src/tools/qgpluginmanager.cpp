@@ -501,12 +501,12 @@ bool TQGPluginManager::addLibrary( TQLibrary* lib )
 		if ( !takeFirst ) {
 		    useful = TRUE;
 		    plugDict.replace( *f, plugin );
-		    qWarning("%s: Discarding feature %s in %s!",
+		    tqWarning("%s: Discarding feature %s in %s!",
 			     (const char*) TQFile::encodeName( plugin->library()),
 			     (*f).latin1(),
 			     (const char*) TQFile::encodeName( old->library() ) );
 		} else {
-		    qWarning("%s: Feature %s already defined in %s!",
+		    tqWarning("%s: Feature %s already defined in %s!",
 			     (const char*) TQFile::encodeName( old->library() ),
 			     (*f).latin1(),
 			     (const char*) TQFile::encodeName( plugin->library() ) );

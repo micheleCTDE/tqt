@@ -77,7 +77,7 @@ bool createConnections()
     // create the default database connection
     TQSqlDatabase *defaultDB = TQSqlDatabase::addDatabase( "TQPSQL7" );
     if ( ! defaultDB ) {
-        qWarning( "Failed to connect to driver" );
+        tqWarning( "Failed to connect to driver" );
         return FALSE;
     }
     defaultDB-&gt;setDatabaseName( "book" );
@@ -85,9 +85,9 @@ bool createConnections()
     defaultDB-&gt;setPassword( "bookpw" );
     defaultDB-&gt;setHostName( "bookhost" );
     if ( ! defaultDB-&gt;open() ) {
-        qWarning( "Failed to open books database: " +
+        tqWarning( "Failed to open books database: " +
                   defaultDB-&gt;lastError().driverText() );
-        qWarning( defaultDB-&gt;lastError().databaseText() );
+        tqWarning( defaultDB-&gt;lastError().databaseText() );
         return FALSE;
     }
 

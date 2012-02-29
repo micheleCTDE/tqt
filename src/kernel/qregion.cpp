@@ -174,7 +174,7 @@ void TQRegion::exec( const TQByteArray &buffer, int ver )
 	}
 #if defined(QT_CHECK_STATE)
 	if ( test_cnt > 0 && id != TQRGN_TRANSLATE )
-	    qWarning( "TQRegion::exec: Internal error" );
+	    tqWarning( "TQRegion::exec: Internal error" );
 	test_cnt++;
 #endif
 	if ( id == TQRGN_SETRECT || id == TQRGN_SETELLIPSE ) {

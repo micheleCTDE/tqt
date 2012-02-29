@@ -146,10 +146,10 @@ TQSocketNotifier::TQSocketNotifier( int socket, Type type, TQObject *parent,
 {
 #if defined(QT_CHECK_RANGE)
     if ( socket < 0 )
-	qWarning( "TQSocketNotifier: Invalid socket specified" );
+	tqWarning( "TQSocketNotifier: Invalid socket specified" );
 #  if defined(Q_OS_UNIX)
     if ( socket >= FD_SETSIZE )
-	qWarning( "TQSocketNotifier: Socket descriptor too large for select()" );
+	tqWarning( "TQSocketNotifier: Socket descriptor too large for select()" );
 #  endif
 #endif
     sockfd = socket;

@@ -297,8 +297,8 @@ example:
     QString s1 = "%1 of %2 files copied. Copying: %3";
     QString s2 = "Kopierer nu %3. Av totalt %2 filer er %1 kopiert.";
 
-    qDebug( s1.arg(5).arg(10).arg("somefile.txt").ascii() );
-    qDebug( s2.arg(5).arg(10).arg("somefile.txt").ascii() );
+    tqDebug( s1.arg(5).arg(10).arg("somefile.txt").ascii() );
+    tqDebug( s2.arg(5).arg(10).arg("somefile.txt").ascii() );
 \endcode
 
 produces the correct output in English and Norwegian:

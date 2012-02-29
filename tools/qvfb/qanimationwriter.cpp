@@ -251,7 +251,7 @@ public:
 TQAnimationWriter::TQAnimationWriter( const TQString& filename, const char* format )
 {
     if ( TQCString(format) != "MNG" ) {
-	qWarning("Format \"%s\" not supported, only MNG", format);
+	tqWarning("Format \"%s\" not supported, only MNG", format);
 	dev = 0;
 	d = 0;
     } else {
@@ -389,7 +389,7 @@ void TQAnimationWriter::appendFrame(const TQImage& frm, const TQPoint& offset)
 		    }
 		}
 	    }
-qDebug("%d,%d  %d,%d",minx,miny,offset.x(),offset.y());
+tqDebug("%d,%d  %d,%d",minx,miny,offset.x(),offset.y());
 	    d->composeImage(diff,TQPoint(minx,miny)+offset);
 	}
 	if ( prev.isNull() || prev.size() == frame.size() && offset == TQPoint(0,0) ) {

@@ -456,7 +456,7 @@ void TQProgressDialog::setBar( TQProgressBar *bar )
 {
     if ( progress() > 0 ) {
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQProgrssDialog::setBar: Cannot set a new progress bar "
+	tqWarning( "TQProgrssDialog::setBar: Cannot set a new progress bar "
 		 "while the old one is active" );
 #endif
     }

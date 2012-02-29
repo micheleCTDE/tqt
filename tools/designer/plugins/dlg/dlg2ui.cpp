@@ -1617,7 +1617,7 @@ TQStringList Dlg2Ui::convertTQtArchitectDlgFile( const TQString& fileName )
 
     outf.setName( outFileName );
     if ( !outf.open(IO_WriteOnly) ) {
-	qWarning( "dlg2ui: Could not open output file '%s'",
+	tqWarning( "dlg2ui: Could not open output file '%s'",
 		  outFileName.latin1() );
 	return TQStringList();
     }

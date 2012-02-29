@@ -555,7 +555,7 @@ Example:
 .br
                 QKeyEvent *k = (QKeyEvent*)ev;
 .br
-                qDebug( "Ate key press %d", k->key() );
+                tqDebug( "Ate key press %d", k->key() );
 .br
                 return TRUE;
 .br
@@ -668,7 +668,7 @@ Here's a \fCKeyPressEater\fR class that eats the key presses of its monitored ob
 .br
             QKeyEvent *k = (QKeyEvent *)e;
 .br
-            qDebug( "Ate key press %d", k->key() );
+            tqDebug( "Ate key press %d", k->key() );
 .br
             return TRUE; // eat event
 .br
@@ -903,7 +903,7 @@ Example:
 .br
     {
 .br
-        qDebug( "timer event, id %d", e->timerId() );
+        tqDebug( "timer event, id %d", e->timerId() );
 .br
     }
 .br
@@ -945,11 +945,11 @@ You can find an object by name (and type) using child(). You can find a set of o
 .PP
 The object name is set by the constructor or by the setName() function. The object name is not very useful in the current version of Qt, but will become increasingly important in the future.
 .PP
-If the object does not have a name, the name() function returns" unnamed", so printf() (used in qDebug()) will not be asked to output a null pointer. If you want a null pointer to be returned for unnamed objects, you can call name( 0 ).
+If the object does not have a name, the name() function returns" unnamed", so printf() (used in tqDebug()) will not be asked to output a null pointer. If you want a null pointer to be returned for unnamed objects, you can call name( 0 ).
 .PP
 .nf
 .br
-        qDebug( "MyClass::setPrecision(): (%s) invalid precision %f",
+        tqDebug( "MyClass::setPrecision(): (%s) invalid precision %f",
 .br
                 name(), newPrecision );
 .br

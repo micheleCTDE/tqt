@@ -813,7 +813,7 @@ void TQMenuData::removeItemAt( int index )
 {
     if ( index < 0 || index >= (int)mitems->count() ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQMenuData::removeItem: Index %d out of range", index );
+	tqWarning( "TQMenuData::removeItem: Index %d out of range", index );
 #endif
 	return;
     }

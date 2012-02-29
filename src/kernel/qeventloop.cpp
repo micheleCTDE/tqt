@@ -101,7 +101,7 @@ TQEventLoop::TQEventLoop( TQObject *parent, const char *name )
 {
 #if defined(QT_CHECK_STATE)
     if ( TQApplication::eventloop )
-	qFatal( "TQEventLoop: there must be only one event loop object. \nConstruct it before TQApplication." );
+	tqFatal( "TQEventLoop: there must be only one event loop object. \nConstruct it before TQApplication." );
     // for now ;)
 #endif // QT_CHECK_STATE
 

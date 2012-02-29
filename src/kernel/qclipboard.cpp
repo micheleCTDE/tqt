@@ -72,7 +72,7 @@
     // Copy text from the clipboard (paste)
     TQString text = cb->text(TQClipboard::Clipboard);
     if ( !text.isNull() )
-	qDebug( "The clipboard contains: " + text );
+	tqDebug( "The clipboard contains: " + text );
 
     // Copy text into the clipboard
     cb->setText( "This text can be pasted by other programs",

@@ -80,7 +80,7 @@
     {
 	for( int count = 0; count < 20; count++ ) {
 	    sleep( 1 );
-	    qDebug( "Ping!" );
+	    tqDebug( "Ping!" );
 	}
     }
 
@@ -166,7 +166,7 @@ TQThread::~TQThread()
     TQMutexLocker locker( d->mutex() );
     if ( d->running && !d->finished ) {
 #ifdef QT_CHECK_STATE
-	qWarning("TQThread object destroyed while thread is still running.");
+	tqWarning("TQThread object destroyed while thread is still running.");
 #endif
 
 	d->orphan = TRUE;

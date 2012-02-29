@@ -307,7 +307,7 @@ int main( int argc, char ** argv )
 	else if ( arg == "-custom" )
 	    custom = TRUE;
 	else if ( arg[0] == '-' ) {
-	    qDebug("Usage: qdir [-any | -dir | -custom] [-preview] [-default f] {-filter f} [caption ...]\n"
+	    tqDebug("Usage: qdir [-any | -dir | -custom] [-preview] [-default f] {-filter f} [caption ...]\n"
 		   "      -any         Get any filename, need not exist.\n"
 		   "      -dir         Return a directory rather than a file.\n"
 		   "      -custom      Opens a customized TQFileDialog with \n"

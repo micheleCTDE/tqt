@@ -1388,7 +1388,7 @@ void TQScrollView::addChild(TQWidget* child, int x, int y)
 {
     if ( !child ) {
 #if defined(QT_CHECK_NULL)
-	qWarning( "TQScrollView::addChild(): Cannot add null child" );
+	tqWarning( "TQScrollView::addChild(): Cannot add null child" );
 #endif
 	return;
     }
@@ -2538,8 +2538,8 @@ bool TQScrollView::focusNextPrevChild( bool next )
     TQWidget *candidate = 0;
     TQWidget *w = next ? f->next() : f->prev();
     TQSVChildRec *r;
-    extern bool qt_tab_all_widgets;
-    uint focus_flag = qt_tab_all_widgets ? TabFocus : StrongFocus;
+    extern bool tqt_tab_all_widgets;
+    uint focus_flag = tqt_tab_all_widgets ? TabFocus : StrongFocus;
 
     // then scan for a possible focus widget candidate
     while( !candidate && w != startingPoint ) {
@@ -2589,7 +2589,7 @@ void TQScrollView::enableClipper(bool y)
     if ( !d->clipped_viewport == !y )
 	return;
     if ( d->children.count() )
-	qFatal("May only call TQScrollView::enableClipper() before adding widgets");
+	tqFatal("May only call TQScrollView::enableClipper() before adding widgets");
     if ( y ) {
 	d->clipped_viewport = new TQClipperWidget(clipper(), "qt_clipped_viewport", d->flags);
 	d->clipped_viewport->setGeometry(-coord_limit/2,-coord_limit/2,

@@ -769,7 +769,7 @@ void TrWindow::newPhraseBook()
 
 void TrWindow::openPhraseBook()
 {
-    TQString phrasebooks( qInstallPathData() );
+    TQString phrasebooks( tqInstallPathData() );
     TQString name = TQFileDialog::getOpenFileName( phrasebooks + "/phrasebooks",
 	tr("TQt phrase books (*.qph)\n"
 	   "All files (*)"),
@@ -852,8 +852,8 @@ void TrWindow::revertSorting()
 
 void TrWindow::manual()
 {
-    TQAssistantClient *ac = new TQAssistantClient( qInstallPathBins(), this );
-    ac->showPage( TQString( qInstallPathDocs() ) + "/html/linguist-manual.html" );
+    TQAssistantClient *ac = new TQAssistantClient( tqInstallPathBins(), this );
+    ac->showPage( TQString( tqInstallPathDocs() ) + "/html/linguist-manual.html" );
 }
 
 void TrWindow::about()

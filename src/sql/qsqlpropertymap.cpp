@@ -221,7 +221,7 @@ TQVariant TQSqlPropertyMap::property( TQWidget * widget )
 
     if ( !mo ) {
 #ifdef QT_CHECK_RANGE
-	qWarning("TQSqlPropertyMap::property: %s does not exist", widget->metaObject()->className() );
+	tqWarning("TQSqlPropertyMap::property: %s does not exist", widget->metaObject()->className() );
 #endif
 	return TQVariant();
     }
@@ -240,7 +240,7 @@ void TQSqlPropertyMap::setProperty( TQWidget * widget, const TQVariant & value )
 	mo = mo->superClass();
     if ( !mo ) {
 #ifdef QT_CHECK_RANGE
-	qWarning("TQSqlPropertyMap::setProperty: %s not handled by TQSqlPropertyMap", widget->metaObject()->className() );
+	tqWarning("TQSqlPropertyMap::setProperty: %s not handled by TQSqlPropertyMap", widget->metaObject()->className() );
 #endif
 	return;
     }

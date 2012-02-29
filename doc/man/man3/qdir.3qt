@@ -233,7 +233,7 @@ See if a directory exists.
 .br
     if ( !d.exists() )
 .br
-        qWarning( "Cannot find the example directory" );
+        tqWarning( "Cannot find the example directory" );
 .br
 .fi
 .PP
@@ -245,7 +245,7 @@ Traversing directories and reading a file.
 .br
     if ( !d.cd("tmp") ) {                       // "/tmp"
 .br
-        qWarning( "Cannot find the \\"/tmp\\" directory" );
+        tqWarning( "Cannot find the \\"/tmp\\" directory" );
 .br
     } else {
 .br
@@ -253,7 +253,7 @@ Traversing directories and reading a file.
 .br
         if ( !f.open(IO_ReadWrite) )
 .br
-            qWarning( "Cannot create the file %s", f.name() );
+            tqWarning( "Cannot create the file %s", f.name() );
 .br
     }
 .br
@@ -615,7 +615,7 @@ Note: If the directory is a symbolic link to the root directory this function re
 .br
     if ( d.isRoot() )
 .br
-        qWarning( "It is a root link" );
+        tqWarning( "It is a root link" );
 .br
 .fi
 .PP
@@ -663,7 +663,7 @@ Example:
 .br
     if ( d1 != d2 )
 .br
-        qDebug( "They differ" );
+        tqDebug( "They differ" );
 .br
 .fi
 .SH "QDir & QDir::operator= ( const QDir & d )"
@@ -689,7 +689,7 @@ Example:
 .br
     if ( d1 == d2 )
 .br
-        qDebug( "They're the same" );
+        tqDebug( "They're the same" );
 .br
 .fi
 .SH "QString QDir::operator[] ( int index ) const"

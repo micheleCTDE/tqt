@@ -732,7 +732,7 @@ void Main::addMesh()
 #ifndef QT_NO_PROGRESSDIALOG
     progress.setProgress( rows );
 #endif
-    // qDebug( "%d nodes, %d edges", nodecount, EdgeItem::count() );
+    // tqDebug( "%d nodes, %d edges", nodecount, EdgeItem::count() );
 }
 
 void Main::addRectangle()

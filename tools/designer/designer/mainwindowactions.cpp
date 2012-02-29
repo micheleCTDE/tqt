@@ -1450,7 +1450,7 @@ void MainWindow::createNewTemplate()
     const char *qtdir = getenv( "QTDIR" );
     if(qtdir)
 	templRoots << qtdir;
-    templRoots << qInstallPathData();
+    templRoots << tqInstallPathData();
     if(qtdir) //try the tools/designer directory last!
 	templRoots << (TQString(qtdir) + "/tools/designer");
     TQFile f;

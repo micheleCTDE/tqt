@@ -286,7 +286,7 @@ int main( int argc, char ** argv )
     }
 
     if( resourceDir.isNull() )
-	resourceDir = qInstallPathTranslations();
+	resourceDir = tqInstallPathTranslations();
 
     TQTranslator translator( 0 );
     translator.load( TQString("assistant_") + TQTextCodec::locale(), resourceDir );

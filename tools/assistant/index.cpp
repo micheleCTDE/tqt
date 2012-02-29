@@ -158,7 +158,7 @@ void Index::parseDocument( const TQString &filename, int docNum )
 {
     TQFile file( filename );
     if ( !file.open( IO_ReadOnly ) ) {
-	qWarning( "can not open file " + filename );
+	tqWarning( "can not open file " + filename );
 	return;
     }
 
@@ -327,7 +327,7 @@ TQString Index::getDocumentTitle( const TQString &fileName )
 {
     TQFile file( fileName );
     if ( !file.open( IO_ReadOnly ) ) {
-	qWarning( "cannot open file " + fileName );
+	tqWarning( "cannot open file " + fileName );
 	return fileName;
     }
     TQTextStream s( &file );
@@ -450,7 +450,7 @@ bool Index::searchForPattern( const TQStringList &patterns, const TQStringList &
 {
     TQFile file( fileName );
     if ( !file.open( IO_ReadOnly ) ) {
-	qWarning( "cannot open file " + fileName );
+	tqWarning( "cannot open file " + fileName );
 	return FALSE;
     }
 

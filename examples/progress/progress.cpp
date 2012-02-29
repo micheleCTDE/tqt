@@ -272,7 +272,7 @@ private:
     {
 	if ( timer_driven ) {
 	    if ( pb ) {
-		qWarning("This cannot happen!");
+		tqWarning("This cannot happen!");
 		return;
 	    }
 	    rects = n;

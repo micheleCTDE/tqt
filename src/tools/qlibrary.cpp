@@ -342,13 +342,13 @@ bool TQLibrary::unload()
 #if !defined(QT_NO_LIBRARY_UNLOAD)
     if ( !d->freeLibrary() ) {
 # if defined(QT_DEBUG_COMPONENT)
-	qWarning( "%s could not be unloaded", (const char*) TQFile::encodeName(library()) );
+	tqWarning( "%s could not be unloaded", (const char*) TQFile::encodeName(library()) );
 # endif
 	return FALSE;
     }
 
 # if defined(QT_DEBUG_COMPONENT) && QT_DEBUG_COMPONENT == 2
-    qWarning( "%s has been unloaded", (const char*) TQFile::encodeName(library()) );
+    tqWarning( "%s has been unloaded", (const char*) TQFile::encodeName(library()) );
 # endif
     d->pHnd = 0;
 #endif

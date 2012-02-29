@@ -118,7 +118,7 @@ static TQStringList getFontList()
 {
     if ( !fontDataBase ) {
 	fontDataBase = new TQFontDatabase;
-	qAddPostRoutine( cleanupFontDatabase );
+	tqAddPostRoutine( cleanupFontDatabase );
     }
     return fontDataBase->families();
 }
@@ -150,7 +150,7 @@ bool PropertyWhatsThis::clicked( const TQString& href )
 {
     if ( !href.isEmpty() ) {
 	TQAssistantClient *ac = MainWindow::self->assistantClient();
-	ac->showPage( TQString( qInstallPathDocs() ) + "/html/" + href );
+	ac->showPage( TQString( tqInstallPathDocs() ) + "/html/" + href );
     }
     return FALSE; // do not hide window
 }

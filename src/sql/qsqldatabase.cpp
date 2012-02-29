@@ -92,7 +92,7 @@ TQPtrDict<TQSqlOpenExtension> *qt_open_extension_dict = 0;
 static TQSingleCleanupHandler< TQPtrDict<TQSqlDriverExtension> > qt_driver_ext_cleanup;
 static TQSingleCleanupHandler< TQPtrDict<TQSqlOpenExtension> > qt_open_ext_cleanup;
 
-Q_EXPORT TQPtrDict<TQSqlDriverExtension> *qSqlDriverExtDict()
+Q_EXPORT TQPtrDict<TQSqlDriverExtension> *tqSqlDriverExtDict()
 {
     if ( !qt_driver_extension_dict ) {
 	qt_driver_extension_dict = new TQPtrDict<TQSqlDriverExtension>;
@@ -101,7 +101,7 @@ Q_EXPORT TQPtrDict<TQSqlDriverExtension> *qSqlDriverExtDict()
     return qt_driver_extension_dict;
 }
 
-Q_EXPORT TQPtrDict<TQSqlOpenExtension> *qSqlOpenExtDict()
+Q_EXPORT TQPtrDict<TQSqlOpenExtension> *tqSqlOpenExtDict()
 {
     if ( !qt_open_extension_dict ) {
 	qt_open_extension_dict = new TQPtrDict<TQSqlOpenExtension>;
@@ -212,7 +212,7 @@ TQSqlDatabaseManager* TQSqlDatabaseManager::instance()
     static TQGuardedPtr<TQSqlDatabaseManager> sqlConnection = 0;
     if ( !sqlConnection ) {
 	if( tqApp == 0 ){
-	    qFatal( "TQSqlDatabaseManager: A TQApplication object has to be "
+	    tqFatal( "TQSqlDatabaseManager: A TQApplication object has to be "
 		    "instantiated in order to use the SQL module." );
 	    return 0;
 	}
@@ -238,7 +238,7 @@ TQSqlDatabase* TQSqlDatabaseManager::database( const TQString& name, bool open )
 	db->open();
 #ifdef QT_CHECK_RANGE
 	if ( !db->isOpen() )
-	    qWarning("TQSqlDatabaseManager::database: unable to open database: %s: %s",
+	    tqWarning("TQSqlDatabaseManager::database: unable to open database: %s: %s",
                     db->lastError().databaseText().latin1(), db->lastError().driverText().latin1() );
 #endif
     }
@@ -690,8 +690,8 @@ void TQSqlDatabase::init( const TQString& type, const TQString& )
 
     if ( !d->driver ) {
 #ifdef QT_CHECK_RANGE
-	qWarning( "TQSqlDatabase: %s driver not loaded", type.latin1() );
-	qWarning( "TQSqlDatabase: available drivers: %s", drivers().join(" ").latin1() );
+	tqWarning( "TQSqlDatabase: %s driver not loaded", type.latin1() );
+	tqWarning( "TQSqlDatabase: available drivers: %s", drivers().join(" ").latin1() );
 #endif
 	d->driver = new TQNullDriver();
 	d->driver->setLastError( TQSqlError( "Driver not loaded", "Driver not loaded" ) );

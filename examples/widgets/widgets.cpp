@@ -714,21 +714,21 @@ void WidgetView::dummy()
 
 void WidgetView::selectionChanged()
 {
-    //qDebug("selectionChanged");
+    //tqDebug("selectionChanged");
 }
 void WidgetView::selectionChanged( TQListViewItem* /*item*/)
 {
-    //qDebug("selectionChanged %p", item );
+    //tqDebug("selectionChanged %p", item );
 }
 
 void WidgetView::clicked( TQListViewItem* /*item*/ )
 {
-    //qDebug("clicked %p", item );
+    //tqDebug("clicked %p", item );
 }
 
 void WidgetView::mySelectionChanged( TQListViewItem* /*item*/ )
 {
-    //qDebug("mySelectionChanged %p", item );
+    //tqDebug("mySelectionChanged %p", item );
 }
 
 void WidgetView::showProperties()
@@ -747,5 +747,5 @@ void WidgetView::showProperties()
 		     p->writable() ? "write" : "only", p->type() );
 	output += tmp;
     }
-    qDebug( output );
+    tqDebug( output );
 }

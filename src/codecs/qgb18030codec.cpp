@@ -161,7 +161,7 @@ TQGb18030Codec::TQGb18030Codec()
 /*! \reimp */
 const char* TQGb18030Codec::name() const
 {
-    //qDebug("TQGb18030Codec::name() = \"GB18030\"");
+    //tqDebug("TQGb18030Codec::name() = \"GB18030\"");
     return "GB18030";
 }
 
@@ -179,7 +179,7 @@ TQCString TQGb18030Codec::fromUnicode(const TQString& uc, int& lenInOut) const
     TQCString rstr(rlen);
     uchar* cursor = (uchar*)rstr.data();
 
-    //qDebug("TQGb18030Codec::fromUnicode(const TQString& uc, int& lenInOut = %d)", lenInOut);
+    //tqDebug("TQGb18030Codec::fromUnicode(const TQString& uc, int& lenInOut = %d)", lenInOut);
     for (int i=0; i<l; i++) {
 	TQChar ch = uc[i];
 	int len;
@@ -231,7 +231,7 @@ TQString TQGb18030Codec::toUnicode(const char* chars, int len) const
     TQString result;
     int clen;
 
-    //qDebug("TQGb18030Codec::toUnicode(const char* chars, int len = %d)", len);
+    //tqDebug("TQGb18030Codec::toUnicode(const char* chars, int len = %d)", len);
     for (int i=0; i<len; ) {
 	uchar ch = chars[i];
 
@@ -274,8 +274,8 @@ int TQGb18030Codec::heuristicNameMatch(const char* hint) const
 {
     int score = 0;
     bool zh = FALSE;
-    //qDebug("TQGb18030Codec::heuristicNameMatch(const char* hint = \"%s\")", hint);
-    if (qstrnicmp(hint, "zh_CN", 5) == 0){
+    //tqDebug("TQGb18030Codec::heuristicNameMatch(const char* hint = \"%s\")", hint);
+    if (tqstrnicmp(hint, "zh_CN", 5) == 0){
 	score += 10;
 	zh = TRUE;
     }
@@ -289,7 +289,7 @@ int TQGb18030Codec::heuristicNameMatch(const char* hint) const
     	p = hint;
     }
     if (p) {
-    	if (qstricmp(p, "GB18030") == 0)
+    	if (tqstricmp(p, "GB18030") == 0)
       	    return score + 14;
     }
     return TQTextCodec::heuristicNameMatch(hint);
@@ -299,7 +299,7 @@ int TQGb18030Codec::heuristicNameMatch(const char* hint) const
 int TQGb18030Codec::heuristicContentMatch(const char* chars, int len) const
 {
     int score = 0;
-    //qDebug("TQGb18030Codec::heuristicContentMatch(const char* chars, int len = %d)", len);
+    //tqDebug("TQGb18030Codec::heuristicContentMatch(const char* chars, int len = %d)", len);
     for (int i=0; i<len; i++) {
 	uchar ch = chars[i];
 	// No nulls allowed.
@@ -351,7 +351,7 @@ public:
     TQString toUnicode(const char* chars, int len)
     {
 	TQString result;
-	//qDebug("TQGb18030Decoder::toUnicode(const char* chars, int len = %d)", len);
+	//tqDebug("TQGb18030Decoder::toUnicode(const char* chars, int len = %d)", len);
 	for (int i=0; i<len; i++) {
 	    uchar ch = chars[i];
 	    switch (nbuf) {
@@ -433,7 +433,7 @@ public:
 /*! \reimp */
 TQTextDecoder* TQGb18030Codec::makeDecoder() const
 {
-    //qDebug("TQGb18030Codec::makeDecoder()");
+    //tqDebug("TQGb18030Codec::makeDecoder()");
     return new TQGb18030Decoder();
 }
 
@@ -480,15 +480,15 @@ int TQGbkCodec::heuristicNameMatch(const char* hint) const
 {
 #if 0
     // these are needed so that the X11 fonts behave correctly.
-    if (qstricmp (hint, "gbk-0") == 0 ||
-	qstricmp (hint, "gb18030.2000-0") == 0)
+    if (tqstricmp (hint, "gbk-0") == 0 ||
+	tqstricmp (hint, "gb18030.2000-0") == 0)
         return 13;
 #endif
 
     int score = 0;
     bool zh = FALSE;
-    //qDebug("TQGbkCodec::heuristicNameMatch(const char* hint = \"%s\")", hint);
-    if (qstrnicmp(hint, "zh_CN", 5) == 0){
+    //tqDebug("TQGbkCodec::heuristicNameMatch(const char* hint = \"%s\")", hint);
+    if (tqstrnicmp(hint, "zh_CN", 5) == 0){
 	score += 10;
 	zh = TRUE;
     }
@@ -502,7 +502,7 @@ int TQGbkCodec::heuristicNameMatch(const char* hint) const
     	p = hint;
     }
     if (p) {
-    	if (qstricmp(p, "GBK") == 0)
+    	if (tqstricmp(p, "GBK") == 0)
       	    return score + 6;
     }
     return TQTextCodec::heuristicNameMatch(hint);
@@ -511,7 +511,7 @@ int TQGbkCodec::heuristicNameMatch(const char* hint) const
 /*! \reimp */
 int TQGbkCodec::heuristicContentMatch(const char* /*chars*/, int /*len*/) const
 {
-    //qDebug("TQGbkCodec::heuristicContentMatch(const char* /*chars*/, int /*len*/)");
+    //tqDebug("TQGbkCodec::heuristicContentMatch(const char* /*chars*/, int /*len*/)");
     return 0;
 }
 
@@ -526,7 +526,7 @@ public:
     {
 	TQString result;
 
-	//qDebug("TQGbkDecoder::toUnicode(const char* chars = \"%s\", int len = %d)", chars, len);
+	//tqDebug("TQGbkDecoder::toUnicode(const char* chars = \"%s\", int len = %d)", chars, len);
 	for (int i=0; i<len; i++) {
 	    uchar ch = chars[i];
 	    switch (nbuf) {
@@ -570,7 +570,7 @@ public:
 /*! \reimp */
 TQTextDecoder* TQGbkCodec::makeDecoder() const
 {
-    //qDebug("TQGbkCodec::makeDecoder()");
+    //tqDebug("TQGbkCodec::makeDecoder()");
     return new TQGbkDecoder();
 }
 
@@ -582,7 +582,7 @@ TQCString TQGbkCodec::fromUnicode(const TQString& uc, int& lenInOut) const
     TQCString rstr(rlen);
     uchar* cursor = (uchar*)rstr.data();
 
-    //qDebug("TQGbkCodec::fromUnicode(const TQString& uc, int& lenInOut = %d)", lenInOut);
+    //tqDebug("TQGbkCodec::fromUnicode(const TQString& uc, int& lenInOut = %d)", lenInOut);
     for (int i=0; i<l; i++) {
 	TQChar ch = uc[i];
 	uchar buf[2];
@@ -610,7 +610,7 @@ TQString TQGbkCodec::toUnicode(const char* chars, int len) const
     TQString result;
     int clen;
 
-    //qDebug("TQGbkCodec::toUnicode(const char* chars, int len = %d)", len);
+    //tqDebug("TQGbkCodec::toUnicode(const char* chars, int len = %d)", len);
     for (int i=0; i<len; ) {
 	uchar ch = chars[i];
 
@@ -681,8 +681,8 @@ int TQGb2312Codec::heuristicNameMatch(const char* hint) const
 {
     int score = 0;
     bool zh = FALSE;
-    //qDebug("TQGb2312Codec::heuristicNameMatch(const char* hint = \"%s\")", hint);
-    if (qstrnicmp(hint, "zh_CN", 5) == 0){
+    //tqDebug("TQGb2312Codec::heuristicNameMatch(const char* hint = \"%s\")", hint);
+    if (tqstrnicmp(hint, "zh_CN", 5) == 0){
 	score += 10;
 	zh = TRUE;
     }
@@ -696,13 +696,13 @@ int TQGb2312Codec::heuristicNameMatch(const char* hint) const
     	p = hint;
     }
     if (p) {
-	if (qstricmp(p, "GB2312") == 0 ||
-	    qstricmp(p, "hp15cn") == 0)
+	if (tqstricmp(p, "GB2312") == 0 ||
+	    tqstricmp(p, "hp15cn") == 0)
 	    return score + 7;
-	else if (qstricmp(p, "eucCN") == 0)
+	else if (tqstricmp(p, "eucCN") == 0)
 	    return score + 4;
 	// there exists ja_JP.EUC, ko_KR.EUC, zh_CN.EUC and zh_TW.EUC
-	else if (qstricmp(p, "euc") == 0 && zh)
+	else if (tqstricmp(p, "euc") == 0 && zh)
 	    return score + 4;
     }
     return TQTextCodec::heuristicNameMatch(hint);
@@ -711,7 +711,7 @@ int TQGb2312Codec::heuristicNameMatch(const char* hint) const
 /*! \reimp */
 int TQGb2312Codec::heuristicContentMatch(const char* /*chars*/, int /*len*/) const
 {
-    //qDebug("TQGb2312Codec::heuristicContentMatch(const char* /*chars*/, int /*len*/)");
+    //tqDebug("TQGb2312Codec::heuristicContentMatch(const char* /*chars*/, int /*len*/)");
     return 0;
 }
 
@@ -725,7 +725,7 @@ public:
     TQString toUnicode(const char* chars, int len)
     {
 	TQString result;
-	//qDebug("TQGb2312Decoder::toUnicode(const char* chars, int len = %d)", len);
+	//tqDebug("TQGb2312Decoder::toUnicode(const char* chars, int len = %d)", len);
 	for (int i=0; i<len; i++) {
 	    uchar ch = chars[i];
 	    switch (nbuf) {
@@ -769,7 +769,7 @@ public:
 /*! \reimp */
 TQTextDecoder* TQGb2312Codec::makeDecoder() const
 {
-    //qDebug("TQGb2312Codec::makeDecoder()");
+    //tqDebug("TQGb2312Codec::makeDecoder()");
     return new TQGb2312Decoder();
 }
 
@@ -781,7 +781,7 @@ TQCString TQGb2312Codec::fromUnicode(const TQString& uc, int& lenInOut) const
     TQCString rstr(rlen);
     uchar* cursor = (uchar*)rstr.data();
 
-    //qDebug("TQGb2312Codec::fromUnicode(const TQString& uc, int& lenInOut = %d) const", lenInOut);
+    //tqDebug("TQGb2312Codec::fromUnicode(const TQString& uc, int& lenInOut = %d) const", lenInOut);
     for (int i=0; i<l; i++) {
 	TQChar ch = uc[i];
 	uchar buf[2];
@@ -810,7 +810,7 @@ TQString TQGb2312Codec::toUnicode(const char* chars, int len) const
     TQString result;
     int clen;
 
-    //qDebug("TQGb2312Codec::toUnicode(const char* chars, int len = %d)", len);
+    //tqDebug("TQGb2312Codec::toUnicode(const char* chars, int len = %d)", len);
     for (int i=0; i<len; ) {
 	uchar ch = chars[i];
 

@@ -367,7 +367,7 @@ void TQPrinter::setOutputToFile( bool enable )
 {
     if ( state != 0 ) {
 #if defined(QT_CHECK_STATE)
-        qWarning( "TQPrinter::setOutputToFile: Cannot do this during printing" );
+        tqWarning( "TQPrinter::setOutputToFile: Cannot do this during printing" );
 #endif
         return;
     }
@@ -400,7 +400,7 @@ void TQPrinter::setOutputFileName( const TQString &fileName )
 {
     if ( state != 0 ) {
 #if defined(QT_CHECK_STATE)
-        qWarning("TQPrinter::setOutputFileName: Cannot do this during printing");
+        tqWarning("TQPrinter::setOutputFileName: Cannot do this during printing");
 #endif
         return;
     }
@@ -457,7 +457,7 @@ void TQPrinter::setDocName( const TQString &name )
 {
     if ( state != 0 ) {
 #if defined(QT_CHECK_STATE)
-        qWarning( "TQPrinter::setDocName: Cannot do this during printing" );
+        tqWarning( "TQPrinter::setDocName: Cannot do this during printing" );
 #endif
         return;
     }
@@ -550,7 +550,7 @@ void TQPrinter::setPageSize( PageSize newPageSize )
 {
     if ( newPageSize > NPageSize ) {
 #if defined(QT_CHECK_STATE)
-        qWarning("TQPrinter::SetPageSize: illegal page size %d", newPageSize );
+        tqWarning("TQPrinter::SetPageSize: illegal page size %d", newPageSize );
 #endif
         return;
     }
@@ -674,7 +674,7 @@ void TQPrinter::setFromTo( int fromPage, int toPage )
 {
     if ( state != 0 ) {
 #if defined(QT_CHECK_STATE)
-        qWarning( "TQPrinter::setFromTo: Cannot do this during printing" );
+        tqWarning( "TQPrinter::setFromTo: Cannot do this during printing" );
 #endif
         return;
     }

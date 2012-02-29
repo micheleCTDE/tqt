@@ -193,7 +193,7 @@ void TQSqlField::setValue( const TQVariant& value )
 	return;
     if ( value.type() != d->type ) {
 	if ( !val.canCast( d->type ) )
-	     qWarning("TQSqlField::setValue: %s cannot cast from %s to %s",
+	     tqWarning("TQSqlField::setValue: %s cannot cast from %s to %s",
 		      nm.local8Bit().data(), value.typeName(), TQVariant::typeToName( d->type ) );
     }
     val = value;

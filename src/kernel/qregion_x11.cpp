@@ -2433,7 +2433,7 @@ static void cleanup_empty_region()
 TQRegion::TQRegion()
 {
     if ( !empty_region ) {			// avoid too many allocs
-	qAddPostRoutine( cleanup_empty_region );
+	tqAddPostRoutine( cleanup_empty_region );
 	empty_region = new TQRegion( TRUE );
 	TQ_CHECK_PTR( empty_region );
     }
@@ -2469,7 +2469,7 @@ TQRegion::TQRegion( const TQRect &r, RegionType t )
 {
     if ( r.isEmpty() ) {
 	if ( !empty_region ) {			// avoid too many allocs
-	    qAddPostRoutine( cleanup_empty_region );
+	    tqAddPostRoutine( cleanup_empty_region );
 	    empty_region = new TQRegion( TRUE );
 	    TQ_CHECK_PTR( empty_region );
 	}
@@ -2516,7 +2516,7 @@ TQRegion::TQRegion( const TQPointArray &a, bool winding )
 				    winding ? WindingRule : EvenOddRule );
     } else {
 	if ( !empty_region ) {
-	    qAddPostRoutine( cleanup_empty_region );
+	    tqAddPostRoutine( cleanup_empty_region );
 	    empty_region = new TQRegion( TRUE );
 	    TQ_CHECK_PTR( empty_region );
 	}
@@ -2551,7 +2551,7 @@ TQRegion::TQRegion( const TQBitmap & bm )
 {
     if ( bm.isNull() ) {
 	if ( !empty_region ) {			// avoid too many allocs
-	    qAddPostRoutine( cleanup_empty_region );
+	    tqAddPostRoutine( cleanup_empty_region );
 	    empty_region = new TQRegion( TRUE );
 	    TQ_CHECK_PTR( empty_region );
 	}

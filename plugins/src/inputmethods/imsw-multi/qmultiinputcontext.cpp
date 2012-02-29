@@ -306,7 +306,7 @@ void TQMultiInputContext::changeInputMethod( TQString key )
 
         currentIMKey = key;
 
-	//qDebug( "TQMultiInputContext::changeInputMethod(): index=%d, slave=%s",
+	//tqDebug( "TQMultiInputContext::changeInputMethod(): index=%d, slave=%s",
 	//	imIndex, (const char *)_slave->identifierName() );
     }
 }

@@ -526,15 +526,15 @@ void TQInputContext::sendIMEventInternal( TQEvent::Type type,
 	return;
 
     if ( type == TQEvent::IMStart ) {
-	qDebug( "sending IMStart with %d chars to %p",
+	tqDebug( "sending IMStart with %d chars to %p",
 		text.length(), receiver );
 	event = new TQIMEvent( type, text, cursorPosition );
     } else if ( type == TQEvent::IMEnd ) {
-	qDebug( "sending IMEnd with %d chars to %p, text=%s",
+	tqDebug( "sending IMEnd with %d chars to %p, text=%s",
 		text.length(), receiver, (const char*)text.local8Bit() );
 	event = new TQIMEvent( type, text, cursorPosition );
     } else if ( type == TQEvent::IMCompose ) {
-	qDebug( "sending IMCompose to %p with %d chars, cpos=%d, sellen=%d, text=%s",
+	tqDebug( "sending IMCompose to %p with %d chars, cpos=%d, sellen=%d, text=%s",
 		receiver, text.length(), cursorPosition, selLength,
 		(const char*)text.local8Bit() );
 	event = new TQIMComposeEvent( type, text, cursorPosition, selLength );

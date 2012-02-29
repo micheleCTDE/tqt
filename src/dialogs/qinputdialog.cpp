@@ -231,7 +231,7 @@ void TQInputDialog::setType( Type t )
 	break;
     default:
 #if defined(QT_CHECK_STATE)
-	qWarning( "TQInputDialog::setType: Invalid type" );
+	tqWarning( "TQInputDialog::setType: Invalid type" );
 #endif
 	break;
     }

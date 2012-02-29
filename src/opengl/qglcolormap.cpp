@@ -173,7 +173,7 @@ void TQGLColormap::setEntry( int idx, TQRgb color )
 
 #if defined(QT_CHECK_RANGE)
     if ( idx < 0 || idx > (int) d->cells.size() ) {
-	qWarning( "TQGLColormap::setRgb: Index out of range." );
+	tqWarning( "TQGLColormap::setRgb: Index out of range." );
 	return;
     }
 #endif

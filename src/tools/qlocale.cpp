@@ -3071,7 +3071,7 @@ static char digitToCLocale(TQChar zero, TQChar d)
             && zero.unicode() + 10 > d.unicode())
         return '0' + d.unicode() - zero.unicode();
 
-    qWarning("TQLocalePrivate::digitToCLocale(): bad digit: row=%d, cell=%d", d.row(), d.cell());
+    tqWarning("TQLocalePrivate::digitToCLocale(): bad digit: row=%d, cell=%d", d.row(), d.cell());
     return TQChar(0);
 }
 
@@ -3246,7 +3246,7 @@ TQString TQLocalePrivate::doubleToString(double d,
 #ifdef QT_QLOCALE_USES_FCVT
 #ifdef QT_THREAD_SUPPORT
         static bool dummy_for_mutex;
-        TQMutex *fcvt_mutex =  qt_global_mutexpool ? qt_global_mutexpool->get( &dummy_for_mutex ) : 0;
+        TQMutex *fcvt_mutex =  tqt_global_mutexpool ? tqt_global_mutexpool->get( &dummy_for_mutex ) : 0;
 # define FCVT_LOCK if (fcvt_mutex) fcvt_mutex->lock()
 # define FCVT_UNLOCK if (fcvt_mutex) fcvt_mutex->unlock()
 #else

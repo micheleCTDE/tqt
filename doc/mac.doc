@@ -177,7 +177,7 @@ do this:
                                                kCFURLPOSIXPathStyle);
         const char *pathPtr = CFStringGetCStringPtr(macPath, 
                                                CFStringGetSystemEncoding());
-        qDebug("Path = %s", pathPtr);
+        tqDebug("Path = %s", pathPtr);
         CFRelease(pluginRef);
         CFRelease(macPath);
 \endcode

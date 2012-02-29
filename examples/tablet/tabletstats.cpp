@@ -89,11 +89,11 @@ void StatsCanvas::tabletEvent( TQTabletEvent *e )
     e->accept();
     switch( e->type() ) {
     case TQEvent::TabletPress:
-	qDebug( "Tablet Press" );
+	tqDebug( "Tablet Press" );
 	mousePressed = TRUE;
 	break;
     case TQEvent::TabletRelease:
-	qDebug( "Tablet Release" );
+	tqDebug( "Tablet Release" );
 	mousePressed = FALSE;
 	clearScreen();
 	break;
@@ -115,7 +115,7 @@ void StatsCanvas::tabletEvent( TQTabletEvent *e )
 
 void StatsCanvas::mouseMoveEvent( TQMouseEvent *e )
 {
-    qDebug( "Mouse Move" );
+    tqDebug( "Mouse Move" );
     // do nothing
     TQWidget::mouseMoveEvent( e );
 }
@@ -123,13 +123,13 @@ void StatsCanvas::mouseMoveEvent( TQMouseEvent *e )
 
 void StatsCanvas::mousePressEvent( TQMouseEvent *e )
 {
-    qDebug( "Mouse Press" );
+    tqDebug( "Mouse Press" );
     TQWidget::mousePressEvent( e );
 }
 
 void StatsCanvas::mouseReleaseEvent( TQMouseEvent *e )
 {
-    qDebug( "Mouse Release" );
+    tqDebug( "Mouse Release" );
     TQWidget::mouseReleaseEvent( e );
 }
 

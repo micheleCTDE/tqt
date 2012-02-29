@@ -193,7 +193,7 @@ processing.
 
 \section1 Checking for more than one condition
 
-Suppose you use Windows and you want to be able to see the qDebug()
+Suppose you use Windows and you want to be able to see the tqDebug()
 statements when you run your application on the command line.  Unless
 you build your application with the console setting, you won't see the
 output.  We can easily put \e console on the CONFIG line so that on

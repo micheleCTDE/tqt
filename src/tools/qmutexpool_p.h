@@ -73,7 +73,7 @@ private:
     bool recurs;
 };
 
-extern Q_EXPORT TQMutexPool *qt_global_mutexpool;
+extern Q_EXPORT TQMutexPool *tqt_global_mutexpool;
 
 #endif // QT_THREAD_SUPPORT
 

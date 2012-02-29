@@ -302,10 +302,10 @@ int TQEucJpCodec::heuristicNameMatch(const char* hint) const
 {
     int score = 0;
     bool ja = FALSE;
-    if (qstrnicmp(hint, "ja_JP", 5) == 0 || qstrnicmp(hint, "japan", 5) == 0) {
+    if (tqstrnicmp(hint, "ja_JP", 5) == 0 || tqstrnicmp(hint, "japan", 5) == 0) {
 	score += 3;
 	ja = TRUE;
-    } else if (qstrnicmp(hint, "ja", 2) == 0) {
+    } else if (tqstrnicmp(hint, "ja", 2) == 0) {
 	score += 2;
 	ja = TRUE;
     }
@@ -320,16 +320,16 @@ int TQEucJpCodec::heuristicNameMatch(const char* hint) const
 	p = hint;
     }
     if (p) {
-	if ((qstricmp(p, "AJEC") == 0) ||
-	    (qstricmp(p, "eucJP") == 0) ||
-	    (qstricmp(p, "ujis") == 0) ||
+	if ((tqstricmp(p, "AJEC") == 0) ||
+	    (tqstricmp(p, "eucJP") == 0) ||
+	    (tqstricmp(p, "ujis") == 0) ||
 	    (simpleHeuristicNameMatch(p, "eucJP") > 0) ||
 	    (simpleHeuristicNameMatch(p, "x-euc-jp") > 0)) {
 	    return score + 4;
 	}
 	// there exists ja_JP.EUC, ko_KR.EUC, zh_CN.EUC and zh_TW.EUC
 	// so "euc" may or may not be Japanese EUC.
-	if (qstricmp(p, "euc") == 0 && ja) {
+	if (tqstricmp(p, "euc") == 0 && ja) {
 	    return score + 4;
 	}
     }

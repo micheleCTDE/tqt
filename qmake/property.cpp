@@ -82,13 +82,13 @@ TQMakeProperty::value(TQString v, bool just_check)
 #ifdef QT_INSTALL_PREFIX
 	return QT_INSTALL_PREFIX;
 #elif defined(HAVE_QCONFIG_CPP)
-	return qInstallPath();
+	return tqInstallPath();
 #endif
     } else if(v == "QT_INSTALL_DATA") {
 #ifdef QT_INSTALL_DATA
 	return QT_INSTALL_DATA;
 #elif defined(HAVE_QCONFIG_CPP)
-	return qInstallPathData();
+	return tqInstallPathData();
 #endif
     } else if(v == "QMAKE_MKSPECS") {
 	return qmake_mkspec_paths().join(Option::target_mode == Option::TARG_WIN_MODE ? ";" : ":");

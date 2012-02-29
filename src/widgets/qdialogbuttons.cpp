@@ -84,7 +84,7 @@ void
 TQDialogButtons::init(Q_UINT32 buttons, Orientation orient)
 {
     if(buttons == All) {
-	qWarning("TQDialogButtons: cannot specify All by itself!");
+	tqWarning("TQDialogButtons: cannot specify All by itself!");
 	buttons = None;
     }
     d = new TQDialogButtonsPrivate;
@@ -173,7 +173,7 @@ void
 TQDialogButtons::setDefaultButton(Button button)
 {
     if(!((int)(d->visible & button) == button)) {
-	qWarning("TQDialogButtons: Button '%d' is not visible (so cannot be default)", button);
+	tqWarning("TQDialogButtons: Button '%d' is not visible (so cannot be default)", button);
 	return;
     }
     if(d->def != button) {

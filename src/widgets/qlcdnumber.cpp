@@ -375,14 +375,14 @@ void TQLCDNumber::setNumDigits( int numDigits )
 {
     if ( numDigits > 99 ) {
 #if defined(QT_CHECK_RANGE)
-        qWarning( "TQLCDNumber::setNumDigits: (%s) Max 99 digits allowed",
+        tqWarning( "TQLCDNumber::setNumDigits: (%s) Max 99 digits allowed",
                  name( "unnamed" ) );
 #endif
         numDigits = 99;
     }
     if (numDigits < 0 ) {
 #if defined(QT_CHECK_RANGE)
-        qWarning( "TQLCDNumber::setNumDigits: (%s) Min 0 digits allowed",
+        tqWarning( "TQLCDNumber::setNumDigits: (%s) Min 0 digits allowed",
                  name( "unnamed" ) );
 #endif
         numDigits = 0;
@@ -976,7 +976,7 @@ void TQLCDNumber::drawSegment( const TQPoint &pos, char segmentNo, TQPainter &p,
             break;
 #if defined(QT_CHECK_RANGE)
         default :
-            qWarning( "TQLCDNumber::drawSegment: (%s) Internal error."
+            tqWarning( "TQLCDNumber::drawSegment: (%s) Internal error."
                      "  Illegal segment id: %d\n",
                      name( "unnamed" ), segmentNo );
 #endif
@@ -1111,7 +1111,7 @@ void TQLCDNumber::drawSegment( const TQPoint &pos, char segmentNo, TQPainter &p,
             break;
 #if defined(QT_CHECK_RANGE)
         default :
-            qWarning( "TQLCDNumber::drawSegment: (%s) Internal error."
+            tqWarning( "TQLCDNumber::drawSegment: (%s) Internal error."
                      "  Illegal segment id: %d\n",
                      name( "unnamed" ), segmentNo );
 #endif

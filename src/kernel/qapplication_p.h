@@ -65,7 +65,7 @@ class TQKeyEvent;
 class TQMouseEvent;
 class TQWheelEvent;
 
-extern Q_EXPORT bool qt_modal_state();
+extern Q_EXPORT bool tqt_modal_state();
 extern Q_EXPORT void qt_enter_modal( TQWidget* );
 extern Q_EXPORT void qt_leave_modal( TQWidget* );
 

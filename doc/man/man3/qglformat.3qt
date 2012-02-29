@@ -184,7 +184,7 @@ After the widget has been created, you can find out which of the requested featu
 .br
         if ( !w->format().hasOverlay() ) {
 .br
-            qFatal( "Cool hardware required" );
+            tqFatal( "Cool hardware required" );
 .br
         }
 .br
@@ -239,11 +239,11 @@ This constructor makes it easy to specify a certain desired format in classes de
 .br
         if ( !format().stencil() )
 .br
-            qWarning( "Could not get stencil buffer; results will be suboptimal" );
+            tqWarning( "Could not get stencil buffer; results will be suboptimal" );
 .br
         if ( !format().alphaChannel() )
 .br
-            qWarning( "Could not get alpha channel; results will be suboptimal" );
+            tqWarning( "Could not get alpha channel; results will be suboptimal" );
 .br
         ...
 .br

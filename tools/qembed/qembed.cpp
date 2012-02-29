@@ -55,7 +55,7 @@ struct EmbedImage {
 int main( int argc, char **argv )
 {
     if ( argc < 2 ) {
-	qWarning( "Usage:\n\t%s [--images] files", argv[0] );
+	tqWarning( "Usage:\n\t%s [--images] files", argv[0] );
 	return 1;
     }
 
@@ -103,19 +103,19 @@ int main( int argc, char **argv )
 	} else {
 	    TQFile f( *it );
 	    if ( !f.open(IO_ReadOnly) ) {
-		qWarning( "Cannot open file %s, ignoring it", (*it).latin1() );
+		tqWarning( "Cannot open file %s, ignoring it", (*it).latin1() );
 		continue;
 	    }
 	    TQByteArray a( f.size() );
 	    if ( f.size() == 0
 		 || f.readBlock(a.data(), f.size()) != (int)f.size() ) {
-		qWarning( "Cannot read file %s, ignoring it", (*it).latin1() );
+		tqWarning( "Cannot read file %s, ignoring it", (*it).latin1() );
 		continue;
 	    }
 	    if ( images ) {
 		TQImage img;
 		if ( !img.loadFromData(a) ) {
-		    qWarning( "Cannot read image from file %s, ignoring it", (*it).latin1() );
+		    tqWarning( "Cannot read image from file %s, ignoring it", (*it).latin1() );
 		    continue;
 		}
 		EmbedImage *e = new EmbedImage;

@@ -307,7 +307,7 @@ void TQPixmapCache::setCacheLimit( int n )
 {
 #ifdef Q_WS_MAC9
     if(n > 256)
-        qWarning("TQPixmapCache::setCacheLimit: Setting cache limits high is harmfull to mac9's health");
+        tqWarning("TQPixmapCache::setCacheLimit: Setting cache limits high is harmfull to mac9's health");
 #endif
     cache_limit = n;
     if ( pm_cache )

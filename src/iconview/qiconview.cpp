@@ -6223,7 +6223,7 @@ void TQIconView::updateItemContainer( TQIconViewItem *item )
 
     if ( !c ) {
 #if defined(QT_CHECK_RANGE)
-	qWarning( "TQIconViewItem::updateItemContainer(): No fitting container found!" );
+	tqWarning( "TQIconViewItem::updateItemContainer(): No fitting container found!" );
 #endif
 	return;
     }

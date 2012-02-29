@@ -2181,7 +2181,7 @@ TQStringList Glade2Ui::convertGladeFile( const TQString& fileName )
 	    outFileName += TQString( ".ui" );
 	    FILE *out = fopen( outFileName.latin1(), "w" );
 	    if ( out == 0 ) {
-		qWarning( "glade2ui: Could not open file '%s'",
+		tqWarning( "glade2ui: Could not open file '%s'",
 			 outFileName.latin1() );
 	    } else {
 		if ( !yyOut.isEmpty() )

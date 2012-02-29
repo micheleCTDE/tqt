@@ -1756,7 +1756,7 @@ void Resource::saveProperty( TQObject *w, const TQString &name, const TQVariant 
 	break;
     }
     default:
-	qWarning( "saving the property %s of type %d not supported yet", name.latin1(), (int)t );
+	tqWarning( "saving the property %s of type %d not supported yet", name.latin1(), (int)t );
     }
 }
 
@@ -1803,7 +1803,7 @@ TQObject *Resource::createObject( const TQDomElement &e, TQWidget *parent, TQLay
     bool isPlugin =
 	WidgetDatabase::isCustomPluginWidget( WidgetDatabase::idFromClassName( parentClassName ) );
     if ( isPlugin )
-	qWarning( "####### loading custom container widgets without page support not implemented!" );
+	tqWarning( "####### loading custom container widgets without page support not implemented!" );
     // ### TODO loading for custom container widgets without pages
 #endif
     if ( !className.isNull() ) {
@@ -2367,9 +2367,9 @@ void Resource::saveImageData( const TQImage &img, TQTextStream &ts, int indent )
     TQByteArray bazip = ba;
     int i = 0;
     if (compress) {
-	bazip = qCompress( ba );
+	bazip = tqCompress( ba );
 	format += ".GZ";
-	// The first 4 bytes in qCompress() are the length of the unzipped
+	// The first 4 bytes in tqCompress() are the length of the unzipped
 	// format. The XPM.GZ format does not use these.
 	i = 4;
     }

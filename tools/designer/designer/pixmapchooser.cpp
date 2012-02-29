@@ -83,7 +83,7 @@ void PixmapView::previewUrl( const TQUrl &u )
 	if ( !pix.isNull() )
 	    setPixmap( pix );
     } else {
-	qWarning( "Previewing remote files not supported." );
+	tqWarning( "Previewing remote files not supported." );
     }
 }
 

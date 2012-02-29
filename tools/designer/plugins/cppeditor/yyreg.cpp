@@ -71,7 +71,7 @@ enum { Tok_Boi, Tok_Ampersand, Tok_Aster, Tok_LeftParen, Tok_RightParen,
 /*
   The following variables store the lexical analyzer state. The best way
   to understand them is to implement a function myGetToken() that calls
-  getToken(), to add some qDebug() statements in there and then to
+  getToken(), to add some tqDebug() statements in there and then to
   #define getToken() myGetToken().
 */
 static TQString *yyIn; // the input stream
@@ -143,7 +143,7 @@ static void stopTokenizer()
 */
 static int getToken()
 {
-    // why "+ 2"? try putting some qDebug()'s and see
+    // why "+ 2"? try putting some tqDebug()'s and see
     yyPos = yyCurPos + 2;
 
     for ( ;; ) {
@@ -177,7 +177,7 @@ static int getToken()
 		  around with the tokenizer state to effectively
 		  ignore the comment. Beware of off-by-one and
 		  off-by-two bugs when you modify this code by adding
-		  qDebug()'s here and there.
+		  tqDebug()'s here and there.
 		*/
 		if ( yyCurPos >= 0 ) {
 		    int lineStart = yyIn->findRev( TQChar('\n'), yyCurPos ) + 1;

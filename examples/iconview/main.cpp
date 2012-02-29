@@ -27,18 +27,18 @@ public:
 
 public slots:
     void dropped( TQDropEvent *mime ) {
-        qDebug( "Dropped Mimesource %p into the view %p", mime, view );
-        qDebug( "  Formats:" );
+        tqDebug( "Dropped Mimesource %p into the view %p", mime, view );
+        tqDebug( "  Formats:" );
         int i = 0;
         const char *str = mime->format( i );
-        qDebug( "    %s", str );
+        tqDebug( "    %s", str );
         while ( str ) {
-            qDebug( "    %s", str );
+            tqDebug( "    %s", str );
             str = mime->format( ++i );
         }
     };
     void moved() {
-        qDebug( "All selected items were moved to another widget" );
+        tqDebug( "All selected items were moved to another widget" );
     }
 
 protected:

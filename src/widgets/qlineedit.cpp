@@ -1587,8 +1587,8 @@ void TQLineEdit::keyPressEvent( TQKeyEvent * e )
 	     e->key() != Key_Delete &&
 	     e->key() != Key_Backspace ) {
 #ifdef Q_WS_X11
-	    extern bool qt_hebrew_keyboard_hack;
-	    if ( qt_hebrew_keyboard_hack ) {
+	    extern bool tqt_hebrew_keyboard_hack;
+	    if ( tqt_hebrew_keyboard_hack ) {
 		// the X11 keyboard layout is broken and does not reverse
 		// braces correctly. This is a hack to get halfway correct
 		// behaviour
