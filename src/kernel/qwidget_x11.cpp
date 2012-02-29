@@ -1917,7 +1917,7 @@ void TQWidget::showWindow()
 
 	if (tqt_x_user_time != CurrentTime) {
 	    XChangeProperty(x11Display(), winId(), qt_net_wm_user_time, XA_CARDINAL,
-			    32, PropModeReplace, (unsigned char *) &qt_x_user_time, 1);
+			    32, PropModeReplace, (unsigned char *) &tqt_x_user_time, 1);
 	}
 
 	if (!topData()->embedded &&
