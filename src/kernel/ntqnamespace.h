@@ -768,6 +768,7 @@ public:
 	DotLine,
 	DashDotLine,
 	DashDotDotLine,
+        FineDotLine,
 	MPenStyle = 0x0f
     };
 

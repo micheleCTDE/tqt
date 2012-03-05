@@ -414,6 +414,8 @@ typedef TQPtrStack<TQWMatrix> TQWMatrixStack;
 
     \value DashDotDotLine  one dash, two dots, one dash, two dots.
 
+    \value FineDotLine  single pixel dots separated by single pixels.
+
     \value MPenStyle mask of the pen styles.
 
     \img pen-styles.png Pen Styles
