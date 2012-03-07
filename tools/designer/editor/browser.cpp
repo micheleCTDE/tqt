@@ -57,7 +57,7 @@ EditorBrowser::~EditorBrowser()
 
 bool EditorBrowser::eventFilter( TQObject *o, TQEvent *e )
 {
-    if ( ::qt_cast<Editor*>(o->parent()) || ::qt_cast<Editor*>(o) ) {
+    if ( ::tqt_cast<Editor*>(o->parent()) || ::tqt_cast<Editor*>(o) ) {
 	TQMouseEvent *me;
 	TQKeyEvent *ke;
 	switch ( e->type() ) {

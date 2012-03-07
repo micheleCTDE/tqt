@@ -2385,7 +2385,7 @@ void TQScrollView::frameChanged()
 {
     // slight ugle-hack - the listview header needs readjusting when
     // changing the frame
-    if (TQListView *lv = ::qt_cast<TQListView *>(this))
+    if (TQListView *lv = ::tqt_cast<TQListView *>(this))
         lv->triggerUpdate();
     TQFrame::frameChanged();
     updateScrollBars();

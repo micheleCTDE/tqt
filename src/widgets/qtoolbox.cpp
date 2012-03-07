@@ -393,7 +393,7 @@ int TQToolBox::insertItem( int index, TQWidget *item, const TQIconSet &iconSet,
 
 void TQToolBox::buttonClicked()
 {
-    TQToolBoxButton *tb = ::qt_cast<TQToolBoxButton*>(sender());
+    TQToolBoxButton *tb = ::tqt_cast<TQToolBoxButton*>(sender());
     TQWidget* item = 0;
     for ( TQToolBoxPrivate::PageList::ConstIterator i = d->pageList.constBegin(); i != d->pageList.constEnd(); ++i )
 	if ( (*i).button == tb ) {

@@ -861,7 +861,7 @@ void TQWidgetFactory::inputItem( const UibStrTable& strings, TQDataStream& in,
 	if ( parent != 0 ) {
 	    if ( parent->inherits("TQComboBox") ||
 		 parent->inherits("TQListBox") ) {
-		TQListBox *listBox = (TQListBox *) parent->qt_cast( "TQListBox" );
+		TQListBox *listBox = (TQListBox *) parent->tqt_cast( "TQListBox" );
 		if ( listBox == 0 )
 		    listBox = ((TQComboBox *) parent)->listBox();
 
@@ -1230,7 +1230,7 @@ TQWidget *TQWidgetFactory::createFromUibFile( TQDataStream& in,
 		    unpackUInt16( in, labelNo );
 		    unpackUInt16( in, buddyNo );
 		    TQLabel *label =
-			(TQLabel *) objects[labelNo]->qt_cast( "TQLabel" );
+			(TQLabel *) objects[labelNo]->tqt_cast( "TQLabel" );
 		    if ( label != 0 )
 			label->setBuddy( (TQWidget *) objects[buddyNo] );
 		} while ( !END_OF_BLOCK() );

@@ -254,8 +254,8 @@ protected:
 				 int, int, int, int, TQt::RasterOp, bool );
 #endif
 #if defined(Q_WS_X11)
-    friend void qt_init_internal( int *, char **, Display *, TQt::HANDLE, TQt::HANDLE );
-    friend void qt_cleanup();
+    friend void tqt_init_internal( int *, char **, Display *, TQt::HANDLE, TQt::HANDLE );
+    friend void tqt_cleanup();
 #endif
 
 private:

@@ -744,7 +744,7 @@ void TQDialog::show()
 	TQWidget *first = fd->next(); // Get first main widget
 	if ( d->mainDef &&
 	     first != d->mainDef &&
-	     ::qt_cast<TQPushButton*>(first) )
+	     ::tqt_cast<TQPushButton*>(first) )
 	    d->mainDef->setFocus();
     }
 
@@ -759,7 +759,7 @@ void TQDialog::show()
 	    TQWidget *candidate = home;
 	    Q_ASSERT( candidate == fw );
 	    do {
-		TQPushButton *pb = ::qt_cast<TQPushButton*>(candidate);
+		TQPushButton *pb = ::tqt_cast<TQPushButton*>(candidate);
 		if ( pb && pb->autoDefault() ) {
 		    pb->setDefault( TRUE );
 		    break;

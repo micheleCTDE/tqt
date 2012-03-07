@@ -105,7 +105,7 @@ extern "C" {
 #endif
 
 static
-void qt_init_source(j_decompress_ptr)
+void tqt_init_source(j_decompress_ptr)
 {
 }
 
@@ -168,7 +168,7 @@ void qt_term_source(j_decompress_ptr)
 
 inline my_jpeg_source_mgr::my_jpeg_source_mgr(TQImageIO* iioptr)
 {
-    jpeg_source_mgr::init_source = qt_init_source;
+    jpeg_source_mgr::init_source = tqt_init_source;
     jpeg_source_mgr::fill_input_buffer = qt_fill_input_buffer;
     jpeg_source_mgr::skip_input_data = qt_skip_input_data;
     jpeg_source_mgr::resync_to_restart = jpeg_resync_to_restart;
@@ -376,7 +376,7 @@ extern "C" {
 #endif
 
 static
-void qt_init_destination(j_compress_ptr)
+void tqt_init_destination(j_compress_ptr)
 {
 }
 
@@ -433,7 +433,7 @@ void qt_term_destination(j_compress_ptr cinfo)
 inline
 my_jpeg_destination_mgr::my_jpeg_destination_mgr(TQImageIO* iioptr)
 {
-    jpeg_destination_mgr::init_destination = qt_init_destination;
+    jpeg_destination_mgr::init_destination = tqt_init_destination;
     jpeg_destination_mgr::empty_output_buffer = qt_empty_output_buffer;
     jpeg_destination_mgr::term_destination = qt_term_destination;
     iio = iioptr;

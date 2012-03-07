@@ -243,7 +243,7 @@ TQTabWidget::TQTabWidget( TQWidget *parent, const char *name, WFlags f )
 
     installEventFilter( this );
 #ifdef Q_OS_MACX
-    if (::qt_cast<TQMacStyle*>(&style()))
+    if (::tqt_cast<TQMacStyle*>(&style()))
         setMargin(10); // According to HIGuidelines at least.
 #endif
 }

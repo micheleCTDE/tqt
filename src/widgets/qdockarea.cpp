@@ -235,7 +235,7 @@ static int point_pos( const TQPoint &p, TQt::Orientation o, bool swap = FALSE )
 
 static void shrink_extend( TQDockWindow *dw, int &dockExtend, int /*spaceLeft*/, TQt::Orientation o )
 {
-    TQToolBar *tb = ::qt_cast<TQToolBar*>(dw);
+    TQToolBar *tb = ::tqt_cast<TQToolBar*>(dw);
     if ( o == TQt::Horizontal ) {
 	int mw = 0;
 	if ( !tb )
@@ -258,7 +258,7 @@ static void place_line( TQValueList<DockData> &lastLine, TQt::Orientation o, int
     TQDockWindow *last = 0;
     TQRect lastRect;
     for ( TQValueList<DockData>::Iterator it = lastLine.begin(); it != lastLine.end(); ++it ) {
-	if ( tbstrut != -1 && ::qt_cast<TQToolBar*>((*it).w) )
+	if ( tbstrut != -1 && ::tqt_cast<TQToolBar*>((*it).w) )
 	    (*it).rect.setHeight( tbstrut );
 	if ( !last ) {
 	    last = (*it).w;
@@ -391,7 +391,7 @@ int TQDockAreaLayout::layoutItems( const TQRect &rect, bool testonly )
 	// do some calculations and add the remember the rect which the docking widget requires for the placing
 	TQRect dwRect(pos, sectionpos, dockExtend, dock_strut( dw, orientation()  ) );
 	lastLine.append( DockData( dw, dwRect ) );
-	if ( ::qt_cast<TQToolBar*>(dw) )
+	if ( ::tqt_cast<TQToolBar*>(dw) )
 	    tbstrut = TQMAX( tbstrut, dock_strut( dw, orientation() ) );
 	linestrut = TQMAX( dock_strut( dw, orientation() ), linestrut );
 	add_size( dockExtend, pos, orientation() );
@@ -926,7 +926,7 @@ void TQDockArea::updateLayout()
 bool TQDockArea::eventFilter( TQObject *o, TQEvent *e )
 {
     if ( e->type() == TQEvent::Close ) {
-	if ( ::qt_cast<TQDockWindow*>(o) ) {
+	if ( ::tqt_cast<TQDockWindow*>(o) ) {
 	    o->removeEventFilter( this );
 	    TQApplication::sendEvent( o, e );
 	    if ( ( (TQCloseEvent*)e )->isAccepted() )
@@ -1087,7 +1087,7 @@ bool TQDockArea::isDockWindowAccepted( TQDockWindow *dw )
     if ( forbiddenWidgets.findRef( dw ) != -1 )
 	return FALSE;
 
-    TQMainWindow *mw = ::qt_cast<TQMainWindow*>(parentWidget());
+    TQMainWindow *mw = ::tqt_cast<TQMainWindow*>(parentWidget());
     if ( !mw )
 	return TRUE;
     if ( !mw->hasDockWindow( dw ) )
@@ -1145,7 +1145,7 @@ int TQDockArea::maxSpace( int hint, TQDockWindow *dw )
 	return dw->height();
     }
     int min = 0;
-    TQToolBar *tb = ::qt_cast<TQToolBar*>(w);
+    TQToolBar *tb = ::tqt_cast<TQToolBar*>(w);
     if ( orientation() == Horizontal ) {
 	w->setFixedExtentWidth( -1 );
 	if ( !tb )

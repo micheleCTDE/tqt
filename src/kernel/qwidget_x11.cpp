@@ -207,7 +207,7 @@ Window qt_XCreateSimpleWindow( const TQWidget *creator,
 void qt_XDestroyWindow( const TQWidget *destroyer,
 			Display *display, Window window );
 
-Q_EXPORT void qt_x11_enforce_cursor( TQWidget * w )
+Q_EXPORT void tqt_x11_enforce_cursor( TQWidget * w )
 {
     if ( w->testWState( TQt::WState_OwnCursor ) ) {
 	TQCursor * oc = TQApplication::overrideCursor();
@@ -225,7 +225,7 @@ Q_EXPORT void qt_x11_enforce_cursor( TQWidget * w )
     }
 }
 
-Q_EXPORT void qt_wait_for_window_manager( TQWidget* w )
+Q_EXPORT void tqt_wait_for_window_manager( TQWidget* w )
 {
     TQApplication::flushX();
     XEvent ev;
@@ -754,7 +754,7 @@ void TQWidget::create( WId window, bool initializeWindow, bool destroyOldWindow)
     } else if ( topLevel ) {			// set X cursor
 	setWState( WState_OwnCursor );
 	if ( initializeWindow )
-	    qt_x11_enforce_cursor( this );
+	    tqt_x11_enforce_cursor( this );
     }
 
     if ( destroyw )
@@ -800,7 +800,7 @@ void TQWidget::destroy( bool destroyWindow, bool destroySubWindows )
 	if ( isTopLevel() )
 	    qt_deferred_map_take( this );
 	if ( testWFlags(WShowModal) )		// just be sure we leave modal
-	    qt_leave_modal( this );
+	    tqt_leave_modal( this );
 	else if ( testWFlags(WType_Popup) )
 	    tqApp->closePopup( this );
 
@@ -1210,7 +1210,7 @@ void TQWidget::setCursor( const TQCursor &cursor )
 	extra->curs = new TQCursor(cursor);
     }
     setWState( WState_OwnCursor );
-    qt_x11_enforce_cursor( this );
+    tqt_x11_enforce_cursor( this );
     XFlush( x11Display() );
 }
 
@@ -1222,7 +1222,7 @@ void TQWidget::unsetCursor()
     }
     if ( !isTopLevel() )
 	clearWState( WState_OwnCursor );
-    qt_x11_enforce_cursor( this );
+    tqt_x11_enforce_cursor( this );
     XFlush( x11Display() );
 }
 
@@ -1932,7 +1932,7 @@ void TQWidget::showWindow()
 	    && !(qt_net_supports(qt_net_wm_state_max_h)
 		 && qt_net_supports(qt_net_wm_state_max_v))) {
  	    XMapWindow( x11Display(), winId() );
- 	    qt_wait_for_window_manager(this);
+ 	    tqt_wait_for_window_manager(this);
 
  	    // if the wm was not smart enough to adjust our size, do that manually
  	    updateFrameStrut();
@@ -1956,7 +1956,7 @@ void TQWidget::showWindow()
 
 	if (isFullScreen() && !qt_net_supports(qt_net_wm_state_fullscreen)) {
  	    XMapWindow(x11Display(), winId());
- 	    qt_wait_for_window_manager(this);
+ 	    tqt_wait_for_window_manager(this);
 	    return;
 	}
     }

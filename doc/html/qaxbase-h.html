@@ -114,9 +114,9 @@ public:
 					    const TQVariant &amp;v8 = TQVariant() );
 
     virtual TQMetaObject *metaObject() const;
-    virtual bool qt_invoke( int, TQUObject* );
-    virtual bool qt_property( int, int, TQVariant* );
-    virtual bool qt_emit( int, TQUObject* ) = 0;
+    virtual bool tqt_invoke( int, TQUObject* );
+    virtual bool tqt_property( int, int, TQVariant* );
+    virtual bool tqt_emit( int, TQUObject* ) = 0;
     virtual const char *className() const = 0;
     virtual TQObject *qObject() = 0;
 

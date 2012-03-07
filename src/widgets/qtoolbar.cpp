@@ -435,7 +435,7 @@ void TQToolBar::styleChange( TQStyle& )
         TQObject *ob = 0;
 	for ( ob = childs->first(); ob; ob = childs->next() ) {
 	    TQWidget *w = (TQWidget*)ob;
-            if ( ::qt_cast<TQToolButton*>(w) || ::qt_cast<TQToolBarSeparator*>(w) )
+            if ( ::tqt_cast<TQToolButton*>(w) || ::tqt_cast<TQToolBarSeparator*>(w) )
                 w->setStyle( &style() );
         }
     }
@@ -632,7 +632,7 @@ void TQToolBar::createPopup()
 	}
 	TQWidget *w = (TQWidget*)it.current();
 #ifndef QT_NO_COMBOBOX
-	if ( ::qt_cast<TQComboBox*>(w) )
+	if ( ::tqt_cast<TQComboBox*>(w) )
 	    j = 1;
 #endif
 	hide = FALSE;
@@ -646,7 +646,7 @@ void TQToolBar::createPopup()
 	}
 	if ( hide && w->isVisible() ) {
 	    doHide = TRUE;
-	    if ( ::qt_cast<TQToolButton*>(w) ) {
+	    if ( ::tqt_cast<TQToolButton*>(w) ) {
 		TQToolButton *b = (TQToolButton*)w;
 	        TQString s = b->textLabel();
 	        if ( s.isEmpty() )
@@ -659,7 +659,7 @@ void TQToolBar::createPopup()
 		    d->extensionPopup->setItemChecked( id, b->isOn() );
 		if ( !b->isEnabled() )
 		    d->extensionPopup->setItemEnabled( id, FALSE );
-	    } else if ( ::qt_cast<TQButton*>(w) ) {
+	    } else if ( ::tqt_cast<TQButton*>(w) ) {
 		TQButton *b = (TQButton*)w;
 		TQString s = b->text();
 		if ( s.isEmpty() )
@@ -673,7 +673,7 @@ void TQToolBar::createPopup()
 		if ( !b->isEnabled() )
 		    d->extensionPopup->setItemEnabled( id, FALSE );
 #ifndef QT_NO_COMBOBOX
-	    } else if ( ::qt_cast<TQComboBox*>(w) ) {
+	    } else if ( ::tqt_cast<TQComboBox*>(w) ) {
 		TQComboBox *c = (TQComboBox*)w;
 		if ( c->count() != 0 ) {
 #ifndef QT_NO_WIDGET_TOPEXTRA

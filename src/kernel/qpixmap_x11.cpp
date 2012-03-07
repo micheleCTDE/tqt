@@ -112,7 +112,7 @@ static XShmSegmentInfo xshminfo;
 static XImage	      *xshmimg = 0;
 static Pixmap	       xshmpm  = 0;
 
-static void qt_cleanup_mitshm()
+static void tqt_cleanup_mitshm()
 {
     if ( xshmimg == 0 )
 	return;
@@ -137,11 +137,11 @@ static bool qt_create_mitshm_buffer( const TQPaintDevice* dev, int w, int h )
     Visual *vis	 = (Visual*)dev->x11Visual();
 
     if ( xshminit ) {
-	qt_cleanup_mitshm();
+	tqt_cleanup_mitshm();
     } else {
 	if ( !XShmQueryVersion(dpy, &major, &minor, &pixmaps_ok) )
 	    return FALSE;			// MIT Shm not supported
-	tqAddPostRoutine( qt_cleanup_mitshm );
+	tqAddPostRoutine( tqt_cleanup_mitshm );
 	xshminit = TRUE;
     }
 

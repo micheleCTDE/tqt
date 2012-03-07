@@ -154,7 +154,7 @@ void ActionEditor::newAction()
 {
     ActionItem *actionParent = (ActionItem*)listActions->selectedItem();
     if ( actionParent ) {
-	if ( !::qt_cast<TQActionGroup*>(actionParent->actionGroup()) )
+	if ( !::tqt_cast<TQActionGroup*>(actionParent->actionGroup()) )
 	    actionParent = (ActionItem*)actionParent->parent();
     }
 
@@ -190,7 +190,7 @@ void ActionEditor::newActionGroup()
 {
     ActionItem *actionParent = (ActionItem*)listActions->selectedItem();
     if ( actionParent ) {
-	if ( !::qt_cast<TQActionGroup*>(actionParent->actionGroup()) )
+	if ( !::tqt_cast<TQActionGroup*>(actionParent->actionGroup()) )
 	    actionParent = (ActionItem*)actionParent->parent();
     }
 
@@ -230,13 +230,13 @@ void ActionEditor::setFormWindow( FormWindow *fw )
     listActions->clear();
     formWindow = fw;
     if ( !formWindow ||
-	 !::qt_cast<TQMainWindow*>(formWindow->mainContainer()) ) {
+	 !::tqt_cast<TQMainWindow*>(formWindow->mainContainer()) ) {
 	setEnabled( FALSE );
     } else {
 	setEnabled( TRUE );
 	for ( TQAction *a = formWindow->actionList().first(); a; a = formWindow->actionList().next() ) {
 	    ActionItem *i = 0;
-	    if ( ::qt_cast<TQAction*>(a->parent()) )
+	    if ( ::tqt_cast<TQAction*>(a->parent()) )
 		continue;
 	    i = new ActionItem( listActions, a );
 	    i->setText( 0, a->name() );
@@ -246,7 +246,7 @@ void ActionEditor::setFormWindow( FormWindow *fw )
  				 this, SLOT( removeConnections( TQObject * ) ) );
 	    TQObject::connect( a, SIGNAL( destroyed( TQObject * ) ),
 			      this, SLOT( removeConnections( TQObject* ) ) );
-	    if ( ::qt_cast<TQActionGroup*>(a) ) {
+	    if ( ::tqt_cast<TQActionGroup*>(a) ) {
 		insertChildActions( i );
 	    }
 	}
@@ -265,7 +265,7 @@ void ActionEditor::insertChildActions( ActionItem *i )
     while ( it.current() ) {
 	TQObject *o = it.current();
 	++it;
-	if ( !::qt_cast<TQAction*>(o) )
+	if ( !::tqt_cast<TQAction*>(o) )
 	    continue;
 	TQAction *a = (TQAction*)o;
 	ActionItem *i2 = new ActionItem( (TQListViewItem*)i, a );
@@ -277,7 +277,7 @@ void ActionEditor::insertChildActions( ActionItem *i )
  			     this, SLOT( removeConnections( TQObject * ) ) );
  	TQObject::connect( o, SIGNAL( destroyed( TQObject * ) ),
  			  this, SLOT( removeConnections( TQObject * ) ) );
-	if ( ::qt_cast<TQActionGroup*>(a) )
+	if ( ::tqt_cast<TQActionGroup*>(a) )
 	    insertChildActions( i2 );
     }
 }

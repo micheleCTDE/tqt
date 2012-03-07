@@ -42,7 +42,7 @@ static TQStyle *windowsStyle = 0;
 
 void WidgetAction::addedTo( TQWidget *w, TQWidget *container )
 {
-    if ( ::qt_cast<TQToolButton*>(w) && ::qt_cast<TQScrollView*>(container->parent()->parent()) ) {
+    if ( ::tqt_cast<TQToolButton*>(w) && ::tqt_cast<TQScrollView*>(container->parent()->parent()) ) {
 	if ( !windowsStyle )
 	    windowsStyle = TQStyleFactory::create( "windows" );
 	w->setStyle( windowsStyle );

@@ -97,7 +97,7 @@ TQWidget *ViewManager::currentView() const
 
 void ViewManager::childEvent( TQChildEvent *e )
 {
-    if ( e->type() == TQEvent::ChildInserted && ::qt_cast<Editor*>(e->child()) )
+    if ( e->type() == TQEvent::ChildInserted && ::tqt_cast<Editor*>(e->child()) )
 	addView( (TQWidget*)e->child() );
     TQWidget::childEvent( e );
 }

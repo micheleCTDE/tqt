@@ -5259,7 +5259,7 @@
     <keyword ref="ntqobject.html#tr">tr</keyword>
     <keyword ref="ntqobject.html#trUtf8">trUtf8</keyword>
     <keyword ref="ntqobject.html#~QObject">~QObject</keyword>
-    <keyword ref="ntqobject.html#qt_find_obj_child">qt_find_obj_child</keyword>
+    <keyword ref="ntqobject.html#qt_find_obj_child">tqt_find_obj_child</keyword>
     <section ref="qobject-members.html" title="List of All Member Functions"/>
     <section ref="qobject-h.html" title="Header File"/>
 </section>

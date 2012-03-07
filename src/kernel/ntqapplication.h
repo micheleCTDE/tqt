@@ -342,7 +342,7 @@ private:
     friend void qt_mac_update_os_settings();
     friend bool qt_set_socket_handler( int, int, TQObject *, bool);
     friend void qt_mac_destroy_widget(TQWidget *);
-    friend void qt_init(int *, char **, TQApplication::Type);
+    friend void tqt_init(int *, char **, TQApplication::Type);
 #endif
 
 #if defined(Q_WS_X11)
@@ -352,7 +352,7 @@ private slots:
 
 private:
 #ifdef QT_THREAD_SUPPORT
-    static TQMutex   *qt_mutex;
+    static TQMutex   *tqt_mutex;
 #endif // QT_THREAD_SUPPORT
 
     int		     app_argc;
@@ -431,7 +431,7 @@ private:
     friend class TQEvent;
     friend class TQTranslator;
     friend class TQEventLoop;
-    friend Q_EXPORT void qt_ucm_initialize( TQApplication * );
+    friend Q_EXPORT void tqt_ucm_initialize( TQApplication * );
 #if defined(Q_WS_WIN)
     friend bool qt_sendSpontaneousEvent( TQObject*, TQEvent* );
 #endif

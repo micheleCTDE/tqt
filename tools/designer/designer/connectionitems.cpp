@@ -194,10 +194,10 @@ static void appendChildActions( TQAction *action, TQStringList &lst )
     while ( it.current() ) {
 	TQObject *o = it.current();
 	++it;
-	if ( !::qt_cast<TQAction*>(o) )
+	if ( !::tqt_cast<TQAction*>(o) )
 	    continue;
 	lst << o->name();
-	if ( o->children() && ::qt_cast<TQActionGroup*>(o) )
+	if ( o->children() && ::tqt_cast<TQActionGroup*>(o) )
 	    appendChildActions( (TQAction*)o, lst );
     }
 }
@@ -210,7 +210,7 @@ static TQStringList flatActions( const TQPtrList<TQAction> &l )
     while ( it.current() ) {
 	TQAction *action = it.current();
 	lst << action->name();
-	if ( action->children() && ::qt_cast<TQActionGroup*>(action) )
+	if ( action->children() && ::tqt_cast<TQActionGroup*>(action) )
 	    appendChildActions( action, lst );
 	++it;
     }
@@ -232,9 +232,9 @@ SenderItem::SenderItem( TQTable *table, FormWindow *fw )
 	    continue;
 	}
 	if ( !TQString( it.current()->name() ).startsWith( "qt_dead_widget_" ) &&
-	     !::qt_cast<TQLayoutWidget*>(it.current()) &&
-	     !::qt_cast<Spacer*>(it.current()) &&
-	     !::qt_cast<SizeHandle*>(it.current()) &&
+	     !::tqt_cast<TQLayoutWidget*>(it.current()) &&
+	     !::tqt_cast<Spacer*>(it.current()) &&
+	     !::tqt_cast<SizeHandle*>(it.current()) &&
 	     qstrcmp( it.current()->name(), "central widget" ) != 0 ) {
 	    lst << it.current()->name();
 	}
@@ -289,9 +289,9 @@ ReceiverItem::ReceiverItem( TQTable *table, FormWindow *fw )
 	    continue;
 	}
 	if ( !TQString( it.current()->name() ).startsWith( "qt_dead_widget_" ) &&
-	     !::qt_cast<TQLayoutWidget*>(it.current()) &&
-	     !::qt_cast<Spacer*>(it.current()) &&
-	     !::qt_cast<SizeHandle*>(it.current()) &&
+	     !::tqt_cast<TQLayoutWidget*>(it.current()) &&
+	     !::tqt_cast<Spacer*>(it.current()) &&
+	     !::tqt_cast<SizeHandle*>(it.current()) &&
 	     qstrcmp( it.current()->name(), "central widget" ) != 0 ) {
 	    lst << it.current()->name();
 	}
@@ -353,7 +353,7 @@ void SignalItem::senderChanged( TQObject *sender )
 
     TQStringList lst = TQStringList::fromStrList( sigs );
 
-    if ( ::qt_cast<CustomWidget*>(sender) ) {
+    if ( ::tqt_cast<CustomWidget*>(sender) ) {
 	MetaDataBase::CustomWidget *w = ( (CustomWidget*)sender )->customWidget();
 	for ( TQValueList<TQCString>::Iterator it = w->lstSignals.begin();
 	      it != w->lstSignals.end(); ++it )
@@ -415,7 +415,7 @@ bool SlotItem::ignoreSlot( const char* slot ) const
 {
 #ifndef QT_NO_SQL
     if ( qstrcmp( slot, "update()" ) == 0 &&
-	 ::qt_cast<TQDataBrowser*>(lastReceiver) )
+	 ::tqt_cast<TQDataBrowser*>(lastReceiver) )
 	return FALSE;
 #endif
 
@@ -485,7 +485,7 @@ void SlotItem::updateSlotList()
 	}
     }
 
-    if ( ::qt_cast<CustomWidget*>(lastReceiver) ) {
+    if ( ::tqt_cast<CustomWidget*>(lastReceiver) ) {
 	MetaDataBase::CustomWidget *w = ( (CustomWidget*)lastReceiver )->customWidget();
 	for ( TQValueList<MetaDataBase::Function>::Iterator it = w->lstSlots.begin();
 	      it != w->lstSlots.end(); ++it ) {

@@ -256,12 +256,12 @@ TQObject *HierarchyList::handleObjectClick( TQListViewItem *i )
     if ( o->isWidgetType() ) {
 	TQWidget *w = (TQWidget*)o;
 	if ( !formWindow->widgets()->find( w ) ) {
-	    if ( ::qt_cast<TQWidgetStack*>(w->parent()) ) {
-		if (::qt_cast<TQTabWidget*>(w->parent()->parent()) ) {
+	    if ( ::tqt_cast<TQWidgetStack*>(w->parent()) ) {
+		if (::tqt_cast<TQTabWidget*>(w->parent()->parent()) ) {
 		    ((TQTabWidget*)w->parent()->parent())->showPage( w );
 		    o = (TQWidget*)w->parent()->parent();
 		    formWindow->emitUpdateProperties( formWindow->currentWidget() );
-		} else if ( ::qt_cast<TQWizard*>(w->parent()->parent()) ) {
+		} else if ( ::tqt_cast<TQWizard*>(w->parent()->parent()) ) {
 		    ((TQDesignerWizard*)w->parent()->parent())->
 			setCurrentPage( ( (TQDesignerWizard*)w->parent()->parent() )->pageNum( w ) );
 		    o = (TQWidget*)w->parent()->parent();
@@ -271,15 +271,15 @@ TQObject *HierarchyList::handleObjectClick( TQListViewItem *i )
 		    if ( (TQWidgetStack*)w->parent()->isA( "TQDesignerWidgetStack" ) )
 			( (TQDesignerWidgetStack*)w->parent() )->updateButtons();
 		}
-	    } else if ( ::qt_cast<TQMenuBar*>(w) || ::qt_cast<TQDockWindow*>(w) ) {
+	    } else if ( ::tqt_cast<TQMenuBar*>(w) || ::tqt_cast<TQDockWindow*>(w) ) {
 		formWindow->setActiveObject( w );
-	    } else if ( ::qt_cast<TQPopupMenu*>(w) ) {
+	    } else if ( ::tqt_cast<TQPopupMenu*>(w) ) {
 		return 0; // ### we could try to find our menu bar and change the currentMenu to our index
 	    } else {
 		return 0;
 	    }
 	}
-    } else if ( ::qt_cast<TQAction*>(o) ) {
+    } else if ( ::tqt_cast<TQAction*>(o) ) {
 	MainWindow::self->actioneditor()->setCurrentAction( (TQAction*)o );
 	deselect = TRUE;
     }
@@ -400,7 +400,7 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
     if ( TQString( o->name() ).startsWith( "qt_dead_widget_" ) )
 	return;
     bool fakeMainWindow = FALSE;
-    if ( ::qt_cast<TQMainWindow*>(o) ) {
+    if ( ::tqt_cast<TQMainWindow*>(o) ) {
 	TQObject *cw = ( (TQMainWindow*)o )->centralWidget();
 	if ( cw ) {
 	    o = cw;
@@ -409,7 +409,7 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
     }
     TQListViewItem *item = 0;
     TQString className = WidgetFactory::classNameOf( o );
-    if ( ::qt_cast<TQLayoutWidget*>(o) ) {
+    if ( ::tqt_cast<TQLayoutWidget*>(o) ) {
 	switch ( WidgetFactory::layoutType( (TQWidget*)o ) ) {
 	case WidgetFactory::HBox:
 	    className = "HBox";
@@ -431,16 +431,16 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
 #endif
 
     TQString name = o->name();
-    if ( ::qt_cast<TQWidgetStack*>(o->parent()) ) {
-	if ( ::qt_cast<TQTabWidget*>(o->parent()->parent()) )
+    if ( ::tqt_cast<TQWidgetStack*>(o->parent()) ) {
+	if ( ::tqt_cast<TQTabWidget*>(o->parent()->parent()) )
 	    name = ( (TQTabWidget*)o->parent()->parent() )->tabLabel( (TQWidget*)o );
-	else if ( ::qt_cast<TQWizard*>(o->parent()->parent()) )
+	else if ( ::tqt_cast<TQWizard*>(o->parent()->parent()) )
 	    name = ( (TQWizard*)o->parent()->parent() )->title( (TQWidget*)o );
     }
 
     TQToolBox *tb;
     if ( o->parent() && o->parent()->parent() &&
-	 (tb = ::qt_cast<TQToolBox*>(o->parent()->parent()->parent())) )
+	 (tb = ::tqt_cast<TQToolBox*>(o->parent()->parent()->parent())) )
 	name = tb->itemLabel( tb->indexOf((TQWidget*)o) );
 
     if ( fakeMainWindow ) {
@@ -455,18 +455,18 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
     item->setOpen( TRUE );
     if ( !parent )
 	item->setPixmap( 0, TQPixmap::fromMimeSource( "designer_form.png" ) );
-    else if ( ::qt_cast<TQLayoutWidget*>(o) )
+    else if ( ::tqt_cast<TQLayoutWidget*>(o) )
 	item->setPixmap( 0, TQPixmap::fromMimeSource( "designer_layout.png" ));
     else
 	item->setPixmap( 0, WidgetDatabase::iconSet(
 		    WidgetDatabase::idFromClassName( WidgetFactory::classNameOf( o ) ) ).
 			 pixmap( TQIconSet::Small, TQIconSet::Normal ) );
-    if ( ::qt_cast<TQAction*>(o) )
+    if ( ::tqt_cast<TQAction*>(o) )
 	item->setPixmap( 0, ( (TQAction*)o )->iconSet().pixmap() );
 
     ( (HierarchyItem*)item )->setObject( o );
     const TQObjectList *l = o->children();
-    if ( ::qt_cast<TQDesignerToolBar*>(o) )
+    if ( ::tqt_cast<TQDesignerToolBar*>(o) )
 	l = 0;
     if ( l ) {
 	TQObjectListIt it( *l );
@@ -476,13 +476,13 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
 		 ( (TQWidget*)it.current() )->isHidden() )
 		continue;
 	    if ( !formWindow->widgets()->find( (TQWidget*)it.current() ) ) {
-		if ( ::qt_cast<TQWidgetStack*>(it.current()->parent()) ||
-		     ::qt_cast<TQWidgetStack*>(it.current()) ) {
+		if ( ::tqt_cast<TQWidgetStack*>(it.current()->parent()) ||
+		     ::tqt_cast<TQWidgetStack*>(it.current()) ) {
 		    TQObject *obj = it.current();
-		    TQDesignerTabWidget *tw = ::qt_cast<TQDesignerTabWidget*>(it.current()->parent());
-		    TQDesignerWizard *dw = ::qt_cast<TQDesignerWizard*>(it.current()->parent());
+		    TQDesignerTabWidget *tw = ::tqt_cast<TQDesignerTabWidget*>(it.current()->parent());
+		    TQDesignerWizard *dw = ::tqt_cast<TQDesignerWizard*>(it.current()->parent());
 		    TQWidgetStack *stack = 0;
-		    if ( dw || tw || ::qt_cast<TQWidgetStack*>(obj) )
+		    if ( dw || tw || ::tqt_cast<TQWidgetStack*>(obj) )
 			stack = (TQWidgetStack*)obj;
 		    else
 			stack = (TQWidgetStack*)obj->parent();
@@ -503,8 +503,8 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
 			insertObject( obj, item );
 		    }
 		    delete l2;
-		} else if ( ::qt_cast<TQToolBox*>(it.current()->parent()) ) {
-		    if ( !::qt_cast<TQScrollView*>(it.current()) )
+		} else if ( ::tqt_cast<TQToolBox*>(it.current()->parent()) ) {
+		    if ( !::tqt_cast<TQScrollView*>(it.current()) )
 			continue;
 		    TQToolBox *tb = (TQToolBox*)it.current()->parent();
 		    for ( int i = tb->count() - 1; i >= 0; --i )
@@ -526,9 +526,9 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
 	for ( obj = l->first(); obj; obj = l->next() )
 	    insertObject( obj, item );
 	delete l;
-    } else if ( ::qt_cast<TQDesignerToolBar*>(o) || ::qt_cast<PopupMenuEditor*>(o) ) {
+    } else if ( ::tqt_cast<TQDesignerToolBar*>(o) || ::tqt_cast<PopupMenuEditor*>(o) ) {
 	TQPtrList<TQAction> actions;
-	if ( ::qt_cast<TQDesignerToolBar*>(o) )
+	if ( ::tqt_cast<TQDesignerToolBar*>(o) )
 	    actions = ( (TQDesignerToolBar*)o )->insertedActions();
 	else
 	    ( (PopupMenuEditor*)o )->insertedActions( actions );
@@ -537,31 +537,31 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
 	it.toLast();
 	while ( it.current() ) {
 	    TQAction *a = it.current();
-	    if ( ::qt_cast<TQDesignerAction*>(a) ) {
+	    if ( ::tqt_cast<TQDesignerAction*>(a) ) {
 		TQDesignerAction *da = (TQDesignerAction*)a;
 		if ( da->supportsMenu() )
 		    insertObject( da, item );
 		else
 		    insertObject( da->widget(), item );
-	    } else if ( ::qt_cast<TQDesignerActionGroup*>(a) ) {
+	    } else if ( ::tqt_cast<TQDesignerActionGroup*>(a) ) {
 		insertObject( a, item );
 	    }
 	    --it;
 	}
-    } else if ( ::qt_cast<TQDesignerActionGroup*>(o) && o->children() ) {
+    } else if ( ::tqt_cast<TQDesignerActionGroup*>(o) && o->children() ) {
 	TQObjectList *l = (TQObjectList*)o->children();
 	for ( TQObject *obj = l->last(); obj; obj = l->prev() ) {
-	    if ( ::qt_cast<TQDesignerAction*>(obj) ) {
+	    if ( ::tqt_cast<TQDesignerAction*>(obj) ) {
 		TQDesignerAction *da = (TQDesignerAction*)obj;
 		if ( da->supportsMenu() )
 		    insertObject( da, item );
 		else
 		    insertObject( da->widget(), item );
-	    } else if ( ::qt_cast<TQDesignerActionGroup*>(obj) ) {
+	    } else if ( ::tqt_cast<TQDesignerActionGroup*>(obj) ) {
 		insertObject( obj, item );
 	    }
 	}
-    } else if ( ::qt_cast<MenuBarEditor*>(o) ) {
+    } else if ( ::tqt_cast<MenuBarEditor*>(o) ) {
 	MenuBarEditor *mb = (MenuBarEditor*)o;
 	for ( int i = mb->count() -1; i >= 0; --i ) {
 	    MenuBarEditorItem *md = mb->item( i );
@@ -602,7 +602,7 @@ void HierarchyList::showRMBMenu( TQListViewItem *i, const TQPoint & p )
 
     TQWidget *w = (TQWidget*)o;
     if ( w->isVisibleTo( formWindow ) ) {
-	if ( !::qt_cast<TQTabWidget*>(w) && !::qt_cast<TQWizard*>(w) ) {
+	if ( !::tqt_cast<TQTabWidget*>(w) && !::tqt_cast<TQWizard*>(w) ) {
 	    if ( !normalMenu )
 		normalMenu = formWindow->mainWindow()->setupNormalHierarchyMenu( this );
 	    normalMenu->popup( p );
@@ -623,14 +623,14 @@ void HierarchyList::addTabPage()
     if ( !o || !o->isWidgetType() )
 	return;
     TQWidget *w = (TQWidget*)o;
-    if ( ::qt_cast<TQTabWidget*>(w) ) {
+    if ( ::tqt_cast<TQTabWidget*>(w) ) {
 	TQTabWidget *tw = (TQTabWidget*)w;
 	AddTabPageCommand *cmd = new AddTabPageCommand( tr( "Add Page to %1" ).
 							arg( tw->name() ), formWindow,
 							tw, "Tab" );
 	formWindow->commandHistory()->addCommand( cmd );
 	cmd->execute();
-    } else if ( ::qt_cast<TQWizard*>(w) ) {
+    } else if ( ::tqt_cast<TQWizard*>(w) ) {
 	TQWizard *wiz = (TQWizard*)formWindow->mainContainer();
 	AddWizardPageCommand *cmd = new AddWizardPageCommand( tr( "Add Page to %1" ).
 							      arg( wiz->name() ), formWindow,
@@ -646,7 +646,7 @@ void HierarchyList::removeTabPage()
     if ( !o || !o->isWidgetType() )
 	return;
     TQWidget *w = (TQWidget*)o;
-    if ( ::qt_cast<TQTabWidget*>(w) ) {
+    if ( ::tqt_cast<TQTabWidget*>(w) ) {
 	TQTabWidget *tw = (TQTabWidget*)w;
 	if ( tw->currentPage() ) {
 	    TQDesignerTabWidget *dtw = (TQDesignerTabWidget*)tw;
@@ -657,7 +657,7 @@ void HierarchyList::removeTabPage()
 	    formWindow->commandHistory()->addCommand( cmd );
 	    cmd->execute();
 	}
-    } else if ( ::qt_cast<TQWizard*>(w) ) {
+    } else if ( ::tqt_cast<TQWizard*>(w) ) {
 	TQWizard *wiz = (TQWizard*)formWindow->mainContainer();
 	if ( wiz->currentPage() ) {
 	    TQDesignerWizard *dw = (TQDesignerWizard*)wiz;
@@ -1437,7 +1437,7 @@ void HierarchyView::widgetsRemoved( const TQWidgetList & )
 void HierarchyView::namePropertyChanged( TQWidget *w, const TQVariant & )
 {
     TQWidget *w2 = w;
-    if ( ::qt_cast<TQMainWindow*>(w) )
+    if ( ::tqt_cast<TQMainWindow*>(w) )
 	w2 = ( (TQMainWindow*)w )->centralWidget();
     listview->changeNameOf( w2, w->name() );
 }

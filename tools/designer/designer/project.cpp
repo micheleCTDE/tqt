@@ -1554,8 +1554,8 @@ TQString Project::locationOfObject( TQObject *o )
     if ( MainWindow::self ) {
 	TQWidgetList windows = MainWindow::self->qWorkspace()->windowList();
 	for ( TQWidget *w = windows.first(); w; w = windows.next() ) {
-	    FormWindow *fw = ::qt_cast<FormWindow*>(w);
-	    SourceEditor *se = ::qt_cast<SourceEditor*>(w);
+	    FormWindow *fw = ::tqt_cast<FormWindow*>(w);
+	    SourceEditor *se = ::tqt_cast<SourceEditor*>(w);
 	    if ( fw ) {
 		if ( fw->isFake() )
 		    return objectForFakeForm( fw )->name() + TQString( " [Source]" );
@@ -1572,7 +1572,7 @@ TQString Project::locationOfObject( TQObject *o )
 	}
     }
 
-    if ( ::qt_cast<SourceFile*>(o) ) {
+    if ( ::tqt_cast<SourceFile*>(o) ) {
 	for ( TQPtrListIterator<SourceFile> sources = sourceFiles();
 	      sources.current(); ++sources ) {
 	    SourceFile* f = sources.current();

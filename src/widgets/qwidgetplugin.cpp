@@ -237,7 +237,7 @@ bool TQWidgetPluginPrivate::canUnload() const
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
 TQWidget* TQWidgetPluginPrivate::containerOfWidget( const TQString &key, TQWidget *widget ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	return p->containerOfWidget( key, widget );
     return widget;
@@ -245,7 +245,7 @@ TQWidget* TQWidgetPluginPrivate::containerOfWidget( const TQString &key, TQWidge
 
 int TQWidgetPluginPrivate::count( const TQString &key, TQWidget *container ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	return p->count( key, container );
     return 0;
@@ -253,7 +253,7 @@ int TQWidgetPluginPrivate::count( const TQString &key, TQWidget *container ) con
 
 int TQWidgetPluginPrivate::currentIndex( const TQString &key, TQWidget *container ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	return p->currentIndex( key, container );
     return -1;
@@ -261,7 +261,7 @@ int TQWidgetPluginPrivate::currentIndex( const TQString &key, TQWidget *containe
 
 TQString TQWidgetPluginPrivate::pageLabel( const TQString &key, TQWidget *container, int index ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	return p->pageLabel( key, container, index );
     return TQString::null;
@@ -269,7 +269,7 @@ TQString TQWidgetPluginPrivate::pageLabel( const TQString &key, TQWidget *contai
 
 TQWidget *TQWidgetPluginPrivate::page( const TQString &key, TQWidget *container, int index ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	return p->page( key, container, index );
     return 0;
@@ -277,7 +277,7 @@ TQWidget *TQWidgetPluginPrivate::page( const TQString &key, TQWidget *container,
 
 bool TQWidgetPluginPrivate::isPassiveInteractor( const TQString &key, TQWidget *widget ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	return p->isPassiveInteractor( key, widget );
     return FALSE;
@@ -285,7 +285,7 @@ bool TQWidgetPluginPrivate::isPassiveInteractor( const TQString &key, TQWidget *
 
 bool TQWidgetPluginPrivate::supportsPages( const TQString &key ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	return p->supportsPages( key );
     return 0;
@@ -294,7 +294,7 @@ bool TQWidgetPluginPrivate::supportsPages( const TQString &key ) const
 TQWidget *TQWidgetPluginPrivate::addPage( const TQString &key, TQWidget *container,
 				    const TQString &name, int index ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	return p->addPage( key, container, name, index );
     return 0;
@@ -303,14 +303,14 @@ TQWidget *TQWidgetPluginPrivate::addPage( const TQString &key, TQWidget *contain
 void TQWidgetPluginPrivate::insertPage( const TQString &key, TQWidget *container,
 				       const TQString &name, int index, TQWidget *page ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	p->insertPage( key, container, name, index, page );
 }
 
 void TQWidgetPluginPrivate::removePage( const TQString &key, TQWidget *container, int index ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	p->removePage( key, container, index );
 }
@@ -318,7 +318,7 @@ void TQWidgetPluginPrivate::removePage( const TQString &key, TQWidget *container
 void TQWidgetPluginPrivate::movePage( const TQString &key, TQWidget *container,
 				     int fromIndex, int toIndex ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	p->movePage( key, container, fromIndex, toIndex );
 }
@@ -326,14 +326,14 @@ void TQWidgetPluginPrivate::movePage( const TQString &key, TQWidget *container,
 void TQWidgetPluginPrivate::renamePage( const TQString &key, TQWidget *container,
 				      int index, const TQString &newName ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	p->renamePage( key, container, index, newName );
 }
 
 TQWidgetList TQWidgetPluginPrivate::pages( const TQString &key, TQWidget *container ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	return p->pages( key, container );
     return TQWidgetList();
@@ -342,7 +342,7 @@ TQWidgetList TQWidgetPluginPrivate::pages( const TQString &key, TQWidget *contai
 TQString TQWidgetPluginPrivate::createCode( const TQString &key, const TQString &container,
 					  const TQString &page, const TQString &pageName ) const
 {
-    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->qt_cast( "TQWidgetContainerPlugin" );
+    TQWidgetContainerPlugin *p = (TQWidgetContainerPlugin*)plugin->tqt_cast( "TQWidgetContainerPlugin" );
     if ( p )
 	return p->createCode( key, container, page, pageName );
     return TQString::null;

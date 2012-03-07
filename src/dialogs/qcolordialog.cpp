@@ -327,7 +327,7 @@ void TQWellArray::setSelected( int row, int col )
     if ( row >= 0 )
 	emit selected( row, col );
 
-    if ( isVisible() && ::qt_cast<TQPopupMenu*>(parentWidget()) )
+    if ( isVisible() && ::tqt_cast<TQPopupMenu*>(parentWidget()) )
 	parentWidget()->close();
 }
 

@@ -90,7 +90,7 @@ static void setCursorToAll( const TQCursor &c, TQWidget *start )
     TQObjectList *l = (TQObjectList*)start->children();
     if ( l ) {
 	for ( TQObject *o = l->first(); o; o = l->next() ) {
-	    if ( o->isWidgetType() && !::qt_cast<SizeHandle*>(o) )
+	    if ( o->isWidgetType() && !::tqt_cast<SizeHandle*>(o) )
 		setCursorToAll( c, ( (TQWidget*)o ) );
 	}
     }
@@ -105,7 +105,7 @@ static void restoreCursors( TQWidget *start, FormWindow *fw )
     TQObjectList *l = (TQObjectList*)start->children();
     if ( l ) {
 	for ( TQObject *o = l->first(); o; o = l->next() ) {
-	    if ( o->isWidgetType() && !::qt_cast<SizeHandle*>(o) )
+	    if ( o->isWidgetType() && !::tqt_cast<SizeHandle*>(o) )
 		restoreCursors( ( (TQWidget*)o ), fw );
 	}
     }
@@ -544,7 +544,7 @@ void FormWindow::handleContextMenu( TQContextMenuEvent *e, TQWidget *w )
 		    ( WidgetFactory::layoutType( w->parentWidget()) != WidgetFactory::NoLayout ||
 		      !insertedWidgets.find(w) ) )
 		w = w->parentWidget();
-	    if ( ::qt_cast<TQMainWindow*>(mainContainer()) && ((TQMainWindow*)mainContainer())->centralWidget() == realWidget ) {
+	    if ( ::tqt_cast<TQMainWindow*>(mainContainer()) && ((TQMainWindow*)mainContainer())->centralWidget() == realWidget ) {
 		e->accept();
 		mainwindow->popupFormWindowMenu( e->globalPos(), this );
 	    } else {
@@ -656,7 +656,7 @@ void FormWindow::handleMousePress( TQMouseEvent *e, TQWidget *w )
 	    break;
 	validForBuddy = FALSE;
 	if ( currTool == BUDDY_TOOL ) {
-	    if ( !::qt_cast<TQLabel*>(w) )
+	    if ( !::tqt_cast<TQLabel*>(w) )
 		break;
 	    clearSelection( FALSE );
 	    validForBuddy = TRUE;
@@ -698,7 +698,7 @@ void FormWindow::handleMousePress( TQMouseEvent *e, TQWidget *w )
 		for (;;) {
 		    int id = WidgetDatabase::idFromClassName( WidgetFactory::classNameOf( wid ) );
 		    if ( ( WidgetDatabase::isContainer( id ) || wid == mainContainer() ) &&
-			 !::qt_cast<TQLayoutWidget*>(wid) && !::qt_cast<TQSplitter*>(wid) ) {
+			 !::tqt_cast<TQLayoutWidget*>(wid) && !::tqt_cast<TQSplitter*>(wid) ) {
 			insertParent = WidgetFactory::containerOfWidget( wid ); // found another parent, store it
 			break;
 		    } else {
@@ -865,7 +865,7 @@ void FormWindow::handleMouseMove( TQMouseEvent *e, TQWidget *w )
 	    wid = designerWidget( wid );
 	if ( wid && ( isMainContainer( wid ) || insertedWidgets.find( wid ) ) && wid->isVisibleTo( this ) )
 	    newendWidget = wid;
-	if ( ::qt_cast<TQLayoutWidget*>(newendWidget) || ::qt_cast<Spacer*>(newendWidget) )
+	if ( ::tqt_cast<TQLayoutWidget*>(newendWidget) || ::tqt_cast<Spacer*>(newendWidget) )
 	    newendWidget = (TQWidget*)endWidget;
 	drawRecRect = newendWidget != endWidget;
 	if ( newendWidget &&
@@ -891,7 +891,7 @@ void FormWindow::handleMouseMove( TQMouseEvent *e, TQWidget *w )
 	    newendWidget = wid;
 	else
 	    newendWidget = 0;
-	if ( ::qt_cast<TQLayoutWidget*>(newendWidget) || ::qt_cast<Spacer*>(newendWidget) )
+	if ( ::tqt_cast<TQLayoutWidget*>(newendWidget) || ::tqt_cast<Spacer*>(newendWidget) )
 	    newendWidget = (TQWidget*)endWidget;
 	drawRecRect = newendWidget != endWidget;
 	if ( !newendWidget )
@@ -977,12 +977,12 @@ void FormWindow::handleMouseRelease( TQMouseEvent *e, TQWidget *w )
 		bool emitSelChanged = FALSE;
 		for ( TQMap<TQWidget*, TQPoint>::Iterator it = moving.begin(); it != moving.end(); ++it ) {
 		    TQWidget *i = it.key();
-		    if ( !emitSelChanged && ::qt_cast<TQButton*>(i) ) {
-			if ( ::qt_cast<TQButtonGroup*>(i->parentWidget()) || ::qt_cast<TQButtonGroup*>(wa) )
+		    if ( !emitSelChanged && ::tqt_cast<TQButton*>(i) ) {
+			if ( ::tqt_cast<TQButtonGroup*>(i->parentWidget()) || ::tqt_cast<TQButtonGroup*>(wa) )
 			    emitSelChanged = TRUE;
-			if ( !::qt_cast<TQButtonGroup*>(wa) ) {
+			if ( !::tqt_cast<TQButtonGroup*>(wa) ) {
 			    MetaDataBase::setPropertyChanged( i, "buttonGroupId", FALSE );
-			    if ( ::qt_cast<TQButtonGroup*>(i->parentWidget()) )
+			    if ( ::tqt_cast<TQButtonGroup*>(i->parentWidget()) )
 				( (TQButtonGroup*)i->parentWidget() )->remove( (TQButton*)i );
 			}
 		    }
@@ -1194,7 +1194,7 @@ void FormWindow::selectWidget( TQObject *o, bool select )
 	return;
     }
 
-    if ( ::qt_cast<TQMainWindow*>(mainContainer()) && w == ( (TQMainWindow*)mainContainer() )->centralWidget() ) {
+    if ( ::tqt_cast<TQMainWindow*>(mainContainer()) && w == ( (TQMainWindow*)mainContainer() )->centralWidget() ) {
 	TQObject *opw = propertyWidget;
 	propertyWidget = mainContainer();
 	if ( opw->isWidgetType() )
@@ -1203,7 +1203,7 @@ void FormWindow::selectWidget( TQObject *o, bool select )
 	return;
     }
 
-    if ( ::qt_cast<TQDesignerToolBar*>(o) )
+    if ( ::tqt_cast<TQDesignerToolBar*>(o) )
 	return;
 
     if ( select ) {
@@ -1920,7 +1920,7 @@ void FormWindow::checkAccels()
 		    find_accel( w->property( "title" ).toString(), accels, w );
 		if ( pageTitle )
 		    find_accel( w->property( "pageTitle" ).toString(), accels, w );
-	    } else if ( ::qt_cast<MenuBarEditor*>(o) ) {
+	    } else if ( ::tqt_cast<MenuBarEditor*>(o) ) {
 		((MenuBarEditor *)o)->checkAccels( accels );
 	    }
 	}
@@ -2129,7 +2129,7 @@ void FormWindow::breakLayout( TQWidget *w )
 	    Command *cmd = breakLayoutCommand( w );
 	    if ( cmd )
 		commands.insert( 0, cmd );
-	    if ( !::qt_cast<TQLayoutWidget*>(w) && !::qt_cast<TQSplitter*>(w) )
+	    if ( !::tqt_cast<TQLayoutWidget*>(w) && !::tqt_cast<TQSplitter*>(w) )
 		break;
 	}
 	w = w->parentWidget();
@@ -2392,7 +2392,7 @@ bool FormWindow::unify( TQObject *w, TQString &s, bool changeIt )
 		}
 	    }
 	}
-	if ( ::qt_cast<TQMainWindow*>(mainContainer()) && !found ) {
+	if ( ::tqt_cast<TQMainWindow*>(mainContainer()) && !found ) {
 	    TQObjectList *l = mainContainer()->queryList( "PopupMenuEditor" );
 	    for ( TQObject *o = l->first(); o; o = l->next() ) {
 		if ( o != w &&
@@ -2406,7 +2406,7 @@ bool FormWindow::unify( TQObject *w, TQString &s, bool changeIt )
 	    }
 	    delete l;
 	}
-	if ( ::qt_cast<TQMainWindow*>(mainContainer()) ) {
+	if ( ::tqt_cast<TQMainWindow*>(mainContainer()) ) {
 	    if ( !found ) {
 		TQObjectList *l = mainContainer()->queryList( "TQDockWindow", 0, TRUE );
 		for ( TQObject *o = l->first(); o; o = l->next() ) {
@@ -2530,8 +2530,8 @@ TQWidget *FormWindow::containerAt( const TQPoint &pos, TQWidget *notParentOf )
     }
 
     for ( ; it.current(); ++it ) {
-	if ( ::qt_cast<TQLayoutWidget*>(it.current())
-	  || ::qt_cast<TQSplitter*>(it.current()) )
+	if ( ::tqt_cast<TQLayoutWidget*>(it.current())
+	  || ::tqt_cast<TQSplitter*>(it.current()) )
 	    continue;
 	if ( !it.current()->isVisibleTo( this ) )
 	    continue;
@@ -2688,7 +2688,7 @@ DesignerFormWindow *FormWindow::iFace()
 
 bool FormWindow::isCentralWidget( TQObject *w ) const
 {
-    if ( !::qt_cast<TQMainWindow*>(mainContainer()) )
+    if ( !::tqt_cast<TQMainWindow*>(mainContainer()) )
 	return FALSE;
     return w == ( (TQMainWindow*)mainContainer() )->centralWidget();
 }

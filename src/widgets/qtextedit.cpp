@@ -2503,7 +2503,7 @@ void TQTextEdit::contentsMouseReleaseEvent( TQMouseEvent * e )
 	    TQUrl u( doc->context(), onLink, TRUE );
 	    emitLinkClicked( u.toString( FALSE, FALSE ) );
 	}
-	if (::qt_cast<TQTextBrowser*>(this)) { // change for 4.0
+	if (::tqt_cast<TQTextBrowser*>(this)) { // change for 4.0
 	    TQConnectionList *clist = receivers(
 			"anchorClicked(const TQString&,const TQString&)");
 	    if (!signalsBlocked() && clist) {
@@ -4907,7 +4907,7 @@ bool TQTextEdit::handleReadOnlyKeyEvent( TQKeyEvent *e )
 		emitLinkClicked( u.toString( FALSE, FALSE ) );
 	    }
 	    if (!doc->focusIndicator.name.isEmpty()) {
-		if (::qt_cast<TQTextBrowser*>(this)) { // change for 4.0
+		if (::tqt_cast<TQTextBrowser*>(this)) { // change for 4.0
 		    TQConnectionList *clist = receivers(
 			    "anchorClicked(const TQString&,const TQString&)");
 		    if (!signalsBlocked() && clist) {

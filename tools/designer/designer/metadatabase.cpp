@@ -322,7 +322,7 @@ int MetaDataBase::spacing( TQObject *o )
     if ( !o )
 	return -1;
     setupDataBase();
-    if ( ::qt_cast<TQMainWindow*>(o) )
+    if ( ::tqt_cast<TQMainWindow*>(o) )
 	o = ( (TQMainWindow*)o )->centralWidget();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r || !o->isWidgetType() ) {
@@ -353,9 +353,9 @@ void MetaDataBase::setMargin( TQObject *o, int margin )
     bool isInnerLayout = TRUE;
 
     TQWidget *widget = (TQWidget*)o;
-    if ( widget && !::qt_cast<TQLayoutWidget*>(widget) &&
+    if ( widget && !::tqt_cast<TQLayoutWidget*>(widget) &&
 	( WidgetDatabase::isContainer( WidgetDatabase::idFromClassName( WidgetFactory::classNameOf( widget ) ) ) ||
-	widget && widget->parentWidget() && ::qt_cast<FormWindow*>(widget->parentWidget()) ) )
+	widget && widget->parentWidget() && ::tqt_cast<FormWindow*>(widget->parentWidget()) ) )
 	isInnerLayout = FALSE;
 
 
@@ -379,7 +379,7 @@ int MetaDataBase::margin( TQObject *o )
     if ( !o )
 	return -1;
     setupDataBase();
-    if ( ::qt_cast<TQMainWindow*>(o) )
+    if ( ::tqt_cast<TQMainWindow*>(o) )
 	o = ( (TQMainWindow*)o )->centralWidget();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r || !o->isWidgetType() ) {
@@ -410,7 +410,7 @@ TQString MetaDataBase::resizeMode( TQObject *o )
     if ( !o )
 	return TQString::null;
     setupDataBase();
-    if ( ::qt_cast<TQMainWindow*>(o) )
+    if ( ::tqt_cast<TQMainWindow*>(o) )
 	o = ( (TQMainWindow*)o )->centralWidget();
     MetaDataBaseRecord *r = db->find( (void*)o );
     if ( !r || !o->isWidgetType() ) {
@@ -441,15 +441,15 @@ void MetaDataBase::addConnection( TQObject *o, TQObject *sender, const TQCString
     r->connections.append( conn );
     if ( addCode ) {
 	TQString rec = receiver->name();
-	if ( ::qt_cast<FormWindow*>(o) && receiver == ( (FormWindow*)o )->mainContainer() )
+	if ( ::tqt_cast<FormWindow*>(o) && receiver == ( (FormWindow*)o )->mainContainer() )
 	    rec = "this";
 	TQString sen = sender->name();
-	if ( ::qt_cast<FormWindow*>(o) && sender == ( (FormWindow*)o )->mainContainer() )
+	if ( ::tqt_cast<FormWindow*>(o) && sender == ( (FormWindow*)o )->mainContainer() )
 	    sen = "this";
 	FormFile *ff = 0;
-	if ( ::qt_cast<FormFile*>(o) )
+	if ( ::tqt_cast<FormFile*>(o) )
 	    ff = (FormFile*)o;
-	else if ( ::qt_cast<FormWindow*>(o) )
+	else if ( ::tqt_cast<FormWindow*>(o) )
 	    ff = ( (FormWindow*)o )->formFile();
 	ff->addConnection( sen, signal, rec, slot );
     }
@@ -477,7 +477,7 @@ void MetaDataBase::removeConnection( TQObject *o, TQObject *sender, const TQCStr
 	    break;
 	}
     }
-    if ( ::qt_cast<FormWindow*>(o) ) {
+    if ( ::tqt_cast<FormWindow*>(o) ) {
 	TQString rec = receiver->name();
 	if ( receiver == ( (FormWindow*)o )->mainContainer() )
 	    rec = "this";
@@ -495,7 +495,7 @@ void MetaDataBase::setupConnections( TQObject *o, const TQValueList<LanguageInte
 	return;
     }
 
-    if ( !::qt_cast<FormFile*>(o) )
+    if ( !::tqt_cast<FormFile*>(o) )
 	return;
 
     FormFile *formfile = (FormFile*)o;
@@ -680,14 +680,14 @@ bool MetaDataBase::hasSlot( TQObject *o, const TQCString &slot, bool onlyCustom 
 	if ( slotList.find( slot ) != -1 )
 	    return TRUE;
 
-	if ( ::qt_cast<FormWindow*>(o) ) {
+	if ( ::tqt_cast<FormWindow*>(o) ) {
 	    o = ( (FormWindow*)o )->mainContainer();
 	    slotList = o->metaObject()->slotNames( TRUE );
 	    if ( slotList.find( slot ) != -1 )
 		return TRUE;
 	}
 
-	//if ( ::qt_cast<CustomWidget*>(o) ) {
+	//if ( ::tqt_cast<CustomWidget*>(o) ) {
 	if ( o->inherits( "CustomWidget" ) ) {
 	    MetaDataBase::CustomWidget *w = ( (::CustomWidget*)o )->customWidget();
 	    for ( TQValueList<Function>::Iterator it = w->lstSlots.begin(); it != w->lstSlots.end(); ++it ) {
@@ -910,14 +910,14 @@ bool MetaDataBase::hasFunction( TQObject *o, const TQCString &function, bool onl
 	if ( functionList.find( function ) != -1 )
 	    return TRUE;
 
-	if ( ::qt_cast<FormWindow*>(o) ) {
+	if ( ::tqt_cast<FormWindow*>(o) ) {
 	    o = ( (FormWindow*)o )->mainContainer();
 	    functionList = o->metaObject()->slotNames( TRUE );
 	    if ( functionList.find( function ) != -1 )
 		return TRUE;
 	}
 
-	//if ( ::qt_cast<CustomWidget*>(o) ) {
+	//if ( ::tqt_cast<CustomWidget*>(o) ) {
 	if ( o->inherits( "CustomWidget" ) ) {
 	    MetaDataBase::CustomWidget *w = ( (::CustomWidget*)o )->customWidget();
 	    for ( TQValueList<Function>::Iterator it = w->lstSlots.begin(); it != w->lstSlots.end(); ++it ) {

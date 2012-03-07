@@ -48,18 +48,18 @@ ActionListView::ActionListView( TQWidget *parent, const char *name )
 ActionItem::ActionItem( TQListView *lv, TQAction *ac )
     : TQListViewItem( lv ), a( 0 ), g( 0 )
 {
-    g = ::qt_cast<TQDesignerActionGroup*>(ac);
+    g = ::tqt_cast<TQDesignerActionGroup*>(ac);
     if ( !g )
-	a = ::qt_cast<TQDesignerAction*>(ac);
+	a = ::tqt_cast<TQDesignerAction*>(ac);
     setDragEnabled( TRUE );
 }
 
 ActionItem::ActionItem( TQListViewItem *i, TQAction *ac )
     : TQListViewItem( i ), a( 0 ), g( 0 )
 {
-    g = ::qt_cast<TQDesignerActionGroup*>(ac);
+    g = ::tqt_cast<TQDesignerActionGroup*>(ac);
     if ( !g )
-	a = ::qt_cast<TQDesignerAction*>(ac);
+	a = ::tqt_cast<TQDesignerAction*>(ac);
     setDragEnabled( TRUE );
     moveToEnd();
 }

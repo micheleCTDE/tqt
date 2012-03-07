@@ -959,14 +959,14 @@ See also className(), child(), and queryList().
 .PP
 Set this property's value with setName() and get this property's value with name().
 .SH RELATED FUNCTION DOCUMENTATION
-.SH "void * qt_find_obj_child ( QObject * parent, const char * type, const char * name )"
+.SH "void * tqt_find_obj_child ( QObject * parent, const char * type, const char * name )"
 Returns a pointer to the object named \fIname\fR that inherits \fItype\fR and with a given \fIparent\fR.
 .PP
 Returns 0 if there is no such child.
 .PP
 .nf
 .br
-        QListBox *c = (QListBox *) qt_find_obj_child( myWidget, "QListBox",
+        QListBox *c = (QListBox *) tqt_find_obj_child( myWidget, "QListBox",
 .br
                                                       "my list box" );
 .br

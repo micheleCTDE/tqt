@@ -384,7 +384,7 @@
 	* src/kernel/qapplication_x11.cpp
 	  - (create_im, close_im): Add #ifndef QT_NO_IM_EXTENSIONS
 	  - (create_xim, close_xim): Merge functions for QT_NO_IM_EXTENSIONS
-	  - (qt_init_internal, qt_cleanup): Merge code fragments for
+	  - (tqt_init_internal, tqt_cleanup): Merge code fragments for
 	    QT_NO_IM_EXTENSIONS
 	
 	* plugins/src/inputmethods/inputmethods.pro

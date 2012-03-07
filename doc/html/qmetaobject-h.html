@@ -193,7 +193,7 @@ public:
 		 const TQMetaData * const signal_data, int n_signals,
 		 const TQMetaProperty *const prop_data, int n_props,
 		 const TQMetaEnum *const enum_data, int n_enums,
-		 bool (*qt_static_property)(TQObject*, int, int, TQVariant*),
+		 bool (*tqt_static_property)(TQObject*, int, int, TQVariant*),
 		 const TQClassInfo *const class_info, int n_info );
 #endif
 
@@ -254,7 +254,7 @@ public:
 					const TQMetaData *const, int,
 					const TQMetaProperty *const prop_data, int n_props,
 					const TQMetaEnum *const enum_data, int n_enums,
-					 bool (*qt_static_property)(TQObject*, int, int, TQVariant*),
+					 bool (*tqt_static_property)(TQObject*, int, int, TQVariant*),
 					const TQClassInfo *const  class_info, int n_info );
     TQStrList		enumeratorNames( bool super = FALSE ) const;
     int numEnumerators( bool super = FALSE ) const;
@@ -281,7 +281,7 @@ private:
 #ifndef QT_NO_PROPERTIES
     int propertyoffset;
 public:
-    bool qt_static_property( TQObject* o, int id, int f, TQVariant* v);
+    bool tqt_static_property( TQObject* o, int id, int f, TQVariant* v);
 private:
     friend class TQMetaProperty;
 #endif

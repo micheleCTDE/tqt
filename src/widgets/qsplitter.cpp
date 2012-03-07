@@ -901,7 +901,7 @@ void TQSplitter::recalc( bool update )
 	}
     }
     if ( empty ) {
-	if ( ::qt_cast<TQSplitter*>(parentWidget()) ) {
+	if ( ::tqt_cast<TQSplitter*>(parentWidget()) ) {
 	    // nested splitters; be nice
 	    maxl = maxt = 0;
 	} else {

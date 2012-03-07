@@ -197,7 +197,7 @@ TQPtrList<DesignerFormWindow> DesignerProjectImpl::formList() const
     while ( it.current() ) {
 	TQObject *obj = it.current();
 	++it;
-	TQWidget *par = ::qt_cast<FormWindow*>(obj->parent());
+	TQWidget *par = ::tqt_cast<FormWindow*>(obj->parent());
 	if ( !obj->isWidgetType() || !par )
 	    continue;
 
@@ -964,7 +964,7 @@ void DesignerFormWindowImpl::onModificationChange( TQObject *receiver, const cha
 
 void DesignerFormWindowImpl::addMenu( const TQString &text, const TQString &name )
 {
-    if ( !::qt_cast<TQMainWindow*>(formWindow->mainContainer()) )
+    if ( !::tqt_cast<TQMainWindow*>(formWindow->mainContainer()) )
 	return;
 
     TQMainWindow *mw = (TQMainWindow*)formWindow->mainContainer();
@@ -984,7 +984,7 @@ void DesignerFormWindowImpl::addMenu( const TQString &text, const TQString &name
 
 void DesignerFormWindowImpl::addMenuAction( const TQString &menu, TQAction *a )
 {
-    if ( !::qt_cast<TQMainWindow*>(formWindow->mainContainer()) )
+    if ( !::tqt_cast<TQMainWindow*>(formWindow->mainContainer()) )
 	return;
     TQMainWindow *mw = (TQMainWindow*)formWindow->mainContainer();
     if ( !mw->child( 0, "MenuBarEditor" ) )
@@ -997,7 +997,7 @@ void DesignerFormWindowImpl::addMenuAction( const TQString &menu, TQAction *a )
 
 void DesignerFormWindowImpl::addMenuSeparator( const TQString &menu )
 {
-    if ( !::qt_cast<TQMainWindow*>(formWindow->mainContainer()) )
+    if ( !::tqt_cast<TQMainWindow*>(formWindow->mainContainer()) )
 	return;
     TQMainWindow *mw = (TQMainWindow*)formWindow->mainContainer();
     if ( !mw->child( 0, "MenuBarEditor" ) )
@@ -1011,7 +1011,7 @@ void DesignerFormWindowImpl::addMenuSeparator( const TQString &menu )
 
 void DesignerFormWindowImpl::addToolBar( const TQString &text, const TQString &name )
 {
-    if ( !::qt_cast<TQMainWindow*>(formWindow->mainContainer()) )
+    if ( !::tqt_cast<TQMainWindow*>(formWindow->mainContainer()) )
 	return;
     TQMainWindow *mw = (TQMainWindow*)formWindow->mainContainer();
     TQToolBar *tb = new TQDesignerToolBar( mw );
@@ -1023,7 +1023,7 @@ void DesignerFormWindowImpl::addToolBar( const TQString &text, const TQString &n
 
 void DesignerFormWindowImpl::addToolBarAction( const TQString &tbn, TQAction *a )
 {
-    if ( !::qt_cast<TQMainWindow*>(formWindow->mainContainer()) )
+    if ( !::tqt_cast<TQMainWindow*>(formWindow->mainContainer()) )
 	return;
     TQMainWindow *mw = (TQMainWindow*)formWindow->mainContainer();
     TQDesignerToolBar *tb = (TQDesignerToolBar*)mw->child( tbn, "TQDesignerToolBar" );
@@ -1035,7 +1035,7 @@ void DesignerFormWindowImpl::addToolBarAction( const TQString &tbn, TQAction *a 
 
 void DesignerFormWindowImpl::addToolBarSeparator( const TQString &tbn )
 {
-    if ( !::qt_cast<TQMainWindow*>(formWindow->mainContainer()) )
+    if ( !::tqt_cast<TQMainWindow*>(formWindow->mainContainer()) )
 	return;
     TQMainWindow *mw = (TQMainWindow*)formWindow->mainContainer();
     TQDesignerToolBar *tb = (TQDesignerToolBar*)mw->child( tbn, "TQDesignerToolBar" );

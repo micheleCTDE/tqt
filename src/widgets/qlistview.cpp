@@ -3839,7 +3839,7 @@ bool TQListView::eventFilter( TQObject * o, TQEvent * e )
 	    // nothing
 	    break;
 	}
-    } else if ( ::qt_cast<TQLineEdit*>(o) ) {
+    } else if ( ::tqt_cast<TQLineEdit*>(o) ) {
 	if ( currentItem() && currentItem()->renameBox ) {
 	    if ( e->type() == TQEvent::KeyPress ) {
 		TQKeyEvent *ke = (TQKeyEvent*)e;

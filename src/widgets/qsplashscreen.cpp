@@ -214,8 +214,8 @@ void TQSplashScreen::finish( TQWidget *mainWin )
 {
     if ( mainWin ) {
 #if defined(Q_WS_X11)
-	extern void qt_wait_for_window_manager( TQWidget *mainWin );
-	qt_wait_for_window_manager( mainWin );
+	extern void tqt_wait_for_window_manager( TQWidget *mainWin );
+	tqt_wait_for_window_manager( mainWin );
 #endif
     }
     close();

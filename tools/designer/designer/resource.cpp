@@ -704,13 +704,13 @@ bool Resource::save( TQIODevice* dev )
     ts << "<!DOCTYPE UI><UI version=\"3.3\" stdsetdef=\"1\">" << endl;
     saveMetaInfoBefore( ts, 0 );
     saveObject( formwindow->mainContainer(), 0, ts, 0 );
-    if ( ::qt_cast<TQMainWindow*>(formwindow->mainContainer()) ) {
+    if ( ::tqt_cast<TQMainWindow*>(formwindow->mainContainer()) ) {
 	saveMenuBar( (TQMainWindow*)formwindow->mainContainer(), ts, 0 );
 	saveToolBars( (TQMainWindow*)formwindow->mainContainer(), ts, 0 );
     }
     if ( !MetaDataBase::customWidgets()->isEmpty() && !usedCustomWidgets.isEmpty() )
 	saveCustomWidgets( ts, 0 );
-    if ( ::qt_cast<TQMainWindow*>(formwindow->mainContainer()) )
+    if ( ::tqt_cast<TQMainWindow*>(formwindow->mainContainer()) )
 	saveActions( formwindow->actionList(), ts, 0 );
     if ( !images.isEmpty() )
 	saveImageCollection( ts, 0 );
@@ -880,7 +880,7 @@ void Resource::saveObject( TQObject *obj, TQDesignerGridLayout* grid, TQTextStre
 
     TQDesignerWidgetStack* ws = 0;
 
-    if ( ::qt_cast<TQTabWidget*>(obj) ) {
+    if ( ::tqt_cast<TQTabWidget*>(obj) ) {
 	TQTabWidget* tw = (TQTabWidget*) obj;
 	TQObjectList* tmpl = tw->queryList( "TQWidgetStack" );
 	TQWidgetStack *ws = (TQWidgetStack*)tmpl->first();
@@ -912,7 +912,7 @@ void Resource::saveObject( TQObject *obj, TQDesignerGridLayout* grid, TQTextStre
 	    ts << makeIndent( indent ) << "</widget>" << endl;
 	}
 	delete tmpl;
-    } else if ( (ws = ::qt_cast<TQDesignerWidgetStack*>(obj)) != 0 ) {
+    } else if ( (ws = ::tqt_cast<TQDesignerWidgetStack*>(obj)) != 0 ) {
 	for ( int i = 0; i < ws->count(); ++i ) {
 	    TQWidget *w = ws->page( i );
 	    if ( !w )
@@ -935,7 +935,7 @@ void Resource::saveObject( TQObject *obj, TQDesignerGridLayout* grid, TQTextStre
 	    --indent;
 	    ts << makeIndent( indent ) << "</widget>" << endl;
 	}
-    } else if ( ::qt_cast<TQToolBox*>(obj) ) {
+    } else if ( ::tqt_cast<TQToolBox*>(obj) ) {
 	TQToolBox* tb = (TQToolBox*)obj;
 	for ( int i = 0; i < tb->count(); ++i ) {
 	    TQWidget *w = tb->item( i );
@@ -964,7 +964,7 @@ void Resource::saveObject( TQObject *obj, TQDesignerGridLayout* grid, TQTextStre
 	    --indent;
 	    ts << makeIndent( indent ) << "</widget>" << endl;
 	}
-    } else if ( ::qt_cast<TQWizard*>(obj) ) {
+    } else if ( ::tqt_cast<TQWizard*>(obj) ) {
 	TQWizard* wiz = (TQWizard*)obj;
 	for ( int i = 0; i < wiz->pageCount(); ++i ) {
 	    TQWidget *w = wiz->page( i );
@@ -989,7 +989,7 @@ void Resource::saveObject( TQObject *obj, TQDesignerGridLayout* grid, TQTextStre
 	    --indent;
 	    ts << makeIndent( indent ) << "</widget>" << endl;
 	}
-    } else if ( ::qt_cast<TQMainWindow*>(obj) ) {
+    } else if ( ::tqt_cast<TQMainWindow*>(obj) ) {
 	saveChildrenOf( ( (TQMainWindow*)obj )->centralWidget(), ts, indent );
     } else {
 	bool saved = FALSE;
@@ -1124,9 +1124,9 @@ void Resource::saveObject( TQObject *obj, TQDesignerGridLayout* grid, TQTextStre
 
 void Resource::saveItems( TQObject *obj, TQTextStream &ts, int indent )
 {
-    if ( ::qt_cast<TQListBox*>(obj) || ::qt_cast<TQComboBox*>(obj) ) {
+    if ( ::tqt_cast<TQListBox*>(obj) || ::tqt_cast<TQComboBox*>(obj) ) {
 	TQListBox *lb = 0;
-	if ( ::qt_cast<TQListBox*>(obj) ) {
+	if ( ::tqt_cast<TQListBox*>(obj) ) {
 	    lb = (TQListBox*)obj;
 	} else {
             TQComboBox *cb = (TQComboBox*)obj;
@@ -1165,7 +1165,7 @@ void Resource::saveItems( TQObject *obj, TQTextStream &ts, int indent )
             }
         }
 
-    } else if ( ::qt_cast<TQIconView*>(obj) ) {
+    } else if ( ::tqt_cast<TQIconView*>(obj) ) {
 	TQIconView *iv = (TQIconView*)obj;
 
 	TQIconViewItem *i = iv->firstItem();
@@ -1181,7 +1181,7 @@ void Resource::saveItems( TQObject *obj, TQTextStream &ts, int indent )
 	    indent--;
 	    ts << makeIndent( indent ) << "</item>" << endl;
 	}
-    } else if ( ::qt_cast<TQListView*>(obj) ) {
+    } else if ( ::tqt_cast<TQListView*>(obj) ) {
 	TQListView *lv = (TQListView*)obj;
 	int i;
 	for ( i = 0; i < lv->header()->count(); ++i ) {
@@ -1210,12 +1210,12 @@ void Resource::saveItems( TQObject *obj, TQTextStream &ts, int indent )
 	saveItem( lv->firstChild(), ts, indent - 1 );
     }
 #if !defined (QT_NO_TABLE)
-    else if ( ::qt_cast<TQTable*>(obj) ) {
+    else if ( ::tqt_cast<TQTable*>(obj) ) {
 	TQTable *table = (TQTable*)obj;
 	int i;
 	TQMap<TQString, TQString> columnFields = MetaDataBase::columnFields( table );
 #  ifndef QT_NO_SQL
-	bool isDataTable = ::qt_cast<TQDataTable*>(table);
+	bool isDataTable = ::tqt_cast<TQDataTable*>(table);
 #  else
         bool isDataTable = false;
 #  endif
@@ -1372,7 +1372,7 @@ void Resource::saveChildrenOf( TQObject* obj, TQTextStream &ts, int indent )
     // if the widget has a layout we pretend that all widget's childs are childs of the layout - makes the structure nicer
     TQLayout *layout = 0;
     TQDesignerGridLayout* grid = 0;
-    if ( !::qt_cast<TQSplitter*>(obj) &&
+    if ( !::tqt_cast<TQSplitter*>(obj) &&
 	 WidgetDatabase::isContainer( WidgetDatabase::idFromClassName( WidgetFactory::classNameOf( obj ) ) ) &&
 	 obj->isWidgetType() &&
 	 WidgetFactory::layoutType( (TQWidget*)obj, layout ) != WidgetFactory::NoLayout ) {
@@ -1420,18 +1420,18 @@ void Resource::saveObjectProperties( TQObject *w, TQTextStream &ts, int indent )
     TQStringList changed;
     changed = MetaDataBase::changedProperties( w );
     if ( w->isWidgetType() ) {
-	if ( ::qt_cast<Spacer*>(w) ) {
+	if ( ::tqt_cast<Spacer*>(w) ) {
 	    if ( !changed.contains( "sizeHint" ) )
 		changed << "sizeHint";
 	    if ( !changed.contains( "geometry" ) )
 		changed << "geometry";
  	} else {
-	    TQToolButton *tb = ::qt_cast<TQToolButton*>(w);
+	    TQToolButton *tb = ::tqt_cast<TQToolButton*>(w);
 	    if ( tb && !tb->iconSet().isNull() ) {
 		changed << "iconSet";
 	    }
 	}
-    } else if ( ::qt_cast<TQLayout*>(w) ) {
+    } else if ( ::tqt_cast<TQLayout*>(w) ) {
 	if ( MetaDataBase::spacing( WidgetFactory::containerOfWidget( WidgetFactory::layoutParent( (TQLayout*)w ) ) ) > -1 )
 	    changed << "spacing";
 	if ( MetaDataBase::margin( WidgetFactory::containerOfWidget( WidgetFactory::layoutParent( (TQLayout*)w ) ) ) > -1 )
@@ -1454,7 +1454,7 @@ void Resource::saveObjectProperties( TQObject *w, TQTextStream &ts, int indent )
     bool inLayout = w != formwindow->mainContainer() && !copying && w->isWidgetType() && ( (TQWidget*)w )->parentWidget() &&
 		    WidgetFactory::layoutType( ( (TQWidget*)w )->parentWidget() ) != WidgetFactory::NoLayout;
 
-    TQStrList lst = w->metaObject()->propertyNames( !::qt_cast<Spacer*>(w) );
+    TQStrList lst = w->metaObject()->propertyNames( !::tqt_cast<Spacer*>(w) );
     for ( TQPtrListIterator<char> it( lst ); it.current(); ++it ) {
 	if ( changed.find( TQString::fromLatin1( it.current() ) ) == changed.end() )
 	    continue;
@@ -1465,10 +1465,10 @@ void Resource::saveObjectProperties( TQObject *w, TQTextStream &ts, int indent )
 				 property( w->metaObject()->findProperty( it.current(), TRUE ), TRUE );
 	if ( !p || !p->stored( w ) || ( inLayout && qstrcmp( p->name(), "geometry" ) == 0 ) )
 	    continue;
-	if ( ::qt_cast<TQLabel*>(w) && qstrcmp( p->name(), "pixmap" ) == 0 &&
+	if ( ::tqt_cast<TQLabel*>(w) && qstrcmp( p->name(), "pixmap" ) == 0 &&
 	     ( !( (TQLabel*)w )->pixmap() || ( (TQLabel*)w )->pixmap()->isNull() ) )
 	    continue;
-	if ( ::qt_cast<MenuBarEditor*>(w) &&
+	if ( ::tqt_cast<MenuBarEditor*>(w) &&
 	     ( qstrcmp( p->name(), "itemName" ) == 0 || qstrcmp( p->name(), "itemNumber" ) == 0 ||
 	       qstrcmp( p->name(), "itemText" ) == 0 ) )
 	    continue;
@@ -1482,7 +1482,7 @@ void Resource::saveObjectProperties( TQObject *w, TQTextStream &ts, int indent )
 	    ts << " stdset=\"0\"";
 	ts << ">" << endl;
 	indent++;
-	if ( strcmp( it.current(), "resizeMode" ) == 0 && ::qt_cast<TQLayout*>(w) ) {
+	if ( strcmp( it.current(), "resizeMode" ) == 0 && ::tqt_cast<TQLayout*>(w) ) {
 	    saveProperty( w, it.current(), "", TQVariant::String, ts, indent );
 	} else if ( p->isSetType() ) {
 	    saveSetProperty( w, it.current(), TQVariant::nameToType( p->type() ), ts, indent );
@@ -1572,7 +1572,7 @@ void Resource::saveProperty( TQObject *w, const TQString &name, const TQVariant 
 	ts << makeIndent( indent ) << "<bool>" << mkBool( value.toBool() ) << "</bool>" << endl;
 	break;
     case TQVariant::Int:
-	if ( ::qt_cast<TQLayout*>(w) ) {
+	if ( ::tqt_cast<TQLayout*>(w) ) {
 	    num = -1;
 	    if ( name == "spacing" )
 		num = MetaDataBase::spacing( WidgetFactory::containerOfWidget( WidgetFactory::layoutParent( (TQLayout*)w ) ) );
@@ -1822,7 +1822,7 @@ TQObject *Resource::createObject( const TQDomElement &e, TQWidget *parent, TQLay
 	    mainContainerSet = TRUE;
 	}
 	w = (TQWidget*)obj;
-	if ( ::qt_cast<TQMainWindow*>(w) )
+	if ( ::tqt_cast<TQMainWindow*>(w) )
 	    w = ( (TQMainWindow*)w )->centralWidget();
 	if ( layout ) {
 	    switch ( WidgetFactory::layoutType( layout ) ) {
@@ -1847,20 +1847,20 @@ TQObject *Resource::createObject( const TQDomElement &e, TQWidget *parent, TQLay
 
 	if ( w && formwindow ) {
 	    if ( !parent ||
-		 ( !::qt_cast<TQTabWidget*>(parent) &&
-		   !::qt_cast<TQWidgetStack*>(parent) &&
-		   !::qt_cast<TQToolBox*>(parent) &&
-		   !::qt_cast<TQWizard*>(parent)
+		 ( !::tqt_cast<TQTabWidget*>(parent) &&
+		   !::tqt_cast<TQWidgetStack*>(parent) &&
+		   !::tqt_cast<TQToolBox*>(parent) &&
+		   !::tqt_cast<TQWizard*>(parent)
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
                    && !isPlugin
 #endif
                      ) )
 		formwindow->insertWidget( w, pasting );
 	    else if ( parent &&
-		      ( ::qt_cast<TQTabWidget*>(parent) ||
-			::qt_cast<TQWidgetStack*>(parent) ||
-			::qt_cast<TQToolBox*>(parent) ||
-			::qt_cast<TQWizard*>(parent)
+		      ( ::tqt_cast<TQTabWidget*>(parent) ||
+			::tqt_cast<TQWidgetStack*>(parent) ||
+			::tqt_cast<TQToolBox*>(parent) ||
+			::tqt_cast<TQWizard*>(parent)
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
                         || isPlugin
 #endif
@@ -1903,16 +1903,16 @@ TQObject *Resource::createObject( const TQDomElement &e, TQWidget *parent, TQLay
 	} else if ( n.tagName() == "attribute" && w ) {
 	    TQString attrib = n.attribute( "name" );
 	    TQVariant v = DomTool::elementToVariant( n.firstChild().toElement(), TQVariant() );
-	    if ( ::qt_cast<TQTabWidget*>(parent) ) {
+	    if ( ::tqt_cast<TQTabWidget*>(parent) ) {
 		if ( attrib == "title" )
 		    ( (TQTabWidget*)parent )->insertTab( w, v.toString() );
-	    } else if ( ::qt_cast<TQWidgetStack*>(parent) ) {
+	    } else if ( ::tqt_cast<TQWidgetStack*>(parent) ) {
 		if ( attrib == "id" )
 		    ( (TQDesignerWidgetStack*)parent )->insertPage( w, v.toInt() );
-	    } else if ( ::qt_cast<TQToolBox*>(parent) ) {
+	    } else if ( ::tqt_cast<TQToolBox*>(parent) ) {
 		if ( attrib == "label" )
 		    ( (TQToolBox*)parent )->addItem( w, v.toString() );
-	    } else if ( ::qt_cast<TQWizard*>(parent) ) {
+	    } else if ( ::tqt_cast<TQWizard*>(parent) ) {
 		if ( attrib == "title" )
 		    ( (TQWizard*)parent )->addPage( w, v.toString() );
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
@@ -1960,7 +1960,7 @@ void Resource::createColumn( const TQDomElement &e, TQWidget *widget )
     if ( !widget )
 	return;
 
-    if ( ::qt_cast<TQListView*>(widget) && e.tagName() == "column" ) {
+    if ( ::tqt_cast<TQListView*>(widget) && e.tagName() == "column" ) {
 	TQListView *lv = (TQListView*)widget;
 	TQDomElement n = e.firstChild().toElement();
 	TQPixmap pix;
@@ -1994,7 +1994,7 @@ void Resource::createColumn( const TQDomElement &e, TQWidget *widget )
 	    lv->header()->setResizeEnabled( resizable, i );
     }
 #ifndef QT_NO_TABLE
-    else if ( ::qt_cast<TQTable*>(widget) ) {
+    else if ( ::tqt_cast<TQTable*>(widget) ) {
 	TQTable *table = (TQTable*)widget;
 	bool isRow;
 	if ( ( isRow = e.tagName() == "row" ) )
@@ -2061,14 +2061,14 @@ void Resource::createItem( const TQDomElement &e, TQWidget *widget, TQListViewIt
     if ( !widget || !WidgetFactory::hasItems( WidgetDatabase::idFromClassName( WidgetFactory::classNameOf( widget ) ), widget ) )
 	return;
 
-    if ( ::qt_cast<TQListBox*>(widget) || ::qt_cast<TQComboBox*>(widget) ) {
+    if ( ::tqt_cast<TQListBox*>(widget) || ::tqt_cast<TQComboBox*>(widget) ) {
 	TQDomElement n = e.firstChild().toElement();
 	TQPixmap pix;
 	bool hasPixmap = FALSE;
 	TQString txt;
 	loadItem( n, pix, txt, hasPixmap );
 	TQListBox *lb = 0;
-	if ( ::qt_cast<TQListBox*>(widget) ) {
+	if ( ::tqt_cast<TQListBox*>(widget) ) {
 	    lb = (TQListBox*)widget;
 	} else {
             TQComboBox *cb = (TQComboBox*)widget;
@@ -2083,7 +2083,7 @@ void Resource::createItem( const TQDomElement &e, TQWidget *widget, TQListViewIt
 	} else {
 	    new TQListBoxText( lb, txt );
 	}
-    } else if ( ::qt_cast<TQIconView*>(widget) ) {
+    } else if ( ::tqt_cast<TQIconView*>(widget) ) {
 	TQDomElement n = e.firstChild().toElement();
 	TQPixmap pix;
 	bool hasPixmap = FALSE;
@@ -2094,7 +2094,7 @@ void Resource::createItem( const TQDomElement &e, TQWidget *widget, TQListViewIt
 	    new TQIconViewItem( iv, txt, pix );
 	else
 	    new TQIconViewItem( iv, txt );
-    } else if ( ::qt_cast<TQListView*>(widget) ) {
+    } else if ( ::tqt_cast<TQListView*>(widget) ) {
 	TQDomElement n = e.firstChild().toElement();
 	TQPixmap pix;
 	TQValueList<TQPixmap> pixmaps;
@@ -2161,7 +2161,7 @@ TQWidget *Resource::createSpacer( const TQDomElement &e, TQWidget *parent, TQLay
     if ( formwindow )
 	formwindow->insertWidget( spacer, pasting );
     if ( layout ) {
-	if ( ::qt_cast<TQBoxLayout*>(layout) )
+	if ( ::tqt_cast<TQBoxLayout*>(layout) )
 	    ( (TQBoxLayout*)layout )->addWidget( spacer, 0, spacer->alignment() );
 	else
 	    ( (TQDesignerGridLayout*)layout )->addMultiCellWidget( spacer, row, row + rowspan - 1, col, col + colspan - 1,
@@ -2177,7 +2177,7 @@ void Resource::setObjectProperty( TQObject* obj, const TQString &prop, const TQD
 {
     const TQMetaProperty *p = obj->metaObject()->property( obj->metaObject()->findProperty( prop, TRUE ), TRUE );
 
-    if ( !::qt_cast<TQLayout*>(obj)  ) {// no layouts in metadatabase... (RS)
+    if ( !::tqt_cast<TQLayout*>(obj)  ) {// no layouts in metadatabase... (RS)
 	if ( obj->inherits( "CustomWidget" ) ) {
 	    MetaDataBase::CustomWidget *cw = ( (CustomWidget*)obj )->customWidget();
 	    if ( cw && !cw->hasProperty( prop.latin1() ) && !p && prop != "toolTip" && prop != "whatsThis" )
@@ -2290,7 +2290,7 @@ void Resource::setObjectProperty( TQObject* obj, const TQString &prop, const TQD
 	}
     }
 
-    if ( ::qt_cast<TQLayout*>(obj) ) {
+    if ( ::tqt_cast<TQLayout*>(obj) ) {
 	if ( prop == "spacing" ) {
 	    MetaDataBase::setSpacing( WidgetFactory::containerOfWidget( WidgetFactory::layoutParent( (TQLayout*)obj ) ), v.toInt() );
 	    return;
@@ -2976,10 +2976,10 @@ void Resource::saveChildActions( TQAction *a, TQTextStream &ts, int indent )
     while ( it.current() ) {
 	TQObject *o = it.current();
 	++it;
-	if ( !::qt_cast<TQAction*>(o) )
+	if ( !::tqt_cast<TQAction*>(o) )
 	    continue;
 	TQAction *ac = (TQAction*)o;
-	bool isGroup = ::qt_cast<TQActionGroup*>(ac);
+	bool isGroup = ::tqt_cast<TQActionGroup*>(ac);
 	if ( isGroup )
 	    ts << makeIndent( indent ) << "<actiongroup>" << endl;
 	else
@@ -3008,7 +3008,7 @@ void Resource::saveActions( const TQPtrList<TQAction> &actions, TQTextStream &ts
     TQPtrListIterator<TQAction> it( actions );
     while ( it.current() ) {
 	TQAction *a = it.current();
-	bool isGroup = ::qt_cast<TQActionGroup*>(a);
+	bool isGroup = ::tqt_cast<TQActionGroup*>(a);
 	if ( isGroup )
 	    ts << makeIndent( indent ) << "<actiongroup>" << endl;
 	else
@@ -3053,7 +3053,7 @@ void Resource::loadChildAction( TQObject *parent, const TQDomElement &e )
 	    }
 	    n2 = n2.nextSibling().toElement();
 	}
-	if ( !::qt_cast<TQAction*>(parent) )
+	if ( !::tqt_cast<TQAction*>(parent) )
 	    formwindow->actionList().append( a );
     } else if ( n.tagName() == "actiongroup" ) {
 	a = new TQDesignerActionGroup( parent );
@@ -3076,7 +3076,7 @@ void Resource::loadChildAction( TQObject *parent, const TQDomElement &e )
 	    }
 	    n2 = n2.nextSibling().toElement();
 	}
-	if ( !::qt_cast<TQAction*>(parent) )
+	if ( !::tqt_cast<TQAction*>(parent) )
 	    formwindow->actionList().append( a );
     }
 }
@@ -3112,10 +3112,10 @@ void Resource::saveToolBars( TQMainWindow *mw, TQTextStream &ts, int indent )
 	    saveObjectProperties( tb, ts, indent );
 	    TQPtrList<TQAction> actionList = ( (TQDesignerToolBar*)tb )->insertedActions();
 	    for ( TQAction *a = actionList.first(); a; a = actionList.next() ) {
-		if ( ::qt_cast<TQSeparatorAction*>(a) ) {
+		if ( ::tqt_cast<TQSeparatorAction*>(a) ) {
 		    ts << makeIndent( indent ) << "<separator/>" << endl;
 		} else {
-		    if ( ::qt_cast<TQDesignerAction*>(a) && !( (TQDesignerAction*)a )->supportsMenu() ) {
+		    if ( ::tqt_cast<TQDesignerAction*>(a) && !( (TQDesignerAction*)a )->supportsMenu() ) {
 			TQWidget *w = ( (TQDesignerAction*)a )->widget();
 			ts <<  makeIndent( indent ) << "<widget class=\""
 			   << WidgetFactory::classNameOf( w ) << "\">" << endl;
@@ -3174,11 +3174,11 @@ void Resource::savePopupMenu( PopupMenuEditor *pm, TQMainWindow *mw, TQTextStrea
 {
     for ( PopupMenuEditorItem *i = pm->items()->first(); i; i = pm->items()->next() ) {
 	TQAction *a = i->action();
-	if ( ::qt_cast<TQSeparatorAction*>(a) )
+	if ( ::tqt_cast<TQSeparatorAction*>(a) )
 	    ts <<  makeIndent( indent ) << "<separator/>" << endl;
-	else if ( ::qt_cast<TQDesignerAction*>(a) )
+	else if ( ::tqt_cast<TQDesignerAction*>(a) )
 	    ts <<  makeIndent( indent ) << "<action name=\"" << a->name() << "\"/>" << endl;
-	else if  ( ::qt_cast<TQDesignerActionGroup*>(a) )
+	else if  ( ::tqt_cast<TQDesignerActionGroup*>(a) )
 	    ts <<  makeIndent( indent ) << "<actiongroup name=\"" << a->name() << "\"/>" << endl;
 	PopupMenuEditor *s =  i->subMenu();
 	if ( s && s->count() ) {

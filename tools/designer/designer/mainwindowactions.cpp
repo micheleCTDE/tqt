@@ -952,15 +952,15 @@ void MainWindow::setupWindowActions()
     int j = 0;
     for ( int i = 0; i < int( windows.count() ); ++i ) {
 	TQWidget *w = windows.at( i );
-	if ( !::qt_cast<FormWindow*>(w) && !::qt_cast<SourceEditor*>(w) )
+	if ( !::tqt_cast<FormWindow*>(w) && !::tqt_cast<SourceEditor*>(w) )
 	    continue;
-	if ( ::qt_cast<FormWindow*>(w) && ( ( (FormWindow*)w )->isFake() ) )
+	if ( ::tqt_cast<FormWindow*>(w) && ( ( (FormWindow*)w )->isFake() ) )
 	    continue;
 	j++;
 	TQString itemText;
 	if ( j < 10 )
 	    itemText = TQString("&%1 ").arg( j );
-	if ( ::qt_cast<FormWindow*>(w) )
+	if ( ::tqt_cast<FormWindow*>(w) )
 	    itemText += w->name();
 	else
 	    itemText += w->caption();
@@ -1092,9 +1092,9 @@ void MainWindow::fileClose()
     } else {
 	TQWidget *w = qworkspace->activeWindow();
 	if ( w ) {
-	    if ( ::qt_cast<FormWindow*>(w) )
+	    if ( ::tqt_cast<FormWindow*>(w) )
 		( (FormWindow*)w )->formFile()->close();
-	    else if ( ::qt_cast<SourceEditor*>(w) )
+	    else if ( ::tqt_cast<SourceEditor*>(w) )
 		( (SourceEditor*)w )->close();
 	}
     }
@@ -1139,14 +1139,14 @@ void MainWindow::fileCloseProject()
 	while ( wit.current() ) {
 	    TQWidget *w = wit.current();
 	    ++wit;
-	    if ( ::qt_cast<FormWindow*>(w) ) {
+	    if ( ::tqt_cast<FormWindow*>(w) ) {
 		if ( ( (FormWindow*)w )->project() == pro ) {
 		    if ( ( (FormWindow*)w )->formFile()->editor() )
 			windows.removeRef( ( (FormWindow*)w )->formFile()->editor() );
 		    if ( !( (FormWindow*)w )->formFile()->close() )
 			return;
 		}
-	    } else if ( ::qt_cast<SourceEditor*>(w) ) {
+	    } else if ( ::tqt_cast<SourceEditor*>(w) ) {
 		if ( !( (SourceEditor*)w )->close() )
 		    return;
 	    }
@@ -1164,7 +1164,7 @@ void MainWindow::fileCloseProject()
 	}
 	if ( !windows.isEmpty() ) {
 	    for ( TQWidget *w = windows.first(); w; w = windows.next() ) {
-		if (!::qt_cast<FormWindow*>(w) || w->isHidden())
+		if (!::tqt_cast<FormWindow*>(w) || w->isHidden())
 		    continue;
 		w->setFocus();
 		activeWindowChanged( w );
@@ -1361,7 +1361,7 @@ bool MainWindow::fileSaveForm()
 
     TQWidget *w = qWorkspace()->activeWindow();
     if ( w ) {
-	if ( ::qt_cast<SourceEditor*>(w) ) {
+	if ( ::tqt_cast<SourceEditor*>(w) ) {
 	    SourceEditor *se = (SourceEditor*)w;
 	    if ( se->formWindow() )
 		fw = se->formWindow();
@@ -1394,9 +1394,9 @@ bool MainWindow::fileSaveAs()
     TQWidget *w = qworkspace->activeWindow();
     if ( !w )
 	return TRUE;
-    if ( ::qt_cast<FormWindow*>(w) )
+    if ( ::tqt_cast<FormWindow*>(w) )
 	return ( (FormWindow*)w )->formFile()->saveAs();
-    else if ( ::qt_cast<SourceEditor*>(w) )
+    else if ( ::tqt_cast<SourceEditor*>(w) )
 	return ( (SourceEditor*)w )->saveAs();
     return FALSE;
 }
@@ -1493,7 +1493,7 @@ void MainWindow::createNewTemplate()
 void MainWindow::editUndo()
 {
     if ( qWorkspace()->activeWindow() &&
-	 ::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
+	 ::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
 	( (SourceEditor*)qWorkspace()->activeWindow() )->editUndo();
 	return;
     }
@@ -1504,7 +1504,7 @@ void MainWindow::editUndo()
 void MainWindow::editRedo()
 {
     if ( qWorkspace()->activeWindow() &&
-	 ::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
+	 ::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
 	( (SourceEditor*)qWorkspace()->activeWindow() )->editRedo();
 	return;
     }
@@ -1515,7 +1515,7 @@ void MainWindow::editRedo()
 void MainWindow::editCut()
 {
     if ( qWorkspace()->activeWindow() &&
-	 ::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
+	 ::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
 	( (SourceEditor*)qWorkspace()->activeWindow() )->editCut();
 	return;
     }
@@ -1526,7 +1526,7 @@ void MainWindow::editCut()
 void MainWindow::editCopy()
 {
     if ( qWorkspace()->activeWindow() &&
-	 ::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
+	 ::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
 	( (SourceEditor*)qWorkspace()->activeWindow() )->editCopy();
 	return;
     }
@@ -1537,7 +1537,7 @@ void MainWindow::editCopy()
 void MainWindow::editPaste()
 {
     if ( qWorkspace()->activeWindow() &&
-	 ::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
+	 ::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
 	( (SourceEditor*)qWorkspace()->activeWindow() )->editPaste();
 	return;
     }
@@ -1576,7 +1576,7 @@ void MainWindow::editDelete()
 void MainWindow::editSelectAll()
 {
     if ( qWorkspace()->activeWindow() &&
-	 ::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
+	 ::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) ) {
 	( (SourceEditor*)qWorkspace()->activeWindow() )->editSelectAll();
 	return;
     }
@@ -1955,7 +1955,7 @@ void MainWindow::editPreferences()
 void MainWindow::searchFind()
 {
     if ( !qWorkspace()->activeWindow() ||
-	 !::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) )
+	 !::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) )
 	 return;
 
     if ( !findDialog )
@@ -1977,7 +1977,7 @@ void MainWindow::searchIncremetalFindMenu()
 void MainWindow::searchIncremetalFind()
 {
     if ( !qWorkspace()->activeWindow() ||
-	 !::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) )
+	 !::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) )
 	 return;
 
     ( (SourceEditor*)qWorkspace()->activeWindow() )->editorInterface()->find( incrementalSearch->text(),
@@ -1987,7 +1987,7 @@ void MainWindow::searchIncremetalFind()
 void MainWindow::searchIncremetalFindNext()
 {
     if ( !qWorkspace()->activeWindow() ||
-	 !::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) )
+	 !::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) )
 	 return;
 
     ( (SourceEditor*)qWorkspace()->activeWindow() )->editorInterface()->find( incrementalSearch->text(),
@@ -1997,7 +1997,7 @@ void MainWindow::searchIncremetalFindNext()
 void MainWindow::searchReplace()
 {
     if ( !qWorkspace()->activeWindow() ||
-	 !::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) )
+	 !::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) )
 	 return;
 
     if ( !replaceDialog )
@@ -2013,7 +2013,7 @@ void MainWindow::searchReplace()
 void MainWindow::searchGotoLine()
 {
     if ( !qWorkspace()->activeWindow() ||
-	 !::qt_cast<SourceEditor*>(qWorkspace()->activeWindow()) )
+	 !::tqt_cast<SourceEditor*>(qWorkspace()->activeWindow()) )
 	 return;
 
     if ( !gotoLineDialog )

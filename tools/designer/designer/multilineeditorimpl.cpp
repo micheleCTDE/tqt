@@ -229,7 +229,7 @@ MultiLineEditor::MultiLineEditor( bool call_static, bool richtextMode, TQWidget 
 	textEdit->document()->setUseFormatCollection( FALSE );
 	textEdit->document()->setPreProcessor( new SyntaxHighlighter_HTML );
 
-	if ( !callStatic && ::qt_cast<TQTextEdit*>(editWidget) ) {
+	if ( !callStatic && ::tqt_cast<TQTextEdit*>(editWidget) ) {
 	    mlined = (TQTextEdit*)editWidget;
 	    mlined->setReadOnly( TRUE );
 

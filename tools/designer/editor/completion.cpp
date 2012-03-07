@@ -327,7 +327,7 @@ bool EditorCompletion::eventFilter( TQObject *o, TQEvent *e )
 {
     if ( !enabled )
 	return FALSE;
-    if ( e->type() == TQEvent::KeyPress && ::qt_cast<Editor*>(o)) {
+    if ( e->type() == TQEvent::KeyPress && ::tqt_cast<Editor*>(o)) {
 	curEditor = (Editor*)o;
 	TQKeyEvent *ke = (TQKeyEvent*)e;
 	if ( ke->key() == Key_Tab ) {
@@ -423,7 +423,7 @@ bool EditorCompletion::eventFilter( TQObject *o, TQEvent *e )
 	    return TRUE;
 	}
     }
-    if ( o == functionLabel || ::qt_cast<Editor*>(o) && functionLabel->isVisible() ) {
+    if ( o == functionLabel || ::tqt_cast<Editor*>(o) && functionLabel->isVisible() ) {
 	if ( e->type() == TQEvent::KeyPress ) {
 	    TQKeyEvent *ke = (TQKeyEvent*)e;
 	    if ( ke->key() == Key_Escape ) {

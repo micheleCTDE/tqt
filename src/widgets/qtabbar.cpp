@@ -614,7 +614,7 @@ void TQTabBar::paint( TQPainter * p, TQTab * t, bool selected ) const
     int h = TQMAX(fm.height() + 4, ih );
     int offset = 3;
 #ifdef Q_WS_MAC
-    if (::qt_cast<TQMacStyle *>(&style()))
+    if (::tqt_cast<TQMacStyle *>(&style()))
         offset = 0;
 #endif
     paintLabel( p, TQRect( r.left() + (r.width()-w)/2 - offset,

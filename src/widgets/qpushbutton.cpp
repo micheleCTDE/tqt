@@ -335,7 +335,7 @@ void TQPushButton::init()
     hasMenuArrow = FALSE;
     flt = FALSE;
 #ifndef QT_NO_DIALOG
-    autoDefButton = ::qt_cast<TQDialog*>(topLevelWidget()) != 0;
+    autoDefButton = ::tqt_cast<TQDialog*>(topLevelWidget()) != 0;
 #else
     autoDefButton = FALSE;
 #endif
@@ -389,7 +389,7 @@ void TQPushButton::setDefault( bool enable )
 	return;					// no change
     defButton = enable;
 #ifndef QT_NO_DIALOG
-    if ( defButton && ::qt_cast<TQDialog*>(topLevelWidget()) )
+    if ( defButton && ::tqt_cast<TQDialog*>(topLevelWidget()) )
  	((TQDialog*)topLevelWidget())->setMainDefault( this );
 #endif
     update();
@@ -613,7 +613,7 @@ void TQPushButton::focusInEvent( TQFocusEvent *e )
     if (autoDefButton && !defButton) {
 	defButton = TRUE;
 #ifndef QT_NO_DIALOG
-	if ( defButton && ::qt_cast<TQDialog*>(topLevelWidget()) )
+	if ( defButton && ::tqt_cast<TQDialog*>(topLevelWidget()) )
  	    ((TQDialog*)topLevelWidget())->setDefault( this );
 #endif
     }
@@ -627,7 +627,7 @@ void TQPushButton::focusOutEvent( TQFocusEvent *e )
 {
 #ifndef QT_NO_DIALOG
     if ( defButton && autoDefButton ) {
-	if ( ::qt_cast<TQDialog*>(topLevelWidget()) )
+	if ( ::tqt_cast<TQDialog*>(topLevelWidget()) )
 	    ((TQDialog*)topLevelWidget())->setDefault( 0 );
     }
 #endif
@@ -706,7 +706,7 @@ void TQPushButton::popupPressed()
 	bool horizontal = TRUE;
 	bool topLeft = TRUE;			// ### always TRUE
 #ifndef QT_NO_TOOLBAR
-	TQToolBar *tb = ::qt_cast<TQToolBar*>(parentWidget());
+	TQToolBar *tb = ::tqt_cast<TQToolBar*>(parentWidget());
 	if ( tb && tb->orientation() == Vertical )
 	    horizontal = FALSE;
 #endif

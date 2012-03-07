@@ -497,7 +497,7 @@ bool SetPropertyCommand::canMerge( Command *c )
     if ( !p ) {
 	if ( propName == "toolTip" || propName == "whatsThis" )
 	    return TRUE;
-	if ( ::qt_cast<CustomWidget*>((TQObject *)widget) ) {
+	if ( ::tqt_cast<CustomWidget*>((TQObject *)widget) ) {
 	    MetaDataBase::CustomWidget *cw = ((CustomWidget*)(TQObject*)widget)->customWidget();
 	    if ( !cw )
 		return FALSE;
@@ -548,7 +548,7 @@ bool SetPropertyCommand::checkProperty()
 	    return FALSE;
 	}
 
-	if ( ::qt_cast<FormWindow*>(widget->parent()) )
+	if ( ::tqt_cast<FormWindow*>(widget->parent()) )
 	    formWindow()->mainWindow()->formNameChanged( (FormWindow*)((TQWidget*)(TQObject*)widget)->parentWidget() );
     }
     return TRUE;
@@ -600,7 +600,7 @@ void SetPropertyCommand::setProperty( const TQVariant &v, const TQString &curren
 	    MetaDataBase::setResizeMode( WidgetFactory::containerOfWidget( (TQWidget*)editor->widget() ), currentItemText );
 	} else if ( propName == "toolTip" || propName == "whatsThis" || propName == "database" || propName == "frameworkCode" ) {
 	    MetaDataBase::setFakeProperty( editor->widget(), propName, v );
-	} else if ( ::qt_cast<CustomWidget*>(editor->widget()) ) {
+	} else if ( ::tqt_cast<CustomWidget*>(editor->widget()) ) {
 	    MetaDataBase::CustomWidget *cw = ((CustomWidget *)(TQObject *)widget)->customWidget();
 	    if ( cw ) {
 		MetaDataBase::setFakeProperty( editor->widget(), propName, v );
@@ -648,10 +648,10 @@ void SetPropertyCommand::setProperty( const TQVariant &v, const TQString &curren
 	    if ( formWindow()->isMainContainer( widget ) )
 		formWindow()->setName( v.toCString() );
 	}
-	if ( propName == "name" && ::qt_cast<TQAction*>((TQObject *)widget) && ::qt_cast<TQMainWindow*>(formWindow()->mainContainer()) ) {
+	if ( propName == "name" && ::tqt_cast<TQAction*>((TQObject *)widget) && ::tqt_cast<TQMainWindow*>(formWindow()->mainContainer()) ) {
 	    formWindow()->mainWindow()->actioneditor()->updateActionName( (TQAction*)(TQObject *)widget );
 	}
-	if ( propName == "iconSet" && ::qt_cast<TQAction*>((TQObject *)widget) && ::qt_cast<TQMainWindow*>(formWindow()->mainContainer()) ) {
+	if ( propName == "iconSet" && ::tqt_cast<TQAction*>((TQObject *)widget) && ::tqt_cast<TQMainWindow*>(formWindow()->mainContainer()) ) {
 	    formWindow()->mainWindow()->actioneditor()->updateActionIcon( (TQAction*)(TQObject *)widget );
 	}
 	if ( propName == "caption" ) {
@@ -798,9 +798,9 @@ BreakLayoutCommand::BreakLayoutCommand( const TQString &n, FormWindow *fw,
     margin = MetaDataBase::margin( layoutBase );
     layout = 0;
     if ( lay == WidgetFactory::HBox )
-	layout = new HorizontalLayout( wl, layoutBase, fw, layoutBase, FALSE, ::qt_cast<TQSplitter*>(layoutBase) != 0 );
+	layout = new HorizontalLayout( wl, layoutBase, fw, layoutBase, FALSE, ::tqt_cast<TQSplitter*>(layoutBase) != 0 );
     else if ( lay == WidgetFactory::VBox )
-	layout = new VerticalLayout( wl, layoutBase, fw, layoutBase, FALSE, ::qt_cast<TQSplitter*>(layoutBase) != 0 );
+	layout = new VerticalLayout( wl, layoutBase, fw, layoutBase, FALSE, ::tqt_cast<TQSplitter*>(layoutBase) != 0 );
     else if ( lay == WidgetFactory::Grid )
 	layout = new GridLayout( wl, layoutBase, fw, layoutBase, TQSize( TQMAX( 5, fw->grid().x()), TQMAX( 5, fw->grid().y()) ), FALSE );
 }
@@ -1786,7 +1786,7 @@ void AddActionToToolBarCommand::execute()
 {
     action->addTo( toolBar );
 
-    if ( ::qt_cast<TQDesignerAction*>(action) ) {
+    if ( ::tqt_cast<TQDesignerAction*>(action) ) {
 	TQString s = ( (TQDesignerAction*)action )->widget()->name();
 	if ( s.startsWith( "qt_dead_widget_" ) ) {
 	    s.remove( 0, TQString( "qt_dead_widget_" ).length() );
@@ -1794,16 +1794,16 @@ void AddActionToToolBarCommand::execute()
 	}
 	toolBar->insertAction( ( (TQDesignerAction*)action )->widget(), action );
 	( (TQDesignerAction*)action )->widget()->installEventFilter( toolBar );
-    } else if ( ::qt_cast<TQDesignerActionGroup*>(action) ) {
+    } else if ( ::tqt_cast<TQDesignerActionGroup*>(action) ) {
 	if ( ( (TQDesignerActionGroup*)action )->usesDropDown() ) {
 	    toolBar->insertAction( ( (TQDesignerActionGroup*)action )->widget(), action );
 	    ( (TQDesignerActionGroup*)action )->widget()->installEventFilter( toolBar );
 	}
-    } else if ( ::qt_cast<TQSeparatorAction*>(action) ) {
+    } else if ( ::tqt_cast<TQSeparatorAction*>(action) ) {
 	toolBar->insertAction( ( (TQSeparatorAction*)action )->widget(), action );
 	( (TQSeparatorAction*)action )->widget()->installEventFilter( toolBar );
     }
-    if ( !::qt_cast<TQActionGroup*>(action) || ( (TQActionGroup*)action )->usesDropDown()) {
+    if ( !::tqt_cast<TQActionGroup*>(action) || ( (TQActionGroup*)action )->usesDropDown()) {
 	if ( index == -1 )
 	    toolBar->appendAction( action );
 	else
@@ -1817,10 +1817,10 @@ void AddActionToToolBarCommand::execute()
 	    while ( it.current() ) {
 		TQObject *o = it.current();
 		++it;
-		if ( !::qt_cast<TQAction*>(o) )
+		if ( !::tqt_cast<TQAction*>(o) )
 		    continue;
 		// ### fix it for nested actiongroups
-		if ( ::qt_cast<TQDesignerAction*>(o) ) {
+		if ( ::tqt_cast<TQDesignerAction*>(o) ) {
 		    TQDesignerAction *ac = (TQDesignerAction*)o;
 		    toolBar->insertAction( ac->widget(), ac );
 		    ac->widget()->installEventFilter( toolBar );
@@ -1840,7 +1840,7 @@ void AddActionToToolBarCommand::execute()
 
 void AddActionToToolBarCommand::unexecute()
 {
-    if ( ::qt_cast<TQDesignerAction*>(action) ) {
+    if ( ::tqt_cast<TQDesignerAction*>(action) ) {
 	TQString s = ( (TQDesignerAction*)action )->widget()->name();
 	s.prepend( "qt_dead_widget_" );
 	( (TQDesignerAction*)action )->widget()->setName( s );
@@ -1849,7 +1849,7 @@ void AddActionToToolBarCommand::unexecute()
     toolBar->removeAction( action );
     action->removeFrom( toolBar );
     TQObject::disconnect( action, SIGNAL( destroyed() ), toolBar, SLOT( actionRemoved() ) );
-    if ( !::qt_cast<TQActionGroup*>(action) || ( (TQActionGroup*)action )->usesDropDown()) {
+    if ( !::tqt_cast<TQActionGroup*>(action) || ( (TQActionGroup*)action )->usesDropDown()) {
 	action->removeEventFilter( toolBar );
     } else {
 	if ( action->children() ) {
@@ -1857,9 +1857,9 @@ void AddActionToToolBarCommand::unexecute()
 	    while ( it.current() ) {
 		TQObject *o = it.current();
 		++it;
-		if ( !::qt_cast<TQAction*>(o) )
+		if ( !::tqt_cast<TQAction*>(o) )
 		    continue;
-		if ( ::qt_cast<TQDesignerAction*>(o) ) {
+		if ( ::tqt_cast<TQDesignerAction*>(o) ) {
 		    o->removeEventFilter( toolBar );
 		    toolBar->removeAction( (TQAction*)o );
 		}

@@ -66,12 +66,12 @@ class TQMouseEvent;
 class TQWheelEvent;
 
 extern Q_EXPORT bool tqt_modal_state();
-extern Q_EXPORT void qt_enter_modal( TQWidget* );
-extern Q_EXPORT void qt_leave_modal( TQWidget* );
+extern Q_EXPORT void tqt_enter_modal( TQWidget* );
+extern Q_EXPORT void tqt_leave_modal( TQWidget* );
 
-extern bool qt_is_gui_used;
+extern bool tqt_is_gui_used;
 #ifndef QT_NO_CLIPBOARD
-extern TQClipboard *qt_clipboard;
+extern TQClipboard *tqt_clipboard;
 #endif
 
 #if defined (Q_OS_WIN32) || defined (Q_OS_CYGWIN)
@@ -89,7 +89,7 @@ extern int qt_ncols_option;
 #endif
 
 
-extern void qt_dispatchEnterLeave( TQWidget*, TQWidget* );
-extern bool qt_tryModalHelper( TQWidget *, TQWidget ** = 0 );
+extern void tqt_dispatchEnterLeave( TQWidget*, TQWidget* );
+extern bool tqt_tryModalHelper( TQWidget *, TQWidget ** = 0 );
 
 #endif

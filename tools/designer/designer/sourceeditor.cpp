@@ -82,7 +82,7 @@ void SourceEditor::setObject( TQObject *o, Project *p )
 	formWindow()->formFile()->setCodeEdited( FALSE );
 	formWindow()->formFile()->setEditor( 0 );
     }
-    if ( ::qt_cast<FormWindow*>(o) )
+    if ( ::tqt_cast<FormWindow*>(o) )
 	( (FormWindow*)o )->formFile()->setCodeEdited( TRUE );
     save();
     bool changed = FALSE;
@@ -124,9 +124,9 @@ TQString SourceEditor::sourceOfObject( TQObject *o, const TQString &,
     TQString txt;
     if ( !o )
 	return txt;
-    if ( ::qt_cast<FormWindow*>(o) )
+    if ( ::tqt_cast<FormWindow*>(o) )
 	txt = ( (FormWindow*)o )->formFile()->code();
-    else if ( ::qt_cast<SourceFile*>(o) )
+    else if ( ::tqt_cast<SourceFile*>(o) )
 	txt = ( (SourceFile*)o )->text();
     return txt;
 }
@@ -312,14 +312,14 @@ bool SourceEditor::saveAs()
 
 SourceFile *SourceEditor::sourceFile() const
 {
-    if ( !::qt_cast<SourceFile*>((TQObject *)obj) )
+    if ( !::tqt_cast<SourceFile*>((TQObject *)obj) )
 	return 0;
     return (SourceFile*)(TQObject*)obj;
 }
 
 FormWindow *SourceEditor::formWindow() const
 {
-    if ( !::qt_cast<FormWindow*>((TQObject *)obj) )
+    if ( !::tqt_cast<FormWindow*>((TQObject *)obj) )
 	return 0;
     return (FormWindow*)(TQObject*)obj;
 }

@@ -192,7 +192,7 @@ bool TQAlphaWidget::eventFilter( TQObject* o, TQEvent* e )
 	    break;
     case TQEvent::MouseButtonPress:
 #ifndef QT_NO_SCROLLVIEW
-	if ( ::qt_cast<TQScrollView*>(o) )
+	if ( ::tqt_cast<TQScrollView*>(o) )
 	    break;
 #endif
     case TQEvent::MouseButtonDblClick:
@@ -444,7 +444,7 @@ bool TQRollEffect::eventFilter( TQObject* o, TQEvent* e )
 	break;
     case TQEvent::MouseButtonPress:
 #ifndef QT_NO_SCROLLVIEW
-	if ( ::qt_cast<TQScrollView*>(o) )
+	if ( ::tqt_cast<TQScrollView*>(o) )
 	    break;
 #endif
     case TQEvent::MouseButtonDblClick:

@@ -70,7 +70,7 @@ public:
 
     void maybeTip( const TQPoint &pos )
     {
-	if ( !::qt_cast<TQTitleBar*>(parentWidget()) )
+	if ( !::tqt_cast<TQTitleBar*>(parentWidget()) )
 	    return;
 	TQTitleBar *t = (TQTitleBar *)parentWidget();
 
@@ -404,7 +404,7 @@ void TQTitleBar::mouseMoveEvent( TQMouseEvent * e)
 		TQPoint p = mapFromGlobal(e->globalPos());
 #ifndef QT_NO_WORKSPACE
 		if(d->window && d->window->parentWidget()->inherits("TQWorkspaceChild")) {
-		    TQWorkspace *workspace = ::qt_cast<TQWorkspace*>(d->window->parentWidget()->parentWidget());
+		    TQWorkspace *workspace = ::tqt_cast<TQWorkspace*>(d->window->parentWidget()->parentWidget());
 		    if(workspace) {
 			p = workspace->mapFromGlobal( e->globalPos() );
 			if ( !workspace->rect().contains(p) ) {

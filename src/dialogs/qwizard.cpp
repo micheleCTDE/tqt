@@ -446,7 +446,7 @@ void TQWizard::help()
 	return;
 
 #if 0
-    TQWizardPage *wpage = ::qt_cast<TQWizardPage*>(page);
+    TQWizardPage *wpage = ::tqt_cast<TQWizardPage*>(page);
     if ( wpage )
 	emit wpage->helpClicked();
 #endif

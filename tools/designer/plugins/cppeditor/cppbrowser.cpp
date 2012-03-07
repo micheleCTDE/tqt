@@ -72,7 +72,7 @@ void CppEditorBrowser::showHelp( const TQString &w )
 	}
     }
 
-    TQMainWindow *mw = ::qt_cast<TQMainWindow*>(curEditor->topLevelWidget());
+    TQMainWindow *mw = ::tqt_cast<TQMainWindow*>(curEditor->topLevelWidget());
     if ( mw )
 	mw->statusBar()->message( tr( "Nothing available for '%1'" ).arg( w ), 1500 );
 }

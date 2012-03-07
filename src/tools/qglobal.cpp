@@ -450,10 +450,10 @@ static const int QT_BUFFER_LENGTH = 8196;	// internal buffer length
 
 #include "qt_mac.h"
 
-extern bool qt_is_gui_used;
+extern bool tqt_is_gui_used;
 static void mac_default_handler( const char *msg )
 {
-    if ( qt_is_gui_used ) {
+    if ( tqt_is_gui_used ) {
 	const unsigned char *p = p_str(msg);
 	DebugStr(p);
 	free((void*)p);

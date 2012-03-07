@@ -552,7 +552,7 @@ bool MessageEditor::eventFilter( TQObject *o, TQEvent *e )
 	TQKeyEvent * ke = (TQKeyEvent*)e;
 	const int k = ke->key();
 
-	if ( ::qt_cast<TQTextEdit*>(o) ) {
+	if ( ::tqt_cast<TQTextEdit*>(o) ) {
 	    if ( e->type() == TQEvent::KeyPress ) {
 		// Hardcode the Tab key to do focus changes when pressed
 		// inside the editor
@@ -588,7 +588,7 @@ bool MessageEditor::eventFilter( TQObject *o, TQEvent *e )
 		    break;
 		}
 	    }
-	} else if ( ::qt_cast<TQListView*>(o) ) {
+	} else if ( ::tqt_cast<TQListView*>(o) ) {
 	    // handle the ESC key in the list views
 	    if ( e->type() == TQEvent::KeyRelease && k == Key_Escape )
 		editorPage->translationMed->setFocus();

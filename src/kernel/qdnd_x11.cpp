@@ -74,8 +74,8 @@ extern "C" {
 
 extern void qt_ignore_badwindow();
 extern bool qt_badwindow();
-extern void qt_enter_modal( TQWidget *widget );
-extern void qt_leave_modal( TQWidget *widget );
+extern void tqt_enter_modal( TQWidget *widget );
+extern void tqt_leave_modal( TQWidget *widget );
 
 #if defined(Q_C_CALLBACKS)
 }

@@ -60,7 +60,7 @@ TQWidgetResizeHandler::TQWidgetResizeHandler( TQWidget *parent, TQWidget *cw, co
 {
     mode = Nowhere;
     widget->setMouseTracking( TRUE );
-    TQFrame *frame = ::qt_cast<TQFrame*>(widget);
+    TQFrame *frame = ::tqt_cast<TQFrame*>(widget);
     range = frame ? frame->frameWidth() : RANGE;
     range = TQMAX( RANGE, range );
     activeForMove = activeForResize = TRUE;
@@ -114,7 +114,7 @@ bool TQWidgetResizeHandler::eventFilter( TQObject *o, TQEvent *ee )
     TQWidget *w = childOf( widget, (TQWidget*)o );
     if ( !w
 #ifndef QT_NO_SIZEGRIP
-	 || ::qt_cast<TQSizeGrip*>(o)
+	 || ::tqt_cast<TQSizeGrip*>(o)
 #endif
 	 || tqApp->activePopupWidget() ) {
 	if ( buttonDown && ee->type() == TQEvent::MouseButtonRelease )
@@ -234,7 +234,7 @@ void TQWidgetResizeHandler::mouseMoveEvent( TQMouseEvent *e )
     int mh = TQMAX( childWidget->minimumSizeHint().height(),
 		   childWidget->minimumHeight() );
     if ( childWidget != widget ) {
-	TQFrame *frame = ::qt_cast<TQFrame*>(widget);
+	TQFrame *frame = ::tqt_cast<TQFrame*>(widget);
 	if ( frame )
 	    fw = frame->frameWidth();
 	mw += 2 * fw;

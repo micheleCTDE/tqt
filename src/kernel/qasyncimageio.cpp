@@ -46,8 +46,8 @@
 #include "ntqgif.h"
 #include <stdlib.h>
 
-extern void qt_init_image_handlers();
-extern void qt_init_image_plugins();
+extern void tqt_init_image_handlers();
+extern void tqt_init_image_plugins();
 
 #define Q_TRANSPARENT 0x00ffffff
 
@@ -303,7 +303,7 @@ public:
 #if defined(QT_BUILTIN_GIF_READER) && QT_BUILTIN_GIF_READER == 1
 	    gif_decoder_factory = new TQGIFFormatType;
 #endif
-	    qt_init_image_handlers();
+	    tqt_init_image_handlers();
 	    tqAddPostRoutine( cleanup );
 	}
     }
@@ -344,7 +344,7 @@ void TQImageDecoderPrivate::cleanup()
 */
 TQImageDecoder::TQImageDecoder(TQImageConsumer* c)
 {
-    qt_init_image_handlers();
+    tqt_init_image_handlers();
     d = new TQImageDecoderPrivate;
     TQ_CHECK_PTR(d);
     consumer = c;
@@ -397,7 +397,7 @@ int TQImageDecoder::decode(const uchar* buffer, int length)
 	    actual_decoder = f->decoderFor(d->header, d->count);
 	}
 	if ( !actual_decoder && !plugins_loaded) {
-	    qt_init_image_plugins();
+	    tqt_init_image_plugins();
 	    plugins_loaded = TRUE;
 
 	    for (TQImageFormatType* f = TQImageDecoderPrivate::factories->first();
@@ -432,7 +432,7 @@ int TQImageDecoder::decode(const uchar* buffer, int length)
 TQImageFormatType* TQImageDecoder::format( const char* name )
 {
     TQImageDecoderPrivate::ensureFactories();
-    qt_init_image_plugins();
+    tqt_init_image_plugins();
 
     for (TQImageFormatType* f = TQImageDecoderPrivate::factories->first();
 	f;
@@ -467,7 +467,7 @@ const char* TQImageDecoder::formatName(const uchar* buffer, int length)
 	}
     }
     if ( !name && !plugins_loaded) {
-	qt_init_image_plugins();
+	tqt_init_image_plugins();
 	plugins_loaded = TRUE;
 	for (TQImageFormatType* f = TQImageDecoderPrivate::factories->first();
 	    f && !name;
@@ -491,7 +491,7 @@ const char* TQImageDecoder::formatName(const uchar* buffer, int length)
 TQStrList TQImageDecoder::inputFormats()
 {
     TQImageDecoderPrivate::ensureFactories();
-    qt_init_image_plugins();
+    tqt_init_image_plugins();
 
     TQStrList result;
 

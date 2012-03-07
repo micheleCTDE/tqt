@@ -1680,7 +1680,7 @@ void TQNPXtPrivate::unhook()
     appContext = ownContext = 0;
 }
 
-extern bool qt_try_modal( TQWidget *, XEvent * ); // defined in qapplication_x11.cpp
+extern bool tqt_try_modal( TQWidget *, XEvent * ); // defined in qapplication_x11.cpp
 Boolean qnpxt_event_dispatcher( XEvent *event )
 {
     static bool grabbed = FALSE;
@@ -1786,7 +1786,7 @@ Boolean qnpxt_event_dispatcher( XEvent *event )
     if ( TQApplication::activeModalWidget() ) {
 	if ( qnpxt ) {
 	    // send event through TQt modality handling...
-	    if ( !qt_try_modal( qnpxt, event ) ) {
+	    if ( !tqt_try_modal( qnpxt, event ) ) {
 		// tqDebug( "TQt: active modal widget discarded event" );
 		return True;
 	    }

@@ -110,8 +110,8 @@ void TQMimeSource::clearCache()
 TQMimeSource::~TQMimeSource()
 {
 #ifndef QT_NO_CLIPBOARD
-    extern void qt_clipboard_cleanup_mime_source(TQMimeSource *);
-    qt_clipboard_cleanup_mime_source(this);
+    extern void tqt_clipboard_cleanup_mime_source(TQMimeSource *);
+    tqt_clipboard_cleanup_mime_source(this);
 #endif
     clearCache();
 }

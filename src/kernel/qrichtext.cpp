@@ -7219,7 +7219,7 @@ static const Entity entitylist [] = {
 
 
 static TQMap<TQString, TQChar> *html_map = 0;
-static void qt_cleanup_html_map()
+static void tqt_cleanup_html_map()
 {
     delete html_map;
     html_map = 0;
@@ -7229,7 +7229,7 @@ static TQMap<TQString, TQChar> *htmlMap()
 {
     if ( !html_map ) {
 	html_map = new TQMap<TQString, TQChar>;
-	tqAddPostRoutine( qt_cleanup_html_map );
+	tqAddPostRoutine( tqt_cleanup_html_map );
 
 	const Entity *ent = entitylist;
 	while( ent->code ) {

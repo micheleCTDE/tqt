@@ -139,7 +139,7 @@ void TQRadioButton::init()
     setSizePolicy( TQSizePolicy( TQSizePolicy::Minimum, TQSizePolicy::Fixed ) );
     setToggleButton( TRUE );
 #ifndef QT_NO_BUTTONGROUP
-    TQButtonGroup *bgrp = ::qt_cast<TQButtonGroup*>(parentWidget());
+    TQButtonGroup *bgrp = ::tqt_cast<TQButtonGroup*>(parentWidget());
     if ( bgrp )
 	bgrp->setRadioButtonExclusive( TRUE );
 #endif

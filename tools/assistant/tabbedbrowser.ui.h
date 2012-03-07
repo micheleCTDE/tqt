@@ -322,15 +322,15 @@ TQPtrList<HelpWindow> TabbedBrowser::browsers() const
 {
     TQPtrList<HelpWindow> list;
     for (int i=0; i<tab->count(); ++i) {
-	Q_ASSERT(::qt_cast<HelpWindow*>(tab->page(i)));
-	list.append(::qt_cast<HelpWindow*>(tab->page(i)));
+	Q_ASSERT(::tqt_cast<HelpWindow*>(tab->page(i)));
+	list.append(::tqt_cast<HelpWindow*>(tab->page(i)));
     }
     return list;
 }
 
 void TabbedBrowser::sourceChanged()
 {
-    HelpWindow *win = ::qt_cast<HelpWindow *>( TQObject::sender() );
+    HelpWindow *win = ::tqt_cast<HelpWindow *>( TQObject::sender() );
     Q_ASSERT( win );
     TQString docTitle(win->documentTitle());
     if (docTitle.isEmpty())

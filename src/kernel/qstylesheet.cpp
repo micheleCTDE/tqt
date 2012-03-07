@@ -1286,7 +1286,7 @@ void TQStyleSheet::init()
 
 
 static TQStyleSheet* defaultsheet = 0;
-static TQSingleCleanupHandler<TQStyleSheet> qt_cleanup_stylesheet;
+static TQSingleCleanupHandler<TQStyleSheet> tqt_cleanup_stylesheet;
 
 /*!
     Returns the application-wide default style sheet. This style sheet
@@ -1302,7 +1302,7 @@ TQStyleSheet* TQStyleSheet::defaultSheet()
 {
     if (!defaultsheet) {
 	defaultsheet = new TQStyleSheet();
-	qt_cleanup_stylesheet.set( &defaultsheet );
+	tqt_cleanup_stylesheet.set( &defaultsheet );
     }
     return defaultsheet;
 }
@@ -1318,12 +1318,12 @@ void TQStyleSheet::setDefaultSheet( TQStyleSheet* sheet)
 {
     if ( defaultsheet != sheet ) {
 	if ( defaultsheet )
-	    qt_cleanup_stylesheet.reset();
+	    tqt_cleanup_stylesheet.reset();
 	delete defaultsheet;
     }
     defaultsheet = sheet;
     if ( defaultsheet )
-	qt_cleanup_stylesheet.set( &defaultsheet );
+	tqt_cleanup_stylesheet.set( &defaultsheet );
 }
 
 /*!\internal
