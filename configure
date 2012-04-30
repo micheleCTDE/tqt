@@ -257,7 +257,7 @@ CFG_ZLIB=yes
 CFG_PNG=yes
 CFG_LIBPNG=qt
 CFG_JPEG=auto
-CFG_LIBJPEG=qt
+CFG_LIBJPEG=system
 CFG_MNG=auto
 CFG_LIBMNG=qt
 CFG_XCURSOR=auto
@@ -1989,7 +1989,7 @@ Usage:  $relconf [-prefix dir] [-buildkey key] [-docdir dir] [-headerdir dir]
 	[-libdir dir] [-bindir dir] [-plugindir dir ] [-datadir dir]
 	[-translationdir dir] [-sysconfdir dir] [-debug] [-release]
 	[-no-gif] [-qt-gif] [-no-sm] [-sm] [-qt-zlib] [-system-zlib]
-	[-qt-libjpeg] [-system-libjpeg] [-qt-libpng] [-system-libpng]
+	[-qt-libpng] [-system-libpng]
 	[-qt-libmng] [-system-libmng] [-no-thread] [-thread] [-no-nis] [-nis]
 	[-no-cups] [-cups] [-no-largefile] [-largefile] [-version-script]
 	[-no-stl] [-stl] [-no-ipv6 ] [-ipv6] [-Istring] [-lstring]
@@ -2146,10 +2146,6 @@ Third Party Image Loading Libraries:
  *  -qt-libpng ......... Use the libpng bundled with Qt.
     -system-libpng ..... Use libpng from the operating system.
 			 See http://www.libpng.org/pub/png
-
- *  -qt-libjpeg ........ Use the libjpeg bundled with Qt.
-    -system-libjpeg .... Use jpeglib from the operating system.
-			 See http://www.ijg.org
 
  *  -qt-libmng ......... Use the libmng bundled with Qt.
     -system-libmng ..... Use libmng from the operating system.
