@@ -69,7 +69,7 @@ struct TQInputContextMenu {
 };
 
 
-class TQInputContext : public TQObject
+class Q_EXPORT TQInputContext : public TQObject
 {
     TQ_OBJECT
 public:
