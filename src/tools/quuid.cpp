@@ -209,11 +209,11 @@ TQString TQUuid::toString() const
 */
 TQDataStream &operator<<( TQDataStream &s, const TQUuid &id )
 {
-    s << (Q_UINT32)id.data1;
-    s << (Q_UINT16)id.data2;
-    s << (Q_UINT16)id.data3;
+    s << (TQ_UINT32)id.data1;
+    s << (TQ_UINT16)id.data2;
+    s << (TQ_UINT16)id.data3;
     for (int i = 0; i < 8; i++ )
-	s << (Q_UINT8)id.data4[i];
+	s << (TQ_UINT8)id.data4[i];
     return s;
 }
 
@@ -223,9 +223,9 @@ TQDataStream &operator<<( TQDataStream &s, const TQUuid &id )
 */
 TQDataStream &operator>>( TQDataStream &s, TQUuid &id )
 {
-    Q_UINT32 u32;
-    Q_UINT16 u16;
-    Q_UINT8 u8;
+    TQ_UINT32 u32;
+    TQ_UINT16 u16;
+    TQ_UINT8 u8;
     s >> u32;
     id.data1 = u32;
     s >> u16;

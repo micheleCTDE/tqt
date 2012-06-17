@@ -1682,7 +1682,7 @@ static const struct {
     const char *mime;
     const char * cs;
     int mib;
-    Q_UINT16 values[128];
+    TQ_UINT16 values[128];
 } unicodevalues[] = {
     // from RFC 1489, ftp://ftp.isi.edu/in-notes/rfc1489.txt
     { "KOI8-R", "KOI8-R", 2084,

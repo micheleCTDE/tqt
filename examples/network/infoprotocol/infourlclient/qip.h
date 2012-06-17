@@ -14,7 +14,7 @@
 
 class TQSocket;
 
-static const Q_UINT16 infoPort = 42417;
+static const TQ_UINT16 infoPort = 42417;
 
 
 class Qip : public TQNetworkProtocol

@@ -1985,7 +1985,7 @@ TQRect TQCommonStyle::querySubControlMetrics( ComplexControl control,
 	// calculate slider length
 	if (scrollbar->maxValue() != scrollbar->minValue()) {
 	    uint range = scrollbar->maxValue() - scrollbar->minValue();
-	    sliderlen = (Q_LLONG(scrollbar->pageStep()) * maxlen) / (range + scrollbar->pageStep());
+	    sliderlen = (TQ_LLONG(scrollbar->pageStep()) * maxlen) / (range + scrollbar->pageStep());
 
 	    int slidermin = pixelMetric( PM_ScrollBarSliderMin, widget );
 	    if ( sliderlen < slidermin || range > INT_MAX / 2 )

@@ -14,7 +14,7 @@
 int main( int argc, char** argv )
 {
     TQApplication app( argc, argv );
-    Q_UINT16 port = ( argc > 1 ) ? TQString( argv[ 1 ] ).toInt() : infoPort;
+    TQ_UINT16 port = ( argc > 1 ) ? TQString( argv[ 1 ] ).toInt() : infoPort;
     ServerInfo info( port, 0, "server info" );
     app.setMainWidget( &info );
     info.show();

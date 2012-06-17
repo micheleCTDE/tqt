@@ -553,7 +553,7 @@ bool TQFile::at( Offset pos )
   readBlock() solved this problem.
 */
 
-Q_LONG TQFile::readBlock( char *p, Q_ULONG len )
+TQ_LONG TQFile::readBlock( char *p, TQ_ULONG len )
 {
     if ( !len ) // nothing to do
 	return 0;
@@ -572,7 +572,7 @@ Q_LONG TQFile::readBlock( char *p, Q_ULONG len )
 	return -1;
     }
 #endif
-    Q_ULONG nread = 0;					// number of bytes read
+    TQ_ULONG nread = 0;					// number of bytes read
     if ( !ungetchBuffer.isEmpty() ) {
 	// need to add these to the returned string.
 	uint l = ungetchBuffer.length();
@@ -622,7 +622,7 @@ Q_LONG TQFile::readBlock( char *p, Q_ULONG len )
   \sa readBlock()
 */
 
-Q_LONG TQFile::writeBlock( const char *p, Q_ULONG len )
+TQ_LONG TQFile::writeBlock( const char *p, TQ_ULONG len )
 {
     if ( !len ) // nothing to do
 	return 0;
@@ -641,7 +641,7 @@ Q_LONG TQFile::writeBlock( const char *p, Q_ULONG len )
 	return -1;
     }
 #endif
-    Q_ULONG nwritten;				// number of bytes written
+    TQ_ULONG nwritten;				// number of bytes written
     if ( isRaw() )				// raw file
 	nwritten = ::write( fd, (void *)p, len );
     else					// buffered file

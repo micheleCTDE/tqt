@@ -6,7 +6,7 @@
 #include <ntqsocket.h>
 #include <ntqlabel.h>
 
-static const Q_UINT16 ipcPort = 54923;
+static const TQ_UINT16 ipcPort = 54923;
 
 StartUp::StartUp()
 {

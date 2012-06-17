@@ -18,7 +18,7 @@
 
 
 
-ServerInfo::ServerInfo( Q_UINT16 port, TQWidget *parent, const char *name ) :
+ServerInfo::ServerInfo( TQ_UINT16 port, TQWidget *parent, const char *name ) :
     ServerInfoBase( parent, name )
 {
     SimpleServer *server = new SimpleServer( port, this, "simple server" );
@@ -32,7 +32,7 @@ void ServerInfo::newConnect()
 }
 
 
-SimpleServer::SimpleServer( Q_UINT16 port, TQObject* parent, const char *name ) :
+SimpleServer::SimpleServer( TQ_UINT16 port, TQObject* parent, const char *name ) :
     TQServerSocket( port, 1, parent, name )
 {
     if ( !ok() ) {

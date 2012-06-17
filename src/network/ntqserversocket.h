@@ -61,16 +61,16 @@ class TQM_EXPORT_NETWORK TQServerSocket : public TQObject
 {
     TQ_OBJECT
 public:
-    TQServerSocket( Q_UINT16 port, int backlog = 1,
+    TQServerSocket( TQ_UINT16 port, int backlog = 1,
 		   TQObject *parent=0, const char *name=0 );
-    TQServerSocket( const TQHostAddress & address, Q_UINT16 port, int backlog = 1,
+    TQServerSocket( const TQHostAddress & address, TQ_UINT16 port, int backlog = 1,
 		   TQObject *parent=0, const char *name=0 );
     TQServerSocket( TQObject *parent=0, const char *name=0 );
     virtual ~TQServerSocket();
 
     bool ok() const;
 
-    Q_UINT16 port() const ;
+    TQ_UINT16 port() const ;
 
     int socket() const ;
     virtual void setSocket( int socket );
@@ -87,7 +87,7 @@ private slots:
 
 private:
     TQServerSocketPrivate *d;
-    void init( const TQHostAddress & address, Q_UINT16 port, int backlog );
+    void init( const TQHostAddress & address, TQ_UINT16 port, int backlog );
 };
 
 #endif // QT_NO_NETWORK

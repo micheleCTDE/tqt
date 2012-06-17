@@ -2019,7 +2019,7 @@ TQString TQFileDialogPrivate::File::text( int column ) const
 	    if ( size > INT_MAX ) {
 		struct stat buffer;
 		if ( ::stat( TQFile::encodeName(info.name()), &buffer ) == 0 ) {
-		    Q_ULLONG size64 = (Q_ULLONG)buffer.st_size;
+		    TQ_ULLONG size64 = (TQ_ULLONG)buffer.st_size;
 		    return TQString::number(size64);
 		}
 	    }

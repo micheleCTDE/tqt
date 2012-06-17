@@ -142,8 +142,8 @@ private:
     TQString translate( const char *sourceText, const char *comment = "" );
     TQString translate( const TQString&amp; sourceText, const TQString&amp; comment = TQString::null );
 
-    void unpackUInt16( TQDataStream&amp; in, Q_UINT16&amp; n );
-    void unpackUInt32( TQDataStream&amp; in, Q_UINT32&amp; n );
+    void unpackUInt16( TQDataStream&amp; in, TQ_UINT16&amp; n );
+    void unpackUInt32( TQDataStream&amp; in, TQ_UINT32&amp; n );
     void unpackByteArray( TQDataStream&amp; in, TQByteArray&amp; array );
     void unpackCString( const UibStrTable&amp; strings, TQDataStream&amp; in,
 			TQCString&amp; cstr );

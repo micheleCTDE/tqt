@@ -91,15 +91,15 @@ body { background: #ffffff; color: black; }
 class TQHostAddressPrivate;
 
 typedef struct {
-    Q_UINT8 c[16];
+    TQ_UINT8 c[16];
 } Q_IPV6ADDR;
 
 class TQM_EXPORT_NETWORK TQHostAddress
 {
 public:
     TQHostAddress();
-    TQHostAddress( Q_UINT32 ip4Addr );
-    TQHostAddress( Q_UINT8 *ip6Addr );
+    TQHostAddress( TQ_UINT32 ip4Addr );
+    TQHostAddress( TQ_UINT8 *ip6Addr );
     TQHostAddress(const Q_IPV6ADDR &amp;ip6Addr);
 #ifndef QT_NO_STRINGLIST
     TQHostAddress(const TQString &amp;address);
@@ -109,16 +109,16 @@ public:
 
     TQHostAddress &amp; operator=( const TQHostAddress &amp; );
 
-    void setAddress( Q_UINT32 ip4Addr );
-    void setAddress( Q_UINT8 *ip6Addr );
+    void setAddress( TQ_UINT32 ip4Addr );
+    void setAddress( TQ_UINT8 *ip6Addr );
 #ifndef QT_NO_STRINGLIST
     bool setAddress( const TQString&amp; address );
 #endif
     bool	 isIp4Addr()	 const; // obsolete
-    Q_UINT32	 ip4Addr()	 const; // obsolete
+    TQ_UINT32	 ip4Addr()	 const; // obsolete
 
     bool	 isIPv4Address() const;
-    Q_UINT32	 toIPv4Address() const;
+    TQ_UINT32	 toIPv4Address() const;
     bool	 isIPv6Address() const;
     Q_IPV6ADDR	 toIPv6Address() const;
 

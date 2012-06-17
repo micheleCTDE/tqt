@@ -179,7 +179,7 @@ public:
     void append( TQByteArray *ba );
     void clear();
 
-    bool consumeBytes( Q_ULONG nbytes, char *sink );
+    bool consumeBytes( TQ_ULONG nbytes, char *sink );
     TQByteArray readAll();
     bool scanNewline( TQByteArray *store );
     bool canReadLine() const;

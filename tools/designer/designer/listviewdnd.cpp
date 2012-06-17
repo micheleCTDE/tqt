@@ -270,7 +270,7 @@ ListViewItemDrag::ListViewItemDrag( ListViewItemList & items, TQWidget * parent,
     : TQStoredDrag( "qt/listviewitem", parent, name )
 {
     // ### FIX!
-    TQByteArray data( sizeof( Q_INT32 ) + sizeof( TQListViewItem ) * items.count() );
+    TQByteArray data( sizeof( TQ_INT32 ) + sizeof( TQListViewItem ) * items.count() );
     TQDataStream stream( data, IO_WriteOnly );
 
     stream << items.count();
@@ -327,11 +327,11 @@ TQDataStream & operator<< ( TQDataStream & stream, const TQListViewItem & item )
     int columns = item.listView()->columns();
     stream << columns;
  
-    Q_UINT8 b = 0;
+    TQ_UINT8 b = 0;
 
     int i;
     for ( i = 0; i < columns; i++ ) {
-	b = (Q_UINT8) ( item.text( i ) != TQString::null ); // does column i have a string ?
+	b = (TQ_UINT8) ( item.text( i ) != TQString::null ); // does column i have a string ?
 	stream << b;
 	if ( b ) {
 	    stream << item.text( i );
@@ -339,25 +339,25 @@ TQDataStream & operator<< ( TQDataStream & stream, const TQListViewItem & item )
     }
     
     for ( i = 0; i < columns; i++ ) {
-	b = (Q_UINT8) ( !!item.pixmap( i ) ); // does column i have a pixmap ?
+	b = (TQ_UINT8) ( !!item.pixmap( i ) ); // does column i have a pixmap ?
 	stream << b;
 	if ( b ) {
 	    stream << ( *item.pixmap( i ) );
 	}
     }
 
-    stream << (Q_UINT8) item.isOpen();
-    stream << (Q_UINT8) item.isSelectable();
-    stream << (Q_UINT8) item.isExpandable();
-    stream << (Q_UINT8) item.dragEnabled();
-    stream << (Q_UINT8) item.dropEnabled();
-    stream << (Q_UINT8) item.isVisible();
+    stream << (TQ_UINT8) item.isOpen();
+    stream << (TQ_UINT8) item.isSelectable();
+    stream << (TQ_UINT8) item.isExpandable();
+    stream << (TQ_UINT8) item.dragEnabled();
+    stream << (TQ_UINT8) item.dropEnabled();
+    stream << (TQ_UINT8) item.isVisible();
 
     for ( i = 0; i < columns; i++ ) {
-	stream << (Q_UINT8) item.renameEnabled( i );
+	stream << (TQ_UINT8) item.renameEnabled( i );
     }
 
-    stream << (Q_UINT8) item.multiLinesEnabled();
+    stream << (TQ_UINT8) item.multiLinesEnabled();
     stream << item.childCount();
 
     if ( item.childCount() > 0 ) {
@@ -373,10 +373,10 @@ TQDataStream & operator<< ( TQDataStream & stream, const TQListViewItem & item )
     
 TQDataStream & operator>> ( TQDataStream & stream, TQListViewItem & item )
 {
-    Q_INT32 columns;
+    TQ_INT32 columns;
     stream >> columns;
 
-    Q_UINT8 b = 0;
+    TQ_UINT8 b = 0;
 
     TQString text;
     int i;

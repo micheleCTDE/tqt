@@ -539,7 +539,7 @@ void TQSocketDevice::setSendBufferSize( uint size )
     Note that TQt always uses native byte order, i.e. 67 is 67 in TQt;
     there is no need to call htons().
 */
-Q_UINT16 TQSocketDevice::port() const
+TQ_UINT16 TQSocketDevice::port() const
 {
     return p;
 }

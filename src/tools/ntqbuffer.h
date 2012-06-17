@@ -65,11 +65,11 @@ public:
     Offset at() const;
     bool  at( Offset );
 
-    Q_LONG	  readBlock( char *p, Q_ULONG );
-    Q_LONG	  writeBlock( const char *p, Q_ULONG );
-    Q_LONG	  writeBlock( const TQByteArray& data )
+    TQ_LONG	  readBlock( char *p, TQ_ULONG );
+    TQ_LONG	  writeBlock( const char *p, TQ_ULONG );
+    TQ_LONG	  writeBlock( const TQByteArray& data )
 	      { return TQIODevice::writeBlock(data); }
-    Q_LONG	  readLine( char *p, Q_ULONG );
+    TQ_LONG	  readLine( char *p, TQ_ULONG );
 
     int	  getch();
     int	  putch( int );

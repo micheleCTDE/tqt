@@ -1459,7 +1459,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 	    switch ( mode ) {
                 case BPP16_8_3_M3:
                     CYCLE(
-                        Q_INT16* dst16 = (Q_INT16*)dst;
+                        TQ_INT16* dst16 = (TQ_INT16*)dst;
 		        for ( uint x=0; x<w; x++ ) {
 			    GET_PIXEL_DITHER_TC_OPT(<<8,<<3,>>3,0xf800,0x7e0,0x1f,5,6,5)
                             *dst16++ = pixel;
@@ -1468,7 +1468,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 		    break;
                 case BPP16_7_2_M3:
                     CYCLE(
-                        Q_INT16* dst16 = (Q_INT16*)dst;
+                        TQ_INT16* dst16 = (TQ_INT16*)dst;
 		        for ( uint x=0; x<w; x++ ) {
 			    GET_PIXEL_DITHER_TC_OPT(<<7,<<2,>>3,0x7c00,0x3e0,0x1f,5,5,5)
                             *dst16++ = pixel;
@@ -1509,7 +1509,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 		    break;
                 case BPP16_8_3_M3:
                     CYCLE(
-                        Q_INT16* dst16 = (Q_INT16*)dst;
+                        TQ_INT16* dst16 = (TQ_INT16*)dst;
 		        for ( uint x=0; x<w; x++ ) {
 			    GET_PIXEL_OPT(<<8,<<3,>>3,0xf800,0x7e0,0x1f)
                             *dst16++ = pixel;
@@ -1518,7 +1518,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 		    break;
                 case BPP16_7_2_M3:
                     CYCLE(
-                        Q_INT16* dst16 = (Q_INT16*)dst;
+                        TQ_INT16* dst16 = (TQ_INT16*)dst;
 		        for ( uint x=0; x<w; x++ ) {
 			    GET_PIXEL_OPT(<<7,<<2,>>3,0x7c00,0x3e0,0x1f)
                             *dst16++ = pixel;

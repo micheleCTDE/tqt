@@ -165,8 +165,8 @@ public:
 #endif
     TQVariant( int );
     TQVariant( uint );
-    TQVariant( Q_LLONG );
-    TQVariant( Q_ULLONG );
+    TQVariant( TQ_LLONG );
+    TQVariant( TQ_ULLONG );
     // ### Problems on some compilers ?
     TQVariant( bool, int );
     TQVariant( double );
@@ -218,8 +218,8 @@ public:
     const TQPen toPen() const;
     int toInt( bool * ok=0 ) const;
     uint toUInt( bool * ok=0 ) const;
-    Q_LLONG toLongLong( bool * ok=0 ) const;
-    Q_ULLONG toULongLong( bool * ok=0 ) const;
+    TQ_LLONG toLongLong( bool * ok=0 ) const;
+    TQ_ULLONG toULongLong( bool * ok=0 ) const;
     bool toBool() const;
     double toDouble( bool * ok=0 ) const;
 #ifndef QT_NO_TEMPLATE_VARIANT
@@ -268,8 +268,8 @@ public:
     TQPen& asPen();
     int& asInt();
     uint& asUInt();
-    Q_LLONG& asLongLong();
-    Q_ULLONG& asULongLong();
+    TQ_LLONG& asLongLong();
+    TQ_ULLONG& asULongLong();
     bool& asBool();
     double& asDouble();
 #ifndef QT_NO_TEMPLATE_VARIANT
@@ -302,8 +302,8 @@ private:
 	{
 	    uint u;
 	    int i;
-	    Q_LLONG ll;
-	    Q_ULLONG ull;
+	    TQ_LLONG ll;
+	    TQ_ULLONG ull;
 	    bool b;
 	    double d;
 	    void *ptr;

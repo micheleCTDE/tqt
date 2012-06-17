@@ -36,7 +36,7 @@
 
 #include <ntqdatastream.h>
 
-const Q_UINT32 UibMagic = 0xb77c61d8;
+const TQ_UINT32 UibMagic = 0xb77c61d8;
 
 enum BlockTag { Block_End = '$', Block_Actions = 'A', Block_Buddies = 'B',
 		Block_Connections = 'C', Block_Functions = 'F',
@@ -108,7 +108,7 @@ inline int UibStrTable::insertCString( const char *cstr )
 		return i;
 	}
 	for ( i = 0; i < len + 1; i++ )
-	    out << (Q_UINT8) cstr[i];
+	    out << (TQ_UINT8) cstr[i];
 	return nextPos;
     }
 }
@@ -117,7 +117,7 @@ inline int UibStrTable::insertString( const TQString& str )
 {
     if ( str.contains('\0') || str[0] == TQChar(0x7f) ) {
 	int nextPos = table.size();
-	out << (Q_UINT8) 0x7f;
+	out << (TQ_UINT8) 0x7f;
 	out << str;
 	return nextPos;
     } else {

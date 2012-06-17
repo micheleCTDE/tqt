@@ -92,18 +92,18 @@ public:
     TQString errorMessage() const;
     void clearError();
 
-    void connectToHost( const TQString & host, Q_UINT16 port )
+    void connectToHost( const TQString & host, TQ_UINT16 port )
     { socket.connectToHost( host, port ); }
 
     TQSocket::State socketState() const
     { return socket.state(); }
 
-    Q_ULONG bytesAvailable() const
+    TQ_ULONG bytesAvailable() const
     { return socket.bytesAvailable(); }
 
-    Q_LONG readBlock( char *data, Q_ULONG maxlen )
+    TQ_LONG readBlock( char *data, TQ_ULONG maxlen )
     {
-	Q_LONG read = socket.readBlock( data, maxlen );
+	TQ_LONG read = socket.readBlock( data, maxlen );
 	bytesDone += read;
 	return read;
     }
@@ -163,7 +163,7 @@ class TQFtpPI : public TQObject
 public:
     TQFtpPI( TQObject *parent = 0 );
 
-    void connectToHost( const TQString &host, Q_UINT16 port );
+    void connectToHost( const TQString &host, TQ_UINT16 port );
 
     bool sendCommands( const TQStringList &cmds );
     bool sendCommand( const TQString &cmd )
@@ -338,7 +338,7 @@ void TQFtpDTP::writeData()
 	const int blockSize = 16*1024;
 	char buf[blockSize];
 	while ( !data.dev->atEnd() && socket.bytesToWrite()==0 ) {
-	    Q_LONG read = data.dev->readBlock( buf, blockSize );
+	    TQ_LONG read = data.dev->readBlock( buf, blockSize );
 #if defined(TQFTPDTP_DEBUG)
 	    tqDebug( "TQFtpDTP::writeData: writeBlock() of size %d bytes", (int)read );
 #endif
@@ -562,7 +562,7 @@ void TQFtpDTP::socketReadyRead()
     } else {
 	if ( !is_ba && data.dev ) {
 	    TQByteArray ba( socket.bytesAvailable() );
-	    Q_LONG bytesRead = socket.readBlock( ba.data(), ba.size() );
+	    TQ_LONG bytesRead = socket.readBlock( ba.data(), ba.size() );
 	    if ( bytesRead < 0 ) {
 		// ### error handling
 		return;
@@ -654,7 +654,7 @@ TQFtpPI::TQFtpPI( TQObject *parent ) :
 	     SLOT(dtpConnectState(int)) );
 }
 
-void TQFtpPI::connectToHost( const TQString &host, Q_UINT16 port )
+void TQFtpPI::connectToHost( const TQString &host, TQ_UINT16 port )
 {
     emit connectState( TQFtp::HostLookup );
     commandSocket.connectToHost( host, port );
@@ -884,7 +884,7 @@ bool TQFtpPI::processReply()
 	} else {
 	    TQStringList lst = addrPortPattern.capturedTexts();
 	    TQString host = lst[1] + "." + lst[2] + "." + lst[3] + "." + lst[4];
-	    Q_UINT16 port = ( lst[5].toUInt() << 8 ) + lst[6].toUInt();
+	    TQ_UINT16 port = ( lst[5].toUInt() << 8 ) + lst[6].toUInt();
 	    waitForDtpToConnect = TRUE;
 	    dtp.connectToHost( host, port );
 	}
@@ -1448,7 +1448,7 @@ void TQFtp::init()
 
     \sa stateChanged() commandStarted() commandFinished()
 */
-int TQFtp::connectToHost( const TQString &host, Q_UINT16 port )
+int TQFtp::connectToHost( const TQString &host, TQ_UINT16 port )
 {
     TQStringList cmds;
     cmds << host;
@@ -1761,7 +1761,7 @@ int TQFtp::rawCommand( const TQString &command )
 
     \sa get() readyRead() readBlock() readAll()
 */
-Q_ULONG TQFtp::bytesAvailable() const
+TQ_ULONG TQFtp::bytesAvailable() const
 {
     TQFtpPrivate *d = ::d( this );
     return d->pi.dtp.bytesAvailable();
@@ -1773,7 +1773,7 @@ Q_ULONG TQFtp::bytesAvailable() const
 
     \sa get() readyRead() bytesAvailable() readAll()
 */
-Q_LONG TQFtp::readBlock( char *data, Q_ULONG maxlen )
+TQ_LONG TQFtp::readBlock( char *data, TQ_ULONG maxlen )
 {
     TQFtpPrivate *d = ::d( this );
     return d->pi.dtp.readBlock( data, maxlen );

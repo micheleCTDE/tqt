@@ -51,7 +51,7 @@
 class TQPrinterPrivate
 {
 public:
-    Q_UINT32 printerOptions;
+    TQ_UINT32 printerOptions;
     TQPrinter::PrintRange printRange;
 };
 

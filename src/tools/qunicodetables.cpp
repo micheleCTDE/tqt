@@ -239,7 +239,7 @@ print "#ifndef QT_NO_UNICODETABLES\n\n";
 # Print pages...
 #
 
-print "const Q_UINT8 TQUnicodeTables::unicode_info[] = {";
+print "const TQ_UINT8 TQUnicodeTables::unicode_info[] = {";
 print $rowtable_txt;
 $size += 256;
 print "\n\n";
@@ -252,7 +252,7 @@ print "// $size bytes\n\n";
 $rowtable_txt = "";
 $row_txt = "";
 $table_txt =
-    "const Q_UINT16 TQUnicodeTables::decomposition_map[] = {\n    0,\n";
+    "const TQ_UINT16 TQUnicodeTables::decomposition_map[] = {\n    0,\n";
 $pos = 1;
 for $row ( 0..255 ) {
     $nonzero=0;
@@ -286,7 +286,7 @@ for $row ( 0..255 ) {
 #
 print "$table_txt\n};\n\n";
 
-print "const Q_UINT16 TQUnicodeTables::decomposition_info[] = {";
+print "const TQ_UINT16 TQUnicodeTables::decomposition_info[] = {";
 print "$rowtable_txt\n";
 $size += 512;
 print $row_txt;
@@ -302,7 +302,7 @@ $pos = 1;
 $rowtable_txt = "";
 $row_txt = "";
 $table_txt =
-    "const Q_UINT16 TQUnicodeTables::ligature_map[] = {\n    0,\n";
+    "const TQ_UINT16 TQUnicodeTables::ligature_map[] = {\n    0,\n";
 for $lig_row ( 0..255 ) {
     $nonzero=0;
     $txt = "";
@@ -350,7 +350,7 @@ for $lig_row ( 0..255 ) {
 # Print ligature tables
 #
 print "$table_txt\n};\n\n";
-print "const Q_UINT16 TQUnicodeTables::ligature_info[] = {";
+print "const TQ_UINT16 TQUnicodeTables::ligature_info[] = {";
 print "$rowtable_txt\n\n";
 $size+=512;
 print $row_txt;
@@ -392,7 +392,7 @@ for $dir_row ( 0..255 ) {
 
 # Print pages...
 #
-print "const Q_UINT8 TQUnicodeTables::direction_info[] = {";
+print "const TQ_UINT8 TQUnicodeTables::direction_info[] = {";
 print "$rowtable_txt\n\n";
 $size+=256;
 print $row_txt;
@@ -427,7 +427,7 @@ for $combining_row ( 0..255 ) {
 
 # Print pages...
 #
-print "const Q_UINT8 TQUnicodeTables::combining_info[] = {";
+print "const TQ_UINT8 TQUnicodeTables::combining_info[] = {";
 print "$rowtable_txt\n\n";
 $size+=256;
 print $row_txt;
@@ -478,7 +478,7 @@ for $row ( 0..255 ) {
 
 # Print pages...
 #
-print "const Q_UINT16 TQUnicodeTables::case_info[] = {";
+print "const TQ_UINT16 TQUnicodeTables::case_info[] = {";
 print "$rowtable_txt\n\n";
 $size+=512;
 print $row_txt;
@@ -522,7 +522,7 @@ for $row ( 0..255 ) {
 
 # Print pages...
 #
-print "const Q_INT8 TQUnicodeTables::decimal_info[] = {";
+print "const TQ_INT8 TQUnicodeTables::decimal_info[] = {";
 print "$rowtable_txt\n\n";
 $size+=512;
 print $row_txt;
@@ -560,7 +560,7 @@ for $row ( 0..255 ) {
 
 # Print pages...
 #
-print "const Q_UINT8 TQUnicodeTables::line_break_info[] = {";
+print "const TQ_UINT8 TQUnicodeTables::line_break_info[] = {";
 print "$rowtable_txt\n\n";
 $size+=512;
 print $row_txt;
@@ -581,7 +581,7 @@ __END__
 
 #ifndef QT_NO_UNICODETABLES
 
-const Q_UINT8 TQUnicodeTables::unicode_info[] = {
+const TQ_UINT8 TQUnicodeTables::unicode_info[] = {
     1, 2, 3, 4, 5, 6, 7, 8,
     9, 10, 11, 12, 13, 14, 15, 16,
     17, 18, 19, 20, 21, 22, 23, 24,
@@ -2401,7 +2401,7 @@ const Q_UINT8 TQUnicodeTables::unicode_info[] = {
 
 // 14080 bytes
 
-const Q_UINT16 TQUnicodeTables::decomposition_map[] = {
+const TQ_UINT16 TQUnicodeTables::decomposition_map[] = {
     0,
     3, 0x00A0, 0x0020, 0,
     16, 0x00A8, 0x0020, 0x0308, 0,
@@ -6003,7 +6003,7 @@ const Q_UINT16 TQUnicodeTables::decomposition_map[] = {
 
 };
 
-const Q_UINT16 TQUnicodeTables::decomposition_info[] = {
+const TQ_UINT16 TQUnicodeTables::decomposition_info[] = {
     1, 2, 3, 4, 5, 6, 7, 8,
     8, 9, 10, 11, 12, 13, 14, 15,
     16, 8, 8, 8, 8, 8, 8, 8,
@@ -7261,7 +7261,7 @@ const Q_UINT16 TQUnicodeTables::decomposition_info[] = {
 
 // 67552 bytes
 
-const Q_UINT16 TQUnicodeTables::ligature_map[] = {
+const TQ_UINT16 TQUnicodeTables::ligature_map[] = {
     0,
     5567, 0,
     5552, 0,
@@ -7682,7 +7682,7 @@ const Q_UINT16 TQUnicodeTables::ligature_map[] = {
 
 };
 
-const Q_UINT16 TQUnicodeTables::ligature_info[] = {
+const TQ_UINT16 TQUnicodeTables::ligature_info[] = {
     1, 2, 3, 4, 5, 6, 7, 8,
     8, 9, 10, 11, 12, 13, 8, 14,
     15, 8, 8, 8, 8, 8, 8, 8,
@@ -8446,7 +8446,7 @@ const Q_UINT16 TQUnicodeTables::ligature_info[] = {
 
 // 14586 bytes
 
-const Q_UINT8 TQUnicodeTables::direction_info[] = {
+const TQ_UINT8 TQUnicodeTables::direction_info[] = {
     1, 2, 3, 4, 5, 6, 7, 8,
     2, 9, 10, 11, 12, 13, 14, 15,
     16, 2, 2, 2, 2, 2, 17, 18,
@@ -9804,7 +9804,7 @@ const Q_UINT8 TQUnicodeTables::direction_info[] = {
 
 // 25082 bytes
 
-const Q_UINT8 TQUnicodeTables::combining_info[] = {
+const TQ_UINT8 TQUnicodeTables::combining_info[] = {
     1, 1, 1, 2, 3, 4, 5, 6,
     1, 7, 8, 9, 10, 11, 12, 13,
     14, 1, 1, 1, 1, 1, 1, 15,
@@ -10502,7 +10502,7 @@ const Q_UINT8 TQUnicodeTables::combining_info[] = {
 
 // 30458 bytes
 
-const Q_UINT16 TQUnicodeTables::case_info[] = {
+const TQ_UINT16 TQUnicodeTables::case_info[] = {
     1, 2, 3, 4, 5, 6, 0, 0,
     0, 0, 0, 0, 0, 0, 0, 0,
     0, 0, 0, 0, 0, 0, 0, 0,
@@ -10902,7 +10902,7 @@ const Q_UINT16 TQUnicodeTables::case_info[] = {
 };
 // 36602 bytes
 
-const Q_INT8 TQUnicodeTables::decimal_info[] = {
+const TQ_INT8 TQUnicodeTables::decimal_info[] = {
     1, 0, 0, 0, 0, 0, 2, 0,
     0, 3, 3, 4, 3, 5, 6, 7,
     8, 0, 0, 9, 0, 0, 0, 10,
@@ -11405,7 +11405,7 @@ const Q_INT8 TQUnicodeTables::decimal_info[] = {
 
 #ifdef QT_NO_UNICODETABLES
 
-const Q_UINT8 TQUnicodeTables::latin1_line_break_info[] = {
+const TQ_UINT8 TQUnicodeTables::latin1_line_break_info[] = {
     19, 19, 19, 19, 19, 19, 19, 19,
     19, 15, 23, 19, 21, 22, 19, 19,
     19, 19, 19, 19, 19, 19, 19, 19,
@@ -11442,7 +11442,7 @@ const Q_UINT8 TQUnicodeTables::latin1_line_break_info[] = {
 
 #else
 
-const Q_UINT8 TQUnicodeTables::line_break_info[] = {
+const TQ_UINT8 TQUnicodeTables::line_break_info[] = {
     1, 2, 3, 4, 5, 6, 7, 8,
     2, 9, 10, 11, 12, 13, 14, 15,
     16, 17, 2, 18, 2, 2, 19, 20,
@@ -12937,7 +12937,7 @@ const Q_UINT8 TQUnicodeTables::line_break_info[] = {
 
 
 #ifndef QT_NO_UNICODETABLES
-const Q_UINT16 TQUnicodeTables::symmetricPairs[] = {
+const TQ_UINT16 TQUnicodeTables::symmetricPairs[] = {
     0x0028, 0x0029, 0x003C, 0x003E, 0x005B, 0x005D, 0x007B, 0x007D,
     0x00AB, 0x00BB, 0x2039, 0x203A, 0x2045, 0x2046, 0x207D, 0x207E,
     0x208D, 0x208E, 0x2208, 0x220B, 0x2209, 0x220C, 0x220A, 0x220D,
@@ -12990,7 +12990,7 @@ const int TQUnicodeTables::symmetricPairsSize =
   only include info for the first unicode range (latin1) when building
   without unicode tables.
 */
-const Q_UINT8 TQUnicodeTables::unicode_info[] = {
+const TQ_UINT8 TQUnicodeTables::unicode_info[] = {
     10, 10, 10, 10, 10, 10, 10, 10,
     10, 10, 10, 10, 10, 10, 10, 10,
     10, 10, 10, 10, 10, 10, 10, 10,

@@ -872,7 +872,7 @@ TQVariant TQODBCResult::data( int field )
 	const TQSqlFieldInfo info = d->rInf[ current ];
 	switch ( info.type() ) {
 	case TQVariant::LongLong:
-	    fieldCache[ current ] = TQVariant( (Q_LLONG) qGetBigIntData( d->hStmt, current, isNull ) );
+	    fieldCache[ current ] = TQVariant( (TQ_LLONG) qGetBigIntData( d->hStmt, current, isNull ) );
 	    nullCache[ current ] = isNull;
 	    break;
 	case TQVariant::Int:

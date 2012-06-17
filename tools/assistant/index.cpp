@@ -59,8 +59,8 @@ TQDataStream &operator>>( TQDataStream &s, Document &l )
 
 TQDataStream &operator<<( TQDataStream &s, const Document &l )
 {
-    s << (Q_INT16)l.docNumber;
-    s << (Q_INT16)l.frequency;
+    s << (TQ_INT16)l.docNumber;
+    s << (TQ_INT16)l.frequency;
     return s;
 }
 

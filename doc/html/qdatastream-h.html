@@ -108,34 +108,34 @@ public:
     int		 version() const;
     void	 setVersion( int );
 
-    TQDataStream &amp;operator&gt;&gt;( Q_INT8 &amp;i );
-    TQDataStream &amp;operator&gt;&gt;( Q_UINT8 &amp;i );
-    TQDataStream &amp;operator&gt;&gt;( Q_INT16 &amp;i );
-    TQDataStream &amp;operator&gt;&gt;( Q_UINT16 &amp;i );
-    TQDataStream &amp;operator&gt;&gt;( Q_INT32 &amp;i );
-    TQDataStream &amp;operator&gt;&gt;( Q_UINT32 &amp;i );
-    TQDataStream &amp;operator&gt;&gt;( Q_INT64 &amp;i );
-    TQDataStream &amp;operator&gt;&gt;( Q_UINT64 &amp;i );
+    TQDataStream &amp;operator&gt;&gt;( TQ_INT8 &amp;i );
+    TQDataStream &amp;operator&gt;&gt;( TQ_UINT8 &amp;i );
+    TQDataStream &amp;operator&gt;&gt;( TQ_INT16 &amp;i );
+    TQDataStream &amp;operator&gt;&gt;( TQ_UINT16 &amp;i );
+    TQDataStream &amp;operator&gt;&gt;( TQ_INT32 &amp;i );
+    TQDataStream &amp;operator&gt;&gt;( TQ_UINT32 &amp;i );
+    TQDataStream &amp;operator&gt;&gt;( TQ_INT64 &amp;i );
+    TQDataStream &amp;operator&gt;&gt;( TQ_UINT64 &amp;i );
 #if !defined(Q_OS_WIN64)
-    TQDataStream &amp;operator&gt;&gt;( Q_LONG &amp;i );
-    TQDataStream &amp;operator&gt;&gt;( Q_ULONG &amp;i );
+    TQDataStream &amp;operator&gt;&gt;( TQ_LONG &amp;i );
+    TQDataStream &amp;operator&gt;&gt;( TQ_ULONG &amp;i );
 #endif
 
     TQDataStream &amp;operator&gt;&gt;( float &amp;f );
     TQDataStream &amp;operator&gt;&gt;( double &amp;f );
     TQDataStream &amp;operator&gt;&gt;( char *&amp;str );
 
-    TQDataStream &amp;operator&lt;&lt;( Q_INT8 i );
-    TQDataStream &amp;operator&lt;&lt;( Q_UINT8 i );
-    TQDataStream &amp;operator&lt;&lt;( Q_INT16 i );
-    TQDataStream &amp;operator&lt;&lt;( Q_UINT16 i );
-    TQDataStream &amp;operator&lt;&lt;( Q_INT32 i );
-    TQDataStream &amp;operator&lt;&lt;( Q_UINT32 i );
-    TQDataStream &amp;operator&lt;&lt;( Q_INT64 i );
-    TQDataStream &amp;operator&lt;&lt;( Q_UINT64 i );
+    TQDataStream &amp;operator&lt;&lt;( TQ_INT8 i );
+    TQDataStream &amp;operator&lt;&lt;( TQ_UINT8 i );
+    TQDataStream &amp;operator&lt;&lt;( TQ_INT16 i );
+    TQDataStream &amp;operator&lt;&lt;( TQ_UINT16 i );
+    TQDataStream &amp;operator&lt;&lt;( TQ_INT32 i );
+    TQDataStream &amp;operator&lt;&lt;( TQ_UINT32 i );
+    TQDataStream &amp;operator&lt;&lt;( TQ_INT64 i );
+    TQDataStream &amp;operator&lt;&lt;( TQ_UINT64 i );
 #if !defined(Q_OS_WIN64)
-    TQDataStream &amp;operator&lt;&lt;( Q_LONG i );
-    TQDataStream &amp;operator&lt;&lt;( Q_ULONG i );
+    TQDataStream &amp;operator&lt;&lt;( TQ_LONG i );
+    TQDataStream &amp;operator&lt;&lt;( TQ_ULONG i );
 #endif
     TQDataStream &amp;operator&lt;&lt;( float f );
     TQDataStream &amp;operator&lt;&lt;( double f );
@@ -191,38 +191,38 @@ inline int TQDataStream::version() const
 inline void TQDataStream::setVersion( int v )
 { ver = v; }
 
-inline TQDataStream &amp;TQDataStream::operator&gt;&gt;( Q_UINT8 &amp;i )
-{ return *this &gt;&gt; (Q_INT8&amp;)i; }
+inline TQDataStream &amp;TQDataStream::operator&gt;&gt;( TQ_UINT8 &amp;i )
+{ return *this &gt;&gt; (TQ_INT8&amp;)i; }
 
-inline TQDataStream &amp;TQDataStream::operator&gt;&gt;( Q_UINT16 &amp;i )
-{ return *this &gt;&gt; (Q_INT16&amp;)i; }
+inline TQDataStream &amp;TQDataStream::operator&gt;&gt;( TQ_UINT16 &amp;i )
+{ return *this &gt;&gt; (TQ_INT16&amp;)i; }
 
-inline TQDataStream &amp;TQDataStream::operator&gt;&gt;( Q_UINT32 &amp;i )
-{ return *this &gt;&gt; (Q_INT32&amp;)i; }
+inline TQDataStream &amp;TQDataStream::operator&gt;&gt;( TQ_UINT32 &amp;i )
+{ return *this &gt;&gt; (TQ_INT32&amp;)i; }
 
-inline TQDataStream &amp;TQDataStream::operator&gt;&gt;( Q_UINT64 &amp;i )
-{ return *this &gt;&gt; (Q_INT64&amp;)i; }
+inline TQDataStream &amp;TQDataStream::operator&gt;&gt;( TQ_UINT64 &amp;i )
+{ return *this &gt;&gt; (TQ_INT64&amp;)i; }
 
 #if !defined(Q_OS_WIN64)
-inline TQDataStream &amp;TQDataStream::operator&gt;&gt;( Q_ULONG &amp;i )
-{ return *this &gt;&gt; (Q_LONG&amp;)i; }
+inline TQDataStream &amp;TQDataStream::operator&gt;&gt;( TQ_ULONG &amp;i )
+{ return *this &gt;&gt; (TQ_LONG&amp;)i; }
 #endif
 
-inline TQDataStream &amp;TQDataStream::operator&lt;&lt;( Q_UINT8 i )
-{ return *this &lt;&lt; (Q_INT8)i; }
+inline TQDataStream &amp;TQDataStream::operator&lt;&lt;( TQ_UINT8 i )
+{ return *this &lt;&lt; (TQ_INT8)i; }
 
-inline TQDataStream &amp;TQDataStream::operator&lt;&lt;( Q_UINT16 i )
-{ return *this &lt;&lt; (Q_INT16)i; }
+inline TQDataStream &amp;TQDataStream::operator&lt;&lt;( TQ_UINT16 i )
+{ return *this &lt;&lt; (TQ_INT16)i; }
 
-inline TQDataStream &amp;TQDataStream::operator&lt;&lt;( Q_UINT32 i )
-{ return *this &lt;&lt; (Q_INT32)i; }
+inline TQDataStream &amp;TQDataStream::operator&lt;&lt;( TQ_UINT32 i )
+{ return *this &lt;&lt; (TQ_INT32)i; }
 
-inline TQDataStream &amp;TQDataStream::operator&lt;&lt;( Q_UINT64 i )
-{ return *this &lt;&lt; (Q_INT64)i; }
+inline TQDataStream &amp;TQDataStream::operator&lt;&lt;( TQ_UINT64 i )
+{ return *this &lt;&lt; (TQ_INT64)i; }
 
 #if !defined(Q_OS_WIN64)
-inline TQDataStream &amp;TQDataStream::operator&lt;&lt;( Q_ULONG i )
-{ return *this &lt;&lt; (Q_LONG)i; }
+inline TQDataStream &amp;TQDataStream::operator&lt;&lt;( TQ_ULONG i )
+{ return *this &lt;&lt; (TQ_LONG)i; }
 #endif
 
 #endif // QT_NO_DATASTREAM

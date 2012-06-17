@@ -2611,7 +2611,7 @@ bool qt_wstate_iconified( WId winid )
 				 &length, &after, &data );
     bool iconic = FALSE;
     if ( r == Success && data && format == 32 ) {
-	// Q_UINT32 *wstate = (Q_UINT32*)data;
+	// TQ_UINT32 *wstate = (TQ_UINT32*)data;
 	unsigned long *wstate = (unsigned long *) data;
 	iconic = (*wstate == IconicState );
 	XFree( (char *)data );

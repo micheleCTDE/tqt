@@ -6949,7 +6949,7 @@ bool TQTextDocument::eat(const TQChar* doc, int length, int& pos, TQChar c)
 
 struct Entity {
     const char * name;
-    Q_UINT16 code;
+    TQ_UINT16 code;
 };
 
 static const Entity entitylist [] = {

@@ -299,8 +299,8 @@ public:
     Offset  size() const;
     Offset  at()   const;
     bool  at( Offset pos );
-    Q_LONG readBlock( char *p, Q_ULONG len );
-    Q_LONG writeBlock( const char *p, Q_ULONG len );
+    TQ_LONG readBlock( char *p, TQ_ULONG len );
+    TQ_LONG writeBlock( const char *p, TQ_ULONG len );
     int   getch();
     int   putch( int ch );
     int   ungetch( int ch );
@@ -396,7 +396,7 @@ bool TQStringBuffer::at( Offset pos )
 }
 
 
-Q_LONG TQStringBuffer::readBlock( char *p, Q_ULONG len )
+TQ_LONG TQStringBuffer::readBlock( char *p, TQ_ULONG len )
 {
 #if defined(QT_CHECK_STATE)
     TQ_CHECK_PTR( p );
@@ -423,7 +423,7 @@ Q_LONG TQStringBuffer::readBlock( char *p, Q_ULONG len )
     return len;
 }
 
-Q_LONG TQStringBuffer::writeBlock( const char *p, Q_ULONG len )
+TQ_LONG TQStringBuffer::writeBlock( const char *p, TQ_ULONG len )
 {
 #if defined(QT_CHECK_NULL)
     if ( p == 0 && len != 0 )

@@ -926,11 +926,11 @@ bool operator!=( const TQRect &r1, const TQRect &r2 )
 TQDataStream &operator<<( TQDataStream &s, const TQRect &r )
 {
     if ( s.version() == 1 )
-	s << (Q_INT16)r.left() << (Q_INT16)r.top()
-	  << (Q_INT16)r.right() << (Q_INT16)r.bottom();
+	s << (TQ_INT16)r.left() << (TQ_INT16)r.top()
+	  << (TQ_INT16)r.right() << (TQ_INT16)r.bottom();
     else
-	s << (Q_INT32)r.left() << (Q_INT32)r.top()
-	  << (Q_INT32)r.right() << (Q_INT32)r.bottom();
+	s << (TQ_INT32)r.left() << (TQ_INT32)r.top()
+	  << (TQ_INT32)r.right() << (TQ_INT32)r.bottom();
     return s;
 }
 
@@ -946,12 +946,12 @@ TQDataStream &operator<<( TQDataStream &s, const TQRect &r )
 TQDataStream &operator>>( TQDataStream &s, TQRect &r )
 {
     if ( s.version() == 1 ) {
-	Q_INT16 x1, y1, x2, y2;
+	TQ_INT16 x1, y1, x2, y2;
 	s >> x1; s >> y1; s >> x2; s >> y2;
 	r.setCoords( x1, y1, x2, y2 );
     }
     else {
-	Q_INT32 x1, y1, x2, y2;
+	TQ_INT32 x1, y1, x2, y2;
 	s >> x1; s >> y1; s >> x2; s >> y2;
 	r.setCoords( x1, y1, x2, y2 );
     }

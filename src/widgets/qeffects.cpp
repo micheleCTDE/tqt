@@ -307,18 +307,18 @@ void TQAlphaWidget::alphaBlend()
     switch( front.depth() ) {
     case 32:
 	{
-	    Q_UINT32** md = (Q_UINT32**)mixed.jumpTable();
-	    Q_UINT32** bd = (Q_UINT32**)back.jumpTable();
-	    Q_UINT32** fd = (Q_UINT32**)front.jumpTable();
+	    TQ_UINT32** md = (TQ_UINT32**)mixed.jumpTable();
+	    TQ_UINT32** bd = (TQ_UINT32**)back.jumpTable();
+	    TQ_UINT32** fd = (TQ_UINT32**)front.jumpTable();
 
 	    for (int sy = 0; sy < sh; sy++ ) {
-		Q_UINT32* bl = ((Q_UINT32*)bd[sy]);
-		Q_UINT32* fl = ((Q_UINT32*)fd[sy]);
+		TQ_UINT32* bl = ((TQ_UINT32*)bd[sy]);
+		TQ_UINT32* fl = ((TQ_UINT32*)fd[sy]);
 		for (int sx = 0; sx < sw; sx++ ) {
-		    Q_UINT32 bp = bl[sx];
-		    Q_UINT32 fp = fl[sx];
+		    TQ_UINT32 bp = bl[sx];
+		    TQ_UINT32 fp = fl[sx];
 
-		    ((Q_UINT32*)(md[sy]))[sx] =  tqRgb(int (tqRed(bp)*ia + tqRed(fp)*alpha),
+		    ((TQ_UINT32*)(md[sy]))[sx] =  tqRgb(int (tqRed(bp)*ia + tqRed(fp)*alpha),
 						    int (tqGreen(bp)*ia + tqGreen(fp)*alpha),
 						    int (tqBlue(bp)*ia + tqBlue(fp)*alpha) );
 		}

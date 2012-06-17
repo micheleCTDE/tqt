@@ -415,7 +415,7 @@ void qt_term_destination(j_compress_ptr cinfo)
 {
     my_jpeg_destination_mgr* dest = (my_jpeg_destination_mgr*)cinfo->dest;
     TQIODevice* dev = dest->iio->ioDevice();
-    Q_LONG n = max_buf - dest->free_in_buffer;
+    TQ_LONG n = max_buf - dest->free_in_buffer;
 
     if ( dev->writeBlock( (char*)dest->buffer, n ) != n )
 	qt_exit_on_error(cinfo, dev);

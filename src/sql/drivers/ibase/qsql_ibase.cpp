@@ -495,10 +495,10 @@ bool TQIBaseResult::exec()
 	    switch(d->inda->sqlvar[para].sqltype & ~1) {
 	    case SQL_INT64:
 		if (d->inda->sqlvar[para].sqlscale < 0)
-		    *((Q_LLONG*)d->inda->sqlvar[para].sqldata) = Q_LLONG(val.toDouble() * 
+		    *((TQ_LLONG*)d->inda->sqlvar[para].sqldata) = TQ_LLONG(val.toDouble() * 
 									 pow(10.0, d->inda->sqlvar[para].sqlscale * -1));
 		else
-		    *((Q_LLONG*)d->inda->sqlvar[para].sqldata) = val.toLongLong();
+		    *((TQ_LLONG*)d->inda->sqlvar[para].sqldata) = val.toLongLong();
 		break;
 	    case SQL_LONG:
 		*((long*)d->inda->sqlvar[para].sqldata) = (long)val.toLongLong();
@@ -650,15 +650,15 @@ bool TQIBaseResult::gotoNext(TQtSqlCachedResult::RowCache* row)
 	    break;
 	case SQL_INT64:
 	    if (d->sqlda->sqlvar[i].sqlscale < 0)
-		(*row)[i] = *(Q_LLONG*)buf * pow(10.0, d->sqlda->sqlvar[i].sqlscale);
+		(*row)[i] = *(TQ_LLONG*)buf * pow(10.0, d->sqlda->sqlvar[i].sqlscale);
 	    else
-		(*row)[i] = TQVariant(*(Q_LLONG*)buf);
+		(*row)[i] = TQVariant(*(TQ_LLONG*)buf);
 	    break;
 	case SQL_LONG:
 	    if (sizeof(int) == sizeof(long)) //dear compiler: please optimize me out.
 		(*row)[i] = TQVariant((int)(*(long*)buf));
 	    else
-		(*row)[i] = TQVariant((Q_LLONG)(*(long*)buf));
+		(*row)[i] = TQVariant((TQ_LLONG)(*(long*)buf));
 	    break;
 	case SQL_SHORT:
 	    (*row)[i] = TQVariant((int)(*(short*)buf));

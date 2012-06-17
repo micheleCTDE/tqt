@@ -174,7 +174,7 @@ class TQApplication;
 
 // Global platform-independent types and functions
 
-typedef Q_INT32 TQCOORD;				// coordinate type
+typedef TQ_INT32 TQCOORD;				// coordinate type
 const TQCOORD TQCOORD_MAX =  2147483647;
 const TQCOORD TQCOORD_MIN = -TQCOORD_MAX - 1;
 

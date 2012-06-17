@@ -93,22 +93,22 @@ public:
 
     class TQM_EXPORT_DNS MailServer {
     public:
-	MailServer( const TQString & n=TQString::null, Q_UINT16 p=0 )
+	MailServer( const TQString & n=TQString::null, TQ_UINT16 p=0 )
 	    :name(n), priority(p) {}
 	TQString name;
-	Q_UINT16 priority;
+	TQ_UINT16 priority;
 	Q_DUMMY_COMPARISON_OPERATOR(MailServer)
     };
     TQValueList<MailServer> mailServers() const;
 
     class TQM_EXPORT_DNS Server {
     public:
-	Server(const TQString & n=TQString::null, Q_UINT16 p=0, Q_UINT16 w=0, Q_UINT16 po=0 )
+	Server(const TQString & n=TQString::null, TQ_UINT16 p=0, TQ_UINT16 w=0, TQ_UINT16 po=0 )
 	    : name(n), priority(p), weight(w), port(po) {}
 	TQString name;
-	Q_UINT16 priority;
-	Q_UINT16 weight;
-	Q_UINT16 port;
+	TQ_UINT16 priority;
+	TQ_UINT16 weight;
+	TQ_UINT16 port;
 	Q_DUMMY_COMPARISON_OPERATOR(Server)
     };
     TQValueList<Server> servers() const;

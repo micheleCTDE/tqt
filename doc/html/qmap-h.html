@@ -884,9 +884,9 @@ Q_INLINE_TEMPLATES void TQMap&lt;Key,T&gt;::detachInternal()
 template&lt;class Key, class T&gt;
 Q_INLINE_TEMPLATES TQDataStream&amp; operator&gt;&gt;( TQDataStream&amp; s, TQMap&lt;Key,T&gt;&amp; m ) {
     m.clear();
-    Q_UINT32 c;
+    TQ_UINT32 c;
     s &gt;&gt; c;
-    for( Q_UINT32 i = 0; i &lt; c; ++i ) {
+    for( TQ_UINT32 i = 0; i &lt; c; ++i ) {
 	Key k; T t;
 	s &gt;&gt; k &gt;&gt; t;
 	m.insert( k, t );
@@ -899,7 +899,7 @@ Q_INLINE_TEMPLATES TQDataStream&amp; operator&gt;&gt;( TQDataStream&amp; s, TQMa
 
 template&lt;class Key, class T&gt;
 Q_INLINE_TEMPLATES TQDataStream&amp; operator&lt;&lt;( TQDataStream&amp; s, const TQMap&lt;Key,T&gt;&amp; m ) {
-    s &lt;&lt; (Q_UINT32)m.size();
+    s &lt;&lt; (TQ_UINT32)m.size();
     TQMapConstIterator&lt;Key,T&gt; it = m.begin();
     for( ; it != m.end(); ++it )
 	s &lt;&lt; it.key() &lt;&lt; it.data();

@@ -306,7 +306,7 @@ public:
 
     void itemize( int mode = Full );
 
-    static void bidiReorder( int numRuns, const Q_UINT8 *levels, int *visualOrder );
+    static void bidiReorder( int numRuns, const TQ_UINT8 *levels, int *visualOrder );
 
     const TQCharAttributes *attributes();
     void shape( int item ) const;

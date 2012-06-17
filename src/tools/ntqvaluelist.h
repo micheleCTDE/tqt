@@ -640,9 +640,9 @@ template <class T>
 Q_INLINE_TEMPLATES TQDataStream& operator>>( TQDataStream& s, TQValueList<T>& l )
 {
     l.clear();
-    Q_UINT32 c;
+    TQ_UINT32 c;
     s >> c;
-    for( Q_UINT32 i = 0; i < c; ++i )
+    for( TQ_UINT32 i = 0; i < c; ++i )
     {
 	T t;
 	s >> t;
@@ -656,7 +656,7 @@ Q_INLINE_TEMPLATES TQDataStream& operator>>( TQDataStream& s, TQValueList<T>& l 
 template <class T>
 Q_INLINE_TEMPLATES TQDataStream& operator<<( TQDataStream& s, const TQValueList<T>& l )
 {
-    s << (Q_UINT32)l.size();
+    s << (TQ_UINT32)l.size();
     TQValueListConstIterator<T> it = l.begin();
     for( ; it != l.end(); ++it )
 	s << *it;
