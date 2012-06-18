@@ -333,7 +333,7 @@ void HelpDialog::loadIndexFile()
     editIndex->setEnabled(FALSE);
 
     TQDataStream ds( &indexFile );
-    Q_UINT32 fileAges;
+    TQ_UINT32 fileAges;
     ds >> fileAges;
     if ( fileAges != getFileAges() ) {
 	indexFile.close();
@@ -376,12 +376,12 @@ void HelpDialog::loadIndexFile()
     editIndex->setEnabled(TRUE);
 }
 
-Q_UINT32 HelpDialog::getFileAges()
+TQ_UINT32 HelpDialog::getFileAges()
 {
     TQStringList addDocuFiles = Config::configuration()->docFiles();
     TQStringList::const_iterator i = addDocuFiles.begin();
 
-    Q_UINT32 fileAges = 0;
+    TQ_UINT32 fileAges = 0;
     for( ; i != addDocuFiles.end(); ++i ) {
 	TQFileInfo fi( *i );
 	if ( fi.exists() )
@@ -406,7 +406,7 @@ void HelpDialog::buildKeywordDB()
     processEvents();
 
     TQValueList<IndexKeyword> lst;
-    Q_UINT32 fileAges = 0;
+    TQ_UINT32 fileAges = 0;
     for( i = addDocuFiles.begin(); i != addDocuFiles.end(); i++ ){
 	TQFile file( *i );
 	if ( !file.exists() ) {
@@ -497,7 +497,7 @@ void HelpDialog::getAllContents()
     }
 
     TQDataStream ds( &contentFile );
-    Q_UINT32 fileAges;
+    TQ_UINT32 fileAges;
     ds >> fileAges;
     if ( fileAges != getFileAges() ) {
 	contentFile.close();
@@ -520,7 +520,7 @@ void HelpDialog::buildContentDict()
 {
     TQStringList docuFiles = Config::configuration()->docFiles();
 
-    Q_UINT32 fileAges = 0;
+    TQ_UINT32 fileAges = 0;
     for( TQStringList::iterator it = docuFiles.begin(); it != docuFiles.end(); it++ ) {
 	TQFile file( *it );
 	if ( !file.exists() ) {

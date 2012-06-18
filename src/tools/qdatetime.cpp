@@ -2523,7 +2523,7 @@ TQDateTime TQDateTime::fromString( const TQString& s, TQt::DateFormat f )
 
 TQDataStream &operator<<( TQDataStream &s, const TQDate &d )
 {
-    return s << (Q_UINT32)(d.jd);
+    return s << (TQ_UINT32)(d.jd);
 }
 
 /*!
@@ -2536,7 +2536,7 @@ TQDataStream &operator<<( TQDataStream &s, const TQDate &d )
 
 TQDataStream &operator>>( TQDataStream &s, TQDate &d )
 {
-    Q_UINT32 jd;
+    TQ_UINT32 jd;
     s >> jd;
     d.jd = jd;
     return s;
@@ -2552,7 +2552,7 @@ TQDataStream &operator>>( TQDataStream &s, TQDate &d )
 
 TQDataStream &operator<<( TQDataStream &s, const TQTime &t )
 {
-    return s << (Q_UINT32)(t.ds);
+    return s << (TQ_UINT32)(t.ds);
 }
 
 /*!
@@ -2565,7 +2565,7 @@ TQDataStream &operator<<( TQDataStream &s, const TQTime &t )
 
 TQDataStream &operator>>( TQDataStream &s, TQTime &t )
 {
-    Q_UINT32 ds;
+    TQ_UINT32 ds;
     s >> ds;
     t.ds = ds;
     return s;

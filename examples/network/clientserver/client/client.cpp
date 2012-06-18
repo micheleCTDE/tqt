@@ -22,7 +22,7 @@ class Client : public TQVBox
 {
     TQ_OBJECT
 public:
-    Client( const TQString &host, Q_UINT16 port )
+    Client( const TQString &host, TQ_UINT16 port )
     {
 	// GUI layout
 	infoText = new TQTextView( this );

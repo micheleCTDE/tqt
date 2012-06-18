@@ -164,7 +164,7 @@ void TQRegion::exec( const TQByteArray &buffer, int ver )
     int test_cnt = 0;
 #endif
     while ( !s.eof() ) {
-	Q_INT32 id;
+	TQ_INT32 id;
 	if ( s.version() == 1 ) {
 	    int id_int;
 	    s >> id_int;
@@ -210,7 +210,7 @@ void TQRegion::exec( const TQByteArray &buffer, int ver )
 	    }
 	} else if ( id == TQRGN_RECTS ) {
 	    // (This is the only form used in TQt 2.0)
-	    Q_UINT32 n;
+	    TQ_UINT32 n;
 	    s >> n;
 	    TQRect r;
 	    for ( int i=0; i<(int)n; i++ ) {
@@ -241,22 +241,22 @@ TQDataStream &operator<<( TQDataStream &s, const TQRegion &r )
 {
     TQMemArray<TQRect> a = r.rects();
     if ( a.isEmpty() ) {
-	s << (Q_UINT32)0;
+	s << (TQ_UINT32)0;
     } else {
 	if ( s.version() == 1 ) {
 	    int i;
 	    for ( i=(int)a.size()-1; i>0; i-- ) {
-		s << (Q_UINT32)(12+i*24);
+		s << (TQ_UINT32)(12+i*24);
 		s << (int)TQRGN_OR;
 	    }
 	    for ( i=0; i<(int)a.size(); i++ ) {
-		s << (Q_UINT32)(4+8) << (int)TQRGN_SETRECT << a[i];
+		s << (TQ_UINT32)(4+8) << (int)TQRGN_SETRECT << a[i];
 	    }
 	}
 	else {
-	    s << (Q_UINT32)(4+4+16*a.size()); // 16: storage size of TQRect
-	    s << (Q_INT32)TQRGN_RECTS;
-	    s << (Q_UINT32)a.size();
+	    s << (TQ_UINT32)(4+4+16*a.size()); // 16: storage size of TQRect
+	    s << (TQ_INT32)TQRGN_RECTS;
+	    s << (TQ_UINT32)a.size();
 	    for ( int i=0; i<(int)a.size(); i++ )
 		s << a[i];
 	}

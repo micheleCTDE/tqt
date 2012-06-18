@@ -679,7 +679,7 @@ TQMembuf::~TQMembuf()
     buffer and copies it into \a sink. If \a sink is a 0 pointer
     the data goes into the nirvana.
 */
-bool TQMembuf::consumeBytes( Q_ULONG nbytes, char *sink )
+bool TQMembuf::consumeBytes( TQ_ULONG nbytes, char *sink )
 {
     if ( nbytes <= 0 || nbytes > _size )
 	return FALSE;

@@ -397,9 +397,9 @@ void TQPoint::warningDivByZero()
 TQDataStream &operator<<( TQDataStream &s, const TQPoint &p )
 {
     if ( s.version() == 1 )
-	s << (Q_INT16)p.x() << (Q_INT16)p.y();
+	s << (TQ_INT16)p.x() << (TQ_INT16)p.y();
     else
-	s << (Q_INT32)p.x() << (Q_INT32)p.y();
+	s << (TQ_INT32)p.x() << (TQ_INT32)p.y();
     return s;
 }
 
@@ -415,12 +415,12 @@ TQDataStream &operator<<( TQDataStream &s, const TQPoint &p )
 TQDataStream &operator>>( TQDataStream &s, TQPoint &p )
 {
     if ( s.version() == 1 ) {
-	Q_INT16 x, y;
+	TQ_INT16 x, y;
 	s >> x;  p.rx() = x;
 	s >> y;  p.ry() = y;
     }
     else {
-	Q_INT32 x, y;
+	TQ_INT32 x, y;
 	s >> x;  p.rx() = x;
 	s >> y;  p.ry() = y;
     }

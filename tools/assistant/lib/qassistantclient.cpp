@@ -230,7 +230,7 @@ void TQAssistantClient::openAssistant()
 void TQAssistantClient::readPort()
 {
     TQString p = proc->readLineStdout();
-    Q_UINT16 port = p.toUShort();
+    TQ_UINT16 port = p.toUShort();
     if ( port == 0 ) {
 	emit error( tr( "Cannot connect to TQt Assistant." ) );
 	return;

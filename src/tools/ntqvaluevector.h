@@ -547,10 +547,10 @@ template<class T>
 Q_INLINE_TEMPLATES TQDataStream& operator>>( TQDataStream& s, TQValueVector<T>& v )
 {
     v.clear();
-    Q_UINT32 c;
+    TQ_UINT32 c;
     s >> c;
     v.resize( c );
-    for( Q_UINT32 i = 0; i < c; ++i )
+    for( TQ_UINT32 i = 0; i < c; ++i )
     {
 	T t;
 	s >> t;
@@ -562,7 +562,7 @@ Q_INLINE_TEMPLATES TQDataStream& operator>>( TQDataStream& s, TQValueVector<T>& 
 template<class T>
 Q_INLINE_TEMPLATES TQDataStream& operator<<( TQDataStream& s, const TQValueVector<T>& v )
 {
-    s << (Q_UINT32)v.size();
+    s << (TQ_UINT32)v.size();
     // ### use typename TQValueVector<T>::const_iterator once all supported
     // ### compilers know about the 'typename' keyword.
     const T* it = v.begin();

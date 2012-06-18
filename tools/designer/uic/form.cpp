@@ -1383,7 +1383,7 @@ void Uic::createFormImpl( const TQDomElement &e )
 		      2.  If the type is 'bool', we return 'FALSE'.
 
 		      3.  If the type is 'unsigned long' or
-			  'Q_UINT16' or 'double' or similar, we
+			  'TQ_UINT16' or 'double' or similar, we
 			  return '0'.
 
 		      4.  If the type is 'Foo *', we return '0'.

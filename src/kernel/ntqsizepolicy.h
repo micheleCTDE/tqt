@@ -73,7 +73,7 @@ public:
     TQSizePolicy() : data( 0 ) { }
 
     TQSizePolicy( SizeType hor, SizeType ver, bool hfw = FALSE )
-	: data( hor | (ver<<HSize) | (hfw ? (Q_UINT32)(1<<2*HSize) : 0) ) { }
+	: data( hor | (ver<<HSize) | (hfw ? (TQ_UINT32)(1<<2*HSize) : 0) ) { }
     TQSizePolicy( SizeType hor, SizeType ver, uchar hors, uchar vers, bool hfw = FALSE );
 
     SizeType horData() const { return (SizeType)( data & HMask ); }
@@ -90,12 +90,12 @@ public:
 			     (int)(horData() & ExpMask ? Horizontally : 0) );
     }
 
-    void setHorData( SizeType d ) { data = (Q_UINT32)(data & ~HMask) | d; }
-    void setVerData( SizeType d ) { data = (Q_UINT32)(data & ~(HMask << HSize)) |
+    void setHorData( SizeType d ) { data = (TQ_UINT32)(data & ~HMask) | d; }
+    void setVerData( SizeType d ) { data = (TQ_UINT32)(data & ~(HMask << HSize)) |
 					   (d << HSize); }
 
-    void setHeightForWidth( bool b ) { data = b ? (Q_UINT32)( data | ( 1 << 2*HSize ) )
-					      : (Q_UINT32)( data & ~( 1 << 2*HSize ) );  }
+    void setHeightForWidth( bool b ) { data = b ? (TQ_UINT32)( data | ( 1 << 2*HSize ) )
+					      : (TQ_UINT32)( data & ~( 1 << 2*HSize ) );  }
     bool hasHeightForWidth() const { return data & ( 1 << 2*HSize ); }
 
     bool operator==( const TQSizePolicy& s ) const { return data == s.data; }
@@ -109,13 +109,13 @@ public:
     inline void transpose();
 
 private:
-    TQSizePolicy( int i ) : data( (Q_UINT32)i ) { }
+    TQSizePolicy( int i ) : data( (TQ_UINT32)i ) { }
 
-    Q_UINT32 data;
+    TQ_UINT32 data;
 };
 
 inline TQSizePolicy::TQSizePolicy( SizeType hor, SizeType ver, uchar hors, uchar vers, bool hfw )
-    : data( hor | (ver<<HSize) | (hfw ? (Q_UINT32)(1<<2*HSize) : 0) ) {
+    : data( hor | (ver<<HSize) | (hfw ? (TQ_UINT32)(1<<2*HSize) : 0) ) {
     setHorStretch( hors );
     setVerStretch( vers );
 }

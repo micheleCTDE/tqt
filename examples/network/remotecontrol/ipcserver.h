@@ -8,7 +8,7 @@ class IpcServer : public TQServerSocket
     TQ_OBJECT
 
 public:
-    IpcServer( Q_UINT16 port, TQObject *parent );
+    IpcServer( TQ_UINT16 port, TQObject *parent );
 
     void newConnection( int socket );
 

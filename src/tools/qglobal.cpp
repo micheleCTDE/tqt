@@ -113,7 +113,7 @@ bool tqSysInfo( int *wordSize, bool *bigEndian )
     }
 
     si_wordSize = 0;
-    Q_ULONG n = (Q_ULONG)(~0);
+    TQ_ULONG n = (TQ_ULONG)(~0);
     while ( n ) {				// detect word size
 	si_wordSize++;
 	n /= 2;
@@ -128,8 +128,8 @@ bool tqSysInfo( int *wordSize, bool *bigEndian )
 #endif
 	return FALSE;
     }
-    if ( sizeof(Q_INT8) != 1 || sizeof(Q_INT16) != 2 || sizeof(Q_INT32) != 4 ||
-	 sizeof(Q_ULONG)*8 != si_wordSize || sizeof(float) != 4 || sizeof(double) != 8 ) {
+    if ( sizeof(TQ_INT8) != 1 || sizeof(TQ_INT16) != 2 || sizeof(TQ_INT32) != 4 ||
+	 sizeof(TQ_ULONG)*8 != si_wordSize || sizeof(float) != 4 || sizeof(double) != 8 ) {
 #if defined(QT_CHECK_RANGE)
 	tqFatal( "qSysInfo: Unsupported system data type size" );
 #endif

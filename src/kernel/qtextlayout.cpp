@@ -369,9 +369,9 @@ TQTextLayout::Result TQTextLayout::endLine( int x, int y, int alignment,
     int available = d->lineWidth;
     int numRuns = 0;
     int numSpaceItems = 0;
-    Q_UINT8 _levels[128];
+    TQ_UINT8 _levels[128];
     int _visual[128];
-    Q_UINT8 *levels = _levels;
+    TQ_UINT8 *levels = _levels;
     int *visual = _visual;
     int i;
     TQTextLayout::Result result = LineEmpty;
@@ -504,7 +504,7 @@ TQTextLayout::Result TQTextLayout::endLine( int x, int y, int alignment,
 
     numRuns = d->currentItem - d->firstItemInLine - numSpaceItems;
     if ( numRuns > 127 ) {
-	levels = new Q_UINT8[numRuns];
+	levels = new TQ_UINT8[numRuns];
 	visual = new int[numRuns];
     }
 

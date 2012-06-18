@@ -94,7 +94,7 @@ private:
     int a;
     int s;
     T *ptr;
-    Q_UINT64 array[((Prealloc * sizeof(T)) / sizeof(Q_UINT64)) + 1];
+    TQ_UINT64 array[((Prealloc * sizeof(T)) / sizeof(TQ_UINT64)) + 1];
 };
 
 template <class T>

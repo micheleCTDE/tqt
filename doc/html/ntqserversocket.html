@@ -38,12 +38,12 @@ body { background: #ffffff; color: black; }
 <p><a href="qserversocket-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
-<li class=fn><a href="#TQServerSocket"><b>TQServerSocket</b></a> ( Q_UINT16&nbsp;port, int&nbsp;backlog = 1, TQObject&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
-<li class=fn><a href="#TQServerSocket-2"><b>TQServerSocket</b></a> ( const&nbsp;TQHostAddress&nbsp;&amp;&nbsp;address, Q_UINT16&nbsp;port, int&nbsp;backlog = 1, TQObject&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
+<li class=fn><a href="#TQServerSocket"><b>TQServerSocket</b></a> ( TQ_UINT16&nbsp;port, int&nbsp;backlog = 1, TQObject&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
+<li class=fn><a href="#TQServerSocket-2"><b>TQServerSocket</b></a> ( const&nbsp;TQHostAddress&nbsp;&amp;&nbsp;address, TQ_UINT16&nbsp;port, int&nbsp;backlog = 1, TQObject&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
 <li class=fn><a href="#TQServerSocket-3"><b>TQServerSocket</b></a> ( TQObject&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
 <li class=fn>virtual <a href="#~TQServerSocket"><b>~TQServerSocket</b></a> ()</li>
 <li class=fn>bool <a href="#ok"><b>ok</b></a> () const</li>
-<li class=fn>Q_UINT16 <a href="#port"><b>port</b></a> () const</li>
+<li class=fn>TQ_UINT16 <a href="#port"><b>port</b></a> () const</li>
 <li class=fn>int <a href="#socket"><b>socket</b></a> () const</li>
 <li class=fn>virtual void <a href="#setSocket"><b>setSocket</b></a> ( int&nbsp;socket )</li>
 <li class=fn>TQHostAddress <a href="#address"><b>address</b></a> () const</li>
@@ -72,7 +72,7 @@ TQServerSocket cannot accept or reject connections conditionally.)
 <p> <p>See also <a href="ntqsocket.html">TQSocket</a>, <a href="ntqsocketdevice.html">TQSocketDevice</a>, <a href="ntqhostaddress.html">TQHostAddress</a>, <a href="ntqsocketnotifier.html">TQSocketNotifier</a>, and <a href="io.html">Input/Output and Networking</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQServerSocket"></a>TQServerSocket::TQServerSocket ( Q_UINT16&nbsp;port, int&nbsp;backlog = 1, <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQServerSocket"></a>TQServerSocket::TQServerSocket ( TQ_UINT16&nbsp;port, int&nbsp;backlog = 1, <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 Creates a server socket object, that will serve the given <em>port</em>
 on all the addresses of this host. If <em>port</em> is 0, TQServerSocket
@@ -84,7 +84,7 @@ constructor.
 that you don't accept any connections at all; you should specify a
 value larger than 0.
 
-<h3 class=fn><a name="TQServerSocket-2"></a>TQServerSocket::TQServerSocket ( const&nbsp;<a href="ntqhostaddress.html">TQHostAddress</a>&nbsp;&amp;&nbsp;address, Q_UINT16&nbsp;port, int&nbsp;backlog = 1, <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQServerSocket-2"></a>TQServerSocket::TQServerSocket ( const&nbsp;<a href="ntqhostaddress.html">TQHostAddress</a>&nbsp;&amp;&nbsp;address, TQ_UINT16&nbsp;port, int&nbsp;backlog = 1, <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 Creates a server socket object, that will serve the given <em>port</em>
 only on the given <em>address</em>. Use <em>backlog</em> to specify how many
@@ -132,7 +132,7 @@ newly accepted connection.
 </h3>
 Returns TRUE if the construction succeeded; otherwise returns FALSE.
 
-<h3 class=fn>Q_UINT16 <a name="port"></a>TQServerSocket::port () const
+<h3 class=fn>TQ_UINT16 <a name="port"></a>TQServerSocket::port () const
 </h3>
 Returns the port number on which this server socket listens. This
 is always non-zero; if you specify 0 in the constructor,

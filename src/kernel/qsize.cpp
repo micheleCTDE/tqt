@@ -401,9 +401,9 @@ void TQSize::warningDivByZero()
 TQDataStream &operator<<( TQDataStream &s, const TQSize &sz )
 {
     if ( s.version() == 1 )
-	s << (Q_INT16)sz.width() << (Q_INT16)sz.height();
+	s << (TQ_INT16)sz.width() << (TQ_INT16)sz.height();
     else
-	s << (Q_INT32)sz.width() << (Q_INT32)sz.height();
+	s << (TQ_INT32)sz.width() << (TQ_INT32)sz.height();
     return s;
 }
 
@@ -418,12 +418,12 @@ TQDataStream &operator<<( TQDataStream &s, const TQSize &sz )
 TQDataStream &operator>>( TQDataStream &s, TQSize &sz )
 {
     if ( s.version() == 1 ) {
-	Q_INT16 w, h;
+	TQ_INT16 w, h;
 	s >> w;  sz.rwidth() = w;
 	s >> h;  sz.rheight() = h;
     }
     else {
-	Q_INT32 w, h;
+	TQ_INT32 w, h;
 	s >> w;  sz.rwidth() = w;
 	s >> h;  sz.rheight() = h;
     }

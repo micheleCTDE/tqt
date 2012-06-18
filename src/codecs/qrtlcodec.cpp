@@ -426,13 +426,13 @@ static TQString visualOrder(TQString logical, TQChar::Direction basicDir)
     TQTextEngine e(logical, 0);
     e.direction = basicDir;
     e.itemize();
-    Q_UINT8 l[256];
-    Q_UINT8 *levels = l;
+    TQ_UINT8 l[256];
+    TQ_UINT8 *levels = l;
     int vo[256];
     int *visualOrder = vo;
     int nitems = e.items.size();
     if (nitems > 255) {
-	levels = new Q_UINT8[nitems];
+	levels = new TQ_UINT8[nitems];
 	visualOrder = new int[nitems];
     }
     int i;

@@ -141,7 +141,7 @@ Inherited by QByteArray and QPointArray.
 .SH RELATED FUNCTION DOCUMENTATION
 .in +1c
 .ti -1c
-.BI "Q_UINT16 \fBqChecksum\fR ( const char * data, uint len )"
+.BI "TQ_UINT16 \fBqChecksum\fR ( const char * data, uint len )"
 .br
 .ti -1c
 .BI "QDataStream & \fBoperator<<\fR ( QDataStream & s, const QByteArray & a )"
@@ -540,7 +540,7 @@ See also Format of the QDataStream operators.
 Reads a byte array into \fIa\fR from the stream \fIs\fR and returns a reference to the stream.
 .PP
 See also Format of the QDataStream operators.
-.SH "Q_UINT16 tqChecksum ( const char * data, uint len )"
+.SH "TQ_UINT16 tqChecksum ( const char * data, uint len )"
 Returns the CRC-16 checksum of \fIlen\fR bytes starting at \fIdata\fR.
 .PP
 The checksum is independent of the byte order (endianness).

@@ -44,7 +44,7 @@ body { background: #ffffff; color: black; }
 <li class=fn>enum <a href="#State-enum"><b>State</b></a> { Unconnected, HostLookup, Connecting, Connected, LoggedIn, Closing }</li>
 <li class=fn>enum <a href="#Error-enum"><b>Error</b></a> { NoError, UnknownError, HostNotFound, ConnectionRefused, NotConnected }</li>
 <li class=fn>enum <a href="#Command-enum"><b>Command</b></a> { None, ConnectToHost, Login, Close, List, Cd, Get, Put, Remove, Mkdir, Rmdir, Rename, RawCommand }</li>
-<li class=fn>int <a href="#connectToHost"><b>connectToHost</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;host, Q_UINT16&nbsp;port = 21 )</li>
+<li class=fn>int <a href="#connectToHost"><b>connectToHost</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;host, TQ_UINT16&nbsp;port = 21 )</li>
 <li class=fn>int <a href="#login"><b>login</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;user = TQString::null, const&nbsp;TQString&nbsp;&amp;&nbsp;password = TQString::null )</li>
 <li class=fn>int <a href="#close"><b>close</b></a> ()</li>
 <li class=fn>int <a href="#list"><b>list</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;dir = TQString::null )</li>
@@ -57,8 +57,8 @@ body { background: #ffffff; color: black; }
 <li class=fn>int <a href="#rmdir"><b>rmdir</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;dir )</li>
 <li class=fn>int <a href="#rename"><b>rename</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;oldname, const&nbsp;TQString&nbsp;&amp;&nbsp;newname )</li>
 <li class=fn>int <a href="#rawCommand"><b>rawCommand</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;command )</li>
-<li class=fn>Q_ULONG <a href="#bytesAvailable"><b>bytesAvailable</b></a> () const</li>
-<li class=fn>Q_LONG <a href="#readBlock"><b>readBlock</b></a> ( char&nbsp;*&nbsp;data, Q_ULONG&nbsp;maxlen )</li>
+<li class=fn>TQ_ULONG <a href="#bytesAvailable"><b>bytesAvailable</b></a> () const</li>
+<li class=fn>TQ_LONG <a href="#readBlock"><b>readBlock</b></a> ( char&nbsp;*&nbsp;data, TQ_ULONG&nbsp;maxlen )</li>
 <li class=fn>TQByteArray <a href="#readAll"><b>readAll</b></a> ()</li>
 <li class=fn>int <a href="#currentId"><b>currentId</b></a> () const</li>
 <li class=fn>TQIODevice * <a href="#currentDevice"><b>currentDevice</b></a> () const</li>
@@ -315,7 +315,7 @@ complete successfully.
 <p> <p>See also <a href="#clearPendingCommands">clearPendingCommands</a>().
 
 <p>Example: <a href="ftpclient-example.html#x744">network/ftpclient/ftpmainwindow.ui.h</a>.
-<h3 class=fn>Q_ULONG <a name="bytesAvailable"></a>TQFtp::bytesAvailable () const
+<h3 class=fn>TQ_ULONG <a name="bytesAvailable"></a>TQFtp::bytesAvailable () const
 </h3>
 Returns the number of bytes that can be read from the data socket
 at the moment.
@@ -373,7 +373,7 @@ the processing; otherwise <em>error</em> is FALSE.
 <p> <p>See also <a href="#commandFinished">commandFinished</a>() and <a href="#done">done</a>().
 
 <p>Example: <a href="ftpclient-example.html#x748">network/ftpclient/ftpmainwindow.ui.h</a>.
-<h3 class=fn>int <a name="connectToHost"></a>TQFtp::connectToHost ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;host, Q_UINT16&nbsp;port = 21 )
+<h3 class=fn>int <a name="connectToHost"></a>TQFtp::connectToHost ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;host, TQ_UINT16&nbsp;port = 21 )
 </h3>
 Connects to the FTP server <em>host</em> using port <em>port</em>.
 <p> The <a href="#stateChanged">stateChanged</a>() signal is emitted when the state of the
@@ -603,7 +603,7 @@ Reads all the bytes available from the data socket and returns
 them.
 <p> <p>See also <a href="#get">get</a>(), <a href="#readyRead">readyRead</a>(), <a href="#bytesAvailable">bytesAvailable</a>(), and <a href="#readBlock">readBlock</a>().
 
-<h3 class=fn>Q_LONG <a name="readBlock"></a>TQFtp::readBlock ( char&nbsp;*&nbsp;data, Q_ULONG&nbsp;maxlen )
+<h3 class=fn>TQ_LONG <a name="readBlock"></a>TQFtp::readBlock ( char&nbsp;*&nbsp;data, TQ_ULONG&nbsp;maxlen )
 </h3>
 Reads <em>maxlen</em> bytes from the data socket into <em>data</em> and
 returns the number of bytes read. Returns -1 if an error occurred.

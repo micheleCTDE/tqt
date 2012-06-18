@@ -497,7 +497,7 @@ bool TQGLContext::chooseContext( const TQGLContext* shareContext )
 				      d->paintDevice->handle(),
 				      choose_cmap( disp, (XVisualInfo *)vi ) );
 #else
-	gpm = (Q_UINT32)glXCreateGLXPixmap( disp, (XVisualInfo *)vi,
+	gpm = (TQ_UINT32)glXCreateGLXPixmap( disp, (XVisualInfo *)vi,
 					    d->paintDevice->handle() );
 #endif
 	if ( !gpm )
@@ -1236,7 +1236,7 @@ bool TQGLWidget::renderCxPm( TQPixmap* pm )
 				   choose_cmap( pm->x11Display(),
 						(XVisualInfo*)glcx->vi ) );
 #else
-    glPm = (Q_UINT32)glXCreateGLXPixmap( x11Display(),
+    glPm = (TQ_UINT32)glXCreateGLXPixmap( x11Display(),
 					 (XVisualInfo*)glcx->vi,
 					 (Pixmap)pm->handle() );
 #endif

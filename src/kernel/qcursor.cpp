@@ -159,7 +159,7 @@
 
 TQDataStream &operator<<( TQDataStream &s, const TQCursor &c )
 {
-    s << (Q_INT16)c.shape();			// write shape id to stream
+    s << (TQ_INT16)c.shape();			// write shape id to stream
     if ( c.shape() == TQt::BitmapCursor ) {		// bitmap cursor
 #if !defined(QT_NO_IMAGEIO)
 	s << *c.bitmap() << *c.mask();
@@ -180,7 +180,7 @@ TQDataStream &operator<<( TQDataStream &s, const TQCursor &c )
 
 TQDataStream &operator>>( TQDataStream &s, TQCursor &c )
 {
-    Q_INT16 shape;
+    TQ_INT16 shape;
     s >> shape;					// read shape id from stream
     if ( shape == TQt::BitmapCursor ) {		// read bitmap cursor
 #if !defined(QT_NO_IMAGEIO)

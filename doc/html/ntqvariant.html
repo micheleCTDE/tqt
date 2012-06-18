@@ -72,8 +72,8 @@ body { background: #ffffff; color: black; }
 <li class=fn><a href="#TQVariant-v"><b>TQVariant</b></a> ( const&nbsp;TQMap&lt;TQString,&nbsp;TQVariant&gt;&nbsp;&amp;&nbsp;val )</li>
 <li class=fn><a href="#TQVariant-w"><b>TQVariant</b></a> ( int&nbsp;val )</li>
 <li class=fn><a href="#TQVariant-x"><b>TQVariant</b></a> ( uint&nbsp;val )</li>
-<li class=fn><a href="#TQVariant-y"><b>TQVariant</b></a> ( Q_LLONG&nbsp;val )</li>
-<li class=fn><a href="#TQVariant-z"><b>TQVariant</b></a> ( Q_ULLONG&nbsp;val )</li>
+<li class=fn><a href="#TQVariant-y"><b>TQVariant</b></a> ( TQ_LLONG&nbsp;val )</li>
+<li class=fn><a href="#TQVariant-z"><b>TQVariant</b></a> ( TQ_ULLONG&nbsp;val )</li>
 <li class=fn><a href="#TQVariant-10"><b>TQVariant</b></a> ( bool&nbsp;val, int )</li>
 <li class=fn><a href="#TQVariant-11"><b>TQVariant</b></a> ( double&nbsp;val )</li>
 <li class=fn><a href="#TQVariant-12"><b>TQVariant</b></a> ( TQSizePolicy&nbsp;val )</li>
@@ -114,8 +114,8 @@ body { background: #ffffff; color: black; }
 <li class=fn>const TQPen <a href="#toPen"><b>toPen</b></a> () const</li>
 <li class=fn>int <a href="#toInt"><b>toInt</b></a> ( bool&nbsp;*&nbsp;ok = 0 ) const</li>
 <li class=fn>uint <a href="#toUInt"><b>toUInt</b></a> ( bool&nbsp;*&nbsp;ok = 0 ) const</li>
-<li class=fn>Q_LLONG <a href="#toLongLong"><b>toLongLong</b></a> ( bool&nbsp;*&nbsp;ok = 0 ) const</li>
-<li class=fn>Q_ULLONG <a href="#toULongLong"><b>toULongLong</b></a> ( bool&nbsp;*&nbsp;ok = 0 ) const</li>
+<li class=fn>TQ_LLONG <a href="#toLongLong"><b>toLongLong</b></a> ( bool&nbsp;*&nbsp;ok = 0 ) const</li>
+<li class=fn>TQ_ULLONG <a href="#toULongLong"><b>toULongLong</b></a> ( bool&nbsp;*&nbsp;ok = 0 ) const</li>
 <li class=fn>bool <a href="#toBool"><b>toBool</b></a> () const</li>
 <li class=fn>double <a href="#toDouble"><b>toDouble</b></a> ( bool&nbsp;*&nbsp;ok = 0 ) const</li>
 <li class=fn>const TQValueList&lt;TQVariant&gt; <a href="#toList"><b>toList</b></a> () const</li>
@@ -155,8 +155,8 @@ body { background: #ffffff; color: black; }
 <li class=fn>TQPen &amp; <a href="#asPen"><b>asPen</b></a> ()</li>
 <li class=fn>int &amp; <a href="#asInt"><b>asInt</b></a> ()</li>
 <li class=fn>uint &amp; <a href="#asUInt"><b>asUInt</b></a> ()</li>
-<li class=fn>Q_LLONG &amp; <a href="#asLongLong"><b>asLongLong</b></a> ()</li>
-<li class=fn>Q_ULLONG &amp; <a href="#asULongLong"><b>asULongLong</b></a> ()</li>
+<li class=fn>TQ_LLONG &amp; <a href="#asLongLong"><b>asLongLong</b></a> ()</li>
+<li class=fn>TQ_ULLONG &amp; <a href="#asULongLong"><b>asULongLong</b></a> ()</li>
 <li class=fn>bool &amp; <a href="#asBool"><b>asBool</b></a> ()</li>
 <li class=fn>double &amp; <a href="#asDouble"><b>asDouble</b></a> ()</li>
 <li class=fn>TQValueList&lt;TQVariant&gt; &amp; <a href="#asList"><b>asList</b></a> ()</li>
@@ -442,11 +442,11 @@ Constructs a new variant with an integer value, <em>val</em>.
 </h3>
 Constructs a new variant with an unsigned integer value, <em>val</em>.
 
-<h3 class=fn><a name="TQVariant-y"></a>TQVariant::TQVariant ( Q_LLONG&nbsp;val )
+<h3 class=fn><a name="TQVariant-y"></a>TQVariant::TQVariant ( TQ_LLONG&nbsp;val )
 </h3>
 Constructs a new variant with a long long integer value, <em>val</em>.
 
-<h3 class=fn><a name="TQVariant-z"></a>TQVariant::TQVariant ( Q_ULLONG&nbsp;val )
+<h3 class=fn><a name="TQVariant-z"></a>TQVariant::TQVariant ( TQ_ULLONG&nbsp;val )
 </h3>
 Constructs a new variant with an unsigned long long integer value, <em>val</em>.
 
@@ -598,7 +598,7 @@ over a copy, e.g.
     </pre>
  
 
-<h3 class=fn>Q_LLONG &amp; <a name="asLongLong"></a>TQVariant::asLongLong ()
+<h3 class=fn>TQ_LLONG &amp; <a name="asLongLong"></a>TQVariant::asLongLong ()
 </h3>
 Returns the variant's value as long long reference.
 
@@ -725,7 +725,7 @@ possible then the variant is set to an invalid time.
 </h3>
 Returns the variant's value as unsigned int reference.
 
-<h3 class=fn>Q_ULLONG &amp; <a name="asULongLong"></a>TQVariant::asULongLong ()
+<h3 class=fn>TQ_ULLONG &amp; <a name="asULongLong"></a>TQVariant::asULongLong ()
 </h3>
 Returns the variant's value as unsigned long long reference.
 
@@ -989,7 +989,7 @@ over a copy, e.g.
  
 <p> <p>See also <a href="#asList">asList</a>().
 
-<h3 class=fn>Q_LLONG <a name="toLongLong"></a>TQVariant::toLongLong ( bool&nbsp;*&nbsp;ok = 0 ) const
+<h3 class=fn>TQ_LLONG <a name="toLongLong"></a>TQVariant::toLongLong ( bool&nbsp;*&nbsp;ok = 0 ) const
 </h3>
 Returns the variant as a long long int if the variant can be cast
 to LongLong; otherwise returns 0.
@@ -1109,7 +1109,7 @@ to UInt; otherwise returns 0.
 converted to an unsigned int; otherwise <em>*ok</em> is set to FALSE.
 <p> <p>See also <a href="#asUInt">asUInt</a>() and <a href="#canCast">canCast</a>().
 
-<h3 class=fn>Q_ULLONG <a name="toULongLong"></a>TQVariant::toULongLong ( bool&nbsp;*&nbsp;ok = 0 ) const
+<h3 class=fn>TQ_ULLONG <a name="toULongLong"></a>TQVariant::toULongLong ( bool&nbsp;*&nbsp;ok = 0 ) const
 </h3>
 Returns the variant as as an unsigned long long int if the variant
 can be cast to ULongLong; otherwise returns 0.

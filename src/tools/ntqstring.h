@@ -435,8 +435,8 @@ public:
 
     TQString arg( long a, int fieldWidth = 0, int base = 10 ) const;
     TQString arg( ulong a, int fieldWidth = 0, int base = 10 ) const;
-    TQString arg( Q_LLONG a, int fieldwidth=0, int base=10 ) const;
-    TQString arg( Q_ULLONG a, int fieldwidth=0, int base=10 ) const;
+    TQString arg( TQ_LLONG a, int fieldwidth=0, int base=10 ) const;
+    TQString arg( TQ_ULLONG a, int fieldwidth=0, int base=10 ) const;
     TQString arg( int a, int fieldWidth = 0, int base = 10 ) const;
     TQString arg( uint a, int fieldWidth = 0, int base = 10 ) const;
     TQString arg( short a, int fieldWidth = 0, int base = 10 ) const;
@@ -600,8 +600,8 @@ public:
     uint        toUInt( bool *ok=0, int base=10 )       const;
     long        toLong( bool *ok=0, int base=10 )       const;
     ulong       toULong( bool *ok=0, int base=10 )      const;
-    Q_LLONG     toLongLong( bool *ok=0, int base=10 )   const;
-    Q_ULLONG    toULongLong( bool *ok=0, int base=10 )  const;
+    TQ_LLONG     toLongLong( bool *ok=0, int base=10 )   const;
+    TQ_ULLONG    toULongLong( bool *ok=0, int base=10 )  const;
     float       toFloat( bool *ok=0 )   const;
     double      toDouble( bool *ok=0 )  const;
 
@@ -611,15 +611,15 @@ public:
     TQString    &setNum( uint, int base=10 );
     TQString    &setNum( long, int base=10 );
     TQString    &setNum( ulong, int base=10 );
-    TQString    &setNum( Q_LLONG, int base=10 );
-    TQString    &setNum( Q_ULLONG, int base=10 );
+    TQString    &setNum( TQ_LLONG, int base=10 );
+    TQString    &setNum( TQ_ULLONG, int base=10 );
     TQString    &setNum( float, char f='g', int prec=6 );
     TQString    &setNum( double, char f='g', int prec=6 );
 
     static TQString number( long, int base=10 );
     static TQString number( ulong, int base=10);
-    static TQString number( Q_LLONG, int base=10 );
-    static TQString number( Q_ULLONG, int base=10);
+    static TQString number( TQ_LLONG, int base=10 );
+    static TQString number( TQ_ULLONG, int base=10);
     static TQString number( int, int base=10 );
     static TQString number( uint, int base=10);
     static TQString number( double, char f='g', int prec=6 );
@@ -955,31 +955,31 @@ inline TQString &TQString::prepend( const std::string& s )
 #endif
 
 inline TQString &TQString::setNum( short n, int base )
-{ return setNum((Q_LLONG)n, base); }
+{ return setNum((TQ_LLONG)n, base); }
 
 inline TQString &TQString::setNum( ushort n, int base )
-{ return setNum((Q_ULLONG)n, base); }
+{ return setNum((TQ_ULLONG)n, base); }
 
 inline TQString &TQString::setNum( int n, int base )
-{ return setNum((Q_LLONG)n, base); }
+{ return setNum((TQ_LLONG)n, base); }
 
 inline TQString &TQString::setNum( uint n, int base )
-{ return setNum((Q_ULLONG)n, base); }
+{ return setNum((TQ_ULLONG)n, base); }
 
 inline TQString &TQString::setNum( float n, char f, int prec )
 { return setNum((double)n,f,prec); }
 
 inline TQString TQString::arg( int a, int fieldWidth, int base ) const
-{ return arg( (Q_LLONG)a, fieldWidth, base ); }
+{ return arg( (TQ_LLONG)a, fieldWidth, base ); }
 
 inline TQString TQString::arg( uint a, int fieldWidth, int base ) const
-{ return arg( (Q_ULLONG)a, fieldWidth, base ); }
+{ return arg( (TQ_ULLONG)a, fieldWidth, base ); }
 
 inline TQString TQString::arg( short a, int fieldWidth, int base ) const
-{ return arg( (Q_LLONG)a, fieldWidth, base ); }
+{ return arg( (TQ_LLONG)a, fieldWidth, base ); }
 
 inline TQString TQString::arg( ushort a, int fieldWidth, int base ) const
-{ return arg( (Q_ULLONG)a, fieldWidth, base ); }
+{ return arg( (TQ_ULLONG)a, fieldWidth, base ); }
 
 inline TQString TQString::arg( const TQString& a1, const TQString& a2 ) const {
     return multiArg( 2, a1, a2 );

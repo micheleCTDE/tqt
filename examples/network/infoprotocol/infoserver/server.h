@@ -16,7 +16,7 @@
 #include "infodata.h"
 #include "serverbase.h"
 
-static const Q_UINT16 infoPort = 42417;
+static const TQ_UINT16 infoPort = 42417;
 
 
 /*
@@ -27,7 +27,7 @@ class ServerInfo : public ServerInfoBase
 {
     TQ_OBJECT
 public:
-    ServerInfo( Q_UINT16 port = infoPort, TQWidget *parent = 0, const char *name = 0 );
+    ServerInfo( TQ_UINT16 port = infoPort, TQWidget *parent = 0, const char *name = 0 );
 
 private slots:
     void newConnect();
@@ -38,7 +38,7 @@ class SimpleServer : public TQServerSocket
 {
     TQ_OBJECT
 public:
-    SimpleServer( Q_UINT16 port = infoPort, TQObject* parent = 0, const char *name = 0 );
+    SimpleServer( TQ_UINT16 port = infoPort, TQObject* parent = 0, const char *name = 0 );
     void newConnection( int socket );
 
 signals:

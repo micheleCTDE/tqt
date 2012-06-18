@@ -38,19 +38,19 @@ body { background: #ffffff; color: black; }
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQHostAddress"><b>TQHostAddress</b></a> ()</li>
-<li class=fn><a href="#TQHostAddress-2"><b>TQHostAddress</b></a> ( Q_UINT32&nbsp;ip4Addr )</li>
-<li class=fn><a href="#TQHostAddress-3"><b>TQHostAddress</b></a> ( Q_UINT8&nbsp;*&nbsp;ip6Addr )</li>
+<li class=fn><a href="#TQHostAddress-2"><b>TQHostAddress</b></a> ( TQ_UINT32&nbsp;ip4Addr )</li>
+<li class=fn><a href="#TQHostAddress-3"><b>TQHostAddress</b></a> ( TQ_UINT8&nbsp;*&nbsp;ip6Addr )</li>
 <li class=fn><a href="#TQHostAddress-4"><b>TQHostAddress</b></a> ( const&nbsp;Q_IPV6ADDR&nbsp;&amp;&nbsp;ip6Addr )</li>
 <li class=fn><a href="#TQHostAddress-6"><b>TQHostAddress</b></a> ( const&nbsp;TQHostAddress&nbsp;&amp;&nbsp;address )</li>
 <li class=fn>virtual <a href="#~TQHostAddress"><b>~TQHostAddress</b></a> ()</li>
 <li class=fn>TQHostAddress &amp; <a href="#operator-eq"><b>operator=</b></a> ( const&nbsp;TQHostAddress&nbsp;&amp;&nbsp;address )</li>
-<li class=fn>void <a href="#setAddress"><b>setAddress</b></a> ( Q_UINT32&nbsp;ip4Addr )</li>
-<li class=fn>void <a href="#setAddress-2"><b>setAddress</b></a> ( Q_UINT8&nbsp;*&nbsp;ip6Addr )</li>
+<li class=fn>void <a href="#setAddress"><b>setAddress</b></a> ( TQ_UINT32&nbsp;ip4Addr )</li>
+<li class=fn>void <a href="#setAddress-2"><b>setAddress</b></a> ( TQ_UINT8&nbsp;*&nbsp;ip6Addr )</li>
 <li class=fn>bool <a href="#setAddress-3"><b>setAddress</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;address )</li>
 <li class=fn>bool isIp4Addr () const &nbsp;<em>(obsolete)</em></li>
-<li class=fn>Q_UINT32 ip4Addr () const &nbsp;<em>(obsolete)</em></li>
+<li class=fn>TQ_UINT32 ip4Addr () const &nbsp;<em>(obsolete)</em></li>
 <li class=fn>bool <a href="#isIPv4Address"><b>isIPv4Address</b></a> () const</li>
-<li class=fn>Q_UINT32 <a href="#toIPv4Address"><b>toIPv4Address</b></a> () const</li>
+<li class=fn>TQ_UINT32 <a href="#toIPv4Address"><b>toIPv4Address</b></a> () const</li>
 <li class=fn>bool <a href="#isIPv6Address"><b>isIPv6Address</b></a> () const</li>
 <li class=fn>Q_IPV6ADDR <a href="#toIPv6Address"><b>toIPv6Address</b></a> () const</li>
 <li class=fn>TQString <a href="#toString"><b>toString</b></a> () const</li>
@@ -79,11 +79,11 @@ to a host.
 </h3>
 Creates a host address object with the IP address 0.0.0.0.
 
-<h3 class=fn><a name="TQHostAddress-2"></a>TQHostAddress::TQHostAddress ( Q_UINT32&nbsp;ip4Addr )
+<h3 class=fn><a name="TQHostAddress-2"></a>TQHostAddress::TQHostAddress ( TQ_UINT32&nbsp;ip4Addr )
 </h3>
 Creates a host address object for the IPv4 address <em>ip4Addr</em>.
 
-<h3 class=fn><a name="TQHostAddress-3"></a>TQHostAddress::TQHostAddress ( Q_UINT8&nbsp;*&nbsp;ip6Addr )
+<h3 class=fn><a name="TQHostAddress-3"></a>TQHostAddress::TQHostAddress ( TQ_UINT8&nbsp;*&nbsp;ip6Addr )
 </h3>
 Creates a host address object with the specified IPv6 address.
 <p> <em>ip6Addr</em> must be a 16 byte array in network byte order
@@ -101,7 +101,7 @@ Creates a copy of <em>address</em>.
 </h3>
 Destroys the host address object.
 
-<h3 class=fn>Q_UINT32 <a name="ip4Addr"></a>TQHostAddress::ip4Addr () const
+<h3 class=fn>TQ_UINT32 <a name="ip4Addr"></a>TQHostAddress::ip4Addr () const
 </h3>
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> Use <a href="#toIPv4Address">toIPv4Address</a>() instead.
@@ -137,11 +137,11 @@ returns a reference to this object.
 Returns TRUE if this host address is the same as <em>other</em>;
 otherwise returns FALSE.
 
-<h3 class=fn>void <a name="setAddress"></a>TQHostAddress::setAddress ( Q_UINT32&nbsp;ip4Addr )
+<h3 class=fn>void <a name="setAddress"></a>TQHostAddress::setAddress ( TQ_UINT32&nbsp;ip4Addr )
 </h3>
 Set the IPv4 address specified by <em>ip4Addr</em>.
 
-<h3 class=fn>void <a name="setAddress-2"></a>TQHostAddress::setAddress ( Q_UINT8&nbsp;*&nbsp;ip6Addr )
+<h3 class=fn>void <a name="setAddress-2"></a>TQHostAddress::setAddress ( TQ_UINT8&nbsp;*&nbsp;ip6Addr )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Set the IPv6 address specified by <em>ip6Addr</em>.
@@ -156,7 +156,7 @@ representation <em>address</em> (e.g. "127.0.0.1"). Returns TRUE and
 sets the address if the address was successfully parsed; otherwise
 returns FALSE and leaves the address unchanged.
 
-<h3 class=fn>Q_UINT32 <a name="toIPv4Address"></a>TQHostAddress::toIPv4Address () const
+<h3 class=fn>TQ_UINT32 <a name="toIPv4Address"></a>TQHostAddress::toIPv4Address () const
 </h3>
 Returns the IPv4 address as a number.
 <p> For example, if the address is 127.0.0.1, the returned value is

@@ -99,7 +99,7 @@ public:
 #if defined(Q_OS_WIN32)
     typedef void* PID;
 #else
-    typedef Q_LONG PID;
+    typedef TQ_LONG PID;
 #endif
     PID processIdentifier();
 

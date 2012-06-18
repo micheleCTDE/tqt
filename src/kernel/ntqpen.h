@@ -86,7 +86,7 @@ private:
 	PenStyle  style;
 	uint	  width;
 	TQColor	  color;
-	Q_UINT16  linest;
+	TQ_UINT16  linest;
     } *data;
 };
 

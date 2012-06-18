@@ -54,8 +54,8 @@ struct Document {
     bool operator>( const Document &doc ) const {
 	return frequency < doc.frequency;
     }
-    Q_INT16 docNumber;
-    Q_INT16 frequency;
+    TQ_INT16 docNumber;
+    TQ_INT16 frequency;
 };
 
 TQDataStream &operator>>( TQDataStream &s, Document &l );

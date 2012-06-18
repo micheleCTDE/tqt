@@ -1046,8 +1046,8 @@ struct Q_EXPORT TQTLWExtra {
 // dear user: you can see this struct, but it is internal. do not touch.
 
 struct Q_EXPORT TQWExtra {
-    Q_INT16  minw, minh;			// minimum size
-    Q_INT16  maxw, maxh;			// maximum size
+    TQ_INT16  minw, minh;			// minimum size
+    TQ_INT16  maxw, maxh;			// maximum size
     TQPixmap *bg_pix;				// background pixmap
     TQWidget *focus_proxy;
 #ifndef QT_NO_CURSOR

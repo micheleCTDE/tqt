@@ -22,7 +22,7 @@ void RemoteCtrlImpl::sendPacket( const TQVariant &v )
     varDs << v;
 
     TQDataStream ds( socket );
-    ds << (Q_UINT32) ba.size();
+    ds << (TQ_UINT32) ba.size();
     socket->writeBlock( ba.data(), ba.size() );
 }
 

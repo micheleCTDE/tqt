@@ -24,7 +24,7 @@ signals:
 private slots:
     void read()
     {
-	Q_ULONG bytesAvail = bytesAvailable();
+	TQ_ULONG bytesAvail = bytesAvailable();
 	for ( ;; ) {
 	    if ( packetSize == 0 ) {
 		TQDataStream ds( this );
@@ -63,10 +63,10 @@ private slots:
     }
 
 private:
-    Q_UINT32 packetSize;
+    TQ_UINT32 packetSize;
 };
 
-IpcServer::IpcServer( Q_UINT16 port, TQObject *parent ) :
+IpcServer::IpcServer( TQ_UINT16 port, TQObject *parent ) :
     TQServerSocket( 0x7f000001, port, 1, parent )
 {
 }

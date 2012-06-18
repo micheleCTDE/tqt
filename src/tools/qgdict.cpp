@@ -934,7 +934,7 @@ TQDataStream &TQGDict::read( TQDataStream &s )
 		break;
 	    case IntKey:
 		{
-		    Q_UINT32 k;
+		    TQ_UINT32 k;
 		    s >> k;
 		    read( s, d );
 		    look_int( k, d, op_insert );
@@ -942,7 +942,7 @@ TQDataStream &TQGDict::read( TQDataStream &s )
 		break;
 	    case PtrKey:
 		{
-		    Q_UINT32 k;
+		    TQ_UINT32 k;
 		    s >> k;
 		    read( s, d );
 		    // ### cannot insert 0 - this renders the thing
@@ -977,10 +977,10 @@ TQDataStream& TQGDict::write( TQDataStream &s ) const
 		    s << ((TQAsciiBucket*)n)->getKey();
 		    break;
 		case IntKey:
-		    s << (Q_UINT32)((TQIntBucket*)n)->getKey();
+		    s << (TQ_UINT32)((TQIntBucket*)n)->getKey();
 		    break;
 		case PtrKey:
-		    s << (Q_UINT32)0; // ### cannot serialize a pointer
+		    s << (TQ_UINT32)0; // ### cannot serialize a pointer
 		    break;
 	    }
 	    write( s, n->getData() );		// write data

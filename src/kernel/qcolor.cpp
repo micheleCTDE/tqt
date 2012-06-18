@@ -930,7 +930,7 @@ uint TQColor::pixel() const
 
 TQDataStream &operator<<( TQDataStream &s, const TQColor &c )
 {
-    Q_UINT32 p = (Q_UINT32)c.rgb();
+    TQ_UINT32 p = (TQ_UINT32)c.rgb();
     if ( s.version() == 1 )			// Swap red and blue
 	p = ((p << 16) & 0xff0000) | ((p >> 16) & 0xff) | (p & 0xff00ff00);
     return s << p;
@@ -945,7 +945,7 @@ TQDataStream &operator<<( TQDataStream &s, const TQColor &c )
 
 TQDataStream &operator>>( TQDataStream &s, TQColor &c )
 {
-    Q_UINT32 p;
+    TQ_UINT32 p;
     s >> p;
     if ( s.version() == 1 )			// Swap red and blue
 	p = ((p << 16) & 0xff0000) | ((p >> 16) & 0xff) | (p & 0xff00ff00);

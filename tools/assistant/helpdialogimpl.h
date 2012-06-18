@@ -144,7 +144,7 @@ private:
     typedef TQValueList<ContentItem> ContentList;
     void removeOldCacheFiles();
     void buildKeywordDB();
-    Q_UINT32 getFileAges();
+    TQ_UINT32 getFileAges();
     void showIndexTopic();
     void showBookmarkTopic();
     void setupTitleMap();
