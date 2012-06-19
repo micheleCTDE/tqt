@@ -1,4 +1,4 @@
-#qmake code
+#tqmake code
 OBJS=project.o property.o main.o makefile.o unixmake2.o unixmake.o msvc_nmake.o \
      borland_bmake.o mingw_make.o msvc_dsp.o msvc_vcproj.o option.o \
      winmakefile.o projectgenerator.o metrowerks_xml.o  pbuilder_pbx.o \
@@ -39,14 +39,14 @@ CXXFLAGS= @QMAKE_CXXFLAGS@ \
 	-DQT_NO_COMPRESS -I@QMAKESPEC@ -DHAVE_QCONFIG_CPP
 LFLAGS=@QMAKE_LFLAGS@
 
-qmake: $(OBJS) $(QOBJS)
+tqmake: $(OBJS) $(QOBJS)
 	$(CXX) -o $@ $(OBJS) $(QOBJS) $(LFLAGS)
 	rm -f @BUILD_PATH@/bin/$@
 	ln -s ../qmake/$@ @BUILD_PATH@/bin/$@
 
-install: qmake
+install: tqmake
 	[ -d @QT_INSTALL_BINS@ ] || mkdir -p @QT_INSTALL_BINS@
-	-cp -f @BUILD_PATH@/bin/qmake @QT_INSTALL_BINS@
+	-cp -f @BUILD_PATH@/bin/tqmake @QT_INSTALL_BINS@
 	[ -d @QT_INSTALL_DATA@ ] || mkdir -p @QT_INSTALL_DATA@
 	-cp -R -f @SOURCE_PATH@/mkspecs @QT_INSTALL_DATA@
 	-ln -s -f @QMAKESPEC@ @QT_INSTALL_DATA@/mkspecs/default
@@ -55,7 +55,7 @@ clean::
 	rm -f $(OBJS) $(QOBJS)
 
 distclean:: clean
-	rm -rf qmake .deps
+	rm -rf tqmake .deps
 
 depend:
 	makedepend $(CXXFLAGS) -D__MAKEDEPEND__ $(DEPEND_SRC)

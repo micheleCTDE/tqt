@@ -9,7 +9,7 @@ SOURCES		= main.cpp \
 DEFINES 	+= QT_INTERNAL_XML
 include( ../../../src/qt_professional.pri )
 
-TARGET		= lrelease
+TARGET		= tqlrelease
 INCLUDEPATH	+= ../shared
 DESTDIR		= ../../../bin
 

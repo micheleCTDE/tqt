@@ -8,7 +8,7 @@ FORMS	= mainwindowbase.ui paletteeditoradvancedbase.ui previewwidgetbase.ui
 IMAGES	= images/appicon.png
 
 PROJECTNAME	= Qt Configuration
-TARGET		= qtconfig
+TARGET		= tqtconfig
 DESTDIR		= ../../bin
 
 target.path=$$bins.path

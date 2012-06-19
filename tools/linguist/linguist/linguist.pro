@@ -32,7 +32,7 @@ DEFINES	+= QT_INTERNAL_XML
 include( ../../../src/qt_professional.pri )
 
 DESTDIR		= ../../../bin
-TARGET		= linguist
+TARGET		= tqlinguist
 
 
 LIBS	+= -L$$QT_BUILD_TREE/lib -lqassistantclient

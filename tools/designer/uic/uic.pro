@@ -21,7 +21,7 @@ SOURCES	= main.cpp uic.cpp form.cpp object.cpp \
 DEFINES		+= QT_INTERNAL_XML
 include( ../../../src/qt_professional.pri )
 
-TARGET		= uic
+TARGET		= tquic
 INCLUDEPATH	+= ../shared
 DEFINES 	+= UIC
 DESTDIR		= ../../../bin

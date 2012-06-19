@@ -73,7 +73,7 @@ TQMakeMetaInfo::readLib(const TQString &lib)
 	    if(!proj.read(Option::fixPathToLocalOS(meta_file), 
 			  TQDir::currentDirPath(), TQMakeProject::ReadProFile))
 		return FALSE;
-	    meta_type = "qmake";
+	    meta_type = "tqmake";
 	    vars = proj.variables();
 	    ret = TRUE;
 	} else {
