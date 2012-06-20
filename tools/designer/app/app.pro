@@ -1,5 +1,5 @@
 TEMPLATE 	= app
-TARGET		= designer
+TARGET		= tqdesigner
 
 CONFIG 		-= moc
 DESTDIR		= $$QT_BUILD_TREE/bin

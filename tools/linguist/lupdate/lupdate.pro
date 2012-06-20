@@ -13,7 +13,7 @@ SOURCES		= fetchtr.cpp \
 DEFINES 	+= QT_INTERNAL_XML
 include( ../../../src/qt_professional.pri )
 
-TARGET		= lupdate
+TARGET		= tqlupdate
 INCLUDEPATH	+= ../shared
 DESTDIR		= ../../../bin
 

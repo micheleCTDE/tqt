@@ -2183,7 +2183,7 @@ MakefileGenerator::writeMakeQmake(TQTextStream &t)
 	    t << project->variables()["QMAKE_INTERNAL_INCLUDED_FILES"].join(" \\\n\t\t") << "\n\t"
 	      << qmake <<endl;
 	}
-	if(project->first("QMAKE_ORIG_TARGET") != "qmake") {
+	if(project->first("QMAKE_ORIG_TARGET") != "tqmake") {
 	    t << "qmake: " <<
 		project->variables()["QMAKE_INTERNAL_QMAKE_DEPS"].join(" \\\n\t\t") << "\n\t"
 	      << "@" << qmake << endl << endl;

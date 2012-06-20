@@ -1,6 +1,6 @@
 TEMPLATE = app
 LANGUAGE = C++
-TARGET	 = assistant
+TARGET	 = tqassistant
 
 CONFIG	+= qt warn_off
 
