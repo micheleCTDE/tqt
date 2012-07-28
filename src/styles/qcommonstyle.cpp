@@ -1019,7 +1019,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 		    if (! toolbutton->isEnabled())
 			mode = TQIconSet::Disabled;
 		    else if (flags & (Style_Down | Style_On) ||
-			     (flags & Style_Raised) && (flags & Style_AutoRaise))
+			     ((flags & Style_Raised) && (flags & Style_AutoRaise)))
 			mode = TQIconSet::Active;
 		    else
 			mode = TQIconSet::Normal;

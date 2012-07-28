@@ -331,7 +331,7 @@ int main( int argc, char* argv[] )
     int orgfile = 1;
     int newfile = 2;
 
-    if ( argc <= newfile || argc > 1 && argv[1][0] == '-') {
+    if ( argc <= newfile || ( argc > 1 && argv[1][0] == '-' ) ) {
 	printf("usage: %s  orgfile newfile [outfile]\n", argv[0]);
 	exit(1);
     }

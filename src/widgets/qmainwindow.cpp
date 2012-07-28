@@ -1626,7 +1626,7 @@ bool TQMainWindow::eventFilter( TQObject* o, TQEvent *e )
 	    setUpLayout();
 	d->tll->activate();
     } else if ( e->type() == TQEvent::ContextMenu && d->dockMenu &&
-	( ::tqt_cast<TQDockArea*>(o) && dockMainWindow( o ) || o == d->hideDock || o == d->mb ) ) {
+	( ( ::tqt_cast<TQDockArea*>(o) && dockMainWindow( o ) ) || o == d->hideDock || o == d->mb ) ) {
 	if ( showDockMenu( ( (TQMouseEvent*)e )->globalPos() ) ) {
 	    ( (TQContextMenuEvent*)e )->accept();
 	    return TRUE;

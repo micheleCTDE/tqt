@@ -511,8 +511,8 @@ bool SetPropertyCommand::canMerge( Command *c )
 	return FALSE;
     }
     TQVariant::Type t = TQVariant::nameToType( p->type() );
-    return ( cmd->propName == propName &&
-	     t == TQVariant::String || t == TQVariant::CString || t == TQVariant::Int || t == TQVariant::UInt );
+    return ( ( cmd->propName == propName &&
+	     t == TQVariant::String ) || t == TQVariant::CString || t == TQVariant::Int || t == TQVariant::UInt );
 }
 
 void SetPropertyCommand::merge( Command *c )

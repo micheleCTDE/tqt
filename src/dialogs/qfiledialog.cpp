@@ -1453,7 +1453,7 @@ void TQFileListBox::viewportDropEvent( TQDropEvent *e )
 bool TQFileListBox::acceptDrop( const TQPoint &pnt, TQWidget *source )
 {
     TQListBoxItem *item = itemAt( pnt );
-    if ( !item || item && !itemRect( item ).contains( pnt ) ) {
+    if ( !item || ( item && !itemRect( item ).contains( pnt ) ) ) {
 	if ( source == viewport() && startDragDir == filedialog->dirPath() )
 	    return FALSE;
 	return TRUE;
@@ -1872,7 +1872,7 @@ void TQFileDialogTQFileListView::viewportDropEvent( TQDropEvent *e )
 bool TQFileDialogTQFileListView::acceptDrop( const TQPoint &pnt, TQWidget *source )
 {
     TQListViewItem *item = itemAt( pnt );
-    if ( !item || item && !itemRect( item ).contains( pnt ) ) {
+    if ( !item || ( item && !itemRect( item ).contains( pnt ) ) ) {
 	if ( source == viewport() && startDragDir == filedialog->dirPath() )
 	    return FALSE;
 	return TRUE;
@@ -3753,8 +3753,8 @@ void TQFileDialog::okClicked()
 	    = (TQFileDialogPrivate::File *)files->currentItem();
 	TQFileDialogPrivate::MCItem * m
 	    = (TQFileDialogPrivate::MCItem *)d->moreFiles->item( d->moreFiles->currentItem() );
-	if ( c && files->isVisible() && files->hasFocus() ||
-	     m && d->moreFiles->isVisible() && d->moreFiles->hasFocus() ) {
+	if ( ( c && files->isVisible() && files->hasFocus() ) ||
+	     ( m && d->moreFiles->isVisible() && d->moreFiles->hasFocus() ) ) {
 	    if ( c && files->isVisible() )
 		f = c->info;
 	    else
@@ -5480,8 +5480,8 @@ bool TQFileDialog::eventFilter( TQObject * o, TQEvent * e )
 	return TRUE;
     } else if ( ( o == d->moreFiles || o == d->moreFiles->viewport() ) &&
 		e->type() == TQEvent::FocusIn ) {
-	if ( o == d->moreFiles->viewport() && !d->moreFiles->viewport()->hasFocus() ||
-	     o == d->moreFiles && !d->moreFiles->hasFocus() )
+	if ( ( o == d->moreFiles->viewport() && !d->moreFiles->viewport()->hasFocus() ) ||
+	     ( o == d->moreFiles && !d->moreFiles->hasFocus() ) )
 	    ((TQWidget*)o)->setFocus();
 	return FALSE;
     }
@@ -6015,7 +6015,7 @@ void TQFileDialog::insertEntry( const TQValueList<TQUrlInfo> &lst, TQNetworkOper
 	    i = new TQFileDialogPrivate::File( d, &inf, files );
 	    i2 = new TQFileDialogPrivate::MCItem( d->moreFiles, i );
 
-	    if ( d->mode == ExistingFiles && inf.isDir() ||
+	    if ( ( d->mode == ExistingFiles && inf.isDir() ) ||
 		( isDirectoryMode( d->mode ) && inf.isFile() ) ) {
 		i->setSelectable( FALSE );
 		i2->setSelectable( FALSE );
@@ -6297,7 +6297,7 @@ void TQFileDialog::resortDir()
 	item2 = new TQFileDialogPrivate::MCItem( d->moreFiles, item, item2 );
 	item->i = item2;
 	d->pendingItems.append( item );
-	if ( d->mode == ExistingFiles && item->info.isDir() ||
+	if ( ( d->mode == ExistingFiles && item->info.isDir() ) ||
 	    ( isDirectoryMode( d->mode ) && item->info.isFile() ) ) {
 	    item->setSelectable( FALSE );
 	    item2->setSelectable( FALSE );

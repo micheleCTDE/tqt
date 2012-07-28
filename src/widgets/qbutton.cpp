@@ -998,8 +998,8 @@ bool TQButton::isExclusiveToggle() const
 {
 #ifndef QT_NO_BUTTONGROUP
     return group() && ( group()->isExclusive() ||
-			group()->isRadioButtonExclusive() &&
-			::tqt_cast<TQRadioButton*>(this) );
+			( group()->isRadioButtonExclusive() &&
+			::tqt_cast<TQRadioButton*>(this) ) );
 #else
     return FALSE;
 #endif

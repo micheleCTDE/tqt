@@ -1051,7 +1051,7 @@ bool TQSettings::sync()
 
 	if ( success ) {
 	    TQDir dir( TQFileInfo( file ).dir( TRUE ) );
-	    if ( dir.exists( filename ) && !dir.remove( filename ) ||
+	    if ( ( dir.exists( filename ) && !dir.remove( filename ) ) ||
 		 !dir.rename( file.name(), filename, TRUE ) ) {
 
 #ifdef QT_CHECK_STATE

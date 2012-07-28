@@ -1077,13 +1077,14 @@ void TQDialog::showExtension( bool showIt )
 /*! \reimp */
 TQSize TQDialog::sizeHint() const
 {
-    if ( d->extension )
+    if ( d->extension ) {
 	if ( d->orientation == Horizontal )
 	    return TQSize( TQWidget::sizeHint().width(),
 			TQMAX( TQWidget::sizeHint().height(),d->extension->sizeHint().height() ) );
 	else
 	    return TQSize( TQMAX( TQWidget::sizeHint().width(), d->extension->sizeHint().width() ),
 			TQWidget::sizeHint().height() );
+	}
 
     return TQWidget::sizeHint();
 }
@@ -1092,13 +1093,14 @@ TQSize TQDialog::sizeHint() const
 /*! \reimp */
 TQSize TQDialog::minimumSizeHint() const
 {
-    if ( d->extension )
+    if ( d->extension ) {
 	if (d->orientation == Horizontal )
 	    return TQSize( TQWidget::minimumSizeHint().width(),
 			TQMAX( TQWidget::minimumSizeHint().height(), d->extension->minimumSizeHint().height() ) );
 	else
 	    return TQSize( TQMAX( TQWidget::minimumSizeHint().width(), d->extension->minimumSizeHint().width() ),
 			TQWidget::minimumSizeHint().height() );
+	}
 
     return TQWidget::minimumSizeHint();
 }

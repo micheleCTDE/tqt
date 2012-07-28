@@ -323,7 +323,7 @@ void TQSpinWidget::paintEvent( TQPaintEvent * )
     TQStyle::SFlags flags = TQStyle::Style_Default;
     if (isEnabled())
 	flags |= TQStyle::Style_Enabled;
-    if (hasFocus() || focusProxy() && focusProxy()->hasFocus())
+    if (hasFocus() || (focusProxy() && focusProxy()->hasFocus()))
 	flags |= TQStyle::Style_HasFocus;
 
     TQStyle::SCFlags active;

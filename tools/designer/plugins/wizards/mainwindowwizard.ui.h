@@ -246,9 +246,9 @@ void MainWindowWizardBase::accept()
 	}
     }
     for ( TQAction *ac = usedActions.first(); ac; ac = usedActions.next() ) {
-	if ( TQString( ac->name() ).find( "file" ) != -1 && checkCreateConnectionsFile->isChecked() ||
-	    TQString( ac->name() ).find( "edit" ) != -1 && checkCreateConnectionsEdit->isChecked() ||
-	    TQString( ac->name() ).find( "help" ) != -1 && checkCreateConnectionsHelp->isChecked() ) {
+	if ( ( TQString( ac->name() ).find( "file" ) != -1 && checkCreateConnectionsFile->isChecked() ) ||
+	     ( TQString( ac->name() ).find( "edit" ) != -1 && checkCreateConnectionsEdit->isChecked() ) ||
+	     ( TQString( ac->name() ).find( "help" ) != -1 && checkCreateConnectionsHelp->isChecked() ) ) {
 		TQString slot = ac->name();
 		slot.remove( slot.length() - 6, 6 );
 		slot += "()";

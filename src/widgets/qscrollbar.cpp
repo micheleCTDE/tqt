@@ -643,7 +643,7 @@ void TQScrollBar::mousePressEvent( TQMouseEvent *e )
 	  pressedControl == TQStyle::SC_ScrollBarSubPage ||
 	  pressedControl == TQStyle::SC_ScrollBarSlider ) &&
 	 ((midButtonAbsPos && e->button() == MidButton) ||
-	  style().styleHint(TQStyle::SH_ScrollBar_LeftClickAbsolutePosition) && e->button() == LeftButton)) {
+	  (style().styleHint(TQStyle::SH_ScrollBar_LeftClickAbsolutePosition) && e->button() == LeftButton)) ) {
 
 	TQRect sr = style().querySubControlMetrics(TQStyle::CC_ScrollBar, this,
 						  TQStyle::SC_ScrollBarSlider ),

@@ -964,11 +964,12 @@ int Spacer::alignment() const
 TQSize Spacer::minimumSize() const
 {
     TQSize s = TQSize( 20,20 );
-    if ( sizeType() == Expanding )
+    if ( sizeType() == Expanding ) {
 	if ( orient == Vertical )
 	    s.rheight() = 0;
 	else
 	    s.rwidth() = 0;
+	}
     return s;
 }
 
