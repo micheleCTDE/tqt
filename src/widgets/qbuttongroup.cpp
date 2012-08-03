@@ -434,7 +434,7 @@ void TQButtonGroup::buttonClicked()
 void TQButtonGroup::buttonToggled( bool on )
 {
     // introduce a TQButtonListIt if calling anything
-    if ( !on || !excl_grp && !radio_excl )
+    if ( !on || ( !excl_grp && !radio_excl ) )
 	return;
     TQButton *bt = ::tqt_cast<TQButton*>(sender());		// object that sent the signal
 #if defined(QT_CHECK_NULL)

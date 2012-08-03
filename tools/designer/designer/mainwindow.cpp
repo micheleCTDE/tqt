@@ -989,12 +989,12 @@ bool MainWindow::eventFilter( TQObject *o, TQEvent *e )
 	     ( ::tqt_cast<MenuBarEditor*>(o) ||
 	       ::tqt_cast<PopupMenuEditor*>(o) ||
 	       ::tqt_cast<TQDesignerToolBar*>(o) ||
-	       ( ::tqt_cast<TQComboBox*>(o) ||
+	       ( ( ::tqt_cast<TQComboBox*>(o) ||
 		 ::tqt_cast<TQToolButton*>(o) ||
 		 ::tqt_cast<TQDesignerToolBarSeparator*>(o) ) &&
 	       o->parent()
 	       && ( ::tqt_cast<TQDesignerToolBar*>(o->parent())
-		   || ::tqt_cast<TQDesignerWidgetStack*>(o->parent())) ) ) {
+		   || ::tqt_cast<TQDesignerWidgetStack*>(o->parent())) ) ) ) {
 	    TQWidget *w = (TQWidget*)o;
 	    if ( ::tqt_cast<TQToolButton*>(w) ||
 		 ::tqt_cast<TQComboBox*>(w) ||
@@ -1570,10 +1570,10 @@ void MainWindow::setupRMBProperties( TQValueList<uint> &ids, TQMap<TQString, int
     if ( pixmap && qstrcmp( pixmap->type(), "TQPixmap") != 0 )
 	pixmap = 0;
 
-    if ( text && text->designable(w) ||
-	 title && title->designable(w) ||
-	 pagetitle && pagetitle->designable(w) ||
-	 pixmap && pixmap->designable(w) ) {
+    if ( ( text && text->designable(w) ) ||
+	 ( title && title->designable(w) ) ||
+	 ( pagetitle && pagetitle->designable(w) ) ||
+	 ( pixmap && pixmap->designable(w) ) ) {
 	int id = 0;
 	if ( ids.isEmpty() )
 	    ids << rmbWidgets->insertSeparator(0);
@@ -3337,7 +3337,7 @@ void MainWindow::showSourceLine( TQObject *o, int line, LineMode lm )
 	    if ( fw->project() != currentProject )
 		continue;
 	    if ( qstrcmp( fw->name(), o->name() ) == 0 ||
-		 fw->isFake() && currentProject->objectForFakeForm( fw ) == o ) {
+		 ( fw->isFake() && currentProject->objectForFakeForm( fw ) == o ) ) {
 		if ( se ) {
 		    switch ( lm ) {
 		    case Error:

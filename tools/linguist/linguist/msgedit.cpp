@@ -113,7 +113,7 @@ TQString richText( const TQString& text )
 	} else if ( ch == '&' ) {
 	    rich += TQString( "&amp;" );
 	} else if ( ch == ' ' ) {
-	    if ( i == 0 || i == (text.length()-1) || text[i - 1] == ' ' || text[i + 1] == ' ' ) {
+	    if ( i == 0 || i == ((int) text.length()-1) || text[i - 1] == ' ' || text[i + 1] == ' ' ) {
 		rich += richMeta( MessageEditor::tr("sp") );
 	    } else {
 		rich += ' ';

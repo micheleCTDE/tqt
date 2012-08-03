@@ -355,7 +355,7 @@ void MetaDataBase::setMargin( TQObject *o, int margin )
     TQWidget *widget = (TQWidget*)o;
     if ( widget && !::tqt_cast<TQLayoutWidget*>(widget) &&
 	( WidgetDatabase::isContainer( WidgetDatabase::idFromClassName( WidgetFactory::classNameOf( widget ) ) ) ||
-	widget && widget->parentWidget() && ::tqt_cast<FormWindow*>(widget->parentWidget()) ) )
+	  ( widget && widget->parentWidget() && ::tqt_cast<FormWindow*>(widget->parentWidget()) ) ) )
 	isInnerLayout = FALSE;
 
 

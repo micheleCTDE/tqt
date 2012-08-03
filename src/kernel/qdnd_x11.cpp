@@ -611,7 +611,7 @@ void qt_handle_xdnd_position( TQWidget *w, const XEvent * xe, bool passive )
     if (!passive && checkEmbedded(c, xe))
 	return;
 
-    if ( !c || !c->acceptDrops() && c->isDesktop() ) {
+    if ( !c || ( !c->acceptDrops() && c->isDesktop() ) ) {
 	return;
     }
 

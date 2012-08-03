@@ -392,7 +392,7 @@ void TQAnimationWriter::appendFrame(const TQImage& frm, const TQPoint& offset)
 tqDebug("%d,%d  %d,%d",minx,miny,offset.x(),offset.y());
 	    d->composeImage(diff,TQPoint(minx,miny)+offset);
 	}
-	if ( prev.isNull() || prev.size() == frame.size() && offset == TQPoint(0,0) ) {
+	if ( prev.isNull() || ( prev.size() == frame.size() && offset == TQPoint(0,0) ) ) {
 	    prev = frame;
 	} else {
 	    bitBlt(&prev,offset.x(),offset.y(),&frame,0,0,frame.width(),frame.height());
