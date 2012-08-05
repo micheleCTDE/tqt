@@ -335,7 +335,7 @@ private:
 */
 
 TQTabBar::TQTabBar( TQWidget * parent, const char *name )
-    : TQWidget( parent, name, WNoAutoErase | WNoMousePropagation  )
+    : TQWidget( parent, name, WNoAutoErase | WNoMousePropagation  ), l(NULL)
 {
     d = new TQTabPrivate;
     d->pressed = 0;
@@ -839,7 +839,10 @@ void TQTabBar::show()
 
 int TQTabBar::currentTab() const
 {
-    const TQTab * t = l->getLast();
+    const TQTab * t = 0;
+    if (l) {
+        t = l->getLast();
+    }
 
     return t ? t->id : -1;
 }
@@ -965,10 +968,12 @@ void TQTabBar::keyPressEvent( TQKeyEvent * e )
 
 TQTab * TQTabBar::tab( int id ) const
 {
-    TQTab * t;
-    for( t = l->first(); t; t = l->next() )
-	if ( t && t->id == id )
-	    return t;
+    if (l) {
+	TQTab * t;
+	for( t = l->first(); t; t = l->next() )
+	    if ( t && t->id == id )
+		return t;
+    }
     return 0;
 }
 
@@ -982,7 +987,8 @@ TQTab * TQTabBar::tab( int id ) const
 TQTab * TQTabBar::tabAt( int index ) const
 {
     TQTab * t;
-    t = lstatic->at( index );
+    TQPtrList<TQTab> internalList = *lstatic;
+    t = internalList.at( index );
     return t;
 }
 
@@ -996,8 +1002,9 @@ TQTab * TQTabBar::tabAt( int index ) const
 int TQTabBar::indexOf( int id ) const
 {
     TQTab * t;
+    TQPtrList<TQTab> internalList = *lstatic;
     int idx = 0;
-    for( t = lstatic->first(); t; t = lstatic->next() ) {
+    for( t = internalList.first(); t; t = internalList.next() ) {
 	if ( t && t->id == id )
 	    return idx;
 	idx++;
@@ -1014,7 +1021,10 @@ int TQTabBar::indexOf( int id ) const
 */
 int TQTabBar::count() const
 {
-    return l->count();
+    if (l) {
+	return l->count();
+    }
+    return 0;
 }
 
 
