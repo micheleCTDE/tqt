@@ -38,11 +38,6 @@
 **
 **********************************************************************/
 
-// RAJA FIXME
-// QMotifPlusStyle
-// QSGIStyle
-// QWindowsStyle
-
 #ifndef TQCOMMONSTYLE_H
 #define TQCOMMONSTYLE_H
 
