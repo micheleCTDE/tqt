@@ -171,9 +171,9 @@ void TQMotifStyle::polish( TQPalette& pal )
  \internal
  Keep TQStyle::polish() visible.
 */
-void TQMotifStyle::polish( TQWidget* w )
+void TQMotifStyle::polish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *ptr )
 {
-    TQStyle::polish(w);
+    TQStyle::polish(ceData, elementFlags, ptr);
 }
 
 /*!
@@ -181,9 +181,9 @@ void TQMotifStyle::polish( TQWidget* w )
  \internal
  Keep TQStyle::polish() visible.
 */
-void TQMotifStyle::polish( TQApplication* a )
+void TQMotifStyle::applicationPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *ptr )
 {
-    TQStyle::polish(a);
+    TQStyle::applicationPolish(ceData, elementFlags, ptr);
 }
 
 static void rot(TQPointArray& a, int n)

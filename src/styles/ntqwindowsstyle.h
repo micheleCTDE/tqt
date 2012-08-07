@@ -61,11 +61,11 @@ public:
     TQWindowsStyle();
     ~TQWindowsStyle();
 
-    void polish(TQApplication*);
-    void unPolish(TQApplication*);
+    void applicationPolish(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *);
+    void applicationUnPolish(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *);
 
-    void polish(TQWidget*);
-    void unPolish(TQWidget*);
+    void polish(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *);
+    void unPolish(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *);
 
     void polish( TQPalette & );
 
@@ -130,6 +130,7 @@ public:
 
     TQRect subRect( SubRect r, const TQStyleControlElementData ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
 
+    bool objectEventHandler( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void* source, TQEvent *e );
 
 private:
     class Private;

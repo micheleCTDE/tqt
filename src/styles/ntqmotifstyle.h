@@ -67,8 +67,8 @@ public:
     bool useHighlightColors() const;
 
     void polish( TQPalette& );
-    void polish( TQWidget* );
-    void polish( TQApplication* );
+    void polish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
+    void applicationPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
 
     void polishPopupMenu( TQPopupMenu* );
 

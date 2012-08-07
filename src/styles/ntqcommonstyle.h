@@ -38,6 +38,11 @@
 **
 **********************************************************************/
 
+// RAJA FIXME
+// QMotifPlusStyle
+// QSGIStyle
+// QWindowsStyle
+
 #ifndef TQCOMMONSTYLE_H
 #define TQCOMMONSTYLE_H
 
@@ -241,7 +246,6 @@ public:
 			 const TQStyleOption& = TQStyleOption::Default,
 			 const TQWidget *widget = 0 ) const;
 
-
 private:
     // Disabled copy constructor and operator=
 #if defined(TQ_DISABLE_COPY)
@@ -249,9 +253,6 @@ private:
     TQCommonStyle &operator=( const TQCommonStyle & );
 #endif
 };
-
-Q_EXPORT TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* widget, const TQStyleOption& opt, bool populateReliantFields=true);
-Q_EXPORT TQStyle::ControlElementFlags getControlElementFlagsForObject(const TQObject* object, TQStringList objectTypeList, const TQStyleOption& opt);
 
 #endif // QT_NO_STYLE
 
