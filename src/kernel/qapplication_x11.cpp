@@ -4445,7 +4445,9 @@ bool TQETWidget::translateXinputEvent( const XEvent *ev )
     TQPair<int, int> tId;
     XEvent xinputMotionEvent;
     XEvent mouseMotionEvent;
+#if defined (Q_OS_IRIX)
     XDevice *dev;
+#endif
     const XDeviceMotionEvent *motion = 0;
     XDeviceButtonEvent *button = 0;
     TQEvent::Type t;
@@ -4501,18 +4503,14 @@ bool TQETWidget::translateXinputEvent( const XEvent *ev )
 #else
     if ( ev->type == xinput_motion ) {
 	if ( motion->deviceid == devStylus->device_id ) {
-	    dev = devStylus;
 	    deviceType = TQTabletEvent::Stylus;
 	} else if ( motion->deviceid == devEraser->device_id ) {
-	    dev = devEraser;
 	    deviceType = TQTabletEvent::Eraser;
 	}
     } else {
 	if ( button->deviceid == devStylus->device_id ) {
-	    dev = devStylus;
 	    deviceType = TQTabletEvent::Stylus;
 	} else if ( button->deviceid == devEraser->device_id ) {
-	    dev = devEraser;
 	    deviceType = TQTabletEvent::Eraser;
 	}
     }

@@ -813,7 +813,9 @@ bool TQProcess::start( TQStringList *env )
 	    ::dup2( STDOUT_FILENO, STDERR_FILENO );
 	}
 #ifndef QT_NO_DIR
-	::chdir( workingDir.absPath().latin1() );
+	if (::chdir( workingDir.absPath().latin1() ) < 0) {
+		tqWarning( "Could not chdir" );
+	}
 #endif
 	if ( fd[0] )
 	    ::close( fd[0] );
@@ -890,7 +892,9 @@ bool TQProcess::start( TQStringList *env )
 	}
 	if ( fd[1] ) {
 	    char buf = 0;
-	    ::write( fd[1], &buf, 1 );
+	    if (::write( fd[1], &buf, 1 ) < 0) {
+		tqWarning( "Could not write to file descriptor" );
+	    }
 	    ::close( fd[1] );
 	}
 	::_exit( -1 );

@@ -69,7 +69,7 @@ public:
 
     void polish( TQPalette & );
 
-    virtual void polishPopupMenu( TQPopupMenu* );
+    virtual void polishPopupMenu( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
 
     // new stuff
     void drawPrimitive( PrimitiveElement pe,

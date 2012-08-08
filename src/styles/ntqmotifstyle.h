@@ -70,7 +70,7 @@ public:
     void polish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
     void applicationPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
 
-    void polishPopupMenu( TQPopupMenu* );
+    void polishPopupMenu( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
 
     // new style API
     void drawPrimitive( PrimitiveElement pe,
