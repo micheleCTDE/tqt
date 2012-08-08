@@ -57,7 +57,7 @@ public:
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) void drawPrimitive( PrimitiveElement pe,
+    void drawPrimitive( PrimitiveElement pe,
 			TQPainter *p,
 			const TQRect &r,
 			const TQColorGroup &cg,
@@ -76,7 +76,7 @@ public:
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) void drawControl( ControlElement element,
+    void drawControl( ControlElement element,
 			TQPainter *p,
 			const TQWidget *widget,
 			const TQRect &r,
@@ -97,7 +97,7 @@ public:
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) void drawControlMask( ControlElement element,
+    void drawControlMask( ControlElement element,
 			TQPainter *p,
 			const TQWidget *widget,
 			const TQRect &r,
@@ -114,14 +114,14 @@ public:
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) TQRect subRect( SubRect r, const TQWidget *widget ) const;
+    TQRect subRect( SubRect r, const TQWidget *widget ) const;
 
     // New API
     TQRect subRect( SubRect r, const TQStyleControlElementData ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) void drawComplexControl( ComplexControl control,
+    void drawComplexControl( ComplexControl control,
 			     TQPainter *p,
 			     const TQWidget *widget,
 			     const TQRect &r,
@@ -152,9 +152,9 @@ public:
 			     const TQStyleOption& = TQStyleOption::Default,
 			     const TQWidget *widget = 0 ) const;
 
-   // Old API
+    // Old API
     // DEPRECATED
-    __attribute__ ((deprecated))  void drawComplexControlMask( ComplexControl control,
+    void drawComplexControlMask( ComplexControl control,
 				 TQPainter *p,
 				 const TQWidget *widget,
 				 const TQRect &r,
@@ -171,7 +171,7 @@ public:
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) TQRect querySubControlMetrics( ComplexControl control,
+    TQRect querySubControlMetrics( ComplexControl control,
 				  const TQWidget *widget,
 				  SubControl sc,
 				  const TQStyleOption& = TQStyleOption::Default ) const;
@@ -186,7 +186,7 @@ public:
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) SubControl querySubControl( ComplexControl control,
+    SubControl querySubControl( ComplexControl control,
 				const TQWidget *widget,
 				const TQPoint &pos,
 				const TQStyleOption& = TQStyleOption::Default ) const;
@@ -201,14 +201,14 @@ public:
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) int pixelMetric( PixelMetric m, const TQWidget *widget = 0 ) const;
+    int pixelMetric( PixelMetric m, const TQWidget *widget = 0 ) const;
 
     // New API
     int pixelMetric( PixelMetric m, TQStyleControlElementData ceData, ControlElementFlags elementFlags, const TQWidget *widget = 0 ) const;
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) TQSize sizeFromContents( ContentsType s,
+    TQSize sizeFromContents( ContentsType s,
 			    const TQWidget *widget,
 			    const TQSize &contentsSize,
 			    const TQStyleOption& = TQStyleOption::Default ) const;
@@ -223,14 +223,14 @@ public:
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) int styleHint(StyleHint sh, const TQWidget *, const TQStyleOption &, TQStyleHintReturn *) const;
+    int styleHint(StyleHint sh, const TQWidget *, const TQStyleOption &, TQStyleHintReturn *) const;
 
     // New API
     int styleHint(StyleHint sh, TQStyleControlElementData ceData, ControlElementFlags elementFlags, const TQStyleOption &, TQStyleHintReturn *, const TQWidget * w) const;
 
     // Old API
     // DEPRECATED
-    __attribute__ ((deprecated)) TQPixmap stylePixmap( StylePixmap sp,
+    TQPixmap stylePixmap( StylePixmap sp,
 			 const TQWidget *widget = 0,
 			 const TQStyleOption& = TQStyleOption::Default ) const;
 
