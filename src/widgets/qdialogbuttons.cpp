@@ -150,6 +150,12 @@ TQDialogButtons::isButtonVisible(Button button) const
     return ((int)(d->visible & button)) == button;
 }
 
+TQ_UINT32
+TQDialogButtons::visibleButtons() const
+{
+    return d->visible;
+}
+
 void
 TQDialogButtons::addWidget(TQWidget *w)
 {

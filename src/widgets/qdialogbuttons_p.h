@@ -72,6 +72,7 @@ public:
     inline void hideButton(Button b) { setButtonVisible(b, FALSE); }
     virtual void setButtonVisible(Button, bool visible);
     bool isButtonVisible(Button) const;
+    TQ_UINT32 visibleButtons() const;
 
     void addWidget(TQWidget *);
 
