@@ -556,6 +556,18 @@ TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* w
 	return ceData;
 }
 
+TQStyleControlElementData populateControlElementDataFromApplication(const TQApplication* app, const TQStyleOption&, bool) {
+	TQStyleControlElementData ceData;
+
+	if (app) {
+		ceData.widgetObjectTypes = getObjectTypeListForObject(app);
+		ceData.palette = app->palette();
+		ceData.font = app->font();
+	}
+
+	return ceData;
+}
+
 /*! \reimp */
 void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
 				  TQPainter *p,

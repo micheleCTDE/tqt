@@ -769,163 +769,146 @@ NorwegianWoodStyle::NorwegianWoodStyle() : TQWindowsStyle()
 /*!
   Reimplementation from TQStyle
  */
-void NorwegianWoodStyle::applicationPolish( TQStyleControlElementData ceData, ControlElementFlags, void *ptr )
+void NorwegianWoodStyle::applicationPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *ptr )
 {
-	if (ceData.widgetObjectTypes.contains("TQApplication")) {
-		TQApplication *app = reinterpret_cast<TQApplication*>(ptr);
-
-		oldPalette = app->palette();
-		
-		// we simply create a nice TQColorGroup with a couple of fancy wood
-		// pixmaps here and apply to it all widgets
-		
-		TQImage img(button_xpm);
-		TQImage orig = img;
-		orig.detach();
-		TQPixmap button;
-		button.convertFromImage(img);
-		
-		
-		int i;
-		for (i=0; i<img.numColors(); i++) {
-			TQRgb rgb = img.color(i);
-			TQColor c(rgb);
-			rgb = c.dark(120).rgb();
-			img.setColor(i,rgb);
-		}
-		TQPixmap mid;
-		mid.convertFromImage(img);
-		
-		img = orig;
-		img.detach();
-		for (i=0; i<img.numColors(); i++) {
-			TQRgb rgb = img.color(i);
-			TQColor c(rgb);
-			rgb = c.light().rgb();
-			img.setColor(i,rgb);
-		}
-		TQPixmap light;
-		light.convertFromImage(img);
-		
-		img = orig;
-		img.detach();
-		for (i=0; i<img.numColors(); i++) {
-			TQRgb rgb = img.color(i);
-			TQColor c(rgb);
-			rgb = c.dark(180).rgb();
-			img.setColor(i,rgb);
-		}
-		TQPixmap dark;
-		dark.convertFromImage(img);
-		
-		
-		TQImage bgimage(polish_xpm);
-		TQPixmap background;
-		background.convertFromImage(bgimage);
-		
-		img = bgimage;
-		img.detach();
-		for (i=0; i<img.numColors(); i++) {
-			TQRgb rgb = img.color(i);
-			TQColor c(rgb);
-			rgb = c.dark(180).rgb();
-			img.setColor(i,rgb);
-		}
-		sunkenDark = new TQPixmap;
-		sunkenDark->convertFromImage(img);
-		
-		
-		img = bgimage;
-		img.detach();
-		for (i=0; i<img.numColors(); i++) {
-			TQRgb rgb = img.color(i);
-			TQColor c(rgb);
-			rgb = c.light(130).rgb();
-			img.setColor(i,rgb);
-		}
-		sunkenLight= new TQPixmap;
-		sunkenLight->convertFromImage(img);
-		
-		
-		
-		TQPalette op(TQColor(212,140,95));
-		// TQPalette op(white);
-		TQColorGroup active (op.active().foreground(),
-				TQBrush(op.active().button(),button),
-				TQBrush(op.active().light(), light),
-				TQBrush(op.active().dark(), dark),
-				TQBrush(op.active().mid(), mid),
-				op.active().text(),
-				TQt::white,
-				TQColor(236,182,120),
-				TQBrush(op.active().background(), background)
-				);
-		TQColorGroup disabled (op.disabled().foreground(),
-				TQBrush(op.disabled().button(),button),
-				TQBrush(op.disabled().light(), light),
-				op.disabled().dark(),
-				TQBrush(op.disabled().mid(), mid),
-				op.disabled().text(),
-				TQt::white,
-				TQColor(236,182,120),
-				TQBrush(op.disabled().background(), background)
-				);
-		
-		app->setPalette(TQPalette(active, disabled, active), TRUE );
+	oldPalette = ceData.palette;
+	
+	// we simply create a nice TQColorGroup with a couple of fancy wood
+	// pixmaps here and apply to it all widgets
+	
+	TQImage img(button_xpm);
+	TQImage orig = img;
+	orig.detach();
+	TQPixmap button;
+	button.convertFromImage(img);
+	
+	
+	int i;
+	for (i=0; i<img.numColors(); i++) {
+		TQRgb rgb = img.color(i);
+		TQColor c(rgb);
+		rgb = c.dark(120).rgb();
+		img.setColor(i,rgb);
 	}
+	TQPixmap mid;
+	mid.convertFromImage(img);
+	
+	img = orig;
+	img.detach();
+	for (i=0; i<img.numColors(); i++) {
+		TQRgb rgb = img.color(i);
+		TQColor c(rgb);
+		rgb = c.light().rgb();
+		img.setColor(i,rgb);
+	}
+	TQPixmap light;
+	light.convertFromImage(img);
+	
+	img = orig;
+	img.detach();
+	for (i=0; i<img.numColors(); i++) {
+		TQRgb rgb = img.color(i);
+		TQColor c(rgb);
+		rgb = c.dark(180).rgb();
+		img.setColor(i,rgb);
+	}
+	TQPixmap dark;
+	dark.convertFromImage(img);
+	
+	
+	TQImage bgimage(polish_xpm);
+	TQPixmap background;
+	background.convertFromImage(bgimage);
+	
+	img = bgimage;
+	img.detach();
+	for (i=0; i<img.numColors(); i++) {
+		TQRgb rgb = img.color(i);
+		TQColor c(rgb);
+		rgb = c.dark(180).rgb();
+		img.setColor(i,rgb);
+	}
+	sunkenDark = new TQPixmap;
+	sunkenDark->convertFromImage(img);
+	
+	
+	img = bgimage;
+	img.detach();
+	for (i=0; i<img.numColors(); i++) {
+		TQRgb rgb = img.color(i);
+		TQColor c(rgb);
+		rgb = c.light(130).rgb();
+		img.setColor(i,rgb);
+	}
+	sunkenLight= new TQPixmap;
+	sunkenLight->convertFromImage(img);
+	
+	
+	
+	TQPalette op(TQColor(212,140,95));
+	// TQPalette op(white);
+	TQColorGroup active (op.active().foreground(),
+			TQBrush(op.active().button(),button),
+			TQBrush(op.active().light(), light),
+			TQBrush(op.active().dark(), dark),
+			TQBrush(op.active().mid(), mid),
+			op.active().text(),
+			TQt::white,
+			TQColor(236,182,120),
+			TQBrush(op.active().background(), background)
+			);
+	TQColorGroup disabled (op.disabled().foreground(),
+			TQBrush(op.disabled().button(),button),
+			TQBrush(op.disabled().light(), light),
+			op.disabled().dark(),
+			TQBrush(op.disabled().mid(), mid),
+			op.disabled().text(),
+			TQt::white,
+			TQColor(236,182,120),
+			TQBrush(op.disabled().background(), background)
+			);
+	
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(TQPalette(active, disabled, active), TRUE));
 }
 
-void NorwegianWoodStyle::applicationUnPolish( TQStyleControlElementData ceData, ControlElementFlags, void *ptr )
+void NorwegianWoodStyle::applicationUnPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *ptr )
 {
-	if (ceData.widgetObjectTypes.contains("TQApplication")) {
-		TQApplication *app = reinterpret_cast<TQApplication*>(ptr);
-
-		app->setPalette(oldPalette, TRUE);
-	}
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(oldPalette, TRUE));
 }
 
 /*!
   Reimplementation from TQStyle
  */
-void NorwegianWoodStyle::polish( TQStyleControlElementData ceData, ControlElementFlags, void *ptr )
+void NorwegianWoodStyle::polish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *ptr )
 {
-	if (ceData.widgetObjectTypes.contains("TQWidget")) {
-		TQWidget *w = reinterpret_cast<TQWidget*>(ptr);
+	// the polish function sets some widgets to transparent mode and
+	// some to translate background mode in order to get the full
+	// benefit from the nice pixmaps in the color group.
 
-		// the polish function sets some widgets to transparent mode and
-		// some to translate background mode in order to get the full
-		// benefit from the nice pixmaps in the color group.
-		
-		if ( !w->isTopLevel() ) {
-			if ( w->inherits("TQPushButton")
-			|| w->inherits("TQToolButton")
-			|| w->inherits("TQComboBox") ) {
-			w->setAutoMask( TRUE );
+	if ( !(elementFlags & CEF_IsTopLevel) ) {
+		if ( (ceData.widgetObjectTypes.contains("TQPushButton")) || (ceData.widgetObjectTypes.contains("TQToolButton")) || (ceData.widgetObjectTypes.contains("TQComboBox")) ) {
+			widgetActionRequest(ceData, elementFlags, ptr, WAR_SetAutoMask);
 			return;
-			}
-			if ( w->backgroundPixmap() )
-			w->setBackgroundOrigin( TQWidget::WindowOrigin );
+		}
+		if (!ceData.bgPixmap.isNull()) {
+			widgetActionRequest(ceData, elementFlags, ptr, WAR_SetBackgroundOrigin, TQStyleWidgetActionRequestData(TQWidget::WindowOrigin));
 		}
 	}
 }
 
-void NorwegianWoodStyle::unPolish( TQStyleControlElementData ceData, ControlElementFlags, void *ptr )
+void NorwegianWoodStyle::unPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *ptr )
 {
-	if (ceData.widgetObjectTypes.contains("TQWidget")) {
-		TQWidget *w = reinterpret_cast<TQWidget*>(ptr);
+	// the polish function sets some widgets to transparent mode and
+	// some to translate background mode in order to get the full
+	// benefit from the nice pixmaps in the color group.
 
-		// the polish function sets some widgets to transparent mode and
-		// some to translate background mode in order to get the full
-		// benefit from the nice pixmaps in the color group.
-		if ( !w->isTopLevel() ) {
-			if ( w->inherits("TQPushButton")
-			|| w->inherits("TQToolButton")
-			|| w->inherits("TQComboBox") ) {
-			w->setAutoMask( FALSE );
+	if ( !(elementFlags & CEF_IsTopLevel) ) {
+		if ( (ceData.widgetObjectTypes.contains("TQPushButton")) || (ceData.widgetObjectTypes.contains("TQToolButton")) || (ceData.widgetObjectTypes.contains("TQComboBox")) ) {
+			widgetActionRequest(ceData, elementFlags, ptr, WAR_UnSetAutoMask);
 			return;
-			}
-			if ( w->backgroundPixmap() )
-			w->setBackgroundOrigin( TQWidget::WidgetOrigin );
+		}
+		if (!ceData.bgPixmap.isNull()) {
+			widgetActionRequest(ceData, elementFlags, ptr, WAR_SetBackgroundOrigin, TQStyleWidgetActionRequestData(TQWidget::WidgetOrigin));
 		}
 	}
 }
@@ -1013,19 +996,17 @@ void NorwegianWoodStyle::drawControl( ControlElement element,
     switch( element ) {
     case CE_PushButton:
 	{
-	    const TQPushButton *btn;
-	    btn = ( const TQPushButton * )widget;
 	    TQColorGroup myCg( cg );
 	    SFlags flags = Style_Default;
-	    if ( btn->isOn() )
+	    if ( elementFlags & CEF_IsOn )
 		flags |= Style_On;
-	    if ( btn->isDown() )
+	    if ( elementFlags & CEF_IsDown )
 		flags |= Style_Down;
-	    if ( btn->isOn() || btn->isDown() )
+	    if ( (elementFlags & CEF_IsOn) || (elementFlags & CEF_IsDown) )
 		flags |= Style_Sunken;
-	    if ( btn->isDefault() )
+	    if ( elementFlags & CEF_IsDefault )
 		flags |= Style_Default;
-	    if ( ! btn->isFlat() && !(flags & Style_Down) )
+	    if ( ! (elementFlags & CEF_IsFlat) && !(flags & Style_Down) )
 		flags |= Style_Raised;
 
 	    int x1, y1, x2, y2;
@@ -1035,15 +1016,15 @@ void NorwegianWoodStyle::drawControl( ControlElement element,
 	    p->setBrush( TQBrush( cg.button(), NoBrush ) );
 	
 	    TQBrush fill;
-	    if ( btn->isDown() )
+	    if ( elementFlags & CEF_IsDown )
 		fill = cg.brush( TQColorGroup::Mid );
-	    else if ( btn->isOn() )
+	    else if ( elementFlags & CEF_IsOn )
 		fill = TQBrush( cg.mid(), Dense4Pattern );
 	    else
 		fill = cg.brush( TQColorGroup::Button );
 	    myCg.setBrush( TQColorGroup::Mid, fill );
 	
-	    if ( btn->isDefault() ) {
+	    if ( elementFlags & CEF_IsDefault ) {
 		x1 += 2;
 		y1 += 2;
 		x2 -= 2;
@@ -1054,7 +1035,7 @@ void NorwegianWoodStyle::drawControl( ControlElement element,
 			   TQRect( x1, y1, x2 - x1 + 1, y2 - y1 + 1),
 			   myCg, flags, opt );
 	
-	    if ( btn->isDefault() ) {
+	    if ( elementFlags & CEF_IsDefault ) {
 		TQPen pen( TQt::black, 4 );
 		pen.setCapStyle( TQt::RoundCap );
 		pen.setJoinStyle( TQt::RoundJoin );
@@ -1062,12 +1043,12 @@ void NorwegianWoodStyle::drawControl( ControlElement element,
 		drawroundrect( p, x1 - 1, y1 - 1, x2 - x1 + 3, y2 - y1 + 3, 8 );
 	    }
 	
-	    if ( btn->isMenuButton() ) {
+	    if ( elementFlags & CEF_IsMenuWidget ) {
 		int dx = ( y1 - y2 - 4 ) / 3;
 		
 		// reset the flags
 		flags = Style_Default;
-		if ( btn->isEnabled() )
+		if ( elementFlags & CEF_IsEnabled )
 		    flags |= Style_Enabled;		
 		drawPrimitive( PE_ArrowDown, p, ceData, elementFlags,
 			       TQRect( x2 - dx, dx, y1, y2 - y1),
@@ -1080,8 +1061,6 @@ void NorwegianWoodStyle::drawControl( ControlElement element,
 	}
     case CE_PushButtonLabel:
 	{
-	    const TQPushButton *btn;
-	    btn = (const TQPushButton*)widget;
 	    int x, y, w, h;
 	    r.rect( &x, &y, &w, &h );
 
@@ -1089,7 +1068,7 @@ void NorwegianWoodStyle::drawControl( ControlElement element,
 	    r.coords( &x1, &y1, &x2, &y2 );
 	    int dx = 0;
 	    int dy = 0;
-	    if ( btn->isMenuButton() )
+	    if ( elementFlags & CEF_IsMenuWidget )
 		dx = ( y2 - y1 ) / 3;
 	    if ( dx || dy )
 		p->translate( dx, dy );
@@ -1100,9 +1079,9 @@ void NorwegianWoodStyle::drawControl( ControlElement element,
 	    h -= 4;
 	    drawItem( p, TQRect( x, y, w, h ),
 		      AlignCenter | ShowPrefix,
-		      cg, btn->isEnabled(),
-		      btn->pixmap(), btn->text(), -1,
-		      (btn->isDown() || btn->isOn()) ? &cg.brightText()
+		      cg, (elementFlags & CEF_IsEnabled),
+		      (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap, ceData.text, -1,
+		      ((elementFlags & CEF_IsDown) || (elementFlags & CEF_IsOn)) ? &cg.brightText()
 		      : &cg.buttonText() );
 	    if ( dx || dy )
 		p->translate( -dx, -dy );
@@ -1152,9 +1131,6 @@ void NorwegianWoodStyle::drawComplexControl( ComplexControl cc,
     switch( cc ) {
     case CC_ComboBox:
 	{
-	    const TQComboBox *cmb;
-	    cmb = (const TQComboBox*)widget;
-	
 	    int awh, ax, ay, sh, sy, dh, ew;
 	    get_combo_parameters( subRect(SR_PushButtonContents, ceData, elementFlags, widget),
 				  ew, awh, ax, ay, sh, dh, sy );
@@ -1176,7 +1152,7 @@ void NorwegianWoodStyle::drawComplexControl( ComplexControl cc,
 	    p->drawLine( ax + awh - 1, sy + 1, ax + awh - 1, sy + sh - 1 );
 	    p->setPen( oldPen );
 	
-	    if ( cmb->editable() ) {
+	    if ( elementFlags & CEF_IsEditable ) {
 		TQRect r( querySubControlMetrics(CC_ComboBox, ceData, elementFlags,
 						SC_ComboBoxEditField, opt, widget) );
 		qDrawShadePanel( p, r, cg, TRUE, 1,
@@ -1244,19 +1220,17 @@ TQRect NorwegianWoodStyle::querySubControlMetrics( ComplexControl control,
 	}
     case CC_ScrollBar:
 	{
-	    const TQScrollBar* sb;
-	    sb = (const TQScrollBar*)widget;
-	    bool horz = sb->orientation() == TQScrollBar::Horizontal;
+	    bool horz = ceData.orientation == TQScrollBar::Horizontal;
 	    int b = 2;
-	    int w = horz ? sb->height() : sb->width();
+	    int w = horz ? ceData.rect.height() : ceData.rect.width();
 	
 	    switch ( sc ) {
 	    case SC_ScrollBarAddLine:
 		rect.setRect( b, b, w - 2 * b, w - 2 * b );
 		if ( horz )
-		    rect.moveBy( sb->width() - w, 0 );
+		    rect.moveBy( ceData.rect.width() - w, 0 );
 		else
-		    rect.moveBy( 0, sb->height() - w );
+		    rect.moveBy( 0, ceData.rect.height() - w );
 		break;
 	    case SC_ScrollBarSubLine:
 		rect.setRect( b, b, w - 2 * b, w - 2 * b );
@@ -1282,9 +1256,7 @@ TQRect NorwegianWoodStyle::subRect( SubRect sr, const TQStyleControlElementData 
     switch ( sr ) {
     case SR_PushButtonContents:
 	{
-	    const TQPushButton *btn;
-	    btn = (const TQPushButton*)widget;
-	    r = btn->rect();
+	    r = ceData.rect;
 	    int d = TQMIN( r.width(), r.height() ) / 2;
 	    int b = buttonthickness( d );
 	
