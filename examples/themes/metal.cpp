@@ -41,113 +41,112 @@ MetalStyle::MetalStyle() : TQWindowsStyle() { }
 /*!
   Reimplementation from TQStyle
  */
-void MetalStyle::polish( TQApplication *app)
+void MetalStyle::applicationPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *ptr )
 {
-    oldPalette = app->palette();
-
-    // we simply create a nice TQColorGroup with a couple of fancy
-    // pixmaps here and apply to it all widgets
-
-    TQFont f("times", app->font().pointSize() );
-    f.setBold( TRUE );
-    f.setItalic( TRUE );
-    app->setFont( f, TRUE, "TQMenuBar");
-    app->setFont( f, TRUE, "TQPopupMenu");
-
-
-
-    //    TQPixmap button( stonedark_xpm );
-
-    TQColor gold("#B9B9A5A54040"); //same as topgrad below
-    TQPixmap button( 1, 1 ); button.fill( gold );
-
-    TQPixmap background(marble_xpm);
-    TQPixmap dark( 1, 1 ); dark.fill( red.dark() );
-    TQPixmap mid( stone1_xpm );
-    TQPixmap light( stone1_xpm );//1, 1 ); light.fill( green );
-
-    TQPalette op = app->palette();
-
-    TQColor backCol( 227,227,227 );
-
-    // TQPalette op(white);
-    TQColorGroup active (op.active().foreground(),
-		     TQBrush(op.active().button(),button),
-		     TQBrush(op.active().light(), light),
-		     TQBrush(op.active().dark(), dark),
-		     TQBrush(op.active().mid(), mid),
-		     op.active().text(),
-		     TQt::white,
-		     op.active().base(),//		     TQColor(236,182,120),
-		     TQBrush(backCol, background)
-		     );
-    active.setColor( TQColorGroup::ButtonText,  TQt::white  );
-    active.setColor( TQColorGroup::Shadow,  TQt::black  );
-    TQColorGroup disabled (op.disabled().foreground(),
-		     TQBrush(op.disabled().button(),button),
-		     TQBrush(op.disabled().light(), light),
-		     op.disabled().dark(),
-		     TQBrush(op.disabled().mid(), mid),
-		     op.disabled().text(),
-		     TQt::white,
-		     op.disabled().base(),//		     TQColor(236,182,120),
-		     TQBrush(backCol, background)
-		     );
-
-    TQPalette newPalette( active, disabled, active );
-    app->setPalette( newPalette, TRUE );
+	oldPalette = ceData.palette;
+	
+	// we simply create a nice TQColorGroup with a couple of fancy
+	// pixmaps here and apply to it all widgets
+	
+	TQFont f("times", ceData.font.pointSize() );
+	f.setBold( TRUE );
+	f.setItalic( TRUE );
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetFont, TQStyleApplicationActionRequestData(f, TRUE, "TQMenuBar"));
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetFont, TQStyleApplicationActionRequestData(f, TRUE, "TQPopupMenu"));
+	
+	//    TQPixmap button( stonedark_xpm );
+	
+	TQColor gold("#B9B9A5A54040"); //same as topgrad below
+	TQPixmap button( 1, 1 ); button.fill( gold );
+	
+	TQPixmap background(marble_xpm);
+	TQPixmap dark( 1, 1 ); dark.fill( red.dark() );
+	TQPixmap mid( stone1_xpm );
+	TQPixmap light( stone1_xpm );//1, 1 ); light.fill( green );
+	
+	TQPalette op = ceData.palette;
+	
+	TQColor backCol( 227,227,227 );
+	
+	// TQPalette op(white);
+	TQColorGroup active (op.active().foreground(),
+			TQBrush(op.active().button(),button),
+			TQBrush(op.active().light(), light),
+			TQBrush(op.active().dark(), dark),
+			TQBrush(op.active().mid(), mid),
+			op.active().text(),
+			TQt::white,
+			op.active().base(),//		     TQColor(236,182,120),
+			TQBrush(backCol, background)
+			);
+	active.setColor( TQColorGroup::ButtonText,  TQt::white  );
+	active.setColor( TQColorGroup::Shadow,  TQt::black  );
+	TQColorGroup disabled (op.disabled().foreground(),
+			TQBrush(op.disabled().button(),button),
+			TQBrush(op.disabled().light(), light),
+			op.disabled().dark(),
+			TQBrush(op.disabled().mid(), mid),
+			op.disabled().text(),
+			TQt::white,
+			op.disabled().base(),//		     TQColor(236,182,120),
+			TQBrush(backCol, background)
+			);
+	
+	TQPalette newPalette( active, disabled, active );
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(newPalette, TRUE));
 }
 
 /*!
   Reimplementation from TQStyle
  */
-void MetalStyle::unPolish( TQApplication *app)
+void MetalStyle::applicationUnPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *ptr )
 {
-    app->setPalette(oldPalette, TRUE);
-    app->setFont( app->font(), TRUE );
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(oldPalette, TRUE));
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetFont, TQStyleApplicationActionRequestData(ceData.font, TRUE));
 }
 
 /*!
   Reimplementation from TQStyle
  */
-void MetalStyle::polish( TQWidget* w)
+void MetalStyle::polish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *ptr )
 {
+	// the polish function sets some widgets to transparent mode and
+	// some to translate background mode in order to get the full
+	// benefit from the nice pixmaps in the color group.
 
-   // the polish function sets some widgets to transparent mode and
-    // some to translate background mode in order to get the full
-    // benefit from the nice pixmaps in the color group.
-
-    if (w->inherits("TQPushButton")){
-	w->setBackgroundMode( TQWidget::NoBackground );
-	return;
-    }
-
-    if ( !w->isTopLevel() ) {
-	if ( w->backgroundPixmap() )
-	    w->setBackgroundOrigin( TQWidget::WindowOrigin );
-    }
+	if (ceData.widgetObjectTypes.contains("TQPushButton")) {
+		widgetActionRequest(ceData, elementFlags, ptr, WAR_SetBackgroundMode, TQStyleWidgetActionRequestData(TQWidget::NoBackground));
+		return;
+	}
+	
+	if ( !(elementFlags & CEF_IsTopLevel) ) {
+		if ( !ceData.bgPixmap.isNull() ) {
+			widgetActionRequest(ceData, elementFlags, ptr, WAR_SetBackgroundOrigin, TQStyleWidgetActionRequestData(TQWidget::WindowOrigin));
+		}
+	}
 }
 
-void MetalStyle::unPolish( TQWidget* w)
+void MetalStyle::unPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *ptr )
 {
-
-   // the polish function sets some widgets to transparent mode and
-    // some to translate background mode in order to get the full
-    // benefit from the nice pixmaps in the color group.
-
-    if (w->inherits("TQPushButton")){
-	w->setBackgroundMode( TQWidget::PaletteButton );
-	return;
-    }
-    if ( !w->isTopLevel() ) {
-	if ( w->backgroundPixmap() )
-	    w->setBackgroundOrigin( TQWidget::WidgetOrigin );
-    }
-
+	// the polish function sets some widgets to transparent mode and
+	// some to translate background mode in order to get the full
+	// benefit from the nice pixmaps in the color group.
+	
+	if (ceData.widgetObjectTypes.contains("TQPushButton")) {
+		widgetActionRequest(ceData, elementFlags, ptr, WAR_SetBackgroundMode, TQStyleWidgetActionRequestData(TQWidget::PaletteButton));
+		return;
+	}
+	if ( !(elementFlags & CEF_IsTopLevel) ) {
+		if ( !ceData.bgPixmap.isNull() ) {
+			widgetActionRequest(ceData, elementFlags, ptr, WAR_SetBackgroundOrigin, TQStyleWidgetActionRequestData(TQWidget::WidgetOrigin));
+		}
+	}
 }
 
 void MetalStyle::drawPrimitive( PrimitiveElement pe,
 				TQPainter *p,
+				TQStyleControlElementData ceData,
+				ControlElementFlags elementFlags,
 				const TQRect &r,
 				const TQColorGroup &cg,
 				SFlags flags, const TQStyleOption& opt ) const
@@ -170,13 +169,13 @@ void MetalStyle::drawPrimitive( PrimitiveElement pe,
 	drawMetalButton( p, r.x(), r.y(), r.width(), r.height(),
 			 flags & Style_Down, !( flags & Style_Horizontal ) );
 	drawPrimitive( (flags & Style_Horizontal) ? PE_ArrowRight :PE_ArrowDown,
-		       p, r, cg, flags, opt );
+		       p, ceData, elementFlags, r, cg, flags, opt );
 	break;
     case PE_ScrollBarSubLine:
 	drawMetalButton( p, r.x(), r.y(), r.width(), r.height(),
 			 flags & Style_Down, !( flags & Style_Horizontal ) );
 	drawPrimitive( (flags & Style_Horizontal) ? PE_ArrowLeft : PE_ArrowUp,
-		       p, r, cg, flags, opt );
+		       p, ceData, elementFlags, r, cg, flags, opt );
 	break;
 
 	
@@ -185,24 +184,24 @@ void MetalStyle::drawPrimitive( PrimitiveElement pe,
 			 flags & Style_Horizontal );
 	break;
     default:
-	TQWindowsStyle::drawPrimitive( pe, p, r, cg, flags, opt );
+	TQWindowsStyle::drawPrimitive( pe, p, ceData, elementFlags, r, cg, flags, opt );
 	break;
     }
 }
 
 void MetalStyle::drawControl( ControlElement element,
 			      TQPainter *p,
-			      const TQWidget *widget,
+			      TQStyleControlElementData ceData,
+			      ControlElementFlags elementFlags,
 			      const TQRect &r,
 			      const TQColorGroup &cg,
 			      SFlags how,
-			      const TQStyleOption& opt ) const
+			      const TQStyleOption& opt,
+			      const TQWidget *widget ) const
 {
     switch( element ) {
     case CE_PushButton:
 	{
-	    const TQPushButton *btn;
-	    btn = (const TQPushButton*)widget;
 	    int x1, y1, x2, y2;
 	
 	    r.coords( &x1, &y1, &x2, &y2 );
@@ -212,14 +211,14 @@ void MetalStyle::drawControl( ControlElement element,
 
 	
 	    TQBrush fill;
-	    if ( btn->isDown() )
+	    if ( elementFlags & CEF_IsDown )
 		fill = cg.brush( TQColorGroup::Mid );
-	    else if ( btn->isOn() )
+	    else if ( elementFlags & CEF_IsOn )
 		fill = TQBrush( cg.mid(), Dense4Pattern );
 	    else
 		fill = cg.brush( TQColorGroup::Button );
 	
-	    if ( btn->isDefault() ) {
+	    if ( elementFlags & CEF_IsDefault ) {
 		TQPointArray a;
 		a.setPoints( 9,
 			     x1, y1, x2, y1, x2, y2, x1, y2, x1, y1+1,
@@ -232,23 +231,23 @@ void MetalStyle::drawControl( ControlElement element,
 		y2 -= 2;
 	    }
 	    SFlags flags = Style_Default;
-	    if ( btn->isOn() )
+	    if ( elementFlags & CEF_IsOn )
 		flags |= Style_On;
-	    if ( btn->isDown() )
+	    if ( elementFlags & CEF_IsDown )
 		flags |= Style_Down;
-	    if ( !btn->isFlat() && !btn->isDown() )
+	    if ( !(elementFlags & CEF_IsFlat) && !(elementFlags & CEF_IsDown) )
 		flags |= Style_Raised;
-	    drawPrimitive( PE_ButtonCommand, p,
+	    drawPrimitive( PE_ButtonCommand, p, ceData, elementFlags,
 			   TQRect( x1, y1, x2 - x1 + 1, y2 - y1 + 1),
 			   cg, flags, opt );
 	
-	    if ( btn->isMenuButton() ) {
+	    if ( (elementFlags & CEF_IsMenuWidget) ) {
 		flags = Style_Default;
-		if ( btn->isEnabled() )
+		if ( elementFlags & CEF_IsEnabled )
 		    flags |= Style_Enabled;
 		
 		int dx = ( y1 - y2 - 4 ) / 3;
-		drawPrimitive( PE_ArrowDown, p,
+		drawPrimitive( PE_ArrowDown, p, ceData, elementFlags,
 			       TQRect(x2 - dx, dx, y1, y2 - y1),
 			       cg, flags, opt );
 	    }
@@ -258,8 +257,6 @@ void MetalStyle::drawControl( ControlElement element,
 	}
     case CE_PushButtonLabel:
 	{
-	    const TQPushButton *btn;
-	    btn = (const TQPushButton*)widget;
 	    int x, y, w, h;
 	    r.rect( &x, &y, &w, &h );
 	
@@ -267,9 +264,9 @@ void MetalStyle::drawControl( ControlElement element,
 	    r.coords( &x1, &y1, &x2, &y2 );
 	    int dx = 0;
 	    int dy = 0;
-	    if ( btn->isMenuButton() )
+	    if ( (elementFlags & CEF_IsMenuWidget) )
 		dx = ( y2 - y1 ) / 3;
-	    if ( btn->isOn() || btn->isDown() ) {
+	    if ( (elementFlags & CEF_IsOn) || (elementFlags & CEF_IsDown) ) {
 		dx--;
 		dy--;
 	    }
@@ -281,64 +278,62 @@ void MetalStyle::drawControl( ControlElement element,
 	    h -= 4;
 	    drawItem( p, TQRect( x, y, w, h ),
 		      AlignCenter|ShowPrefix,
-		      cg, btn->isEnabled(),
-		      btn->pixmap(), btn->text(), -1,
-		      (btn->isDown() || btn->isOn())? &cg.brightText() : &cg.buttonText() );
+		      cg, (elementFlags & CEF_IsEnabled),
+		      (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap, ceData.text, -1,
+		      ((elementFlags & CEF_IsDown) || (elementFlags & CEF_IsOn))? &cg.brightText() : &cg.buttonText() );
 	    if ( dx || dy )
 		p->translate( -dx, -dy );
 	    break;
 	}
     default:
-	TQWindowsStyle::drawControl( element, p, widget, r, cg, how, opt );
+	TQWindowsStyle::drawControl( element, p, ceData, elementFlags, r, cg, how, opt, widget );
 	break;
     }
 }
 void MetalStyle::drawComplexControl( ComplexControl cc,
 				     TQPainter *p,
-				     const TQWidget *widget,
+				     TQStyleControlElementData ceData,
+				     ControlElementFlags elementFlags,
 				     const TQRect &r,
 				     const TQColorGroup &cg,
 				     SFlags how,
 				     SCFlags sub,
 				     SCFlags subActive,
-				     const TQStyleOption& opt ) const
+				     const TQStyleOption& opt,
+				     const TQWidget *widget ) const
 {
     switch ( cc ) {
     case CC_Slider:
 	{
-	    const TQSlider *slider = ( const TQSlider* ) widget;
-	    TQRect handle = querySubControlMetrics( CC_Slider, widget,
-						   SC_SliderHandle, opt);
+	    TQRect handle = querySubControlMetrics( CC_Slider, ceData, elementFlags,
+						   SC_SliderHandle, opt, widget);
 	    if ( sub & SC_SliderGroove )
-		TQWindowsStyle::drawComplexControl( cc, p, widget, r, cg, how,
-						   SC_SliderGroove, subActive, opt );
+		TQWindowsStyle::drawComplexControl( cc, p, ceData, elementFlags, r, cg, how,
+						   SC_SliderGroove, subActive, opt, widget );
 	    if ( (sub & SC_SliderHandle) && handle.isValid() )
 		drawMetalButton( p, handle.x(), handle.y(), handle.width(),
 				 handle.height(), FALSE,
-				 slider->orientation() == TQSlider::Horizontal);
+				 ceData.orientation == TQSlider::Horizontal);
 	    break;
 	}
     case CC_ComboBox:
 	{
-	    // not exactly correct...
-	    const TQComboBox *cmb = ( const TQComboBox* ) widget;
-	
 	    qDrawWinPanel( p, r.x(), r.y(), r.width(), r.height(), cg, TRUE,
-			   cmb->isEnabled() ? &cg.brush( TQColorGroup::Base ) :
+			   (elementFlags & CEF_IsEnabled) ? &cg.brush( TQColorGroup::Base ) :
 			                      &cg.brush( TQColorGroup::Background ) );
 	    drawMetalButton( p, r.x() + r.width() - 2 - 16, r.y() + 2, 16, r.height() - 4,
 			     how & Style_Sunken, TRUE );
-	    drawPrimitive( PE_ArrowDown, p,
+	    drawPrimitive( PE_ArrowDown, p, ceData, elementFlags,
 			   TQRect( r.x() + r.width() - 2 - 16 + 2,
 				  r.y() + 2 + 2, 16 - 4, r.height() - 4 -4 ),
 			   cg,
-			   cmb->isEnabled() ? Style_Enabled : Style_Default,
+			   (elementFlags & CEF_IsEnabled) ? Style_Enabled : Style_Default,
 			   opt );
 	    break;
 	}
     default:
-	TQWindowsStyle::drawComplexControl( cc, p, widget, r, cg, how, sub, subActive,
-					   opt );
+	TQWindowsStyle::drawComplexControl( cc, p, ceData, elementFlags, r, cg, how, sub, subActive,
+					   opt, widget );
 	break;
     }
 }
@@ -473,13 +468,13 @@ void MetalStyle::drawMetalGradient( TQPainter *p, int x, int y, int w, int h,
 
 
 
-int MetalStyle::pixelMetric( PixelMetric metric, const TQWidget *w ) const
+int MetalStyle::pixelMetric( PixelMetric metric, TQStyleControlElementData ceData, ControlElementFlags elementFlags, const TQWidget *w ) const
 {
     switch ( metric ) {
     case PM_MenuBarFrameWidth:
 	return 2;
     default:
-	return TQWindowsStyle::pixelMetric( metric, w );
+	return TQWindowsStyle::pixelMetric( metric, ceData, elementFlags, w );
     }
 }
 

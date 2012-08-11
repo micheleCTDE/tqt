@@ -257,17 +257,23 @@ class Q_EXPORT TQStyleWidgetActionRequestData {
 	public:
 		TQStyleWidgetActionRequestData();
 		TQStyleWidgetActionRequestData(int metric1, int metric2=0);
-		TQStyleWidgetActionRequestData(TQPalette palette);
-		TQStyleWidgetActionRequestData(TQFont font);
+		TQStyleWidgetActionRequestData(TQPalette palette, bool informWidgets = FALSE, const char* className = 0);
+		TQStyleWidgetActionRequestData(TQFont font, bool informWidgets = FALSE, const char* className = 0);
 		TQStyleWidgetActionRequestData(TQRect rect);
 		~TQStyleWidgetActionRequestData();
 	public:
+		bool bool1;
+		bool bool2;
 		int metric1;
 		int metric2;
 		TQPalette palette;
 		TQFont font;
 		TQRect rect;
+		const char * cstr;
+		TQString string;
 };
+
+typedef TQStyleWidgetActionRequestData TQStyleApplicationActionRequestData;
 
 class Q_EXPORT TQStyle: public TQObject
 {
@@ -1077,6 +1083,8 @@ public:
 	WAR_RepaintRect,
 	WAR_EnableMouseTracking,
 	WAR_DisableMouseTracking,
+	WAR_SetAutoMask,
+	WAR_UnSetAutoMask,
 	WAR_SetCheckable,
 	WAR_UnSetCheckable,
 	WAR_FrameSetStyle,
@@ -1084,6 +1092,7 @@ public:
 	WAR_SetLayoutMargin,
 	WAR_SetPalette,
 	WAR_SetBackgroundMode,
+	WAR_SetBackgroundOrigin,
 	WAR_SetFont,
 	WAR_RepaintAllAccelerators
     };
@@ -1091,6 +1100,15 @@ public:
     typedef bool (*WidgetActionRequestHook)(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void* source, WidgetActionRequest request, TQStyleWidgetActionRequestData requestData);
     void setWidgetActionRequestHook( WidgetActionRequestHook );
     virtual bool widgetActionRequest( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void* source, WidgetActionRequest request, TQStyleWidgetActionRequestData requestData = TQStyleWidgetActionRequestData() );
+
+    enum ApplicationActionRequest {
+	AAR_SetPalette,
+	AAR_SetFont
+    };
+
+    typedef bool (*ApplicationActionRequestHook)(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void* source, ApplicationActionRequest request, TQStyleApplicationActionRequestData requestData);
+    void setApplicationActionRequestHook( ApplicationActionRequestHook );
+    virtual bool applicationActionRequest( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void* source, ApplicationActionRequest request, TQStyleApplicationActionRequestData requestData = TQStyleApplicationActionRequestData() );
 
     // Old 2.x TQStyle API
 
@@ -1131,6 +1149,7 @@ private:
     EventHandlerInstallationHook m_eventHandlerInstallationHook;
     EventHandlerRemovalHook m_eventHandlerRemovalHook;
     WidgetActionRequestHook m_widgetActionRequestHook;
+    ApplicationActionRequestHook m_applicationActionRequestHook;
     ObjectEventSourceToHandlerMap m_objectEventSourceToHandlerMap;
     ObjectEventSourceDataToHandlerMap m_objectEventSourceDataToHandlerMap;
     ObjectEventSourceFlagsToHandlerMap m_objectEventSourceFlagsToHandlerMap;
@@ -1141,6 +1160,7 @@ inline TQStyle::ControlElementFlags operator|(const TQStyle::ControlElementFlags
 // inline TQStyle::ControlElementFlags operator|=(TQStyle::ControlElementFlags &a, const TQStyle::ControlElementFlags b) { a = static_cast<TQStyle::ControlElementFlags>(static_cast<int>(a) | static_cast<int>(b)); return a; }
 
 Q_EXPORT TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* widget, const TQStyleOption& opt, bool populateReliantFields=true);
+Q_EXPORT TQStyleControlElementData populateControlElementDataFromApplication(const TQApplication* app, const TQStyleOption& opt, bool populateReliantFields=true);
 Q_EXPORT TQStyle::ControlElementFlags getControlElementFlagsForObject(const TQObject* object, TQStringList objectTypeList, const TQStyleOption& opt, bool populateReliantFields=true);
 Q_EXPORT TQStringList getObjectTypeListForObject(const TQObject* object);
 
