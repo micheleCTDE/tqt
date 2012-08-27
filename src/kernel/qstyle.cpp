@@ -2422,7 +2422,7 @@ void TQStyle::drawPrimitive( PrimitiveElement pe,
 		}
 	}
 
-	TQStyleControlElementData ceData = populateControlElementDataFromWidget(widget, TQStyleOption());
+	TQStyleControlElementData ceData = populateControlElementDataFromWidget(widget, opt);
 	drawPrimitive(pe, p, ceData, getControlElementFlagsForObject(widget, ceData.widgetObjectTypes, TQStyleOption()), r, cg, flags, opt);
 }
 
@@ -2485,7 +2485,7 @@ void TQStyle::drawComplexControl( ComplexControl control,
 	}
 #endif
 
-	TQStyleControlElementData ceData = populateControlElementDataFromWidget(widget, TQStyleOption());
+	TQStyleControlElementData ceData = populateControlElementDataFromWidget(widget, opt);
 	drawComplexControl(control, p, ceData, getControlElementFlagsForObject(widget, ceData.widgetObjectTypes, TQStyleOption()), r, cg, flags, controls, active, opt, widget);
 }
 
@@ -2495,7 +2495,7 @@ void TQStyle::drawComplexControlMask( ComplexControl control,
 					   const TQRect &r,
 					   const TQStyleOption& opt ) const
 {
-	TQStyleControlElementData ceData = populateControlElementDataFromWidget(widget, TQStyleOption());
+	TQStyleControlElementData ceData = populateControlElementDataFromWidget(widget, opt);
 	drawComplexControlMask(control, p, ceData, getControlElementFlagsForObject(widget, ceData.widgetObjectTypes, TQStyleOption()), r, opt, widget);
 }
 
@@ -2511,7 +2511,7 @@ TQRect TQStyle::querySubControlMetrics( ComplexControl control,
 	}
 #endif
 
-	TQStyleControlElementData ceData = populateControlElementDataFromWidget(widget, TQStyleOption(), false);
+	TQStyleControlElementData ceData = populateControlElementDataFromWidget(widget, opt, false);
 	return querySubControlMetrics(control, ceData, getControlElementFlagsForObject(widget, ceData.widgetObjectTypes, TQStyleOption()), sc, opt, widget);
 }
 
@@ -2544,19 +2544,19 @@ TQSize TQStyle::sizeFromContents(ContentsType contents,
 	}
 #endif
 
-	TQStyleControlElementData ceData = populateControlElementDataFromWidget(widget, TQStyleOption());
+	TQStyleControlElementData ceData = populateControlElementDataFromWidget(widget, opt);
 	return sizeFromContents(contents, ceData, getControlElementFlagsForObject(widget, ceData.widgetObjectTypes, TQStyleOption()), contentsSize, opt, widget);
 }
 
 int TQStyle::styleHint(StyleHint sh, const TQWidget * w, const TQStyleOption &so, TQStyleHintReturn *shr) const
 {
-	TQStyleControlElementData ceData = populateControlElementDataFromWidget(w, TQStyleOption(), false);
+	TQStyleControlElementData ceData = populateControlElementDataFromWidget(w, so, false);
 	return styleHint(sh, ceData, getControlElementFlagsForObject(w, ceData.widgetObjectTypes, TQStyleOption(), false), so, shr, w);
 }
 
 TQPixmap TQStyle::stylePixmap(StylePixmap sp, const TQWidget *w, const TQStyleOption &so) const
 {
-	TQStyleControlElementData ceData = populateControlElementDataFromWidget(w, TQStyleOption());
+	TQStyleControlElementData ceData = populateControlElementDataFromWidget(w, so);
 	return stylePixmap(sp, ceData, getControlElementFlagsForObject(w, ceData.widgetObjectTypes, TQStyleOption()), so, w);
 }
 
