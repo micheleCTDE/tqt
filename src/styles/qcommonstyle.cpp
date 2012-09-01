@@ -393,6 +393,8 @@ TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* w
 			const TQSlider *sl = dynamic_cast<const TQSlider*>(widget);
 			if (sl) {
 				ceData.orientation = sl->orientation();
+				ceData.minSteps = sl->minValue();
+				ceData.maxSteps = sl->maxValue();
 				ceData.tickMarkSetting = sl->tickmarks();
 				ceData.tickInterval = sl->tickInterval();
 				ceData.currentStep = sl->value();
