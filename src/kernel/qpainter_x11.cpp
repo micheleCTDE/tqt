@@ -1839,7 +1839,8 @@ void TQPainter::drawWinFocusRect( int x, int y, int w, int h,
     static char winfocus_line[] = { 1, 1 };
 
     TQPen     old_pen = cpen;
-    RasterOp old_rop = (RasterOp)rop;
+    TQBrush   old_brush = cbrush;
+    RasterOp  old_rop = (RasterOp)rop;
 
     if ( xorPaint ) {
         if ( TQColor::numBitPlanes() <= 8 )
@@ -1858,10 +1859,13 @@ void TQPainter::drawWinFocusRect( int x, int y, int w, int h,
         if ( testf(ExtDev) ) {
             TQPDevCmdParam param[1];
             TQRect r( x, y, w-1, h-1 );
+            TQBrush noBrush;
+            setBrush( noBrush );
             param[0].rect = &r;
             if ( !pdev->cmd( TQPaintDevice::PdcDrawRect, this, param ) || !hd) {
                 setRasterOp( old_rop );
                 setPen( old_pen );
+                setBrush( old_brush );
                 return;
             }
         }
