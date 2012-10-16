@@ -251,6 +251,10 @@ class TQStyleControlElementData {
 		TQ_UINT32 comboBoxLineEditFlags;
 		TQ_UINT32 frameStyle;
 		TQRect sliderRect;
+		TQPainter* activePainter;
+
+	public:
+		TQStyleControlElementData();
 };
 
 class Q_EXPORT TQStyleWidgetActionRequestData {
@@ -260,6 +264,7 @@ class Q_EXPORT TQStyleWidgetActionRequestData {
 		TQStyleWidgetActionRequestData(TQPalette palette, bool informWidgets = FALSE, const char* className = 0);
 		TQStyleWidgetActionRequestData(TQFont font, bool informWidgets = FALSE, const char* className = 0);
 		TQStyleWidgetActionRequestData(TQRect rect);
+		TQStyleWidgetActionRequestData(TQPaintEvent* paintEvent);
 		~TQStyleWidgetActionRequestData();
 	public:
 		bool bool1;
@@ -271,6 +276,7 @@ class Q_EXPORT TQStyleWidgetActionRequestData {
 		TQRect rect;
 		const char * cstr;
 		TQString string;
+		TQPaintEvent * paintEvent;
 };
 
 typedef TQStyleWidgetActionRequestData TQStyleApplicationActionRequestData;
@@ -1094,7 +1100,10 @@ public:
 	WAR_SetBackgroundMode,
 	WAR_SetBackgroundOrigin,
 	WAR_SetFont,
-	WAR_RepaintAllAccelerators
+	WAR_RepaintAllAccelerators,
+	WAR_SetDefault,
+	WAR_UnSetDefault,
+	WAR_SendPaintEvent
     };
 
     typedef bool (*WidgetActionRequestHook)(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void* source, WidgetActionRequest request, TQStyleWidgetActionRequestData requestData);

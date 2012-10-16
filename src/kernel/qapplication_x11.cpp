@@ -5184,8 +5184,6 @@ bool TQETWidget::translateKeyEventInternal( const XEvent *event, int& count,
 	tqAddPostRoutine( deleteKeyDicts );
     }
 
-    TQWidget* tlw = topLevelWidget();
-
     XKeyEvent xkeyevent = event->xkey;
 
     // save the modifier state, we will use the keystate uint later by passing
@@ -5211,7 +5209,6 @@ bool TQETWidget::translateKeyEventInternal( const XEvent *event, int& count,
     // Implementation for X11R5 and newer, using XIM
 
     int	       keycode = event->xkey.keycode;
-    Status     status;
 
     if ( type == TQEvent::KeyPress ) {
 	bool mb=FALSE;
@@ -5295,7 +5292,6 @@ bool TQETWidget::translateKeyEventInternal( const XEvent *event, int& count,
 	    // and independent of whether char is signed or not.
 	    textDict->replace( keycode, (void*)(long)(256+ascii) );
 	}
-	tlw = 0;
     } else {
 	key = (int)(long)keyDict->find( keycode );
 	if ( key )
