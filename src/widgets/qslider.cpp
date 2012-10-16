@@ -415,10 +415,13 @@ void TQSlider::paintEvent( TQPaintEvent * )
 	flags |= TQStyle::Style_Enabled;
     if (hasFocus())
 	flags |= TQStyle::Style_HasFocus;
+    if (hasMouse())
+	flags |= TQStyle::Style_MouseOver;
 
     TQStyle::SCFlags sub = TQStyle::SC_SliderGroove | TQStyle::SC_SliderHandle;
-    if ( tickmarks() != NoMarks )
+    if ( tickmarks() != NoMarks ) {
 	sub |= TQStyle::SC_SliderTickmarks;
+    }
 
     style().drawComplexControl( TQStyle::CC_Slider, &p, this, rect(), colorGroup(),
 				flags, sub, state == Dragging ? TQStyle::SC_SliderHandle : TQStyle::SC_None );

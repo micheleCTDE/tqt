@@ -555,6 +555,8 @@ void TQPushButton::drawButton( TQPainter *paint )
 	flags |= TQStyle::Style_Raised;
     if (isDefault())
 	flags |= TQStyle::Style_ButtonDefault;
+    if (hasMouse())
+	flags |= TQStyle::Style_MouseOver;
 
     style().drawControl(TQStyle::CE_PushButton, paint, this, rect(), colorGroup(), flags);
     drawButtonLabel( paint );
