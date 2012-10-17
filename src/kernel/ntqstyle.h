@@ -133,6 +133,8 @@ class TQStyleHintReturn; // not defined yet
 typedef TQMap<TQ_UINT32, TQSize> DialogButtonSizeMap;
 typedef TQMap<TQ_INT32, TQ_INT32> TabIdentifierIndexMap;
 
+class TQStyleControlElementGenericWidgetData;
+
 class TQStyleControlElementPopupMenuData {
 	public:
 		//
@@ -144,13 +146,6 @@ class TQStyleControlElementCheckListItemData {
 		bool enabled;
 		bool hasParent;
 		int height;
-};
-
-class TQStyleControlElementTabBarData {
-	public:
-		int tabCount;
-		TQTabBar::Shape shape;
-		TabIdentifierIndexMap identIndexMap;
 };
 
 class TQStyleControlElementListViewData {
@@ -202,6 +197,22 @@ class TQStyleControlElementGenericWidgetData {
 		TQPixmap icon;
 		TQPalette palette;
 		TQFont font;
+};
+
+class TQStyleControlElementTabBarData {
+	public:
+		int tabCount;
+		int currentTabIndex;
+		TQTabBar::Shape shape;
+		TabIdentifierIndexMap identIndexMap;
+		TQStyleControlElementGenericWidgetData cornerWidgets[4];
+
+		enum CornerWidgetLocation {
+			CWL_TopLeft			= 0,
+			CWL_TopRight			= 1,
+			CWL_BottomLeft			= 2,
+			CWL_BottomRight			= 3
+		};
 };
 
 class Q_EXPORT TQStyleControlElementData {
