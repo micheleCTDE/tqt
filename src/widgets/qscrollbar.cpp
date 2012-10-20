@@ -940,6 +940,8 @@ void TQScrollBar::drawControls( uint controls, uint activeControl,
 	flags |= TQStyle::Style_Enabled;
     if (hasFocus())
 	flags |= TQStyle::Style_HasFocus;
+    if (hasMouse())
+	flags |= TQStyle::Style_MouseOver;
     if ( orientation() == Horizontal )
 	flags |= TQStyle::Style_Horizontal;
 

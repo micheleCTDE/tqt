@@ -390,6 +390,8 @@ void TQProgressBar::drawContents( TQPainter *p )
 	flags |= TQStyle::Style_Enabled;
     if (hasFocus())
 	flags |= TQStyle::Style_HasFocus;
+    if (hasMouse())
+	flags |= TQStyle::Style_MouseOver;
 
     style().drawControl(TQStyle::CE_ProgressBarGroove, buffer.painter(), this,
 			TQStyle::visualRect(style().subRect(TQStyle::SR_ProgressBarGroove, this), this ),

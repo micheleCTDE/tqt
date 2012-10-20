@@ -178,6 +178,16 @@ private:	// Disabled copy constructor and operator=
     TQTabBar( const TQTabBar & );
     TQTabBar& operator=( const TQTabBar & );
 #endif
+
+protected:
+    void enterEvent ( TQEvent * );
+    void leaveEvent ( TQEvent * );
+
+private:
+    TQTab *hoverTab;
+
+public:
+    TQTab *mouseHoverTab() const;
 };
 
 

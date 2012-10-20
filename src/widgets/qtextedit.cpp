@@ -1123,7 +1123,7 @@ bool TQTextEdit::event( TQEvent *e )
 {
     if ( e->type() == TQEvent::AccelOverride && !isReadOnly() ) {
 	TQKeyEvent* ke = (TQKeyEvent*) e;
-	switch(ke->state()) {
+	switch((int)(ke->state())) {
 	case NoButton:
 	case Keypad:
 	case ShiftButton:

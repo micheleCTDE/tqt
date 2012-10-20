@@ -484,6 +484,8 @@ void TQToolButton::drawButton( TQPainter * p )
 	flags |= TQStyle::Style_Down;
     if (isOn())
 	flags |= TQStyle::Style_On;
+    if (hasMouse())
+	flags |= TQStyle::Style_MouseOver;
     if (autoRaise()) {
 	flags |= TQStyle::Style_AutoRaise;
 	if (uses3D()) {

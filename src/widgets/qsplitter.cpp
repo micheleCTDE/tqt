@@ -141,11 +141,15 @@ void TQSplitterHandle::mouseReleaseEvent( TQMouseEvent *e )
 
 void TQSplitterHandle::paintEvent( TQPaintEvent * )
 {
+    TQStyle::SFlags flags = (orientation() == Horizontal ? TQStyle::Style_Horizontal : 0);
+    if (hasMouse()) {
+	flags |= TQStyle::Style_MouseOver;
+    }
+
     TQPainter p( this );
     parentWidget()->style().drawPrimitive( TQStyle::PE_Splitter, &p, rect(),
 					   colorGroup(),
-					   (orientation() == Horizontal ?
-					    TQStyle::Style_Horizontal : 0) );
+					   flags );
 }
 
 TQCOORD TQSplitterLayoutStruct::getSizer( Orientation orient )
