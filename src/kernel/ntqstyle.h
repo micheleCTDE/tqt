@@ -205,7 +205,10 @@ class TQStyleControlElementTabBarData {
 		int currentTabIndex;
 		TQTabBar::Shape shape;
 		TabIdentifierIndexMap identIndexMap;
+#ifdef Q_QDOC
+#else
 		TQStyleControlElementGenericWidgetData cornerWidgets[4];
+#endif
 
 		enum CornerWidgetLocation {
 			CWL_TopLeft			= 0,
