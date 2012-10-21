@@ -128,19 +128,19 @@ public:
 class Q_EXPORT TQFileDialog : public TQDialog
 {
     TQ_OBJECT
-    Q_ENUMS( Mode ViewMode PreviewMode )
+    TQ_ENUMS( Mode ViewMode PreviewMode )
     // ##### Why are this read-only properties ?
-    Q_PROPERTY( TQString selectedFile READ selectedFile )
-    Q_PROPERTY( TQString selectedFilter READ selectedFilter )
-    Q_PROPERTY( TQStringList selectedFiles READ selectedFiles )
+    TQ_PROPERTY( TQString selectedFile READ selectedFile )
+    TQ_PROPERTY( TQString selectedFilter READ selectedFilter )
+    TQ_PROPERTY( TQStringList selectedFiles READ selectedFiles )
     // #### Should not we be able to set the path ?
-    Q_PROPERTY( TQString dirPath READ dirPath )
-    Q_PROPERTY( bool showHiddenFiles READ showHiddenFiles WRITE setShowHiddenFiles )
-    Q_PROPERTY( Mode mode READ mode WRITE setMode )
-    Q_PROPERTY( ViewMode viewMode READ viewMode WRITE setViewMode )
-    Q_PROPERTY( PreviewMode previewMode READ previewMode WRITE setPreviewMode )
-    Q_PROPERTY( bool infoPreview READ isInfoPreviewEnabled WRITE setInfoPreviewEnabled )
-    Q_PROPERTY( bool contentsPreview READ isContentsPreviewEnabled WRITE setContentsPreviewEnabled )
+    TQ_PROPERTY( TQString dirPath READ dirPath )
+    TQ_PROPERTY( bool showHiddenFiles READ showHiddenFiles WRITE setShowHiddenFiles )
+    TQ_PROPERTY( Mode mode READ mode WRITE setMode )
+    TQ_PROPERTY( ViewMode viewMode READ viewMode WRITE setViewMode )
+    TQ_PROPERTY( PreviewMode previewMode READ previewMode WRITE setPreviewMode )
+    TQ_PROPERTY( bool infoPreview READ isInfoPreviewEnabled WRITE setInfoPreviewEnabled )
+    TQ_PROPERTY( bool contentsPreview READ isContentsPreviewEnabled WRITE setContentsPreviewEnabled )
 
 public:
     TQFileDialog( const TQString&amp; dirName, const TQString&amp; filter = TQString::null,

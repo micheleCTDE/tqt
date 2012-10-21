@@ -88,18 +88,18 @@ class TQScrollViewData;
 class Q_EXPORT TQScrollView : public TQFrame
 {
     TQ_OBJECT
-    Q_ENUMS( ResizePolicy ScrollBarMode )
-    Q_PROPERTY( ResizePolicy resizePolicy READ resizePolicy WRITE setResizePolicy )
-    Q_PROPERTY( ScrollBarMode vScrollBarMode READ vScrollBarMode WRITE setVScrollBarMode )
-    Q_PROPERTY( ScrollBarMode hScrollBarMode READ hScrollBarMode WRITE setHScrollBarMode )
-    Q_PROPERTY( int visibleWidth READ visibleWidth )
-    Q_PROPERTY( int visibleHeight READ visibleHeight )
-    Q_PROPERTY( int contentsWidth READ contentsWidth )
-    Q_PROPERTY( int contentsHeight READ contentsHeight )
-    Q_PROPERTY( int contentsX READ contentsX )
-    Q_PROPERTY( int contentsY READ contentsY )
+    TQ_ENUMS( ResizePolicy ScrollBarMode )
+    TQ_PROPERTY( ResizePolicy resizePolicy READ resizePolicy WRITE setResizePolicy )
+    TQ_PROPERTY( ScrollBarMode vScrollBarMode READ vScrollBarMode WRITE setVScrollBarMode )
+    TQ_PROPERTY( ScrollBarMode hScrollBarMode READ hScrollBarMode WRITE setHScrollBarMode )
+    TQ_PROPERTY( int visibleWidth READ visibleWidth )
+    TQ_PROPERTY( int visibleHeight READ visibleHeight )
+    TQ_PROPERTY( int contentsWidth READ contentsWidth )
+    TQ_PROPERTY( int contentsHeight READ contentsHeight )
+    TQ_PROPERTY( int contentsX READ contentsX )
+    TQ_PROPERTY( int contentsY READ contentsY )
 #ifndef QT_NO_DRAGANDDROP
-    Q_PROPERTY( bool dragAutoScroll READ dragAutoScroll WRITE setDragAutoScroll )
+    TQ_PROPERTY( bool dragAutoScroll READ dragAutoScroll WRITE setDragAutoScroll )
 #endif
 
 public:

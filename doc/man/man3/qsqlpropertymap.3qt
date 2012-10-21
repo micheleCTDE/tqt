@@ -134,7 +134,7 @@ Note that if the QSqlPropertyMap is installed with installPropertyMap() the obje
 .SH "QSqlPropertyMap * QSqlPropertyMap::defaultMap ()\fC [static]\fR"
 Returns the application global QSqlPropertyMap.
 .SH "void QSqlPropertyMap::insert ( const QString & classname, const QString & property )"
-Insert a new classname/property pair, which is used for custom SQL field editors. There \fImust\fR be a \fCQ_PROPERTY\fR clause in the \fIclassname\fR class declaration for the \fIproperty\fR.
+Insert a new classname/property pair, which is used for custom SQL field editors. There \fImust\fR be a \fCTQ_PROPERTY\fR clause in the \fIclassname\fR class declaration for the \fIproperty\fR.
 .PP
 Example: sql/overview/custom1/main.cpp.
 .SH "void QSqlPropertyMap::installDefaultMap ( QSqlPropertyMap * map )\fC [static]\fR"

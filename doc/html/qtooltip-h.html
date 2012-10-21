@@ -92,8 +92,8 @@ class TQListViewToolTip;
 class Q_EXPORT TQToolTipGroup: public TQObject
 {
     TQ_OBJECT
-    Q_PROPERTY( bool delay READ delay WRITE setDelay )
-    Q_PROPERTY( bool enabled READ enabled WRITE setEnabled )
+    TQ_PROPERTY( bool delay READ delay WRITE setDelay )
+    TQ_PROPERTY( bool enabled READ enabled WRITE setEnabled )
 
 public:
     TQToolTipGroup( TQObject *parent, const char *name = 0 );

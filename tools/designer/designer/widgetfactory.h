@@ -129,9 +129,9 @@ private:
 class TQDesignerTabWidget : public TQTabWidget
 {
     TQ_OBJECT
-    Q_PROPERTY( int currentPage READ currentPage WRITE setCurrentPage STORED false DESIGNABLE true )
-    Q_PROPERTY( TQString pageTitle READ pageTitle WRITE setPageTitle STORED false DESIGNABLE true )
-    Q_PROPERTY( TQCString pageName READ pageName WRITE setPageName STORED false DESIGNABLE true )
+    TQ_PROPERTY( int currentPage READ currentPage WRITE setCurrentPage STORED false DESIGNABLE true )
+    TQ_PROPERTY( TQString pageTitle READ pageTitle WRITE setPageTitle STORED false DESIGNABLE true )
+    TQ_PROPERTY( TQCString pageName READ pageName WRITE setPageName STORED false DESIGNABLE true )
 public:
     TQDesignerTabWidget( TQWidget *parent, const char *name );
 
@@ -158,8 +158,8 @@ private:
 class TQDesignerWidgetStack : public TQWidgetStack
 {
     TQ_OBJECT
-    Q_PROPERTY( int currentPage READ currentPage WRITE setCurrentPage STORED false DESIGNABLE true )
-    Q_PROPERTY( TQCString pageName READ pageName WRITE setPageName STORED false DESIGNABLE true )
+    TQ_PROPERTY( int currentPage READ currentPage WRITE setCurrentPage STORED false DESIGNABLE true )
+    TQ_PROPERTY( TQCString pageName READ pageName WRITE setPageName STORED false DESIGNABLE true )
 public:
     TQDesignerWidgetStack( TQWidget *parent, const char *name );
 
@@ -201,10 +201,10 @@ private:
 class TQDesignerWizard : public TQWizard
 {
     TQ_OBJECT
-    Q_PROPERTY( int currentPage READ currentPageNum WRITE setCurrentPage STORED false DESIGNABLE true )
-    Q_PROPERTY( TQString pageTitle READ pageTitle WRITE setPageTitle STORED false DESIGNABLE true )
-    Q_PROPERTY( TQCString pageName READ pageName WRITE setPageName STORED false DESIGNABLE true )
-    Q_OVERRIDE( bool modal READ isModal WRITE setModal )
+    TQ_PROPERTY( int currentPage READ currentPageNum WRITE setCurrentPage STORED false DESIGNABLE true )
+    TQ_PROPERTY( TQString pageTitle READ pageTitle WRITE setPageTitle STORED false DESIGNABLE true )
+    TQ_PROPERTY( TQCString pageName READ pageName WRITE setPageName STORED false DESIGNABLE true )
+    TQ_OVERRIDE( bool modal READ isModal WRITE setModal )
 
 public:
     TQDesignerWizard( TQWidget *parent, const char *name ) 
@@ -294,11 +294,11 @@ class Line : public TQFrame
 {
     TQ_OBJECT
 
-    Q_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
-    Q_OVERRIDE( int frameWidth DESIGNABLE false )
-    Q_OVERRIDE( Shape frameShape DESIGNABLE false )
-    Q_OVERRIDE( TQRect frameRect DESIGNABLE false )
-    Q_OVERRIDE( TQRect contentsRect DESIGNABLE false )
+    TQ_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
+    TQ_OVERRIDE( int frameWidth DESIGNABLE false )
+    TQ_OVERRIDE( Shape frameShape DESIGNABLE false )
+    TQ_OVERRIDE( TQRect frameRect DESIGNABLE false )
+    TQ_OVERRIDE( TQRect contentsRect DESIGNABLE false )
 public:
     Line( TQWidget *parent, const char *name )
 	: TQFrame( parent, name, WMouseNoMask ) {
@@ -320,7 +320,7 @@ class TQDesignerLabel : public TQLabel
 {
     TQ_OBJECT
 
-    Q_PROPERTY( TQCString buddy READ buddyWidget WRITE setBuddyWidget )
+    TQ_PROPERTY( TQCString buddy READ buddyWidget WRITE setBuddyWidget )
 
 public:
     TQDesignerLabel( TQWidget *parent = 0, const char *name = 0 )
@@ -371,7 +371,7 @@ private:
 class TQDesignerDialog : public TQDialog
 {
     TQ_OBJECT
-    Q_OVERRIDE( bool modal READ isModal WRITE setModal )
+    TQ_OVERRIDE( bool modal READ isModal WRITE setModal )
 
 public:
     TQDesignerDialog( FormWindow *fw, TQWidget *parent, const char *name )
@@ -392,7 +392,7 @@ private:
 class TQDesignerToolButton : public TQToolButton
 {
     TQ_OBJECT
-    Q_PROPERTY( int buttonGroupId READ buttonGroupId WRITE setButtonGroupId )
+    TQ_PROPERTY( int buttonGroupId READ buttonGroupId WRITE setButtonGroupId )
 
 public:
     TQDesignerToolButton( TQWidget *parent, const char *name )
@@ -415,7 +415,7 @@ public:
 class TQDesignerRadioButton : public TQRadioButton
 {
     TQ_OBJECT
-    Q_PROPERTY( int buttonGroupId READ buttonGroupId WRITE setButtonGroupId )
+    TQ_PROPERTY( int buttonGroupId READ buttonGroupId WRITE setButtonGroupId )
 
 public:
     TQDesignerRadioButton( TQWidget *parent, const char *name )
@@ -440,7 +440,7 @@ public:
 class TQDesignerPushButton : public TQPushButton
 {
     TQ_OBJECT
-    Q_PROPERTY( int buttonGroupId READ buttonGroupId WRITE setButtonGroupId )
+    TQ_PROPERTY( int buttonGroupId READ buttonGroupId WRITE setButtonGroupId )
 
 public:
     TQDesignerPushButton( TQWidget *parent, const char *name )
@@ -464,7 +464,7 @@ public:
 class TQDesignerCheckBox : public TQCheckBox
 {
     TQ_OBJECT
-    Q_PROPERTY( int buttonGroupId READ buttonGroupId WRITE setButtonGroupId )
+    TQ_PROPERTY( int buttonGroupId READ buttonGroupId WRITE setButtonGroupId )
 
 public:
     TQDesignerCheckBox( TQWidget *parent, const char *name )
@@ -488,9 +488,9 @@ public:
 class TQDesignerToolBox : public TQToolBox
 {
     TQ_OBJECT
-    Q_PROPERTY( TQString itemLabel READ itemLabel WRITE setItemLabel STORED false DESIGNABLE true )
-    Q_PROPERTY( TQCString itemName READ itemName WRITE setItemName STORED false DESIGNABLE true )
-    Q_PROPERTY( BackgroundMode itemBackgroundMode READ itemBackgroundMode WRITE setItemBackgroundMode STORED false DESIGNABLE true )
+    TQ_PROPERTY( TQString itemLabel READ itemLabel WRITE setItemLabel STORED false DESIGNABLE true )
+    TQ_PROPERTY( TQCString itemName READ itemName WRITE setItemName STORED false DESIGNABLE true )
+    TQ_PROPERTY( BackgroundMode itemBackgroundMode READ itemBackgroundMode WRITE setItemBackgroundMode STORED false DESIGNABLE true )
 
 public:
     TQDesignerToolBox( TQWidget *parent, const char *name );

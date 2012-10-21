@@ -72,7 +72,7 @@ class OrderIndicator;
 class FormWindow : public TQWidget
 {
     TQ_OBJECT
-    Q_PROPERTY( TQString fileName READ fileName WRITE setFileName )
+    TQ_PROPERTY( TQString fileName READ fileName WRITE setFileName )
 
 public:
     FormWindow( FormFile *f, MainWindow *mw, TQWidget *parent, const char *name = 0 );

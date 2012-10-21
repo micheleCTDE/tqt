@@ -5,8 +5,8 @@
 class SizeAware : public TQDialog
 {
     TQ_OBJECT
-    Q_PROPERTY( TQString company READ company WRITE setCompany )
-    Q_PROPERTY( TQString settingsFile READ settingsFile WRITE setSettingsFile )
+    TQ_PROPERTY( TQString company READ company WRITE setCompany )
+    TQ_PROPERTY( TQString settingsFile READ settingsFile WRITE setSettingsFile )
 public:
     SizeAware( TQDialog *parent = 0, const char *name = 0, bool modal = FALSE );
     ~SizeAware();

@@ -89,14 +89,14 @@ class TQTimer;
 class Q_EXPORT TQScrollBar : public TQWidget, public TQRangeControl
 {
     TQ_OBJECT
-    Q_PROPERTY( int minValue READ minValue WRITE setMinValue )
-    Q_PROPERTY( int maxValue READ maxValue WRITE setMaxValue )
-    Q_PROPERTY( int lineStep READ lineStep WRITE setLineStep )
-    Q_PROPERTY( int pageStep READ pageStep WRITE setPageStep )
-    Q_PROPERTY( int value READ value WRITE setValue )
-    Q_PROPERTY( bool tracking READ tracking WRITE setTracking )
-    Q_PROPERTY( bool draggingSlider READ draggingSlider )
-    Q_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
+    TQ_PROPERTY( int minValue READ minValue WRITE setMinValue )
+    TQ_PROPERTY( int maxValue READ maxValue WRITE setMaxValue )
+    TQ_PROPERTY( int lineStep READ lineStep WRITE setLineStep )
+    TQ_PROPERTY( int pageStep READ pageStep WRITE setPageStep )
+    TQ_PROPERTY( int value READ value WRITE setValue )
+    TQ_PROPERTY( bool tracking READ tracking WRITE setTracking )
+    TQ_PROPERTY( bool draggingSlider READ draggingSlider )
+    TQ_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
 
 public:
     TQScrollBar( TQWidget *parent, const char* name = 0 );

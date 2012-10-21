@@ -77,11 +77,11 @@ struct TQUObject;
 #ifdef QT_MOC_CPP
 #define slots			    slots
 #define signals		    signals
-#define Q_CLASSINFO( name, value ) Q_CLASSINFO( name, value )
-#define Q_PROPERTY( text )	    Q_PROPERTY( text )
-#define Q_OVERRIDE( text )	    Q_OVERRIDE( text )
-#define Q_ENUMS( x )		    Q_ENUMS( x )
-#define Q_SETS( x )		    Q_SETS( x )
+#define TQ_CLASSINFO( name, value ) TQ_CLASSINFO( name, value )
+#define TQ_PROPERTY( text )	    TQ_PROPERTY( text )
+#define TQ_OVERRIDE( text )	    TQ_OVERRIDE( text )
+#define TQ_ENUMS( x )		    TQ_ENUMS( x )
+#define TQ_SETS( x )		    TQ_SETS( x )
  /* tmake ignore TQ_OBJECT */
 #define TQ_OBJECT		    TQ_OBJECT
  /* tmake ignore TQ_OBJECT */
@@ -93,11 +93,11 @@ struct TQUObject;
 #ifndef QT_NO_EMIT
 #define emit					// emit signal
 #endif
-#define Q_CLASSINFO( name, value )		// class info
-#define Q_PROPERTY( text )			// property
-#define Q_OVERRIDE( text )			// override property
-#define Q_ENUMS( x )
-#define Q_SETS( x )
+#define TQ_CLASSINFO( name, value )		// class info
+#define TQ_PROPERTY( text )			// property
+#define TQ_OVERRIDE( text )			// override property
+#define TQ_ENUMS( x )
+#define TQ_SETS( x )
 
 /* tmake ignore TQ_OBJECT */
 #define TQ_OBJECT							\

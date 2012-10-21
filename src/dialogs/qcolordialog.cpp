@@ -74,8 +74,8 @@ struct TQWellArrayData;
 class TQWellArray : public TQGridView
 {
     TQ_OBJECT
-    Q_PROPERTY( int selectedColumn READ selectedColumn )
-    Q_PROPERTY( int selectedRow READ selectedRow )
+    TQ_PROPERTY( int selectedColumn READ selectedColumn )
+    TQ_PROPERTY( int selectedRow READ selectedRow )
 
 public:
     TQWellArray( TQWidget* parent=0, const char* name=0, bool popup = FALSE );

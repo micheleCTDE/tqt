@@ -95,19 +95,19 @@ class TQToolTipGroup;
 class Q_EXPORT TQAction : public TQObject
 {
     TQ_OBJECT
-    Q_PROPERTY( bool toggleAction READ isToggleAction WRITE setToggleAction)
-    Q_PROPERTY( bool on READ isOn WRITE setOn )
-    Q_PROPERTY( bool enabled READ isEnabled WRITE setEnabled )
-    Q_PROPERTY( TQIconSet iconSet READ iconSet WRITE setIconSet )
-    Q_PROPERTY( TQString text READ text WRITE setText )
-    Q_PROPERTY( TQString menuText READ menuText WRITE setMenuText )
-    Q_PROPERTY( TQString toolTip READ toolTip WRITE setToolTip )
-    Q_PROPERTY( TQString statusTip READ statusTip WRITE setStatusTip )
-    Q_PROPERTY( TQString whatsThis READ whatsThis WRITE setWhatsThis )
+    TQ_PROPERTY( bool toggleAction READ isToggleAction WRITE setToggleAction)
+    TQ_PROPERTY( bool on READ isOn WRITE setOn )
+    TQ_PROPERTY( bool enabled READ isEnabled WRITE setEnabled )
+    TQ_PROPERTY( TQIconSet iconSet READ iconSet WRITE setIconSet )
+    TQ_PROPERTY( TQString text READ text WRITE setText )
+    TQ_PROPERTY( TQString menuText READ menuText WRITE setMenuText )
+    TQ_PROPERTY( TQString toolTip READ toolTip WRITE setToolTip )
+    TQ_PROPERTY( TQString statusTip READ statusTip WRITE setStatusTip )
+    TQ_PROPERTY( TQString whatsThis READ whatsThis WRITE setWhatsThis )
 #ifndef QT_NO_ACCEL
-    Q_PROPERTY( TQKeySequence accel READ accel WRITE setAccel )
+    TQ_PROPERTY( TQKeySequence accel READ accel WRITE setAccel )
 #endif
-    Q_PROPERTY( bool visible READ isVisible WRITE setVisible )
+    TQ_PROPERTY( bool visible READ isVisible WRITE setVisible )
 
 public:
     TQAction( TQObject* parent, const char* name = 0 );
@@ -190,8 +190,8 @@ private:
 class Q_EXPORT TQActionGroup : public TQAction
 {
     TQ_OBJECT
-    Q_PROPERTY( bool exclusive READ isExclusive WRITE setExclusive )
-    Q_PROPERTY( bool usesDropDown READ usesDropDown WRITE setUsesDropDown )
+    TQ_PROPERTY( bool exclusive READ isExclusive WRITE setExclusive )
+    TQ_PROPERTY( bool usesDropDown READ usesDropDown WRITE setUsesDropDown )
 
 public:
     TQActionGroup( TQObject* parent, const char* name = 0 );

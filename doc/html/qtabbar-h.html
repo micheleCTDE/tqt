@@ -124,11 +124,11 @@ struct TQTabPrivate;
 class Q_EXPORT TQTabBar: public TQWidget
 {
     TQ_OBJECT
-    Q_ENUMS( Shape )
-    Q_PROPERTY( Shape shape READ shape WRITE setShape )
-    Q_PROPERTY( int currentTab READ currentTab WRITE setCurrentTab )
-    Q_PROPERTY( int count READ count )
-    Q_PROPERTY( int keyboardFocusTab READ keyboardFocusTab )
+    TQ_ENUMS( Shape )
+    TQ_PROPERTY( Shape shape READ shape WRITE setShape )
+    TQ_PROPERTY( int currentTab READ currentTab WRITE setCurrentTab )
+    TQ_PROPERTY( int count READ count )
+    TQ_PROPERTY( int keyboardFocusTab READ keyboardFocusTab )
 
 public:
     TQTabBar( TQWidget* parent=0, const char* name=0 );

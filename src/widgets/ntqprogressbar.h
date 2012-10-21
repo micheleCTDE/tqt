@@ -54,12 +54,12 @@ class TQProgressBarPrivate;
 class Q_EXPORT TQProgressBar : public TQFrame
 {
     TQ_OBJECT
-    Q_PROPERTY( int totalSteps READ totalSteps WRITE setTotalSteps )
-    Q_PROPERTY( int progress READ progress WRITE setProgress )
-    Q_PROPERTY( TQString progressString READ progressString )
-    Q_PROPERTY( bool centerIndicator READ centerIndicator WRITE setCenterIndicator )
-    Q_PROPERTY( bool indicatorFollowsStyle READ indicatorFollowsStyle WRITE setIndicatorFollowsStyle )
-    Q_PROPERTY( bool percentageVisible READ percentageVisible WRITE setPercentageVisible )
+    TQ_PROPERTY( int totalSteps READ totalSteps WRITE setTotalSteps )
+    TQ_PROPERTY( int progress READ progress WRITE setProgress )
+    TQ_PROPERTY( TQString progressString READ progressString )
+    TQ_PROPERTY( bool centerIndicator READ centerIndicator WRITE setCenterIndicator )
+    TQ_PROPERTY( bool indicatorFollowsStyle READ indicatorFollowsStyle WRITE setIndicatorFollowsStyle )
+    TQ_PROPERTY( bool percentageVisible READ percentageVisible WRITE setPercentageVisible )
 
 public:
     TQProgressBar( TQWidget* parent=0, const char* name=0, WFlags f=0 );

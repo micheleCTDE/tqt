@@ -42,7 +42,7 @@ class TQProcess;
 class TQAssistantClient : public TQObject
 {
     TQ_OBJECT
-    Q_PROPERTY( bool open READ isOpen )
+    TQ_PROPERTY( bool open READ isOpen )
 
 public:
     TQAssistantClient( const TQString &path, TQObject *parent = 0, const char *name = 0 );

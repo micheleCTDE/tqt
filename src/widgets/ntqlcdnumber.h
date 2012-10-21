@@ -54,13 +54,13 @@ class TQLCDNumberPrivate;
 class Q_EXPORT TQLCDNumber : public TQFrame		// LCD number widget
 {
     TQ_OBJECT
-    Q_ENUMS( Mode SegmentStyle )
-    Q_PROPERTY( bool smallDecimalPoint READ smallDecimalPoint WRITE setSmallDecimalPoint )
-    Q_PROPERTY( int numDigits READ numDigits WRITE setNumDigits )
-    Q_PROPERTY( Mode mode READ mode WRITE setMode )
-    Q_PROPERTY( SegmentStyle segmentStyle READ segmentStyle WRITE setSegmentStyle )
-    Q_PROPERTY( double value READ value WRITE display )
-    Q_PROPERTY( int intValue READ intValue WRITE display )
+    TQ_ENUMS( Mode SegmentStyle )
+    TQ_PROPERTY( bool smallDecimalPoint READ smallDecimalPoint WRITE setSmallDecimalPoint )
+    TQ_PROPERTY( int numDigits READ numDigits WRITE setNumDigits )
+    TQ_PROPERTY( Mode mode READ mode WRITE setMode )
+    TQ_PROPERTY( SegmentStyle segmentStyle READ segmentStyle WRITE setSegmentStyle )
+    TQ_PROPERTY( double value READ value WRITE display )
+    TQ_PROPERTY( int intValue READ intValue WRITE display )
 
 public:
     TQLCDNumber( TQWidget* parent=0, const char* name=0 );

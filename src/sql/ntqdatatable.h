@@ -69,20 +69,20 @@ class TQM_EXPORT_SQL TQDataTable : public TQTable
 {
     TQ_OBJECT
 
-    Q_PROPERTY( TQString nullText READ nullText WRITE setNullText )
-    Q_PROPERTY( TQString trueText READ trueText WRITE setTrueText )
-    Q_PROPERTY( TQString falseText READ falseText WRITE setFalseText )
-    Q_PROPERTY( DateFormat dateFormat READ dateFormat WRITE setDateFormat )
-    Q_PROPERTY( bool confirmEdits READ confirmEdits WRITE setConfirmEdits )
-    Q_PROPERTY( bool confirmInsert READ confirmInsert WRITE setConfirmInsert )
-    Q_PROPERTY( bool confirmUpdate READ confirmUpdate WRITE setConfirmUpdate )
-    Q_PROPERTY( bool confirmDelete READ confirmDelete WRITE setConfirmDelete )
-    Q_PROPERTY( bool confirmCancels READ confirmCancels WRITE setConfirmCancels )
-    Q_PROPERTY( bool autoEdit READ autoEdit WRITE setAutoEdit )
-    Q_PROPERTY( TQString filter READ filter WRITE setFilter )
-    Q_PROPERTY( TQStringList sort READ sort WRITE setSort )
-    Q_PROPERTY( int numCols READ numCols )
-    Q_PROPERTY( int numRows READ numRows )
+    TQ_PROPERTY( TQString nullText READ nullText WRITE setNullText )
+    TQ_PROPERTY( TQString trueText READ trueText WRITE setTrueText )
+    TQ_PROPERTY( TQString falseText READ falseText WRITE setFalseText )
+    TQ_PROPERTY( DateFormat dateFormat READ dateFormat WRITE setDateFormat )
+    TQ_PROPERTY( bool confirmEdits READ confirmEdits WRITE setConfirmEdits )
+    TQ_PROPERTY( bool confirmInsert READ confirmInsert WRITE setConfirmInsert )
+    TQ_PROPERTY( bool confirmUpdate READ confirmUpdate WRITE setConfirmUpdate )
+    TQ_PROPERTY( bool confirmDelete READ confirmDelete WRITE setConfirmDelete )
+    TQ_PROPERTY( bool confirmCancels READ confirmCancels WRITE setConfirmCancels )
+    TQ_PROPERTY( bool autoEdit READ autoEdit WRITE setAutoEdit )
+    TQ_PROPERTY( TQString filter READ filter WRITE setFilter )
+    TQ_PROPERTY( TQStringList sort READ sort WRITE setSort )
+    TQ_PROPERTY( int numCols READ numCols )
+    TQ_PROPERTY( int numRows READ numRows )
 
 public:
     TQDataTable ( TQWidget* parent=0, const char* name=0 );

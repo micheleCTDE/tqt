@@ -113,12 +113,12 @@ class TQDateEditPrivate;
 class Q_EXPORT TQDateEdit : public TQDateTimeEditBase
 {
     TQ_OBJECT
-    Q_ENUMS( Order )
-    Q_PROPERTY( Order order READ order WRITE setOrder )
-    Q_PROPERTY( TQDate date READ date WRITE setDate )
-    Q_PROPERTY( bool autoAdvance READ autoAdvance WRITE setAutoAdvance )
-    Q_PROPERTY( TQDate maxValue READ maxValue WRITE setMaxValue )
-    Q_PROPERTY( TQDate minValue READ minValue WRITE setMinValue )
+    TQ_ENUMS( Order )
+    TQ_PROPERTY( Order order READ order WRITE setOrder )
+    TQ_PROPERTY( TQDate date READ date WRITE setDate )
+    TQ_PROPERTY( bool autoAdvance READ autoAdvance WRITE setAutoAdvance )
+    TQ_PROPERTY( TQDate maxValue READ maxValue WRITE setMaxValue )
+    TQ_PROPERTY( TQDate minValue READ minValue WRITE setMinValue )
 
 public:
     TQDateEdit( TQWidget* parent=0,  const char* name=0 );
@@ -193,12 +193,12 @@ class TQTimeEditPrivate;
 class Q_EXPORT TQTimeEdit : public TQDateTimeEditBase
 {
     TQ_OBJECT
-    Q_SETS( Display )
-    Q_PROPERTY( TQTime time READ time WRITE setTime )
-    Q_PROPERTY( bool autoAdvance READ autoAdvance WRITE setAutoAdvance )
-    Q_PROPERTY( TQTime maxValue READ maxValue WRITE setMaxValue )
-    Q_PROPERTY( TQTime minValue READ minValue WRITE setMinValue )
-    Q_PROPERTY( Display display READ display WRITE setDisplay )
+    TQ_SETS( Display )
+    TQ_PROPERTY( TQTime time READ time WRITE setTime )
+    TQ_PROPERTY( bool autoAdvance READ autoAdvance WRITE setAutoAdvance )
+    TQ_PROPERTY( TQTime maxValue READ maxValue WRITE setMaxValue )
+    TQ_PROPERTY( TQTime minValue READ minValue WRITE setMinValue )
+    TQ_PROPERTY( Display display READ display WRITE setDisplay )
 
 public:
     enum Display {
@@ -277,7 +277,7 @@ class TQDateTimeEditPrivate;
 class Q_EXPORT TQDateTimeEdit : public TQWidget
 {
     TQ_OBJECT
-    Q_PROPERTY( TQDateTime dateTime READ dateTime WRITE setDateTime )
+    TQ_PROPERTY( TQDateTime dateTime READ dateTime WRITE setDateTime )
 
 public:
     TQDateTimeEdit( TQWidget* parent=0, const char* name=0 );

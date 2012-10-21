@@ -127,11 +127,11 @@ STRING		{ALMOSTSTRING}\"
 <QT_DEF>"TQ_OBJECT"		{ X; return TQ_OBJECT; }
 <QT_DEF>"signals"		{ X; return SIGNALS; }
 <QT_DEF>"slots"			{ X; return SLOTS; }
-<QT_DEF>"Q_CLASSINFO"		{ X; return Q_CLASSINFO; }
-<QT_DEF>"Q_PROPERTY"		{ X; return Q_PROPERTY; }
-<QT_DEF>"Q_OVERRIDE"		{ X; return Q_OVERRIDE; }
-<QT_DEF>"Q_ENUMS"		{ X; return Q_ENUMS; }
-<QT_DEF>"Q_SETS"		{ X; return Q_SETS; }
+<QT_DEF>"TQ_CLASSINFO"		{ X; return TQ_CLASSINFO; }
+<QT_DEF>"TQ_PROPERTY"		{ X; return TQ_PROPERTY; }
+<QT_DEF>"TQ_OVERRIDE"		{ X; return TQ_OVERRIDE; }
+<QT_DEF>"TQ_ENUMS"		{ X; return TQ_ENUMS; }
+<QT_DEF>"TQ_SETS"		{ X; return TQ_SETS; }
 
 <IN_FCT>"{"			{ fctLevel++;Y; }
 <IN_FCT>"}"			{ fctLevel--;Y;if (fctLevel==0){X;return '}';}}
@@ -143,17 +143,17 @@ STRING		{ALMOSTSTRING}\"
 <IN_CLASS>"private"		{ X;if( classPLevel == 1 ) return PRIVATE; }
 <IN_CLASS>"signals"		{ X;if( classPLevel == 1 ) return SIGNALS; }
 <IN_CLASS>"slots"		{ X;if( classPLevel == 1 ) return SLOTS; }
-<IN_CLASS>"Q_CLASSINFO"		{ X;if( classPLevel == 1 ) return Q_CLASSINFO; }
+<IN_CLASS>"TQ_CLASSINFO"		{ X;if( classPLevel == 1 ) return TQ_CLASSINFO; }
 <IN_CLASS>"TQ_OBJECT"		{ X;
 				  if ( classPLevel == 1 )
 				      return TQ_OBJECT;
 				  else if ( classPLevel > 1 )
 				      moc_warn( "Cannot use TQ_OBJECT in nested class." );
 				}
-<IN_CLASS>"Q_PROPERTY"		{ X;if( classPLevel == 1 ) return Q_PROPERTY; }
-<IN_CLASS>"Q_OVERRIDE"		{ X;if( classPLevel == 1 ) return Q_OVERRIDE; }
-<IN_CLASS>"Q_ENUMS"		{ X;if( classPLevel == 1 ) return Q_ENUMS; }
-<IN_CLASS>"Q_SETS"		{ X;if( classPLevel == 1 ) return Q_SETS; }
+<IN_CLASS>"TQ_PROPERTY"		{ X;if( classPLevel == 1 ) return TQ_PROPERTY; }
+<IN_CLASS>"TQ_OVERRIDE"		{ X;if( classPLevel == 1 ) return TQ_OVERRIDE; }
+<IN_CLASS>"TQ_ENUMS"		{ X;if( classPLevel == 1 ) return TQ_ENUMS; }
+<IN_CLASS>"TQ_SETS"		{ X;if( classPLevel == 1 ) return TQ_SETS; }
 
 <IN_NAMESPACE>"{"		{ namespacePLevel++;Y; }
 <IN_NAMESPACE>"}"		{ namespacePLevel--;Y;if (namespacePLevel == 0)

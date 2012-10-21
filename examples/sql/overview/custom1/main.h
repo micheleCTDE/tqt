@@ -22,7 +22,7 @@
 class CustomEdit : public TQLineEdit
 {
     TQ_OBJECT
-    Q_PROPERTY( TQString upperLine READ upperLine WRITE setUpperLine )
+    TQ_PROPERTY( TQString upperLine READ upperLine WRITE setUpperLine )
     public:
 	CustomEdit( TQWidget *parent=0, const char *name=0 );
 	TQString upperLine() const;

@@ -90,14 +90,14 @@ class Q_EXPORT TQPushButton : public TQButton
 {
     TQ_OBJECT
 
-    Q_PROPERTY( bool autoDefault READ autoDefault WRITE setAutoDefault )
-    Q_PROPERTY( bool default READ isDefault WRITE setDefault )
-    Q_PROPERTY( bool menuButton READ isMenuButton DESIGNABLE false )
-    Q_PROPERTY( TQIconSet iconSet READ iconSet WRITE setIconSet )
-    Q_OVERRIDE( bool toggleButton WRITE setToggleButton )
-    Q_OVERRIDE( bool on WRITE setOn )
-    Q_PROPERTY( bool flat READ isFlat WRITE setFlat )
-    Q_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
+    TQ_PROPERTY( bool autoDefault READ autoDefault WRITE setAutoDefault )
+    TQ_PROPERTY( bool default READ isDefault WRITE setDefault )
+    TQ_PROPERTY( bool menuButton READ isMenuButton DESIGNABLE false )
+    TQ_PROPERTY( TQIconSet iconSet READ iconSet WRITE setIconSet )
+    TQ_OVERRIDE( bool toggleButton WRITE setToggleButton )
+    TQ_OVERRIDE( bool on WRITE setOn )
+    TQ_PROPERTY( bool flat READ isFlat WRITE setFlat )
+    TQ_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
 
 public:
     TQPushButton( TQWidget *parent, const char* name=0 );

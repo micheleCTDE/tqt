@@ -69,8 +69,8 @@ class TQPixmap;
 class Q_EXPORT TQTitleBar : public TQWidget
 {
     TQ_OBJECT
-    Q_PROPERTY( bool autoRaise READ autoRaise WRITE setAutoRaise )
-    Q_PROPERTY( bool movable READ isMovable WRITE setMovable )
+    TQ_PROPERTY( bool autoRaise READ autoRaise WRITE setAutoRaise )
+    TQ_PROPERTY( bool movable READ isMovable WRITE setMovable )
 
 public:
     TQTitleBar (TQWidget* w, TQWidget* parent, const char* name=0);
