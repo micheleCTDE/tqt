@@ -94,16 +94,16 @@ class TQDataBrowserPrivate;
 class Q_EXPORT TQDataBrowser : public TQWidget
 {
     TQ_OBJECT
-    Q_PROPERTY( bool boundaryChecking READ boundaryChecking WRITE setBoundaryChecking )
-    Q_PROPERTY( TQString filter READ filter WRITE setFilter )
-    Q_PROPERTY( TQStringList sort READ sort WRITE setSort )
-    Q_PROPERTY( bool confirmEdits READ confirmEdits WRITE setConfirmEdits )
-    Q_PROPERTY( bool confirmInsert READ confirmInsert WRITE setConfirmInsert )
-    Q_PROPERTY( bool confirmUpdate READ confirmUpdate WRITE setConfirmUpdate )
-    Q_PROPERTY( bool confirmDelete READ confirmDelete WRITE setConfirmDelete )
-    Q_PROPERTY( bool confirmCancels READ confirmCancels WRITE setConfirmCancels )
-    Q_PROPERTY( bool readOnly READ isReadOnly WRITE setReadOnly )
-    Q_PROPERTY( bool autoEdit READ autoEdit WRITE setAutoEdit )
+    TQ_PROPERTY( bool boundaryChecking READ boundaryChecking WRITE setBoundaryChecking )
+    TQ_PROPERTY( TQString filter READ filter WRITE setFilter )
+    TQ_PROPERTY( TQStringList sort READ sort WRITE setSort )
+    TQ_PROPERTY( bool confirmEdits READ confirmEdits WRITE setConfirmEdits )
+    TQ_PROPERTY( bool confirmInsert READ confirmInsert WRITE setConfirmInsert )
+    TQ_PROPERTY( bool confirmUpdate READ confirmUpdate WRITE setConfirmUpdate )
+    TQ_PROPERTY( bool confirmDelete READ confirmDelete WRITE setConfirmDelete )
+    TQ_PROPERTY( bool confirmCancels READ confirmCancels WRITE setConfirmCancels )
+    TQ_PROPERTY( bool readOnly READ isReadOnly WRITE setReadOnly )
+    TQ_PROPERTY( bool autoEdit READ autoEdit WRITE setAutoEdit )
 
 public:
     TQDataBrowser( TQWidget* parent=0, const char* name=0, WFlags fl = 0 );

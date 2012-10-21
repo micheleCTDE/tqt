@@ -82,11 +82,11 @@
      SIGNALS = 298,
      SLOTS = 299,
      TQ_OBJECT = 300,
-     Q_PROPERTY = 301,
-     Q_OVERRIDE = 302,
-     Q_CLASSINFO = 303,
-     Q_ENUMS = 304,
-     Q_SETS = 305,
+     TQ_PROPERTY = 301,
+     TQ_OVERRIDE = 302,
+     TQ_CLASSINFO = 303,
+     TQ_ENUMS = 304,
+     TQ_SETS = 305,
      READ = 306,
      WRITE = 307,
      STORED = 308,
@@ -139,11 +139,11 @@
 #define SIGNALS 298
 #define SLOTS 299
 #define TQ_OBJECT 300
-#define Q_PROPERTY 301
-#define Q_OVERRIDE 302
-#define Q_CLASSINFO 303
-#define Q_ENUMS 304
-#define Q_SETS 305
+#define TQ_PROPERTY 301
+#define TQ_OVERRIDE 302
+#define TQ_CLASSINFO 303
+#define TQ_ENUMS 304
+#define TQ_SETS 305
 #define READ 306
 #define WRITE 307
 #define STORED 308

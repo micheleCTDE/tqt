@@ -52,10 +52,10 @@ class TQGridViewPrivate;
 class Q_EXPORT TQGridView : public TQScrollView
 {
     TQ_OBJECT
-    Q_PROPERTY( int numRows READ numRows WRITE setNumRows )
-    Q_PROPERTY( int numCols READ numCols WRITE setNumCols )
-    Q_PROPERTY( int cellWidth READ cellWidth WRITE setCellWidth )
-    Q_PROPERTY( int cellHeight READ cellHeight WRITE setCellHeight )
+    TQ_PROPERTY( int numRows READ numRows WRITE setNumRows )
+    TQ_PROPERTY( int numCols READ numCols WRITE setNumCols )
+    TQ_PROPERTY( int cellWidth READ cellWidth WRITE setCellWidth )
+    TQ_PROPERTY( int cellHeight READ cellHeight WRITE setCellHeight )
 public:
 
     TQGridView( TQWidget *parent=0, const char *name=0, WFlags f=0 );

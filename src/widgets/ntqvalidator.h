@@ -73,8 +73,8 @@ private:
 class Q_EXPORT TQIntValidator : public TQValidator
 {
     TQ_OBJECT
-    Q_PROPERTY( int bottom READ bottom WRITE setBottom )
-    Q_PROPERTY( int top READ top WRITE setTop )
+    TQ_PROPERTY( int bottom READ bottom WRITE setBottom )
+    TQ_PROPERTY( int top READ top WRITE setTop )
 
 public:
     TQIntValidator( TQObject * parent, const char *name = 0 );
@@ -105,9 +105,9 @@ private:
 class Q_EXPORT TQDoubleValidator : public TQValidator
 {
     TQ_OBJECT
-    Q_PROPERTY( double bottom READ bottom WRITE setBottom )
-    Q_PROPERTY( double top READ top WRITE setTop )
-    Q_PROPERTY( int decimals READ decimals WRITE setDecimals )
+    TQ_PROPERTY( double bottom READ bottom WRITE setBottom )
+    TQ_PROPERTY( double top READ top WRITE setTop )
+    TQ_PROPERTY( int decimals READ decimals WRITE setDecimals )
 
 public:
     TQDoubleValidator( TQObject * parent, const char *name = 0 );
@@ -140,7 +140,7 @@ private:
 class Q_EXPORT TQRegExpValidator : public TQValidator
 {
     TQ_OBJECT
-    // Q_PROPERTY( TQRegExp regExp READ regExp WRITE setRegExp )
+    // TQ_PROPERTY( TQRegExp regExp READ regExp WRITE setRegExp )
 
 public:
     TQRegExpValidator( TQObject *parent, const char *name = 0 );

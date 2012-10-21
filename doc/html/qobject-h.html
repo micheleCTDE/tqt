@@ -102,7 +102,7 @@ struct TQUObject;
 class Q_EXPORT TQObject: public TQt
 {
     TQ_OBJECT
-    Q_PROPERTY( TQCString name READ name WRITE setName )
+    TQ_PROPERTY( TQCString name READ name WRITE setName )
 
 public:
     TQObject( TQObject *parent=0, const char *name=0 );

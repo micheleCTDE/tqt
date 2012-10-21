@@ -60,12 +60,12 @@ class Q_EXPORT TQHeader : public TQWidget
     friend class TQListView;
 
     TQ_OBJECT
-    Q_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
-    Q_PROPERTY( bool tracking READ tracking WRITE setTracking )
-    Q_PROPERTY( int count READ count )
-    Q_PROPERTY( int offset READ offset WRITE setOffset )
-    Q_PROPERTY( bool moving READ isMovingEnabled WRITE setMovingEnabled )
-    Q_PROPERTY( bool stretching READ isStretchEnabled WRITE setStretchEnabled )
+    TQ_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
+    TQ_PROPERTY( bool tracking READ tracking WRITE setTracking )
+    TQ_PROPERTY( int count READ count )
+    TQ_PROPERTY( int offset READ offset WRITE setOffset )
+    TQ_PROPERTY( bool moving READ isMovingEnabled WRITE setMovingEnabled )
+    TQ_PROPERTY( bool stretching READ isStretchEnabled WRITE setStretchEnabled )
 
 public:
     TQHeader( TQWidget* parent=0, const char* name=0 );

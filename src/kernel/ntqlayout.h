@@ -179,10 +179,10 @@ private:
 class Q_EXPORT TQLayout : public TQObject, public TQLayoutItem
 {
     TQ_OBJECT
-    Q_ENUMS( ResizeMode )
-    Q_PROPERTY( int margin READ margin WRITE setMargin )
-    Q_PROPERTY( int spacing READ spacing WRITE setSpacing )
-    Q_PROPERTY( ResizeMode resizeMode READ resizeMode WRITE setResizeMode )
+    TQ_ENUMS( ResizeMode )
+    TQ_PROPERTY( int margin READ margin WRITE setMargin )
+    TQ_PROPERTY( int spacing READ spacing WRITE setSpacing )
+    TQ_PROPERTY( ResizeMode resizeMode READ resizeMode WRITE setResizeMode )
 
 public:
     // ### TQt 4.0: put 'Auto' first in enum

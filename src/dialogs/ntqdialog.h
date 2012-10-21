@@ -56,8 +56,8 @@ class Q_EXPORT TQDialog : public TQWidget
 {
 friend class TQPushButton;
     TQ_OBJECT
-    Q_PROPERTY( bool sizeGripEnabled READ isSizeGripEnabled WRITE setSizeGripEnabled )
-    Q_PROPERTY( bool modal READ isModal WRITE setModal )
+    TQ_PROPERTY( bool sizeGripEnabled READ isSizeGripEnabled WRITE setSizeGripEnabled )
+    TQ_PROPERTY( bool modal READ isModal WRITE setModal )
 
 public:
     Q_EXPLICIT TQDialog( TQWidget* parent=0, const char* name=0, bool modal=FALSE,

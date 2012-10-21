@@ -40,10 +40,10 @@
 class GLWidget : public TQGLWidget
 {
     TQ_OBJECT
-    Q_PROPERTY( double xRot READ xRot WRITE setXRot )
-    Q_PROPERTY( double yRot READ yRot WRITE setYRot )
-    Q_PROPERTY( double zRot READ zRot WRITE setZRot )
-    Q_PROPERTY( double scale READ scale WRITE setScale )
+    TQ_PROPERTY( double xRot READ xRot WRITE setXRot )
+    TQ_PROPERTY( double yRot READ yRot WRITE setYRot )
+    TQ_PROPERTY( double zRot READ zRot WRITE setZRot )
+    TQ_PROPERTY( double scale READ scale WRITE setScale )
 
 public:
     GLWidget( TQWidget* parent, const char* name );

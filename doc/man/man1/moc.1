@@ -117,8 +117,8 @@ like this:
 .nf
 class YourClass : public QObject {
     TQ_OBJECT
-    Q_PROPERTY( ... )
-    Q_CLASSINFO( ... )
+    TQ_PROPERTY( ... )
+    TQ_CLASSINFO( ... )
 
 public:
     YourClass( QObject * parent=0, const char * name=0 );
@@ -414,8 +414,8 @@ class SomeClass : public QObject {
 public:
     ...
     // illegal
-    Q_PROPERTY( Priority priority READ priority WRITE setPriority )
-    Q_ENUMS( Priority )
+    TQ_PROPERTY( Priority priority READ priority WRITE setPriority )
+    TQ_ENUMS( Priority )
     enum Priority { High, Low, VeryHigh, VeryLow };
     void setPriority( Priority );
     Priority priority() const;
@@ -431,8 +431,8 @@ beginning of the class declaration, right after TQ_OBJECT:
 .nf
 class SomeClass : public QObject {
     TQ_OBJECT
-    Q_PROPERTY( Priority priority READ priority WRITE setPriority )
-    Q_ENUMS( Priority )
+    TQ_PROPERTY( Priority priority READ priority WRITE setPriority )
+    TQ_ENUMS( Priority )
 public:
     ...
     enum Priority { High, Low, VeryHigh, VeryLow };

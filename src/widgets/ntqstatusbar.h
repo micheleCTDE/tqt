@@ -54,7 +54,7 @@ class TQStatusBarPrivate;
 class Q_EXPORT TQStatusBar: public TQWidget
 {
     TQ_OBJECT
-    Q_PROPERTY( bool sizeGripEnabled READ isSizeGripEnabled WRITE setSizeGripEnabled )
+    TQ_PROPERTY( bool sizeGripEnabled READ isSizeGripEnabled WRITE setSizeGripEnabled )
 
 public:
     TQStatusBar( TQWidget* parent=0, const char* name=0 );

@@ -133,7 +133,7 @@ managed programming language.
     class Worker : public <a href="ntqobject.html">TQObject</a>
     {
         <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
-        Q_PROPERTY(TQString statusString READ statusString WRITE setStatusString)
+        TQ_PROPERTY(TQString statusString READ statusString WRITE setStatusString)
     public:
         Worker();
 
@@ -150,7 +150,7 @@ managed programming language.
     };
 </pre>
 <p> The TQt class has nothing unusual for TQt users, and as even the TQt 
-specialities like <tt>Q_PROPERTY</tt>, <tt>slots</tt> and <tt>signals</tt> are 
+specialities like <tt>TQ_PROPERTY</tt>, <tt>slots</tt> and <tt>signals</tt> are 
 implemented with straight C++ they don't cause any trouble when
 compiling this class with any C++ compiler.
 <p> 

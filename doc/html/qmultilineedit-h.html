@@ -90,11 +90,11 @@ class TQMultiLineEditData;
 class Q_EXPORT TQMultiLineEdit : public TQTextEdit
 {
     TQ_OBJECT
-    Q_PROPERTY( int numLines READ numLines )
-    Q_PROPERTY( bool atBeginning READ atBeginning )
-    Q_PROPERTY( bool atEnd READ atEnd )
-    Q_PROPERTY( Alignment alignment READ alignment WRITE setAlignment )
-    Q_PROPERTY( bool edited READ edited WRITE setEdited DESIGNABLE false )
+    TQ_PROPERTY( int numLines READ numLines )
+    TQ_PROPERTY( bool atBeginning READ atBeginning )
+    TQ_PROPERTY( bool atEnd READ atEnd )
+    TQ_PROPERTY( Alignment alignment READ alignment WRITE setAlignment )
+    TQ_PROPERTY( bool edited READ edited WRITE setEdited DESIGNABLE false )
 
 public:
     TQMultiLineEdit( TQWidget* parent=0, const char* name=0 );

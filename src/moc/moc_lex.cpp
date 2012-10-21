@@ -1388,27 +1388,27 @@ YY_RULE_SETUP
 case 8:
 YY_RULE_SETUP
 #line 130 "moc.l"
-{ X; return Q_CLASSINFO; }
+{ X; return TQ_CLASSINFO; }
 	YY_BREAK
 case 9:
 YY_RULE_SETUP
 #line 131 "moc.l"
-{ X; return Q_PROPERTY; }
+{ X; return TQ_PROPERTY; }
 	YY_BREAK
 case 10:
 YY_RULE_SETUP
 #line 132 "moc.l"
-{ X; return Q_OVERRIDE; }
+{ X; return TQ_OVERRIDE; }
 	YY_BREAK
 case 11:
 YY_RULE_SETUP
 #line 133 "moc.l"
-{ X; return Q_ENUMS; }
+{ X; return TQ_ENUMS; }
 	YY_BREAK
 case 12:
 YY_RULE_SETUP
 #line 134 "moc.l"
-{ X; return Q_SETS; }
+{ X; return TQ_SETS; }
 	YY_BREAK
 case 13:
 YY_RULE_SETUP
@@ -1459,7 +1459,7 @@ YY_RULE_SETUP
 case 22:
 YY_RULE_SETUP
 #line 146 "moc.l"
-{ X;if( classPLevel == 1 ) return Q_CLASSINFO; }
+{ X;if( classPLevel == 1 ) return TQ_CLASSINFO; }
 	YY_BREAK
 case 23:
 YY_RULE_SETUP
@@ -1474,22 +1474,22 @@ YY_RULE_SETUP
 case 24:
 YY_RULE_SETUP
 #line 153 "moc.l"
-{ X;if( classPLevel == 1 ) return Q_PROPERTY; }
+{ X;if( classPLevel == 1 ) return TQ_PROPERTY; }
 	YY_BREAK
 case 25:
 YY_RULE_SETUP
 #line 154 "moc.l"
-{ X;if( classPLevel == 1 ) return Q_OVERRIDE; }
+{ X;if( classPLevel == 1 ) return TQ_OVERRIDE; }
 	YY_BREAK
 case 26:
 YY_RULE_SETUP
 #line 155 "moc.l"
-{ X;if( classPLevel == 1 ) return Q_ENUMS; }
+{ X;if( classPLevel == 1 ) return TQ_ENUMS; }
 	YY_BREAK
 case 27:
 YY_RULE_SETUP
 #line 156 "moc.l"
-{ X;if( classPLevel == 1 ) return Q_SETS; }
+{ X;if( classPLevel == 1 ) return TQ_SETS; }
 	YY_BREAK
 case 28:
 YY_RULE_SETUP

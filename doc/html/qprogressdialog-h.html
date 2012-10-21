@@ -92,14 +92,14 @@ class TQProgressDialogData;
 class Q_EXPORT TQProgressDialog : public TQDialog
 {
     TQ_OBJECT
-    Q_PROPERTY( bool wasCancelled READ wasCancelled DESIGNABLE false STORED false ) // ### remove in 4.0
-    Q_PROPERTY( bool wasCanceled READ wasCanceled )
-    Q_PROPERTY( int totalSteps READ totalSteps WRITE setTotalSteps )
-    Q_PROPERTY( int progress READ progress WRITE setProgress )
-    Q_PROPERTY( bool autoReset READ autoReset WRITE setAutoReset )
-    Q_PROPERTY( bool autoClose READ autoClose WRITE setAutoClose )
-    Q_PROPERTY( int minimumDuration READ minimumDuration WRITE setMinimumDuration )
-    Q_PROPERTY( TQString labelText READ labelText WRITE setLabelText )
+    TQ_PROPERTY( bool wasCancelled READ wasCancelled DESIGNABLE false STORED false ) // ### remove in 4.0
+    TQ_PROPERTY( bool wasCanceled READ wasCanceled )
+    TQ_PROPERTY( int totalSteps READ totalSteps WRITE setTotalSteps )
+    TQ_PROPERTY( int progress READ progress WRITE setProgress )
+    TQ_PROPERTY( bool autoReset READ autoReset WRITE setAutoReset )
+    TQ_PROPERTY( bool autoClose READ autoClose WRITE setAutoClose )
+    TQ_PROPERTY( int minimumDuration READ minimumDuration WRITE setMinimumDuration )
+    TQ_PROPERTY( TQString labelText READ labelText WRITE setLabelText )
 
 public:
     TQProgressDialog( TQWidget* parent=0, const char* name=0, bool modal=FALSE,

@@ -50,8 +50,8 @@
 class Q_EXPORT TQRadioButton : public TQButton
 {
     TQ_OBJECT
-    Q_PROPERTY( bool checked READ isChecked WRITE setChecked )
-    Q_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
+    TQ_PROPERTY( bool checked READ isChecked WRITE setChecked )
+    TQ_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
 
 public:
     TQRadioButton( TQWidget *parent, const char* name=0 );

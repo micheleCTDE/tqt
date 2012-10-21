@@ -63,7 +63,7 @@ class TQDockWindow;
 class TQM_EXPORT_WORKSPACE TQWorkspace : public TQWidget
 {
     TQ_OBJECT
-    Q_PROPERTY( bool scrollBarsEnabled READ scrollBarsEnabled WRITE setScrollBarsEnabled )
+    TQ_PROPERTY( bool scrollBarsEnabled READ scrollBarsEnabled WRITE setScrollBarsEnabled )
 
 #ifdef QT_WORKSPACE_WINDOWMODE
 public:

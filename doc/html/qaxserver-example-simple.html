@@ -47,8 +47,8 @@ and <a href="qaxbindable.html#propertyChanged">TQAxBindable::propertyChanged</a>
 <pre>    class TQSimpleAX : public <a href="ntqwidget.html">TQWidget</a>, public TQAxBindable
     {
         <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
-        Q_PROPERTY( TQString text READ text WRITE setText )
-        Q_PROPERTY( int value READ value WRITE setValue )
+        TQ_PROPERTY( TQString text READ text WRITE setText )
+        TQ_PROPERTY( int value READ value WRITE setValue )
     public:
         TQSimpleAX( <a href="ntqwidget.html">TQWidget</a> *parent = 0, const char *name = 0 )
         : <a href="ntqwidget.html">TQWidget</a>( parent, name )

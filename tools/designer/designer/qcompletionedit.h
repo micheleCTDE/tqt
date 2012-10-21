@@ -43,8 +43,8 @@ class TQVBox;
 class TQCompletionEdit : public TQLineEdit
 {
     TQ_OBJECT
-    Q_PROPERTY( bool autoAdd READ autoAdd WRITE setAutoAdd )
-    Q_PROPERTY( bool caseSensitive READ isCaseSensitive WRITE setCaseSensitive )
+    TQ_PROPERTY( bool autoAdd READ autoAdd WRITE setAutoAdd )
+    TQ_PROPERTY( bool caseSensitive READ isCaseSensitive WRITE setCaseSensitive )
 
 public:
     TQCompletionEdit( TQWidget *parent = 0, const char *name = 0 );

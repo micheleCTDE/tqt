@@ -50,11 +50,11 @@
 class Q_EXPORT TQTextView : public TQTextEdit
 {
     TQ_OBJECT
-    Q_OVERRIDE( int undoDepth DESIGNABLE false SCRIPTABLE false )
-    Q_OVERRIDE( bool overwriteMode DESIGNABLE false SCRIPTABLE false )
-    Q_OVERRIDE( bool modified SCRIPTABLE false)
-    Q_OVERRIDE( bool readOnly DESIGNABLE false SCRIPTABLE false )
-    Q_OVERRIDE( bool undoRedoEnabled DESIGNABLE false SCRIPTABLE false )
+    TQ_OVERRIDE( int undoDepth DESIGNABLE false SCRIPTABLE false )
+    TQ_OVERRIDE( bool overwriteMode DESIGNABLE false SCRIPTABLE false )
+    TQ_OVERRIDE( bool modified SCRIPTABLE false)
+    TQ_OVERRIDE( bool readOnly DESIGNABLE false SCRIPTABLE false )
+    TQ_OVERRIDE( bool undoRedoEnabled DESIGNABLE false SCRIPTABLE false )
 
 public:
     TQTextView( const TQString& text, const TQString& context = TQString::null,

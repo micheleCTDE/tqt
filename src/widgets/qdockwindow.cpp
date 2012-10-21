@@ -308,7 +308,7 @@ static TQPoint realWidgetPos( TQDockWindow *w )
 class TQDockWindowHandle : public TQWidget
 {
     TQ_OBJECT
-    Q_PROPERTY( TQString caption READ caption )
+    TQ_PROPERTY( TQString caption READ caption )
     friend class TQDockWindow;
     friend class TQDockWindowTitleBar;
 

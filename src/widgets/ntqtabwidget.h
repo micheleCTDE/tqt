@@ -57,14 +57,14 @@ class TQWidgetStack;
 class Q_EXPORT TQTabWidget : public TQWidget
 {
     TQ_OBJECT
-    Q_ENUMS( TabPosition )
-    Q_ENUMS( TabShape )
-    Q_PROPERTY( TabPosition tabPosition READ tabPosition WRITE setTabPosition )
-    Q_PROPERTY( TabShape tabShape READ tabShape WRITE setTabShape )
-    Q_PROPERTY( int margin READ margin WRITE setMargin )
-    Q_PROPERTY( int currentPage READ currentPageIndex WRITE setCurrentPage )
-    Q_PROPERTY( int count READ count )
-    Q_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
+    TQ_ENUMS( TabPosition )
+    TQ_ENUMS( TabShape )
+    TQ_PROPERTY( TabPosition tabPosition READ tabPosition WRITE setTabPosition )
+    TQ_PROPERTY( TabShape tabShape READ tabShape WRITE setTabShape )
+    TQ_PROPERTY( int margin READ margin WRITE setMargin )
+    TQ_PROPERTY( int currentPage READ currentPageIndex WRITE setCurrentPage )
+    TQ_PROPERTY( int count READ count )
+    TQ_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
 
 public:
     TQTabWidget( TQWidget *parent = 0, const char *name = 0, WFlags f = 0 );

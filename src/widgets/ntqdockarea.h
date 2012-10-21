@@ -106,11 +106,11 @@ private:
 class Q_EXPORT TQDockArea : public TQWidget
 {
     TQ_OBJECT
-    Q_ENUMS( HandlePosition )
-    Q_PROPERTY( Orientation orientation READ orientation )
-    Q_PROPERTY( int count READ count )
-    Q_PROPERTY( bool empty READ isEmpty )
-    Q_PROPERTY( HandlePosition handlePosition READ handlePosition )
+    TQ_ENUMS( HandlePosition )
+    TQ_PROPERTY( Orientation orientation READ orientation )
+    TQ_PROPERTY( int count READ count )
+    TQ_PROPERTY( bool empty READ isEmpty )
+    TQ_PROPERTY( HandlePosition handlePosition READ handlePosition )
 
     friend class TQDockWindow;
     friend class TQDockWindowResizeHandle;

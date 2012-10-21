@@ -89,13 +89,13 @@ class TQLabelPrivate;
 class Q_EXPORT TQLabel : public TQFrame
 {
     TQ_OBJECT
-    Q_PROPERTY( TQString text READ text WRITE setText )
-    Q_PROPERTY( TextFormat textFormat READ textFormat WRITE setTextFormat )
-    Q_PROPERTY( TQPixmap pixmap READ pixmap WRITE setPixmap )
-    Q_PROPERTY( bool scaledContents READ hasScaledContents WRITE setScaledContents )
-    Q_PROPERTY( Alignment alignment READ alignment WRITE setAlignment )
-    Q_PROPERTY( int indent READ indent WRITE setIndent )
-    Q_OVERRIDE( BackgroundMode backgroundMode DESIGNABLE true)
+    TQ_PROPERTY( TQString text READ text WRITE setText )
+    TQ_PROPERTY( TextFormat textFormat READ textFormat WRITE setTextFormat )
+    TQ_PROPERTY( TQPixmap pixmap READ pixmap WRITE setPixmap )
+    TQ_PROPERTY( bool scaledContents READ hasScaledContents WRITE setScaledContents )
+    TQ_PROPERTY( Alignment alignment READ alignment WRITE setAlignment )
+    TQ_PROPERTY( int indent READ indent WRITE setIndent )
+    TQ_OVERRIDE( BackgroundMode backgroundMode DESIGNABLE true)
 
 public:
     TQLabel( TQWidget *parent, const char* name=0, WFlags f=0 );

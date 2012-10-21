@@ -114,12 +114,12 @@ public:
 class TQM_EXPORT_SQL TQSqlDatabase : public TQObject
 {
     TQ_OBJECT
-    Q_PROPERTY( TQString databaseName  READ databaseName WRITE setDatabaseName )
-    Q_PROPERTY( TQString userName  READ userName WRITE setUserName )
-    Q_PROPERTY( TQString password  READ password WRITE setPassword )
-    Q_PROPERTY( TQString hostName  READ hostName WRITE setHostName )
-    Q_PROPERTY( int port READ port WRITE setPort )
-    Q_PROPERTY( TQString connectOptions READ connectOptions WRITE setConnectOptions )
+    TQ_PROPERTY( TQString databaseName  READ databaseName WRITE setDatabaseName )
+    TQ_PROPERTY( TQString userName  READ userName WRITE setUserName )
+    TQ_PROPERTY( TQString password  READ password WRITE setPassword )
+    TQ_PROPERTY( TQString hostName  READ hostName WRITE setHostName )
+    TQ_PROPERTY( int port READ port WRITE setPort )
+    TQ_PROPERTY( TQString connectOptions READ connectOptions WRITE setConnectOptions )
 
 public:
     ~TQSqlDatabase();

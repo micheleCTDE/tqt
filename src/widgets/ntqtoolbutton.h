@@ -57,22 +57,22 @@ class TQPopupMenu;
 class Q_EXPORT TQToolButton : public TQButton
 {
     TQ_OBJECT
-    Q_ENUMS( TextPosition )
+    TQ_ENUMS( TextPosition )
 
-    Q_PROPERTY( TQIconSet iconSet READ iconSet WRITE setIconSet )
-    Q_PROPERTY( TQIconSet onIconSet READ onIconSet WRITE setOnIconSet DESIGNABLE false STORED false )
-    Q_PROPERTY( TQIconSet offIconSet READ offIconSet WRITE setOffIconSet DESIGNABLE false STORED false )
-    Q_PROPERTY( bool usesBigPixmap READ usesBigPixmap WRITE setUsesBigPixmap )
-    Q_PROPERTY( bool usesTextLabel READ usesTextLabel WRITE setUsesTextLabel )
-    Q_PROPERTY( TQString textLabel READ textLabel WRITE setTextLabel )
-    Q_PROPERTY( int popupDelay READ popupDelay WRITE setPopupDelay )
-    Q_PROPERTY( bool autoRaise READ autoRaise WRITE setAutoRaise )
-    Q_PROPERTY( TextPosition textPosition READ textPosition WRITE setTextPosition )
+    TQ_PROPERTY( TQIconSet iconSet READ iconSet WRITE setIconSet )
+    TQ_PROPERTY( TQIconSet onIconSet READ onIconSet WRITE setOnIconSet DESIGNABLE false STORED false )
+    TQ_PROPERTY( TQIconSet offIconSet READ offIconSet WRITE setOffIconSet DESIGNABLE false STORED false )
+    TQ_PROPERTY( bool usesBigPixmap READ usesBigPixmap WRITE setUsesBigPixmap )
+    TQ_PROPERTY( bool usesTextLabel READ usesTextLabel WRITE setUsesTextLabel )
+    TQ_PROPERTY( TQString textLabel READ textLabel WRITE setTextLabel )
+    TQ_PROPERTY( int popupDelay READ popupDelay WRITE setPopupDelay )
+    TQ_PROPERTY( bool autoRaise READ autoRaise WRITE setAutoRaise )
+    TQ_PROPERTY( TextPosition textPosition READ textPosition WRITE setTextPosition )
 
-    Q_OVERRIDE( bool toggleButton WRITE setToggleButton )
-    Q_OVERRIDE( bool on WRITE setOn )
-    Q_OVERRIDE( TQPixmap pixmap DESIGNABLE false STORED false )
-    Q_OVERRIDE( BackgroundMode backgroundMode DESIGNABLE true)
+    TQ_OVERRIDE( bool toggleButton WRITE setToggleButton )
+    TQ_OVERRIDE( bool on WRITE setOn )
+    TQ_OVERRIDE( TQPixmap pixmap DESIGNABLE false STORED false )
+    TQ_OVERRIDE( BackgroundMode backgroundMode DESIGNABLE true)
 
 public:
     enum TextPosition {

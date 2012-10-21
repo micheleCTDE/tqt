@@ -90,11 +90,11 @@ struct TQMessageBoxData;
 class Q_EXPORT TQMessageBox : public TQDialog
 {
     TQ_OBJECT
-    Q_ENUMS( Icon )
-    Q_PROPERTY( TQString text READ text WRITE setText )
-    Q_PROPERTY( Icon icon READ icon WRITE setIcon )
-    Q_PROPERTY( TQPixmap iconPixmap READ iconPixmap WRITE setIconPixmap )
-    Q_PROPERTY( TextFormat textFormat READ textFormat WRITE setTextFormat )
+    TQ_ENUMS( Icon )
+    TQ_PROPERTY( TQString text READ text WRITE setText )
+    TQ_PROPERTY( Icon icon READ icon WRITE setIcon )
+    TQ_PROPERTY( TQPixmap iconPixmap READ iconPixmap WRITE setIconPixmap )
+    TQ_PROPERTY( TextFormat textFormat READ textFormat WRITE setTextFormat )
 
 public:
     enum Icon { NoIcon = 0, Information = 1, Warning = 2, Critical = 3,

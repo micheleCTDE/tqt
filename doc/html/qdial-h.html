@@ -90,16 +90,16 @@ class TQDialPrivate;
 class Q_EXPORT TQDial: public TQWidget, public TQRangeControl
 {
     TQ_OBJECT
-    Q_PROPERTY( bool tracking READ tracking WRITE setTracking )
-    Q_PROPERTY( bool wrapping READ wrapping WRITE setWrapping )
-    Q_PROPERTY( int notchSize READ notchSize )
-    Q_PROPERTY( double notchTarget READ notchTarget WRITE setNotchTarget )
-    Q_PROPERTY( bool notchesVisible READ notchesVisible WRITE setNotchesVisible )
-    Q_PROPERTY( int minValue READ minValue WRITE setMinValue )
-    Q_PROPERTY( int maxValue READ maxValue WRITE setMaxValue )
-    Q_PROPERTY( int lineStep READ lineStep WRITE setLineStep )
-    Q_PROPERTY( int pageStep READ pageStep WRITE setPageStep )
-    Q_PROPERTY( int value READ value WRITE setValue )
+    TQ_PROPERTY( bool tracking READ tracking WRITE setTracking )
+    TQ_PROPERTY( bool wrapping READ wrapping WRITE setWrapping )
+    TQ_PROPERTY( int notchSize READ notchSize )
+    TQ_PROPERTY( double notchTarget READ notchTarget WRITE setNotchTarget )
+    TQ_PROPERTY( bool notchesVisible READ notchesVisible WRITE setNotchesVisible )
+    TQ_PROPERTY( int minValue READ minValue WRITE setMinValue )
+    TQ_PROPERTY( int maxValue READ maxValue WRITE setMaxValue )
+    TQ_PROPERTY( int lineStep READ lineStep WRITE setLineStep )
+    TQ_PROPERTY( int pageStep READ pageStep WRITE setPageStep )
+    TQ_PROPERTY( int value READ value WRITE setValue )
 	
 public:
     TQDial( TQWidget* parent=0, const char* name=0, WFlags f = 0 );

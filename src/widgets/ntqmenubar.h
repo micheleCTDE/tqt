@@ -54,9 +54,9 @@ class TQPopupMenu;
 class Q_EXPORT TQMenuBar : public TQFrame, public TQMenuData
 {
     TQ_OBJECT
-    Q_ENUMS( Separator )
-    Q_PROPERTY( Separator separator READ separator WRITE setSeparator DESIGNABLE false )
-    Q_PROPERTY( bool defaultUp READ isDefaultUp WRITE setDefaultUp )
+    TQ_ENUMS( Separator )
+    TQ_PROPERTY( Separator separator READ separator WRITE setSeparator DESIGNABLE false )
+    TQ_PROPERTY( bool defaultUp READ isDefaultUp WRITE setDefaultUp )
 
 public:
     TQMenuBar( TQWidget* parent=0, const char* name=0 );

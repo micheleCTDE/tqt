@@ -54,8 +54,8 @@ class TQWidgetList;
 class Q_EXPORT TQToolBox : public TQFrame
 {
     TQ_OBJECT
-    Q_PROPERTY( int currentIndex READ currentIndex WRITE setCurrentIndex )
-    Q_PROPERTY( int count READ count )
+    TQ_PROPERTY( int currentIndex READ currentIndex WRITE setCurrentIndex )
+    TQ_PROPERTY( int count READ count )
 
 public:
     TQToolBox( TQWidget *parent = 0, const char *name = 0, WFlags f = 0 );

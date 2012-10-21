@@ -54,7 +54,7 @@ class TQWizardPrivate;
 class Q_EXPORT TQWizard : public TQDialog
 {
     TQ_OBJECT
-    Q_PROPERTY( TQFont titleFont READ titleFont WRITE setTitleFont )
+    TQ_PROPERTY( TQFont titleFont READ titleFont WRITE setTitleFont )
 
 public:
     TQWizard( TQWidget* parent=0, const char* name=0, bool modal=FALSE,

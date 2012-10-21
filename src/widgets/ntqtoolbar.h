@@ -55,7 +55,7 @@ class TQToolBarPrivate;
 class Q_EXPORT TQToolBar: public TQDockWindow
 {
     TQ_OBJECT
-    Q_PROPERTY( TQString label READ label WRITE setLabel )
+    TQ_PROPERTY( TQString label READ label WRITE setLabel )
 
 public:
     TQToolBar( const TQString &label,

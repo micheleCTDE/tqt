@@ -247,17 +247,17 @@ private:
 class TQM_EXPORT_TABLE TQTable : public TQScrollView
 {
     TQ_OBJECT
-    Q_ENUMS( SelectionMode FocusStyle )
-    Q_PROPERTY( int numRows READ numRows WRITE setNumRows )
-    Q_PROPERTY( int numCols READ numCols WRITE setNumCols )
-    Q_PROPERTY( bool showGrid READ showGrid WRITE setShowGrid )
-    Q_PROPERTY( bool rowMovingEnabled READ rowMovingEnabled WRITE setRowMovingEnabled )
-    Q_PROPERTY( bool columnMovingEnabled READ columnMovingEnabled WRITE setColumnMovingEnabled )
-    Q_PROPERTY( bool readOnly READ isReadOnly WRITE setReadOnly )
-    Q_PROPERTY( bool sorting READ sorting WRITE setSorting )
-    Q_PROPERTY( SelectionMode selectionMode READ selectionMode WRITE setSelectionMode )
-    Q_PROPERTY( FocusStyle focusStyle READ focusStyle WRITE setFocusStyle )
-    Q_PROPERTY( int numSelections READ numSelections )
+    TQ_ENUMS( SelectionMode FocusStyle )
+    TQ_PROPERTY( int numRows READ numRows WRITE setNumRows )
+    TQ_PROPERTY( int numCols READ numCols WRITE setNumCols )
+    TQ_PROPERTY( bool showGrid READ showGrid WRITE setShowGrid )
+    TQ_PROPERTY( bool rowMovingEnabled READ rowMovingEnabled WRITE setRowMovingEnabled )
+    TQ_PROPERTY( bool columnMovingEnabled READ columnMovingEnabled WRITE setColumnMovingEnabled )
+    TQ_PROPERTY( bool readOnly READ isReadOnly WRITE setReadOnly )
+    TQ_PROPERTY( bool sorting READ sorting WRITE setSorting )
+    TQ_PROPERTY( SelectionMode selectionMode READ selectionMode WRITE setSelectionMode )
+    TQ_PROPERTY( FocusStyle focusStyle READ focusStyle WRITE setFocusStyle )
+    TQ_PROPERTY( int numSelections READ numSelections )
 
     friend class TQTableHeader;
     friend class TQComboTableItem;
