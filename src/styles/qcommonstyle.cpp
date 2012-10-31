@@ -2870,6 +2870,9 @@ int TQCommonStyle::pixelMetric(PixelMetric m, TQStyleControlElementData ceData, 
     case PM_TabBarScrollButtonWidth:
 	ret = 16;
 	break;
+    case PM_ArrowSize:
+	ret = 7;
+	break;
     default:
 	ret = 0;
 	break;

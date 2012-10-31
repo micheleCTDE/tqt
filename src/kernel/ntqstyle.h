@@ -458,6 +458,11 @@ public:
 
 	PE_HeaderSectionMenu,
 
+	PE_PanelScrollBar,
+	PE_MenuItemIndicatorFrame,
+	PE_MenuItemIndicatorIconFrame,
+	PE_MenuItemIndicatorCheck,
+
 	// do not add any values below/greater this
 	PE_CustomBase =			0xf000000
     };
@@ -829,6 +834,8 @@ public:
 
 	PM_MenuBarItemSpacing,
 	PM_ToolBarItemSpacing,
+
+	PM_ArrowSize,
 
 	// do not add any values below/greater than this
 	PM_CustomBase =		0xf0000000
