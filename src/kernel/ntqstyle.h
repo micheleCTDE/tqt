@@ -835,6 +835,11 @@ public:
 	PM_MenuBarItemSpacing,
 	PM_ToolBarItemSpacing,
 
+	PM_MenuIndicatorFrameHBorder,
+	PM_MenuIndicatorFrameVBorder,
+	PM_MenuIconIndicatorFrameHBorder,
+	PM_MenuIconIndicatorFrameVBorder,
+
 	PM_ArrowSize,
 
 	// do not add any values below/greater than this
@@ -1035,6 +1040,9 @@ public:
 
 	// bool - hide underlined accelerators uless Alt key is currently down
 	SH_HideUnderlineAcceleratorWhenAltUp,
+
+	// int - width of menu check column
+	SH_MenuIndicatorColumnWidth,
 
 	// do not add any values below/greater than this
 	SH_CustomBase =		0xf0000000
