@@ -113,6 +113,7 @@ public:
     static void	     setGlobalMouseTracking( bool enable );
 #ifndef QT_NO_PALETTE
     static TQPalette  palette( const TQWidget* = 0 );
+    static TQPalette  palette( TQStringList );
     static void	     setPalette( const TQPalette &, bool informWidgets=FALSE,
 				 const char* className = 0 );
 #endif

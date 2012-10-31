@@ -1847,6 +1847,37 @@ TQPalette TQApplication::palette(const TQWidget* w)
     return *app_pal;
 }
 
+TQPalette TQApplication::palette(TQStringList objectTypeList)
+{
+#if defined(QT_CHECK_STATE)
+    if ( !tqApp )
+	tqWarning( "TQApplication::palette: This function can only be "
+		  "called after the TQApplication object has been created" );
+#endif
+    if ( !app_pal ) {
+	if ( !tqt_std_pal )
+	    tqt_create_std_palette();
+	app_pal = new TQPalette( *tqt_std_pal );
+	tqt_fix_tooltips();
+    }
+
+	if ( (objectTypeList.count() > 0) && app_palettes ) {
+		TQPalette* wp = app_palettes->find( objectTypeList[objectTypeList.count()-1] );
+		if ( wp ) {
+			return *wp;
+		}
+		TQAsciiDictIterator<TQPalette> it( *app_palettes );
+		const char* name;
+		while ( (name=it.currentKey()) != 0 ) {
+			if ( objectTypeList.contains(name) ) {
+				return *it.current();
+			}
+			++it;
+		}
+	}
+	return *app_pal;
+}
+
 /*!
   Changes the default application palette to \a palette. If \a
   informWidgets is TRUE, then existing widgets are informed about the

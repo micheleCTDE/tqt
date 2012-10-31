@@ -458,6 +458,11 @@ public:
 
 	PE_HeaderSectionMenu,
 
+	PE_PanelScrollBar,
+	PE_MenuItemIndicatorFrame,
+	PE_MenuItemIndicatorIconFrame,
+	PE_MenuItemIndicatorCheck,
+
 	// do not add any values below/greater this
 	PE_CustomBase =			0xf000000
     };
@@ -830,6 +835,13 @@ public:
 	PM_MenuBarItemSpacing,
 	PM_ToolBarItemSpacing,
 
+	PM_MenuIndicatorFrameHBorder,
+	PM_MenuIndicatorFrameVBorder,
+	PM_MenuIconIndicatorFrameHBorder,
+	PM_MenuIconIndicatorFrameVBorder,
+
+	PM_ArrowSize,
+
 	// do not add any values below/greater than this
 	PM_CustomBase =		0xf0000000
     };
@@ -1028,6 +1040,9 @@ public:
 
 	// bool - hide underlined accelerators uless Alt key is currently down
 	SH_HideUnderlineAcceleratorWhenAltUp,
+
+	// int - width of menu check column
+	SH_MenuIndicatorColumnWidth,
 
 	// do not add any values below/greater than this
 	SH_CustomBase =		0xf0000000
