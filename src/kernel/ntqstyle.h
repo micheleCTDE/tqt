@@ -178,6 +178,11 @@ class TQStyleControlElementDockWidgetData {
 		TQt::Orientation areaOrientation;
 };
 
+class TQStyleControlElementToolBarWidgetData {
+	public:
+		TQt::Orientation orientation;
+};
+
 class TQStyleControlElementGenericWidgetData {
 	public:
 		TQStringList widgetObjectTypes;
@@ -270,6 +275,7 @@ class Q_EXPORT TQStyleControlElementData {
 		TQ_UINT32 frameStyle;
 		TQRect sliderRect;
 		TQPainter* activePainter;
+		TQStyleControlElementToolBarWidgetData toolBarData;
 
 	public:
 		TQStyleControlElementData();

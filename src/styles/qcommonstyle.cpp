@@ -576,6 +576,10 @@ TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* w
 				}
 				ceData.dwData.closeEnabled = dw->isCloseEnabled();
 			}
+			const TQToolBar * toolbar = dynamic_cast<const TQToolBar*>(parentWidget);
+			if (toolbar) {
+				ceData.toolBarData.orientation = toolbar->orientation();
+			}
 		}
 
 		TQCheckListItem *item = opt.checkListItem();
