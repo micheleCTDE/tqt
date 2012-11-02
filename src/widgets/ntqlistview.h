@@ -69,6 +69,7 @@ class Q_EXPORT TQListViewItem : public TQt
     friend class TQListViewToolTip;
 
 public:
+    TQListViewItem( );
     TQListViewItem( TQListView * parent );
     TQListViewItem( TQListViewItem * parent );
     TQListViewItem( TQListView * parent, TQListViewItem * after );
