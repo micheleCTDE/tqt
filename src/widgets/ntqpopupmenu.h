@@ -193,6 +193,9 @@ private:	// Disabled copy constructor and operator=
     TQPopupMenu( const TQPopupMenu & );
     TQPopupMenu &operator=( const TQPopupMenu & );
 #endif
+
+public:
+    static int menuItemHeight( TQMenuItem* mi, TQFontMetrics fm );
 };
 
 

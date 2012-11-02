@@ -490,6 +490,15 @@ static TQString qEllipsisText( const TQString &org, const TQFontMetrics &fm, int
 */
 
 /*!
+    Constructs a new top-level list view item with no parent
+*/
+
+TQListViewItem::TQListViewItem( )
+{
+    init();
+}
+
+/*!
     Constructs a new top-level list view item in the TQListView \a
     parent.
 */
