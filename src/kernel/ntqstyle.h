@@ -203,6 +203,8 @@ class TQStyleControlElementGenericWidgetData {
 		TQPalette palette;
 		TQFont font;
 		TQColor paletteBgColor;
+		TQString name;
+		TQString caption;
 };
 
 class TQStyleControlElementTabBarData {
@@ -280,6 +282,10 @@ class Q_EXPORT TQStyleControlElementData {
 		TQ_UINT32 comboBoxListBoxFlags;
 		TQColor paletteBgColor;
 		TQ_UINT32 parentWidgetFlags;
+		TQString name;
+		TQString caption;
+		TQStyleControlElementGenericWidgetData topLevelWidgetData;
+		TQ_UINT32 topLevelWidgetFlags;
 
 	public:
 		TQStyleControlElementData();
@@ -343,6 +349,7 @@ public:
 	CEF_IsActiveWindow		= 0x00200000,
 	CEF_IsTopLevel			= 0x00400000,
 	CEF_IsVisible			= 0x00800000,
+	CEF_IsShown			= 0x01000000,
 	CEF_HasMouse			= 0x01000000
     };
 
@@ -472,6 +479,8 @@ public:
 	PE_MenuItemIndicatorFrame,
 	PE_MenuItemIndicatorIconFrame,
 	PE_MenuItemIndicatorCheck,
+
+	PE_ScrollBarTrough,
 
 	// do not add any values below/greater this
 	PE_CustomBase =			0xf000000
