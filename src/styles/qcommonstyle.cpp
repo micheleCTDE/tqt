@@ -66,6 +66,7 @@
 #include "ntqradiobutton.h"
 #include "ntqbitmap.h"
 #include "ntqprogressbar.h"
+#include "ntqlistbox.h"
 #include "private/qdialogbuttons_p.h"
 #include <limits.h>
 #include <ntqpixmap.h>
@@ -265,6 +266,7 @@ TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* w
 		if (populateReliantFields) {
 			ceData.fgColor = widget->foregroundColor();
 			ceData.colorGroup = widget->colorGroup();
+			ceData.paletteBgColor = widget->paletteBackgroundColor();
 		}
 		ceData.geometry = widget->geometry();
 		ceData.rect = widget->rect();
@@ -504,6 +506,7 @@ TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* w
 					if (populateReliantFields) {
 						ceData.viewportData.fgColor = viewport->foregroundColor();
 						ceData.viewportData.colorGroup = viewport->colorGroup();
+						ceData.viewportData.paletteBgColor = viewport->paletteBackgroundColor();
 					}
 					ceData.viewportData.geometry = viewport->geometry();
 					ceData.viewportData.rect = viewport->rect();
@@ -523,6 +526,10 @@ TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* w
 				const TQLineEdit* lineEdit = cb->lineEdit();
 				if (lineEdit) {
 					ceData.comboBoxLineEditFlags = getControlElementFlagsForObject(lineEdit, ceData.widgetObjectTypes, TQStyleOption::Default);
+				}
+				const TQListBox* listBox = cb->listBox();
+				if (listBox) {
+					ceData.comboBoxListBoxFlags = getControlElementFlagsForObject(listBox, ceData.widgetObjectTypes, TQStyleOption::Default);
 				}
 			}
 		}
@@ -554,6 +561,7 @@ TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* w
 			if (populateReliantFields) {
 				ceData.parentWidgetData.fgColor = parentWidget->foregroundColor();
 				ceData.parentWidgetData.colorGroup = parentWidget->colorGroup();
+				ceData.parentWidgetData.paletteBgColor = parentWidget->paletteBackgroundColor();
 			}
 			ceData.parentWidgetData.geometry = parentWidget->geometry();
 			ceData.parentWidgetData.rect = parentWidget->rect();
@@ -580,6 +588,7 @@ TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* w
 			if (toolbar) {
 				ceData.toolBarData.orientation = toolbar->orientation();
 			}
+			ceData.parentWidgetFlags = getControlElementFlagsForObject(parentWidget, ceData.parentWidgetData.widgetObjectTypes, TQStyleOption::Default, populateReliantFields);
 		}
 
 		TQCheckListItem *item = opt.checkListItem();

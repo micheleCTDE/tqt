@@ -202,6 +202,7 @@ class TQStyleControlElementGenericWidgetData {
 		TQPixmap icon;
 		TQPalette palette;
 		TQFont font;
+		TQColor paletteBgColor;
 };
 
 class TQStyleControlElementTabBarData {
@@ -276,6 +277,9 @@ class Q_EXPORT TQStyleControlElementData {
 		TQRect sliderRect;
 		TQPainter* activePainter;
 		TQStyleControlElementToolBarWidgetData toolBarData;
+		TQ_UINT32 comboBoxListBoxFlags;
+		TQColor paletteBgColor;
+		TQ_UINT32 parentWidgetFlags;
 
 	public:
 		TQStyleControlElementData();
@@ -1049,6 +1053,12 @@ public:
 
 	// int - width of menu check column
 	SH_MenuIndicatorColumnWidth,
+
+	// bool - whether or not the lower two button drawing areas should be combined into one
+	SH_ScrollBar_CombineAddLineRegionDrawingAreas,
+
+	// bool - whether or not the upper two button drawing areas should be combined into one
+	SH_ScrollBar_CombineSubLineRegionDrawingAreas,
 
 	// do not add any values below/greater than this
 	SH_CustomBase =		0xf0000000
