@@ -2606,6 +2606,12 @@ TQPixmap TQStyle::stylePixmap(StylePixmap sp, const TQWidget *w, const TQStyleOp
 
 TQStyleControlElementData::TQStyleControlElementData() {
 	activePainter = 0;
+	tickMarkSetting = 0;
+	comboBoxLineEditFlags = 0;
+	frameStyle = 0;
+	comboBoxListBoxFlags = 0;
+	parentWidgetFlags = 0;
+	topLevelWidgetFlags = 0;
 }
 
 #endif // QT_NO_STYLE

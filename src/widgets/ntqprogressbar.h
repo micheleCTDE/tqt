@@ -60,6 +60,7 @@ class Q_EXPORT TQProgressBar : public TQFrame
     TQ_PROPERTY( bool centerIndicator READ centerIndicator WRITE setCenterIndicator )
     TQ_PROPERTY( bool indicatorFollowsStyle READ indicatorFollowsStyle WRITE setIndicatorFollowsStyle )
     TQ_PROPERTY( bool percentageVisible READ percentageVisible WRITE setPercentageVisible )
+    TQ_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
 
 public:
     TQProgressBar( TQWidget* parent=0, const char* name=0, WFlags f=0 );
@@ -111,6 +112,13 @@ private:	// Disabled copy constructor and operator=
     TQProgressBar( const TQProgressBar & );
     TQProgressBar &operator=( const TQProgressBar & );
 #endif
+
+public:
+    virtual void setOrientation ( Orientation );
+    Orientation orientation () const;
+
+private:
+    Orientation m_orientation;
 };
 
 

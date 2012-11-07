@@ -159,7 +159,7 @@ TQStringList getObjectTypeListForObject(const TQObject* object) {
 }
 
 TQStyle::ControlElementFlags getControlElementFlagsForObject(const TQObject* object, TQStringList objectTypeList, const TQStyleOption& opt, bool populateReliantFields) {
-	TQStyle::ControlElementFlags cef = (TQStyle::ControlElementFlags)0;
+	TQStyle::ControlElementFlags cef = TQStyle::CEF_None;
 
 	if (object) {
 		if (objectTypeList.contains("TQPushButton")) {
@@ -405,6 +405,7 @@ TQStyleControlElementData populateControlElementDataFromWidget(const TQWidget* w
 				ceData.totalSteps = pb->totalSteps();
 				ceData.progressText = pb->progressString();
 				ceData.percentageVisible = pb->percentageVisible();
+				ceData.orientation = pb->orientation();
 			}
 		}
 		if (ceData.widgetObjectTypes.contains("TQHeader")) {
