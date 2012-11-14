@@ -2579,7 +2579,11 @@ TQSize TQStyle::sizeFromContents(ContentsType contents,
 
 int TQStyle::styleHint(StyleHint sh, const TQWidget * w, const TQStyleOption &so, TQStyleHintReturn *shr) const
 {
-	TQStyleControlElementData ceData = populateControlElementDataFromWidget(w, so, false);
+	bool ceDataNotNeeded = false;
+	if (sh == SH_Widget_ShareActivation) {
+		ceDataNotNeeded = true;
+	}
+	TQStyleControlElementData ceData = populateControlElementDataFromWidget(w, so, false, ceDataNotNeeded);
 	return styleHint(sh, ceData, getControlElementFlagsForObject(w, ceData.widgetObjectTypes, TQStyleOption(), false), so, shr, w);
 }
 
