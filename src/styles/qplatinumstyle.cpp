@@ -86,7 +86,7 @@ TQPlatinumStyle::~TQPlatinumStyle()
  */
 void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 				    TQPainter *p,
-				    TQStyleControlElementData ceData,
+				    const TQStyleControlElementData &ceData,
 				    ControlElementFlags elementFlags,
 				    const TQRect &r,
 				    const TQColorGroup &cg,
@@ -742,7 +742,7 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
  */
 void TQPlatinumStyle::drawControl( ControlElement element,
 				  TQPainter *p,
-				  TQStyleControlElementData ceData,
+				  const TQStyleControlElementData &ceData,
 				  ControlElementFlags elementFlags,
 				  const TQRect &r,
 				  const TQColorGroup &cg,
@@ -932,7 +932,7 @@ void TQPlatinumStyle::drawControl( ControlElement element,
  */
 void TQPlatinumStyle::drawComplexControl( ComplexControl control,
 					 TQPainter *p,
-					 TQStyleControlElementData ceData,
+					 const TQStyleControlElementData &ceData,
 					 ControlElementFlags elementFlags,
 					 const TQRect &r,
 					 const TQColorGroup &cg,
@@ -1320,7 +1320,7 @@ void TQPlatinumStyle::drawComplexControl( ComplexControl control,
 /*!\reimp
  */
 TQRect TQPlatinumStyle::querySubControlMetrics( ComplexControl control,
-					      TQStyleControlElementData ceData,
+					      const TQStyleControlElementData &ceData,
 					      ControlElementFlags elementFlags,
 					      SubControl sc,
 					      const TQStyleOption& opt,
@@ -1432,7 +1432,7 @@ TQRect TQPlatinumStyle::querySubControlMetrics( ComplexControl control,
 
 /*!\reimp
  */
-int TQPlatinumStyle::pixelMetric( PixelMetric metric, TQStyleControlElementData ceData, ControlElementFlags elementFlags,
+int TQPlatinumStyle::pixelMetric( PixelMetric metric, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags,
 				 const TQWidget *widget ) const
 {
     int ret;
@@ -1469,7 +1469,7 @@ int TQPlatinumStyle::pixelMetric( PixelMetric metric, TQStyleControlElementData 
 
 /*!\reimp
  */
-TQRect TQPlatinumStyle::subRect( SubRect r, TQStyleControlElementData ceData, ControlElementFlags elementFlags, const TQWidget *widget ) const
+TQRect TQPlatinumStyle::subRect( SubRect r, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget ) const
 {
     TQRect rect;
     switch ( r ) {

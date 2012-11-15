@@ -61,20 +61,20 @@ public:
     TQWindowsStyle();
     ~TQWindowsStyle();
 
-    void applicationPolish(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *);
-    void applicationUnPolish(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *);
+    void applicationPolish(const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void *);
+    void applicationUnPolish(const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void *);
 
-    void polish(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *);
-    void unPolish(TQStyleControlElementData ceData, ControlElementFlags elementFlags, void *);
+    void polish(const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void *);
+    void unPolish(const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void *);
 
     void polish( TQPalette & );
 
-    virtual void polishPopupMenu( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
+    virtual void polishPopupMenu( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void * );
 
     // new stuff
     void drawPrimitive( PrimitiveElement pe,
 			TQPainter *p,
-			TQStyleControlElementData ceData,
+			const TQStyleControlElementData &ceData,
 			ControlElementFlags elementFlags,
 			const TQRect &r,
 			const TQColorGroup &cg,
@@ -83,7 +83,7 @@ public:
 
     void drawControl( ControlElement element,
 		      TQPainter *p,
-		      TQStyleControlElementData ceData,
+		      const TQStyleControlElementData &ceData,
 		      ControlElementFlags elementFlags,
 		      const TQRect &r,
 		      const TQColorGroup &cg,
@@ -93,7 +93,7 @@ public:
 
     void drawComplexControl( ComplexControl control,
 			     TQPainter* p,
-			     TQStyleControlElementData ceData,
+			     const TQStyleControlElementData &ceData,
 			     ControlElementFlags elementFlags,
 			     const TQRect& r,
 			     const TQColorGroup& cg,
@@ -108,29 +108,29 @@ public:
 			     const TQWidget* widget = 0 ) const;
 
     int pixelMetric( PixelMetric metric,
-		     TQStyleControlElementData ceData,
+		     const TQStyleControlElementData &ceData,
 		     ControlElementFlags elementFlags,
 		     const TQWidget *widget = 0 ) const;
 
     TQSize sizeFromContents( ContentsType contents,
-			    TQStyleControlElementData ceData,
+			    const TQStyleControlElementData &ceData,
 			    ControlElementFlags elementFlags,
 			    const TQSize &contentsSize,
 			    const TQStyleOption& = TQStyleOption::Default,
 			    const TQWidget *widget = 0 ) const;
 
-    int styleHint(StyleHint sh, TQStyleControlElementData ceData, ControlElementFlags elementFlags, const TQStyleOption & = TQStyleOption::Default,
+    int styleHint(StyleHint sh, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQStyleOption & = TQStyleOption::Default,
 		  TQStyleHintReturn* = 0, const TQWidget* = 0) const;
 
     TQPixmap stylePixmap( StylePixmap stylepixmap,
-			 TQStyleControlElementData ceData,
+			 const TQStyleControlElementData &ceData,
 			 ControlElementFlags elementFlags,
 			 const TQStyleOption& = TQStyleOption::Default,
 			 const TQWidget *widget = 0 ) const;
 
-    TQRect subRect( SubRect r, const TQStyleControlElementData ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
+    TQRect subRect( SubRect r, const TQStyleControlElementData &ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
 
-    bool objectEventHandler( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void* source, TQEvent *e );
+    bool objectEventHandler( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void* source, TQEvent *e );
 
 private:
     class Private;

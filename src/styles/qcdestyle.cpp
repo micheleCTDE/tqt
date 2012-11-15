@@ -87,7 +87,7 @@ TQCDEStyle::~TQCDEStyle()
 
 /*!\reimp
 */
-int TQCDEStyle::pixelMetric( PixelMetric metric, TQStyleControlElementData ceData, ControlElementFlags elementFlags, const TQWidget *widget ) const
+int TQCDEStyle::pixelMetric( PixelMetric metric, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget ) const
 {
     int ret;
 
@@ -112,7 +112,7 @@ int TQCDEStyle::pixelMetric( PixelMetric metric, TQStyleControlElementData ceDat
 */
 void TQCDEStyle::drawControl( ControlElement element,
 			     TQPainter *p,
-			     TQStyleControlElementData ceData,
+			     const TQStyleControlElementData &ceData,
 			     ControlElementFlags elementFlags,
 			     const TQRect &r,
 			     const TQColorGroup &cg,
@@ -144,7 +144,7 @@ void TQCDEStyle::drawControl( ControlElement element,
 */
 void TQCDEStyle::drawPrimitive( PrimitiveElement pe,
 			       TQPainter *p,
-			       TQStyleControlElementData ceData,
+			       const TQStyleControlElementData &ceData,
 			       ControlElementFlags elementFlags,
 			       const TQRect &r,
 			       const TQColorGroup &cg,
