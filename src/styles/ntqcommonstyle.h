@@ -58,7 +58,7 @@ public:
     // New API
     void drawPrimitive( PrimitiveElement pe,
 			TQPainter *p,
-			TQStyleControlElementData ceData,
+			const TQStyleControlElementData &ceData,
 			ControlElementFlags elementFlags,
 			const TQRect &r,
 			const TQColorGroup &cg,
@@ -68,7 +68,7 @@ public:
     // New API
     void drawControl( ControlElement element,
 			TQPainter *p,
-			TQStyleControlElementData ceData,
+			const TQStyleControlElementData &ceData,
 			ControlElementFlags elementFlags,
 			const TQRect &r,
 			const TQColorGroup &cg,
@@ -79,19 +79,19 @@ public:
     // New API
     void drawControlMask( ControlElement element,
 			TQPainter *p,
-			TQStyleControlElementData ceData,
+			const TQStyleControlElementData &ceData,
 			ControlElementFlags elementFlags,
 			const TQRect &r,
 			const TQStyleOption& = TQStyleOption::Default,
 			const TQWidget *widget = 0 ) const;
 
     // New API
-    TQRect subRect( SubRect r, const TQStyleControlElementData ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
+    TQRect subRect( SubRect r, const TQStyleControlElementData &ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
 
     // New API
     void drawComplexControl( ComplexControl control,
 			     TQPainter *p,
-			     TQStyleControlElementData ceData,
+			     const TQStyleControlElementData &ceData,
 			     ControlElementFlags elementFlags,
 			     const TQRect &r,
 			     const TQColorGroup &cg,
@@ -108,7 +108,7 @@ public:
     // New API
     void drawComplexControlMask( ComplexControl control,
 				 TQPainter *p,
-				 const TQStyleControlElementData ceData,
+				 const TQStyleControlElementData &ceData,
 				 const ControlElementFlags elementFlags,
 				 const TQRect &r,
 				 const TQStyleOption& = TQStyleOption::Default,
@@ -116,7 +116,7 @@ public:
 
     // New API
     TQRect querySubControlMetrics( ComplexControl control,
-				  TQStyleControlElementData ceData,
+				  const TQStyleControlElementData &ceData,
 				  ControlElementFlags elementFlags,
 				  SubControl sc,
 				  const TQStyleOption& = TQStyleOption::Default,
@@ -124,29 +124,29 @@ public:
 
     // New API
     SubControl querySubControl( ComplexControl control,
-				TQStyleControlElementData ceData,
+				const TQStyleControlElementData &ceData,
 				ControlElementFlags elementFlags,
 				const TQPoint &pos,
 				const TQStyleOption& = TQStyleOption::Default,
 				const TQWidget *widget = 0 ) const;
 
     // New API
-    int pixelMetric( PixelMetric m, TQStyleControlElementData ceData, ControlElementFlags elementFlags, const TQWidget *widget = 0 ) const;
+    int pixelMetric( PixelMetric m, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget = 0 ) const;
 
     // New API
     TQSize sizeFromContents( ContentsType s,
-			    TQStyleControlElementData ceData,
+			    const TQStyleControlElementData &ceData,
 			    ControlElementFlags elementFlags,
 			    const TQSize &contentsSize,
 			    const TQStyleOption& = TQStyleOption::Default,
 			    const TQWidget *widget = 0 ) const;
 
     // New API
-    int styleHint(StyleHint sh, TQStyleControlElementData ceData, ControlElementFlags elementFlags, const TQStyleOption &, TQStyleHintReturn *, const TQWidget * w) const;
+    int styleHint(StyleHint sh, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQStyleOption &, TQStyleHintReturn *, const TQWidget * w) const;
 
     // New API
     TQPixmap stylePixmap( StylePixmap sp,
-			 TQStyleControlElementData ceData,
+			 const TQStyleControlElementData &ceData,
 			 ControlElementFlags elementFlags,
 			 const TQStyleOption& = TQStyleOption::Default,
 			 const TQWidget *widget = 0 ) const;

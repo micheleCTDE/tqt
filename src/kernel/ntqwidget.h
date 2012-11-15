@@ -63,6 +63,7 @@ class TQFocusData;
 class TQCursor;
 class TQWSRegionManager;
 class TQStyle;
+class TQStyleControlElementData;
 
 class Q_EXPORT TQWidget : public TQObject, public TQPaintDevice
 {
@@ -1086,6 +1087,7 @@ struct Q_EXPORT TQWExtra {
 #endif
     TQRect micro_focus_hint;			// micro focus hint
     TQSizePolicy size_policy;
+    TQStyleControlElementData* m_ceData;
 };
 
 #define Q_DEFINED_QWIDGET
