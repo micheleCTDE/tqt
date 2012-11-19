@@ -204,7 +204,9 @@ public:
 	PdcSaveWMatrix = 56,
 	PdcRestoreWMatrix = 57,
 	PdcSetClip = 60, // ival
-	PdcSetClipRegion = 61, // rgn
+	PdcSetClipRegion = 61, // rgn,cmode
+	PdcFlush = 62, //  <void>
+	PdcFlushRegion = 63, // rgn,cmode
 
 	PdcReservedStart = 0, // codes 0-199 are reserved
 	PdcReservedStop = 199 //   for TQt
