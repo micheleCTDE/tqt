@@ -55,7 +55,7 @@ int main( int argc, char *argv[] )
         <a href="ntqsqlcursor.html">TQSqlCursor</a> cur( "staff" ); // Specify the table/view name
         cur.<a href="ntqsqlcursor.html#select">select</a>(); // We'll retrieve every record
         while ( cur.<a href="ntqsqlquery.html#next">next</a>() ) {
-            <a href="ntqapplication.html#qDebug">qDebug</a>( cur.<a href="ntqsqlquery.html#value">value</a>( "id" ).toString() + ": " +
+            <a href="ntqapplication.html#qDebug">tqDebug</a>( cur.<a href="ntqsqlquery.html#value">value</a>( "id" ).toString() + ": " +
                     cur.<a href="ntqsqlquery.html#value">value</a>( "surname" ).toString() + " " +
                     cur.<a href="ntqsqlquery.html#value">value</a>( "salary" ).toString() );
         }

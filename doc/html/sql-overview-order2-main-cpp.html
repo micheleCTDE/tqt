@@ -59,7 +59,7 @@ int main( int argc, char *argv[] )
         cur.<a href="ntqsqlrecord.html#setValue">setValue</a>( "surname", "Bloggs" );
         cur.<a href="ntqsqlcursor.html#select">select</a>( filter, order );
         while ( cur.<a href="ntqsqlquery.html#next">next</a>() ) {
-            <a href="ntqapplication.html#qDebug">qDebug</a>( cur.<a href="ntqsqlquery.html#value">value</a>( "id" ).toString() + ": " +
+            <a href="ntqapplication.html#qDebug">tqDebug</a>( cur.<a href="ntqsqlquery.html#value">value</a>( "id" ).toString() + ": " +
                     cur.<a href="ntqsqlquery.html#value">value</a>( "surname" ).toString() + " " +
                     cur.<a href="ntqsqlquery.html#value">value</a>( "forename" ).toString() );
         }

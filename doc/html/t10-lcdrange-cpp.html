@@ -71,7 +71,7 @@ void <a name="f46"></a>LCDRange::setValue( int value )
 void <a name="f47"></a>LCDRange::setRange( int minVal, int maxVal )
 {
     if ( minVal &lt; 0 || maxVal &gt; 99 || minVal &gt; maxVal ) {
-      <a href="ntqapplication.html#qWarning">qWarning</a>( "LCDRange::setRange(%d,%d)\n"
+      <a href="ntqapplication.html#qWarning">tqWarning</a>( "LCDRange::setRange(%d,%d)\n"
                "\tRange must be 0..99\n"
                "\tand minVal must not be greater than maxVal",
                minVal, maxVal );

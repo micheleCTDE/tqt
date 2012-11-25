@@ -689,7 +689,7 @@ TQtFileIconViewItem::~TQtFileIconViewItem()
     : <a href="ntqiconview.html">TQIconView</a>( parent, name ), viewDir( dir ), newFolderNum( 0 )
 {
     if ( !iconFolderLockedLarge ) {
-        <a href="ntqapplication.html#qAddPostRoutine">qAddPostRoutine</a>( cleanup );
+        <a href="ntqapplication.html#qAddPostRoutine">tqAddPostRoutine</a>( cleanup );
         <a href="ntqwmatrix.html">TQWMatrix</a> m;
 <a name="x876"></a>        m.<a href="ntqwmatrix.html#scale">scale</a>( 0.6, 0.6 );
         <a href="ntqpixmap.html">TQPixmap</a> iconpix( folder_locked_icon );

@@ -95,13 +95,13 @@ use <em>new</em> and <em>delete</em> when modifying members of the <tt>Page</tt>
 <p> 
 
 <pre></pre>
-<p> When storing the context of the <tt>XmText</tt> widget, we use <a href="ntqcstring.html#qstrdup">qstrdup</a>()
+<p> When storing the context of the <tt>XmText</tt> widget, we use <a href="ntqcstring.html#qstrdup">tqstrdup</a>()
 to make a copy of the string returned by the <tt>XmTextGetString()</tt>
 function.
 <p> <pre></pre>
 <p> The <tt>ReadDB()</tt> function in <tt>io.cpp</tt> needs similar changes.  We
 replace all use of <tt>XtMalloc()</tt> and <tt>XtNewString()</tt> with <em>new</em> and
-<a href="ntqcstring.html#qstrdup">qstrdup</a>(), respectively.
+<a href="ntqcstring.html#qstrdup">tqstrdup</a>(), respectively.
 <p> This needs to be done just after opening the file.
 <p> 
 

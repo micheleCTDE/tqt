@@ -131,7 +131,7 @@ requested features the system was able to provide:
     if ( !w-&gt;format().stereo() ) {
         // ok, goggles off
         if ( !w-&gt;format().hasOverlay() ) {
-            <a href="ntqapplication.html#qFatal">qFatal</a>( "Cool hardware required" );
+            <a href="ntqapplication.html#qFatal">tqFatal</a>( "Cool hardware required" );
         }
     }
     </pre>
@@ -172,9 +172,9 @@ in classes derived from <a href="qglwidget.html">TQGLWidget</a>, for example:
         : <a href="qglwidget.html">TQGLWidget</a>( <a href="#TQGLFormat">TQGLFormat</a>( StencilBuffer | AlphaChannel ), parent, name )
     {
         if ( !format().stencil() )
-            <a href="ntqapplication.html#qWarning">qWarning</a>( "Could not get stencil buffer; results will be suboptimal" );
+            <a href="ntqapplication.html#qWarning">tqWarning</a>( "Could not get stencil buffer; results will be suboptimal" );
         if ( !format().alphaChannel() )
-            <a href="ntqapplication.html#qWarning">qWarning</a>( "Could not get alpha channel; results will be suboptimal" );
+            <a href="ntqapplication.html#qWarning">tqWarning</a>( "Could not get alpha channel; results will be suboptimal" );
         ...
     }
     </pre>

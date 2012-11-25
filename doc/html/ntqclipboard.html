@@ -91,7 +91,7 @@ access it using <a href="ntqapplication.html#clipboard">TQApplication::clipboard
     // Copy text from the clipboard (paste)
     <a href="ntqstring.html">TQString</a> text = cb-&gt;<a href="#text">text</a>(TQClipboard::<a href="#Mode-enum">Clipboard</a>);
     if ( !text.<a href="ntqstring.html#isNull">isNull</a>() )
-        <a href="ntqapplication.html#qDebug">qDebug</a>( "The clipboard contains: " + text );
+        <a href="ntqapplication.html#qDebug">tqDebug</a>( "The clipboard contains: " + text );
 
     // Copy text into the clipboard
     cb-&gt;<a href="#setText">setText</a>( "This text can be pasted by other programs",

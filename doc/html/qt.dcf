@@ -238,14 +238,14 @@
     <keyword ref="ntqapplication.html#~QApplication">~QApplication</keyword>
     <keyword ref="ntqapplication.html#Q_ASSERT">Q_ASSERT</keyword>
     <keyword ref="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</keyword>
-    <keyword ref="ntqapplication.html#qAddPostRoutine">qAddPostRoutine</keyword>
-    <keyword ref="ntqapplication.html#qDebug">qDebug</keyword>
-    <keyword ref="ntqapplication.html#qFatal">qFatal</keyword>
+    <keyword ref="ntqapplication.html#qAddPostRoutine">tqAddPostRoutine</keyword>
+    <keyword ref="ntqapplication.html#qDebug">tqDebug</keyword>
+    <keyword ref="ntqapplication.html#qFatal">tqFatal</keyword>
     <keyword ref="ntqapplication.html#qInstallMsgHandler">qInstallMsgHandler</keyword>
-    <keyword ref="ntqapplication.html#qSysInfo">qSysInfo</keyword>
-    <keyword ref="ntqapplication.html#qSystemWarning">qSystemWarning</keyword>
-    <keyword ref="ntqapplication.html#qVersion">qVersion</keyword>
-    <keyword ref="ntqapplication.html#qWarning">qWarning</keyword>
+    <keyword ref="ntqapplication.html#qSysInfo">tqSysInfo</keyword>
+    <keyword ref="ntqapplication.html#qSystemWarning">tqSystemWarning</keyword>
+    <keyword ref="ntqapplication.html#qVersion">tqVersion</keyword>
+    <keyword ref="ntqapplication.html#qWarning">tqWarning</keyword>
     <section ref="qapplication-members.html" title="List of All Member Functions"/>
     <section ref="qapplication-h.html" title="Header File"/>
 </section>
@@ -673,8 +673,8 @@
 </section>
 <section ref="qbytearray.html" title="QByteArray Class Reference">
     <keyword ref="qbytearray.html">QByteArray</keyword>
-    <keyword ref="qbytearray.html#qCompress">qCompress</keyword>
-    <keyword ref="qbytearray.html#qUncompress">qUncompress</keyword>
+    <keyword ref="qbytearray.html#qCompress">tqCompress</keyword>
+    <keyword ref="qbytearray.html#qUncompress">tqUncompress</keyword>
     <section ref="qbytearray-members.html" title="List of All Member Functions"/>
     <section ref="qcstring-h.html" title="Header File"/>
 </section>
@@ -1128,13 +1128,13 @@
     <keyword ref="ntqcolor.html#setRgb">setRgb</keyword>
     <keyword ref="ntqcolor.html#operator-lt-lt">operator&lt;&lt;</keyword>
     <keyword ref="ntqcolor.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <keyword ref="ntqcolor.html#qAlpha">qAlpha</keyword>
-    <keyword ref="ntqcolor.html#qBlue">qBlue</keyword>
-    <keyword ref="ntqcolor.html#qGray">qGray</keyword>
-    <keyword ref="ntqcolor.html#qGreen">qGreen</keyword>
-    <keyword ref="ntqcolor.html#qRed">qRed</keyword>
-    <keyword ref="ntqcolor.html#qRgb">qRgb</keyword>
-    <keyword ref="ntqcolor.html#qRgba">qRgba</keyword>
+    <keyword ref="ntqcolor.html#qAlpha">tqAlpha</keyword>
+    <keyword ref="ntqcolor.html#qBlue">tqBlue</keyword>
+    <keyword ref="ntqcolor.html#qGray">tqGray</keyword>
+    <keyword ref="ntqcolor.html#qGreen">tqGreen</keyword>
+    <keyword ref="ntqcolor.html#qRed">tqRed</keyword>
+    <keyword ref="ntqcolor.html#qRgb">tqRgb</keyword>
+    <keyword ref="ntqcolor.html#qRgba">tqRgba</keyword>
     <section ref="qcolor-members.html" title="List of All Member Functions"/>
     <section ref="qcolor-h.html" title="Header File"/>
 </section>
@@ -1360,15 +1360,15 @@
     <keyword ref="ntqcstring.html#operator-gt">operator&gt;</keyword>
     <keyword ref="ntqcstring.html#operator-gt-eq">operator&gt;=</keyword>
     <keyword ref="ntqcstring.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <keyword ref="ntqcstring.html#qmemmove">qmemmove</keyword>
+    <keyword ref="ntqcstring.html#qmemmove">tqmemmove</keyword>
     <keyword ref="ntqcstring.html#qstrcmp">qstrcmp</keyword>
     <keyword ref="ntqcstring.html#qstrcpy">qstrcpy</keyword>
-    <keyword ref="ntqcstring.html#qstrdup">qstrdup</keyword>
-    <keyword ref="ntqcstring.html#qstricmp">qstricmp</keyword>
-    <keyword ref="ntqcstring.html#qstrlen">qstrlen</keyword>
-    <keyword ref="ntqcstring.html#qstrncmp">qstrncmp</keyword>
-    <keyword ref="ntqcstring.html#qstrncpy">qstrncpy</keyword>
-    <keyword ref="ntqcstring.html#qstrnicmp">qstrnicmp</keyword>
+    <keyword ref="ntqcstring.html#qstrdup">tqstrdup</keyword>
+    <keyword ref="ntqcstring.html#qstricmp">tqstricmp</keyword>
+    <keyword ref="ntqcstring.html#qstrlen">tqstrlen</keyword>
+    <keyword ref="ntqcstring.html#qstrncmp">tqstrncmp</keyword>
+    <keyword ref="ntqcstring.html#qstrncpy">tqstrncpy</keyword>
+    <keyword ref="ntqcstring.html#qstrnicmp">tqstrnicmp</keyword>
     <section ref="qcstring-members.html" title="List of All Member Functions"/>
     <section ref="qcstring-h.html" title="Header File"/>
 </section>
@@ -4753,7 +4753,7 @@
     <keyword ref="ntqmemarray.html#~QMemArray">~QMemArray</keyword>
     <keyword ref="ntqmemarray.html#operator-lt-lt">operator&lt;&lt;</keyword>
     <keyword ref="ntqmemarray.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <keyword ref="ntqmemarray.html#qChecksum">qChecksum</keyword>
+    <keyword ref="ntqmemarray.html#qChecksum">tqChecksum</keyword>
     <section ref="qmemarray-members.html" title="List of All Member Functions"/>
     <section ref="qmemarray-h.html" title="Header File"/>
 </section>
@@ -8585,7 +8585,7 @@
     <keyword ref="ntqurloperator.html#startedNextCopy">startedNextCopy</keyword>
     <keyword ref="ntqurloperator.html#stop">stop</keyword>
     <keyword ref="ntqurloperator.html#~QUrlOperator">~QUrlOperator</keyword>
-    <keyword ref="ntqurloperator.html#qInitNetworkProtocols">qInitNetworkProtocols</keyword>
+    <keyword ref="ntqurloperator.html#qInitNetworkProtocols">tqInitNetworkProtocols</keyword>
     <section ref="qurloperator-members.html" title="List of All Member Functions"/>
     <section ref="qurloperator-h.html" title="Header File"/>
 </section>

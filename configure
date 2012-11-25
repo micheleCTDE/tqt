@@ -2153,7 +2153,7 @@ Qt/X11 only:
 
  $IXN  -no-inputmethod-ext  Do not compile more immodule extensions support.
  $IXY  -inputmethod-ext ... Compile more immodule extensions support.
-			 (breaks ABI with standard Qt3).
+			 (breaks ABI with standard TQt3).
 
 EOF
 fi
