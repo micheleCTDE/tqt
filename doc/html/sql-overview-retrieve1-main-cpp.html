@@ -55,7 +55,7 @@ int main( int argc, char *argv[] )
         <a href="ntqsqlquery.html">TQSqlQuery</a> query( "SELECT id, surname FROM staff" );
         if ( query.<a href="ntqsqlquery.html#isActive">isActive</a>() ) {
             while ( query.<a href="ntqsqlquery.html#next">next</a>() ) {
-                <a href="ntqapplication.html#qDebug">qDebug</a>( query.<a href="ntqsqlquery.html#value">value</a>(0).toString() + ": " +
+                <a href="ntqapplication.html#qDebug">tqDebug</a>( query.<a href="ntqsqlquery.html#value">value</a>(0).toString() + ": " +
                         query.<a href="ntqsqlquery.html#value">value</a>(1).toString() );
             }
         }

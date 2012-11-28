@@ -127,7 +127,7 @@ and the values returned by value() are undefined.
 <pre>            TQSqlCursor cur( "staff" ); // Specify the table/view name
     <a name="x2178"></a>        cur.<a href="#select">select</a>(); // We'll retrieve every record
             while ( cur.<a href="ntqsqlquery.html#next">next</a>() ) {
-    <a name="x2179"></a>            <a href="ntqapplication.html#qDebug">qDebug</a>( cur.<a href="ntqsqlquery.html#value">value</a>( "id" ).toString() + ": " +
+    <a name="x2179"></a>            <a href="ntqapplication.html#qDebug">tqDebug</a>( cur.<a href="ntqsqlquery.html#value">value</a>( "id" ).toString() + ": " +
                         cur.<a href="ntqsqlquery.html#value">value</a>( "surname" ).toString() + " " +
                         cur.<a href="ntqsqlquery.html#value">value</a>( "salary" ).toString() );
             }

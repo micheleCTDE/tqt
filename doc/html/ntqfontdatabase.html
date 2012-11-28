@@ -115,7 +115,7 @@ int main( int argc, char **argv )
     <a href="ntqstringlist.html">TQStringList</a> families = fdb.<a href="#families">families</a>();
     for ( TQStringList::Iterator f = families.<a href="ntqvaluelist.html#begin">begin</a>(); f != families.<a href="ntqvaluelist.html#end">end</a>(); ++f ) {
         <a href="ntqstring.html">TQString</a> family = *f;
-        <a href="ntqapplication.html#qDebug">qDebug</a>( family );
+        <a href="ntqapplication.html#qDebug">tqDebug</a>( family );
         <a href="ntqstringlist.html">TQStringList</a> styles = fdb.<a href="#styles">styles</a>( family );
         for ( TQStringList::Iterator s = styles.<a href="ntqvaluelist.html#begin">begin</a>(); s != styles.<a href="ntqvaluelist.html#end">end</a>(); ++s ) {
             <a href="ntqstring.html">TQString</a> style = *s;
@@ -126,7 +126,7 @@ int main( int argc, char **argv )
                 dstyle += TQString::<a href="ntqstring.html#number">number</a>( *points ) + " ";
             }
             dstyle = dstyle.<a href="ntqstring.html#left">left</a>( dstyle.<a href="ntqstring.html#length">length</a>() - 1 ) + ")";
-            <a href="ntqapplication.html#qDebug">qDebug</a>( dstyle );
+            <a href="ntqapplication.html#qDebug">tqDebug</a>( dstyle );
         }
     }
     return 0;

@@ -105,7 +105,7 @@ General
   pluggable popup menu requires #ifdef'ed different code. In addition,
   be careful about use of classes that is deprecated in Qt4.
 
-- Our two development tree for Qt3 'Binary Compatible' and 'ALL' have
+- Our two development tree for TQt3 'Binary Compatible' and 'ALL' have
   been merged into this unified source tree. The source tree is called
   'Unified' patch.
 

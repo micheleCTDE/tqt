@@ -232,7 +232,7 @@ Graph::~Graph()
 void Graph::<a href="ntqwidget.html#setStyle">setStyle</a>(const char* stext)
 {
     for ( Style s = Pie; styleName[s]; s = Style(s+1) ) {
-        if ( <a href="ntqcstring.html#qstricmp">qstricmp</a>(stext,styleName[s])==0 ) {
+        if ( <a href="ntqcstring.html#qstricmp">tqstricmp</a>(stext,styleName[s])==0 ) {
             <a href="ntqwidget.html#setStyle">setStyle</a>(s);
             return;
         }

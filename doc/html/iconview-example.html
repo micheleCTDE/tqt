@@ -67,18 +67,18 @@ public:
 
 public slots:
     void dropped( <a href="qdropevent.html">TQDropEvent</a> *mime ) {
-        <a href="ntqapplication.html#qDebug">qDebug</a>( "Dropped Mimesource %p into the view %p", mime, view );
-        <a href="ntqapplication.html#qDebug">qDebug</a>( "  Formats:" );
+        <a href="ntqapplication.html#qDebug">tqDebug</a>( "Dropped Mimesource %p into the view %p", mime, view );
+        <a href="ntqapplication.html#qDebug">tqDebug</a>( "  Formats:" );
         int i = 0;
 <a name="x1454"></a>        const char *str = mime-&gt;<a href="qdropevent.html#format">format</a>( i );
-        <a href="ntqapplication.html#qDebug">qDebug</a>( "    %s", str );
+        <a href="ntqapplication.html#qDebug">tqDebug</a>( "    %s", str );
         while ( str ) {
-            <a href="ntqapplication.html#qDebug">qDebug</a>( "    %s", str );
+            <a href="ntqapplication.html#qDebug">tqDebug</a>( "    %s", str );
             str = mime-&gt;<a href="qdropevent.html#format">format</a>( ++i );
         }
     };
     void moved() {
-        <a href="ntqapplication.html#qDebug">qDebug</a>( "All selected items were moved to another widget" );
+        <a href="ntqapplication.html#qDebug">tqDebug</a>( "All selected items were moved to another widget" );
     }
 
 protected:

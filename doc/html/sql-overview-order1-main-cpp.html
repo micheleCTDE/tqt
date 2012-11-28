@@ -57,7 +57,7 @@ int main( int argc, char *argv[] )
         <a href="ntqsqlindex.html">TQSqlIndex</a> order = cur.<a href="ntqsqlcursor.html#index">index</a>( fields );
         cur.<a href="ntqsqlcursor.html#select">select</a>( order );
         while ( cur.<a href="ntqsqlquery.html#next">next</a>() ) {
-            <a href="ntqapplication.html#qDebug">qDebug</a>( cur.<a href="ntqsqlquery.html#value">value</a>( "id" ).toString() + ": " +
+            <a href="ntqapplication.html#qDebug">tqDebug</a>( cur.<a href="ntqsqlquery.html#value">value</a>( "id" ).toString() + ": " +
                     cur.<a href="ntqsqlquery.html#value">value</a>( "surname" ).toString() + " " +
                     cur.<a href="ntqsqlquery.html#value">value</a>( "forename" ).toString() );
         }

@@ -176,7 +176,7 @@ static char *find_pattern( char *h, const char *n, ulong hlen )
 
         if ( nlen &gt; hlen )
             return 0;
-    } while ( <a href="ntqcstring.html#qstrncmp">qstrncmp</a>( h, n, nlen ) != 0 );
+    } while ( <a href="ntqcstring.html#qstrncmp">tqstrncmp</a>( h, n, nlen ) != 0 );
     return h + nlen;
 }
 

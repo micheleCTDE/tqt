@@ -65,7 +65,7 @@ If this function is called with <em>on</em> set to TRUE, and <a href="#rewindabl
 is TRUE, then the data source must take measures to allow the <a href="#rewind">rewind</a>()
 function to subsequently operate as described.  If rewindable() is FALSE,
 the function should call <a href="#enableRewind">TQDataSource::enableRewind</a>(), which aborts with
-a <a href="ntqapplication.html#qFatal">qFatal</a>() error.
+a <a href="ntqapplication.html#qFatal">tqFatal</a>() error.
 <p> For example, a network connection may choose to use a disk cache
 of input only if rewinding is enabled before the first buffer-full of
 data is discarded, returning FALSE in rewindable() if that first buffer
