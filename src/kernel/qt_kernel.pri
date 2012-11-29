@@ -23,6 +23,7 @@ kernel {
 		  $$KERNEL_H/ntqevent.h \
 		  $$KERNEL_H/ntqeventloop.h \
 		  $$KERNEL_P/qeventloop_p.h \
+		  $$KERNEL_P/qeventloop_glib_p.h \
 		  $$KERNEL_H/ntqfocusdata.h \
 		  $$KERNEL_H/ntqfont.h \
 		  $$KERNEL_P/qfontdata_p.h \

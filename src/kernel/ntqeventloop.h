@@ -44,9 +44,12 @@
 #include "ntqsocketnotifier.h"
 #endif // QT_H
 
+#ifdef Q_QDOC
+#else // Q_QDOC
 #if defined(QT_USE_GLIBMAINLOOP)
 #include <glib.h>
 #endif // QT_USE_GLIBMAINLOOP
+#endif // Q_QDOC
 
 class TQEventLoopPrivate;
 class TQSocketNotifier;
@@ -99,7 +102,9 @@ public:
 
     virtual void wakeUp();
 
-#if defined(QT_USE_GLIBMAINLOOP)	
+#ifdef Q_QDOC
+#else // Q_QDOC
+#if defined(QT_USE_GLIBMAINLOOP)
 	
     // glib main loop support
 
@@ -114,7 +119,10 @@ public:
     // end glib main loop support
 	
 #endif //QT_USE_GLIBMAINLOOP
-	
+#endif // Q_QDOC
+
+    void setSingleToolkitEventHandling(bool enabled);
+
 signals:
     void awake();
     void aboutToBlock();
