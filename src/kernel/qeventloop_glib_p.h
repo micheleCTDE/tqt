@@ -95,6 +95,7 @@ public:
         quitnow = FALSE;
         exitloop = FALSE;
         shortcut = FALSE;
+        singletoolkit = TRUE;
     }
 
     int looplevel;
@@ -124,6 +125,7 @@ public:
 	// My GSource
 	
 	GSource * gSource;
+	bool singletoolkit;
 
 };
 

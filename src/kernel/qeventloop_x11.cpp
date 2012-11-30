@@ -415,3 +415,7 @@ void TQEventLoop::appClosingDown()
 {
     d->xfd = -1;
 }
+
+void TQEventLoop::setSingleToolkitEventHandling(bool enabled) {
+    // Do nothing
+}
