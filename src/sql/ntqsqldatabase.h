@@ -66,6 +66,9 @@ class TQSqlDatabasePrivate;
 class TQM_EXPORT_SQL TQSqlDriverCreatorBase
 {
 public:
+    TQSqlDriverCreatorBase();
+    virtual ~TQSqlDriverCreatorBase();
+public:
     virtual TQSqlDriver* createObject() = 0;
 };
 

@@ -265,6 +265,7 @@ class TQListViewToolTip : public TQToolTip
 {
 public:
     TQListViewToolTip( TQWidget *parent, TQListView *lv );
+    virtual ~TQListViewToolTip();
 
     void maybeTip( const TQPoint &pos );
 
@@ -275,6 +276,10 @@ private:
 
 TQListViewToolTip::TQListViewToolTip( TQWidget *parent, TQListView *lv )
     : TQToolTip( parent ), view( lv )
+{
+}
+
+TQListViewToolTip::~TQListViewToolTip()
 {
 }
 
