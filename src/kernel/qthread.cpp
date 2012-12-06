@@ -41,6 +41,7 @@
 #include "qplatformdefs.h"
 
 #include "ntqthread.h"
+#include "ntqeventloop.h"
 #include <private/qthreadinstance_p.h>
 
 #ifndef QT_H
@@ -237,5 +238,21 @@ void TQThread::postEvent( TQObject * receiver, TQEvent * event )
     TQApplication::postEvent( receiver, event );
 }
 #endif
+
+TQEventLoopThread::TQEventLoopThread() : TQThread()
+{
+    //
+}
+
+TQEventLoopThread::~TQEventLoopThread()
+{
+    //
+}
+
+void TQEventLoopThread::run()
+{
+    TQEventLoop* eventLoop = TQApplication::eventLoop();
+    if (eventLoop) eventLoop->exec();
+}
 
 #endif // QT_THREAD_SUPPORT

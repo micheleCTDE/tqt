@@ -6019,6 +6019,7 @@ void generateClass()		      // generate C++ source code for a class
 		    offset++;
 		}
 	    }
+	    fprintf( out, "    o[%d].isLastObject = true;\n", f->args->count() + 0 );
 	    fprintf( out, "    activate_signal( clist, o );\n" );
 
 	    // get return values from inOut parameters

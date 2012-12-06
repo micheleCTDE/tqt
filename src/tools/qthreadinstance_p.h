@@ -62,8 +62,12 @@
 #include <pthread.h>
 #endif
 
+class TQThread;
+class TQEventLoop;
+
 class TQThreadInstance {
 public:
+    static void setCurrentThread(TQThread *thread);
     static TQThreadInstance *current();
 
     void init(unsigned int stackSize);
@@ -95,6 +99,8 @@ public:
     static unsigned int __stdcall start( void * );
     static void finish( TQThreadInstance * );
 #endif // Q_OS_WIN32
+
+    TQEventLoop* eventLoop;
 };
 
 #endif // QT_THREAD_SUPPORT

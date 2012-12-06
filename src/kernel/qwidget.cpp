@@ -56,6 +56,9 @@
 #include "ntqstyle.h"
 #include "ntqmetaobject.h"
 #include "ntqguardedptr.h"
+#if defined(QT_THREAD_SUPPORT)
+#include "ntqthread.h"
+#endif
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"
 #endif
@@ -884,6 +887,12 @@ TQWidget::TQWidget( TQWidget *parent, const char *name, WFlags f, NFlags n )
     if ( tqApp->type() == TQApplication::Tty ) {
 	tqWarning( "TQWidget: Cannot create a TQWidget when no GUI "
 		  "is being used" );
+    }
+#endif
+
+#if defined(QT_THREAD_SUPPORT) && defined(QT_CHECK_STATE)
+    if (TQThread::currentThreadObject() != TQApplication::guiThread()) {
+	tqFatal( "TQWidget: Cannot create a TQWidget outside of the main GUI thread" );
     }
 #endif
 
