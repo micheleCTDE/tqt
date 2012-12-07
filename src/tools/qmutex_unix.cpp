@@ -85,6 +85,7 @@ public:
     bool locked();
     bool trylock();
     int type() const;
+    int level();
 
     bool recursive;
 };
@@ -101,6 +102,7 @@ public:
     bool locked();
     bool trylock();
     int type() const;
+    int level();
 
     int count;
     unsigned long owner;
@@ -194,6 +196,11 @@ bool TQRealMutexPrivate::trylock()
 int TQRealMutexPrivate::type() const
 {
     return recursive ? Q_MUTEX_RECURSIVE : Q_MUTEX_NORMAL;
+}
+
+int TQRealMutexPrivate::level()
+{
+    return locked();
 }
 
 
@@ -327,6 +334,11 @@ bool TQRecursiveMutexPrivate::trylock()
 int TQRecursiveMutexPrivate::type() const
 {
     return Q_MUTEX_RECURSIVE;
+}
+
+int TQRecursiveMutexPrivate::level()
+{
+    return count;
 }
 
 #endif // !Q_RECURSIVE_MUTEX_TYPE
@@ -508,6 +520,22 @@ bool TQMutex::locked()
 bool TQMutex::tryLock()
 {
     return d->trylock();
+}
+
+/*!
+    Returns the current lock level of the mutex.
+    0 means the mutex is unlocked
+    This method should only be called when the mutex has already been locked
+    by lock(), otherwise the lock level could change before the next line
+    of code is executed.
+
+    WARNING: Non-recursive mutexes will never exceed a lock level of 1!
+
+    \sa lock(), unlock(), locked()
+*/
+int TQMutex::level()
+{
+    return d->level();
 }
 
 /*!
