@@ -2767,7 +2767,10 @@ bool TQApplication::internalNotify( TQObject *receiver, TQEvent * e)
 
     if (!handled) {
 #if defined(QT_THREAD_SUPPORT)
-	bool locked = TQApplication::tqt_mutex->locked();
+	bool locked = false;
+	if (TQApplication::tqt_mutex) {
+	    locked = TQApplication::tqt_mutex->locked();
+	}
 	if (locked) {
 	    TQApplication::tqt_mutex->unlock();
 	}
@@ -2775,7 +2778,9 @@ bool TQApplication::internalNotify( TQObject *receiver, TQEvent * e)
 	consumed = receiver->event( e );
 #if defined(QT_THREAD_SUPPORT)
 	if (locked) {
-	    TQApplication::tqt_mutex->lock();
+	    if (TQApplication::tqt_mutex) {
+		TQApplication::tqt_mutex->lock();
+	    }
 	}
 #endif
     }
