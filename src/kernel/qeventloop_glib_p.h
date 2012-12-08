@@ -84,49 +84,49 @@ struct TQSockNotGPollFD
 class TQEventLoopPrivate
 {
 public:
-    TQEventLoopPrivate()
-    {
-	reset();
-    }
+	TQEventLoopPrivate()
+	{
+		reset();
+	}
 
-    void reset() {
-        looplevel = 0;
-        quitcode = 0;
-        quitnow = FALSE;
-        exitloop = FALSE;
-        shortcut = FALSE;
-        singletoolkit = TRUE;
-    }
-
-    int looplevel;
-    int quitcode;
-    unsigned int quitnow  : 1;
-    unsigned int exitloop : 1;
-    unsigned int shortcut : 1;
+	void reset() {
+		looplevel = 0;
+		quitcode = 0;
+		quitnow = FALSE;
+		exitloop = FALSE;
+		shortcut = FALSE;
+		singletoolkit = TRUE;
+	}
+	
+	int looplevel;
+	int quitcode;
+	unsigned int quitnow  : 1;
+	unsigned int exitloop : 1;
+	unsigned int shortcut : 1;
 
 #if defined(Q_WS_X11)
-    int xfd;
+	int xfd;
 	
 	GPollFD x_gPollFD; 
 	
 #endif // Q_WS_X11
 
-    int thread_pipe[2];
-
+	int thread_pipe[2];
 	GPollFD threadPipe_gPollFD;
-	
-    TQPtrList<TQSockNotGPollFD> sn_list;
-    // pending socket notifiers list
-    TQPtrList<TQSockNotGPollFD> sn_pending_list;
-	
+	TQPtrList<TQSockNotGPollFD> sn_list;
+
+	// pending socket notifiers list
+	TQPtrList<TQSockNotGPollFD> sn_pending_list;
+
 	// store flags for one iteration
 	uint pev_flags;  	
-	
+
 	// My GSource
-	
 	GSource * gSource;
 	bool singletoolkit;
 
+	// main context
+	GMainContext *ctx;
 };
 
 #endif // TQEVENTLOOP_GLIB_P_H
