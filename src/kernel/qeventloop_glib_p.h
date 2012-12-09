@@ -86,6 +86,10 @@ class TQEventLoopPrivate
 public:
 	TQEventLoopPrivate()
 	{
+#if defined(Q_WS_X11)
+		xfd = -1;
+		x_gPollFD.fd = -1;
+#endif // Q_WS_X11
 		reset();
 	}
 
@@ -106,9 +110,7 @@ public:
 
 #if defined(Q_WS_X11)
 	int xfd;
-	
-	GPollFD x_gPollFD; 
-	
+	GPollFD x_gPollFD;
 #endif // Q_WS_X11
 
 	int thread_pipe[2];
@@ -119,7 +121,7 @@ public:
 	TQPtrList<TQSockNotGPollFD> sn_pending_list;
 
 	// store flags for one iteration
-	uint pev_flags;  	
+	uint pev_flags;
 
 	// My GSource
 	GSource * gSource;
