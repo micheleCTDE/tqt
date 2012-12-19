@@ -381,6 +381,7 @@ class TQIconViewToolTip : public TQToolTip
 {
 public:
     TQIconViewToolTip( TQWidget *parent, TQIconView *iv );
+    virtual ~TQIconViewToolTip();
 
     void maybeTip( const TQPoint &pos );
 
@@ -390,6 +391,10 @@ private:
 
 TQIconViewToolTip::TQIconViewToolTip( TQWidget *parent, TQIconView *iv )
     : TQToolTip( parent ), view( iv )
+{
+}
+
+TQIconViewToolTip::~TQIconViewToolTip()
 {
 }
 

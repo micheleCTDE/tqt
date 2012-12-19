@@ -84,6 +84,9 @@
 
 class Q_EXPORT_CODECS_JP TQJpUnicodeConv {
 public:
+    virtual ~TQJpUnicodeConv() {}
+
+public:
     enum Rules {
 	// "ASCII" is ANSI X.3.4-1986, a.k.a. US-ASCII here.
 	Default			= 0x0000,

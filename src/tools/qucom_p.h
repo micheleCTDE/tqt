@@ -127,7 +127,7 @@ extern Q_EXPORT TQUType_Null static_QUType_Null;
 struct Q_EXPORT TQUObject
 {
 public: // scary MSVC bug makes this necessary
-    TQUObject() : type( &static_QUType_Null ) {}
+    TQUObject() : type( &static_QUType_Null ), isLastObject(false) {}
     ~TQUObject() { type->clear( this ); }
 
     TQUType *type;
@@ -184,6 +184,8 @@ public: // scary MSVC bug makes this necessary
 
     } payload;
 
+    TQUObject* deepCopy(TQUObject*);
+    bool isLastObject;
 };
 
 

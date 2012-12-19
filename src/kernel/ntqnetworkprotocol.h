@@ -64,6 +64,10 @@ template <class T> class TQValueList;
 class Q_EXPORT TQNetworkProtocolFactoryBase
 {
 public:
+   TQNetworkProtocolFactoryBase();
+   virtual ~TQNetworkProtocolFactoryBase();
+
+public:
    virtual TQNetworkProtocol *createObject() = 0;
 
 };

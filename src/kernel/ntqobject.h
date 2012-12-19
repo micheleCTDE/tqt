@@ -63,6 +63,10 @@ class TQObjectUserData;
 #endif
 struct TQUObject;
 
+#ifdef QT_THREAD_SUPPORT
+class TQThread;
+#endif
+
 class Q_EXPORT TQObject: public TQt
 {
     TQ_OBJECT
@@ -216,6 +220,18 @@ private:	// Disabled copy constructor and operator=
 #if defined(TQ_DISABLE_COPY)
     TQObject( const TQObject & );
     TQObject &operator=( const TQObject & );
+#endif
+
+public:
+#ifdef QT_THREAD_SUPPORT
+    TQThread* contextThreadObject() const;
+    void moveToThread(TQThread *targetThread);
+#endif
+
+private:
+#ifdef QT_THREAD_SUPPORT
+    void moveToThread_helper(TQThread *targetThread);
+    void setThreadObject_helper(TQThread *targetThread);
 #endif
 };
 
