@@ -3472,13 +3472,26 @@ int TQApplication::x11ProcessEvent( XEvent* event )
 	// update the size for desktop widget
 	int scr = XRRRootToScreen( appDpy, event->xany.window );
 	TQWidget *w = desktop()->screen( scr );
-	TQSize oldSize( w->size() );
-	w->crect.setWidth( DisplayWidth( appDpy, scr ) );
-        w->crect.setHeight( DisplayHeight( appDpy, scr ) );
-	if ( w->size() != oldSize ) {
-	    TQResizeEvent e( w->size(), oldSize );
-	    TQApplication::sendEvent( w, &e );
-	    emit desktop()->resized( scr );
+
+	if (w) {
+	    int widgetScr = -1;
+	    // make sure the specified widget is on the same screen that received the XRandR event
+	    XWindowAttributes widgetAttr;
+	    XGetWindowAttributes(appDpy, w->winId(), &widgetAttr);
+	    if (widgetAttr.screen) {
+		widgetScr = XScreenNumberOfScreen(widgetAttr.screen);
+	    }
+
+	    if ((widgetScr < 0) || (widgetScr == scr)) {
+		TQSize oldSize( w->size() );
+		w->crect.setWidth( DisplayWidth( appDpy, scr ) );
+		w->crect.setHeight( DisplayHeight( appDpy, scr ) );
+		if ( w->size() != oldSize ) {
+		TQResizeEvent e( w->size(), oldSize );
+		TQApplication::sendEvent( w, &e );
+		    emit desktop()->resized( scr );
+		}
+	    }
 	}
     }
 #endif // QT_NO_XRANDR
