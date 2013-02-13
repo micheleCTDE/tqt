@@ -100,6 +100,8 @@ public:
 		exitloop = FALSE;
 		shortcut = FALSE;
 		singletoolkit = TRUE;
+		ctx = 0;
+		ctx_is_default = false;
 	}
 	
 	int looplevel;
@@ -129,6 +131,7 @@ public:
 
 	// main context
 	GMainContext *ctx;
+	bool ctx_is_default;
 };
 
 #endif // TQEVENTLOOP_GLIB_P_H
