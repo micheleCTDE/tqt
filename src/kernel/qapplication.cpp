@@ -545,7 +545,7 @@ public:
         TQThreadInstance::setCurrentThread(this);
 
         // thread should be running and not finished for the lifetime
-        // of the application (even if QCoreApplication goes away)
+        // of the application (even if TQCoreApplication goes away)
         d->running = true;
         d->finished = false;
         d->eventLoop = NULL;
