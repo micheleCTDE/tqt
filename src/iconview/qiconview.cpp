@@ -5800,11 +5800,11 @@ bool TQIconView::eventFilter( TQObject * o, TQEvent * e )
 		if ( d->dragging ) {
 		    if ( !d->rubber )
 			drawDragShapes( d->oldDragPos );
-		}
-		bufferedPaintEvent( (TQPaintEvent*)e );
-		if ( d->dragging ) {
+		    viewportPaintEvent( (TQPaintEvent*)e );
 		    if ( !d->rubber )
 			drawDragShapes( d->oldDragPos );
+		} else {
+		    bufferedPaintEvent( (TQPaintEvent*)e );
 		}
 	    }
 	    return TRUE;
