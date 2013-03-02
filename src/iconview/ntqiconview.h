@@ -452,6 +452,7 @@ protected:
     void contentsDropEvent( TQDropEvent *e );
 #endif
 
+    void bufferedPaintEvent( TQPaintEvent* );
     void resizeEvent( TQResizeEvent* e );
     void keyPressEvent( TQKeyEvent *e );
     void focusInEvent( TQFocusEvent *e );
