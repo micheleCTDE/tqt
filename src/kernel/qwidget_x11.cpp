@@ -2223,7 +2223,7 @@ void TQWidget::setMinimumSize( int minw, int minh )
 {
 #if defined(QT_CHECK_RANGE)
     if ( minw < 0 || minh < 0 )
-	tqWarning("TQWidget::setMinimumSize: The smallest allowed size is (0,0)");
+	tqWarning("TQWidget::setMinimumSize: minw=%d, minh=%d. The smallest allowed size is (0,0)", minw, minh);
 #endif
     createExtra();
     if ( extra->minw == minw && extra->minh == minh )
