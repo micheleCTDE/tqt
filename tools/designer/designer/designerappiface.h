@@ -47,6 +47,7 @@ class DesignerInterfaceImpl : public DesignerInterface
 {
 public:
     DesignerInterfaceImpl( MainWindow *mw );
+    virtual ~DesignerInterfaceImpl();
 
     DesignerProject *currentProject() const;
     DesignerFormWindow *currentForm() const;

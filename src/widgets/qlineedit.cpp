@@ -63,6 +63,9 @@
 #include "../kernel/qinternal_p.h"
 #include "private/qtextlayout_p.h"
 #include "ntqvaluevector.h"
+#if defined(Q_OS_LINUX)
+#include <sys/mman.h>
+#endif
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"
 #endif
@@ -72,6 +75,11 @@
 #define ACCEL_KEY(k) "\t" + TQString(TQKeySequence( TQt::CTRL | TQt::Key_ ## k ))
 #else
 #define ACCEL_KEY(k) "\t" + TQString("Ctrl+" #k)
+#endif
+
+#if defined(Q_OS_LINUX)
+#define LINUX_MEMLOCK_LIMIT_BYTES 16384
+#define LINUX_MEMLOCK_LIMIT_CHARACTERS LINUX_MEMLOCK_LIMIT_BYTES/sizeof(TQChar)
 #endif
 
 #define innerMargin 1
@@ -451,6 +459,10 @@ TQLineEdit::TQLineEdit( const TQString& contents, const TQString &inputMask, TQW
 
 TQLineEdit::~TQLineEdit()
 {
+    if ((d->echoMode == NoEcho) || (d->echoMode == Password) || (d->echoMode == PasswordThreeStars)) {
+	d->text.fill(TQChar(0));
+	munlock(d->text.d->unicode, LINUX_MEMLOCK_LIMIT_BYTES);
+    }
     delete [] d->maskData;
     delete d;
 }
@@ -500,11 +512,16 @@ void TQLineEdit::setText( const TQString& text)
 
 TQString TQLineEdit::displayText() const
 {
-    if ( d->echoMode == NoEcho )
+    if ( d->echoMode == NoEcho ) {
 	return TQString::fromLatin1("");
+    }
     TQString res = d->text;
-    if ( d->echoMode == Password )
+    if ( d->echoMode == Password ) {
 	res.fill( passwordChar() );
+    }
+    else if ( d->echoMode == PasswordThreeStars ) {
+	res.fill( passwordChar(), res.length()*3 );
+    }
     return ( res.isNull() ? TQString::fromLatin1("") : res );
 }
 
@@ -598,11 +615,26 @@ TQLineEdit::EchoMode TQLineEdit::echoMode() const
 
 void TQLineEdit::setEchoMode( EchoMode mode )
 {
-    if (mode == (EchoMode)d->echoMode)
+    if (mode == (EchoMode)d->echoMode) {
 	return;
+    }
+#if defined(Q_OS_LINUX)
+    if (((mode == NoEcho) || (mode == Password) || (mode == PasswordThreeStars)) && ((EchoMode)d->echoMode == Normal)) {
+    	if ((uint)d->maxLength > (LINUX_MEMLOCK_LIMIT_CHARACTERS-1)) {
+	    d->maxLength = LINUX_MEMLOCK_LIMIT_CHARACTERS-1;
+    	}
+        d->text.reserve(LINUX_MEMLOCK_LIMIT_CHARACTERS);
+        mlock(d->text.d->unicode, LINUX_MEMLOCK_LIMIT_BYTES);
+        d->text.setSecurityUnPaged(true);
+    }
+    else {
+        d->text.setSecurityUnPaged(false);
+        munlock(d->text.d->unicode, LINUX_MEMLOCK_LIMIT_BYTES);
+    }
+#endif
     d->echoMode = mode;
     d->updateTextLayout();
-    setInputMethodEnabled( mode == Normal );
+    setInputMethodEnabled( ( mode == Normal ) || ( mode == Password) );
     update();
 }
 
@@ -1688,12 +1720,12 @@ void TQLineEdit::keyPressEvent( TQKeyEvent * e )
 	case Key_Right:
 	case Key_Left:
 	    if ( d->isRightToLeft() == (e->key() == Key_Right) ) {
-	        if ( echoMode() == Normal )
+	        if (( echoMode() == Normal ) || ( echoMode() == Password ))
 		    cursorWordBackward( e->state() & ShiftButton );
 		else
 		    home( e->state() & ShiftButton );
 	    } else {
-		if ( echoMode() == Normal )
+		if (( echoMode() == Normal ) || ( echoMode() == Password ))
 		    cursorWordForward( e->state() & ShiftButton );
 		else
 		    end( e->state() & ShiftButton );
@@ -2069,7 +2101,7 @@ void TQLineEdit::drawContents( TQPainter *p )
     // Asian users regard IM selection text as cursor on candidate
     // selection phase of input method, so ordinary cursor should be
     // invisible if IM selection text exists.
-    if ( d->cursorVisible && !supressCursor && !d->hasIMSelection() ) {
+    if ( d->cursorVisible && !supressCursor && !d->hasIMSelection() && (d->echoMode != PasswordThreeStars) ) {
 	TQPoint from( topLeft.x() + cix, lineRect.top() );
 	TQPoint to = from + TQPoint( 0, lineRect.height() );
 	p->drawLine( from, to );

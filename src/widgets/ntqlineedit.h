@@ -94,7 +94,7 @@ public:
 
     bool frame() const;
 
-    enum EchoMode { Normal, NoEcho, Password };
+    enum EchoMode { Normal, NoEcho, Password, PasswordThreeStars };
     EchoMode echoMode() const;
 
     bool isReadOnly() const;
