@@ -1652,7 +1652,7 @@ void tqt_init_internal( int *argcptr, char **argv,
     }
 #endif
 
-    if ( display ) {
+    if ( display && ((!argcptr) || (!argv)) ) {
 	// TQt part of other application
 
 	appForeignDpy = TRUE;
@@ -2463,6 +2463,11 @@ void tqt_init( int *argcptr, char **argv, TQApplication::Type )
 void tqt_init( Display *display, TQt::HANDLE visual, TQt::HANDLE colormap )
 {
     tqt_init_internal( 0, 0, display, visual, colormap );
+}
+
+void tqt_init( int *argcptr, char **argv, Display *display, TQt::HANDLE visual, TQt::HANDLE colormap )
+{
+    tqt_init_internal( argcptr, argv, display, visual, colormap );
 }
 
 

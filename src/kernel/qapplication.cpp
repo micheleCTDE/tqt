@@ -321,6 +321,7 @@ void tqt_init( int *, char **, TQApplication::Type );
 void tqt_cleanup();
 #if defined(Q_WS_X11)
 void tqt_init( Display* dpy, TQt::HANDLE, TQt::HANDLE );
+void tqt_init( int *, char **, Display* dpy, TQt::HANDLE, TQt::HANDLE );
 #endif
 Q_EXPORT bool tqt_tryModalHelper( TQWidget *widget, TQWidget **rettop );
 
@@ -962,7 +963,7 @@ TQApplication::TQApplication(Display *dpy, int argc, char **argv,
 
 	tqt_init( &argc, argv, GuiClient );
     } else {
-	tqt_init(dpy, visual, colormap);
+	tqt_init( &argc, argv, dpy, visual, colormap );
     }
 
     process_cmdline( &argc, argv );
