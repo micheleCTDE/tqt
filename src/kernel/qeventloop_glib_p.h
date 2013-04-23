@@ -75,8 +75,8 @@ class TQSocketNotifier;
 
 struct TQSockNotGPollFD
 {
-    TQSocketNotifier *obj;
-    GPollFD gPollFD; 
+	TQSocketNotifier *obj;
+	GPollFD gPollFD; 
 	gushort events;  // save events
 	bool pending;
 };
@@ -84,25 +84,10 @@ struct TQSockNotGPollFD
 class TQEventLoopPrivate
 {
 public:
-	TQEventLoopPrivate()
-	{
-#if defined(Q_WS_X11)
-		xfd = -1;
-		x_gPollFD.fd = -1;
-#endif // Q_WS_X11
-		singletoolkit = TRUE;
-		ctx = 0;
-		ctx_is_default = false;
-		reset();
-	}
+	TQEventLoopPrivate();
+	~TQEventLoopPrivate();
 
-	void reset() {
-		looplevel = 0;
-		quitcode = 0;
-		quitnow = FALSE;
-		exitloop = FALSE;
-		shortcut = FALSE;
-	}
+	void reset();
 
 	int looplevel;
 	int quitcode;

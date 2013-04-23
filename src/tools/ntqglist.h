@@ -59,6 +59,8 @@ private:
     TQLNode( TQPtrCollection::Item d ) { data = d; }
 };
 
+class TQMutex;
+class TQGListPrivate;
 class TQGListIteratorList; // internal helper class
 
 class Q_EXPORT TQGList : public TQPtrCollection	// doubly linked generic list
@@ -147,6 +149,12 @@ private:
 
     TQLNode *locate( uint );			// get node at i'th pos
     TQLNode *unlink();				// unlink node
+
+#if defined(QT_THREAD_SUPPORT)
+//     TQMutex* mutex;
+#endif
+
+//     TQGListPrivate* d;
 };
 
 
