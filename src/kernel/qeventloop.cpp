@@ -223,8 +223,9 @@ int TQEventLoop::enterLoop()
     d->shortcut = FALSE;
 
     d->looplevel++;
-    while ( ! d->exitloop )
+    while ( ! d->exitloop ) {
 	processEvents( AllEvents | WaitForMore );
+    }
     d->looplevel--;
 
     // restore the exitloop state, but if quitnow is TRUE, we need to keep

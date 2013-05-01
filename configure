@@ -734,9 +734,6 @@ while [ "$#" -gt 0 ]; do
     glibmainloop)
 	if [ "$VAL" = "yes" ] || [ "$VAL" = "no" ]; then
 	    CFG_GLIBMAINLOOP="$VAL"
-	    if [ "$VAL" = "yes" ]; then
-		echo "WARNING: glib main loop support is ***incomplete*** and will cause problems with threaded applications and/or those using non-standard event loops!"
-	    fi
 	else
 	    UNKNOWN_OPT=yes
 	fi
@@ -2644,13 +2641,11 @@ if [ "$CFG_GLIBMAINLOOP" = "no" ]; then
 elif [ "$CFG_GLIBMAINLOOP" = "yes" ]; then
     QMAKE_CONFIG="$QMAKE_CONFIG glibmainloop"
 
-    GLIB_CFLAGS="`pkg-config --cflags glib-2.0`"
+    GLIB_CFLAGS="`pkg-config --cflags glib-2.0` `pkg-config --cflags gthread-2.0`"
     QMAKE_VARS="$QMAKE_VARS \"QMAKE_CFLAGS_GLIB=$GLIB_CFLAGS\""
 
-    GLIB_LINKFLAG="`pkg-config --libs glib-2.0`"
+    GLIB_LINKFLAG="`pkg-config --libs glib-2.0` `pkg-config --libs gthread-2.0`"
     QMAKE_VARS="$QMAKE_VARS \"QMAKE_LIBS_GLIB=$GLIB_LINKFLAG\""
-    
-
 fi
 if [ "$CFG_GIF" = "no" ]; then
     QMAKE_CONFIG="$QMAKE_CONFIG no-gif"
