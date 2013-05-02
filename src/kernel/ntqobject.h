@@ -226,6 +226,7 @@ public:
 #ifdef QT_THREAD_SUPPORT
     TQThread* contextThreadObject() const;
     void moveToThread(TQThread *targetThread);
+    void disableThreadPostedEvents(bool disable);
 #endif
 
 private:
