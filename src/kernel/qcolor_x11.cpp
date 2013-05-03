@@ -407,8 +407,14 @@ uint TQColor::alloc( int screen )
 	b = sd->blue_shift  > 0 ? b << sd->blue_shift  : b >> -sd->blue_shift;
 	pix = (b & sd->blue_mask) | (g & sd->green_mask) | (r & sd->red_mask)
 	      | ~(sd->blue_mask | sd->green_mask | sd->red_mask);
-	if ( screen == TQPaintDevice::x11AppScreen() )
+	if (TQPaintDevice::x11AppDepth(screen) == 32) {
+	    int a = tqAlpha(d.argb);
+	    pix = pix & 0x00ffffff;
+	    pix = pix | (a << 24);
+	}
+	if ( screen == TQPaintDevice::x11AppScreen() ) {
 	    d.d32.pix = pix;
+	}
 	return pix;
     }
     TQColorData *c = sd->colorDict->find( (long)(d.argb) );
