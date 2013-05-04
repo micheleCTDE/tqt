@@ -310,7 +310,7 @@ typedef mng_uint32      mng_uint32arr2[2];
 #define MNG_NULL  0
 
 #define MNG_SUSPENDBUFFERSIZE  32768
-#define MNG_SUSPENDRETQUESTSIZE  1024
+#define MNG_SUSPENDREQUESTSIZE  1024
 
 /* ************************************************************************** */
 

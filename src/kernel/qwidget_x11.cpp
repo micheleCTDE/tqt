@@ -684,7 +684,7 @@ void TQWidget::create( WId window, bool initializeWindow, bool destroyOldWindow)
 	protocols[n++] = tqt_wm_take_focus;	// support take focus window protocol
 	protocols[n++] = qt_net_wm_ping;	// support _NET_WM_PING protocol
 #ifndef QT_NO_XSYNC
-	protocols[n++] = qt_net_wm_sync_request;// support the _NET_WM_SYNC_RETQUEST protocol
+	protocols[n++] = qt_net_wm_sync_request;// support the _NET_WM_SYNC_REQUEST protocol
 #endif
 	if ( testWFlags( WStyle_ContextHelp ) )
 	    protocols[n++] = qt_net_wm_context_help;
@@ -2698,7 +2698,7 @@ void TQWidget::incrementSyncCounter()
     }
 }
 
-// handle _NET_WM_SYNC_RETQUEST
+// handle _NET_WM_SYNC_REQUEST
 void TQWidget::handleSyncRequest( void* ev )
 {
     XEvent* xev = (XEvent*)ev;

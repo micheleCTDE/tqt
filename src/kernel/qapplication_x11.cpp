@@ -2064,8 +2064,8 @@ void tqt_init_internal( int *argcptr, char **argv,
         qt_x11_intern_atom( "_SGI_DESKS_MANAGER", &qt_sgi_desks_manager );
 
 #ifndef QT_NO_XSYNC
-	qt_x11_intern_atom( "_NET_WM_SYNC_RETQUEST_COUNTER", &qt_net_wm_sync_request_counter );
-	qt_x11_intern_atom( "_NET_WM_SYNC_RETQUEST", &qt_net_wm_sync_request );
+	qt_x11_intern_atom( "_NET_WM_SYNC_REQUEST_COUNTER", &qt_net_wm_sync_request_counter );
+	qt_x11_intern_atom( "_NET_WM_SYNC_REQUEST", &qt_net_wm_sync_request );
 #endif
 
 	qt_xdnd_setup();
@@ -5977,7 +5977,7 @@ bool TQETWidget::translateConfigEvent( const XEvent *event )
                 ++compressed_configs;
             }
 #ifndef QT_NO_XSYNC
-            // _NET_WM_SYNC_RETQUEST compression 
+            // _NET_WM_SYNC_REQUEST compression 
             Window wid = winId();
             while ( compressed_configs &&
                     XCheckIfEvent( x11Display(), &otherEvent,
