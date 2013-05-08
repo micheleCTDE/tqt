@@ -129,7 +129,7 @@ static void stopTokenizer()
 }
 
 /*
-  These two macros implement tquick-and-dirty hashing for telling
+  These two macros implement quick-and-dirty hashing for telling
   apart keywords fast.
 */
 #define HASH( ch, len ) ( (ch) | ((len) << 8) )

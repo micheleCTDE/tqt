@@ -261,7 +261,7 @@ The build key contains the following information:
    in use, both in their plugin and internally by the utility
    classes in Qt. The Qt library would require complex feature
    and dependency queries and verification when loading plugins.
-   Retquiring this would place an unnecessary burden on the developer, and
+   Requiring this would place an unnecessary burden on the developer, and
    increase the overhead of loading a plugin. To reduce both
    development time and application runtime costs, a simple string
    comparision of the build keys is used.

@@ -211,7 +211,7 @@ void <a name="f300"></a>Smtp::readyRead()
         *t &lt;&lt; message &lt;&lt; ".\r\n";
         state = Quit;
     } else if ( state == Quit &amp;&amp; responseLine[0] == '2' ) {
-        *t &lt;&lt; "TQUIT\r\n";
+        *t &lt;&lt; "QUIT\r\n";
         // here, we just close.
         state = Close;
         emit status( <a href="ntqobject.html#tr">tr</a>( "Message sent" ) );

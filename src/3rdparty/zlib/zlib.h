@@ -590,7 +590,7 @@ ZEXTERN int Q_ZEXPORT deflateParams OF((z_streamp strm,
      Dynamically update the compression level and compression strategy.  The
    interpretation of level and strategy is as in deflateInit2.  This can be
    used to switch between compression and straight copy of the input data, or
-   to switch to a different kind of input data retquiring a different
+   to switch to a different kind of input data requiring a different
    strategy. If the compression level is changed, the input available so far
    is compressed with the old level (and may be flushed); the new level will
    take effect only at the next call of deflate().

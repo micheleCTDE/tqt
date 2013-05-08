@@ -110,7 +110,7 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 	    TQColorGroup myCG = cg;
 	    TQBrush fill;
 
-	    // tquick trick to make sure toolbuttons drawn sunken
+	    // quick trick to make sure toolbuttons drawn sunken
 	    // when they are activated...
 	    if ( flags & Style_On )
 		flags |= Style_Sunken;

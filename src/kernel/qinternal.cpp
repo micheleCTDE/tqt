@@ -497,7 +497,7 @@ void TQSharedDoubleBuffer::flush()
 }
 
 /* \internal
-   Atquire ownership of the shared double buffer pixmap, subject to the
+   Acquire ownership of the shared double buffer pixmap, subject to the
    following conditions:
 
    \list 1
@@ -510,7 +510,7 @@ void TQSharedDoubleBuffer::flush()
    object becomes the owner of the shared double buffer pixmap.  The
    shared double buffer pixmap is resize if necessary, and this
    function returns a pointer to the pixmap.  Ownership must later be
-   relintquished by calling releasePixmap().
+   relinquished by calling releasePixmap().
 
    If none of the above conditions are met, this function returns
    zero.

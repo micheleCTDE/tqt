@@ -210,7 +210,7 @@ const
   PNG_CRC_ERROR_QUIT   = 1;  // error/quit          error/quit
   PNG_CRC_WARN_DISCARD = 2;  // (INVALID)           warn/discard data
   PNG_CRC_WARN_USE     = 3;  // warn/use data       warn/use data
-  PNG_CRC_QUIET_USE    = 4;  // tquiet/use data      tquiet/use data
+  PNG_CRC_QUIET_USE    = 4;  // quiet/use data      quiet/use data
   PNG_CRC_NO_CHANGE    = 5;  // use current value   use current value
 
 // Flags for png_set_filter() to say which filters to use.  The flags

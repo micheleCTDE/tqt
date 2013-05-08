@@ -1502,7 +1502,7 @@ int TQFtp::login( const TQString &user, const TQString &password )
 */
 int TQFtp::close()
 {
-    return addCommand( new TQFtpCommand( Close, TQStringList("TQUIT\r\n") ) );
+    return addCommand( new TQFtpCommand( Close, TQStringList("QUIT\r\n") ) );
 }
 
 /*!

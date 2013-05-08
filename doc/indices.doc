@@ -708,7 +708,7 @@ with three levels of detail:
 
 \list 1
     \i Tool Tips and Status Bar message - flyweight help, extremely brief,
-	entirely integrated in the user interface, retquiring little
+	entirely integrated in the user interface, requiring little
 	or no user interaction to invoke.
     \i What's This? - lightweight, but can be
 	a three-paragraph explanation.

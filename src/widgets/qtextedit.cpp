@@ -226,7 +226,7 @@ static bool block_set_alignment = FALSE;
 
     TQTextEdit is an advanced WYSIWYG viewer/editor supporting rich
     text formatting using HTML-style tags. It is optimized to handle
-    large documents and to respond tquickly to user input.
+    large documents and to respond quickly to user input.
 
     TQTextEdit has four modes of operation:
     \table

@@ -450,7 +450,7 @@ TQSqlIndex TQSQLiteDriver::primaryIndex(const TQString &tblname) const
 
     TQSqlQuery q = createQuery();
     q.setForwardOnly(TRUE);
-    // finrst find a UNITQUE INDEX
+    // finrst find a UNIQUE INDEX
     q.exec("PRAGMA index_list('" + tblname + "');");
     TQString indexname;
     while(q.next()) {

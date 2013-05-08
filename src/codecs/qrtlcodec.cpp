@@ -45,7 +45,7 @@
 
 // NOT REVISED
 
-static const uchar unkn = '?'; // BLACK STQUARE (94) would be better
+static const uchar unkn = '?'; // BLACK SQUARE (94) would be better
 
 static const ushort heb_to_unicode[128] = {
     0xFFFD, 0xFFFD, 0xFFFD, 0xFFFD, 0xFFFD, 0xFFFD, 0xFFFD, 0xFFFD,

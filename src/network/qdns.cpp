@@ -1476,7 +1476,7 @@ TQPtrList<TQDnsRR> * TQDnsDomain::cached( const TQDns * r )
 		d->rrs->next();
 	    }
 	}
-	// if we found a positive result, return tquickly
+	// if we found a positive result, return quickly
 	if ( answer && l->count() ) {
 #if defined(TQDNS_DEBUG)
 	    tqDebug( "found %d records for %s",

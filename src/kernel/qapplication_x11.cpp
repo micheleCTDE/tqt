@@ -829,7 +829,7 @@ static bool create_atoms_now = 0;
 
   If the application is being initialized, this function stores the
   adddress of the atom and tqt_init_internal will do the actual work
-  tquickly. If the application is running, the atom is created here.
+  quickly. If the application is running, the atom is created here.
 
   Neither argument may point to temporary variables.
  *****************************************************************************/
@@ -1129,7 +1129,7 @@ bool TQApplication::x11_apply_settings()
 
 #ifndef QT_NO_IM
     /*
-	The identifier name of an input method is actquired from the
+	The identifier name of an input method is acquired from the
 	configuration file as a default. If a environment variable
 	"QT_IM_SWITCHER" is not empty it will overwrite the
 	configuration file. The "imsw-multi" becomes the default if the entry

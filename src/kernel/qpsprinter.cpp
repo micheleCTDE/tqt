@@ -221,7 +221,7 @@ static const struct {
     { 0x0000, ".notdef" },
     { 0x0020, "space" },  // SPACE
     { 0x0021, "exclam" },  // EXCLAMATION MARK
-    { 0x0022, "quotedbl" },  // TQUOTATION MARK
+    { 0x0022, "quotedbl" },  // QUOTATION MARK
     { 0x0023, "numbersign" },  // NUMBER SIGN
     { 0x0024, "dollar" },  // DOLLAR SIGN
     { 0x0025, "percent" },  // PERCENT SIGN
@@ -248,9 +248,9 @@ static const struct {
     { 0x003A, "colon" },  // COLON
     { 0x003B, "semicolon" },  // SEMICOLON
     { 0x003C, "less" },  // LESS-THAN SIGN
-    { 0x003D, "equal" },  // ETQUALS SIGN
+    { 0x003D, "equal" },  // EQUALS SIGN
     { 0x003E, "greater" },  // GREATER-THAN SIGN
-    { 0x003F, "question" },  // TQUESTION MARK
+    { 0x003F, "question" },  // QUESTION MARK
     { 0x0040, "at" },  // COMMERCIAL AT
     { 0x0041, "A" },  // LATIN CAPITAL LETTER A
     { 0x0042, "B" },  // LATIN CAPITAL LETTER B
@@ -278,9 +278,9 @@ static const struct {
     { 0x0058, "X" },  // LATIN CAPITAL LETTER X
     { 0x0059, "Y" },  // LATIN CAPITAL LETTER Y
     { 0x005A, "Z" },  // LATIN CAPITAL LETTER Z
-    { 0x005B, "bracketleft" },  // LEFT STQUARE BRACKET
+    { 0x005B, "bracketleft" },  // LEFT SQUARE BRACKET
     { 0x005C, "backslash" },  // REVERSE SOLIDUS
-    { 0x005D, "bracketright" },  // RIGHT STQUARE BRACKET
+    { 0x005D, "bracketright" },  // RIGHT SQUARE BRACKET
     { 0x005E, "asciicircum" },  // CIRCUMFLEX ACCENT
     { 0x005F, "underscore" },  // LOW LINE
     { 0x0060, "grave" },  // GRAVE ACCENT
@@ -325,7 +325,7 @@ static const struct {
     { 0x00A8, "dieresis" },  // DIAERESIS
     { 0x00A9, "copyright" },  // COPYRIGHT SIGN
     { 0x00AA, "ordfeminine" },  // FEMININE ORDINAL INDICATOR
-    { 0x00AB, "guillemotleft" },  // LEFT-POINTING DOUBLE ANGLE TQUOTATION MARK
+    { 0x00AB, "guillemotleft" },  // LEFT-POINTING DOUBLE ANGLE QUOTATION MARK
     { 0x00AC, "logicalnot" },  // NOT SIGN
     { 0x00AD, "hyphen" },  // SOFT HYPHEN;Duplicate
     { 0x00AE, "registered" },  // REGISTERED SIGN
@@ -341,11 +341,11 @@ static const struct {
     { 0x00B8, "cedilla" },  // CEDILLA
     { 0x00B9, "onesuperior" },  // SUPERSCRIPT ONE
     { 0x00BA, "ordmasculine" },  // MASCULINE ORDINAL INDICATOR
-    { 0x00BB, "guillemotright" }, // RIGHT-POINTING DOUBLE ANGLE TQUOTATION MARK
-    { 0x00BC, "onequarter" },  // VULGAR FRACTION ONE TQUARTER
+    { 0x00BB, "guillemotright" }, // RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK
+    { 0x00BC, "onequarter" },  // VULGAR FRACTION ONE QUARTER
     { 0x00BD, "onehalf" },  // VULGAR FRACTION ONE HALF
-    { 0x00BE, "threequarters" },  // VULGAR FRACTION THREE TQUARTERS
-    { 0x00BF, "questiondown" },  // INVERTED TQUESTION MARK
+    { 0x00BE, "threequarters" },  // VULGAR FRACTION THREE QUARTERS
+    { 0x00BF, "questiondown" },  // INVERTED QUESTION MARK
     { 0x00C0, "Agrave" },  // LATIN CAPITAL LETTER A WITH GRAVE
     { 0x00C1, "Aacute" },  // LATIN CAPITAL LETTER A WITH ACUTE
     { 0x00C2, "Acircumflex" },  // LATIN CAPITAL LETTER A WITH CIRCUMFLEX
@@ -799,7 +799,7 @@ static const struct {
     { 0x05F2, "afii57718" },  // HEBREW LIGATURE YIDDISH DOUBLE YOD
     { 0x060C, "afii57388" },  // ARABIC COMMA
     { 0x061B, "afii57403" },  // ARABIC SEMICOLON
-    { 0x061F, "afii57407" },  // ARABIC TQUESTION MARK
+    { 0x061F, "afii57407" },  // ARABIC QUESTION MARK
     { 0x0621, "afii57409" },  // ARABIC LETTER HAMZA
     { 0x0622, "afii57410" },  // ARABIC LETTER ALEF WITH MADDA ABOVE
     { 0x0623, "afii57411" },  // ARABIC LETTER ALEF WITH HAMZA ABOVE
@@ -885,13 +885,13 @@ static const struct {
     { 0x2014, "emdash" },  // EM DASH
     { 0x2015, "afii00208" },  // HORIZONTAL BAR
     { 0x2017, "underscoredbl" },  // DOUBLE LOW LINE
-    { 0x2018, "quoteleft" },  // LEFT SINGLE TQUOTATION MARK
-    { 0x2019, "quoteright" },  // RIGHT SINGLE TQUOTATION MARK
-    { 0x201A, "quotesinglbase" },  // SINGLE LOW-9 TQUOTATION MARK
-    { 0x201B, "quotereversed" },  // SINGLE HIGH-REVERSED-9 TQUOTATION MARK
-    { 0x201C, "quotedblleft" },  // LEFT DOUBLE TQUOTATION MARK
-    { 0x201D, "quotedblright" },  // RIGHT DOUBLE TQUOTATION MARK
-    { 0x201E, "quotedblbase" },  // DOUBLE LOW-9 TQUOTATION MARK
+    { 0x2018, "quoteleft" },  // LEFT SINGLE QUOTATION MARK
+    { 0x2019, "quoteright" },  // RIGHT SINGLE QUOTATION MARK
+    { 0x201A, "quotesinglbase" },  // SINGLE LOW-9 QUOTATION MARK
+    { 0x201B, "quotereversed" },  // SINGLE HIGH-REVERSED-9 QUOTATION MARK
+    { 0x201C, "quotedblleft" },  // LEFT DOUBLE QUOTATION MARK
+    { 0x201D, "quotedblright" },  // RIGHT DOUBLE QUOTATION MARK
+    { 0x201E, "quotedblbase" },  // DOUBLE LOW-9 QUOTATION MARK
     { 0x2020, "dagger" },  // DAGGER
     { 0x2021, "daggerdbl" },  // DOUBLE DAGGER
     { 0x2022, "bullet" },  // BULLET
@@ -904,8 +904,8 @@ static const struct {
     { 0x2030, "perthousand" },  // PER MILLE SIGN
     { 0x2032, "minute" },  // PRIME
     { 0x2033, "second" },  // DOUBLE PRIME
-    { 0x2039, "guilsinglleft" },  // SINGLE LEFT-POINTING ANGLE TQUOTATION MARK
-    { 0x203A, "guilsinglright" },  // SINGLE RIGHT-POINTING ANGLE TQUOTATION MARK
+    { 0x2039, "guilsinglleft" },  // SINGLE LEFT-POINTING ANGLE QUOTATION MARK
+    { 0x203A, "guilsinglright" },  // SINGLE RIGHT-POINTING ANGLE QUOTATION MARK
     { 0x203C, "exclamdbl" },  // DOUBLE EXCLAMATION MARK
     { 0x2044, "fraction" },  // FRACTION SLASH
     { 0x2070, "zerosuperior" },  // SUPERSCRIPT ZERO
@@ -982,7 +982,7 @@ static const struct {
     { 0x2215, "fraction" },  // DIVISION SLASH;Duplicate
     { 0x2217, "asteriskmath" },  // ASTERISK OPERATOR
     { 0x2219, "periodcentered" },  // BULLET OPERATOR;Duplicate
-    { 0x221A, "radical" },  // STQUARE ROOT
+    { 0x221A, "radical" },  // SQUARE ROOT
     { 0x221D, "proportional" },  // PROPORTIONAL TO
     { 0x221E, "infinity" },  // INFINITY
     { 0x221F, "orthogonal" },  // RIGHT ANGLE
@@ -994,17 +994,17 @@ static const struct {
     { 0x222B, "integral" },  // INTEGRAL
     { 0x2234, "therefore" },  // THEREFORE
     { 0x223C, "similar" },  // TILDE OPERATOR
-    { 0x2245, "congruent" },  // APPROXIMATELY ETQUAL TO
-    { 0x2248, "approxequal" },  // ALMOST ETQUAL TO
-    { 0x2260, "notequal" },  // NOT ETQUAL TO
+    { 0x2245, "congruent" },  // APPROXIMATELY EQUAL TO
+    { 0x2248, "approxequal" },  // ALMOST EQUAL TO
+    { 0x2260, "notequal" },  // NOT EQUAL TO
     { 0x2261, "equivalence" },  // IDENTICAL TO
-    { 0x2264, "lessequal" },  // LESS-THAN OR ETQUAL TO
-    { 0x2265, "greaterequal" },  // GREATER-THAN OR ETQUAL TO
+    { 0x2264, "lessequal" },  // LESS-THAN OR EQUAL TO
+    { 0x2265, "greaterequal" },  // GREATER-THAN OR EQUAL TO
     { 0x2282, "propersubset" },  // SUBSET OF
     { 0x2283, "propersuperset" },  // SUPERSET OF
     { 0x2284, "notsubset" },  // NOT A SUBSET OF
-    { 0x2286, "reflexsubset" },  // SUBSET OF OR ETQUAL TO
-    { 0x2287, "reflexsuperset" },  // SUPERSET OF OR ETQUAL TO
+    { 0x2286, "reflexsubset" },  // SUBSET OF OR EQUAL TO
+    { 0x2287, "reflexsuperset" },  // SUPERSET OF OR EQUAL TO
     { 0x2295, "circleplus" },  // CIRCLED PLUS
     { 0x2297, "circlemultiply" },  // CIRCLED TIMES
     { 0x22A5, "perpendicular" },  // UP TACK
@@ -1063,10 +1063,10 @@ static const struct {
     { 0x2591, "ltshade" },  // LIGHT SHADE
     { 0x2592, "shade" },  // MEDIUM SHADE
     { 0x2593, "dkshade" },  // DARK SHADE
-    { 0x25A0, "filledbox" },  // BLACK STQUARE
-    { 0x25A1, "H22073" },  // WHITE STQUARE
-    { 0x25AA, "H18543" },  // BLACK SMALL STQUARE
-    { 0x25AB, "H18551" },  // WHITE SMALL STQUARE
+    { 0x25A0, "filledbox" },  // BLACK SQUARE
+    { 0x25A1, "H22073" },  // WHITE SQUARE
+    { 0x25AA, "H18543" },  // BLACK SMALL SQUARE
+    { 0x25AB, "H18551" },  // WHITE SMALL SQUARE
     { 0x25AC, "filledrect" },  // BLACK RECTANGLE
     { 0x25B2, "triagup" },  // BLACK UP-POINTING TRIANGLE
     { 0x25BA, "triagrt" },  // BLACK RIGHT-POINTING POINTER

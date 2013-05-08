@@ -6235,7 +6235,7 @@ void bitBlt( TQImage* dst, int dx, int dy, const TQImage* src,
     Returns TRUE if this image and image \a i have the same contents;
     otherwise returns FALSE. The comparison can be slow, unless there
     is some obvious difference, such as different widths, in which
-    case the function will return tquickly.
+    case the function will return quickly.
 
     \sa operator=()
 */
@@ -6284,7 +6284,7 @@ bool TQImage::operator==( const TQImage & i ) const
     Returns TRUE if this image and image \a i have different contents;
     otherwise returns FALSE. The comparison can be slow, unless there
     is some obvious difference, such as different widths, in which
-    case the function will return tquickly.
+    case the function will return quickly.
 
     \sa operator=()
 */

@@ -1007,7 +1007,7 @@ TQString TQSqlCursor::toString( const TQSqlIndex& i, TQSqlRecord* rec, const TQS
     \printuntil insert
 
     In the above example, a cursor is created on the 'prices' table
-    and a pointer to the insert buffer is atquired using primeInsert().
+    and a pointer to the insert buffer is acquired using primeInsert().
     Each field's value is set to the desired value and then insert()
     is called to insert the data into the database. Remember: all edit
     operations (insert(), update() and delete()) operate on the
@@ -1175,7 +1175,7 @@ TQSqlRecord* TQSqlCursor::primeInsert()
 
     In the above example, a cursor is created on the 'prices' table
     and is positioned on the record to be updated. Then a pointer to
-    the cursor's edit buffer is actquired using primeUpdate(). A new
+    the cursor's edit buffer is acquired using primeUpdate(). A new
     value is calculated and placed into the edit buffer with the
     setValue() call. Finally, an update() call is made on the cursor
     which uses the tables's primary index to update the record in the

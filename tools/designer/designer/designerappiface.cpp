@@ -317,7 +317,7 @@ TQString DesignerProjectImpl::customSetting( const TQString &key ) const
 {
     if ( key == "TQTSCRIPT_PACKAGES" ) {
 	TQString s = getenv( "TQTSCRIPT_PACKAGES" );
-	TQString s2 = project->customSetting( "TQUICK_PACKAGES" );
+	TQString s2 = project->customSetting( "QUICK_PACKAGES" );
 	if ( !s.isEmpty() && !s2.isEmpty() )
 #if defined(Q_OS_WIN32)
 	    s += ";";

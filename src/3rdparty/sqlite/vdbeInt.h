@@ -182,7 +182,7 @@ struct AggElem {
 };
 
 /*
-** A Set structure is used for tquick testing to see if a value
+** A Set structure is used for quick testing to see if a value
 ** is part of a small set.  Sets are used to implement code like
 ** this:
 **            x.y IN ('hi','hoo','hum')

@@ -141,7 +141,7 @@ void jump( TQtMsgType t, const char * m )
     rich += TQStyleSheet::convertFromPlainText( m,
 		TQStyleSheetItem::WhiteSpaceNormal );
 
-    // ### work around text engine tquirk
+    // ### work around text engine quirk
     if ( rich.endsWith("</p>") )
 	rich.truncate( rich.length() - 4 );
 

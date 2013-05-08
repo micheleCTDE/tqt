@@ -38,8 +38,8 @@
 **
 **********************************************************************/
 
-#ifndef TQKEYSETQUENCE_H
-#define TQKEYSETQUENCE_H
+#ifndef TQKEYSEQUENCE_H
+#define TQKEYSEQUENCE_H
 
 #ifndef QT_H
 #ifndef QT_H

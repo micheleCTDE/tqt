@@ -177,7 +177,7 @@ do
   --mode) prevopt="--mode" prev=mode ;;
   --mode=*) mode="$optarg" ;;
 
-  --tquiet | --silent)
+  --quiet | --silent)
     show=:
     ;;
 
@@ -263,7 +263,7 @@ if test -z "$show_help"; then
   generic_help="$help"
   help="Try \`$modename --help --mode=$mode' for more information."
 
-  # These modes are in order of execution frequency so that they run tquickly.
+  # These modes are in order of execution frequency so that they run quickly.
   case $mode in
   # libtool compile mode
   compile)
@@ -3305,7 +3305,7 @@ extern \"C\" {
 	      $mv "$nlist"T "$nlist"
 	    fi
 
-	    # Try sorting and unitquifying the output.
+	    # Try sorting and uniquifying the output.
 	    if grep -v "^: " < "$nlist" | sort +2 | uniq > "$nlist"S; then
 	      :
 	    else
@@ -4805,7 +4805,7 @@ Provide generalized library-building support services.
     --finish          same as \`--mode=finish'
     --help            display this help message and exit
     --mode=MODE       use operation mode MODE [default=inferred from MODE-ARGS]
-    --tquiet           same as \`--silent'
+    --quiet           same as \`--silent'
     --silent          don't print informational messages
     --version         print version information
 

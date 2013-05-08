@@ -557,7 +557,7 @@ EOF
     # Now try to grab the symbols.
     nlist=conftest.nm
     if AC_TRY_EVAL(NM conftest.$ac_objext \| $lt_cv_sys_global_symbol_pipe \> $nlist) && test -s "$nlist"; then
-      # Try sorting and unitquifying the output.
+      # Try sorting and uniquifying the output.
       if sort "$nlist" | uniq > "$nlist"T; then
 	mv -f "$nlist"T "$nlist"
       else
@@ -1996,7 +1996,7 @@ else
 
   solaris*)
     # gcc --version < 3.0 without binutils cannot create self contained
-    # shared libraries reliably, retquiring libgcc.a to resolve some of
+    # shared libraries reliably, requiring libgcc.a to resolve some of
     # the object symbols generated in some cases.  Libraries that use
     # assert need libgcc.a to resolve __eprintf, for example.  Linking
     # a copy of libgcc.a into every shared library to guarantee resolving

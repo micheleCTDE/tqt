@@ -102,7 +102,7 @@
     {MNG_INVALIDSIG,       "The signature is invalid"},
     {MNG_INVALIDCRC,       "The CRC for this chunk is invalid"},
     {MNG_INVALIDLENGTH,    "Chunk-length is invalid"},
-    {MNG_SETQUENCEERROR,    "Chunk out of sequence"},
+    {MNG_SEQUENCEERROR,    "Chunk out of sequence"},
     {MNG_CHUNKNOTALLOWED,  "Chunk not allowed at this point"},
     {MNG_MULTIPLEERROR,    "Chunk cannot occur multiple times"},
     {MNG_PLTEMISSING,      "Missing PLTE chunk"},

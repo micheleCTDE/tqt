@@ -953,7 +953,7 @@ situation has been cleaned up: generated identifiers are always
 unique across the entire application.
 
 If your code depends on generated ids
-being equal to the item's index, a tquick fix is to use
+being equal to the item's index, a quick fix is to use
 \code QMenuData::indexOf(int id)\endcode
 in the handling function instead. You may alternatively pass
 \code QMenuData::count()\endcode

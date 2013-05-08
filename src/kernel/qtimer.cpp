@@ -82,7 +82,7 @@
     \endcode
 
     myObject->processOneThing() will be called repeatedly and should
-    return tquickly (typically after processing one data item) so that
+    return quickly (typically after processing one data item) so that
     TQt can deliver events to widgets and stop the timer as soon as it
     has done all its work. This is the traditional way of
     implementing heavy work in GUI applications; multi-threading is

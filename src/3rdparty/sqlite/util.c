@@ -933,7 +933,7 @@ static int sqlite_utf8_to_int(const unsigned char *z){
 ** "[a-z]" matches any single lower-case letter.  To match a '-', make
 ** it the last character in the list.
 **
-** This routine is usually tquick, but can be N**2 in the worst case.
+** This routine is usually quick, but can be N**2 in the worst case.
 **
 ** Hints: to match '*' or '?', put them in "[]".  Like this:
 **

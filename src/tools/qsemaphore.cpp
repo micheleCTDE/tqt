@@ -83,7 +83,7 @@
     accesses allowed is retrieved with available(), and the total
     number with total(). Note that the incrementing functions will
     block if there aren't enough available accesses. Use tryAccess()
-    if you want to actquire accesses without blocking.
+    if you want to acquire accesses without blocking.
 */
 
 

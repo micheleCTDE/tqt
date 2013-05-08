@@ -38,8 +38,8 @@
 **
 **********************************************************************/
 
-#ifndef TQSQLTQUERY_H
-#define TQSQLTQUERY_H
+#ifndef TQSQLQUERY_H
+#define TQSQLQUERY_H
 
 #ifndef QT_H
 #include "ntqobject.h"

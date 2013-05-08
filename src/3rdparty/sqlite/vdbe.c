@@ -2348,7 +2348,7 @@ case OP_VerifyCookie: {
 **
 ** There will be a read lock on the database whenever there is an
 ** open cursor.  If the database was unlocked prior to this instruction
-** then a read lock is actquired as part of this instruction.  A read
+** then a read lock is acquired as part of this instruction.  A read
 ** lock allows other processes to read the database but prohibits
 ** any other process from modifying the database.  The read lock is
 ** released when all cursors are closed.  If this instruction attempts
@@ -2741,7 +2741,7 @@ case OP_IsUnique: {
     /* The last four bytes of the key are different from R.  Convert the
     ** last four bytes of the key into an integer and push it onto the
     ** stack.  (These bytes are the record number of an entry that
-    ** violates a UNITQUE constraint.)
+    ** violates a UNIQUE constraint.)
     */
     pTos++;
     pTos->i = v;

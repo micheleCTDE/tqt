@@ -46,11 +46,11 @@
 #include <ntqinputcontext.h>
 #include <ntqnamespace.h>
 
-#define QT_KEYSETQUENCE_MAX_LEN 6
+#define QT_KEYSEQUENCE_MAX_LEN 6
 #define UNITIZE(qkey) (0x02000000|qkey)
 
 struct TQComposeTableElement {
-    uint keys[QT_KEYSETQUENCE_MAX_LEN];
+    uint keys[QT_KEYSEQUENCE_MAX_LEN];
     uint value;
 };
 
@@ -86,7 +86,7 @@ protected:
     void clearComposeBuffer(void);
 
 protected:
-    uint composeBuffer[QT_KEYSETQUENCE_MAX_LEN + 1];
+    uint composeBuffer[QT_KEYSEQUENCE_MAX_LEN + 1];
     static const TQComposeTable defaultComposeTable;
 };
 

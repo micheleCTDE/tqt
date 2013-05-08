@@ -6493,7 +6493,7 @@ int TQString::compare( const TQString& s ) const
 
 #if !defined(CSTR_LESS_THAN)
 #define CSTR_LESS_THAN    1
-#define CSTR_ETQUAL        2
+#define CSTR_EQUAL        2
 #define CSTR_GREATER_THAN 3
 #endif
 

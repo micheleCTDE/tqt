@@ -2096,7 +2096,7 @@ MNG_EXT mng_retcode MNG_DECL mng_updatemngsimplicity (mng_handle        hHandle,
 #define MNG_INVALIDSIG       (mng_retcode)1025 /* invalid graphics file       */
 #define MNG_INVALIDCRC       (mng_retcode)1027 /* crc check failed            */
 #define MNG_INVALIDLENGTH    (mng_retcode)1028 /* chunklength mystifies me    */
-#define MNG_SETQUENCEERROR    (mng_retcode)1029 /* invalid chunk sequence      */
+#define MNG_SEQUENCEERROR    (mng_retcode)1029 /* invalid chunk sequence      */
 #define MNG_CHUNKNOTALLOWED  (mng_retcode)1030 /* completely out-of-place     */
 #define MNG_MULTIPLEERROR    (mng_retcode)1031 /* only one occurence allowed  */
 #define MNG_PLTEMISSING      (mng_retcode)1032 /* indexed-color requires PLTE */
@@ -2461,7 +2461,7 @@ MNG_EXT mng_retcode MNG_DECL mng_updatemngsimplicity (mng_handle        hHandle,
 
 #define MNG_COMPRESSION_BASELINEJPEG     8       /* JHDR */
 
-#define MNG_INTERLACE_SETQUENTIAL         0       /* JHDR */
+#define MNG_INTERLACE_SEQUENTIAL         0       /* JHDR */
 #define MNG_INTERLACE_PROGRESSIVE        8
 #endif /* MNG_INCLUDE_JNG */
 

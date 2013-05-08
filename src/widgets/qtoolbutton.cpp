@@ -77,13 +77,13 @@ public:
 
 /*!
     \class TQToolButton ntqtoolbutton.h
-    \brief The TQToolButton class provides a tquick-access button to
+    \brief The TQToolButton class provides a quick-access button to
     commands or options, usually used inside a TQToolBar.
 
     \ingroup basic
     \mainclass
 
-    A tool button is a special button that provides tquick-access to
+    A tool button is a special button that provides quick-access to
     specific commands or options. As opposed to a normal command
     button, a tool button usually doesn't show a text label, but shows
     an icon instead. Its classic usage is to select tools, for example

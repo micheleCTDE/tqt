@@ -829,7 +829,7 @@ callback!
 
 This method is preferred if you are reading from a slow input device
 (such as a dialup-line) and you wish to start displaying something
-as tquickly as possible. This functionality is provided mainly for
+as quickly as possible. This functionality is provided mainly for
 browser-type applications but may be appropriate for other
 applications as well.
 

@@ -434,7 +434,7 @@ TQDataStream &operator>>( TQDataStream &s, TQPoint &p )
     distances apply to travelers who can only travel on a rectangular
     grid, like the streets of Manhattan.
 
-    This is a useful, and tquick to calculate, approximation to the
+    This is a useful, and quick to calculate, approximation to the
     true length: sqrt(pow(x(),2)+pow(y(),2)).
 */
 int TQPoint::manhattanLength() const

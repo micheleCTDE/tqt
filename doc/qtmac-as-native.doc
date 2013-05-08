@@ -83,7 +83,7 @@ it can interact with specific components of the Mac OS X experience:
       those described in the Human Interface Descriptions. Qt/Mac's
       widgets use the Appearance Manager to implement the look, so
       Apple's own API's are doing the rendering (Qt/Mac \<3.1 used an
-      emulation style with pixmaps, however this tquickly proved to be
+      emulation style with pixmaps, however this quickly proved to be
       cumbersome, and unable to keep up with style changes at Apple).
 
     \i \e{Aqua feel}<br>

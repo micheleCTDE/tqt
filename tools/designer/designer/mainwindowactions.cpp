@@ -108,7 +108,7 @@ static const char * whatsthis_image[] = {
     "     ooo        "};
 
 const TQString toolbarHelp = "<p>Toolbars contain a number of buttons to "
-"provide tquick access to often used functions.%1"
+"provide quick access to often used functions.%1"
 "<br>Click on the toolbar handle to hide the toolbar, "
 "or drag and place the toolbar to a different location.</p>";
 

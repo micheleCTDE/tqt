@@ -154,7 +154,7 @@ local const config configuration_table[10] = {
  * meaning.
  */
 
-#define ETQUAL 0
+#define EQUAL 0
 /* result of memcmp for equal strings */
 
 #ifndef NO_DUMMY_DECL
@@ -1064,7 +1064,7 @@ local void check_match(s, start, match, length)
 {
     /* check that the match is indeed a match */
     if (zmemcmp(s->window + match,
-                s->window + start, length) != ETQUAL) {
+                s->window + start, length) != EQUAL) {
         fprintf(stderr, " start %u, match %u, length %d\n",
                 start, match, length);
         do {

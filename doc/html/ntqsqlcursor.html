@@ -386,7 +386,7 @@ record.
     <a name="x2446"></a>        cur.<a href="#insert">insert</a>();
 </pre>
 <p> In the above example, a cursor is created on the 'prices' table
-and a pointer to the insert buffer is atquired using <a href="#primeInsert">primeInsert</a>().
+and a pointer to the insert buffer is acquired using <a href="#primeInsert">primeInsert</a>().
 Each field's value is set to the desired value and then <a href="#insert">insert</a>()
 is called to insert the data into the database. Remember: all edit
 operations (insert(), <a href="#update">update</a>() and delete()) operate on the
@@ -721,7 +721,7 @@ can move to a valid record. For example:
 </pre>
 <p> In the above example, a cursor is created on the 'prices' table
 and is positioned on the record to be updated. Then a pointer to
-the cursor's edit buffer is actquired using <a href="#primeUpdate">primeUpdate</a>(). A new
+the cursor's edit buffer is acquired using <a href="#primeUpdate">primeUpdate</a>(). A new
 value is calculated and placed into the edit buffer with the
 <a href="ntqsqlrecord.html#setValue">setValue</a>() call. Finally, an <a href="#update">update</a>() call is made on the cursor
 which uses the tables's primary index to update the record in the

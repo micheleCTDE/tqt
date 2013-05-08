@@ -112,7 +112,7 @@ private:
 };
 
 /*
-  This is a tquick hack. The proper way to handle this would be
+  This is a quick hack. The proper way to handle this would be
   to extend MetaTranslator's interface.
 */
 #define ContextComment "QT_LINGUIST_INTERNAL_CONTEXT_COMMENT"

@@ -773,7 +773,7 @@ bool TQSqlDatabase::open( const TQString& user, const TQString& password )
 }
 
 /*!
-    Closes the database connection, freeing any resources actquired.
+    Closes the database connection, freeing any resources acquired.
 
     \sa removeDatabase()
 */

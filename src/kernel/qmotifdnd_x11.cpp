@@ -405,9 +405,9 @@ static void DndWriteReceiverProperty(Display * dpy, Window window,
 
 
 /* protocol style equiv (preregister stuff really) */
-#define DND_DRAG_DROP_ONLY_ETQUIV 3
-#define DND_DRAG_DYNAMIC_ETQUIV1  2
-#define DND_DRAG_DYNAMIC_ETQUIV2  4
+#define DND_DRAG_DROP_ONLY_EQUIV 3
+#define DND_DRAG_DYNAMIC_EQUIV1  2
+#define DND_DRAG_DYNAMIC_EQUIV2  4
 
 
 /* Produce a client message to be sent by the caller */

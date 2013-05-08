@@ -425,7 +425,7 @@ png_get_valid(png_ptr, info_ptr, PNG_INFO_tRNS)
 
     if ( image.hasAlphaBuffer() ) {
 	// Many PNG files lie (eg. from PhotoShop). Fortunately this loop will
-	// usually be tquick to find those that tell the truth.
+	// usually be quick to find those that tell the truth.
 	TQRgb* c;
 	int n;
 	if (image.depth()==32) {

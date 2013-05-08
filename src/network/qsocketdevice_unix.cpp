@@ -625,10 +625,10 @@ int TQSocketDevice::accept()
 	    case ETIMEDOUT:
 		// in all these cases, an error happened during connection
 		// setup.  we're not interested in what happened, so we
-		// just treat it like the client-closed-tquickly case.
+		// just treat it like the client-closed-quickly case.
 	    case EPERM:
 		// firewalling wouldn't let us accept.  we treat it like
-		// the client-closed-tquickly case.
+		// the client-closed-quickly case.
 	    case EAGAIN:
 #if EAGAIN != EWOULDBLOCK
 	    case EWOULDBLOCK:

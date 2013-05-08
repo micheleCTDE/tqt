@@ -397,7 +397,7 @@ illegal example:
 
 The QButtonGroup::buttonPressed() slot is protected.
 
-C++ tquiz: What happens if you try to upgrade a protected member
+C++ quiz: What happens if you try to upgrade a protected member
 function which is overloaded?
 \list 1
 \i All the functions are overloaded.

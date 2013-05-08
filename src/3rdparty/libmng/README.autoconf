@@ -177,7 +177,7 @@ operates.
 `--help'
      Print a summary of the options to `configure', and exit.
 
-`--tquiet'
+`--quiet'
 `--silent'
 `-q'
      Do not print messages saying which checks are being made.  To

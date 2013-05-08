@@ -681,7 +681,7 @@ editable views.)
 
 Each cursor has an internal 'edit buffer' which is used by all the
 edit operations (insert, update and delete). The editing process is
-the same for each operation: actquire a pointer to the relevant buffer;
+the same for each operation: acquire a pointer to the relevant buffer;
 call setValue() to prime the buffer with the values you want; call
 insert() or update() or del() to perform the desired operation. For
 example, when inserting a record using a cursor, you call
@@ -845,7 +845,7 @@ Once everything is set up we call refresh() to load the data from the
 database and show() to make the widget visible.
 
 QDataTables only retrieve visible rows which (depending on the driver)
-allows even large tables to be displayed very tquickly with minimal
+allows even large tables to be displayed very quickly with minimal
 memory cost.
 
 \target Creating_Forms

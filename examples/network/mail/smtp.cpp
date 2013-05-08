@@ -107,7 +107,7 @@ void Smtp::readyRead()
 	*t << message << ".\r\n";
 	state = Quit;
     } else if ( state == Quit && responseLine[0] == '2' ) {
-	*t << "TQUIT\r\n";
+	*t << "QUIT\r\n";
 	// here, we just close.
 	state = Close;
 	emit status( tr( "Message sent" ) );

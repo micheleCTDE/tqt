@@ -167,7 +167,7 @@ version 0.96 [May, 1997]
   fixed DOS medium model support (Tim Wegner)
   fixed png_check_keyword() for case with error in static string text
   added read of CRC after IEND chunk for embedded PNGs (Laszlo Nyul)
-  added typecasts to tquiet compiler errors
+  added typecasts to quiet compiler errors
   added more debugging info
 version 0.97 [January, 1998]
   removed PNG_USE_OWN_CRC capability
@@ -935,7 +935,7 @@ version 1.0.11 [April 27, 2001]
 version 1.0.12beta1 [May 14, 2001]
   Test for Windows platform in pngconf.h when including malloc.h (Emmanuel Blot)
   Updated makefile.cygwin and handling of Cygwin's ALL_STATIC in pngconf.h
-  Added some never-to-be-executed code in pnggccrd.c to tquiet compiler warnings.
+  Added some never-to-be-executed code in pnggccrd.c to quiet compiler warnings.
   Eliminated the png_error about apps using png_read|write_init().  Instead,
     libpng will reallocate the png_struct and info_struct if they are too small.
     This retains future binary compatibility for old applications written for
@@ -1055,7 +1055,7 @@ version 1.2.2beta5 [March 26, 2002]
   Revised makefiles to make symlink to libpng.so.NN in addition to libpngNN.so
 version 1.2.2beta6 [March 31, 2002]
 version 1.0.13beta1 [March 31, 2002]
-  Prevent png_zalloc() from trying to memset memory that it failed to actquire.
+  Prevent png_zalloc() from trying to memset memory that it failed to acquire.
   Add typecasts of PNG_MAX_UINT in pngset_cHRM_fixed() (Matt Holgate).
   Ensure that the right function (user or default) is used to free the
     png_struct after an error in png_create_read_struct_2().

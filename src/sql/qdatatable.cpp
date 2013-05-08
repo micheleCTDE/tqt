@@ -154,7 +154,7 @@ void qt_debug_buffer( const TQString& msg, TQSqlRecord* cursor )
     fetched from the database on an as-needed basis with the scrollbar
     becoming more accurate as the user scrolls down through the
     records. This allows extremely large queries to be displayed as
-    tquickly as possible, with minimum memory usage.
+    quickly as possible, with minimum memory usage.
 
     TQDataTable inherits TQTable's API and extends it with functions to
     sort and filter the data and sort columns. See setSqlCursor(),

@@ -38,8 +38,8 @@
 **
 **********************************************************************/
 
-#ifndef TQPTRTQUEUE_H
-#define TQPTRTQUEUE_H
+#ifndef TQPTRQUEUE_H
+#define TQPTRQUEUE_H
 
 #ifndef QT_H
 #include "ntqglist.h"
@@ -91,4 +91,4 @@ template<class type> inline void TQPtrQueue<type>::deleteItem( TQPtrCollection::
 #define TQQueue TQPtrQueue
 #endif
 
-#endif // TQPTRTQUEUE_H
+#endif // TQPTRQUEUE_H

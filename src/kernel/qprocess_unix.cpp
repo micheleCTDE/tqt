@@ -789,7 +789,7 @@ bool TQProcess::start( TQStringList *env )
     arglist[i] = 0;
 
     // Must make sure signal handlers are installed before exec'ing
-    // in case the process exits tquickly.
+    // in case the process exits quickly.
     if ( d->procManager == 0 ) {
 	d->procManager = new TQProcessManager;
 	tqAddPostRoutine(qprocess_cleanup);

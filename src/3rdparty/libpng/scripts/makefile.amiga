@@ -22,7 +22,7 @@ LDLIBS= libpng.lib libgz.lib LIB:scm.lib LIB:sc.lib Lib:amiga.lib
 # linker
 LN= slink
 # file deletion command
-RM= delete tquiet
+RM= delete quiet
 # library (.lib) file creation command
 AR= oml
 # make directory command

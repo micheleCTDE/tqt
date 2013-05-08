@@ -387,7 +387,7 @@ MainWindow::MainWindow()
         This code makes it possible to set up default input method.
 
 	The list of identifier names of input method which can be used
-	is actquired using TQInputContextFactory::keys(). And it is
+	is acquired using TQInputContextFactory::keys(). And it is
 	translated to display name and set to inputMethodCombo which
 	displays the list of input method.
      */

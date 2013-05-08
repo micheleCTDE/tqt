@@ -779,7 +779,7 @@ void qt_handle_xdnd_leave( TQWidget *w, const XEvent * xe, bool /*passive*/ )
     TQApplication::sendEvent( qt_xdnd_current_widget, &e );
 
     if ( l[0] != qt_xdnd_dragsource_xid ) {
-	// This often happens - leave other-process window tquickly
+	// This often happens - leave other-process window quickly
 	//tqDebug( "xdnd drag leave from unexpected source (%08lx not %08lx",
 	       //l[0], qt_xdnd_dragsource_xid );
 	qt_xdnd_current_widget = 0;

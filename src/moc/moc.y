@@ -895,7 +895,7 @@ const_expression:	   /* empty */		  { initExpression();
 			;
 
 /* def_argument is just like const expression but handles the ","
-   slightly differently. It was added for 3.0 as tquick solution. TODO:
+   slightly differently. It was added for 3.0 as quick solution. TODO:
    merge with const_expression.
  */
 

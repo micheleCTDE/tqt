@@ -82,7 +82,7 @@ public:
     virtual bool launch( const TQString& buf, TQStringList *env=0  );
     virtual bool launch( const TQByteArray& buf, TQStringList *env=0  );
 
-    // intquire the status
+    // inquire the status
     bool isRunning() const;
     bool normalExit() const;
     int exitStatus() const;

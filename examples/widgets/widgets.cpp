@@ -418,7 +418,7 @@ WidgetView::WidgetView( TQWidget *parent, const char *name )
     mleText += TQChar((ushort)0x00d8); // Norwegian
     mleText += "\n";
     mleText += "Unicode (black square): ";
-    mleText += TQChar((ushort)0x25A0); // BLACK STQUARE
+    mleText += TQChar((ushort)0x25A0); // BLACK SQUARE
     mleText += "\n";
 #endif
     mle->setText( mleText );

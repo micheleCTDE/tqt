@@ -164,7 +164,7 @@ text with different fonts, colors, paragraph styles, tables and
 images. The editor supports different word wrap modes, command-based
 undo/redo, multiple selections, drag and drop, and many other
 features.  The new QTextEdit engine is highly optimized for proccesing
-and displaying large documents tquickly and efficiently. 
+and displaying large documents quickly and efficiently. 
 
 
 \section2 Unicode

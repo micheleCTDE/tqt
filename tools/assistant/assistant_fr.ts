@@ -2,7 +2,7 @@
 <context>
     <name>Assistant</name>
     <message>
-        <source>Welcome to the &lt;b&gt;Qt Assistant&lt;/b&gt;. Qt Assistant will give you tquicker access to help and tips while using applications like Qt Designer.</source>
+        <source>Welcome to the &lt;b&gt;Qt Assistant&lt;/b&gt;. Qt Assistant will give you quicker access to help and tips while using applications like Qt Designer.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

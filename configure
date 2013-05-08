@@ -1914,7 +1914,7 @@ Configure options:
     -system-zlib ....... Use zlib from the operating system.
 			 See http://www.gzip.org/zlib
 
-    -fast .............. Configure Qt tquickly by generating Makefiles only for
+    -fast .............. Configure Qt quickly by generating Makefiles only for
 			 library and subdirectory targets.  All other Makefiles
 			 are created as wrappers, which will in turn run qmake.
  *  -no-fast ........... Configure Qt normally by generating Makefiles for all

@@ -908,11 +908,11 @@ void TQPalette::setInactive( const TQColorGroup &g )
     \fn bool TQPalette::operator!=( const TQPalette &p ) const
 
     Returns TRUE (slowly) if this palette is different from \a p;
-    otherwise returns FALSE (usually tquickly).
+    otherwise returns FALSE (usually quickly).
 */
 
 /*!
-    Returns TRUE (usually tquickly) if this palette is equal to \a p;
+    Returns TRUE (usually quickly) if this palette is equal to \a p;
     otherwise returns FALSE (slowly).
 */
 

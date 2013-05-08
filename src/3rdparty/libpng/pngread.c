@@ -1412,7 +1412,7 @@ png_read_png(png_structp png_ptr, png_infop info_ptr,
    png_read_end(png_ptr, info_ptr);
 
    if(transforms == 0 || params == NULL)
-      /* tquiet compiler warnings */ return;
+      /* quiet compiler warnings */ return;
 
 }
 #endif

@@ -71,7 +71,7 @@ additional features in QObject:
 \list
 
 \i the \link QObject::className() className() \endlink function that
-returns the class name as a string at runtime, without retquiring
+returns the class name as a string at runtime, without requiring
 native runtime type information (RTTI) support through the C++
 compiler.
 

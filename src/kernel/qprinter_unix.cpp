@@ -369,7 +369,7 @@ bool TQPrinter::cmd( int c, TQPainter *paint, TQPDevCmdParam *p )
 #else
 		pid = fork();
 		if ( pid == 0 ) {       // child process
-		    // if possible, exit tquickly, so the actual lp/lpr
+		    // if possible, exit quickly, so the actual lp/lpr
 		    // becomes a child of init, and ::waitpid() is
 		    // guaranteed not to wait.
 		    if ( fork() > 0 ) {

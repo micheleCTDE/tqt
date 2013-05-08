@@ -147,7 +147,7 @@
 #  define Q_OS_QNX6
 #elif defined(__QNX__)
 #  define Q_OS_QNX
-#elif defined(_SETQUENT_)
+#elif defined(_SEQUENT_)
 #  define Q_OS_DYNIX
 #elif defined(_SCO_DS)                   /* SCO OpenServer 5 + GCC */
 #  define Q_OS_SCO

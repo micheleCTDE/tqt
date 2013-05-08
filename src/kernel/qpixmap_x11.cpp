@@ -1877,11 +1877,11 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
                     if( axi->bytes_per_line == (int)w ) {
                         int max = w * h;
                         while (max--)
-                            *aptr++ = *iptr++ >> 24; // stquirt
+                            *aptr++ = *iptr++ >> 24; // squirt
                     } else {
                         for (uint i = 0; i < h; ++i ) {
                             for (uint j = 0; j < w; ++j )
-                                *aptr++ = *iptr++ >> 24; // stquirt
+                                *aptr++ = *iptr++ >> 24; // squirt
                             aptr += ( axi->bytes_per_line - w );
                         }
                     }
