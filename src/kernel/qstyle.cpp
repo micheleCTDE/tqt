@@ -62,6 +62,194 @@ public:
     }
 };
 
+TQStyleOption::TQStyleOption(StyleOptionDefault) :
+	def(TRUE),
+	tb(NULL),
+	i1(-1),
+	i2(-1),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(int in1) :
+	def(FALSE),
+	tb(NULL),
+	i1(in1),
+	i2(-1),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(int in1, int in2) :
+	def(FALSE),
+	tb(NULL),
+	i1(in1),
+	i2(in2),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(int in1, int in2, int in3, int in4) :
+	def(FALSE),
+	tb(NULL),
+	i1(in1),
+	i2(in2),
+	i3(in3),
+	i4(in4),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(TQMenuItem* m) :
+	def(FALSE),
+	mi(m),
+	tb(NULL),
+	i1(-1),
+	i2(-1),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(TQMenuItem* m, int in1) :
+	def(FALSE),
+	mi(m),
+	tb(NULL),
+	i1(in1),
+	i2(-1),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(TQMenuItem* m, int in1, int in2) :
+	def(FALSE),
+	mi(m),
+	tb(NULL),
+	i1(in1),
+	i2(in2),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(const TQColor& c) :
+	def(FALSE),
+	tb(NULL),
+	cl(&c),
+	i1(-1),
+	i2(-1),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(TQTab* t) :
+	def(FALSE),
+	tb(t),
+	i1(-1),
+	i2(-1),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(TQListViewItem* i) :
+	def(FALSE),
+	tb(NULL),
+	li(i),
+	i1(-1),
+	i2(-1),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(TQCheckListItem* i) :
+	def(FALSE),
+	tb(NULL),
+	i1(-1),
+	i2(-1),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(i),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(TQt::ArrowType a) :
+	def(FALSE),
+	tb(NULL),
+	i1((int)a),
+	i2(-1),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(const TQRect& r) :
+	def(FALSE),
+	tb(NULL),
+	i1(r.x()),
+	i2(r.y()),
+	i3(r.width()),
+	i4(r.height()),
+	i5(-1),
+	cli(NULL),
+	tbh(NULL) {
+	//
+}
+
+TQStyleOption::TQStyleOption(TQWidget *w) :
+	def(FALSE),
+	tb(NULL),
+	i1(-1),
+	i2(-1),
+	i3(-1),
+	i4(-1),
+	i5(-1),
+	cli(NULL),
+	p1((void*)w),
+	tbh(NULL) {
+	//
+}
+
 /*!
     \class TQStyleOption ntqstyle.h
     \brief The TQStyleOption class specifies optional parameters for TQStyle functions.

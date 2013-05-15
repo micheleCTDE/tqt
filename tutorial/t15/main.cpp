@@ -33,6 +33,8 @@ void WorkerObject::run()
 		eventLoop->processEvents(TQEventLoop::AllEvents);
 	}
 
+	delete t;
+
 	eventLoop->exit(0);
 }
 

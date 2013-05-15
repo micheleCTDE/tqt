@@ -108,6 +108,14 @@ public:
     bool finished() const;
     bool running() const;
 
+    enum CleanupType {
+	CleanupNone,
+	CleanupMergeObjects
+    };
+
+    CleanupType cleanupType();
+    void setCleanupType(CleanupType);
+
 protected:
     virtual void run() = 0;
 

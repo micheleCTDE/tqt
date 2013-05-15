@@ -352,11 +352,12 @@ private slots:
     void postIMEvent( TQObject *receiver, TQIMEvent *event );
 #endif
 
-private:
+public:
 #ifdef QT_THREAD_SUPPORT
     static TQMutex   *tqt_mutex;
 #endif // QT_THREAD_SUPPORT
 
+private:
     int		     app_argc;
     char	   **app_argv;
     bool	     quit_now;
@@ -434,6 +435,7 @@ private:
     friend class TQDialog;
     friend class TQAccelManager;
     friend class TQEvent;
+    friend class TQThread;
     friend class TQTranslator;
     friend class TQEventLoop;
     friend Q_EXPORT void tqt_ucm_initialize( TQApplication * );
@@ -457,6 +459,7 @@ public:
     static TQThread* guiThread();
 #endif
     static bool isGuiThread();
+    static void threadTerminationHandler( TQThread * );
 };
 
 inline int TQApplication::argc() const

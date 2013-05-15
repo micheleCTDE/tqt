@@ -101,6 +101,7 @@ public:
 #endif // Q_OS_WIN32
 
     TQEventLoop* eventLoop;
+    int cleanupType;
 };
 
 #endif // QT_THREAD_SUPPORT

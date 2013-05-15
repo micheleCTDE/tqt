@@ -157,6 +157,7 @@ class TQMetaObject;
 class TQSignal;
 class TQConnection;
 class TQEvent;
+class TQMutex;
 struct TQMetaData;
 class TQConnectionList;
 class TQConnectionListIt;
@@ -164,6 +165,8 @@ class TQSignalVec;
 class TQObjectList;
 class TQObjectListIt;
 class TQMemberDict;
+
+extern TQMutex *tqt_sharedMetaObjectMutex;
 
 Q_EXPORT void *tqt_find_obj_child( TQObject *, const char *, const char * );
 #define Q_CHILD(parent,type,name) \

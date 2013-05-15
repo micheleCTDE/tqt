@@ -132,6 +132,10 @@
 
 TQThread::TQThread()
 {
+#ifdef QT_THREAD_SUPPORT
+    TQMutexLocker locker( TQApplication::tqt_mutex );
+#endif // QT_THREAD_SUPPORT
+
     d = new TQThreadInstance;
     d->init(0);
 }

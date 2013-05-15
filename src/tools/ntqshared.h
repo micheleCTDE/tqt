@@ -45,7 +45,6 @@
 #include "ntqglobal.h"
 #endif // QT_H
 
-
 struct Q_EXPORT TQShared
 {
     TQShared() : count( 1 ) { }
