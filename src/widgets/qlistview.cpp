@@ -5181,11 +5181,13 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 
 TQListViewItem * TQListView::itemAt( const TQPoint & viewPos ) const
 {
-    if ( viewPos.x() > contentsWidth() - contentsX() )
+    if ( viewPos.x() > contentsWidth() - contentsX() ) {
 	return 0;
+    }
 
-    if ( !d->drawables || d->drawables->isEmpty() )
+    if ( !d->drawables || d->drawables->isEmpty() ) {
 	buildDrawableList();
+    }
 
     TQListViewPrivate::DrawableItem * c = d->drawables->first();
     int g = viewPos.y() + contentsY();
