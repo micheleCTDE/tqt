@@ -2,7 +2,7 @@
 TEMPLATE	= lib
 TARGET		= qt
 embedded:TARGET	= qte
-VERSION		= 3.3.8
+VERSION		= 3.5
 DESTDIR		= $$QMAKE_LIBDIR_QT
 DLLDESTDIR	= ../bin
 
