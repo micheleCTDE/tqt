@@ -77,6 +77,7 @@ class Q_EXPORT TQApplication : public TQObject
 public:
     TQApplication( int &argc, char **argv );
     TQApplication( int &argc, char **argv, bool GUIenabled );
+    TQApplication( int &argc, char **argv, bool GUIenabled, bool SMenabled );
     enum Type { Tty, GuiClient, GuiServer };
     TQApplication( int &argc, char **argv, Type );
 #if defined(Q_WS_X11)
@@ -322,8 +323,8 @@ protected:
     bool event(TQEvent *);
 
 private:
-    void construct( int &argc, char **argv, Type );
-    void initialize( int, char ** );
+    void construct( int &argc, char **argv, Type, bool enable_sm );
+    void initialize( int, char **, bool enable_sm = true );
     void init_precmdline();
     void process_cmdline( int* argcptr, char ** argv );
     bool internalNotify( TQObject *, TQEvent * );
