@@ -2795,6 +2795,30 @@ TQPixmap TQStyle::stylePixmap(StylePixmap sp, const TQWidget *w, const TQStyleOp
   \obsolete
 */
 
+#ifndef QT_NO_COMPAT
+int TQStyle::defaultFrameWidth() const
+{
+	TQStyleControlElementData ceData;
+	return pixelMetric( PM_DefaultFrameWidth, ceData, CEF_None );
+}
+
+void TQStyle::tabbarMetrics( const TQWidget* t, int& hf, int& vf, int& ov ) const
+{
+	TQStyleControlElementData ceData;
+	hf = pixelMetric( PM_TabBarTabHSpace, ceData, CEF_None, t );
+	vf = pixelMetric( PM_TabBarTabVSpace, ceData, CEF_None, t );
+	ov = pixelMetric( PM_TabBarBaseOverlap, ceData, CEF_None, t );
+}
+
+TQSize TQStyle::scrollBarExtent() const
+{
+	TQStyleControlElementData ceData;
+	ceData.orientation = TQt::Horizontal;
+	return TQSize(pixelMetric(PM_ScrollBarExtent, ceData, CEF_None),
+			pixelMetric(PM_ScrollBarExtent, ceData, CEF_None));
+}
+#endif
+
 TQStyleControlElementData::TQStyleControlElementData() {
 	isNull = true;
 	activePainter = 0;
