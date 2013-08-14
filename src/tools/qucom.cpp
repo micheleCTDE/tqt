@@ -38,8 +38,8 @@
 **
 **********************************************************************/
 
-#include "qucom_p.h"
-#include "qucomextra_p.h"
+#include "private/qucom_p.h"
+#include "private/qucomextra_p.h"
 
 #include "ntqvariant.h"
 

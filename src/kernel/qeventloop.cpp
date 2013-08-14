@@ -43,7 +43,7 @@
 
 #ifdef QT_THREAD_SUPPORT
 #  include "ntqthread.h"
-#  include "qthreadinstance_p.h"
+#  include "private/qthreadinstance_p.h"
 #endif
 
 /*!
