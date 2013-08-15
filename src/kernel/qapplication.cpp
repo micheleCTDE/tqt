@@ -1097,6 +1097,9 @@ void TQApplication::initialize( int argc, char **argv, bool enable_sm )
 	    session_key = new TQString;
 	session_manager = new TQSessionManager( tqApp, session_id, *session_key );
     }
+    else {
+        session_manager = 0;
+    }
 #endif
 
 }
