@@ -5699,8 +5699,8 @@ void generateClass()		      // generate C++ source code for a class
 	    fn = &g->fileName[i];
 	fprintf( out, hdr1, (const char*)qualifiedClassName(),(const char*)fn);
 	fprintf( out, hdr2, (const char*)dstr );
-	fprintf( out, hdr3 );
-	fprintf( out, hdr4 );
+	fprintf( out, "%s", hdr3 );
+	fprintf( out, "%s", hdr4 );
 
 	if ( !g->noInclude ) {
 	    /*

@@ -742,7 +742,7 @@ void TQXIMInputContext::resetClientState()
 
 void TQXIMInputContext::close( const TQString &errMsg )
 {
-    tqDebug( errMsg );
+    tqDebug( "%s", errMsg.latin1() );
     emit deletionRequested();
 }
 
