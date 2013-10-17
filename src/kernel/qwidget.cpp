@@ -1209,6 +1209,7 @@ void TQWidget::createExtra()
 void TQWidget::deleteExtra()
 {
     if ( extra ) {				// if exists
+	delete extra->m_ceData;
 	delete extra->bg_pix;
 #ifndef QT_NO_CURSOR
 	delete extra->curs;
