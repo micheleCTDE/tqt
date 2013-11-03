@@ -105,6 +105,7 @@ void TQThreadInstance::init(unsigned int stackSize)
     finished = FALSE;
     running = FALSE;
     orphan = FALSE;
+    disableThreadPostedEvents = FALSE;
 
     pthread_cond_init(&thread_done, NULL);
     thread_id = 0;
@@ -130,6 +131,9 @@ void *TQThreadInstance::start( void *_arg )
     ((TQThreadInstance*)arg[1])->thread_id = pthread_self();
 #endif // QT_USE_GLIBMAINLOOP
 
+#ifdef QT_DEBUG
+    tqDebug("TQThreadInstance::start: Setting thread storage to %p\n\r", (TQThread *) arg[0]);
+#endif // QT_DEBUG
     setCurrentThread( (TQThread *) arg[0] );
 
     pthread_cleanup_push( TQThreadInstance::finish, arg[1] );
@@ -151,6 +155,8 @@ void TQThreadInstance::finish( void * )
 #endif // QT_CHECK_STATE
 	return;
     }
+
+    tqDebug("TQThreadInstance::finish: In TQThreadInstance::finish for thread %p\n\r", (TQThread*)d->args[0]);
 
     TQApplication::threadTerminationHandler((TQThread*)d->args[0]);
 
@@ -510,7 +516,7 @@ bool TQThread::wait( unsigned long time )
     \sa CleanupType
 */
 
-TQThread::CleanupType TQThread::cleanupType() {
+TQThread::CleanupType TQThread::cleanupType() const {
     return (TQThread::CleanupType)d->cleanupType;
 }
 

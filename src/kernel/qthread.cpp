@@ -224,6 +224,29 @@ bool TQThread::running() const
 }
 
 /*!
+    Changes the way cross thread signals are handled
+    If disable is FALSE, signals emitted from this thread will be
+    posted to any other connected threads' event loops (default).
+
+    If disable is TRUE, calls to emit from this thread
+    will immediately execute slots in another thread.
+    This mode of operation is inherently unsafe and is provided
+    solely to support thread management by a third party application.
+ */
+void TQThread::setThreadPostedEventsDisabled(bool disable)
+{
+    d->disableThreadPostedEvents = disable;
+}
+
+/*!
+    Returns TRUE if thread posted events are disabled, FALSE if not
+ */
+bool TQThread::threadPostedEventsDisabled() const
+{
+    return d->disableThreadPostedEvents;
+}
+
+/*!
     \fn void TQThread::run()
 
     This method is pure virtual, and must be implemented in derived

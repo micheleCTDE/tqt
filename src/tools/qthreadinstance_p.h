@@ -102,6 +102,7 @@ public:
 
     TQEventLoop* eventLoop;
     int cleanupType;
+    bool disableThreadPostedEvents : 1;
 };
 
 #endif // QT_THREAD_SUPPORT

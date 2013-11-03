@@ -57,11 +57,11 @@ void MainObject::buttonClicked()
 	eventLoop->exit(0);
 }
 
-#define SET_UP_WORKER(x, y, z)															\
-	WorkerObject x;														\
-	x.threadFriendlyName = y;											\
-	x.moveToThread(&z);												\
-	TQObject::connect(&x, SIGNAL(displayMessage(TQString,TQString)), &mainobject, SLOT(emitMessage(TQString,TQString)));	\
+#define SET_UP_WORKER(x, y, z)														\
+	WorkerObject x;															\
+	x.threadFriendlyName = y;													\
+	x.moveToThread(&z);														\
+	TQObject::connect(&x, SIGNAL(displayMessage(TQString,TQString)), &mainobject, SLOT(emitMessage(TQString,TQString)));		\
 	TQTimer::singleShot(0, &x, SLOT(run()));
 
 int main( int argc, char **argv )

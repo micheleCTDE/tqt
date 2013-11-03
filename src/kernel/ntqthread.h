@@ -113,8 +113,11 @@ public:
 	CleanupMergeObjects
     };
 
-    CleanupType cleanupType();
+    CleanupType cleanupType() const;
     void setCleanupType(CleanupType);
+
+    bool threadPostedEventsDisabled() const;
+    void setThreadPostedEventsDisabled(bool);
 
 protected:
     virtual void run() = 0;
