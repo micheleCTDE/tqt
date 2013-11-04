@@ -132,7 +132,7 @@ void *TQThreadInstance::start( void *_arg )
 #endif // QT_USE_GLIBMAINLOOP
 
 #ifdef QT_DEBUG
-    tqDebug("TQThreadInstance::start: Setting thread storage to %p\n\r", (TQThread *) arg[0]);
+    tqDebug("TQThreadInstance::start: Setting thread storage to %p\n", (TQThread *) arg[0]);
 #endif // QT_DEBUG
     setCurrentThread( (TQThread *) arg[0] );
 
@@ -156,7 +156,9 @@ void TQThreadInstance::finish( void * )
 	return;
     }
 
-    tqDebug("TQThreadInstance::finish: In TQThreadInstance::finish for thread %p\n\r", (TQThread*)d->args[0]);
+#ifdef QT_DEBUG
+    tqDebug("TQThreadInstance::finish: In TQThreadInstance::finish for thread %p\n", (TQThread*)d->args[0]);
+#endif // QT_DEBUG
 
     TQApplication::threadTerminationHandler((TQThread*)d->args[0]);
 
