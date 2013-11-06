@@ -33,7 +33,7 @@ embedded {
 	}
 	else:DEFINES += QT_NO_QWS_LINUXFB
 
-	contains( gfx-drivers, qvfb ) {
+	contains( gfx-drivers, tqvfb ) {
 		HEADERS += $$EMBEDDED_H/qgfxvfb_qws.h
 		SOURCES += $$EMBEDDED_CPP/qgfxvfb_qws.cpp
 	}

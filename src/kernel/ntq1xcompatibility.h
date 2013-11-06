@@ -43,7 +43,7 @@
 #define Q1XCOMPATIBILITY_H
 
 #error "Compatibility with TQt 1.x is no longer guaranteed. Please"
-#error "update your code (for example using qt20fix script). We"
+#error "update your code (for example using tqt20fix script). We"
 #error "apologize for any inconvenience."
 
 #endif // Q1XCOMPATIBILITY_H

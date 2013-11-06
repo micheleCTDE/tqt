@@ -9984,8 +9984,8 @@
 <section ref="tutorial2-04.html" title="Mainly Easy">
     <keyword ref="tutorial2-04.html">Mainly Easy</keyword>
 </section>
-<section ref="makeqpf.html" title="makeqpf">
-    <keyword ref="makeqpf.html">makeqpf</keyword>
+<section ref="maketqpf.html" title="maketqpf">
+    <keyword ref="maketqpf.html">maketqpf</keyword>
 </section>
 <section ref="functions.html" title="Member Function Index">
     <keyword ref="functions.html">Member Function Index</keyword>
@@ -10269,8 +10269,8 @@
 <section ref="emb-pointer.html" title="Qt/Embedded Pointer Handling">
     <keyword ref="emb-pointer.html">Qt/Embedded Pointer Handling</keyword>
 </section>
-<section ref="emb-qvfb.html" title="Qt/Embedded Virtual Framebuffer">
-    <keyword ref="emb-qvfb.html">Qt/Embedded Virtual Framebuffer</keyword>
+<section ref="emb-tqvfb.html" title="Qt/Embedded Virtual Framebuffer">
+    <keyword ref="emb-tqvfb.html">Qt/Embedded Virtual Framebuffer</keyword>
 </section>
 <section ref="qtmac-as-native.html" title="Qt/Mac is Mac OS X Native">
     <keyword ref="qtmac-as-native.html">Qt/Mac is Mac OS X Native</keyword>

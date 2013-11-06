@@ -7,10 +7,10 @@ no-png {
 		      assistant \
 		      linguist
     unix:SUBDIRS	+= qtconfig \
-			mergetr \
+			tqtmergetr \
 			qconfig \
-			makeqpf \
-			msg2qm \
+			maketqpf \
+			msg2tqm \
 			qembed
 }
 

@@ -8140,7 +8140,7 @@
 "Qt's Tools" tools-list.html
 "Qt/Embedded Performance Tuning" emb-performance.html
 "Qt/Embedded Pointer Handling" emb-pointer.html
-"Qt/Embedded Virtual Framebuffer" emb-qvfb.html
+"Qt/Embedded Virtual Framebuffer" emb-tqvfb.html
 "Qt/Embedded as a VNC Server" emb-vnc.html
 "Qt/Embedded environment variables" emb-envvars.html
 "Qt/Mac Issues" mac-differences.html
@@ -8282,7 +8282,7 @@
 "i18n" i18n.html
 "images" images.html
 "io" io.html
-"makeqpf" makeqpf.html
+"maketqpf" maketqpf.html
 "misc" misc.html
 "motif-examples" motif-examples.html
 "multimedia" multimedia.html
