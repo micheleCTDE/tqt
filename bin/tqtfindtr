@@ -37,7 +37,7 @@ msgstr ""
 $scope = "";
 
 if ( $#ARGV < 0 ) {
-    print STDERR "Usage:  tqtfindtr sourcefile ...  >project.po\n";
+    print STDERR "Usage:  tqttqtfindtr sourcefile ...  >project.po\n";
     exit 1;
 }
 

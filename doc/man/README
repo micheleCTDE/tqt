@@ -36,14 +36,14 @@ Debian distribution
     (http://ftp.de.debian.org/debian/pool/main/q/qt-x11-free/)
         qt-x11-free_3.3.8b-11.*
         qt-x11-free_3.3.8b.orig.tar.gz
-  man1/tqtcreatecw.1
+  man1/tqttqtcreatecw.1
   man1/designer.1
-  man1/tqtfindtr.1
+  man1/tqttqtfindtr.1
   man1/linguist.1
   man1/maketqpf.1
-  man1/tqtmergetr.1
+  man1/tqttqtmergetr.1
   man1/msg2tqm.1
   man1/qembed.1
-  man1/tqt20fix.1
+  man1/ttqt20fix.1
   man1/qtconfig.1
   man1/tqvfb.1

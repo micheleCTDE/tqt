@@ -1,7 +1,7 @@
 /**********************************************************************
 ** Copyright (C) 1998-2008 Trolltech ASA.  All rights reserved.
 **
-** This is a utility program for converting tqtfindtr msgfiles to
+** This is a utility program for converting tqttqtfindtr msgfiles to
 ** qtranslator message files
 **
 ** This file may be used under the terms of the GNU General

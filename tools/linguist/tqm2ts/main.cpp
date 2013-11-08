@@ -42,13 +42,13 @@ typedef TQValueList<TQTranslatorMessage> TML;
 static void printUsage()
 {
     fprintf( stderr, "Usage:\n"
-	     "    tqm2ts [ options ] qm-files\n"
+	     "    ttqm2ts [ options ] qm-files\n"
 	     "Options:\n"
 	     "    -help  Display this information and exit\n"
 	     "    -verbose\n"
 	     "           Explain what is being done\n"
 	     "    -version\n"
-	     "           Display the version of tqm2ts and exit\n" );
+	     "           Display the version of ttqm2ts and exit\n" );
 }
 
 int main( int argc, char **argv )
@@ -64,7 +64,7 @@ int main( int argc, char **argv )
 	    verbose = TRUE;
 	    continue;
 	} else if ( qstrcmp(argv[i], "-version") == 0 ) {
-	    fprintf( stderr, "tqm2ts version %s\n", TQT_VERSION_STR );
+	    fprintf( stderr, "ttqm2ts version %s\n", TQT_VERSION_STR );
 	    return 0;
 	}
 
@@ -99,7 +99,7 @@ int main( int argc, char **argv )
 
 	    if ( !metator.save(g) ) {
 		fprintf( stderr,
-			 "tqm2ts warning: For some reason, I cannot save '%s'\n",
+			 "ttqm2ts warning: For some reason, I cannot save '%s'\n",
 			 g.latin1() );
 	    } else {
 		if ( verbose ) {
@@ -109,13 +109,13 @@ int main( int argc, char **argv )
 		}
 		if ( ignored > 0 )
 		    fprintf( stderr,
-			     "tqm2ts warning: File '%s' is not a TQt 2.x .qm"
+			     "ttqm2ts warning: File '%s' is not a TQt 2.x .qm"
 			     " file (some information is lost)\n",
 			     argv[i] );
 	    }
 	} else {
 	    fprintf( stderr,
-		     "tqm2ts warning: For some reason, I cannot load '%s'\n",
+		     "ttqm2ts warning: For some reason, I cannot load '%s'\n",
 		     argv[i] );
 	}
     }

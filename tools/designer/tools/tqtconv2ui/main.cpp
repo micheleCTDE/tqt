@@ -137,11 +137,11 @@ TQString Conv2ui::absName( const TQString & filename )
 
 void printHelpMessage( TQStringList & formats )
 {
-    printf( "Usage: tqtconv2ui [options] <file> <destination directory>\n\n" );
+    printf( "Usage: tqtqtconv2ui [options] <file> <destination directory>\n\n" );
     printf( "Options:\n");
     printf( "\t-help\t\tDisplay this information\n" );
     printf( "\t-silent\t\tDon't write any messages\n");
-    printf( "\t-version\tDisplay version of tqtconv2ui\n");
+    printf( "\t-version\tDisplay version of tqtqtconv2ui\n");
     printf( "Supported file formats:\n" );
     for ( TQStringList::Iterator it = formats.begin(); it != formats.end(); ++it )
 	printf( "\t%s\n", (*it).latin1() );
@@ -201,7 +201,7 @@ int main( int argc, char ** argv )
     if ( !silent ) {
         printf( "TQt user interface file converter.\n" );
 	if ( unrecognized ) {
-	    printf( "tqtconv2ui: Unrecognized option\n" );
+	    printf( "tqtqtconv2ui: Unrecognized option\n" );
 	}
     }
     if ( version ) {

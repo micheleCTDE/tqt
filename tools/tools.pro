@@ -7,7 +7,7 @@ no-png {
 		      assistant \
 		      linguist
     unix:SUBDIRS	+= qtconfig \
-			tqtmergetr \
+			tqttqtmergetr \
 			qconfig \
 			maketqpf \
 			msg2tqm \

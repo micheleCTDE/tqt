@@ -157,7 +157,7 @@ etc. are totally unaffected, but code that is
 you must qualify these identifiers like this: <code>Qt::red,
 Qt::LeftButton, Qt::AlignRight</code>, etc.
 
-<p>The <code>qt/bin/tqt20fix</code> script helps to fix the code that
+<p>The <code>qt/bin/ttqt20fix</code> script helps to fix the code that
 needs adaption, though most code does not need changing.
 
 Compiling with -DQT1COMPATIBILITY will help you get going with Qt 2.x

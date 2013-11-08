@@ -5,7 +5,7 @@ SUBDIRS		= linguist \
 		  tutorial/tt3 \
 		  lrelease \
 		  lupdate \
-		  tqm2ts
+		  ttqm2ts
 CONFIG += ordered
 
 REQUIRES=full-config nocrosscompiler
