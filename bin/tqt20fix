@@ -1,14 +1,14 @@
 #!/usr/bin/perl -w
 #
 # in sh/bash/zsh:
-#    make 2>&1 | .../qt/bin/ttqt20fix
+#    make 2>&1 | .../qt/bin/tqt20fix
 # in csh/tcsh
-#    make |& .../qt/bin/ttqt20fix
+#    make |& .../qt/bin/tqt20fix
 #
-# repeat as long as ttqt20fix says to.  if your make supports the -k
+# repeat as long as tqt20fix says to.  if your make supports the -k
 # flag, that speeds up the process a bit.
 #
-# ttqt20fix tends to fix a bit over half of the remaining problems in
+# tqt20fix tends to fix a bit over half of the remaining problems in
 # each run.
 #
 # if you don't use gcc, you will need to change parseline.
@@ -222,7 +222,7 @@ while( <STDIN> ) {
 	    if ( defined( $lastfile ) ) {
 		open( O, "> $lastfile" ) ||
 		  die "cannot write to $lastfile, stopped";
-		print "ttqt20fix: writing $lastfile (changes: $changes)\n";
+		print "tqt20fix: writing $lastfile (changes: $changes)\n";
 		print O @currentfile;
 		close O;
 	    }
@@ -248,12 +248,12 @@ while( <STDIN> ) {
 if ( defined( $changes) && $changes > 0 && defined( $lastfile ) ) {
     open( O, "> $lastfile" ) ||
       die "cannot write to $lastfile, stopped";
-    print "ttqt20fix: writing $lastfile (changes: $changes)\n";
+    print "tqt20fix: writing $lastfile (changes: $changes)\n";
     print O @currentfile;
     close O;
 }
 
 
 if ( defined( $totalchanges) && $totalchanges > 0 ) {
-    print "ttqt20fix: total changes: $totalchanges\nttqt20fix: rerun recommended\n";
+    print "tqt20fix: total changes: $totalchanges\ntqt20fix: rerun recommended\n";
 }

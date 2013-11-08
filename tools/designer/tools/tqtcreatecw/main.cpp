@@ -172,8 +172,8 @@ int main( int argc, char **argv )
     //
     // After that compile the program, link it with your custom widget
     // (library or object file) and run it like this:
-    // (unix): ./tqttqtcreatecw mywidgets.cw
-    // (win32): tqttqtcreatecw mywidgets.cw
+    // (unix): ./tqtcreatecw mywidgets.cw
+    // (win32): tqtcreatecw mywidgets.cw
     //
     // After that you can import this description file into the TQt
     // Designer using the Custom-Widget Dialog (See

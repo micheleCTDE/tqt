@@ -6,8 +6,8 @@ SUBDIRS	=  uic \
 	   uilib \
 	   designer \
 	   app \
-	   tools/tqttqtcreatecw \
-	   tools/tqtqtconv2ui
+	   tools/tqtcreatecw \
+	   tools/tqtconv2ui
 
 dll:SUBDIRS *=  editor plugins
 shared:SUBDIRS *=  editor plugins

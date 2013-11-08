@@ -1,21 +1,21 @@
-.TH "tqttqtmergetr" "1" "3.0.3" "Troll Tech AS, Norway." ""
+.TH "tqtmergetr" "1" "3.0.3" "Troll Tech AS, Norway." ""
 .SH "NAME"
 .LP 
-tqttqtmergetr \- Merge changes in translations
+tqtmergetr \- Merge changes in translations
 .SH "SYNTAX"
 .LP 
-tqttqtmergetr myapp_de.po myapp.po
+tqtmergetr myapp_de.po myapp.po
 
 .SH "DESCRIPTION"
 .LP 
 When the texts in your program change as it is developed,
-a the base .po file can be regenerated using tqttqtfindtr,
-then tqttqtmergetr can be used to merge the changes into the
+a the base .po file can be regenerated using tqtfindtr,
+then tqtmergetr can be used to merge the changes into the
 other .po files: 
 
-                tqttqtmergetr myapp_de.po myapp.po
-                tqttqtmergetr myapp_fr.po myapp.po
-                tqttqtmergetr myapp_ja.po myapp.po
+                tqtmergetr myapp_de.po myapp.po
+                tqtmergetr myapp_fr.po myapp.po
+                tqtmergetr myapp_ja.po myapp.po
 
 
 The translation team then edits the new .po files to

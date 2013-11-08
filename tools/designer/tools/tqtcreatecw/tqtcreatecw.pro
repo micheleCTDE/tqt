@@ -2,7 +2,7 @@ TEMPLATE	= app
 CONFIG		+= qt warn_on release
 HEADERS		=
 SOURCES		= main.cpp
-TARGET		= tqttqtcreatecw
+TARGET		= tqtcreatecw
 
 target.path = $$bins.path
 INSTALLS += target

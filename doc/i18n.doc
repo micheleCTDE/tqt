@@ -372,8 +372,8 @@ In your application, you must \l QTranslator::load() the translation
 files appropriate for the user's language, and install them using \l
 QApplication::installTranslator().
 
-If you have been using the old Qt tools (\c tqttqtfindtr, \c msg2tqm and \c
-tqttqtmergetr), you can use \e ttqm2ts to convert your old \c .qm files.
+If you have been using the old Qt tools (\c tqtfindtr, \c msg2tqm and \c
+tqtmergetr), you can use \e tqm2ts to convert your old \c .qm files.
 
 \e linguist, \e lupdate and \e lrelease are installed in the \c bin
 subdirectory of the base directory Qt is installed into. Click Help|Manual

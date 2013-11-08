@@ -7,7 +7,7 @@ SOURCES		= main.cpp \
 DEFINES 	+= QT_INTERNAL_XML
 include( ../../../src/qt_professional.pri )
 
-TARGET		= ttqm2ts
+TARGET		= tqm2ts
 INCLUDEPATH	+= ../shared
 DESTDIR		= ../../../bin
 
