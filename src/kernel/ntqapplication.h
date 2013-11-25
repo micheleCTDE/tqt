@@ -539,12 +539,6 @@ inline TQSize TQApplication::globalStrut()
     return app_strut;
 }
 
-inline bool TQApplication::sendEvent( TQObject *receiver, TQEvent *event )
-{  if ( event ) event->spont = FALSE; return tqApp ? tqApp->notify( receiver, event ) : FALSE; }
-
-inline bool TQApplication::sendSpontaneousEvent( TQObject *receiver, TQEvent *event )
-{ if ( event ) event->spont = TRUE; return tqApp ? tqApp->notify( receiver, event ) : FALSE; }
-
 #ifdef QT_NO_TRANSLATION
 // Simple versions
 inline TQString TQApplication::translate( const char *, const char *sourceText,
