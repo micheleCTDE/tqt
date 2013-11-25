@@ -1543,11 +1543,16 @@ UnixMakefileGenerator::writePkgConfigFile()     // ### does make sense only for 
     TQString includeDir = project->first("QMAKE_PKGCONFIG_INCDIR");
     if(includeDir.isEmpty())
 	includeDir = prefix + "/include";
+    TQString pluginsDir = project->first("QMAKE_PKGCONFIG_PLUGINS");
+    if(pluginsDir.isEmpty())
+	pluginsDir = prefix + "/plugins";
 
     t << "prefix=" << prefix << endl;
     t << "exec_prefix=${prefix}\n"
       << "libdir=" << pkgConfigFixPath(libDir) << "\n"
       << "includedir=" << pkgConfigFixPath(includeDir) << endl;
+    // non-standard entry. Provides path for plugins
+    t << "pluginsdir=" << pkgConfigFixPath(pluginsDir) << endl;
     // non-standard entry. Provides useful info normally only
     // contained in the internal .qmake.cache file
     t << varGlue("CONFIG", "qt_config=", " ", "") << endl << endl;

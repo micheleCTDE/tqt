@@ -177,6 +177,7 @@ unix {
    CONFIG     += create_libtool create_pc
    QMAKE_PKGCONFIG_LIBDIR = $$target.path
    QMAKE_PKGCONFIG_INCDIR = $$headers.path
+   QMAKE_PKGCONFIG_PLUGINS = $$plugins.path
 }
 
 wince-* {
