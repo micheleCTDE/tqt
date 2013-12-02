@@ -1,6 +1,6 @@
 TEMPLATE = app
 
-LIBS    += -lqassistantclient
+LIBS    += -ltqassistantclient
 
 REQUIRES = full-config table
 

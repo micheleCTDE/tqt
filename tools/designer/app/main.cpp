@@ -186,8 +186,8 @@ int main( int argc, char *argv[] )
 	signal( SIGTERM, exitHandler );
     }
 
-    extern void qInitImages_designercore();
-    qInitImages_designercore();
+    extern void qInitImages_tqtdesignercore();
+    qInitImages_tqtdesignercore();
 
     TQSettings config;
     TQString keybase = DesignerApplication::settingsKey();

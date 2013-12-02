@@ -156,8 +156,8 @@ MainWindow::MainWindow( bool asClient, bool single, const TQString &plgDir )
       fileFilter( tr( "TQt User-Interface Files (*.ui)" ) ), client( asClient ),
       previewing( FALSE ), databaseAutoEdit( FALSE ), autoSaveEnabled( FALSE ), autoSaveInterval( 1800 )
 {
-    extern void qInitImages_designercore();
-    qInitImages_designercore();
+    extern void qInitImages_tqtdesignercore();
+    qInitImages_tqtdesignercore();
 
     self = this;
     setPluginDirectory( plgDir );

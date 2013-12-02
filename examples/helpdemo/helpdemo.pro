@@ -1,7 +1,7 @@
 TEMPLATE = app
 
 CONFIG	+= qt warn_on
-LIBS    += -lqassistantclient
+LIBS    += -ltqassistantclient
 unix {
   UI_DIR = .ui
   MOC_DIR = .moc

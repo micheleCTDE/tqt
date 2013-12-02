@@ -12,9 +12,9 @@ VERSION		= 1.0.0
 INCLUDEPATH	+= ../../interfaces ../../editor $$QT_BUILD_TREE/tools/designer/editor
 
 hpux-* {
-	LIBS += $$QT_BUILD_TREE/lib/libeditor.a
+	LIBS += $$QT_BUILD_TREE/lib/libtqteditor.a
 } else {
-	LIBS    += -L$$QT_BUILD_TREE/lib -leditor
+	LIBS    += -L$$QT_BUILD_TREE/lib -ltqteditor
 }
 
 target.path += $$plugins.path/designer

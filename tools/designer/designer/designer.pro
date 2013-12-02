@@ -7,7 +7,7 @@ CONFIG 		-= dll
    CONFIG          += dll
 }
 
-TARGET	= designercore
+TARGET	= tqtdesignercore
 
 DEFINES	+= DESIGNER
 DEFINES += QT_INTERNAL_XML
@@ -420,11 +420,11 @@ INCLUDEPATH	+= ../shared ../uilib
 LIBS            += -L$$QT_BUILD_TREE/lib -ltqui
 
 hpux-acc* {
-	LIBS            += $$QT_BUILD_TREE/lib/libqassistantclient.a
+	LIBS            += $$QT_BUILD_TREE/lib/libtqassistantclient.a
 }
 
 !hpux-acc* {
-	LIBS		+= -lqassistantclient
+	LIBS		+= -ltqassistantclient
 }
 
 TRANSLATIONS	= designer_de.ts designer_fr.ts

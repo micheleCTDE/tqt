@@ -24,7 +24,7 @@ SOURCES		= editor.cpp \
 
 FORMS		= preferences.ui
 
-TARGET		= editor
+TARGET		= tqteditor
 DESTDIR		= ../../../lib
 VERSION		= 1.0.0
 

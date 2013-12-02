@@ -35,7 +35,7 @@ DESTDIR		= ../../../bin
 TARGET		= tqlinguist
 
 
-LIBS	+= -L$$QT_BUILD_TREE/lib -lqassistantclient
+LIBS	+= -L$$QT_BUILD_TREE/lib -ltqassistantclient
 
 win32:RC_FILE	= linguist.rc
 

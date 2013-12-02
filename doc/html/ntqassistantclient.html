@@ -81,12 +81,12 @@ emitted. Similarly when closeAssistant() is called,
 <a href="#assistantClosed">assistantClosed</a>() is emitted. In either case, if an error occurs,
 <a href="#error">error</a>() is emitted.
 <p> This class is not included in the TQt library itself. To use it you
-must link against <tt>libqassistantclient.a</tt> (Unix) or <tt>qassistantclient.lib</tt> (Windows), which is built into <tt>INSTALL/lib</tt>
+must link against <tt>libtqassistantclient.a</tt> (Unix) or <tt>qassistantclient.lib</tt> (Windows), which is built into <tt>INSTALL/lib</tt>
 if you built the TQt tools (<tt>INSTALL</tt> is the directory where TQt is
 installed). If you use qmake, then you can simply add the following
 line to your pro file:
 <p> <pre>
-        LIBS += -lqassistantclient
+        LIBS += -ltqassistantclient
     </pre>
  
 <p> See also "Adding Documentation to TQt Assistant" in the <a href="assistant.html">TQt Assistant manual</a>.
