@@ -204,13 +204,15 @@ static int dock_strut( TQDockWindow *w, TQt::Orientation o )
 {
     if ( o != TQt::Horizontal ) {
 	int wid;
-	if ( ( wid = w->fixedExtent().width() ) != -1 )
+	if ( ( wid = w->fixedExtent().width() ) != -1 ) {
 	    return TQMAX( wid, TQMAX( w->minimumSize().width(), w->minimumSizeHint().width() ) );
+	}
 	return TQMAX( w->sizeHint().width(), TQMAX( w->minimumSize().width(), w->minimumSizeHint().width() ) );
     } else {
 	int hei;
-	if ( ( hei = w->fixedExtent().height() ) != -1 )
+	if ( ( hei = w->fixedExtent().height() ) != -1 ) {
 	    return TQMAX( hei, TQMAX( w->minimumSizeHint().height(), w->minimumSize().height() ) );
+	}
 	return TQMAX( w->sizeHint().height(), TQMAX( w->minimumSizeHint().height(), w->minimumSize().height() ) );
     }
 }

@@ -68,6 +68,9 @@ struct TQUObject;
 class TQThread;
 #endif
 
+class TQStyleControlElementData;
+class TQStyleControlElementDataPrivate;
+
 class Q_EXPORT TQObject: public TQt
 {
     TQ_OBJECT
@@ -139,6 +142,9 @@ public:
 
     void	 dumpObjectTree();
     void	 dumpObjectInfo();
+
+    TQStyleControlElementData* controlElementDataObject();
+    TQStyleControlElementDataPrivate* controlElementDataPrivateObject();
 
 #ifndef QT_NO_PROPERTIES
     virtual bool setProperty( const char *name, const TQVariant& value );

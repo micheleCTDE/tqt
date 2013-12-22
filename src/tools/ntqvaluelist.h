@@ -250,6 +250,7 @@ public:
     NodePtr find( NodePtr start, const T& x ) const;
     int findIndex( NodePtr start, const T& x ) const;
     uint contains( const T& x ) const;
+    bool containsYesNo( const T& x ) const;
     uint remove( const T& x );
     NodePtr at( size_type i ) const;
     void clear();
@@ -352,6 +353,19 @@ Q_INLINE_TEMPLATES uint TQValueListPrivate<T>::contains( const T& x ) const
 	++first;
     }
     return result;
+}
+
+template <class T>
+Q_INLINE_TEMPLATES bool TQValueListPrivate<T>::containsYesNo( const T& x ) const
+{
+    Iterator first = Iterator( node->next );
+    Iterator last = Iterator( node );
+    while( first != last) {
+	if ( *first == x )
+	    return true;
+	++first;
+    }
+    return false;
 }
 
 template <class T>
@@ -547,6 +561,7 @@ public:
     const_iterator find ( const_iterator it, const T& x ) const { return const_iterator( sh->find( it.node, x ) ); }
     int findIndex( const T& x ) const { return sh->findIndex( sh->node->next, x) ; }
     size_type contains( const T& x ) const { return sh->contains( x ); }
+    bool containsYesNo( const T& x ) const { return sh->containsYesNo( x ); }
 
     size_type count() const { return sh->nodes; }
 

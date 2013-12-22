@@ -410,7 +410,7 @@ void TQThread::start(Priority priority)
     d->args[1] = d;
 #if defined(QT_USE_GLIBMAINLOOP)
     // The correct thread_id is set in TQThreadInstance::start using the value of d->args[1]
-    d->thread_id = NULL;
+    d->thread_id = 0;
 
     // Legacy glib versions require this threading system initialization call
     if (!GLIB_CHECK_VERSION (2, 32, 0)) {
