@@ -287,9 +287,14 @@ class Q_EXPORT TQStyleControlElementData {
 		TQ_UINT32 topLevelWidgetFlags;
 		TQPixmap paletteBgPixmap;
 
+#ifdef ENABLE_TQSTYLECONTROLELEMENTDATA_SLOW_COPY
+	public:
+		TQStyleControlElementData(const TQStyleControlElementData&);
+#else // ENABLE_TQSTYLECONTROLELEMENTDATA_SLOW_COPY
 	private:
 		// Disable copy constructor
 		TQStyleControlElementData(const TQStyleControlElementData&);
+#endif // ENABLE_TQSTYLECONTROLELEMENTDATA_SLOW_COPY
 
 };
 
