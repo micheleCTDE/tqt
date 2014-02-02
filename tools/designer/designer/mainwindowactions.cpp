@@ -1188,7 +1188,7 @@ void MainWindow::projectInsertFile()
     fileOpen( "", "" );
 }
 
-void MainWindow::fileOpen( const TQString &filter, const TQString &extension, const TQString &fn, bool inProject  )
+Q_EXPORT void MainWindow::fileOpen( const TQString &filter, const TQString &extension, const TQString &fn, bool inProject  )
 {
     statusBar()->message( tr( "Open a file...") );
 
@@ -1291,7 +1291,7 @@ void MainWindow::fileOpen( const TQString &filter, const TQString &extension, co
     }
 }
 
-FormWindow *MainWindow::openFormWindow( const TQString &filename, bool validFileName, FormFile *ff )
+Q_EXPORT FormWindow *MainWindow::openFormWindow( const TQString &filename, bool validFileName, FormFile *ff )
 {
     if ( filename.isEmpty() )
 	return 0;
