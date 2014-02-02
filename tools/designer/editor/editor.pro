@@ -1,6 +1,6 @@
 TEMPLATE	= lib
-CONFIG		+= qt warn_on staticlib
-CONFIG		-= dll
+CONFIG		+= qt warn_on
+CONFIG		+= dll
 HEADERS		= editor.h  \
 		  parenmatcher.h  \
 		  completion.h \

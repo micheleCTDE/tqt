@@ -3,8 +3,7 @@ TARGET		= tqassistantclient
 VERSION		= 1.0
 
 CONFIG		+= qt warn_on release
-CONFIG		+= staticlib
-CONFIG		-= dll
+CONFIG		+= dll
 
 SOURCES		= qassistantclient.cpp
 HEADERS         += $$QT_SOURCE_TREE/include/ntqassistantclient.h

@@ -1,7 +1,7 @@
 TEMPLATE	= lib
 
-CONFIG		+= qt warn_on staticlib qmake_cache
-CONFIG 		-= dll
+CONFIG		+= qt warn_on qmake_cache
+CONFIG 		+= dll
 !force_static:!win32:contains(QT_PRODUCT,qt-internal) {
    CONFIG          -= staticlib
    CONFIG          += dll
