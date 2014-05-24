@@ -250,5 +250,11 @@ sql {
             SOURCES += $$SQL_CPP/drivers/sqlite/qsql_sqlite.cpp
             DEFINES += QT_SQL_SQLITE
         }
+
+        contains(sql-drivers, sqlite3) {
+            HEADERS += $$SQL_CPP/drivers/sqlite3/qsql_sqlite3.h
+            SOURCES += $$SQL_CPP/drivers/sqlite3/qsql_sqlite3.cpp
+            DEFINES += QT_SQL_SQLITE3
+        }
 }
 

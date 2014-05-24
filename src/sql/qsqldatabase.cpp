@@ -68,6 +68,9 @@
 #ifdef QT_SQL_SQLITE
 #include "drivers/sqlite/qsql_sqlite.h"
 #endif
+#ifdef QT_SQL_SQLITE3
+#include "drivers/sqlite3/qsql_sqlite3.h"
+#endif
 #ifdef QT_SQL_IBASE
 #include "drivers/ibase/qsql_ibase.h"
 #endif
@@ -525,6 +528,10 @@ TQStringList TQSqlDatabase::drivers()
     if ( !l.contains( "TQSQLITE" ) )
 	l << "TQSQLITE";
 #endif
+#ifdef QT_SQL_SQLITE3
+    if ( !l.contains( "TQSQLITE3" ) )
+	l << "TQSQLITE3";
+#endif
 #ifdef QT_SQL_IBASE
     if ( !l.contains( "TQIBASE" ) )
 	l << "TQIBASE";
@@ -663,6 +670,11 @@ void TQSqlDatabase::init( const TQString& type, const TQString& )
 #ifdef QT_SQL_SQLITE
 	if ( type == "TQSQLITE" )
 	    d->driver = new TQSQLiteDriver();
+#endif
+
+#ifdef QT_SQL_SQLITE3
+	if ( type == "TQSQLITE3" )
+	    d->driver = new TQSQLite3Driver();
 #endif
 
 #ifdef QT_SQL_IBASE
