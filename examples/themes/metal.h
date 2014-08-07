@@ -26,14 +26,14 @@ class MetalStyle : public TQWindowsStyle
 {
 public:
     MetalStyle();
-    void applicationPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
-    void applicationUnPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
-    void polish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
-    void unPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
+    void applicationPolish( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void * );
+    void applicationUnPolish( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void * );
+    void polish( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void * );
+    void unPolish( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void * );
 
     void drawPrimitive( PrimitiveElement pe,
 			TQPainter *p,
-			TQStyleControlElementData ceData,
+			const TQStyleControlElementData &ceData,
 			ControlElementFlags elementFlags,
 			const TQRect &r,
 			const TQColorGroup &cg,
@@ -42,7 +42,7 @@ public:
 
     void drawControl( ControlElement element,
 		      TQPainter *p,
-		      TQStyleControlElementData ceData,
+		      const TQStyleControlElementData &ceData,
 		      ControlElementFlags elementFlags,
 		      const TQRect &r,
 		      const TQColorGroup &cg,
@@ -52,7 +52,7 @@ public:
 
     void drawComplexControl( ComplexControl cc,
 			     TQPainter *p,
-			     TQStyleControlElementData ceData,
+			     const TQStyleControlElementData &ceData,
 			     ControlElementFlags elementFlags,
 			     const TQRect &r,
 			     const TQColorGroup &cg,
@@ -61,7 +61,7 @@ public:
 			     SCFlags subActive = SC_None,
 			     const TQStyleOption& = TQStyleOption::Default,
 			     const TQWidget *widget = 0 ) const;
-    int pixelMetric( PixelMetric, TQStyleControlElementData ceData, ControlElementFlags elementFlags, const TQWidget * = 0 ) const;
+    int pixelMetric( PixelMetric, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget * = 0 ) const;
 
 
 private:

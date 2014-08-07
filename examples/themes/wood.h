@@ -26,14 +26,14 @@ class NorwegianWoodStyle : public TQWindowsStyle
 {
 public:
     NorwegianWoodStyle();
-    void applicationPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
-    void polish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
-    void unPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
-    void applicationUnPolish( TQStyleControlElementData ceData, ControlElementFlags elementFlags, void * );
+    void applicationPolish( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void * );
+    void polish( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void * );
+    void unPolish( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void * );
+    void applicationUnPolish( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void * );
 
     void drawPrimitive( PrimitiveElement pe,
 			TQPainter *p,
-			TQStyleControlElementData ceData,
+			const TQStyleControlElementData &ceData,
 			ControlElementFlags elementFlags,
 			const TQRect &r,
 			const TQColorGroup &cg,
@@ -42,7 +42,7 @@ public:
 
     void drawControl( ControlElement element,
 		      TQPainter *p,
-		      TQStyleControlElementData ceData,
+		      const TQStyleControlElementData &ceData,
 		      ControlElementFlags elementFlags,
 		      const TQRect &r,
 		      const TQColorGroup &cg,
@@ -52,7 +52,7 @@ public:
 
     void drawControlMask( ControlElement element,
 			  TQPainter *p,
-			  TQStyleControlElementData ceData,
+			  const TQStyleControlElementData &ceData,
 			  ControlElementFlags elementFlags,
 			  const TQRect &r,
 			  const TQStyleOption& = TQStyleOption::Default,
@@ -60,7 +60,7 @@ public:
 
     void drawComplexControl( ComplexControl cc,
 			     TQPainter *p,
-			     TQStyleControlElementData ceData,
+			     const TQStyleControlElementData &ceData,
 			     ControlElementFlags elementFlags,
 			     const TQRect &r,
 			     const TQColorGroup &cg,
@@ -79,17 +79,17 @@ public:
 				 const TQWidget *widget = 0 ) const;
 
     TQRect querySubControlMetrics( ComplexControl control,
-				  TQStyleControlElementData ceData,
+				  const TQStyleControlElementData &ceData,
 				  ControlElementFlags elementFlags,
 				  SubControl sc,
 				  const TQStyleOption& = TQStyleOption::Default,
 				  const TQWidget *widget = 0 ) const;
 
-    TQRect subRect( SubRect r, const TQStyleControlElementData ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
+    TQRect subRect( SubRect r, const TQStyleControlElementData &ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
 
 
 private:
-    void drawSemicircleButton(TQPainter *p, TQStyleControlElementData ceData, ControlElementFlags elementFlags, const TQRect &r, int dir,
+    void drawSemicircleButton(TQPainter *p, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQRect &r, int dir,
 			      bool sunken, const TQColorGroup &g ) const;
     TQPalette oldPalette;
     TQPixmap *sunkenDark;

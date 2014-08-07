@@ -2355,12 +2355,21 @@ bool TQStyle::eventFilter(TQObject *o, TQEvent *e) {
 		ControlElementFlags elementFlags = m_objectEventSourceFlagsToHandlerMap[o];
 		bool ret;
 		TQWidget* w = dynamic_cast<TQWidget*>(o);
-		if ((w) && (e->type() == TQEvent::Paint)) {
-			TQPainter p(w);
-			TQPainter* activePainterOrig = ceData.activePainter;
-			const_cast<TQStyleControlElementData&>(ceData).activePainter = &p;
-			ret = handler->objectEventHandler(ceData, elementFlags, o, e);
-			const_cast<TQStyleControlElementData&>(ceData).activePainter = activePainterOrig;
+		if (w) {
+			// Update ceData as widget parameters may have changed
+			// If not done glitches may appear such as those present in Bug 1816
+			populateControlElementDataFromWidget(w, TQStyleOption());
+			const TQStyleControlElementData &widgetCEData = *(w->controlElementDataObject());
+			if (e->type() == TQEvent::Paint) {
+				TQPainter p(w);
+				TQPainter* activePainterOrig = widgetCEData.activePainter;
+				const_cast<TQStyleControlElementData&>(widgetCEData).activePainter = &p;
+				ret = handler->objectEventHandler(widgetCEData, elementFlags, o, e);
+				const_cast<TQStyleControlElementData&>(widgetCEData).activePainter = activePainterOrig;
+			}
+			else {
+				ret = handler->objectEventHandler(widgetCEData, elementFlags, o, e);
+			}
 		}
 		else {
 			ret = handler->objectEventHandler(ceData, elementFlags, o, e);
