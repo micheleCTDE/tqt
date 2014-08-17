@@ -1244,7 +1244,7 @@ TQMetaObjectCleanUp::~TQMetaObjectCleanUp()
 void TQMetaObjectCleanUp::setMetaObject( TQMetaObject *&mo )
 {
 #if defined(QT_CHECK_RANGE)
-    if ( metaObject )
+    if (metaObject && metaObject != &mo)
 	tqWarning( "TQMetaObjectCleanUp::setMetaObject: Double use of TQMetaObjectCleanUp!" );
 #endif
     metaObject = &mo;
