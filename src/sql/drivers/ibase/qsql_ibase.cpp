@@ -848,6 +848,17 @@ void TQIBaseDriver::close()
     }
 }
 
+bool TQIBaseDriver::ping()
+{
+    if ( !isOpen() ) {
+        return FALSE;
+    }
+
+    // FIXME
+    // Implement ping if available
+    return TRUE;
+}
+
 TQSqlQuery TQIBaseDriver::createQuery() const
 {
     return TQSqlQuery(new TQIBaseResult(this));

@@ -72,6 +72,7 @@ public:
 	    const TQString & host,
 	    int port ) { return open (db, user, password, host, port, TQString()); }
     void close();
+    bool ping();
     TQSqlQuery createQuery() const;
     bool beginTransaction();
     bool commitTransaction();

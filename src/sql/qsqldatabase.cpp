@@ -144,6 +144,7 @@ public:
 	return FALSE;
     }
     void    close() {}
+    bool    ping() { return TRUE; }
     TQSqlQuery createQuery() const { return TQSqlQuery( new TQNullResult(this) ); }
 };
 
@@ -793,6 +794,15 @@ bool TQSqlDatabase::open( const TQString& user, const TQString& password )
 void TQSqlDatabase::close()
 {
     d->driver->close();
+}
+
+/*!
+    Sends a ping to the database server.
+*/
+
+bool TQSqlDatabase::ping()
+{
+    return d->driver->ping();
 }
 
 /*!

@@ -95,6 +95,7 @@ public:
     bool		open();
     bool		open( const TQString& user, const TQString& password );
     void		close();
+    bool		ping();
     bool		isOpen() const;
     bool		isOpenError() const;
     TQStringList		tables() const;

@@ -336,6 +336,17 @@ void TQSQLite3Driver::close()
     }
 }
 
+bool TQSQLite3Driver::ping()
+{
+    if ( !isOpen() ) {
+        return FALSE;
+    }
+
+    // FIXME
+    // Implement ping if available
+    return TRUE;
+}
+
 TQSqlQuery TQSQLite3Driver::createQuery() const
 {
     return TQSqlQuery(new TQSQLite3Result(this));

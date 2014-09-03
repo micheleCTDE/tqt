@@ -98,6 +98,7 @@ public:
 				      const TQString & host = TQString::null,
 				      int port = -1 ) = 0;
     virtual void		close() = 0;
+    virtual bool		ping() = 0;
     virtual TQSqlQuery		createQuery() const = 0;
 
     // ### remove for 4.0

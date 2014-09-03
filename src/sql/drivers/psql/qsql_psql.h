@@ -98,6 +98,7 @@ public:
 				const TQString & host = TQString::null,
 				int port = -1 );
     void		close();
+    bool		ping();
     TQSqlQuery		createQuery() const;
     TQStringList		tables( const TQString& user ) const;
     TQSqlIndex		primaryIndex( const TQString& tablename ) const;

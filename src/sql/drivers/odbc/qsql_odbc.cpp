@@ -1490,6 +1490,13 @@ void TQODBCDriver::close()
     setOpenError( FALSE );
 }
 
+bool TQODBCDriver::ping()
+{
+    // FIXME
+    // Implement ping if supported
+    return TRUE;
+}
+
 void TQODBCDriver::cleanup()
 {
     SQLRETURN r;
