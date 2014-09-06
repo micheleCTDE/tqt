@@ -461,7 +461,9 @@ TQLineEdit::~TQLineEdit()
 {
     if ((d->echoMode == NoEcho) || (d->echoMode == Password) || (d->echoMode == PasswordThreeStars)) {
 	d->text.fill(TQChar(0));
+#if defined(Q_OS_LINUX)
 	munlock(d->text.d->unicode, LINUX_MEMLOCK_LIMIT_BYTES);
+#endif
     }
     delete [] d->maskData;
     delete d;
