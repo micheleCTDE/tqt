@@ -102,6 +102,8 @@ public:
     TQTextStream &operator<<( unsigned int );
     TQTextStream &operator<<( signed long );
     TQTextStream &operator<<( unsigned long );
+    TQTextStream &operator<<( signed long long );
+    TQTextStream &operator<<( unsigned long long );
     TQTextStream &operator<<( float );
     TQTextStream &operator<<( double );
     TQTextStream &operator<<( const char* );
@@ -155,7 +157,8 @@ public:
 private:
     long	input_int();
     void	init();
-    TQTextStream &output_int( int, ulong, bool );
+    TQTextStream &output_int( int, unsigned long long, bool );
+ 
     TQIODevice	*dev;
 
     int		fflags;

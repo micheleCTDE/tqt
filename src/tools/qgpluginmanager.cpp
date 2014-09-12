@@ -323,6 +323,8 @@ void TQGPluginManager::addLibraryPath( const TQString& path )
     TQString filter = "*.dylib; *.so; *.bundle";
 #elif defined(Q_OS_HPUX)
     TQString filter = "*.sl";
+#elif defined(Q_OS_OPENBSD)
+    TQString filter = "*.so; *.so.*";
 #elif defined(Q_OS_UNIX)
     TQString filter = "*.so";
 #endif

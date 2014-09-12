@@ -655,13 +655,11 @@ Q_INLINE_TEMPLATES TQDataStream& operator>>( TQDataStream& s, TQValueList<T>& l 
     l.clear();
     TQ_UINT32 c;
     s >> c;
-    for( TQ_UINT32 i = 0; i < c; ++i )
+    for( TQ_UINT32 i = 0; i < c && !s.atEnd(); ++i )
     {
 	T t;
 	s >> t;
 	l.append( t );
-	if ( s.atEnd() )
-	    break;
     }
     return s;
 }
