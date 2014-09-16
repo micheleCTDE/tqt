@@ -504,6 +504,8 @@ private:
 			const TQPoint &relativeTo,
 			const TQIconViewItem *item ) const;
     TQBitmap mask( TQPixmap *pix ) const;
+    int visibleWidthSB() const;
+    int visibleHeightSB() const;
 
     TQIconViewPrivate *d;
 
