@@ -96,7 +96,7 @@ protected:
     virtual bool setIndicator( TQString & progress_str, int progress,
 			       int totalSteps );
     void styleChange( TQStyle& );
-    bool	requireRepaint( int newProgress ) const;
+    bool	repaintRequired() const;
 
 private:
     int		total_steps;
