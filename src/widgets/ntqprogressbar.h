@@ -65,6 +65,7 @@ class Q_EXPORT TQProgressBar : public TQFrame
 public:
     TQProgressBar( TQWidget* parent=0, const char* name=0, WFlags f=0 );
     TQProgressBar( int totalSteps, TQWidget* parent=0, const char* name=0, WFlags f=0 );
+    virtual ~TQProgressBar();
 
     int		totalSteps() const;
     int		progress()   const;
@@ -95,6 +96,7 @@ protected:
     virtual bool setIndicator( TQString & progress_str, int progress,
 			       int totalSteps );
     void styleChange( TQStyle& );
+    bool	requireRepaint( int newProgress ) const;
 
 private:
     int		total_steps;
