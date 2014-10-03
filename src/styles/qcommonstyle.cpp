@@ -404,6 +404,9 @@ const TQStyleControlElementData &populateControlElementDataFromWidget(const TQWi
 					if (iconSet) {
 						ceData.iconSet = *iconSet;
 					}
+					else {
+						ceData.iconSet = TQIconSet();
+					}
 					if (fgPixmap) {
 						ceData.fgPixmap = *fgPixmap;
 					}
@@ -537,6 +540,9 @@ const TQStyleControlElementData &populateControlElementDataFromWidget(const TQWi
 					ceData.textLabel = header->label(section);
 					if (iconSet) {
 						ceData.iconSet = *iconSet;
+					}
+					else {
+						ceData.iconSet = TQIconSet();
 					}
 				}
 			}
