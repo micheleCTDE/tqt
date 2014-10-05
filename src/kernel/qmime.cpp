@@ -139,8 +139,9 @@ bool TQMimeSource::provides(const char* mimeType) const
 {
     const char* fmt;
     for (int i=0; (fmt = format(i)); i++) {
-	if ( !tqstricmp(mimeType,fmt) )
+	if ( !tqstricmp(mimeType,fmt) ) {
 	    return TRUE;
+	}
     }
     return FALSE;
 }
