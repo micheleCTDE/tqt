@@ -57,7 +57,7 @@ ApplicationWindow::ApplicationWindow()
                      "Click this button to open a <em>new file</em>. <br>"
                      "You can also select the <b>Open</b> command "
                      "from the <b>File</b> menu.</p>";
-    TQMimeSourceFactory::defaultFactory()->setPixmap( "fileopen",
+    TQMimeSourceFactory::defaultFactory()->setPixmap( "document-open",
                           fileOpenAction->iconSet().pixmap() );
     fileOpenAction->setWhatsThis( fileOpenText );
 

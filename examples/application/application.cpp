@@ -67,7 +67,7 @@ ApplicationWindow::ApplicationWindow()
 
     TQWhatsThis::add( fileOpen, fileOpenText );
 
-    TQMimeSourceFactory::defaultFactory()->setPixmap( "fileopen", openIcon );
+    TQMimeSourceFactory::defaultFactory()->setPixmap( "document-open", openIcon );
 
     const char * fileSaveText = "<p>Click this button to save the file you "
                  "are editing. You will be prompted for a file name.\n"

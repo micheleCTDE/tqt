@@ -232,10 +232,10 @@ function, as its mouse interface is unusual.
 </pre>
 <p> With the above line we add the "What's This?" help-text to the 
 <em>fileOpen</em> button...
-<p> <pre>        TQMimeSourceFactory::<a href="qmimesourcefactory.html#defaultFactory">defaultFactory</a>()-&gt;setPixmap( "fileopen", openIcon );
+<p> <pre>        TQMimeSourceFactory::<a href="qmimesourcefactory.html#defaultFactory">defaultFactory</a>()-&gt;setPixmap( "document-open", openIcon );
 </pre>
 <p> ... and tell the rich-text engine that when a help-text (like the one
-saved in <em>fileOpenText</em>) requests an image named "fileopen", the <em>openIcon</em> pixmap is used.
+saved in <em>fileOpenText</em>) requests an image named "document-open", the <em>openIcon</em> pixmap is used.
 <p> <pre>        const char * fileSaveText = "&lt;p&gt;Click this button to save the file you "
                      "are editing. You will be prompted for a file name.\n"
                      "You can also select the &lt;b&gt;Save&lt;/b&gt; command "
