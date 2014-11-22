@@ -1222,7 +1222,7 @@ TQSize TQPopupMenu::updateSize(bool force_update, bool do_resize)
 		continue;
 
 	    int itemh = itemHeight( mi );
-	    
+
 	    sz = style().sizeFromContents(TQStyle::CT_PopupMenuItem, this,
 					  TQSize(0, itemh), TQStyleOption(mi,maxPMWidth));
 	    sz = sz.expandedTo(TQSize(itemw, sz.height()));
@@ -1233,7 +1233,7 @@ TQSize TQPopupMenu::updateSize(bool force_update, bool do_resize)
 		y = contentsRect().y();
 		x +=itemw;
 	    }
-	    if ( mi->widget() ) 
+	    if ( mi->widget() )
 		mi->widget()->setGeometry( x, y, itemw, mi->widget()->height() );
 	    y += itemh;
 	}

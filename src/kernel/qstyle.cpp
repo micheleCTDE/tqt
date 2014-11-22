@@ -783,7 +783,7 @@ void TQStyle::polish( TQPalette&)
 */
 void TQStyle::polishPopupMenu( TQPopupMenu *pm ) {
 	const TQStyleControlElementData &ceData = populateControlElementDataFromWidget(pm, TQStyleOption());
-	unPolish(ceData, getControlElementFlagsForObject(pm, TQStyleOption()), pm);
+	polish(ceData, getControlElementFlagsForObject(pm, TQStyleOption()), pm);
 }
 
 /*!
