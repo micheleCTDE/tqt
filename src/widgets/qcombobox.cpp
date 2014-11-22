@@ -1687,6 +1687,8 @@ void TQComboBox::popDownListBox()
 	repaint( FALSE );
     }
     d->poppedUp = FALSE;
+
+    update();
 }
 
 
