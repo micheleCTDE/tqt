@@ -4,6 +4,7 @@
 **
 ** Created : 920609
 **
+** Copyright (C) 2015 Timothy Pearson. All rights reserved.
 ** Copyright (C) 1992-2008 Trolltech ASA.  All rights reserved.
 **
 ** This file is part of the tools module of the TQt GUI Toolkit.
@@ -63,6 +64,9 @@
 #endif
 #endif
 
+#ifndef QT_NO_SPRINTF
+#include <stdarg.h>
+#endif
 
 /*****************************************************************************
   TQString class
@@ -452,6 +456,11 @@ public:
     TQString    &sprintf( const char* format, ... )
 #if defined(Q_CC_GNU) && !defined(__INSURE__)
         __attribute__ ((format (printf, 2, 3)))
+#endif
+        ;
+    TQString    &vsprintf(const char *format, va_list ap)
+#if defined(Q_CC_GNU) && !defined(__INSURE__)
+        __attribute__ ((format (printf, 2, 0)))
 #endif
         ;
 #endif

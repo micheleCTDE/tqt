@@ -4,6 +4,7 @@
 **
 ** Created : 920722
 **
+** Copyright (C) 2015 Timothy Pearson. All rights reserved.
 ** Copyright (C) 1992-2008 Trolltech ASA.  All rights reserved.
 **
 ** This file is part of the tools module of the TQt GUI Toolkit.
@@ -2604,18 +2605,26 @@ TQString TQString::multiArg( int numArgs, const TQString& a1, const TQString& a2
 */
 
 #ifndef QT_NO_SPRINTF
-TQString &TQString::sprintf( const char* cformat, ... )
+TQString &TQString::sprintf(const char *cformat, ...)
 {
-    TQLocale locale(TQLocale::C);
-
     va_list ap;
-    va_start( ap, cformat );
+    va_start(ap, cformat);
 
     if ( !cformat || !*cformat ) {
 	// TQt 1.x compat
 	*this = fromLatin1( "" );
 	return *this;
     }
+
+    TQString &s = vsprintf(cformat, ap);
+
+    va_end(ap);
+    return s;
+}
+
+TQString &TQString::vsprintf( const char* cformat, va_list ap )
+{
+    TQLocale locale(TQLocale::C);
 
     // Parse cformat
 
@@ -2933,7 +2942,6 @@ TQString &TQString::sprintf( const char* cformat, ... )
 	    result.append(subst.rightJustify(width));
     }
 
-    va_end(ap);
     *this = result;
 
     return *this;
