@@ -791,12 +791,6 @@ class TQDataStream;
 #ifndef TQT_MODULE_DIALOGS
 # define QT_NO_DIALOG
 #endif
-#ifndef TQT_MODULE_ICONVIEW
-# define QT_NO_ICONVIEW
-#endif
-#ifndef TQT_MODULE_WORKSPACE
-# define QT_NO_WORKSPACE
-#endif
 #ifndef TQT_MODULE_NETWORK
 #define QT_NO_NETWORK
 #endif

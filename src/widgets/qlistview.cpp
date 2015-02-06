@@ -2351,7 +2351,7 @@ void TQListViewItem::ignoreDoubleClick()
     item \a i, similar to the TQWidget::enterEvent() function.
 */
 
-// ### bug here too? see qiconview.cppp onItem/onViewport
+// ### bug here too? see qiconview.cpp onItem/onViewport
 
 /*!
     \fn void  TQListView::onViewport()

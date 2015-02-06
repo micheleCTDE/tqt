@@ -55,12 +55,6 @@
 
 #ifndef QT_NO_ICONVIEW
 
-#if !defined( TQT_MODULE_ICONVIEW ) || defined( QT_INTERNAL_ICONVIEW )
-#define TQM_EXPORT_ICONVIEW
-#else
-#define TQM_EXPORT_ICONVIEW Q_EXPORT
-#endif
-
 class TQIconView;
 class TQPainter;
 class TQMimeSource;
@@ -78,7 +72,7 @@ class TQIconDragPrivate;
 
 #ifndef QT_NO_DRAGANDDROP
 
-class TQM_EXPORT_ICONVIEW TQIconDragItem
+class Q_EXPORT TQIconDragItem
 {
 public:
     TQIconDragItem();
@@ -92,7 +86,7 @@ private:
 
 };
 
-class TQM_EXPORT_ICONVIEW TQIconDrag : public TQDragObject
+class Q_EXPORT TQIconDrag : public TQDragObject
 {
     TQ_OBJECT
 public:
@@ -122,7 +116,7 @@ private:
 class TQIconViewToolTip;
 class TQIconViewItemPrivate;
 
-class TQM_EXPORT_ICONVIEW TQIconViewItem : public TQt
+class Q_EXPORT TQIconViewItem : public TQt
 {
     friend class TQIconView;
     friend class TQIconViewToolTip;
@@ -269,7 +263,7 @@ private:
 
 class TQIconViewPrivate;          /* don't touch */
 
-class TQM_EXPORT_ICONVIEW TQIconView : public TQScrollView
+class Q_EXPORT TQIconView : public TQScrollView
 {
     friend class TQIconViewItem;
     friend class TQIconViewPrivate;

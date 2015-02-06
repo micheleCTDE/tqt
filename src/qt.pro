@@ -31,7 +31,6 @@ WIDGETS_CPP	= widgets
 SQL_CPP	        = sql
 TABLE_CPP	= table
 DIALOGS_CPP	= dialogs
-ICONVIEW_CPP	= iconview
 NETWORK_CPP	= network
 OPENGL_CPP	= opengl
 TOOLS_CPP	= tools
@@ -49,7 +48,6 @@ win32 {
 		WIDGETS_H	= $$WIDGETS_CPP
 		TABLE_H		= $$TABLE_CPP
 		DIALOGS_H	= $$DIALOGS_CPP
-		ICONVIEW_H	= $$ICONVIEW_CPP
 		NETWORK_H	= $$NETWORK_CPP
 		OPENGL_H	= $$OPENGL_CPP
 		TOOLS_H		= $$TOOLS_CPP
@@ -66,7 +64,6 @@ win32 {
 		WIDGETS_H	= $$WIN_ALL_H
 		TABLE_H		= $$WIN_ALL_H
 		DIALOGS_H	= $$WIN_ALL_H
-		ICONVIEW_H	= $$WIN_ALL_H
 		NETWORK_H	= $$WIN_ALL_H
 		OPENGL_H	= $$WIN_ALL_H
 		TOOLS_H		= $$WIN_ALL_H
@@ -95,7 +92,6 @@ unix {
 	SQL_H		= $$SQL_CPP
 	TABLE_H		= $$TABLE_CPP
 	DIALOGS_H	= $$DIALOGS_CPP
-	ICONVIEW_H	= $$ICONVIEW_CPP
 	NETWORK_H	= $$NETWORK_CPP
 	OPENGL_H	= $$OPENGL_CPP
 	TOOLS_H		= $$TOOLS_CPP
@@ -117,7 +113,7 @@ embedded {
 }
 
 DEPENDPATH += ;$$NETWORK_H;$$KERNEL_H;$$WIDGETS_H;$$INPUTMETHOD_H;$$SQL_H;$$TABLE_H;$$DIALOGS_H;
-DEPENDPATH += $$ICONVIEW_H;$$OPENGL_H;$$TOOLS_H;$$CODECS_H;$$WORKSPACE_H;$$XML_H;
+DEPENDPATH += $$OPENGL_H;$$TOOLS_H;$$CODECS_H;$$WORKSPACE_H;$$XML_H;
 DEPENDPATH += $$CANVAS_H;$$STYLES_H
 embedded:DEPENDPATH += ;$$EMBEDDED_H
 
@@ -149,7 +145,6 @@ embedded:include($$KERNEL_CPP/qt_qws.pri)
 include($$KERNEL_CPP/qt_kernel.pri)
 include($$WIDGETS_CPP/qt_widgets.pri)
 include($$DIALOGS_CPP/qt_dialogs.pri)
-include($$ICONVIEW_CPP/qt_iconview.pri)
 include($$WORKSPACE_CPP/qt_workspace.pri)
 include($$INPUTMETHOD_CPP/qt_inputmethod.pri)
 include($$NETWORK_CPP/qt_network.pri)
