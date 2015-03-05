@@ -470,7 +470,7 @@ TQSettingsPrivate::TQSettingsPrivate( TQSettings::Format format )
 #endif
 
     TQString home;
-    home = getenv("TQT_HOME_DIR");
+    home = getenv("QT_HOME_DIR");
     if ( !home.isEmpty() ) {
        home += "/";
        TQFileInfo i( home + "qtrc" );
@@ -532,7 +532,7 @@ TQSettingsPrivate::TQSettingsPrivate( TQSettings::Format format )
 	searchPaths.append(defPath);
 
     TQString system;
-    system = getenv("TQT_SYSTEM_DIR");
+    system = getenv("QT_SYSTEM_DIR");
     if ( !system.isEmpty() && system[0] == '/') {
        TQFileInfo i( system + "/qtrc" );
        if ( i.isReadable() ) {

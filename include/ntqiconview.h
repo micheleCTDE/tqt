@@ -1,1 +1,1 @@
-../src/widgets/ntqiconview.h
+../src/iconview/ntqiconview.h
