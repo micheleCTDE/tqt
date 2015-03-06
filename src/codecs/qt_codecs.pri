@@ -1,4 +1,4 @@
-# Qt codecs module
+# TQt codecs module
 
 !bigcodecs:DEFINES += QT_NO_BIG_CODECS
 tools {

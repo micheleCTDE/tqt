@@ -321,7 +321,7 @@ This virtual function is used by the spin box whenever it needs to interpret tex
 .PP
 Subclasses that need to display spin box values in a non-numeric way need to reimplement this function.
 .PP
-Note that Qt handles specialValueText() separately; this function is only concerned with the other values.
+Note that TQt handles specialValueText() separately; this function is only concerned with the other values.
 .PP
 The default implementation tries to interpret the text() as an integer in the standard way and returns the integer value.
 .PP
@@ -329,7 +329,7 @@ See also interpretText() and mapValueToText().
 .SH "QString QSpinBox::mapValueToText ( int v )\fC [virtual protected]\fR"
 This virtual function is used by the spin box whenever it needs to display value \fIv\fR. The default implementation returns a string containing \fIv\fR printed in the standard way. Reimplementations may return anything. (See the example in the detailed description.)
 .PP
-Note that Qt does not call this function for specialValueText() and that neither prefix() nor suffix() are included in the return value.
+Note that TQt does not call this function for specialValueText() and that neither prefix() nor suffix() are included in the return value.
 .PP
 If you reimplement this, you may also need to reimplement mapTextToValue().
 .PP
@@ -560,8 +560,8 @@ If you find a bug in Qt, please report it as described in
 .BR http://doc.trolltech.com/bughowto.html .
 Good bug reports help us to help you. Thank you.
 .P
-The definitive Qt documentation is provided in HTML format; it is
-located at $QTDIR/doc/html and can be read using Qt Assistant or with
+The definitive TQt documentation is provided in HTML format; it is
+located at $QTDIR/doc/html and can be read using TQt Assistant or with
 a web browser. This man page is provided as a convenience for those
 users who prefer man pages, although this format is not officially
 supported by Trolltech. 

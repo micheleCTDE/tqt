@@ -107,7 +107,7 @@ QImageIO \- Parameters for loading and saving images
 .SH DESCRIPTION
 The QImageIO class contains parameters for loading and saving images.
 .PP
-QImageIO contains a QIODevice object that is used for image data I/O. The programmer can install new image file formats in addition to those that Qt provides.
+QImageIO contains a QIODevice object that is used for image data I/O. The programmer can install new image file formats in addition to those that TQt provides.
 .PP
 Qt currently supports the following image file formats: PNG, BMP, XBM, XPM and PNM. It may also support JPEG, MNG and GIF, if specially configured during compilation. The different PNM formats are: PBM (P1 or P4), PGM (P2 or P5), and PPM (P3 or P6).
 .PP
@@ -134,7 +134,7 @@ Destroys the object and all related data.
 .SH "void QImageIO::defineIOHandler ( const char * format, const char * header, const char * flags, image_io_handler readImage, image_io_handler writeImage )\fC [static]\fR"
 Defines an image I/O handler for the image format called \fIformat\fR, which is recognized using the regular expression \fIheader\fR, read using \fIreadImage\fR and written using \fIwriteImage\fR.
 .PP
-\fIflags\fR is a string of single-character flags for this format. The only flag defined currently is T (upper case), so the only legal value for \fIflags\fR are "T" and the empty string. The "T" flag means that the image file is a text file, and Qt should treat all newline conventions as equivalent. (XPM files and some PPM files are text files for example.)
+\fIflags\fR is a string of single-character flags for this format. The only flag defined currently is T (upper case), so the only legal value for \fIflags\fR are "T" and the empty string. The "T" flag means that the image file is a text file, and TQt should treat all newline conventions as equivalent. (XPM files and some PPM files are text files for example.)
 .PP
 \fIformat\fR is used to select a handler to write a QImage; \fIheader\fR is used to select a handler to read an image file.
 .PP
@@ -177,11 +177,11 @@ Example:
 .br
 .fi
 .PP
-Before the regex test, all the 0 bytes in the file header are converted to 1 bytes. This is done because when Qt was ASCII-based, QRegExp could not handle 0 bytes in strings.
+Before the regex test, all the 0 bytes in the file header are converted to 1 bytes. This is done because when TQt was ASCII-based, QRegExp could not handle 0 bytes in strings.
 .PP
 The regexp is only applied on the first 14 bytes of the file.
 .PP
-Note that Qt assumes that there is only one handler per format; if two handlers support the same format, Qt will choose one arbitrarily. It is not possible to have one handler support reading, and another support writing.
+Note that TQt assumes that there is only one handler per format; if two handlers support the same format, TQt will choose one arbitrarily. It is not possible to have one handler support reading, and another support writing.
 .SH "QString QImageIO::description () const"
 Returns the image description string.
 .PP
@@ -257,7 +257,7 @@ See also setIODevice(), setFileName(), setFormat(), write(), and QPixmap::load()
 .SH "void QImageIO::setDescription ( const QString & description )"
 Sets the image description string for image handlers that support image descriptions to \fIdescription\fR.
 .PP
-Currently, no image format supported by Qt uses the description string.
+Currently, no image format supported by TQt uses the description string.
 .SH "void QImageIO::setFileName ( const QString & fileName )"
 Sets the name of the file to read or write an image from to \fIfileName\fR.
 .PP
@@ -267,7 +267,7 @@ Sets the image format to \fIformat\fR for the image to be read or written.
 .PP
 It is necessary to specify a format before writing an image, but it is not necessary to specify a format before reading an image.
 .PP
-If no format has been set, Qt guesses the image format before reading it. If a format is set the image will only be read if it has that format.
+If no format has been set, TQt guesses the image format before reading it. If a format is set the image will only be read if it has that format.
 .PP
 See also read(), write(), and format().
 .SH "void QImageIO::setGamma ( float gamma )"
@@ -291,7 +291,7 @@ See also image().
 .SH "void QImageIO::setParameters ( const char * parameters )"
 Sets the image's parameter string to \fIparameters\fR. This is for image handlers that require special parameters.
 .PP
-Although the current image formats supported by Qt ignore the parameters string, it may be used in future extensions or by contributions (for example, JPEG).
+Although the current image formats supported by TQt ignore the parameters string, it may be used in future extensions or by contributions (for example, JPEG).
 .PP
 See also parameters().
 .SH "void QImageIO::setQuality ( int q )"
@@ -353,8 +353,8 @@ If you find a bug in Qt, please report it as described in
 .BR http://doc.trolltech.com/bughowto.html .
 Good bug reports help us to help you. Thank you.
 .P
-The definitive Qt documentation is provided in HTML format; it is
-located at $QTDIR/doc/html and can be read using Qt Assistant or with
+The definitive TQt documentation is provided in HTML format; it is
+located at $QTDIR/doc/html and can be read using TQt Assistant or with
 a web browser. This man page is provided as a convenience for those
 users who prefer man pages, although this format is not officially
 supported by Trolltech. 

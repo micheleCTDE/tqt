@@ -1,4 +1,4 @@
-# Qt kernel module
+# TQt kernel module
 
 kernel {
 	KERNEL_P	= kernel

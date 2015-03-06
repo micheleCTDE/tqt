@@ -4,7 +4,7 @@
 **
 ** Copyright (C) 2005-2008 Trolltech ASA.  All rights reserved.
 **
-** This file is part of the Qt GUI Toolkit.
+** This file is part of the TQt GUI Toolkit.
 **
 ** This file may be used under the terms of the GNU General
 ** Public License versions 2.0 or 3.0 as published by the Free
@@ -13,7 +13,7 @@
 ** Alternatively you may (at your option) use any later version
 ** of the GNU General Public License if such license has been
 ** publicly approved by Trolltech ASA (or its successors, if any)
-** and the KDE Free Qt Foundation.
+** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
 ** Public Licensing requirements will be met:
@@ -38,9 +38,9 @@
 
 /*! \page commercialeditions.html
 
-\title Qt Commercial Editions
+\title TQt Commercial Editions
 
-The Qt Professional and Enterprise Editions are the commercial
+The TQt Professional and Enterprise Editions are the commercial
 versions of \link aboutntqt.html Qt\endlink.
 
 You may only write commercial, proprietary and non-free software if
@@ -49,10 +49,10 @@ Edition.
 \footnote
 If you want to develop free/open source software for
 release using a recognized open source license you can use the 
-\link opensourceedition.html Qt Open Source Edition\endlink.
+\link opensourceedition.html TQt Open Source Edition\endlink.
 \endfootnote
-The purchase of a Qt commercial edition includes technical support and
-upgrades. Qt for Microsoft Windows is only available in the
+The purchase of a TQt commercial edition includes technical support and
+upgrades. TQt for Microsoft Windows is only available in the
 Professional and Enterprise Editions.
 
 Qt is supported on the following platforms:
@@ -69,7 +69,7 @@ On Trolltech's web site, you can find \link
 http://www.trolltech.com/products/qt/licensing.html licensing
 information\endlink and \link
 http://www.trolltech.com/products/qt/pricing.html price lists\endlink for
-Qt Professional Edition, Qt Enterprise Edition, and other Trolltech
+Qt Professional Edition, TQt Enterprise Edition, and other Trolltech
 products.
 
 To purchase, please visit the
@@ -92,15 +92,15 @@ Phone, Norway office (for others): <strong>+47&nbsp;2160&nbsp;4800</strong>
     <td width="100" align="center" bgcolor="#a1c410"><b>Enterprise</b></td>
   </tr>
   <tr>
-    <td><b><a href=index.html">Qt Base Modules (Tools, Kernel,
+    <td><b><a href=index.html">TQt Base Modules (Tools, Kernel,
     Widgets, Dialogs)</a></b><br>
-      The platform-independent Qt GUI toolkit and utility classes</td>
+      The platform-independent TQt GUI toolkit and utility classes</td>
     <td width="100" align="center"><b>X</b></td>
     <td width="100" align="center"><b>X</b></td>
   </tr>
   <tr>
-    <td><a href="designer-manual.html"><b>Qt Designer</b></a><br>
-      Visual Qt GUI builder</td>
+    <td><a href="designer-manual.html"><b>TQt Designer</b></a><br>
+      Visual TQt GUI builder</td>
     <td width="100" align="center"><b>X</b></td>
     <td width="100" align="center"><b>X</b></td>
   </tr>
@@ -118,7 +118,7 @@ Phone, Norway office (for others): <strong>+47&nbsp;2160&nbsp;4800</strong>
   </tr>
   <tr>
     <td><a href="opengl.html"><b>OpenGL 3D Graphics module</b></a><b><br>
-      </b>Integration of Qt with OpenGL</td>
+      </b>Integration of TQt with OpenGL</td>
     <td width="100" align="center"><br>
     </td>
     <td width="100" align="center"><b>X</b></td>

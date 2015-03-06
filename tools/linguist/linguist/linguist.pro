@@ -44,7 +44,7 @@ mac {
     RC_FILE = linguist.icns
 }
 
-PROJECTNAME	= Qt Linguist
+PROJECTNAME	= TQt Linguist
 
 target.path=$$bins.path
 INSTALLS	+= target

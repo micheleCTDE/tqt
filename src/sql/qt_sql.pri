@@ -1,4 +1,4 @@
-# Qt sql module
+# TQt sql module
 
 sql {
 

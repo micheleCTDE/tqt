@@ -1,4 +1,4 @@
-# Additional Qt project file for qtmain lib on Windows
+# Additional TQt project file for qtmain lib on Windows
 TEMPLATE = lib
 TARGET	 = qtmain
 VERSION	 = 3.1.0

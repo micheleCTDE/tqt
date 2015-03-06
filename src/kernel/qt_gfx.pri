@@ -1,4 +1,4 @@
-# Qt graphics 
+# TQt graphics 
 
 #mng support
 HEADERS += $$KERNEL_H/ntqmngio.h
@@ -150,6 +150,6 @@ unix:xftfreetype {
 	SOURCES += 3rdparty/opentype/ftxopentype.c
 }
 
-#use Qt gif
+#use TQt gif
 gif:DEFINES += QT_BUILTIN_GIF_READER=1
 

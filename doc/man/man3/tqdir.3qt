@@ -9,7 +9,7 @@
 .SH NAME
 QDir \- Access to directory structures and their contents in a platform-independent way
 .SH SYNOPSIS
-All the functions in this class are reentrant when Qt is built with thread support.</p>
+All the functions in this class are reentrant when TQt is built with thread support.</p>
 .PP
 \fC#include <ntqdir.h>\fR
 .PP
@@ -204,7 +204,7 @@ The QDir class provides access to directory structures and their contents in a p
 .PP
 A QDir is used to manipulate path names, access information regarding paths and files, and manipulate the underlying file system.
 .PP
-A QDir can point to a file using either a relative or an absolute path. Absolute paths begin with the directory separator "/" (optionally preceded by a drive specification under Windows). If you always use "/" as a directory separator, Qt will translate your paths to conform to the underlying operating system. Relative file names begin with a directory name or a file name and specify a path relative to the current directory.
+A QDir can point to a file using either a relative or an absolute path. Absolute paths begin with the directory separator "/" (optionally preceded by a drive specification under Windows). If you always use "/" as a directory separator, TQt will translate your paths to conform to the underlying operating system. Relative file names begin with a directory name or a file name and specify a path relative to the current directory.
 .PP
 The "current" path refers to the application's working directory. A QDir's own path is set and retrieved with setPath() and path().
 .PP
@@ -220,7 +220,7 @@ To get a path with a filename use filePath(), and to get a directory name use di
 .PP
 The list of root directories is provided by drives(); on Unix systems this returns a list containing one root directory, "/"; on Windows the list will usually contain "C:/", and possibly "D:/", etc.
 .PP
-It is easiest to work with "/" separators in Qt code. If you need to present a path to the user or need a path in a form suitable for a function in the underlying operating system use convertSeparators().
+It is easiest to work with "/" separators in TQt code. If you need to present a path to the user or need a path in a form suitable for a function in the underlying operating system use convertSeparators().
 .PP
 Examples:
 .)l
@@ -491,7 +491,7 @@ Example: dirview/main.cpp.
 .SH "QStrList QDir::encodedEntryList ( int filterSpec = DefaultFilter, int sortSpec = DefaultSort ) const\fC [virtual]\fR"
 \fBThis function is obsolete.\fR It is provided to keep old source working. We strongly advise against using it in new code.
 .PP
-This function is included to easy porting from Qt 1.x to Qt 2.0, it is the same as entryList(), but encodes the filenames as 8-bit strings using QFile::encodedName().
+This function is included to easy porting from TQt 1.x to TQt 2.0, it is the same as entryList(), but encodes the filenames as 8-bit strings using QFile::encodedName().
 .PP
 It is more efficient to use entryList().
 .SH "QStrList QDir::encodedEntryList ( const QString & nameFilter, int filterSpec = DefaultFilter, int sortSpec = DefaultSort ) const\fC [virtual]\fR"
@@ -499,7 +499,7 @@ It is more efficient to use entryList().
 .PP
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
-This function is included to easy porting from Qt 1.x to Qt 2.0, it is the same as entryList(), but encodes the filenames as 8-bit strings using QFile::encodedName().
+This function is included to easy porting from TQt 1.x to TQt 2.0, it is the same as entryList(), but encodes the filenames as 8-bit strings using QFile::encodedName().
 .PP
 It is more efficient to use entryList().
 .SH "const QFileInfoList * QDir::entryInfoList ( const QString & nameFilter, int filterSpec = DefaultFilter, int sortSpec = DefaultSort ) const\fC [virtual]\fR"
@@ -745,7 +745,7 @@ See also root() and drives().
 .SH "char QDir::separator ()\fC [static]\fR"
 Returns the native directory separator; "/" under UNIX (including Mac OS X) and "&#92;" under Windows.
 .PP
-You do not need to use this function to build file paths. If you always use "/", Qt will translate your paths to conform to the underlying operating system.
+You do not need to use this function to build file paths. If you always use "/", TQt will translate your paths to conform to the underlying operating system.
 .SH "bool QDir::setCurrent ( const QString & path )\fC [static]\fR"
 Sets the application's current working directory to \fIpath\fR. Returns TRUE if the directory was successfully changed; otherwise returns FALSE.
 .SH "void QDir::setFilter ( int filterSpec )\fC [virtual]\fR"
@@ -795,8 +795,8 @@ If you find a bug in Qt, please report it as described in
 .BR http://doc.trolltech.com/bughowto.html .
 Good bug reports help us to help you. Thank you.
 .P
-The definitive Qt documentation is provided in HTML format; it is
-located at $QTDIR/doc/html and can be read using Qt Assistant or with
+The definitive TQt documentation is provided in HTML format; it is
+located at $QTDIR/doc/html and can be read using TQt Assistant or with
 a web browser. This man page is provided as a convenience for those
 users who prefer man pages, although this format is not officially
 supported by Trolltech. 

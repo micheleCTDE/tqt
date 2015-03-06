@@ -7,7 +7,7 @@ HEADERS	+= colorbutton.h previewframe.h previewwidget.h mainwindow.h paletteedit
 FORMS	= mainwindowbase.ui paletteeditoradvancedbase.ui previewwidgetbase.ui
 IMAGES	= images/appicon.png
 
-PROJECTNAME	= Qt Configuration
+PROJECTNAME	= TQt Configuration
 TARGET		= tqtconfig
 DESTDIR		= ../../bin
 

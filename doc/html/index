@@ -4,7 +4,7 @@
 "A Complete Canvas Application" canvas-chart-example.html
 "A Directory Browser" dirview-example.html
 "A Motif Dialog" motif-dialog-example.html
-"A Qt example as a scriptable ActiveX control (executable)" qaxserver-example-tetrax.html
+"A TQt example as a scriptable ActiveX control (executable)" qaxserver-example-tetrax.html
 "A Rectangle Draw \"Benchmark\"" forever-example.html
 "A Small Application for Testing Regular Expressions" regexptester-example.html
 "A Tiny Example Featuring a Toggle Action" toggleaction-example.html
@@ -51,7 +51,7 @@
 "Data Elements" tutorial2-03.html
 "Debugging Techniques" debug.html
 "Demonstration of SAX2 features" tagreader-with-features-example.html
-"Deploying Qt Applications" distributingntqt.html
+"Deploying TQt Applications" distributingntqt.html
 "Digital Clock" dclock-example.html
 "Drag and Drop" dnd.html
 "Drag and Drop" dragdrop-example.html
@@ -63,7 +63,7 @@
 "Font Displayer" qfd-example.html
 "Fonts in Qt/Embedded" emb-fonts.html
 "Format of the QDataStream Operators" datastreamformat.html
-"Functions removed in Qt 2.0" removed20.html
+"Functions removed in TQt 2.0" removed20.html
 "GNU General Public License" gpl.html
 "Getting Started" motif-walkthrough-1.html
 "Grapher Plugin" grapher-nsplugin-example.html
@@ -74,7 +74,7 @@
 "How to Learn Qt" how-to-learn-ntqt.html
 "How to Report A Bug" bughowto.html
 "How to create a large, sparse QTable" bigtable-example.html
-"How to use X11 overlays with the Qt OpenGL extension" opengl-x11-overlays.html
+"How to use X11 overlays with the TQt OpenGL extension" opengl-x11-overlays.html
 "IconView Module" iconview.html
 "Iconview" iconview-example.html
 "In Sync with Outlook" qaxcontainer-example-qutlook.html
@@ -86,7 +86,7 @@
 "Internationalization" i18n-example.html
 "Introduction" tutorial2-01.html
 "Issues to be aware of when porting Qt/Embedded" embedporting.html
-"Key Features in Qt 3.0" keyfeatures30.html
+"Key Features in TQt 3.0" keyfeatures30.html
 "Keyboard Focus Overview" focus.html
 "KeyboardFilter" keyboardfilter.html
 "Layout Classes" layout.html
@@ -116,11 +116,11 @@
 "Outliner to show use of DOM" outliner-example.html
 "Painting on the Desktop" desktop-example.html
 "Picture" picture-example.html
-"Pictures of Most Qt Widgets" pictures.html
+"Pictures of Most TQt Widgets" pictures.html
 "Play Tetrix!" qaxserver-demo-tetrax.html
 "Popup Widgets" popup-example.html
-"Porting to Qt 2.x" porting2.html
-"Porting to Qt 3.x" porting.html
+"Porting to TQt 2.x" porting2.html
+"Porting to TQt 3.x" porting.html
 "Porting your applications to Qt/Embedded" emb-porting.html
 "Preparing to Migrate the User Interface" motif-walkthrough-2.html
 "Presenting the GUI" tutorial2-05.html
@@ -8103,37 +8103,37 @@
 "Q_ASSERT" ntqapplication.html#Q_ASSERT
 "TQ_CHECK_PTR" ntqapplication.html#TQ_CHECK_PTR
 "Qt" ntqt.html
-"Qt Commercial Editions" commercialeditions.html
-"Qt Demo" demo-example.html
-"Qt Distribution Example" distributor-example.html
-"Qt Editions" editions.html
-"Qt Motif Extension" motif-extension.html
-"Qt Motif Extension - A Migration Walkthrough" motif-walkthrough.html
-"Qt Netscape Plugin Extension" netscape-plugin.html
-"Qt Object Model" object.html
-"Qt Open Source Edition" opensourceedition.html
-"Qt Open Source Edition License Agreement" license.html
-"Qt OpenGL 3D Graphics" opengl.html
-"Qt Plugins HOWTO" plugins-howto.html
-"Qt Reference Documentation (Open Source Edition)" index.html
-"Qt Template Library" qt-template-lib.html
-"Qt Tutorial #1 - The 14 Steps" tutorial.html
-"Qt Tutorial - Chapter 10: Smooth as Silk" tutorial1-10.html
-"Qt Tutorial - Chapter 11: Giving It a Shot" tutorial1-11.html
-"Qt Tutorial - Chapter 12: Hanging in the Air the Way Bricks Don't" tutorial1-12.html
-"Qt Tutorial - Chapter 13: Game Over" tutorial1-13.html
-"Qt Tutorial - Chapter 14: Facing the Wall" tutorial1-14.html
-"Qt Tutorial - Chapter 1: Hello, World!" tutorial1-01.html
-"Qt Tutorial - Chapter 2: Calling it Quits" tutorial1-02.html
-"Qt Tutorial - Chapter 3: Family Values" tutorial1-03.html
-"Qt Tutorial - Chapter 4: Let There Be Widgets" tutorial1-04.html
-"Qt Tutorial - Chapter 5: Building Blocks" tutorial1-05.html
-"Qt Tutorial - Chapter 6: Building Blocks Galore!" tutorial1-06.html
-"Qt Tutorial - Chapter 7: One Thing Leads to Another" tutorial1-07.html
-"Qt Tutorial - Chapter 8: Preparing for Battle" tutorial1-08.html
-"Qt Tutorial - Chapter 9: With Cannon You Can" tutorial1-09.html
-"Qt Widget Hierarchy" qaxserver-demo-hierarchy.html
-"Qt Widget Hierarchy (in-process)" qaxserver-example-hierarchy.html
+"TQt Commercial Editions" commercialeditions.html
+"TQt Demo" demo-example.html
+"TQt Distribution Example" distributor-example.html
+"TQt Editions" editions.html
+"TQt Motif Extension" motif-extension.html
+"TQt Motif Extension - A Migration Walkthrough" motif-walkthrough.html
+"TQt Netscape Plugin Extension" netscape-plugin.html
+"TQt Object Model" object.html
+"TQt Open Source Edition" opensourceedition.html
+"TQt Open Source Edition License Agreement" license.html
+"TQt OpenGL 3D Graphics" opengl.html
+"TQt Plugins HOWTO" plugins-howto.html
+"TQt Reference Documentation (Open Source Edition)" index.html
+"TQt Template Library" qt-template-lib.html
+"TQt Tutorial #1 - The 14 Steps" tutorial.html
+"TQt Tutorial - Chapter 10: Smooth as Silk" tutorial1-10.html
+"TQt Tutorial - Chapter 11: Giving It a Shot" tutorial1-11.html
+"TQt Tutorial - Chapter 12: Hanging in the Air the Way Bricks Don't" tutorial1-12.html
+"TQt Tutorial - Chapter 13: Game Over" tutorial1-13.html
+"TQt Tutorial - Chapter 14: Facing the Wall" tutorial1-14.html
+"TQt Tutorial - Chapter 1: Hello, World!" tutorial1-01.html
+"TQt Tutorial - Chapter 2: Calling it Quits" tutorial1-02.html
+"TQt Tutorial - Chapter 3: Family Values" tutorial1-03.html
+"TQt Tutorial - Chapter 4: Let There Be Widgets" tutorial1-04.html
+"TQt Tutorial - Chapter 5: Building Blocks" tutorial1-05.html
+"TQt Tutorial - Chapter 6: Building Blocks Galore!" tutorial1-06.html
+"TQt Tutorial - Chapter 7: One Thing Leads to Another" tutorial1-07.html
+"TQt Tutorial - Chapter 8: Preparing for Battle" tutorial1-08.html
+"TQt Tutorial - Chapter 9: With Cannon You Can" tutorial1-09.html
+"TQt Widget Hierarchy" qaxserver-demo-hierarchy.html
+"TQt Widget Hierarchy (in-process)" qaxserver-example-hierarchy.html
 "Qt' OpenGL widgets as an ActiveX (executable)" qaxserver-example-opengl.html
 "Qt's Classes" classes.html
 "Qt's Main Classes" mainclasses.html
@@ -8203,8 +8203,8 @@
 "Sound Example" sound-example.html
 "Splitter" splitter-example.html
 "Standard Accelerator Keys" accelerators.html
-"Standard Qt widgets as ActiveX controls (in-process)" qaxserver-example-wrapper.html
-"Standard Qt widgets in an HTML page" qaxserver-demo-wrapper.html
+"Standard TQt widgets as ActiveX controls (in-process)" qaxserver-example-wrapper.html
+"Standard TQt widgets in an HTML page" qaxserver-demo-wrapper.html
 "Starting processes with IO redirection" process-example.html
 "Style overview" customstyles.html
 "Tabdialog" tabdialog-example.html
@@ -8225,7 +8225,7 @@
 "The Project File" tutorial2-10.html
 "The QAxContainer Module" qaxcontainer.html
 "The QAxServer Module" qaxserver.html
-"The Qt FAQ" faq.html
+"The TQt FAQ" faq.html
 "The Qt/Embedded-specific classes" emb-classes.html
 "Themes (Styles)" themes-example.html
 "Thread Support in Qt" threads.html
@@ -8236,21 +8236,21 @@
 "Transformed Graphics Demo" xform-example.html
 "Trivial Example" trivial-nsplugin-example.html
 "Tutorial #2" tutorial2.html
-"Two simple Qt widgets" qaxserver-demo-multiple.html
-"Two simple Qt widgets (in-process)" qaxserver-example-multiple.html
+"Two simple TQt widgets" qaxserver-demo-multiple.html
+"Two simple TQt widgets (in-process)" qaxserver-example-multiple.html
 "User Interface Compiler (uic)" uic.html
 "Using Custom QDialogs" motif-walkthrough-4.html
 "Using Existing Dialogs with QMotifDialog" motif-walkthrough-5.html
-"Using Qt Main Window Classes" motif-walkthrough-6.html
-"Using Qt Standard Dialogs" motif-walkthrough-3.html
+"Using TQt Main Window Classes" motif-walkthrough-6.html
+"Using TQt Standard Dialogs" motif-walkthrough-3.html
 "Using menus" menu-example.html
 "Using the Meta Object Compiler" moc.html
 "Using the Motif Event Loop" motif-customwidget-example.html
 "Walkthrough: A Simple Application" simple-application.html
-"Walkthrough: How to use the Qt SAX2 classes" xml-sax-walkthrough.html
-"Walkthrough: Using Qt objects in Microsoft .NET" activeqt-dotnet.html
-"Walkthrough: Using SAX2 features with the Qt XML classes" xml-sax-features-walkthrough.html
-"Why doesn't Qt use templates for signals and slots?" templates.html
+"Walkthrough: How to use the TQt SAX2 classes" xml-sax-walkthrough.html
+"Walkthrough: Using TQt objects in Microsoft .NET" activeqt-dotnet.html
+"Walkthrough: Using SAX2 features with the TQt XML classes" xml-sax-features-walkthrough.html
+"Why doesn't TQt use templates for signals and slots?" templates.html
 "Widgets Example" widgets-example.html
 "Window Geometry" geometry.html
 "Window System-specific Notes" winsystem.html

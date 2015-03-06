@@ -170,7 +170,7 @@ QMap \- Value-based template class that provides a dictionary
 .SH DESCRIPTION
 The QMap class is a value-based template class that provides a dictionary.
 .PP
-QMap is a Qt implementation of an STL-like map container. It can be used in your application if the standard \fCmap\fR is not available on all your target platforms. QMap is part of the Qt Template Library.
+QMap is a TQt implementation of an STL-like map container. It can be used in your application if the standard \fCmap\fR is not available on all your target platforms. QMap is part of the TQt Template Library.
 .PP
 QMap<Key, Data> defines a template instance to create a dictionary with keys of type Key and values of type Data. QMap does not store pointers to the members of the map; instead, it holds a copy of every member. For this reason, QMap is value-based, whereas QPtrList and QDict are pointer-based.
 .PP
@@ -188,7 +188,7 @@ Note that C++ defaults to field-by-field assignment operators and copy construct
 .PP
 The class used for the key requires that the \fCoperator<\fR is implemented to define ordering of the keys.
 .PP
-QMap's function naming is consistent with the other Qt classes (e.g., count(), isEmpty()). QMap also provides extra functions for compatibility with STL algorithms, such as size() and empty(). Programmers already familiar with the STL \fCmap\fR can use these the STL-like functions if preferred.
+QMap's function naming is consistent with the other TQt classes (e.g., count(), isEmpty()). QMap also provides extra functions for compatibility with STL algorithms, such as size() and empty(). Programmers already familiar with the STL \fCmap\fR can use these the STL-like functions if preferred.
 .PP
 Example:
 .PP
@@ -340,14 +340,14 @@ There are a couple of ways of inserting new items into the map. One uses the ins
 .PP
 Items can also be removed from the map in several ways. One way is to pass an iterator to remove(). Another way is to pass a key value to remove(), which will delete the entry with the requested key. In addition you can clear the entire map using the clear() method.
 .PP
-See also QMapIterator, Qt Template Library Classes, Implicitly and Explicitly Shared Classes, and Non-GUI Classes.
+See also QMapIterator, TQt Template Library Classes, Implicitly and Explicitly Shared Classes, and Non-GUI Classes.
 .SS "Member Type Documentation"
 .SH "QMap::ConstIterator"
-The map's const iterator type, Qt style.
+The map's const iterator type, TQt style.
 .SH "QMap::Iterator"
-The map's iterator type, Qt style.
+The map's iterator type, TQt style.
 .SH "QMap::ValueType"
-Corresponds to QPair<key_type, mapped_type>, Qt style.
+Corresponds to QPair<key_type, mapped_type>, TQt style.
 .SH "QMap::const_iterator"
 The map's const iterator type.
 .SH "QMap::const_pointer"
@@ -542,8 +542,8 @@ If you find a bug in Qt, please report it as described in
 .BR http://doc.trolltech.com/bughowto.html .
 Good bug reports help us to help you. Thank you.
 .P
-The definitive Qt documentation is provided in HTML format; it is
-located at $QTDIR/doc/html and can be read using Qt Assistant or with
+The definitive TQt documentation is provided in HTML format; it is
+located at $QTDIR/doc/html and can be read using TQt Assistant or with
 a web browser. This man page is provided as a convenience for those
 users who prefer man pages, although this format is not officially
 supported by Trolltech. 

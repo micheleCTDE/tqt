@@ -9,7 +9,7 @@
 .SH NAME
 QString \- Abstraction of Unicode text and the classic C '&#92;0'-terminated char array
 .SH SYNOPSIS
-All the functions in this class are reentrant when Qt is built with thread support.</p>
+All the functions in this class are reentrant when TQt is built with thread support.</p>
 .PP
 \fC#include <ntqstring.h>\fR
 .PP
@@ -945,7 +945,7 @@ This is an overloaded member function, provided for convenience. It behaves esse
 .PP
 Lexically compares this string with \fIs\fR and returns an integer less than, equal to, or greater than zero if it is less than, equal to, or greater than \fIs\fR.
 .SH "void QString::compose ()"
-\fBWarning:\fR This function is not supported in Qt 3.x. It is provided for experimental and illustrative purposes only. It is mainly of interest to those experimenting with Arabic and other composition-rich texts.
+\fBWarning:\fR This function is not supported in TQt 3.x. It is provided for experimental and illustrative purposes only. It is mainly of interest to those experimenting with Arabic and other composition-rich texts.
 .PP
 Applies possible ligatures to a QString. Useful when composition-rich text requires rendering with glyph-poor fonts, but it also makes compositions such as QChar(0x0041) ('A') and QChar(0x0308) (Unicode accent diaresis), giving QChar(0x00c4) (German A Umlaut).
 .SH "QChar QString::constref ( uint i ) const"
@@ -1018,13 +1018,13 @@ See also find() and findRev().
 .SH "QString QString::copy () const"
 \fBThis function is obsolete.\fR It is provided to keep old source working. We strongly advise against using it in new code.
 .PP
-In Qt 2.0 and later, all calls to this function are needless. Just remove them.
+In TQt 2.0 and later, all calls to this function are needless. Just remove them.
 .SH "const char * QString::data () const"
 \fBThis function is obsolete.\fR It is provided to keep old source working. We strongly advise against using it in new code.
 .PP
 Returns a pointer to a '&#92;0'-terminated classic C string.
 .PP
-In Qt 1.x, this returned a char* allowing direct manipulation of the string as a sequence of bytes. In Qt 2.x where QString is a Unicode string, char* conversion constructs a temporary string, and hence direct character operations are meaningless.
+In TQt 1.x, this returned a char* allowing direct manipulation of the string as a sequence of bytes. In TQt 2.x where QString is a Unicode string, char* conversion constructs a temporary string, and hence direct character operations are meaningless.
 .SH "bool QString::endsWith ( const QString & s, bool cs = TRUE ) const"
 Returns TRUE if the string ends with \fIs\fR; otherwise returns FALSE.
 .PP
@@ -1460,7 +1460,7 @@ Returns ascii(). Be sure to see the warnings documented in the ascii() function.
 .SH "QString::operator std::string () const"
 Returns ascii() as a std::string.
 .PP
-\fBWarning:\fR The function may cause an application to crash if a static C run-time is in use. This can happen in Microsoft Visual C++ if Qt is configured as single-threaded. A safe alternative is to call ascii() directly and construct a std::string manually.
+\fBWarning:\fR The function may cause an application to crash if a static C run-time is in use. This can happen in Microsoft Visual C++ if TQt is configured as single-threaded. A safe alternative is to call ascii() directly and construct a std::string manually.
 .SH "bool QString::operator! () const"
 Returns TRUE if this is a null string; otherwise returns FALSE.
 .PP
@@ -1688,7 +1688,7 @@ If \fIindex\fR is beyond the length of the string, nothing is deleted and \fIs\f
 .br
 .fi
 .PP
-\fBWarning:\fR Qt 3.3.3 and earlier had different semantics for the case \fIindex\fR >= length(), which contradicted the documentation. To avoid portability problems between Qt 3 versions and with Qt 4, we recommend that you never call the function with \fIindex\fR >= length().
+\fBWarning:\fR TQt 3.3.3 and earlier had different semantics for the case \fIindex\fR >= length(), which contradicted the documentation. To avoid portability problems between TQt 3 versions and with TQt 4, we recommend that you never call the function with \fIindex\fR >= length().
 .PP
 See also insert() and remove().
 .PP
@@ -1960,7 +1960,7 @@ See also isNull() and isEmpty().
 .PP
 Sets the character at position \fIindex\fR to \fIc\fR and expands the string if necessary, filling with spaces.
 .PP
-This method is redundant in Qt 3.x, because operator[] will expand the string as necessary.
+This method is redundant in TQt 3.x, because operator[] will expand the string as necessary.
 .SH "QString & QString::setLatin1 ( const char * str, int len = -1 )"
 Sets this string to \fIstr\fR, interpreted as a classic Latin-1 C string. If \fIlen\fR is -1 (the default), then it is set to strlen(str).
 .PP
@@ -2541,8 +2541,8 @@ If you find a bug in Qt, please report it as described in
 .BR http://doc.trolltech.com/bughowto.html .
 Good bug reports help us to help you. Thank you.
 .P
-The definitive Qt documentation is provided in HTML format; it is
-located at $QTDIR/doc/html and can be read using Qt Assistant or with
+The definitive TQt documentation is provided in HTML format; it is
+located at $QTDIR/doc/html and can be read using TQt Assistant or with
 a web browser. This man page is provided as a convenience for those
 users who prefer man pages, although this format is not officially
 supported by Trolltech. 

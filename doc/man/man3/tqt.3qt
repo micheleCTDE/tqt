@@ -1,5 +1,5 @@
 '\" t
-.TH Qt 3qt "2 February 2007" "Trolltech AS" \" -*- nroff -*-
+.TH TQt 3qt "2 February 2007" "Trolltech AS" \" -*- nroff -*-
 .\" Copyright 1992-2007 Trolltech ASA.  All rights reserved.  See the
 .\" license file included in the distribution for a complete license
 .\" statement.
@@ -119,9 +119,9 @@ Inherited by QObject, QPixmap, QBrush, QCanvasItem, QCursor, QPainter, QEvent, Q
 .br
 .in -1c
 .SH DESCRIPTION
-The Qt class is a namespace for miscellaneous identifiers that need to be global-like.
+The TQt class is a namespace for miscellaneous identifiers that need to be global-like.
 .PP
-Normally, you can ignore this class. QObject and a few other classes inherit it, so all the identifiers in the Qt namespace are normally usable without qualification.
+Normally, you can ignore this class. QObject and a few other classes inherit it, so all the identifiers in the TQt namespace are normally usable without qualification.
 .PP
 However, you may occasionally need to say \fCQt::black\fR instead of just \fCblack\fR, particularly in static utility functions (such as many class factories).
 .PP
@@ -355,7 +355,7 @@ ArrowCursor is the default for widgets in a normal state.
 </center>
 .SH "Qt::DateFormat"
 .TP
-\fCQt::TextDate\fR - (default) Qt format
+\fCQt::TextDate\fR - (default) TQt format
 .TP
 \fCQt::ISODate\fR - ISO 8601 extended format (YYYY-MM-DD, or with time, YYYY-MM-DDTHH:MM:SS)
 .TP
@@ -1034,7 +1034,7 @@ This enum type describes the keyboard modifier keys supported by Qt.
 .TP
 \fCQt::MODIFIER_MASK\fR - is a mask of Shift, Ctrl, Alt and Meta.
 .TP
-\fCQt::UNICODE_ACCEL\fR - the accelerator is specified as a Unicode code point, not as a Qt Key.
+\fCQt::UNICODE_ACCEL\fR - the accelerator is specified as a Unicode code point, not as a TQt Key.
 .SH "Qt::Orientation"
 This type is used to signify an object's orientation.
 .TP
@@ -1280,13 +1280,13 @@ There are also a number of flags which you can use to customize the appearance o
 .PP
 Modifier flags:
 .TP
-\fCQt::WDestructiveClose\fR - makes Qt delete this widget when the widget has accepted closeEvent(), or when the widget tried to ignore closeEvent() but could not.
+\fCQt::WDestructiveClose\fR - makes TQt delete this widget when the widget has accepted closeEvent(), or when the widget tried to ignore closeEvent() but could not.
 .TP
 \fCQt::WPaintDesktop\fR - gives this widget paint events for the desktop.
 .TP
 \fCQt::WPaintUnclipped\fR - makes all painters operating on this widget unclipped. Children of this widget or other widgets in front of it do not clip the area the painter can paint on.
 .TP
-\fCQt::WPaintClever\fR - indicates that Qt should \fInot\fR try to optimize repainting for the widget, but instead pass on window system repaint events directly. (This tends to produce more events and smaller repaint regions.)
+\fCQt::WPaintClever\fR - indicates that TQt should \fInot\fR try to optimize repainting for the widget, but instead pass on window system repaint events directly. (This tends to produce more events and smaller repaint regions.)
 .TP
 \fCQt::WMouseNoMask\fR - indicates that even if the widget has a mask, it wants mouse events for its entire rectangle.
 .TP
@@ -1439,8 +1439,8 @@ If you find a bug in Qt, please report it as described in
 .BR http://doc.trolltech.com/bughowto.html .
 Good bug reports help us to help you. Thank you.
 .P
-The definitive Qt documentation is provided in HTML format; it is
-located at $QTDIR/doc/html and can be read using Qt Assistant or with
+The definitive TQt documentation is provided in HTML format; it is
+located at $QTDIR/doc/html and can be read using TQt Assistant or with
 a web browser. This man page is provided as a convenience for those
 users who prefer man pages, although this format is not officially
 supported by Trolltech. 

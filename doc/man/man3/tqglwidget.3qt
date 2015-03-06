@@ -139,7 +139,7 @@ Inherits QWidget and QGL.
 .SH DESCRIPTION
 The QGLWidget class is a widget for rendering OpenGL graphics.
 .PP
-QGLWidget provides functionality for displaying OpenGL<sup>*</sup> graphics integrated into a Qt application. It is very simple to use. You inherit from it and use the subclass like any other QWidget, except that instead of drawing the widget's contents using QPainter etc. you use the standard OpenGL rendering commands.
+QGLWidget provides functionality for displaying OpenGL<sup>*</sup> graphics integrated into a TQt application. It is very simple to use. You inherit from it and use the subclass like any other QWidget, except that instead of drawing the widget's contents using QPainter etc. you use the standard OpenGL rendering commands.
 .PP
 QGLWidget provides three convenient virtual functions that you can reimplement in your subclass to perform the typical OpenGL tasks:
 .TP
@@ -157,7 +157,7 @@ Here is a rough outline of how a QGLWidget subclass might look:
 .br
     {
 .br
-        TQ_OBJECT        // must include this if you use Qt signals/slots
+        TQ_OBJECT        // must include this if you use TQt signals/slots
 .br
 .br
     public:
@@ -255,7 +255,7 @@ initializeOverlayGL()
 .PP
 These methods work in the same way as the normal paintGL() etc. functions, except that they will be called when the overlay context is made current. You can explicitly make the overlay context current by using makeOverlayCurrent(), and you can access the overlay context directly (e.g. to ask for its transparent color) by calling overlayContext().
 .PP
-On X servers in which the default visual is in an overlay plane, non-GL Qt windows can also be used for overlays. See the examples/opengl/overlay_x11 example program for details.
+On X servers in which the default visual is in an overlay plane, non-GL TQt windows can also be used for overlays. See the examples/opengl/overlay_x11 example program for details.
 .PP
 <sup>*</sup> OpenGL is a trademark of Silicon Graphics, Inc. in the United States and other countries.
 .PP
@@ -500,8 +500,8 @@ If you find a bug in Qt, please report it as described in
 .BR http://doc.trolltech.com/bughowto.html .
 Good bug reports help us to help you. Thank you.
 .P
-The definitive Qt documentation is provided in HTML format; it is
-located at $QTDIR/doc/html and can be read using Qt Assistant or with
+The definitive TQt documentation is provided in HTML format; it is
+located at $QTDIR/doc/html and can be read using TQt Assistant or with
 a web browser. This man page is provided as a convenience for those
 users who prefer man pages, although this format is not officially
 supported by Trolltech. 

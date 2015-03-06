@@ -1,5 +1,5 @@
 <!DOCTYPE DCF>
-<DCF ref="index.html" icon="qt.png" imagedir="../../gif" title="Qt Reference Documentation">
+<DCF ref="index.html" icon="qt.png" imagedir="../../gif" title="TQt Reference Documentation">
 <section ref="ntqaccel.html" title="QAccel Class Reference">
     <keyword ref="ntqaccel.html">QAccel</keyword>
     <keyword ref="ntqaccel.html#activated">activated</keyword>
@@ -7500,7 +7500,7 @@
     <section ref="qsyntaxhighlighter-members.html" title="List of All Member Functions"/>
     <section ref="qsyntaxhighlighter-h.html" title="Header File"/>
 </section>
-<section ref="ntqt.html" title="Qt Class Reference">
+<section ref="ntqt.html" title="TQt Class Reference">
     <keyword ref="ntqt.html">Qt</keyword>
     <keyword ref="ntqt.html#AlignmentFlags">AlignmentFlags</keyword>
     <keyword ref="ntqt.html#AnchorAttribute">AnchorAttribute</keyword>
@@ -9648,8 +9648,8 @@
 <section ref="motif-dialog-example.html" title="A Motif Dialog">
     <keyword ref="motif-dialog-example.html">A Motif Dialog</keyword>
 </section>
-<section ref="qaxserver-example-tetrax.html" title="A Qt example as a scriptable ActiveX control (executable)">
-    <keyword ref="qaxserver-example-tetrax.html">A Qt example as a scriptable ActiveX control (executable)</keyword>
+<section ref="qaxserver-example-tetrax.html" title="A TQt example as a scriptable ActiveX control (executable)">
+    <keyword ref="qaxserver-example-tetrax.html">A TQt example as a scriptable ActiveX control (executable)</keyword>
 </section>
 <section ref="archivesearch-example.html" title="A qt-interest mail archive search">
     <keyword ref="archivesearch-example.html">A qt-interest mail archive search</keyword>
@@ -9807,8 +9807,8 @@
 <section ref="tagreader-with-features-example.html" title="Demonstration of SAX2 features">
     <keyword ref="tagreader-with-features-example.html">Demonstration of SAX2 features</keyword>
 </section>
-<section ref="distributingntqt.html" title="Deploying Qt Applications">
-    <keyword ref="distributingntqt.html">Deploying Qt Applications</keyword>
+<section ref="distributingntqt.html" title="Deploying TQt Applications">
+    <keyword ref="distributingntqt.html">Deploying TQt Applications</keyword>
 </section>
 <section ref="dialogs.html" title="Dialog Classes">
     <keyword ref="dialogs.html">dialogs</keyword>
@@ -9858,8 +9858,8 @@
 <section ref="datastreamformat.html" title="Format of the QDataStream Operators">
     <keyword ref="datastreamformat.html">Format of the QDataStream Operators</keyword>
 </section>
-<section ref="removed20.html" title="Functions removed in Qt 2.0">
-    <keyword ref="removed20.html">Functions removed in Qt 2.0</keyword>
+<section ref="removed20.html" title="Functions removed in TQt 2.0">
+    <keyword ref="removed20.html">Functions removed in TQt 2.0</keyword>
 </section>
 <section ref="motif-walkthrough-1.html" title="Getting Started">
     <keyword ref="motif-walkthrough-1.html">Getting Started</keyword>
@@ -9897,8 +9897,8 @@
 <section ref="bughowto.html" title="How to Report A Bug">
     <keyword ref="bughowto.html">How to Report A Bug</keyword>
 </section>
-<section ref="opengl-x11-overlays.html" title="How to use X11 overlays with the Qt OpenGL extension">
-    <keyword ref="opengl-x11-overlays.html">How to use X11 overlays with the Qt OpenGL extension</keyword>
+<section ref="opengl-x11-overlays.html" title="How to use X11 overlays with the TQt OpenGL extension">
+    <keyword ref="opengl-x11-overlays.html">How to use X11 overlays with the TQt OpenGL extension</keyword>
 </section>
 <section ref="iconview-example.html" title="Iconview">
     <keyword ref="iconview-example.html">Iconview</keyword>
@@ -9945,8 +9945,8 @@
 <section ref="embedporting.html" title="Issues to be aware of when porting Qt/Embedded">
     <keyword ref="embedporting.html">Issues to be aware of when porting Qt/Embedded</keyword>
 </section>
-<section ref="keyfeatures30.html" title="Key Features in Qt 3.0">
-    <keyword ref="keyfeatures30.html">Key Features in Qt 3.0</keyword>
+<section ref="keyfeatures30.html" title="Key Features in TQt 3.0">
+    <keyword ref="keyfeatures30.html">Key Features in TQt 3.0</keyword>
 </section>
 <section ref="focus.html" title="Keyboard Focus Overview">
     <keyword ref="focus.html">Keyboard Focus Overview</keyword>
@@ -10065,8 +10065,8 @@
 <section ref="picture-example.html" title="Picture">
     <keyword ref="picture-example.html">Picture</keyword>
 </section>
-<section ref="pictures.html" title="Pictures of Most Qt Widgets">
-    <keyword ref="pictures.html">Pictures of Most Qt Widgets</keyword>
+<section ref="pictures.html" title="Pictures of Most TQt Widgets">
+    <keyword ref="pictures.html">Pictures of Most TQt Widgets</keyword>
 </section>
 <section ref="qaxserver-demo-tetrax.html" title="Play Tetrix!">
     <keyword ref="qaxserver-demo-tetrax.html">Play Tetrix!</keyword>
@@ -10077,11 +10077,11 @@
 <section ref="popup-example.html" title="Popup Widgets">
     <keyword ref="popup-example.html">Popup Widgets</keyword>
 </section>
-<section ref="porting2.html" title="Porting to Qt 2.x">
-    <keyword ref="porting2.html">Porting to Qt 2.x</keyword>
+<section ref="porting2.html" title="Porting to TQt 2.x">
+    <keyword ref="porting2.html">Porting to TQt 2.x</keyword>
 </section>
-<section ref="porting.html" title="Porting to Qt 3.x">
-    <keyword ref="porting.html">Porting to Qt 3.x</keyword>
+<section ref="porting.html" title="Porting to TQt 3.x">
+    <keyword ref="porting.html">Porting to TQt 3.x</keyword>
 </section>
 <section ref="emb-porting.html" title="Porting your applications to Qt/Embedded">
     <keyword ref="emb-porting.html">Porting your applications to Qt/Embedded</keyword>
@@ -10140,106 +10140,106 @@
 <section ref="ntqstack.html" title="QStack Class Reference (obsolete)">
     <keyword ref="ntqstack.html">QStack Class Reference (obsolete)</keyword>
 </section>
-<section ref="commercialeditions.html" title="Qt Commercial Editions">
-    <keyword ref="commercialeditions.html">Qt Commercial Editions</keyword>
+<section ref="commercialeditions.html" title="TQt Commercial Editions">
+    <keyword ref="commercialeditions.html">TQt Commercial Editions</keyword>
 </section>
-<section ref="demo-example.html" title="Qt Demo">
-    <keyword ref="demo-example.html">Qt Demo</keyword>
+<section ref="demo-example.html" title="TQt Demo">
+    <keyword ref="demo-example.html">TQt Demo</keyword>
 </section>
-<section ref="distributor-example.html" title="Qt Distribution Example">
-    <keyword ref="distributor-example.html">Qt Distribution Example</keyword>
+<section ref="distributor-example.html" title="TQt Distribution Example">
+    <keyword ref="distributor-example.html">TQt Distribution Example</keyword>
 </section>
-<section ref="editions.html" title="Qt Editions">
-    <keyword ref="editions.html">Qt Editions</keyword>
+<section ref="editions.html" title="TQt Editions">
+    <keyword ref="editions.html">TQt Editions</keyword>
 </section>
-<section ref="motif-extension.html" title="Qt Motif Extension">
-    <keyword ref="motif-extension.html">Qt Motif Extension</keyword>
+<section ref="motif-extension.html" title="TQt Motif Extension">
+    <keyword ref="motif-extension.html">TQt Motif Extension</keyword>
 </section>
-<section ref="motif-walkthrough.html" title="Qt Motif Extension - A Migration Walkthrough">
-    <keyword ref="motif-walkthrough.html">Qt Motif Extension - A Migration Walkthrough</keyword>
+<section ref="motif-walkthrough.html" title="TQt Motif Extension - A Migration Walkthrough">
+    <keyword ref="motif-walkthrough.html">TQt Motif Extension - A Migration Walkthrough</keyword>
 </section>
-<section ref="netscape-plugin.html" title="Qt Netscape Plugin Extension">
-    <keyword ref="netscape-plugin.html">Qt Netscape Plugin Extension</keyword>
+<section ref="netscape-plugin.html" title="TQt Netscape Plugin Extension">
+    <keyword ref="netscape-plugin.html">TQt Netscape Plugin Extension</keyword>
 </section>
-<section ref="object.html" title="Qt Object Model">
-    <keyword ref="object.html">Qt Object Model</keyword>
+<section ref="object.html" title="TQt Object Model">
+    <keyword ref="object.html">TQt Object Model</keyword>
 </section>
-<section ref="opensourceedition.html" title="Qt Open Source Edition">
-    <keyword ref="opensourceedition.html">Qt Open Source Edition</keyword>
+<section ref="opensourceedition.html" title="TQt Open Source Edition">
+    <keyword ref="opensourceedition.html">TQt Open Source Edition</keyword>
 </section>
-<section ref="license.html" title="Qt Open Source Edition License Agreement">
-    <keyword ref="license.html">Qt Open Source Edition License Agreement</keyword>
+<section ref="license.html" title="TQt Open Source Edition License Agreement">
+    <keyword ref="license.html">TQt Open Source Edition License Agreement</keyword>
 </section>
-<section ref="opengl.html" title="Qt OpenGL 3D Graphics">
-    <keyword ref="opengl.html">Qt OpenGL 3D Graphics</keyword>
+<section ref="opengl.html" title="TQt OpenGL 3D Graphics">
+    <keyword ref="opengl.html">TQt OpenGL 3D Graphics</keyword>
 </section>
-<section ref="plugins-howto.html" title="Qt Plugins HOWTO">
-    <keyword ref="plugins-howto.html">Qt Plugins HOWTO</keyword>
+<section ref="plugins-howto.html" title="TQt Plugins HOWTO">
+    <keyword ref="plugins-howto.html">TQt Plugins HOWTO</keyword>
 </section>
-<section ref="index.html" title="Qt Reference Documentation (Open Source Edition)">
-    <keyword ref="index.html">Qt Reference Documentation (Open Source Edition)</keyword>
+<section ref="index.html" title="TQt Reference Documentation (Open Source Edition)">
+    <keyword ref="index.html">TQt Reference Documentation (Open Source Edition)</keyword>
 </section>
-<section ref="sql-examples.html" title="Qt SQL Examples">
+<section ref="sql-examples.html" title="TQt SQL Examples">
     <keyword ref="sql-examples.html">sql-examples</keyword>
 </section>
-<section ref="qt-template-lib.html" title="Qt Template Library">
-    <keyword ref="qt-template-lib.html">Qt Template Library</keyword>
+<section ref="qt-template-lib.html" title="TQt Template Library">
+    <keyword ref="qt-template-lib.html">TQt Template Library</keyword>
 </section>
-<section ref="ntqtl.html" title="Qt Template Library Classes">
+<section ref="ntqtl.html" title="TQt Template Library Classes">
     <keyword ref="ntqtl.html">qtl</keyword>
 </section>
-<section ref="tutorial.html" title="Qt Tutorial #1 - The 14 Steps">
-    <keyword ref="tutorial.html">Qt Tutorial #1 - The 14 Steps</keyword>
+<section ref="tutorial.html" title="TQt Tutorial #1 - The 14 Steps">
+    <keyword ref="tutorial.html">TQt Tutorial #1 - The 14 Steps</keyword>
 </section>
-<section ref="tutorial1-10.html" title="Qt Tutorial - Chapter 10: Smooth as Silk">
-    <keyword ref="tutorial1-10.html">Qt Tutorial - Chapter 10: Smooth as Silk</keyword>
+<section ref="tutorial1-10.html" title="TQt Tutorial - Chapter 10: Smooth as Silk">
+    <keyword ref="tutorial1-10.html">TQt Tutorial - Chapter 10: Smooth as Silk</keyword>
 </section>
-<section ref="tutorial1-11.html" title="Qt Tutorial - Chapter 11: Giving It a Shot">
-    <keyword ref="tutorial1-11.html">Qt Tutorial - Chapter 11: Giving It a Shot</keyword>
+<section ref="tutorial1-11.html" title="TQt Tutorial - Chapter 11: Giving It a Shot">
+    <keyword ref="tutorial1-11.html">TQt Tutorial - Chapter 11: Giving It a Shot</keyword>
 </section>
-<section ref="tutorial1-12.html" title="Qt Tutorial - Chapter 12: Hanging in the Air the Way Bricks Don't">
-    <keyword ref="tutorial1-12.html">Qt Tutorial - Chapter 12: Hanging in the Air the Way Bricks Don't</keyword>
+<section ref="tutorial1-12.html" title="TQt Tutorial - Chapter 12: Hanging in the Air the Way Bricks Don't">
+    <keyword ref="tutorial1-12.html">TQt Tutorial - Chapter 12: Hanging in the Air the Way Bricks Don't</keyword>
 </section>
-<section ref="tutorial1-13.html" title="Qt Tutorial - Chapter 13: Game Over">
-    <keyword ref="tutorial1-13.html">Qt Tutorial - Chapter 13: Game Over</keyword>
+<section ref="tutorial1-13.html" title="TQt Tutorial - Chapter 13: Game Over">
+    <keyword ref="tutorial1-13.html">TQt Tutorial - Chapter 13: Game Over</keyword>
 </section>
-<section ref="tutorial1-14.html" title="Qt Tutorial - Chapter 14: Facing the Wall">
-    <keyword ref="tutorial1-14.html">Qt Tutorial - Chapter 14: Facing the Wall</keyword>
+<section ref="tutorial1-14.html" title="TQt Tutorial - Chapter 14: Facing the Wall">
+    <keyword ref="tutorial1-14.html">TQt Tutorial - Chapter 14: Facing the Wall</keyword>
 </section>
-<section ref="tutorial1-01.html" title="Qt Tutorial - Chapter 1: Hello, World!">
-    <keyword ref="tutorial1-01.html">Qt Tutorial - Chapter 1: Hello, World!</keyword>
+<section ref="tutorial1-01.html" title="TQt Tutorial - Chapter 1: Hello, World!">
+    <keyword ref="tutorial1-01.html">TQt Tutorial - Chapter 1: Hello, World!</keyword>
 </section>
-<section ref="tutorial1-02.html" title="Qt Tutorial - Chapter 2: Calling it Quits">
-    <keyword ref="tutorial1-02.html">Qt Tutorial - Chapter 2: Calling it Quits</keyword>
+<section ref="tutorial1-02.html" title="TQt Tutorial - Chapter 2: Calling it Quits">
+    <keyword ref="tutorial1-02.html">TQt Tutorial - Chapter 2: Calling it Quits</keyword>
 </section>
-<section ref="tutorial1-03.html" title="Qt Tutorial - Chapter 3: Family Values">
-    <keyword ref="tutorial1-03.html">Qt Tutorial - Chapter 3: Family Values</keyword>
+<section ref="tutorial1-03.html" title="TQt Tutorial - Chapter 3: Family Values">
+    <keyword ref="tutorial1-03.html">TQt Tutorial - Chapter 3: Family Values</keyword>
 </section>
-<section ref="tutorial1-04.html" title="Qt Tutorial - Chapter 4: Let There Be Widgets">
-    <keyword ref="tutorial1-04.html">Qt Tutorial - Chapter 4: Let There Be Widgets</keyword>
+<section ref="tutorial1-04.html" title="TQt Tutorial - Chapter 4: Let There Be Widgets">
+    <keyword ref="tutorial1-04.html">TQt Tutorial - Chapter 4: Let There Be Widgets</keyword>
 </section>
-<section ref="tutorial1-05.html" title="Qt Tutorial - Chapter 5: Building Blocks">
-    <keyword ref="tutorial1-05.html">Qt Tutorial - Chapter 5: Building Blocks</keyword>
+<section ref="tutorial1-05.html" title="TQt Tutorial - Chapter 5: Building Blocks">
+    <keyword ref="tutorial1-05.html">TQt Tutorial - Chapter 5: Building Blocks</keyword>
 </section>
-<section ref="tutorial1-06.html" title="Qt Tutorial - Chapter 6: Building Blocks Galore!">
-    <keyword ref="tutorial1-06.html">Qt Tutorial - Chapter 6: Building Blocks Galore!</keyword>
+<section ref="tutorial1-06.html" title="TQt Tutorial - Chapter 6: Building Blocks Galore!">
+    <keyword ref="tutorial1-06.html">TQt Tutorial - Chapter 6: Building Blocks Galore!</keyword>
 </section>
-<section ref="tutorial1-07.html" title="Qt Tutorial - Chapter 7: One Thing Leads to Another">
-    <keyword ref="tutorial1-07.html">Qt Tutorial - Chapter 7: One Thing Leads to Another</keyword>
+<section ref="tutorial1-07.html" title="TQt Tutorial - Chapter 7: One Thing Leads to Another">
+    <keyword ref="tutorial1-07.html">TQt Tutorial - Chapter 7: One Thing Leads to Another</keyword>
 </section>
-<section ref="tutorial1-08.html" title="Qt Tutorial - Chapter 8: Preparing for Battle">
-    <keyword ref="tutorial1-08.html">Qt Tutorial - Chapter 8: Preparing for Battle</keyword>
+<section ref="tutorial1-08.html" title="TQt Tutorial - Chapter 8: Preparing for Battle">
+    <keyword ref="tutorial1-08.html">TQt Tutorial - Chapter 8: Preparing for Battle</keyword>
 </section>
-<section ref="tutorial1-09.html" title="Qt Tutorial - Chapter 9: With Cannon You Can">
-    <keyword ref="tutorial1-09.html">Qt Tutorial - Chapter 9: With Cannon You Can</keyword>
+<section ref="tutorial1-09.html" title="TQt Tutorial - Chapter 9: With Cannon You Can">
+    <keyword ref="tutorial1-09.html">TQt Tutorial - Chapter 9: With Cannon You Can</keyword>
 </section>
-<section ref="qaxserver-demo-hierarchy.html" title="Qt Widget Hierarchy">
-    <keyword ref="qaxserver-demo-hierarchy.html">Qt Widget Hierarchy</keyword>
+<section ref="qaxserver-demo-hierarchy.html" title="TQt Widget Hierarchy">
+    <keyword ref="qaxserver-demo-hierarchy.html">TQt Widget Hierarchy</keyword>
 </section>
-<section ref="qaxserver-example-hierarchy.html" title="Qt Widget Hierarchy (in-process)">
-    <keyword ref="qaxserver-example-hierarchy.html">Qt Widget Hierarchy (in-process)</keyword>
+<section ref="qaxserver-example-hierarchy.html" title="TQt Widget Hierarchy (in-process)">
+    <keyword ref="qaxserver-example-hierarchy.html">TQt Widget Hierarchy (in-process)</keyword>
 </section>
-<section ref="xml-examples.html" title="Qt XML Examples">
+<section ref="xml-examples.html" title="TQt XML Examples">
     <keyword ref="xml-examples.html">xml-examples</keyword>
 </section>
 <section ref="qaxserver-example-opengl.html" title="Qt' OpenGL widgets as an ActiveX (executable)">
@@ -10359,11 +10359,11 @@
 <section ref="accelerators.html" title="Standard Accelerator Keys">
     <keyword ref="accelerators.html">Standard Accelerator Keys</keyword>
 </section>
-<section ref="qaxserver-example-wrapper.html" title="Standard Qt widgets as ActiveX controls (in-process)">
-    <keyword ref="qaxserver-example-wrapper.html">Standard Qt widgets as ActiveX controls (in-process)</keyword>
+<section ref="qaxserver-example-wrapper.html" title="Standard TQt widgets as ActiveX controls (in-process)">
+    <keyword ref="qaxserver-example-wrapper.html">Standard TQt widgets as ActiveX controls (in-process)</keyword>
 </section>
-<section ref="qaxserver-demo-wrapper.html" title="Standard Qt widgets in an HTML page">
-    <keyword ref="qaxserver-demo-wrapper.html">Standard Qt widgets in an HTML page</keyword>
+<section ref="qaxserver-demo-wrapper.html" title="Standard TQt widgets in an HTML page">
+    <keyword ref="qaxserver-demo-wrapper.html">Standard TQt widgets in an HTML page</keyword>
 </section>
 <section ref="process-example.html" title="Starting processes with IO redirection">
     <keyword ref="process-example.html">Starting processes with IO redirection</keyword>
@@ -10440,8 +10440,8 @@
 <section ref="qaxserver.html" title="The QAxServer Module">
     <keyword ref="qaxserver.html">The QAxServer Module</keyword>
 </section>
-<section ref="faq.html" title="The Qt FAQ">
-    <keyword ref="faq.html">The Qt FAQ</keyword>
+<section ref="faq.html" title="The TQt FAQ">
+    <keyword ref="faq.html">The TQt FAQ</keyword>
 </section>
 <section ref="emb-classes.html" title="The Qt/Embedded-specific classes">
     <keyword ref="emb-classes.html">The Qt/Embedded-specific classes</keyword>
@@ -10479,11 +10479,11 @@
 <section ref="tutorial2.html" title="Tutorial #2">
     <keyword ref="tutorial2.html">Tutorial #2</keyword>
 </section>
-<section ref="qaxserver-demo-multiple.html" title="Two simple Qt widgets">
-    <keyword ref="qaxserver-demo-multiple.html">Two simple Qt widgets</keyword>
+<section ref="qaxserver-demo-multiple.html" title="Two simple TQt widgets">
+    <keyword ref="qaxserver-demo-multiple.html">Two simple TQt widgets</keyword>
 </section>
-<section ref="qaxserver-example-multiple.html" title="Two simple Qt widgets (in-process)">
-    <keyword ref="qaxserver-example-multiple.html">Two simple Qt widgets (in-process)</keyword>
+<section ref="qaxserver-example-multiple.html" title="Two simple TQt widgets (in-process)">
+    <keyword ref="qaxserver-example-multiple.html">Two simple TQt widgets (in-process)</keyword>
 </section>
 <section ref="uic.html" title="User Interface Compiler (uic)">
     <keyword ref="uic.html">User Interface Compiler (uic)</keyword>
@@ -10497,11 +10497,11 @@
 <section ref="menu-example.html" title="Using menus">
     <keyword ref="menu-example.html">Using menus</keyword>
 </section>
-<section ref="motif-walkthrough-6.html" title="Using Qt Main Window Classes">
-    <keyword ref="motif-walkthrough-6.html">Using Qt Main Window Classes</keyword>
+<section ref="motif-walkthrough-6.html" title="Using TQt Main Window Classes">
+    <keyword ref="motif-walkthrough-6.html">Using TQt Main Window Classes</keyword>
 </section>
-<section ref="motif-walkthrough-3.html" title="Using Qt Standard Dialogs">
-    <keyword ref="motif-walkthrough-3.html">Using Qt Standard Dialogs</keyword>
+<section ref="motif-walkthrough-3.html" title="Using TQt Standard Dialogs">
+    <keyword ref="motif-walkthrough-3.html">Using TQt Standard Dialogs</keyword>
 </section>
 <section ref="moc.html" title="Using the Meta Object Compiler">
     <keyword ref="moc.html">Using the Meta Object Compiler</keyword>
@@ -10512,17 +10512,17 @@
 <section ref="simple-application.html" title="Walkthrough: A Simple Application">
     <keyword ref="simple-application.html">Walkthrough: A Simple Application</keyword>
 </section>
-<section ref="xml-sax-walkthrough.html" title="Walkthrough: How to use the Qt SAX2 classes">
-    <keyword ref="xml-sax-walkthrough.html">Walkthrough: How to use the Qt SAX2 classes</keyword>
+<section ref="xml-sax-walkthrough.html" title="Walkthrough: How to use the TQt SAX2 classes">
+    <keyword ref="xml-sax-walkthrough.html">Walkthrough: How to use the TQt SAX2 classes</keyword>
 </section>
-<section ref="activeqt-dotnet.html" title="Walkthrough: Using Qt objects in Microsoft .NET">
-    <keyword ref="activeqt-dotnet.html">Walkthrough: Using Qt objects in Microsoft .NET</keyword>
+<section ref="activeqt-dotnet.html" title="Walkthrough: Using TQt objects in Microsoft .NET">
+    <keyword ref="activeqt-dotnet.html">Walkthrough: Using TQt objects in Microsoft .NET</keyword>
 </section>
-<section ref="xml-sax-features-walkthrough.html" title="Walkthrough: Using SAX2 features with the Qt XML classes">
-    <keyword ref="xml-sax-features-walkthrough.html">Walkthrough: Using SAX2 features with the Qt XML classes</keyword>
+<section ref="xml-sax-features-walkthrough.html" title="Walkthrough: Using SAX2 features with the TQt XML classes">
+    <keyword ref="xml-sax-features-walkthrough.html">Walkthrough: Using SAX2 features with the TQt XML classes</keyword>
 </section>
-<section ref="templates.html" title="Why doesn't Qt use templates for signals and slots?">
-    <keyword ref="templates.html">Why doesn't Qt use templates for signals and slots?</keyword>
+<section ref="templates.html" title="Why doesn't TQt use templates for signals and slots?">
+    <keyword ref="templates.html">Why doesn't TQt use templates for signals and slots?</keyword>
 </section>
 <section ref="appearance.html" title="Widget Appearance and Style">
     <keyword ref="appearance.html">appearance</keyword>

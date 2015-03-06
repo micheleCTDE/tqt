@@ -43,7 +43,7 @@ The format for skin files is:
     Number of defined button regions
 Then for each button region the format is:
     Button identifier
-    Qt scan codes to generate for the button
+    TQt scan codes to generate for the button
     Top left X coordinate of the button region
     Top left Y coordinate of the button region
     Bottom right X coordinate of the button region

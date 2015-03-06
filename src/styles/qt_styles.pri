@@ -1,4 +1,4 @@
-# Qt styles module
+# TQt styles module
 
 styles {
 	STYLES_P = styles

@@ -1,7 +1,7 @@
 /*!   \page demo-example.html
 
   \ingroup examples
-  \title Qt Demo
+  \title TQt Demo
 
   This program shows off some of Qt's widgets and functionality. It
   isn't intended as a code example, but rather as a single application

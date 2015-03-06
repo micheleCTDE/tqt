@@ -7,7 +7,7 @@
 .ad l
 .nh
 .SH NAME
-QVariant \- Acts like a union for the most common Qt data types
+QVariant \- Acts like a union for the most common TQt data types
 .SH SYNOPSIS
 \fC#include <ntqvariant.h>\fR
 .PP
@@ -399,9 +399,9 @@ QVariant \- Acts like a union for the most common Qt data types
 .br
 .in -1c
 .SH DESCRIPTION
-The QVariant class acts like a union for the most common Qt data types.
+The QVariant class acts like a union for the most common TQt data types.
 .PP
-Because C++ forbids unions from including types that have non-default constructors or destructors, most interesting Qt classes cannot be used in unions. Without QVariant, this would be a problem for QObject::property() and for database work, etc.
+Because C++ forbids unions from including types that have non-default constructors or destructors, most interesting TQt classes cannot be used in unions. Without QVariant, this would be a problem for QObject::property() and for database work, etc.
 .PP
 A QVariant object holds a single value of a single type() at a time. (Some type()s are multi-valued, for example a string list.) You can find out what type, T, the variant holds, convert it to a different type using one of the asT() functions, e.g. asSize(), get its value using one of the toT() functions, e.g. toSize(), and check whether the type can be converted to a particular type using canCast().
 .PP
@@ -1143,8 +1143,8 @@ If you find a bug in Qt, please report it as described in
 .BR http://doc.trolltech.com/bughowto.html .
 Good bug reports help us to help you. Thank you.
 .P
-The definitive Qt documentation is provided in HTML format; it is
-located at $QTDIR/doc/html and can be read using Qt Assistant or with
+The definitive TQt documentation is provided in HTML format; it is
+located at $QTDIR/doc/html and can be read using TQt Assistant or with
 a web browser. This man page is provided as a convenience for those
 users who prefer man pages, although this format is not officially
 supported by Trolltech. 

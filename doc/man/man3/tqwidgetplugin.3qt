@@ -47,13 +47,13 @@ QWidgetPlugin \- Abstract base for custom QWidget plugins
 .SH DESCRIPTION
 The QWidgetPlugin class provides an abstract base for custom QWidget plugins.
 .PP
-The widget plugin is a simple plugin interface that makes it easy to create custom widgets that can be included in forms using Qt Designer and used by applications.
+The widget plugin is a simple plugin interface that makes it easy to create custom widgets that can be included in forms using TQt Designer and used by applications.
 .PP
 Writing a widget plugin is achieved by subclassing this base class, reimplementing the pure virtual functions keys(), create(), group(), iconSet(), includeFile(), toolTip(), whatsThis() and isContainer(), and exporting the class with the \fCQ_EXPORT_PLUGIN\fR macro.
 .PP
-See the Qt Designer manual's, 'Creating Custom Widgets' section in the 'Creating Custom Widgets' chapter, for a complete example of a QWidgetPlugin.
+See the TQt Designer manual's, 'Creating Custom Widgets' section in the 'Creating Custom Widgets' chapter, for a complete example of a QWidgetPlugin.
 .PP
-See also the Plugins documentation and the QWidgetFactory class that is supplied with Qt Designer.
+See also the Plugins documentation and the QWidgetFactory class that is supplied with TQt Designer.
 .PP
 See also Plugins.
 .SH MEMBER FUNCTION DOCUMENTATION
@@ -62,7 +62,7 @@ Constructs a widget plugin. This is invoked automatically by the \fCQ_EXPORT_PLU
 .SH "QWidgetPlugin::~QWidgetPlugin ()"
 Destroys the widget plugin.
 .PP
-You never have to call this explicitly. Qt destroys a plugin automatically when it is no longer used.
+You never have to call this explicitly. TQt destroys a plugin automatically when it is no longer used.
 .SH "QWidget * QWidgetPlugin::create ( const QString & key, QWidget * parent = 0, const char * name = 0 )\fC [pure virtual]\fR"
 Creates and returns a QWidget object for the widget key \fIkey\fR. The widget key is the class name of the required widget. The \fIname\fR and \fIparent\fR arguments are passed to the custom widget's constructor.
 .PP
@@ -112,8 +112,8 @@ If you find a bug in Qt, please report it as described in
 .BR http://doc.trolltech.com/bughowto.html .
 Good bug reports help us to help you. Thank you.
 .P
-The definitive Qt documentation is provided in HTML format; it is
-located at $QTDIR/doc/html and can be read using Qt Assistant or with
+The definitive TQt documentation is provided in HTML format; it is
+located at $QTDIR/doc/html and can be read using TQt Assistant or with
 a web browser. This man page is provided as a convenience for those
 users who prefer man pages, although this format is not officially
 supported by Trolltech. 

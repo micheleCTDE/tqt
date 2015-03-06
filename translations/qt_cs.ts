@@ -291,11 +291,11 @@
       <translation>QT_LAYOUT_DIRECTION</translation>
     </message>
     <message>
-      <source>Executable '%1' requires Qt %2, found Qt %3.</source>
-      <translation>proměnná '%1' vyžaduje Qt %2, nalezena Qt %3.</translation>
+      <source>Executable '%1' requires TQt %2, found TQt %3.</source>
+      <translation>proměnná '%1' vyžaduje TQt %2, nalezena TQt %3.</translation>
     </message>
     <message>
-      <source>Incompatible Qt Library Error</source>
+      <source>Incompatible TQt Library Error</source>
       <translation>Chyba nekompatibility knihovny Qt</translation>
     </message>
   </context>
@@ -1264,11 +1264,11 @@ na(new line)
       <translation>&amp;Ignorovat</translation>
     </message>
     <message>
-      <source>&lt;h3>About Qt&lt;/h3>&lt;p>This program uses Qt version %1.&lt;/p>&lt;p>Qt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p>&lt;p>Qt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br>Qt is also available for embedded devices.&lt;/p>&lt;p>Qt is a Trolltech product. See &lt;tt>http://www.trolltech.com/qt/&lt;/tt> for more information.&lt;/p></source>
+      <source>&lt;h3>About Qt&lt;/h3>&lt;p>This program uses TQt version %1.&lt;/p>&lt;p>TQt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p>&lt;p>TQt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br>TQt is also available for embedded devices.&lt;/p>&lt;p>TQt is a Trolltech product. See &lt;tt>http://www.trolltech.com/qt/&lt;/tt> for more information.&lt;/p></source>
       <translation>&lt;h3>Informace o knihovně Qt&lt;/h3>
-&lt;p>Tento program používá knihovnu Qt verze %1.&lt;/p>
-&lt;p>Qt je multiplatformní C++  knihovna pro návrh grafických aplikací od 
-firmy Trolltech. Qt umožňuje jednoduchou přenositelnost aplikací mezi 
+&lt;p>Tento program používá knihovnu TQt verze %1.&lt;/p>
+&lt;p>TQt je multiplatformní C++  knihovna pro návrh grafických aplikací od 
+firmy Trolltech. TQt umožňuje jednoduchou přenositelnost aplikací mezi 
 Windows 95/98/NT/2000, Linuxem, Solarisem, Mac OS X, HP-UX a mnoha 
 dalšími verzemi Unixu s grafickým prostředím X11. 
 &lt;br>Dostupná je také podpora pro mobilní zařízení.&lt;/p>

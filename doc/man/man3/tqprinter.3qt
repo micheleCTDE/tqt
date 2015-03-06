@@ -224,7 +224,7 @@ There are also some settings that the user sets (through the printer dialog) and
 pageOrder() tells the application program whether to print first-page-first or last-page-first.
 .IP
 .TP
-colorMode() tells the application program whether to print in color or grayscale. (If you print in color and the printer does not support color, Qt will try to approximate. The document may take longer to print, but the quality should not be made visibly poorer.)
+colorMode() tells the application program whether to print in color or grayscale. (If you print in color and the printer does not support color, TQt will try to approximate. The document may take longer to print, but the quality should not be made visibly poorer.)
 .IP
 .TP
 fromPage() and toPage() indicate what pages the application program should print.
@@ -396,7 +396,7 @@ This enum describes the mode the printer should work in. It basically presets a 
 .TP
 \fCQPrinter::HighResolution\fR - Use printer resolution on windows, set the resolution of the postscript driver to 600dpi.
 .TP
-\fCQPrinter::Compatible\fR - Almost the same as PrinterResolution, but keeps some peculiarities of the Qt 2.x printer driver. This is useful for applications ported from Qt 2.x to Qt 3.x.
+\fCQPrinter::Compatible\fR - Almost the same as PrinterResolution, but keeps some peculiarities of the TQt 2.x printer driver. This is useful for applications ported from TQt 2.x to TQt 3.x.
 .SH "QPrinter::PrinterOption"
 This enum describes various printer options that appear in the printer setup dialog. It is used to enable and disable these options in the setup dialog.
 .TP
@@ -671,7 +671,7 @@ Under X11, the \fCPRINTER\fR environment variable defines the default printer. U
 .PP
 See also printerName().
 .SH "void QPrinter::setPrinterSelectionOption ( const QString & option )\fC [virtual]\fR"
-Sets the printer to use \fIoption\fR to select the printer. \fIoption\fR is null by default (which implies that Qt should be smart enough to guess correctly), but it can be set to other values to use a specific printer selection option.
+Sets the printer to use \fIoption\fR to select the printer. \fIoption\fR is null by default (which implies that TQt should be smart enough to guess correctly), but it can be set to other values to use a specific printer selection option.
 .PP
 If the printer selection option is changed while the printer is active, the current print job may or may not be affected.
 .PP
@@ -722,8 +722,8 @@ If you find a bug in Qt, please report it as described in
 .BR http://doc.trolltech.com/bughowto.html .
 Good bug reports help us to help you. Thank you.
 .P
-The definitive Qt documentation is provided in HTML format; it is
-located at $QTDIR/doc/html and can be read using Qt Assistant or with
+The definitive TQt documentation is provided in HTML format; it is
+located at $QTDIR/doc/html and can be read using TQt Assistant or with
 a web browser. This man page is provided as a convenience for those
 users who prefer man pages, although this format is not officially
 supported by Trolltech. 

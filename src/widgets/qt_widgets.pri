@@ -1,4 +1,4 @@
-# Qt widgets module
+# TQt widgets module
 
 widgets {
 	WIDGETS_P	= widgets

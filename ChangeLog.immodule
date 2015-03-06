@@ -343,7 +343,7 @@
 2004-08-11  YamaKen  <yamaken@bp.iij4u.or.jp>
 	
 	* plugins/src/inputmethods/xim/qximinputcontext_x11.cpp
-	  - (language): Remove QLocale dependency to be compiled on Qt 3.2.x
+	  - (language): Remove QLocale dependency to be compiled on TQt 3.2.x
 	    or earlier
 	
 2004-08-11  YamaKen  <yamaken@bp.iij4u.or.jp>
@@ -1164,7 +1164,7 @@
 2004-07-23  Kazuki Ohta  <mover@hct.zaq.ne.jp>
 	
 	* src/input/qsimpleinputcontext.cpp
-	  - follow Qt coding rule
+	  - follow TQt coding rule
 	  - more valid capitalize case 
 	
 2004-07-23  Kazuki Ohta  <mover@hct.zaq.ne.jp>

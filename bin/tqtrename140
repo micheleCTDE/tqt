@@ -1,9 +1,9 @@
 #!/usr/bin/perl -pi.oldnames
 #
 #  Perl script to change programs to use the longer header-file names
-#  introduced in Qt version 1.40.  Note that Qt is distributed with
+#  introduced in TQt version 1.40.  Note that TQt is distributed with
 #  compatilibity headers making this program unnecessary at present,
-#  but which may be discontinued in Qt 2.0.
+#  but which may be discontinued in TQt 2.0.
 #
 #  This is version 1.0 of the conversion script.
 #
