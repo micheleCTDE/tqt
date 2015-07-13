@@ -491,12 +491,7 @@ private:
 	DirLeft,
 	DirRight
     };
-    TQIconViewItem* findItem( Direction dir,
-			     const TQPoint &relativeTo,
-			     const TQRect &searchRect ) const;
-    bool neighbourItem( Direction dir,
-			const TQPoint &relativeTo,
-			const TQIconViewItem *item ) const;
+    TQIconViewItem* findItem(Direction dir, const TQIconViewItem *fromItem) const;
     TQBitmap mask( TQPixmap *pix ) const;
     int visibleWidthSB() const;
     int visibleHeightSB() const;
