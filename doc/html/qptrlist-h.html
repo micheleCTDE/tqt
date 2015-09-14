@@ -139,6 +139,7 @@ public:
     uint  containsRef( const type *d ) const
 					{ return TQGList::containsRef((TQPtrCollection::Item)d); }
     bool replace( uint i, const type *d ) { return TQGList::replaceAt( i, (TQPtrCollection::Item)d ); }
+    type *operator[]( uint i )		{ return (type *)TQGList::at(i); }
     type *at( uint i )			{ return (type *)TQGList::at(i); }
     int	  at() const			{ return TQGList::at(); }
     type *current()  const		{ return (type *)TQGList::get(); }
