@@ -46,6 +46,7 @@
 #include "ntqnamespace.h"
 #endif // QT_H
 
+#include <time.h>
 
 /*****************************************************************************
   TQDate class
