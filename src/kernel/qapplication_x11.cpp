@@ -4821,6 +4821,11 @@ bool TQETWidget::translatePropertyEvent(const XEvent *event)
 #define XF86XK_LaunchD		0x1008FF4D
 #define XF86XK_LaunchE		0x1008FF4E
 #define XF86XK_LaunchF		0x1008FF4F
+#define XF86XK_MonBrightnessUp   0x1008FF02  /* Monitor/panel brightness */
+#define XF86XK_MonBrightnessDown 0x1008FF03  /* Monitor/panel brightness */
+#define XF86XK_KbdLightOnOff     0x1008FF04  /* Keyboards may be lit     */
+#define XF86XK_KbdBrightnessUp   0x1008FF05  /* Keyboards may be lit     */
+#define XF86XK_KbdBrightnessDown 0x1008FF06  /* Keyboards may be lit     */
 // end of XF86keysyms.h
 
 
@@ -5019,6 +5024,11 @@ static const KeySym KeyTbl[] = {		// keyboard mapping table
     XF86XK_LaunchB,	TQt::Key_LaunchD,
     XF86XK_LaunchC,	TQt::Key_LaunchE,
     XF86XK_LaunchD,	TQt::Key_LaunchF,
+    XF86XK_MonBrightnessUp,	TQt::Key_MonBrightnessUp,
+    XF86XK_MonBrightnessDown,	TQt::Key_MonBrightnessDown,
+    XF86XK_KbdLightOnOff,	TQt::Key_KeyboardLightOnOff,
+    XF86XK_KbdBrightnessUp,	TQt::Key_KeyboardBrightnessUp,
+    XF86XK_KbdBrightnessDown,	TQt::Key_KeyboardBrightnessDown,
 
     0,			0
 };
