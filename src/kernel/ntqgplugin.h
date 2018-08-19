@@ -81,10 +81,10 @@
 #ifndef Q_PLUGIN_VERIFICATION_DATA
 #  define Q_PLUGIN_VERIFICATION_DATA \
 	static const char *qt_ucm_verification_data =			\
-            "pattern=""QT_UCM_VERIFICATION_DATA""\n"			\
-            "version="TQT_VERSION_STR"\n"				\
-            "flags="Q_PLUGIN_FLAGS_STRING"\n"				\
-	    "buildkey="TQT_BUILD_KEY"\0";
+            "pattern=" "QT_UCM_VERIFICATION_DATA" "\n"			\
+            "version=" TQT_VERSION_STR "\n"				\
+            "flags=" Q_PLUGIN_FLAGS_STRING "\n"				\
+	    "buildkey=" TQT_BUILD_KEY "\0";
 #endif // Q_PLUGIN_VERIFICATION_DATA
 
 #define Q_PLUGIN_INSTANTIATE( IMPLEMENTATION )	\
