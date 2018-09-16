@@ -51,7 +51,7 @@
 //
 //
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
 
 #ifndef QT_H
 #include "ntqmutex.h"
@@ -75,6 +75,6 @@ private:
 
 extern Q_EXPORT TQMutexPool *tqt_global_mutexpool;
 
-#endif // QT_THREAD_SUPPORT
+#endif // TQT_THREAD_SUPPORT
 
 #endif // TQMUTEXPOOL_P_H

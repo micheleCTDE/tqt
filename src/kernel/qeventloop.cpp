@@ -41,7 +41,7 @@
 #include "ntqapplication.h"
 #include "ntqdatetime.h"
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
 #  include "ntqthread.h"
 #  include "private/qthreadinstance_p.h"
 #endif
@@ -116,7 +116,7 @@ TQEventLoop::TQEventLoop( TQObject *parent, const char *name )
 
     init();
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
     TQThread* thread = TQThread::currentThreadObject();
     if (thread) {
         if (thread->d) {
@@ -135,7 +135,7 @@ TQEventLoop::~TQEventLoop()
 {
     cleanup();
     delete d;
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
     TQThread* thread = TQThread::currentThreadObject();
     if (thread) {
         if (thread->d) {

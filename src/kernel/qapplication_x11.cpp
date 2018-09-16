@@ -97,7 +97,7 @@
 #endif // QT_NO_IM
 #include "qinternal_p.h" // shared double buffer cleanup
 
-#if defined(QT_THREAD_SUPPORT)
+#if defined(TQT_THREAD_SUPPORT)
 # include "ntqthread.h"
 #endif
 
@@ -1645,7 +1645,7 @@ void tqt_init_internal( int *argcptr, char **argv,
     setlocale( LC_ALL, "" );		// use correct char set mapping
     setlocale( LC_NUMERIC, "C" );	// make sprintf()/scanf() work
 
-#if defined(QT_THREAD_SUPPORT)
+#if defined(TQT_THREAD_SUPPORT)
     if (( tqt_is_gui_used ) && ( !display )) {
 	// If TQt is running standalone with a GUI, initialize X11 threading
 	XInitThreads();
@@ -2210,7 +2210,7 @@ void tqt_init_internal( int *argcptr, char **argv,
 	TQPainter::initialize();
     }
 
-#if defined(QT_THREAD_SUPPORT)
+#if defined(TQT_THREAD_SUPPORT)
     TQThread::initialize();
 #endif
 
@@ -2498,7 +2498,7 @@ void tqt_cleanup()
 	TQColor::cleanup();
 	TQSharedDoubleBuffer::cleanup();
     }
-#if defined(QT_THREAD_SUPPORT)
+#if defined(TQT_THREAD_SUPPORT)
     TQThread::cleanup();
 #endif
 

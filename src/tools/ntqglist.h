@@ -150,7 +150,7 @@ private:
     TQLNode *locate( uint );			// get node at i'th pos
     TQLNode *unlink();				// unlink node
 
-#if defined(QT_THREAD_SUPPORT)
+#if defined(TQT_THREAD_SUPPORT)
 //     TQMutex* mutex;
 #endif
 

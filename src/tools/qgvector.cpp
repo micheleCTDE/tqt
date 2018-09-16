@@ -51,9 +51,9 @@
 #include "ntqdatastream.h"
 #include <stdlib.h>
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
 #  include <private/qmutexpool_p.h>
-#endif // QT_THREAD_SUPPORT
+#endif // TQT_THREAD_SUPPORT
 
 #define USE_MALLOC				// comment to use new/delete
 
@@ -405,10 +405,10 @@ void TQGVector::sort()				// sort vector
 	}
     }
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
     TQMutexLocker locker( tqt_global_mutexpool ?
 			 tqt_global_mutexpool->get( &sort_vec ) : 0 );
-#endif // QT_THREAD_SUPPORT
+#endif // TQT_THREAD_SUPPORT
 
     sort_vec = (TQGVector*)this;
     qsort( vec, count(), sizeof(Item), cmp_vec );

@@ -51,7 +51,7 @@
 //
 //
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
 
 #ifndef QT_H
 #include "ntqmutex.h"
@@ -105,5 +105,5 @@ public:
     bool disableThreadPostedEvents : 1;
 };
 
-#endif // QT_THREAD_SUPPORT
+#endif // TQT_THREAD_SUPPORT
 #endif // TQTHREAD_P_H

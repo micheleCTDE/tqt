@@ -61,10 +61,10 @@ class TQIMEvent;
 class TQWSDecoration;
 #endif
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
 class TQMutex;
 class TQThread;
-#endif // QT_THREAD_SUPPORT
+#endif // TQT_THREAD_SUPPORT
 
 
 class TQApplication;
@@ -297,7 +297,7 @@ public:
     static bool x11_apply_settings();
 #endif
     void	     wakeUpGuiThread();
-#if defined(QT_THREAD_SUPPORT)
+#if defined(TQT_THREAD_SUPPORT)
     void	     lock();
     void	     unlock(bool wakeUpGui = TRUE);
     bool	     locked();
@@ -354,9 +354,9 @@ private slots:
 #endif
 
 public:
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
     static TQMutex   *tqt_mutex;
-#endif // QT_THREAD_SUPPORT
+#endif // TQT_THREAD_SUPPORT
 
 private:
     int		     app_argc;
@@ -372,7 +372,7 @@ private:
 #ifndef QT_NO_CURSOR
     static TQCursor  *app_cursor;
 #endif
-#ifndef QT_THREAD_SUPPORT
+#ifndef TQT_THREAD_SUPPORT
     static TQEventLoop* eventloop;
 #endif
     static int	     app_tracking;
@@ -436,9 +436,9 @@ private:
     friend class TQDialog;
     friend class TQAccelManager;
     friend class TQEvent;
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
     friend class TQThread;
-#endif // QT_THREAD_SUPPORT
+#endif // TQT_THREAD_SUPPORT
     friend class TQTranslator;
     friend class TQEventLoop;
     friend Q_EXPORT void tqt_ucm_initialize( TQApplication * );
@@ -458,7 +458,7 @@ private:
     static TQEventLoop* currentEventLoop();
 
 public:
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
     static TQThread* guiThread();
     static void threadTerminationHandler( TQThread * );
 #endif

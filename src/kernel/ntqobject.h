@@ -64,7 +64,7 @@ class TQObjectUserData;
 #endif
 struct TQUObject;
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
 class TQThread;
 #endif
 
@@ -230,14 +230,14 @@ private:	// Disabled copy constructor and operator=
 #endif
 
 public:
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
     TQThread* contextThreadObject() const;
     void moveToThread(TQThread *targetThread);
     void disableThreadPostedEvents(bool disable);
 #endif
 
 private:
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
     void moveToThread_helper(TQThread *targetThread);
     void setThreadObject_helper(TQThread *targetThread);
 #endif

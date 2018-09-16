@@ -121,7 +121,7 @@ thread {
 	!win32-borland:TARGET = tqt-mt
 	win32-borland:TARGET = qtmt
 	embedded:TARGET = qte-mt
-	DEFINES += QT_THREAD_SUPPORT
+	DEFINES += TQT_THREAD_SUPPORT
 }
 
 !cups:DEFINES += QT_NO_CUPS

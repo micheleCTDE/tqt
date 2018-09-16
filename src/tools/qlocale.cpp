@@ -3244,7 +3244,7 @@ TQString TQLocalePrivate::doubleToString(double d,
         TQString digits;
 
 #ifdef QT_QLOCALE_USES_FCVT
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
         static bool dummy_for_mutex;
         TQMutex *fcvt_mutex =  tqt_global_mutexpool ? tqt_global_mutexpool->get( &dummy_for_mutex ) : 0;
 # define FCVT_LOCK if (fcvt_mutex) fcvt_mutex->lock()

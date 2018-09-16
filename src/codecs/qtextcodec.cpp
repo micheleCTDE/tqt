@@ -75,9 +75,9 @@
 #  include "qfontcodecs_p.h"
 #endif
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
 #  include <private/qmutexpool_p.h>
-#endif // QT_THREAD_SUPPORT
+#endif // TQT_THREAD_SUPPORT
 
 #include <stdlib.h>
 #include <ctype.h>
@@ -121,12 +121,12 @@ void TQTextCodec::deleteAllCodecs()
     if ( !all )
 	return;
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
     TQMutexLocker locker( tqt_global_mutexpool ?
 			 tqt_global_mutexpool->get( &all ) : 0 );
     if ( !all )
 	return;
-#endif // QT_THREAD_SUPPORT
+#endif // TQT_THREAD_SUPPORT
 
     destroying_is_ok = TRUE;
 
@@ -151,11 +151,11 @@ static inline void setup()
 {
     if ( all ) return;
 
-#ifdef QT_THREAD_SUPPORT
+#ifdef TQT_THREAD_SUPPORT
     TQMutexLocker locker( tqt_global_mutexpool ?
 			 tqt_global_mutexpool->get( &all ) : 0 );
     if ( all ) return;
-#endif // QT_THREAD_SUPPORT
+#endif // TQT_THREAD_SUPPORT
 
     realSetup();
 }
