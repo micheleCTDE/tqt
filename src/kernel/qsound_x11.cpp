@@ -38,8 +38,6 @@
 **
 **********************************************************************/
 
-#define QT_CLEAN_NAMESPACE
-
 #include "ntqsound.h"
 
 #ifndef QT_NO_SOUND

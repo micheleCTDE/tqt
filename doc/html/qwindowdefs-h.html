@@ -224,12 +224,6 @@ typedef void (*TQtCleanUpFunction)();
 Q_EXPORT void tqAddPostRoutine( TQtCleanUpFunction );
 Q_EXPORT void tqRemovePostRoutine( TQtCleanUpFunction );
 
-#if !defined(QT_CLEAN_NAMESPACE)
-// source compatibility with TQt 2.x
-typedef TQtCleanUpFunction Q_CleanUpFunction;
-#endif
-
-
 #endif // TQWINDOWDEFS_H
 </pre>
 <!-- eof -->
