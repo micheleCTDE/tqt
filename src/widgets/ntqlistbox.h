@@ -169,7 +169,7 @@ public:
 
     void viewportPaintEvent( TQPaintEvent * );
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     bool dragSelect() const { return TRUE; }
     void setDragSelect( bool ) {}
     bool autoScroll() const { return TRUE; }
@@ -258,7 +258,7 @@ protected:
     void updateItem( int index );
     void updateItem( TQListBoxItem * );
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     void updateCellWidth() { }
     int totalWidth() const { return contentsWidth(); }
     int totalHeight() const { return contentsHeight(); }
@@ -273,7 +273,7 @@ protected:
 
     void windowActivationChange( bool );
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     bool itemYPos( int index, int *yPos ) const;
     int findItem( int yPos ) const { return index(itemAt(TQPoint(0,yPos)) ); }
 #endif
@@ -331,7 +331,7 @@ public:
     bool isSelected() const { return s; }
     bool isCurrent() const;
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     bool selected() const { return isSelected(); }
     bool current() const { return isCurrent(); }
 #endif

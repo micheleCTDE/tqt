@@ -78,7 +78,7 @@ public:
     void setMinimal( bool minimal );
 
     bool exactMatch( const TQString& str ) const;
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     int match( const TQString& str, int index = 0, int *len = 0,
 	       bool indexIsStart = TRUE ) const;
 #endif

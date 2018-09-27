@@ -2586,7 +2586,7 @@ if [ "$CFG_LARGEFILE" = "yes" ]; then
     QMAKE_CONFIG="$QMAKE_CONFIG largefile"
 fi
 if [ "$CFG_STL" = "no" ]; then
-    QCONFIG_FLAGS="$QCONFIG_FLAGS QT_NO_STL"
+    QCONFIG_FLAGS="$QCONFIG_FLAGS TQT_NO_STL"
 else
     QMAKE_CONFIG="$QMAKE_CONFIG stl"
 fi

@@ -1630,7 +1630,7 @@ TQString::TQString( const char *str )
     d = new TQStringData(uc,l,l);
 }
 
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
 /*!
     Constructs a string that is a deep copy of \a str.
 
@@ -5703,7 +5703,7 @@ void TQString::setExpand( uint index, TQChar c )
     \endcode
 
     It will call "operator const char*()", which is inefficent; you
-    may wish to define the macro \c QT_NO_ASCII_CAST when writing code
+    may wish to define the macro \c TQT_NO_ASCII_CAST when writing code
     which you wish to remain Unicode-clean.
 
     When you want the above semantics, use:
@@ -6314,7 +6314,7 @@ TQString TQString::fromLocal8Bit( const char* local8Bit, int len )
     Returns ascii(). Be sure to see the warnings documented in the
     ascii() function. Note that for new code which you wish to be
     strictly Unicode-clean, you can define the macro \c
-    QT_NO_ASCII_CAST when compiling your code to hide this function so
+    TQT_NO_ASCII_CAST when compiling your code to hide this function so
     that automatic casts are not done. This has the added advantage
     that you catch the programming error described in operator!().
 */

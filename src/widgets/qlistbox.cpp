@@ -3958,7 +3958,7 @@ TQRect TQListBox::itemRect( TQListBoxItem *item ) const
 }
 
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 
 /*!
   \obsolete
@@ -4149,7 +4149,7 @@ void TQListBox::showEvent( TQShowEvent * )
     ensureCurrentVisible();
 }
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 
 /*!
   \obsolete

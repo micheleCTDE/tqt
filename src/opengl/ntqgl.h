@@ -52,7 +52,7 @@
 #define TQM_EXPORT_OPENGL Q_EXPORT
 #endif
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 #define TQGL_VERSION	450
 #define TQGL_VERSION_STR	"4.5"
 TQM_EXPORT_OPENGL inline const char *qGLVersion() {

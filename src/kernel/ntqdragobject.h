@@ -216,7 +216,7 @@ private:
 #endif
 };
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 typedef TQUriDrag TQUrlDrag;
 #endif
 

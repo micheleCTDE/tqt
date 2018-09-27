@@ -46,7 +46,7 @@
 #endif // QT_H
 
 
-#ifndef QT_NO_TRANSLATION
+#ifndef TQT_NO_TRANSLATION
 # ifndef QT_NO_TEXTCODEC
 // full set of tr functions
 #  define TQT_TR_FUNCTIONS \

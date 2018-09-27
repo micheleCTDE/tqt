@@ -150,12 +150,12 @@ public:
     virtual bool setProperty( const char *name, const TQVariant& value );
     virtual TQVariant property( const char *name ) const;
 #endif // QT_NO_PROPERTIES
-#ifdef QT_NO_TRANSLATION
+#ifdef TQT_NO_TRANSLATION
     static TQString tr( const char *sourceText, const char * = 0);
 #ifndef QT_NO_TEXTCODEC
     static TQString trUtf8( const char *sourceText, const char * = 0);
 #endif
-#endif //QT_NO_TRANSLATION
+#endif //TQT_NO_TRANSLATION
 
 #ifndef QT_NO_USERDATA
     static uint registerUserData();
@@ -272,7 +272,7 @@ inline bool TQObject::disconnect( const TQObject *receiver, const char *member )
 }
 
 
-#ifdef QT_NO_TRANSLATION
+#ifdef TQT_NO_TRANSLATION
 inline TQString TQObject::tr( const char *sourceText, const char * ) {
     return TQString::fromLatin1( sourceText );
 }
@@ -281,7 +281,7 @@ inline TQString TQObject::trUtf8( const char *sourceText, const char * ) {
     return TQString::fromUtf8( sourceText );
 }
 #endif
-#endif //QT_NO_TRANSLATION
+#endif //TQT_NO_TRANSLATION
 
 
 #define Q_DEFINED_QOBJECT

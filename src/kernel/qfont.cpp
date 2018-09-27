@@ -1343,7 +1343,7 @@ TQFont TQFont::resolve( const TQFont &other ) const
     return font;
 }
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 
 /*! \obsolete
 

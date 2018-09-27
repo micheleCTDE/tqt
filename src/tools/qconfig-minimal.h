@@ -21,7 +21,7 @@
 /* //#define QT_NO_FREETYPE //done by configure -no-freetype */
 #define QT_NO_BDF
 //#define QT_NO_FONTDATABASE
-#define QT_NO_TRANSLATION
+#define TQT_NO_TRANSLATION
 #define QT_NO_MIME
 #define QT_NO_SOUND
 /* #define QT_NO_PROPERTIES */
@@ -87,8 +87,8 @@
 #define QT_NO_IMAGE_HEURISTIC_MASK
 #define QT_NO_IMAGE_MIRROR
 
-#ifndef QT_NO_STL
-# define QT_NO_STL
+#ifndef TQT_NO_STL
+# define TQT_NO_STL
 #endif
 
 #define QT_NO_DATESTRING

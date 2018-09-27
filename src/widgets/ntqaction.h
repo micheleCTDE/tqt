@@ -201,7 +201,7 @@ private slots:
 private:
     TQActionGroupPrivate* d;
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 public:
     void insert( TQAction* a ) { add( a ); }
 #endif

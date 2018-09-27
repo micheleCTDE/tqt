@@ -79,7 +79,7 @@ public:
     int		width( const TQString &, int len = -1 ) const;
 
     int		width( TQChar ) const;
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     int		width( char c ) const { return width( (TQChar) c ); }
 #endif
 

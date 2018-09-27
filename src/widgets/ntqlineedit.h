@@ -109,7 +109,7 @@ public:
 
     int alignment() const;
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     void cursorLeft( bool mark, int steps = 1 ) { cursorForward( mark, -steps ); }
     void cursorRight( bool mark, int steps = 1 ) { cursorForward( mark, steps ); }
 #endif
@@ -135,7 +135,7 @@ public:
     bool isUndoAvailable() const;
     bool isRedoAvailable() const;
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     bool hasMarkedText() const { return hasSelectedText(); }
     TQString markedText() const { return selectedText(); }
 #endif
@@ -202,7 +202,7 @@ protected:
     bool sendMouseEventToInputContext( TQMouseEvent *e );
     virtual TQPopupMenu *createPopupMenu();
     void windowActivationChange( bool );
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     void repaintArea( int, int ) { update(); }
 #endif
 

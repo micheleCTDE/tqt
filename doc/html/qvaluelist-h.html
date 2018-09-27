@@ -83,7 +83,7 @@ body { background: #ffffff; color: black; }
 #include "ntqdatastream.h"
 #endif // QT_H
 
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
 #include &lt;iterator&gt;
 #include &lt;list&gt;
 #endif
@@ -118,12 +118,12 @@ class TQValueListIterator
      * Typedefs
      */
     typedef TQValueListNode&lt;T&gt;* NodePtr;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef std::bidirectional_iterator_tag  iterator_category;
 #endif
     typedef T        value_type;
     typedef size_t size_type;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef ptrdiff_t  difference_type;
 #else
     typedef int difference_type;
@@ -194,12 +194,12 @@ class TQValueListConstIterator
      * Typedefs
      */
     typedef TQValueListNode&lt;T&gt;* NodePtr;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef std::bidirectional_iterator_tag  iterator_category;
 #endif
     typedef T        value_type;
     typedef size_t size_type;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef ptrdiff_t  difference_type;
 #else
     typedef int difference_type;
@@ -459,7 +459,7 @@ public:
     typedef value_type&amp; reference;
     typedef const value_type&amp; const_reference;
     typedef size_t size_type;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef ptrdiff_t  difference_type;
 #else
     typedef int difference_type;
@@ -470,7 +470,7 @@ public:
      */
     TQValueList() { sh = new TQValueListPrivate&lt;T&gt;; }
     TQValueList( const TQValueList&lt;T&gt;&amp; l ) { sh = l.sh; sh-&gt;ref(); }
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     TQValueList( const std::list&lt;T&gt;&amp; l )
     {
 	sh = new TQValueListPrivate&lt;T&gt;;
@@ -486,7 +486,7 @@ public:
 	sh = l.sh;
 	return *this;
     }
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     TQValueList&lt;T&gt;&amp; operator= ( const std::list&lt;T&gt;&amp; l )
     {
 	detach();

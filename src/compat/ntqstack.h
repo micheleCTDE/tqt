@@ -21,7 +21,7 @@
 *****************************************************************************/
 #ifndef TQSTACK_H
 #define TQSTACK_H
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 #include "ntqptrstack.h"
 #endif
 #endif

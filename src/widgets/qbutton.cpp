@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#undef QT_NO_COMPAT
+#undef TQT_NO_COMPAT
 #include "ntqbutton.h"
 #ifndef QT_NO_BUTTON
 #include "ntqbuttongroup.h"
@@ -554,7 +554,7 @@ void TQButton::setAccel( const TQKeySequence& key )
 }
 #endif
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 
 void TQButton::setAutoResize( bool enable )
 {

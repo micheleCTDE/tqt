@@ -21,7 +21,7 @@
 *****************************************************************************/
 #ifndef TQVECTOR_H
 #define TQVECTOR_H
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 #include "ntqptrvector.h"
 #endif
 #endif

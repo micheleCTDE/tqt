@@ -1210,7 +1210,7 @@ TQApplication::~TQApplication()
     delete app_cursor;
     app_cursor = 0;
 #endif
-#ifndef QT_NO_TRANSLATION
+#ifndef TQT_NO_TRANSLATION
     delete translators;
 #endif
 
@@ -3161,7 +3161,7 @@ TQt::WindowsVersion TQApplication::winVersion()
 }
 #endif
 
-#ifndef QT_NO_TRANSLATION
+#ifndef TQT_NO_TRANSLATION
 
 bool qt_detectRTLLanguage()
 {
@@ -3192,7 +3192,7 @@ void TQApplication::installTranslator( TQTranslator * mf )
 
     translators->prepend( mf );
 
-#ifndef QT_NO_TRANSLATION_BUILDER
+#ifndef TQT_NO_TRANSLATION_BUILDER
     if ( mf->isEmpty() )
 	return;
 #endif

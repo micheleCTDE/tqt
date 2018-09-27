@@ -185,7 +185,7 @@ public:
 			      { TQGListIterator::operator=(it); return *this; }
 };
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 #define TQList TQPtrList
 #define TQListIterator TQPtrListIterator
 #endif

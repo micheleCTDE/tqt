@@ -47,7 +47,7 @@
 #include "ntqdatastream.h"
 #endif // QT_H
 
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
 #include <vector>
 #endif
 
@@ -245,7 +245,7 @@ public:
     typedef value_type& reference;
     typedef const value_type& const_reference;
     typedef size_t size_type;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef ptrdiff_t difference_type;
 #else
     typedef int difference_type;
@@ -264,7 +264,7 @@ public:
 
     TQValueVector( size_type n, const T& val = T() );
 
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     TQValueVector( std::vector<T>& v ) // ### remove in 4.0
     {
 	sh = new TQValueVectorPrivate<T>( v.size() );
@@ -291,7 +291,7 @@ public:
 	return *this;
     }
 
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     TQValueVector<T>& operator= ( const std::vector<T>& v )
     {
 	clear();

@@ -1199,7 +1199,7 @@ public:
 
     // Old 2.x TQStyle API
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     int defaultFrameWidth() const;
     void tabbarMetrics( const TQWidget* t, int& hf, int& vf, int& ov ) const;
     TQSize scrollBarExtent() const;

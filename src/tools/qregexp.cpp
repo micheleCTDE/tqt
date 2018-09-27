@@ -3600,7 +3600,7 @@ bool TQRegExp::exactMatch( const TQString& str ) const
     }
 }
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 /*! \obsolete
 
   Attempts to match in \a str, starting from position \a index.
@@ -3625,7 +3625,7 @@ int TQRegExp::match( const TQString& str, int index, int *len,
 	*len = matchedLength();
     return pos;
 }
-#endif // QT_NO_COMPAT
+#endif // TQT_NO_COMPAT
 
 int TQRegExp::search( const TQString& str, int offset ) const
 {

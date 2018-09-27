@@ -301,12 +301,12 @@ public:
     TQString lastResortFamily() const;
     TQString lastResortFont() const;
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 
     static TQFont defaultFont();
     static void setDefaultFont( const TQFont & );
 
-#endif // QT_NO_COMPAT
+#endif // TQT_NO_COMPAT
 
     TQFont resolve( const TQFont & ) const;
 

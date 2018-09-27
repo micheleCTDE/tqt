@@ -12,7 +12,7 @@
 /* #define QT_NO_FREETYPE */
 #define QT_NO_BDF
 //#define QT_NO_FONTDATABASE
-#define QT_NO_TRANSLATION
+#define TQT_NO_TRANSLATION
 #define QT_NO_DRAGANDDROP
 #define QT_NO_CLIPBOARD
 #define QT_NO_SOUND

@@ -17,7 +17,7 @@
 /* #define QT_NO_FREETYPE //done by configure -no-freetype */
 #define QT_NO_BDF
 //#define QT_NO_FONTDATABASE
-#define QT_NO_TRANSLATION
+#define TQT_NO_TRANSLATION
 #define QT_NO_MIME
 #define QT_NO_SOUND
 #define QT_NO_PROPERTIES

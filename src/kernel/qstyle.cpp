@@ -2806,7 +2806,7 @@ TQPixmap TQStyle::stylePixmap(StylePixmap sp, const TQWidget *w, const TQStyleOp
   \obsolete
 */
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 int TQStyle::defaultFrameWidth() const
 {
 	TQStyleControlElementData ceData;

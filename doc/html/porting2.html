@@ -245,7 +245,7 @@ to catch places where
 Unicode information is being converted to ASCII (loosing
 information if your user in not using Latin1).  TQt has
 a small number of calls to this - ignore those.  As a stricter
-alternative, compile your code with QT_NO_ASCII_CAST defined,
+alternative, compile your code with TQT_NO_ASCII_CAST defined,
 which hides the automatic conversion of TQString to const char*,
 so you can catch problems at compile time.
 </p>
@@ -880,7 +880,7 @@ filenames in other locales, either use the TQt functions, or convert the filenam
   and <pre> TQFile::decodeFilename()</pre>
   - but do it
 <em>just</em> as you call the system function - code that mixes encoded and unencoded filenames
-is very error prone.  See the comments in TQString, such as regarding QT_NO_ASCII_CAST that
+is very error prone.  See the comments in TQString, such as regarding TQT_NO_ASCII_CAST that
 can help find potential problems.
 <p> <h3><a name="TQFontMetrics">TQFontMetrics</a></h3>
 <p> boundingRect(char) is replaced by

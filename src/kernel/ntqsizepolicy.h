@@ -64,7 +64,7 @@ public:
     enum ExpandData { NoDirection = 0,
 		      Horizontally = 1,
 		      Vertically = 2,
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 		      Horizontal = Horizontally,
 		      Vertical = Vertically,
 #endif

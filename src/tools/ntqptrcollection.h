@@ -73,7 +73,7 @@ protected:
 };
 
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 #define TQCollection TQPtrCollection
 #endif
 

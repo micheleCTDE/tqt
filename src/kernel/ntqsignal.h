@@ -60,7 +60,7 @@ public:
 
     void	activate();
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     bool	isBlocked()	 const		{ return TQObject::signalsBlocked(); }
     void	block( bool b )		{ TQObject::blockSignals( b ); }
 #ifndef QT_NO_VARIANT

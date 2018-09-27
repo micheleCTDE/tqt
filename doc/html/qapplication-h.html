@@ -204,7 +204,7 @@ public:
 
     static void	     beep();
 
-#ifndef QT_NO_TRANSLATION
+#ifndef TQT_NO_TRANSLATION
 # ifndef QT_NO_TEXTCODEC
     void	     setDefaultCodec( TQTextCodec * );
     TQTextCodec*	     defaultCodec() const;
@@ -537,7 +537,7 @@ inline bool TQApplication::sendEvent( TQObject *receiver, TQEvent *event )
 inline bool TQApplication::sendSpontaneousEvent( TQObject *receiver, TQEvent *event )
 { if ( event ) event-&gt;spont = TRUE; return tqApp ? tqApp-&gt;notify( receiver, event ) : FALSE; }
 
-#ifdef QT_NO_TRANSLATION
+#ifdef TQT_NO_TRANSLATION
 // Simple versions
 inline TQString TQApplication::translate( const char *, const char *sourceText,
 					const char *, Encoding encoding ) const

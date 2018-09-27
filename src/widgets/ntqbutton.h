@@ -96,7 +96,7 @@ public:
     enum ToggleState { Off, NoChange, On };
     ToggleState	state() const;
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     bool	autoResize() const;
     void	setAutoResize( bool );
 #endif
@@ -196,7 +196,7 @@ inline bool TQButton::isOn() const
     return ToggleState(stat) != Off;
 }
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
 inline bool TQButton::autoResize() const
 {
     return autoresize;

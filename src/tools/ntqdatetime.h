@@ -71,7 +71,7 @@ public:
     int weekNumber( int *yearNum = 0 ) const;
 
 #ifndef QT_NO_TEXTDATE
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     static TQString monthName( int month ) { return shortMonthName( month ); }
     static TQString dayName( int weekday ) { return shortDayName( weekday ); }
 #endif

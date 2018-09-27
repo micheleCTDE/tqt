@@ -174,7 +174,7 @@ public:
 
     static void	     beep();
 
-#ifndef QT_NO_TRANSLATION
+#ifndef TQT_NO_TRANSLATION
 # ifndef QT_NO_TEXTCODEC
     void	     setDefaultCodec( TQTextCodec * );
     TQTextCodec*	     defaultCodec() const;
@@ -539,7 +539,7 @@ inline TQSize TQApplication::globalStrut()
     return app_strut;
 }
 
-#ifdef QT_NO_TRANSLATION
+#ifdef TQT_NO_TRANSLATION
 // Simple versions
 inline TQString TQApplication::translate( const char *, const char *sourceText,
 					const char *, Encoding encoding ) const

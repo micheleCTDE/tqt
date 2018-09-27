@@ -114,7 +114,7 @@ public:
     static TQPalette palette();
     static void	    setPalette( const TQPalette & );
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     static void	    setEnabled( bool enable ) { setGloballyEnabled( enable ); }
     static bool	    enabled() { return isGloballyEnabled(); }
 #endif

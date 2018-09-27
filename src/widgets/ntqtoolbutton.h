@@ -94,7 +94,7 @@ public:
     TQSize sizeHint() const;
     TQSize minimumSizeHint() const;
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     void setOnIconSet( const TQIconSet& );
     void setOffIconSet( const TQIconSet& );
     void setIconSet( const TQIconSet &, bool on );

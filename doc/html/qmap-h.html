@@ -85,7 +85,7 @@ body { background: #ffffff; color: black; }
 #include "ntqvaluelist.h"
 #endif // QT_H
 
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
 #include &lt;iterator&gt;
 #include &lt;map&gt;
 #endif
@@ -138,11 +138,11 @@ class TQMapIterator
      * Typedefs
      */
     typedef TQMapNode&lt; K, T &gt;* NodePtr;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef std::bidirectional_iterator_tag  iterator_category;
 #endif
     typedef T          value_type;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef ptrdiff_t  difference_type;
 #else
     typedef int difference_type;
@@ -254,11 +254,11 @@ class TQMapConstIterator
      * Typedefs
      */
     typedef TQMapNode&lt; K, T &gt;* NodePtr;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef std::bidirectional_iterator_tag  iterator_category;
 #endif
     typedef T          value_type;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef ptrdiff_t  difference_type;
 #else
     typedef int difference_type;
@@ -639,7 +639,7 @@ public:
     typedef const value_type* const_pointer;
     typedef value_type&amp; reference;
     typedef const value_type&amp; const_reference;
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     typedef ptrdiff_t  difference_type;
 #else
     typedef int difference_type;
@@ -666,7 +666,7 @@ public:
 	sh = m.sh; sh-&gt;ref();
     }
 
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     TQMap( const std::map&lt;Key,T&gt;&amp; m )
     {
 	sh = new TQMapPrivate&lt;Key,T&gt;;
@@ -683,7 +683,7 @@ public:
 	    delete sh;
     }
     TQMap&lt;Key,T&gt;&amp; operator= ( const TQMap&lt;Key,T&gt;&amp; m );
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     TQMap&lt;Key,T&gt;&amp; operator= ( const std::map&lt;Key,T&gt;&amp; m )
     {
 	clear();
@@ -766,7 +766,7 @@ public:
 
 #if defined(Q_FULL_TEMPLATE_INSTANTIATION)
     bool operator==( const TQMap&lt;Key,T&gt;&amp; ) const { return FALSE; }
-#ifndef QT_NO_STL
+#ifndef TQT_NO_STL
     bool operator==( const std::map&lt;Key,T&gt;&amp; ) const { return FALSE; }
 #endif
 #endif

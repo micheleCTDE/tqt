@@ -66,7 +66,7 @@ public:
 	?
     */
 
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     static bool available() { return isAvailable(); }
 #endif
 

@@ -356,7 +356,7 @@ public slots:
     virtual void	hide();
     void		setShown( bool show );
     void		setHidden( bool hide );
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     void		iconify() { showMinimized(); }
 #endif
     virtual void	showMinimized();
@@ -414,7 +414,7 @@ public:
 				  bool showIt=FALSE );
     void		reparent( TQWidget *parent, const TQPoint &,
 				  bool showIt=FALSE );
-#ifndef QT_NO_COMPAT
+#ifndef TQT_NO_COMPAT
     void		recreate( TQWidget *parent, WFlags f, const TQPoint & p,
 				  bool showIt=FALSE ) { reparent(parent,f,p,showIt); }
 #endif

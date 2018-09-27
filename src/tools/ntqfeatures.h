@@ -141,7 +141,7 @@
 //#define QT_NO_SOUND
 
 // Standard template library compatiblity
-//#define QT_NO_STL
+//#define TQT_NO_STL
 
 // TQStringList
 //#define QT_NO_STRINGLIST
@@ -328,8 +328,8 @@
 #endif
 
 // Translations via TQObject::tr()
-#if !defined(QT_NO_TRANSLATION) && (defined(QT_NO_DATASTREAM))
-#define QT_NO_TRANSLATION
+#if !defined(TQT_NO_TRANSLATION) && (defined(QT_NO_DATASTREAM))
+#define TQT_NO_TRANSLATION
 #endif
 
 // Window icon and caption
@@ -428,8 +428,8 @@
 #endif
 
 // Translations via TQObject::trUtf8()
-#if !defined(QT_NO_TRANSLATION_UTF8) && (defined(QT_NO_TRANSLATION) || defined(QT_NO_TEXTCODEC))
-#define QT_NO_TRANSLATION_UTF8
+#if !defined(TQT_NO_TRANSLATION_UTF8) && (defined(TQT_NO_TRANSLATION) || defined(QT_NO_TEXTCODEC))
+#define TQT_NO_TRANSLATION_UTF8
 #endif
 
 // URL parser

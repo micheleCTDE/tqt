@@ -51,7 +51,7 @@ extern "C" int res_init();
 
 #define QT_NO_LIBRARY_UNLOAD
 
-#if !defined(QT_NO_COMPAT)
+#if !defined(TQT_NO_COMPAT)
 #define QT_STATBUF		struct stat
 #define QT_STATBUF4TSTAT	struct stat
 #define QT_STAT			::stat
