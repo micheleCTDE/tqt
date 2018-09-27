@@ -1545,7 +1545,7 @@ UnixMakefileGenerator::pkgConfigFixPath(TQString path) const
 }
 
 void
-UnixMakefileGenerator::writePkgConfigFile()     // ### does make sense only for libqt so far
+UnixMakefileGenerator::writePkgConfigFile()     // ### does make sense only for libtqt so far
 {
     TQString fname = pkgConfigFileName(), lname = fname;
     int slsh = lname.findRev(Option::dir_sep);

@@ -21,8 +21,8 @@ win32-borland {
 }
 
 linux-*:version_script {
-   QMAKE_LFLAGS += -Wl,--version-script=libqt.map
-   TARGETDEPS += libqt.map
+   QMAKE_LFLAGS += -Wl,--version-script=libtqt.map
+   TARGETDEPS += libtqt.map
 }
 
 KERNEL_CPP	= kernel

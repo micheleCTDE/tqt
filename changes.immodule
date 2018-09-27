@@ -117,7 +117,7 @@ General
   name is still kept as 'input' for backward compatibility
 
 - Changed XIM input method to a plugin instead of directly link into
-  libqt
+  libtqt
 
 - Plugin directory has been changed from $QTDIR/plugins/input/ to
   $QTDIR/plugins/inputmethods/. Replace install directory with new

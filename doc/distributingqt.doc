@@ -76,8 +76,8 @@ The library is in provided by the following platform specific files:
 \table
 \header \i Platform \i File
 \row \i Windows \i \c qt[version].dll
-\row \i Unix/Linux \i \c libqt[version].so
-\row \i Mac \i \c libqt[version].dylib
+\row \i Unix/Linux \i \c libtqt[version].so
+\row \i Mac \i \c libtqt[version].dylib
 \endtable
 
 \e version includes the three version numbers. For threaded builds the
