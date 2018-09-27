@@ -1,6 +1,6 @@
 // All feature and their dependencies
 //
-// This list is generated from $QTDIR/src/tools/qfeatures.txt
+// This list is generated from $TQTDIR/src/tools/qfeatures.txt
 //
 // Asynchronous I/O
 //#define QT_NO_ASYNC_IO

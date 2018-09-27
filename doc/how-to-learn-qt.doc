@@ -96,7 +96,7 @@ projects. You may also find it useful to browse the source code of the
 your projects. You can also read Qt's source code since this is
 supplied. 
 
-If you run the \c demo application (in \c{$QTDIR/examples/demo})
+If you run the \c demo application (in \c{$TQTDIR/examples/demo})
 you'll see many of Qt's widgets in action.
 
 Qt comes with extensive documentation, with hypertext cross-references

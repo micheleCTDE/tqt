@@ -10,7 +10,7 @@ overlay has the advantage that the rubber-band may be drawn and erased
 without damaging the image in the main plane, so costly redraws are
 avoided.
 
-See \c{$QTDIR/examples/opengl/overlay} for the source code.
+See \c{$TQTDIR/examples/opengl/overlay} for the source code.
 
 */
 

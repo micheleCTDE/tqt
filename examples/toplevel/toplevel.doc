@@ -123,9 +123,9 @@
   Finally the window is shown with the new attributes.
 
   To build the example go to the toplevel directory
-  (\c QTDIR/examples/toplevel) 
+  (\c TQTDIR/examples/toplevel) 
   \footnote
-  We use \c QTDIR to stand for the directory where TQt is installed.
+  We use \c TQTDIR to stand for the directory where TQt is installed.
   \endfootnote
   and run \c qmake to generate the makefile, then use the make tool to
   build the library. 

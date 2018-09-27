@@ -13,7 +13,7 @@ planes.
 Overlayrubber: An example program showing how to use TQt and TQt OpenGL
 Extension with X11 overlay visuals.
 
-See \c{$QTDIR/examples/opengl/overlay_x11} for the source code.
+See \c{$TQTDIR/examples/opengl/overlay_x11} for the source code.
 
 Background information for this example can be found in the
 information on \link opengl-x11-overlays.html overlays\endlink. 

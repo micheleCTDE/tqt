@@ -64,9 +64,9 @@ specification should be a multiple of 90 degrees rotation specified as
 Rot\<x\>, for instance Transformed:Rot90.
 
 \row
-\i QTDIR
+\i TQTDIR
 \i If defined this tells Qt/Embedded to where to find its fonts:
-fontdir should be in \c $QTDIR/etc/fonts/. If undefined it's assumed
+fontdir should be in \c $TQTDIR/etc/fonts/. If undefined it's assumed
 to be \c /usr/local/qt-embedded
 
 \row

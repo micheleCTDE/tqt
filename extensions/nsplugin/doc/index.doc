@@ -36,7 +36,7 @@ The Netscape Plugin Extension consists of the follow classes:
  \i Download the
     \link http://home.netscape.com/comprod/development_partners/plugin_api/index.html
     Plugin SDK from Netscape \endlink, and copy the following files from there to
-    \c{$QTDIR/extensions/nsplugin/src}
+    \c{$TQTDIR/extensions/nsplugin/src}
     \list
 	\i \c common/npwin.cpp
 	\i \c common/npunix.c

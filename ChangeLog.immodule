@@ -246,8 +246,8 @@
 	* plugins/src/inputmethods/simple/simple.pro
 	* plugins/src/inputmethods/imsw-none/imsw-none.pro
 	* plugins/src/inputmethods/xim/xim.pro
-	  - Change plugin directory from $QTDIR/plugins/input/ to
-	    $QTDIR/plugins/inputmethods/
+	  - Change plugin directory from $TQTDIR/plugins/input/ to
+	    $TQTDIR/plugins/inputmethods/
 	* changes.immodule
 	  - Add a description for the change of plugin directory
 	

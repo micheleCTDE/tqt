@@ -1070,8 +1070,8 @@ value of this variable is typically handled by \e qmake or
 
 
 
-\target QMAKE_INCDIR_QT
-\section3 QMAKE_INCDIR_QT
+\target QMAKE_INCDIR_TQT
+\section3 QMAKE_INCDIR_TQT
 
 This variable contains the location of all known header file
 paths to be added to INCLUDEPATH when building a TQt application. The value 
@@ -1277,7 +1277,7 @@ directory.The value of this variable is typically handled by
 
 
 
-\section3 QMAKE_LIBDIR_QT
+\section3 QMAKE_LIBDIR_TQT
 
 This variable contains the location of the TQt library
 directory.The value of this variable is typically handled by
@@ -1793,7 +1793,7 @@ matches the regular expression specified.
 
 For example:
 \code
-exists( $(QTDIR)/lib/libtqt-mt* ) {
+exists( $(TQTDIR)/lib/libtqt-mt* ) {
       message( "Configuring for multi-threaded Qt..." )
       CONFIG += thread
 }
@@ -1943,7 +1943,7 @@ The QMAKESPEC environment variable can contain any of the following:
 
 \list
 \i A complete path to a directory containing a qmake.conf file.  In this case \e qmake will open the qmake.conf file from within that directory.  If the file does not exist, \e qmake will exit with an error.
-\i The name of a platform-compiler combination.  In this case, \e qmake will search in the directory specified by the QTDIR environment variable.
+\i The name of a platform-compiler combination.  In this case, \e qmake will search in the directory specified by the TQTDIR environment variable.
 \endlist
 
 Note: the QMAKESPEC path will automatically be added to the

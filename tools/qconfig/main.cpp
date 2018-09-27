@@ -331,7 +331,7 @@ void Main::save()
 
 void Main::testAll()
 {
-    TQString qtdir = getenv("QTDIR");
+    TQString qtdir = getenv("TQTDIR");
     chdir((qtdir+"/src").ascii());
     TQString c;
     for (TQStringList::ConstIterator it = choices.begin(); it != choices.end(); ++it)
@@ -712,7 +712,7 @@ int main(int argc, char** argv)
 {
     TQApplication app(argc,argv);
     Main m;
-    TQString qtdir = getenv("QTDIR");
+    TQString qtdir = getenv("TQTDIR");
     TQString qfeatures = qtdir + "/src/tools/qfeatures.txt";
     //TQString qfeatures = qtdir + "/include/ntqfeatures.h";
     TQString qconfig = qtdir + "/include/ntqconfig.h";

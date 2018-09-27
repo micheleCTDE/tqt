@@ -11,7 +11,7 @@
   designer-manual.book TQt Designer manual\endlink.
 
 
-  See \c{$QTDIR/examples/textedit} for the source code.
+  See \c{$TQTDIR/examples/textedit} for the source code.
 
 */
 

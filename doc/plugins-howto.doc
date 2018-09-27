@@ -153,7 +153,7 @@ because plugins are stored in the standard plugin subdirectories.
 Because of this applications don't require any code to find and load
 plugins, since TQt handles them automatically.
 
-The default directory for plugins is \c{QTDIR/plugins}<sup>*</sup>,
+The default directory for plugins is \c{TQTDIR/plugins}<sup>*</sup>,
 with each type of plugin in a subdirectory for that type, e.g. \c
 styles. If you want your applications to use plugins and you don't
 want to use the standard plugins path, have your installation process
@@ -172,10 +172,10 @@ is to create a subdirectory under the application, e.g. \c
 appdir/plugins/designer, and place the plugin in that directory.
 
 For \link designer-manual.book TQt Designer\endlink, you may need to
-call QApplication::addLibraryPath("QTDIR/plugins/designer") to load
+call QApplication::addLibraryPath("TQTDIR/plugins/designer") to load
 your \link designer-manual.book TQt Designer\endlink plugins.
 
-<sup>*</sup><small> All references to \c{QTDIR} refer to the path
+<sup>*</sup><small> All references to \c{TQTDIR} refer to the path
 where TQt was installed. </small>
 
 \section1 Loading and Verifying Plugins

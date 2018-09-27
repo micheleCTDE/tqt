@@ -114,7 +114,7 @@ TQInputContext *TQInputContextFactory::create( const TQString& key, TQWidget *wi
 /*!
     This function returns the list of the names input methods.
     Only input methods included in default and placed under
-    $QTDIR/plugins/inputmethods are listed.
+    $TQTDIR/plugins/inputmethods are listed.
 */
 TQStringList TQInputContextFactory::keys()
 {

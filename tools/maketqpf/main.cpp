@@ -150,7 +150,7 @@ public:
 	view->addColumn("Weight");
 	view->addColumn("Style");
 	setCentralWidget(view);
-	TQString fontdir = TQString(getenv("QTDIR")) + "/lib/fonts";
+	TQString fontdir = TQString(getenv("TQTDIR")) + "/lib/fonts";
 	readFontDir(fontdir);
 
 	connect(view,SIGNAL(selectionChanged(TQListViewItem*)),

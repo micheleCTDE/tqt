@@ -3,7 +3,7 @@ TEMPLATE	= lib
 TARGET		= qt
 embedded:TARGET	= qte
 VERSION		= 3.5
-DESTDIR		= $$QMAKE_LIBDIR_QT
+DESTDIR		= $$QMAKE_LIBDIR_TQT
 DLLDESTDIR	= ../bin
 
 CONFIG		+= qt warn_on depend_includepath

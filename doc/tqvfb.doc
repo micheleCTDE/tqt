@@ -43,7 +43,7 @@
 The virtual framebuffer allows Qt/Embedded programs to be developed on
 a desktop machine, without switching between consoles and X11.
 
-The virtual framebuffer is located in \c $QTDIR/tools/tqvfb.
+The virtual framebuffer is located in \c $TQTDIR/tools/tqvfb.
 
 \section1 Using the Virtual Framebuffer
 

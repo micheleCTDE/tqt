@@ -56,8 +56,8 @@ Build & Install
   input method plugins (i.e. update your additional input method
   plugins)
 
-- Plugin directory has been changed from $QTDIR/plugins/input/ to
-  $QTDIR/plugins/inputmethods/. Delete old directory.
+- Plugin directory has been changed from $TQTDIR/plugins/input/ to
+  $TQTDIR/plugins/inputmethods/. Delete old directory.
 
 - Some codes have been changed to allow compiling against TQt 3.2.x or
   earlier.
@@ -119,8 +119,8 @@ General
 - Changed XIM input method to a plugin instead of directly link into
   libtqt
 
-- Plugin directory has been changed from $QTDIR/plugins/input/ to
-  $QTDIR/plugins/inputmethods/. Replace install directory with new
+- Plugin directory has been changed from $TQTDIR/plugins/input/ to
+  $TQTDIR/plugins/inputmethods/. Replace install directory with new
   one.
 
 - Fixed some bugs in previous qt-x11-immodule-bc-qt3.3.2-20040623. See

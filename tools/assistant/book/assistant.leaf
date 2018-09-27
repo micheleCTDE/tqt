@@ -550,7 +550,7 @@ See the HelpDemo example in the TQt distribution for a demonstration
 on how to use \QA with profiles for your own applications.
 
 When distributing \QA with your application, you will also need to
-copy the icon files from the \c QTDIR/tools/assistant/images
+copy the icon files from the \c TQTDIR/tools/assistant/images
 directory so that \QA finds its icons.
 
 \omit
