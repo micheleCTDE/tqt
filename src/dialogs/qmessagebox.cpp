@@ -58,7 +58,7 @@
 
 
 #ifdef Q_WS_X11
-#include "private/qtkdeintegration_x11_p.h"
+#include "private/tqtkdeintegration_x11_p.h"
 #endif
 
 extern bool tqt_use_native_dialogs;

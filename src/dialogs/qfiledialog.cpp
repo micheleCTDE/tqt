@@ -96,7 +96,7 @@
 #include "ntqwidgetstack.h"
 
 #ifdef Q_WS_X11
-#include "private/qtkdeintegration_x11_p.h"
+#include "private/tqtkdeintegration_x11_p.h"
 #endif
 
 #ifdef Q_WS_WIN

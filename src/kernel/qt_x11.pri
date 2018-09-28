@@ -11,8 +11,8 @@ unix {
 	SOURCES += $$KERNEL_CPP/qtaddons_x11.cpp
 	PRECOMPILED_HEADER = kernel/qt_pch.h
         
-        SOURCES += $$KERNEL_CPP/qtkdeintegration_x11.cpp
-        HEADERS += $$KERNEL_H/qtkdeintegration_x11_p.h
+        SOURCES += $$KERNEL_CPP/tqtkdeintegration_x11.cpp
+        HEADERS += $$KERNEL_H/tqtkdeintegration_x11_p.h
 }
 
 nas {
