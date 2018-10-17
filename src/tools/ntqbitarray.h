@@ -161,7 +161,7 @@ inline TQBitVal &TQBitVal::operator=( bool v )
 /*****************************************************************************
   TQBitArray stream functions
  *****************************************************************************/
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQBitArray & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQBitArray & );
 #endif

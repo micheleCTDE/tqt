@@ -46,7 +46,7 @@
 #include "ntqstringlist.h"
 #include "ntqiconset.h"
 #endif // QT_H
-#ifndef QT_NO_WIDGETPLUGIN
+#ifndef TQT_NO_WIDGETPLUGIN
 
 #ifdef Q_WS_WIN
 #ifdef QT_PLUGIN
@@ -116,5 +116,5 @@ public:
 };
 
 #endif // QT_CONTAINER_CUSTOM_WIDGETS
-#endif // QT_NO_WIDGETPLUGIN
+#endif // TQT_NO_WIDGETPLUGIN
 #endif // TQWIDGETPLUGIN_H

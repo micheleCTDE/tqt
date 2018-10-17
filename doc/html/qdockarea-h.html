@@ -87,7 +87,7 @@ body { background: #ffffff; color: black; }
 #include "ntqtextstream.h"
 #endif // QT_H
 
-#ifndef QT_NO_MAINWINDOW
+#ifndef TQT_NO_MAINWINDOW
 
 class TQSplitter;
 class TQBoxLayout;
@@ -215,7 +215,7 @@ private:	// Disabled copy constructor and operator=
 
 };
 
-#ifndef QT_NO_TEXTSTREAM
+#ifndef TQT_NO_TEXTSTREAM
 Q_EXPORT TQTextStream &amp;operator&lt;&lt;( TQTextStream &amp;, const TQDockArea &amp; );
 Q_EXPORT TQTextStream &amp;operator&gt;&gt;( TQTextStream &amp;, TQDockArea &amp; );
 #endif
@@ -224,7 +224,7 @@ Q_EXPORT TQTextStream &amp;operator&gt;&gt;( TQTextStream &amp;, TQDockArea &amp
 #include "ntqwinexport.h"
 #endif
 
-#endif //QT_NO_MAINWINDOW
+#endif //TQT_NO_MAINWINDOW
 </pre>
 <!-- eof -->
 <p><address><hr><div align=center>

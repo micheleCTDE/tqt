@@ -45,7 +45,7 @@
 #include "ntqstring.h"
 #endif // QT_H
 
-#ifndef QT_NO_LIBRARY
+#ifndef TQT_NO_LIBRARY
 
 class TQLibraryPrivate;
 
@@ -82,5 +82,5 @@ private:	// Disabled copy constructor and operator=
 
 #define Q_DEFINED_QLIBRARY
 #include "ntqwinexport.h"
-#endif //QT_NO_LIBRARY
+#endif //TQT_NO_LIBRARY
 #endif //TQLIBRARY_H

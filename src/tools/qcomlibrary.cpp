@@ -38,7 +38,7 @@
 
 #include "qcomlibrary_p.h"
 
-#ifndef QT_NO_COMPONENT
+#ifndef TQT_NO_COMPONENT
 #include <ntqapplication.h>
 #include <ntqsettings.h>
 #include <ntqfileinfo.h>
@@ -535,4 +535,4 @@ uint TQComLibrary::qtVersion()
 }
 
 
-#endif // QT_NO_COMPONENT
+#endif // TQT_NO_COMPONENT

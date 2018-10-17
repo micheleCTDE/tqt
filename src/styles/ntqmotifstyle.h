@@ -45,7 +45,7 @@
 #include "ntqcommonstyle.h"
 #endif // QT_H
 
-#if !defined(QT_NO_STYLE_MOTIF) || defined(QT_PLUGIN)
+#if !defined(TQT_NO_STYLE_MOTIF) || defined(QT_PLUGIN)
 
 class TQPalette;
 
@@ -141,6 +141,6 @@ private:
 #endif
 };
 
-#endif // QT_NO_STYLE_MOTIF
+#endif // TQT_NO_STYLE_MOTIF
 
 #endif // TQMOTIFSTYLE_H

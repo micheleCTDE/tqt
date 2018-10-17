@@ -54,7 +54,7 @@
 #define TQM_EXPORT_DNS Q_EXPORT
 #endif
 
-#ifndef QT_NO_DNS
+#ifndef TQT_NO_DNS
 
 //#define Q_DNS_SYNCHRONOUS
 
@@ -165,6 +165,6 @@ private slots:
     virtual void answer();
 };
 
-#endif // QT_NO_DNS
+#endif // TQT_NO_DNS
 
 #endif // TQDNS_H

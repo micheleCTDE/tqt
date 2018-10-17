@@ -269,7 +269,7 @@ void TextEdit::filePrint()
 {
     if ( !currentEditor() )
 	return;
-#ifndef QT_NO_PRINTER
+#ifndef TQT_NO_PRINTER
     TQPrinter printer( TQPrinter::HighResolution );
     printer.setFullPage(TRUE);
     if ( printer.setup( this ) ) {

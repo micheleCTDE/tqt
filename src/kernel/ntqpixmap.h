@@ -68,7 +68,7 @@ public:
     TQPixmap( const TQImage& image );
     TQPixmap( int w, int h,  int depth = -1, Optimization = DefaultOptim );
     TQPixmap( const TQSize &, int depth = -1, Optimization = DefaultOptim );
-#ifndef QT_NO_IMAGEIO
+#ifndef TQT_NO_IMAGEIO
     TQPixmap( const TQString& fileName, const char *format=0,
 	     ColorMode mode=Auto );
     TQPixmap( const TQString& fileName, const char *format,
@@ -102,17 +102,17 @@ public:
     bool	selfMask() const;
     bool	hasAlpha() const;
     bool	hasAlphaChannel() const;
-#ifndef QT_NO_IMAGE_HEURISTIC_MASK
+#ifndef TQT_NO_IMAGE_HEURISTIC_MASK
     TQBitmap	createHeuristicMask( bool clipTight = TRUE ) const;
 #endif
-#ifndef QT_NO_MIME
+#ifndef TQT_NO_MIME
     static TQPixmap fromMimeSource( const TQString& abs_name );
 #endif
     static  TQPixmap grabWindow( WId, int x=0, int y=0, int w=-1, int h=-1 );
     static  TQPixmap grabWidget( TQWidget * widget,
 				int x=0, int y=0, int w=-1, int h=-1 );
 
-#ifndef QT_NO_PIXMAP_TRANSFORMATION
+#ifndef TQT_NO_PIXMAP_TRANSFORMATION
     TQPixmap	    xForm( const TQWMatrix & ) const;
     static TQWMatrix trueMatrix( const TQWMatrix &, int w, int h );
 #endif
@@ -120,7 +120,7 @@ public:
     TQImage	convertToImage() const;
     bool	convertFromImage( const TQImage &, ColorMode mode=Auto );
     bool	convertFromImage( const TQImage &, int conversion_flags );
-#ifndef QT_NO_IMAGEIO
+#ifndef TQT_NO_IMAGEIO
     static const char* imageFormat( const TQString &fileName );
     bool	load( const TQString& fileName, const char *format=0,
 		      ColorMode mode=Auto );
@@ -232,7 +232,7 @@ protected:
 #endif
     } *data;
 private:
-#ifndef QT_NO_IMAGEIO
+#ifndef TQT_NO_IMAGEIO
     bool doImageIO( TQImageIO* io, int quality ) const;
 #endif
     TQPixmap( int w, int h, int depth, bool, Optimization );
@@ -329,7 +329,7 @@ inline bool TQPixmap::isMultiCellPixmap() const
   TQPixmap stream functions
  *****************************************************************************/
 
-#if !defined(QT_NO_DATASTREAM) && !defined(QT_NO_IMAGEIO)
+#if !defined(TQT_NO_DATASTREAM) && !defined(TQT_NO_IMAGEIO)
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQPixmap & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQPixmap & );
 #endif
@@ -338,7 +338,7 @@ Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQPixmap & );
   TQPixmap (and TQImage) helper functions
  *****************************************************************************/
 
-#ifndef QT_NO_PIXMAP_TRANSFORMATION
+#ifndef TQT_NO_PIXMAP_TRANSFORMATION
 #  define QT_XFORM_TYPE_MSBFIRST 0
 #  define QT_XFORM_TYPE_LSBFIRST 1
 #  if defined(Q_WS_WIN)

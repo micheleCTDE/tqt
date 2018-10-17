@@ -298,14 +298,14 @@ struct TransformedFont
     float yy;
     union {
 	Font xlfd_font;
-#ifndef QT_NO_XFTFREETYPE
+#ifndef TQT_NO_XFTFREETYPE
 	XftFont *xft_font;
 #endif
     };
     TransformedFont *next;
 };
 
-#ifndef QT_NO_XFTFREETYPE
+#ifndef TQT_NO_XFTFREETYPE
 #include <ft2build.h>
 #include FT_FREETYPE_H
 #include "ftxopen.h"
@@ -472,7 +472,7 @@ private:
 class TQScriptItem;
 class TQTextEngine;
 
-#ifndef QT_NO_XFTFREETYPE
+#ifndef TQT_NO_XFTFREETYPE
 
 #include "qscriptengine_p.h"
 #include "qtextengine_p.h"
@@ -525,7 +525,7 @@ private:
     int loadFlags;
 };
 
-#endif // QT_NO_XFTFREETYPE
+#endif // TQT_NO_XFTFREETYPE
 
 #elif defined( Q_WS_MAC )
 #include "qt_mac.h"

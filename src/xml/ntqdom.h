@@ -51,7 +51,7 @@
 #define TQM_EXPORT_DOM Q_EXPORT
 #endif
 
-#ifndef QT_NO_DOM
+#ifndef TQT_NO_DOM
 
 class TQIODevice;
 class TQTextStream;
@@ -673,5 +673,5 @@ private:
 
 TQM_EXPORT_DOM TQTextStream& operator<<( TQTextStream&, const TQDomNode& );
 
-#endif //QT_NO_DOM
+#endif //TQT_NO_DOM
 #endif // TQDOM_H

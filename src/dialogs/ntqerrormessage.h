@@ -45,7 +45,7 @@
 #include "ntqdialog.h"
 #endif // QT_H
 
-#ifndef QT_NO_ERRORMESSAGE
+#ifndef TQT_NO_ERRORMESSAGE
 class TQPushButton;
 class TQCheckBox;
 class TQLabel;
@@ -84,6 +84,6 @@ private:
 #endif
 };
 
-#endif //QT_NO_ERRORMESSAGE
+#endif //TQT_NO_ERRORMESSAGE
 
 #endif

@@ -69,7 +69,7 @@
 #define TQM_EXPORT_SQL Q_EXPORT
 #endif
 
-#ifndef QT_NO_SQL
+#ifndef TQT_NO_SQL
 
 class TQSqlCursor;
 class TQSqlForm;
@@ -99,7 +99,7 @@ private:
     TQSqlCursorManagerPrivate* d;
 };
 
-#ifndef QT_NO_SQL_FORM
+#ifndef TQT_NO_SQL_FORM
 
 class TQSqlFormManagerPrivate;
 

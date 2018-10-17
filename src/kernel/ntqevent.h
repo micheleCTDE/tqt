@@ -203,7 +203,7 @@ protected:
 };
 
 
-#ifndef QT_NO_WHEELEVENT
+#ifndef TQT_NO_WHEELEVENT
 class Q_EXPORT TQWheelEvent : public TQEvent
 {
 public:
@@ -500,7 +500,7 @@ inline int TQIMEvent::selectionLength() const
 }
 
 
-#ifndef QT_NO_DRAGANDDROP
+#ifndef TQT_NO_DRAGANDDROP
 
 // This class is rather closed at the moment.  If you need to create your
 // own DND event objects, write to qt-bugs@trolltech.com and we'll try to
@@ -589,7 +589,7 @@ public:
 	: TQEvent(DragLeave) {}
 };
 
-#endif // QT_NO_DRAGANDDROP
+#endif // TQT_NO_DRAGANDDROP
 
 class Q_EXPORT TQChildEvent : public TQEvent
 {

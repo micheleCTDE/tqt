@@ -38,7 +38,7 @@
 
 #include "ntqsplashscreen.h"
 
-#ifndef QT_NO_SPLASHSCREEN
+#ifndef TQT_NO_SPLASHSCREEN
 
 #include "ntqapplication.h"
 #include "ntqpainter.h"
@@ -268,4 +268,4 @@ void TQSplashScreen::drawContents( TQPainter *painter )
     painter->drawText( r, d->currAlign, d->currStatus );
 }
 
-#endif //QT_NO_SPLASHSCREEN
+#endif //TQT_NO_SPLASHSCREEN

@@ -50,7 +50,7 @@
 #endif // QT_H
 
 
-#ifndef QT_NO_STYLE
+#ifndef TQT_NO_STYLE
 
 class TQPopupMenu;
 class TQStylePrivate;
@@ -1239,5 +1239,5 @@ Q_EXPORT TQStyle::ControlElementFlags getControlElementFlagsForObject(const TQOb
 Q_EXPORT TQStringList getObjectTypeListForObject(const TQObject* object);
 Q_EXPORT const TQStyleControlElementData &populateControlElementDataFromWidget(const TQWidget* widget, const TQStyleOption& opt, bool populateReliantFields, bool populateMinimumNumberOfFields);
 
-#endif // QT_NO_STYLE
+#endif // TQT_NO_STYLE
 #endif // TQSTYLE_H

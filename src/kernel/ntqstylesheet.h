@@ -49,7 +49,7 @@
 #include "ntqobject.h"
 #endif // QT_H
 
-#ifndef QT_NO_RICHTEXT
+#ifndef TQT_NO_RICHTEXT
 
 class TQStyleSheet;
 class TQTextDocument;
@@ -201,7 +201,7 @@ Q_TEMPLATE_EXTERN template class Q_EXPORT TQValueList<TQStyleSheetItem::ListStyl
 // MOC_SKIP_END
 #endif
 
-#ifndef QT_NO_TEXTCUSTOMITEM
+#ifndef TQT_NO_TEXTCUSTOMITEM
 class TQTextCustomItem;
 #endif
 
@@ -221,7 +221,7 @@ public:
 
     void insert( TQStyleSheetItem* item);
 
-#ifndef QT_NO_TEXTCUSTOMITEM
+#ifndef TQT_NO_TEXTCUSTOMITEM
     virtual TQTextCustomItem* tag( const TQString& name,
 				  const TQMap<TQString, TQString> &attr,
 				  const TQString& context,
@@ -248,6 +248,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_RICHTEXT
+#endif // TQT_NO_RICHTEXT
 
 #endif // TQSTYLESHEET_H

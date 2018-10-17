@@ -534,7 +534,7 @@ MetrowerksMakefileGenerator::init()
 	if(configs.findIndex("moc")) 
 	    configs.append("moc");
 	if ( !project->isActiveConfig("debug") ) 
-	    project->variables()["DEFINES"].append("QT_NO_DEBUG");
+	    project->variables()["DEFINES"].append("TQT_NO_DEBUG");
     }
 
     //version handling

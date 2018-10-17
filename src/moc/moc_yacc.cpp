@@ -252,10 +252,10 @@ TQCString uTypeExtra( TQCString ctype )
 	    typeExtra.sprintf( "parentObject->enumerator(\"%s\", TRUE )", ctype.data() );
 	}
 	typeExtra =
-	    "\n#ifndef QT_NO_PROPERTIES\n\t  " + typeExtra +
+	    "\n#ifndef TQT_NO_PROPERTIES\n\t  " + typeExtra +
 	    "\n#else"
 	    "\n\t  0"
-	    "\n#endif // QT_NO_PROPERTIES\n\t  ";
+	    "\n#endif // TQT_NO_PROPERTIES\n\t  ";
     }
     return typeExtra;
 }
@@ -5337,7 +5337,7 @@ int generateEnums()
     if ( g->enums.count() == 0 )
 	return 0;
 
-    fprintf( out, "#ifndef QT_NO_PROPERTIES\n" );
+    fprintf( out, "#ifndef TQT_NO_PROPERTIES\n" );
     int i = 0;
     for ( TQPtrListIterator<Enum> it( g->enums ); it.current(); ++it, ++i ) {
 	fprintf( out, "    static const TQMetaEnum::Item enum_%i[] = {\n", i );
@@ -5361,7 +5361,7 @@ int generateEnums()
 		 it2.current()->set ? "TRUE" : "FALSE" );
     }
     fprintf( out, "\n    };\n" );
-    fprintf( out, "#endif // QT_NO_PROPERTIES\n" );
+    fprintf( out, "#endif // TQT_NO_PROPERTIES\n" );
 
     return g->enums.count();
 }
@@ -5610,7 +5610,7 @@ int generateProps()
 		moc_err("The declaration of the class \"%s\" contains properties"
 		" but no TQ_OBJECT macro.", g->className.data());
 
-	fprintf( out, "#ifndef QT_NO_PROPERTIES\n" );
+	fprintf( out, "#ifndef TQT_NO_PROPERTIES\n" );
 
 	fprintf( out, "    static const TQMetaProperty props_tbl[%d] = {\n ", g->props.count() );
 	for( TQPtrListIterator<Property> it( g->props ); it.current(); ++it ) {
@@ -5675,7 +5675,7 @@ int generateProps()
 		fprintf( out, "\n" );
 	}
 	fprintf( out, "    };\n" );
-	fprintf( out, "#endif // QT_NO_PROPERTIES\n" );
+	fprintf( out, "#endif // TQT_NO_PROPERTIES\n" );
     }
 
     return g->props.count();
@@ -5912,7 +5912,7 @@ void generateClass()		      // generate C++ source code for a class
     else
 	fprintf( out, "\t0, 0,\n" );
 
-    fprintf( out, "#ifndef QT_NO_PROPERTIES\n" );
+    fprintf( out, "#ifndef TQT_NO_PROPERTIES\n" );
     if ( n_props )
 	fprintf( out, "\tprops_tbl, %d,\n", n_props );
     else
@@ -5921,7 +5921,7 @@ void generateClass()		      // generate C++ source code for a class
 	fprintf( out, "\tenum_tbl, %d,\n", n_enums );
     else
 	fprintf( out, "\t0, 0,\n" );
-    fprintf( out, "#endif // QT_NO_PROPERTIES\n" );
+    fprintf( out, "#endif // TQT_NO_PROPERTIES\n" );
 
     if ( n_infos )
 	fprintf( out, "\tclassinfo_tbl, %d );\n", n_infos );
@@ -6263,7 +6263,7 @@ void generateClass()		      // generate C++ source code for a class
     }
 
 
-    fprintf( out, "#ifndef QT_NO_PROPERTIES\n" );
+    fprintf( out, "#ifndef TQT_NO_PROPERTIES\n" );
 //
 // Generate internal tqt_property()  functions
 //
@@ -6401,7 +6401,7 @@ void generateClass()		      // generate C++ source code for a class
     }
 
     fprintf( out, "\nbool %s::tqt_static_property( TQObject* , int , int , TQVariant* ){ return FALSE; }\n", qualifiedClassName().data() );
-    fprintf( out, "#endif // QT_NO_PROPERTIES\n" );
+    fprintf( out, "#endif // TQT_NO_PROPERTIES\n" );
 }
 
 

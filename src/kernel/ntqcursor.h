@@ -49,7 +49,7 @@
 /*
   ### The fake cursor has to go first with old qdoc.
 */
-#ifdef QT_NO_CURSOR
+#ifdef TQT_NO_CURSOR
 
 class Q_EXPORT TQCursor : public TQt
 {
@@ -61,9 +61,9 @@ private:
     TQCursor();
 };
 
-#endif // QT_NO_CURSOR
+#endif // TQT_NO_CURSOR
 
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
 
 struct TQCursorData;
 
@@ -125,11 +125,11 @@ private:
 /*****************************************************************************
   TQCursor stream functions
  *****************************************************************************/
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQCursor & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQCursor & );
 #endif
-#endif // QT_NO_CURSOR
+#endif // TQT_NO_CURSOR
 
 
 inline void TQCursor::setPos( const TQPoint &p )

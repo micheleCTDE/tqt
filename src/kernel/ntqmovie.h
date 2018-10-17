@@ -45,7 +45,7 @@
 #include "ntqpixmap.h" // ### remove or keep for users' convenience?
 #endif // QT_H
 
-#ifndef QT_NO_MOVIE
+#ifndef TQT_NO_MOVIE
 
 class TQDataSource;
 class TQObject;
@@ -115,6 +115,6 @@ private:
     TQMoviePrivate *d;
 };
 
-#endif	// QT_NO_MOVIE
+#endif	// TQT_NO_MOVIE
 
 #endif

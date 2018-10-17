@@ -40,7 +40,7 @@
 
 #include "ntqsizegrip.h"
 
-#ifndef QT_NO_SIZEGRIP
+#ifndef TQT_NO_SIZEGRIP
 
 #include "ntqpainter.h"
 #include "ntqapplication.h"
@@ -111,7 +111,7 @@ static TQWidget* qt_sizegrip_workspace( TQWidget* w )
 TQSizeGrip::TQSizeGrip( TQWidget * parent, const char* name )
     : TQWidget( parent, name )
 {
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
 #ifndef Q_WS_MAC
     if ( TQApplication::reverseLayout() )
 	setCursor( sizeBDiagCursor );
@@ -283,4 +283,4 @@ bool TQSizeGrip::eventFilter( TQObject *o, TQEvent *e )
     return FALSE;
 }
 
-#endif //QT_NO_SIZEGRIP
+#endif //TQT_NO_SIZEGRIP

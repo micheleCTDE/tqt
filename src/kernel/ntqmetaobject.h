@@ -62,7 +62,7 @@ struct TQMetaData				// - member function meta data
     Access access;				// - access permission
 };
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 struct TQMetaEnum				// enumerator meta data
 {						//  for properties
     const char *name;				// - enumerator name
@@ -77,7 +77,7 @@ struct TQMetaEnum				// enumerator meta data
 };
 #endif
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 
 class Q_EXPORT TQMetaProperty			// property meta data
 {
@@ -131,7 +131,7 @@ public:
 inline bool TQMetaProperty::testFlags( uint f ) const
 { return (flags & (uint)f) != (uint)0; }
 
-#endif // QT_NO_PROPERTIES
+#endif // TQT_NO_PROPERTIES
 
 struct TQClassInfo				// class info meta data
 {
@@ -145,13 +145,13 @@ public:
     TQMetaObject( const char * const class_name, TQMetaObject *superclass,
 		 const TQMetaData * const slot_data, int n_slots,
 		 const TQMetaData * const signal_data, int n_signals,
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 		 const TQMetaProperty *const prop_data, int n_props,
 		 const TQMetaEnum *const enum_data, int n_enums,
 #endif
 		 const TQClassInfo *const class_info, int n_info );
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
     TQMetaObject( const char * const class_name, TQMetaObject *superclass,
 		 const TQMetaData * const slot_data, int n_slots,
 		 const TQMetaData * const signal_data, int n_signals,
@@ -191,7 +191,7 @@ public:
     const TQClassInfo	*classInfo( int index, bool super = FALSE ) const;
     const char	*classInfo( const char* name, bool super = FALSE ) const;
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
     const TQMetaProperty	*property( int index, bool super = FALSE ) const;
     int findProperty( const char *name, bool super = FALSE ) const;
     int indexOfProperty( const TQMetaProperty*, bool super = FALSE ) const;
@@ -207,12 +207,12 @@ public:
     static TQMetaObject	*new_metaobject( const char *, TQMetaObject *,
 					const TQMetaData *const, int,
 					const TQMetaData *const, int,
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 					const TQMetaProperty *const prop_data, int n_props,
 					const TQMetaEnum *const enum_data, int n_enums,
 #endif
 					const TQClassInfo *const  class_info, int n_info );
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
     static TQMetaObject	*new_metaobject( const char *, TQMetaObject *,
 					const TQMetaData *const, int,
 					const TQMetaData *const, int,
@@ -242,7 +242,7 @@ private:
     TQMemberDict	*signalDict;			// signal dictionary
     int signaloffset;
     int slotoffset;
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
     int propertyoffset;
 public:
     bool tqt_static_property( TQObject* o, int id, int f, TQVariant* v);
@@ -263,7 +263,7 @@ inline int TQMetaObject::slotOffset() const
 inline int TQMetaObject::signalOffset() const
 { return signaloffset; }
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 inline int TQMetaObject::propertyOffset() const
 { return propertyoffset; }
 #endif

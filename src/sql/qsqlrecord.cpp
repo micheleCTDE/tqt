@@ -40,7 +40,7 @@
 
 #include "ntqsqlrecord.h"
 
-#ifndef QT_NO_SQL
+#ifndef TQT_NO_SQL
 
 #include "ntqregexp.h"
 #include "ntqvaluevector.h"

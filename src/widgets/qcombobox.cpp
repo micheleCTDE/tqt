@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqcombobox.h"
-#ifndef QT_NO_COMBOBOX
+#ifndef TQT_NO_COMBOBOX
 #include "ntqpopupmenu.h"
 #include "ntqlistbox.h"
 #include "ntqpainter.h"
@@ -1503,7 +1503,7 @@ void TQComboBox::focusOutEvent( TQFocusEvent * e )
 
 /*!\reimp
 */
-#ifndef QT_NO_WHEELEVENT
+#ifndef TQT_NO_WHEELEVENT
 void TQComboBox::wheelEvent( TQWheelEvent *e )
 {
     if ( d->poppedUp ) {
@@ -1641,7 +1641,7 @@ void TQComboBox::popup()
 	lb->blockSignals( block );
 	lb->setVScrollBarMode(TQScrollView::Auto);
 
-#ifndef QT_NO_EFFECTS
+#ifndef TQT_NO_EFFECTS
 	if ( TQApplication::isEffectEnabled( UI_AnimateCombo ) ) {
 	    if ( lb->y() < mapToGlobal(TQPoint(0,0)).y() )
 		qScrollEffect( lb, TQEffects::UpScroll );
@@ -2335,4 +2335,4 @@ void TQComboBox::hide()
 	d->popup()->hide();
 }
 
-#endif // QT_NO_COMBOBOX
+#endif // TQT_NO_COMBOBOX

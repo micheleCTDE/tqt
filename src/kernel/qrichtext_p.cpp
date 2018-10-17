@@ -40,13 +40,13 @@
 
 #include "qrichtext_p.h"
 
-#ifndef QT_NO_RICHTEXT
+#ifndef TQT_NO_RICHTEXT
 
 TQTextCommand::~TQTextCommand() {}
 TQTextCommand::Commands TQTextCommand::type() const { return Invalid; }
 
 
-#ifndef QT_NO_TEXTCUSTOMITEM
+#ifndef TQT_NO_TEXTCUSTOMITEM
 TQTextCustomItem::~TQTextCustomItem() {}
 void TQTextCustomItem::adjustToPainter( TQPainter* p){ if ( p ) width = 0; }
 TQTextCustomItem::Placement TQTextCustomItem::placement() const { return PlaceInline; }
@@ -84,16 +84,16 @@ bool TQTextCustomItem::up( TQTextCursor *, TQTextDocument *&, TQTextParagraph *&
 {
     return TRUE;
 }
-#endif // QT_NO_TEXTCUSTOMITEM
+#endif // TQT_NO_TEXTCUSTOMITEM
 
 void TQTextFlow::setPageSize( int ps ) { pagesize = ps; }
-#ifndef QT_NO_TEXTCUSTOMITEM
+#ifndef TQT_NO_TEXTCUSTOMITEM
 bool TQTextFlow::isEmpty() { return leftItems.isEmpty() && rightItems.isEmpty(); }
 #else
 bool TQTextFlow::isEmpty() { return TRUE; }
 #endif
 
-#ifndef QT_NO_TEXTCUSTOMITEM
+#ifndef TQT_NO_TEXTCUSTOMITEM
 void TQTextTableCell::invalidate() { cached_width = -1; cached_sizehint = -1; }
 
 void TQTextTable::invalidate() { cachewidth = -1; }
@@ -612,7 +612,7 @@ TQMap<int, TQTextParagraphSelection> &TQTextParagraph::selections() const
     return *mSelections;
 }
 
-#ifndef QT_NO_TEXTCUSTOMITEM
+#ifndef TQT_NO_TEXTCUSTOMITEM
 TQPtrList<TQTextCustomItem> &TQTextParagraph::floatingItems() const
 {
     if ( !mFloatingItems )
@@ -633,4 +633,4 @@ TQTextParagraphPseudoDocument::TQTextParagraphPseudoDocument():pFormatter(0),com
 TQTextParagraphPseudoDocument::~TQTextParagraphPseudoDocument(){ delete pFormatter; delete commandHistory; }
 
 
-#endif //QT_NO_RICHTEXT
+#endif //TQT_NO_RICHTEXT

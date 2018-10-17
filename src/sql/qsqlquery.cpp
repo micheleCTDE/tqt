@@ -40,7 +40,7 @@
 
 #include "ntqsqlquery.h"
 
-#ifndef QT_NO_SQL
+#ifndef TQT_NO_SQL
 
 //#define QT_DEBUG_SQL
 
@@ -1212,4 +1212,4 @@ TQString TQSqlQuery::executedQuery() const
 {
     return d->executedQuery;
 }
-#endif // QT_NO_SQL
+#endif // TQT_NO_SQL

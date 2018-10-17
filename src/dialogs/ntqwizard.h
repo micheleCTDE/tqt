@@ -46,7 +46,7 @@
 #include "ntqdialog.h"
 #endif // QT_H
 
-#ifndef QT_NO_WIZARD
+#ifndef TQT_NO_WIZARD
 
 class TQHBoxLayout;
 class TQWizardPrivate;
@@ -137,6 +137,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_WIZARD
+#endif // TQT_NO_WIZARD
 
 #endif // TQWIZARD_H

@@ -413,7 +413,7 @@ void SlotItem::signalChanged( const TQString &signal )
 
 bool SlotItem::ignoreSlot( const char* slot ) const
 {
-#ifndef QT_NO_SQL
+#ifndef TQT_NO_SQL
     if ( qstrcmp( slot, "update()" ) == 0 &&
 	 ::tqt_cast<TQDataBrowser*>(lastReceiver) )
 	return FALSE;

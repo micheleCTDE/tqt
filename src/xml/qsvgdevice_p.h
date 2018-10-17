@@ -65,7 +65,7 @@
 #define TQM_EXPORT_SVG Q_EXPORT
 #endif
 
-#ifndef QT_NO_SVG
+#ifndef TQT_NO_SVG
 
 class TQPainter;
 class TQDomNode;
@@ -135,6 +135,6 @@ inline TQRect TQSvgDevice::boundingRect() const
     return brect;
 }
 
-#endif // QT_NO_SVG
+#endif // TQT_NO_SVG
 
 #endif // TQSVGDEVICE_P_H

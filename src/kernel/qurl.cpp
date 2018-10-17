@@ -40,7 +40,7 @@
 
 #include "ntqurl.h"
 
-#ifndef QT_NO_URL
+#ifndef TQT_NO_URL
 
 #include "ntqdir.h"
 
@@ -1342,4 +1342,4 @@ bool TQUrl::cdUp()
     return TRUE;
 }
 
-#endif // QT_NO_URL
+#endif // TQT_NO_URL

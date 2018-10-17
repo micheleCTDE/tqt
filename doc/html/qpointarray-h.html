@@ -121,7 +121,7 @@ public:
     void    makeEllipse( int x, int y, int w, int h );
     void    makeArc( int x, int y, int w, int h, int a1, int a2,
 		     const TQWMatrix&amp; );
-#ifndef QT_NO_BEZIER
+#ifndef TQT_NO_BEZIER
     TQPointArray cubicBezier() const;
 #endif
     void*  shortPoints( int index = 0, int nPoints = -1 ) const;
@@ -136,7 +136,7 @@ protected:
 /*****************************************************************************
   TQPointArray stream functions
  *****************************************************************************/
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQPointArray &amp; );
 Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQPointArray &amp; );
 #endif

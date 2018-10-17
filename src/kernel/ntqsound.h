@@ -44,7 +44,7 @@
 #include "ntqobject.h"
 #endif // QT_H
 
-#ifndef QT_NO_SOUND
+#ifndef TQT_NO_SOUND
 
 class TQSoundData;
 
@@ -120,6 +120,6 @@ protected:
     int decLoop(TQSound*);
 };
 
-#endif // QT_NO_SOUND
+#endif // TQT_NO_SOUND
 
 #endif

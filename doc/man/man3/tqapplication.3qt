@@ -509,7 +509,7 @@ This application object must be constructed before any paint devices (including 
 .PP
 Note that \fIargc\fR and \fIargv\fR might be changed. TQt removes command line arguments that it recognizes. The modified \fIargc\fR and \fIargv\fR can also be accessed later with \fCqApp->argc()\fR and \fCqApp->argv()\fR. The documentation for argv() contains a detailed description of how to process command line arguments.
 .PP
-Qt debugging options (not available if TQt was compiled with the QT_NO_DEBUG flag defined):
+Qt debugging options (not available if TQt was compiled with the TQT_NO_DEBUG flag defined):
 .TP
 -nograb, tells TQt that it must never grab the mouse or the keyboard.
 .TP
@@ -1930,7 +1930,7 @@ In debug mode, this function calls tqFatal() with a message if the computer is t
 .SH "void tqSystemWarning ( const char * msg, int code )"
 Prints the message \fImsg\fR and uses \fIcode\fR to get a system specific error message. When \fIcode\fR is -1 (the default), the system's last error code will be used if possible. Use this method to handle failures in platform specific API calls.
 .PP
-This function does nothing when TQt is built with \fCQT_NO_DEBUG\fR defined.
+This function does nothing when TQt is built with \fCTQT_NO_DEBUG\fR defined.
 .SH "const char * tqVersion ()"
 Returns the TQt version number as a string, for example, "2.3.0" or" 3.0.5".
 .PP

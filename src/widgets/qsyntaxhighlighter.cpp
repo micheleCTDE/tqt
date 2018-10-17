@@ -41,7 +41,7 @@
 #include "ntqsyntaxhighlighter.h"
 #include "private/qsyntaxhighlighter_p.h"
 
-#ifndef QT_NO_SYNTAXHIGHLIGHTER
+#ifndef TQT_NO_SYNTAXHIGHLIGHTER
 #include "../kernel/qrichtext_p.h"
 #include "ntqtextedit.h"
 #include "ntqtimer.h"

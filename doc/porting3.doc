@@ -157,8 +157,8 @@ previously disabled, please check these macro variables:
 
 \list
 \i \c DEBUG becomes \c QT_DEBUG
-\i \c NO_DEBUG becomes \c QT_NO_DEBUG
-\i \c NO_CHECK becomes \c QT_NO_CHECK
+\i \c NO_DEBUG becomes \c TQT_NO_DEBUG
+\i \c NO_CHECK becomes \c TQT_NO_CHECK
 \i \c CHECK_STATE becomes \c QT_CHECK_STATE
 \i \c CHECK_RANGE becomes \c QT_CHECK_RANGE
 \i \c CHECK_NULL becomes \c QT_CHECK_NULL

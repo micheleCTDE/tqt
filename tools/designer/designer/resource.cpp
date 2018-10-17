@@ -33,7 +33,7 @@
 
 #include "actiondnd.h"
 #include "command.h"
-#ifndef QT_NO_SQL
+#ifndef TQT_NO_SQL
 #include "database.h"
 #endif
 #include "formfile.h"
@@ -70,7 +70,7 @@
 #include <ntqobject.h>
 #include <ntqobjectlist.h>
 #include <ntqtabbar.h>
-#ifndef QT_NO_TABLE
+#ifndef TQT_NO_TABLE
 #include <ntqtable.h>
 #include <ntqdatatable.h>
 #endif
@@ -1214,12 +1214,12 @@ void Resource::saveItems( TQObject *obj, TQTextStream &ts, int indent )
 	}
 	saveItem( lv->firstChild(), ts, indent - 1 );
     }
-#if !defined (QT_NO_TABLE)
+#if !defined (TQT_NO_TABLE)
     else if ( ::tqt_cast<TQTable*>(obj) ) {
 	TQTable *table = (TQTable*)obj;
 	int i;
 	TQMap<TQString, TQString> columnFields = MetaDataBase::columnFields( table );
-#  ifndef QT_NO_SQL
+#  ifndef TQT_NO_SQL
 	bool isDataTable = ::tqt_cast<TQDataTable*>(table);
 #  else
         bool isDataTable = false;
@@ -1998,7 +1998,7 @@ void Resource::createColumn( const TQDomElement &e, TQWidget *widget )
 	if ( !resizable )
 	    lv->header()->setResizeEnabled( resizable, i );
     }
-#ifndef QT_NO_TABLE
+#ifndef TQT_NO_TABLE
     else if ( ::tqt_cast<TQTable*>(widget) ) {
 	TQTable *table = (TQTable*)widget;
 	bool isRow;

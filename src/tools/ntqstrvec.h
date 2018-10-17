@@ -59,7 +59,7 @@ private:
     int	 compareItems( Item s1, Item s2 )
 				{ return qstrcmp((const char*)s1,
 						(const char*)s2); }
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
     TQDataStream &read( TQDataStream &s, Item &d )
 				{ s >> (char *&)d; return s; }
     TQDataStream &write( TQDataStream &s, Item d ) const

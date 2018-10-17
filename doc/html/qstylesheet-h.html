@@ -85,7 +85,7 @@ body { background: #ffffff; color: black; }
 #include "ntqobject.h"
 #endif // QT_H
 
-#ifndef QT_NO_RICHTEXT
+#ifndef TQT_NO_RICHTEXT
 
 class TQStyleSheet;
 class TQTextDocument;
@@ -237,7 +237,7 @@ Q_TEMPLATE_EXTERN template class Q_EXPORT TQValueList&lt;TQStyleSheetItem::ListS
 // MOC_SKIP_END
 #endif
 
-#ifndef QT_NO_TEXTCUSTOMITEM
+#ifndef TQT_NO_TEXTCUSTOMITEM
 class TQTextCustomItem;
 #endif
 
@@ -257,7 +257,7 @@ public:
 
     void insert( TQStyleSheetItem* item);
 
-#ifndef QT_NO_TEXTCUSTOMITEM
+#ifndef TQT_NO_TEXTCUSTOMITEM
     virtual TQTextCustomItem* tag( const TQString&amp; name,
 				  const TQMap&lt;TQString, TQString&gt; &amp;attr,
 				  const TQString&amp; context,
@@ -284,7 +284,7 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_RICHTEXT
+#endif // TQT_NO_RICHTEXT
 
 #endif // TQSTYLESHEET_H
 </pre>

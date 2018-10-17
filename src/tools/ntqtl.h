@@ -47,7 +47,7 @@
 #include "ntqstring.h"
 #endif // QT_H
 
-#ifndef QT_NO_TEXTSTREAM
+#ifndef TQT_NO_TEXTSTREAM
 template <class T>
 class TQTextOStreamIterator
 {
@@ -69,7 +69,7 @@ public:
     TQTextOStreamIterator<T>& operator++() { return *this; }
     TQTextOStreamIterator<T>& operator++(int) { return *this; }
 };
-#endif //QT_NO_TEXTSTREAM
+#endif //TQT_NO_TEXTSTREAM
 
 template <class InputIterator, class OutputIterator>
 inline OutputIterator tqCopy( InputIterator _begin, InputIterator _end,

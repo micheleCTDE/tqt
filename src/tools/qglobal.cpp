@@ -643,12 +643,12 @@ void fatal( const char *msg, ... )
   error code will be used if possible. Use this method to handle
   failures in platform specific API calls.
 
-  This function does nothing when TQt is built with \c QT_NO_DEBUG
+  This function does nothing when TQt is built with \c TQT_NO_DEBUG
   defined.
 */
 void tqSystemWarning( const char* msg, int code )
 {
-#ifndef QT_NO_DEBUG
+#ifndef TQT_NO_DEBUG
 #if defined(Q_OS_WIN32)
     if ( code == -1 )
 	code = GetLastError();

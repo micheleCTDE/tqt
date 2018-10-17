@@ -47,9 +47,9 @@
 #include "qt_x11_p.h"
 #include <X11/cursorfont.h>
 
-#ifndef QT_NO_XCURSOR
+#ifndef TQT_NO_XCURSOR
 #  include <X11/Xcursor/Xcursor.h>
-#endif // QT_NO_XCURSOR
+#endif // TQT_NO_XCURSOR
 
 // Define QT_USE_APPROXIMATE_CURSORS when compiling if you REALLY want to
 // use the ugly X11 cursors.
@@ -515,7 +515,7 @@ void TQCursor::update() const
 	return;
     }
 
-#ifndef QT_NO_XCURSOR
+#ifndef TQT_NO_XCURSOR
     static const char *cursorNames[] = {
 	"left_ptr",
 	"up_arrow",
@@ -539,7 +539,7 @@ void TQCursor::update() const
     d->hcurs = XcursorLibraryLoadCursor( dpy, cursorNames[d->cshape] );
     if ( d->hcurs )
 	return;
-#endif // QT_NO_XCURSOR
+#endif // TQT_NO_XCURSOR
 
     static uchar cur_blank_bits[] = {
 	0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,

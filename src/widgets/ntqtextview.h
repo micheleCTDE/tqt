@@ -45,7 +45,7 @@
 #include "ntqtextedit.h"
 #endif // QT_H
 
-#ifndef QT_NO_TEXTVIEW
+#ifndef TQT_NO_TEXTVIEW
 
 class Q_EXPORT TQTextView : public TQTextEdit
 {
@@ -70,5 +70,5 @@ private:
 #endif
 };
 
-#endif //QT_NO_TEXTVIEW
+#endif //TQT_NO_TEXTVIEW
 #endif //TQTEXTVIEW_H

@@ -47,7 +47,7 @@
 #include "ntqstring.h"
 #include "ntqstringlist.h"
 #endif // QT_H
-#ifndef QT_NO_SESSIONMANAGER
+#ifndef TQT_NO_SESSIONMANAGER
 
 class TQSessionManagerData;
 
@@ -95,5 +95,5 @@ private:
     TQSessionManagerData* d;
 };
 
-#endif // QT_NO_SESSIONMANAGER
+#endif // TQT_NO_SESSIONMANAGER
 #endif // TQSESSIONMANAGER_H

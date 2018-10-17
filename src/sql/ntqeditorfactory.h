@@ -52,7 +52,7 @@
 #define TQM_EXPORT_SQL Q_EXPORT
 #endif
 
-#ifndef QT_NO_SQL_EDIT_WIDGETS
+#ifndef TQT_NO_SQL_EDIT_WIDGETS
 
 class TQM_EXPORT_SQL TQEditorFactory : public TQObject
 {
@@ -72,5 +72,5 @@ private:
 #endif
 }; 
 
-#endif // QT_NO_SQL
+#endif // TQT_NO_SQL
 #endif // TQEDITORFACTORY_H

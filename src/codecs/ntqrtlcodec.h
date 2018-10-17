@@ -45,7 +45,7 @@
 #include "ntqtextcodec.h"
 #endif // QT_H
 
-#ifndef QT_NO_CODEC_HEBREW
+#ifndef TQT_NO_CODEC_HEBREW
 
 class Q_EXPORT TQHebrewCodec : public TQTextCodec {
 public:

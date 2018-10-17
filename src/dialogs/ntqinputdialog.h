@@ -47,7 +47,7 @@
 #include "ntqlineedit.h"
 #endif // QT_H
 
-#ifndef QT_NO_INPUTDIALOG
+#ifndef TQT_NO_INPUTDIALOG
 
 class TQSpinBox;
 class TQComboBox;
@@ -101,7 +101,7 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_INPUTDIALOG
+#endif // TQT_NO_INPUTDIALOG
 
 #endif // TQINPUTDIALOG_H
 

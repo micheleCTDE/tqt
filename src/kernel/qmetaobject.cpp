@@ -142,13 +142,13 @@ class TQMetaObjectPrivate
 {
 public:
     TQMetaObjectPrivate() :
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 	enumData(0), numEnumData(0),
 	propData(0),numPropData(0),
 	tqt_static_property(0),
 #endif
 	classInfo(0), numClassInfo(0) {}
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
     const TQMetaEnum *enumData;
     int numEnumData;
     const TQMetaProperty *propData;
@@ -210,7 +210,7 @@ static int optDictSize( int n )
 TQMetaObject::TQMetaObject( const char *const class_name, TQMetaObject *super_class,
 			  const TQMetaData *const slot_data, int n_slots,
 			  const TQMetaData *const signal_data, int n_signals,
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 			  const TQMetaProperty *const prop_data, int n_props,
 			  const TQMetaEnum *const enum_data, int n_enums,
 #endif
@@ -225,7 +225,7 @@ TQMetaObject::TQMetaObject( const char *const class_name, TQMetaObject *super_cl
     d = new TQMetaObjectPrivate;
     reserved = 0;
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
     d->propData = prop_data;
     d->numPropData = n_props;
     d->enumData = enum_data;
@@ -236,12 +236,12 @@ TQMetaObject::TQMetaObject( const char *const class_name, TQMetaObject *super_cl
 
     signaloffset = superclass ? ( superclass->signalOffset() + superclass->numSignals() ) : 0;
     slotoffset = superclass ? ( superclass->slotOffset() + superclass->numSlots() ) : 0;
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
     propertyoffset = superclass ? ( superclass->propertyOffset() + superclass->numProperties() ) : 0;
 #endif
 }
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 /*!\internal
  */
 TQMetaObject::TQMetaObject( const char *const class_name, TQMetaObject *super_class,
@@ -468,7 +468,7 @@ TQMetaObject *TQMetaObject::new_metaobject( const char *classname,
 					  TQMetaObject *superclassobject,
 					  const TQMetaData * const slot_data, int n_slots,
 					  const TQMetaData * const signal_data, int n_signals,
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 					  const TQMetaProperty * const prop_data, int n_props,
 					  const TQMetaEnum * const enum_data, int n_enums,
 #endif
@@ -476,14 +476,14 @@ TQMetaObject *TQMetaObject::new_metaobject( const char *classname,
 {
     return new TQMetaObject( classname, superclassobject, slot_data, n_slots,
 			    signal_data, n_signals,
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 			    prop_data, n_props,
 			    enum_data, n_enums,
 #endif
 			    class_info, n_info );
 }
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 /*!\internal
  */
 TQMetaObject *TQMetaObject::new_metaobject( const char *classname,
@@ -565,7 +565,7 @@ const char* TQMetaObject::classInfo( const char* name, bool super ) const
     return superclass->classInfo( name, super );
 }
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 
 /*!
     Returns the number of properties for this class.
@@ -773,7 +773,7 @@ const TQMetaEnum* TQMetaObject::enumerator( const char* name, bool super ) const
     return superclass->enumerator( name, super );
 }
 
-#endif // QT_NO_PROPERTIES
+#endif // TQT_NO_PROPERTIES
 
 
 /*!
@@ -821,7 +821,7 @@ bool TQMetaObject::hasMetaObject( const char *class_name )
     return !!qt_metaobjects->find( class_name );
 }
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
 /*! \internal
 
 ### this functions will go away. It exists purely for the sake of meta
@@ -1194,7 +1194,7 @@ bool TQMetaProperty::reset( TQObject* o ) const
   \internal
 */
 
-#endif // QT_NO_PROPERTIES
+#endif // TQT_NO_PROPERTIES
 
 /*
  * TQMetaObjectCleanUp is used as static global object in the moc-generated cpp

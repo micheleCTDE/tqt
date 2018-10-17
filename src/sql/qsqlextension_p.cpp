@@ -40,7 +40,7 @@
 
 #include "qsqlextension_p.h"
 
-#ifndef QT_NO_SQL
+#ifndef TQT_NO_SQL
 TQSqlExtension::TQSqlExtension()
     : bindm( BindByPosition ), bindCount( 0 )
 {

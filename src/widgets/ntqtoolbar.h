@@ -45,7 +45,7 @@
 #include "ntqdockwindow.h"
 #endif // QT_H
 
-#ifndef QT_NO_TOOLBAR
+#ifndef TQT_NO_TOOLBAR
 
 class TQMainWindow;
 class TQButton;
@@ -112,6 +112,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_TOOLBAR
+#endif // TQT_NO_TOOLBAR
 
 #endif // TQTOOLBAR_H

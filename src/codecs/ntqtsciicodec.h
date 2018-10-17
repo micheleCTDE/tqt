@@ -72,7 +72,7 @@
 #include "ntqtextcodec.h"
 #endif // QT_H
 
-#ifndef QT_NO_CODECS
+#ifndef TQT_NO_CODECS
 
 class Q_EXPORT TQTsciiCodec : public TQTextCodec {
 public:

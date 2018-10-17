@@ -18,7 +18,7 @@
 #include "ntqframe.h"
 #endif // QT_H
 
-#ifndef QT_NO_QTTABLEVIEW
+#ifndef TQT_NO_QTTABLEVIEW
 
 class TQScrollBar;
 class TQCornerSquare;
@@ -245,6 +245,6 @@ inline void TQtTableView::updateScrollBars()
 { updateScrollBars( 0 ); }
 
 
-#endif // QT_NO_QTTABLEVIEW
+#endif // TQT_NO_QTTABLEVIEW
 
 #endif // TQTTABLEVIEW_H

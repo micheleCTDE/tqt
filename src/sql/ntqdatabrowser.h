@@ -51,7 +51,7 @@
 #include "ntqsqlerror.h"
 #endif // QT_H
 
-#ifndef QT_NO_SQL_VIEW_WIDGETS
+#ifndef TQT_NO_SQL_VIEW_WIDGETS
 
 class TQSqlForm;
 class TQDataBrowserPrivate;

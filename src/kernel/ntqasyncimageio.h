@@ -45,7 +45,7 @@
 #include "ntqimage.h"
 #endif // QT_H
 
-#ifndef QT_NO_ASYNC_IMAGE_IO
+#ifndef TQT_NO_ASYNC_IMAGE_IO
 
 #if __GNUC__ - 0 > 3
 #pragma GCC system_header
@@ -106,6 +106,6 @@ private:
     TQImageDecoderPrivate *d;
 };
 
-#endif // QT_NO_ASYNC_IMAGE_IO
+#endif // TQT_NO_ASYNC_IMAGE_IO
 
 #endif // TQASYNCIMAGEIO_H

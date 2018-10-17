@@ -40,7 +40,7 @@
 
 #include "ntqserversocket.h"
 
-#ifndef QT_NO_NETWORK
+#ifndef TQT_NO_NETWORK
 
 #include "ntqsocketnotifier.h"
 
@@ -294,4 +294,4 @@ void TQServerSocket::setSocket( int socket )
 	     this, SLOT(incomingConnection(int)) );
 }
 
-#endif //QT_NO_NETWORK
+#endif //TQT_NO_NETWORK

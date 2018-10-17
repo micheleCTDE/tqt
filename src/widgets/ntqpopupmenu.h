@@ -46,7 +46,7 @@
 #include "ntqmenudata.h"
 #endif // QT_H
 
-#ifndef QT_NO_POPUPMENU
+#ifndef TQT_NO_POPUPMENU
 class TQPopupMenuPrivate;
 
 class Q_EXPORT TQPopupMenu : public TQFrame, public TQMenuData
@@ -121,7 +121,7 @@ protected:
 private slots:
     void	subActivated( int itemId );
     void	subHighlighted( int itemId );
-#ifndef QT_NO_ACCEL
+#ifndef TQT_NO_ACCEL
     void	accelActivated( int itemId );
     void	accelDestroyed();
 #endif
@@ -156,12 +156,12 @@ private:
     TQSize	updateSize(bool force_recalc=FALSE, bool do_resize=TRUE);
     void	updateRow( int row );
     TQRect       screenRect(const TQPoint& pos);
-#ifndef QT_NO_ACCEL
+#ifndef TQT_NO_ACCEL
     void	updateAccel( TQWidget * );
     void	enableAccel( bool );
 #endif
     TQPopupMenuPrivate  *d;
-#ifndef QT_NO_ACCEL
+#ifndef TQT_NO_ACCEL
     TQAccel     *autoaccel;
 #endif
 
@@ -199,6 +199,6 @@ public:
 };
 
 
-#endif // QT_NO_POPUPMENU
+#endif // TQT_NO_POPUPMENU
 
 #endif // TQPOPUPMENU_H

@@ -45,7 +45,7 @@
 #include "ntqgroupbox.h"
 #endif // QT_H
 
-#ifndef QT_NO_BUTTONGROUP
+#ifndef TQT_NO_BUTTONGROUP
 
 
 class TQButton;
@@ -116,6 +116,6 @@ private:	// Disabled copy constructor and operator=
 };
 
 
-#endif // QT_NO_BUTTONGROUP
+#endif // TQT_NO_BUTTONGROUP
 
 #endif // TQBUTTONGROUP_H

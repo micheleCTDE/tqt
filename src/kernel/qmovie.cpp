@@ -50,7 +50,7 @@
 #include "ntqobject.h"
 #include "ntqpixmapcache.h"
 
-#ifndef QT_NO_MOVIE
+#ifndef TQT_NO_MOVIE
 
 #ifdef Q_WS_QWS
 #include "qgfx_qws.h"
@@ -361,7 +361,7 @@ void TQMoviePrivate::updatePixmapFromImage(const TQPoint& off,
     // Convert to pixmap and paste that onto myself
     TQPixmap lines;
 
-#ifndef QT_NO_SPRINTF
+#ifndef TQT_NO_SPRINTF
     if (!(frameperiod < 0 && loop == -1)) {
         // its an animation, lets see if we converted
         // this frame already.
@@ -1078,4 +1078,4 @@ void TQMovie::disconnectStatus(TQObject* receiver, const char *member)
 
 #include "qmovie.moc"
 
-#endif	// QT_NO_MOVIE
+#endif	// TQT_NO_MOVIE

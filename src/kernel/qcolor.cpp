@@ -486,7 +486,7 @@ bool TQColor::isDirty() const
 
 TQString TQColor::name() const
 {
-#ifndef QT_NO_SPRINTF
+#ifndef TQT_NO_SPRINTF
     TQString s;
     s.sprintf( "#%02x%02x%02x", red(), green(), blue() );
     return s;
@@ -920,7 +920,7 @@ uint TQColor::pixel() const
 /*****************************************************************************
   TQColor stream functions
  *****************************************************************************/
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 /*!
     \relates TQColor
     Writes a color object, \a c to the stream, \a s.

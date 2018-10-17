@@ -648,8 +648,8 @@ void VcprojGenerator::initConfiguration()
         if (!project->variables()["QMAKE_CXXFLAGS_RELEASE"].contains("Gm")
             && project->variables()["QMAKE_CXXFLAGS_DEBUG"].contains("Gm"))
             RConf.compiler.parseOption("-Gm-");
-        if (RConf.compiler.PreprocessorDefinitions.findIndex("QT_NO_DEBUG") == -1)
-            RConf.compiler.PreprocessorDefinitions += "QT_NO_DEBUG";
+        if (RConf.compiler.PreprocessorDefinitions.findIndex("TQT_NO_DEBUG") == -1)
+            RConf.compiler.PreprocessorDefinitions += "TQT_NO_DEBUG";
     } else {
 	DConf.IntermediateDirectory =
 	DConf.compiler.AssemblerListingLocation =
@@ -659,7 +659,7 @@ void VcprojGenerator::initConfiguration()
 	DConf.linker.DelayLoadDLLs.clear();
 	DConf.compiler.parseOptions(project->variables()["QMAKE_CFLAGS_DEBUG"]);
         DConf.compiler.parseOptions(project->variables()["QMAKE_CXXFLAGS_DEBUG"]);
-        DConf.compiler.PreprocessorDefinitions.remove("QT_NO_DEBUG");
+        DConf.compiler.PreprocessorDefinitions.remove("TQT_NO_DEBUG");
     }
 
     // Add Debug configuration to project
@@ -704,7 +704,7 @@ void VcprojGenerator::initCompilerTool()
 	// Release version
 	RConf.compiler.parseOptions( project->variables()["QMAKE_CXXFLAGS"] );
 	RConf.compiler.parseOptions( project->variables()["QMAKE_CXXFLAGS_RELEASE"] );
-	RConf.compiler.PreprocessorDefinitions += "QT_NO_DEBUG";
+	RConf.compiler.PreprocessorDefinitions += "TQT_NO_DEBUG";
 	RConf.compiler.PreprocessorDefinitions += "NDEBUG";
 	if ( project->isActiveConfig("thread") ) {
 	    if ( (projectTarget == Application) || (projectTarget == StaticLib) )

@@ -48,7 +48,7 @@
 #include "ntqiconset.h"
 #endif // QT_H
 
-#ifndef QT_NO_TOOLBUTTON
+#ifndef TQT_NO_TOOLBUTTON
 
 class TQToolButtonPrivate;
 class TQToolBar;
@@ -82,7 +82,7 @@ public:
 	Under = BelowIcon // obsolete
     };
     TQToolButton( TQWidget * parent, const char* name=0 );
-#ifndef QT_NO_TOOLBAR
+#ifndef TQT_NO_TOOLBAR
     TQToolButton( const TQIconSet& s, const TQString &textLabel,
 		 const TQString& grouptext,
 		 TQObject * receiver, const char* slot,
@@ -109,7 +109,7 @@ public:
     bool usesTextLabel() const { return utl; }
     TQString textLabel() const { return tl; }
 
-#ifndef QT_NO_POPUPMENU
+#ifndef TQT_NO_POPUPMENU
     void setPopup( TQPopupMenu* popup );
     TQPopupMenu* popup() const;
 
@@ -155,7 +155,7 @@ protected:
 
     bool eventFilter( TQObject *o, TQEvent *e );
 
-#ifndef QT_NO_PALETTE
+#ifndef TQT_NO_PALETTE
     void paletteChange( const TQPalette & );
 #endif
 
@@ -187,6 +187,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_TOOLBUTTON
+#endif // TQT_NO_TOOLBUTTON
 
 #endif // TQTOOLBUTTON_H

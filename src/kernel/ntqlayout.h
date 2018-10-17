@@ -49,7 +49,7 @@
 
 #include <limits.h>
 
-#ifndef QT_NO_LAYOUT
+#ifndef TQT_NO_LAYOUT
 
 #if 0
 TQ_OBJECT
@@ -207,7 +207,7 @@ public:
     void setResizeMode( ResizeMode );
     ResizeMode resizeMode() const;
 
-#ifndef QT_NO_MENUBAR
+#ifndef TQT_NO_MENUBAR
     virtual void setMenuBar( TQMenuBar *w );
     TQMenuBar *menuBar() const { return menubar; }
 #endif
@@ -270,7 +270,7 @@ private:
     uint autoResizeMode : 1;
     TQRect rect;
     TQLayoutData *extraData;
-#ifndef QT_NO_MENUBAR
+#ifndef TQT_NO_MENUBAR
     TQMenuBar *menubar;
 #endif
 
@@ -469,5 +469,5 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_LAYOUT
+#endif // TQT_NO_LAYOUT
 #endif // TQLAYOUT_H

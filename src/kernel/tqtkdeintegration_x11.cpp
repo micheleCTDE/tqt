@@ -23,8 +23,8 @@ bool TQKDEIntegration::enabled()
 
 static TQCString findLibrary()
     {
-    if( getenv( "QT_NO_KDE_INTEGRATION" ) == NULL
-        || getenv( "QT_NO_KDE_INTEGRATION" )[ 0 ] == '0' )
+    if( getenv( "TQT_NO_KDE_INTEGRATION" ) == NULL
+        || getenv( "TQT_NO_KDE_INTEGRATION" )[ 0 ] == '0' )
         {
 #ifdef USE_LIB64_PATHES
         return "/opt/kde3/lib64/kde3/plugins/integration/libtqtkde";

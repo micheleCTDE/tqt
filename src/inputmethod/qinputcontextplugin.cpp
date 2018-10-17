@@ -37,8 +37,8 @@
 
 #include "ntqinputcontextplugin.h"
 
-#ifndef QT_NO_IM
-#ifndef QT_NO_COMPONENT
+#ifndef TQT_NO_IM
+#ifndef TQT_NO_COMPONENT
 
 #include "qinputcontextinterface_p.h"
 
@@ -227,5 +227,5 @@ TQInputContextPlugin::~TQInputContextPlugin()
     // don't delete d, as this is deleted by d
 }
 
-#endif // QT_NO_COMPONENT
-#endif // QT_NO_IM
+#endif // TQT_NO_COMPONENT
+#endif // TQT_NO_IM

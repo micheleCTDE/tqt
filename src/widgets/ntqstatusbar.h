@@ -45,7 +45,7 @@
 #include "ntqwidget.h"
 #endif // QT_H
 
-#ifndef QT_NO_STATUSBAR
+#ifndef TQT_NO_STATUSBAR
 
 
 class TQStatusBarPrivate;
@@ -91,6 +91,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_STATUSBAR
+#endif // TQT_NO_STATUSBAR
 
 #endif // TQSTATUSBAR_H

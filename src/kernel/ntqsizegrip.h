@@ -45,7 +45,7 @@
 #include "ntqwidget.h"
 #endif // QT_H
 
-#ifndef QT_NO_SIZEGRIP
+#ifndef TQT_NO_SIZEGRIP
 
 class Q_EXPORT TQSizeGrip: public TQWidget
 {
@@ -70,5 +70,5 @@ private:
     TQWidget *tlw;
 };
 
-#endif //QT_NO_SIZEGRIP
+#endif //TQT_NO_SIZEGRIP
 #endif

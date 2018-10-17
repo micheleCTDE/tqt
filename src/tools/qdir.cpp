@@ -41,7 +41,7 @@
 #include "qplatformdefs.h"
 #include "ntqdir.h"
 
-#ifndef QT_NO_DIR
+#ifndef TQT_NO_DIR
 #include <private/qdir_p.h>
 #include "ntqfileinfo.h"
 #include "ntqregexp.h"
@@ -1387,4 +1387,4 @@ void TQDir::detach()
     }
 }
 
-#endif // QT_NO_DIR
+#endif // TQT_NO_DIR

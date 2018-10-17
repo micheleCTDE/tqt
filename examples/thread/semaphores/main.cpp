@@ -17,7 +17,7 @@
 #include <ntqmessagebox.h>
 #include <ntqlabel.h>
 
-#if defined(QT_NO_THREAD)
+#if defined(TQT_NO_THREAD)
 #  error Thread support not enabled.
 #endif
 

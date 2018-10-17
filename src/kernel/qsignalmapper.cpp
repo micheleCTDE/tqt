@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqsignalmapper.h"
-#ifndef QT_NO_SIGNALMAPPER
+#ifndef TQT_NO_SIGNALMAPPER
 #include "ntqptrdict.h"
 
 struct TQSignalMapperRec {
@@ -180,4 +180,4 @@ TQSignalMapperRec* TQSignalMapper::getRec( const TQObject* sender )
 
     \sa setMapping()
 */
-#endif //QT_NO_SIGNALMAPPER
+#endif //TQT_NO_SIGNALMAPPER

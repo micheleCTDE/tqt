@@ -38,7 +38,7 @@
 
 #include "ntqrangecontrol.h"
 
-#ifndef QT_NO_SPINWIDGET
+#ifndef TQT_NO_SPINWIDGET
 
 #include "ntqrect.h"
 #include "ntqtimer.h"
@@ -292,7 +292,7 @@ void TQSpinWidget::mouseMoveEvent( TQMouseEvent *e )
 /*!
     The event is passed in \a e.
 */
-#ifndef QT_NO_WHEELEVENT
+#ifndef TQT_NO_WHEELEVENT
 void TQSpinWidget::wheelEvent( TQWheelEvent *e )
 {
     e->accept();

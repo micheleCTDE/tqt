@@ -46,7 +46,7 @@
 #include "ntqpixmap.h"
 #endif // QT_H
 
-#ifndef QT_NO_LISTBOX
+#ifndef TQT_NO_LISTBOX
 
 
 class TQListBoxPrivate;
@@ -430,6 +430,6 @@ private:	// Disabled copy constructor and operator=
 };
 
 
-#endif // QT_NO_LISTBOX
+#endif // TQT_NO_LISTBOX
 
 #endif // TQLISTBOX_H

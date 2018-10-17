@@ -45,7 +45,7 @@
 #endif
 
 #include "ntqlistbox.h"
-#ifndef QT_NO_LISTBOX
+#ifndef TQT_NO_LISTBOX
 #include "ntqmemarray.h"
 #include "ntqfontmetrics.h"
 #include "ntqpainter.h"
@@ -4690,4 +4690,4 @@ int TQListBoxItem::rtti() const
     return RTTI;
 }
 
-#endif // QT_NO_LISTBOX
+#endif // TQT_NO_LISTBOX

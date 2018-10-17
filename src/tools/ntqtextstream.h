@@ -47,7 +47,7 @@
 #include <stdio.h>
 #endif // QT_H
 
-#ifndef QT_NO_TEXTSTREAM
+#ifndef TQT_NO_TEXTSTREAM
 class TQTextCodec;
 class TQTextDecoder;
 
@@ -60,7 +60,7 @@ public:
 		    UnicodeReverse, RawUnicode, UnicodeUTF8 };
 
     void	setEncoding( Encoding );
-#ifndef QT_NO_TEXTCODEC
+#ifndef TQT_NO_TEXTCODEC
     void	setCodec( TQTextCodec* );
     TQTextCodec *codec();
 #endif
@@ -337,5 +337,5 @@ Q_EXPORT inline TQTSManip qSetPrecision( int p )
     return TQTSManip(func,p);
 }
 
-#endif // QT_NO_TEXTSTREAM
+#endif // TQT_NO_TEXTSTREAM
 #endif // TQTEXTSTREAM_H

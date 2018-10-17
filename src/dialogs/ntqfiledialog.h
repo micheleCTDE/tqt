@@ -65,7 +65,7 @@ class TQFileDialogTQFileListView;
 #pragma GCC system_header
 #endif
 
-#ifndef QT_NO_FILEDIALOG
+#ifndef TQT_NO_FILEDIALOG
 
 class Q_EXPORT TQFileIconProvider : public TQObject
 {

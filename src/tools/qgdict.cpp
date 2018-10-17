@@ -154,7 +154,7 @@ int TQGDict::hashKeyAscii( const char *key )
     return index;
 }
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 
 /*!
     \overload
@@ -184,7 +184,7 @@ TQDataStream& TQGDict::write( TQDataStream &s, TQPtrCollection::Item ) const
 {
     return s;
 }
-#endif //QT_NO_DATASTREAM
+#endif //TQT_NO_DATASTREAM
 
 /*****************************************************************************
   TQGDict member functions
@@ -887,7 +887,7 @@ void TQGDict::statistics() const
 /*****************************************************************************
   TQGDict stream functions
  *****************************************************************************/
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 TQDataStream &operator>>( TQDataStream &s, TQGDict &dict )
 {
     return dict.read( s );
@@ -990,7 +990,7 @@ TQDataStream& TQGDict::write( TQDataStream &s ) const
     }
     return s;
 }
-#endif //QT_NO_DATASTREAM
+#endif //TQT_NO_DATASTREAM
 
 /*****************************************************************************
   TQGDictIterator member functions

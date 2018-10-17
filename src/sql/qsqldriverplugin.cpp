@@ -40,8 +40,8 @@
 
 #include "ntqsqldriverplugin.h"
 
-#ifndef QT_NO_SQL
-#ifndef QT_NO_COMPONENT
+#ifndef TQT_NO_SQL
+#ifndef TQT_NO_COMPONENT
 
 #include "qsqldriverinterface_p.h"
 
@@ -157,5 +157,5 @@ TQSqlDriverPlugin::~TQSqlDriverPlugin()
     // don't delete d, as this is deleted by d
 }
 
-#endif // QT_NO_COMPONENT
-#endif // QT_NO_SQL
+#endif // TQT_NO_COMPONENT
+#endif // TQT_NO_SQL

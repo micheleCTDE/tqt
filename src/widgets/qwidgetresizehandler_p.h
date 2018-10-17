@@ -56,7 +56,7 @@
 #ifndef QT_H
 #include "ntqobject.h"
 #endif // QT_H
-#ifndef QT_NO_RESIZEHANDLER
+#ifndef TQT_NO_RESIZEHANDLER
 class TQMouseEvent;
 class TQKeyEvent;
 
@@ -133,5 +133,5 @@ private:	// Disabled copy constructor and operator=
 
 };
 
-#endif //QT_NO_RESIZEHANDLER
+#endif //TQT_NO_RESIZEHANDLER
 #endif

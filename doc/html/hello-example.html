@@ -212,7 +212,7 @@ int main( int argc, char **argv )
     if ( s.<a href="ntqstring.html#isEmpty">isEmpty</a>() )
         s = "Hello, World";
     Hello h( s );
-#ifndef QT_NO_WIDGET_TOPEXTRA   // for TQt/Embedded minimal build
+#ifndef TQT_NO_WIDGET_TOPEXTRA   // for TQt/Embedded minimal build
     h.<a href="ntqwidget.html#setCaption">setCaption</a>( "TQt says hello" );
 #endif
     TQObject::<a href="ntqobject.html#connect">connect</a>( &amp;h, SIGNAL(clicked()), &amp;a, SLOT(<a href="ntqapplication.html#quit">quit</a>()) );

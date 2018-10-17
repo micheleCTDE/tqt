@@ -59,7 +59,7 @@
 #include "ntqvaluestack.h"
 #endif // QT_H
 
-#ifndef QT_NO_SETTINGS
+#ifndef TQT_NO_SETTINGS
 class TQSettingsSysPrivate;
 
 // TQSettingsGroup is a map of key/value pairs
@@ -144,5 +144,5 @@ public:
 #endif
 
 };
-#endif //QT_NO_SETTINGS
+#endif //TQT_NO_SETTINGS
 #endif // TQSETTINGS_P_H

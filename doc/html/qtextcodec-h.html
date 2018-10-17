@@ -81,7 +81,7 @@ body { background: #ffffff; color: black; }
 #include "ntqstring.h"
 #endif // QT_H
 
-#ifndef QT_NO_TEXTCODEC
+#ifndef TQT_NO_TEXTCODEC
 
 class TQTextCodec;
 class TQIODevice;
@@ -103,10 +103,10 @@ class Q_EXPORT TQTextCodec {
 public:
     virtual ~TQTextCodec();
 
-#ifndef QT_NO_CODECS
+#ifndef TQT_NO_CODECS
     static TQTextCodec* loadCharmap(TQIODevice*);
     static TQTextCodec* loadCharmapFile(TQString filename);
-#endif //QT_NO_CODECS
+#endif //TQT_NO_CODECS
     static TQTextCodec* codecForMib(int mib);
     static TQTextCodec* codecForName(const char* hint, int accuracy=0);
     static TQTextCodec* codecForContent(const char* chars, int len);
@@ -166,7 +166,7 @@ inline void TQTextCodec::setCodecForTr(TQTextCodec *c) { cftr = c; }
 inline TQTextCodec* TQTextCodec::codecForCStrings() { return cfcs; }
 inline void TQTextCodec::setCodecForCStrings(TQTextCodec *c) { cfcs = c; }
 
-#endif // QT_NO_TEXTCODEC
+#endif // TQT_NO_TEXTCODEC
 #endif // TQTEXTCODEC_H
 </pre>
 <!-- eof -->

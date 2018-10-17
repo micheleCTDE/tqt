@@ -1433,7 +1433,7 @@ void TQFontEngineLatinXLFD::setScale( double scale )
 // ------------------------------------------------------------------
 // #define FONTENGINE_DEBUG
 
-#ifndef QT_NO_XFTFREETYPE
+#ifndef TQT_NO_XFTFREETYPE
 class Q_HackPaintDevice : public TQPaintDevice
 {
 public:
@@ -2232,7 +2232,7 @@ TQFontEngine::Type TQFontEngineXft::type() const
 // Open type support
 //  --------------------------------------------------------------------------------------------------------------------
 
-#ifndef QT_NO_XFTFREETYPE
+#ifndef TQT_NO_XFTFREETYPE
 
 #include "qscriptengine_p.h"
 

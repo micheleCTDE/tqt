@@ -47,7 +47,7 @@
 #include "ntqregexp.h" // TQString->TQRegExp conversion
 #endif // QT_H
 
-#ifndef QT_NO_VALIDATOR
+#ifndef TQT_NO_VALIDATOR
 
 
 class Q_EXPORT TQValidator : public TQObject
@@ -100,7 +100,7 @@ private:
     int b, t;
 };
 
-#ifndef QT_NO_REGEXP
+#ifndef TQT_NO_REGEXP
 
 class Q_EXPORT TQDoubleValidator : public TQValidator
 {
@@ -161,9 +161,9 @@ private:
 
     TQRegExp r;
 };
-#endif // QT_NO_REGEXP
+#endif // TQT_NO_REGEXP
 
 
-#endif // QT_NO_VALIDATOR
+#endif // TQT_NO_VALIDATOR
 
 #endif // TQVALIDATOR_H

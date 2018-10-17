@@ -50,7 +50,7 @@
 #endif // QT_H
 
 
-#ifndef QT_NO_FONTDATABASE
+#ifndef TQT_NO_FONTDATABASE
 
 class TQFontStylePrivate; /* Don't touch! */
 struct TQtFontStyle;
@@ -222,6 +222,6 @@ inline int TQFontDatabase::weight( const TQString &family,
 
 #endif // TQT_NO_COMPAT
 
-#endif // QT_NO_FONTDATABASE
+#endif // TQT_NO_FONTDATABASE
 
 #endif // TQFONTDATABASE_H

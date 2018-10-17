@@ -213,9 +213,9 @@ This change has been made to avoid collisions with other namespaces.
 <p> <p> The GCF global typedef is removed (it was not used in TQt).
 <p> <h3><a name="DebugVsRelease">Debug vs. Release</a></h3>
 <p> <p>The Q_ASSERT macro is now a null expression if the QT_CHECK_STATE flag
-is not set (i.e. if the QT_NO_CHECK flag is defined).
+is not set (i.e. if the TQT_NO_CHECK flag is defined).
 <p> <p>The debug() function now outputs nothing if TQt was compiled with
-the QT_NO_DEBUG macro defined.
+the TQT_NO_DEBUG macro defined.
 <p> <h3><a name="TQString">TQString</a></h3>
 <p> <a href="ntqstring.html">TQString</a> has undergone major changes internally, and although it is highly
 backward compatible, it is worth studying in detail when porting to TQt 2.x.

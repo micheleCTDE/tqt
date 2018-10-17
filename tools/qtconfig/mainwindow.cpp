@@ -382,7 +382,7 @@ MainWindow::MainWindow()
     inputStyleLabel->hide();
 #endif
 
-#if defined(Q_WS_X11) && !defined(QT_NO_IM_EXTENSIONS)
+#if defined(Q_WS_X11) && !defined(TQT_NO_IM_EXTENSIONS)
     /*
         This code makes it possible to set up default input method.
 
@@ -519,7 +519,7 @@ void MainWindow::fileSave()
 	    str = "Root";
         settings.writeEntry( "/qt/XIMInputStyle", inputStyle->currentText() );
 
-#if !defined(QT_NO_IM_EXTENSIONS)
+#if !defined(TQT_NO_IM_EXTENSIONS)
 	TQString imSwitcher = settings.readEntry("/qt/DefaultInputMethodSwitcher", "imsw-multi");
 	settings.writeEntry("/qt/DefaultInputMethodSwitcher", imSwitcher);
 	int imIndex = inputMethodCombo->currentItem();

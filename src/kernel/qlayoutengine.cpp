@@ -41,7 +41,7 @@
 #include "ntqlayout.h"
 #include "private/qlayoutengine_p.h"
 
-#ifndef QT_NO_LAYOUT
+#ifndef TQT_NO_LAYOUT
 
 static inline int toFixed( int i ) { return i * 256; }
 static inline int fRound( int i ) {
@@ -319,4 +319,4 @@ Q_EXPORT TQSize qSmartMaxSize( TQWidget *w, int align )
     return qSmartMaxSize( &item, align );
 }
 
-#endif // QT_NO_LAYOUT
+#endif // TQT_NO_LAYOUT

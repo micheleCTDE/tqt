@@ -48,12 +48,12 @@
 #endif // QT_H
 #endif
 
-#ifndef QT_NO_ACCEL
+#ifndef TQT_NO_ACCEL
 
 /*****************************************************************************
   TQKeySequence stream functions
  *****************************************************************************/
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 class TQKeySequence;
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQKeySequence & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQKeySequence & );
@@ -104,6 +104,6 @@ public:
     TQKeySequence( int ) {}
 };
 
-#endif //QT_NO_ACCEL
+#endif //TQT_NO_ACCEL
 
 #endif

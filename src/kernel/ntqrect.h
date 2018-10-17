@@ -158,7 +158,7 @@ Q_EXPORT bool operator!=( const TQRect &, const TQRect & );
 /*****************************************************************************
   TQRect stream functions
  *****************************************************************************/
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQRect & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQRect & );
 #endif

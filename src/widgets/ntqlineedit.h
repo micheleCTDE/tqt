@@ -51,7 +51,7 @@ class TQPopupMenu;
 #include "ntqstring.h"
 #endif // QT_H
 
-#ifndef QT_NO_LINEEDIT
+#ifndef TQT_NO_LINEEDIT
 
 class TQTextParagraph;
 class TQTextCursor;
@@ -165,7 +165,7 @@ public slots:
     virtual void setSelection( int, int );
     virtual void setCursorPosition( int );
     virtual void setAlignment( int flag );
-#ifndef QT_NO_CLIPBOARD
+#ifndef TQT_NO_CLIPBOARD
     virtual void cut();
     virtual void copy() const;
     virtual void paste();
@@ -192,7 +192,7 @@ protected:
     void focusOutEvent( TQFocusEvent * );
     void resizeEvent( TQResizeEvent * );
     void drawContents( TQPainter * );
-#ifndef QT_NO_DRAGANDDROP
+#ifndef TQT_NO_DRAGANDDROP
     void dragEnterEvent( TQDragEnterEvent * );
     void dragMoveEvent( TQDragMoveEvent *e );
     void dragLeaveEvent( TQDragLeaveEvent *e );
@@ -227,6 +227,6 @@ private:	// Disabled copy constructor and operator=
 };
 
 
-#endif // QT_NO_LINEEDIT
+#endif // TQT_NO_LINEEDIT
 
 #endif // TQLINEEDIT_H

@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqtextcodecplugin.h"
-#ifndef QT_NO_TEXTCODECPLUGIN
+#ifndef TQT_NO_TEXTCODECPLUGIN
 #include "qtextcodecinterface_p.h"
 
 /*!
@@ -183,4 +183,4 @@ TQTextCodecPlugin::~TQTextCodecPlugin()
 {
 }
 
-#endif // QT_NO_TEXTCODECPLUGIN
+#endif // TQT_NO_TEXTCODECPLUGIN

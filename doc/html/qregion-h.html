@@ -143,7 +143,7 @@ public:
     void * handle() const { return data-&gt;rgn; }
 #endif
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
     friend Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQRegion &amp; );
     friend Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQRegion &amp; );
 #endif
@@ -204,7 +204,7 @@ private:
   TQRegion stream functions
  *****************************************************************************/
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQRegion &amp; );
 Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQRegion &amp; );
 #endif

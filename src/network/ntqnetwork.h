@@ -51,7 +51,7 @@
 #define TQM_EXPORT_NETWORK Q_EXPORT
 #endif
 
-#ifndef QT_NO_NETWORK
+#ifndef TQT_NO_NETWORK
 
 TQM_EXPORT_NETWORK void tqInitNetworkProtocols();
 

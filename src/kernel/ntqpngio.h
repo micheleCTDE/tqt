@@ -45,7 +45,7 @@
 #include "ntqimage.h"
 #endif // QT_H
 
-#ifndef QT_NO_IMAGEIO_PNG
+#ifndef TQT_NO_IMAGEIO_PNG
 
 void qInitPngIO();
 
@@ -102,6 +102,6 @@ private:
     int alignx;
 };
 
-#endif // QT_NO_IMAGEIO_PNG
+#endif // TQT_NO_IMAGEIO_PNG
 
 #endif // TQPNGIO_H

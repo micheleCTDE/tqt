@@ -430,7 +430,7 @@ Q_INLINE_TEMPLATES void TQValueListPrivate&lt;T&gt;::clear()
 }
 
 #ifdef QT_CHECK_RANGE
-# if !defined( QT_NO_DEBUG ) &amp;&amp; defined( QT_CHECK_VALUELIST_RANGE )
+# if !defined( TQT_NO_DEBUG ) &amp;&amp; defined( QT_CHECK_VALUELIST_RANGE )
 #  define QT_CHECK_INVALID_LIST_ELEMENT if ( empty() ) tqWarning( "TQValueList: Warning invalid element" )
 #  define QT_CHECK_INVALID_LIST_ELEMENT_FATAL Q_ASSERT( !empty() );
 # else
@@ -670,7 +670,7 @@ Q_INLINE_TEMPLATES void TQValueList&lt;T&gt;::detachInternal()
     sh-&gt;deref(); sh = new TQValueListPrivate&lt;T&gt;( *sh );
 }
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 template &lt;class T&gt;
 Q_INLINE_TEMPLATES TQDataStream&amp; operator&gt;&gt;( TQDataStream&amp; s, TQValueList&lt;T&gt;&amp; l )
 {
@@ -697,7 +697,7 @@ Q_INLINE_TEMPLATES TQDataStream&amp; operator&lt;&lt;( TQDataStream&amp; s, cons
 	s &lt;&lt; *it;
     return s;
 }
-#endif // QT_NO_DATASTREAM
+#endif // TQT_NO_DATASTREAM
 
 #define Q_DEFINED_QVALUELIST
 #define Q_DEFINED_QVALUELIST

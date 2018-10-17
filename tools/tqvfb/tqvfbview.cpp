@@ -32,9 +32,9 @@
 **********************************************************************/
 
 #include "ntqglobal.h"
-#if !defined( Q_WS_QWS ) || defined( QT_NO_QWS_MULTIPROCESS )
+#if !defined( Q_WS_QWS ) || defined( TQT_NO_QWS_MULTIPROCESS )
 #define TQLock TQWSSemaphore
-#undef QT_NO_QWS_MULTIPROCESS
+#undef TQT_NO_QWS_MULTIPROCESS
 #include "../../src/kernel/qlock.cpp"
 #else
 #include "qlock_p.h"

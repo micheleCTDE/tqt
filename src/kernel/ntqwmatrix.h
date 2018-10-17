@@ -48,7 +48,7 @@
 #include "ntqregion.h"
 #endif // QT_H
 
-#ifndef QT_NO_WMATRIX
+#ifndef TQT_NO_WMATRIX
 
 
 class Q_EXPORT TQWMatrix					// 2D transform matrix
@@ -124,6 +124,6 @@ Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQWMatrix & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQWMatrix & );
 
 
-#endif // QT_NO_WMATRIX
+#endif // TQT_NO_WMATRIX
 
 #endif // TQWMATRIX_H

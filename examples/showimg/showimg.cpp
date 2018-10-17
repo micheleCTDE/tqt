@@ -597,14 +597,14 @@ void ImageViewer::rot180()
 
 void ImageViewer::copy()
 {
-#ifndef QT_NO_MIMECLIPBOARD
+#ifndef TQT_NO_MIMECLIPBOARD
     TQApplication::clipboard()->setImage(image); // Less information loss
 #endif
 }
 
 void ImageViewer::paste()
 {
-#ifndef QT_NO_MIMECLIPBOARD
+#ifndef TQT_NO_MIMECLIPBOARD
     TQImage p = TQApplication::clipboard()->image();
     if ( !p.isNull() ) {
 	filename = "pasted";

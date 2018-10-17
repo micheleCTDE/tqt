@@ -45,7 +45,7 @@
 #include "ntqtextcodec.h"
 #endif // QT_H
 
-#ifndef QT_NO_TEXTCODEC
+#ifndef TQT_NO_TEXTCODEC
 
 class Q_EXPORT TQUtf8Codec : public TQTextCodec {
 public:
@@ -74,5 +74,5 @@ public:
     int heuristicContentMatch(const char* chars, int len) const;
 };
 
-#endif //QT_NO_TEXTCODEC
+#endif //TQT_NO_TEXTCODEC
 #endif // TQUTFCODEC_H

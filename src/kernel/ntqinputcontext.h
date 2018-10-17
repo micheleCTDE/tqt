@@ -36,7 +36,7 @@
 #ifndef TQINPUTCONTEXT_H
 #define TQINPUTCONTEXT_H
 
-#ifndef QT_NO_IM
+#ifndef TQT_NO_IM
 
 #ifndef QT_H
 #include "ntqobject.h"

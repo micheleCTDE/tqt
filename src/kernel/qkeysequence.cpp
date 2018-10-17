@@ -40,12 +40,12 @@
 
 #include "ntqkeysequence.h"
 
-#ifndef QT_NO_ACCEL
+#ifndef TQT_NO_ACCEL
 
 #include "ntqaccel.h"
 #include "ntqshared.h"
 #include "ntqvaluelist.h"
-#ifndef QT_NO_REGEXP
+#ifndef TQT_NO_REGEXP
 # include "ntqregexp.h"
 #endif
 
@@ -421,7 +421,7 @@ int TQKeySequence::decodeString( const TQString& str )
     for( TQValueList<ModifKeyName>::iterator it = modifs.begin(); it != modifs.end(); ++it ) {
 	if ( sl.contains( (*it).name ) ) {
 	    ret |= (*it).qt_key;
-#ifndef QT_NO_REGEXP
+#ifndef TQT_NO_REGEXP
 	    accel.remove( TQRegExp(TQRegExp::escape((*it).name), FALSE) );
 #else
 	    accel.remove( (*it).name );
@@ -676,7 +676,7 @@ bool TQKeySequence::operator!= ( const TQKeySequence& keysequence ) const
 /*****************************************************************************
   TQKeySequence stream functions
  *****************************************************************************/
-#if !defined(QT_NO_DATASTREAM) && !defined(QT_NO_IMAGEIO)
+#if !defined(TQT_NO_DATASTREAM) && !defined(TQT_NO_IMAGEIO)
 /*!
     \relates TQKeySequence
 
@@ -731,6 +731,6 @@ TQDataStream &operator>>( TQDataStream &s, TQKeySequence &keysequence )
     return s;
 }
 
-#endif //QT_NO_DATASTREAM
+#endif //TQT_NO_DATASTREAM
 
-#endif //QT_NO_ACCEL
+#endif //TQT_NO_ACCEL

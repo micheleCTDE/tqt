@@ -40,7 +40,7 @@
 
 #include "ntqlayout.h"
 
-#ifndef QT_NO_LAYOUT
+#ifndef TQT_NO_LAYOUT
 
 #include "ntqapplication.h"
 #include "ntqwidget.h"
@@ -2602,4 +2602,4 @@ TQBoxLayout *TQBoxLayout::createTmpCopy()
     return bl;
 }
 
-#endif // QT_NO_LAYOUT
+#endif // TQT_NO_LAYOUT

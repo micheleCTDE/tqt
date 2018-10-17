@@ -140,7 +140,7 @@ public:
 
     static void initialize();
     static void cleanup();
-#ifndef QT_NO_STRINGLIST
+#ifndef TQT_NO_STRINGLIST
     static TQStringList colorNames();
 #endif
     enum { Dirt = 0x44495254, Invalid = 0x49000000 };
@@ -221,7 +221,7 @@ inline bool TQColor::operator!=( const TQColor &c ) const
   TQColor stream functions
  *****************************************************************************/
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQColor & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQColor & );
 #endif

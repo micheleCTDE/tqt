@@ -83,7 +83,7 @@ class TQWSKeyboardHandler;
 class Q_EXPORT TQKbdDriverFactory
 {
 public:
-#ifndef QT_NO_STRINGLIST
+#ifndef TQT_NO_STRINGLIST
     static TQStringList keys();
 #endif
     static TQWSKeyboardHandler *create( const TQString&amp;, const TQString&amp; );

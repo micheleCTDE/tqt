@@ -74,7 +74,7 @@
 #include "ntqglobal.h"
 #endif // QT_H
 
-#ifndef QT_NO_BIG_CODECS
+#ifndef TQT_NO_BIG_CODECS
 
 #if defined(QT_PLUGIN)
 #define Q_EXPORT_CODECS_JP
@@ -178,5 +178,5 @@ private:
     int rule;
 };
 
-#endif // QT_NO_BIG_CODECS
+#endif // TQT_NO_BIG_CODECS
 #endif /* TQJPUNICODE_H */

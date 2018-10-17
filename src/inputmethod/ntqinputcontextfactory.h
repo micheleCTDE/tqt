@@ -40,7 +40,7 @@
 #include "ntqstringlist.h"
 #endif // QT_H
 
-#ifndef QT_NO_IM
+#ifndef TQT_NO_IM
 
 class TQInputContext;
 class TQWidget;
@@ -54,6 +54,6 @@ public:
     static TQString displayName( const TQString &key );
     static TQString description( const TQString &key );
 };
-#endif //QT_NO_IM
+#endif //TQT_NO_IM
 
 #endif //TQINPUTCONTEXTFACTORY_H

@@ -42,7 +42,7 @@
 #include "ntqwidget.h"
 #endif // QT_H
 
-#ifndef QT_NO_HBOX
+#ifndef TQT_NO_HBOX
 
 #include "ntqframe.h"
 
@@ -71,6 +71,6 @@ private:
 #endif
 };
 
-#endif // QT_NO_HBOX
+#endif // TQT_NO_HBOX
 
 #endif // TQHBOX_H

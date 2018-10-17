@@ -45,7 +45,7 @@
 #include "ntqtextedit.h"
 #endif // QT_H
 
-#ifndef QT_NO_MULTILINEEDIT
+#ifndef TQT_NO_MULTILINEEDIT
 
 class TQMultiLineEditCommand;
 class TQValidator;
@@ -136,6 +136,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_MULTILINEEDIT
+#endif // TQT_NO_MULTILINEEDIT
 
 #endif // TQMULTILINED_H

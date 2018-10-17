@@ -63,7 +63,7 @@
 
 class TQVariant;
 
-#ifndef  QT_NO_VARIANT
+#ifndef  TQT_NO_VARIANT
 // 6dc75d58-a1d9-4417-b591-d45c63a3a4ea
 extern const TQUuid TID_QUType_TQVariant;
 
@@ -84,7 +84,7 @@ struct Q_EXPORT TQUType_TQVariant : public TQUType
     int serializeFrom( TQUObject *, TQUBuffer * );
 };
 extern Q_EXPORT TQUType_TQVariant static_QUType_TQVariant;
-#endif //QT_NO_VARIANT
+#endif //TQT_NO_VARIANT
 
 
 // {0x8d48b3a8, 0xbd7f, 0x11d5, 0x8d, 0x74, 0x00, 0xc0, 0xf0, 0x3b, 0xc0, 0xf3 }

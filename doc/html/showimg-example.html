@@ -735,14 +735,14 @@ void <a name="f423"></a>ImageViewer::rot180()
 
 void <a name="f424"></a>ImageViewer::copy()
 {
-#ifndef QT_NO_MIMECLIPBOARD
+#ifndef TQT_NO_MIMECLIPBOARD
 <a name="x1308"></a>    TQApplication::<a href="ntqapplication.html#clipboard">clipboard</a>()-&gt;setImage(image); // Less information loss
 #endif
 }
 
 void <a name="f425"></a>ImageViewer::paste()
 {
-#ifndef QT_NO_MIMECLIPBOARD
+#ifndef TQT_NO_MIMECLIPBOARD
     <a href="ntqimage.html">TQImage</a> p = TQApplication::<a href="ntqapplication.html#clipboard">clipboard</a>()-&gt;image();
 <a name="x1322"></a>    if ( !p.<a href="ntqimage.html#isNull">isNull</a>() ) {
         filename = "pasted";

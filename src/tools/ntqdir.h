@@ -48,7 +48,7 @@
 #endif // QT_H
 
 
-#ifndef QT_NO_DIR
+#ifndef TQT_NO_DIR
 typedef TQPtrList<TQFileInfo> TQFileInfoList;
 typedef TQPtrListIterator<TQFileInfo> TQFileInfoListIterator;
 class TQStringList;
@@ -246,5 +246,5 @@ struct TQDirSortItem {
     TQFileInfo* item;
 };
 
-#endif // QT_NO_DIR
+#endif // TQT_NO_DIR
 #endif // TQDIR_H

@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqslider.h"
-#ifndef QT_NO_SLIDER
+#ifndef TQT_NO_SLIDER
 #include "ntqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqtimer.h"
@@ -511,7 +511,7 @@ void TQSlider::mouseMoveEvent( TQMouseEvent *e )
 /*!
     \reimp
 */
-#ifndef QT_NO_WHEELEVENT
+#ifndef TQT_NO_WHEELEVENT
 void TQSlider::wheelEvent( TQWheelEvent * e )
 {
     if ( e->orientation() != orientation() && !rect().contains(e->pos()) )

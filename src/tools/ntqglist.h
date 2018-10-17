@@ -71,7 +71,7 @@ friend class TQGVector;				// needed by TQGVector::toList
 public:
     uint  count() const;			// return number of nodes
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
     TQDataStream &read( TQDataStream & );		// read list from stream
     TQDataStream &write( TQDataStream & ) const;	// write list to stream
 #endif
@@ -126,7 +126,7 @@ protected:
 
     virtual int compareItems( TQPtrCollection::Item, TQPtrCollection::Item );
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
     virtual TQDataStream &read( TQDataStream &, TQPtrCollection::Item & );
     virtual TQDataStream &write( TQDataStream &, TQPtrCollection::Item ) const;
 #endif
@@ -211,7 +211,7 @@ inline TQPtrCollection::Item TQGList::clast() const
   TQGList stream functions
  *****************************************************************************/
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQGList & );
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQGList & );
 #endif

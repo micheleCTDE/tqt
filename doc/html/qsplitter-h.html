@@ -82,7 +82,7 @@ body { background: #ffffff; color: black; }
 #include "ntqvaluelist.h"
 #endif // QT_H
 
-#ifndef QT_NO_SPLITTER
+#ifndef TQT_NO_SPLITTER
 
 class TQSplitterHandle;
 class TQSplitterPrivate;
@@ -183,7 +183,7 @@ private:
     Orientation orient;
     friend class TQSplitterHandle;
 
-#ifndef QT_NO_TEXTSTREAM
+#ifndef TQT_NO_TEXTSTREAM
     friend Q_EXPORT TQTextStream&amp; operator&lt;&lt;( TQTextStream&amp;, const TQSplitter&amp; );
     friend Q_EXPORT TQTextStream&amp; operator&gt;&gt;( TQTextStream&amp;, TQSplitter&amp; );
 #endif
@@ -195,12 +195,12 @@ private:
 #endif
 };
 
-#ifndef QT_NO_TEXTSTREAM
+#ifndef TQT_NO_TEXTSTREAM
 Q_EXPORT TQTextStream&amp; operator&lt;&lt;( TQTextStream&amp;, const TQSplitter&amp; );
 Q_EXPORT TQTextStream&amp; operator&gt;&gt;( TQTextStream&amp;, TQSplitter&amp; );
 #endif
 
-#endif // QT_NO_SPLITTER
+#endif // TQT_NO_SPLITTER
 
 #endif // TQSPLITTER_H
 </pre>

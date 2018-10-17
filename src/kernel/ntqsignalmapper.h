@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "ntqobject.h"
 #endif // QT_H
-#ifndef QT_NO_SIGNALMAPPER
+#ifndef TQT_NO_SIGNALMAPPER
 class  TQSignalMapperData;
 struct TQSignalMapperRec;
 
@@ -74,5 +74,5 @@ private slots:
     void removeMapping();
 };
 
-#endif // QT_NO_SIGNALMAPPER
+#endif // TQT_NO_SIGNALMAPPER
 #endif // TQSIGNALMAPPER_H

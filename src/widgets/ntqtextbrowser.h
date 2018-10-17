@@ -48,7 +48,7 @@
 #include "ntqtextedit.h"
 #endif // QT_H
 
-#ifndef QT_NO_TEXTBROWSER
+#ifndef TQT_NO_TEXTBROWSER
 
 class TQTextBrowserData;
 
@@ -102,6 +102,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_TEXTBROWSER
+#endif // TQT_NO_TEXTBROWSER
 
 #endif // TQTEXTBROWSER_H

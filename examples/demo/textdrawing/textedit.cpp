@@ -271,7 +271,7 @@ void TextEdit::filePrint()
 {
     if ( !currentEditor() )
 	return;
-#ifndef QT_NO_PRINTER
+#ifndef TQT_NO_PRINTER
     TQPrinter printer;
     printer.setFullPage(TRUE);
     TQPaintDeviceMetrics screen( this );

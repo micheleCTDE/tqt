@@ -70,7 +70,7 @@
 #include "ntqtextcodec.h"
 #endif // QT_H
 
-#ifndef QT_NO_BIG_CODECS
+#ifndef TQT_NO_BIG_CODECS
 
 #if defined(QT_PLUGIN)
 #define Q_EXPORT_CODECS_KR

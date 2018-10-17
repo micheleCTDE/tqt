@@ -217,14 +217,14 @@ public:
     TQString toString() const;
     bool fromString(const TQString &amp;);
 
-#ifndef QT_NO_STRINGLIST
+#ifndef TQT_NO_STRINGLIST
     static TQString substitute(const TQString &amp;);
     static TQStringList substitutes(const TQString &amp;);
     static TQStringList substitutions();
     static void insertSubstitution(const TQString&amp;, const TQString &amp;);
     static void insertSubstitutions(const TQString&amp;, const TQStringList &amp;);
     static void removeSubstitution(const TQString &amp;);
-#endif //QT_NO_STRINGLIST
+#endif //TQT_NO_STRINGLIST
     static void initialize();
     static void cleanup();
 #ifndef Q_WS_QWS
@@ -373,10 +373,10 @@ private:
     friend class TQTextLayout;
     friend class TQTextItem;
     friend class TQGLContext;
-#if defined(Q_WS_X11) &amp;&amp; !defined(QT_NO_XFTFREETYPE)
+#if defined(Q_WS_X11) &amp;&amp; !defined(TQT_NO_XFTFREETYPE)
     friend TQt::HANDLE qt_xft_handle(const TQFont &amp;font);
 #endif
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
     friend Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQFont &amp; );
     friend Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQFont &amp; );
 #endif
@@ -399,7 +399,7 @@ inline void TQFont::setBold( bool enable )
   TQFont stream functions
  *****************************************************************************/
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQFont &amp; );
 Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQFont &amp; );
 #endif

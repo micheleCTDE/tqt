@@ -55,7 +55,7 @@ static inline int qt_open( const char *pathname, int flags, mode_t mode )
 
 #include "ntqsettings.h"
 
-#ifndef QT_NO_SETTINGS
+#ifndef TQT_NO_SETTINGS
 
 #include "ntqdir.h"
 #include "ntqfile.h"

@@ -27,7 +27,7 @@
 #include <dlfcn.h>
 // KAI C++ has at the moment problems with unloading the TQt plugins.
 // So don't unload them as a workaround for now.
-#define QT_NO_LIBRARY_UNLOAD
+#define TQT_NO_LIBRARY_UNLOAD
 
 #include <sys/types.h>
 #include <sys/ioctl.h>

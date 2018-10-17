@@ -71,7 +71,7 @@
 
 Q_EXPORT bool tqt_has_xft = FALSE;
 
-#ifndef QT_NO_XFTFREETYPE
+#ifndef TQT_NO_XFTFREETYPE
 TQt::HANDLE qt_xft_handle(const TQFont &font)
 {
     TQFontEngine *engine = font.d->engineForScript( TQFontPrivate::defaultScript );
@@ -195,8 +195,8 @@ void TQFont::initialize()
     // create global font cache
     if ( ! TQFontCache::instance ) (void) new TQFontCache;
 
-#ifndef QT_NO_CODECS
-#ifndef QT_NO_BIG_CODECS
+#ifndef TQT_NO_CODECS
+#ifndef TQT_NO_BIG_CODECS
     static bool codecs_once = FALSE;
     if ( ! codecs_once ) {
 	(void) new TQFontJis0201Codec;
@@ -210,8 +210,8 @@ void TQFont::initialize()
 	(void) new TQFontLaoCodec;
 	codecs_once = TRUE;
     }
-#endif // QT_NO_BIG_CODECS
-#endif // QT_NO_CODECS
+#endif // TQT_NO_BIG_CODECS
+#endif // TQT_NO_CODECS
 
     extern int qt_encoding_id_for_mib( int mib ); // from qfontdatabase_x11.cpp
     TQTextCodec *codec = TQTextCodec::codecForLocale();

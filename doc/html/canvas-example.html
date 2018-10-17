@@ -824,7 +824,7 @@ void <a name="f653"></a>Main::addMesh()
     int rows = h / dist;
     int cols = w / dist;
 
-#ifndef QT_NO_PROGRESSDIALOG
+#ifndef TQT_NO_PROGRESSDIALOG
     <a href="ntqprogressdialog.html">TQProgressDialog</a> progress( "Creating mesh...", "Abort", rows,
                               this, "progress", TRUE );
 #endif
@@ -858,13 +858,13 @@ void <a name="f653"></a>Main::addMesh()
             el-&gt;<a href="qcanvasitem.html#show">show</a>();
         }
         lastRow[n-1]=prev;
-#ifndef QT_NO_PROGRESSDIALOG
+#ifndef TQT_NO_PROGRESSDIALOG
 <a name="x2946"></a>        progress.<a href="ntqprogressdialog.html#setProgress">setProgress</a>( j );
 <a name="x2947"></a>        if ( progress.<a href="ntqprogressdialog.html#wasCancelled">wasCancelled</a>() )
             break;
 #endif
     }
-#ifndef QT_NO_PROGRESSDIALOG
+#ifndef TQT_NO_PROGRESSDIALOG
     progress.<a href="ntqprogressdialog.html#setProgress">setProgress</a>( rows );
 #endif
     // tqDebug( "%d nodes, %d edges", nodecount, EdgeItem::count() );

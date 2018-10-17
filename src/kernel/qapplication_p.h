@@ -70,7 +70,7 @@ extern Q_EXPORT void tqt_enter_modal( TQWidget* );
 extern Q_EXPORT void tqt_leave_modal( TQWidget* );
 
 extern bool tqt_is_gui_used;
-#ifndef QT_NO_CLIPBOARD
+#ifndef TQT_NO_CLIPBOARD
 extern TQClipboard *tqt_clipboard;
 #endif
 

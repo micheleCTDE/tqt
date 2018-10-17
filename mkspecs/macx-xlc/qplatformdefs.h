@@ -22,7 +22,7 @@
 #include <grp.h>
 #include <pwd.h>
 #include <signal.h>
-#define QT_NO_LIBRARY_UNLOAD
+#define TQT_NO_LIBRARY_UNLOAD
 
 #include <sys/types.h>
 #include <sys/ioctl.h>

@@ -47,7 +47,7 @@
 #include "ntqtimer.h"
 #endif // QT_H
 
-#ifndef QT_NO_ASYNC_IO
+#ifndef TQT_NO_ASYNC_IO
 
 class TQIODevice;
 
@@ -115,6 +115,6 @@ private slots:
     void tryToPump();
 };
 
-#endif	// QT_NO_ASYNC_IO
+#endif	// TQT_NO_ASYNC_IO
 
 #endif

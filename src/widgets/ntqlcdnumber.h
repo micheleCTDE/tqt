@@ -46,7 +46,7 @@
 #include "ntqbitarray.h"
 #endif // QT_H
 
-#ifndef QT_NO_LCDNUMBER
+#ifndef TQT_NO_LCDNUMBER
 
 
 class TQLCDNumberPrivate;
@@ -141,6 +141,6 @@ inline int TQLCDNumber::numDigits() const
 { return ndigits; }
 
 
-#endif // QT_NO_LCDNUMBER
+#endif // TQT_NO_LCDNUMBER
 
 #endif // TQLCDNUMBER_H

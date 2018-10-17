@@ -48,7 +48,7 @@
 #include "ntqobject.h"
 #endif // QT_H
 
-#ifndef QT_NO_NETWORKPROTOCOL
+#ifndef TQT_NO_NETWORKPROTOCOL
 
 #if __GNUC__ - 0 > 3
 #pragma GCC system_header
@@ -243,6 +243,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_NETWORKPROTOCOL
+#endif // TQT_NO_NETWORKPROTOCOL
 
 #endif // TQNETWORKPROTOCOL_H

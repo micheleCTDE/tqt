@@ -62,7 +62,7 @@
 
 #include "ntqdns.h"
 
-#ifndef QT_NO_DNS
+#ifndef TQT_NO_DNS
 
 #include "ntqdatetime.h"
 #include "ntqdict.h"
@@ -891,7 +891,7 @@ public:
     TQPtrVector<TQDnsQuery> queries;
     TQDict<TQDnsDomain> cache;
     TQSocketDevice * ipv4Socket;
-#if !defined (QT_NO_IPV6)
+#if !defined (TQT_NO_IPV6)
     TQSocketDevice * ipv6Socket;
 #endif
 };
@@ -933,7 +933,7 @@ TQDnsManager::TQDnsManager()
       queries( TQPtrVector<TQDnsQuery>( 0 ) ),
       cache( TQDict<TQDnsDomain>( 83, FALSE ) ),
       ipv4Socket( new TQSocketDevice( TQSocketDevice::Datagram, TQSocketDevice::IPv4, 0 ) )
-#if !defined (QT_NO_IPV6)
+#if !defined (TQT_NO_IPV6)
       , ipv6Socket( new TQSocketDevice( TQSocketDevice::Datagram, TQSocketDevice::IPv6, 0 ) )
 #endif
 {
@@ -952,7 +952,7 @@ TQDnsManager::TQDnsManager()
     ipv4Socket->setBlocking( FALSE );
     connect( rn4, SIGNAL(activated(int)), SLOT(answer()) );
 
-#if !defined (QT_NO_IPV6)
+#if !defined (TQT_NO_IPV6)
     // Don't connect the IPv6 socket notifier if the host does not
     // support IPv6.
     if ( ipv6Socket->socket() != -1 ) {
@@ -1028,7 +1028,7 @@ TQDnsManager::~TQDnsManager()
     queries.setAutoDelete( TRUE );
     cache.setAutoDelete( TRUE );
     delete ipv4Socket;
-#if !defined (QT_NO_IPV6)
+#if !defined (TQT_NO_IPV6)
     delete ipv6Socket;
 #endif
 }
@@ -1076,7 +1076,7 @@ void TQDnsManager::answer()
     TQByteArray a( 16383 ); // large enough for anything, one suspects
 
     int r;
-#if defined (QT_NO_IPV6)
+#if defined (TQT_NO_IPV6)
     r = ipv4Socket->readBlock(a.data(), a.size());
 #else
     if (((TQSocketNotifier *)sender())->socket() == ipv4Socket->socket())
@@ -1085,7 +1085,7 @@ void TQDnsManager::answer()
         r = ipv6Socket->readBlock(a.data(), a.size());
 #endif
 #if defined(TQDNS_DEBUG)
-#if !defined (QT_NO_IPV6)
+#if !defined (TQT_NO_IPV6)
     tqDebug("DNS Manager: answer arrived: %d bytes from %s:%d", r,
 	   useIpv4Socket ? ipv4Socket->peerAddress().toString().ascii()
 	   : ipv6Socket->peerAddress().toString().ascii(),
@@ -1273,7 +1273,7 @@ void TQDnsManager::transmitQuery( int i )
     TQHostAddress receiver = *ns->at( q->step % ns->count() );
     if (receiver.isIPv4Address())
 	ipv4Socket->writeBlock( p.data(), pp, receiver, 53 );
-#if !defined (QT_NO_IPV6)
+#if !defined (TQT_NO_IPV6)
     else
 	ipv6Socket->writeBlock( p.data(), pp, receiver, 53 );
 #endif
@@ -1291,7 +1291,7 @@ void TQDnsManager::transmitQuery( int i )
 	while( (server=ns->next()) != 0 ) {
 	    if (server->isIPv4Address())
 		ipv4Socket->writeBlock( p.data(), pp, *server, 53 );
-#if !defined (QT_NO_IPV6)
+#if !defined (TQT_NO_IPV6)
 	    else
 		ipv6Socket->writeBlock( p.data(), pp, *server, 53 );
 #endif
@@ -2691,4 +2691,4 @@ void TQDns::doResInit()
 
 #endif
 
-#endif // QT_NO_DNS
+#endif // TQT_NO_DNS

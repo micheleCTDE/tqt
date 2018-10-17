@@ -51,7 +51,7 @@
 #define TQM_EXPORT_SQL Q_EXPORT
 #endif
 
-#ifndef QT_NO_SQL
+#ifndef TQT_NO_SQL
 
 class TQSqlSelectCursorPrivate;
 
@@ -100,5 +100,5 @@ private:
     TQSqlSelectCursorPrivate * d;
 };
 
-#endif // QT_NO_SQL
+#endif // TQT_NO_SQL
 #endif // TQSQLSELECTCURSOR_H

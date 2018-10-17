@@ -40,7 +40,7 @@
 
 #include "ntqdatatable.h"
 
-#ifndef QT_NO_SQL_VIEW_WIDGETS
+#ifndef TQT_NO_SQL_VIEW_WIDGETS
 
 #include "ntqsqldriver.h"
 #include "ntqsqleditorfactory.h"
@@ -722,7 +722,7 @@ bool TQDataTable::eventFilter( TQObject *o, TQEvent *e )
 	if ( sql && sql->driver() &&
 	     !sql->driver()->hasFeature( TQSqlDriver::QuerySize ) &&
 	     ke->key() == Key_End && d->dat.mode() == TQSql::None ) {
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
 	    TQApplication::setOverrideCursor( TQt::WaitCursor );
 #endif
 	    int i = sql->at();
@@ -734,7 +734,7 @@ bool TQDataTable::eventFilter( TQObject *o, TQEvent *e )
 		i++;
 	    setNumRows( i+1 );
 	    setCurrentCell( i+1, currentColumn() );
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
 	    TQApplication::restoreOverrideCursor();
 #endif
 	    return TRUE;
@@ -1059,12 +1059,12 @@ bool TQDataTable::insertCurrent()
 	conf = confirmEdit( TQSql::Insert );
     switch ( conf ) {
     case TQSql::Yes: {
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
 	TQApplication::setOverrideCursor( TQt::waitCursor );
 #endif
 	emit beforeInsert( d->editBuffer );
 	b = sqlCursor()->insert();
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
 	TQApplication::restoreOverrideCursor();
 #endif
 	if ( ( !b && !sqlCursor()->isActive() ) || !sqlCursor()->isActive() ) {
@@ -1141,12 +1141,12 @@ bool TQDataTable::updateCurrent()
 	conf = confirmEdit( TQSql::Update );
     switch ( conf ) {
     case TQSql::Yes: {
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
 	TQApplication::setOverrideCursor( TQt::waitCursor );
 #endif
 	emit beforeUpdate( d->editBuffer );
 	b = sqlCursor()->update();
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
 	TQApplication::restoreOverrideCursor();
 #endif
 	if ( ( !b && !sqlCursor()->isActive() ) || !sqlCursor()->isActive() ) {
@@ -1215,14 +1215,14 @@ bool TQDataTable::deleteCurrent()
 	return FALSE;
     switch ( conf ) {
 	case TQSql::Yes:{
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
 	    TQApplication::setOverrideCursor( TQt::waitCursor );
 #endif
 	    sqlCursor()->primeDelete();
 	    emit primeDelete( sqlCursor()->editBuffer() );
 	    emit beforeDelete( sqlCursor()->editBuffer() );
 	    b = sqlCursor()->del();
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
 	    TQApplication::restoreOverrideCursor();
 #endif
 	    if ( !b )
@@ -1300,7 +1300,7 @@ void TQDataTable::find( const TQString & str, bool caseSensitive, bool backwards
     else
 	tmp = str;
 
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
     TQApplication::setOverrideCursor( TQt::waitCursor );
 #endif
     while( wrap ){
@@ -1344,7 +1344,7 @@ void TQDataTable::find( const TQString & str, bool caseSensitive, bool backwards
 	    row = numRows() - 1;
 	}
     }
-#ifndef QT_NO_CURSOR
+#ifndef TQT_NO_CURSOR
     TQApplication::restoreOverrideCursor();
 #endif
 }

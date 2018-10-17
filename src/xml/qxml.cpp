@@ -49,7 +49,7 @@
 // needed for QT_TRANSLATE_NOOP:
 #include "ntqobject.h"
 
-#ifndef QT_NO_XML
+#ifndef TQT_NO_XML
 
 //#define QT_QXML_DEBUG
 
@@ -7695,4 +7695,4 @@ void TQXmlSimpleReader::stringClear()
 }
 
 
-#endif //QT_NO_XML
+#endif //TQT_NO_XML

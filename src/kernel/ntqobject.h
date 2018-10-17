@@ -59,7 +59,7 @@ class TQMetaProperty;
 class TQPostEventList;
 class TQSenderObjectList;
 class TQObjectPrivate;
-#ifndef QT_NO_USERDATA
+#ifndef TQT_NO_USERDATA
 class TQObjectUserData;
 #endif
 struct TQUObject;
@@ -146,22 +146,22 @@ public:
     TQStyleControlElementData* controlElementDataObject();
     TQStyleControlElementDataPrivate* controlElementDataPrivateObject();
 
-#ifndef QT_NO_PROPERTIES
+#ifndef TQT_NO_PROPERTIES
     virtual bool setProperty( const char *name, const TQVariant& value );
     virtual TQVariant property( const char *name ) const;
-#endif // QT_NO_PROPERTIES
+#endif // TQT_NO_PROPERTIES
 #ifdef TQT_NO_TRANSLATION
     static TQString tr( const char *sourceText, const char * = 0);
-#ifndef QT_NO_TEXTCODEC
+#ifndef TQT_NO_TEXTCODEC
     static TQString trUtf8( const char *sourceText, const char * = 0);
 #endif
 #endif //TQT_NO_TRANSLATION
 
-#ifndef QT_NO_USERDATA
+#ifndef TQT_NO_USERDATA
     static uint registerUserData();
     void setUserData( uint id, TQObjectUserData* data);
     TQObjectUserData* userData( uint id ) const;
-#endif // QT_NO_USERDATA
+#endif // TQT_NO_USERDATA
 
 signals:
     void	 destroyed();
@@ -244,7 +244,7 @@ private:
 };
 
 
-#ifndef QT_NO_USERDATA
+#ifndef TQT_NO_USERDATA
 class Q_EXPORT TQObjectUserData {
 public:
     virtual ~TQObjectUserData();
@@ -276,7 +276,7 @@ inline bool TQObject::disconnect( const TQObject *receiver, const char *member )
 inline TQString TQObject::tr( const char *sourceText, const char * ) {
     return TQString::fromLatin1( sourceText );
 }
-#ifndef QT_NO_TEXTCODEC
+#ifndef TQT_NO_TEXTCODEC
 inline TQString TQObject::trUtf8( const char *sourceText, const char * ) {
     return TQString::fromUtf8( sourceText );
 }

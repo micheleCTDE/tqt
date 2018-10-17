@@ -48,7 +48,7 @@
 #include "ntqbrush.h" // TQColor->TQBrush conversion
 #endif // QT_H
 
-#ifndef QT_NO_PALETTE
+#ifndef TQT_NO_PALETTE
 
 class TQColorGroupPrivate;
 
@@ -177,13 +177,13 @@ private:
   TQColorGroup/TQPalette stream functions
  *****************************************************************************/
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQColorGroup & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQColorGroup & );
 
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQPalette & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQPalette & );
-#endif // QT_NO_DATASTREAM
+#endif // TQT_NO_DATASTREAM
 
-#endif // QT_NO_PALETTE
+#endif // TQT_NO_PALETTE
 #endif // TQPALETTE_H

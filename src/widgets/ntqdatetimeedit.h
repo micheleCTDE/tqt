@@ -47,7 +47,7 @@
 #include "ntqdatetime.h"
 #endif // QT_H
 
-#ifndef QT_NO_DATETIMEEDIT
+#ifndef TQT_NO_DATETIMEEDIT
 
 class Q_EXPORT TQDateTimeEditBase : public TQWidget
 {

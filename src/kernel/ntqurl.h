@@ -45,7 +45,7 @@
 #include "ntqstring.h"
 #endif // QT_H
 
-#ifndef QT_NO_URL
+#ifndef TQT_NO_URL
 
 class TQUrlPrivate;
 
@@ -125,6 +125,6 @@ private:
 
 };
 
-#endif //QT_NO_URL
+#endif //TQT_NO_URL
 
 #endif

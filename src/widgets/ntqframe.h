@@ -45,7 +45,7 @@
 #include "ntqwidget.h"
 #endif // QT_H
 
-#ifndef QT_NO_FRAME
+#ifndef TQT_NO_FRAME
 
 class Q_EXPORT TQFrame : public TQWidget
 {
@@ -166,6 +166,6 @@ inline int TQFrame::frameWidth() const
 { return fwidth; }
 
 
-#endif // QT_NO_FRAME
+#endif // TQT_NO_FRAME
 
 #endif // TQFRAME_H

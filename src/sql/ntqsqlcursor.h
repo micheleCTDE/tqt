@@ -54,7 +54,7 @@
 #define TQM_EXPORT_SQL Q_EXPORT
 #endif
 
-#ifndef QT_NO_SQL
+#ifndef TQT_NO_SQL
 
 class TQSqlDatabase;
 class TQSqlCursorPrivate;
@@ -156,5 +156,5 @@ private:
 
 
 
-#endif	// QT_NO_SQL
+#endif	// TQT_NO_SQL
 #endif

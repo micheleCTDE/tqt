@@ -42,7 +42,7 @@
 #include "ntqiodevice.h"
 #include <stdlib.h>
 
-#ifndef QT_NO_ASYNC_IO
+#ifndef TQT_NO_ASYNC_IO
 
 /*!
   \class TQAsyncIO ntqasyncio.h
@@ -356,5 +356,5 @@ void TQDataPump::tryToPump()
     timer.start(0, TRUE);
 }
 
-#endif // QT_NO_ASYNC_IO
+#endif // TQT_NO_ASYNC_IO
 

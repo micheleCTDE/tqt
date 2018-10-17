@@ -40,7 +40,7 @@
 
 #include "ntqiconset.h"
 
-#ifndef QT_NO_ICONSET
+#ifndef TQT_NO_ICONSET
 
 #include "ntqapplication.h"
 #include "ntqbitmap.h"
@@ -946,4 +946,4 @@ void TQIconFactory::installDefaultFactory( TQIconFactory *factory )
     q_cleanup_icon_factory.set( &defaultFac );
 }
 
-#endif // QT_NO_ICONSET
+#endif // TQT_NO_ICONSET

@@ -46,7 +46,7 @@
 #include "ntqstringlist.h"
 #endif // QT_H
 
-#ifndef QT_NO_TEXTCODECPLUGIN
+#ifndef TQT_NO_TEXTCODECPLUGIN
 class TQTextCodec;
 class TQTextCodecPluginPrivate;
 
@@ -66,5 +66,5 @@ public:
 private:
     TQTextCodecPluginPrivate *d;
 };
-#endif // QT_NO_TEXTCODECPLUGIN
+#endif // TQT_NO_TEXTCODECPLUGIN
 #endif // TQTEXTCODECPLUGIN_H

@@ -43,7 +43,7 @@
 #ifndef TQMULTIINPUTCONTEXT_H
 #define TQMULTIINPUTCONTEXT_H
 
-#ifndef QT_NO_IM
+#ifndef TQT_NO_IM
 
 #include <ntqnamespace.h>
 #include <ntqwidget.h>

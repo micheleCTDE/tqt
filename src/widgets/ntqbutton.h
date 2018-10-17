@@ -46,7 +46,7 @@
 #include "ntqkeysequence.h"
 #endif // QT_H
 
-#ifndef QT_NO_BUTTON
+#ifndef TQT_NO_BUTTON
 
 
 class TQButtonGroup;
@@ -78,7 +78,7 @@ public:
     const TQPixmap *pixmap() const;
     virtual void setPixmap( const TQPixmap & );
 
-#ifndef QT_NO_ACCEL
+#ifndef TQT_NO_ACCEL
     TQKeySequence		accel()	const;
     virtual void	setAccel( const TQKeySequence& );
 #endif
@@ -229,6 +229,6 @@ inline TQButton::ToggleType TQButton::toggleType() const
 }
 
 
-#endif // QT_NO_BUTTON
+#endif // TQT_NO_BUTTON
 
 #endif // TQBUTTON_H

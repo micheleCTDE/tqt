@@ -211,7 +211,7 @@ DrawView::DrawView()
 // If -- at compile time -- printer support will be disabled,
 // we won't set up printing functionality.
 
-#ifndef QT_NO_PRINTER
+#ifndef TQT_NO_PRINTER
     
     printer = new TQPrinter;
 
@@ -234,7 +234,7 @@ DrawView::DrawView()
 //
 DrawView::~DrawView()
 {
-#ifndef QT_NO_PRINTER
+#ifndef TQT_NO_PRINTER
     delete printer;
 #endif
 }

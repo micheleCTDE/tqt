@@ -60,7 +60,7 @@
 #pragma GCC system_header
 #endif
 
-#ifndef QT_NO_COMPONENT
+#ifndef TQT_NO_COMPONENT
 
 class TQObject;
 struct TQUInterfaceDescription;
@@ -339,6 +339,6 @@ public:		   \
 #    define Q_EXPORT_INTERFACE() Q_EXPORT_COMPONENT()
 #endif
 
-#endif //QT_NO_COMPONENT
+#endif //TQT_NO_COMPONENT
 
 #endif //TQCOM_P_H

@@ -60,7 +60,7 @@ Themes::Themes( TQWidget *parent, const char *name, WFlags f )
     connect( styleMapper, SIGNAL( mapped( const TQString& ) ), this, SLOT( makeStyle( const TQString& ) ) );
     TQStringList list = TQStyleFactory::keys();
     list.sort();
-#ifndef QT_NO_STYLE_WINDOWS
+#ifndef TQT_NO_STYLE_WINDOWS
     list.insert(list.begin(), "Norwegian Wood");
     list.insert(list.begin(), "Metal");
 #endif
@@ -94,7 +94,7 @@ Themes::Themes( TQWidget *parent, const char *name, WFlags f )
     help->insertItem( "&About", this, SLOT(about()), Key_F1);
     help->insertItem( "About &TQt", this, SLOT(aboutTQt()));
 
-#ifndef QT_NO_STYLE_WINDOWS
+#ifndef TQT_NO_STYLE_WINDOWS
     tqApp->setStyle( new NorwegianWoodStyle );
 #endif
 }
@@ -102,11 +102,11 @@ Themes::Themes( TQWidget *parent, const char *name, WFlags f )
 void Themes::makeStyle(const TQString &style)
 {
     if(style == "Norwegian Wood") {
-#ifndef QT_NO_STYLE_WINDOWS
+#ifndef TQT_NO_STYLE_WINDOWS
 	tqApp->setStyle( new NorwegianWoodStyle );
 #endif
     } else if( style == "Metal" ) {
-#ifndef QT_NO_STYLE_WINDOWS
+#ifndef TQT_NO_STYLE_WINDOWS
 	tqApp->setStyle( new MetalStyle );
 #endif
     } else {

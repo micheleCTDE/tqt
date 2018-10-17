@@ -41,7 +41,7 @@
 #include "ntqframe.h"
 #endif // QT_H
 
-#ifndef QT_NO_GRID
+#ifndef TQT_NO_GRID
 
 class TQGridLayout;
 
@@ -72,6 +72,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_GRID
+#endif // TQT_NO_GRID
 
 #endif // TQGRID_H

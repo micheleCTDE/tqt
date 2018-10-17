@@ -82,7 +82,7 @@ body { background: #ffffff; color: black; }
 #include "ntqbuffer.h"
 #endif // QT_H
 
-#ifndef QT_NO_PICTURE
+#ifndef TQT_NO_PICTURE
 
 class Q_EXPORT TQPicture : public TQPaintDevice		// picture class
 {
@@ -158,7 +158,7 @@ inline const char* TQPicture::data() const
 Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQPicture &amp; );
 Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQPicture &amp; );
 
-#endif // QT_NO_PICTURE
+#endif // TQT_NO_PICTURE
 
 #endif // TQPICTURE_H
 </pre>

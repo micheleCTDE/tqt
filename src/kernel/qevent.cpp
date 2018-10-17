@@ -523,7 +523,7 @@ TQt::ButtonState TQMouseEvent::stateAfter() const
 
     \sa pos(), delta(), state()
 */
-#ifndef QT_NO_WHEELEVENT
+#ifndef TQT_NO_WHEELEVENT
 TQWheelEvent::TQWheelEvent( const TQPoint &pos, int delta, int state, Orientation orient )
     : TQEvent(Wheel), p(pos), d(delta), s((ushort)state),
       accpt(TRUE), o(orient)

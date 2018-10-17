@@ -40,7 +40,7 @@
 
 #include "ntqimage.h"
 
-#ifndef QT_NO_IMAGEIO_JPEG
+#ifndef TQT_NO_IMAGEIO_JPEG
 
 #include "ntqiodevice.h"
 #include "ntqjpegio.h"

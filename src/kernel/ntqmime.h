@@ -46,7 +46,7 @@
 #include "ntqmap.h"
 #endif // QT_H
 
-#ifndef QT_NO_MIME
+#ifndef TQT_NO_MIME
 
 class TQImageDrag;
 class TQTextDrag;
@@ -195,6 +195,6 @@ public:
 
 #endif // Q_WS_MAC
 
-#endif // QT_NO_MIME
+#endif // TQT_NO_MIME
 
 #endif // TQMIME_H

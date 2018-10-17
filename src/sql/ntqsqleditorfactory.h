@@ -51,7 +51,7 @@
 #define TQM_EXPORT_SQL Q_EXPORT
 #endif
 
-#ifndef QT_NO_SQL_EDIT_WIDGETS
+#ifndef TQT_NO_SQL_EDIT_WIDGETS
 
 class TQSqlField;
 
@@ -73,5 +73,5 @@ private:
 #endif
 };
 
-#endif // QT_NO_SQL
+#endif // TQT_NO_SQL
 #endif // TQSQLEDITORFACTORY_H

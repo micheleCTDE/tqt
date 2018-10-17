@@ -20,7 +20,7 @@
 #include "ntqptrlist.h"
 #endif // QT_H
 
-#ifndef QT_NO_QTMULTILINEEDIT
+#ifndef TQT_NO_QTMULTILINEEDIT
 
 struct TQtMultiLineData;
 class TQtMultiLineEditCommand;
@@ -149,7 +149,7 @@ public slots:
     void       append( const TQString &);
     void       deselect();
     void       selectAll();
-#ifndef QT_NO_CLIPBOARD
+#ifndef TQT_NO_CLIPBOARD
     void       paste();
     void       pasteSubType(const TQCString& subtype);
     void       copyText() const;
@@ -185,7 +185,7 @@ protected:
 
     bool	focusNextPrevChild( bool );
 
-#ifndef QT_NO_DRAGANDDROP
+#ifndef TQT_NO_DRAGANDDROP
     void	dragMoveEvent( TQDragMoveEvent* );
     void	dragEnterEvent( TQDragEnterEvent * );
     void	dropEvent( TQDropEvent* );
@@ -232,10 +232,10 @@ private slots:
     void	dndTimeout();
 
 private:
-#ifndef QT_NO_MIME
+#ifndef TQT_NO_MIME
     TQCString pickSpecial(TQMimeSource* ms, bool always_ask, const TQPoint&);
 #endif
-#ifndef QT_NO_MIMECLIPBOARD
+#ifndef TQT_NO_MIMECLIPBOARD
     void       pasteSpecial(const TQPoint&);
 #endif
     struct TQtMultiLineEditRow {
@@ -291,7 +291,7 @@ private:
     bool	afterMark( int posx, int posy ) const;
     int		setNumRowsAndTruncate();
 
-#ifndef QT_NO_DRAGANDDROP
+#ifndef TQT_NO_DRAGANDDROP
     void	doDrag();
 #endif
     void	startAutoScroll();
@@ -358,6 +358,6 @@ inline int TQtMultiLineEdit::numLines() const
     return contents->count();
 }
 
-#endif // QT_NO_QTMULTILINEEDIT
+#endif // TQT_NO_QTMULTILINEEDIT
 
 #endif // TQTMULTILINEDIT_H

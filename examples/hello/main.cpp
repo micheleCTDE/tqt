@@ -28,7 +28,7 @@ int main( int argc, char **argv )
     if ( s.isEmpty() )
 	s = "Hello, World";
     Hello h( s );
-#ifndef QT_NO_WIDGET_TOPEXTRA	// for TQt/Embedded minimal build
+#ifndef TQT_NO_WIDGET_TOPEXTRA	// for TQt/Embedded minimal build
     h.setCaption( "TQt says hello" );
 #endif
     TQObject::connect( &h, SIGNAL(clicked()), &a, SLOT(quit()) );

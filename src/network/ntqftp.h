@@ -53,7 +53,7 @@
 #define TQM_EXPORT_FTP Q_EXPORT
 #endif
 
-#ifndef QT_NO_NETWORKPROTOCOL_FTP
+#ifndef TQT_NO_NETWORKPROTOCOL_FTP
 
 
 class TQSocket;
@@ -197,6 +197,6 @@ protected slots:
     void error( int );
 };
 
-#endif // QT_NO_NETWORKPROTOCOL_FTP
+#endif // TQT_NO_NETWORKPROTOCOL_FTP
 
 #endif // TQFTP_H

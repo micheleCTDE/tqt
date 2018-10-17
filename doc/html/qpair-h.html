@@ -125,7 +125,7 @@ Q_INLINE_TEMPLATES TQPair&lt;T1, T2&gt; qMakePair( const T1&amp; x, const T2&amp
     return TQPair&lt;T1, T2&gt;( x, y );
 }
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 template &lt;class T1, class T2&gt;
 inline TQDataStream&amp; operator&gt;&gt;( TQDataStream&amp; s, TQPair&lt;T1, T2&gt;&amp; p )
 {

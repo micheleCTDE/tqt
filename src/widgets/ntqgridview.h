@@ -45,7 +45,7 @@
 #include "ntqscrollview.h"
 #endif // QT_H
 
-#ifndef QT_NO_GRIDVIEW
+#ifndef TQT_NO_GRIDVIEW
 
 class TQGridViewPrivate;
 
@@ -133,7 +133,7 @@ inline TQSize TQGridView::gridSize() const
 
 
 
-#endif // QT_NO_GRIDVIEW
+#endif // TQT_NO_GRIDVIEW
 
 
 #endif // TQTABLEVIEW_H

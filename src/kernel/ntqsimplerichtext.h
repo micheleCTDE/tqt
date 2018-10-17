@@ -47,7 +47,7 @@
 #include "ntqregion.h"
 #endif // QT_H
 
-#ifndef QT_NO_RICHTEXT
+#ifndef TQT_NO_RICHTEXT
 
 class TQPainter;
 class TQWidget;
@@ -99,6 +99,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_RICHTEXT
+#endif // TQT_NO_RICHTEXT
 
 #endif // TQSIMPLERICHTEXT_H

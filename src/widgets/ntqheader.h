@@ -47,7 +47,7 @@
 #include "ntqiconset.h" // conversion TQPixmap->TQIconset
 #endif // QT_H
 
-#ifndef QT_NO_HEADER
+#ifndef TQT_NO_HEADER
 
 class TQShowEvent;
 class TQHeaderData;
@@ -214,6 +214,6 @@ inline bool TQHeader::tracking() const { return trackingIsOn; }
 
 extern Q_EXPORT bool tqt_qheader_label_return_null_strings; // needed for professional edition
 
-#endif // QT_NO_HEADER
+#endif // TQT_NO_HEADER
 
 #endif // TQHEADER_H

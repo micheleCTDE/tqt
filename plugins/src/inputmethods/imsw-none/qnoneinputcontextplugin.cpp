@@ -40,7 +40,7 @@
 **
 **********************************************************************/
 
-#ifndef QT_NO_IM
+#ifndef TQT_NO_IM
 #include "qnoneinputcontextplugin.h"
 #include <ntqinputcontextfactory.h>
 #include <ntqsettings.h>

@@ -185,7 +185,7 @@ public:
     TQString id;
     ChoiceItem(const TQString& i, TQListViewItem* parent) :
 	TQCheckListItem(parent,
-	    i.mid(6), // strip "QT_NO_" as we reverse the logic
+	    i.mid(6), // strip "TQT_NO_" as we reverse the logic
 	    CheckBox),
 	id(i)
     {
@@ -402,7 +402,7 @@ void Main::loadFeatures(const TQString& filename)
 	return;
     }
     TQTextStream s(&file);
-    TQRegExp qt_no_xxx("QT_NO_[A-Z_0-9]*");
+    TQRegExp qt_no_xxx("TQT_NO_[A-Z_0-9]*");
     TQStringList sections;
 
 #if 1
@@ -569,7 +569,7 @@ void Main::loadConfig(const TQString& filename)
 	return;
     }
     TQTextStream s(&file);
-    TQRegExp qt_no_xxx("QT_NO_[A-Z_0-9]*");
+    TQRegExp qt_no_xxx("TQT_NO_[A-Z_0-9]*");
 
     for (TQStringList::Iterator ch = choices.begin(); ch != choices.end(); ++ch) {
 	item[*ch]->setDefined(FALSE);

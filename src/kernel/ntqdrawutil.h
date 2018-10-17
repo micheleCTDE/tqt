@@ -53,7 +53,7 @@ class TQBrush;
 class TQRect;
 class TQPixmap;
 
-#ifndef QT_NO_DRAWUTIL
+#ifndef TQT_NO_DRAWUTIL
 //
 // Standard shade drawing
 //
@@ -124,5 +124,5 @@ Q_EXPORT void qDrawArrow( TQPainter *p, TQt::ArrowType type, TQt::GUIStyle style
 			  int x, int y, int w, int h,
 			  const TQColorGroup &g, bool enabled );
 
-#endif // QT_NO_DRAWUTIL
+#endif // TQT_NO_DRAWUTIL
 #endif // TQDRAWUTIL_H

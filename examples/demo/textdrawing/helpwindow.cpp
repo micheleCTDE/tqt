@@ -216,7 +216,7 @@ void HelpWindow::aboutTQt()
 
 void HelpWindow::openFile()
 {
-#ifndef QT_NO_FILEDIALOG
+#ifndef TQT_NO_FILEDIALOG
     TQString fn = TQFileDialog::getOpenFileName( TQString::null, TQString::null, this );
     if ( !fn.isEmpty() )
 	browser->setSource( fn );
@@ -230,7 +230,7 @@ void HelpWindow::newWindow()
 
 void HelpWindow::print()
 {
-#ifndef QT_NO_PRINTER
+#ifndef TQT_NO_PRINTER
     TQPrinter printer;
     printer.setFullPage(TRUE);
     if ( printer.setup() ) {

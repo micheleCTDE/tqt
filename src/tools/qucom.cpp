@@ -226,7 +226,7 @@ bool TQUType_idisp::convertFrom( TQUObject *o, TQUType *t )
 
 bool TQUType_idisp::convertTo( TQUObject *o, TQUType *t )
 {
-#ifndef QT_NO_COMPONENT
+#ifndef TQT_NO_COMPONENT
     if ( isEqual( t, &static_QUType_iface ) ) {
 	o->payload.iface = (TQUnknownInterface*)o->payload.idisp;
 	o->type = &static_QUType_iface;

@@ -358,7 +358,7 @@ void TQFileInfo::doStat() const
 
     \sa dir(), filePath(), fileName(), isRelative()
 */
-#ifndef QT_NO_DIR
+#ifndef TQT_NO_DIR
 TQString TQFileInfo::dirPath( bool absPath ) const
 {
     TQString s;

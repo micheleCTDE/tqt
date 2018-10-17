@@ -47,7 +47,7 @@
 #include "ntqprogressbar.h" // ### remove or keep for users' convenience?
 #endif // QT_H
 
-#ifndef QT_NO_PROGRESSDIALOG
+#ifndef TQT_NO_PROGRESSDIALOG
 
 class TQPushButton;
 class TQTimer;
@@ -136,6 +136,6 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#endif // QT_NO_PROGRESSDIALOG
+#endif // TQT_NO_PROGRESSDIALOG
 
 #endif // TQPROGRESSDIALOG_H

@@ -57,7 +57,7 @@
 //
 //
 
-#ifndef QT_NO_COMPONENT
+#ifndef TQT_NO_COMPONENT
 
 class Q_EXPORT TQComponentFactory
 {
@@ -71,6 +71,6 @@ public:
     static bool unregisterComponent( const TQUuid &cid );
 };
 
-#endif // QT_NO_COMPONENT
+#endif // TQT_NO_COMPONENT
 
 #endif // TQCOMPONENTFACTORY_P_H

@@ -63,7 +63,7 @@
 #include "ntqabstractlayout.h"
 #endif // QT_H
 
-#ifndef QT_NO_LAYOUT
+#ifndef TQT_NO_LAYOUT
 
 struct TQLayoutStruct
 {
@@ -125,5 +125,5 @@ static inline void qMaxExpCalc( TQCOORD & max, bool &exp,
     exp = exp || boxexp;
 }
 
-#endif //QT_NO_LAYOUT
+#endif //TQT_NO_LAYOUT
 #endif

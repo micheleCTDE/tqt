@@ -26,7 +26,7 @@
 #include <ioctl.h>
 #include <wait.h>
 #include <signal.h>
-#define QT_NO_LIBRARY_UNLOAD
+#define TQT_NO_LIBRARY_UNLOAD
 
 // DNS header files are not fully covered by X/Open specifications.
 // In particular nothing is said about res_* :/

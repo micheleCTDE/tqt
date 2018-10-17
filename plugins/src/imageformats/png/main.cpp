@@ -1,9 +1,9 @@
 #include <ntqimageformatplugin.h>
 
-#ifndef QT_NO_IMAGEFORMATPLUGIN
+#ifndef TQT_NO_IMAGEFORMATPLUGIN
 
-#ifdef QT_NO_IMAGEIO_PNG
-#undef QT_NO_IMAGEIO_PNG
+#ifdef TQT_NO_IMAGEIO_PNG
+#undef TQT_NO_IMAGEIO_PNG
 #endif
 #include "../../../../src/kernel/qpngio.cpp"
 
@@ -70,4 +70,4 @@ bool PNGFormat::installIOHandler( const TQString &name )
 
 Q_EXPORT_PLUGIN( PNGFormat )
 
-#endif // QT_NO_IMAGEFORMATPLUGIN
+#endif // TQT_NO_IMAGEFORMATPLUGIN

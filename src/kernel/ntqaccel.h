@@ -46,7 +46,7 @@
 #include "ntqkeysequence.h"
 #endif // QT_H
 
-#ifndef QT_NO_ACCEL
+#ifndef TQT_NO_ACCEL
 
 class TQAccelPrivate;
 
@@ -106,5 +106,5 @@ private:
     friend class TQAccelManager;
 };
 
-#endif // QT_NO_ACCEL
+#endif // TQT_NO_ACCEL
 #endif // TQACCEL_H

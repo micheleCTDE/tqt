@@ -47,7 +47,7 @@
 #include "ntqmenudata.h"
 #endif // QT_H
 
-#ifndef QT_NO_MENUBAR
+#ifndef TQT_NO_MENUBAR
 
 class TQPopupMenu;
 
@@ -116,7 +116,7 @@ protected:
 private slots:
     void	subActivated( int itemId );
     void	subHighlighted( int itemId );
-#ifndef QT_NO_ACCEL
+#ifndef TQT_NO_ACCEL
     void	accelActivated( int itemId );
     void	accelDestroyed();
 #endif
@@ -142,7 +142,7 @@ private:
 
     int		calculateRects( int max_width = -1 );
 
-#ifndef QT_NO_ACCEL
+#ifndef TQT_NO_ACCEL
     void	setupAccelerators();
     TQAccel     *autoaccel;
 #endif
@@ -200,6 +200,6 @@ private:	// Disabled copy constructor and operator=
 };
 
 
-#endif // QT_NO_MENUBAR
+#endif // TQT_NO_MENUBAR
 
 #endif // TQMENUBAR_H

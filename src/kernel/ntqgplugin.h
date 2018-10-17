@@ -55,7 +55,7 @@
 #include "ntqobject.h"
 #endif // QT_H
 
-#ifndef QT_NO_COMPONENT
+#ifndef TQT_NO_COMPONENT
 
 #ifndef Q_EXTERN_C
 #ifdef __cplusplus
@@ -125,6 +125,6 @@ private:
     TQUnknownInterface* _iface;
 };
 
-#endif // QT_NO_COMPONENT
+#endif // TQT_NO_COMPONENT
 
 #endif // TQGPLUGIN_H

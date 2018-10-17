@@ -40,7 +40,7 @@
 
 #include "ntqsound.h"
 
-#ifndef QT_NO_SOUND
+#ifndef TQT_NO_SOUND
 
 #include "ntqptrdict.h"
 #include "ntqsocketnotifier.h"
@@ -278,4 +278,4 @@ TQAuServer* qt_new_audio_server()
     return new TQAuServerNull(tqApp);
 }
 
-#endif // QT_NO_SOUND
+#endif // TQT_NO_SOUND

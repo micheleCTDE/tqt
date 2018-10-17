@@ -48,7 +48,7 @@
 #include "ntqsqlfield.h"
 #endif // QT_H
 
-#ifndef QT_NO_SQL
+#ifndef TQT_NO_SQL
 
 class TQSqlRecordPrivate;
 
@@ -137,5 +137,5 @@ public:
 };
 
 
-#endif	// QT_NO_SQL
+#endif	// TQT_NO_SQL
 #endif

@@ -46,7 +46,7 @@
 #include "ntqpixmap.h"
 #endif // QT_H
 
-#ifndef QT_NO_ICONSET
+#ifndef TQT_NO_ICONSET
 
 class TQIconFactory;
 class TQIconSetPrivate;
@@ -128,5 +128,5 @@ private:
     uint unused : 31;
 };
 
-#endif // QT_NO_ICONSET
+#endif // TQT_NO_ICONSET
 #endif

@@ -86,7 +86,7 @@ private:
   TQBrush stream functions
  *****************************************************************************/
 
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQBrush & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQBrush & );
 #endif

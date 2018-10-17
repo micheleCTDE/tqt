@@ -46,7 +46,7 @@
 #include <ntqiconset.h>
 #endif // QT_H
 
-#ifndef QT_NO_TOOLBOX
+#ifndef TQT_NO_TOOLBOX
 
 class TQToolBoxPrivate;
 class TQWidgetList;
@@ -122,5 +122,5 @@ inline int TQToolBox::addItem( TQWidget *item, const TQIconSet &iconSet,
 inline int TQToolBox::insertItem( int index, TQWidget *item, const TQString &label )
 { return insertItem( index, item, TQIconSet(), label ); }
 
-#endif // QT_NO_TOOLBOX
+#endif // TQT_NO_TOOLBOX
 #endif

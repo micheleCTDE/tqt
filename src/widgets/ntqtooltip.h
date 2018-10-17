@@ -43,7 +43,7 @@
 #include "ntqwidget.h"
 #endif // QT_H
 
-#ifndef QT_NO_TOOLTIP
+#ifndef TQT_NO_TOOLTIP
 
 #if __GNUC__  - 0 > 3
 #pragma GCC system_header
@@ -145,6 +145,6 @@ private:
 };
 
 
-#endif // QT_NO_TOOLTIP
+#endif // TQT_NO_TOOLTIP
 
 #endif // TQTOOLTIP_H

@@ -38,7 +38,7 @@
 
 #include "ntqmime.h"
 
-#ifndef QT_NO_MIME
+#ifndef TQT_NO_MIME
 
 #include "ntqmap.h"
 #include "ntqstringlist.h"
@@ -109,7 +109,7 @@ void TQMimeSource::clearCache()
 */
 TQMimeSource::~TQMimeSource()
 {
-#ifndef QT_NO_CLIPBOARD
+#ifndef TQT_NO_CLIPBOARD
     extern void tqt_clipboard_cleanup_mime_source(TQMimeSource *);
     tqt_clipboard_cleanup_mime_source(this);
 #endif
@@ -616,4 +616,4 @@ void TQMimeSourceFactory::removeFactory( TQMimeSourceFactory *f )
     TQMimeSourceFactory::defaultFactory()->d->factories.removeRef( f );
 }
 
-#endif // QT_NO_MIME
+#endif // TQT_NO_MIME

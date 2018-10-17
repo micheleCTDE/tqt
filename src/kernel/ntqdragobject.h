@@ -52,7 +52,7 @@ class TQImageDragData;
 #include "ntqcolor.h"
 #endif // QT_H
 
-#ifndef QT_NO_MIME
+#ifndef TQT_NO_MIME
 
 class Q_EXPORT TQDragObject: public TQObject, public TQMimeSource {
     TQ_OBJECT
@@ -60,7 +60,7 @@ public:
     TQDragObject( TQWidget * dragSource = 0, const char * name = 0 );
     virtual ~TQDragObject();
 
-#ifndef QT_NO_DRAGANDDROP
+#ifndef TQT_NO_DRAGANDDROP
     bool drag();
     bool dragMove();
     void dragCopy();
@@ -77,7 +77,7 @@ public:
 
     static void setTarget(TQWidget*);
 
-#ifndef QT_NO_DRAGANDDROP
+#ifndef TQT_NO_DRAGANDDROP
     enum DragMode { DragDefault, DragCopy, DragMove, DragLink, DragCopyOrMove };
 
 protected:
@@ -220,7 +220,7 @@ private:
 typedef TQUriDrag TQUrlDrag;
 #endif
 
-#ifndef QT_NO_DRAGANDDROP
+#ifndef TQT_NO_DRAGANDDROP
 
 // TQDragManager is not part of the public API.  It is defined in a
 // header file simply so different .cpp files can implement different
@@ -274,6 +274,6 @@ private:
 
 #endif
 
-#endif // QT_NO_MIME
+#endif // TQT_NO_MIME
 
 #endif // TQDRAGOBJECT_H

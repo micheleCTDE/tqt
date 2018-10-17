@@ -47,7 +47,7 @@
 #include "ntqstringlist.h"
 #endif // QT_H
 
-#ifndef QT_NO_PRINTER
+#ifndef TQT_NO_PRINTER
 
 #if defined(B0)
 #undef B0 // Terminal hang-up.  We assume that you do not want that.
@@ -279,6 +279,6 @@ inline bool TQPrinter::collateCopies() const
 { return usercolcopies; }
 
 
-#endif // QT_NO_PRINTER
+#endif // TQT_NO_PRINTER
 
 #endif // TQPRINTER_H

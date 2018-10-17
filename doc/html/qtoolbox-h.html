@@ -82,7 +82,7 @@ body { background: #ffffff; color: black; }
 #include &lt;ntqiconset.h&gt;
 #endif // QT_H
 
-#ifndef QT_NO_TOOLBOX
+#ifndef TQT_NO_TOOLBOX
 
 class TQToolBoxPrivate;
 class TQWidgetList;
@@ -158,7 +158,7 @@ inline int TQToolBox::addItem( TQWidget *item, const TQIconSet &amp;iconSet,
 inline int TQToolBox::insertItem( int index, TQWidget *item, const TQString &amp;label )
 { return insertItem( index, item, TQIconSet(), label ); }
 
-#endif // QT_NO_TOOLBOX
+#endif // TQT_NO_TOOLBOX
 #endif
 </pre>
 <!-- eof -->

@@ -41,7 +41,7 @@
 #include "qplatformdefs.h"
 #include "ntqdir.h"
 
-#ifndef QT_NO_DIR
+#ifndef TQT_NO_DIR
 
 #include "qdir_p.h"
 #include "ntqfileinfo.h"
@@ -325,4 +325,4 @@ const TQFileInfoList * TQDir::drives()
 
     return knownMemoryLeak;
 }
-#endif //QT_NO_DIR
+#endif //TQT_NO_DIR

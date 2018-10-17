@@ -43,7 +43,7 @@
 #include "ntqobject.h"
 #endif // QT_H
 
-#ifndef QT_NO_WHATSTHIS
+#ifndef TQT_NO_WHATSTHIS
 
 #include "ntqcursor.h"
 
@@ -76,6 +76,6 @@ public:
     static void display( const TQString& text, const TQPoint& pos = TQCursor::pos(), TQWidget* w = 0 );
 };
 
-#endif // QT_NO_WHATSTHIS
+#endif // TQT_NO_WHATSTHIS
 
 #endif // TQWHATSTHIS_H

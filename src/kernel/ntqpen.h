@@ -94,7 +94,7 @@ private:
 /*****************************************************************************
   TQPen stream functions
  *****************************************************************************/
-#ifndef QT_NO_DATASTREAM
+#ifndef TQT_NO_DATASTREAM
 Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQPen & );
 Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQPen & );
 #endif

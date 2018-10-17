@@ -44,7 +44,7 @@
 #include "ntqptrlist.h"
 #endif // QT_H
 
-#ifndef QT_NO_TABBAR
+#ifndef TQT_NO_TABBAR
 
 class TQTabBar;
 class TQIconSet;
@@ -191,6 +191,6 @@ public:
 };
 
 
-#endif // QT_NO_TABBAR
+#endif // TQT_NO_TABBAR
 
 #endif // TQTABBAR_H

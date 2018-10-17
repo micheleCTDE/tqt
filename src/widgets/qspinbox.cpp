@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqspinbox.h"
-#ifndef QT_NO_SPINBOX
+#ifndef TQT_NO_SPINBOX
 
 #include "ntqcursor.h"
 #include "ntqpushbutton.h"
@@ -710,7 +710,7 @@ void TQSpinBox::resizeEvent( TQResizeEvent* )
 /*!
     \reimp
 */
-#ifndef QT_NO_WHEELEVENT
+#ifndef TQT_NO_WHEELEVENT
 void TQSpinBox::wheelEvent( TQWheelEvent * e )
 {
     e->accept();
