@@ -43,12 +43,7 @@
 #include "ntqglobal.h"
 #include "ntqevent.h"
 #include "ntqstring.h"
-#if (TQT_VERSION-0 >= 0x040000)
-#include "ntqlist.h"
-#include "ntqaction.h"
-#else
 #include "ntqptrlist.h"
-#endif
 #endif
 
 class TQWidget;
@@ -95,7 +90,7 @@ public:
     virtual bool isPreeditRelocationEnabled();
 
 #if (TQT_VERSION-0 >= 0x040000)
-    virtual TQList<TQAction *> actions();
+    virtual TQPtrList<TQAction *> actions();
     void addActionsTo( TQMenu *menu, TQInputContextMenu::Action action = TQInputContextMenu::InsertSeparator );
 #else
     virtual TQPtrList<TQInputContextMenu> *menus();

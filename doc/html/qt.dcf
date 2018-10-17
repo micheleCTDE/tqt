@@ -10119,12 +10119,6 @@
 <section ref="qfont-examples.html" title="QFont Examples">
     <keyword ref="qfont-examples.html">qfont-examples</keyword>
 </section>
-<section ref="ntqlist.html" title="QList Class Reference (obsolete)">
-    <keyword ref="ntqlist.html">QList Class Reference (obsolete)</keyword>
-</section>
-<section ref="qlistiterator.html" title="QListIterator Class Reference (obsolete)">
-    <keyword ref="qlistiterator.html">QListIterator Class Reference (obsolete)</keyword>
-</section>
 <section ref="qmag-example.html" title="QMag">
     <keyword ref="qmag-example.html">QMag</keyword>
 </section>

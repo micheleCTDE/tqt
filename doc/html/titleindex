@@ -568,7 +568,6 @@ QLibrary Class | ntqlibrary.html
 QLibrary Member List | qlibrary-members.html
 QLineEdit Class | ntqlineedit.html
 QLineEdit Member List | qlineedit-members.html
-QList Class Reference (obsolete) | ntqlist.html
 QListBox Class | ntqlistbox.html
 QListBox Member List | qlistbox-members.html
 QListBoxItem Class | qlistboxitem.html
@@ -577,7 +576,6 @@ QListBoxPixmap Class | qlistboxpixmap.html
 QListBoxPixmap Member List | qlistboxpixmap-members.html
 QListBoxText Class | qlistboxtext.html
 QListBoxText Member List | qlistboxtext-members.html
-QListIterator Class Reference (obsolete) | qlistiterator.html
 QListView Class | ntqlistview.html
 QListView Member List | qlistview-members.html
 QListViewItem Class | qlistviewitem.html

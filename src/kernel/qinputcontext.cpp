@@ -806,7 +806,7 @@ TQString TQInputContext::language()
 /*!
     This is a preliminary interface for TQt4
  */
-TQList<TQAction *> TQInputContext::actions()
+TQPtrList<TQAction *> TQInputContext::actions()
 {
 }
 #else

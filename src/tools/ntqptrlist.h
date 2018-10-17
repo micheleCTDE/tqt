@@ -185,11 +185,6 @@ public:
 			      { TQGListIterator::operator=(it); return *this; }
 };
 
-#ifndef TQT_NO_COMPAT
-#define TQList TQPtrList
-#define TQListIterator TQPtrListIterator
-#endif
-
 #define Q_DEFINED_QPTRLIST
 #include "ntqwinexport.h"
 

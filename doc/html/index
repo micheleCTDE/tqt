@@ -3592,7 +3592,6 @@
 "QLinuxFbScreen::shutdownDevice" qlinuxfbscreen.html#shutdownDevice
 "QLinuxFbScreen::uncache" qlinuxfbscreen.html#uncache
 "QLinuxFbScreen::~QLinuxFbScreen" qlinuxfbscreen.html#~QLinuxFbScreen
-"QList Class Reference (obsolete)" ntqlist.html
 "QListBox" ntqlistbox.html
 "QListBox::LayoutMode" ntqlistbox.html#LayoutMode
 "QListBox::SelectionMode" ntqlistbox.html#SelectionMode
