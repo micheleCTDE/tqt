@@ -75,13 +75,3 @@
 
   The QStack class has been renamed <b> \l QPtrStack </b> in TQt 3.0.
 */
-
-/*! \page ntqvector.html
-
-  \title QVector Class Reference (obsolete)
-
-  \code
-#include <ntqvector.h>\endcode
-
-  The QVector class has been renamed <b> \l QPtrVector </b> in TQt 3.0.
-*/

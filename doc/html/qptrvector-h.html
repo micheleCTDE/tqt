@@ -145,10 +145,6 @@ template&lt;class type&gt; inline void TQPtrVector&lt;type&gt;::deleteItem( TQPt
     if ( del_item ) delete (type *)d;
 }
 
-#ifndef TQT_NO_COMPAT
-#define TQVector TQPtrVector
-#endif
-
 #define Q_DEFINED_QPTRVECTOR
 #include "ntqwinexport.h"
 #endif // TQVECTOR_H

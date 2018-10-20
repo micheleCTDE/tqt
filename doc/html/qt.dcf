@@ -10272,9 +10272,6 @@
 <section ref="mac-differences.html" title="Qt/Mac Issues">
     <keyword ref="mac-differences.html">Qt/Mac Issues</keyword>
 </section>
-<section ref="ntqvector.html" title="QVector Class Reference (obsolete)">
-    <keyword ref="ntqvector.html">QVector Class Reference (obsolete)</keyword>
-</section>
 <section ref="rangecontrols-example.html" title="Range controls">
     <keyword ref="rangecontrols-example.html">Range controls</keyword>
 </section>

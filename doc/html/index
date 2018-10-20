@@ -7467,7 +7467,6 @@
 "QVariant::typeName" ntqvariant.html#typeName
 "QVariant::typeToName" ntqvariant.html#typeToName
 "QVariant::~QVariant" ntqvariant.html#~QVariant
-"QVector Class Reference (obsolete)" ntqvector.html
 "QWMatrix" ntqwmatrix.html
 "QWMatrix::TransformationMode" ntqwmatrix.html#TransformationMode
 "QWMatrix::det" ntqwmatrix.html#det
