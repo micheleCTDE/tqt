@@ -51,7 +51,6 @@ kernel {
 		  $$KERNEL_H/ntqobjectdict.h \
 		  $$KERNEL_H/ntqobjectlist.h \
 		  $$KERNEL_H/ntqpaintdevice.h \
-		  $$KERNEL_H/ntqpaintdevicedefs.h \
 		  $$KERNEL_H/ntqpainter.h \
 		  $$KERNEL_P/qpainter_p.h \
 		  $$KERNEL_H/ntqpalette.h \

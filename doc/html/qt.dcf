@@ -9858,9 +9858,6 @@
 <section ref="datastreamformat.html" title="Format of the QDataStream Operators">
     <keyword ref="datastreamformat.html">Format of the QDataStream Operators</keyword>
 </section>
-<section ref="removed20.html" title="Functions removed in TQt 2.0">
-    <keyword ref="removed20.html">Functions removed in TQt 2.0</keyword>
-</section>
 <section ref="motif-walkthrough-1.html" title="Getting Started">
     <keyword ref="motif-walkthrough-1.html">Getting Started</keyword>
 </section>
@@ -10076,9 +10073,6 @@
 </section>
 <section ref="popup-example.html" title="Popup Widgets">
     <keyword ref="popup-example.html">Popup Widgets</keyword>
-</section>
-<section ref="porting2.html" title="Porting to TQt 2.x">
-    <keyword ref="porting2.html">Porting to TQt 2.x</keyword>
 </section>
 <section ref="porting.html" title="Porting to TQt 3.x">
     <keyword ref="porting.html">Porting to TQt 3.x</keyword>
