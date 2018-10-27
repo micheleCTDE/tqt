@@ -169,7 +169,6 @@ The name of some debugging macro functions has been changed:
 
 \list
 \i \c ASSERT becomes \c Q_ASSERT
-\i \c CHECK_PTR becomes \c TQ_CHECK_PTR
 \endlist
 
 For the record, undocumented macro variables that are not part of the API
