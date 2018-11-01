@@ -71,11 +71,11 @@
 #define TQM_TEMPLATE_EXTERN_SQL Q_TEMPLATE_EXTERN
 #endif
 
-struct Param {
-    Param( const TQVariant& v = TQVariant(), TQSql::ParameterType t = TQSql::In ): value( v ), typ( t ) {}
+struct TQtParam {
+    TQtParam( const TQVariant& v = TQVariant(), TQSql::ParameterType t = TQSql::In ): value( v ), typ( t ) {}
     TQVariant value;
     TQSql::ParameterType typ;
-    Q_DUMMY_COMPARISON_OPERATOR(Param)
+    Q_DUMMY_COMPARISON_OPERATOR(TQtParam)
 };
 
 struct Holder {
@@ -114,7 +114,7 @@ public:
     int bindCount;
 
     TQMap<int, TQString> index;
-    typedef TQMap<TQString, Param> ValueMap;
+    typedef TQMap<TQString, TQtParam> ValueMap;
     ValueMap values;
 
     // convenience container for TQSqlQuery
