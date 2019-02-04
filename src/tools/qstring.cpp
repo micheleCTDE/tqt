@@ -1051,7 +1051,8 @@ TQStringData::TQStringData() : TQShared(),
 	issimpletext(TRUE),
 	maxl(0),
 	islatin1(FALSE),
-	security_unpaged(FALSE) {
+	security_unpaged(FALSE),
+	cString(0) {
 #if defined(QT_THREAD_SUPPORT) && defined(MAKE_TQSTRING_THREAD_SAFE)
 	mutex = new TQMutex(FALSE);
 #endif // QT_THREAD_SUPPORT && MAKE_TQSTRING_THREAD_SAFE
@@ -1065,7 +1066,8 @@ TQStringData::TQStringData(TQChar *u, uint l, uint m) : TQShared(),
 	issimpletext(FALSE),
 	maxl(m),
 	islatin1(FALSE),
-	security_unpaged(FALSE) {
+	security_unpaged(FALSE),
+	cString(0) {
 #if defined(QT_THREAD_SUPPORT) && defined(MAKE_TQSTRING_THREAD_SAFE)
 	mutex = new TQMutex(FALSE);
 #endif // QT_THREAD_SUPPORT && MAKE_TQSTRING_THREAD_SAFE
@@ -1083,6 +1085,9 @@ TQStringData::~TQStringData() {
 	if ( ascii ) {
 		delete[] ascii;
 	}
+	if (cString) {
+		delete cString;
+	}
 #if defined(QT_THREAD_SUPPORT) && defined(MAKE_TQSTRING_THREAD_SAFE)
 	if ( mutex ) {
 		delete mutex;
@@ -1095,6 +1100,10 @@ void TQStringData::setDirty() {
 	if ( ascii ) {
 		delete [] ascii;
 		ascii = 0;
+	}
+	if (cString) {
+		delete cString;
+		cString = 0;
 	}
 	issimpletext = FALSE;
 }
@@ -6026,6 +6035,10 @@ TQCString TQString::utf8() const
  	++ch;
     }
     rstr.truncate( cursor - (uchar*)rstr.data() );
+    if (!d->cString) {
+        d->cString = new TQCString;
+    }
+    *d->cString = rstr;
     return rstr;
 }
 
@@ -6227,23 +6240,28 @@ TQString TQString::fromLatin1( const char* chars, int len )
 
 TQCString TQString::local8Bit() const
 {
+    if (!d->cString) {
+        d->cString = new TQCString;
+    }
 #ifdef QT_NO_TEXTCODEC
-    return latin1();
+    *d->cString = TQCString(latin1());
+    return *d->cString;
 #else
 #ifdef Q_WS_X11
     TQTextCodec* codec = TQTextCodec::codecForLocale();
-    return codec
-	    ? codec->fromUnicode(*this)
-	    : TQCString(latin1());
+    *d->cString = codec ? codec->fromUnicode(*this) : TQCString(latin1());
+    return *d->cString;
 #endif
 #if defined( Q_WS_MACX )
     return utf8();
 #endif
 #if defined( Q_WS_MAC9 )
-    return TQCString(latin1()); //I'm evil..
+    *d->cString = TQCString(latin1()); //I'm evil..
+    return *d->cString;
 #endif
 #ifdef Q_WS_WIN
-    return isNull() ? TQCString("") : qt_winTQString2MB( *this );
+    *d->cString = isNull() ? TQCString("") : qt_winTQString2MB( *this );
+    return *d->cString;
 #endif
 #ifdef Q_WS_QWS
     return utf8(); // ### if there is any 8 bit format supported?
