@@ -388,6 +388,7 @@ struct Q_EXPORT TQStringData : public TQShared {
     bool security_unpaged : 1;
 
     TQMutex* mutex;
+    TQCString *cString;
 
 private:
 #if defined(TQ_DISABLE_COPY)
