@@ -637,7 +637,7 @@ void TQWidgetFactory::unpackVariant( const UibStrTable& strings, TQDataStream& i
 	break;
     case TQVariant::Bool:
 	in >> bit;
-	value = TQVariant( bit != 0, 0 );
+	value = TQVariant( bit != 0 );
 	break;
     case TQVariant::Double:
 	in >> value.asDouble();

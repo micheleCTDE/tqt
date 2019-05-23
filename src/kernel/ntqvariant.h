@@ -167,8 +167,7 @@ public:
     TQVariant( uint );
     TQVariant( TQ_LLONG );
     TQVariant( TQ_ULLONG );
-    // ### Problems on some compilers ?
-    TQVariant( bool, int );
+    TQVariant( bool );
     TQVariant( double );
     TQVariant( TQSizePolicy );
 

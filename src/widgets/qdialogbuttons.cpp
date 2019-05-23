@@ -185,12 +185,12 @@ TQDialogButtons::setDefaultButton(Button button)
     if(d->def != button) {
 #ifndef TQT_NO_PROPERTIES
 	if(d->buttons.contains(d->def))
-	    d->buttons[d->def]->setProperty("default", TQVariant(FALSE,0));
+	    d->buttons[d->def]->setProperty("default", TQVariant(false));
 #endif
 	d->def = button;
 #ifndef TQT_NO_PROPERTIES
 	if(d->buttons.contains(d->def))
-	    d->buttons[d->def]->setProperty("default", TQVariant(FALSE,0));
+	    d->buttons[d->def]->setProperty("default", TQVariant(false));
 #endif
     }
 }
@@ -413,7 +413,7 @@ TQDialogButtons::layoutButtons()
 		    if(b == d->def) {
 			w->setFocus();
 #ifndef TQT_NO_PROPERTIES
-			w->setProperty("default", TQVariant(TRUE,0));
+			w->setProperty("default", TQVariant(true));
 #endif
 		    }
 		    w->setEnabled(d->enabled & b);
