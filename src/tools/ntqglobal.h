@@ -1083,6 +1083,7 @@ Q_EXPORT const char *tqInstallPathPlugins();
 Q_EXPORT const char *tqInstallPathData();
 Q_EXPORT const char *tqInstallPathTranslations();
 Q_EXPORT const char *tqInstallPathSysconf();
+Q_EXPORT const char *tqInstallPathShare();
 
 #endif /* __cplusplus */
 
