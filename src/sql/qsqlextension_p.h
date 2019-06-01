@@ -102,7 +102,7 @@ public:
     virtual TQVariant parameterValue( int pos );
     TQVariant boundValue( const TQString& holder ) const;
     TQVariant boundValue( int pos ) const;
-    TQMap<TQString, TQVariant> boundValues() const;
+    TQStringVariantMap boundValues() const;
     void clear();
     void clearValues();
     void clearIndex();

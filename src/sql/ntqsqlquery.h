@@ -114,7 +114,7 @@ public:
     void		addBindValue( const TQVariant& val, TQSql::ParameterType type );
     TQVariant		boundValue( const TQString& placeholder ) const;
     TQVariant		boundValue( int pos ) const;
-    TQMap<TQString, TQVariant> boundValues() const;
+    TQStringVariantMap boundValues() const;
     TQString             executedQuery() const;
     
 protected:

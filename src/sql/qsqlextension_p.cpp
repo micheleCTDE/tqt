@@ -128,10 +128,10 @@ TQVariant TQSqlExtension::boundValue( int pos ) const
     return values[ index[ pos ] ].value;
 }
 
-TQMap<TQString, TQVariant> TQSqlExtension::boundValues() const
+TQStringVariantMap TQSqlExtension::boundValues() const
 {
     TQMap<TQString, TQSqlParam>::ConstIterator it;
-    TQMap<TQString, TQVariant> m;
+    TQStringVariantMap m;
     if ( bindm == BindByName ) {
 	for ( it = values.begin(); it != values.end(); ++it )
 	    m.insert( it.key(), it.data().value );

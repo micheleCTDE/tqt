@@ -1501,8 +1501,8 @@ void Resource::saveObjectProperties( TQObject *w, TQTextStream &ts, int indent )
     }
 
     if ( w->isWidgetType() && MetaDataBase::fakeProperties( w ) ) {
-	TQMap<TQString, TQVariant>* fakeProperties = MetaDataBase::fakeProperties( w );
-	for ( TQMap<TQString, TQVariant>::Iterator fake = fakeProperties->begin();
+	TQStringVariantMap* fakeProperties = MetaDataBase::fakeProperties( w );
+	for ( TQStringVariantMap::Iterator fake = fakeProperties->begin();
 	      fake != fakeProperties->end(); ++fake ) {
 	    if ( MetaDataBase::isPropertyChanged( w, fake.key() ) ) {
 		if ( w->inherits("CustomWidget") ) {
