@@ -27,11 +27,7 @@ static TQCString findLibrary()
     if( getenv( "QT_NO_KDE_INTEGRATION" ) == NULL
         || getenv( "QT_NO_KDE_INTEGRATION" )[ 0 ] == '0' )
         {
-#ifdef USE_LIB64_PATHES
-        return "/opt/kde3/lib64/kde3/plugins/integration/libqtkde";
-#else
-        return "/opt/kde3/lib/kde3/plugins/integration/libqtkde";
-#endif
+        return TQCString() + tqInstallPathPlugins() + "/integration/libqtkde";
         }
     return "";
     }
