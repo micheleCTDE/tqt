@@ -96,7 +96,7 @@
 #include "ntqwidgetstack.h"
 
 #ifdef Q_WS_X11
-#include "private/tqtkdeintegration_x11_p.h"
+#include "private/tqttdeintegration_x11_p.h"
 #endif
 
 #ifdef Q_WS_WIN
@@ -3494,8 +3494,8 @@ TQString TQFileDialog::getOpenFileName( const TQString & startWith,
 	*workingDirectory = ::toRootIfNotExists( TQDir::currentDirPath() );
 
 #if defined(Q_WS_X11)
-    if ( tqt_use_native_dialogs && TQKDEIntegration::enabled())
-	return TQKDEIntegration::getOpenFileNames( filter, workingDirectory, parent, name,
+    if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
+	return TQTDEIntegration::getOpenFileNames( filter, workingDirectory, parent, name,
 				    caption, selectedFilter, false ).first();
 #elif defined(Q_WS_WIN)
     if ( tqt_use_native_dialogs && tqApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle )
@@ -3619,8 +3619,8 @@ TQString TQFileDialog::getSaveFileName( const TQString & startWith,
 	*workingDirectory = ::toRootIfNotExists( TQDir::currentDirPath() );
 
 #if defined(Q_WS_X11)
-    if ( tqt_use_native_dialogs && TQKDEIntegration::enabled())
-	return TQKDEIntegration::getSaveFileName( initialSelection, filter, workingDirectory,
+    if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
+	return TQTDEIntegration::getSaveFileName( initialSelection, filter, workingDirectory,
 				   parent, name, caption, selectedFilter );
 #elif defined(Q_WS_WIN)
     if ( tqt_use_native_dialogs && tqApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle )
@@ -4520,8 +4520,8 @@ TQString TQFileDialog::getExistingDirectory( const TQString & dir,
 	    initialDir = dir;
     } else
 	initialDir = TQString::null;
-    if ( tqt_use_native_dialogs && TQKDEIntegration::enabled())
-        return TQKDEIntegration::getExistingDirectory( initialDir, parent, name, caption );
+    if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
+        return TQTDEIntegration::getExistingDirectory( initialDir, parent, name, caption );
 #elif defined(Q_WS_WIN)
     TQString initialDir;
     if ( !dir.isEmpty() ) {
@@ -5687,8 +5687,8 @@ TQStringList TQFileDialog::getOpenFileNames( const TQString & filter,
     }
 
 #if defined(Q_WS_X11)
-    if ( tqt_use_native_dialogs && TQKDEIntegration::enabled())
-	return TQKDEIntegration::getOpenFileNames( filter, workingDirectory, parent, name, caption, selectedFilter, true );
+    if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
+	return TQTDEIntegration::getOpenFileNames( filter, workingDirectory, parent, name, caption, selectedFilter, true );
 #elif defined(Q_WS_WIN)
     if ( tqt_use_native_dialogs && tqApp->style().styleHint( TQStyle::SH_GUIStyle ) == WindowsStyle )
 	return winGetOpenFileNames( filter, workingDirectory, parent, name, caption, selectedFilter );

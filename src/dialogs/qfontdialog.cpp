@@ -60,7 +60,7 @@
 #include <ntqvalidator.h>
 
 #ifdef Q_WS_X11
-#include "private/tqtkdeintegration_x11_p.h"
+#include "private/tqttdeintegration_x11_p.h"
 #endif
 
 /*!
@@ -397,8 +397,8 @@ TQFont TQFontDialog::getFont( bool *ok, const TQFont *def,
 			    TQWidget *parent, const char* name)
 {
 #if defined(Q_WS_X11)
-    if ( tqt_use_native_dialogs && TQKDEIntegration::enabled())
-        return TQKDEIntegration::getFont( ok, def, parent, name );
+    if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
+        return TQTDEIntegration::getFont( ok, def, parent, name );
 #endif
     TQFont result;
     if ( def )

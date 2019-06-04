@@ -64,7 +64,7 @@ TQColor macGetColor( const TQColor& initial, TQWidget *parent, const char *name 
 #endif
 
 #ifdef Q_WS_X11
-#include "private/tqtkdeintegration_x11_p.h"
+#include "private/tqttdeintegration_x11_p.h"
 #endif
 
 //////////// TQWellArray BEGIN
@@ -1486,8 +1486,8 @@ TQColor TQColorDialog::getColor( const TQColor& initial, TQWidget *parent,
 			       const char *name )
 {
 #if defined(Q_WS_X11)
-    if( TQKDEIntegration::enabled())
-        return TQKDEIntegration::getColor( initial, parent, name );
+    if( TQTDEIntegration::enabled())
+        return TQTDEIntegration::getColor( initial, parent, name );
 #elif defined(Q_WS_MAC)
     return macGetColor(initial, parent, name);
 #endif
@@ -1526,8 +1526,8 @@ TQRgb TQColorDialog::getRgba( TQRgb initial, bool *ok,
 			    TQWidget *parent, const char* name )
 {
 #if defined(Q_WS_MAC)
-    if( TQKDEIntegration::enabled()) {
-        TQColor color = TQKDEIntegration::getColor( TQColor( initial ), parent, name );
+    if( TQTDEIntegration::enabled()) {
+        TQColor color = TQTDEIntegration::getColor( TQColor( initial ), parent, name );
         if( ok )
             *ok = color.isValid();
         return color.rgba();
