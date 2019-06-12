@@ -74,7 +74,7 @@ TQString TQDir::homeDirPath()
 TQString TQDir::canonicalPath() const
 {
     TQString r;
-#if defined(__GLIBC__) && !defined(PATH_MAX)
+#if !defined(PATH_MAX)
     char *cur = ::get_current_dir_name();
     if ( cur ) {
         char *tmp = canonicalize_file_name( TQFile::encodeName( dPath ).data() );
@@ -103,7 +103,7 @@ TQString TQDir::canonicalPath() const
 		// FIXME
 	}
     }
-#endif  /* __GLIBC__ && !PATH_MAX */
+#endif  /* !PATH_MAX */
     return r;
 }
 
@@ -165,7 +165,7 @@ TQString TQDir::currentDirPath()
 
     struct stat st;
     if ( ::stat( ".", &st ) == 0 ) {
-#if defined(__GLIBC__)  && !defined(PATH_MAX)
+#if !defined(PATH_MAX)
         char *currentName = ::get_current_dir_name();
         if ( currentName ) {
             result = TQFile::decodeName(currentName);
@@ -175,7 +175,7 @@ TQString TQDir::currentDirPath()
 	char currentName[PATH_MAX+1];
 	if ( ::getcwd( currentName, PATH_MAX ) )
 	    result = TQFile::decodeName(currentName);
-#endif /* __GLIBC__ && !PATH_MAX */
+#endif /* !PATH_MAX */
 #if defined(QT_DEBUG)
 	if ( result.isNull() )
 	    tqWarning( "TQDir::currentDirPath: getcwd() failed" );
