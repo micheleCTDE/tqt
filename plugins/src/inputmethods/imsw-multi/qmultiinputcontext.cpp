@@ -61,8 +61,8 @@ TQMultiInputContext::TQMultiInputContext()
     keyDict.setAutoDelete( true );
     keyDict.clear();
 
-    if ( getenv( "QT_IM_MODULE" ) ) {
-        currentIMKey = getenv( "QT_IM_MODULE" );
+    if ( getenv( "TQT_IM_MODULE" ) ) {
+        currentIMKey = getenv( "TQT_IM_MODULE" );
     } else {
 #ifndef TQT_NO_IM_EXTENSIONS
 	TQSettings settings;

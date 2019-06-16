@@ -41,7 +41,7 @@ Configuration
 
   http://freedesktop.org/pipermail/immodule-qt/2004-August/000416.html
 
-- Added new environment variables QT_IM_SWITCHER and QT_IM_MODULE to
+- Added new environment variables TQT_IM_SWITCHER and TQT_IM_MODULE to
   set user's favorite input method as default. See README.immodule for
   examples.
 

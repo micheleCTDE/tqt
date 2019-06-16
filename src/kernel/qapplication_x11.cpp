@@ -1128,12 +1128,12 @@ bool TQApplication::x11_apply_settings()
     /*
 	The identifier name of an input method is acquired from the
 	configuration file as a default. If a environment variable
-	"QT_IM_SWITCHER" is not empty it will overwrite the
+	"TQT_IM_SWITCHER" is not empty it will overwrite the
 	configuration file. The "imsw-multi" becomes the default if the entry
 	is not configured.
      */
-    if ( getenv( "QT_IM_SWITCHER" ) )
-        defaultIM = getenv( "QT_IM_SWITCHER" );
+    if ( getenv( "TQT_IM_SWITCHER" ) )
+        defaultIM = getenv( "TQT_IM_SWITCHER" );
 #ifndef TQT_NO_IM_EXTENSIONS
     else
         defaultIM = settings.readEntry( "/qt/DefaultInputMethodSwitcher", "imsw-multi" );

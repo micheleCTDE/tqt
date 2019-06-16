@@ -70,8 +70,8 @@ TQInputContext *TQNoneInputContextPlugin::create( const TQString &key )
     if ( ! isIMSwitcher )
 	return 0;
 
-    if ( getenv( "QT_IM_MODULE" ) ) {
-        actuallySpecifiedKey = getenv( "QT_IM_MODULE" );
+    if ( getenv( "TQT_IM_MODULE" ) ) {
+        actuallySpecifiedKey = getenv( "TQT_IM_MODULE" );
     } else {
 	TQSettings settings;
         actuallySpecifiedKey = settings.readEntry( "/qt/DefaultInputMethod", "xim" );
