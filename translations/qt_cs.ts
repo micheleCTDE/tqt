@@ -1265,7 +1265,7 @@ na(new line)
       <translation>&amp;Ignorovat</translation>
     </message>
     <message>
-      <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;TQt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;TQt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br&gt;TQt is also available for embedded devices.&lt;/p&gt;&lt;p&gt;TQt is a Trolltech product. See &lt;tt&gt;http://www.trolltech.com/qt/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
+      <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;TQt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;TQt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br&gt;TQt is also available for embedded devices.&lt;/p&gt;&lt;p&gt;TQt is a Trolltech product. See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
       <translation>&lt;h3&gt;Informace o knihovně Qt&lt;/h3&gt;
 &lt;p&gt;Tento program používá knihovnu TQt verze %1.&lt;/p&gt;
 &lt;p&gt;TQt je multiplatformní C++  knihovna pro návrh grafických aplikací od 
@@ -1273,7 +1273,7 @@ firmy Trolltech. TQt umožňuje jednoduchou přenositelnost aplikací mezi
 Windows 95/98/NT/2000, Linuxem, Solarisem, Mac OS X, HP-UX a mnoha 
 dalšími verzemi Unixu s grafickým prostředím X11. 
 &lt;br&gt;Dostupná je také podpora pro mobilní zařízení.&lt;/p&gt;
-&lt;p&gt;Více informací naleznete na &lt;tt&gt;http://www.trolltech.com/qt/&lt;/tt&gt;.&lt;/p&gt;</translation>
+&lt;p&gt;Více informací naleznete na &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt;.&lt;/p&gt;</translation>
     </message>
   </context>
   <context>
