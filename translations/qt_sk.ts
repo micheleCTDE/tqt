@@ -1264,16 +1264,16 @@ na
       <translation>&amp;Ignorovať</translation>
     </message>
     <message>
-      <source>&lt;h3>About Qt&lt;/h3>&lt;p>This program uses Qt version %1.&lt;/p>&lt;p>Qt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p>&lt;p>Qt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br>Qt is also available for embedded devices.&lt;/p>&lt;p>Qt is a Trolltech product. See &lt;tt>http://www.trolltech.com/qt/&lt;/tt> for more information.&lt;/p></source>
+      <source>&lt;h3>About Qt&lt;/h3>&lt;p>This program uses TQt version %1.&lt;/p>&lt;p>TQt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p>&lt;p>TQt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br>TQt is also available for embedded devices.&lt;/p>&lt;p>TQt is a Trolltech product. See &lt;tt>https://trinitydesktop.org/docs/qt3/&lt;/tt> for more information.&lt;/p></source>
       <translation>&lt;h3>O Qt&lt;/h3>
-&lt;p>Tento program používa Qt verzie %1.&lt;/p>
+&lt;p>Tento program používa TQt verzie %1.&lt;/p>
 &lt;p>Qt je C++ knižnica pre multiplatformové GUI &amp;amp; vývoj 
 aplikácii.&lt;/p>
 &lt;p>Poskytuje portabilitu jednotného kódu na MS&amp;nbsp;Windows, 
 Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
-&lt;br>Qt je dostupné aj pre malé zariadenia.&lt;/p>
-&lt;p>Qt je produkt firmy TrollTech. Pre ďalšie informácie navštívte 
-&lt;tt>http://www.trolltech.com/qt/&lt;/tt>.&lt;/p></translation>
+&lt;br>TQt je dostupné aj pre malé zariadenia.&lt;/p>
+&lt;p>TQt je produkt firmy TrollTech. Pre ďalšie informácie navštívte 
+&lt;tt>https://trinitydesktop.org/docs/qt3/&lt;/tt>.&lt;/p></translation>
     </message>
   </context>
   <context>
