@@ -1725,7 +1725,7 @@ nach
     </message>
     <message>
         <source>Defaults</source>
-        <translation>Defaults</translation>
+        <translation>Voreinstellungen</translation>
     </message>
     <message>
         <source>Cancel</source>
