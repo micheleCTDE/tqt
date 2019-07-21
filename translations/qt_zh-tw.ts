@@ -290,12 +290,12 @@
         <translation>QT_LAYOUT_DIRECTION</translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
-        <translation>執行檔 &apos;%1&apos; 需要 Qt %2，但找到 Qt %3。</translation>
+        <source>Executable &apos;%1&apos; requires TQt %2, found TQt %3.</source>
+        <translation>執行檔 &apos;%1&apos; 需要 TQt %2，但找到 TQt %3。</translation>
     </message>
     <message>
-        <source>Incompatible Qt Library Error</source>
-        <translation>不相容的 Qt 程式庫錯誤</translation>
+        <source>Incompatible TQt Library Error</source>
+        <translation>不相容的 TQt 程式庫錯誤</translation>
     </message>
 </context>
 <context>

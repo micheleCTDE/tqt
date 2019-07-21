@@ -342,11 +342,11 @@
         <translation>LTR</translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
-        <translation>Программный модуль &apos;%1&apos; требует Qt %2, найдена версия Qt %3.</translation>
+        <source>Executable &apos;%1&apos; requires TQt %2, found TQt %3.</source>
+        <translation>Программный модуль &apos;%1&apos; требует TQt %2, найдена версия TQt %3.</translation>
     </message>
     <message>
-        <source>Incompatible Qt Library Error</source>
+        <source>Incompatible TQt Library Error</source>
         <translation>Ошибка совместимости библиотеки Qt</translation>
     </message>
 </context>

@@ -290,11 +290,11 @@
         <translation>QT_LAYOUT_DIRECTION</translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
-        <translation>実行可能ファイル「%1」には Qt %2 が必要です。Qt %3 が見つかりました。</translation>
+        <source>Executable &apos;%1&apos; requires TQt %2, found TQt %3.</source>
+        <translation>実行可能ファイル「%1」には TQt %2 が必要です。Qt %3 が見つかりました。</translation>
     </message>
     <message>
-        <source>Incompatible Qt Library Error</source>
+        <source>Incompatible TQt Library Error</source>
         <translation>互換性のないQtライブラリエラー</translation>
     </message>
 </context>

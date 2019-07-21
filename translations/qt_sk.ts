@@ -291,11 +291,11 @@
       <translation>LTR</translation>
     </message>
     <message>
-      <source>Executable '%1' requires Qt %2, found Qt %3.</source>
-      <translation>Program '%1' vyžaduje Qt %2, nájdené Qt %3.</translation>
+      <source>Executable '%1' requires TQt %2, found TQt %3.</source>
+      <translation>Program '%1' vyžaduje TQt %2, nájdené TQt %3.</translation>
     </message>
     <message>
-      <source>Incompatible Qt Library Error</source>
+      <source>Incompatible TQt Library Error</source>
       <translation>Nekompatibilná knižnica Qt</translation>
     </message>
   </context>
@@ -1267,7 +1267,7 @@ na
       <source>&lt;h3>About Qt&lt;/h3>&lt;p>This program uses TQt version %1.&lt;/p>&lt;p>TQt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p>&lt;p>TQt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br>TQt is also available for embedded devices.&lt;/p>&lt;p>TQt is a Trolltech product. See &lt;tt>https://trinitydesktop.org/docs/qt3/&lt;/tt> for more information.&lt;/p></source>
       <translation>&lt;h3>O Qt&lt;/h3>
 &lt;p>Tento program používa TQt verzie %1.&lt;/p>
-&lt;p>Qt je C++ knižnica pre multiplatformové GUI &amp;amp; vývoj 
+&lt;p>TQt je C++ knižnica pre multiplatformové GUI &amp;amp; vývoj 
 aplikácii.&lt;/p>
 &lt;p>Poskytuje portabilitu jednotného kódu na MS&amp;nbsp;Windows, 
 Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.

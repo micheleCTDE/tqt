@@ -292,11 +292,11 @@
       <translation>LTR</translation>
     </message>
     <message>
-      <source>Executable '%1' requires Qt %2, found Qt %3.</source>
-      <translation>Den kjørbare filen '%1' krever Qt %2, Qt %3 ble funnet.</translation>
+      <source>Executable '%1' requires TQt %2, found TQt %3.</source>
+      <translation>Den kjørbare filen '%1' krever TQt %2, TQt %3 ble funnet.</translation>
     </message>
     <message>
-      <source>Incompatible Qt Library Error</source>
+      <source>Incompatible TQt Library Error</source>
       <translation>Inkompatibelt Qt-bibliotek</translation>
     </message>
   </context>

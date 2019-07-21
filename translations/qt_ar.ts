@@ -290,12 +290,12 @@
         <translation>RTL</translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
-        <translation>البرنامج &apos;%1&apos; يتطلّب Qt %2، تمّ إيجاد Qt %3.</translation>
+        <source>Executable &apos;%1&apos; requires TQt %2, found TQt %3.</source>
+        <translation>البرنامج &apos;%1&apos; يتطلّب TQt %2، تمّ إيجاد TQt %3.</translation>
     </message>
     <message>
-        <source>Incompatible Qt Library Error</source>
-        <translation>خطأ: مكتبة Qt غير موافقة</translation>
+        <source>Incompatible TQt Library Error</source>
+        <translation>خطأ: مكتبة TQt غير موافقة</translation>
     </message>
 </context>
 <context>

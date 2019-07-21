@@ -290,11 +290,11 @@
         <translation>QT_LAYOUT_DIRECTION</translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
-        <translation>O executável &apos;%1&apos; requer Qt %2, mas Qt %3 foi encontrado.</translation>
+        <source>Executable &apos;%1&apos; requires TQt %2, found TQt %3.</source>
+        <translation>O executável &apos;%1&apos; requer TQt %2, mas TQt %3 foi encontrado.</translation>
     </message>
     <message>
-        <source>Incompatible Qt Library Error</source>
+        <source>Incompatible TQt Library Error</source>
         <translation>Erro de Incompatibilidade de Biblioteca do Qt</translation>
     </message>
 </context>

@@ -290,12 +290,12 @@
         <translation>DIREZIONE_LAYOUT_QT</translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
-        <translation>Il file eseguibile &apos;%1&apos; richiede Qt %2, trovato Qt %3.</translation>
+        <source>Executable &apos;%1&apos; requires TQt %2, found TQt %3.</source>
+        <translation>Il file eseguibile &apos;%1&apos; richiede TQt %2, trovato TQt %3.</translation>
     </message>
     <message>
-        <source>Incompatible Qt Library Error</source>
-        <translation>Errore Libreria Qt incompatibile</translation>
+        <source>Incompatible TQt Library Error</source>
+        <translation>Errore Libreria TQt incompatibile</translation>
     </message>
 </context>
 <context>

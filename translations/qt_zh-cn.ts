@@ -290,12 +290,12 @@
         <translation></translation>
     </message>
     <message>
-        <source>Executable &apos;%1&apos; requires Qt %2, found Qt %3.</source>
-        <translation>可执行文件"%1"需要 Qt %2 建立 Qt %3。</translation>
+        <source>Executable &apos;%1&apos; requires TQt %2, found TQt %3.</source>
+        <translation>可执行文件"%1"需要 TQt %2 建立 TQt %3。</translation>
     </message>
     <message>
-        <source>Incompatible Qt Library Error</source>
-        <translation>不兼容的 Qt 库错误</translation>
+        <source>Incompatible TQt Library Error</source>
+        <translation>不兼容的 TQt 库错误</translation>
     </message>
 </context>
 <context>
