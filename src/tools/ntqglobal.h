@@ -753,6 +753,7 @@ typedef TQ_UINT64		TQ_ULLONG;	// unsigned long long
 // Data stream functions is provided by many classes (defined in ntqdatastream.h)
 //
 
+class TQCString;
 class TQDataStream;
 class TQString;
 
@@ -976,6 +977,7 @@ Q_EXPORT int qWinVersion();
 
 
 Q_EXPORT void tqDebug( const TQString& );     // print debug message
+Q_EXPORT void tqDebug( const TQCString& );    // print debug message
 Q_EXPORT void tqDebug( const char *, ... )    // print debug message
 #if defined(Q_CC_GNU) && !defined(__INSURE__)
     __attribute__ ((format (printf, 1, 2)))
@@ -983,13 +985,15 @@ Q_EXPORT void tqDebug( const char *, ... )    // print debug message
 ;
 
 Q_EXPORT void tqWarning( const TQString& );   // print warning message
+Q_EXPORT void tqWarning( const TQCString& );  // print warning message
 Q_EXPORT void tqWarning( const char *, ... )  // print warning message
 #if defined(Q_CC_GNU) && !defined(__INSURE__)
     __attribute__ ((format (printf, 1, 2)))
 #endif
 ;
 
-Q_EXPORT void tqFatal( const TQString& );	    // print fatal message and exit
+Q_EXPORT void tqFatal( const TQString& );     // print fatal message and exit
+Q_EXPORT void tqFatal( const TQCString& );    // print fatal message and exit
 Q_EXPORT void tqFatal( const char *, ... )    // print fatal message and exit
 #if defined(Q_CC_GNU)
     __attribute__ ((format (printf, 1, 2)))

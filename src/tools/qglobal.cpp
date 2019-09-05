@@ -582,6 +582,11 @@ void warning( const char *msg, ... )
     handle_buffer(buf, TQtDebugMsg);
 }
 
+void tqDebug( const TQCString &s )
+{
+    tqDebug(s.data());
+}
+
 void tqWarning( const TQString &msg )
 {
     char buf[QT_BUFFER_LENGTH];
@@ -610,6 +615,11 @@ void tqWarning( const char *msg, ... )
 #endif
     va_end( ap );
     handle_buffer(buf, TQtWarningMsg);
+}
+
+void tqWarning( const TQCString &s )
+{
+    tqWarning(s.data());
 }
 
 void tqFatal( const TQString &msg )
@@ -675,6 +685,11 @@ void fatal( const char *msg, ... )
 #endif
     va_end( ap );
     handle_buffer(buf, TQtFatalMsg);
+}
+
+void tqFatal( const TQCString &s )
+{
+    tqWarning(s.data());
 }
 
 /*!
