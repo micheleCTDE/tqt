@@ -1,4 +1,6 @@
-<!DOCTYPE TS><TS>
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS language="pt-br">
 <context>
     <name>QAccel</name>
     <message>
@@ -175,7 +177,7 @@
     </message>
     <message>
         <source>Media Stop</source>
-        <translation>Interromper Mídia </translation>
+        <translation>Interromper Mídia</translation>
     </message>
     <message>
         <source>Media Previous</source>
@@ -2000,5 +2002,3 @@ para
     </message>
 </context>
 </TS>
-
-
