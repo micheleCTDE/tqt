@@ -147,8 +147,10 @@ static TQVariant::Type qDecodePSQLType( int t )
     case FLOAT8OID      :
 	type = TQVariant::Double;
 	break;
+#ifdef ABSTIMEOID // PostgreSQL << 12.x
     case ABSTIMEOID     :
     case RELTIMEOID     :
+#endif
     case DATEOID	:
 	type = TQVariant::Date;
 	break;
