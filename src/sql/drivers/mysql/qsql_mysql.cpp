@@ -517,7 +517,7 @@ bool TQMYSQLDriver::open( const TQString& db,
 	    return FALSE;
     }
 
-    my_bool reconnect = 0;
+    bool reconnect = 0;
     for ( it = opts.begin(); it != opts.end(); ++it ) {
 	TQString opt( (*it).upper() );
 	if ( opt == "CLIENT_COMPRESS" )
