@@ -55,6 +55,7 @@
 #include <stdlib.h>
 #include <limits.h>
 #include <errno.h>
+#include <sys/param.h>
 
 
 void TQDir::slashify( TQString& )
