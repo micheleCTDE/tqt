@@ -794,7 +794,7 @@ void TQWidget::destroy( bool destroyWindow, bool destroySubWindows )
 	clearWState( WState_Created );
 	if ( children() ) {
 	    TQObjectListIt it(*children());
-	    register TQObject *obj;
+	    TQObject *obj;
 	    while ( (obj=it.current()) ) {	// destroy all widget children
 		++it;
 		if ( obj->isWidgetType() )
@@ -2476,7 +2476,7 @@ void TQWidget::scroll( int dx, int dy, const TQRect& r )
     if ( !valid_rect && children() ) {	// scroll children
 	TQPoint pd( dx, dy );
 	TQObjectListIt it(*children());
-	register TQObject *object;
+	TQObject *object;
 	while ( it ) {				// move all children
 	    object = it.current();
 	    if ( object->isWidgetType() ) {

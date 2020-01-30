@@ -1044,7 +1044,7 @@ void TQWidget::destroyMapper()
     TQWidgetIntDictIt it( *((TQWidgetIntDict*)mapper) );
     TQWidgetMapper * myMapper = mapper;
     mapper = 0;
-    register TQWidget *w;
+    TQWidget *w;
     while ( (w=it.current()) ) {		// remove parents widgets
 	++it;
 	if ( !w->parentObj )			// widget is a parent
@@ -4172,7 +4172,7 @@ void TQWidget::showChildren( bool spontaneous )
 {
      if ( children() ) {
 	TQObjectListIt it(*children());
-	register TQObject *object;
+	TQObject *object;
 	TQWidget *widget;
 	while ( it ) {
 	    object = it.current();
@@ -4197,7 +4197,7 @@ void TQWidget::hideChildren( bool spontaneous )
 {
      if ( children() ) {
 	TQObjectListIt it(*children());
-	register TQObject *object;
+	TQObject *object;
 	TQWidget *widget;
 	while ( it ) {
 	    object = it.current();

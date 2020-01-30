@@ -2897,7 +2897,7 @@ void TQApplication::setOverrideCursor( const TQCursor &cursor, bool replace )
     cursorStack->append( app_cursor );
 
     TQWidgetIntDictIt it( *((TQWidgetIntDict*)TQWidget::mapper) );
-    register TQWidget *w;
+    TQWidget *w;
     while ( (w=it.current()) ) {		// for all widgets that have
 	if ( w->testWState( WState_OwnCursor ) )
 	    tqt_x11_enforce_cursor( w );
@@ -2925,7 +2925,7 @@ void TQApplication::restoreOverrideCursor()
     app_cursor = cursorStack->last();
     if ( TQWidget::mapper != 0 && !closingDown() ) {
 	TQWidgetIntDictIt it( *((TQWidgetIntDict*)TQWidget::mapper) );
-	register TQWidget *w;
+	TQWidget *w;
 	while ( (w=it.current()) ) {		// set back to original cursors
 	    if ( w->testWState( WState_OwnCursor ) )
 		tqt_x11_enforce_cursor( w );
@@ -2989,7 +2989,7 @@ void TQApplication::setGlobalMouseTracking( bool enable )
     }
     if ( tellAllWidgets ) {
 	TQWidgetIntDictIt it( *((TQWidgetIntDict*)TQWidget::mapper) );
-	register TQWidget *w;
+	TQWidget *w;
 	while ( (w=it.current()) ) {
 	    if ( app_tracking > 0 ) {		// switch on
 		if ( !w->testWState(WState_MouseTracking) ) {

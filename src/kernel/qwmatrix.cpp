@@ -724,8 +724,8 @@ TQRegion TQWMatrix::operator * (const TQRegion &r ) const
 	return r;
     TQMemArray<TQRect> rects = r.rects();
     TQRegion result;
-    register TQRect *rect = rects.data();
-    register int i = rects.size();
+    TQRect *rect = rects.data();
+    int i = rects.size();
     if ( _m12 == 0.0F && _m21 == 0.0F && _m11 > 1.0F && _m22 > 1.0F ) {
 	// simple case, no rotation
 	while ( i ) {

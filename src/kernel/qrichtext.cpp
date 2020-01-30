@@ -4093,7 +4093,7 @@ TQTextParagraph::~TQTextParagraph()
 {
     delete str;
     if ( hasdoc ) {
-	register TQTextDocument *doc = document();
+	TQTextDocument *doc = document();
 	if ( this == doc->minwParag ) {
 	    doc->minwParag = 0;
 	    doc->minw = 0;
