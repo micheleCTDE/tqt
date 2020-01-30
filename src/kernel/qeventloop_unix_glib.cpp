@@ -239,7 +239,7 @@ static void repairTimer( const timeval &time )				// repair broken timer
 	tqt_timerListMutex->lock();
 #endif
 	timeval diff = watchtime - time;
-	register TimerInfo *t = timerList->first();
+	TimerInfo *t = timerList->first();
 	while ( t ) {							// repair all timers
 		t->timeout = t->timeout - diff;
 		t = timerList->next();
@@ -374,7 +374,7 @@ bool qKillTimer( int id )
 #if defined(TQT_THREAD_SUPPORT)
 	if (tqt_timerListMutex) tqt_timerListMutex->lock();
 #endif
-	register TimerInfo *t;
+	TimerInfo *t;
 	if ( (!timerList) || (id <= 0) || (id > (int)timerBitVec->size()) || (!timerBitVec->testBit( id-1 )) ) {
 #if defined(TQT_THREAD_SUPPORT)
 		if (tqt_timerListMutex) tqt_timerListMutex->unlock();
@@ -407,7 +407,7 @@ bool qKillTimer( TQObject *obj )
 #if defined(TQT_THREAD_SUPPORT)
 	if (tqt_timerListMutex) tqt_timerListMutex->lock();
 #endif
-	register TimerInfo *t;
+	TimerInfo *t;
 	if ( !timerList ) {						// not initialized
 #if defined(TQT_THREAD_SUPPORT)
 		if (tqt_timerListMutex) tqt_timerListMutex->unlock();
@@ -645,7 +645,7 @@ int TQEventLoop::activateTimers()
 	timeval currentTime;
 	int n_act = 0, maxCount = timerList->count();
 	TimerInfo *begin = 0;
-	register TimerInfo *t;
+	TimerInfo *t;
 	
 	for ( ;; ) {
 		if ( ! maxCount-- ) {

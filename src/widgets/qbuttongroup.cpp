@@ -371,7 +371,7 @@ void TQButtonGroup::buttonPressed()
     // introduce a TQButtonListIt if calling anything
     int id = -1;
     TQButton *bt = (TQButton *)sender();		// object that sent the signal
-    for ( register TQButtonItem *i=buttons->first(); i; i=buttons->next() )
+    for ( TQButtonItem *i=buttons->first(); i; i=buttons->next() )
 	if ( bt == i->button ) {		// button was clicked
 	    id = i->id;
 	    break;
@@ -391,7 +391,7 @@ void TQButtonGroup::buttonReleased()
     // introduce a TQButtonListIt if calling anything
     int id = -1;
     TQButton *bt = (TQButton *)sender();		// object that sent the signal
-    for ( register TQButtonItem *i=buttons->first(); i; i=buttons->next() )
+    for ( TQButtonItem *i=buttons->first(); i; i=buttons->next() )
 	if ( bt == i->button ) {		// button was clicked
 	    id = i->id;
 	    break;
@@ -414,7 +414,7 @@ void TQButtonGroup::buttonClicked()
 #if defined(QT_CHECK_NULL)
     Q_ASSERT( bt );
 #endif
-    for ( register TQButtonItem *i=buttons->first(); i; i=buttons->next() ) {
+    for ( TQButtonItem *i=buttons->first(); i; i=buttons->next() ) {
 	if ( bt == i->button ) {			// button was clicked
 	    id = i->id;
 	    break;

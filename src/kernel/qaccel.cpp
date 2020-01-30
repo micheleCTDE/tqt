@@ -549,7 +549,7 @@ TQAccelPrivate::~TQAccelPrivate()
 
 static TQAccelItem *find_id( TQAccelList &list, int id )
 {
-    register TQAccelItem *item = list.first();
+    TQAccelItem *item = list.first();
     while ( item && item->id != id )
 	item = list.next();
     return item;
@@ -557,7 +557,7 @@ static TQAccelItem *find_id( TQAccelList &list, int id )
 
 static TQAccelItem *find_key( TQAccelList &list, const TQKeySequence &key )
 {
-    register TQAccelItem *item = list.first();
+    TQAccelItem *item = list.first();
     while ( item && !( item->key == key ) )
 	item = list.next();
     return item;

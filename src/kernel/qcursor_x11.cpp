@@ -502,7 +502,7 @@ void TQCursor::update() const
 {
     if ( !initialized )
 	initialize();
-    register TQCursorData *d = data;		// cheat const!
+    TQCursorData *d = data;		// cheat const!
     if ( d->hcurs )				// already loaded
 	return;
 
