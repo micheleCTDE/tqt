@@ -5708,7 +5708,7 @@ void generateClass()		      // generate C++ source code for a class
 {
     const char *hdr1 = "/****************************************************************************\n"
 		 "** %s meta object code from reading C++ file '%s'\n**\n";
-    const char *hdr2 = "** Created: %s\n";
+    const char *hdr2 = "** Created by: The TQt Meta Object Compiler version %d (TQt %s)\n";
     const char *hdr3 = "** WARNING! All changes made in this file will be lost!\n";
     const char *hdr4 = "*****************************************************************************/\n\n";
     int   i;
@@ -5738,8 +5738,6 @@ void generateClass()		      // generate C++ source code for a class
     g->gen_count++;
 
     if ( g->gen_count == 1 ) {			// first class to be generated
-	TQDateTime dt = TQDateTime::currentDateTime();
-	TQCString dstr = dt.toString().ascii();
 	TQCString fn = g->fileName;
 	i = g->fileName.length()-1;
 	while ( i>0 && g->fileName[i-1] != '/' && g->fileName[i-1] != '\\' )
@@ -5747,7 +5745,7 @@ void generateClass()		      // generate C++ source code for a class
 	if ( i >= 0 )
 	    fn = &g->fileName[i];
 	fprintf( out, hdr1, (const char*)qualifiedClassName(),(const char*)fn);
-	fprintf( out, hdr2, (const char*)dstr );
+	fprintf( out, hdr2, formatRevision, TQT_VERSION_STR );
 	fprintf( out, "%s", hdr3 );
 	fprintf( out, "%s", hdr4 );
 
