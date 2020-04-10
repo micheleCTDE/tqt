@@ -9,10 +9,10 @@ REQUIRES	= full-config
 HEADERS		= mywidget.h
 SOURCES		= main.cpp \
 		  mywidget.cpp
-TRANSLATIONS	= mywidget_cs.ts \
+TRANSLATIONS	= mywidget.ts \
+		  mywidget_cs.ts \
 		  mywidget_de.ts \
 		  mywidget_el.ts \
-		  mywidget_en.ts \
 		  mywidget_eo.ts \
 		  mywidget_fr.ts \
 		  mywidget_it.ts \
