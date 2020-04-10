@@ -99,7 +99,7 @@ int main( int argc, char** argv )
     TQApplication app( argc, argv );
 
     const char* qm[]=
-	{ "ar", "cs", "de", "el", "en", "eo", "fr", "it", "jp", "ko", "no", "ru", "zh", 0 };
+	{ "ar", "cs", "de", "el", "en", "eo", "fr", "it", "jp", "ko", "no", "ru", "sk", "zh", 0 };
 
 #if defined(Q_OS_UNIX)
     srand( getpid() << 2 );
