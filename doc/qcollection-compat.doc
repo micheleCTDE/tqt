@@ -65,13 +65,3 @@
 
   The QQueue class has been renamed <b> \l QPtrQueue </b> in TQt 3.0.
 */
-
-/*! \page ntqstack.html
-
-  \title QStack Class Reference (obsolete)
-
-  \code
-#include <ntqstack.h>\endcode
-
-  The QStack class has been renamed <b> \l QPtrStack </b> in TQt 3.0.
-*/

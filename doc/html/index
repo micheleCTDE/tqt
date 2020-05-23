@@ -6103,7 +6103,6 @@
 "QSqlResult::~QSqlResult" ntqsqlresult.html#~QSqlResult
 "QSqlSelectCursor" ntqsqlselectcursor.html
 "QSqlSelectCursor::~QSqlSelectCursor" ntqsqlselectcursor.html#~QSqlSelectCursor
-"QStack Class Reference (obsolete)" ntqstack.html
 "QStatusBar" ntqstatusbar.html
 "QStatusBar::addWidget" ntqstatusbar.html#addWidget
 "QStatusBar::clear" ntqstatusbar.html#clear
