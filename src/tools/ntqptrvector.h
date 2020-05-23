@@ -115,4 +115,4 @@ template<class type> inline void TQPtrVector<type>::deleteItem( TQPtrCollection:
 
 #define Q_DEFINED_QPTRVECTOR
 #include "ntqwinexport.h"
-#endif // TQVECTOR_H
+#endif // TQPTRVECTOR_H
