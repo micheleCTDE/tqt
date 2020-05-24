@@ -3707,7 +3707,6 @@
 "QListBoxText::paint" qlistboxtext.html#paint
 "QListBoxText::width" qlistboxtext.html#width
 "QListBoxText::~QListBoxText" qlistboxtext.html#~QListBoxText
-"QListIterator Class Reference (obsolete)" qlistiterator.html
 "QListView" ntqlistview.html
 "QListView::RenameAction" ntqlistview.html#RenameAction
 "QListView::ResizeMode" ntqlistview.html#ResizeMode
