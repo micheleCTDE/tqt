@@ -1,4 +1,4 @@
-.TH lrelease 1 "18 October 2001" "Trolltech AS" \" -*- nroff -*-
+.TH tqlupdate 1 "18 October 2001" "Trolltech AS" \" -*- nroff -*-
 .\"
 .\" Copyright (C) 2001-2007 Trolltech ASA.  All rights reserved.
 .\"
@@ -28,42 +28,46 @@
 .\" herein.
 .\"
 .SH NAME
-lrelease \- generate Qt message files from Qt Linguist translation files
+tqlupdate \- update TQt Linguist translation files
 .SH SYNOPSIS
-.B lrelease
+.B tqlupdate
 .RI "[ " options " ] " project-file
 .br
-.B lrelease
-.RI "[ " options " ] " ts-files " [ -qm " qm-file " ]"
+.B tqlupdate
+.RI "[ " options " ] " source-files " -ts " ts-files
 .SH DESCRIPTION
 This page documents the
-.B Qt Linguist Release
+.B Qt Linguist Update
 tool for the Qt GUI toolkit.
-.B Lrelease
-reads a qmake/tmake project file (.pro file) and converts the
-translation files (.ts files) specified in it into Qt message files
-(.qm files) used by the application to translate.
+.B Lupdate
+reads a tqmake/tmake project file (.pro file), finds the translatable
+strings in the specified source, header and interface files, and
+updates the translation files (.ts files) specified in it. The
+translation files are given to the translator who uses
+.B Qt Linguist
+to read the files and insert the translations.
 .PP
-The .qm file format is a compact binary format that provides
-extremely fast lookups for translations and that is used by Qt.
+The .ts file format is a simple human-readable XML format that can be
+used with version control systems if required.
+.PP
 .SH OPTIONS
 .TP
 .I "-help"
 Display the usage and exit.
 .TP
-.I "-nocompress"
-Do not compress the .qm files.
+.I "-noobsolete"
+Drop all obsolete strings.
 .TP
 .I "-verbose"
 Explain what is being done.
 .TP
 .I "-version"
 Display the version of
-.B lrelease
+.B tqlupdate
 and exit.
 .SH USAGE
 Here is an example .pro file that can be given to
-.B lrelease:
+.B tqlupdate:
 .PP
 .in +4
 .nf
@@ -81,21 +85,23 @@ TRANSLATIONS    = gnomovision_dk.ts \\
 .in -4
 .PP
 When running
-.B lrelease
-on this project file, the Qt message files gnomovision_dk.qm,
-gnomovision_fi.qm, gnomovision_no.qm and gnomovision_se.qm will be
-generated from gnomovision_dk.ts, gnomovision_fi.ts,
-gnomovision_no.ts and gnomovision_se.ts, respectively.
+.B tqlupdate
+on this project file, the translatable strings in all the files
+listed in the HEADERS, SOURCES and FORMS entries will be put in
+the translation files listed in the TRANSLATIONS entry. Previous
+translations will be reused as far as possible, and translated
+strings that have vanished from the source files are marked obsolete.
 .PP
-.B Lrelease
-can also be invoked with a list of .ts files to convert:
+.B Lupdate
+can also be invoked with a list of C++ source files, .ui files
+and .ts files:
 .PP
 .in +4
 .nf
-lrelease gnomovision_*.ts
+tqlupdate *.cpp *.h *.ui -ts gnomovision_dk.ts
 .fi
 .in -4
 .SH "SEE ALSO"
-.BR lupdate (1)
+.BR tqlrelease (1)
 and
 .BR http://doc.trolltech.com/i18n.html
