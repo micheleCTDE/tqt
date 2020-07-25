@@ -1465,7 +1465,7 @@ UnixMakefileGenerator::writeLibtoolFile()
 	t << var("TARGET");
     } else {
     	if (project->isEmpty("QMAKE_HPUX_SHLIB"))
-	    t << var("TARGET_x.y.z") << " ";
+	    t << var("TARGET_x.y.z") << " " << var("TARGET_x.y") << " ";
     	t << var("TARGET_x") << " " << var("TARGET_");
     }
     t << "'\n\n";
