@@ -352,11 +352,9 @@ UnixMakefileGenerator::init()
 			    comp_flags += " -version-info " + TQString::number(10*maj + min) +
 					  ":" + TQString::number(pat) + ":0";
 			    if(libtoolify[i] != "QMAKE_AR_CMD") {
-				TQString rpath = Option::output_dir;
-				if(!project->isEmpty("DESTDIR")) {
-				    rpath = project->first("DESTDIR");
-				    if(TQDir::isRelativePath(rpath))
-					rpath.prepend(Option::output_dir + Option::dir_sep);
+				TQString rpath = project->first("target.path");
+				if(rpath.right(1) != Option::dir_sep) {
+				    rpath += Option::dir_sep;
 				}
 				comp_flags += " -rpath " + Option::fixPathToTargetOS(rpath, FALSE);
 			    }
