@@ -584,7 +584,7 @@ void warning( const char *msg, ... )
 
 void tqDebug( const TQCString &s )
 {
-    tqDebug(s.data());
+    tqDebug("%s", s.data());
 }
 
 void tqWarning( const TQString &msg )
@@ -619,7 +619,7 @@ void tqWarning( const char *msg, ... )
 
 void tqWarning( const TQCString &s )
 {
-    tqWarning(s.data());
+    tqWarning("%s", s.data());
 }
 
 void tqFatal( const TQString &msg )
@@ -689,7 +689,7 @@ void fatal( const char *msg, ... )
 
 void tqFatal( const TQCString &s )
 {
-    tqWarning(s.data());
+    tqWarning("%s", s.data());
 }
 
 /*!
