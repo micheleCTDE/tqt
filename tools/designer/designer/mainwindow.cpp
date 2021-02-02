@@ -876,7 +876,7 @@ void MainWindow::helpRegister()
     TQProcess process( command + " www.trolltech.com/products/download/eval/evaluation.html" );
     if ( !process.start() )
 	TQMessageBox::information( this, "Register TQt", "Launching your web browser failed.\n"
-	"To TQt, point your browser to www.trolltech.com/products/download/eval/evaluation.html" );
+	"To register TQt, point your browser to www.trolltech.com/products/download/eval/evaluation.html" );
 #endif
 }
 
