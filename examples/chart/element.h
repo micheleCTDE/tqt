@@ -57,7 +57,7 @@ public:
     void setProX( int index, double value );
     void setProY( int index, double value );
 
-#ifdef Q_FULL_TEMPLATE_INSTANTIATION
+#ifdef TQ_FULL_TEMPLATE_INSTANTIATION
     // xlC 3.x workaround
     Q_DUMMY_COMPARISON_OPERATOR(Element)
     bool operator!=( const Element& e) const {

@@ -74,7 +74,7 @@ class SourceFile;
 class FormFile;
 class TQAssistantClient;
 
-#if defined(Q_FULL_TEMPLATE_INSTANTIATION)
+#if defined(TQ_FULL_TEMPLATE_INSTANTIATION)
 #include <ntqtoolbar.h>
 #else
 class TQToolBar;

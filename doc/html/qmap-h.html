@@ -764,7 +764,7 @@ public:
     void remove( iterator it ) { detach(); sh-&gt;remove( it ); }
     void remove( const Key&amp; k );
 
-#if defined(Q_FULL_TEMPLATE_INSTANTIATION)
+#if defined(TQ_FULL_TEMPLATE_INSTANTIATION)
     bool operator==( const TQMap&lt;Key,T&gt;&amp; ) const { return FALSE; }
 #ifndef QT_NO_STL
     bool operator==( const std::map&lt;Key,T&gt;&amp; ) const { return FALSE; }
