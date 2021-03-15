@@ -39,6 +39,10 @@
 **
 **********************************************************************/
 
+#ifdef HAVE_CONFIG_H
+#include "config.h"
+#endif
+
 #include "ntqstring.h"
 #include "ntqregexp.h"
 #include "ntqdatastream.h"
@@ -52,7 +56,10 @@
 #include <stdlib.h>
 #include <ctype.h>
 #include <limits.h>
-#ifndef TQT_NO_COMPRESS
+
+#ifdef HAVE_ZLIB_H
+#include <zlib.h>
+#else
 #include "../3rdparty/zlib/zlib.h"
 #endif
 

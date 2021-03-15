@@ -52,6 +52,10 @@
 #include "ntqglobal.h"
 #endif // QT_H
 
+#ifdef HAVE_CONFIG_H
+#  include "config.h"
+#endif
+
 #ifndef QT_BUILTIN_GIF_READER
 #define QT_BUILTIN_GIF_READER 0
 #endif

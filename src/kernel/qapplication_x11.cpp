@@ -6049,9 +6049,9 @@ bool TQETWidget::translateConfigEvent( const XEvent *event )
 	    ;
 	repaint( !testWFlags(WResizeNoErase) || transbg );
     }
-
+#ifndef TQT_NO_XSYNC
     incrementSyncCounter();
-
+#endif
     return TRUE;
 }
 
