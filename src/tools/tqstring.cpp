@@ -38,6 +38,9 @@
 ** herein.
 **
 **********************************************************************/
+#ifdef HAVE_CONFIG_H
+#include "config.h"
+#endif
 
 // Don't define it while compiling this module, or USERS of TQt will
 // not be able to link.

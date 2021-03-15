@@ -39,9 +39,14 @@
 **
 **********************************************************************/
 
+#ifdef HAVE_CONFIG_H
+#include "config.h"
+#endif
+
 #include "tqstring.h"
 #include "tqregexp.h"
 #include "tqdatastream.h"
+
 
 #ifdef TQT_THREAD_SUPPORT
 #  include <private/tqmutexpool_p.h>
@@ -52,7 +57,10 @@
 #include <stdlib.h>
 #include <ctype.h>
 #include <limits.h>
-#ifndef TQT_NO_COMPRESS
+
+#ifdef HAVE_ZLIB_H
+#include <zlib.h>
+#else
 #include "../3rdparty/zlib/zlib.h"
 #endif
 

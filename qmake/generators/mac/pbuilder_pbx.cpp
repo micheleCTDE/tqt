@@ -36,6 +36,10 @@
 **
 **********************************************************************/
 
+#ifdef HAVE_CONFIG_H
+#include "config.h"
+#endif
+
 #include "pbuilder_pbx.h"
 #include "option.h"
 #include "meta.h"
