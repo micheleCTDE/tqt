@@ -87,7 +87,7 @@ How to Learn TQt | how-to-learn-ntqt.html
 How to Report A Bug | bughowto.html
 How to create a large, sparse QTable | bigtable-example.html
 How to use X11 overlays with the TQt OpenGL extension | opengl-x11-overlays.html
-IconView Module | iconview.html
+IconView Widget | iconview.html
 Iconview | iconview-example.html
 Image Processing Classes | images.html
 Implicitly and Explicitly Shared Classes | shared.html

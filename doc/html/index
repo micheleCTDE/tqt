@@ -74,7 +74,7 @@
 "How to Report A Bug" bughowto.html
 "How to create a large, sparse QTable" bigtable-example.html
 "How to use X11 overlays with the TQt OpenGL extension" opengl-x11-overlays.html
-"IconView Module" iconview.html
+"IconView Widget" iconview.html
 "Iconview" iconview-example.html
 "In Sync with Outlook" qaxcontainer-example-qutlook.html
 "Installation" installation.html
