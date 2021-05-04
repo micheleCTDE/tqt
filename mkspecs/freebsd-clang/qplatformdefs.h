@@ -99,5 +99,6 @@
 #define QT_AOUT_UNDERSCORE
 #endif
 
+#define QT_MITSHM
 
 #endif // TQPLATFORMDEFS_H

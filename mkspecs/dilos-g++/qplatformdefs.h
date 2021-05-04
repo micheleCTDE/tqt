@@ -112,5 +112,6 @@ extern "C" int gethostname(char *, int);
 #define QT_VSNPRINTF		::vsnprintf
 #endif
 
+#define QT_MITSHM
 
 #endif // TQPLATFORMDEFS_H
