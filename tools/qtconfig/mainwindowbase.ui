@@ -1838,9 +1838,8 @@
 </slots>
 <pixmapinproject/>
 <layoutdefaults spacing="4" margin="8"/>
-<includehints>
-    <includehint>colorbutton.h</includehint>
-    <includehint>colorbutton.h</includehint>
-    <includehint>previewframe.h</includehint>
-</includehints>
+<includes>
+    <include location="global" impldecl="in implementation">colorbutton.h</include>
+    <include location="global" impldecl="in implementation">previewframe.h</include>
+</includes>
 </UI>
