@@ -854,20 +854,12 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 	    dia = new TQDesignerDialog( (FormWindow*)parent, parent, name );
 	else
 	    dia = new TQDialog( parent, name );
-#if defined(QT_NON_COMMERCIAL)
-	if ( ::tqt_cast<MainWindow*>(parent) )
-#else
 	if ( parent )
-#endif
 	    dia->reparent( parent, TQPoint( 0, 0 ), TRUE );
 	return dia;
     } else if ( className == "TQWizard" ) {
 	TQWizard *wiz = new TQDesignerWizard( parent, name );
-#if defined(QT_NON_COMMERCIAL)
-	if ( ::tqt_cast<MainWindow*>(parent) )
-#else
 	if ( parent )
-#endif
 	    wiz->reparent( parent, TQPoint( 0, 0 ), TRUE );
 	if ( init && ::tqt_cast<FormWindow*>(parent) ) {
 	    TQDesignerWidget *dw = new TQDesignerWidget( (FormWindow*)parent, wiz, "WizardPage" );

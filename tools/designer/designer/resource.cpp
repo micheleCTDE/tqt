@@ -497,17 +497,8 @@ bool Resource::load( FormFile *ff, TQIODevice* dev, Project *defProject )
     if ( !customWidgets.isNull() )
 	loadCustomWidgets( customWidgets, this );
 
-#if defined (QT_NON_COMMERCIAL)
-    bool previewMode = MainWindow::self ? MainWindow::self->isPreviewing() : FALSE;
-    TQWidget *w = (TQWidget*)createObject( widget, !previewMode ? (TQWidget*)formwindow : MainWindow::self );
-    if ( !w )
-	return FALSE;
-    if ( previewMode )
-	w->reparent( MainWindow::self, TQt::WType_TopLevel,  w->pos(), TRUE );
-#else
     if ( !createObject( widget, formwindow) )
 	return FALSE;
-#endif
 
     if ( !forwards.isNull() ) {
 	for ( TQDomElement n = forwards.firstChild().toElement(); !n.isNull(); n = n.nextSibling().toElement() )
