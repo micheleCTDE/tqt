@@ -202,13 +202,7 @@ Q_EXPORT MainWindow::MainWindow( bool asClient, bool single, const TQString &plg
     singleProject = single;
 
     statusBar()->clear();
-#if defined(QT_NON_COMMERCIAL)
-    statusBar()->addWidget( new TQLabel(tr("Ready - This is the non-commercial version of TQt - "
-	"For commercial evaluations, use the help menu to register with Trolltech."), statusBar()), 1 );
-#else
     statusBar()->addWidget( new TQLabel("Ready", statusBar()), 1 );
-#endif
-
 
     set_splash_status( "Setting up GUI..." );
     setupMDI();

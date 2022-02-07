@@ -2309,11 +2309,7 @@ void PropertyPaletteItem::getPalette()
     if ( ::tqt_cast<TQScrollView*>(w) )
 	w = ( (TQScrollView*)w )->viewport();
     TQPalette pal = PaletteEditor::getPalette( &ok, val.toPalette(),
-#if defined(QT_NON_COMMERCIAL)
-					      w->backgroundMode(), listview->topLevelWidget(),
-#else
 					      w->backgroundMode(), listview,
-#endif
  					      "choose_palette", listview->propertyEditor()->formWindow() );
     if ( !ok )
 	return;

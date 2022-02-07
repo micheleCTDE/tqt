@@ -405,9 +405,6 @@ private:
     TQAction* actionCurrentTool;
     TQAction *actionHelpContents, *actionHelpAbout, *actionHelpAboutTQt, *actionHelpWhatsThis;
     TQAction *actionHelpManual;
-#if defined(QT_NON_COMMERCIAL)
-    TQAction *actionHelpRegister;
-#endif
     TQAction *actionToolsCustomWidget, *actionEditPreferences;
     TQAction *actionWindowTile, *actionWindowCascade, *actionWindowClose, *actionWindowCloseAll;
     TQAction *actionWindowNext, *actionWindowPrevious;
