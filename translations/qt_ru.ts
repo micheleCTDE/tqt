@@ -1755,7 +1755,7 @@ to
     </message>
     <message>
         <source>bad char class syntax</source>
-        <translation>ошибочный синтаксис класса  символа</translation>
+        <translation>ошибочный синтаксис класса символа</translation>
     </message>
     <message>
         <source>bad lookahead syntax</source>
