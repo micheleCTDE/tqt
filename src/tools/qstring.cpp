@@ -6000,7 +6000,7 @@ void TQString::setSecurityUnPaged(bool lock) {
 TQCString TQString::utf8() const
 {
     if (!d->cString) {
-        d->cString = new TQCString;
+        d->cString = new TQCString("");
     }
     if(d == shared_null)
     {
@@ -6254,7 +6254,7 @@ TQString TQString::fromLatin1( const char* chars, int len )
 TQCString TQString::local8Bit() const
 {
     if (!d->cString) {
-        d->cString = new TQCString;
+        d->cString = new TQCString("");
     }
     if(d == shared_null)
     {
