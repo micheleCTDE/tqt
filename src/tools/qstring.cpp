@@ -5991,6 +5991,14 @@ void TQString::setSecurityUnPaged(bool lock) {
 */
 TQCString TQString::utf8() const
 {
+    if (!d->cString) {
+        d->cString = new TQCString;
+    }
+    if(d == shared_null)
+    {
+        return *d->cString;
+    }
+
     int l = length();
     int rlen = l*3+1;
     TQCString rstr(rlen);
@@ -6035,11 +6043,8 @@ TQCString TQString::utf8() const
  	++ch;
     }
     rstr.truncate( cursor - (uchar*)rstr.data() );
-    if (!d->cString) {
-        d->cString = new TQCString;
-    }
     *d->cString = rstr;
-    return rstr;
+    return *d->cString;
 }
 
 static TQChar *addOne(TQChar *qch, TQString &str)
@@ -6242,6 +6247,10 @@ TQCString TQString::local8Bit() const
 {
     if (!d->cString) {
         d->cString = new TQCString;
+    }
+    if(d == shared_null)
+    {
+        return *d->cString;
     }
 #ifdef QT_NO_TEXTCODEC
     *d->cString = TQCString(latin1());
