@@ -774,9 +774,6 @@
                                 <property name="text">
                                     <string>&amp;Enable</string>
                                 </property>
-                                <property name="accel">
-                                    <string>Alt+E</string>
-                                </property>
                             </widget>
                             <widget class="TQFrame">
                                 <property name="name">
@@ -1463,9 +1460,6 @@
         <property name="menuText">
             <string>E&amp;xit</string>
         </property>
-        <property name="accel">
-            <string></string>
-        </property>
     </action>
     <action>
         <property name="name">
@@ -1476,9 +1470,6 @@
         </property>
         <property name="menuText">
             <string>&amp;About</string>
-        </property>
-        <property name="accel">
-            <string></string>
         </property>
     </action>
     <action>
