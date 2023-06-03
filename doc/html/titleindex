@@ -167,7 +167,6 @@ QActionGroup Class | qactiongroup.html
 QActionGroup Member List | qactiongroup-members.html
 QApplication Class | ntqapplication.html
 QApplication Member List | qapplication-members.html
-QArray Class Reference (obsolete) | ntqarray.html
 QAsciiCache Class | ntqasciicache.html
 QAsciiCache Member List | qasciicache-members.html
 QAsciiCacheIterator Class | qasciicacheiterator.html
@@ -272,7 +271,6 @@ QClipboard Class | ntqclipboard.html
 QClipboard Member List | qclipboard-members.html
 QCloseEvent Class | qcloseevent.html
 QCloseEvent Member List | qcloseevent-members.html
-QCollection Class Reference (obsolete) | ntqcollection.html
 QColor Class | ntqcolor.html
 QColor Member List | qcolor-members.html
 QColorDialog Class | ntqcolordialog.html
@@ -717,7 +715,6 @@ QPtrVector Class | ntqptrvector.html
 QPtrVector Member List | qptrvector-members.html
 QPushButton Class | ntqpushbutton.html
 QPushButton Member List | qpushbutton-members.html
-QQueue Class Reference (obsolete) | ntqqueue.html
 QRadioButton Class | ntqradiobutton.html
 QRadioButton Member List | qradiobutton-members.html
 QRangeControl Class | ntqrangecontrol.html

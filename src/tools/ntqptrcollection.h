@@ -73,8 +73,4 @@ protected:
 };
 
 
-#ifndef TQT_NO_COMPAT
-#define TQCollection TQPtrCollection
-#endif
-
 #endif // TQPTRCOLLECTION_H

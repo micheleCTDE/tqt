@@ -10098,12 +10098,6 @@
 <section ref="qaction-examples.html" title="QAction Examples">
     <keyword ref="qaction-examples.html">qaction-examples</keyword>
 </section>
-<section ref="ntqarray.html" title="QArray Class Reference (obsolete)">
-    <keyword ref="ntqarray.html">QArray Class Reference (obsolete)</keyword>
-</section>
-<section ref="ntqcollection.html" title="QCollection Class Reference (obsolete)">
-    <keyword ref="ntqcollection.html">QCollection Class Reference (obsolete)</keyword>
-</section>
 <section ref="qdir-example.html" title="QDir">
     <keyword ref="qdir-example.html">QDir</keyword>
 </section>
@@ -10121,9 +10115,6 @@
 </section>
 <section ref="qprocess-examples.html" title="QProcess Examples">
     <keyword ref="qprocess-examples.html">qprocess-examples</keyword>
-</section>
-<section ref="ntqqueue.html" title="QQueue Class Reference (obsolete)">
-    <keyword ref="ntqqueue.html">QQueue Class Reference (obsolete)</keyword>
 </section>
 <section ref="commercialeditions.html" title="TQt Commercial Editions">
     <keyword ref="commercialeditions.html">TQt Commercial Editions</keyword>

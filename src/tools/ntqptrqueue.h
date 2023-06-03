@@ -87,8 +87,4 @@ template<class type> inline void TQPtrQueue<type>::deleteItem( TQPtrCollection::
     if ( del_item ) delete (type *)d;
 }
 
-#ifndef TQT_NO_COMPAT
-#define TQQueue TQPtrQueue
-#endif
-
 #endif // TQPTRQUEUE_H

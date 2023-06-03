@@ -336,7 +336,6 @@
 "QApplication::x11EventFilter" ntqapplication.html#x11EventFilter
 "QApplication::x11ProcessEvent" ntqapplication.html#x11ProcessEvent
 "QApplication::~QApplication" ntqapplication.html#~QApplication
-"QArray Class Reference (obsolete)" ntqarray.html
 "QAsciiCache" ntqasciicache.html
 "QAsciiCache::clear" ntqasciicache.html#clear
 "QAsciiCache::count" ntqasciicache.html#count
@@ -1008,7 +1007,6 @@
 "QCloseEvent::accept" qcloseevent.html#accept
 "QCloseEvent::ignore" qcloseevent.html#ignore
 "QCloseEvent::isAccepted" qcloseevent.html#isAccepted
-"QCollection Class Reference (obsolete)" ntqcollection.html
 "QColor" ntqcolor.html
 "QColor::Spec" ntqcolor.html#Spec
 "QColor::alloc" ntqcolor.html#alloc
@@ -5097,7 +5095,6 @@
 "QPushButton::setToggleButton" ntqpushbutton.html#setToggleButton
 "QPushButton::toggleButton" ntqpushbutton.html#toggleButton-prop
 "QPushButton::~QPushButton" ntqpushbutton.html#~QPushButton
-"QQueue Class Reference (obsolete)" ntqqueue.html
 "QRadioButton" ntqradiobutton.html
 "QRadioButton::autoMask" ntqradiobutton.html#autoMask-prop
 "QRadioButton::checked" ntqradiobutton.html#checked-prop

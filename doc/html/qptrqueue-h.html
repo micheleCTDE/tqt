@@ -123,10 +123,6 @@ template&lt;class type&gt; inline void TQPtrQueue&lt;type&gt;::deleteItem( TQPtr
     if ( del_item ) delete (type *)d;
 }
 
-#ifndef TQT_NO_COMPAT
-#define TQQueue TQPtrQueue
-#endif
-
 #endif // TQPTRQUEUE_H
 </pre>
 <!-- eof -->
