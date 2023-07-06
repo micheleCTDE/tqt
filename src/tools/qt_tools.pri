@@ -50,7 +50,6 @@ tools {
 		  $$TOOLS_H/ntqsettings.h \
 		  $$TOOLS_P/qsettings_p.h \
 		  $$TOOLS_H/ntqshared.h \
-		  $$TOOLS_H/ntqsortedlist.h \
 		  $$TOOLS_H/ntqptrstack.h \
 		  $$TOOLS_H/ntqstring.h \
 		  $$TOOLS_H/ntqstringlist.h \

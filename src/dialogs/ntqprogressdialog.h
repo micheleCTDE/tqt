@@ -42,7 +42,7 @@
 #define TQPROGRESSDIALOG_H
 
 #ifndef QT_H
-#include "ntqsemimodal.h"
+#include "ntqdialog.h"
 #include "ntqlabel.h"       // ### remove or keep for users' convenience?
 #include "ntqprogressbar.h" // ### remove or keep for users' convenience?
 #endif // QT_H

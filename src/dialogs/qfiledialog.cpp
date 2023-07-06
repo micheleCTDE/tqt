@@ -85,7 +85,6 @@
 #include "ntqptrvector.h"
 #include "ntqpushbutton.h"
 #include "ntqregexp.h"
-#include "ntqsemimodal.h"
 #include "ntqsplitter.h"
 #include "ntqstrlist.h"
 #include "ntqstyle.h"

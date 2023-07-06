@@ -5684,8 +5684,6 @@
 "QSocketNotifier::socket" ntqsocketnotifier.html#socket
 "QSocketNotifier::type" ntqsocketnotifier.html#type
 "QSocketNotifier::~QSocketNotifier" ntqsocketnotifier.html#~QSocketNotifier
-"QSortedList::operator=" ntqsortedlist.html#operator-eq
-"QSortedList::~QSortedList" ntqsortedlist.html#~QSortedList
 "QSound" ntqsound.html
 "QSound::available" ntqsound.html#available
 "QSound::fileName" ntqsound.html#fileName

@@ -238,10 +238,6 @@
     O(n*log n) comparisons. This is the asymptotic optimal solution of
     the sorting problem.
 
-    If the items in your list support operator<() and operator==(),
-    you might be better off with QSortedList because it implements the
-    compareItems() function for you using these two operators.
-
     \sa inSort()
 */
 

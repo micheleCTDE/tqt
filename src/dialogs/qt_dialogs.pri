@@ -10,7 +10,6 @@ dialogs {
 		  $$DIALOGS_H/ntqfontdialog.h \
 		  $$DIALOGS_H/ntqmessagebox.h \
 		  $$DIALOGS_H/ntqprogressdialog.h \
-		  $$DIALOGS_H/ntqsemimodal.h \
 		  $$DIALOGS_H/ntqtabdialog.h \
 		  $$DIALOGS_H/ntqwizard.h \
 		  $$DIALOGS_H/ntqinputdialog.h

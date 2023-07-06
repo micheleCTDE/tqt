@@ -53,7 +53,6 @@
 #define TQT_NO_BUTTON
 #define TQT_NO_DIALOG
 #define TQT_NO_FRAME
-#define TQT_NO_SEMIMODAL
 
 #define TQT_NO_STYLE
 #define TQT_NO_EFFECTS

@@ -44,8 +44,6 @@
 
 #define TQT_NO_DIALOG
 
-#define TQT_NO_SEMIMODAL
-
 /* #define TQT_NO_STYLE //will require substantial work... */
 
 #define TQT_NO_EFFECTS

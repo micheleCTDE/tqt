@@ -60,8 +60,6 @@
 
 /* #define TQT_NO_DIALOG */
 
-#define TQT_NO_SEMIMODAL
-
 #define TQT_NO_EFFECTS
 #define TQT_NO_COP
 

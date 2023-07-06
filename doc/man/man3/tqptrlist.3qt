@@ -13,7 +13,7 @@ QPtrList \- Template class that provides a list
 .PP
 Inherits QPtrCollection.
 .PP
-Inherited by QObjectList, QSortedList, and QStrList.
+Inherited by QObjectList and QStrList.
 .PP
 .SS "Public Members"
 .in +1c
@@ -640,8 +640,6 @@ Examples:
 Sorts the list by the result of the virtual compareItems() function.
 .PP
 The heap sort algorithm is used for sorting. It sorts n items with O(n*log n) comparisons. This is the asymptotic optimal solution of the sorting problem.
-.PP
-If the items in your list support operator<() and operator==(), you might be better off with QSortedList because it implements the compareItems() function for you using these two operators.
 .PP
 See also inSort().
 .SH "type * QPtrList::take ( uint index )"

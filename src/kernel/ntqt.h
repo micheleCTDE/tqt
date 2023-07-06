@@ -161,7 +161,6 @@
 #include <ntqprinter.h>
 #include <ntqprocess.h>
 #include "ntqprogressbar.h"
-#include "ntqsemimodal.h"
 #include <ntqasciicache.h>
 #include "ntqptrdict.h"
 #include <ntqcleanuphandler.h>
@@ -196,7 +195,6 @@
 #include <ntqsocket.h>
 #include <ntqserversocket.h>
 #include <ntqdns.h>
-#include <ntqsortedlist.h>
 #include <ntqsound.h>
 #include <ntqspinbox.h>
 #include <ntqsplashscreen.h>

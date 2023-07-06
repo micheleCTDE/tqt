@@ -769,8 +769,6 @@ QSocketDevice Class | ntqsocketdevice.html
 QSocketDevice Member List | qsocketdevice-members.html
 QSocketNotifier Class | ntqsocketnotifier.html
 QSocketNotifier Member List | qsocketnotifier-members.html
-QSortedList Class | ntqsortedlist.html
-QSortedList Member List | qsortedlist-members.html
 QSound Class | ntqsound.html
 QSound Member List | qsound-members.html
 QSpacerItem Class | qspaceritem.html
@@ -1354,7 +1352,6 @@ ntqslider.h Include File | qslider-h.html
 ntqsocket.h Include File | qsocket-h.html
 ntqsocketdevice.h Include File | qsocketdevice-h.html
 ntqsocketnotifier.h Include File | qsocketnotifier-h.html
-ntqsortedlist.h Include File | qsortedlist-h.html
 ntqsound.h Include File | qsound-h.html
 ntqspinbox.h Include File | qspinbox-h.html
 ntqsplashscreen.h Include File | qsplashscreen-h.html

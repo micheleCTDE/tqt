@@ -6716,12 +6716,6 @@
     <section ref="qsocketnotifier-members.html" title="List of All Member Functions"/>
     <section ref="qsocketnotifier-h.html" title="Header File"/>
 </section>
-<section ref="ntqsortedlist.html" title="QSortedList Class Reference">
-    <keyword ref="ntqsortedlist.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqsortedlist.html#~QSortedList">~QSortedList</keyword>
-    <section ref="qsortedlist-members.html" title="List of All Member Functions"/>
-    <section ref="qsortedlist-h.html" title="Header File"/>
-</section>
 <section ref="ntqsound.html" title="QSound Class Reference">
     <keyword ref="ntqsound.html">QSound</keyword>
     <keyword ref="ntqsound.html#available">available</keyword>
