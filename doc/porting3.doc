@@ -355,6 +355,23 @@ resulting from these directives. We strongly recommend that you either make
 use of the safe qstr* variants directly or ensure that no 0 pointer is
 passed to the standard C functions in your code base.
 
+\section1 Collection Class Renaming
+
+The classes QArray, QCollection, QList, QListIterator, QQueue, QStack
+and QVector have been renamed as per the following table. The original
+names are no longer avaialable.
+
+\table
+\header \i Old Name \i New Name \i New Header File
+\row \i QArray \i \l QMemArray \i \c <ntqmemarray.h>
+\row \i QCollection \i \l QPtrCollection \i \c <ntqptrcollection.h>
+\row \i QList \i \l QPtrList \i \c <ntqptrlist.h>
+\row \i QListIterator \i \l QPtrListIterator \i \c <ntqptrlist.h>
+\row \i QQueue \i \l QPtrQueue \i \c <ntqptrqueue.h>
+\row \i QStack \i \l QPtrStack \i \c <ntqptrstack.h>
+\row \i QVector \i \l QPtrVector \i \c <ntqptrvector.h>
+\endtable
+
 \section1 QButtonGroup
 
 In TQt 2.x, the function QButtonGroup::selected() returns the selected
