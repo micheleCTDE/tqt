@@ -358,8 +358,8 @@ passed to the standard C functions in your code base.
 \section1 Collection Class Renaming
 
 The classes QArray, QCollection, QList, QListIterator, QQueue, QStack
-and QVector have been renamed. To ease porting, the old names and the
-old header-file names are still supported.
+and QVector have been renamed as per the following table. The original
+names are no longer avaialable.
 
 \table
 \header \i Old Name \i New Name \i New Header File
