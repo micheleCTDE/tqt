@@ -67,11 +67,6 @@ public:
 };
 
 
-#if (TQT_VERSION-0 >= 0x040000)
-#if defined(Q_CC_GNU)
-#warning "Remove TQWidgetStackEventFilter"
-#endif
-#endif
 class TQWidgetStackEventFilter : public TQObject
 {
     /* For binary compatibility, since we cannot implement virtual

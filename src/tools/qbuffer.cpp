@@ -268,11 +268,7 @@ bool TQBuffer::at( Offset pos )
 #endif
     if ( pos > a_len ) {
 #if defined(QT_CHECK_RANGE)
-#if defined(QT_ABI_QT4)
-        tqWarning( "TQBuffer::at: Index %lld out of range", pos );
-#else
         tqWarning( "TQBuffer::at: Index %lu out of range", pos );
-#endif
 #endif
         return FALSE;
     }

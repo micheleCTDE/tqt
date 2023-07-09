@@ -3020,9 +3020,6 @@ EOF
 
 if [ "$CFG_LARGEFILE" = "yes" ]; then
     echo "#define QT_LARGEFILE_SUPPORT 64" >>$outpath/include/ntqconfig.h.new
-    if [ "$CFG_NEWABI" = "yes" ]; then
-	echo "#define QT_ABI_QT4 1" >>$outpath/include/ntqconfig.h.new
-    fi
 fi
 
 $unixtests/ptrsize.test $XQMAKESPEC $OPT_VERBOSE $relpath $outpath

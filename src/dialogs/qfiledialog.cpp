@@ -2005,13 +2005,7 @@ TQString TQFileDialogPrivate::File::text( int column ) const
         return info.name();
     case 1:
 	if ( info.isFile() ) {
-#if (TQT_VERSION-0 >= 0x040000)
-#error "clean up Large File Support"
-#elif defined(QT_ABI_QT4)
-	    TQIODevice::Offset size = info.size();
-#else
 	    uint size = info.size();
-#endif
 #if defined(QT_LARGEFILE_SUPPORT) && defined(Q_OS_UNIX)
 	    // ### the following code should not be needed as soon
 	    // ### as TQUrlInfo::size() can return 64-bit

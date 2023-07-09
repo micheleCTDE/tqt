@@ -78,9 +78,6 @@ public:
     bool isComposing() const;
     bool isPreeditRelocationEnabled();
     
-#if (TQT_VERSION-0 >= 0x040000)
-    TQPtrList<TQMenu> *qt4menus();
-#endif
     TQPtrList<TQInputContextMenu> *menus();
     TQPopupMenu *createImSelPopup();    
 

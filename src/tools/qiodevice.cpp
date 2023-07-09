@@ -568,11 +568,7 @@ bool TQIODevice::at( Offset pos )
 {
 #if defined(QT_CHECK_RANGE)
     if ( pos > size() ) {
-#if defined(QT_ABI_QT4)
-	tqWarning( "TQIODevice::at: Index %lld out of range", pos );
-#else
 	tqWarning( "TQIODevice::at: Index %lu out of range", pos );
-#endif
 	return FALSE;
     }
 #endif

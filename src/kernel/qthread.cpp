@@ -48,10 +48,6 @@
 #  include "ntqapplication.h"
 #endif // QT_H
 
-#if TQT_VERSION >= 0x040000
-#  error "Remove TQThread::TQThread() and TQThread::start()."
-#endif
-
 
 /*!
     \class TQThread ntqthread.h

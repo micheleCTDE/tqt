@@ -384,11 +384,7 @@ bool TQStringBuffer::at( Offset pos )
 #endif
     if ( pos >= s->length()*2 ) {
 #if defined(QT_CHECK_RANGE)
-#if defined(QT_ABI_QT4)
-	tqWarning( "TQStringBuffer::at: Index %lld out of range", pos );
-#else
 	tqWarning( "TQStringBuffer::at: Index %lu out of range", pos );
-#endif
 #endif
 	return FALSE;
     }

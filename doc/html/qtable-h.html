@@ -210,9 +210,6 @@ private:
     uint enabled : 1;
     int rw, cl;
     int rowspan, colspan;
-#if (TQT_VERSION &gt;= 0x040000)
-#error "Add a setAlignment() function in 4.0 (but no d pointer)"
-#endif
 };
 
 #define Q_DEFINED_QTABLE_ITEM

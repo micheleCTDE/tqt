@@ -3171,9 +3171,6 @@ void TQPainter::drawTextItem( int x,  int y, const TQTextItem &ti, int textFlags
     fe->draw( this, x,  y, engine, si, textFlags );
 }
 
-#if TQT_VERSION >= 0x040000
-#error "remove current position and associated methods"
-#endif
 /*!
   \obsolete
     Returns the current position of the  pen.

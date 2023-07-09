@@ -155,13 +155,7 @@ public:
 
     bool	permission( int permissionSpec ) const;
 
-#if (TQT_VERSION-0 &gt;= 0x040000)
-#error "TQFileInfo::size() should return TQIODevice::Offset instead of uint"
-#elif defined(QT_ABI_QT4)
-    TQIODevice::Offset size()	const;
-#else
     uint	size()		const;
-#endif
 
     TQDateTime	created()	const;
     TQDateTime	lastModified()	const;

@@ -109,13 +109,6 @@ public:
 		 TQPtrListIterator&lt;TQObject&gt;::operator=( i ); }
 };
 
-#if (TQT_VERSION-0 &gt;= 0x040000)
-#if defined(Q_CC_GNU)
-#warning "remove the TQObjectListIt class"
-#warning "remove the typedef too, maybe"
-#endif
-typedef TQObjectListIterator TQObjectListIt;
-#else
 class Q_EXPORT TQObjectListIt : public TQPtrListIterator&lt;TQObject&gt;
 {
 public:
@@ -123,7 +116,6 @@ public:
     TQObjectListIt &amp;operator=(const TQObjectListIt &amp;i)
 	{ return (TQObjectListIt&amp;)TQPtrListIterator&lt;TQObject&gt;::operator=(i); }
 };
-#endif
 
 #endif // TQOBJECTLIST_H
 </pre>

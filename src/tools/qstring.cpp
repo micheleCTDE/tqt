@@ -2081,13 +2081,10 @@ static ArgEscapeData findArgEscapes(const TQString &s)
 	    d.locale_occurrences = 0;
 	}
 
-#if TQT_VERSION < 0x040000
-    	// ### remove preprocessor in TQt 4.0
-	/* Since in TQt < 4.0 only the first instance is replaced,
+	/* Only the first instance is replaced,
 	   escape_len should hold the length of only the first escape
 	   sequence */
     	if (d.occurrences == 0)
-#endif
     	{
 	    ++d.occurrences;
     	    if (locale_arg) {

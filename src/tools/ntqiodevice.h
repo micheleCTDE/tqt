@@ -91,11 +91,7 @@
 class Q_EXPORT TQIODevice
 {
 public:
-#if defined(QT_ABI_QT4)
-    typedef TQ_LLONG Offset;
-#else
     typedef TQ_ULONG Offset;
-#endif
 
     TQIODevice();
     virtual ~TQIODevice();

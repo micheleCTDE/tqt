@@ -723,12 +723,6 @@ void tqSystemWarning( const char* msg, int code )
 //
 // The TQ_CHECK_PTR macro calls this function to check if an allocation went ok.
 //
-#if (TQT_VERSION-0 >= 0x040000)
-#if defined(Q_CC_GNU)
-#warning "Change TQ_CHECK_PTR to '{if ((p)==0) tqt_check_pointer(__FILE__,__LINE__);}'"
-#warning "No need for tqt_check_pointer() to return a value - make it void!"
-#endif
-#endif
 bool tqt_check_pointer( bool c, const char *n, int l )
 {
     if ( c )

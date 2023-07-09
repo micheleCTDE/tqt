@@ -958,9 +958,6 @@ void TQAction::setVisible( bool visible )
 	return;
     d->visible = visible;
     d->update( TQActionPrivate::Visibility );
-#if (TQT_VERSION-0 >= 0x040000)
-#error "TQAction::setVisible function wants to be virtual. Also add virtual change() function"
-#endif
     if ( d->d_group ) //### this function wants to be virtual in 4.0
 	d->d_group->update( (TQActionGroup*) this );
 }

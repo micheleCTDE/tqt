@@ -5014,10 +5014,6 @@ void TQTextEdit::scrollToAnchor( const TQString& name )
     }
 }
 
-#if (TQT_VERSION-0 >= 0x040000)
-#error "function anchorAt(const TQPoint& pos) should be merged into function anchorAt(const TQPoint& pos, AnchorAttribute attr)"
-#endif
-
 /*!
     \overload
 
