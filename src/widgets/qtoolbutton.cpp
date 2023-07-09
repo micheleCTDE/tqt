@@ -38,7 +38,6 @@
 **
 **********************************************************************/
 
-#undef TQT_NO_COMPAT
 #include "ntqtoolbutton.h"
 #ifndef TQT_NO_TOOLBUTTON
 
@@ -685,69 +684,6 @@ void TQToolButton::setTextLabel( const TQString &newLabel , bool tipToo )
 
 }
 
-#ifndef TQT_NO_COMPAT
-
-TQIconSet TQToolButton::onIconSet() const
-{
-    return iconSet();
-}
-
-TQIconSet TQToolButton::offIconSet( ) const
-{
-    return iconSet();
-}
-
-
-/*!
-  \property TQToolButton::onIconSet
-  \brief the icon set that is used when the button is in an "on" state
-
-  \obsolete
-
-  Since TQt 3.0, TQIconSet contains both the On and Off icons. There is
-  now an \l TQToolButton::iconSet property that replaces both \l
-  TQToolButton::onIconSet and \l TQToolButton::offIconSet.
-
-  For ease of porting, this property is a synonym for \l
-  TQToolButton::iconSet. You probably want to go over your application
-  code and use the TQIconSet On/Off mechanism.
-
-  \sa iconSet TQIconSet::State
-*/
-void TQToolButton::setOnIconSet( const TQIconSet& set )
-{
-    setIconSet( set );
-    /*
-      ### Get rid of all tqWarning in this file in 4.0.
-      Also consider inlining the obsolete functions then.
-    */
-    tqWarning( "TQToolButton::setOnIconSet(): This function is not supported"
-	      " anymore" );
-}
-
-/*!
-  \property TQToolButton::offIconSet
-  \brief the icon set that is used when the button is in an "off" state
-
-  \obsolete
-
-  Since TQt 3.0, TQIconSet contains both the On and Off icons. There is
-  now an \l TQToolButton::iconSet property that replaces both \l
-  TQToolButton::onIconSet and \l TQToolButton::offIconSet.
-
-  For ease of porting, this property is a synonym for \l
-  TQToolButton::iconSet. You probably want to go over your application
-  code and use the TQIconSet On/Off mechanism.
-
-  \sa iconSet TQIconSet::State
-*/
-void TQToolButton::setOffIconSet( const TQIconSet& set )
-{
-    setIconSet( set );
-}
-
-#endif
-
 /*! \property TQToolButton::pixmap
     \brief the pixmap of the button
 
@@ -774,29 +710,6 @@ void TQToolButton::setIconSet( const TQIconSet & set )
 	update();
 }
 
-/*! \overload
-    \obsolete
-
-  Since TQt 3.0, TQIconSet contains both the On and Off icons.
-
-  For ease of porting, this function ignores the \a on parameter and
-  sets the \l iconSet property. If you relied on the \a on parameter,
-  you probably want to update your code to use the TQIconSet On/Off
-  mechanism.
-
-  \sa iconSet TQIconSet::State
-*/
-
-#ifndef TQT_NO_COMPAT
-
-void TQToolButton::setIconSet( const TQIconSet & set, bool /* on */ )
-{
-    setIconSet( set );
-    tqWarning( "TQToolButton::setIconSet(): 'on' parameter ignored" );
-}
-
-#endif
-
 TQIconSet TQToolButton::iconSet() const
 {
     TQToolButton *that = (TQToolButton *) this;
@@ -817,24 +730,6 @@ TQIconSet TQToolButton::iconSet() const
     */
     return TQIconSet();
 }
-
-#ifndef TQT_NO_COMPAT
-/*! \overload
-    \obsolete
-
-  Since TQt 3.0, TQIconSet contains both the On and Off icons.
-
-  For ease of porting, this function ignores the \a on parameter and
-  returns the \l iconSet property. If you relied on the \a on
-  parameter, you probably want to update your code to use the TQIconSet
-  On/Off mechanism.
-*/
-TQIconSet TQToolButton::iconSet( bool /* on */ ) const
-{
-    return iconSet();
-}
-
-#endif
 
 #ifndef TQT_NO_POPUPMENU
 /*!

@@ -60,8 +60,6 @@ class Q_EXPORT TQToolButton : public TQButton
     TQ_ENUMS( TextPosition )
 
     TQ_PROPERTY( TQIconSet iconSet READ iconSet WRITE setIconSet )
-    TQ_PROPERTY( TQIconSet onIconSet READ onIconSet WRITE setOnIconSet DESIGNABLE false STORED false )
-    TQ_PROPERTY( TQIconSet offIconSet READ offIconSet WRITE setOffIconSet DESIGNABLE false STORED false )
     TQ_PROPERTY( bool usesBigPixmap READ usesBigPixmap WRITE setUsesBigPixmap )
     TQ_PROPERTY( bool usesTextLabel READ usesTextLabel WRITE setUsesTextLabel )
     TQ_PROPERTY( TQString textLabel READ textLabel WRITE setTextLabel )
@@ -94,14 +92,6 @@ public:
     TQSize sizeHint() const;
     TQSize minimumSizeHint() const;
 
-#ifndef TQT_NO_COMPAT
-    void setOnIconSet( const TQIconSet& );
-    void setOffIconSet( const TQIconSet& );
-    void setIconSet( const TQIconSet &, bool on );
-    TQIconSet onIconSet() const;
-    TQIconSet offIconSet( ) const;
-    TQIconSet iconSet( bool on ) const;
-#endif
     virtual void setIconSet( const TQIconSet & );
     TQIconSet iconSet() const;
 

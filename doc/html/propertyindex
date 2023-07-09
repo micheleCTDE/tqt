@@ -347,8 +347,6 @@
 "QToolBox/currentIndex" ntqtoolbox.html#currentIndex-prop
 "QToolButton/autoRaise" ntqtoolbutton.html#autoRaise-prop
 "QToolButton/iconSet" ntqtoolbutton.html#iconSet-prop
-"QToolButton/offIconSet" ntqtoolbutton.html#offIconSet-prop
-"QToolButton/onIconSet" ntqtoolbutton.html#onIconSet-prop
 "QToolButton/popupDelay" ntqtoolbutton.html#popupDelay-prop
 "QToolButton/textLabel" ntqtoolbutton.html#textLabel-prop
 "QToolButton/textPosition" ntqtoolbutton.html#textPosition-prop
