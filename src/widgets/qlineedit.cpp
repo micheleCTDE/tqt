@@ -789,23 +789,6 @@ void TQLineEdit::setAlignment( int flag )
 
 
 /*!
-  \obsolete
-  \fn void TQLineEdit::cursorRight( bool, int )
-
-  Use cursorForward() instead.
-
-  \sa cursorForward()
-*/
-
-/*!
-  \obsolete
-  \fn void TQLineEdit::cursorLeft( bool, int )
-  For compatibilty with older applications only. Use cursorBackward()
-  instead.
-  \sa cursorBackward()
-*/
-
-/*!
     Moves the cursor forward \a steps characters. If \a mark is TRUE
     each character moved over is added to the selection; if \a mark is
     FALSE the selection is cleared.
@@ -980,12 +963,6 @@ bool TQLineEdit::edited() const { return d->modified; }
 void TQLineEdit::setEdited( bool on ) { d->modified = on; }
 
 /*!
-    \obsolete
-    \property TQLineEdit::hasMarkedText
-    \brief whether part of the text has been selected by the user. Use hasSelectedText instead.
-*/
-
-/*!
     \property TQLineEdit::hasSelectedText
     \brief whether there is any text selected
 
@@ -1000,12 +977,6 @@ bool TQLineEdit::hasSelectedText() const
 {
     return d->hasSelectedText();
 }
-
-/*!
-  \obsolete
-  \property TQLineEdit::markedText
-  \brief the text selected by the user. Use selectedText instead.
-*/
 
 /*!
     \property TQLineEdit::selectedText
@@ -2319,15 +2290,7 @@ void TQLineEdit::setPalette( const TQPalette & p )
     update();
 }
 
-/*!
-  \obsolete
-  \fn void TQLineEdit::repaintArea( int from, int to )
-  Repaints all characters from \a from to \a to. If cursorPos is
-  between from and to, ensures that cursorPos is visible.
-*/
-
-/*! \reimp
- */
+/*! \reimp */
 void TQLineEdit::setFont( const TQFont & f )
 {
     TQWidget::setFont( f );

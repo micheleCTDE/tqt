@@ -2113,15 +2113,6 @@ frame.
 </doc>
 </property>
 <property>
-    <name>QLineEdit::hasMarkedText</name>
-    <doc href="ntqlineedit.html#hasMarkedText-prop">
-&lt;b&gt;This function is obsolete.&lt;/b&gt; It is provided to keep old source working. We strongly advise against using it in new code.
-&lt;p&gt; &lt;p&gt;This property holds whether part of the text has been selected by the user. Use hasSelectedText instead.
-&lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqlineedit.html#hasMarkedText"&gt;hasMarkedText&lt;/a&gt;().
-</doc>
-</property>
-<property>
     <name>QLineEdit::hasSelectedText</name>
     <doc href="ntqlineedit.html#hasSelectedText-prop">
 &lt;p&gt;This property holds whether there is any text selected.
@@ -2181,15 +2172,6 @@ with &lt;a href="ntqlineedit.html#setValidator"&gt;validators&lt;/a&gt;.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlineedit.html#maxLength-prop"&gt;maxLength&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setInputMask"&gt;setInputMask&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#inputMask"&gt;inputMask&lt;/a&gt;().
-</doc>
-</property>
-<property>
-    <name>QLineEdit::markedText</name>
-    <doc href="ntqlineedit.html#markedText-prop">
-&lt;b&gt;This function is obsolete.&lt;/b&gt; It is provided to keep old source working. We strongly advise against using it in new code.
-&lt;p&gt; &lt;p&gt;This property holds the text selected by the user. Use selectedText instead.
-&lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqlineedit.html#markedText"&gt;markedText&lt;/a&gt;().
 </doc>
 </property>
 <property>

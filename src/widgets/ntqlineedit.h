@@ -69,9 +69,7 @@ class Q_EXPORT TQLineEdit : public TQFrame
     TQ_PROPERTY( Alignment alignment READ alignment WRITE setAlignment )
     TQ_PROPERTY( bool edited READ edited WRITE setEdited DESIGNABLE false )
     TQ_PROPERTY( bool modified READ isModified )
-    TQ_PROPERTY( bool hasMarkedText READ hasMarkedText DESIGNABLE false )
     TQ_PROPERTY( bool hasSelectedText READ hasSelectedText )
-    TQ_PROPERTY( TQString markedText READ markedText DESIGNABLE false )
     TQ_PROPERTY( TQString selectedText READ selectedText )
     TQ_PROPERTY( bool dragEnabled READ dragEnabled WRITE setDragEnabled )
     TQ_PROPERTY( bool readOnly READ isReadOnly WRITE setReadOnly )
@@ -109,10 +107,6 @@ public:
 
     int alignment() const;
 
-#ifndef TQT_NO_COMPAT
-    void cursorLeft( bool mark, int steps = 1 ) { cursorForward( mark, -steps ); }
-    void cursorRight( bool mark, int steps = 1 ) { cursorForward( mark, steps ); }
-#endif
     void cursorForward( bool mark, int steps = 1 );
     void cursorBackward( bool mark, int steps = 1 );
     void cursorWordForward( bool mark );
@@ -134,11 +128,6 @@ public:
 
     bool isUndoAvailable() const;
     bool isRedoAvailable() const;
-
-#ifndef TQT_NO_COMPAT
-    bool hasMarkedText() const { return hasSelectedText(); }
-    TQString markedText() const { return selectedText(); }
-#endif
 
     bool dragEnabled() const;
 
@@ -202,9 +191,6 @@ protected:
     bool sendMouseEventToInputContext( TQMouseEvent *e );
     virtual TQPopupMenu *createPopupMenu();
     void windowActivationChange( bool );
-#ifndef TQT_NO_COMPAT
-    void repaintArea( int, int ) { update(); }
-#endif
 
 private slots:
     void clipboardChanged();

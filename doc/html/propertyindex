@@ -175,10 +175,8 @@
 "QLineEdit/echoMode" ntqlineedit.html#echoMode-prop
 "QLineEdit/edited" ntqlineedit.html#edited-prop
 "QLineEdit/frame" ntqlineedit.html#frame-prop
-"QLineEdit/hasMarkedText" ntqlineedit.html#hasMarkedText-prop
 "QLineEdit/hasSelectedText" ntqlineedit.html#hasSelectedText-prop
 "QLineEdit/inputMask" ntqlineedit.html#inputMask-prop
-"QLineEdit/markedText" ntqlineedit.html#markedText-prop
 "QLineEdit/maxLength" ntqlineedit.html#maxLength-prop
 "QLineEdit/modified" ntqlineedit.html#modified-prop
 "QLineEdit/readOnly" ntqlineedit.html#readOnly-prop
