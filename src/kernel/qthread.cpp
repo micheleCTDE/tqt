@@ -252,16 +252,6 @@ bool TQThread::threadPostedEventsDisabled() const
     \sa wait()
 */
 
-#ifndef TQT_NO_COMPAT
-/*! \obsolete
-    Use TQApplication::postEvent() instead.
-*/
-void TQThread::postEvent( TQObject * receiver, TQEvent * event )
-{
-    TQApplication::postEvent( receiver, event );
-}
-#endif
-
 TQEventLoopThread::TQEventLoopThread() : TQThread()
 {
     //

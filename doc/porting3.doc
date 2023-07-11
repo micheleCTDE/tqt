@@ -212,6 +212,7 @@ All these functions have been removed in TQt 3.x:
 \i QString::visual()
 \i QStyle::set...() functions
 \i QStyle::drawArrow()
+\i QThread::postEvent(TQObject *receiver, TQEvent *event). Use TQApplication::postEvent instead.
 \i QToolButton::iconSet(bool on) const
 \i QToolButton::offIconSet() const
 \i QToolButton::onIconSet() const

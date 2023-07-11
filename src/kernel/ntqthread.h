@@ -45,11 +45,6 @@
 
 #ifndef QT_H
 #include "ntqwindowdefs.h"
-#ifndef TQT_NO_COMPAT
-#include "ntqmutex.h"
-#include "ntqsemaphore.h"
-#include "ntqwaitcondition.h"
-#endif // TQT_NO_COMPAT
 #endif // QT_H
 
 #include <limits.h>
@@ -60,10 +55,6 @@ class Q_EXPORT TQThread : public TQt
 {
 public:
     static TQt::HANDLE currentThread();
-
-#ifndef TQT_NO_COMPAT
-    static void postEvent( TQObject *,TQEvent * );
-#endif
 
     static void initialize();
     static void cleanup();
