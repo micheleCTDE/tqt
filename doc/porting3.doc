@@ -193,6 +193,8 @@ have been changed:
 
 All these functions have been removed in TQt 3.x:
 \list
+\i QButton::autoResize() const
+\i QButton::setAutoResize(bool)
 \i QFont::charSet()
 \i QFont::setCharSet()
 \i QLineEdit::cursorLeft(bool mark, int steps = 1). Use TQLineEdit::cursorBackward instead.
@@ -246,8 +248,6 @@ new code.
 \i QAccel::keyToString( QKeySequence k )
 \i QAccel::stringToKey( const QString \& s )
 \i QActionGroup::insert( QAction *a )
-\i QButton::autoResize() const
-\i QButton::setAutoResize( bool )
 \i QCanvasItem::active() const
 \i QCanvasItem::enabled() const
 \i QCanvasItem::selected() const

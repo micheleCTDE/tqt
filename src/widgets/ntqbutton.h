@@ -65,7 +65,6 @@ class Q_EXPORT TQButton : public TQWidget
     TQ_PROPERTY( bool down READ isDown WRITE setDown DESIGNABLE false  )
     TQ_PROPERTY( bool on READ isOn )
     TQ_PROPERTY( ToggleState toggleState READ state )
-    TQ_PROPERTY( bool autoResize READ autoResize WRITE setAutoResize DESIGNABLE false )
     TQ_PROPERTY( bool autoRepeat READ autoRepeat WRITE setAutoRepeat )
     TQ_PROPERTY( bool exclusiveToggle READ isExclusiveToggle )
 
@@ -95,11 +94,6 @@ public:
 
     enum ToggleState { Off, NoChange, On };
     ToggleState	state() const;
-
-#ifndef TQT_NO_COMPAT
-    bool	autoResize() const;
-    void	setAutoResize( bool );
-#endif
 
     bool	autoRepeat() const;
     virtual void setAutoRepeat( bool );
@@ -195,13 +189,6 @@ inline bool TQButton::isOn() const
 {
     return ToggleState(stat) != Off;
 }
-
-#ifndef TQT_NO_COMPAT
-inline bool TQButton::autoResize() const
-{
-    return autoresize;
-}
-#endif
 
 inline bool TQButton::autoRepeat() const
 {

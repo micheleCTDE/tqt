@@ -15,7 +15,6 @@
 "QAxBase/control" qaxbase.html#control-prop
 "QButton/accel" ntqbutton.html#accel-prop
 "QButton/autoRepeat" ntqbutton.html#autoRepeat-prop
-"QButton/autoResize" ntqbutton.html#autoResize-prop
 "QButton/down" ntqbutton.html#down-prop
 "QButton/exclusiveToggle" ntqbutton.html#exclusiveToggle-prop
 "QButton/on" ntqbutton.html#on-prop

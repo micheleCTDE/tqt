@@ -234,6 +234,7 @@ have been changed:
 </h2>
 <a name="4-1"></a><p> All these properties have been removed in TQt 3.x:
 <ul>
+<li> TQButton::autoResize
 <li> TQLineEdit::hasMarkedText. Use TQLineEdit::hasSelectedText instead.
 <li> TQLineEdit::markedText. Use TQLineEdit::selectedText instead.
 <li> TQToolButton::offIconSet. Use TQToolButton::iconSet instead.
@@ -243,6 +244,8 @@ have been changed:
 </h2>
 <a name="4-2"></a><p> All these functions have been removed in TQt 3.x:
 <ul>
+<li> TQButton::autoResize() const
+<li> TQButton::setAutoResize(bool)
 <li> TQFont::charSet()
 <li> TQFont::setCharSet()
 <li> TQLineEdit::cursorLeft(bool mark, int steps = 1). Use TQLineEdit::cursorBackward instead.
@@ -292,8 +295,6 @@ new code.
 <li> <a href="ntqaccel.html#keyToString">TQAccel::keyToString</a>( <a href="ntqkeysequence.html">TQKeySequence</a> k )
 <li> <a href="ntqaccel.html#stringToKey">TQAccel::stringToKey</a>( const <a href="ntqstring.html">TQString</a> &amp; s )
 <li> <a href="qactiongroup.html#insert">TQActionGroup::insert</a>( <a href="ntqaction.html">TQAction</a> *a )
-<li> <a href="ntqbutton.html#autoResize">TQButton::autoResize</a>() const
-<li> <a href="ntqbutton.html#setAutoResize">TQButton::setAutoResize</a>( bool )
 <li> <a href="qcanvasitem.html#active">TQCanvasItem::active</a>() const
 <li> <a href="qcanvasitem.html#enabled">TQCanvasItem::enabled</a>() const
 <li> <a href="qcanvasitem.html#selected">TQCanvasItem::selected</a>() const

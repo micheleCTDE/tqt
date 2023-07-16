@@ -268,16 +268,6 @@ effect on toggle buttons. autoRepeat is off by default.
 </doc>
 </property>
 <property>
-    <name>QButton::autoResize</name>
-    <doc href="ntqbutton.html#autoResize-prop"> &lt;p&gt;This property holds whether autoResize is enabled.
-&lt;p&gt;&lt;b&gt;This property is obsolete.&lt;/b&gt; It is provided to keep old source working. We strongly advise against using it in new code.
-&lt;p&gt; If autoResize is enabled then the button will resize itself
-whenever the contents are changed.
-
-&lt;p&gt;Set this property's value with &lt;a href="ntqbutton.html#setAutoResize"&gt;setAutoResize&lt;/a&gt;() and get this property's value with &lt;a href="ntqbutton.html#autoResize"&gt;autoResize&lt;/a&gt;().
-</doc>
-</property>
-<property>
     <name>QButton::down</name>
     <doc href="ntqbutton.html#down-prop">
 &lt;p&gt;This property holds whether the button is pressed.

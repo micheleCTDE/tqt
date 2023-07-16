@@ -38,7 +38,6 @@
 **
 **********************************************************************/
 
-#undef TQT_NO_COMPAT
 #include "ntqbutton.h"
 #ifndef TQT_NO_BUTTON
 #include "ntqbuttongroup.h"
@@ -266,14 +265,6 @@ TQTimer *TQButton::timer()
     If autoRepeat is enabled then the clicked() signal is emitted at
     regular intervals if the button is down. This property has no
     effect on toggle buttons. autoRepeat is off by default.
-*/
-
-/*! \property TQButton::autoResize
-    \brief whether autoResize is enabled
-    \obsolete
-
-  If autoResize is enabled then the button will resize itself
-  whenever the contents are changed.
 */
 
 /*!
@@ -552,19 +543,6 @@ void TQButton::setAccel( const TQKeySequence& key )
     }
     d->a->insertItem( key, 0 );
 }
-#endif
-
-#ifndef TQT_NO_COMPAT
-
-void TQButton::setAutoResize( bool enable )
-{
-    if ( (bool)autoresize != enable ) {
-	autoresize = enable;
-	if ( autoresize )
-	    adjustSize();			// calls resize which repaints
-    }
-}
-
 #endif
 
 void TQButton::setAutoRepeat( bool enable )
