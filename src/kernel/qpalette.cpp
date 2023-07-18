@@ -548,9 +548,7 @@ bool TQColorGroup::operator==( const TQColorGroup &g ) const
     slightly different.
 
     There are setActive(), setInactive(), and setDisabled() functions
-    to modify the palette. (TQt also supports a normal() group; this is
-    an obsolete alias for active(), supported for backwards
-    compatibility.)
+    to modify the palette.
 
     Colors and brushes can be set for particular roles in any of a
     palette's color groups with setColor() and setBrush().
@@ -568,29 +566,7 @@ bool TQColorGroup::operator==( const TQColorGroup &g ) const
     \value Active
     \value Inactive
     \value NColorGroups
-    \value Normal synonym for Active
 */
-
-/*!
-    \obsolete
-
-    \fn const TQColorGroup &TQPalette::normal() const
-
-    Returns the active color group. Use active() instead.
-
-    \sa setActive() active()
-*/
-
-/*!
-    \obsolete
-
-    \fn void TQPalette::setNormal( const TQColorGroup & cg )
-
-    Sets the active color group to \a cg. Use setActive() instead.
-
-    \sa setActive() active()
-*/
-
 
 static int palette_count = 1;
 

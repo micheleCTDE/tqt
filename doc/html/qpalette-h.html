@@ -158,7 +158,7 @@ public:
     ~TQPalette();
     TQPalette &amp;operator=( const TQPalette &amp; );
 
-    enum ColorGroup { Disabled, Active, Inactive, NColorGroups, Normal=Active };
+    enum ColorGroup { Disabled, Active, Inactive, NColorGroups };
 
     const TQColor &amp;color( ColorGroup, TQColorGroup::ColorRole ) const;
     const TQBrush &amp;brush( ColorGroup, TQColorGroup::ColorRole ) const;
@@ -173,16 +173,10 @@ public:
     const TQColorGroup &amp;active() const { return data-&gt;active; }
     const TQColorGroup &amp;disabled() const { return data-&gt;disabled; }
     const TQColorGroup &amp;inactive() const { return data-&gt;inactive; }
-#ifndef TQT_NO_COMPAT
-    const TQColorGroup &amp;normal() const { return active(); }
-#endif
 
     void	setActive( const TQColorGroup &amp; );
     void	setDisabled( const TQColorGroup &amp; );
     void	setInactive( const TQColorGroup &amp; );
-#ifndef TQT_NO_COMPAT
-    void	setNormal( const TQColorGroup &amp; cg ) { setActive(cg); }
-#endif
 
     bool	operator==( const TQPalette &amp;p ) const;
     bool	operator!=( const TQPalette &amp;p ) const
