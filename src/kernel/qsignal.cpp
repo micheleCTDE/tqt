@@ -176,27 +176,6 @@ bool TQSignal::disconnect( const TQObject *receiver, const char *member )
 
 
 /*!
-  \fn bool TQSignal::isBlocked() const
-  \obsolete
-  Returns TRUE if the signal is blocked, or FALSE if it is not blocked.
-
-  The signal is not blocked by default.
-
-  \sa block(), TQObject::signalsBlocked()
-*/
-
-/*!
-  \fn void TQSignal::block( bool b )
-  \obsolete
-  Blocks the signal if \a b is TRUE, or unblocks the signal if \a b is FALSE.
-
-  An activated signal disappears into hyperspace if it is blocked.
-
-  \sa isBlocked(), activate(), TQObject::blockSignals()
-*/
-
-
-/*!
     \fn void TQSignal::activate()
 
     Emits the signal. If the platform supports TQVariant and a
@@ -240,18 +219,4 @@ TQVariant TQSignal::value() const
 /*! \fn void TQSignal::intSignal( int )
     \internal
 */
-
-#ifndef TQT_NO_COMPAT
-/*! \obsolete */
-void TQSignal::setParameter( int value )
-{
-    val = value;
-}
-
-/*! \obsolete */
-int TQSignal::parameter() const
-{
-    return val.toInt();
-}
-#endif
 #endif //TQT_NO_VARIANT

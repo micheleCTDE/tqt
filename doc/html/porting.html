@@ -261,6 +261,10 @@ have been changed:
 <li> TQPalette::setNormal(). Use TQPalette::setActive instead.
 <li> TQPointArray::quadBezier()
 <li> TQRegExp::find()
+<li> TQSignal::block(bool b)
+<li> TQSignal::isBlocked() const
+<li> TQSignal::parameter() const. Use TQSignal::value() instead.
+<li> TQSignal::setParameter(int value). Use TQSignal::setValue() instead.
 <li> TQSpinBox::downButton()
 <li> TQSpinBox::upButton()
 <li> TQString::basicDirection()
@@ -360,10 +364,6 @@ new code.
 <li> <a href="ntqregexp.html#match">TQRegExp::match</a>( const TQString &amp; str, int index = 0, int *len = 0, bool indexIsStart = TRUE ) const
 <li> <a href="ntqscrollview.html#childIsVisible">TQScrollView::childIsVisible</a>( TQWidget *child )
 <li> <a href="ntqscrollview.html#showChild">TQScrollView::showChild</a>( TQWidget *child, bool show = TRUE )
-<li> <a href="ntqsignal.html#block">TQSignal::block</a>( bool b )
-<li> <a href="ntqsignal.html#isBlocked">TQSignal::isBlocked</a>() const
-<li> <a href="ntqsignal.html#parameter">TQSignal::parameter</a>() const
-<li> <a href="ntqsignal.html#setParameter">TQSignal::setParameter</a>( int value )
 <li> <a href="ntqsimplerichtext.html#draw">TQSimpleRichText::draw</a>( <a href="ntqpainter.html">TQPainter</a> *p, int x, int y, const <a href="ntqregion.html">TQRegion</a> &amp; clipRegion, const <a href="qcolorgroup.html">TQColorGroup</a> &amp; cg, const <a href="ntqbrush.html">TQBrush</a> *paper = 0 ) const
 <li> <a href="ntqstring.html#ascii">TQString::ascii</a>() const
 <li> <a href="ntqstring.html#data">TQString::data</a>() const

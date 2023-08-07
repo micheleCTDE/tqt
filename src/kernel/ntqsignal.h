@@ -60,15 +60,6 @@ public:
 
     void	activate();
 
-#ifndef TQT_NO_COMPAT
-    bool	isBlocked()	 const		{ return TQObject::signalsBlocked(); }
-    void	block( bool b )		{ TQObject::blockSignals( b ); }
-#ifndef TQT_NO_VARIANT
-    void	setParameter( int value );
-    int		parameter() const;
-#endif
-#endif
-
 #ifndef TQT_NO_VARIANT
     void	setValue( const TQVariant &value );
     TQVariant	value() const;

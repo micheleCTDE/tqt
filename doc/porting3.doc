@@ -210,6 +210,10 @@ All these functions have been removed in TQt 3.x:
 \i QPalette::setNormal(). Use TQPalette::setActive instead.
 \i QPointArray::quadBezier()
 \i QRegExp::find()
+\i QSignal::block(bool b)
+\i QSignal::isBlocked() const
+\i QSignal::parameter() const. Use TQSignal::value() instead.
+\i QSignal::setParameter(int value). Use TQSignal::setValue() instead.
 \i QSpinBox::downButton()
 \i QSpinBox::upButton()
 \i QString::basicDirection()
@@ -313,10 +317,6 @@ new code.
 \i QRegExp::match( const QString \& str, int index = 0, int *len = 0, bool indexIsStart = TRUE ) const
 \i QScrollView::childIsVisible( QWidget *child )
 \i QScrollView::showChild( QWidget *child, bool show = TRUE )
-\i QSignal::block( bool b )
-\i QSignal::isBlocked() const
-\i QSignal::parameter() const
-\i QSignal::setParameter( int value )
 \i QSimpleRichText::draw( QPainter *p, int x, int y, const QRegion \& clipRegion, const QColorGroup \& cg, const QBrush *paper = 0 ) const
 \i QString::ascii() const
 \i QString::data() const
