@@ -197,17 +197,17 @@ All these functions have been removed in TQt 3.x:
 \i QButton::setAutoResize(bool)
 \i QFont::charSet()
 \i QFont::setCharSet()
-\i QLineEdit::cursorLeft(bool mark, int steps = 1). Use TQLineEdit::cursorBackward instead.
-\i QLineEdit::cursorRight(bool mark, int steps = 1). Use TQLineEdit::cursorForward instead.
-\i QLineEdit::hasMarkedText() const. Use TQLineEdit::hasSelectedText instead.
-\i QLineEdit::markedText() const. Use TQLineEdit::selectedText instead.
-\i QLineEdit::repaintArea(int, int). Use TQLineEdit::update instead.
+\i QLineEdit::cursorLeft(bool mark, int steps = 1). Use TQLineEdit::cursorBackward() instead.
+\i QLineEdit::cursorRight(bool mark, int steps = 1). Use TQLineEdit::cursorForward() instead.
+\i QLineEdit::hasMarkedText() const. Use TQLineEdit::hasSelectedText() instead.
+\i QLineEdit::markedText() const. Use TQLineEdit::selectedText() instead.
+\i QLineEdit::repaintArea(int, int). Use TQLineEdit::update() instead.
 \i QMenuBar::setActItem()
 \i QMenuBar::setWindowsAltMode()
 \i QObject::initMetaObject()
 \i QPainter::drawQuadBezier()
-\i QPalette::normal(). Use TQPalette::active instead.
-\i QPalette::setNormal(). Use TQPalette::setActive instead.
+\i QPalette::normal(). Use TQPalette::active() instead.
+\i QPalette::setNormal(). Use TQPalette::setActive() instead.
 \i QPointArray::quadBezier()
 \i QRegExp::find()
 \i QSignal::block(bool b)
@@ -220,7 +220,7 @@ All these functions have been removed in TQt 3.x:
 \i QString::visual()
 \i QStyle::set...() functions
 \i QStyle::drawArrow()
-\i QThread::postEvent(TQObject *receiver, TQEvent *event). Use TQApplication::postEvent instead.
+\i QThread::postEvent(TQObject *receiver, TQEvent *event). Use TQApplication::postEvent() instead.
 \i QToolButton::iconSet(bool on) const
 \i QToolButton::offIconSet() const
 \i QToolButton::onIconSet() const
