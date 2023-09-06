@@ -11,7 +11,7 @@ public:
     AccessibleFactory();
 
     TQRESULT queryInterface( const TQUuid &, TQUnknownInterface **iface );
-    Q_REFCOUNT
+    TQ_REFCOUNT
 
     TQStringList featureList() const;
     TQRESULT createAccessibleInterface( const TQString &classname, TQObject *object, TQAccessibleInterface **iface );

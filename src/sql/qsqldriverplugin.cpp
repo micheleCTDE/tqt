@@ -95,7 +95,7 @@ public:
     virtual ~TQSqlDriverPluginPrivate();
 
     TQRESULT queryInterface( const TQUuid &iid, TQUnknownInterface **iface );
-    Q_REFCOUNT;
+    TQ_REFCOUNT;
 
     TQStringList featureList() const;
     TQSqlDriver *create( const TQString &key );

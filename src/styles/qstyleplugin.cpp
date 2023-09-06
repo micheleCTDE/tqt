@@ -95,7 +95,7 @@ public:
     virtual ~TQStylePluginPrivate();
 
     TQRESULT queryInterface( const TQUuid &iid, TQUnknownInterface **iface );
-    Q_REFCOUNT;
+    TQ_REFCOUNT;
 
     TQStringList featureList() const;
     TQStyle *create( const TQString &key );

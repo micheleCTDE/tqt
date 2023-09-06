@@ -88,7 +88,7 @@ public:
     virtual ~TQWidgetPluginPrivate();
 
     TQRESULT queryInterface( const TQUuid &iid, TQUnknownInterface **iface );
-    Q_REFCOUNT;
+    TQ_REFCOUNT;
 
     TQStringList featureList() const;
     TQWidget *create( const TQString &key, TQWidget *parent, const char *name );

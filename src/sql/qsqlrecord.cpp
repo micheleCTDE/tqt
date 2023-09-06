@@ -68,7 +68,7 @@ public:
 	{
 	    return !field.name().isNull();
 	}
-	Q_DUMMY_COMPARISON_OPERATOR(info)
+	TQ_DUMMY_COMPARISON_OPERATOR(info)
 	TQSqlField field;
 	bool    nogen;
     };
