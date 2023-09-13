@@ -31,12 +31,12 @@ The QImageFormatPlugin class provides an abstract base for custom image format p
 .PP
 The image format plugin is a simple plugin interface that makes it easy to create custom image formats that can be used transparently by applications.
 .PP
-Writing an image format plugin is achieved by subclassing this base class, reimplementing the pure virtual functions keys() and installIOHandler(), and exporting the class with the Q_EXPORT_PLUGIN macro. See the Plugins documentation for details.
+Writing an image format plugin is achieved by subclassing this base class, reimplementing the pure virtual functions keys() and installIOHandler(), and exporting the class with the TQ_EXPORT_PLUGIN macro. See the Plugins documentation for details.
 .PP
 See also Plugins.
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "QImageFormatPlugin::QImageFormatPlugin ()"
-Constructs an image format plugin. This is invoked automatically by the Q_EXPORT_PLUGIN macro.
+Constructs an image format plugin. This is invoked automatically by the TQ_EXPORT_PLUGIN macro.
 .SH "QImageFormatPlugin::~QImageFormatPlugin ()"
 Destroys the image format plugin.
 .PP

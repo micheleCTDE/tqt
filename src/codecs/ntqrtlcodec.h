@@ -47,7 +47,7 @@
 
 #ifndef TQT_NO_CODEC_HEBREW
 
-class Q_EXPORT TQHebrewCodec : public TQTextCodec {
+class TQ_EXPORT TQHebrewCodec : public TQTextCodec {
 public:
     virtual int mibEnum() const;
     const char* name() const;

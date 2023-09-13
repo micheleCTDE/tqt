@@ -120,13 +120,13 @@ static TQPluginManager<WidgetInterface> *widgetInterfaceManager = 0;
 static TQMap<TQString, bool> *availableWidgetMap = 0;
 static TQStringList *availableWidgetList = 0;
 
-Q_EXPORT TQMap<TQWidget*, TQString> *qwf_forms = 0;
+TQ_EXPORT TQMap<TQWidget*, TQString> *qwf_forms = 0;
 TQString *qwf_language = 0;
-Q_EXPORT bool qwf_execute_code = TRUE;
+TQ_EXPORT bool qwf_execute_code = TRUE;
 bool qwf_stays_on_top = FALSE;
 TQString qwf_currFileName = "";
 TQObject *qwf_form_object = 0;
-Q_EXPORT TQString *qwf_plugin_dir = 0;
+TQ_EXPORT TQString *qwf_plugin_dir = 0;
 
 static void setupPluginDir()
 {

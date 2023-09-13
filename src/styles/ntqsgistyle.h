@@ -52,7 +52,7 @@
 #if defined(QT_PLUGIN)
 #define Q_EXPORT_STYLE_SGI
 #else
-#define Q_EXPORT_STYLE_SGI Q_EXPORT
+#define Q_EXPORT_STYLE_SGI TQ_EXPORT
 #endif
 
 class TQSGIStylePrivate;

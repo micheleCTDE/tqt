@@ -48,7 +48,7 @@
 
 class TQSoundData;
 
-class Q_EXPORT TQSound : public TQObject {
+class TQ_EXPORT TQSound : public TQObject {
     TQ_OBJECT
 public:
     static bool isAvailable();
@@ -96,12 +96,12 @@ private:
   TQAuBucket is whatever you want.
 */
 
-class Q_EXPORT TQAuBucket {
+class TQ_EXPORT TQAuBucket {
 public:
     virtual ~TQAuBucket();
 };
 
-class Q_EXPORT TQAuServer : public TQObject {
+class TQ_EXPORT TQAuServer : public TQObject {
     TQ_OBJECT
 
 public:

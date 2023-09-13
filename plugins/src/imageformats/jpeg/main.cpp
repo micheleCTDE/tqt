@@ -68,6 +68,6 @@ bool JPEGFormat::installIOHandler( const TQString &name )
     return TRUE;
 }
 
-Q_EXPORT_PLUGIN( JPEGFormat )
+TQ_EXPORT_PLUGIN( JPEGFormat )
 
 #endif // TQT_NO_IMAGEFORMATPLUGIN

@@ -47,7 +47,7 @@
 
 #ifndef TQT_NO_HGROUPBOX
 
-class Q_EXPORT TQHGroupBox : public TQGroupBox
+class TQ_EXPORT TQHGroupBox : public TQGroupBox
 {
     TQ_OBJECT
 public:

@@ -50,7 +50,7 @@
 #ifndef TQT_NO_VALIDATOR
 
 
-class Q_EXPORT TQValidator : public TQObject
+class TQ_EXPORT TQValidator : public TQObject
 {
     TQ_OBJECT
 public:
@@ -70,7 +70,7 @@ private:
 };
 
 
-class Q_EXPORT TQIntValidator : public TQValidator
+class TQ_EXPORT TQIntValidator : public TQValidator
 {
     TQ_OBJECT
     TQ_PROPERTY( int bottom READ bottom WRITE setBottom )
@@ -102,7 +102,7 @@ private:
 
 #ifndef TQT_NO_REGEXP
 
-class Q_EXPORT TQDoubleValidator : public TQValidator
+class TQ_EXPORT TQDoubleValidator : public TQValidator
 {
     TQ_OBJECT
     TQ_PROPERTY( double bottom READ bottom WRITE setBottom )
@@ -137,7 +137,7 @@ private:
 };
 
 
-class Q_EXPORT TQRegExpValidator : public TQValidator
+class TQ_EXPORT TQRegExpValidator : public TQValidator
 {
     TQ_OBJECT
     // TQ_PROPERTY( TQRegExp regExp READ regExp WRITE setRegExp )

@@ -54,7 +54,7 @@ class TQToolButtonPrivate;
 class TQToolBar;
 class TQPopupMenu;
 
-class Q_EXPORT TQToolButton : public TQButton
+class TQ_EXPORT TQToolButton : public TQButton
 {
     TQ_OBJECT
     TQ_ENUMS( TextPosition )

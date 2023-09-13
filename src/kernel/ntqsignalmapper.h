@@ -49,7 +49,7 @@ class  TQSignalMapperData;
 struct TQSignalMapperRec;
 
 
-class Q_EXPORT TQSignalMapper : public TQObject {
+class TQ_EXPORT TQSignalMapper : public TQObject {
     TQ_OBJECT
 public:
     TQSignalMapper( TQObject* parent, const char* name=0 );

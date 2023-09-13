@@ -47,7 +47,7 @@
 
 #ifndef TQT_NO_STYLE
 
-class Q_EXPORT TQCommonStyle: public TQStyle
+class TQ_EXPORT TQCommonStyle: public TQStyle
 {
     TQ_OBJECT
 

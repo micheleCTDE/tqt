@@ -52,7 +52,7 @@
 
 //#define TQDOCKAREA_DEBUG
 
-struct Q_EXPORT DockData
+struct TQ_EXPORT DockData
 {
     DockData() : w( 0 ), rect() {}
     DockData( TQDockWindow *dw, const TQRect &r ) : w( dw ), rect( r ) {}

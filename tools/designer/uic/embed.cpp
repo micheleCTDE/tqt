@@ -283,7 +283,7 @@ void Uic::embed( TQTextStream& out, const char* project, const TQStringList& ima
 	out << "static TQMimeSourceFactory* factory = 0;\n";
 	out << "\n";
 
-	out << "Q_EXPORT void qInitImages_" << cProject << "()\n";
+	out << "TQ_EXPORT void qInitImages_" << cProject << "()\n";
 	out << "{\n";
 	out << "    if ( !factory ) {\n";
 	out << "\tfactory = new MimeSourceFactory_" << cProject << ";\n";

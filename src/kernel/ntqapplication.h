@@ -68,10 +68,10 @@ class TQThread;
 
 
 class TQApplication;
-extern Q_EXPORT TQApplication *tqApp;		// global application object
+extern TQ_EXPORT TQApplication *tqApp;		// global application object
 
 
-class Q_EXPORT TQApplication : public TQObject
+class TQ_EXPORT TQApplication : public TQObject
 {
     TQ_OBJECT
 public:
@@ -441,7 +441,7 @@ private:
 #endif // TQT_THREAD_SUPPORT
     friend class TQTranslator;
     friend class TQEventLoop;
-    friend Q_EXPORT void tqt_ucm_initialize( TQApplication * );
+    friend TQ_EXPORT void tqt_ucm_initialize( TQApplication * );
 #if defined(Q_WS_WIN)
     friend bool qt_sendSpontaneousEvent( TQObject*, TQEvent* );
 #endif

@@ -170,7 +170,7 @@ typedef TQMetaData TQConstMetaData;
 typedef const TQMetaData TQConstMetaData;
 #endif
 
-class Q_EXPORT TQMemberDict : public TQAsciiDict<TQConstMetaData>
+class TQ_EXPORT TQMemberDict : public TQAsciiDict<TQConstMetaData>
 {
 public:
     TQMemberDict( int size = 17, bool cs = TRUE, bool ck = TRUE ) :

@@ -65,9 +65,9 @@ class TQKeyEvent;
 class TQMouseEvent;
 class TQWheelEvent;
 
-extern Q_EXPORT bool tqt_modal_state();
-extern Q_EXPORT void tqt_enter_modal( TQWidget* );
-extern Q_EXPORT void tqt_leave_modal( TQWidget* );
+extern TQ_EXPORT bool tqt_modal_state();
+extern TQ_EXPORT void tqt_enter_modal( TQWidget* );
+extern TQ_EXPORT void tqt_leave_modal( TQWidget* );
 
 extern bool tqt_is_gui_used;
 #ifndef TQT_NO_CLIPBOARD

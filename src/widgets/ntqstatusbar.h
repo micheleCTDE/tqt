@@ -51,7 +51,7 @@
 class TQStatusBarPrivate;
 
 
-class Q_EXPORT TQStatusBar: public TQWidget
+class TQ_EXPORT TQStatusBar: public TQWidget
 {
     TQ_OBJECT
     TQ_PROPERTY( bool sizeGripEnabled READ isSizeGripEnabled WRITE setSizeGripEnabled )

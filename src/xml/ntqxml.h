@@ -52,7 +52,7 @@
 #if !defined(TQT_MODULE_XML) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_XML )
 #define TQM_EXPORT_XML
 #else
-#define TQM_EXPORT_XML Q_EXPORT
+#define TQM_EXPORT_XML TQ_EXPORT
 #endif
 
 #ifndef TQT_NO_XML

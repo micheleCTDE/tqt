@@ -45,7 +45,7 @@
 #include <ntqpainter.h>
 
 static TQTextEdit *debugoutput = 0;
-Q_EXPORT bool debugToStderr = FALSE;
+TQ_EXPORT bool debugToStderr = FALSE;
 
 TQtMsgHandler OutputWindow::oldMsgHandler = 0;
 

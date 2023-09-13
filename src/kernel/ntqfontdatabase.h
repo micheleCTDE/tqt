@@ -64,7 +64,7 @@ class TQDiskFont;
 
 class TQFontDatabasePrivate;
 
-class Q_EXPORT TQFontDatabase
+class TQ_EXPORT TQFontDatabase
 {
 public:
     static TQValueList<int> standardSizes();

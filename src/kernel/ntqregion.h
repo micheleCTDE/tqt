@@ -50,7 +50,7 @@
 struct TQRegionPrivate;
 #endif
 
-class Q_EXPORT TQRegion
+class TQ_EXPORT TQRegion
 {
 public:
     enum RegionType { Rectangle, Ellipse };
@@ -108,8 +108,8 @@ public:
 #endif
 
 #ifndef TQT_NO_DATASTREAM
-    friend Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQRegion & );
-    friend Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQRegion & );
+    friend TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQRegion & );
+    friend TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQRegion & );
 #endif
 private:
     TQRegion( bool );
@@ -169,8 +169,8 @@ private:
  *****************************************************************************/
 
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQRegion & );
-Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQRegion & );
+TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQRegion & );
+TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQRegion & );
 #endif
 
 

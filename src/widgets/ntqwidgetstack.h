@@ -53,7 +53,7 @@
 class TQWidgetStackPrivate;
 
 
-class Q_EXPORT TQWidgetStack: public TQFrame
+class TQ_EXPORT TQWidgetStack: public TQFrame
 {
     TQ_OBJECT
 public:

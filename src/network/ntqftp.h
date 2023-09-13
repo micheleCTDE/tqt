@@ -50,7 +50,7 @@
 #if !defined( TQT_MODULE_NETWORK ) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_NETWORK )
 #define TQM_EXPORT_FTP
 #else
-#define TQM_EXPORT_FTP Q_EXPORT
+#define TQM_EXPORT_FTP TQ_EXPORT
 #endif
 
 #ifndef TQT_NO_NETWORKPROTOCOL_FTP

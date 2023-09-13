@@ -47,7 +47,7 @@
 #include "ntqdatastream.h"
 #endif // QT_H
 
-class Q_EXPORT TQStrVec : public TQPtrVector<char>
+class TQ_EXPORT TQStrVec : public TQPtrVector<char>
 {
 public:
     TQStrVec()  { dc = TRUE; }
@@ -69,7 +69,7 @@ private:
 };
 
 
-class Q_EXPORT TQStrIVec : public TQStrVec	// case insensitive string vec
+class TQ_EXPORT TQStrIVec : public TQStrVec	// case insensitive string vec
 {
 public:
     TQStrIVec() {}

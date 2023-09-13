@@ -51,7 +51,7 @@
 class TQProgressBarPrivate;
 
 
-class Q_EXPORT TQProgressBar : public TQFrame
+class TQ_EXPORT TQProgressBar : public TQFrame
 {
     TQ_OBJECT
     TQ_PROPERTY( int totalSteps READ totalSteps WRITE setTotalSteps )

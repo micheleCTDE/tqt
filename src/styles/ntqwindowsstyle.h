@@ -50,7 +50,7 @@
 #if defined(QT_PLUGIN)
 #define Q_EXPORT_STYLE_WINDOWS
 #else
-#define Q_EXPORT_STYLE_WINDOWS Q_EXPORT
+#define Q_EXPORT_STYLE_WINDOWS TQ_EXPORT
 #endif
 
 

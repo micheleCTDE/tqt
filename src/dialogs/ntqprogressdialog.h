@@ -53,7 +53,7 @@ class TQPushButton;
 class TQTimer;
 class TQProgressDialogData;
 
-class Q_EXPORT TQProgressDialog : public TQDialog
+class TQ_EXPORT TQProgressDialog : public TQDialog
 {
     TQ_OBJECT
     TQ_PROPERTY( bool wasCancelled READ wasCancelled DESIGNABLE false STORED false ) // ### remove in 4.0

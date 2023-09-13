@@ -47,7 +47,7 @@
 
 #ifndef TQT_NO_SIZEGRIP
 
-class Q_EXPORT TQSizeGrip: public TQWidget
+class TQ_EXPORT TQSizeGrip: public TQWidget
 {
     TQ_OBJECT
 public:

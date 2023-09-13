@@ -52,7 +52,7 @@ struct TQSliderPrivate;
 
 class TQTimer;
 
-class Q_EXPORT TQSlider : public TQWidget, public TQRangeControl
+class TQ_EXPORT TQSlider : public TQWidget, public TQRangeControl
 {
     TQ_OBJECT
     TQ_ENUMS( TickSetting )

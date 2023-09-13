@@ -52,7 +52,7 @@
 class TQSqlDriver;
 class TQSqlDriverPluginPrivate;
 
-class Q_EXPORT TQSqlDriverPlugin : public TQGPlugin
+class TQ_EXPORT TQSqlDriverPlugin : public TQGPlugin
 {
     TQ_OBJECT
 public:

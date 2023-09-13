@@ -49,7 +49,7 @@
 
 class TQLibraryPrivate;
 
-class Q_EXPORT TQLibrary
+class TQ_EXPORT TQLibrary
 {
 public:
     TQLibrary( const TQString& filename );

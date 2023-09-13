@@ -56,7 +56,7 @@ class TQStrList;
 class TQStringList;
 
 
-class Q_EXPORT TQListBox : public TQScrollView
+class TQ_EXPORT TQListBox : public TQScrollView
 {
     friend class TQListBoxItem;
     friend class TQListBoxPrivate;
@@ -315,7 +315,7 @@ private:	// Disabled copy constructor and operator=
 };
 
 
-class Q_EXPORT TQListBoxItem
+class TQ_EXPORT TQListBoxItem
 {
 public:
     TQListBoxItem( TQListBox* listbox = 0 );
@@ -373,7 +373,7 @@ private:	// Disabled copy constructor and operator=
 };
 
 
-class Q_EXPORT TQListBoxText : public TQListBoxItem
+class TQ_EXPORT TQListBoxText : public TQListBoxItem
 {
 public:
     TQListBoxText( TQListBox* listbox, const TQString & text=TQString::null );
@@ -398,7 +398,7 @@ private:	// Disabled copy constructor and operator=
 };
 
 
-class Q_EXPORT TQListBoxPixmap : public TQListBoxItem
+class TQ_EXPORT TQListBoxPixmap : public TQListBoxItem
 {
 public:
     TQListBoxPixmap( TQListBox* listbox, const TQPixmap & );

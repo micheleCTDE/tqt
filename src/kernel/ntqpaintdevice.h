@@ -81,7 +81,7 @@ union TQPDevCmdParam {
 
 
 
-class Q_EXPORT TQPaintDevice				// device for TQPainter
+class TQ_EXPORT TQPaintDevice				// device for TQPainter
 {
 public:
     virtual ~TQPaintDevice();
@@ -248,10 +248,10 @@ protected:
 #ifndef TQMAC_NO_QUARTZ
     virtual CGContextRef macCGContext(bool clipped=TRUE) const;
 #endif
-    friend Q_EXPORT void unclippedScaledBitBlt( TQPaintDevice *, int, int, int, int,
+    friend TQ_EXPORT void unclippedScaledBitBlt( TQPaintDevice *, int, int, int, int,
 						const TQPaintDevice *, int, int, int, int, TQt::RasterOp, bool, bool );
 #else
-    friend Q_EXPORT void bitBlt( TQPaintDevice *, int, int,
+    friend TQ_EXPORT void bitBlt( TQPaintDevice *, int, int,
 				 const TQPaintDevice *,
 				 int, int, int, int, TQt::RasterOp, bool );
 #endif
@@ -293,12 +293,12 @@ private:	// Disabled copy constructor and operator=
 };
 
 
-Q_EXPORT
+TQ_EXPORT
 void bitBlt( TQPaintDevice *dst, int dx, int dy,
 	     const TQPaintDevice *src, int sx=0, int sy=0, int sw=-1, int sh=-1,
 	     TQt::RasterOp = TQt::CopyROP, bool ignoreMask=FALSE );
 
-Q_EXPORT
+TQ_EXPORT
 void bitBlt( TQPaintDevice *dst, int dx, int dy,
 	     const TQImage *src, int sx=0, int sy=0, int sw=-1, int sh=-1,
 	     int conversion_flags=0 );
@@ -306,7 +306,7 @@ void bitBlt( TQPaintDevice *dst, int dx, int dy,
 
 #if defined(Q_WS_X11)
 
-struct Q_EXPORT TQPaintDeviceX11Data : public TQShared {
+struct TQ_EXPORT TQPaintDeviceX11Data : public TQShared {
     Display*	x_display;
     int		x_screen;
     int		x_depth;
@@ -408,7 +408,7 @@ inline bool TQPaintDevice::x11AppDefaultVisual()
 #endif // Q_WS_X11
 
 
-Q_EXPORT
+TQ_EXPORT
 inline void bitBlt( TQPaintDevice *dst, const TQPoint &dp,
 		    const TQPaintDevice *src, const TQRect &sr =TQRect(0,0,-1,-1),
 		    TQt::RasterOp rop=TQt::CopyROP, bool ignoreMask=FALSE )

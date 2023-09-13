@@ -66,7 +66,7 @@
 
 class TQPSPrinterPrivate;
 
-class Q_EXPORT TQPSPrinter : public TQPaintDevice
+class TQ_EXPORT TQPSPrinter : public TQPaintDevice
 {
 private:
     // TQPrinter uses these

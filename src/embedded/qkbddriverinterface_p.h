@@ -64,7 +64,7 @@
 
 class TQWSKeyboardHandler;
 
-struct Q_EXPORT TQKbdDriverInterface : public TQFeatureListInterface
+struct TQ_EXPORT TQKbdDriverInterface : public TQFeatureListInterface
 {
     virtual TQWSKeyboardHandler* create( const TQString& driver, const TQString& device ) = 0;
 };

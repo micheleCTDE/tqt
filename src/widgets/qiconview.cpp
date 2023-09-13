@@ -166,7 +166,7 @@ static TQPixmap *get_qiv_buffer_pixmap( const TQSize &s )
 
 #ifndef TQT_NO_DRAGANDDROP
 
-class Q_EXPORT TQIconDragData
+class TQ_EXPORT TQIconDragData
 {
 public:
     TQIconDragData();
@@ -184,7 +184,7 @@ public:
     bool operator==( const TQIconDragData &i ) const;
 };
 
-class Q_EXPORT TQIconDragDataItem
+class TQ_EXPORT TQIconDragDataItem
 {
 public:
     TQIconDragDataItem() {}

@@ -47,7 +47,7 @@
 
 #ifndef TQT_NO_HBUTTONGROUP
 
-class Q_EXPORT TQHButtonGroup : public TQButtonGroup
+class TQ_EXPORT TQHButtonGroup : public TQButtonGroup
 {
     TQ_OBJECT
 public:

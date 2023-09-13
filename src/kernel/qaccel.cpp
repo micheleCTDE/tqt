@@ -193,15 +193,15 @@ private:
 };
 TQAccelManager* TQAccelManager::self_ptr = 0;
 
-bool Q_EXPORT tqt_tryAccelEvent( TQWidget* w, TQKeyEvent*  e){
+bool TQ_EXPORT tqt_tryAccelEvent( TQWidget* w, TQKeyEvent*  e){
     return TQAccelManager::self()->tryAccelEvent( w, e );
 }
 
-bool Q_EXPORT tqt_dispatchAccelEvent( TQWidget* w, TQKeyEvent*  e){
+bool TQ_EXPORT tqt_dispatchAccelEvent( TQWidget* w, TQKeyEvent*  e){
     return TQAccelManager::self()->dispatchAccelEvent( w, e );
 }
 
-bool Q_EXPORT tqt_tryComposeUnicode( TQWidget* w, TQKeyEvent*  e){
+bool TQ_EXPORT tqt_tryComposeUnicode( TQWidget* w, TQKeyEvent*  e){
     return TQAccelManager::self()->tryComposeUnicode( w, e );
 }
 
@@ -210,7 +210,7 @@ static bool qt_accel_no_shortcuts = TRUE;
 #else
 static bool qt_accel_no_shortcuts = FALSE;
 #endif
-void Q_EXPORT tqt_setAccelAutoShortcuts(bool b) { qt_accel_no_shortcuts = b; }
+void TQ_EXPORT tqt_setAccelAutoShortcuts(bool b) { qt_accel_no_shortcuts = b; }
 
 /*
     \internal

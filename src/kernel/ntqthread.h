@@ -56,7 +56,7 @@
 
 class TQThreadInstance;
 
-class Q_EXPORT TQThread : public TQt
+class TQ_EXPORT TQThread : public TQt
 {
 public:
     static TQt::HANDLE currentThread();
@@ -142,7 +142,7 @@ public:
     static TQThread* currentThreadObject();
 };
 
-class Q_EXPORT TQEventLoopThread : public TQThread
+class TQ_EXPORT TQEventLoopThread : public TQThread
 {
     public:
         TQEventLoopThread();

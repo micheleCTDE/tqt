@@ -55,13 +55,13 @@
  *****************************************************************************/
 #ifndef TQT_NO_DATASTREAM
 class TQKeySequence;
-Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQKeySequence & );
-Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQKeySequence & );
+TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQKeySequence & );
+TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQKeySequence & );
 #endif
 
 class TQKeySequencePrivate;
 
-class Q_EXPORT TQKeySequence : public TQt
+class TQ_EXPORT TQKeySequence : public TQt
 {
 public:
     TQKeySequence();
@@ -90,14 +90,14 @@ private:
 
     TQKeySequencePrivate* d;
 
-    friend Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQKeySequence & );
-    friend Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQKeySequence & );
+    friend TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQKeySequence & );
+    friend TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQKeySequence & );
     friend class TQAccelManager;
 };
 
 #else
 
-class Q_EXPORT TQKeySequence : public TQt
+class TQ_EXPORT TQKeySequence : public TQt
 {
 public:
     TQKeySequence() {}

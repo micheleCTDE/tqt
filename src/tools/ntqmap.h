@@ -57,7 +57,7 @@
 
 //#define QT_CHECK_MAP_RANGE
 
-struct Q_EXPORT TQMapNodeBase
+struct TQ_EXPORT TQMapNodeBase
 {
     enum Color { Red, Black };
 
@@ -328,7 +328,7 @@ TQ_INLINE_TEMPLATES int TQMapConstIterator<K,T>::dec()
 }
 
 // ### 4.0: rename to something without Private in it. Not really internal.
-class Q_EXPORT TQMapPrivateBase : public TQShared
+class TQ_EXPORT TQMapPrivateBase : public TQShared
 {
 public:
     TQMapPrivateBase() {

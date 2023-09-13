@@ -54,7 +54,7 @@ class TQImageDragData;
 
 #ifndef TQT_NO_MIME
 
-class Q_EXPORT TQDragObject: public TQObject, public TQMimeSource {
+class TQ_EXPORT TQDragObject: public TQObject, public TQMimeSource {
     TQ_OBJECT
 public:
     TQDragObject( TQWidget * dragSource = 0, const char * name = 0 );
@@ -92,7 +92,7 @@ private:
 #endif
 };
 
-class Q_EXPORT TQStoredDrag: public TQDragObject {
+class TQ_EXPORT TQStoredDrag: public TQDragObject {
     TQ_OBJECT
     TQStoredDragData * d;
 
@@ -113,7 +113,7 @@ private:
 #endif
 };
 
-class Q_EXPORT TQTextDrag: public TQDragObject {
+class TQ_EXPORT TQTextDrag: public TQDragObject {
     TQ_OBJECT
     TQTextDragPrivate* d;
 public:
@@ -139,7 +139,7 @@ private:
 #endif
 };
 
-class Q_EXPORT TQImageDrag: public TQDragObject {
+class TQ_EXPORT TQImageDrag: public TQDragObject {
     TQ_OBJECT
     TQImage img;
     TQStrList ofmts;
@@ -167,7 +167,7 @@ private:
 };
 
 
-class Q_EXPORT TQUriDrag: public TQStoredDrag {
+class TQ_EXPORT TQUriDrag: public TQStoredDrag {
     TQ_OBJECT
 
 public:
@@ -196,7 +196,7 @@ private:
 #endif
 };
 
-class Q_EXPORT TQColorDrag : public TQStoredDrag
+class TQ_EXPORT TQColorDrag : public TQStoredDrag
 {
     TQ_OBJECT
     TQColor color;
@@ -227,7 +227,7 @@ typedef TQUriDrag TQUrlDrag;
 // member functions.
 //
 
-class Q_EXPORT TQDragManager: public TQObject {
+class TQ_EXPORT TQDragManager: public TQObject {
     TQ_OBJECT
 
 private:

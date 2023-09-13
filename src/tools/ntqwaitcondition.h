@@ -52,7 +52,7 @@
 class TQWaitConditionPrivate;
 class TQMutex;
 
-class Q_EXPORT TQWaitCondition
+class TQ_EXPORT TQWaitCondition
 {
 public:
     TQWaitCondition();

@@ -75,7 +75,7 @@
 #if defined(QT_PLUGIN)
 #define Q_EXPORT_CODECS_KR
 #else
-#define Q_EXPORT_CODECS_KR Q_EXPORT
+#define Q_EXPORT_CODECS_KR TQ_EXPORT
 #endif
 
 class Q_EXPORT_CODECS_KR TQEucKrCodec : public TQTextCodec {

@@ -52,7 +52,7 @@ struct TQFileInfoCache;
 template <class T> class TQDeepCopy;
 
 
-class Q_EXPORT TQFileInfo
+class TQ_EXPORT TQFileInfo
 {
 public:
     enum PermissionSpec {

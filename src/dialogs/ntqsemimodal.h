@@ -47,7 +47,7 @@
 
 #ifndef TQT_NO_COMPAT
 #ifndef TQT_NO_SEMIMODAL
-class Q_EXPORT TQSemiModal : public TQDialog
+class TQ_EXPORT TQSemiModal : public TQDialog
 {
     TQ_OBJECT
 public:

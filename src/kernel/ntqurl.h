@@ -49,7 +49,7 @@
 
 class TQUrlPrivate;
 
-class Q_EXPORT TQUrl
+class TQ_EXPORT TQUrl
 {
 public:
     TQUrl();

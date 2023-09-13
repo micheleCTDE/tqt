@@ -52,7 +52,7 @@
 class TQStyle;
 class TQStylePluginPrivate;
 
-class Q_EXPORT TQStylePlugin : public TQGPlugin
+class TQ_EXPORT TQStylePlugin : public TQGPlugin
 {
     TQ_OBJECT
 public:

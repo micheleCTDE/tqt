@@ -56,7 +56,7 @@ class TQListBox;
 class TQComboBoxData;
 class TQWheelEvent;
 
-class Q_EXPORT TQComboBox : public TQWidget
+class TQ_EXPORT TQComboBox : public TQWidget
 {
     TQ_OBJECT
     TQ_ENUMS( Policy )

@@ -49,7 +49,7 @@
 
 class TQSemaphorePrivate;
 
-class Q_EXPORT TQSemaphore
+class TQ_EXPORT TQSemaphore
 {
 public:
     TQSemaphore( int );

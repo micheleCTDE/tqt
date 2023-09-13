@@ -48,7 +48,7 @@
 
 class TQBoxLayout;
 
-class Q_EXPORT TQHBox : public TQFrame
+class TQ_EXPORT TQHBox : public TQFrame
 {
     TQ_OBJECT
 public:

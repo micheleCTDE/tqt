@@ -46,7 +46,7 @@
 class TQApplication;
 class TQDesktopWidgetPrivate; /* Don't touch! */
 
-class Q_EXPORT TQDesktopWidget : public TQWidget
+class TQ_EXPORT TQDesktopWidget : public TQWidget
 {
     TQ_OBJECT
 public:

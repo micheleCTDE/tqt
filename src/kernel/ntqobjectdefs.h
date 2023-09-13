@@ -162,11 +162,11 @@ class TQMemberDict;
 
 extern TQMutex *tqt_sharedMetaObjectMutex;
 
-Q_EXPORT void *tqt_find_obj_child( TQObject *, const char *, const char * );
+TQ_EXPORT void *tqt_find_obj_child( TQObject *, const char *, const char * );
 #define Q_CHILD(parent,type,name) \
 	((type*)tqt_find_obj_child(parent,#type,name))
 
-Q_EXPORT void *tqt_inheritedBy( TQMetaObject *super, const TQObject *cls );
+TQ_EXPORT void *tqt_inheritedBy( TQMetaObject *super, const TQObject *cls );
 
 template <typename T>
 TQ_INLINE_TEMPLATES T tqt_cast(const TQObject *object)

@@ -48,10 +48,10 @@
 
 
 #if defined(Q_TEMPLATEDLL)
-//Q_TEMPLATE_EXTERN template class Q_EXPORT TQMemArray<TQPoint>;
+//Q_TEMPLATE_EXTERN template class TQ_EXPORT TQMemArray<TQPoint>;
 #endif
 
-class Q_EXPORT TQPointArray : public TQMemArray<TQPoint>
+class TQ_EXPORT TQPointArray : public TQMemArray<TQPoint>
 {
 public:
     TQPointArray() {}
@@ -101,8 +101,8 @@ protected:
   TQPointArray stream functions
  *****************************************************************************/
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQPointArray & );
-Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQPointArray & );
+TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQPointArray & );
+TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQPointArray & );
 #endif
 
 /*****************************************************************************

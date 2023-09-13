@@ -49,7 +49,7 @@
 
 class TQGridViewPrivate;
 
-class Q_EXPORT TQGridView : public TQScrollView
+class TQ_EXPORT TQGridView : public TQScrollView
 {
     TQ_OBJECT
     TQ_PROPERTY( int numRows READ numRows WRITE setNumRows )

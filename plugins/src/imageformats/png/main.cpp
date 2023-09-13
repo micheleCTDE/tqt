@@ -68,6 +68,6 @@ bool PNGFormat::installIOHandler( const TQString &name )
     return TRUE;
 }
 
-Q_EXPORT_PLUGIN( PNGFormat )
+TQ_EXPORT_PLUGIN( PNGFormat )
 
 #endif // TQT_NO_IMAGEFORMATPLUGIN

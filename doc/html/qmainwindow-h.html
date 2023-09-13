@@ -93,7 +93,7 @@ class TQMainWindowPrivate;
 class TQMainWindowLayout;
 class TQPopupMenu;
 
-class Q_EXPORT TQMainWindow: public TQWidget
+class TQ_EXPORT TQMainWindow: public TQWidget
 {
     TQ_OBJECT
     TQ_PROPERTY( bool rightJustification READ rightJustification WRITE setRightJustification DESIGNABLE false )
@@ -288,8 +288,8 @@ inline void TQMainWindow::setToolBarsMovable( bool b )
 #endif
 
 #ifndef TQT_NO_TEXTSTREAM
-Q_EXPORT TQTextStream &amp;operator&lt;&lt;( TQTextStream &amp;, const TQMainWindow &amp; );
-Q_EXPORT TQTextStream &amp;operator&gt;&gt;( TQTextStream &amp;, TQMainWindow &amp; );
+TQ_EXPORT TQTextStream &amp;operator&lt;&lt;( TQTextStream &amp;, const TQMainWindow &amp; );
+TQ_EXPORT TQTextStream &amp;operator&gt;&gt;( TQTextStream &amp;, TQMainWindow &amp; );
 #endif
 
 #endif // TQT_NO_MAINWINDOW

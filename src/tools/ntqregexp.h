@@ -49,7 +49,7 @@
 class TQRegExpEngine;
 struct TQRegExpPrivate;
 
-class Q_EXPORT TQRegExp
+class TQ_EXPORT TQRegExp
 {
 public:
     enum CaretMode { CaretAtZero, CaretAtOffset, CaretWontMatch };

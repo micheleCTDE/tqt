@@ -58,7 +58,7 @@
 
     Writing a SQL plugin is achieved by subclassing this base class,
     reimplementing the pure virtual functions keys() and create(), and
-    exporting the class with the \c Q_EXPORT_PLUGIN macro. See the SQL
+    exporting the class with the \c TQ_EXPORT_PLUGIN macro. See the SQL
     plugins that come with TQt for example implementations (in the
     \c{plugins/src/sqldrivers} subdirectory of the source
     distribution). Read the \link plugins-howto.html plugins
@@ -138,7 +138,7 @@ TQSqlDriver *TQSqlDriverPluginPrivate::create( const TQString &key )
 
 /*!
     Constructs a SQL driver plugin. This is invoked automatically by
-    the \c Q_EXPORT_PLUGIN macro.
+    the \c TQ_EXPORT_PLUGIN macro.
 */
 
 TQSqlDriverPlugin::TQSqlDriverPlugin()

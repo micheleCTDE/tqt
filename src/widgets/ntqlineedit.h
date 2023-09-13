@@ -56,7 +56,7 @@ class TQPopupMenu;
 class TQTextParagraph;
 class TQTextCursor;
 
-class Q_EXPORT TQLineEdit : public TQFrame
+class TQ_EXPORT TQLineEdit : public TQFrame
 {
     TQ_OBJECT
     TQ_ENUMS( EchoMode )

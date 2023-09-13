@@ -50,7 +50,7 @@
 
 class TQMimeSource;
 
-class Q_EXPORT TQClipboard : public TQObject
+class TQ_EXPORT TQClipboard : public TQObject
 {
     TQ_OBJECT
 private:

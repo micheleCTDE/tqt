@@ -50,7 +50,7 @@ class TQColor;
 class TQCursor;
 
 
-class Q_EXPORT TQt {
+class TQ_EXPORT TQt {
 public:
     QT_STATIC_CONST TQColor & color0;
     QT_STATIC_CONST TQColor & color1;
@@ -1017,7 +1017,7 @@ public:
 };
 
 
-class Q_EXPORT TQInternal {
+class TQ_EXPORT TQInternal {
 public:
     enum PaintDeviceFlags {
 	UndefinedDevice = 0x00,

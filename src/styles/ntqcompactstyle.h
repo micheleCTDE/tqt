@@ -50,7 +50,7 @@
 #if defined(QT_PLUGIN)
 #define Q_EXPORT_STYLE_COMPACT
 #else
-#define Q_EXPORT_STYLE_COMPACT Q_EXPORT
+#define Q_EXPORT_STYLE_COMPACT TQ_EXPORT
 #endif
 
 class Q_EXPORT_STYLE_COMPACT TQCompactStyle : public TQWindowsStyle

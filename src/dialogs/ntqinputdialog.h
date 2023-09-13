@@ -53,7 +53,7 @@ class TQSpinBox;
 class TQComboBox;
 class TQInputDialogPrivate;
 
-class Q_EXPORT TQInputDialog : public TQDialog
+class TQ_EXPORT TQInputDialog : public TQDialog
 {
     TQ_OBJECT
 

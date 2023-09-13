@@ -46,7 +46,7 @@
 #endif // QT_H
 
 
-class Q_EXPORT TQGVector : public TQPtrCollection	// generic vector
+class TQ_EXPORT TQGVector : public TQPtrCollection	// generic vector
 {
 friend class TQGList;				// needed by TQGList::toVector
 public:
@@ -117,8 +117,8 @@ private:
  *****************************************************************************/
 
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQGVector & );
-Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQGVector & );
+TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQGVector & );
+TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQGVector & );
 #endif
 
 #endif // TQGVECTOR_H

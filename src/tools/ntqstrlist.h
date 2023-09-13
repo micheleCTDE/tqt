@@ -55,7 +55,7 @@ class TQStrListIterator : public TQPtrListIterator<char>
 typedef TQPtrListIterator<char> TQStrListIterator;
 #endif
 
-class Q_EXPORT TQStrList : public TQPtrList<char>
+class TQ_EXPORT TQStrList : public TQPtrList<char>
 {
 public:
     TQStrList( bool deepCopies=TRUE ) { dc = deepCopies; del_item = deepCopies; }
@@ -78,7 +78,7 @@ private:
 };
 
 
-class Q_EXPORT TQStrIList : public TQStrList	// case insensitive string list
+class TQ_EXPORT TQStrIList : public TQStrList	// case insensitive string list
 {
 public:
     TQStrIList( bool deepCopies=TRUE ) : TQStrList( deepCopies ) {}

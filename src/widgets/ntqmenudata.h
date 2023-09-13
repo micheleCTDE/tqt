@@ -59,7 +59,7 @@ class TQObject;
 class TQCustomMenuItem;
 class TQMenuItemData;
 
-class Q_EXPORT TQMenuItem			// internal menu item class
+class TQ_EXPORT TQMenuItem			// internal menu item class
 {
 friend class TQMenuData;
 public:
@@ -137,7 +137,7 @@ typedef TQPtrList<TQMenuItem>	 TQMenuItemList;
 typedef TQPtrListIterator<TQMenuItem> TQMenuItemListIt;
 
 
-class Q_EXPORT TQCustomMenuItem : public TQt
+class TQ_EXPORT TQCustomMenuItem : public TQt
 {
 public:
     TQCustomMenuItem();
@@ -151,7 +151,7 @@ public:
 };
 
 
-class Q_EXPORT TQMenuData			// menu data class
+class TQ_EXPORT TQMenuData			// menu data class
 {
 friend class TQMenuBar;
 friend class TQPopupMenu;

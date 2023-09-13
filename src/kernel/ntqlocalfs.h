@@ -48,7 +48,7 @@
 
 #ifndef TQT_NO_NETWORKPROTOCOL
 
-class Q_EXPORT TQLocalFs : public TQNetworkProtocol
+class TQ_EXPORT TQLocalFs : public TQNetworkProtocol
 {
     TQ_OBJECT
 

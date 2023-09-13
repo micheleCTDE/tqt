@@ -58,7 +58,7 @@ bool tqt_resolve_symlinks = FALSE;
 #endif
 
 #if defined(Q_WS_WIN)
-extern Q_EXPORT int qt_ntfs_permission_lookup;
+extern TQ_EXPORT int qt_ntfs_permission_lookup;
 #endif
 
 int main(int argc, char **argv)

@@ -53,7 +53,7 @@ class TQTipManager;
 class TQIconViewToolTip;
 class TQListViewToolTip;
 
-class Q_EXPORT TQToolTipGroup: public TQObject
+class TQ_EXPORT TQToolTipGroup: public TQObject
 {
     TQ_OBJECT
     TQ_PROPERTY( bool delay READ delay WRITE setDelay )
@@ -88,7 +88,7 @@ private:	// Disabled copy constructor and operator=
 };
 
 
-class Q_EXPORT TQToolTip: public TQt
+class TQ_EXPORT TQToolTip: public TQt
 {
 public:
     TQToolTip( TQWidget *, TQToolTipGroup * = 0 );

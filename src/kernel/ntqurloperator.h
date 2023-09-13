@@ -54,7 +54,7 @@
 class TQUrlInfo;
 class TQUrlOperatorPrivate;
 
-class Q_EXPORT TQUrlOperator : public TQObject, public TQUrl
+class TQ_EXPORT TQUrlOperator : public TQObject, public TQUrl
 {
     friend class TQNetworkProtocol;
 

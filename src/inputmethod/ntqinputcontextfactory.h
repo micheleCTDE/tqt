@@ -45,7 +45,7 @@
 class TQInputContext;
 class TQWidget;
 
-class Q_EXPORT TQInputContextFactory
+class TQ_EXPORT TQInputContextFactory
 {
 public:
     static TQStringList keys();

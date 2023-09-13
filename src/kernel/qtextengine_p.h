@@ -292,7 +292,7 @@ private:
 
 class TQFontPrivate;
 
-class Q_EXPORT TQTextEngine {
+class TQ_EXPORT TQTextEngine {
 public:
     TQTextEngine( const TQString &str, TQFontPrivate *f );
     ~TQTextEngine();

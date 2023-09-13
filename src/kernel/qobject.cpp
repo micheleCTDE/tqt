@@ -261,7 +261,7 @@ TQSenderObjectList::~TQSenderObjectList() {
 	delete listMutex;
 }
 
-class Q_EXPORT TQMetaCallEvent : public TQEvent
+class TQ_EXPORT TQMetaCallEvent : public TQEvent
 {
 public:
     enum MetaCallType {
@@ -511,7 +511,7 @@ TQThread* TQObject::contextThreadObject() const
 /*
   Preliminary signal spy
  */
-Q_EXPORT TQObject* tqt_preliminary_signal_spy = 0;
+TQ_EXPORT TQObject* tqt_preliminary_signal_spy = 0;
 static TQObject* qt_spy_signal_sender = 0;
 
 static void qt_spy_signal( TQObject* sender, int signal, TQUObject* o )

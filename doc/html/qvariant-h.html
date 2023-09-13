@@ -118,7 +118,7 @@ template &lt;class Key, class T&gt; class TQMap;
 template &lt;class Key, class T&gt; class TQMapConstIterator;
 #endif
 
-class Q_EXPORT TQVariant
+class TQ_EXPORT TQVariant
 {
 public:
     enum Type {
@@ -422,10 +422,10 @@ inline TQMapConstIterator&lt;TQString,TQVariant&gt; TQVariant::mapFind( const TQ
 #endif
 
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream&amp; operator&gt;&gt; ( TQDataStream&amp; s, TQVariant&amp; p );
-Q_EXPORT TQDataStream&amp; operator&lt;&lt; ( TQDataStream&amp; s, const TQVariant&amp; p );
-Q_EXPORT TQDataStream&amp; operator&gt;&gt; ( TQDataStream&amp; s, TQVariant::Type&amp; p );
-Q_EXPORT TQDataStream&amp; operator&lt;&lt; ( TQDataStream&amp; s, const TQVariant::Type p );
+TQ_EXPORT TQDataStream&amp; operator&gt;&gt; ( TQDataStream&amp; s, TQVariant&amp; p );
+TQ_EXPORT TQDataStream&amp; operator&lt;&lt; ( TQDataStream&amp; s, const TQVariant&amp; p );
+TQ_EXPORT TQDataStream&amp; operator&gt;&gt; ( TQDataStream&amp; s, TQVariant::Type&amp; p );
+TQ_EXPORT TQDataStream&amp; operator&lt;&lt; ( TQDataStream&amp; s, const TQVariant::Type p );
 #endif
 
 #endif //TQT_NO_VARIANT

@@ -64,7 +64,7 @@
 
 class TQScreen;
 
-struct Q_EXPORT TQGfxDriverInterface : public TQFeatureListInterface
+struct TQ_EXPORT TQGfxDriverInterface : public TQFeatureListInterface
 {
     virtual TQScreen* create( const TQString& driver, int displayId ) = 0;
 };

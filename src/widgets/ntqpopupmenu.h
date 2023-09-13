@@ -49,7 +49,7 @@
 #ifndef TQT_NO_POPUPMENU
 class TQPopupMenuPrivate;
 
-class Q_EXPORT TQPopupMenu : public TQFrame, public TQMenuData
+class TQ_EXPORT TQPopupMenu : public TQFrame, public TQMenuData
 {
     TQ_OBJECT
     TQ_PROPERTY( bool checkable READ isCheckable WRITE setCheckable )

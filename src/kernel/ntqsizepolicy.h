@@ -47,7 +47,7 @@
 
 // Documentation is in qabstractlayout.cpp.
 
-class Q_EXPORT TQSizePolicy
+class TQ_EXPORT TQSizePolicy
 {
 private:
     enum SizePolicy_Internal { HSize = 6, HMask = 0x3f, VMask = HMask << HSize,

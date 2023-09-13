@@ -59,7 +59,7 @@
 
     Writing a style plugin is achieved by subclassing this base class,
     reimplementing the pure virtual functions keys() and create(), and
-    exporting the class with the \c Q_EXPORT_PLUGIN macro. See the
+    exporting the class with the \c TQ_EXPORT_PLUGIN macro. See the
     \link plugins-howto.html plugins documentation\endlink for an
     example.
 */
@@ -163,7 +163,7 @@ bool TQStylePluginPrivate::canUnload() const
 
 /*!
     Constructs a style plugin. This is invoked automatically by the
-    \c Q_EXPORT_PLUGIN macro.
+    \c TQ_EXPORT_PLUGIN macro.
 */
 TQStylePlugin::TQStylePlugin()
     : TQGPlugin( (TQStyleFactoryInterface*)(d = new TQStylePluginPrivate( this )) )

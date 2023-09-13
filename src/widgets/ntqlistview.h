@@ -63,7 +63,7 @@ class TQMimeSource;
 class TQLineEdit;
 class TQListViewToolTip;
 
-class Q_EXPORT TQListViewItem : public TQt
+class TQ_EXPORT TQListViewItem : public TQt
 {
     friend class TQListViewItemIterator;
     friend class TQListViewToolTip;
@@ -234,7 +234,7 @@ private:
 
 class TQCheckListItem;
 
-class Q_EXPORT TQListView: public TQScrollView
+class TQ_EXPORT TQListView: public TQScrollView
 {
     friend class TQListViewItemIterator;
     friend class TQListViewItem;
@@ -468,7 +468,7 @@ private:	// Disabled copy constructor and operator=
 };
 
 
-class Q_EXPORT TQCheckListItem : public TQListViewItem
+class TQ_EXPORT TQCheckListItem : public TQListViewItem
 {
 public:
     enum Type { RadioButton,
@@ -540,7 +540,7 @@ private:
     TQCheckListItemPrivate *d;
 };
 
-class Q_EXPORT TQListViewItemIterator
+class TQ_EXPORT TQListViewItemIterator
 {
     friend struct TQListViewPrivate;
     friend class TQListView;

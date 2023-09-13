@@ -72,7 +72,7 @@ class TQIconDragPrivate;
 
 #ifndef TQT_NO_DRAGANDDROP
 
-class Q_EXPORT TQIconDragItem
+class TQ_EXPORT TQIconDragItem
 {
 public:
     TQIconDragItem();
@@ -86,7 +86,7 @@ private:
 
 };
 
-class Q_EXPORT TQIconDrag : public TQDragObject
+class TQ_EXPORT TQIconDrag : public TQDragObject
 {
     TQ_OBJECT
 public:
@@ -116,7 +116,7 @@ private:
 class TQIconViewToolTip;
 class TQIconViewItemPrivate;
 
-class Q_EXPORT TQIconViewItem : public TQt
+class TQ_EXPORT TQIconViewItem : public TQt
 {
     friend class TQIconView;
     friend class TQIconViewToolTip;
@@ -263,7 +263,7 @@ private:
 
 class TQIconViewPrivate;          /* don't touch */
 
-class Q_EXPORT TQIconView : public TQScrollView
+class TQ_EXPORT TQIconView : public TQScrollView
 {
     friend class TQIconViewItem;
     friend class TQIconViewPrivate;

@@ -3405,7 +3405,7 @@ void TQFileDialog::rereadDir()
 */
 
 extern bool tqt_resolve_symlinks; // defined in qapplication.cpp
-bool Q_EXPORT tqt_use_native_dialogs = TRUE;
+bool TQ_EXPORT tqt_use_native_dialogs = TRUE;
 
 /*!
   This is a convenience static function that returns an existing file

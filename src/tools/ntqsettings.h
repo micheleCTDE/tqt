@@ -51,7 +51,7 @@
 class TQSettingsPrivate;
 
 
-class Q_EXPORT TQSettings
+class TQ_EXPORT TQSettings
 {
 public:
     enum Format {

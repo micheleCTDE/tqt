@@ -48,7 +48,7 @@
 class TQString;
 class TQStyle;
 
-class Q_EXPORT TQStyleFactory
+class TQ_EXPORT TQStyleFactory
 {
 public:
 #ifndef TQT_NO_STRINGLIST

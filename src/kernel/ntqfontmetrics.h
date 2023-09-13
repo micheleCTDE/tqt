@@ -53,7 +53,7 @@ class TQFontEngine;
 class TQTextCodec;
 class TQTextParag;
 
-class Q_EXPORT TQFontMetrics
+class TQ_EXPORT TQFontMetrics
 {
 public:
     TQFontMetrics( const TQFont & );

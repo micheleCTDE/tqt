@@ -50,7 +50,7 @@
 class TQPushButtonPrivate;
 class TQPopupMenu;
 
-class Q_EXPORT TQPushButton : public TQButton
+class TQ_EXPORT TQPushButton : public TQButton
 {
     TQ_OBJECT
 

@@ -89,7 +89,7 @@ typedef TQMapIterator<TQString, TQVariant> TQStringVariantMapIterator;
 typedef TQMapConstIterator<TQString, TQVariant> TQStringVariantMapConstIterator;
 #endif
 
-class Q_EXPORT TQVariant
+class TQ_EXPORT TQVariant
 {
 public:
     enum Type {
@@ -385,10 +385,10 @@ inline TQMapConstIterator<TQString,TQVariant> TQVariant::mapFind( const TQString
 #endif
 
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream& operator>> ( TQDataStream& s, TQVariant& p );
-Q_EXPORT TQDataStream& operator<< ( TQDataStream& s, const TQVariant& p );
-Q_EXPORT TQDataStream& operator>> ( TQDataStream& s, TQVariant::Type& p );
-Q_EXPORT TQDataStream& operator<< ( TQDataStream& s, const TQVariant::Type p );
+TQ_EXPORT TQDataStream& operator>> ( TQDataStream& s, TQVariant& p );
+TQ_EXPORT TQDataStream& operator<< ( TQDataStream& s, const TQVariant& p );
+TQ_EXPORT TQDataStream& operator>> ( TQDataStream& s, TQVariant::Type& p );
+TQ_EXPORT TQDataStream& operator<< ( TQDataStream& s, const TQVariant::Type p );
 #endif
 
 #endif //TQT_NO_VARIANT
