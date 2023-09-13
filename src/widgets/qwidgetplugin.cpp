@@ -61,7 +61,7 @@
     Writing a widget plugin is achieved by subclassing this base
     class, reimplementing the pure virtual functions keys(), create(),
     group(), iconSet(), includeFile(), toolTip(), whatsThis() and
-    isContainer(), and exporting the class with the \c Q_EXPORT_PLUGIN
+    isContainer(), and exporting the class with the \c TQ_EXPORT_PLUGIN
     macro.
 
     See the \link designer-manual.book TQt Designer manual's\endlink,
@@ -351,7 +351,7 @@ TQString TQWidgetPluginPrivate::createCode( const TQString &key, const TQString 
 
 /*!
     Constructs a widget plugin. This is invoked automatically by the
-    \c Q_EXPORT_PLUGIN macro.
+    \c TQ_EXPORT_PLUGIN macro.
 */
 TQWidgetPlugin::TQWidgetPlugin()
     : TQGPlugin( (TQWidgetFactoryInterface*)(d = new TQWidgetPluginPrivate( this )) )
@@ -461,7 +461,7 @@ bool TQWidgetPlugin::isContainer( const TQString & ) const
     subclassing this base class. First by reimplementing
     TQWidgetPlugin's pure virtual functions keys(), create(), group(),
     iconSet(), includeFile(), toolTip(), whatsThis() and
-    isContainer(), and exporting the class with the \c Q_EXPORT_PLUGIN
+    isContainer(), and exporting the class with the \c TQ_EXPORT_PLUGIN
     macro. In addition containerOfWidget(), isPassiveInteractor() and
     supportsPages() must be reimplemented. If the widget
     supportsPages(), count(), currentIndex(), pageLabel(), page(),
@@ -475,7 +475,7 @@ bool TQWidgetPlugin::isContainer( const TQString & ) const
 
 /*!
     Constructs a complex container widget plugin. This is invoked
-    automatically by the \c Q_EXPORT_PLUGIN macro.
+    automatically by the \c TQ_EXPORT_PLUGIN macro.
 */
 
 TQWidgetContainerPlugin::TQWidgetContainerPlugin()

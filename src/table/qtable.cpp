@@ -70,7 +70,7 @@
 static bool qt_update_cell_widget = TRUE;
 static bool qt_table_clipper_enabled = TRUE;
 #ifndef QT_INTERNAL_TABLE
-Q_EXPORT
+TQ_EXPORT
 #endif
 void tqt_set_table_clipper_enabled( bool enabled )
 {

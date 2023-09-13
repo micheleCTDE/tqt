@@ -68,7 +68,7 @@ class TQTextCodec;
 #endif
 
 
-struct Q_EXPORT TQTextCodecFactoryInterface : public TQFeatureListInterface
+struct TQ_EXPORT TQTextCodecFactoryInterface : public TQFeatureListInterface
 {
     virtual TQTextCodec *createForMib( int mib ) = 0;
     virtual TQTextCodec *createForName( const TQString &name ) = 0;

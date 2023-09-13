@@ -51,19 +51,19 @@ class TQTextCodec;
 class TQIODevice;
 class TQFont;
 
-class Q_EXPORT TQTextEncoder {
+class TQ_EXPORT TQTextEncoder {
 public:
     virtual ~TQTextEncoder();
     virtual TQCString fromUnicode(const TQString& uc, int& lenInOut) = 0;
 };
 
-class Q_EXPORT TQTextDecoder {
+class TQ_EXPORT TQTextDecoder {
 public:
     virtual ~TQTextDecoder();
     virtual TQString toUnicode(const char* chars, int len) = 0;
 };
 
-class Q_EXPORT TQTextCodec {
+class TQ_EXPORT TQTextCodec {
 public:
     virtual ~TQTextCodec();
 

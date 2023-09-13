@@ -109,7 +109,7 @@ to make available as a plugin. The required code is straightforward:
 	}
     };
 
-    Q_EXPORT_PLUGIN( MyStylePlugin )
+    TQ_EXPORT_PLUGIN( MyStylePlugin )
 \endcode
 
 (Note that QStyleFactory is case-insensitive, and the lower case

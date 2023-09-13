@@ -51,7 +51,7 @@
 #if !defined( TQT_MODULE_WORKSPACE ) || defined( QT_INTERNAL_WORKSPACE )
 #define TQM_EXPORT_WORKSPACE
 #else
-#define TQM_EXPORT_WORKSPACE Q_EXPORT
+#define TQM_EXPORT_WORKSPACE TQ_EXPORT
 #endif
 
 class TQWorkspaceChild;

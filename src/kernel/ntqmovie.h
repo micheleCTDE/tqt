@@ -51,7 +51,7 @@ class TQDataSource;
 class TQObject;
 class TQMoviePrivate;
 
-class Q_EXPORT TQMovie {
+class TQ_EXPORT TQMovie {
 public:
     TQMovie();
     TQMovie(int bufsize);

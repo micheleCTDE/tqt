@@ -97,7 +97,7 @@ typedef struct _GUID
 #endif
 
 
-struct Q_EXPORT TQUuid
+struct TQ_EXPORT TQUuid
 {
     enum Variant {
 	VarUnknown	=-1,
@@ -223,8 +223,8 @@ struct Q_EXPORT TQUuid
 };
 
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQUuid &amp; );
-Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQUuid &amp; );
+TQ_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQUuid &amp; );
+TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQUuid &amp; );
 #endif
 
 #endif //TQUUID_H

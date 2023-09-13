@@ -73,7 +73,7 @@ class TQInputContext;
 #define IID_QInputContextFactory TQUuid(0x9ef05c7f, 0x0272, 0x11d9, 0x84, 0x6c, 0x00, 0x0d, 0x60, 0x77, 0xa7, 0x8d)
 #endif
 
-struct Q_EXPORT TQInputContextFactoryInterface : public TQFeatureListInterface
+struct TQ_EXPORT TQInputContextFactoryInterface : public TQFeatureListInterface
 {
     virtual TQInputContext *create( const TQString &key ) = 0;
     virtual TQStringList languages( const TQString &key ) = 0;

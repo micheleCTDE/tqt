@@ -45,7 +45,7 @@
 #include "ntqglobal.h"
 #endif // QT_H
 
-class Q_EXPORT TQThreadStorageData
+class TQ_EXPORT TQThreadStorageData
 {
 public:
     TQThreadStorageData( void (*func)(void *) );

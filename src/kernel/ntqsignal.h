@@ -47,7 +47,7 @@
 #endif // QT_H
 
 
-class Q_EXPORT TQSignal : public TQObject
+class TQ_EXPORT TQSignal : public TQObject
 {
     TQ_OBJECT
 

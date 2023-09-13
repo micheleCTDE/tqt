@@ -68,7 +68,7 @@
 
 class TQImage;
 
-struct Q_EXPORT TQImageFormatInterface : public TQFeatureListInterface
+struct TQ_EXPORT TQImageFormatInterface : public TQFeatureListInterface
 {
     virtual TQRESULT loadImage( const TQString &format, const TQString &filename, TQImage * ) = 0;
     virtual TQRESULT saveImage( const TQString &format, const TQString &filename, const TQImage & ) = 0;

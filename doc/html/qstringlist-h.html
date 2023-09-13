@@ -90,11 +90,11 @@ template &lt;class T&gt; class TQDeepCopy;
 
 #if defined(Q_TEMPLATEDLL)
 // MOC_SKIP_BEGIN
-//Q_TEMPLATE_EXTERN template class Q_EXPORT TQValueList&lt;TQString&gt;; 
+//Q_TEMPLATE_EXTERN template class TQ_EXPORT TQValueList&lt;TQString&gt;; 
 // MOC_SKIP_END
 #endif
 
-class Q_EXPORT TQStringList : public TQValueList&lt;TQString&gt;
+class TQ_EXPORT TQStringList : public TQValueList&lt;TQString&gt;
 {
 public:
     TQStringList() { }
@@ -134,8 +134,8 @@ protected:
 
 #ifndef TQT_NO_DATASTREAM
 class TQDataStream;
-extern Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQStringList&amp; );
-extern Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQStringList&amp; );
+extern TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQStringList&amp; );
+extern TQ_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQStringList&amp; );
 #endif
 
 #endif // TQT_NO_STRINGLIST

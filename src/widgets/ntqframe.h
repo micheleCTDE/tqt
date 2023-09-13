@@ -47,7 +47,7 @@
 
 #ifndef TQT_NO_FRAME
 
-class Q_EXPORT TQFrame : public TQWidget
+class TQ_EXPORT TQFrame : public TQWidget
 {
     TQ_OBJECT
     TQ_ENUMS( Shape Shadow )

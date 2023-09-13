@@ -208,7 +208,7 @@ Window qt_XCreateSimpleWindow( const TQWidget *creator,
 void qt_XDestroyWindow( const TQWidget *destroyer,
 			Display *display, Window window );
 
-Q_EXPORT void tqt_x11_enforce_cursor( TQWidget * w )
+TQ_EXPORT void tqt_x11_enforce_cursor( TQWidget * w )
 {
     if ( w->testWState( TQt::WState_OwnCursor ) ) {
 	TQCursor * oc = TQApplication::overrideCursor();
@@ -226,7 +226,7 @@ Q_EXPORT void tqt_x11_enforce_cursor( TQWidget * w )
     }
 }
 
-Q_EXPORT void tqt_wait_for_window_manager( TQWidget* w )
+TQ_EXPORT void tqt_wait_for_window_manager( TQWidget* w )
 {
     TQApplication::flushX();
     XEvent ev;

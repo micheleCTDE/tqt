@@ -51,7 +51,7 @@ class TQToolButton;
 class TQPopupMenu;
 class TQStyleSheet;
 
-class Q_EXPORT TQWhatsThis: public TQt
+class TQ_EXPORT TQWhatsThis: public TQt
 {
 public:
     TQWhatsThis( TQWidget *);

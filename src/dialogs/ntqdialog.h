@@ -52,7 +52,7 @@ TQ_OBJECT
 class TQPushButton;
 class TQDialogPrivate;
 
-class Q_EXPORT TQDialog : public TQWidget
+class TQ_EXPORT TQDialog : public TQWidget
 {
 friend class TQPushButton;
     TQ_OBJECT

@@ -65,7 +65,7 @@ class TQStyle;
 #define IID_QStyleFactory TQUuid(0xfc1b6ebe, 0x53c, 0x49c1, 0xa4, 0x83, 0xc3, 0x77, 0x73, 0x9a, 0xb9, 0xa5)
 #endif
 
-struct Q_EXPORT TQStyleFactoryInterface : public TQFeatureListInterface
+struct TQ_EXPORT TQStyleFactoryInterface : public TQFeatureListInterface
 {
     virtual TQStyle* create( const TQString& style ) = 0;
 };

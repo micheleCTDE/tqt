@@ -51,7 +51,7 @@ class TQGroupBox;
 class TQPrintDialogPrivate;
 class TQListView;
 
-class Q_EXPORT TQPrintDialog : public TQDialog
+class TQ_EXPORT TQPrintDialog : public TQDialog
 {
     TQ_OBJECT
 public:

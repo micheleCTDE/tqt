@@ -436,12 +436,12 @@ TQString TQStringList::join( const TQString &sep ) const
 }
 
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream &operator>>( TQDataStream & s, TQStringList& l )
+TQ_EXPORT TQDataStream &operator>>( TQDataStream & s, TQStringList& l )
 {
     return s >> (TQValueList<TQString>&)l;
 }
 
-Q_EXPORT TQDataStream &operator<<( TQDataStream & s, const TQStringList& l )
+TQ_EXPORT TQDataStream &operator<<( TQDataStream & s, const TQStringList& l )
 {
     return s << (const TQValueList<TQString>&)l;
 }

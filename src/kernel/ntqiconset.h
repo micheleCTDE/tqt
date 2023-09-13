@@ -52,7 +52,7 @@ class TQIconFactory;
 class TQIconSetPrivate;
 
 // ### Remove all 'virtual' functions in TQIconSet (but not TQIconFactory) in TQt 4.0
-class Q_EXPORT TQIconSet
+class TQ_EXPORT TQIconSet
 {
 public:
     // the implementation makes assumptions about the value of these
@@ -101,7 +101,7 @@ private:
     TQIconSetPrivate *d;
 };
 
-class Q_EXPORT TQIconFactory : private TQShared
+class TQ_EXPORT TQIconFactory : private TQShared
 {
 public:
     TQIconFactory();

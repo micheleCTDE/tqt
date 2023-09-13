@@ -59,7 +59,7 @@
 
 #ifndef TQT_NO_COMPONENT
 
-class Q_EXPORT TQComponentFactory
+class TQ_EXPORT TQComponentFactory
 {
 public:
     static TQRESULT createInstance( const TQString &cid, const TQUuid &iid, TQUnknownInterface** instance, TQUnknownInterface *outer = 0 );

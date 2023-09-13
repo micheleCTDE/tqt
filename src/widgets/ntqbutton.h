@@ -53,7 +53,7 @@ class TQButtonGroup;
 class TQToolBar;
 class TQButtonData;
 
-class Q_EXPORT TQButton : public TQWidget
+class TQ_EXPORT TQButton : public TQWidget
 {
     TQ_OBJECT
     TQ_ENUMS( ToggleType ToggleState )

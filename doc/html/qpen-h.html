@@ -83,7 +83,7 @@ body { background: #ffffff; color: black; }
 #endif // QT_H
 
 
-class Q_EXPORT TQPen: public TQt
+class TQ_EXPORT TQPen: public TQt
 {
 public:
     TQPen();
@@ -131,8 +131,8 @@ private:
   TQPen stream functions
  *****************************************************************************/
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQPen &amp; );
-Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQPen &amp; );
+TQ_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQPen &amp; );
+TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQPen &amp; );
 #endif
 
 #endif // TQPEN_H

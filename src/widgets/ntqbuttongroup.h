@@ -52,7 +52,7 @@ class TQButton;
 class TQButtonList;
 
 
-class Q_EXPORT TQButtonGroup : public TQGroupBox
+class TQ_EXPORT TQButtonGroup : public TQGroupBox
 {
     TQ_OBJECT
     TQ_PROPERTY( bool exclusive READ isExclusive WRITE setExclusive )

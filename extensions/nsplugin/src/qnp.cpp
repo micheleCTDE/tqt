@@ -212,8 +212,8 @@ static int qnps_no_call_back = 0;
 
 #ifdef Q_WS_WIN
 // defined in qapplication_win.cpp
-Q_EXPORT extern bool qt_win_use_simple_timers;
-Q_EXPORT void qWinProcessConfigRequests();
+TQ_EXPORT extern bool qt_win_use_simple_timers;
+TQ_EXPORT void qWinProcessConfigRequests();
 static HHOOK hhook = 0;
 
 LRESULT CALLBACK FilterProc( int nCode, WPARAM wParam, LPARAM lParam )

@@ -56,7 +56,7 @@ class TQStatusBar;
 class TQPopupMenu;
 class TQToolTipGroup;
 
-class Q_EXPORT TQAction : public TQObject
+class TQ_EXPORT TQAction : public TQObject
 {
     TQ_OBJECT
     TQ_PROPERTY( bool toggleAction READ isToggleAction WRITE setToggleAction)
@@ -151,7 +151,7 @@ private:
 #endif
 };
 
-class Q_EXPORT TQActionGroup : public TQAction
+class TQ_EXPORT TQActionGroup : public TQAction
 {
     TQ_OBJECT
     TQ_PROPERTY( bool exclusive READ isExclusive WRITE setExclusive )

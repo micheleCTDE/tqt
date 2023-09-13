@@ -50,7 +50,7 @@
 
 #include "ntqpalette.h"
 
-class Q_EXPORT TQInterlaceStyle : public TQMotifStyle
+class TQ_EXPORT TQInterlaceStyle : public TQMotifStyle
 {
 public:
     TQInterlaceStyle();

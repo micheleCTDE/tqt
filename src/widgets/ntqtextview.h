@@ -47,7 +47,7 @@
 
 #ifndef TQT_NO_TEXTVIEW
 
-class Q_EXPORT TQTextView : public TQTextEdit
+class TQ_EXPORT TQTextView : public TQTextEdit
 {
     TQ_OBJECT
     TQ_OVERRIDE( int undoDepth DESIGNABLE false SCRIPTABLE false )

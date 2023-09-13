@@ -51,7 +51,7 @@
 class TQWidget;
 class TQSqlPropertyMapPrivate;
 
-class Q_EXPORT TQSqlPropertyMap {
+class TQ_EXPORT TQSqlPropertyMap {
 public:
     TQSqlPropertyMap();
     virtual ~TQSqlPropertyMap();

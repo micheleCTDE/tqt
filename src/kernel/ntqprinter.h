@@ -55,7 +55,7 @@
 
 class TQPrinterPrivate;
 
-class Q_EXPORT TQPrinter : public TQPaintDevice
+class TQ_EXPORT TQPrinter : public TQPaintDevice
 {
 public:
     enum PrinterMode { ScreenResolution, PrinterResolution, HighResolution, Compatible };

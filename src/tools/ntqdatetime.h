@@ -52,7 +52,7 @@
   TQDate class
  *****************************************************************************/
 
-class Q_EXPORT TQDate
+class TQ_EXPORT TQDate
 {
 public:
     TQDate() { jd = 0; }
@@ -114,8 +114,8 @@ private:
     uint	 jd;
     friend class TQDateTime;
 #ifndef TQT_NO_DATASTREAM
-    friend Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQDate & );
-    friend Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQDate & );
+    friend TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQDate & );
+    friend TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQDate & );
 #endif
 };
 
@@ -124,7 +124,7 @@ private:
   TQTime class
  *****************************************************************************/
 
-class Q_EXPORT TQTime
+class TQ_EXPORT TQTime
 {
 public:
     TQTime() { ds=0; }				// set null time
@@ -175,8 +175,8 @@ private:
     uint   ds;
     friend class TQDateTime;
 #ifndef TQT_NO_DATASTREAM
-    friend Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQTime & );
-    friend Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQTime & );
+    friend TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQTime & );
+    friend TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQTime & );
 #endif
 };
 
@@ -185,7 +185,7 @@ private:
   TQDateTime class
  *****************************************************************************/
 
-class Q_EXPORT TQDateTime
+class TQ_EXPORT TQDateTime
 {
 public:
     TQDateTime() {}				// set null date and null time
@@ -231,8 +231,8 @@ private:
     TQDate  d;
     TQTime  t;
 #ifndef TQT_NO_DATASTREAM
-    friend Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQDateTime &);
-    friend Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQDateTime & );
+    friend TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQDateTime &);
+    friend TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQDateTime & );
 #endif
 };
 
@@ -242,12 +242,12 @@ private:
  *****************************************************************************/
 
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQDate & );
-Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQDate & );
-Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQTime & );
-Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQTime & );
-Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQDateTime & );
-Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQDateTime & );
+TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQDate & );
+TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQDate & );
+TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQTime & );
+TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQTime & );
+TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQDateTime & );
+TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQDateTime & );
 #endif // TQT_NO_DATASTREAM
 
 #endif // TQDATETIME_H

@@ -51,7 +51,7 @@
 
 class TQPopupMenu;
 
-class Q_EXPORT TQMenuBar : public TQFrame, public TQMenuData
+class TQ_EXPORT TQMenuBar : public TQFrame, public TQMenuData
 {
     TQ_OBJECT
     TQ_ENUMS( Separator )

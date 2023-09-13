@@ -132,7 +132,7 @@ public:
 };
 #endif
 
-class Q_EXPORT TQTextEdit : public TQScrollView
+class TQ_EXPORT TQTextEdit : public TQScrollView
 {
     friend class TQTextBrowser;
     friend class TQSyntaxHighlighter;
@@ -470,7 +470,7 @@ private slots:
     void clipboardChanged();
 
 private:
-    struct Q_EXPORT UndoRedoInfo {
+    struct TQ_EXPORT UndoRedoInfo {
 	enum Type { Invalid, Insert, Delete, Backspace, Return, RemoveSelected, Format, Style, IME };
 
 	UndoRedoInfo( TQTextDocument *dc );

@@ -115,7 +115,7 @@ struct TQMetaEnum				// enumerator meta data
 
 #ifndef TQT_NO_PROPERTIES
 
-class Q_EXPORT TQMetaProperty			// property meta data
+class TQ_EXPORT TQMetaProperty			// property meta data
 {
 public:
     const char*	type() const { return t; }	// type of the property
@@ -175,7 +175,7 @@ struct TQClassInfo				// class info meta data
     const char* value;				// - value of the info
 };
 
-class Q_EXPORT TQMetaObject			// meta object class
+class TQ_EXPORT TQMetaObject			// meta object class
 {
 public:
     TQMetaObject( const char * const class_name, TQMetaObject *superclass,
@@ -306,7 +306,7 @@ inline int TQMetaObject::propertyOffset() const
 
 typedef TQMetaObject *(*TQtStaticMetaObjectFunction)();
 
-class Q_EXPORT TQMetaObjectCleanUp
+class TQ_EXPORT TQMetaObjectCleanUp
 {
 public:
     TQMetaObjectCleanUp( const char *mo_name, TQtStaticMetaObjectFunction );

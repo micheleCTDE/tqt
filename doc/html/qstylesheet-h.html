@@ -92,7 +92,7 @@ class TQTextDocument;
 template&lt;class Key, class T&gt; class TQMap;
 class TQStyleSheetItemData;
 
-class Q_EXPORT TQStyleSheetItem : public TQt
+class TQ_EXPORT TQStyleSheetItem : public TQt
 {
 public:
     TQStyleSheetItem( TQStyleSheet* parent, const TQString&amp; name );
@@ -230,10 +230,10 @@ private:
 
 #if defined(Q_TEMPLATEDLL)
 // MOC_SKIP_BEGIN
-Q_TEMPLATE_EXTERN template class Q_EXPORT TQDict&lt;TQStyleSheetItem&gt;;
-Q_TEMPLATE_EXTERN template class Q_EXPORT TQValueList&lt; TQPtrVector&lt;TQStyleSheetItem&gt; &gt;;
-Q_TEMPLATE_EXTERN template class Q_EXPORT TQPtrVector&lt;TQStyleSheetItem&gt;;
-Q_TEMPLATE_EXTERN template class Q_EXPORT TQValueList&lt;TQStyleSheetItem::ListStyle&gt;;
+Q_TEMPLATE_EXTERN template class TQ_EXPORT TQDict&lt;TQStyleSheetItem&gt;;
+Q_TEMPLATE_EXTERN template class TQ_EXPORT TQValueList&lt; TQPtrVector&lt;TQStyleSheetItem&gt; &gt;;
+Q_TEMPLATE_EXTERN template class TQ_EXPORT TQPtrVector&lt;TQStyleSheetItem&gt;;
+Q_TEMPLATE_EXTERN template class TQ_EXPORT TQValueList&lt;TQStyleSheetItem::ListStyle&gt;;
 // MOC_SKIP_END
 #endif
 
@@ -241,7 +241,7 @@ Q_TEMPLATE_EXTERN template class Q_EXPORT TQValueList&lt;TQStyleSheetItem::ListS
 class TQTextCustomItem;
 #endif
 
-class Q_EXPORT TQStyleSheet : public TQObject
+class TQ_EXPORT TQStyleSheet : public TQObject
 {
     TQ_OBJECT
 public:

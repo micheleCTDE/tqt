@@ -1456,7 +1456,7 @@ char* TQString::unicodeToLatin1(const TQChar *uc, uint l, bool unpaged)
     flags.
 
 */
-Q_EXPORT TQStringData *TQString::shared_null = 0;
+TQ_EXPORT TQStringData *TQString::shared_null = 0;
 QT_STATIC_CONST_IMPL TQString TQString::null;
 QT_STATIC_CONST_IMPL TQChar TQChar::null;
 QT_STATIC_CONST_IMPL TQChar TQChar::replacement((ushort)0xfffd);

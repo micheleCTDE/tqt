@@ -48,7 +48,7 @@
 class TQImageFormat;
 class TQImageFormatPluginPrivate;
 
-class Q_EXPORT TQImageFormatPlugin : public TQGPlugin
+class TQ_EXPORT TQImageFormatPlugin : public TQGPlugin
 {
     TQ_OBJECT
 public:

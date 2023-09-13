@@ -1518,7 +1518,7 @@ void TQTextDocument::setPlainText( const TQString &text )
 	lParag = fParag = createParagraph( this, 0, 0 );
 }
 
-struct Q_EXPORT TQTextDocumentTag {
+struct TQ_EXPORT TQTextDocumentTag {
     TQTextDocumentTag(){}
     TQTextDocumentTag( const TQString&n, const TQStyleSheetItem* s, const TQTextFormat& f )
 	:name(n),style(s), format(f), alignment(TQt::AlignAuto), direction(TQChar::DirON),liststyle(TQStyleSheetItem::ListDisc) {

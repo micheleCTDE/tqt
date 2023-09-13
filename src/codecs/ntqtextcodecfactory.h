@@ -47,7 +47,7 @@
 
 class TQTextCodec;
 
-class Q_EXPORT TQTextCodecFactory
+class TQ_EXPORT TQTextCodecFactory
 {
 public:
     static TQTextCodec *createForName( const TQString & );

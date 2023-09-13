@@ -694,7 +694,7 @@ abstract virtual methods in each class must be implemented.
 
 To implement a TQt SQL driver as a plugin (so that it is recognized and
 loaded by the TQt library at runtime), the driver must use the
-\c Q_EXPORT_PLUGIN macro. Read the \link plugins-howto.html Qt
+\c TQ_EXPORT_PLUGIN macro. Read the \link plugins-howto.html Qt
 Plugin\endlink documentation for more information on this. You can
 also check out how this is done in the SQL plugins that is provided
 with TQt in \c{TQTDIR/plugins/src/sqldrivers} and

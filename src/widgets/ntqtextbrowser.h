@@ -52,7 +52,7 @@
 
 class TQTextBrowserData;
 
-class Q_EXPORT TQTextBrowser : public TQTextEdit
+class TQ_EXPORT TQTextBrowser : public TQTextEdit
 {
     TQ_OBJECT
     TQ_PROPERTY( TQString source READ source WRITE setSource )

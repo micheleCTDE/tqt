@@ -51,7 +51,7 @@
 
 class TQLCDNumberPrivate;
 
-class Q_EXPORT TQLCDNumber : public TQFrame		// LCD number widget
+class TQ_EXPORT TQLCDNumber : public TQFrame		// LCD number widget
 {
     TQ_OBJECT
     TQ_ENUMS( Mode SegmentStyle )

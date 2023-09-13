@@ -51,7 +51,7 @@
 #if !defined( TQT_MODULE_NETWORK ) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_NETWORK )
 #define TQM_EXPORT_DNS
 #else
-#define TQM_EXPORT_DNS Q_EXPORT
+#define TQM_EXPORT_DNS TQ_EXPORT
 #endif
 
 #ifndef TQT_NO_DNS

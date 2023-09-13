@@ -49,7 +49,7 @@
 
 class TQScrollViewData;
 
-class Q_EXPORT TQScrollView : public TQFrame
+class TQ_EXPORT TQScrollView : public TQFrame
 {
     TQ_OBJECT
     TQ_ENUMS( ResizePolicy ScrollBarMode )

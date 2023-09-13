@@ -50,7 +50,7 @@
 
 class TQAccelPrivate;
 
-class Q_EXPORT TQAccel : public TQObject			// accelerator class
+class TQ_EXPORT TQAccel : public TQObject			// accelerator class
 {
     TQ_OBJECT
 public:

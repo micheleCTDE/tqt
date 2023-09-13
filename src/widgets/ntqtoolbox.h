@@ -51,7 +51,7 @@
 class TQToolBoxPrivate;
 class TQWidgetList;
 
-class Q_EXPORT TQToolBox : public TQFrame
+class TQ_EXPORT TQToolBox : public TQFrame
 {
     TQ_OBJECT
     TQ_PROPERTY( int currentIndex READ currentIndex WRITE setCurrentIndex )

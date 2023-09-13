@@ -60,7 +60,7 @@
 class TQMouseEvent;
 class TQKeyEvent;
 
-class Q_EXPORT TQWidgetResizeHandler : public TQObject
+class TQ_EXPORT TQWidgetResizeHandler : public TQObject
 {
     TQ_OBJECT
 

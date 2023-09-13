@@ -87,7 +87,7 @@ body { background: #ffffff; color: black; }
 */
 #ifdef TQT_NO_CURSOR
 
-class Q_EXPORT TQCursor : public TQt
+class TQ_EXPORT TQCursor : public TQt
 {
 public:
     static TQPoint pos();
@@ -104,7 +104,7 @@ private:
 struct TQCursorData;
 
 
-class Q_EXPORT TQCursor : public TQt
+class TQ_EXPORT TQCursor : public TQt
 {
 public:
     TQCursor();				// create default arrow cursor
@@ -162,8 +162,8 @@ private:
   TQCursor stream functions
  *****************************************************************************/
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQCursor &amp; );
-Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQCursor &amp; );
+TQ_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQCursor &amp; );
+TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQCursor &amp; );
 #endif
 #endif // TQT_NO_CURSOR
 

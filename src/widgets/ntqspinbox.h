@@ -52,7 +52,7 @@ class TQLineEdit;
 class TQValidator;
 class TQSpinBoxPrivate;
 
-class Q_EXPORT TQSpinBox: public TQWidget, public TQRangeControl
+class TQ_EXPORT TQSpinBox: public TQWidget, public TQRangeControl
 {
     TQ_OBJECT
     TQ_ENUMS( ButtonSymbols )

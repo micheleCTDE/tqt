@@ -57,7 +57,7 @@ class TQMultiCellPixmap;
 #endif
 
 
-class Q_EXPORT TQPixmap : public TQPaintDevice, public TQt
+class TQ_EXPORT TQPixmap : public TQPaintDevice, public TQt
 {
 public:
     enum ColorMode { Auto, Color, Mono };
@@ -247,13 +247,13 @@ private:
 				   int sw, int sh, bool useDstAlpha );
 #endif
     static Optimization defOptim;
-    friend Q_EXPORT void bitBlt( TQPaintDevice *, int, int,
+    friend TQ_EXPORT void bitBlt( TQPaintDevice *, int, int,
 				 const TQPaintDevice *,
 				 int, int, int, int, RasterOp, bool );
-    friend Q_EXPORT void bitBlt( TQPaintDevice *, int, int,
+    friend TQ_EXPORT void bitBlt( TQPaintDevice *, int, int,
 				 const TQImage* src,
 				 int, int, int, int, int conversion_flags );
-    friend Q_EXPORT void copyBlt( TQPixmap *dst, int dx, int dy,
+    friend TQ_EXPORT void copyBlt( TQPixmap *dst, int dx, int dy,
 				  const TQPixmap *src, int sx, int sy,
 				  int sw, int sh );
 
@@ -330,8 +330,8 @@ inline bool TQPixmap::isMultiCellPixmap() const
  *****************************************************************************/
 
 #if !defined(TQT_NO_DATASTREAM) && !defined(TQT_NO_IMAGEIO)
-Q_EXPORT TQDataStream &operator<<( TQDataStream &, const TQPixmap & );
-Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQPixmap & );
+TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQPixmap & );
+TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQPixmap & );
 #endif
 
 /*****************************************************************************
@@ -347,7 +347,7 @@ Q_EXPORT TQDataStream &operator>>( TQDataStream &, TQPixmap & );
 bool qt_xForm_helper( const TQWMatrix&, int, int, int, uchar*, int, int, int, uchar*, int, int, int );
 #endif
 
-Q_EXPORT void copyBlt( TQPixmap *dst, int dx, int dy,
+TQ_EXPORT void copyBlt( TQPixmap *dst, int dx, int dy,
 		       const TQPixmap *src, int sx = 0, int sy = 0,
 		       int sw = -1, int sh = -1 );
 

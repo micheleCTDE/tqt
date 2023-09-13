@@ -51,7 +51,7 @@
 
 class TQDialPrivate;
 
-class Q_EXPORT TQDial: public TQWidget, public TQRangeControl
+class TQ_EXPORT TQDial: public TQWidget, public TQRangeControl
 {
     TQ_OBJECT
     TQ_PROPERTY( bool tracking READ tracking WRITE setTracking )

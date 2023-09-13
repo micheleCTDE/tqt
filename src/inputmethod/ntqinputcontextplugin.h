@@ -47,7 +47,7 @@
 class TQInputContext;
 class TQInputContextPluginPrivate;
 
-class Q_EXPORT TQInputContextPlugin : public TQGPlugin
+class TQ_EXPORT TQInputContextPlugin : public TQGPlugin
 {
     TQ_OBJECT
 public:

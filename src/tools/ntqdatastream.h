@@ -47,7 +47,7 @@
 #endif // QT_H
 
 #ifndef TQT_NO_DATASTREAM
-class Q_EXPORT TQDataStream				// data stream class
+class TQ_EXPORT TQDataStream				// data stream class
 {
 public:
     TQDataStream();

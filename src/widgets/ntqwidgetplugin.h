@@ -61,7 +61,7 @@
 class TQWidgetPluginPrivate;
 class TQWidget;
 
-class Q_EXPORT TQWidgetPlugin : public TQGPlugin
+class TQ_EXPORT TQWidgetPlugin : public TQGPlugin
 {
     TQ_OBJECT
 public:
@@ -86,7 +86,7 @@ private:
 
 class TQWidgetContainerPluginPrivate;
 
-class Q_EXPORT TQWidgetContainerPlugin : public TQWidgetPlugin
+class TQ_EXPORT TQWidgetContainerPlugin : public TQWidgetPlugin
 {
 
 public:

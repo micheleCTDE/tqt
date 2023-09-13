@@ -58,7 +58,7 @@
 
 #ifndef TQT_NO_COMPONENT
 
-class Q_EXPORT TQComLibrary : public TQLibrary
+class TQ_EXPORT TQComLibrary : public TQLibrary
 {
 public:
     TQComLibrary( const TQString &filename );

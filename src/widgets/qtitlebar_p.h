@@ -66,7 +66,7 @@ class TQToolTip;
 class TQTitleBarPrivate;
 class TQPixmap;
 
-class Q_EXPORT TQTitleBar : public TQWidget
+class TQ_EXPORT TQTitleBar : public TQWidget
 {
     TQ_OBJECT
     TQ_PROPERTY( bool autoRaise READ autoRaise WRITE setAutoRaise )

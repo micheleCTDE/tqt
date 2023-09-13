@@ -64,7 +64,7 @@
 
 class TQWSMouseHandler;
 
-struct Q_EXPORT TQMouseDriverInterface : public TQFeatureListInterface
+struct TQ_EXPORT TQMouseDriverInterface : public TQFeatureListInterface
 {
     virtual TQWSMouseHandler* create( const TQString& driver, const TQString &device ) = 0;
 };

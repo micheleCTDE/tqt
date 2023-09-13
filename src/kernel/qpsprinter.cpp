@@ -106,7 +106,7 @@ extern bool tqt_has_xft;
 static bool qt_gen_epsf = FALSE;
 static bool embedFonts = TRUE;
 
-Q_EXPORT void tqt_generate_epsf( bool b )
+TQ_EXPORT void tqt_generate_epsf( bool b )
 {
     qt_gen_epsf = b;
 }

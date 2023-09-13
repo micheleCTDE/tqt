@@ -83,6 +83,6 @@ TQString TQMultiInputContextPlugin::description( const TQString &key )
 }
 
 
-Q_EXPORT_PLUGIN( TQMultiInputContextPlugin )
+TQ_EXPORT_PLUGIN( TQMultiInputContextPlugin )
 
 #endif

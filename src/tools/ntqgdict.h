@@ -104,7 +104,7 @@ private:
 };
 
 
-class Q_EXPORT TQGDict : public TQPtrCollection	// generic dictionary class
+class TQ_EXPORT TQGDict : public TQPtrCollection	// generic dictionary class
 {
 public:
     uint	count() const	{ return numItems; }
@@ -167,7 +167,7 @@ private:
 };
 
 
-class Q_EXPORT TQGDictIterator			// generic dictionary iterator
+class TQ_EXPORT TQGDictIterator			// generic dictionary iterator
 {
 friend class TQGDict;
 public:

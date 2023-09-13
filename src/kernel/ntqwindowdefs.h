@@ -147,14 +147,14 @@ typedef struct _XGC *GC;
 typedef struct _XRegion *Region;
 typedef unsigned long  WId;
 
-Q_EXPORT Display *tqt_xdisplay();
-Q_EXPORT int	 tqt_xscreen();
-Q_EXPORT WId	 tqt_xrootwin(); // ### REMOVE 4.0
-Q_EXPORT WId	 tqt_xrootwin( int scrn ); // ### 4.0 add default arg of -1
-Q_EXPORT GC	 tqt_xget_readonly_gc( int scrn, bool monochrome );
-Q_EXPORT GC	 tqt_xget_temp_gc( int scrn, bool monochrome );
+TQ_EXPORT Display *tqt_xdisplay();
+TQ_EXPORT int	 tqt_xscreen();
+TQ_EXPORT WId	 tqt_xrootwin(); // ### REMOVE 4.0
+TQ_EXPORT WId	 tqt_xrootwin( int scrn ); // ### 4.0 add default arg of -1
+TQ_EXPORT GC	 tqt_xget_readonly_gc( int scrn, bool monochrome );
+TQ_EXPORT GC	 tqt_xget_temp_gc( int scrn, bool monochrome );
 
-Q_EXPORT const char *tqAppClass();		// get application class
+TQ_EXPORT const char *tqAppClass();		// get application class
 
 #endif // Q_WS_X11
 
@@ -180,12 +180,12 @@ const TQCOORD TQCOORD_MIN = -TQCOORD_MAX - 1;
 
 typedef unsigned int TQRgb;			// RGB triplet
 
-Q_EXPORT const char *tqAppName();		// get application name
+TQ_EXPORT const char *tqAppName();		// get application name
 
 // Misc functions
 
 typedef void (*TQtCleanUpFunction)();
-Q_EXPORT void tqAddPostRoutine( TQtCleanUpFunction );
-Q_EXPORT void tqRemovePostRoutine( TQtCleanUpFunction );
+TQ_EXPORT void tqAddPostRoutine( TQtCleanUpFunction );
+TQ_EXPORT void tqRemovePostRoutine( TQtCleanUpFunction );
 
 #endif // TQWINDOWDEFS_H

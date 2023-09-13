@@ -88,7 +88,7 @@ body { background: #ffffff; color: black; }
 
 class TQColorGroupPrivate;
 
-class Q_EXPORT TQColorGroup
+class TQ_EXPORT TQColorGroup
 {
 public:
     TQColorGroup();
@@ -146,7 +146,7 @@ private:
 };
 
 
-class Q_EXPORT TQPalette
+class TQ_EXPORT TQPalette
 {
 public:
     TQPalette();
@@ -208,11 +208,11 @@ private:
  *****************************************************************************/
 
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQColorGroup &amp; );
-Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQColorGroup &amp; );
+TQ_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQColorGroup &amp; );
+TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQColorGroup &amp; );
 
-Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQPalette &amp; );
-Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQPalette &amp; );
+TQ_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQPalette &amp; );
+TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQPalette &amp; );
 #endif // TQT_NO_DATASTREAM
 
 #endif // TQT_NO_PALETTE

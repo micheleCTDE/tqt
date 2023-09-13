@@ -71,7 +71,7 @@ class TQThread;
 class TQStyleControlElementData;
 class TQStyleControlElementDataPrivate;
 
-class Q_EXPORT TQObject: public TQt
+class TQ_EXPORT TQObject: public TQt
 {
     TQ_OBJECT
     TQ_PROPERTY( TQCString name READ name WRITE setName )
@@ -245,7 +245,7 @@ private:
 
 
 #ifndef TQT_NO_USERDATA
-class Q_EXPORT TQObjectUserData {
+class TQ_EXPORT TQObjectUserData {
 public:
     virtual ~TQObjectUserData();
 };

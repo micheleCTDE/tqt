@@ -54,7 +54,7 @@ class TQStringList;
 template<class type> class TQDict;
 
 
-class Q_EXPORT TQErrorMessage: public TQDialog {
+class TQ_EXPORT TQErrorMessage: public TQDialog {
     TQ_OBJECT
 public:
     TQErrorMessage( TQWidget* parent, const char* name=0 );

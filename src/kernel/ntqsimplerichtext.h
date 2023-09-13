@@ -56,7 +56,7 @@ class TQBrush;
 class TQMimeSourceFactory;
 class TQSimpleRichTextData;
 
-class Q_EXPORT TQSimpleRichText
+class TQ_EXPORT TQSimpleRichText
 {
 public:
     TQSimpleRichText( const TQString& text, const TQFont& fnt,

@@ -50,7 +50,7 @@ class TQTimer;
 
 #ifndef TQT_NO_SCROLLBAR
 
-class Q_EXPORT TQScrollBar : public TQWidget, public TQRangeControl
+class TQ_EXPORT TQScrollBar : public TQWidget, public TQRangeControl
 {
     TQ_OBJECT
     TQ_PROPERTY( int minValue READ minValue WRITE setMinValue )

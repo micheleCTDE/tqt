@@ -52,7 +52,7 @@ class  TQTabBar;
 class  TQTab;
 class  TQTabDialogPrivate;
 
-class Q_EXPORT TQTabDialog : public TQDialog
+class TQ_EXPORT TQTabDialog : public TQDialog
 {
     TQ_OBJECT
 public:

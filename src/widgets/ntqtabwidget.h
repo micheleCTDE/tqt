@@ -54,7 +54,7 @@ class TQTab;
 class TQWidgetStack;
 
 
-class Q_EXPORT TQTabWidget : public TQWidget
+class TQ_EXPORT TQTabWidget : public TQWidget
 {
     TQ_OBJECT
     TQ_ENUMS( TabPosition )

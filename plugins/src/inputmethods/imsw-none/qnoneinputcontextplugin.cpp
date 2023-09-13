@@ -96,6 +96,6 @@ TQString TQNoneInputContextPlugin::description( const TQString &key )
 }
 
 
-Q_EXPORT_PLUGIN( TQNoneInputContextPlugin )
+TQ_EXPORT_PLUGIN( TQNoneInputContextPlugin )
 
 #endif

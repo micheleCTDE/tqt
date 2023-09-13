@@ -55,7 +55,7 @@
     Writing a input context plugin is achieved by subclassing this
     base class, reimplementing the pure virtual functions keys(),
     create(), languages(), displayName() description() and exporting
-    the class with the \c Q_EXPORT_PLUGIN macro.  See the \link
+    the class with the \c TQ_EXPORT_PLUGIN macro.  See the \link
     plugins-howto.html TQt Plugins documentation \endlink for details.
 
     \sa TQInputContext
@@ -209,7 +209,7 @@ TQString TQInputContextPluginPrivate::description( const TQString &key )
 
 /*!
     Constructs a input context plugin. This is invoked automatically by the
-    \c Q_EXPORT_PLUGIN macro.
+    \c TQ_EXPORT_PLUGIN macro.
 */
 TQInputContextPlugin::TQInputContextPlugin()
     : TQGPlugin( d = new TQInputContextPluginPrivate( this ) )

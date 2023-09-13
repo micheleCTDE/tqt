@@ -54,7 +54,7 @@
     Writing an image format plugin is achieved by subclassing this
     base class, reimplementing the pure virtual functions keys() and
     installIOHandler(), and exporting the class with the
-    Q_EXPORT_PLUGIN macro.  See the \link plugins-howto.html Plugins
+    TQ_EXPORT_PLUGIN macro.  See the \link plugins-howto.html Plugins
     documentation\endlink for details.
 */
 
@@ -143,7 +143,7 @@ TQRESULT TQImageFormatPluginPrivate::installIOHandler( const TQString &format )
 
 /*!
     Constructs an image format plugin. This is invoked automatically
-    by the Q_EXPORT_PLUGIN macro.
+    by the TQ_EXPORT_PLUGIN macro.
 */
 TQImageFormatPlugin::TQImageFormatPlugin()
     : TQGPlugin( d = new TQImageFormatPluginPrivate( this ) )

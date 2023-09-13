@@ -45,7 +45,7 @@
 
 class TQGridLayout;
 
-class Q_EXPORT TQGrid : public TQFrame
+class TQ_EXPORT TQGrid : public TQFrame
 {
     TQ_OBJECT
 public:

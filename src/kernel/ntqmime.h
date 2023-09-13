@@ -51,7 +51,7 @@
 class TQImageDrag;
 class TQTextDrag;
 
-class Q_EXPORT TQMimeSource
+class TQ_EXPORT TQMimeSource
 {
     friend class TQClipboardData;
 
@@ -93,7 +93,7 @@ inline int TQMimeSource::serialNumber() const
 class TQStringList;
 class TQMimeSourceFactoryData;
 
-class Q_EXPORT TQMimeSourceFactory {
+class TQ_EXPORT TQMimeSourceFactory {
 public:
     TQMimeSourceFactory();
     virtual ~TQMimeSourceFactory();
@@ -134,7 +134,7 @@ private:
   directly.
 */
 
-class Q_EXPORT TQWindowsMime {
+class TQ_EXPORT TQWindowsMime {
 public:
     TQWindowsMime();
     virtual ~TQWindowsMime();
@@ -170,7 +170,7 @@ public:
   directly.
 */
 
-class Q_EXPORT TQMacMime {
+class TQ_EXPORT TQMacMime {
     char type;
 public:
     enum TQMacMimeType { MIME_DND=0x01, MIME_CLIP=0x02, MIME_QT_CONVERTOR=0x04, MIME_ALL=MIME_DND|MIME_CLIP };

@@ -49,7 +49,7 @@
 class TQTabBar;
 class TQIconSet;
 
-class Q_EXPORT TQTab : public TQt
+class TQ_EXPORT TQTab : public TQt
 {
     friend class TQTabBar;
     friend class TQTabWidget;
@@ -85,7 +85,7 @@ private:
 struct TQTabPrivate;
 //class *TQAccel;
 
-class Q_EXPORT TQTabBar: public TQWidget
+class TQ_EXPORT TQTabBar: public TQWidget
 {
     TQ_OBJECT
     TQ_ENUMS( Shape )

@@ -51,7 +51,7 @@
 //#define TQNETWORKPROTOCOL_DEBUG
 #define NETWORK_OP_DELAY 1000
 
-extern Q_EXPORT TQNetworkProtocolDict *tqNetworkProtocolRegister;
+extern TQ_EXPORT TQNetworkProtocolDict *tqNetworkProtocolRegister;
 
 TQNetworkProtocolDict *tqNetworkProtocolRegister = 0;
 

@@ -47,7 +47,7 @@
 
 #ifndef TQT_NO_RADIOBUTTON
 
-class Q_EXPORT TQRadioButton : public TQButton
+class TQ_EXPORT TQRadioButton : public TQButton
 {
     TQ_OBJECT
     TQ_PROPERTY( bool checked READ isChecked WRITE setChecked )

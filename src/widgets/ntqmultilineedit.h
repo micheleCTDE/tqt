@@ -51,7 +51,7 @@ class TQMultiLineEditCommand;
 class TQValidator;
 class TQMultiLineEditData;
 
-class Q_EXPORT TQMultiLineEdit : public TQTextEdit
+class TQ_EXPORT TQMultiLineEdit : public TQTextEdit
 {
     TQ_OBJECT
     TQ_PROPERTY( int numLines READ numLines )

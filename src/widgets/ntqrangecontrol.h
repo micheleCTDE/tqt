@@ -52,7 +52,7 @@
 class TQRangeControlPrivate;
 
 
-class Q_EXPORT TQRangeControl
+class TQ_EXPORT TQRangeControl
 {
 public:
     TQRangeControl();
@@ -127,7 +127,7 @@ inline int TQRangeControl::pageStep() const
 #ifndef TQT_NO_SPINWIDGET
 
 class TQSpinWidgetPrivate;
-class Q_EXPORT TQSpinWidget : public TQWidget
+class TQ_EXPORT TQSpinWidget : public TQWidget
 {
     TQ_OBJECT
 public:

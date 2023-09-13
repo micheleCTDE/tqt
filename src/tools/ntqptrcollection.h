@@ -50,7 +50,7 @@ class TQGList;
 class TQGDict;
 
 
-class Q_EXPORT TQPtrCollection			// inherited by all collections
+class TQ_EXPORT TQPtrCollection			// inherited by all collections
 {
 public:
     bool autoDelete()	const	       { return del_item; }

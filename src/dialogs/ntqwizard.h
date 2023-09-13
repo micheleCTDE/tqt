@@ -51,7 +51,7 @@
 class TQHBoxLayout;
 class TQWizardPrivate;
 
-class Q_EXPORT TQWizard : public TQDialog
+class TQ_EXPORT TQWizard : public TQDialog
 {
     TQ_OBJECT
     TQ_PROPERTY( TQFont titleFont READ titleFont WRITE setTitleFont )

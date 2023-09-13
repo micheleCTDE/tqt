@@ -87,7 +87,7 @@ class TQFontPrivate;                                     /* don't touch */
 class TQStringList;
 class TQTextFormatCollection;
 
-class Q_EXPORT TQFont
+class TQ_EXPORT TQFont
 {
 public:
     enum StyleHint {
@@ -377,8 +377,8 @@ private:
     friend TQt::HANDLE qt_xft_handle(const TQFont &amp;font);
 #endif
 #ifndef TQT_NO_DATASTREAM
-    friend Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQFont &amp; );
-    friend Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQFont &amp; );
+    friend TQ_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQFont &amp; );
+    friend TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQFont &amp; );
 #endif
 
     TQFontPrivate *d;
@@ -400,8 +400,8 @@ inline void TQFont::setBold( bool enable )
  *****************************************************************************/
 
 #ifndef TQT_NO_DATASTREAM
-Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQFont &amp; );
-Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQFont &amp; );
+TQ_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQFont &amp; );
+TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQFont &amp; );
 #endif
 
 

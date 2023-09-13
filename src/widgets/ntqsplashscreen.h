@@ -47,7 +47,7 @@
 #ifndef TQT_NO_SPLASHSCREEN
 class TQSplashScreenPrivate;
 
-class Q_EXPORT TQSplashScreen : public TQWidget
+class TQ_EXPORT TQSplashScreen : public TQWidget
 {
     TQ_OBJECT
 public:

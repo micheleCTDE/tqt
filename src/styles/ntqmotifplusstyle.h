@@ -51,7 +51,7 @@
 #if defined(QT_PLUGIN)
 #define Q_EXPORT_STYLE_MOTIFPLUS
 #else
-#define Q_EXPORT_STYLE_MOTIFPLUS Q_EXPORT
+#define Q_EXPORT_STYLE_MOTIFPLUS TQ_EXPORT
 #endif
 
 class Q_EXPORT_STYLE_MOTIFPLUS TQMotifPlusStyle : public TQMotifStyle

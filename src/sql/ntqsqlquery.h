@@ -57,7 +57,7 @@ class TQSqlDriver;
 class TQSqlResult;
 class TQSqlDatabase;
 
-class Q_EXPORT TQSqlResultShared : public TQObject, public TQShared
+class TQ_EXPORT TQSqlResultShared : public TQObject, public TQShared
 {
     TQ_OBJECT
 public:
@@ -69,7 +69,7 @@ private slots:
     void slotResultDestroyed();
 };
 
-class Q_EXPORT TQSqlQuery
+class TQ_EXPORT TQSqlQuery
 {
 public:
     TQSqlQuery( TQSqlResult * r );

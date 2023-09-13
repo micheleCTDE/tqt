@@ -65,7 +65,7 @@ class TQWSRegionManager;
 class TQStyle;
 class TQStyleControlElementData;
 
-class Q_EXPORT TQWidget : public TQObject, public TQPaintDevice
+class TQ_EXPORT TQWidget : public TQObject, public TQPaintDevice
 {
     TQ_OBJECT
     TQ_ENUMS( BackgroundMode FocusPolicy BackgroundOrigin )
@@ -991,7 +991,7 @@ class TQOleDropTarget;
 class TQMacDndExtra;
 #endif
 
-struct Q_EXPORT TQTLWExtra {
+struct TQ_EXPORT TQTLWExtra {
 #ifndef TQT_NO_WIDGET_TOPEXTRA
     TQString  caption;				// widget caption
     TQString  iconText;				// widget icon text
@@ -1046,7 +1046,7 @@ struct Q_EXPORT TQTLWExtra {
 
 // dear user: you can see this struct, but it is internal. do not touch.
 
-struct Q_EXPORT TQWExtra {
+struct TQ_EXPORT TQWExtra {
     TQ_INT16  minw, minh;			// minimum size
     TQ_INT16  maxw, maxh;			// maximum size
     TQPixmap *bg_pix;				// background pixmap

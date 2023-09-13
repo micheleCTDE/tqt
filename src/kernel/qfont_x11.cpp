@@ -69,7 +69,7 @@
 #define TQFONTLOADER_DEBUG
 #define TQFONTLOADER_DEBUG_VERBOSE
 
-Q_EXPORT bool tqt_has_xft = FALSE;
+TQ_EXPORT bool tqt_has_xft = FALSE;
 
 #ifndef TQT_NO_XFTFREETYPE
 TQt::HANDLE qt_xft_handle(const TQFont &font)

@@ -46,7 +46,7 @@
 #endif // QT_H
 
 
-class Q_EXPORT TQBitmap : public TQPixmap
+class TQ_EXPORT TQBitmap : public TQPixmap
 {
 public:
     TQBitmap();

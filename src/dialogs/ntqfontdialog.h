@@ -62,7 +62,7 @@
 
 class TQFontDialogPrivate;
 
-class Q_EXPORT TQFontDialog: public TQDialog
+class TQ_EXPORT TQFontDialog: public TQDialog
 {
     TQ_OBJECT
 

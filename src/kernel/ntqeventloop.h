@@ -64,7 +64,7 @@ class TQMutex;
 #endif // TQT_THREAD_SUPPORT
 
 
-class Q_EXPORT TQEventLoop : public TQObject
+class TQ_EXPORT TQEventLoop : public TQObject
 {
     TQ_OBJECT
 

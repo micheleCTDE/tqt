@@ -81,6 +81,6 @@ TQString TQSimpleInputContextPlugin::description( const TQString & )
 }
 
 
-Q_EXPORT_PLUGIN( TQSimpleInputContextPlugin )
+TQ_EXPORT_PLUGIN( TQSimpleInputContextPlugin )
 
 #endif

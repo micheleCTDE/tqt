@@ -51,7 +51,7 @@
 
 class TQTranslatorPrivate;
 
-class Q_EXPORT TQTranslatorMessage
+class TQ_EXPORT TQTranslatorMessage
 {
 public:
     TQTranslatorMessage();
@@ -102,7 +102,7 @@ private:
 };
 
 
-class Q_EXPORT TQTranslator: public TQObject
+class TQ_EXPORT TQTranslator: public TQObject
 {
     TQ_OBJECT
 public:

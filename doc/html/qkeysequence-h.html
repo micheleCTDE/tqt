@@ -91,13 +91,13 @@ body { background: #ffffff; color: black; }
  *****************************************************************************/
 #ifndef TQT_NO_DATASTREAM
 class TQKeySequence;
-Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQKeySequence &amp; );
-Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQKeySequence &amp; );
+TQ_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQKeySequence &amp; );
+TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQKeySequence &amp; );
 #endif
 
 class TQKeySequencePrivate;
 
-class Q_EXPORT TQKeySequence : public TQt
+class TQ_EXPORT TQKeySequence : public TQt
 {
 public:
     TQKeySequence();
@@ -126,14 +126,14 @@ private:
 
     TQKeySequencePrivate* d;
 
-    friend Q_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQKeySequence &amp; );
-    friend Q_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQKeySequence &amp; );
+    friend TQ_EXPORT TQDataStream &amp;operator&lt;&lt;( TQDataStream &amp;, const TQKeySequence &amp; );
+    friend TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQKeySequence &amp; );
     friend class TQAccelManager;
 };
 
 #else
 
-class Q_EXPORT TQKeySequence : public TQt
+class TQ_EXPORT TQKeySequence : public TQt
 {
 public:
     TQKeySequence() {}

@@ -62,7 +62,7 @@
 #if !defined(TQT_MODULE_XML) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_XML )
 #define TQM_EXPORT_SVG
 #else
-#define TQM_EXPORT_SVG Q_EXPORT
+#define TQM_EXPORT_SVG TQ_EXPORT
 #endif
 
 #ifndef TQT_NO_SVG
