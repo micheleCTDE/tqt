@@ -121,7 +121,7 @@ it can interact with specific components of the Mac OS X experience:
 
    Interaction with the dock is limited, but at the very least the icon
    should be able to be interacted with. This can be achieved with
-   QWidget::setIcon(). The setIcon() call can be made as often as
+   TQWidget::setIcon(). The setIcon() call can be made as often as
    necessary, so can be used to provide a constantly updating pixmap
    that works as expected.
 

@@ -235,7 +235,7 @@ In case of the \e Close command, the signal is connected
 to the \e close() slot of the respective \e ApplicationWindow object whilst
 the \e Quit command affects the entire application.
 
-Because \e ApplicationWindow is a QWidget, the \e close() function
+Because \e ApplicationWindow is a TQWidget, the \e close() function
 triggers a call to \link #closeEvent closeEvent()\endlink which we
 will implement later.
 

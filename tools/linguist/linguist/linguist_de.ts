@@ -301,7 +301,7 @@
     </message>
 </context>
 <context>
-    <name>QObject</name>
+    <name>TQObject</name>
     <message>
         <source>TQt Linguist</source>
         <translation type="unfinished"></translation>

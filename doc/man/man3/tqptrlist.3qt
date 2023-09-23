@@ -188,7 +188,7 @@ Example:
 .br
         Employee() : sn( 0 ) { }
 .br
-        Employee( const QString& forename, const QString& surname, int salary )
+        Employee( const TQString& forename, const TQString& surname, int salary )
 .br
             : fn( forename ), sn( surname ), sal( salary )
 .br
@@ -198,18 +198,18 @@ Example:
         void setSalary( int salary ) { sal = salary; }
 .br
 .br
-        QString forename() const { return fn; }
+        TQString forename() const { return fn; }
 .br
-        QString surname() const { return sn; }
+        TQString surname() const { return sn; }
 .br
         int salary() const { return sal; }
 .br
 .br
     private:
 .br
-        QString fn;
+        TQString fn;
 .br
-        QString sn;
+        TQString sn;
 .br
         int sal;
 .br

@@ -969,8 +969,8 @@
     <section ref="qcdestyle-members.html" title="List of All Member Functions"/>
     <section ref="qcdestyle-h.html" title="Header File"/>
 </section>
-<section ref="qchar.html" title="QChar Class Reference">
-    <keyword ref="qchar.html">QChar</keyword>
+<section ref="qchar.html" title="TQChar Class Reference">
+    <keyword ref="qchar.html">TQChar</keyword>
     <keyword ref="qchar.html#Category">Category</keyword>
     <keyword ref="qchar.html#CombiningClass">CombiningClass</keyword>
     <keyword ref="qchar.html#Decomposition">Decomposition</keyword>
@@ -1095,8 +1095,8 @@
     <section ref="qcloseevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqcolor.html" title="QColor Class Reference">
-    <keyword ref="ntqcolor.html">QColor</keyword>
+<section ref="ntqcolor.html" title="TQColor Class Reference">
+    <keyword ref="ntqcolor.html">TQColor</keyword>
     <keyword ref="ntqcolor.html#Spec">Spec</keyword>
     <keyword ref="ntqcolor.html#alloc">alloc</keyword>
     <keyword ref="ntqcolor.html#blue">blue</keyword>
@@ -3567,8 +3567,8 @@
     <section ref="qiconviewitem-members.html" title="List of All Member Functions"/>
     <section ref="qiconview-h.html" title="Header File"/>
 </section>
-<section ref="ntqimage.html" title="QImage Class Reference">
-    <keyword ref="ntqimage.html">QImage</keyword>
+<section ref="ntqimage.html" title="TQImage Class Reference">
+    <keyword ref="ntqimage.html">TQImage</keyword>
     <keyword ref="ntqimage.html#Endian">Endian</keyword>
     <keyword ref="ntqimage.html#ScaleMode">ScaleMode</keyword>
     <keyword ref="ntqimage.html#allGray">allGray</keyword>
@@ -3639,7 +3639,7 @@
     <keyword ref="ntqimage.html#valid">valid</keyword>
     <keyword ref="ntqimage.html#width">width</keyword>
     <keyword ref="ntqimage.html#xForm">xForm</keyword>
-    <keyword ref="ntqimage.html#~QImage">~QImage</keyword>
+    <keyword ref="ntqimage.html#~TQImage">~TQImage</keyword>
     <keyword ref="ntqimage.html#bitBlt">bitBlt</keyword>
     <keyword ref="ntqimage.html#operator-lt-lt">operator&lt;&lt;</keyword>
     <keyword ref="ntqimage.html#operator-gt-gt">operator&gt;&gt;</keyword>
@@ -3849,8 +3849,8 @@
     <section ref="qintvalidator-members.html" title="List of All Member Functions"/>
     <section ref="qvalidator-h.html" title="Header File"/>
 </section>
-<section ref="ntqiodevice.html" title="QIODevice Class Reference">
-    <keyword ref="ntqiodevice.html">QIODevice</keyword>
+<section ref="ntqiodevice.html" title="TQIODevice Class Reference">
+    <keyword ref="ntqiodevice.html">TQIODevice</keyword>
     <keyword ref="ntqiodevice.html#Offset">Offset</keyword>
     <keyword ref="ntqiodevice.html#at">at</keyword>
     <keyword ref="ntqiodevice.html#atEnd">atEnd</keyword>
@@ -3889,7 +3889,7 @@
     <keyword ref="ntqiodevice.html#status">status</keyword>
     <keyword ref="ntqiodevice.html#ungetch">ungetch</keyword>
     <keyword ref="ntqiodevice.html#writeBlock">writeBlock</keyword>
-    <keyword ref="ntqiodevice.html#~QIODevice">~QIODevice</keyword>
+    <keyword ref="ntqiodevice.html#~TQIODevice">~TQIODevice</keyword>
     <section ref="qiodevice-members.html" title="List of All Member Functions"/>
     <section ref="qiodevice-h.html" title="Header File"/>
 </section>
@@ -3947,7 +3947,7 @@
     <keyword ref="ntqkeysequence.html#encodeString">encodeString</keyword>
     <keyword ref="ntqkeysequence.html#isEmpty">isEmpty</keyword>
     <keyword ref="ntqkeysequence.html#matches">matches</keyword>
-    <keyword ref="ntqkeysequence.html#operator-QString">operator QString</keyword>
+    <keyword ref="ntqkeysequence.html#operator-TQString">operator TQString</keyword>
     <keyword ref="ntqkeysequence.html#operator!-eq">operator!=</keyword>
     <keyword ref="ntqkeysequence.html#operator-eq">operator=</keyword>
     <keyword ref="ntqkeysequence.html#operator-eq-eq">operator==</keyword>
@@ -5211,8 +5211,8 @@
     <section ref="qnpwidget-members.html" title="List of All Member Functions"/>
     <section ref="qnp-h.html" title="Header File"/>
 </section>
-<section ref="ntqobject.html" title="QObject Class Reference">
-    <keyword ref="ntqobject.html">QObject</keyword>
+<section ref="ntqobject.html" title="TQObject Class Reference">
+    <keyword ref="ntqobject.html">TQObject</keyword>
     <keyword ref="ntqobject.html#activate_signal">activate_signal</keyword>
     <keyword ref="ntqobject.html#blockSignals">blockSignals</keyword>
     <keyword ref="ntqobject.html#checkConnectArgs">checkConnectArgs</keyword>
@@ -5258,7 +5258,7 @@
     <keyword ref="ntqobject.html#timerEvent">timerEvent</keyword>
     <keyword ref="ntqobject.html#tr">tr</keyword>
     <keyword ref="ntqobject.html#trUtf8">trUtf8</keyword>
-    <keyword ref="ntqobject.html#~QObject">~QObject</keyword>
+    <keyword ref="ntqobject.html#~TQObject">~TQObject</keyword>
     <keyword ref="ntqobject.html#qt_find_obj_child">tqt_find_obj_child</keyword>
     <section ref="qobject-members.html" title="List of All Member Functions"/>
     <section ref="qobject-h.html" title="Header File"/>
@@ -5429,8 +5429,8 @@
     <section ref="qpaintevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqpair.html" title="QPair Class Reference">
-    <keyword ref="ntqpair.html">QPair</keyword>
+<section ref="ntqpair.html" title="TQPair Class Reference">
+    <keyword ref="ntqpair.html">TQPair</keyword>
     <keyword ref="ntqpair.html#first_type">first_type</keyword>
     <keyword ref="ntqpair.html#second_type">second_type</keyword>
     <keyword ref="ntqpair.html#qMakePair">qMakePair</keyword>
@@ -7235,8 +7235,8 @@
     <section ref="qstrilist-members.html" title="List of All Member Functions"/>
     <section ref="qstrlist-h.html" title="Header File"/>
 </section>
-<section ref="ntqstring.html" title="QString Class Reference">
-    <keyword ref="ntqstring.html">QString</keyword>
+<section ref="ntqstring.html" title="TQString Class Reference">
+    <keyword ref="ntqstring.html">TQString</keyword>
     <keyword ref="ntqstring.html#SectionFlags">SectionFlags</keyword>
     <keyword ref="ntqstring.html#append">append</keyword>
     <keyword ref="ntqstring.html#arg">arg</keyword>
@@ -7312,7 +7312,7 @@
     <keyword ref="ntqstring.html#unicodeToLatin1">unicodeToLatin1</keyword>
     <keyword ref="ntqstring.html#upper">upper</keyword>
     <keyword ref="ntqstring.html#utf8">utf8</keyword>
-    <keyword ref="ntqstring.html#~QString">~QString</keyword>
+    <keyword ref="ntqstring.html#~TQString">~TQString</keyword>
     <keyword ref="ntqstring.html#operator!-eq">operator!=</keyword>
     <keyword ref="ntqstring.html#operator+">operator+</keyword>
     <keyword ref="ntqstring.html#operator-lt">operator&lt;</keyword>
@@ -8491,7 +8491,7 @@
     <keyword ref="ntqurl.html#isLocalFile">isLocalFile</keyword>
     <keyword ref="ntqurl.html#isRelativeUrl">isRelativeUrl</keyword>
     <keyword ref="ntqurl.html#isValid">isValid</keyword>
-    <keyword ref="ntqurl.html#operator-QString">operator QString</keyword>
+    <keyword ref="ntqurl.html#operator-TQString">operator TQString</keyword>
     <keyword ref="ntqurl.html#operator-eq">operator=</keyword>
     <keyword ref="ntqurl.html#operator-eq-eq">operator==</keyword>
     <keyword ref="ntqurl.html#parse">parse</keyword>
@@ -8595,7 +8595,7 @@
     <keyword ref="ntquuid.html#Version">Version</keyword>
     <keyword ref="ntquuid.html#createUuid">createUuid</keyword>
     <keyword ref="ntquuid.html#isNull">isNull</keyword>
-    <keyword ref="ntquuid.html#operator-QString">operator QString</keyword>
+    <keyword ref="ntquuid.html#operator-TQString">operator TQString</keyword>
     <keyword ref="ntquuid.html#operator!-eq">operator!=</keyword>
     <keyword ref="ntquuid.html#operator-lt">operator&lt;</keyword>
     <keyword ref="ntquuid.html#operator-eq">operator=</keyword>
@@ -8903,8 +8903,8 @@
     <section ref="qwheelevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqwidget.html" title="QWidget Class Reference">
-    <keyword ref="ntqwidget.html">QWidget</keyword>
+<section ref="ntqwidget.html" title="TQWidget Class Reference">
+    <keyword ref="ntqwidget.html">TQWidget</keyword>
     <keyword ref="ntqwidget.html#BackgroundOrigin">BackgroundOrigin</keyword>
     <keyword ref="ntqwidget.html#FocusPolicy">FocusPolicy</keyword>
     <keyword ref="ntqwidget.html#acceptDrops">acceptDrops</keyword>
@@ -9187,7 +9187,7 @@
     <keyword ref="ntqwidget.html#x11Event">x11Event</keyword>
     <keyword ref="ntqwidget.html#y">y</keyword>
     <keyword ref="ntqwidget.html#y-prop">y</keyword>
-    <keyword ref="ntqwidget.html#~QWidget">~QWidget</keyword>
+    <keyword ref="ntqwidget.html#~TQWidget">~TQWidget</keyword>
     <section ref="qwidget-members.html" title="List of All Member Functions"/>
     <section ref="qwidget-h.html" title="Header File"/>
 </section>

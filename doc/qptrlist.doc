@@ -79,19 +79,19 @@
     {
     public:
 	Employee() : sn( 0 ) { }
-	Employee( const QString& forename, const QString& surname, int salary )
+	Employee( const TQString& forename, const TQString& surname, int salary )
 	    : fn( forename ), sn( surname ), sal( salary )
 	{ }
 
 	void setSalary( int salary ) { sal = salary; }
 
-	QString forename() const { return fn; }
-	QString surname() const { return sn; }
+	TQString forename() const { return fn; }
+	TQString surname() const { return sn; }
 	int salary() const { return sal; }
 
     private:
-	QString fn;
-	QString sn;
+	TQString fn;
+	TQString sn;
 	int sal;
     };
 
@@ -1052,7 +1052,7 @@
     \ingroup tools
     \ingroup text
 
-    If you want a string list of \l{QString}s use QStringList.
+    If you want a string list of \l{TQString}s use QStringList.
 
     This class is a QPtrList\<char\> instance (a list of char*).
 

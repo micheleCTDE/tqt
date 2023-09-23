@@ -130,7 +130,7 @@ them out in reverse order:
         const char *name()   const		 { return n; }
         int	    salary() const		 { return s; }
     private:
-        QString     n;
+        TQString     n;
         int         s;
     };
 
@@ -239,7 +239,7 @@ Qt has the following predefined collection classes:
 \endlist
 
 In almost all cases you would choose \l QStringList, a value
-list of implicitly shared QString Unicode strings. QPtrStrList and
+list of implicitly shared TQString Unicode strings. QPtrStrList and
 QPtrStrIList store only char pointers, not the strings themselves.
 
 \section1 List of Pointer-based Collection Classes and Related

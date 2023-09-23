@@ -25,7 +25,7 @@ All the functions in this class are reentrant when TQt is built with thread supp
 .BI "virtual QStringList \fBnames\fR () const = 0"
 .br
 .ti -1c
-.BI "virtual QTextCodec * \fBcreateForName\fR ( const QString & name ) = 0"
+.BI "virtual QTextCodec * \fBcreateForName\fR ( const TQString & name ) = 0"
 .br
 .ti -1c
 .BI "virtual QValueList<int> \fBmibEnums\fR () const = 0"
@@ -57,7 +57,7 @@ Creates a QTextCodec object for the mib enum \fImib\fR.
 (See the IANA character-sets encoding file for more information)
 .PP
 See also mibEnums().
-.SH "QTextCodec * QTextCodecPlugin::createForName ( const QString & name )\fC [pure virtual]\fR"
+.SH "QTextCodec * QTextCodecPlugin::createForName ( const TQString & name )\fC [pure virtual]\fR"
 Creates a QTextCodec object for the codec called \fIname\fR.
 .PP
 See also names().

@@ -256,8 +256,8 @@ QCanvasText Class | qcanvastext.html
 QCanvasText Member List | qcanvastext-members.html
 QCanvasView Class | qcanvasview.html
 QCanvasView Member List | qcanvasview-members.html
-QChar Class | qchar.html
-QChar Member List | qchar-members.html
+TQChar Class | qchar.html
+TQChar Member List | qchar-members.html
 QCharRef Class | qcharref.html
 QCharRef Member List | qcharref-members.html
 QCheckBox Class | ntqcheckbox.html
@@ -272,9 +272,9 @@ QClipboard Class | ntqclipboard.html
 QClipboard Member List | qclipboard-members.html
 QCloseEvent Class | qcloseevent.html
 QCloseEvent Member List | qcloseevent-members.html
-QCollection Class Reference (obsolete) | ntqcollection.html
-QColor Class | ntqcolor.html
-QColor Member List | qcolor-members.html
+TQCollection Class Reference (obsolete) | ntqcollection.html
+TQColor Class | ntqcolor.html
+TQColor Member List | qcolor-members.html
 QColorDialog Class | ntqcolordialog.html
 QColorDialog Member List | qcolordialog-members.html
 QColorDrag Class | qcolordrag.html
@@ -496,8 +496,8 @@ QHttpResponseHeader Class | qhttpresponseheader.html
 QHttpResponseHeader Member List | qhttpresponseheader-members.html
 QIMEvent Class | qimevent.html
 QIMEvent Member List | qimevent-members.html
-QIODevice Class | ntqiodevice.html
-QIODevice Member List | qiodevice-members.html
+TQIODevice Class | ntqiodevice.html
+TQIODevice Member List | qiodevice-members.html
 QIODeviceSource Class | qiodevicesource.html
 QIODeviceSource Member List | qiodevicesource-members.html
 QIconDrag Class | qicondrag.html
@@ -514,8 +514,8 @@ QIconView Class | ntqiconview.html
 QIconView Member List | qiconview-members.html
 QIconViewItem Class | qiconviewitem.html
 QIconViewItem Member List | qiconviewitem-members.html
-QImage Class | ntqimage.html
-QImage Member List | qimage-members.html
+TQImage Class | ntqimage.html
+TQImage Member List | qimage-members.html
 QImageConsumer Class | qimageconsumer.html
 QImageConsumer Member List | qimageconsumer-members.html
 QImageDecoder Class | qimagedecoder.html
@@ -652,8 +652,8 @@ QNetworkOperation Class | qnetworkoperation.html
 QNetworkOperation Member List | qnetworkoperation-members.html
 QNetworkProtocol Class | ntqnetworkprotocol.html
 QNetworkProtocol Member List | qnetworkprotocol-members.html
-QObject Class | ntqobject.html
-QObject Member List | qobject-members.html
+TQObject Class | ntqobject.html
+TQObject Member List | qobject-members.html
 QObjectCleanupHandler Class | ntqobjectcleanuphandler.html
 QObjectCleanupHandler Member List | qobjectcleanuphandler-members.html
 QObjectList Class | ntqobjectlist.html
@@ -670,8 +670,8 @@ QPaintEvent Class | qpaintevent.html
 QPaintEvent Member List | qpaintevent-members.html
 QPainter Class | ntqpainter.html
 QPainter Member List | qpainter-members.html
-QPair Class | ntqpair.html
-QPair Member List | qpair-members.html
+TQPair Class | ntqpair.html
+TQPair Member List | qpair-members.html
 QPalette Class | ntqpalette.html
 QPalette Member List | qpalette-members.html
 QPen Class | ntqpen.html
@@ -828,8 +828,8 @@ QStrList Class | ntqstrlist.html
 QStrList Member List | qstrlist-members.html
 QStrListIterator Class | qstrlistiterator.html
 QStrListIterator Member List | qstrlistiterator-members.html
-QString Class | ntqstring.html
-QString Member List | qstring-members.html
+TQString Class | ntqstring.html
+TQString Member List | qstring-members.html
 QStringList Class | ntqstringlist.html
 QStringList Member List | qstringlist-members.html
 QStyle Class | ntqstyle.html
@@ -964,8 +964,8 @@ QWhatsThis Class | ntqwhatsthis.html
 QWhatsThis Member List | qwhatsthis-members.html
 QWheelEvent Class | qwheelevent.html
 QWheelEvent Member List | qwheelevent-members.html
-QWidget Class | ntqwidget.html
-QWidget Member List | qwidget-members.html
+TQWidget Class | ntqwidget.html
+TQWidget Member List | qwidget-members.html
 QWidgetFactory Class | ntqwidgetfactory.html
 QWidgetFactory Member List | qwidgetfactory-members.html
 QWidgetItem Class | qwidgetitem.html

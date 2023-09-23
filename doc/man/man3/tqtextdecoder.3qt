@@ -19,7 +19,7 @@ All the functions in this class are reentrant when TQt is built with thread supp
 .BI "virtual \fB~QTextDecoder\fR ()"
 .br
 .ti -1c
-.BI "virtual QString \fBtoUnicode\fR ( const char * chars, int len ) = 0"
+.BI "virtual TQString \fBtoUnicode\fR ( const char * chars, int len ) = 0"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -31,7 +31,7 @@ See also QTextCodec::makeEncoder() and Internationalization with Qt.
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "QTextDecoder::~QTextDecoder ()\fC [virtual]\fR"
 Destroys the decoder.
-.SH "QString QTextDecoder::toUnicode ( const char * chars, int len )\fC [pure virtual]\fR"
+.SH "TQString QTextDecoder::toUnicode ( const char * chars, int len )\fC [pure virtual]\fR"
 Converts the first \fIlen\fR bytes in \fIchars\fR to Unicode, returning the result.
 .PP
 If not all characters are used (e.g. if only part of a multi-byte

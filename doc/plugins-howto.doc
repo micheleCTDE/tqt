@@ -102,7 +102,7 @@ to make available as a plugin. The required code is straightforward:
 	    return QStringList() << "mystyle"; 
 	}
 
-	QStyle* create( const QString& key ) { 
+	QStyle* create( const TQString& key ) { 
 	    if ( key == "mystyle" ) 
 		return new MyStyle;
 	    return 0;

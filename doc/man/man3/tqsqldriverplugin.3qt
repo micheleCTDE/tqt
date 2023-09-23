@@ -23,7 +23,7 @@ QSqlDriverPlugin \- Abstract base for custom QSqlDriver plugins
 .BI "virtual QStringList \fBkeys\fR () const = 0"
 .br
 .ti -1c
-.BI "virtual QSqlDriver * \fBcreate\fR ( const QString & key ) = 0"
+.BI "virtual QSqlDriver * \fBcreate\fR ( const TQString & key ) = 0"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -41,7 +41,7 @@ Constructs a SQL driver plugin. This is invoked automatically by the \fCQ_EXPORT
 Destroys the SQL driver plugin.
 .PP
 You never have to call this explicitly. TQt destroys a plugin automatically when it is no longer used.
-.SH "QSqlDriver * QSqlDriverPlugin::create ( const QString & key )\fC [pure virtual]\fR"
+.SH "QSqlDriver * QSqlDriverPlugin::create ( const TQString & key )\fC [pure virtual]\fR"
 Creates and returns a QSqlDriver object for the driver key \fIkey\fR. The driver key is usually the class name of the required driver.
 .PP
 See also keys().

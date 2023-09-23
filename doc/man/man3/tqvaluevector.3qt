@@ -192,7 +192,7 @@ QValueVector contains and manages a collection of objects of type T and provides
 .PP
 QValueVector provides good performance if you append or remove elements from the end of the vector. If you insert or remove elements from anywhere but the end, performance is very bad. The reason for this is that elements must to be copied into new positions.
 .PP
-Some classes cannot be used within a QValueVector: for example, all classes derived from QObject and thus all classes that implement widgets. Only values can be used in a QValueVector. To qualify as a value the class must provide:
+Some classes cannot be used within a QValueVector: for example, all classes derived from TQObject and thus all classes that implement widgets. Only values can be used in a QValueVector. To qualify as a value the class must provide:
 .TP
 a copy constructor;
 .TP
@@ -223,14 +223,14 @@ Example:
 .br
         Employee(): s(0) {}
 .br
-        Employee( const QString& name, int salary )
+        Employee( const TQString& name, int salary )
 .br
             : n( name ), s( salary )
 .br
         { }
 .br
 .br
-        QString name()   const          { return n; }
+        TQString name()   const          { return n; }
 .br
         int     salary() const          { return s; }
 .br
@@ -238,7 +238,7 @@ Example:
 .br
     private:
 .br
-        QString n;
+        TQString n;
 .br
         int     s;
 .br
@@ -311,7 +311,7 @@ The fastest way to access an element of a vector is by using operator[]. This fu
     vec1[10] = 4;  // WARNING: undefined, probably a crash
 .br
 .br
-    QValueVector<QString> vec2(25); // initialize with 25 elements
+    QValueVector<TQString> vec2(25); // initialize with 25 elements
 .br
     vec2[10] = "Dave";  // OK
 .br

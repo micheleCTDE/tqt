@@ -23,10 +23,10 @@ QWSWindow \- Server-specific functionality in Qt/Embedded
 .BI "int \fBwinId\fR () const"
 .br
 .ti -1c
-.BI "const QString & \fBname\fR () const"
+.BI "const TQString & \fBname\fR () const"
 .br
 .ti -1c
-.BI "const QString & \fBcaption\fR () const"
+.BI "const TQString & \fBcaption\fR () const"
 .br
 .ti -1c
 .BI "QWSClient * \fBclient\fR () const"
@@ -85,7 +85,7 @@ Destructor.
 Returns the region that the window is allowed to draw onto, including any window decorations but excluding regions covered by other windows.
 .PP
 See also requested().
-.SH "const QString & QWSWindow::caption () const"
+.SH "const TQString & QWSWindow::caption () const"
 Returns the window's caption.
 .SH "QWSClient * QWSWindow::client () const"
 Returns the QWSClient that owns this window.
@@ -99,7 +99,7 @@ Returns TRUE if the window is partially obsured by another window or by the boun
 Returns TRUE if the window is visible; otherwise returns FALSE.
 .SH "void QWSWindow::lower ()"
 Lowers the window below other windows.
-.SH "const QString & QWSWindow::name () const"
+.SH "const TQString & QWSWindow::name () const"
 Returns the window's name.
 .SH "void QWSWindow::raise ()"
 Raises the window above all other windows except "Stay on top" windows.

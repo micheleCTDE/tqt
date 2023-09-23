@@ -30,16 +30,16 @@ The QResizeEvent class contains event parameters for resize events.
 .PP
 Resize events are sent to widgets that have been resized.
 .PP
-The event handler QWidget::resizeEvent() receives resize events.
+The event handler TQWidget::resizeEvent() receives resize events.
 .PP
-See also QWidget::size, QWidget::geometry, and Event Classes.
+See also TQWidget::size, TQWidget::geometry, and Event Classes.
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "QResizeEvent::QResizeEvent ( const QSize & size, const QSize & oldSize )"
 Constructs a resize event with the new and old widget sizes, \fIsize\fR and \fIoldSize\fR respectively.
 .SH "const QSize & QResizeEvent::oldSize () const"
 Returns the old size of the widget.
 .SH "const QSize & QResizeEvent::size () const"
-Returns the new size of the widget, which is the same as QWidget::size().
+Returns the new size of the widget, which is the same as TQWidget::size().
 .PP
 Examples:
 .)l chart/canvasview.cpp and life/life.cpp.

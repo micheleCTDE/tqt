@@ -23,7 +23,7 @@ QMouseDriverPlugin \- Abstract base for Qt/Embedded mouse driver plugins
 .BI "virtual QStringList \fBkeys\fR () const = 0"
 .br
 .ti -1c
-.BI "virtual QWSMouseHandler * \fBcreate\fR ( const QString & driver, const QString & device ) = 0"
+.BI "virtual QWSMouseHandler * \fBcreate\fR ( const TQString & driver, const TQString & device ) = 0"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -43,7 +43,7 @@ Constructs a mouse driver plugin. This is invoked automatically by the \fCQ_EXPO
 Destroys the mouse driver plugin.
 .PP
 You never have to call this explicitly. TQt destroys a plugin automatically when it is no longer used.
-.SH "QWSMouseHandler * QMouseDriverPlugin::create ( const QString & driver, const QString & device )\fC [pure virtual]\fR"
+.SH "QWSMouseHandler * QMouseDriverPlugin::create ( const TQString & driver, const TQString & device )\fC [pure virtual]\fR"
 Creates a driver matching the type specified by \fIdriver\fR and which uses device \fIdevice\fR.
 .PP
 See also keys().

@@ -25,7 +25,7 @@ Inherits QHttpHeader.
 .BI "int \fBstatusCode\fR () const"
 .br
 .ti -1c
-.BI "QString \fBreasonPhrase\fR () const"
+.BI "TQString \fBreasonPhrase\fR () const"
 .br
 .ti -1c
 .BI "virtual int \fBmajorVersion\fR () const"
@@ -59,7 +59,7 @@ Returns the minor protocol-version of the HTTP response header.
 See also majorVersion(), statusCode(), and reasonPhrase().
 .PP
 Reimplemented from QHttpHeader.
-.SH "QString QHttpResponseHeader::reasonPhrase () const"
+.SH "TQString QHttpResponseHeader::reasonPhrase () const"
 Returns the reason phrase of the HTTP response header.
 .PP
 See also statusCode(), majorVersion(), and minorVersion().

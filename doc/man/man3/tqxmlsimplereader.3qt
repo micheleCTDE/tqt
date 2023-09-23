@@ -24,7 +24,7 @@ Inherits QXmlReader.
 .BI "virtual \fB~QXmlSimpleReader\fR ()"
 .br
 .ti -1c
-.BI "virtual void \fBsetFeature\fR ( const QString & name, bool value )"
+.BI "virtual void \fBsetFeature\fR ( const TQString & name, bool value )"
 .br
 .ti -1c
 .BI "virtual bool \fBparse\fR ( const QXmlInputSource * input, bool incremental )"
@@ -84,7 +84,7 @@ The case of the end of the XML file being reached without having finished parsin
 This function assumes that the end of the XML document is reached if the QXmlInputSource::next() function returns QXmlInputSource::EndOfDocument. If the parser has not finished parsing when it encounters this symbol, it is an error and FALSE is returned.
 .PP
 See also parse() and QXmlInputSource::next().
-.SH "void QXmlSimpleReader::setFeature ( const QString & name, bool value )\fC [virtual]\fR"
+.SH "void QXmlSimpleReader::setFeature ( const TQString & name, bool value )\fC [virtual]\fR"
 Sets the state of the feature \fIname\fR to \fIvalue\fR:
 .PP
 If the feature is not recognized, it is ignored.

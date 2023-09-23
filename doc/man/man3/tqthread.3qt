@@ -48,7 +48,7 @@ Inherits Qt.
 .BI "Qt::HANDLE \fBcurrentThread\fR ()"
 .br
 .ti -1c
-.BI "void postEvent ( QObject * receiver, QEvent * event )  \fI(obsolete)\fR"
+.BI "void postEvent ( TQObject * receiver, QEvent * event )  \fI(obsolete)\fR"
 .br
 .ti -1c
 .BI "void \fBexit\fR ()"
@@ -169,7 +169,7 @@ Ends the execution of the calling thread and wakes up any threads waiting for it
 Returns TRUE if the thread is finished; otherwise returns FALSE.
 .SH "void QThread::msleep ( unsigned long msecs )\fC [static protected]\fR"
 System independent sleep. This causes the current thread to sleep for \fImsecs\fR milliseconds
-.SH "void QThread::postEvent ( QObject * receiver, QEvent * event )\fC [static]\fR"
+.SH "void QThread::postEvent ( TQObject * receiver, QEvent * event )\fC [static]\fR"
 \fBThis function is obsolete.\fR It is provided to keep old source working. We strongly advise against using it in new code.
 .PP
 Use QApplication::postEvent() instead.

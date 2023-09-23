@@ -204,7 +204,7 @@ Let's have a brief look at the API of our handler class
 
 \quotefile xml/tagreader-with-features/structureparser.h
 \skipto include
-\printuntil QString
+\printuntil TQString
 
 \printline StructureParser
 \printuntil {
