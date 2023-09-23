@@ -106,8 +106,8 @@ private:
 \endcode
 
 Note that we disable the copy constructor and the '=' operator for our
-style. QObject is the base class for all style classes in Qt, and a
-QObject inherently cannot be copied since there are some aspects of it
+style. TQObject is the base class for all style classes in Qt, and a
+TQObject inherently cannot be copied since there are some aspects of it
 that are not copyable.
 
 From the QStyle docs we see that \c PE_ArrowUp, \c PE_ArrowDown, \c

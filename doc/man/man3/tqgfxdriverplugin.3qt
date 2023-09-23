@@ -23,7 +23,7 @@ QGfxDriverPlugin \- Abstract base for Qt/Embedded graphics driver plugins
 .BI "virtual QStringList \fBkeys\fR () const = 0"
 .br
 .ti -1c
-.BI "virtual QScreen * \fBcreate\fR ( const QString & driver, int displayId ) = 0"
+.BI "virtual QScreen * \fBcreate\fR ( const TQString & driver, int displayId ) = 0"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -43,7 +43,7 @@ Constructs a graphics driver plugin. This is invoked automatically by the \fCQ_E
 Destroys the graphics driver plugin.
 .PP
 You never have to call this explicitly. TQt destroys a plugin automatically when it is no longer used.
-.SH "QScreen * QGfxDriverPlugin::create ( const QString & driver, int displayId )\fC [pure virtual]\fR"
+.SH "QScreen * QGfxDriverPlugin::create ( const TQString & driver, int displayId )\fC [pure virtual]\fR"
 Creates a driver matching the type specified by \fIdriver\fR, that will use display \fIdisplayId\fR.
 .PP
 See also keys().

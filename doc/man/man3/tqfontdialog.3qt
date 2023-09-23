@@ -14,7 +14,7 @@ QFontDialog \- Dialog widget for selecting a font
 Inherits QDialog.
 .PP
 .SS "Static Public Members"
-<li class=fn>QFont \fBgetFont\fR ( bool * ok, const QFont & initial, QWidget * parent = 0, const char * name = 0 ) <li class=fn>QFont \fBgetFont\fR ( bool * ok, QWidget * parent = 0, const char * name = 0 )
+<li class=fn>QFont \fBgetFont\fR ( bool * ok, const QFont & initial, TQWidget * parent = 0, const char * name = 0 ) <li class=fn>QFont \fBgetFont\fR ( bool * ok, TQWidget * parent = 0, const char * name = 0 )
 .SH DESCRIPTION
 The QFontDialog class provides a dialog widget for selecting a font.
 .PP
@@ -60,7 +60,7 @@ See also QFont, QFontInfo, QFontMetrics, and Dialog Classes.
 .B "[Image Omitted]"
 .PP
 .SH MEMBER FUNCTION DOCUMENTATION
-.SH "QFont QFontDialog::getFont ( bool * ok, const QFont & initial, QWidget * parent = 0, const char * name = 0 )\fC [static]\fR"
+.SH "QFont QFontDialog::getFont ( bool * ok, const QFont & initial, TQWidget * parent = 0, const char * name = 0 )\fC [static]\fR"
 Executes a modal font dialog and returns a font.
 .PP
 If the user clicks OK, the selected font is returned. If the user clicks Cancel, the \fIinitial\fR font is returned.
@@ -103,7 +103,7 @@ In this example, if the user clicks OK the font they chose will be used, and if 
 .PP
 Examples:
 .)l chart/chartform.cpp, chart/optionsform.cpp, qfd/fontdisplayer.cpp, qwerty/qwerty.cpp, and xform/xform.cpp.
-.SH "QFont QFontDialog::getFont ( bool * ok, QWidget * parent = 0, const char * name = 0 )\fC [static]\fR"
+.SH "QFont QFontDialog::getFont ( bool * ok, TQWidget * parent = 0, const char * name = 0 )\fC [static]\fR"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 Executes a modal font dialog and returns a font.

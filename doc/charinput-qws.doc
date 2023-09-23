@@ -122,7 +122,7 @@ specify characters with the pointer device.
 server would then just send the key events back to the input widget.
 One way to make sure that the input widget never takes focus is to set
 the \c{WStyle_Customize} and \c{WStyle_Tool} widget flags in
-the QWidget constructor.
+the TQWidget constructor.
 
 The \link http://www.trolltech.com/products/qtopia/ Qtopia\endlink
 environment contains various input widgets such as

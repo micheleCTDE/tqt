@@ -14,7 +14,7 @@ QWSMouseHandler \- Mouse driver for Qt/Embedded
 .SS "Public Members"
 .in +1c
 .ti -1c
-.BI "\fBQWSMouseHandler\fR ( const QString & driver = QString::null, const QString & device = QString::null )"
+.BI "\fBQWSMouseHandler\fR ( const TQString & driver = TQString::null, const TQString & device = TQString::null )"
 .br
 .ti -1c
 .BI "virtual \fB~QWSMouseHandler\fR ()"
@@ -44,7 +44,7 @@ A QWSMouseHandler will usually open some system device in its constructor, creat
 .PP
 See also Qt/Embedded.
 .SH MEMBER FUNCTION DOCUMENTATION
-.SH "QWSMouseHandler::QWSMouseHandler ( const QString & driver = QString::null, const QString & device = QString::null )"
+.SH "QWSMouseHandler::QWSMouseHandler ( const TQString & driver = TQString::null, const TQString & device = TQString::null )"
 Constructs a mouse handler. This becomes the primary mouse handler.
 .PP
 Note that once created, mouse handlers are controlled by the system and should not be deleted.

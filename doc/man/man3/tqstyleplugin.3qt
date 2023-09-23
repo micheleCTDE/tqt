@@ -23,7 +23,7 @@ QStylePlugin \- Abstract base for custom QStyle plugins
 .BI "virtual QStringList \fBkeys\fR () const = 0"
 .br
 .ti -1c
-.BI "virtual QStyle * \fBcreate\fR ( const QString & key ) = 0"
+.BI "virtual QStyle * \fBcreate\fR ( const TQString & key ) = 0"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -41,7 +41,7 @@ Constructs a style plugin. This is invoked automatically by the \fCQ_EXPORT_PLUG
 Destroys the style plugin.
 .PP
 You never have to call this explicitly. TQt destroys a plugin automatically when it is no longer used.
-.SH "QStyle * QStylePlugin::create ( const QString & key )\fC [pure virtual]\fR"
+.SH "QStyle * QStylePlugin::create ( const TQString & key )\fC [pure virtual]\fR"
 Creates and returns a QStyle object for the style key \fIkey\fR. The style key is usually the class name of the required style.
 .PP
 See also keys().

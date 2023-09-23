@@ -55,7 +55,7 @@
 
     A cache is a least recently used (LRU) list of cache items. The
     cache items are accessed via \c char* keys. For Unicode keys use
-    the QCache template instead, which uses \c QString keys. A QCache
+    the QCache template instead, which uses \c TQString keys. A QCache
     has the same performace as a QAsciiCache.
 
     Each cache item has a cost. The sum of item costs, totalCost(),

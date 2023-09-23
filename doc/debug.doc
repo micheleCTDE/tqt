@@ -51,8 +51,8 @@ that can help with debugging.
 \table
 \header \i Option \i Result
 \row \i -nograb
-     \i The application should never grab \link QWidget::grabMouse()
-	the mouse\endlink or \link QWidget::grabKeyboard() the
+     \i The application should never grab \link TQWidget::grabMouse()
+	the mouse\endlink or \link TQWidget::grabKeyboard() the
 	keyboard \endlink. This option is set by default when the
 	program is running in the \c gdb debugger under Linux.
 \row \i -dograb
@@ -84,8 +84,8 @@ output under Unix/X11 and to the debugger under Windows. You can
 take over these functions by installing a message handler;
 \link ::qInstallMsgHandler() qInstallMsgHandler()\endlink.
 
-The debugging functions \l QObject::dumpObjectTree() and \l
-QObject::dumpObjectInfo() are often useful when an application looks
+The debugging functions \l TQObject::dumpObjectTree() and \l
+TQObject::dumpObjectInfo() are often useful when an application looks
 or acts strangely. More useful if you use object names than not, but
 often useful even without names.
 

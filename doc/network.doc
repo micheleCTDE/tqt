@@ -164,7 +164,7 @@ on a FTP server):
 \code
 QUrlOperator op;
 
-MyClass::MyClass() : QObject(), op( "ftp://ftp.trolltech.com" )
+MyClass::MyClass() : TQObject(), op( "ftp://ftp.trolltech.com" )
 {
     connect( &op, SIGNAL( newChildren( const QValueList<QUrlInfo> &, QNetworkOperation * ) ),
 	     this, SLOT( slotInsertEntries( const QValueList<QUrlInfo> &, QNetworkOperation * ) ) );

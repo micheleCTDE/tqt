@@ -96,7 +96,7 @@ An overlay plane has a specific color called the transparent
 color. Pixels drawn in this color will not be visible; instead the
 underlying OpenGL image will show through. In the example program
 \link opengl-overlay-example.html X11 overlay\endlink, the file
-\c main.cpp contains a routine that returns a QColor containing the
+\c main.cpp contains a routine that returns a TQColor containing the
 transparent color. For the overlay widget, you will typically want to
 set the background color to the transparent color, so that the OpenGL
 image shows through except where explicitly overpainted.

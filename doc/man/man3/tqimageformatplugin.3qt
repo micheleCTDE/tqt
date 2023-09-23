@@ -23,7 +23,7 @@ QImageFormatPlugin \- Abstract base for custom image format plugins
 .BI "virtual QStringList \fBkeys\fR () const = 0"
 .br
 .ti -1c
-.BI "virtual bool \fBinstallIOHandler\fR ( const QString & format ) = 0"
+.BI "virtual bool \fBinstallIOHandler\fR ( const TQString & format ) = 0"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -41,7 +41,7 @@ Constructs an image format plugin. This is invoked automatically by the TQ_EXPOR
 Destroys the image format plugin.
 .PP
 You never have to call this explicitly. TQt destroys a plugin automatically when it is no longer used.
-.SH "bool QImageFormatPlugin::installIOHandler ( const QString & format )\fC [pure virtual]\fR"
+.SH "bool QImageFormatPlugin::installIOHandler ( const TQString & format )\fC [pure virtual]\fR"
 Installs a QImageIO image I/O handler for the image format \fIformat\fR.
 .PP
 See also keys().

@@ -116,7 +116,7 @@ the state of the application.
 <strong>Important:</strong> In order to allow the window manager to
 restore window attributes such as stacking order or geometry
 information, you must identify your top level widgets with 
-unique application-wide object names (see \l{QObject::setName()}). When
+unique application-wide object names (see \l{TQObject::setName()}). When
 restoring the application, you must ensure that all restored
 top level widgets are given the same unique names they had before.
 

@@ -11,7 +11,7 @@ QSocketNotifier \- Support for socket callbacks
 .SH SYNOPSIS
 \fC#include <ntqsocketnotifier.h>\fR
 .PP
-Inherits QObject.
+Inherits TQObject.
 .PP
 .SS "Public Members"
 .in +1c
@@ -19,7 +19,7 @@ Inherits QObject.
 .BI "enum \fBType\fR { Read, Write, Exception }"
 .br
 .ti -1c
-.BI "\fBQSocketNotifier\fR ( int socket, Type type, QObject * parent = 0, const char * name = 0 )"
+.BI "\fBQSocketNotifier\fR ( int socket, Type type, TQObject * parent = 0, const char * name = 0 )"
 .br
 .ti -1c
 .BI "\fB~QSocketNotifier\fR ()"
@@ -88,7 +88,7 @@ See also QSocket, QServerSocket, QSocketDevice, QFile::handle(), and Input/Outpu
 .TP
 \fCQSocketNotifier::Exception\fR
 .SH MEMBER FUNCTION DOCUMENTATION
-.SH "QSocketNotifier::QSocketNotifier ( int socket, Type type, QObject * parent = 0, const char * name = 0 )"
+.SH "QSocketNotifier::QSocketNotifier ( int socket, Type type, TQObject * parent = 0, const char * name = 0 )"
 Constructs a socket notifier called \fIname\fR, with the parent, \fIparent\fR. It watches \fIsocket\fR for \fItype\fR events, and enables it.
 .PP
 It is generally advisable to explicitly enable or disable the socket notifier, especially for write notifiers.

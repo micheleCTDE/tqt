@@ -175,8 +175,8 @@ The available options are:
 
 \header \i31 Painting/drawing
 \row \i TQT_NO_COLORNAMES
-     \i Color names such as "red", used by some \l QColor constructors
-	and by some HTML documents (\l QColor, \l QStyleSheet)
+     \i Color names such as "red", used by some \l TQColor constructors
+	and by some HTML documents (\l TQColor, \l QStyleSheet)
      \i &nbsp;
 \row \i TQT_NO_TRANSFORMATIONS
      \i Used by a number of classes in Qt. With this, rotation and
@@ -195,7 +195,7 @@ The available options are:
 
 \header \i31 Widgets
 \row \i TQT_NO_WIDGETS
-     \i Disabling this disables all widgets except \l QWidget.
+     \i Disabling this disables all widgets except \l TQWidget.
      \i &nbsp;
 \row \i TQT_NO_TEXTVIEW
      \i HTML document viewing (\l QTextView)
@@ -243,7 +243,7 @@ The available options are:
 
 \header \i31 Dialogs
 \row \i TQT_NO_DIALOGS
-     \i Disabling this disables all common dialogs \l QWidget.
+     \i Disabling this disables all common dialogs \l TQWidget.
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_FILEDIALOG
      \i The file selection dialog (\l QFileDialog)

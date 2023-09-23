@@ -152,8 +152,8 @@ If a static build fails with the following error messages during the
 designer make phase:
 
 \code
-QWidget::sizeHint() const referenced from libtqui expected to be defined in @executable_path/../Frameworks/libtqt-mt.3.dylib
-non-virtual thunk [nv:-40] to QWidget::metric(int) const referenced from libtqui
+TQWidget::sizeHint() const referenced from libtqui expected to be defined in @executable_path/../Frameworks/libtqt-mt.3.dylib
+non-virtual thunk [nv:-40] to TQWidget::metric(int) const referenced from libtqui
  expected to be defined in @executable_path/../Frameworks/libtqt-mt.3.dylib
 \endcode
 

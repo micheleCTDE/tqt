@@ -266,7 +266,7 @@
     Returns TRUE if the array is empty; otherwise returns FALSE.
 
     isEmpty() is equivalent to isNull() for QMemArray (unlike
-    QString).
+    TQString).
 */
 
 /*!

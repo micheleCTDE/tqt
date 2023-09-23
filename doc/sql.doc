@@ -1274,7 +1274,7 @@ calls to setCalculated().
 
 \skipto InvoiceItem
 \printline InvoiceItem
-\printuntil QString::null
+\printuntil TQString::null
 \printline
 \caption From \l sql/overview/subclass4/main.cpp
 

@@ -552,8 +552,8 @@ requirements at the cost of other factors.
 
 The following guidelines will improve CPU performance:
 \list
- \i Create dialogs and widgets once, then QWidget::hide() and
-	QWidget::show() them, rather than creating them and deleting
+ \i Create dialogs and widgets once, then TQWidget::hide() and
+	TQWidget::show() them, rather than creating them and deleting
 	them every time they are needed.
 	This will use a little more memory, but will be much faster.
 	Try to create them the first time "lazily" to avoid slow

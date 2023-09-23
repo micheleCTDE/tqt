@@ -95,7 +95,7 @@ and to read back into the same TQt integer type when reading.
 \row \i QBrush
      \i \list
 	\i The brush style (TQ_UINT8)
-	\i The brush color (QColor)
+	\i The brush color (TQColor)
 	\i If style is CustomPattern, the brush pixmap (QPixmap)
 	\endlist
 \row \i QByteArray
@@ -109,7 +109,7 @@ and to read back into the same TQt integer type when reading.
 	\i The string bytes including the terminating 0
 	\endlist
 	The null string is represented as \c {(TQ_UINT32) 0}.
-\row \i \l QColor
+\row \i \l TQColor
      \i \list \i RGB value serialized as a TQ_UINT32 \endlist
 \row \i QColorGroup
      \i \list
@@ -151,7 +151,7 @@ and to read back into the same TQt integer type when reading.
 	\i The weight (TQ_UINT8)
 	\i The font bits (TQ_UINT8)
 	\endlist
-\row \i QImage
+\row \i TQImage
      \i \list
 	\i If the image is null a "null image" marker is saved;
 	otherwise the image is saved in PNG or BMP format (depending
@@ -174,7 +174,7 @@ and to read back into the same TQt integer type when reading.
      \i \list
 	\i The pen styles (TQ_UINT8)
 	\i The pen width (TQ_UINT8)
-	\i The pen color (QColor)
+	\i The pen color (TQColor)
 	\endlist
 \row \i QPicture
      \i \list
@@ -214,7 +214,7 @@ and to read back into the same TQt integer type when reading.
 	\i width (TQ_INT32)
 	\i height (TQ_INT32)
 	\endlist
-\row \i QString
+\row \i TQString
      \i \list
 	\i If the string is null: 0xffffffff (TQ_UINT32)<br>
 	   otherwise: The string length (TQ_UINT32) followed by the

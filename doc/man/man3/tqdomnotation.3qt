@@ -30,10 +30,10 @@ Inherits QDomNode.
 .BI "\fB~QDomNotation\fR ()"
 .br
 .ti -1c
-.BI "QString \fBpublicId\fR () const"
+.BI "TQString \fBpublicId\fR () const"
 .br
 .ti -1c
-.BI "QString \fBsystemId\fR () const"
+.BI "TQString \fBsystemId\fR () const"
 .br
 .ti -1c
 .BI "virtual QDomNode::NodeType \fBnodeType\fR () const"
@@ -77,9 +77,9 @@ Reimplemented from QDomNode.
 Assigns \fIx\fR to this DOM notation.
 .PP
 The data of the copy is shared (shallow copy): modifying one node will also change the other. If you want to make a deep copy, use cloneNode().
-.SH "QString QDomNotation::publicId () const"
+.SH "TQString QDomNotation::publicId () const"
 Returns the public identifier of this notation.
-.SH "QString QDomNotation::systemId () const"
+.SH "TQString QDomNotation::systemId () const"
 Returns the system identifier of this notation.
 
 .SH "SEE ALSO"
