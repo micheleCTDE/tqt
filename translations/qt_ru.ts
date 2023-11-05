@@ -2026,7 +2026,7 @@ to
     </message>
     <message>
         <source>&amp;Next &gt;</source>
-        <translation>&amp;Вперед &gt;</translation>
+        <translation>&amp;Вперёд &gt;</translation>
     </message>
     <message>
         <source>&amp;Finish</source>
