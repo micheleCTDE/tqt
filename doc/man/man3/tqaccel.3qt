@@ -266,7 +266,7 @@ See also whatsThis(), QWhatsThis::inWhatsThisMode(), QMenuData::setWhatsThis(), 
 .SH "QKeySequence QAccel::shortcutKey ( const TQString & str )\fC [static]\fR"
 Returns the shortcut key sequence for \fIstr\fR, or an invalid key sequence (0) if \fIstr\fR has no shortcut sequence.
 .PP
-For example, shortcutKey("E&xit") returns ALT+Key_X, shortcutKey("&Quit") returns ALT+Key_Q and shortcutKey("Quit") returns 0. (In code that does not inherit the TQt namespace class, you must write e.g. Qt::ALT+Qt::Key_Q.)
+For example, shortcutKey("E&xit") returns ALT+Key_X, shortcutKey("&Quit") returns ALT+Key_Q and shortcutKey("Quit") returns 0. (In code that does not inherit the TQt namespace class, you must write e.g. TQt::ALT+TQt::Key_Q.)
 .PP
 We provide a list of common accelerators in English. At the time of writing, Microsoft and Open Group do not appear to have issued equivalent recommendations for other languages.
 .SH "QKeySequence QAccel::stringToKey ( const TQString & s )\fC [static]\fR"

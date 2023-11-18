@@ -596,13 +596,13 @@ Creates an empty table object called \fIname\fR as a child of \fIparent\fR.
 .PP
 Call setNumRows() and setNumCols() to set the table size before populating the table if you're using QTableItems.
 .PP
-See also TQWidget::clearWFlags() and Qt::WidgetFlags.
+See also TQWidget::clearWFlags() and TQt::WidgetFlags.
 .SH "QTable::QTable ( int numRows, int numCols, TQWidget * parent = 0, const char * name = 0 )"
 Constructs an empty table called \fIname\fR with \fInumRows\fR rows and \fInumCols\fR columns. The table is a child of \fIparent\fR.
 .PP
 If you're using QTableItems to populate the table's cells, you can create QTableItem, QComboTableItem and QCheckTableItem items and insert them into the table using setItem(). (See the notes on large tables for an alternative to using QTableItems.)
 .PP
-See also TQWidget::clearWFlags() and Qt::WidgetFlags.
+See also TQWidget::clearWFlags() and TQt::WidgetFlags.
 .SH "QTable::~QTable ()"
 Releases all the resources used by the QTable object, including all QTableItems and their widgets.
 .SH "void QTable::activateNextCell ()\fC [virtual protected]\fR"
@@ -666,7 +666,7 @@ See also removeSelection().
 .SH "void QTable::clicked ( int row, int col, int button, const QPoint & mousePos )\fC [signal]\fR"
 This signal is emitted when mouse button \fIbutton\fR is clicked. The cell where the event took place is at \fIrow\fR, \fIcol\fR, and the mouse's position is in \fImousePos\fR.
 .PP
-See also Qt::ButtonState.
+See also TQt::ButtonState.
 .PP
 Example: chart/setdataform.cpp.
 .SH "int QTable::columnAt ( int x ) const\fC [virtual]\fR"
@@ -773,7 +773,7 @@ See also numSelections.
 .SH "void QTable::doubleClicked ( int row, int col, int button, const QPoint & mousePos )\fC [signal]\fR"
 This signal is emitted when mouse button \fIbutton\fR is double-clicked. The cell where the event took place is at \fIrow\fR, \fIcol\fR, and the mouse's position is in \fImousePos\fR.
 .PP
-See also Qt::ButtonState.
+See also TQt::ButtonState.
 .SH "bool QTable::dragEnabled () const\fC [slot]\fR"
 If this function returns TRUE, the table supports dragging.
 .PP
@@ -973,7 +973,7 @@ Example: chart/setdataform.cpp.
 .SH "void QTable::pressed ( int row, int col, int button, const QPoint & mousePos )\fC [signal]\fR"
 This signal is emitted when mouse button \fIbutton\fR is pressed. The cell where the event took place is at \fIrow\fR, \fIcol\fR, and the mouse's position is in \fImousePos\fR.
 .PP
-See also Qt::ButtonState.
+See also TQt::ButtonState.
 .SH "void QTable::removeColumn ( int col )\fC [virtual slot]\fR"
 Removes column \fIcol\fR, and deletes all its cells including any table items and widgets the cells may contain. Also clears the selection(s).
 .PP

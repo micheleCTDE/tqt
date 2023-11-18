@@ -8139,38 +8139,38 @@
 "Qt/Embedded environment variables" emb-envvars.html
 "Qt/Mac Issues" mac-differences.html
 "Qt/Mac is Mac OS X Native" qtmac-as-native.html
-"Qt::AlignmentFlags" ntqt.html#AlignmentFlags
-"Qt::AnchorAttribute" ntqt.html#AnchorAttribute
-"Qt::ArrowType" ntqt.html#ArrowType
-"Qt::BGMode" ntqt.html#BGMode
-"Qt::BackgroundMode" ntqt.html#BackgroundMode
-"Qt::BrushStyle" ntqt.html#BrushStyle
-"Qt::ButtonState" ntqt.html#ButtonState
-"Qt::Corner" ntqt.html#Corner
-"Qt::CursorShape" ntqt.html#CursorShape
-"Qt::DateFormat" ntqt.html#DateFormat
-"Qt::Dock" ntqt.html#Dock
-"Qt::ImageConversionFlags" ntqt.html#ImageConversionFlags
-"Qt::Key" ntqt.html#Key
-"Qt::MacintoshVersion" ntqt.html#MacintoshVersion
-"Qt::Modifier" ntqt.html#Modifier
-"Qt::Orientation" ntqt.html#Orientation
-"Qt::PaintUnit" ntqt.html#PaintUnit
-"Qt::PenCapStyle" ntqt.html#PenCapStyle
-"Qt::PenJoinStyle" ntqt.html#PenJoinStyle
-"Qt::PenStyle" ntqt.html#PenStyle
-"Qt::RasterOp" ntqt.html#RasterOp
-"Qt::SequenceMatch" ntqt.html#SequenceMatch
-"Qt::SortOrder" ntqt.html#SortOrder
-"Qt::StringComparisonMode" ntqt.html#StringComparisonMode
-"Qt::TextFlags" ntqt.html#TextFlags
-"Qt::TextFormat" ntqt.html#TextFormat
-"Qt::TimeSpec" ntqt.html#TimeSpec
-"Qt::UIEffect" ntqt.html#UIEffect
-"Qt::WidgetFlags" ntqt.html#WidgetFlags
-"Qt::WidgetState" ntqt.html#WidgetState
-"Qt::WindowState" ntqt.html#WindowState
-"Qt::WindowsVersion" ntqt.html#WindowsVersion
+"TQt::AlignmentFlags" ntqt.html#AlignmentFlags
+"TQt::AnchorAttribute" ntqt.html#AnchorAttribute
+"TQt::ArrowType" ntqt.html#ArrowType
+"TQt::BGMode" ntqt.html#BGMode
+"TQt::BackgroundMode" ntqt.html#BackgroundMode
+"TQt::BrushStyle" ntqt.html#BrushStyle
+"TQt::ButtonState" ntqt.html#ButtonState
+"TQt::Corner" ntqt.html#Corner
+"TQt::CursorShape" ntqt.html#CursorShape
+"TQt::DateFormat" ntqt.html#DateFormat
+"TQt::Dock" ntqt.html#Dock
+"TQt::ImageConversionFlags" ntqt.html#ImageConversionFlags
+"TQt::Key" ntqt.html#Key
+"TQt::MacintoshVersion" ntqt.html#MacintoshVersion
+"TQt::Modifier" ntqt.html#Modifier
+"TQt::Orientation" ntqt.html#Orientation
+"TQt::PaintUnit" ntqt.html#PaintUnit
+"TQt::PenCapStyle" ntqt.html#PenCapStyle
+"TQt::PenJoinStyle" ntqt.html#PenJoinStyle
+"TQt::PenStyle" ntqt.html#PenStyle
+"TQt::RasterOp" ntqt.html#RasterOp
+"TQt::SequenceMatch" ntqt.html#SequenceMatch
+"TQt::SortOrder" ntqt.html#SortOrder
+"TQt::StringComparisonMode" ntqt.html#StringComparisonMode
+"TQt::TextFlags" ntqt.html#TextFlags
+"TQt::TextFormat" ntqt.html#TextFormat
+"TQt::TimeSpec" ntqt.html#TimeSpec
+"TQt::UIEffect" ntqt.html#UIEffect
+"TQt::WidgetFlags" ntqt.html#WidgetFlags
+"TQt::WidgetState" ntqt.html#WidgetState
+"TQt::WindowState" ntqt.html#WindowState
+"TQt::WindowsVersion" ntqt.html#WindowsVersion
 "Range controls" rangecontrols-example.html
 "Refactoring Existing Code" motif-walkthrough-7.html
 "Replacing the Print Dialog" motif-walkthrough-9.html
