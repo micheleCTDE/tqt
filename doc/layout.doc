@@ -185,7 +185,7 @@ improvements:
     // add the last widget on row 2, spanning from column 0 to
     // column 1, and center aligned 
     grid->addMultiCellWidget( new QLabel( "Five", main ), 2, 2, 0, 1,
-			      Qt::AlignCenter );
+			      TQt::AlignCenter );
 
     // let the ratio between the widths of columns 0 and 1 be 2:3
     grid->setColStretch( 0, 2 );

@@ -2604,7 +2604,7 @@ And then we set up Ctrl+Q to do the same thing as Alt+Q. Some
 people are more used to Ctrl+Q (and anyway it shows how do do it).
 
 CTRL, Key_Enter, Key_Return and Key_Q are all constants provided by
-Qt. They're actually Qt::Key_Enter, etc., but practically all classes
+TQt. They're actually TQt::Key_Enter, etc., but practically all classes
 inherit the \l TQt namespace class.
 
 \printline QGridLayout

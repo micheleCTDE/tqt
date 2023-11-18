@@ -51,8 +51,8 @@ following fields:
 \row \i \c{keycode}
      \i TQt keycode value as defined in \c ntqnamespace.h
 \row \i \c{modifier}
-     \i A bitfield consisting of some of \c Qt::ShiftButton,
-	\c Qt::ControlButton, and \c Qt::AltButton.
+     \i A bitfield consisting of some of \c TQt::ShiftButton,
+	\c TQt::ControlButton, and \c TQt::AltButton.
 \row \i \c{is_press}
      \i TRUE if this is a key press, FALSE if it is a key release.
 \row \i \c{is_auto_repeat}
