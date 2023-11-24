@@ -769,7 +769,7 @@ The rectangle returned does not include any children of the rectangle (i.e. it u
 .br
     QRect r( listView->itemRect( item ) );
 .br
-    r.setHeight( (QCOORD)(QMIN( item->totalHeight(),
+    r.setHeight( (QCOORD)(TQMIN( item->totalHeight(),
 .br
                                 listView->viewport->height() - r.y() ) ) )
 .br
