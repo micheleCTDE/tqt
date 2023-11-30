@@ -892,7 +892,7 @@ Check path and filename.</source>
     </message>
     <message>
         <source>Gujarati</source>
-        <translation></translation>
+        <translation>Гуджарати</translation>
     </message>
     <message>
         <source>Oriya</source>
