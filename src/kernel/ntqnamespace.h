@@ -74,17 +74,19 @@ public:
 
     // documented in qevent.cpp
     enum ButtonState {				// mouse/keyboard state values
-	NoButton	= 0x0000,
-	LeftButton	= 0x0001,
-	RightButton	= 0x0002,
-	MidButton	= 0x0004,
-	MouseButtonMask = 0x0007,
-	ShiftButton	= 0x0100,
-	ControlButton   = 0x0200,
-	AltButton	= 0x0400,
-	MetaButton	= 0x0800,
-	KeyButtonMask	= 0x0f00,
-	Keypad		= 0x4000
+	NoButton	     = 0x0000,
+	LeftButton	     = 0x0001,
+	RightButton	     = 0x0002,
+	MidButton	     = 0x0004,
+	HistoryBackButton    = 0x0008,
+	HistoryForwardButton = 0x0010,
+	MouseButtonMask      = 0x001f,
+	ShiftButton	     = 0x0100,
+	ControlButton        = 0x0200,
+	AltButton	     = 0x0400,
+	MetaButton	     = 0x0800,
+	KeyButtonMask	     = 0x0f00,
+	Keypad		     = 0x4000
     };
 
     // documented in qobject.cpp
