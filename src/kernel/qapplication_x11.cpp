@@ -4228,6 +4228,10 @@ bool TQETWidget::translateMouseEvent( const XEvent *event )
 		translateWheelEvent( globalPos.x(), globalPos.y(), delta, state, (hor)?Horizontal:Vertical );
 	    }
 	    return TRUE;
+
+        // history navigation buttons
+        case 8: button = HistoryBackButton; break;
+        case 9: button = HistoryForwardButton; break;
 	}
 	if ( event->type == ButtonPress ) {	// mouse button pressed
 #if defined(Q_OS_IRIX) && defined(QT_TABLET_SUPPORT)
