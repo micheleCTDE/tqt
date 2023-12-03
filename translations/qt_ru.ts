@@ -932,7 +932,7 @@ Check path and filename.</source>
     </message>
     <message>
         <source>Myanmar</source>
-        <translation></translation>
+        <translation>Мьянма</translation>
     </message>
     <message>
         <source>Khmer</source>
