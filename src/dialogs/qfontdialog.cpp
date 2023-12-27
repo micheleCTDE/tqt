@@ -215,21 +215,21 @@ TQFontDialog::TQFontDialog( TQWidget *parent, const char *name,
     d->size = 0;
     d->smoothScalable = FALSE;
 
-    connect( d->scriptCombo, SIGNAL(activated(int)),
-	     SLOT(scriptHighlighted(int)) );
-    connect( d->familyList, SIGNAL(highlighted(int)),
-	     SLOT(familyHighlighted(int)) );
-    connect( d->styleList, SIGNAL(highlighted(int)),
-	     SLOT(styleHighlighted(int)) );
-    connect( d->sizeList, SIGNAL(highlighted(const TQString&)),
-	     SLOT(sizeHighlighted(const TQString&)) );
-    connect( d->sizeEdit, SIGNAL(textChanged(const TQString&)),
-	     SLOT(sizeChanged(const TQString&)) );
+    connect( d->scriptCombo, TQ_SIGNAL(activated(int)),
+	     TQ_SLOT(scriptHighlighted(int)) );
+    connect( d->familyList, TQ_SIGNAL(highlighted(int)),
+	     TQ_SLOT(familyHighlighted(int)) );
+    connect( d->styleList, TQ_SIGNAL(highlighted(int)),
+	     TQ_SLOT(styleHighlighted(int)) );
+    connect( d->sizeList, TQ_SIGNAL(highlighted(const TQString&)),
+	     TQ_SLOT(sizeHighlighted(const TQString&)) );
+    connect( d->sizeEdit, TQ_SIGNAL(textChanged(const TQString&)),
+	     TQ_SLOT(sizeChanged(const TQString&)) );
 
-    connect( d->strikeout, SIGNAL(clicked()),
-	     SLOT(updateSample()) );
-    connect( d->underline, SIGNAL(clicked()),
-	     SLOT(updateSample()) );
+    connect( d->strikeout, TQ_SIGNAL(clicked()),
+	     TQ_SLOT(updateSample()) );
+    connect( d->underline, TQ_SIGNAL(clicked()),
+	     TQ_SLOT(updateSample()) );
 
     (void)d->familyList->sizeHint();
     (void)d->styleList->sizeHint();
@@ -288,7 +288,7 @@ TQFontDialog::TQFontDialog( TQWidget *parent, const char *name,
     d->ok = new TQPushButton( okt, this, "accept font selection" );
     buttonBox->addWidget( d->ok );
     if ( modal )
-	connect( d->ok, SIGNAL(clicked()), SLOT(accept()) );
+	connect( d->ok, TQ_SIGNAL(clicked()), TQ_SLOT(accept()) );
     d->ok->setDefault( TRUE );
 
     buttonBox->addSpacing( 12 );
@@ -296,7 +296,7 @@ TQFontDialog::TQFontDialog( TQWidget *parent, const char *name,
     TQString cancelt = modal ? tr("Cancel") : tr("Close");
     d->cancel = new TQPushButton( cancelt, this, "cancel/close" );
     buttonBox->addWidget( d->cancel );
-    connect( d->cancel, SIGNAL(clicked()), SLOT(reject()) );
+    connect( d->cancel, TQ_SIGNAL(clicked()), TQ_SLOT(reject()) );
 
     resize( 500, 360 );
 

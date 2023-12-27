@@ -893,8 +893,8 @@ can easily be linked together with a \l QDataTable to display a detailed
 view of a record:
 
 \code
-    connect( myDataTable, SIGNAL( currentChanged( QSqlRecord* ) ), 
-	     myDataView, SLOT( refresh( QSqlRecord* ) ) );
+    connect( myDataTable, TQ_SIGNAL( currentChanged( QSqlRecord* ) ), 
+	     myDataView, TQ_SLOT( refresh( QSqlRecord* ) ) );
 \endcode
 
 \target Editing_a_Record

@@ -227,7 +227,7 @@ TQKeySequence::TQKeySequence()
 
     \code
 	TQPopupMenu *file = new TQPopupMenu( this );
-	file->insertItem( tr("&Open..."), this, SLOT(open()),
+	file->insertItem( tr("&Open..."), this, TQ_SLOT(open()),
 			  TQKeySequence( tr("Ctrl+O", "File|Open") ) );
     \endcode
 

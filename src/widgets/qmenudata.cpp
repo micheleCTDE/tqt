@@ -361,8 +361,8 @@ void TQMenuData::removePopup( TQPopupMenu *popup )
     \code
 	TQMenuBar   *mainMenu = new TQMenuBar;
 	TQPopupMenu *fileMenu = new TQPopupMenu;
-	fileMenu->insertItem( "New",  myView, SLOT(newFile()), CTRL+Key_N );
-	fileMenu->insertItem( "Open", myView, SLOT(open()),    CTRL+Key_O );
+	fileMenu->insertItem( "New",  myView, TQ_SLOT(newFile()), CTRL+Key_N );
+	fileMenu->insertItem( "Open", myView, TQ_SLOT(open()),    CTRL+Key_O );
 	mainMenu->insertItem( "File", fileMenu );
     \endcode
 
@@ -373,7 +373,7 @@ void TQMenuData::removePopup( TQPopupMenu *popup )
     accelerator. (For translations use a string \link TQKeySequence key
     sequence\endlink.):
     \code
-	fileMenu->insertItem( tr("Open"), myView, SLOT(open()),
+	fileMenu->insertItem( tr("Open"), myView, TQ_SLOT(open()),
 			      tr("Ctrl+O") );
     \endcode
 

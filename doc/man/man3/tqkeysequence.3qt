@@ -92,7 +92,7 @@ This contructor is typically used with tr(), so that accelerator keys can be rep
 .br
         QPopupMenu *file = new QPopupMenu( this );
 .br
-        file->insertItem( tr("&Open..."), this, SLOT(open()),
+        file->insertItem( tr("&Open..."), this, TQ_SLOT(open()),
 .br
                           QKeySequence( tr("Ctrl+O", "File|Open") ) );
 .br

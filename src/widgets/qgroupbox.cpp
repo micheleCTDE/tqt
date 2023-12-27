@@ -253,7 +253,7 @@ void TQGroupBox::setTitle( const TQString &title )
     if ( s ) {
 	accel = new TQAccel( this, "automatic focus-change accelerator" );
 	accel->connectItem( accel->insertItem( s, 0 ),
-			    this, SLOT(fixFocus()) );
+			    this, TQ_SLOT(fixFocus()) );
     }
 #endif
 #ifndef TQT_NO_CHECKBOX
@@ -846,10 +846,10 @@ void TQGroupBox::setCheckable( bool b )
                 meAsButtonGroup->remove(d->checkbox);
 	    setChecked( TRUE );
 	    setChildrenEnabled( TRUE );
-	    connect( d->checkbox, SIGNAL( toggled(bool) ),
-		     this, SLOT( setChildrenEnabled(bool) ) );
-	    connect( d->checkbox, SIGNAL( toggled(bool) ),
-		     this, SIGNAL( toggled(bool) ) );
+	    connect( d->checkbox, TQ_SIGNAL( toggled(bool) ),
+		     this, TQ_SLOT( setChildrenEnabled(bool) ) );
+	    connect( d->checkbox, TQ_SIGNAL( toggled(bool) ),
+		     this, TQ_SIGNAL( toggled(bool) ) );
 	    updateCheckBoxGeometry();
 	}
 	d->checkbox->show();

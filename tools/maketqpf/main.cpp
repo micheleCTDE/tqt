@@ -153,8 +153,8 @@ public:
 	TQString fontdir = TQString(getenv("TQTDIR")) + "/lib/fonts";
 	readFontDir(fontdir);
 
-	connect(view,SIGNAL(selectionChanged(TQListViewItem*)),
-	    this,SLOT(renderAndSave(TQListViewItem*)));
+	connect(view,TQ_SIGNAL(selectionChanged(TQListViewItem*)),
+	    this,TQ_SLOT(renderAndSave(TQListViewItem*)));
     }
 
     void readFontDir(const TQString& fntd)

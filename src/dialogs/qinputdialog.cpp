@@ -160,13 +160,13 @@ TQInputDialog::TQInputDialog( const TQString &label, TQWidget* parent,
     hbox->addWidget( d->ok );
     hbox->addWidget( cancel );
 
-    connect( d->lineEdit, SIGNAL( returnPressed() ),
-	     this, SLOT( tryAccept() ) );
-    connect( d->lineEdit, SIGNAL( textChanged(const TQString&) ),
-	     this, SLOT( textChanged(const TQString&) ) );
+    connect( d->lineEdit, TQ_SIGNAL( returnPressed() ),
+	     this, TQ_SLOT( tryAccept() ) );
+    connect( d->lineEdit, TQ_SIGNAL( textChanged(const TQString&) ),
+	     this, TQ_SLOT( textChanged(const TQString&) ) );
 
-    connect( d->ok, SIGNAL( clicked() ), this, SLOT( accept() ) );
-    connect( cancel, SIGNAL( clicked() ), this, SLOT( reject() ) );
+    connect( d->ok, TQ_SIGNAL( clicked() ), this, TQ_SLOT( accept() ) );
+    connect( cancel, TQ_SIGNAL( clicked() ), this, TQ_SLOT( reject() ) );
 
     TQSize sh = sizeHint().expandedTo( TQSize(400, 10) );
     setType( type );

@@ -586,25 +586,25 @@ TQScrollView::TQScrollView( TQWidget *parent, const char *name, WFlags f ) :
     d = new TQScrollViewData( this, flags );
 
 #ifndef TQT_NO_DRAGANDDROP
-    connect( &d->autoscroll_timer, SIGNAL( timeout() ),
-             this, SLOT( doDragAutoScroll() ) );
+    connect( &d->autoscroll_timer, TQ_SIGNAL( timeout() ),
+             this, TQ_SLOT( doDragAutoScroll() ) );
 #endif
 
-    connect( d->hbar, SIGNAL( valueChanged(int) ),
-        this, SLOT( hslide(int) ) );
-    connect( d->vbar, SIGNAL( valueChanged(int) ),
-        this, SLOT( vslide(int) ) );
+    connect( d->hbar, TQ_SIGNAL( valueChanged(int) ),
+        this, TQ_SLOT( hslide(int) ) );
+    connect( d->vbar, TQ_SIGNAL( valueChanged(int) ),
+        this, TQ_SLOT( vslide(int) ) );
 
-    connect( d->hbar, SIGNAL(sliderPressed()), this, SLOT(hbarIsPressed()) );
-    connect( d->hbar, SIGNAL(sliderReleased()), this, SLOT(hbarIsReleased()) );
-    connect( d->vbar, SIGNAL(sliderPressed()), this, SLOT(vbarIsPressed()) );
-    connect( d->vbar, SIGNAL(sliderReleased()), this, SLOT(vbarIsReleased()) );
+    connect( d->hbar, TQ_SIGNAL(sliderPressed()), this, TQ_SLOT(hbarIsPressed()) );
+    connect( d->hbar, TQ_SIGNAL(sliderReleased()), this, TQ_SLOT(hbarIsReleased()) );
+    connect( d->vbar, TQ_SIGNAL(sliderPressed()), this, TQ_SLOT(vbarIsPressed()) );
+    connect( d->vbar, TQ_SIGNAL(sliderReleased()), this, TQ_SLOT(vbarIsReleased()) );
 
 
     d->viewport->installEventFilter( this );
 
-    connect( &d->scrollbar_timer, SIGNAL( timeout() ),
-             this, SLOT( updateScrollBars() ) );
+    connect( &d->scrollbar_timer, TQ_SIGNAL( timeout() ),
+             this, TQ_SLOT( updateScrollBars() ) );
 
     setFrameStyle( TQFrame::StyledPanel | TQFrame::Sunken );
     setLineWidth( style().pixelMetric(TQStyle::PM_DefaultFrameWidth, this) );

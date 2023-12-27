@@ -952,10 +952,10 @@ void TQDateEdit::init()
     d->ed = new TQDateTimeEditor( this, d->controls, "date editor" );
     d->controls->setEditWidget( d->ed );
     setFocusProxy( d->ed );
-    connect( d->controls, SIGNAL( stepUpPressed() ), SLOT( stepUp() ) );
-    connect( d->controls, SIGNAL( stepDownPressed() ), SLOT( stepDown() ) );
-    connect( this, SIGNAL( valueChanged(const TQDate&) ),
-	     SLOT( updateButtons() ) );
+    connect( d->controls, TQ_SIGNAL( stepUpPressed() ), TQ_SLOT( stepUp() ) );
+    connect( d->controls, TQ_SIGNAL( stepDownPressed() ), TQ_SLOT( stepDown() ) );
+    connect( this, TQ_SIGNAL( valueChanged(const TQDate&) ),
+	     TQ_SLOT( updateButtons() ) );
     d->ed->appendSection( TQNumberSection( 0,4 ) );
     d->ed->appendSection( TQNumberSection( 5,7 ) );
     d->ed->appendSection( TQNumberSection( 8,10 ) );
@@ -1854,8 +1854,8 @@ void TQTimeEdit::init()
     d->ed = new TQDateTimeEditor( this, d->controls, "time edit base" );
     d->controls->setEditWidget( d->ed );
     setFocusProxy( d->ed );
-    connect( d->controls, SIGNAL( stepUpPressed() ), SLOT( stepUp() ) );
-    connect( d->controls, SIGNAL( stepDownPressed() ), SLOT( stepDown() ) );
+    connect( d->controls, TQ_SIGNAL( stepUpPressed() ), TQ_SLOT( stepUp() ) );
+    connect( d->controls, TQ_SIGNAL( stepDownPressed() ), TQ_SLOT( stepDown() ) );
 
     d->ed->appendSection( TQNumberSection( 0,0, TRUE, 0 ) );
     d->ed->appendSection( TQNumberSection( 0,0, TRUE, 1 ) );
@@ -2728,10 +2728,10 @@ void TQDateTimeEdit::init()
     de = new TQDateEdit( this, "qt_datetime_dateedit" );
     te = new TQTimeEdit( this, "qt_datetime_timeedit" );
     d->adv = FALSE;
-    connect( de, SIGNAL( valueChanged(const TQDate&) ),
-	     this, SLOT( newValue(const TQDate&) ) );
-    connect( te, SIGNAL( valueChanged(const TQTime&) ),
-	     this, SLOT( newValue(const TQTime&) ) );
+    connect( de, TQ_SIGNAL( valueChanged(const TQDate&) ),
+	     this, TQ_SLOT( newValue(const TQDate&) ) );
+    connect( te, TQ_SIGNAL( valueChanged(const TQTime&) ),
+	     this, TQ_SLOT( newValue(const TQTime&) ) );
     setFocusProxy( de );
     setSizePolicy( TQSizePolicy::Minimum, TQSizePolicy::Fixed );
 }

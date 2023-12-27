@@ -172,7 +172,7 @@ TQErrorMessage::TQErrorMessage( TQWidget * parent, const char * name )
     again->setChecked( TRUE );
     grid->addWidget( again, 1, 1, AlignTop + AlignAuto );
     ok = new TQPushButton( tr( "&OK" ), this, "ok" );
-    connect( ok, SIGNAL(clicked()), this, SLOT(accept()) );
+    connect( ok, TQ_SIGNAL(clicked()), this, TQ_SLOT(accept()) );
     ok->setFocus();
     grid->addMultiCellWidget( ok, 2, 2, 0, 1, AlignCenter );
     grid->setColStretch( 1, 42 );

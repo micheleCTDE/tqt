@@ -110,7 +110,7 @@ In most cases, you will not need to use this class directly. Use the QAction cla
 .br
         QPopupMenu *fileMenu = new fileMenu( parent );
 .br
-        fileMenu->insertItem( "Undo", parent, SLOT(undo()), CTRL+Key_Z );
+        fileMenu->insertItem( "Undo", parent, TQ_SLOT(undo()), CTRL+Key_Z );
 .br
 .fi
 .PP
@@ -147,7 +147,7 @@ Example:
 .br
                         myWindow,                  // connected to myWindow's
 .br
-                        SLOT(printDoc()) );        // printDoc() slot
+                        TQ_SLOT(printDoc()) );        // printDoc() slot
 .br
 .fi
 .PP
@@ -176,7 +176,7 @@ Connects the accelerator item \fIid\fR to the slot \fImember\fR of \fIreceiver\f
 .PP
 .nf
 .br
-        a->connectItem( 201, mainView, SLOT(quit()) );
+        a->connectItem( 201, mainView, TQ_SLOT(quit()) );
 .br
 .fi
 .PP
@@ -280,7 +280,7 @@ This function is typically used with tr(), so that accelerator keys can be repla
 .br
     QPopupMenu *file = new QPopupMenu( this );
 .br
-    file->insertItem( p1, tr("&Open..."), this, SLOT(open()),
+    file->insertItem( p1, tr("&Open..."), this, TQ_SLOT(open()),
 .br
                       QAccel::stringToKey(tr("Ctrl+O", "File|Open")) );
 .br

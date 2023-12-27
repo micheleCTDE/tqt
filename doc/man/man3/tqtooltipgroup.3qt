@@ -66,13 +66,13 @@ QToolTipGroup has practically no API; it is only used as an argument to QToolTip
 .br
         QToolTipGroup * grp = new QToolTipGroup( this, "tool tip relay" );
 .br
-        connect( grp, SIGNAL(showTip(const TQString&)),
+        connect( grp, TQ_SIGNAL(showTip(const TQString&)),
 .br
-                 myLabel, SLOT(setText(const TQString&)) );
+                 myLabel, TQ_SLOT(setText(const TQString&)) );
 .br
-        connect( grp, SIGNAL(removeTip()),
+        connect( grp, TQ_SIGNAL(removeTip()),
 .br
-                 myLabel, SLOT(clear()) );
+                 myLabel, TQ_SLOT(clear()) );
 .br
         QToolTip::add( giraffeButton, "feed giraffe",
 .br

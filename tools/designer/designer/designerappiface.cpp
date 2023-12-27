@@ -140,13 +140,13 @@ void DesignerInterfaceImpl::updateFunctionList()
 
 void DesignerInterfaceImpl::onProjectChange( TQObject *receiver, const char *slot )
 {
-    TQObject::connect( mainWindow, SIGNAL( projectChanged() ), receiver, slot );
+    TQObject::connect( mainWindow, TQ_SIGNAL( projectChanged() ), receiver, slot );
 }
 
 void DesignerInterfaceImpl::onFormChange( TQObject *receiver, const char *slot )
 {
-    TQObject::connect( mainWindow, SIGNAL( formWindowChanged() ), receiver, slot );
-    TQObject::connect( mainWindow, SIGNAL( editorChanged() ), receiver, slot );
+    TQObject::connect( mainWindow, TQ_SIGNAL( formWindowChanged() ), receiver, slot );
+    TQObject::connect( mainWindow, TQ_SIGNAL( editorChanged() ), receiver, slot );
 }
 
 bool DesignerInterfaceImpl::singleProjectMode() const
@@ -963,7 +963,7 @@ void DesignerFormWindowImpl::setSignalList( const TQStringList &lst )
 
 void DesignerFormWindowImpl::onModificationChange( TQObject *receiver, const char *slot )
 {
-    TQObject::connect( formWindow, SIGNAL( modificationChanged( bool, FormWindow * ) ), receiver, slot );
+    TQObject::connect( formWindow, TQ_SIGNAL( modificationChanged( bool, FormWindow * ) ), receiver, slot );
 }
 
 void DesignerFormWindowImpl::addMenu( const TQString &text, const TQString &name )

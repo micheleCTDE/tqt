@@ -189,11 +189,11 @@ Operation::Operation( TQObject *parent = 0 )
 .br
     pd = new QProgressDialog( "Operation in progress.", "Cancel", 100 );
 .br
-    connect( pd, SIGNAL(canceled()), this, SLOT(cancel()) );
+    connect( pd, TQ_SIGNAL(canceled()), this, TQ_SLOT(cancel()) );
 .br
     t = new QTimer( this );
 .br
-    connect( t, SIGNAL(timeout()), this, SLOT(perform()) );
+    connect( t, TQ_SIGNAL(timeout()), this, TQ_SLOT(perform()) );
 .br
     t->start( 0 );
 .br

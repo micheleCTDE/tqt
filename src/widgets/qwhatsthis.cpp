@@ -252,7 +252,7 @@ TQWhatsThat::TQWhatsThat( TQWidget* w, const TQString& txt, TQWidget* parent, co
 #endif
 
     if ( widget )
-	connect( widget, SIGNAL( destroyed() ), this, SLOT( widgetDestroyed() ) );
+	connect( widget, TQ_SIGNAL( destroyed() ), this, TQ_SLOT( widgetDestroyed() ) );
 
 
     TQRect r;
@@ -455,8 +455,8 @@ TQWhatsThisButton::TQWhatsThisButton( TQWidget * parent, const char * name )
     setFocusPolicy( NoFocus );
     setTextLabel( tr( "What's this?" ) );
     wt->buttons->insert( (void *)this, this );
-    connect( this, SIGNAL( released() ),
-	     this, SLOT( mouseReleased() ) );
+    connect( this, TQ_SIGNAL( released() ),
+	     this, TQ_SLOT( mouseReleased() ) );
 }
 
 
@@ -742,7 +742,7 @@ TQWhatsThisPrivate::WhatsThisItem* TQWhatsThisPrivate::newItem( TQWidget * widge
 	tlw->insert( (void *)t, t );
 	t->installEventFilter( this );
     }
-    connect( widget, SIGNAL(destroyed()), this, SLOT(cleanupWidget()) );
+    connect( widget, TQ_SIGNAL(destroyed()), this, TQ_SLOT(cleanupWidget()) );
     return i;
 }
 

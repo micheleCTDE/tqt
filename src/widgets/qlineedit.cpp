@@ -669,12 +669,12 @@ const TQValidator * TQLineEdit::validator() const
 void TQLineEdit::setValidator( const TQValidator *v )
 {
     if ( d->validator )
-	disconnect( (TQObject*)d->validator, SIGNAL( destroyed() ),
-		    this, SLOT( clearValidator() ) );
+	disconnect( (TQObject*)d->validator, TQ_SIGNAL( destroyed() ),
+		    this, TQ_SLOT( clearValidator() ) );
     d->validator = v;
     if ( d->validator )
-	connect( (TQObject*)d->validator, SIGNAL( destroyed() ),
-	         this, SLOT( clearValidator() ) );
+	connect( (TQObject*)d->validator, TQ_SIGNAL( destroyed() ),
+	         this, TQ_SLOT( clearValidator() ) );
 }
 
 
@@ -1378,10 +1378,10 @@ void TQLineEditPrivate::copy( bool clipboard ) const
 {
     TQString t = q->selectedText();
     if ( !t.isEmpty() && echoMode == TQLineEdit::Normal ) {
-	q->disconnect( TQApplication::clipboard(), SIGNAL(selectionChanged()), q, 0);
+	q->disconnect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()), q, 0);
 	TQApplication::clipboard()->setText( t, clipboard ? TQClipboard::Clipboard : TQClipboard::Selection );
-	q->connect( TQApplication::clipboard(), SIGNAL(selectionChanged()),
-		 q, SLOT(clipboardChanged()) );
+	q->connect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()),
+		 q, TQ_SLOT(clipboardChanged()) );
     }
 }
 

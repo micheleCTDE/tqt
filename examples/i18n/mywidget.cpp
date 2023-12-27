@@ -32,7 +32,7 @@ MyWidget::MyWidget( TQWidget* parent, const char* name )
     setCentralWidget(central);
 
     TQPopupMenu* file = new TQPopupMenu(this);
-    file->insertItem( tr("E&xit"), tqApp, SLOT(quit()),
+    file->insertItem( tr("E&xit"), tqApp, TQ_SLOT(quit()),
             TQAccel::stringToKey(tr("Ctrl+Q")) );
     menuBar()->insertItem( tr("&File"), file );
 

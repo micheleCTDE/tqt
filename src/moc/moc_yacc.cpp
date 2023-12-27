@@ -5009,7 +5009,7 @@ void registerClassInNamespace()
 }
 
 //
-// Remove white space from SIGNAL and SLOT names.
+// Remove white space from TQ_SIGNAL and TQ_SLOT names.
 // This function has been copied from qobject.cpp.
 //
 
@@ -6013,7 +6013,7 @@ void generateClass()		      // generate C++ source code for a class
 
 	fixRightAngles( &argstr );
 
-	fprintf( out, "\n// SIGNAL %s\n", (const char*)f->name );
+	fprintf( out, "\n// TQ_SIGNAL %s\n", (const char*)f->name );
 	fprintf( out, "%s %s::%s(", (const char*) f->type,
 		 (const char*)qualifiedClassName(),
 		 (const char*)f->name );

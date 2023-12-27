@@ -82,7 +82,7 @@ TQSyntaxHighlighter::TQSyntaxHighlighter( TQTextEdit *textEdit )
 {
     textEdit->document()->setPreProcessor( new TQSyntaxHighlighterInternal( this ) );
     textEdit->document()->invalidate();
-    TQTimer::singleShot( 0, textEdit->viewport(), SLOT( update() ) );
+    TQTimer::singleShot( 0, textEdit->viewport(), TQ_SLOT( update() ) );
 }
 
 /*!

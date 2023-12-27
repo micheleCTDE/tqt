@@ -68,8 +68,8 @@ TQDialogButtons::TQDialogButtons(TQDialog *parent, bool autoConnect, TQ_UINT32 b
 {
     init(buttons, orient);
     if(parent && autoConnect) {
-	TQObject::connect(this, SIGNAL(acceptClicked()), parent, SLOT(accept()));
-	TQObject::connect(this, SIGNAL(rejectClicked()), parent, SLOT(reject()));
+	TQObject::connect(this, TQ_SIGNAL(acceptClicked()), parent, TQ_SLOT(accept()));
+	TQObject::connect(this, TQ_SIGNAL(rejectClicked()), parent, TQ_SLOT(reject()));
     }
 }
 #endif // TQT_NO_DIALOG
@@ -242,7 +242,7 @@ TQWidget *
 TQDialogButtons::createButton(Button b)
 {
     TQPushButton *ret = new TQPushButton(this, "qdialog_button");
-    TQObject::connect(ret, SIGNAL(clicked()), this, SLOT(handleClicked()));
+    TQObject::connect(ret, TQ_SIGNAL(clicked()), this, TQ_SLOT(handleClicked()));
     if(d->text.contains(b)) {
 	ret->setText(d->text[b]);
     } else {

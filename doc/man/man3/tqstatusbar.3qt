@@ -87,9 +87,9 @@ To display a \fItemporary\fR message, call message() (perhaps by connecting a su
 .PP
 .nf
 .br
-        connect( loader, SIGNAL(progressMessage(const TQString&)),
+        connect( loader, TQ_SIGNAL(progressMessage(const TQString&)),
 .br
-                 statusBar(), SLOT(message(const TQString&)) );
+                 statusBar(), TQ_SLOT(message(const TQString&)) );
 .br
 .br
         statusBar()->message("Loading...");  // Initial message

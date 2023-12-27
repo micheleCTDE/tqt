@@ -144,7 +144,7 @@ TQVFbView::TQVFbView( int display_id, int w, int h, int d, TQWidget *parent,
     resizeContents( w, h );
 
     timer = new TQTimer( this );
-    connect( timer, SIGNAL(timeout()), this, SLOT(timeout()) );
+    connect( timer, TQ_SIGNAL(timeout()), this, TQ_SLOT(timeout()) );
 
     gammatable=0;
     setGamma(1.0,1.0,1.0);

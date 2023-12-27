@@ -636,8 +636,8 @@ void TQTabWidget::setTabBar( TQTabBar* tb)
     delete d->tabs;
     d->tabs = tb;
     setFocusProxy( d->tabs );
-    connect( d->tabs, SIGNAL(selected(int)),
-             this,    SLOT(showTab(int)) );
+    connect( d->tabs, TQ_SIGNAL(selected(int)),
+             this,    TQ_SLOT(showTab(int)) );
     setUpLayout();
 }
 
