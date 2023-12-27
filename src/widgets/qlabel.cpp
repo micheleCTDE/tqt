@@ -294,7 +294,7 @@ void TQLabel::setText( const TQString &text )
 	    if ( !accel )
 		accel = new TQAccel( this, "accel label accel" );
 	    accel->connectItem( accel->insertItem( p ),
-				this, SLOT(acceleratorSlot()) );
+				this, TQ_SLOT(acceleratorSlot()) );
 	}
     }
 #endif
@@ -949,7 +949,7 @@ void TQLabel::setBuddy( TQWidget *buddy )
 	setAlignment( alignment() & ~ShowPrefix );
 
     if ( lbuddy )
-	disconnect( lbuddy, SIGNAL(destroyed()), this, SLOT(buddyDied()) );
+	disconnect( lbuddy, TQ_SIGNAL(destroyed()), this, TQ_SLOT(buddyDied()) );
 
     lbuddy = buddy;
 
@@ -965,11 +965,11 @@ void TQLabel::setBuddy( TQWidget *buddy )
 	    if ( !accel )
 		accel = new TQAccel( this, "accel label accel" );
 	    accel->connectItem( accel->insertItem( p ),
-				this, SLOT(acceleratorSlot()) );
+				this, TQ_SLOT(acceleratorSlot()) );
 	}
     }
 
-    connect( lbuddy, SIGNAL(destroyed()), this, SLOT(buddyDied()) );
+    connect( lbuddy, TQ_SIGNAL(destroyed()), this, TQ_SLOT(buddyDied()) );
 }
 
 
@@ -1027,8 +1027,8 @@ void TQLabel::setMovie( const TQMovie& movie )
     clearContents();
 
     lmovie = new TQMovie( movie );
-	lmovie->connectResize(this, SLOT(movieResized(const TQSize&)));
-	lmovie->connectUpdate(this, SLOT(movieUpdated(const TQRect&)));
+	lmovie->connectResize(this, TQ_SLOT(movieResized(const TQSize&)));
+	lmovie->connectUpdate(this, TQ_SLOT(movieUpdated(const TQRect&)));
 
     if ( !lmovie->running() )	// Assume that if the movie is running,
 	updateLabel( osh );	// resize/update signals will come soon enough
@@ -1067,8 +1067,8 @@ void TQLabel::clearContents()
 #endif
 #ifndef TQT_NO_MOVIE
     if ( lmovie ) {
-	lmovie->disconnectResize(this, SLOT(movieResized(const TQSize&)));
-	lmovie->disconnectUpdate(this, SLOT(movieUpdated(const TQRect&)));
+	lmovie->disconnectResize(this, TQ_SLOT(movieResized(const TQSize&)));
+	lmovie->disconnectUpdate(this, TQ_SLOT(movieUpdated(const TQRect&)));
 	delete lmovie;
 	lmovie = 0;
     }

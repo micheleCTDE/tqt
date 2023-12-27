@@ -188,7 +188,7 @@ modeless dialogs.
     <a name="x2532"></a>        label-&gt;<a href="ntqlabel.html#setTextFormat">setTextFormat</a>(RichText);
     <a name="x2531"></a>        label-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>(WordBreak);
             <a href="ntqpushbutton.html">TQPushButton</a> *okButton = new <a href="ntqpushbutton.html">TQPushButton</a>( "Close", widget );
-    <a name="x2535"></a>        connect( okButton, SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), widget, SLOT(<a href="ntqwidget.html#close">close</a>()) );
+    <a name="x2535"></a>        connect( okButton, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), widget, TQ_SLOT(<a href="ntqwidget.html#close">close</a>()) );
     <a name="x2537"></a>        widget-&gt;<a href="ntqwidget.html#move">move</a>( pos() );
 </pre>The widget is created if it has not been created yet, or if it was
 closed (since we use the <tt>WDestructiveClose</tt> flag). Note that the

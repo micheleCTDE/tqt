@@ -2968,10 +2968,10 @@ void TQWidget::changeInputContext( const TQString& identifierName )
     TQInputContext *qic = TQInputContextFactory::create( identifierName, icWidget );
     *qicp = qic;
     if ( qic ) {
-	TQObject::connect( qic, SIGNAL(imEventGenerated(TQObject *,TQIMEvent *)),
-			  tqApp, SLOT(postIMEvent(TQObject *,TQIMEvent *)) );
-	TQObject::connect( qic, SIGNAL(deletionRequested()),
-			  icWidget, SLOT(destroyInputContext()) );
+	TQObject::connect( qic, TQ_SIGNAL(imEventGenerated(TQObject *,TQIMEvent *)),
+			  tqApp, TQ_SLOT(postIMEvent(TQObject *,TQIMEvent *)) );
+	TQObject::connect( qic, TQ_SIGNAL(deletionRequested()),
+			  icWidget, TQ_SLOT(destroyInputContext()) );
     }
 }
 
@@ -3007,10 +3007,10 @@ void TQWidget::createInputContext()
 
 	*qicp = qic;
 	if ( qic ) {
-	    TQObject::connect( qic, SIGNAL(imEventGenerated(TQObject *,TQIMEvent *)),
-			      tqApp, SLOT(postIMEvent(TQObject *,TQIMEvent *)) );
-	    TQObject::connect( qic, SIGNAL(deletionRequested()),
-			      icWidget, SLOT(destroyInputContext()) );
+	    TQObject::connect( qic, TQ_SIGNAL(imEventGenerated(TQObject *,TQIMEvent *)),
+			      tqApp, TQ_SLOT(postIMEvent(TQObject *,TQIMEvent *)) );
+	    TQObject::connect( qic, TQ_SIGNAL(deletionRequested()),
+			      icWidget, TQ_SLOT(destroyInputContext()) );
   	}
     }
 #endif // TQT_NO_IM

@@ -468,7 +468,7 @@ void TQDialog::done( int r )
     bool isMain = tqApp->mainWidget() == this;
     bool checkLastWindowClosed = isTopLevel() && !isPopup();
     if ( checkLastWindowClosed
-	 && tqApp->receivers(SIGNAL(lastWindowClosed())) ) {
+	 && tqApp->receivers(TQ_SIGNAL(lastWindowClosed())) ) {
 	/* if there is no non-withdrawn top level window left (except
 	   the desktop, popups, or dialogs with parents), we emit the
 	   lastWindowClosed signal */

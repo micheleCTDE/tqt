@@ -80,8 +80,8 @@
     one that has a time limit:
 
     \code
-	connect( loader, SIGNAL(progressMessage(const TQString&)),
-		 statusBar(), SLOT(message(const TQString&)) );
+	connect( loader, TQ_SIGNAL(progressMessage(const TQString&)),
+		 statusBar(), TQ_SLOT(message(const TQString&)) );
 
 	statusBar()->message("Loading...");  // Initial message
 	loader.loadStuff();                  // Emits progress messages
@@ -377,7 +377,7 @@ void TQStatusBar::message( const TQString &message, int ms )
 
     if ( !d->timer ) {
 	d->timer = new TQTimer( this );
-	connect( d->timer, SIGNAL(timeout()), this, SLOT(clear()) );
+	connect( d->timer, TQ_SIGNAL(timeout()), this, TQ_SLOT(clear()) );
     }
     if ( ms > 0 ) {
 	d->timer->start( ms );

@@ -85,7 +85,7 @@ void TQButton::ensureData()
     if ( !d ) {
 	d = new TQButtonData;
 	TQ_CHECK_PTR( d );
-	connect(&d->timer, SIGNAL(timeout()), this, SLOT(autoRepeatTimeout()));
+	connect(&d->timer, TQ_SIGNAL(timeout()), this, TQ_SLOT(autoRepeatTimeout()));
     }
 }
 
@@ -538,8 +538,8 @@ void TQButton::setAccel( const TQKeySequence& key )
     ensureData();
     if ( !d->a ) {
 	d->a = new TQAccel( this, "buttonAccel" );
-	connect( d->a, SIGNAL( activated(int) ), this, SLOT( animateClick() ) );
-	connect( d->a, SIGNAL( activatedAmbiguously(int) ), this, SLOT( setFocus() ) );
+	connect( d->a, TQ_SIGNAL( activated(int) ), this, TQ_SLOT( animateClick() ) );
+	connect( d->a, TQ_SIGNAL( activatedAmbiguously(int) ), this, TQ_SLOT( setFocus() ) );
     }
     d->a->insertItem( key, 0 );
 }
@@ -573,7 +573,7 @@ void TQButton::animateClick()
     buttonDown = TRUE;
     repaint( FALSE );
     emit pressed();
-    TQTimer::singleShot( 100, this, SLOT(animateTimeout()) );
+    TQTimer::singleShot( 100, this, TQ_SLOT(animateTimeout()) );
 }
 
 void TQButton::emulateClick()

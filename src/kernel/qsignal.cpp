@@ -147,9 +147,9 @@ bool TQSignal::connect( const TQObject *receiver, const char *member )
 #ifndef TQT_NO_VARIANT
     if ( intSignature( member ) )
 #endif
-	return TQObject::connect( (TQObject *)this, SIGNAL(intSignal(int)), receiver, member );
+	return TQObject::connect( (TQObject *)this, TQ_SIGNAL(intSignal(int)), receiver, member );
 #ifndef TQT_NO_VARIANT
-    return TQObject::connect( (TQObject *)this, SIGNAL(signal(const TQVariant&)),
+    return TQObject::connect( (TQObject *)this, TQ_SIGNAL(signal(const TQVariant&)),
 			     receiver, member );
 #endif
 }
@@ -167,9 +167,9 @@ bool TQSignal::disconnect( const TQObject *receiver, const char *member )
 #ifndef TQT_NO_VARIANT
     if ( intSignature( member ) )
 #endif
-	return TQObject::disconnect( (TQObject *)this, SIGNAL(intSignal(int)), receiver, member );
+	return TQObject::disconnect( (TQObject *)this, TQ_SIGNAL(intSignal(int)), receiver, member );
 #ifndef TQT_NO_VARIANT
-    return TQObject::disconnect( (TQObject *)this, SIGNAL(signal(const TQVariant&)),
+    return TQObject::disconnect( (TQObject *)this, TQ_SIGNAL(signal(const TQVariant&)),
 				receiver, member );
 #endif
 }

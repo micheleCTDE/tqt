@@ -192,23 +192,23 @@ TQWizard::TQWizard( TQWidget *parent, const char *name, bool modal,
 
     d->nextButton->setDefault( TRUE );
 
-    connect( d->backButton, SIGNAL(clicked()),
-	     this, SLOT(back()) );
-    connect( d->nextButton, SIGNAL(clicked()),
-	     this, SLOT(next()) );
-    connect( d->finishButton, SIGNAL(clicked()),
-	     this, SLOT(accept()) );
-    connect( d->cancelButton, SIGNAL(clicked()),
-	     this, SLOT(reject()) );
-    connect( d->helpButton, SIGNAL(clicked()),
-	     this, SLOT(help()) );
+    connect( d->backButton, TQ_SIGNAL(clicked()),
+	     this, TQ_SLOT(back()) );
+    connect( d->nextButton, TQ_SIGNAL(clicked()),
+	     this, TQ_SLOT(next()) );
+    connect( d->finishButton, TQ_SIGNAL(clicked()),
+	     this, TQ_SLOT(accept()) );
+    connect( d->cancelButton, TQ_SIGNAL(clicked()),
+	     this, TQ_SLOT(reject()) );
+    connect( d->helpButton, TQ_SIGNAL(clicked()),
+	     this, TQ_SLOT(help()) );
 
 #ifndef TQT_NO_ACCEL
     d->accel = new TQAccel( this, "arrow-key accel" );
     d->backAccel = d->accel->insertItem( TQt::ALT + TQt::Key_Left );
-    d->accel->connectItem( d->backAccel, this, SLOT(back()) );
+    d->accel->connectItem( d->backAccel, this, TQ_SLOT(back()) );
     d->nextAccel = d->accel->insertItem( TQt::ALT + TQt::Key_Right );
-    d->accel->connectItem( d->nextAccel, this, SLOT(next()) );
+    d->accel->connectItem( d->nextAccel, this, TQ_SLOT(next()) );
 #endif
 }
 

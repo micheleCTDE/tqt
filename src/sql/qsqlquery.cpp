@@ -58,7 +58,7 @@
 TQSqlResultShared::TQSqlResultShared( TQSqlResult* result ): sqlResult(result)
 {
     if ( result )
-	connect( result->driver(), SIGNAL(destroyed()), this, SLOT(slotResultDestroyed()) );
+	connect( result->driver(), TQ_SIGNAL(destroyed()), this, TQ_SLOT(slotResultDestroyed()) );
 }
 
 /*!

@@ -657,7 +657,7 @@ void TQPushButton::setPopup( TQPopupMenu* popup )
     if ( !d )
 	d = new TQPushButtonPrivate;
     if ( popup && !d->popup )
-	connect( this, SIGNAL( pressed() ), this, SLOT( popupPressed() ) );
+	connect( this, TQ_SIGNAL( pressed() ), this, TQ_SLOT( popupPressed() ) );
 
     d->popup = popup;
     setIsMenuButton( popup != 0 );

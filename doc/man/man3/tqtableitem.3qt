@@ -258,7 +258,7 @@ If you reimplement this function you'll almost certainly need to reimplement set
 .br
         ( (ComboItem*)this )->cb = new QComboBox( table()->viewport() );
 .br
-        TQObject::connect( cb, SIGNAL( activated( int ) ), table(), SLOT( doValueChanged() ) );
+        TQObject::connect( cb, TQ_SIGNAL( activated( int ) ), table(), TQ_SLOT( doValueChanged() ) );
 .br
         cb->insertItem( "Yes" );
 .br

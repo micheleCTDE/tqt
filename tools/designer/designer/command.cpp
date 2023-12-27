@@ -1809,7 +1809,7 @@ void AddActionToToolBarCommand::execute()
 	else
 	    toolBar->insertAction( index, action );
 	toolBar->reInsert();
-	TQObject::connect( action, SIGNAL( destroyed() ), toolBar, SLOT( actionRemoved() ) );
+	TQObject::connect( action, TQ_SIGNAL( destroyed() ), toolBar, TQ_SLOT( actionRemoved() ) );
     } else {
 	if ( action->children() ) {
 	    TQObjectListIt it( *action->children() );
@@ -1829,11 +1829,11 @@ void AddActionToToolBarCommand::execute()
 		    else
 			toolBar->insertAction( index + (i++), ac );
 		}
-		TQObject::connect( o, SIGNAL( destroyed() ), toolBar, SLOT( actionRemoved() ) );
+		TQObject::connect( o, TQ_SIGNAL( destroyed() ), toolBar, TQ_SLOT( actionRemoved() ) );
 	    }
 	}
 	toolBar->reInsert();
-	TQObject::connect( action, SIGNAL( destroyed() ), toolBar, SLOT( actionRemoved() ) );
+	TQObject::connect( action, TQ_SIGNAL( destroyed() ), toolBar, TQ_SLOT( actionRemoved() ) );
     }
     formWindow()->mainWindow()->objectHierarchy()->rebuild();
 }
@@ -1848,7 +1848,7 @@ void AddActionToToolBarCommand::unexecute()
 
     toolBar->removeAction( action );
     action->removeFrom( toolBar );
-    TQObject::disconnect( action, SIGNAL( destroyed() ), toolBar, SLOT( actionRemoved() ) );
+    TQObject::disconnect( action, TQ_SIGNAL( destroyed() ), toolBar, TQ_SLOT( actionRemoved() ) );
     if ( !::tqt_cast<TQActionGroup*>(action) || ( (TQActionGroup*)action )->usesDropDown()) {
 	action->removeEventFilter( toolBar );
     } else {
@@ -1863,7 +1863,7 @@ void AddActionToToolBarCommand::unexecute()
 		    o->removeEventFilter( toolBar );
 		    toolBar->removeAction( (TQAction*)o );
 		}
-		TQObject::disconnect( o, SIGNAL( destroyed() ), toolBar, SLOT( actionRemoved() ) );
+		TQObject::disconnect( o, TQ_SIGNAL( destroyed() ), toolBar, TQ_SLOT( actionRemoved() ) );
 	    }
 	}
     }

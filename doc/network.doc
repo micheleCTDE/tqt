@@ -166,12 +166,12 @@ QUrlOperator op;
 
 MyClass::MyClass() : TQObject(), op( "ftp://ftp.trolltech.com" )
 {
-    connect( &op, SIGNAL( newChildren( const QValueList<QUrlInfo> &, QNetworkOperation * ) ),
-	     this, SLOT( slotInsertEntries( const QValueList<QUrlInfo> &, QNetworkOperation * ) ) );
-    connect( &op, SIGNAL( start( QNetworkOperation * ) ),
-	     this, SLOT( slotStart( QNetworkOperation *) ) );
-    connect( &op, SIGNAL( finished( QNetworkOperation * ) ),
-	     this, SLOT( slotFinished( QNetworkOperation *) ) );
+    connect( &op, TQ_SIGNAL( newChildren( const QValueList<QUrlInfo> &, QNetworkOperation * ) ),
+	     this, TQ_SLOT( slotInsertEntries( const QValueList<QUrlInfo> &, QNetworkOperation * ) ) );
+    connect( &op, TQ_SIGNAL( start( QNetworkOperation * ) ),
+	     this, TQ_SLOT( slotStart( QNetworkOperation *) ) );
+    connect( &op, TQ_SIGNAL( finished( QNetworkOperation * ) ),
+	     this, TQ_SLOT( slotFinished( QNetworkOperation *) ) );
 }
 
 void MyClass::slotInsertEntries( const QValueList<QUrlInfo> &info, QNetworkOperation * )

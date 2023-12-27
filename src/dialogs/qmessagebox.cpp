@@ -681,7 +681,7 @@ void TQMessageBox::init( int button0, int button1, int button2 )
             }
             mbd->pb[i]->setAutoDefault( TRUE );
             mbd->pb[i]->setFocusPolicy( TQWidget::StrongFocus );
-            connect( mbd->pb[i], SIGNAL(clicked()), SLOT(buttonClicked()) );
+            connect( mbd->pb[i], TQ_SIGNAL(clicked()), TQ_SLOT(buttonClicked()) );
         }
     }
     resizeButtons();

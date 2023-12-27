@@ -158,7 +158,7 @@ TQSignalMapperRec* TQSignalMapper::getRec( const TQObject* sender )
     if (!rec) {
 	rec = new TQSignalMapperRec;
 	d->dict.insert( (void*)sender, rec );
-	connect( sender, SIGNAL(destroyed()), this, SLOT(removeMapping()) );
+	connect( sender, TQ_SIGNAL(destroyed()), this, TQ_SLOT(removeMapping()) );
     }
     return rec;
 }

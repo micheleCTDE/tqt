@@ -302,8 +302,8 @@ TQDesignerWidgetStack::TQDesignerWidgetStack( TQWidget *parent, const char *name
     next->setAutoRaise( TRUE );
     next->setAutoRepeat( TRUE );
     next->setSizePolicy( TQSizePolicy( TQSizePolicy::Ignored, TQSizePolicy::Ignored ) );
-    connect( prev, SIGNAL( clicked() ), this, SLOT( prevPage() ) );
-    connect( next, SIGNAL( clicked() ), this, SLOT( nextPage() ) );
+    connect( prev, TQ_SIGNAL( clicked() ), this, TQ_SLOT( prevPage() ) );
+    connect( next, TQ_SIGNAL( clicked() ), this, TQ_SLOT( nextPage() ) );
     updateButtons();
 }
 
@@ -865,7 +865,7 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 	    TQDesignerWidget *dw = new TQDesignerWidget( (FormWindow*)parent, wiz, "WizardPage" );
 	    MetaDataBase::addEntry( dw );
 	    wiz->addPage( dw, FormWindow::tr( "Page" ) );
-	    TQTimer::singleShot( 0, wiz, SLOT( next() ) );
+	    TQTimer::singleShot( 0, wiz, TQ_SLOT( next() ) );
 	}
 	return wiz;
     } else if ( className == "Spacer" ) {

@@ -344,16 +344,16 @@ TQTabBar::TQTabBar( TQWidget * parent, const char *name )
     d->toolTips = 0;
 #ifndef TQT_NO_ACCEL
     d->a = new TQAccel( this, "tab accelerators" );
-    connect( d->a, SIGNAL(activated(int)), this, SLOT(setCurrentTab(int)) );
-    connect( d->a, SIGNAL(activatedAmbiguously(int)), this, SLOT(setCurrentTab(int)) );
+    connect( d->a, TQ_SIGNAL(activated(int)), this, TQ_SLOT(setCurrentTab(int)) );
+    connect( d->a, TQ_SIGNAL(activatedAmbiguously(int)), this, TQ_SLOT(setCurrentTab(int)) );
 #endif
     d->s = RoundedAbove;
     d->scrolls = FALSE;
     d->leftB = new TQToolButton( LeftArrow, this, "qt_left_btn" );
-    connect( d->leftB, SIGNAL( clicked() ), this, SLOT( scrollTabs() ) );
+    connect( d->leftB, TQ_SIGNAL( clicked() ), this, TQ_SLOT( scrollTabs() ) );
     d->leftB->hide();
     d->rightB = new TQToolButton( RightArrow, this, "qt_right_btn" );
-    connect( d->rightB, SIGNAL( clicked() ), this, SLOT( scrollTabs() ) );
+    connect( d->rightB, TQ_SIGNAL( clicked() ), this, TQ_SLOT( scrollTabs() ) );
     d->rightB->hide();
     d->btnWidth = style().pixelMetric(TQStyle::PM_TabBarScrollButtonWidth, this);
     l = new TQPtrList<TQTab>;

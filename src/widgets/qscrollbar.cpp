@@ -481,8 +481,8 @@ void TQScrollBar::startAutoRepeat()
 {
     if ( !repeater ) {
 	repeater = new TQTimer( this, "auto-repeat timer" );
-	connect( repeater, SIGNAL(timeout()),
-		 this, SLOT(doAutoRepeat()) );
+	connect( repeater, TQ_SIGNAL(timeout()),
+		 this, TQ_SLOT(doAutoRepeat()) );
     }
     repeater->start( thresholdTime, FALSE );
 }

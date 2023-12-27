@@ -628,7 +628,7 @@ We hold the list of recently opened files in a string list.
 
 \quotefile chart/chartform.cpp
 \skipto ::updateRecentFilesMenu()
-\printuntil SLOT
+\printuntil TQ_SLOT
 \printline
 \printline
 \printline

@@ -147,11 +147,11 @@ TQToolButton::TQToolButton( TQWidget * parent, const char *name )
     if ( tb ) {
 	setAutoRaise( TRUE );
 	if ( tb->mainWindow() ) {
-	    connect( tb->mainWindow(), SIGNAL(pixmapSizeChanged(bool)),
-	             this, SLOT(setUsesBigPixmap(bool)) );
+	    connect( tb->mainWindow(), TQ_SIGNAL(pixmapSizeChanged(bool)),
+	             this, TQ_SLOT(setUsesBigPixmap(bool)) );
 	    setUsesBigPixmap( tb->mainWindow()->usesBigPixmaps() );
-	    connect( tb->mainWindow(), SIGNAL(usesTextLabelChanged(bool)),
-	             this, SLOT(setUsesTextLabel(bool)) );
+	    connect( tb->mainWindow(), TQ_SIGNAL(usesTextLabelChanged(bool)),
+	             this, TQ_SLOT(setUsesTextLabel(bool)) );
 	    setUsesTextLabel( tb->mainWindow()->usesTextLabel() );
 	} else {
 	    setUsesBigPixmap( FALSE );
@@ -237,13 +237,13 @@ TQToolButton::TQToolButton( const TQIconSet& iconSet, const TQString &textLabel,
     setIconSet( iconSet );
     setTextLabel( textLabel );
     if ( receiver && slot )
-	connect( this, SIGNAL(clicked()), receiver, slot );
+	connect( this, TQ_SIGNAL(clicked()), receiver, slot );
     if ( parent->mainWindow() ) {
-	connect( parent->mainWindow(), SIGNAL(pixmapSizeChanged(bool)),
-		 this, SLOT(setUsesBigPixmap(bool)) );
+	connect( parent->mainWindow(), TQ_SIGNAL(pixmapSizeChanged(bool)),
+		 this, TQ_SLOT(setUsesBigPixmap(bool)) );
 	setUsesBigPixmap( parent->mainWindow()->usesBigPixmaps() );
-	connect( parent->mainWindow(), SIGNAL(usesTextLabelChanged(bool)),
-		 this, SLOT(setUsesTextLabel(bool)) );
+	connect( parent->mainWindow(), TQ_SIGNAL(usesTextLabelChanged(bool)),
+		 this, TQ_SLOT(setUsesTextLabel(bool)) );
 	setUsesTextLabel( parent->mainWindow()->usesTextLabel() );
     } else {
 	setUsesBigPixmap( FALSE );
@@ -749,9 +749,9 @@ TQIconSet TQToolButton::iconSet() const
 void TQToolButton::setPopup( TQPopupMenu* popup )
 {
     if ( popup && !d->popupTimer ) {
-	connect( this, SIGNAL( pressed() ), this, SLOT( popupPressed() ) );
+	connect( this, TQ_SIGNAL( pressed() ), this, TQ_SLOT( popupPressed() ) );
 	d->popupTimer = new TQTimer( this );
-	connect( d->popupTimer, SIGNAL( timeout() ), this, SLOT( popupTimerDone() ) );
+	connect( d->popupTimer, TQ_SIGNAL( timeout() ), this, TQ_SLOT( popupTimerDone() ) );
     }
     d->popup = popup;
 

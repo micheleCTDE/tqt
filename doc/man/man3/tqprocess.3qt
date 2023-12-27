@@ -178,9 +178,9 @@ A code snippet for this with the QProcess class might look like this:
         proc->addArgument( "small_dialog.ui" );
 .br
 .br
-        connect( proc, SIGNAL(readyReadStdout()),
+        connect( proc, TQ_SIGNAL(readyReadStdout()),
 .br
-                this, SLOT(readFromStdout()) );
+                this, TQ_SLOT(readFromStdout()) );
 .fi
 .PP
 .nf
@@ -339,7 +339,7 @@ The nice way to end a process and to be sure that it is finished, is to do somet
 .br
         process->tryTerminate();
 .br
-        QTimer::singleShot( 5000, process, SLOT( kill() ) );
+        QTimer::singleShot( 5000, process, TQ_SLOT( kill() ) );
 .br
 .fi
 .PP

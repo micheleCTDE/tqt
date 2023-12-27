@@ -6263,7 +6263,7 @@ public:
 	: TQObject(0,0)
 	{
 	    TQSocketNotifier* sn = new TQSocketNotifier( socket, TQSocketNotifier::Read, this );
-	    connect( sn, SIGNAL( activated(int) ), this, SLOT( socketActivated(int) ) );
+	    connect( sn, TQ_SIGNAL( activated(int) ), this, TQ_SLOT( socketActivated(int) ) );
 	}
 
 public slots:

@@ -91,7 +91,7 @@ SqlFormWizard::SqlFormWizard( TQUnknownInterface *aIface, TQWidget *w,
 	mode = View;
     }
 
-    connect( nextButton(), SIGNAL(clicked()), SLOT(nextPageClicked()) );
+    connect( nextButton(), TQ_SIGNAL(clicked()), TQ_SLOT(nextPageClicked()) );
     setupPage1();
 }
 

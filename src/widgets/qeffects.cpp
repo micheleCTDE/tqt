@@ -166,7 +166,7 @@ void TQAlphaWidget::run( int time )
 	show();
         setEnabled(FALSE);
 
-	connect( &anim, SIGNAL(timeout()), this, SLOT(render()));
+	connect( &anim, TQ_SIGNAL(timeout()), this, TQ_SLOT(render()));
 	anim.start( 1 );
     } else {
 	duration = 0;
@@ -509,7 +509,7 @@ void TQRollEffect::run( int time )
 	duration = TQMIN( TQMAX( dist/3, 50 ), 120 );
     }
 
-    connect( &anim, SIGNAL(timeout()), this, SLOT(scroll()));
+    connect( &anim, TQ_SIGNAL(timeout()), this, TQ_SLOT(scroll()));
 
     widget->setWState( WState_Visible );
 

@@ -2789,14 +2789,14 @@ TQIconView::TQIconView( TQWidget *parent, const char *name, WFlags f )
     d->drawDragShapes = FALSE;
     d->backrubber = 0;    
 
-    connect( d->adjustTimer, SIGNAL( timeout() ),
-	     this, SLOT( adjustItems() ) );
-    connect( d->updateTimer, SIGNAL( timeout() ),
-	     this, SLOT( slotUpdate() ) );
-    connect( d->fullRedrawTimer, SIGNAL( timeout() ),
-	     this, SLOT( updateContents() ) );
-    connect( this, SIGNAL( contentsMoving(int,int) ),
-	     this, SLOT( movedContents(int,int) ) );
+    connect( d->adjustTimer, TQ_SIGNAL( timeout() ),
+	     this, TQ_SLOT( adjustItems() ) );
+    connect( d->updateTimer, TQ_SIGNAL( timeout() ),
+	     this, TQ_SLOT( slotUpdate() ) );
+    connect( d->fullRedrawTimer, TQ_SIGNAL( timeout() ),
+	     this, TQ_SLOT( updateContents() ) );
+    connect( this, TQ_SIGNAL( contentsMoving(int,int) ),
+	     this, TQ_SLOT( movedContents(int,int) ) );
 
     setAcceptDrops( TRUE );
     viewport()->setAcceptDrops( TRUE );
@@ -3425,13 +3425,13 @@ void TQIconView::doAutoScroll()
 	 !d->scrollTimer ) {
 	d->scrollTimer = new TQTimer( this );
 
-	connect( d->scrollTimer, SIGNAL( timeout() ),
-		 this, SLOT( doAutoScroll() ) );
+	connect( d->scrollTimer, TQ_SIGNAL( timeout() ),
+		 this, TQ_SLOT( doAutoScroll() ) );
 	d->scrollTimer->start( 100, FALSE );
     } else if ( TQRect( 50, 50, viewport()->width()-100, viewport()->height()-100 ).contains( vp ) &&
 		d->scrollTimer ) {
-	disconnect( d->scrollTimer, SIGNAL( timeout() ),
-		    this, SLOT( doAutoScroll() ) );
+	disconnect( d->scrollTimer, TQ_SIGNAL( timeout() ),
+		    this, TQ_SLOT( doAutoScroll() ) );
 	d->scrollTimer->stop();
 	delete d->scrollTimer;
 	d->scrollTimer = 0;
@@ -4473,7 +4473,7 @@ void TQIconView::contentsMousePressEventEx( TQMouseEvent *e )
 	d->backrubber = 0;
 
 	if ( d->scrollTimer ) {
-	    disconnect( d->scrollTimer, SIGNAL( timeout() ), this, SLOT( doAutoScroll() ) );
+	    disconnect( d->scrollTimer, TQ_SIGNAL( timeout() ), this, TQ_SLOT( doAutoScroll() ) );
 	    d->scrollTimer->stop();
 	    delete d->scrollTimer;
 	    d->scrollTimer = 0;
@@ -4616,7 +4616,7 @@ void TQIconView::contentsMousePressEventEx( TQMouseEvent *e )
 
 void TQIconView::contentsContextMenuEvent( TQContextMenuEvent *e )
 {
-    if ( !receivers( SIGNAL(contextMenuRequested(TQIconViewItem*,const TQPoint&)) ) ) {
+    if ( !receivers( TQ_SIGNAL(contextMenuRequested(TQIconViewItem*,const TQPoint&)) ) ) {
 	e->ignore();
 	return;
     }
@@ -4664,7 +4664,7 @@ void TQIconView::contentsMouseReleaseEvent( TQMouseEvent *e )
     }
 
     if ( d->scrollTimer ) {
-	disconnect( d->scrollTimer, SIGNAL( timeout() ), this, SLOT( doAutoScroll() ) );
+	disconnect( d->scrollTimer, TQ_SIGNAL( timeout() ), this, TQ_SLOT( doAutoScroll() ) );
 	d->scrollTimer->stop();
 	delete d->scrollTimer;
 	d->scrollTimer = 0;

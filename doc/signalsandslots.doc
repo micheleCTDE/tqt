@@ -173,7 +173,7 @@ Here is one way to connect two of these objects together:
 
 \code
     Foo a, b;
-    connect(&a, SIGNAL(valueChanged(int)), &b, SLOT(setValue(int)));
+    connect(&a, TQ_SIGNAL(valueChanged(int)), &b, TQ_SLOT(setValue(int)));
     b.setValue( 11 ); // a == undefined  b == 11
     a.setValue( 79 ); // a == 79         b == 79
     b.value();        // returns 79        

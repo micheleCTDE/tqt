@@ -989,7 +989,7 @@ void TQCanvas::setAdvancePeriod(int ms)
 	if ( update_timer )
 	    delete update_timer;
 	update_timer = new TQTimer(this);
-	connect(update_timer,SIGNAL(timeout()),this,SLOT(advance()));
+	connect(update_timer,TQ_SIGNAL(timeout()),this,TQ_SLOT(advance()));
 	update_timer->start(ms);
     }
 }
@@ -1010,7 +1010,7 @@ void TQCanvas::setUpdatePeriod(int ms)
 	if ( update_timer )
 	    delete update_timer;
 	update_timer = new TQTimer(this);
-	connect(update_timer,SIGNAL(timeout()),this,SLOT(update()));
+	connect(update_timer,TQ_SIGNAL(timeout()),this,TQ_SLOT(update()));
 	update_timer->start(ms);
     }
 }
@@ -3535,7 +3535,7 @@ TQCanvasView::TQCanvasView(TQWidget* parent, const char* name, WFlags f) :
     d = new TQCanvasViewData;
     viewing = 0;
     setCanvas(0);
-    connect(this,SIGNAL(contentsMoving(int,int)),this,SLOT(cMoving(int,int)));
+    connect(this,TQ_SIGNAL(contentsMoving(int,int)),this,TQ_SLOT(cMoving(int,int)));
 }
 
 /*!
@@ -3551,7 +3551,7 @@ TQCanvasView::TQCanvasView(TQCanvas* canvas, TQWidget* parent, const char* name,
     viewing = 0;
     setCanvas(canvas);
 
-    connect(this,SIGNAL(contentsMoving(int,int)),this,SLOT(cMoving(int,int)));
+    connect(this,TQ_SIGNAL(contentsMoving(int,int)),this,TQ_SLOT(cMoving(int,int)));
 }
 
 /*!
@@ -3584,7 +3584,7 @@ void TQCanvasView::setCanvas(TQCanvas* canvas)
     }
     viewing=canvas;
     if (viewing) {
-	connect(viewing,SIGNAL(resized()), this, SLOT(updateContentsSize()));
+	connect(viewing,TQ_SIGNAL(resized()), this, TQ_SLOT(updateContentsSize()));
 	viewing->addView(this);
     }
     if ( d ) // called by d'tor

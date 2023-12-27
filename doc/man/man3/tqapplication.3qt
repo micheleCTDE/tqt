@@ -792,12 +792,12 @@ This function is particularly useful for applications with many top-level window
 .br
     QPopupMenu* file = new QPopupMenu( this );
 .br
-    file->insertItem( "&Quit", tqApp, SLOT(closeAllWindows()), CTRL+Key_Q );
+    file->insertItem( "&Quit", tqApp, TQ_SLOT(closeAllWindows()), CTRL+Key_Q );
 .br
 .br
     // when the last window is closed, the application should quit
 .br
-    connect( tqApp, SIGNAL( lastWindowClosed() ), tqApp, SLOT( quit() ) );
+    connect( tqApp, TQ_SIGNAL( lastWindowClosed() ), tqApp, TQ_SLOT( quit() ) );
 .br
 .fi
 .PP
@@ -1131,7 +1131,7 @@ Example:
 .br
     QPushButton *quitButton = new QPushButton( "Quit" );
 .br
-    connect( quitButton, SIGNAL(clicked()), tqApp, SLOT(quit()) );
+    connect( quitButton, TQ_SIGNAL(clicked()), tqApp, TQ_SLOT(quit()) );
 .br
 .fi
 .PP
