@@ -93,7 +93,7 @@
 	    return i->iface(); \
 	}
 
-#if defined(Q_WS_WIN) && defined(Q_CC_BOR)
+#if defined(TQ_WS_WIN) && defined(Q_CC_BOR)
 #   define Q_STDCALL __stdcall
 #else
 #   define Q_STDCALL

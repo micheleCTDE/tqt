@@ -671,14 +671,14 @@ bool TQDialog::event( TQEvent *e )
   Geometry management.
  *****************************************************************************/
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
 extern "C" { int XSetTransientForHint( Display *, unsigned long, unsigned long ); }
 #include <private/qt_x11_p.h>
 #undef FocusIn
 // defined in qapplication_x11.cpp
 extern Atom qt_net_wm_full_placement;
 extern bool qt_net_supports(Atom atom);
-#endif // Q_WS_X11
+#endif // TQ_WS_X11
 
 /*!
     Shows the dialog as a \link #modeless modeless \endlink dialog.
@@ -710,14 +710,14 @@ void TQDialog::show()
     if (windowState() != state)
 	setWindowState(state);
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if (!parentWidget() && testWFlags(WShowModal)
 	&& tqApp->mainWidget() && tqApp->mainWidget()->isVisible()
 	&& !tqApp->mainWidget()->isMinimized()) {
 	// make sure the transient for hint is set properly for modal dialogs
         x11SetWindowTransient( tqApp->mainWidget());
     }
-#endif // Q_WS_X11
+#endif // TQ_WS_X11
 
 #ifdef Q_OS_TEMP
     hideSpecial();

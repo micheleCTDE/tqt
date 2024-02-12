@@ -297,13 +297,13 @@ TQWorkspace::init()
     d->px = 0;
     d->py = 0;
     d->becomeActive = 0;
-#if defined( QT_WORKSPACE_WINDOWMODE ) && defined( Q_WS_MAC )
+#if defined( QT_WORKSPACE_WINDOWMODE ) && defined( TQ_WS_MAC )
     d->wmode = AutoDetect;
 #else
     d->wmode = MDI;
 #endif
     d->mainwindow = 0;
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     d->popup = new TQPopupMenu( this, "qt_internal_mdi_popup" );
     d->toolPopup = new TQPopupMenu( this, "qt_internal_mdi_popup" );
 #else

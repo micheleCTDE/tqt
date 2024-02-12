@@ -55,7 +55,7 @@ ImageItem::ImageItem( TQImage img, TQCanvas *canvas )
 {
     setSize( image.width(), image.height() );
 
-#if !defined(Q_WS_QWS)
+#if !defined(TQ_WS_QWS)
     pixmap.convertFromImage(image, OrderedAlphaDither);
 #endif
 }
@@ -65,7 +65,7 @@ void ImageItem::drawShape( TQPainter &p )
 {
 // On TQt/Embedded, we can paint a TQImage as fast as a TQPixmap,
 // but on other platforms, we need to use a TQPixmap.
-#if defined(Q_WS_QWS)
+#if defined(TQ_WS_QWS)
     p.drawImage( int(x()), int(y()), image, 0, 0, -1, -1, OrderedAlphaDither );
 #else
     p.drawPixmap( int(x()), int(y()), pixmap );

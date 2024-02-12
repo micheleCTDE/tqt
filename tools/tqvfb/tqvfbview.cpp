@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include "ntqglobal.h"
-#if !defined( Q_WS_QWS ) || defined( TQT_NO_QWS_MULTIPROCESS )
+#if !defined( TQ_WS_QWS ) || defined( TQT_NO_QWS_MULTIPROCESS )
 #define TQLock TQWSSemaphore
 #undef TQT_NO_QWS_MULTIPROCESS
 #include "../../src/kernel/qlock.cpp"
@@ -269,7 +269,7 @@ void TQVFbView::setRate( int r )
     timer->start( 1000/r );
 }
 
-#ifndef Q_WS_QWS
+#ifndef TQ_WS_QWS
 // Get the name of the directory where TQt/Embedded temporary data should
 // live.
 static TQString qws_dataDir()

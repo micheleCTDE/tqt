@@ -248,7 +248,7 @@ inline int scriptForChar( ushort uc )
     return script;
 }
 
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
 #define SCRIPT_FOR_CHAR( script, c ) 	\
 do { 						\
     unsigned short _uc = (c).unicode(); 		\

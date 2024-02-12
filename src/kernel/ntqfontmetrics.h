@@ -46,7 +46,7 @@
 #include "ntqrect.h"
 #endif // QT_H
 
-#ifdef Q_WS_QWS
+#ifdef TQ_WS_QWS
 class TQFontEngine;
 #endif
 
@@ -104,7 +104,7 @@ private:
     friend class TQWidget;
     friend class TQPainter;
     friend class TQTextFormat;
-#if defined( Q_WS_MAC )
+#if defined( TQ_WS_MAC )
     friend class TQFontPrivate;
 #endif
 

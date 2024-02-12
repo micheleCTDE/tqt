@@ -54,7 +54,7 @@
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"
 #endif
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
 #include "qt_windows.h"
 #ifndef SPI_GETDROPSHADOW
 #define SPI_GETDROPSHADOW                   0x1024
@@ -277,7 +277,7 @@ TQWhatsThat::TQWhatsThat( TQWidget* w, const TQString& txt, TQWidget* parent, co
 					AlignAuto + AlignTop + WordBreak + ExpandTabs,
 					text );
     }
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     if ( (qWinVersion()&WV_NT_based) > WV_2000 ) {
 	BOOL shadow;
 	SystemParametersInfo( SPI_GETDROPSHADOW, 0, &shadow, 0 );
@@ -365,13 +365,13 @@ void TQWhatsThat::keyPressEvent( TQKeyEvent* )
 void TQWhatsThat::paintEvent( TQPaintEvent* )
 {
     bool drawShadow = TRUE;
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     if ( (qWinVersion()&WV_NT_based) > WV_2000 ) {
 	BOOL shadow;
 	SystemParametersInfo( SPI_GETDROPSHADOW, 0, &shadow, 0 );
 	drawShadow = !shadow;
     }
-#elif defined(Q_WS_MACX)
+#elif defined(TQ_WS_MACX)
     drawShadow = FALSE; //never draw it on OS X we get it for free
 #endif
 
@@ -657,7 +657,7 @@ void TQWhatsThisPrivate::say( TQWidget * widget, const TQString &text, const TQP
     delete whatsThat;
     whatsThat = new TQWhatsThat(
 			       widget, text,
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
 			       TQApplication::desktop()->screen( widget ?
 								widget->x11Screen() :
 								TQCursor::x11Screen() ),
@@ -671,11 +671,11 @@ void TQWhatsThisPrivate::say( TQWidget * widget, const TQString &text, const TQP
 
     int scr = ( widget ?
 		TQApplication::desktop()->screenNumber( widget ) :
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
 		TQCursor::x11Screen()
 #else
 		TQApplication::desktop()->screenNumber( ppos )
-#endif // Q_WS_X11
+#endif // TQ_WS_X11
 		);
     TQRect screen = TQApplication::desktop()->screenGeometry( scr );
 

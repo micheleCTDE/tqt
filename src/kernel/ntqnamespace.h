@@ -175,7 +175,7 @@ public:
 
     // documented in qwidget.cpp
     enum NETWMFlags {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
         WX11DisableMove         = 0x00000001,
         WX11DisableClose        = 0x00000002,
         WX11DisableResize       = 0x00000004,
@@ -226,12 +226,12 @@ public:
 	WMouseNoMask		= 0x00200000,
 	WStaticContents		= 0x00400000,
 	WRepaintNoErase		= 0x00800000, // OBSOLETE
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
 	WX11BypassWM		= 0x01000000,
 	WWinOwnDC		= 0x00000000,
 	WMacNoSheet             = 0x00000000,
         WMacDrawer              = 0x00000000,
-#elif defined(Q_WS_MAC)
+#elif defined(TQ_WS_MAC)
 	WX11BypassWM		= 0x00000000,
 	WWinOwnDC		= 0x00000000,
 	WMacNoSheet             = 0x01000000,
@@ -246,7 +246,7 @@ public:
 	WShowModal		= 0x04000000,
 	WNoMousePropagation	= 0x08000000,
 	WSubWindow              = 0x10000000,
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
         WStyle_Splash           = 0x20000000,
 #else
 	WStyle_Splash           = WStyle_NoBorder | WMacNoSheet | WStyle_Tool | WWinOwnDC,
@@ -1007,13 +1007,13 @@ public:
 
     // "handle" type for system objects. Documented as \internal in
     // qapplication.cpp
-#if defined(Q_WS_MAC)
+#if defined(TQ_WS_MAC)
     typedef void * HANDLE;
-#elif defined(Q_WS_WIN)
+#elif defined(TQ_WS_WIN)
     typedef void *HANDLE;
-#elif defined(Q_WS_X11)
+#elif defined(TQ_WS_X11)
     typedef unsigned long HANDLE;
-#elif defined(Q_WS_QWS)
+#elif defined(TQ_WS_QWS)
     typedef void * HANDLE;
 #endif
 };

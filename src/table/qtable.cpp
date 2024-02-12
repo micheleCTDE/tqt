@@ -2911,7 +2911,7 @@ void TQTable::paintCell( TQPainter* p, int row, int col,
 {
     if ( cr.width() == 0 || cr.height() == 0 )
 	return;
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     const TQColorGroup &cg = ( !drawActiveSelection && style().styleHint( TQStyle::SH_ItemView_ChangeHighlightOnFocus ) ? palette().inactive() : colorGroup() );
 #else
     const TQColorGroup &cg = colorGroup();

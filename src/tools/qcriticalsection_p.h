@@ -56,7 +56,7 @@
 
 #if defined(TQT_THREAD_SUPPORT)
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
 
 /*
   TQCriticalSection

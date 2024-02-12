@@ -53,7 +53,7 @@
 #include "ntqaccessible.h"
 #endif
 
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
 #include "private/tqttdeintegration_x11_p.h"
 #endif
 
@@ -949,7 +949,7 @@ void TQMessageBox::adjustSize()
         w = screen.width();
     resize( w, h );
     setMinimumSize( size() );
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
     setMaximumSize(size());
 #endif
 }
@@ -1112,7 +1112,7 @@ int TQMessageBox::information( TQWidget *parent,
                               const TQString& caption, const TQString& text,
                               int button0, int button1, int button2 )
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
         return TQTDEIntegration::information( parent, caption, text, button0, button1, button2 );
 #endif
@@ -1163,7 +1163,7 @@ int TQMessageBox::question( TQWidget *parent,
                            const TQString& caption, const TQString& text,
                            int button0, int button1, int button2 )
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
         return TQTDEIntegration::question( parent, caption, text, button0, button1, button2 );
 #endif
@@ -1215,7 +1215,7 @@ int TQMessageBox::warning( TQWidget *parent,
                           const TQString& caption, const TQString& text,
                           int button0, int button1, int button2 )
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
         return TQTDEIntegration::warning( parent, caption, text, button0, button1, button2 );
 #endif
@@ -1267,7 +1267,7 @@ int TQMessageBox::critical( TQWidget *parent,
                            const TQString& caption, const TQString& text,
                            int button0, int button1, int button2 )
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
         return TQTDEIntegration::critical( parent, caption, text, button0, button1, button2 );
 #endif
@@ -1418,7 +1418,7 @@ int TQMessageBox::information( TQWidget *parent, const TQString &caption,
                               int defaultButtonNumber,
                               int escapeButtonNumber )
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
         return TQTDEIntegration::information( parent, caption, text,
             button0Text, button1Text, button2Text, defaultButtonNumber, escapeButtonNumber );
@@ -1465,7 +1465,7 @@ int TQMessageBox::question( TQWidget *parent, const TQString &caption,
                            int defaultButtonNumber,
                            int escapeButtonNumber )
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
         return TQTDEIntegration::question( parent, caption, text,
             button0Text, button1Text, button2Text, defaultButtonNumber, escapeButtonNumber );
@@ -1514,7 +1514,7 @@ int TQMessageBox::warning( TQWidget *parent, const TQString &caption,
                                  int defaultButtonNumber,
                                  int escapeButtonNumber )
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
         return TQTDEIntegration::warning( parent, caption, text,
             button0Text, button1Text, button2Text, defaultButtonNumber, escapeButtonNumber );
@@ -1559,7 +1559,7 @@ int TQMessageBox::critical( TQWidget *parent, const TQString &caption,
                                   int defaultButtonNumber,
                                   int escapeButtonNumber )
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
         return TQTDEIntegration::critical( parent, caption, text,
             button0Text, button1Text, button2Text, defaultButtonNumber, escapeButtonNumber );

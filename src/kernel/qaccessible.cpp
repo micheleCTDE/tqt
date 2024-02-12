@@ -327,7 +327,7 @@ static void qAccessibleCleanup()
     qAccessibleManager = 0;
 }
 
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
 TQObject *TQAccessible::queryAccessibleObject(TQAccessibleInterface *o)
 {
     if(qAccessibleInterface) {

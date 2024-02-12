@@ -297,7 +297,7 @@ private:
     TQPushButton *okB;
     TQPushButton *cancelB;
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     static TQString winGetOpenFileName( const TQString &initialSelection,
 				       const TQString &filter,
 				       TQString* workingDirectory,
@@ -324,7 +324,7 @@ private:
 					    const TQString& caption = TQString::null);
     static TQString resolveLinkFile( const TQString& linkfile );
 #endif
-#if defined(Q_WS_MACX) || defined(Q_WS_MAC9)
+#if defined(TQ_WS_MACX) || defined(TQ_WS_MAC9)
     static TQString macGetSaveFileName( const TQString &, const TQString &,
 				       TQString *, TQWidget *, const char*,
 				       const TQString&, TQString *);

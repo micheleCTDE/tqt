@@ -125,14 +125,14 @@ static const char * const unknown_xpm[] = {
 
 static TQPixmap *unknown_icon = 0;
 static TQPixmap *qiv_buffer_pixmap = 0;
-#if !defined(Q_WS_X11)
+#if !defined(TQ_WS_X11)
 static TQPixmap *qiv_selection = 0;
 #endif
 static bool optimize_layout = FALSE;
 
 static TQCleanupHandler<TQPixmap> qiv_cleanup_pixmap;
 
-#if !defined(Q_WS_X11)
+#if !defined(TQ_WS_X11)
 static void createSelectionPixmap( const TQColorGroup &cg )
 {
     TQBitmap m( 2, 2 );
@@ -2022,7 +2022,7 @@ void TQIconViewItem::paintItem( TQPainter *p, const TQColorGroup &cg )
 	    p2.end();
 	    buffer->setMask( mask );
 	    p2.begin( buffer );
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
 	    p2.fillRect( pix->rect(), TQBrush( cg.highlight(), TQBrush::Dense4Pattern) );
 #else // in WIN32 Dense4Pattern doesn't work correctly (transparency problem), so work around it
 	    if ( iconView()->d->drawActiveSelection ) {
@@ -2832,7 +2832,7 @@ void TQIconView::styleChange( TQStyle& old )
 	item->calcRect();
     }
 
-#if !defined(Q_WS_X11)
+#if !defined(TQ_WS_X11)
     delete qiv_selection;
     qiv_selection = 0;
 #endif

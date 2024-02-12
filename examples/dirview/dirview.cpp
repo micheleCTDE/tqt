@@ -440,7 +440,7 @@ TQString DirectoryView::fullPath(TQListViewItem* item)
 	else
 	    fullpath = item->text(0) + fullpath;
     }
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 	if (fullpath.length() > 2 && fullpath[1] != ':') {
 		TQDir dir(fullpath);
 		fullpath = dir.currentDirPath().left(2) + fullpath;

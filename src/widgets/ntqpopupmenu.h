@@ -165,7 +165,7 @@ private:
     TQAccel     *autoaccel;
 #endif
 
-#if defined(Q_WS_MAC) && !defined(TQMAC_QMENUBAR_NO_NATIVE)
+#if defined(TQ_WS_MAC) && !defined(TQMAC_QMENUBAR_NO_NATIVE)
     bool macPopupMenu(const TQPoint &, int);
     uint mac_dirty_popup : 1;
 #endif

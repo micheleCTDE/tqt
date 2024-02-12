@@ -157,7 +157,7 @@ TQClipboard::TQClipboard( TQObject *parent, const char *name )
     // nothing
 }
 
-#ifndef Q_WS_WIN32
+#ifndef TQ_WS_WIN32
 /*!
     \internal
 

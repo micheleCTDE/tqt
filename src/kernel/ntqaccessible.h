@@ -54,7 +54,7 @@ struct TQAccessibleInterface;
 class TQ_EXPORT TQAccessible
 {
 private:
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
     static TQMAC_PASCAL OSStatus globalEventProcessor(EventHandlerCallRef,  EventRef, void *);
     static TQObject *queryAccessibleObject(TQAccessibleInterface *);
 #endif

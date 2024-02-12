@@ -467,9 +467,9 @@ using \c #ifdef directives:
 
 \table
 \header \i Platform \i Macro
-\row \i Qt/X11 \i Q_WS_X11
-\row \i Qt/Windows \i Q_WS_WIN
-\row \i Qt/Embedded \i Q_WS_QWS
+\row \i Qt/X11 \i TQ_WS_X11
+\row \i Qt/Windows \i TQ_WS_WIN
+\row \i Qt/Embedded \i TQ_WS_QWS
 \endtable
 
 Qt/Embedded also requires the following flags to be defined when compiling

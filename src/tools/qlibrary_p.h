@@ -66,7 +66,7 @@ class TQLibraryPrivate
 public:
     TQLibraryPrivate( TQLibrary *lib );
 
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
     HINSTANCE pHnd;
 #else
     void *pHnd;

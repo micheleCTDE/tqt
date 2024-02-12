@@ -45,7 +45,7 @@
 #include "ntqapplication.h"
 #include "ntqcursor.h"
 #include "ntqsizegrip.h"
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
 #include "qt_windows.h"
 #endif
 
@@ -299,7 +299,7 @@ void TQWidgetResizeHandler::mouseMoveEvent( TQMouseEvent *e )
 	    widget->setGeometry( geom );
     }
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     MSG msg;
     QT_WA( {
 	while(PeekMessageW( &msg, widget->winId(), WM_MOUSEMOVE, WM_MOUSEMOVE, PM_REMOVE ))

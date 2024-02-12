@@ -205,7 +205,7 @@ bool TQ_EXPORT tqt_tryComposeUnicode( TQWidget* w, TQKeyEvent*  e){
     return TQAccelManager::self()->tryComposeUnicode( w, e );
 }
 
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
 static bool qt_accel_no_shortcuts = TRUE;
 #else
 static bool qt_accel_no_shortcuts = FALSE;

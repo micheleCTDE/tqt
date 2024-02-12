@@ -59,7 +59,7 @@
 #include <private/qfontdata_p.h>
 #include <ntqvalidator.h>
 
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
 #include "private/tqttdeintegration_x11_p.h"
 #endif
 
@@ -396,7 +396,7 @@ extern bool tqt_use_native_dialogs;
 TQFont TQFontDialog::getFont( bool *ok, const TQFont *def,
 			    TQWidget *parent, const char* name)
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if ( tqt_use_native_dialogs && TQTDEIntegration::enabled())
         return TQTDEIntegration::getFont( ok, def, parent, name );
 #endif
@@ -465,7 +465,7 @@ bool TQFontDialog::eventFilter( TQObject * o , TQEvent * e )
     return TQDialog::eventFilter( o, e );
 }
 
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
 // #define SHOW_FONTS_IN_FAMILIES
 #endif
 

@@ -20,7 +20,7 @@
 #include <ntqfile.h>
 #include <sqlite3.h>
 #include <ntqptrvector.h>
-#if !defined Q_WS_WIN32
+#if !defined TQ_WS_WIN32
 #  include <unistd.h>
 #endif
 

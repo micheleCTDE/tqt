@@ -52,7 +52,7 @@
 #include "ntqtimer.h"
 #include "ntqstyle.h"
 #include "ntqlistview.h"
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
 # include "qt_mac.h"
 #endif
 
@@ -892,7 +892,7 @@ void TQScrollView::updateScrollBars()
         else
             showv = needv;
 
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
 	bool mac_need_scroll = FALSE;
 	if(!parentWidget()) {
 	    mac_need_scroll = TRUE;

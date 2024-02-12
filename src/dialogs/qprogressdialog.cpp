@@ -617,7 +617,7 @@ void TQProgressDialog::setProgress( int progress )
 		d->shown_once = TRUE;
 	    }
 	}
-#ifdef Q_WS_MACX
+#ifdef TQ_WS_MACX
 	TQApplication::flush();
 #endif
     }

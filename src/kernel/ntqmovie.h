@@ -96,7 +96,7 @@ public:
     void connectUpdate(TQObject* receiver, const char *member);
     void disconnectUpdate(TQObject* receiver, const char *member=0);
 
-#ifdef Q_WS_QWS
+#ifdef TQ_WS_QWS
     // Temporary hack
     void setDisplayWidget(TQWidget * w);
 #endif

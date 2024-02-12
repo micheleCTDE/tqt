@@ -229,10 +229,10 @@ void TQVFb::changeRate()
 
 void TQVFb::about()
 {
-#if defined( Q_WS_MAC )
+#if defined( TQ_WS_MAC )
     TQString platform("Mac OS X");
     TQString qt("Mac");
-#elif defined( Q_WS_WIN )
+#elif defined( TQ_WS_WIN )
     TQString platform("Windows");
     TQString qt("Windows");
 #else

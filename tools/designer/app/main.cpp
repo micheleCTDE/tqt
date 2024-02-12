@@ -57,7 +57,7 @@
 # undef raise
 #endif
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
 #include <qt_windows.h>
 #include <process.h>
 #endif

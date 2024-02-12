@@ -62,7 +62,7 @@
 #include "ntqdockarea.h"
 #include "ntqstringlist.h"
 #include "ntqstyle.h"
-#ifdef Q_WS_MACX
+#ifdef TQ_WS_MACX
 #  include "qt_mac.h"
 #endif
 
@@ -893,7 +893,7 @@ TQMainWindow::TQMainWindow( TQWidget * parent, const char * name, WFlags f )
     : TQWidget( parent, name, f )
 {
     d = new TQMainWindowPrivate;
-#ifdef Q_WS_MACX
+#ifdef TQ_WS_MACX
     d->opaque = TRUE;
 #else
     d->opaque = FALSE;
@@ -1239,7 +1239,7 @@ bool TQMainWindow::isDockEnabled( TQDockWindow *tb, Dock dock ) const
 void TQMainWindow::addDockWindow( TQDockWindow *dockWindow,
 			      Dock edge, bool newLine )
 {
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
     if(isTopLevel() && edge == DockTop)
 	ChangeWindowAttributes((WindowPtr)handle(), kWindowToolbarButtonAttribute, 0);
 #endif
@@ -1407,7 +1407,7 @@ void TQMainWindow::moveDockWindow( TQDockWindow * dockWindow, Dock edge, bool nl
 
 void TQMainWindow::removeDockWindow( TQDockWindow * dockWindow )
 {
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
     if(isTopLevel() && dockWindow->area() == topDock() && !dockWindows( DockTop ).count())
 	ChangeWindowAttributes((WindowPtr)handle(), 0, kWindowToolbarButtonAttribute);
 #endif

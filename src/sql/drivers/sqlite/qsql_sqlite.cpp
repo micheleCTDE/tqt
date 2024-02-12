@@ -18,7 +18,7 @@
 #include <ntqregexp.h>
 #include <ntqfile.h>
 #include <ntqptrvector.h>
-#if !defined Q_WS_WIN32
+#if !defined TQ_WS_WIN32
 #  include <unistd.h>
 #endif
 #include <sqlite.h>
@@ -160,7 +160,7 @@ bool TQSQLiteResultPrivate::fetchNext(TQtSqlCachedResult::RowCache* row)
     // keep trying while busy, wish I could implement this better.
     while ((res = sqlite_step(currentMachine, &colNum, &fvals, &cnames)) == SQLITE_BUSY) {
 	// sleep instead requesting result again immidiately.
-#if defined Q_WS_WIN32
+#if defined TQ_WS_WIN32
 	Sleep(1000);
 #else
 	sleep(1);

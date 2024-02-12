@@ -46,13 +46,13 @@
 
 TQPtrList<MainWindow> *MainWindow::windows = 0;
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
 extern TQ_EXPORT int qt_ntfs_permission_lookup;
 #endif
 
 void MainWindow::init()
 {
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     // Workaround for TQMimeSourceFactory failing in TQFileInfo::isReadable() for
     // certain user configs. See task: 34372
     qt_ntfs_permission_lookup = 0;
@@ -679,7 +679,7 @@ void MainWindow::forwardAvailable( bool enable )
 void MainWindow::updateProfileSettings()
 {
     Config *config = Config::configuration();
-#ifndef Q_WS_MACX
+#ifndef TQ_WS_MACX
     setIcon( config->applicationIcon() );
 #endif
     helpMenu->clear();

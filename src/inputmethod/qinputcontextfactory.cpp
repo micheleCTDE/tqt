@@ -101,7 +101,7 @@ TQInputContext *TQInputContextFactory::create( const TQString& key, TQWidget *wi
 
     if ( iface ) {
 	ret = iface->create( inputcontext );
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
 	if ( ret )
 	    ret->setHolderWidget( widget );
 #endif

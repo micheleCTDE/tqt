@@ -1858,7 +1858,7 @@ const char* TQLocalePrivate::systemLocaleName()
         lang = mac_ret;
 #endif
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     if ( !lang.isEmpty() ) {
         long id = 0;
         bool ok = false;

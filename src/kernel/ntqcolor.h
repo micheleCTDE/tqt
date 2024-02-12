@@ -116,7 +116,7 @@ public:
     uint   alloc();
     uint   pixel()  const;
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     // ### in 4.0, make this take a default argument of -1 for default screen?
     uint alloc( int screen );
     uint pixel( int screen ) const;
@@ -130,7 +130,7 @@ public:
     static int  currentAllocContext();
     static void destroyAllocContext( int );
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     static const TQRgb* palette( int* numEntries = 0 );
     static int setPaletteEntries( const TQRgb* entries, int numEntries,
 				  int base = -1 );
@@ -153,7 +153,7 @@ private:
     static TQColor* globalColors();
     static bool color_init;
     static bool globals_init;
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     static HPALETTE hpal;
 #endif
     static enum ColorModel { d8, d32 } colormodel;
