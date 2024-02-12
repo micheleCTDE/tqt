@@ -52,7 +52,7 @@
 
 #ifndef TQT_NO_MOVIE
 
-#ifdef Q_WS_QWS
+#ifdef TQ_WS_QWS
 #include "qgfx_qws.h"
 #endif
 
@@ -397,7 +397,7 @@ void TQMoviePrivate::updatePixmapFromImage(const TQPoint& off,
 		 &lines, off.x(), off.y(), area.width(), area.height() );
     }
 
-#ifdef Q_WS_QWS
+#ifdef TQ_WS_QWS
     if(display_widget) {
 	TQGfx * mygfx=display_widget->graphicsContext();
 	if(mygfx) {
@@ -679,7 +679,7 @@ void TQMovie::pushData(const uchar* data, int length)
     d->receive(data,length);
 }
 
-#ifdef Q_WS_QWS // ##### Temporary performance experiment
+#ifdef TQ_WS_QWS // ##### Temporary performance experiment
 /*!
     \internal
 */

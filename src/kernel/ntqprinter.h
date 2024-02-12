@@ -108,11 +108,11 @@ public:
     virtual void setOrientation( Orientation );
     PageSize pageSize()      const;
     virtual void setPageSize( PageSize );
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
     void setWinPageSize( short winPageSize );
     short winPageSize() const;
 #endif
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
     bool printSetup();
     bool pageSetup();
 #endif
@@ -165,17 +165,17 @@ protected:
     bool        cmd( int, TQPainter *, TQPDevCmdParam * );
     int         metric( int ) const;
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     virtual void        setActive();
     virtual void        setIdle();
 #endif
 
 private:
-#if defined(Q_WS_X11) || defined(Q_WS_QWS)
+#if defined(TQ_WS_X11) || defined(TQ_WS_QWS)
     TQPaintDevice *pdrv;
     int         pid;
 #endif
-#if defined(Q_WS_MAC)
+#if defined(TQ_WS_MAC)
     friend class TQPrinterPrivate;
     PMPageFormat pformat;
     PMPrintSettings psettings;
@@ -185,7 +185,7 @@ private:
     void interpret(PMPrintSettings *);
     void interpret(PMPageFormat *);
 #endif
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     void        readPdlg( void* );
     void        readPdlgA( void* );
     void	writeDevmode( TQt::HANDLE );

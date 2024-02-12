@@ -1109,7 +1109,7 @@ void TQCanvas::drawViewArea( TQCanvasView* view, TQPainter* p, const TQRect& vr,
 
     if ( dbuf ) {
         offscr = TQPixmap(vr.size().expandedTo(TQSize(1, 1)));
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
         offscr.x11SetScreen(p->device()->x11Screen());
 #endif
         TQPainter dbp(&offscr);
@@ -1415,7 +1415,7 @@ void TQCanvas::drawCanvasArea(const TQRect& inarea, TQPainter* p, bool double_bu
 
     if ( double_buffer ) {
         offscr = TQPixmap(area.size().expandedTo(TQSize(1, 1)));
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
         if (p)
             offscr.x11SetScreen(p->device()->x11Screen());
 #endif

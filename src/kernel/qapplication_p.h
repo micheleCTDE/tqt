@@ -84,7 +84,7 @@ const int QT_TABLET_NPACKETQSIZE = 128;
 extern TQt::MacintoshVersion qt_macver;
 #endif
 
-#if defined (Q_WS_X11)
+#if defined (TQ_WS_X11)
 extern int qt_ncols_option;
 #endif
 

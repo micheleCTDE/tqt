@@ -311,20 +311,20 @@
 #endif // Private headers
 
 
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
 #include "private/tqttdeintegration_x11_p.h"
 #endif
 
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
 #include <qaquastyle.h>
 #include <qmacstyle_mac.h>
-#endif // Q_WS_MAC
+#endif // TQ_WS_MAC
 
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 #include <qwindowsxpstyle.h>
 #endif
 
-#ifdef Q_WS_QWS
+#ifdef TQ_WS_QWS
 #include <private/qtextengine_p.h>
 #include "qfontmanager_qws.h"
 #include <qfontfactorybdf_qws.h>
@@ -363,11 +363,11 @@
 #include "qwsevent_qws.h"
 #include <qwindowsystem_qws.h>
 #include <qwswindowsdecoration_qws.h>
-#endif // Q_WS_QWS
+#endif // TQ_WS_QWS
 
 
-#ifdef Q_WS_WCE
+#ifdef TQ_WS_WCE
 #include <qpocketpcstyle_wce.h>
-#endif // Q_WS_WCE
+#endif // TQ_WS_WCE
 
 #endif // QT_H

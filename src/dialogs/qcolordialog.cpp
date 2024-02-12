@@ -58,12 +58,12 @@
 #include "ntqsettings.h"
 #include "ntqpopupmenu.h"
 
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
 TQRgb macGetRgba( TQRgb initial, bool *ok, TQWidget *parent, const char* name );
 TQColor macGetColor( const TQColor& initial, TQWidget *parent, const char *name );
 #endif
 
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
 #include "private/tqttdeintegration_x11_p.h"
 #endif
 
@@ -1485,10 +1485,10 @@ TQColorDialog::TQColorDialog(TQWidget* parent, const char* name, bool modal) :
 TQColor TQColorDialog::getColor( const TQColor& initial, TQWidget *parent,
 			       const char *name )
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if( TQTDEIntegration::enabled())
         return TQTDEIntegration::getColor( initial, parent, name );
-#elif defined(Q_WS_MAC)
+#elif defined(TQ_WS_MAC)
     return macGetColor(initial, parent, name);
 #endif
 
@@ -1525,14 +1525,14 @@ TQColor TQColorDialog::getColor( const TQColor& initial, TQWidget *parent,
 TQRgb TQColorDialog::getRgba( TQRgb initial, bool *ok,
 			    TQWidget *parent, const char* name )
 {
-#if defined(Q_WS_MAC)
+#if defined(TQ_WS_MAC)
     if( TQTDEIntegration::enabled()) {
         TQColor color = TQTDEIntegration::getColor( TQColor( initial ), parent, name );
         if( ok )
             *ok = color.isValid();
         return color.rgba();
     }
-#elif defined(Q_WS_MAC)
+#elif defined(TQ_WS_MAC)
     return macGetRgba(initial, ok, parent, name);
 #endif
 

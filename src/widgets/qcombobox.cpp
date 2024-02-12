@@ -444,7 +444,7 @@ void TQComboBoxData::setListBox( TQListBox *l )
     lBox = l;
     usingLBox = TRUE;
     l->setMouseTracking( TRUE );
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
     l->x11SetWindowType( TQWidget::X11WindowTypeCombo );
     l->x11SetWindowTransient( combo->topLevelWidget());
 #endif
@@ -455,7 +455,7 @@ void TQComboBoxData::setPopupMenu( TQComboBoxPopup * pm, bool isPopup )
     pop = pm;
     if(isPopup)
         usingLBox = FALSE;
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
     if( pm ) {
         pm->x11SetWindowType( TQWidget::X11WindowTypeCombo );
         pm->x11SetWindowTransient( combo->topLevelWidget());

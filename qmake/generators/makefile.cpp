@@ -648,7 +648,7 @@ MakefileGenerator::initOutPaths()
 	for(int x = 0; dirs[x] != TQString::null; x++) {
 	    if ( !v[dirs[x]].isEmpty() ) {
 		TQString orig_path = v[dirs[x]].first();
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 		// We don't want to add a separator for DLLDESTDIR on Windows
 		if (!(dirs[x] == "DLLDESTDIR"))
 #endif
@@ -671,7 +671,7 @@ MakefileGenerator::initOutPaths()
 		    d.cd(Option::dir_sep);
 		    path = path.right(path.length() - 1);
 		}
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 		bool driveExists = TRUE;
 		if ( !TQDir::isRelativePath( path ) ) {
 		    if ( TQFile::exists( path.left( 3 ) ) ) {
@@ -698,7 +698,7 @@ MakefileGenerator::initOutPaths()
 			    }
 			}
 		    }
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 		}
 #endif
 	    }
@@ -1885,7 +1885,7 @@ MakefileGenerator::writeInstalls(TQTextStream &t, const TQString &installs)
 		    if(!uninst.isEmpty())
 			uninst.append("\n\t");
 		    uninst.append(
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 		    TQString("-$(DEL_FILE)")
 #else
 		    TQString("-$(DEL_FILE) -r")
@@ -1902,7 +1902,7 @@ MakefileGenerator::writeInstalls(TQTextStream &t, const TQString &installs)
 		    if(!uninst.isEmpty())
 			uninst.append("\n\t");
 		    uninst.append(
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 			TQString("-$(DEL_FILE)")
 #else
 			TQString("-$(DEL_FILE) -r")
@@ -1946,7 +1946,7 @@ MakefileGenerator::writeInstalls(TQTextStream &t, const TQString &installs)
 	    const TQStringList &dirs = project->variables()[pvar];
 	    for(TQStringList::ConstIterator pit = dirs.begin(); pit != dirs.end(); ++pit) {
 		TQString tmp_dst = fileFixify((*pit));
-#ifndef Q_WS_WIN
+#ifndef TQ_WS_WIN
 		if(tmp_dst.right(1) != Option::dir_sep)
 		    tmp_dst += Option::dir_sep;
 #endif

@@ -323,7 +323,7 @@ void HelpDialog::loadIndexFile()
 	if (!indexFile.open(IO_ReadOnly)) {
 	    TQMessageBox::warning(help, tr("TQt Assistant"), tr("Failed to load keyword index file\n"
 							      "Assistant will not work!"));
-#if defined Q_WS_WIN || defined Q_WS_MACX
+#if defined TQ_WS_WIN || defined TQ_WS_MACX
 	    startTimer(50);
 #endif
 	    return;

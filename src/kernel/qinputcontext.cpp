@@ -313,7 +313,7 @@ TQInputContext::~TQInputContext()
     delete d;
 }
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
 /*!
     \internal
     Returns the owner of this input context. Ordinary input methods
@@ -416,7 +416,7 @@ void TQInputContext::releaseComposingWidget( TQWidget *w )
 	d->hasFocus = FALSE;
     }
 }
-#endif  // Q_WS_X11
+#endif  // TQ_WS_X11
 
 /*!
     \internal
@@ -518,9 +518,9 @@ void TQInputContext::sendIMEventInternal( TQEvent::Type type,
     TQObject *receiver = 0;
     TQIMEvent *event = 0;
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     receiver = d->composingWidget;
-#elif defined(Q_WS_QWS)
+#elif defined(TQ_WS_QWS)
     // just a placeholder
 #endif
     if ( ! receiver )
@@ -597,7 +597,7 @@ void TQInputContext::sendIMEventInternal( TQEvent::Type type,
 void TQInputContext::sendIMEvent( TQEvent::Type type, const TQString &text,
                                  int cursorPosition, int selLength )
 {
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     if ( !focusWidget() )
 	return;
 #endif

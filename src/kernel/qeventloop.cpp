@@ -415,7 +415,7 @@ void TQEventLoop::processEvents( ProcessEventsFlags flags, int maxTime )
     \sa awake()
 */
 
-#if !defined(Q_WS_X11)
+#if !defined(TQ_WS_X11)
 void TQEventLoop::appStartingUp(){}
 void TQEventLoop::appClosingDown(){}
-#endif // Q_WS_X11
+#endif // TQ_WS_X11

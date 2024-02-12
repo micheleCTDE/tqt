@@ -58,7 +58,7 @@ struct TQtFontFamily;
 struct TQtFontFoundry;
 struct TQFontDef;
 class TQFontEngine;
-#ifdef Q_WS_QWS
+#ifdef TQ_WS_QWS
 class TQDiskFont;
 #endif
 
@@ -92,7 +92,7 @@ public:
     static TQString scriptName(TQFont::Script);
     static TQString scriptSample(TQFont::Script);
 
-#ifdef Q_WS_QWS
+#ifdef TQ_WS_QWS
     static void qwsAddDiskFont( TQDiskFont *qdf );
 #endif
 
@@ -118,10 +118,10 @@ public:
 #endif // TQT_NO_COMPAT
 
 private:
-#if defined(Q_WS_X11) || defined(Q_WS_WIN)
+#if defined(TQ_WS_X11) || defined(TQ_WS_WIN)
     static TQFontEngine *findFont( TQFont::Script script, const TQFontPrivate *fp,
 				  const TQFontDef &request, int force_encoding_id = -1 );
-#endif // Q_WS_X11
+#endif // TQ_WS_X11
 
     static void createDatabase();
 

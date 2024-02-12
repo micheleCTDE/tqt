@@ -52,7 +52,7 @@
 #include "ntqstring.h"
 #include "ntqstyle.h"
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
 #include "qt_windows.h"
 #endif
 
@@ -111,7 +111,7 @@ static void readLocaleSettings()
     lDateSep = new TQString();
     lTimeSep = new TQString();
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     QT_WA( {
 	TCHAR data[10];
 	GetLocaleInfo( LOCALE_USER_DEFAULT, LOCALE_SDATE, data, 10 );
@@ -170,7 +170,7 @@ static void readLocaleSettings()
 
 	// this code needs to change if new formats are added
 
-#ifndef Q_WS_WIN
+#ifndef TQ_WS_WIN
 	TQString sep = d.mid( TQMIN( dpos, mpos ) + 2, TQABS( dpos - mpos ) - 2 );
 	if ( d.contains( sep ) == 2 ) {
 	    *lDateSep = sep;
@@ -178,7 +178,7 @@ static void readLocaleSettings()
 #endif
     }
 
-#ifndef Q_WS_WIN
+#ifndef TQ_WS_WIN
     TQString t = TQTime( 11, 22, 33 ).toString( TQt::LocalDate );
     dpos = t.find( "11" );
     mpos = t.find( "22" );

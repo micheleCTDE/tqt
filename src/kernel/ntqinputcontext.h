@@ -72,9 +72,9 @@ public:
     virtual TQString identifierName();
     virtual TQString language();
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     virtual bool x11FilterEvent( TQWidget *keywidget, XEvent *event );
-#endif // Q_WS_X11
+#endif // TQ_WS_X11
     virtual bool filterEvent( const TQEvent *event );
     virtual void reset();
 
@@ -90,7 +90,7 @@ public:
     virtual TQPtrList<TQInputContextMenu> *menus();
     void addMenusTo( TQPopupMenu *popup, TQInputContextMenu::Action action = TQInputContextMenu::InsertSeparator );
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     // these functions are not recommended for ordinary use 
     virtual TQWidget *focusWidget() const;
     virtual TQWidget *holderWidget() const;

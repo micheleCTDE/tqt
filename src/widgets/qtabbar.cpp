@@ -52,7 +52,7 @@
 #include "ntqaccessible.h"
 #endif
 
-#ifdef Q_WS_MACX
+#ifdef TQ_WS_MACX
 #include <qmacstyle_mac.h>
 #endif
 
@@ -618,7 +618,7 @@ void TQTabBar::paint( TQPainter * p, TQTab * t, bool selected ) const
 	int w = iw + fw + 4;
 	int h = TQMAX(fm.height() + 4, ih );
 	int offset = 3;
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
 	if (::tqt_cast<TQMacStyle *>(&style())) {
 		offset = 0;
 	}
@@ -920,7 +920,7 @@ void TQTabBar::setCurrentTab( TQTab * tab )
 	if ( tab->r.intersects( r ) ) {
 	    repaint( r.unite( tab->r ), FALSE );
 	} else {
-#ifdef Q_WS_MACX
+#ifdef TQ_WS_MACX
             update();
 #else
 	    repaint( r, FALSE );

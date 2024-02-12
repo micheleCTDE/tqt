@@ -90,12 +90,12 @@ TQString TQMultiInputContext::language()
 }
 
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
 bool TQMultiInputContext::x11FilterEvent( TQWidget *keywidget, XEvent *event )
 {
     return ( slave() ) ? slave()->x11FilterEvent( keywidget, event ) : FALSE;
 }
-#endif // Q_WS_X11
+#endif // TQ_WS_X11
 
 
 bool TQMultiInputContext::filterEvent( const TQEvent *event )
@@ -189,7 +189,7 @@ void TQMultiInputContext::postIMEvent( TQObject *receiver, TQIMEvent *event )
 }
 
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
 TQWidget *TQMultiInputContext::focusWidget() const
 {
     return ( slave() ) ? slave()->focusWidget() : 0;

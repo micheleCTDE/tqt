@@ -375,14 +375,14 @@ MainWindow::MainWindow()
 
     rtlExtensions->setChecked( settings.readBoolEntry( "/qt/useRtlExtensions", FALSE ) );
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     inputStyle->setCurrentText( settings.readEntry( "/qt/XIMInputStyle", trUtf8( "On The Spot" ) ) );
 #else
     inputStyle->hide();
     inputStyleLabel->hide();
 #endif
 
-#if defined(Q_WS_X11) && !defined(TQT_NO_IM_EXTENSIONS)
+#if defined(TQ_WS_X11) && !defined(TQT_NO_IM_EXTENSIONS)
     /*
         This code makes it possible to set up default input method.
 
@@ -508,7 +508,7 @@ void MainWindow::fileSave()
 
 	settings.writeEntry("/qt/useRtlExtensions", rtlExtensions->isChecked() );
 
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
 	TQString style = inputStyle->currentText();
 	TQString str = "On The Spot";
 	if ( style == trUtf8( "Over The Spot" ) )
@@ -561,9 +561,9 @@ void MainWindow::fileSave()
 	}
     }
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     TQApplication::x11_apply_settings();
-#endif // Q_WS_X11
+#endif // TQ_WS_X11
 
     setModified(FALSE);
     statusBar()->message("Saved changes.");

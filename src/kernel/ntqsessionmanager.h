@@ -59,7 +59,7 @@ class TQ_EXPORT  TQSessionManager : public TQObject
 public:
     TQString sessionId() const;
     TQString sessionKey() const;
-#if defined(Q_WS_X11) || defined(Q_WS_MAC)
+#if defined(TQ_WS_X11) || defined(TQ_WS_MAC)
     void* handle() const;
 #endif
 

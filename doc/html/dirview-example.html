@@ -600,7 +600,7 @@ TQString <a name="f481"></a>DirectoryView::fullPath(TQListViewItem* item)
         else
             fullpath = item-&gt;<a href="qlistviewitem.html#text">text</a>(0) + fullpath;
     }
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 <a name="x1702"></a>        if (fullpath.<a href="ntqstring.html#length">length</a>() &gt; 2 &amp;&amp; fullpath[1] != ':') {
                 <a href="ntqdir.html">TQDir</a> dir(fullpath);
 <a name="x1665"></a>                fullpath = dir.<a href="ntqdir.html#currentDirPath">currentDirPath</a>().left(2) + fullpath;

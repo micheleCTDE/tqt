@@ -117,7 +117,7 @@ protected:
     friend class TQMimeSource;
 
 private:
-#if defined(Q_WS_MAC)
+#if defined(TQ_WS_MAC)
     void loadScrap(bool convert);
     void saveScrap();
 #endif

@@ -41,7 +41,7 @@
 #include <ntqsettings.h>
 #include <ntqsplashscreen.h>
 
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 #include <qt_windows.h>
 #include <process.h>
 #endif
@@ -61,7 +61,7 @@ void set_splash_status( const TQString &txt )
 TQ_EXPORT DesignerApplication::DesignerApplication( int &argc, char **argv )
     : TQApplication( argc, argv )
 {
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     if ( winVersion() & TQt::WV_NT_based )
 	DESIGNER_OPENFILE = RegisterWindowMessage((TCHAR*)"QT_DESIGNER_OPEN_FILE");
     else
@@ -136,7 +136,7 @@ void DesignerApplication::setSettingsKey( const TQString &key )
 	*settings_key = key;
 }
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
 bool DesignerApplication::winEventFilter( MSG *msg )
 {
     if ( msg->message == DESIGNER_OPENFILE ) {

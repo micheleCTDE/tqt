@@ -122,7 +122,7 @@ private:
     TQMimeSourceFactoryData* d;
 };
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
 
 #ifndef QT_H
 #include "ntqptrlist.h" // down here for GCC 2.7.* compatibility
@@ -158,7 +158,7 @@ public:
 };
 
 #endif
-#if defined(Q_WS_MAC)
+#if defined(TQ_WS_MAC)
 
 #ifndef QT_H
 #include "ntqptrlist.h" // down here for GCC 2.7.* compatibility
@@ -193,7 +193,7 @@ public:
     virtual TQValueList<TQByteArray> convertFromMime(TQByteArray data, const char* mime, int flav)=0;
 };
 
-#endif // Q_WS_MAC
+#endif // TQ_WS_MAC
 
 #endif // TQT_NO_MIME
 

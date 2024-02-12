@@ -48,7 +48,7 @@
 #include <stdio.h>
 #include <ntqtextcodec.h>
 
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 #define INDEX_CHECK( text ) if( i+1 >= argc ) { TQMessageBox::information( 0, "TQt Assistant", text ); return 1; }
 #else
 #define INDEX_CHECK( text ) if( i+1 >= argc ) { fprintf( stderr, text "\n" ); return 1; }
@@ -148,7 +148,7 @@ int main( int argc, char ** argv )
 	arg = arg.lower();
 	if ( arg == "-addcontentfile"
 	    || arg == "-removecontentfile"
-#ifndef Q_WS_WIN
+#ifndef TQ_WS_WIN
 	    || arg == "-help"
 #endif
 	    )
@@ -267,7 +267,7 @@ int main( int argc, char ** argv )
 				  " -resourceDir               assistant will load translations from\n"
                   "                            this directory.\n"
 				  " -help                      shows this help.");
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 		TQMessageBox::information( 0, "TQt Assistant", "<pre>" + helpText + "</pre>" );
 #else
 		printf( "%s\n", helpText.latin1() );

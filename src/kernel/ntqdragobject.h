@@ -254,7 +254,7 @@ private:
     TQDragObject * object;
     bool updateMode( ButtonState newstate );
     void updateCursor();
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     void createCursors();
 #endif
 

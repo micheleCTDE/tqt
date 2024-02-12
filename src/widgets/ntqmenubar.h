@@ -86,7 +86,7 @@ public:
 
     void activateItemAt( int index );
 
-#if defined(Q_WS_MAC) && !defined(TQMAC_QMENUBAR_NO_NATIVE)
+#if defined(TQ_WS_MAC) && !defined(TQMAC_QMENUBAR_NO_NATIVE)
     static void initialize();
     static void cleanup();
 #endif
@@ -160,7 +160,7 @@ private:
 
     friend class TQPopupMenu;
 
-#if defined(Q_WS_MAC) && !defined(TQMAC_QMENUBAR_NO_NATIVE)
+#if defined(TQ_WS_MAC) && !defined(TQMAC_QMENUBAR_NO_NATIVE)
     friend class TQWidget;
     friend class TQApplication;
     friend void qt_mac_set_modal_state(bool, TQMenuBar *);

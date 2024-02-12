@@ -588,7 +588,7 @@ TQString Project::makeRelative( const TQString &f )
 	return f;
     TQString p = TQFileInfo( filename ).dirPath( TRUE );    
     TQString f2 = f;
-#if defined(Q_WS_WIN32)
+#if defined(TQ_WS_WIN32)
     if ( p.endsWith("/") )
         p = p.left( p.length() - 1 );
     if ( f2.left( p.length() ).lower() == p.lower() )

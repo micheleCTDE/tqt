@@ -475,7 +475,7 @@ bool TQTipManager::eventFilter( TQObject *obj, TQEvent *e )
 void TQTipManager::showTip()
 {
     if ( !widget || !globally_enabled
-#ifndef Q_WS_X11
+#ifndef TQ_WS_X11
 	 || !widget->isActiveWindow()
 #endif
 	)
@@ -505,7 +505,7 @@ void TQTipManager::showTip()
 	scr = TQApplication::desktop()->screenNumber( widget );
 
     if ( label
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
 	 && label->x11Screen() == widget->x11Screen()
 #endif
 	 ) {
@@ -533,11 +533,11 @@ void TQTipManager::showTip()
     if (!widget)
 	return;
 
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
     label->x11SetWindowTransient( widget->topLevelWidget());
 #endif
 
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
     TQRect screen = TQApplication::desktop()->availableGeometry( scr );
 #else
     TQRect screen = TQApplication::desktop()->screenGeometry( scr );
@@ -545,7 +545,7 @@ void TQTipManager::showTip()
     TQPoint p;
     if ( t->geometry == TQRect( -1, -1, -1, -1 ) ) {
 	p = widget->mapToGlobal( pos ) +
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 	    TQPoint( 2, 24 );
 #else
 	    TQPoint( 2, 16 );

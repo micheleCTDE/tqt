@@ -109,7 +109,7 @@ TQAlphaWidget::TQAlphaWidget( TQWidget* w, WFlags f )
     : TQWidget( TQApplication::desktop()->screen(TQApplication::desktop()->screenNumber(w)),
                "qt internal alpha effect widget", f )
 {
-#if 1 //ndef Q_WS_WIN
+#if 1 //ndef TQ_WS_WIN
     setEnabled( FALSE );
 #endif
 
@@ -255,7 +255,7 @@ void TQAlphaWidget::render()
 
 	if ( widget ) {
 	    if ( !showWidget ) {
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
                 setEnabled(TRUE);
                 setFocus();
 #endif
@@ -381,7 +381,7 @@ TQRollEffect::TQRollEffect( TQWidget* w, WFlags f, DirFlags orient )
     : TQWidget( TQApplication::desktop()->screen(TQApplication::desktop()->screenNumber(w)),
                "qt internal roll effect widget", f ), orientation(orient)
 {
-#if 1 //ndef Q_WS_WIN
+#if 1 //ndef TQ_WS_WIN
     setEnabled( FALSE );
 #endif
     widget = (TQAccessWidget*) w;
@@ -584,7 +584,7 @@ void TQRollEffect::scroll()
 	tqApp->removeEventFilter( this );
 	if ( widget ) {
 	    if ( !showWidget ) {
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
                 setEnabled(TRUE);
                 setFocus();
 #endif
@@ -635,7 +635,7 @@ void qScrollEffect( TQWidget* w, TQEffects::DirFlags orient, int time )
 
     tqApp->sendPostedEvents( w, TQEvent::Move );
     tqApp->sendPostedEvents( w, TQEvent::Resize );
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
     uint flags = TQt::WStyle_Customize | TQt::WNoAutoErase | TQt::WStyle_StaysOnTop
 	| (w->isPopup() ? TQt::WType_Popup : (TQt::WX11BypassWM | TQt::WStyle_Tool));
 #else
@@ -660,7 +660,7 @@ void qFadeEffect( TQWidget* w, int time )
     tqApp->sendPostedEvents( w, TQEvent::Move );
     tqApp->sendPostedEvents( w, TQEvent::Resize );
 
-#ifdef Q_WS_X11
+#ifdef TQ_WS_X11
     uint flags = TQt::WStyle_Customize | TQt::WNoAutoErase | TQt::WStyle_StaysOnTop
 	| (w->isPopup() ? TQt::WType_Popup : (TQt::WX11BypassWM | TQt::WStyle_Tool));
 #else

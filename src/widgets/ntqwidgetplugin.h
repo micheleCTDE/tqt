@@ -48,7 +48,7 @@
 #endif // QT_H
 #ifndef TQT_NO_WIDGETPLUGIN
 
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 #ifdef QT_PLUGIN
 #define QT_WIDGET_PLUGIN_EXPORT __declspec(dllexport)
 #else

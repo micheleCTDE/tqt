@@ -1097,7 +1097,7 @@ char TQDir::separator()
 {
 #if defined(Q_OS_UNIX)
     return '/';
-#elif defined (Q_FS_FAT) || defined(Q_WS_WIN)
+#elif defined (Q_FS_FAT) || defined(TQ_WS_WIN)
     return '\\';
 #elif defined (Q_OS_MAC)
     return ':';

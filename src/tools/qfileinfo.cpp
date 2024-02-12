@@ -497,7 +497,7 @@ TQDir TQFileInfo::dir( bool absPath ) const
 
 bool TQFileInfo::isReadable() const
 {
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
     return qt_file_access( fn, R_OK ) && permission( ReadUser );
 #else
     return qt_file_access( fn, R_OK );
@@ -512,7 +512,7 @@ bool TQFileInfo::isReadable() const
 
 bool TQFileInfo::isWritable() const
 {
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
     return qt_file_access( fn, W_OK ) && permission( WriteUser );
 #else
     return qt_file_access( fn, W_OK );
@@ -527,7 +527,7 @@ bool TQFileInfo::isWritable() const
 
 bool TQFileInfo::isExecutable() const
 {
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 #if defined(_MSC_VER) && _MSC_VER >= 1400
     return permission( ExeUser );
 #else
@@ -538,7 +538,7 @@ bool TQFileInfo::isExecutable() const
 #endif
 }
 
-#ifndef Q_WS_WIN
+#ifndef TQ_WS_WIN
 bool TQFileInfo::isHidden() const
 {
     return fileName()[ 0 ] == TQChar( '.' );

@@ -61,7 +61,7 @@
 #include "qpocketpcstyle_wce.h"
 #endif
 
-#if !defined( TQT_NO_STYLE_MAC ) && defined( Q_WS_MAC )
+#if !defined( TQT_NO_STYLE_MAC ) && defined( TQ_WS_MAC )
 TQString p2qstring(const unsigned char *c); //qglobal.cpp
 #include "qt_mac.h"
 #include "qmacstyle_mac.h"
@@ -172,7 +172,7 @@ TQStyle *TQStyleFactory::create( const TQString& key )
     if ( style == "pocketpc" )
 	ret = new TQPocketPCStyle;
 #endif
-#if !defined( TQT_NO_STYLE_MAC ) && defined( Q_WS_MAC )
+#if !defined( TQT_NO_STYLE_MAC ) && defined( TQ_WS_MAC )
     if( style.left(9) == "macintosh" )
 	ret = new TQMacStyle;
 #endif
@@ -247,7 +247,7 @@ TQStringList TQStyleFactory::keys()
     if ( !list.contains( "Aqua" ) )
 	list << "Aqua";
 #endif
-#if !defined( TQT_NO_STYLE_MAC ) && defined( Q_WS_MAC )
+#if !defined( TQT_NO_STYLE_MAC ) && defined( TQ_WS_MAC )
     TQString mstyle = "Macintosh";
     Collection c = NewCollection();
     if (c) {

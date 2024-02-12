@@ -231,7 +231,7 @@ TrWindow::TrWindow()
     : TQMainWindow( 0, "translation window", WType_TopLevel | WDestructiveClose )
 {
 
-#ifndef Q_WS_MACX
+#ifndef TQ_WS_MACX
     setIcon( TQPixmap::fromMimeSource( "appicon.png" ) );
 #endif
 

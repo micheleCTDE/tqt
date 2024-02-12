@@ -625,7 +625,7 @@ void TQFile::setEncodingFunction( EncoderFn f )
 static
 TQString locale_decoder( const TQCString &localFileName )
 {
-#ifndef Q_WS_MAC
+#ifndef TQ_WS_MAC
     return TQString::fromLocal8Bit(localFileName);
 #else
     extern TQString qt_mac_precomposeFileName(const TQString &); // qglobal.cpp

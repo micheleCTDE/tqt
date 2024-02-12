@@ -95,7 +95,7 @@
 static TQFontDatabase *fontDataBase = 0;
 TQString assistantPath();
 
-#ifdef Q_WS_MAC
+#ifdef TQ_WS_MAC
 #include <ntqwindowsstyle.h>
 static void setupStyle(TQWidget *w)
 {
@@ -443,7 +443,7 @@ void PropertyItem::placeEditor( TQWidget *w )
     TQRect r = listview->itemRect( this );
     if ( !r.size().isValid() ) {
 	listview->ensureItemVisible( this );
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
 	listview->repaintContents( FALSE );
 #endif
 	r = listview->itemRect( this );

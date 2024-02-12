@@ -40,7 +40,7 @@
 
 #include "ntqgl.h"
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
 
 #include "ntqmap.h"
 #include "ntqpixmap.h"

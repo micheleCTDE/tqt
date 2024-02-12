@@ -165,11 +165,11 @@ public:
     bool isCopyOf( const TQFont & ) const;
 
 
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
     HFONT handle() const;
-#else // !Q_WS_WIN
+#else // !TQ_WS_WIN
     TQt::HANDLE handle() const;
-#endif // Q_WS_WIN
+#endif // TQ_WS_WIN
 
 
     // needed for X11
@@ -191,11 +191,11 @@ public:
 #endif //TQT_NO_STRINGLIST
     static void initialize();
     static void cleanup();
-#ifndef Q_WS_QWS
+#ifndef TQ_WS_QWS
     static void cacheStatistics();
 #endif
 
-#if defined(Q_WS_QWS)
+#if defined(TQ_WS_QWS)
     void qwsRenderToDisk(bool all=TRUE);
 #endif
 
@@ -320,9 +320,9 @@ private:
 
     void detach();
 
-#if defined(Q_WS_MAC)
+#if defined(TQ_WS_MAC)
     void macSetFont(TQPaintDevice *);
-#elif defined(Q_WS_X11)
+#elif defined(TQ_WS_X11)
     void x11SetScreen( int screen = -1 );
     int x11Screen() const;
 #endif
@@ -337,7 +337,7 @@ private:
     friend class TQTextLayout;
     friend class TQTextItem;
     friend class TQGLContext;
-#if defined(Q_WS_X11) && !defined(TQT_NO_XFTFREETYPE)
+#if defined(TQ_WS_X11) && !defined(TQT_NO_XFTFREETYPE)
     friend TQt::HANDLE qt_xft_handle(const TQFont &font);
 #endif
 #ifndef TQT_NO_DATASTREAM

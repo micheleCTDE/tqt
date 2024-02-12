@@ -515,7 +515,7 @@ bool TQFtpDTP::parseDir( const TQString &buffer, const TQString &userName, TQUrl
 
 void TQFtpDTP::socketConnected()
 {
-#if !defined (Q_WS_QWS)
+#if !defined (TQ_WS_QWS)
     // Use a large send buffer to reduce the number
     // of writeBlocks when download and uploading files.
     // The actual size used here (128k) is default on most

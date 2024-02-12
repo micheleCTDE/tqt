@@ -165,7 +165,7 @@
   Global colors
  *****************************************************************************/
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
 #define COLOR0_PIX 0x00ffffff
 #define COLOR1_PIX 0
 #else
@@ -255,7 +255,7 @@ void TQColor::initGlobalColors()
 {
     globals_init = TRUE;
 
-    #ifdef Q_WS_X11
+    #ifdef TQ_WS_X11
     // HACK: we need a way to recognize color0 and color1 uniquely, so
     // that we can use color0 and color1 with fixed pixel values on
     // all screens
@@ -264,7 +264,7 @@ void TQColor::initGlobalColors()
     #else
     stdcol[ 0].d.argb = tqRgb(255,255,255);
     stdcol[ 1].d.argb = 0;
-    #endif // Q_WS_X11
+    #endif // TQ_WS_X11
     stdcol[ 0].setPixel( COLOR0_PIX );
     stdcol[ 1].setPixel( COLOR1_PIX );
 
@@ -901,7 +901,7 @@ uint TQColor::pixel() const
     if ( isDirty() )
 	return ((TQColor*)this)->alloc();
     else if ( colormodel == d8 )
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
 	// since d.d8.pix is uchar we have to use the PALETTEINDEX
 	// macro to get the respective palette entry index.
 	return (0x01000000 | (int)(short)(d.d8.pix));

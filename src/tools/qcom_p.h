@@ -311,7 +311,7 @@ public:		   \
 	return iface;
 #endif // Q_CREATE_INSTANCE
 
-#    ifdef Q_WS_WIN
+#    ifdef TQ_WS_WIN
 #	ifdef Q_CC_BOR
 #	    define Q_EXPORT_COMPONENT() \
 	        Q_UCM_VERIFICATION_DATA \

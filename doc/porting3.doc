@@ -176,7 +176,7 @@ have been changed:
 
 \list
 \i \c _OS_*_ becomes \c Q_OS_*
-\i \c _WS_*_ becomes \c Q_WS_*
+\i \c _WS_*_ becomes \c TQ_WS_*
 \i \c _CC_*_ becomes \c Q_CC_*
 \endlist
 

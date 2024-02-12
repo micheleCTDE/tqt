@@ -290,7 +290,7 @@ void TQtFileIconDrag::append( const TQIconDragItem &item, const TQRect &pr,
 {
     TQIconDrag::append( item, pr, tr );
     TQString ourUrl = url;    
-#ifdef Q_WS_WIN
+#ifdef TQ_WS_WIN
     if (ourUrl.length() > 2 && ourUrl[1] != ':') {
 	TQDir dir(ourUrl);
 	ourUrl = dir.absPath();

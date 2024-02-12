@@ -56,7 +56,7 @@ Notes\endlink. For information on distributing TQt applications, see
 \target x11
 \section1 Qt/X11
 
-When compiling for this platform, the macro \c{Q_WS_X11} is defined.
+When compiling for this platform, the macro \c{TQ_WS_X11} is defined.
 
 \e{Not documented here. Please contact Trolltech Technical Support
 if you have queries.}
@@ -70,7 +70,7 @@ XRender support only is not enough.
 \target win
 \section1 Qt/Windows
 
-When compiling for this platform, the macro \c{Q_WS_WIN} is defined.
+When compiling for this platform, the macro \c{TQ_WS_WIN} is defined.
 
 \e{Not documented here. Please contact Trolltech Technical Support
 if you have queries.}
@@ -97,7 +97,7 @@ If you have further problems, please see the MSDN document,
 \target macosx
 \section1 Qt/Mac OS X
 
-When compiling for this platform, the macro \c{Q_WS_MACX} is defined.
+When compiling for this platform, the macro \c{TQ_WS_MACX} is defined.
 
 \list
  \i \link mac-differences.html Qt/Mac issues\endlink
@@ -106,7 +106,7 @@ When compiling for this platform, the macro \c{Q_WS_MACX} is defined.
 \target qws
 \section1 Qt/Embedded
 
-When compiling for this platform, the macro \c{Q_WS_QWS} is defined
+When compiling for this platform, the macro \c{TQ_WS_QWS} is defined
 (the window system is literally the TQt Window System).
 
 \list

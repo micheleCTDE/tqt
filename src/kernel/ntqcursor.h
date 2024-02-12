@@ -88,15 +88,15 @@ public:
     const TQBitmap *mask()   const;
     TQPoint	  hotSpot() const;
 
-#if defined(Q_WS_WIN)
+#if defined(TQ_WS_WIN)
     HCURSOR	  handle()  const;
     TQCursor( HCURSOR );
-#elif defined(Q_WS_X11)
+#elif defined(TQ_WS_X11)
     HANDLE	  handle()  const;
     TQCursor( HANDLE );
-#elif defined(Q_WS_MAC)
+#elif defined(TQ_WS_MAC)
     HANDLE handle() const;
-#elif defined(Q_WS_QWS)
+#elif defined(TQ_WS_QWS)
     HANDLE	  handle()  const;
 #endif
 
@@ -107,7 +107,7 @@ public:
     static void	  initialize();
     static void	  cleanup();
 
-#if defined(Q_WS_X11)
+#if defined(TQ_WS_X11)
     static int 	  x11Screen();
 #endif
 private:
@@ -116,7 +116,7 @@ private:
     void	  update() const;
     TQCursorData	 *data;
     TQCursor	 *find_cur(int);
-#if defined(Q_WS_MAC)
+#if defined(TQ_WS_MAC)
     friend void qt_mac_set_cursor(const TQCursor *c, const Point *p);
 #endif
 };
