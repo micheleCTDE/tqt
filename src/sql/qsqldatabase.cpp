@@ -87,7 +87,7 @@
 #include "ntqdict.h"
 #include <stdlib.h>
 
-QT_STATIC_CONST_IMPL char * const TQSqlDatabase::defaultConnection = "qt_sql_default_connection";
+const char * const TQSqlDatabase::defaultConnection = "qt_sql_default_connection";
 
 TQPtrDict<TQSqlDriverExtension> *qt_driver_extension_dict = 0;
 TQPtrDict<TQSqlOpenExtension> *qt_open_extension_dict = 0;

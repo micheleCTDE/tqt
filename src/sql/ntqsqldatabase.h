@@ -129,7 +129,7 @@ public:
     TQSqlDriver*		driver() const;
     
     // MOC_SKIP_BEGIN
-    QT_STATIC_CONST char * const defaultConnection;
+    static const char * const defaultConnection;
     // MOC_SKIP_END
 
     static TQSqlDatabase* addDatabase( const TQString& type, const TQString& connectionName = defaultConnection );

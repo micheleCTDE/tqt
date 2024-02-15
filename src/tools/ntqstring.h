@@ -90,11 +90,11 @@ public:
     TQChar( uint rc );
     TQChar( int rc );
 
-    QT_STATIC_CONST TQChar null;            // 0000
-    QT_STATIC_CONST TQChar replacement;     // FFFD
-    QT_STATIC_CONST TQChar byteOrderMark;     // FEFF
-    QT_STATIC_CONST TQChar byteOrderSwapped;     // FFFE
-    QT_STATIC_CONST TQChar nbsp;            // 00A0
+    static const TQChar null;            // 0000
+    static const TQChar replacement;     // FFFD
+    static const TQChar byteOrderMark;     // FEFF
+    static const TQChar byteOrderSwapped;     // FFFE
+    static const TQChar nbsp;            // 00A0
 
     // Unicode information
 
@@ -423,7 +423,7 @@ public:
     TQString    &operator=( TQChar c );
     TQString    &operator=( char c );
 
-    QT_STATIC_CONST TQString null;
+    static const TQString null;
 
     bool        isNull()        const;
     bool        isEmpty()       const;
