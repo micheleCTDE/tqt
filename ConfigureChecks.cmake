@@ -302,11 +302,14 @@ endif()
 ##### set build for modules
 
 if( BUILD_TMOC )
-    set( TMOC_EXECUTABLE $<TARGET_FILE:tmoc> CACHE FILEPATH "" )
-    set( MOC_EXECUTABLE $<TARGET_FILE:tmoc> CACHE FILEPATH "" )
+    set( TMOC_EXECUTABLE $<TARGET_FILE:tmoc> CACHE INTERNAL "" )
+    set( MOC_EXECUTABLE $<TARGET_FILE:tmoc> CACHE INTERNAL "" )
+else()
+    find_program( TMOC_EXECUTABLE NAMES tmoc tqmoc REQUIRED )
 endif()
+
 if( BUILD_TOOLS )
-    set( UIC_EXECUTABLE $<TARGET_FILE:tquic> CACHE FILEPATH "" )
+    set( UIC_EXECUTABLE $<TARGET_FILE:tquic> CACHE INTERNAL "" )
 endif()
 
 if( WITH_MODULE_STYLES )

@@ -34,7 +34,7 @@ if( BUILD_LIB )
 
 # subdirectories
 
-set( tqtlib_embed "" )
+unset( tqtlib_embed )
 
 add_subdirectory( tools  )
 add_subdirectory( kernel )

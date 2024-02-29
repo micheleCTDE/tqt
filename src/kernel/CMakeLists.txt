@@ -143,6 +143,10 @@ if( WITH_XFT )
     list( APPEND _SRC_ ../3rdparty/opentype/ftxopentype.c )
 endif()
 
+set( _EXTRA_HEADERS_
+    ntqdesktopwidget.h
+    ntqsessionmanager.h
+)
 
 tde_add_library( ${target} STATIC_PIC
 
@@ -171,7 +175,8 @@ tde_add_library( ${target} STATIC_PIC
     tqt-includes
 )
 
-tqt_automoc( ${target}-static )
+tqt_automoc( ${target}-static
+    INCLUDES ${_EXTRA_HEADERS_} AUTO )
 
 list( APPEND tqtlib_embed ${target}-static )
 set( tqtlib_embed ${tqtlib_embed} PARENT_SCOPE )
