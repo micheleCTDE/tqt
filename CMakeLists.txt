@@ -123,18 +123,19 @@ option( WITH_MODULE_SQL         "Build the SQL module"          ${WITH_MODULE_AL
 
 ##### user requested styles:
 
-## Motif style is mandatory for CDE, MotifPlus and SGI builds
-## Windows style is mandatory for Platinum and Interlace (experimental, OFF by default) builds
-
-option( WITH_STYLE_ALL       "Build tqt3 styles"      ${WITH_MODULE_STYLES} )
-option( WITH_STYLE_MOTIF     "Build Motif style"      ${WITH_STYLE_ALL} )
-option( WITH_STYLE_CDE       "Build CDE style"        ${WITH_STYLE_ALL} )
-option( WITH_STYLE_MOTIFPLUS "Build Motif plus style" ${WITH_STYLE_ALL} )
-option( WITH_STYLE_SGI       "Build SGI style"        ${WITH_STYLE_ALL} )
-option( WITH_STYLE_WINDOWS   "Build Windows style"    ${WITH_STYLE_ALL} )
-option( WITH_STYLE_PLATINIUM "Build platinium style"  ${WITH_STYLE_ALL} )
+option( WITH_STYLE_ALL       "Build all style"        ${WITH_MODULE_STYLES} )
+option( WITH_STYLE_MOTIF     "Build Motif style"      ${WITH_STYLES_ALL} )
+option( WITH_STYLE_WINDOWS   "Build Windows style"    ${WITH_STYLES_ALL} )
+## Depend upon WITH_MOTIF_STYLE
+option( WITH_STYLE_CDE       "Build CDE style"        ${WITH_STYLES_ALL} )
+option( WITH_STYLE_MOTIFPLUS "Build Motif plus style" ${WITH_STYLES_ALL} )
+option( WITH_STYLE_SGI       "Build SGI style"        ${WITH_STYLES_ALL} )
+## Depend upon WITH_WINDOWS_STYLE
+option( WITH_STYLE_COMPACT   "Build compact style"    ${WITH_STYLES_ALL} )
+option( WITH_STYLE_PLATINUM  "Build platinium style"  ${WITH_STYLES_ALL} )
 option( WITH_STYLE_INTERLACE "Build interlace style"  OFF )
 
+## NOTE: Interlace is OFF by default due to it being experimental
 
 ##### user requested sql modules
 

@@ -13,52 +13,43 @@ link_directories()
 ##### styles (static)
 
 set( target styles )
-set( _SRC_ qcdestyle.cpp
-           qcommonstyle.cpp
-           qcompactstyle.cpp
-           qinterlacestyle.cpp
-           qmotifplusstyle.cpp
-           qmotifstyle.cpp
-           qplatinumstyle.cpp
-           qsgistyle.cpp
-           qstylefactory.cpp
+set( _SRC_ qcommonstyle.cpp
            qstyleplugin.cpp
-           qwindowsstyle.cpp
+           qstylefactory.cpp
 )
 
-set( _disabled_styles "" )
-list( APPEND _disabled_styles
+set( _STYLE_MOTIF_SRC_     qmotifstyle.cpp     )
+set( _STYLE_WINDOWS_SRC_   qwindowsstyle.cpp   )
+set( _STYLE_CDE_SRC_       qcdestyle.cpp       )
+set( _STYLE_MOTIFPLUS_SRC_ qmotifplusstyle.cpp )
+set( _STYLE_SGI_SRC_       qsgistyle.cpp       )
+set( _STYLE_COMPACT_SRC_   qcompactstyle.cpp   )
+set( _STYLE_INTERLACE_SRC_ qinterlacestyle.cpp )
+set( _STYLE_PLATINUM_SRC_  qplatinumstyle.cpp  )
+
+# check style dependencies
+tqt_requires( WITH_STYLE_CDE       WITH_STYLE_MOTIF   )
+tqt_requires( WITH_STYLE_MOTIFPLUS WITH_STYLE_MOTIF   )
+tqt_requires( WITH_STYLE_SGI       WITH_STYLE_MOTIF   )
+tqt_requires( WITH_STYLE_INTERLACE WITH_STYLE_WINDOWS )
+tqt_requires( WITH_STYLE_PLATINUM  WITH_STYLE_WINDOWS )
+tqt_requires( WITH_STYLE_COMPACT   WITH_STYLE_WINDOWS )
+
+# styles unsupported on X11
+set ( _disabled_styles
     TQT_NO_STYLE_WINDOWSXP
     TQT_NO_STYLE_AQUA
     TQT_NO_STYLE_POCKETPC
     TQT_NO_STYLE_MAC
 )
 
-if( WITH_STYLE_WINDOWS )
-    if( NOT WITH_STYLE_INTERLACE )
-        list( APPEND _disabled_styles TQT_NO_STYLE_INTERLACE )
-    endif()
-    if( NOT WITH_STYLE_PLATINIUM )
-        list( APPEND _disabled_styles  TQT_NO_STYLE_PLATINUM )
-    endif()
- else()
-    tde_message_fatal( "Windows style is required for this build" )
-endif( WITH_STYLE_WINDOWS )
-
-if( WITH_STYLE_MOTIF )
-    if( NOT WITH_STYLE_SGI )
-        list( APPEND _disabled_styles TQT_NO_STYLE_SGI )
-    endif()
-    if( NOT WITH_STYLE_MOTIFPLUS)
-        list( APPEND _disabled_styles TQT_NO_STYLE_MOTIFPLUS )
-    endif()
-    if( NOT WITH_STYLE_CDE )
-        list( APPEND _disabled_styles TQT_NO_STYLE_CDE )
-    endif()
- else()
-    tde_message_fatal( "Motif style is required for this build" )
-endif( WITH_STYLE_MOTIF )
-
+foreach( _style MOTIF WINDOWS CDE MOTIFPLUS SGI COMPACT INTERLACE PLATINUM )
+    if( WITH_STYLE_${_style} )
+        list( APPEND _SRC_ "${_STYLE_${_style}_SRC_}" )
+     else( )
+        list( APPEND _disabled_styles "TQT_NO_STYLE_${_style}" )
+    endif( )
+endforeach( )
 
 tde_add_library( ${target} STATIC_PIC
 

@@ -6,6 +6,21 @@
 
 include( TDEMacros )
 
+#################################################
+#####
+##### tqt_requires
+#####
+##### Asserts that if opt1 is set opt2 is set also
+#####
+##### Syntax:
+#####   tqt_requires( opt1 opt2 )
+
+macro( tqt_requires _opt1 _opt2 )
+  if( ${_opt1} AND NOT ${_opt2} )
+    tde_message_fatal( "${_opt1}=ON requires ${_opt2}=ON to build" )
+  endif( )
+endmacro( tqt_requires )
+
 
 #################################################
 #####
@@ -113,6 +128,7 @@ endmacro( tqt_install_includes )
 #####
 ##### Syntax:
 #####   tqt_header_for_source ( header_list source [source ...] )
+
 macro( tqt_header_for_source _include_out )
   foreach( _src ${ARGN} )
     # As for now tqt has an "nt" prefix before filenames, so in order to handle all the casses
