@@ -376,7 +376,8 @@ MainWindow::MainWindow()
     rtlExtensions->setChecked( settings.readBoolEntry( "/qt/useRtlExtensions", FALSE ) );
 
 #if defined(TQ_WS_X11)
-    inputStyle->setCurrentText( settings.readEntry( "/qt/XIMInputStyle", trUtf8( "On The Spot" ) ) );
+    inputStyle->setCurrentText( trUtf8(
+            settings.readEntry( "/qt/XIMInputStyle", TQString::fromLatin1( "On The Spot" ) ) ) );
 #else
     inputStyle->hide();
     inputStyleLabel->hide();
@@ -517,7 +518,7 @@ void MainWindow::fileSave()
 	    str = "Off The Spot";
 	else if ( style == trUtf8( "Root" ) )
 	    str = "Root";
-        settings.writeEntry( "/qt/XIMInputStyle", inputStyle->currentText() );
+	settings.writeEntry( "/qt/XIMInputStyle", str );
 
 #if !defined(TQT_NO_IM_EXTENSIONS)
 	TQString imSwitcher = settings.readEntry("/qt/DefaultInputMethodSwitcher", "imsw-multi");
