@@ -91,7 +91,7 @@ option( WITH_TQTGIF              "Enable TQT gif support"             ${WITH_ALL
 
 ##### user requested build
 
-set( TQT_CONFIG "full-config" CACHE STRING "Enable tqt fonctionalities" ) #choices: minimal-config|small-config|medium-config|large-config|full-config
+set( TQT_CONFIG "full-config" CACHE STRING "Enable tqt functionalities" ) #choices: minimal-config|small-config|medium-config|large-config|full-config
 
 option( BUILD_ALL           "Build all"                        ON )
 option( BUILD_LIB           "Build the tqt library itself"     ${BUILD_ALL} )
