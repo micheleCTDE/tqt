@@ -35,9 +35,6 @@
 ** herein.
 **
 **********************************************************************/
-#ifdef HAVE_CONFIG_H
-#include "config.h"
-#endif
 
 #include "makefile.h"
 #include "option.h"

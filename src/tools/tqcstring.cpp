@@ -39,10 +39,6 @@
 **
 **********************************************************************/
 
-#ifdef HAVE_CONFIG_H
-#include "config.h"
-#endif
-
 #include "tqstring.h"
 #include "tqregexp.h"
 #include "tqdatastream.h"
