@@ -242,7 +242,7 @@ tde_create_translated_desktop(
 )
 
 install(
-  FILES images/appicon.png
+  FILES images/designer_appicon.png
   DESTINATION ${QT_INSTALL_SHARE}/pixmaps
   RENAME tqdesigner.png
 )
