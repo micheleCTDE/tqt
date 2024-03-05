@@ -83,10 +83,6 @@ option( WITH_XSYNC               "Enable Xsync support"               ${WITH_ALL
 option( WITH_XKB                 "Enable X KeyBoard support"          ${WITH_ALL_OPTIONS}  )
 option( WITH_SM                  "Enable Session management support"  ${WITH_ALL_OPTIONS}  )
 option( WITH_XCURSOR             "Enable XCursor support"             ${WITH_ALL_OPTIONS}  )
-option( WITH_LIBMNG              "Enable libmng support"              ${WITH_ALL_OPTIONS}  )
-option( WITH_JPEG                "Enable jpeg support"                ${WITH_ALL_OPTIONS}  )
-option( WITH_PNG                 "Enable libpng support"              ${WITH_ALL_OPTIONS}  )
-option( WITH_TQTGIF              "Enable TQT gif support"             ${WITH_ALL_OPTIONS}  )
 
 
 ##### user requested build
@@ -119,6 +115,22 @@ option( WITH_MODULE_XML         "Build the xml module"          ${WITH_MODULE_AL
 option( WITH_MODULE_OPENGL      "Build the OpenGL module"       ${WITH_MODULE_ALL} )
 option( WITH_MODULE_STYLES      "Build the styles module"       ${WITH_MODULE_ALL} )
 option( WITH_MODULE_SQL         "Build the SQL module"          ${WITH_MODULE_ALL} )
+
+
+##### user requested image formats
+
+option( BUILD_IMGFMT_PLUGIN_ALL  "Build all sql plugins"       OFF )
+option( BUILD_IMGFMT_PLUGIN_MNG  "Build support for mng as a plugin"  ${BUILD_IMGFMT_PLUGIN_ALL} )
+option( BUILD_IMGFMT_PLUGIN_JPEG "Build support for jpeg as a plugin" ${BUILD_IMGFMT_PLUGIN_ALL} )
+option( BUILD_IMGFMT_PLUGIN_PNG  "Build support for png as a plugin"  ${BUILD_IMGFMT_PLUGIN_ALL} )
+# NOTE: gif has no support of being built as a plugin due to it has no external dependencies and is
+#       optional only due to historical legal reasons
+
+option( WITH_IMGFMT_ALL  "Enable support for all image formats" ${WITH_ALL_OPTIONS} )
+option( WITH_IMGFMT_MNG  "Enable support for mng images"        ${WITH_IMGFMT_ALL} )
+option( WITH_IMGFMT_JPEG "Enable support for jpeg images"       ${WITH_IMGFMT_ALL} )
+option( WITH_IMGFMT_PNG  "Enable support for png images"        ${WITH_IMGFMT_ALL} )
+option( WITH_IMGFMT_GIF  "Enable support for gif images"        ON )
 
 
 ##### user requested styles

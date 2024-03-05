@@ -18,14 +18,6 @@ if( WITH_GCC_VISIBILITY )
 endif( WITH_GCC_VISIBILITY )
 
 
-##### TQT gif support
-
-if( WITH_TQTGIF )
-    set( BUILTIN_GIF_READER QT_BUILTIN_GIF_READER )
-    set( QT_BUILTIN_GIF_READER 1 )
-endif( WITH_TQTGIF )
-
-
 ##### check for fontconfig
 
 pkg_search_module( LIBFONTCONFIG fontconfig )
@@ -37,41 +29,36 @@ endif( NOT LIBFONTCONFIG_FOUND )
 
 ##### check for libpng
 
-if( WITH_PNG )
+if( (WITH_IMGFMT_PNG AND BUILD_LIB) OR BUILD_IMGFMT_PLUGIN_PNG )
     find_package( PNG )
     if( NOT PNG_FOUND )
         tde_message_fatal( "libpng support has been requested but was not found on your system" )
     endif()
- else()
-    set( NO_IMAGEIO_PNG TQT_NO_IMAGEIO_PNG )
-endif( WITH_PNG )
+endif()
 
 
 ##### check for jpeg
 
-if( WITH_JPEG )
+if( (WITH_IMGFMT_JPEG AND BUILD_LIB) OR BUILD_IMGFMT_PLUGIN_JPEG )
     find_package( JPEG )
     if( NOT JPEG_FOUND )
         tde_message_fatal( "jpeg support has been requested but was not found on your system" )
     endif()
- else()
-    set( NO_IMAGEIO_JPEG TQT_NO_IMAGEIO_JPEG )
-endif( WITH_JPEG )
+endif()
 
 
 ##### check for libmng
 
-if( WITH_LIBMNG )
-    if( NOT WITH_JPEG )
-          tde_message_fatal( "libmng support requires jpeg support too" )
+if( (WITH_IMGFMT_MNG AND BUILD_LIB) OR BUILD_IMGFMT_PLUGIN_MNG )
+    pkg_search_module( MNG libmng )
+    if( NOT MNG_FOUND )
+        tde_message_fatal( "mng support has been requested but was not found on your system" )
     endif()
-    pkg_search_module( LIB_MNG libmng )
-    if( NOT LIB_MNG_FOUND )
-        tde_message_fatal( "Libmng support has been requested but was not found on your system" )
-     endif()
- else()
-    set( NO_IMAGEIO_MNG TQT_NO_IMAGEIO_MNG )
-endif( WITH_LIBMNG )
+    find_package( JPEG )
+    if( NOT JPEG_FOUND )
+        tde_message_fatal( "mng support has been requested but it also requires libjpeg" )
+    endif()
+endif()
 
 
 ##### check for X11
