@@ -123,16 +123,27 @@ option( WITH_MODULE_SQL         "Build the SQL module"          ${WITH_MODULE_AL
 
 ##### user requested styles:
 
-option( WITH_STYLE_ALL       "Build all style"        ${WITH_MODULE_STYLES} )
-option( WITH_STYLE_MOTIF     "Build Motif style"      ${WITH_STYLES_ALL} )
-option( WITH_STYLE_WINDOWS   "Build Windows style"    ${WITH_STYLES_ALL} )
+option( BUILD_STYLE_PLUGIN_ALL       "Build all styles as plugins"      OFF )
+option( BUILD_STYLE_PLUGIN_MOTIF     "Build Motif style as plugin"      ${BUILD_STYLE_PLUGIN_ALL} )
+option( BUILD_STYLE_PLUGIN_WINDOWS   "Build Windows style as plugin"    ${BUILD_STYLE_PLUGIN_ALL} )
+option( BUILD_STYLE_PLUGIN_CDE       "Build CDE style as plugin"        ${BUILD_STYLE_PLUGIN_ALL} )
+option( BUILD_STYLE_PLUGIN_MOTIFPLUS "Build Motif plus style as plugin" ${BUILD_STYLE_PLUGIN_ALL} )
+option( BUILD_STYLE_PLUGIN_SGI       "Build SGI style as plugin"        ${BUILD_STYLE_PLUGIN_ALL} )
+option( BUILD_STYLE_PLUGIN_COMPACT   "Build compact style as plugin"    ${BUILD_STYLE_PLUGIN_ALL} )
+option( BUILD_STYLE_PLUGIN_PLATINUM  "Build platinium style as plugin"  ${BUILD_STYLE_PLUGIN_ALL} )
+option( BUILD_STYLE_PLUGIN_INTERLACE "Build interlace style as plugin"  OFF )
+
+
+option( WITH_STYLE_ALL       "Build all style"        ${WITH_ALL_OPTIONS} )
+option( WITH_STYLE_MOTIF     "Build Motif style"      ${WITH_STYLE_ALL} )
+option( WITH_STYLE_WINDOWS   "Build Windows style"    ${WITH_STYLE_ALL} )
 ## Depend upon WITH_MOTIF_STYLE
-option( WITH_STYLE_CDE       "Build CDE style"        ${WITH_STYLES_ALL} )
-option( WITH_STYLE_MOTIFPLUS "Build Motif plus style" ${WITH_STYLES_ALL} )
-option( WITH_STYLE_SGI       "Build SGI style"        ${WITH_STYLES_ALL} )
+option( WITH_STYLE_CDE       "Build CDE style"        ${WITH_STYLE_ALL} )
+option( WITH_STYLE_MOTIFPLUS "Build Motif plus style" ${WITH_STYLE_ALL} )
+option( WITH_STYLE_SGI       "Build SGI style"        ${WITH_STYLE_ALL} )
 ## Depend upon WITH_WINDOWS_STYLE
-option( WITH_STYLE_COMPACT   "Build compact style"    ${WITH_STYLES_ALL} )
-option( WITH_STYLE_PLATINUM  "Build platinium style"  ${WITH_STYLES_ALL} )
+option( WITH_STYLE_COMPACT   "Build compact style"    ${WITH_STYLE_ALL} )
+option( WITH_STYLE_PLATINUM  "Build platinium style"  ${WITH_STYLE_ALL} )
 option( WITH_STYLE_INTERLACE "Build interlace style"  OFF )
 
 ## NOTE: Interlace is OFF by default due to it being experimental
