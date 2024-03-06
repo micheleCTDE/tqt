@@ -27,11 +27,6 @@ set( ${target}_SOURCES
     ../shared/uib.cpp
 )
 
-set( ${target}_INCLUDES
-    ../shared/domtool.h
-    ../shared/uib.h
-)
-
 if( WITH_MODULE_SQL )
   list( APPEND ${target}_SOURCES ../designer/database.cpp )
   list( APPEND ${target}_INCLUDES ../designer/database2.h )
@@ -44,11 +39,12 @@ tde_add_library( ${target} SHARED
   DESTINATION ${LIB_INSTALL_DIR}
 )
 
+# NOTE don't AUTO automoc due to it includes wrong header for database.cpp
+tqt_automoc(${target}-shared INCLUDES ${${target}_INCLUDES} )
+
 set_property(
   TARGET ${target}-shared
   APPEND PROPERTY COMPILE_DEFINITIONS
     QT_INTERNAL_XML
     RESOURCE
 )
-
-tqt_automoc( ${target}-shared INCLUDES ${${target}_INCLUDES} )

@@ -105,73 +105,6 @@ set( ${target}_SOURCES
     connectiondialog.ui
     variabledialog.ui
     configtoolboxdialog.ui
-
-    embed_image_collection.cpp
-)
-
-set( ${target}_INCLUDES
-    command.h
-    defs.h
-    formwindow.h
-    layout.h
-    mainwindow.h
-    metadatabase.h
-    pixmapchooser.h
-    propertyeditor.h
-    resource.h
-    sizehandle.h
-    orderindicator.h
-    widgetfactory.h
-    hierarchyview.h
-    listboxeditorimpl.h
-    newformimpl.h
-    workspace.h
-    listvieweditorimpl.h
-    customwidgeteditorimpl.h
-    paletteeditorimpl.h
-    styledbutton.h
-    iconvieweditorimpl.h
-    multilineeditorimpl.h
-    formsettingsimpl.h
-    asciivalidator.h
-    ../interfaces/widgetinterface.h
-    ../interfaces/actioninterface.h
-    ../interfaces/filterinterface.h
-    ../interfaces/designerinterface.h
-    designerapp.h
-    designerappiface.h
-    actioneditorimpl.h
-    actionlistview.h
-    actiondnd.h
-    project.h
-    projectsettingsimpl.h
-    sourceeditor.h
-    outputwindow.h
-    ../shared/widgetdatabase.h
-    ../shared/parser.h
-    previewframe.h
-    previewwidgetimpl.h
-    paletteeditoradvancedimpl.h
-    pixmapcollection.h
-    sourcefile.h
-    wizardeditorimpl.h
-    qcompletionedit.h
-    timestamp.h
-    formfile.h
-    widgetaction.h
-    propertyobject.h
-    startdialogimpl.h
-    syntaxhighlighter_html.h
-    connectionitems.h
-    editfunctionsimpl.h
-    variabledialogimpl.h
-    listviewdnd.h
-    listboxdnd.h
-    listdnd.h
-    listboxrename.h
-    connectiontable.h
-    popupmenueditor.h
-    menubareditor.h
 )
 
 if( WITH_MODULE_SQL )
@@ -179,9 +112,6 @@ if( WITH_MODULE_SQL )
     database.cpp dbconnectionimpl.cpp dbconnectionsimpl.cpp
     dbconnections.ui dbconnection.ui dbconnectioneditor.ui
   )
-  list( APPEND ${target}_INCLUDES
-    database.h dbconnectionimpl.h dbconnectionsimpl.h
-)
 endif()
 
 if( WITH_MODULE_TABLE )
@@ -189,8 +119,14 @@ if( WITH_MODULE_TABLE )
     tableeditorimpl.cpp
     tableeditor.ui
   )
-  list( APPEND ${target}_INCLUDES tableeditorimpl.h )
 endif()
+
+file(
+  GLOB ${target}_IMAGES
+  RELATIVE ${CMAKE_CURRENT_SOURCE_DIR}
+  ${CMAKE_CURRENT_SOURCE_DIR}/images/*.png
+)
+list( SORT ${target}_IMAGES )
 
 tde_add_library( ${target} SHARED
   SOURCES ${${target}_SOURCES}
@@ -209,29 +145,8 @@ set_property(
     QT_INTERNAL_TABLE
 )
 
-tqt_automoc( ${target}-shared INCLUDES ${${target}_INCLUDES} )
-
-
-##### embed images
-
-file(
-  GLOB ${target}_IMAGES
-  RELATIVE ${CMAKE_CURRENT_SOURCE_DIR}
-  ${CMAKE_CURRENT_SOURCE_DIR}/images/*.png
-)
-list( SORT ${target}_IMAGES )
-add_custom_command( OUTPUT embed_image_collection.cpp
-  COMMAND ${UIC_EXECUTABLE}
-    -embed ${target} ${${target}_IMAGES}
-    -o ${CMAKE_CURRENT_BINARY_DIR}/embed_image_collection.cpp
-  WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
-  DEPENDS tquic
-  COMMENT "Embed images for ${target}"
-)
-add_custom_target( ${target}-embed-images
-  COMMENT "Generate embed images for ${target}"
-  DEPENDS ${CURRENT_CMAKE_BINARY_DIR}/embed_image_collection.cpp
-)
+tqt_automoc( ${target}-shared )
+tqt_uic_embed( ${target}-shared PROJECT ${target} FILES ${${target}_IMAGES} )
 
 
 ##### other data

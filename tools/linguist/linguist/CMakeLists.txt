@@ -31,9 +31,14 @@ set( ${target}_SOURCES
 
     about.ui
     statistics.ui
-
-    embed_image_collection.cpp
 )
+
+file(
+  GLOB ${target}_IMAGES
+  RELATIVE ${CMAKE_CURRENT_SOURCE_DIR}
+  ${CMAKE_CURRENT_SOURCE_DIR}/images/*.png
+)
+list( SORT ${target}_IMAGES )
 
 tde_add_executable( ${target}
   SOURCES ${${target}_SOURCES}
@@ -49,28 +54,7 @@ set_property(
 )
 
 tqt_automoc( ${target} )
-
-
-##### embed images
-
-file(
-  GLOB ${target}_IMAGES
-  RELATIVE ${CMAKE_CURRENT_SOURCE_DIR}
-  ${CMAKE_CURRENT_SOURCE_DIR}/images/*.png
-)
-list( SORT ${target}_IMAGES )
-add_custom_command( OUTPUT embed_image_collection.cpp
-  COMMAND ${UIC_EXECUTABLE}
-    -embed ${target} ${${target}_IMAGES}
-    -o ${CMAKE_CURRENT_BINARY_DIR}/embed_image_collection.cpp
-  WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
-  DEPENDS tquic
-  COMMENT "Embed images for ${target}"
-)
-add_custom_target( ${target}-embed-images
-  COMMENT "Generate embed images for ${target}"
-  DEPENDS ${CURRENT_CMAKE_BINARY_DIR}/embed_image_collection.cpp
-)
+tqt_uic_embed( ${target} FILES ${${target}_IMAGES} )
 
 
 ##### other data
