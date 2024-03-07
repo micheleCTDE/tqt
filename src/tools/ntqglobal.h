@@ -767,6 +767,9 @@ class TQString;
 #ifndef TQT_MODULE_DIALOGS
 # define TQT_NO_DIALOG
 #endif
+#ifndef TQT_MODULE_INPUTMETHOD
+# define TQT_NO_IM
+#endif
 #ifndef TQT_MODULE_WORKSPACE
 # define TQT_NO_WORKSPACE
 #endif

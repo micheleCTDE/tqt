@@ -98,10 +98,12 @@ kernel {
 		  $$KERNEL_CPP/qfontengine_p.h \
 		  $$KERNEL_CPP/qtextlayout_p.h
 
-	unix:x11 {
-		HEADERS += $$KERNEL_H/ntqinputcontext.h
-	} else {
-		HEADERS += $$KERNEL_P/qinputcontext_p.h
+	inputmethod {
+		unix:x11 {
+			HEADERS += $$KERNEL_H/ntqinputcontext.h
+		} else {
+			HEADERS += $$KERNEL_P/qinputcontext_p.h
+		}
 	}
 
 		  glibmainloop {
