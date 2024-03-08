@@ -18,6 +18,26 @@ if( WITH_GCC_VISIBILITY )
 endif( WITH_GCC_VISIBILITY )
 
 
+#### configuration sanity check
+
+if( NOT TQT_CONFIG MATCHES "minimal|small|medium|large|full")
+    tde_message_fatal(
+        "TQT_CONFIG=\"${TQT_CONFIG}\" is not supported."
+        "Only supported variants are: minimal, small, medium, large, full"
+    )
+elseif( NOT TQT_CONFIG STREQUAL "full" )
+    tqt_expert_config ("TQT_CONFIG!=\"full\"")
+endif( )
+
+tqt_requires( WITH_MODULE_SQL WITH_MODULE_TABLE )
+
+# build without this core modules won't be successful
+foreach( _mod KERNEL TOOLS WIDGETS DIALOGS STYLES )
+    if( NOT WITH_MODULE_${_mod} )
+        tqt_expert_config ("WITH_MODULE_${_mod}=OFF")
+    endif( )
+endforeach( )
+
 ##### check for fontconfig
 
 pkg_search_module( LIBFONTCONFIG fontconfig )
@@ -262,11 +282,18 @@ check_include_file( "unistd.h" Q_OS_UNIX )                              #probabl
 check_include_file( "sys/mman.h" Q_OS_LINUX )                           #probably not needed
 
 
-##### variables to generate <ntconfig.h> (include folder)
+##### variables to generate <ntqconfig.h> (include folder)
 
+set( _TQT_CONFIG_STRING "${TQT_CONFIG}-config" )
 set( _HOST_SYSTEM_PROCESSOR ${CMAKE_HOST_SYSTEM_PROCESSOR} )
 set( _HOST_SYSTEM_NAME      ${CMAKE_CXX_PLATFORM_ID}       )
 set( _SIZEOF_VOID_P         ${CMAKE_SIZEOF_VOID_P}         )
+
+# a predefined configuration for not-well supported embedded builds
+if( NOT TQT_CONFIG STREQUAL "full" )
+    string( TOUPPER _TQT_CONFIG_MACRO "TQCONFIG_${TQT_CONFIG}" )
+    add_definitions( ${_TQT_CONFIG_MACRO} )
+endif()
 
 if( ("${CMAKE_CXX_COMPILER_ID}" STREQUAL "GNU" AND "${CMAKE_CXX_COMPILER_VERSION}" VERSION_GREATER "4.0.0") OR ("${CMAKE_CXX_COMPILER_ID}" MATCHES "Clang") )
     set( _COMPILER_NAME "g++-4.*" )
@@ -277,23 +304,27 @@ endif()
 
 ##### immodule extensions
 
-if( WITH_IMMODULE_EXTENSIONS )
+if( NOT WITH_IMMODULE_EXTENSIONS )
     set( TQT_NO_IM_EXTENSIONS 1 )
 endif()
 
 
-##### set build for modules
+##### build utilities
 
 if( BUILD_TMOC )
     set( TMOC_EXECUTABLE $<TARGET_FILE:tmoc> CACHE INTERNAL "" )
     set( MOC_EXECUTABLE $<TARGET_FILE:tmoc> CACHE INTERNAL "" )
 else()
     find_program( TMOC_EXECUTABLE NAMES tmoc tqmoc REQUIRED )
+    set( MOC_EXECUTABLE "${TMOC_EXECUTABLE}" CACHE INTERNAL "" )
 endif()
 
 if( BUILD_TOOLS )
     set( UIC_EXECUTABLE $<TARGET_FILE:tquic> CACHE INTERNAL "" )
 endif()
+
+
+##### set build for modules
 
 if( WITH_MODULE_STYLES )
     set( TQT_MODULE_STYLES 1 )

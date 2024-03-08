@@ -41,8 +41,6 @@ set( _SRC_ qtaddons_x11.cpp
            qdnd_x11.cpp
            qdesktopwidget_x11.cpp
            qfont_x11.cpp
-           qinputcontext.cpp
-           qinputcontext_x11.cpp
            qmotifdnd_x11.cpp
            qpixmap_x11.cpp
            qpaintdevice_x11.cpp
@@ -128,6 +126,13 @@ set( _SRC_ qtaddons_x11.cpp
            qtextengine.cpp
            qaccessible.cpp
 )
+
+if( WITH_MODULE_INPUTMETHOD )
+    list( APPEND _SRC_
+        qinputcontext.cpp
+        qinputcontext_x11.cpp
+    )
+endif()
 
 if( WITH_SOUND )
     list( APPEND _SRC_ qsound.cpp qsound_x11.cpp )
