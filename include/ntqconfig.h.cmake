@@ -8,9 +8,9 @@
 #define TQT_BUILD_KEY "@_HOST_SYSTEM_PROCESSOR@ @_HOST_SYSTEM_NAME@ @_COMPILER_NAME@ @_TQT_CONFIG_STRING@"
 
 /* Machine byte-order */
-#define Q_BIG_ENDIAN 4321
-#define Q_LITTLE_ENDIAN 1234
-#define Q_BYTE_ORDER @_ENDIAN@
+#define TQ_BIG_ENDIAN 4321
+#define TQ_LITTLE_ENDIAN 1234
+#define TQ_BYTE_ORDER @_ENDIAN@
 
 /* Compile time features */
 #cmakedefine QT_LARGEFILE_SUPPORT 64
