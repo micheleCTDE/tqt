@@ -8,7 +8,6 @@ include_directories(
     ${CMAKE_SOURCE_DIR}/qmake/generators/unix
     ${CMAKE_SOURCE_DIR}/qmake/generators/win32
     ${CMAKE_SOURCE_DIR}/qmake/generators/mac
-    ${CMAKE_SOURCE_DIR}/mkspecs/linux-g++-64
     ${CMAKE_BINARY_DIR}/include
 )
 

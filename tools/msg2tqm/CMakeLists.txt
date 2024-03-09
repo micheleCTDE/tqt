@@ -1,5 +1,4 @@
 include_directories(
-  ${CMAKE_SOURCE_DIR}/mkspecs/linux-g++-64
   ${CMAKE_BINARY_DIR}/include
 )
 

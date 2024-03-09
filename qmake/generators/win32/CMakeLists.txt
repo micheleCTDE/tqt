@@ -4,7 +4,7 @@ include_directories(
   ${CMAKE_CURRENT_SOURCE_DIR}
   ${CMAKE_SOURCE_DIR}/qmake
   ${CMAKE_SOURCE_DIR}/qmake/generators
-  ${CMAKE_SOURCE_DIR}/mkspecs/linux-g++-64
+  ${TQT_PLATFORM_INCLUDE_DIRS}
   ${CMAKE_BINARY_DIR}/include
 )
 

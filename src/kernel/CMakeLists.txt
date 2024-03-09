@@ -3,7 +3,7 @@ include_directories(
   ${CMAKE_CURRENT_BINARY_DIR}
   ${CMAKE_CURRENT_SOURCE_DIR}
   ${CMAKE_BINARY_DIR}/include
-  ${CMAKE_SOURCE_DIR}/mkspecs/linux-g++-64
+  ${TQT_PLATFORM_INCLUDE_DIRS}
   ${FREETYPE_INCLUDE_DIRS}
   ${CMAKE_SOURCE_DIR}/src/3rdparty/opentype
   ${NAS_INCLUDE_DIRS}
