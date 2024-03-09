@@ -1,3 +1,10 @@
+#ifndef TQPLATFORMDEFS_H
+#define TQPLATFORMDEFS_H
+
+// Get TQt defines/settings
+
+#include "ntqglobal.h"
+
 #ifndef _DEFAULT_SOURCE
 #  define _DEFAULT_SOURCE
 #endif
