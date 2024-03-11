@@ -94,9 +94,9 @@ class TQEventLoop;
 class TQWSDecoration;
 #endif
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
 class TQMutex;
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD
 
 
 class TQApplication;
@@ -316,7 +316,7 @@ public:
     static bool x11_apply_settings();
 #endif
     void	     wakeUpGuiThread();
-#if defined(TQT_THREAD_SUPPORT)
+#ifndef TQT_NO_THREAD
     void	     lock();
     void	     unlock(bool wakeUpGui = TRUE);
     bool	     locked();
@@ -367,9 +367,9 @@ private:
     friend void tqt_init(int *, char **, TQApplication::Type);
 #endif
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
     static TQMutex   *tqt_mutex;
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD
 
     int		     app_argc;
     char	   **app_argv;
