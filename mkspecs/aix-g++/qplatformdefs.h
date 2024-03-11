@@ -13,7 +13,7 @@
 // We are hot - unistd.h should have turned on the specific APIs we requested
 
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
 // uncomment if you have problems with <sys/proc.h> because your gcc
 // hasn't been built on exactly the same OS version your are using now.
 // typedef int crid_t;

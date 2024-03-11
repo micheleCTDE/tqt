@@ -15,7 +15,7 @@
 // We are hot - unistd.h should have turned on the specific APIs we requested
 
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
 #include <pthread.h>
 #endif
 
