@@ -36,6 +36,8 @@
 **
 **********************************************************************/
 
+#include "ntqglobal.h"
+
 #ifdef TQT_THREAD_SUPPORT
 
 #include "qplatformdefs.h"

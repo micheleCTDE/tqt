@@ -54,6 +54,8 @@
 //
 //
 
+#include "ntqglobal.h"
+
 #if defined(TQT_THREAD_SUPPORT)
 
 #if defined(TQ_WS_WIN)

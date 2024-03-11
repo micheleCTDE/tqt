@@ -822,6 +822,12 @@ class TQString;
 #include "ntqfeatures.h"
 #endif /* QT_H */
 
+// Keep the old flag for thread support in sync with the new one
+#ifndef TQT_NO_THREAD
+# define TQT_THREAD_SUPPORT
+#else
+# undef TQT_THREAD_SUPPORT
+#endif
 
 //
 // Create TQt DLL if QT_DLL is defined (Windows only)

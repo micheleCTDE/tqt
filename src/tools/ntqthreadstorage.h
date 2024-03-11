@@ -39,11 +39,11 @@
 #ifndef TQTHREADSTORAGE_H
 #define TQTHREADSTORAGE_H
 
-#ifdef TQT_THREAD_SUPPORT
-
 #ifndef QT_H
 #include "ntqglobal.h"
 #endif // QT_H
+
+#ifdef TQT_THREAD_SUPPORT
 
 class TQ_EXPORT TQThreadStorageData
 {

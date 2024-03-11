@@ -38,6 +38,8 @@
 **
 **********************************************************************/
 
+#include "ntqglobal.h"
+
 #if defined(TQT_THREAD_SUPPORT)
 
 #include "ntqsemaphore.h"

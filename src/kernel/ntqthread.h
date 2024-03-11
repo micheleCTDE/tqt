@@ -41,11 +41,11 @@
 #ifndef TQTHREAD_H
 #define TQTHREAD_H
 
-#if defined(TQT_THREAD_SUPPORT)
-
 #ifndef QT_H
 #include "ntqwindowdefs.h"
 #endif // QT_H
+
+#if defined(TQT_THREAD_SUPPORT)
 
 #include <limits.h>
 

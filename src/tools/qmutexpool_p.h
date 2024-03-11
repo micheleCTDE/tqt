@@ -51,12 +51,12 @@
 //
 //
 
-#ifdef TQT_THREAD_SUPPORT
-
 #ifndef QT_H
 #include "ntqmutex.h"
 #include "ntqmemarray.h"
 #endif // QT_H
+
+#ifdef TQT_THREAD_SUPPORT
 
 class TQ_EXPORT TQMutexPool
 {

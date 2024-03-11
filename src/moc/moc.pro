@@ -3,7 +3,7 @@ TARGET		= tqmoc
 
 CONFIG 		= console release qtinc yacc lex_included yacc_no_name_mangle
 DEFINES	       += QT_MOC TQT_NO_CODECS QT_LITE_UNICODE TQT_NO_COMPONENT \
-		  TQT_NO_STL TQT_NO_COMPRESS
+		  TQT_NO_STL TQT_NO_COMPRESS TQT_NO_THREAD
 win32:DEFINES  += QT_NODLL
 DESTDIR         = ../../bin
 

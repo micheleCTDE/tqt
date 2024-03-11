@@ -51,12 +51,12 @@
 //
 //
 
-#ifdef TQT_THREAD_SUPPORT
-
 #ifndef QT_H
 #include "ntqmutex.h"
 #include "ntqwindowdefs.h"
 #endif // QT_H
+
+#ifdef TQT_THREAD_SUPPORT
 
 #ifdef Q_OS_UNIX
 #include <pthread.h>
