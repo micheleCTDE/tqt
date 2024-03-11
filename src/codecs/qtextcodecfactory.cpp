@@ -48,9 +48,9 @@
 #include <private/qpluginmanager_p.h>
 #include "qtextcodecinterface_p.h"
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
 #  include <private/qmutexpool_p.h>
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD
 
 #include <stdlib.h>
 
@@ -63,7 +63,7 @@ static void create_manager()
     if ( manager ) // already created
 	return;
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
     // protect manager creation
     TQMutexLocker locker( tqt_global_mutexpool ?
 			 tqt_global_mutexpool->get( &manager ) : 0);

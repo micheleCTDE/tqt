@@ -56,7 +56,7 @@
 #include "ntqmemarray.h"
 #endif // QT_H
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
 
 class TQ_EXPORT TQMutexPool
 {
@@ -75,6 +75,6 @@ private:
 
 extern TQ_EXPORT TQMutexPool *tqt_global_mutexpool;
 
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD
 
 #endif // TQMUTEXPOOL_P_H

@@ -40,7 +40,7 @@
 
 #include "ntqglobal.h"
 
-#if defined(TQT_THREAD_SUPPORT)
+#ifndef TQT_NO_THREAD
 
 #include "ntqsemaphore.h"
 #include "ntqmutex.h"
@@ -254,4 +254,4 @@ bool TQSemaphore::tryAccess(int n)
     return TRUE;
 }
 
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD

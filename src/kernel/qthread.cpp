@@ -38,7 +38,7 @@
 
 #include "ntqglobal.h"
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
 
 #include "qplatformdefs.h"
 
@@ -130,9 +130,7 @@
 
 TQThread::TQThread()
 {
-#ifdef TQT_THREAD_SUPPORT
     TQMutexLocker locker( TQApplication::tqt_mutex );
-#endif // TQT_THREAD_SUPPORT
 
     d = new TQThreadInstance;
     d->init(0);
@@ -270,4 +268,4 @@ void TQEventLoopThread::run()
     if (eventLoop) eventLoop->exec();
 }
 
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD

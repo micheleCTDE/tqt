@@ -48,9 +48,9 @@
 #include <errno.h>
 #endif // NO_ERROR_H
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
 #  include "qmutexpool_p.h"
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD
 
 #ifndef QT_DEBUG_COMPONENT
 # if defined(QT_DEBUG)
@@ -94,7 +94,7 @@ static bool qt_verify( const TQString& library, uint version, uint flags,
 		    const TQCString &key, bool warn )
 {
     uint our_flags = 1;
-#if defined(TQT_THREAD_SUPPORT)
+#ifndef TQT_NO_THREAD
     our_flags |= 2;
 #endif
 
@@ -398,10 +398,10 @@ void TQComLibrary::createInstanceInternal()
     bool query_done = FALSE;
     bool warn_mismatch = TRUE;
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
     TQMutexLocker locker( tqt_global_mutexpool ?
 			 tqt_global_mutexpool->get( &cache ) : 0 );
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD
 
     if ( ! cache ) {
 	cache = new TQSettings;

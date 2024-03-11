@@ -38,7 +38,7 @@
 
 #include "ntqglobal.h"
 
-#if defined(TQT_THREAD_SUPPORT)
+#ifndef TQT_NO_THREAD
 
 #include "qplatformdefs.h"
 
@@ -563,4 +563,4 @@ TQThread *TQThread::currentThreadObject()
 }
 
 
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD

@@ -45,7 +45,7 @@
 #include "ntqwindowdefs.h"
 #endif // QT_H
 
-#if defined(TQT_THREAD_SUPPORT)
+#ifndef TQT_NO_THREAD
 
 #include <limits.h>
 
@@ -141,6 +141,6 @@ class TQ_EXPORT TQEventLoopThread : public TQThread
         virtual void run();
 };
 
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD
 
 #endif // TQTHREAD_H

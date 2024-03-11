@@ -38,7 +38,7 @@
 
 #include "qmutexpool_p.h"
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
 
 #include <ntqthread.h>
 

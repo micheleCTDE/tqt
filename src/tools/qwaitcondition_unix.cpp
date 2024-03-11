@@ -40,7 +40,7 @@
 
 #include "ntqglobal.h"
 
-#if defined(TQT_THREAD_SUPPORT)
+#ifndef TQT_NO_THREAD
 
 #include "qplatformdefs.h"
 
@@ -315,4 +315,4 @@ bool TQWaitCondition::wait(TQMutex *mutex, unsigned long time)
     return (ret == 0);
 }
 
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD

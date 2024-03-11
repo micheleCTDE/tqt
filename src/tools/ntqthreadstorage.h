@@ -43,7 +43,7 @@
 #include "ntqglobal.h"
 #endif // QT_H
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
 
 class TQ_EXPORT TQThreadStorageData
 {
@@ -90,6 +90,6 @@ public:
     { (void) d.set( t ); }
 };
 
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD
 
 #endif // TQTHREADSTORAGE_H

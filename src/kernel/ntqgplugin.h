@@ -66,7 +66,7 @@
 #endif
 
 #ifndef TQ_EXPORT_PLUGIN
-#if defined(TQT_THREAD_SUPPORT)
+#ifndef TQT_NO_THREAD
 #define QT_THREADED_BUILD 1
 #define Q_PLUGIN_FLAGS_STRING "11"
 #else

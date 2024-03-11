@@ -38,7 +38,7 @@
 
 #include "ntqglobal.h"
 
-#ifdef TQT_THREAD_SUPPORT
+#ifndef TQT_NO_THREAD
 
 #include "qplatformdefs.h"
 
@@ -348,4 +348,4 @@ void TQThreadStorageData::finish( void **thread_storage )
     \sa localData() hasLocalData()
 */
 
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD

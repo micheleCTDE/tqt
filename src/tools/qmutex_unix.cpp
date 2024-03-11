@@ -40,7 +40,7 @@
 
 #include "ntqglobal.h"
 
-#if defined(TQT_THREAD_SUPPORT)
+#ifndef TQT_NO_THREAD
 
 #include "qplatformdefs.h"
 
@@ -534,4 +534,4 @@ int TQMutex::level()
     \sa TQMutexLocker::TQMutexLocker()
 */
 
-#endif // TQT_THREAD_SUPPORT
+#endif // TQT_NO_THREAD
