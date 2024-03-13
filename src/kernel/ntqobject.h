@@ -210,7 +210,7 @@ private:
     const char	*objname;
     TQObject	*parentObj;
     TQObjectList *childObjects;
-    TQSignalVec *connections;
+    TQObjectSignalVec *connections;
     TQSenderObjectList *senderObjects;
     TQObjectList *eventFilters;
     TQPostEventList *postedEvents;

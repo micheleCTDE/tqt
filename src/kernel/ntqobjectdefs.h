@@ -155,7 +155,7 @@ class TQMutex;
 struct TQMetaData;
 class TQConnectionList;
 class TQConnectionListIt;
-class TQSignalVec;
+class TQObjectSignalVec;
 class TQObjectList;
 class TQObjectListIt;
 class TQMemberDict;
