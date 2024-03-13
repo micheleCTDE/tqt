@@ -777,6 +777,9 @@ TQObject::~TQObject()
 	    while( (c=cit.current()) ) {	// for each connected slot...
 		++cit;
 		if ( (obj=c->object()) ) {
+#ifdef TQT_THREAD_SUPPORT
+		    TQMutexLocker locker( obj->senderObjects->listMutex );
+#endif
 		    removeObjFromList( obj->senderObjects, this );
 		}
 	    }
