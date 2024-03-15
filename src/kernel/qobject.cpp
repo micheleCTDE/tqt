@@ -91,7 +91,7 @@ class TQStyleControlElementDataPrivate {
 #ifndef TQT_NO_USERDATA
 class TQObjectPrivate : public TQPtrVector<TQObjectUserData>
 #else
-class TQObjectPrivate {
+class TQObjectPrivate
 #endif
 {
 public:
