@@ -180,6 +180,11 @@ void TQThreadInstance::finish( void * )
     }
 }
 
+void TQThreadInstance::finishGuiThread(TQThreadInstance *d) {
+    TQThreadStorageData::finish( d->thread_storage );
+    d->thread_storage = 0;
+}
+
 TQMutex *TQThreadInstance::mutex() const
 {
     return qt_thread_mutexpool ? qt_thread_mutexpool->get( (void *) this ) : 0;
