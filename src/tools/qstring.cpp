@@ -2619,13 +2619,12 @@ TQString &TQString::sprintf(const char *cformat, ...)
     if ( !cformat || !*cformat ) {
 	// TQt 1.x compat
 	*this = fromLatin1( "" );
-	return *this;
+    } else {
+	vsprintf(cformat, ap);
     }
 
-    TQString &s = vsprintf(cformat, ap);
-
     va_end(ap);
-    return s;
+    return *this;
 }
 
 TQString &TQString::vsprintf( const char* cformat, va_list ap )
