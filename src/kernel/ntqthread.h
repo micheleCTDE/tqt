@@ -129,6 +129,7 @@ protected:
 private:
     TQThreadInstance * d;
     friend class TQThreadInstance;
+    friend class TQThreadStorageData;
     friend class TQCoreApplicationThread;
     friend class TQApplication;
     friend class TQEventLoop;

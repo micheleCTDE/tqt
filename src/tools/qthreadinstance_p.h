@@ -100,6 +100,8 @@ public:
     static void finish( TQThreadInstance * );
 #endif // Q_OS_WIN32
 
+    static void finishGuiThread( TQThreadInstance *d );
+
     TQEventLoop* eventLoop;
     int cleanupType;
     bool disableThreadPostedEvents : 1;
