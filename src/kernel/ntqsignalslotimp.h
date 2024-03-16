@@ -47,7 +47,7 @@
 #include "ntqptrvector.h"
 #endif // QT_H
 
-class TQ_EXPORT TQConnectionList : public TQPtrList<TQConnection>
+class TQ_EXPORT TQConnectionList : public TQPtrList<TQConnection>, public TQShared
 {
 public:
     TQConnectionList() : TQPtrList<TQConnection>() {}
@@ -55,6 +55,23 @@ public:
    ~TQConnectionList() { clear(); }
     TQConnectionList &operator=(const TQConnectionList &list)
 	{ return (TQConnectionList&)TQPtrList<TQConnection>::operator=(list); }
+
+    TQConnectionList *deepCopy() const {
+        TQConnectionList *rv = new TQConnectionList;
+        TQ_CHECK_PTR( rv );
+        for( TQConnectionList::ConstIterator it = this->constBegin(),
+                                            end = this->constEnd();
+             it!=end;++it
+           ) {
+            TQConnection *c =
+                new TQConnection((*it)->object(), (*it)->member(),
+                                 (*it)->memberName(), (*it)->memberType());
+
+            TQ_CHECK_PTR( c );
+            rv->append(c);
+        }
+        return rv;
+    }
 };
 
 class TQ_EXPORT TQConnectionListIt : public TQPtrListIterator<TQConnection>
