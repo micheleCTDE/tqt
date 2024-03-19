@@ -271,7 +271,7 @@ public:
 
     TQSize sizeHint() const;
 
-    bool isReadOnly() const { return readonly; }
+    bool isReadOnly() const { return readOnly; }
 
     void getCursorPosition( int *parag, int *index ) const;
 
@@ -579,11 +579,11 @@ private:
     bool mousePressed : 1;
     bool cursorVisible : 1;
     bool blinkCursorVisible : 1;
-    bool readOnly : 1;
+    bool noop: 1; //< Removed; keep as padding for binary compat or reuse if needed
     bool modified : 1;
     bool mightStartDrag : 1;
     bool inDnD : 1;
-    bool readonly : 1;
+    bool readOnly : 1;
     bool undoEnabled : 1;
     bool overWrite : 1;
 

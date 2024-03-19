@@ -953,7 +953,7 @@ void TQTextEdit::init()
     d = new TQTextEditPrivate;
     doc->formatCollection()->setPaintDevice( this );
     undoEnabled = TRUE;
-    readonly = TRUE;
+    readOnly = TRUE;
     setReadOnly( FALSE );
     setFrameStyle( LineEditPanel | Sunken );
     connect( doc, TQ_SIGNAL( minimumWidthChanged(int) ),
@@ -2920,7 +2920,7 @@ void TQTextEdit::updateMicroFocusHint()
     
     if ( hasFocus() || viewport()->hasFocus() ) {
 	int h = c.paragraph()->lineHeightOfChar( cursor->index() );
-	if ( !readonly ) {
+	if ( !readOnly ) {
 	    TQFont f = c.paragraph()->at( c.index() )->format()->font();
 	    setMicroFocusHint( c.x() - contentsX() + frameWidth(),
 			       c.y() + cursor->paragraph()->rect().y() - contentsY() + frameWidth(), 0, h, TRUE, &f );
@@ -5891,15 +5891,15 @@ void TQTextEdit::windowActivationChange( bool oldActive )
 
 void TQTextEdit::setReadOnly( bool b )
 {
-    if ( (bool) readonly == b )
+    if ( (bool) readOnly == b )
 	return;
-    readonly = b;
+    readOnly = b;
 #ifndef TQT_NO_CURSOR
-    if ( readonly )
+    if ( readOnly )
 	viewport()->setCursor( arrowCursor );
     else
 	viewport()->setCursor( ibeamCursor );
-    setInputMethodEnabled( !readonly );
+    setInputMethodEnabled( !readOnly );
 #endif
 #ifdef QT_TEXTEDIT_OPTIMIZATION
     checkOptimMode();
