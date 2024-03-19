@@ -796,7 +796,9 @@ static char * parseCupsOutput( TQListView * printers )
     cups_dest_t * d;
     TQLibrary lib( "cups" );
     typedef int (*CupsGetDests)(cups_dest_t **dests);
+    typedef void (*CupsFreeDests)(int num_dents, cups_dest_t *dests);
     CupsGetDests _cupsGetDests = (CupsGetDests)lib.resolve( "cupsGetDests" );
+    CupsFreeDests _cupsFreeDests = (CupsFreeDests)lib.resolve( "cupsFreeDests" );
     if ( _cupsGetDests ) {
 	nd = _cupsGetDests( &d );
 	if ( nd < 1 )
@@ -809,6 +811,9 @@ static char * parseCupsOutput( TQListView * printers )
 	    if ( d[n].is_default && !defaultPrinter )
 		defaultPrinter = tqstrdup( d[n].instance );
 	    n++;
+	}
+	if ( _cupsFreeDests ) {
+	    _cupsFreeDests(nd, d);
 	}
     }
     return defaultPrinter;
