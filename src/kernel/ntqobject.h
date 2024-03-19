@@ -237,6 +237,7 @@ public:
 #endif
 
 private:
+    void cleanupControlElementData();
 #ifdef TQT_THREAD_SUPPORT
     void moveToThread_helper(TQThread *targetThread);
     void setThreadObject_helper(TQThread *targetThread);
