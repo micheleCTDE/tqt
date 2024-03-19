@@ -5806,7 +5806,7 @@ void qt_insert_sip( TQWidget* scrolled_widget, int dx, int dy )
     TQScrollInProgress* sip = new TQScrollInProgress( scrolled_widget, dx, dy );
     sip_list->append( sip );
 
-    XClientMessageEvent client_message;
+    XClientMessageEvent client_message = {};
     client_message.type = ClientMessage;
     client_message.window = scrolled_widget->winId();
     client_message.format = 32;
