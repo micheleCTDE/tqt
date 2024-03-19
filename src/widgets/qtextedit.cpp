@@ -968,6 +968,7 @@ void TQTextEdit::init()
     wrapMode = WidgetWidth;
     wrapWidth = -1;
     wPolicy = AtWhiteSpace;
+    mightStartDrag = FALSE;
     inDnD = FALSE;
     doc->setFormatter( new TQTextFormatterBreakWords );
     doc->formatCollection()->defaultFormat()->setFont( TQScrollView::font() );
