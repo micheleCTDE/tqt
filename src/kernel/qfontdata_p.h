@@ -121,6 +121,9 @@ public:
     TQFontEngineData();
     ~TQFontEngineData();
 
+    void ref(){TQShared::ref();}
+    bool deref(){return TQShared::deref();}
+
     uint lineWidth;
 
 #if defined(TQ_WS_X11) || defined(TQ_WS_WIN)
@@ -146,6 +149,9 @@ public:
     TQFontPrivate();
     TQFontPrivate( const TQFontPrivate &other );
     ~TQFontPrivate();
+
+    void ref(){TQShared::ref();}
+    bool deref(){return TQShared::deref();}
 
     void load( TQFont::Script script );
     TQFontEngine *engineForScript( TQFont::Script script ) const {
