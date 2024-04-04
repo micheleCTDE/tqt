@@ -116,6 +116,7 @@ public:
 
 	// main context
 	GMainContext *ctx;
+	GMainLoop *mainloop;
 	bool ctx_is_default;
 };
 

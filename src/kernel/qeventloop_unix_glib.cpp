@@ -439,8 +439,10 @@ TQEventLoopPrivate::TQEventLoopPrivate() {
 	x_gPollFD.events = 0;
 	x_gPollFD.revents = 0;
 #endif // TQ_WS_X11
+	gSource = nullptr;
 	singletoolkit = TRUE;
-	ctx = 0;
+	ctx = nullptr;
+	mainloop = nullptr;
 	ctx_is_default = false;
 	reset();
 }
