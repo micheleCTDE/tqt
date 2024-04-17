@@ -197,7 +197,7 @@
     </message>
     <message>
         <source>Search</source>
-        <translation>Pestquisar</translation>
+        <translation>Pesquisar</translation>
     </message>
     <message>
         <source>Standby</source>

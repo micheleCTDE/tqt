@@ -892,7 +892,7 @@ Check path and filename.</source>
     </message>
     <message>
         <source>Gujarati</source>
-        <translation></translation>
+        <translation>Гуджарати</translation>
     </message>
     <message>
         <source>Oriya</source>
@@ -932,7 +932,7 @@ Check path and filename.</source>
     </message>
     <message>
         <source>Myanmar</source>
-        <translation></translation>
+        <translation>Мьянма</translation>
     </message>
     <message>
         <source>Khmer</source>
@@ -2026,7 +2026,7 @@ to
     </message>
     <message>
         <source>&amp;Next &gt;</source>
-        <translation>&amp;Вперед &gt;</translation>
+        <translation>&amp;Вперёд &gt;</translation>
     </message>
     <message>
         <source>&amp;Finish</source>
