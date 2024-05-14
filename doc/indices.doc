@@ -39,29 +39,11 @@
 /*! 
 
 \page index.html
-\if defined(commercial)
-\title TQt Reference Documentation (Commercial Edition)
-\endif
-\if defined(noncommercial)
-\title TQt Reference Documentation (Non-Commercial Edition)
-\endif
-\if !defined(commercial) && !defined(noncommercial)
 \title TQt Reference Documentation (Open Source Edition)
-\endif
 <table cellpadding=2 cellspacing=1 border=0 width="100%" bgcolor="#e5e5e5">
-\if !defined(commercial) && !defined(noncommercial)
 <tr bgcolor="white"><td colspan=3 align="center"><b>Notice</b>: This edition is
 for the development of \link opensourceedition.html Free and Open
-Source\endlink software only; see \link commercialeditions.html
-Commercial Editions\endlink.</td></tr>
-\endif
-\if defined(noncommercial)
-<tr bgcolor="white"><td colspan=3 align="center"><b>Notice</b>: This
-edition is for the development of non-commercial software in
-accordance with the license you agreed to when you installed the
-software from the CD; see also \link
-commercialeditions.html Commercial Editions\endlink.</td></tr>
-\endif
+Source\endlink software only.</td></tr>
 <tr>
 <th bgcolor="#a2c511" width="33%">
 Qt Community
@@ -97,7 +79,6 @@ Solutions\endlink
 <td valign="top">
 \list
 \i \link aboutntqt.html About Qt\endlink
-\i \link commercialeditions.html Commercial Editions\endlink
 \i \link opensourceedition.html Open Source Edition\endlink
 \i \link troll.html About Trolltech\endlink
 \endlist
