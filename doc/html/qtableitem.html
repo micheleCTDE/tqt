@@ -263,7 +263,7 @@ reimplement <a href="#setContentFromEditor">setContentFromEditor</a>(), and may 
     {
         // create an editor - a combobox in our case
         ( (ComboItem*)this )-&gt;cb = new <a href="ntqcombobox.html">TQComboBox</a>( <a href="#table">table</a>()-&gt;viewport() );
-        TQObject::<a href="ntqobject.html#connect">connect</a>( cb, TQ_SIGNAL( activated( int ) ), table(), TQ_SLOT( doValueChanged() ) );
+        TQObject::<a href="tqobject.html#connect">connect</a>( cb, TQ_SIGNAL( activated( int ) ), table(), TQ_SLOT( doValueChanged() ) );
         cb-&gt;insertItem( "Yes" );
         cb-&gt;insertItem( "No" );
         // and initialize it
@@ -373,7 +373,7 @@ a <a href="ntqlineedit.html">TQLineEdit</a> you will need to reimplement this fu
     {
         // the user changed the value of the combobox, so synchronize the
         // value of the item (its text), with the value of the combobox
-        if ( w-&gt;<a href="ntqobject.html#inherits">inherits</a>( "TQComboBox" ) )
+        if ( w-&gt;<a href="tqobject.html#inherits">inherits</a>( "TQComboBox" ) )
             <a href="#setText">setText</a>( ( (TQComboBox*)w )-&gt;currentText() );
         else
             TQTableItem::<a href="#setContentFromEditor">setContentFromEditor</a>( w );

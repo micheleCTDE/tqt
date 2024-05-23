@@ -40,7 +40,7 @@
 
 #include "ntqpixmapcache.h"
 #include "ntqcache.h"
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqcleanuphandler.h"
 
 

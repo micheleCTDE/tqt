@@ -42,7 +42,7 @@
 #define TQSQLDATABASE_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqstring.h"
 #include "ntqsqlquery.h"
 #include "ntqstringlist.h"

@@ -47,7 +47,7 @@
 #include "ntqbitmap.h"
 #include "ntqdrawutil.h"
 #include "ntqmemarray.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqpainter.h"
 #include "ntqptrlist.h"
 #include "ntqstyle.h"

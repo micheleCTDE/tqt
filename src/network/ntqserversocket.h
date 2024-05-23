@@ -42,7 +42,7 @@
 #define TQSERVERSOCKET_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqhostaddress.h"
 #include "ntqsocketdevice.h" // ### remove or keep for users' convenience?
 #endif // QT_H

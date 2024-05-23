@@ -12,7 +12,7 @@
 #include <ntqlabel.h>
 #include <ntqpainter.h>
 #include <ntqpalette.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqpopupmenu.h>
 #include <ntqheader.h>
 #include <ntqregexp.h>

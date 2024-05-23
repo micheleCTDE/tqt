@@ -45,7 +45,7 @@
 #include "ntqpainter.h"
 #include "ntqbitmap.h"
 #include "ntqimage.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqlayout.h"
 #include "ntqtextcodec.h"
 #include "ntqdatetime.h"

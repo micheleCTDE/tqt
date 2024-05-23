@@ -1,9 +1,9 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/include/ntqobjectlist.h:1 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/include/tqobjectcleanuphandler.h:1 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
-<title>ntqobjectlist.h Include File</title>
+<title>tqobjectcleanuphandler.h Include File</title>
 <style type="text/css"><!--
 fn { margin-left: 1cm; text-indent: -1cm; }
 a:link { color: #004faf; text-decoration: none }
@@ -29,17 +29,15 @@ body { background: #ffffff; color: black; }
  | <a href="functions.html">
 <font color="#004faf">Functions</font></a>
 </td>
-<td align="right" valign="center"><img src="logo32.png" align="right" width="64" height="32" border="0"></td></tr></table><h1 align=center>ntqobjectlist.h</h1>
+<td align="right" valign="center"><img src="logo32.png" align="right" width="64" height="32" border="0"></td></tr></table><h1 align=center>tqobjectcleanuphandler.h</h1>
 
-<p>This is the verbatim text of the ntqobjectlist.h include file. It is provided only for illustration; the copyright remains with Trolltech.
+<p>This is the verbatim text of the tqobjectcleanuphandler.h include file. It is provided only for illustration; the copyright remains with Trolltech.
 <hr>
 <pre>
 /****************************************************************************
-** $Id: qt/ntqobjectlist.h   3.3.8   edited Jan 11 14:38 $
+** $Id: qt/tqobjectcleanuphandler.h   3.3.8   edited Jan 11 14:38 $
 **
-** Definition of TQObjectList
-**
-** Created : 940807
+** Definition of ???
 **
 ** Copyright (C) 1992-2007 Trolltech ASA.  All rights reserved.
 **
@@ -74,50 +72,36 @@ body { background: #ffffff; color: black; }
 **
 **********************************************************************/
 
-#ifndef TQOBJECTLIST_H
-#define TQOBJECTLIST_H
+#ifndef TQOBJECTCLEANUPHANDLER_H
+#define TQOBJECTCLEANUPHANDLER_H
 
 #ifndef QT_H
-#include "ntqobject.h"
-#include "ntqptrlist.h"
+#include "tqobject.h"
 #endif // QT_H
 
+class TQObjectList;
 
-#if defined(Q_TEMPLATEDLL)
-//Q_TEMPLATE_EXTERN template class TQ_EXPORT TQPtrList&lt;TQObject&gt;;
-//Q_TEMPLATE_EXTERN template class TQ_EXPORT TQPtrListIterator&lt;TQObject&gt;;
-#endif
-
-
-class TQ_EXPORT TQObjectList : public TQPtrList&lt;TQObject&gt;
+class TQ_EXPORT TQObjectCleanupHandler : public TQObject
 {
+    TQ_OBJECT
+
 public:
-    TQObjectList() : TQPtrList&lt;TQObject&gt;() {}
-    TQObjectList( const TQObjectList &amp;list ) : TQPtrList&lt;TQObject&gt;(list) {}
-   ~TQObjectList() { clear(); }
-    TQObjectList &amp;operator=(const TQObjectList &amp;list)
-	{ return (TQObjectList&amp;)TQPtrList&lt;TQObject&gt;::operator=(list); }
+    TQObjectCleanupHandler();
+    ~TQObjectCleanupHandler();
+
+    TQObject* add( TQObject* object );
+    void remove( TQObject *object );
+    bool isEmpty() const;
+    void clear();
+
+private:
+    TQObjectList *cleanupObjects;
+
+private slots:
+    void objectDestroyed( TQObject * );
 };
 
-class TQ_EXPORT TQObjectListIterator : public TQPtrListIterator&lt;TQObject&gt;
-{
-public:
-    TQObjectListIterator( const TQObjectList &amp;l )
-	: TQPtrListIterator&lt;TQObject&gt;( l ) { }
-    TQObjectListIterator &amp;operator=( const TQObjectListIterator &amp;i )
-	{ return (TQObjectListIterator&amp;)
-		 TQPtrListIterator&lt;TQObject&gt;::operator=( i ); }
-};
-
-class TQ_EXPORT TQObjectListIt : public TQPtrListIterator&lt;TQObject&gt;
-{
-public:
-    TQObjectListIt( const TQObjectList &amp;l ) : TQPtrListIterator&lt;TQObject&gt;(l) {}
-    TQObjectListIt &amp;operator=(const TQObjectListIt &amp;i)
-	{ return (TQObjectListIt&amp;)TQPtrListIterator&lt;TQObject&gt;::operator=(i); }
-};
-
-#endif // TQOBJECTLIST_H
+#endif // TQOBJECTCLEANUPHANDLER_H
 </pre>
 <!-- eof -->
 <p><address><hr><div align=center>

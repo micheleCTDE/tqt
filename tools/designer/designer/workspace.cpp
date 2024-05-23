@@ -49,7 +49,7 @@
 #include <ntqapplication.h>
 #include <ntqpainter.h>
 #include <ntqpen.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqworkspace.h>
 #include <ntqpopupmenu.h>
 #include <ntqtextstream.h>

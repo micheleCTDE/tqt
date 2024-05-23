@@ -46,7 +46,7 @@
 #include "ntqcursor.h"
 #include "ntqlayout.h"
 #include "ntqframe.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqtoolbutton.h"

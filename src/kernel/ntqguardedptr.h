@@ -42,7 +42,7 @@
 #define TQGUARDEDPTR_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #endif // QT_H
 
 // ### 4.0: rename to something without Private in it. Not really internal.

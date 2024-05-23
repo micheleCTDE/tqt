@@ -42,7 +42,7 @@
 #define TQICONSET_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqpixmap.h"
 #endif // QT_H
 

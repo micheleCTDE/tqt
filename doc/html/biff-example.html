@@ -115,7 +115,7 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
 
     if ( fi.<a href="ntqfileinfo.html#exists">exists</a>() ) {
 <a name="x1954"></a>        mailbox = fi.<a href="ntqfileinfo.html#absFilePath">absFilePath</a>();
-        <a href="ntqobject.html#startTimer">startTimer</a>( 1000 );
+        <a href="tqobject.html#startTimer">startTimer</a>( 1000 );
     }
 
     <a href="ntqwidget.html#setMinimumSize">setMinimumSize</a>( 48, 48 );
@@ -130,7 +130,7 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
 }
 
 
-<a name="x1959"></a>void Biff::<a href="ntqobject.html#timerEvent">timerEvent</a>( <a href="qtimerevent.html">TQTimerEvent</a> * )
+<a name="x1959"></a>void Biff::<a href="tqobject.html#timerEvent">timerEvent</a>( <a href="qtimerevent.html">TQTimerEvent</a> * )
 {
     <a href="ntqfileinfo.html">TQFileInfo</a> fi( mailbox );
     bool newState = ( fi.<a href="ntqfileinfo.html#lastModified">lastModified</a>() != lastModified &amp;&amp;

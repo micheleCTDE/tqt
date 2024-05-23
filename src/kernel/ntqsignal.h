@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqvariant.h"
-#include "ntqobject.h"
+#include "tqobject.h"
 #endif // QT_H
 
 

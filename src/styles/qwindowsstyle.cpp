@@ -63,7 +63,7 @@
 #include "ntqbitmap.h"
 #include "ntqcleanuphandler.h"
 #include "ntqdockwindow.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqmenubar.h"
 
 #include <limits.h>

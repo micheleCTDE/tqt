@@ -50,7 +50,7 @@
 #include "menubareditor.h"
 
 #include <ntqpalette.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqheader.h>
 #include <ntqpopupmenu.h>
 #include <ntqtabwidget.h>

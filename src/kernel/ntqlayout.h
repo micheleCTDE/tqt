@@ -42,7 +42,7 @@
 #define TQLAYOUT_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqsizepolicy.h"
 #include "ntqwidget.h"
 #endif // QT_H

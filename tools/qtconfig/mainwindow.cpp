@@ -41,7 +41,7 @@
 #include <ntqcombobox.h>
 #include <ntqstylefactory.h>
 #include <ntqinputcontextfactory.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqfontdatabase.h>
 #include <ntqlineedit.h>
 #include <ntqlistbox.h>

@@ -45,7 +45,7 @@
 #include "ntqurlinfo.h"
 #include "ntqstring.h"
 #include "ntqdict.h"
-#include "ntqobject.h"
+#include "tqobject.h"
 #endif // QT_H
 
 #ifndef TQT_NO_NETWORKPROTOCOL

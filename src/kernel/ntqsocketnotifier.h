@@ -42,7 +42,7 @@
 #define TQSOCKETNOTIFIER_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #endif // QT_H
 
 

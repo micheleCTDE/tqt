@@ -46,7 +46,7 @@
 #include "ntqaccel.h"
 #include "ntqradiobutton.h"
 #include "ntqfocusdata.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqdrawutil.h"
 #include "ntqapplication.h"
 #include "ntqstyle.h"

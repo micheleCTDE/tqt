@@ -271,7 +271,7 @@ public:
 <a name="x655"></a>            BigShrinker *bs = new BigShrinker(0);//(vp-&gt;<a href="ntqscrollview.html#viewport">viewport</a>());
 <a name="x645"></a>            vp-&gt;<a href="ntqscrollview.html#addChild">addChild</a>(bs);
 <a name="x659"></a>            bs-&gt;<a href="ntqwidget.html#setAcceptDrops">setAcceptDrops</a>(TRUE);
-            TQObject::<a href="ntqobject.html#connect">connect</a>(bs, TQ_SIGNAL(clicked(int,int)),
+            TQObject::<a href="tqobject.html#connect">connect</a>(bs, TQ_SIGNAL(clicked(int,int)),
 <a name="x646"></a>                            vp, TQ_SLOT(<a href="ntqscrollview.html#center">center</a>(int,int)));
         } else {
             vp = new BigMatrix(this);
@@ -473,7 +473,7 @@ int main( int argc, char **argv )
     ve3.<a href="ntqwidget.html#setCaption">setCaption</a>("TQt Example - Scrollviews");
     ve3.<a href="ntqwidget.html#show">show</a>();
 
-    TQObject::<a href="ntqobject.html#connect">connect</a>(tqApp, TQ_SIGNAL(<a href="ntqapplication.html#lastWindowClosed">lastWindowClosed</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()));
+    TQObject::<a href="tqobject.html#connect">connect</a>(tqApp, TQ_SIGNAL(<a href="ntqapplication.html#lastWindowClosed">lastWindowClosed</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()));
 
     return a.<a href="ntqapplication.html#exec">exec</a>();
 }

@@ -34,7 +34,7 @@
 #ifndef LISTBOXRENAME_H
 #define LISTBOXRENAME_H
 
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqlistbox.h>
 
 class TQLineEdit;

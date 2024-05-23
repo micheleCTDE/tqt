@@ -124,9 +124,9 @@ body { background: #ffffff; color: black; }
     #endif
 </pre>
  <p><b>myobject.h</b></p>
-<pre>    #include &lt;<a href="qobject-h.html">ntqobject.h</a>&gt;
+<pre>    #include &lt;<a href="tqobject-h.html">tqobject.h</a>&gt;
 
-    class MyObject : public <a href="ntqobject.html">TQObject</a>
+    class MyObject : public <a href="tqobject.html">TQObject</a>
     {
     public:
         MyObject();
@@ -135,11 +135,11 @@ body { background: #ffffff; color: black; }
 </pre>
  <p><b>myobject.cpp</b></p>
 <pre>    #include &lt;iostream&gt;
-    #include &lt;<a href="qobject-h.html">ntqobject.h</a>&gt;
+    #include &lt;<a href="tqobject-h.html">tqobject.h</a>&gt;
     #include "myobject.h"
 
     MyObject::MyObject()
-        : <a href="ntqobject.html">TQObject</a>()
+        : <a href="tqobject.html">TQObject</a>()
     {
         std::cout &lt;&lt; "MyObject::MyObject()\n";
     }

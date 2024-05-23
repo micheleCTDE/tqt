@@ -36,7 +36,7 @@
 #define EDITORINTERFACEIMPL_H
 
 #include <editorinterface.h>
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqguardedptr.h>
 
 class TQTimer;

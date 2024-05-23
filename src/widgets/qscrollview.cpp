@@ -41,7 +41,7 @@
 #include "ntqwidget.h"
 #ifndef TQT_NO_SCROLLVIEW
 #include "ntqscrollbar.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqpainter.h"
 #include "ntqpixmap.h"
 #include "ntqcursor.h"

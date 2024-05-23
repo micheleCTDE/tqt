@@ -39,7 +39,7 @@
 #ifndef TQT_NO_IM
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqglobal.h"
 #include "ntqevent.h"
 #include "ntqstring.h"

@@ -47,7 +47,7 @@
 #include "ntqvaluestack.h"
 
 // needed for TQT_TRANSLATE_NOOP:
-#include "ntqobject.h"
+#include "tqobject.h"
 
 #ifndef TQT_NO_XML
 

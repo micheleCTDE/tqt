@@ -40,7 +40,7 @@
 #define TQACCESSIBLE_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include <private/qcom_p.h>
 #include "ntqrect.h"
 #include "ntqguardedptr.h"

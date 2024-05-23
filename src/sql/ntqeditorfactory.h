@@ -42,7 +42,7 @@
 #define TQEDITORFACTORY_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqvariant.h"
 #endif // QT_H
 

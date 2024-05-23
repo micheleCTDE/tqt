@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_WIDGETPLUGIN
 #include "qwidgetinterface_p.h"
-#include "ntqobjectcleanuphandler.h"
+#include "tqobjectcleanuphandler.h"
 #include "ntqwidget.h"
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
 #include "ntqwidgetlist.h"

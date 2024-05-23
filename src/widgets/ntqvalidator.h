@@ -42,7 +42,7 @@
 #define TQVALIDATOR_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqstring.h" // char*->TQString conversion
 #include "ntqregexp.h" // TQString->TQRegExp conversion
 #endif // QT_H

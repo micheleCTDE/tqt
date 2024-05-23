@@ -12,7 +12,7 @@
 
 #include <ntqsplitter.h>
 #include <ntqstring.h>
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqdatetime.h>
 #include <ntqptrlist.h>
 #include <ntqlistview.h>

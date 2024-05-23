@@ -224,7 +224,7 @@
 "QMultiLineEdit/atEnd" ntqmultilineedit.html#atEnd-prop
 "QMultiLineEdit/edited" ntqmultilineedit.html#edited-prop
 "QMultiLineEdit/numLines" ntqmultilineedit.html#numLines-prop
-"TQObject/name" ntqobject.html#name-prop
+"TQObject/name" tqobject.html#name-prop
 "QPopupMenu/checkable" ntqpopupmenu.html#checkable-prop
 "QProgressBar/centerIndicator" ntqprogressbar.html#centerIndicator-prop
 "QProgressBar/indicatorFollowsStyle" ntqprogressbar.html#indicatorFollowsStyle-prop

@@ -42,7 +42,7 @@
 #ifndef TQT_NO_WORKSPACE
 #include "ntqapplication.h"
 #include "../widgets/qtitlebar_p.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqlayout.h"
 #include "ntqtoolbutton.h"
 #include "ntqlabel.h"

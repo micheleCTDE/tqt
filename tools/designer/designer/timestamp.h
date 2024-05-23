@@ -34,7 +34,7 @@
 #ifndef TIMESTAMP_H
 #define TIMESTAMP_H
 
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqdatetime.h>
 #include <ntqtimer.h>
 

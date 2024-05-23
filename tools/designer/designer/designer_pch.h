@@ -23,7 +23,7 @@
 #include <ntqmap.h>
 #include <ntqmessagebox.h>
 #include <ntqmetaobject.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqpainter.h>
 #include <ntqpixmap.h>
 #include <ntqpushbutton.h>

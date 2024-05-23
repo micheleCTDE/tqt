@@ -44,7 +44,7 @@
 #include "../interfaces/projectsettingsiface.h"
 #include "sourcefile.h"
 #include "formfile.h"
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqptrdict.h>
 #include "formfile.h"
 

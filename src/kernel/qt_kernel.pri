@@ -45,11 +45,11 @@ kernel {
 		  $$KERNEL_H/ntqmovie.h \
 		  $$KERNEL_H/ntqnamespace.h \
 		  $$KERNEL_H/ntqnetworkprotocol.h \
-		  $$KERNEL_H/ntqobject.h \
- 		  $$KERNEL_H/ntqobjectcleanuphandler.h \
-		  $$KERNEL_H/ntqobjectdefs.h \
-		  $$KERNEL_H/ntqobjectdict.h \
-		  $$KERNEL_H/ntqobjectlist.h \
+		  $$KERNEL_H/tqobject.h \
+ 		  $$KERNEL_H/tqobjectcleanuphandler.h \
+		  $$KERNEL_H/tqobjectdefs.h \
+		  $$KERNEL_H/tqobjectdict.h \
+		  $$KERNEL_H/tqobjectlist.h \
 		  $$KERNEL_H/ntqpaintdevice.h \
 		  $$KERNEL_H/ntqpainter.h \
 		  $$KERNEL_P/qpainter_p.h \
@@ -226,8 +226,8 @@ kernel {
 		  $$KERNEL_CPP/qmime.cpp \
 		  $$KERNEL_CPP/qmovie.cpp \
 		  $$KERNEL_CPP/qnetworkprotocol.cpp \
-		  $$KERNEL_CPP/qobject.cpp \
-		  $$KERNEL_CPP/qobjectcleanuphandler.cpp \
+		  $$KERNEL_CPP/tqobject.cpp \
+		  $$KERNEL_CPP/tqobjectcleanuphandler.cpp \
 		  $$KERNEL_CPP/qpainter.cpp \
 		  $$KERNEL_CPP/qpalette.cpp \
 		  $$KERNEL_CPP/qpaintdevicemetrics.cpp \

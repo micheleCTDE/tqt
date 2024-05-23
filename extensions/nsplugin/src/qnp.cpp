@@ -71,7 +71,7 @@
 #include <ntqapplication.h>
 #include <ntqeventloop.h>
 #include <ntqwidget.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqcursor.h>
 #include <ntqprinter.h>
 #include <ntqfile.h>

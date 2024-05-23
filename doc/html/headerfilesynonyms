@@ -123,7 +123,7 @@ qnpstream.h ntqnp.h
 qnpwidget.h ntqnp.h
 qnpinstance.h ntqnp.h
 qnplugin.h ntqnp.h
-qobjectlistiterator.h ntqobjectlist.h
+tqobjectlistiterator.h tqobjectlist.h
 qcolorgroup.h ntqpalette.h
 qpngimagepacker.h ntqpngio.h
 qptrdictiterator.h ntqptrdict.h

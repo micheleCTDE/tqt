@@ -43,7 +43,7 @@
 #include <ntqsize.h>
 #include <ntqpainter.h>
 #include <ntqevent.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqlabel.h>
 #include <ntqwizard.h>
 #include <ntqptrdict.h>

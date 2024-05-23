@@ -5211,80 +5211,80 @@
     <section ref="qnpwidget-members.html" title="List of All Member Functions"/>
     <section ref="qnp-h.html" title="Header File"/>
 </section>
-<section ref="ntqobject.html" title="TQObject Class Reference">
-    <keyword ref="ntqobject.html">TQObject</keyword>
-    <keyword ref="ntqobject.html#activate_signal">activate_signal</keyword>
-    <keyword ref="ntqobject.html#blockSignals">blockSignals</keyword>
-    <keyword ref="ntqobject.html#checkConnectArgs">checkConnectArgs</keyword>
-    <keyword ref="ntqobject.html#child">child</keyword>
-    <keyword ref="ntqobject.html#childEvent">childEvent</keyword>
-    <keyword ref="ntqobject.html#children">children</keyword>
-    <keyword ref="ntqobject.html#className">className</keyword>
-    <keyword ref="ntqobject.html#cleanupEventFilter">cleanupEventFilter</keyword>
-    <keyword ref="ntqobject.html#connect">connect</keyword>
-    <keyword ref="ntqobject.html#connectNotify">connectNotify</keyword>
-    <keyword ref="ntqobject.html#customEvent">customEvent</keyword>
-    <keyword ref="ntqobject.html#deleteLater">deleteLater</keyword>
-    <keyword ref="ntqobject.html#destroyed">destroyed</keyword>
-    <keyword ref="ntqobject.html#disconnect">disconnect</keyword>
-    <keyword ref="ntqobject.html#disconnectNotify">disconnectNotify</keyword>
-    <keyword ref="ntqobject.html#dumpObjectInfo">dumpObjectInfo</keyword>
-    <keyword ref="ntqobject.html#dumpObjectTree">dumpObjectTree</keyword>
-    <keyword ref="ntqobject.html#event">event</keyword>
-    <keyword ref="ntqobject.html#eventFilter">eventFilter</keyword>
-    <keyword ref="ntqobject.html#highPriority">highPriority</keyword>
-    <keyword ref="ntqobject.html#inherits">inherits</keyword>
-    <keyword ref="ntqobject.html#insertChild">insertChild</keyword>
-    <keyword ref="ntqobject.html#installEventFilter">installEventFilter</keyword>
-    <keyword ref="ntqobject.html#isA">isA</keyword>
-    <keyword ref="ntqobject.html#isWidgetType">isWidgetType</keyword>
-    <keyword ref="ntqobject.html#killTimer">killTimer</keyword>
-    <keyword ref="ntqobject.html#killTimers">killTimers</keyword>
-    <keyword ref="ntqobject.html#metaObject">metaObject</keyword>
-    <keyword ref="ntqobject.html#name">name</keyword>
-    <keyword ref="ntqobject.html#name-prop">name</keyword>
-    <keyword ref="ntqobject.html#normalizeSignalSlot">normalizeSignalSlot</keyword>
-    <keyword ref="ntqobject.html#objectTrees">objectTrees</keyword>
-    <keyword ref="ntqobject.html#parent">parent</keyword>
-    <keyword ref="ntqobject.html#property">property</keyword>
-    <keyword ref="ntqobject.html#queryList">queryList</keyword>
-    <keyword ref="ntqobject.html#removeChild">removeChild</keyword>
-    <keyword ref="ntqobject.html#removeEventFilter">removeEventFilter</keyword>
-    <keyword ref="ntqobject.html#sender">sender</keyword>
-    <keyword ref="ntqobject.html#setName">setName</keyword>
-    <keyword ref="ntqobject.html#setProperty">setProperty</keyword>
-    <keyword ref="ntqobject.html#signalsBlocked">signalsBlocked</keyword>
-    <keyword ref="ntqobject.html#startTimer">startTimer</keyword>
-    <keyword ref="ntqobject.html#timerEvent">timerEvent</keyword>
-    <keyword ref="ntqobject.html#tr">tr</keyword>
-    <keyword ref="ntqobject.html#trUtf8">trUtf8</keyword>
-    <keyword ref="ntqobject.html#~TQObject">~TQObject</keyword>
-    <keyword ref="ntqobject.html#qt_find_obj_child">tqt_find_obj_child</keyword>
-    <section ref="qobject-members.html" title="List of All Member Functions"/>
-    <section ref="qobject-h.html" title="Header File"/>
+<section ref="tqobject.html" title="TQObject Class Reference">
+    <keyword ref="tqobject.html">TQObject</keyword>
+    <keyword ref="tqobject.html#activate_signal">activate_signal</keyword>
+    <keyword ref="tqobject.html#blockSignals">blockSignals</keyword>
+    <keyword ref="tqobject.html#checkConnectArgs">checkConnectArgs</keyword>
+    <keyword ref="tqobject.html#child">child</keyword>
+    <keyword ref="tqobject.html#childEvent">childEvent</keyword>
+    <keyword ref="tqobject.html#children">children</keyword>
+    <keyword ref="tqobject.html#className">className</keyword>
+    <keyword ref="tqobject.html#cleanupEventFilter">cleanupEventFilter</keyword>
+    <keyword ref="tqobject.html#connect">connect</keyword>
+    <keyword ref="tqobject.html#connectNotify">connectNotify</keyword>
+    <keyword ref="tqobject.html#customEvent">customEvent</keyword>
+    <keyword ref="tqobject.html#deleteLater">deleteLater</keyword>
+    <keyword ref="tqobject.html#destroyed">destroyed</keyword>
+    <keyword ref="tqobject.html#disconnect">disconnect</keyword>
+    <keyword ref="tqobject.html#disconnectNotify">disconnectNotify</keyword>
+    <keyword ref="tqobject.html#dumpObjectInfo">dumpObjectInfo</keyword>
+    <keyword ref="tqobject.html#dumpObjectTree">dumpObjectTree</keyword>
+    <keyword ref="tqobject.html#event">event</keyword>
+    <keyword ref="tqobject.html#eventFilter">eventFilter</keyword>
+    <keyword ref="tqobject.html#highPriority">highPriority</keyword>
+    <keyword ref="tqobject.html#inherits">inherits</keyword>
+    <keyword ref="tqobject.html#insertChild">insertChild</keyword>
+    <keyword ref="tqobject.html#installEventFilter">installEventFilter</keyword>
+    <keyword ref="tqobject.html#isA">isA</keyword>
+    <keyword ref="tqobject.html#isWidgetType">isWidgetType</keyword>
+    <keyword ref="tqobject.html#killTimer">killTimer</keyword>
+    <keyword ref="tqobject.html#killTimers">killTimers</keyword>
+    <keyword ref="tqobject.html#metaObject">metaObject</keyword>
+    <keyword ref="tqobject.html#name">name</keyword>
+    <keyword ref="tqobject.html#name-prop">name</keyword>
+    <keyword ref="tqobject.html#normalizeSignalSlot">normalizeSignalSlot</keyword>
+    <keyword ref="tqobject.html#objectTrees">objectTrees</keyword>
+    <keyword ref="tqobject.html#parent">parent</keyword>
+    <keyword ref="tqobject.html#property">property</keyword>
+    <keyword ref="tqobject.html#queryList">queryList</keyword>
+    <keyword ref="tqobject.html#removeChild">removeChild</keyword>
+    <keyword ref="tqobject.html#removeEventFilter">removeEventFilter</keyword>
+    <keyword ref="tqobject.html#sender">sender</keyword>
+    <keyword ref="tqobject.html#setName">setName</keyword>
+    <keyword ref="tqobject.html#setProperty">setProperty</keyword>
+    <keyword ref="tqobject.html#signalsBlocked">signalsBlocked</keyword>
+    <keyword ref="tqobject.html#startTimer">startTimer</keyword>
+    <keyword ref="tqobject.html#timerEvent">timerEvent</keyword>
+    <keyword ref="tqobject.html#tr">tr</keyword>
+    <keyword ref="tqobject.html#trUtf8">trUtf8</keyword>
+    <keyword ref="tqobject.html#~TQObject">~TQObject</keyword>
+    <keyword ref="tqobject.html#qt_find_obj_child">tqt_find_obj_child</keyword>
+    <section ref="tqobject-members.html" title="List of All Member Functions"/>
+    <section ref="tqobject-h.html" title="Header File"/>
 </section>
-<section ref="ntqobjectcleanuphandler.html" title="QObjectCleanupHandler Class Reference">
-    <keyword ref="ntqobjectcleanuphandler.html">QObjectCleanupHandler</keyword>
-    <keyword ref="ntqobjectcleanuphandler.html#add">add</keyword>
-    <keyword ref="ntqobjectcleanuphandler.html#clear">clear</keyword>
-    <keyword ref="ntqobjectcleanuphandler.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqobjectcleanuphandler.html#remove">remove</keyword>
-    <keyword ref="ntqobjectcleanuphandler.html#~QObjectCleanupHandler">~QObjectCleanupHandler</keyword>
-    <section ref="qobjectcleanuphandler-members.html" title="List of All Member Functions"/>
-    <section ref="qobjectcleanuphandler-h.html" title="Header File"/>
+<section ref="tqobjectcleanuphandler.html" title="TQObjectCleanupHandler Class Reference">
+    <keyword ref="tqobjectcleanuphandler.html">TQObjectCleanupHandler</keyword>
+    <keyword ref="tqobjectcleanuphandler.html#add">add</keyword>
+    <keyword ref="tqobjectcleanuphandler.html#clear">clear</keyword>
+    <keyword ref="tqobjectcleanuphandler.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqobjectcleanuphandler.html#remove">remove</keyword>
+    <keyword ref="tqobjectcleanuphandler.html#~TQObjectCleanupHandler">~TQObjectCleanupHandler</keyword>
+    <section ref="tqobjectcleanuphandler-members.html" title="List of All Member Functions"/>
+    <section ref="tqobjectcleanuphandler-h.html" title="Header File"/>
 </section>
-<section ref="ntqobjectlist.html" title="QObjectList Class Reference">
-    <keyword ref="ntqobjectlist.html">QObjectList</keyword>
-    <keyword ref="ntqobjectlist.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqobjectlist.html#~QObjectList">~QObjectList</keyword>
-    <section ref="qobjectlist-members.html" title="List of All Member Functions"/>
-    <section ref="qobjectlist-h.html" title="Header File"/>
+<section ref="tqobjectlist.html" title="TQObjectList Class Reference">
+    <keyword ref="tqobjectlist.html">TQObjectList</keyword>
+    <keyword ref="tqobjectlist.html#operator-eq">operator=</keyword>
+    <keyword ref="tqobjectlist.html#~TQObjectList">~TQObjectList</keyword>
+    <section ref="tqobjectlist-members.html" title="List of All Member Functions"/>
+    <section ref="tqobjectlist-h.html" title="Header File"/>
 </section>
-<section ref="qobjectlistiterator.html" title="QObjectListIterator Class Reference">
-    <keyword ref="qobjectlistiterator.html">QObjectListIterator</keyword>
-    <keyword ref="qobjectlistiterator.html#operator-eq">operator=</keyword>
-    <section ref="qobjectlistiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qobjectlist-h.html" title="Header File"/>
+<section ref="tqobjectlistiterator.html" title="TQObjectListIterator Class Reference">
+    <keyword ref="tqobjectlistiterator.html">TQObjectListIterator</keyword>
+    <keyword ref="tqobjectlistiterator.html#operator-eq">operator=</keyword>
+    <section ref="tqobjectlistiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqobjectlist-h.html" title="Header File"/>
 </section>
 <section ref="ntqpaintdevice.html" title="QPaintDevice Class Reference">
     <keyword ref="ntqpaintdevice.html">QPaintDevice</keyword>

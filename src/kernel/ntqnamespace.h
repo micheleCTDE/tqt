@@ -89,7 +89,7 @@ public:
 	Keypad		     = 0x4000
     };
 
-    // documented in qobject.cpp
+    // documented in tqobject.cpp
     // ideally would start at 1, as in TQSizePolicy, but that breaks other things
     enum Orientation {
         Horizontal = 0,

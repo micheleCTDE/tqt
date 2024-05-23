@@ -47,7 +47,7 @@
 #include <ntqapplication.h>
 #include <ntqtooltip.h>
 #include <ntqwhatsthis.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <private/qpluginmanager_p.h>
 #include <ntqmime.h>
 #include <ntqdragobject.h>

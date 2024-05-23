@@ -36,11 +36,11 @@
 **
 **********************************************************************/
 
-#include "ntqobjectcleanuphandler.h"
-#include "ntqobjectlist.h"
+#include "tqobjectcleanuphandler.h"
+#include "tqobjectlist.h"
 
 /*!
-    \class TQObjectCleanupHandler ntqobjectcleanuphandler.h
+    \class TQObjectCleanupHandler tqobjectcleanuphandler.h
     \brief The TQObjectCleanupHandler class watches the lifetime of multiple TQObjects.
 
     \ingroup objectmodel

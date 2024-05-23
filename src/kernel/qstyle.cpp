@@ -49,7 +49,7 @@
 #include "ntqlistview.h"
 #include "ntqpopupmenu.h"
 #include "ntqpushbutton.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqwidgetlist.h"
 
 #include <limits.h>

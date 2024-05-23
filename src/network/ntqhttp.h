@@ -42,7 +42,7 @@
 #define TQHTTP_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqnetworkprotocol.h"
 #include "ntqstringlist.h"
 #endif // QT_H

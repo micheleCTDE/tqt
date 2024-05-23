@@ -51,7 +51,7 @@
 #include <ntqmap.h>
 #include <ntqguardedptr.h>
 #include <private/qpluginmanager_p.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 
 class TQToolBox;
 class PropertyEditor;

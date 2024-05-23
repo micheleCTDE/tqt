@@ -160,14 +160,14 @@ private:
     <a href="ntqfile.html">TQFile</a> opmlFile( fileName );
 <a name="x1915"></a>    if ( !opmlFile.<a href="ntqfile.html#open">open</a>( <a href="ntqfile.html#open">IO_ReadOnly</a> ) ) {
 <a name="x1917"></a>        TQMessageBox::<a href="ntqmessagebox.html#critical">critical</a>( 0,
-                <a href="ntqobject.html#tr">tr</a>( "Critical Error" ),
-                <a href="ntqobject.html#tr">tr</a>( "Cannot open file %1" ).arg( fileName ) );
+                <a href="tqobject.html#tr">tr</a>( "Critical Error" ),
+                <a href="tqobject.html#tr">tr</a>( "Cannot open file %1" ).arg( fileName ) );
         return;
     }
     if ( !domTree.setContent( &amp;opmlFile ) ) {
         TQMessageBox::<a href="ntqmessagebox.html#critical">critical</a>( 0,
-                <a href="ntqobject.html#tr">tr</a>( "Critical Error" ),
-                <a href="ntqobject.html#tr">tr</a>( "Parsing error for file %1" ).arg( fileName ) );
+                <a href="tqobject.html#tr">tr</a>( "Critical Error" ),
+                <a href="tqobject.html#tr">tr</a>( "Parsing error for file %1" ).arg( fileName ) );
 <a name="x1914"></a>        opmlFile.<a href="ntqfile.html#close">close</a>();
         return;
     }

@@ -45,7 +45,7 @@
 #include "ntqpushbutton.h"
 #include "ntqfocusdata.h"
 #include "ntqapplication.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqwidgetlist.h"
 #include "ntqlayout.h"
 #include "ntqsizegrip.h"

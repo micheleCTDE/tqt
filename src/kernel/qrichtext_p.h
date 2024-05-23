@@ -66,14 +66,14 @@
 #include "ntqsize.h"
 #include "ntqvaluelist.h"
 #include "ntqvaluestack.h"
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqdict.h"
 #include "ntqpixmap.h"
 #include "ntqstylesheet.h"
 #include "ntqptrvector.h"
 #include "ntqpainter.h"
 #include "ntqlayout.h"
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqapplication.h"
 #endif // QT_H
 

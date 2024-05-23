@@ -34,7 +34,7 @@
 #ifndef TQASSISTANTCLIENT_H
 #define TQASSISTANTCLIENT_H
 
-#include <ntqobject.h>
+#include <tqobject.h>
 
 class TQSocket;
 class TQProcess;

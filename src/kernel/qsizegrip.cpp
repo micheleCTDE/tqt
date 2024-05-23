@@ -50,7 +50,7 @@
 #include "qt_x11_p.h"
 extern Atom qt_sizegrip;			// defined in qapplication_x11.cpp
 #elif defined (TQ_WS_WIN )
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "qt_windows.h"
 #elif defined(TQ_WS_MAC)
 bool qt_mac_update_sizer(TQWidget *, int); //qwidget_mac.cpp

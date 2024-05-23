@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqprocess.h>
 #include <ntqvbox.h>
 #include <ntqtextview.h>

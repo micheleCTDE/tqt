@@ -41,7 +41,7 @@
 #define TQSTYLE_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqpixmap.h"
 #include "ntqcolor.h"
 #include "ntqiconset.h"

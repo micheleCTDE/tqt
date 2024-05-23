@@ -35,7 +35,7 @@ body { background: #ffffff; color: black; }
 that don't inherit TQObject.
 <a href="#details">More...</a>
 <p><tt>#include &lt;<a href="qsignal-h.html">ntqsignal.h</a>&gt;</tt>
-<p>Inherits <a href="ntqobject.html">TQObject</a>.
+<p>Inherits <a href="tqobject.html">TQObject</a>.
 <p><a href="qsignal-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -51,7 +51,7 @@ that don't inherit TQObject.
 
 
 The TQSignal class can be used to send signals for classes
-that don't inherit <a href="ntqobject.html">TQObject</a>.
+that don't inherit <a href="tqobject.html">TQObject</a>.
 <p> 
 
 <p> If you want to send signals from a class that does not inherit
@@ -77,7 +77,7 @@ cannot call any TQObject member functions from a TQSignal object.
 
             void doSomething();
 
-            void connect( <a href="ntqobject.html">TQObject</a> *receiver, const char *member );
+            void connect( <a href="tqobject.html">TQObject</a> *receiver, const char *member );
 
         private:
             TQSignal *sig;
@@ -99,7 +99,7 @@ cannot call any TQObject member functions from a TQSignal object.
             sig-&gt;<a href="#activate">activate</a>(); // emits the signal
         }
 
-        void MyClass::connect( <a href="ntqobject.html">TQObject</a> *receiver, const char *member )
+        void MyClass::connect( <a href="tqobject.html">TQObject</a> *receiver, const char *member )
         {
             sig-&gt;<a href="#connect">connect</a>( receiver, member );
         }
@@ -108,10 +108,10 @@ cannot call any TQObject member functions from a TQSignal object.
 <p>See also <a href="io.html">Input/Output and Networking</a> and <a href="misc.html">Miscellaneous Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQSignal"></a>TQSignal::TQSignal ( <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQSignal"></a>TQSignal::TQSignal ( <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 Constructs a signal object called <em>name</em>, with the parent object
-<em>parent</em>. These arguments are passed directly to <a href="ntqobject.html">TQObject</a>.
+<em>parent</em>. These arguments are passed directly to <a href="tqobject.html">TQObject</a>.
 
 <h3 class=fn><a name="~TQSignal"></a>TQSignal::~TQSignal ()
 </h3>
@@ -125,15 +125,15 @@ with all TQObjects.
 parameter has been set with <a href="#setValue">setValue</a>(), this value is passed in
 the signal.
 
-<h3 class=fn>bool <a name="connect"></a>TQSignal::connect ( const&nbsp;<a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;receiver, const&nbsp;char&nbsp;*&nbsp;member )
+<h3 class=fn>bool <a name="connect"></a>TQSignal::connect ( const&nbsp;<a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;receiver, const&nbsp;char&nbsp;*&nbsp;member )
 </h3>
 Connects the signal to <em>member</em> in object <em>receiver</em>.
-<p> <p>See also <a href="#disconnect">disconnect</a>() and <a href="ntqobject.html#connect">TQObject::connect</a>().
+<p> <p>See also <a href="#disconnect">disconnect</a>() and <a href="tqobject.html#connect">TQObject::connect</a>().
 
-<h3 class=fn>bool <a name="disconnect"></a>TQSignal::disconnect ( const&nbsp;<a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;receiver, const&nbsp;char&nbsp;*&nbsp;member = 0 )
+<h3 class=fn>bool <a name="disconnect"></a>TQSignal::disconnect ( const&nbsp;<a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;receiver, const&nbsp;char&nbsp;*&nbsp;member = 0 )
 </h3>
 Disonnects the signal from <em>member</em> in object <em>receiver</em>.
-<p> <p>See also <a href="#connect">connect</a>() and <a href="ntqobject.html#disconnect">TQObject::disconnect</a>().
+<p> <p>See also <a href="#connect">connect</a>() and <a href="tqobject.html#disconnect">TQObject::disconnect</a>().
 
 <h3 class=fn>void <a name="setValue"></a>TQSignal::setValue ( const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;value )
 </h3>

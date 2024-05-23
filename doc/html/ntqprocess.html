@@ -35,7 +35,7 @@ body { background: #ffffff; color: black; }
 to communicate with them.
 <a href="#details">More...</a>
 <p><tt>#include &lt;<a href="qprocess-h.html">ntqprocess.h</a>&gt;</tt>
-<p>Inherits <a href="ntqobject.html">TQObject</a>.
+<p>Inherits <a href="tqobject.html">TQObject</a>.
 <p><a href="qprocess-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -153,7 +153,7 @@ this:
         proc-&gt;<a href="#addArgument">addArgument</a>( "i18n" );
         proc-&gt;<a href="#addArgument">addArgument</a>( "small_dialog.ui" );
 
-    <a name="x2123"></a>    <a href="ntqobject.html#connect">connect</a>( proc, TQ_SIGNAL(<a href="#readyReadStdout">readyReadStdout</a>()),
+    <a name="x2123"></a>    <a href="tqobject.html#connect">connect</a>( proc, TQ_SIGNAL(<a href="#readyReadStdout">readyReadStdout</a>()),
                 this, TQ_SLOT(readFromStdout()) );
 </pre><pre>    <a name="x2124"></a>    if ( !proc-&gt;<a href="#start">start</a>() ) {
             // error handling
@@ -229,28 +229,28 @@ to the <a href="#setCommunication">setCommunication</a>() call.
 </ul><p> <p>See also <a href="#setCommunication">setCommunication</a>() and <a href="#communication">communication</a>().
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQProcess"></a>TQProcess::TQProcess ( <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQProcess"></a>TQProcess::TQProcess ( <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 Constructs a TQProcess object. The <em>parent</em> and <em>name</em> parameters
-are passed to the <a href="ntqobject.html">TQObject</a> constructor.
+are passed to the <a href="tqobject.html">TQObject</a> constructor.
 <p> <p>See also <a href="#setArguments">setArguments</a>(), <a href="#addArgument">addArgument</a>(), and <a href="#start">start</a>().
 
-<h3 class=fn><a name="TQProcess-2"></a>TQProcess::TQProcess ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;arg0, <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQProcess-2"></a>TQProcess::TQProcess ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;arg0, <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 Constructs a TQProcess with <em>arg0</em> as the command to be executed.
-The <em>parent</em> and <em>name</em> parameters are passed to the <a href="ntqobject.html">TQObject</a>
+The <em>parent</em> and <em>name</em> parameters are passed to the <a href="tqobject.html">TQObject</a>
 constructor.
 <p> The process is not started. You must call <a href="#start">start</a>() or <a href="#launch">launch</a>() to
 start the process.
 <p> <p>See also <a href="#setArguments">setArguments</a>(), <a href="#addArgument">addArgument</a>(), and <a href="#start">start</a>().
 
-<h3 class=fn><a name="TQProcess-3"></a>TQProcess::TQProcess ( const&nbsp;<a href="ntqstringlist.html">TQStringList</a>&nbsp;&amp;&nbsp;args, <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQProcess-3"></a>TQProcess::TQProcess ( const&nbsp;<a href="ntqstringlist.html">TQStringList</a>&nbsp;&amp;&nbsp;args, <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 Constructs a TQProcess with <em>args</em> as the arguments of the
 process. The first element in the list is the command to be
 executed. The other elements in the list are the arguments to this
 command. The <em>parent</em> and <em>name</em> parameters are passed to the
-<a href="ntqobject.html">TQObject</a> constructor.
+<a href="tqobject.html">TQObject</a> constructor.
 <p> The process is not started. You must call <a href="#start">start</a>() or <a href="#launch">launch</a>() to
 start the process.
 <p> <p>See also <a href="#setArguments">setArguments</a>(), <a href="#addArgument">addArgument</a>(), and <a href="#start">start</a>().
@@ -261,7 +261,7 @@ Destroys the instance.
 <p> If the process is running, it is <b>not</b> terminated! The
 standard input, standard output and standard error of the process
 are closed.
-<p> You can connect the <a href="ntqobject.html#destroyed">destroyed</a>() signal to the <a href="#kill">kill</a>() slot, if you
+<p> You can connect the <a href="tqobject.html#destroyed">destroyed</a>() signal to the <a href="#kill">kill</a>() slot, if you
 want the process to be terminated automatically when the instance
 is destroyed.
 <p> <p>See also <a href="#tryTerminate">tryTerminate</a>() and <a href="#kill">kill</a>().
@@ -412,7 +412,7 @@ this signal is emitted immediately.
 <p> This signal is especially useful if you want to know when you can
 safely delete the TQProcess object when you are not interested in
 reading from standard output or standard error.
-<p> <p>See also <a href="#launch">launch</a>() and <a href="ntqobject.html#deleteLater">TQObject::deleteLater</a>().
+<p> <p>See also <a href="#launch">launch</a>() and <a href="tqobject.html#deleteLater">TQObject::deleteLater</a>().
 
 <h3 class=fn>bool <a name="normalExit"></a>TQProcess::normalExit () const
 </h3>

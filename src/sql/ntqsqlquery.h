@@ -42,7 +42,7 @@
 #define TQSQLQUERY_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqstring.h"
 #include "ntqvariant.h"
 #include "ntqvaluelist.h"

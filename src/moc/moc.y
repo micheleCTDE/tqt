@@ -2135,7 +2135,7 @@ void registerClassInNamespace()
 
 //
 // Remove white space from TQ_SIGNAL and TQ_SLOT names.
-// This function has been copied from qobject.cpp.
+// This function has been copied from tqobject.cpp.
 //
 
 inline bool isSpace( char x )
@@ -3116,7 +3116,7 @@ void generateClass()		      // generate C++ source code for a class
 
 	if ( !predef_call_func && !included_list_headers ) {
 	    // yes we need it, because otherwise TQT_VERSION may not be defined
-	    fprintf( out, "\n#include <%sntqobjectdefs.h>\n", (const char*)g->qtPath );
+	    fprintf( out, "\n#include <%stqobjectdefs.h>\n", (const char*)g->qtPath );
 	    fprintf( out, "#include <%sntqsignalslotimp.h>\n", (const char*)g->qtPath );
 	    included_list_headers = TRUE;
 	}

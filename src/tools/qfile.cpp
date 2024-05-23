@@ -56,7 +56,7 @@
 #endif
 
 
-// Duplicated from ntqobject.h, but we cannot include ntqobject.h here since
+// Duplicated from tqobject.h, but we cannot include tqobject.h here since
 // it causes qmake to not build on irix g++
 #define TQT_TRANSLATE_NOOP(scope,x) (x)
 

@@ -55,7 +55,7 @@
 #include <ntqpainter.h>
 #include <ntqpen.h>
 #include <ntqlabel.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqtimer.h>
 #include <ntqapplication.h>
 #include <ntqlayout.h>

@@ -36,7 +36,7 @@
 #include <ntqtabwidget.h>
 #include <ntqfileinfo.h>
 #include <ntqaccel.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqtimer.h>
 #include <ntqdragobject.h>
 #include <ntqfontinfo.h>

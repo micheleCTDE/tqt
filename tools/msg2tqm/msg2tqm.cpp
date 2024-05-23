@@ -210,7 +210,7 @@ void translate( const TQString& filename, const TQString& qmfile )
 }
 
 
-// workaround for BCC problem, ntqtranslator.h includes ntqwindowdefs.h via ntqobject.h, see NEEDS_QMAIN
+// workaround for BCC problem, ntqtranslator.h includes ntqwindowdefs.h via tqobject.h, see NEEDS_QMAIN
 #if defined(main)
 #undef main
 #endif

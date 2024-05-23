@@ -78,7 +78,7 @@
 #include "ntqmessagebox.h"
 #include "ntqmime.h"
 #include "ntqnetworkprotocol.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqpainter.h"
 #include "ntqpopupmenu.h"
 #include "ntqprogressbar.h"

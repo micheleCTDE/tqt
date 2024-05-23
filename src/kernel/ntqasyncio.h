@@ -42,7 +42,7 @@
 #define TQASYNCIO_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqsignal.h"
 #include "ntqtimer.h"
 #endif // QT_H

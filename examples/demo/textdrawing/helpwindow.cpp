@@ -24,7 +24,7 @@
 #include <ntqcombobox.h>
 #include <ntqevent.h>
 #include <ntqlineedit.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqfileinfo.h>
 #include <ntqfile.h>
 #include <ntqdatastream.h>

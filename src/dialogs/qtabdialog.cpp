@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_TABDIALOG
 
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqtabbar.h"
 #include "ntqtabwidget.h"
 #include "ntqpushbutton.h"

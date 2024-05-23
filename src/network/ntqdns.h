@@ -42,7 +42,7 @@
 #define TQDNS_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqhostaddress.h"
 #include "ntqsocketnotifier.h"
 #include "ntqstringlist.h"

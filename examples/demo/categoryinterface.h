@@ -3,7 +3,7 @@
 
 #include <ntqstring.h>
 #include <ntqiconset.h>
-#include <ntqobject.h>
+#include <tqobject.h>
 
 class TQWidgetStack;
 

@@ -42,10 +42,10 @@
 #include "mainwindow.h"
 
 #include <ntqapplication.h>
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqlayout.h>
 #include <ntqptrdict.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqstrlist.h>
 #include <ntqmetaobject.h>
 #include <ntqwidgetlist.h>

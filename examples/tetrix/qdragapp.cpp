@@ -16,7 +16,7 @@
 #include "ntqwidget.h"
 #include "ntqfontmetrics.h"
 #include "ntqcursor.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 
 TQWidget *cursorWidget( TQPoint * = 0 );
 

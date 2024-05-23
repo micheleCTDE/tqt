@@ -33,7 +33,7 @@
 **********************************************************************/
 
 #include "languageinterfaceimpl.h"
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <designerinterface.h>
 #include <ntqfile.h>
 #include "yyreg.h"

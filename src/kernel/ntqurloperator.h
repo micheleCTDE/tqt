@@ -42,7 +42,7 @@
 #define TQURLOPERATOR_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqurl.h"
 #include "ntqptrlist.h"
 #include "ntqnetworkprotocol.h"

@@ -53,7 +53,7 @@
 #include <ntqcursor.h>
 #include <ntqapplication.h>
 #include <ntqtimer.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqiconset.h>
 #include <ntqcombobox.h>
 #include <ntqcheckbox.h>

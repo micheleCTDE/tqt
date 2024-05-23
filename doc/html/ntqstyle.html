@@ -34,7 +34,7 @@ body { background: #ffffff; color: black; }
 <p>The TQStyle class specifies the look and feel of a GUI.
 <a href="#details">More...</a>
 <p><tt>#include &lt;<a href="qstyle-h.html">ntqstyle.h</a>&gt;</tt>
-<p>Inherits <a href="ntqobject.html">TQObject</a>.
+<p>Inherits <a href="tqobject.html">TQObject</a>.
 <p>Inherited by <a href="ntqcommonstyle.html">TQCommonStyle</a>.
 <p><a href="qstyle-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
@@ -1010,7 +1010,7 @@ this function gives you a back-door through which you can change
 the appearance of a widget. With TQt 3.0's style engine you will
 rarely need to write your own <a href="#polish">polish</a>(); instead reimplement
 <a href="#drawItem">drawItem</a>(), <a href="#drawPrimitive">drawPrimitive</a>(), etc.
-<p> The <a href="ntqobject.html#inherits">TQWidget::inherits</a>() function may provide enough information to
+<p> The <a href="tqobject.html#inherits">TQWidget::inherits</a>() function may provide enough information to
 allow class-specific customizations. But be careful not to
 hard-code things too much because new TQStyle subclasses are
 expected to work reasonably with all current and <em>future</em>

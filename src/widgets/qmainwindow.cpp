@@ -43,7 +43,7 @@
 
 #include "ntqtimer.h"
 #include "ntqlayout.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqintdict.h"
 #include "ntqapplication.h"
 #include "ntqptrlist.h"

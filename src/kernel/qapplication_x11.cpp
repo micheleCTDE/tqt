@@ -67,7 +67,7 @@
 #include "ntqcursor.h"
 #include "ntqwidget.h"
 #include "qwidget_p.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqwidgetlist.h"
 #include "ntqwidgetintdict.h"
 #include "ntqbitarray.h"

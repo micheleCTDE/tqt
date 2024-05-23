@@ -42,7 +42,7 @@
 #define TQACTION_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqiconset.h"
 #include "ntqstring.h"
 #include "ntqkeysequence.h"

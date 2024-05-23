@@ -35,7 +35,7 @@ body { background: #ffffff; color: black; }
 between several clients.
 <a href="#details">More...</a>
 <p><tt>#include &lt;<a href="qcopchannel_qws-h.html">qcopchannel_qws.h</a>&gt;</tt>
-<p>Inherits <a href="ntqobject.html">TQObject</a>.
+<p>Inherits <a href="tqobject.html">TQObject</a>.
 <p><a href="qcopchannel-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -70,14 +70,14 @@ functions usable without an object.
 <p> The <a href="#channel">channel</a>() function returns the name of the channel.
 <p> In order to <em>listen</em> to the traffic on a channel, you should
 either subclass TQCopChannel and reimplement <a href="#receive">receive</a>(), or
-<a href="ntqobject.html#connect">connect</a>() to the <a href="#received">received</a>() signal.
+<a href="tqobject.html#connect">connect</a>() to the <a href="#received">received</a>() signal.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQCopChannel"></a>TQCopChannel::TQCopChannel ( const&nbsp;<a href="ntqcstring.html">TQCString</a>&nbsp;&amp;&nbsp;channel, <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQCopChannel"></a>TQCopChannel::TQCopChannel ( const&nbsp;<a href="ntqcstring.html">TQCString</a>&nbsp;&amp;&nbsp;channel, <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 Constructs a TQCop channel and registers it with the server using
 the name <em>channel</em>. The standard <em>parent</em> and <em>name</em> arguments
-are passed on to the <a href="ntqobject.html">TQObject</a> constructor.
+are passed on to the <a href="tqobject.html">TQObject</a> constructor.
 
 <h3 class=fn><a name="~TQCopChannel"></a>TQCopChannel::~TQCopChannel ()<tt> [virtual]</tt>
 </h3>

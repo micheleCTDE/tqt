@@ -650,14 +650,14 @@ QNetworkOperation Class | qnetworkoperation.html
 QNetworkOperation Member List | qnetworkoperation-members.html
 QNetworkProtocol Class | ntqnetworkprotocol.html
 QNetworkProtocol Member List | qnetworkprotocol-members.html
-TQObject Class | ntqobject.html
-TQObject Member List | qobject-members.html
-QObjectCleanupHandler Class | ntqobjectcleanuphandler.html
-QObjectCleanupHandler Member List | qobjectcleanuphandler-members.html
-QObjectList Class | ntqobjectlist.html
-QObjectList Member List | qobjectlist-members.html
-QObjectListIterator Class | qobjectlistiterator.html
-QObjectListIterator Member List | qobjectlistiterator-members.html
+TQObject Class | tqobject.html
+TQObject Member List | tqobject-members.html
+TQObjectCleanupHandler Class | tqobjectcleanuphandler.html
+TQObjectCleanupHandler Member List | tqobjectcleanuphandler-members.html
+TQObjectList Class | tqobjectlist.html
+TQObjectList Member List | tqobjectlist-members.html
+TQObjectListIterator Class | tqobjectlistiterator.html
+TQObjectListIterator Member List | tqobjectlistiterator-members.html
 QPNGImagePacker Class | qpngimagepacker.html
 QPNGImagePacker Member List | qpngimagepacker-members.html
 QPaintDevice Class | ntqpaintdevice.html
@@ -1300,9 +1300,9 @@ ntqnamespace.h Include File | qnamespace-h.html
 ntqnetwork.h Example File | qnetwork-h.html
 ntqnetworkprotocol.h Include File | qnetworkprotocol-h.html
 ntqnp.h Include File | qnp-h.html
-ntqobject.h Include File | qobject-h.html
-ntqobjectcleanuphandler.h Include File | qobjectcleanuphandler-h.html
-ntqobjectlist.h Include File | qobjectlist-h.html
+tqobject.h Include File | tqobject-h.html
+tqobjectcleanuphandler.h Include File | tqobjectcleanuphandler-h.html
+tqobjectlist.h Include File | tqobjectlist-h.html
 ntqpaintdevice.h Include File | qpaintdevice-h.html
 ntqpaintdevicemetrics.h Include File | qpaintdevicemetrics-h.html
 ntqpainter.h Include File | qpainter-h.html

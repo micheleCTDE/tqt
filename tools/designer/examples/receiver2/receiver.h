@@ -1,4 +1,4 @@
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqdialog.h>
 
 class Receiver : public TQObject

@@ -1,7 +1,7 @@
 #ifndef PROPERTYOBJECT_H
 #define PROPERTYOBJECT_H
 
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqwidgetlist.h>
 #include <ntqcursor.h>
 

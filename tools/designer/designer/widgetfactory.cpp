@@ -75,7 +75,7 @@
 #include <ntqtabbar.h>
 #include <ntqlistbox.h>
 #include <ntqlistview.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqlcdnumber.h>
 #include <ntqslider.h>
 #include <ntqdial.h>
@@ -101,7 +101,7 @@
 
 #define NO_STATIC_COLORS
 #include <globaldefs.h>
-#include <ntqobject.h>
+#include <tqobject.h>
 
 FormWindow *find_formwindow( TQWidget *w )
 {

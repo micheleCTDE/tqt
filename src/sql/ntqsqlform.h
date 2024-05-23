@@ -42,7 +42,7 @@
 #define TQSQLFORM_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqmap.h"
 #endif // QT_H
 

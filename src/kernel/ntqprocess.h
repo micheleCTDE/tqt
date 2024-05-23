@@ -42,7 +42,7 @@
 #define TQPROCESS_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqstringlist.h"
 #include "ntqdir.h"
 #endif // QT_H

@@ -577,7 +577,7 @@ details.
 
 \title Object Trees and Object Ownership
 
-\link TQObject QObjects\endlink organize themselves in object trees.
+\link TQObject TQObjects\endlink organize themselves in object trees.
 When you create a TQObject with another object as parent, it's added to
 the parent's \link TQObject::children() children() \endlink list, and
 is deleted when the parent is. It turns out that this approach fits

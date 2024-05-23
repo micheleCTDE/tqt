@@ -49,7 +49,7 @@
 #include "ntqpixmapcache.h"
 #include "ntqtimer.h"
 #include "ntqwhatsthis.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqguardedptr.h"
 #include "qeffects_p.h"
 #include "ntqcursor.h"

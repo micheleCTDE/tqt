@@ -38,7 +38,7 @@
 #include "metadatabase.h"
 
 #include <ntqmap.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 
 class TQTimer;
 class TQListBoxItem;

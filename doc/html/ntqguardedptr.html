@@ -60,7 +60,7 @@ The TQGuardedPtr class is a template class that provides guarded pointers to TQO
 pointer <tt>X*</tt>, except that it is automatically set to 0 when
 the referenced object is destroyed (unlike normal C++ pointers,
 which become "dangling pointers" in such cases). <tt>X</tt> must be a
-subclass of <a href="ntqobject.html">TQObject</a>.
+subclass of <a href="tqobject.html">TQObject</a>.
 <p> Guarded pointers are useful whenever you need to store a pointer
 to a TQObject that is owned by someone else and therefore might be
 destroyed while you still hold a reference to it. You can safely
@@ -97,7 +97,7 @@ requires a <a href="ntqwidget.html">TQWidget</a>*. For this reason, it is of lit
 declare functions to take a TQGuardedPtr as a parameter; just use
 normal pointers. Use a TQGuardedPtr when you are storing a pointer
 over time.
-<p> Note again that class <em>X</em> must inherit <a href="ntqobject.html">TQObject</a>, or a compilation
+<p> Note again that class <em>X</em> must inherit <a href="tqobject.html">TQObject</a>, or a compilation
 or link error will result.
 <p>See also <a href="objectmodel.html">Object Model</a>.
 

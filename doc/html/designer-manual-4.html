@@ -140,7 +140,7 @@ body { background: #ffffff; color: black; }
     {
         <a href="ntqstring.html">TQString</a> name = colorLineEdit-&gt;text();
         if ( ! name.<a href="ntqstring.html#isEmpty">isEmpty</a>() &amp;&amp;
-             ( m_colors.isEmpty() || ! m_colors.contains( <a href="ntqobject.html#name-prop">name</a> ) ) )
+             ( m_colors.isEmpty() || ! m_colors.contains( <a href="tqobject.html#name-prop">name</a> ) ) )
             accept();
         else
             colorLineEdit-&gt;selectAll();
@@ -271,7 +271,7 @@ body { background: #ffffff; color: black; }
     {
         if ( ! findForm ) {
             findForm = new FindForm( this );
-            <a href="ntqobject.html#connect">connect</a>( findForm, TQ_SIGNAL( lookfor(const <a href="ntqstring.html">TQString</a>&amp;) ),
+            <a href="tqobject.html#connect">connect</a>( findForm, TQ_SIGNAL( lookfor(const <a href="ntqstring.html">TQString</a>&amp;) ),
                      this, TQ_SLOT( lookfor(const <a href="ntqstring.html">TQString</a>&amp;) ) );
         }
         findForm-&gt;show();

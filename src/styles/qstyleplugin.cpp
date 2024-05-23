@@ -44,7 +44,7 @@
 #ifndef TQT_NO_COMPONENT
 
 #include "qstyleinterface_p.h"
-#include "ntqobjectcleanuphandler.h"
+#include "tqobjectcleanuphandler.h"
 #include "ntqstyle.h"
 
 /*!

@@ -52,7 +52,7 @@
 //
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #endif // QT_H
 
 #ifndef TQT_NO_COMPONENT

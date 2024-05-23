@@ -38,7 +38,7 @@
 
 #include "ntqdesktopwidget.h"
 #include "ntqapplication.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "qt_x11_p.h"
 #include <cstdlib>
 

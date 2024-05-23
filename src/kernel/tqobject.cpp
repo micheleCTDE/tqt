@@ -40,8 +40,8 @@
 
 #include "ntqvariant.h"
 #include "ntqapplication.h"
-#include "ntqobject.h"
-#include "ntqobjectlist.h"
+#include "tqobject.h"
+#include "tqobjectlist.h"
 #include "ntqsignalslotimp.h"
 #include "ntqregexp.h"
 #include "ntqmetaobject.h"
@@ -344,7 +344,7 @@ TQMetaCallEvent::~TQMetaCallEvent()
 
 
 /*!
-    \class TQObject ntqobject.h
+    \class TQObject tqobject.h
     \brief The TQObject class is the base class of all TQt objects.
 
     \ingroup objectmodel
@@ -1473,7 +1473,7 @@ static void objSearch( TQObjectList *result,
     Returns a list of child objects, or 0 if this object has no
     children.
 
-    The TQObjectList class is defined in the \c ntqobjectlist.h header
+    The TQObjectList class is defined in the \c tqobjectlist.h header
     file.
 
     The first child added is the \link TQPtrList::first() first\endlink
@@ -1495,7 +1495,7 @@ static void objSearch( TQObjectList *result,
     Returns a pointer to the list of all object trees (their root
     objects), or 0 if there are no objects.
 
-    The TQObjectList class is defined in the \c ntqobjectlist.h header
+    The TQObjectList class is defined in the \c tqobjectlist.h header
     file.
 
     The most recent root object created is the \link TQPtrList::first()
@@ -1549,7 +1549,7 @@ const TQObjectList *TQObject::objectTrees()
     delete l; // delete the list, not the objects
     \endcode
 
-    The TQObjectList class is defined in the \c ntqobjectlist.h header
+    The TQObjectList class is defined in the \c tqobjectlist.h header
     file.
 
     \warning Delete the list as soon you have finished using it. The

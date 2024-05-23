@@ -43,7 +43,7 @@
 #define TQTRANSLATOR_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqvaluelist.h"
 #endif // QT_H
 

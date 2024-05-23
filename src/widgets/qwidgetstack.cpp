@@ -43,7 +43,7 @@
 #include "../kernel/qlayoutengine_p.h"
 #ifndef TQT_NO_WIDGETSTACK
 
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqfocusdata.h"
 #include "ntqbutton.h"
 #include "ntqbuttongroup.h"

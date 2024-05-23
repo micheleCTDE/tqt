@@ -39,7 +39,7 @@
 **********************************************************************/
 
 
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqwidget.h"
 #include "ntqwidgetlist.h"
 #include "ntqwidgetintdict.h"

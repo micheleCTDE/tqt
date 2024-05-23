@@ -10,7 +10,7 @@
 #ifndef SMTP_H
 #define SMTP_H
 
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqstring.h>
 
 class TQSocket;

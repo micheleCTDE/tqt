@@ -40,7 +40,7 @@
 
 #include "ntqtimer.h"
 #include "ntqsignal.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 
 /*!
     \class TQTimer ntqtimer.h

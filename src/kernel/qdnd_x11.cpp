@@ -50,7 +50,7 @@
 #include "ntqdict.h"
 #include "ntqguardedptr.h"
 #include "ntqdragobject.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqcursor.h"
 #include "ntqbitmap.h"
 #include "ntqpainter.h"

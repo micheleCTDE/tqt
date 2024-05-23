@@ -34,7 +34,7 @@
 
 #include <widgetinterface.h>
 
-#include <ntqobjectcleanuphandler.h>
+#include <tqobjectcleanuphandler.h>
 #include <ntqpixmap.h>
 
 #include "glwidget.h"

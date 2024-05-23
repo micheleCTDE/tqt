@@ -846,7 +846,7 @@ bool RC2UI::makeStringTable()
 	*out << "#define STRINGTABLE_H" << endl;
 	*out << endl;
 	*out << "#include <ntqstring.h>" << endl;
-	*out << "#include <ntqobject.h>" << endl;
+	*out << "#include <tqobject.h>" << endl;
 	*out << endl;
 
 	TQString ID;

@@ -42,7 +42,7 @@
 #define TQSQLDRIVER_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqptrdict.h"
 #include "ntqstring.h"
 #include "ntqsqlerror.h"

@@ -53,7 +53,7 @@
 //
 //
 
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqfont.h"
 #include "ntqpaintdevicemetrics.h"
 

@@ -20,7 +20,7 @@
 #include "ntqshared.h"
 #include "ntqptrcollection.h"
 #include "ntqglist.h"
-#include "ntqobjectdefs.h"
+#include "tqobjectdefs.h"
 #include "ntqnamespace.h"
 #include "ntqgarray.h"
 #include "ntqmemarray.h"
@@ -59,7 +59,7 @@
 #include "ntqstringlist.h"
 #include "ntqcolor.h"
 #include <ntqdom.h>
-#include "ntqobject.h"
+#include "tqobject.h"
 #include <ntqdrawutil.h>
 #include "ntqbrush.h"
 #include "ntqpalette.h"
@@ -140,10 +140,10 @@
 #include <ntqnetwork.h>
 #include <ntqftp.h>
 #include "ntqguardedptr.h"
-#include <ntqobjectcleanuphandler.h>
+#include <tqobjectcleanuphandler.h>
 #include "ntqsqlfield.h"
-#include <ntqobjectdict.h>
-#include <ntqobjectlist.h>
+#include <tqobjectdict.h>
+#include <tqobjectlist.h>
 #include <ntqcolordialog.h>
 #include <ntqpaintdevicemetrics.h>
 #include "ntqpointarray.h"

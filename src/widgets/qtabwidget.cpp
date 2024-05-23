@@ -40,7 +40,7 @@
 
 #include "ntqtabwidget.h"
 #ifndef TQT_NO_TABWIDGET
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqtabbar.h"
 #include "ntqapplication.h"
 #include "ntqwidgetstack.h"

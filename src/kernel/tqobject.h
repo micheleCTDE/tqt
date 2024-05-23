@@ -42,13 +42,15 @@
 #define TQOBJECT_H
 
 #ifndef QT_H
-#include "ntqobjectdefs.h"
+#include "tqobjectdefs.h"
 #include "ntqwindowdefs.h"
 #include "ntqstring.h"
 #include "ntqevent.h"
 #include "ntqmutex.h"
 #include "ntqnamespace.h"
 #endif // QT_H
+
+#include <tqt.h>
 
 #define TQT_TR_NOOP(x) (x)
 #define TQT_TRANSLATE_NOOP(scope,x) (x)

@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqapplication.h"
 #include "ntqeventloop.h"
 #include "qeventloop_p.h"

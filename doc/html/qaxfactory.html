@@ -221,7 +221,7 @@ Propagate <em>parent</em> and <em>name</em> to the <a href="ntqwidget.html">TQWi
 a COM object that can be embedded as a control into applications.
 <p> The default implementation returns 0.
 
-<h3 class=fn><a href="ntqobject.html">TQObject</a>&nbsp;* <a name="createObject"></a>TQAxFactory::createObject ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;key, <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )<tt> [virtual]</tt>
+<h3 class=fn><a href="tqobject.html">TQObject</a>&nbsp;* <a name="createObject"></a>TQAxFactory::createObject ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;key, <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )<tt> [virtual]</tt>
 </h3>
 Reimplement this function to return a new object for <em>key</em>.
 Propagate <em>parent</em> and <em>name</em> to the <a href="ntqwidget.html">TQWidget</a> constructor. Return 
@@ -231,7 +231,7 @@ control, otherwise the returned object will be exposed as a COM object.
 <p> The default implementation returns the result <a href="#create">TQAxFactory::create</a>() if 
 <em>parent</em> is 0 or a widget, otherwise returns 0.
 
-<h3 class=fn>bool <a name="createObjectWrapper"></a>TQAxFactory::createObjectWrapper ( <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;object, IDispatch&nbsp;**&nbsp;wrapper )<tt> [virtual]</tt>
+<h3 class=fn>bool <a name="createObjectWrapper"></a>TQAxFactory::createObjectWrapper ( <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;object, IDispatch&nbsp;**&nbsp;wrapper )<tt> [virtual]</tt>
 </h3>
 
 <p> Reimplement this function to provide the COM object for <em>object</em>

@@ -4,7 +4,7 @@
 #include <ntqaccessible.h>
 #include <ntqconnection.h>
 #include <ntqguardedptr.h>
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqpoint.h>
 #include <ntqrect.h>
 #include <ntqsignalslotimp.h>

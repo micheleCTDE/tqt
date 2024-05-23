@@ -132,7 +132,7 @@ MakefileGenerator::generateMocList(const TQString &fn_target)
 	total_size_read += have_read);
     close(file);
 
-    bool ignore_qobject = FALSE;
+    bool ignore_tqobject = FALSE;
     int line_count = 1;
  /* qmake ignore TQ_OBJECT */
 #define COMP_LEN 9 //strlen("TQ_OBJECT")
@@ -154,7 +154,7 @@ MakefileGenerator::generateMocList(const TQString &fn_target)
 				    debug_msg(2, "Mocgen: %s:%d Found \"qmake ignore TQ_OBJECT\"",
 					      fn_target.latin1(), line_count);
 				    x += 20;
-				    ignore_qobject = TRUE;
+				    ignore_tqobject = TRUE;
 				}
 			    }
 			} else if(*(big_buffer + x) == '*') {
@@ -177,7 +177,7 @@ MakefileGenerator::generateMocList(const TQString &fn_target)
 	if(interesting) {
 	    int len = 0;
 	    if(!strncmp(big_buffer+x, "TQ_OBJECT", OBJ_LEN)) {
-		if(ignore_qobject) {
+		if(ignore_tqobject) {
 		    debug_msg(2, "Mocgen: %s:%d Ignoring TQ_OBJECT", fn_target.latin1(), line_count);
 		    interesting = FALSE;
 		}

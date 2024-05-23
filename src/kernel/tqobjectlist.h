@@ -42,7 +42,7 @@
 #define TQOBJECTLIST_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqptrlist.h"
 #endif // QT_H
 

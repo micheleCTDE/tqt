@@ -43,14 +43,14 @@ body { background: #ffffff; color: black; }
 
 void CanvasView::<a href="ntqscrollview.html#contentsContextMenuEvent">contentsContextMenuEvent</a>( <a href="qcontextmenuevent.html">TQContextMenuEvent</a> * )
 {
-    ((ChartForm*)<a href="ntqobject.html#parent">parent</a>())-&gt;optionsMenu-&gt;exec( TQCursor::<a href="ntqcursor.html#pos">pos</a>() );
+    ((ChartForm*)<a href="tqobject.html#parent">parent</a>())-&gt;optionsMenu-&gt;exec( TQCursor::<a href="ntqcursor.html#pos">pos</a>() );
 }
 
 
 void CanvasView::<a href="ntqscrollview.html#viewportResizeEvent">viewportResizeEvent</a>( <a href="qresizeevent.html">TQResizeEvent</a> *e )
 {
     <a href="qcanvasview.html#canvas">canvas</a>()-&gt;resize( e-&gt;<a href="qresizeevent.html#size">size</a>().width(), e-&gt;<a href="qresizeevent.html#size">size</a>().height() );
-    ((ChartForm*)<a href="ntqobject.html#parent">parent</a>())-&gt;drawElements();
+    ((ChartForm*)<a href="tqobject.html#parent">parent</a>())-&gt;drawElements();
 }
 
 
@@ -73,7 +73,7 @@ void CanvasView::<a href="ntqscrollview.html#contentsMouseMoveEvent">contentsMou
         <a href="ntqpoint.html">TQPoint</a> offset = e-&gt;<a href="qmouseevent.html#pos">pos</a>() - m_pos;
         m_movingItem-&gt;moveBy( offset.<a href="ntqpoint.html#x">x</a>(), offset.<a href="ntqpoint.html#y">y</a>() );
         m_pos = e-&gt;<a href="qmouseevent.html#pos">pos</a>();
-        ChartForm *form = (ChartForm*)<a href="ntqobject.html#parent">parent</a>();
+        ChartForm *form = (ChartForm*)<a href="tqobject.html#parent">parent</a>();
         form-&gt;setChanged( TRUE );
         int chartType = form-&gt;chartType();
         CanvasText *item = (CanvasText*)m_movingItem;

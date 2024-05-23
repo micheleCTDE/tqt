@@ -44,7 +44,7 @@
 #include "designerapp.h"
 
 #include <ntqtextstream.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqsettings.h>
 #include <ntqsplashscreen.h>
 #include <ntqdir.h>

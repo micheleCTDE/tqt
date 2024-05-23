@@ -2,7 +2,7 @@
 
 #include <ntqapplication.h>
 #include <ntqstyle.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqpushbutton.h>
 #include <ntqslider.h>
 #include <ntqdial.h>

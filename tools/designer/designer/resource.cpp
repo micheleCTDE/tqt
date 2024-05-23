@@ -67,8 +67,8 @@
 #include <ntqmenudata.h>
 #include <ntqmessagebox.h>
 #include <ntqmetaobject.h>
-#include <ntqobject.h>
-#include <ntqobjectlist.h>
+#include <tqobject.h>
+#include <tqobjectlist.h>
 #include <ntqtabbar.h>
 #ifndef TQT_NO_TABLE
 #include <ntqtable.h>

@@ -41,7 +41,7 @@
 #include <ntqrect.h>
 #include <ntqvaluelist.h>
 #include <ntqvariant.h>
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqlistview.h>
 #include <ntqptrlist.h>
 #include <ntqmap.h>

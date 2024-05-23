@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqwindowdefs.h"
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqpaintdevice.h"
 #include "ntqpalette.h"
 #include "ntqfont.h"

@@ -30,7 +30,7 @@
 #include <ntqglobal.h>
 #include <ntqimage.h>
 #include <ntqmetaobject.h>  // All moc genereated code has this include
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqpainter.h>
 #include <ntqpixmap.h>
 #include <qplatformdefs.h>

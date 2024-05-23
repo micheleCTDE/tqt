@@ -43,7 +43,7 @@
 #define TQWINDOWDEFS_H
 
 #ifndef QT_H
-#include "ntqobjectdefs.h"
+#include "tqobjectdefs.h"
 #include "ntqstring.h"
 #include "ntqnamespace.h"
 #endif // QT_H

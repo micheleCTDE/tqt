@@ -46,7 +46,7 @@
 #include <ntqfile.h>
 #include <ntqtextstream.h>
 #include <ntqurl.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqfeatures.h>
 #include <ntqtextcodec.h>
 #include <ntqdom.h>

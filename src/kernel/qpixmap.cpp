@@ -46,7 +46,7 @@
 #include "ntqpainter.h"
 #include "ntqdatastream.h"
 #include "ntqbuffer.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 #include "ntqapplication.h"
 #include <private/qinternal_p.h>
 #include "ntqmime.h"

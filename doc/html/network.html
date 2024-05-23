@@ -144,7 +144,7 @@ on a FTP server):
 <p> <pre>
 TQUrlOperator op;
 
-MyClass::MyClass() : <a href="ntqobject.html">TQObject</a>(), op( "ftp://ftp.trolltech.com" )
+MyClass::MyClass() : <a href="tqobject.html">TQObject</a>(), op( "ftp://ftp.trolltech.com" )
 {
     connect( &amp;op, TQ_SIGNAL( newChildren( const <a href="ntqvaluelist.html">TQValueList</a>&lt;TQUrlInfo&gt; &amp;, TQNetworkOperation * ) ),
              this, TQ_SLOT( slotInsertEntries( const <a href="ntqvaluelist.html">TQValueList</a>&lt;TQUrlInfo&gt; &amp;, TQNetworkOperation * ) ) );

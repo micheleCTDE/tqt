@@ -68,7 +68,7 @@ use QPtrCollection and friends, all of which operate on pointers
 rather than values. This applies, for example, to all classes derived
 from \l TQObject. A TQObject does not have a copy constructor, so using
 it as value is impossible. You may choose to store pointers to
-QObjects in a QValueList, but using QPtrList directly seems to be the
+TQObjects in a QValueList, but using QPtrList directly seems to be the
 better choice for this kind of application domain. QPtrList, like all
 other QPtrCollection based containers, provides far more sanity
 checking than a speed-optimized value based container.

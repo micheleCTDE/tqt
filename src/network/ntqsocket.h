@@ -42,7 +42,7 @@
 #define TQSOCKET_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqiodevice.h"
 #include "ntqhostaddress.h" // int->TQHostAddress conversion
 #endif // QT_H

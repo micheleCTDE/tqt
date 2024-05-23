@@ -42,7 +42,7 @@
 #include <ntqdom.h>
 #include <ntqfile.h>
 #include <ntqfont.h>
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqrect.h>
 #include <ntqsizepolicy.h>
 

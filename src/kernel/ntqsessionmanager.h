@@ -42,7 +42,7 @@
 #define TQSESSIONMANAGER_H
 
 #ifndef QT_H
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqwindowdefs.h"
 #include "ntqstring.h"
 #include "ntqstringlist.h"

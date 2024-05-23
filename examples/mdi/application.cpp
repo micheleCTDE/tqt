@@ -30,7 +30,7 @@
 #include <ntqpainter.h>
 #include <ntqpaintdevicemetrics.h>
 #include <ntqwhatsthis.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqvbox.h>
 #include <ntqsimplerichtext.h>
 

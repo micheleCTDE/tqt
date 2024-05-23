@@ -37,7 +37,7 @@
 #include <ntqwidget.h>
 #include <ntqmap.h>
 #include <ntqguardedptr.h>
-#include <ntqobject.h>
+#include <tqobject.h>
 #include <ntqlayout.h>
 #include <ntqmap.h>
 #include <ntqwidgetlist.h>

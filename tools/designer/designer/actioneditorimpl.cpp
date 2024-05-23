@@ -48,7 +48,7 @@
 #include <ntqcheckbox.h>
 #include <ntqpushbutton.h>
 #include <ntqpopupmenu.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 
 ActionEditor::ActionEditor( TQWidget* parent,  const char* name, WFlags fl )
     : ActionEditorBase( parent, name, fl ), currentAction( 0 ), formWindow( 0 ),

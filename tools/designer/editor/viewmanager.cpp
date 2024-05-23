@@ -37,7 +37,7 @@
 #include <ntqlayout.h>
 #include <private/qrichtext_p.h>
 #include "paragdata.h"
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqlabel.h>
 #include <ntqtimer.h>
 

@@ -81,7 +81,7 @@
 #include "qsqldriverinterface_p.h"
 #include <private/qpluginmanager_p.h>
 #include <private/qsqlextension_p.h>
-#include "ntqobject.h"
+#include "tqobject.h"
 #include "ntqguardedptr.h"
 #include "ntqcleanuphandler.h"
 #include "ntqdict.h"

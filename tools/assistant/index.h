@@ -37,7 +37,7 @@
 #include <ntqstringlist.h>
 #include <ntqdict.h>
 #include <ntqdatastream.h>
-#include <ntqobject.h>
+#include <tqobject.h>
 
 struct Document {
     Document( int d, int f ) : docNumber( d ), frequency( f ) {}

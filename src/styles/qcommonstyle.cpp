@@ -172,7 +172,7 @@ static void tqt_style_control_element_data_null_cleanup() {
 
 #include <ntqmetaobject.h>
 
-// Keep in sync with duplicate definition in qobject.cpp
+// Keep in sync with duplicate definition in tqobject.cpp
 class TQStyleControlElementDataPrivate {
 	public:
 		bool isTQPushButton;

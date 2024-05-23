@@ -2750,26 +2750,26 @@ empty editor this method returns 1.
 </property>
 <property>
     <name>TQObject::name</name>
-    <doc href="ntqobject.html#name-prop">
+    <doc href="tqobject.html#name-prop">
 &lt;p&gt;This property holds the name of this object.
-&lt;p&gt;You can find an object by name (and type) using &lt;a href="ntqobject.html#child"&gt;child&lt;/a&gt;(). You can
-find a set of objects with &lt;a href="ntqobject.html#queryList"&gt;queryList&lt;/a&gt;().
-&lt;p&gt; The object name is set by the constructor or by the &lt;a href="ntqobject.html#setName"&gt;setName&lt;/a&gt;()
+&lt;p&gt;You can find an object by name (and type) using &lt;a href="tqobject.html#child"&gt;child&lt;/a&gt;(). You can
+find a set of objects with &lt;a href="tqobject.html#queryList"&gt;queryList&lt;/a&gt;().
+&lt;p&gt; The object name is set by the constructor or by the &lt;a href="tqobject.html#setName"&gt;setName&lt;/a&gt;()
 function. The object name is not very useful in the current
 version of Qt, but will become increasingly important in the
 future.
-&lt;p&gt; If the object does not have a name, the &lt;a href="ntqobject.html#name"&gt;name&lt;/a&gt;() function returns
+&lt;p&gt; If the object does not have a name, the &lt;a href="tqobject.html#name"&gt;name&lt;/a&gt;() function returns
 "unnamed", so printf() (used in &lt;a href="ntqapplication.html#qDebug"&gt;qDebug&lt;/a&gt;()) will not be asked to
 output a null pointer. If you want a null pointer to be returned
 for unnamed objects, you can call name( 0 ).
 &lt;p&gt; &lt;pre&gt;
         &lt;a href="ntqapplication.html#qDebug"&gt;qDebug&lt;/a&gt;( "MyClass::setPrecision(): (%s) invalid precision %f",
-                &lt;a href="ntqobject.html#name"&gt;name&lt;/a&gt;(), newPrecision );
+                &lt;a href="tqobject.html#name"&gt;name&lt;/a&gt;(), newPrecision );
     &lt;/pre&gt;
  
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqobject.html#className"&gt;className&lt;/a&gt;(), &lt;a href="ntqobject.html#child"&gt;child&lt;/a&gt;(), and &lt;a href="ntqobject.html#queryList"&gt;queryList&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqobject.html#className"&gt;className&lt;/a&gt;(), &lt;a href="tqobject.html#child"&gt;child&lt;/a&gt;(), and &lt;a href="tqobject.html#queryList"&gt;queryList&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqobject.html#setName"&gt;setName&lt;/a&gt;() and get this property's value with &lt;a href="ntqobject.html#name"&gt;name&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqobject.html#setName"&gt;setName&lt;/a&gt;() and get this property's value with &lt;a href="tqobject.html#name"&gt;name&lt;/a&gt;().
 </doc>
 </property>
 <property>

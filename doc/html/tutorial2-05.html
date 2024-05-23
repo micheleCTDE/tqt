@@ -163,7 +163,7 @@ toolbar buttons stay in sync and saves duplicating code.
 <p> <pre>        fileNewAction = new <a href="ntqaction.html">TQAction</a>(
                 "New Chart", TQPixmap( file_new ),
                 "&amp;New", CTRL+Key_N, this, "new" );
-        <a href="ntqobject.html#connect">connect</a>( fileNewAction, TQ_SIGNAL( <a href="ntqaction.html#activated">activated</a>() ), this, TQ_SLOT( fileNew() ) );
+        <a href="tqobject.html#connect">connect</a>( fileNewAction, TQ_SIGNAL( <a href="ntqaction.html#activated">activated</a>() ), this, TQ_SLOT( fileNew() ) );
 </pre>
 <p> When we construct an action we give it a name, an optional icon, a
 menu text, and an accelerator short-cut key (or 0 if no accelerator is
@@ -257,7 +257,7 @@ the settings. We attempt to read each possible file entry ("File1" to
 "File9"), and add each non-empty entry to the list of recently used
 files. If there are one or more recently used files we update the File
 menu by calling updateRecentFilesMenu(); (we'll review this later on).
-<p> <pre>        <a href="ntqobject.html#connect">connect</a>( chartGroup, TQ_SIGNAL( <a href="qactiongroup.html#selected">selected</a>(TQAction*) ),
+<p> <pre>        <a href="tqobject.html#connect">connect</a>( chartGroup, TQ_SIGNAL( <a href="qactiongroup.html#selected">selected</a>(TQAction*) ),
                  this, TQ_SLOT( updateChartType(TQAction*) ) );
 </pre>
 <p> Now that we have set the chart type (when we read it in as a user

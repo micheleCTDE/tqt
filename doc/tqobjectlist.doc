@@ -1,28 +1,28 @@
 /*!
-    \class QObjectList ntqobjectlist.h
-    \brief The QObjectList class is a QPtrList of QObjects.
+    \class TQObjectList tqobjectlist.h
+    \brief The TQObjectList class is a TQPtrList of TQObjects.
 
     \ingroup collection
     \ingroup tools
 
-    A QObjectList is a \link ntqptrlist.html
-    QPtrList\<TQObject\>\endlink. The list can be traversed using
+    A TQObjectList is a \link ntqptrlist.html
+    TQPtrList\<TQObject\>\endlink. The list can be traversed using
     inherited functions, e.g. getFirst(), next(), etc., or using a
-    QObjectListIterator iterator.
+    TQObjectListIterator iterator.
 
     See \l TQObject::queryList() for an example of use.
 
-    \sa QObjectListIterator TQObject 
+    \sa TQObjectListIterator TQObject 
 */
 
 /*!
-    \fn QObjectList::QObjectList()
+    \fn TQObjectList::TQObjectList()
 
     Constructs an empty TQObject list.
 */
 
 /*!
-    \fn QObjectList::QObjectList( const QObjectList &list )
+    \fn TQObjectList::TQObjectList( const TQObjectList &list )
 
     Constructs a copy of \a list.
 
@@ -31,7 +31,7 @@
 */
 
 /*!
-    \fn QObjectList::~QObjectList()
+    \fn TQObjectList::~TQObjectList()
 
     Removes all the object pointers from the list and destroys the
     list.
@@ -42,7 +42,7 @@
 */
 
 /*!
-    \fn QObjectList &QObjectList::operator=(const QObjectList &list)
+    \fn TQObjectList &TQObjectList::operator=(const TQObjectList &list)
 
     Assigns \a list to this list and returns a reference to this list.
 
@@ -53,30 +53,30 @@
 
 
 /*!
-    \class QObjectListIterator ntqobjectlist.h
-    \brief The QObjectListIterator class provides an iterator for
-    QObjectLists.
+    \class TQObjectListIterator tqobjectlist.h
+    \brief The TQObjectListIterator class provides an iterator for
+    TQObjectLists.
 
     \ingroup collection
     \ingroup tools
 
-    A QObjectListIterator iterator is a \link qptrlistiterator.html
-    QPtrListIterator\<TQObject\>\endlink.
+    A TQObjectListIterator iterator is a \link qptrlistiterator.html
+    TQPtrListIterator\<TQObject\>\endlink.
 
     See \l TQObject::queryList() for an example of use.
 
-    \sa QObjectList
+    \sa TQObjectList
 */
 
 /*!
-    \fn QObjectListIterator::QObjectListIterator( const QObjectList &list )
+    \fn TQObjectListIterator::TQObjectListIterator( const TQObjectList &list )
 
     Constructs an iterator for \a list. The current iterator item is
     set to point on the first item in the \a list.
 */
 
 /*!
-    \fn QObjectListIterator& QObjectListIterator::operator=( const QObjectListIterator &it )
+    \fn TQObjectListIterator& TQObjectListIterator::operator=( const TQObjectListIterator &it )
 
     Assignment. Makes a copy of the iterator \a it and returns a
     reference to this iterator.

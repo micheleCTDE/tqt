@@ -46,7 +46,7 @@
 #include <ntqcheckbox.h>
 #include <ntqfiledialog.h>
 #include <ntqcombobox.h>
-#include <ntqobjectlist.h>
+#include <tqobjectlist.h>
 #include <ntqheader.h>
 #include <ntqpushbutton.h>
 #include <ntqlabel.h>

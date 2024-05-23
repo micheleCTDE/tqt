@@ -49,7 +49,7 @@
 #include "ntqtooltip.h"
 #include "ntqwhatsthis.h"
 #include "ntqstatusbar.h"
-#include "ntqobjectlist.h"
+#include "tqobjectlist.h"
 
 
 /*!
