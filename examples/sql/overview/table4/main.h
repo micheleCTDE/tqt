@@ -11,11 +11,11 @@
 #include <ntqcombobox.h>
 #include <ntqmap.h>
 #include <ntqpainter.h>
-#include <ntqsqldatabase.h>
-#include <ntqsqlcursor.h>
-#include <ntqsqleditorfactory.h>
-#include <ntqsqlpropertymap.h>
-#include <ntqdatatable.h>
+#include <tqsqldatabase.h>
+#include <tqsqlcursor.h>
+#include <tqsqleditorfactory.h>
+#include <tqsqlpropertymap.h>
+#include <tqdatatable.h>
 #include "../connection.h"
 
 class StatusPicker : public TQComboBox

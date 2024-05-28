@@ -4,9 +4,9 @@ TARGET	 = qsqlite3
 CONFIG	+= qt plugin
 DESTDIR	 = ../../../sqldrivers
 
-HEADERS		= ../../../../src/sql/drivers/sqlite3/qsql_sqlite3.h
+HEADERS		= ../../../../src/sql/drivers/sqlite3/tqsql_sqlite3.h
 SOURCES		= smain.cpp \
-		  ../../../../src/sql/drivers/sqlite3/qsql_sqlite3.cpp
+		  ../../../../src/sql/drivers/sqlite3/tqsql_sqlite3.cpp
 
 unix {
 	OBJECTS_DIR = .obj

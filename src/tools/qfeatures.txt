@@ -56,7 +56,7 @@ SeeAlso: ???
 Feature: SQL_FORM
 Section: Database
 Requires: SQL PROPERTIES
-Name: QSqlForm
+Name: TQSqlForm
 SeeAlso: ???
 
 Feature: SQL_EDIT_WIDGETS

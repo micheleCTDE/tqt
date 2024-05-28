@@ -37,9 +37,9 @@
 #include "ntqfeatures.h"
 
 #ifndef TQT_NO_SQL
-#include <ntqdataview.h>
-#include <ntqdatabrowser.h>
-#include <ntqsqlcursor.h>
+#include <tqdataview.h>
+#include <tqdatabrowser.h>
+#include <tqsqlcursor.h>
 #include <ntqstring.h>
 
 class TQSqlDatabase;

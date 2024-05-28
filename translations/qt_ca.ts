@@ -370,7 +370,7 @@
     </message>
   </context>
   <context>
-    <name>QDataTable</name>
+    <name>TQDataTable</name>
     <message>
       <source>True</source>
       <translation>Cert</translation>
@@ -1569,7 +1569,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QSql</name>
+    <name>TQSql</name>
     <message>
       <source>Delete</source>
       <translation>Esborra</translation>

@@ -61,7 +61,7 @@
 #include <ntqevent.h>
 #include <ntqlistbox.h>
 #include <ntqstyle.h>
-#include <ntqdatatable.h>
+#include <tqdatatable.h>
 #include <ntqvalidator.h>
 
 #include <stdlib.h>

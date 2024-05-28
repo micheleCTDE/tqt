@@ -4,9 +4,9 @@ TARGET	 = qsqlpsql
 CONFIG	+= qt plugin
 DESTDIR	 = ../../../sqldrivers
 
-HEADERS		= ../../../../src/sql/drivers/psql/qsql_psql.h
+HEADERS		= ../../../../src/sql/drivers/psql/tqsql_psql.h
 SOURCES		= main.cpp \
-		  ../../../../src/sql/drivers/psql/qsql_psql.cpp
+		  ../../../../src/sql/drivers/psql/tqsql_psql.cpp
 unix {
 	OBJECTS_DIR	= .obj
 	!contains( LIBS, .*pq.* ) {

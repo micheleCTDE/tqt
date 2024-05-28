@@ -8,8 +8,8 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqsqldatabase.h>
-#include <ntqsqlquery.h>
+#include <tqsqldatabase.h>
+#include <tqsqlquery.h>
 #include "../connection.h"
 
 bool createConnections();

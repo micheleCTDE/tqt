@@ -40,7 +40,7 @@
 #include <ntqspinbox.h>
 #include <ntqlineedit.h>
 #include <ntqlayout.h>
-#include <ntqsqldatabase.h>
+#include <tqsqldatabase.h>
 
 DatabaseConnectionEditor::DatabaseConnectionEditor( DatabaseConnection* connection, TQWidget* parent,
 						    const char* name, bool modal, WFlags fl )

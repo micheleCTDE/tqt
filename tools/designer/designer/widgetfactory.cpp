@@ -61,7 +61,7 @@
 #include <ntqtable.h>
 #endif
 #ifndef TQT_NO_SQL
-#include <ntqdatatable.h>
+#include <tqdatatable.h>
 #endif
 #include <ntqdatetimeedit.h>
 #include <ntqlineedit.h>

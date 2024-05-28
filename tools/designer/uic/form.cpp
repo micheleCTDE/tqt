@@ -753,9 +753,9 @@ void Uic::createFormImpl( const TQDomElement &e )
     registerDatabases( e );
     dbConnections = unique( dbConnections );
     if ( dbConnections.count() )
-	globalIncludes += "ntqsqldatabase.h";
+	globalIncludes += "tqsqldatabase.h";
     if ( dbCursors.count() )
-	globalIncludes += "ntqsqlcursor.h";
+	globalIncludes += "tqsqlcursor.h";
     bool dbForm = FALSE;
     if ( dbForms[ "(default)" ].count() )
 	dbForm = TRUE;
@@ -769,8 +769,8 @@ void Uic::createFormImpl( const TQDomElement &e )
 	}
     }
     if ( dbForm || subDbForms ) {
-	globalIncludes += "ntqsqlform.h";
-	globalIncludes += "ntqsqlrecord.h";
+	globalIncludes += "tqsqlform.h";
+	globalIncludes += "tqsqlrecord.h";
     }
 
     // do the local includes afterwards, since global includes have priority on clashes

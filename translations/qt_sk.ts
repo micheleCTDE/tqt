@@ -371,7 +371,7 @@
     </message>
 </context>
 <context>
-    <name>QDataTable</name>
+    <name>TQDataTable</name>
     <message>
         <source>True</source>
         <translation>Pravda</translation>
@@ -1570,7 +1570,7 @@ Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
     </message>
 </context>
 <context>
-    <name>QSql</name>
+    <name>TQSql</name>
     <message>
         <source>Delete</source>
         <translation>Odstrániť</translation>

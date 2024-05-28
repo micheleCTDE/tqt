@@ -8,9 +8,9 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqsqldatabase.h>
-#include <ntqdatatable.h>
-#include <ntqsqlcursor.h>
+#include <tqsqldatabase.h>
+#include <tqdatatable.h>
+#include <tqsqlcursor.h>
 #include <ntqmessagebox.h>
 
 /* Modify the following to match your environment */

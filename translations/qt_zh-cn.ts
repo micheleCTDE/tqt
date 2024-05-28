@@ -368,7 +368,7 @@
     </message>
 </context>
 <context>
-    <name>QDataTable</name>
+    <name>TQDataTable</name>
     <message>
         <source>True</source>
         <translation>真</translation>
@@ -1559,7 +1559,7 @@ to
     </message>
 </context>
 <context>
-    <name>QSql</name>
+    <name>TQSql</name>
     <message>
         <source>Delete</source>
         <translation>删除</translation>

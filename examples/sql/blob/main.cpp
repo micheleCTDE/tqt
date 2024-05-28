@@ -8,9 +8,9 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqsqldatabase.h>
-#include <ntqsqlquery.h>
-#include <ntqsqlcursor.h>
+#include <tqsqldatabase.h>
+#include <tqsqlquery.h>
+#include <tqsqlcursor.h>
 #include <ntqfile.h>
 
 #define DRIVER       "TQPSQL7" /* see the TQt SQL documentation for a list of available drivers */

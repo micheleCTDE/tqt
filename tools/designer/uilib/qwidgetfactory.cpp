@@ -53,9 +53,9 @@
 #include <ntqdragobject.h>
 
 #ifndef TQT_NO_SQL
-#include <ntqsqlrecord.h>
-#include <ntqsqldatabase.h>
-#include <ntqdatatable.h>
+#include <tqsqlrecord.h>
+#include <tqsqldatabase.h>
+#include <tqdatatable.h>
 #endif
 
 // include all TQt widgets we support

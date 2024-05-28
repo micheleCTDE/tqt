@@ -520,8 +520,8 @@ than lines, a scrollbar is added.
 </doc>
 </property>
 <property>
-    <name>QDataBrowser::autoEdit</name>
-    <doc href="ntqdatabrowser.html#autoEdit-prop">
+    <name>TQDataBrowser::autoEdit</name>
+    <doc href="tqdatabrowser.html#autoEdit-prop">
 &lt;p&gt;This property holds whether the browser automatically applies edits.
 &lt;p&gt;The default value for this property is TRUE. When the user begins
 an insertion or an update on a form there are two possible
@@ -531,110 +531,110 @@ outcomes when they navigate to another record:
 &lt;li&gt; the insert or update is discarded -- this occurs if autoEdit is FALSE
 &lt;/ul&gt;
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatabrowser.html#setAutoEdit"&gt;setAutoEdit&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatabrowser.html#autoEdit"&gt;autoEdit&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setAutoEdit"&gt;setAutoEdit&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#autoEdit"&gt;autoEdit&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataBrowser::boundaryChecking</name>
-    <doc href="ntqdatabrowser.html#boundaryChecking-prop">
+    <name>TQDataBrowser::boundaryChecking</name>
+    <doc href="tqdatabrowser.html#boundaryChecking-prop">
 &lt;p&gt;This property holds whether boundary checking is active.
 &lt;p&gt;When boundary checking is active (the default), signals are
 emitted indicating the current position of the default cursor.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatabrowser.html#boundary"&gt;boundary&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#boundary"&gt;boundary&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatabrowser.html#setBoundaryChecking"&gt;setBoundaryChecking&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatabrowser.html#boundaryChecking"&gt;boundaryChecking&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setBoundaryChecking"&gt;setBoundaryChecking&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#boundaryChecking"&gt;boundaryChecking&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataBrowser::confirmCancels</name>
-    <doc href="ntqdatabrowser.html#confirmCancels-prop">
+    <name>TQDataBrowser::confirmCancels</name>
+    <doc href="tqdatabrowser.html#confirmCancels-prop">
 &lt;p&gt;This property holds whether the browser confirms cancel operations.
 &lt;p&gt;If this property is TRUE, all cancels must be confirmed by the
 user through a message box (this behavior can be changed by
-overriding the &lt;a href="ntqdatabrowser.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;() function), otherwise all cancels
+overriding the &lt;a href="tqdatabrowser.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;() function), otherwise all cancels
 occur immediately. The default is FALSE.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt; and &lt;a href="ntqdatabrowser.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt; and &lt;a href="tqdatabrowser.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatabrowser.html#setConfirmCancels"&gt;setConfirmCancels&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatabrowser.html#confirmCancels"&gt;confirmCancels&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setConfirmCancels"&gt;setConfirmCancels&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#confirmCancels"&gt;confirmCancels&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataBrowser::confirmDelete</name>
-    <doc href="ntqdatabrowser.html#confirmDelete-prop">
+    <name>TQDataBrowser::confirmDelete</name>
+    <doc href="tqdatabrowser.html#confirmDelete-prop">
 &lt;p&gt;This property holds whether the browser confirms deletions.
 &lt;p&gt;If this property is TRUE, the browser confirms deletions,
 otherwise deletions happen immediately.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, and &lt;a href="ntqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, and &lt;a href="tqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatabrowser.html#setConfirmDelete"&gt;setConfirmDelete&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatabrowser.html#confirmDelete"&gt;confirmDelete&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setConfirmDelete"&gt;setConfirmDelete&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#confirmDelete"&gt;confirmDelete&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataBrowser::confirmEdits</name>
-    <doc href="ntqdatabrowser.html#confirmEdits-prop">
+    <name>TQDataBrowser::confirmEdits</name>
+    <doc href="tqdatabrowser.html#confirmEdits-prop">
 &lt;p&gt;This property holds whether the browser confirms edits.
 &lt;p&gt;If this property is TRUE, the browser confirms all edit operations
 (insertions, updates and deletions), otherwise all edit operations
 happen immediately. Confirmation is achieved by presenting the
 user with a message box -- this behavior can be changed by
-reimplementing the &lt;a href="ntqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function,
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;(), &lt;a href="ntqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, and &lt;a href="ntqdatabrowser.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
+reimplementing the &lt;a href="tqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function,
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;(), &lt;a href="tqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, and &lt;a href="tqdatabrowser.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatabrowser.html#setConfirmEdits"&gt;setConfirmEdits&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatabrowser.html#confirmEdits"&gt;confirmEdits&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setConfirmEdits"&gt;setConfirmEdits&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#confirmEdits"&gt;confirmEdits&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataBrowser::confirmInsert</name>
-    <doc href="ntqdatabrowser.html#confirmInsert-prop">
+    <name>TQDataBrowser::confirmInsert</name>
+    <doc href="tqdatabrowser.html#confirmInsert-prop">
 &lt;p&gt;This property holds whether the data browser confirms insertions.
 &lt;p&gt;If this property is TRUE, the browser confirms insertions,
 otherwise insertions happen immediately.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;, and &lt;a href="ntqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;, and &lt;a href="tqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatabrowser.html#setConfirmInsert"&gt;setConfirmInsert&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatabrowser.html#confirmInsert"&gt;confirmInsert&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setConfirmInsert"&gt;setConfirmInsert&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#confirmInsert"&gt;confirmInsert&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataBrowser::confirmUpdate</name>
-    <doc href="ntqdatabrowser.html#confirmUpdate-prop">
+    <name>TQDataBrowser::confirmUpdate</name>
+    <doc href="tqdatabrowser.html#confirmUpdate-prop">
 &lt;p&gt;This property holds whether the browser confirms updates.
 &lt;p&gt;If this property is TRUE, the browser confirms updates, otherwise
 updates happen immediately.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="ntqdatabrowser.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;, and &lt;a href="ntqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;, and &lt;a href="tqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatabrowser.html#setConfirmUpdate"&gt;setConfirmUpdate&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatabrowser.html#confirmUpdate"&gt;confirmUpdate&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setConfirmUpdate"&gt;setConfirmUpdate&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#confirmUpdate"&gt;confirmUpdate&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataBrowser::filter</name>
-    <doc href="ntqdatabrowser.html#filter-prop">
+    <name>TQDataBrowser::filter</name>
+    <doc href="tqdatabrowser.html#filter-prop">
 &lt;p&gt;This property holds the data browser's filter.
 &lt;p&gt;The filter applies to the data shown in the browser. Call
-&lt;a href="ntqdatabrowser.html#refresh"&gt;refresh&lt;/a&gt;() to apply the new filter. A filter is a string containing
+&lt;a href="tqdatabrowser.html#refresh"&gt;refresh&lt;/a&gt;() to apply the new filter. A filter is a string containing
 a SQL WHERE clause without the WHERE keyword, e.g. "id&gt;1000",
 "name LIKE 'A%'", etc.
 &lt;p&gt; There is no default filter.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatabrowser.html#sort-prop"&gt;sort&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#sort-prop"&gt;sort&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatabrowser.html#setFilter"&gt;setFilter&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatabrowser.html#filter"&gt;filter&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setFilter"&gt;setFilter&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#filter"&gt;filter&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataBrowser::readOnly</name>
-    <doc href="ntqdatabrowser.html#readOnly-prop">
+    <name>TQDataBrowser::readOnly</name>
+    <doc href="tqdatabrowser.html#readOnly-prop">
 &lt;p&gt;This property holds whether the browser is read-only.
 &lt;p&gt;The default is FALSE, i.e. data can be edited. If the data browser
 is read-only, no database edits will be allowed.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatabrowser.html#setReadOnly"&gt;setReadOnly&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatabrowser.html#isReadOnly"&gt;isReadOnly&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setReadOnly"&gt;setReadOnly&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#isReadOnly"&gt;isReadOnly&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataBrowser::sort</name>
-    <doc href="ntqdatabrowser.html#sort-prop">
+    <name>TQDataBrowser::sort</name>
+    <doc href="tqdatabrowser.html#sort-prop">
 &lt;p&gt;This property holds the data browser's sort.
 &lt;p&gt;The data browser's sort affects the order in which records are
-viewed in the browser. Call &lt;a href="ntqdatabrowser.html#refresh"&gt;refresh&lt;/a&gt;() to apply the new sort.
+viewed in the browser. Call &lt;a href="tqdatabrowser.html#refresh"&gt;refresh&lt;/a&gt;() to apply the new sort.
 &lt;p&gt; When retrieving the sort property, a string list is returned in
 the form 'fieldname order', e.g. 'id ASC', 'surname DESC'.
 &lt;p&gt; There is no default sort.
@@ -650,12 +650,12 @@ over a copy, e.g.
     &lt;/pre&gt;
  
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatabrowser.html#setSort"&gt;setSort&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatabrowser.html#sort"&gt;sort&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setSort"&gt;setSort&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#sort"&gt;sort&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::autoEdit</name>
-    <doc href="ntqdatatable.html#autoEdit-prop">
+    <name>TQDataTable::autoEdit</name>
+    <doc href="tqdatatable.html#autoEdit-prop">
 &lt;p&gt;This property holds whether the data table automatically applies edits.
 &lt;p&gt;The default value for this property is TRUE. When the user begins
 an insert or update in the table there are two possible outcomes
@@ -665,139 +665,139 @@ when they navigate to another record:
 &lt;li&gt; the insert or update is abandoned -- this occurs if autoEdit is FALSE
 &lt;/ol&gt;
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setAutoEdit"&gt;setAutoEdit&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#autoEdit"&gt;autoEdit&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setAutoEdit"&gt;setAutoEdit&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#autoEdit"&gt;autoEdit&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::confirmCancels</name>
-    <doc href="ntqdatatable.html#confirmCancels-prop">
+    <name>TQDataTable::confirmCancels</name>
+    <doc href="tqdatatable.html#confirmCancels-prop">
 &lt;p&gt;This property holds whether the data table confirms cancel operations.
 &lt;p&gt;If the confirmCancel property is TRUE, all cancels must be
 confirmed by the user through a message box (this behavior can be
-changed by overriding the &lt;a href="ntqdatatable.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;() function), otherwise all
+changed by overriding the &lt;a href="tqdatatable.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;() function), otherwise all
 cancels occur immediately. The default is FALSE.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatatable.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt; and &lt;a href="ntqdatatable.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatatable.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt; and &lt;a href="tqdatatable.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setConfirmCancels"&gt;setConfirmCancels&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#confirmCancels"&gt;confirmCancels&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setConfirmCancels"&gt;setConfirmCancels&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#confirmCancels"&gt;confirmCancels&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::confirmDelete</name>
-    <doc href="ntqdatatable.html#confirmDelete-prop">
+    <name>TQDataTable::confirmDelete</name>
+    <doc href="tqdatatable.html#confirmDelete-prop">
 &lt;p&gt;This property holds whether the data table confirms delete operations.
 &lt;p&gt;If the confirmDelete property is TRUE, all deletions must be
 confirmed by the user through a message box (this behaviour can be
-changed by overriding the &lt;a href="ntqdatatable.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function), otherwise all
+changed by overriding the &lt;a href="tqdatatable.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function), otherwise all
 delete operations occur immediately.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="ntqdatatable.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="ntqdatatable.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, and &lt;a href="ntqdatatable.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, and &lt;a href="tqdatatable.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setConfirmDelete"&gt;setConfirmDelete&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#confirmDelete"&gt;confirmDelete&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setConfirmDelete"&gt;setConfirmDelete&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#confirmDelete"&gt;confirmDelete&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::confirmEdits</name>
-    <doc href="ntqdatatable.html#confirmEdits-prop">
+    <name>TQDataTable::confirmEdits</name>
+    <doc href="tqdatatable.html#confirmEdits-prop">
 &lt;p&gt;This property holds whether the data table confirms edit operations.
 &lt;p&gt;If the confirmEdits property is TRUE, the data table confirms all
 edit operations (inserts, updates and deletes). Finer control of
-edit confirmation can be achieved using &lt;a href="ntqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="ntqdatatable.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="ntqdatatable.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt; and &lt;a href="ntqdatatable.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="ntqdatatable.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="ntqdatatable.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, and &lt;a href="ntqdatatable.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
+edit confirmation can be achieved using &lt;a href="tqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt; and &lt;a href="tqdatatable.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, and &lt;a href="tqdatatable.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setConfirmEdits"&gt;setConfirmEdits&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#confirmEdits"&gt;confirmEdits&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setConfirmEdits"&gt;setConfirmEdits&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#confirmEdits"&gt;confirmEdits&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::confirmInsert</name>
-    <doc href="ntqdatatable.html#confirmInsert-prop">
+    <name>TQDataTable::confirmInsert</name>
+    <doc href="tqdatatable.html#confirmInsert-prop">
 &lt;p&gt;This property holds whether the data table confirms insert operations.
 &lt;p&gt;If the confirmInsert property is TRUE, all insertions must be
 confirmed by the user through a message box (this behaviour can be
-changed by overriding the &lt;a href="ntqdatatable.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function), otherwise all
+changed by overriding the &lt;a href="tqdatatable.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function), otherwise all
 insert operations occur immediately.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="ntqdatatable.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="ntqdatatable.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, and &lt;a href="ntqdatatable.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, and &lt;a href="tqdatatable.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setConfirmInsert"&gt;setConfirmInsert&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#confirmInsert"&gt;confirmInsert&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setConfirmInsert"&gt;setConfirmInsert&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#confirmInsert"&gt;confirmInsert&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::confirmUpdate</name>
-    <doc href="ntqdatatable.html#confirmUpdate-prop">
+    <name>TQDataTable::confirmUpdate</name>
+    <doc href="tqdatatable.html#confirmUpdate-prop">
 &lt;p&gt;This property holds whether the data table confirms update operations.
 &lt;p&gt;If the confirmUpdate property is TRUE, all updates must be
 confirmed by the user through a message box (this behaviour can be
-changed by overriding the &lt;a href="ntqdatatable.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function), otherwise all
+changed by overriding the &lt;a href="tqdatatable.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function), otherwise all
 update operations occur immediately.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="ntqdatatable.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="ntqdatatable.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, and &lt;a href="ntqdatatable.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, and &lt;a href="tqdatatable.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setConfirmUpdate"&gt;setConfirmUpdate&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#confirmUpdate"&gt;confirmUpdate&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setConfirmUpdate"&gt;setConfirmUpdate&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#confirmUpdate"&gt;confirmUpdate&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::dateFormat</name>
-    <doc href="ntqdatatable.html#dateFormat-prop">
+    <name>TQDataTable::dateFormat</name>
+    <doc href="tqdatatable.html#dateFormat-prop">
 &lt;p&gt;This property holds the format used for displaying date/time values.
 &lt;p&gt;The dateFormat property is used for displaying date/time values in
 the table. The default value is &lt;a href="ntqt.html#DateFormat-enum"&gt;TQt::LocalDate&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setDateFormat"&gt;setDateFormat&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#dateFormat"&gt;dateFormat&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setDateFormat"&gt;setDateFormat&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#dateFormat"&gt;dateFormat&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::falseText</name>
-    <doc href="ntqdatatable.html#falseText-prop">
+    <name>TQDataTable::falseText</name>
+    <doc href="tqdatatable.html#falseText-prop">
 &lt;p&gt;This property holds the text used to represent false values.
 &lt;p&gt;The falseText property will be used to represent NULL values in
 the table. The default value is "False".
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setFalseText"&gt;setFalseText&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#falseText"&gt;falseText&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setFalseText"&gt;setFalseText&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#falseText"&gt;falseText&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::filter</name>
-    <doc href="ntqdatatable.html#filter-prop">
+    <name>TQDataTable::filter</name>
+    <doc href="tqdatatable.html#filter-prop">
 &lt;p&gt;This property holds the data filter for the data table.
 &lt;p&gt;The filter applies to the data shown in the table. To view data
-with a new filter, use &lt;a href="ntqdatatable.html#refresh"&gt;refresh&lt;/a&gt;(). A filter string is an SQL WHERE
+with a new filter, use &lt;a href="tqdatatable.html#refresh"&gt;refresh&lt;/a&gt;(). A filter string is an SQL WHERE
 clause without the WHERE keyword.
 &lt;p&gt; There is no default filter.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatatable.html#sort-prop"&gt;sort&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatatable.html#sort-prop"&gt;sort&lt;/a&gt;.
 
 &lt;p&gt; 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setFilter"&gt;setFilter&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#filter"&gt;filter&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setFilter"&gt;setFilter&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#filter"&gt;filter&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::nullText</name>
-    <doc href="ntqdatatable.html#nullText-prop">
+    <name>TQDataTable::nullText</name>
+    <doc href="tqdatatable.html#nullText-prop">
 &lt;p&gt;This property holds the text used to represent NULL values.
 &lt;p&gt;The nullText property will be used to represent NULL values in the
 table. The default value is provided by the cursor's driver.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setNullText"&gt;setNullText&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#nullText"&gt;nullText&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setNullText"&gt;setNullText&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#nullText"&gt;nullText&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::numCols</name>
-    <doc href="ntqdatatable.html#numCols-prop">
+    <name>TQDataTable::numCols</name>
+    <doc href="tqdatatable.html#numCols-prop">
 &lt;p&gt;This property holds the number of columns in the table.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqdatatable.html#numCols"&gt;numCols&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqdatatable.html#numCols"&gt;numCols&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::numRows</name>
-    <doc href="ntqdatatable.html#numRows-prop">
+    <name>TQDataTable::numRows</name>
+    <doc href="tqdatatable.html#numRows-prop">
 &lt;p&gt;This property holds the number of rows in the table.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqdatatable.html#numRows"&gt;numRows&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqdatatable.html#numRows"&gt;numRows&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::sort</name>
-    <doc href="ntqdatatable.html#sort-prop">
+    <name>TQDataTable::sort</name>
+    <doc href="tqdatatable.html#sort-prop">
 &lt;p&gt;This property holds the data table's sort.
 &lt;p&gt;The table's sort affects the order in which data records are
-displayed in the table. To apply a sort, use &lt;a href="ntqdatatable.html#refresh"&gt;refresh&lt;/a&gt;().
+displayed in the table. To apply a sort, use &lt;a href="tqdatatable.html#refresh"&gt;refresh&lt;/a&gt;().
 &lt;p&gt; When examining the sort property, a string list is returned with
 each item having the form 'fieldname order' (e.g., 'id ASC',
 'surname DESC').
@@ -813,19 +813,19 @@ iterate over a copy, e.g.
     }
     &lt;/pre&gt;
  
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdatatable.html#filter-prop"&gt;filter&lt;/a&gt; and &lt;a href="ntqdatatable.html#refresh"&gt;refresh&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatatable.html#filter-prop"&gt;filter&lt;/a&gt; and &lt;a href="tqdatatable.html#refresh"&gt;refresh&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setSort"&gt;setSort&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#sort"&gt;sort&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setSort"&gt;setSort&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#sort"&gt;sort&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDataTable::trueText</name>
-    <doc href="ntqdatatable.html#trueText-prop">
+    <name>TQDataTable::trueText</name>
+    <doc href="tqdatatable.html#trueText-prop">
 &lt;p&gt;This property holds the text used to represent true values.
 &lt;p&gt;The trueText property will be used to represent NULL values in the
 table. The default value is "True".
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdatatable.html#setTrueText"&gt;setTrueText&lt;/a&gt;() and get this property's value with &lt;a href="ntqdatatable.html#trueText"&gt;trueText&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setTrueText"&gt;setTrueText&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#trueText"&gt;trueText&lt;/a&gt;().
 </doc>
 </property>
 <property>
@@ -3498,8 +3498,8 @@ side). The possible orientations are &lt;a href="ntqt.html#Orientation-enum"&gt;
 </doc>
 </property>
 <property>
-    <name>QSqlDatabase::connectOptions</name>
-    <doc href="ntqsqldatabase.html#connectOptions-prop">
+    <name>TQSqlDatabase::connectOptions</name>
+    <doc href="tqsqldatabase.html#connectOptions-prop">
 &lt;p&gt;This property holds the database connect options.
 &lt;p&gt;The format of the options string is a semi-colon separated list of
 option names or option = value pairs. The options depend on the
@@ -3578,12 +3578,12 @@ information about the different options. The options will be set
 prior to opening the database connection. Setting new options
 without re-opening the connection does nothing.
 &lt;p&gt; &lt;p&gt;See also 
-&lt;p&gt;Set this property's value with &lt;a href="ntqsqldatabase.html#setConnectOptions"&gt;setConnectOptions&lt;/a&gt;() and get this property's value with &lt;a href="ntqsqldatabase.html#connectOptions"&gt;connectOptions&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqsqldatabase.html#setConnectOptions"&gt;setConnectOptions&lt;/a&gt;() and get this property's value with &lt;a href="tqsqldatabase.html#connectOptions"&gt;connectOptions&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSqlDatabase::databaseName</name>
-    <doc href="ntqsqldatabase.html#databaseName-prop">
+    <name>TQSqlDatabase::databaseName</name>
+    <doc href="tqsqldatabase.html#databaseName-prop">
 &lt;p&gt;This property holds the name of the database.
 &lt;p&gt;Note that the database name is the TNS Service Name for the &lt;a href="sql-driver.html#QOCI8"&gt;QOCI8&lt;/a&gt;
 (Oracle) driver.
@@ -3594,7 +3594,7 @@ to open a &lt;tt&gt;.mdb&lt;/tt&gt; file directly, instead of having to create a
 entry in the ODBC manager:
 &lt;p&gt; &lt;pre&gt;
     ...
-    db = QSqlDatabase::&lt;a href="ntqsqldatabase.html#addDatabase"&gt;addDatabase&lt;/a&gt;( "QODBC3" );
+    db = TQSqlDatabase::&lt;a href="tqsqldatabase.html#addDatabase"&gt;addDatabase&lt;/a&gt;( "QODBC3" );
     db-&amp;gt;setDatabaseName( "DRIVER={Microsoft Access Driver (*.mdb)};FIL={MS Access};DBQ=myaccessfile.mdb" );
     if ( db-&amp;gt;open() ) {
         // success!
@@ -3605,47 +3605,47 @@ entry in the ODBC manager:
 ("FIL" is the required spelling in Microsoft's API.)
 &lt;p&gt; There is no default value.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqsqldatabase.html#setDatabaseName"&gt;setDatabaseName&lt;/a&gt;() and get this property's value with &lt;a href="ntqsqldatabase.html#databaseName"&gt;databaseName&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqsqldatabase.html#setDatabaseName"&gt;setDatabaseName&lt;/a&gt;() and get this property's value with &lt;a href="tqsqldatabase.html#databaseName"&gt;databaseName&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSqlDatabase::hostName</name>
-    <doc href="ntqsqldatabase.html#hostName-prop">
+    <name>TQSqlDatabase::hostName</name>
+    <doc href="tqsqldatabase.html#hostName-prop">
 &lt;p&gt;This property holds the host name where the database resides.
 &lt;p&gt;There is no default value.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqsqldatabase.html#setHostName"&gt;setHostName&lt;/a&gt;() and get this property's value with &lt;a href="ntqsqldatabase.html#hostName"&gt;hostName&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqsqldatabase.html#setHostName"&gt;setHostName&lt;/a&gt;() and get this property's value with &lt;a href="tqsqldatabase.html#hostName"&gt;hostName&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSqlDatabase::password</name>
-    <doc href="ntqsqldatabase.html#password-prop">
+    <name>TQSqlDatabase::password</name>
+    <doc href="tqsqldatabase.html#password-prop">
 &lt;p&gt;This property holds the password used to connect to the database.
 &lt;p&gt;There is no default value.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; This function stores the password in plain text within
-Qt. Use the &lt;a href="ntqsqldatabase.html#open"&gt;open&lt;/a&gt;() call that takes a password as parameter to
+Qt. Use the &lt;a href="tqsqldatabase.html#open"&gt;open&lt;/a&gt;() call that takes a password as parameter to
 avoid this behaviour.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqsqldatabase.html#open"&gt;open&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqsqldatabase.html#open"&gt;open&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqsqldatabase.html#setPassword"&gt;setPassword&lt;/a&gt;() and get this property's value with &lt;a href="ntqsqldatabase.html#password"&gt;password&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqsqldatabase.html#setPassword"&gt;setPassword&lt;/a&gt;() and get this property's value with &lt;a href="tqsqldatabase.html#password"&gt;password&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSqlDatabase::port</name>
-    <doc href="ntqsqldatabase.html#port-prop">
+    <name>TQSqlDatabase::port</name>
+    <doc href="tqsqldatabase.html#port-prop">
 &lt;p&gt;This property holds the port used to connect to the database.
 &lt;p&gt;There is no default value.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqsqldatabase.html#setPort"&gt;setPort&lt;/a&gt;() and get this property's value with &lt;a href="ntqsqldatabase.html#port"&gt;port&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqsqldatabase.html#setPort"&gt;setPort&lt;/a&gt;() and get this property's value with &lt;a href="tqsqldatabase.html#port"&gt;port&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSqlDatabase::userName</name>
-    <doc href="ntqsqldatabase.html#userName-prop">
+    <name>TQSqlDatabase::userName</name>
+    <doc href="tqsqldatabase.html#userName-prop">
 &lt;p&gt;This property holds the user name connected to the database.
 &lt;p&gt;There is no default value.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqsqldatabase.html#setUserName"&gt;setUserName&lt;/a&gt;() and get this property's value with &lt;a href="ntqsqldatabase.html#userName"&gt;userName&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqsqldatabase.html#setUserName"&gt;setUserName&lt;/a&gt;() and get this property's value with &lt;a href="tqsqldatabase.html#userName"&gt;userName&lt;/a&gt;().
 </doc>
 </property>
 <property>

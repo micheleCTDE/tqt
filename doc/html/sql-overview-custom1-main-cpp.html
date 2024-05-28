@@ -94,23 +94,23 @@ TQString <a name="f19"></a>CustomEdit::upperLine() const
     grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( saveButton,    3, 0 );
     grid-&gt;<a href="ntqlayout.html#activate">activate</a>();
 
-    staffCursor = new <a href="ntqsqlcursor.html">TQSqlCursor</a>( "staff" );
-    staffCursor-&gt;<a href="ntqsqlcursor.html#setTrimmed">setTrimmed</a>( "forename", TRUE );
-    staffCursor-&gt;<a href="ntqsqlcursor.html#setTrimmed">setTrimmed</a>( "surname",  TRUE );
-    idIndex = staffCursor-&gt;<a href="ntqsqlcursor.html#index">index</a>( "id" );
-    staffCursor-&gt;<a href="ntqsqlcursor.html#select">select</a>( idIndex );
-    staffCursor-&gt;<a href="ntqsqlquery.html#first">first</a>();
+    staffCursor = new <a href="tqsqlcursor.html">TQSqlCursor</a>( "staff" );
+    staffCursor-&gt;<a href="tqsqlcursor.html#setTrimmed">setTrimmed</a>( "forename", TRUE );
+    staffCursor-&gt;<a href="tqsqlcursor.html#setTrimmed">setTrimmed</a>( "surname",  TRUE );
+    idIndex = staffCursor-&gt;<a href="tqsqlcursor.html#index">index</a>( "id" );
+    staffCursor-&gt;<a href="tqsqlcursor.html#select">select</a>( idIndex );
+    staffCursor-&gt;<a href="tqsqlquery.html#first">first</a>();
 
-    propMap = new <a href="ntqsqlpropertymap.html">TQSqlPropertyMap</a>;
-    propMap-&gt;<a href="ntqsqlpropertymap.html#insert">insert</a>( forenameEdit-&gt;<a href="tqobject.html#className">className</a>(), "upperLine" );
+    propMap = new <a href="tqsqlpropertymap.html">TQSqlPropertyMap</a>;
+    propMap-&gt;<a href="tqsqlpropertymap.html#insert">insert</a>( forenameEdit-&gt;<a href="tqobject.html#className">className</a>(), "upperLine" );
 
-    sqlForm = new <a href="ntqsqlform.html">TQSqlForm</a>( this );
-    sqlForm-&gt;<a href="ntqsqlform.html#setRecord">setRecord</a>( staffCursor-&gt;<a href="ntqsqlcursor.html#primeUpdate">primeUpdate</a>() );
-    sqlForm-&gt;<a href="ntqsqlform.html#installPropertyMap">installPropertyMap</a>( propMap );
-    sqlForm-&gt;<a href="ntqsqlform.html#insert">insert</a>( forenameEdit, "forename" );
-    sqlForm-&gt;<a href="ntqsqlform.html#insert">insert</a>( surnameEdit, "surname" );
-    sqlForm-&gt;<a href="ntqsqlform.html#insert">insert</a>( salaryEdit, "salary" );
-    sqlForm-&gt;<a href="ntqsqlform.html#readFields">readFields</a>();
+    sqlForm = new <a href="tqsqlform.html">TQSqlForm</a>( this );
+    sqlForm-&gt;<a href="tqsqlform.html#setRecord">setRecord</a>( staffCursor-&gt;<a href="tqsqlcursor.html#primeUpdate">primeUpdate</a>() );
+    sqlForm-&gt;<a href="tqsqlform.html#installPropertyMap">installPropertyMap</a>( propMap );
+    sqlForm-&gt;<a href="tqsqlform.html#insert">insert</a>( forenameEdit, "forename" );
+    sqlForm-&gt;<a href="tqsqlform.html#insert">insert</a>( surnameEdit, "surname" );
+    sqlForm-&gt;<a href="tqsqlform.html#insert">insert</a>( salaryEdit, "salary" );
+    sqlForm-&gt;<a href="tqsqlform.html#readFields">readFields</a>();
 }
 
 
@@ -122,10 +122,10 @@ FormDialog::~FormDialog()
 
 void <a name="f21"></a>FormDialog::save()
 {
-    sqlForm-&gt;<a href="ntqsqlform.html#writeFields">writeFields</a>();
-    staffCursor-&gt;<a href="ntqsqlcursor.html#update">update</a>();
-    staffCursor-&gt;<a href="ntqsqlcursor.html#select">select</a>( idIndex );
-    staffCursor-&gt;<a href="ntqsqlquery.html#first">first</a>();
+    sqlForm-&gt;<a href="tqsqlform.html#writeFields">writeFields</a>();
+    staffCursor-&gt;<a href="tqsqlcursor.html#update">update</a>();
+    staffCursor-&gt;<a href="tqsqlcursor.html#select">select</a>( idIndex );
+    staffCursor-&gt;<a href="tqsqlquery.html#first">first</a>();
 }
 
 

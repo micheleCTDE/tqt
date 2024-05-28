@@ -13,10 +13,10 @@
 #include <ntqlayout.h>
 #include <ntqlineedit.h>
 #include <ntqpushbutton.h>
-#include <ntqsqldatabase.h>
-#include <ntqsqlcursor.h>
-#include <ntqsqlform.h>
-#include <ntqsqlpropertymap.h>
+#include <tqsqldatabase.h>
+#include <tqsqlcursor.h>
+#include <tqsqlform.h>
+#include <tqsqlpropertymap.h>
 #include "../connection.h"
 
 class CustomEdit : public TQLineEdit

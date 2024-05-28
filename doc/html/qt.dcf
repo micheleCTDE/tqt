@@ -1409,79 +1409,79 @@
     <section ref="qcustommenuitem-members.html" title="List of All Member Functions"/>
     <section ref="qmenudata-h.html" title="Header File"/>
 </section>
-<section ref="ntqdatabrowser.html" title="QDataBrowser Class Reference">
-    <keyword ref="ntqdatabrowser.html">QDataBrowser</keyword>
-    <keyword ref="ntqdatabrowser.html#Boundary">Boundary</keyword>
-    <keyword ref="ntqdatabrowser.html#autoEdit">autoEdit</keyword>
-    <keyword ref="ntqdatabrowser.html#autoEdit-prop">autoEdit</keyword>
-    <keyword ref="ntqdatabrowser.html#beforeDelete">beforeDelete</keyword>
-    <keyword ref="ntqdatabrowser.html#beforeInsert">beforeInsert</keyword>
-    <keyword ref="ntqdatabrowser.html#beforeUpdate">beforeUpdate</keyword>
-    <keyword ref="ntqdatabrowser.html#boundary">boundary</keyword>
-    <keyword ref="ntqdatabrowser.html#boundaryChecking">boundaryChecking</keyword>
-    <keyword ref="ntqdatabrowser.html#boundaryChecking-prop">boundaryChecking</keyword>
-    <keyword ref="ntqdatabrowser.html#clearValues">clearValues</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmCancel">confirmCancel</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmCancels">confirmCancels</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmCancels-prop">confirmCancels</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmDelete">confirmDelete</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmDelete-prop">confirmDelete</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmEdit">confirmEdit</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmEdits">confirmEdits</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmEdits-prop">confirmEdits</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmInsert">confirmInsert</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmInsert-prop">confirmInsert</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmUpdate">confirmUpdate</keyword>
-    <keyword ref="ntqdatabrowser.html#confirmUpdate-prop">confirmUpdate</keyword>
-    <keyword ref="ntqdatabrowser.html#currentChanged">currentChanged</keyword>
-    <keyword ref="ntqdatabrowser.html#currentEdited">currentEdited</keyword>
-    <keyword ref="ntqdatabrowser.html#cursorChanged">cursorChanged</keyword>
-    <keyword ref="ntqdatabrowser.html#del">del</keyword>
-    <keyword ref="ntqdatabrowser.html#deleteCurrent">deleteCurrent</keyword>
-    <keyword ref="ntqdatabrowser.html#filter">filter</keyword>
-    <keyword ref="ntqdatabrowser.html#filter-prop">filter</keyword>
-    <keyword ref="ntqdatabrowser.html#first">first</keyword>
-    <keyword ref="ntqdatabrowser.html#firstRecordAvailable">firstRecordAvailable</keyword>
-    <keyword ref="ntqdatabrowser.html#form">form</keyword>
-    <keyword ref="ntqdatabrowser.html#handleError">handleError</keyword>
-    <keyword ref="ntqdatabrowser.html#insert">insert</keyword>
-    <keyword ref="ntqdatabrowser.html#insertCurrent">insertCurrent</keyword>
-    <keyword ref="ntqdatabrowser.html#isReadOnly">isReadOnly</keyword>
-    <keyword ref="ntqdatabrowser.html#last">last</keyword>
-    <keyword ref="ntqdatabrowser.html#lastRecordAvailable">lastRecordAvailable</keyword>
-    <keyword ref="ntqdatabrowser.html#next">next</keyword>
-    <keyword ref="ntqdatabrowser.html#nextRecordAvailable">nextRecordAvailable</keyword>
-    <keyword ref="ntqdatabrowser.html#prev">prev</keyword>
-    <keyword ref="ntqdatabrowser.html#prevRecordAvailable">prevRecordAvailable</keyword>
-    <keyword ref="ntqdatabrowser.html#primeDelete">primeDelete</keyword>
-    <keyword ref="ntqdatabrowser.html#primeInsert">primeInsert</keyword>
-    <keyword ref="ntqdatabrowser.html#primeUpdate">primeUpdate</keyword>
-    <keyword ref="ntqdatabrowser.html#readFields">readFields</keyword>
-    <keyword ref="ntqdatabrowser.html#readOnly-prop">readOnly</keyword>
-    <keyword ref="ntqdatabrowser.html#refresh">refresh</keyword>
-    <keyword ref="ntqdatabrowser.html#seek">seek</keyword>
-    <keyword ref="ntqdatabrowser.html#setAutoEdit">setAutoEdit</keyword>
-    <keyword ref="ntqdatabrowser.html#setBoundaryChecking">setBoundaryChecking</keyword>
-    <keyword ref="ntqdatabrowser.html#setConfirmCancels">setConfirmCancels</keyword>
-    <keyword ref="ntqdatabrowser.html#setConfirmDelete">setConfirmDelete</keyword>
-    <keyword ref="ntqdatabrowser.html#setConfirmEdits">setConfirmEdits</keyword>
-    <keyword ref="ntqdatabrowser.html#setConfirmInsert">setConfirmInsert</keyword>
-    <keyword ref="ntqdatabrowser.html#setConfirmUpdate">setConfirmUpdate</keyword>
-    <keyword ref="ntqdatabrowser.html#setFilter">setFilter</keyword>
-    <keyword ref="ntqdatabrowser.html#setForm">setForm</keyword>
-    <keyword ref="ntqdatabrowser.html#setReadOnly">setReadOnly</keyword>
-    <keyword ref="ntqdatabrowser.html#setSort">setSort</keyword>
-    <keyword ref="ntqdatabrowser.html#setSqlCursor">setSqlCursor</keyword>
-    <keyword ref="ntqdatabrowser.html#sort">sort</keyword>
-    <keyword ref="ntqdatabrowser.html#sort-prop">sort</keyword>
-    <keyword ref="ntqdatabrowser.html#sqlCursor">sqlCursor</keyword>
-    <keyword ref="ntqdatabrowser.html#update">update</keyword>
-    <keyword ref="ntqdatabrowser.html#updateBoundary">updateBoundary</keyword>
-    <keyword ref="ntqdatabrowser.html#updateCurrent">updateCurrent</keyword>
-    <keyword ref="ntqdatabrowser.html#writeFields">writeFields</keyword>
-    <keyword ref="ntqdatabrowser.html#~QDataBrowser">~QDataBrowser</keyword>
-    <section ref="qdatabrowser-members.html" title="List of All Member Functions"/>
-    <section ref="qdatabrowser-h.html" title="Header File"/>
+<section ref="tqdatabrowser.html" title="TQDataBrowser Class Reference">
+    <keyword ref="tqdatabrowser.html">TQDataBrowser</keyword>
+    <keyword ref="tqdatabrowser.html#Boundary">Boundary</keyword>
+    <keyword ref="tqdatabrowser.html#autoEdit">autoEdit</keyword>
+    <keyword ref="tqdatabrowser.html#autoEdit-prop">autoEdit</keyword>
+    <keyword ref="tqdatabrowser.html#beforeDelete">beforeDelete</keyword>
+    <keyword ref="tqdatabrowser.html#beforeInsert">beforeInsert</keyword>
+    <keyword ref="tqdatabrowser.html#beforeUpdate">beforeUpdate</keyword>
+    <keyword ref="tqdatabrowser.html#boundary">boundary</keyword>
+    <keyword ref="tqdatabrowser.html#boundaryChecking">boundaryChecking</keyword>
+    <keyword ref="tqdatabrowser.html#boundaryChecking-prop">boundaryChecking</keyword>
+    <keyword ref="tqdatabrowser.html#clearValues">clearValues</keyword>
+    <keyword ref="tqdatabrowser.html#confirmCancel">confirmCancel</keyword>
+    <keyword ref="tqdatabrowser.html#confirmCancels">confirmCancels</keyword>
+    <keyword ref="tqdatabrowser.html#confirmCancels-prop">confirmCancels</keyword>
+    <keyword ref="tqdatabrowser.html#confirmDelete">confirmDelete</keyword>
+    <keyword ref="tqdatabrowser.html#confirmDelete-prop">confirmDelete</keyword>
+    <keyword ref="tqdatabrowser.html#confirmEdit">confirmEdit</keyword>
+    <keyword ref="tqdatabrowser.html#confirmEdits">confirmEdits</keyword>
+    <keyword ref="tqdatabrowser.html#confirmEdits-prop">confirmEdits</keyword>
+    <keyword ref="tqdatabrowser.html#confirmInsert">confirmInsert</keyword>
+    <keyword ref="tqdatabrowser.html#confirmInsert-prop">confirmInsert</keyword>
+    <keyword ref="tqdatabrowser.html#confirmUpdate">confirmUpdate</keyword>
+    <keyword ref="tqdatabrowser.html#confirmUpdate-prop">confirmUpdate</keyword>
+    <keyword ref="tqdatabrowser.html#currentChanged">currentChanged</keyword>
+    <keyword ref="tqdatabrowser.html#currentEdited">currentEdited</keyword>
+    <keyword ref="tqdatabrowser.html#cursorChanged">cursorChanged</keyword>
+    <keyword ref="tqdatabrowser.html#del">del</keyword>
+    <keyword ref="tqdatabrowser.html#deleteCurrent">deleteCurrent</keyword>
+    <keyword ref="tqdatabrowser.html#filter">filter</keyword>
+    <keyword ref="tqdatabrowser.html#filter-prop">filter</keyword>
+    <keyword ref="tqdatabrowser.html#first">first</keyword>
+    <keyword ref="tqdatabrowser.html#firstRecordAvailable">firstRecordAvailable</keyword>
+    <keyword ref="tqdatabrowser.html#form">form</keyword>
+    <keyword ref="tqdatabrowser.html#handleError">handleError</keyword>
+    <keyword ref="tqdatabrowser.html#insert">insert</keyword>
+    <keyword ref="tqdatabrowser.html#insertCurrent">insertCurrent</keyword>
+    <keyword ref="tqdatabrowser.html#isReadOnly">isReadOnly</keyword>
+    <keyword ref="tqdatabrowser.html#last">last</keyword>
+    <keyword ref="tqdatabrowser.html#lastRecordAvailable">lastRecordAvailable</keyword>
+    <keyword ref="tqdatabrowser.html#next">next</keyword>
+    <keyword ref="tqdatabrowser.html#nextRecordAvailable">nextRecordAvailable</keyword>
+    <keyword ref="tqdatabrowser.html#prev">prev</keyword>
+    <keyword ref="tqdatabrowser.html#prevRecordAvailable">prevRecordAvailable</keyword>
+    <keyword ref="tqdatabrowser.html#primeDelete">primeDelete</keyword>
+    <keyword ref="tqdatabrowser.html#primeInsert">primeInsert</keyword>
+    <keyword ref="tqdatabrowser.html#primeUpdate">primeUpdate</keyword>
+    <keyword ref="tqdatabrowser.html#readFields">readFields</keyword>
+    <keyword ref="tqdatabrowser.html#readOnly-prop">readOnly</keyword>
+    <keyword ref="tqdatabrowser.html#refresh">refresh</keyword>
+    <keyword ref="tqdatabrowser.html#seek">seek</keyword>
+    <keyword ref="tqdatabrowser.html#setAutoEdit">setAutoEdit</keyword>
+    <keyword ref="tqdatabrowser.html#setBoundaryChecking">setBoundaryChecking</keyword>
+    <keyword ref="tqdatabrowser.html#setConfirmCancels">setConfirmCancels</keyword>
+    <keyword ref="tqdatabrowser.html#setConfirmDelete">setConfirmDelete</keyword>
+    <keyword ref="tqdatabrowser.html#setConfirmEdits">setConfirmEdits</keyword>
+    <keyword ref="tqdatabrowser.html#setConfirmInsert">setConfirmInsert</keyword>
+    <keyword ref="tqdatabrowser.html#setConfirmUpdate">setConfirmUpdate</keyword>
+    <keyword ref="tqdatabrowser.html#setFilter">setFilter</keyword>
+    <keyword ref="tqdatabrowser.html#setForm">setForm</keyword>
+    <keyword ref="tqdatabrowser.html#setReadOnly">setReadOnly</keyword>
+    <keyword ref="tqdatabrowser.html#setSort">setSort</keyword>
+    <keyword ref="tqdatabrowser.html#setSqlCursor">setSqlCursor</keyword>
+    <keyword ref="tqdatabrowser.html#sort">sort</keyword>
+    <keyword ref="tqdatabrowser.html#sort-prop">sort</keyword>
+    <keyword ref="tqdatabrowser.html#sqlCursor">sqlCursor</keyword>
+    <keyword ref="tqdatabrowser.html#update">update</keyword>
+    <keyword ref="tqdatabrowser.html#updateBoundary">updateBoundary</keyword>
+    <keyword ref="tqdatabrowser.html#updateCurrent">updateCurrent</keyword>
+    <keyword ref="tqdatabrowser.html#writeFields">writeFields</keyword>
+    <keyword ref="tqdatabrowser.html#~TQDataBrowser">~TQDataBrowser</keyword>
+    <section ref="tqdatabrowser-members.html" title="List of All Member Functions"/>
+    <section ref="tqdatabrowser-h.html" title="Header File"/>
 </section>
 <section ref="qdatapump.html" title="QDataPump Class Reference">
     <section ref="qdatapump-members.html" title="List of All Member Functions"/>
@@ -1528,106 +1528,106 @@
     <section ref="qdatastream-members.html" title="List of All Member Functions"/>
     <section ref="qdatastream-h.html" title="Header File"/>
 </section>
-<section ref="ntqdatatable.html" title="QDataTable Class Reference">
-    <keyword ref="ntqdatatable.html">QDataTable</keyword>
-    <keyword ref="ntqdatatable.html#Refresh">Refresh</keyword>
-    <keyword ref="ntqdatatable.html#addColumn">addColumn</keyword>
-    <keyword ref="ntqdatatable.html#adjustColumn">adjustColumn</keyword>
-    <keyword ref="ntqdatatable.html#autoDelete">autoDelete</keyword>
-    <keyword ref="ntqdatatable.html#autoEdit">autoEdit</keyword>
-    <keyword ref="ntqdatatable.html#autoEdit-prop">autoEdit</keyword>
-    <keyword ref="ntqdatatable.html#beforeDelete">beforeDelete</keyword>
-    <keyword ref="ntqdatatable.html#beforeInsert">beforeInsert</keyword>
-    <keyword ref="ntqdatatable.html#beforeUpdate">beforeUpdate</keyword>
-    <keyword ref="ntqdatatable.html#beginInsert">beginInsert</keyword>
-    <keyword ref="ntqdatatable.html#beginUpdate">beginUpdate</keyword>
-    <keyword ref="ntqdatatable.html#confirmCancel">confirmCancel</keyword>
-    <keyword ref="ntqdatatable.html#confirmCancels">confirmCancels</keyword>
-    <keyword ref="ntqdatatable.html#confirmCancels-prop">confirmCancels</keyword>
-    <keyword ref="ntqdatatable.html#confirmDelete">confirmDelete</keyword>
-    <keyword ref="ntqdatatable.html#confirmDelete-prop">confirmDelete</keyword>
-    <keyword ref="ntqdatatable.html#confirmEdit">confirmEdit</keyword>
-    <keyword ref="ntqdatatable.html#confirmEdits">confirmEdits</keyword>
-    <keyword ref="ntqdatatable.html#confirmEdits-prop">confirmEdits</keyword>
-    <keyword ref="ntqdatatable.html#confirmInsert">confirmInsert</keyword>
-    <keyword ref="ntqdatatable.html#confirmInsert-prop">confirmInsert</keyword>
-    <keyword ref="ntqdatatable.html#confirmUpdate">confirmUpdate</keyword>
-    <keyword ref="ntqdatatable.html#confirmUpdate-prop">confirmUpdate</keyword>
-    <keyword ref="ntqdatatable.html#currentChanged">currentChanged</keyword>
-    <keyword ref="ntqdatatable.html#currentRecord">currentRecord</keyword>
-    <keyword ref="ntqdatatable.html#cursorChanged">cursorChanged</keyword>
-    <keyword ref="ntqdatatable.html#dateFormat">dateFormat</keyword>
-    <keyword ref="ntqdatatable.html#dateFormat-prop">dateFormat</keyword>
-    <keyword ref="ntqdatatable.html#deleteCurrent">deleteCurrent</keyword>
-    <keyword ref="ntqdatatable.html#falseText">falseText</keyword>
-    <keyword ref="ntqdatatable.html#falseText-prop">falseText</keyword>
-    <keyword ref="ntqdatatable.html#fieldAlignment">fieldAlignment</keyword>
-    <keyword ref="ntqdatatable.html#filter">filter</keyword>
-    <keyword ref="ntqdatatable.html#filter-prop">filter</keyword>
-    <keyword ref="ntqdatatable.html#find">find</keyword>
-    <keyword ref="ntqdatatable.html#handleError">handleError</keyword>
-    <keyword ref="ntqdatatable.html#indexOf">indexOf</keyword>
-    <keyword ref="ntqdatatable.html#insertCurrent">insertCurrent</keyword>
-    <keyword ref="ntqdatatable.html#installEditorFactory">installEditorFactory</keyword>
-    <keyword ref="ntqdatatable.html#installPropertyMap">installPropertyMap</keyword>
-    <keyword ref="ntqdatatable.html#nullText">nullText</keyword>
-    <keyword ref="ntqdatatable.html#nullText-prop">nullText</keyword>
-    <keyword ref="ntqdatatable.html#numCols">numCols</keyword>
-    <keyword ref="ntqdatatable.html#numCols-prop">numCols</keyword>
-    <keyword ref="ntqdatatable.html#numRows">numRows</keyword>
-    <keyword ref="ntqdatatable.html#numRows-prop">numRows</keyword>
-    <keyword ref="ntqdatatable.html#paintField">paintField</keyword>
-    <keyword ref="ntqdatatable.html#primeDelete">primeDelete</keyword>
-    <keyword ref="ntqdatatable.html#primeInsert">primeInsert</keyword>
-    <keyword ref="ntqdatatable.html#primeUpdate">primeUpdate</keyword>
-    <keyword ref="ntqdatatable.html#refresh">refresh</keyword>
-    <keyword ref="ntqdatatable.html#removeColumn">removeColumn</keyword>
-    <keyword ref="ntqdatatable.html#reset">reset</keyword>
-    <keyword ref="ntqdatatable.html#setAutoDelete">setAutoDelete</keyword>
-    <keyword ref="ntqdatatable.html#setAutoEdit">setAutoEdit</keyword>
-    <keyword ref="ntqdatatable.html#setColumn">setColumn</keyword>
-    <keyword ref="ntqdatatable.html#setColumnWidth">setColumnWidth</keyword>
-    <keyword ref="ntqdatatable.html#setConfirmCancels">setConfirmCancels</keyword>
-    <keyword ref="ntqdatatable.html#setConfirmDelete">setConfirmDelete</keyword>
-    <keyword ref="ntqdatatable.html#setConfirmEdits">setConfirmEdits</keyword>
-    <keyword ref="ntqdatatable.html#setConfirmInsert">setConfirmInsert</keyword>
-    <keyword ref="ntqdatatable.html#setConfirmUpdate">setConfirmUpdate</keyword>
-    <keyword ref="ntqdatatable.html#setDateFormat">setDateFormat</keyword>
-    <keyword ref="ntqdatatable.html#setFalseText">setFalseText</keyword>
-    <keyword ref="ntqdatatable.html#setFilter">setFilter</keyword>
-    <keyword ref="ntqdatatable.html#setNullText">setNullText</keyword>
-    <keyword ref="ntqdatatable.html#setSize">setSize</keyword>
-    <keyword ref="ntqdatatable.html#setSort">setSort</keyword>
-    <keyword ref="ntqdatatable.html#setSqlCursor">setSqlCursor</keyword>
-    <keyword ref="ntqdatatable.html#setTrueText">setTrueText</keyword>
-    <keyword ref="ntqdatatable.html#sort">sort</keyword>
-    <keyword ref="ntqdatatable.html#sort-prop">sort</keyword>
-    <keyword ref="ntqdatatable.html#sortAscending">sortAscending</keyword>
-    <keyword ref="ntqdatatable.html#sortColumn">sortColumn</keyword>
-    <keyword ref="ntqdatatable.html#sortDescending">sortDescending</keyword>
-    <keyword ref="ntqdatatable.html#sqlCursor">sqlCursor</keyword>
-    <keyword ref="ntqdatatable.html#text">text</keyword>
-    <keyword ref="ntqdatatable.html#trueText">trueText</keyword>
-    <keyword ref="ntqdatatable.html#trueText-prop">trueText</keyword>
-    <keyword ref="ntqdatatable.html#updateCurrent">updateCurrent</keyword>
-    <keyword ref="ntqdatatable.html#value">value</keyword>
-    <keyword ref="ntqdatatable.html#~QDataTable">~QDataTable</keyword>
-    <section ref="qdatatable-members.html" title="List of All Member Functions"/>
-    <section ref="qdatatable-h.html" title="Header File"/>
+<section ref="tqdatatable.html" title="TQDataTable Class Reference">
+    <keyword ref="tqdatatable.html">TQDataTable</keyword>
+    <keyword ref="tqdatatable.html#Refresh">Refresh</keyword>
+    <keyword ref="tqdatatable.html#addColumn">addColumn</keyword>
+    <keyword ref="tqdatatable.html#adjustColumn">adjustColumn</keyword>
+    <keyword ref="tqdatatable.html#autoDelete">autoDelete</keyword>
+    <keyword ref="tqdatatable.html#autoEdit">autoEdit</keyword>
+    <keyword ref="tqdatatable.html#autoEdit-prop">autoEdit</keyword>
+    <keyword ref="tqdatatable.html#beforeDelete">beforeDelete</keyword>
+    <keyword ref="tqdatatable.html#beforeInsert">beforeInsert</keyword>
+    <keyword ref="tqdatatable.html#beforeUpdate">beforeUpdate</keyword>
+    <keyword ref="tqdatatable.html#beginInsert">beginInsert</keyword>
+    <keyword ref="tqdatatable.html#beginUpdate">beginUpdate</keyword>
+    <keyword ref="tqdatatable.html#confirmCancel">confirmCancel</keyword>
+    <keyword ref="tqdatatable.html#confirmCancels">confirmCancels</keyword>
+    <keyword ref="tqdatatable.html#confirmCancels-prop">confirmCancels</keyword>
+    <keyword ref="tqdatatable.html#confirmDelete">confirmDelete</keyword>
+    <keyword ref="tqdatatable.html#confirmDelete-prop">confirmDelete</keyword>
+    <keyword ref="tqdatatable.html#confirmEdit">confirmEdit</keyword>
+    <keyword ref="tqdatatable.html#confirmEdits">confirmEdits</keyword>
+    <keyword ref="tqdatatable.html#confirmEdits-prop">confirmEdits</keyword>
+    <keyword ref="tqdatatable.html#confirmInsert">confirmInsert</keyword>
+    <keyword ref="tqdatatable.html#confirmInsert-prop">confirmInsert</keyword>
+    <keyword ref="tqdatatable.html#confirmUpdate">confirmUpdate</keyword>
+    <keyword ref="tqdatatable.html#confirmUpdate-prop">confirmUpdate</keyword>
+    <keyword ref="tqdatatable.html#currentChanged">currentChanged</keyword>
+    <keyword ref="tqdatatable.html#currentRecord">currentRecord</keyword>
+    <keyword ref="tqdatatable.html#cursorChanged">cursorChanged</keyword>
+    <keyword ref="tqdatatable.html#dateFormat">dateFormat</keyword>
+    <keyword ref="tqdatatable.html#dateFormat-prop">dateFormat</keyword>
+    <keyword ref="tqdatatable.html#deleteCurrent">deleteCurrent</keyword>
+    <keyword ref="tqdatatable.html#falseText">falseText</keyword>
+    <keyword ref="tqdatatable.html#falseText-prop">falseText</keyword>
+    <keyword ref="tqdatatable.html#fieldAlignment">fieldAlignment</keyword>
+    <keyword ref="tqdatatable.html#filter">filter</keyword>
+    <keyword ref="tqdatatable.html#filter-prop">filter</keyword>
+    <keyword ref="tqdatatable.html#find">find</keyword>
+    <keyword ref="tqdatatable.html#handleError">handleError</keyword>
+    <keyword ref="tqdatatable.html#indexOf">indexOf</keyword>
+    <keyword ref="tqdatatable.html#insertCurrent">insertCurrent</keyword>
+    <keyword ref="tqdatatable.html#installEditorFactory">installEditorFactory</keyword>
+    <keyword ref="tqdatatable.html#installPropertyMap">installPropertyMap</keyword>
+    <keyword ref="tqdatatable.html#nullText">nullText</keyword>
+    <keyword ref="tqdatatable.html#nullText-prop">nullText</keyword>
+    <keyword ref="tqdatatable.html#numCols">numCols</keyword>
+    <keyword ref="tqdatatable.html#numCols-prop">numCols</keyword>
+    <keyword ref="tqdatatable.html#numRows">numRows</keyword>
+    <keyword ref="tqdatatable.html#numRows-prop">numRows</keyword>
+    <keyword ref="tqdatatable.html#paintField">paintField</keyword>
+    <keyword ref="tqdatatable.html#primeDelete">primeDelete</keyword>
+    <keyword ref="tqdatatable.html#primeInsert">primeInsert</keyword>
+    <keyword ref="tqdatatable.html#primeUpdate">primeUpdate</keyword>
+    <keyword ref="tqdatatable.html#refresh">refresh</keyword>
+    <keyword ref="tqdatatable.html#removeColumn">removeColumn</keyword>
+    <keyword ref="tqdatatable.html#reset">reset</keyword>
+    <keyword ref="tqdatatable.html#setAutoDelete">setAutoDelete</keyword>
+    <keyword ref="tqdatatable.html#setAutoEdit">setAutoEdit</keyword>
+    <keyword ref="tqdatatable.html#setColumn">setColumn</keyword>
+    <keyword ref="tqdatatable.html#setColumnWidth">setColumnWidth</keyword>
+    <keyword ref="tqdatatable.html#setConfirmCancels">setConfirmCancels</keyword>
+    <keyword ref="tqdatatable.html#setConfirmDelete">setConfirmDelete</keyword>
+    <keyword ref="tqdatatable.html#setConfirmEdits">setConfirmEdits</keyword>
+    <keyword ref="tqdatatable.html#setConfirmInsert">setConfirmInsert</keyword>
+    <keyword ref="tqdatatable.html#setConfirmUpdate">setConfirmUpdate</keyword>
+    <keyword ref="tqdatatable.html#setDateFormat">setDateFormat</keyword>
+    <keyword ref="tqdatatable.html#setFalseText">setFalseText</keyword>
+    <keyword ref="tqdatatable.html#setFilter">setFilter</keyword>
+    <keyword ref="tqdatatable.html#setNullText">setNullText</keyword>
+    <keyword ref="tqdatatable.html#setSize">setSize</keyword>
+    <keyword ref="tqdatatable.html#setSort">setSort</keyword>
+    <keyword ref="tqdatatable.html#setSqlCursor">setSqlCursor</keyword>
+    <keyword ref="tqdatatable.html#setTrueText">setTrueText</keyword>
+    <keyword ref="tqdatatable.html#sort">sort</keyword>
+    <keyword ref="tqdatatable.html#sort-prop">sort</keyword>
+    <keyword ref="tqdatatable.html#sortAscending">sortAscending</keyword>
+    <keyword ref="tqdatatable.html#sortColumn">sortColumn</keyword>
+    <keyword ref="tqdatatable.html#sortDescending">sortDescending</keyword>
+    <keyword ref="tqdatatable.html#sqlCursor">sqlCursor</keyword>
+    <keyword ref="tqdatatable.html#text">text</keyword>
+    <keyword ref="tqdatatable.html#trueText">trueText</keyword>
+    <keyword ref="tqdatatable.html#trueText-prop">trueText</keyword>
+    <keyword ref="tqdatatable.html#updateCurrent">updateCurrent</keyword>
+    <keyword ref="tqdatatable.html#value">value</keyword>
+    <keyword ref="tqdatatable.html#~TQDataTable">~TQDataTable</keyword>
+    <section ref="tqdatatable-members.html" title="List of All Member Functions"/>
+    <section ref="tqdatatable-h.html" title="Header File"/>
 </section>
-<section ref="ntqdataview.html" title="QDataView Class Reference">
-    <keyword ref="ntqdataview.html">QDataView</keyword>
-    <keyword ref="ntqdataview.html#clearValues">clearValues</keyword>
-    <keyword ref="ntqdataview.html#form">form</keyword>
-    <keyword ref="ntqdataview.html#readFields">readFields</keyword>
-    <keyword ref="ntqdataview.html#record">record</keyword>
-    <keyword ref="ntqdataview.html#refresh">refresh</keyword>
-    <keyword ref="ntqdataview.html#setForm">setForm</keyword>
-    <keyword ref="ntqdataview.html#setRecord">setRecord</keyword>
-    <keyword ref="ntqdataview.html#writeFields">writeFields</keyword>
-    <keyword ref="ntqdataview.html#~QDataView">~QDataView</keyword>
-    <section ref="qdataview-members.html" title="List of All Member Functions"/>
-    <section ref="qdataview-h.html" title="Header File"/>
+<section ref="tqdataview.html" title="TQDataView Class Reference">
+    <keyword ref="tqdataview.html">TQDataView</keyword>
+    <keyword ref="tqdataview.html#clearValues">clearValues</keyword>
+    <keyword ref="tqdataview.html#form">form</keyword>
+    <keyword ref="tqdataview.html#readFields">readFields</keyword>
+    <keyword ref="tqdataview.html#record">record</keyword>
+    <keyword ref="tqdataview.html#refresh">refresh</keyword>
+    <keyword ref="tqdataview.html#setForm">setForm</keyword>
+    <keyword ref="tqdataview.html#setRecord">setRecord</keyword>
+    <keyword ref="tqdataview.html#writeFields">writeFields</keyword>
+    <keyword ref="tqdataview.html#~TQDataView">~TQDataView</keyword>
+    <section ref="tqdataview-members.html" title="List of All Member Functions"/>
+    <section ref="tqdataview-h.html" title="Header File"/>
 </section>
 <section ref="qdate.html" title="QDate Class Reference">
     <keyword ref="qdate.html">QDate</keyword>
@@ -2414,14 +2414,14 @@
     <section ref="qdropsite-members.html" title="List of All Member Functions"/>
     <section ref="qdropsite-h.html" title="Header File"/>
 </section>
-<section ref="ntqeditorfactory.html" title="QEditorFactory Class Reference">
-    <keyword ref="ntqeditorfactory.html">QEditorFactory</keyword>
-    <keyword ref="ntqeditorfactory.html#createEditor">createEditor</keyword>
-    <keyword ref="ntqeditorfactory.html#defaultFactory">defaultFactory</keyword>
-    <keyword ref="ntqeditorfactory.html#installDefaultFactory">installDefaultFactory</keyword>
-    <keyword ref="ntqeditorfactory.html#~QEditorFactory">~QEditorFactory</keyword>
-    <section ref="qeditorfactory-members.html" title="List of All Member Functions"/>
-    <section ref="qeditorfactory-h.html" title="Header File"/>
+<section ref="tqeditorfactory.html" title="TQEditorFactory Class Reference">
+    <keyword ref="tqeditorfactory.html">TQEditorFactory</keyword>
+    <keyword ref="tqeditorfactory.html#createEditor">createEditor</keyword>
+    <keyword ref="tqeditorfactory.html#defaultFactory">defaultFactory</keyword>
+    <keyword ref="tqeditorfactory.html#installDefaultFactory">installDefaultFactory</keyword>
+    <keyword ref="tqeditorfactory.html#~TQEditorFactory">~TQEditorFactory</keyword>
+    <section ref="tqeditorfactory-members.html" title="List of All Member Functions"/>
+    <section ref="tqeditorfactory-h.html" title="Header File"/>
 </section>
 <section ref="ntqerrormessage.html" title="QErrorMessage Class Reference">
     <keyword ref="ntqerrormessage.html">QErrorMessage</keyword>
@@ -6848,355 +6848,355 @@
     <section ref="qsplitter-members.html" title="List of All Member Functions"/>
     <section ref="qsplitter-h.html" title="Header File"/>
 </section>
-<section ref="ntqsql.html" title="QSql Class Reference">
-    <keyword ref="ntqsql.html">QSql</keyword>
-    <keyword ref="ntqsql.html#Confirm">Confirm</keyword>
-    <keyword ref="ntqsql.html#Location">Location</keyword>
-    <keyword ref="ntqsql.html#Op">Op</keyword>
-    <keyword ref="ntqsql.html#ParameterType">ParameterType</keyword>
-    <keyword ref="ntqsql.html#TableType">TableType</keyword>
-    <section ref="qsql-members.html" title="List of All Member Functions"/>
-    <section ref="qsql-h.html" title="Header File"/>
+<section ref="tqsql.html" title="TQSql Class Reference">
+    <keyword ref="tqsql.html">TQSql</keyword>
+    <keyword ref="tqsql.html#Confirm">Confirm</keyword>
+    <keyword ref="tqsql.html#Location">Location</keyword>
+    <keyword ref="tqsql.html#Op">Op</keyword>
+    <keyword ref="tqsql.html#ParameterType">ParameterType</keyword>
+    <keyword ref="tqsql.html#TableType">TableType</keyword>
+    <section ref="tqsql-members.html" title="List of All Member Functions"/>
+    <section ref="tqsql-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqlcursor.html" title="QSqlCursor Class Reference">
-    <keyword ref="ntqsqlcursor.html">QSqlCursor</keyword>
-    <keyword ref="ntqsqlcursor.html#Mode">Mode</keyword>
-    <keyword ref="ntqsqlcursor.html#append">append</keyword>
-    <keyword ref="ntqsqlcursor.html#calculateField">calculateField</keyword>
-    <keyword ref="ntqsqlcursor.html#canDelete">canDelete</keyword>
-    <keyword ref="ntqsqlcursor.html#canInsert">canInsert</keyword>
-    <keyword ref="ntqsqlcursor.html#canUpdate">canUpdate</keyword>
-    <keyword ref="ntqsqlcursor.html#clear">clear</keyword>
-    <keyword ref="ntqsqlcursor.html#del">del</keyword>
-    <keyword ref="ntqsqlcursor.html#editBuffer">editBuffer</keyword>
-    <keyword ref="ntqsqlcursor.html#filter">filter</keyword>
-    <keyword ref="ntqsqlcursor.html#index">index</keyword>
-    <keyword ref="ntqsqlcursor.html#insert">insert</keyword>
-    <keyword ref="ntqsqlcursor.html#isCalculated">isCalculated</keyword>
-    <keyword ref="ntqsqlcursor.html#isNull">isNull</keyword>
-    <keyword ref="ntqsqlcursor.html#isReadOnly">isReadOnly</keyword>
-    <keyword ref="ntqsqlcursor.html#isTrimmed">isTrimmed</keyword>
-    <keyword ref="ntqsqlcursor.html#mode">mode</keyword>
-    <keyword ref="ntqsqlcursor.html#name">name</keyword>
-    <keyword ref="ntqsqlcursor.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqsqlcursor.html#primaryIndex">primaryIndex</keyword>
-    <keyword ref="ntqsqlcursor.html#primeDelete">primeDelete</keyword>
-    <keyword ref="ntqsqlcursor.html#primeInsert">primeInsert</keyword>
-    <keyword ref="ntqsqlcursor.html#primeUpdate">primeUpdate</keyword>
-    <keyword ref="ntqsqlcursor.html#remove">remove</keyword>
-    <keyword ref="ntqsqlcursor.html#select">select</keyword>
-    <keyword ref="ntqsqlcursor.html#setCalculated">setCalculated</keyword>
-    <keyword ref="ntqsqlcursor.html#setFilter">setFilter</keyword>
-    <keyword ref="ntqsqlcursor.html#setGenerated">setGenerated</keyword>
-    <keyword ref="ntqsqlcursor.html#setMode">setMode</keyword>
-    <keyword ref="ntqsqlcursor.html#setName">setName</keyword>
-    <keyword ref="ntqsqlcursor.html#setPrimaryIndex">setPrimaryIndex</keyword>
-    <keyword ref="ntqsqlcursor.html#setSort">setSort</keyword>
-    <keyword ref="ntqsqlcursor.html#setTrimmed">setTrimmed</keyword>
-    <keyword ref="ntqsqlcursor.html#sort">sort</keyword>
-    <keyword ref="ntqsqlcursor.html#toString">toString</keyword>
-    <keyword ref="ntqsqlcursor.html#update">update</keyword>
-    <keyword ref="ntqsqlcursor.html#~QSqlCursor">~QSqlCursor</keyword>
-    <section ref="qsqlcursor-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlcursor-h.html" title="Header File"/>
+<section ref="tqsqlcursor.html" title="TQSqlCursor Class Reference">
+    <keyword ref="tqsqlcursor.html">TQSqlCursor</keyword>
+    <keyword ref="tqsqlcursor.html#Mode">Mode</keyword>
+    <keyword ref="tqsqlcursor.html#append">append</keyword>
+    <keyword ref="tqsqlcursor.html#calculateField">calculateField</keyword>
+    <keyword ref="tqsqlcursor.html#canDelete">canDelete</keyword>
+    <keyword ref="tqsqlcursor.html#canInsert">canInsert</keyword>
+    <keyword ref="tqsqlcursor.html#canUpdate">canUpdate</keyword>
+    <keyword ref="tqsqlcursor.html#clear">clear</keyword>
+    <keyword ref="tqsqlcursor.html#del">del</keyword>
+    <keyword ref="tqsqlcursor.html#editBuffer">editBuffer</keyword>
+    <keyword ref="tqsqlcursor.html#filter">filter</keyword>
+    <keyword ref="tqsqlcursor.html#index">index</keyword>
+    <keyword ref="tqsqlcursor.html#insert">insert</keyword>
+    <keyword ref="tqsqlcursor.html#isCalculated">isCalculated</keyword>
+    <keyword ref="tqsqlcursor.html#isNull">isNull</keyword>
+    <keyword ref="tqsqlcursor.html#isReadOnly">isReadOnly</keyword>
+    <keyword ref="tqsqlcursor.html#isTrimmed">isTrimmed</keyword>
+    <keyword ref="tqsqlcursor.html#mode">mode</keyword>
+    <keyword ref="tqsqlcursor.html#name">name</keyword>
+    <keyword ref="tqsqlcursor.html#operator-eq">operator=</keyword>
+    <keyword ref="tqsqlcursor.html#primaryIndex">primaryIndex</keyword>
+    <keyword ref="tqsqlcursor.html#primeDelete">primeDelete</keyword>
+    <keyword ref="tqsqlcursor.html#primeInsert">primeInsert</keyword>
+    <keyword ref="tqsqlcursor.html#primeUpdate">primeUpdate</keyword>
+    <keyword ref="tqsqlcursor.html#remove">remove</keyword>
+    <keyword ref="tqsqlcursor.html#select">select</keyword>
+    <keyword ref="tqsqlcursor.html#setCalculated">setCalculated</keyword>
+    <keyword ref="tqsqlcursor.html#setFilter">setFilter</keyword>
+    <keyword ref="tqsqlcursor.html#setGenerated">setGenerated</keyword>
+    <keyword ref="tqsqlcursor.html#setMode">setMode</keyword>
+    <keyword ref="tqsqlcursor.html#setName">setName</keyword>
+    <keyword ref="tqsqlcursor.html#setPrimaryIndex">setPrimaryIndex</keyword>
+    <keyword ref="tqsqlcursor.html#setSort">setSort</keyword>
+    <keyword ref="tqsqlcursor.html#setTrimmed">setTrimmed</keyword>
+    <keyword ref="tqsqlcursor.html#sort">sort</keyword>
+    <keyword ref="tqsqlcursor.html#toString">toString</keyword>
+    <keyword ref="tqsqlcursor.html#update">update</keyword>
+    <keyword ref="tqsqlcursor.html#~TQSqlCursor">~TQSqlCursor</keyword>
+    <section ref="tqsqlcursor-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlcursor-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqldatabase.html" title="QSqlDatabase Class Reference">
-    <keyword ref="ntqsqldatabase.html">QSqlDatabase</keyword>
-    <keyword ref="ntqsqldatabase.html#addDatabase">addDatabase</keyword>
-    <keyword ref="ntqsqldatabase.html#close">close</keyword>
-    <keyword ref="ntqsqldatabase.html#commit">commit</keyword>
-    <keyword ref="ntqsqldatabase.html#connectOptions">connectOptions</keyword>
-    <keyword ref="ntqsqldatabase.html#connectOptions-prop">connectOptions</keyword>
-    <keyword ref="ntqsqldatabase.html#contains">contains</keyword>
-    <keyword ref="ntqsqldatabase.html#database">database</keyword>
-    <keyword ref="ntqsqldatabase.html#databaseName">databaseName</keyword>
-    <keyword ref="ntqsqldatabase.html#databaseName-prop">databaseName</keyword>
-    <keyword ref="ntqsqldatabase.html#driver">driver</keyword>
-    <keyword ref="ntqsqldatabase.html#driverName">driverName</keyword>
-    <keyword ref="ntqsqldatabase.html#drivers">drivers</keyword>
-    <keyword ref="ntqsqldatabase.html#exec">exec</keyword>
-    <keyword ref="ntqsqldatabase.html#hostName">hostName</keyword>
-    <keyword ref="ntqsqldatabase.html#hostName-prop">hostName</keyword>
-    <keyword ref="ntqsqldatabase.html#isDriverAvailable">isDriverAvailable</keyword>
-    <keyword ref="ntqsqldatabase.html#isOpen">isOpen</keyword>
-    <keyword ref="ntqsqldatabase.html#isOpenError">isOpenError</keyword>
-    <keyword ref="ntqsqldatabase.html#lastError">lastError</keyword>
-    <keyword ref="ntqsqldatabase.html#open">open</keyword>
-    <keyword ref="ntqsqldatabase.html#password">password</keyword>
-    <keyword ref="ntqsqldatabase.html#password-prop">password</keyword>
-    <keyword ref="ntqsqldatabase.html#port">port</keyword>
-    <keyword ref="ntqsqldatabase.html#port-prop">port</keyword>
-    <keyword ref="ntqsqldatabase.html#primaryIndex">primaryIndex</keyword>
-    <keyword ref="ntqsqldatabase.html#record">record</keyword>
-    <keyword ref="ntqsqldatabase.html#recordInfo">recordInfo</keyword>
-    <keyword ref="ntqsqldatabase.html#registerSqlDriver">registerSqlDriver</keyword>
-    <keyword ref="ntqsqldatabase.html#removeDatabase">removeDatabase</keyword>
-    <keyword ref="ntqsqldatabase.html#rollback">rollback</keyword>
-    <keyword ref="ntqsqldatabase.html#setConnectOptions">setConnectOptions</keyword>
-    <keyword ref="ntqsqldatabase.html#setDatabaseName">setDatabaseName</keyword>
-    <keyword ref="ntqsqldatabase.html#setHostName">setHostName</keyword>
-    <keyword ref="ntqsqldatabase.html#setPassword">setPassword</keyword>
-    <keyword ref="ntqsqldatabase.html#setPort">setPort</keyword>
-    <keyword ref="ntqsqldatabase.html#setUserName">setUserName</keyword>
-    <keyword ref="ntqsqldatabase.html#tables">tables</keyword>
-    <keyword ref="ntqsqldatabase.html#transaction">transaction</keyword>
-    <keyword ref="ntqsqldatabase.html#userName">userName</keyword>
-    <keyword ref="ntqsqldatabase.html#userName-prop">userName</keyword>
-    <keyword ref="ntqsqldatabase.html#~QSqlDatabase">~QSqlDatabase</keyword>
-    <section ref="qsqldatabase-members.html" title="List of All Member Functions"/>
-    <section ref="qsqldatabase-h.html" title="Header File"/>
+<section ref="tqsqldatabase.html" title="TQSqlDatabase Class Reference">
+    <keyword ref="tqsqldatabase.html">TQSqlDatabase</keyword>
+    <keyword ref="tqsqldatabase.html#addDatabase">addDatabase</keyword>
+    <keyword ref="tqsqldatabase.html#close">close</keyword>
+    <keyword ref="tqsqldatabase.html#commit">commit</keyword>
+    <keyword ref="tqsqldatabase.html#connectOptions">connectOptions</keyword>
+    <keyword ref="tqsqldatabase.html#connectOptions-prop">connectOptions</keyword>
+    <keyword ref="tqsqldatabase.html#contains">contains</keyword>
+    <keyword ref="tqsqldatabase.html#database">database</keyword>
+    <keyword ref="tqsqldatabase.html#databaseName">databaseName</keyword>
+    <keyword ref="tqsqldatabase.html#databaseName-prop">databaseName</keyword>
+    <keyword ref="tqsqldatabase.html#driver">driver</keyword>
+    <keyword ref="tqsqldatabase.html#driverName">driverName</keyword>
+    <keyword ref="tqsqldatabase.html#drivers">drivers</keyword>
+    <keyword ref="tqsqldatabase.html#exec">exec</keyword>
+    <keyword ref="tqsqldatabase.html#hostName">hostName</keyword>
+    <keyword ref="tqsqldatabase.html#hostName-prop">hostName</keyword>
+    <keyword ref="tqsqldatabase.html#isDriverAvailable">isDriverAvailable</keyword>
+    <keyword ref="tqsqldatabase.html#isOpen">isOpen</keyword>
+    <keyword ref="tqsqldatabase.html#isOpenError">isOpenError</keyword>
+    <keyword ref="tqsqldatabase.html#lastError">lastError</keyword>
+    <keyword ref="tqsqldatabase.html#open">open</keyword>
+    <keyword ref="tqsqldatabase.html#password">password</keyword>
+    <keyword ref="tqsqldatabase.html#password-prop">password</keyword>
+    <keyword ref="tqsqldatabase.html#port">port</keyword>
+    <keyword ref="tqsqldatabase.html#port-prop">port</keyword>
+    <keyword ref="tqsqldatabase.html#primaryIndex">primaryIndex</keyword>
+    <keyword ref="tqsqldatabase.html#record">record</keyword>
+    <keyword ref="tqsqldatabase.html#recordInfo">recordInfo</keyword>
+    <keyword ref="tqsqldatabase.html#registerSqlDriver">registerSqlDriver</keyword>
+    <keyword ref="tqsqldatabase.html#removeDatabase">removeDatabase</keyword>
+    <keyword ref="tqsqldatabase.html#rollback">rollback</keyword>
+    <keyword ref="tqsqldatabase.html#setConnectOptions">setConnectOptions</keyword>
+    <keyword ref="tqsqldatabase.html#setDatabaseName">setDatabaseName</keyword>
+    <keyword ref="tqsqldatabase.html#setHostName">setHostName</keyword>
+    <keyword ref="tqsqldatabase.html#setPassword">setPassword</keyword>
+    <keyword ref="tqsqldatabase.html#setPort">setPort</keyword>
+    <keyword ref="tqsqldatabase.html#setUserName">setUserName</keyword>
+    <keyword ref="tqsqldatabase.html#tables">tables</keyword>
+    <keyword ref="tqsqldatabase.html#transaction">transaction</keyword>
+    <keyword ref="tqsqldatabase.html#userName">userName</keyword>
+    <keyword ref="tqsqldatabase.html#userName-prop">userName</keyword>
+    <keyword ref="tqsqldatabase.html#~TQSqlDatabase">~TQSqlDatabase</keyword>
+    <section ref="tqsqldatabase-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqldatabase-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqldriver.html" title="QSqlDriver Class Reference">
-    <keyword ref="ntqsqldriver.html">QSqlDriver</keyword>
-    <keyword ref="ntqsqldriver.html#DriverFeature">DriverFeature</keyword>
-    <keyword ref="ntqsqldriver.html#beginTransaction">beginTransaction</keyword>
-    <keyword ref="ntqsqldriver.html#close">close</keyword>
-    <keyword ref="ntqsqldriver.html#commitTransaction">commitTransaction</keyword>
-    <keyword ref="ntqsqldriver.html#createQuery">createQuery</keyword>
-    <keyword ref="ntqsqldriver.html#formatValue">formatValue</keyword>
-    <keyword ref="ntqsqldriver.html#hasFeature">hasFeature</keyword>
-    <keyword ref="ntqsqldriver.html#isOpen">isOpen</keyword>
-    <keyword ref="ntqsqldriver.html#isOpenError">isOpenError</keyword>
-    <keyword ref="ntqsqldriver.html#lastError">lastError</keyword>
-    <keyword ref="ntqsqldriver.html#nullText">nullText</keyword>
-    <keyword ref="ntqsqldriver.html#open">open</keyword>
-    <keyword ref="ntqsqldriver.html#primaryIndex">primaryIndex</keyword>
-    <keyword ref="ntqsqldriver.html#record">record</keyword>
-    <keyword ref="ntqsqldriver.html#recordInfo">recordInfo</keyword>
-    <keyword ref="ntqsqldriver.html#rollbackTransaction">rollbackTransaction</keyword>
-    <keyword ref="ntqsqldriver.html#setLastError">setLastError</keyword>
-    <keyword ref="ntqsqldriver.html#setOpen">setOpen</keyword>
-    <keyword ref="ntqsqldriver.html#setOpenError">setOpenError</keyword>
-    <keyword ref="ntqsqldriver.html#tables">tables</keyword>
-    <keyword ref="ntqsqldriver.html#~QSqlDriver">~QSqlDriver</keyword>
-    <section ref="qsqldriver-members.html" title="List of All Member Functions"/>
-    <section ref="qsqldriver-h.html" title="Header File"/>
+<section ref="tqsqldriver.html" title="TQSqlDriver Class Reference">
+    <keyword ref="tqsqldriver.html">TQSqlDriver</keyword>
+    <keyword ref="tqsqldriver.html#DriverFeature">DriverFeature</keyword>
+    <keyword ref="tqsqldriver.html#beginTransaction">beginTransaction</keyword>
+    <keyword ref="tqsqldriver.html#close">close</keyword>
+    <keyword ref="tqsqldriver.html#commitTransaction">commitTransaction</keyword>
+    <keyword ref="tqsqldriver.html#createQuery">createQuery</keyword>
+    <keyword ref="tqsqldriver.html#formatValue">formatValue</keyword>
+    <keyword ref="tqsqldriver.html#hasFeature">hasFeature</keyword>
+    <keyword ref="tqsqldriver.html#isOpen">isOpen</keyword>
+    <keyword ref="tqsqldriver.html#isOpenError">isOpenError</keyword>
+    <keyword ref="tqsqldriver.html#lastError">lastError</keyword>
+    <keyword ref="tqsqldriver.html#nullText">nullText</keyword>
+    <keyword ref="tqsqldriver.html#open">open</keyword>
+    <keyword ref="tqsqldriver.html#primaryIndex">primaryIndex</keyword>
+    <keyword ref="tqsqldriver.html#record">record</keyword>
+    <keyword ref="tqsqldriver.html#recordInfo">recordInfo</keyword>
+    <keyword ref="tqsqldriver.html#rollbackTransaction">rollbackTransaction</keyword>
+    <keyword ref="tqsqldriver.html#setLastError">setLastError</keyword>
+    <keyword ref="tqsqldriver.html#setOpen">setOpen</keyword>
+    <keyword ref="tqsqldriver.html#setOpenError">setOpenError</keyword>
+    <keyword ref="tqsqldriver.html#tables">tables</keyword>
+    <keyword ref="tqsqldriver.html#~TQSqlDriver">~TQSqlDriver</keyword>
+    <section ref="tqsqldriver-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqldriver-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqldriverplugin.html" title="QSqlDriverPlugin Class Reference">
-    <keyword ref="ntqsqldriverplugin.html">QSqlDriverPlugin</keyword>
-    <keyword ref="ntqsqldriverplugin.html#create">create</keyword>
-    <keyword ref="ntqsqldriverplugin.html#keys">keys</keyword>
-    <keyword ref="ntqsqldriverplugin.html#~QSqlDriverPlugin">~QSqlDriverPlugin</keyword>
-    <section ref="qsqldriverplugin-members.html" title="List of All Member Functions"/>
-    <section ref="qsqldriverplugin-h.html" title="Header File"/>
+<section ref="tqsqldriverplugin.html" title="TQSqlDriverPlugin Class Reference">
+    <keyword ref="tqsqldriverplugin.html">TQSqlDriverPlugin</keyword>
+    <keyword ref="tqsqldriverplugin.html#create">create</keyword>
+    <keyword ref="tqsqldriverplugin.html#keys">keys</keyword>
+    <keyword ref="tqsqldriverplugin.html#~TQSqlDriverPlugin">~TQSqlDriverPlugin</keyword>
+    <section ref="tqsqldriverplugin-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqldriverplugin-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqleditorfactory.html" title="QSqlEditorFactory Class Reference">
-    <keyword ref="ntqsqleditorfactory.html">QSqlEditorFactory</keyword>
-    <keyword ref="ntqsqleditorfactory.html#createEditor">createEditor</keyword>
-    <keyword ref="ntqsqleditorfactory.html#defaultFactory">defaultFactory</keyword>
-    <keyword ref="ntqsqleditorfactory.html#installDefaultFactory">installDefaultFactory</keyword>
-    <keyword ref="ntqsqleditorfactory.html#~QSqlEditorFactory">~QSqlEditorFactory</keyword>
-    <section ref="qsqleditorfactory-members.html" title="List of All Member Functions"/>
-    <section ref="qsqleditorfactory-h.html" title="Header File"/>
+<section ref="tqsqleditorfactory.html" title="TQSqlEditorFactory Class Reference">
+    <keyword ref="tqsqleditorfactory.html">TQSqlEditorFactory</keyword>
+    <keyword ref="tqsqleditorfactory.html#createEditor">createEditor</keyword>
+    <keyword ref="tqsqleditorfactory.html#defaultFactory">defaultFactory</keyword>
+    <keyword ref="tqsqleditorfactory.html#installDefaultFactory">installDefaultFactory</keyword>
+    <keyword ref="tqsqleditorfactory.html#~TQSqlEditorFactory">~TQSqlEditorFactory</keyword>
+    <section ref="tqsqleditorfactory-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqleditorfactory-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqlerror.html" title="QSqlError Class Reference">
-    <keyword ref="ntqsqlerror.html">QSqlError</keyword>
-    <keyword ref="ntqsqlerror.html#Type">Type</keyword>
-    <keyword ref="ntqsqlerror.html#databaseText">databaseText</keyword>
-    <keyword ref="ntqsqlerror.html#driverText">driverText</keyword>
-    <keyword ref="ntqsqlerror.html#number">number</keyword>
-    <keyword ref="ntqsqlerror.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqsqlerror.html#setDatabaseText">setDatabaseText</keyword>
-    <keyword ref="ntqsqlerror.html#setDriverText">setDriverText</keyword>
-    <keyword ref="ntqsqlerror.html#setNumber">setNumber</keyword>
-    <keyword ref="ntqsqlerror.html#setType">setType</keyword>
-    <keyword ref="ntqsqlerror.html#text">text</keyword>
-    <keyword ref="ntqsqlerror.html#type">type</keyword>
-    <keyword ref="ntqsqlerror.html#~QSqlError">~QSqlError</keyword>
-    <section ref="qsqlerror-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlerror-h.html" title="Header File"/>
+<section ref="tqsqlerror.html" title="TQSqlError Class Reference">
+    <keyword ref="tqsqlerror.html">TQSqlError</keyword>
+    <keyword ref="tqsqlerror.html#Type">Type</keyword>
+    <keyword ref="tqsqlerror.html#databaseText">databaseText</keyword>
+    <keyword ref="tqsqlerror.html#driverText">driverText</keyword>
+    <keyword ref="tqsqlerror.html#number">number</keyword>
+    <keyword ref="tqsqlerror.html#operator-eq">operator=</keyword>
+    <keyword ref="tqsqlerror.html#setDatabaseText">setDatabaseText</keyword>
+    <keyword ref="tqsqlerror.html#setDriverText">setDriverText</keyword>
+    <keyword ref="tqsqlerror.html#setNumber">setNumber</keyword>
+    <keyword ref="tqsqlerror.html#setType">setType</keyword>
+    <keyword ref="tqsqlerror.html#text">text</keyword>
+    <keyword ref="tqsqlerror.html#type">type</keyword>
+    <keyword ref="tqsqlerror.html#~TQSqlError">~TQSqlError</keyword>
+    <section ref="tqsqlerror-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlerror-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqlfield.html" title="QSqlField Class Reference">
-    <keyword ref="ntqsqlfield.html">QSqlField</keyword>
-    <keyword ref="ntqsqlfield.html#clear">clear</keyword>
-    <keyword ref="ntqsqlfield.html#isNull">isNull</keyword>
-    <keyword ref="ntqsqlfield.html#isReadOnly">isReadOnly</keyword>
-    <keyword ref="ntqsqlfield.html#name">name</keyword>
-    <keyword ref="ntqsqlfield.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqsqlfield.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqsqlfield.html#setName">setName</keyword>
-    <keyword ref="ntqsqlfield.html#setNull">setNull</keyword>
-    <keyword ref="ntqsqlfield.html#setReadOnly">setReadOnly</keyword>
-    <keyword ref="ntqsqlfield.html#setValue">setValue</keyword>
-    <keyword ref="ntqsqlfield.html#type">type</keyword>
-    <keyword ref="ntqsqlfield.html#value">value</keyword>
-    <keyword ref="ntqsqlfield.html#~QSqlField">~QSqlField</keyword>
-    <section ref="qsqlfield-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlfield-h.html" title="Header File"/>
+<section ref="tqsqlfield.html" title="TQSqlField Class Reference">
+    <keyword ref="tqsqlfield.html">TQSqlField</keyword>
+    <keyword ref="tqsqlfield.html#clear">clear</keyword>
+    <keyword ref="tqsqlfield.html#isNull">isNull</keyword>
+    <keyword ref="tqsqlfield.html#isReadOnly">isReadOnly</keyword>
+    <keyword ref="tqsqlfield.html#name">name</keyword>
+    <keyword ref="tqsqlfield.html#operator-eq">operator=</keyword>
+    <keyword ref="tqsqlfield.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqsqlfield.html#setName">setName</keyword>
+    <keyword ref="tqsqlfield.html#setNull">setNull</keyword>
+    <keyword ref="tqsqlfield.html#setReadOnly">setReadOnly</keyword>
+    <keyword ref="tqsqlfield.html#setValue">setValue</keyword>
+    <keyword ref="tqsqlfield.html#type">type</keyword>
+    <keyword ref="tqsqlfield.html#value">value</keyword>
+    <keyword ref="tqsqlfield.html#~TQSqlField">~TQSqlField</keyword>
+    <section ref="tqsqlfield-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlfield-h.html" title="Header File"/>
 </section>
-<section ref="qsqlfieldinfo.html" title="QSqlFieldInfo Class Reference">
-    <keyword ref="qsqlfieldinfo.html">QSqlFieldInfo</keyword>
-    <keyword ref="qsqlfieldinfo.html#defaultValue">defaultValue</keyword>
-    <keyword ref="qsqlfieldinfo.html#isCalculated">isCalculated</keyword>
-    <keyword ref="qsqlfieldinfo.html#isGenerated">isGenerated</keyword>
-    <keyword ref="qsqlfieldinfo.html#isRequired">isRequired</keyword>
-    <keyword ref="qsqlfieldinfo.html#isTrim">isTrim</keyword>
-    <keyword ref="qsqlfieldinfo.html#length">length</keyword>
-    <keyword ref="qsqlfieldinfo.html#name">name</keyword>
-    <keyword ref="qsqlfieldinfo.html#operator-eq">operator=</keyword>
-    <keyword ref="qsqlfieldinfo.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qsqlfieldinfo.html#precision">precision</keyword>
-    <keyword ref="qsqlfieldinfo.html#setCalculated">setCalculated</keyword>
-    <keyword ref="qsqlfieldinfo.html#setGenerated">setGenerated</keyword>
-    <keyword ref="qsqlfieldinfo.html#setTrim">setTrim</keyword>
-    <keyword ref="qsqlfieldinfo.html#toField">toField</keyword>
-    <keyword ref="qsqlfieldinfo.html#type">type</keyword>
-    <keyword ref="qsqlfieldinfo.html#typeID">typeID</keyword>
-    <keyword ref="qsqlfieldinfo.html#~QSqlFieldInfo">~QSqlFieldInfo</keyword>
-    <section ref="qsqlfieldinfo-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlfield-h.html" title="Header File"/>
+<section ref="tqsqlfieldinfo.html" title="TQSqlFieldInfo Class Reference">
+    <keyword ref="tqsqlfieldinfo.html">TQSqlFieldInfo</keyword>
+    <keyword ref="tqsqlfieldinfo.html#defaultValue">defaultValue</keyword>
+    <keyword ref="tqsqlfieldinfo.html#isCalculated">isCalculated</keyword>
+    <keyword ref="tqsqlfieldinfo.html#isGenerated">isGenerated</keyword>
+    <keyword ref="tqsqlfieldinfo.html#isRequired">isRequired</keyword>
+    <keyword ref="tqsqlfieldinfo.html#isTrim">isTrim</keyword>
+    <keyword ref="tqsqlfieldinfo.html#length">length</keyword>
+    <keyword ref="tqsqlfieldinfo.html#name">name</keyword>
+    <keyword ref="tqsqlfieldinfo.html#operator-eq">operator=</keyword>
+    <keyword ref="tqsqlfieldinfo.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqsqlfieldinfo.html#precision">precision</keyword>
+    <keyword ref="tqsqlfieldinfo.html#setCalculated">setCalculated</keyword>
+    <keyword ref="tqsqlfieldinfo.html#setGenerated">setGenerated</keyword>
+    <keyword ref="tqsqlfieldinfo.html#setTrim">setTrim</keyword>
+    <keyword ref="tqsqlfieldinfo.html#toField">toField</keyword>
+    <keyword ref="tqsqlfieldinfo.html#type">type</keyword>
+    <keyword ref="tqsqlfieldinfo.html#typeID">typeID</keyword>
+    <keyword ref="tqsqlfieldinfo.html#~TQSqlFieldInfo">~TQSqlFieldInfo</keyword>
+    <section ref="tqsqlfieldinfo-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlfield-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqlform.html" title="QSqlForm Class Reference">
-    <keyword ref="ntqsqlform.html">QSqlForm</keyword>
-    <keyword ref="ntqsqlform.html#clear">clear</keyword>
-    <keyword ref="ntqsqlform.html#clearValues">clearValues</keyword>
-    <keyword ref="ntqsqlform.html#count">count</keyword>
-    <keyword ref="ntqsqlform.html#fieldToWidget">fieldToWidget</keyword>
-    <keyword ref="ntqsqlform.html#insert">insert</keyword>
-    <keyword ref="ntqsqlform.html#installPropertyMap">installPropertyMap</keyword>
-    <keyword ref="ntqsqlform.html#readField">readField</keyword>
-    <keyword ref="ntqsqlform.html#readFields">readFields</keyword>
-    <keyword ref="ntqsqlform.html#remove">remove</keyword>
-    <keyword ref="ntqsqlform.html#setRecord">setRecord</keyword>
-    <keyword ref="ntqsqlform.html#widget">widget</keyword>
-    <keyword ref="ntqsqlform.html#widgetToField">widgetToField</keyword>
-    <keyword ref="ntqsqlform.html#writeField">writeField</keyword>
-    <keyword ref="ntqsqlform.html#writeFields">writeFields</keyword>
-    <keyword ref="ntqsqlform.html#~QSqlForm">~QSqlForm</keyword>
-    <section ref="qsqlform-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlform-h.html" title="Header File"/>
+<section ref="tqsqlform.html" title="TQSqlForm Class Reference">
+    <keyword ref="tqsqlform.html">TQSqlForm</keyword>
+    <keyword ref="tqsqlform.html#clear">clear</keyword>
+    <keyword ref="tqsqlform.html#clearValues">clearValues</keyword>
+    <keyword ref="tqsqlform.html#count">count</keyword>
+    <keyword ref="tqsqlform.html#fieldToWidget">fieldToWidget</keyword>
+    <keyword ref="tqsqlform.html#insert">insert</keyword>
+    <keyword ref="tqsqlform.html#installPropertyMap">installPropertyMap</keyword>
+    <keyword ref="tqsqlform.html#readField">readField</keyword>
+    <keyword ref="tqsqlform.html#readFields">readFields</keyword>
+    <keyword ref="tqsqlform.html#remove">remove</keyword>
+    <keyword ref="tqsqlform.html#setRecord">setRecord</keyword>
+    <keyword ref="tqsqlform.html#widget">widget</keyword>
+    <keyword ref="tqsqlform.html#widgetToField">widgetToField</keyword>
+    <keyword ref="tqsqlform.html#writeField">writeField</keyword>
+    <keyword ref="tqsqlform.html#writeFields">writeFields</keyword>
+    <keyword ref="tqsqlform.html#~TQSqlForm">~TQSqlForm</keyword>
+    <section ref="tqsqlform-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlform-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqlindex.html" title="QSqlIndex Class Reference">
-    <keyword ref="ntqsqlindex.html">QSqlIndex</keyword>
-    <keyword ref="ntqsqlindex.html#append">append</keyword>
-    <keyword ref="ntqsqlindex.html#cursorName">cursorName</keyword>
-    <keyword ref="ntqsqlindex.html#fromStringList">fromStringList</keyword>
-    <keyword ref="ntqsqlindex.html#isDescending">isDescending</keyword>
-    <keyword ref="ntqsqlindex.html#name">name</keyword>
-    <keyword ref="ntqsqlindex.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqsqlindex.html#setCursorName">setCursorName</keyword>
-    <keyword ref="ntqsqlindex.html#setDescending">setDescending</keyword>
-    <keyword ref="ntqsqlindex.html#setName">setName</keyword>
-    <keyword ref="ntqsqlindex.html#~QSqlIndex">~QSqlIndex</keyword>
-    <section ref="qsqlindex-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlindex-h.html" title="Header File"/>
+<section ref="tqsqlindex.html" title="TQSqlIndex Class Reference">
+    <keyword ref="tqsqlindex.html">TQSqlIndex</keyword>
+    <keyword ref="tqsqlindex.html#append">append</keyword>
+    <keyword ref="tqsqlindex.html#cursorName">cursorName</keyword>
+    <keyword ref="tqsqlindex.html#fromStringList">fromStringList</keyword>
+    <keyword ref="tqsqlindex.html#isDescending">isDescending</keyword>
+    <keyword ref="tqsqlindex.html#name">name</keyword>
+    <keyword ref="tqsqlindex.html#operator-eq">operator=</keyword>
+    <keyword ref="tqsqlindex.html#setCursorName">setCursorName</keyword>
+    <keyword ref="tqsqlindex.html#setDescending">setDescending</keyword>
+    <keyword ref="tqsqlindex.html#setName">setName</keyword>
+    <keyword ref="tqsqlindex.html#~TQSqlIndex">~TQSqlIndex</keyword>
+    <section ref="tqsqlindex-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlindex-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqlpropertymap.html" title="QSqlPropertyMap Class Reference">
-    <keyword ref="ntqsqlpropertymap.html">QSqlPropertyMap</keyword>
-    <keyword ref="ntqsqlpropertymap.html#defaultMap">defaultMap</keyword>
-    <keyword ref="ntqsqlpropertymap.html#insert">insert</keyword>
-    <keyword ref="ntqsqlpropertymap.html#installDefaultMap">installDefaultMap</keyword>
-    <keyword ref="ntqsqlpropertymap.html#property">property</keyword>
-    <keyword ref="ntqsqlpropertymap.html#remove">remove</keyword>
-    <keyword ref="ntqsqlpropertymap.html#setProperty">setProperty</keyword>
-    <keyword ref="ntqsqlpropertymap.html#~QSqlPropertyMap">~QSqlPropertyMap</keyword>
-    <section ref="qsqlpropertymap-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlpropertymap-h.html" title="Header File"/>
+<section ref="tqsqlpropertymap.html" title="TQSqlPropertyMap Class Reference">
+    <keyword ref="tqsqlpropertymap.html">TQSqlPropertyMap</keyword>
+    <keyword ref="tqsqlpropertymap.html#defaultMap">defaultMap</keyword>
+    <keyword ref="tqsqlpropertymap.html#insert">insert</keyword>
+    <keyword ref="tqsqlpropertymap.html#installDefaultMap">installDefaultMap</keyword>
+    <keyword ref="tqsqlpropertymap.html#property">property</keyword>
+    <keyword ref="tqsqlpropertymap.html#remove">remove</keyword>
+    <keyword ref="tqsqlpropertymap.html#setProperty">setProperty</keyword>
+    <keyword ref="tqsqlpropertymap.html#~TQSqlPropertyMap">~TQSqlPropertyMap</keyword>
+    <section ref="tqsqlpropertymap-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlpropertymap-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqlquery.html" title="QSqlQuery Class Reference">
-    <keyword ref="ntqsqlquery.html">QSqlQuery</keyword>
-    <keyword ref="ntqsqlquery.html#addBindValue">addBindValue</keyword>
-    <keyword ref="ntqsqlquery.html#afterSeek">afterSeek</keyword>
-    <keyword ref="ntqsqlquery.html#at">at</keyword>
-    <keyword ref="ntqsqlquery.html#beforeSeek">beforeSeek</keyword>
-    <keyword ref="ntqsqlquery.html#bindValue">bindValue</keyword>
-    <keyword ref="ntqsqlquery.html#boundValue">boundValue</keyword>
-    <keyword ref="ntqsqlquery.html#boundValues">boundValues</keyword>
-    <keyword ref="ntqsqlquery.html#driver">driver</keyword>
-    <keyword ref="ntqsqlquery.html#exec">exec</keyword>
-    <keyword ref="ntqsqlquery.html#executedQuery">executedQuery</keyword>
-    <keyword ref="ntqsqlquery.html#first">first</keyword>
-    <keyword ref="ntqsqlquery.html#isActive">isActive</keyword>
-    <keyword ref="ntqsqlquery.html#isForwardOnly">isForwardOnly</keyword>
-    <keyword ref="ntqsqlquery.html#isNull">isNull</keyword>
-    <keyword ref="ntqsqlquery.html#isSelect">isSelect</keyword>
-    <keyword ref="ntqsqlquery.html#isValid">isValid</keyword>
-    <keyword ref="ntqsqlquery.html#last">last</keyword>
-    <keyword ref="ntqsqlquery.html#lastError">lastError</keyword>
-    <keyword ref="ntqsqlquery.html#lastQuery">lastQuery</keyword>
-    <keyword ref="ntqsqlquery.html#next">next</keyword>
-    <keyword ref="ntqsqlquery.html#numRowsAffected">numRowsAffected</keyword>
-    <keyword ref="ntqsqlquery.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqsqlquery.html#prepare">prepare</keyword>
-    <keyword ref="ntqsqlquery.html#prev">prev</keyword>
-    <keyword ref="ntqsqlquery.html#result">result</keyword>
-    <keyword ref="ntqsqlquery.html#seek">seek</keyword>
-    <keyword ref="ntqsqlquery.html#setForwardOnly">setForwardOnly</keyword>
-    <keyword ref="ntqsqlquery.html#size">size</keyword>
-    <keyword ref="ntqsqlquery.html#value">value</keyword>
-    <keyword ref="ntqsqlquery.html#~QSqlQuery">~QSqlQuery</keyword>
-    <section ref="qsqlquery-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlquery-h.html" title="Header File"/>
+<section ref="tqsqlquery.html" title="TQSqlQuery Class Reference">
+    <keyword ref="tqsqlquery.html">TQSqlQuery</keyword>
+    <keyword ref="tqsqlquery.html#addBindValue">addBindValue</keyword>
+    <keyword ref="tqsqlquery.html#afterSeek">afterSeek</keyword>
+    <keyword ref="tqsqlquery.html#at">at</keyword>
+    <keyword ref="tqsqlquery.html#beforeSeek">beforeSeek</keyword>
+    <keyword ref="tqsqlquery.html#bindValue">bindValue</keyword>
+    <keyword ref="tqsqlquery.html#boundValue">boundValue</keyword>
+    <keyword ref="tqsqlquery.html#boundValues">boundValues</keyword>
+    <keyword ref="tqsqlquery.html#driver">driver</keyword>
+    <keyword ref="tqsqlquery.html#exec">exec</keyword>
+    <keyword ref="tqsqlquery.html#executedQuery">executedQuery</keyword>
+    <keyword ref="tqsqlquery.html#first">first</keyword>
+    <keyword ref="tqsqlquery.html#isActive">isActive</keyword>
+    <keyword ref="tqsqlquery.html#isForwardOnly">isForwardOnly</keyword>
+    <keyword ref="tqsqlquery.html#isNull">isNull</keyword>
+    <keyword ref="tqsqlquery.html#isSelect">isSelect</keyword>
+    <keyword ref="tqsqlquery.html#isValid">isValid</keyword>
+    <keyword ref="tqsqlquery.html#last">last</keyword>
+    <keyword ref="tqsqlquery.html#lastError">lastError</keyword>
+    <keyword ref="tqsqlquery.html#lastQuery">lastQuery</keyword>
+    <keyword ref="tqsqlquery.html#next">next</keyword>
+    <keyword ref="tqsqlquery.html#numRowsAffected">numRowsAffected</keyword>
+    <keyword ref="tqsqlquery.html#operator-eq">operator=</keyword>
+    <keyword ref="tqsqlquery.html#prepare">prepare</keyword>
+    <keyword ref="tqsqlquery.html#prev">prev</keyword>
+    <keyword ref="tqsqlquery.html#result">result</keyword>
+    <keyword ref="tqsqlquery.html#seek">seek</keyword>
+    <keyword ref="tqsqlquery.html#setForwardOnly">setForwardOnly</keyword>
+    <keyword ref="tqsqlquery.html#size">size</keyword>
+    <keyword ref="tqsqlquery.html#value">value</keyword>
+    <keyword ref="tqsqlquery.html#~TQSqlQuery">~TQSqlQuery</keyword>
+    <section ref="tqsqlquery-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlquery-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqlrecord.html" title="QSqlRecord Class Reference">
-    <keyword ref="ntqsqlrecord.html">QSqlRecord</keyword>
-    <keyword ref="ntqsqlrecord.html#append">append</keyword>
-    <keyword ref="ntqsqlrecord.html#clear">clear</keyword>
-    <keyword ref="ntqsqlrecord.html#clearValues">clearValues</keyword>
-    <keyword ref="ntqsqlrecord.html#contains">contains</keyword>
-    <keyword ref="ntqsqlrecord.html#count">count</keyword>
-    <keyword ref="ntqsqlrecord.html#field">field</keyword>
-    <keyword ref="ntqsqlrecord.html#fieldName">fieldName</keyword>
-    <keyword ref="ntqsqlrecord.html#insert">insert</keyword>
-    <keyword ref="ntqsqlrecord.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqsqlrecord.html#isGenerated">isGenerated</keyword>
-    <keyword ref="ntqsqlrecord.html#isNull">isNull</keyword>
-    <keyword ref="ntqsqlrecord.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqsqlrecord.html#position">position</keyword>
-    <keyword ref="ntqsqlrecord.html#remove">remove</keyword>
-    <keyword ref="ntqsqlrecord.html#setGenerated">setGenerated</keyword>
-    <keyword ref="ntqsqlrecord.html#setNull">setNull</keyword>
-    <keyword ref="ntqsqlrecord.html#setValue">setValue</keyword>
-    <keyword ref="ntqsqlrecord.html#toString">toString</keyword>
-    <keyword ref="ntqsqlrecord.html#toStringList">toStringList</keyword>
-    <keyword ref="ntqsqlrecord.html#value">value</keyword>
-    <keyword ref="ntqsqlrecord.html#~QSqlRecord">~QSqlRecord</keyword>
-    <section ref="qsqlrecord-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlrecord-h.html" title="Header File"/>
+<section ref="tqsqlrecord.html" title="TQSqlRecord Class Reference">
+    <keyword ref="tqsqlrecord.html">TQSqlRecord</keyword>
+    <keyword ref="tqsqlrecord.html#append">append</keyword>
+    <keyword ref="tqsqlrecord.html#clear">clear</keyword>
+    <keyword ref="tqsqlrecord.html#clearValues">clearValues</keyword>
+    <keyword ref="tqsqlrecord.html#contains">contains</keyword>
+    <keyword ref="tqsqlrecord.html#count">count</keyword>
+    <keyword ref="tqsqlrecord.html#field">field</keyword>
+    <keyword ref="tqsqlrecord.html#fieldName">fieldName</keyword>
+    <keyword ref="tqsqlrecord.html#insert">insert</keyword>
+    <keyword ref="tqsqlrecord.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqsqlrecord.html#isGenerated">isGenerated</keyword>
+    <keyword ref="tqsqlrecord.html#isNull">isNull</keyword>
+    <keyword ref="tqsqlrecord.html#operator-eq">operator=</keyword>
+    <keyword ref="tqsqlrecord.html#position">position</keyword>
+    <keyword ref="tqsqlrecord.html#remove">remove</keyword>
+    <keyword ref="tqsqlrecord.html#setGenerated">setGenerated</keyword>
+    <keyword ref="tqsqlrecord.html#setNull">setNull</keyword>
+    <keyword ref="tqsqlrecord.html#setValue">setValue</keyword>
+    <keyword ref="tqsqlrecord.html#toString">toString</keyword>
+    <keyword ref="tqsqlrecord.html#toStringList">toStringList</keyword>
+    <keyword ref="tqsqlrecord.html#value">value</keyword>
+    <keyword ref="tqsqlrecord.html#~TQSqlRecord">~TQSqlRecord</keyword>
+    <section ref="tqsqlrecord-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlrecord-h.html" title="Header File"/>
 </section>
-<section ref="qsqlrecordinfo.html" title="QSqlRecordInfo Class Reference">
-    <keyword ref="qsqlrecordinfo.html">QSqlRecordInfo</keyword>
-    <keyword ref="qsqlrecordinfo.html#contains">contains</keyword>
-    <keyword ref="qsqlrecordinfo.html#find">find</keyword>
-    <keyword ref="qsqlrecordinfo.html#toRecord">toRecord</keyword>
-    <section ref="qsqlrecordinfo-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlrecord-h.html" title="Header File"/>
+<section ref="tqsqlrecordinfo.html" title="TQSqlRecordInfo Class Reference">
+    <keyword ref="tqsqlrecordinfo.html">TQSqlRecordInfo</keyword>
+    <keyword ref="tqsqlrecordinfo.html#contains">contains</keyword>
+    <keyword ref="tqsqlrecordinfo.html#find">find</keyword>
+    <keyword ref="tqsqlrecordinfo.html#toRecord">toRecord</keyword>
+    <section ref="tqsqlrecordinfo-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlrecord-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqlresult.html" title="QSqlResult Class Reference">
-    <keyword ref="ntqsqlresult.html">QSqlResult</keyword>
-    <keyword ref="ntqsqlresult.html#at">at</keyword>
-    <keyword ref="ntqsqlresult.html#data">data</keyword>
-    <keyword ref="ntqsqlresult.html#driver">driver</keyword>
-    <keyword ref="ntqsqlresult.html#fetch">fetch</keyword>
-    <keyword ref="ntqsqlresult.html#fetchFirst">fetchFirst</keyword>
-    <keyword ref="ntqsqlresult.html#fetchLast">fetchLast</keyword>
-    <keyword ref="ntqsqlresult.html#fetchNext">fetchNext</keyword>
-    <keyword ref="ntqsqlresult.html#fetchPrev">fetchPrev</keyword>
-    <keyword ref="ntqsqlresult.html#isActive">isActive</keyword>
-    <keyword ref="ntqsqlresult.html#isForwardOnly">isForwardOnly</keyword>
-    <keyword ref="ntqsqlresult.html#isNull">isNull</keyword>
-    <keyword ref="ntqsqlresult.html#isSelect">isSelect</keyword>
-    <keyword ref="ntqsqlresult.html#isValid">isValid</keyword>
-    <keyword ref="ntqsqlresult.html#lastError">lastError</keyword>
-    <keyword ref="ntqsqlresult.html#lastQuery">lastQuery</keyword>
-    <keyword ref="ntqsqlresult.html#numRowsAffected">numRowsAffected</keyword>
-    <keyword ref="ntqsqlresult.html#reset">reset</keyword>
-    <keyword ref="ntqsqlresult.html#setActive">setActive</keyword>
-    <keyword ref="ntqsqlresult.html#setAt">setAt</keyword>
-    <keyword ref="ntqsqlresult.html#setForwardOnly">setForwardOnly</keyword>
-    <keyword ref="ntqsqlresult.html#setLastError">setLastError</keyword>
-    <keyword ref="ntqsqlresult.html#setQuery">setQuery</keyword>
-    <keyword ref="ntqsqlresult.html#setSelect">setSelect</keyword>
-    <keyword ref="ntqsqlresult.html#size">size</keyword>
-    <keyword ref="ntqsqlresult.html#~QSqlResult">~QSqlResult</keyword>
-    <section ref="qsqlresult-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlresult-h.html" title="Header File"/>
+<section ref="tqsqlresult.html" title="TQSqlResult Class Reference">
+    <keyword ref="tqsqlresult.html">TQSqlResult</keyword>
+    <keyword ref="tqsqlresult.html#at">at</keyword>
+    <keyword ref="tqsqlresult.html#data">data</keyword>
+    <keyword ref="tqsqlresult.html#driver">driver</keyword>
+    <keyword ref="tqsqlresult.html#fetch">fetch</keyword>
+    <keyword ref="tqsqlresult.html#fetchFirst">fetchFirst</keyword>
+    <keyword ref="tqsqlresult.html#fetchLast">fetchLast</keyword>
+    <keyword ref="tqsqlresult.html#fetchNext">fetchNext</keyword>
+    <keyword ref="tqsqlresult.html#fetchPrev">fetchPrev</keyword>
+    <keyword ref="tqsqlresult.html#isActive">isActive</keyword>
+    <keyword ref="tqsqlresult.html#isForwardOnly">isForwardOnly</keyword>
+    <keyword ref="tqsqlresult.html#isNull">isNull</keyword>
+    <keyword ref="tqsqlresult.html#isSelect">isSelect</keyword>
+    <keyword ref="tqsqlresult.html#isValid">isValid</keyword>
+    <keyword ref="tqsqlresult.html#lastError">lastError</keyword>
+    <keyword ref="tqsqlresult.html#lastQuery">lastQuery</keyword>
+    <keyword ref="tqsqlresult.html#numRowsAffected">numRowsAffected</keyword>
+    <keyword ref="tqsqlresult.html#reset">reset</keyword>
+    <keyword ref="tqsqlresult.html#setActive">setActive</keyword>
+    <keyword ref="tqsqlresult.html#setAt">setAt</keyword>
+    <keyword ref="tqsqlresult.html#setForwardOnly">setForwardOnly</keyword>
+    <keyword ref="tqsqlresult.html#setLastError">setLastError</keyword>
+    <keyword ref="tqsqlresult.html#setQuery">setQuery</keyword>
+    <keyword ref="tqsqlresult.html#setSelect">setSelect</keyword>
+    <keyword ref="tqsqlresult.html#size">size</keyword>
+    <keyword ref="tqsqlresult.html#~TQSqlResult">~TQSqlResult</keyword>
+    <section ref="tqsqlresult-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlresult-h.html" title="Header File"/>
 </section>
-<section ref="ntqsqlselectcursor.html" title="QSqlSelectCursor Class Reference">
-    <keyword ref="ntqsqlselectcursor.html">QSqlSelectCursor</keyword>
-    <keyword ref="ntqsqlselectcursor.html#~QSqlSelectCursor">~QSqlSelectCursor</keyword>
-    <section ref="qsqlselectcursor-members.html" title="List of All Member Functions"/>
-    <section ref="qsqlselectcursor-h.html" title="Header File"/>
+<section ref="tqsqlselectcursor.html" title="TQSqlSelectCursor Class Reference">
+    <keyword ref="tqsqlselectcursor.html">TQSqlSelectCursor</keyword>
+    <keyword ref="tqsqlselectcursor.html#~TQSqlSelectCursor">~TQSqlSelectCursor</keyword>
+    <section ref="tqsqlselectcursor-members.html" title="List of All Member Functions"/>
+    <section ref="tqsqlselectcursor-h.html" title="Header File"/>
 </section>
 <section ref="ntqstatusbar.html" title="QStatusBar Class Reference">
     <keyword ref="ntqstatusbar.html">QStatusBar</keyword>

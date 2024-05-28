@@ -340,7 +340,7 @@ sql/overview [to be withdrawn]
 
 sql/sqltable
     A very simple example that shows how to relate a database table to
-    a QDataTable.
+    a TQDataTable.
 
 tabdialog
     This example shows how to use a dialog with multiple tabs (pages).

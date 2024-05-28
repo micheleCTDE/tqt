@@ -129,8 +129,8 @@ qpngimagepacker.h ntqpngio.h
 qptrdictiterator.h ntqptrdict.h
 qptrlistiterator.h ntqptrlist.h
 qhebrewcodec.h ntqrtlcodec.h
-qsqlfieldinfo.h ntqsqlfield.h
-qsqlrecordinfo.h ntqsqlrecord.h
+tqsqlfieldinfo.h tqsqlfield.h
+tqsqlrecordinfo.h tqsqlrecord.h
 qchar.h ntqstring.h
 qcharref.h ntqstring.h
 qconststring.h ntqstring.h

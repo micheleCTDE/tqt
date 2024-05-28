@@ -43,7 +43,7 @@ body { background: #ffffff; color: black; }
 *****************************************************************************/
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qsqldatabase-h.html">ntqsqldatabase.h</a>&gt;
+#include &lt;<a href="tqsqldatabase-h.html">tqsqldatabase.h</a>&gt;
 #include "../connection.h"
 
 int main( int argc, char *argv[] )
@@ -52,7 +52,7 @@ int main( int argc, char *argv[] )
 
     if ( createConnections() ) {
         // Databases successfully opened; get pointers to them:
-        <a href="ntqsqldatabase.html">TQSqlDatabase</a> *oracledb = TQSqlDatabase::<a href="ntqsqldatabase.html#database">database</a>( "ORACLE" );
+        <a href="tqsqldatabase.html">TQSqlDatabase</a> *oracledb = TQSqlDatabase::<a href="tqsqldatabase.html#database">database</a>( "ORACLE" );
         // Now we can now issue SQL commands to the oracle connection
         // or to the default connection
     }

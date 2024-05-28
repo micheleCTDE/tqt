@@ -2,7 +2,7 @@
 cd include
 rm -f q*.h ntq*.h
 ln -s ../src/*/q*.h ../src/*/ntq*.h .
-ln -s ../src/sql/drivers/*/qsql_*.h .
+ln -s ../src/sql/drivers/*/tqsql_*.h .
 ln -s ../extensions/*/src/ntq*.h .
 ln -s ../tools/assistant/lib/ntqassistantclient.h .
 ln -s ../tools/designer/uilib/ntqwidgetfactory.h .

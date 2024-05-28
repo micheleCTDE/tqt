@@ -46,7 +46,7 @@
 #include <ntqwidgetstack.h>
 
 #if defined(TQT_MODULE_SQL)
-#include <ntqsqldatabase.h>
+#include <tqsqldatabase.h>
 #include "sql/sqlex.h"
 #endif
 

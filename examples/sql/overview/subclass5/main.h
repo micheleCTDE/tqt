@@ -9,8 +9,8 @@
 
 #include <ntqapplication.h>
 #include <ntqdatetime.h>
-#include <ntqsqldatabase.h>
-#include <ntqsqlcursor.h>
+#include <tqsqldatabase.h>
+#include <tqsqlcursor.h>
 #include "../connection.h"
 
 class TQSqlRecord;

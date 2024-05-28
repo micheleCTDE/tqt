@@ -43,7 +43,7 @@
 #include <ntqcombobox.h>
 #include <ntqlistbox.h>
 #include <ntqaction.h>
-#include <ntqdatabrowser.h>
+#include <tqdatabrowser.h>
 
 static const char* const ignore_slots[] = {
     "destroyed()",

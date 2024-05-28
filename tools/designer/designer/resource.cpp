@@ -72,7 +72,7 @@
 #include <ntqtabbar.h>
 #ifndef TQT_NO_TABLE
 #include <ntqtable.h>
-#include <ntqdatatable.h>
+#include <tqdatatable.h>
 #endif
 #include <ntqtabwidget.h>
 #include <ntqtabwidget.h>

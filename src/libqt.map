@@ -32,7 +32,7 @@
 	QSmSocketReceiver::*;
 	QSpinBoxValidator::*;
 	QSplitterHandle::*;
-	QSqlRecordShared::*;
+	TQSqlRecordShared::*;
 	QSVChildRec::*;
 	qt_xdnd_*;
 	QTipLabel::*;

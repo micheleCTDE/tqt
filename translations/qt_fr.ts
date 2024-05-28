@@ -381,7 +381,7 @@
     </message>
 </context>
 <context>
-    <name>QDataManager</name>
+    <name>TQDataManager</name>
     <message>
         <source>Delete this record?</source>
         <translation type="obsolete">Supprimer cet enregistrement ?</translation>
@@ -412,7 +412,7 @@
     </message>
 </context>
 <context>
-    <name>QDataTable</name>
+    <name>TQDataTable</name>
     <message>
         <source>True</source>
         <translation>Vrai</translation>
@@ -1674,7 +1674,7 @@ en
     </message>
 </context>
 <context>
-    <name>QSql</name>
+    <name>TQSql</name>
     <message>
         <source>Delete</source>
         <translation>Supprimer</translation>

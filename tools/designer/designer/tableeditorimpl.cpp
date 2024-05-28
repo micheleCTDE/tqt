@@ -46,7 +46,7 @@
 #include "command.h"
 #include <ntqvaluelist.h>
 #include <ntqtabwidget.h>
-#include <ntqdatatable.h>
+#include <tqdatatable.h>
 #include "project.h"
 #include "metadatabase.h"
 #include "mainwindow.h"

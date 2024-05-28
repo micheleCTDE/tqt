@@ -10,8 +10,8 @@
 #include <ntqsignalslotimp.h>
 #include <ntqwidget.h>
 #include <ntqhttp.h>
-#include <private/qsqlextension_p.h>
-#include <ntqsqlindex.h>
+#include <private/tqsqlextension_p.h>
+#include <tqsqlindex.h>
 #include <ntqtable.h>
 #include <ntqtable.h>
 #include <ntqtable.h>

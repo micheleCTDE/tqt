@@ -41,7 +41,7 @@
 #include <ntqspinbox.h>
 #include <ntqlineedit.h>
 #include <ntqpushbutton.h>
-#include <ntqsqldatabase.h>
+#include <tqsqldatabase.h>
 #include <ntqmessagebox.h>
 #include <ntqapplication.h>
 #include "mainwindow.h"

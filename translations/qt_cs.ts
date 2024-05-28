@@ -371,7 +371,7 @@
     </message>
   </context>
   <context>
-    <name>QDataTable</name>
+    <name>TQDataTable</name>
     <message>
       <source>True</source>
       <translation>Ano</translation>
@@ -1569,7 +1569,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QSql</name>
+    <name>TQSql</name>
     <message>
       <source>Delete</source>
       <translation>Smazat</translation>

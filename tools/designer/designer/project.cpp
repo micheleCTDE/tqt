@@ -56,9 +56,9 @@
 #include <ntqworkspace.h>
 
 #ifndef TQT_NO_SQL
-#include <ntqsqldatabase.h>
-#include <ntqsqlrecord.h>
-#include <ntqdatatable.h>
+#include <tqsqldatabase.h>
+#include <tqsqlrecord.h>
+#include <tqdatatable.h>
 #endif
 
 #include <stdlib.h>

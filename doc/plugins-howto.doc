@@ -64,7 +64,7 @@ by default in the standard plugin directory.
 \i \l QImageFormatPlugin
 \i \c{pluginsbase/imageformats} <sup>*</sup>
 \row
-\i \l QSqlDriverPlugin
+\i \l TQSqlDriverPlugin
 \i \c{pluginsbase/sqldrivers} <sup>*</sup>
 \row
 \i \l QStylePlugin

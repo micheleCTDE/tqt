@@ -87,7 +87,7 @@
 #include <ntqdrawutil.h>
 #include <ntqmultilineedit.h> // FIXME: obsolete
 #include <ntqsplitter.h>
-#include <ntqdatatable.h>
+#include <tqdatatable.h>
 #include <ntqtextview.h>
 
 #include <limits.h>
