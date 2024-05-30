@@ -1879,7 +1879,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QXml</name>
+    <name>TQXml</name>
     <message>
       <source>no error occurred</source>
       <translation>Sense errors</translation>

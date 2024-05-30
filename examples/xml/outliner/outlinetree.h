@@ -11,7 +11,7 @@
 #define OUTLINETREE_H
 
 #include <ntqlistview.h>
-#include <ntqdom.h>
+#include <tqdom.h>
 
 class OutlineTree : public TQListView
 {

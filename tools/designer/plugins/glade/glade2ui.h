@@ -35,7 +35,7 @@
 #ifndef GLADE2UI_H
 #define GLADE2UI_H
 
-#include <ntqdom.h>
+#include <tqdom.h>
 #include <ntqmap.h>
 #include <ntqstring.h>
 #include <ntqvariant.h>

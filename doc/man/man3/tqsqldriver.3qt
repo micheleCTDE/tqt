@@ -19,7 +19,7 @@ Inherits TQObject.
 .BI "enum \fBDriverFeature\fR { Transactions, QuerySize, BLOB, Unicode, PreparedQueries, NamedPlaceholders, PositionalPlaceholders }"
 .br
 .ti -1c
-.BI "\fBQSqlDriver\fR ( TQObject * parent = 0, const char * name = 0 )"
+.BI "\fBTQSqlDriver\fR ( TQObject * parent = 0, const char * name = 0 )"
 .br
 .ti -1c
 .BI "\fB~TQSqlDriver\fR ()"
@@ -104,19 +104,19 @@ See also Database Classes.
 .SH "TQSqlDriver::DriverFeature"
 This enum contains a list of features a driver may support. Use hasFeature() to query whether a feature is supported or not.
 .TP
-\fCQSqlDriver::Transactions\fR - whether the driver supports SQL transactions
+\fCTQSqlDriver::Transactions\fR - whether the driver supports SQL transactions
 .TP
-\fCQSqlDriver::QuerySize\fR - whether the database is capable of reporting the size of a query. Note that some databases do not support returning the size (i.e. number of rows returned) of a query, in which case TQSqlQuery::size() will return -1
+\fCTQSqlDriver::QuerySize\fR - whether the database is capable of reporting the size of a query. Note that some databases do not support returning the size (i.e. number of rows returned) of a query, in which case TQSqlQuery::size() will return -1
 .TP
-\fCQSqlDriver::BLOB\fR - whether the driver supports Binary Large Object fields
+\fCTQSqlDriver::BLOB\fR - whether the driver supports Binary Large Object fields
 .TP
-\fCQSqlDriver::Unicode\fR - whether the driver supports Unicode strings if the database server does
+\fCTQSqlDriver::Unicode\fR - whether the driver supports Unicode strings if the database server does
 .TP
-\fCQSqlDriver::PreparedQueries\fR - whether the driver supports prepared query execution
+\fCTQSqlDriver::PreparedQueries\fR - whether the driver supports prepared query execution
 .TP
-\fCQSqlDriver::NamedPlaceholders\fR - whether the driver supports usage of named placeholders
+\fCTQSqlDriver::NamedPlaceholders\fR - whether the driver supports usage of named placeholders
 .TP
-\fCQSqlDriver::PositionalPlaceholders\fR - whether the driver supports usage of positional placeholders
+\fCTQSqlDriver::PositionalPlaceholders\fR - whether the driver supports usage of positional placeholders
 .PP
 More information about supported features can be found in the TQt SQL driver documentation.
 .PP

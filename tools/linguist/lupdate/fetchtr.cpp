@@ -38,7 +38,7 @@
 #include <ntqstring.h>
 #include <ntqtextstream.h>
 #include <ntqvaluestack.h>
-#include <ntqxml.h>
+#include <tqxml.h>
 
 #include <ctype.h>
 #include <errno.h>

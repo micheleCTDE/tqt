@@ -344,40 +344,40 @@ QDockArea Class | ntqdockarea.html
 QDockArea Member List | qdockarea-members.html
 QDockWindow Class | ntqdockwindow.html
 QDockWindow Member List | qdockwindow-members.html
-QDomAttr Class | qdomattr.html
-QDomAttr Member List | qdomattr-members.html
-QDomCDATASection Class | qdomcdatasection.html
-QDomCDATASection Member List | qdomcdatasection-members.html
-QDomCharacterData Class | qdomcharacterdata.html
-QDomCharacterData Member List | qdomcharacterdata-members.html
-QDomComment Class | qdomcomment.html
-QDomComment Member List | qdomcomment-members.html
-QDomDocument Class | qdomdocument.html
-QDomDocument Member List | qdomdocument-members.html
-QDomDocumentFragment Class | qdomdocumentfragment.html
-QDomDocumentFragment Member List | qdomdocumentfragment-members.html
-QDomDocumentType Class | qdomdocumenttype.html
-QDomDocumentType Member List | qdomdocumenttype-members.html
-QDomElement Class | qdomelement.html
-QDomElement Member List | qdomelement-members.html
-QDomEntity Class | qdomentity.html
-QDomEntity Member List | qdomentity-members.html
-QDomEntityReference Class | qdomentityreference.html
-QDomEntityReference Member List | qdomentityreference-members.html
-QDomImplementation Class | qdomimplementation.html
-QDomImplementation Member List | qdomimplementation-members.html
-QDomNamedNodeMap Class | qdomnamednodemap.html
-QDomNamedNodeMap Member List | qdomnamednodemap-members.html
-QDomNode Class | qdomnode.html
-QDomNode Member List | qdomnode-members.html
-QDomNodeList Class | qdomnodelist.html
-QDomNodeList Member List | qdomnodelist-members.html
-QDomNotation Class | qdomnotation.html
-QDomNotation Member List | qdomnotation-members.html
-QDomProcessingInstruction Class | qdomprocessinginstruction.html
-QDomProcessingInstruction Member List | qdomprocessinginstruction-members.html
-QDomText Class | qdomtext.html
-QDomText Member List | qdomtext-members.html
+TQDomAttr Class | tqdomattr.html
+TQDomAttr Member List | tqdomattr-members.html
+TQDomCDATASection Class | tqdomcdatasection.html
+TQDomCDATASection Member List | tqdomcdatasection-members.html
+TQDomCharacterData Class | tqdomcharacterdata.html
+TQDomCharacterData Member List | tqdomcharacterdata-members.html
+TQDomComment Class | tqdomcomment.html
+TQDomComment Member List | tqdomcomment-members.html
+TQDomDocument Class | tqdomdocument.html
+TQDomDocument Member List | tqdomdocument-members.html
+TQDomDocumentFragment Class | tqdomdocumentfragment.html
+TQDomDocumentFragment Member List | tqdomdocumentfragment-members.html
+TQDomDocumentType Class | tqdomdocumenttype.html
+TQDomDocumentType Member List | tqdomdocumenttype-members.html
+TQDomElement Class | tqdomelement.html
+TQDomElement Member List | tqdomelement-members.html
+TQDomEntity Class | tqdomentity.html
+TQDomEntity Member List | tqdomentity-members.html
+TQDomEntityReference Class | tqdomentityreference.html
+TQDomEntityReference Member List | tqdomentityreference-members.html
+TQDomImplementation Class | tqdomimplementation.html
+TQDomImplementation Member List | tqdomimplementation-members.html
+TQDomNamedNodeMap Class | tqdomnamednodemap.html
+TQDomNamedNodeMap Member List | tqdomnamednodemap-members.html
+TQDomNode Class | tqdomnode.html
+TQDomNode Member List | tqdomnode-members.html
+TQDomNodeList Class | tqdomnodelist.html
+TQDomNodeList Member List | tqdomnodelist-members.html
+TQDomNotation Class | tqdomnotation.html
+TQDomNotation Member List | tqdomnotation-members.html
+TQDomProcessingInstruction Class | tqdomprocessinginstruction.html
+TQDomProcessingInstruction Member List | tqdomprocessinginstruction-members.html
+TQDomText Class | tqdomtext.html
+TQDomText Member List | tqdomtext-members.html
 QDoubleValidator Class | qdoublevalidator.html
 QDoubleValidator Member List | qdoublevalidator-members.html
 QDragEnterEvent Class | qdragenterevent.html
@@ -977,34 +977,34 @@ QWizard Class | ntqwizard.html
 QWizard Member List | qwizard-members.html
 QWorkspace Class | ntqworkspace.html
 QWorkspace Member List | qworkspace-members.html
-QXmlAttributes Class | qxmlattributes.html
-QXmlAttributes Member List | qxmlattributes-members.html
-QXmlContentHandler Class | qxmlcontenthandler.html
-QXmlContentHandler Member List | qxmlcontenthandler-members.html
-QXmlDTDHandler Class | qxmldtdhandler.html
-QXmlDTDHandler Member List | qxmldtdhandler-members.html
-QXmlDeclHandler Class | qxmldeclhandler.html
-QXmlDeclHandler Member List | qxmldeclhandler-members.html
-QXmlDefaultHandler Class | qxmldefaulthandler.html
-QXmlDefaultHandler Member List | qxmldefaulthandler-members.html
-QXmlEntityResolver Class | qxmlentityresolver.html
-QXmlEntityResolver Member List | qxmlentityresolver-members.html
-QXmlErrorHandler Class | qxmlerrorhandler.html
-QXmlErrorHandler Member List | qxmlerrorhandler-members.html
-QXmlInputSource Class | qxmlinputsource.html
-QXmlInputSource Member List | qxmlinputsource-members.html
-QXmlLexicalHandler Class | qxmllexicalhandler.html
-QXmlLexicalHandler Member List | qxmllexicalhandler-members.html
-QXmlLocator Class | qxmllocator.html
-QXmlLocator Member List | qxmllocator-members.html
-QXmlNamespaceSupport Class | qxmlnamespacesupport.html
-QXmlNamespaceSupport Member List | qxmlnamespacesupport-members.html
-QXmlParseException Class | qxmlparseexception.html
-QXmlParseException Member List | qxmlparseexception-members.html
-QXmlReader Class | qxmlreader.html
-QXmlReader Member List | qxmlreader-members.html
-QXmlSimpleReader Class | qxmlsimplereader.html
-QXmlSimpleReader Member List | qxmlsimplereader-members.html
+TQXmlAttributes Class | tqxmlattributes.html
+TQXmlAttributes Member List | tqxmlattributes-members.html
+TQXmlContentHandler Class | tqxmlcontenthandler.html
+TQXmlContentHandler Member List | tqxmlcontenthandler-members.html
+TQXmlDTDHandler Class | tqxmldtdhandler.html
+TQXmlDTDHandler Member List | tqxmldtdhandler-members.html
+TQXmlDeclHandler Class | tqxmldeclhandler.html
+TQXmlDeclHandler Member List | tqxmldeclhandler-members.html
+TQXmlDefaultHandler Class | tqxmldefaulthandler.html
+TQXmlDefaultHandler Member List | tqxmldefaulthandler-members.html
+TQXmlEntityResolver Class | tqxmlentityresolver.html
+TQXmlEntityResolver Member List | tqxmlentityresolver-members.html
+TQXmlErrorHandler Class | tqxmlerrorhandler.html
+TQXmlErrorHandler Member List | tqxmlerrorhandler-members.html
+TQXmlInputSource Class | tqxmlinputsource.html
+TQXmlInputSource Member List | tqxmlinputsource-members.html
+TQXmlLexicalHandler Class | tqxmllexicalhandler.html
+TQXmlLexicalHandler Member List | tqxmllexicalhandler-members.html
+TQXmlLocator Class | tqxmllocator.html
+TQXmlLocator Member List | tqxmllocator-members.html
+TQXmlNamespaceSupport Class | tqxmlnamespacesupport.html
+TQXmlNamespaceSupport Member List | tqxmlnamespacesupport-members.html
+TQXmlParseException Class | tqxmlparseexception.html
+TQXmlParseException Member List | tqxmlparseexception-members.html
+TQXmlReader Class | tqxmlreader.html
+TQXmlReader Member List | tqxmlreader-members.html
+TQXmlSimpleReader Class | tqxmlsimplereader.html
+TQXmlSimpleReader Member List | tqxmlsimplereader-members.html
 QXtWidget Class | qxtwidget.html
 QXtWidget Member List | qxtwidget-members.html
 Qt Class | ntqt.html
@@ -1215,7 +1215,7 @@ qdirectpainter_qws.h Include File | qdirectpainter_qws-h.html
 ntqdns.h Include File | qdns-h.html
 ntqdockarea.h Include File | qdockarea-h.html
 ntqdockwindow.h Include File | qdockwindow-h.html
-ntqdom.h Include File | qdom-h.html
+tqdom.h Include File | tqdom-h.html
 ntqdragobject.h Include File | qdragobject-h.html
 ntqdrawutil.h Include File | qdrawutil-h.html
 ntqdropsite.h Include File | qdropsite-h.html
@@ -1424,7 +1424,7 @@ ntqwizard.h Include File | qwizard-h.html
 ntqwmatrix.h Include File | qwmatrix-h.html
 ntqworkspace.h Include File | qworkspace-h.html
 qwsdecoration_qws.h Include File | qwsdecoration_qws-h.html
-ntqxml.h Include File | qxml-h.html
+tqxml.h Include File | tqxml-h.html
 qxtwidget.h Include File | qxtwidget-h.html
 sql/overview/basicbrowsing/main.cpp Example File | sql-overview-basicbrowsing-main-cpp.html
 sql/overview/basicbrowsing2/main.cpp Example File | sql-overview-basicbrowsing2-main-cpp.html

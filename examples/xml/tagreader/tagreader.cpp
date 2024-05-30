@@ -9,7 +9,7 @@
 
 #include "structureparser.h"
 #include <ntqfile.h>
-#include <ntqxml.h>
+#include <tqxml.h>
 #include <ntqwindowdefs.h>
 
 int main( int argc, char **argv )

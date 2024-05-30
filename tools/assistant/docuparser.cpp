@@ -39,7 +39,7 @@
 #include <ntqfileinfo.h>
 #include <ntqregexp.h>
 #include <ntqstring.h>
-#include <ntqxml.h>
+#include <tqxml.h>
 
 TQDataStream &operator>>( TQDataStream &s, ContentItem &ci )
 {

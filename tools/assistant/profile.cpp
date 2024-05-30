@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 #include "profile.h"
-#include <ntqxml.h>
+#include <tqxml.h>
 #include <ntqtextcodec.h>
 #include <ntqfileinfo.h>
 #include <ntqregexp.h>

@@ -1869,7 +1869,7 @@ to
     </message>
 </context>
 <context>
-    <name>QXml</name>
+    <name>TQXml</name>
     <message>
         <source>no error occurred</source>
         <translation>未发生错误</translation>

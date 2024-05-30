@@ -391,9 +391,9 @@ new code.
 <li> <a href="ntqwidget.html#setFont">TQWidget::setFont</a>( const <a href="ntqfont.html">TQFont</a> &amp; f, bool )
 <li> <a href="ntqwidget.html#setPalette">TQWidget::setPalette</a>( const <a href="ntqpalette.html">TQPalette</a> &amp; p, bool )
 <li> <a href="ntqwizard.html#setFinish">TQWizard::setFinish</a>( <a href="ntqwidget.html">TQWidget</a> *, bool )
-<li> <a href="qxmlinputsource.html#TQXmlInputSource">TQXmlInputSource::TQXmlInputSource</a>( <a href="ntqfile.html">TQFile</a> &amp; file )
+<li> <a href="tqxmlinputsource.html#TQXmlInputSource">TQXmlInputSource::TQXmlInputSource</a>( <a href="ntqfile.html">TQFile</a> &amp; file )
 <li> TQXmlInputSource::TQXmlInputSource( <a href="ntqtextstream.html">TQTextStream</a> &amp; stream )
-<li> <a href="qxmlreader.html#parse">TQXmlReader::parse</a>( const <a href="qxmlinputsource.html">TQXmlInputSource</a> &amp; input )
+<li> <a href="tqxmlreader.html#parse">TQXmlReader::parse</a>( const <a href="tqxmlinputsource.html">TQXmlInputSource</a> &amp; input )
 </ul>
 <p> Additionally, these preprocessor directives have been removed:
 <p> <ul>
@@ -715,40 +715,40 @@ with eight new functions: <a href="ntqwidget.html#eraseColor">TQWidget::eraseCol
 details.
 <p> <h2> TQXml Classes
 </h2>
-<a name="25"></a><p> <h3> <a href="qxmlinputsource.html">TQXmlInputSource</a>
+<a name="25"></a><p> <h3> <a href="tqxmlinputsource.html">TQXmlInputSource</a>
 </h3>
 <a name="25-1"></a><p> The semantics of TQXmlInputSource has changed slightly. This change
 only affects code that parses the same data from the same input source
 multiple times. In such cases you must call
-<a href="qxmlinputsource.html#reset">TQXmlInputSource::reset</a>() before the second call to
-<a href="qxmlsimplereader.html#parse">TQXmlSimpleReader::parse</a>().
+<a href="tqxmlinputsource.html#reset">TQXmlInputSource::reset</a>() before the second call to
+<a href="tqxmlsimplereader.html#parse">TQXmlSimpleReader::parse</a>().
 <p> So code like
 <pre>
-    <a href="qxmlinputsource.html">TQXmlInputSource</a> source( &amp;xmlFile );
-    <a href="qxmlsimplereader.html">TQXmlSimpleReader</a> reader;
+    <a href="tqxmlinputsource.html">TQXmlInputSource</a> source( &amp;xmlFile );
+    <a href="tqxmlsimplereader.html">TQXmlSimpleReader</a> reader;
     ...
-    reader.<a href="qxmlsimplereader.html#parse">parse</a>( source );
+    reader.<a href="tqxmlsimplereader.html#parse">parse</a>( source );
     ...
-    reader.<a href="qxmlsimplereader.html#parse">parse</a>( source );
+    reader.<a href="tqxmlsimplereader.html#parse">parse</a>( source );
 </pre>
  
 must be changed to
 <pre>
-    <a href="qxmlinputsource.html">TQXmlInputSource</a> source( &amp;xmlFile );
-    <a href="qxmlsimplereader.html">TQXmlSimpleReader</a> reader;
+    <a href="tqxmlinputsource.html">TQXmlInputSource</a> source( &amp;xmlFile );
+    <a href="tqxmlsimplereader.html">TQXmlSimpleReader</a> reader;
     ...
-    reader.<a href="qxmlsimplereader.html#parse">parse</a>( source );
+    reader.<a href="tqxmlsimplereader.html#parse">parse</a>( source );
     ...
-    source.<a href="qxmlinputsource.html#reset">reset</a>();
-    reader.<a href="qxmlsimplereader.html#parse">parse</a>( source );
+    source.<a href="tqxmlinputsource.html#reset">reset</a>();
+    reader.<a href="tqxmlsimplereader.html#parse">parse</a>( source );
 </pre>
  
-<p> <h3> <a href="qxmllocator.html">TQXmlLocator</a>
+<p> <h3> <a href="tqxmllocator.html">TQXmlLocator</a>
 </h3>
 <a name="25-2"></a><p> Due to some internal changes, it was necessary to clean-up the semantics of
 TQXmlLocator: this class is now an abstract class. This shouldn't cause
 any problems, since programmers usually used the TQXmlLocator that was
-reported by <a href="qxmlcontenthandler.html#setDocumentLocator">TQXmlContentHandler::setDocumentLocator</a>(). If you used this
+reported by <a href="tqxmlcontenthandler.html#setDocumentLocator">TQXmlContentHandler::setDocumentLocator</a>(). If you used this
 class in some other way, you must adjust your code to use the
 TQXmlLocator that is reported by the
 TQXmlContentHandler::setDocumentLocator() function.

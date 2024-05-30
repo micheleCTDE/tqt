@@ -2044,300 +2044,300 @@
     <section ref="qdockwindow-members.html" title="List of All Member Functions"/>
     <section ref="qdockwindow-h.html" title="Header File"/>
 </section>
-<section ref="qdomattr.html" title="QDomAttr Class Reference">
-    <keyword ref="qdomattr.html">QDomAttr</keyword>
-    <keyword ref="qdomattr.html#isAttr">isAttr</keyword>
-    <keyword ref="qdomattr.html#name">name</keyword>
-    <keyword ref="qdomattr.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomattr.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomattr.html#ownerElement">ownerElement</keyword>
-    <keyword ref="qdomattr.html#setValue">setValue</keyword>
-    <keyword ref="qdomattr.html#specified">specified</keyword>
-    <keyword ref="qdomattr.html#value">value</keyword>
-    <keyword ref="qdomattr.html#~QDomAttr">~QDomAttr</keyword>
-    <section ref="qdomattr-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomattr.html" title="TQDomAttr Class Reference">
+    <keyword ref="tqdomattr.html">TQDomAttr</keyword>
+    <keyword ref="tqdomattr.html#isAttr">isAttr</keyword>
+    <keyword ref="tqdomattr.html#name">name</keyword>
+    <keyword ref="tqdomattr.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomattr.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomattr.html#ownerElement">ownerElement</keyword>
+    <keyword ref="tqdomattr.html#setValue">setValue</keyword>
+    <keyword ref="tqdomattr.html#specified">specified</keyword>
+    <keyword ref="tqdomattr.html#value">value</keyword>
+    <keyword ref="tqdomattr.html#~TQDomAttr">~TQDomAttr</keyword>
+    <section ref="tqdomattr-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomcdatasection.html" title="QDomCDATASection Class Reference">
-    <keyword ref="qdomcdatasection.html">QDomCDATASection</keyword>
-    <keyword ref="qdomcdatasection.html#isCDATASection">isCDATASection</keyword>
-    <keyword ref="qdomcdatasection.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomcdatasection.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomcdatasection.html#~QDomCDATASection">~QDomCDATASection</keyword>
-    <section ref="qdomcdatasection-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomcdatasection.html" title="TQDomCDATASection Class Reference">
+    <keyword ref="tqdomcdatasection.html">TQDomCDATASection</keyword>
+    <keyword ref="tqdomcdatasection.html#isCDATASection">isCDATASection</keyword>
+    <keyword ref="tqdomcdatasection.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomcdatasection.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomcdatasection.html#~TQDomCDATASection">~TQDomCDATASection</keyword>
+    <section ref="tqdomcdatasection-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomcharacterdata.html" title="QDomCharacterData Class Reference">
-    <keyword ref="qdomcharacterdata.html">QDomCharacterData</keyword>
-    <keyword ref="qdomcharacterdata.html#appendData">appendData</keyword>
-    <keyword ref="qdomcharacterdata.html#data">data</keyword>
-    <keyword ref="qdomcharacterdata.html#deleteData">deleteData</keyword>
-    <keyword ref="qdomcharacterdata.html#insertData">insertData</keyword>
-    <keyword ref="qdomcharacterdata.html#isCharacterData">isCharacterData</keyword>
-    <keyword ref="qdomcharacterdata.html#length">length</keyword>
-    <keyword ref="qdomcharacterdata.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomcharacterdata.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomcharacterdata.html#replaceData">replaceData</keyword>
-    <keyword ref="qdomcharacterdata.html#setData">setData</keyword>
-    <keyword ref="qdomcharacterdata.html#substringData">substringData</keyword>
-    <keyword ref="qdomcharacterdata.html#~QDomCharacterData">~QDomCharacterData</keyword>
-    <section ref="qdomcharacterdata-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomcharacterdata.html" title="TQDomCharacterData Class Reference">
+    <keyword ref="tqdomcharacterdata.html">TQDomCharacterData</keyword>
+    <keyword ref="tqdomcharacterdata.html#appendData">appendData</keyword>
+    <keyword ref="tqdomcharacterdata.html#data">data</keyword>
+    <keyword ref="tqdomcharacterdata.html#deleteData">deleteData</keyword>
+    <keyword ref="tqdomcharacterdata.html#insertData">insertData</keyword>
+    <keyword ref="tqdomcharacterdata.html#isCharacterData">isCharacterData</keyword>
+    <keyword ref="tqdomcharacterdata.html#length">length</keyword>
+    <keyword ref="tqdomcharacterdata.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomcharacterdata.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomcharacterdata.html#replaceData">replaceData</keyword>
+    <keyword ref="tqdomcharacterdata.html#setData">setData</keyword>
+    <keyword ref="tqdomcharacterdata.html#substringData">substringData</keyword>
+    <keyword ref="tqdomcharacterdata.html#~TQDomCharacterData">~TQDomCharacterData</keyword>
+    <section ref="tqdomcharacterdata-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomcomment.html" title="QDomComment Class Reference">
-    <keyword ref="qdomcomment.html">QDomComment</keyword>
-    <keyword ref="qdomcomment.html#isComment">isComment</keyword>
-    <keyword ref="qdomcomment.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomcomment.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomcomment.html#~QDomComment">~QDomComment</keyword>
-    <section ref="qdomcomment-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomcomment.html" title="TQDomComment Class Reference">
+    <keyword ref="tqdomcomment.html">TQDomComment</keyword>
+    <keyword ref="tqdomcomment.html#isComment">isComment</keyword>
+    <keyword ref="tqdomcomment.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomcomment.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomcomment.html#~TQDomComment">~TQDomComment</keyword>
+    <section ref="tqdomcomment-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomdocument.html" title="QDomDocument Class Reference">
-    <keyword ref="qdomdocument.html">QDomDocument</keyword>
-    <keyword ref="qdomdocument.html#createAttribute">createAttribute</keyword>
-    <keyword ref="qdomdocument.html#createAttributeNS">createAttributeNS</keyword>
-    <keyword ref="qdomdocument.html#createCDATASection">createCDATASection</keyword>
-    <keyword ref="qdomdocument.html#createComment">createComment</keyword>
-    <keyword ref="qdomdocument.html#createDocumentFragment">createDocumentFragment</keyword>
-    <keyword ref="qdomdocument.html#createElement">createElement</keyword>
-    <keyword ref="qdomdocument.html#createElementNS">createElementNS</keyword>
-    <keyword ref="qdomdocument.html#createEntityReference">createEntityReference</keyword>
-    <keyword ref="qdomdocument.html#createProcessingInstruction">createProcessingInstruction</keyword>
-    <keyword ref="qdomdocument.html#createTextNode">createTextNode</keyword>
-    <keyword ref="qdomdocument.html#doctype">doctype</keyword>
-    <keyword ref="qdomdocument.html#documentElement">documentElement</keyword>
-    <keyword ref="qdomdocument.html#elementById">elementById</keyword>
-    <keyword ref="qdomdocument.html#elementsByTagName">elementsByTagName</keyword>
-    <keyword ref="qdomdocument.html#elementsByTagNameNS">elementsByTagNameNS</keyword>
-    <keyword ref="qdomdocument.html#implementation">implementation</keyword>
-    <keyword ref="qdomdocument.html#importNode">importNode</keyword>
-    <keyword ref="qdomdocument.html#isDocument">isDocument</keyword>
-    <keyword ref="qdomdocument.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomdocument.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomdocument.html#setContent">setContent</keyword>
-    <keyword ref="qdomdocument.html#toCString">toCString</keyword>
-    <keyword ref="qdomdocument.html#toString">toString</keyword>
-    <keyword ref="qdomdocument.html#~QDomDocument">~QDomDocument</keyword>
-    <section ref="qdomdocument-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomdocument.html" title="TQDomDocument Class Reference">
+    <keyword ref="tqdomdocument.html">TQDomDocument</keyword>
+    <keyword ref="tqdomdocument.html#createAttribute">createAttribute</keyword>
+    <keyword ref="tqdomdocument.html#createAttributeNS">createAttributeNS</keyword>
+    <keyword ref="tqdomdocument.html#createCDATASection">createCDATASection</keyword>
+    <keyword ref="tqdomdocument.html#createComment">createComment</keyword>
+    <keyword ref="tqdomdocument.html#createDocumentFragment">createDocumentFragment</keyword>
+    <keyword ref="tqdomdocument.html#createElement">createElement</keyword>
+    <keyword ref="tqdomdocument.html#createElementNS">createElementNS</keyword>
+    <keyword ref="tqdomdocument.html#createEntityReference">createEntityReference</keyword>
+    <keyword ref="tqdomdocument.html#createProcessingInstruction">createProcessingInstruction</keyword>
+    <keyword ref="tqdomdocument.html#createTextNode">createTextNode</keyword>
+    <keyword ref="tqdomdocument.html#doctype">doctype</keyword>
+    <keyword ref="tqdomdocument.html#documentElement">documentElement</keyword>
+    <keyword ref="tqdomdocument.html#elementById">elementById</keyword>
+    <keyword ref="tqdomdocument.html#elementsByTagName">elementsByTagName</keyword>
+    <keyword ref="tqdomdocument.html#elementsByTagNameNS">elementsByTagNameNS</keyword>
+    <keyword ref="tqdomdocument.html#implementation">implementation</keyword>
+    <keyword ref="tqdomdocument.html#importNode">importNode</keyword>
+    <keyword ref="tqdomdocument.html#isDocument">isDocument</keyword>
+    <keyword ref="tqdomdocument.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomdocument.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomdocument.html#setContent">setContent</keyword>
+    <keyword ref="tqdomdocument.html#toCString">toCString</keyword>
+    <keyword ref="tqdomdocument.html#toString">toString</keyword>
+    <keyword ref="tqdomdocument.html#~TQDomDocument">~TQDomDocument</keyword>
+    <section ref="tqdomdocument-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomdocumentfragment.html" title="QDomDocumentFragment Class Reference">
-    <keyword ref="qdomdocumentfragment.html">QDomDocumentFragment</keyword>
-    <keyword ref="qdomdocumentfragment.html#isDocumentFragment">isDocumentFragment</keyword>
-    <keyword ref="qdomdocumentfragment.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomdocumentfragment.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomdocumentfragment.html#~QDomDocumentFragment">~QDomDocumentFragment</keyword>
-    <section ref="qdomdocumentfragment-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomdocumentfragment.html" title="TQDomDocumentFragment Class Reference">
+    <keyword ref="tqdomdocumentfragment.html">TQDomDocumentFragment</keyword>
+    <keyword ref="tqdomdocumentfragment.html#isDocumentFragment">isDocumentFragment</keyword>
+    <keyword ref="tqdomdocumentfragment.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomdocumentfragment.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomdocumentfragment.html#~TQDomDocumentFragment">~TQDomDocumentFragment</keyword>
+    <section ref="tqdomdocumentfragment-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomdocumenttype.html" title="QDomDocumentType Class Reference">
-    <keyword ref="qdomdocumenttype.html">QDomDocumentType</keyword>
-    <keyword ref="qdomdocumenttype.html#entities">entities</keyword>
-    <keyword ref="qdomdocumenttype.html#internalSubset">internalSubset</keyword>
-    <keyword ref="qdomdocumenttype.html#isDocumentType">isDocumentType</keyword>
-    <keyword ref="qdomdocumenttype.html#name">name</keyword>
-    <keyword ref="qdomdocumenttype.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomdocumenttype.html#notations">notations</keyword>
-    <keyword ref="qdomdocumenttype.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomdocumenttype.html#publicId">publicId</keyword>
-    <keyword ref="qdomdocumenttype.html#systemId">systemId</keyword>
-    <keyword ref="qdomdocumenttype.html#~QDomDocumentType">~QDomDocumentType</keyword>
-    <section ref="qdomdocumenttype-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomdocumenttype.html" title="TQDomDocumentType Class Reference">
+    <keyword ref="tqdomdocumenttype.html">TQDomDocumentType</keyword>
+    <keyword ref="tqdomdocumenttype.html#entities">entities</keyword>
+    <keyword ref="tqdomdocumenttype.html#internalSubset">internalSubset</keyword>
+    <keyword ref="tqdomdocumenttype.html#isDocumentType">isDocumentType</keyword>
+    <keyword ref="tqdomdocumenttype.html#name">name</keyword>
+    <keyword ref="tqdomdocumenttype.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomdocumenttype.html#notations">notations</keyword>
+    <keyword ref="tqdomdocumenttype.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomdocumenttype.html#publicId">publicId</keyword>
+    <keyword ref="tqdomdocumenttype.html#systemId">systemId</keyword>
+    <keyword ref="tqdomdocumenttype.html#~TQDomDocumentType">~TQDomDocumentType</keyword>
+    <section ref="tqdomdocumenttype-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomelement.html" title="QDomElement Class Reference">
-    <keyword ref="qdomelement.html">QDomElement</keyword>
-    <keyword ref="qdomelement.html#attribute">attribute</keyword>
-    <keyword ref="qdomelement.html#attributeNS">attributeNS</keyword>
-    <keyword ref="qdomelement.html#attributeNode">attributeNode</keyword>
-    <keyword ref="qdomelement.html#attributeNodeNS">attributeNodeNS</keyword>
-    <keyword ref="qdomelement.html#attributes">attributes</keyword>
-    <keyword ref="qdomelement.html#elementsByTagName">elementsByTagName</keyword>
-    <keyword ref="qdomelement.html#elementsByTagNameNS">elementsByTagNameNS</keyword>
-    <keyword ref="qdomelement.html#hasAttribute">hasAttribute</keyword>
-    <keyword ref="qdomelement.html#hasAttributeNS">hasAttributeNS</keyword>
-    <keyword ref="qdomelement.html#isElement">isElement</keyword>
-    <keyword ref="qdomelement.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomelement.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomelement.html#removeAttribute">removeAttribute</keyword>
-    <keyword ref="qdomelement.html#removeAttributeNS">removeAttributeNS</keyword>
-    <keyword ref="qdomelement.html#removeAttributeNode">removeAttributeNode</keyword>
-    <keyword ref="qdomelement.html#setAttribute">setAttribute</keyword>
-    <keyword ref="qdomelement.html#setAttributeNS">setAttributeNS</keyword>
-    <keyword ref="qdomelement.html#setAttributeNode">setAttributeNode</keyword>
-    <keyword ref="qdomelement.html#setAttributeNodeNS">setAttributeNodeNS</keyword>
-    <keyword ref="qdomelement.html#setTagName">setTagName</keyword>
-    <keyword ref="qdomelement.html#tagName">tagName</keyword>
-    <keyword ref="qdomelement.html#text">text</keyword>
-    <keyword ref="qdomelement.html#~QDomElement">~QDomElement</keyword>
-    <section ref="qdomelement-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomelement.html" title="TQDomElement Class Reference">
+    <keyword ref="tqdomelement.html">TQDomElement</keyword>
+    <keyword ref="tqdomelement.html#attribute">attribute</keyword>
+    <keyword ref="tqdomelement.html#attributeNS">attributeNS</keyword>
+    <keyword ref="tqdomelement.html#attributeNode">attributeNode</keyword>
+    <keyword ref="tqdomelement.html#attributeNodeNS">attributeNodeNS</keyword>
+    <keyword ref="tqdomelement.html#attributes">attributes</keyword>
+    <keyword ref="tqdomelement.html#elementsByTagName">elementsByTagName</keyword>
+    <keyword ref="tqdomelement.html#elementsByTagNameNS">elementsByTagNameNS</keyword>
+    <keyword ref="tqdomelement.html#hasAttribute">hasAttribute</keyword>
+    <keyword ref="tqdomelement.html#hasAttributeNS">hasAttributeNS</keyword>
+    <keyword ref="tqdomelement.html#isElement">isElement</keyword>
+    <keyword ref="tqdomelement.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomelement.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomelement.html#removeAttribute">removeAttribute</keyword>
+    <keyword ref="tqdomelement.html#removeAttributeNS">removeAttributeNS</keyword>
+    <keyword ref="tqdomelement.html#removeAttributeNode">removeAttributeNode</keyword>
+    <keyword ref="tqdomelement.html#setAttribute">setAttribute</keyword>
+    <keyword ref="tqdomelement.html#setAttributeNS">setAttributeNS</keyword>
+    <keyword ref="tqdomelement.html#setAttributeNode">setAttributeNode</keyword>
+    <keyword ref="tqdomelement.html#setAttributeNodeNS">setAttributeNodeNS</keyword>
+    <keyword ref="tqdomelement.html#setTagName">setTagName</keyword>
+    <keyword ref="tqdomelement.html#tagName">tagName</keyword>
+    <keyword ref="tqdomelement.html#text">text</keyword>
+    <keyword ref="tqdomelement.html#~TQDomElement">~TQDomElement</keyword>
+    <section ref="tqdomelement-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomentity.html" title="QDomEntity Class Reference">
-    <keyword ref="qdomentity.html">QDomEntity</keyword>
-    <keyword ref="qdomentity.html#isEntity">isEntity</keyword>
-    <keyword ref="qdomentity.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomentity.html#notationName">notationName</keyword>
-    <keyword ref="qdomentity.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomentity.html#publicId">publicId</keyword>
-    <keyword ref="qdomentity.html#systemId">systemId</keyword>
-    <keyword ref="qdomentity.html#~QDomEntity">~QDomEntity</keyword>
-    <section ref="qdomentity-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomentity.html" title="TQDomEntity Class Reference">
+    <keyword ref="tqdomentity.html">TQDomEntity</keyword>
+    <keyword ref="tqdomentity.html#isEntity">isEntity</keyword>
+    <keyword ref="tqdomentity.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomentity.html#notationName">notationName</keyword>
+    <keyword ref="tqdomentity.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomentity.html#publicId">publicId</keyword>
+    <keyword ref="tqdomentity.html#systemId">systemId</keyword>
+    <keyword ref="tqdomentity.html#~TQDomEntity">~TQDomEntity</keyword>
+    <section ref="tqdomentity-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomentityreference.html" title="QDomEntityReference Class Reference">
-    <keyword ref="qdomentityreference.html">QDomEntityReference</keyword>
-    <keyword ref="qdomentityreference.html#isEntityReference">isEntityReference</keyword>
-    <keyword ref="qdomentityreference.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomentityreference.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomentityreference.html#~QDomEntityReference">~QDomEntityReference</keyword>
-    <section ref="qdomentityreference-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomentityreference.html" title="TQDomEntityReference Class Reference">
+    <keyword ref="tqdomentityreference.html">TQDomEntityReference</keyword>
+    <keyword ref="tqdomentityreference.html#isEntityReference">isEntityReference</keyword>
+    <keyword ref="tqdomentityreference.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomentityreference.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomentityreference.html#~TQDomEntityReference">~TQDomEntityReference</keyword>
+    <section ref="tqdomentityreference-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomimplementation.html" title="QDomImplementation Class Reference">
-    <keyword ref="qdomimplementation.html">QDomImplementation</keyword>
-    <keyword ref="qdomimplementation.html#createDocument">createDocument</keyword>
-    <keyword ref="qdomimplementation.html#createDocumentType">createDocumentType</keyword>
-    <keyword ref="qdomimplementation.html#hasFeature">hasFeature</keyword>
-    <keyword ref="qdomimplementation.html#isNull">isNull</keyword>
-    <keyword ref="qdomimplementation.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qdomimplementation.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomimplementation.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qdomimplementation.html#~QDomImplementation">~QDomImplementation</keyword>
-    <section ref="qdomimplementation-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomimplementation.html" title="TQDomImplementation Class Reference">
+    <keyword ref="tqdomimplementation.html">TQDomImplementation</keyword>
+    <keyword ref="tqdomimplementation.html#createDocument">createDocument</keyword>
+    <keyword ref="tqdomimplementation.html#createDocumentType">createDocumentType</keyword>
+    <keyword ref="tqdomimplementation.html#hasFeature">hasFeature</keyword>
+    <keyword ref="tqdomimplementation.html#isNull">isNull</keyword>
+    <keyword ref="tqdomimplementation.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqdomimplementation.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomimplementation.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqdomimplementation.html#~TQDomImplementation">~TQDomImplementation</keyword>
+    <section ref="tqdomimplementation-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomnamednodemap.html" title="QDomNamedNodeMap Class Reference">
-    <keyword ref="qdomnamednodemap.html">QDomNamedNodeMap</keyword>
-    <keyword ref="qdomnamednodemap.html#contains">contains</keyword>
-    <keyword ref="qdomnamednodemap.html#count">count</keyword>
-    <keyword ref="qdomnamednodemap.html#item">item</keyword>
-    <keyword ref="qdomnamednodemap.html#length">length</keyword>
-    <keyword ref="qdomnamednodemap.html#namedItem">namedItem</keyword>
-    <keyword ref="qdomnamednodemap.html#namedItemNS">namedItemNS</keyword>
-    <keyword ref="qdomnamednodemap.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qdomnamednodemap.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomnamednodemap.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qdomnamednodemap.html#removeNamedItem">removeNamedItem</keyword>
-    <keyword ref="qdomnamednodemap.html#removeNamedItemNS">removeNamedItemNS</keyword>
-    <keyword ref="qdomnamednodemap.html#setNamedItem">setNamedItem</keyword>
-    <keyword ref="qdomnamednodemap.html#setNamedItemNS">setNamedItemNS</keyword>
-    <keyword ref="qdomnamednodemap.html#~QDomNamedNodeMap">~QDomNamedNodeMap</keyword>
-    <section ref="qdomnamednodemap-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomnamednodemap.html" title="TQDomNamedNodeMap Class Reference">
+    <keyword ref="tqdomnamednodemap.html">TQDomNamedNodeMap</keyword>
+    <keyword ref="tqdomnamednodemap.html#contains">contains</keyword>
+    <keyword ref="tqdomnamednodemap.html#count">count</keyword>
+    <keyword ref="tqdomnamednodemap.html#item">item</keyword>
+    <keyword ref="tqdomnamednodemap.html#length">length</keyword>
+    <keyword ref="tqdomnamednodemap.html#namedItem">namedItem</keyword>
+    <keyword ref="tqdomnamednodemap.html#namedItemNS">namedItemNS</keyword>
+    <keyword ref="tqdomnamednodemap.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqdomnamednodemap.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomnamednodemap.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqdomnamednodemap.html#removeNamedItem">removeNamedItem</keyword>
+    <keyword ref="tqdomnamednodemap.html#removeNamedItemNS">removeNamedItemNS</keyword>
+    <keyword ref="tqdomnamednodemap.html#setNamedItem">setNamedItem</keyword>
+    <keyword ref="tqdomnamednodemap.html#setNamedItemNS">setNamedItemNS</keyword>
+    <keyword ref="tqdomnamednodemap.html#~TQDomNamedNodeMap">~TQDomNamedNodeMap</keyword>
+    <section ref="tqdomnamednodemap-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomnode.html" title="QDomNode Class Reference">
-    <keyword ref="qdomnode.html">QDomNode</keyword>
-    <keyword ref="qdomnode.html#NodeType">NodeType</keyword>
-    <keyword ref="qdomnode.html#appendChild">appendChild</keyword>
-    <keyword ref="qdomnode.html#attributes">attributes</keyword>
-    <keyword ref="qdomnode.html#childNodes">childNodes</keyword>
-    <keyword ref="qdomnode.html#clear">clear</keyword>
-    <keyword ref="qdomnode.html#cloneNode">cloneNode</keyword>
-    <keyword ref="qdomnode.html#firstChild">firstChild</keyword>
-    <keyword ref="qdomnode.html#hasAttributes">hasAttributes</keyword>
-    <keyword ref="qdomnode.html#hasChildNodes">hasChildNodes</keyword>
-    <keyword ref="qdomnode.html#insertAfter">insertAfter</keyword>
-    <keyword ref="qdomnode.html#insertBefore">insertBefore</keyword>
-    <keyword ref="qdomnode.html#isAttr">isAttr</keyword>
-    <keyword ref="qdomnode.html#isCDATASection">isCDATASection</keyword>
-    <keyword ref="qdomnode.html#isCharacterData">isCharacterData</keyword>
-    <keyword ref="qdomnode.html#isComment">isComment</keyword>
-    <keyword ref="qdomnode.html#isDocument">isDocument</keyword>
-    <keyword ref="qdomnode.html#isDocumentFragment">isDocumentFragment</keyword>
-    <keyword ref="qdomnode.html#isDocumentType">isDocumentType</keyword>
-    <keyword ref="qdomnode.html#isElement">isElement</keyword>
-    <keyword ref="qdomnode.html#isEntity">isEntity</keyword>
-    <keyword ref="qdomnode.html#isEntityReference">isEntityReference</keyword>
-    <keyword ref="qdomnode.html#isNotation">isNotation</keyword>
-    <keyword ref="qdomnode.html#isNull">isNull</keyword>
-    <keyword ref="qdomnode.html#isProcessingInstruction">isProcessingInstruction</keyword>
-    <keyword ref="qdomnode.html#isSupported">isSupported</keyword>
-    <keyword ref="qdomnode.html#isText">isText</keyword>
-    <keyword ref="qdomnode.html#lastChild">lastChild</keyword>
-    <keyword ref="qdomnode.html#localName">localName</keyword>
-    <keyword ref="qdomnode.html#namedItem">namedItem</keyword>
-    <keyword ref="qdomnode.html#namespaceURI">namespaceURI</keyword>
-    <keyword ref="qdomnode.html#nextSibling">nextSibling</keyword>
-    <keyword ref="qdomnode.html#nodeName">nodeName</keyword>
-    <keyword ref="qdomnode.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomnode.html#nodeValue">nodeValue</keyword>
-    <keyword ref="qdomnode.html#normalize">normalize</keyword>
-    <keyword ref="qdomnode.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qdomnode.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomnode.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qdomnode.html#ownerDocument">ownerDocument</keyword>
-    <keyword ref="qdomnode.html#parentNode">parentNode</keyword>
-    <keyword ref="qdomnode.html#prefix">prefix</keyword>
-    <keyword ref="qdomnode.html#previousSibling">previousSibling</keyword>
-    <keyword ref="qdomnode.html#removeChild">removeChild</keyword>
-    <keyword ref="qdomnode.html#replaceChild">replaceChild</keyword>
-    <keyword ref="qdomnode.html#save">save</keyword>
-    <keyword ref="qdomnode.html#setNodeValue">setNodeValue</keyword>
-    <keyword ref="qdomnode.html#setPrefix">setPrefix</keyword>
-    <keyword ref="qdomnode.html#toAttr">toAttr</keyword>
-    <keyword ref="qdomnode.html#toCDATASection">toCDATASection</keyword>
-    <keyword ref="qdomnode.html#toCharacterData">toCharacterData</keyword>
-    <keyword ref="qdomnode.html#toComment">toComment</keyword>
-    <keyword ref="qdomnode.html#toDocument">toDocument</keyword>
-    <keyword ref="qdomnode.html#toDocumentFragment">toDocumentFragment</keyword>
-    <keyword ref="qdomnode.html#toDocumentType">toDocumentType</keyword>
-    <keyword ref="qdomnode.html#toElement">toElement</keyword>
-    <keyword ref="qdomnode.html#toEntity">toEntity</keyword>
-    <keyword ref="qdomnode.html#toEntityReference">toEntityReference</keyword>
-    <keyword ref="qdomnode.html#toNotation">toNotation</keyword>
-    <keyword ref="qdomnode.html#toProcessingInstruction">toProcessingInstruction</keyword>
-    <keyword ref="qdomnode.html#toText">toText</keyword>
-    <keyword ref="qdomnode.html#~QDomNode">~QDomNode</keyword>
-    <keyword ref="qdomnode.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <section ref="qdomnode-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomnode.html" title="TQDomNode Class Reference">
+    <keyword ref="tqdomnode.html">TQDomNode</keyword>
+    <keyword ref="tqdomnode.html#NodeType">NodeType</keyword>
+    <keyword ref="tqdomnode.html#appendChild">appendChild</keyword>
+    <keyword ref="tqdomnode.html#attributes">attributes</keyword>
+    <keyword ref="tqdomnode.html#childNodes">childNodes</keyword>
+    <keyword ref="tqdomnode.html#clear">clear</keyword>
+    <keyword ref="tqdomnode.html#cloneNode">cloneNode</keyword>
+    <keyword ref="tqdomnode.html#firstChild">firstChild</keyword>
+    <keyword ref="tqdomnode.html#hasAttributes">hasAttributes</keyword>
+    <keyword ref="tqdomnode.html#hasChildNodes">hasChildNodes</keyword>
+    <keyword ref="tqdomnode.html#insertAfter">insertAfter</keyword>
+    <keyword ref="tqdomnode.html#insertBefore">insertBefore</keyword>
+    <keyword ref="tqdomnode.html#isAttr">isAttr</keyword>
+    <keyword ref="tqdomnode.html#isCDATASection">isCDATASection</keyword>
+    <keyword ref="tqdomnode.html#isCharacterData">isCharacterData</keyword>
+    <keyword ref="tqdomnode.html#isComment">isComment</keyword>
+    <keyword ref="tqdomnode.html#isDocument">isDocument</keyword>
+    <keyword ref="tqdomnode.html#isDocumentFragment">isDocumentFragment</keyword>
+    <keyword ref="tqdomnode.html#isDocumentType">isDocumentType</keyword>
+    <keyword ref="tqdomnode.html#isElement">isElement</keyword>
+    <keyword ref="tqdomnode.html#isEntity">isEntity</keyword>
+    <keyword ref="tqdomnode.html#isEntityReference">isEntityReference</keyword>
+    <keyword ref="tqdomnode.html#isNotation">isNotation</keyword>
+    <keyword ref="tqdomnode.html#isNull">isNull</keyword>
+    <keyword ref="tqdomnode.html#isProcessingInstruction">isProcessingInstruction</keyword>
+    <keyword ref="tqdomnode.html#isSupported">isSupported</keyword>
+    <keyword ref="tqdomnode.html#isText">isText</keyword>
+    <keyword ref="tqdomnode.html#lastChild">lastChild</keyword>
+    <keyword ref="tqdomnode.html#localName">localName</keyword>
+    <keyword ref="tqdomnode.html#namedItem">namedItem</keyword>
+    <keyword ref="tqdomnode.html#namespaceURI">namespaceURI</keyword>
+    <keyword ref="tqdomnode.html#nextSibling">nextSibling</keyword>
+    <keyword ref="tqdomnode.html#nodeName">nodeName</keyword>
+    <keyword ref="tqdomnode.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomnode.html#nodeValue">nodeValue</keyword>
+    <keyword ref="tqdomnode.html#normalize">normalize</keyword>
+    <keyword ref="tqdomnode.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqdomnode.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomnode.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqdomnode.html#ownerDocument">ownerDocument</keyword>
+    <keyword ref="tqdomnode.html#parentNode">parentNode</keyword>
+    <keyword ref="tqdomnode.html#prefix">prefix</keyword>
+    <keyword ref="tqdomnode.html#previousSibling">previousSibling</keyword>
+    <keyword ref="tqdomnode.html#removeChild">removeChild</keyword>
+    <keyword ref="tqdomnode.html#replaceChild">replaceChild</keyword>
+    <keyword ref="tqdomnode.html#save">save</keyword>
+    <keyword ref="tqdomnode.html#setNodeValue">setNodeValue</keyword>
+    <keyword ref="tqdomnode.html#setPrefix">setPrefix</keyword>
+    <keyword ref="tqdomnode.html#toAttr">toAttr</keyword>
+    <keyword ref="tqdomnode.html#toCDATASection">toCDATASection</keyword>
+    <keyword ref="tqdomnode.html#toCharacterData">toCharacterData</keyword>
+    <keyword ref="tqdomnode.html#toComment">toComment</keyword>
+    <keyword ref="tqdomnode.html#toDocument">toDocument</keyword>
+    <keyword ref="tqdomnode.html#toDocumentFragment">toDocumentFragment</keyword>
+    <keyword ref="tqdomnode.html#toDocumentType">toDocumentType</keyword>
+    <keyword ref="tqdomnode.html#toElement">toElement</keyword>
+    <keyword ref="tqdomnode.html#toEntity">toEntity</keyword>
+    <keyword ref="tqdomnode.html#toEntityReference">toEntityReference</keyword>
+    <keyword ref="tqdomnode.html#toNotation">toNotation</keyword>
+    <keyword ref="tqdomnode.html#toProcessingInstruction">toProcessingInstruction</keyword>
+    <keyword ref="tqdomnode.html#toText">toText</keyword>
+    <keyword ref="tqdomnode.html#~TQDomNode">~TQDomNode</keyword>
+    <keyword ref="tqdomnode.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <section ref="tqdomnode-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomnodelist.html" title="QDomNodeList Class Reference">
-    <keyword ref="qdomnodelist.html">QDomNodeList</keyword>
-    <keyword ref="qdomnodelist.html#count">count</keyword>
-    <keyword ref="qdomnodelist.html#item">item</keyword>
-    <keyword ref="qdomnodelist.html#length">length</keyword>
-    <keyword ref="qdomnodelist.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qdomnodelist.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomnodelist.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qdomnodelist.html#~QDomNodeList">~QDomNodeList</keyword>
-    <section ref="qdomnodelist-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomnodelist.html" title="TQDomNodeList Class Reference">
+    <keyword ref="tqdomnodelist.html">TQDomNodeList</keyword>
+    <keyword ref="tqdomnodelist.html#count">count</keyword>
+    <keyword ref="tqdomnodelist.html#item">item</keyword>
+    <keyword ref="tqdomnodelist.html#length">length</keyword>
+    <keyword ref="tqdomnodelist.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqdomnodelist.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomnodelist.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqdomnodelist.html#~TQDomNodeList">~TQDomNodeList</keyword>
+    <section ref="tqdomnodelist-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomnotation.html" title="QDomNotation Class Reference">
-    <keyword ref="qdomnotation.html">QDomNotation</keyword>
-    <keyword ref="qdomnotation.html#isNotation">isNotation</keyword>
-    <keyword ref="qdomnotation.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomnotation.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomnotation.html#publicId">publicId</keyword>
-    <keyword ref="qdomnotation.html#systemId">systemId</keyword>
-    <keyword ref="qdomnotation.html#~QDomNotation">~QDomNotation</keyword>
-    <section ref="qdomnotation-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomnotation.html" title="TQDomNotation Class Reference">
+    <keyword ref="tqdomnotation.html">TQDomNotation</keyword>
+    <keyword ref="tqdomnotation.html#isNotation">isNotation</keyword>
+    <keyword ref="tqdomnotation.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomnotation.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomnotation.html#publicId">publicId</keyword>
+    <keyword ref="tqdomnotation.html#systemId">systemId</keyword>
+    <keyword ref="tqdomnotation.html#~TQDomNotation">~TQDomNotation</keyword>
+    <section ref="tqdomnotation-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomprocessinginstruction.html" title="QDomProcessingInstruction Class Reference">
-    <keyword ref="qdomprocessinginstruction.html">QDomProcessingInstruction</keyword>
-    <keyword ref="qdomprocessinginstruction.html#data">data</keyword>
-    <keyword ref="qdomprocessinginstruction.html#isProcessingInstruction">isProcessingInstruction</keyword>
-    <keyword ref="qdomprocessinginstruction.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomprocessinginstruction.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomprocessinginstruction.html#setData">setData</keyword>
-    <keyword ref="qdomprocessinginstruction.html#target">target</keyword>
-    <keyword ref="qdomprocessinginstruction.html#~QDomProcessingInstruction">~QDomProcessingInstruction</keyword>
-    <section ref="qdomprocessinginstruction-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomprocessinginstruction.html" title="TQDomProcessingInstruction Class Reference">
+    <keyword ref="tqdomprocessinginstruction.html">TQDomProcessingInstruction</keyword>
+    <keyword ref="tqdomprocessinginstruction.html#data">data</keyword>
+    <keyword ref="tqdomprocessinginstruction.html#isProcessingInstruction">isProcessingInstruction</keyword>
+    <keyword ref="tqdomprocessinginstruction.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomprocessinginstruction.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomprocessinginstruction.html#setData">setData</keyword>
+    <keyword ref="tqdomprocessinginstruction.html#target">target</keyword>
+    <keyword ref="tqdomprocessinginstruction.html#~TQDomProcessingInstruction">~TQDomProcessingInstruction</keyword>
+    <section ref="tqdomprocessinginstruction-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdomtext.html" title="QDomText Class Reference">
-    <keyword ref="qdomtext.html">QDomText</keyword>
-    <keyword ref="qdomtext.html#isText">isText</keyword>
-    <keyword ref="qdomtext.html#nodeType">nodeType</keyword>
-    <keyword ref="qdomtext.html#operator-eq">operator=</keyword>
-    <keyword ref="qdomtext.html#splitText">splitText</keyword>
-    <keyword ref="qdomtext.html#~QDomText">~QDomText</keyword>
-    <section ref="qdomtext-members.html" title="List of All Member Functions"/>
-    <section ref="qdom-h.html" title="Header File"/>
+<section ref="tqdomtext.html" title="TQDomText Class Reference">
+    <keyword ref="tqdomtext.html">TQDomText</keyword>
+    <keyword ref="tqdomtext.html#isText">isText</keyword>
+    <keyword ref="tqdomtext.html#nodeType">nodeType</keyword>
+    <keyword ref="tqdomtext.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdomtext.html#splitText">splitText</keyword>
+    <keyword ref="tqdomtext.html#~TQDomText">~TQDomText</keyword>
+    <section ref="tqdomtext-members.html" title="List of All Member Functions"/>
+    <section ref="tqdom-h.html" title="Header File"/>
 </section>
 <section ref="qdoublevalidator.html" title="QDoubleValidator Class Reference">
     <keyword ref="qdoublevalidator.html">QDoubleValidator</keyword>
@@ -9452,168 +9452,168 @@
     <section ref="qwswindow-members.html" title="List of All Member Functions"/>
     <section ref="qwindowsystem_qws-h.html" title="Header File"/>
 </section>
-<section ref="qxmlattributes.html" title="QXmlAttributes Class Reference">
-    <keyword ref="qxmlattributes.html">QXmlAttributes</keyword>
-    <keyword ref="qxmlattributes.html#append">append</keyword>
-    <keyword ref="qxmlattributes.html#clear">clear</keyword>
-    <keyword ref="qxmlattributes.html#count">count</keyword>
-    <keyword ref="qxmlattributes.html#index">index</keyword>
-    <keyword ref="qxmlattributes.html#length">length</keyword>
-    <keyword ref="qxmlattributes.html#localName">localName</keyword>
-    <keyword ref="qxmlattributes.html#qName">qName</keyword>
-    <keyword ref="qxmlattributes.html#type">type</keyword>
-    <keyword ref="qxmlattributes.html#uri">uri</keyword>
-    <keyword ref="qxmlattributes.html#value">value</keyword>
-    <keyword ref="qxmlattributes.html#~QXmlAttributes">~QXmlAttributes</keyword>
-    <section ref="qxmlattributes-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmlattributes.html" title="TQXmlAttributes Class Reference">
+    <keyword ref="tqxmlattributes.html">TQXmlAttributes</keyword>
+    <keyword ref="tqxmlattributes.html#append">append</keyword>
+    <keyword ref="tqxmlattributes.html#clear">clear</keyword>
+    <keyword ref="tqxmlattributes.html#count">count</keyword>
+    <keyword ref="tqxmlattributes.html#index">index</keyword>
+    <keyword ref="tqxmlattributes.html#length">length</keyword>
+    <keyword ref="tqxmlattributes.html#localName">localName</keyword>
+    <keyword ref="tqxmlattributes.html#qName">qName</keyword>
+    <keyword ref="tqxmlattributes.html#type">type</keyword>
+    <keyword ref="tqxmlattributes.html#uri">uri</keyword>
+    <keyword ref="tqxmlattributes.html#value">value</keyword>
+    <keyword ref="tqxmlattributes.html#~TQXmlAttributes">~TQXmlAttributes</keyword>
+    <section ref="tqxmlattributes-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmlcontenthandler.html" title="QXmlContentHandler Class Reference">
-    <keyword ref="qxmlcontenthandler.html">QXmlContentHandler</keyword>
-    <keyword ref="qxmlcontenthandler.html#characters">characters</keyword>
-    <keyword ref="qxmlcontenthandler.html#endDocument">endDocument</keyword>
-    <keyword ref="qxmlcontenthandler.html#endElement">endElement</keyword>
-    <keyword ref="qxmlcontenthandler.html#endPrefixMapping">endPrefixMapping</keyword>
-    <keyword ref="qxmlcontenthandler.html#errorString">errorString</keyword>
-    <keyword ref="qxmlcontenthandler.html#ignorableWhitespace">ignorableWhitespace</keyword>
-    <keyword ref="qxmlcontenthandler.html#processingInstruction">processingInstruction</keyword>
-    <keyword ref="qxmlcontenthandler.html#setDocumentLocator">setDocumentLocator</keyword>
-    <keyword ref="qxmlcontenthandler.html#skippedEntity">skippedEntity</keyword>
-    <keyword ref="qxmlcontenthandler.html#startDocument">startDocument</keyword>
-    <keyword ref="qxmlcontenthandler.html#startElement">startElement</keyword>
-    <keyword ref="qxmlcontenthandler.html#startPrefixMapping">startPrefixMapping</keyword>
-    <section ref="qxmlcontenthandler-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmlcontenthandler.html" title="TQXmlContentHandler Class Reference">
+    <keyword ref="tqxmlcontenthandler.html">TQXmlContentHandler</keyword>
+    <keyword ref="tqxmlcontenthandler.html#characters">characters</keyword>
+    <keyword ref="tqxmlcontenthandler.html#endDocument">endDocument</keyword>
+    <keyword ref="tqxmlcontenthandler.html#endElement">endElement</keyword>
+    <keyword ref="tqxmlcontenthandler.html#endPrefixMapping">endPrefixMapping</keyword>
+    <keyword ref="tqxmlcontenthandler.html#errorString">errorString</keyword>
+    <keyword ref="tqxmlcontenthandler.html#ignorableWhitespace">ignorableWhitespace</keyword>
+    <keyword ref="tqxmlcontenthandler.html#processingInstruction">processingInstruction</keyword>
+    <keyword ref="tqxmlcontenthandler.html#setDocumentLocator">setDocumentLocator</keyword>
+    <keyword ref="tqxmlcontenthandler.html#skippedEntity">skippedEntity</keyword>
+    <keyword ref="tqxmlcontenthandler.html#startDocument">startDocument</keyword>
+    <keyword ref="tqxmlcontenthandler.html#startElement">startElement</keyword>
+    <keyword ref="tqxmlcontenthandler.html#startPrefixMapping">startPrefixMapping</keyword>
+    <section ref="tqxmlcontenthandler-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmldeclhandler.html" title="QXmlDeclHandler Class Reference">
-    <keyword ref="qxmldeclhandler.html">QXmlDeclHandler</keyword>
-    <keyword ref="qxmldeclhandler.html#attributeDecl">attributeDecl</keyword>
-    <keyword ref="qxmldeclhandler.html#errorString">errorString</keyword>
-    <keyword ref="qxmldeclhandler.html#externalEntityDecl">externalEntityDecl</keyword>
-    <keyword ref="qxmldeclhandler.html#internalEntityDecl">internalEntityDecl</keyword>
-    <section ref="qxmldeclhandler-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmldeclhandler.html" title="TQXmlDeclHandler Class Reference">
+    <keyword ref="tqxmldeclhandler.html">TQXmlDeclHandler</keyword>
+    <keyword ref="tqxmldeclhandler.html#attributeDecl">attributeDecl</keyword>
+    <keyword ref="tqxmldeclhandler.html#errorString">errorString</keyword>
+    <keyword ref="tqxmldeclhandler.html#externalEntityDecl">externalEntityDecl</keyword>
+    <keyword ref="tqxmldeclhandler.html#internalEntityDecl">internalEntityDecl</keyword>
+    <section ref="tqxmldeclhandler-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmldefaulthandler.html" title="QXmlDefaultHandler Class Reference">
-    <keyword ref="qxmldefaulthandler.html">QXmlDefaultHandler</keyword>
-    <keyword ref="qxmldefaulthandler.html#~QXmlDefaultHandler">~QXmlDefaultHandler</keyword>
-    <section ref="qxmldefaulthandler-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmldefaulthandler.html" title="TQXmlDefaultHandler Class Reference">
+    <keyword ref="tqxmldefaulthandler.html">TQXmlDefaultHandler</keyword>
+    <keyword ref="tqxmldefaulthandler.html#~TQXmlDefaultHandler">~TQXmlDefaultHandler</keyword>
+    <section ref="tqxmldefaulthandler-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmldtdhandler.html" title="QXmlDTDHandler Class Reference">
-    <keyword ref="qxmldtdhandler.html">QXmlDTDHandler</keyword>
-    <keyword ref="qxmldtdhandler.html#errorString">errorString</keyword>
-    <keyword ref="qxmldtdhandler.html#notationDecl">notationDecl</keyword>
-    <keyword ref="qxmldtdhandler.html#unparsedEntityDecl">unparsedEntityDecl</keyword>
-    <section ref="qxmldtdhandler-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmldtdhandler.html" title="TQXmlDTDHandler Class Reference">
+    <keyword ref="tqxmldtdhandler.html">TQXmlDTDHandler</keyword>
+    <keyword ref="tqxmldtdhandler.html#errorString">errorString</keyword>
+    <keyword ref="tqxmldtdhandler.html#notationDecl">notationDecl</keyword>
+    <keyword ref="tqxmldtdhandler.html#unparsedEntityDecl">unparsedEntityDecl</keyword>
+    <section ref="tqxmldtdhandler-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmlentityresolver.html" title="QXmlEntityResolver Class Reference">
-    <keyword ref="qxmlentityresolver.html">QXmlEntityResolver</keyword>
-    <keyword ref="qxmlentityresolver.html#errorString">errorString</keyword>
-    <keyword ref="qxmlentityresolver.html#resolveEntity">resolveEntity</keyword>
-    <section ref="qxmlentityresolver-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmlentityresolver.html" title="TQXmlEntityResolver Class Reference">
+    <keyword ref="tqxmlentityresolver.html">TQXmlEntityResolver</keyword>
+    <keyword ref="tqxmlentityresolver.html#errorString">errorString</keyword>
+    <keyword ref="tqxmlentityresolver.html#resolveEntity">resolveEntity</keyword>
+    <section ref="tqxmlentityresolver-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmlerrorhandler.html" title="QXmlErrorHandler Class Reference">
-    <keyword ref="qxmlerrorhandler.html">QXmlErrorHandler</keyword>
-    <keyword ref="qxmlerrorhandler.html#error">error</keyword>
-    <keyword ref="qxmlerrorhandler.html#errorString">errorString</keyword>
-    <keyword ref="qxmlerrorhandler.html#fatalError">fatalError</keyword>
-    <keyword ref="qxmlerrorhandler.html#warning">warning</keyword>
-    <section ref="qxmlerrorhandler-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmlerrorhandler.html" title="TQXmlErrorHandler Class Reference">
+    <keyword ref="tqxmlerrorhandler.html">TQXmlErrorHandler</keyword>
+    <keyword ref="tqxmlerrorhandler.html#error">error</keyword>
+    <keyword ref="tqxmlerrorhandler.html#errorString">errorString</keyword>
+    <keyword ref="tqxmlerrorhandler.html#fatalError">fatalError</keyword>
+    <keyword ref="tqxmlerrorhandler.html#warning">warning</keyword>
+    <section ref="tqxmlerrorhandler-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmlinputsource.html" title="QXmlInputSource Class Reference">
-    <keyword ref="qxmlinputsource.html">QXmlInputSource</keyword>
-    <keyword ref="qxmlinputsource.html#data">data</keyword>
-    <keyword ref="qxmlinputsource.html#fetchData">fetchData</keyword>
-    <keyword ref="qxmlinputsource.html#fromRawData">fromRawData</keyword>
-    <keyword ref="qxmlinputsource.html#next">next</keyword>
-    <keyword ref="qxmlinputsource.html#reset">reset</keyword>
-    <keyword ref="qxmlinputsource.html#setData">setData</keyword>
-    <keyword ref="qxmlinputsource.html#~QXmlInputSource">~QXmlInputSource</keyword>
-    <section ref="qxmlinputsource-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmlinputsource.html" title="TQXmlInputSource Class Reference">
+    <keyword ref="tqxmlinputsource.html">TQXmlInputSource</keyword>
+    <keyword ref="tqxmlinputsource.html#data">data</keyword>
+    <keyword ref="tqxmlinputsource.html#fetchData">fetchData</keyword>
+    <keyword ref="tqxmlinputsource.html#fromRawData">fromRawData</keyword>
+    <keyword ref="tqxmlinputsource.html#next">next</keyword>
+    <keyword ref="tqxmlinputsource.html#reset">reset</keyword>
+    <keyword ref="tqxmlinputsource.html#setData">setData</keyword>
+    <keyword ref="tqxmlinputsource.html#~TQXmlInputSource">~TQXmlInputSource</keyword>
+    <section ref="tqxmlinputsource-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmllexicalhandler.html" title="QXmlLexicalHandler Class Reference">
-    <keyword ref="qxmllexicalhandler.html">QXmlLexicalHandler</keyword>
-    <keyword ref="qxmllexicalhandler.html#comment">comment</keyword>
-    <keyword ref="qxmllexicalhandler.html#endCDATA">endCDATA</keyword>
-    <keyword ref="qxmllexicalhandler.html#endDTD">endDTD</keyword>
-    <keyword ref="qxmllexicalhandler.html#endEntity">endEntity</keyword>
-    <keyword ref="qxmllexicalhandler.html#errorString">errorString</keyword>
-    <keyword ref="qxmllexicalhandler.html#startCDATA">startCDATA</keyword>
-    <keyword ref="qxmllexicalhandler.html#startDTD">startDTD</keyword>
-    <keyword ref="qxmllexicalhandler.html#startEntity">startEntity</keyword>
-    <section ref="qxmllexicalhandler-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmllexicalhandler.html" title="TQXmlLexicalHandler Class Reference">
+    <keyword ref="tqxmllexicalhandler.html">TQXmlLexicalHandler</keyword>
+    <keyword ref="tqxmllexicalhandler.html#comment">comment</keyword>
+    <keyword ref="tqxmllexicalhandler.html#endCDATA">endCDATA</keyword>
+    <keyword ref="tqxmllexicalhandler.html#endDTD">endDTD</keyword>
+    <keyword ref="tqxmllexicalhandler.html#endEntity">endEntity</keyword>
+    <keyword ref="tqxmllexicalhandler.html#errorString">errorString</keyword>
+    <keyword ref="tqxmllexicalhandler.html#startCDATA">startCDATA</keyword>
+    <keyword ref="tqxmllexicalhandler.html#startDTD">startDTD</keyword>
+    <keyword ref="tqxmllexicalhandler.html#startEntity">startEntity</keyword>
+    <section ref="tqxmllexicalhandler-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmllocator.html" title="QXmlLocator Class Reference">
-    <keyword ref="qxmllocator.html">QXmlLocator</keyword>
-    <keyword ref="qxmllocator.html#columnNumber">columnNumber</keyword>
-    <keyword ref="qxmllocator.html#lineNumber">lineNumber</keyword>
-    <keyword ref="qxmllocator.html#~QXmlLocator">~QXmlLocator</keyword>
-    <section ref="qxmllocator-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmllocator.html" title="TQXmlLocator Class Reference">
+    <keyword ref="tqxmllocator.html">TQXmlLocator</keyword>
+    <keyword ref="tqxmllocator.html#columnNumber">columnNumber</keyword>
+    <keyword ref="tqxmllocator.html#lineNumber">lineNumber</keyword>
+    <keyword ref="tqxmllocator.html#~TQXmlLocator">~TQXmlLocator</keyword>
+    <section ref="tqxmllocator-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmlnamespacesupport.html" title="QXmlNamespaceSupport Class Reference">
-    <keyword ref="qxmlnamespacesupport.html">QXmlNamespaceSupport</keyword>
-    <keyword ref="qxmlnamespacesupport.html#popContext">popContext</keyword>
-    <keyword ref="qxmlnamespacesupport.html#prefix">prefix</keyword>
-    <keyword ref="qxmlnamespacesupport.html#prefixes">prefixes</keyword>
-    <keyword ref="qxmlnamespacesupport.html#processName">processName</keyword>
-    <keyword ref="qxmlnamespacesupport.html#pushContext">pushContext</keyword>
-    <keyword ref="qxmlnamespacesupport.html#reset">reset</keyword>
-    <keyword ref="qxmlnamespacesupport.html#setPrefix">setPrefix</keyword>
-    <keyword ref="qxmlnamespacesupport.html#splitName">splitName</keyword>
-    <keyword ref="qxmlnamespacesupport.html#uri">uri</keyword>
-    <keyword ref="qxmlnamespacesupport.html#~QXmlNamespaceSupport">~QXmlNamespaceSupport</keyword>
-    <section ref="qxmlnamespacesupport-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmlnamespacesupport.html" title="TQXmlNamespaceSupport Class Reference">
+    <keyword ref="tqxmlnamespacesupport.html">TQXmlNamespaceSupport</keyword>
+    <keyword ref="tqxmlnamespacesupport.html#popContext">popContext</keyword>
+    <keyword ref="tqxmlnamespacesupport.html#prefix">prefix</keyword>
+    <keyword ref="tqxmlnamespacesupport.html#prefixes">prefixes</keyword>
+    <keyword ref="tqxmlnamespacesupport.html#processName">processName</keyword>
+    <keyword ref="tqxmlnamespacesupport.html#pushContext">pushContext</keyword>
+    <keyword ref="tqxmlnamespacesupport.html#reset">reset</keyword>
+    <keyword ref="tqxmlnamespacesupport.html#setPrefix">setPrefix</keyword>
+    <keyword ref="tqxmlnamespacesupport.html#splitName">splitName</keyword>
+    <keyword ref="tqxmlnamespacesupport.html#uri">uri</keyword>
+    <keyword ref="tqxmlnamespacesupport.html#~TQXmlNamespaceSupport">~TQXmlNamespaceSupport</keyword>
+    <section ref="tqxmlnamespacesupport-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmlparseexception.html" title="QXmlParseException Class Reference">
-    <keyword ref="qxmlparseexception.html">QXmlParseException</keyword>
-    <keyword ref="qxmlparseexception.html#columnNumber">columnNumber</keyword>
-    <keyword ref="qxmlparseexception.html#lineNumber">lineNumber</keyword>
-    <keyword ref="qxmlparseexception.html#message">message</keyword>
-    <keyword ref="qxmlparseexception.html#publicId">publicId</keyword>
-    <keyword ref="qxmlparseexception.html#systemId">systemId</keyword>
-    <section ref="qxmlparseexception-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmlparseexception.html" title="TQXmlParseException Class Reference">
+    <keyword ref="tqxmlparseexception.html">TQXmlParseException</keyword>
+    <keyword ref="tqxmlparseexception.html#columnNumber">columnNumber</keyword>
+    <keyword ref="tqxmlparseexception.html#lineNumber">lineNumber</keyword>
+    <keyword ref="tqxmlparseexception.html#message">message</keyword>
+    <keyword ref="tqxmlparseexception.html#publicId">publicId</keyword>
+    <keyword ref="tqxmlparseexception.html#systemId">systemId</keyword>
+    <section ref="tqxmlparseexception-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmlreader.html" title="QXmlReader Class Reference">
-    <keyword ref="qxmlreader.html">QXmlReader</keyword>
-    <keyword ref="qxmlreader.html#DTDHandler">DTDHandler</keyword>
-    <keyword ref="qxmlreader.html#contentHandler">contentHandler</keyword>
-    <keyword ref="qxmlreader.html#declHandler">declHandler</keyword>
-    <keyword ref="qxmlreader.html#entityResolver">entityResolver</keyword>
-    <keyword ref="qxmlreader.html#errorHandler">errorHandler</keyword>
-    <keyword ref="qxmlreader.html#feature">feature</keyword>
-    <keyword ref="qxmlreader.html#hasFeature">hasFeature</keyword>
-    <keyword ref="qxmlreader.html#hasProperty">hasProperty</keyword>
-    <keyword ref="qxmlreader.html#lexicalHandler">lexicalHandler</keyword>
-    <keyword ref="qxmlreader.html#parse">parse</keyword>
-    <keyword ref="qxmlreader.html#property">property</keyword>
-    <keyword ref="qxmlreader.html#setContentHandler">setContentHandler</keyword>
-    <keyword ref="qxmlreader.html#setDTDHandler">setDTDHandler</keyword>
-    <keyword ref="qxmlreader.html#setDeclHandler">setDeclHandler</keyword>
-    <keyword ref="qxmlreader.html#setEntityResolver">setEntityResolver</keyword>
-    <keyword ref="qxmlreader.html#setErrorHandler">setErrorHandler</keyword>
-    <keyword ref="qxmlreader.html#setFeature">setFeature</keyword>
-    <keyword ref="qxmlreader.html#setLexicalHandler">setLexicalHandler</keyword>
-    <keyword ref="qxmlreader.html#setProperty">setProperty</keyword>
-    <section ref="qxmlreader-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmlreader.html" title="TQXmlReader Class Reference">
+    <keyword ref="tqxmlreader.html">TQXmlReader</keyword>
+    <keyword ref="tqxmlreader.html#DTDHandler">DTDHandler</keyword>
+    <keyword ref="tqxmlreader.html#contentHandler">contentHandler</keyword>
+    <keyword ref="tqxmlreader.html#declHandler">declHandler</keyword>
+    <keyword ref="tqxmlreader.html#entityResolver">entityResolver</keyword>
+    <keyword ref="tqxmlreader.html#errorHandler">errorHandler</keyword>
+    <keyword ref="tqxmlreader.html#feature">feature</keyword>
+    <keyword ref="tqxmlreader.html#hasFeature">hasFeature</keyword>
+    <keyword ref="tqxmlreader.html#hasProperty">hasProperty</keyword>
+    <keyword ref="tqxmlreader.html#lexicalHandler">lexicalHandler</keyword>
+    <keyword ref="tqxmlreader.html#parse">parse</keyword>
+    <keyword ref="tqxmlreader.html#property">property</keyword>
+    <keyword ref="tqxmlreader.html#setContentHandler">setContentHandler</keyword>
+    <keyword ref="tqxmlreader.html#setDTDHandler">setDTDHandler</keyword>
+    <keyword ref="tqxmlreader.html#setDeclHandler">setDeclHandler</keyword>
+    <keyword ref="tqxmlreader.html#setEntityResolver">setEntityResolver</keyword>
+    <keyword ref="tqxmlreader.html#setErrorHandler">setErrorHandler</keyword>
+    <keyword ref="tqxmlreader.html#setFeature">setFeature</keyword>
+    <keyword ref="tqxmlreader.html#setLexicalHandler">setLexicalHandler</keyword>
+    <keyword ref="tqxmlreader.html#setProperty">setProperty</keyword>
+    <section ref="tqxmlreader-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxmlsimplereader.html" title="QXmlSimpleReader Class Reference">
-    <keyword ref="qxmlsimplereader.html">QXmlSimpleReader</keyword>
-    <keyword ref="qxmlsimplereader.html#parse">parse</keyword>
-    <keyword ref="qxmlsimplereader.html#parseContinue">parseContinue</keyword>
-    <keyword ref="qxmlsimplereader.html#setFeature">setFeature</keyword>
-    <keyword ref="qxmlsimplereader.html#~QXmlSimpleReader">~QXmlSimpleReader</keyword>
-    <section ref="qxmlsimplereader-members.html" title="List of All Member Functions"/>
-    <section ref="qxml-h.html" title="Header File"/>
+<section ref="tqxmlsimplereader.html" title="TQXmlSimpleReader Class Reference">
+    <keyword ref="tqxmlsimplereader.html">TQXmlSimpleReader</keyword>
+    <keyword ref="tqxmlsimplereader.html#parse">parse</keyword>
+    <keyword ref="tqxmlsimplereader.html#parseContinue">parseContinue</keyword>
+    <keyword ref="tqxmlsimplereader.html#setFeature">setFeature</keyword>
+    <keyword ref="tqxmlsimplereader.html#~TQXmlSimpleReader">~TQXmlSimpleReader</keyword>
+    <section ref="tqxmlsimplereader-members.html" title="List of All Member Functions"/>
+    <section ref="tqxml-h.html" title="Header File"/>
 </section>
 <section ref="qxtwidget.html" title="QXtWidget Class Reference">
     <keyword ref="qxtwidget.html#isActiveWindow">isActiveWindow</keyword>

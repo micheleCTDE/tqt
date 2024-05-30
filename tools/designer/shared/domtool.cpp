@@ -40,7 +40,7 @@
 #include <ntqrect.h>
 #include <ntqsize.h>
 #include <ntqfont.h>
-#include <ntqdom.h>
+#include <tqdom.h>
 
 /*!
   \class DomTool domtool.h

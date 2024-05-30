@@ -33,7 +33,7 @@
 
 #ifndef UIC_H
 #define UIC_H
-#include <ntqdom.h>
+#include <tqdom.h>
 #include <ntqstring.h>
 #include <ntqstringlist.h>
 #include <ntqmap.h>

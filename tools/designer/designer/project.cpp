@@ -49,7 +49,7 @@
 #include <tqobjectlist.h>
 #include <ntqfeatures.h>
 #include <ntqtextcodec.h>
-#include <ntqdom.h>
+#include <tqdom.h>
 #include <ntqmessagebox.h>
 #include <ntqapplication.h>
 #include "mainwindow.h"

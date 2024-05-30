@@ -39,7 +39,7 @@
 #include <ntqmessagebox.h>
 #include <ntqtextcodec.h>
 #include <ntqtextstream.h>
-#include <ntqxml.h>
+#include <tqxml.h>
 
 static bool encodingIsUtf8( const TQXmlAttributes& atts )
 {

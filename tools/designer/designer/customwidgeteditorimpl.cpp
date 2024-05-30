@@ -54,7 +54,7 @@
 #include <ntqlistview.h>
 #include <ntqfile.h>
 #include <ntqtextstream.h>
-#include <ntqdom.h>
+#include <tqdom.h>
 #include <ntqtextcodec.h>
 #include <ntqcheckbox.h>
 

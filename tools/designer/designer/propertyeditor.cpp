@@ -79,7 +79,7 @@
 #include <ntqworkspace.h>
 #include <ntqtimer.h>
 #include <ntqdragobject.h>
-#include <ntqdom.h>
+#include <tqdom.h>
 #include <ntqprocess.h>
 #include <ntqstyle.h>
 #include <ntqdatetimeedit.h>

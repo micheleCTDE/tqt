@@ -14,7 +14,7 @@ TQSqlPropertyMap \- Used to map widgets to SQL fields
 .SS "Public Members"
 .in +1c
 .ti -1c
-.BI "\fBQSqlPropertyMap\fR ()"
+.BI "\fBTQSqlPropertyMap\fR ()"
 .br
 .ti -1c
 .BI "virtual \fB~TQSqlPropertyMap\fR ()"
@@ -138,7 +138,7 @@ Insert a new classname/property pair, which is used for custom SQL field editors
 .PP
 Example: sql/overview/custom1/main.cpp.
 .SH "void TQSqlPropertyMap::installDefaultMap ( TQSqlPropertyMap * map )\fC [static]\fR"
-Replaces the global default property map with \fImap\fR. All TQDataTable and TQSqlForm instantiations will use this new map for inserting and extracting values to and from editors. \fIQSqlPropertyMap takes ownership of &#92;a map, and destroys it when it is no longer needed.\fR
+Replaces the global default property map with \fImap\fR. All TQDataTable and TQSqlForm instantiations will use this new map for inserting and extracting values to and from editors. \fITQSqlPropertyMap takes ownership of &#92;a map, and destroys it when it is no longer needed.\fR
 .SH "QVariant TQSqlPropertyMap::property ( TQWidget * widget )"
 Returns the mapped property of \fIwidget\fR as a QVariant.
 .SH "void TQSqlPropertyMap::remove ( const TQString & classname )"

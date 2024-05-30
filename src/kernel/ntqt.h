@@ -58,7 +58,7 @@
 #include "ntqhostaddress.h"
 #include "ntqstringlist.h"
 #include "ntqcolor.h"
-#include <ntqdom.h>
+#include <tqdom.h>
 #include "tqobject.h"
 #include <ntqdrawutil.h>
 #include "ntqbrush.h"
@@ -271,7 +271,7 @@
 #include <ntqpainter.h>
 #include <ntqworkspace.h>
 #include <ntqlocalfs.h>
-#include <ntqxml.h>
+#include <tqxml.h>
 
 #if defined( QT_MOC_CPP ) || defined( QT_H_CPP ) || defined( Q_OS_MACX )
 #include <private/qcom_p.h>

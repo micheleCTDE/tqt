@@ -39,7 +39,7 @@
 #include <ntqcolor.h>
 #include <ntqcursor.h>
 #include <ntqdatetime.h>
-#include <ntqdom.h>
+#include <tqdom.h>
 #include <ntqfile.h>
 #include <ntqfont.h>
 #include <tqobject.h>

@@ -1880,7 +1880,7 @@ Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
     </message>
 </context>
 <context>
-    <name>QXml</name>
+    <name>TQXml</name>
     <message>
         <source>no error occurred</source>
         <translation>žiadna chyba</translation>

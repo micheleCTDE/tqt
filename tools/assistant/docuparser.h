@@ -34,7 +34,7 @@
 #ifndef DOCUPARSER_H
 #define DOCUPARSER_H
 
-#include <ntqxml.h>
+#include <tqxml.h>
 #include <ntqptrlist.h>
 #include <ntqmap.h>
 

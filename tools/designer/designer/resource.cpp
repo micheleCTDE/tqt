@@ -55,7 +55,7 @@
 #include <ntqbuffer.h>
 #include <ntqcombobox.h>
 #include <ntqdatetime.h>
-#include <ntqdom.h>
+#include <tqdom.h>
 #include <ntqfeatures.h>
 #include <ntqfile.h>
 #include <ntqheader.h>

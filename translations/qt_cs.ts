@@ -1879,7 +1879,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QXml</name>
+    <name>TQXml</name>
     <message>
       <source>no error occurred</source>
       <translation>nedošlo k chybě</translation>

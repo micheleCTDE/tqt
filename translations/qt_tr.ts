@@ -1853,7 +1853,7 @@ to
     </message>
 </context>
 <context>
-    <name>QXml</name>
+    <name>TQXml</name>
     <message>
         <source>no error occurred</source>
         <translation type="unfinished"></translation>

@@ -40,7 +40,7 @@
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
 #include <ntqsettings.h>
-#include <ntqxml.h>
+#include <tqxml.h>
 
 static Config *static_configuration = 0;
 

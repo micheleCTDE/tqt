@@ -2030,7 +2030,7 @@ en
     </message>
 </context>
 <context>
-    <name>QXml</name>
+    <name>TQXml</name>
     <message>
         <source>no error occurred</source>
         <translation>aucune erreur ne s&apos;est produite</translation>

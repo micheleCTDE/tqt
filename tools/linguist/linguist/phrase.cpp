@@ -39,7 +39,7 @@
 #include <ntqmessagebox.h>
 #include <ntqregexp.h>
 #include <ntqtextstream.h>
-#include <ntqxml.h>
+#include <tqxml.h>
 
 static TQString protect( const TQString& str )
 {

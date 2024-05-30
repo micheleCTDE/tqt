@@ -38,7 +38,7 @@
 
 #include <ntqfeatures.h>
 #include "../designer/database2.h"
-#include <ntqdom.h>
+#include <tqdom.h>
 #include <ntqdir.h>
 #include <ntqlayout.h>
 #include <ntqmetaobject.h>

@@ -16,7 +16,7 @@ Inherits TQEditorFactory.
 .SS "Public Members"
 .in +1c
 .ti -1c
-.BI "\fBQSqlEditorFactory\fR ( TQObject * parent = 0, const char * name = 0 )"
+.BI "\fBTQSqlEditorFactory\fR ( TQObject * parent = 0, const char * name = 0 )"
 .br
 .ti -1c
 .BI "\fB~TQSqlEditorFactory\fR ()"
@@ -65,7 +65,7 @@ Returns an instance of a default editor factory.
 .SH "void TQSqlEditorFactory::installDefaultFactory ( TQSqlEditorFactory * factory )\fC [static]\fR"
 Replaces the default editor factory with \fIfactory\fR. All
 TQDataTable and TQSqlForm instantiations will use this new factory
-for creating field editors. \fIQSqlEditorFactory takes ownership of &#92;a factory, and destroys it when it is no longer needed.\fR
+for creating field editors. \fITQSqlEditorFactory takes ownership of &#92;a factory, and destroys it when it is no longer needed.\fR
 
 .SH "SEE ALSO"
 .BR http://doc.trolltech.com/tqsqleditorfactory.html

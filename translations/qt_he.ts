@@ -2001,7 +2001,7 @@ to
     </message>
 </context>
 <context>
-    <name>QXml</name>
+    <name>TQXml</name>
     <message>
         <source>no error occurred</source>
         <translation>לא אירעה כל שגיאה</translation>
