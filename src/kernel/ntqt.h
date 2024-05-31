@@ -218,7 +218,7 @@
 #include <tqsqlselectcursor.h>
 #include <ntqstatusbar.h>
 #include <ntqmenubar.h>
-#include <ntqcanvas.h>
+#include <tqcanvas.h>
 #include "ntqtranslator.h"
 #include <ntqstrvec.h>
 #include <ntqinterlacestyle.h>

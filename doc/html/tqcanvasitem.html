@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/qcanvas.cpp:1843 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/tqcanvas.cpp:1843 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,10 +33,10 @@ body { background: #ffffff; color: black; }
 
 <p>The TQCanvasItem class provides an abstract graphic object on a TQCanvas.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qcanvas-h.html">ntqcanvas.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqcanvas-h.html">tqcanvas.h</a>&gt;</tt>
 <p>Inherits <a href="ntqt.html">TQt</a>.
-<p>Inherited by <a href="qcanvassprite.html">TQCanvasSprite</a>, <a href="qcanvaspolygonalitem.html">TQCanvasPolygonalItem</a>, and <a href="qcanvastext.html">TQCanvasText</a>.
-<p><a href="qcanvasitem-members.html">List of all member functions.</a>
+<p>Inherited by <a href="tqcanvassprite.html">TQCanvasSprite</a>, <a href="tqcanvaspolygonalitem.html">TQCanvasPolygonalItem</a>, and <a href="tqcanvastext.html">TQCanvasText</a>.
+<p><a href="tqcanvasitem-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQCanvasItem"><b>TQCanvasItem</b></a> ( TQCanvas&nbsp;*&nbsp;canvas )</li>
@@ -88,7 +88,7 @@ body { background: #ffffff; color: black; }
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQCanvasItem class provides an abstract graphic object on a <a href="ntqcanvas.html">TQCanvas</a>.
+The TQCanvasItem class provides an abstract graphic object on a <a href="tqcanvas.html">TQCanvas</a>.
 
 <p> 
 
@@ -97,9 +97,9 @@ The TQCanvasItem class provides an abstract graphic object on a <a href="ntqcanv
 behaviour. This class is a pure abstract superclass providing the
 behaviour that is shared among all the concrete canvas item classes.
 TQCanvasItem is not intended for direct subclassing. It is much easier
-to subclass one of its subclasses, e.g. <a href="qcanvaspolygonalitem.html">TQCanvasPolygonalItem</a> (the
-commonest base class), <a href="qcanvasrectangle.html">TQCanvasRectangle</a>, <a href="qcanvassprite.html">TQCanvasSprite</a>, <a href="qcanvasellipse.html">TQCanvasEllipse</a>
-or <a href="qcanvastext.html">TQCanvasText</a>.
+to subclass one of its subclasses, e.g. <a href="tqcanvaspolygonalitem.html">TQCanvasPolygonalItem</a> (the
+commonest base class), <a href="tqcanvasrectangle.html">TQCanvasRectangle</a>, <a href="tqcanvassprite.html">TQCanvasSprite</a>, <a href="tqcanvasellipse.html">TQCanvasEllipse</a>
+or <a href="tqcanvastext.html">TQCanvasText</a>.
 <p> Canvas items are added to a canvas by constructing them and passing the
 canvas to the canvas item's constructor. An item can be moved to a
 different canvas using <a href="#setCanvas">setCanvas</a>().
@@ -108,7 +108,7 @@ function has been called (or <a href="#setVisible">setVisible(TRUE)</a>), and <e
 canvas only shows items that are <a href="#setVisible">visible</a>,
 and then only if <a href="#update">update</a>() is called. If you created the canvas
 without passing a width and height to the constructor you'll also need
-to call <a href="ntqcanvas.html#resize">resize()</a>. Since the canvas
+to call <a href="tqcanvas.html#resize">resize()</a>. Since the canvas
 background defaults to white and canvas items default to white,
 you may need to change colors to see your items.
 <p> A TQCanvasItem object can be moved in the <a href="#x">x</a>(), <a href="#y">y</a>() and <a href="#z">z</a>() dimensions
@@ -119,7 +119,7 @@ given a velocity in the x and y directions with <a href="#setXVelocity">setXVelo
 <a href="#setVelocity">setVelocity</a>(). Use the <a href="#collidesWith">collidesWith</a>() function to see if the canvas item
 will collide on the <em>next</em> <a href="#advance">advance</a>(1) and use <a href="#collisions">collisions</a>() to see what
 collisions have occurred.
-<p> Use <a href="qcanvassprite.html">TQCanvasSprite</a> or your own subclass of TQCanvasSprite to create canvas
+<p> Use <a href="tqcanvassprite.html">TQCanvasSprite</a> or your own subclass of TQCanvasSprite to create canvas
 items which are animated, i.e. which change over time.
 <p> The size of a canvas item is given by <a href="#boundingRect">boundingRect</a>(). Use
 <a href="#boundingRectAdvanced">boundingRectAdvanced</a>() to see what the size of the canvas item will be
@@ -154,7 +154,7 @@ except where noted.
 <li><tt>TQCanvasItem::Rtti_Text</tt>
 </ul><p> 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQCanvasItem"></a>TQCanvasItem::TQCanvasItem ( <a href="ntqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
+<h3 class=fn><a name="TQCanvasItem"></a>TQCanvasItem::TQCanvasItem ( <a href="tqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
 </h3>
 Constructs a TQCanvasItem on canvas <em>canvas</em>.
 <p> <p>See also <a href="#setCanvas">setCanvas</a>().
@@ -177,10 +177,10 @@ nothing if <em>phase</em> is 0.
 <p> Note that if you reimplement this function, the reimplementation
 must not change the canvas in any way, for example it must not add
 or remove items.
-<p> <p>See also <a href="ntqcanvas.html#advance">TQCanvas::advance</a>() and <a href="#setVelocity">setVelocity</a>().
+<p> <p>See also <a href="tqcanvas.html#advance">TQCanvas::advance</a>() and <a href="#setVelocity">setVelocity</a>().
 
 <p>Example: <a href="canvas-example.html#x2913">canvas/canvas.cpp</a>.
-<p>Reimplemented in <a href="qcanvassprite.html#advance">TQCanvasSprite</a>.
+<p>Reimplemented in <a href="tqcanvassprite.html#advance">TQCanvasSprite</a>.
 <h3 class=fn>bool <a name="animated"></a>TQCanvasItem::animated () const
 </h3>
 Returns TRUE if the canvas item is in motion; otherwise returns
@@ -193,18 +193,18 @@ FALSE.
 <p> Returns the bounding rectangle in pixels that the canvas item covers.
 <p> <p>See also <a href="#boundingRectAdvanced">boundingRectAdvanced</a>().
 
-<p>Reimplemented in <a href="qcanvassprite.html#boundingRect">TQCanvasSprite</a>, <a href="qcanvaspolygonalitem.html#boundingRect">TQCanvasPolygonalItem</a>, and <a href="qcanvastext.html#boundingRect">TQCanvasText</a>.
+<p>Reimplemented in <a href="tqcanvassprite.html#boundingRect">TQCanvasSprite</a>, <a href="tqcanvaspolygonalitem.html#boundingRect">TQCanvasPolygonalItem</a>, and <a href="tqcanvastext.html#boundingRect">TQCanvasText</a>.
 <h3 class=fn><a href="ntqrect.html">TQRect</a> <a name="boundingRectAdvanced"></a>TQCanvasItem::boundingRectAdvanced () const<tt> [virtual]</tt>
 </h3>
 Returns the bounding rectangle of pixels that the canvas item <em>will</em> cover after <a href="#advance">advance</a>(1) is called.
 <p> <p>See also <a href="#boundingRect">boundingRect</a>().
 
-<h3 class=fn><a href="ntqcanvas.html">TQCanvas</a>&nbsp;* <a name="canvas"></a>TQCanvasItem::canvas () const
+<h3 class=fn><a href="tqcanvas.html">TQCanvas</a>&nbsp;* <a name="canvas"></a>TQCanvasItem::canvas () const
 </h3>
 
 <p> Returns the canvas containing the canvas item.
 
-<h3 class=fn>bool <a name="collidesWith"></a>TQCanvasItem::collidesWith ( const&nbsp;<a href="qcanvasitem.html">TQCanvasItem</a>&nbsp;*&nbsp;other ) const<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="collidesWith"></a>TQCanvasItem::collidesWith ( const&nbsp;<a href="tqcanvasitem.html">TQCanvasItem</a>&nbsp;*&nbsp;other ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Returns TRUE if the canvas item will collide with the <em>other</em>
@@ -213,7 +213,7 @@ otherwise returns FALSE.
 <p> <p>See also <a href="#collisions">collisions</a>().
 
 <p>Example: <a href="canvas-example.html#x2914">canvas/canvas.cpp</a>.
-<h3 class=fn><a href="qcanvasitemlist.html">TQCanvasItemList</a> <a name="collisions"></a>TQCanvasItem::collisions ( bool&nbsp;exact ) const
+<h3 class=fn><a href="tqcanvasitemlist.html">TQCanvasItemList</a> <a name="collisions"></a>TQCanvasItem::collisions ( bool&nbsp;exact ) const
 </h3>
 Returns the list of canvas items that this canvas item has
 collided with.
@@ -257,7 +257,7 @@ code by calling TQPainter::translate(-50, -50). Be also aware that
 the painter might already have some transformations set (i.e.,
 don't call <a href="ntqpainter.html#resetXForm">TQPainter::resetXForm</a>() when you're done).
 
-<p>Reimplemented in <a href="qcanvassprite.html#draw">TQCanvasSprite</a>, <a href="qcanvaspolygonalitem.html#draw">TQCanvasPolygonalItem</a>, and <a href="qcanvastext.html#draw">TQCanvasText</a>.
+<p>Reimplemented in <a href="tqcanvassprite.html#draw">TQCanvasSprite</a>, <a href="tqcanvaspolygonalitem.html#draw">TQCanvasPolygonalItem</a>, and <a href="tqcanvastext.html#draw">TQCanvasText</a>.
 <h3 class=fn>bool <a name="enabled"></a>TQCanvasItem::enabled () const
 </h3>
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
@@ -331,7 +331,7 @@ value.
  
 
 <p>Example: <a href="canvas-example.html#x2917">canvas/canvas.cpp</a>.
-<p>Reimplemented in <a href="qcanvassprite.html#rtti">TQCanvasSprite</a>, <a href="qcanvaspolygonalitem.html#rtti">TQCanvasPolygonalItem</a>, and <a href="qcanvastext.html#rtti">TQCanvasText</a>.
+<p>Reimplemented in <a href="tqcanvassprite.html#rtti">TQCanvasSprite</a>, <a href="tqcanvaspolygonalitem.html#rtti">TQCanvasPolygonalItem</a>, and <a href="tqcanvastext.html#rtti">TQCanvasText</a>.
 <h3 class=fn>bool <a name="selected"></a>TQCanvasItem::selected () const
 </h3>
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
@@ -342,8 +342,8 @@ Use <a href="#isSelected">isSelected</a>() instead.
 </h3>
 Sets the active flag of the item to <em>yes</em>. If this changes the
 item's active state the item will be redrawn when
-<a href="ntqcanvas.html#update">TQCanvas::update</a>() is next called.
-<p> The <a href="ntqcanvas.html">TQCanvas</a>, TQCanvasItem and the TQt-supplied TQCanvasItem
+<a href="tqcanvas.html#update">TQCanvas::update</a>() is next called.
+<p> The <a href="tqcanvas.html">TQCanvas</a>, TQCanvasItem and the TQt-supplied TQCanvasItem
 subclasses do not make use of this value. The <a href="#setActive">setActive</a>() function
 is supplied because many applications need it, but it is up to you
 how you use the <a href="#isActive">isActive</a>() value.
@@ -352,19 +352,19 @@ how you use the <a href="#isActive">isActive</a>() value.
 </h3>
 Sets the canvas item to be in motion if <em>y</em> is TRUE, or not if <em>y</em> is FALSE. The speed and direction of the motion is set with
 <a href="#setVelocity">setVelocity</a>(), or with <a href="#setXVelocity">setXVelocity</a>() and <a href="#setYVelocity">setYVelocity</a>().
-<p> <p>See also <a href="#advance">advance</a>() and <a href="ntqcanvas.html#advance">TQCanvas::advance</a>().
+<p> <p>See also <a href="#advance">advance</a>() and <a href="tqcanvas.html#advance">TQCanvas::advance</a>().
 
-<h3 class=fn>void <a name="setCanvas"></a>TQCanvasItem::setCanvas ( <a href="ntqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;c )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="setCanvas"></a>TQCanvasItem::setCanvas ( <a href="tqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;c )<tt> [virtual]</tt>
 </h3>
-Sets the <a href="ntqcanvas.html">TQCanvas</a> upon which the canvas item is to be drawn to <em>c</em>.
+Sets the <a href="tqcanvas.html">TQCanvas</a> upon which the canvas item is to be drawn to <em>c</em>.
 <p> <p>See also <a href="#canvas">canvas</a>().
 
 <h3 class=fn>void <a name="setEnabled"></a>TQCanvasItem::setEnabled ( bool&nbsp;yes )<tt> [virtual]</tt>
 </h3>
 Sets the enabled flag of the item to <em>yes</em>. If this changes the
 item's enabled state the item will be redrawn when
-<a href="ntqcanvas.html#update">TQCanvas::update</a>() is next called.
-<p> The <a href="ntqcanvas.html">TQCanvas</a>, TQCanvasItem and the TQt-supplied TQCanvasItem
+<a href="tqcanvas.html#update">TQCanvas::update</a>() is next called.
+<p> The <a href="tqcanvas.html">TQCanvas</a>, TQCanvasItem and the TQt-supplied TQCanvasItem
 subclasses do not make use of this value. The <a href="#setEnabled">setEnabled</a>()
 function is supplied because many applications need it, but it is
 up to you how you use the <a href="#isEnabled">isEnabled</a>() value.
@@ -373,8 +373,8 @@ up to you how you use the <a href="#isEnabled">isEnabled</a>() value.
 </h3>
 Sets the selected flag of the item to <em>yes</em>. If this changes the
 item's selected state the item will be redrawn when
-<a href="ntqcanvas.html#update">TQCanvas::update</a>() is next called.
-<p> The <a href="ntqcanvas.html">TQCanvas</a>, TQCanvasItem and the TQt-supplied TQCanvasItem
+<a href="tqcanvas.html#update">TQCanvas::update</a>() is next called.
+<p> The <a href="tqcanvas.html">TQCanvas</a>, TQCanvasItem and the TQt-supplied TQCanvasItem
 subclasses do not make use of this value. The <a href="#setSelected">setSelected</a>()
 function is supplied because many applications need it, but it is
 up to you how you use the <a href="#isSelected">isSelected</a>() value.
@@ -388,7 +388,7 @@ pixels in the horizontal and vertical directions respectively.
 <h3 class=fn>void <a name="setVisible"></a>TQCanvasItem::setVisible ( bool&nbsp;yes )<tt> [virtual]</tt>
 </h3>
 Makes the canvas item visible if <em>yes</em> is TRUE, or invisible if
-<em>yes</em> is FALSE. The change takes effect when <a href="ntqcanvas.html#update">TQCanvas::update</a>() is
+<em>yes</em> is FALSE. The change takes effect when <a href="tqcanvas.html#update">TQCanvas::update</a>() is
 next called.
 
 <h3 class=fn>void <a name="setX"></a>TQCanvasItem::setX ( double&nbsp;x )

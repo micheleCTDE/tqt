@@ -1,6 +1,6 @@
 #define Q_EXPORT_TEMPLATES
 
-#include <ntqcanvas.h>
+#include <tqcanvas.h>
 #include <ntqaccessible.h>
 #include <ntqconnection.h>
 #include <ntqguardedptr.h>

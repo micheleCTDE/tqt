@@ -227,34 +227,34 @@ QCache Class | ntqcache.html
 QCache Member List | qcache-members.html
 QCacheIterator Class | qcacheiterator.html
 QCacheIterator Member List | qcacheiterator-members.html
-QCanvas Class | ntqcanvas.html
-QCanvas Member List | qcanvas-members.html
-QCanvasEllipse Class | qcanvasellipse.html
-QCanvasEllipse Member List | qcanvasellipse-members.html
-QCanvasItem Class | qcanvasitem.html
-QCanvasItem Member List | qcanvasitem-members.html
-QCanvasItemList Class | qcanvasitemlist.html
-QCanvasItemList Member List | qcanvasitemlist-members.html
-QCanvasLine Class | qcanvasline.html
-QCanvasLine Member List | qcanvasline-members.html
-QCanvasPixmap Class | qcanvaspixmap.html
-QCanvasPixmap Member List | qcanvaspixmap-members.html
-QCanvasPixmapArray Class | qcanvaspixmaparray.html
-QCanvasPixmapArray Member List | qcanvaspixmaparray-members.html
-QCanvasPolygon Class | qcanvaspolygon.html
-QCanvasPolygon Member List | qcanvaspolygon-members.html
-QCanvasPolygonalItem Class | qcanvaspolygonalitem.html
-QCanvasPolygonalItem Member List | qcanvaspolygonalitem-members.html
-QCanvasRectangle Class | qcanvasrectangle.html
-QCanvasRectangle Member List | qcanvasrectangle-members.html
-QCanvasSpline Class | qcanvasspline.html
-QCanvasSpline Member List | qcanvasspline-members.html
-QCanvasSprite Class | qcanvassprite.html
-QCanvasSprite Member List | qcanvassprite-members.html
-QCanvasText Class | qcanvastext.html
-QCanvasText Member List | qcanvastext-members.html
-QCanvasView Class | qcanvasview.html
-QCanvasView Member List | qcanvasview-members.html
+TQCanvas Class | tqcanvas.html
+TQCanvas Member List | tqcanvas-members.html
+TQCanvasEllipse Class | tqcanvasellipse.html
+TQCanvasEllipse Member List | tqcanvasellipse-members.html
+TQCanvasItem Class | tqcanvasitem.html
+TQCanvasItem Member List | tqcanvasitem-members.html
+TQCanvasItemList Class | tqcanvasitemlist.html
+TQCanvasItemList Member List | tqcanvasitemlist-members.html
+TQCanvasLine Class | tqcanvasline.html
+TQCanvasLine Member List | tqcanvasline-members.html
+TQCanvasPixmap Class | tqcanvaspixmap.html
+TQCanvasPixmap Member List | tqcanvaspixmap-members.html
+TQCanvasPixmapArray Class | tqcanvaspixmaparray.html
+TQCanvasPixmapArray Member List | tqcanvaspixmaparray-members.html
+TQCanvasPolygon Class | tqcanvaspolygon.html
+TQCanvasPolygon Member List | tqcanvaspolygon-members.html
+TQCanvasPolygonalItem Class | tqcanvaspolygonalitem.html
+TQCanvasPolygonalItem Member List | tqcanvaspolygonalitem-members.html
+TQCanvasRectangle Class | tqcanvasrectangle.html
+TQCanvasRectangle Member List | tqcanvasrectangle-members.html
+TQCanvasSpline Class | tqcanvasspline.html
+TQCanvasSpline Member List | tqcanvasspline-members.html
+TQCanvasSprite Class | tqcanvassprite.html
+TQCanvasSprite Member List | tqcanvassprite-members.html
+TQCanvasText Class | tqcanvastext.html
+TQCanvasText Member List | tqcanvastext-members.html
+TQCanvasView Class | tqcanvasview.html
+TQCanvasView Member List | tqcanvasview-members.html
 TQChar Class | qchar.html
 TQChar Member List | qchar-members.html
 QCharRef Class | qcharref.html
@@ -1188,7 +1188,7 @@ ntqbuffer.h Include File | qbuffer-h.html
 ntqbutton.h Include File | qbutton-h.html
 ntqbuttongroup.h Include File | qbuttongroup-h.html
 ntqcache.h Include File | qcache-h.html
-ntqcanvas.h Include File | qcanvas-h.html
+tqcanvas.h Include File | tqcanvas-h.html
 ntqcdestyle.h Include File | qcdestyle-h.html
 ntqcheckbox.h Include File | qcheckbox-h.html
 ntqclipboard.h Include File | qclipboard-h.html

@@ -2,7 +2,7 @@
 #include "chartform.h"
 
 #include <ntqbrush.h>
-#include <ntqcanvas.h>
+#include <tqcanvas.h>
 
 #include <math.h> // sin, cos
 

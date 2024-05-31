@@ -25,7 +25,7 @@ SeeAlso: ???
 Feature: CANVAS
 Section: Widgets
 Requires: SCROLLVIEW BEZIER
-Name: QCanvas
+Name: TQCanvas
 SeeAlso: ???
 
 Feature: TOOLBOX

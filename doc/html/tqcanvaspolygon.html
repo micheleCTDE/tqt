@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/qcanvas.cpp:4134 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/tqcanvas.cpp:4134 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,10 +33,10 @@ body { background: #ffffff; color: black; }
 
 <p>The TQCanvasPolygon class provides a polygon on a TQCanvas.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qcanvas-h.html">ntqcanvas.h</a>&gt;</tt>
-<p>Inherits <a href="qcanvaspolygonalitem.html">TQCanvasPolygonalItem</a>.
-<p>Inherited by <a href="qcanvasspline.html">TQCanvasSpline</a>.
-<p><a href="qcanvaspolygon-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqcanvas-h.html">tqcanvas.h</a>&gt;</tt>
+<p>Inherits <a href="tqcanvaspolygonalitem.html">TQCanvasPolygonalItem</a>.
+<p>Inherited by <a href="tqcanvasspline.html">TQCanvasSpline</a>.
+<p><a href="tqcanvaspolygon-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQCanvasPolygon"><b>TQCanvasPolygon</b></a> ( TQCanvas&nbsp;*&nbsp;canvas )</li>
@@ -53,7 +53,7 @@ body { background: #ffffff; color: black; }
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQCanvasPolygon class provides a polygon on a <a href="ntqcanvas.html">TQCanvas</a>.
+The TQCanvasPolygon class provides a polygon on a <a href="tqcanvas.html">TQCanvas</a>.
 
 <p> 
 
@@ -64,14 +64,14 @@ the constructor or set or changed later using <a href="#setPoints">setPoints</a>
 points relative to the canvas's origin.
 <p> The polygon can be drawn on a painter with <a href="#drawShape">drawShape</a>().
 <p> Like any other canvas item polygons can be moved with
-<a href="qcanvasitem.html#move">TQCanvasItem::move</a>() and <a href="qcanvasitem.html#moveBy">TQCanvasItem::moveBy</a>(), or by setting
-coordinates with <a href="qcanvasitem.html#setX">TQCanvasItem::setX</a>(), <a href="qcanvasitem.html#setY">TQCanvasItem::setY</a>() and
-<a href="qcanvasitem.html#setZ">TQCanvasItem::setZ</a>().
+<a href="tqcanvasitem.html#move">TQCanvasItem::move</a>() and <a href="tqcanvasitem.html#moveBy">TQCanvasItem::moveBy</a>(), or by setting
+coordinates with <a href="tqcanvasitem.html#setX">TQCanvasItem::setX</a>(), <a href="tqcanvasitem.html#setY">TQCanvasItem::setY</a>() and
+<a href="tqcanvasitem.html#setZ">TQCanvasItem::setZ</a>().
 <p> Note: TQCanvasPolygon does not use the pen.
 <p>See also <a href="graphics.html">Graphics Classes</a> and <a href="images.html">Image Processing Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQCanvasPolygon"></a>TQCanvasPolygon::TQCanvasPolygon ( <a href="ntqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
+<h3 class=fn><a name="TQCanvasPolygon"></a>TQCanvasPolygon::TQCanvasPolygon ( <a href="tqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
 </h3>
 Constructs a point-less polygon on the canvas <em>canvas</em>. You
 should call <a href="#setPoints">setPoints</a>() before using it further.
@@ -83,17 +83,17 @@ Destroys the polygon.
 <h3 class=fn><a href="ntqpointarray.html">TQPointArray</a> <a name="areaPoints"></a>TQCanvasPolygon::areaPoints () const<tt> [virtual]</tt>
 </h3>
 Returns the vertices of the polygon translated by the polygon's
-current <a href="qcanvasitem.html#x">x</a>(), <a href="qcanvasitem.html#y">y</a>() position, i.e. relative to the canvas's origin.
+current <a href="tqcanvasitem.html#x">x</a>(), <a href="tqcanvasitem.html#y">y</a>() position, i.e. relative to the canvas's origin.
 <p> <p>See also <a href="#setPoints">setPoints</a>() and <a href="#points">points</a>().
 
-<p>Reimplemented from <a href="qcanvaspolygonalitem.html#areaPoints">TQCanvasPolygonalItem</a>.
+<p>Reimplemented from <a href="tqcanvaspolygonalitem.html#areaPoints">TQCanvasPolygonalItem</a>.
 <h3 class=fn>void <a name="drawShape"></a>TQCanvasPolygon::drawShape ( <a href="ntqpainter.html">TQPainter</a>&nbsp;&amp;&nbsp;p )<tt> [virtual protected]</tt>
 </h3>
 Draws the polygon using the painter <em>p</em>.
 <p> Note that TQCanvasPolygon does not support an outline (the pen is
 always NoPen).
 
-<p>Reimplemented from <a href="qcanvaspolygonalitem.html#drawShape">TQCanvasPolygonalItem</a>.
+<p>Reimplemented from <a href="tqcanvaspolygonalitem.html#drawShape">TQCanvasPolygonalItem</a>.
 <h3 class=fn><a href="ntqpointarray.html">TQPointArray</a> <a name="points"></a>TQCanvasPolygon::points () const
 </h3>
 
@@ -103,14 +103,14 @@ always NoPen).
 <h3 class=fn>int <a name="rtti"></a>TQCanvasPolygon::rtti () const<tt> [virtual]</tt>
 </h3>
 Returns 4 (TQCanvasItem::Rtti_Polygon).
-<p> <p>See also <a href="qcanvasitem.html#rtti">TQCanvasItem::rtti</a>().
+<p> <p>See also <a href="tqcanvasitem.html#rtti">TQCanvasItem::rtti</a>().
 
-<p>Reimplemented from <a href="qcanvaspolygonalitem.html#rtti">TQCanvasPolygonalItem</a>.
-<p>Reimplemented in <a href="qcanvasspline.html#rtti">TQCanvasSpline</a>.
+<p>Reimplemented from <a href="tqcanvaspolygonalitem.html#rtti">TQCanvasPolygonalItem</a>.
+<p>Reimplemented in <a href="tqcanvasspline.html#rtti">TQCanvasSpline</a>.
 <h3 class=fn>void <a name="setPoints"></a>TQCanvasPolygon::setPoints ( <a href="ntqpointarray.html">TQPointArray</a>&nbsp;pa )
 </h3>
 Sets the points of the polygon to be <em>pa</em>. These points will have
-their x and y coordinates automatically translated by <a href="qcanvasitem.html#x">x</a>(), <a href="qcanvasitem.html#y">y</a>() as
+their x and y coordinates automatically translated by <a href="tqcanvasitem.html#x">x</a>(), <a href="tqcanvasitem.html#y">y</a>() as
 the polygon is moved.
 
 <!-- eof -->

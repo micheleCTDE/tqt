@@ -210,7 +210,7 @@ The available options are:
      \i Lists of information (\l QListView)
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_CANVAS
-     \i Object canvas (\l QCanvas)
+     \i Object canvas (\l TQCanvas)
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_DIAL
      \i Value control (\l QDial)

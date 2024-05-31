@@ -254,12 +254,12 @@ new code.
 \i QAccel::keyToString( QKeySequence k )
 \i QAccel::stringToKey( const TQString \& s )
 \i QActionGroup::insert( QAction *a )
-\i QCanvasItem::active() const
-\i QCanvasItem::enabled() const
-\i QCanvasItem::selected() const
-\i QCanvasItem::visible() const
-\i QCanvasPixmapArray::QCanvasPixmapArray( QPtrList\<QPixmap\> list, QPtrList\<QPoint\> hotspots )
-\i QCanvasPixmapArray::operator!()
+\i TQCanvasItem::active() const
+\i TQCanvasItem::enabled() const
+\i TQCanvasItem::selected() const
+\i TQCanvasItem::visible() const
+\i TQCanvasPixmapArray::TQCanvasPixmapArray( QPtrList\<QPixmap\> list, QPtrList\<QPoint\> hotspots )
+\i TQCanvasPixmapArray::operator!()
 \i QColorGroup::QColorGroup( const TQColor \& foreground, const TQColor \& background, const TQColor \& light, const TQColor \& dark, const TQColor \& mid, const TQColor \& text, const TQColor \& base )
 \i QComboBox::autoResize() const
 \i QComboBox::setAutoResize( bool )

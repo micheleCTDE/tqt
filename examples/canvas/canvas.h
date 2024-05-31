@@ -4,7 +4,7 @@
 #include <ntqpopupmenu.h>
 #include <ntqmainwindow.h>
 #include <ntqintdict.h>
-#include <ntqcanvas.h>
+#include <tqcanvas.h>
 
 class BouncyLogo : public TQCanvasSprite {
     void initPos();

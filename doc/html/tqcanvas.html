@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/qcanvas.cpp:435 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/tqcanvas.cpp:435 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,9 +33,9 @@ body { background: #ffffff; color: black; }
 
 <p>The TQCanvas class provides a 2D area that can contain TQCanvasItem objects.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qcanvas-h.html">ntqcanvas.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqcanvas-h.html">tqcanvas.h</a>&gt;</tt>
 <p>Inherits <a href="tqobject.html">TQObject</a>.
-<p><a href="qcanvas-members.html">List of all member functions.</a>
+<p><a href="tqcanvas-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQCanvas"><b>TQCanvas</b></a> ( TQObject&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
@@ -93,7 +93,7 @@ body { background: #ffffff; color: black; }
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQCanvas class provides a 2D area that can contain <a href="qcanvasitem.html">TQCanvasItem</a> objects.
+The TQCanvas class provides a 2D area that can contain <a href="tqcanvasitem.html">TQCanvasItem</a> objects.
 
 <p> 
 
@@ -102,7 +102,7 @@ The TQCanvas class provides a 2D area that can contain <a href="qcanvasitem.html
 
 <p> The TQCanvas class manages its 2D graphic area and all the canvas
 items the area contains. The canvas has no visual appearance of
-its own. Instead, it is displayed on screen using a <a href="qcanvasview.html">TQCanvasView</a>.
+its own. Instead, it is displayed on screen using a <a href="tqcanvasview.html">TQCanvasView</a>.
 Multiple TQCanvasView widgets may be associated with a canvas to
 provide multiple views of the same canvas.
 <p> The canvas is optimized for large numbers of items, particularly
@@ -110,14 +110,14 @@ where only a small percentage of the items change at any
 one time. If the entire display changes very frequently, you should
 consider using your own custom <a href="ntqscrollview.html">TQScrollView</a> subclass.
 <p> TQt provides a rich
-set of canvas item classes, e.g. <a href="qcanvasellipse.html">TQCanvasEllipse</a>, <a href="qcanvasline.html">TQCanvasLine</a>,
-<a href="qcanvaspolygon.html">TQCanvasPolygon</a>, <a href="qcanvaspolygonalitem.html">TQCanvasPolygonalItem</a>, <a href="qcanvasrectangle.html">TQCanvasRectangle</a>, <a href="qcanvasspline.html">TQCanvasSpline</a>,
-<a href="qcanvassprite.html">TQCanvasSprite</a> and <a href="qcanvastext.html">TQCanvasText</a>. You can subclass to create your own
+set of canvas item classes, e.g. <a href="tqcanvasellipse.html">TQCanvasEllipse</a>, <a href="tqcanvasline.html">TQCanvasLine</a>,
+<a href="tqcanvaspolygon.html">TQCanvasPolygon</a>, <a href="tqcanvaspolygonalitem.html">TQCanvasPolygonalItem</a>, <a href="tqcanvasrectangle.html">TQCanvasRectangle</a>, <a href="tqcanvasspline.html">TQCanvasSpline</a>,
+<a href="tqcanvassprite.html">TQCanvasSprite</a> and <a href="tqcanvastext.html">TQCanvasText</a>. You can subclass to create your own
 canvas items; TQCanvasPolygonalItem is the most common base class used
 for this purpose.
-<p> Items appear on the canvas after their <a href="qcanvasitem.html#show">show()</a> function has been called (or <a href="qcanvasitem.html#setVisible">setVisible(TRUE)</a>), and <em>after</em>
+<p> Items appear on the canvas after their <a href="tqcanvasitem.html#show">show()</a> function has been called (or <a href="tqcanvasitem.html#setVisible">setVisible(TRUE)</a>), and <em>after</em>
 <a href="#update">update</a>() has been called. The canvas only shows items that are
-<a href="qcanvasitem.html#setVisible">visible</a>, and then only if
+<a href="tqcanvasitem.html#setVisible">visible</a>, and then only if
 <a href="#update">update</a>() is called. (By default the canvas is white and so are
 canvas items, so if nothing appears try changing colors.)
 <p> If you created the canvas without passing a width and height to
@@ -138,7 +138,7 @@ whereas TQCanvas scales well. Even with a billion pixels and a million
 items, finding a particular canvas item, detecting collisions, etc.,
 is still fast (though the memory consumption may be prohibitive
 at such extremes).
-<p> <li> Two or more <a href="qcanvasview.html">TQCanvasView</a> objects can view the same canvas.
+<p> <li> Two or more <a href="tqcanvasview.html">TQCanvasView</a> objects can view the same canvas.
 <p> <li> An arbitrary <a href="ntqwmatrix.html#TransformationMode">transformation matrix</a> can be set on each TQCanvasView
 which makes it easy to zoom, rotate or shear the viewed canvas.
 <p> <li> Widgets provide a lot more functionality, such as input (<a href="qkeyevent.html">TQKeyEvent</a>,
@@ -157,29 +157,29 @@ are corresponding get functions, e.g. <a href="#backgroundColor">backgroundColor
 <p> Note that TQCanvas does not inherit from <a href="ntqwidget.html">TQWidget</a>, even though it has some
 functions which provide the same functionality as those in TQWidget. One
 of these is setBackgroundPixmap(); some others are <a href="#resize">resize</a>(), <a href="#size">size</a>(),
-<a href="#width">width</a>() and <a href="#height">height</a>(). <a href="qcanvasview.html">TQCanvasView</a> is the widget used to display a
+<a href="#width">width</a>() and <a href="#height">height</a>(). <a href="tqcanvasview.html">TQCanvasView</a> is the widget used to display a
 canvas on the screen.
 <p> Canvas items are added to a canvas by constructing them and passing the
 canvas to the canvas item's constructor. An item can be moved to a
-different canvas using <a href="qcanvasitem.html#setCanvas">TQCanvasItem::setCanvas</a>().
+different canvas using <a href="tqcanvasitem.html#setCanvas">TQCanvasItem::setCanvas</a>().
 <p> Canvas items are movable (and in the case of TQCanvasSprites, animated)
-objects that inherit <a href="qcanvasitem.html">TQCanvasItem</a>. Each canvas item has a position on the
+objects that inherit <a href="tqcanvasitem.html">TQCanvasItem</a>. Each canvas item has a position on the
 canvas (x, y coordinates) and a height (z coordinate), all of which are
 held as floating-point numbers. Moving canvas items also have x and y
 velocities. It's possible for a canvas item to be outside the canvas
-(for example <a href="qcanvasitem.html#x">TQCanvasItem::x</a>() is greater than width()). When a canvas
+(for example <a href="tqcanvasitem.html#x">TQCanvasItem::x</a>() is greater than width()). When a canvas
 item is off the canvas, <a href="#onCanvas">onCanvas</a>() returns FALSE and the canvas
 disregards the item. (Canvas items off the canvas do not slow down any
 of the common operations on the canvas.)
-<p> Canvas items can be moved with <a href="qcanvasitem.html#move">TQCanvasItem::move</a>(). The <a href="#advance">advance</a>()
-function moves all <a href="qcanvasitem.html#animated">TQCanvasItem::animated</a>() canvas items and
+<p> Canvas items can be moved with <a href="tqcanvasitem.html#move">TQCanvasItem::move</a>(). The <a href="#advance">advance</a>()
+function moves all <a href="tqcanvasitem.html#animated">TQCanvasItem::animated</a>() canvas items and
 <a href="#setAdvancePeriod">setAdvancePeriod</a>() makes TQCanvas move them automatically on a periodic
 basis. In the context of the TQCanvas classes, to `animate' a canvas item
-is to set it in motion, i.e. using <a href="qcanvasitem.html#setVelocity">TQCanvasItem::setVelocity</a>(). Animation
+is to set it in motion, i.e. using <a href="tqcanvasitem.html#setVelocity">TQCanvasItem::setVelocity</a>(). Animation
 of a canvas item itself, i.e. items which change over time, is enabled
-by calling <a href="qcanvassprite.html#setFrameAnimation">TQCanvasSprite::setFrameAnimation</a>(), or more generally by
-subclassing and reimplementing <a href="qcanvasitem.html#advance">TQCanvasItem::advance</a>(). To detect collisions
-use one of the <a href="qcanvasitem.html#collisions">TQCanvasItem::collisions</a>() functions.
+by calling <a href="tqcanvassprite.html#setFrameAnimation">TQCanvasSprite::setFrameAnimation</a>(), or more generally by
+subclassing and reimplementing <a href="tqcanvasitem.html#advance">TQCanvasItem::advance</a>(). To detect collisions
+use one of the <a href="tqcanvasitem.html#collisions">TQCanvasItem::collisions</a>() functions.
 <p> The changed parts of the canvas are redrawn (if they are visible in a
 canvas view) whenever <a href="#update">update</a>() is called. You can either call update()
 manually after having changed the contents of the canvas, or force
@@ -187,7 +187,7 @@ periodic updates using <a href="#setUpdatePeriod">setUpdatePeriod</a>(). If you 
 the canvas, you must call <a href="#advance">advance</a>() every time the objects should
 move one step further. Periodic calls to advance() can be forced using
 <a href="#setAdvancePeriod">setAdvancePeriod</a>(). The advance() function will call
-TQCanvasItem::advance() on every item that is <a href="qcanvasitem.html#animated">animated</a> and trigger an update of the
+TQCanvasItem::advance() on every item that is <a href="tqcanvasitem.html#animated">animated</a> and trigger an update of the
 affected areas afterwards. (A canvas item that is `animated' is simply
 a canvas item that is in motion.)
 <p> TQCanvas organizes its canvas items into <em>chunks</em>; these are areas on
@@ -218,7 +218,7 @@ items.
 <p> If the canvas is resized it emits the <a href="#resized">resized</a>() signal.
 <p> The examples/canvas application and the 2D graphics page of the
 examples/demo application demonstrate many of TQCanvas's facilities.
-<p> <p>See also <a href="qcanvasview.html">TQCanvasView</a>, <a href="qcanvasitem.html">TQCanvasItem</a>, <a href="abstractwidgets.html">Abstract Widget Classes</a>, <a href="graphics.html">Graphics Classes</a>, and <a href="images.html">Image Processing Classes</a>.
+<p> <p>See also <a href="tqcanvasview.html">TQCanvasView</a>, <a href="tqcanvasitem.html">TQCanvasItem</a>, <a href="abstractwidgets.html">Abstract Widget Classes</a>, <a href="graphics.html">Graphics Classes</a>, and <a href="images.html">Image Processing Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
 <h3 class=fn><a name="TQCanvas"></a>TQCanvas::TQCanvas ( <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
@@ -258,11 +258,11 @@ Destroys the canvas and all the canvas's canvas items.
 
 <h3 class=fn>void <a name="advance"></a>TQCanvas::advance ()<tt> [virtual slot]</tt>
 </h3>
-Moves all <a href="qcanvasitem.html#animated">TQCanvasItem::animated</a>() canvas items on the canvas and
+Moves all <a href="tqcanvasitem.html#animated">TQCanvasItem::animated</a>() canvas items on the canvas and
 refreshes all changes to all views of the canvas. (An `animated'
 item is an item that is in motion; see setVelocity().)
 <p> The advance takes place in two phases. In phase 0, the
-<a href="qcanvasitem.html#advance">TQCanvasItem::advance</a>() function of each TQCanvasItem::animated()
+<a href="tqcanvasitem.html#advance">TQCanvasItem::advance</a>() function of each TQCanvasItem::animated()
 canvas item is called with paramater 0. Then all these canvas
 items are called again, with parameter 1. In phase 0, the canvas
 items should not change position, merely examine other items on
@@ -270,13 +270,13 @@ the canvas for which special processing is required, such as
 collisions between items. In phase 1, all canvas items should
 change positions, ignoring any other items on the canvas. This
 two-phase approach allows for considerations of "fairness",
-although no <a href="qcanvasitem.html">TQCanvasItem</a> subclasses supplied with TQt do anything
+although no <a href="tqcanvasitem.html">TQCanvasItem</a> subclasses supplied with TQt do anything
 interesting in phase 0.
 <p> The canvas can be configured to call this function periodically
 with <a href="#setAdvancePeriod">setAdvancePeriod</a>().
 <p> <p>See also <a href="#update">update</a>().
 
-<h3 class=fn><a href="qcanvasitemlist.html">TQCanvasItemList</a> <a name="allItems"></a>TQCanvas::allItems ()
+<h3 class=fn><a href="tqcanvasitemlist.html">TQCanvasItemList</a> <a name="allItems"></a>TQCanvas::allItems ()
 </h3>
 Returns a list of all the items in the canvas.
 
@@ -302,28 +302,28 @@ this is a null pixmap.
 <p> Returns the chunk size of the canvas.
 <p> <p>See also <a href="#retune">retune</a>().
 
-<h3 class=fn><a href="qcanvasitemlist.html">TQCanvasItemList</a> <a name="collisions"></a>TQCanvas::collisions ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;p ) const
+<h3 class=fn><a href="tqcanvasitemlist.html">TQCanvasItemList</a> <a name="collisions"></a>TQCanvas::collisions ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;p ) const
 </h3>
 Returns a list of canvas items that collide with the point <em>p</em>.
 The list is ordered by z coordinates, from highest z coordinate
 (front-most item) to lowest z coordinate (rear-most item).
 
-<h3 class=fn><a href="qcanvasitemlist.html">TQCanvasItemList</a> <a name="collisions-2"></a>TQCanvas::collisions ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r ) const
+<h3 class=fn><a href="tqcanvasitemlist.html">TQCanvasItemList</a> <a name="collisions-2"></a>TQCanvas::collisions ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Returns a list of items which collide with the rectangle <em>r</em>. The
 list is ordered by z coordinates, from highest z coordinate
 (front-most item) to lowest z coordinate (rear-most item).
 
-<h3 class=fn><a href="qcanvasitemlist.html">TQCanvasItemList</a> <a name="collisions-3"></a>TQCanvas::collisions ( const&nbsp;<a href="ntqpointarray.html">TQPointArray</a>&nbsp;&amp;&nbsp;chunklist, const&nbsp;<a href="qcanvasitem.html">TQCanvasItem</a>&nbsp;*&nbsp;item, bool&nbsp;exact ) const
+<h3 class=fn><a href="tqcanvasitemlist.html">TQCanvasItemList</a> <a name="collisions-3"></a>TQCanvas::collisions ( const&nbsp;<a href="ntqpointarray.html">TQPointArray</a>&nbsp;&amp;&nbsp;chunklist, const&nbsp;<a href="tqcanvasitem.html">TQCanvasItem</a>&nbsp;*&nbsp;item, bool&nbsp;exact ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Returns a list of canvas items which intersect with the chunks
 listed in <em>chunklist</em>, excluding <em>item</em>. If <em>exact</em> is TRUE,
-only those which actually <a href="qcanvasitem.html#collidesWith">collide with</a> <em>item</em> are returned; otherwise canvas items
+only those which actually <a href="tqcanvasitem.html#collidesWith">collide with</a> <em>item</em> are returned; otherwise canvas items
 are included just for being in the chunks.
 <p> This is a utility function mainly used to implement the simpler
-<a href="qcanvasitem.html#collisions">TQCanvasItem::collisions</a>() function.
+<a href="tqcanvasitem.html#collisions">TQCanvasItem::collisions</a>() function.
 
 <h3 class=fn>void <a name="drawArea"></a>TQCanvas::drawArea ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;clip, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;painter, bool&nbsp;dbuf = FALSE )
 </h3>
@@ -397,7 +397,7 @@ height of <em>h</em>. This is a slow operation.
 </h3>
 
 <p> This signal is emitted whenever the canvas is resized. Each
-<a href="qcanvasview.html">TQCanvasView</a> connects to this signal to keep the scrollview's size
+<a href="tqcanvasview.html">TQCanvasView</a> connects to this signal to keep the scrollview's size
 correct.
 
 <h3 class=fn>void <a name="retune"></a>TQCanvas::retune ( int&nbsp;chunksze, int&nbsp;mxclusters = 100 )<tt> [virtual]</tt>

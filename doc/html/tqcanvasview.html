@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/qcanvas.cpp:3456 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/tqcanvas.cpp:3456 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,9 +33,9 @@ body { background: #ffffff; color: black; }
 
 <p>The TQCanvasView class provides an on-screen view of a TQCanvas.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qcanvas-h.html">ntqcanvas.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqcanvas-h.html">tqcanvas.h</a>&gt;</tt>
 <p>Inherits <a href="ntqscrollview.html">TQScrollView</a>.
-<p><a href="qcanvasview-members.html">List of all member functions.</a>
+<p><a href="tqcanvasview-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQCanvasView"><b>TQCanvasView</b></a> ( TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, WFlags&nbsp;f = 0 )</li>
@@ -55,7 +55,7 @@ body { background: #ffffff; color: black; }
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQCanvasView class provides an on-screen view of a <a href="ntqcanvas.html">TQCanvas</a>.
+The TQCanvasView class provides an on-screen view of a <a href="tqcanvas.html">TQCanvas</a>.
 
 <p> 
 
@@ -68,7 +68,7 @@ subclass TQCanvasView. You might then reimplement
 <p> <pre>
     void MyCanvasView::contentsMousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a>* e )
     {
-        <a href="qcanvasitemlist.html">TQCanvasItemList</a> l = <a href="#canvas">canvas</a>()-&gt;collisions(e-&gt;<a href="qmouseevent.html#pos">pos</a>());
+        <a href="tqcanvasitemlist.html">TQCanvasItemList</a> l = <a href="#canvas">canvas</a>()-&gt;collisions(e-&gt;<a href="qmouseevent.html#pos">pos</a>());
         for (TQCanvasItemList::Iterator it=l.<a href="ntqvaluelist.html#begin">begin</a>(); it!=l.<a href="ntqvaluelist.html#end">end</a>(); ++it) {
             if ( (*it)-&gt;rtti() == TQCanvasRectangle::RTTI )
                 <a href="ntqapplication.html#qDebug">tqDebug</a>("A TQCanvasRectangle lies somewhere at this point");
@@ -116,7 +116,7 @@ using the widget flags <em>f</em>. The canvas view is not associated
 with a canvas, so you must to call <a href="#setCanvas">setCanvas</a>() to view a
 canvas.
 
-<h3 class=fn><a name="TQCanvasView-2"></a>TQCanvasView::TQCanvasView ( <a href="ntqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas, <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, WFlags&nbsp;f = 0 )
+<h3 class=fn><a name="TQCanvasView-2"></a>TQCanvasView::TQCanvasView ( <a href="tqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas, <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, WFlags&nbsp;f = 0 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Constructs a TQCanvasView which views canvas <em>canvas</em>, with parent
@@ -126,7 +126,7 @@ This is an overloaded member function, provided for convenience. It behaves esse
 </h3>
 Destroys the canvas view. The associated canvas is <em>not</em> deleted.
 
-<h3 class=fn><a href="ntqcanvas.html">TQCanvas</a>&nbsp;* <a name="canvas"></a>TQCanvasView::canvas () const
+<h3 class=fn><a href="tqcanvas.html">TQCanvas</a>&nbsp;* <a name="canvas"></a>TQCanvasView::canvas () const
 </h3>
 
 <p> Returns a pointer to the canvas which the TQCanvasView is currently
@@ -134,15 +134,15 @@ showing.
 
 <h3 class=fn>void <a name="drawContents"></a>TQCanvasView::drawContents ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;cx, int&nbsp;cy, int&nbsp;cw, int&nbsp;ch )<tt> [virtual protected]</tt>
 </h3>
-Repaints part of the <a href="ntqcanvas.html">TQCanvas</a> that the canvas view is showing
+Repaints part of the <a href="tqcanvas.html">TQCanvas</a> that the canvas view is showing
 starting at <em>cx</em> by <em>cy</em>, with a width of <em>cw</em> and a height of <em>ch</em> using the painter <em>p</em>.
 <p> <b>Warning:</b> When double buffering is enabled, <a href="#drawContents">drawContents</a>() will
 not respect the current settings of the painter when setting up
 the painter for the double buffer (e.g., <a href="ntqscrollview.html#viewport">viewport</a>() and
-window()). Also, be aware that <a href="ntqcanvas.html#update">TQCanvas::update</a>() bypasses
+window()). Also, be aware that <a href="tqcanvas.html#update">TQCanvas::update</a>() bypasses
 drawContents(), which means any reimplementation of
 drawContents() is not called.
-<p> <p>See also <a href="ntqcanvas.html#setDoubleBuffering">TQCanvas::setDoubleBuffering</a>().
+<p> <p>See also <a href="tqcanvas.html#setDoubleBuffering">TQCanvas::setDoubleBuffering</a>().
 
 <p>Reimplemented from <a href="ntqscrollview.html#drawContents">TQScrollView</a>.
 <h3 class=fn>const&nbsp;<a href="ntqwmatrix.html">TQWMatrix</a>&nbsp;&amp; <a name="inverseWorldMatrix"></a>TQCanvasView::inverseWorldMatrix () const
@@ -151,7 +151,7 @@ Returns a reference to the inverse of the canvas view's current
 <a href="ntqwmatrix.html#TransformationMode">transformation matrix</a>.
 <p> <p>See also <a href="#setWorldMatrix">setWorldMatrix</a>() and <a href="#worldMatrix">worldMatrix</a>().
 
-<h3 class=fn>void <a name="setCanvas"></a>TQCanvasView::setCanvas ( <a href="ntqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
+<h3 class=fn>void <a name="setCanvas"></a>TQCanvasView::setCanvas ( <a href="tqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
 </h3>
 Sets the canvas that the TQCanvasView is showing to the canvas <em>canvas</em>.
 

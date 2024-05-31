@@ -11,7 +11,7 @@
 #include <ntqptrlist.h>
 #include <ntqintdict.h>
 #include <ntqtimer.h>
-#include <ntqcanvas.h>
+#include <tqcanvas.h>
 #include "sprites.h"
 
 #define MAX_POWER_LEVEL          1000

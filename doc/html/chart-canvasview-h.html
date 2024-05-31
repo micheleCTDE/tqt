@@ -38,20 +38,20 @@ body { background: #ffffff; color: black; }
 #include "element.h"
 #include "canvastext.h"
 
-#include &lt;<a href="qcanvas-h.html">ntqcanvas.h</a>&gt;
+#include &lt;<a href="tqcanvas-h.html">tqcanvas.h</a>&gt;
 
 
 class TQPoint;
 
 
-class CanvasView : public <a href="qcanvasview.html">TQCanvasView</a>
+class CanvasView : public <a href="tqcanvasview.html">TQCanvasView</a>
 {
     TQ_OBJECT
 public:
-    CanvasView( <a href="ntqcanvas.html">TQCanvas</a> *canvas, ElementVector *elements,
+    CanvasView( <a href="tqcanvas.html">TQCanvas</a> *canvas, ElementVector *elements,
                 <a href="ntqwidget.html">TQWidget</a>* parent = 0, const char* name = "canvas view",
                 WFlags f = 0 )
-        : <a href="qcanvasview.html">TQCanvasView</a>( canvas, parent, name, f ), m_movingItem(0),
+        : <a href="tqcanvasview.html">TQCanvasView</a>( canvas, parent, name, f ), m_movingItem(0),
           m_elements( elements ) {}
 
 protected:
@@ -61,7 +61,7 @@ protected:
     void contentsContextMenuEvent( <a href="qcontextmenuevent.html">TQContextMenuEvent</a> *e );
 
 private:
-    <a href="qcanvasitem.html">TQCanvasItem</a> *m_movingItem;
+    <a href="tqcanvasitem.html">TQCanvasItem</a> *m_movingItem;
     <a href="ntqpoint.html">TQPoint</a> m_pos;
     ElementVector *m_elements;
 };

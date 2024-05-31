@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/qcanvas.cpp:4533 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/tqcanvas.cpp:4533 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,9 +33,9 @@ body { background: #ffffff; color: black; }
 
 <p>The TQCanvasRectangle class provides a rectangle on a TQCanvas.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qcanvas-h.html">ntqcanvas.h</a>&gt;</tt>
-<p>Inherits <a href="qcanvaspolygonalitem.html">TQCanvasPolygonalItem</a>.
-<p><a href="qcanvasrectangle-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqcanvas-h.html">tqcanvas.h</a>&gt;</tt>
+<p>Inherits <a href="tqcanvaspolygonalitem.html">TQCanvasPolygonalItem</a>.
+<p><a href="tqcanvasrectangle-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQCanvasRectangle"><b>TQCanvasRectangle</b></a> ( TQCanvas&nbsp;*&nbsp;canvas )</li>
@@ -57,35 +57,35 @@ body { background: #ffffff; color: black; }
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQCanvasRectangle class provides a rectangle on a <a href="ntqcanvas.html">TQCanvas</a>.
+The TQCanvasRectangle class provides a rectangle on a <a href="tqcanvas.html">TQCanvas</a>.
 
 <p> 
 
 
-<p> This item paints a single rectangle which may have any <a href="qcanvaspolygonalitem.html#pen">pen</a>() and
-<a href="qcanvaspolygonalitem.html#brush">brush</a>(), but may not be tilted/rotated. For rotated rectangles,
-use <a href="qcanvaspolygon.html">TQCanvasPolygon</a>.
+<p> This item paints a single rectangle which may have any <a href="tqcanvaspolygonalitem.html#pen">pen</a>() and
+<a href="tqcanvaspolygonalitem.html#brush">brush</a>(), but may not be tilted/rotated. For rotated rectangles,
+use <a href="tqcanvaspolygon.html">TQCanvasPolygon</a>.
 <p> The rectangle's size and initial position can be set in the
 constructor. The size can be set or changed later using <a href="#setSize">setSize</a>().
 Use <a href="#height">height</a>() and <a href="#width">width</a>() to retrieve the rectangle's dimensions.
 <p> The rectangle can be drawn on a painter with <a href="#drawShape">drawShape</a>().
 <p> Like any other canvas item rectangles can be moved with
-<a href="qcanvasitem.html#move">TQCanvasItem::move</a>() and <a href="qcanvasitem.html#moveBy">TQCanvasItem::moveBy</a>(), or by setting
-coordinates with <a href="qcanvasitem.html#setX">TQCanvasItem::setX</a>(), <a href="qcanvasitem.html#setY">TQCanvasItem::setY</a>() and
-<a href="qcanvasitem.html#setZ">TQCanvasItem::setZ</a>().
+<a href="tqcanvasitem.html#move">TQCanvasItem::move</a>() and <a href="tqcanvasitem.html#moveBy">TQCanvasItem::moveBy</a>(), or by setting
+coordinates with <a href="tqcanvasitem.html#setX">TQCanvasItem::setX</a>(), <a href="tqcanvasitem.html#setY">TQCanvasItem::setY</a>() and
+<a href="tqcanvasitem.html#setZ">TQCanvasItem::setZ</a>().
 <p> <p>See also <a href="graphics.html">Graphics Classes</a> and <a href="images.html">Image Processing Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQCanvasRectangle"></a>TQCanvasRectangle::TQCanvasRectangle ( <a href="ntqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
+<h3 class=fn><a name="TQCanvasRectangle"></a>TQCanvasRectangle::TQCanvasRectangle ( <a href="tqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
 </h3>
 Constructs a rectangle at position (0,0) with both width and
 height set to 32 pixels on <em>canvas</em>.
 
-<h3 class=fn><a name="TQCanvasRectangle-2"></a>TQCanvasRectangle::TQCanvasRectangle ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, <a href="ntqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
+<h3 class=fn><a name="TQCanvasRectangle-2"></a>TQCanvasRectangle::TQCanvasRectangle ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, <a href="tqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
 </h3>
 Constructs a rectangle positioned and sized by <em>r</em> on <em>canvas</em>.
 
-<h3 class=fn><a name="TQCanvasRectangle-3"></a>TQCanvasRectangle::TQCanvasRectangle ( int&nbsp;x, int&nbsp;y, int&nbsp;width, int&nbsp;height, <a href="ntqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
+<h3 class=fn><a name="TQCanvasRectangle-3"></a>TQCanvasRectangle::TQCanvasRectangle ( int&nbsp;x, int&nbsp;y, int&nbsp;width, int&nbsp;height, <a href="tqcanvas.html">TQCanvas</a>&nbsp;*&nbsp;canvas )
 </h3>
 Constructs a rectangle at position (<em>x</em>, <em>y</em>) and size <em>width</em>
 by <em>height</em>, on <em>canvas</em>.
@@ -103,7 +103,7 @@ Simply calls TQCanvasItem::chunks().
 Draws the rectangle on painter <em>p</em>.
 
 <p>Example: <a href="canvas-example.html#x2925">canvas/canvas.cpp</a>.
-<p>Reimplemented from <a href="qcanvaspolygonalitem.html#drawShape">TQCanvasPolygonalItem</a>.
+<p>Reimplemented from <a href="tqcanvaspolygonalitem.html#drawShape">TQCanvasPolygonalItem</a>.
 <h3 class=fn>int <a name="height"></a>TQCanvasRectangle::height () const
 </h3>
 Returns the height of the rectangle.
@@ -111,15 +111,15 @@ Returns the height of the rectangle.
 <h3 class=fn><a href="ntqrect.html">TQRect</a> <a name="rect"></a>TQCanvasRectangle::rect () const
 </h3>
 
-<p> Returns the integer-converted <a href="qcanvasitem.html#x">x</a>(), <a href="qcanvasitem.html#y">y</a>() position and <a href="#size">size</a>() of the
+<p> Returns the integer-converted <a href="tqcanvasitem.html#x">x</a>(), <a href="tqcanvasitem.html#y">y</a>() position and <a href="#size">size</a>() of the
 rectangle as a <a href="ntqrect.html">TQRect</a>.
 
 <h3 class=fn>int <a name="rtti"></a>TQCanvasRectangle::rtti () const<tt> [virtual]</tt>
 </h3>
 Returns 5 (TQCanvasItem::Rtti_Rectangle).
-<p> <p>See also <a href="qcanvasitem.html#rtti">TQCanvasItem::rtti</a>().
+<p> <p>See also <a href="tqcanvasitem.html#rtti">TQCanvasItem::rtti</a>().
 
-<p>Reimplemented from <a href="qcanvaspolygonalitem.html#rtti">TQCanvasPolygonalItem</a>.
+<p>Reimplemented from <a href="tqcanvaspolygonalitem.html#rtti">TQCanvasPolygonalItem</a>.
 <h3 class=fn>void <a name="setSize"></a>TQCanvasRectangle::setSize ( int&nbsp;width, int&nbsp;height )
 </h3>
 Sets the <em>width</em> and <em>height</em> of the rectangle.

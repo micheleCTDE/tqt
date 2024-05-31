@@ -49,14 +49,14 @@ void CanvasView::<a href="ntqscrollview.html#contentsContextMenuEvent">contentsC
 
 void CanvasView::<a href="ntqscrollview.html#viewportResizeEvent">viewportResizeEvent</a>( <a href="qresizeevent.html">TQResizeEvent</a> *e )
 {
-    <a href="qcanvasview.html#canvas">canvas</a>()-&gt;resize( e-&gt;<a href="qresizeevent.html#size">size</a>().width(), e-&gt;<a href="qresizeevent.html#size">size</a>().height() );
+    <a href="tqcanvasview.html#canvas">canvas</a>()-&gt;resize( e-&gt;<a href="qresizeevent.html#size">size</a>().width(), e-&gt;<a href="qresizeevent.html#size">size</a>().height() );
     ((ChartForm*)<a href="tqobject.html#parent">parent</a>())-&gt;drawElements();
 }
 
 
 void CanvasView::<a href="ntqscrollview.html#contentsMousePressEvent">contentsMousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
 {
-    <a href="qcanvasitemlist.html">TQCanvasItemList</a> list = <a href="qcanvasview.html#canvas">canvas</a>()-&gt;collisions( e-&gt;<a href="qmouseevent.html#pos">pos</a>() );
+    <a href="tqcanvasitemlist.html">TQCanvasItemList</a> list = <a href="tqcanvasview.html#canvas">canvas</a>()-&gt;collisions( e-&gt;<a href="qmouseevent.html#pos">pos</a>() );
     for ( TQCanvasItemList::iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>(); it != list.<a href="ntqvaluelist.html#end">end</a>(); ++it )
         if ( (*it)-&gt;rtti() == CanvasText::CANVAS_TEXT ) {
             m_movingItem = *it;
@@ -82,7 +82,7 @@ void CanvasView::<a href="ntqscrollview.html#contentsMouseMoveEvent">contentsMou
         (*m_elements)[i].setProX( chartType, item-&gt;x() / canvas()-&gt;width() );
         (*m_elements)[i].setProY( chartType, item-&gt;y() / canvas()-&gt;height() );
 
-        <a href="qcanvasview.html#canvas">canvas</a>()-&gt;update();
+        <a href="tqcanvasview.html#canvas">canvas</a>()-&gt;update();
     }
 }
 

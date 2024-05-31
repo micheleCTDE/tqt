@@ -1,5 +1,5 @@
 #include "graph.h"
-#include <ntqcanvas.h>
+#include <tqcanvas.h>
 #include <stdlib.h>
 #include <ntqdatetime.h>
 #include <ntqhbox.h>

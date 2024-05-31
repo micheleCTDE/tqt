@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/qcanvas.cpp:2930 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/canvas/tqcanvas.cpp:2930 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,8 +33,8 @@ body { background: #ffffff; color: black; }
 
 <p>The TQCanvasPixmapArray class provides an array of TQCanvasPixmaps.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qcanvas-h.html">ntqcanvas.h</a>&gt;</tt>
-<p><a href="qcanvaspixmaparray-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqcanvas-h.html">tqcanvas.h</a>&gt;</tt>
+<p><a href="tqcanvaspixmaparray-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQCanvasPixmapArray"><b>TQCanvasPixmapArray</b></a> ()</li>
@@ -58,7 +58,7 @@ The TQCanvasPixmapArray class provides an array of TQCanvasPixmaps.
 <p> 
 
 
-<p> This class is used by <a href="qcanvassprite.html">TQCanvasSprite</a> to hold an array of pixmaps.
+<p> This class is used by <a href="tqcanvassprite.html">TQCanvasSprite</a> to hold an array of pixmaps.
 It is used to implement animated sprites, i.e. images that change
 over time, with each pixmap in the array holding one frame.
 <p> Depending on the constructor you use you can load multiple pixmaps
@@ -119,7 +119,7 @@ Destroys the pixmap array and all the pixmaps it contains.
 
 <p> Returns the number of pixmaps in the array.
 
-<h3 class=fn><a href="qcanvaspixmap.html">TQCanvasPixmap</a>&nbsp;* <a name="image"></a>TQCanvasPixmapArray::image ( int&nbsp;i ) const
+<h3 class=fn><a href="tqcanvaspixmap.html">TQCanvasPixmap</a>&nbsp;* <a name="image"></a>TQCanvasPixmapArray::image ( int&nbsp;i ) const
 </h3>
 
 <p> Returns pixmap <em>i</em> in the array, if <em>i</em> is non-negative and less
@@ -139,7 +139,7 @@ FALSE.
 <h3 class=fn>bool <a name="readCollisionMasks"></a>TQCanvasPixmapArray::readCollisionMasks ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename )
 </h3>
 Reads new collision masks for the array.
-<p> By default, <a href="qcanvassprite.html">TQCanvasSprite</a> uses the image mask of a sprite to
+<p> By default, <a href="tqcanvassprite.html">TQCanvasSprite</a> uses the image mask of a sprite to
 detect collisions. Use this function to set your own collision
 image masks.
 <p> If <a href="#count">count</a>() is 1 <em>filename</em> must specify a real filename to read
@@ -170,7 +170,7 @@ FALSE, and <a href="#isValid">isValid</a>() will return FALSE; otherwise this fu
 will return TRUE.
 <p> <p>See also <a href="#isValid">isValid</a>().
 
-<h3 class=fn>void <a name="setImage"></a>TQCanvasPixmapArray::setImage ( int&nbsp;i, <a href="qcanvaspixmap.html">TQCanvasPixmap</a>&nbsp;*&nbsp;p )
+<h3 class=fn>void <a name="setImage"></a>TQCanvasPixmapArray::setImage ( int&nbsp;i, <a href="tqcanvaspixmap.html">TQCanvasPixmap</a>&nbsp;*&nbsp;p )
 </h3>
 Replaces the pixmap at index <em>i</em> with pixmap <em>p</em>.
 <p> The array takes ownership of <em>p</em> and will delete <em>p</em> when the

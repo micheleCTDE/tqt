@@ -483,7 +483,7 @@ static inline int fix_angle( int a )
     whereas negative values mean the clockwise direction. Zero degrees
     is at the 3 o'clock position.
 
-    See the \link qcanvasellipse.html#anglediagram angle diagram\endlink.
+    See the \link tqcanvasellipse.html#anglediagram angle diagram\endlink.
 */
 
 void TQPointArray::makeArc( int x, int y, int w, int h, int a1, int a2 )
@@ -586,7 +586,7 @@ qtr_elips(TQPointArray& a, int off, double dxP, double dyP, double dxQ, double d
     whereas negative values mean the clockwise direction. Zero degrees
     is at the 3 o'clock position.
 
-    See the \link qcanvasellipse.html#anglediagram angle diagram\endlink.
+    See the \link tqcanvasellipse.html#anglediagram angle diagram\endlink.
 */
 void TQPointArray::makeArc( int x, int y, int w, int h,
 			       int a1, int a2,

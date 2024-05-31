@@ -717,251 +717,251 @@
     <section ref="qcacheiterator-members.html" title="List of All Member Functions"/>
     <section ref="qcache-h.html" title="Header File"/>
 </section>
-<section ref="ntqcanvas.html" title="QCanvas Class Reference">
-    <keyword ref="ntqcanvas.html">QCanvas</keyword>
-    <keyword ref="ntqcanvas.html#advance">advance</keyword>
-    <keyword ref="ntqcanvas.html#allItems">allItems</keyword>
-    <keyword ref="ntqcanvas.html#backgroundColor">backgroundColor</keyword>
-    <keyword ref="ntqcanvas.html#backgroundPixmap">backgroundPixmap</keyword>
-    <keyword ref="ntqcanvas.html#chunkSize">chunkSize</keyword>
-    <keyword ref="ntqcanvas.html#collisions">collisions</keyword>
-    <keyword ref="ntqcanvas.html#drawArea">drawArea</keyword>
-    <keyword ref="ntqcanvas.html#drawBackground">drawBackground</keyword>
-    <keyword ref="ntqcanvas.html#drawForeground">drawForeground</keyword>
-    <keyword ref="ntqcanvas.html#height">height</keyword>
-    <keyword ref="ntqcanvas.html#onCanvas">onCanvas</keyword>
-    <keyword ref="ntqcanvas.html#rect">rect</keyword>
-    <keyword ref="ntqcanvas.html#resize">resize</keyword>
-    <keyword ref="ntqcanvas.html#resized">resized</keyword>
-    <keyword ref="ntqcanvas.html#retune">retune</keyword>
-    <keyword ref="ntqcanvas.html#setAdvancePeriod">setAdvancePeriod</keyword>
-    <keyword ref="ntqcanvas.html#setAllChanged">setAllChanged</keyword>
-    <keyword ref="ntqcanvas.html#setBackgroundColor">setBackgroundColor</keyword>
-    <keyword ref="ntqcanvas.html#setBackgroundPixmap">setBackgroundPixmap</keyword>
-    <keyword ref="ntqcanvas.html#setChanged">setChanged</keyword>
-    <keyword ref="ntqcanvas.html#setDoubleBuffering">setDoubleBuffering</keyword>
-    <keyword ref="ntqcanvas.html#setTile">setTile</keyword>
-    <keyword ref="ntqcanvas.html#setTiles">setTiles</keyword>
-    <keyword ref="ntqcanvas.html#setUnchanged">setUnchanged</keyword>
-    <keyword ref="ntqcanvas.html#setUpdatePeriod">setUpdatePeriod</keyword>
-    <keyword ref="ntqcanvas.html#size">size</keyword>
-    <keyword ref="ntqcanvas.html#tile">tile</keyword>
-    <keyword ref="ntqcanvas.html#tileHeight">tileHeight</keyword>
-    <keyword ref="ntqcanvas.html#tileWidth">tileWidth</keyword>
-    <keyword ref="ntqcanvas.html#tilesHorizontally">tilesHorizontally</keyword>
-    <keyword ref="ntqcanvas.html#tilesVertically">tilesVertically</keyword>
-    <keyword ref="ntqcanvas.html#update">update</keyword>
-    <keyword ref="ntqcanvas.html#validChunk">validChunk</keyword>
-    <keyword ref="ntqcanvas.html#width">width</keyword>
-    <keyword ref="ntqcanvas.html#~QCanvas">~QCanvas</keyword>
-    <section ref="qcanvas-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvas.html" title="TQCanvas Class Reference">
+    <keyword ref="tqcanvas.html">TQCanvas</keyword>
+    <keyword ref="tqcanvas.html#advance">advance</keyword>
+    <keyword ref="tqcanvas.html#allItems">allItems</keyword>
+    <keyword ref="tqcanvas.html#backgroundColor">backgroundColor</keyword>
+    <keyword ref="tqcanvas.html#backgroundPixmap">backgroundPixmap</keyword>
+    <keyword ref="tqcanvas.html#chunkSize">chunkSize</keyword>
+    <keyword ref="tqcanvas.html#collisions">collisions</keyword>
+    <keyword ref="tqcanvas.html#drawArea">drawArea</keyword>
+    <keyword ref="tqcanvas.html#drawBackground">drawBackground</keyword>
+    <keyword ref="tqcanvas.html#drawForeground">drawForeground</keyword>
+    <keyword ref="tqcanvas.html#height">height</keyword>
+    <keyword ref="tqcanvas.html#onCanvas">onCanvas</keyword>
+    <keyword ref="tqcanvas.html#rect">rect</keyword>
+    <keyword ref="tqcanvas.html#resize">resize</keyword>
+    <keyword ref="tqcanvas.html#resized">resized</keyword>
+    <keyword ref="tqcanvas.html#retune">retune</keyword>
+    <keyword ref="tqcanvas.html#setAdvancePeriod">setAdvancePeriod</keyword>
+    <keyword ref="tqcanvas.html#setAllChanged">setAllChanged</keyword>
+    <keyword ref="tqcanvas.html#setBackgroundColor">setBackgroundColor</keyword>
+    <keyword ref="tqcanvas.html#setBackgroundPixmap">setBackgroundPixmap</keyword>
+    <keyword ref="tqcanvas.html#setChanged">setChanged</keyword>
+    <keyword ref="tqcanvas.html#setDoubleBuffering">setDoubleBuffering</keyword>
+    <keyword ref="tqcanvas.html#setTile">setTile</keyword>
+    <keyword ref="tqcanvas.html#setTiles">setTiles</keyword>
+    <keyword ref="tqcanvas.html#setUnchanged">setUnchanged</keyword>
+    <keyword ref="tqcanvas.html#setUpdatePeriod">setUpdatePeriod</keyword>
+    <keyword ref="tqcanvas.html#size">size</keyword>
+    <keyword ref="tqcanvas.html#tile">tile</keyword>
+    <keyword ref="tqcanvas.html#tileHeight">tileHeight</keyword>
+    <keyword ref="tqcanvas.html#tileWidth">tileWidth</keyword>
+    <keyword ref="tqcanvas.html#tilesHorizontally">tilesHorizontally</keyword>
+    <keyword ref="tqcanvas.html#tilesVertically">tilesVertically</keyword>
+    <keyword ref="tqcanvas.html#update">update</keyword>
+    <keyword ref="tqcanvas.html#validChunk">validChunk</keyword>
+    <keyword ref="tqcanvas.html#width">width</keyword>
+    <keyword ref="tqcanvas.html#~TQCanvas">~TQCanvas</keyword>
+    <section ref="tqcanvas-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvasellipse.html" title="QCanvasEllipse Class Reference">
-    <keyword ref="qcanvasellipse.html">QCanvasEllipse</keyword>
-    <keyword ref="qcanvasellipse.html#angleLength">angleLength</keyword>
-    <keyword ref="qcanvasellipse.html#angleStart">angleStart</keyword>
-    <keyword ref="qcanvasellipse.html#drawShape">drawShape</keyword>
-    <keyword ref="qcanvasellipse.html#height">height</keyword>
-    <keyword ref="qcanvasellipse.html#rtti">rtti</keyword>
-    <keyword ref="qcanvasellipse.html#setAngles">setAngles</keyword>
-    <keyword ref="qcanvasellipse.html#setSize">setSize</keyword>
-    <keyword ref="qcanvasellipse.html#width">width</keyword>
-    <keyword ref="qcanvasellipse.html#~QCanvasEllipse">~QCanvasEllipse</keyword>
-    <section ref="qcanvasellipse-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvasellipse.html" title="TQCanvasEllipse Class Reference">
+    <keyword ref="tqcanvasellipse.html">TQCanvasEllipse</keyword>
+    <keyword ref="tqcanvasellipse.html#angleLength">angleLength</keyword>
+    <keyword ref="tqcanvasellipse.html#angleStart">angleStart</keyword>
+    <keyword ref="tqcanvasellipse.html#drawShape">drawShape</keyword>
+    <keyword ref="tqcanvasellipse.html#height">height</keyword>
+    <keyword ref="tqcanvasellipse.html#rtti">rtti</keyword>
+    <keyword ref="tqcanvasellipse.html#setAngles">setAngles</keyword>
+    <keyword ref="tqcanvasellipse.html#setSize">setSize</keyword>
+    <keyword ref="tqcanvasellipse.html#width">width</keyword>
+    <keyword ref="tqcanvasellipse.html#~TQCanvasEllipse">~TQCanvasEllipse</keyword>
+    <section ref="tqcanvasellipse-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvasitem.html" title="QCanvasItem Class Reference">
-    <keyword ref="qcanvasitem.html">QCanvasItem</keyword>
-    <keyword ref="qcanvasitem.html#RttiValues">RttiValues</keyword>
-    <keyword ref="qcanvasitem.html#advance">advance</keyword>
-    <keyword ref="qcanvasitem.html#animated">animated</keyword>
-    <keyword ref="qcanvasitem.html#boundingRect">boundingRect</keyword>
-    <keyword ref="qcanvasitem.html#boundingRectAdvanced">boundingRectAdvanced</keyword>
-    <keyword ref="qcanvasitem.html#canvas">canvas</keyword>
-    <keyword ref="qcanvasitem.html#collidesWith">collidesWith</keyword>
-    <keyword ref="qcanvasitem.html#collisions">collisions</keyword>
-    <keyword ref="qcanvasitem.html#draw">draw</keyword>
-    <keyword ref="qcanvasitem.html#hide">hide</keyword>
-    <keyword ref="qcanvasitem.html#isActive">isActive</keyword>
-    <keyword ref="qcanvasitem.html#isEnabled">isEnabled</keyword>
-    <keyword ref="qcanvasitem.html#isSelected">isSelected</keyword>
-    <keyword ref="qcanvasitem.html#isVisible">isVisible</keyword>
-    <keyword ref="qcanvasitem.html#move">move</keyword>
-    <keyword ref="qcanvasitem.html#moveBy">moveBy</keyword>
-    <keyword ref="qcanvasitem.html#rtti">rtti</keyword>
-    <keyword ref="qcanvasitem.html#setActive">setActive</keyword>
-    <keyword ref="qcanvasitem.html#setAnimated">setAnimated</keyword>
-    <keyword ref="qcanvasitem.html#setCanvas">setCanvas</keyword>
-    <keyword ref="qcanvasitem.html#setEnabled">setEnabled</keyword>
-    <keyword ref="qcanvasitem.html#setSelected">setSelected</keyword>
-    <keyword ref="qcanvasitem.html#setVelocity">setVelocity</keyword>
-    <keyword ref="qcanvasitem.html#setVisible">setVisible</keyword>
-    <keyword ref="qcanvasitem.html#setX">setX</keyword>
-    <keyword ref="qcanvasitem.html#setXVelocity">setXVelocity</keyword>
-    <keyword ref="qcanvasitem.html#setY">setY</keyword>
-    <keyword ref="qcanvasitem.html#setYVelocity">setYVelocity</keyword>
-    <keyword ref="qcanvasitem.html#setZ">setZ</keyword>
-    <keyword ref="qcanvasitem.html#show">show</keyword>
-    <keyword ref="qcanvasitem.html#update">update</keyword>
-    <keyword ref="qcanvasitem.html#x">x</keyword>
-    <keyword ref="qcanvasitem.html#xVelocity">xVelocity</keyword>
-    <keyword ref="qcanvasitem.html#y">y</keyword>
-    <keyword ref="qcanvasitem.html#yVelocity">yVelocity</keyword>
-    <keyword ref="qcanvasitem.html#z">z</keyword>
-    <keyword ref="qcanvasitem.html#~QCanvasItem">~QCanvasItem</keyword>
-    <section ref="qcanvasitem-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvasitem.html" title="TQCanvasItem Class Reference">
+    <keyword ref="tqcanvasitem.html">TQCanvasItem</keyword>
+    <keyword ref="tqcanvasitem.html#RttiValues">RttiValues</keyword>
+    <keyword ref="tqcanvasitem.html#advance">advance</keyword>
+    <keyword ref="tqcanvasitem.html#animated">animated</keyword>
+    <keyword ref="tqcanvasitem.html#boundingRect">boundingRect</keyword>
+    <keyword ref="tqcanvasitem.html#boundingRectAdvanced">boundingRectAdvanced</keyword>
+    <keyword ref="tqcanvasitem.html#canvas">canvas</keyword>
+    <keyword ref="tqcanvasitem.html#collidesWith">collidesWith</keyword>
+    <keyword ref="tqcanvasitem.html#collisions">collisions</keyword>
+    <keyword ref="tqcanvasitem.html#draw">draw</keyword>
+    <keyword ref="tqcanvasitem.html#hide">hide</keyword>
+    <keyword ref="tqcanvasitem.html#isActive">isActive</keyword>
+    <keyword ref="tqcanvasitem.html#isEnabled">isEnabled</keyword>
+    <keyword ref="tqcanvasitem.html#isSelected">isSelected</keyword>
+    <keyword ref="tqcanvasitem.html#isVisible">isVisible</keyword>
+    <keyword ref="tqcanvasitem.html#move">move</keyword>
+    <keyword ref="tqcanvasitem.html#moveBy">moveBy</keyword>
+    <keyword ref="tqcanvasitem.html#rtti">rtti</keyword>
+    <keyword ref="tqcanvasitem.html#setActive">setActive</keyword>
+    <keyword ref="tqcanvasitem.html#setAnimated">setAnimated</keyword>
+    <keyword ref="tqcanvasitem.html#setCanvas">setCanvas</keyword>
+    <keyword ref="tqcanvasitem.html#setEnabled">setEnabled</keyword>
+    <keyword ref="tqcanvasitem.html#setSelected">setSelected</keyword>
+    <keyword ref="tqcanvasitem.html#setVelocity">setVelocity</keyword>
+    <keyword ref="tqcanvasitem.html#setVisible">setVisible</keyword>
+    <keyword ref="tqcanvasitem.html#setX">setX</keyword>
+    <keyword ref="tqcanvasitem.html#setXVelocity">setXVelocity</keyword>
+    <keyword ref="tqcanvasitem.html#setY">setY</keyword>
+    <keyword ref="tqcanvasitem.html#setYVelocity">setYVelocity</keyword>
+    <keyword ref="tqcanvasitem.html#setZ">setZ</keyword>
+    <keyword ref="tqcanvasitem.html#show">show</keyword>
+    <keyword ref="tqcanvasitem.html#update">update</keyword>
+    <keyword ref="tqcanvasitem.html#x">x</keyword>
+    <keyword ref="tqcanvasitem.html#xVelocity">xVelocity</keyword>
+    <keyword ref="tqcanvasitem.html#y">y</keyword>
+    <keyword ref="tqcanvasitem.html#yVelocity">yVelocity</keyword>
+    <keyword ref="tqcanvasitem.html#z">z</keyword>
+    <keyword ref="tqcanvasitem.html#~TQCanvasItem">~TQCanvasItem</keyword>
+    <section ref="tqcanvasitem-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvasitemlist.html" title="QCanvasItemList Class Reference">
-    <keyword ref="qcanvasitemlist.html">QCanvasItemList</keyword>
-    <keyword ref="qcanvasitemlist.html#operator+">operator+</keyword>
-    <section ref="qcanvasitemlist-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvasitemlist.html" title="TQCanvasItemList Class Reference">
+    <keyword ref="tqcanvasitemlist.html">TQCanvasItemList</keyword>
+    <keyword ref="tqcanvasitemlist.html#operator+">operator+</keyword>
+    <section ref="tqcanvasitemlist-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvasline.html" title="QCanvasLine Class Reference">
-    <keyword ref="qcanvasline.html">QCanvasLine</keyword>
-    <keyword ref="qcanvasline.html#endPoint">endPoint</keyword>
-    <keyword ref="qcanvasline.html#rtti">rtti</keyword>
-    <keyword ref="qcanvasline.html#setPoints">setPoints</keyword>
-    <keyword ref="qcanvasline.html#startPoint">startPoint</keyword>
-    <keyword ref="qcanvasline.html#~QCanvasLine">~QCanvasLine</keyword>
-    <section ref="qcanvasline-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvasline.html" title="TQCanvasLine Class Reference">
+    <keyword ref="tqcanvasline.html">TQCanvasLine</keyword>
+    <keyword ref="tqcanvasline.html#endPoint">endPoint</keyword>
+    <keyword ref="tqcanvasline.html#rtti">rtti</keyword>
+    <keyword ref="tqcanvasline.html#setPoints">setPoints</keyword>
+    <keyword ref="tqcanvasline.html#startPoint">startPoint</keyword>
+    <keyword ref="tqcanvasline.html#~TQCanvasLine">~TQCanvasLine</keyword>
+    <section ref="tqcanvasline-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvaspixmap.html" title="QCanvasPixmap Class Reference">
-    <keyword ref="qcanvaspixmap.html">QCanvasPixmap</keyword>
-    <keyword ref="qcanvaspixmap.html#offsetX">offsetX</keyword>
-    <keyword ref="qcanvaspixmap.html#offsetY">offsetY</keyword>
-    <keyword ref="qcanvaspixmap.html#setOffset">setOffset</keyword>
-    <keyword ref="qcanvaspixmap.html#~QCanvasPixmap">~QCanvasPixmap</keyword>
-    <section ref="qcanvaspixmap-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvaspixmap.html" title="TQCanvasPixmap Class Reference">
+    <keyword ref="tqcanvaspixmap.html">TQCanvasPixmap</keyword>
+    <keyword ref="tqcanvaspixmap.html#offsetX">offsetX</keyword>
+    <keyword ref="tqcanvaspixmap.html#offsetY">offsetY</keyword>
+    <keyword ref="tqcanvaspixmap.html#setOffset">setOffset</keyword>
+    <keyword ref="tqcanvaspixmap.html#~TQCanvasPixmap">~TQCanvasPixmap</keyword>
+    <section ref="tqcanvaspixmap-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvaspixmaparray.html" title="QCanvasPixmapArray Class Reference">
-    <keyword ref="qcanvaspixmaparray.html">QCanvasPixmapArray</keyword>
-    <keyword ref="qcanvaspixmaparray.html#count">count</keyword>
-    <keyword ref="qcanvaspixmaparray.html#image">image</keyword>
-    <keyword ref="qcanvaspixmaparray.html#isValid">isValid</keyword>
-    <keyword ref="qcanvaspixmaparray.html#readCollisionMasks">readCollisionMasks</keyword>
-    <keyword ref="qcanvaspixmaparray.html#readPixmaps">readPixmaps</keyword>
-    <keyword ref="qcanvaspixmaparray.html#setImage">setImage</keyword>
-    <keyword ref="qcanvaspixmaparray.html#~QCanvasPixmapArray">~QCanvasPixmapArray</keyword>
-    <section ref="qcanvaspixmaparray-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvaspixmaparray.html" title="TQCanvasPixmapArray Class Reference">
+    <keyword ref="tqcanvaspixmaparray.html">TQCanvasPixmapArray</keyword>
+    <keyword ref="tqcanvaspixmaparray.html#count">count</keyword>
+    <keyword ref="tqcanvaspixmaparray.html#image">image</keyword>
+    <keyword ref="tqcanvaspixmaparray.html#isValid">isValid</keyword>
+    <keyword ref="tqcanvaspixmaparray.html#readCollisionMasks">readCollisionMasks</keyword>
+    <keyword ref="tqcanvaspixmaparray.html#readPixmaps">readPixmaps</keyword>
+    <keyword ref="tqcanvaspixmaparray.html#setImage">setImage</keyword>
+    <keyword ref="tqcanvaspixmaparray.html#~TQCanvasPixmapArray">~TQCanvasPixmapArray</keyword>
+    <section ref="tqcanvaspixmaparray-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvaspolygon.html" title="QCanvasPolygon Class Reference">
-    <keyword ref="qcanvaspolygon.html">QCanvasPolygon</keyword>
-    <keyword ref="qcanvaspolygon.html#areaPoints">areaPoints</keyword>
-    <keyword ref="qcanvaspolygon.html#drawShape">drawShape</keyword>
-    <keyword ref="qcanvaspolygon.html#points">points</keyword>
-    <keyword ref="qcanvaspolygon.html#rtti">rtti</keyword>
-    <keyword ref="qcanvaspolygon.html#setPoints">setPoints</keyword>
-    <keyword ref="qcanvaspolygon.html#~QCanvasPolygon">~QCanvasPolygon</keyword>
-    <section ref="qcanvaspolygon-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvaspolygon.html" title="TQCanvasPolygon Class Reference">
+    <keyword ref="tqcanvaspolygon.html">TQCanvasPolygon</keyword>
+    <keyword ref="tqcanvaspolygon.html#areaPoints">areaPoints</keyword>
+    <keyword ref="tqcanvaspolygon.html#drawShape">drawShape</keyword>
+    <keyword ref="tqcanvaspolygon.html#points">points</keyword>
+    <keyword ref="tqcanvaspolygon.html#rtti">rtti</keyword>
+    <keyword ref="tqcanvaspolygon.html#setPoints">setPoints</keyword>
+    <keyword ref="tqcanvaspolygon.html#~TQCanvasPolygon">~TQCanvasPolygon</keyword>
+    <section ref="tqcanvaspolygon-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvaspolygonalitem.html" title="QCanvasPolygonalItem Class Reference">
-    <keyword ref="qcanvaspolygonalitem.html">QCanvasPolygonalItem</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#areaPoints">areaPoints</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#areaPointsAdvanced">areaPointsAdvanced</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#boundingRect">boundingRect</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#brush">brush</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#draw">draw</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#drawShape">drawShape</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#invalidate">invalidate</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#isValid">isValid</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#pen">pen</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#rtti">rtti</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#setBrush">setBrush</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#setPen">setPen</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#setWinding">setWinding</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#winding">winding</keyword>
-    <keyword ref="qcanvaspolygonalitem.html#~QCanvasPolygonalItem">~QCanvasPolygonalItem</keyword>
-    <section ref="qcanvaspolygonalitem-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvaspolygonalitem.html" title="TQCanvasPolygonalItem Class Reference">
+    <keyword ref="tqcanvaspolygonalitem.html">TQCanvasPolygonalItem</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#areaPoints">areaPoints</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#areaPointsAdvanced">areaPointsAdvanced</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#boundingRect">boundingRect</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#brush">brush</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#draw">draw</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#drawShape">drawShape</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#invalidate">invalidate</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#isValid">isValid</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#pen">pen</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#rtti">rtti</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#setBrush">setBrush</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#setPen">setPen</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#setWinding">setWinding</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#winding">winding</keyword>
+    <keyword ref="tqcanvaspolygonalitem.html#~TQCanvasPolygonalItem">~TQCanvasPolygonalItem</keyword>
+    <section ref="tqcanvaspolygonalitem-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvasrectangle.html" title="QCanvasRectangle Class Reference">
-    <keyword ref="qcanvasrectangle.html">QCanvasRectangle</keyword>
-    <keyword ref="qcanvasrectangle.html#chunks">chunks</keyword>
-    <keyword ref="qcanvasrectangle.html#drawShape">drawShape</keyword>
-    <keyword ref="qcanvasrectangle.html#height">height</keyword>
-    <keyword ref="qcanvasrectangle.html#rect">rect</keyword>
-    <keyword ref="qcanvasrectangle.html#rtti">rtti</keyword>
-    <keyword ref="qcanvasrectangle.html#setSize">setSize</keyword>
-    <keyword ref="qcanvasrectangle.html#size">size</keyword>
-    <keyword ref="qcanvasrectangle.html#width">width</keyword>
-    <keyword ref="qcanvasrectangle.html#~QCanvasRectangle">~QCanvasRectangle</keyword>
-    <section ref="qcanvasrectangle-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvasrectangle.html" title="TQCanvasRectangle Class Reference">
+    <keyword ref="tqcanvasrectangle.html">TQCanvasRectangle</keyword>
+    <keyword ref="tqcanvasrectangle.html#chunks">chunks</keyword>
+    <keyword ref="tqcanvasrectangle.html#drawShape">drawShape</keyword>
+    <keyword ref="tqcanvasrectangle.html#height">height</keyword>
+    <keyword ref="tqcanvasrectangle.html#rect">rect</keyword>
+    <keyword ref="tqcanvasrectangle.html#rtti">rtti</keyword>
+    <keyword ref="tqcanvasrectangle.html#setSize">setSize</keyword>
+    <keyword ref="tqcanvasrectangle.html#size">size</keyword>
+    <keyword ref="tqcanvasrectangle.html#width">width</keyword>
+    <keyword ref="tqcanvasrectangle.html#~TQCanvasRectangle">~TQCanvasRectangle</keyword>
+    <section ref="tqcanvasrectangle-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvasspline.html" title="QCanvasSpline Class Reference">
-    <keyword ref="qcanvasspline.html">QCanvasSpline</keyword>
-    <keyword ref="qcanvasspline.html#closed">closed</keyword>
-    <keyword ref="qcanvasspline.html#controlPoints">controlPoints</keyword>
-    <keyword ref="qcanvasspline.html#rtti">rtti</keyword>
-    <keyword ref="qcanvasspline.html#setControlPoints">setControlPoints</keyword>
-    <keyword ref="qcanvasspline.html#~QCanvasSpline">~QCanvasSpline</keyword>
-    <section ref="qcanvasspline-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvasspline.html" title="TQCanvasSpline Class Reference">
+    <keyword ref="tqcanvasspline.html">TQCanvasSpline</keyword>
+    <keyword ref="tqcanvasspline.html#closed">closed</keyword>
+    <keyword ref="tqcanvasspline.html#controlPoints">controlPoints</keyword>
+    <keyword ref="tqcanvasspline.html#rtti">rtti</keyword>
+    <keyword ref="tqcanvasspline.html#setControlPoints">setControlPoints</keyword>
+    <keyword ref="tqcanvasspline.html#~TQCanvasSpline">~TQCanvasSpline</keyword>
+    <section ref="tqcanvasspline-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvassprite.html" title="QCanvasSprite Class Reference">
-    <keyword ref="qcanvassprite.html">QCanvasSprite</keyword>
-    <keyword ref="qcanvassprite.html#FrameAnimationType">FrameAnimationType</keyword>
-    <keyword ref="qcanvassprite.html#advance">advance</keyword>
-    <keyword ref="qcanvassprite.html#bottomEdge">bottomEdge</keyword>
-    <keyword ref="qcanvassprite.html#boundingRect">boundingRect</keyword>
-    <keyword ref="qcanvassprite.html#collidesWith">collidesWith</keyword>
-    <keyword ref="qcanvassprite.html#draw">draw</keyword>
-    <keyword ref="qcanvassprite.html#frame">frame</keyword>
-    <keyword ref="qcanvassprite.html#frameCount">frameCount</keyword>
-    <keyword ref="qcanvassprite.html#height">height</keyword>
-    <keyword ref="qcanvassprite.html#image">image</keyword>
-    <keyword ref="qcanvassprite.html#imageAdvanced">imageAdvanced</keyword>
-    <keyword ref="qcanvassprite.html#leftEdge">leftEdge</keyword>
-    <keyword ref="qcanvassprite.html#move">move</keyword>
-    <keyword ref="qcanvassprite.html#rightEdge">rightEdge</keyword>
-    <keyword ref="qcanvassprite.html#rtti">rtti</keyword>
-    <keyword ref="qcanvassprite.html#setFrame">setFrame</keyword>
-    <keyword ref="qcanvassprite.html#setFrameAnimation">setFrameAnimation</keyword>
-    <keyword ref="qcanvassprite.html#setSequence">setSequence</keyword>
-    <keyword ref="qcanvassprite.html#topEdge">topEdge</keyword>
-    <keyword ref="qcanvassprite.html#width">width</keyword>
-    <keyword ref="qcanvassprite.html#~QCanvasSprite">~QCanvasSprite</keyword>
-    <section ref="qcanvassprite-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvassprite.html" title="TQCanvasSprite Class Reference">
+    <keyword ref="tqcanvassprite.html">TQCanvasSprite</keyword>
+    <keyword ref="tqcanvassprite.html#FrameAnimationType">FrameAnimationType</keyword>
+    <keyword ref="tqcanvassprite.html#advance">advance</keyword>
+    <keyword ref="tqcanvassprite.html#bottomEdge">bottomEdge</keyword>
+    <keyword ref="tqcanvassprite.html#boundingRect">boundingRect</keyword>
+    <keyword ref="tqcanvassprite.html#collidesWith">collidesWith</keyword>
+    <keyword ref="tqcanvassprite.html#draw">draw</keyword>
+    <keyword ref="tqcanvassprite.html#frame">frame</keyword>
+    <keyword ref="tqcanvassprite.html#frameCount">frameCount</keyword>
+    <keyword ref="tqcanvassprite.html#height">height</keyword>
+    <keyword ref="tqcanvassprite.html#image">image</keyword>
+    <keyword ref="tqcanvassprite.html#imageAdvanced">imageAdvanced</keyword>
+    <keyword ref="tqcanvassprite.html#leftEdge">leftEdge</keyword>
+    <keyword ref="tqcanvassprite.html#move">move</keyword>
+    <keyword ref="tqcanvassprite.html#rightEdge">rightEdge</keyword>
+    <keyword ref="tqcanvassprite.html#rtti">rtti</keyword>
+    <keyword ref="tqcanvassprite.html#setFrame">setFrame</keyword>
+    <keyword ref="tqcanvassprite.html#setFrameAnimation">setFrameAnimation</keyword>
+    <keyword ref="tqcanvassprite.html#setSequence">setSequence</keyword>
+    <keyword ref="tqcanvassprite.html#topEdge">topEdge</keyword>
+    <keyword ref="tqcanvassprite.html#width">width</keyword>
+    <keyword ref="tqcanvassprite.html#~TQCanvasSprite">~TQCanvasSprite</keyword>
+    <section ref="tqcanvassprite-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvastext.html" title="QCanvasText Class Reference">
-    <keyword ref="qcanvastext.html">QCanvasText</keyword>
-    <keyword ref="qcanvastext.html#addToChunks">addToChunks</keyword>
-    <keyword ref="qcanvastext.html#boundingRect">boundingRect</keyword>
-    <keyword ref="qcanvastext.html#color">color</keyword>
-    <keyword ref="qcanvastext.html#draw">draw</keyword>
-    <keyword ref="qcanvastext.html#font">font</keyword>
-    <keyword ref="qcanvastext.html#removeFromChunks">removeFromChunks</keyword>
-    <keyword ref="qcanvastext.html#rtti">rtti</keyword>
-    <keyword ref="qcanvastext.html#setColor">setColor</keyword>
-    <keyword ref="qcanvastext.html#setFont">setFont</keyword>
-    <keyword ref="qcanvastext.html#setText">setText</keyword>
-    <keyword ref="qcanvastext.html#setTextFlags">setTextFlags</keyword>
-    <keyword ref="qcanvastext.html#text">text</keyword>
-    <keyword ref="qcanvastext.html#textFlags">textFlags</keyword>
-    <keyword ref="qcanvastext.html#~QCanvasText">~QCanvasText</keyword>
-    <section ref="qcanvastext-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvastext.html" title="TQCanvasText Class Reference">
+    <keyword ref="tqcanvastext.html">TQCanvasText</keyword>
+    <keyword ref="tqcanvastext.html#addToChunks">addToChunks</keyword>
+    <keyword ref="tqcanvastext.html#boundingRect">boundingRect</keyword>
+    <keyword ref="tqcanvastext.html#color">color</keyword>
+    <keyword ref="tqcanvastext.html#draw">draw</keyword>
+    <keyword ref="tqcanvastext.html#font">font</keyword>
+    <keyword ref="tqcanvastext.html#removeFromChunks">removeFromChunks</keyword>
+    <keyword ref="tqcanvastext.html#rtti">rtti</keyword>
+    <keyword ref="tqcanvastext.html#setColor">setColor</keyword>
+    <keyword ref="tqcanvastext.html#setFont">setFont</keyword>
+    <keyword ref="tqcanvastext.html#setText">setText</keyword>
+    <keyword ref="tqcanvastext.html#setTextFlags">setTextFlags</keyword>
+    <keyword ref="tqcanvastext.html#text">text</keyword>
+    <keyword ref="tqcanvastext.html#textFlags">textFlags</keyword>
+    <keyword ref="tqcanvastext.html#~TQCanvasText">~TQCanvasText</keyword>
+    <section ref="tqcanvastext-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="qcanvasview.html" title="QCanvasView Class Reference">
-    <keyword ref="qcanvasview.html">QCanvasView</keyword>
-    <keyword ref="qcanvasview.html#canvas">canvas</keyword>
-    <keyword ref="qcanvasview.html#drawContents">drawContents</keyword>
-    <keyword ref="qcanvasview.html#inverseWorldMatrix">inverseWorldMatrix</keyword>
-    <keyword ref="qcanvasview.html#setCanvas">setCanvas</keyword>
-    <keyword ref="qcanvasview.html#setWorldMatrix">setWorldMatrix</keyword>
-    <keyword ref="qcanvasview.html#sizeHint">sizeHint</keyword>
-    <keyword ref="qcanvasview.html#worldMatrix">worldMatrix</keyword>
-    <keyword ref="qcanvasview.html#~QCanvasView">~QCanvasView</keyword>
-    <section ref="qcanvasview-members.html" title="List of All Member Functions"/>
-    <section ref="qcanvas-h.html" title="Header File"/>
+<section ref="tqcanvasview.html" title="TQCanvasView Class Reference">
+    <keyword ref="tqcanvasview.html">TQCanvasView</keyword>
+    <keyword ref="tqcanvasview.html#canvas">canvas</keyword>
+    <keyword ref="tqcanvasview.html#drawContents">drawContents</keyword>
+    <keyword ref="tqcanvasview.html#inverseWorldMatrix">inverseWorldMatrix</keyword>
+    <keyword ref="tqcanvasview.html#setCanvas">setCanvas</keyword>
+    <keyword ref="tqcanvasview.html#setWorldMatrix">setWorldMatrix</keyword>
+    <keyword ref="tqcanvasview.html#sizeHint">sizeHint</keyword>
+    <keyword ref="tqcanvasview.html#worldMatrix">worldMatrix</keyword>
+    <keyword ref="tqcanvasview.html#~TQCanvasView">~TQCanvasView</keyword>
+    <section ref="tqcanvasview-members.html" title="List of All Member Functions"/>
+    <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
 <section ref="ntqcdestyle.html" title="QCDEStyle Class Reference">
     <keyword ref="ntqcdestyle.html">QCDEStyle</keyword>
