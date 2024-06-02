@@ -39,7 +39,7 @@
 #include <ntqstringlist.h>
 #include <ntqstyle.h>
 #include <ntqtimer.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 
 #include <limits.h>
 #include <stdlib.h>

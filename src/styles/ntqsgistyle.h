@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "ntqmotifstyle.h"
 #include "ntqguardedptr.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #endif // QT_H
 
 #if !defined(TQT_NO_STYLE_SGI) || defined(QT_PLUGIN)

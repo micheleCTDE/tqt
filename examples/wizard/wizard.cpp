@@ -9,7 +9,7 @@
 
 #include "wizard.h"
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqhbox.h>
 #include <ntqvbox.h>
 #include <ntqlabel.h>

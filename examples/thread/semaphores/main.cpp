@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 #include <ntqapplication.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqpushbutton.h>
 #include <ntqmultilineedit.h>
 #include <ntqthread.h>

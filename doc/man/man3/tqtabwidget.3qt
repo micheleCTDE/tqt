@@ -191,9 +191,9 @@ You can change a tab's label and iconset using changeTab() or setTabLabel() and 
 .PP
 Each tab is either enabled or disabled at any given time (see setTabEnabled()). If a tab is enabled, the tab text is drawn normally and the user can select that tab. If it is disabled, the tab is drawn in a different way and the user cannot select that tab. Note that even if a tab is disabled, the page can still be visible, for example if all of the tabs happen to be disabled.
 .PP
-Although tab widgets can be a very good way to split up a complex dialog, it's also very easy to get into a mess. See QTabDialog for some design hints. An alternative is to use a QWidgetStack for which you provide some means of navigating between pages, for example, a QToolBar or a QListBox.
+Although tab widgets can be a very good way to split up a complex dialog, it's also very easy to get into a mess. See QTabDialog for some design hints. An alternative is to use a TQWidgetStack for which you provide some means of navigating between pages, for example, a QToolBar or a QListBox.
 .PP
-Most of the functionality in QTabWidget is provided by a QTabBar (at the top, providing the tabs) and a QWidgetStack (most of the area, organizing the individual pages).
+Most of the functionality in QTabWidget is provided by a QTabBar (at the top, providing the tabs) and a TQWidgetStack (most of the area, organizing the individual pages).
 .PP
 .ce 1
 .B "[Image Omitted]"
@@ -299,7 +299,7 @@ Returns the tab page at index position \fIindex\fR or 0 if the \fIindex\fR is ou
 .SH "void QTabWidget::removePage ( TQWidget * w )\fC [virtual slot]\fR"
 Removes page \fIw\fR from this stack of widgets. Does not delete \fIw\fR.
 .PP
-See also addTab(), showPage(), and QWidgetStack::removeWidget().
+See also addTab(), showPage(), and TQWidgetStack::removeWidget().
 .SH "void QTabWidget::removeTabToolTip ( TQWidget * w )"
 Removes the tab tool tip for page \fIw\fR. If the page does not have a tip, nothing happens.
 .PP

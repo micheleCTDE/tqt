@@ -42,7 +42,7 @@
 #define TQDATETIMEEDIT_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqstring.h"
 #include "ntqdatetime.h"
 #endif // QT_H

@@ -42,7 +42,7 @@
 #define TQFOCUSDATA_H
 
 #ifndef QT_H
-#include "ntqwidgetlist.h"
+#include "tqwidgetlist.h"
 #endif // QT_H
 
 

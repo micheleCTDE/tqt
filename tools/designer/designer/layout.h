@@ -34,13 +34,13 @@
 #ifndef LAYOUT_H
 #define LAYOUT_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqmap.h>
 #include <ntqguardedptr.h>
 #include <tqobject.h>
 #include <ntqlayout.h>
 #include <ntqmap.h>
-#include <ntqwidgetlist.h>
+#include <tqwidgetlist.h>
 
 class FormWindow;
 class TQPaintEvent;

@@ -48,7 +48,7 @@
 //
 
 #include <private/qcom_p.h>
-#include <ntqwidgetlist.h>
+#include <tqwidgetlist.h>
 #include <ntqcstring.h>
 
 // {5c168ee7-4bee-469f-9995-6afdb04ce5a2}

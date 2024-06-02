@@ -42,7 +42,7 @@
 #include "qt_x11_p.h"
 #include <cstdlib>
 
-// defined in qwidget_x11.cpp
+// defined in tqwidget_x11.cpp
 extern int qt_x11_create_desktop_on_screen;
 
 // defined in qapplication_x11.cpp

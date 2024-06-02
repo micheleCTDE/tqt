@@ -43,7 +43,7 @@
 #include <ntqtabwidget.h>
 #include <ntqfont.h>
 #include <ntqworkspace.h>
-#include <ntqwidgetstack.h>
+#include <tqwidgetstack.h>
 
 #if defined(TQT_MODULE_SQL)
 #include <tqsqldatabase.h>

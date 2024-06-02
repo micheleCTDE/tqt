@@ -34,7 +34,7 @@
 #ifndef VIEWMANAGER_H
 #define VIEWMANAGER_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqvaluelist.h>
 
 class TQChildEvent;

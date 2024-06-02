@@ -42,9 +42,9 @@
 #include "ntqapplication.h"
 #include "ntqeventloop.h"
 #include "qeventloop_p.h"
-#include "ntqwidget.h"
-#include "ntqwidgetlist.h"
-#include "ntqwidgetintdict.h"
+#include "tqwidget.h"
+#include "tqwidgetlist.h"
+#include "tqwidgetintdict.h"
 #include "ntqptrdict.h"
 #include "ntqcleanuphandler.h"
 
@@ -2284,7 +2284,7 @@ TQWidgetList *TQApplication::topLevelWidgets()
     delete list;                      // delete the list, not the widgets
   \endcode
 
-  The TQWidgetList class is defined in the \c ntqwidgetlist.h header
+  The TQWidgetList class is defined in the \c tqwidgetlist.h header
   file.
 
   \warning Delete the list as soon as you have finished using it.

@@ -168,7 +168,7 @@ in classes derived from <a href="qglwidget.html">TQGLWidget</a>, for example:
 <pre>
     // The rendering in MyGLWidget depends on using
     // stencil buffer and alpha channel
-    MyGLWidget::MyGLWidget( <a href="ntqwidget.html">TQWidget</a>* parent, const char* name )
+    MyGLWidget::MyGLWidget( <a href="tqwidget.html">TQWidget</a>* parent, const char* name )
         : <a href="qglwidget.html">TQGLWidget</a>( <a href="#TQGLFormat">TQGLFormat</a>( StencilBuffer | AlphaChannel ), parent, name )
     {
         if ( !format().stencil() )

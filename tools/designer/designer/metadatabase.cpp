@@ -48,7 +48,7 @@
 #include <tqobjectlist.h>
 #include <ntqstrlist.h>
 #include <ntqmetaobject.h>
-#include <ntqwidgetlist.h>
+#include <tqwidgetlist.h>
 #include <ntqmainwindow.h>
 #include <ntqregexp.h>
 #include <private/qpluginmanager_p.h>

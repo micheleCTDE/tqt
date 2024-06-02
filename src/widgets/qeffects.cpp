@@ -40,7 +40,7 @@
 
 #include "ntqapplication.h"
 #ifndef TQT_NO_EFFECTS
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "qeffects_p.h"
 #include "ntqpixmap.h"
 #include "ntqimage.h"

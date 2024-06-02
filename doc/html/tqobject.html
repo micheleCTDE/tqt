@@ -36,7 +36,7 @@ body { background: #ffffff; color: black; }
 <p>All the functions in this class are <a href="threads.html#reentrant">reentrant</a> when TQt is built with thread support.</p>
 <p><tt>#include &lt;<a href="tqobject-h.html">tqobject.h</a>&gt;</tt>
 <p>Inherits <a href="ntqt.html">TQt</a>.
-<p>Inherited by <a href="ntqaccel.html">TQAccel</a>, <a href="qaccessibleobject.html">TQAccessibleObject</a>, <a href="ntqaction.html">TQAction</a>, <a href="ntqapplication.html">TQApplication</a>, <a href="ntqassistantclient.html">TQAssistantClient</a>, <a href="qdatapump.html">TQDataPump</a>, <a href="qaxobject.html">TQAxObject</a>, <a href="qaxscript.html">TQAxScript</a>, <a href="qaxscriptmanager.html">TQAxScriptManager</a>, <a href="ntqwidget.html">TQWidget</a>, <a href="tqcanvas.html">TQCanvas</a>, <a href="ntqstyle.html">TQStyle</a>, <a href="ntqclipboard.html">TQClipboard</a>, <a href="qcopchannel.html">TQCopChannel</a>, <a href="ntqdns.html">TQDns</a>, <a href="ntqlayout.html">TQLayout</a>, <a href="ntqdragobject.html">TQDragObject</a>, <a href="tqeditorfactory.html">TQEditorFactory</a>, <a href="ntqeventloop.html">TQEventLoop</a>, <a href="qfileiconprovider.html">TQFileIconProvider</a>, <a href="ntqnetworkprotocol.html">TQNetworkProtocol</a>, <a href="qwskeyboardhandler.html">TQWSKeyboardHandler</a>, <a href="qnetworkoperation.html">TQNetworkOperation</a>, <a href="qnpinstance.html">TQNPInstance</a>, <a href="tqobjectcleanuphandler.html">TQObjectCleanupHandler</a>, <a href="ntqprocess.html">TQProcess</a>, <a href="ntqserversocket.html">TQServerSocket</a>, <a href="ntqsessionmanager.html">TQSessionManager</a>, <a href="ntqsignal.html">TQSignal</a>, <a href="ntqsignalmapper.html">TQSignalMapper</a>, <a href="ntqsocket.html">TQSocket</a>, <a href="ntqsocketnotifier.html">TQSocketNotifier</a>, <a href="ntqsound.html">TQSound</a>, <a href="tqsqldatabase.html">TQSqlDatabase</a>, <a href="tqsqldriver.html">TQSqlDriver</a>, <a href="tqsqlform.html">TQSqlForm</a>, <a href="ntqstylesheet.html">TQStyleSheet</a>, <a href="ntqtimer.html">TQTimer</a>, <a href="qtooltipgroup.html">TQToolTipGroup</a>, <a href="ntqtranslator.html">TQTranslator</a>, <a href="ntqurloperator.html">TQUrlOperator</a>, and <a href="ntqvalidator.html">TQValidator</a>.
+<p>Inherited by <a href="ntqaccel.html">TQAccel</a>, <a href="qaccessibleobject.html">TQAccessibleObject</a>, <a href="ntqaction.html">TQAction</a>, <a href="ntqapplication.html">TQApplication</a>, <a href="ntqassistantclient.html">TQAssistantClient</a>, <a href="qdatapump.html">TQDataPump</a>, <a href="qaxobject.html">TQAxObject</a>, <a href="qaxscript.html">TQAxScript</a>, <a href="qaxscriptmanager.html">TQAxScriptManager</a>, <a href="tqwidget.html">TQWidget</a>, <a href="tqcanvas.html">TQCanvas</a>, <a href="ntqstyle.html">TQStyle</a>, <a href="ntqclipboard.html">TQClipboard</a>, <a href="qcopchannel.html">TQCopChannel</a>, <a href="ntqdns.html">TQDns</a>, <a href="ntqlayout.html">TQLayout</a>, <a href="ntqdragobject.html">TQDragObject</a>, <a href="tqeditorfactory.html">TQEditorFactory</a>, <a href="ntqeventloop.html">TQEventLoop</a>, <a href="qfileiconprovider.html">TQFileIconProvider</a>, <a href="ntqnetworkprotocol.html">TQNetworkProtocol</a>, <a href="qwskeyboardhandler.html">TQWSKeyboardHandler</a>, <a href="qnetworkoperation.html">TQNetworkOperation</a>, <a href="qnpinstance.html">TQNPInstance</a>, <a href="tqobjectcleanuphandler.html">TQObjectCleanupHandler</a>, <a href="ntqprocess.html">TQProcess</a>, <a href="ntqserversocket.html">TQServerSocket</a>, <a href="ntqsessionmanager.html">TQSessionManager</a>, <a href="ntqsignal.html">TQSignal</a>, <a href="ntqsignalmapper.html">TQSignalMapper</a>, <a href="ntqsocket.html">TQSocket</a>, <a href="ntqsocketnotifier.html">TQSocketNotifier</a>, <a href="ntqsound.html">TQSound</a>, <a href="tqsqldatabase.html">TQSqlDatabase</a>, <a href="tqsqldriver.html">TQSqlDriver</a>, <a href="tqsqlform.html">TQSqlForm</a>, <a href="ntqstylesheet.html">TQStyleSheet</a>, <a href="ntqtimer.html">TQTimer</a>, <a href="qtooltipgroup.html">TQToolTipGroup</a>, <a href="ntqtranslator.html">TQTranslator</a>, <a href="ntqurloperator.html">TQUrlOperator</a>, and <a href="ntqvalidator.html">TQValidator</a>.
 <p><a href="tqobject-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -238,13 +238,13 @@ child's construction is completed before this function is called.
 event will always be sent. In such cases it is possible that there
 will be a <tt>ChildRemoved</tt> event without a corresponding <tt>ChildInserted</tt> event.
 <p> If you change state based on <tt>ChildInserted</tt> events, call
-<a href="ntqwidget.html#constPolish">TQWidget::constPolish</a>(), or do
+<a href="tqwidget.html#constPolish">TQWidget::constPolish</a>(), or do
 <pre>
         TQApplication::<a href="ntqapplication.html#sendPostedEvents">sendPostedEvents</a>( this, TQEvent::ChildInserted );
     </pre>
  
 in functions that depend on the state. One notable example is
-<a href="ntqwidget.html#sizeHint">TQWidget::sizeHint</a>().
+<a href="tqwidget.html#sizeHint">TQWidget::sizeHint</a>().
 <p> <p>See also <a href="#event">event</a>() and <a href="qchildevent.html">TQChildEvent</a>.
 
 <p>Reimplemented in <a href="ntqmainwindow.html#childEvent">TQMainWindow</a> and <a href="ntqsplitter.html#childEvent">TQSplitter</a>.
@@ -258,7 +258,7 @@ file.
 <p> The first child added is the <a href="ntqptrlist.html#first">first</a>
 object in the list and the last child added is the <a href="ntqptrlist.html#last">last</a> object in the list, i.e. new
 children are appended at the end.
-<p> Note that the list order changes when <a href="ntqwidget.html">TQWidget</a> children are <a href="ntqwidget.html#raise">raised</a> or <a href="ntqwidget.html#lower">lowered.</a> A widget that is raised becomes the last object
+<p> Note that the list order changes when <a href="tqwidget.html">TQWidget</a> children are <a href="tqwidget.html#raise">raised</a> or <a href="tqwidget.html#lower">lowered.</a> A widget that is raised becomes the last object
 in the list, and a widget that is lowered becomes the first object
 in the list.
 <p> <p>See also <a href="#child">child</a>(), <a href="#queryList">queryList</a>(), <a href="#parent">parent</a>(), <a href="#insertChild">insertChild</a>(), and <a href="#removeChild">removeChild</a>().
@@ -296,7 +296,7 @@ not work and return FALSE:
 label,  TQ_SLOT(setNum(int v)) );
 <p> A signal can also be connected to another signal:
 <p> <pre>
-    class MyWidget : public <a href="ntqwidget.html">TQWidget</a>
+    class MyWidget : public <a href="tqwidget.html">TQWidget</a>
     {
         <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
     public:
@@ -485,9 +485,9 @@ This virtual function receives events to an object and should
 return TRUE if the event <em>e</em> was recognized and processed.
 <p> The <a href="#event">event</a>() function can be reimplemented to customize the
 behavior of an object.
-<p> <p>See also <a href="#installEventFilter">installEventFilter</a>(), <a href="#timerEvent">timerEvent</a>(), <a href="ntqapplication.html#sendEvent">TQApplication::sendEvent</a>(), <a href="ntqapplication.html#postEvent">TQApplication::postEvent</a>(), and <a href="ntqwidget.html#event">TQWidget::event</a>().
+<p> <p>See also <a href="#installEventFilter">installEventFilter</a>(), <a href="#timerEvent">timerEvent</a>(), <a href="ntqapplication.html#sendEvent">TQApplication::sendEvent</a>(), <a href="ntqapplication.html#postEvent">TQApplication::postEvent</a>(), and <a href="tqwidget.html#event">TQWidget::event</a>().
 
-<p>Reimplemented in <a href="ntqwidget.html#event">TQWidget</a>.
+<p>Reimplemented in <a href="tqwidget.html#event">TQWidget</a>.
 <h3 class=fn>bool <a name="eventFilter"></a>TQObject::eventFilter ( <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;watched, <a href="ntqevent.html">TQEvent</a>&nbsp;*&nbsp;e )<tt> [virtual]</tt>
 </h3>
 Filters events if this object has been installed as an event
@@ -500,7 +500,7 @@ TRUE; otherwise return FALSE.
     class MyMainWindow : public <a href="ntqmainwindow.html">TQMainWindow</a>
     {
     public:
-        MyMainWindow( <a href="ntqwidget.html">TQWidget</a> *parent = 0, const char *name = 0 );
+        MyMainWindow( <a href="tqwidget.html">TQWidget</a> *parent = 0, const char *name = 0 );
 
     protected:
         bool eventFilter( TQObject *obj, TQEvent *ev );
@@ -509,7 +509,7 @@ TRUE; otherwise return FALSE.
         <a href="ntqtextedit.html">TQTextEdit</a> *textEdit;
     };
 
-    MyMainWindow::MyMainWindow( <a href="ntqwidget.html">TQWidget</a> *parent, const char *name )
+    MyMainWindow::MyMainWindow( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
         : <a href="ntqmainwindow.html">TQMainWindow</a>( parent, name )
     {
         textEdit = new <a href="ntqtextedit.html">TQTextEdit</a>( this );
@@ -582,8 +582,8 @@ Inserts an object <em>obj</em> into the list of child objects.
 <p> <b>Warning:</b> This function cannot be used to make one widget the child
 widget of another widget. Child widgets can only be created by
 setting the parent widget in the constructor or by calling
-<a href="ntqwidget.html#reparent">TQWidget::reparent</a>().
-<p> <p>See also <a href="#removeChild">removeChild</a>() and <a href="ntqwidget.html#reparent">TQWidget::reparent</a>().
+<a href="tqwidget.html#reparent">TQWidget::reparent</a>().
+<p> <p>See also <a href="#removeChild">removeChild</a>() and <a href="tqwidget.html#reparent">TQWidget::reparent</a>().
 
 <h3 class=fn>void <a name="installEventFilter"></a>TQObject::installEventFilter ( const&nbsp;<a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;filterObj )
 </h3>
@@ -741,7 +741,7 @@ of a <a href="ntqregexp.html">TQRegExp</a>. If <em>regexpMatch</em> is FALSE, <e
 and object names must match it exactly.
 <p> Note that <em>inheritsClass</em> uses single inheritance from TQObject,
 the way <a href="#inherits">inherits</a>() does. According to inherits(), <a href="ntqmenubar.html">TQMenuBar</a>
-inherits <a href="ntqwidget.html">TQWidget</a> but not <a href="ntqmenudata.html">TQMenuData</a>. This does not quite match
+inherits <a href="tqwidget.html">TQWidget</a> but not <a href="ntqmenudata.html">TQMenuData</a>. This does not quite match
 reality, but is the best that can be done on the wide variety of
 compilers TQt supports.
 <p> Finally, if <em>recursiveSearch</em> is TRUE (the default), <a href="#queryList">queryList</a>()
@@ -777,7 +777,7 @@ Removes the child object <em>obj</em> from the list of children.
 <p> <b>Warning:</b> This function will not remove a child widget from the
 screen. It will only remove it from the parent widget's list of
 children.
-<p> <p>See also <a href="#insertChild">insertChild</a>() and <a href="ntqwidget.html#reparent">TQWidget::reparent</a>().
+<p> <p>See also <a href="#insertChild">insertChild</a>() and <a href="tqwidget.html#reparent">TQWidget::reparent</a>().
 
 <h3 class=fn>void <a name="removeEventFilter"></a>TQObject::removeEventFilter ( const&nbsp;<a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;obj )
 </h3>

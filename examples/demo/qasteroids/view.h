@@ -7,7 +7,7 @@
 #ifndef __AST_VIEW_H__
 #define __AST_VIEW_H__
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqptrlist.h>
 #include <ntqintdict.h>
 #include <ntqtimer.h>

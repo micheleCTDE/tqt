@@ -48,7 +48,7 @@
 #include "ntqpushbutton.h"
 #include "ntqspinbox.h"
 #include "ntqcombobox.h"
-#include "ntqwidgetstack.h"
+#include "tqwidgetstack.h"
 #include "ntqvalidator.h"
 #include "ntqapplication.h"
 

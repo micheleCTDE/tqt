@@ -402,14 +402,14 @@ or if the pixmap has not been initialized yet.
 Fills the pixmap with the color <em>fillColor</em>.
 
 <p>Examples: <a href="tutorial2-08.html#x2606">chart/setdataform.cpp</a>, <a href="desktop-example.html#x1742">desktop/desktop.cpp</a>, <a href="grapher-nsplugin-example.html#x2765">grapher/grapher.cpp</a>, <a href="hello-example.html#x1638">hello/hello.cpp</a>, <a href="tutorial1-10.html#x2358">t10/cannon.cpp</a>, <a href="themes-example.html#x292">themes/metal.cpp</a>, and <a href="xform-example.html#x1245">xform/xform.cpp</a>.
-<h3 class=fn>void <a name="fill-2"></a>TQPixmap::fill ( const&nbsp;<a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, int&nbsp;xofs, int&nbsp;yofs )
+<h3 class=fn>void <a name="fill-2"></a>TQPixmap::fill ( const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, int&nbsp;xofs, int&nbsp;yofs )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Fills the pixmap with the <em>widget</em>'s background color or pixmap.
 If the background is empty, nothing is done. <em>xofs</em>, <em>yofs</em> is
 an offset in the widget.
 
-<h3 class=fn>void <a name="fill-3"></a>TQPixmap::fill ( const&nbsp;<a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;ofs )
+<h3 class=fn>void <a name="fill-3"></a>TQPixmap::fill ( const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;ofs )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Fills the pixmap with the <em>widget</em>'s background color or pixmap.
@@ -447,7 +447,7 @@ to a pixmap.
 <p> <p>See also <a href="qmimesourcefactory.html">TQMimeSourceFactory</a>, <a href="ntqimage.html#fromMimeSource">TQImage::fromMimeSource</a>(), and <a href="qimagedrag.html#decode">TQImageDrag::decode</a>().
 
 <p>Example: <a href="qactiongroup.html#x2113">textedit/textedit.cpp</a>.
-<h3 class=fn><a href="ntqpixmap.html">TQPixmap</a> <a name="grabWidget"></a>TQPixmap::grabWidget ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, int&nbsp;x = 0, int&nbsp;y = 0, int&nbsp;w = -1, int&nbsp;h = -1 )<tt> [static]</tt>
+<h3 class=fn><a href="ntqpixmap.html">TQPixmap</a> <a name="grabWidget"></a>TQPixmap::grabWidget ( <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, int&nbsp;x = 0, int&nbsp;y = 0, int&nbsp;w = -1, int&nbsp;h = -1 )<tt> [static]</tt>
 </h3>
 Creates a pixmap and paints <em>widget</em> in it.
 <p> If the <em>widget</em> has any children, then they are also painted in
@@ -473,7 +473,7 @@ covered with the widget's background.
 <p> If an error occurs when trying to grab the widget, such as the
 size of the widget being too large to fit in memory, an <a href="#isNull">isNull</a>()
 pixmap is returned.
-<p> <p>See also <a href="#grabWindow">grabWindow</a>(), <a href="ntqpainter.html#redirect">TQPainter::redirect</a>(), and <a href="ntqwidget.html#paintEvent">TQWidget::paintEvent</a>().
+<p> <p>See also <a href="#grabWindow">grabWindow</a>(), <a href="ntqpainter.html#redirect">TQPainter::redirect</a>(), and <a href="tqwidget.html#paintEvent">TQWidget::paintEvent</a>().
 
 <h3 class=fn><a href="ntqpixmap.html">TQPixmap</a> <a name="grabWindow"></a>TQPixmap::grabWindow ( WId&nbsp;window, int&nbsp;x = 0, int&nbsp;y = 0, int&nbsp;w = -1, int&nbsp;h = -1 )<tt> [static]</tt>
 </h3>
@@ -488,7 +488,7 @@ everything to the bottom of the window.
 window. If there is another window partially or entirely over the
 one you grab, you get pixels from the overlying window, too.
 <p> Note also that the mouse cursor is generally not grabbed.
-<p> The reason we use a window identifier and not a <a href="ntqwidget.html">TQWidget</a> is to
+<p> The reason we use a window identifier and not a <a href="tqwidget.html">TQWidget</a> is to
 enable grabbing of windows that are not part of the application,
 window system frames, and so on.
 <p> <b>Warning:</b> Grabbing an area outside the screen is not safe in

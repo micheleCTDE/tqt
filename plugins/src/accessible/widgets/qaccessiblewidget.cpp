@@ -26,7 +26,7 @@
 #include <ntqlistview.h>
 #include <ntqiconview.h>
 #include <ntqtextedit.h>
-#include <ntqwidgetstack.h>
+#include <tqwidgetstack.h>
 #include <private/qtitlebar_p.h>
 
 

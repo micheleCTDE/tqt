@@ -34,7 +34,7 @@
 #include "sqlformwizardimpl.h"
 
 #include <ntqlistbox.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqcheckbox.h>
 #include <ntqlineedit.h>
 

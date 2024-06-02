@@ -70,7 +70,7 @@
 // TQt stuff
 #include <ntqapplication.h>
 #include <ntqeventloop.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <tqobjectlist.h>
 #include <ntqcursor.h>
 #include <ntqprinter.h>
@@ -1578,7 +1578,7 @@ void* TQNPlugin::getJavaEnv() const
 #ifdef TQ_WS_X11
 
 #include <ntqapplication.h>
-#include <ntqwidgetintdict.h>
+#include <tqwidgetintdict.h>
 
 // resolve the conflict between X11's FocusIn and TQEvent::FocusIn
 const int XFocusOut = FocusOut;

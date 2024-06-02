@@ -13,7 +13,7 @@
 #include <ntqpixmap.h>
 #include <ntqiconset.h>
 #include <ntqapplication.h>
-#include <ntqwidgetlist.h>
+#include <tqwidgetlist.h>
 #include <ntqlabel.h>
 #include <ntqtextedit.h>
 

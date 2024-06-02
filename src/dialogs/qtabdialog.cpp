@@ -50,7 +50,7 @@
 #include "ntqpixmap.h"
 #include "ntqapplication.h"
 #include "ntqtabwidget.h"
-#include "ntqwidgetstack.h"
+#include "tqwidgetstack.h"
 #include "ntqlayout.h"
 
 /*!

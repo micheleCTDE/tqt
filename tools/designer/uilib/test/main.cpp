@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include <ntqapplication.h>
-#include "../ntqwidgetfactory.h"
+#include "../tqwidgetfactory.h"
 
 int main( int argc, char ** argv )
 {

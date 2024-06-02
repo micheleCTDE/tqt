@@ -14,7 +14,7 @@
 #include <ntqpen.h>
 #include <ntqpoint.h>
 #include <ntqpixmap.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqstring.h>
 #include <ntqpointarray.h>
 

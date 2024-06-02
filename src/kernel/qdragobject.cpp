@@ -49,7 +49,7 @@
 #include "ntqtextcodec.h"
 #include "ntqapplication.h"
 #include "ntqpoint.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqbuffer.h"
 #include "ntqgif.h"
 #include "ntqregexp.h"

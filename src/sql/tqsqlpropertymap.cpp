@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_SQL_FORM
 
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqcleanuphandler.h"
 #include "ntqmetaobject.h"
 #include "ntqmap.h"

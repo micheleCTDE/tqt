@@ -1290,7 +1290,7 @@ SeeAlso: ???
 Feature: WIDGETPLUGIN
 Section: Widgets
 Requires: COMPONENT ICONSET
-Name: QWidgetPlugin
+Name: TQWidgetPlugin
 SeeAlso: ???
 
 

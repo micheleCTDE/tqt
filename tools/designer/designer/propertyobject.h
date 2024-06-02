@@ -2,7 +2,7 @@
 #define PROPERTYOBJECT_H
 
 #include <tqobject.h>
-#include <ntqwidgetlist.h>
+#include <tqwidgetlist.h>
 #include <ntqcursor.h>
 
 class PropertyObject : public TQObject

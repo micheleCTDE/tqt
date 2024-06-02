@@ -32,7 +32,7 @@
 #include <ntqtooltip.h>
 #include <ntqvariant.h>
 #include <ntqwhatsthis.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 
 #include "command.h"
 #include "formwindow.h"

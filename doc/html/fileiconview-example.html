@@ -76,7 +76,7 @@ class TQtFileIconDrag : public <a href="qicondrag.html">TQIconDrag</a>
     <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
 
 public:
-    TQtFileIconDrag( <a href="ntqwidget.html">TQWidget</a> * dragSource, const char* name = 0 );
+    TQtFileIconDrag( <a href="tqwidget.html">TQWidget</a> * dragSource, const char* name = 0 );
 
     const char* format( int i ) const;
     <a href="qbytearray.html">TQByteArray</a> encodedData( const char* mime ) const;
@@ -469,7 +469,7 @@ static void cleanup()
  *
  *****************************************************************************/
 
-<a name="f301"></a>TQtFileIconDrag::TQtFileIconDrag( <a href="ntqwidget.html">TQWidget</a> * dragSource, const char* name )
+<a name="f301"></a>TQtFileIconDrag::TQtFileIconDrag( <a href="tqwidget.html">TQWidget</a> * dragSource, const char* name )
     : <a href="qicondrag.html">TQIconDrag</a>( dragSource, name )
 {
 }
@@ -900,13 +900,13 @@ void <a name="f308"></a>TQtFileIconView::itemDoubleClicked( <a href="qiconviewit
     return drag;
 }
 
-<a name="x835"></a>void TQtFileIconView::<a href="ntqwidget.html#keyPressEvent">keyPressEvent</a>( <a href="qkeyevent.html">TQKeyEvent</a> *e )
+<a name="x835"></a>void TQtFileIconView::<a href="tqwidget.html#keyPressEvent">keyPressEvent</a>( <a href="qkeyevent.html">TQKeyEvent</a> *e )
 {
 <a name="x853"></a>    if ( e-&gt;<a href="qkeyevent.html#key">key</a>() == Key_N &amp;&amp;
 <a name="x854"></a>         ( e-&gt;<a href="qkeyevent.html#state">state</a>() &amp; ControlButton ) )
         newDirectory();
     else
-        TQIconView::<a href="ntqwidget.html#keyPressEvent">keyPressEvent</a>( e );
+        TQIconView::<a href="tqwidget.html#keyPressEvent">keyPressEvent</a>( e );
 }
 
 void <a name="f309"></a>TQtFileIconView::slotDropped( <a href="qdropevent.html">TQDropEvent</a> *e, const <a href="ntqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt; &amp; )
@@ -1015,7 +1015,7 @@ void <a name="f320"></a>TQtFileIconView::slotRightPressed( <a href="qiconviewite
         menu.<a href="ntqmenudata.html#insertItem">insertItem</a>( "Sort &amp;ascending", this, TQ_SLOT( sortAscending() ) );
         menu.<a href="ntqmenudata.html#insertItem">insertItem</a>( "Sort &amp;descending", this, TQ_SLOT( sortDescending() ) );
 
-<a name="x875"></a>        menu.<a href="ntqwidget.html#setMouseTracking">setMouseTracking</a>( TRUE );
+<a name="x875"></a>        menu.<a href="tqwidget.html#setMouseTracking">setMouseTracking</a>( TRUE );
 <a name="x866"></a>        menu.<a href="ntqpopupmenu.html#exec">exec</a>( TQCursor::<a href="ntqcursor.html#pos">pos</a>() );
     } else { // on item
         <a href="ntqpopupmenu.html">TQPopupMenu</a> menu( this );
@@ -1023,7 +1023,7 @@ void <a name="f320"></a>TQtFileIconView::slotRightPressed( <a href="qiconviewite
         int RENAME_ITEM = menu.<a href="ntqmenudata.html#insertItem">insertItem</a>( "Rename Item" );
         int REMOVE_ITEM = menu.<a href="ntqmenudata.html#insertItem">insertItem</a>( "Remove Item" );
 
-        menu.<a href="ntqwidget.html#setMouseTracking">setMouseTracking</a>( TRUE );
+        menu.<a href="tqwidget.html#setMouseTracking">setMouseTracking</a>( TRUE );
         int id = menu.<a href="ntqpopupmenu.html#exec">exec</a>( TQCursor::<a href="ntqcursor.html#pos">pos</a>() );
 
         if ( id == -1 )
@@ -1191,9 +1191,9 @@ static const char* newfolder_xpm[] = {
     setup();
 }
 
-void FileMainWindow::<a href="ntqwidget.html#show">show</a>()
+void FileMainWindow::<a href="tqwidget.html#show">show</a>()
 {
-    TQMainWindow::<a href="ntqwidget.html#show">show</a>();
+    TQMainWindow::<a href="tqwidget.html#show">show</a>();
 }
 
 void <a name="f325"></a>FileMainWindow::setup()
@@ -1266,7 +1266,7 @@ void <a name="f325"></a>FileMainWindow::setup()
 
 void <a name="f326"></a>FileMainWindow::setPathCombo()
 {
-    <a href="ntqstring.html">TQString</a> dir = <a href="ntqwidget.html#caption">caption</a>();
+    <a href="ntqstring.html">TQString</a> dir = <a href="tqwidget.html#caption">caption</a>();
     int i = 0;
     bool found = FALSE;
 <a name="x878"></a>    for ( i = 0; i &lt; pathCombo-&gt;<a href="ntqcombobox.html#count">count</a>(); ++i ) {
@@ -1287,7 +1287,7 @@ void <a name="f326"></a>FileMainWindow::setPathCombo()
 
 void <a name="f327"></a>FileMainWindow::directoryChanged( const <a href="ntqstring.html">TQString</a> &amp;dir )
 {
-    <a href="ntqwidget.html#setCaption">setCaption</a>( dir );
+    <a href="tqwidget.html#setCaption">setCaption</a>( dir );
     setPathCombo();
 }
 
@@ -1332,22 +1332,22 @@ void <a name="f333"></a>FileMainWindow::changePath( const <a href="ntqstring.htm
 
 void <a name="f334"></a>FileMainWindow::enableUp()
 {
-<a name="x897"></a>    upButton-&gt;<a href="ntqwidget.html#setEnabled">setEnabled</a>( TRUE );
+<a name="x897"></a>    upButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
 }
 
 void <a name="f335"></a>FileMainWindow::disableUp()
 {
-    upButton-&gt;<a href="ntqwidget.html#setEnabled">setEnabled</a>( FALSE );
+    upButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
 }
 
 void <a name="f336"></a>FileMainWindow::enableMkdir()
 {
-    mkdirButton-&gt;<a href="ntqwidget.html#setEnabled">setEnabled</a>( TRUE );
+    mkdirButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
 }
 
 void <a name="f337"></a>FileMainWindow::disableMkdir()
 {
-    mkdirButton-&gt;<a href="ntqwidget.html#setEnabled">setEnabled</a>( FALSE );
+    mkdirButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
 }
 </pre>
 
@@ -1374,10 +1374,10 @@ int main( int argc, char **argv )
     <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
 
     FileMainWindow mw;
-    mw.<a href="ntqwidget.html#resize">resize</a>( 680, 480 );
+    mw.<a href="tqwidget.html#resize">resize</a>( 680, 480 );
     a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;mw );
     mw.fileView()-&gt;setDirectory( "/" );
-<a name="x900"></a>    mw.<a href="ntqwidget.html#show">show</a>();
+<a name="x900"></a>    mw.<a href="tqwidget.html#show">show</a>();
     return a.<a href="ntqapplication.html#exec">exec</a>();
 }
 </pre>

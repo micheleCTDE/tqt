@@ -42,7 +42,7 @@
 #define TQDOCKAREA_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqptrlist.h"
 #include "ntqdockwindow.h"
 #include "ntqlayout.h"

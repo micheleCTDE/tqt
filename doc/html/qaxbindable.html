@@ -58,7 +58,7 @@ TQWidget and an ActiveX client.
 <p>
 
 The TQAxBindable class provides an interface between a
-<a href="ntqwidget.html">TQWidget</a> and an ActiveX client.
+<a href="tqwidget.html">TQWidget</a> and an ActiveX client.
 
 <p> 
 
@@ -68,12 +68,12 @@ your control class from both TQWidget (directly or indirectly) and
 this class to get access to this class's functions. The <a href="moc.html">meta object compiler</a> requires you to inherit from
 TQWidget <em>first</em>.
 <p> <pre>
-    class MyActiveX : public <a href="ntqwidget.html">TQWidget</a>, public TQAxBindable
+    class MyActiveX : public <a href="tqwidget.html">TQWidget</a>, public TQAxBindable
     {
         <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
         TQ_PROPERTY( int value READ value WRITE setValue )
     public:
-        MyActiveX( <a href="ntqwidget.html">TQWidget</a> *parent = 0, const char *name = 0 );
+        MyActiveX( <a href="tqwidget.html">TQWidget</a> *parent = 0, const char *name = 0 );
         ...
 
         int value() const;

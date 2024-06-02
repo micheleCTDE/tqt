@@ -34,7 +34,7 @@
 #ifndef SIZEHANDLE_H
 #define SIZEHANDLE_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqintdict.h>
 #include <ntqptrdict.h>
 

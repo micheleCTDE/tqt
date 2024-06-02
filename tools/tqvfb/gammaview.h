@@ -34,7 +34,7 @@
 #ifndef GAMMAVIEW_H
 #define GAMMAVIEW_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 
 class GammaView: public TQWidget
 {

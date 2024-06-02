@@ -41,7 +41,7 @@
 #include <ntqptrlist.h>
 #include <ntqsizepolicy.h>
 #include <ntqsize.h>
-#include <ntqwidgetlist.h>
+#include <tqwidgetlist.h>
 #include <ntqcursor.h>
 
 #include "pixmapchooser.h"

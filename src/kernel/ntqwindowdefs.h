@@ -84,7 +84,7 @@ class TQTime;
 class TQClipboard;
 
 
-// Widget list (defined in ntqwidgetlist.h)
+// Widget list (defined in tqwidgetlist.h)
 
 class TQWidgetList;
 class TQWidgetListIt;

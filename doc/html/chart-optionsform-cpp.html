@@ -50,12 +50,12 @@ body { background: #ffffff; color: black; }
 #include "images/options_verticalbarchart.xpm"
 
 
-<a name="f176"></a>OptionsForm::OptionsForm( <a href="ntqwidget.html">TQWidget</a>* parent, const char* name,
+<a name="f176"></a>OptionsForm::OptionsForm( <a href="tqwidget.html">TQWidget</a>* parent, const char* name,
                           bool modal, WFlags f )
     : <a href="ntqdialog.html">TQDialog</a>( parent, name, modal, f )
 {
-    <a href="ntqwidget.html#setCaption">setCaption</a>( "Chart -- Options" );
-    <a href="ntqwidget.html#resize">resize</a>( 320, 290 );
+    <a href="tqwidget.html#setCaption">setCaption</a>( "Chart -- Options" );
+    <a href="tqwidget.html#resize">resize</a>( 320, 290 );
 
     optionsFormLayout = new <a href="qvboxlayout.html">TQVBoxLayout</a>( this, 11, 6 );
 
@@ -93,10 +93,10 @@ body { background: #ffffff; color: black; }
 
     addValuesButtonGroup = new <a href="ntqbuttongroup.html">TQButtonGroup</a>( "Show Values", addValuesFrame );
     addValuesButtonGroup-&gt;<a href="ntqgroupbox.html#setColumnLayout">setColumnLayout</a>(0, TQt::Vertical );
-    addValuesButtonGroup-&gt;<a href="ntqwidget.html#layout">layout</a>()-&gt;setSpacing( 6 );
-    addValuesButtonGroup-&gt;<a href="ntqwidget.html#layout">layout</a>()-&gt;setMargin( 11 );
+    addValuesButtonGroup-&gt;<a href="tqwidget.html#layout">layout</a>()-&gt;setSpacing( 6 );
+    addValuesButtonGroup-&gt;<a href="tqwidget.html#layout">layout</a>()-&gt;setMargin( 11 );
     addValuesButtonGroupLayout = new <a href="qvboxlayout.html">TQVBoxLayout</a>(
-                                        addValuesButtonGroup-&gt;<a href="ntqwidget.html#layout">layout</a>() );
+                                        addValuesButtonGroup-&gt;<a href="tqwidget.html#layout">layout</a>() );
     addValuesButtonGroupLayout-&gt;<a href="qlayoutitem.html#setAlignment">setAlignment</a>( TQt::AlignTop );
 
     noRadioButton = new <a href="ntqradiobutton.html">TQRadioButton</a>( "&amp;No", addValuesButtonGroup );
@@ -152,11 +152,11 @@ void <a name="f177"></a>OptionsForm::chooseFont()
     bool ok;
     <a href="ntqfont.html">TQFont</a> font = TQFontDialog::<a href="ntqfontdialog.html#getFont">getFont</a>( &amp;ok, m_font, this );
     if ( ok )
-        <a href="ntqwidget.html#setFont">setFont</a>( font );
+        <a href="tqwidget.html#setFont">setFont</a>( font );
 }
 
 
-void OptionsForm::<a href="ntqwidget.html#setFont">setFont</a>( <a href="ntqfont.html">TQFont</a> font )
+void OptionsForm::<a href="tqwidget.html#setFont">setFont</a>( <a href="ntqfont.html">TQFont</a> font )
 {
     <a href="ntqstring.html">TQString</a> label = font.<a href="ntqfont.html#family">family</a>() + " " +
                     TQString::<a href="ntqstring.html#number">number</a>( font.<a href="ntqfont.html#pointSize">pointSize</a>() ) + "pt";

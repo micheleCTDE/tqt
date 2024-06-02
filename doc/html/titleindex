@@ -959,16 +959,16 @@ QWhatsThis Class | ntqwhatsthis.html
 QWhatsThis Member List | qwhatsthis-members.html
 QWheelEvent Class | qwheelevent.html
 QWheelEvent Member List | qwheelevent-members.html
-TQWidget Class | ntqwidget.html
-TQWidget Member List | qwidget-members.html
-QWidgetFactory Class | ntqwidgetfactory.html
-QWidgetFactory Member List | qwidgetfactory-members.html
-QWidgetItem Class | qwidgetitem.html
-QWidgetItem Member List | qwidgetitem-members.html
-QWidgetPlugin Class | ntqwidgetplugin.html
-QWidgetPlugin Member List | qwidgetplugin-members.html
-QWidgetStack Class | ntqwidgetstack.html
-QWidgetStack Member List | qwidgetstack-members.html
+TQWidget Class | tqwidget.html
+TQWidget Member List | tqwidget-members.html
+TQWidgetFactory Class | tqwidgetfactory.html
+TQWidgetFactory Member List | tqwidgetfactory-members.html
+TQWidgetItem Class | tqwidgetitem.html
+TQWidgetItem Member List | tqwidgetitem-members.html
+TQWidgetPlugin Class | tqwidgetplugin.html
+TQWidgetPlugin Member List | tqwidgetplugin-members.html
+TQWidgetStack Class | tqwidgetstack.html
+TQWidgetStack Member List | tqwidgetstack-members.html
 QWindowsMime Class | qwindowsmime.html
 QWindowsMime Member List | qwindowsmime-members.html
 QWindowsStyle Class | ntqwindowsstyle.html
@@ -1413,10 +1413,10 @@ ntqvbuttongroup.h Include File | qvbuttongroup-h.html
 ntqvgroupbox.h Include File | qvgroupbox-h.html
 ntqwaitcondition.h Include File | qwaitcondition-h.html
 ntqwhatsthis.h Include File | qwhatsthis-h.html
-ntqwidget.h Include File | qwidget-h.html
-ntqwidgetfactory.h Include File | qwidgetfactory-h.html
-ntqwidgetplugin.h Include File | qwidgetplugin-h.html
-ntqwidgetstack.h Include File | qwidgetstack-h.html
+tqwidget.h Include File | tqwidget-h.html
+tqwidgetfactory.h Include File | tqwidgetfactory-h.html
+tqwidgetplugin.h Include File | tqwidgetplugin-h.html
+tqwidgetstack.h Include File | tqwidgetstack-h.html
 ntqwindowdefs.h Include File | qwindowdefs-h.html
 ntqwindowsstyle.h Include File | qwindowsstyle-h.html
 qwindowsystem_qws.h Include File | qwindowsystem_qws-h.html

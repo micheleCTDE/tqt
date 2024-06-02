@@ -10,7 +10,7 @@
 #ifndef AB_CENTRALWIDGET_H
 #define AB_CENTRALWIDGET_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqstring.h>
 
 class TQTabWidget;

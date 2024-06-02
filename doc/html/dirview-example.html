@@ -116,7 +116,7 @@ class DirectoryView : public <a href="ntqlistview.html">TQListView</a>
     <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
 
 public:
-    DirectoryView( <a href="ntqwidget.html">TQWidget</a> *parent = 0, const char *name = 0, bool sdo = FALSE );
+    DirectoryView( <a href="tqwidget.html">TQWidget</a> *parent = 0, const char *name = 0, bool sdo = FALSE );
     bool showDirsOnly() { return dirsOnly; }
 
 public slots:
@@ -432,7 +432,7 @@ TQString <a name="f477"></a>Directory::fullName()
  *
  *****************************************************************************/
 
-<a name="f478"></a>DirectoryView::DirectoryView( <a href="ntqwidget.html">TQWidget</a> *parent, const char *name, bool sdo )
+<a name="f478"></a>DirectoryView::DirectoryView( <a href="tqwidget.html">TQWidget</a> *parent, const char *name, bool sdo )
     : <a href="ntqlistview.html">TQListView</a>( parent, name ), dirsOnly( sdo ), oldCurrent( 0 ),
       dropItem( 0 ), mousePressed( FALSE )
 {
@@ -449,7 +449,7 @@ TQString <a name="f477"></a>Directory::fullName()
     <a href="tqobject.html#connect">connect</a>( this, TQ_SIGNAL( <a href="ntqlistview.html#returnPressed">returnPressed</a>( <a href="qlistviewitem.html">TQListViewItem</a> * ) ),
              this, TQ_SLOT( slotFolderSelected( <a href="qlistviewitem.html">TQListViewItem</a> * ) ) );
 
-    <a href="ntqwidget.html#setAcceptDrops">setAcceptDrops</a>( TRUE );
+    <a href="tqwidget.html#setAcceptDrops">setAcceptDrops</a>( TRUE );
     <a href="ntqscrollview.html#viewport">viewport</a>()-&gt;setAcceptDrops( TRUE );
 
 <a name="x1706"></a>    <a href="tqobject.html#connect">connect</a>( autoopen_timer, TQ_SIGNAL( <a href="ntqtimer.html#timeout">timeout</a>() ),
@@ -729,11 +729,11 @@ int main( int argc, char ** argv )
 <a name="x1718"></a>            root-&gt;<a href="qlistviewitem.html#setOpen">setOpen</a>( TRUE ); // be interesting
     }
 
-<a name="x1719"></a>    mw.<a href="ntqwidget.html#resize">resize</a>( 400, 400 );
-    mw.<a href="ntqwidget.html#setCaption">setCaption</a>( "TQt Example - Directory Browser" );
+<a name="x1719"></a>    mw.<a href="tqwidget.html#resize">resize</a>( 400, 400 );
+    mw.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Directory Browser" );
 <a name="x1715"></a>    mw.<a href="ntqlistview.html#setAllColumnsShowFocus">setAllColumnsShowFocus</a>( TRUE );
     a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;mw );
-<a name="x1717"></a>    mw.<a href="ntqwidget.html#show">show</a>();
+<a name="x1717"></a>    mw.<a href="tqwidget.html#show">show</a>();
 
     return a.<a href="ntqapplication.html#exec">exec</a>();
 }

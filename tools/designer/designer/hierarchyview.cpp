@@ -55,7 +55,7 @@
 #include <ntqpopupmenu.h>
 #include <ntqtabwidget.h>
 #include <ntqwizard.h>
-#include <ntqwidgetstack.h>
+#include <tqwidgetstack.h>
 #include <ntqtabbar.h>
 #include <ntqfeatures.h>
 #include <ntqapplication.h>

@@ -42,7 +42,7 @@
 #define TQHEADER_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqstring.h"
 #include "ntqiconset.h" // conversion TQPixmap->TQIconset
 #endif // QT_H

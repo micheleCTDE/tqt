@@ -13,7 +13,7 @@
 #include "ntqpopupmenu.h"
 #include "ntqguardedptr.h"
 #include "ntqcolor.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqfontmetrics.h"
 #include "ntqcursor.h"
 #include "tqobjectlist.h"

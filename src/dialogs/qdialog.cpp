@@ -46,7 +46,7 @@
 #include "ntqfocusdata.h"
 #include "ntqapplication.h"
 #include "tqobjectlist.h"
-#include "ntqwidgetlist.h"
+#include "tqwidgetlist.h"
 #include "ntqlayout.h"
 #include "ntqsizegrip.h"
 #include "ntqwhatsthis.h"

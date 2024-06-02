@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqobject.h"
 #include "ntqsizepolicy.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #endif // QT_H
 
 #include <limits.h>

@@ -11,7 +11,7 @@
 #include <ntqpixmap.h>
 #include <ntqpoint.h>
 #include <ntqpointarray.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 
 
 #ifndef _MY_CANVAS_

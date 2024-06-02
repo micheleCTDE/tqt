@@ -179,7 +179,7 @@ set the texts shown.
 <p> <p>See also <a href="ntqdialog.html">TQDialog</a>, <a href="ntqprogressbar.html">TQProgressBar</a>, <a href="guibooks.html#fowler">GUI Design Handbook: Progress Indicator</a>, and <a href="dialogs.html">Dialog Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQProgressDialog"></a>TQProgressDialog::TQProgressDialog ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;creator = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = FALSE, WFlags&nbsp;f = 0 )
+<h3 class=fn><a name="TQProgressDialog"></a>TQProgressDialog::TQProgressDialog ( <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;creator = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = FALSE, WFlags&nbsp;f = 0 )
 </h3>
 Constructs a progress dialog.
 <p> Default settings:
@@ -196,7 +196,7 @@ of the dialog to occur. If <em>modal</em> is TRUE, the dialog ensures that
 events are processed when needed.
 <p> <p>See also <a href="#labelText-prop">labelText</a>, <a href="#setLabel">setLabel</a>(), <a href="#setCancelButtonText">setCancelButtonText</a>(), <a href="#setCancelButton">setCancelButton</a>(), and <a href="#totalSteps-prop">totalSteps</a>.
 
-<h3 class=fn><a name="TQProgressDialog-2"></a>TQProgressDialog::TQProgressDialog ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;labelText, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;cancelButtonText, int&nbsp;totalSteps, <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;creator = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = FALSE, WFlags&nbsp;f = 0 )
+<h3 class=fn><a name="TQProgressDialog-2"></a>TQProgressDialog::TQProgressDialog ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;labelText, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;cancelButtonText, int&nbsp;totalSteps, <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;creator = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = FALSE, WFlags&nbsp;f = 0 )
 </h3>
 Constructs a progress dialog.
 <p> The <em>labelText</em> is text used to remind the user what is progressing.
@@ -376,7 +376,7 @@ in-between.
 (see <a href="#TQProgressDialog">TQProgressDialog::TQProgressDialog</a>()),
 this function calls <a href="ntqapplication.html#processEvents">TQApplication::processEvents</a>(), so take care that
 this does not cause undesirable re-entrancy in your code. For example,
-don't use a TQProgressDialog inside a <a href="ntqwidget.html#paintEvent">paintEvent</a>()!
+don't use a TQProgressDialog inside a <a href="tqwidget.html#paintEvent">paintEvent</a>()!
 <p> <p>See also <a href="#totalSteps-prop">totalSteps</a>.
 
 <p>Set this property's value with <a href="#setProgress">setProgress</a>() and get this property's value with <a href="#progress">progress</a>().

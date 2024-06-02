@@ -53,7 +53,7 @@
 #include "ntqpopupmenu.h"
 #include "ntqcombobox.h"
 #include "ntqtimer.h"
-#include "ntqwidgetlist.h"
+#include "tqwidgetlist.h"
 #include "ntqstyle.h"
 
 static const char * const arrow_v_xpm[] = {

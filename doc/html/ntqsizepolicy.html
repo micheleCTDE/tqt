@@ -71,7 +71,7 @@ and vertical resizing policy.
 
 <p> The size policy of a widget is an expression of its willingness to
 be resized in various ways.
-<p> Widgets that reimplement <a href="ntqwidget.html#sizePolicy">TQWidget::sizePolicy</a>() return a TQSizePolicy
+<p> Widgets that reimplement <a href="tqwidget.html#sizePolicy">TQWidget::sizePolicy</a>() return a TQSizePolicy
 that describes the horizontal and vertical resizing policy they
 prefer when being laid out. Only <a href="#interesting">one of the
     constructors</a> is of interest in most applications.
@@ -105,7 +105,7 @@ taller than the sizeHint().
 <p> The per-dimension sizing types used when constructing a
 TQSizePolicy are:
 <ul>
-<li><tt>TQSizePolicy::Fixed</tt> - The <a href="ntqwidget.html#sizeHint">TQWidget::sizeHint</a>() is the only acceptable
+<li><tt>TQSizePolicy::Fixed</tt> - The <a href="tqwidget.html#sizeHint">TQWidget::sizeHint</a>() is the only acceptable
 alternative, so the widget can never grow or shrink (e.g. the
 vertical direction of a push button).
 <li><tt>TQSizePolicy::Minimum</tt> - The sizeHint() is minimal, and sufficient. The
@@ -119,7 +119,7 @@ It cannot be larger than the size provided by sizeHint().
 <li><tt>TQSizePolicy::Preferred</tt> - The sizeHint() is best, but the widget can be
 shrunk and still be useful. The widget can be expanded, but there
 is no advantage to it being larger than sizeHint() (the default
-<a href="ntqwidget.html">TQWidget</a> policy).
+<a href="tqwidget.html">TQWidget</a> policy).
 <li><tt>TQSizePolicy::Expanding</tt> - The sizeHint() is a sensible size, but the
 widget can be shrunk and still be useful. The widget can make use
 of extra space, so it should get as much space as possible (e.g.
@@ -141,7 +141,7 @@ much space as possible.
 
 <p> <a name="interesting"></a>
 This is the constructor normally used to return a value in the
-overridden <a href="ntqwidget.html#sizePolicy">TQWidget::sizePolicy</a>() function of a <a href="ntqwidget.html">TQWidget</a>
+overridden <a href="tqwidget.html#sizePolicy">TQWidget::sizePolicy</a>() function of a <a href="tqwidget.html">TQWidget</a>
 subclass.
 <p> It constructs a TQSizePolicy with independent horizontal and
 vertical sizing types, <em>hor</em> and <em>ver</em> respectively. These <a href="#SizeType-enum">sizing types</a> affect how the widget

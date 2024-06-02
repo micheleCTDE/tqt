@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "private/qinternal_p.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqpixmap.h"
 #include "ntqpainter.h"
 #include "ntqcleanuphandler.h"

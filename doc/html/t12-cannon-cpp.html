@@ -48,8 +48,8 @@ body { background: #ffffff; color: black; }
 #include &lt;stdlib.h&gt;
 
 
-<a name="f74"></a>CannonField::CannonField( <a href="ntqwidget.html">TQWidget</a> *parent, const char *name )
-        : <a href="ntqwidget.html">TQWidget</a>( parent, name )
+<a name="f74"></a>CannonField::CannonField( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
+        : <a href="tqwidget.html">TQWidget</a>( parent, name )
 {
     ang = 45;
     f = 0;
@@ -60,7 +60,7 @@ body { background: #ffffff; color: black; }
     shoot_ang = 0;
     shoot_f = 0;
     target = TQPoint( 0, 0 );
-    <a href="ntqwidget.html#setPalette">setPalette</a>( TQPalette( TQColor( 250, 250, 200) ) );
+    <a href="tqwidget.html#setPalette">setPalette</a>( TQPalette( TQColor( 250, 250, 200) ) );
     newTarget();
 }
 
@@ -74,7 +74,7 @@ void <a name="f75"></a>CannonField::setAngle( int degrees )
     if ( ang == degrees )
         return;
     ang = degrees;
-    <a href="ntqwidget.html#repaint">repaint</a>( cannonRect(), FALSE );
+    <a href="tqwidget.html#repaint">repaint</a>( cannonRect(), FALSE );
     emit angleChanged( ang );
 }
 
@@ -112,7 +112,7 @@ void  <a name="f78"></a>CannonField::newTarget()
     <a href="ntqregion.html">TQRegion</a> r( targetRect() );
     target = TQPoint( 200 + rand() % 190,
                      10  + rand() % 255 );
-    <a href="ntqwidget.html#repaint">repaint</a>( r.<a href="ntqrect.html#unite">unite</a>( targetRect() ) );
+    <a href="tqwidget.html#repaint">repaint</a>( r.<a href="ntqrect.html#unite">unite</a>( targetRect() ) );
 }
 
 
@@ -133,11 +133,11 @@ void <a name="f79"></a>CannonField::moveShot()
         r = r.<a href="ntqrect.html#unite">unite</a>( TQRegion( shotR ) );
     }
 
-    <a href="ntqwidget.html#repaint">repaint</a>( r );
+    <a href="tqwidget.html#repaint">repaint</a>( r );
 }
 
 
-void CannonField::<a href="ntqwidget.html#paintEvent">paintEvent</a>( <a href="qpaintevent.html">TQPaintEvent</a> *e )
+void CannonField::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="qpaintevent.html">TQPaintEvent</a> *e )
 {
     <a href="ntqrect.html">TQRect</a> updateR = e-&gt;<a href="qpaintevent.html#rect">rect</a>();
     <a href="ntqpainter.html">TQPainter</a> p( this );
@@ -193,7 +193,7 @@ void <a name="f82"></a>CannonField::paintCannon( <a href="ntqpainter.html">TQPai
 TQRect <a name="f83"></a>CannonField::cannonRect() const
 {
     <a href="ntqrect.html">TQRect</a> r( 0, 0, 50, 50 );
-    r.<a href="ntqrect.html#moveBottomLeft">moveBottomLeft</a>( <a href="ntqwidget.html#rect">rect</a>().bottomLeft() );
+    r.<a href="ntqrect.html#moveBottomLeft">moveBottomLeft</a>( <a href="tqwidget.html#rect">rect</a>().bottomLeft() );
     return r;
 }
 
@@ -227,7 +227,7 @@ TQRect <a name="f85"></a>CannonField::targetRect() const
 }
 
 
-TQSizePolicy CannonField::<a href="ntqwidget.html#sizePolicy">sizePolicy</a>() const
+TQSizePolicy CannonField::<a href="tqwidget.html#sizePolicy">sizePolicy</a>() const
 {
     return TQSizePolicy( TQSizePolicy::Expanding, TQSizePolicy::Expanding );
 }

@@ -44,7 +44,7 @@
 
 #include "ntqsignal.h"
 #include "ntqapplication.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqptrlist.h"
 #include "ntqwhatsthis.h"
 #include "ntqguardedptr.h"

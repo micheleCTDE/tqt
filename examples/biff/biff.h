@@ -10,7 +10,7 @@
 #ifndef BIFF_H
 #define BIFF_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqdatetime.h>
 #include <ntqpixmap.h>
 

@@ -57,7 +57,7 @@ class DDListBox : public <a href="ntqlistbox.html">TQListBox</a>
 {
     TQ_OBJECT
 public:
-    DDListBox( <a href="ntqwidget.html">TQWidget</a> * parent = 0, const char * name = 0, WFlags f = 0 );
+    DDListBox( <a href="tqwidget.html">TQWidget</a> * parent = 0, const char * name = 0, WFlags f = 0 );
     // Low-level drag and drop
     void dragEnterEvent( <a href="qdragenterevent.html">TQDragEnterEvent</a> *evt );
     void dropEvent( <a href="qdropevent.html">TQDropEvent</a> *evt );
@@ -85,7 +85,7 @@ class DDIconView : public <a href="ntqiconview.html">TQIconView</a>
 {
     TQ_OBJECT
 public:
-    DDIconView( <a href="ntqwidget.html">TQWidget</a> * parent = 0, const char * name = 0, WFlags f = 0 ) :
+    DDIconView( <a href="tqwidget.html">TQWidget</a> * parent = 0, const char * name = 0, WFlags f = 0 ) :
         <a href="ntqiconview.html">TQIconView</a>( parent, name, f ) {}
     // High-level drag and drop
     <a href="ntqdragobject.html">TQDragObject</a> *dragObject();

@@ -47,13 +47,13 @@
 #include "ntqpainter.h"
 #include "ntqdrawutil.h" // for now
 #include "ntqpixmap.h" // for now
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqlabel.h"
 #include "ntqimage.h"
 #include "ntqpushbutton.h"
 #include "ntqcombobox.h"
 #include "ntqlistbox.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqrangecontrol.h"
 #include "ntqscrollbar.h"
 #include "ntqslider.h"

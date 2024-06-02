@@ -1343,7 +1343,7 @@ see a list of the files and folders.
 default, this is the entire widget. Setting this property does &lt;em&gt;not&lt;/em&gt; cause a widget update.
 &lt;p&gt; If this property is set to a null rectangle (for example
 &lt;tt&gt;QRect(0, 0, 0, 0)&lt;/tt&gt;), then the frame rectangle is equivalent to
-the &lt;a href="ntqwidget.html#rect"&gt;widget rectangle&lt;/a&gt;.
+the &lt;a href="tqwidget.html#rect"&gt;widget rectangle&lt;/a&gt;.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqframe.html#contentsRect-prop"&gt;contentsRect&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="ntqframe.html#setFrameRect"&gt;setFrameRect&lt;/a&gt;() and get this property's value with &lt;a href="ntqframe.html#frameRect"&gt;frameRect&lt;/a&gt;().
@@ -1400,7 +1400,7 @@ given by &lt;a href="ntqframe.html#frameWidth"&gt;frameWidth&lt;/a&gt;(), not &l
 &lt;p&gt;The margin is the distance between the innermost pixel of the
 frame and the outermost pixel of &lt;a href="ntqframe.html#contentsRect"&gt;contentsRect&lt;/a&gt;(). It is included in
 &lt;a href="ntqframe.html#frameWidth"&gt;frameWidth&lt;/a&gt;().
-&lt;p&gt; The margin is filled according to &lt;a href="ntqwidget.html#backgroundMode"&gt;backgroundMode&lt;/a&gt;().
+&lt;p&gt; The margin is filled according to &lt;a href="tqwidget.html#backgroundMode"&gt;backgroundMode&lt;/a&gt;().
 &lt;p&gt; The default value is 0.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqframe.html#margin-prop"&gt;margin&lt;/a&gt;, &lt;a href="ntqframe.html#lineWidth-prop"&gt;lineWidth&lt;/a&gt;, and &lt;a href="ntqframe.html#frameWidth-prop"&gt;frameWidth&lt;/a&gt;.
 
@@ -1920,8 +1920,8 @@ to to the bottom edge if alignment() is &lt;a href="ntqt.html#AlignmentFlags-enu
 computes the effective indent as follows: If &lt;a href="ntqframe.html#frameWidth"&gt;frameWidth&lt;/a&gt;() is 0,
 the effective indent becomes 0. If frameWidth() is greater than 0,
 the effective indent becomes half the width of the "x" character
-of the widget's current &lt;a href="ntqwidget.html#font"&gt;font&lt;/a&gt;().
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlabel.html#alignment-prop"&gt;alignment&lt;/a&gt;, &lt;a href="ntqframe.html#frameWidth-prop"&gt;frameWidth&lt;/a&gt;, and &lt;a href="ntqwidget.html#font-prop"&gt;font&lt;/a&gt;.
+of the widget's current &lt;a href="tqwidget.html#font"&gt;font&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlabel.html#alignment-prop"&gt;alignment&lt;/a&gt;, &lt;a href="ntqframe.html#frameWidth-prop"&gt;frameWidth&lt;/a&gt;, and &lt;a href="tqwidget.html#font-prop"&gt;font&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="ntqlabel.html#setIndent"&gt;setIndent&lt;/a&gt;() and get this property's value with &lt;a href="ntqlabel.html#indent"&gt;indent&lt;/a&gt;().
 </doc>
@@ -2131,7 +2131,7 @@ arguments.
 &lt;tr bgcolor="#f0f0f0"&gt; &lt;td valign="top"&gt;&lt;tt&gt;N&lt;/tt&gt; &lt;td valign="top"&gt;ASCII alphanumeric character required. A-Z, a-z, 0-9.
 &lt;tr bgcolor="#d0d0d0"&gt; &lt;td valign="top"&gt;&lt;tt&gt;n&lt;/tt&gt; &lt;td valign="top"&gt;ASCII alphanumeric character permitted but not required.
 &lt;tr bgcolor="#f0f0f0"&gt; &lt;td valign="top"&gt;&lt;tt&gt;X&lt;/tt&gt; &lt;td valign="top"&gt;Any character required.
-&lt;tr bgcolor="#d0d0d0"&gt; &lt;td valign="top"&gt;&lt;a href="ntqwidget.html#x-prop"&gt;x&lt;/a&gt; &lt;td valign="top"&gt;Any character permitted but not required.
+&lt;tr bgcolor="#d0d0d0"&gt; &lt;td valign="top"&gt;&lt;a href="tqwidget.html#x-prop"&gt;x&lt;/a&gt; &lt;td valign="top"&gt;Any character permitted but not required.
 &lt;tr bgcolor="#f0f0f0"&gt; &lt;td valign="top"&gt;&lt;tt&gt;9&lt;/tt&gt; &lt;td valign="top"&gt;ASCII digit required. 0-9.
 &lt;tr bgcolor="#d0d0d0"&gt; &lt;td valign="top"&gt;&lt;tt&gt;0&lt;/tt&gt; &lt;td valign="top"&gt;ASCII digit permitted but not required.
 &lt;tr bgcolor="#f0f0f0"&gt; &lt;td valign="top"&gt;&lt;tt&gt;D&lt;/tt&gt; &lt;td valign="top"&gt;ASCII digit required. 1-9.
@@ -2206,7 +2206,7 @@ FALSE.
 clipboard or drag-and-drop the text (if &lt;a href="ntqlineedit.html#echoMode"&gt;echoMode&lt;/a&gt;() is &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;Normal&lt;/a&gt;),
 but cannot edit it.
 &lt;p&gt; QLineEdit does not show a cursor in read-only mode.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setReadOnly"&gt;setReadOnly&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#isReadOnly"&gt;isReadOnly&lt;/a&gt;().
 </doc>
@@ -2660,7 +2660,7 @@ icons:
 &lt;li&gt; QMessageBox::Critical
 &lt;/ul&gt;
 &lt;p&gt; The actual pixmap used for displaying the icon depends on the
-current &lt;a href="ntqwidget.html#style"&gt;GUI style&lt;/a&gt;. You can also set
+current &lt;a href="tqwidget.html#style"&gt;GUI style&lt;/a&gt;. You can also set
 a custom pixmap icon using the &lt;a href="ntqmessagebox.html#iconPixmap-prop"&gt;QMessageBox::iconPixmap&lt;/a&gt;
 property. The default icon is QMessageBox::NoIcon.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqmessagebox.html#iconPixmap-prop"&gt;iconPixmap&lt;/a&gt;.
@@ -2898,7 +2898,7 @@ in-between.
 (see &lt;a href="ntqprogressdialog.html#QProgressDialog"&gt;QProgressDialog::QProgressDialog&lt;/a&gt;()),
 this function calls &lt;a href="ntqapplication.html#processEvents"&gt;QApplication::processEvents&lt;/a&gt;(), so take care that
 this does not cause undesirable re-entrancy in your code. For example,
-don't use a QProgressDialog inside a &lt;a href="ntqwidget.html#paintEvent"&gt;paintEvent&lt;/a&gt;()!
+don't use a QProgressDialog inside a &lt;a href="tqwidget.html#paintEvent"&gt;paintEvent&lt;/a&gt;()!
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqprogressdialog.html#totalSteps-prop"&gt;totalSteps&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="ntqprogressdialog.html#setProgress"&gt;setProgress&lt;/a&gt;() and get this property's value with &lt;a href="ntqprogressdialog.html#progress"&gt;progress&lt;/a&gt;().
@@ -3143,7 +3143,7 @@ disables this autoscroll feature.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Enabling this property might not be enough to
 effectively turn on autoscrolling. If you put a custom widget in
 the QScrollView, you might need to call QDragEvent::ignore() on
-the event in the &lt;a href="ntqwidget.html#dragEnterEvent"&gt;dragEnterEvent&lt;/a&gt;() and &lt;a href="ntqwidget.html#dragMoveEvent"&gt;dragMoveEvent&lt;/a&gt;()
+the event in the &lt;a href="tqwidget.html#dragEnterEvent"&gt;dragEnterEvent&lt;/a&gt;() and &lt;a href="tqwidget.html#dragMoveEvent"&gt;dragMoveEvent&lt;/a&gt;()
 reimplementations.
 
 &lt;p&gt;Set this property's value with &lt;a href="ntqscrollview.html#setDragAutoScroll"&gt;setDragAutoScroll&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollview.html#dragAutoScroll"&gt;dragAutoScroll&lt;/a&gt;().
@@ -3811,7 +3811,7 @@ move operations internally.
 &lt;p&gt;Whether a cell in the table is editable or read-only depends on
 the cell's &lt;a href="qtableitem.html#EditType-enum"&gt;EditType&lt;/a&gt;, and this setting:
 see &lt;a href="qtableitem.html#wheneditable"&gt;QTableItem::EditType&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#enabled-prop"&gt;TQWidget::enabled&lt;/a&gt;, &lt;a href="ntqtable.html#setColumnReadOnly"&gt;setColumnReadOnly&lt;/a&gt;(), and &lt;a href="ntqtable.html#setRowReadOnly"&gt;setRowReadOnly&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#enabled-prop"&gt;TQWidget::enabled&lt;/a&gt;, &lt;a href="ntqtable.html#setColumnReadOnly"&gt;setColumnReadOnly&lt;/a&gt;(), and &lt;a href="ntqtable.html#setRowReadOnly"&gt;setRowReadOnly&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="ntqtable.html#setReadOnly"&gt;setReadOnly&lt;/a&gt;() and get this property's value with &lt;a href="ntqtable.html#isReadOnly"&gt;isReadOnly&lt;/a&gt;().
 </doc>
@@ -4284,36 +4284,36 @@ immediately when the cursor enters the widget.
 </property>
 <property>
     <name>TQWidget::acceptDrops</name>
-    <doc href="ntqwidget.html#acceptDrops-prop">
+    <doc href="tqwidget.html#acceptDrops-prop">
 &lt;p&gt;This property holds whether drop events are enabled for this widget.
 &lt;p&gt;Setting this property to TRUE announces to the system that this
 widget &lt;em&gt;may&lt;/em&gt; be able to accept drop events.
-&lt;p&gt; If the widget is the desktop (&lt;a href="ntqwidget.html#isDesktop"&gt;TQWidget::isDesktop&lt;/a&gt;()), this may
+&lt;p&gt; If the widget is the desktop (&lt;a href="tqwidget.html#isDesktop"&gt;TQWidget::isDesktop&lt;/a&gt;()), this may
 fail if another application is using the desktop; you can call
-&lt;a href="ntqwidget.html#acceptDrops"&gt;acceptDrops&lt;/a&gt;() to test if this occurs.
+&lt;a href="tqwidget.html#acceptDrops"&gt;acceptDrops&lt;/a&gt;() to test if this occurs.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt;
 Do not modify this property in a Drag&amp;Drop event handler.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setAcceptDrops"&gt;setAcceptDrops&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#acceptDrops"&gt;acceptDrops&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setAcceptDrops"&gt;setAcceptDrops&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#acceptDrops"&gt;acceptDrops&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::autoMask</name>
-    <doc href="ntqwidget.html#autoMask-prop">
+    <doc href="tqwidget.html#autoMask-prop">
 &lt;p&gt;This property holds whether the auto mask feature is enabled for the widget.
 &lt;p&gt;Transparent widgets use a mask to define their visible region.
 TQWidget has some built-in support to make the task of
 recalculating the mask easier. When setting auto mask to TRUE,
-&lt;a href="ntqwidget.html#updateMask"&gt;updateMask&lt;/a&gt;() will be called whenever the widget is resized or
+&lt;a href="tqwidget.html#updateMask"&gt;updateMask&lt;/a&gt;() will be called whenever the widget is resized or
 changes its focus state. Note that you must reimplement
-updateMask() (which should include a call to &lt;a href="ntqwidget.html#setMask"&gt;setMask&lt;/a&gt;()) or nothing
+updateMask() (which should include a call to &lt;a href="tqwidget.html#setMask"&gt;setMask&lt;/a&gt;()) or nothing
 will happen.
-&lt;p&gt; Note: when you re-implement &lt;a href="ntqwidget.html#resizeEvent"&gt;resizeEvent&lt;/a&gt;(), &lt;a href="ntqwidget.html#focusInEvent"&gt;focusInEvent&lt;/a&gt;() or
-&lt;a href="ntqwidget.html#focusOutEvent"&gt;focusOutEvent&lt;/a&gt;() in your custom widgets and still want to ensure
+&lt;p&gt; Note: when you re-implement &lt;a href="tqwidget.html#resizeEvent"&gt;resizeEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#focusInEvent"&gt;focusInEvent&lt;/a&gt;() or
+&lt;a href="tqwidget.html#focusOutEvent"&gt;focusOutEvent&lt;/a&gt;() in your custom widgets and still want to ensure
 that the auto mask calculation works, you should add:
 &lt;p&gt; &lt;pre&gt;
-        if ( &lt;a href="ntqwidget.html#autoMask"&gt;autoMask&lt;/a&gt;() )
-            &lt;a href="ntqwidget.html#updateMask"&gt;updateMask&lt;/a&gt;();
+        if ( &lt;a href="tqwidget.html#autoMask"&gt;autoMask&lt;/a&gt;() )
+            &lt;a href="tqwidget.html#updateMask"&gt;updateMask&lt;/a&gt;();
     &lt;/pre&gt;
  
 &lt;p&gt; at the end of your event handlers. This is true for all member
@@ -4327,29 +4327,29 @@ complex shape of its contents makes it necessary to represent its
 mask by a bitmap, which consumes both memory and time. If all you
 want is to blend the background of several neighboring widgets
 together seamlessly, you will probably want to use
-&lt;a href="ntqwidget.html#setBackgroundOrigin"&gt;setBackgroundOrigin&lt;/a&gt;() rather than a mask.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#updateMask"&gt;updateMask&lt;/a&gt;(), &lt;a href="ntqwidget.html#setMask"&gt;setMask&lt;/a&gt;(), &lt;a href="ntqwidget.html#clearMask"&gt;clearMask&lt;/a&gt;(), and &lt;a href="ntqwidget.html#backgroundOrigin-prop"&gt;backgroundOrigin&lt;/a&gt;.
+&lt;a href="tqwidget.html#setBackgroundOrigin"&gt;setBackgroundOrigin&lt;/a&gt;() rather than a mask.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#updateMask"&gt;updateMask&lt;/a&gt;(), &lt;a href="tqwidget.html#setMask"&gt;setMask&lt;/a&gt;(), &lt;a href="tqwidget.html#clearMask"&gt;clearMask&lt;/a&gt;(), and &lt;a href="tqwidget.html#backgroundOrigin-prop"&gt;backgroundOrigin&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setAutoMask"&gt;setAutoMask&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#autoMask"&gt;autoMask&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setAutoMask"&gt;setAutoMask&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#autoMask"&gt;autoMask&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::backgroundBrush</name>
-    <doc href="ntqwidget.html#backgroundBrush-prop">
+    <doc href="tqwidget.html#backgroundBrush-prop">
 &lt;p&gt;This property holds the widget's background brush.
 &lt;p&gt;The background brush depends on a widget's palette and its
 background mode.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#backgroundColor"&gt;backgroundColor&lt;/a&gt;(), &lt;a href="ntqwidget.html#backgroundPixmap"&gt;backgroundPixmap&lt;/a&gt;(), &lt;a href="ntqwidget.html#eraseColor"&gt;eraseColor&lt;/a&gt;(), &lt;a href="ntqwidget.html#palette-prop"&gt;palette&lt;/a&gt;, and &lt;a href="ntqapplication.html#setPalette"&gt;QApplication::setPalette&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#backgroundColor"&gt;backgroundColor&lt;/a&gt;(), &lt;a href="tqwidget.html#backgroundPixmap"&gt;backgroundPixmap&lt;/a&gt;(), &lt;a href="tqwidget.html#eraseColor"&gt;eraseColor&lt;/a&gt;(), &lt;a href="tqwidget.html#palette-prop"&gt;palette&lt;/a&gt;, and &lt;a href="ntqapplication.html#setPalette"&gt;QApplication::setPalette&lt;/a&gt;().
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#backgroundBrush"&gt;backgroundBrush&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#backgroundBrush"&gt;backgroundBrush&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::backgroundMode</name>
-    <doc href="ntqwidget.html#backgroundMode-prop">
+    <doc href="tqwidget.html#backgroundMode-prop">
 &lt;p&gt;This property holds the color role used for painting the background of the widget.
 &lt;p&gt;setPaletteBackgroundColor() reads this property to determine which
-entry of the &lt;a href="ntqwidget.html#palette-prop"&gt;palette&lt;/a&gt; to set.
+entry of the &lt;a href="tqwidget.html#palette-prop"&gt;palette&lt;/a&gt; to set.
 &lt;p&gt; For most widgets the default suffices (&lt;a href="ntqt.html#BackgroundMode-enum"&gt;PaletteBackground&lt;/a&gt;,
 typically gray), but some need to use &lt;a href="ntqt.html#BackgroundMode-enum"&gt;PaletteBase&lt;/a&gt; (the
 background color for text output, typically white) or another
@@ -4357,117 +4357,117 @@ role.
 &lt;p&gt; &lt;a href="ntqlistbox.html"&gt;QListBox&lt;/a&gt;, which is "sunken" and uses the base color to contrast
 with its environment, does this in its constructor:
 &lt;p&gt; &lt;pre&gt;
-    &lt;a href="ntqwidget.html#setBackgroundMode"&gt;setBackgroundMode&lt;/a&gt;( &lt;a href="ntqt.html#BackgroundMode-enum"&gt;PaletteBase&lt;/a&gt; );
+    &lt;a href="tqwidget.html#setBackgroundMode"&gt;setBackgroundMode&lt;/a&gt;( &lt;a href="ntqt.html#BackgroundMode-enum"&gt;PaletteBase&lt;/a&gt; );
     &lt;/pre&gt;
  
 &lt;p&gt; You will never need to set the background mode of a built-in
 widget in Qt, but you might consider setting it in your custom
-widgets, so that &lt;a href="ntqwidget.html#setPaletteBackgroundColor"&gt;setPaletteBackgroundColor&lt;/a&gt;() works as expected.
+widgets, so that &lt;a href="tqwidget.html#setPaletteBackgroundColor"&gt;setPaletteBackgroundColor&lt;/a&gt;() works as expected.
 &lt;p&gt; Note that two of the BackgroundMode values make no sense for
-&lt;a href="ntqwidget.html#setBackgroundMode"&gt;setBackgroundMode&lt;/a&gt;(), namely &lt;a href="ntqt.html#BackgroundMode-enum"&gt;FixedPixmap&lt;/a&gt; and &lt;a href="ntqt.html#BackgroundMode-enum"&gt;FixedColor&lt;/a&gt;. You
-must call &lt;a href="ntqwidget.html#setBackgroundPixmap"&gt;setBackgroundPixmap&lt;/a&gt;() and setPaletteBackgroundColor()
+&lt;a href="tqwidget.html#setBackgroundMode"&gt;setBackgroundMode&lt;/a&gt;(), namely &lt;a href="ntqt.html#BackgroundMode-enum"&gt;FixedPixmap&lt;/a&gt; and &lt;a href="ntqt.html#BackgroundMode-enum"&gt;FixedColor&lt;/a&gt;. You
+must call &lt;a href="tqwidget.html#setBackgroundPixmap"&gt;setBackgroundPixmap&lt;/a&gt;() and setPaletteBackgroundColor()
 instead.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setBackgroundMode"&gt;setBackgroundMode&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#backgroundMode"&gt;backgroundMode&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setBackgroundMode"&gt;setBackgroundMode&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#backgroundMode"&gt;backgroundMode&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::backgroundOrigin</name>
-    <doc href="ntqwidget.html#backgroundOrigin-prop">
+    <doc href="tqwidget.html#backgroundOrigin-prop">
 &lt;p&gt;This property holds the origin of the widget's background.
 &lt;p&gt;The origin is either WidgetOrigin (the default), ParentOrigin,
 WindowOrigin or AncestorOrigin.
 &lt;p&gt; This only makes a difference if the widget has a background
-pixmap, in which case positioning matters. Using &lt;a href="ntqwidget.html#BackgroundOrigin-enum"&gt;WindowOrigin&lt;/a&gt;
+pixmap, in which case positioning matters. Using &lt;a href="tqwidget.html#BackgroundOrigin-enum"&gt;WindowOrigin&lt;/a&gt;
 for several neighboring widgets makes the background blend
-together seamlessly. &lt;a href="ntqwidget.html#BackgroundOrigin-enum"&gt;AncestorOrigin&lt;/a&gt; allows blending backgrounds
+together seamlessly. &lt;a href="tqwidget.html#BackgroundOrigin-enum"&gt;AncestorOrigin&lt;/a&gt; allows blending backgrounds
 seamlessly when an ancestor of the widget has an origin other than
-&lt;a href="ntqwidget.html#BackgroundOrigin-enum"&gt;WindowOrigin&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#backgroundPixmap"&gt;backgroundPixmap&lt;/a&gt;() and &lt;a href="ntqwidget.html#backgroundMode-prop"&gt;backgroundMode&lt;/a&gt;.
+&lt;a href="tqwidget.html#BackgroundOrigin-enum"&gt;WindowOrigin&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#backgroundPixmap"&gt;backgroundPixmap&lt;/a&gt;() and &lt;a href="tqwidget.html#backgroundMode-prop"&gt;backgroundMode&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setBackgroundOrigin"&gt;setBackgroundOrigin&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#backgroundOrigin"&gt;backgroundOrigin&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setBackgroundOrigin"&gt;setBackgroundOrigin&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#backgroundOrigin"&gt;backgroundOrigin&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::baseSize</name>
-    <doc href="ntqwidget.html#baseSize-prop">
+    <doc href="tqwidget.html#baseSize-prop">
 &lt;p&gt;This property holds the base size of the widget.
 &lt;p&gt;The base size is used to calculate a proper widget size if the
-widget defines &lt;a href="ntqwidget.html#sizeIncrement"&gt;sizeIncrement&lt;/a&gt;().
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#sizeIncrement-prop"&gt;sizeIncrement&lt;/a&gt;.
+widget defines &lt;a href="tqwidget.html#sizeIncrement"&gt;sizeIncrement&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#sizeIncrement-prop"&gt;sizeIncrement&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setBaseSize"&gt;setBaseSize&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#baseSize"&gt;baseSize&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setBaseSize"&gt;setBaseSize&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#baseSize"&gt;baseSize&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::caption</name>
-    <doc href="ntqwidget.html#caption-prop">
+    <doc href="tqwidget.html#caption-prop">
 &lt;p&gt;This property holds the window caption (title).
 &lt;p&gt;This property only makes sense for top-level widgets. If no
 caption has been set, the caption is &lt;a href="ntqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#icon-prop"&gt;icon&lt;/a&gt; and &lt;a href="ntqwidget.html#iconText-prop"&gt;iconText&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#icon-prop"&gt;icon&lt;/a&gt; and &lt;a href="tqwidget.html#iconText-prop"&gt;iconText&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setCaption"&gt;setCaption&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#caption"&gt;caption&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setCaption"&gt;setCaption&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#caption"&gt;caption&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::childrenRect</name>
-    <doc href="ntqwidget.html#childrenRect-prop">
+    <doc href="tqwidget.html#childrenRect-prop">
 &lt;p&gt;This property holds the bounding rectangle of the widget's children.
 &lt;p&gt;Hidden children are excluded.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#childrenRegion-prop"&gt;childrenRegion&lt;/a&gt; and &lt;a href="ntqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#childrenRegion-prop"&gt;childrenRegion&lt;/a&gt; and &lt;a href="tqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#childrenRect"&gt;childrenRect&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#childrenRect"&gt;childrenRect&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::childrenRegion</name>
-    <doc href="ntqwidget.html#childrenRegion-prop">
+    <doc href="tqwidget.html#childrenRegion-prop">
 &lt;p&gt;This property holds the combined region occupied by the widget's children.
 &lt;p&gt;Hidden children are excluded.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#childrenRect-prop"&gt;childrenRect&lt;/a&gt; and &lt;a href="ntqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#childrenRect-prop"&gt;childrenRect&lt;/a&gt; and &lt;a href="tqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#childrenRegion"&gt;childrenRegion&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#childrenRegion"&gt;childrenRegion&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::colorGroup</name>
-    <doc href="ntqwidget.html#colorGroup-prop">
+    <doc href="tqwidget.html#colorGroup-prop">
 &lt;p&gt;This property holds the current color group of the widget palette.
 &lt;p&gt;The color group is determined by the state of the widget. A
 disabled widget has the &lt;a href="ntqpalette.html#disabled"&gt;QPalette::disabled&lt;/a&gt;() color group, a widget
 with &lt;a href="focus.html#keyboard-focus"&gt;keyboard focus&lt;/a&gt; has the &lt;a href="ntqpalette.html#active"&gt;QPalette::active&lt;/a&gt;() color group, and an
 inactive widget has the &lt;a href="ntqpalette.html#inactive"&gt;QPalette::inactive&lt;/a&gt;() color group.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#palette-prop"&gt;palette&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#palette-prop"&gt;palette&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#colorGroup"&gt;colorGroup&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#colorGroup"&gt;colorGroup&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::cursor</name>
-    <doc href="ntqwidget.html#cursor-prop">
+    <doc href="tqwidget.html#cursor-prop">
 &lt;p&gt;This property holds the cursor shape for this widget.
 &lt;p&gt;The mouse cursor will assume this shape when it's over this
 widget. See the &lt;a href="ntqt.html#CursorShape-enum"&gt;list of predefined cursor
     objects&lt;/a&gt; for a range of useful shapes.
 &lt;p&gt; An editor widget might use an I-beam cursor:
 &lt;pre&gt;
-        &lt;a href="ntqwidget.html#setCursor"&gt;setCursor&lt;/a&gt;( &lt;a href="ntqt.html#CursorShape-enum"&gt;IbeamCursor&lt;/a&gt; );
+        &lt;a href="tqwidget.html#setCursor"&gt;setCursor&lt;/a&gt;( &lt;a href="ntqt.html#CursorShape-enum"&gt;IbeamCursor&lt;/a&gt; );
     &lt;/pre&gt;
  
-&lt;p&gt; If no cursor has been set, or after a call to &lt;a href="ntqwidget.html#unsetCursor"&gt;unsetCursor&lt;/a&gt;(), the
+&lt;p&gt; If no cursor has been set, or after a call to &lt;a href="tqwidget.html#unsetCursor"&gt;unsetCursor&lt;/a&gt;(), the
 parent's cursor is used. The function unsetCursor() has no effect
 on top-level widgets.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqapplication.html#setOverrideCursor"&gt;QApplication::setOverrideCursor&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setCursor"&gt;setCursor&lt;/a&gt;(), get this property's value with &lt;a href="ntqwidget.html#cursor"&gt;cursor&lt;/a&gt;(), and reset this property's value with &lt;a href="ntqwidget.html#unsetCursor"&gt;unsetCursor&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setCursor"&gt;setCursor&lt;/a&gt;(), get this property's value with &lt;a href="tqwidget.html#cursor"&gt;cursor&lt;/a&gt;(), and reset this property's value with &lt;a href="tqwidget.html#unsetCursor"&gt;unsetCursor&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::customWhatsThis</name>
-    <doc href="ntqwidget.html#customWhatsThis-prop">
+    <doc href="tqwidget.html#customWhatsThis-prop">
 &lt;p&gt;This property holds whether the widget wants to handle What's This help manually.
-&lt;p&gt;The default implementation of &lt;a href="ntqwidget.html#customWhatsThis"&gt;customWhatsThis&lt;/a&gt;() returns FALSE,
+&lt;p&gt;The default implementation of &lt;a href="tqwidget.html#customWhatsThis"&gt;customWhatsThis&lt;/a&gt;() returns FALSE,
 which means the widget will not receive any events in Whats This
 mode.
 &lt;p&gt; The widget may leave What's This mode by calling
@@ -4478,12 +4478,12 @@ displaying any help text.
 Simply don't call QWhatsThis::leaveWhatsThisMode() in that case.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwhatsthis.html#inWhatsThisMode"&gt;QWhatsThis::inWhatsThisMode&lt;/a&gt;() and &lt;a href="ntqwhatsthis.html#leaveWhatsThisMode"&gt;QWhatsThis::leaveWhatsThisMode&lt;/a&gt;().
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#customWhatsThis"&gt;customWhatsThis&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#customWhatsThis"&gt;customWhatsThis&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::enabled</name>
-    <doc href="ntqwidget.html#enabled-prop">
+    <doc href="tqwidget.html#enabled-prop">
 &lt;p&gt;This property holds whether the widget is enabled.
 &lt;p&gt;An enabled widget receives keyboard and mouse events; a disabled
 widget does not. In fact, an enabled widget only receives keyboard
@@ -4491,249 +4491,249 @@ events when it is in focus.
 &lt;p&gt; Some widgets display themselves differently when they are
 disabled. For example a button might draw its label grayed out. If
 your widget needs to know when it becomes enabled or disabled, you
-can reimplement the &lt;a href="ntqwidget.html#enabledChange"&gt;enabledChange&lt;/a&gt;() function.
+can reimplement the &lt;a href="tqwidget.html#enabledChange"&gt;enabledChange&lt;/a&gt;() function.
 &lt;p&gt; Disabling a widget implicitly disables all its children. Enabling
 respectively enables all child widgets unless they have been
 explicitly disabled.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;, &lt;a href="ntqwidget.html#isEnabledTo"&gt;isEnabledTo&lt;/a&gt;(), &lt;a href="qkeyevent.html"&gt;QKeyEvent&lt;/a&gt;, &lt;a href="qmouseevent.html"&gt;QMouseEvent&lt;/a&gt;, and &lt;a href="ntqwidget.html#enabledChange"&gt;enabledChange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;, &lt;a href="tqwidget.html#isEnabledTo"&gt;isEnabledTo&lt;/a&gt;(), &lt;a href="qkeyevent.html"&gt;QKeyEvent&lt;/a&gt;, &lt;a href="qmouseevent.html"&gt;QMouseEvent&lt;/a&gt;, and &lt;a href="tqwidget.html#enabledChange"&gt;enabledChange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setEnabled"&gt;setEnabled&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#isEnabled"&gt;isEnabled&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setEnabled"&gt;setEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#isEnabled"&gt;isEnabled&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::focus</name>
-    <doc href="ntqwidget.html#focus-prop">
+    <doc href="tqwidget.html#focus-prop">
 &lt;p&gt;This property holds whether this widget (or its focus proxy) has the keyboard input focus.
 &lt;p&gt;Effectively equivalent to &lt;tt&gt;qApp-&amp;gt;focusWidget() == this&lt;/tt&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#setFocus"&gt;setFocus&lt;/a&gt;(), &lt;a href="ntqwidget.html#clearFocus"&gt;clearFocus&lt;/a&gt;(), &lt;a href="ntqwidget.html#focusPolicy-prop"&gt;focusPolicy&lt;/a&gt;, and &lt;a href="ntqapplication.html#focusWidget"&gt;QApplication::focusWidget&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#setFocus"&gt;setFocus&lt;/a&gt;(), &lt;a href="tqwidget.html#clearFocus"&gt;clearFocus&lt;/a&gt;(), &lt;a href="tqwidget.html#focusPolicy-prop"&gt;focusPolicy&lt;/a&gt;, and &lt;a href="ntqapplication.html#focusWidget"&gt;QApplication::focusWidget&lt;/a&gt;().
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#hasFocus"&gt;hasFocus&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#hasFocus"&gt;hasFocus&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::focusEnabled</name>
-    <doc href="ntqwidget.html#focusEnabled-prop">
+    <doc href="tqwidget.html#focusEnabled-prop">
 &lt;p&gt;This property holds whether the widget accepts &lt;a href="focus.html#keyboard-focus"&gt;keyboard focus&lt;/a&gt;.
-&lt;p&gt;Keyboard focus is initially disabled (i.e. &lt;a href="ntqwidget.html#focusPolicy"&gt;focusPolicy&lt;/a&gt;() ==
-&lt;a href="ntqwidget.html#FocusPolicy-enum"&gt;TQWidget::NoFocus&lt;/a&gt;).
+&lt;p&gt;Keyboard focus is initially disabled (i.e. &lt;a href="tqwidget.html#focusPolicy"&gt;focusPolicy&lt;/a&gt;() ==
+&lt;a href="tqwidget.html#FocusPolicy-enum"&gt;TQWidget::NoFocus&lt;/a&gt;).
 &lt;p&gt; You must enable keyboard focus for a widget if it processes
 keyboard events. This is normally done from the widget's
 constructor. For instance, the &lt;a href="ntqlineedit.html"&gt;QLineEdit&lt;/a&gt; constructor calls
-&lt;a href="ntqwidget.html#setFocusPolicy"&gt;setFocusPolicy&lt;/a&gt;(TQWidget::StrongFocus).
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#focusPolicy-prop"&gt;focusPolicy&lt;/a&gt;, &lt;a href="ntqwidget.html#focusInEvent"&gt;focusInEvent&lt;/a&gt;(), &lt;a href="ntqwidget.html#focusOutEvent"&gt;focusOutEvent&lt;/a&gt;(), &lt;a href="ntqwidget.html#keyPressEvent"&gt;keyPressEvent&lt;/a&gt;(), &lt;a href="ntqwidget.html#keyReleaseEvent"&gt;keyReleaseEvent&lt;/a&gt;(), and &lt;a href="ntqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;.
+&lt;a href="tqwidget.html#setFocusPolicy"&gt;setFocusPolicy&lt;/a&gt;(TQWidget::StrongFocus).
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#focusPolicy-prop"&gt;focusPolicy&lt;/a&gt;, &lt;a href="tqwidget.html#focusInEvent"&gt;focusInEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#focusOutEvent"&gt;focusOutEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#keyPressEvent"&gt;keyPressEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#keyReleaseEvent"&gt;keyReleaseEvent&lt;/a&gt;(), and &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isFocusEnabled"&gt;isFocusEnabled&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isFocusEnabled"&gt;isFocusEnabled&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::focusPolicy</name>
-    <doc href="ntqwidget.html#focusPolicy-prop">
+    <doc href="tqwidget.html#focusPolicy-prop">
 &lt;p&gt;This property holds the way the widget accepts &lt;a href="focus.html#keyboard-focus"&gt;keyboard focus&lt;/a&gt;.
-&lt;p&gt;The policy is &lt;a href="ntqwidget.html#FocusPolicy-enum"&gt;TQWidget::TabFocus&lt;/a&gt; if the widget accepts keyboard
-focus by tabbing, &lt;a href="ntqwidget.html#FocusPolicy-enum"&gt;TQWidget::ClickFocus&lt;/a&gt; if the widget accepts
-focus by clicking, &lt;a href="ntqwidget.html#FocusPolicy-enum"&gt;TQWidget::StrongFocus&lt;/a&gt; if it accepts both, and
-&lt;a href="ntqwidget.html#FocusPolicy-enum"&gt;TQWidget::NoFocus&lt;/a&gt; (the default) if it does not accept focus at
+&lt;p&gt;The policy is &lt;a href="tqwidget.html#FocusPolicy-enum"&gt;TQWidget::TabFocus&lt;/a&gt; if the widget accepts keyboard
+focus by tabbing, &lt;a href="tqwidget.html#FocusPolicy-enum"&gt;TQWidget::ClickFocus&lt;/a&gt; if the widget accepts
+focus by clicking, &lt;a href="tqwidget.html#FocusPolicy-enum"&gt;TQWidget::StrongFocus&lt;/a&gt; if it accepts both, and
+&lt;a href="tqwidget.html#FocusPolicy-enum"&gt;TQWidget::NoFocus&lt;/a&gt; (the default) if it does not accept focus at
 all.
 &lt;p&gt; You must enable keyboard focus for a widget if it processes
 keyboard events. This is normally done from the widget's
 constructor. For instance, the &lt;a href="ntqlineedit.html"&gt;QLineEdit&lt;/a&gt; constructor calls
-&lt;a href="ntqwidget.html#setFocusPolicy"&gt;setFocusPolicy&lt;/a&gt;(TQWidget::StrongFocus).
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#focusEnabled-prop"&gt;focusEnabled&lt;/a&gt;, &lt;a href="ntqwidget.html#focusInEvent"&gt;focusInEvent&lt;/a&gt;(), &lt;a href="ntqwidget.html#focusOutEvent"&gt;focusOutEvent&lt;/a&gt;(), &lt;a href="ntqwidget.html#keyPressEvent"&gt;keyPressEvent&lt;/a&gt;(), &lt;a href="ntqwidget.html#keyReleaseEvent"&gt;keyReleaseEvent&lt;/a&gt;(), and &lt;a href="ntqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;.
+&lt;a href="tqwidget.html#setFocusPolicy"&gt;setFocusPolicy&lt;/a&gt;(TQWidget::StrongFocus).
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#focusEnabled-prop"&gt;focusEnabled&lt;/a&gt;, &lt;a href="tqwidget.html#focusInEvent"&gt;focusInEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#focusOutEvent"&gt;focusOutEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#keyPressEvent"&gt;keyPressEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#keyReleaseEvent"&gt;keyReleaseEvent&lt;/a&gt;(), and &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setFocusPolicy"&gt;setFocusPolicy&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#focusPolicy"&gt;focusPolicy&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setFocusPolicy"&gt;setFocusPolicy&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#focusPolicy"&gt;focusPolicy&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::font</name>
-    <doc href="ntqwidget.html#font-prop">
+    <doc href="tqwidget.html#font-prop">
 &lt;p&gt;This property holds the font currently set for the widget.
-&lt;p&gt;The &lt;a href="ntqwidget.html#fontInfo"&gt;fontInfo&lt;/a&gt;() function reports the actual font that is being used
+&lt;p&gt;The &lt;a href="tqwidget.html#fontInfo"&gt;fontInfo&lt;/a&gt;() function reports the actual font that is being used
 by the widget.
-&lt;p&gt; As long as no special font has been set, or after &lt;a href="ntqwidget.html#unsetFont"&gt;unsetFont&lt;/a&gt;() is
+&lt;p&gt; As long as no special font has been set, or after &lt;a href="tqwidget.html#unsetFont"&gt;unsetFont&lt;/a&gt;() is
 called, this is either a special font for the widget class, the
 parent's font or (if this widget is a top level widget), the
 default application font.
 &lt;p&gt; This code fragment sets a 12 point helvetica bold font:
 &lt;pre&gt;
     &lt;a href="ntqfont.html"&gt;QFont&lt;/a&gt; f( "Helvetica", 12, QFont::Bold );
-    &lt;a href="ntqwidget.html#setFont"&gt;setFont&lt;/a&gt;( f );
+    &lt;a href="tqwidget.html#setFont"&gt;setFont&lt;/a&gt;( f );
     &lt;/pre&gt;
  
-&lt;p&gt; In addition to setting the font, &lt;a href="ntqwidget.html#setFont"&gt;setFont&lt;/a&gt;() informs all children
+&lt;p&gt; In addition to setting the font, &lt;a href="tqwidget.html#setFont"&gt;setFont&lt;/a&gt;() informs all children
 about the change.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#fontChange"&gt;fontChange&lt;/a&gt;(), &lt;a href="ntqwidget.html#fontInfo"&gt;fontInfo&lt;/a&gt;(), &lt;a href="ntqwidget.html#fontMetrics"&gt;fontMetrics&lt;/a&gt;(), and &lt;a href="ntqwidget.html#ownFont-prop"&gt;ownFont&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#fontChange"&gt;fontChange&lt;/a&gt;(), &lt;a href="tqwidget.html#fontInfo"&gt;fontInfo&lt;/a&gt;(), &lt;a href="tqwidget.html#fontMetrics"&gt;fontMetrics&lt;/a&gt;(), and &lt;a href="tqwidget.html#ownFont-prop"&gt;ownFont&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setFont"&gt;setFont&lt;/a&gt;(), get this property's value with &lt;a href="ntqwidget.html#font"&gt;font&lt;/a&gt;(), and reset this property's value with &lt;a href="ntqwidget.html#unsetFont"&gt;unsetFont&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setFont"&gt;setFont&lt;/a&gt;(), get this property's value with &lt;a href="tqwidget.html#font"&gt;font&lt;/a&gt;(), and reset this property's value with &lt;a href="tqwidget.html#unsetFont"&gt;unsetFont&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::frameGeometry</name>
-    <doc href="ntqwidget.html#frameGeometry-prop">
+    <doc href="tqwidget.html#frameGeometry-prop">
 &lt;p&gt;This property holds geometry of the widget relative to its parent including any window frame.
 &lt;p&gt;See the &lt;a href="geometry.html"&gt;Window Geometry documentation&lt;/a&gt;
 for an overview of geometry issues with top-level widgets.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;, &lt;a href="ntqwidget.html#x-prop"&gt;x&lt;/a&gt;, &lt;a href="ntqwidget.html#y-prop"&gt;y&lt;/a&gt;, and &lt;a href="ntqwidget.html#pos-prop"&gt;pos&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;, &lt;a href="tqwidget.html#x-prop"&gt;x&lt;/a&gt;, &lt;a href="tqwidget.html#y-prop"&gt;y&lt;/a&gt;, and &lt;a href="tqwidget.html#pos-prop"&gt;pos&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#frameGeometry"&gt;frameGeometry&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#frameGeometry"&gt;frameGeometry&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::frameSize</name>
-    <doc href="ntqwidget.html#frameSize-prop">
+    <doc href="tqwidget.html#frameSize-prop">
 &lt;p&gt;This property holds the size of the widget including any window frame.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#frameSize"&gt;frameSize&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#frameSize"&gt;frameSize&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::fullScreen</name>
-    <doc href="ntqwidget.html#fullScreen-prop">
+    <doc href="tqwidget.html#fullScreen-prop">
 &lt;p&gt;This property holds whether the widget is full screen.
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isFullScreen"&gt;isFullScreen&lt;/a&gt;().
-&lt;p&gt;&lt;p&gt;See also &lt;a href="ntqwidget.html#windowState"&gt;windowState&lt;/a&gt;(), &lt;a href="ntqwidget.html#minimized-prop"&gt;minimized&lt;/a&gt;, and &lt;a href="ntqwidget.html#maximized-prop"&gt;maximized&lt;/a&gt;.
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isFullScreen"&gt;isFullScreen&lt;/a&gt;().
+&lt;p&gt;&lt;p&gt;See also &lt;a href="tqwidget.html#windowState"&gt;windowState&lt;/a&gt;(), &lt;a href="tqwidget.html#minimized-prop"&gt;minimized&lt;/a&gt;, and &lt;a href="tqwidget.html#maximized-prop"&gt;maximized&lt;/a&gt;.
 
 </doc>
 </property>
 <property>
     <name>TQWidget::geometry</name>
-    <doc href="ntqwidget.html#geometry-prop">
+    <doc href="tqwidget.html#geometry-prop">
 &lt;p&gt;This property holds the geometry of the widget relative to its parent and excluding the window frame.
 &lt;p&gt;When changing the geometry, the widget, if visible, receives a
-move event (&lt;a href="ntqwidget.html#moveEvent"&gt;moveEvent&lt;/a&gt;()) and/or a resize event (&lt;a href="ntqwidget.html#resizeEvent"&gt;resizeEvent&lt;/a&gt;())
+move event (&lt;a href="tqwidget.html#moveEvent"&gt;moveEvent&lt;/a&gt;()) and/or a resize event (&lt;a href="tqwidget.html#resizeEvent"&gt;resizeEvent&lt;/a&gt;())
 immediately. If the widget is not currently visible, it is
 guaranteed to receive appropriate events before it is shown.
 &lt;p&gt; The size component is adjusted if it lies outside the range
-defined by &lt;a href="ntqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;() and &lt;a href="ntqwidget.html#maximumSize"&gt;maximumSize&lt;/a&gt;().
-&lt;p&gt; &lt;a href="ntqwidget.html#setGeometry"&gt;setGeometry&lt;/a&gt;() is virtual, and all other overloaded setGeometry()
+defined by &lt;a href="tqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;() and &lt;a href="tqwidget.html#maximumSize"&gt;maximumSize&lt;/a&gt;().
+&lt;p&gt; &lt;a href="tqwidget.html#setGeometry"&gt;setGeometry&lt;/a&gt;() is virtual, and all other overloaded setGeometry()
 implementations in TQt call it.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Calling setGeometry() inside resizeEvent() or moveEvent()
 can lead to infinite recursion.
 &lt;p&gt; See the &lt;a href="geometry.html"&gt;Window Geometry documentation&lt;/a&gt;
 for an overview of top-level widget geometry.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#frameGeometry-prop"&gt;frameGeometry&lt;/a&gt;, &lt;a href="ntqwidget.html#rect-prop"&gt;rect&lt;/a&gt;, &lt;a href="ntqwidget.html#pos-prop"&gt;pos&lt;/a&gt;, &lt;a href="ntqwidget.html#size-prop"&gt;size&lt;/a&gt;, &lt;a href="ntqwidget.html#moveEvent"&gt;moveEvent&lt;/a&gt;(), &lt;a href="ntqwidget.html#resizeEvent"&gt;resizeEvent&lt;/a&gt;(), &lt;a href="ntqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="ntqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#frameGeometry-prop"&gt;frameGeometry&lt;/a&gt;, &lt;a href="tqwidget.html#rect-prop"&gt;rect&lt;/a&gt;, &lt;a href="tqwidget.html#pos-prop"&gt;pos&lt;/a&gt;, &lt;a href="tqwidget.html#size-prop"&gt;size&lt;/a&gt;, &lt;a href="tqwidget.html#moveEvent"&gt;moveEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#resizeEvent"&gt;resizeEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="tqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setGeometry"&gt;setGeometry&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#geometry"&gt;geometry&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setGeometry"&gt;setGeometry&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#geometry"&gt;geometry&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::height</name>
-    <doc href="ntqwidget.html#height-prop">
+    <doc href="tqwidget.html#height-prop">
 &lt;p&gt;This property holds the height of the widget excluding any window frame.
 &lt;p&gt;See the &lt;a href="geometry.html"&gt;Window Geometry documentation&lt;/a&gt;
 for an overview of top-level widget geometry.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;, &lt;a href="ntqwidget.html#width-prop"&gt;width&lt;/a&gt;, and &lt;a href="ntqwidget.html#size-prop"&gt;size&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;, &lt;a href="tqwidget.html#width-prop"&gt;width&lt;/a&gt;, and &lt;a href="tqwidget.html#size-prop"&gt;size&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#height"&gt;height&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#height"&gt;height&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::hidden</name>
-    <doc href="ntqwidget.html#hidden-prop">
+    <doc href="tqwidget.html#hidden-prop">
 &lt;p&gt;This property holds whether the widget is explicitly hidden.
 &lt;p&gt;If FALSE, the widget is visible or would become visible if all its
 ancestors became visible.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="ntqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="ntqwidget.html#visible-prop"&gt;visible&lt;/a&gt;, &lt;a href="ntqwidget.html#isVisibleTo"&gt;isVisibleTo&lt;/a&gt;(), and &lt;a href="ntqwidget.html#shown-prop"&gt;shown&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="tqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="tqwidget.html#visible-prop"&gt;visible&lt;/a&gt;, &lt;a href="tqwidget.html#isVisibleTo"&gt;isVisibleTo&lt;/a&gt;(), and &lt;a href="tqwidget.html#shown-prop"&gt;shown&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setHidden"&gt;setHidden&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#isHidden"&gt;isHidden&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setHidden"&gt;setHidden&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#isHidden"&gt;isHidden&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::icon</name>
-    <doc href="ntqwidget.html#icon-prop">
+    <doc href="tqwidget.html#icon-prop">
 &lt;p&gt;This property holds the widget's icon.
 &lt;p&gt;This property only makes sense for top-level widgets. If no icon
-has been set, &lt;a href="ntqwidget.html#icon"&gt;icon&lt;/a&gt;() returns 0.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#iconText-prop"&gt;iconText&lt;/a&gt;, &lt;a href="ntqwidget.html#caption-prop"&gt;caption&lt;/a&gt;, and &lt;a href="appicon.html"&gt;Setting the Application Icon&lt;/a&gt;.
+has been set, &lt;a href="tqwidget.html#icon"&gt;icon&lt;/a&gt;() returns 0.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#iconText-prop"&gt;iconText&lt;/a&gt;, &lt;a href="tqwidget.html#caption-prop"&gt;caption&lt;/a&gt;, and &lt;a href="appicon.html"&gt;Setting the Application Icon&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setIcon"&gt;setIcon&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#icon"&gt;icon&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setIcon"&gt;setIcon&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#icon"&gt;icon&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::iconText</name>
-    <doc href="ntqwidget.html#iconText-prop">
+    <doc href="tqwidget.html#iconText-prop">
 &lt;p&gt;This property holds the widget's icon text.
 &lt;p&gt;This property only makes sense for top-level widgets. If no icon
 text has been set, this functions returns &lt;a href="ntqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#icon-prop"&gt;icon&lt;/a&gt; and &lt;a href="ntqwidget.html#caption-prop"&gt;caption&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#icon-prop"&gt;icon&lt;/a&gt; and &lt;a href="tqwidget.html#caption-prop"&gt;caption&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setIconText"&gt;setIconText&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#iconText"&gt;iconText&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setIconText"&gt;setIconText&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#iconText"&gt;iconText&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::inputMethodEnabled</name>
-    <doc href="ntqwidget.html#inputMethodEnabled-prop">
+    <doc href="tqwidget.html#inputMethodEnabled-prop">
 &lt;p&gt;This property holds enables or disables the use of input methods for this widget.
 &lt;p&gt;Most Widgets (as eg. buttons) that do not handle text input should have
 the input method disabled if they have focus. This is the default.
 &lt;p&gt; If a widget handles text input it should set this property to TRUE.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setInputMethodEnabled"&gt;setInputMethodEnabled&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#isInputMethodEnabled"&gt;isInputMethodEnabled&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setInputMethodEnabled"&gt;setInputMethodEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#isInputMethodEnabled"&gt;isInputMethodEnabled&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::isActiveWindow</name>
-    <doc href="ntqwidget.html#isActiveWindow-prop">
+    <doc href="tqwidget.html#isActiveWindow-prop">
 &lt;p&gt;This property holds whether this widget is the active window.
 &lt;p&gt;The active window is the window that contains the widget
 that has &lt;a href="focus.html#keyboard-focus"&gt;keyboard focus&lt;/a&gt;.
 &lt;p&gt; When popup windows are visible, this property is TRUE for both the
 active window &lt;em&gt;and&lt;/em&gt; for the popup.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#setActiveWindow"&gt;setActiveWindow&lt;/a&gt;() and &lt;a href="ntqapplication.html#activeWindow"&gt;QApplication::activeWindow&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#setActiveWindow"&gt;setActiveWindow&lt;/a&gt;() and &lt;a href="ntqapplication.html#activeWindow"&gt;QApplication::activeWindow&lt;/a&gt;().
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isActiveWindow"&gt;isActiveWindow&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isActiveWindow"&gt;isActiveWindow&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::isDesktop</name>
-    <doc href="ntqwidget.html#isDesktop-prop">
+    <doc href="tqwidget.html#isDesktop-prop">
 &lt;p&gt;This property holds whether the widget is a desktop widget, i.e. represents the desktop.
 &lt;p&gt;A desktop widget is also a top-level widget.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt; and &lt;a href="ntqapplication.html#desktop"&gt;QApplication::desktop&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt; and &lt;a href="ntqapplication.html#desktop"&gt;QApplication::desktop&lt;/a&gt;().
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isDesktop"&gt;isDesktop&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isDesktop"&gt;isDesktop&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::isDialog</name>
-    <doc href="ntqwidget.html#isDialog-prop">
+    <doc href="tqwidget.html#isDialog-prop">
 &lt;p&gt;This property holds whether the widget is a dialog widget.
 &lt;p&gt;A dialog widget is a secondary top-level widget, i.e. a top-level
 widget with a parent.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt; and &lt;a href="ntqdialog.html"&gt;QDialog&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt; and &lt;a href="ntqdialog.html"&gt;QDialog&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isDialog"&gt;isDialog&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isDialog"&gt;isDialog&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::isModal</name>
-    <doc href="ntqwidget.html#isModal-prop">
+    <doc href="tqwidget.html#isModal-prop">
 &lt;p&gt;This property holds whether the widget is a modal widget.
 &lt;p&gt;This property only makes sense for top-level widgets. A modal
 widget prevents widgets in all other top-level widgets from
 getting any input.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt;, &lt;a href="ntqwidget.html#isDialog-prop"&gt;isDialog&lt;/a&gt;, and &lt;a href="ntqdialog.html"&gt;QDialog&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt;, &lt;a href="tqwidget.html#isDialog-prop"&gt;isDialog&lt;/a&gt;, and &lt;a href="ntqdialog.html"&gt;QDialog&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isModal"&gt;isModal&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isModal"&gt;isModal&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::isPopup</name>
-    <doc href="ntqwidget.html#isPopup-prop">
+    <doc href="tqwidget.html#isPopup-prop">
 &lt;p&gt;This property holds whether the widget is a popup widget.
 &lt;p&gt;A popup widget is created by specifying the &lt;a href="ntqt.html#WidgetFlags"&gt;widget flag&lt;/a&gt; &lt;a href="ntqt.html#WidgetFlags-enum"&gt;WType_Popup&lt;/a&gt; to the widget constructor. A popup widget is also a
 top-level widget.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isPopup"&gt;isPopup&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isPopup"&gt;isPopup&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::isTopLevel</name>
-    <doc href="ntqwidget.html#isTopLevel-prop">
+    <doc href="tqwidget.html#isTopLevel-prop">
 &lt;p&gt;This property holds whether the widget is a top-level widget.
 &lt;p&gt;A top-level widget is a widget which usually has a frame and a
-&lt;a href="ntqwidget.html#caption-prop"&gt;caption (title)&lt;/a&gt;. &lt;a href="ntqwidget.html#isPopup"&gt;Popup&lt;/a&gt; and &lt;a href="ntqwidget.html#isDesktop"&gt;desktop&lt;/a&gt; widgets are also top-level widgets.
-&lt;p&gt; A top-level widget can have a &lt;a href="ntqwidget.html#parentWidget"&gt;parent
+&lt;a href="tqwidget.html#caption-prop"&gt;caption (title)&lt;/a&gt;. &lt;a href="tqwidget.html#isPopup"&gt;Popup&lt;/a&gt; and &lt;a href="tqwidget.html#isDesktop"&gt;desktop&lt;/a&gt; widgets are also top-level widgets.
+&lt;p&gt; A top-level widget can have a &lt;a href="tqwidget.html#parentWidget"&gt;parent
     widget&lt;/a&gt;. It will then be grouped with its parent and deleted
 when the parent is deleted, minimized when the parent is minimized
 etc. If supported by the window manager, it will also have a
@@ -4741,14 +4741,14 @@ common taskbar entry with its parent.
 &lt;p&gt; &lt;a href="ntqdialog.html"&gt;QDialog&lt;/a&gt; and &lt;a href="ntqmainwindow.html"&gt;QMainWindow&lt;/a&gt; widgets are by default top-level, even if
 a parent widget is specified in the constructor. This behavior is
 specified by the &lt;a href="ntqt.html#WidgetFlags-enum"&gt;WType_TopLevel&lt;/a&gt; widget flag.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#topLevelWidget"&gt;topLevelWidget&lt;/a&gt;(), &lt;a href="ntqwidget.html#isDialog-prop"&gt;isDialog&lt;/a&gt;, &lt;a href="ntqwidget.html#isModal-prop"&gt;isModal&lt;/a&gt;, &lt;a href="ntqwidget.html#isPopup-prop"&gt;isPopup&lt;/a&gt;, &lt;a href="ntqwidget.html#isDesktop-prop"&gt;isDesktop&lt;/a&gt;, and &lt;a href="ntqwidget.html#parentWidget"&gt;parentWidget&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#topLevelWidget"&gt;topLevelWidget&lt;/a&gt;(), &lt;a href="tqwidget.html#isDialog-prop"&gt;isDialog&lt;/a&gt;, &lt;a href="tqwidget.html#isModal-prop"&gt;isModal&lt;/a&gt;, &lt;a href="tqwidget.html#isPopup-prop"&gt;isPopup&lt;/a&gt;, &lt;a href="tqwidget.html#isDesktop-prop"&gt;isDesktop&lt;/a&gt;, and &lt;a href="tqwidget.html#parentWidget"&gt;parentWidget&lt;/a&gt;().
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isTopLevel"&gt;isTopLevel&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isTopLevel"&gt;isTopLevel&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::maximized</name>
-    <doc href="ntqwidget.html#maximized-prop">
+    <doc href="tqwidget.html#maximized-prop">
 &lt;p&gt;This property holds whether this widget is maximized.
 &lt;p&gt;This property is only relevant for top-level widgets.
 &lt;p&gt; Note that due to limitations in some window-systems, this does not
@@ -4756,341 +4756,341 @@ always report the expected results (e.g. if the user on X11
 maximizes the window via the window manager, TQt has no way of
 distinguishing this from any other resize). This is expected to
 improve as window manager protocols evolve.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#windowState"&gt;windowState&lt;/a&gt;(), &lt;a href="ntqwidget.html#showMaximized"&gt;showMaximized&lt;/a&gt;(), &lt;a href="ntqwidget.html#visible-prop"&gt;visible&lt;/a&gt;, &lt;a href="ntqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="ntqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="ntqwidget.html#showNormal"&gt;showNormal&lt;/a&gt;(), and &lt;a href="ntqwidget.html#minimized-prop"&gt;minimized&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#windowState"&gt;windowState&lt;/a&gt;(), &lt;a href="tqwidget.html#showMaximized"&gt;showMaximized&lt;/a&gt;(), &lt;a href="tqwidget.html#visible-prop"&gt;visible&lt;/a&gt;, &lt;a href="tqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="tqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="tqwidget.html#showNormal"&gt;showNormal&lt;/a&gt;(), and &lt;a href="tqwidget.html#minimized-prop"&gt;minimized&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isMaximized"&gt;isMaximized&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isMaximized"&gt;isMaximized&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::maximumHeight</name>
-    <doc href="ntqwidget.html#maximumHeight-prop">
+    <doc href="tqwidget.html#maximumHeight-prop">
 &lt;p&gt;This property holds the widget's maximum height.
-&lt;p&gt;This property corresponds to &lt;a href="ntqwidget.html#maximumSize"&gt;maximumSize&lt;/a&gt;().&lt;a href="ntqwidget.html#height"&gt;height&lt;/a&gt;().
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt; and &lt;a href="ntqwidget.html#maximumWidth-prop"&gt;maximumWidth&lt;/a&gt;.
+&lt;p&gt;This property corresponds to &lt;a href="tqwidget.html#maximumSize"&gt;maximumSize&lt;/a&gt;().&lt;a href="tqwidget.html#height"&gt;height&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt; and &lt;a href="tqwidget.html#maximumWidth-prop"&gt;maximumWidth&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setMaximumHeight"&gt;setMaximumHeight&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#maximumHeight"&gt;maximumHeight&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setMaximumHeight"&gt;setMaximumHeight&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#maximumHeight"&gt;maximumHeight&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::maximumSize</name>
-    <doc href="ntqwidget.html#maximumSize-prop">
+    <doc href="tqwidget.html#maximumSize-prop">
 &lt;p&gt;This property holds the widget's maximum size.
 &lt;p&gt;The widget cannot be resized to a larger size than the maximum
 widget size.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#maximumWidth-prop"&gt;maximumWidth&lt;/a&gt;, &lt;a href="ntqwidget.html#maximumHeight-prop"&gt;maximumHeight&lt;/a&gt;, &lt;a href="ntqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;, &lt;a href="ntqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="ntqwidget.html#sizeIncrement-prop"&gt;sizeIncrement&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#maximumWidth-prop"&gt;maximumWidth&lt;/a&gt;, &lt;a href="tqwidget.html#maximumHeight-prop"&gt;maximumHeight&lt;/a&gt;, &lt;a href="tqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;, &lt;a href="tqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="tqwidget.html#sizeIncrement-prop"&gt;sizeIncrement&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setMaximumSize"&gt;setMaximumSize&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#maximumSize"&gt;maximumSize&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setMaximumSize"&gt;setMaximumSize&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#maximumSize"&gt;maximumSize&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::maximumWidth</name>
-    <doc href="ntqwidget.html#maximumWidth-prop">
+    <doc href="tqwidget.html#maximumWidth-prop">
 &lt;p&gt;This property holds the widget's maximum width.
-&lt;p&gt;This property corresponds to &lt;a href="ntqwidget.html#maximumSize"&gt;maximumSize&lt;/a&gt;().&lt;a href="ntqwidget.html#width"&gt;width&lt;/a&gt;().
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt; and &lt;a href="ntqwidget.html#maximumHeight-prop"&gt;maximumHeight&lt;/a&gt;.
+&lt;p&gt;This property corresponds to &lt;a href="tqwidget.html#maximumSize"&gt;maximumSize&lt;/a&gt;().&lt;a href="tqwidget.html#width"&gt;width&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt; and &lt;a href="tqwidget.html#maximumHeight-prop"&gt;maximumHeight&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setMaximumWidth"&gt;setMaximumWidth&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#maximumWidth"&gt;maximumWidth&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setMaximumWidth"&gt;setMaximumWidth&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#maximumWidth"&gt;maximumWidth&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::microFocusHint</name>
-    <doc href="ntqwidget.html#microFocusHint-prop">
+    <doc href="tqwidget.html#microFocusHint-prop">
 &lt;p&gt;This property holds the currently set micro focus hint for this widget.
-&lt;p&gt;See the documentation of &lt;a href="ntqwidget.html#setMicroFocusHint"&gt;setMicroFocusHint&lt;/a&gt;() for more information.
+&lt;p&gt;See the documentation of &lt;a href="tqwidget.html#setMicroFocusHint"&gt;setMicroFocusHint&lt;/a&gt;() for more information.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#microFocusHint"&gt;microFocusHint&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#microFocusHint"&gt;microFocusHint&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::minimized</name>
-    <doc href="ntqwidget.html#minimized-prop">
+    <doc href="tqwidget.html#minimized-prop">
 &lt;p&gt;This property holds whether this widget is minimized (iconified).
 &lt;p&gt;This property is only relevant for top-level widgets.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#showMinimized"&gt;showMinimized&lt;/a&gt;(), &lt;a href="ntqwidget.html#visible-prop"&gt;visible&lt;/a&gt;, &lt;a href="ntqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="ntqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="ntqwidget.html#showNormal"&gt;showNormal&lt;/a&gt;(), and &lt;a href="ntqwidget.html#maximized-prop"&gt;maximized&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#showMinimized"&gt;showMinimized&lt;/a&gt;(), &lt;a href="tqwidget.html#visible-prop"&gt;visible&lt;/a&gt;, &lt;a href="tqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="tqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="tqwidget.html#showNormal"&gt;showNormal&lt;/a&gt;(), and &lt;a href="tqwidget.html#maximized-prop"&gt;maximized&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isMinimized"&gt;isMinimized&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isMinimized"&gt;isMinimized&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::minimumHeight</name>
-    <doc href="ntqwidget.html#minimumHeight-prop">
+    <doc href="tqwidget.html#minimumHeight-prop">
 &lt;p&gt;This property holds the widget's minimum height.
-&lt;p&gt;This property corresponds to &lt;a href="ntqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;().&lt;a href="ntqwidget.html#height"&gt;height&lt;/a&gt;().
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt; and &lt;a href="ntqwidget.html#minimumWidth-prop"&gt;minimumWidth&lt;/a&gt;.
+&lt;p&gt;This property corresponds to &lt;a href="tqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;().&lt;a href="tqwidget.html#height"&gt;height&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt; and &lt;a href="tqwidget.html#minimumWidth-prop"&gt;minimumWidth&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setMinimumHeight"&gt;setMinimumHeight&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#minimumHeight"&gt;minimumHeight&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setMinimumHeight"&gt;setMinimumHeight&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#minimumHeight"&gt;minimumHeight&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::minimumSize</name>
-    <doc href="ntqwidget.html#minimumSize-prop">
+    <doc href="tqwidget.html#minimumSize-prop">
 &lt;p&gt;This property holds the widget's minimum size.
 &lt;p&gt;The widget cannot be resized to a smaller size than the minimum
 widget size. The widget's size is forced to the minimum size if
 the current size is smaller.
 &lt;p&gt; If you use a layout inside the widget, the minimum size will be
-set by the layout and not by &lt;a href="ntqwidget.html#setMinimumSize"&gt;setMinimumSize&lt;/a&gt;(), unless you set the
+set by the layout and not by &lt;a href="tqwidget.html#setMinimumSize"&gt;setMinimumSize&lt;/a&gt;(), unless you set the
 layout's resize mode to QLayout::FreeResize.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#minimumWidth-prop"&gt;minimumWidth&lt;/a&gt;, &lt;a href="ntqwidget.html#minimumHeight-prop"&gt;minimumHeight&lt;/a&gt;, &lt;a href="ntqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;, &lt;a href="ntqwidget.html#sizeIncrement-prop"&gt;sizeIncrement&lt;/a&gt;, and &lt;a href="ntqlayout.html#resizeMode-prop"&gt;QLayout::resizeMode&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#minimumWidth-prop"&gt;minimumWidth&lt;/a&gt;, &lt;a href="tqwidget.html#minimumHeight-prop"&gt;minimumHeight&lt;/a&gt;, &lt;a href="tqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;, &lt;a href="tqwidget.html#sizeIncrement-prop"&gt;sizeIncrement&lt;/a&gt;, and &lt;a href="ntqlayout.html#resizeMode-prop"&gt;QLayout::resizeMode&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setMinimumSize"&gt;setMinimumSize&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setMinimumSize"&gt;setMinimumSize&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::minimumSizeHint</name>
-    <doc href="ntqwidget.html#minimumSizeHint-prop">
+    <doc href="tqwidget.html#minimumSizeHint-prop">
 &lt;p&gt;This property holds the recommended minimum size for the widget.
 &lt;p&gt;If the value of this property is an invalid size, no minimum size
 is recommended.
-&lt;p&gt; The default implementation of &lt;a href="ntqwidget.html#minimumSizeHint"&gt;minimumSizeHint&lt;/a&gt;() returns an invalid
+&lt;p&gt; The default implementation of &lt;a href="tqwidget.html#minimumSizeHint"&gt;minimumSizeHint&lt;/a&gt;() returns an invalid
 size if there is no layout for this widget, and returns the
 layout's minimum size otherwise. Most built-in widgets reimplement
 minimumSizeHint().
 &lt;p&gt; &lt;a href="ntqlayout.html"&gt;QLayout&lt;/a&gt; will never resize a widget to a size smaller than
 minimumSizeHint.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqsize.html#isValid"&gt;QSize::isValid&lt;/a&gt;(), &lt;a href="ntqwidget.html#size-prop"&gt;size&lt;/a&gt;, &lt;a href="ntqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="ntqwidget.html#sizePolicy-prop"&gt;sizePolicy&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqsize.html#isValid"&gt;QSize::isValid&lt;/a&gt;(), &lt;a href="tqwidget.html#size-prop"&gt;size&lt;/a&gt;, &lt;a href="tqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="tqwidget.html#sizePolicy-prop"&gt;sizePolicy&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#minimumSizeHint"&gt;minimumSizeHint&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#minimumSizeHint"&gt;minimumSizeHint&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::minimumWidth</name>
-    <doc href="ntqwidget.html#minimumWidth-prop">
+    <doc href="tqwidget.html#minimumWidth-prop">
 &lt;p&gt;This property holds the widget's minimum width.
-&lt;p&gt;This property corresponds to &lt;a href="ntqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;().&lt;a href="ntqwidget.html#width"&gt;width&lt;/a&gt;().
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt; and &lt;a href="ntqwidget.html#minimumHeight-prop"&gt;minimumHeight&lt;/a&gt;.
+&lt;p&gt;This property corresponds to &lt;a href="tqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;().&lt;a href="tqwidget.html#width"&gt;width&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt; and &lt;a href="tqwidget.html#minimumHeight-prop"&gt;minimumHeight&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setMinimumWidth"&gt;setMinimumWidth&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#minimumWidth"&gt;minimumWidth&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setMinimumWidth"&gt;setMinimumWidth&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#minimumWidth"&gt;minimumWidth&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::mouseTracking</name>
-    <doc href="ntqwidget.html#mouseTracking-prop">
+    <doc href="tqwidget.html#mouseTracking-prop">
 &lt;p&gt;This property holds whether mouse tracking is enabled for the widget.
 &lt;p&gt;If mouse tracking is disabled (the default), the widget only
 receives mouse move events when at least one mouse button is
 pressed while the mouse is being moved.
 &lt;p&gt; If mouse tracking is enabled, the widget receives mouse move
 events even if no buttons are pressed.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#mouseMoveEvent"&gt;mouseMoveEvent&lt;/a&gt;() and &lt;a href="ntqapplication.html#setGlobalMouseTracking"&gt;QApplication::setGlobalMouseTracking&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#mouseMoveEvent"&gt;mouseMoveEvent&lt;/a&gt;() and &lt;a href="ntqapplication.html#setGlobalMouseTracking"&gt;QApplication::setGlobalMouseTracking&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setMouseTracking"&gt;setMouseTracking&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#hasMouseTracking"&gt;hasMouseTracking&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setMouseTracking"&gt;setMouseTracking&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#hasMouseTracking"&gt;hasMouseTracking&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::ownCursor</name>
-    <doc href="ntqwidget.html#ownCursor-prop">
+    <doc href="tqwidget.html#ownCursor-prop">
 &lt;p&gt;This property holds whether the widget uses its own cursor.
 &lt;p&gt;If FALSE, the widget uses its parent widget's cursor.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#cursor-prop"&gt;cursor&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#cursor-prop"&gt;cursor&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#ownCursor"&gt;ownCursor&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#ownCursor"&gt;ownCursor&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::ownFont</name>
-    <doc href="ntqwidget.html#ownFont-prop">
+    <doc href="tqwidget.html#ownFont-prop">
 &lt;p&gt;This property holds whether the widget uses its own font.
 &lt;p&gt;If FALSE, the widget uses its parent widget's font.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#font-prop"&gt;font&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#font-prop"&gt;font&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#ownFont"&gt;ownFont&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#ownFont"&gt;ownFont&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::ownPalette</name>
-    <doc href="ntqwidget.html#ownPalette-prop">
+    <doc href="tqwidget.html#ownPalette-prop">
 &lt;p&gt;This property holds whether the widget uses its own palette.
 &lt;p&gt;If FALSE, the widget uses its parent widget's palette.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#palette-prop"&gt;palette&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#palette-prop"&gt;palette&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#ownPalette"&gt;ownPalette&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#ownPalette"&gt;ownPalette&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::palette</name>
-    <doc href="ntqwidget.html#palette-prop">
+    <doc href="tqwidget.html#palette-prop">
 &lt;p&gt;This property holds the widget's palette.
-&lt;p&gt;As long as no special palette has been set, or after &lt;a href="ntqwidget.html#unsetPalette"&gt;unsetPalette&lt;/a&gt;()
+&lt;p&gt;As long as no special palette has been set, or after &lt;a href="tqwidget.html#unsetPalette"&gt;unsetPalette&lt;/a&gt;()
 has been called, this is either a special palette for the widget
 class, the parent's palette or (if this widget is a top level
 widget), the default application palette.
 &lt;p&gt; Instead of defining an entirely new palette, you can also use the
-&lt;a href="ntqwidget.html#paletteBackgroundColor-prop"&gt;paletteBackgroundColor&lt;/a&gt;,
-&lt;a href="ntqwidget.html#paletteBackgroundPixmap-prop"&gt;paletteBackgroundPixmap&lt;/a&gt; and
-&lt;a href="ntqwidget.html#paletteForegroundColor-prop"&gt;paletteForegroundColor&lt;/a&gt;
+&lt;a href="tqwidget.html#paletteBackgroundColor-prop"&gt;paletteBackgroundColor&lt;/a&gt;,
+&lt;a href="tqwidget.html#paletteBackgroundPixmap-prop"&gt;paletteBackgroundPixmap&lt;/a&gt; and
+&lt;a href="tqwidget.html#paletteForegroundColor-prop"&gt;paletteForegroundColor&lt;/a&gt;
 convenience properties to change a widget's
 background and foreground appearance only.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#ownPalette-prop"&gt;ownPalette&lt;/a&gt;, &lt;a href="ntqwidget.html#colorGroup-prop"&gt;colorGroup&lt;/a&gt;, and &lt;a href="ntqapplication.html#palette"&gt;QApplication::palette&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#ownPalette-prop"&gt;ownPalette&lt;/a&gt;, &lt;a href="tqwidget.html#colorGroup-prop"&gt;colorGroup&lt;/a&gt;, and &lt;a href="ntqapplication.html#palette"&gt;QApplication::palette&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setPalette"&gt;setPalette&lt;/a&gt;(), get this property's value with &lt;a href="ntqwidget.html#palette"&gt;palette&lt;/a&gt;(), and reset this property's value with &lt;a href="ntqwidget.html#unsetPalette"&gt;unsetPalette&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setPalette"&gt;setPalette&lt;/a&gt;(), get this property's value with &lt;a href="tqwidget.html#palette"&gt;palette&lt;/a&gt;(), and reset this property's value with &lt;a href="tqwidget.html#unsetPalette"&gt;unsetPalette&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::paletteBackgroundColor</name>
-    <doc href="ntqwidget.html#paletteBackgroundColor-prop">
+    <doc href="tqwidget.html#paletteBackgroundColor-prop">
 &lt;p&gt;This property holds the background color of the widget.
 &lt;p&gt;The palette background color is usually set implicitly by
-&lt;a href="ntqwidget.html#setBackgroundMode"&gt;setBackgroundMode&lt;/a&gt;(), although it can also be set explicitly by
-&lt;a href="ntqwidget.html#setPaletteBackgroundColor"&gt;setPaletteBackgroundColor&lt;/a&gt;(). setPaletteBackgroundColor() is a
+&lt;a href="tqwidget.html#setBackgroundMode"&gt;setBackgroundMode&lt;/a&gt;(), although it can also be set explicitly by
+&lt;a href="tqwidget.html#setPaletteBackgroundColor"&gt;setPaletteBackgroundColor&lt;/a&gt;(). setPaletteBackgroundColor() is a
 convenience function that creates and sets a modified &lt;a href="ntqpalette.html"&gt;QPalette&lt;/a&gt;
-with &lt;a href="ntqwidget.html#setPalette"&gt;setPalette&lt;/a&gt;(). The palette is modified according to the
+with &lt;a href="tqwidget.html#setPalette"&gt;setPalette&lt;/a&gt;(). The palette is modified according to the
 widget's background mode. For example, if the background mode is
 &lt;a href="ntqt.html#BackgroundMode-enum"&gt;PaletteButton&lt;/a&gt; the color used for the palette's &lt;a href="qcolorgroup.html#ColorRole-enum"&gt;QColorGroup::Button&lt;/a&gt; color entry is set.
 &lt;p&gt; If there is a background pixmap (set using
-&lt;a href="ntqwidget.html#setPaletteBackgroundPixmap"&gt;setPaletteBackgroundPixmap&lt;/a&gt;()), then the return value of this
+&lt;a href="tqwidget.html#setPaletteBackgroundPixmap"&gt;setPaletteBackgroundPixmap&lt;/a&gt;()), then the return value of this
 function is indeterminate.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#paletteBackgroundPixmap-prop"&gt;paletteBackgroundPixmap&lt;/a&gt;, &lt;a href="ntqwidget.html#paletteForegroundColor-prop"&gt;paletteForegroundColor&lt;/a&gt;, &lt;a href="ntqwidget.html#palette-prop"&gt;palette&lt;/a&gt;, and &lt;a href="ntqwidget.html#colorGroup-prop"&gt;colorGroup&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#paletteBackgroundPixmap-prop"&gt;paletteBackgroundPixmap&lt;/a&gt;, &lt;a href="tqwidget.html#paletteForegroundColor-prop"&gt;paletteForegroundColor&lt;/a&gt;, &lt;a href="tqwidget.html#palette-prop"&gt;palette&lt;/a&gt;, and &lt;a href="tqwidget.html#colorGroup-prop"&gt;colorGroup&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setPaletteBackgroundColor"&gt;setPaletteBackgroundColor&lt;/a&gt;(), get this property's value with &lt;a href="ntqwidget.html#paletteBackgroundColor"&gt;paletteBackgroundColor&lt;/a&gt;(), and reset this property's value with &lt;a href="ntqwidget.html#unsetPalette"&gt;unsetPalette&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setPaletteBackgroundColor"&gt;setPaletteBackgroundColor&lt;/a&gt;(), get this property's value with &lt;a href="tqwidget.html#paletteBackgroundColor"&gt;paletteBackgroundColor&lt;/a&gt;(), and reset this property's value with &lt;a href="tqwidget.html#unsetPalette"&gt;unsetPalette&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::paletteBackgroundPixmap</name>
-    <doc href="ntqwidget.html#paletteBackgroundPixmap-prop">
+    <doc href="tqwidget.html#paletteBackgroundPixmap-prop">
 &lt;p&gt;This property holds the background pixmap of the widget.
 &lt;p&gt;The palette background pixmap is usually set implicitly by
-&lt;a href="ntqwidget.html#setBackgroundMode"&gt;setBackgroundMode&lt;/a&gt;(), although it can also be set explicitly by
-&lt;a href="ntqwidget.html#setPaletteBackgroundPixmap"&gt;setPaletteBackgroundPixmap&lt;/a&gt;(). setPaletteBackgroundPixmap() is a
+&lt;a href="tqwidget.html#setBackgroundMode"&gt;setBackgroundMode&lt;/a&gt;(), although it can also be set explicitly by
+&lt;a href="tqwidget.html#setPaletteBackgroundPixmap"&gt;setPaletteBackgroundPixmap&lt;/a&gt;(). setPaletteBackgroundPixmap() is a
 convenience function that creates and sets a modified &lt;a href="ntqpalette.html"&gt;QPalette&lt;/a&gt;
-with &lt;a href="ntqwidget.html#setPalette"&gt;setPalette&lt;/a&gt;(). The palette is modified according to the
+with &lt;a href="tqwidget.html#setPalette"&gt;setPalette&lt;/a&gt;(). The palette is modified according to the
 widget's background mode. For example, if the background mode is
 &lt;a href="ntqt.html#BackgroundMode-enum"&gt;PaletteButton&lt;/a&gt; the pixmap used for the palette's
 &lt;a href="qcolorgroup.html#ColorRole-enum"&gt;QColorGroup::Button&lt;/a&gt; color entry is set.
 &lt;p&gt; If there is a plain background color (set using
-&lt;a href="ntqwidget.html#setPaletteBackgroundColor"&gt;setPaletteBackgroundColor&lt;/a&gt;()), then this function returns 0.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#paletteBackgroundColor-prop"&gt;paletteBackgroundColor&lt;/a&gt;, &lt;a href="ntqwidget.html#paletteForegroundColor-prop"&gt;paletteForegroundColor&lt;/a&gt;, &lt;a href="ntqwidget.html#palette-prop"&gt;palette&lt;/a&gt;, and &lt;a href="ntqwidget.html#colorGroup-prop"&gt;colorGroup&lt;/a&gt;.
+&lt;a href="tqwidget.html#setPaletteBackgroundColor"&gt;setPaletteBackgroundColor&lt;/a&gt;()), then this function returns 0.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#paletteBackgroundColor-prop"&gt;paletteBackgroundColor&lt;/a&gt;, &lt;a href="tqwidget.html#paletteForegroundColor-prop"&gt;paletteForegroundColor&lt;/a&gt;, &lt;a href="tqwidget.html#palette-prop"&gt;palette&lt;/a&gt;, and &lt;a href="tqwidget.html#colorGroup-prop"&gt;colorGroup&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setPaletteBackgroundPixmap"&gt;setPaletteBackgroundPixmap&lt;/a&gt;(), get this property's value with &lt;a href="ntqwidget.html#paletteBackgroundPixmap"&gt;paletteBackgroundPixmap&lt;/a&gt;(), and reset this property's value with &lt;a href="ntqwidget.html#unsetPalette"&gt;unsetPalette&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setPaletteBackgroundPixmap"&gt;setPaletteBackgroundPixmap&lt;/a&gt;(), get this property's value with &lt;a href="tqwidget.html#paletteBackgroundPixmap"&gt;paletteBackgroundPixmap&lt;/a&gt;(), and reset this property's value with &lt;a href="tqwidget.html#unsetPalette"&gt;unsetPalette&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::paletteForegroundColor</name>
-    <doc href="ntqwidget.html#paletteForegroundColor-prop">
+    <doc href="tqwidget.html#paletteForegroundColor-prop">
 &lt;p&gt;This property holds the foreground color of the widget.
 &lt;p&gt;setPaletteForegroundColor() is a convenience function that creates
-and sets a modified &lt;a href="ntqpalette.html"&gt;QPalette&lt;/a&gt; with &lt;a href="ntqwidget.html#setPalette"&gt;setPalette&lt;/a&gt;(). The palette is
+and sets a modified &lt;a href="ntqpalette.html"&gt;QPalette&lt;/a&gt; with &lt;a href="tqwidget.html#setPalette"&gt;setPalette&lt;/a&gt;(). The palette is
 modified according to the widget's &lt;em&gt;background mode&lt;/em&gt;. For
 example, if the background mode is &lt;a href="ntqt.html#BackgroundMode-enum"&gt;PaletteButton&lt;/a&gt; the palette entry
 &lt;a href="qcolorgroup.html#ColorRole-enum"&gt;QColorGroup::ButtonText&lt;/a&gt; is set to color.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#palette-prop"&gt;palette&lt;/a&gt;, &lt;a href="ntqapplication.html#setPalette"&gt;QApplication::setPalette&lt;/a&gt;(), &lt;a href="ntqwidget.html#backgroundMode-prop"&gt;backgroundMode&lt;/a&gt;, &lt;a href="ntqwidget.html#foregroundColor"&gt;foregroundColor&lt;/a&gt;(), &lt;a href="ntqwidget.html#backgroundMode-prop"&gt;backgroundMode&lt;/a&gt;, and &lt;a href="ntqwidget.html#setEraseColor"&gt;setEraseColor&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#palette-prop"&gt;palette&lt;/a&gt;, &lt;a href="ntqapplication.html#setPalette"&gt;QApplication::setPalette&lt;/a&gt;(), &lt;a href="tqwidget.html#backgroundMode-prop"&gt;backgroundMode&lt;/a&gt;, &lt;a href="tqwidget.html#foregroundColor"&gt;foregroundColor&lt;/a&gt;(), &lt;a href="tqwidget.html#backgroundMode-prop"&gt;backgroundMode&lt;/a&gt;, and &lt;a href="tqwidget.html#setEraseColor"&gt;setEraseColor&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setPaletteForegroundColor"&gt;setPaletteForegroundColor&lt;/a&gt;(), get this property's value with &lt;a href="ntqwidget.html#paletteForegroundColor"&gt;paletteForegroundColor&lt;/a&gt;(), and reset this property's value with &lt;a href="ntqwidget.html#unsetPalette"&gt;unsetPalette&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setPaletteForegroundColor"&gt;setPaletteForegroundColor&lt;/a&gt;(), get this property's value with &lt;a href="tqwidget.html#paletteForegroundColor"&gt;paletteForegroundColor&lt;/a&gt;(), and reset this property's value with &lt;a href="tqwidget.html#unsetPalette"&gt;unsetPalette&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::pos</name>
-    <doc href="ntqwidget.html#pos-prop">
+    <doc href="tqwidget.html#pos-prop">
 &lt;p&gt;This property holds the position of the widget within its parent widget.
 &lt;p&gt;If the widget is a top-level widget, the position is that of the
 widget on the desktop, including its frame.
 &lt;p&gt; When changing the position, the widget, if visible, receives a
-move event (&lt;a href="ntqwidget.html#moveEvent"&gt;moveEvent&lt;/a&gt;()) immediately. If the widget is not
+move event (&lt;a href="tqwidget.html#moveEvent"&gt;moveEvent&lt;/a&gt;()) immediately. If the widget is not
 currently visible, it is guaranteed to receive an event before it
 is shown.
-&lt;p&gt; &lt;a href="ntqwidget.html#move"&gt;move&lt;/a&gt;() is virtual, and all other overloaded move() implementations
+&lt;p&gt; &lt;a href="tqwidget.html#move"&gt;move&lt;/a&gt;() is virtual, and all other overloaded move() implementations
 in TQt call it.
-&lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Calling move() or &lt;a href="ntqwidget.html#setGeometry"&gt;setGeometry&lt;/a&gt;() inside moveEvent() can
+&lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Calling move() or &lt;a href="tqwidget.html#setGeometry"&gt;setGeometry&lt;/a&gt;() inside moveEvent() can
 lead to infinite recursion.
 &lt;p&gt; See the &lt;a href="geometry.html"&gt;Window Geometry documentation&lt;/a&gt;
 for an overview of top-level widget geometry.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#frameGeometry-prop"&gt;frameGeometry&lt;/a&gt;, &lt;a href="ntqwidget.html#size-prop"&gt;size&lt;/a&gt;, &lt;a href="ntqwidget.html#x-prop"&gt;x&lt;/a&gt;, and &lt;a href="ntqwidget.html#y-prop"&gt;y&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#frameGeometry-prop"&gt;frameGeometry&lt;/a&gt;, &lt;a href="tqwidget.html#size-prop"&gt;size&lt;/a&gt;, &lt;a href="tqwidget.html#x-prop"&gt;x&lt;/a&gt;, and &lt;a href="tqwidget.html#y-prop"&gt;y&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#move"&gt;move&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#pos"&gt;pos&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#move"&gt;move&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#pos"&gt;pos&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::rect</name>
-    <doc href="ntqwidget.html#rect-prop">
+    <doc href="tqwidget.html#rect-prop">
 &lt;p&gt;This property holds the internal geometry of the widget excluding any window frame.
-&lt;p&gt;The rect property equals &lt;a href="ntqrect.html"&gt;QRect&lt;/a&gt;(0, 0, &lt;a href="ntqwidget.html#width"&gt;width&lt;/a&gt;(), &lt;a href="ntqwidget.html#height"&gt;height&lt;/a&gt;()).
+&lt;p&gt;The rect property equals &lt;a href="ntqrect.html"&gt;QRect&lt;/a&gt;(0, 0, &lt;a href="tqwidget.html#width"&gt;width&lt;/a&gt;(), &lt;a href="tqwidget.html#height"&gt;height&lt;/a&gt;()).
 &lt;p&gt; See the &lt;a href="geometry.html"&gt;Window Geometry documentation&lt;/a&gt;
 for an overview of top-level widget geometry.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#size-prop"&gt;size&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#size-prop"&gt;size&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#rect"&gt;rect&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#rect"&gt;rect&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::shown</name>
-    <doc href="ntqwidget.html#shown-prop">
+    <doc href="tqwidget.html#shown-prop">
 &lt;p&gt;This property holds whether the widget is shown.
 &lt;p&gt;If TRUE, the widget is visible or would become visible if all its
 ancestors became visible.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="ntqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="ntqwidget.html#visible-prop"&gt;visible&lt;/a&gt;, &lt;a href="ntqwidget.html#isVisibleTo"&gt;isVisibleTo&lt;/a&gt;(), and &lt;a href="ntqwidget.html#hidden-prop"&gt;hidden&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="tqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="tqwidget.html#visible-prop"&gt;visible&lt;/a&gt;, &lt;a href="tqwidget.html#isVisibleTo"&gt;isVisibleTo&lt;/a&gt;(), and &lt;a href="tqwidget.html#hidden-prop"&gt;hidden&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setShown"&gt;setShown&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#isShown"&gt;isShown&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setShown"&gt;setShown&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#isShown"&gt;isShown&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::size</name>
-    <doc href="ntqwidget.html#size-prop">
+    <doc href="tqwidget.html#size-prop">
 &lt;p&gt;This property holds the size of the widget excluding any window frame.
 &lt;p&gt;When resizing, the widget, if visible, receives a resize event
-(&lt;a href="ntqwidget.html#resizeEvent"&gt;resizeEvent&lt;/a&gt;()) immediately. If the widget is not currently
+(&lt;a href="tqwidget.html#resizeEvent"&gt;resizeEvent&lt;/a&gt;()) immediately. If the widget is not currently
 visible, it is guaranteed to receive an event before it is shown.
 &lt;p&gt; The size is adjusted if it lies outside the range defined by
-&lt;a href="ntqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;() and &lt;a href="ntqwidget.html#maximumSize"&gt;maximumSize&lt;/a&gt;(). Furthermore, the size is always
+&lt;a href="tqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;() and &lt;a href="tqwidget.html#maximumSize"&gt;maximumSize&lt;/a&gt;(). Furthermore, the size is always
 at least &lt;a href="ntqsize.html"&gt;QSize&lt;/a&gt;(1, 1). For toplevel widgets, the minimum size
 might be larger, depending on the window manager.
 &lt;p&gt; If you want a top-level window to have a fixed size, call
 setResizeMode( QLayout::FreeResize ) on its layout.
-&lt;p&gt; &lt;a href="ntqwidget.html#resize"&gt;resize&lt;/a&gt;() is virtual, and all other overloaded resize()
+&lt;p&gt; &lt;a href="tqwidget.html#resize"&gt;resize&lt;/a&gt;() is virtual, and all other overloaded resize()
 implementations in TQt call it.
-&lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Calling resize() or &lt;a href="ntqwidget.html#setGeometry"&gt;setGeometry&lt;/a&gt;() inside resizeEvent() can
+&lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Calling resize() or &lt;a href="tqwidget.html#setGeometry"&gt;setGeometry&lt;/a&gt;() inside resizeEvent() can
 lead to infinite recursion.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#pos-prop"&gt;pos&lt;/a&gt;, &lt;a href="ntqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;, &lt;a href="ntqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, &lt;a href="ntqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;, and &lt;a href="ntqwidget.html#resizeEvent"&gt;resizeEvent&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#pos-prop"&gt;pos&lt;/a&gt;, &lt;a href="tqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;, &lt;a href="tqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, &lt;a href="tqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;, and &lt;a href="tqwidget.html#resizeEvent"&gt;resizeEvent&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#resize"&gt;resize&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#size"&gt;size&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#resize"&gt;resize&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#size"&gt;size&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::sizeHint</name>
-    <doc href="ntqwidget.html#sizeHint-prop">
+    <doc href="tqwidget.html#sizeHint-prop">
 &lt;p&gt;This property holds the recommended size for the widget.
 &lt;p&gt;If the value of this property is an invalid size, no size is
 recommended.
-&lt;p&gt; The default implementation of &lt;a href="ntqwidget.html#sizeHint"&gt;sizeHint&lt;/a&gt;() returns an invalid size
+&lt;p&gt; The default implementation of &lt;a href="tqwidget.html#sizeHint"&gt;sizeHint&lt;/a&gt;() returns an invalid size
 if there is no layout for this widget, and returns the layout's
 preferred size otherwise.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqsize.html#isValid"&gt;QSize::isValid&lt;/a&gt;(), &lt;a href="ntqwidget.html#minimumSizeHint-prop"&gt;minimumSizeHint&lt;/a&gt;, &lt;a href="ntqwidget.html#sizePolicy-prop"&gt;sizePolicy&lt;/a&gt;, &lt;a href="ntqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="ntqwidget.html#updateGeometry"&gt;updateGeometry&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqsize.html#isValid"&gt;QSize::isValid&lt;/a&gt;(), &lt;a href="tqwidget.html#minimumSizeHint-prop"&gt;minimumSizeHint&lt;/a&gt;, &lt;a href="tqwidget.html#sizePolicy-prop"&gt;sizePolicy&lt;/a&gt;, &lt;a href="tqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="tqwidget.html#updateGeometry"&gt;updateGeometry&lt;/a&gt;().
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#sizeHint"&gt;sizeHint&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#sizeHint"&gt;sizeHint&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::sizeIncrement</name>
-    <doc href="ntqwidget.html#sizeIncrement-prop">
+    <doc href="tqwidget.html#sizeIncrement-prop">
 &lt;p&gt;This property holds the size increment of the widget.
 &lt;p&gt;When the user resizes the window, the size will move in steps of
-&lt;a href="ntqwidget.html#sizeIncrement"&gt;sizeIncrement&lt;/a&gt;().&lt;a href="ntqwidget.html#width"&gt;width&lt;/a&gt;() pixels horizontally and
-sizeIncrement.&lt;a href="ntqwidget.html#height"&gt;height&lt;/a&gt;() pixels vertically, with &lt;a href="ntqwidget.html#baseSize"&gt;baseSize&lt;/a&gt;() as the
+&lt;a href="tqwidget.html#sizeIncrement"&gt;sizeIncrement&lt;/a&gt;().&lt;a href="tqwidget.html#width"&gt;width&lt;/a&gt;() pixels horizontally and
+sizeIncrement.&lt;a href="tqwidget.html#height"&gt;height&lt;/a&gt;() pixels vertically, with &lt;a href="tqwidget.html#baseSize"&gt;baseSize&lt;/a&gt;() as the
 basis. Preferred widget sizes are for non-negative integers &lt;em&gt;i&lt;/em&gt;
 and &lt;em&gt;j&lt;/em&gt;:
 &lt;pre&gt;
-        &lt;a href="ntqwidget.html#width-prop"&gt;width&lt;/a&gt; = &lt;a href="ntqwidget.html#baseSize"&gt;baseSize&lt;/a&gt;().width() + i * sizeIncrement().width();
-        &lt;a href="ntqwidget.html#height-prop"&gt;height&lt;/a&gt; = &lt;a href="ntqwidget.html#baseSize"&gt;baseSize&lt;/a&gt;().height() + j * sizeIncrement().height();
+        &lt;a href="tqwidget.html#width-prop"&gt;width&lt;/a&gt; = &lt;a href="tqwidget.html#baseSize"&gt;baseSize&lt;/a&gt;().width() + i * sizeIncrement().width();
+        &lt;a href="tqwidget.html#height-prop"&gt;height&lt;/a&gt; = &lt;a href="tqwidget.html#baseSize"&gt;baseSize&lt;/a&gt;().height() + j * sizeIncrement().height();
     &lt;/pre&gt;
  
 &lt;p&gt; Note that while you can set the size increment for all widgets, it
 only affects top-level widgets.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; The size increment has no effect under Windows, and may
 be disregarded by the window manager on X.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#size-prop"&gt;size&lt;/a&gt;, &lt;a href="ntqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="ntqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#size-prop"&gt;size&lt;/a&gt;, &lt;a href="tqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="tqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setSizeIncrement"&gt;setSizeIncrement&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#sizeIncrement"&gt;sizeIncrement&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setSizeIncrement"&gt;setSizeIncrement&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#sizeIncrement"&gt;sizeIncrement&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::sizePolicy</name>
-    <doc href="ntqwidget.html#sizePolicy-prop">
+    <doc href="tqwidget.html#sizePolicy-prop">
 &lt;p&gt;This property holds the default layout behavior of the widget.
 &lt;p&gt;If there is a &lt;a href="ntqlayout.html"&gt;QLayout&lt;/a&gt; that manages this widget's children, the
 size policy specified by that layout is used. If there is no such
 QLayout, the result of this function is used.
 &lt;p&gt; The default policy is Preferred/Preferred, which means that the
 widget can be freely resized, but prefers to be the size
-&lt;a href="ntqwidget.html#sizeHint"&gt;sizeHint&lt;/a&gt;() returns. Button-like widgets set the size policy to
+&lt;a href="tqwidget.html#sizeHint"&gt;sizeHint&lt;/a&gt;() returns. Button-like widgets set the size policy to
 specify that they may stretch horizontally, but are fixed
 vertically. The same applies to lineedit controls (such as
 &lt;a href="ntqlineedit.html"&gt;QLineEdit&lt;/a&gt;, &lt;a href="ntqspinbox.html"&gt;QSpinBox&lt;/a&gt; or an editable &lt;a href="ntqcombobox.html"&gt;QComboBox&lt;/a&gt;) and other
@@ -5102,54 +5102,54 @@ respective direction only. Widgets that can provide scrollbars
 (usually subclasses of &lt;a href="ntqscrollview.html"&gt;QScrollView&lt;/a&gt;) tend to specify that they can
 use additional space, and that they can make do with less than
 sizeHint().
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#sizeHint-prop"&gt;sizeHint&lt;/a&gt;, &lt;a href="ntqlayout.html"&gt;QLayout&lt;/a&gt;, &lt;a href="ntqsizepolicy.html"&gt;QSizePolicy&lt;/a&gt;, and &lt;a href="ntqwidget.html#updateGeometry"&gt;updateGeometry&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#sizeHint-prop"&gt;sizeHint&lt;/a&gt;, &lt;a href="ntqlayout.html"&gt;QLayout&lt;/a&gt;, &lt;a href="ntqsizepolicy.html"&gt;QSizePolicy&lt;/a&gt;, and &lt;a href="tqwidget.html#updateGeometry"&gt;updateGeometry&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setSizePolicy"&gt;setSizePolicy&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#sizePolicy"&gt;sizePolicy&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setSizePolicy"&gt;setSizePolicy&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#sizePolicy"&gt;sizePolicy&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::underMouse</name>
-    <doc href="ntqwidget.html#underMouse-prop">
+    <doc href="tqwidget.html#underMouse-prop">
 &lt;p&gt;This property holds whether the widget is under the mouse cursor.
 &lt;p&gt;This value is not updated properly during drag and drop
 operations.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqevent.html#Type-enum"&gt;QEvent::Enter&lt;/a&gt; and &lt;a href="ntqevent.html#Type-enum"&gt;QEvent::Leave&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#hasMouse"&gt;hasMouse&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#hasMouse"&gt;hasMouse&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::updatesEnabled</name>
-    <doc href="ntqwidget.html#updatesEnabled-prop">
+    <doc href="tqwidget.html#updatesEnabled-prop">
 &lt;p&gt;This property holds whether updates are enabled.
-&lt;p&gt;Calling &lt;a href="ntqwidget.html#update"&gt;update&lt;/a&gt;() and &lt;a href="ntqwidget.html#repaint"&gt;repaint&lt;/a&gt;() has no effect if updates are
+&lt;p&gt;Calling &lt;a href="tqwidget.html#update"&gt;update&lt;/a&gt;() and &lt;a href="tqwidget.html#repaint"&gt;repaint&lt;/a&gt;() has no effect if updates are
 disabled. Paint events from the window system are processed
 normally even if updates are disabled.
-&lt;p&gt; &lt;a href="ntqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;() is normally used to disable updates for a
+&lt;p&gt; &lt;a href="tqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;() is normally used to disable updates for a
 short period of time, for instance to avoid screen flicker during
 large changes.
 &lt;p&gt; Example:
 &lt;pre&gt;
-        &lt;a href="ntqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;( FALSE );
+        &lt;a href="tqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;( FALSE );
         bigVisualChanges();
-        &lt;a href="ntqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;( TRUE );
-        &lt;a href="ntqwidget.html#repaint"&gt;repaint&lt;/a&gt;();
+        &lt;a href="tqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;( TRUE );
+        &lt;a href="tqwidget.html#repaint"&gt;repaint&lt;/a&gt;();
     &lt;/pre&gt;
  
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#update"&gt;update&lt;/a&gt;(), &lt;a href="ntqwidget.html#repaint"&gt;repaint&lt;/a&gt;(), and &lt;a href="ntqwidget.html#paintEvent"&gt;paintEvent&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#update"&gt;update&lt;/a&gt;(), &lt;a href="tqwidget.html#repaint"&gt;repaint&lt;/a&gt;(), and &lt;a href="tqwidget.html#paintEvent"&gt;paintEvent&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#isUpdatesEnabled"&gt;isUpdatesEnabled&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#isUpdatesEnabled"&gt;isUpdatesEnabled&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::visible</name>
-    <doc href="ntqwidget.html#visible-prop">
+    <doc href="tqwidget.html#visible-prop">
 &lt;p&gt;This property holds whether the widget is visible.
-&lt;p&gt;Calling &lt;a href="ntqwidget.html#show"&gt;show&lt;/a&gt;() sets the widget to visible status if all its parent
+&lt;p&gt;Calling &lt;a href="tqwidget.html#show"&gt;show&lt;/a&gt;() sets the widget to visible status if all its parent
 widgets up to the top-level widget are visible. If an ancestor is
 not visible, the widget won't become visible until all its
 ancestors are shown.
-&lt;p&gt; Calling &lt;a href="ntqwidget.html#hide"&gt;hide&lt;/a&gt;() hides a widget explicitly. An explicitly hidden
+&lt;p&gt; Calling &lt;a href="tqwidget.html#hide"&gt;hide&lt;/a&gt;() hides a widget explicitly. An explicitly hidden
 widget will never become visible, even if all its ancestors become
 visible, unless you show it.
 &lt;p&gt; A widget receives show and hide events when its visibility status
@@ -5165,36 +5165,36 @@ receives spontaneous show and hide events when its mapping status
 is changed by the window system, e.g. a spontaneous hide event
 when the user minimizes the window, and a spontaneous show event
 when the window is restored again.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="ntqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="ntqwidget.html#hidden-prop"&gt;hidden&lt;/a&gt;, &lt;a href="ntqwidget.html#isVisibleTo"&gt;isVisibleTo&lt;/a&gt;(), &lt;a href="ntqwidget.html#minimized-prop"&gt;minimized&lt;/a&gt;, &lt;a href="ntqwidget.html#showEvent"&gt;showEvent&lt;/a&gt;(), and &lt;a href="ntqwidget.html#hideEvent"&gt;hideEvent&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="tqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="tqwidget.html#hidden-prop"&gt;hidden&lt;/a&gt;, &lt;a href="tqwidget.html#isVisibleTo"&gt;isVisibleTo&lt;/a&gt;(), &lt;a href="tqwidget.html#minimized-prop"&gt;minimized&lt;/a&gt;, &lt;a href="tqwidget.html#showEvent"&gt;showEvent&lt;/a&gt;(), and &lt;a href="tqwidget.html#hideEvent"&gt;hideEvent&lt;/a&gt;().
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#isVisible"&gt;isVisible&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isVisible"&gt;isVisible&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::visibleRect</name>
-    <doc href="ntqwidget.html#visibleRect-prop">
+    <doc href="tqwidget.html#visibleRect-prop">
 &lt;p&gt;This property holds the visible rectangle.
 &lt;p&gt;&lt;b&gt;This property is obsolete.&lt;/b&gt; It is provided to keep old source working. We strongly advise against using it in new code.
-&lt;p&gt; No longer necessary, you can simply call &lt;a href="ntqwidget.html#repaint"&gt;repaint&lt;/a&gt;(). If you do not
-need the rectangle for repaint(), use &lt;a href="ntqwidget.html#clipRegion"&gt;clipRegion&lt;/a&gt;() instead.
+&lt;p&gt; No longer necessary, you can simply call &lt;a href="tqwidget.html#repaint"&gt;repaint&lt;/a&gt;(). If you do not
+need the rectangle for repaint(), use &lt;a href="tqwidget.html#clipRegion"&gt;clipRegion&lt;/a&gt;() instead.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#visibleRect"&gt;visibleRect&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#visibleRect"&gt;visibleRect&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::width</name>
-    <doc href="ntqwidget.html#width-prop">
+    <doc href="tqwidget.html#width-prop">
 &lt;p&gt;This property holds the width of the widget excluding any window frame.
 &lt;p&gt;See the &lt;a href="geometry.html"&gt;Window Geometry documentation&lt;/a&gt;
 for an overview of top-level widget geometry.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;, &lt;a href="ntqwidget.html#height-prop"&gt;height&lt;/a&gt;, and &lt;a href="ntqwidget.html#size-prop"&gt;size&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#geometry-prop"&gt;geometry&lt;/a&gt;, &lt;a href="tqwidget.html#height-prop"&gt;height&lt;/a&gt;, and &lt;a href="tqwidget.html#size-prop"&gt;size&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#width"&gt;width&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#width"&gt;width&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::windowOpacity</name>
-    <doc href="ntqwidget.html#windowOpacity-prop">
+    <doc href="tqwidget.html#windowOpacity-prop">
 &lt;p&gt;This property holds the level of opacity for the window.
 &lt;p&gt;The valid range of opacity is from 1.0 (completely opaque) to
 0.0 (completely transparent).
@@ -5206,28 +5206,28 @@ correctly. This affects mainly the use of &lt;a href="ntqpixmap.html#grabWindow"
 that semi-transparent windows update and resize significantely slower than
 opaque windows.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqwidget.html#setWindowOpacity"&gt;setWindowOpacity&lt;/a&gt;() and get this property's value with &lt;a href="ntqwidget.html#windowOpacity"&gt;windowOpacity&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setWindowOpacity"&gt;setWindowOpacity&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#windowOpacity"&gt;windowOpacity&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::x</name>
-    <doc href="ntqwidget.html#x-prop"> &lt;p&gt;This property holds the x coordinate of the widget relative to its parent including any window frame.
+    <doc href="tqwidget.html#x-prop"> &lt;p&gt;This property holds the x coordinate of the widget relative to its parent including any window frame.
 &lt;p&gt;See the &lt;a href="geometry.html"&gt;Window Geometry documentation&lt;/a&gt;
 for an overview of top-level widget geometry.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#frameGeometry-prop"&gt;frameGeometry&lt;/a&gt;, &lt;a href="ntqwidget.html#y-prop"&gt;y&lt;/a&gt;, and &lt;a href="ntqwidget.html#pos-prop"&gt;pos&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#frameGeometry-prop"&gt;frameGeometry&lt;/a&gt;, &lt;a href="tqwidget.html#y-prop"&gt;y&lt;/a&gt;, and &lt;a href="tqwidget.html#pos-prop"&gt;pos&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#x"&gt;x&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#x"&gt;x&lt;/a&gt;().
 </doc>
 </property>
 <property>
     <name>TQWidget::y</name>
-    <doc href="ntqwidget.html#y-prop">
+    <doc href="tqwidget.html#y-prop">
 &lt;p&gt;This property holds the y coordinate of the widget relative to its parent and including any window frame.
 &lt;p&gt;See the &lt;a href="geometry.html"&gt;Window Geometry documentation&lt;/a&gt;
 for an overview of top-level widget geometry.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqwidget.html#frameGeometry-prop"&gt;frameGeometry&lt;/a&gt;, &lt;a href="ntqwidget.html#x-prop"&gt;x&lt;/a&gt;, and &lt;a href="ntqwidget.html#pos-prop"&gt;pos&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#frameGeometry-prop"&gt;frameGeometry&lt;/a&gt;, &lt;a href="tqwidget.html#x-prop"&gt;x&lt;/a&gt;, and &lt;a href="tqwidget.html#pos-prop"&gt;pos&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqwidget.html#y"&gt;y&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#y"&gt;y&lt;/a&gt;().
 </doc>
 </property>
 <property>

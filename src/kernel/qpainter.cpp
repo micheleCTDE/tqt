@@ -44,7 +44,7 @@
 #include "ntqptrstack.h"
 #include "ntqptrdict.h"
 #include "ntqdatastream.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqimage.h"
 #include "ntqpaintdevicemetrics.h"
 #include "ntqapplication.h"

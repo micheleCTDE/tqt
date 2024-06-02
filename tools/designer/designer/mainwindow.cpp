@@ -54,7 +54,7 @@
 #include "actiondnd.h"
 #include "project.h"
 #include "projectsettingsimpl.h"
-#include "ntqwidgetfactory.h"
+#include "tqwidgetfactory.h"
 #include "pixmapcollection.h"
 #include "qcompletionedit.h"
 #include "sourcefile.h"

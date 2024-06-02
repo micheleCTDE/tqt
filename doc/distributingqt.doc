@@ -106,7 +106,7 @@ process (see the \l distributor-example.html Distributor example).
 
 \section1 Dynamic Dialogs 
 
-For dynamic dialogs if you use QWidgetFactory, you need the following
+For dynamic dialogs if you use TQWidgetFactory, you need the following
 files for all platforms:
 
 \list

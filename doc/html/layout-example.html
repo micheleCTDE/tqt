@@ -57,15 +57,15 @@ classes, <a href="qgridlayout.html">TQGridLayout</a>, <a href="qboxlayout.html">
 #include &lt;<a href="qmenubar-h.html">ntqmenubar.h</a>&gt;
 #include &lt;<a href="qpopupmenu-h.html">ntqpopupmenu.h</a>&gt;
 
-class ExampleWidget : public <a href="ntqwidget.html">TQWidget</a>
+class ExampleWidget : public <a href="tqwidget.html">TQWidget</a>
 {
 public:
-    ExampleWidget( <a href="ntqwidget.html">TQWidget</a> *parent = 0, const char *name = 0 );
+    ExampleWidget( <a href="tqwidget.html">TQWidget</a> *parent = 0, const char *name = 0 );
     ~ExampleWidget();
 };
 
-<a name="f260"></a>ExampleWidget::ExampleWidget( <a href="ntqwidget.html">TQWidget</a> *parent, const char *name )
-    : <a href="ntqwidget.html">TQWidget</a>( parent, name )
+<a name="f260"></a>ExampleWidget::ExampleWidget( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
+    : <a href="tqwidget.html">TQWidget</a>( parent, name )
 {
     // Make the top-level layout; a vertical box to contain all widgets
     // and sub-layouts.
@@ -172,7 +172,7 @@ public:
     // This widget will use all horizontal space, and have a fixed height.
 
     // we should have made a subclass and implemented sizePolicy there...
-<a name="x545"></a><a name="x537"></a>    sb-&gt;<a href="ntqwidget.html#setFixedHeight">setFixedHeight</a>( sb-&gt;<a href="ntqwidget.html#sizeHint">sizeHint</a>().height() );
+<a name="x545"></a><a name="x537"></a>    sb-&gt;<a href="tqwidget.html#setFixedHeight">setFixedHeight</a>( sb-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>().height() );
 
 <a name="x535"></a>    sb-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( AlignVCenter | AlignLeft );
     topLayout-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( sb );
@@ -192,8 +192,8 @@ int main( int argc, char **argv )
 
     ExampleWidget f;
     a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>(&amp;f);
-    f.<a href="ntqwidget.html#setCaption">setCaption</a>("TQt Example - Layouts");
-    f.<a href="ntqwidget.html#show">show</a>();
+    f.<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Layouts");
+    f.<a href="tqwidget.html#show">show</a>();
 
     return a.<a href="ntqapplication.html#exec">exec</a>();
 }

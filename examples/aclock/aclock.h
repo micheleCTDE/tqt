@@ -10,7 +10,7 @@
 #ifndef ACLOCK_H
 #define ACLOCK_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqdatetime.h>
 
 class TQTimer;

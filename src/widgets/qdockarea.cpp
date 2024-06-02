@@ -46,7 +46,7 @@
 #include "ntqptrvector.h"
 #include "ntqapplication.h"
 #include "ntqpainter.h"
-#include "ntqwidgetlist.h"
+#include "tqwidgetlist.h"
 #include "ntqmap.h"
 #include "ntqmainwindow.h"
 

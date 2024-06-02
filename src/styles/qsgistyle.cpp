@@ -49,7 +49,7 @@
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
 #include "ntqpalette.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqpushbutton.h"
 #include "ntqscrollbar.h"
 #include "ntqcombobox.h"

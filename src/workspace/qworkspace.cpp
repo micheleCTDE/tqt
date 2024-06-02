@@ -53,7 +53,7 @@
 #include "ntqmenubar.h"
 #include "ntqguardedptr.h"
 #include "ntqiconset.h"
-#include "../widgets/qwidgetresizehandler_p.h"
+#include "../widgets/tqwidgetresizehandler_p.h"
 #include "ntqfocusdata.h"
 #include "ntqdatetime.h"
 #include "ntqtooltip.h"

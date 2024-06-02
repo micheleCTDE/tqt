@@ -3,7 +3,7 @@
 #define VIEWER_H     
 
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqfont.h>
 
 class TQTextView;

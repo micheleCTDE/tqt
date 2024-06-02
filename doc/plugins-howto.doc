@@ -73,7 +73,7 @@ by default in the standard plugin directory.
 \i \l QTextCodecPlugin
 \i \c{pluginsbase/codecs} <sup>*</sup>
 \row
-\i \l QWidgetPlugin
+\i \l TQWidgetPlugin
 \i \c{pluginsbase/designer} <sup>*</sup>
 \endtable
 
@@ -113,7 +113,7 @@ to make available as a plugin. The required code is straightforward:
 \endcode
 
 (Note that QStyleFactory is case-insensitive, and the lower case
-version of the key is used; other factories, e.g. QWidgetFactory, are
+version of the key is used; other factories, e.g. TQWidgetFactory, are
 case sensitive.)
 
 The constructor and destructor do not need to do anything, so are left
@@ -140,10 +140,10 @@ style explicitly in code. To apply a style, use code like this:
 Some plugin classes require additional functions to be implemented.
 See the \link designer-manual.book TQt Designer manual's\endlink,
 'Creating Custom Widgets' section in the 'Creating Custom Widgets'
-chapter, for a complete example of a QWidgetPlugin, which implements
+chapter, for a complete example of a TQWidgetPlugin, which implements
 extra functions to integrate the plugin into \e{Qt Designer}. The
-\l QWidgetFactory class provides additional information on
-QWidgetPlugins.
+\l TQWidgetFactory class provides additional information on
+TQWidgetPlugins.
 
 See the class documentation for details of the virtual functions that
 must be reimplemented for each type of plugin.

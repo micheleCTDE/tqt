@@ -82,7 +82,7 @@ void <a name="f172"></a>ChartForm::load( const <a href="ntqstring.html">TQString
     <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Read %1 values from \'%2\'%3" ).
                           arg( i ).arg( filename ).arg( bad ), 3000 );
 
-    <a href="ntqwidget.html#setCaption">setCaption</a>( TQString( "Chart -- %1" ).arg( filename ) );
+    <a href="tqwidget.html#setCaption">setCaption</a>( TQString( "Chart -- %1" ).arg( filename ) );
     updateRecentFiles( filename );
 
     drawElements();
@@ -110,7 +110,7 @@ void <a name="f173"></a>ChartForm::fileSave()
 
     file.<a href="ntqfile.html#close">close</a>();
 
-    <a href="ntqwidget.html#setCaption">setCaption</a>( TQString( "Chart -- %1" ).arg( m_filename ) );
+    <a href="tqwidget.html#setCaption">setCaption</a>( TQString( "Chart -- %1" ).arg( m_filename ) );
     <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Saved \'%1\'" ).arg( m_filename ), 2000 );
     m_changed = FALSE;
 }

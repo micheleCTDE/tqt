@@ -375,7 +375,7 @@ dynamic creation of widgets directly from XML user interface
 description files (*.ui files) at runtime. This eliminates the need of
 recompiling your application when the GUI changes, and could be used
 to enable your customers to do their own customizations. Technically,
-the feature is provided by a new class, QWidgetFactory in the
+the feature is provided by a new class, TQWidgetFactory in the
 QResource library.
 
 

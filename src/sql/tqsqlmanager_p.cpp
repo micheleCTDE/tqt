@@ -43,7 +43,7 @@
 #ifndef TQT_NO_SQL
 
 #include "ntqapplication.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "tqsqlcursor.h"
 #include "tqsqlform.h"
 #include "tqsqldriver.h"

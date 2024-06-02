@@ -11,7 +11,7 @@
 #include <ntqpainter.h>
 #include <ntqpicture.h>
 #include <ntqpixmap.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqmessagebox.h>
 #include <ntqfile.h>
 #include <ctype.h>

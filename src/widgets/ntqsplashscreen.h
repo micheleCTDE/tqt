@@ -41,7 +41,7 @@
 
 #ifndef QT_H
 #include "ntqpixmap.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #endif // QT_H
 
 #ifndef TQT_NO_SPLASHSCREEN

@@ -52,12 +52,12 @@
 #include <ntqcheckbox.h>
 #include <ntqradiobutton.h>
 #include <ntqbuttongroup.h>
-#include <ntqwidgetstack.h>
+#include <tqwidgetstack.h>
 #include <ntqguardedptr.h>
 #include <ntqtoolbox.h>
 
 #include "metadatabase.h"
-#include "ntqwidgetfactory.h"
+#include "tqwidgetfactory.h"
 
 class TQWidget;
 class TQLayout;

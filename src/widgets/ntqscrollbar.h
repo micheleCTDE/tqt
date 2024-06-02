@@ -44,7 +44,7 @@
 class TQTimer;
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqrangecontrol.h"
 #endif // QT_H
 

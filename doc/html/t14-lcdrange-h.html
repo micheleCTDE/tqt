@@ -41,17 +41,17 @@ body { background: #ffffff; color: black; }
 #ifndef LCDRANGE_H
 #define LCDRANGE_H
 
-#include &lt;<a href="qwidget-h.html">ntqwidget.h</a>&gt;
+#include &lt;<a href="tqwidget-h.html">tqwidget.h</a>&gt;
 
 class TQSlider;
 class TQLabel;
 
 
-class LCDRange : public <a href="ntqwidget.html">TQWidget</a>
+class LCDRange : public <a href="tqwidget.html">TQWidget</a>
 {
     TQ_OBJECT
 public:
-    LCDRange( <a href="ntqwidget.html">TQWidget</a> *parent=0, const char *name=0 );
+    LCDRange( <a href="tqwidget.html">TQWidget</a> *parent=0, const char *name=0 );
     LCDRange( const char *s, TQWidget *parent=0, const char *name=0 );
 
     int         value() const;

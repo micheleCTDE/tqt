@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include "listviewdnd.h"
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqheader.h>
 #include <ntqpainter.h>
 #include <ntqdragobject.h>

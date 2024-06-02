@@ -42,7 +42,7 @@
 
 #include "ntqbitmap.h"
 #include "ntqimage.h"
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqpainter.h"
 #include "ntqdatastream.h"
 #include "ntqbuffer.h"

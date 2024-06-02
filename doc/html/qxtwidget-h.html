@@ -64,7 +64,7 @@ body { background: #ffffff; color: black; }
 #ifndef TQXTWIDGET_H
 #define TQXTWIDGET_H
 
-#include &lt;ntqwidget.h&gt;
+#include &lt;tqwidget.h&gt;
 
 #include &lt;X11/Intrinsic.h&gt;
 
@@ -78,7 +78,7 @@ class TQXtWidget : public TQWidget {
 	      Widget parent, TQWidget* qparent,
 	      ArgList args, Cardinal num_args,
 	      bool managed);
-    friend void qwidget_realize( Widget widget, XtValueMask* mask,
+    friend void tqwidget_realize( Widget widget, XtValueMask* mask,
 				 XSetWindowAttributes* attributes );
 
 public:

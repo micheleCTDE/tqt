@@ -40,7 +40,7 @@
 
 // #define FONTENGINE_DEBUG
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqcstring.h>
 #include <ntqtextcodec.h>
 

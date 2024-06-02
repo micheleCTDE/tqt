@@ -40,7 +40,7 @@
 
 #ifndef TQT_NO_DRAGANDDROP
 
-#include "ntqwidget.h"
+#include "tqwidget.h"
 
 
 // NOT REVISED

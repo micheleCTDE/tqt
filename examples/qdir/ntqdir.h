@@ -12,7 +12,7 @@
 
 #include <ntqscrollview.h>
 #include <ntqfiledialog.h>
-#include <ntqwidgetstack.h>
+#include <tqwidgetstack.h>
 #include <ntqvbox.h>
 #include <ntqurl.h>
 #include <ntqpixmap.h>

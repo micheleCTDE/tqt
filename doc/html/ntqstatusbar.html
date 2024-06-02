@@ -35,7 +35,7 @@ body { background: #ffffff; color: black; }
 presenting status information.
 <a href="#details">More...</a>
 <p><tt>#include &lt;<a href="qstatusbar-h.html">ntqstatusbar.h</a>&gt;</tt>
-<p>Inherits <a href="ntqwidget.html">TQWidget</a>.
+<p>Inherits <a href="tqwidget.html">TQWidget</a>.
 <p><a href="qstatusbar-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -115,7 +115,7 @@ corner. You can disable it with <a href="#setSizeGripEnabled">setSizeGripEnabled
 <p> <p>See also <a href="ntqtoolbar.html">TQToolBar</a>, <a href="ntqmainwindow.html">TQMainWindow</a>, <a href="ntqlabel.html">TQLabel</a>, <a href="guibooks.html#fowler">GUI Design Handbook: Status Bar</a>, <a href="application.html">Main Window and Related Classes</a>, and <a href="helpsystem.html">Help System</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQStatusBar"></a>TQStatusBar::TQStatusBar ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQStatusBar"></a>TQStatusBar::TQStatusBar ( <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 Constructs a status bar called <em>name</em> with parent <em>parent</em> and
 with a size grip.
@@ -126,7 +126,7 @@ with a size grip.
 Destroys the status bar and frees any allocated resources and
 child widgets.
 
-<h3 class=fn>void <a name="addWidget"></a>TQStatusBar::addWidget ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, int&nbsp;stretch = 0, bool&nbsp;permanent = FALSE )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="addWidget"></a>TQStatusBar::addWidget ( <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, int&nbsp;stretch = 0, bool&nbsp;permanent = FALSE )<tt> [virtual]</tt>
 </h3>
 Adds <em>widget</em> to this status bar. <em>widget</em> is reparented if it
 isn't already a child of the TQStatusBar.
@@ -180,14 +180,14 @@ null-string when the message has been removed.
 </h3>
 Shows the temporary message, if appropriate.
 
-<p>Reimplemented from <a href="ntqwidget.html#paintEvent">TQWidget</a>.
+<p>Reimplemented from <a href="tqwidget.html#paintEvent">TQWidget</a>.
 <h3 class=fn>void <a name="reformat"></a>TQStatusBar::reformat ()<tt> [protected]</tt>
 </h3>
 Changes the status bar's appearance to account for item changes.
 Special subclasses may need this, but geometry management will
 usually take care of any necessary rearrangements.
 
-<h3 class=fn>void <a name="removeWidget"></a>TQStatusBar::removeWidget ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="removeWidget"></a>TQStatusBar::removeWidget ( <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget )<tt> [virtual]</tt>
 </h3>
 Removes <em>widget</em> from the status bar.
 <p> This function may cause some flicker.

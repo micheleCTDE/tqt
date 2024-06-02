@@ -51,7 +51,7 @@ a set of drawing commands.
 #include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
 #include &lt;<a href="qpicture-h.html">ntqpicture.h</a>&gt;
 #include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
-#include &lt;<a href="qwidget-h.html">ntqwidget.h</a>&gt;
+#include &lt;<a href="tqwidget-h.html">tqwidget.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="qfile-h.html">ntqfile.h</a>&gt;
 #include &lt;ctype.h&gt;
@@ -87,7 +87,7 @@ void paintCar( <a href="ntqpainter.html">TQPainter</a> *p )                    /
 }
 
 
-class PictureDisplay : public <a href="ntqwidget.html">TQWidget</a>           // picture display widget
+class PictureDisplay : public <a href="tqwidget.html">TQWidget</a>           // picture display widget
 {
 public:
     PictureDisplay( const char *fileName );
@@ -116,21 +116,21 @@ PictureDisplay::~PictureDisplay()
     delete pict;
 }
 
-void PictureDisplay::<a href="ntqwidget.html#paintEvent">paintEvent</a>( <a href="qpaintevent.html">TQPaintEvent</a> * )
+void PictureDisplay::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="qpaintevent.html">TQPaintEvent</a> * )
 {
     <a href="ntqpainter.html">TQPainter</a> paint( this );                     // paint widget
     if ( pict )
 <a name="x113"></a>        paint.<a href="ntqpainter.html#drawPicture">drawPicture</a>( *pict );             // draw picture
     else
-        paint.<a href="ntqpainter.html#drawText">drawText</a>( <a href="ntqwidget.html#rect">rect</a>(), AlignCenter, name );
+        paint.<a href="ntqpainter.html#drawText">drawText</a>( <a href="tqwidget.html#rect">rect</a>(), AlignCenter, name );
 }
 
-<a name="x127"></a>void PictureDisplay::<a href="ntqwidget.html#keyPressEvent">keyPressEvent</a>( <a href="qkeyevent.html">TQKeyEvent</a> *k )
+<a name="x127"></a>void PictureDisplay::<a href="tqwidget.html#keyPressEvent">keyPressEvent</a>( <a href="qkeyevent.html">TQKeyEvent</a> *k )
 {
 <a name="x109"></a>    switch ( tolower(k-&gt;<a href="qkeyevent.html#ascii">ascii</a>()) ) {
         case 'r':                               // reload
             pict-&gt;<a href="ntqpicture.html#load">load</a>( name );
-            <a href="ntqwidget.html#update">update</a>();
+            <a href="tqwidget.html#update">update</a>();
             break;
         case 'q':                               // quit
 <a name="x106"></a>            TQApplication::<a href="ntqapplication.html#exit">exit</a>();
@@ -162,8 +162,8 @@ int main( int argc, char **argv )
     } else {
         PictureDisplay test( fileName );        // create picture display
         a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;test);                // set main widget
-        test.<a href="ntqwidget.html#setCaption">setCaption</a>("TQt Example - Picture");
-        test.<a href="ntqwidget.html#show">show</a>();                            // show it
+        test.<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Picture");
+        test.<a href="tqwidget.html#show">show</a>();                            // show it
 
         return a.<a href="ntqapplication.html#exec">exec</a>();                        // start event loop
     }

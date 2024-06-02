@@ -44,7 +44,7 @@
 
 #ifndef TQT_NO_DRAGANDDROP
 
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqintdict.h"
 #include "ntqdatetime.h"
 #include "ntqdict.h"

@@ -12,7 +12,7 @@
 #include <ntqtabwidget.h>
 #include <ntqlistview.h>
 #include <ntqlayout.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqlabel.h>
 #include <ntqpushbutton.h>
 #include <ntqlineedit.h>

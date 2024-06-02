@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqpainter.h>
 #include <ntqprinter.h>
 #include <ntqpushbutton.h>

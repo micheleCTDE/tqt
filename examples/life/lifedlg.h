@@ -11,7 +11,7 @@
 #define LIFEDLG_H
 
 #include <ntqtimer.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 
 class TQSlider;
 class TQPushButton;

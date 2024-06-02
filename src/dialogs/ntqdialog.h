@@ -42,7 +42,7 @@
 #define TQDIALOG_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #endif // QT_H
 #ifndef TQT_NO_DIALOG
 #if 0

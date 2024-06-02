@@ -72,7 +72,7 @@ in doc/dnd.doc, where the documentation system can see it. */
 
 #ifndef TQT_NO_DRAGANDDROP
 
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "qt_x11_p.h"
 
 #include <stdlib.h>

@@ -42,7 +42,7 @@
 #define TQDATABROWSER_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqstring.h"
 #include "ntqstringlist.h"
 #include "tqsql.h"

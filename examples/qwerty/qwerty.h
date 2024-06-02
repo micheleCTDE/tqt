@@ -10,7 +10,7 @@
 #ifndef TQWERTY_H
 #define TQWERTY_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqmenubar.h>
 #include <ntqmultilineedit.h>
 #include <ntqprinter.h>

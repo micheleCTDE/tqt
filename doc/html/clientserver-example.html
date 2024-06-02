@@ -203,7 +203,7 @@ int main( int argc, char** argv )
     <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
     ServerInfo info;
     app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;info );
-    info.<a href="ntqwidget.html#show">show</a>();
+    info.<a href="tqwidget.html#show">show</a>();
     return app.<a href="ntqapplication.html#exec">exec</a>();
 }
 
@@ -333,7 +333,7 @@ int main( int argc, char** argv )
     <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
     Client client( argc&lt;2 ? "localhost" : argv[1], 4242 );
     app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;client );
-    client.<a href="ntqwidget.html#show">show</a>();
+    client.<a href="tqwidget.html#show">show</a>();
     return app.<a href="ntqapplication.html#exec">exec</a>();
 }
 

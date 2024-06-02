@@ -57,7 +57,7 @@ for <a href="ntqvariant.html">TQVariant</a> data types.
 <p> 
 
 <p> Each editor factory provides the <a href="#createEditor">createEditor</a>() function which
-given a TQVariant will create and return a <a href="ntqwidget.html">TQWidget</a> that can edit
+given a TQVariant will create and return a <a href="tqwidget.html">TQWidget</a> that can edit
 that TQVariant. For example if you have a TQVariant::String type, a
 <a href="ntqlineedit.html">TQLineEdit</a> would be the default editor returned, whereas a
 TQVariant::Int's default editor would be a <a href="ntqspinbox.html">TQSpinBox</a>.
@@ -75,7 +75,7 @@ Constructs an editor factory with parent <em>parent</em>, called <em>name</em>.
 </h3>
 Destroys the object and frees any allocated resources.
 
-<h3 class=fn><a href="ntqwidget.html">TQWidget</a>&nbsp;* <a name="createEditor"></a>TQEditorFactory::createEditor ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent, const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;v )<tt> [virtual]</tt>
+<h3 class=fn><a href="tqwidget.html">TQWidget</a>&nbsp;* <a name="createEditor"></a>TQEditorFactory::createEditor ( <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent, const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;v )<tt> [virtual]</tt>
 </h3>
 Creates and returns the appropriate editor for the <a href="ntqvariant.html">TQVariant</a> <em>v</em>.
 If the TQVariant is invalid, 0 is returned. The <em>parent</em> is passed

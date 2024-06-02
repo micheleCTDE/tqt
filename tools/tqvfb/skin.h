@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 
 
 class TQVFb;

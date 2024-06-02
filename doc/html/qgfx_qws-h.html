@@ -76,7 +76,7 @@ body { background: #ffffff; color: black; }
 #define TQGFX_QWS_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqnamespace.h"
 #include "ntqimage.h"
 #include "qfontmanager_qws.h"
@@ -370,7 +370,7 @@ public:
     virtual void setClipRegion( const TQRegion &amp; )=0;
     virtual void setClipDeviceRegion( const TQRegion &amp; )=0;
     virtual void setClipping (bool)=0;
-    // These will be called from qwidget_qws or qwidget_mac
+    // These will be called from tqwidget_qws or tqwidget_mac
     // to update the drawing area when a widget is moved
     virtual void setOffset( int,int )=0;
     virtual void setWidgetRect( int,int,int,int )=0;

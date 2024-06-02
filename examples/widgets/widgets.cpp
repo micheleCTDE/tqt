@@ -38,7 +38,7 @@
 #include <ntqvbox.h>
 #include <ntqtabbar.h>
 #include <ntqtabwidget.h>
-#include <ntqwidgetstack.h>
+#include <tqwidgetstack.h>
 #include <ntqprogressbar.h>
 #include <ntqsplitter.h>
 #include <ntqlistview.h>

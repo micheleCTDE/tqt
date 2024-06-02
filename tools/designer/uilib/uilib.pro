@@ -2,7 +2,7 @@ TEMPLATE	= lib
 CONFIG		+= qt warn_on release
 win32:CONFIG	+= static
 win32:CONFIG	-= dll
-SOURCES		= qwidgetfactory.cpp \
+SOURCES		= tqwidgetfactory.cpp \
 		  ../shared/domtool.cpp \
 		  ../shared/uib.cpp
 

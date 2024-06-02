@@ -34,7 +34,7 @@
 #ifndef MARKERWIDGET_H
 #define MARKERWIDGET_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqpixmap.h>
 
 class ViewManager;

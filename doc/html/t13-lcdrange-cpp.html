@@ -46,15 +46,15 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
 
 
-<a name="f87"></a>LCDRange::LCDRange( <a href="ntqwidget.html">TQWidget</a> *parent, const char *name )
-        : <a href="ntqwidget.html">TQWidget</a>( parent, name )
+<a name="f87"></a>LCDRange::LCDRange( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
+        : <a href="tqwidget.html">TQWidget</a>( parent, name )
 {
     init();
 }
 
 
 LCDRange::LCDRange( const char *s, TQWidget *parent, const char *name )
-        : <a href="ntqwidget.html">TQWidget</a>( parent, name )
+        : <a href="tqwidget.html">TQWidget</a>( parent, name )
 {
     init();
     setText( s );
@@ -76,7 +76,7 @@ void <a name="f88"></a>LCDRange::init()
     <a href="tqobject.html#connect">connect</a>( slider, TQ_SIGNAL(<a href="ntqslider.html#valueChanged">valueChanged</a>(int)),
              TQ_SIGNAL(valueChanged(int)) );
 
-    <a href="ntqwidget.html#setFocusProxy">setFocusProxy</a>( slider );
+    <a href="tqwidget.html#setFocusProxy">setFocusProxy</a>( slider );
 
     <a href="qvboxlayout.html">TQVBoxLayout</a> * l = new <a href="qvboxlayout.html">TQVBoxLayout</a>( this );
     l-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( lcd, 1 );

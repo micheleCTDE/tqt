@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #ifndef TQT_NO_SCROLLVIEW
 #include "ntqscrollbar.h"
 #include "tqobjectlist.h"

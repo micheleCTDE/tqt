@@ -22,7 +22,7 @@
 #include <ntqfontdialog.h>
 #include <ntqlayout.h>
 #include <ntqvbox.h>
-#include <ntqwidgetstack.h>
+#include <tqwidgetstack.h>
 
 #include <ntqpainter.h>
 #include <ntqpixmap.h>

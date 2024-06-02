@@ -42,7 +42,7 @@
 #define TQBUTTON_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqkeysequence.h"
 #endif // QT_H
 

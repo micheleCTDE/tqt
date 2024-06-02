@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include "widgetaction.h"
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqtoolbutton.h>
 #include "mainwindow.h"
 #include <ntqstylefactory.h>

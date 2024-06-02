@@ -10,7 +10,7 @@
 #ifndef SHOWIMG_H
 #define SHOWIMG_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqimage.h>
 
 

@@ -42,8 +42,8 @@
 #define TQWORKSPACE_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
-#include "ntqwidgetlist.h"
+#include "tqwidget.h"
+#include "tqwidgetlist.h"
 #endif // QT_H
 
 #ifndef TQT_NO_WORKSPACE

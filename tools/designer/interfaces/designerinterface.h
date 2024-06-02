@@ -52,7 +52,7 @@
 #include <ntqstring.h>
 #include <ntqmap.h>
 #include <ntqstringlist.h>
-#include <ntqwidgetlist.h>
+#include <tqwidgetlist.h>
 #include <tqobjectlist.h>
 
 struct DesignerProject;

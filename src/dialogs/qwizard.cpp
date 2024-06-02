@@ -46,7 +46,7 @@
 #include "ntqpushbutton.h"
 #include "ntqcursor.h"
 #include "ntqlabel.h"
-#include "ntqwidgetstack.h"
+#include "tqwidgetstack.h"
 #include "ntqapplication.h"
 #include "ntqptrlist.h"
 #include "ntqpainter.h"

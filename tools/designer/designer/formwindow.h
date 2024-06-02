@@ -39,10 +39,10 @@
 #include "sizehandle.h"
 #include "actiondnd.h"
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqptrdict.h>
 #include <ntqpixmap.h>
-#include <ntqwidgetlist.h>
+#include <tqwidgetlist.h>
 #include <ntqmap.h>
 
 class TQPaintEvent;

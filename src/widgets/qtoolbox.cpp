@@ -49,7 +49,7 @@
 #include <ntqstyle.h>
 #include <tqobjectlist.h>
 #include <ntqapplication.h>
-#include <ntqwidgetlist.h>
+#include <tqwidgetlist.h>
 #include <ntqlayout.h>
 #include <ntqvaluelist.h>
 #include <ntqtooltip.h>

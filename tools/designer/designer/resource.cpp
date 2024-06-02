@@ -80,8 +80,8 @@
 #include <ntqtextstream.h>
 #include <ntqtooltip.h>
 #include <ntqwhatsthis.h>
-#include <ntqwidget.h>
-#include <ntqwidgetstack.h>
+#include <tqwidget.h>
+#include <tqwidgetstack.h>
 #include <ntqwizard.h>
 #include <ntqworkspace.h>
 #include <ntqworkspace.h>

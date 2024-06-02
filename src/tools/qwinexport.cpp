@@ -8,7 +8,7 @@
 #include <ntqpoint.h>
 #include <ntqrect.h>
 #include <ntqsignalslotimp.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqhttp.h>
 #include <private/tqsqlextension_p.h>
 #include <tqsqlindex.h>

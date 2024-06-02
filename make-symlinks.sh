@@ -5,7 +5,7 @@ ln -s ../src/*/q*.h ../src/*/ntq*.h .
 ln -s ../src/sql/drivers/*/tqsql_*.h .
 ln -s ../extensions/*/src/ntq*.h .
 ln -s ../tools/assistant/lib/ntqassistantclient.h .
-ln -s ../tools/designer/uilib/ntqwidgetfactory.h .
+ln -s ../tools/designer/uilib/tqwidgetfactory.h .
 rm -f q*_p.h
 cd private
 rm -f q*_p.h tq*_p.h

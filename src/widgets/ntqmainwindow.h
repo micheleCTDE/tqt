@@ -42,7 +42,7 @@
 #define TQMAINWINDOW_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqtoolbar.h"
 #include "ntqptrlist.h"
 #include "ntqtextstream.h"

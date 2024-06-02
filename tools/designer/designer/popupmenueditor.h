@@ -34,7 +34,7 @@
 #ifndef POPUPMENUEDITOR_H
 #define POPUPMENUEDITOR_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqptrlist.h>
 #include <ntqaction.h>
 

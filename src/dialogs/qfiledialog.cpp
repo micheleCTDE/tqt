@@ -92,7 +92,7 @@
 #include "ntqtoolbutton.h"
 #include "ntqtooltip.h"
 #include "ntqvbox.h"
-#include "ntqwidgetstack.h"
+#include "tqwidgetstack.h"
 
 #ifdef TQ_WS_X11
 #include "private/tqttdeintegration_x11_p.h"

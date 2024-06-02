@@ -33,7 +33,7 @@
 
 #include <designerinterface.h>
 #include <ntqfeatures.h>
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <templatewizardiface.h>
 #ifndef TQT_NO_SQL
 #include "sqlformwizardimpl.h"

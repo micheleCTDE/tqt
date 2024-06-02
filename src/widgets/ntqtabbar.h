@@ -40,7 +40,7 @@
 #define TQTABBAR_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqptrlist.h"
 #endif // QT_H
 

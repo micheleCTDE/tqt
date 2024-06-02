@@ -10,7 +10,7 @@
 #ifndef MENU_H
 #define MENU_H
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqmenubar.h>
 #include <ntqlabel.h>
 

@@ -70,7 +70,7 @@
 #include <ntqtextedit.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
-#include <ntqwidgetstack.h>
+#include <tqwidgetstack.h>
 #include <ntqcombobox.h>
 #include <ntqtabbar.h>
 #include <ntqlistbox.h>
@@ -84,7 +84,7 @@
 #include <ntqtextbrowser.h>
 #include <ntqframe.h>
 #include <ntqmetaobject.h>
-#include <ntqwidgetstack.h>
+#include <tqwidgetstack.h>
 #include <ntqwizard.h>
 #include <ntqvaluelist.h>
 #include <ntqtimer.h>

@@ -63,8 +63,8 @@ class ComboItem : public <a href="qtableitem.html">TQTableItem</a>
 {
 public:
     ComboItem( <a href="ntqtable.html">TQTable</a> *t, EditType et );
-    <a href="ntqwidget.html">TQWidget</a> *createEditor() const;
-    void setContentFromEditor( <a href="ntqwidget.html">TQWidget</a> *w );
+    <a href="tqwidget.html">TQWidget</a> *createEditor() const;
+    void setContentFromEditor( <a href="tqwidget.html">TQWidget</a> *w );
     void setText( const <a href="ntqstring.html">TQString</a> &amp;s );
 
 private:
@@ -244,7 +244,7 @@ void <a name="f580"></a>Table::recalcSum( int, int col )
     return cb;
 }
 
-<a name="x2787"></a>void ComboItem::<a href="qtableitem.html#setContentFromEditor">setContentFromEditor</a>( <a href="ntqwidget.html">TQWidget</a> *w )
+<a name="x2787"></a>void ComboItem::<a href="qtableitem.html#setContentFromEditor">setContentFromEditor</a>( <a href="tqwidget.html">TQWidget</a> *w )
 {
     // the user changed the value of the combobox, so synchronize the
     // value of the item (its text), with the value of the combobox
@@ -287,7 +287,7 @@ int main( int argc, char **argv )
 
     Table t;
     a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;t );
-    t.<a href="ntqwidget.html#show">show</a>();
+    t.<a href="tqwidget.html#show">show</a>();
     return a.<a href="ntqapplication.html#exec">exec</a>();
 }
 </pre>

@@ -11,7 +11,7 @@
 #define DISPLAY_H
 
 #ifndef QT_H
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqframe.h>
 #endif // QT_H
 

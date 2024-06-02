@@ -57,7 +57,7 @@ static inline int qt_open(const char *pathname, int flags, mode_t mode)
 #ifndef TQT_NO_TRANSLATION
 
 #include "ntqfileinfo.h"
-#include "ntqwidgetlist.h"
+#include "tqwidgetlist.h"
 #include "ntqintdict.h"
 #include "ntqstring.h"
 #include "ntqapplication.h"

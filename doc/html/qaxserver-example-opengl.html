@@ -75,9 +75,9 @@ appropriate to create and show the application interface.
 
         if ( !TQAxFactory::isServer() ) {
             GLObjectWindow w;
-            w.<a href="ntqwidget.html#resize">resize</a>( 400, 350 );
+            w.<a href="tqwidget.html#resize">resize</a>( 400, 350 );
     <a name="x2733"></a>        a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;w );
-            w.<a href="ntqwidget.html#show">show</a>();
+            w.<a href="tqwidget.html#show">show</a>();
             return a.<a href="ntqapplication.html#exec">exec</a>();
         }
     <a name="x2731"></a>    return a.<a href="ntqapplication.html#exec">exec</a>();
@@ -97,7 +97,7 @@ to render OpenGL, and from <a href="qaxbindable.html">TQAxBindable</a>.
 to return the pointer to a <a href="qaxaggregated.html">TQAxAggregated</a> object.
 <pre>    public:
 
-        GLBox( <a href="ntqwidget.html">TQWidget</a>* parent, const char* name );
+        GLBox( <a href="tqwidget.html">TQWidget</a>* parent, const char* name );
         ~GLBox();
 
         <a href="qaxaggregated.html">TQAxAggregated</a> *createAggregate();

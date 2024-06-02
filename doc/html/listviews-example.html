@@ -182,7 +182,7 @@ class ListViews : public <a href="ntqsplitter.html">TQSplitter</a>
     TQ_OBJECT
 
 public:
-    ListViews( <a href="ntqwidget.html">TQWidget</a> *parent = 0, const char *name = 0 );
+    ListViews( <a href="tqwidget.html">TQWidget</a> *parent = 0, const char *name = 0 );
     ~ListViews()
     {}
 
@@ -312,7 +312,7 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
 
 // -----------------------------------------------------------------
 
-<a name="f211"></a>ListViews::ListViews( <a href="ntqwidget.html">TQWidget</a> *parent, const char *name )
+<a name="f211"></a>ListViews::ListViews( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
     : <a href="ntqsplitter.html">TQSplitter</a>( TQt::Horizontal, parent, name )
 {
     lstFolders.setAutoDelete( TRUE );
@@ -345,7 +345,7 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
 
     message = new <a href="ntqlabel.html">TQLabel</a>( vsplitter );
     message-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignTop );
-<a name="x163"></a>    message-&gt;<a href="ntqwidget.html#setBackgroundMode">setBackgroundMode</a>( PaletteBase );
+<a name="x163"></a>    message-&gt;<a href="tqwidget.html#setBackgroundMode">setBackgroundMode</a>( PaletteBase );
 
 <a name="x148"></a>    <a href="tqobject.html#connect">connect</a>( folders, TQ_SIGNAL( <a href="ntqlistview.html#selectionChanged">selectionChanged</a>( <a href="qlistviewitem.html">TQListViewItem</a>* ) ),
              this, TQ_SLOT( slotFolderChanged( <a href="qlistviewitem.html">TQListViewItem</a>* ) ) );
@@ -492,10 +492,10 @@ int main( int argc, char **argv )
     <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
 
     ListViews listViews;
-<a name="x166"></a>    listViews.<a href="ntqwidget.html#resize">resize</a>( 640, 480 );
-<a name="x167"></a>    listViews.<a href="ntqwidget.html#setCaption">setCaption</a>( "TQt Example - Listview" );
+<a name="x166"></a>    listViews.<a href="tqwidget.html#resize">resize</a>( 640, 480 );
+<a name="x167"></a>    listViews.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Listview" );
     a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;listViews );
-    listViews.<a href="ntqwidget.html#show">show</a>();
+    listViews.<a href="tqwidget.html#show">show</a>();
 
     return a.<a href="ntqapplication.html#exec">exec</a>();
 }

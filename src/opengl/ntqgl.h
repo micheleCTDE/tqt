@@ -42,7 +42,7 @@
 #define TQGL_H
 
 #ifndef QT_H
-#include "ntqwidget.h"
+#include "tqwidget.h"
 #include "ntqglcolormap.h"
 #endif // QT_H
 

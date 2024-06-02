@@ -47,7 +47,7 @@ already been set up within TQt Designer.
     {
         pb = new <a href="ntqprogressbar.html">TQProgressBar</a>( statusBar() );
     <a name="x2513"></a>    pb-&gt;<a href="ntqprogressbar.html#setPercentageVisible">setPercentageVisible</a>( FALSE );
-    <a name="x2516"></a>    pb-&gt;<a href="ntqwidget.html#hide">hide</a>();
+    <a name="x2516"></a>    pb-&gt;<a href="tqwidget.html#hide">hide</a>();
         statusBar()-&gt;addWidget( pb, 0, TRUE );
 
         connect( WebBrowser, TQ_SIGNAL(ProgressChange(int,int)), this, TQ_SLOT(setProgress(int,int)) );
@@ -78,10 +78,10 @@ using the provided title string.
 <p> <pre>    void MainWindow::setProgress( int a, int b )
     {
         if ( a &lt;= 0 || b &lt;= 0 ) {
-            pb-&gt;<a href="ntqwidget.html#hide">hide</a>();
+            pb-&gt;<a href="tqwidget.html#hide">hide</a>();
             return;
         }
-        pb-&gt;<a href="ntqwidget.html#show">show</a>();
+        pb-&gt;<a href="tqwidget.html#show">show</a>();
     <a name="x2515"></a>    pb-&gt;<a href="ntqprogressbar.html#setTotalSteps">setTotalSteps</a>( b );
     <a name="x2514"></a>    pb-&gt;<a href="ntqprogressbar.html#setProgress">setProgress</a>( a );
     }

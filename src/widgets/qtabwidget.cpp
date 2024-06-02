@@ -43,7 +43,7 @@
 #include "tqobjectlist.h"
 #include "ntqtabbar.h"
 #include "ntqapplication.h"
-#include "ntqwidgetstack.h"
+#include "tqwidgetstack.h"
 #include "ntqbitmap.h"
 #include "ntqaccel.h"
 #include "ntqstyle.h"

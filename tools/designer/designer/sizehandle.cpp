@@ -37,7 +37,7 @@
 #include "formwindow.h"
 #include "widgetfactory.h"
 
-#include <ntqwidget.h>
+#include <tqwidget.h>
 #include <ntqapplication.h>
 #include <ntqlabel.h>
 

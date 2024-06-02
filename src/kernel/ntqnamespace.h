@@ -139,10 +139,10 @@ public:
 	NoAccel = 0x4000
     };
 
-    // Widget flags; documented in qwidget.cpp
+    // Widget flags; documented in tqwidget.cpp
     typedef uint WState;
 
-    // TQWidget state flags (internal, barely documented in qwidget.cpp)
+    // TQWidget state flags (internal, barely documented in tqwidget.cpp)
     enum WidgetState {
 	WState_Created		= 0x00000001,
 	WState_Disabled		= 0x00000002,
@@ -170,10 +170,10 @@ public:
 	WState_HasMouse		= 0x00800000
     };
 
-    // NetWM flags; documented in qwidget.cpp
+    // NetWM flags; documented in tqwidget.cpp
     typedef uint NFlags;
 
-    // documented in qwidget.cpp
+    // documented in tqwidget.cpp
     enum NETWMFlags {
 #if defined(TQ_WS_X11)
         WX11DisableMove         = 0x00000001,
@@ -192,10 +192,10 @@ public:
 #endif
     };
 
-    // Widget flags2; documented in qwidget.cpp
+    // Widget flags2; documented in tqwidget.cpp
     typedef uint WFlags;
 
-    // documented in qwidget.cpp
+    // documented in tqwidget.cpp
     enum WidgetFlags {
 	WType_TopLevel		= 0x00000001,	// widget type flags
 	WType_Dialog		= 0x00000002,
@@ -962,7 +962,7 @@ public:
 	UTC
     };
 
-    // documented in qwidget.cpp
+    // documented in tqwidget.cpp
     enum BackgroundMode {
 	FixedColor,
 	FixedPixmap,

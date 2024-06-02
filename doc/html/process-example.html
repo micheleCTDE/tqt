@@ -84,7 +84,7 @@ private:
     quitButton = new <a href="ntqpushbutton.html">TQPushButton</a>( <a href="tqobject.html#tr">tr</a>("Quit"), this );
     <a href="tqobject.html#connect">connect</a>( quitButton, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()),
             tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
-    <a href="ntqwidget.html#resize">resize</a>( 500, 500 );
+    <a href="tqwidget.html#resize">resize</a>( 500, 500 );
 
     // TQProcess related code
     proc = new <a href="ntqprocess.html">TQProcess</a>( this );
@@ -129,7 +129,7 @@ int main( int argc, char **argv )
     <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
     UicManager manager;
     a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;manager );
-    manager.<a href="ntqwidget.html#show">show</a>();
+    manager.<a href="tqwidget.html#show">show</a>();
     return a.<a href="ntqapplication.html#exec">exec</a>();
 }
 

@@ -708,7 +708,7 @@ header file.
 
 \c ntqvbox.h is included. LCDRange inherits QVBox, and the header file
 of a parent class must always be included. We cheated a bit in the
-previous chapters, and we let \c ntqwidget.h be included indirectly via
+previous chapters, and we let \c tqwidget.h be included indirectly via
 other header files such as \c ntqpushbutton.h.
 
 \printline QSlider

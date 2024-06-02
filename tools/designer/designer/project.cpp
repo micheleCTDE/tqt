@@ -40,7 +40,7 @@
 #include "dbconnectionimpl.h"
 #endif
 #include "resource.h"
-#include <ntqwidgetfactory.h>
+#include <tqwidgetfactory.h>
 #include "outputwindow.h"
 
 #include <ntqfile.h>

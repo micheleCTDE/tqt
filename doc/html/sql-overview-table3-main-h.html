@@ -56,7 +56,7 @@ class StatusPicker : public <a href="ntqcombobox.html">TQComboBox</a>
     TQ_OBJECT
     TQ_PROPERTY( int statusid READ statusId WRITE setStatusId )
     public:
-        StatusPicker( <a href="ntqwidget.html">TQWidget</a> *parent=0, const char *name=0 );
+        StatusPicker( <a href="tqwidget.html">TQWidget</a> *parent=0, const char *name=0 );
         int statusId() const;
         void setStatusId( int id );
     private:
@@ -68,7 +68,7 @@ class CustomSqlEditorFactory : public <a href="tqsqleditorfactory.html">TQSqlEdi
 {
     TQ_OBJECT
     public:
-        <a href="ntqwidget.html">TQWidget</a> *createEditor( <a href="ntqwidget.html">TQWidget</a> *parent, const <a href="tqsqlfield.html">TQSqlField</a> *field );
+        <a href="tqwidget.html">TQWidget</a> *createEditor( <a href="tqwidget.html">TQWidget</a> *parent, const <a href="tqsqlfield.html">TQSqlField</a> *field );
 };
 
 

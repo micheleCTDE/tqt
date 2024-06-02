@@ -50,7 +50,7 @@
 #include "ntqpopupmenu.h"
 #include "ntqpushbutton.h"
 #include "tqobjectlist.h"
-#include "ntqwidgetlist.h"
+#include "tqwidgetlist.h"
 
 #include <limits.h>
 
