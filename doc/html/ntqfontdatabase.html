@@ -113,16 +113,16 @@ int main( int argc, char **argv )
     <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
     TQFontDatabase fdb;
     <a href="ntqstringlist.html">TQStringList</a> families = fdb.<a href="#families">families</a>();
-    for ( TQStringList::Iterator f = families.<a href="ntqvaluelist.html#begin">begin</a>(); f != families.<a href="ntqvaluelist.html#end">end</a>(); ++f ) {
+    for ( TQStringList::Iterator f = families.<a href="tqvaluelist.html#begin">begin</a>(); f != families.<a href="tqvaluelist.html#end">end</a>(); ++f ) {
         <a href="ntqstring.html">TQString</a> family = *f;
         <a href="ntqapplication.html#qDebug">tqDebug</a>( family );
         <a href="ntqstringlist.html">TQStringList</a> styles = fdb.<a href="#styles">styles</a>( family );
-        for ( TQStringList::Iterator s = styles.<a href="ntqvaluelist.html#begin">begin</a>(); s != styles.<a href="ntqvaluelist.html#end">end</a>(); ++s ) {
+        for ( TQStringList::Iterator s = styles.<a href="tqvaluelist.html#begin">begin</a>(); s != styles.<a href="tqvaluelist.html#end">end</a>(); ++s ) {
             <a href="ntqstring.html">TQString</a> style = *s;
             <a href="ntqstring.html">TQString</a> dstyle = "\t" + style + " (";
-            <a href="ntqvaluelist.html">TQValueList</a>&lt;int&gt; smoothies = fdb.<a href="#smoothSizes">smoothSizes</a>( family, style );
-            for ( TQValueList&lt;int&gt;::Iterator points = smoothies.<a href="ntqvaluelist.html#begin">begin</a>();
-                  points != smoothies.<a href="ntqvaluelist.html#end">end</a>(); ++points ) {
+            <a href="tqvaluelist.html">TQValueList</a>&lt;int&gt; smoothies = fdb.<a href="#smoothSizes">smoothSizes</a>( family, style );
+            for ( TQValueList&lt;int&gt;::Iterator points = smoothies.<a href="tqvaluelist.html#begin">begin</a>();
+                  points != smoothies.<a href="tqvaluelist.html#end">end</a>(); ++points ) {
                 dstyle += TQString::<a href="ntqstring.html#number">number</a>( *points ) + " ";
             }
             dstyle = dstyle.<a href="ntqstring.html#left">left</a>( dstyle.<a href="ntqstring.html#length">length</a>() - 1 ) + ")";
@@ -240,13 +240,13 @@ Returns TRUE if the font that has family <em>family</em> and style <em>style</em
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> 
 
-<h3 class=fn><a href="ntqvaluelist.html">TQValueList</a>&lt;int&gt; <a name="pointSizes"></a>TQFontDatabase::pointSizes ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;family, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;style = TQString::null )
+<h3 class=fn><a href="tqvaluelist.html">TQValueList</a>&lt;int&gt; <a name="pointSizes"></a>TQFontDatabase::pointSizes ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;family, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;style = TQString::null )
 </h3>
 Returns a list of the point sizes available for the font that has
 family <em>family</em> and style <em>style</em>. The list may be empty.
 <p> <p>See also <a href="#smoothSizes">smoothSizes</a>() and <a href="#standardSizes">standardSizes</a>().
 
-<h3 class=fn><a href="ntqvaluelist.html">TQValueList</a>&lt;int&gt; <a name="pointSizes-2"></a>TQFontDatabase::pointSizes ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;family, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;style, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp; )
+<h3 class=fn><a href="tqvaluelist.html">TQValueList</a>&lt;int&gt; <a name="pointSizes-2"></a>TQFontDatabase::pointSizes ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;family, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;style, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp; )
 </h3>
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> 
@@ -263,7 +263,7 @@ the name of the script as defined by the Unicode 3.0 standard.
 Returns a string with sample characters from <em>script</em>.
 <p> <p>See also <a href="ntqfont.html#Script-enum">TQFont::Script</a>.
 
-<h3 class=fn><a href="ntqvaluelist.html">TQValueList</a>&lt;int&gt; <a name="smoothSizes"></a>TQFontDatabase::smoothSizes ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;family, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;style )
+<h3 class=fn><a href="tqvaluelist.html">TQValueList</a>&lt;int&gt; <a name="smoothSizes"></a>TQFontDatabase::smoothSizes ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;family, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;style )
 </h3>
 Returns the point sizes of a font that has family <em>family</em> and
 style <em>style</em> that will look attractive. The list may be empty.
@@ -271,12 +271,12 @@ For non-scalable fonts and bitmap scalable fonts, this function
 is equivalent to <a href="#pointSizes">pointSizes</a>().
 <p> <p>See also <a href="#pointSizes">pointSizes</a>() and <a href="#standardSizes">standardSizes</a>().
 
-<h3 class=fn><a href="ntqvaluelist.html">TQValueList</a>&lt;int&gt; <a name="smoothSizes-2"></a>TQFontDatabase::smoothSizes ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;family, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;style, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp; )
+<h3 class=fn><a href="tqvaluelist.html">TQValueList</a>&lt;int&gt; <a name="smoothSizes-2"></a>TQFontDatabase::smoothSizes ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;family, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;style, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp; )
 </h3>
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> 
 
-<h3 class=fn><a href="ntqvaluelist.html">TQValueList</a>&lt;int&gt; <a name="standardSizes"></a>TQFontDatabase::standardSizes ()<tt> [static]</tt>
+<h3 class=fn><a href="tqvaluelist.html">TQValueList</a>&lt;int&gt; <a name="standardSizes"></a>TQFontDatabase::standardSizes ()<tt> [static]</tt>
 </h3>
 Returns a list of standard font sizes.
 <p> <p>See also <a href="#smoothSizes">smoothSizes</a>() and <a href="#pointSizes">pointSizes</a>().

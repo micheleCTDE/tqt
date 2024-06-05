@@ -47,7 +47,7 @@
 #include "ntqapplication.h"
 #include "ntqpainter.h"
 #include "tqwidgetlist.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqmainwindow.h"
 
 //#define TQDOCKAREA_DEBUG

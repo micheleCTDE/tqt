@@ -42,7 +42,7 @@
 #define TQSTRINGLIST_H
 
 #ifndef QT_H
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #include "ntqstring.h"
 #include "ntqstrlist.h"
 #endif // QT_H

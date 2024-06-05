@@ -64,7 +64,7 @@ static inline int qt_open(const char *pathname, int flags, mode_t mode)
 #include "ntqfile.h"
 #include "ntqbuffer.h"
 #include "ntqdatastream.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqtl.h"
 
 #if defined(Q_OS_UNIX)

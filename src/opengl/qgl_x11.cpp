@@ -42,7 +42,7 @@
 
 #if defined(TQ_WS_X11)
 
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqpixmap.h"
 #include "ntqapplication.h"
 

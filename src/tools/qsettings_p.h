@@ -55,8 +55,8 @@
 
 #ifndef QT_H
 #include "ntqstringlist.h"
-#include "ntqmap.h"
-#include "ntqvaluestack.h"
+#include "tqmap.h"
+#include "tqvaluestack.h"
 #endif // QT_H
 
 #ifndef TQT_NO_SETTINGS

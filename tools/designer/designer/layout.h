@@ -35,11 +35,11 @@
 #define LAYOUT_H
 
 #include <tqwidget.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqguardedptr.h>
 #include <tqobject.h>
 #include <ntqlayout.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <tqwidgetlist.h>
 
 class FormWindow;

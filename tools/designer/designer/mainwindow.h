@@ -48,7 +48,7 @@
 
 #include <ntqaction.h>
 #include <ntqmainwindow.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqguardedptr.h>
 #include <private/qpluginmanager_p.h>
 #include <tqobjectlist.h>

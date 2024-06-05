@@ -49,7 +49,7 @@
 #include "ntqlayout.h"
 #include "ntqpainter.h"
 #include "ntqpopupmenu.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #include "tqsqlmanager_p.h"
 #include "ntqdatetime.h"
 #include "ntqcursor.h"

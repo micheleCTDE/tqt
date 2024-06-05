@@ -37,7 +37,7 @@
 #include <ntqfileinfo.h>
 #include <ntqstring.h>
 #include <ntqstringlist.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 class DocuParser;
 

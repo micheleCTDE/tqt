@@ -42,7 +42,7 @@
 #include <private/tqsqlextension_p.h>
 
 #include <ntqdatetime.h>
-#include <ntqvaluevector.h>
+#include <tqvaluevector.h>
 #include <tqsqlrecord.h>
 
 #define TQMYSQL_DRIVER_NAME "TQMYSQL3"

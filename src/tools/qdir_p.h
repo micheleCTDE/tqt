@@ -56,7 +56,7 @@
 
 #ifndef QT_H
 #include "ntqregexp.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #endif // QT_H
 
 extern TQValueList<TQRegExp> qt_makeFilterList( const TQString & );

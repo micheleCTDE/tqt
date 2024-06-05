@@ -46,7 +46,7 @@
 #include "ntqstring.h"
 #include "ntqstringlist.h"
 #include "ntqfont.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #endif // QT_H
 
 

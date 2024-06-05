@@ -8,7 +8,7 @@ A TQt example as a scriptable ActiveX control (executable) | qaxserver-example-t
 A Rectangle Draw "Benchmark" | forever-example.html
 A Small Application for Testing Regular Expressions | regexptester-example.html
 A Tiny Example Featuring a Toggle Action | toggleaction-example.html
-A Tiny QTL Example | qtl-qvaluelist-example.html
+A Tiny QTL Example | qtl-tqvaluelist-example.html
 A Web Browser | qaxcontainer-example-webbrowser.html
 A qt-interest mail archive search | archivesearch-example.html
 A simple ActiveQt control (executable) | qaxserver-example-simple.html
@@ -589,12 +589,12 @@ QMacStyle Member List | qmacstyle-members.html
 QMag | qmag-example.html
 QMainWindow Class | ntqmainwindow.html
 QMainWindow Member List | qmainwindow-members.html
-QMap Class | ntqmap.html
-QMap Member List | qmap-members.html
-QMapConstIterator Class | qmapconstiterator.html
-QMapConstIterator Member List | qmapconstiterator-members.html
-QMapIterator Class | qmapiterator.html
-QMapIterator Member List | qmapiterator-members.html
+TQMap Class | tqmap.html
+TQMap Member List | tqmap-members.html
+TQMapConstIterator Class | tqmapconstiterator.html
+TQMapConstIterator Member List | tqmapconstiterator-members.html
+TQMapIterator Class | tqmapiterator.html
+TQMapIterator Member List | tqmapiterator-members.html
 QMemArray Class | ntqmemarray.html
 QMemArray Member List | qmemarray-members.html
 QMenuBar Class | ntqmenubar.html
@@ -668,8 +668,8 @@ QPaintEvent Class | qpaintevent.html
 QPaintEvent Member List | qpaintevent-members.html
 QPainter Class | ntqpainter.html
 QPainter Member List | qpainter-members.html
-TQPair Class | ntqpair.html
-TQPair Member List | qpair-members.html
+TQPair Class | tqpair.html
+TQPair Member List | tqpair-members.html
 QPalette Class | ntqpalette.html
 QPalette Member List | qpalette-members.html
 QPen Class | ntqpen.html
@@ -927,16 +927,16 @@ QVGroupBox Class | ntqvgroupbox.html
 QVGroupBox Member List | qvgroupbox-members.html
 QValidator Class | ntqvalidator.html
 QValidator Member List | qvalidator-members.html
-QValueList Class | ntqvaluelist.html
-QValueList Member List | qvaluelist-members.html
-QValueListConstIterator Class | qvaluelistconstiterator.html
-QValueListConstIterator Member List | qvaluelistconstiterator-members.html
-QValueListIterator Class | qvaluelistiterator.html
-QValueListIterator Member List | qvaluelistiterator-members.html
-QValueStack Class | ntqvaluestack.html
-QValueStack Member List | qvaluestack-members.html
-QValueVector Class | ntqvaluevector.html
-QValueVector Member List | qvaluevector-members.html
+TQValueList Class | tqvaluelist.html
+TQValueList Member List | tqvaluelist-members.html
+TQValueListConstIterator Class | tqvaluelistconstiterator.html
+TQValueListConstIterator Member List | tqvaluelistconstiterator-members.html
+TQValueListIterator Class | tqvaluelistiterator.html
+TQValueListIterator Member List | tqvaluelistiterator-members.html
+TQValueStack Class | tqvaluestack.html
+TQValueStack Member List | tqvaluestack-members.html
+TQValueVector Class | tqvaluevector.html
+TQValueVector Member List | tqvaluevector-members.html
 QVariant Class | ntqvariant.html
 QVariant Member List | qvariant-members.html
 QWMatrix Class | ntqwmatrix.html
@@ -1278,7 +1278,7 @@ ntqlocale.h Include File | qlocale-h.html
 ntqlocalfs.h Include File | qlocalfs-h.html
 qmacstyle_mac.h Include File | qmacstyle_mac-h.html
 ntqmainwindow.h Include File | qmainwindow-h.html
-ntqmap.h Include File | qmap-h.html
+tqmap.h Include File | tqmap-h.html
 ntqmemarray.h Include File | qmemarray-h.html
 ntqmenubar.h Include File | qmenubar-h.html
 ntqmenudata.h Include File | qmenudata-h.html
@@ -1306,7 +1306,7 @@ tqobjectlist.h Include File | tqobjectlist-h.html
 ntqpaintdevice.h Include File | qpaintdevice-h.html
 ntqpaintdevicemetrics.h Include File | qpaintdevicemetrics-h.html
 ntqpainter.h Include File | qpainter-h.html
-ntqpair.h Include File | qpair-h.html
+tqpair.h Include File | tqpair-h.html
 ntqpalette.h Include File | qpalette-h.html
 ntqpen.h Include File | qpen-h.html
 ntqpicture.h Include File | qpicture-h.html
@@ -1404,9 +1404,9 @@ ntqurlinfo.h Include File | qurlinfo-h.html
 ntqurloperator.h Include File | qurloperator-h.html
 ntquuid.h Include File | quuid-h.html
 ntqvalidator.h Include File | qvalidator-h.html
-ntqvaluelist.h Include File | qvaluelist-h.html
-ntqvaluestack.h Include File | qvaluestack-h.html
-ntqvaluevector.h Include File | qvaluevector-h.html
+tqvaluelist.h Include File | tqvaluelist-h.html
+tqvaluestack.h Include File | tqvaluestack-h.html
+tqvaluevector.h Include File | tqvaluevector-h.html
 ntqvariant.h Include File | qvariant-h.html
 ntqvbox.h Include File | qvbox-h.html
 ntqvbuttongroup.h Include File | qvbuttongroup-h.html

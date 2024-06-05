@@ -42,7 +42,7 @@
 #include <ntqsplitter.h>
 #include <ntqstring.h>
 #include <ntqstringlist.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqscrollview.h>
 #include <ntqpixmap.h>
 #include <ntqbitmap.h>

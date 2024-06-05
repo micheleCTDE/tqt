@@ -41,7 +41,7 @@
 #ifndef TQSQL_ODBC_H
 #define TQSQL_ODBC_H
 
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqstring.h>
 #include <tqsqldriver.h>
 #include <tqsqlfield.h>

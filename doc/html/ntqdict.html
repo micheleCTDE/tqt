@@ -75,7 +75,7 @@ dictionary based on <a href="ntqstring.html">TQString</a> keys.
 
 
 <p> 
-<p> <a href="ntqmap.html">TQMap</a> is an STL-compatible alternative to this class.
+<p> <a href="tqmap.html">TQMap</a> is an STL-compatible alternative to this class.
 <p> TQDict is implemented as a template class. Define a template
 instance TQDict&lt;X&gt; to create a dictionary that operates on
 pointers to X (X *).
@@ -153,7 +153,7 @@ dictionary.
     <a href="ntqstringlist.html">TQStringList</a> styleList = TQStyleFactory::styles();
     styleList.<a href="ntqstringlist.html#sort">sort</a>();
     TQDict&lt;int&gt; letterDict( 17, FALSE );
-    for ( TQStringList::Iterator it = styleList.<a href="ntqvaluelist.html#begin">begin</a>(); it != styleList.<a href="ntqvaluelist.html#end">end</a>(); ++it ) {
+    for ( TQStringList::Iterator it = styleList.<a href="tqvaluelist.html#begin">begin</a>(); it != styleList.<a href="tqvaluelist.html#end">end</a>(); ++it ) {
         <a href="ntqstring.html">TQString</a> styleName = *it;
         <a href="ntqstring.html">TQString</a> styleAccel = styleName;
         if ( letterDict[styleAccel.<a href="ntqstring.html#left">left</a>(1)] ) {

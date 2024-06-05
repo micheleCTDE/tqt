@@ -320,8 +320,8 @@ Returns a list of all the available database drivers.
 over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = TQSqlDatabase::<a href="#drivers">drivers</a>();
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }
@@ -490,8 +490,8 @@ as specified by the parameter <em>type</em>.
 over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = myDatabase.tables( TQSql::Tables | TQSql::Views );
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }
@@ -509,8 +509,8 @@ function that takes a table <tt>type</tt> parameter.
 over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = myDatabase.tables();
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }

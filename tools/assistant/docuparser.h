@@ -36,7 +36,7 @@
 
 #include <tqxml.h>
 #include <ntqptrlist.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 class Profile;
 

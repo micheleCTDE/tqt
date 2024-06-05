@@ -44,7 +44,7 @@ drawElements() function is called to redraw the canvas when necessary.
 <pre>    void ChartForm::drawElements()
     {
         <a href="tqcanvasitemlist.html">TQCanvasItemList</a> list = m_canvas-&gt;allItems();
-        for ( TQCanvasItemList::iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>(); it != list.<a href="ntqvaluelist.html#end">end</a>(); ++it )
+        for ( TQCanvasItemList::iterator it = list.<a href="tqvaluelist.html#begin">begin</a>(); it != list.<a href="tqvaluelist.html#end">end</a>(); ++it )
             delete *it;
 </pre>
 <p> The first thing we do in drawElements() is delete all the existing
@@ -300,7 +300,7 @@ drag and release at the new position.
 <p> <pre>    <a name="x2586"></a>void CanvasView::<a href="ntqscrollview.html#contentsMousePressEvent">contentsMousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
     {
     <a name="x2580"></a>    <a href="tqcanvasitemlist.html">TQCanvasItemList</a> list = <a href="tqcanvasview.html#canvas">canvas</a>()-&gt;collisions( e-&gt;<a href="qmouseevent.html#pos">pos</a>() );
-    <a name="x2589"></a><a name="x2588"></a>    for ( TQCanvasItemList::iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>(); it != list.<a href="ntqvaluelist.html#end">end</a>(); ++it )
+    <a name="x2589"></a><a name="x2588"></a>    for ( TQCanvasItemList::iterator it = list.<a href="tqvaluelist.html#begin">begin</a>(); it != list.<a href="tqvaluelist.html#end">end</a>(); ++it )
             if ( (*it)-&gt;rtti() == CanvasText::CANVAS_TEXT ) {
                 m_movingItem = *it;
                 m_pos = e-&gt;<a href="qmouseevent.html#pos">pos</a>();

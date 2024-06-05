@@ -35,7 +35,7 @@
 #define PHRASE_H
 
 #include <ntqstring.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 
 class Phrase
 {

@@ -41,7 +41,7 @@
 #include "ntqglist.h"
 #include "ntqgvector.h"
 #include "ntqdatastream.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 
 #if defined(TQT_THREAD_SUPPORT)
   #include "ntqmutex.h"

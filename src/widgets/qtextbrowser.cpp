@@ -46,7 +46,7 @@
 #include "ntqlayout.h"
 #include "ntqpainter.h"
 
-#include "ntqvaluestack.h"
+#include "tqvaluestack.h"
 #include "stdio.h"
 #include "ntqfile.h"
 #include "ntqtextstream.h"

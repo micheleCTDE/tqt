@@ -92,7 +92,7 @@ protected slots:
 #include &lt;<a href="qlistview-h.html">ntqlistview.h</a>&gt;
 #include &lt;<a href="qvbox-h.html">ntqvbox.h</a>&gt;
 #include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
-#include &lt;<a href="qvaluelist-h.html">ntqvaluelist.h</a>&gt;
+#include &lt;<a href="tqvaluelist-h.html">tqvaluelist.h</a>&gt;
 #include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
@@ -123,17 +123,17 @@ protected slots:
 <a name="x429"></a>    lv1-&gt;<a href="ntqlistview.html#setRootIsDecorated">setRootIsDecorated</a>( TRUE );
 
     // create a list with 4 ListViewItems which will be parent items of other ListViewItems
-    <a href="ntqvaluelist.html">TQValueList</a>&lt;TQListViewItem *&gt; parentList;
+    <a href="tqvaluelist.html">TQValueList</a>&lt;TQListViewItem *&gt; parentList;
 
-<a name="x434"></a>    parentList.<a href="ntqvaluelist.html#append">append</a>( new <a href="qchecklistitem.html">TQCheckListItem</a>( lv1, "Parent Item 1", TQCheckListItem::CheckBoxController ) );
-    parentList.<a href="ntqvaluelist.html#append">append</a>( new <a href="qchecklistitem.html">TQCheckListItem</a>( lv1, "Parent Item 2", TQCheckListItem::CheckBoxController ) );
-    parentList.<a href="ntqvaluelist.html#append">append</a>( new <a href="qchecklistitem.html">TQCheckListItem</a>( lv1, "Parent Item 3", TQCheckListItem::CheckBoxController ) );
-    parentList.<a href="ntqvaluelist.html#append">append</a>( new <a href="qchecklistitem.html">TQCheckListItem</a>( lv1, "Parent Item 4", TQCheckListItem::CheckBoxController ) );
+<a name="x434"></a>    parentList.<a href="tqvaluelist.html#append">append</a>( new <a href="qchecklistitem.html">TQCheckListItem</a>( lv1, "Parent Item 1", TQCheckListItem::CheckBoxController ) );
+    parentList.<a href="tqvaluelist.html#append">append</a>( new <a href="qchecklistitem.html">TQCheckListItem</a>( lv1, "Parent Item 2", TQCheckListItem::CheckBoxController ) );
+    parentList.<a href="tqvaluelist.html#append">append</a>( new <a href="qchecklistitem.html">TQCheckListItem</a>( lv1, "Parent Item 3", TQCheckListItem::CheckBoxController ) );
+    parentList.<a href="tqvaluelist.html#append">append</a>( new <a href="qchecklistitem.html">TQCheckListItem</a>( lv1, "Parent Item 4", TQCheckListItem::CheckBoxController ) );
 
     <a href="qlistviewitem.html">TQListViewItem</a> *item = 0;
     unsigned int num = 1;
     // go through the list of parent items...
-<a name="x436"></a><a name="x435"></a>    for ( TQValueList&lt;TQListViewItem*&gt;::Iterator it = parentList.<a href="ntqvaluelist.html#begin">begin</a>(); it != parentList.<a href="ntqvaluelist.html#end">end</a>();
+<a name="x436"></a><a name="x435"></a>    for ( TQValueList&lt;TQListViewItem*&gt;::Iterator it = parentList.<a href="tqvaluelist.html#begin">begin</a>(); it != parentList.<a href="tqvaluelist.html#end">end</a>();
           ( *it )-&gt;setOpen( TRUE ), ++it, num++ ) {
         item = *it;
         // ...and create 5 checkable child ListViewItems for each parent item

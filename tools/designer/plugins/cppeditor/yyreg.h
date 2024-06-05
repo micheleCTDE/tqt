@@ -36,7 +36,7 @@
 #define YYREG_H
 
 #include <ntqstringlist.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 
 class CppFunction
 {

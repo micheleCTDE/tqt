@@ -39,7 +39,7 @@
 #ifndef __META_H__
 #define __META_H__
 
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqstringlist.h>
 #include <ntqstring.h>
 

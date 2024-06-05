@@ -470,7 +470,7 @@
     <tabstop>checkParenMatching</tabstop>
 </tabstops>
 <includes>
-    <include location="global" impldecl="in declaration">ntqmap.h</include>
+    <include location="global" impldecl="in declaration">tqmap.h</include>
     <include location="local" impldecl="in declaration">conf.h</include>
     <include location="global" impldecl="in implementation">ntqpalette.h</include>
     <include location="global" impldecl="in implementation">ntqlineedit.h</include>

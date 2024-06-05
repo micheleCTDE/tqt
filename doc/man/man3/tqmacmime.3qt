@@ -38,10 +38,10 @@ QMacMime \- Maps open-standard MIME to Mac flavors
 .BI "virtual int \fBflavorFor\fR ( const char * mime ) = 0"
 .br
 .ti -1c
-.BI "virtual QByteArray \fBconvertToMime\fR ( QValueList<QByteArray> data, const char * mime, int flav ) = 0"
+.BI "virtual QByteArray \fBconvertToMime\fR ( TQValueList<QByteArray> data, const char * mime, int flav ) = 0"
 .br
 .ti -1c
-.BI "virtual QValueList<QByteArray> \fBconvertFromMime\fR ( QByteArray data, const char * mime, int flav ) = 0"
+.BI "virtual TQValueList<QByteArray> \fBconvertFromMime\fR ( QByteArray data, const char * mime, int flav ) = 0"
 .br
 .in -1c
 .SS "Static Public Members"
@@ -87,13 +87,13 @@ Returns a list of all currently defined QMacMime objects of type \fIt\fR.
 Returns TRUE if the convertor can convert (both ways) between \fImime\fR and \fIflav\fR; otherwise returns FALSE.
 .PP
 All subclasses must reimplement this pure virtual function.
-.SH "QValueList<QByteArray> QMacMime::convertFromMime ( QByteArray data, const char * mime, int flav )\fC [pure virtual]\fR"
+.SH "TQValueList<QByteArray> QMacMime::convertFromMime ( QByteArray data, const char * mime, int flav )\fC [pure virtual]\fR"
 Returns \fIdata\fR converted from MIME type \fImime\fR to Mac flavor \fIflav\fR.
 .PP
 Note that Mac flavors must all be self-terminating. The return value may contain trailing data.
 .PP
 All subclasses must reimplement this pure virtual function.
-.SH "QByteArray QMacMime::convertToMime ( QValueList<QByteArray> data, const char * mime, int flav )\fC [pure virtual]\fR"
+.SH "QByteArray QMacMime::convertToMime ( TQValueList<QByteArray> data, const char * mime, int flav )\fC [pure virtual]\fR"
 Returns \fIdata\fR converted from Mac flavor \fIflav\fR to MIME type \fImime\fR.
 .PP
 Note that Mac flavors must all be self-terminating. The input \fIdata\fR may contain trailing data.

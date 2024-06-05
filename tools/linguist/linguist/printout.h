@@ -38,7 +38,7 @@
 #include <ntqpaintdevicemetrics.h>
 #include <ntqpainter.h>
 #include <ntqrect.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqdatetime.h>
 
 class TQPrinter;

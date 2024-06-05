@@ -44,7 +44,7 @@
 
 #include "ntqurlinfo.h"
 #include "ntqnetworkprotocol.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqdir.h"
 #include "ntqptrdict.h"
 #include "ntqguardedptr.h"

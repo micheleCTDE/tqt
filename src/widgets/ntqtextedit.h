@@ -45,7 +45,7 @@
 #include "ntqscrollview.h"
 #include "ntqstylesheet.h"
 #include "ntqptrvector.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #include "ntqptrlist.h"
 #endif // QT_H
 

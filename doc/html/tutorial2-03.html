@@ -55,7 +55,7 @@ of chart has a (relative) position stored in the <tt>m_propoints</tt> array.
 <pre>    #include &lt;<a href="qcolor-h.html">ntqcolor.h</a>&gt;
     #include &lt;<a href="qnamespace-h.html">ntqnamespace.h</a>&gt;
     #include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
-    #include &lt;<a href="qvaluevector-h.html">ntqvaluevector.h</a>&gt;
+    #include &lt;<a href="tqvaluevector-h.html">tqvaluevector.h</a>&gt;
 </pre>
 <p> Although the <tt>Element</tt> class is a purely internal data class, it
 <tt>#include</tt>s four TQt classes. TQt is often perceived as a purely GUI
@@ -67,11 +67,11 @@ enumerations. The <tt>Element</tt> class does not derive from <a href="ntqt.html
 the TQt enum names. An alternative approach would have been to have
 made <tt>Element</tt> a <a href="ntqt.html">TQt</a> subclass. We include <a href="qstring-h.html">ntqstring.h</a> to make use of TQt's Unicode strings. As a convenience we
 will <tt>typedef</tt> a vector container for <tt>Element</tt>s, which is why we
-pull in the <a href="qvaluevector-h.html">ntqvaluevector.h</a> header.
+pull in the <a href="tqvaluevector-h.html">tqvaluevector.h</a> header.
 <p> <pre>    typedef TQValueVector&lt;Element&gt; ElementVector;
 </pre>
 <p> TQt provides a number of containers, some value based like
-<a href="ntqvaluevector.html">TQValueVector</a>, and others pointer based. (See <a href="collection.html">Collection Classes</a>.) Here we've just typedefed one container
+<a href="tqvaluevector.html">TQValueVector</a>, and others pointer based. (See <a href="collection.html">Collection Classes</a>.) Here we've just typedefed one container
 type; we will keep each data set of elements in one <tt>ElementVector</tt>.
 <p> <pre>    const double EPSILON = 0.0000001; // Must be &gt; INVALID.
 </pre>
@@ -219,7 +219,7 @@ separator. The final field is the label followed by a newline.
         bool ok;
 
     <a name="x2552"></a>    <a href="ntqstringlist.html">TQStringList</a> fields = TQStringList::<a href="ntqstringlist.html#split">split</a>( FIELD_SEP, data );
-    <a name="x2555"></a>    if ( fields.<a href="ntqvaluelist.html#count">count</a>() &gt;= 4 ) {
+    <a name="x2555"></a>    if ( fields.<a href="tqvaluelist.html#count">count</a>() &gt;= 4 ) {
             double value = fields[0].toDouble( &amp;ok );
             if ( !ok )
                 errors++;
@@ -238,8 +238,8 @@ separator. The final field is the label followed by a newline.
             if ( !errors ) {
                 element.set( value, valueColor, valuePattern, label, labelColor );
                 int i = 0;
-    <a name="x2554"></a>            for ( TQStringList::iterator point = propoints.<a href="ntqvaluelist.html#begin">begin</a>();
-    <a name="x2556"></a>                i &lt; Element::MAX_PROPOINTS &amp;&amp; point != propoints.<a href="ntqvaluelist.html#end">end</a>();
+    <a name="x2554"></a>            for ( TQStringList::iterator point = propoints.<a href="tqvaluelist.html#begin">begin</a>();
+    <a name="x2556"></a>                i &lt; Element::MAX_PROPOINTS &amp;&amp; point != propoints.<a href="tqvaluelist.html#end">end</a>();
                     ++i, ++point ) {
                     errors = 0;
                     <a href="ntqstringlist.html">TQStringList</a> xy = TQStringList::<a href="ntqstringlist.html#split">split</a>( XY_SEP, *point );

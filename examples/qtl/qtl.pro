@@ -3,5 +3,5 @@ TARGET          = qtl
 
 CONFIG		+= qt console warn_on release
 
-SOURCES		= qvaluelistiterator.cpp
+SOURCES		= tqvaluelistiterator.cpp
 INTERFACES	=

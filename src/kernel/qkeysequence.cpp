@@ -44,7 +44,7 @@
 
 #include "ntqaccel.h"
 #include "ntqshared.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #ifndef TQT_NO_REGEXP
 # include "ntqregexp.h"
 #endif

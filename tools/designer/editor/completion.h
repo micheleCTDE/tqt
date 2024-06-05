@@ -37,7 +37,7 @@
 #include <ntqstring.h>
 #include <ntqstringlist.h>
 #include <tqobject.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 class TQTextDocument;
 class Editor;

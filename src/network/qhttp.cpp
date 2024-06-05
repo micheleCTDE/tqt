@@ -44,7 +44,7 @@
 
 #include "ntqsocket.h"
 #include "ntqtextstream.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqstring.h"
 #include "ntqstringlist.h"
 #include "ntqcstring.h"

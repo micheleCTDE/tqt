@@ -43,7 +43,7 @@
 #include <ntqdir.h>
 #include <ntqregexp.h>
 #include <ntqtextstream.h>
-#include <ntqvaluestack.h>
+#include <tqvaluestack.h>
 #ifdef Q_OS_UNIX
 # include <unistd.h>
 #endif

@@ -2228,11 +2228,11 @@ private:
 <a name="x342"></a>    <a href="ntqstringlist.html">TQStringList</a> list = TQStyleFactory::<a href="ntqstylefactory.html#keys">keys</a>();
 <a name="x341"></a>    list.<a href="ntqstringlist.html#sort">sort</a>();
 #ifndef TQT_NO_STYLE_WINDOWS
-<a name="x346"></a><a name="x344"></a>    list.<a href="ntqvaluelist.html#insert">insert</a>(list.<a href="ntqvaluelist.html#begin">begin</a>(), "Norwegian Wood");
-    list.<a href="ntqvaluelist.html#insert">insert</a>(list.<a href="ntqvaluelist.html#begin">begin</a>(), "Metal");
+<a name="x346"></a><a name="x344"></a>    list.<a href="tqvaluelist.html#insert">insert</a>(list.<a href="tqvaluelist.html#begin">begin</a>(), "Norwegian Wood");
+    list.<a href="tqvaluelist.html#insert">insert</a>(list.<a href="tqvaluelist.html#begin">begin</a>(), "Metal");
 #endif
     <a href="ntqdict.html">TQDict</a>&lt;int&gt; stylesDict( 17, FALSE );
-<a name="x345"></a>    for ( TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>(); it != list.<a href="ntqvaluelist.html#end">end</a>(); ++it ) {
+<a name="x345"></a>    for ( TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>(); it != list.<a href="tqvaluelist.html#end">end</a>(); ++it ) {
         <a href="ntqstring.html">TQString</a> styleStr = *it;
         <a href="ntqstring.html">TQString</a> styleAccel = styleStr;
 <a name="x338"></a>        if ( stylesDict[styleAccel.<a href="ntqstring.html#left">left</a>(1)] ) {

@@ -36,7 +36,7 @@
 
 #include <ntqaction.h>
 #include <ntqdragobject.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqmenubar.h>
 #include <ntqpixmap.h>
 #include <ntqpopupmenu.h>

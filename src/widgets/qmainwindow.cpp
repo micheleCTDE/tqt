@@ -47,7 +47,7 @@
 #include "ntqintdict.h"
 #include "ntqapplication.h"
 #include "ntqptrlist.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqcursor.h"
 #include "ntqpainter.h"
 #include "ntqmenubar.h"

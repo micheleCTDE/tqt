@@ -36,7 +36,7 @@
 #include <ntqheader.h>
 #include <ntqpainter.h>
 #include <ntqdragobject.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 
 // The Dragobject Declaration ---------------------------------------
 class ListViewItemDrag : public TQStoredDrag

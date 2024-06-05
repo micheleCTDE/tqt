@@ -40,7 +40,7 @@
 
 #ifndef TQT_NO_MIME
 
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqstringlist.h"
 #include "ntqfileinfo.h"
 #include "ntqdir.h"

@@ -40,7 +40,7 @@
 #include "option.h"
 #include <ntqsettings.h>
 #include <ntqdir.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqstringlist.h>
 #include <stdio.h>
 

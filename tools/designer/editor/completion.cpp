@@ -36,7 +36,7 @@
 #include "editor.h"
 #include <ntqlistbox.h>
 #include <ntqvbox.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <private/qrichtext_p.h>
 #include <ntqapplication.h>
 #include <ntqregexp.h>

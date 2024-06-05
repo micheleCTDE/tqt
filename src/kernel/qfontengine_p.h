@@ -529,7 +529,7 @@ private:
 
 #elif defined( TQ_WS_MAC )
 #include "qt_mac.h"
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqcache.h>
 
 class TQFontEngineMac : public TQFontEngine

@@ -4646,78 +4646,78 @@
     <section ref="qmainwindow-members.html" title="List of All Member Functions"/>
     <section ref="qmainwindow-h.html" title="Header File"/>
 </section>
-<section ref="ntqmap.html" title="QMap Class Reference">
-    <keyword ref="ntqmap.html">QMap</keyword>
-    <keyword ref="ntqmap.html#ConstIterator">ConstIterator</keyword>
-    <keyword ref="ntqmap.html#Iterator">Iterator</keyword>
-    <keyword ref="ntqmap.html#ValueType">ValueType</keyword>
-    <keyword ref="ntqmap.html#begin">begin</keyword>
-    <keyword ref="ntqmap.html#clear">clear</keyword>
-    <keyword ref="ntqmap.html#constBegin">constBegin</keyword>
-    <keyword ref="ntqmap.html#constEnd">constEnd</keyword>
-    <keyword ref="ntqmap.html#const_iterator">const_iterator</keyword>
-    <keyword ref="ntqmap.html#const_pointer">const_pointer</keyword>
-    <keyword ref="ntqmap.html#const_reference">const_reference</keyword>
-    <keyword ref="ntqmap.html#contains">contains</keyword>
-    <keyword ref="ntqmap.html#count">count</keyword>
-    <keyword ref="ntqmap.html#detach">detach</keyword>
-    <keyword ref="ntqmap.html#empty">empty</keyword>
-    <keyword ref="ntqmap.html#end">end</keyword>
-    <keyword ref="ntqmap.html#erase">erase</keyword>
-    <keyword ref="ntqmap.html#find">find</keyword>
-    <keyword ref="ntqmap.html#insert">insert</keyword>
-    <keyword ref="ntqmap.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqmap.html#iterator">iterator</keyword>
-    <keyword ref="ntqmap.html#key_type">key_type</keyword>
-    <keyword ref="ntqmap.html#keys">keys</keyword>
-    <keyword ref="ntqmap.html#mapped_type">mapped_type</keyword>
-    <keyword ref="ntqmap.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqmap.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqmap.html#pointer">pointer</keyword>
-    <keyword ref="ntqmap.html#reference">reference</keyword>
-    <keyword ref="ntqmap.html#remove">remove</keyword>
-    <keyword ref="ntqmap.html#replace">replace</keyword>
-    <keyword ref="ntqmap.html#size">size</keyword>
-    <keyword ref="ntqmap.html#size_type">size_type</keyword>
-    <keyword ref="ntqmap.html#value_type">value_type</keyword>
-    <keyword ref="ntqmap.html#values">values</keyword>
-    <keyword ref="ntqmap.html#~QMap">~QMap</keyword>
-    <keyword ref="ntqmap.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqmap.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qmap-members.html" title="List of All Member Functions"/>
-    <section ref="qmap-h.html" title="Header File"/>
+<section ref="tqmap.html" title="TQMap Class Reference">
+    <keyword ref="tqmap.html">TQMap</keyword>
+    <keyword ref="tqmap.html#ConstIterator">ConstIterator</keyword>
+    <keyword ref="tqmap.html#Iterator">Iterator</keyword>
+    <keyword ref="tqmap.html#ValueType">ValueType</keyword>
+    <keyword ref="tqmap.html#begin">begin</keyword>
+    <keyword ref="tqmap.html#clear">clear</keyword>
+    <keyword ref="tqmap.html#constBegin">constBegin</keyword>
+    <keyword ref="tqmap.html#constEnd">constEnd</keyword>
+    <keyword ref="tqmap.html#const_iterator">const_iterator</keyword>
+    <keyword ref="tqmap.html#const_pointer">const_pointer</keyword>
+    <keyword ref="tqmap.html#const_reference">const_reference</keyword>
+    <keyword ref="tqmap.html#contains">contains</keyword>
+    <keyword ref="tqmap.html#count">count</keyword>
+    <keyword ref="tqmap.html#detach">detach</keyword>
+    <keyword ref="tqmap.html#empty">empty</keyword>
+    <keyword ref="tqmap.html#end">end</keyword>
+    <keyword ref="tqmap.html#erase">erase</keyword>
+    <keyword ref="tqmap.html#find">find</keyword>
+    <keyword ref="tqmap.html#insert">insert</keyword>
+    <keyword ref="tqmap.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqmap.html#iterator">iterator</keyword>
+    <keyword ref="tqmap.html#key_type">key_type</keyword>
+    <keyword ref="tqmap.html#keys">keys</keyword>
+    <keyword ref="tqmap.html#mapped_type">mapped_type</keyword>
+    <keyword ref="tqmap.html#operator-eq">operator=</keyword>
+    <keyword ref="tqmap.html#operator[]">operator[]</keyword>
+    <keyword ref="tqmap.html#pointer">pointer</keyword>
+    <keyword ref="tqmap.html#reference">reference</keyword>
+    <keyword ref="tqmap.html#remove">remove</keyword>
+    <keyword ref="tqmap.html#replace">replace</keyword>
+    <keyword ref="tqmap.html#size">size</keyword>
+    <keyword ref="tqmap.html#size_type">size_type</keyword>
+    <keyword ref="tqmap.html#value_type">value_type</keyword>
+    <keyword ref="tqmap.html#values">values</keyword>
+    <keyword ref="tqmap.html#~TQMap">~TQMap</keyword>
+    <keyword ref="tqmap.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqmap.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqmap-members.html" title="List of All Member Functions"/>
+    <section ref="tqmap-h.html" title="Header File"/>
 </section>
-<section ref="qmapconstiterator.html" title="QMapConstIterator Class Reference">
-    <keyword ref="qmapconstiterator.html">QMapConstIterator</keyword>
-    <keyword ref="qmapconstiterator.html#data">data</keyword>
-    <keyword ref="qmapconstiterator.html#iterator_category">iterator_category</keyword>
-    <keyword ref="qmapconstiterator.html#key">key</keyword>
-    <keyword ref="qmapconstiterator.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qmapconstiterator.html#operator*">operator*</keyword>
-    <keyword ref="qmapconstiterator.html#operator++">operator++</keyword>
-    <keyword ref="qmapconstiterator.html#operator--">operator--</keyword>
-    <keyword ref="qmapconstiterator.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qmapconstiterator.html#pointer">pointer</keyword>
-    <keyword ref="qmapconstiterator.html#reference">reference</keyword>
-    <keyword ref="qmapconstiterator.html#value_type">value_type</keyword>
-    <section ref="qmapconstiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qmap-h.html" title="Header File"/>
+<section ref="tqmapconstiterator.html" title="TQMapConstIterator Class Reference">
+    <keyword ref="tqmapconstiterator.html">TQMapConstIterator</keyword>
+    <keyword ref="tqmapconstiterator.html#data">data</keyword>
+    <keyword ref="tqmapconstiterator.html#iterator_category">iterator_category</keyword>
+    <keyword ref="tqmapconstiterator.html#key">key</keyword>
+    <keyword ref="tqmapconstiterator.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqmapconstiterator.html#operator*">operator*</keyword>
+    <keyword ref="tqmapconstiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqmapconstiterator.html#operator--">operator--</keyword>
+    <keyword ref="tqmapconstiterator.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqmapconstiterator.html#pointer">pointer</keyword>
+    <keyword ref="tqmapconstiterator.html#reference">reference</keyword>
+    <keyword ref="tqmapconstiterator.html#value_type">value_type</keyword>
+    <section ref="tqmapconstiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqmap-h.html" title="Header File"/>
 </section>
-<section ref="qmapiterator.html" title="QMapIterator Class Reference">
-    <keyword ref="qmapiterator.html">QMapIterator</keyword>
-    <keyword ref="qmapiterator.html#data">data</keyword>
-    <keyword ref="qmapiterator.html#iterator_category">iterator_category</keyword>
-    <keyword ref="qmapiterator.html#key">key</keyword>
-    <keyword ref="qmapiterator.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qmapiterator.html#operator*">operator*</keyword>
-    <keyword ref="qmapiterator.html#operator++">operator++</keyword>
-    <keyword ref="qmapiterator.html#operator--">operator--</keyword>
-    <keyword ref="qmapiterator.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qmapiterator.html#pointer">pointer</keyword>
-    <keyword ref="qmapiterator.html#reference">reference</keyword>
-    <keyword ref="qmapiterator.html#value_type">value_type</keyword>
-    <section ref="qmapiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qmap-h.html" title="Header File"/>
+<section ref="tqmapiterator.html" title="TQMapIterator Class Reference">
+    <keyword ref="tqmapiterator.html">TQMapIterator</keyword>
+    <keyword ref="tqmapiterator.html#data">data</keyword>
+    <keyword ref="tqmapiterator.html#iterator_category">iterator_category</keyword>
+    <keyword ref="tqmapiterator.html#key">key</keyword>
+    <keyword ref="tqmapiterator.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqmapiterator.html#operator*">operator*</keyword>
+    <keyword ref="tqmapiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqmapiterator.html#operator--">operator--</keyword>
+    <keyword ref="tqmapiterator.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqmapiterator.html#pointer">pointer</keyword>
+    <keyword ref="tqmapiterator.html#reference">reference</keyword>
+    <keyword ref="tqmapiterator.html#value_type">value_type</keyword>
+    <section ref="tqmapiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqmap-h.html" title="Header File"/>
 </section>
 <section ref="ntqmemarray.html" title="QMemArray Class Reference">
     <keyword ref="ntqmemarray.html">QMemArray</keyword>
@@ -5429,13 +5429,13 @@
     <section ref="qpaintevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqpair.html" title="TQPair Class Reference">
-    <keyword ref="ntqpair.html">TQPair</keyword>
-    <keyword ref="ntqpair.html#first_type">first_type</keyword>
-    <keyword ref="ntqpair.html#second_type">second_type</keyword>
-    <keyword ref="ntqpair.html#qMakePair">qMakePair</keyword>
-    <section ref="qpair-members.html" title="List of All Member Functions"/>
-    <section ref="qpair-h.html" title="Header File"/>
+<section ref="tqpair.html" title="TQPair Class Reference">
+    <keyword ref="tqpair.html">TQPair</keyword>
+    <keyword ref="tqpair.html#first_type">first_type</keyword>
+    <keyword ref="tqpair.html#second_type">second_type</keyword>
+    <keyword ref="tqpair.html#qMakePair">qMakePair</keyword>
+    <section ref="tqpair-members.html" title="List of All Member Functions"/>
+    <section ref="tqpair-h.html" title="Header File"/>
 </section>
 <section ref="ntqpalette.html" title="QPalette Class Reference">
     <keyword ref="ntqpalette.html">QPalette</keyword>
@@ -8612,137 +8612,137 @@
     <section ref="qvalidator-members.html" title="List of All Member Functions"/>
     <section ref="qvalidator-h.html" title="Header File"/>
 </section>
-<section ref="ntqvaluelist.html" title="QValueList Class Reference">
-    <keyword ref="ntqvaluelist.html">QValueList</keyword>
-    <keyword ref="ntqvaluelist.html#ConstIterator">ConstIterator</keyword>
-    <keyword ref="ntqvaluelist.html#Iterator">Iterator</keyword>
-    <keyword ref="ntqvaluelist.html#append">append</keyword>
-    <keyword ref="ntqvaluelist.html#at">at</keyword>
-    <keyword ref="ntqvaluelist.html#back">back</keyword>
-    <keyword ref="ntqvaluelist.html#begin">begin</keyword>
-    <keyword ref="ntqvaluelist.html#clear">clear</keyword>
-    <keyword ref="ntqvaluelist.html#constBegin">constBegin</keyword>
-    <keyword ref="ntqvaluelist.html#constEnd">constEnd</keyword>
-    <keyword ref="ntqvaluelist.html#const_iterator">const_iterator</keyword>
-    <keyword ref="ntqvaluelist.html#const_pointer">const_pointer</keyword>
-    <keyword ref="ntqvaluelist.html#const_reference">const_reference</keyword>
-    <keyword ref="ntqvaluelist.html#contains">contains</keyword>
-    <keyword ref="ntqvaluelist.html#count">count</keyword>
-    <keyword ref="ntqvaluelist.html#empty">empty</keyword>
-    <keyword ref="ntqvaluelist.html#end">end</keyword>
-    <keyword ref="ntqvaluelist.html#erase">erase</keyword>
-    <keyword ref="ntqvaluelist.html#find">find</keyword>
-    <keyword ref="ntqvaluelist.html#findIndex">findIndex</keyword>
-    <keyword ref="ntqvaluelist.html#first">first</keyword>
-    <keyword ref="ntqvaluelist.html#fromLast">fromLast</keyword>
-    <keyword ref="ntqvaluelist.html#front">front</keyword>
-    <keyword ref="ntqvaluelist.html#insert">insert</keyword>
-    <keyword ref="ntqvaluelist.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqvaluelist.html#iterator">iterator</keyword>
-    <keyword ref="ntqvaluelist.html#last">last</keyword>
-    <keyword ref="ntqvaluelist.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqvaluelist.html#operator+">operator+</keyword>
-    <keyword ref="ntqvaluelist.html#operator+-eq">operator+=</keyword>
-    <keyword ref="ntqvaluelist.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqvaluelist.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqvaluelist.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqvaluelist.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqvaluelist.html#pointer">pointer</keyword>
-    <keyword ref="ntqvaluelist.html#pop_back">pop_back</keyword>
-    <keyword ref="ntqvaluelist.html#pop_front">pop_front</keyword>
-    <keyword ref="ntqvaluelist.html#prepend">prepend</keyword>
-    <keyword ref="ntqvaluelist.html#push_back">push_back</keyword>
-    <keyword ref="ntqvaluelist.html#push_front">push_front</keyword>
-    <keyword ref="ntqvaluelist.html#reference">reference</keyword>
-    <keyword ref="ntqvaluelist.html#remove">remove</keyword>
-    <keyword ref="ntqvaluelist.html#size">size</keyword>
-    <keyword ref="ntqvaluelist.html#size_type">size_type</keyword>
-    <keyword ref="ntqvaluelist.html#value_type">value_type</keyword>
-    <keyword ref="ntqvaluelist.html#~QValueList">~QValueList</keyword>
-    <keyword ref="ntqvaluelist.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqvaluelist.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qvaluelist-members.html" title="List of All Member Functions"/>
-    <section ref="qvaluelist-h.html" title="Header File"/>
+<section ref="tqvaluelist.html" title="TQValueList Class Reference">
+    <keyword ref="tqvaluelist.html">TQValueList</keyword>
+    <keyword ref="tqvaluelist.html#ConstIterator">ConstIterator</keyword>
+    <keyword ref="tqvaluelist.html#Iterator">Iterator</keyword>
+    <keyword ref="tqvaluelist.html#append">append</keyword>
+    <keyword ref="tqvaluelist.html#at">at</keyword>
+    <keyword ref="tqvaluelist.html#back">back</keyword>
+    <keyword ref="tqvaluelist.html#begin">begin</keyword>
+    <keyword ref="tqvaluelist.html#clear">clear</keyword>
+    <keyword ref="tqvaluelist.html#constBegin">constBegin</keyword>
+    <keyword ref="tqvaluelist.html#constEnd">constEnd</keyword>
+    <keyword ref="tqvaluelist.html#const_iterator">const_iterator</keyword>
+    <keyword ref="tqvaluelist.html#const_pointer">const_pointer</keyword>
+    <keyword ref="tqvaluelist.html#const_reference">const_reference</keyword>
+    <keyword ref="tqvaluelist.html#contains">contains</keyword>
+    <keyword ref="tqvaluelist.html#count">count</keyword>
+    <keyword ref="tqvaluelist.html#empty">empty</keyword>
+    <keyword ref="tqvaluelist.html#end">end</keyword>
+    <keyword ref="tqvaluelist.html#erase">erase</keyword>
+    <keyword ref="tqvaluelist.html#find">find</keyword>
+    <keyword ref="tqvaluelist.html#findIndex">findIndex</keyword>
+    <keyword ref="tqvaluelist.html#first">first</keyword>
+    <keyword ref="tqvaluelist.html#fromLast">fromLast</keyword>
+    <keyword ref="tqvaluelist.html#front">front</keyword>
+    <keyword ref="tqvaluelist.html#insert">insert</keyword>
+    <keyword ref="tqvaluelist.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqvaluelist.html#iterator">iterator</keyword>
+    <keyword ref="tqvaluelist.html#last">last</keyword>
+    <keyword ref="tqvaluelist.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqvaluelist.html#operator+">operator+</keyword>
+    <keyword ref="tqvaluelist.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqvaluelist.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqvaluelist.html#operator-eq">operator=</keyword>
+    <keyword ref="tqvaluelist.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqvaluelist.html#operator[]">operator[]</keyword>
+    <keyword ref="tqvaluelist.html#pointer">pointer</keyword>
+    <keyword ref="tqvaluelist.html#pop_back">pop_back</keyword>
+    <keyword ref="tqvaluelist.html#pop_front">pop_front</keyword>
+    <keyword ref="tqvaluelist.html#prepend">prepend</keyword>
+    <keyword ref="tqvaluelist.html#push_back">push_back</keyword>
+    <keyword ref="tqvaluelist.html#push_front">push_front</keyword>
+    <keyword ref="tqvaluelist.html#reference">reference</keyword>
+    <keyword ref="tqvaluelist.html#remove">remove</keyword>
+    <keyword ref="tqvaluelist.html#size">size</keyword>
+    <keyword ref="tqvaluelist.html#size_type">size_type</keyword>
+    <keyword ref="tqvaluelist.html#value_type">value_type</keyword>
+    <keyword ref="tqvaluelist.html#~TQValueList">~TQValueList</keyword>
+    <keyword ref="tqvaluelist.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqvaluelist.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqvaluelist-members.html" title="List of All Member Functions"/>
+    <section ref="tqvaluelist-h.html" title="Header File"/>
 </section>
-<section ref="qvaluelistconstiterator.html" title="QValueListConstIterator Class Reference">
-    <keyword ref="qvaluelistconstiterator.html">QValueListConstIterator</keyword>
-    <keyword ref="qvaluelistconstiterator.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qvaluelistconstiterator.html#operator*">operator*</keyword>
-    <keyword ref="qvaluelistconstiterator.html#operator++">operator++</keyword>
-    <keyword ref="qvaluelistconstiterator.html#operator--">operator--</keyword>
-    <keyword ref="qvaluelistconstiterator.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qvaluelistconstiterator.html#pointer">pointer</keyword>
-    <keyword ref="qvaluelistconstiterator.html#reference">reference</keyword>
-    <keyword ref="qvaluelistconstiterator.html#value_type">value_type</keyword>
-    <section ref="qvaluelistconstiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qvaluelist-h.html" title="Header File"/>
+<section ref="tqvaluelistconstiterator.html" title="TQValueListConstIterator Class Reference">
+    <keyword ref="tqvaluelistconstiterator.html">TQValueListConstIterator</keyword>
+    <keyword ref="tqvaluelistconstiterator.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqvaluelistconstiterator.html#operator*">operator*</keyword>
+    <keyword ref="tqvaluelistconstiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqvaluelistconstiterator.html#operator--">operator--</keyword>
+    <keyword ref="tqvaluelistconstiterator.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqvaluelistconstiterator.html#pointer">pointer</keyword>
+    <keyword ref="tqvaluelistconstiterator.html#reference">reference</keyword>
+    <keyword ref="tqvaluelistconstiterator.html#value_type">value_type</keyword>
+    <section ref="tqvaluelistconstiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqvaluelist-h.html" title="Header File"/>
 </section>
-<section ref="qvaluelistiterator.html" title="QValueListIterator Class Reference">
-    <keyword ref="qvaluelistiterator.html">QValueListIterator</keyword>
-    <keyword ref="qvaluelistiterator.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qvaluelistiterator.html#operator*">operator*</keyword>
-    <keyword ref="qvaluelistiterator.html#operator++">operator++</keyword>
-    <keyword ref="qvaluelistiterator.html#operator+-eq">operator+=</keyword>
-    <keyword ref="qvaluelistiterator.html#operator--">operator--</keyword>
-    <keyword ref="qvaluelistiterator.html#operator--eq">operator-=</keyword>
-    <keyword ref="qvaluelistiterator.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qvaluelistiterator.html#pointer">pointer</keyword>
-    <keyword ref="qvaluelistiterator.html#reference">reference</keyword>
-    <keyword ref="qvaluelistiterator.html#value_type">value_type</keyword>
-    <section ref="qvaluelistiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qvaluelist-h.html" title="Header File"/>
+<section ref="tqvaluelistiterator.html" title="TQValueListIterator Class Reference">
+    <keyword ref="tqvaluelistiterator.html">TQValueListIterator</keyword>
+    <keyword ref="tqvaluelistiterator.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqvaluelistiterator.html#operator*">operator*</keyword>
+    <keyword ref="tqvaluelistiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqvaluelistiterator.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqvaluelistiterator.html#operator--">operator--</keyword>
+    <keyword ref="tqvaluelistiterator.html#operator--eq">operator-=</keyword>
+    <keyword ref="tqvaluelistiterator.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqvaluelistiterator.html#pointer">pointer</keyword>
+    <keyword ref="tqvaluelistiterator.html#reference">reference</keyword>
+    <keyword ref="tqvaluelistiterator.html#value_type">value_type</keyword>
+    <section ref="tqvaluelistiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqvaluelist-h.html" title="Header File"/>
 </section>
-<section ref="ntqvaluestack.html" title="QValueStack Class Reference">
-    <keyword ref="ntqvaluestack.html">QValueStack</keyword>
-    <keyword ref="ntqvaluestack.html#pop">pop</keyword>
-    <keyword ref="ntqvaluestack.html#push">push</keyword>
-    <keyword ref="ntqvaluestack.html#top">top</keyword>
-    <keyword ref="ntqvaluestack.html#~QValueStack">~QValueStack</keyword>
-    <section ref="qvaluestack-members.html" title="List of All Member Functions"/>
-    <section ref="qvaluestack-h.html" title="Header File"/>
+<section ref="tqvaluestack.html" title="TQValueStack Class Reference">
+    <keyword ref="tqvaluestack.html">TQValueStack</keyword>
+    <keyword ref="tqvaluestack.html#pop">pop</keyword>
+    <keyword ref="tqvaluestack.html#push">push</keyword>
+    <keyword ref="tqvaluestack.html#top">top</keyword>
+    <keyword ref="tqvaluestack.html#~TQValueStack">~TQValueStack</keyword>
+    <section ref="tqvaluestack-members.html" title="List of All Member Functions"/>
+    <section ref="tqvaluestack-h.html" title="Header File"/>
 </section>
-<section ref="ntqvaluevector.html" title="QValueVector Class Reference">
-    <keyword ref="ntqvaluevector.html">QValueVector</keyword>
-    <keyword ref="ntqvaluevector.html#ConstIterator">ConstIterator</keyword>
-    <keyword ref="ntqvaluevector.html#Iterator">Iterator</keyword>
-    <keyword ref="ntqvaluevector.html#ValueType">ValueType</keyword>
-    <keyword ref="ntqvaluevector.html#append">append</keyword>
-    <keyword ref="ntqvaluevector.html#at">at</keyword>
-    <keyword ref="ntqvaluevector.html#back">back</keyword>
-    <keyword ref="ntqvaluevector.html#begin">begin</keyword>
-    <keyword ref="ntqvaluevector.html#capacity">capacity</keyword>
-    <keyword ref="ntqvaluevector.html#clear">clear</keyword>
-    <keyword ref="ntqvaluevector.html#constBegin">constBegin</keyword>
-    <keyword ref="ntqvaluevector.html#constEnd">constEnd</keyword>
-    <keyword ref="ntqvaluevector.html#const_iterator">const_iterator</keyword>
-    <keyword ref="ntqvaluevector.html#const_pointer">const_pointer</keyword>
-    <keyword ref="ntqvaluevector.html#const_reference">const_reference</keyword>
-    <keyword ref="ntqvaluevector.html#count">count</keyword>
-    <keyword ref="ntqvaluevector.html#difference_type">difference_type</keyword>
-    <keyword ref="ntqvaluevector.html#empty">empty</keyword>
-    <keyword ref="ntqvaluevector.html#end">end</keyword>
-    <keyword ref="ntqvaluevector.html#erase">erase</keyword>
-    <keyword ref="ntqvaluevector.html#first">first</keyword>
-    <keyword ref="ntqvaluevector.html#front">front</keyword>
-    <keyword ref="ntqvaluevector.html#insert">insert</keyword>
-    <keyword ref="ntqvaluevector.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqvaluevector.html#iterator">iterator</keyword>
-    <keyword ref="ntqvaluevector.html#last">last</keyword>
-    <keyword ref="ntqvaluevector.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqvaluevector.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqvaluevector.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqvaluevector.html#pointer">pointer</keyword>
-    <keyword ref="ntqvaluevector.html#pop_back">pop_back</keyword>
-    <keyword ref="ntqvaluevector.html#push_back">push_back</keyword>
-    <keyword ref="ntqvaluevector.html#reference">reference</keyword>
-    <keyword ref="ntqvaluevector.html#reserve">reserve</keyword>
-    <keyword ref="ntqvaluevector.html#resize">resize</keyword>
-    <keyword ref="ntqvaluevector.html#size">size</keyword>
-    <keyword ref="ntqvaluevector.html#size_type">size_type</keyword>
-    <keyword ref="ntqvaluevector.html#value_type">value_type</keyword>
-    <keyword ref="ntqvaluevector.html#~QValueVector">~QValueVector</keyword>
-    <section ref="qvaluevector-members.html" title="List of All Member Functions"/>
-    <section ref="qvaluevector-h.html" title="Header File"/>
+<section ref="tqvaluevector.html" title="TQValueVector Class Reference">
+    <keyword ref="tqvaluevector.html">TQValueVector</keyword>
+    <keyword ref="tqvaluevector.html#ConstIterator">ConstIterator</keyword>
+    <keyword ref="tqvaluevector.html#Iterator">Iterator</keyword>
+    <keyword ref="tqvaluevector.html#ValueType">ValueType</keyword>
+    <keyword ref="tqvaluevector.html#append">append</keyword>
+    <keyword ref="tqvaluevector.html#at">at</keyword>
+    <keyword ref="tqvaluevector.html#back">back</keyword>
+    <keyword ref="tqvaluevector.html#begin">begin</keyword>
+    <keyword ref="tqvaluevector.html#capacity">capacity</keyword>
+    <keyword ref="tqvaluevector.html#clear">clear</keyword>
+    <keyword ref="tqvaluevector.html#constBegin">constBegin</keyword>
+    <keyword ref="tqvaluevector.html#constEnd">constEnd</keyword>
+    <keyword ref="tqvaluevector.html#const_iterator">const_iterator</keyword>
+    <keyword ref="tqvaluevector.html#const_pointer">const_pointer</keyword>
+    <keyword ref="tqvaluevector.html#const_reference">const_reference</keyword>
+    <keyword ref="tqvaluevector.html#count">count</keyword>
+    <keyword ref="tqvaluevector.html#difference_type">difference_type</keyword>
+    <keyword ref="tqvaluevector.html#empty">empty</keyword>
+    <keyword ref="tqvaluevector.html#end">end</keyword>
+    <keyword ref="tqvaluevector.html#erase">erase</keyword>
+    <keyword ref="tqvaluevector.html#first">first</keyword>
+    <keyword ref="tqvaluevector.html#front">front</keyword>
+    <keyword ref="tqvaluevector.html#insert">insert</keyword>
+    <keyword ref="tqvaluevector.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqvaluevector.html#iterator">iterator</keyword>
+    <keyword ref="tqvaluevector.html#last">last</keyword>
+    <keyword ref="tqvaluevector.html#operator-eq">operator=</keyword>
+    <keyword ref="tqvaluevector.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqvaluevector.html#operator[]">operator[]</keyword>
+    <keyword ref="tqvaluevector.html#pointer">pointer</keyword>
+    <keyword ref="tqvaluevector.html#pop_back">pop_back</keyword>
+    <keyword ref="tqvaluevector.html#push_back">push_back</keyword>
+    <keyword ref="tqvaluevector.html#reference">reference</keyword>
+    <keyword ref="tqvaluevector.html#reserve">reserve</keyword>
+    <keyword ref="tqvaluevector.html#resize">resize</keyword>
+    <keyword ref="tqvaluevector.html#size">size</keyword>
+    <keyword ref="tqvaluevector.html#size_type">size_type</keyword>
+    <keyword ref="tqvaluevector.html#value_type">value_type</keyword>
+    <keyword ref="tqvaluevector.html#~TQValueVector">~TQValueVector</keyword>
+    <section ref="tqvaluevector-members.html" title="List of All Member Functions"/>
+    <section ref="tqvaluevector-h.html" title="Header File"/>
 </section>
 <section ref="ntqvariant.html" title="QVariant Class Reference">
     <keyword ref="ntqvariant.html">QVariant</keyword>
@@ -9678,8 +9678,8 @@
 <section ref="toggleaction-example.html" title="A Tiny Example Featuring a Toggle Action">
     <keyword ref="toggleaction-example.html">A Tiny Example Featuring a Toggle Action</keyword>
 </section>
-<section ref="qtl-qvaluelist-example.html" title="A Tiny QTL Example">
-    <keyword ref="qtl-qvaluelist-example.html">A Tiny QTL Example</keyword>
+<section ref="qtl-tqvaluelist-example.html" title="A Tiny QTL Example">
+    <keyword ref="qtl-tqvaluelist-example.html">A Tiny QTL Example</keyword>
 </section>
 <section ref="tagreader-example.html" title="A tiny SAX2 parser">
     <keyword ref="tagreader-example.html">A tiny SAX2 parser</keyword>

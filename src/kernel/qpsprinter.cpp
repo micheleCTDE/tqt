@@ -69,7 +69,7 @@
 #include "ntqintdict.h"
 #include "ntqtextcodec.h"
 #include "ntqsettings.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqfontdatabase.h"
 #include "ntqregexp.h"
 #include "ntqbitmap.h"

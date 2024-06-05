@@ -526,8 +526,8 @@ symlinks as regular directories.
 iterate over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = files;
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }
@@ -864,14 +864,14 @@ the mode isn't ExistingFiles selectedFiles is an empty list.
 iterate over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = myFileDialog.selectedFiles();
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }
     </pre>
  
-<p> <p>See also <a href="#selectedFile-prop">selectedFile</a>, <a href="#selectedFilter-prop">selectedFilter</a>, and <a href="ntqvaluelist.html#empty">TQValueList::empty</a>().
+<p> <p>See also <a href="#selectedFile-prop">selectedFile</a>, <a href="#selectedFilter-prop">selectedFilter</a>, and <a href="tqvaluelist.html#empty">TQValueList::empty</a>().
 
 <p>Get this property's value with <a href="#selectedFiles">selectedFiles</a>().
 <h3 class=fn><a href="ntqstring.html">TQString</a> <a name="selectedFilter-prop"></a>selectedFilter</h3>

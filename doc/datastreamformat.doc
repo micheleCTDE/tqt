@@ -159,7 +159,7 @@ and to read back into the same TQt integer type when reading.
 	stream the image into a QBuffer (using QImageIO) and stream
 	that.
 	\endlist
-\row \i QMap
+\row \i TQMap
      \i \list
 	\i The number of items (TQ_UINT32)
 	\i For all items, the key and value
@@ -224,7 +224,7 @@ and to read back into the same TQt integer type when reading.
      \i \list
 	\i Milliseconds since midnight (TQ_UINT32)
 	\endlist
-\row \i QValueList
+\row \i TQValueList
      \i \list
 	\i The number of list elements (TQ_UINT32)
 	\i All the elements in sequential order

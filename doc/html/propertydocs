@@ -642,8 +642,8 @@ the form 'fieldname order', e.g. 'id ASC', 'surname DESC'.
 over a copy, e.g.
 &lt;pre&gt;
     &lt;a href="ntqstringlist.html"&gt;QStringList&lt;/a&gt; list = myDataBrowser.sort();
-    QStringList::Iterator it = list.&lt;a href="ntqvaluelist.html#begin"&gt;begin&lt;/a&gt;();
-    while( it != list.&lt;a href="ntqvaluelist.html#end"&gt;end&lt;/a&gt;() ) {
+    QStringList::Iterator it = list.&lt;a href="tqvaluelist.html#begin"&gt;begin&lt;/a&gt;();
+    while( it != list.&lt;a href="tqvaluelist.html#end"&gt;end&lt;/a&gt;() ) {
         myProcessing( *it );
         ++it;
     }
@@ -806,8 +806,8 @@ each item having the form 'fieldname order' (e.g., 'id ASC',
 iterate over a copy, e.g.
 &lt;pre&gt;
     &lt;a href="ntqstringlist.html"&gt;QStringList&lt;/a&gt; list = myDataTable.sort();
-    QStringList::Iterator it = list.&lt;a href="ntqvaluelist.html#begin"&gt;begin&lt;/a&gt;();
-    while( it != list.&lt;a href="ntqvaluelist.html#end"&gt;end&lt;/a&gt;() ) {
+    QStringList::Iterator it = list.&lt;a href="tqvaluelist.html#begin"&gt;begin&lt;/a&gt;();
+    while( it != list.&lt;a href="tqvaluelist.html#end"&gt;end&lt;/a&gt;() ) {
         myProcessing( *it );
         ++it;
     }
@@ -1282,14 +1282,14 @@ the mode isn't ExistingFiles selectedFiles is an empty list.
 iterate over a copy, e.g.
 &lt;pre&gt;
     &lt;a href="ntqstringlist.html"&gt;QStringList&lt;/a&gt; list = myFileDialog.selectedFiles();
-    QStringList::Iterator it = list.&lt;a href="ntqvaluelist.html#begin"&gt;begin&lt;/a&gt;();
-    while( it != list.&lt;a href="ntqvaluelist.html#end"&gt;end&lt;/a&gt;() ) {
+    QStringList::Iterator it = list.&lt;a href="tqvaluelist.html#begin"&gt;begin&lt;/a&gt;();
+    while( it != list.&lt;a href="tqvaluelist.html#end"&gt;end&lt;/a&gt;() ) {
         myProcessing( *it );
         ++it;
     }
     &lt;/pre&gt;
  
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqfiledialog.html#selectedFile-prop"&gt;selectedFile&lt;/a&gt;, &lt;a href="ntqfiledialog.html#selectedFilter-prop"&gt;selectedFilter&lt;/a&gt;, and &lt;a href="ntqvaluelist.html#empty"&gt;QValueList::empty&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqfiledialog.html#selectedFile-prop"&gt;selectedFile&lt;/a&gt;, &lt;a href="ntqfiledialog.html#selectedFilter-prop"&gt;selectedFilter&lt;/a&gt;, and &lt;a href="tqvaluelist.html#empty"&gt;TQValueList::empty&lt;/a&gt;().
 
 &lt;p&gt;Get this property's value with &lt;a href="ntqfiledialog.html#selectedFiles"&gt;selectedFiles&lt;/a&gt;().
 </doc>

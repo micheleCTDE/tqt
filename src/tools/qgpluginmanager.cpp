@@ -39,7 +39,7 @@
 #include "qgpluginmanager_p.h"
 #ifndef TQT_NO_COMPONENT
 #include "qcomlibrary_p.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqdir.h"
 
 /*

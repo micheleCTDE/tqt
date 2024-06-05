@@ -50,7 +50,7 @@
 #include <private/qcom_p.h>
 #include <ntqptrlist.h>
 #include <ntqstring.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqstringlist.h>
 #include <tqwidgetlist.h>
 #include <tqobjectlist.h>

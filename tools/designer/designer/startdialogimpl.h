@@ -39,7 +39,7 @@
 #include <ntqstring.h>
 #include <ntqstringlist.h>
 #include <ntqfiledialog.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 #include "newformimpl.h"
 #include "startdialog.h"

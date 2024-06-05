@@ -44,7 +44,7 @@
 
 #ifndef QT_H
 #include "tqobject.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #endif // QT_H
 
 #ifndef TQT_NO_TRANSLATION

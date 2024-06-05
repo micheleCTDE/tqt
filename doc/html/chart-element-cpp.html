@@ -118,7 +118,7 @@ TQTextStream &amp;operator&gt;&gt;( <a href="ntqtextstream.html">TQTextStream</a
     bool ok;
 
     <a href="ntqstringlist.html">TQStringList</a> fields = TQStringList::<a href="ntqstringlist.html#split">split</a>( FIELD_SEP, data );
-    if ( fields.<a href="ntqvaluelist.html#count">count</a>() &gt;= 4 ) {
+    if ( fields.<a href="tqvaluelist.html#count">count</a>() &gt;= 4 ) {
         double value = fields[0].toDouble( &amp;ok );
         if ( !ok )
             errors++;
@@ -137,8 +137,8 @@ TQTextStream &amp;operator&gt;&gt;( <a href="ntqtextstream.html">TQTextStream</a
         if ( !errors ) {
             element.set( value, valueColor, valuePattern, label, labelColor );
             int i = 0;
-            for ( TQStringList::iterator point = propoints.<a href="ntqvaluelist.html#begin">begin</a>();
-                i &lt; Element::MAX_PROPOINTS &amp;&amp; point != propoints.<a href="ntqvaluelist.html#end">end</a>();
+            for ( TQStringList::iterator point = propoints.<a href="tqvaluelist.html#begin">begin</a>();
+                i &lt; Element::MAX_PROPOINTS &amp;&amp; point != propoints.<a href="tqvaluelist.html#end">end</a>();
                 ++i, ++point ) {
                 errors = 0;
                 <a href="ntqstringlist.html">TQStringList</a> xy = TQStringList::<a href="ntqstringlist.html#split">split</a>( XY_SEP, *point );

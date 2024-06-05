@@ -43,7 +43,7 @@
 #include <ntqptrdict.h>
 #include <ntqpixmap.h>
 #include <tqwidgetlist.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 class TQPaintEvent;
 class TQMouseEvent;

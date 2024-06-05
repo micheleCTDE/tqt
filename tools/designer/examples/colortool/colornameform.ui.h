@@ -6,7 +6,7 @@
 ** of a constructor, and a destroy() function in place of a destructor.
 *****************************************************************************/
 #include <ntqcolor.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqstring.h>
 
 TQMap<TQString,TQColor> m_colors;

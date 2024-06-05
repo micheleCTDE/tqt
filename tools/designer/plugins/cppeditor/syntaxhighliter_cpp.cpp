@@ -36,7 +36,7 @@
 #include "paragdata.h"
 #include "ntqstring.h"
 #include "ntqstringlist.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqapplication.h"
 #include "ntqregexp.h"
 

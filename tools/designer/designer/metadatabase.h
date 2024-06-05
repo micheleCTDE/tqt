@@ -37,7 +37,7 @@
 #include <ntqvariant.h>
 #include <ntqstring.h>
 #include <ntqstringlist.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqptrlist.h>
 #include <ntqsizepolicy.h>
 #include <ntqsize.h>

@@ -4,7 +4,7 @@
 #include <ntqcolor.h>
 #include <ntqnamespace.h>
 #include <ntqstring.h>
-#include <ntqvaluevector.h>
+#include <tqvaluevector.h>
 
 class Element;
 

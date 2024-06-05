@@ -13,7 +13,7 @@
 #include <ntqmainwindow.h>
 #include <ntqtextbrowser.h>
 #include <ntqstringlist.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqdir.h>
 
 class TQComboBox;

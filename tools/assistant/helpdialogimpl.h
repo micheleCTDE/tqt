@@ -41,7 +41,7 @@
 
 #include <ntqlistbox.h>
 #include <ntqlistview.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqstringlist.h>
 #include <ntqvalidator.h>
 #include <ntqpopupmenu.h>

@@ -1,15 +1,15 @@
-/*!   \page qtl-qvaluelist-example.html
+/*!   \page qtl-tqvaluelist-example.html
 
   \ingroup examples
   \title A Tiny QTL Example
 
-This tiny example shows a \l{QValueListIterator}.
+This tiny example shows a \l{TQValueListIterator}.
 
 <hr>
 
   Implementation:
 
-  \include qtl/qvaluelistiterator.cpp
+  \include qtl/tqvaluelistiterator.cpp
 
 
 */

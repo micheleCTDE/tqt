@@ -34,7 +34,7 @@
 #ifndef PROPARSER_H
 #define PROPARSER_H
 
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqstring.h>
 
 TQMap<TQString, TQString> proFileTagMap( const TQString& text );

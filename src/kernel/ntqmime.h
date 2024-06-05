@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqwindowdefs.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #endif // QT_H
 
 #ifndef TQT_NO_MIME

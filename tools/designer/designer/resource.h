@@ -37,7 +37,7 @@
 #include <ntqstring.h>
 #include <ntqtextstream.h>
 #include <ntqvariant.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqimage.h>
 #include "actiondnd.h"
 

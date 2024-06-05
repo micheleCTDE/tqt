@@ -39,7 +39,7 @@
 #include <ntqstring.h>
 #include <ntqstringlist.h>
 #include <ntqptrlist.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <private/qpluginmanager_p.h>
 #include "../interfaces/projectsettingsiface.h"
 #include "sourcefile.h"

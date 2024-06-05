@@ -49,7 +49,7 @@
 #include "ntqpngio.h"
 #include "ntqmngio.h"
 #include "ntqjpegio.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include <private/qpluginmanager_p.h>
 #include "qimageformatinterface_p.h"
 #include "ntqwmatrix.h"

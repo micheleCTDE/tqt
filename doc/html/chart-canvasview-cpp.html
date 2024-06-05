@@ -57,7 +57,7 @@ void CanvasView::<a href="ntqscrollview.html#viewportResizeEvent">viewportResize
 void CanvasView::<a href="ntqscrollview.html#contentsMousePressEvent">contentsMousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
 {
     <a href="tqcanvasitemlist.html">TQCanvasItemList</a> list = <a href="tqcanvasview.html#canvas">canvas</a>()-&gt;collisions( e-&gt;<a href="qmouseevent.html#pos">pos</a>() );
-    for ( TQCanvasItemList::iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>(); it != list.<a href="ntqvaluelist.html#end">end</a>(); ++it )
+    for ( TQCanvasItemList::iterator it = list.<a href="tqvaluelist.html#begin">begin</a>(); it != list.<a href="tqvaluelist.html#end">end</a>(); ++it )
         if ( (*it)-&gt;rtti() == CanvasText::CANVAS_TEXT ) {
             m_movingItem = *it;
             m_pos = e-&gt;<a href="qmouseevent.html#pos">pos</a>();

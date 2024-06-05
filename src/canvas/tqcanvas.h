@@ -47,7 +47,7 @@
 #include "ntqptrlist.h"
 #include "ntqbrush.h"
 #include "ntqpen.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #include "ntqpointarray.h"
 #endif // QT_H
 

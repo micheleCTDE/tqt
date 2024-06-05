@@ -39,8 +39,8 @@
 #include <ntqptrlist.h>
 #include <ntqimage.h>
 #include <ntqpixmap.h>
-#include <ntqvaluelist.h>
-#include <ntqmap.h>
+#include <tqvaluelist.h>
+#include <tqmap.h>
 #include <ntqaction.h>
 #endif // QT_H
 

@@ -48,7 +48,7 @@ Inherits TQObject.
 .BI "QVariant \fBcall\fR ( const TQString & function, const QVariant & var1 = QVariant ( ), const QVariant & var2 = QVariant ( ), const QVariant & var3 = QVariant ( ), const QVariant & var4 = QVariant ( ), const QVariant & var5 = QVariant ( ), const QVariant & var6 = QVariant ( ), const QVariant & var7 = QVariant ( ), const QVariant & var8 = QVariant ( ) )"
 .br
 .ti -1c
-.BI "QVariant \fBcall\fR ( const TQString & function, QValueList<QVariant> & arguments )"
+.BI "QVariant \fBcall\fR ( const TQString & function, TQValueList<QVariant> & arguments )"
 .br
 .in -1c
 .SS "Signals"
@@ -111,7 +111,7 @@ use
 .PP
 .nf
 .br
-    QValueList args;
+    TQValueList args;
 .br
     args << 5;
 .br
@@ -130,7 +130,7 @@ However, this is slower.
 Functions provided by script engines that don't support introspection are not available and must be called directly using QAxScript::call() on the respective script object.
 .PP
 Note that calling this function can be significantely slower than using call() on the respective QAxScript directly.
-.SH "QVariant QAxScriptManager::call ( const TQString & function, QValueList<QVariant> & arguments )"
+.SH "QVariant QAxScriptManager::call ( const TQString & function, TQValueList<QVariant> & arguments )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 Calls \fIfunction\fR passing \fIarguments\fR as parameters, and returns the result. Returns when the script's execution has finished.

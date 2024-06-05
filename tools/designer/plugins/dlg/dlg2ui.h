@@ -36,7 +36,7 @@
 #define DLG2UI_H
 
 #include <tqdom.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqstring.h>
 #include <ntqvariant.h>
 

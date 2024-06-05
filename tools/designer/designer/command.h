@@ -39,12 +39,12 @@
 
 #include <ntqstring.h>
 #include <ntqrect.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqvariant.h>
 #include <tqobject.h>
 #include <ntqlistview.h>
 #include <ntqptrlist.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqiconset.h>
 
 class TQWizard;

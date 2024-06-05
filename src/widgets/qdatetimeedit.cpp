@@ -48,7 +48,7 @@
 #include "ntqapplication.h"
 #include "ntqpixmap.h"
 #include "ntqapplication.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #include "ntqstring.h"
 #include "ntqstyle.h"
 

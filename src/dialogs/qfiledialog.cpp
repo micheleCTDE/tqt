@@ -74,7 +74,7 @@
 #include "ntqlineedit.h"
 #include "ntqlistbox.h"
 #include "ntqlistview.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqmessagebox.h"
 #include "ntqmime.h"
 #include "ntqnetworkprotocol.h"

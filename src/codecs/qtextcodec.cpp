@@ -48,7 +48,7 @@
 #include "ntqtextcodec.h"
 #ifndef TQT_NO_TEXTCODEC
 
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #include "ntqtextcodecfactory.h"
 #include "ntqutfcodec.h"
 #include "ntqnamespace.h"

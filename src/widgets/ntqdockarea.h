@@ -46,7 +46,7 @@
 #include "ntqptrlist.h"
 #include "ntqdockwindow.h"
 #include "ntqlayout.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #include "ntqguardedptr.h"
 #include "ntqtextstream.h"
 #endif // QT_H

@@ -35,7 +35,7 @@
 #define VIEWMANAGER_H
 
 #include <tqwidget.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 
 class TQChildEvent;
 class MarkerWidget;

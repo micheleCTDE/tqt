@@ -37,10 +37,10 @@
 
 #include <ntqcstring.h>
 #include <ntqdict.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqstring.h>
 #include <ntqstringlist.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 
 #include <string.h>
 

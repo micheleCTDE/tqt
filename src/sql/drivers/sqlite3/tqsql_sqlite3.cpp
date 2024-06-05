@@ -15,7 +15,7 @@
 #include "tqsql_sqlite3.h"
 
 #include <ntqdatetime.h>
-#include <ntqvaluevector.h>
+#include <tqvaluevector.h>
 #include <ntqregexp.h>
 #include <ntqfile.h>
 #include <sqlite3.h>

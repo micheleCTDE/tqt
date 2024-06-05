@@ -54,7 +54,7 @@
 #include <ntqglobal.h>
 #include <ntqvariant.h>
 #include <ntqptrvector.h>
-#include <ntqvaluevector.h>
+#include <tqvaluevector.h>
 #include <tqsqlresult.h>
 
 #if !defined( TQT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )

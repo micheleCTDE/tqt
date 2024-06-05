@@ -51,7 +51,7 @@
 #include <ntqapplication.h>
 #include <tqwidgetlist.h>
 #include <ntqlayout.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqtooltip.h>
 #include <ntqeventloop.h>
 #include <ntqdatetime.h>

@@ -71,8 +71,8 @@
 #include "ntqdragobject.h"
 #include "ntqbuffer.h"
 #include "ntqtextcodec.h"
-#include "ntqvaluelist.h"
-#include "ntqmap.h"
+#include "tqvaluelist.h"
+#include "tqmap.h"
 #include "qt_x11_p.h"
 #include "qapplication_p.h"
 

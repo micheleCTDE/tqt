@@ -48,7 +48,7 @@
 #include "ntqtextstream.h"
 #include "ntqfile.h"
 #include "ntqapplication.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqfileinfo.h"
 #include "ntqstylesheet.h"
 #include "ntqmime.h"

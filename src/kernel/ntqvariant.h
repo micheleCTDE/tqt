@@ -42,10 +42,10 @@
 #define TQVARIANT_H
 
 #ifndef QT_H
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqstring.h"
 #include "ntqstringlist.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #endif // QT_H
 
 #ifndef TQT_NO_VARIANT

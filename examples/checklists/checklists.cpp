@@ -12,7 +12,7 @@
 #include <ntqlistview.h>
 #include <ntqvbox.h>
 #include <ntqlabel.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqstring.h>
 #include <ntqpushbutton.h>
 #include <ntqlayout.h>

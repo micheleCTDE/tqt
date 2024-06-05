@@ -36,7 +36,7 @@
 #include "widgetdatabase.h"
 #include "domtool.h"
 #include <ntqstringlist.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
 #include <ntqdir.h>

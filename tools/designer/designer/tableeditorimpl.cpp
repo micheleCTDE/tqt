@@ -44,7 +44,7 @@
 #include <ntqpushbutton.h>
 #include "pixmapchooser.h"
 #include "command.h"
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqtabwidget.h>
 #include <tqdatatable.h>
 #include "project.h"

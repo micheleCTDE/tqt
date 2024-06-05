@@ -9,7 +9,7 @@
 
 #include <ntqmainwindow.h>
 #include <ntqdict.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 #include "view.h"
 

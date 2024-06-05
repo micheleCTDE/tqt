@@ -20,12 +20,12 @@
 #include <ntqdict.h>
 #include <ntqintdict.h>
 #include <ntqlibrary.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqmemarray.h>
 #include <ntqptrlist.h>
 #include <ntqptrvector.h>
 #include <ntqstring.h>
-#include <ntqvaluelist.h>
-#include <ntqvaluevector.h>
+#include <tqvaluelist.h>
+#include <tqvaluevector.h>
 #include <ntqdockarea.h>
 #include <ntqdockwindow.h>

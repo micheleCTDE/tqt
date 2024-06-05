@@ -45,7 +45,7 @@
 #include "ntqlocalfs.h"
 #include "ntqurloperator.h"
 #include "ntqtimer.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqptrqueue.h"
 
 //#define TQNETWORKPROTOCOL_DEBUG

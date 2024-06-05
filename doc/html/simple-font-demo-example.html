@@ -176,12 +176,12 @@ void <a name="f594"></a>Viewer::showFontInfo( <a href="ntqfont.html">TQFont</a> 
 
 <a name="x2847"></a>    <a href="ntqstringlist.html">TQStringList</a> substitutions = TQFont::<a href="ntqfont.html#substitutes">substitutes</a>( font.<a href="ntqfont.html#family">family</a>() );
 
-<a name="x2856"></a>    if ( ! substitutions.<a href="ntqvaluelist.html#isEmpty">isEmpty</a>() ){
+<a name="x2856"></a>    if ( ! substitutions.<a href="tqvaluelist.html#isEmpty">isEmpty</a>() ){
         messageText += "The following substitutions exist for " + \
                        font.<a href="ntqfont.html#family">family</a>() + ":&lt;UL&gt;";
 
-        TQStringList::Iterator i = substitutions.<a href="ntqvaluelist.html#begin">begin</a>();
-        while ( i != substitutions.<a href="ntqvaluelist.html#end">end</a>() ){
+        TQStringList::Iterator i = substitutions.<a href="tqvaluelist.html#begin">begin</a>();
+        while ( i != substitutions.<a href="tqvaluelist.html#end">end</a>() ){
             messageText += "&lt;LI&gt;\"" + (* i) + "\"";
             i++;
         }
@@ -197,7 +197,7 @@ void <a name="f594"></a>Viewer::showFontInfo( <a href="ntqfont.html">TQFont</a> 
 void <a name="f595"></a>Viewer::setFontSubstitutions()
 {
     <a href="ntqstringlist.html">TQStringList</a> substitutes;
-<a name="x2853"></a>    substitutes.<a href="ntqvaluelist.html#append">append</a>( "Times" );
+<a name="x2853"></a>    substitutes.<a href="tqvaluelist.html#append">append</a>( "Times" );
     substitutes +=  "Mincho",
     substitutes &lt;&lt; "Arabic Newspaper" &lt;&lt; "crox";
 

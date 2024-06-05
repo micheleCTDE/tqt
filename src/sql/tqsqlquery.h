@@ -45,7 +45,7 @@
 #include "tqobject.h"
 #include "ntqstring.h"
 #include "ntqvariant.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #include "tqsqlerror.h"
 #include "tqsqlfield.h"
 #include "tqsql.h"

@@ -33,7 +33,7 @@ SOURCES		= ../tools/qbuffer.cpp	    \
 		  ../tools/qstringlist.cpp  \
 		  ../tools/qtextstream.cpp  \
 		  ../tools/qbitarray.cpp    \
-		  ../tools/qmap.cpp         \
+		  ../tools/tqmap.cpp         \
 		  ../tools/qgcache.cpp      \
 		  ../codecs/qtextcodec.cpp \
 		  ../codecs/qutfcodec.cpp

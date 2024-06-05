@@ -192,8 +192,8 @@ should not call this function without first asking the user.
 iterate over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = mySession.discardCommand();
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }
@@ -245,8 +245,8 @@ application's second phase.
 iterate over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = mySession.restartCommand();
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }

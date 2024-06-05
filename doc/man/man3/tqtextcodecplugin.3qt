@@ -28,7 +28,7 @@ All the functions in this class are reentrant when TQt is built with thread supp
 .BI "virtual QTextCodec * \fBcreateForName\fR ( const TQString & name ) = 0"
 .br
 .ti -1c
-.BI "virtual QValueList<int> \fBmibEnums\fR () const = 0"
+.BI "virtual TQValueList<int> \fBmibEnums\fR () const = 0"
 .br
 .ti -1c
 .BI "virtual QTextCodec * \fBcreateForMib\fR ( int mib ) = 0"
@@ -61,7 +61,7 @@ See also mibEnums().
 Creates a QTextCodec object for the codec called \fIname\fR.
 .PP
 See also names().
-.SH "QValueList<int> QTextCodecPlugin::mibEnums () const\fC [pure virtual]\fR"
+.SH "TQValueList<int> QTextCodecPlugin::mibEnums () const\fC [pure virtual]\fR"
 Returns the list of mib enums supported by this plugin.
 .PP
 See also createForMib().

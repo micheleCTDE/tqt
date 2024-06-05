@@ -109,8 +109,8 @@ qlistviewitem.h ntqlistview.h
 qchecklistitem.h ntqlistview.h
 qlistviewitemiterator.h ntqlistview.h
 qmacstyle.h qmacstyle_mac.h
-qmapiterator.h ntqmap.h
-qmapconstiterator.h ntqmap.h
+tqmapiterator.h tqmap.h
+tqmapconstiterator.h tqmap.h
 qcustommenuitem.h ntqmenudata.h
 qmetaproperty.h ntqmetaobject.h
 qmimesource.h ntqmime.h
@@ -152,8 +152,8 @@ qtranslatormessage.h ntqtranslator.h
 qintvalidator.h ntqvalidator.h
 qdoublevalidator.h ntqvalidator.h
 qregexpvalidator.h ntqvalidator.h
-qvaluelistiterator.h ntqvaluelist.h
-qvaluelistconstiterator.h ntqvaluelist.h
+tqvaluelistiterator.h tqvaluelist.h
+tqvaluelistconstiterator.h tqvaluelist.h
 tqxmlnamespacesupport.h tqxml.h
 tqxmlattributes.h tqxml.h
 tqxmlinputsource.h tqxml.h

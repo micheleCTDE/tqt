@@ -51,7 +51,7 @@
 #include <ntqtimer.h>
 #include <ntqtoolbutton.h>
 #include <ntqtabwidget.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 
 SettingsDialog::SettingsDialog( TQWidget *parent, const char* name )

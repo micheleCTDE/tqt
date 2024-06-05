@@ -117,7 +117,7 @@ Header files that you might need to add #include directives for include:
 \i \c <ntqregexp.h>
 \i \c <ntqstrlist.h>
 \i \c <ntqstyle.h>
-\i \c <ntqvaluelist.h>
+\i \c <tqvaluelist.h>
 \endlist
 
 \section1 Namespace
@@ -641,7 +641,7 @@ modal dialog instead.
 
 \section1 QSortedList
 
-The QSortedList class is now obsolete. Consider using a QDict, a QMap
+The QSortedList class is now obsolete. Consider using a QDict, a TQMap
 or a plain QPtrList instead.
 
 \section1 QTableView

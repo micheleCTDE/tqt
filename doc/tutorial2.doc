@@ -146,13 +146,13 @@ the TQt enum names. An alternative approach would have been to have
 made \c Element a \link ntqt.html Qt\endlink subclass. We include \c
 ntqstring.h to make use of Qt's Unicode strings. As a convenience we
 will \c typedef a vector container for \c{Element}s, which is why we
-pull in the \c ntqvaluevector.h header.
+pull in the \c tqvaluevector.h header.
 
-\skipto QValueVector
+\skipto TQValueVector
 \printline
 
 Qt provides a number of containers, some value based like
-QValueVector, and others pointer based. (See \link collection.html
+TQValueVector, and others pointer based. (See \link collection.html
 Collection Classes\endlink.) Here we've just typedefed one container
 type; we will keep each data set of elements in one \c ElementVector.
 

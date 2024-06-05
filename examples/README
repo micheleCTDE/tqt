@@ -52,7 +52,7 @@ checklists
     Shows two list views with check box and radio button items. (These
     kinds of lists are often used with setup programs.)
     Shows the use of QListView, QListViewItem, QCheckListItem,
-    QListViewItemIterator, and QValueList.
+    QListViewItemIterator, and TQValueList.
 
 cursor
     This example shows how to set the mouse cursor for a widget. Shows

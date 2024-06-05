@@ -594,8 +594,8 @@ input.
 over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = myImage.inputFormatList();
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }
@@ -747,8 +747,8 @@ output.
 over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = myImage.outputFormatList();
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }
@@ -1009,8 +1009,8 @@ Returns the keywords for which some texts are recorded.
 over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = myImage.textKeys();
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }
@@ -1026,8 +1026,8 @@ recorded.
 over a copy, e.g.
 <pre>
     <a href="ntqstringlist.html">TQStringList</a> list = myImage.textLanguages();
-    TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }
@@ -1035,16 +1035,16 @@ over a copy, e.g.
  
 <p> <p>See also <a href="#textList">textList</a>(), <a href="#text">text</a>(), <a href="#setText">setText</a>(), and <a href="#textKeys">textKeys</a>().
 
-<h3 class=fn><a href="ntqvaluelist.html">TQValueList</a>&lt;TQImageTextKeyLang&gt; <a name="textList"></a>TQImage::textList () const
+<h3 class=fn><a href="tqvaluelist.html">TQValueList</a>&lt;TQImageTextKeyLang&gt; <a name="textList"></a>TQImage::textList () const
 </h3>
 Returns a list of TQImageTextKeyLang objects that enumerate all the
 texts key/language pairs set by <a href="#setText">setText</a>() for this image.
 <p> Note that if you want to iterate over the list, you should iterate
 over a copy, e.g.
 <pre>
-    <a href="ntqvaluelist.html">TQValueList</a>&lt;TQImageTextKeyLang&gt; list = myImage.textList();
-    TQValueList&lt;TQImageTextKeyLang&gt;::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    <a href="tqvaluelist.html">TQValueList</a>&lt;TQImageTextKeyLang&gt; list = myImage.textList();
+    TQValueList&lt;TQImageTextKeyLang&gt;::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         myProcessing( *it );
         ++it;
     }

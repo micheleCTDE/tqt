@@ -34,7 +34,7 @@
 
 #include "syntaxhighlighter_html.h"
 #include "ntqstring.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 #include "ntqapplication.h"
 
 

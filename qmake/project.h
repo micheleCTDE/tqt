@@ -41,7 +41,7 @@
 
 #include <ntqstringlist.h>
 #include <ntqstring.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 class TQMakeProperty;
 

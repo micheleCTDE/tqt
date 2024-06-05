@@ -21,7 +21,7 @@
 #      undef _GLIBCPP_FULLY_COMPLIANT_HEADERS  // Makes qlocale.cpp compile
 #    endif
 #  endif
-#include <ntqmap.h>		    // I must be first!
+#include <tqmap.h>		    // I must be first!
 #include <private/qucomextra_p.h>  // All moc genereated code has this include
 #include <ntqapplication.h>
 #include <ntqbitmap.h>

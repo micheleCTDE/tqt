@@ -36,7 +36,7 @@
 
 #include <ntqfont.h>
 #include <ntqcolor.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 struct ConfigStyle
 {

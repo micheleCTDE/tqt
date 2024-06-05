@@ -79,7 +79,7 @@
 #include "ntqbuffer.h"
 #include "ntqsocketnotifier.h"
 #include "ntqsessionmanager.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #include "ntqdict.h"
 #include "ntqguardedptr.h"
 #include "ntqclipboard.h"

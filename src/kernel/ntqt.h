@@ -33,7 +33,7 @@
 #include "ntqgdict.h"
 #include "ntqfont.h"
 #include "ntqdatastream.h"
-#include "ntqpair.h"
+#include "tqpair.h"
 #include "ntqpoint.h"
 #include <stdio.h>
 #include "ntqtextstream.h"
@@ -46,8 +46,8 @@
 #include "ntqregion.h"
 #include "tqsql.h"
 #include "ntqstrlist.h"
-#include "ntqvaluelist.h"
-#include "ntqmap.h"
+#include "tqvaluelist.h"
+#include "tqmap.h"
 #include "ntqdatetime.h"
 #include "ntqmime.h"
 #include "ntqasciidict.h"
@@ -251,8 +251,8 @@
 #include <ntquuid.h>
 #include <ntqvalidator.h>
 #include <ntqasyncimageio.h>
-#include <ntqvaluestack.h>
-#include <ntqvaluevector.h>
+#include <tqvaluestack.h>
+#include <tqvaluevector.h>
 #include <tqdatatable.h>
 #include <ntqvbox.h>
 #include <ntqvbuttongroup.h>

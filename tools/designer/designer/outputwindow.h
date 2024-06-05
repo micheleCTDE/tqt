@@ -36,7 +36,7 @@
 
 #include <ntqtabwidget.h>
 #include <ntqstringlist.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqlistview.h>
 
 struct DesignerOutputDock;

@@ -43,7 +43,7 @@
 #ifndef TQT_NO_SQL
 
 #include "ntqregexp.h"
-#include "ntqvaluevector.h"
+#include "tqvaluevector.h"
 #include "ntqshared.h"
 #include "ntqnamespace.h"
 

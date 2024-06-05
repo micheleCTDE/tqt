@@ -39,7 +39,7 @@
 #include <ntqstring.h>
 #include <ntqstringlist.h>
 #include <ntqpixmap.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 class Profile;
 

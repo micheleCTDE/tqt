@@ -43,8 +43,8 @@
 #include "ntqbuffer.h"
 #include "ntqregexp.h"
 #include "ntqptrstack.h"
-#include "ntqmap.h"
-#include "ntqvaluestack.h"
+#include "tqmap.h"
+#include "tqvaluestack.h"
 
 // needed for TQT_TRANSLATE_NOOP:
 #include "tqobject.h"

@@ -46,7 +46,7 @@
 #include "ntqregion.h"
 #include "ntqnamespace.h"
 #include "ntqmime.h"
-#include "ntqpair.h"
+#include "tqpair.h"
 #endif // QT_H
 
 class TQ_EXPORT TQEvent: public TQt		// event base class

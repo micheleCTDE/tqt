@@ -36,7 +36,7 @@
 
 #include <ntqstring.h>
 #include <ntqpixmap.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include "designerappiface.h"
 
 class TQMimeSourceFactory;

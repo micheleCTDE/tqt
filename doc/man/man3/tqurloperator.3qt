@@ -73,7 +73,7 @@ Inherits TQObject and QUrl.
 .SS "Signals"
 .in +1c
 .ti -1c
-.BI "void \fBnewChildren\fR ( const QValueList<QUrlInfo> & i, QNetworkOperation * op )"
+.BI "void \fBnewChildren\fR ( const TQValueList<QUrlInfo> & i, QNetworkOperation * op )"
 .br
 .ti -1c
 .BI "void \fBfinished\fR ( QNetworkOperation * op )"
@@ -281,7 +281,7 @@ The path of this QUrlOperator must to point to a directory (not a file) because 
 Returns the name filter of the URL.
 .PP
 See also QUrlOperator::setNameFilter() and QDir::nameFilter().
-.SH "void QUrlOperator::newChildren ( const QValueList<QUrlInfo> & i, QNetworkOperation * op )\fC [signal]\fR"
+.SH "void QUrlOperator::newChildren ( const TQValueList<QUrlInfo> & i, QNetworkOperation * op )\fC [signal]\fR"
 This signal is emitted after listChildren() was called and new children (i.e. files) have been read from a list of files. \fIi\fR holds the information about the new files. \fIop\fR is a pointer to the operation object which contains all the information about the operation, including the state.
 .PP
 See also QNetworkOperation and QNetworkProtocol.

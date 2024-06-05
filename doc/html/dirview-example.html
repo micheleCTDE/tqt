@@ -659,8 +659,8 @@ void <a name="f482"></a>DirectoryView::setDir( const <a href="ntqstring.html">TQ
 
 <a name="x1703"></a>    <a href="ntqstringlist.html">TQStringList</a> lst( TQStringList::<a href="ntqstringlist.html#split">split</a>( "/", s ) );
     <a href="qlistviewitem.html">TQListViewItem</a> *item = <a href="qlistviewitem.html#firstChild">firstChild</a>();
-<a name="x1698"></a>    TQStringList::Iterator it2 = lst.<a href="ntqvaluelist.html#begin">begin</a>();
-<a name="x1700"></a>    for ( ; it2 != lst.<a href="ntqvaluelist.html#end">end</a>(); ++it2 ) {
+<a name="x1698"></a>    TQStringList::Iterator it2 = lst.<a href="tqvaluelist.html#begin">begin</a>();
+<a name="x1700"></a>    for ( ; it2 != lst.<a href="tqvaluelist.html#end">end</a>(); ++it2 ) {
         while ( item ) {
             if ( item-&gt;<a href="qlistviewitem.html#text">text</a>( 0 ) == *it2 ) {
                 item-&gt;<a href="qlistviewitem.html#setOpen">setOpen</a>( TRUE );

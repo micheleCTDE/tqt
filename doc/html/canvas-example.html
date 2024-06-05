@@ -303,7 +303,7 @@ void NodeItem::<a href="tqcanvasitem.html#moveBy">moveBy</a>(double dx, double d
 {
     <a href="ntqpoint.html">TQPoint</a> p = inverseWorldMatrix().map(e-&gt;pos());
     <a href="tqcanvasitemlist.html">TQCanvasItemList</a> l=<a href="tqcanvasitem.html#canvas">canvas</a>()-&gt;collisions(p);
-<a name="x2953"></a><a name="x2952"></a>    for (TQCanvasItemList::Iterator it=l.<a href="ntqvaluelist.html#begin">begin</a>(); it!=l.<a href="ntqvaluelist.html#end">end</a>(); ++it) {
+<a name="x2953"></a><a name="x2952"></a>    for (TQCanvasItemList::Iterator it=l.<a href="tqvaluelist.html#begin">begin</a>(); it!=l.<a href="tqvaluelist.html#end">end</a>(); ++it) {
         if ( (*it)-&gt;rtti() == imageRTTI ) {
             ImageItem *item= (ImageItem*)(*it);
             if ( !item-&gt;hit( p ) )
@@ -319,8 +319,8 @@ void NodeItem::<a href="tqcanvasitem.html#moveBy">moveBy</a>(double dx, double d
 void <a name="f622"></a>FigureEditor::clear()
 {
     <a href="tqcanvasitemlist.html">TQCanvasItemList</a> list = <a href="tqcanvasitem.html#canvas">canvas</a>()-&gt;allItems();
-    TQCanvasItemList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    for (; it != list.<a href="ntqvaluelist.html#end">end</a>(); ++it) {
+    TQCanvasItemList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    for (; it != list.<a href="tqvaluelist.html#end">end</a>(); ++it) {
         if ( *it )
             delete *it;
     }
@@ -397,7 +397,7 @@ void <a name="f617"></a>BouncyLogo::initSpeed()
 
         for (int bounce=0; bounce&lt;4; bounce++) {
             <a href="tqcanvasitemlist.html">TQCanvasItemList</a> l=collisions(FALSE);
-            for (TQCanvasItemList::Iterator it=l.<a href="ntqvaluelist.html#begin">begin</a>(); it!=l.<a href="ntqvaluelist.html#end">end</a>(); ++it) {
+            for (TQCanvasItemList::Iterator it=l.<a href="tqvaluelist.html#begin">begin</a>(); it!=l.<a href="tqvaluelist.html#end">end</a>(); ++it) {
                 <a href="tqcanvasitem.html">TQCanvasItem</a> *hit = *it;
 <a name="x2917"></a><a name="x2914"></a>                if ( hit-&gt;<a href="tqcanvasitem.html#rtti">rtti</a>()==logo_rtti &amp;&amp; hit-&gt;<a href="tqcanvasitem.html#collidesWith">collidesWith</a>(this) ) {
                     switch ( bounce ) {

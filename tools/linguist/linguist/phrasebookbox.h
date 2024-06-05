@@ -37,7 +37,7 @@
 #include "phrase.h"
 
 #include <ntqdialog.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 
 class TQLineEdit;
 class TQPushButton;

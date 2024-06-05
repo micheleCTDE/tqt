@@ -11,7 +11,7 @@
 #include <ntqpushbutton.h>
 #include <ntqlayout.h>
 #include <ntqfileinfo.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqdatetime.h>
 #include <ntqapplication.h>
 #include <ntqcheckbox.h>

@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqframe.h"
-#include "ntqvaluelist.h"
+#include "tqvaluelist.h"
 #endif // QT_H
 
 #ifndef TQT_NO_SPLITTER

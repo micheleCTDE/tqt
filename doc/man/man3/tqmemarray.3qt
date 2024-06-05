@@ -163,7 +163,7 @@ QMemArray uses explicit sharing with a reference count. If more than one array s
 .PP
 The benefit of sharing is that a program does not need to duplicate data when it is not required, which results in lower memory use and less copying of data.
 .PP
-An alternative to QMemArray is QValueVector. The QValueVector class also provides an array of objects, but can deal with objects that have constructors (specifically a copy constructor and a default constructor). QValueVector provides an STL-compatible syntax and is implicitly shared.
+An alternative to QMemArray is TQValueVector. The TQValueVector class also provides an array of objects, but can deal with objects that have constructors (specifically a copy constructor and a default constructor). TQValueVector provides an STL-compatible syntax and is implicitly shared.
 .PP
 Example:
 .PP
@@ -329,11 +329,11 @@ This can be used to both read and set an element.
 .PP
 See also operator[]().
 .SH "Iterator QMemArray::begin ()"
-Returns an iterator pointing at the beginning of this array. This iterator can be used in the same way as the iterators of QValueList and QMap, for example.
+Returns an iterator pointing at the beginning of this array. This iterator can be used in the same way as the iterators of TQValueList and TQMap, for example.
 .SH "ConstIterator QMemArray::begin () const"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
-Returns a const iterator pointing at the beginning of this array. This iterator can be used in the same way as the iterators of QValueList and QMap, for example.
+Returns a const iterator pointing at the beginning of this array. This iterator can be used in the same way as the iterators of TQValueList and TQMap, for example.
 .SH "int QMemArray::bsearch ( const type & v ) const"
 In a sorted array (as sorted by sort()), finds the first occurrence of \fIv\fR by using a binary search. For a sorted array this is generally much faster than find(), which does a linear search.
 .PP
@@ -382,11 +382,11 @@ Deep copy. Dereferences the current array and obtains a copy of the array data \
 .PP
 See also copy().
 .SH "Iterator QMemArray::end ()"
-Returns an iterator pointing behind the last element of this array. This iterator can be used in the same way as the iterators of QValueList and QMap, for example.
+Returns an iterator pointing behind the last element of this array. This iterator can be used in the same way as the iterators of TQValueList and TQMap, for example.
 .SH "ConstIterator QMemArray::end () const"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
-Returns a const iterator pointing behind the last element of this array. This iterator can be used in the same way as the iterators of QValueList and QMap, for example.
+Returns a const iterator pointing behind the last element of this array. This iterator can be used in the same way as the iterators of TQValueList and TQMap, for example.
 .SH "bool QMemArray::fill ( const type & v, int size = -1 )"
 Fills the array with the value \fIv\fR. If \fIsize\fR is specified as different from -1, then the array will be resized before being filled.
 .PP

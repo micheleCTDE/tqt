@@ -45,7 +45,7 @@
 #include "tqwidget.h"
 #include "ntqcleanuphandler.h"
 #include "ntqmetaobject.h"
-#include "ntqmap.h"
+#include "tqmap.h"
 
 class TQSqlPropertyMapPrivate
 {

@@ -258,7 +258,7 @@ otherwise returns FALSE.
 <p> The data is not copied. The caller must be able to guarantee that <em>data</em>
 will not be deleted or modified.
 
-<h3 class=fn><a href="ntqvaluelist.html">TQValueList</a>&lt;TQTranslatorMessage&gt; <a name="messages"></a>TQTranslator::messages () const
+<h3 class=fn><a href="tqvaluelist.html">TQValueList</a>&lt;TQTranslatorMessage&gt; <a name="messages"></a>TQTranslator::messages () const
 </h3>
 Returns a list of the messages in the translator. This function is
 rather slow. Because it is seldom called, it's optimized for
@@ -266,9 +266,9 @@ simplicity and small size, rather than speed.
 <p> If you want to iterate over the list, you should iterate over a
 copy, e.g.
 <pre>
-    <a href="ntqvaluelist.html">TQValueList</a>&lt;TQTranslatorMessage&gt; list = myTranslator.messages();
-    TQValueList&lt;TQTranslatorMessage&gt;::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>();
-    while ( it != list.<a href="ntqvaluelist.html#end">end</a>() ) {
+    <a href="tqvaluelist.html">TQValueList</a>&lt;TQTranslatorMessage&gt; list = myTranslator.messages();
+    TQValueList&lt;TQTranslatorMessage&gt;::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>();
+    while ( it != list.<a href="tqvaluelist.html#end">end</a>() ) {
         process_message( *it );
         ++it;
     }

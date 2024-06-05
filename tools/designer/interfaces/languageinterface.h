@@ -48,9 +48,9 @@
 //
 
 #include <private/qcom_p.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqstringlist.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqstrlist.h>
 
 // {f208499a-6f69-4883-9219-6e936e55a330}

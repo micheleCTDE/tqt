@@ -193,7 +193,7 @@ Inherits Qt.
 .BI "virtual void \fBpaintFocus\fR ( QPainter * p, const QColorGroup & cg )"
 .br
 .ti -1c
-.BI "virtual void \fBdropped\fR ( QDropEvent * e, const QValueList<QIconDragItem> & lst )"
+.BI "virtual void \fBdropped\fR ( QDropEvent * e, const TQValueList<QIconDragItem> & lst )"
 .br
 .ti -1c
 .BI "virtual void \fBdragEntered\fR ()"
@@ -333,7 +333,7 @@ Example: fileiconview/qfileiconview.cpp.
 Returns TRUE if the user is allowed to drop something onto the item; otherwise returns FALSE.
 .PP
 See also setDropEnabled().
-.SH "void QIconViewItem::dropped ( QDropEvent * e, const QValueList<QIconDragItem> & lst )\fC [virtual protected]\fR"
+.SH "void QIconViewItem::dropped ( QDropEvent * e, const TQValueList<QIconDragItem> & lst )\fC [virtual protected]\fR"
 This function is called when something is dropped on the item. \fIe\fR provides all the information about the drop. If the drag object of the drop was a QIconDrag, \fIlst\fR contains the list of the dropped items. You can get the data by calling QIconDragItem::data() on each item. If the \fIlst\fR is empty, i.e. the drag was not a QIconDrag, you must decode the data in \fIe\fR and work with that.
 .PP
 The default implementation does nothing; subclasses may reimplement this function.

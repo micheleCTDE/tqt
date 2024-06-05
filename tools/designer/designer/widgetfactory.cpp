@@ -86,7 +86,7 @@
 #include <ntqmetaobject.h>
 #include <tqwidgetstack.h>
 #include <ntqwizard.h>
-#include <ntqvaluelist.h>
+#include <tqvaluelist.h>
 #include <ntqtimer.h>
 #include <ntqscrollbar.h>
 #include <ntqmainwindow.h>

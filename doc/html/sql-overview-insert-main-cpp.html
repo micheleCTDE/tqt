@@ -57,8 +57,8 @@ int main( int argc, char *argv[] )
         <a href="ntqstringlist.html">TQStringList</a> names = TQStringList() &lt;&lt;
             "Screwdriver" &lt;&lt; "Hammer" &lt;&lt; "Wrench" &lt;&lt; "Saw";
         int id = 20;
-        for ( TQStringList::Iterator name = names.<a href="ntqvaluelist.html#begin">begin</a>();
-              name != names.<a href="ntqvaluelist.html#end">end</a>(); ++name ) {
+        for ( TQStringList::Iterator name = names.<a href="tqvaluelist.html#begin">begin</a>();
+              name != names.<a href="tqvaluelist.html#end">end</a>(); ++name ) {
             <a href="tqsqlrecord.html">TQSqlRecord</a> *buffer = cur.<a href="tqsqlcursor.html#primeInsert">primeInsert</a>();
             buffer-&gt;<a href="tqsqlrecord.html#setValue">setValue</a>( "id", id );
             buffer-&gt;<a href="tqsqlrecord.html#setValue">setValue</a>( "name", *name );

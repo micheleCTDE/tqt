@@ -52,7 +52,7 @@
 
     \important autoDelete setAutoDelete
 
-    QMap is an STL-compatible alternative to this class.
+    TQMap is an STL-compatible alternative to this class.
 
     QDict is implemented as a template class. Define a template
     instance QDict\<X\> to create a dictionary that operates on
@@ -65,7 +65,7 @@
     If you want to use non-Unicode, plain 8-bit \c char* keys, use the
     QAsciiDict template. A QDict has the same performance as a
     QAsciiDict. If you want to have a dictionary that maps QStrings to
-    QStrings use QMap.
+    QStrings use TQMap.
 
     The size() of the dictionary is very important. In order to get
     good performance, you should use a suitably large prime number.

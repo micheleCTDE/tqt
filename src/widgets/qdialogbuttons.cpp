@@ -42,14 +42,14 @@
 #include <ntqapplication.h>
 #include <ntqpushbutton.h>
 #include <ntqguardedptr.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqvariant.h>
 #ifndef TQT_NO_DIALOG
 #include <ntqdialog.h>
 #endif // TQT_NO_DIALOG
 #include <ntqlayout.h>
 #include <ntqstyle.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 
 struct TQDialogButtonsPrivate
 {

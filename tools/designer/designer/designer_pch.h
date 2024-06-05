@@ -20,7 +20,7 @@
 #include <ntqlineedit.h>
 #include <ntqlistbox.h>
 #include <ntqlistview.h>
-#include <ntqmap.h>
+#include <tqmap.h>
 #include <ntqmessagebox.h>
 #include <ntqmetaobject.h>
 #include <tqobjectlist.h>
