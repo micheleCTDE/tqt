@@ -46,7 +46,7 @@
 #include "ntqcstring.h"
 #include "ntqfont.h"
 #include "ntqpixmap.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqbrush.h"
 #include "ntqpoint.h"
 #include "ntqrect.h"

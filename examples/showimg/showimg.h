@@ -11,7 +11,7 @@
 #define SHOWIMG_H
 
 #include <tqwidget.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 
 
 class TQLabel;

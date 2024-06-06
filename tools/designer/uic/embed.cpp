@@ -33,7 +33,7 @@
 
 #include "uic.h"
 #include <ntqfile.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqstringlist.h>
 #include <ntqdatetime.h>
 #include <ntqfileinfo.h>
@@ -143,7 +143,7 @@ void Uic::embed( TQTextStream& out, const char* project, const TQStringList& ima
     out << "****************************************************************************/\n";
     out << "\n";
 
-    out << "#include <ntqimage.h>\n";
+    out << "#include <tqimage.h>\n";
     out << "#include <ntqdict.h>\n";
     out << "#include <ntqmime.h>\n";
     out << "#include <ntqdragobject.h>\n";

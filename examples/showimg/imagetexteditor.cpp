@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "imagetexteditor.h"
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqlayout.h>
 #include <ntqgrid.h>
 #include <ntqvbox.h>

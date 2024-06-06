@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_IMAGEIO_MNG
 
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqasyncimageio.h"
 #include "ntqiodevice.h"
 #include "ntqmngio.h"
@@ -310,7 +310,7 @@ TQMNGFormat::TQMNGFormat()
 TQMNGFormat::~TQMNGFormat()
 {
     // We're setting the consumer to 0 since it may have been
-    // deleted by read_async_image in qimage.cpp
+    // deleted by read_async_image in tqimage.cpp
     consumer = 0;
     if (handle) mng_cleanup(&handle);
 }

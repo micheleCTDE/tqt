@@ -53,7 +53,7 @@
 #include "ntqevent.h"
 #include "ntqpalette.h"
 #include "ntqmime.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqpen.h"
 #include "ntqbrush.h"
 #include "ntqtimer.h"

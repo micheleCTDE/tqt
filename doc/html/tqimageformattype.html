@@ -34,7 +34,7 @@ body { background: #ffffff; color: black; }
 <p>The TQImageFormatType class is a factory that makes TQImageFormat objects.
 <a href="#details">More...</a>
 <p><tt>#include &lt;<a href="qasyncimageio-h.html">ntqasyncimageio.h</a>&gt;</tt>
-<p><a href="qimageformattype-members.html">List of all member functions.</a>
+<p><a href="tqimageformattype-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn>virtual <a href="#~TQImageFormatType"><b>~TQImageFormatType</b></a> ()</li>
@@ -48,11 +48,11 @@ body { background: #ffffff; color: black; }
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQImageFormatType class is a factory that makes <a href="qimageformat.html">TQImageFormat</a> objects.
+The TQImageFormatType class is a factory that makes <a href="tqimageformat.html">TQImageFormat</a> objects.
 <p> 
 
 
-<p> Whereas the <a href="qimageio.html">TQImageIO</a> class allows for <em>complete</em> loading of
+<p> Whereas the <a href="tqimageio.html">TQImageIO</a> class allows for <em>complete</em> loading of
 images, TQImageFormatType allows for <em>incremental</em> loading of
 images.
 <p> New image file formats are installed by creating objects of
@@ -72,14 +72,14 @@ formats.
 <h3 class=fn><a name="TQImageFormatType"></a>TQImageFormatType::TQImageFormatType ()<tt> [protected]</tt>
 </h3>
 Constructs a factory. It automatically registers itself with
-<a href="qimagedecoder.html">TQImageDecoder</a>.
+<a href="tqimagedecoder.html">TQImageDecoder</a>.
 
 <h3 class=fn><a name="~TQImageFormatType"></a>TQImageFormatType::~TQImageFormatType ()<tt> [virtual]</tt>
 </h3>
 Destroys a factory. It automatically unregisters itself from
-<a href="qimagedecoder.html">TQImageDecoder</a>.
+<a href="tqimagedecoder.html">TQImageDecoder</a>.
 
-<h3 class=fn><a href="qimageformat.html">TQImageFormat</a>&nbsp;* <a name="decoderFor"></a>TQImageFormatType::decoderFor ( const&nbsp;uchar&nbsp;*&nbsp;buffer, int&nbsp;length )<tt> [pure virtual]</tt>
+<h3 class=fn><a href="tqimageformat.html">TQImageFormat</a>&nbsp;* <a name="decoderFor"></a>TQImageFormatType::decoderFor ( const&nbsp;uchar&nbsp;*&nbsp;buffer, int&nbsp;length )<tt> [pure virtual]</tt>
 </h3>
 
 <p> Returns a decoder for decoding an image that starts with the bytes

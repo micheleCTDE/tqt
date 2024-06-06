@@ -3567,170 +3567,170 @@
     <section ref="qiconviewitem-members.html" title="List of All Member Functions"/>
     <section ref="qiconview-h.html" title="Header File"/>
 </section>
-<section ref="ntqimage.html" title="TQImage Class Reference">
-    <keyword ref="ntqimage.html">TQImage</keyword>
-    <keyword ref="ntqimage.html#Endian">Endian</keyword>
-    <keyword ref="ntqimage.html#ScaleMode">ScaleMode</keyword>
-    <keyword ref="ntqimage.html#allGray">allGray</keyword>
-    <keyword ref="ntqimage.html#bitOrder">bitOrder</keyword>
-    <keyword ref="ntqimage.html#bits">bits</keyword>
-    <keyword ref="ntqimage.html#bytesPerLine">bytesPerLine</keyword>
-    <keyword ref="ntqimage.html#color">color</keyword>
-    <keyword ref="ntqimage.html#colorTable">colorTable</keyword>
-    <keyword ref="ntqimage.html#convertBitOrder">convertBitOrder</keyword>
-    <keyword ref="ntqimage.html#convertDepth">convertDepth</keyword>
-    <keyword ref="ntqimage.html#convertDepthWithPalette">convertDepthWithPalette</keyword>
-    <keyword ref="ntqimage.html#copy">copy</keyword>
-    <keyword ref="ntqimage.html#create">create</keyword>
-    <keyword ref="ntqimage.html#createAlphaMask">createAlphaMask</keyword>
-    <keyword ref="ntqimage.html#createHeuristicMask">createHeuristicMask</keyword>
-    <keyword ref="ntqimage.html#depth">depth</keyword>
-    <keyword ref="ntqimage.html#detach">detach</keyword>
-    <keyword ref="ntqimage.html#dotsPerMeterX">dotsPerMeterX</keyword>
-    <keyword ref="ntqimage.html#dotsPerMeterY">dotsPerMeterY</keyword>
-    <keyword ref="ntqimage.html#fill">fill</keyword>
-    <keyword ref="ntqimage.html#fromMimeSource">fromMimeSource</keyword>
-    <keyword ref="ntqimage.html#hasAlphaBuffer">hasAlphaBuffer</keyword>
-    <keyword ref="ntqimage.html#height">height</keyword>
-    <keyword ref="ntqimage.html#imageFormat">imageFormat</keyword>
-    <keyword ref="ntqimage.html#inputFormatList">inputFormatList</keyword>
-    <keyword ref="ntqimage.html#inputFormats">inputFormats</keyword>
-    <keyword ref="ntqimage.html#invertPixels">invertPixels</keyword>
-    <keyword ref="ntqimage.html#isGrayscale">isGrayscale</keyword>
-    <keyword ref="ntqimage.html#isNull">isNull</keyword>
-    <keyword ref="ntqimage.html#jumpTable">jumpTable</keyword>
-    <keyword ref="ntqimage.html#load">load</keyword>
-    <keyword ref="ntqimage.html#loadFromData">loadFromData</keyword>
-    <keyword ref="ntqimage.html#mirror">mirror</keyword>
-    <keyword ref="ntqimage.html#numBytes">numBytes</keyword>
-    <keyword ref="ntqimage.html#numColors">numColors</keyword>
-    <keyword ref="ntqimage.html#offset">offset</keyword>
-    <keyword ref="ntqimage.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqimage.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqimage.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqimage.html#outputFormatList">outputFormatList</keyword>
-    <keyword ref="ntqimage.html#outputFormats">outputFormats</keyword>
-    <keyword ref="ntqimage.html#pixel">pixel</keyword>
-    <keyword ref="ntqimage.html#pixelIndex">pixelIndex</keyword>
-    <keyword ref="ntqimage.html#rect">rect</keyword>
-    <keyword ref="ntqimage.html#reset">reset</keyword>
-    <keyword ref="ntqimage.html#save">save</keyword>
-    <keyword ref="ntqimage.html#scale">scale</keyword>
-    <keyword ref="ntqimage.html#scaleHeight">scaleHeight</keyword>
-    <keyword ref="ntqimage.html#scaleWidth">scaleWidth</keyword>
-    <keyword ref="ntqimage.html#scanLine">scanLine</keyword>
-    <keyword ref="ntqimage.html#setAlphaBuffer">setAlphaBuffer</keyword>
-    <keyword ref="ntqimage.html#setColor">setColor</keyword>
-    <keyword ref="ntqimage.html#setDotsPerMeterX">setDotsPerMeterX</keyword>
-    <keyword ref="ntqimage.html#setDotsPerMeterY">setDotsPerMeterY</keyword>
-    <keyword ref="ntqimage.html#setNumColors">setNumColors</keyword>
-    <keyword ref="ntqimage.html#setOffset">setOffset</keyword>
-    <keyword ref="ntqimage.html#setPixel">setPixel</keyword>
-    <keyword ref="ntqimage.html#setText">setText</keyword>
-    <keyword ref="ntqimage.html#size">size</keyword>
-    <keyword ref="ntqimage.html#smoothScale">smoothScale</keyword>
-    <keyword ref="ntqimage.html#swapRGB">swapRGB</keyword>
-    <keyword ref="ntqimage.html#systemBitOrder">systemBitOrder</keyword>
-    <keyword ref="ntqimage.html#systemByteOrder">systemByteOrder</keyword>
-    <keyword ref="ntqimage.html#text">text</keyword>
-    <keyword ref="ntqimage.html#textKeys">textKeys</keyword>
-    <keyword ref="ntqimage.html#textLanguages">textLanguages</keyword>
-    <keyword ref="ntqimage.html#textList">textList</keyword>
-    <keyword ref="ntqimage.html#valid">valid</keyword>
-    <keyword ref="ntqimage.html#width">width</keyword>
-    <keyword ref="ntqimage.html#xForm">xForm</keyword>
-    <keyword ref="ntqimage.html#~TQImage">~TQImage</keyword>
-    <keyword ref="ntqimage.html#bitBlt">bitBlt</keyword>
-    <keyword ref="ntqimage.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqimage.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qimage-members.html" title="List of All Member Functions"/>
-    <section ref="qimage-h.html" title="Header File"/>
+<section ref="tqimage.html" title="TQImage Class Reference">
+    <keyword ref="tqimage.html">TQImage</keyword>
+    <keyword ref="tqimage.html#Endian">Endian</keyword>
+    <keyword ref="tqimage.html#ScaleMode">ScaleMode</keyword>
+    <keyword ref="tqimage.html#allGray">allGray</keyword>
+    <keyword ref="tqimage.html#bitOrder">bitOrder</keyword>
+    <keyword ref="tqimage.html#bits">bits</keyword>
+    <keyword ref="tqimage.html#bytesPerLine">bytesPerLine</keyword>
+    <keyword ref="tqimage.html#color">color</keyword>
+    <keyword ref="tqimage.html#colorTable">colorTable</keyword>
+    <keyword ref="tqimage.html#convertBitOrder">convertBitOrder</keyword>
+    <keyword ref="tqimage.html#convertDepth">convertDepth</keyword>
+    <keyword ref="tqimage.html#convertDepthWithPalette">convertDepthWithPalette</keyword>
+    <keyword ref="tqimage.html#copy">copy</keyword>
+    <keyword ref="tqimage.html#create">create</keyword>
+    <keyword ref="tqimage.html#createAlphaMask">createAlphaMask</keyword>
+    <keyword ref="tqimage.html#createHeuristicMask">createHeuristicMask</keyword>
+    <keyword ref="tqimage.html#depth">depth</keyword>
+    <keyword ref="tqimage.html#detach">detach</keyword>
+    <keyword ref="tqimage.html#dotsPerMeterX">dotsPerMeterX</keyword>
+    <keyword ref="tqimage.html#dotsPerMeterY">dotsPerMeterY</keyword>
+    <keyword ref="tqimage.html#fill">fill</keyword>
+    <keyword ref="tqimage.html#fromMimeSource">fromMimeSource</keyword>
+    <keyword ref="tqimage.html#hasAlphaBuffer">hasAlphaBuffer</keyword>
+    <keyword ref="tqimage.html#height">height</keyword>
+    <keyword ref="tqimage.html#imageFormat">imageFormat</keyword>
+    <keyword ref="tqimage.html#inputFormatList">inputFormatList</keyword>
+    <keyword ref="tqimage.html#inputFormats">inputFormats</keyword>
+    <keyword ref="tqimage.html#invertPixels">invertPixels</keyword>
+    <keyword ref="tqimage.html#isGrayscale">isGrayscale</keyword>
+    <keyword ref="tqimage.html#isNull">isNull</keyword>
+    <keyword ref="tqimage.html#jumpTable">jumpTable</keyword>
+    <keyword ref="tqimage.html#load">load</keyword>
+    <keyword ref="tqimage.html#loadFromData">loadFromData</keyword>
+    <keyword ref="tqimage.html#mirror">mirror</keyword>
+    <keyword ref="tqimage.html#numBytes">numBytes</keyword>
+    <keyword ref="tqimage.html#numColors">numColors</keyword>
+    <keyword ref="tqimage.html#offset">offset</keyword>
+    <keyword ref="tqimage.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqimage.html#operator-eq">operator=</keyword>
+    <keyword ref="tqimage.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqimage.html#outputFormatList">outputFormatList</keyword>
+    <keyword ref="tqimage.html#outputFormats">outputFormats</keyword>
+    <keyword ref="tqimage.html#pixel">pixel</keyword>
+    <keyword ref="tqimage.html#pixelIndex">pixelIndex</keyword>
+    <keyword ref="tqimage.html#rect">rect</keyword>
+    <keyword ref="tqimage.html#reset">reset</keyword>
+    <keyword ref="tqimage.html#save">save</keyword>
+    <keyword ref="tqimage.html#scale">scale</keyword>
+    <keyword ref="tqimage.html#scaleHeight">scaleHeight</keyword>
+    <keyword ref="tqimage.html#scaleWidth">scaleWidth</keyword>
+    <keyword ref="tqimage.html#scanLine">scanLine</keyword>
+    <keyword ref="tqimage.html#setAlphaBuffer">setAlphaBuffer</keyword>
+    <keyword ref="tqimage.html#setColor">setColor</keyword>
+    <keyword ref="tqimage.html#setDotsPerMeterX">setDotsPerMeterX</keyword>
+    <keyword ref="tqimage.html#setDotsPerMeterY">setDotsPerMeterY</keyword>
+    <keyword ref="tqimage.html#setNumColors">setNumColors</keyword>
+    <keyword ref="tqimage.html#setOffset">setOffset</keyword>
+    <keyword ref="tqimage.html#setPixel">setPixel</keyword>
+    <keyword ref="tqimage.html#setText">setText</keyword>
+    <keyword ref="tqimage.html#size">size</keyword>
+    <keyword ref="tqimage.html#smoothScale">smoothScale</keyword>
+    <keyword ref="tqimage.html#swapRGB">swapRGB</keyword>
+    <keyword ref="tqimage.html#systemBitOrder">systemBitOrder</keyword>
+    <keyword ref="tqimage.html#systemByteOrder">systemByteOrder</keyword>
+    <keyword ref="tqimage.html#text">text</keyword>
+    <keyword ref="tqimage.html#textKeys">textKeys</keyword>
+    <keyword ref="tqimage.html#textLanguages">textLanguages</keyword>
+    <keyword ref="tqimage.html#textList">textList</keyword>
+    <keyword ref="tqimage.html#valid">valid</keyword>
+    <keyword ref="tqimage.html#width">width</keyword>
+    <keyword ref="tqimage.html#xForm">xForm</keyword>
+    <keyword ref="tqimage.html#~TQImage">~TQImage</keyword>
+    <keyword ref="tqimage.html#bitBlt">bitBlt</keyword>
+    <keyword ref="tqimage.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqimage.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqimage-members.html" title="List of All Member Functions"/>
+    <section ref="tqimage-h.html" title="Header File"/>
 </section>
-<section ref="qimageconsumer.html" title="QImageConsumer Class Reference">
-    <keyword ref="qimageconsumer.html">QImageConsumer</keyword>
-    <keyword ref="qimageconsumer.html#changed">changed</keyword>
-    <keyword ref="qimageconsumer.html#end">end</keyword>
-    <keyword ref="qimageconsumer.html#frameDone">frameDone</keyword>
-    <keyword ref="qimageconsumer.html#setFramePeriod">setFramePeriod</keyword>
-    <keyword ref="qimageconsumer.html#setLooping">setLooping</keyword>
-    <keyword ref="qimageconsumer.html#setSize">setSize</keyword>
-    <section ref="qimageconsumer-members.html" title="List of All Member Functions"/>
+<section ref="tqimageconsumer.html" title="TQImageConsumer Class Reference">
+    <keyword ref="tqimageconsumer.html">TQImageConsumer</keyword>
+    <keyword ref="tqimageconsumer.html#changed">changed</keyword>
+    <keyword ref="tqimageconsumer.html#end">end</keyword>
+    <keyword ref="tqimageconsumer.html#frameDone">frameDone</keyword>
+    <keyword ref="tqimageconsumer.html#setFramePeriod">setFramePeriod</keyword>
+    <keyword ref="tqimageconsumer.html#setLooping">setLooping</keyword>
+    <keyword ref="tqimageconsumer.html#setSize">setSize</keyword>
+    <section ref="tqimageconsumer-members.html" title="List of All Member Functions"/>
     <section ref="qasyncimageio-h.html" title="Header File"/>
 </section>
-<section ref="qimagedecoder.html" title="QImageDecoder Class Reference">
-    <keyword ref="qimagedecoder.html">QImageDecoder</keyword>
-    <keyword ref="qimagedecoder.html#decode">decode</keyword>
-    <keyword ref="qimagedecoder.html#format">format</keyword>
-    <keyword ref="qimagedecoder.html#formatName">formatName</keyword>
-    <keyword ref="qimagedecoder.html#image">image</keyword>
-    <keyword ref="qimagedecoder.html#inputFormats">inputFormats</keyword>
-    <keyword ref="qimagedecoder.html#registerDecoderFactory">registerDecoderFactory</keyword>
-    <keyword ref="qimagedecoder.html#unregisterDecoderFactory">unregisterDecoderFactory</keyword>
-    <keyword ref="qimagedecoder.html#~QImageDecoder">~QImageDecoder</keyword>
-    <section ref="qimagedecoder-members.html" title="List of All Member Functions"/>
+<section ref="tqimagedecoder.html" title="TQImageDecoder Class Reference">
+    <keyword ref="tqimagedecoder.html">TQImageDecoder</keyword>
+    <keyword ref="tqimagedecoder.html#decode">decode</keyword>
+    <keyword ref="tqimagedecoder.html#format">format</keyword>
+    <keyword ref="tqimagedecoder.html#formatName">formatName</keyword>
+    <keyword ref="tqimagedecoder.html#image">image</keyword>
+    <keyword ref="tqimagedecoder.html#inputFormats">inputFormats</keyword>
+    <keyword ref="tqimagedecoder.html#registerDecoderFactory">registerDecoderFactory</keyword>
+    <keyword ref="tqimagedecoder.html#unregisterDecoderFactory">unregisterDecoderFactory</keyword>
+    <keyword ref="tqimagedecoder.html#~TQImageDecoder">~TQImageDecoder</keyword>
+    <section ref="tqimagedecoder-members.html" title="List of All Member Functions"/>
     <section ref="qasyncimageio-h.html" title="Header File"/>
 </section>
-<section ref="qimagedrag.html" title="QImageDrag Class Reference">
-    <keyword ref="qimagedrag.html">QImageDrag</keyword>
-    <keyword ref="qimagedrag.html#canDecode">canDecode</keyword>
-    <keyword ref="qimagedrag.html#decode">decode</keyword>
-    <keyword ref="qimagedrag.html#setImage">setImage</keyword>
-    <keyword ref="qimagedrag.html#~QImageDrag">~QImageDrag</keyword>
-    <section ref="qimagedrag-members.html" title="List of All Member Functions"/>
+<section ref="tqimagedrag.html" title="TQImageDrag Class Reference">
+    <keyword ref="tqimagedrag.html">TQImageDrag</keyword>
+    <keyword ref="tqimagedrag.html#canDecode">canDecode</keyword>
+    <keyword ref="tqimagedrag.html#decode">decode</keyword>
+    <keyword ref="tqimagedrag.html#setImage">setImage</keyword>
+    <keyword ref="tqimagedrag.html#~TQImageDrag">~TQImageDrag</keyword>
+    <section ref="tqimagedrag-members.html" title="List of All Member Functions"/>
     <section ref="qdragobject-h.html" title="Header File"/>
 </section>
-<section ref="qimageformat.html" title="QImageFormat Class Reference">
-    <keyword ref="qimageformat.html">QImageFormat</keyword>
-    <keyword ref="qimageformat.html#decode">decode</keyword>
-    <section ref="qimageformat-members.html" title="List of All Member Functions"/>
+<section ref="tqimageformat.html" title="TQImageFormat Class Reference">
+    <keyword ref="tqimageformat.html">TQImageFormat</keyword>
+    <keyword ref="tqimageformat.html#decode">decode</keyword>
+    <section ref="tqimageformat-members.html" title="List of All Member Functions"/>
     <section ref="qasyncimageio-h.html" title="Header File"/>
 </section>
-<section ref="ntqimageformatplugin.html" title="QImageFormatPlugin Class Reference">
-    <keyword ref="ntqimageformatplugin.html">QImageFormatPlugin</keyword>
-    <keyword ref="ntqimageformatplugin.html#installIOHandler">installIOHandler</keyword>
-    <keyword ref="ntqimageformatplugin.html#keys">keys</keyword>
-    <keyword ref="ntqimageformatplugin.html#~QImageFormatPlugin">~QImageFormatPlugin</keyword>
-    <section ref="qimageformatplugin-members.html" title="List of All Member Functions"/>
-    <section ref="qimageformatplugin-h.html" title="Header File"/>
+<section ref="tqimageformatplugin.html" title="TQImageFormatPlugin Class Reference">
+    <keyword ref="tqimageformatplugin.html">TQImageFormatPlugin</keyword>
+    <keyword ref="tqimageformatplugin.html#installIOHandler">installIOHandler</keyword>
+    <keyword ref="tqimageformatplugin.html#keys">keys</keyword>
+    <keyword ref="tqimageformatplugin.html#~TQImageFormatPlugin">~TQImageFormatPlugin</keyword>
+    <section ref="tqimageformatplugin-members.html" title="List of All Member Functions"/>
+    <section ref="tqimageformatplugin-h.html" title="Header File"/>
 </section>
-<section ref="qimageformattype.html" title="QImageFormatType Class Reference">
-    <keyword ref="qimageformattype.html">QImageFormatType</keyword>
-    <keyword ref="qimageformattype.html#decoderFor">decoderFor</keyword>
-    <keyword ref="qimageformattype.html#formatName">formatName</keyword>
-    <keyword ref="qimageformattype.html#~QImageFormatType">~QImageFormatType</keyword>
-    <section ref="qimageformattype-members.html" title="List of All Member Functions"/>
+<section ref="tqimageformattype.html" title="TQImageFormatType Class Reference">
+    <keyword ref="tqimageformattype.html">TQImageFormatType</keyword>
+    <keyword ref="tqimageformattype.html#decoderFor">decoderFor</keyword>
+    <keyword ref="tqimageformattype.html#formatName">formatName</keyword>
+    <keyword ref="tqimageformattype.html#~TQImageFormatType">~TQImageFormatType</keyword>
+    <section ref="tqimageformattype-members.html" title="List of All Member Functions"/>
     <section ref="qasyncimageio-h.html" title="Header File"/>
 </section>
-<section ref="qimageio.html" title="QImageIO Class Reference">
-    <keyword ref="qimageio.html">QImageIO</keyword>
-    <keyword ref="qimageio.html#defineIOHandler">defineIOHandler</keyword>
-    <keyword ref="qimageio.html#description">description</keyword>
-    <keyword ref="qimageio.html#fileName">fileName</keyword>
-    <keyword ref="qimageio.html#format">format</keyword>
-    <keyword ref="qimageio.html#gamma">gamma</keyword>
-    <keyword ref="qimageio.html#image">image</keyword>
-    <keyword ref="qimageio.html#imageFormat">imageFormat</keyword>
-    <keyword ref="qimageio.html#init">init</keyword>
-    <keyword ref="qimageio.html#inputFormats">inputFormats</keyword>
-    <keyword ref="qimageio.html#ioDevice">ioDevice</keyword>
-    <keyword ref="qimageio.html#outputFormats">outputFormats</keyword>
-    <keyword ref="qimageio.html#parameters">parameters</keyword>
-    <keyword ref="qimageio.html#quality">quality</keyword>
-    <keyword ref="qimageio.html#read">read</keyword>
-    <keyword ref="qimageio.html#setDescription">setDescription</keyword>
-    <keyword ref="qimageio.html#setFileName">setFileName</keyword>
-    <keyword ref="qimageio.html#setFormat">setFormat</keyword>
-    <keyword ref="qimageio.html#setGamma">setGamma</keyword>
-    <keyword ref="qimageio.html#setIODevice">setIODevice</keyword>
-    <keyword ref="qimageio.html#setImage">setImage</keyword>
-    <keyword ref="qimageio.html#setParameters">setParameters</keyword>
-    <keyword ref="qimageio.html#setQuality">setQuality</keyword>
-    <keyword ref="qimageio.html#setStatus">setStatus</keyword>
-    <keyword ref="qimageio.html#status">status</keyword>
-    <keyword ref="qimageio.html#write">write</keyword>
-    <keyword ref="qimageio.html#~QImageIO">~QImageIO</keyword>
-    <section ref="qimageio-members.html" title="List of All Member Functions"/>
-    <section ref="qimage-h.html" title="Header File"/>
+<section ref="tqimageio.html" title="TQImageIO Class Reference">
+    <keyword ref="tqimageio.html">TQImageIO</keyword>
+    <keyword ref="tqimageio.html#defineIOHandler">defineIOHandler</keyword>
+    <keyword ref="tqimageio.html#description">description</keyword>
+    <keyword ref="tqimageio.html#fileName">fileName</keyword>
+    <keyword ref="tqimageio.html#format">format</keyword>
+    <keyword ref="tqimageio.html#gamma">gamma</keyword>
+    <keyword ref="tqimageio.html#image">image</keyword>
+    <keyword ref="tqimageio.html#imageFormat">imageFormat</keyword>
+    <keyword ref="tqimageio.html#init">init</keyword>
+    <keyword ref="tqimageio.html#inputFormats">inputFormats</keyword>
+    <keyword ref="tqimageio.html#ioDevice">ioDevice</keyword>
+    <keyword ref="tqimageio.html#outputFormats">outputFormats</keyword>
+    <keyword ref="tqimageio.html#parameters">parameters</keyword>
+    <keyword ref="tqimageio.html#quality">quality</keyword>
+    <keyword ref="tqimageio.html#read">read</keyword>
+    <keyword ref="tqimageio.html#setDescription">setDescription</keyword>
+    <keyword ref="tqimageio.html#setFileName">setFileName</keyword>
+    <keyword ref="tqimageio.html#setFormat">setFormat</keyword>
+    <keyword ref="tqimageio.html#setGamma">setGamma</keyword>
+    <keyword ref="tqimageio.html#setIODevice">setIODevice</keyword>
+    <keyword ref="tqimageio.html#setImage">setImage</keyword>
+    <keyword ref="tqimageio.html#setParameters">setParameters</keyword>
+    <keyword ref="tqimageio.html#setQuality">setQuality</keyword>
+    <keyword ref="tqimageio.html#setStatus">setStatus</keyword>
+    <keyword ref="tqimageio.html#status">status</keyword>
+    <keyword ref="tqimageio.html#write">write</keyword>
+    <keyword ref="tqimageio.html#~TQImageIO">~TQImageIO</keyword>
+    <section ref="tqimageio-members.html" title="List of All Member Functions"/>
+    <section ref="tqimage-h.html" title="Header File"/>
 </section>
 <section ref="qimevent.html" title="QIMEvent Class Reference">
     <keyword ref="qimevent.html">QIMEvent</keyword>

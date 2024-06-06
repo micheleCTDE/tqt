@@ -45,7 +45,7 @@
 #include "ntqapplication.h"
 #include "ntqbitmap.h"
 #include "ntqcleanuphandler.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqpainter.h"
 
 enum { NumSizes = 2, NumModes = 3, NumStates = 2 };

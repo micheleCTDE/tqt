@@ -19,7 +19,7 @@
 #include "ntqpalette.h" // for now
 #include "tqwidget.h"
 #include "ntqlabel.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqpushbutton.h"
 #include "tqwidget.h"
 #include "ntqrangecontrol.h"

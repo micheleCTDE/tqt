@@ -39,7 +39,7 @@
 #include <ntqpalette.h>
 #include <ntqlabel.h>
 #include <ntqpainter.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqpixmap.h>
 #include <ntqapplication.h>
 #include <ntqdragobject.h>

@@ -3,10 +3,10 @@ qaccessibleobject.h ntqaccessible.h
 qactiongroup.h ntqaction.h
 qasciicacheiterator.h ntqasciicache.h
 qasciidictiterator.h ntqasciidict.h
-qimageconsumer.h ntqasyncimageio.h
-qimageformat.h ntqasyncimageio.h
-qimageformattype.h ntqasyncimageio.h
-qimagedecoder.h ntqasyncimageio.h
+tqimageconsumer.h ntqasyncimageio.h
+tqimageformat.h ntqasyncimageio.h
+tqimageformattype.h ntqasyncimageio.h
+tqimagedecoder.h ntqasyncimageio.h
 qaxaggregated.h qaxbindable.h
 qaxscriptengine.h qaxscript.h
 qaxscriptmanager.h qaxscript.h
@@ -52,7 +52,7 @@ tqdomentityreference.h tqdom.h
 tqdomprocessinginstruction.h tqdom.h
 qstoreddrag.h ntqdragobject.h
 qtextdrag.h ntqdragobject.h
-qimagedrag.h ntqdragobject.h
+tqimagedrag.h ntqdragobject.h
 quridrag.h ntqdragobject.h
 qcolordrag.h ntqdragobject.h
 qtimerevent.h ntqevent.h
@@ -90,7 +90,7 @@ qiconfactory.h ntqiconset.h
 qicondragitem.h ntqiconview.h
 qicondrag.h ntqiconview.h
 qiconviewitem.h ntqiconview.h
-qimageio.h ntqimage.h
+tqimageio.h tqimage.h
 qintcacheiterator.h ntqintcache.h
 qintdictiterator.h ntqintdict.h
 qglayoutiterator.h ntqlayout.h

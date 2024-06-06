@@ -60,7 +60,7 @@
 #include "ntqdockwindow.h"
 #include "ntqdockarea.h"
 #include "ntqprogressbar.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include <limits.h>
 
 

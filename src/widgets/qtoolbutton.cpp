@@ -50,7 +50,7 @@
 #include "ntqmainwindow.h"
 #include "ntqtooltip.h"
 #include "ntqtoolbar.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqiconset.h"
 #include "ntqtimer.h"
 #include "ntqpopupmenu.h"

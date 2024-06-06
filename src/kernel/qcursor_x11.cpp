@@ -40,7 +40,7 @@
 
 #include "ntqcursor.h"
 #include "ntqbitmap.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqapplication.h"
 #include "ntqdatastream.h"
 #include "ntqnamespace.h"

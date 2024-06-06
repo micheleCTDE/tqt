@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqbitmap.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 
 
 /*!

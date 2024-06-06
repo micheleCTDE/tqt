@@ -42,7 +42,7 @@
 #ifndef TQT_NO_CANVAS
 #include "ntqapplication.h"
 #include "ntqbitmap.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "tqptrdict.h"
 #include "ntqpainter.h"
 #include "ntqpolygonscanner.h"

@@ -38,7 +38,7 @@
 
 #include <ntqapplication.h>
 #include <ntqfile.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqprogressdialog.h>
 #include <ntqmessagebox.h>
 #include <ntqrect.h>

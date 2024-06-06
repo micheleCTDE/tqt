@@ -34,7 +34,7 @@ body { background: #ffffff; color: black; }
 <p>The TQImageDecoder class is an incremental image decoder for all supported image formats.
 <a href="#details">More...</a>
 <p><tt>#include &lt;<a href="qasyncimageio-h.html">ntqasyncimageio.h</a>&gt;</tt>
-<p><a href="qimagedecoder-members.html">List of all member functions.</a>
+<p><a href="tqimagedecoder-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQImageDecoder"><b>TQImageDecoder</b></a> ( TQImageConsumer&nbsp;*&nbsp;c )</li>
@@ -58,13 +58,13 @@ The TQImageDecoder class is an incremental image decoder for all supported image
 
 
 <p> New formats are installed by creating objects of class
-<a href="qimageformattype.html">TQImageFormatType</a>; the <a href="ntqmovie.html">TQMovie</a> class can be used for all installed
+<a href="tqimageformattype.html">TQImageFormatType</a>; the <a href="ntqmovie.html">TQMovie</a> class can be used for all installed
 incremental image formats. TQImageDecoder is only useful for
-creating new ways of feeding data to an <a href="qimageconsumer.html">TQImageConsumer</a>.
+creating new ways of feeding data to an <a href="tqimageconsumer.html">TQImageConsumer</a>.
 <p> A TQImageDecoder is a machine that decodes images. It takes encoded
 image data via its <a href="#decode">decode</a>() method and expresses its decoding by
 supplying information to a TQImageConsumer. It implements its
-decoding by using a <a href="qimageformat.html">TQImageFormat</a> created by one of the
+decoding by using a <a href="tqimageformat.html">TQImageFormat</a> created by one of the
 currently-existing TQImageFormatType factory objects.
 <p> TQImageFormatType and TQImageFormat are the classes that you might
 need to implement support for additional image formats.
@@ -84,10 +84,10 @@ We recommend using the MNG or PNG format.
 <p>See also <a href="graphics.html">Graphics Classes</a>, <a href="images.html">Image Processing Classes</a>, and <a href="multimedia.html">Multimedia Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQImageDecoder"></a>TQImageDecoder::TQImageDecoder ( <a href="qimageconsumer.html">TQImageConsumer</a>&nbsp;*&nbsp;c )
+<h3 class=fn><a name="TQImageDecoder"></a>TQImageDecoder::TQImageDecoder ( <a href="tqimageconsumer.html">TQImageConsumer</a>&nbsp;*&nbsp;c )
 </h3>
 Constructs a TQImageDecoder that will send change information to
-the <a href="qimageconsumer.html">TQImageConsumer</a> <em>c</em>.
+the <a href="tqimageconsumer.html">TQImageConsumer</a> <em>c</em>.
 
 <h3 class=fn><a name="~TQImageDecoder"></a>TQImageDecoder::~TQImageDecoder ()
 </h3>
@@ -99,15 +99,15 @@ consumer for which it decoded the image is <em>not</em> destroyed.
 </h3>
 Call this function to decode some data into image changes. The
 data in <em>buffer</em> will be decoded, sending change information to
-the <a href="qimageconsumer.html">TQImageConsumer</a> of this TQImageDecoder until one of the change
+the <a href="tqimageconsumer.html">TQImageConsumer</a> of this TQImageDecoder until one of the change
 functions of the consumer returns FALSE. The length of the data is
 given in <em>length</em>.
 <p> Returns the number of bytes consumed: 0 if consumption is
 complete, and -1 if decoding fails due to invalid data.
 
-<h3 class=fn><a href="qimageformattype.html">TQImageFormatType</a>&nbsp;* <a name="format"></a>TQImageDecoder::format ( const&nbsp;char&nbsp;*&nbsp;name )<tt> [static]</tt>
+<h3 class=fn><a href="tqimageformattype.html">TQImageFormatType</a>&nbsp;* <a name="format"></a>TQImageDecoder::format ( const&nbsp;char&nbsp;*&nbsp;name )<tt> [static]</tt>
 </h3>
-Returns a <a href="qimageformattype.html">TQImageFormatType</a> by name. This might be used when the
+Returns a <a href="tqimageformattype.html">TQImageFormatType</a> by name. This might be used when the
 user needs to force data to be interpreted as being in a certain
 format. <em>name</em> is one of the formats listed by
 <a href="#inputFormats">TQImageDecoder::inputFormats</a>(). Note that you will still need to
@@ -121,7 +121,7 @@ header. The returned string is statically allocated. The function
 will look at the first <em>length</em> characters in the <em>buffer</em>.
 <p> Returns 0 if the format is not recognized.
 
-<h3 class=fn>const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp; <a name="image"></a>TQImageDecoder::image ()
+<h3 class=fn>const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp; <a name="image"></a>TQImageDecoder::image ()
 </h3>
 
 <p> Returns the image currently being decoded.
@@ -131,14 +131,14 @@ will look at the first <em>length</em> characters in the <em>buffer</em>.
 Returns a sorted list of formats for which asynchronous loading is
 supported.
 
-<h3 class=fn>void <a name="registerDecoderFactory"></a>TQImageDecoder::registerDecoderFactory ( <a href="qimageformattype.html">TQImageFormatType</a>&nbsp;*&nbsp;f )<tt> [static]</tt>
+<h3 class=fn>void <a name="registerDecoderFactory"></a>TQImageDecoder::registerDecoderFactory ( <a href="tqimageformattype.html">TQImageFormatType</a>&nbsp;*&nbsp;f )<tt> [static]</tt>
 </h3>
-Registers the new <a href="qimageformattype.html">TQImageFormatType</a> <em>f</em>. This is not needed in
+Registers the new <a href="tqimageformattype.html">TQImageFormatType</a> <em>f</em>. This is not needed in
 application code because factories call this themselves.
 
-<h3 class=fn>void <a name="unregisterDecoderFactory"></a>TQImageDecoder::unregisterDecoderFactory ( <a href="qimageformattype.html">TQImageFormatType</a>&nbsp;*&nbsp;f )<tt> [static]</tt>
+<h3 class=fn>void <a name="unregisterDecoderFactory"></a>TQImageDecoder::unregisterDecoderFactory ( <a href="tqimageformattype.html">TQImageFormatType</a>&nbsp;*&nbsp;f )<tt> [static]</tt>
 </h3>
-Unregisters the <a href="qimageformattype.html">TQImageFormatType</a> <em>f</em>. This is not needed in
+Unregisters the <a href="tqimageformattype.html">TQImageFormatType</a> <em>f</em>. This is not needed in
 application code because factories call this themselves.
 
 <!-- eof -->

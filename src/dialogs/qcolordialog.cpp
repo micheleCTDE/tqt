@@ -47,7 +47,7 @@
 #include "ntqlabel.h"
 #include "ntqpushbutton.h"
 #include "ntqlineedit.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqpixmap.h"
 #include "ntqdrawutil.h"
 #include "ntqvalidator.h"

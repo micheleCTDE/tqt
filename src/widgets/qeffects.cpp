@@ -43,7 +43,7 @@
 #include "tqwidget.h"
 #include "qeffects_p.h"
 #include "ntqpixmap.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqtimer.h"
 #include "ntqdatetime.h"
 #include "ntqguardedptr.h"

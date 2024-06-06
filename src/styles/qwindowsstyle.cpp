@@ -49,7 +49,7 @@
 #include "ntqpixmap.h" // for now
 #include "tqwidget.h"
 #include "ntqlabel.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqpushbutton.h"
 #include "ntqcombobox.h"
 #include "ntqlistbox.h"

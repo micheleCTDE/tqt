@@ -47,7 +47,7 @@
 #include <ntqslider.h>
 #include <ntqspinbox.h>
 #include <ntqradiobutton.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqpixmap.h>
 #include <ntqcursor.h>
 #include <ntqdragobject.h>

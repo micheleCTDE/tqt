@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qimage.cpp:3715 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqimage.cpp:3715 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -34,8 +34,8 @@ body { background: #ffffff; color: black; }
 <p>The TQImageIO class contains parameters for loading and
 saving images.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qimage-h.html">ntqimage.h</a>&gt;</tt>
-<p><a href="qimageio-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqimage-h.html">tqimage.h</a>&gt;</tt>
+<p><a href="tqimageio-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQImageIO"><b>TQImageIO</b></a> ()</li>
@@ -87,7 +87,7 @@ XBM, XPM and PNM. It may also support JPEG, MNG and GIF, if
 specially configured during compilation. The different PNM formats
 are: PBM (P1 or P4), PGM (P2 or P5), and PPM (P3 or P6).
 <p> You don't normally need to use this class; <a href="ntqpixmap.html#load">TQPixmap::load</a>(),
-<a href="ntqpixmap.html#save">TQPixmap::save</a>(), and <a href="ntqimage.html">TQImage</a> contain sufficient functionality.
+<a href="ntqpixmap.html#save">TQPixmap::save</a>(), and <a href="tqimage.html">TQImage</a> contain sufficient functionality.
 <p> For image files that contain sequences of images, only the first
 is read. See <a href="ntqmovie.html">TQMovie</a> for loading multiple images.
 <p> PBM, PGM, and PPM format <em>output</em> is always in the more condensed
@@ -100,7 +100,7 @@ license the technology. Such countries include Canada, Japan, the
 USA, France, Germany, Italy and the UK.
 <p> GIF support may be removed completely in a future version of TQt.
 We recommend using the PNG format.
-<p> <p>See also <a href="ntqimage.html">TQImage</a>, <a href="ntqpixmap.html">TQPixmap</a>, <a href="ntqfile.html">TQFile</a>, <a href="ntqmovie.html">TQMovie</a>, <a href="graphics.html">Graphics Classes</a>, <a href="images.html">Image Processing Classes</a>, and <a href="io.html">Input/Output and Networking</a>.
+<p> <p>See also <a href="tqimage.html">TQImage</a>, <a href="ntqpixmap.html">TQPixmap</a>, <a href="ntqfile.html">TQFile</a>, <a href="ntqmovie.html">TQMovie</a>, <a href="graphics.html">Graphics Classes</a>, <a href="images.html">Image Processing Classes</a>, and <a href="io.html">Input/Output and Networking</a>.
 
 <hr><h2>Member Function Documentation</h2>
 <h3 class=fn><a name="TQImageIO"></a>TQImageIO::TQImageIO ()
@@ -131,7 +131,7 @@ legal value for <em>flags</em> are "T" and the empty string. The "T"
 flag means that the image file is a text file, and TQt should treat
 all newline conventions as equivalent. (XPM files and some PPM
 files are text files for example.)
-<p> <em>format</em> is used to select a handler to write a <a href="ntqimage.html">TQImage</a>; <em>header</em>
+<p> <em>format</em> is used to select a handler to write a <a href="tqimage.html">TQImage</a>; <em>header</em>
 is used to select a handler to read an image file.
 <p> If <em>readImage</em> is a null pointer, the TQImageIO will not be able
 to read images in <em>format</em>. If <em>writeImage</em> is a null pointer,
@@ -190,7 +190,7 @@ explicitly set.
 Returns the gamma value at which the image will be viewed.
 <p> <p>See also <a href="#setGamma">setGamma</a>().
 
-<h3 class=fn>const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp; <a name="image"></a>TQImageIO::image () const
+<h3 class=fn>const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp; <a name="image"></a>TQImageIO::image () const
 </h3>
 
 <p> Returns the image currently set.
@@ -237,7 +237,7 @@ Returns the image's parameters string.
 </h3>
 Returns the quality of the written image, related to the
 compression ratio.
-<p> <p>See also <a href="#setQuality">setQuality</a>() and <a href="ntqimage.html#save">TQImage::save</a>().
+<p> <p>See also <a href="#setQuality">setQuality</a>() and <a href="tqimage.html#save">TQImage::save</a>().
 
 <h3 class=fn>bool <a name="read"></a>TQImageIO::read ()
 </h3>
@@ -301,7 +301,7 @@ block-oriented <a href="ntqiodevice.html">TQIODevice</a>.
 settings.
 <p> <p>See also <a href="#setFileName">setFileName</a>().
 
-<h3 class=fn>void <a name="setImage"></a>TQImageIO::setImage ( const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image )
+<h3 class=fn>void <a name="setImage"></a>TQImageIO::setImage ( const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image )
 </h3>
 Sets the image to <em>image</em>.
 <p> <p>See also <a href="#image">image</a>().
@@ -322,7 +322,7 @@ compression ratio.
 <p> <em>q</em> must be in the range -1..100. Specify 0 to obtain small
 compressed files, 100 for large uncompressed files. (-1 signifies
 the default compression.)
-<p> <p>See also <a href="#quality">quality</a>() and <a href="ntqimage.html#save">TQImage::save</a>().
+<p> <p>See also <a href="#quality">quality</a>() and <a href="tqimage.html#save">TQImage::save</a>().
 
 <h3 class=fn>void <a name="setStatus"></a>TQImageIO::setStatus ( int&nbsp;status )
 </h3>
@@ -348,7 +348,7 @@ will be used.
 <p> Example:
 <pre>
         TQImageIO iio;
-        <a href="ntqimage.html">TQImage</a>   im;
+        <a href="tqimage.html">TQImage</a>   im;
         im = pixmap; // convert to image
         iio.<a href="#setImage">setImage</a>( im );
         iio.<a href="#setFileName">setFileName</a>( "vegeburger.bmp" );

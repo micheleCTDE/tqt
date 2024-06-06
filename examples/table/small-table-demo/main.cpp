@@ -9,7 +9,7 @@
 
 #include <ntqapplication.h>
 #include <ntqtable.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqpixmap.h>
 #include <ntqstringlist.h>
 

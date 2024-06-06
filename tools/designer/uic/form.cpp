@@ -851,7 +851,7 @@ void Uic::createFormImpl( const TQDomElement &e )
     }
 
     if ( !requiredImages.isEmpty() || externPixmaps ) {
-	out << "#include <ntqimage.h>" << endl;
+	out << "#include <tqimage.h>" << endl;
 	out << "#include <ntqpixmap.h>" << endl << endl;
     }
 

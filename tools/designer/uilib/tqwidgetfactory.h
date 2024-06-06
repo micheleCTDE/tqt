@@ -37,7 +37,7 @@
 #ifndef QT_H
 #include <ntqstring.h>
 #include <tqptrlist.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqpixmap.h>
 #include <tqvaluelist.h>
 #include <tqmap.h>

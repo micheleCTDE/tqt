@@ -19,7 +19,7 @@
 #include <ntqtooltip.h>
 #include <ntqwhatsthis.h>
 #include "creditformbase.ui.h"
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqpixmap.h>
 
 static TQPixmap uic_load_pixmap_CreditFormBase( const TQString &name )

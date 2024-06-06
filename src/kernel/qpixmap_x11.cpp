@@ -69,7 +69,7 @@
 
 #include "ntqbitmap.h"
 #include "ntqpaintdevicemetrics.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqwmatrix.h"
 #include "ntqapplication.h"
 #include "qt_x11_p.h"
@@ -286,7 +286,7 @@ static XImage* qt_XShmGetImage( const TQPixmap* pix, int format,
   Internal functions
  *****************************************************************************/
 
-extern const uchar *qt_get_bitflip_array();		// defined in qimage.cpp
+extern const uchar *qt_get_bitflip_array();		// defined in tqimage.cpp
 
 static uchar *flip_bits( const uchar *bits, int len )
 {

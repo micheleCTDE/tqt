@@ -74,7 +74,7 @@ QMimeSourceFactory \- Extensible provider of mime-typed data
 .SH DESCRIPTION
 The QMimeSourceFactory class is an extensible provider of mime-typed data.
 .PP
-A QMimeSourceFactory provides an abstract interface to a collection of information. Each piece of information is represented by a QMimeSource object which can be examined and converted to concrete data types by functions such as QImageDrag::canDecode() and QImageDrag::decode().
+A QMimeSourceFactory provides an abstract interface to a collection of information. Each piece of information is represented by a QMimeSource object which can be examined and converted to concrete data types by functions such as TQImageDrag::canDecode() and TQImageDrag::decode().
 .PP
 The base QMimeSourceFactory can be used in two ways: as an abstraction of a collection of files or as specifically stored data. For it to access files, call setFilePath() before accessing data. For stored data, call setData() for each item (there are also convenience functions, e.g. setText(), setImage() and setPixmap(), that simply call setData() with appropriate parameters).
 .PP
@@ -143,7 +143,7 @@ Returns a reference to the data associated with \fIabs_name\fR. The return value
 .PP
 If there is no data associated with \fIabs_name\fR in the factory's store, the factory tries to access the local filesystem. If \fIabs_name\fR isn't an absolute file name, the factory will search for it in all defined paths (see setFilePath()).
 .PP
-The factory understands all the image formats supported by QImageIO. Any other mime types are determined by the file name extension. The default settings are
+The factory understands all the image formats supported by TQImageIO. Any other mime types are determined by the file name extension. The default settings are
 .PP
 .nf
 .br
@@ -197,7 +197,7 @@ See also filePath().
 .SH "void QMimeSourceFactory::setImage ( const TQString & abs_name, const TQImage & image )\fC [virtual]\fR"
 Sets \fIimage\fR to be the data item associated with the absolute name \fIabs_name\fR.
 .PP
-Equivalent to setData(abs_name, new QImageDrag(image)).
+Equivalent to setData(abs_name, new TQImageDrag(image)).
 .SH "void QMimeSourceFactory::setPixmap ( const TQString & abs_name, const QPixmap & pixmap )\fC [virtual]\fR"
 Sets \fIpixmap\fR to be the data item associated with the absolute name \fIabs_name\fR.
 .SH "void QMimeSourceFactory::setText ( const TQString & abs_name, const TQString & text )\fC [virtual]\fR"

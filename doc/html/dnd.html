@@ -64,7 +64,7 @@ sophistication): <tt>qt/examples/iconview/simple_dd</tt>, <tt>qt/examples/dragdr
 </h2>
 <a name="1"></a><p> To start a drag, for example in a <a href="tqwidget.html#mouseMoveEvent">mouse motion event</a>, create an object of the <a href="ntqdragobject.html">TQDragObject</a>
 subclass appropriate for your media, such as <a href="qtextdrag.html">TQTextDrag</a> for text and
-<a href="qimagedrag.html">TQImageDrag</a> for images. Then call the drag() method. This is all you
+<a href="tqimagedrag.html">TQImageDrag</a> for images. Then call the drag() method. This is all you
 need for simple dragging of existing types.
 <p> For example, to start dragging some text from a widget:
 <pre>
@@ -108,16 +108,16 @@ void MyWidget::dragEnterEvent(TQDragEnterEvent* event)
 {
     event-&gt;accept(
         TQTextDrag::<a href="qtextdrag.html#canDecode">canDecode</a>(event) ||
-        TQImageDrag::<a href="qimagedrag.html#canDecode">canDecode</a>(event)
+        TQImageDrag::<a href="tqimagedrag.html#canDecode">canDecode</a>(event)
     );
 }
 
 void MyWidget::dropEvent(TQDropEvent* event)
 {
-    <a href="ntqimage.html">TQImage</a> image;
+    <a href="tqimage.html">TQImage</a> image;
     <a href="ntqstring.html">TQString</a> text;
 
-    if ( TQImageDrag::<a href="qimagedrag.html#decode">decode</a>(event, image) ) {
+    if ( TQImageDrag::<a href="tqimagedrag.html#decode">decode</a>(event, image) ) {
         insertImageAt(image, event-&gt;pos());
     } else if ( TQTextDrag::<a href="qtextdrag.html#decode">decode</a>(event, text) ) {
         insertTextAt(text, event-&gt;pos());
@@ -212,9 +212,9 @@ source provides a list of MIME types that it can produce (ordered from
 most appropriate to least appropriate), and the drop target chooses
 which of those it can accept. For example, <a href="qtextdrag.html">TQTextDrag</a> provides support
 for the "<tt>text/plain</tt>" MIME type (ordinary unformatted text), and
-the Unicode formats "<tt>text/utf16</tt>" and "<tt>text/utf8</tt>"; <a href="qimagedrag.html">TQImageDrag</a>
+the Unicode formats "<tt>text/utf16</tt>" and "<tt>text/utf8</tt>"; <a href="tqimagedrag.html">TQImageDrag</a>
 provides for "<tt>image/*</tt>", where <tt>*</tt> is any image format that
-<a href="qimageio.html">TQImageIO</a> supports; and the <a href="quridrag.html">TQUriDrag</a> subclass provides
+<a href="tqimageio.html">TQImageIO</a> supports; and the <a href="quridrag.html">TQUriDrag</a> subclass provides
 "<tt>text/uri-list</tt>", a standard format for transferring a list of
 filenames (or URLs).
 <p> To implement drag-and-drop of some type of information for which there
@@ -234,9 +234,9 @@ is sufficient.
 <a href="qmimesource.html#encodedData">TQByteArray encodedData(const char* mimetype) const</a>
 members, and provide a set-method to encode the media data and static
 members canDecode() and decode() to decode incoming data, similar to
-<a href="qimagedrag.html#canDecode">bool canDecode(TQMimeSource*) const</a> and
-<a href="qimagedrag.html#decode">TQByteArray decode(TQMimeSource*) const</a>
-of <a href="qimagedrag.html">TQImageDrag</a>.
+<a href="tqimagedrag.html#canDecode">bool canDecode(TQMimeSource*) const</a> and
+<a href="tqimagedrag.html#decode">TQByteArray decode(TQMimeSource*) const</a>
+of <a href="tqimagedrag.html">TQImageDrag</a>.
 Of course, you can provide drag-only or drop-only support for a media
 type by omitting some of these methods.
 <p> Subclasses of TQStoredDrag provide a set-method to encode the media

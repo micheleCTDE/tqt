@@ -156,7 +156,7 @@ private:
 #include "ntqpalette.h" // for now
 #include "tqwidget.h"
 #include "ntqlabel.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqpushbutton.h"
 #include "tqwidget.h"
 #include "ntqrangecontrol.h"
@@ -914,69 +914,69 @@ enum { PointUp, PointDown, PointLeft, PointRight };
     // we simply create a nice TQColorGroup with a couple of fancy wood
     // pixmaps here and apply to it all widgets
 
-    <a href="ntqimage.html">TQImage</a> img(button_xpm);
-    <a href="ntqimage.html">TQImage</a> orig = img;
-<a name="x208"></a>    orig.<a href="ntqimage.html#detach">detach</a>();
+    <a href="tqimage.html">TQImage</a> img(button_xpm);
+    <a href="tqimage.html">TQImage</a> orig = img;
+<a name="x208"></a>    orig.<a href="tqimage.html#detach">detach</a>();
     <a href="ntqpixmap.html">TQPixmap</a> button;
 <a name="x228"></a>    button.<a href="ntqpixmap.html#convertFromImage">convertFromImage</a>(img);
 
 
     int i;
-<a name="x209"></a>    for (i=0; i&lt;img.<a href="ntqimage.html#numColors">numColors</a>(); i++) {
-<a name="x207"></a>        TQRgb rgb = img.<a href="ntqimage.html#color">color</a>(i);
+<a name="x209"></a>    for (i=0; i&lt;img.<a href="tqimage.html#numColors">numColors</a>(); i++) {
+<a name="x207"></a>        TQRgb rgb = img.<a href="tqimage.html#color">color</a>(i);
         <a href="ntqcolor.html">TQColor</a> c(rgb);
 <a name="x192"></a>        rgb = c.<a href="ntqcolor.html#dark">dark</a>(120).rgb();
-<a name="x210"></a>        img.<a href="ntqimage.html#setColor">setColor</a>(i,rgb);
+<a name="x210"></a>        img.<a href="tqimage.html#setColor">setColor</a>(i,rgb);
     }
     <a href="ntqpixmap.html">TQPixmap</a> mid;
     mid.<a href="ntqpixmap.html#convertFromImage">convertFromImage</a>(img);
 
     img = orig;
-    img.<a href="ntqimage.html#detach">detach</a>();
-    for (i=0; i&lt;img.<a href="ntqimage.html#numColors">numColors</a>(); i++) {
-        TQRgb rgb = img.<a href="ntqimage.html#color">color</a>(i);
+    img.<a href="tqimage.html#detach">detach</a>();
+    for (i=0; i&lt;img.<a href="tqimage.html#numColors">numColors</a>(); i++) {
+        TQRgb rgb = img.<a href="tqimage.html#color">color</a>(i);
         <a href="ntqcolor.html">TQColor</a> c(rgb);
 <a name="x193"></a>        rgb = c.<a href="ntqcolor.html#light">light</a>().rgb();
-        img.<a href="ntqimage.html#setColor">setColor</a>(i,rgb);
+        img.<a href="tqimage.html#setColor">setColor</a>(i,rgb);
     }
     <a href="ntqpixmap.html">TQPixmap</a> light;
     light.<a href="ntqpixmap.html#convertFromImage">convertFromImage</a>(img);
 
     img = orig;
-    img.<a href="ntqimage.html#detach">detach</a>();
-    for (i=0; i&lt;img.<a href="ntqimage.html#numColors">numColors</a>(); i++) {
-        TQRgb rgb = img.<a href="ntqimage.html#color">color</a>(i);
+    img.<a href="tqimage.html#detach">detach</a>();
+    for (i=0; i&lt;img.<a href="tqimage.html#numColors">numColors</a>(); i++) {
+        TQRgb rgb = img.<a href="tqimage.html#color">color</a>(i);
         <a href="ntqcolor.html">TQColor</a> c(rgb);
         rgb = c.<a href="ntqcolor.html#dark">dark</a>(180).rgb();
-        img.<a href="ntqimage.html#setColor">setColor</a>(i,rgb);
+        img.<a href="tqimage.html#setColor">setColor</a>(i,rgb);
     }
     <a href="ntqpixmap.html">TQPixmap</a> dark;
     dark.<a href="ntqpixmap.html#convertFromImage">convertFromImage</a>(img);
 
 
-    <a href="ntqimage.html">TQImage</a> bgimage(polish_xpm);
+    <a href="tqimage.html">TQImage</a> bgimage(polish_xpm);
     <a href="ntqpixmap.html">TQPixmap</a> background;
     background.<a href="ntqpixmap.html#convertFromImage">convertFromImage</a>(bgimage);
 
     img = bgimage;
-    img.<a href="ntqimage.html#detach">detach</a>();
-    for (i=0; i&lt;img.<a href="ntqimage.html#numColors">numColors</a>(); i++) {
-        TQRgb rgb = img.<a href="ntqimage.html#color">color</a>(i);
+    img.<a href="tqimage.html#detach">detach</a>();
+    for (i=0; i&lt;img.<a href="tqimage.html#numColors">numColors</a>(); i++) {
+        TQRgb rgb = img.<a href="tqimage.html#color">color</a>(i);
         <a href="ntqcolor.html">TQColor</a> c(rgb);
         rgb = c.<a href="ntqcolor.html#dark">dark</a>(180).rgb();
-        img.<a href="ntqimage.html#setColor">setColor</a>(i,rgb);
+        img.<a href="tqimage.html#setColor">setColor</a>(i,rgb);
     }
     sunkenDark = new <a href="ntqpixmap.html">TQPixmap</a>;
     sunkenDark-&gt;<a href="ntqpixmap.html#convertFromImage">convertFromImage</a>(img);
 
 
     img = bgimage;
-    img.<a href="ntqimage.html#detach">detach</a>();
-    for (i=0; i&lt;img.<a href="ntqimage.html#numColors">numColors</a>(); i++) {
-        TQRgb rgb = img.<a href="ntqimage.html#color">color</a>(i);
+    img.<a href="tqimage.html#detach">detach</a>();
+    for (i=0; i&lt;img.<a href="tqimage.html#numColors">numColors</a>(); i++) {
+        TQRgb rgb = img.<a href="tqimage.html#color">color</a>(i);
         <a href="ntqcolor.html">TQColor</a> c(rgb);
         rgb = c.<a href="ntqcolor.html#light">light</a>(130).rgb();
-        img.<a href="ntqimage.html#setColor">setColor</a>(i,rgb);
+        img.<a href="tqimage.html#setColor">setColor</a>(i,rgb);
     }
     sunkenLight= new <a href="ntqpixmap.html">TQPixmap</a>;
     sunkenLight-&gt;<a href="ntqpixmap.html#convertFromImage">convertFromImage</a>(img);
@@ -1652,7 +1652,7 @@ private:
 #include "ntqpalette.h" // for now
 #include "tqwidget.h"
 #include "ntqlabel.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqpushbutton.h"
 #include "tqwidget.h"
 #include "ntqrangecontrol.h"

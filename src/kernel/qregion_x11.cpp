@@ -41,7 +41,7 @@
 #include "ntqregion.h"
 #include "ntqpointarray.h"
 #include "ntqbuffer.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqbitmap.h"
 #include "qt_x11_p.h"
 

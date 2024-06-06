@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqimage.h"
+#include "tqimage.h"
 
 #ifndef TQT_NO_IMAGEIO_JPEG
 

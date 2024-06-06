@@ -2,7 +2,7 @@
 
 #include <ntqsocket.h>
 #include <ntqvariant.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqpalette.h>
 #include <ntqapplication.h>
 

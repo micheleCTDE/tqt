@@ -38,7 +38,7 @@
 #include <stdlib.h>
 
 #include <ntqapplication.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 
 #include <ntqtabwidget.h>
 #include <ntqfont.h>

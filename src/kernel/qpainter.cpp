@@ -45,7 +45,7 @@
 #include "tqptrdict.h"
 #include "ntqdatastream.h"
 #include "tqwidget.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqpaintdevicemetrics.h"
 #include "ntqapplication.h"
 #include "qrichtext_p.h"

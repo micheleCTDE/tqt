@@ -22,7 +22,7 @@
 #include <ntqcolordialog.h>
 #include <ntqfiledialog.h>
 #include <ntqcursor.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqstrlist.h>
 #include <ntqpopupmenu.h>
 #include <ntqintdict.h>

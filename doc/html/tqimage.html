@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qimage.cpp:69 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqimage.cpp:69 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -34,8 +34,8 @@ body { background: #ffffff; color: black; }
 <p>The TQImage class provides a hardware-independent pixmap
 representation with direct access to the pixel data.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qimage-h.html">ntqimage.h</a>&gt;</tt>
-<p><a href="qimage-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqimage-h.html">tqimage.h</a>&gt;</tt>
+<p><a href="tqimage-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn>enum <a href="#Endian-enum"><b>Endian</b></a> { IgnoreEndian, BigEndian, LittleEndian }</li>
@@ -225,7 +225,7 @@ with <a href="#load">load</a>() (or in the constructor) or from an array of data
 <p> The TQImage class uses explicit <a href="shclass.html">sharing</a>,
 similar to that used by <a href="ntqmemarray.html">TQMemArray</a>.
 <p> New image formats can be added as <a href="plugins-howto.html">plugins</a>.
-<p> <p>See also <a href="qimageio.html">TQImageIO</a>, <a href="ntqpixmap.html">TQPixmap</a>, <a href="shclass.html">Shared Classes</a>, <a href="graphics.html">Graphics Classes</a>, <a href="images.html">Image Processing Classes</a>, and <a href="shared.html">Implicitly and Explicitly Shared Classes</a>.
+<p> <p>See also <a href="tqimageio.html">TQImageIO</a>, <a href="ntqpixmap.html">TQPixmap</a>, <a href="shclass.html">Shared Classes</a>, <a href="graphics.html">Graphics Classes</a>, <a href="images.html">Image Processing Classes</a>, and <a href="shared.html">Implicitly and Explicitly Shared Classes</a>.
 
 <hr><h2>Member Type Documentation</h2>
 <h3 class=fn><a name="Endian-enum"></a>TQImage::Endian</h3>
@@ -263,7 +263,7 @@ be larger than the requested size.
 Constructs a null image.
 <p> <p>See also <a href="#isNull">isNull</a>().
 
-<h3 class=fn><a name="TQImage-2"></a>TQImage::TQImage ( int&nbsp;w, int&nbsp;h, int&nbsp;depth, int&nbsp;numColors = 0, <a href="ntqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder = IgnoreEndian )
+<h3 class=fn><a name="TQImage-2"></a>TQImage::TQImage ( int&nbsp;w, int&nbsp;h, int&nbsp;depth, int&nbsp;numColors = 0, <a href="tqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder = IgnoreEndian )
 </h3>
 Constructs an image with <em>w</em> width, <em>h</em> height, <em>depth</em> bits
 per pixel, <em>numColors</em> colors and bit order <em>bitOrder</em>.
@@ -271,7 +271,7 @@ per pixel, <em>numColors</em> colors and bit order <em>bitOrder</em>.
 image and then calling the <a href="#create">create</a>() function.
 <p> <p>See also <a href="#create">create</a>().
 
-<h3 class=fn><a name="TQImage-3"></a>TQImage::TQImage ( const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;&nbsp;size, int&nbsp;depth, int&nbsp;numColors = 0, <a href="ntqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder = IgnoreEndian )
+<h3 class=fn><a name="TQImage-3"></a>TQImage::TQImage ( const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;&nbsp;size, int&nbsp;depth, int&nbsp;numColors = 0, <a href="tqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder = IgnoreEndian )
 </h3>
 Constructs an image with size <em>size</em> pixels, depth <em>depth</em> bits,
 <em>numColors</em> and <em>bitOrder</em> endianness.
@@ -287,9 +287,9 @@ using the specified format. If <em>format</em> is not specified (which
 is the default), the loader reads a few bytes from the header to
 guess the file format.
 <p> If the loading of the image failed, this object is a <a href="#isNull">null</a> image.
-<p> The <a href="qimageio.html">TQImageIO</a> documentation lists the supported image formats and
+<p> The <a href="tqimageio.html">TQImageIO</a> documentation lists the supported image formats and
 explains how to add extra formats.
-<p> <p>See also <a href="#load">load</a>(), <a href="#isNull">isNull</a>(), and <a href="qimageio.html">TQImageIO</a>.
+<p> <p>See also <a href="#load">load</a>(), <a href="#isNull">isNull</a>(), and <a href="tqimageio.html">TQImageIO</a>.
 
 <h3 class=fn><a name="TQImage-5"></a>TQImage::TQImage ( const&nbsp;char&nbsp;*&nbsp;const&nbsp;xpm[] )
 </h3>
@@ -315,7 +315,7 @@ guess the file format.
 <p> If the loading of the image failed, this object is a <a href="#isNull">null</a> image.
 <p> <p>See also <a href="#loadFromData">loadFromData</a>(), <a href="#isNull">isNull</a>(), and <a href="#imageFormat">imageFormat</a>().
 
-<h3 class=fn><a name="TQImage-7"></a>TQImage::TQImage ( uchar&nbsp;*&nbsp;yourdata, int&nbsp;w, int&nbsp;h, int&nbsp;depth, TQRgb&nbsp;*&nbsp;colortable, int&nbsp;numColors, <a href="ntqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder )
+<h3 class=fn><a name="TQImage-7"></a>TQImage::TQImage ( uchar&nbsp;*&nbsp;yourdata, int&nbsp;w, int&nbsp;h, int&nbsp;depth, TQRgb&nbsp;*&nbsp;colortable, int&nbsp;numColors, <a href="tqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder )
 </h3>
 Constructs an image <em>w</em> pixels wide, <em>h</em> pixels high with a
 color depth of <em>depth</em>, that uses an existing memory buffer, <em>yourdata</em>. The buffer must remain valid throughout the life of the
@@ -325,7 +325,7 @@ will be allocated (and destructed later).
 <p> Note that <em>yourdata</em> must be 32-bit aligned.
 <p> The endianness is given in <em>bitOrder</em>.
 
-<h3 class=fn><a name="TQImage-8"></a>TQImage::TQImage ( uchar&nbsp;*&nbsp;yourdata, int&nbsp;w, int&nbsp;h, int&nbsp;depth, int&nbsp;bpl, TQRgb&nbsp;*&nbsp;colortable, int&nbsp;numColors, <a href="ntqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder )
+<h3 class=fn><a name="TQImage-8"></a>TQImage::TQImage ( uchar&nbsp;*&nbsp;yourdata, int&nbsp;w, int&nbsp;h, int&nbsp;depth, int&nbsp;bpl, TQRgb&nbsp;*&nbsp;colortable, int&nbsp;numColors, <a href="tqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder )
 </h3>
 Constructs an image that uses an existing memory buffer. The
 buffer must remain valid for the life of the TQImage. The image
@@ -338,7 +338,7 @@ will be allocated (and destructed later).
 <p> The endianness is specified by <em>bitOrder</em>.
 <p> <b>Warning:</b> This constructor is only available on TQt/Embedded.
 
-<h3 class=fn><a name="TQImage-9"></a>TQImage::TQImage ( const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image )
+<h3 class=fn><a name="TQImage-9"></a>TQImage::TQImage ( const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image )
 </h3>
 Constructs a <a href="shclass.html">shallow copy</a> of <em>image</em>.
 
@@ -354,7 +354,7 @@ returns FALSE.
 <p> This function is slow for large 16-bit (TQt/Embedded only) and 32-bit images.
 <p> <p>See also <a href="#isGrayscale">isGrayscale</a>().
 
-<h3 class=fn><a href="ntqimage.html#Endian-enum">Endian</a> <a name="bitOrder"></a>TQImage::bitOrder () const
+<h3 class=fn><a href="tqimage.html#Endian-enum">Endian</a> <a name="bitOrder"></a>TQImage::bitOrder () const
 </h3>
 
 <p> Returns the bit order for the image.
@@ -395,7 +395,7 @@ get the color value components.
 <p> Returns a pointer to the color table.
 <p> <p>See also <a href="#numColors">numColors</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="convertBitOrder"></a>TQImage::convertBitOrder ( <a href="ntqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="convertBitOrder"></a>TQImage::convertBitOrder ( <a href="tqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder ) const
 </h3>
 Converts the bit order of the image to <em>bitOrder</em> and returns the
 converted image. The original image is not changed.
@@ -404,7 +404,7 @@ order, or a <a href="#isNull">null</a> image if this image cannot
 be converted.
 <p> <p>See also <a href="#bitOrder">bitOrder</a>(), <a href="#systemBitOrder">systemBitOrder</a>(), and <a href="#isNull">isNull</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="convertDepth"></a>TQImage::convertDepth ( int&nbsp;depth, int&nbsp;conversion_flags ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="convertDepth"></a>TQImage::convertDepth ( int&nbsp;depth, int&nbsp;conversion_flags ) const
 </h3>
 Converts the depth (bpp) of the image to <em>depth</em> and returns the
 converted image. The original image is not changed.
@@ -416,11 +416,11 @@ converted.
 result (e.g. converting from 32-bit to 8-bit), use the <em>conversion_flags</em> to specify how you'd prefer this to happen.
 <p> <p>See also <a href="ntqt.html#ImageConversionFlags-enum">TQt::ImageConversionFlags</a>, <a href="#depth">depth</a>(), and <a href="#isNull">isNull</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="convertDepth-2"></a>TQImage::convertDepth ( int&nbsp;depth ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="convertDepth-2"></a>TQImage::convertDepth ( int&nbsp;depth ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="convertDepthWithPalette"></a>TQImage::convertDepthWithPalette ( int&nbsp;d, TQRgb&nbsp;*&nbsp;palette, int&nbsp;palette_count, int&nbsp;conversion_flags = 0 ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="convertDepthWithPalette"></a>TQImage::convertDepthWithPalette ( int&nbsp;d, TQRgb&nbsp;*&nbsp;palette, int&nbsp;palette_count, int&nbsp;conversion_flags = 0 ) const
 </h3>
 Returns an image with depth <em>d</em>, using the <em>palette_count</em>
 colors pointed to by <em>palette</em>. If <em>d</em> is 1 or 8, the returned
@@ -434,12 +434,12 @@ change in future implementations.
 <p> Currently inefficient for non-32-bit images.
 <p> <p>See also <a href="ntqt.html#ImageConversionFlags-enum">TQt::ImageConversionFlags</a>.
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="copy"></a>TQImage::copy () const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="copy"></a>TQImage::copy () const
 </h3>
 Returns a <a href="shclass.html">deep copy</a> of the image.
 <p> <p>See also <a href="#detach">detach</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="copy-2"></a>TQImage::copy ( int&nbsp;x, int&nbsp;y, int&nbsp;w, int&nbsp;h, int&nbsp;conversion_flags = 0 ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="copy-2"></a>TQImage::copy ( int&nbsp;x, int&nbsp;y, int&nbsp;w, int&nbsp;h, int&nbsp;conversion_flags = 0 ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Returns a <a href="shclass.html">deep copy</a> of a sub-area of
@@ -451,7 +451,7 @@ this image pixels are filled with pixel 0.
 result (e.g. converting from 32-bit to 8-bit), use the <em>conversion_flags</em> to specify how you'd prefer this to happen.
 <p> <p>See also <a href="#bitBlt">bitBlt</a>() and <a href="ntqt.html#ImageConversionFlags-enum">TQt::ImageConversionFlags</a>.
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="copy-3"></a>TQImage::copy ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="copy-3"></a>TQImage::copy ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Returns a <a href="shclass.html">deep copy</a> of a sub-area of
@@ -459,7 +459,7 @@ the image.
 <p> The returned image always has the size of the rectangle <em>r</em>. In
 areas beyond this image pixels are filled with pixel 0.
 
-<h3 class=fn>bool <a name="create"></a>TQImage::create ( int&nbsp;width, int&nbsp;height, int&nbsp;depth, int&nbsp;numColors = 0, <a href="ntqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder = IgnoreEndian )
+<h3 class=fn>bool <a name="create"></a>TQImage::create ( int&nbsp;width, int&nbsp;height, int&nbsp;depth, int&nbsp;numColors = 0, <a href="tqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder = IgnoreEndian )
 </h3>
 Sets the image <em>width</em>, <em>height</em>, <em>depth</em>, its number of colors
 (in <em>numColors</em>), and bit order. Returns TRUE if successful, or
@@ -476,11 +476,11 @@ table of <a href="#scanLine">scanline</a> pointers (<a href="#jumpTable">jumpTab
 and the image data (<a href="#bits">bits</a>()).
 <p> <p>See also <a href="#fill">fill</a>(), <a href="#width">width</a>(), <a href="#height">height</a>(), <a href="#depth">depth</a>(), <a href="#numColors">numColors</a>(), <a href="#bitOrder">bitOrder</a>(), <a href="#jumpTable">jumpTable</a>(), <a href="#scanLine">scanLine</a>(), <a href="#bits">bits</a>(), <a href="#bytesPerLine">bytesPerLine</a>(), and <a href="#numBytes">numBytes</a>().
 
-<h3 class=fn>bool <a name="create-2"></a>TQImage::create ( const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;, int&nbsp;depth, int&nbsp;numColors = 0, <a href="ntqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder = IgnoreEndian )
+<h3 class=fn>bool <a name="create-2"></a>TQImage::create ( const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;, int&nbsp;depth, int&nbsp;numColors = 0, <a href="tqimage.html#Endian-enum">Endian</a>&nbsp;bitOrder = IgnoreEndian )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="createAlphaMask"></a>TQImage::createAlphaMask ( int&nbsp;conversion_flags = 0 ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="createAlphaMask"></a>TQImage::createAlphaMask ( int&nbsp;conversion_flags = 0 ) const
 </h3>
 Builds and returns a 1-bpp mask from the alpha buffer in this
 image. Returns a <a href="#isNull">null</a> image if <a href="#setAlphaBuffer">alpha buffer mode</a> is disabled.
@@ -489,7 +489,7 @@ image. Returns a <a href="#isNull">null</a> image if <a href="#setAlphaBuffer">a
 convert to big-endianness using <a href="#convertBitOrder">convertBitOrder</a>().
 <p> <p>See also <a href="#createHeuristicMask">createHeuristicMask</a>(), <a href="#hasAlphaBuffer">hasAlphaBuffer</a>(), and <a href="#setAlphaBuffer">setAlphaBuffer</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="createHeuristicMask"></a>TQImage::createHeuristicMask ( bool&nbsp;clipTight = TRUE ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="createHeuristicMask"></a>TQImage::createHeuristicMask ( bool&nbsp;clipTight = TRUE ) const
 </h3>
 Creates and returns a 1-bpp heuristic mask for this image. It
 works by selecting a color from one of the corners, then chipping
@@ -557,11 +557,11 @@ you will want to use TQImage::pixel() to use a color from an
 existing image or <a href="ntqcolor.html#rgb">TQColor::rgb</a>() to use a specific color.
 <p> <p>See also <a href="#invertPixels">invertPixels</a>(), <a href="#depth">depth</a>(), <a href="#hasAlphaBuffer">hasAlphaBuffer</a>(), and <a href="#create">create</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="fromMimeSource"></a>TQImage::fromMimeSource ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;abs_name )<tt> [static]</tt>
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="fromMimeSource"></a>TQImage::fromMimeSource ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;abs_name )<tt> [static]</tt>
 </h3> Convenience function. Gets the data associated with the absolute
 name <em>abs_name</em> from the default mime source factory and decodes it
 to an image.
-<p> <p>See also <a href="qmimesourcefactory.html">TQMimeSourceFactory</a>, <a href="#fromMimeSource">TQImage::fromMimeSource</a>(), and <a href="qimagedrag.html#decode">TQImageDrag::decode</a>().
+<p> <p>See also <a href="qmimesourcefactory.html">TQMimeSourceFactory</a>, <a href="#fromMimeSource">TQImage::fromMimeSource</a>(), and <a href="tqimagedrag.html#decode">TQImageDrag::decode</a>().
 
 <h3 class=fn>bool <a name="hasAlphaBuffer"></a>TQImage::hasAlphaBuffer () const
 </h3>
@@ -581,7 +581,7 @@ FALSE.
 </h3>
 Returns a string that specifies the image format of the file <em>fileName</em>, or 0 if the file cannot be read or if the format is not
 recognized.
-<p> The <a href="qimageio.html">TQImageIO</a> documentation lists the guaranteed supported image
+<p> The <a href="tqimageio.html">TQImageIO</a> documentation lists the guaranteed supported image
 formats, or use <a href="#inputFormats">TQImage::inputFormats</a>() and <a href="#outputFormats">TQImage::outputFormats</a>()
 to get lists that include the installed formats.
 <p> <p>See also <a href="#load">load</a>() and <a href="#save">save</a>().
@@ -601,14 +601,14 @@ over a copy, e.g.
     }
     </pre>
  
-<p> <p>See also <a href="#outputFormatList">outputFormatList</a>(), <a href="#inputFormats">inputFormats</a>(), and <a href="qimageio.html">TQImageIO</a>.
+<p> <p>See also <a href="#outputFormatList">outputFormatList</a>(), <a href="#inputFormats">inputFormats</a>(), and <a href="tqimageio.html">TQImageIO</a>.
 
 <p>Example: <a href="showimg-example.html#x1321">showimg/showimg.cpp</a>.
 <h3 class=fn><a href="ntqstrlist.html">TQStrList</a> <a name="inputFormats"></a>TQImage::inputFormats ()<tt> [static]</tt>
 </h3>
 Returns a list of image formats that are supported for image
 input.
-<p> <p>See also <a href="#outputFormats">outputFormats</a>(), <a href="#inputFormatList">inputFormatList</a>(), and <a href="qimageio.html">TQImageIO</a>.
+<p> <p>See also <a href="#outputFormats">outputFormats</a>(), <a href="#inputFormatList">inputFormatList</a>(), and <a href="tqimageio.html">TQImageIO</a>.
 
 <h3 class=fn>void <a name="invertPixels"></a>TQImage::invertPixels ( bool&nbsp;invertAlpha = TRUE )
 </h3>
@@ -652,9 +652,9 @@ image was successfully loaded; otherwise returns FALSE.
 using the specified format. If <em>format</em> is not specified (which
 is the default), the loader reads a few bytes from the header to
 guess the file format.
-<p> The <a href="qimageio.html">TQImageIO</a> documentation lists the supported image formats and
+<p> The <a href="tqimageio.html">TQImageIO</a> documentation lists the supported image formats and
 explains how to add extra formats.
-<p> <p>See also <a href="#loadFromData">loadFromData</a>(), <a href="#save">save</a>(), <a href="#imageFormat">imageFormat</a>(), <a href="ntqpixmap.html#load">TQPixmap::load</a>(), and <a href="qimageio.html">TQImageIO</a>.
+<p> <p>See also <a href="#loadFromData">loadFromData</a>(), <a href="#save">save</a>(), <a href="#imageFormat">imageFormat</a>(), <a href="ntqpixmap.html#load">TQPixmap::load</a>(), and <a href="tqimageio.html">TQImageIO</a>.
 
 <h3 class=fn>bool <a name="loadFromData"></a>TQImage::loadFromData ( const&nbsp;uchar&nbsp;*&nbsp;buf, uint&nbsp;len, const&nbsp;char&nbsp;*&nbsp;format = 0 )
 </h3>
@@ -664,21 +664,21 @@ returns FALSE.
 using the specified format. If <em>format</em> is not specified (which
 is the default), the loader reads a few bytes from the header to
 guess the file format.
-<p> The <a href="qimageio.html">TQImageIO</a> documentation lists the supported image formats and
+<p> The <a href="tqimageio.html">TQImageIO</a> documentation lists the supported image formats and
 explains how to add extra formats.
-<p> <p>See also <a href="#load">load</a>(), <a href="#save">save</a>(), <a href="#imageFormat">imageFormat</a>(), <a href="ntqpixmap.html#loadFromData">TQPixmap::loadFromData</a>(), and <a href="qimageio.html">TQImageIO</a>.
+<p> <p>See also <a href="#load">load</a>(), <a href="#save">save</a>(), <a href="#imageFormat">imageFormat</a>(), <a href="ntqpixmap.html#loadFromData">TQPixmap::loadFromData</a>(), and <a href="tqimageio.html">TQImageIO</a>.
 
 <h3 class=fn>bool <a name="loadFromData-2"></a>TQImage::loadFromData ( <a href="qbytearray.html">TQByteArray</a>&nbsp;buf, const&nbsp;char&nbsp;*&nbsp;format = 0 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Loads an image from the <a href="qbytearray.html">TQByteArray</a> <em>buf</em>.
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="mirror"></a>TQImage::mirror () const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="mirror"></a>TQImage::mirror () const
 </h3>
 Returns a TQImage which is a vertically mirrored copy of this
 image. The original TQImage is not changed.
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="mirror-2"></a>TQImage::mirror ( bool&nbsp;horizontal, bool&nbsp;vertical ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="mirror-2"></a>TQImage::mirror ( bool&nbsp;horizontal, bool&nbsp;vertical ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Returns a mirror of the image, mirrored in the horizontal and/or
@@ -708,7 +708,7 @@ but instead encode pixel values as RGB triplets.
 <p> Returns the number of pixels by which the image is intended to be
 offset by when positioning relative to other images.
 
-<h3 class=fn>bool <a name="operator!-eq"></a>TQImage::operator!= ( const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp;&nbsp;i ) const
+<h3 class=fn>bool <a name="operator!-eq"></a>TQImage::operator!= ( const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp;&nbsp;i ) const
 </h3>
 Returns TRUE if this image and image <em>i</em> have different contents;
 otherwise returns FALSE. The comparison can be slow, unless there
@@ -716,13 +716,13 @@ is some obvious difference, such as different widths, in which
 case the function will return quickly.
 <p> <p>See also <a href="#operator-eq">operator=</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a>&nbsp;&amp; <a name="operator-eq"></a>TQImage::operator= ( const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image )
+<h3 class=fn><a href="tqimage.html">TQImage</a>&nbsp;&amp; <a name="operator-eq"></a>TQImage::operator= ( const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image )
 </h3>
 Assigns a <a href="shclass.html">shallow copy</a> of <em>image</em> to
 this image and returns a reference to this image.
 <p> <p>See also <a href="#copy">copy</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a>&nbsp;&amp; <a name="operator-eq-2"></a>TQImage::operator= ( const&nbsp;<a href="ntqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;pixmap )
+<h3 class=fn><a href="tqimage.html">TQImage</a>&nbsp;&amp; <a name="operator-eq-2"></a>TQImage::operator= ( const&nbsp;<a href="ntqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;pixmap )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Sets the image bits to the <em>pixmap</em> contents and returns a
@@ -731,7 +731,7 @@ reference to the image.
 dereference the shared data.
 <p> Makes a call to <a href="ntqpixmap.html#convertToImage">TQPixmap::convertToImage</a>().
 
-<h3 class=fn>bool <a name="operator-eq-eq"></a>TQImage::operator== ( const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp;&nbsp;i ) const
+<h3 class=fn>bool <a name="operator-eq-eq"></a>TQImage::operator== ( const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp;&nbsp;i ) const
 </h3>
 Returns TRUE if this image and image <em>i</em> have the same contents;
 otherwise returns FALSE. The comparison can be slow, unless there
@@ -754,13 +754,13 @@ over a copy, e.g.
     }
     </pre>
  
-<p> <p>See also <a href="#inputFormatList">inputFormatList</a>(), <a href="#outputFormats">outputFormats</a>(), and <a href="qimageio.html">TQImageIO</a>.
+<p> <p>See also <a href="#inputFormatList">inputFormatList</a>(), <a href="#outputFormats">outputFormats</a>(), and <a href="tqimageio.html">TQImageIO</a>.
 
 <h3 class=fn><a href="ntqstrlist.html">TQStrList</a> <a name="outputFormats"></a>TQImage::outputFormats ()<tt> [static]</tt>
 </h3>
 Returns a list of image formats that are supported for image
 output.
-<p> <p>See also <a href="#inputFormats">inputFormats</a>(), <a href="#outputFormatList">outputFormatList</a>(), and <a href="qimageio.html">TQImageIO</a>.
+<p> <p>See also <a href="#inputFormats">inputFormats</a>(), <a href="#outputFormatList">outputFormatList</a>(), and <a href="tqimageio.html">TQImageIO</a>.
 
 <p>Example: <a href="showimg-example.html#x1323">showimg/showimg.cpp</a>.
 <h3 class=fn>TQRgb <a name="pixel"></a>TQImage::pixel ( int&nbsp;x, int&nbsp;y ) const
@@ -799,7 +799,7 @@ compressed files, 100 for large uncompressed files, and -1 (the
 default) to use the default settings.
 <p> Returns TRUE if the image was successfully saved; otherwise
 returns FALSE.
-<p> <p>See also <a href="#load">load</a>(), <a href="#loadFromData">loadFromData</a>(), <a href="#imageFormat">imageFormat</a>(), <a href="ntqpixmap.html#save">TQPixmap::save</a>(), and <a href="qimageio.html">TQImageIO</a>.
+<p> <p>See also <a href="#load">load</a>(), <a href="#loadFromData">loadFromData</a>(), <a href="#imageFormat">imageFormat</a>(), <a href="ntqpixmap.html#save">TQPixmap::save</a>(), and <a href="tqimageio.html">TQImageIO</a>.
 
 <h3 class=fn>bool <a name="save-2"></a>TQImage::save ( <a href="ntqiodevice.html">TQIODevice</a>&nbsp;*&nbsp;device, const&nbsp;char&nbsp;*&nbsp;format, int&nbsp;quality = -1 ) const
 </h3>
@@ -816,7 +816,7 @@ TQByteArray:
     </pre>
  
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="scale"></a>TQImage::scale ( int&nbsp;w, int&nbsp;h, <a href="ntqimage.html#ScaleMode-enum">ScaleMode</a>&nbsp;mode = ScaleFree ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="scale"></a>TQImage::scale ( int&nbsp;w, int&nbsp;h, <a href="tqimage.html#ScaleMode-enum">ScaleMode</a>&nbsp;mode = ScaleFree ) const
 </h3>
 Returns a copy of the image scaled to a rectangle of width <em>w</em>
 and height <em>h</em> according to the ScaleMode <em>mode</em>.
@@ -836,12 +836,12 @@ function returns a <a href="#isNull">null</a> image.
 quality, use <a href="#smoothScale">smoothScale</a>() instead.
 <p> <p>See also <a href="#scaleWidth">scaleWidth</a>(), <a href="#scaleHeight">scaleHeight</a>(), <a href="#smoothScale">smoothScale</a>(), and <a href="#xForm">xForm</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="scale-2"></a>TQImage::scale ( const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;&nbsp;s, <a href="ntqimage.html#ScaleMode-enum">ScaleMode</a>&nbsp;mode = ScaleFree ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="scale-2"></a>TQImage::scale ( const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;&nbsp;s, <a href="tqimage.html#ScaleMode-enum">ScaleMode</a>&nbsp;mode = ScaleFree ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> The requested size of the image is <em>s</em>.
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="scaleHeight"></a>TQImage::scaleHeight ( int&nbsp;h ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="scaleHeight"></a>TQImage::scaleHeight ( int&nbsp;h ) const
 </h3>
 Returns a scaled copy of the image. The returned image has a
 height of <em>h</em> pixels. This function automatically calculates the
@@ -851,7 +851,7 @@ returned.
 <p> <p>See also <a href="#scale">scale</a>(), <a href="#scaleWidth">scaleWidth</a>(), <a href="#smoothScale">smoothScale</a>(), and <a href="#xForm">xForm</a>().
 
 <p>Example: <a href="small-table-example-example.html#x2799">table/small-table-demo/main.cpp</a>.
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="scaleWidth"></a>TQImage::scaleWidth ( int&nbsp;w ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="scaleWidth"></a>TQImage::scaleWidth ( int&nbsp;w ) const
 </h3>
 Returns a scaled copy of the image. The returned image has a width
 of <em>w</em> pixels. This function automatically calculates the height
@@ -944,7 +944,7 @@ should specify the language code (see
 <p> Returns the size of the image, i.e. its width and height.
 <p> <p>See also <a href="#width">width</a>(), <a href="#height">height</a>(), and <a href="#rect">rect</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="smoothScale"></a>TQImage::smoothScale ( int&nbsp;w, int&nbsp;h, <a href="ntqimage.html#ScaleMode-enum">ScaleMode</a>&nbsp;mode = ScaleFree ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="smoothScale"></a>TQImage::smoothScale ( int&nbsp;w, int&nbsp;h, <a href="tqimage.html#ScaleMode-enum">ScaleMode</a>&nbsp;mode = ScaleFree ) const
 </h3>
 Returns a smoothly scaled copy of the image. The returned image
 has a size of width <em>w</em> by height <em>h</em> pixels if <em>mode</em> is <a href="#ScaleMode-enum">ScaleFree</a>. The modes <a href="#ScaleMode-enum">ScaleMin</a> and <a href="#ScaleMode-enum">ScaleMax</a> may be used to
@@ -970,24 +970,24 @@ notice appear in supporting documentation. This software is
 provided "as is" without express or implied warranty.
 <p> <p>See also <a href="#scale">scale</a>() and <a href="#mirror">mirror</a>().
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="smoothScale-2"></a>TQImage::smoothScale ( const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;&nbsp;s, <a href="ntqimage.html#ScaleMode-enum">ScaleMode</a>&nbsp;mode = ScaleFree ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="smoothScale-2"></a>TQImage::smoothScale ( const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;&nbsp;s, <a href="tqimage.html#ScaleMode-enum">ScaleMode</a>&nbsp;mode = ScaleFree ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> The requested size of the image is <em>s</em>.
 
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="swapRGB"></a>TQImage::swapRGB () const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="swapRGB"></a>TQImage::swapRGB () const
 </h3>
 Returns a TQImage in which the values of the red and blue
 components of all pixels have been swapped, effectively converting
 an RGB image to a BGR image. The original TQImage is not changed.
 
-<h3 class=fn><a href="ntqimage.html#Endian-enum">Endian</a> <a name="systemBitOrder"></a>TQImage::systemBitOrder ()<tt> [static]</tt>
+<h3 class=fn><a href="tqimage.html#Endian-enum">Endian</a> <a name="systemBitOrder"></a>TQImage::systemBitOrder ()<tt> [static]</tt>
 </h3>
 Determines the bit order of the display hardware. Returns
 TQImage::LittleEndian (LSB first) or TQImage::BigEndian (MSB first).
 <p> <p>See also <a href="#systemByteOrder">systemByteOrder</a>().
 
-<h3 class=fn><a href="ntqimage.html#Endian-enum">Endian</a> <a name="systemByteOrder"></a>TQImage::systemByteOrder ()<tt> [static]</tt>
+<h3 class=fn><a href="tqimage.html#Endian-enum">Endian</a> <a name="systemByteOrder"></a>TQImage::systemByteOrder ()<tt> [static]</tt>
 </h3>
 Determines the host computer byte order. Returns
 TQImage::LittleEndian (LSB first) or TQImage::BigEndian (MSB first).
@@ -1065,7 +1065,7 @@ otherwise returns FALSE.
 <p> <p>See also <a href="#height">height</a>(), <a href="#size">size</a>(), and <a href="#rect">rect</a>().
 
 <p>Examples: <a href="canvas-example.html#x2935">canvas/canvas.cpp</a> and <a href="qglwidget.html#x2121">opengl/texture/gltexobj.cpp</a>.
-<h3 class=fn><a href="ntqimage.html">TQImage</a> <a name="xForm"></a>TQImage::xForm ( const&nbsp;<a href="ntqwmatrix.html">TQWMatrix</a>&nbsp;&amp;&nbsp;matrix ) const
+<h3 class=fn><a href="tqimage.html">TQImage</a> <a name="xForm"></a>TQImage::xForm ( const&nbsp;<a href="ntqwmatrix.html">TQWMatrix</a>&nbsp;&amp;&nbsp;matrix ) const
 </h3>
 Returns a copy of the image that is transformed using the
 <a href="ntqwmatrix.html#TransformationMode">transformation matrix</a>, <em>matrix</em>.
@@ -1075,7 +1075,7 @@ that contains all the transformed points of the original image.
 <p> <p>See also <a href="#scale">scale</a>(), <a href="ntqpixmap.html#xForm">TQPixmap::xForm</a>(), <a href="ntqpixmap.html#trueMatrix">TQPixmap::trueMatrix</a>(), and <a href="ntqwmatrix.html">TQWMatrix</a>.
 
 <hr><h2>Related Functions</h2>
-<h3 class=fn>void <a name="bitBlt"></a>bitBlt ( <a href="ntqimage.html">TQImage</a>&nbsp;*&nbsp;dst, int&nbsp;dx, int&nbsp;dy, const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;*&nbsp;src, int&nbsp;sx, int&nbsp;sy, int&nbsp;sw, int&nbsp;sh, int&nbsp;conversion_flags )
+<h3 class=fn>void <a name="bitBlt"></a>bitBlt ( <a href="tqimage.html">TQImage</a>&nbsp;*&nbsp;dst, int&nbsp;dx, int&nbsp;dy, const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;*&nbsp;src, int&nbsp;sx, int&nbsp;sy, int&nbsp;sw, int&nbsp;sh, int&nbsp;conversion_flags )
 </h3>
 
 <p> Copies a block of pixels from <em>src</em> to <em>dst</em>. The pixels
@@ -1090,7 +1090,7 @@ specified.
 <p> If <em>sw</em> is -1, it is adjusted to src->width(). Similarly, if <em>sh</em> is -1, it is adjusted to src->height().
 <p> Currently inefficient for non 32-bit images.
 
-<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-lt-lt"></a>operator&lt;&lt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image )
+<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-lt-lt"></a>operator&lt;&lt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image )
 </h3>
 
 <p> Writes the image <em>image</em> to the stream <em>s</em> as a PNG image, or as a
@@ -1098,7 +1098,7 @@ BMP image if the stream's version is 1.
 <p> Note that writing the stream to a file will not produce a valid image file.
 <p> <p>See also <a href="#save">TQImage::save</a>() and <a href="datastreamformat.html">Format of the TQDataStream operators</a>.
 
-<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-gt-gt"></a>operator&gt;&gt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, <a href="ntqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image )
+<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-gt-gt"></a>operator&gt;&gt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, <a href="tqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image )
 </h3>
 
 <p> Reads an image from the stream <em>s</em> and stores it in <em>image</em>.

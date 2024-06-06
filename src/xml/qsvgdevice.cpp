@@ -47,7 +47,7 @@
 #include "ntqregexp.h"
 #include "tqvaluelist.h"
 #include "ntqtextstream.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqpixmap.h"
 
 #include <math.h>

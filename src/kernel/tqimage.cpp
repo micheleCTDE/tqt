@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqregexp.h"
 #include "ntqfile.h"
 #include "ntqdatastream.h"
@@ -51,7 +51,7 @@
 #include "ntqjpegio.h"
 #include "tqmap.h"
 #include <private/qpluginmanager_p.h>
-#include "qimageformatinterface_p.h"
+#include "tqimageformatinterface_p.h"
 #include "ntqwmatrix.h"
 #include "ntqapplication.h"
 #include "ntqmime.h"
@@ -3716,7 +3716,7 @@ static void swapPixel01( TQImage *image )	// 1-bpp: swap 0 and 1 pixels
  *****************************************************************************/
 
 /*!
-    \class TQImageIO ntqimage.h
+    \class TQImageIO tqimage.h
 
     \brief The TQImageIO class contains parameters for loading and
     saving images.

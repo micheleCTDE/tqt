@@ -46,7 +46,7 @@
 #define TQTE_PIPE "TQtEmbedded-%1"
 
 #include <ntqapplication.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqbitmap.h>
 #include <ntqtimer.h>
 #include <ntqwmatrix.h>

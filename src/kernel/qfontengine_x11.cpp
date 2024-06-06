@@ -49,7 +49,7 @@
 #include "ntqpaintdevice.h"
 #include "ntqpaintdevicemetrics.h"
 #include "ntqpainter.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 
 #include "qt_x11_p.h"
 

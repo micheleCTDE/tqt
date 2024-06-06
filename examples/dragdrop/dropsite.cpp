@@ -16,7 +16,7 @@
 #include <ntqevent.h>
 #include <ntqpixmap.h>
 #include <ntqdragobject.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqdir.h>
 
 

@@ -59,7 +59,7 @@ The available options are:
 \table
 \header \i Macro \i Disables \i Set automatically by
 
-\header \i31 Images (\l QImageIO)
+\header \i31 Images (\l TQImageIO)
 \row \i TQT_NO_IMAGEIO_BMP
      \i Microsoft Bitmap image file format.
      \i &nbsp;
@@ -81,7 +81,7 @@ The available options are:
      \i Asynchronous I/O (\l QAsyncIO)
      \i &nbsp;
 \row \i TQT_NO_ASYNC_IMAGE_IO
-     \i Asynchronous Image I/O and GIF image support (\l QImageDecoder, ...)
+     \i Asynchronous Image I/O and GIF image support (\l TQImageDecoder, ...)
      \i &nbsp;
 \row \i TQT_NO_MOVIE
      \i Animation support (\l QMovie)

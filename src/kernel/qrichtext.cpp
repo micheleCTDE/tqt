@@ -52,7 +52,7 @@
 #include "ntqfileinfo.h"
 #include "ntqstylesheet.h"
 #include "ntqmime.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqdragobject.h"
 #include "ntqpaintdevicemetrics.h"
 #include "ntqpainter.h"

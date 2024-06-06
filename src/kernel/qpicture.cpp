@@ -44,7 +44,7 @@
 
 #include "ntqpainter.h"
 #include "ntqpixmap.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqfile.h"
 #include "ntqdatastream.h"
 #include "ntqpaintdevicemetrics.h"

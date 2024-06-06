@@ -58,7 +58,7 @@
 #include "ntqdatetime.h"
 #include "ntqtooltip.h"
 #include "ntqwmatrix.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqscrollbar.h"
 #include "ntqstyle.h"
 #include "ntqbitmap.h"

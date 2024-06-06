@@ -42,7 +42,7 @@
 #define TQPNGIO_H
 
 #ifndef QT_H
-#include "ntqimage.h"
+#include "tqimage.h"
 #endif // QT_H
 
 #ifndef TQT_NO_IMAGEIO_PNG

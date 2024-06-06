@@ -13,7 +13,7 @@
 #include <ntqpainter.h>
 #include <ntqcheckbox.h>
 #include <ntqvbox.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include "printpreview.h"
 
 

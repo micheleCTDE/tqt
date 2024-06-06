@@ -7,7 +7,7 @@
 #include <ntqpainter.h>
 #include <ntqprinter.h>
 #include <ntqlabel.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqprogressdialog.h>
 #include "canvas.h"
 

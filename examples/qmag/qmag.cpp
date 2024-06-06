@@ -10,7 +10,7 @@
 #include <ntqcombobox.h>
 #include <ntqpushbutton.h>
 #include <ntqpixmap.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqlabel.h>
 #include <ntqfiledialog.h>
 #include <ntqregexp.h>

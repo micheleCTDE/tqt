@@ -1283,7 +1283,7 @@ SeeAlso: ???
 Feature: IMAGEFORMATPLUGIN
 Section: Images
 Requires: COMPONENT IMAGEIO
-Name: QImageFormatPlugin
+Name: TQImageFormatPlugin
 SeeAlso: ???
 
 

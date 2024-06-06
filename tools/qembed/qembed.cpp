@@ -22,7 +22,7 @@
 #include <tqptrlist.h>
 #include <ntqtextstream.h>
 #include <ntqdatetime.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqdict.h>
 #include <ntqdir.h>
 #include <ctype.h>
@@ -96,7 +96,7 @@ int main( int argc, char **argv )
 	TQString arg = (*it);
 	if ( arg == "--images" ) {
 	    if ( !images ) {
-		out << "#include <ntqimage.h>\n";
+		out << "#include <tqimage.h>\n";
 		out << "#include <ntqdict.h>\n";
 		images = TRUE;
 	    }

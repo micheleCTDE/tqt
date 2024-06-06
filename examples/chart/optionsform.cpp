@@ -4,7 +4,7 @@
 #include <ntqcombobox.h>
 #include <ntqfontdialog.h>
 #include <ntqframe.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
 #include <ntqpushbutton.h>

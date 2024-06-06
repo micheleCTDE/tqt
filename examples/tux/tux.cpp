@@ -1,6 +1,6 @@
 #include <ntqapplication.h>
 #include <tqwidget.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqpixmap.h>
 #include <ntqbitmap.h>
 #include <ntqfile.h>

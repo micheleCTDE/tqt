@@ -1,4 +1,4 @@
-#include <ntqimageformatplugin.h>
+#include <tqimageformatplugin.h>
 
 #ifndef TQT_NO_IMAGEFORMATPLUGIN
 

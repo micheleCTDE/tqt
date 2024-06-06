@@ -50,7 +50,7 @@
 #include "ntqdatetime.h"
 #include "private/qapplication_p.h"
 #include "ntqtooltip.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqtimer.h"
 #include "ntqpainter.h"
 #include "ntqstyle.h"

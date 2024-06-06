@@ -2,7 +2,7 @@
 #include <ntqmessagebox.h>
 #include <ntqmenubar.h>
 #include <ntqapplication.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 
 #include "canvas.h"
 

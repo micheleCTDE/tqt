@@ -45,7 +45,7 @@
 #include "project.h"
 
 #include <ntqapplication.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqpainter.h>
 #include <ntqlabel.h>
 #include <ntqlineedit.h>

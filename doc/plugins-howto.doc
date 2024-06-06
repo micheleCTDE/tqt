@@ -61,7 +61,7 @@ by default in the standard plugin directory.
 \i Base Class
 \i Default Path
 \row
-\i \l QImageFormatPlugin
+\i \l TQImageFormatPlugin
 \i \c{pluginsbase/imageformats} <sup>*</sup>
 \row
 \i \l TQSqlDriverPlugin

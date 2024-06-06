@@ -454,7 +454,7 @@ font etc. This function does exactly that.
             p.<a href="#begin">begin</a>(&amp;pm, this);
             // ... potentially flickering paint operation ...
             p.<a href="#end">end</a>();
-            <a href="ntqimage.html#bitBlt">bitBlt</a>(this, 0, 0, &amp;pm);
+            <a href="tqimage.html#bitBlt">bitBlt</a>(this, 0, 0, &amp;pm);
         }
     </pre>
  
@@ -606,7 +606,7 @@ Draws an ellipse with center at <em>(x + w/2, y + h/2)</em> and size <em>(w, h)<
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Draws the ellipse that fits inside rectangle <em>r</em>.
 
-<h3 class=fn>void <a name="drawImage"></a>TQPainter::drawImage ( int&nbsp;x, int&nbsp;y, const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image, int&nbsp;sx = 0, int&nbsp;sy = 0, int&nbsp;sw = -1, int&nbsp;sh = -1, int&nbsp;conversionFlags = 0 )
+<h3 class=fn>void <a name="drawImage"></a>TQPainter::drawImage ( int&nbsp;x, int&nbsp;y, const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp;&nbsp;image, int&nbsp;sx = 0, int&nbsp;sy = 0, int&nbsp;sw = -1, int&nbsp;sh = -1, int&nbsp;conversionFlags = 0 )
 </h3>
 Draws at (<em>x</em>, <em>y</em>) the <em>sw</em> by <em>sh</em> area of pixels from (<em>sx</em>, <em>sy</em>) in <em>image</em>, using <em>conversionFlags</em> if the image
 needs to be converted to a pixmap. The default value for <em>conversionFlags</em> is 0; see convertFromImage() for information about
@@ -618,12 +618,12 @@ if device() is a <a href="ntqprinter.html">TQPrinter</a> or <a href="ntqpicture.
 <p> <p>See also <a href="#drawPixmap">drawPixmap</a>() and <a href="ntqpixmap.html#convertFromImage">TQPixmap::convertFromImage</a>().
 
 <p>Example: <a href="canvas-example.html#x2941">canvas/canvas.cpp</a>.
-<h3 class=fn>void <a name="drawImage-2"></a>TQPainter::drawImage ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;, const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp;, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;sr, int&nbsp;conversionFlags = 0 )
+<h3 class=fn>void <a name="drawImage-2"></a>TQPainter::drawImage ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;, const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp;, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;sr, int&nbsp;conversionFlags = 0 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Draws the rectangle <em>sr</em> from the image at the given point.
 
-<h3 class=fn>void <a name="drawImage-3"></a>TQPainter::drawImage ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;p, const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp;&nbsp;i, int&nbsp;conversion_flags = 0 )
+<h3 class=fn>void <a name="drawImage-3"></a>TQPainter::drawImage ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;p, const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp;&nbsp;i, int&nbsp;conversion_flags = 0 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Draws the image <em>i</em> at point <em>p</em>.
@@ -631,7 +631,7 @@ This is an overloaded member function, provided for convenience. It behaves esse
 result (e.g. converting from 32-bit to 8-bit), use the <em>conversion_flags</em> to specify how you'd prefer this to happen.
 <p> <p>See also <a href="ntqt.html#ImageConversionFlags-enum">TQt::ImageConversionFlags</a>.
 
-<h3 class=fn>void <a name="drawImage-4"></a>TQPainter::drawImage ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="ntqimage.html">TQImage</a>&nbsp;&amp;&nbsp;i )
+<h3 class=fn>void <a name="drawImage-4"></a>TQPainter::drawImage ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="tqimage.html">TQImage</a>&nbsp;&amp;&nbsp;i )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Draws the image <em>i</em> into the rectangle <em>r</em>. The image will be
@@ -710,7 +710,7 @@ The default, (-1, -1), means all the way to the bottom right of
 the pixmap.
 <p> Currently the mask of the pixmap or it's alpha channel are ignored
 when painting on a <a href="ntqprinter.html">TQPrinter</a>.
-<p> <p>See also <a href="ntqimage.html#bitBlt">bitBlt</a>() and <a href="ntqpixmap.html#setMask">TQPixmap::setMask</a>().
+<p> <p>See also <a href="tqimage.html#bitBlt">bitBlt</a>() and <a href="ntqpixmap.html#setMask">TQPixmap::setMask</a>().
 
 <p>Examples: <a href="grapher-nsplugin-example.html#x2758">grapher/grapher.cpp</a>, <a href="picture-example.html#x114">picture/picture.cpp</a>, <a href="qdir-example.html#x1832">qdir/qdir.cpp</a>, <a href="qmag-example.html#x1782">qmag/qmag.cpp</a>, <a href="showimg-example.html#x1337">showimg/showimg.cpp</a>, <a href="tutorial1-10.html#x2350">t10/cannon.cpp</a>, and <a href="xform-example.html#x1235">xform/xform.cpp</a>.
 <h3 class=fn>void <a name="drawPixmap-2"></a>TQPainter::drawPixmap ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;p, const&nbsp;<a href="ntqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;pm, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;sr )

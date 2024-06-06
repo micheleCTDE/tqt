@@ -41,7 +41,7 @@
 #include "ntqgl.h"
 #include "ntqpixmap.h"
 #include "ntqpaintdevicemetrics.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqcleanuphandler.h"
 #include "tqptrdict.h"
 

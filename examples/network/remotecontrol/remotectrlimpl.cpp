@@ -5,7 +5,7 @@
 #include <ntqsocket.h>
 #include <ntqfiledialog.h>
 #include <ntqcolordialog.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 
 RemoteCtrlImpl::RemoteCtrlImpl( TQSocket *s )
 {

@@ -180,14 +180,14 @@ wince-* {
 	message( ...removing plugin stuff... (not permanent) )
 	HEADERS -= $$TOOLS_CPP/qcomlibrary.h \
 		   $$KERNEL_CPP/ntqgplugin.h \
-		   $$KERNEL_CPP/ntqimageformatplugin.h \
+		   $$KERNEL_CPP/tqimageformatplugin.h \
 		   $$STYLES_CPP/ntqstyleplugin.h \
 		   $$CODECS_CPP/ntqtextcodecplugin.h \
 		   $$WIDGETS_CPP/tqwidgetplugin.h
 
 	SOURCES -= $$TOOLS_CPP/qcomlibrary.cpp \
 		   $$KERNEL_CPP/qgplugin.cpp \
-		   $$KERNEL_CPP/qimageformatplugin.cpp \
+		   $$KERNEL_CPP/tqimageformatplugin.cpp \
 		   $$STYLES_CPP/qstyleplugin.cpp \
 		   $$CODECS_CPP/qtextcodecplugin.cpp \
 		   $$WIDGETS_CPP/tqwidgetplugin.cpp 

@@ -47,7 +47,7 @@ class TQImageDragData;
 
 #ifndef QT_H
 #include "tqobject.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqstrlist.h"
 #include "ntqcolor.h"
 #endif // QT_H

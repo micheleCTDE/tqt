@@ -9,7 +9,7 @@
 
 #include "application.h"
 
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqpixmap.h>
 #include <ntqtoolbar.h>
 #include <ntqtoolbutton.h>

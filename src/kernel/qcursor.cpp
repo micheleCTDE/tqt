@@ -43,7 +43,7 @@
 #ifndef TQT_NO_CURSOR
 
 #include "ntqbitmap.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqdatastream.h"
 
 

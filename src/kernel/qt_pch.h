@@ -28,7 +28,7 @@
 #include <ntqcursor.h>
 #include <ntqdatetime.h>
 #include <ntqglobal.h>
-#include <ntqimage.h>
+#include <tqimage.h>
 #include <ntqmetaobject.h>  // All moc genereated code has this include
 #include <tqobject.h>
 #include <ntqpainter.h>

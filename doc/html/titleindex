@@ -512,22 +512,22 @@ QIconView Class | ntqiconview.html
 QIconView Member List | qiconview-members.html
 QIconViewItem Class | qiconviewitem.html
 QIconViewItem Member List | qiconviewitem-members.html
-TQImage Class | ntqimage.html
-TQImage Member List | qimage-members.html
-QImageConsumer Class | qimageconsumer.html
-QImageConsumer Member List | qimageconsumer-members.html
-QImageDecoder Class | qimagedecoder.html
-QImageDecoder Member List | qimagedecoder-members.html
-QImageDrag Class | qimagedrag.html
-QImageDrag Member List | qimagedrag-members.html
-QImageFormat Class | qimageformat.html
-QImageFormat Member List | qimageformat-members.html
-QImageFormatPlugin Class | ntqimageformatplugin.html
-QImageFormatPlugin Member List | qimageformatplugin-members.html
-QImageFormatType Class | qimageformattype.html
-QImageFormatType Member List | qimageformattype-members.html
-QImageIO Class | qimageio.html
-QImageIO Member List | qimageio-members.html
+TQImage Class | tqimage.html
+TQImage Member List | tqimage-members.html
+TQImageConsumer Class | tqimageconsumer.html
+TQImageConsumer Member List | tqimageconsumer-members.html
+TQImageDecoder Class | tqimagedecoder.html
+TQImageDecoder Member List | tqimagedecoder-members.html
+TQImageDrag Class | tqimagedrag.html
+TQImageDrag Member List | tqimagedrag-members.html
+TQImageFormat Class | tqimageformat.html
+TQImageFormat Member List | tqimageformat-members.html
+TQImageFormatPlugin Class | tqimageformatplugin.html
+TQImageFormatPlugin Member List | tqimageformatplugin-members.html
+TQImageFormatType Class | tqimageformattype.html
+TQImageFormatType Member List | tqimageformattype-members.html
+TQImageIO Class | tqimageio.html
+TQImageIO Member List | tqimageio-members.html
 QInputDialog Class | ntqinputdialog.html
 QInputDialog Member List | qinputdialog-members.html
 QIntCache Class | ntqintcache.html
@@ -1256,8 +1256,8 @@ ntqhostaddress.h Include File | qhostaddress-h.html
 ntqhttp.h Include File | qhttp-h.html
 ntqiconset.h Include File | qiconset-h.html
 ntqiconview.h Include File | qiconview-h.html
-ntqimage.h Include File | qimage-h.html
-ntqimageformatplugin.h Include File | qimageformatplugin-h.html
+tqimage.h Include File | tqimage-h.html
+tqimageformatplugin.h Include File | tqimageformatplugin-h.html
 ntqinputdialog.h Include File | qinputdialog-h.html
 ntqintcache.h Include File | qintcache-h.html
 ntqintdict.h Include File | qintdict-h.html

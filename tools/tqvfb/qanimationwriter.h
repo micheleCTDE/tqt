@@ -34,7 +34,7 @@
 #ifndef TQANIMATIONWRITER_H
 #define TQANIMATIONWRITER_H
 
-#include <ntqimage.h>
+#include <tqimage.h>
 
 class TQAnimationWriterData;
 

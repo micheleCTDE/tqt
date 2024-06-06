@@ -105,8 +105,8 @@
 #include <ntqhttp.h>
 #include <ntqaction.h>
 #include "ntqbuffer.h"
-#include "ntqimage.h"
-#include <ntqimageformatplugin.h>
+#include "tqimage.h"
+#include <tqimageformatplugin.h>
 #include "ntqlineedit.h"
 #include <ntqintcache.h>
 #include "ntqintdict.h"
@@ -278,7 +278,7 @@
 #include <private/qucom_p.h>
 #include "private/qgfxdriverinterface_p.h"
 #include "private/qcom_p.h"
-#include "private/qimageformatinterface_p.h"
+#include "private/tqimageformatinterface_p.h"
 #include "private/qisciicodec_p.h"
 #include "private/qkbddriverinterface_p.h"
 #include "private/qlayoutengine_p.h"

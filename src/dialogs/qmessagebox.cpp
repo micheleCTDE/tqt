@@ -45,7 +45,7 @@
 #include "ntqaccel.h"
 #include "ntqlabel.h"
 #include "ntqpushbutton.h"
-#include "ntqimage.h"
+#include "tqimage.h"
 #include "ntqapplication.h"
 #include "ntqstyle.h"
 #include "tqobjectlist.h"
