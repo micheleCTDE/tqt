@@ -34,7 +34,7 @@
 #include <ntqpainter.h>
 #include <ntqpixmap.h>
 #include <qplatformdefs.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqstring.h>
 #include <ntqstringlist.h>
 #include <ntqstyle.h>

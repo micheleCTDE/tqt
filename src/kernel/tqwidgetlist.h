@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqwidget.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #endif // QT_H
 
 class TQ_EXPORT TQWidgetList : public TQPtrList<TQWidget>

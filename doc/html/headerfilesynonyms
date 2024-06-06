@@ -126,8 +126,8 @@ qnplugin.h ntqnp.h
 tqobjectlistiterator.h tqobjectlist.h
 qcolorgroup.h ntqpalette.h
 qpngimagepacker.h ntqpngio.h
-qptrdictiterator.h ntqptrdict.h
-qptrlistiterator.h ntqptrlist.h
+tqptrdictiterator.h tqptrdict.h
+tqptrlistiterator.h tqptrlist.h
 qhebrewcodec.h ntqrtlcodec.h
 tqsqlfieldinfo.h tqsqlfield.h
 tqsqlrecordinfo.h tqsqlrecord.h

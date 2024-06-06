@@ -41,7 +41,7 @@
 	  - (QInputContext): Add 'parent' arg
 	
 	* src/kernel/ntqinputcontext.h
-	  - Exclude ntqptrlist.h when compile with Qt4
+	  - Exclude qptrlist.h when compile with Qt4
 	  - (struct QInputContextMenu): Exclude member variables when compile
 	    with Qt4
 	  - (QInputContext): Add 'parent' arg

@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "ntqscrollview.h"
 #include "ntqpixmap.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqbrush.h"
 #include "ntqpen.h"
 #include "tqvaluelist.h"

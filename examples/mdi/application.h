@@ -11,7 +11,7 @@
 #define APPLICATION_H
 
 #include <ntqmainwindow.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 
 class TQTextEdit;
 class TQToolBar;

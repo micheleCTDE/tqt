@@ -40,7 +40,7 @@
 #include "actiondnd.h"
 
 #include <tqwidget.h>
-#include <ntqptrdict.h>
+#include <tqptrdict.h>
 #include <ntqpixmap.h>
 #include <tqwidgetlist.h>
 #include <tqmap.h>

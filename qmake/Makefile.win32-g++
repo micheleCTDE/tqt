@@ -20,7 +20,7 @@ OBJS=project.o main.o makefile.o unixmake.o unixmake2.o borland_bmake.o mingw_ma
 
 #qt code
 QTOBJS=qstring.o quuid.o qtextstream.o qiodevice.o qglobal.o qgdict.o qcstring.o qdatastream.o \
- 	qgarray.o qbuffer.o qglist.o qptrcollection.o qfile.o qfile_win.o qregexp.o qgvector.o \
+ 	qgarray.o qbuffer.o qglist.o tqptrcollection.o qfile.o qfile_win.o qregexp.o qgvector.o \
  	qgcache.o qbitarray.o qdir.o qfileinfo_win.o qdir_win.o qfileinfo.o qdatetime.o \
  	qstringlist.o tqmap.o qlibrary.o qlibrary_win.o qconfig.o qsettings.o qsettings_win.o qunicodetables.o \
 	qlocale.o
@@ -88,8 +88,8 @@ qbuffer.o: ..\src\tools\qbuffer.cpp
 qglist.o: ..\src\tools\qglist.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qglist.cpp
 
-qptrcollection.o: ..\src\tools\qptrcollection.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qptrcollection.cpp
+tqptrcollection.o: ..\src\tools\tqptrcollection.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqptrcollection.cpp
 
 qfile.o: ..\src\tools\qfile.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qfile.cpp

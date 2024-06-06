@@ -5,7 +5,7 @@
     \ingroup collection
     \ingroup tools
 
-    A TQObjectList is a \link ntqptrlist.html
+    A TQObjectList is a \link tqptrlist.html
     TQPtrList\<TQObject\>\endlink. The list can be traversed using
     inherited functions, e.g. getFirst(), next(), etc., or using a
     TQObjectListIterator iterator.
@@ -60,7 +60,7 @@
     \ingroup collection
     \ingroup tools
 
-    A TQObjectListIterator iterator is a \link qptrlistiterator.html
+    A TQObjectListIterator iterator is a \link tqptrlistiterator.html
     TQPtrListIterator\<TQObject\>\endlink.
 
     See \l TQObject::queryList() for an example of use.

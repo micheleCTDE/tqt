@@ -8,7 +8,7 @@
 #include <ntqpixmap.h>
 #include <ntqmenubar.h>
 #include <ntqpushbutton.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqmessagebox.h>
 
 // Include some C library functions.

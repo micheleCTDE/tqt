@@ -38,7 +38,7 @@
 #include <ntqstring.h>
 #include <ntqstringlist.h>
 #include <tqmap.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqsizepolicy.h>
 #include <ntqsize.h>
 #include <tqwidgetlist.h>

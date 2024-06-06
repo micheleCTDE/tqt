@@ -18,7 +18,7 @@
 #include "ntqglobal.h"
 #include "ntqfeatures.h"
 #include "ntqshared.h"
-#include "ntqptrcollection.h"
+#include "tqptrcollection.h"
 #include "ntqglist.h"
 #include "tqobjectdefs.h"
 #include "ntqnamespace.h"
@@ -26,7 +26,7 @@
 #include "ntqmemarray.h"
 #include "ntqcstring.h"
 #include "ntqstring.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqiodevice.h"
 #include "ntqkeysequence.h"
 #include "ntqwindowdefs.h"
@@ -135,7 +135,7 @@
 #include <ntqmotifplusstyle.h>
 #include <ntqcdestyle.h>
 #include <ntqmovie.h>
-#include "ntqptrvector.h"
+#include "tqptrvector.h"
 #include "ntqmutex.h"
 #include <ntqnetwork.h>
 #include <ntqftp.h>
@@ -164,10 +164,10 @@
 #include <ntqprocess.h>
 #include "ntqprogressbar.h"
 #include <ntqasciicache.h>
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include <ntqcleanuphandler.h>
-#include <ntqptrqueue.h>
-#include <ntqptrstack.h>
+#include <tqptrqueue.h>
+#include <tqptrstack.h>
 #include "ntqstylesheet.h"
 #include <ntqpushbutton.h>
 #include <ntqradiobutton.h>

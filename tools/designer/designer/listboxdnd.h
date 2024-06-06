@@ -34,7 +34,7 @@
 #ifndef LISTBOXDND_H
 #define LISTBOXDND_H
 
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqlistbox.h>
 #include "listdnd.h"
 

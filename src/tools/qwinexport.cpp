@@ -22,8 +22,8 @@
 #include <ntqlibrary.h>
 #include <tqmap.h>
 #include <ntqmemarray.h>
-#include <ntqptrlist.h>
-#include <ntqptrvector.h>
+#include <tqptrlist.h>
+#include <tqptrvector.h>
 #include <ntqstring.h>
 #include <tqvaluelist.h>
 #include <tqvaluevector.h>

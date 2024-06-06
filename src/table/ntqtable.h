@@ -44,10 +44,10 @@
 #ifndef QT_H
 #include "ntqscrollview.h"
 #include "ntqpixmap.h"
-#include "ntqptrvector.h"
+#include "tqptrvector.h"
 #include "ntqheader.h"
 #include "ntqmemarray.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqguardedptr.h"
 #include "ntqshared.h"
 #include "ntqintdict.h"

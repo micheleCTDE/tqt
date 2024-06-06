@@ -1,6 +1,6 @@
 #include <ntqtextcodecplugin.h>
 #include <ntqtextcodec.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqapplication.h>
 
 #include <ntqgb18030codec.h>

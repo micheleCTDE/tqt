@@ -36,7 +36,7 @@
 
 #include <tqwidget.h>
 #include <ntqintdict.h>
-#include <ntqptrdict.h>
+#include <tqptrdict.h>
 
 class TQMouseEvent;
 class FormWindow;

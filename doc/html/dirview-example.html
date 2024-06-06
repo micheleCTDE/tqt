@@ -577,8 +577,8 @@ static const int autoopenTime = 750;
 
         e-&gt;<a href="qdragmoveevent.html#accept">accept</a>();
 
-<a name="x1699"></a>        for ( uint i = 0; i &lt; lst.<a href="ntqptrlist.html#count">count</a>(); ++i ) {
-<a name="x1709"></a><a name="x1697"></a><a name="x1664"></a>            <a href="ntqstring.html">TQString</a> filename = TQDir::<a href="ntqdir.html#convertSeparators">convertSeparators</a>(TQUriDrag::<a href="quridrag.html#uriToLocalFile">uriToLocalFile</a>(lst.<a href="ntqptrlist.html#at">at</a>(i)));
+<a name="x1699"></a>        for ( uint i = 0; i &lt; lst.<a href="tqptrlist.html#count">count</a>(); ++i ) {
+<a name="x1709"></a><a name="x1697"></a><a name="x1664"></a>            <a href="ntqstring.html">TQString</a> filename = TQDir::<a href="ntqdir.html#convertSeparators">convertSeparators</a>(TQUriDrag::<a href="quridrag.html#uriToLocalFile">uriToLocalFile</a>(lst.<a href="tqptrlist.html#at">at</a>(i)));
             str += filename + "\n";
         }
         str += TQString( "\nTo\n\n   %1" )
@@ -720,7 +720,7 @@ int main( int argc, char ** argv )
 <a name="x1716"></a>    mw.<a href="ntqlistview.html#setTreeStepSize">setTreeStepSize</a>( 20 );
 
 <a name="x1712"></a>    const TQFileInfoList* roots = TQDir::<a href="ntqdir.html#drives">drives</a>();
-    <a href="qptrlistiterator.html">TQPtrListIterator</a>&lt;TQFileInfo&gt; i(*roots);
+    <a href="tqptrlistiterator.html">TQPtrListIterator</a>&lt;TQFileInfo&gt; i(*roots);
     <a href="ntqfileinfo.html">TQFileInfo</a>* fi;
     while ( (fi = *i) ) {
         ++i;

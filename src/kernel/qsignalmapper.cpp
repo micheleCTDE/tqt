@@ -40,7 +40,7 @@
 
 #include "ntqsignalmapper.h"
 #ifndef TQT_NO_SIGNALMAPPER
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 
 struct TQSignalMapperRec {
     TQSignalMapperRec()

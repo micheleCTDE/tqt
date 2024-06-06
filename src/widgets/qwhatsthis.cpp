@@ -43,7 +43,7 @@
 #include "ntqpixmap.h"
 #include "ntqpainter.h"
 #include "ntqtimer.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include "ntqtoolbutton.h"
 #include "ntqshared.h"
 #include "ntqcursor.h"

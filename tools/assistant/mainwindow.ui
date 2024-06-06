@@ -596,7 +596,7 @@
     <include location="global" impldecl="in implementation">ntqsettings.h</include>
     <include location="global" impldecl="in implementation">ntqcheckbox.h</include>
     <include location="local" impldecl="in implementation">tabbedbrowser.h</include>
-    <include location="global" impldecl="in declaration">ntqptrlist.h</include>
+    <include location="global" impldecl="in declaration">tqptrlist.h</include>
     <include location="global" impldecl="in declaration">ntqguardedptr.h</include>
     <include location="global" impldecl="in declaration">tqmap.h</include>
     <include location="local" impldecl="in declaration">finddialog.h</include>

@@ -43,7 +43,7 @@
 #include "tqwidget.h"
 #include "tqwidgetlist.h"
 #include "tqwidgetintdict.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include "ntqfocusdata.h"
 #include "ntqcursor.h"
 #include "ntqpixmap.h"

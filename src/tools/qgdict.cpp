@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqgdict.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqstring.h"
 #include "ntqdatastream.h"
 #include <ctype.h>

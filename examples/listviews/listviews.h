@@ -14,7 +14,7 @@
 #include <ntqstring.h>
 #include <tqobject.h>
 #include <ntqdatetime.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqlistview.h>
 
 class TQListView;

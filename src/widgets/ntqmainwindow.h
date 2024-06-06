@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqwidget.h"
 #include "ntqtoolbar.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqtextstream.h"
 #endif // QT_H
 

@@ -40,7 +40,7 @@
 #include <ntqmenubar.h>
 #include <ntqpixmap.h>
 #include <ntqpopupmenu.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqtoolbar.h>
 #include <ntqguardedptr.h>
 #include "../shared/widgetdatabase.h"

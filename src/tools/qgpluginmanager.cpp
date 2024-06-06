@@ -287,7 +287,7 @@ static int similarity( const TQString& s1, const TQString& s2 )
 
 
 
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 
 TQGPluginManager::TQGPluginManager( const TQUuid& id, const TQStringList& paths, const TQString &suffix, bool cs )
     : interfaceId( id ), plugDict( 17, cs ), casesens( cs ), autounload( TRUE )

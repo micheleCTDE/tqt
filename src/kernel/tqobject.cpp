@@ -47,7 +47,7 @@
 #include "ntqmetaobject.h"
 #include <private/qucom_p.h>
 #include "qucomextra_p.h"
-#include "ntqptrvector.h"
+#include "tqptrvector.h"
 
 // TQStyleControlElementData
 #include "ntqstyle.h"

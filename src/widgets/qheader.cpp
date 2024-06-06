@@ -44,7 +44,7 @@
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
 #include "ntqbitarray.h"
-#include "ntqptrvector.h"
+#include "tqptrvector.h"
 #include "ntqapplication.h"
 #include "ntqstyle.h"
 

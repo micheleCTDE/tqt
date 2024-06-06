@@ -132,7 +132,7 @@ private:	// Disabled copy constructor and operator=
 #endif
 };
 
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 typedef TQPtrList<TQMenuItem>	 TQMenuItemList;
 typedef TQPtrListIterator<TQMenuItem> TQMenuItemListIt;
 

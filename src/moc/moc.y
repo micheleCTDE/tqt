@@ -64,7 +64,7 @@ void yyerror( const char *msg );
 #include "ntqdict.h"
 #include "ntqfile.h"
 #include "ntqdir.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqregexp.h"
 #include "ntqstrlist.h"
 #ifdef MOC_MWERKS_PLUGIN

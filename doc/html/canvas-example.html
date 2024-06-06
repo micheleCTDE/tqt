@@ -223,15 +223,15 @@ public:
     NodeItem( <a href="tqcanvas.html">TQCanvas</a> *canvas );
     ~NodeItem() {}
 
-    void addInEdge( EdgeItem *edge ) { inList.<a href="ntqptrlist.html#append">append</a>( edge ); }
-    void addOutEdge( EdgeItem *edge ) { outList.<a href="ntqptrlist.html#append">append</a>( edge ); }
+    void addInEdge( EdgeItem *edge ) { inList.<a href="tqptrlist.html#append">append</a>( edge ); }
+    void addOutEdge( EdgeItem *edge ) { outList.<a href="tqptrlist.html#append">append</a>( edge ); }
 
     void moveBy(double dx, double dy);
 
     //    TQPoint center() { return boundingRect().center(); }
 private:
-    <a href="ntqptrlist.html">TQPtrList</a>&lt;EdgeItem&gt; inList;
-    <a href="ntqptrlist.html">TQPtrList</a>&lt;EdgeItem&gt; outList;
+    <a href="tqptrlist.html">TQPtrList</a>&lt;EdgeItem&gt; inList;
+    <a href="tqptrlist.html">TQPtrList</a>&lt;EdgeItem&gt; outList;
 };
 
 
@@ -271,14 +271,14 @@ void NodeItem::<a href="tqcanvasitem.html#moveBy">moveBy</a>(double dx, double d
 {
     TQCanvasEllipse::<a href="tqcanvasitem.html#moveBy">moveBy</a>( dx, dy );
 
-    <a href="qptrlistiterator.html">TQPtrListIterator</a>&lt;EdgeItem&gt; it1( inList );
+    <a href="tqptrlistiterator.html">TQPtrListIterator</a>&lt;EdgeItem&gt; it1( inList );
     EdgeItem *edge;
-<a name="x2949"></a>    while (( edge = it1.<a href="qptrlistiterator.html#current">current</a>() )) {
+<a name="x2949"></a>    while (( edge = it1.<a href="tqptrlistiterator.html#current">current</a>() )) {
         ++it1;
         edge-&gt;setToPoint( int(<a href="tqwidget.html#x">x</a>()), int(<a href="tqcanvasitem.html#y">y</a>()) );
     }
-    <a href="qptrlistiterator.html">TQPtrListIterator</a>&lt;EdgeItem&gt; it2( outList );
-    while (( edge = it2.<a href="qptrlistiterator.html#current">current</a>() )) {
+    <a href="tqptrlistiterator.html">TQPtrListIterator</a>&lt;EdgeItem&gt; it2( outList );
+    while (( edge = it2.<a href="tqptrlistiterator.html#current">current</a>() )) {
         ++it2;
         edge-&gt;setFromPoint( int(<a href="tqcanvasitem.html#x">x</a>()), int(<a href="tqcanvasitem.html#y">y</a>()) );
     }

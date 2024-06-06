@@ -46,7 +46,7 @@
 #include <tqobjectlist.h>
 #include <ntqlabel.h>
 #include <ntqwizard.h>
-#include <ntqptrdict.h>
+#include <tqptrdict.h>
 #include <ntqpushbutton.h>
 #include <ntqtoolbutton.h>
 #include <ntqcheckbox.h>

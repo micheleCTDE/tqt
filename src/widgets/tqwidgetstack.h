@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "ntqframe.h"
 #include "ntqintdict.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #endif // QT_H
 
 #ifndef TQT_NO_WIDGETSTACK

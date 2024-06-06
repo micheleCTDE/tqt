@@ -42,7 +42,7 @@
 #define TQGDICT_H
 
 #ifndef QT_H
-#include "ntqptrcollection.h"
+#include "tqptrcollection.h"
 #include "ntqstring.h"
 #endif // QT_H
 

@@ -125,7 +125,7 @@ private:
 #if defined(TQ_WS_WIN)
 
 #ifndef QT_H
-#include "ntqptrlist.h" // down here for GCC 2.7.* compatibility
+#include "tqptrlist.h" // down here for GCC 2.7.* compatibility
 #endif // QT_H
 
 /*
@@ -161,7 +161,7 @@ public:
 #if defined(TQ_WS_MAC)
 
 #ifndef QT_H
-#include "ntqptrlist.h" // down here for GCC 2.7.* compatibility
+#include "tqptrlist.h" // down here for GCC 2.7.* compatibility
 #endif // QT_H
 
 /*

@@ -71,7 +71,7 @@
 #include "ntqcursor.h"
 #include "ntqregexp.h"
 #include "ntqpopupmenu.h"
-#include "ntqptrstack.h"
+#include "tqptrstack.h"
 #include "ntqmetaobject.h"
 #include "ntqtextbrowser.h"
 #include <private/qucom_p.h>

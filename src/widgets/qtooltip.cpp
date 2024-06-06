@@ -39,7 +39,7 @@
 #include "ntqtooltip.h"
 #ifndef TQT_NO_TOOLTIP
 #include "ntqlabel.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include "ntqapplication.h"
 #include "ntqguardedptr.h"
 #include "ntqtimer.h"

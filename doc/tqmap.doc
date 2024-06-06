@@ -60,7 +60,7 @@
     dictionary with keys of type Key and values of type Data. TQMap
     does not store pointers to the members of the map; instead, it
     holds a copy of every member. For this reason, TQMap is
-    value-based, whereas QPtrList and QDict are pointer-based.
+    value-based, whereas TQPtrList and QDict are pointer-based.
 
     TQMap contains and manages a collection of objects of type Data
     with associated key values of type Key and provides iterators that

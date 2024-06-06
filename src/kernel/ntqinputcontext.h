@@ -43,7 +43,7 @@
 #include "ntqglobal.h"
 #include "ntqevent.h"
 #include "ntqstring.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #endif
 
 class TQWidget;

@@ -82,7 +82,7 @@
 #include "ntqpainter.h"
 #include "ntqpopupmenu.h"
 #include "ntqprogressbar.h"
-#include "ntqptrvector.h"
+#include "tqptrvector.h"
 #include "ntqpushbutton.h"
 #include "ntqregexp.h"
 #include "ntqsplitter.h"

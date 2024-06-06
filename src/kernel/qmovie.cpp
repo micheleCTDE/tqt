@@ -42,7 +42,7 @@
 
 #include "ntqtimer.h"
 #include "ntqpainter.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqbitmap.h"
 #include "ntqmovie.h"
 #include "ntqfile.h"

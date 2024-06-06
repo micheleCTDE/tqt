@@ -45,7 +45,7 @@
 #include "tqwidget.h"
 #include "tqwidgetlist.h"
 #include "tqwidgetintdict.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include "ntqcleanuphandler.h"
 
 #include "ntqtranslator.h"

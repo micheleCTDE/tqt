@@ -49,7 +49,7 @@ Inherits TQWidget.
 .BI "int \fBcount\fR () const"
 .br
 .ti -1c
-.BI "QPtrList<QDockWindow> \fBdockWindowList\fR () const"
+.BI "TQPtrList<QDockWindow> \fBdockWindowList\fR () const"
 .br
 .ti -1c
 .BI "bool \fBisDockWindowAccepted\fR ( QDockWindow * dw )"
@@ -144,7 +144,7 @@ Destroys the dock area and all the dock windows docked in the dock area.
 Does not affect any floating dock windows or dock windows in other dock areas, even if they first appeared in this dock area. Floating dock windows are effectively top level windows and are not child windows of the dock area. When a floating dock window is docked (dragged into a dock area) its parent becomes the dock area.
 .SH "int QDockArea::count () const"
 Returns the number of dock windows in the dock area. See the "count" property for details.
-.SH "QPtrList<QDockWindow> QDockArea::dockWindowList () const"
+.SH "TQPtrList<QDockWindow> QDockArea::dockWindowList () const"
 Returns a list of the dock windows in the dock area.
 .SH "HandlePosition QDockArea::handlePosition () const"
 Returns where the dock window splitter handle is placed in the dock area. See the "handlePosition" property for details.

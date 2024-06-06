@@ -37,11 +37,11 @@
 #include <ntqfeatures.h>
 #include <ntqvariant.h>
 #include <ntqlistview.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqguardedptr.h>
 #include <ntqtabwidget.h>
 #include <ntqmodules.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqlayout.h>
 #include <ntqcheckbox.h>
 #include <ntqcombobox.h>

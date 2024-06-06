@@ -117,7 +117,7 @@ private:
 #include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="qpaintdevicemetrics-h.html">ntqpaintdevicemetrics.h</a>&gt;
-#include &lt;<a href="qptrlist-h.html">ntqptrlist.h</a>&gt;
+#include &lt;<a href="tqptrlist-h.html">tqptrlist.h</a>&gt;
 #include &lt;<a href="qfontdialog-h.html">ntqfontdialog.h</a>&gt;
 
 #include &lt;<a href="qtextcodec-h.html">ntqtextcodec.h</a>&gt;
@@ -205,12 +205,12 @@ Editor::~Editor()
 void <a name="f236"></a>Editor::rebuildCodecList()
 {
     delete codecList;
-    codecList = new <a href="ntqptrlist.html">TQPtrList</a>&lt;TQTextCodec&gt;;
+    codecList = new <a href="tqptrlist.html">TQPtrList</a>&lt;TQTextCodec&gt;;
     <a href="ntqtextcodec.html">TQTextCodec</a> *codec;
     int i;
 <a name="x392"></a>    for (i = 0; (codec = TQTextCodec::<a href="ntqtextcodec.html#codecForIndex">codecForIndex</a>(i)); i++)
-<a name="x387"></a>        codecList-&gt;<a href="ntqptrlist.html#append">append</a>( codec );
-<a name="x389"></a>    int n = codecList-&gt;<a href="ntqptrlist.html#count">count</a>();
+<a name="x387"></a>        codecList-&gt;<a href="tqptrlist.html#append">append</a>( codec );
+<a name="x389"></a>    int n = codecList-&gt;<a href="tqptrlist.html#count">count</a>();
     for (int pm=0; pm&lt;2; pm++) {
         <a href="ntqpopupmenu.html">TQPopupMenu</a>* menu = pm ? open_as : save_as;
 <a name="x370"></a>        menu-&gt;<a href="ntqmenudata.html#clear">clear</a>();
@@ -224,7 +224,7 @@ void <a name="f236"></a>Editor::rebuildCodecList()
         if ( pm )
             menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "[guess]", Guess );
         for ( i = 0; i &lt; n; i++ )
-<a name="x388"></a>            menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( codecList-&gt;<a href="ntqptrlist.html#at">at</a>(i)-&gt;name(), Codec + i );
+<a name="x388"></a>            menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( codecList-&gt;<a href="tqptrlist.html#at">at</a>(i)-&gt;name(), Codec + i );
     }
 }
 
@@ -260,7 +260,7 @@ void Editor::load( const <a href="ntqstring.html">TQString</a>&amp; fileName, in
 
     <a href="ntqtextstream.html">TQTextStream</a> t(&amp;f);
     if ( code &gt;= Codec )
-<a name="x402"></a>        t.<a href="ntqtextstream.html#setCodec">setCodec</a>( codecList-&gt;<a href="ntqptrlist.html#at">at</a>(code-Codec) );
+<a name="x402"></a>        t.<a href="ntqtextstream.html#setCodec">setCodec</a>( codecList-&gt;<a href="tqptrlist.html#at">at</a>(code-Codec) );
     else if ( code == Uni )
 <a name="x403"></a>        t.<a href="ntqtextstream.html#setEncoding">setEncoding</a>( TQTextStream::Unicode );
     else if ( code == MBug )
@@ -360,7 +360,7 @@ bool <a name="f243"></a>Editor::saveAs( const <a href="ntqstring.html">TQString<
     }
     <a href="ntqtextstream.html">TQTextStream</a> t(&amp;f);
     if ( code &gt;= Codec )
-        t.<a href="ntqtextstream.html#setCodec">setCodec</a>( codecList-&gt;<a href="ntqptrlist.html#at">at</a>(code-Codec) );
+        t.<a href="ntqtextstream.html#setCodec">setCodec</a>( codecList-&gt;<a href="tqptrlist.html#at">at</a>(code-Codec) );
     else if ( code == Uni )
         t.<a href="ntqtextstream.html#setEncoding">setEncoding</a>( TQTextStream::Unicode );
     else if ( code == MBug )

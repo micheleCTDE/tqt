@@ -42,7 +42,7 @@
 #define TQGCACHE_H
 
 #ifndef QT_H
-#include "ntqptrcollection.h"
+#include "tqptrcollection.h"
 #include "ntqglist.h"
 #include "ntqgdict.h"
 #endif // QT_H

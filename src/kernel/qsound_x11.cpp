@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_SOUND
 
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include "ntqsocketnotifier.h"
 #include "ntqapplication.h"
 

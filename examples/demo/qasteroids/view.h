@@ -8,7 +8,7 @@
 #define __AST_VIEW_H__
 
 #include <tqwidget.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqintdict.h>
 #include <ntqtimer.h>
 #include <tqcanvas.h>

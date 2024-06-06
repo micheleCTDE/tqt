@@ -49,7 +49,7 @@
 #include "ntqmemarray.h"
 #include "tqobjectlist.h"
 #include "ntqpainter.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqstyle.h"
 
 const uint Default = QT_QSPLITTER_DEFAULT;

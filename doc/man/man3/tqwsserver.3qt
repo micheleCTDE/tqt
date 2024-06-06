@@ -41,7 +41,7 @@ QWSServer \- Server-specific functionality in Qt/Embedded
 .BI "QWSWindow * \fBwindowAt\fR ( const QPoint & pos )"
 .br
 .ti -1c
-.BI "const QPtrList<QWSWindow> & \fBclientWindows\fR ()"
+.BI "const TQPtrList<QWSWindow> & \fBclientWindows\fR ()"
 .br
 .ti -1c
 .BI "void \fBopenMouse\fR ()"
@@ -206,7 +206,7 @@ Construct a QWSServer object.
 The \fIflags\fR are used for keyboard and mouse setting. The server's parent is \fIparent\fR and it is called \fIname\fR.
 .SH "QWSServer::~QWSServer ()"
 Destruct QWSServer
-.SH "const QPtrList<QWSWindow> & QWSServer::clientWindows ()"
+.SH "const TQPtrList<QWSWindow> & QWSServer::clientWindows ()"
 Returns the list of top-level windows. This list will change as applications add and remove wigdets so it should not be stored for future use. The windows are sorted in stacking order from top-most to bottom-most.
 .SH "void QWSServer::closeKeyboard ()"
 Closes keyboard device(s).

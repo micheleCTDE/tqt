@@ -72,11 +72,11 @@ Construct an instance of a QListViewItemIterator, with either a QListView* or a 
 .PP
 A QListViewItemIterator iterates over all the items from its starting point. This means that it always makes the first child of the current item the new current item. If there is no child, the next sibling becomes the new current item; and if there is no next sibling, the next sibling of the parent becomes current.
 .PP
-The following example creates a list of all the items that have been selected by the user, storing pointers to the items in a QPtrList:
+The following example creates a list of all the items that have been selected by the user, storing pointers to the items in a TQPtrList:
 .PP
 .nf
 .br
-    QPtrList<QListViewItem> lst;
+    TQPtrList<QListViewItem> lst;
 .br
     QListViewItemIterator it( myListView );
 .br
@@ -96,7 +96,7 @@ An alternative approach is to use an IteratorFlag:
 .PP
 .nf
 .br
-    QPtrList<QListViewItem> lst;
+    TQPtrList<QListViewItem> lst;
 .br
     QListViewItemIterator it( myListView, QListViewItemIterator::Selected );
 .br

@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqobject.h"
 #include "ntqurl.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqnetworkprotocol.h"
 #include "ntqstringlist.h" // TQString->TQStringList conversion
 #endif // QT_H

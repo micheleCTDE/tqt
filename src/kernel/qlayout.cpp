@@ -44,7 +44,7 @@
 
 #include "ntqapplication.h"
 #include "tqwidget.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqsizepolicy.h"
 
 #include "qlayoutengine_p.h"

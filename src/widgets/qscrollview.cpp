@@ -47,7 +47,7 @@
 #include "ntqcursor.h"
 #include "ntqfocusdata.h"
 #include "ntqscrollview.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include "ntqapplication.h"
 #include "ntqtimer.h"
 #include "ntqstyle.h"

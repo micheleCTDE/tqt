@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include "dbconnectionsimpl.h"
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqgroupbox.h>
 #include <ntqlayout.h>
 #include "project.h"

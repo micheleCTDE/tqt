@@ -50,7 +50,7 @@
 #include "ntqregexp.h"
 #include "ntqtimer.h"
 #include "ntqfileinfo.h"
-#include "ntqptrdict.h" // binary compatibility
+#include "tqptrdict.h" // binary compatibility
 
 #ifndef TQT_NO_TEXTCODEC
 #include "ntqtextcodec.h"

@@ -697,22 +697,22 @@ QProgressBar Class | ntqprogressbar.html
 QProgressBar Member List | qprogressbar-members.html
 QProgressDialog Class | ntqprogressdialog.html
 QProgressDialog Member List | qprogressdialog-members.html
-QPtrCollection Class | ntqptrcollection.html
-QPtrCollection Member List | qptrcollection-members.html
-QPtrDict Class | ntqptrdict.html
-QPtrDict Member List | qptrdict-members.html
-QPtrDictIterator Class | qptrdictiterator.html
-QPtrDictIterator Member List | qptrdictiterator-members.html
-QPtrList Class | ntqptrlist.html
-QPtrList Member List | qptrlist-members.html
-QPtrListIterator Class | qptrlistiterator.html
-QPtrListIterator Member List | qptrlistiterator-members.html
-QPtrQueue Class | ntqptrqueue.html
-QPtrQueue Member List | qptrqueue-members.html
-QPtrStack Class | ntqptrstack.html
-QPtrStack Member List | qptrstack-members.html
-QPtrVector Class | ntqptrvector.html
-QPtrVector Member List | qptrvector-members.html
+TQPtrCollection Class | tqptrcollection.html
+TQPtrCollection Member List | tqptrcollection-members.html
+TQPtrDict Class | tqptrdict.html
+TQPtrDict Member List | tqptrdict-members.html
+TQPtrDictIterator Class | tqptrdictiterator.html
+TQPtrDictIterator Member List | tqptrdictiterator-members.html
+TQPtrList Class | tqptrlist.html
+TQPtrList Member List | tqptrlist-members.html
+TQPtrListIterator Class | tqptrlistiterator.html
+TQPtrListIterator Member List | tqptrlistiterator-members.html
+TQPtrQueue Class | tqptrqueue.html
+TQPtrQueue Member List | tqptrqueue-members.html
+TQPtrStack Class | tqptrstack.html
+TQPtrStack Member List | tqptrstack-members.html
+TQPtrVector Class | tqptrvector.html
+TQPtrVector Member List | tqptrvector-members.html
 QPushButton Class | ntqpushbutton.html
 QPushButton Member List | qpushbutton-members.html
 QRadioButton Class | ntqradiobutton.html
@@ -1321,12 +1321,12 @@ ntqprinter.h Include File | qprinter-h.html
 ntqprocess.h Include File | qprocess-h.html
 ntqprogressbar.h Include File | qprogressbar-h.html
 ntqprogressdialog.h Include File | qprogressdialog-h.html
-ntqptrcollection.h Include File | qptrcollection-h.html
-ntqptrdict.h Include File | qptrdict-h.html
-ntqptrlist.h Include File | qptrlist-h.html
-ntqptrqueue.h Include File | qptrqueue-h.html
-ntqptrstack.h Include File | qptrstack-h.html
-ntqptrvector.h Include File | qptrvector-h.html
+tqptrcollection.h Include File | tqptrcollection-h.html
+tqptrdict.h Include File | tqptrdict-h.html
+tqptrlist.h Include File | tqptrlist-h.html
+tqptrqueue.h Include File | tqptrqueue-h.html
+tqptrstack.h Include File | tqptrstack-h.html
+tqptrvector.h Include File | tqptrvector-h.html
 ntqpushbutton.h Include File | qpushbutton-h.html
 ntqradiobutton.h Include File | qradiobutton-h.html
 ntqrangecontrol.h Include File | qrangecontrol-h.html

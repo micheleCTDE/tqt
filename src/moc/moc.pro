@@ -13,7 +13,7 @@ DEPENDPATH	+= $$QT_SOURCE_TREE/include ../tools .
 LIBS		=
 OBJECTS_DIR	= .
 SOURCES		= ../tools/qbuffer.cpp	    \
-		  ../tools/qptrcollection.cpp  \
+		  ../tools/tqptrcollection.cpp  \
 		  ../tools/qcstring.cpp	    \
 		  ../tools/qdatastream.cpp  \
 		  ../tools/qdatetime.cpp    \

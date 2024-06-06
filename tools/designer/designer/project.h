@@ -38,14 +38,14 @@
 
 #include <ntqstring.h>
 #include <ntqstringlist.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <tqmap.h>
 #include <private/qpluginmanager_p.h>
 #include "../interfaces/projectsettingsiface.h"
 #include "sourcefile.h"
 #include "formfile.h"
 #include <tqobjectlist.h>
-#include <ntqptrdict.h>
+#include <tqptrdict.h>
 #include "formfile.h"
 
 class TQObjectList;

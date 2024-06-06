@@ -81,7 +81,7 @@ Implementation:
 #include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
 #include &lt;<a href="qmenubar-h.html">ntqmenubar.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
-#include &lt;<a href="qptrlist-h.html">ntqptrlist.h</a>&gt;
+#include &lt;<a href="tqptrlist-h.html">tqptrlist.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 
 // Include some C library functions.
@@ -263,12 +263,12 @@ void <a name="f566"></a>Graph::paintBar(TQPaintEvent* event)
         return;
     }
 
-    <a href="ntqptrlist.html">TQPtrList</a>&lt;GraphModel::Datum&gt;&amp; data = model.graphData();
+    <a href="tqptrlist.html">TQPtrList</a>&lt;GraphModel::Datum&gt;&amp; data = model.graphData();
 
     double max = 0.0;
 
-<a name="x2772"></a>    for (GraphModel::Datum* rowdata = data.<a href="ntqptrlist.html#first">first</a>();
-<a name="x2773"></a>        rowdata; rowdata = data.<a href="ntqptrlist.html#next">next</a>())
+<a name="x2772"></a>    for (GraphModel::Datum* rowdata = data.<a href="tqptrlist.html#first">first</a>();
+<a name="x2773"></a>        rowdata; rowdata = data.<a href="tqptrlist.html#next">next</a>())
     {
         if (rowdata[0].dbl &gt; max) max = rowdata[0].dbl;
     }
@@ -280,20 +280,20 @@ void <a name="f566"></a>Graph::paintBar(TQPaintEvent* event)
 
 <a name="x2762"></a>    p.<a href="ntqpainter.html#setClipRect">setClipRect</a>(event-&gt;rect());
 
-<a name="x2771"></a>    if ( w &gt; data.<a href="ntqptrlist.html#count">count</a>() ) {
+<a name="x2771"></a>    if ( w &gt; data.<a href="tqptrlist.html#count">count</a>() ) {
         // More pixels than data
         int x = 0;
         int i = 0;
         <a href="ntqfontmetrics.html">TQFontMetrics</a> fm=<a href="tqwidget.html#fontMetrics">fontMetrics</a>();
 <a name="x2741"></a>        int fh = fm.<a href="ntqfontmetrics.html#height">height</a>();
 
-        for (GraphModel::Datum* rowdata = data.<a href="ntqptrlist.html#first">first</a>();
-            rowdata; rowdata = data.<a href="ntqptrlist.html#next">next</a>())
+        for (GraphModel::Datum* rowdata = data.<a href="tqptrlist.html#first">first</a>();
+            rowdata; rowdata = data.<a href="tqptrlist.html#next">next</a>())
         {
             <a href="ntqcolor.html">TQColor</a> c;
-<a name="x2740"></a>            c.<a href="ntqcolor.html#setHsv">setHsv</a>( (i * 255)/data.<a href="ntqptrlist.html#count">count</a>(), 255, 255 );// rainbow effect
+<a name="x2740"></a>            c.<a href="ntqcolor.html#setHsv">setHsv</a>( (i * 255)/data.<a href="tqptrlist.html#count">count</a>(), 255, 255 );// rainbow effect
             p.<a href="ntqpainter.html#setBrush">setBrush</a>(c);
-            int bw = (w-w/4-x)/(data.<a href="ntqptrlist.html#count">count</a>()-i);
+            int bw = (w-w/4-x)/(data.<a href="tqptrlist.html#count">count</a>()-i);
             int bh = int((h-h/4-1)*rowdata[0].dbl/max);
             p.<a href="ntqpainter.html#drawRect">drawRect</a>( w/8+x, h-h/8-1-bh, bw, bh );
 
@@ -306,10 +306,10 @@ void <a name="f566"></a>Graph::paintBar(TQPaintEvent* event)
         int i = 0;
         double av = 0.0;
         int n = 0;
-        for (GraphModel::Datum* rowdata = data.<a href="ntqptrlist.html#first">first</a>(); rowdata;
-            rowdata = data.<a href="ntqptrlist.html#next">next</a>())
+        for (GraphModel::Datum* rowdata = data.<a href="tqptrlist.html#first">first</a>(); rowdata;
+            rowdata = data.<a href="tqptrlist.html#next">next</a>())
         {
-            int bx = i*w/data.<a href="ntqptrlist.html#count">count</a>();
+            int bx = i*w/data.<a href="tqptrlist.html#count">count</a>();
 
             if (bx &gt; x) {
                 <a href="ntqcolor.html">TQColor</a> c;
@@ -339,14 +339,14 @@ void <a name="f567"></a>Graph::paintPie(TQPaintEvent* event)
         return;
     }
 
-    <a href="ntqptrlist.html">TQPtrList</a>&lt;GraphModel::Datum&gt;&amp; data = model.graphData();
+    <a href="tqptrlist.html">TQPtrList</a>&lt;GraphModel::Datum&gt;&amp; data = model.graphData();
 
     double total = 0.0;
 
     GraphModel::Datum* rowdata;
 
-    for (rowdata = data.<a href="ntqptrlist.html#first">first</a>();
-        rowdata; rowdata = data.<a href="ntqptrlist.html#next">next</a>())
+    for (rowdata = data.<a href="tqptrlist.html#first">first</a>();
+        rowdata; rowdata = data.<a href="tqptrlist.html#next">next</a>())
     {
         total += rowdata[0].dbl;
     }
@@ -371,12 +371,12 @@ void <a name="f567"></a>Graph::paintPie(TQPaintEvent* event)
 
     int i = 0;
 
-    for (rowdata = data.<a href="ntqptrlist.html#first">first</a>();
-        rowdata; rowdata = data.<a href="ntqptrlist.html#next">next</a>())
+    for (rowdata = data.<a href="tqptrlist.html#first">first</a>();
+        rowdata; rowdata = data.<a href="tqptrlist.html#next">next</a>())
     {
         <a href="ntqcolor.html">TQColor</a> c;
 
-        c.<a href="ntqcolor.html#setHsv">setHsv</a>( ( i * 255)/data.<a href="ntqptrlist.html#count">count</a>(), 255, 255 );// rainbow effect
+        c.<a href="ntqcolor.html#setHsv">setHsv</a>( ( i * 255)/data.<a href="tqptrlist.html#count">count</a>(), 255, 255 );// rainbow effect
         p.<a href="ntqpainter.html#setBrush">setBrush</a>( c );                        // solid fill with color c
 
         int a = int(( rowdata[0].dbl * 360.0 ) / total * 16.0 + 0.5);
@@ -388,8 +388,8 @@ void <a name="f567"></a>Graph::paintPie(TQPaintEvent* event)
     if (model.colType(1) == GraphModel::Label) {
         double apos = (pieRotation-90)*M_PI/180;
 
-        for (rowdata = data.<a href="ntqptrlist.html#first">first</a>();
-            rowdata; rowdata = data.<a href="ntqptrlist.html#next">next</a>())
+        for (rowdata = data.<a href="tqptrlist.html#first">first</a>();
+            rowdata; rowdata = data.<a href="tqptrlist.html#next">next</a>())
         {
             double a = rowdata[0].dbl * 360 / total * M_PI / 180;
             int x = int(cos(apos+a/2)*w*5/16 + w/2 + 0.5);
@@ -471,12 +471,12 @@ private:
     // Grapher is a GraphModel, so it implements the pure virtual
     // functions of that class.
     //
-    <a href="ntqptrlist.html">TQPtrList</a>&lt;Datum&gt;&amp; graphData();
+    <a href="tqptrlist.html">TQPtrList</a>&lt;Datum&gt;&amp; graphData();
     ColType colType(int col) const;
     int nCols() const;
 
     void consumeLine();
-    <a href="ntqptrlist.html">TQPtrList</a>&lt;Datum&gt; data;
+    <a href="tqptrlist.html">TQPtrList</a>&lt;Datum&gt; data;
     <a href="ntqbuffer.html">TQBuffer</a> line;
     int ncols;
     ColType *coltype;
@@ -490,7 +490,7 @@ private slots:
 
 <a name="f570"></a>Grapher::Grapher()
 {
-<a name="x2769"></a>    data.<a href="ntqptrcollection.html#setAutoDelete">setAutoDelete</a>(TRUE);
+<a name="x2769"></a>    data.<a href="tqptrcollection.html#setAutoDelete">setAutoDelete</a>(TRUE);
     ncols = 0;
 <a name="x2743"></a>    line.<a href="ntqiodevice.html#open">open</a>(IO_WriteOnly|IO_Truncate);
 }
@@ -547,8 +547,8 @@ void <a name="f574"></a>Grapher::consumeLine()
 
     if (ncols == 0 ) {
         ncols=0;
-        <a href="ntqptrlist.html">TQPtrList</a>&lt;ColType&gt; typelist;
-        typelist.<a href="ntqptrcollection.html#setAutoDelete">setAutoDelete</a>(TRUE);
+        <a href="tqptrlist.html">TQPtrList</a>&lt;ColType&gt; typelist;
+        typelist.<a href="tqptrcollection.html#setAutoDelete">setAutoDelete</a>(TRUE);
         do {
             <a href="ntqstring.html">TQString</a> typestr;
             ts &gt;&gt; typestr &gt;&gt; ws;
@@ -558,10 +558,10 @@ void <a name="f574"></a>Grapher::consumeLine()
             } else if ( typestr == "label" ) {
                 t = new ColType(Label);
             }
-<a name="x2770"></a>            if (t) typelist.<a href="ntqptrlist.html#append">append</a>(t);
+<a name="x2770"></a>            if (t) typelist.<a href="tqptrlist.html#append">append</a>(t);
 <a name="x2774"></a>        } while (!ts.<a href="ntqtextstream.html#atEnd">atEnd</a>());
         coltype = new ColType[ncols];
-        for (ColType* t = typelist.<a href="ntqptrlist.html#first">first</a>(); t; t = typelist.<a href="ntqptrlist.html#next">next</a>()) {
+        for (ColType* t = typelist.<a href="tqptrlist.html#first">first</a>(); t; t = typelist.<a href="tqptrlist.html#next">next</a>()) {
             coltype[ncols++] = *t;
         }
     } else {
@@ -585,7 +585,7 @@ void <a name="f574"></a>Grapher::consumeLine()
             col++;
         }
 
-        data.<a href="ntqptrlist.html#append">append</a>(rowdata);
+        data.<a href="tqptrlist.html#append">append</a>(rowdata);
     }
 
     line.<a href="ntqiodevice.html#close">close</a>();

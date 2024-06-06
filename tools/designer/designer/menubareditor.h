@@ -35,7 +35,7 @@
 #define MENUBAREDITOR_H
 
 #include <ntqmenubar.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 
 class PopupMenuEditor;
 class MenuBarEditor;

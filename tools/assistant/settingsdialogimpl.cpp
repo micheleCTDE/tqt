@@ -46,7 +46,7 @@
 #include <ntqlistbox.h>
 #include <ntqlistview.h>
 #include <ntqmessagebox.h>
-#include <ntqptrstack.h>
+#include <tqptrstack.h>
 #include <ntqsettings.h>
 #include <ntqtimer.h>
 #include <ntqtoolbutton.h>

@@ -52,7 +52,7 @@
 #include "ntqstrlist.h"
 #include "ntqpixmap.h"
 #include "ntqapplication.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include "ntqtimer.h"
 #include "ntqstringlist.h"
 #include "ntqstyle.h"

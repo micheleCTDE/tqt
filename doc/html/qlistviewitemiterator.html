@@ -72,21 +72,21 @@ sibling, the next sibling of the parent becomes current.
 been selected by the user, storing pointers to the items in a
 TQPtrList:
 <pre>
-    <a href="ntqptrlist.html">TQPtrList</a>&lt;TQListViewItem&gt; lst;
+    <a href="tqptrlist.html">TQPtrList</a>&lt;TQListViewItem&gt; lst;
     TQListViewItemIterator it( myListView );
     while ( it.<a href="#current">current</a>() ) {
         if ( it.<a href="#current">current</a>()-&gt;isSelected() )
-            lst.<a href="ntqptrlist.html#append">append</a>( it.<a href="#current">current</a>() );
+            lst.<a href="tqptrlist.html#append">append</a>( it.<a href="#current">current</a>() );
         ++it;
     }
     </pre>
  
 <p> An alternative approach is to use an <a href="#IteratorFlag-enum">IteratorFlag</a>:
 <pre>
-    <a href="ntqptrlist.html">TQPtrList</a>&lt;TQListViewItem&gt; lst;
+    <a href="tqptrlist.html">TQPtrList</a>&lt;TQListViewItem&gt; lst;
     TQListViewItemIterator it( myListView, TQListViewItemIterator::<a href="#IteratorFlag-enum">Selected</a> );
     while ( it.<a href="#current">current</a>() ) {
-        lst.<a href="ntqptrlist.html#append">append</a>( it.<a href="#current">current</a>() );
+        lst.<a href="tqptrlist.html#append">append</a>( it.<a href="#current">current</a>() );
         ++it;
     }
     </pre>

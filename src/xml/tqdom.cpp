@@ -43,7 +43,7 @@
 #ifndef TQT_NO_DOM
 
 #include "tqxml.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqdict.h"
 #include "ntqtextstream.h"
 #include "ntqtextcodec.h"

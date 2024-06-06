@@ -42,7 +42,7 @@
 #define TQTEXTBROWSER_H
 
 #ifndef QT_H
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqpixmap.h"
 #include "ntqcolor.h"
 #include "ntqtextedit.h"

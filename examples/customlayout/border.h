@@ -15,7 +15,7 @@
 #define BORDER_H
 
 #include <ntqlayout.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 
 class BorderWidgetItem : public TQWidgetItem
 {

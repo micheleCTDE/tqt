@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqstring.h"
-#include "ntqptrvector.h"
+#include "tqptrvector.h"
 #include "ntqdatastream.h"
 #endif // QT_H
 

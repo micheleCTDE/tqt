@@ -5805,189 +5805,189 @@
     <section ref="qprogressdialog-members.html" title="List of All Member Functions"/>
     <section ref="qprogressdialog-h.html" title="Header File"/>
 </section>
-<section ref="ntqptrcollection.html" title="QPtrCollection Class Reference">
-    <keyword ref="ntqptrcollection.html">QPtrCollection</keyword>
-    <keyword ref="ntqptrcollection.html#Item">Item</keyword>
-    <keyword ref="ntqptrcollection.html#autoDelete">autoDelete</keyword>
-    <keyword ref="ntqptrcollection.html#clear">clear</keyword>
-    <keyword ref="ntqptrcollection.html#count">count</keyword>
-    <keyword ref="ntqptrcollection.html#deleteItem">deleteItem</keyword>
-    <keyword ref="ntqptrcollection.html#newItem">newItem</keyword>
-    <keyword ref="ntqptrcollection.html#setAutoDelete">setAutoDelete</keyword>
-    <keyword ref="ntqptrcollection.html#~QPtrCollection">~QPtrCollection</keyword>
-    <section ref="qptrcollection-members.html" title="List of All Member Functions"/>
-    <section ref="qptrcollection-h.html" title="Header File"/>
+<section ref="tqptrcollection.html" title="TQPtrCollection Class Reference">
+    <keyword ref="tqptrcollection.html">TQPtrCollection</keyword>
+    <keyword ref="tqptrcollection.html#Item">Item</keyword>
+    <keyword ref="tqptrcollection.html#autoDelete">autoDelete</keyword>
+    <keyword ref="tqptrcollection.html#clear">clear</keyword>
+    <keyword ref="tqptrcollection.html#count">count</keyword>
+    <keyword ref="tqptrcollection.html#deleteItem">deleteItem</keyword>
+    <keyword ref="tqptrcollection.html#newItem">newItem</keyword>
+    <keyword ref="tqptrcollection.html#setAutoDelete">setAutoDelete</keyword>
+    <keyword ref="tqptrcollection.html#~TQPtrCollection">~TQPtrCollection</keyword>
+    <section ref="tqptrcollection-members.html" title="List of All Member Functions"/>
+    <section ref="tqptrcollection-h.html" title="Header File"/>
 </section>
-<section ref="ntqptrdict.html" title="QPtrDict Class Reference">
-    <keyword ref="ntqptrdict.html">QPtrDict</keyword>
-    <keyword ref="ntqptrdict.html#clear">clear</keyword>
-    <keyword ref="ntqptrdict.html#count">count</keyword>
-    <keyword ref="ntqptrdict.html#find">find</keyword>
-    <keyword ref="ntqptrdict.html#insert">insert</keyword>
-    <keyword ref="ntqptrdict.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqptrdict.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqptrdict.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqptrdict.html#read">read</keyword>
-    <keyword ref="ntqptrdict.html#remove">remove</keyword>
-    <keyword ref="ntqptrdict.html#replace">replace</keyword>
-    <keyword ref="ntqptrdict.html#resize">resize</keyword>
-    <keyword ref="ntqptrdict.html#size">size</keyword>
-    <keyword ref="ntqptrdict.html#statistics">statistics</keyword>
-    <keyword ref="ntqptrdict.html#take">take</keyword>
-    <keyword ref="ntqptrdict.html#write">write</keyword>
-    <keyword ref="ntqptrdict.html#~QPtrDict">~QPtrDict</keyword>
-    <section ref="qptrdict-members.html" title="List of All Member Functions"/>
-    <section ref="qptrdict-h.html" title="Header File"/>
+<section ref="tqptrdict.html" title="TQPtrDict Class Reference">
+    <keyword ref="tqptrdict.html">TQPtrDict</keyword>
+    <keyword ref="tqptrdict.html#clear">clear</keyword>
+    <keyword ref="tqptrdict.html#count">count</keyword>
+    <keyword ref="tqptrdict.html#find">find</keyword>
+    <keyword ref="tqptrdict.html#insert">insert</keyword>
+    <keyword ref="tqptrdict.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqptrdict.html#operator-eq">operator=</keyword>
+    <keyword ref="tqptrdict.html#operator[]">operator[]</keyword>
+    <keyword ref="tqptrdict.html#read">read</keyword>
+    <keyword ref="tqptrdict.html#remove">remove</keyword>
+    <keyword ref="tqptrdict.html#replace">replace</keyword>
+    <keyword ref="tqptrdict.html#resize">resize</keyword>
+    <keyword ref="tqptrdict.html#size">size</keyword>
+    <keyword ref="tqptrdict.html#statistics">statistics</keyword>
+    <keyword ref="tqptrdict.html#take">take</keyword>
+    <keyword ref="tqptrdict.html#write">write</keyword>
+    <keyword ref="tqptrdict.html#~TQPtrDict">~TQPtrDict</keyword>
+    <section ref="tqptrdict-members.html" title="List of All Member Functions"/>
+    <section ref="tqptrdict-h.html" title="Header File"/>
 </section>
-<section ref="qptrdictiterator.html" title="QPtrDictIterator Class Reference">
-    <keyword ref="qptrdictiterator.html">QPtrDictIterator</keyword>
-    <keyword ref="qptrdictiterator.html#count">count</keyword>
-    <keyword ref="qptrdictiterator.html#current">current</keyword>
-    <keyword ref="qptrdictiterator.html#currentKey">currentKey</keyword>
-    <keyword ref="qptrdictiterator.html#isEmpty">isEmpty</keyword>
-    <keyword ref="qptrdictiterator.html#operator-type-*">operator type *</keyword>
-    <keyword ref="qptrdictiterator.html#operator()">operator()</keyword>
-    <keyword ref="qptrdictiterator.html#operator++">operator++</keyword>
-    <keyword ref="qptrdictiterator.html#operator+-eq">operator+=</keyword>
-    <keyword ref="qptrdictiterator.html#toFirst">toFirst</keyword>
-    <keyword ref="qptrdictiterator.html#~QPtrDictIterator">~QPtrDictIterator</keyword>
-    <section ref="qptrdictiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qptrdict-h.html" title="Header File"/>
+<section ref="tqptrdictiterator.html" title="TQPtrDictIterator Class Reference">
+    <keyword ref="tqptrdictiterator.html">TQPtrDictIterator</keyword>
+    <keyword ref="tqptrdictiterator.html#count">count</keyword>
+    <keyword ref="tqptrdictiterator.html#current">current</keyword>
+    <keyword ref="tqptrdictiterator.html#currentKey">currentKey</keyword>
+    <keyword ref="tqptrdictiterator.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqptrdictiterator.html#operator-type-*">operator type *</keyword>
+    <keyword ref="tqptrdictiterator.html#operator()">operator()</keyword>
+    <keyword ref="tqptrdictiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqptrdictiterator.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqptrdictiterator.html#toFirst">toFirst</keyword>
+    <keyword ref="tqptrdictiterator.html#~TQPtrDictIterator">~TQPtrDictIterator</keyword>
+    <section ref="tqptrdictiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqptrdict-h.html" title="Header File"/>
 </section>
-<section ref="ntqptrlist.html" title="QPtrList Class Reference">
-    <keyword ref="ntqptrlist.html">QPtrList</keyword>
-    <keyword ref="ntqptrlist.html#append">append</keyword>
-    <keyword ref="ntqptrlist.html#at">at</keyword>
-    <keyword ref="ntqptrlist.html#clear">clear</keyword>
-    <keyword ref="ntqptrlist.html#compareItems">compareItems</keyword>
-    <keyword ref="ntqptrlist.html#contains">contains</keyword>
-    <keyword ref="ntqptrlist.html#containsRef">containsRef</keyword>
-    <keyword ref="ntqptrlist.html#count">count</keyword>
-    <keyword ref="ntqptrlist.html#current">current</keyword>
-    <keyword ref="ntqptrlist.html#currentNode">currentNode</keyword>
-    <keyword ref="ntqptrlist.html#find">find</keyword>
-    <keyword ref="ntqptrlist.html#findNext">findNext</keyword>
-    <keyword ref="ntqptrlist.html#findNextRef">findNextRef</keyword>
-    <keyword ref="ntqptrlist.html#findRef">findRef</keyword>
-    <keyword ref="ntqptrlist.html#first">first</keyword>
-    <keyword ref="ntqptrlist.html#getFirst">getFirst</keyword>
-    <keyword ref="ntqptrlist.html#getLast">getLast</keyword>
-    <keyword ref="ntqptrlist.html#inSort">inSort</keyword>
-    <keyword ref="ntqptrlist.html#insert">insert</keyword>
-    <keyword ref="ntqptrlist.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqptrlist.html#last">last</keyword>
-    <keyword ref="ntqptrlist.html#next">next</keyword>
-    <keyword ref="ntqptrlist.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqptrlist.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqptrlist.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqptrlist.html#prepend">prepend</keyword>
-    <keyword ref="ntqptrlist.html#prev">prev</keyword>
-    <keyword ref="ntqptrlist.html#read">read</keyword>
-    <keyword ref="ntqptrlist.html#remove">remove</keyword>
-    <keyword ref="ntqptrlist.html#removeFirst">removeFirst</keyword>
-    <keyword ref="ntqptrlist.html#removeLast">removeLast</keyword>
-    <keyword ref="ntqptrlist.html#removeNode">removeNode</keyword>
-    <keyword ref="ntqptrlist.html#removeRef">removeRef</keyword>
-    <keyword ref="ntqptrlist.html#replace">replace</keyword>
-    <keyword ref="ntqptrlist.html#sort">sort</keyword>
-    <keyword ref="ntqptrlist.html#take">take</keyword>
-    <keyword ref="ntqptrlist.html#takeNode">takeNode</keyword>
-    <keyword ref="ntqptrlist.html#toVector">toVector</keyword>
-    <keyword ref="ntqptrlist.html#write">write</keyword>
-    <keyword ref="ntqptrlist.html#~QPtrList">~QPtrList</keyword>
-    <section ref="qptrlist-members.html" title="List of All Member Functions"/>
-    <section ref="qptrlist-h.html" title="Header File"/>
+<section ref="tqptrlist.html" title="TQPtrList Class Reference">
+    <keyword ref="tqptrlist.html">TQPtrList</keyword>
+    <keyword ref="tqptrlist.html#append">append</keyword>
+    <keyword ref="tqptrlist.html#at">at</keyword>
+    <keyword ref="tqptrlist.html#clear">clear</keyword>
+    <keyword ref="tqptrlist.html#compareItems">compareItems</keyword>
+    <keyword ref="tqptrlist.html#contains">contains</keyword>
+    <keyword ref="tqptrlist.html#containsRef">containsRef</keyword>
+    <keyword ref="tqptrlist.html#count">count</keyword>
+    <keyword ref="tqptrlist.html#current">current</keyword>
+    <keyword ref="tqptrlist.html#currentNode">currentNode</keyword>
+    <keyword ref="tqptrlist.html#find">find</keyword>
+    <keyword ref="tqptrlist.html#findNext">findNext</keyword>
+    <keyword ref="tqptrlist.html#findNextRef">findNextRef</keyword>
+    <keyword ref="tqptrlist.html#findRef">findRef</keyword>
+    <keyword ref="tqptrlist.html#first">first</keyword>
+    <keyword ref="tqptrlist.html#getFirst">getFirst</keyword>
+    <keyword ref="tqptrlist.html#getLast">getLast</keyword>
+    <keyword ref="tqptrlist.html#inSort">inSort</keyword>
+    <keyword ref="tqptrlist.html#insert">insert</keyword>
+    <keyword ref="tqptrlist.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqptrlist.html#last">last</keyword>
+    <keyword ref="tqptrlist.html#next">next</keyword>
+    <keyword ref="tqptrlist.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqptrlist.html#operator-eq">operator=</keyword>
+    <keyword ref="tqptrlist.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqptrlist.html#prepend">prepend</keyword>
+    <keyword ref="tqptrlist.html#prev">prev</keyword>
+    <keyword ref="tqptrlist.html#read">read</keyword>
+    <keyword ref="tqptrlist.html#remove">remove</keyword>
+    <keyword ref="tqptrlist.html#removeFirst">removeFirst</keyword>
+    <keyword ref="tqptrlist.html#removeLast">removeLast</keyword>
+    <keyword ref="tqptrlist.html#removeNode">removeNode</keyword>
+    <keyword ref="tqptrlist.html#removeRef">removeRef</keyword>
+    <keyword ref="tqptrlist.html#replace">replace</keyword>
+    <keyword ref="tqptrlist.html#sort">sort</keyword>
+    <keyword ref="tqptrlist.html#take">take</keyword>
+    <keyword ref="tqptrlist.html#takeNode">takeNode</keyword>
+    <keyword ref="tqptrlist.html#toVector">toVector</keyword>
+    <keyword ref="tqptrlist.html#write">write</keyword>
+    <keyword ref="tqptrlist.html#~TQPtrList">~TQPtrList</keyword>
+    <section ref="tqptrlist-members.html" title="List of All Member Functions"/>
+    <section ref="tqptrlist-h.html" title="Header File"/>
 </section>
-<section ref="qptrlistiterator.html" title="QPtrListIterator Class Reference">
-    <keyword ref="qptrlistiterator.html">QPtrListIterator</keyword>
-    <keyword ref="qptrlistiterator.html#atFirst">atFirst</keyword>
-    <keyword ref="qptrlistiterator.html#atLast">atLast</keyword>
-    <keyword ref="qptrlistiterator.html#count">count</keyword>
-    <keyword ref="qptrlistiterator.html#current">current</keyword>
-    <keyword ref="qptrlistiterator.html#isEmpty">isEmpty</keyword>
-    <keyword ref="qptrlistiterator.html#operator-type-*">operator type *</keyword>
-    <keyword ref="qptrlistiterator.html#operator()">operator()</keyword>
-    <keyword ref="qptrlistiterator.html#operator*">operator*</keyword>
-    <keyword ref="qptrlistiterator.html#operator++">operator++</keyword>
-    <keyword ref="qptrlistiterator.html#operator+-eq">operator+=</keyword>
-    <keyword ref="qptrlistiterator.html#operator--">operator--</keyword>
-    <keyword ref="qptrlistiterator.html#operator--eq">operator-=</keyword>
-    <keyword ref="qptrlistiterator.html#operator-eq">operator=</keyword>
-    <keyword ref="qptrlistiterator.html#toFirst">toFirst</keyword>
-    <keyword ref="qptrlistiterator.html#toLast">toLast</keyword>
-    <keyword ref="qptrlistiterator.html#~QPtrListIterator">~QPtrListIterator</keyword>
-    <section ref="qptrlistiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qptrlist-h.html" title="Header File"/>
+<section ref="tqptrlistiterator.html" title="TQPtrListIterator Class Reference">
+    <keyword ref="tqptrlistiterator.html">TQPtrListIterator</keyword>
+    <keyword ref="tqptrlistiterator.html#atFirst">atFirst</keyword>
+    <keyword ref="tqptrlistiterator.html#atLast">atLast</keyword>
+    <keyword ref="tqptrlistiterator.html#count">count</keyword>
+    <keyword ref="tqptrlistiterator.html#current">current</keyword>
+    <keyword ref="tqptrlistiterator.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqptrlistiterator.html#operator-type-*">operator type *</keyword>
+    <keyword ref="tqptrlistiterator.html#operator()">operator()</keyword>
+    <keyword ref="tqptrlistiterator.html#operator*">operator*</keyword>
+    <keyword ref="tqptrlistiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqptrlistiterator.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqptrlistiterator.html#operator--">operator--</keyword>
+    <keyword ref="tqptrlistiterator.html#operator--eq">operator-=</keyword>
+    <keyword ref="tqptrlistiterator.html#operator-eq">operator=</keyword>
+    <keyword ref="tqptrlistiterator.html#toFirst">toFirst</keyword>
+    <keyword ref="tqptrlistiterator.html#toLast">toLast</keyword>
+    <keyword ref="tqptrlistiterator.html#~TQPtrListIterator">~TQPtrListIterator</keyword>
+    <section ref="tqptrlistiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqptrlist-h.html" title="Header File"/>
 </section>
-<section ref="ntqptrqueue.html" title="QPtrQueue Class Reference">
-    <keyword ref="ntqptrqueue.html">QPtrQueue</keyword>
-    <keyword ref="ntqptrqueue.html#autoDelete">autoDelete</keyword>
-    <keyword ref="ntqptrqueue.html#clear">clear</keyword>
-    <keyword ref="ntqptrqueue.html#count">count</keyword>
-    <keyword ref="ntqptrqueue.html#current">current</keyword>
-    <keyword ref="ntqptrqueue.html#dequeue">dequeue</keyword>
-    <keyword ref="ntqptrqueue.html#enqueue">enqueue</keyword>
-    <keyword ref="ntqptrqueue.html#head">head</keyword>
-    <keyword ref="ntqptrqueue.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqptrqueue.html#operator-type-*">operator type *</keyword>
-    <keyword ref="ntqptrqueue.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqptrqueue.html#read">read</keyword>
-    <keyword ref="ntqptrqueue.html#remove">remove</keyword>
-    <keyword ref="ntqptrqueue.html#setAutoDelete">setAutoDelete</keyword>
-    <keyword ref="ntqptrqueue.html#write">write</keyword>
-    <keyword ref="ntqptrqueue.html#~QPtrQueue">~QPtrQueue</keyword>
-    <section ref="qptrqueue-members.html" title="List of All Member Functions"/>
-    <section ref="qptrqueue-h.html" title="Header File"/>
+<section ref="tqptrqueue.html" title="TQPtrQueue Class Reference">
+    <keyword ref="tqptrqueue.html">TQPtrQueue</keyword>
+    <keyword ref="tqptrqueue.html#autoDelete">autoDelete</keyword>
+    <keyword ref="tqptrqueue.html#clear">clear</keyword>
+    <keyword ref="tqptrqueue.html#count">count</keyword>
+    <keyword ref="tqptrqueue.html#current">current</keyword>
+    <keyword ref="tqptrqueue.html#dequeue">dequeue</keyword>
+    <keyword ref="tqptrqueue.html#enqueue">enqueue</keyword>
+    <keyword ref="tqptrqueue.html#head">head</keyword>
+    <keyword ref="tqptrqueue.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqptrqueue.html#operator-type-*">operator type *</keyword>
+    <keyword ref="tqptrqueue.html#operator-eq">operator=</keyword>
+    <keyword ref="tqptrqueue.html#read">read</keyword>
+    <keyword ref="tqptrqueue.html#remove">remove</keyword>
+    <keyword ref="tqptrqueue.html#setAutoDelete">setAutoDelete</keyword>
+    <keyword ref="tqptrqueue.html#write">write</keyword>
+    <keyword ref="tqptrqueue.html#~TQPtrQueue">~TQPtrQueue</keyword>
+    <section ref="tqptrqueue-members.html" title="List of All Member Functions"/>
+    <section ref="tqptrqueue-h.html" title="Header File"/>
 </section>
-<section ref="ntqptrstack.html" title="QPtrStack Class Reference">
-    <keyword ref="ntqptrstack.html">QPtrStack</keyword>
-    <keyword ref="ntqptrstack.html#autoDelete">autoDelete</keyword>
-    <keyword ref="ntqptrstack.html#clear">clear</keyword>
-    <keyword ref="ntqptrstack.html#count">count</keyword>
-    <keyword ref="ntqptrstack.html#current">current</keyword>
-    <keyword ref="ntqptrstack.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqptrstack.html#operator-type-*">operator type *</keyword>
-    <keyword ref="ntqptrstack.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqptrstack.html#pop">pop</keyword>
-    <keyword ref="ntqptrstack.html#push">push</keyword>
-    <keyword ref="ntqptrstack.html#read">read</keyword>
-    <keyword ref="ntqptrstack.html#remove">remove</keyword>
-    <keyword ref="ntqptrstack.html#setAutoDelete">setAutoDelete</keyword>
-    <keyword ref="ntqptrstack.html#top">top</keyword>
-    <keyword ref="ntqptrstack.html#write">write</keyword>
-    <keyword ref="ntqptrstack.html#~QPtrStack">~QPtrStack</keyword>
-    <section ref="qptrstack-members.html" title="List of All Member Functions"/>
-    <section ref="qptrstack-h.html" title="Header File"/>
+<section ref="tqptrstack.html" title="TQPtrStack Class Reference">
+    <keyword ref="tqptrstack.html">TQPtrStack</keyword>
+    <keyword ref="tqptrstack.html#autoDelete">autoDelete</keyword>
+    <keyword ref="tqptrstack.html#clear">clear</keyword>
+    <keyword ref="tqptrstack.html#count">count</keyword>
+    <keyword ref="tqptrstack.html#current">current</keyword>
+    <keyword ref="tqptrstack.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqptrstack.html#operator-type-*">operator type *</keyword>
+    <keyword ref="tqptrstack.html#operator-eq">operator=</keyword>
+    <keyword ref="tqptrstack.html#pop">pop</keyword>
+    <keyword ref="tqptrstack.html#push">push</keyword>
+    <keyword ref="tqptrstack.html#read">read</keyword>
+    <keyword ref="tqptrstack.html#remove">remove</keyword>
+    <keyword ref="tqptrstack.html#setAutoDelete">setAutoDelete</keyword>
+    <keyword ref="tqptrstack.html#top">top</keyword>
+    <keyword ref="tqptrstack.html#write">write</keyword>
+    <keyword ref="tqptrstack.html#~TQPtrStack">~TQPtrStack</keyword>
+    <section ref="tqptrstack-members.html" title="List of All Member Functions"/>
+    <section ref="tqptrstack-h.html" title="Header File"/>
 </section>
-<section ref="ntqptrvector.html" title="QPtrVector Class Reference">
-    <keyword ref="ntqptrvector.html">QPtrVector</keyword>
-    <keyword ref="ntqptrvector.html#at">at</keyword>
-    <keyword ref="ntqptrvector.html#bsearch">bsearch</keyword>
-    <keyword ref="ntqptrvector.html#clear">clear</keyword>
-    <keyword ref="ntqptrvector.html#compareItems">compareItems</keyword>
-    <keyword ref="ntqptrvector.html#contains">contains</keyword>
-    <keyword ref="ntqptrvector.html#containsRef">containsRef</keyword>
-    <keyword ref="ntqptrvector.html#count">count</keyword>
-    <keyword ref="ntqptrvector.html#data">data</keyword>
-    <keyword ref="ntqptrvector.html#fill">fill</keyword>
-    <keyword ref="ntqptrvector.html#find">find</keyword>
-    <keyword ref="ntqptrvector.html#findRef">findRef</keyword>
-    <keyword ref="ntqptrvector.html#insert">insert</keyword>
-    <keyword ref="ntqptrvector.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqptrvector.html#isNull">isNull</keyword>
-    <keyword ref="ntqptrvector.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqptrvector.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqptrvector.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqptrvector.html#read">read</keyword>
-    <keyword ref="ntqptrvector.html#remove">remove</keyword>
-    <keyword ref="ntqptrvector.html#resize">resize</keyword>
-    <keyword ref="ntqptrvector.html#size">size</keyword>
-    <keyword ref="ntqptrvector.html#sort">sort</keyword>
-    <keyword ref="ntqptrvector.html#take">take</keyword>
-    <keyword ref="ntqptrvector.html#write">write</keyword>
-    <keyword ref="ntqptrvector.html#~QPtrVector">~QPtrVector</keyword>
-    <section ref="qptrvector-members.html" title="List of All Member Functions"/>
-    <section ref="qptrvector-h.html" title="Header File"/>
+<section ref="tqptrvector.html" title="TQPtrVector Class Reference">
+    <keyword ref="tqptrvector.html">TQPtrVector</keyword>
+    <keyword ref="tqptrvector.html#at">at</keyword>
+    <keyword ref="tqptrvector.html#bsearch">bsearch</keyword>
+    <keyword ref="tqptrvector.html#clear">clear</keyword>
+    <keyword ref="tqptrvector.html#compareItems">compareItems</keyword>
+    <keyword ref="tqptrvector.html#contains">contains</keyword>
+    <keyword ref="tqptrvector.html#containsRef">containsRef</keyword>
+    <keyword ref="tqptrvector.html#count">count</keyword>
+    <keyword ref="tqptrvector.html#data">data</keyword>
+    <keyword ref="tqptrvector.html#fill">fill</keyword>
+    <keyword ref="tqptrvector.html#find">find</keyword>
+    <keyword ref="tqptrvector.html#findRef">findRef</keyword>
+    <keyword ref="tqptrvector.html#insert">insert</keyword>
+    <keyword ref="tqptrvector.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqptrvector.html#isNull">isNull</keyword>
+    <keyword ref="tqptrvector.html#operator-eq">operator=</keyword>
+    <keyword ref="tqptrvector.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqptrvector.html#operator[]">operator[]</keyword>
+    <keyword ref="tqptrvector.html#read">read</keyword>
+    <keyword ref="tqptrvector.html#remove">remove</keyword>
+    <keyword ref="tqptrvector.html#resize">resize</keyword>
+    <keyword ref="tqptrvector.html#size">size</keyword>
+    <keyword ref="tqptrvector.html#sort">sort</keyword>
+    <keyword ref="tqptrvector.html#take">take</keyword>
+    <keyword ref="tqptrvector.html#write">write</keyword>
+    <keyword ref="tqptrvector.html#~TQPtrVector">~TQPtrVector</keyword>
+    <section ref="tqptrvector-members.html" title="List of All Member Functions"/>
+    <section ref="tqptrvector-h.html" title="Header File"/>
 </section>
 <section ref="ntqpushbutton.html" title="QPushButton Class Reference">
     <keyword ref="ntqpushbutton.html">QPushButton</keyword>

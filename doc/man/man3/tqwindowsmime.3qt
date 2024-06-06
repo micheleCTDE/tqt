@@ -50,7 +50,7 @@ QWindowsMime \- Maps open-standard MIME to Window Clipboard formats
 .BI "void \fBinitialize\fR ()"
 .br
 .ti -1c
-.BI "QPtrList<QWindowsMime> \fBall\fR ()"
+.BI "TQPtrList<QWindowsMime> \fBall\fR ()"
 .br
 .ti -1c
 .BI "QWindowsMime * \fBconvertor\fR ( const char * mime, int cf )"
@@ -86,7 +86,7 @@ See also Drag And Drop Classes, Input/Output and Networking, and Miscellaneous C
 Constructs a new conversion object, adding it to the globally accessed list of available convertors.
 .SH "QWindowsMime::~QWindowsMime ()\fC [virtual]\fR"
 Destroys a conversion object, removing it from the global list of available convertors.
-.SH "QPtrList<QWindowsMime> QWindowsMime::all ()\fC [static]\fR"
+.SH "TQPtrList<QWindowsMime> QWindowsMime::all ()\fC [static]\fR"
 Returns a list of all currently defined QWindowsMime objects.
 .SH "bool QWindowsMime::canConvert ( const char * mime, int cf )\fC [pure virtual]\fR"
 Returns TRUE if the convertor can convert (both ways) between \fImime\fR and \fIcf\fR; otherwise returns FALSE.

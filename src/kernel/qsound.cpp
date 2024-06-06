@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_SOUND
 
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 
 static TQPtrList<TQAuServer> *servers=0;
 

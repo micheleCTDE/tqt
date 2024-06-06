@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqgcache.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqdict.h"
 #include "ntqstring.h"
 

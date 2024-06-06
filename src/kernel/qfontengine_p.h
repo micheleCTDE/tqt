@@ -43,7 +43,7 @@
 
 #ifdef TQ_WS_WIN
 #include "qt_windows.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #endif
 
 #include "qtextengine_p.h"

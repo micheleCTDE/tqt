@@ -49,7 +49,7 @@
 #include <ntqtabwidget.h>
 #include <ntqspinbox.h>
 #include <ntqpushbutton.h>
-#include <ntqptrstack.h>
+#include <tqptrstack.h>
 
 ListViewEditor::ListViewEditor( TQWidget *parent, TQListView *lv, FormWindow *fw )
     : ListViewEditorBase( parent, 0, TRUE ), listview( lv ), formwindow( fw )

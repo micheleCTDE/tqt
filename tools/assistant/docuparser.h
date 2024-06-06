@@ -35,7 +35,7 @@
 #define DOCUPARSER_H
 
 #include <tqxml.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <tqmap.h>
 
 class Profile;

@@ -50,8 +50,8 @@
 #ifndef TQT_NO_PROCESS
 
 #include "ntqapplication.h"
-#include "ntqptrqueue.h"
-#include "ntqptrlist.h"
+#include "tqptrqueue.h"
+#include "tqptrlist.h"
 #include "ntqsocketnotifier.h"
 #include "ntqtimer.h"
 #include "ntqcleanuphandler.h"

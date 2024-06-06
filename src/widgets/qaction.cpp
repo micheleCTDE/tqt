@@ -41,7 +41,7 @@
 #ifndef TQT_NO_ACTION
 
 #include "ntqtoolbar.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqpopupmenu.h"
 #include "ntqaccel.h"
 #include "ntqtoolbutton.h"

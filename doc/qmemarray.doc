@@ -57,7 +57,7 @@
     QMemArray uses bitwise operations to copy and compare array
     elements. 
 
-    The QPtrVector collection class is also a kind of array. Like most
+    The TQPtrVector collection class is also a kind of array. Like most
     \link collection.html collection classes\endlink, it uses pointers
     to the contained items.
 

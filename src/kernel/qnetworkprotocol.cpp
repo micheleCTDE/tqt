@@ -46,7 +46,7 @@
 #include "ntqurloperator.h"
 #include "ntqtimer.h"
 #include "tqmap.h"
-#include "ntqptrqueue.h"
+#include "tqptrqueue.h"
 
 //#define TQNETWORKPROTOCOL_DEBUG
 #define NETWORK_OP_DELAY 1000

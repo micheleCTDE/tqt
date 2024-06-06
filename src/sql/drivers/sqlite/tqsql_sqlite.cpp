@@ -17,7 +17,7 @@
 #include <ntqdatetime.h>
 #include <ntqregexp.h>
 #include <ntqfile.h>
-#include <ntqptrvector.h>
+#include <tqptrvector.h>
 #if !defined TQ_WS_WIN32
 #  include <unistd.h>
 #endif

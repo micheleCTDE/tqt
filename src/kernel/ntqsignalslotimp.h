@@ -43,8 +43,8 @@
 
 #ifndef QT_H
 #include "ntqconnection.h"
-#include "ntqptrlist.h"
-#include "ntqptrvector.h"
+#include "tqptrlist.h"
+#include "tqptrvector.h"
 #endif // QT_H
 
 class TQ_EXPORT TQConnectionList : public TQPtrList<TQConnection>

@@ -43,7 +43,7 @@
 #include "ntqapplication.h"
 #include "ntqbitmap.h"
 #include "ntqimage.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include "ntqpainter.h"
 #include "ntqpolygonscanner.h"
 #include "ntqtimer.h"

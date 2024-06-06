@@ -40,7 +40,7 @@
 
 #include "ntqsocket.h"
 #ifndef TQT_NO_NETWORK
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqtimer.h"
 #include "ntqsocketdevice.h"
 #include "ntqdns.h"

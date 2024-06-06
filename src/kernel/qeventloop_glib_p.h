@@ -63,7 +63,7 @@
 
 class TQSocketNotifier;
 
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 
 #include <glib.h>
 

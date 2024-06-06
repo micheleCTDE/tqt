@@ -12,7 +12,7 @@
 
 
 #include <ntqpushbutton.h>
-#include <ntqptrvector.h>
+#include <tqptrvector.h>
 
 class TQComboBox;
 class TQLabel;

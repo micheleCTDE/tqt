@@ -43,7 +43,7 @@
 #ifndef TQT_NO_MAINWINDOW
 #include "ntqsplitter.h"
 #include "ntqlayout.h"
-#include "ntqptrvector.h"
+#include "tqptrvector.h"
 #include "ntqapplication.h"
 #include "ntqpainter.h"
 #include "tqwidgetlist.h"

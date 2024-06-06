@@ -55,7 +55,7 @@ and works like the main window of a mail client.
 #include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
 #include &lt;<a href="tqobject-h.html">tqobject.h</a>&gt;
 #include &lt;<a href="qdatetime-h.html">ntqdatetime.h</a>&gt;
-#include &lt;<a href="qptrlist-h.html">ntqptrlist.h</a>&gt;
+#include &lt;<a href="tqptrlist-h.html">tqptrlist.h</a>&gt;
 #include &lt;<a href="qlistview-h.html">ntqlistview.h</a>&gt;
 
 class TQListView;
@@ -128,16 +128,16 @@ public:
     {}
 
     void addMessage( Message *m )
-<a name="x131"></a>    { lstMessages.<a href="ntqptrlist.html#append">append</a>( m ); }
+<a name="x131"></a>    { lstMessages.<a href="tqptrlist.html#append">append</a>( m ); }
 
     <a href="ntqstring.html">TQString</a> folderName() { return fName; }
 
-<a name="x132"></a>    Message *firstMessage() { return lstMessages.<a href="ntqptrlist.html#first">first</a>(); }
-<a name="x133"></a>    Message *nextMessage() { return lstMessages.<a href="ntqptrlist.html#next">next</a>(); }
+<a name="x132"></a>    Message *firstMessage() { return lstMessages.<a href="tqptrlist.html#first">first</a>(); }
+<a name="x133"></a>    Message *nextMessage() { return lstMessages.<a href="tqptrlist.html#next">next</a>(); }
 
 protected:
     <a href="ntqstring.html">TQString</a> fName;
-    <a href="ntqptrlist.html">TQPtrList</a>&lt;Message&gt; lstMessages;
+    <a href="tqptrlist.html">TQPtrList</a>&lt;Message&gt; lstMessages;
 
 };
 
@@ -195,7 +195,7 @@ protected:
     <a href="ntqlabel.html">TQLabel</a> *message;
     <a href="ntqpopupmenu.html">TQPopupMenu</a>* menu;
 
-    <a href="ntqptrlist.html">TQPtrList</a>&lt;Folder&gt; lstFolders;
+    <a href="tqptrlist.html">TQPtrList</a>&lt;Folder&gt; lstFolders;
 
 protected slots:
     void slotFolderChanged( <a href="qlistviewitem.html">TQListViewItem</a>* );
@@ -366,7 +366,7 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
     message-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 5 );
 
     <a href="tqvaluelist.html">TQValueList</a>&lt;int&gt; lst;
-<a name="x160"></a>    lst.<a href="ntqptrlist.html#append">append</a>( 170 );
+<a name="x160"></a>    lst.<a href="tqptrlist.html#append">append</a>( 170 );
     <a href="ntqsplitter.html#setSizes">setSizes</a>( lst );
 }
 

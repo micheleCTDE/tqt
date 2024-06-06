@@ -5,7 +5,7 @@
 #define STRUCTUREPARSER_H
 
 #include <tqxml.h>
-#include <ntqptrstack.h>
+#include <tqptrstack.h>
 
 class TQListView;
 class TQListViewItem;

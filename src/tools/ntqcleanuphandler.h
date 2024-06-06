@@ -40,7 +40,7 @@
 #define TQCLEANUPHANDLER_H
 
 #ifndef QT_H
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #endif // QT_H
 
 template<class Type>

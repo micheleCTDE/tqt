@@ -44,9 +44,9 @@
 #ifndef QT_H
 #include "ntqscrollview.h"
 #include "ntqstylesheet.h"
-#include "ntqptrvector.h"
+#include "tqptrvector.h"
 #include "tqvaluelist.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #endif // QT_H
 
 #ifndef TQT_NO_TEXTEDIT

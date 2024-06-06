@@ -16,7 +16,7 @@
 #include <ntqpainter.h>
 #include <ntqmessagebox.h>
 #include <ntqpaintdevicemetrics.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqfontdialog.h>
 
 #include <ntqtextcodec.h>

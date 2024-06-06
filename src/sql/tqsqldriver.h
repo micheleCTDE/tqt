@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqobject.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include "ntqstring.h"
 #include "tqsqlerror.h"
 #include "tqsqlquery.h"

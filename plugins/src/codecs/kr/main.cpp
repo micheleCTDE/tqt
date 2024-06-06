@@ -1,6 +1,6 @@
 #include <ntqtextcodecplugin.h>
 #include <ntqtextcodec.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 
 #include <ntqeuckrcodec.h>
 #include <private/qfontcodecs_p.h>

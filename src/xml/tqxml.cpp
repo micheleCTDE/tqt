@@ -42,7 +42,7 @@
 #include "ntqtextcodec.h"
 #include "ntqbuffer.h"
 #include "ntqregexp.h"
-#include "ntqptrstack.h"
+#include "tqptrstack.h"
 #include "tqmap.h"
 #include "tqvaluestack.h"
 

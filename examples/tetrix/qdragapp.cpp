@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "qdragapp.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqintdict.h"
 #include "ntqpopupmenu.h"
 #include "ntqguardedptr.h"

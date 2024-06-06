@@ -11,7 +11,7 @@ QIntDict \- Template class that provides a dictionary based on long keys
 .SH SYNOPSIS
 \fC#include <ntqintdict.h>\fR
 .PP
-Inherits QPtrCollection.
+Inherits TQPtrCollection.
 .PP
 .SS "Public Members"
 .in +1c
@@ -76,10 +76,10 @@ Inherits QPtrCollection.
 .SS "Protected Members"
 .in +1c
 .ti -1c
-.BI "virtual QDataStream & \fBread\fR ( QDataStream & s, QPtrCollection::Item & item )"
+.BI "virtual QDataStream & \fBread\fR ( QDataStream & s, TQPtrCollection::Item & item )"
 .br
 .ti -1c
-.BI "virtual QDataStream & \fBwrite\fR ( QDataStream & s, QPtrCollection::Item ) const"
+.BI "virtual QDataStream & \fBwrite\fR ( QDataStream & s, TQPtrCollection::Item ) const"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -135,7 +135,7 @@ Example:
 .PP
 See QDict for full details, including the choice of dictionary size, and how deletions are handled.
 .PP
-See also QIntDictIterator, QDict, QAsciiDict, QPtrDict, Collection Classes, Collection Classes, and Non-GUI Classes.
+See also QIntDictIterator, QDict, QAsciiDict, TQPtrDict, Collection Classes, Collection Classes, and Non-GUI Classes.
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "QIntDict::QIntDict ( int size = 17 )"
 Constructs a dictionary using an internal hash array of size \fIsize\fR.
@@ -151,7 +151,7 @@ Removes all items from the dictionary and destroys it.
 All iterators that access this dictionary will be reset.
 .PP
 See also setAutoDelete().
-.SH "bool QPtrCollection::autoDelete () const"
+.SH "bool TQPtrCollection::autoDelete () const"
 Returns the setting of the auto-delete option. The default is FALSE.
 .PP
 See also setAutoDelete().
@@ -164,13 +164,13 @@ All dictionary iterators that access this dictionary will be reset.
 .PP
 See also remove(), take(), and setAutoDelete().
 .PP
-Reimplemented from QPtrCollection.
+Reimplemented from TQPtrCollection.
 .SH "uint QIntDict::count () const\fC [virtual]\fR"
 Returns the number of items in the dictionary.
 .PP
 See also isEmpty().
 .PP
-Reimplemented from QPtrCollection.
+Reimplemented from TQPtrCollection.
 .SH "type * QIntDict::find ( long key ) const"
 Returns the item associated with \fIkey\fR, or 0 if the key does not exist in the dictionary.
 .PP
@@ -207,7 +207,7 @@ If there are two or more items with equal keys, then the most recently inserted 
 Equivalent to the find() function.
 .PP
 See also find().
-.SH "QDataStream & QIntDict::read ( QDataStream & s, QPtrCollection::Item & item )\fC [virtual protected]\fR"
+.SH "QDataStream & QIntDict::read ( QDataStream & s, TQPtrCollection::Item & item )\fC [virtual protected]\fR"
 Reads a dictionary item from the stream \fIs\fR and returns a reference to the stream.
 .PP
 The default implementation sets \fIitem\fR to 0.
@@ -253,7 +253,7 @@ See also insert().
 Example: table/bigtable/main.cpp.
 .SH "void QIntDict::resize ( uint newsize )"
 Changes the size of the hashtable to \fInewsize\fR. The contents of the dictionary are preserved, but all iterators on the dictionary become invalid.
-.SH "void QPtrCollection::setAutoDelete ( bool enable )"
+.SH "void TQPtrCollection::setAutoDelete ( bool enable )"
 Sets the collection to auto-delete its contents if \fIenable\fR is TRUE and to never delete them if \fIenable\fR is FALSE.
 .PP
 If auto-deleting is turned on, all the items in a collection are deleted when the collection itself is deleted. This is convenient if the collection has the only pointer to the items.
@@ -284,7 +284,7 @@ All dictionary iterators that refer to the taken item will be set to point to th
 See also remove(), clear(), and setAutoDelete().
 .PP
 Example: table/bigtable/main.cpp.
-.SH "QDataStream & QIntDict::write ( QDataStream & s, QPtrCollection::Item ) const\fC [virtual protected]\fR"
+.SH "QDataStream & QIntDict::write ( QDataStream & s, TQPtrCollection::Item ) const\fC [virtual protected]\fR"
 Writes a dictionary item to the stream \fIs\fR and returns a reference to the stream.
 .PP
 See also read().

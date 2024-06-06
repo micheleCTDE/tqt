@@ -39,7 +39,7 @@
 #include <ntqserversocket.h>
 #include <ntqsocket.h>
 #include <ntqpixmap.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqstringlist.h>
 #include <ntqdir.h>
 #include <ntqmessagebox.h>

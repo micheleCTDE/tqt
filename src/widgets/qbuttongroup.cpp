@@ -41,7 +41,7 @@
 #include "ntqbuttongroup.h"
 #ifndef TQT_NO_BUTTONGROUP
 #include "ntqbutton.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqapplication.h"
 #include "ntqradiobutton.h"
 

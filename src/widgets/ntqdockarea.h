@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqwidget.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqdockwindow.h"
 #include "ntqlayout.h"
 #include "tqvaluelist.h"

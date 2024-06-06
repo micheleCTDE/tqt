@@ -15,7 +15,7 @@
 #define FLOW_H
 
 #include <ntqlayout.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 
 class SimpleFlow : public TQLayout
 {

@@ -52,8 +52,8 @@
 #include <ntqmessagebox.h>
 #include <ntqpixmap.h>
 #include <ntqprogressbar.h>
-#include <ntqptrlist.h>
-#include <ntqptrstack.h>
+#include <tqptrlist.h>
+#include <tqptrstack.h>
 #include <ntqpushbutton.h>
 #include <ntqregexp.h>
 #include <ntqsettings.h>

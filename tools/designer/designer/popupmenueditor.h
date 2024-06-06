@@ -35,7 +35,7 @@
 #define POPUPMENUEDITOR_H
 
 #include <tqwidget.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqaction.h>
 
 class PopupMenuEditor;

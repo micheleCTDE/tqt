@@ -41,7 +41,7 @@
 #include "ntqstatusbar.h"
 #ifndef TQT_NO_STATUSBAR
 
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqlayout.h"
 #include "ntqpainter.h"
 #include "ntqtimer.h"

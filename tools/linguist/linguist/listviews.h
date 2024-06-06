@@ -37,7 +37,7 @@
 #include "msgedit.h"
 
 #include <ntqstring.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqregexp.h>
 #include <ntqlistview.h>
 

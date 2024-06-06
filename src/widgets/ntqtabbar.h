@@ -41,7 +41,7 @@
 
 #ifndef QT_H
 #include "tqwidget.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #endif // QT_H
 
 #ifndef TQT_NO_TABBAR

@@ -42,7 +42,7 @@
 #define TQGVECTOR_H
 
 #ifndef QT_H
-#include "ntqptrcollection.h"
+#include "tqptrcollection.h"
 #endif // QT_H
 
 

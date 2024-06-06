@@ -48,7 +48,7 @@
 #include "ntqcleanuphandler.h"
 #include "ntqintdict.h"
 #include "tqmap.h"
-#include "ntqptrvector.h"
+#include "tqptrvector.h"
 #include "ntqstring.h"
 #include "ntqtl.h"
 

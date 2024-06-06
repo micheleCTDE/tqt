@@ -70,7 +70,7 @@ class TQMacSockNotPrivate;
 #endif
 
 #if defined(Q_OS_UNIX) || defined (TQ_WS_WIN)
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #endif // Q_OS_UNIX || TQ_WS_WIN
 
 #if defined(Q_OS_UNIX)

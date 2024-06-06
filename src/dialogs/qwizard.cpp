@@ -48,7 +48,7 @@
 #include "ntqlabel.h"
 #include "tqwidgetstack.h"
 #include "ntqapplication.h"
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqpainter.h"
 #include "ntqaccel.h"
 

@@ -53,7 +53,7 @@ $Id: qt/structureparser.h   3.3.8   edited May 27 2003 $
 #define STRUCTUREPARSER_H
 
 #include &lt;<a href="tqxml-h.html">tqxml.h</a>&gt;
-#include &lt;<a href="qptrstack-h.html">ntqptrstack.h</a>&gt;
+#include &lt;<a href="tqptrstack-h.html">tqptrstack.h</a>&gt;
 
 class TQListView;
 class TQListViewItem;
@@ -70,7 +70,7 @@ public:
     void setListView( <a href="ntqlistview.html">TQListView</a> * );
 
 private:
-    <a href="ntqptrstack.html">TQPtrStack</a>&lt;TQListViewItem&gt; stack;
+    <a href="tqptrstack.html">TQPtrStack</a>&lt;TQListViewItem&gt; stack;
     <a href="ntqlistview.html">TQListView</a> * table;
 };
 

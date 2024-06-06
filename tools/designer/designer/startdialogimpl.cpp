@@ -1,6 +1,6 @@
 #include <ntqstring.h>
 #include <ntqstringlist.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 #include <ntqiconview.h>
 #include <ntqcombobox.h>
 #include <ntqlabel.h>

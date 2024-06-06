@@ -15,7 +15,7 @@
 #define CARD_H
 
 #include <ntqlayout.h>
-#include <ntqptrlist.h>
+#include <tqptrlist.h>
 
 class CardLayout : public TQLayout
 {

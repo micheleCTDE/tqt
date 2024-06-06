@@ -33,8 +33,8 @@
 
 #include "propertyobject.h"
 #include "metadatabase.h"
-#include <ntqptrvector.h>
-#include <ntqptrlist.h>
+#include <tqptrvector.h>
+#include <tqptrlist.h>
 #include <ntqmetaobject.h>
 #include <ntqvariant.h>
 

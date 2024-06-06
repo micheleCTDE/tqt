@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_ASYNC_IMAGE_IO
 
-#include "ntqptrlist.h"
+#include "tqptrlist.h"
 #include "ntqgif.h"
 #include <stdlib.h>
 

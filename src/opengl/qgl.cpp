@@ -43,7 +43,7 @@
 #include "ntqpaintdevicemetrics.h"
 #include "ntqimage.h"
 #include "ntqcleanuphandler.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 
 static TQGLFormat* qgl_default_format = 0;
 static TQGLFormat* qgl_default_overlay_format = 0;

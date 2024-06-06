@@ -46,7 +46,7 @@
 #include "ntqnetworkprotocol.h"
 #include "tqmap.h"
 #include "ntqdir.h"
-#include "ntqptrdict.h"
+#include "tqptrdict.h"
 #include "ntqguardedptr.h"
 
 //#define TQURLOPERATOR_DEBUG
