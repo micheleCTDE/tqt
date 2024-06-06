@@ -988,7 +988,7 @@ public:
 
     typedef uint ComparisonFlags;
 
-    // Documented in qstring.cpp
+    // Documented in tqstring.cpp
     enum StringComparisonMode {
         CaseSensitive   = 0x00001, // 0 0001
         BeginsWith      = 0x00002, // 0 0010

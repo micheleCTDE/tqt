@@ -191,7 +191,7 @@ protected slots:
     combo4-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "ISO date" );
     combo4-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "License key" );
 
-    // ...this time we use the activated( const <a href="ntqstring.html">TQString</a> &amp; ) signal
+    // ...this time we use the activated( const <a href="tqstring.html">TQString</a> &amp; ) signal
     <a href="tqobject.html#connect">connect</a>( combo4, TQ_SIGNAL( <a href="ntqcombobox.html#activated">activated</a>( int ) ),
              this, TQ_SLOT( slotInputMaskChanged( int ) ) );
 
@@ -303,7 +303,7 @@ void <a name="f222"></a>LineEdits::slotAlignmentChanged( int i )
 }
 
 /*
- * TQ_SLOT slotInputMaskChanged( const <a href="ntqstring.html">TQString</a> &amp;mask )
+ * TQ_SLOT slotInputMaskChanged( const <a href="tqstring.html">TQString</a> &amp;mask )
  *
  * i contains the number of the item which the user has been chosen in
  * the third Combobox.  According to this value, we set an input mask on
@@ -314,7 +314,7 @@ void <a name="f223"></a>LineEdits::slotInputMaskChanged( int i )
 {
     switch( i ) {
     case 0:
-<a name="x177"></a>        lined4-&gt;<a href="ntqlineedit.html#setInputMask">setInputMask</a>( <a href="ntqstring.html#TQString-null">TQString::null</a> );
+<a name="x177"></a>        lined4-&gt;<a href="ntqlineedit.html#setInputMask">setInputMask</a>( <a href="tqstring.html#TQString-null">TQString::null</a> );
         break;
     case 1:
         lined4-&gt;<a href="ntqlineedit.html#setInputMask">setInputMask</a>( "+99 99 99 99 99;_" );

@@ -56,7 +56,7 @@
 #include "ntqdragobject.h"
 #include "ntqtimer.h"
 #include "ntqpopupmenu.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqguardedptr.h"
 #include "ntqstyle.h"
 #include "ntqwhatsthis.h"

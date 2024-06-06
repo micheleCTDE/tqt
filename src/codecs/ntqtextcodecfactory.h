@@ -40,7 +40,7 @@
 #define TQTEXTCODECFACTORY_H
 
 #ifndef QT_H
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #endif // QT_H
 
 #ifndef TQT_NO_TEXTCODEC

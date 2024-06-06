@@ -46,7 +46,7 @@
 #include "ntqsocketdevice.h"
 #include "ntqurlinfo.h"
 #include "ntqurloperator.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqregexp.h"
 #include "ntqtimer.h"
 #include "ntqfileinfo.h"

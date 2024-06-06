@@ -52,7 +52,7 @@
 //
 
 #ifndef QT_H
-#include "ntqstring.h"
+#include "tqstring.h"
 #endif // QT_H
 
 #if !defined (QT_QWS_NO_SHM)

@@ -67,8 +67,8 @@
 #include "ntqsjiscodec.h"
 #endif // TQT_NO_BIG_CODECS
 #include "ntqfile.h"
-#include "ntqstrlist.h"
-#include "ntqstring.h"
+#include "tqstrlist.h"
+#include "tqstring.h"
 #include "../tools/qlocale_p.h"
 
 #if !defined(TQT_NO_CODECS) && !defined(TQT_NO_BIG_CODECS) && defined(TQ_WS_X11)

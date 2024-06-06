@@ -44,7 +44,7 @@
 
 #ifndef QT_H
 #include "tqobjectdefs.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqnamespace.h"
 #endif // QT_H
 

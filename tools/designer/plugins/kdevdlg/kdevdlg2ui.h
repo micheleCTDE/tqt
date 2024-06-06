@@ -37,7 +37,7 @@
 
 #include <ntqtextstream.h>
 #include <ntqfile.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 
 class KDEVDLG2UI
 {

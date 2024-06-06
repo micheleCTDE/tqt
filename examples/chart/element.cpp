@@ -1,6 +1,6 @@
 #include "element.h"
 
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqtextstream.h>
 
 const char FIELD_SEP = ':';

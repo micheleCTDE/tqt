@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqwidget.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqdatetime.h"
 #endif // QT_H
 

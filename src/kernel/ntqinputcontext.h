@@ -42,7 +42,7 @@
 #include "tqobject.h"
 #include "ntqglobal.h"
 #include "ntqevent.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "tqptrlist.h"
 #endif
 

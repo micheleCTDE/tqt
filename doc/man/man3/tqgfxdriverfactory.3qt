@@ -12,7 +12,7 @@ QGfxDriverFactory \- Creates QScreen objects for Qt/Embedded
 \fC#include <qgfxdriverfactory_qws.h>\fR
 .PP
 .SS "Static Public Members"
-<li class=fn>QStringList \fBkeys\fR () <li class=fn>QScreen * \fBcreate\fR ( const TQString & key, int displayId )
+<li class=fn>TQStringList \fBkeys\fR () <li class=fn>QScreen * \fBcreate\fR ( const TQString & key, int displayId )
 .SH DESCRIPTION
 The QGfxDriverFactory class creates QScreen objects for Qt/Embedded.
 .PP
@@ -28,7 +28,7 @@ This class is only available in Qt/Embedded.
 Creates a QScreen object of a type that matches \fIkey\fR, and with the ID, \fIdisplayId\fR. The QScreen object returned may be from a built-in driver, or from a driver plugin.
 .PP
 See also keys().
-.SH "QStringList QGfxDriverFactory::keys ()\fC [static]\fR"
+.SH "TQStringList QGfxDriverFactory::keys ()\fC [static]\fR"
 Returns the list of keys this factory can create drivers for.
 .PP
 See also create().

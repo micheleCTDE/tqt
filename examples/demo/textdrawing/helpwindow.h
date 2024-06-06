@@ -12,7 +12,7 @@
 
 #include <ntqmainwindow.h>
 #include <ntqtextbrowser.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <tqmap.h>
 #include <ntqdir.h>
 

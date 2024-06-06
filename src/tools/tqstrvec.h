@@ -1,8 +1,8 @@
 /****************************************************************************
 **
-** Definition of TQStrList, TQStrIList and TQStrListIterator classes
+** Definition of TQStrVec and TQStrIVec classes
 **
-** Created : 920730
+** Created : 931203
 **
 ** Copyright (C) 1992-2008 Trolltech ASA.  All rights reserved.
 **
@@ -38,72 +38,48 @@
 **
 **********************************************************************/
 
-#ifndef TQSTRLIST_H
-#define TQSTRLIST_H
+#ifndef TQSTRVEC_H
+#define TQSTRVEC_H
 
 #ifndef QT_H
-#include "ntqstring.h"
-#include "tqptrlist.h"
+#include "tqstring.h"
+#include "tqptrvector.h"
 #include "ntqdatastream.h"
 #endif // QT_H
 
-#if defined(Q_QDOC)
-class TQStrListIterator : public TQPtrListIterator<char>
-{
-};
-#else
-typedef TQPtrListIterator<char> TQStrListIterator;
-#endif
-
-class TQ_EXPORT TQStrList : public TQPtrList<char>
+class TQ_EXPORT TQStrVec : public TQPtrVector<char>
 {
 public:
-    TQStrList( bool deepCopies=TRUE ) { dc = deepCopies; del_item = deepCopies; }
-    TQStrList( const TQStrList & );
-    ~TQStrList()			{ clear(); }
-    TQStrList& operator=( const TQStrList & );
-
+    TQStrVec()  { dc = TRUE; }
+    TQStrVec( uint size, bool deepc = TRUE ) : TQPtrVector<char>(size) {dc=deepc;}
+   ~TQStrVec()  { clear(); }
 private:
-    TQPtrCollection::Item newItem( TQPtrCollection::Item d ) { return dc ? tqstrdup( (const char*)d ) : d; }
-    void deleteItem( TQPtrCollection::Item d ) { if ( del_item ) delete[] (char*)d; }
-    int compareItems( TQPtrCollection::Item s1, TQPtrCollection::Item s2 ) { return qstrcmp((const char*)s1,
-							 (const char*)s2); }
+    Item	 newItem( Item d )	{ return dc ? tqstrdup( (const char*)d ) : d; }
+    void deleteItem( Item d )	{ if ( dc ) delete[] (char*)d; }
+    int	 compareItems( Item s1, Item s2 )
+				{ return qstrcmp((const char*)s1,
+						(const char*)s2); }
 #ifndef TQT_NO_DATASTREAM
-    TQDataStream &read( TQDataStream &s, TQPtrCollection::Item &d )
+    TQDataStream &read( TQDataStream &s, Item &d )
 				{ s >> (char *&)d; return s; }
-    TQDataStream &write( TQDataStream &s, TQPtrCollection::Item d ) const
-				{ return s << (const char *)d; }
+    TQDataStream &write( TQDataStream &s, Item d ) const
+				{ return s << (const char*)d; }
 #endif
-    bool  dc;
+    bool dc;
 };
 
 
-class TQ_EXPORT TQStrIList : public TQStrList	// case insensitive string list
+class TQ_EXPORT TQStrIVec : public TQStrVec	// case insensitive string vec
 {
 public:
-    TQStrIList( bool deepCopies=TRUE ) : TQStrList( deepCopies ) {}
-    ~TQStrIList()			{ clear(); }
+    TQStrIVec() {}
+    TQStrIVec( uint size, bool dc = TRUE ) : TQStrVec( size, dc ) {}
+   ~TQStrIVec() { clear(); }
 private:
-    int	  compareItems( TQPtrCollection::Item s1, TQPtrCollection::Item s2 )
+    int	 compareItems( Item s1, Item s2 )
 				{ return tqstricmp((const char*)s1,
-						    (const char*)s2); }
+						 (const char*)s2); }
 };
 
 
-inline TQStrList & TQStrList::operator=( const TQStrList &strList )
-{
-    clear();
-    dc = strList.dc;
-    del_item = dc;
-    TQPtrList<char>::operator=( strList );
-    return *this;
-}
-
-inline TQStrList::TQStrList( const TQStrList &strList )
-    : TQPtrList<char>( strList )
-{
-    dc = FALSE;
-    operator=( strList );
-}
-
-#endif // TQSTRLIST_H
+#endif // TQSTRVEC_H

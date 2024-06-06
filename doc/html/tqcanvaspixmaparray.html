@@ -80,7 +80,7 @@ Constructs an invalid array (i.e. <a href="#isValid">isValid</a>() will return F
 You must call <a href="#readPixmaps">readPixmaps</a>() before being able to use this
 TQCanvasPixmapArray.
 
-<h3 class=fn><a name="TQCanvasPixmapArray-2"></a>TQCanvasPixmapArray::TQCanvasPixmapArray ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;datafilenamepattern, int&nbsp;fc = 0 )
+<h3 class=fn><a name="TQCanvasPixmapArray-2"></a>TQCanvasPixmapArray::TQCanvasPixmapArray ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;datafilenamepattern, int&nbsp;fc = 0 )
 </h3>
 Constructs a TQCanvasPixmapArray from files.
 <p> The <em>fc</em> parameter sets the number of frames to be loaded for
@@ -136,7 +136,7 @@ FALSE.
 <p> Use <a href="#isValid">isValid</a>() instead.
 <p> This returns FALSE if the array is valid, and TRUE if it is not.
 
-<h3 class=fn>bool <a name="readCollisionMasks"></a>TQCanvasPixmapArray::readCollisionMasks ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename )
+<h3 class=fn>bool <a name="readCollisionMasks"></a>TQCanvasPixmapArray::readCollisionMasks ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename )
 </h3>
 Reads new collision masks for the array.
 <p> By default, <a href="tqcanvassprite.html">TQCanvasSprite</a> uses the image mask of a sprite to
@@ -154,7 +154,7 @@ the array will be flagged as invalid; otherwise this function
 returns TRUE.
 <p> <p>See also <a href="#isValid">isValid</a>().
 
-<h3 class=fn>bool <a name="readPixmaps"></a>TQCanvasPixmapArray::readPixmaps ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;filenamepattern, int&nbsp;fc = 0 )
+<h3 class=fn>bool <a name="readPixmaps"></a>TQCanvasPixmapArray::readPixmaps ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;filenamepattern, int&nbsp;fc = 0 )
 </h3>
 Reads one or more pixmaps into the pixmap array.
 <p> If <em>fc</em> is not 0, <em>filenamepattern</em> should contain "%1", e.g.

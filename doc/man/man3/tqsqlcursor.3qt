@@ -36,7 +36,7 @@ Inherited by TQSqlSelectCursor.
 .BI "virtual TQSqlIndex \fBprimaryIndex\fR ( bool setFromCursor = TRUE ) const"
 .br
 .ti -1c
-.BI "virtual TQSqlIndex \fBindex\fR ( const QStringList & fieldNames ) const"
+.BI "virtual TQSqlIndex \fBindex\fR ( const TQStringList & fieldNames ) const"
 .br
 .ti -1c
 .BI "TQSqlIndex \fBindex\fR ( const TQString & fieldName ) const"
@@ -334,7 +334,7 @@ Returns the current internal edit buffer. If \fIcopy\fR is TRUE (the default is 
 See also primeInsert(), primeUpdate(), and primeDelete().
 .SH "TQString TQSqlCursor::filter () const"
 Returns the current filter, or an empty string if there is no current filter.
-.SH "TQSqlIndex TQSqlCursor::index ( const QStringList & fieldNames ) const\fC [virtual]\fR"
+.SH "TQSqlIndex TQSqlCursor::index ( const TQStringList & fieldNames ) const\fC [virtual]\fR"
 Returns an index composed of \fIfieldNames\fR, all in ASCending order. Note that all field names must exist in the cursor, otherwise an empty index is returned.
 .PP
 See also TQSqlIndex.

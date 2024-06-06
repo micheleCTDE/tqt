@@ -192,7 +192,7 @@ will be called when the menu item is clicked.
 <pre>        <a href="ntqtoolbar.html">TQToolBar</a> * fileTools = new <a href="ntqtoolbar.html">TQToolBar</a>( this, "file operations" );
         fileTools-&gt;<a href="ntqtoolbar.html#setLabel">setLabel</a>( "File Operations" );
 </pre><pre>        TQToolButton * fileOpen
-            = new <a href="ntqtoolbutton.html">TQToolButton</a>( openIcon, "Open File", <a href="ntqstring.html#TQString-null">TQString::null</a>,
+            = new <a href="ntqtoolbutton.html">TQToolButton</a>( openIcon, "Open File", <a href="tqstring.html#TQString-null">TQString::null</a>,
                                this, TQ_SLOT(choose()), fileTools, "open file" );
 </pre>
 <p> This extract shows the creation of a toolbar with one toolbar
@@ -427,7 +427,7 @@ top-most) dock window.
 <p> If <em>dockWindow</em> is managed by another main window, it is first
 removed from that window.
 
-<h3 class=fn>void <a name="addDockWindow-2"></a>TQMainWindow::addDockWindow ( <a href="ntqdockwindow.html">TQDockWindow</a>&nbsp;*&nbsp;dockWindow, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;label, <a href="ntqt.html#Dock-enum">Dock</a>&nbsp;edge = DockTop, bool&nbsp;newLine = FALSE )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="addDockWindow-2"></a>TQMainWindow::addDockWindow ( <a href="ntqdockwindow.html">TQDockWindow</a>&nbsp;*&nbsp;dockWindow, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;label, <a href="ntqt.html#Dock-enum">Dock</a>&nbsp;edge = DockTop, bool&nbsp;newLine = FALSE )<tt> [virtual]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Adds <em>dockWindow</em> to the dock area with label <em>label</em>.
@@ -445,7 +445,7 @@ removed from that window.
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> 
 
-<h3 class=fn>void <a name="addToolBar-2"></a>TQMainWindow::addToolBar ( <a href="ntqdockwindow.html">TQDockWindow</a>&nbsp;*, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;label, <a href="ntqt.html#Dock-enum">Dock</a> = DockTop, bool&nbsp;newLine = FALSE )
+<h3 class=fn>void <a name="addToolBar-2"></a>TQMainWindow::addToolBar ( <a href="ntqdockwindow.html">TQDockWindow</a>&nbsp;*, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;label, <a href="ntqt.html#Dock-enum">Dock</a> = DockTop, bool&nbsp;newLine = FALSE )
 </h3>
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.

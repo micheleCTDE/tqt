@@ -47,7 +47,7 @@
 #include "tqsqlcursor.h"
 #include "tqsqlform.h"
 #include "tqsqldriver.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqmessagebox.h"
 #include "ntqbitarray.h"
 

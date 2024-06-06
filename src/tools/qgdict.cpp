@@ -40,7 +40,7 @@
 
 #include "ntqgdict.h"
 #include "tqptrlist.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqdatastream.h"
 #include <ctype.h>
 

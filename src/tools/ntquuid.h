@@ -42,7 +42,7 @@
 #define TQUUID_H
 
 #ifndef QT_H
-#include "ntqstring.h"
+#include "tqstring.h"
 #endif // QT_H
 
 #include <string.h>

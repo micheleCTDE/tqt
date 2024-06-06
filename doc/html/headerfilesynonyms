@@ -131,11 +131,11 @@ tqptrlistiterator.h tqptrlist.h
 qhebrewcodec.h ntqrtlcodec.h
 tqsqlfieldinfo.h tqsqlfield.h
 tqsqlrecordinfo.h tqsqlrecord.h
-qchar.h ntqstring.h
-qcharref.h ntqstring.h
-qconststring.h ntqstring.h
-qstrlistiterator.h ntqstrlist.h
-qstrilist.h ntqstrlist.h
+qchar.h tqstring.h
+qcharref.h tqstring.h
+qconststring.h tqstring.h
+tqstrlistiterator.h tqstrlist.h
+tqstrilist.h tqstrlist.h
 qstyleoption.h ntqstyle.h
 qstylesheetitem.h ntqstylesheet.h
 qtab.h ntqtabbar.h

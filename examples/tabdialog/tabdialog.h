@@ -11,7 +11,7 @@
 #define TABDIALOG_H
 
 #include <ntqtabdialog.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqfileinfo.h>
 
 class TabDialog : public TQTabDialog

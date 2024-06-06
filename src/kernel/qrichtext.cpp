@@ -43,7 +43,7 @@
 #ifndef TQT_NO_RICHTEXT
 
 
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqfont.h"
 #include "ntqtextstream.h"
 #include "ntqfile.h"

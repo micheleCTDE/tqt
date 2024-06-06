@@ -46,8 +46,8 @@
 #include "ntqasciidict.h"
 #include "ntqpalette.h"
 #include "ntqtranslator.h"
-#include "ntqstrlist.h"
-#include "ntqstringlist.h"
+#include "tqstrlist.h"
+#include "tqstringlist.h"
 #endif // QT_H
 
 class TQSessionManager;

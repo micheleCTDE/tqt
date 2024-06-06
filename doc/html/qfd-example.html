@@ -62,7 +62,7 @@ public:
     <a href="ntqsize.html">TQSize</a> sizeHint() const;
 
 signals:
-    void fontInformation(const <a href="ntqstring.html">TQString</a>&amp;);
+    void fontInformation(const <a href="tqstring.html">TQString</a>&amp;);
 
 public slots:
     void setRow(int);
@@ -186,7 +186,7 @@ TQSize <a name="f532"></a>FontRowTable::cellSize() const
                                        r &lt; 0 ? rnegative : rpositive);
                         }
                     }
-                    <a href="ntqstring.html">TQString</a> s;
+                    <a href="tqstring.html">TQString</a> s;
                     s += ch;
                     p.<a href="ntqpainter.html#setPen">setPen</a>(TQPen(TQt::black));
                     p.<a href="ntqpainter.html#drawText">drawText</a>(x,y,s);
@@ -202,7 +202,7 @@ void <a name="f533"></a>FontRowTable::setRow(int r)
 
     <a href="ntqfontmetrics.html">TQFontMetrics</a> fm = <a href="tqwidget.html#fontMetrics">fontMetrics</a>();
     <a href="ntqfontinfo.html">TQFontInfo</a> fi = <a href="tqwidget.html#fontInfo">fontInfo</a>();
-    <a href="ntqstring.html">TQString</a> str = TQString("%1 %2pt%3%4 mLB=%5 mRB=%6 mW=%7")
+    <a href="tqstring.html">TQString</a> str = TQString("%1 %2pt%3%4 mLB=%5 mRB=%6 mW=%7")
 <a name="x1983"></a>                    .arg(fi.<a href="ntqfontinfo.html#family">family</a>())
 <a name="x1985"></a>                    .arg(fi.<a href="ntqfontinfo.html#pointSize">pointSize</a>())
 <a name="x1982"></a>                    .arg(fi.<a href="ntqfontinfo.html#bold">bold</a>() ? " bold" : "")
@@ -239,8 +239,8 @@ void <a name="f534"></a>FontRowTable::chooseFont()
 
 <a name="x2009"></a>    <a href="tqobject.html#connect">connect</a>(row,TQ_SIGNAL(<a href="ntqspinbox.html#valueChanged">valueChanged</a>(int)),table,TQ_SLOT(setRow(int)));
     <a href="tqobject.html#connect">connect</a>(fontbutton, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), table, TQ_SLOT(chooseFont()));
-    <a href="tqobject.html#connect">connect</a>(table,TQ_SIGNAL(fontInformation(const <a href="ntqstring.html">TQString</a>&amp;)),
-            <a href="ntqmainwindow.html#statusBar">statusBar</a>(),TQ_SLOT(message(const <a href="ntqstring.html">TQString</a>&amp;)));
+    <a href="tqobject.html#connect">connect</a>(table,TQ_SIGNAL(fontInformation(const <a href="tqstring.html">TQString</a>&amp;)),
+            <a href="ntqmainwindow.html#statusBar">statusBar</a>(),TQ_SLOT(message(const <a href="tqstring.html">TQString</a>&amp;)));
     table-&gt;setRow(0);
     <a href="ntqmainwindow.html#setCentralWidget">setCentralWidget</a>(table);
 }

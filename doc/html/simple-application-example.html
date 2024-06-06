@@ -71,7 +71,7 @@ protected:
 private slots:
     void newDoc();
     void choose();
-    void load( const <a href="ntqstring.html">TQString</a> &amp;fileName );
+    void load( const <a href="tqstring.html">TQString</a> &amp;fileName );
     void save();
     void saveAs();
     void print();
@@ -82,7 +82,7 @@ private slots:
 private:
     <a href="ntqprinter.html">TQPrinter</a> *printer;
     <a href="ntqtextedit.html">TQTextEdit</a> *e;
-    <a href="ntqstring.html">TQString</a> filename;
+    <a href="tqstring.html">TQString</a> filename;
 };
 
 
@@ -138,7 +138,7 @@ private:
 
     openIcon = TQPixmap( fileopen );
     TQToolButton * fileOpen
-        = new <a href="ntqtoolbutton.html">TQToolButton</a>( openIcon, "Open File", <a href="ntqstring.html#TQString-null">TQString::null</a>,
+        = new <a href="ntqtoolbutton.html">TQToolButton</a>( openIcon, "Open File", <a href="tqstring.html#TQString-null">TQString::null</a>,
                            this, TQ_SLOT(choose()), fileTools, "open file" );
 
     saveIcon = TQPixmap( filesave );
@@ -243,16 +243,16 @@ void <a name="f460"></a>ApplicationWindow::newDoc()
 
 void <a name="f461"></a>ApplicationWindow::choose()
 {
-<a name="x1549"></a>    <a href="ntqstring.html">TQString</a> fn = TQFileDialog::<a href="ntqfiledialog.html#getOpenFileName">getOpenFileName</a>( TQString::null, TQString::null,
+<a name="x1549"></a>    <a href="tqstring.html">TQString</a> fn = TQFileDialog::<a href="ntqfiledialog.html#getOpenFileName">getOpenFileName</a>( TQString::null, TQString::null,
                                                this);
-    if ( !fn.<a href="ntqstring.html#isEmpty">isEmpty</a>() )
+    if ( !fn.<a href="tqstring.html#isEmpty">isEmpty</a>() )
         load( fn );
     else
         <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( "Loading aborted", 2000 );
 }
 
 
-void <a name="f462"></a>ApplicationWindow::load( const <a href="ntqstring.html">TQString</a> &amp;fileName )
+void <a name="f462"></a>ApplicationWindow::load( const <a href="tqstring.html">TQString</a> &amp;fileName )
 {
     <a href="ntqfile.html">TQFile</a> f( fileName );
 <a name="x1548"></a>    if ( !f.<a href="ntqfile.html#open">open</a>( <a href="ntqfile.html#open">IO_ReadOnly</a> ) )
@@ -273,7 +273,7 @@ void <a name="f463"></a>ApplicationWindow::save()
         return;
     }
 
-<a name="x1588"></a>    <a href="ntqstring.html">TQString</a> text = e-&gt;<a href="ntqtextedit.html#text">text</a>();
+<a name="x1588"></a>    <a href="tqstring.html">TQString</a> text = e-&gt;<a href="ntqtextedit.html#text">text</a>();
     <a href="ntqfile.html">TQFile</a> f( filename );
     if ( !f.<a href="ntqfile.html#open">open</a>( <a href="ntqfile.html#open">IO_WriteOnly</a> ) ) {
         <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString("Could not write to %1").arg(filename),
@@ -295,9 +295,9 @@ void <a name="f463"></a>ApplicationWindow::save()
 
 void <a name="f464"></a>ApplicationWindow::saveAs()
 {
-<a name="x1550"></a>    <a href="ntqstring.html">TQString</a> fn = TQFileDialog::<a href="ntqfiledialog.html#getSaveFileName">getSaveFileName</a>( TQString::null, TQString::null,
+<a name="x1550"></a>    <a href="tqstring.html">TQString</a> fn = TQFileDialog::<a href="ntqfiledialog.html#getSaveFileName">getSaveFileName</a>( TQString::null, TQString::null,
                                                this );
-    if ( !fn.<a href="ntqstring.html#isEmpty">isEmpty</a>() ) {
+    if ( !fn.<a href="tqstring.html#isEmpty">isEmpty</a>() ) {
         filename = fn;
         save();
     } else {
@@ -333,7 +333,7 @@ void <a name="f465"></a>ApplicationWindow::print()
 <a name="x1576"></a>            richText.<a href="ntqsimplerichtext.html#draw">draw</a>( &amp;p, margin, margin, view, colorGroup() );
 <a name="x1572"></a>            view.<a href="ntqrect.html#moveBy">moveBy</a>( 0, view.<a href="ntqrect.html#height">height</a>() );
 <a name="x1566"></a>            p.<a href="ntqpainter.html#translate">translate</a>( 0 , -view.<a href="ntqrect.html#height">height</a>() );
-<a name="x1580"></a><a name="x1573"></a><a name="x1565"></a>            p.<a href="ntqpainter.html#drawText">drawText</a>( view.<a href="ntqrect.html#right">right</a>() - p.<a href="ntqpainter.html#fontMetrics">fontMetrics</a>().width( TQString::<a href="ntqstring.html#number">number</a>( page ) ),
+<a name="x1580"></a><a name="x1573"></a><a name="x1565"></a>            p.<a href="ntqpainter.html#drawText">drawText</a>( view.<a href="ntqrect.html#right">right</a>() - p.<a href="ntqpainter.html#fontMetrics">fontMetrics</a>().width( TQString::<a href="tqstring.html#number">number</a>( page ) ),
 <a name="x1570"></a>                        view.<a href="ntqrect.html#bottom">bottom</a>() + p.<a href="ntqpainter.html#fontMetrics">fontMetrics</a>().ascent() + 5, TQString::number( page ) );
 <a name="x1577"></a>            if ( view.<a href="ntqrect.html#top">top</a>() - margin &gt;= richText.<a href="ntqsimplerichtext.html#height">height</a>() )
                 break;

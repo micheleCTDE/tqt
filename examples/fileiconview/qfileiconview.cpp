@@ -9,10 +9,10 @@
 
 #include "qfileiconview.h"
 #include <ntqpainter.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqpixmap.h>
 #include <ntqmime.h>
-#include <ntqstrlist.h>
+#include <tqstrlist.h>
 #include <ntqdragobject.h>
 #include <ntqmessagebox.h>
 #include <ntqevent.h>

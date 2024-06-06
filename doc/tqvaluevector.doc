@@ -95,7 +95,7 @@
     Example:
     \code
     #include <tqvaluevector.h>
-    #include <ntqstring.h>
+    #include <tqstring.h>
     #include <stdio.h>
 
     class Employee

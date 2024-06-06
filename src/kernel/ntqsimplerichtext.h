@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqnamespace.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqregion.h"
 #endif // QT_H
 

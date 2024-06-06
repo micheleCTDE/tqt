@@ -42,7 +42,7 @@
 #define TQSQLRESULT_H
 
 #ifndef QT_H
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqvariant.h"
 #include "tqsqlerror.h"
 #include "tqsqlfield.h"

@@ -42,7 +42,7 @@
 #include <ntqlistbox.h>
 #include <ntqlistview.h>
 #include <tqmap.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqvalidator.h>
 #include <ntqpopupmenu.h>
 #include <ntqdict.h>

@@ -47,7 +47,7 @@
 #define	 TQGVECTOR_CPP
 #include "ntqgvector.h"
 #include "ntqglist.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqdatastream.h"
 #include <stdlib.h>
 

@@ -40,7 +40,7 @@
 #include <tqdataview.h>
 #include <tqdatabrowser.h>
 #include <tqsqlcursor.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 
 class TQSqlDatabase;
 class TQSqlForm;

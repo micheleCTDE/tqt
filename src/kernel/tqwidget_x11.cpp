@@ -1238,7 +1238,7 @@ void TQWidget::unsetCursor()
 }
 
 static XTextProperty*
-qstring_to_xtp( const TQString& s )
+tqstring_to_xtp( const TQString& s )
 {
     static XTextProperty tp = { 0, 0, 0, 0 };
     static bool free_prop = TRUE; // we can't free tp.value in case it references
@@ -1261,7 +1261,7 @@ qstring_to_xtp( const TQString& s )
 					     tl, 1, XStdICCTextStyle, &tp );
 #if defined(QT_DEBUG)
 	if ( errCode < 0 )
-	    tqDebug( "qstring_to_xtp result code %d", errCode );
+	    tqDebug( "tqstring_to_xtp result code %d", errCode );
 #endif
     }
     if ( !mapper || errCode < 0 ) {
@@ -1292,7 +1292,7 @@ void TQWidget::setCaption( const TQString &caption )
 	return;
 
     topData()->caption = caption;
-    XSetWMName( x11Display(), winId(), qstring_to_xtp(caption) );
+    XSetWMName( x11Display(), winId(), tqstring_to_xtp(caption) );
 
     TQCString net_wm_name = caption.utf8();
     XChangeProperty(x11Display(), winId(), qt_net_wm_name, qt_utf8_string, 8,
@@ -1377,7 +1377,7 @@ void TQWidget::setIconText( const TQString &iconText )
         return;
 
     topData()->iconText = iconText;
-    XSetWMIconName( x11Display(), winId(), qstring_to_xtp(iconText) );
+    XSetWMIconName( x11Display(), winId(), tqstring_to_xtp(iconText) );
 
     TQCString net_wm_icon_name = iconText.utf8();
     XChangeProperty(x11Display(), winId(), qt_net_wm_icon_name, qt_utf8_string, 8, PropModeReplace,

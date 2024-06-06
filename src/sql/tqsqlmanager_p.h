@@ -55,8 +55,8 @@
 
 #ifndef QT_H
 #include "ntqglobal.h"
-#include "ntqstring.h"
-#include "ntqstringlist.h"
+#include "tqstring.h"
+#include "tqstringlist.h"
 #include "tqsql.h"
 #include "tqsqlerror.h"
 #include "tqsqlindex.h"

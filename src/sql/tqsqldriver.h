@@ -44,12 +44,12 @@
 #ifndef QT_H
 #include "tqobject.h"
 #include "tqptrdict.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "tqsqlerror.h"
 #include "tqsqlquery.h"
 #include "tqsqlfield.h"
 #include "tqsqlindex.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "tqmap.h"
 #endif // QT_H
 

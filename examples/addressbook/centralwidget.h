@@ -11,7 +11,7 @@
 #define AB_CENTRALWIDGET_H
 
 #include <tqwidget.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 
 class TQTabWidget;
 class TQListView;

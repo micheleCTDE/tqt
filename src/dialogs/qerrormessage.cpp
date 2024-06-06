@@ -49,7 +49,7 @@
 #include "ntqlayout.h"
 #include "ntqmessagebox.h"
 #include "ntqpushbutton.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqstylesheet.h"
 #include "ntqtextview.h"
 

@@ -817,16 +817,16 @@ QStatusBar Class | ntqstatusbar.html
 QStatusBar Member List | qstatusbar-members.html
 QStoredDrag Class | qstoreddrag.html
 QStoredDrag Member List | qstoreddrag-members.html
-QStrIList Class | qstrilist.html
-QStrIList Member List | qstrilist-members.html
-QStrList Class | ntqstrlist.html
-QStrList Member List | qstrlist-members.html
-QStrListIterator Class | qstrlistiterator.html
-QStrListIterator Member List | qstrlistiterator-members.html
-TQString Class | ntqstring.html
-TQString Member List | qstring-members.html
-QStringList Class | ntqstringlist.html
-QStringList Member List | qstringlist-members.html
+TQStrIList Class | tqstrilist.html
+TQStrIList Member List | tqstrilist-members.html
+TQStrList Class | tqstrlist.html
+TQStrList Member List | tqstrlist-members.html
+TQStrListIterator Class | tqstrlistiterator.html
+TQStrListIterator Member List | tqstrlistiterator-members.html
+TQString Class | tqstring.html
+TQString Member List | tqstring-members.html
+TQStringList Class | tqstringlist.html
+TQStringList Member List | tqstringlist-members.html
 QStyle Class | ntqstyle.html
 QStyle Member List | qstyle-members.html
 QStyleFactory Class | ntqstylefactory.html
@@ -1372,9 +1372,9 @@ tqsqlrecord.h Include File | tqsqlrecord-h.html
 tqsqlresult.h Include File | tqsqlresult-h.html
 tqsqlselectcursor.h Include File | tqsqlselectcursor-h.html
 ntqstatusbar.h Include File | qstatusbar-h.html
-ntqstring.h Include File | qstring-h.html
-ntqstringlist.h Include File | qstringlist-h.html
-ntqstrlist.h Include File | qstrlist-h.html
+tqstring.h Include File | tqstring-h.html
+tqstringlist.h Include File | tqstringlist-h.html
+tqstrlist.h Include File | tqstrlist-h.html
 ntqstyle.h Include File | qstyle-h.html
 ntqstylefactory.h Include File | qstylefactory-h.html
 ntqstyleplugin.h Include File | qstyleplugin-h.html

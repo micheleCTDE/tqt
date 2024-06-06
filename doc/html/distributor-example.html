@@ -104,7 +104,7 @@ void Distributor::showPage( <a href="tqwidget.html">TQWidget</a> *page )
         finishButton()-&gt;setDefault( TRUE );
         finishButton()-&gt;setFocus();
 
-        <a href="ntqstring.html">TQString</a> labeltext =
+        <a href="tqstring.html">TQString</a> labeltext =
             tr("&lt;p&gt;&lt;b&gt;Current Library File:&lt;/b&gt; %1&lt;/p&gt;"
                "&lt;table border=0&gt;"
                "&lt;tr&gt;&lt;td&gt;&lt;b&gt;New Installation Prefix:&lt;/b&gt;&lt;/td&gt;&lt;td&gt;%2&lt;/td&gt;&lt;/tr&gt;"
@@ -134,12 +134,12 @@ void Distributor::showPage( <a href="tqwidget.html">TQWidget</a> *page )
 <a name="x2673"></a>    TQWizard::<a href="ntqwizard.html#showPage">showPage</a>( page );
 }
 
-void Distributor::checkLibFilename( const <a href="ntqstring.html">TQString</a> &amp;filename )
+void Distributor::checkLibFilename( const <a href="tqstring.html">TQString</a> &amp;filename )
 {
     setNextEnabled( selectLibrary, FALSE );
 
     <a href="ntqfileinfo.html">TQFileInfo</a> fileinfo( filename );
-<a name="x2661"></a>    if ( ! filename.<a href="ntqstring.html#isEmpty">isEmpty</a>() &amp;&amp; fileinfo.<a href="ntqfileinfo.html#exists">exists</a>() &amp;&amp;
+<a name="x2661"></a>    if ( ! filename.<a href="tqstring.html#isEmpty">isEmpty</a>() &amp;&amp; fileinfo.<a href="ntqfileinfo.html#exists">exists</a>() &amp;&amp;
 <a name="x2665"></a><a name="x2663"></a>         fileinfo.<a href="ntqfileinfo.html#isReadable">isReadable</a>() &amp;&amp; fileinfo.<a href="ntqfileinfo.html#isWritable">isWritable</a>() &amp;&amp;
 <a name="x2664"></a><a name="x2662"></a>         fileinfo.<a href="ntqfileinfo.html#isFile">isFile</a>() &amp;&amp; !fileinfo.<a href="ntqfileinfo.html#isSymLink">isSymLink</a>() )
 <a name="x2671"></a>        timer-&gt;<a href="ntqtimer.html#start">start</a>( 500, TRUE );
@@ -147,8 +147,8 @@ void Distributor::checkLibFilename( const <a href="ntqstring.html">TQString</a> 
 
 void Distributor::browseLibFilename()
 {
-    <a href="ntqstring.html">TQString</a> filename =
-<a name="x2660"></a>        TQFileDialog::<a href="ntqfiledialog.html#getOpenFileName">getOpenFileName</a>( <a href="ntqstring.html#TQString-null">TQString::null</a>, TQString::null, this );
+    <a href="tqstring.html">TQString</a> filename =
+<a name="x2660"></a>        TQFileDialog::<a href="ntqfiledialog.html#getOpenFileName">getOpenFileName</a>( <a href="tqstring.html#TQString-null">TQString::null</a>, TQString::null, this );
     libFilename-&gt;setText( filename );
 }
 
@@ -266,22 +266,22 @@ void Distributor::checkLibData()
     if ( completed == total_steps ) {
         setNextEnabled( selectLibrary, TRUE );
 
-<a name="x2657"></a>        <a href="ntqstring.html">TQString</a> prefix = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[0].value );
+<a name="x2657"></a>        <a href="tqstring.html">TQString</a> prefix = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[0].value );
         prefixPath-&gt;setText( prefix );
 
-        <a href="ntqstring.html">TQString</a> def_bin = prefix + TQString::fromLatin1( "/bin" );
-        <a href="ntqstring.html">TQString</a> def_doc = prefix + TQString::fromLatin1( "/doc" );
-        <a href="ntqstring.html">TQString</a> def_hdr = prefix + TQString::fromLatin1( "/include" );
-        <a href="ntqstring.html">TQString</a> def_lib = prefix + TQString::fromLatin1( "/lib" );
-        <a href="ntqstring.html">TQString</a> def_plg = prefix + TQString::fromLatin1( "/plugins" );
-        <a href="ntqstring.html">TQString</a> def_dat = prefix;
+        <a href="tqstring.html">TQString</a> def_bin = prefix + TQString::fromLatin1( "/bin" );
+        <a href="tqstring.html">TQString</a> def_doc = prefix + TQString::fromLatin1( "/doc" );
+        <a href="tqstring.html">TQString</a> def_hdr = prefix + TQString::fromLatin1( "/include" );
+        <a href="tqstring.html">TQString</a> def_lib = prefix + TQString::fromLatin1( "/lib" );
+        <a href="tqstring.html">TQString</a> def_plg = prefix + TQString::fromLatin1( "/plugins" );
+        <a href="tqstring.html">TQString</a> def_dat = prefix;
 
-        <a href="ntqstring.html">TQString</a> bin = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[1].value );
-        <a href="ntqstring.html">TQString</a> doc = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[2].value );
-        <a href="ntqstring.html">TQString</a> hdr = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[3].value );
-        <a href="ntqstring.html">TQString</a> lib = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[4].value );
-        <a href="ntqstring.html">TQString</a> plg = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[5].value );
-        <a href="ntqstring.html">TQString</a> dat = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[6].value );
+        <a href="tqstring.html">TQString</a> bin = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[1].value );
+        <a href="tqstring.html">TQString</a> doc = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[2].value );
+        <a href="tqstring.html">TQString</a> hdr = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[3].value );
+        <a href="tqstring.html">TQString</a> lib = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[4].value );
+        <a href="tqstring.html">TQString</a> plg = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[5].value );
+        <a href="tqstring.html">TQString</a> dat = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[6].value );
 
         autoSet-&gt;setChecked( def_bin == bin &amp;&amp;
                              def_doc == doc &amp;&amp;
@@ -301,7 +301,7 @@ void Distributor::checkLibData()
     }
 }
 
-void Distributor::checkInstallationPrefix( const <a href="ntqstring.html">TQString</a> &amp;prefix )
+void Distributor::checkInstallationPrefix( const <a href="tqstring.html">TQString</a> &amp;prefix )
 {
     if ( autoSet-&gt;isChecked() ) {
         binPath-&gt;setText( prefix + TQString::fromLatin1( "/bin" ) );
@@ -315,7 +315,7 @@ void Distributor::checkInstallationPrefix( const <a href="ntqstring.html">TQStri
 
 void Distributor::browseInstallationPrefix()
 {
-    <a href="ntqstring.html">TQString</a> prefix =
+    <a href="tqstring.html">TQString</a> prefix =
         TQFileDialog::<a href="ntqfiledialog.html#getOpenFileName">getOpenFileName</a>( TQString::null, TQString::null, this );
     prefixPath-&gt;setText( prefix );
 }

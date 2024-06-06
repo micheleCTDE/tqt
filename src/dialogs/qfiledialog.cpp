@@ -86,7 +86,7 @@
 #include "ntqpushbutton.h"
 #include "ntqregexp.h"
 #include "ntqsplitter.h"
-#include "ntqstrlist.h"
+#include "tqstrlist.h"
 #include "ntqstyle.h"
 #include "ntqtimer.h"
 #include "ntqtoolbutton.h"

@@ -50,7 +50,7 @@
 #include <ntqtextedit.h>
 #include <ntqpalette.h>
 #include <ntqpushbutton.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqtextview.h>
 #include <ntqwhatsthis.h>
 #include <ntqvbox.h>

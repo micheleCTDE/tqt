@@ -139,22 +139,22 @@ more information.
 <p> Example:
 <pre>
     #include &lt;<a href="tqvaluevector-h.html">tqvaluevector.h</a>&gt;
-    #include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
+    #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
     #include &lt;stdio.h&gt;
 
     class Employee
     {
     public:
         Employee(): s(0) {}
-        Employee( const <a href="ntqstring.html">TQString</a>&amp; name, int salary )
+        Employee( const <a href="tqstring.html">TQString</a>&amp; name, int salary )
             : n( name ), s( salary )
         { }
 
-        <a href="ntqstring.html">TQString</a> name()   const          { return n; }
+        <a href="tqstring.html">TQString</a> name()   const          { return n; }
         int     salary() const          { return s; }
         void    setSalary( int salary ) { s = salary; }
     private:
-        <a href="ntqstring.html">TQString</a> n;
+        <a href="tqstring.html">TQString</a> n;
         int     s;
     };
 

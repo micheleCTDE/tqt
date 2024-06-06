@@ -1,7 +1,7 @@
 #ifndef CATEGORYINTERFACE_H
 #define CATEGORYINTERFACE_H
 
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqiconset.h>
 #include <tqobject.h>
 

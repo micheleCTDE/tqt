@@ -37,8 +37,8 @@
 #include <ntqdir.h>
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
-#include <ntqstring.h>
-#include <ntqstringlist.h>
+#include <tqstring.h>
+#include <tqstringlist.h>
 #include <ntqtextstream.h>
 
 #include <errno.h>

@@ -13,7 +13,7 @@
 #include <ntqlcdnumber.h>
 #include <ntqspinbox.h>
 #include <ntqlabel.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqslider.h>
 #include <ntqcheckbox.h>
 

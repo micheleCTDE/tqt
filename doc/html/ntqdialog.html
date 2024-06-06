@@ -172,10 +172,10 @@ dialog is deleted after exec() returns.
 <p> 
 
 <pre>        <a href="ntqfiledialog.html">TQFileDialog</a> *dlg = new <a href="ntqfiledialog.html">TQFileDialog</a>( workingDirectory,
-                <a href="ntqstring.html#TQString-null">TQString::null</a>, 0, 0, TRUE );
+                <a href="tqstring.html#TQString-null">TQString::null</a>, 0, 0, TRUE );
     <a name="x2130"></a>    dlg-&gt;<a href="tqwidget.html#setCaption">setCaption</a>( TQFileDialog::<a href="tqobject.html#tr">tr</a>( "Open" ) );
     <a name="x2128"></a>    dlg-&gt;<a href="ntqfiledialog.html#setMode">setMode</a>( TQFileDialog::ExistingFile );
-        <a href="ntqstring.html">TQString</a> result;
+        <a href="tqstring.html">TQString</a> result;
     <a name="x2126"></a>    if ( dlg-&gt;<a href="#exec">exec</a>() == TQDialog::<a href="#DialogCode-enum">Accepted</a> ) {
     <a name="x2127"></a>        result = dlg-&gt;<a href="ntqfiledialog.html#selectedFile">selectedFile</a>();
     <a name="x2129"></a>        workingDirectory = dlg-&gt;<a href="ntqfiledialog.html#url">url</a>();

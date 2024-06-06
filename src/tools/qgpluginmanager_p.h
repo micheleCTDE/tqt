@@ -43,7 +43,7 @@
 #include "ntqdict.h"
 #include "ntqlibrary.h"
 #include "ntquuid.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "qcom_p.h"
 #endif // QT_H
 

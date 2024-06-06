@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqgl.h>
 #include "glinfo.h"
 

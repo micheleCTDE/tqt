@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqwindowdefs.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #endif // QT_H
 
 const TQRgb  TQT_RGB_MASK    = 0x00ffffff;		// masks RGB values

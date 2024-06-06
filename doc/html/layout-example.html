@@ -87,8 +87,8 @@ public:
     int i;
     for ( i = 1; i &lt;= 4; i++ ) {
         <a href="ntqpushbutton.html">TQPushButton</a>* but = new <a href="ntqpushbutton.html">TQPushButton</a>( this );
-        <a href="ntqstring.html">TQString</a> s;
-<a name="x542"></a>        s.<a href="ntqstring.html#sprintf">sprintf</a>( "Button %d", i );
+        <a href="tqstring.html">TQString</a> s;
+<a name="x542"></a>        s.<a href="tqstring.html#sprintf">sprintf</a>( "Button %d", i );
 <a name="x530"></a>        but-&gt;<a href="ntqbutton.html#setText">setText</a>( s );
 
         // Set horizontal <a href="layout.html#stretch-factor">stretch factor</a> to 10 to let the buttons
@@ -146,8 +146,8 @@ public:
 <a name="x533"></a>        grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( ed, row, linedCol );
 
         // Make a label that is a buddy of the line edit
-        <a href="ntqstring.html">TQString</a> s;
-        s.<a href="ntqstring.html#sprintf">sprintf</a>( "Line &amp;%d", row+1 );
+        <a href="tqstring.html">TQString</a> s;
+        s.<a href="tqstring.html#sprintf">sprintf</a>( "Line &amp;%d", row+1 );
         <a href="ntqlabel.html">TQLabel</a> *label = new <a href="ntqlabel.html">TQLabel</a>( ed, s, this );
         // The label goes in the first column.
         grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( label, row, labelCol );

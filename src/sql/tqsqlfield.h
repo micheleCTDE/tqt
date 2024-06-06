@@ -42,7 +42,7 @@
 #define TQSQLFIELD_H
 
 #ifndef QT_H
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqvariant.h"
 #endif // QT_H
 

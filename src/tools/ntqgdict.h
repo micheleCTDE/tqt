@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqptrcollection.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #endif // QT_H
 
 class TQGDictIterator;

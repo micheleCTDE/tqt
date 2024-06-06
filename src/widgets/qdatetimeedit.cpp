@@ -49,7 +49,7 @@
 #include "ntqpixmap.h"
 #include "ntqapplication.h"
 #include "tqvaluelist.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqstyle.h"
 
 #if defined(TQ_WS_WIN)

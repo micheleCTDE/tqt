@@ -43,7 +43,7 @@
 #ifndef TQT_NO_IM
 #include "qmultiinputcontext.h"
 #include <ntqinputcontextfactory.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqpopupmenu.h>
 #ifndef TQT_NO_IM_EXTENSIONS
 #include <ntqsettings.h>

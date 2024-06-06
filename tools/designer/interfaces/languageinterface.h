@@ -49,9 +49,9 @@
 
 #include <private/qcom_p.h>
 #include <tqvaluelist.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <tqmap.h>
-#include <ntqstrlist.h>
+#include <tqstrlist.h>
 
 // {f208499a-6f69-4883-9219-6e936e55a330}
 #ifndef IID_Language

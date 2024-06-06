@@ -90,7 +90,7 @@ is called. At the beginning of prefix-URI scopes
 <p> <p>See also <a href="tqxmldtdhandler.html">TQXmlDTDHandler</a>, <a href="tqxmldeclhandler.html">TQXmlDeclHandler</a>, <a href="tqxmlentityresolver.html">TQXmlEntityResolver</a>, <a href="tqxmlerrorhandler.html">TQXmlErrorHandler</a>, <a href="tqxmllexicalhandler.html">TQXmlLexicalHandler</a>, and <a href="xml-tools.html">XML</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn>bool <a name="characters"></a>TQXmlContentHandler::characters ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;ch )<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="characters"></a>TQXmlContentHandler::characters ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;ch )<tt> [pure virtual]</tt>
 </h3>
 
 <p> The reader calls this function when it has parsed a chunk of
@@ -120,7 +120,7 @@ reports an error. The reader uses the function <a href="#errorString">errorStrin
 get the error message.
 <p> <p>See also <a href="#startDocument">startDocument</a>().
 
-<h3 class=fn>bool <a name="endElement"></a>TQXmlContentHandler::endElement ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;namespaceURI, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;localName, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName )<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="endElement"></a>TQXmlContentHandler::endElement ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;namespaceURI, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;localName, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName )<tt> [pure virtual]</tt>
 </h3>
 
 <p> The reader calls this function when it has parsed an end element
@@ -133,7 +133,7 @@ get the error message.
 <p> <p>See also <a href="#startElement">startElement</a>().
 
 <p>Example: <a href="xml-sax-walkthrough.html#x2136">xml/tagreader/structureparser.cpp</a>.
-<h3 class=fn>bool <a name="endPrefixMapping"></a>TQXmlContentHandler::endPrefixMapping ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;prefix )<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="endPrefixMapping"></a>TQXmlContentHandler::endPrefixMapping ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;prefix )<tt> [pure virtual]</tt>
 </h3>
 
 <p> The reader calls this function to signal the end of a prefix
@@ -144,13 +144,13 @@ get the error message.
 <p> See also the <a href="xml.html#sax2Namespaces">namespace description</a>.
 <p> <p>See also <a href="#startPrefixMapping">startPrefixMapping</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="errorString"></a>TQXmlContentHandler::errorString ()<tt> [pure virtual]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="errorString"></a>TQXmlContentHandler::errorString ()<tt> [pure virtual]</tt>
 </h3>
 
 <p> The reader calls this function to get an error string, e.g. if any
 of the handler functions returns FALSE.
 
-<h3 class=fn>bool <a name="ignorableWhitespace"></a>TQXmlContentHandler::ignorableWhitespace ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;ch )<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="ignorableWhitespace"></a>TQXmlContentHandler::ignorableWhitespace ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;ch )<tt> [pure virtual]</tt>
 </h3>
 
 <p> Some readers may use this function to report each chunk of
@@ -159,7 +159,7 @@ whitespace in element content. The whitespace is reported in <em>ch</em>.
 reports an error. The reader uses the function <a href="#errorString">errorString</a>() to
 get the error message.
 
-<h3 class=fn>bool <a name="processingInstruction"></a>TQXmlContentHandler::processingInstruction ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;target, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;data )<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="processingInstruction"></a>TQXmlContentHandler::processingInstruction ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;target, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;data )<tt> [pure virtual]</tt>
 </h3>
 
 <p> The reader calls this function when it has parsed a processing
@@ -180,7 +180,7 @@ the document.
 destroyed. (Do not use the <em>locator</em> after the reader is
 destroyed).
 
-<h3 class=fn>bool <a name="skippedEntity"></a>TQXmlContentHandler::skippedEntity ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;name )<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="skippedEntity"></a>TQXmlContentHandler::skippedEntity ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name )<tt> [pure virtual]</tt>
 </h3>
 
 <p> Some readers may skip entities if they have not seen the
@@ -204,7 +204,7 @@ get the error message.
 <p> <p>See also <a href="#endDocument">endDocument</a>().
 
 <p>Example: <a href="xml-sax-walkthrough.html#x2137">xml/tagreader/structureparser.cpp</a>.
-<h3 class=fn>bool <a name="startElement"></a>TQXmlContentHandler::startElement ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;namespaceURI, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;localName, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName, const&nbsp;<a href="tqxmlattributes.html">TQXmlAttributes</a>&nbsp;&amp;&nbsp;atts )<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="startElement"></a>TQXmlContentHandler::startElement ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;namespaceURI, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;localName, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName, const&nbsp;<a href="tqxmlattributes.html">TQXmlAttributes</a>&nbsp;&amp;&nbsp;atts )<tt> [pure virtual]</tt>
 </h3>
 
 <p> The reader calls this function when it has parsed a start element
@@ -219,7 +219,7 @@ values. The attribute list contains attributes used for namespace
 declaration (i.e. attributes starting with xmlns) only if the
 namespace-prefix property of the reader is TRUE.
 <p> The argument <em>namespaceURI</em> is the namespace URI, or
-<a href="ntqstring.html#TQString-null">TQString::null</a> if the element has no namespace URI or if no
+<a href="tqstring.html#TQString-null">TQString::null</a> if the element has no namespace URI or if no
 namespace processing is done. <em>localName</em> is the local name
 (without prefix), or TQString::null if no namespace processing is
 done, <em>qName</em> is the qualified name (with prefix) and <em>atts</em> are
@@ -232,7 +232,7 @@ get the error message.
 <p> <p>See also <a href="#endElement">endElement</a>().
 
 <p>Example: <a href="xml-sax-walkthrough.html#x2138">xml/tagreader/structureparser.cpp</a>.
-<h3 class=fn>bool <a name="startPrefixMapping"></a>TQXmlContentHandler::startPrefixMapping ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;prefix, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;uri )<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="startPrefixMapping"></a>TQXmlContentHandler::startPrefixMapping ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;prefix, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;uri )<tt> [pure virtual]</tt>
 </h3>
 
 <p> The reader calls this function to signal the begin of a prefix-URI

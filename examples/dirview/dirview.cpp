@@ -18,8 +18,8 @@
 #include <ntqmessagebox.h>
 #include <ntqdragobject.h>
 #include <ntqmime.h>
-#include <ntqstrlist.h>
-#include <ntqstringlist.h>
+#include <tqstrlist.h>
+#include <tqstringlist.h>
 #include <ntqapplication.h>
 #include <ntqheader.h>
 

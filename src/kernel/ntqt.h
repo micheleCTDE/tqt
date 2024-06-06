@@ -25,7 +25,7 @@
 #include "ntqgarray.h"
 #include "ntqmemarray.h"
 #include "ntqcstring.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "tqptrlist.h"
 #include "ntqiodevice.h"
 #include "ntqkeysequence.h"
@@ -45,7 +45,7 @@
 #include "ntqbitarray.h"
 #include "ntqregion.h"
 #include "tqsql.h"
-#include "ntqstrlist.h"
+#include "tqstrlist.h"
 #include "tqvaluelist.h"
 #include "tqmap.h"
 #include "ntqdatetime.h"
@@ -56,7 +56,7 @@
 #include "ntqdict.h"
 #include "ntqevent.h"
 #include "ntqhostaddress.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqcolor.h"
 #include <tqdom.h>
 #include "tqobject.h"
@@ -220,7 +220,7 @@
 #include <ntqmenubar.h>
 #include <tqcanvas.h>
 #include "ntqtranslator.h"
-#include <ntqstrvec.h>
+#include <tqstrvec.h>
 #include <ntqinterlacestyle.h>
 #include <ntqstylefactory.h>
 #include <ntqstyleplugin.h>

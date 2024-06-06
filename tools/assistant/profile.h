@@ -35,8 +35,8 @@
 #define PROFILE_H
 
 #include <ntqfileinfo.h>
-#include <ntqstring.h>
-#include <ntqstringlist.h>
+#include <tqstring.h>
+#include <tqstringlist.h>
 #include <tqmap.h>
 
 class DocuParser;

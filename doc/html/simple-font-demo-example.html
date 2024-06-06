@@ -82,8 +82,8 @@ private:
 <p> <pre>/* $Id: qt/viewer.cpp   3.3.8   edited May 27 2003 $ */
 
 #include "viewer.h"
-#include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
-#include &lt;<a href="qstringlist-h.html">ntqstringlist.h</a>&gt;
+#include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
+#include &lt;<a href="tqstringlist-h.html">tqstringlist.h</a>&gt;
 #include &lt;<a href="qtextview-h.html">ntqtextview.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
@@ -93,9 +93,9 @@ private:
 {
     setFontSubstitutions();
 
-<a name="x2850"></a>    <a href="ntqstring.html">TQString</a> greeting_heb = TQString::<a href="ntqstring.html#fromUtf8">fromUtf8</a>( "\327\251\327\234\327\225\327\235" );
-    <a href="ntqstring.html">TQString</a> greeting_ru = TQString::<a href="ntqstring.html#fromUtf8">fromUtf8</a>( "\320\227\320\264\321\200\320\260\320\262\321\201\321\202\320\262\321\203\320\271\321\202\320\265" );
-    <a href="ntqstring.html">TQString</a> greeting_en( "Hello" );
+<a name="x2850"></a>    <a href="tqstring.html">TQString</a> greeting_heb = TQString::<a href="tqstring.html#fromUtf8">fromUtf8</a>( "\327\251\327\234\327\225\327\235" );
+    <a href="tqstring.html">TQString</a> greeting_ru = TQString::<a href="tqstring.html#fromUtf8">fromUtf8</a>( "\320\227\320\264\321\200\320\260\320\262\321\201\321\202\320\262\321\203\320\271\321\202\320\265" );
+    <a href="tqstring.html">TQString</a> greeting_en( "Hello" );
 
     greetings = new <a href="ntqtextview.html">TQTextView</a>( this, "textview" );
 
@@ -166,15 +166,15 @@ void <a name="f594"></a>Viewer::showFontInfo( <a href="ntqfont.html">TQFont</a> 
 {
     <a href="ntqfontinfo.html">TQFontInfo</a> info( font );
 
-    <a href="ntqstring.html">TQString</a> messageText;
+    <a href="tqstring.html">TQString</a> messageText;
     messageText = "Font requested: \"" +
 <a name="x2838"></a>                  font.<a href="ntqfont.html#family">family</a>() + "\" " +
-<a name="x2851"></a><a name="x2841"></a>                  TQString::<a href="ntqstring.html#number">number</a>( font.<a href="ntqfont.html#pointSize">pointSize</a>() ) + "pt&lt;BR&gt;" +
+<a name="x2851"></a><a name="x2841"></a>                  TQString::<a href="tqstring.html#number">number</a>( font.<a href="ntqfont.html#pointSize">pointSize</a>() ) + "pt&lt;BR&gt;" +
                   "Font used: \"" +
 <a name="x2848"></a>                  info.<a href="ntqfontinfo.html#family">family</a>() + "\" " +
-<a name="x2849"></a>                  TQString::<a href="ntqstring.html#number">number</a>( info.<a href="ntqfontinfo.html#pointSize">pointSize</a>() ) + "pt&lt;P&gt;";
+<a name="x2849"></a>                  TQString::<a href="tqstring.html#number">number</a>( info.<a href="ntqfontinfo.html#pointSize">pointSize</a>() ) + "pt&lt;P&gt;";
 
-<a name="x2847"></a>    <a href="ntqstringlist.html">TQStringList</a> substitutions = TQFont::<a href="ntqfont.html#substitutes">substitutes</a>( font.<a href="ntqfont.html#family">family</a>() );
+<a name="x2847"></a>    <a href="tqstringlist.html">TQStringList</a> substitutions = TQFont::<a href="ntqfont.html#substitutes">substitutes</a>( font.<a href="ntqfont.html#family">family</a>() );
 
 <a name="x2856"></a>    if ( ! substitutions.<a href="tqvaluelist.html#isEmpty">isEmpty</a>() ){
         messageText += "The following substitutions exist for " + \
@@ -196,7 +196,7 @@ void <a name="f594"></a>Viewer::showFontInfo( <a href="ntqfont.html">TQFont</a> 
 
 void <a name="f595"></a>Viewer::setFontSubstitutions()
 {
-    <a href="ntqstringlist.html">TQStringList</a> substitutes;
+    <a href="tqstringlist.html">TQStringList</a> substitutes;
 <a name="x2853"></a>    substitutes.<a href="tqvaluelist.html#append">append</a>( "Times" );
     substitutes +=  "Mincho",
     substitutes &lt;&lt; "Arabic Newspaper" &lt;&lt; "crox";

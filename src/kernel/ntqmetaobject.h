@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqconnection.h"
-#include "ntqstrlist.h"
+#include "tqstrlist.h"
 #endif // QT_H
 
 #ifndef Q_MOC_OUTPUT_REVISION

@@ -39,7 +39,7 @@
 **
 **********************************************************************/
 
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqregexp.h"
 #include "ntqdatastream.h"
 

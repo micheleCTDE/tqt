@@ -51,7 +51,7 @@
 #include "ntqguardedptr.h"
 #include "ntqshared.h"
 #include "ntqintdict.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #endif // QT_H
 
 

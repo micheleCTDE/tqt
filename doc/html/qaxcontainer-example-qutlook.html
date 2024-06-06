@@ -79,10 +79,10 @@ a new protected slot <tt>updateOutlook</tt>, and also three members of type <a h
 
 The implementation of the ABListViewItem class is trivial:
 <pre>    ABListViewItem::ABListViewItem( <a href="ntqlistview.html">TQListView</a> *listview,
-                                    <a href="ntqstring.html">TQString</a> firstName,
-                                    <a href="ntqstring.html">TQString</a> lastName,
-                                    <a href="ntqstring.html">TQString</a> address,
-                                    <a href="ntqstring.html">TQString</a> eMail,
+                                    <a href="tqstring.html">TQString</a> firstName,
+                                    <a href="tqstring.html">TQString</a> lastName,
+                                    <a href="tqstring.html">TQString</a> address,
+                                    <a href="tqstring.html">TQString</a> eMail,
                                     <a href="qaxobject.html">TQAxObject</a> *contact )
     : <a href="qlistviewitem.html">TQListViewItem</a>( listview, firstName, lastName, address, eMail ), contact_item( contact )
     {
@@ -166,10 +166,10 @@ entries, so the item has to be removed from its parent object.
 
         <a href="qaxobject.html">TQAxObject</a> *item = contactItems-&gt;querySubObject( "GetFirst()" );
         while ( item ) {
-    <a name="x2729"></a>        <a href="ntqstring.html">TQString</a> firstName = item-&gt;<a href="tqobject.html#property">property</a>( "FirstName" ).toString();
-            <a href="ntqstring.html">TQString</a> lastName = item-&gt;<a href="tqobject.html#property">property</a>( "LastName" ).toString();
-            <a href="ntqstring.html">TQString</a> address = item-&gt;<a href="tqobject.html#property">property</a>( "HomeAddress" ).toString();
-            <a href="ntqstring.html">TQString</a> email = item-&gt;<a href="tqobject.html#property">property</a>( "Email1Address" ).toString();
+    <a name="x2729"></a>        <a href="tqstring.html">TQString</a> firstName = item-&gt;<a href="tqobject.html#property">property</a>( "FirstName" ).toString();
+            <a href="tqstring.html">TQString</a> lastName = item-&gt;<a href="tqobject.html#property">property</a>( "LastName" ).toString();
+            <a href="tqstring.html">TQString</a> address = item-&gt;<a href="tqobject.html#property">property</a>( "HomeAddress" ).toString();
+            <a href="tqstring.html">TQString</a> email = item-&gt;<a href="tqobject.html#property">property</a>( "Email1Address" ).toString();
 
             (void)new ABListViewItem( listView, firstName, lastName, address, email, item );
             // the listviewitem takes ownership

@@ -35,7 +35,7 @@
 #define OUTPUTWINDOW_H
 
 #include <ntqtabwidget.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <tqvaluelist.h>
 #include <ntqlistview.h>
 

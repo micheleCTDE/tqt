@@ -11,7 +11,7 @@
 #define IMAGEFIP_H
 
 #include <ntqfiledialog.h>
-#include <ntqstrlist.h>
+#include <tqstrlist.h>
 #include <ntqpixmap.h>
 
 class ImageIconProvider : public TQFileIconProvider

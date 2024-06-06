@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqwidget.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqiconset.h" // conversion TQPixmap->TQIconset
 #endif // QT_H
 

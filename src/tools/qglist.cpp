@@ -92,7 +92,7 @@
   customize the subclasses, namely compareItems(), read() and
   write. Normally, you do not have to reimplement any of these
   functions.  If you still want to reimplement them, see the TQStrList
-  class (ntqstrlist.h) for an example.
+  class (tqstrlist.h) for an example.
 */
 
 

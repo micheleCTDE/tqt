@@ -40,8 +40,8 @@
 #define __META_H__
 
 #include <tqmap.h>
-#include <ntqstringlist.h>
-#include <ntqstring.h>
+#include <tqstringlist.h>
+#include <tqstring.h>
 
 class TQMakeMetaInfo 
 {

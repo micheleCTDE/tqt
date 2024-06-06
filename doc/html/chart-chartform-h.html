@@ -38,7 +38,7 @@ body { background: #ffffff; color: black; }
 #include "element.h"
 
 #include &lt;<a href="qmainwindow-h.html">ntqmainwindow.h</a>&gt;
-#include &lt;<a href="qstringlist-h.html">ntqstringlist.h</a>&gt;
+#include &lt;<a href="tqstringlist-h.html">tqstringlist.h</a>&gt;
 
 
 class CanvasView;
@@ -59,7 +59,7 @@ public:
     enum ChartType { PIE, VERTICAL_BAR, HORIZONTAL_BAR };
     enum AddValuesType { NO, YES, AS_PERCENTAGE };
 
-    ChartForm( const <a href="ntqstring.html">TQString</a>&amp; filename );
+    ChartForm( const <a href="tqstring.html">TQString</a>&amp; filename );
     ~ChartForm();
 
     int chartType() { return m_chartType; }
@@ -91,14 +91,14 @@ private slots:
 
 private:
     void init();
-    void load( const <a href="ntqstring.html">TQString</a>&amp; filename );
+    void load( const <a href="tqstring.html">TQString</a>&amp; filename );
     bool okToClear();
     void drawPieChart( const double scales[], double total, int count );
     void drawVerticalBarChart( const double scales[], double total, int count );
     void drawHorizontalBarChart( const double scales[], double total, int count );
 
-    <a href="ntqstring.html">TQString</a> valueLabel( const <a href="ntqstring.html">TQString</a>&amp; label, double value, double total );
-    void updateRecentFiles( const <a href="ntqstring.html">TQString</a>&amp; filename );
+    <a href="tqstring.html">TQString</a> valueLabel( const <a href="tqstring.html">TQString</a>&amp; label, double value, double total );
+    void updateRecentFiles( const <a href="tqstring.html">TQString</a>&amp; filename );
     void updateRecentFilesMenu();
     void setChartType( ChartType chartType );
 
@@ -108,8 +108,8 @@ private:
     <a href="ntqaction.html">TQAction</a> *optionsVerticalBarChartAction;
 
 
-    <a href="ntqstring.html">TQString</a> m_filename;
-    <a href="ntqstringlist.html">TQStringList</a> m_recentFiles;
+    <a href="tqstring.html">TQString</a> m_filename;
+    <a href="tqstringlist.html">TQStringList</a> m_recentFiles;
     <a href="tqcanvas.html">TQCanvas</a> *m_canvas;
     CanvasView *m_canvasView;
     bool m_changed;

@@ -46,7 +46,7 @@
 #include "qdir_p.h"
 #include "ntqfileinfo.h"
 #include "ntqregexp.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 
 #ifdef TQT_THREAD_SUPPORT
 #  include <private/qmutexpool_p.h>

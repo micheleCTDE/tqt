@@ -144,7 +144,7 @@ enumerations. The \c Element class does not derive from \link ntqt.html
 Qt\endlink, so we need to include \c ntqnamespace.h to have access to
 the TQt enum names. An alternative approach would have been to have
 made \c Element a \link ntqt.html Qt\endlink subclass. We include \c
-ntqstring.h to make use of Qt's Unicode strings. As a convenience we
+tqstring.h to make use of Qt's Unicode strings. As a convenience we
 will \c typedef a vector container for \c{Element}s, which is why we
 pull in the \c tqvaluevector.h header.
 
@@ -250,7 +250,7 @@ filter the data using a scripting language.
 \printto const
 
 Our implementation of the operators requires the inclusion of \c
-ntqtextstream.h and \c ntqstringlist.h. 
+ntqtextstream.h and \c tqstringlist.h. 
 
 \printto Element
 
@@ -284,7 +284,7 @@ separator. The final field is the label followed by a newline.
 \printline
 
 To read an element we read one record (i.e. one line). We break the
-data into fields using QStringList::split(). Because it is possible
+data into fields using TQStringList::split(). Because it is possible
 that a label will contain \c FIELD_SEP characters we use
 TQString::section() to extract all the text from the last field to the
 end of the line. If there are enough fields and the value, colors and
@@ -621,7 +621,7 @@ tutorial2-07.html File Handling\endlink) to perform the save.
 \section1 Managing a list of Recently Opened Files
 
 \quotefile chart/chartform.h
-\skipto QStringList m_recentFiles
+\skipto TQStringList m_recentFiles
 \printline
 
 We hold the list of recently opened files in a string list.

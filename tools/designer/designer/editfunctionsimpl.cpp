@@ -43,7 +43,7 @@
 #include <ntqpushbutton.h>
 #include <ntqlineedit.h>
 #include <ntqcombobox.h>
-#include <ntqstrlist.h>
+#include <tqstrlist.h>
 #include <ntqmessagebox.h>
 #include <ntqlayout.h>
 #include <ntqlabel.h>

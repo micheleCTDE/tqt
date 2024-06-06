@@ -44,7 +44,7 @@
 #include "qsimpleinputcontext.h"
 #include "qsimpleinputcontextplugin.h"
 #include <ntqinputcontextplugin.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 
 
 TQSimpleInputContextPlugin::TQSimpleInputContextPlugin()

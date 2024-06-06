@@ -1009,12 +1009,12 @@
     <keyword ref="qchar.html#operator-gt">operator&gt;</keyword>
     <keyword ref="qchar.html#operator-gt-eq">operator&gt;=</keyword>
     <section ref="qchar-members.html" title="List of All Member Functions"/>
-    <section ref="qstring-h.html" title="Header File"/>
+    <section ref="tqstring-h.html" title="Header File"/>
 </section>
 <section ref="qcharref.html" title="QCharRef Class Reference">
     <keyword ref="qcharref.html">QCharRef</keyword>
     <section ref="qcharref-members.html" title="List of All Member Functions"/>
-    <section ref="qstring-h.html" title="Header File"/>
+    <section ref="tqstring-h.html" title="Header File"/>
 </section>
 <section ref="ntqcheckbox.html" title="QCheckBox Class Reference">
     <keyword ref="ntqcheckbox.html">QCheckBox</keyword>
@@ -1278,7 +1278,7 @@
     <keyword ref="qconststring.html#string">string</keyword>
     <keyword ref="qconststring.html#~QConstString">~QConstString</keyword>
     <section ref="qconststring-members.html" title="List of All Member Functions"/>
-    <section ref="qstring-h.html" title="Header File"/>
+    <section ref="tqstring-h.html" title="Header File"/>
 </section>
 <section ref="qcontextmenuevent.html" title="QContextMenuEvent Class Reference">
     <keyword ref="qcontextmenuevent.html">QContextMenuEvent</keyword>
@@ -7223,124 +7223,124 @@
     <section ref="qstoreddrag-members.html" title="List of All Member Functions"/>
     <section ref="qdragobject-h.html" title="Header File"/>
 </section>
-<section ref="qstrilist.html" title="QStrIList Class Reference">
-    <keyword ref="qstrilist.html">QStrIList</keyword>
-    <keyword ref="qstrilist.html#~QStrIList">~QStrIList</keyword>
-    <section ref="qstrilist-members.html" title="List of All Member Functions"/>
-    <section ref="qstrlist-h.html" title="Header File"/>
+<section ref="tqstrilist.html" title="TQStrIList Class Reference">
+    <keyword ref="tqstrilist.html">TQStrIList</keyword>
+    <keyword ref="tqstrilist.html#~TQStrIList">~TQStrIList</keyword>
+    <section ref="tqstrilist-members.html" title="List of All Member Functions"/>
+    <section ref="tqstrlist-h.html" title="Header File"/>
 </section>
-<section ref="ntqstring.html" title="TQString Class Reference">
-    <keyword ref="ntqstring.html">TQString</keyword>
-    <keyword ref="ntqstring.html#SectionFlags">SectionFlags</keyword>
-    <keyword ref="ntqstring.html#append">append</keyword>
-    <keyword ref="ntqstring.html#arg">arg</keyword>
-    <keyword ref="ntqstring.html#ascii">ascii</keyword>
-    <keyword ref="ntqstring.html#at">at</keyword>
-    <keyword ref="ntqstring.html#capacity">capacity</keyword>
-    <keyword ref="ntqstring.html#compare">compare</keyword>
-    <keyword ref="ntqstring.html#compose">compose</keyword>
-    <keyword ref="ntqstring.html#constref">constref</keyword>
-    <keyword ref="ntqstring.html#contains">contains</keyword>
-    <keyword ref="ntqstring.html#detach">detach</keyword>
-    <keyword ref="ntqstring.html#endsWith">endsWith</keyword>
-    <keyword ref="ntqstring.html#fill">fill</keyword>
-    <keyword ref="ntqstring.html#find">find</keyword>
-    <keyword ref="ntqstring.html#findRev">findRev</keyword>
-    <keyword ref="ntqstring.html#fromAscii">fromAscii</keyword>
-    <keyword ref="ntqstring.html#fromLatin1">fromLatin1</keyword>
-    <keyword ref="ntqstring.html#fromLocal8Bit">fromLocal8Bit</keyword>
-    <keyword ref="ntqstring.html#fromUcs2">fromUcs2</keyword>
-    <keyword ref="ntqstring.html#fromUtf8">fromUtf8</keyword>
-    <keyword ref="ntqstring.html#insert">insert</keyword>
-    <keyword ref="ntqstring.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqstring.html#isNull">isNull</keyword>
-    <keyword ref="ntqstring.html#latin1">latin1</keyword>
-    <keyword ref="ntqstring.html#latin1ToUnicode">latin1ToUnicode</keyword>
-    <keyword ref="ntqstring.html#left">left</keyword>
-    <keyword ref="ntqstring.html#leftJustify">leftJustify</keyword>
-    <keyword ref="ntqstring.html#length">length</keyword>
-    <keyword ref="ntqstring.html#local8Bit">local8Bit</keyword>
-    <keyword ref="ntqstring.html#localeAwareCompare">localeAwareCompare</keyword>
-    <keyword ref="ntqstring.html#lower">lower</keyword>
-    <keyword ref="ntqstring.html#mid">mid</keyword>
-    <keyword ref="ntqstring.html#number">number</keyword>
-    <keyword ref="ntqstring.html#operator-const-char-*">operator const char *</keyword>
-    <keyword ref="ntqstring.html#operator-std::string">string</keyword>
-    <keyword ref="ntqstring.html#operator!">operator!</keyword>
-    <keyword ref="ntqstring.html#operator+-eq">operator+=</keyword>
-    <keyword ref="ntqstring.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqstring.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqstring.html#prepend">prepend</keyword>
-    <keyword ref="ntqstring.html#real_detach">real_detach</keyword>
-    <keyword ref="ntqstring.html#ref">ref</keyword>
-    <keyword ref="ntqstring.html#remove">remove</keyword>
-    <keyword ref="ntqstring.html#replace">replace</keyword>
-    <keyword ref="ntqstring.html#reserve">reserve</keyword>
-    <keyword ref="ntqstring.html#right">right</keyword>
-    <keyword ref="ntqstring.html#rightJustify">rightJustify</keyword>
-    <keyword ref="ntqstring.html#section">section</keyword>
-    <keyword ref="ntqstring.html#setAscii">setAscii</keyword>
-    <keyword ref="ntqstring.html#setLatin1">setLatin1</keyword>
-    <keyword ref="ntqstring.html#setLength">setLength</keyword>
-    <keyword ref="ntqstring.html#setNum">setNum</keyword>
-    <keyword ref="ntqstring.html#setUnicode">setUnicode</keyword>
-    <keyword ref="ntqstring.html#setUnicodeCodes">setUnicodeCodes</keyword>
-    <keyword ref="ntqstring.html#simplifyWhiteSpace">simplifyWhiteSpace</keyword>
-    <keyword ref="ntqstring.html#sprintf">sprintf</keyword>
-    <keyword ref="ntqstring.html#squeeze">squeeze</keyword>
-    <keyword ref="ntqstring.html#startsWith">startsWith</keyword>
-    <keyword ref="ntqstring.html#stripWhiteSpace">stripWhiteSpace</keyword>
-    <keyword ref="ntqstring.html#toDouble">toDouble</keyword>
-    <keyword ref="ntqstring.html#toFloat">toFloat</keyword>
-    <keyword ref="ntqstring.html#toInt">toInt</keyword>
-    <keyword ref="ntqstring.html#toLong">toLong</keyword>
-    <keyword ref="ntqstring.html#toLongLong">toLongLong</keyword>
-    <keyword ref="ntqstring.html#toShort">toShort</keyword>
-    <keyword ref="ntqstring.html#toUInt">toUInt</keyword>
-    <keyword ref="ntqstring.html#toULong">toULong</keyword>
-    <keyword ref="ntqstring.html#toULongLong">toULongLong</keyword>
-    <keyword ref="ntqstring.html#toUShort">toUShort</keyword>
-    <keyword ref="ntqstring.html#truncate">truncate</keyword>
-    <keyword ref="ntqstring.html#ucs2">ucs2</keyword>
-    <keyword ref="ntqstring.html#unicode">unicode</keyword>
-    <keyword ref="ntqstring.html#unicodeToLatin1">unicodeToLatin1</keyword>
-    <keyword ref="ntqstring.html#upper">upper</keyword>
-    <keyword ref="ntqstring.html#utf8">utf8</keyword>
-    <keyword ref="ntqstring.html#~TQString">~TQString</keyword>
-    <keyword ref="ntqstring.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqstring.html#operator+">operator+</keyword>
-    <keyword ref="ntqstring.html#operator-lt">operator&lt;</keyword>
-    <keyword ref="ntqstring.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqstring.html#operator-lt-eq">operator&lt;=</keyword>
-    <keyword ref="ntqstring.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqstring.html#operator-gt">operator&gt;</keyword>
-    <keyword ref="ntqstring.html#operator-gt-eq">operator&gt;=</keyword>
-    <keyword ref="ntqstring.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qstring-members.html" title="List of All Member Functions"/>
-    <section ref="qstring-h.html" title="Header File"/>
+<section ref="tqstring.html" title="TQString Class Reference">
+    <keyword ref="tqstring.html">TQString</keyword>
+    <keyword ref="tqstring.html#SectionFlags">SectionFlags</keyword>
+    <keyword ref="tqstring.html#append">append</keyword>
+    <keyword ref="tqstring.html#arg">arg</keyword>
+    <keyword ref="tqstring.html#ascii">ascii</keyword>
+    <keyword ref="tqstring.html#at">at</keyword>
+    <keyword ref="tqstring.html#capacity">capacity</keyword>
+    <keyword ref="tqstring.html#compare">compare</keyword>
+    <keyword ref="tqstring.html#compose">compose</keyword>
+    <keyword ref="tqstring.html#constref">constref</keyword>
+    <keyword ref="tqstring.html#contains">contains</keyword>
+    <keyword ref="tqstring.html#detach">detach</keyword>
+    <keyword ref="tqstring.html#endsWith">endsWith</keyword>
+    <keyword ref="tqstring.html#fill">fill</keyword>
+    <keyword ref="tqstring.html#find">find</keyword>
+    <keyword ref="tqstring.html#findRev">findRev</keyword>
+    <keyword ref="tqstring.html#fromAscii">fromAscii</keyword>
+    <keyword ref="tqstring.html#fromLatin1">fromLatin1</keyword>
+    <keyword ref="tqstring.html#fromLocal8Bit">fromLocal8Bit</keyword>
+    <keyword ref="tqstring.html#fromUcs2">fromUcs2</keyword>
+    <keyword ref="tqstring.html#fromUtf8">fromUtf8</keyword>
+    <keyword ref="tqstring.html#insert">insert</keyword>
+    <keyword ref="tqstring.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqstring.html#isNull">isNull</keyword>
+    <keyword ref="tqstring.html#latin1">latin1</keyword>
+    <keyword ref="tqstring.html#latin1ToUnicode">latin1ToUnicode</keyword>
+    <keyword ref="tqstring.html#left">left</keyword>
+    <keyword ref="tqstring.html#leftJustify">leftJustify</keyword>
+    <keyword ref="tqstring.html#length">length</keyword>
+    <keyword ref="tqstring.html#local8Bit">local8Bit</keyword>
+    <keyword ref="tqstring.html#localeAwareCompare">localeAwareCompare</keyword>
+    <keyword ref="tqstring.html#lower">lower</keyword>
+    <keyword ref="tqstring.html#mid">mid</keyword>
+    <keyword ref="tqstring.html#number">number</keyword>
+    <keyword ref="tqstring.html#operator-const-char-*">operator const char *</keyword>
+    <keyword ref="tqstring.html#operator-std::string">string</keyword>
+    <keyword ref="tqstring.html#operator!">operator!</keyword>
+    <keyword ref="tqstring.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqstring.html#operator-eq">operator=</keyword>
+    <keyword ref="tqstring.html#operator[]">operator[]</keyword>
+    <keyword ref="tqstring.html#prepend">prepend</keyword>
+    <keyword ref="tqstring.html#real_detach">real_detach</keyword>
+    <keyword ref="tqstring.html#ref">ref</keyword>
+    <keyword ref="tqstring.html#remove">remove</keyword>
+    <keyword ref="tqstring.html#replace">replace</keyword>
+    <keyword ref="tqstring.html#reserve">reserve</keyword>
+    <keyword ref="tqstring.html#right">right</keyword>
+    <keyword ref="tqstring.html#rightJustify">rightJustify</keyword>
+    <keyword ref="tqstring.html#section">section</keyword>
+    <keyword ref="tqstring.html#setAscii">setAscii</keyword>
+    <keyword ref="tqstring.html#setLatin1">setLatin1</keyword>
+    <keyword ref="tqstring.html#setLength">setLength</keyword>
+    <keyword ref="tqstring.html#setNum">setNum</keyword>
+    <keyword ref="tqstring.html#setUnicode">setUnicode</keyword>
+    <keyword ref="tqstring.html#setUnicodeCodes">setUnicodeCodes</keyword>
+    <keyword ref="tqstring.html#simplifyWhiteSpace">simplifyWhiteSpace</keyword>
+    <keyword ref="tqstring.html#sprintf">sprintf</keyword>
+    <keyword ref="tqstring.html#squeeze">squeeze</keyword>
+    <keyword ref="tqstring.html#startsWith">startsWith</keyword>
+    <keyword ref="tqstring.html#stripWhiteSpace">stripWhiteSpace</keyword>
+    <keyword ref="tqstring.html#toDouble">toDouble</keyword>
+    <keyword ref="tqstring.html#toFloat">toFloat</keyword>
+    <keyword ref="tqstring.html#toInt">toInt</keyword>
+    <keyword ref="tqstring.html#toLong">toLong</keyword>
+    <keyword ref="tqstring.html#toLongLong">toLongLong</keyword>
+    <keyword ref="tqstring.html#toShort">toShort</keyword>
+    <keyword ref="tqstring.html#toUInt">toUInt</keyword>
+    <keyword ref="tqstring.html#toULong">toULong</keyword>
+    <keyword ref="tqstring.html#toULongLong">toULongLong</keyword>
+    <keyword ref="tqstring.html#toUShort">toUShort</keyword>
+    <keyword ref="tqstring.html#truncate">truncate</keyword>
+    <keyword ref="tqstring.html#ucs2">ucs2</keyword>
+    <keyword ref="tqstring.html#unicode">unicode</keyword>
+    <keyword ref="tqstring.html#unicodeToLatin1">unicodeToLatin1</keyword>
+    <keyword ref="tqstring.html#upper">upper</keyword>
+    <keyword ref="tqstring.html#utf8">utf8</keyword>
+    <keyword ref="tqstring.html#~TQString">~TQString</keyword>
+    <keyword ref="tqstring.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqstring.html#operator+">operator+</keyword>
+    <keyword ref="tqstring.html#operator-lt">operator&lt;</keyword>
+    <keyword ref="tqstring.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqstring.html#operator-lt-eq">operator&lt;=</keyword>
+    <keyword ref="tqstring.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqstring.html#operator-gt">operator&gt;</keyword>
+    <keyword ref="tqstring.html#operator-gt-eq">operator&gt;=</keyword>
+    <keyword ref="tqstring.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqstring-members.html" title="List of All Member Functions"/>
+    <section ref="tqstring-h.html" title="Header File"/>
 </section>
-<section ref="ntqstringlist.html" title="QStringList Class Reference">
-    <keyword ref="ntqstringlist.html">QStringList</keyword>
-    <keyword ref="ntqstringlist.html#fromStrList">fromStrList</keyword>
-    <keyword ref="ntqstringlist.html#grep">grep</keyword>
-    <keyword ref="ntqstringlist.html#gres">gres</keyword>
-    <keyword ref="ntqstringlist.html#join">join</keyword>
-    <keyword ref="ntqstringlist.html#sort">sort</keyword>
-    <keyword ref="ntqstringlist.html#split">split</keyword>
-    <section ref="qstringlist-members.html" title="List of All Member Functions"/>
-    <section ref="qstringlist-h.html" title="Header File"/>
+<section ref="tqstringlist.html" title="TQStringList Class Reference">
+    <keyword ref="tqstringlist.html">TQStringList</keyword>
+    <keyword ref="tqstringlist.html#fromStrList">fromStrList</keyword>
+    <keyword ref="tqstringlist.html#grep">grep</keyword>
+    <keyword ref="tqstringlist.html#gres">gres</keyword>
+    <keyword ref="tqstringlist.html#join">join</keyword>
+    <keyword ref="tqstringlist.html#sort">sort</keyword>
+    <keyword ref="tqstringlist.html#split">split</keyword>
+    <section ref="tqstringlist-members.html" title="List of All Member Functions"/>
+    <section ref="tqstringlist-h.html" title="Header File"/>
 </section>
-<section ref="ntqstrlist.html" title="QStrList Class Reference">
-    <keyword ref="ntqstrlist.html">QStrList</keyword>
-    <keyword ref="ntqstrlist.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqstrlist.html#~QStrList">~QStrList</keyword>
-    <section ref="qstrlist-members.html" title="List of All Member Functions"/>
-    <section ref="qstrlist-h.html" title="Header File"/>
+<section ref="tqstrlist.html" title="TQStrList Class Reference">
+    <keyword ref="tqstrlist.html">TQStrList</keyword>
+    <keyword ref="tqstrlist.html#operator-eq">operator=</keyword>
+    <keyword ref="tqstrlist.html#~TQStrList">~TQStrList</keyword>
+    <section ref="tqstrlist-members.html" title="List of All Member Functions"/>
+    <section ref="tqstrlist-h.html" title="Header File"/>
 </section>
-<section ref="qstrlistiterator.html" title="QStrListIterator Class Reference">
-    <keyword ref="qstrlistiterator.html">QStrListIterator</keyword>
-    <section ref="qstrlistiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qstrlist-h.html" title="Header File"/>
+<section ref="tqstrlistiterator.html" title="TQStrListIterator Class Reference">
+    <keyword ref="tqstrlistiterator.html">TQStrListIterator</keyword>
+    <section ref="tqstrlistiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqstrlist-h.html" title="Header File"/>
 </section>
 <section ref="ntqstyle.html" title="QStyle Class Reference">
     <keyword ref="ntqstyle.html">QStyle</keyword>

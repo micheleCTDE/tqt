@@ -39,7 +39,7 @@
 
 #ifndef QT_H
 #include "ntqglobal.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqnamespace.h"
 #include <private/qfontdata_p.h>
 #endif // QT_H

@@ -19,10 +19,10 @@ OBJS=project.o main.o makefile.o unixmake.o unixmake2.o borland_bmake.o mingw_ma
  	metrowerks_xml.o pbuilder_pbx.o msvc_objectmodel.o property.o meta.o qtmd5.o
 
 #qt code
-QTOBJS=qstring.o quuid.o qtextstream.o qiodevice.o qglobal.o qgdict.o qcstring.o qdatastream.o \
+QTOBJS=tqstring.o quuid.o qtextstream.o qiodevice.o qglobal.o qgdict.o qcstring.o qdatastream.o \
  	qgarray.o qbuffer.o qglist.o tqptrcollection.o qfile.o qfile_win.o qregexp.o qgvector.o \
  	qgcache.o qbitarray.o qdir.o qfileinfo_win.o qdir_win.o qfileinfo.o qdatetime.o \
- 	qstringlist.o tqmap.o qlibrary.o qlibrary_win.o qconfig.o qsettings.o qsettings_win.o qunicodetables.o \
+ 	tqstringlist.o tqmap.o qlibrary.o qlibrary_win.o qconfig.o qsettings.o qsettings_win.o qunicodetables.o \
 	qlocale.o
 
 
@@ -67,8 +67,8 @@ qgdict.o: ..\src\tools\qgdict.cpp
 qcstring.o: ..\src\tools\qcstring.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qcstring.cpp
 
-qstring.o: ..\src\tools\qstring.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qstring.cpp
+tqstring.o: ..\src\tools\tqstring.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqstring.cpp
 
 qlocale.o: ..\src\tools\qlocale.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qlocale.cpp
@@ -133,8 +133,8 @@ qfileinfo.o: ..\src\tools\qfileinfo.cpp
 qdatetime.o: ..\src\tools\qdatetime.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qdatetime.cpp
 
-qstringlist.o: ..\src\tools\qstringlist.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qstringlist.cpp
+tqstringlist.o: ..\src\tools\tqstringlist.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqstringlist.cpp
 
 tqmap.o: ..\src\tools\tqmap.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqmap.cpp

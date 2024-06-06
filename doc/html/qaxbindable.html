@@ -124,7 +124,7 @@ ActiveX control that the property <em>property</em> has been changed.
 function.
 <p> <p>See also <a href="#requestPropertyChange">requestPropertyChange</a>().
 
-<h3 class=fn>void <a name="reportError"></a>TQAxBindable::reportError ( int&nbsp;code, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;src, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;desc, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;context = TQString::null )<tt> [static]</tt>
+<h3 class=fn>void <a name="reportError"></a>TQAxBindable::reportError ( int&nbsp;code, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;src, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;desc, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;context = TQString::null )<tt> [static]</tt>
 </h3>
 
 <p> Reports an error to the client application. <em>code</em> is a
@@ -143,7 +143,7 @@ Returns TRUE if the client allows the change; otherwise returns
 FALSE.
 <p> This function is usually called first in the write function for <em>property</em>, and writing is abandoned if the function returns FALSE.
 <p> <pre>
-    void MyActiveTQt::setText( const <a href="ntqstring.html">TQString</a> &amp;text )
+    void MyActiveTQt::setText( const <a href="tqstring.html">TQString</a> &amp;text )
     {
         if ( !requestPropertyChange( "text" ) )
             return;

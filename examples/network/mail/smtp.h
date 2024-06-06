@@ -11,7 +11,7 @@
 #define SMTP_H
 
 #include <tqobject.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 
 class TQSocket;
 class TQTextStream;

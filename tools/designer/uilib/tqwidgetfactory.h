@@ -35,7 +35,7 @@
 #define TQWIDGETFACTORY_H
 
 #ifndef QT_H
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <tqptrlist.h>
 #include <tqimage.h>
 #include <ntqpixmap.h>

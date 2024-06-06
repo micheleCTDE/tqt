@@ -37,7 +37,7 @@
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
 #include <ntqregexp.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqtextstream.h>
 
 #ifdef Q_OS_UNIX

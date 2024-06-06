@@ -36,7 +36,7 @@
 
 #include "settingsdialog.h"
 
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <tqptrlist.h>
 #include <ntqlistview.h>
 

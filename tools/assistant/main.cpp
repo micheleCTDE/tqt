@@ -40,7 +40,7 @@
 #include <ntqsocket.h>
 #include <ntqpixmap.h>
 #include <tqptrlist.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqdir.h>
 #include <ntqmessagebox.h>
 #include <ntqguardedptr.h>

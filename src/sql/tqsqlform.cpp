@@ -45,7 +45,7 @@
 #include "tqsqlfield.h"
 #include "tqsqlpropertymap.h"
 #include "tqsqlrecord.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "tqwidget.h"
 #include "ntqdict.h"
 

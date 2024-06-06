@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <tqvaluelist.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqwindowdefs.h>
 #include <stdio.h>
 

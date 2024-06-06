@@ -863,7 +863,7 @@ void VcprojGenerator::initPreLinkEventTools()
 
 // ------------------------------------------------------------------
 // Helper functions to do proper sorting of the
-// qstringlists, for both flat and non-flat modes.
+// tqstringlists, for both flat and non-flat modes.
 inline bool XLessThanY( TQString &x, TQString &y, bool flat_mode )
 {
     if ( flat_mode ) {

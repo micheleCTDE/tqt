@@ -43,11 +43,11 @@ body { background: #ffffff; color: black; }
     {
         <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
 
-        <a href="ntqstring.html">TQString</a> filename;
+        <a href="tqstring.html">TQString</a> filename;
     <a name="x2557"></a>    if ( app.<a href="ntqapplication.html#argc">argc</a>() &gt; 1 ) {
     <a name="x2558"></a>        filename = app.<a href="ntqapplication.html#argv">argv</a>()[1];
-    <a name="x2561"></a>        if ( !filename.<a href="ntqstring.html#endsWith">endsWith</a>( ".cht" ) )
-                filename = <a href="ntqstring.html#TQString-null">TQString::null</a>;
+    <a name="x2561"></a>        if ( !filename.<a href="tqstring.html#endsWith">endsWith</a>( ".cht" ) )
+                filename = <a href="tqstring.html#TQString-null">TQString::null</a>;
         }
 
         ChartForm *cf = new ChartForm( filename );

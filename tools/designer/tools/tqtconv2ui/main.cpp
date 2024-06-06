@@ -33,7 +33,7 @@
 
 #include <ntqapplication.h>
 #include <private/qpluginmanager_p.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqdir.h>
 #include <stdio.h>
 #include "filterinterface.h"

@@ -122,12 +122,12 @@ orientation correctly for you, but you can set it yourself with
 </blockquote><p> <p>See also <a href="ntqtoolbutton.html">TQToolButton</a>, <a href="ntqmainwindow.html">TQMainWindow</a>, <a href="http://www.iarchitect.com/visual.htm">Parts of Isys on Visual Design</a>, <a href="guibooks.html#fowler">GUI Design Handbook: Tool Bar</a>, and <a href="application.html">Main Window and Related Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQToolBar"></a>TQToolBar::TQToolBar ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;label, <a href="ntqmainwindow.html">TQMainWindow</a>&nbsp;*, ToolBarDock = DockTop, bool&nbsp;newLine = FALSE, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQToolBar"></a>TQToolBar::TQToolBar ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;label, <a href="ntqmainwindow.html">TQMainWindow</a>&nbsp;*, ToolBarDock = DockTop, bool&nbsp;newLine = FALSE, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> 
-<h3 class=fn><a name="TQToolBar-2"></a>TQToolBar::TQToolBar ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;label, <a href="ntqmainwindow.html">TQMainWindow</a>&nbsp;*&nbsp;mainWindow, <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent, bool&nbsp;newLine = FALSE, const&nbsp;char&nbsp;*&nbsp;name = 0, WFlags&nbsp;f = 0 )
+<h3 class=fn><a name="TQToolBar-2"></a>TQToolBar::TQToolBar ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;label, <a href="ntqmainwindow.html">TQMainWindow</a>&nbsp;*&nbsp;mainWindow, <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent, bool&nbsp;newLine = FALSE, const&nbsp;char&nbsp;*&nbsp;name = 0, WFlags&nbsp;f = 0 )
 </h3>
 Constructs an empty horizontal toolbar.
 <p> The toolbar is called <em>name</em> and is a child of <em>parent</em> and is
@@ -154,14 +154,14 @@ Adds a separator to the right/bottom of the toolbar.
 </h3>
 Deletes all the toolbar's child widgets.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="label"></a>TQToolBar::label () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="label"></a>TQToolBar::label () const
 </h3><p>Returns the toolbar's label.
 See the <a href="ntqtoolbar.html#label-prop">"label"</a> property for details.
 <h3 class=fn><a href="ntqmainwindow.html">TQMainWindow</a>&nbsp;* <a name="mainWindow"></a>TQToolBar::mainWindow () const
 </h3>
 Returns a pointer to the <a href="ntqmainwindow.html">TQMainWindow</a> which manages this toolbar.
 
-<h3 class=fn>void <a name="setLabel"></a>TQToolBar::setLabel ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp; )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="setLabel"></a>TQToolBar::setLabel ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp; )<tt> [virtual]</tt>
 </h3><p>Sets the toolbar's label.
 See the <a href="ntqtoolbar.html#label-prop">"label"</a> property for details.
 <h3 class=fn>void <a name="setStretchableWidget"></a>TQToolBar::setStretchableWidget ( <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;w )<tt> [virtual]</tt>
@@ -178,7 +178,7 @@ setStretchable() is called.
 
 <p>Examples: <a href="fileiconview-example.html#x896">fileiconview/mainwindow.cpp</a> and <a href="helpviewer-example.html#x1034">helpviewer/helpwindow.cpp</a>.
 <hr><h2>Property Documentation</h2>
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="label-prop"></a>label</h3>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="label-prop"></a>label</h3>
 <p>This property holds the toolbar's label.
 <p>If the toolbar is floated the label becomes the toolbar window's
 caption. There is no default label text.

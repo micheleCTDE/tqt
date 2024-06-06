@@ -38,8 +38,8 @@
 #include <ntqcstring.h>
 #include <ntqdict.h>
 #include <tqmap.h>
-#include <ntqstring.h>
-#include <ntqstringlist.h>
+#include <tqstring.h>
+#include <tqstringlist.h>
 #include <tqvaluelist.h>
 
 #include <string.h>

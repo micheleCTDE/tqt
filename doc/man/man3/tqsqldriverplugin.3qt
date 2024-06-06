@@ -20,7 +20,7 @@ TQSqlDriverPlugin \- Abstract base for custom TQSqlDriver plugins
 .BI "\fB~TQSqlDriverPlugin\fR ()"
 .br
 .ti -1c
-.BI "virtual QStringList \fBkeys\fR () const = 0"
+.BI "virtual TQStringList \fBkeys\fR () const = 0"
 .br
 .ti -1c
 .BI "virtual TQSqlDriver * \fBcreate\fR ( const TQString & key ) = 0"
@@ -45,7 +45,7 @@ You never have to call this explicitly. TQt destroys a plugin automatically when
 Creates and returns a TQSqlDriver object for the driver key \fIkey\fR. The driver key is usually the class name of the required driver.
 .PP
 See also keys().
-.SH "QStringList TQSqlDriverPlugin::keys () const\fC [pure virtual]\fR"
+.SH "TQStringList TQSqlDriverPlugin::keys () const\fC [pure virtual]\fR"
 Returns the list of drivers (keys) this plugin supports.
 .PP
 These keys are usually the class names of the custom drivers that are implemented in the plugin.

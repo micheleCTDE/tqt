@@ -45,7 +45,7 @@
 #include "tqobject.h"
 #include "ntqhostaddress.h"
 #include "ntqsocketnotifier.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #endif // QT_H
 
 #if !defined( TQT_MODULE_NETWORK ) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_NETWORK )

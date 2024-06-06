@@ -42,7 +42,7 @@
 #include <tqptrlist.h>
 #include <ntqdict.h>
 #include <ntqprinter.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqpixmap.h>
 #include <ntqlistview.h>
 

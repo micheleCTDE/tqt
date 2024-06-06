@@ -208,12 +208,12 @@ implements a handler that simply does nothing.
 <p> This makes it easy for us to implement only the functionality
 we in fact need. In our case this is the constructor that
 takes a <a href="ntqlistview.html">TQListView</a> as an argument,
-<p> <pre>        bool startElement( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp; ,
+<p> <pre>        bool startElement( const <a href="tqstring.html">TQString</a>&amp;, const <a href="tqstring.html">TQString</a>&amp;, const <a href="tqstring.html">TQString</a>&amp; ,
                            const <a href="tqxmlattributes.html">TQXmlAttributes</a>&amp; );
 </pre>
 <p> the function to execute at the occurrence of element start tags
 (inherited from <a href="tqxmlcontenthandler.html">TQXmlContentHandler</a>), and
-<p> <pre>        bool endElement( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp; );
+<p> <pre>        bool endElement( const <a href="tqstring.html">TQString</a>&amp;, const <a href="tqstring.html">TQString</a>&amp;, const <a href="tqstring.html">TQString</a>&amp; );
 </pre>
 <p> the code to run when an end tag occurs.
 <p> All we have to implement so far is content handling.
@@ -245,7 +245,7 @@ relevant functions.
 
 <pre>    #include "structureparser.h"
 
-    #include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
+    #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
     #include &lt;<a href="qlistview-h.html">ntqlistview.h</a>&gt;
 </pre>
 <p> <pre>    StructureParser::StructureParser( <a href="ntqlistview.html">TQListView</a> * t )
@@ -279,9 +279,9 @@ element's or attribute's qualified names and one for
 their namespace URIs. Columns are added from left to right
 and with the title as an argument.
 <p> Now let's deal with XML content handling.
-<p> <pre>    bool StructureParser::<a href="tqxmlcontenthandler.html#startElement">startElement</a>( const <a href="ntqstring.html">TQString</a>&amp; namespaceURI,
-                                        const <a href="ntqstring.html">TQString</a>&amp; ,
-                                        const <a href="ntqstring.html">TQString</a>&amp; qName,
+<p> <pre>    bool StructureParser::<a href="tqxmlcontenthandler.html#startElement">startElement</a>( const <a href="tqstring.html">TQString</a>&amp; namespaceURI,
+                                        const <a href="tqstring.html">TQString</a>&amp; ,
+                                        const <a href="tqstring.html">TQString</a>&amp; qName,
                                         const <a href="tqxmlattributes.html">TQXmlAttributes</a>&amp; attributes)
     {
 </pre>
@@ -355,8 +355,8 @@ the current <em>element</em>.
 <p> To prevent the reader from throwing an error we have to
 return TRUE when we successfully dealt with an
 element's start tag.
-<p> <pre>    bool StructureParser::<a href="tqxmlcontenthandler.html#endElement">endElement</a>( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;,
-                                      const <a href="ntqstring.html">TQString</a>&amp; )
+<p> <pre>    bool StructureParser::<a href="tqxmlcontenthandler.html#endElement">endElement</a>( const <a href="tqstring.html">TQString</a>&amp;, const <a href="tqstring.html">TQString</a>&amp;,
+                                      const <a href="tqstring.html">TQString</a>&amp; )
     {
         stack.pop();
 </pre>

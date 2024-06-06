@@ -80,7 +80,7 @@ get indentation right, there is nothing special about our new
 Even the implementation is straight-forward: 
 
 \skipto include
-\printuntil ntqstring.h
+\printuntil tqstring.h
 
 First we overload \l TQXmlContentHandler::startDocument() with a non-empty version.
 

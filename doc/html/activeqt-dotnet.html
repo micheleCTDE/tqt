@@ -137,16 +137,16 @@ managed programming language.
     public:
         Worker();
 
-        <a href="ntqstring.html">TQString</a> statusString() const;
+        <a href="tqstring.html">TQString</a> statusString() const;
 
     public slots:
-        void setStatusString(const <a href="ntqstring.html">TQString</a> &amp;string);
+        void setStatusString(const <a href="tqstring.html">TQString</a> &amp;string);
 
     signals:
-        void statusStringChanged(const <a href="ntqstring.html">TQString</a> &amp;string);
+        void statusStringChanged(const <a href="tqstring.html">TQString</a> &amp;string);
 
     private:
-        <a href="ntqstring.html">TQString</a> status;
+        <a href="tqstring.html">TQString</a> status;
     };
 </pre>
 <p> The TQt class has nothing unusual for TQt users, and as even the TQt 
@@ -180,7 +180,7 @@ function <tt>statusStringChanged(String*)</tt> (<tt>__event</tt>), the
 equivalent of the respective signal in the TQt class.
 <p> Before we can start implementing the wrapper class we need a way to
 convert TQt's datatypes (and potentionally your own) into .NET 
-datatypes, e.g. <a href="ntqstring.html">TQString</a> objects need to be converted into objects 
+datatypes, e.g. <a href="tqstring.html">TQString</a> objects need to be converted into objects 
 of type <tt>String*</tt>.
 <p> When operating on managed objects in normal C++ code, a little extra
 care must be taken because of the CLR's garbage collection. A normal
@@ -201,16 +201,16 @@ to the String object, even if it has been moved by the garbage
 collector, and it can be used just like a normal pointer.
 <p> 
 
-<pre>    #include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
+<pre>    #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
 
     #using &lt;mscorlib.dll&gt;
     #include &lt;vcclr.h&gt;
 
     using namespace System;
 
-    String *TQStringToString(const <a href="ntqstring.html">TQString</a> &amp;qstring)
+    String *TQStringToString(const <a href="tqstring.html">TQString</a> &amp;tqstring)
     {
-    <a name="x2467"></a>    return new String(qstring.<a href="ntqstring.html#ucs2">ucs2</a>());
+    <a name="x2467"></a>    return new String(tqstring.<a href="tqstring.html#ucs2">ucs2</a>());
     }
 </pre>
 <p> <pre>    TQString StringToTQString(String *string)

@@ -105,7 +105,7 @@ public:
 
     union Datum {
         double dbl;
-        <a href="ntqstring.html">TQString</a>* str;
+        <a href="tqstring.html">TQString</a>* str;
     };
 
     virtual TQPtrList&lt;Datum&gt;&amp; graphData()=0;
@@ -550,7 +550,7 @@ void <a name="f574"></a>Grapher::consumeLine()
         <a href="tqptrlist.html">TQPtrList</a>&lt;ColType&gt; typelist;
         typelist.<a href="tqptrcollection.html#setAutoDelete">setAutoDelete</a>(TRUE);
         do {
-            <a href="ntqstring.html">TQString</a> typestr;
+            <a href="tqstring.html">TQString</a> typestr;
             ts &gt;&gt; typestr &gt;&gt; ws;
             ColType* t = 0;
             if ( typestr == "num" ) {
@@ -576,7 +576,7 @@ void <a name="f574"></a>Grapher::consumeLine()
                 break;
               }
               case Label: {
-                <a href="ntqstring.html">TQString</a>* value = new <a href="ntqstring.html">TQString</a>;
+                <a href="tqstring.html">TQString</a>* value = new <a href="tqstring.html">TQString</a>;
                 ts &gt;&gt; *value &gt;&gt; ws;
                 rowdata[col].str = value;
                 break;

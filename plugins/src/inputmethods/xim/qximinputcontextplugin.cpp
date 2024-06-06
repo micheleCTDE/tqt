@@ -44,7 +44,7 @@
 #include "qximinputcontext.h"
 #include "qximinputcontextplugin.h"
 #include <ntqinputcontextplugin.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 
 
 TQXIMInputContextPlugin::TQXIMInputContextPlugin()

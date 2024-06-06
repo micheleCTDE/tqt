@@ -35,7 +35,7 @@
 #include "parser.h"
 #include "widgetdatabase.h"
 #include "domtool.h"
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <tqvaluelist.h>
 #include <ntqfile.h>
 #include <ntqfileinfo.h>

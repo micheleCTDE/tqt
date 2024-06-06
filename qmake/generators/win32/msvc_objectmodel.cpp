@@ -39,7 +39,7 @@
 #include "msvc_objectmodel.h"
 #include "msvc_vcproj.h"
 #include <ntqtextstream.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqfileinfo.h>
 
 extern DotNET which_dotnet_version();

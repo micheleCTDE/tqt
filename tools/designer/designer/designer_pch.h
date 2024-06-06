@@ -28,7 +28,7 @@
 #include <ntqpixmap.h>
 #include <ntqpushbutton.h>
 #include <ntqspinbox.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqtooltip.h>
 #include <ntqvariant.h>
 #include <ntqwhatsthis.h>

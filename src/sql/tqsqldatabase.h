@@ -43,9 +43,9 @@
 
 #ifndef QT_H
 #include "tqobject.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "tqsqlquery.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #endif // QT_H
 
 #if !defined( TQT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )

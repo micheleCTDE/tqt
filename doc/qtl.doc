@@ -310,7 +310,7 @@ elements present as you want to insert. The following example
 illustrates this:
 
 \code
-    QStringList list1, list2;
+    TQStringList list1, list2;
     list1 << "Weis" << "Ettrich" << "Arnt" << "Sue";
     list2 << "Torben" << "Matthias";
     tqCopy( list2.begin(), list2.end(), list1.begin() );
@@ -354,7 +354,7 @@ The container can be read in again with:
     str >> list;
 \endcode
 
-The same applies to QStringList, TQValueStack and TQMap.
+The same applies to TQStringList, TQValueStack and TQMap.
 */
 
 /*!

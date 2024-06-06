@@ -95,9 +95,9 @@
     Example:
     \target tqmap-eg
     \code
-    #include <ntqstring.h>
+    #include <tqstring.h>
     #include <tqmap.h>
-    #include <ntqstring.h>
+    #include <tqstring.h>
 
     class Employee
     {

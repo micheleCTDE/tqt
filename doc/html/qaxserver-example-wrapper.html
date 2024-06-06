@@ -47,9 +47,9 @@ macro.
         ActiveTQtFactory( const <a href="ntquuid.html">TQUuid</a> &amp;lib, const <a href="ntquuid.html">TQUuid</a> &amp;app )
             : <a href="qaxfactory.html">TQAxFactory</a>( lib, app )
         {}
-        <a href="ntqstringlist.html">TQStringList</a> featureList() const
+        <a href="tqstringlist.html">TQStringList</a> featureList() const
         {
-            <a href="ntqstringlist.html">TQStringList</a> list;
+            <a href="tqstringlist.html">TQStringList</a> list;
             list &lt;&lt; "TQButton";
             list &lt;&lt; "TQCheckBox";
             list &lt;&lt; "TQRadioButton";
@@ -57,7 +57,7 @@ macro.
             list &lt;&lt; "TQToolButton";
             return list;
         }
-        <a href="tqwidget.html">TQWidget</a> *create( const <a href="ntqstring.html">TQString</a> &amp;key, TQWidget *parent, const char *name )
+        <a href="tqwidget.html">TQWidget</a> *create( const <a href="tqstring.html">TQString</a> &amp;key, TQWidget *parent, const char *name )
         {
             if ( key == "TQButton" )
                 return new <a href="ntqbutton.html">TQButton</a>( parent, name );
@@ -75,7 +75,7 @@ macro.
 
             return 0;
         }
-        <a href="ntqmetaobject.html">TQMetaObject</a> *metaObject( const <a href="ntqstring.html">TQString</a> &amp;key ) const
+        <a href="ntqmetaobject.html">TQMetaObject</a> *metaObject( const <a href="tqstring.html">TQString</a> &amp;key ) const
         {
             if ( key == "TQButton" )
                 return TQButton::staticMetaObject();
@@ -90,7 +90,7 @@ macro.
 
             return 0;
         }
-        <a href="ntquuid.html">TQUuid</a> classID( const <a href="ntqstring.html">TQString</a> &amp;key ) const
+        <a href="ntquuid.html">TQUuid</a> classID( const <a href="tqstring.html">TQString</a> &amp;key ) const
         {
             if ( key == "TQButton" )
                 return "{23F5012A-7333-43D3-BCA8-836AABC61B4A}";
@@ -105,7 +105,7 @@ macro.
 
             return TQUuid();
         }
-        <a href="ntquuid.html">TQUuid</a> interfaceID( const <a href="ntqstring.html">TQString</a> &amp;key ) const
+        <a href="ntquuid.html">TQUuid</a> interfaceID( const <a href="tqstring.html">TQString</a> &amp;key ) const
         {
             if ( key == "TQButton" )
                 return "{6DA689FB-928F-423C-8632-678C3D3606DB}";
@@ -120,7 +120,7 @@ macro.
 
             return TQUuid();
         }
-        <a href="ntquuid.html">TQUuid</a> eventsID( const <a href="ntqstring.html">TQString</a> &amp;key ) const
+        <a href="ntquuid.html">TQUuid</a> eventsID( const <a href="tqstring.html">TQString</a> &amp;key ) const
         {
             if ( key == "TQButton" )
                 return "{73A5D03F-8ADE-4D84-9AE0-A93B4F85A130}";

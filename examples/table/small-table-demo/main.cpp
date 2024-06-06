@@ -11,7 +11,7 @@
 #include <ntqtable.h>
 #include <tqimage.h>
 #include <ntqpixmap.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 
 // TQt logo: static const char *qtlogo_xpm[]
 #include "qtlogo.xpm"

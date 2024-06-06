@@ -16,7 +16,7 @@
 **
 *****************************************************************************/
 
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
 #include <tqptrlist.h>

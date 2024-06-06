@@ -42,7 +42,7 @@
 
 #include "ntqvariant.h"
 #ifndef TQT_NO_VARIANT
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqcstring.h"
 #include "ntqfont.h"
 #include "ntqpixmap.h"

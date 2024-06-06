@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqscrollview.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqrect.h"
 #include "ntqpoint.h"
 #include "ntqsize.h"

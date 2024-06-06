@@ -4,7 +4,7 @@
 #include "element.h"
 
 #include <ntqmainwindow.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 
 
 class CanvasView;

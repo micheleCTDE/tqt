@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "biff.h"
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqfileinfo.h>
 #include <ntqpainter.h>
 

@@ -75,7 +75,7 @@ For example, <tt>UNICODE_ACCEL + 'A'</tt> gives the same key sequence
 as <a href="ntqt.html#Key-enum">Key_A</a>.
 <p> Key sequences can be constructed either from an integer key code,
 or from a human readable translatable string such as
-"Ctrl+X,Alt+Space". A key sequence can be cast to a <a href="ntqstring.html">TQString</a> to
+"Ctrl+X,Alt+Space". A key sequence can be cast to a <a href="tqstring.html">TQString</a> to
 obtain a human readable translated version of the sequence.
 Translations are done in the "TQAccel" context.
 <p> <p>See also <a href="ntqaccel.html">TQAccel</a> and <a href="misc.html">Miscellaneous Classes</a>.
@@ -85,7 +85,7 @@ Translations are done in the "TQAccel" context.
 </h3>
 Constructs an empty key sequence.
 
-<h3 class=fn><a name="TQKeySequence-2"></a>TQKeySequence::TQKeySequence ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;key )
+<h3 class=fn><a name="TQKeySequence-2"></a>TQKeySequence::TQKeySequence ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;key )
 </h3>
 Creates a key sequence from the string <em>key</em>. For example
 "Ctrl+O" gives CTRL+UNICODE_ACCEL+'O'. The strings "Ctrl",
@@ -150,7 +150,7 @@ For instance CTRL+Key_O gives "Ctrl+O". If the key sequence has
 multiple key codes they are returned comma-separated, e.g.
 "Alt+X, Ctrl+Y, Z". The strings, "Ctrl", "Shift", etc. are
 translated (using <a href="tqobject.html#tr">TQObject::tr</a>()) in the "TQAccel" scope. If the key
-sequence has no keys, <a href="ntqstring.html#TQString-null">TQString::null</a> is returned.
+sequence has no keys, <a href="tqstring.html#TQString-null">TQString::null</a> is returned.
 <p> On Mac OS X, the string returned resembles the sequence that is shown in
 the menubar.
 

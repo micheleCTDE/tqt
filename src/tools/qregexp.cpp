@@ -49,7 +49,7 @@
 #include "ntqintdict.h"
 #include "tqmap.h"
 #include "tqptrvector.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqtl.h"
 
 #ifdef TQT_THREAD_SUPPORT

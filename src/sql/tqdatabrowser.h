@@ -43,8 +43,8 @@
 
 #ifndef QT_H
 #include "tqwidget.h"
-#include "ntqstring.h"
-#include "ntqstringlist.h"
+#include "tqstring.h"
+#include "tqstringlist.h"
 #include "tqsql.h"
 #include "tqsqlindex.h"
 #include "tqsqlcursor.h"

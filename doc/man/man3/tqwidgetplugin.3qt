@@ -20,7 +20,7 @@ TQWidgetPlugin \- Abstract base for custom TQWidget plugins
 .BI "\fB~TQWidgetPlugin\fR ()"
 .br
 .ti -1c
-.BI "virtual QStringList \fBkeys\fR () const = 0"
+.BI "virtual TQStringList \fBkeys\fR () const = 0"
 .br
 .ti -1c
 .BI "virtual TQWidget * \fBcreate\fR ( const TQString & key, TQWidget * parent = 0, const char * name = 0 ) = 0"
@@ -83,7 +83,7 @@ The default implementation returns TQString::null.
 Returns TRUE if the custom widget of class \fIkey\fR can contain other widgets, e.g. like QFrame; otherwise returns FALSE.
 .PP
 The default implementation returns FALSE.
-.SH "QStringList TQWidgetPlugin::keys () const\fC [pure virtual]\fR"
+.SH "TQStringList TQWidgetPlugin::keys () const\fC [pure virtual]\fR"
 Returns the list of widget keys this plugin supports.
 .PP
 These keys must be the class names of the custom widgets that are implemented in the plugin.

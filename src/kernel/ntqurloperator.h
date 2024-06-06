@@ -46,7 +46,7 @@
 #include "ntqurl.h"
 #include "tqptrlist.h"
 #include "ntqnetworkprotocol.h"
-#include "ntqstringlist.h" // TQString->TQStringList conversion
+#include "tqstringlist.h" // TQString->TQStringList conversion
 #endif // QT_H
 
 #ifndef TQT_NO_NETWORKPROTOCOL

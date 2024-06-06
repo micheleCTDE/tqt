@@ -109,7 +109,7 @@ Inherited by TQSqlCursor and TQSqlIndex.
 .BI "virtual TQString \fBtoString\fR ( const TQString & prefix = TQString::null, const TQString & sep = "","" ) const"
 .br
 .ti -1c
-.BI "virtual QStringList \fBtoStringList\fR ( const TQString & prefix = TQString::null ) const"
+.BI "virtual TQStringList \fBtoStringList\fR ( const TQString & prefix = TQString::null ) const"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -224,7 +224,7 @@ Returns a list of all the record's field names as a string separated by \fIsep\f
 Note that fields which are not generated are \fInot\fR included (see isGenerated()). The returned string is suitable, for example, for generating SQL SELECT statements. If a \fIprefix\fR is specified, e.g. a table name, all fields are prefixed in the form:
 .PP"
 \fIprefix\fR.<fieldname>"
-.SH "QStringList TQSqlRecord::toStringList ( const TQString & prefix = TQString::null ) const\fC [virtual]\fR"
+.SH "TQStringList TQSqlRecord::toStringList ( const TQString & prefix = TQString::null ) const\fC [virtual]\fR"
 Returns a list of all the record's field names, each having the prefix \fIprefix\fR.
 .PP
 Note that fields which have generated set to FALSE are \fInot\fR included. (See isGenerated()). If \fIprefix\fR is supplied, e.g. a table name, all fields are prefixed in the form:

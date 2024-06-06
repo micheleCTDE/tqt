@@ -86,7 +86,7 @@ void CustomTable::<a href="tqdatatable.html#paintField">paintField</a>( <a href=
     if ( field-&gt;<a href="tqsqlfield.html#name">name</a>() == "statusid" ) {
         <a href="tqsqlquery.html">TQSqlQuery</a> query( "SELECT name FROM status WHERE id=" +
                      field-&gt;<a href="tqsqlfield.html#value">value</a>().toString() );
-        <a href="ntqstring.html">TQString</a> text;
+        <a href="tqstring.html">TQString</a> text;
         if ( query.<a href="tqsqlquery.html#next">next</a>() ) {
             text = query.<a href="tqsqlquery.html#value">value</a>( 0 ).toString();
         }
@@ -131,7 +131,7 @@ int main( int argc, char *argv[] )
         staffTable-&gt;<a href="tqdatatable.html#addColumn">addColumn</a>( "salary",   "Annual Salary" );
         staffTable-&gt;<a href="tqdatatable.html#addColumn">addColumn</a>( "statusid", "Status" );
 
-        <a href="ntqstringlist.html">TQStringList</a> order = TQStringList() &lt;&lt; "surname" &lt;&lt; "forename";
+        <a href="tqstringlist.html">TQStringList</a> order = TQStringList() &lt;&lt; "surname" &lt;&lt; "forename";
         staffTable-&gt;<a href="tqdatatable.html#setSort">setSort</a>( order );
 
         staffTable-&gt;<a href="tqdatatable.html#refresh">refresh</a>();

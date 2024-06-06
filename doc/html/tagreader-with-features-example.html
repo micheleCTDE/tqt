@@ -63,9 +63,9 @@ class StructureParser: public <a href="tqxmldefaulthandler.html">TQXmlDefaultHan
 {
 public:
     StructureParser( <a href="ntqlistview.html">TQListView</a> * );
-    bool startElement( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp; ,
+    bool startElement( const <a href="tqstring.html">TQString</a>&amp;, const <a href="tqstring.html">TQString</a>&amp;, const <a href="tqstring.html">TQString</a>&amp; ,
                        const <a href="tqxmlattributes.html">TQXmlAttributes</a>&amp; );
-    bool endElement( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp; );
+    bool endElement( const <a href="tqstring.html">TQString</a>&amp;, const <a href="tqstring.html">TQString</a>&amp;, const <a href="tqstring.html">TQString</a>&amp; );
 
     void setListView( <a href="ntqlistview.html">TQListView</a> * );
 
@@ -85,7 +85,7 @@ $Id: qt/structureparser.cpp   3.3.8   edited May 27 2003 $
 
 #include "structureparser.h"
 
-#include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
+#include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
 #include &lt;<a href="qlistview-h.html">ntqlistview.h</a>&gt;
 
 <a name="f528"></a>StructureParser::StructureParser( <a href="ntqlistview.html">TQListView</a> * t )
@@ -102,9 +102,9 @@ void <a name="f529"></a>StructureParser::setListView( <a href="ntqlistview.html"
     table-&gt;addColumn( "Namespace" );
 }
 
-<a name="x1971"></a>bool StructureParser::<a href="tqxmlcontenthandler.html#startElement">startElement</a>( const <a href="ntqstring.html">TQString</a>&amp; namespaceURI,
-                                    const <a href="ntqstring.html">TQString</a>&amp; ,
-                                    const <a href="ntqstring.html">TQString</a>&amp; qName,
+<a name="x1971"></a>bool StructureParser::<a href="tqxmlcontenthandler.html#startElement">startElement</a>( const <a href="tqstring.html">TQString</a>&amp; namespaceURI,
+                                    const <a href="tqstring.html">TQString</a>&amp; ,
+                                    const <a href="tqstring.html">TQString</a>&amp; qName,
                                     const <a href="tqxmlattributes.html">TQXmlAttributes</a>&amp; attributes)
 {
     <a href="qlistviewitem.html">TQListViewItem</a> * element;
@@ -130,8 +130,8 @@ void <a name="f529"></a>StructureParser::setListView( <a href="ntqlistview.html"
     return TRUE;
 }
 
-<a name="x1970"></a>bool StructureParser::<a href="tqxmlcontenthandler.html#endElement">endElement</a>( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;,
-                                  const <a href="ntqstring.html">TQString</a>&amp; )
+<a name="x1970"></a>bool StructureParser::<a href="tqxmlcontenthandler.html#endElement">endElement</a>( const <a href="tqstring.html">TQString</a>&amp;, const <a href="tqstring.html">TQString</a>&amp;,
+                                  const <a href="tqstring.html">TQString</a>&amp; )
 {
     stack.pop();
     return TRUE;

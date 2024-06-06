@@ -44,7 +44,7 @@
 #include "qmultiinputcontext.h"
 #include "qmultiinputcontextplugin.h"
 #include <ntqinputcontextplugin.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 
 
 TQMultiInputContextPlugin::TQMultiInputContextPlugin()

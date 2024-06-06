@@ -56,7 +56,7 @@
 #include <ntqapplication.h>
 #include <ntqheader.h>
 #include <ntqlineedit.h>
-#include <ntqstrlist.h>
+#include <tqstrlist.h>
 #include <ntqmetaobject.h>
 #include <ntqcombobox.h>
 #include <ntqpushbutton.h>

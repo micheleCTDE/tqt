@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqvariant.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #endif // QT_H
 
 #ifndef TQT_NO_SQL_FORM

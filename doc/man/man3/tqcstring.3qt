@@ -328,7 +328,7 @@ Many operators are overloaded to work with QCStrings. QCString also supports som
 .PP
 In QCString the notion of uppercase and lowercase and of which character is greater than or less than another character is locale dependent. This affects functions which support a case insensitive option or which compare or lowercase or uppercase their arguments. Case insensitive operations and comparisons will be accurate if both strings contain only ASCII characters. (If \fC$LC_CTYPE\fR is set, most Unix systems do "the right thing".) Functions that this affects include contains(), find(), findRev(), operator<(), operator<=(), operator>(), operator>=(), lower() and upper().
 .PP
-This issue does not apply to QStrings since they represent characters using Unicode. </blockquote>
+This issue does not apply to TQStrings since they represent characters using Unicode. </blockquote>
 .PP
 Performance note: The QCString methods for QRegExp searching are implemented by converting the QCString to a TQString and performing the search on that. This implies a deep copy of the QCString data. If you are going to perform many QRegExp searches on a large QCString, you will get better performance by converting the QCString to a TQString yourself, and then searching in the TQString.
 .PP

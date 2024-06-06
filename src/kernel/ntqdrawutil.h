@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqnamespace.h"
-#include "ntqstring.h" // char*->TQString conversion
+#include "tqstring.h" // char*->TQString conversion
 #endif // QT_H
 
 class TQPainter;

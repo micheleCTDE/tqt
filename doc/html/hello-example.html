@@ -66,7 +66,7 @@ protected:
 private slots:
     void animate();
 private:
-    <a href="ntqstring.html">TQString</a> t;
+    <a href="tqstring.html">TQString</a> t;
     int     b;
 };
 
@@ -203,13 +203,13 @@ void Hello::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="qpaintev
 int main( int argc, char **argv )
 {
     <a href="ntqapplication.html">TQApplication</a> a(argc,argv);
-    <a href="ntqstring.html">TQString</a> s;
+    <a href="tqstring.html">TQString</a> s;
     for ( int i=1; i&lt;argc; i++ ) {
         s += argv[i];
         if ( i&lt;argc-1 )
             s += " ";
     }
-    if ( s.<a href="ntqstring.html#isEmpty">isEmpty</a>() )
+    if ( s.<a href="tqstring.html#isEmpty">isEmpty</a>() )
         s = "Hello, World";
     Hello h( s );
 #ifndef TQT_NO_WIDGET_TOPEXTRA   // for TQt/Embedded minimal build

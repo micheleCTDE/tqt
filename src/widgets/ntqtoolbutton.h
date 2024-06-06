@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqbutton.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqpixmap.h"
 #include "ntqiconset.h"
 #endif // QT_H

@@ -33,7 +33,7 @@
 
 #include <ntqmainwindow.h>
 #include <tqmap.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqtextbrowser.h>
 
 class ChoiceItem;

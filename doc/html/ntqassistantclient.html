@@ -92,7 +92,7 @@ line to your pro file:
 <p> See also "Adding Documentation to TQt Assistant" in the <a href="assistant.html">TQt Assistant manual</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQAssistantClient"></a>TQAssistantClient::TQAssistantClient ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;path, <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQAssistantClient"></a>TQAssistantClient::TQAssistantClient ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;path, <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 Constructs an assistant client object. The <em>path</em> specifies the
 path to the TQt Assistant executable. If <em>path</em> is an empty
@@ -124,7 +124,7 @@ client-server communication is set up.
 Use this function to close TQt Assistant.
 <p> <p>See also <a href="#assistantClosed">assistantClosed</a>().
 
-<h3 class=fn>void <a name="error"></a>TQAssistantClient::error ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;msg )<tt> [signal]</tt>
+<h3 class=fn>void <a name="error"></a>TQAssistantClient::error ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;msg )<tt> [signal]</tt>
 </h3>
 
 <p> This signal is emitted if TQt Assistant cannot be started or if an
@@ -143,12 +143,12 @@ already open, this function does nothing. If an error occurs,
 <a href="#error">error</a>() is emitted.
 <p> <p>See also <a href="#assistantOpened">assistantOpened</a>().
 
-<h3 class=fn>void <a name="setArguments"></a>TQAssistantClient::setArguments ( const&nbsp;<a href="ntqstringlist.html">TQStringList</a>&nbsp;&amp;&nbsp;args )
+<h3 class=fn>void <a name="setArguments"></a>TQAssistantClient::setArguments ( const&nbsp;<a href="tqstringlist.html">TQStringList</a>&nbsp;&amp;&nbsp;args )
 </h3>
 Sets the command line arguments used when TQt Assistant is
 started to <em>args</em>.
 
-<h3 class=fn>void <a name="showPage"></a>TQAssistantClient::showPage ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;page )<tt> [virtual slot]</tt>
+<h3 class=fn>void <a name="showPage"></a>TQAssistantClient::showPage ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;page )<tt> [virtual slot]</tt>
 </h3>
 Call this function to make TQt Assistant show a particular <em>page</em>.
 The <em>page</em> is a filename (e.g. <tt>myhelpfile.html</tt>). See "Adding

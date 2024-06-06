@@ -93,7 +93,7 @@ invalid.
 <p>See also <a href="plugins.html">Plugins</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQLibrary"></a>TQLibrary::TQLibrary ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename )
+<h3 class=fn><a name="TQLibrary"></a>TQLibrary::TQLibrary ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename )
 </h3>
 Creates a TQLibrary object for the shared library <em>filename</em>. The
 library will be unloaded in the destructor.
@@ -139,14 +139,14 @@ default is TRUE.
 Returns TRUE if the library is loaded; otherwise returns FALSE.
 <p> <p>See also <a href="#unload">unload</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="library"></a>TQLibrary::library () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="library"></a>TQLibrary::library () const
 </h3>
 Returns the filename of the shared library this TQLibrary object
 handles, including the platform specific file extension.
 <p> For example:
 <pre>
     TQLibrary lib( "mylib" );
-    <a href="ntqstring.html">TQString</a> str = lib.<a href="#library">library</a>();
+    <a href="tqstring.html">TQString</a> str = lib.<a href="#library">library</a>();
     </pre>
  
 will set <em>str</em> to "mylib.dll" on Windows, and "libmylib.so" on Linux.
@@ -235,7 +235,7 @@ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-<h3 class=fn>void * <a name="resolve-2"></a>TQLibrary::resolve ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename, const&nbsp;char&nbsp;*&nbsp;symb )<tt> [static]</tt>
+<h3 class=fn>void * <a name="resolve-2"></a>TQLibrary::resolve ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename, const&nbsp;char&nbsp;*&nbsp;symb )<tt> [static]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Loads the library <em>filename</em> and returns the address of the

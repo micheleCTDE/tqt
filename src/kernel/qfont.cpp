@@ -50,7 +50,7 @@
 #include "ntqdatastream.h"
 #include "ntqapplication.h"
 #include "ntqcleanuphandler.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #ifdef TQ_WS_MAC
 #include "ntqpaintdevicemetrics.h"
 #endif

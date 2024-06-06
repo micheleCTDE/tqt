@@ -41,7 +41,7 @@
 #ifndef TQT_NO_MIME
 
 #include "tqmap.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqfileinfo.h"
 #include "ntqdir.h"
 #include "ntqdragobject.h"

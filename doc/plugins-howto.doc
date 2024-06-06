@@ -98,8 +98,8 @@ to make available as a plugin. The required code is straightforward:
 	MyStylePlugin() {}
 	~MyStylePlugin() {}
 
-	QStringList keys() const { 
-	    return QStringList() << "mystyle"; 
+	TQStringList keys() const { 
+	    return TQStringList() << "mystyle"; 
 	}
 
 	QStyle* create( const TQString& key ) { 

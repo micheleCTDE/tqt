@@ -38,7 +38,7 @@
 #include <ntqfont.h>
 #include <ntqvbox.h>
 #include <ntqlabel.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqlistview.h>
 #include <ntqmainwindow.h>
 #include <ntqmessagebox.h>

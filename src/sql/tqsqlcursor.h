@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqsqlrecord.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "tqsqlquery.h"
 #include "tqsqlindex.h"
 #endif // QT_H

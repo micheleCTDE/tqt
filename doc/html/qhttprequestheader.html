@@ -84,7 +84,7 @@ e.g. <a href="qhttpheader.html#setValue">setValue()</a>, <a href="qhttpheader.ht
 </h3>
 Constructs an empty HTTP request header.
 
-<h3 class=fn><a name="TQHttpRequestHeader-2"></a>TQHttpRequestHeader::TQHttpRequestHeader ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;method, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;path, int&nbsp;majorVer = 1, int&nbsp;minorVer = 1 )
+<h3 class=fn><a name="TQHttpRequestHeader-2"></a>TQHttpRequestHeader::TQHttpRequestHeader ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;method, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;path, int&nbsp;majorVer = 1, int&nbsp;minorVer = 1 )
 </h3>
 Constructs a HTTP request header for the method <em>method</em>, the
 request-URI <em>path</em> and the protocol-version <em>majorVer</em> and <em>minorVer</em>.
@@ -93,7 +93,7 @@ request-URI <em>path</em> and the protocol-version <em>majorVer</em> and <em>min
 </h3>
 Constructs a copy of <em>header</em>.
 
-<h3 class=fn><a name="TQHttpRequestHeader-4"></a>TQHttpRequestHeader::TQHttpRequestHeader ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;str )
+<h3 class=fn><a name="TQHttpRequestHeader-4"></a>TQHttpRequestHeader::TQHttpRequestHeader ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;str )
 </h3>
 Constructs a HTTP request header from the string <em>str</em>. The <em>str</em> should consist of one or more "\r\n" delimited lines; the first line
 should be the request-line (format: method, space, request-URI, space
@@ -106,7 +106,7 @@ Returns the major protocol-version of the HTTP request header.
 <p> <p>See also <a href="#minorVersion">minorVersion</a>(), <a href="#method">method</a>(), <a href="#path">path</a>(), and <a href="#setRequest">setRequest</a>().
 
 <p>Reimplemented from <a href="qhttpheader.html#majorVersion">TQHttpHeader</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="method"></a>TQHttpRequestHeader::method () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="method"></a>TQHttpRequestHeader::method () const
 </h3>
 Returns the method of the HTTP request header.
 <p> <p>See also <a href="#path">path</a>(), <a href="#majorVersion">majorVersion</a>(), <a href="#minorVersion">minorVersion</a>(), and <a href="#setRequest">setRequest</a>().
@@ -117,19 +117,19 @@ Returns the minor protocol-version of the HTTP request header.
 <p> <p>See also <a href="#majorVersion">majorVersion</a>(), <a href="#method">method</a>(), <a href="#path">path</a>(), and <a href="#setRequest">setRequest</a>().
 
 <p>Reimplemented from <a href="qhttpheader.html#minorVersion">TQHttpHeader</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="path"></a>TQHttpRequestHeader::path () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="path"></a>TQHttpRequestHeader::path () const
 </h3>
 Returns the request-URI of the HTTP request header.
 <p> <p>See also <a href="#method">method</a>(), <a href="#majorVersion">majorVersion</a>(), <a href="#minorVersion">minorVersion</a>(), and <a href="#setRequest">setRequest</a>().
 
-<h3 class=fn>void <a name="setRequest"></a>TQHttpRequestHeader::setRequest ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;method, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;path, int&nbsp;majorVer = 1, int&nbsp;minorVer = 1 )
+<h3 class=fn>void <a name="setRequest"></a>TQHttpRequestHeader::setRequest ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;method, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;path, int&nbsp;majorVer = 1, int&nbsp;minorVer = 1 )
 </h3>
 This function sets the request method to <em>method</em>, the
 request-URI to <em>path</em> and the protocol-version to <em>majorVer</em> and
 <em>minorVer</em>.
 <p> <p>See also <a href="#method">method</a>(), <a href="#path">path</a>(), <a href="#majorVersion">majorVersion</a>(), and <a href="#minorVersion">minorVersion</a>().
 
-<h3 class=fn>void <a name="setValue"></a>TQHttpHeader::setValue ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;key, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;value )
+<h3 class=fn>void <a name="setValue"></a>TQHttpHeader::setValue ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;key, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;value )
 </h3>
 Sets the value of the entry with the <em>key</em> to <em>value</em>.
 <p> If no entry with <em>key</em> exists, a new entry with the given <em>key</em>
@@ -138,7 +138,7 @@ exists, its value is discarded and replaced with the given <em>value</em>.
 <p> <p>See also <a href="qhttpheader.html#value">value</a>(), <a href="qhttpheader.html#hasKey">hasKey</a>(), and <a href="qhttpheader.html#removeValue">removeValue</a>().
 
 <p>Example: <a href="archivesearch-example.html#x476">network/archivesearch/archivedialog.ui.h</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="value"></a>TQHttpHeader::value ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;key ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="value"></a>TQHttpHeader::value ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;key ) const
 </h3>
 Returns the value for the entry with the given <em>key</em>. If no entry
 has this <em>key</em>, an empty string is returned.

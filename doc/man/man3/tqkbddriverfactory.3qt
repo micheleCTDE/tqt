@@ -12,7 +12,7 @@ QKbdDriverFactory \- Creates QWSKeyboardHandler objects for Qt/Embedded
 \fC#include <qkbddriverfactory_qws.h>\fR
 .PP
 .SS "Static Public Members"
-<li class=fn>QStringList \fBkeys\fR () <li class=fn>QWSKeyboardHandler * \fBcreate\fR ( const TQString & key, const TQString & device )
+<li class=fn>TQStringList \fBkeys\fR () <li class=fn>QWSKeyboardHandler * \fBcreate\fR ( const TQString & key, const TQString & device )
 .SH DESCRIPTION
 The QKbdDriverFactory class creates QWSKeyboardHandler objects for Qt/Embedded.
 .PP
@@ -28,7 +28,7 @@ QKbdDriverFactory::keys() returns a list of valid keys.
 Creates a QWSKeyboardHandler object that matches \fIkey\fR for device \fIdevice\fR. This is either a built-in driver, or a driver from a driver plugin.
 .PP
 See also keys().
-.SH "QStringList QKbdDriverFactory::keys ()\fC [static]\fR"
+.SH "TQStringList QKbdDriverFactory::keys ()\fC [static]\fR"
 Returns the list of keys this factory can create drivers for.
 .PP
 See also create().

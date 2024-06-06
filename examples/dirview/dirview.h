@@ -11,7 +11,7 @@
 #define DIRVIEW_H
 
 #include <ntqlistview.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
 #include <ntqtimer.h>

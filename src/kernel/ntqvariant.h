@@ -43,8 +43,8 @@
 
 #ifndef QT_H
 #include "tqmap.h"
-#include "ntqstring.h"
-#include "ntqstringlist.h"
+#include "tqstring.h"
+#include "tqstringlist.h"
 #include "tqvaluelist.h"
 #endif // QT_H
 

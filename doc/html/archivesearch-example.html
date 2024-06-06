@@ -108,11 +108,11 @@ void ArchiveDialog::search()
 <a name="x476"></a>        header.<a href="qhttpheader.html#setValue">setValue</a>("Host", "lists.trolltech.com");
 <a name="x475"></a>        header.<a href="qhttpheader.html#setContentType">setContentType</a>("application/x-www-form-urlencoded");
 
-        <a href="ntqstring.html">TQString</a> encodedTopic = myLineEdit-&gt;text();
+        <a href="tqstring.html">TQString</a> encodedTopic = myLineEdit-&gt;text();
 <a name="x484"></a>        TQUrl::<a href="ntqurl.html#encode">encode</a>(encodedTopic);
-        <a href="ntqstring.html">TQString</a> searchString = "qt-interest=on&amp;search=" + encodedTopic;
+        <a href="tqstring.html">TQString</a> searchString = "qt-interest=on&amp;search=" + encodedTopic;
 
-<a name="x483"></a>        articleSearcher.request(header, searchString.<a href="ntqstring.html#utf8">utf8</a>());
+<a name="x483"></a>        articleSearcher.request(header, searchString.<a href="tqstring.html#utf8">utf8</a>());
     }
 
 }
@@ -125,7 +125,7 @@ void ArchiveDialog::searchDone( bool error )
                               + articleSearcher.errorString(),
                               TQMessageBox::Ok, TQMessageBox::NoButton);
     } else {
-        <a href="ntqstring.html">TQString</a> result(articleSearcher.readAll());
+        <a href="tqstring.html">TQString</a> result(articleSearcher.readAll());
 
         <a href="ntqregexp.html">TQRegExp</a> rx("&lt;a href=\"(http://lists\\.trolltech\\.com/qt-interest/.*)\"&gt;(.*)&lt;/a&gt;");
 <a name="x482"></a>        rx.<a href="ntqregexp.html#setMinimal">setMinimal</a>(TRUE);

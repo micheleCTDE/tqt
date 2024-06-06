@@ -39,7 +39,7 @@
 #ifndef TQLOCALE_H
 #define TQLOCALE_H
 
-#include "ntqstring.h"
+#include "tqstring.h"
 
 struct TQLocalePrivate;
 

@@ -95,9 +95,9 @@ prefixes are
 <h3 class=fn><a name="TQTranslatorMessage"></a>TQTranslatorMessage::TQTranslatorMessage ()
 </h3>
 Constructs a translator message with the extended key (0, 0, 0, 0)
-and <a href="ntqstring.html#TQString-null">TQString::null</a> as translation.
+and <a href="tqstring.html#TQString-null">TQString::null</a> as translation.
 
-<h3 class=fn><a name="TQTranslatorMessage-2"></a>TQTranslatorMessage::TQTranslatorMessage ( const&nbsp;char&nbsp;*&nbsp;context, const&nbsp;char&nbsp;*&nbsp;sourceText, const&nbsp;char&nbsp;*&nbsp;comment, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;translation = TQString::null )
+<h3 class=fn><a name="TQTranslatorMessage-2"></a>TQTranslatorMessage::TQTranslatorMessage ( const&nbsp;char&nbsp;*&nbsp;context, const&nbsp;char&nbsp;*&nbsp;sourceText, const&nbsp;char&nbsp;*&nbsp;comment, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;translation = TQString::null )
 </h3>
 Constructs an translator message with the extended key (<em>h</em>, <em>context</em>, <em>sourceText</em>, <em>comment</em>), where <em>h</em> is computed from
 <em>sourceText</em> and <em>comment</em>, and possibly with a <em>translation</em>.
@@ -186,7 +186,7 @@ lexicographically after that of <em>m</em>; otherwise returns FALSE.
 lexicographically after that of <em>m</em> or if they are equal;
 otherwise returns FALSE.
 
-<h3 class=fn>void <a name="setTranslation"></a>TQTranslatorMessage::setTranslation ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;translation )
+<h3 class=fn>void <a name="setTranslation"></a>TQTranslatorMessage::setTranslation ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;translation )
 </h3>
 
 <p> Sets the translation of the source text to <em>translation</em>.
@@ -199,7 +199,7 @@ otherwise returns FALSE.
 <p> <b>Warning:</b> This may return 0 if the <a href="ntqtranslator.html">TQTranslator</a> object is stripped
 (compressed).
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="translation"></a>TQTranslatorMessage::translation () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="translation"></a>TQTranslatorMessage::translation () const
 </h3>
 
 <p> Returns the translation of the source text (e.g., "&Sauvegarder").

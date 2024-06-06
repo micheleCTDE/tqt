@@ -13,7 +13,7 @@
 #include <ntqvbox.h>
 #include <ntqlabel.h>
 #include <tqvaluelist.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqpushbutton.h>
 #include <ntqlayout.h>
 

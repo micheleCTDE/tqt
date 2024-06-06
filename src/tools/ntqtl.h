@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "ntqglobal.h"
 #include "ntqtextstream.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #endif // QT_H
 
 #ifndef TQT_NO_TEXTSTREAM

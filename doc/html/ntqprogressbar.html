@@ -128,7 +128,7 @@ See the <a href="ntqprogressbar.html#percentageVisible-prop">"percentageVisible"
 <h3 class=fn>int <a name="progress"></a>TQProgressBar::progress () const
 </h3><p>Returns the current amount of progress.
 See the <a href="ntqprogressbar.html#progress-prop">"progress"</a> property for details.
-<h3 class=fn>const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="progressString"></a>TQProgressBar::progressString () const
+<h3 class=fn>const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="progressString"></a>TQProgressBar::progressString () const
 </h3><p>Returns the amount of progress as a string.
 See the <a href="ntqprogressbar.html#progressString-prop">"progressString"</a> property for details.
 <h3 class=fn>void <a name="reset"></a>TQProgressBar::reset ()<tt> [slot]</tt>
@@ -140,7 +140,7 @@ progress.
 <h3 class=fn>void <a name="setCenterIndicator"></a>TQProgressBar::setCenterIndicator ( bool&nbsp;on )
 </h3><p>Sets whether the indicator string should be centered to <em>on</em>.
 See the <a href="ntqprogressbar.html#centerIndicator-prop">"centerIndicator"</a> property for details.
-<h3 class=fn>bool <a name="setIndicator"></a>TQProgressBar::setIndicator ( <a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;indicator, int&nbsp;progress, int&nbsp;totalSteps )<tt> [virtual protected]</tt>
+<h3 class=fn>bool <a name="setIndicator"></a>TQProgressBar::setIndicator ( <a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;indicator, int&nbsp;progress, int&nbsp;totalSteps )<tt> [virtual protected]</tt>
 </h3>
 This method is called to generate the text displayed in the center
 (or in some styles, to the left) of the progress bar.
@@ -200,9 +200,9 @@ to FALSE. The default is TRUE.
 <p>This property is -1 if progress counting has not started.
 
 <p>Set this property's value with <a href="#setProgress">setProgress</a>() and get this property's value with <a href="#progress">progress</a>().
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="progressString-prop"></a>progressString</h3>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="progressString-prop"></a>progressString</h3>
 <p>This property holds the amount of progress as a string.
-<p>This property is <a href="ntqstring.html#TQString-null">TQString::null</a> if progress counting has not started.
+<p>This property is <a href="tqstring.html#TQString-null">TQString::null</a> if progress counting has not started.
 
 <p>Get this property's value with <a href="#progressString">progressString</a>().
 <h3 class=fn>int <a name="totalSteps-prop"></a>totalSteps</h3>

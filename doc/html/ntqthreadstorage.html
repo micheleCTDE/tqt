@@ -71,7 +71,7 @@ termination).
 <p> <pre>
     TQThreadStorage&lt;TQCache&lt;SomeClass&gt; *&gt; caches;
 
-    void cacheObject( const <a href="ntqstring.html">TQString</a> &amp;key, SomeClass *object )
+    void cacheObject( const <a href="tqstring.html">TQString</a> &amp;key, SomeClass *object )
     {
         if ( ! caches.hasLocalData() )
             caches.setLocalData( new <a href="ntqcache.html">TQCache</a>&lt;SomeClass&gt; );
@@ -79,7 +79,7 @@ termination).
         caches.localData()-&gt;insert( key, object );
     }
 
-    void removeFromCache( const <a href="ntqstring.html">TQString</a> &amp;key )
+    void removeFromCache( const <a href="tqstring.html">TQString</a> &amp;key )
     {
         if ( ! caches.hasLocalData() )
             return; // nothing to do

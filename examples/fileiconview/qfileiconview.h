@@ -12,7 +12,7 @@
 
 
 #include <ntqiconset.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqfileinfo.h>
 #include <ntqdir.h>
 #include <ntqtimer.h>

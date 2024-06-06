@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqgplugin.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqiconset.h"
 #endif // QT_H
 #ifndef TQT_NO_WIDGETPLUGIN

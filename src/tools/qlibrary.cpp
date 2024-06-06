@@ -40,7 +40,7 @@
 
 #include "qplatformdefs.h"
 #include <private/qlibrary_p.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqfile.h>
 
 #ifndef TQT_NO_LIBRARY

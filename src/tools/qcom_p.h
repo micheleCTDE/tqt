@@ -52,7 +52,7 @@
 //
 
 #ifndef QT_H
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntquuid.h"
 #endif // QT_H
 

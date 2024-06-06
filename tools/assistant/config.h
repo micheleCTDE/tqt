@@ -36,8 +36,8 @@
 
 #include "profile.h"
 
-#include <ntqstring.h>
-#include <ntqstringlist.h>
+#include <tqstring.h>
+#include <tqstringlist.h>
 #include <ntqpixmap.h>
 #include <tqmap.h>
 

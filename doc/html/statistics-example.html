@@ -55,7 +55,7 @@ Another <a href="ntqtable.html">TQTable</a> example.
 class TableItem : public <a href="qtableitem.html">TQTableItem</a>
 {
 public:
-    TableItem( <a href="ntqtable.html">TQTable</a> *t, EditType et, const <a href="ntqstring.html">TQString</a> &amp;txt ) : <a href="qtableitem.html">TQTableItem</a>( t, et, txt ) {}
+    TableItem( <a href="ntqtable.html">TQTable</a> *t, EditType et, const <a href="tqstring.html">TQString</a> &amp;txt ) : <a href="qtableitem.html">TQTableItem</a>( t, et, txt ) {}
     void paint( <a href="ntqpainter.html">TQPainter</a> *p, const <a href="qcolorgroup.html">TQColorGroup</a> &amp;cg, const <a href="ntqrect.html">TQRect</a> &amp;cr, bool selected );
 };
 
@@ -65,7 +65,7 @@ public:
     ComboItem( <a href="ntqtable.html">TQTable</a> *t, EditType et );
     <a href="tqwidget.html">TQWidget</a> *createEditor() const;
     void setContentFromEditor( <a href="tqwidget.html">TQWidget</a> *w );
-    void setText( const <a href="ntqstring.html">TQString</a> &amp;s );
+    void setText( const <a href="tqstring.html">TQString</a> &amp;s );
 
 private:
     <a href="ntqcombobox.html">TQComboBox</a> *cb;
@@ -106,7 +106,7 @@ private:
 #include "statistics.h"
 
 #include &lt;<a href="qdir-h.html">ntqdir.h</a>&gt;
-#include &lt;<a href="qstringlist-h.html">ntqstringlist.h</a>&gt;
+#include &lt;<a href="tqstringlist-h.html">tqstringlist.h</a>&gt;
 #include &lt;<a href="qheader-h.html">ntqheader.h</a>&gt;
 #include &lt;<a href="qcombobox-h.html">ntqcombobox.h</a>&gt;
 #include &lt;stdlib.h&gt;
@@ -142,12 +142,12 @@ const char* dirs[] = {
 void <a name="f579"></a>Table::initTable()
 {
     // read all the TQt source and header files into a list
-    <a href="ntqstringlist.html">TQStringList</a> all;
+    <a href="tqstringlist.html">TQStringList</a> all;
     int i = 0;
-    <a href="ntqstring.html">TQString</a> srcdir( "../../../src/" );
+    <a href="tqstring.html">TQString</a> srcdir( "../../../src/" );
     while ( dirs[ i ] ) {
         <a href="ntqdir.html">TQDir</a> dir( srcdir + dirs[ i ] );
-<a name="x2780"></a>        <a href="ntqstringlist.html">TQStringList</a> lst = dir.<a href="ntqdir.html#entryList">entryList</a>( "*.cpp; *.h" );
+<a name="x2780"></a>        <a href="tqstringlist.html">TQStringList</a> lst = dir.<a href="ntqdir.html#entryList">entryList</a>( "*.cpp; *.h" );
 <a name="x2791"></a><a name="x2789"></a>        for ( TQStringList::Iterator it = lst.<a href="tqvaluelist.html#begin">begin</a>(); it != lst.<a href="tqvaluelist.html#end">end</a>(); ++it ) {
             if ( ( *it ).contains( "moc" ) )
                 continue;
@@ -254,7 +254,7 @@ void <a name="f580"></a>Table::recalcSum( int, int col )
         TQTableItem::<a href="qtableitem.html#setContentFromEditor">setContentFromEditor</a>( w );
 }
 
-<a name="x2788"></a>void ComboItem::<a href="qtableitem.html#setText">setText</a>( const <a href="ntqstring.html">TQString</a> &amp;s )
+<a name="x2788"></a>void ComboItem::<a href="qtableitem.html#setText">setText</a>( const <a href="tqstring.html">TQString</a> &amp;s )
 {
     if ( cb ) {
         // initialize the combobox from the text

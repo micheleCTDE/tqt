@@ -36,7 +36,7 @@
 #include <ntqmemarray.h>
 #include <ntqcstring.h>
 #include <tqmap.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 
 #include <ctype.h>
 

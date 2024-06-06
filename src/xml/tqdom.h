@@ -42,7 +42,7 @@
 #define TQDOM_H
 
 #ifndef QT_H
-#include "ntqstring.h"
+#include "tqstring.h"
 #endif // QT_H
 
 #if !defined(TQT_MODULE_XML) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_XML )

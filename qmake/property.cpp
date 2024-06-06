@@ -41,7 +41,7 @@
 #include <ntqsettings.h>
 #include <ntqdir.h>
 #include <tqmap.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <stdio.h>
 
 TQStringList qmake_mkspec_paths(); //project.cpp

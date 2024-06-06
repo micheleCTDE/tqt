@@ -41,7 +41,7 @@
 #include "ntqgcache.h"
 #include "tqptrlist.h"
 #include "ntqdict.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 
 /*!
   \class TQGCache ntqgcache.h

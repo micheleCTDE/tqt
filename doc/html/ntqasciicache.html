@@ -65,7 +65,7 @@ instance TQAsciiCache&lt;X&gt; to create a cache that operates on
 pointers to X (X*).
 <p> A cache is a least recently used (LRU) list of cache items. The
 cache items are accessed via <tt>char*</tt> keys. For Unicode keys use
-the <a href="ntqcache.html">TQCache</a> template instead, which uses <a href="ntqstring.html">TQString</a> keys. A TQCache
+the <a href="ntqcache.html">TQCache</a> template instead, which uses <a href="tqstring.html">TQString</a> keys. A TQCache
 has the same performace as a TQAsciiCache.
 <p> Each cache item has a cost. The sum of item costs, <a href="#totalCost">totalCost</a>(),
 will not exceed the maximum cache cost, <a href="#maxCost">maxCost</a>(). If inserting a

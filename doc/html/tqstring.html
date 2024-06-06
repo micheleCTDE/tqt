@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/tools/qstring.cpp:1228 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/tools/tqstring.cpp:1228 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -35,8 +35,8 @@ body { background: #ffffff; color: black; }
 and the classic C '&#92;0'-terminated char array.
 <a href="#details">More...</a>
 <p>All the functions in this class are <a href="threads.html#reentrant">reentrant</a> when TQt is built with thread support.</p>
-<p><tt>#include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;</tt>
-<p><a href="qstring-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;</tt>
+<p><a href="tqstring-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQString"><b>TQString</b></a> ()</li>
@@ -262,7 +262,7 @@ both the length and data pointer is 0. A TQString that references
 the empty string ("", a single '&#92;0' char) is <em>empty</em>. Both null
 and empty TQStrings are legal parameters to the methods. Assigning
 <tt>(const char *) 0</tt> to TQString gives a null TQString. For
-convenience, <a href="ntqstring.html#TQString-null">TQString::null</a> is a null TQString. When sorting,
+convenience, <a href="tqstring.html#TQString-null">TQString::null</a> is a null TQString. When sorting,
 empty strings come first, followed by non-empty strings, followed
 by null strings. We recommend using <tt>if ( !str.isNull() )</tt> to
 check for a non-null string rather than <tt>if ( !str )</tt>; see <a href="#operator!">operator!</a>() for an explanation.
@@ -272,13 +272,13 @@ copying and might indicate that the true nature of the data you
 are dealing with is uncertain. If the data is '&#92;0'-terminated 8-bit
 data, use <a href="ntqcstring.html">TQCString</a>; if it is unterminated (i.e. contains '&#92;0's)
 8-bit data, use <a href="qbytearray.html">TQByteArray</a>; if it is text, use TQString.
-<p> Lists of strings are handled by the <a href="ntqstringlist.html">TQStringList</a> class. You can
-split a string into a list of strings using <a href="ntqstringlist.html#split">TQStringList::split</a>(),
+<p> Lists of strings are handled by the <a href="tqstringlist.html">TQStringList</a> class. You can
+split a string into a list of strings using <a href="tqstringlist.html#split">TQStringList::split</a>(),
 and join a list of strings into a single string with an optional
-separator using <a href="ntqstringlist.html#join">TQStringList::join</a>(). You can obtain a list of
+separator using <a href="tqstringlist.html#join">TQStringList::join</a>(). You can obtain a list of
 strings from a string list that contain a particular substring or
 that match a particular <a href="ntqregexp.html">regex</a> using
-<a href="ntqstringlist.html#grep">TQStringList::grep</a>().
+<a href="tqstringlist.html#grep">TQStringList::grep</a>().
 <p> <b>Note for C programmers</b>
 <p> Due to C++'s type system and the fact that TQString is <a href="shclass.html#implicitly-shared">implicitly shared</a>, TQStrings can be treated like ints or other simple base
 types. For example:
@@ -350,7 +350,7 @@ are 0.
 </h3>
 Constructs a string of length one, containing the character <em>ch</em>.
 
-<h3 class=fn><a name="TQString-3"></a>TQString::TQString ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
+<h3 class=fn><a name="TQString-3"></a>TQString::TQString ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
 </h3>
 Constructs an <a href="shclass.html#implicitly-shared">implicitly shared</a> copy of <em>s</em>. This is very fast
 since it only involves incrementing a reference count.
@@ -398,7 +398,7 @@ Constructs a string that is a <a href="shclass.html#deep-copy">deep copy</a> of 
 <p> Destroys the string and frees the string's data if this is the
 last reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="append"></a>TQString::append ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;str )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="append"></a>TQString::append ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;str )
 </h3>
 
 <p> Appends <em>str</em> to the string and returns a reference to the
@@ -411,7 +411,7 @@ result.
 <p> Equivalent to <a href="#operator+-eq">operator+=</a>().
 
 <p>Example: <a href="dirview-example.html#x1701">dirview/dirview.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="append-2"></a>TQString::append ( char&nbsp;ch )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="append-2"></a>TQString::append ( char&nbsp;ch )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -419,7 +419,7 @@ result.
 the result.
 <p> Equivalent to <a href="#operator+-eq">operator+=</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="append-3"></a>TQString::append ( <a href="qchar.html">TQChar</a>&nbsp;ch )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="append-3"></a>TQString::append ( <a href="qchar.html">TQChar</a>&nbsp;ch )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -427,25 +427,25 @@ the result.
 the result.
 <p> Equivalent to <a href="#operator+-eq">operator+=</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="append-4"></a>TQString::append ( const&nbsp;<a href="qbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;str )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="append-4"></a>TQString::append ( const&nbsp;<a href="qbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;str )
 </h3> 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Appends <em>str</em> to the string and returns a reference to the result.
 <p> Equivalent to <a href="#operator+-eq">operator+=</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="append-5"></a>TQString::append ( const&nbsp;char&nbsp;*&nbsp;str )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="append-5"></a>TQString::append ( const&nbsp;char&nbsp;*&nbsp;str )
 </h3> 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Appends <em>str</em> to the string and returns a reference to the result.
 <p> Equivalent to <a href="#operator+-eq">operator+=</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="append-6"></a>TQString::append ( const&nbsp;std::string&nbsp;&amp;&nbsp;str )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="append-6"></a>TQString::append ( const&nbsp;std::string&nbsp;&amp;&nbsp;str )
 </h3> 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Appends <em>str</em> to the string and returns a reference to the result.
 <p> Equivalent to <a href="#operator+-eq">operator+=</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg"></a>TQString::arg ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;a, int&nbsp;fieldWidth = 0 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg"></a>TQString::arg ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;a, int&nbsp;fieldWidth = 0 ) const
 </h3>
 This function will return a string that replaces the lowest
 numbered occurrence of <tt>%1</tt>, <tt>%2</tt>, ..., <tt>%9</tt> with <em>a</em>.
@@ -470,7 +470,7 @@ differ between languages.
 message (<a href="ntqapplication.html#qWarning">tqWarning</a>()) is output and the result is undefined.
 <p> <b>Warning:</b> If any placeholder occurs more than once, the result is undefined.
 <p> 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-2"></a>TQString::arg ( long&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-2"></a>TQString::arg ( long&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> The <em>fieldWidth</em> value specifies the minimum amount of space that
@@ -500,28 +500,28 @@ not 10.
     </pre>
  
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-3"></a>TQString::arg ( ulong&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-3"></a>TQString::arg ( ulong&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <em>a</em> is expressed in base <em>base</em>, which is 10 by default and must
 be between 2 and 36. If <em>base</em> is 10, the '%L' syntax can be used
 to produce localized strings.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-4"></a>TQString::arg ( TQ_LLONG&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-4"></a>TQString::arg ( TQ_LLONG&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <em>a</em> is expressed in base <em>base</em>, which is 10 by default and must
 be between 2 and 36. If <em>base</em> is 10, the '%L' syntax can be used
 to produce localized strings.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-5"></a>TQString::arg ( TQ_ULLONG&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-5"></a>TQString::arg ( TQ_ULLONG&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <em>a</em> is expressed in base <em>base</em>, which is 10 by default and must
 be between 2 and 36. If <em>base</em> is 10, the '%L' syntax can be used
 to produce localized strings.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-6"></a>TQString::arg ( int&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-6"></a>TQString::arg ( int&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -529,7 +529,7 @@ to produce localized strings.
 be between 2 and 36. If <em>base</em> is 10, the '%L' syntax can be used
 to produce localized strings.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-7"></a>TQString::arg ( uint&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-7"></a>TQString::arg ( uint&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -537,7 +537,7 @@ to produce localized strings.
 be between 2 and 36. If <em>base</em> is 10, the '%L' syntax can be used
 to produce localized strings.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-8"></a>TQString::arg ( short&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-8"></a>TQString::arg ( short&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -545,7 +545,7 @@ to produce localized strings.
 be between 2 and 36. If <em>base</em> is 10, the '%L' syntax can be used
 to produce localized strings.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-9"></a>TQString::arg ( ushort&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-9"></a>TQString::arg ( ushort&nbsp;a, int&nbsp;fieldWidth = 0, int&nbsp;base = 10 ) const
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -553,7 +553,7 @@ to produce localized strings.
 be between 2 and 36. If <em>base</em> is 10, the '%L' syntax can be used
 to produce localized strings.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-a"></a>TQString::arg ( double&nbsp;a, int&nbsp;fieldWidth = 0, char&nbsp;fmt = 'g', int&nbsp;prec = -1 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-a"></a>TQString::arg ( double&nbsp;a, int&nbsp;fieldWidth = 0, char&nbsp;fmt = 'g', int&nbsp;prec = -1 ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <a name="arg-formats"></a>
@@ -579,16 +579,16 @@ significant digits (trailing zeroes are omitted).
  
 <p> The '%L' syntax can be used to produce localized strings.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-b"></a>TQString::arg ( char&nbsp;a, int&nbsp;fieldWidth = 0 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-b"></a>TQString::arg ( char&nbsp;a, int&nbsp;fieldWidth = 0 ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <em>a</em> is assumed to be in the Latin-1 character set.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-c"></a>TQString::arg ( <a href="qchar.html">TQChar</a>&nbsp;a, int&nbsp;fieldWidth = 0 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-c"></a>TQString::arg ( <a href="qchar.html">TQChar</a>&nbsp;a, int&nbsp;fieldWidth = 0 ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-d"></a>TQString::arg ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;a1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;a2 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-d"></a>TQString::arg ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;a1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;a2 ) const
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -605,14 +605,14 @@ if <em>a1</em> contains e.g. <tt>%1</tt>:
     </pre>
  
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-e"></a>TQString::arg ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;a1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;a2, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;a3 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-e"></a>TQString::arg ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;a1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;a2, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;a3 ) const
 </h3>
 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> This is the same as calling str.<a href="#arg">arg</a>(<em>a1</em>).arg(<em>a2</em>).arg(<em>a3</em>),
 except that the strings are replaced in one pass.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="arg-f"></a>TQString::arg ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;a1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;a2, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;a3, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;a4 ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="arg-f"></a>TQString::arg ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;a1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;a2, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;a3, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;a4 ) const
 </h3>
 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -662,7 +662,7 @@ expanded with TQChar::null.
 in the allocated memory.
 <p> <p>See also <a href="#reserve">reserve</a>() and <a href="#squeeze">squeeze</a>().
 
-<h3 class=fn>int <a name="compare"></a>TQString::compare ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )<tt> [static]</tt>
+<h3 class=fn>int <a name="compare"></a>TQString::compare ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )<tt> [static]</tt>
 </h3>
 
 <p> Lexically compares <em>s1</em> with <em>s2</em> and returns an integer less
@@ -679,7 +679,7 @@ expect. Consider sorting user-interface strings with
     </pre>
  
 
-<h3 class=fn>int <a name="compare-2"></a>TQString::compare ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s ) const
+<h3 class=fn>int <a name="compare-2"></a>TQString::compare ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Lexically compares this string with <em>s</em> and returns an integer
@@ -731,7 +731,7 @@ This is an overloaded member function, provided for convenience. It behaves esse
 <p> If <em>cs</em> is TRUE (the default), the search is case sensitive;
 otherwise the search is case insensitive.
 
-<h3 class=fn>int <a name="contains-4"></a>TQString::contains ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;str, bool&nbsp;cs = TRUE ) const
+<h3 class=fn>int <a name="contains-4"></a>TQString::contains ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;str, bool&nbsp;cs = TRUE ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Returns the number of times <em>str</em> occurs in the string.
@@ -761,7 +761,7 @@ there are four instances of "ana" or "ama".
  
 <p> <p>See also <a href="#find">find</a>() and <a href="#findRev">findRev</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="copy"></a>TQString::copy () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="copy"></a>TQString::copy () const
 </h3>
 
 <p> <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
@@ -778,7 +778,7 @@ string as a sequence of bytes. In TQt 2.x where TQString is a Unicode
 string, char* conversion constructs a temporary string, and hence
 direct character operations are meaningless.
 
-<h3 class=fn>bool <a name="endsWith"></a>TQString::endsWith ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s, bool&nbsp;cs = TRUE ) const
+<h3 class=fn>bool <a name="endsWith"></a>TQString::endsWith ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s, bool&nbsp;cs = TRUE ) const
 </h3>
 Returns TRUE if the string ends with <em>s</em>; otherwise returns
 FALSE.
@@ -793,7 +793,7 @@ otherwise the search is case insensitive.
 <p> <p>See also <a href="#startsWith">startsWith</a>().
 
 <p>Example: <a href="tutorial2-04.html#x2561">chart/main.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="fill"></a>TQString::fill ( <a href="qchar.html">TQChar</a>&nbsp;c, int&nbsp;len = -1 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="fill"></a>TQString::fill ( <a href="qchar.html">TQChar</a>&nbsp;c, int&nbsp;len = -1 )
 </h3>
 Fills the string with <em>len</em> characters of value <em>c</em>, and returns
 a reference to the string.
@@ -840,7 +840,7 @@ otherwise the search is case insensitive.
 <p> If <em>cs</em> is TRUE (the default), the search is case sensitive;
 otherwise the search is case insensitive.
 
-<h3 class=fn>int <a name="find-4"></a>TQString::find ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;str, int&nbsp;index = 0, bool&nbsp;cs = TRUE ) const
+<h3 class=fn>int <a name="find-4"></a>TQString::find ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;str, int&nbsp;index = 0, bool&nbsp;cs = TRUE ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Finds the first occurrence of the string <em>str</em>, starting at
@@ -887,7 +887,7 @@ backwards.
 <p> If <em>cs</em> is TRUE (the default), the search is case sensitive;
 otherwise the search is case insensitive.
 
-<h3 class=fn>int <a name="findRev-4"></a>TQString::findRev ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;str, int&nbsp;index = -1, bool&nbsp;cs = TRUE ) const
+<h3 class=fn>int <a name="findRev-4"></a>TQString::findRev ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;str, int&nbsp;index = -1, bool&nbsp;cs = TRUE ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Finds the first occurrence of the string <em>str</em>, starting at
@@ -917,7 +917,7 @@ character and so on. (See <a href="#findRev">findRev</a>() for searching backwar
  
 <p> <p>See also <a href="#find">find</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="fromAscii"></a>TQString::fromAscii ( const&nbsp;char&nbsp;*&nbsp;ascii, int&nbsp;len = -1 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="fromAscii"></a>TQString::fromAscii ( const&nbsp;char&nbsp;*&nbsp;ascii, int&nbsp;len = -1 )<tt> [static]</tt>
 </h3>
 Returns the Unicode string decoded from the first <em>len</em>
 bytes of <em>ascii</em>, ignoring the rest of <em>ascii</em>. If <em>len</em>
@@ -936,7 +936,7 @@ TQString from 8-bit ASCII text using this function.
     </pre>
  
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="fromLatin1"></a>TQString::fromLatin1 ( const&nbsp;char&nbsp;*&nbsp;chars, int&nbsp;len = -1 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="fromLatin1"></a>TQString::fromLatin1 ( const&nbsp;char&nbsp;*&nbsp;chars, int&nbsp;len = -1 )<tt> [static]</tt>
 </h3>
 Returns the Unicode string decoded from the first <em>len</em>
 bytes of <em>chars</em>, ignoring the rest of <em>chars</em>. If <em>len</em>
@@ -945,7 +945,7 @@ than the length of <em>chars</em> then it will use the length of <em>chars</em>.
 <p> <p>See also <a href="#fromAscii">fromAscii</a>().
 
 <p>Examples: <a href="listbox-example.html#x1446">listbox/listbox.cpp</a> and <a href="mail-example.html#x716">network/mail/smtp.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="fromLocal8Bit"></a>TQString::fromLocal8Bit ( const&nbsp;char&nbsp;*&nbsp;local8Bit, int&nbsp;len = -1 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="fromLocal8Bit"></a>TQString::fromLocal8Bit ( const&nbsp;char&nbsp;*&nbsp;local8Bit, int&nbsp;len = -1 )<tt> [static]</tt>
 </h3>
 Returns the Unicode string decoded from the first <em>len</em>
 bytes of <em>local8Bit</em>, ignoring the rest of <em>local8Bit</em>. If
@@ -960,14 +960,14 @@ of <em>local8Bit</em>.
 <p> <em>local8Bit</em> is assumed to be encoded in a locale-specific format.
 <p> See <a href="ntqtextcodec.html">TQTextCodec</a> for more diverse coding/decoding of Unicode strings.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="fromUcs2"></a>TQString::fromUcs2 ( const&nbsp;unsigned&nbsp;short&nbsp;*&nbsp;str )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="fromUcs2"></a>TQString::fromUcs2 ( const&nbsp;unsigned&nbsp;short&nbsp;*&nbsp;str )<tt> [static]</tt>
 </h3>
 Constructs a string that is a <a href="shclass.html#deep-copy">deep copy</a> of <em>str</em>, interpreted as a
 UCS2 encoded, zero terminated, Unicode string.
 <p> If <em>str</em> is 0, then a null string is created.
 <p> <p>See also <a href="#isNull">isNull</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="fromUtf8"></a>TQString::fromUtf8 ( const&nbsp;char&nbsp;*&nbsp;utf8, int&nbsp;len = -1 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="fromUtf8"></a>TQString::fromUtf8 ( const&nbsp;char&nbsp;*&nbsp;utf8, int&nbsp;len = -1 )<tt> [static]</tt>
 </h3>
 Returns the Unicode string decoded from the first <em>len</em>
 bytes of <em>utf8</em>, ignoring the rest of <em>utf8</em>. If <em>len</em> is
@@ -981,7 +981,7 @@ the length of <em>utf8</em> then it will use the length of <em>utf8</em>.
 <p> See <a href="ntqtextcodec.html">TQTextCodec</a> for more diverse coding/decoding of Unicode strings.
 
 <p>Example: <a href="simple-font-demo-example.html#x2850">fonts/simple-qfont-demo/viewer.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="insert"></a>TQString::insert ( uint&nbsp;index, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="insert"></a>TQString::insert ( uint&nbsp;index, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
 </h3>
 Inserts <em>s</em> into the string at position <em>index</em>.
 <p> If <em>index</em> is beyond the end of the string, the string is
@@ -996,25 +996,25 @@ and returns a reference to the string.
 <p> <p>See also <a href="#remove">remove</a>() and <a href="#replace">replace</a>().
 
 <p>Examples: <a href="themes-example.html#x337">themes/themes.cpp</a> and <a href="xform-example.html#x1264">xform/xform.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="insert-2"></a>TQString::insert ( uint&nbsp;index, const&nbsp;<a href="qbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;s )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="insert-2"></a>TQString::insert ( uint&nbsp;index, const&nbsp;<a href="qbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;s )
 </h3> 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Inserts <em>s</em> into the string at position <em>index</em> and returns
 a reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="insert-3"></a>TQString::insert ( uint&nbsp;index, const&nbsp;char&nbsp;*&nbsp;s )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="insert-3"></a>TQString::insert ( uint&nbsp;index, const&nbsp;char&nbsp;*&nbsp;s )
 </h3> 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Inserts <em>s</em> into the string at position <em>index</em> and returns
 a reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="insert-4"></a>TQString::insert ( uint&nbsp;index, const&nbsp;<a href="qchar.html">TQChar</a>&nbsp;*&nbsp;s, uint&nbsp;len )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="insert-4"></a>TQString::insert ( uint&nbsp;index, const&nbsp;<a href="qchar.html">TQChar</a>&nbsp;*&nbsp;s, uint&nbsp;len )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Inserts the first <em>len</em> characters in <em>s</em> into the string at
 position <em>index</em> and returns a reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="insert-5"></a>TQString::insert ( uint&nbsp;index, <a href="qchar.html">TQChar</a>&nbsp;c )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="insert-5"></a>TQString::insert ( uint&nbsp;index, <a href="qchar.html">TQChar</a>&nbsp;c )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Insert <em>c</em> into the string at position <em>index</em> and returns a
@@ -1023,7 +1023,7 @@ reference to the string.
 extended with spaces (ASCII 32) to length <em>index</em> and <em>c</em> is
 then appended.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="insert-6"></a>TQString::insert ( uint&nbsp;index, char&nbsp;c )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="insert-6"></a>TQString::insert ( uint&nbsp;index, char&nbsp;c )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -1074,7 +1074,7 @@ source string exists.
 <p> <p>See also <a href="#fromLatin1">fromLatin1</a>(), <a href="#ascii">ascii</a>(), <a href="#utf8">utf8</a>(), and <a href="#local8Bit">local8Bit</a>().
 
 <p>Examples: <a href="fileiconview-example.html#x869">fileiconview/qfileiconview.cpp</a> and <a href="networkprotocol-example.html#x692">network/networkprotocol/nntp.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="left"></a>TQString::left ( uint&nbsp;len ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="left"></a>TQString::left ( uint&nbsp;len ) const
 </h3>
 Returns a substring that contains the <em>len</em> leftmost characters
 of the string.
@@ -1088,7 +1088,7 @@ string.
 <p> <p>See also <a href="#right">right</a>(), <a href="#mid">mid</a>(), and <a href="#isEmpty">isEmpty</a>().
 
 <p>Example: <a href="themes-example.html#x338">themes/themes.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="leftJustify"></a>TQString::leftJustify ( uint&nbsp;width, <a href="qchar.html">TQChar</a>&nbsp;fill = ' ', bool&nbsp;truncate = FALSE ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="leftJustify"></a>TQString::leftJustify ( uint&nbsp;width, <a href="qchar.html">TQChar</a>&nbsp;fill = ' ', bool&nbsp;truncate = FALSE ) const
 </h3>
 Returns a string of length <em>width</em> that contains this string
 padded by the <em>fill</em> character.
@@ -1122,7 +1122,7 @@ the encoding.
 strings.
 <p> <p>See also <a href="#fromLocal8Bit">fromLocal8Bit</a>(), <a href="#ascii">ascii</a>(), <a href="#latin1">latin1</a>(), and <a href="#utf8">utf8</a>().
 
-<h3 class=fn>int <a name="localeAwareCompare"></a>TQString::localeAwareCompare ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )<tt> [static]</tt>
+<h3 class=fn>int <a name="localeAwareCompare"></a>TQString::localeAwareCompare ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )<tt> [static]</tt>
 </h3>
 
 <p> Compares <em>s1</em> with <em>s2</em> and returns an integer less than, equal
@@ -1133,12 +1133,12 @@ platform-dependent manner. Use this function to present sorted
 lists of strings to the user.
 <p> <p>See also <a href="#compare">TQString::compare</a>() and <a href="ntqtextcodec.html#locale">TQTextCodec::locale</a>().
 
-<h3 class=fn>int <a name="localeAwareCompare-2"></a>TQString::localeAwareCompare ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s ) const
+<h3 class=fn>int <a name="localeAwareCompare-2"></a>TQString::localeAwareCompare ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Compares this string with <em>s</em>.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="lower"></a>TQString::lower () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="lower"></a>TQString::lower () const
 </h3>
 Returns a lowercase copy of the string.
 <p> <pre>
@@ -1149,7 +1149,7 @@ Returns a lowercase copy of the string.
 <p> <p>See also <a href="#upper">upper</a>().
 
 <p>Example: <a href="scribble-example.html#x941">scribble/scribble.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="mid"></a>TQString::mid ( uint&nbsp;index, uint&nbsp;len = 0xffffffff ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="mid"></a>TQString::mid ( uint&nbsp;index, uint&nbsp;len = 0xffffffff ) const
 </h3>
 Returns a string that contains the <em>len</em> characters of this
 string, starting at position <em>index</em>.
@@ -1164,7 +1164,7 @@ exceeds the length of the string.
 <p> <p>See also <a href="#left">left</a>() and <a href="#right">right</a>().
 
 <p>Examples: <a href="mail-example.html#x717">network/mail/smtp.cpp</a>, <a href="qmag-example.html#x1793">qmag/qmag.cpp</a>, and <a href="themes-example.html#x340">themes/themes.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="number"></a>TQString::number ( long&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="number"></a>TQString::number ( long&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
 </h3>
 A convenience function that returns a string equivalent of the
 number <em>n</em> to base <em>base</em>, which is 10 by default and must be
@@ -1178,27 +1178,27 @@ between 2 and 36. The returned string is in "C" locale.
 <p> <p>See also <a href="#setNum">setNum</a>().
 
 <p>Examples: <a href="simple-application-example.html#x1580">application/application.cpp</a>, <a href="canvas-chart-example.html#x2893">chart/chartform.cpp</a>, <a href="simple-font-demo-example.html#x2851">fonts/simple-qfont-demo/viewer.cpp</a>, <a href="helpviewer-example.html#x1018">helpviewer/helpwindow.cpp</a>, <a href="mdi-example.html#x2066">mdi/application.cpp</a>, <a href="regexptester-example.html#x2496">regexptester/regexptester.cpp</a>, and <a href="sql.html#x2193">sql/overview/extract/main.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="number-2"></a>TQString::number ( ulong&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="number-2"></a>TQString::number ( ulong&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <p>See also <a href="#setNum">setNum</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="number-3"></a>TQString::number ( TQ_LLONG&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="number-3"></a>TQString::number ( TQ_LLONG&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <p>See also <a href="#setNum">setNum</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="number-4"></a>TQString::number ( TQ_ULLONG&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="number-4"></a>TQString::number ( TQ_ULLONG&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <p>See also <a href="#setNum">setNum</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="number-5"></a>TQString::number ( int&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="number-5"></a>TQString::number ( int&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <p>See also <a href="#setNum">setNum</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="number-6"></a>TQString::number ( uint&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="number-6"></a>TQString::number ( uint&nbsp;n, int&nbsp;base = 10 )<tt> [static]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> A convenience factory function that returns a string
@@ -1206,7 +1206,7 @@ representation of the number <em>n</em> to the base <em>base</em>, which is 10
 by default and must be between 2 and 36.
 <p> <p>See also <a href="#setNum">setNum</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="number-7"></a>TQString::number ( double&nbsp;n, char&nbsp;f = 'g', int&nbsp;prec = 6 )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="number-7"></a>TQString::number ( double&nbsp;n, char&nbsp;f = 'g', int&nbsp;prec = 6 )<tt> [static]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Argument <em>n</em> is formatted according to the <em>f</em> format specified,
@@ -1277,49 +1277,49 @@ which you wish to remain Unicode-clean.
  
 <p> <p>See also <a href="#isEmpty">isEmpty</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq"></a>TQString::operator+= ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;str )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq"></a>TQString::operator+= ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;str )
 </h3>
 Appends <em>str</em> to the string and returns a reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq-2"></a>TQString::operator+= ( const&nbsp;<a href="qbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;str )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq-2"></a>TQString::operator+= ( const&nbsp;<a href="qbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;str )
 </h3>
 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Appends <em>str</em> to the string and returns a reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq-3"></a>TQString::operator+= ( const&nbsp;char&nbsp;*&nbsp;str )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq-3"></a>TQString::operator+= ( const&nbsp;char&nbsp;*&nbsp;str )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Appends <em>str</em> to the string and returns a reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq-4"></a>TQString::operator+= ( const&nbsp;std::string&nbsp;&amp;&nbsp;str )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq-4"></a>TQString::operator+= ( const&nbsp;std::string&nbsp;&amp;&nbsp;str )
 </h3>
 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Appends <em>str</em> to the string and returns a reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq-5"></a>TQString::operator+= ( <a href="qchar.html">TQChar</a>&nbsp;c )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq-5"></a>TQString::operator+= ( <a href="qchar.html">TQChar</a>&nbsp;c )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Appends <em>c</em> to the string and returns a reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq-6"></a>TQString::operator+= ( char&nbsp;c )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator+-eq-6"></a>TQString::operator+= ( char&nbsp;c )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Appends <em>c</em> to the string and returns a reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq"></a>TQString::operator= ( <a href="qchar.html">TQChar</a>&nbsp;c )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq"></a>TQString::operator= ( <a href="qchar.html">TQChar</a>&nbsp;c )
 </h3>
 
 <p> Sets the string to contain just the single character <em>c</em>.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq-2"></a>TQString::operator= ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq-2"></a>TQString::operator= ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Assigns a <a href="shclass.html#shallow-copy">shallow copy</a> of <em>s</em> to this string and returns a
 reference to this string. This is very fast because the string
 isn't actually copied.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq-3"></a>TQString::operator= ( const&nbsp;char&nbsp;*&nbsp;str )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq-3"></a>TQString::operator= ( const&nbsp;char&nbsp;*&nbsp;str )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Assigns a <a href="shclass.html#deep-copy">deep copy</a> of <em>str</em>, interpreted as a classic C string
@@ -1327,20 +1327,20 @@ to this string and returns a reference to this string.
 <p> If <em>str</em> is 0, then a null string is created.
 <p> <p>See also <a href="#isNull">isNull</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq-4"></a>TQString::operator= ( const&nbsp;std::string&nbsp;&amp;&nbsp;s )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq-4"></a>TQString::operator= ( const&nbsp;std::string&nbsp;&amp;&nbsp;s )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Makes a <a href="shclass.html#deep-copy">deep copy</a> of <em>s</em> and returns a reference to the deep
 copy.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq-5"></a>TQString::operator= ( const&nbsp;<a href="ntqcstring.html">TQCString</a>&nbsp;&amp;&nbsp;cstr )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq-5"></a>TQString::operator= ( const&nbsp;<a href="ntqcstring.html">TQCString</a>&nbsp;&amp;&nbsp;cstr )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Assigns a <a href="shclass.html#deep-copy">deep copy</a> of <em>cstr</em>, interpreted as a classic C
 string, to this string. Returns a reference to this string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq-6"></a>TQString::operator= ( char&nbsp;c )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="operator-eq-6"></a>TQString::operator= ( char&nbsp;c )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -1372,7 +1372,7 @@ valid (null) character in the string.
 semantics). You will get compilation errors if you try to use the
 result as anything but a TQChar.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="prepend"></a>TQString::prepend ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="prepend"></a>TQString::prepend ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
 </h3>
 
 <p> Inserts <em>s</em> at the beginning of the string and returns a
@@ -1386,7 +1386,7 @@ reference to the string.
  
 <p> <p>See also <a href="#insert">insert</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="prepend-2"></a>TQString::prepend ( char&nbsp;ch )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="prepend-2"></a>TQString::prepend ( char&nbsp;ch )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -1395,7 +1395,7 @@ reference to the string.
 <p> Equivalent to <a href="#insert">insert</a>(0, <em>ch</em>).
 <p> <p>See also <a href="#insert">insert</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="prepend-3"></a>TQString::prepend ( <a href="qchar.html">TQChar</a>&nbsp;ch )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="prepend-3"></a>TQString::prepend ( <a href="qchar.html">TQChar</a>&nbsp;ch )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -1404,21 +1404,21 @@ reference to the string.
 <p> Equivalent to <a href="#insert">insert</a>(0, <em>ch</em>).
 <p> <p>See also <a href="#insert">insert</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="prepend-4"></a>TQString::prepend ( const&nbsp;<a href="qbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;s )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="prepend-4"></a>TQString::prepend ( const&nbsp;<a href="qbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;s )
 </h3> 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Inserts <em>s</em> at the beginning of the string and returns a reference to the string.
 <p> Equivalent to <a href="#insert">insert</a>(0, <em>s</em>).
 <p> <p>See also <a href="#insert">insert</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="prepend-5"></a>TQString::prepend ( const&nbsp;char&nbsp;*&nbsp;s )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="prepend-5"></a>TQString::prepend ( const&nbsp;char&nbsp;*&nbsp;s )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Inserts <em>s</em> at the beginning of the string and returns a reference to the string.
 <p> Equivalent to <a href="#insert">insert</a>(0, <em>s</em>).
 <p> <p>See also <a href="#insert">insert</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="prepend-6"></a>TQString::prepend ( const&nbsp;std::string&nbsp;&amp;&nbsp;s )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="prepend-6"></a>TQString::prepend ( const&nbsp;std::string&nbsp;&amp;&nbsp;s )
 </h3> 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Inserts <em>s</em> at the beginning of the string and returns a reference to the string.
@@ -1439,7 +1439,7 @@ once furher modifications are made to the string.
  
 <p> <p>See also <a href="#constref">constref</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="remove"></a>TQString::remove ( uint&nbsp;index, uint&nbsp;len )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="remove"></a>TQString::remove ( uint&nbsp;index, uint&nbsp;len )
 </h3>
 Removes <em>len</em> characters from the string starting at position <em>index</em>, and returns a reference to the string.
 <p> If <em>index</em> is beyond the length of the string, nothing happens.
@@ -1452,7 +1452,7 @@ the end of the string, the string is truncated at position <em>index</em>.
  
 <p> <p>See also <a href="#insert">insert</a>() and <a href="#replace">replace</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="remove-2"></a>TQString::remove ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;str, bool&nbsp;cs = TRUE )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="remove-2"></a>TQString::remove ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;str, bool&nbsp;cs = TRUE )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Removes every occurrence of <em>str</em> in the string. Returns a
 reference to the string.
@@ -1460,32 +1460,32 @@ reference to the string.
 otherwise the search is case insensitive.
 <p> This is the same as <a href="#replace">replace</a>(<em>str</em>, "", <em>cs</em>).
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="remove-3"></a>TQString::remove ( <a href="qchar.html">TQChar</a>&nbsp;c )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="remove-3"></a>TQString::remove ( <a href="qchar.html">TQChar</a>&nbsp;c )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Removes every occurrence of the character <em>c</em> in the string.
 Returns a reference to the string.
 <p> This is the same as <a href="#replace">replace</a>(<em>c</em>, "").
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="remove-4"></a>TQString::remove ( char&nbsp;c )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="remove-4"></a>TQString::remove ( char&nbsp;c )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> 
 <p> Removes every occurrence of the character <em>c</em> in the string.
 Returns a reference to the string.
 <p> This is the same as <a href="#replace">replace</a>(<em>c</em>, "").
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="remove-5"></a>TQString::remove ( const&nbsp;char&nbsp;*&nbsp;str )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="remove-5"></a>TQString::remove ( const&nbsp;char&nbsp;*&nbsp;str )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Removes every occurrence of <em>str</em> in the string. Returns a
 reference to the string.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="remove-6"></a>TQString::remove ( const&nbsp;<a href="ntqregexp.html">TQRegExp</a>&nbsp;&amp;&nbsp;rx )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="remove-6"></a>TQString::remove ( const&nbsp;<a href="ntqregexp.html">TQRegExp</a>&nbsp;&amp;&nbsp;rx )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Removes every occurrence of the <a href="ntqregexp.html#regular-expression">regular expression</a> <em>rx</em> in the
 string. Returns a reference to the string.
 <p> This is the same as <a href="#replace">replace</a>(<em>rx</em>, "").
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="replace"></a>TQString::replace ( uint&nbsp;index, uint&nbsp;len, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="replace"></a>TQString::replace ( uint&nbsp;index, uint&nbsp;len, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
 </h3>
 Replaces <em>len</em> characters from the string with <em>s</em>, starting at
 position <em>index</em>, and returns a reference to the string.
@@ -1508,7 +1508,7 @@ length().
 <p> <p>See also <a href="#insert">insert</a>() and <a href="#remove">remove</a>().
 
 <p>Examples: <a href="listviews-example.html#x162">listviews/listviews.cpp</a>, <a href="networkprotocol-example.html#x694">network/networkprotocol/nntp.cpp</a>, <a href="qmag-example.html#x1794">qmag/qmag.cpp</a>, and <a href="regexptester-example.html#x2497">regexptester/regexptester.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="replace-2"></a>TQString::replace ( uint&nbsp;index, uint&nbsp;len, const&nbsp;<a href="qchar.html">TQChar</a>&nbsp;*&nbsp;s, uint&nbsp;slen )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="replace-2"></a>TQString::replace ( uint&nbsp;index, uint&nbsp;len, const&nbsp;<a href="qchar.html">TQChar</a>&nbsp;*&nbsp;s, uint&nbsp;slen )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Replaces <em>len</em> characters with <em>slen</em> characters of <a href="qchar.html">TQChar</a> data
@@ -1516,16 +1516,16 @@ from <em>s</em>, starting at position <em>index</em>, and returns a reference
 to the string.
 <p> <p>See also <a href="#insert">insert</a>() and <a href="#remove">remove</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="replace-3"></a>TQString::replace ( uint&nbsp;index, uint&nbsp;len, <a href="qchar.html">TQChar</a>&nbsp;c )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="replace-3"></a>TQString::replace ( uint&nbsp;index, uint&nbsp;len, <a href="qchar.html">TQChar</a>&nbsp;c )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> This is the same as <a href="#replace">replace</a>(<em>index</em>, <em>len</em>, TQString(<em>c</em>)).
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="replace-4"></a>TQString::replace ( uint&nbsp;index, uint&nbsp;len, char&nbsp;c )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="replace-4"></a>TQString::replace ( uint&nbsp;index, uint&nbsp;len, char&nbsp;c )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> 
 <p> This is the same as <a href="#replace">replace</a>(<em>index</em>, <em>len</em>, <a href="qchar.html">TQChar</a>(<em>c</em>)).
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="replace-5"></a>TQString::replace ( <a href="qchar.html">TQChar</a>&nbsp;c, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;after, bool&nbsp;cs = TRUE )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="replace-5"></a>TQString::replace ( <a href="qchar.html">TQChar</a>&nbsp;c, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;after, bool&nbsp;cs = TRUE )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Replaces every occurrence of the character <em>c</em> in the string
 with <em>after</em>. Returns a reference to the string.
@@ -1539,7 +1539,7 @@ otherwise the search is case insensitive.
     </pre>
  
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="replace-6"></a>TQString::replace ( char&nbsp;c, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;after, bool&nbsp;cs = TRUE )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="replace-6"></a>TQString::replace ( char&nbsp;c, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;after, bool&nbsp;cs = TRUE )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> 
 <p> Replaces every occurrence of the character <em>c</em> in the string
@@ -1547,7 +1547,7 @@ with <em>after</em>. Returns a reference to the string.
 <p> If <em>cs</em> is TRUE (the default), the search is case sensitive;
 otherwise the search is case insensitive.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="replace-7"></a>TQString::replace ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;before, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;after, bool&nbsp;cs = TRUE )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="replace-7"></a>TQString::replace ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;before, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;after, bool&nbsp;cs = TRUE )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Replaces every occurrence of the string <em>before</em> in the string
 with the string <em>after</em>. Returns a reference to the string.
@@ -1561,7 +1561,7 @@ otherwise the search is case insensitive.
     </pre>
  
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="replace-8"></a>TQString::replace ( const&nbsp;<a href="ntqregexp.html">TQRegExp</a>&nbsp;&amp;&nbsp;rx, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;after )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="replace-8"></a>TQString::replace ( const&nbsp;<a href="ntqregexp.html">TQRegExp</a>&nbsp;&amp;&nbsp;rx, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;after )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Replaces every occurrence of the regexp <em>rx</em> in the string with
 <em>after</em>. Returns a reference to the string. For example:
@@ -1582,7 +1582,7 @@ in <em>after</em> are replaced with <em>rx</em>.cap(1), cap(2), ...
  
 <p> <p>See also <a href="#find">find</a>(), <a href="#findRev">findRev</a>(), and <a href="ntqregexp.html#cap">TQRegExp::cap</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="replace-9"></a>TQString::replace ( <a href="qchar.html">TQChar</a>&nbsp;c1, <a href="qchar.html">TQChar</a>&nbsp;c2 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="replace-9"></a>TQString::replace ( <a href="qchar.html">TQChar</a>&nbsp;c1, <a href="qchar.html">TQChar</a>&nbsp;c2 )
 </h3> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Replaces every occurrence of <em>c1</em> with the char <em>c2</em>. Returns a
 reference to the string.
@@ -1611,7 +1611,7 @@ that the loop will slow down.
 remains unchanged.
 <p> <p>See also <a href="#capacity">capacity</a>(), <a href="#squeeze">squeeze</a>(), and <a href="#setLength">setLength</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="right"></a>TQString::right ( uint&nbsp;len ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="right"></a>TQString::right ( uint&nbsp;len ) const
 </h3>
 Returns a string that contains the <em>len</em> rightmost characters of
 the string.
@@ -1625,7 +1625,7 @@ string is returned.
 <p> <p>See also <a href="#left">left</a>(), <a href="#mid">mid</a>(), and <a href="#isEmpty">isEmpty</a>().
 
 <p>Example: <a href="fileiconview-example.html#x871">fileiconview/qfileiconview.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="rightJustify"></a>TQString::rightJustify ( uint&nbsp;width, <a href="qchar.html">TQChar</a>&nbsp;fill = ' ', bool&nbsp;truncate = FALSE ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="rightJustify"></a>TQString::rightJustify ( uint&nbsp;width, <a href="qchar.html">TQChar</a>&nbsp;fill = ' ', bool&nbsp;truncate = FALSE ) const
 </h3>
 Returns a string of length <em>width</em> that contains the <em>fill</em>
 character followed by the string.
@@ -1640,7 +1640,7 @@ character followed by the string.
  
 <p> <p>See also <a href="#leftJustify">leftJustify</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="section"></a>TQString::section ( <a href="qchar.html">TQChar</a>&nbsp;sep, int&nbsp;start, int&nbsp;end = 0xffffffff, int&nbsp;flags = SectionDefault ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="section"></a>TQString::section ( <a href="qchar.html">TQChar</a>&nbsp;sep, int&nbsp;start, int&nbsp;end = 0xffffffff, int&nbsp;flags = SectionDefault ) const
 </h3>
 
 <p> This function returns a section of the string.
@@ -1674,20 +1674,20 @@ right-most field being -2, and so on.
     TQString s = path.<a href="#section">section</a>( '/', -1 ); // s == "myapp"
     </pre>
  
-<p> <p>See also <a href="ntqstringlist.html#split">TQStringList::split</a>().
+<p> <p>See also <a href="tqstringlist.html#split">TQStringList::split</a>().
 
 <p>Examples: <a href="tutorial2-03.html#x2551">chart/element.cpp</a> and <a href="ftpclient-example.html#x772">network/ftpclient/ftpmainwindow.ui.h</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="section-2"></a>TQString::section ( char&nbsp;sep, int&nbsp;start, int&nbsp;end = 0xffffffff, int&nbsp;flags = SectionDefault ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="section-2"></a>TQString::section ( char&nbsp;sep, int&nbsp;start, int&nbsp;end = 0xffffffff, int&nbsp;flags = SectionDefault ) const
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="section-3"></a>TQString::section ( const&nbsp;char&nbsp;*&nbsp;sep, int&nbsp;start, int&nbsp;end = 0xffffffff, int&nbsp;flags = SectionDefault ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="section-3"></a>TQString::section ( const&nbsp;char&nbsp;*&nbsp;sep, int&nbsp;start, int&nbsp;end = 0xffffffff, int&nbsp;flags = SectionDefault ) const
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="section-4"></a>TQString::section ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;sep, int&nbsp;start, int&nbsp;end = 0xffffffff, int&nbsp;flags = SectionDefault ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="section-4"></a>TQString::section ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;sep, int&nbsp;start, int&nbsp;end = 0xffffffff, int&nbsp;flags = SectionDefault ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> This function returns a section of the string.
@@ -1714,9 +1714,9 @@ right-most field being -2, and so on.
     TQString s = data.<a href="#section">section</a>( "**", -3, -2 ); // s == "middlename**surname"
     </pre>
  
-<p> <p>See also <a href="ntqstringlist.html#split">TQStringList::split</a>().
+<p> <p>See also <a href="tqstringlist.html#split">TQStringList::split</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="section-5"></a>TQString::section ( const&nbsp;<a href="ntqregexp.html">TQRegExp</a>&nbsp;&amp;&nbsp;reg, int&nbsp;start, int&nbsp;end = 0xffffffff, int&nbsp;flags = SectionDefault ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="section-5"></a>TQString::section ( const&nbsp;<a href="ntqregexp.html">TQRegExp</a>&nbsp;&amp;&nbsp;reg, int&nbsp;start, int&nbsp;end = 0xffffffff, int&nbsp;flags = SectionDefault ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> This function returns a section of the string.
@@ -1746,9 +1746,9 @@ right-most field being -2, and so on.
  
 <p> <b>Warning:</b> Using this <a href="ntqregexp.html">TQRegExp</a> version is much more expensive than
 the overloaded string and character versions.
-<p> <p>See also <a href="ntqstringlist.html#split">TQStringList::split</a>() and <a href="#simplifyWhiteSpace">simplifyWhiteSpace</a>().
+<p> <p>See also <a href="tqstringlist.html#split">TQStringList::split</a>() and <a href="#simplifyWhiteSpace">simplifyWhiteSpace</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setAscii"></a>TQString::setAscii ( const&nbsp;char&nbsp;*&nbsp;str, int&nbsp;len = -1 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setAscii"></a>TQString::setAscii ( const&nbsp;char&nbsp;*&nbsp;str, int&nbsp;len = -1 )
 </h3>
 Sets this string to <em>str</em>, interpreted as a classic 8-bit ASCII C
 string. If <em>len</em> is -1 (the default), then it is set to
@@ -1764,7 +1764,7 @@ string if necessary, filling with spaces.
 <p> This method is redundant in TQt 3.x, because operator[] will expand
 the string as necessary.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setLatin1"></a>TQString::setLatin1 ( const&nbsp;char&nbsp;*&nbsp;str, int&nbsp;len = -1 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setLatin1"></a>TQString::setLatin1 ( const&nbsp;char&nbsp;*&nbsp;str, int&nbsp;len = -1 )
 </h3>
 Sets this string to <em>str</em>, interpreted as a classic Latin-1 C
 string. If <em>len</em> is -1 (the default), then it is set to
@@ -1780,7 +1780,7 @@ string, and sets the length of the string to <em>newLen</em>. Any new
 space allocated contains arbitrary data.
 <p> <p>See also <a href="#reserve">reserve</a>() and <a href="#truncate">truncate</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setNum"></a>TQString::setNum ( TQ_LLONG&nbsp;n, int&nbsp;base = 10 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setNum"></a>TQString::setNum ( TQ_LLONG&nbsp;n, int&nbsp;base = 10 )
 </h3>
 Sets the string to the printed value of <em>n</em> in base <em>base</em> and
 returns a reference to the string. The returned string is in "C" locale.
@@ -1791,7 +1791,7 @@ returns a reference to the string. The returned string is in "C" locale.
     </pre>
  
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-2"></a>TQString::setNum ( short&nbsp;n, int&nbsp;base = 10 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-2"></a>TQString::setNum ( short&nbsp;n, int&nbsp;base = 10 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -1799,7 +1799,7 @@ returns a reference to the string. The returned string is in "C" locale.
 returns a reference to the string.
 <p> The base is 10 by default and must be between 2 and 36.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-3"></a>TQString::setNum ( ushort&nbsp;n, int&nbsp;base = 10 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-3"></a>TQString::setNum ( ushort&nbsp;n, int&nbsp;base = 10 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -1807,7 +1807,7 @@ returns a reference to the string.
 returns a reference to the string.
 <p> The base is 10 by default and must be between 2 and 36.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-4"></a>TQString::setNum ( int&nbsp;n, int&nbsp;base = 10 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-4"></a>TQString::setNum ( int&nbsp;n, int&nbsp;base = 10 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -1815,7 +1815,7 @@ returns a reference to the string.
 returns a reference to the string.
 <p> The base is 10 by default and must be between 2 and 36.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-5"></a>TQString::setNum ( uint&nbsp;n, int&nbsp;base = 10 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-5"></a>TQString::setNum ( uint&nbsp;n, int&nbsp;base = 10 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -1823,24 +1823,24 @@ returns a reference to the string.
 returns a reference to the string.
 <p> The base is 10 by default and must be between 2 and 36.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-6"></a>TQString::setNum ( long&nbsp;n, int&nbsp;base = 10 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-6"></a>TQString::setNum ( long&nbsp;n, int&nbsp;base = 10 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-7"></a>TQString::setNum ( ulong&nbsp;n, int&nbsp;base = 10 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-7"></a>TQString::setNum ( ulong&nbsp;n, int&nbsp;base = 10 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-8"></a>TQString::setNum ( TQ_ULLONG&nbsp;n, int&nbsp;base = 10 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-8"></a>TQString::setNum ( TQ_ULLONG&nbsp;n, int&nbsp;base = 10 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Sets the string to the printed value of <em>n</em> in base <em>base</em> and
 returns a reference to the string.
 <p> The base is 10 by default and must be between 2 and 36.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-9"></a>TQString::setNum ( float&nbsp;n, char&nbsp;f = 'g', int&nbsp;prec = 6 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-9"></a>TQString::setNum ( float&nbsp;n, char&nbsp;f = 'g', int&nbsp;prec = 6 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -1849,7 +1849,7 @@ returns a reference to the string.
 string.
 <p> The format <em>f</em> can be 'f', 'F', 'e', 'E', 'g' or 'G'. See <a href="#arg-formats">arg</a>() for an explanation of the formats.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-a"></a>TQString::setNum ( double&nbsp;n, char&nbsp;f = 'g', int&nbsp;prec = 6 )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setNum-a"></a>TQString::setNum ( double&nbsp;n, char&nbsp;f = 'g', int&nbsp;prec = 6 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Sets the string to the printed value of <em>n</em>, formatted in format
@@ -1857,7 +1857,7 @@ This is an overloaded member function, provided for convenience. It behaves esse
 string.
 <p> The format <em>f</em> can be 'f', 'F', 'e', 'E', 'g' or 'G'. See <a href="#arg-formats">arg</a>() for an explanation of the formats.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setUnicode"></a>TQString::setUnicode ( const&nbsp;<a href="qchar.html">TQChar</a>&nbsp;*&nbsp;unicode, uint&nbsp;len )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setUnicode"></a>TQString::setUnicode ( const&nbsp;<a href="qchar.html">TQChar</a>&nbsp;*&nbsp;unicode, uint&nbsp;len )
 </h3>
 Resizes the string to <em>len</em> characters and copies <em>unicode</em> into
 the string. If <em>unicode</em> is 0, nothing is copied, but the
@@ -1865,7 +1865,7 @@ string is still resized to <em>len</em>. If <em>len</em> is zero, then the
 string becomes a <a href="#isNull">null</a> string.
 <p> <p>See also <a href="#setLatin1">setLatin1</a>() and <a href="#isNull">isNull</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="setUnicodeCodes"></a>TQString::setUnicodeCodes ( const&nbsp;ushort&nbsp;*&nbsp;unicode_as_ushorts, uint&nbsp;len )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="setUnicodeCodes"></a>TQString::setUnicodeCodes ( const&nbsp;ushort&nbsp;*&nbsp;unicode_as_ushorts, uint&nbsp;len )
 </h3>
 Resizes the string to <em>len</em> characters and copies <em>unicode_as_ushorts</em> into the string (on some X11 client platforms
 this will involve a byte-swapping pass).
@@ -1874,7 +1874,7 @@ is still resized to <em>len</em>. If <em>len</em> is zero, the string becomes
 a <a href="#isNull">null</a> string.
 <p> <p>See also <a href="#setLatin1">setLatin1</a>() and <a href="#isNull">isNull</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="simplifyWhiteSpace"></a>TQString::simplifyWhiteSpace () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="simplifyWhiteSpace"></a>TQString::simplifyWhiteSpace () const
 </h3>
 Returns a string that has whitespace removed from the start and
 the end, and which has each sequence of internal whitespace
@@ -1890,7 +1890,7 @@ TRUE. This includes Unicode characters with decimal values 9
  
 <p> <p>See also <a href="#stripWhiteSpace">stripWhiteSpace</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="sprintf"></a>TQString::sprintf ( const&nbsp;char&nbsp;*&nbsp;cformat, ... )
+<h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="sprintf"></a>TQString::sprintf ( const&nbsp;char&nbsp;*&nbsp;cformat, ... )
 </h3>
 Safely builds a formatted string from the format string <em>cformat</em>
 and an arbitrary list of arguments. The format string supports all
@@ -1925,7 +1925,7 @@ array of unicode characters of type ushort (as returned by
 Squeezes the string's capacity to the current content.
 <p> <p>See also <a href="#capacity">capacity</a>() and <a href="#reserve">reserve</a>().
 
-<h3 class=fn>bool <a name="startsWith"></a>TQString::startsWith ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s, bool&nbsp;cs = TRUE ) const
+<h3 class=fn>bool <a name="startsWith"></a>TQString::startsWith ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s, bool&nbsp;cs = TRUE ) const
 </h3>
 Returns TRUE if the string starts with <em>s</em>; otherwise returns
 FALSE.
@@ -1939,7 +1939,7 @@ otherwise the search is case insensitive.
  
 <p> <p>See also <a href="#endsWith">endsWith</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="stripWhiteSpace"></a>TQString::stripWhiteSpace () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="stripWhiteSpace"></a>TQString::stripWhiteSpace () const
 </h3>
 Returns a string that has whitespace removed from the start and
 the end.
@@ -2213,7 +2213,7 @@ copy of the source string exists.
 <p> Returns the Unicode representation of the string. The result
 remains valid until the string is modified.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="upper"></a>TQString::upper () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="upper"></a>TQString::upper () const
 </h3>
 Returns an uppercase copy of the string.
 <p> <pre>
@@ -2232,7 +2232,7 @@ Returns the string encoded in UTF-8 format.
 
 <p>Example: <a href="archivesearch-example.html#x483">network/archivesearch/archivedialog.ui.h</a>.
 <hr><h2>Related Functions</h2>
-<h3 class=fn>bool <a name="operator!-eq"></a>operator!= ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+<h3 class=fn>bool <a name="operator!-eq"></a>operator!= ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
 </h3>
 
 <p> 
@@ -2241,17 +2241,7 @@ Note that a null string is not equal to a not-null empty string.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) != 0.
 <p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
 
-<h3 class=fn>bool <a name="operator!-eq-2"></a>operator!= ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
-</h3>
-
-<p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
-<p> 
-<p> Returns TRUE if <em>s1</em> is not equal to <em>s2</em>; otherwise returns FALSE.
-Note that a null string is not equal to a not-null empty string.
-<p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) != 0.
-<p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
-
-<h3 class=fn>bool <a name="operator!-eq-3"></a>operator!= ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+<h3 class=fn>bool <a name="operator!-eq-2"></a>operator!= ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -2261,7 +2251,17 @@ Note that a null string is not equal to a not-null empty string.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) != 0.
 <p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
 
-<h3 class=fn>const&nbsp;<a href="ntqstring.html">TQString</a> <a name="operator+"></a>operator+ ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+<h3 class=fn>bool <a name="operator!-eq-3"></a>operator!= ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+</h3>
+
+<p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
+<p> 
+<p> Returns TRUE if <em>s1</em> is not equal to <em>s2</em>; otherwise returns FALSE.
+Note that a null string is not equal to a not-null empty string.
+<p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) != 0.
+<p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
+
+<h3 class=fn>const&nbsp;<a href="tqstring.html">TQString</a> <a name="operator+"></a>operator+ ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
 </h3>
 
 <p> 
@@ -2269,7 +2269,7 @@ Note that a null string is not equal to a not-null empty string.
 <em>s1</em> and the string <em>s2</em>.
 <p> Equivalent to <em>s1</em>.<a href="#append">append</a>(<em>s2</em>).
 
-<h3 class=fn>const&nbsp;<a href="ntqstring.html">TQString</a> <a name="operator+-2"></a>operator+ ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
+<h3 class=fn>const&nbsp;<a href="tqstring.html">TQString</a> <a name="operator+-2"></a>operator+ ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -2278,7 +2278,7 @@ Note that a null string is not equal to a not-null empty string.
 <em>s1</em> and character <em>s2</em>.
 <p> Equivalent to <em>s1</em>.<a href="#append">append</a>(<em>s2</em>).
 
-<h3 class=fn>const&nbsp;<a href="ntqstring.html">TQString</a> <a name="operator+-3"></a>operator+ ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+<h3 class=fn>const&nbsp;<a href="tqstring.html">TQString</a> <a name="operator+-3"></a>operator+ ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -2286,7 +2286,7 @@ Note that a null string is not equal to a not-null empty string.
 <p> Returns a string which is the result of concatenating the
 character <em>s1</em> and string <em>s2</em>.
 
-<h3 class=fn>const&nbsp;<a href="ntqstring.html">TQString</a> <a name="operator+-4"></a>operator+ ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s, char&nbsp;c )
+<h3 class=fn>const&nbsp;<a href="tqstring.html">TQString</a> <a name="operator+-4"></a>operator+ ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s, char&nbsp;c )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -2295,7 +2295,7 @@ character <em>s1</em> and string <em>s2</em>.
 <em>s</em> and character <em>c</em>.
 <p> Equivalent to <em>s</em>.<a href="#append">append</a>(<em>c</em>).
 
-<h3 class=fn>const&nbsp;<a href="ntqstring.html">TQString</a> <a name="operator+-5"></a>operator+ ( char&nbsp;c, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
+<h3 class=fn>const&nbsp;<a href="tqstring.html">TQString</a> <a name="operator+-5"></a>operator+ ( char&nbsp;c, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -2304,7 +2304,7 @@ character <em>s1</em> and string <em>s2</em>.
 character <em>c</em> and string <em>s</em>.
 <p> Equivalent to <em>s</em>.<a href="#prepend">prepend</a>(<em>c</em>).
 
-<h3 class=fn>bool <a name="operator-lt"></a>operator&lt; ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
+<h3 class=fn>bool <a name="operator-lt"></a>operator&lt; ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
 </h3>
 
 <p> 
@@ -2312,7 +2312,7 @@ character <em>c</em> and string <em>s</em>.
 The comparison is case sensitive.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) &lt; 0.
 
-<h3 class=fn>bool <a name="operator-lt-2"></a>operator&lt; ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+<h3 class=fn>bool <a name="operator-lt-2"></a>operator&lt; ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -2321,13 +2321,13 @@ The comparison is case sensitive.
 The comparison is case sensitive.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) &lt; 0.
 
-<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-lt-lt"></a>operator&lt;&lt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;str )
+<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-lt-lt"></a>operator&lt;&lt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;str )
 </h3>
 
 <p> Writes the string <em>str</em> to the stream <em>s</em>.
 <p> See also <a href="datastreamformat.html">Format of the TQDataStream operators</a>
 
-<h3 class=fn>bool <a name="operator-lt-eq"></a>operator&lt;= ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
+<h3 class=fn>bool <a name="operator-lt-eq"></a>operator&lt;= ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
 </h3>
 
 <p> 
@@ -2338,7 +2338,7 @@ Note that a null string is not equal to a not-null empty string.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>,<em>s2</em>) &lt;= 0.
 <p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
 
-<h3 class=fn>bool <a name="operator-lt-eq-2"></a>operator&lt;= ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+<h3 class=fn>bool <a name="operator-lt-eq-2"></a>operator&lt;= ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -2350,7 +2350,7 @@ Note that a null string is not equal to a not-null empty string.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) &lt;= 0.
 <p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
 
-<h3 class=fn>bool <a name="operator-eq-eq"></a>operator== ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+<h3 class=fn>bool <a name="operator-eq-eq"></a>operator== ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
 </h3>
 
 <p> 
@@ -2359,17 +2359,7 @@ Note that a null string is not equal to a not-null empty string.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) == 0.
 <p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
 
-<h3 class=fn>bool <a name="operator-eq-eq-2"></a>operator== ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
-</h3>
-
-<p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
-<p> 
-<p> Returns TRUE if <em>s1</em> is equal to <em>s2</em>; otherwise returns FALSE.
-Note that a null string is not equal to a not-null empty string.
-<p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) == 0.
-<p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
-
-<h3 class=fn>bool <a name="operator-eq-eq-3"></a>operator== ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+<h3 class=fn>bool <a name="operator-eq-eq-2"></a>operator== ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -2379,7 +2369,17 @@ Note that a null string is not equal to a not-null empty string.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) == 0.
 <p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
 
-<h3 class=fn>bool <a name="operator-gt"></a>operator&gt; ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
+<h3 class=fn>bool <a name="operator-eq-eq-3"></a>operator== ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+</h3>
+
+<p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
+<p> 
+<p> Returns TRUE if <em>s1</em> is equal to <em>s2</em>; otherwise returns FALSE.
+Note that a null string is not equal to a not-null empty string.
+<p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) == 0.
+<p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
+
+<h3 class=fn>bool <a name="operator-gt"></a>operator&gt; ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
 </h3>
 
 <p> 
@@ -2388,7 +2388,7 @@ returns FALSE.
 The comparison is case sensitive.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) &gt; 0.
 
-<h3 class=fn>bool <a name="operator-gt-2"></a>operator&gt; ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+<h3 class=fn>bool <a name="operator-gt-2"></a>operator&gt; ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -2398,7 +2398,7 @@ returns FALSE.
 The comparison is case sensitive.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) &gt; 0.
 
-<h3 class=fn>bool <a name="operator-gt-eq"></a>operator&gt;= ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
+<h3 class=fn>bool <a name="operator-gt-eq"></a>operator&gt;= ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s1, const&nbsp;char&nbsp;*&nbsp;s2 )
 </h3>
 
 <p> 
@@ -2409,7 +2409,7 @@ Note that a null string is not equal to a not-null empty string.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) &gt;= 0.
 <p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
 
-<h3 class=fn>bool <a name="operator-gt-eq-2"></a>operator&gt;= ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
+<h3 class=fn>bool <a name="operator-gt-eq-2"></a>operator&gt;= ( const&nbsp;char&nbsp;*&nbsp;s1, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s2 )
 </h3>
 
 <p> This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -2421,7 +2421,7 @@ Note that a null string is not equal to a not-null empty string.
 <p> Equivalent to <a href="#compare">compare</a>(<em>s1</em>, <em>s2</em>) &gt;= 0.
 <p> <p>See also <a href="#isNull">isNull</a>() and <a href="#isEmpty">isEmpty</a>().
 
-<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-gt-gt"></a>operator&gt;&gt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, <a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;str )
+<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-gt-gt"></a>operator&gt;&gt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, <a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;str )
 </h3>
 
 <p> Reads a string from the stream <em>s</em> into string <em>str</em>.

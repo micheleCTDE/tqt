@@ -42,8 +42,8 @@
 #define TQSQLRECORD_H
 
 #ifndef QT_H
-#include "ntqstring.h"
-#include "ntqstringlist.h"
+#include "tqstring.h"
+#include "tqstringlist.h"
 #include "ntqvariant.h"
 #include "tqsqlfield.h"
 #endif // QT_H

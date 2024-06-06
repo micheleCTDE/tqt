@@ -60,12 +60,12 @@ class CustomEdit : public <a href="ntqlineedit.html">TQLineEdit</a>
     TQ_PROPERTY( TQString upperLine READ upperLine WRITE setUpperLine )
     public:
         CustomEdit( <a href="tqwidget.html">TQWidget</a> *parent=0, const char *name=0 );
-        <a href="ntqstring.html">TQString</a> upperLine() const;
-        void setUpperLine( const <a href="ntqstring.html">TQString</a> &amp;line );
+        <a href="tqstring.html">TQString</a> upperLine() const;
+        void setUpperLine( const <a href="tqstring.html">TQString</a> &amp;line );
     public slots:
-        void changed( const <a href="ntqstring.html">TQString</a> &amp;line );
+        void changed( const <a href="tqstring.html">TQString</a> &amp;line );
     private:
-        <a href="ntqstring.html">TQString</a> upperLineText;
+        <a href="tqstring.html">TQString</a> upperLineText;
 };
 
 

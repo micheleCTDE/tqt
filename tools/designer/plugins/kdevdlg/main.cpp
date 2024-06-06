@@ -35,7 +35,7 @@
 #include <filterinterface.h>
 
 #include <ntqapplication.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqdir.h>
 
 #include "kdevdlg2ui.h"

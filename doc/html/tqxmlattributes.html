@@ -85,7 +85,7 @@ value. The attribute's name is available from <a href="#localName">localName</a>
 
 <p> Destroys the attributes object.
 
-<h3 class=fn>void <a name="append"></a>TQXmlAttributes::append ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;uri, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;localPart, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;value )
+<h3 class=fn>void <a name="append"></a>TQXmlAttributes::append ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;uri, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;localPart, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;value )
 </h3>
 Appends a new attribute entry to the list of attributes. The
 qualified name of the attribute is <em>qName</em>, the namespace URI is
@@ -104,13 +104,13 @@ Clears the list of attributes.
 <p> Returns the number of attributes in the list. This function is
 equivalent to <a href="#length">length</a>().
 
-<h3 class=fn>int <a name="index"></a>TQXmlAttributes::index ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName ) const
+<h3 class=fn>int <a name="index"></a>TQXmlAttributes::index ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName ) const
 </h3>
 Looks up the index of an attribute by the qualified name <em>qName</em>.
 <p> Returns the index of the attribute or -1 if it wasn't found.
 <p> See also the <a href="xml.html#sax2Namespaces">namespace description</a>.
 
-<h3 class=fn>int <a name="index-2"></a>TQXmlAttributes::index ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;uri, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;localPart ) const
+<h3 class=fn>int <a name="index-2"></a>TQXmlAttributes::index ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;uri, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;localPart ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Looks up the index of an attribute by a namespace name.
@@ -126,32 +126,32 @@ Returns the number of attributes in the list.
 <p> <p>See also <a href="#count">count</a>().
 
 <p>Example: <a href="tagreader-with-features-example.html#x1967">xml/tagreader-with-features/structureparser.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="localName"></a>TQXmlAttributes::localName ( int&nbsp;index ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="localName"></a>TQXmlAttributes::localName ( int&nbsp;index ) const
 </h3>
 Looks up an attribute's local name for the attribute at position
 <em>index</em>. If no namespace processing is done, the local name is
-<a href="ntqstring.html#TQString-null">TQString::null</a>.
+<a href="tqstring.html#TQString-null">TQString::null</a>.
 <p> See also the <a href="xml.html#sax2Namespaces">namespace description</a>.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="qName"></a>TQXmlAttributes::qName ( int&nbsp;index ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="qName"></a>TQXmlAttributes::qName ( int&nbsp;index ) const
 </h3>
 Looks up an attribute's XML 1.0 qualified name for the attribute
 at position <em>index</em>.
 <p> See also the <a href="xml.html#sax2Namespaces">namespace description</a>.
 
 <p>Example: <a href="ntqlistview.html#x2106">xml/tagreader-with-features/structureparser.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="type"></a>TQXmlAttributes::type ( int&nbsp;index ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="type"></a>TQXmlAttributes::type ( int&nbsp;index ) const
 </h3>
 Looks up an attribute's type for the attribute at position <em>index</em>.
 <p> Currently only "CDATA" is returned.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="type-2"></a>TQXmlAttributes::type ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="type-2"></a>TQXmlAttributes::type ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Looks up an attribute's type for the qualified name <em>qName</em>.
 <p> Currently only "CDATA" is returned.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="type-3"></a>TQXmlAttributes::type ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;uri, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;localName ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="type-3"></a>TQXmlAttributes::type ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;uri, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;localName ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Looks up an attribute's type by namespace name.
@@ -160,25 +160,25 @@ local name. If the name has no namespace URI, use an empty string
 for <em>uri</em>.
 <p> Currently only "CDATA" is returned.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="uri"></a>TQXmlAttributes::uri ( int&nbsp;index ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="uri"></a>TQXmlAttributes::uri ( int&nbsp;index ) const
 </h3>
 Looks up an attribute's namespace URI for the attribute at
 position <em>index</em>. If no namespace processing is done or if the
-attribute has no namespace, the namespace URI is <a href="ntqstring.html#TQString-null">TQString::null</a>.
+attribute has no namespace, the namespace URI is <a href="tqstring.html#TQString-null">TQString::null</a>.
 <p> See also the <a href="xml.html#sax2Namespaces">namespace description</a>.
 
 <p>Example: <a href="ntqlistview.html#x2107">xml/tagreader-with-features/structureparser.cpp</a>.
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="value"></a>TQXmlAttributes::value ( int&nbsp;index ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="value"></a>TQXmlAttributes::value ( int&nbsp;index ) const
 </h3>
 Looks up an attribute's value for the attribute at position <em>index</em>.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="value-2"></a>TQXmlAttributes::value ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="value-2"></a>TQXmlAttributes::value ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;qName ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Looks up an attribute's value for the qualified name <em>qName</em>.
 <p> See also the <a href="xml.html#sax2Namespaces">namespace description</a>.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="value-3"></a>TQXmlAttributes::value ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;uri, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;localName ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="value-3"></a>TQXmlAttributes::value ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;uri, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;localName ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Looks up an attribute's value by namespace name.

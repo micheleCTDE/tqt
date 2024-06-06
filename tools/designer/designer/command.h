@@ -37,7 +37,7 @@
 #include "metadatabase.h"
 #include "layout.h"
 
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqrect.h>
 #include <tqvaluelist.h>
 #include <ntqvariant.h>

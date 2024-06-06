@@ -67,7 +67,7 @@
 #include "ntqbitmap.h"
 #include "ntqpixmapcache.h"
 #include "tqptrdict.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqcleanuphandler.h"
 #include "private/qrichtext_p.h"
 #include "ntqstyle.h"

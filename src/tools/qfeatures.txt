@@ -74,7 +74,7 @@ SeeAlso: ???
 Feature: STRINGLIST
 Section: Data structures
 Requires:
-Name: QStringList
+Name: TQStringList
 SeeAlso: ???
 
 Feature: REGEXP

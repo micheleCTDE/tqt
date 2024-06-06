@@ -60,7 +60,7 @@
 #include "ntqwhatsthis.h"
 #include "ntqbitmap.h"
 #include "ntqdockarea.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqstyle.h"
 #ifdef TQ_WS_MACX
 #  include "qt_mac.h"

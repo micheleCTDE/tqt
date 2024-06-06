@@ -35,8 +35,8 @@
 #include <ntqpixmap.h>
 #include <qplatformdefs.h>
 #include <tqptrlist.h>
-#include <ntqstring.h>
-#include <ntqstringlist.h>
+#include <tqstring.h>
+#include <tqstringlist.h>
 #include <ntqstyle.h>
 #include <ntqtimer.h>
 #include <tqwidget.h>

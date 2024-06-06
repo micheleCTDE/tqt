@@ -138,26 +138,26 @@ the STL-like functions if preferred.
 <p> Example:
 <a name="tqmap-eg"></a>
 <pre>
-    #include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
+    #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
     #include &lt;<a href="tqmap-h.html">tqmap.h</a>&gt;
-    #include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
+    #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
 
     class Employee
     {
     public:
         Employee(): sn(0) {}
-        Employee( const <a href="ntqstring.html">TQString</a>&amp; forename, const <a href="ntqstring.html">TQString</a>&amp; surname, int salary )
+        Employee( const <a href="tqstring.html">TQString</a>&amp; forename, const <a href="tqstring.html">TQString</a>&amp; surname, int salary )
             : fn(forename), sn(surname), sal(salary)
         { }
 
-        <a href="ntqstring.html">TQString</a> forename() const { return fn; }
-        <a href="ntqstring.html">TQString</a> surname() const { return sn; }
+        <a href="tqstring.html">TQString</a> forename() const { return fn; }
+        <a href="tqstring.html">TQString</a> surname() const { return sn; }
         int salary() const { return sal; }
         void setSalary( int salary ) { sal = salary; }
 
     private:
-        <a href="ntqstring.html">TQString</a> fn;
-        <a href="ntqstring.html">TQString</a> sn;
+        <a href="tqstring.html">TQString</a> fn;
+        <a href="tqstring.html">TQString</a> sn;
         int sal;
     };
 

@@ -598,7 +598,7 @@ public:
     ~TQNullResult() {}
 protected:
     <a href="ntqvariant.html">TQVariant</a>    data( int ) { return TQVariant(); }
-    bool        reset ( const <a href="ntqstring.html">TQString</a>&amp; ) { return FALSE; }
+    bool        reset ( const <a href="tqstring.html">TQString</a>&amp; ) { return FALSE; }
     bool        fetch( int ) { return FALSE; }
     bool        fetchFirst() { return FALSE; }
     bool        fetchLast() { return FALSE; }
@@ -614,10 +614,10 @@ public:
     TQNullDriver(): <a href="tqsqldriver.html">TQSqlDriver</a>() {}
     ~TQNullDriver() {}
     bool    hasFeature( DriverFeature ) const { return FALSE; }
-    bool    open( const <a href="ntqstring.html">TQString</a>&amp;,
-                  const <a href="ntqstring.html">TQString</a>&amp;,
-                  const <a href="ntqstring.html">TQString</a>&amp;,
-                  const <a href="ntqstring.html">TQString</a>&amp;,
+    bool    open( const <a href="tqstring.html">TQString</a>&amp;,
+                  const <a href="tqstring.html">TQString</a>&amp;,
+                  const <a href="tqstring.html">TQString</a>&amp;,
+                  const <a href="tqstring.html">TQString</a>&amp;,
                   int ) { return FALSE; }
     void    close() {}
     <a href="tqsqlquery.html">TQSqlQuery</a> createQuery() const { return TQSqlQuery( new TQNullResult( this ) ); }

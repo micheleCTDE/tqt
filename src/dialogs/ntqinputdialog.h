@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqdialog.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqlineedit.h"
 #endif // QT_H
 

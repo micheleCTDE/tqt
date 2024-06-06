@@ -43,8 +43,8 @@
 
 #ifndef QT_H
 #include "ntqpaintdevice.h"
-#include "ntqstring.h"
-#include "ntqstringlist.h"
+#include "tqstring.h"
+#include "tqstringlist.h"
 #endif // QT_H
 
 #ifndef TQT_NO_PRINTER

@@ -48,7 +48,7 @@ class TQPopupMenu;
 
 #ifndef QT_H
 #include "ntqframe.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #endif // QT_H
 
 #ifndef TQT_NO_LINEEDIT

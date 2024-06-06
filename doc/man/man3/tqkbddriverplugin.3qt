@@ -20,7 +20,7 @@ QKbdDriverPlugin \- Abstract base for Qt/Embedded keyboard driver plugins
 .BI "\fB~QKbdDriverPlugin\fR ()"
 .br
 .ti -1c
-.BI "virtual QStringList \fBkeys\fR () const = 0"
+.BI "virtual TQStringList \fBkeys\fR () const = 0"
 .br
 .ti -1c
 .BI "virtual QWSKeyboardHandler * \fBcreate\fR ( const TQString & driver, const TQString & device ) = 0"
@@ -47,7 +47,7 @@ You never have to call this explicitly. TQt destroys a plugin automatically when
 Creates a driver matching the type specified by \fIdriver\fR and \fIdevice\fR.
 .PP
 See also keys().
-.SH "QStringList QKbdDriverPlugin::keys () const\fC [pure virtual]\fR"
+.SH "TQStringList QKbdDriverPlugin::keys () const\fC [pure virtual]\fR"
 Returns the list of keyboard drivers this plugin supports.
 .PP
 See also create().

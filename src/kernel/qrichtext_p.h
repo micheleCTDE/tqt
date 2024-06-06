@@ -54,13 +54,13 @@
 //
 
 #ifndef QT_H
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "tqptrlist.h"
 #include "ntqrect.h"
 #include "ntqfontmetrics.h"
 #include "ntqintdict.h"
 #include "tqmap.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqfont.h"
 #include "ntqcolor.h"
 #include "ntqsize.h"

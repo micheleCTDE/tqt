@@ -34,7 +34,7 @@
 #include "uic.h"
 #include <ntqfile.h>
 #include <tqimage.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqdatetime.h>
 #include <ntqfileinfo.h>
 #include <stdio.h>

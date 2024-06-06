@@ -34,8 +34,8 @@
 #ifndef COMPLETION_H
 #define COMPLETION_H
 
-#include <ntqstring.h>
-#include <ntqstringlist.h>
+#include <tqstring.h>
+#include <tqstringlist.h>
 #include <tqobject.h>
 #include <tqmap.h>
 

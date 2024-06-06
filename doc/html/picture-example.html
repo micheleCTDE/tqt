@@ -97,7 +97,7 @@ protected:
     void        keyPressEvent( <a href="qkeyevent.html">TQKeyEvent</a> * );
 private:
     <a href="ntqpicture.html">TQPicture</a>   *pict;
-    <a href="ntqstring.html">TQString</a>     name;
+    <a href="tqstring.html">TQString</a>     name;
 };
 
 <a name="f207"></a>PictureDisplay::PictureDisplay( const char *fileName )
@@ -107,7 +107,7 @@ private:
 <a name="x122"></a>    if ( !pict-&gt;<a href="ntqpicture.html#load">load</a>(fileName) ) {              // cannot load picture
         delete pict;
         pict = 0;
-        name.<a href="ntqstring.html#sprintf">sprintf</a>( "Not able to load picture: %s", fileName );
+        name.<a href="tqstring.html#sprintf">sprintf</a>( "Not able to load picture: %s", fileName );
     }
 }
 

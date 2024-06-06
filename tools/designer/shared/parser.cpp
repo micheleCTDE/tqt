@@ -33,7 +33,7 @@
 
 #include "parser.h"
 #include <tqobject.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 
 class NormalizeObject : public TQObject
 {

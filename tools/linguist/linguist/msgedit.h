@@ -40,8 +40,8 @@
 #include <metatranslator.h>
 
 #include <ntqsplitter.h>
-#include <ntqstring.h>
-#include <ntqstringlist.h>
+#include <tqstring.h>
+#include <tqstringlist.h>
 #include <tqvaluelist.h>
 #include <ntqscrollview.h>
 #include <ntqpixmap.h>

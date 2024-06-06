@@ -50,7 +50,7 @@
 // TQString is thread unsafe in many other areas; perhaps this option is not even useful?
 // #define MAKE_QSTRING_THREAD_SAFE 1
 
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqregexp.h"
 #include "ntqdatastream.h"
 #ifndef TQT_NO_TEXTCODEC
@@ -168,7 +168,7 @@ static char qToLower(char c)
 }
 
 /*!
-    \class TQCharRef ntqstring.h
+    \class TQCharRef tqstring.h
     \reentrant
     \brief The TQCharRef class is a helper class for TQString.
 
@@ -187,7 +187,7 @@ static char qToLower(char c)
 */
 
 /*!
-    \class TQChar ntqstring.h
+    \class TQChar tqstring.h
     \reentrant
     \brief The TQChar class provides a lightweight Unicode character.
 
@@ -1176,7 +1176,7 @@ void TQString::compose()
 
 // These macros are used for efficient allocation of TQChar strings.
 // IMPORTANT! If you change these, make sure you also change the
-// "delete unicode" statement in ~TQStringData() in ntqstring.h correspondingly!
+// "delete unicode" statement in ~TQStringData() in tqstring.h correspondingly!
 
 #define QT_ALLOC_QCHAR_VEC( N ) (TQChar*) new char[ sizeof(TQChar)*( N ) ]
 #define QT_DELETE_QCHAR_VEC( P ) delete[] ((char*)( P ))
@@ -1331,7 +1331,7 @@ char* TQString::unicodeToLatin1(const TQChar *uc, uint l, bool unpaged)
  *****************************************************************************/
 
 /*!
-    \class TQString ntqstring.h
+    \class TQString tqstring.h
     \reentrant
 
     \brief The TQString class provides an abstraction of Unicode text
@@ -7242,7 +7242,7 @@ TQDataStream &operator>>( TQDataStream &s, TQString &str )
  *****************************************************************************/
 
 /*!
-  \class TQConstString ntqstring.h
+  \class TQConstString tqstring.h
   \reentrant
   \ingroup text
   \brief The TQConstString class provides string objects using constant Unicode data.

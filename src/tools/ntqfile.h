@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqiodevice.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include <stdio.h>
 #endif // QT_H
 

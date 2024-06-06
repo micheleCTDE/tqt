@@ -42,7 +42,7 @@
 #define TQSTYLESHEET_H
 
 #ifndef QT_H
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "tqvaluelist.h"
 #include "tqptrvector.h"
 #include "ntqdict.h"

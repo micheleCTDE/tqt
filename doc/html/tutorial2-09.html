@@ -219,8 +219,8 @@ choice of font. If they chose a font we call our setFont() slot which
 will present a textual description of the font in the font label.
 <p> <pre>    void OptionsForm::<a href="tqwidget.html#setFont">setFont</a>( <a href="ntqfont.html">TQFont</a> font )
     {
-    <a name="x2635"></a>    <a href="ntqstring.html">TQString</a> label = font.<a href="ntqfont.html#family">family</a>() + " " +
-    <a name="x2637"></a>                    TQString::<a href="ntqstring.html#number">number</a>( font.<a href="ntqfont.html#pointSize">pointSize</a>() ) + "pt";
+    <a name="x2635"></a>    <a href="tqstring.html">TQString</a> label = font.<a href="ntqfont.html#family">family</a>() + " " +
+    <a name="x2637"></a>                    TQString::<a href="tqstring.html#number">number</a>( font.<a href="ntqfont.html#pointSize">pointSize</a>() ) + "pt";
     <a name="x2634"></a>    if ( font.<a href="ntqfont.html#bold">bold</a>() )
             label += " Bold";
     <a name="x2636"></a>    if ( font.<a href="ntqfont.html#italic">italic</a>() )

@@ -36,8 +36,8 @@
 
 #include <ntqfeatures.h>
 
-#include <ntqstring.h>
-#include <ntqstringlist.h>
+#include <tqstring.h>
+#include <tqstringlist.h>
 #include <tqptrlist.h>
 #include <tqmap.h>
 #include <private/qpluginmanager_p.h>

@@ -38,7 +38,7 @@
 #endif
 #include <ntqapplication.h>
 #include <ntqfile.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqdatetime.h>
 #include <ntqsettings.h>
 #define NO_STATIC_COLORS

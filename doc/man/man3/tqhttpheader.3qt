@@ -40,7 +40,7 @@ Inherited by QHttpResponseHeader and QHttpRequestHeader.
 .BI "void \fBremoveValue\fR ( const TQString & key )"
 .br
 .ti -1c
-.BI "QStringList \fBkeys\fR () const"
+.BI "TQStringList \fBkeys\fR () const"
 .br
 .ti -1c
 .BI "bool \fBhasKey\fR ( const TQString & key ) const"
@@ -139,7 +139,7 @@ See also value(), setValue(), and keys().
 Returns TRUE if the HTTP header is valid; otherwise returns FALSE.
 .PP
 A QHttpHeader is invalid if it was created by parsing a malformed string.
-.SH "QStringList QHttpHeader::keys () const"
+.SH "TQStringList QHttpHeader::keys () const"
 Returns a list of the keys in the HTTP header.
 .PP
 See also hasKey().

@@ -60,14 +60,14 @@ and <a href="qaxbindable.html#propertyChanged">TQAxBindable::propertyChanged</a>
             edit = new <a href="ntqlineedit.html">TQLineEdit</a>( this );
 
     <a name="x2528"></a>        connect( slider, TQ_SIGNAL( <a href="ntqslider.html#valueChanged">valueChanged</a>( int ) ), this, TQ_SLOT( setValue(int) ) );
-    <a name="x2523"></a>        connect( edit, TQ_SIGNAL(<a href="ntqlineedit.html#textChanged">textChanged</a>(const <a href="ntqstring.html">TQString</a>&amp;)), this, TQ_SLOT(setText(const <a href="ntqstring.html">TQString</a>&amp;)) );
+    <a name="x2523"></a>        connect( edit, TQ_SIGNAL(<a href="ntqlineedit.html#textChanged">textChanged</a>(const <a href="tqstring.html">TQString</a>&amp;)), this, TQ_SLOT(setText(const <a href="tqstring.html">TQString</a>&amp;)) );
 
             vbox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( slider );
             vbox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( LCD );
             vbox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( edit );
         }
 
-        <a href="ntqstring.html">TQString</a> text() const
+        <a href="tqstring.html">TQString</a> text() const
         {
     <a name="x2522"></a>        return edit-&gt;<a href="ntqlineedit.html#text">text</a>();
         }
@@ -79,10 +79,10 @@ and <a href="qaxbindable.html#propertyChanged">TQAxBindable::propertyChanged</a>
     signals:
         void someSignal();
         void valueChanged(int);
-        void textChanged(const <a href="ntqstring.html">TQString</a>&amp;);
+        void textChanged(const <a href="tqstring.html">TQString</a>&amp;);
 
     public slots:
-        void setText( const <a href="ntqstring.html">TQString</a> &amp;string )
+        void setText( const <a href="tqstring.html">TQString</a> &amp;string )
         {
             if ( !requestPropertyChange( "text" ) )
                 return;

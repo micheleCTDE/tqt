@@ -188,16 +188,16 @@ QFont \- Font used for drawing text
 .BI "TQString \fBsubstitute\fR ( const TQString & familyName )"
 .br
 .ti -1c
-.BI "QStringList \fBsubstitutes\fR ( const TQString & familyName )"
+.BI "TQStringList \fBsubstitutes\fR ( const TQString & familyName )"
 .br
 .ti -1c
-.BI "QStringList \fBsubstitutions\fR ()"
+.BI "TQStringList \fBsubstitutions\fR ()"
 .br
 .ti -1c
 .BI "void \fBinsertSubstitution\fR ( const TQString & familyName, const TQString & substituteName )"
 .br
 .ti -1c
-.BI "void \fBinsertSubstitutions\fR ( const TQString & familyName, const QStringList & substituteNames )"
+.BI "void \fBinsertSubstitutions\fR ( const TQString & familyName, const TQStringList & substituteNames )"
 .br
 .ti -1c
 .BI "void \fBremoveSubstitution\fR ( const TQString & familyName )"
@@ -609,7 +609,7 @@ Inserts the family name \fIsubstituteName\fR into the substitution table for \fI
 See also insertSubstitutions(), removeSubstitution(), substitutions(), substitute(), and substitutes().
 .PP
 Example: fonts/simple-qfont-demo/viewer.cpp.
-.SH "void QFont::insertSubstitutions ( const TQString & familyName, const QStringList & substituteNames )\fC [static]\fR"
+.SH "void QFont::insertSubstitutions ( const TQString & familyName, const TQStringList & substituteNames )\fC [static]\fR"
 Inserts the list of families \fIsubstituteNames\fR into the substitution list for \fIfamilyName\fR.
 .PP
 See also insertSubstitution(), removeSubstitution(), substitutions(), and substitute().
@@ -846,7 +846,7 @@ If there is no substitution for \fIfamilyName\fR, \fIfamilyName\fR is returned.
 To obtain a list of substitutions use substitutes().
 .PP
 See also setFamily(), insertSubstitutions(), insertSubstitution(), and removeSubstitution().
-.SH "QStringList QFont::substitutes ( const TQString & familyName )\fC [static]\fR"
+.SH "TQStringList QFont::substitutes ( const TQString & familyName )\fC [static]\fR"
 Returns a list of family names to be used whenever \fIfamilyName\fR is specified. The lookup is case insensitive.
 .PP
 If there is no substitution for \fIfamilyName\fR, an empty list is returned.
@@ -854,7 +854,7 @@ If there is no substitution for \fIfamilyName\fR, an empty list is returned.
 See also substitute(), insertSubstitutions(), insertSubstitution(), and removeSubstitution().
 .PP
 Example: fonts/simple-qfont-demo/viewer.cpp.
-.SH "QStringList QFont::substitutions ()\fC [static]\fR"
+.SH "TQStringList QFont::substitutions ()\fC [static]\fR"
 Returns a sorted list of substituted family names.
 .PP
 See also insertSubstitution(), removeSubstitution(), and substitute().

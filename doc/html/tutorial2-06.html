@@ -151,8 +151,8 @@ be drawn on. We then set the bar's brush to the color and pattern that
 the user has specified for the element, set the pen to the pen we
 created earlier (i.e. to <tt>NoPen</tt>) and we place the bar at position 0
 in the Z-order. Finally we call show() to draw the bar on the canvas.
-<p> <pre>                <a href="ntqstring.html">TQString</a> label = m_elements[i].label();
-    <a name="x2576"></a>            if ( !label.<a href="ntqstring.html#isEmpty">isEmpty</a>() || m_addValues != NO ) {
+<p> <pre>                <a href="tqstring.html">TQString</a> label = m_elements[i].label();
+    <a name="x2576"></a>            if ( !label.<a href="tqstring.html#isEmpty">isEmpty</a>() || m_addValues != NO ) {
                     double proX = m_elements[i].proX( HORIZONTAL_BAR );
                     double proY = m_elements[i].proY( HORIZONTAL_BAR );
                     if ( proX &lt; 0 || proY &lt; 0 ) {
@@ -213,9 +213,9 @@ proportional height ready to draw the next element.
 
         CanvasText( int index, TQCanvas *canvas )
             : <a href="tqcanvastext.html">TQCanvasText</a>( canvas ), m_index( index ) {}
-        CanvasText( int index, const <a href="ntqstring.html">TQString</a>&amp; text, TQCanvas *canvas )
+        CanvasText( int index, const <a href="tqstring.html">TQString</a>&amp; text, TQCanvas *canvas )
             : <a href="tqcanvastext.html">TQCanvasText</a>( text, canvas ), m_index( index ) {}
-        CanvasText( int index, const <a href="ntqstring.html">TQString</a>&amp; text, TQFont font, TQCanvas *canvas )
+        CanvasText( int index, const <a href="tqstring.html">TQString</a>&amp; text, TQFont font, TQCanvas *canvas )
             : <a href="tqcanvastext.html">TQCanvasText</a>( text, font, canvas ), m_index( index ) {}
 
         int index() const { return m_index; }

@@ -3,7 +3,7 @@
 
 #include "structureparser.h"
 
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqlistview.h>
 
 StructureParser::StructureParser( TQListView * t )

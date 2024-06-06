@@ -40,7 +40,7 @@ Inherits TQObject.
 .BI "virtual bool \fBrollbackTransaction\fR ()"
 .br
 .ti -1c
-.BI "virtual QStringList \fBtables\fR ( const TQString & tableType ) const"
+.BI "virtual TQStringList \fBtables\fR ( const TQString & tableType ) const"
 .br
 .ti -1c
 .BI "virtual TQSqlIndex \fBprimaryIndex\fR ( const TQString & tableName ) const"
@@ -220,7 +220,7 @@ See also open() and setOpenError().
 Protected function which sets the open error state of the database to \fIe\fR. Derived classes can use this function to report the status of open(). Note that if \fIe\fR is TRUE the open state of the database is set to closed (i.e. isOpen() returns FALSE).
 .PP
 See also open().
-.SH "QStringList TQSqlDriver::tables ( const TQString & tableType ) const\fC [virtual]\fR"
+.SH "TQStringList TQSqlDriver::tables ( const TQString & tableType ) const\fC [virtual]\fR"
 Returns a list of tables in the database. The default implementation returns an empty list.
 .PP
 The \fItableType\fR argument describes what types of tables should be returned. Due to binary compatibility, the string contains the value of the enum TQSql::TableTypes as text. An empty string should be treated as TQSql::Tables for downward compatibility.

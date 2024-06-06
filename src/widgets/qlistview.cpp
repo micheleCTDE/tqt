@@ -46,7 +46,7 @@
 #include "ntqcursor.h"
 #include "tqptrstack.h"
 #include "tqptrlist.h"
-#include "ntqstrlist.h"
+#include "tqstrlist.h"
 #include "ntqapplication.h"
 #include "ntqbitmap.h"
 #include "ntqdatetime.h"

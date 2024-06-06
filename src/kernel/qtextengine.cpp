@@ -42,7 +42,7 @@
 #include <ntqfont.h>
 #include "qfontdata_p.h"
 #include "qfontengine_p.h"
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <private/qunicodetables_p.h>
 #include <stdlib.h>
 

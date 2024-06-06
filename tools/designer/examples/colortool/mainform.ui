@@ -522,7 +522,7 @@
     <include location="local" impldecl="in implementation">ntqfiledialog.h</include>
     <include location="local" impldecl="in implementation">ntqapplication.h</include>
     <include location="local" impldecl="in implementation">ntqcolor.h</include>
-    <include location="local" impldecl="in implementation">ntqstring.h</include>
+    <include location="local" impldecl="in implementation">tqstring.h</include>
     <include location="local" impldecl="in implementation">ntqpainter.h</include>
     <include location="local" impldecl="in implementation">ntqstatusbar.h</include>
     <include location="local" impldecl="in implementation">ntqmessagebox.h</include>

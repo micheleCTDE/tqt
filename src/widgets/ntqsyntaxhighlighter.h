@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "ntqfont.h"
 #include "ntqcolor.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #endif // QT_H
 
 class TQTextEdit;

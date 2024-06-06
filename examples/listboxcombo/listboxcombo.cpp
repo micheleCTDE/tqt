@@ -13,7 +13,7 @@
 #include <ntqlistbox.h>
 #include <ntqhbox.h>
 #include <ntqpushbutton.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqpixmap.h>
 #include <ntqlabel.h>
 #include <tqimage.h>

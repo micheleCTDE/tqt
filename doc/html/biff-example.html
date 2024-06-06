@@ -70,7 +70,7 @@ private:
     <a href="ntqdatetime.html">TQDateTime</a>   lastModified;
     <a href="ntqpixmap.html">TQPixmap</a>     hasNewMail;
     <a href="ntqpixmap.html">TQPixmap</a>     noNewMail;
-    <a href="ntqstring.html">TQString</a>     mailbox;
+    <a href="tqstring.html">TQString</a>     mailbox;
     bool        gotMail;
 };
 
@@ -93,7 +93,7 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
 *****************************************************************************/
 
 #include "biff.h"
-#include &lt;<a href="qstring-h.html">ntqstring.h</a>&gt;
+#include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
 #include &lt;<a href="qfileinfo-h.html">ntqfileinfo.h</a>&gt;
 #include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
 
@@ -108,7 +108,7 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
 {
     <a href="ntqfileinfo.html">TQFileInfo</a> fi = TQString(getenv( "MAIL" ));
 <a name="x1955"></a>    if ( !fi.<a href="ntqfileinfo.html#exists">exists</a>() ) {
-        <a href="ntqstring.html">TQString</a> s( "/var/spool/mail/" );
+        <a href="tqstring.html">TQString</a> s( "/var/spool/mail/" );
         s += getlogin();
 <a name="x1958"></a>        fi.<a href="ntqfileinfo.html#setFile">setFile</a>( s );
     }

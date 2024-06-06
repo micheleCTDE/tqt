@@ -38,16 +38,16 @@
 **
 **********************************************************************/
 
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 
 #ifndef TQT_NO_STRINGLIST
 #include "ntqregexp.h"
-#include "ntqstrlist.h"
+#include "tqstrlist.h"
 #include "ntqdatastream.h"
 #include "ntqtl.h"
 
 /*!
-    \class TQStringList ntqstringlist.h
+    \class TQStringList tqstringlist.h
     \reentrant
     \brief The TQStringList class provides a list of strings.
 

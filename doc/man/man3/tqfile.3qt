@@ -135,7 +135,7 @@ Here is a code fragment that uses QTextStream to read a text file line by line. 
 .PP
 .nf
 .br
-    QStringList lines;
+    TQStringList lines;
 .br
     QFile file( "file.txt" );
 .br
@@ -173,7 +173,7 @@ Writing text is just as easy. The following example shows how to write the data 
 .br
         QTextStream stream( &file );
 .br
-        for ( QStringList::Iterator it = lines.begin(); it != lines.end(); ++it )
+        for ( TQStringList::Iterator it = lines.begin(); it != lines.end(); ++it )
 .br
             stream << *it << "\\n";
 .br

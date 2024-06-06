@@ -45,7 +45,7 @@
 #include <private/qdir_p.h>
 #include "ntqfileinfo.h"
 #include "ntqregexp.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqdeepcopy.h"
 #include <limits.h>
 

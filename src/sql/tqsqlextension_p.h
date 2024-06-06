@@ -56,7 +56,7 @@
 #ifndef QT_H
 #include "tqmap.h"
 #include "tqvaluevector.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqvariant.h"
 #include "tqsql.h"
 #endif // QT_H

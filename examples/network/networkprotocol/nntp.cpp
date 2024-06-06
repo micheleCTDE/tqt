@@ -11,7 +11,7 @@
 #include <ntqurlinfo.h>
 #include <stdlib.h>
 #include <ntqurloperator.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqregexp.h>
 
 Nntp::Nntp()

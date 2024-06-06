@@ -64,13 +64,13 @@ and unparsed entity declarations using <a href="#notationDecl">notationDecl</a>(
 <p> <p>See also <a href="tqxmldeclhandler.html">TQXmlDeclHandler</a>, <a href="tqxmlcontenthandler.html">TQXmlContentHandler</a>, <a href="tqxmlentityresolver.html">TQXmlEntityResolver</a>, <a href="tqxmlerrorhandler.html">TQXmlErrorHandler</a>, <a href="tqxmllexicalhandler.html">TQXmlLexicalHandler</a>, and <a href="xml-tools.html">XML</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="errorString"></a>TQXmlDTDHandler::errorString ()<tt> [pure virtual]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="errorString"></a>TQXmlDTDHandler::errorString ()<tt> [pure virtual]</tt>
 </h3>
 
 <p> The reader calls this function to get an error string if any of
 the handler functions returns FALSE.
 
-<h3 class=fn>bool <a name="notationDecl"></a>TQXmlDTDHandler::notationDecl ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;name, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;publicId, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;systemId )<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="notationDecl"></a>TQXmlDTDHandler::notationDecl ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;publicId, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;systemId )<tt> [pure virtual]</tt>
 </h3>
 
 <p> The reader calls this function when it has parsed a notation
@@ -82,7 +82,7 @@ system identifier.
 reports an error. The reader uses the function <a href="#errorString">errorString</a>() to
 get the error message.
 
-<h3 class=fn>bool <a name="unparsedEntityDecl"></a>TQXmlDTDHandler::unparsedEntityDecl ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;name, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;publicId, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;systemId, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;notationName )<tt> [pure virtual]</tt>
+<h3 class=fn>bool <a name="unparsedEntityDecl"></a>TQXmlDTDHandler::unparsedEntityDecl ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;publicId, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;systemId, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;notationName )<tt> [pure virtual]</tt>
 </h3>
 
 <p> The reader calls this function when it finds an unparsed entity

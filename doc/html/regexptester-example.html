@@ -172,9 +172,9 @@ private:
 
 void <a name="f557"></a>RegexpTester::execute()
 {
-<a name="x2478"></a>    <a href="ntqstring.html">TQString</a> regex = regexComboBox-&gt;<a href="ntqcombobox.html#currentText">currentText</a>();
-    <a href="ntqstring.html">TQString</a> text = textComboBox-&gt;<a href="ntqcombobox.html#currentText">currentText</a>();
-    if (!regex.<a href="ntqstring.html#isEmpty">isEmpty</a>() &amp;&amp; !text.<a href="ntqstring.html#isEmpty">isEmpty</a>()) {
+<a name="x2478"></a>    <a href="tqstring.html">TQString</a> regex = regexComboBox-&gt;<a href="ntqcombobox.html#currentText">currentText</a>();
+    <a href="tqstring.html">TQString</a> text = textComboBox-&gt;<a href="ntqcombobox.html#currentText">currentText</a>();
+    if (!regex.<a href="tqstring.html#isEmpty">isEmpty</a>() &amp;&amp; !text.<a href="tqstring.html#isEmpty">isEmpty</a>()) {
         <a href="ntqregexp.html">TQRegExp</a> re(regex);
 <a name="x2491"></a><a name="x2474"></a>        re.<a href="ntqregexp.html#setCaseSensitive">setCaseSensitive</a>(caseSensitiveCheckBox-&gt;<a href="ntqcheckbox.html#isChecked">isChecked</a>());
 <a name="x2492"></a>        re.<a href="ntqregexp.html#setMinimal">setMinimal</a>(minimalCheckBox-&gt;<a href="ntqcheckbox.html#isChecked">isChecked</a>());
@@ -192,8 +192,8 @@ void <a name="f557"></a>RegexpTester::execute()
 <a name="x2502"></a>        resultTable-&gt;<a href="ntqtable.html#setNumRows">setNumRows</a>(0);
         resultTable-&gt;<a href="ntqtable.html#setNumRows">setNumRows</a>(captures + OFFSET);
 <a name="x2504"></a>        resultTable-&gt;<a href="ntqtable.html#setText">setText</a>(row, 0, tr("Regex"));
-        <a href="ntqstring.html">TQString</a> escaped = regex;
-<a name="x2497"></a>        escaped = escaped.<a href="ntqstring.html#replace">replace</a>("\\", "\\\\");
+        <a href="tqstring.html">TQString</a> escaped = regex;
+<a name="x2497"></a>        escaped = escaped.<a href="tqstring.html#replace">replace</a>("\\", "\\\\");
         resultTable-&gt;<a href="ntqtable.html#setText">setText</a>(row, 1, escaped);
 <a name="x2500"></a>        resultTable-&gt;<a href="ntqtable.html#item">item</a>(row, 1)-&gt;setSpan(1, 2);
         if (offset != -1) {
@@ -219,7 +219,7 @@ void <a name="f557"></a>RegexpTester::execute()
                     resultTable-&gt;<a href="ntqtable.html#setText">setText</a>(row + i, 0, tr("Capture #%1").arg(i));
                     resultTable-&gt;<a href="ntqtable.html#setText">setText</a>(row + i, 1, re.<a href="ntqregexp.html#cap">cap</a>(i));
                     resultTable-&gt;<a href="ntqtable.html#setText">setText</a>(row + i, 2,
-<a name="x2496"></a>                                        TQString::<a href="ntqstring.html#number">number</a>(re.<a href="ntqregexp.html#cap">cap</a>(i).length()));
+<a name="x2496"></a>                                        TQString::<a href="tqstring.html#number">number</a>(re.<a href="ntqregexp.html#cap">cap</a>(i).length()));
                 }
             }
             else
@@ -243,9 +243,9 @@ void <a name="f557"></a>RegexpTester::execute()
 
 void <a name="f558"></a>RegexpTester::copy()
 {
-    <a href="ntqstring.html">TQString</a> escaped = regexComboBox-&gt;<a href="ntqcombobox.html#currentText">currentText</a>();
-    if (!escaped.<a href="ntqstring.html#isEmpty">isEmpty</a>()) {
-        escaped = escaped.<a href="ntqstring.html#replace">replace</a>("\\", "\\\\");
+    <a href="tqstring.html">TQString</a> escaped = regexComboBox-&gt;<a href="ntqcombobox.html#currentText">currentText</a>();
+    if (!escaped.<a href="tqstring.html#isEmpty">isEmpty</a>()) {
+        escaped = escaped.<a href="tqstring.html#replace">replace</a>("\\", "\\\\");
 <a name="x2468"></a>        <a href="ntqclipboard.html">TQClipboard</a> *cb = TQApplication::<a href="ntqapplication.html#clipboard">clipboard</a>();
 <a name="x2476"></a>        cb-&gt;<a href="ntqclipboard.html#setText">setText</a>(escaped, TQClipboard::Clipboard);
 <a name="x2477"></a>        if (cb-&gt;<a href="ntqclipboard.html#supportsSelection">supportsSelection</a>())

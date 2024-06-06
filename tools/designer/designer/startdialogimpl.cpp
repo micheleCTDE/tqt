@@ -1,5 +1,5 @@
-#include <ntqstring.h>
-#include <ntqstringlist.h>
+#include <tqstring.h>
+#include <tqstringlist.h>
 #include <tqptrlist.h>
 #include <ntqiconview.h>
 #include <ntqcombobox.h>

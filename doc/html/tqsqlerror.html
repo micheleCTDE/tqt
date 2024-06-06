@@ -76,7 +76,7 @@ can be obtained using this class.
 <li><tt>TQSqlError::Unknown</tt> - unknown error
 </ul>
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQSqlError"></a>TQSqlError::TQSqlError ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;driverText = TQString::null, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;databaseText = TQString::null, int&nbsp;type = TQSqlError::None, int&nbsp;number = -1 )
+<h3 class=fn><a name="TQSqlError"></a>TQSqlError::TQSqlError ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;driverText = TQString::null, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;databaseText = TQString::null, int&nbsp;type = TQSqlError::None, int&nbsp;number = -1 )
 </h3>
 Constructs an error containing the driver error text <em>driverText</em>, the database-specific error text <em>databaseText</em>, the
 type <em>type</em> and the optional error number <em>number</em>.
@@ -89,12 +89,12 @@ Creates a copy of <em>other</em>.
 </h3>
 Destroys the object and frees any allocated resources.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="databaseText"></a>TQSqlError::databaseText () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="databaseText"></a>TQSqlError::databaseText () const
 </h3>
 Returns the text of the error as reported by the database. This
 may contain database-specific descriptions.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="driverText"></a>TQSqlError::driverText () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="driverText"></a>TQSqlError::driverText () const
 </h3>
 Returns the text of the error as reported by the driver. This may
 contain database-specific descriptions.
@@ -108,11 +108,11 @@ determined.
 </h3>
 Sets the error equal to <em>other</em>.
 
-<h3 class=fn>void <a name="setDatabaseText"></a>TQSqlError::setDatabaseText ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;databaseText )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="setDatabaseText"></a>TQSqlError::setDatabaseText ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;databaseText )<tt> [virtual]</tt>
 </h3>
 Sets the database error text to the value of <em>databaseText</em>.
 
-<h3 class=fn>void <a name="setDriverText"></a>TQSqlError::setDriverText ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;driverText )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="setDriverText"></a>TQSqlError::setDriverText ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;driverText )<tt> [virtual]</tt>
 </h3>
 Sets the driver error text to the value of <em>driverText</em>.
 
@@ -124,7 +124,7 @@ Sets the database-specific error number to <em>number</em>.
 </h3>
 Sets the error type to the value of <em>type</em>.
 
-<h3 class=fn>void <a name="showMessage"></a>TQSqlError::showMessage ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;msg = TQString::null ) const
+<h3 class=fn>void <a name="showMessage"></a>TQSqlError::showMessage ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;msg = TQString::null ) const
 </h3>
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> This is a convenience function that pops up a <a href="ntqmessagebox.html">TQMessageBox</a>
@@ -133,7 +133,7 @@ can be passed in via the <em>msg</em> parameter, which will be
 concatenated with the text() message.
 <p> <p>See also <a href="#text">text</a>(), <a href="#driverText">driverText</a>(), and <a href="#databaseText">databaseText</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="text"></a>TQSqlError::text () const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="text"></a>TQSqlError::text () const
 </h3>
 This is a convenience function that returns <a href="#databaseText">databaseText</a>() and
 <a href="#driverText">driverText</a>() concatenated into a single string.

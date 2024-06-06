@@ -53,7 +53,7 @@ int main( int argc, char *argv[] )
 
     if ( createConnections() ) {
         <a href="tqsqlcursor.html">TQSqlCursor</a> cur( "staff" );
-        <a href="ntqstringlist.html">TQStringList</a> fields = TQStringList() &lt;&lt; "surname" &lt;&lt; "forename";
+        <a href="tqstringlist.html">TQStringList</a> fields = TQStringList() &lt;&lt; "surname" &lt;&lt; "forename";
         <a href="tqsqlindex.html">TQSqlIndex</a> order = cur.<a href="tqsqlcursor.html#index">index</a>( fields );
         cur.<a href="tqsqlcursor.html#select">select</a>( order );
         while ( cur.<a href="tqsqlquery.html#next">next</a>() ) {

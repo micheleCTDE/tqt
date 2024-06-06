@@ -100,7 +100,7 @@ private slots:
         // document back.
         <a href="ntqsocket.html">TQSocket</a>* socket = (TQSocket*)sender();
 <a name="x727"></a>        if ( socket-&gt;<a href="ntqsocket.html#canReadLine">canReadLine</a>() ) {
-<a name="x733"></a><a name="x730"></a>            <a href="ntqstringlist.html">TQStringList</a> tokens = TQStringList::<a href="ntqstringlist.html#split">split</a>( TQRegExp("[ \r\n][ \r\n]*"), socket-&gt;<a href="ntqsocket.html#readLine">readLine</a>() );
+<a name="x733"></a><a name="x730"></a>            <a href="tqstringlist.html">TQStringList</a> tokens = TQStringList::<a href="tqstringlist.html#split">split</a>( TQRegExp("[ \r\n][ \r\n]*"), socket-&gt;<a href="ntqsocket.html#readLine">readLine</a>() );
             if ( tokens[0] == "GET" ) {
                 <a href="ntqtextstream.html">TQTextStream</a> os( socket );
 <a name="x735"></a>                os.<a href="ntqtextstream.html#setEncoding">setEncoding</a>( TQTextStream::UnicodeUTF8 );
@@ -132,7 +132,7 @@ public:
     {
         HttpDaemon *httpd = new HttpDaemon( this );
 
-        <a href="ntqstring.html">TQString</a> itext = TQString(
+        <a href="tqstring.html">TQString</a> itext = TQString(
                 "This is a small httpd example.\n"
                 "You can connect with your\n"
                 "web browser to port %1"

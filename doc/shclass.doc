@@ -217,7 +217,7 @@ The TQt classes that are implicitly shared are:
 \i \l QRegion
 \i \l QRegExp
 \i \l TQString
-\i \l QStringList
+\i \l TQStringList
 \i \l TQValueList
 \i \l TQValueStack
 \endlist

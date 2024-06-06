@@ -79,11 +79,11 @@ to make available as a plugin. The required code is straightforward:
         MyStylePlugin() {}
         ~MyStylePlugin() {}
 
-        <a href="ntqstringlist.html">TQStringList</a> keys() const { 
+        <a href="tqstringlist.html">TQStringList</a> keys() const { 
             return TQStringList() &lt;&lt; "mystyle"; 
         }
 
-        <a href="ntqstyle.html">TQStyle</a>* create( const <a href="ntqstring.html">TQString</a>&amp; key ) { 
+        <a href="ntqstyle.html">TQStyle</a>* create( const <a href="tqstring.html">TQString</a>&amp; key ) { 
             if ( key == "mystyle" ) 
                 return new MyStyle;
             return 0;

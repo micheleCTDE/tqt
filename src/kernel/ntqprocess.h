@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqobject.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 #include "ntqdir.h"
 #endif // QT_H
 

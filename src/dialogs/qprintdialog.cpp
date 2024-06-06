@@ -59,7 +59,7 @@
 #include "ntqapplication.h"
 #include "ntqheader.h"
 #include "ntqstyle.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqregexp.h"
 #if !defined(TQT_NO_CUPS) || !defined(TQT_NO_NIS)
 #include "ntqlibrary.h"

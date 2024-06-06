@@ -27,10 +27,10 @@ SOURCES		= ../tools/qbuffer.cpp	    \
 		  ../tools/qgvector.cpp	    \
 		  ../tools/qiodevice.cpp    \
 		  ../tools/qregexp.cpp	    \
-		  ../tools/qstring.cpp	    \
+		  ../tools/tqstring.cpp	    \
 		  ../tools/qlocale.cpp	    \
                   ../tools/qunicodetables.cpp \
-		  ../tools/qstringlist.cpp  \
+		  ../tools/tqstringlist.cpp  \
 		  ../tools/qtextstream.cpp  \
 		  ../tools/qbitarray.cpp    \
 		  ../tools/tqmap.cpp         \

@@ -11,7 +11,7 @@
 #define MYWIDGET_H
 
 #include <ntqmainwindow.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 
 class MyWidget : public TQMainWindow
 {

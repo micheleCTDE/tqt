@@ -22,7 +22,7 @@ All the functions in this class are reentrant when TQt is built with thread supp
 .BI "\fB~QTextCodecPlugin\fR ()"
 .br
 .ti -1c
-.BI "virtual QStringList \fBnames\fR () const = 0"
+.BI "virtual TQStringList \fBnames\fR () const = 0"
 .br
 .ti -1c
 .BI "virtual QTextCodec * \fBcreateForName\fR ( const TQString & name ) = 0"
@@ -65,7 +65,7 @@ See also names().
 Returns the list of mib enums supported by this plugin.
 .PP
 See also createForMib().
-.SH "QStringList QTextCodecPlugin::names () const\fC [pure virtual]\fR"
+.SH "TQStringList QTextCodecPlugin::names () const\fC [pure virtual]\fR"
 Returns the list of mime names supported by this plugin.
 .PP
 See also createForName().

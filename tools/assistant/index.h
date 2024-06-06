@@ -34,7 +34,7 @@
 #ifndef INDEX_H
 #define INDEX_H
 
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #include <ntqdict.h>
 #include <ntqdatastream.h>
 #include <tqobject.h>

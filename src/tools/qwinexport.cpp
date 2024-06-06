@@ -24,7 +24,7 @@
 #include <ntqmemarray.h>
 #include <tqptrlist.h>
 #include <tqptrvector.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <tqvaluelist.h>
 #include <tqvaluevector.h>
 #include <ntqdockarea.h>

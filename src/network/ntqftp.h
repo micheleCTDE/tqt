@@ -42,7 +42,7 @@
 #define TQFTP_H
 
 #ifndef QT_H
-#include "ntqstring.h" // char*->TQString conversion
+#include "tqstring.h" // char*->TQString conversion
 #include "ntqurlinfo.h"
 #include "ntqnetworkprotocol.h"
 #endif // QT_H

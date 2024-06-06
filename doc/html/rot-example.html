@@ -64,7 +64,7 @@ class Rot13: public <a href="tqwidget.html">TQWidget</a> {
 public:
     Rot13();
 
-    <a href="ntqstring.html">TQString</a> rot13( const <a href="ntqstring.html">TQString</a> &amp; ) const;
+    <a href="tqstring.html">TQString</a> rot13( const <a href="tqstring.html">TQString</a> &amp; ) const;
 
 private slots:
     void changeLeft();
@@ -132,10 +132,10 @@ void <a name="f434"></a>Rot13::changeRight()
 }
 
 
-TQString <a name="f435"></a>Rot13::rot13( const <a href="ntqstring.html">TQString</a> &amp; input ) const
+TQString <a name="f435"></a>Rot13::rot13( const <a href="tqstring.html">TQString</a> &amp; input ) const
 {
-    <a href="ntqstring.html">TQString</a> r = input;
-<a name="x1372"></a>    int i = r.<a href="ntqstring.html#length">length</a>();
+    <a href="tqstring.html">TQString</a> r = input;
+<a name="x1372"></a>    int i = r.<a href="tqstring.html#length">length</a>();
     while( i-- ) {
         if ( r[i] &gt;= TQChar('A') &amp;&amp; r[i] &lt;= TQChar('M') ||
              r[i] &gt;= TQChar('a') &amp;&amp; r[i] &lt;= TQChar('m') )

@@ -125,8 +125,8 @@ private:
 
 <a name="x1620"></a>void FancyPopup::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * e){
     moves++;
-    <a href="ntqstring.html">TQString</a> s;
-<a name="x1611"></a>    s.<a href="ntqstring.html#sprintf">sprintf</a>("%d/%d", e-&gt;<a href="qmouseevent.html#pos">pos</a>().x(), e-&gt;<a href="qmouseevent.html#pos">pos</a>().y());
+    <a href="tqstring.html">TQString</a> s;
+<a name="x1611"></a>    s.<a href="tqstring.html#sprintf">sprintf</a>("%d/%d", e-&gt;<a href="qmouseevent.html#pos">pos</a>().x(), e-&gt;<a href="qmouseevent.html#pos">pos</a>().y());
 <a name="x1612"></a>    if (e-&gt;<a href="qmouseevent.html#state">state</a>() &amp; TQMouseEvent::LeftButton)
         s += " (down)";
     <a href="ntqlabel.html#setText">setText</a>(s);

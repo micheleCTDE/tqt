@@ -13,7 +13,7 @@ TQPtrList \- Template class that provides a list
 .PP
 Inherits TQPtrCollection.
 .PP
-Inherited by TQObjectList and QStrList.
+Inherited by TQObjectList and TQStrList.
 .PP
 .SS "Public Members"
 .in +1c
@@ -282,7 +282,7 @@ The virtual function compareItems() can be reimplemented to compare two list ite
 .PP
 List items are stored as \fCvoid*\fR in an internal QLNode, which also holds pointers to the next and previous list items. The functions currentNode(), removeNode(), and takeNode() operate directly on the QLNode, but they should be used with care. The data component of the node is available through QLNode::getData().
 .PP
-The QStrList class defined in ntqstrlist.h is a list of \fCchar*\fR. It reimplements newItem(), deleteItem() and compareItems(). (But see QStringList for a list of Unicode QStrings.)
+The TQStrList class defined in tqstrlist.h is a list of \fCchar*\fR. It reimplements newItem(), deleteItem() and compareItems(). (But see TQStringList for a list of Unicode TQStrings.)
 .PP
 See also TQPtrListIterator, Collection Classes, and Non-GUI Classes.
 .SH MEMBER FUNCTION DOCUMENTATION

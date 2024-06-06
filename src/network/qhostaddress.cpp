@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqhostaddress.h"
-#include "ntqstringlist.h"
+#include "tqstringlist.h"
 
 #ifndef TQT_NO_NETWORK
 class TQHostAddressPrivate

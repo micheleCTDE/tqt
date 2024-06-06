@@ -7,7 +7,7 @@
 *****************************************************************************/
 #include <ntqcolor.h>
 #include <tqmap.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 
 TQMap<TQString,TQColor> m_colors;
 

@@ -83,7 +83,7 @@ protected:
     void    resizeEvent( <a href="qresizeevent.html">TQResizeEvent</a> * );
 
 signals:
-    void    explain( const <a href="ntqstring.html">TQString</a>&amp; );
+    void    explain( const <a href="tqstring.html">TQString</a>&amp; );
 
 private:
     void contextMenuEvent ( <a href="qcontextmenuevent.html">TQContextMenuEvent</a> * );
@@ -198,7 +198,7 @@ static const char * p3_xpm[] = {
 class MyMenuItem : public <a href="qcustommenuitem.html">TQCustomMenuItem</a>
 {
 public:
-    MyMenuItem( const <a href="ntqstring.html">TQString</a>&amp; s, const <a href="ntqfont.html">TQFont</a>&amp; f )
+    MyMenuItem( const <a href="tqstring.html">TQString</a>&amp; s, const <a href="ntqfont.html">TQFont</a>&amp; f )
         : string( s ), font( f ){};
     ~MyMenuItem(){}
 
@@ -213,7 +213,7 @@ public:
         return TQFontMetrics( font ).size( AlignLeft | AlignVCenter | ShowPrefix | DontClip,  string );
     }
 private:
-    <a href="ntqstring.html">TQString</a> string;
+    <a href="tqstring.html">TQString</a> string;
     <a href="ntqfont.html">TQFont</a> font;
 };
 
@@ -306,8 +306,8 @@ private:
 <a name="x1863"></a>    label-&gt;<a href="ntqframe.html#setLineWidth">setLineWidth</a>( 1 );
     label-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( AlignCenter );
 
-    <a href="tqobject.html#connect">connect</a>( this,  TQ_SIGNAL(explain(const <a href="ntqstring.html">TQString</a>&amp;)),
-             label, TQ_SLOT(<a href="ntqlabel.html#setText">setText</a>(const <a href="ntqstring.html">TQString</a>&amp;)) );
+    <a href="tqobject.html#connect">connect</a>( this,  TQ_SIGNAL(explain(const <a href="tqstring.html">TQString</a>&amp;)),
+             label, TQ_SLOT(<a href="ntqlabel.html#setText">setText</a>(const <a href="tqstring.html">TQString</a>&amp;)) );
 
     <a href="tqwidget.html#setMinimumSize">setMinimumSize</a>( 100, 80 );
     <a href="tqwidget.html#setFocusPolicy">setFocusPolicy</a>( TQWidget::ClickFocus );

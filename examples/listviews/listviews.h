@@ -11,7 +11,7 @@
 #define LISTVIEWS_H
 
 #include <ntqsplitter.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <tqobject.h>
 #include <ntqdatetime.h>
 #include <tqptrlist.h>

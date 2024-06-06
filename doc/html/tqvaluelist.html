@@ -36,7 +36,7 @@ provides lists.
 <a href="#details">More...</a>
 <p>All the functions in this class are <a href="threads.html#reentrant">reentrant</a> when TQt is built with thread support.</p>
 <p><tt>#include &lt;<a href="tqvaluelist-h.html">tqvaluelist.h</a>&gt;</tt>
-<p>Inherited by <a href="tqcanvasitemlist.html">TQCanvasItemList</a>, <a href="ntqstringlist.html">TQStringList</a>, and <a href="tqvaluestack.html">TQValueStack</a>.
+<p>Inherited by <a href="tqcanvasitemlist.html">TQCanvasItemList</a>, <a href="tqstringlist.html">TQStringList</a>, and <a href="tqvaluestack.html">TQValueStack</a>.
 <p><a href="tqvaluelist-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -161,18 +161,18 @@ prefer to use the STL-compatible functions.
     {
     public:
         Employee(): sn(0) {}
-        Employee( const <a href="ntqstring.html">TQString</a>&amp; forename, const <a href="ntqstring.html">TQString</a>&amp; surname, int salary )
+        Employee( const <a href="tqstring.html">TQString</a>&amp; forename, const <a href="tqstring.html">TQString</a>&amp; surname, int salary )
             : fn(forename), sn(surname), sal(salary)
         {}
 
-        <a href="ntqstring.html">TQString</a> forename() const { return fn; }
-        <a href="ntqstring.html">TQString</a> surname() const { return sn; }
+        <a href="tqstring.html">TQString</a> forename() const { return fn; }
+        <a href="tqstring.html">TQString</a> surname() const { return sn; }
         int salary() const { return sal; }
         void setSalary( int salary ) { sal = salary; }
 
     private:
-        <a href="ntqstring.html">TQString</a> fn;
-        <a href="ntqstring.html">TQString</a> sn;
+        <a href="tqstring.html">TQString</a> fn;
+        <a href="tqstring.html">TQString</a> sn;
         int sal;
     };
 

@@ -35,7 +35,7 @@
 #define METATRANSLATOR_H
 
 #include <tqmap.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqtranslator.h>
 #include <tqvaluelist.h>
 

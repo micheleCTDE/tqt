@@ -43,8 +43,8 @@
 
 #ifndef QT_H
 #include "ntqpixmap.h"
-#include "ntqstrlist.h"
-#include "ntqstringlist.h"
+#include "tqstrlist.h"
+#include "tqstringlist.h"
 #endif // QT_H
 
 class TQImageDataMisc; // internal

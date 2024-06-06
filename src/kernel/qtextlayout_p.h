@@ -38,7 +38,7 @@
 #define TQTEXTLAYOUT_P_H
 
 #ifndef QT_H
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqnamespace.h"
 #include "ntqrect.h"
 #endif // QT_H

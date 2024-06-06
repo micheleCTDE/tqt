@@ -12,7 +12,7 @@ QStyleFactory \- Creates QStyle objects
 \fC#include <ntqstylefactory.h>\fR
 .PP
 .SS "Static Public Members"
-<li class=fn>QStringList \fBkeys\fR () <li class=fn>QStyle * \fBcreate\fR ( const TQString & key )
+<li class=fn>TQStringList \fBkeys\fR () <li class=fn>QStyle * \fBcreate\fR ( const TQString & key )
 .SH DESCRIPTION
 The QStyleFactory class creates QStyle objects.
 .PP
@@ -28,7 +28,7 @@ Creates a QStyle object that matches \fIkey\fR case-insensitively. This is eithe
 See also keys().
 .PP
 Example: themes/wood.cpp.
-.SH "QStringList QStyleFactory::keys ()\fC [static]\fR"
+.SH "TQStringList QStyleFactory::keys ()\fC [static]\fR"
 Returns the list of keys this factory can create styles for.
 .PP
 See also create().

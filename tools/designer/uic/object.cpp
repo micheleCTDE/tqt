@@ -36,7 +36,7 @@
 #include "domtool.h"
 #include <ntqregexp.h>
 #include <ntqsizepolicy.h>
-#include <ntqstringlist.h>
+#include <tqstringlist.h>
 #define NO_STATIC_COLORS
 #include <globaldefs.h>
 #include "../interfaces/widgetinterface.h"

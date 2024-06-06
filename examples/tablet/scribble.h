@@ -15,7 +15,7 @@
 #include <ntqpoint.h>
 #include <ntqpixmap.h>
 #include <tqwidget.h>
-#include <ntqstring.h>
+#include <tqstring.h>
 #include <ntqpointarray.h>
 
 class TQMouseEvent;

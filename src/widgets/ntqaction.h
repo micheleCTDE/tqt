@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqobject.h"
 #include "ntqiconset.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqkeysequence.h"
 #endif // QT_H
 

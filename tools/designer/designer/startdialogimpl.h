@@ -36,8 +36,8 @@
 
 #include <ntqiconview.h>
 #include <ntqlistview.h>
-#include <ntqstring.h>
-#include <ntqstringlist.h>
+#include <tqstring.h>
+#include <tqstringlist.h>
 #include <ntqfiledialog.h>
 #include <tqmap.h>
 

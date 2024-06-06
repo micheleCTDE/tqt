@@ -69,7 +69,7 @@ file.
 
 <pre>    void OptionsDialog::apply()
     {
-        <a href="ntqstringlist.html">TQStringList</a> flagList;
+        <a href="tqstringlist.html">TQStringList</a> flagList;
         bool wstyle = false;
         WFlags f = WDestructiveClose | WType_TopLevel | WStyle_Customize;
 </pre>
@@ -184,7 +184,7 @@ modeless dialogs.
 <p> <pre>        if ( !widget ) {
             widget = new <a href="ntqvbox.html">TQVBox</a>( parent, 0, f );
     <a name="x2530"></a>        widget-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 20 );
-    <a name="x2533"></a>        <a href="ntqlabel.html">TQLabel</a> *label = new <a href="ntqlabel.html">TQLabel</a>(flagList.<a href="ntqstringlist.html#join">join</a>("&amp;nbsp;| "), widget);
+    <a name="x2533"></a>        <a href="ntqlabel.html">TQLabel</a> *label = new <a href="ntqlabel.html">TQLabel</a>(flagList.<a href="tqstringlist.html#join">join</a>("&amp;nbsp;| "), widget);
     <a name="x2532"></a>        label-&gt;<a href="ntqlabel.html#setTextFormat">setTextFormat</a>(RichText);
     <a name="x2531"></a>        label-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>(WordBreak);
             <a href="ntqpushbutton.html">TQPushButton</a> *okButton = new <a href="ntqpushbutton.html">TQPushButton</a>( "Close", widget );

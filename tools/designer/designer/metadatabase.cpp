@@ -46,7 +46,7 @@
 #include <ntqlayout.h>
 #include <tqptrdict.h>
 #include <tqobjectlist.h>
-#include <ntqstrlist.h>
+#include <tqstrlist.h>
 #include <ntqmetaobject.h>
 #include <tqwidgetlist.h>
 #include <ntqmainwindow.h>

@@ -107,7 +107,7 @@ composition up to that point (which may be an empty string).
 <p>See also <a href="events.html">Event Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQIMEvent"></a>TQIMEvent::TQIMEvent ( <a href="ntqevent.html#Type-enum">Type</a>&nbsp;type, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, int&nbsp;cursorPosition )
+<h3 class=fn><a name="TQIMEvent"></a>TQIMEvent::TQIMEvent ( <a href="ntqevent.html#Type-enum">Type</a>&nbsp;type, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, int&nbsp;cursorPosition )
 </h3>
 
 <p> Constructs a new TQIMEvent with the accept flag set to FALSE. <em>type</em> can be one of TQEvent::IMStartEvent, TQEvent::IMComposeEvent
@@ -153,7 +153,7 @@ starting at <a href="#cursorPos">cursorPos</a>() ) that should be marked as sele
 input widget receiving the event.
 Will return 0 for IMStartEvent and IMEndEvent.
 
-<h3 class=fn>const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp; <a name="text"></a>TQIMEvent::text () const
+<h3 class=fn>const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="text"></a>TQIMEvent::text () const
 </h3>
 
 <p> Returns the composition text. This is a null string for an

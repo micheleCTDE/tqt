@@ -34,7 +34,7 @@
 #include <ntqfile.h>
 #include <ntqtextstream.h>
 #include <tqvaluelist.h>
-#include <ntqstrlist.h>
+#include <tqstrlist.h>
 #include <ntqmetaobject.h>
 #include <ntqapplication.h>
 

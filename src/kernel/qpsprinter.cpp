@@ -61,7 +61,7 @@
 #include "ntqpaintdevicemetrics.h"
 #include "tqimage.h"
 #include "ntqdatetime.h"
-#include "ntqstring.h"
+#include "tqstring.h"
 #include "ntqdict.h"
 #include "ntqmemarray.h"
 #include "ntqfile.h"

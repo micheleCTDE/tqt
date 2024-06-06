@@ -20,7 +20,7 @@ TQImageFormatPlugin \- Abstract base for custom image format plugins
 .BI "\fB~TQImageFormatPlugin\fR ()"
 .br
 .ti -1c
-.BI "virtual QStringList \fBkeys\fR () const = 0"
+.BI "virtual TQStringList \fBkeys\fR () const = 0"
 .br
 .ti -1c
 .BI "virtual bool \fBinstallIOHandler\fR ( const TQString & format ) = 0"
@@ -45,7 +45,7 @@ You never have to call this explicitly. TQt destroys a plugin automatically when
 Installs a TQImageIO image I/O handler for the image format \fIformat\fR.
 .PP
 See also keys().
-.SH "QStringList TQImageFormatPlugin::keys () const\fC [pure virtual]\fR"
+.SH "TQStringList TQImageFormatPlugin::keys () const\fC [pure virtual]\fR"
 Returns the list of image formats this plugin supports.
 .PP
 See also installIOHandler().
