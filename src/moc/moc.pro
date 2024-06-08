@@ -31,11 +31,11 @@ SOURCES		= ../tools/qbuffer.cpp	    \
 		  ../tools/qlocale.cpp	    \
                   ../tools/qunicodetables.cpp \
 		  ../tools/tqstringlist.cpp  \
-		  ../tools/qtextstream.cpp  \
+		  ../tools/tqtextstream.cpp  \
 		  ../tools/qbitarray.cpp    \
 		  ../tools/tqmap.cpp         \
 		  ../tools/qgcache.cpp      \
-		  ../codecs/qtextcodec.cpp \
+		  ../codecs/tqtextcodec.cpp \
 		  ../codecs/qutfcodec.cpp
 
 isEmpty(QT_PRODUCT)|contains(QT_PRODUCT, qt-internal) {

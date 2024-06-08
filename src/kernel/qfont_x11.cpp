@@ -52,13 +52,13 @@
 #include "ntqfontmetrics.h"
 #include "ntqpaintdevice.h"
 #include "ntqpaintdevicemetrics.h"
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 
 #include <private/qfontcodecs_p.h>
 #include <private/qunicodetables_p.h>
 #include "qfontdata_p.h"
 #include "qfontengine_p.h"
-#include "qtextengine_p.h"
+#include "tqtextengine_p.h"
 
 #include "qt_x11_p.h"
 

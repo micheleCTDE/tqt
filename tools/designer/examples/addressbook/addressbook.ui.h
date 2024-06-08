@@ -9,7 +9,7 @@
 #include "addressdetails.h"
 #include "search.h"
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqfiledialog.h>
 #include <ntqapplication.h>
 

@@ -34,7 +34,7 @@
 #include <ntqmainwindow.h>
 #include <tqmap.h>
 #include <tqstringlist.h>
-#include <ntqtextbrowser.h>
+#include <tqtextbrowser.h>
 
 class ChoiceItem;
 class TQListViewItem;

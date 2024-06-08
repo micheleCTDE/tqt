@@ -9,11 +9,11 @@
 
 #include <ntqsocket.h>
 #include <ntqapplication.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <ntqlineedit.h>
 #include <ntqlabel.h>
 #include <ntqpushbutton.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqlistbox.h>
 
 #include "client.h"

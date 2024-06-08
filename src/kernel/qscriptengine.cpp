@@ -40,7 +40,7 @@
 #include "ntqrect.h"
 #include "ntqfont.h"
 #include <private/qunicodetables_p.h>
-#include "qtextengine_p.h"
+#include "tqtextengine_p.h"
 #include "qfontengine_p.h"
 #include <stdlib.h>
 

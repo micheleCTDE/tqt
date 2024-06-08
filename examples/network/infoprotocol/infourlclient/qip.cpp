@@ -10,7 +10,7 @@
 #include <ntqsocket.h>
 #include <ntqurlinfo.h>
 #include <ntqurloperator.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 
 #include "qip.h"
 

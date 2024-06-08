@@ -94,9 +94,9 @@ kernel {
 		  $$KERNEL_H/ntqgplugin.h \
 		  $$KERNEL_H/ntqsimplerichtext.h \
 		  $$KERNEL_CPP/qscriptengine_p.h \
-		  $$KERNEL_CPP/qtextengine_p.h \
+		  $$KERNEL_CPP/tqtextengine_p.h \
 		  $$KERNEL_CPP/qfontengine_p.h \
-		  $$KERNEL_CPP/qtextlayout_p.h
+		  $$KERNEL_CPP/tqtextlayout_p.h
 
 	inputmethod {
 		unix:x11 {
@@ -264,8 +264,8 @@ kernel {
 		  $$KERNEL_CPP/qgplugin.cpp \
 		  $$KERNEL_CPP/qsimplerichtext.cpp \
 		  $$KERNEL_CPP/qscriptengine.cpp \
-		  $$KERNEL_CPP/qtextlayout.cpp \
-		  $$KERNEL_CPP/qtextengine.cpp
+		  $$KERNEL_CPP/tqtextlayout.cpp \
+		  $$KERNEL_CPP/tqtextengine.cpp
 
 	unix:HEADERS   += $$KERNEL_P/qpsprinter_p.h \
 			  $$KERNEL_H/ntqfontdatabase.h

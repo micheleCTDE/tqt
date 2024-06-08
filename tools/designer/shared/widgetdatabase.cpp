@@ -40,7 +40,7 @@
 #include <tqstrlist.h>
 #include <ntqdict.h>
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqcleanuphandler.h>
 #include <ntqfeatures.h>
 
@@ -64,6 +64,7 @@ static bool was_in_setup = FALSE;
 // It will be removed afterwards
 static TQString converted_widgets[] =
 {
+    "TQTextBrowser", "TQTextEdit", "TQTextView",
     "TQWidget", "TQWidgetStack",
 };
 size_t converted_widgets_size = sizeof(converted_widgets) / sizeof(TQString);

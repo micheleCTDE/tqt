@@ -55,7 +55,7 @@
 #include <ntqdatetime.h>
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 
 #include <stdlib.h>
 

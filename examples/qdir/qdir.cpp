@@ -11,10 +11,10 @@
 #include "ntqdir.h"
 
 #include <ntqapplication.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqfileinfo.h>
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqhbox.h>
 #include <ntqspinbox.h>
 #include <ntqlabel.h>
@@ -26,7 +26,7 @@
 #include <ntqpushbutton.h>
 #include <ntqtoolbutton.h>
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqtooltip.h>
 
 #include <stdlib.h>

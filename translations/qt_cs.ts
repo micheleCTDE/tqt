@@ -1635,7 +1635,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QTextEdit</name>
+    <name>TQTextEdit</name>
     <message>
       <source>&amp;Undo</source>
       <translation>&amp;Zpět</translation>

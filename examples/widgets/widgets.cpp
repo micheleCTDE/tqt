@@ -43,7 +43,7 @@
 #include <ntqsplitter.h>
 #include <ntqlistview.h>
 #include <ntqheader.h>
-#include <ntqtextbrowser.h>
+#include <tqtextbrowser.h>
 #include <ntqfiledialog.h>
 #include <ntqaccel.h>
 #include <ntqmetaobject.h>

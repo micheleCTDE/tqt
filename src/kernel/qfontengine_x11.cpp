@@ -42,7 +42,7 @@
 
 #include <tqwidget.h>
 #include <ntqcstring.h>
-#include <ntqtextcodec.h>
+#include <tqtextcodec.h>
 
 #include "ntqbitmap.h"
 #include "ntqfontdatabase.h"
@@ -54,7 +54,7 @@
 #include "qt_x11_p.h"
 
 #include "ntqfont.h"
-#include "qtextengine_p.h"
+#include "tqtextengine_p.h"
 
 #include <private/qunicodetables_p.h>
 

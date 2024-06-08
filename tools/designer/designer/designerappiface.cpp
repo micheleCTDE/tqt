@@ -44,7 +44,7 @@
 #include "../shared/widgetdatabase.h"
 #include <ntqvariant.h>
 #include <ntqlistview.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <ntqstatusbar.h>
 #include "pixmapcollection.h"
 #include "hierarchyview.h"

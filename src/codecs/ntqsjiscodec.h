@@ -71,7 +71,7 @@
 #define TQSJISCODEC_H
 
 #ifndef QT_H
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #include "ntqjpunicode.h"
 #endif // QT_H
 

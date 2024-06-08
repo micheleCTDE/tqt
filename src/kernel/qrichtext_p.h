@@ -118,7 +118,7 @@ public:
     enum Type { Regular=0, Custom=1, Anchor=2, CustomAnchor=3 };
 
     TQChar c;
-    // this is the same struct as in qtextengine_p.h. Don't change!
+    // this is the same struct as in tqtextengine_p.h. Don't change!
     uchar softBreak      :1;     // Potential linebreak point
     uchar whiteSpace     :1;     // A unicode whitespace character, except NBSP, ZWNBSP
     uchar charStop       :1;     // Valid cursor position (for left/right arrow)

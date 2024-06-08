@@ -67,7 +67,7 @@
 #include "ntqfile.h"
 #include "ntqbuffer.h"
 #include "ntqintdict.h"
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #include "ntqsettings.h"
 #include "tqmap.h"
 #include "ntqfontdatabase.h"
@@ -98,8 +98,8 @@
 #if defined( TQ_WS_X11 ) || defined (TQ_WS_QWS)
 #include "qfontdata_p.h"
 #include "qfontengine_p.h"
-#include "qtextlayout_p.h"
-#include "qtextengine_p.h"
+#include "tqtextlayout_p.h"
+#include "tqtextengine_p.h"
 extern bool tqt_has_xft;
 #endif
 

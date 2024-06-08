@@ -71,7 +71,7 @@ Below we present a \l QMainWindow which has
 a \l QMenuBar and some \l {QToolBar}s that contain
 various widgets, e.g. \l {QToolButton}s and \l {QComboBox}es. The central
 widget is a \l QWorkspace which is used for MDI window management and
-which contains an MDI-Window featuring a \l QTextEdit. At the bottom
+which contains an MDI-Window featuring a \l TQTextEdit. At the bottom
 you see a \l QStatusBar and at the bottom-right a \l QSizeGrip.
 
 \img mainwindow-w.png
@@ -139,9 +139,9 @@ QLCDNumber. In the bottom row there are some \l {QPushButton}s.
 
 \img qtabdlg-w.png
 
-In the screenshot below there's a \l QTextBrowser displaying a HTML
-page. See also \l QTextEdit.
+In the screenshot below there's a \l TQTextBrowser displaying a HTML
+page. See also \l TQTextEdit.
 
-\img qtextbrowser-w.png
+\img tqtextbrowser-w.png
 
 */

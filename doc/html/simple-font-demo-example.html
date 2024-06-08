@@ -66,8 +66,8 @@ private:
     void layout();
     void showFontInfo( <a href="ntqfont.html">TQFont</a> &amp; );
 
-    <a href="ntqtextview.html">TQTextView</a> * greetings;
-    <a href="ntqtextview.html">TQTextView</a> * fontInfo;
+    <a href="tqtextview.html">TQTextView</a> * greetings;
+    <a href="tqtextview.html">TQTextView</a> * fontInfo;
 
     <a href="ntqpushbutton.html">TQPushButton</a> * defaultButton;
     <a href="ntqpushbutton.html">TQPushButton</a> * sansSerifButton;
@@ -84,7 +84,7 @@ private:
 #include "viewer.h"
 #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
 #include &lt;<a href="tqstringlist-h.html">tqstringlist.h</a>&gt;
-#include &lt;<a href="qtextview-h.html">ntqtextview.h</a>&gt;
+#include &lt;<a href="tqtextview-h.html">tqtextview.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
 
@@ -97,13 +97,13 @@ private:
     <a href="tqstring.html">TQString</a> greeting_ru = TQString::<a href="tqstring.html#fromUtf8">fromUtf8</a>( "\320\227\320\264\321\200\320\260\320\262\321\201\321\202\320\262\321\203\320\271\321\202\320\265" );
     <a href="tqstring.html">TQString</a> greeting_en( "Hello" );
 
-    greetings = new <a href="ntqtextview.html">TQTextView</a>( this, "textview" );
+    greetings = new <a href="tqtextview.html">TQTextView</a>( this, "textview" );
 
-    greetings-&gt;<a href="ntqtextedit.html#setText">setText</a>( greeting_en + "\n" +
+    greetings-&gt;<a href="tqtextedit.html#setText">setText</a>( greeting_en + "\n" +
                        greeting_ru + "\n" +
                        greeting_heb );
 
-    fontInfo = new <a href="ntqtextview.html">TQTextView</a>( this, "fontinfo" );
+    fontInfo = new <a href="tqtextview.html">TQTextView</a>( this, "fontinfo" );
 
     setDefault();
 
@@ -191,7 +191,7 @@ void <a name="f594"></a>Viewer::showFontInfo( <a href="ntqfont.html">TQFont</a> 
                        font.<a href="ntqfont.html#family">family</a>() + ".";
     }
 
-    fontInfo-&gt;<a href="ntqtextedit.html#setText">setText</a>( messageText );
+    fontInfo-&gt;<a href="tqtextedit.html#setText">setText</a>( messageText );
 }
 
 void <a name="f595"></a>Viewer::setFontSubstitutions()

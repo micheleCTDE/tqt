@@ -51,7 +51,7 @@ tqdomentity.h tqdom.h
 tqdomentityreference.h tqdom.h
 tqdomprocessinginstruction.h tqdom.h
 qstoreddrag.h ntqdragobject.h
-qtextdrag.h ntqdragobject.h
+tqtextdrag.h ntqdragobject.h
 tqimagedrag.h ntqdragobject.h
 quridrag.h ntqdragobject.h
 qcolordrag.h ntqdragobject.h
@@ -143,10 +143,10 @@ qtableselection.h ntqtable.h
 qtableitem.h ntqtable.h
 qcombotableitem.h ntqtable.h
 qchecktableitem.h ntqtable.h
-qtextencoder.h ntqtextcodec.h
-qtextdecoder.h ntqtextcodec.h
-qtextistream.h ntqtextstream.h
-qtextostream.h ntqtextstream.h
+tqtextencoder.h tqtextcodec.h
+tqtextdecoder.h tqtextcodec.h
+tqtextistream.h tqtextstream.h
+tqtextostream.h tqtextstream.h
 qtooltipgroup.h ntqtooltip.h
 qtranslatormessage.h ntqtranslator.h
 qintvalidator.h ntqvalidator.h

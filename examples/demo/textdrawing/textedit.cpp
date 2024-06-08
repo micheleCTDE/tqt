@@ -9,7 +9,7 @@
 
 #include "textedit.h"
 
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <ntqaction.h>
 #include <ntqmenubar.h>
 #include <ntqpopupmenu.h>

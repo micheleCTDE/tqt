@@ -34,7 +34,7 @@
 #include "ntqassistantclient.h"
 
 #include <ntqsocket.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqprocess.h>
 #include <ntqtimer.h>
 #include <ntqfileinfo.h>

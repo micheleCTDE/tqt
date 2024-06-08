@@ -20,7 +20,7 @@
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
 #include <tqptrlist.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqdatetime.h>
 #include <tqimage.h>
 #include <ntqdict.h>

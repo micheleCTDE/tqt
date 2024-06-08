@@ -52,7 +52,7 @@
 #include <tqobjectlist.h>
 #include <ntqworkspace.h>
 #include <ntqpopupmenu.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include "qcompletionedit.h"
 
 WorkspaceItem::WorkspaceItem( TQListView *parent, Project* p )

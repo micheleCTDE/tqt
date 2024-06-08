@@ -46,7 +46,7 @@
 #include "tqptrdict.h"
 #endif
 
-#include "qtextengine_p.h"
+#include "tqtextengine_p.h"
 
 class TQPaintDevice;
 
@@ -475,7 +475,7 @@ class TQTextEngine;
 #ifndef TQT_NO_XFTFREETYPE
 
 #include "qscriptengine_p.h"
-#include "qtextengine_p.h"
+#include "tqtextengine_p.h"
 #include <ft2build.h>
 #include FT_FREETYPE_H
 #include "ftxopen.h"

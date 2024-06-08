@@ -1,5 +1,5 @@
-#include <ntqtextcodecplugin.h>
-#include <ntqtextcodec.h>
+#include <tqtextcodecplugin.h>
+#include <tqtextcodec.h>
 #include <tqptrlist.h>
 
 #include <ntqeuckrcodec.h>

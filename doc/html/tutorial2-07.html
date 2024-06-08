@@ -49,11 +49,11 @@ body { background: #ffffff; color: black; }
 
         init(); // Make sure we have colours
         m_filename = filename;
-        <a href="ntqtextstream.html">TQTextStream</a> ts( &amp;file );
+        <a href="tqtextstream.html">TQTextStream</a> ts( &amp;file );
         Element element;
         int errors = 0;
         int i = 0;
-    <a name="x2592"></a>    while ( !ts.<a href="ntqtextstream.html#eof">eof</a>() ) {
+    <a name="x2592"></a>    while ( !ts.<a href="tqtextstream.html#eof">eof</a>() ) {
             ts &gt;&gt; element;
             if ( element.isValid() )
                 m_elements[i++] = element;
@@ -81,7 +81,7 @@ draw the chart and mark it as unchanged.
                                     arg( m_filename ), 2000 );
             return;
         }
-        <a href="ntqtextstream.html">TQTextStream</a> ts( &amp;file );
+        <a href="tqtextstream.html">TQTextStream</a> ts( &amp;file );
         for ( int i = 0; i &lt; MAX_ELEMENTS; ++i )
             if ( m_elements[i].isValid() )
                 ts &lt;&lt; m_elements[i];

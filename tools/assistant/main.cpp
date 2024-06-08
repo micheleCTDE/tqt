@@ -46,7 +46,7 @@
 #include <ntqguardedptr.h>
 #include <stdlib.h>
 #include <stdio.h>
-#include <ntqtextcodec.h>
+#include <tqtextcodec.h>
 
 #ifdef TQ_WS_WIN
 #define INDEX_CHECK( text ) if( i+1 >= argc ) { TQMessageBox::information( 0, "TQt Assistant", text ); return 1; }

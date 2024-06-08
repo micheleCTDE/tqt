@@ -35,7 +35,7 @@ body { background: #ffffff; color: black; }
 <pre>#include "element.h"
 
 #include &lt;<a href="tqstringlist-h.html">tqstringlist.h</a>&gt;
-#include &lt;<a href="qtextstream-h.html">ntqtextstream.h</a>&gt;
+#include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
 
 const char FIELD_SEP = ':';
 const char PROPOINT_SEP = ';';
@@ -91,7 +91,7 @@ void Element::setProY( int index, double value )
 }
 
 
-TQTextStream &amp;operator&lt;&lt;( <a href="ntqtextstream.html">TQTextStream</a> &amp;s, const Element &amp;element )
+TQTextStream &amp;operator&lt;&lt;( <a href="tqtextstream.html">TQTextStream</a> &amp;s, const Element &amp;element )
 {
     s &lt;&lt; element.value() &lt;&lt; FIELD_SEP
       &lt;&lt; element.valueColor().name() &lt;&lt; FIELD_SEP
@@ -109,9 +109,9 @@ TQTextStream &amp;operator&lt;&lt;( <a href="ntqtextstream.html">TQTextStream</a
 }
 
 
-TQTextStream &amp;operator&gt;&gt;( <a href="ntqtextstream.html">TQTextStream</a> &amp;s, Element &amp;element )
+TQTextStream &amp;operator&gt;&gt;( <a href="tqtextstream.html">TQTextStream</a> &amp;s, Element &amp;element )
 {
-    <a href="tqstring.html">TQString</a> data = s.<a href="ntqtextstream.html#readLine">readLine</a>();
+    <a href="tqstring.html">TQString</a> data = s.<a href="tqtextstream.html#readLine">readLine</a>();
     element.setValue( Element::INVALID );
 
     int errors = 0;

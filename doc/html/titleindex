@@ -857,28 +857,28 @@ QTableSelection Class | qtableselection.html
 QTableSelection Member List | qtableselection-members.html
 QTabletEvent Class | qtabletevent.html
 QTabletEvent Member List | qtabletevent-members.html
-QTextBrowser Class | ntqtextbrowser.html
-QTextBrowser Member List | qtextbrowser-members.html
-QTextCodec Class | ntqtextcodec.html
-QTextCodec Member List | qtextcodec-members.html
-QTextCodecPlugin Class | ntqtextcodecplugin.html
-QTextCodecPlugin Member List | qtextcodecplugin-members.html
-QTextDecoder Class | qtextdecoder.html
-QTextDecoder Member List | qtextdecoder-members.html
-QTextDrag Class | qtextdrag.html
-QTextDrag Member List | qtextdrag-members.html
-QTextEdit Class | ntqtextedit.html
-QTextEdit Member List | qtextedit-members.html
-QTextEncoder Class | qtextencoder.html
-QTextEncoder Member List | qtextencoder-members.html
-QTextIStream Class | qtextistream.html
-QTextIStream Member List | qtextistream-members.html
-QTextOStream Class | qtextostream.html
-QTextOStream Member List | qtextostream-members.html
-QTextStream Class | ntqtextstream.html
-QTextStream Member List | qtextstream-members.html
-QTextView Class | ntqtextview.html
-QTextView Member List | qtextview-members.html
+TQTextBrowser Class | tqtextbrowser.html
+TQTextBrowser Member List | tqtextbrowser-members.html
+TQTextCodec Class | tqtextcodec.html
+TQTextCodec Member List | tqtextcodec-members.html
+TQTextCodecPlugin Class | tqtextcodecplugin.html
+TQTextCodecPlugin Member List | tqtextcodecplugin-members.html
+TQTextDecoder Class | tqtextdecoder.html
+TQTextDecoder Member List | tqtextdecoder-members.html
+TQTextDrag Class | tqtextdrag.html
+TQTextDrag Member List | tqtextdrag-members.html
+TQTextEdit Class | tqtextedit.html
+TQTextEdit Member List | tqtextedit-members.html
+TQTextEncoder Class | tqtextencoder.html
+TQTextEncoder Member List | tqtextencoder-members.html
+TQTextIStream Class | tqtextistream.html
+TQTextIStream Member List | tqtextistream-members.html
+TQTextOStream Class | tqtextostream.html
+TQTextOStream Member List | tqtextostream-members.html
+TQTextStream Class | tqtextstream.html
+TQTextStream Member List | tqtextstream-members.html
+TQTextView Class | tqtextview.html
+TQTextView Member List | tqtextview-members.html
 QThread Class | ntqthread.html
 QThread Member List | qthread-members.html
 QThreadStorage Class | ntqthreadstorage.html
@@ -1384,12 +1384,12 @@ ntqtabbar.h Include File | qtabbar-h.html
 ntqtabdialog.h Include File | qtabdialog-h.html
 ntqtable.h Include File | qtable-h.html
 ntqtabwidget.h Include File | qtabwidget-h.html
-ntqtextbrowser.h Include File | qtextbrowser-h.html
-ntqtextcodec.h Include File | qtextcodec-h.html
-ntqtextcodecplugin.h Include File | qtextcodecplugin-h.html
-ntqtextedit.h Include File | qtextedit-h.html
-ntqtextstream.h Include File | qtextstream-h.html
-ntqtextview.h Include File | qtextview-h.html
+tqtextbrowser.h Include File | tqtextbrowser-h.html
+tqtextcodec.h Include File | tqtextcodec-h.html
+tqtextcodecplugin.h Include File | tqtextcodecplugin-h.html
+tqtextedit.h Include File | tqtextedit-h.html
+tqtextstream.h Include File | tqtextstream-h.html
+tqtextview.h Include File | tqtextview-h.html
 ntqthread.h Include File | qthread-h.html
 ntqthreadstorage.h Include File | qthreadstorage-h.html
 ntqtimer.h Include File | qtimer-h.html

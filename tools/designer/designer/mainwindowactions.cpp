@@ -52,7 +52,7 @@
 #include <ntqspinbox.h>
 #include <ntqinputdialog.h>
 #include <ntqdatetimeedit.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 
 #include "defs.h"
 #include "project.h"

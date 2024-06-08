@@ -45,7 +45,7 @@
 #include "tqwidget.h"
 #include "ntqtoolbar.h"
 #include "tqptrlist.h"
-#include "ntqtextstream.h"
+#include "tqtextstream.h"
 #endif // QT_H
 
 #ifndef TQT_NO_MAINWINDOW

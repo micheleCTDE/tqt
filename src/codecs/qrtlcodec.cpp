@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqrtlcodec.h"
-#include <private/qtextengine_p.h>
+#include <private/tqtextengine_p.h>
 
 #ifndef TQT_NO_CODEC_HEBREW
 

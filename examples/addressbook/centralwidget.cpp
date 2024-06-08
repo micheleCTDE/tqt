@@ -19,7 +19,7 @@
 #include <ntqlabel.h>
 #include <ntqcheckbox.h>
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 
 ABCentralWidget::ABCentralWidget( TQWidget *parent, const char *name )
     : TQWidget( parent, name )

@@ -42,7 +42,7 @@
 #define TQGB18030CODEC_H
 
 #ifndef QT_H
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #endif // QT_H
 
 

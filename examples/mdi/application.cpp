@@ -25,8 +25,8 @@
 #include <ntqapplication.h>
 #include <ntqpushbutton.h>
 #include <ntqaccel.h>
-#include <ntqtextstream.h>
-#include <ntqtextedit.h>
+#include <tqtextstream.h>
+#include <tqtextedit.h>
 #include <ntqpainter.h>
 #include <ntqpaintdevicemetrics.h>
 #include <ntqwhatsthis.h>

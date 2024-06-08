@@ -46,7 +46,7 @@
 #include "tqmap.h"
 #include "ntqregexp.h"
 #include "tqvaluelist.h"
-#include "ntqtextstream.h"
+#include "tqtextstream.h"
 #include "tqimage.h"
 #include "ntqpixmap.h"
 

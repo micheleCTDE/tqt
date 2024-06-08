@@ -45,15 +45,15 @@
 #include "tqwidget.h"
 #include "ntqbitmap.h"
 #include "ntqpixmapcache.h"
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #include "ntqpaintdevicemetrics.h"
 
 #include "qt_x11_p.h"
 
-#include "qtextlayout_p.h"
+#include "tqtextlayout_p.h"
 #include "qfontdata_p.h"
 #include "qfontengine_p.h"
-#include "qtextengine_p.h"
+#include "tqtextengine_p.h"
 
 #include <math.h>
 
@@ -435,7 +435,7 @@ static void init_gc_cache()
 
 // #define GC_CACHE_STAT
 #if defined(GC_CACHE_STAT)
-#include "ntqtextstream.h"
+#include "tqtextstream.h"
 #include "ntqbuffer.h"
 
 static int g_numhits    = 0;

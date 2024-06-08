@@ -54,7 +54,7 @@
 #include "ntqregexp.h"
 #include "ntqdatastream.h"
 #ifndef TQT_NO_TEXTCODEC
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #endif
 #include "ntqlocale.h"
 #include "qlocale_p.h"

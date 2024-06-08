@@ -11,11 +11,11 @@
 #include <ntqapplication.h>
 #include <ntqvbox.h>
 #include <ntqhbox.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqlineedit.h>
 #include <ntqlabel.h>
 #include <ntqpushbutton.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 
 
 class Client : public TQVBox

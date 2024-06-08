@@ -42,7 +42,7 @@
 #define TQRTLCODEC_H
 
 #ifndef QT_H
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #endif // QT_H
 
 #ifndef TQT_NO_CODEC_HEBREW

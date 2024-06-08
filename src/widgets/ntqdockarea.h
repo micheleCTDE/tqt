@@ -48,7 +48,7 @@
 #include "ntqlayout.h"
 #include "tqvaluelist.h"
 #include "ntqguardedptr.h"
-#include "ntqtextstream.h"
+#include "tqtextstream.h"
 #endif // QT_H
 
 #ifndef TQT_NO_MAINWINDOW

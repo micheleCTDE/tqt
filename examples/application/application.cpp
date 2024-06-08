@@ -15,7 +15,7 @@
 #include <ntqtoolbutton.h>
 #include <ntqpopupmenu.h>
 #include <ntqmenubar.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <ntqfile.h>
 #include <ntqfiledialog.h>
 #include <ntqstatusbar.h>
@@ -23,7 +23,7 @@
 #include <ntqprinter.h>
 #include <ntqapplication.h>
 #include <ntqaccel.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqpainter.h>
 #include <ntqpaintdevicemetrics.h>
 #include <ntqwhatsthis.h>

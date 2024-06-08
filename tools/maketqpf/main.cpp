@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqscrollview.h>
 #include <ntqfile.h>
 #include <ntqfont.h>

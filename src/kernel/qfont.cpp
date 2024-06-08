@@ -59,7 +59,7 @@
 #include "qfontdata_p.h"
 #include "qfontengine_p.h"
 #include "qpainter_p.h"
-#include "qtextengine_p.h"
+#include "tqtextengine_p.h"
 
 // #define TQFONTCACHE_DEBUG
 #ifdef TQFONTCACHE_DEBUG

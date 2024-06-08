@@ -42,7 +42,7 @@
 #define TQMULTILINEEDIT_H
 
 #ifndef QT_H
-#include "ntqtextedit.h"
+#include "tqtextedit.h"
 #endif // QT_H
 
 #ifndef TQT_NO_MULTILINEEDIT

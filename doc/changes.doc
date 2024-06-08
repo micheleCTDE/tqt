@@ -69,7 +69,7 @@ languages.
 Many new classes have been added to the TQt Library. Amongst them are
 classes that provide a docking architecture
 (\l{QDockArea}/\l{QDockWindow}), a powerful rich text editor
-(QTextEdit), a class to store and access application settings
+(TQTextEdit), a class to store and access application settings
 (QSettings) and a class to create and communicate with processes
 (QProcess).
 
@@ -132,7 +132,7 @@ COM-like interface. QPluginManager makes it trivial to implement
 plugin support in applications. The TQt library is able to load
 additional styles, database drivers and text codecs from plugins which
 implement the relevant interfaces, e.g. QStyleFactoryInterface,
-TQSqlDriverInterface or QTextCodecInterface. It is possible to remove
+TQSqlDriverInterface or TQTextCodecInterface. It is possible to remove
 unused components from the TQt library, and easy to extend any
 application with 3rd party styles, database drivers or text codecs.
 
@@ -163,7 +163,7 @@ optimized and extended to support editing. It allows editing formatted
 text with different fonts, colors, paragraph styles, tables and
 images. The editor supports different word wrap modes, command-based
 undo/redo, multiple selections, drag and drop, and many other
-features.  The new QTextEdit engine is highly optimized for proccesing
+features.  The new TQTextEdit engine is highly optimized for proccesing
 and displaying large documents quickly and efficiently. 
 
 

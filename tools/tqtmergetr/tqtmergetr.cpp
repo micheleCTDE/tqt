@@ -33,7 +33,7 @@
 
 #include <ntqfile.h>
 #include <ntqbuffer.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 
 #include <stdio.h>
 #include <stdlib.h>

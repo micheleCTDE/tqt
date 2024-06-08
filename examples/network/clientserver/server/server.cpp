@@ -11,10 +11,10 @@
 #include <ntqserversocket.h>
 #include <ntqapplication.h>
 #include <ntqvbox.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqlabel.h>
 #include <ntqpushbutton.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 
 #include <stdlib.h>
 

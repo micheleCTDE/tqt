@@ -61,7 +61,7 @@
 #include "ntqstyle.h"
 #include "ntqwhatsthis.h"
 #include "../kernel/qinternal_p.h"
-#include "private/qtextlayout_p.h"
+#include "private/tqtextlayout_p.h"
 #include "tqvaluevector.h"
 #if defined(Q_OS_LINUX)
 #include <sys/mman.h>

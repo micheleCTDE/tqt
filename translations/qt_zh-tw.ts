@@ -1626,7 +1626,7 @@ to
     </message>
 </context>
 <context>
-    <name>QTextEdit</name>
+    <name>TQTextEdit</name>
     <message>
         <source>&amp;Undo</source>
         <translation>復原(&amp;U)</translation>

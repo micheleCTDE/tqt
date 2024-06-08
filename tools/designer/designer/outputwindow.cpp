@@ -37,7 +37,7 @@
 #include "mainwindow.h"
 
 #include <ntqlistview.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <ntqapplication.h>
 #include <ntqheader.h>
 #include <stdlib.h>

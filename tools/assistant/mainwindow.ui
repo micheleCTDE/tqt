@@ -579,7 +579,7 @@
     <include location="global" impldecl="in implementation">ntqpaintdevicemetrics.h</include>
     <include location="global" impldecl="in implementation">ntqsimplerichtext.h</include>
     <include location="global" impldecl="in implementation">ntqfileinfo.h</include>
-    <include location="global" impldecl="in implementation">ntqtextstream.h</include>
+    <include location="global" impldecl="in implementation">tqtextstream.h</include>
     <include location="global" impldecl="in implementation">ntqdockwindow.h</include>
     <include location="global" impldecl="in implementation">stdlib.h</include>
     <include location="global" impldecl="in implementation">ntqmime.h</include>

@@ -100,8 +100,8 @@ private:
 {
     left = new <a href="ntqmultilineedit.html">TQMultiLineEdit</a>( this, "left" );
     right = new <a href="ntqmultilineedit.html">TQMultiLineEdit</a>( this, "right" );
-<a name="x1375"></a>    <a href="tqobject.html#connect">connect</a>( left, TQ_SIGNAL(<a href="ntqtextedit.html#textChanged">textChanged</a>()), this, TQ_SLOT(changeRight()) );
-    <a href="tqobject.html#connect">connect</a>( right, TQ_SIGNAL(<a href="ntqtextedit.html#textChanged">textChanged</a>()), this, TQ_SLOT(changeLeft()) );
+<a name="x1375"></a>    <a href="tqobject.html#connect">connect</a>( left, TQ_SIGNAL(<a href="tqtextedit.html#textChanged">textChanged</a>()), this, TQ_SLOT(changeRight()) );
+    <a href="tqobject.html#connect">connect</a>( right, TQ_SIGNAL(<a href="tqtextedit.html#textChanged">textChanged</a>()), this, TQ_SLOT(changeLeft()) );
 
     <a href="ntqpushbutton.html">TQPushButton</a> * quit = new <a href="ntqpushbutton.html">TQPushButton</a>( "&amp;Quit", this );
 <a name="x1379"></a>    quit-&gt;<a href="tqwidget.html#setFocusPolicy">setFocusPolicy</a>( NoFocus );
@@ -119,7 +119,7 @@ private:
 void <a name="f433"></a>Rot13::changeLeft()
 {
 <a name="x1371"></a>    left-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( TRUE );
-<a name="x1374"></a><a name="x1373"></a>    left-&gt;<a href="ntqtextedit.html#setText">setText</a>( rot13( right-&gt;<a href="ntqtextedit.html#text">text</a>() ) );
+<a name="x1374"></a><a name="x1373"></a>    left-&gt;<a href="tqtextedit.html#setText">setText</a>( rot13( right-&gt;<a href="tqtextedit.html#text">text</a>() ) );
     left-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( FALSE );
 }
 
@@ -127,7 +127,7 @@ void <a name="f433"></a>Rot13::changeLeft()
 void <a name="f434"></a>Rot13::changeRight()
 {
     right-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( TRUE );
-    right-&gt;<a href="ntqtextedit.html#setText">setText</a>( rot13( left-&gt;<a href="ntqtextedit.html#text">text</a>() ) );
+    right-&gt;<a href="tqtextedit.html#setText">setText</a>( rot13( left-&gt;<a href="tqtextedit.html#text">text</a>() ) );
     right-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( FALSE );
 }
 

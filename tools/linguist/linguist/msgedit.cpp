@@ -47,11 +47,11 @@
 #include <ntqclipboard.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <ntqpalette.h>
 #include <ntqpushbutton.h>
 #include <tqstring.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqwhatsthis.h>
 #include <ntqvbox.h>
 #include <ntqmainwindow.h>

@@ -249,7 +249,7 @@
 </tabstops>
 <includes>
     <include location="global" impldecl="in implementation">ntqstatusbar.h</include>
-    <include location="global" impldecl="in implementation">ntqtextbrowser.h</include>
+    <include location="global" impldecl="in implementation">tqtextbrowser.h</include>
     <include location="local" impldecl="in implementation">mainwindow.h</include>
     <include location="local" impldecl="in implementation">tabbedbrowser.h</include>
     <include location="local" impldecl="in implementation">finddialog.ui.h</include>

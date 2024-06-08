@@ -506,13 +506,13 @@ TRUE; otherwise return FALSE.
         bool eventFilter( TQObject *obj, TQEvent *ev );
 
     private:
-        <a href="ntqtextedit.html">TQTextEdit</a> *textEdit;
+        <a href="tqtextedit.html">TQTextEdit</a> *textEdit;
     };
 
     MyMainWindow::MyMainWindow( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
         : <a href="ntqmainwindow.html">TQMainWindow</a>( parent, name )
     {
-        textEdit = new <a href="ntqtextedit.html">TQTextEdit</a>( this );
+        textEdit = new <a href="tqtextedit.html">TQTextEdit</a>( this );
         <a href="ntqmainwindow.html#setCentralWidget">setCentralWidget</a>( textEdit );
         textEdit-&gt;<a href="#installEventFilter">installEventFilter</a>( this );
     }

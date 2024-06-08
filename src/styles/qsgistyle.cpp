@@ -54,7 +54,7 @@
 #include "ntqscrollbar.h"
 #include "ntqcombobox.h"
 #include "ntqslider.h"
-#include "ntqtextedit.h"
+#include "tqtextedit.h"
 #include "ntqtoolbar.h"
 #include "ntqlineedit.h"
 #include "ntqmenubar.h"

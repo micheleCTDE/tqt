@@ -35,7 +35,7 @@
 #ifndef RC2UI_H
 #define RC2UI_H
 
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqfile.h>
 #include <tqstringlist.h>
 

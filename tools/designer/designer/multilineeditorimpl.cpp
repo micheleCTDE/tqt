@@ -39,7 +39,7 @@
 #include "syntaxhighlighter_html.h"
 #include "widgetfactory.h"
 
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <./private/qrichtext_p.h>
 #include <ntqpushbutton.h>
 #include <ntqlayout.h>

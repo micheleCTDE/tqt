@@ -194,7 +194,7 @@ SeeAlso: ???
 Feature: TEXTSTREAM
 Section: File I/O
 Requires:
-Name: QTextStream
+Name: TQTextStream
 SeeAlso: ???
 
 Feature: DATASTREAM
@@ -993,7 +993,7 @@ SeeAlso: ???
 Feature: TEXTVIEW
 Section: Widgets
 Requires: TEXTEDIT
-Name: QTextView
+Name: TQTextView
 SeeAlso: ???
 
 Feature: TEXTEDIT
@@ -1090,7 +1090,7 @@ SeeAlso: ???
 Feature: TEXTBROWSER
 Section: Widgets
 Requires: TEXTVIEW MIME
-Name: QTextBrowser
+Name: TQTextBrowser
 SeeAlso: ???
 
 Feature: LISTBOX
@@ -1276,7 +1276,7 @@ SeeAlso: ???
 Feature: TEXTCODECPLUGIN
 Section: Internationalization
 Requires: COMPONENT TEXTCODEC
-Name: QTextCodecPlugin
+Name: TQTextCodecPlugin
 SeeAlso: ???
 
 

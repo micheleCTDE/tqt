@@ -74,7 +74,7 @@
 #include "tqstrlist.h"
 #include "tqptrdict.h"
 #include "ntqfile.h"
-#include "ntqtextstream.h"
+#include "tqtextstream.h"
 #include "ntqsocketdevice.h"
 #include "ntqcleanuphandler.h"
 #include <limits.h>

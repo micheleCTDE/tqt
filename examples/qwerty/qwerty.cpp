@@ -12,14 +12,14 @@
 #include <ntqfile.h>
 #include <ntqfiledialog.h>
 #include <ntqpopupmenu.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqpainter.h>
 #include <ntqmessagebox.h>
 #include <ntqpaintdevicemetrics.h>
 #include <tqptrlist.h>
 #include <ntqfontdialog.h>
 
-#include <ntqtextcodec.h>
+#include <tqtextcodec.h>
 
 const bool no_writing = FALSE;
 

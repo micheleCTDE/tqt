@@ -56,7 +56,7 @@
 #endif
 #include <string.h>
 
-#include "qtextlayout_p.h"
+#include "tqtextlayout_p.h"
 #include "qfontengine_p.h"
 
 #ifndef TQT_NO_TRANSFORMATIONS

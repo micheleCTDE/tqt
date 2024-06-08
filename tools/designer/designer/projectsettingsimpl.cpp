@@ -42,7 +42,7 @@
 #include "workspace.h"
 
 #include <ntqlineedit.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <ntqcheckbox.h>
 #include <ntqfiledialog.h>
 #include <ntqcombobox.h>

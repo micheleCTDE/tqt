@@ -59,7 +59,7 @@
 #include "ntqtimer.h"
 #include "ntqcursor.h"
 #include "ntqapplication.h"
-#include "ntqtextedit.h"
+#include "tqtextedit.h"
 #include "ntqmemarray.h"
 #include "tqptrlist.h"
 #include "ntqvbox.h"

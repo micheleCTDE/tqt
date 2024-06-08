@@ -15,7 +15,7 @@
 #include <ntqapplication.h>
 #include <tqwidgetlist.h>
 #include <ntqlabel.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 
 
 static int windowIdNumber = 5000;

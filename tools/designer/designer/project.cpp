@@ -44,11 +44,11 @@
 #include "outputwindow.h"
 
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqurl.h>
 #include <tqobjectlist.h>
 #include <ntqfeatures.h>
-#include <ntqtextcodec.h>
+#include <tqtextcodec.h>
 #include <tqdom.h>
 #include <ntqmessagebox.h>
 #include <ntqapplication.h>

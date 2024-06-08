@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqxml.h"
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #include "ntqbuffer.h"
 #include "ntqregexp.h"
 #include "tqptrstack.h"

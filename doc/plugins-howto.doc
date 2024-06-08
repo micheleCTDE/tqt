@@ -70,7 +70,7 @@ by default in the standard plugin directory.
 \i \l QStylePlugin
 \i \c{pluginsbase/styles} <sup>*</sup>
 \row
-\i \l QTextCodecPlugin
+\i \l TQTextCodecPlugin
 \i \c{pluginsbase/codecs} <sup>*</sup>
 \row
 \i \l TQWidgetPlugin

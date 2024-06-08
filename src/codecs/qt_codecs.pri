@@ -14,12 +14,12 @@ tools {
 		  $$CODECS_H/ntqjpunicode.h \
 		  $$CODECS_H/ntqrtlcodec.h \
 		  $$CODECS_H/ntqsjiscodec.h \
-		  $$CODECS_H/ntqtextcodec.h \
+		  $$CODECS_H/tqtextcodec.h \
 		  $$CODECS_H/ntqtsciicodec.h \
 		  $$CODECS_H/ntqutfcodec.h \
-		  $$CODECS_P/qtextcodecinterface_p.h \
-		  $$CODECS_H/ntqtextcodecfactory.h \
-		  $$CODECS_H/ntqtextcodecplugin.h
+		  $$CODECS_P/tqtextcodecinterface_p.h \
+		  $$CODECS_H/tqtextcodecfactory.h \
+		  $$CODECS_H/tqtextcodecplugin.h
 
 	SOURCES += \
 #$$CODECS_CPP/qasmocodec.cpp \
@@ -32,11 +32,11 @@ tools {
 		  $$CODECS_CPP/qjpunicode.cpp \
 		  $$CODECS_CPP/qrtlcodec.cpp \
 		  $$CODECS_CPP/qsjiscodec.cpp \
-		  $$CODECS_CPP/qtextcodec.cpp \
+		  $$CODECS_CPP/tqtextcodec.cpp \
 		  $$CODECS_CPP/qtsciicodec.cpp \
 		  $$CODECS_CPP/qutfcodec.cpp \
-		  $$CODECS_CPP/qtextcodecfactory.cpp \
-		  $$CODECS_CPP/qtextcodecplugin.cpp
+		  $$CODECS_CPP/tqtextcodecfactory.cpp \
+		  $$CODECS_CPP/tqtextcodecplugin.cpp
 
 	x11:SOURCES += $$CODECS_CPP/qfontcncodec.cpp  \
 	               $$CODECS_CPP/qfonthkcodec.cpp  \

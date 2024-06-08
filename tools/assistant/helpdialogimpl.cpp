@@ -59,8 +59,8 @@
 #include <ntqsettings.h>
 #include <ntqstatusbar.h>
 #include <ntqtabwidget.h>
-#include <ntqtextbrowser.h>
-#include <ntqtextstream.h>
+#include <tqtextbrowser.h>
+#include <tqtextstream.h>
 #include <ntqtimer.h>
 #include <ntqurl.h>
 #include <ntqvalidator.h>

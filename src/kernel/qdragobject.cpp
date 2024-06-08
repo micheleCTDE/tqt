@@ -46,7 +46,7 @@
 #ifndef TQT_NO_MIME
 
 #include "ntqdragobject.h"
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #include "ntqapplication.h"
 #include "ntqpoint.h"
 #include "tqwidget.h"

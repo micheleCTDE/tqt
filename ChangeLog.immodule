@@ -2001,7 +2001,7 @@
 	    position and call QWidget::sendMouseEventToInputContext()
 	  - (drawContents): Follow API change
 
-	* src/widgets/ntqtextedit.h
+	* src/widgets/tqtextedit.h
 	  - (sendMouseEventToInputContext): New function
 	* src/widgets/qtextedit.cpp
 	  - (QTextEditPrivate::composeMode): New function

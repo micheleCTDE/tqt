@@ -175,7 +175,7 @@ void <a name="f526"></a>MyWidget::initChoices(TQWidget* parent)
 #include &lt;<a href="qbuttongroup-h.html">ntqbuttongroup.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="qsignalmapper-h.html">ntqsignalmapper.h</a>&gt;
-#include &lt;<a href="qtextcodec-h.html">ntqtextcodec.h</a>&gt;
+#include &lt;<a href="tqtextcodec-h.html">tqtextcodec.h</a>&gt;
 #include &lt;stdlib.h&gt;
 
 #if defined(Q_OS_UNIX)
@@ -275,7 +275,7 @@ int main( int argc, char** argv )
             r = 2;
         } else {
             <a href="ntqbuttongroup.html">TQButtonGroup</a> *bg = new <a href="ntqbuttongroup.html">TQButtonGroup</a>(4,TQt::Vertical,"Choose Locales",&amp;dlg);
-<a name="x1949"></a>            <a href="tqstring.html">TQString</a> loc = TQTextCodec::<a href="ntqtextcodec.html#locale">locale</a>();
+<a name="x1949"></a>            <a href="tqstring.html">TQString</a> loc = TQTextCodec::<a href="tqtextcodec.html#locale">locale</a>();
             for ( int i=0; qm[i]; i++ ) {
                 qmb[i] = new <a href="ntqcheckbox.html">TQCheckBox</a>((const char*)qm[i],bg);
                 qmb[i]-&gt;setChecked( loc == qm[i] );

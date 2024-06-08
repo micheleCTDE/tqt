@@ -45,7 +45,7 @@
 
 #include "tqstringlist.h"
 #include "ntqfont.h"
-#include "ntqtextstream.h"
+#include "tqtextstream.h"
 #include "ntqfile.h"
 #include "ntqapplication.h"
 #include "tqmap.h"
@@ -62,7 +62,7 @@
 #include "tqptrdict.h"
 #include "ntqstyle.h"
 #include "ntqcleanuphandler.h"
-#include "qtextengine_p.h"
+#include "tqtextengine_p.h"
 #include <private/qunicodetables_p.h>
 
 #include <stdlib.h>

@@ -35,7 +35,7 @@
 #ifndef KDEVDLG2UI_H
 #define KDEVDLG2UI_H
 
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqfile.h>
 #include <tqstringlist.h>
 

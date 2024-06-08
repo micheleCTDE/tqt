@@ -49,7 +49,7 @@
 #include "ntqcleanuphandler.h"
 
 #include "ntqtranslator.h"
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #include "ntqsessionmanager.h"
 #include "ntqdragobject.h"
 #include "ntqclipboard.h"

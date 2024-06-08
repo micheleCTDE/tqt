@@ -1635,7 +1635,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QTextEdit</name>
+    <name>TQTextEdit</name>
     <message>
       <source>&amp;Undo</source>
       <translation>&amp;Desfés</translation>

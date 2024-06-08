@@ -239,7 +239,7 @@ OutputIterator, in this case a TQTextOStreamIterator:
     list.<a href="tqvaluelist.html#push_back">push_back</a>( 100 );
     list.<a href="tqvaluelist.html#push_back">push_back</a>( 200 );
     list.<a href="tqvaluelist.html#push_back">push_back</a>( 300 );
-    <a href="qtextostream.html">TQTextOStream</a> str( stdout );
+    <a href="tqtextostream.html">TQTextOStream</a> str( stdout );
     tqCopy( list.<a href="tqvaluelist.html#begin">begin</a>(), list.<a href="tqvaluelist.html#end">end</a>(), TQTextOStreamIterator(str) );
 </pre>
  
@@ -287,7 +287,7 @@ as possible. In the above example, you could just as easily print out
 a standard C++ array with tqCopy():
 <p> <pre>
     int arr[] = { 100, 200, 300 };
-    <a href="qtextostream.html">TQTextOStream</a> str( stdout );
+    <a href="tqtextostream.html">TQTextOStream</a> str( stdout );
     tqCopy( arr, arr + 3, TQTextOStreamIterator( str ) ); 
 </pre>
  

@@ -1733,7 +1733,7 @@ nach
     </message>
 </context>
 <context>
-    <name>QTextEdit</name>
+    <name>TQTextEdit</name>
     <message>
         <source>Clear</source>
         <translation>Löschen</translation>

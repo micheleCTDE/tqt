@@ -1,5 +1,5 @@
 #include <ntqlayout.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqfont.h>
 #include "glinfo.h"
 

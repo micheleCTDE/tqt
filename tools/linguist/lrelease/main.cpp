@@ -40,7 +40,7 @@
 #include <ntqregexp.h>
 #include <tqstring.h>
 #include <tqstringlist.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 
 #include <errno.h>
 

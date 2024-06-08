@@ -1899,7 +1899,7 @@ static void indic_attributes(int script, const TQString &text, int from, int len
 //
 // --------------------------------------------------------------------------------------------------------------------------------------------
 
-#include <ntqtextcodec.h>
+#include <tqtextcodec.h>
 #include <ntqlibrary.h>
 
 

@@ -182,14 +182,14 @@ wince-* {
 		   $$KERNEL_CPP/ntqgplugin.h \
 		   $$KERNEL_CPP/tqimageformatplugin.h \
 		   $$STYLES_CPP/ntqstyleplugin.h \
-		   $$CODECS_CPP/ntqtextcodecplugin.h \
+		   $$CODECS_CPP/tqtextcodecplugin.h \
 		   $$WIDGETS_CPP/tqwidgetplugin.h
 
 	SOURCES -= $$TOOLS_CPP/qcomlibrary.cpp \
 		   $$KERNEL_CPP/qgplugin.cpp \
 		   $$KERNEL_CPP/tqimageformatplugin.cpp \
 		   $$STYLES_CPP/qstyleplugin.cpp \
-		   $$CODECS_CPP/qtextcodecplugin.cpp \
+		   $$CODECS_CPP/tqtextcodecplugin.cpp \
 		   $$WIDGETS_CPP/tqwidgetplugin.cpp 
 }
 

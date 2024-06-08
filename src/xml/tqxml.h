@@ -42,7 +42,7 @@
 #define TQXML_H
 
 #ifndef QT_H
-#include "ntqtextstream.h"
+#include "tqtextstream.h"
 #include "ntqfile.h"
 #include "tqstring.h"
 #include "tqstringlist.h"

@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <tqvaluelist.h>
 #include <tqstrlist.h>
 #include <ntqmetaobject.h>

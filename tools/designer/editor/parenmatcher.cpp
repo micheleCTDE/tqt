@@ -34,7 +34,7 @@
 #include "parenmatcher.h"
 #include "paragdata.h"
 
-#include "ntqtextedit.h"
+#include "tqtextedit.h"
 #include <private/qrichtext_p.h>
 #include <ntqapplication.h>
 

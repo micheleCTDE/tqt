@@ -37,7 +37,7 @@
 
 #include <ntqbitmap.h>
 #include <ntqpixmap.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqfile.h>
 #include <ntqpainter.h>
 #ifdef TQ_WS_MAC

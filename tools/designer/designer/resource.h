@@ -35,7 +35,7 @@
 #define RESOURCE_H
 
 #include <tqstring.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqvariant.h>
 #include <tqvaluelist.h>
 #include <tqimage.h>

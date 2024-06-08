@@ -297,7 +297,7 @@ regexptester
     This little application is useful for testing regular expressions.
 
 richtext
-    This example shows the use of QTextView (a read/only QTextEdit
+    This example shows the use of TQTextView (a read/only TQTextEdit
     subclass).
 
 rot13
@@ -368,7 +368,7 @@ tetrix
     work of art.
 
 textedit
-    A simple text editor based on QTextEdit.
+    A simple text editor based on TQTextEdit.
 
 themes
     This examples demonstrates how to draw widgets in different styles

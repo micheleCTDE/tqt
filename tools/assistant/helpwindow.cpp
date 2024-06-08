@@ -48,8 +48,8 @@
 #include <ntqaction.h>
 #include <ntqfileinfo.h>
 #include <ntqevent.h>
-#include <ntqtextstream.h>
-#include <ntqtextcodec.h>
+#include <tqtextstream.h>
+#include <tqtextcodec.h>
 
 #if defined(Q_OS_WIN32)
 #include <windows.h>

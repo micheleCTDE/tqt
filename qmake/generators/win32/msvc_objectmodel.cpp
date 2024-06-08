@@ -38,7 +38,7 @@
 
 #include "msvc_objectmodel.h"
 #include "msvc_vcproj.h"
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <tqstringlist.h>
 #include <ntqfileinfo.h>
 

@@ -37,7 +37,7 @@
 #include <ntqmime.h>
 #include <ntqdir.h>
 #include <ntqfileinfo.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <tqimage.h>
 
 PixmapCollection::PixmapCollection( Project *pro )

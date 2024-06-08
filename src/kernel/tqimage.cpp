@@ -42,7 +42,7 @@
 #include "ntqregexp.h"
 #include "ntqfile.h"
 #include "ntqdatastream.h"
-#include "ntqtextstream.h"
+#include "tqtextstream.h"
 #include "ntqbuffer.h"
 #include "tqptrlist.h"
 #include "ntqasyncimageio.h"

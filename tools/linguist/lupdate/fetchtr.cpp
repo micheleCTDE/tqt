@@ -36,7 +36,7 @@
 #include <ntqfile.h>
 #include <ntqregexp.h>
 #include <tqstring.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <tqvaluestack.h>
 #include <tqxml.h>
 

@@ -44,7 +44,7 @@
 
 #include "ntqfiledialog.h"
 #include "ntqfile.h"
-#include "ntqtextstream.h"
+#include "tqtextstream.h"
 #include "ntqcombobox.h"
 #include "ntqframe.h"
 #include "ntqlabel.h"

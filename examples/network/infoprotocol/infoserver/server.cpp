@@ -7,9 +7,9 @@
 **
 *****************************************************************************/
 
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqpushbutton.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqapplication.h>
 #include <ntqmessagebox.h>
 #include <stdlib.h>

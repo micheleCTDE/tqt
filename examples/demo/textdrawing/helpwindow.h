@@ -11,7 +11,7 @@
 #define HELPWINDOW_H
 
 #include <ntqmainwindow.h>
-#include <ntqtextbrowser.h>
+#include <tqtextbrowser.h>
 #include <tqstringlist.h>
 #include <tqmap.h>
 #include <ntqdir.h>

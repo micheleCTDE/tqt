@@ -17,7 +17,7 @@
 #include <ntqbuttongroup.h>
 #include <ntqpushbutton.h>
 #include <ntqsignalmapper.h>
-#include <ntqtextcodec.h>
+#include <tqtextcodec.h>
 #include <stdlib.h>
 
 #if defined(Q_OS_UNIX)

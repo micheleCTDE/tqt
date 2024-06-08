@@ -53,7 +53,7 @@
 #include "tqptrdict.h" // binary compatibility
 
 #ifndef TQT_NO_TEXTCODEC
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #endif
 
 //#define TQFTPPI_DEBUG

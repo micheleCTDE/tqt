@@ -232,7 +232,7 @@ index; (see \link debug.html Debugging\endlink).
 (Extracts from \c element.h.)
 
 \quotefile chart/element.h
-\skipto QTextStream
+\skipto TQTextStream
 \printline
 \printline
 
@@ -250,7 +250,7 @@ filter the data using a scripting language.
 \printto const
 
 Our implementation of the operators requires the inclusion of \c
-ntqtextstream.h and \c tqstringlist.h. 
+tqtextstream.h and \c tqstringlist.h. 
 
 \printto Element
 

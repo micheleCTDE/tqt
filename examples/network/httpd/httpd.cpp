@@ -12,10 +12,10 @@
 #include <ntqserversocket.h>
 #include <ntqapplication.h>
 #include <ntqmainwindow.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqvbox.h>
 #include <ntqlabel.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqpushbutton.h>
 
 // HttpDaemon is the the class that implements the simple HTTP server.

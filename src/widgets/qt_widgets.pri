@@ -59,9 +59,9 @@ widgets {
 		  $$WIDGETS_H/tqwidgetstack.h \
 		  $$WIDGETS_H/ntqaction.h \
 		  $$WIDGETS_H/ntqdatetimeedit.h \
-		  $$WIDGETS_H/ntqtextview.h \
-		  $$WIDGETS_H/ntqtextbrowser.h \
-		  $$WIDGETS_H/ntqtextedit.h \
+		  $$WIDGETS_H/tqtextview.h \
+		  $$WIDGETS_H/tqtextbrowser.h \
+		  $$WIDGETS_H/tqtextedit.h \
 		  $$WIDGETS_P/tqwidgetinterface_p.h \
 		  $$WIDGETS_H/tqwidgetplugin.h
 
@@ -122,9 +122,9 @@ widgets {
 		  $$WIDGETS_CPP/qaction.cpp \
 		  $$WIDGETS_CPP/qdatetimeedit.cpp \
 		  $$WIDGETS_CPP/qeffects.cpp \
-		  $$WIDGETS_CPP/qtextview.cpp \
-		  $$WIDGETS_CPP/qtextbrowser.cpp \
-		  $$WIDGETS_CPP/qtextedit.cpp \
+		  $$WIDGETS_CPP/tqtextview.cpp \
+		  $$WIDGETS_CPP/tqtextbrowser.cpp \
+		  $$WIDGETS_CPP/tqtextedit.cpp \
 		  $$WIDGETS_CPP/tqwidgetplugin.cpp
    !embedded:mac:SOURCES += $$WIDGETS_CPP/qmenubar_mac.cpp
 }

@@ -52,7 +52,7 @@ output of the command.
 #include &lt;<a href="tqobject-h.html">tqobject.h</a>&gt;
 #include &lt;<a href="qprocess-h.html">ntqprocess.h</a>&gt;
 #include &lt;<a href="qvbox-h.html">ntqvbox.h</a>&gt;
-#include &lt;<a href="qtextview-h.html">ntqtextview.h</a>&gt;
+#include &lt;<a href="tqtextview-h.html">tqtextview.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
@@ -73,14 +73,14 @@ public slots:
 
 private:
     <a href="ntqprocess.html">TQProcess</a> *proc;
-    <a href="ntqtextview.html">TQTextView</a> *output;
+    <a href="tqtextview.html">TQTextView</a> *output;
     <a href="ntqpushbutton.html">TQPushButton</a> *quitButton;
 };
 
 <a name="f204"></a>UicManager::UicManager()
 {
     // Layout
-    output = new <a href="ntqtextview.html">TQTextView</a>( this );
+    output = new <a href="tqtextview.html">TQTextView</a>( this );
     quitButton = new <a href="ntqpushbutton.html">TQPushButton</a>( <a href="tqobject.html#tr">tr</a>("Quit"), this );
     <a href="tqobject.html#connect">connect</a>( quitButton, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()),
             tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
@@ -116,7 +116,7 @@ void <a name="f205"></a>UicManager::readFromStdout()
 {
     // Read and process the data.
     // Bear in mind that the data might be output in chunks.
-<a name="x99"></a><a name="x103"></a>    output-&gt;<a href="ntqtextedit.html#append">append</a>( proc-&gt;<a href="ntqprocess.html#readStdout">readStdout</a>() );
+<a name="x99"></a><a name="x103"></a>    output-&gt;<a href="tqtextedit.html#append">append</a>( proc-&gt;<a href="ntqprocess.html#readStdout">readStdout</a>() );
 }
 
 void <a name="f206"></a>UicManager::scrollToTop()

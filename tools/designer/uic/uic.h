@@ -37,7 +37,7 @@
 #include <tqstring.h>
 #include <tqstringlist.h>
 #include <tqmap.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqpalette.h>
 #include <ntqvariant.h>
 

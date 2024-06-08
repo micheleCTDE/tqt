@@ -12,7 +12,7 @@
 #include <ntqhbox.h>
 #include <ntqhbox.h>
 #include <ntqpushbutton.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqbrush.h>
 #include <ntqapplication.h>
 

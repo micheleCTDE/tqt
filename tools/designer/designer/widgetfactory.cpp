@@ -67,7 +67,7 @@
 #include <ntqlineedit.h>
 #include <ntqspinbox.h>
 #include <ntqmultilineedit.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
 #include <tqwidgetstack.h>
@@ -80,8 +80,8 @@
 #include <ntqslider.h>
 #include <ntqdial.h>
 #include <ntqprogressbar.h>
-#include <ntqtextview.h>
-#include <ntqtextbrowser.h>
+#include <tqtextview.h>
+#include <tqtextbrowser.h>
 #include <ntqframe.h>
 #include <ntqmetaobject.h>
 #include <tqwidgetstack.h>

@@ -49,10 +49,10 @@ body { background: #ffffff; color: black; }
 #include "ntqdir.h"
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qtextview-h.html">ntqtextview.h</a>&gt;
+#include &lt;<a href="tqtextview-h.html">tqtextview.h</a>&gt;
 #include &lt;<a href="qfileinfo-h.html">ntqfileinfo.h</a>&gt;
 #include &lt;<a href="qfile-h.html">ntqfile.h</a>&gt;
-#include &lt;<a href="qtextstream-h.html">ntqtextstream.h</a>&gt;
+#include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
 #include &lt;<a href="qhbox-h.html">ntqhbox.h</a>&gt;
 #include &lt;<a href="qspinbox-h.html">ntqspinbox.h</a>&gt;
 #include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
@@ -64,7 +64,7 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="qtoolbutton-h.html">ntqtoolbutton.h</a>&gt;
 #include &lt;<a href="qfile-h.html">ntqfile.h</a>&gt;
-#include &lt;<a href="qtextstream-h.html">ntqtextstream.h</a>&gt;
+#include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
 #include &lt;<a href="qtooltip-h.html">ntqtooltip.h</a>&gt;
 
 #include &lt;stdlib.h&gt;
@@ -147,8 +147,8 @@ void <a name="f496"></a>PixmapView::setPixmap( const <a href="ntqpixmap.html">TQ
     : <a href="tqwidgetstack.html">TQWidgetStack</a>( parent )
 {
     normalText = new <a href="ntqmultilineedit.html">TQMultiLineEdit</a>( this );
-<a name="x1845"></a>    normalText-&gt;<a href="ntqtextedit.html#setReadOnly">setReadOnly</a>( TRUE );
-    html = new <a href="ntqtextview.html">TQTextView</a>( this );
+<a name="x1845"></a>    normalText-&gt;<a href="tqtextedit.html#setReadOnly">setReadOnly</a>( TRUE );
+    html = new <a href="tqtextview.html">TQTextView</a>( this );
     pixmap = new PixmapView( this );
     <a href="tqwidgetstack.html#raiseWidget">raiseWidget</a>( normalText );
 }
@@ -159,7 +159,7 @@ void <a name="f498"></a>Preview::showPreview( const <a href="ntqurl.html">TQUrl<
 <a name="x1850"></a>        <a href="tqstring.html">TQString</a> path = u.<a href="ntqurl.html#path">path</a>();
         <a href="ntqfileinfo.html">TQFileInfo</a> fi( path );
 <a name="x1825"></a><a name="x1824"></a>        if ( fi.<a href="ntqfileinfo.html#isFile">isFile</a>() &amp;&amp; (int)fi.<a href="ntqfileinfo.html#size">size</a>() &gt; size * 1000 ) {
-<a name="x1846"></a>            normalText-&gt;<a href="ntqtextedit.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>( "The File\n%1\nis too large, so I don't show it!" ).arg( path ) );
+<a name="x1846"></a>            normalText-&gt;<a href="tqtextedit.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>( "The File\n%1\nis too large, so I don't show it!" ).arg( path ) );
             <a href="tqwidgetstack.html#raiseWidget">raiseWidget</a>( normalText );
             return;
         }
@@ -169,29 +169,29 @@ void <a name="f498"></a>Preview::showPreview( const <a href="ntqurl.html">TQUrl<
             if ( fi.<a href="ntqfileinfo.html#isFile">isFile</a>() ) {
                 <a href="ntqfile.html">TQFile</a> f( path );
 <a name="x1815"></a>                if ( f.<a href="ntqfile.html#open">open</a>( <a href="ntqfile.html#open">IO_ReadOnly</a> ) ) {
-                    <a href="ntqtextstream.html">TQTextStream</a> ts( &amp;f );
-<a name="x1847"></a>                    <a href="tqstring.html">TQString</a> text = ts.<a href="ntqtextstream.html#read">read</a>();
+                    <a href="tqtextstream.html">TQTextStream</a> ts( &amp;f );
+<a name="x1847"></a>                    <a href="tqstring.html">TQString</a> text = ts.<a href="tqtextstream.html#read">read</a>();
 <a name="x1814"></a>                    f.<a href="ntqfile.html#close">close</a>();
 <a name="x1823"></a>                    if ( fi.<a href="ntqfileinfo.html#extension">extension</a>().lower().contains( "htm" ) ) {
-<a name="x1844"></a><a name="x1843"></a>                        <a href="tqstring.html">TQString</a> url = html-&gt;<a href="ntqtextedit.html#mimeSourceFactory">mimeSourceFactory</a>()-&gt;makeAbsolute( path, html-&gt;<a href="ntqtextedit.html#context">context</a>() );
-                        html-&gt;<a href="ntqtextedit.html#setText">setText</a>( text, url );
+<a name="x1844"></a><a name="x1843"></a>                        <a href="tqstring.html">TQString</a> url = html-&gt;<a href="tqtextedit.html#mimeSourceFactory">mimeSourceFactory</a>()-&gt;makeAbsolute( path, html-&gt;<a href="tqtextedit.html#context">context</a>() );
+                        html-&gt;<a href="tqtextedit.html#setText">setText</a>( text, url );
                         raiseWidget( html );
                         return;
                     } else {
-                        normalText-&gt;<a href="ntqtextedit.html#setText">setText</a>( text );
+                        normalText-&gt;<a href="tqtextedit.html#setText">setText</a>( text );
                         raiseWidget( normalText );
                         return;
                     }
                 }
             }
-            normalText-&gt;<a href="ntqtextedit.html#setText">setText</a>( <a href="tqstring.html#TQString-null">TQString::null</a> );
+            normalText-&gt;<a href="tqtextedit.html#setText">setText</a>( <a href="tqstring.html#TQString-null">TQString::null</a> );
             raiseWidget( normalText );
         } else {
             pixmap-&gt;setPixmap( pix );
             raiseWidget( pixmap );
         }
     } else {
-        normalText-&gt;<a href="ntqtextedit.html#setText">setText</a>( "I only show local files!" );
+        normalText-&gt;<a href="tqtextedit.html#setText">setText</a>( "I only show local files!" );
         raiseWidget( normalText );
     }
 }

@@ -116,7 +116,7 @@
 #include <ntqaccel.h>
 #include <ntqtooltip.h>
 #include <ntqsizegrip.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqassistantclient.h>
 #include <stdlib.h>
 

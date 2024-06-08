@@ -43,7 +43,7 @@
 #ifndef TQT_NO_NETWORKPROTOCOL_HTTP
 
 #include "ntqsocket.h"
-#include "ntqtextstream.h"
+#include "tqtextstream.h"
 #include "tqmap.h"
 #include "tqstring.h"
 #include "tqstringlist.h"

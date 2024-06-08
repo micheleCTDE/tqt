@@ -10,7 +10,7 @@
 #include <ntqevent.h>
 #include <ntqlabel.h>
 #include <ntqcstring.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqfile.h>
 
 #include <stdio.h>

@@ -39,7 +39,7 @@
 #include <ntqframe.h>
 #include <ntqmessagebox.h>
 #include <ntqregexp.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 
 /*
   Possible improvements:

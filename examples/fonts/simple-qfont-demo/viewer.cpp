@@ -2,7 +2,7 @@
 #include "viewer.h"
 #include <tqstring.h>
 #include <tqstringlist.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqpushbutton.h>
 #include <ntqlayout.h>
 

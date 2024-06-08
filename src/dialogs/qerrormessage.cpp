@@ -51,7 +51,7 @@
 #include "ntqpushbutton.h"
 #include "tqstringlist.h"
 #include "ntqstylesheet.h"
-#include "ntqtextview.h"
+#include "tqtextview.h"
 
 #include <stdio.h>
 #include <stdlib.h>

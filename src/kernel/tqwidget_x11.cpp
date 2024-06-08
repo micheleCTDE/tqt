@@ -47,7 +47,7 @@
 #include "tqimage.h"
 #include "tqobjectlist.h"
 #include "ntqlayout.h"
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #include "ntqdatetime.h"
 #include "ntqcursor.h"
 #include "qt_x11_p.h"
@@ -3055,7 +3055,7 @@ void TQWidget::destroyInputContext()
 
 /*!
     This function is called when text widgets need to be neutral state to
-    execute text operations properly. See qlineedit.cpp and qtextedit.cpp as
+    execute text operations properly. See qlineedit.cpp and tqtextedit.cpp as
     example.
 
     Ordinary reset that along with changing focus to another widget,

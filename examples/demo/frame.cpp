@@ -21,7 +21,7 @@
 #include <ntqsignalmapper.h>
 #include <ntqdict.h>
 #include <ntqdir.h>
-#include <ntqtextcodec.h>
+#include <tqtextcodec.h>
 #include <stdlib.h>
 #include <ntqbuttongroup.h>
 #include <ntqtoolbutton.h>

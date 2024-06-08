@@ -52,7 +52,7 @@
 #include <ntqstatusbar.h>
 #include <ntqsettings.h>
 #include <ntqmessagebox.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqstyle.h>
 
 #include <stdlib.h>

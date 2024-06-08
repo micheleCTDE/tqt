@@ -8,7 +8,7 @@
 
 #include <ntqapplication.h>
 #include <tqstring.h>
-#include <ntqtextcodec.h>
+#include <tqtextcodec.h>
 #include <ntqtranslator.h>
 
 int main( int argc, char **argv )

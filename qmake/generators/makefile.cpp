@@ -41,7 +41,7 @@
 #include "meta.h"
 #include <ntqdir.h>
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqregexp.h>
 #include <ntqdict.h>
 #if defined(Q_OS_UNIX)

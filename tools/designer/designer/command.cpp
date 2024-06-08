@@ -54,7 +54,7 @@
 #include <ntqmessagebox.h>
 #include <ntqlistbox.h>
 #include <ntqiconview.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <tqptrstack.h>
 #include <ntqheader.h>
 #include <ntqsplitter.h>

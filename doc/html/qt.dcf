@@ -7888,302 +7888,302 @@
     <section ref="qtabwidget-members.html" title="List of All Member Functions"/>
     <section ref="qtabwidget-h.html" title="Header File"/>
 </section>
-<section ref="ntqtextbrowser.html" title="QTextBrowser Class Reference">
-    <keyword ref="ntqtextbrowser.html">QTextBrowser</keyword>
-    <keyword ref="ntqtextbrowser.html#anchorClicked">anchorClicked</keyword>
-    <keyword ref="ntqtextbrowser.html#backward">backward</keyword>
-    <keyword ref="ntqtextbrowser.html#backwardAvailable">backwardAvailable</keyword>
-    <keyword ref="ntqtextbrowser.html#forward">forward</keyword>
-    <keyword ref="ntqtextbrowser.html#forwardAvailable">forwardAvailable</keyword>
-    <keyword ref="ntqtextbrowser.html#highlighted">highlighted</keyword>
-    <keyword ref="ntqtextbrowser.html#home">home</keyword>
-    <keyword ref="ntqtextbrowser.html#keyPressEvent">keyPressEvent</keyword>
-    <keyword ref="ntqtextbrowser.html#linkClicked">linkClicked</keyword>
-    <keyword ref="ntqtextbrowser.html#modified-prop">modified</keyword>
-    <keyword ref="ntqtextbrowser.html#overwriteMode-prop">overwriteMode</keyword>
-    <keyword ref="ntqtextbrowser.html#readOnly-prop">readOnly</keyword>
-    <keyword ref="ntqtextbrowser.html#reload">reload</keyword>
-    <keyword ref="ntqtextbrowser.html#setSource">setSource</keyword>
-    <keyword ref="ntqtextbrowser.html#setText">setText</keyword>
-    <keyword ref="ntqtextbrowser.html#source">source</keyword>
-    <keyword ref="ntqtextbrowser.html#source-prop">source</keyword>
-    <keyword ref="ntqtextbrowser.html#sourceChanged">sourceChanged</keyword>
-    <keyword ref="ntqtextbrowser.html#undoDepth-prop">undoDepth</keyword>
-    <keyword ref="ntqtextbrowser.html#undoRedoEnabled-prop">undoRedoEnabled</keyword>
-    <section ref="qtextbrowser-members.html" title="List of All Member Functions"/>
-    <section ref="qtextbrowser-h.html" title="Header File"/>
+<section ref="tqtextbrowser.html" title="TQTextBrowser Class Reference">
+    <keyword ref="tqtextbrowser.html">TQTextBrowser</keyword>
+    <keyword ref="tqtextbrowser.html#anchorClicked">anchorClicked</keyword>
+    <keyword ref="tqtextbrowser.html#backward">backward</keyword>
+    <keyword ref="tqtextbrowser.html#backwardAvailable">backwardAvailable</keyword>
+    <keyword ref="tqtextbrowser.html#forward">forward</keyword>
+    <keyword ref="tqtextbrowser.html#forwardAvailable">forwardAvailable</keyword>
+    <keyword ref="tqtextbrowser.html#highlighted">highlighted</keyword>
+    <keyword ref="tqtextbrowser.html#home">home</keyword>
+    <keyword ref="tqtextbrowser.html#keyPressEvent">keyPressEvent</keyword>
+    <keyword ref="tqtextbrowser.html#linkClicked">linkClicked</keyword>
+    <keyword ref="tqtextbrowser.html#modified-prop">modified</keyword>
+    <keyword ref="tqtextbrowser.html#overwriteMode-prop">overwriteMode</keyword>
+    <keyword ref="tqtextbrowser.html#readOnly-prop">readOnly</keyword>
+    <keyword ref="tqtextbrowser.html#reload">reload</keyword>
+    <keyword ref="tqtextbrowser.html#setSource">setSource</keyword>
+    <keyword ref="tqtextbrowser.html#setText">setText</keyword>
+    <keyword ref="tqtextbrowser.html#source">source</keyword>
+    <keyword ref="tqtextbrowser.html#source-prop">source</keyword>
+    <keyword ref="tqtextbrowser.html#sourceChanged">sourceChanged</keyword>
+    <keyword ref="tqtextbrowser.html#undoDepth-prop">undoDepth</keyword>
+    <keyword ref="tqtextbrowser.html#undoRedoEnabled-prop">undoRedoEnabled</keyword>
+    <section ref="tqtextbrowser-members.html" title="List of All Member Functions"/>
+    <section ref="tqtextbrowser-h.html" title="Header File"/>
 </section>
-<section ref="ntqtextcodec.html" title="QTextCodec Class Reference">
-    <keyword ref="ntqtextcodec.html">QTextCodec</keyword>
-    <keyword ref="ntqtextcodec.html#canEncode">canEncode</keyword>
-    <keyword ref="ntqtextcodec.html#codecForCStrings">codecForCStrings</keyword>
-    <keyword ref="ntqtextcodec.html#codecForContent">codecForContent</keyword>
-    <keyword ref="ntqtextcodec.html#codecForIndex">codecForIndex</keyword>
-    <keyword ref="ntqtextcodec.html#codecForLocale">codecForLocale</keyword>
-    <keyword ref="ntqtextcodec.html#codecForMib">codecForMib</keyword>
-    <keyword ref="ntqtextcodec.html#codecForName">codecForName</keyword>
-    <keyword ref="ntqtextcodec.html#codecForTr">codecForTr</keyword>
-    <keyword ref="ntqtextcodec.html#deleteAllCodecs">deleteAllCodecs</keyword>
-    <keyword ref="ntqtextcodec.html#fromUnicode">fromUnicode</keyword>
-    <keyword ref="ntqtextcodec.html#heuristicContentMatch">heuristicContentMatch</keyword>
-    <keyword ref="ntqtextcodec.html#heuristicNameMatch">heuristicNameMatch</keyword>
-    <keyword ref="ntqtextcodec.html#loadCharmap">loadCharmap</keyword>
-    <keyword ref="ntqtextcodec.html#loadCharmapFile">loadCharmapFile</keyword>
-    <keyword ref="ntqtextcodec.html#locale">locale</keyword>
-    <keyword ref="ntqtextcodec.html#makeDecoder">makeDecoder</keyword>
-    <keyword ref="ntqtextcodec.html#makeEncoder">makeEncoder</keyword>
-    <keyword ref="ntqtextcodec.html#mibEnum">mibEnum</keyword>
-    <keyword ref="ntqtextcodec.html#mimeName">mimeName</keyword>
-    <keyword ref="ntqtextcodec.html#name">name</keyword>
-    <keyword ref="ntqtextcodec.html#setCodecForCStrings">setCodecForCStrings</keyword>
-    <keyword ref="ntqtextcodec.html#setCodecForLocale">setCodecForLocale</keyword>
-    <keyword ref="ntqtextcodec.html#setCodecForTr">setCodecForTr</keyword>
-    <keyword ref="ntqtextcodec.html#simpleHeuristicNameMatch">simpleHeuristicNameMatch</keyword>
-    <keyword ref="ntqtextcodec.html#toUnicode">toUnicode</keyword>
-    <keyword ref="ntqtextcodec.html#~QTextCodec">~QTextCodec</keyword>
-    <section ref="qtextcodec-members.html" title="List of All Member Functions"/>
-    <section ref="qtextcodec-h.html" title="Header File"/>
+<section ref="tqtextcodec.html" title="TQTextCodec Class Reference">
+    <keyword ref="tqtextcodec.html">TQTextCodec</keyword>
+    <keyword ref="tqtextcodec.html#canEncode">canEncode</keyword>
+    <keyword ref="tqtextcodec.html#codecForCStrings">codecForCStrings</keyword>
+    <keyword ref="tqtextcodec.html#codecForContent">codecForContent</keyword>
+    <keyword ref="tqtextcodec.html#codecForIndex">codecForIndex</keyword>
+    <keyword ref="tqtextcodec.html#codecForLocale">codecForLocale</keyword>
+    <keyword ref="tqtextcodec.html#codecForMib">codecForMib</keyword>
+    <keyword ref="tqtextcodec.html#codecForName">codecForName</keyword>
+    <keyword ref="tqtextcodec.html#codecForTr">codecForTr</keyword>
+    <keyword ref="tqtextcodec.html#deleteAllCodecs">deleteAllCodecs</keyword>
+    <keyword ref="tqtextcodec.html#fromUnicode">fromUnicode</keyword>
+    <keyword ref="tqtextcodec.html#heuristicContentMatch">heuristicContentMatch</keyword>
+    <keyword ref="tqtextcodec.html#heuristicNameMatch">heuristicNameMatch</keyword>
+    <keyword ref="tqtextcodec.html#loadCharmap">loadCharmap</keyword>
+    <keyword ref="tqtextcodec.html#loadCharmapFile">loadCharmapFile</keyword>
+    <keyword ref="tqtextcodec.html#locale">locale</keyword>
+    <keyword ref="tqtextcodec.html#makeDecoder">makeDecoder</keyword>
+    <keyword ref="tqtextcodec.html#makeEncoder">makeEncoder</keyword>
+    <keyword ref="tqtextcodec.html#mibEnum">mibEnum</keyword>
+    <keyword ref="tqtextcodec.html#mimeName">mimeName</keyword>
+    <keyword ref="tqtextcodec.html#name">name</keyword>
+    <keyword ref="tqtextcodec.html#setCodecForCStrings">setCodecForCStrings</keyword>
+    <keyword ref="tqtextcodec.html#setCodecForLocale">setCodecForLocale</keyword>
+    <keyword ref="tqtextcodec.html#setCodecForTr">setCodecForTr</keyword>
+    <keyword ref="tqtextcodec.html#simpleHeuristicNameMatch">simpleHeuristicNameMatch</keyword>
+    <keyword ref="tqtextcodec.html#toUnicode">toUnicode</keyword>
+    <keyword ref="tqtextcodec.html#~TQTextCodec">~TQTextCodec</keyword>
+    <section ref="tqtextcodec-members.html" title="List of All Member Functions"/>
+    <section ref="tqtextcodec-h.html" title="Header File"/>
 </section>
-<section ref="ntqtextcodecplugin.html" title="QTextCodecPlugin Class Reference">
-    <keyword ref="ntqtextcodecplugin.html">QTextCodecPlugin</keyword>
-    <keyword ref="ntqtextcodecplugin.html#createForMib">createForMib</keyword>
-    <keyword ref="ntqtextcodecplugin.html#createForName">createForName</keyword>
-    <keyword ref="ntqtextcodecplugin.html#mibEnums">mibEnums</keyword>
-    <keyword ref="ntqtextcodecplugin.html#names">names</keyword>
-    <keyword ref="ntqtextcodecplugin.html#~QTextCodecPlugin">~QTextCodecPlugin</keyword>
-    <section ref="qtextcodecplugin-members.html" title="List of All Member Functions"/>
-    <section ref="qtextcodecplugin-h.html" title="Header File"/>
+<section ref="tqtextcodecplugin.html" title="TQTextCodecPlugin Class Reference">
+    <keyword ref="tqtextcodecplugin.html">TQTextCodecPlugin</keyword>
+    <keyword ref="tqtextcodecplugin.html#createForMib">createForMib</keyword>
+    <keyword ref="tqtextcodecplugin.html#createForName">createForName</keyword>
+    <keyword ref="tqtextcodecplugin.html#mibEnums">mibEnums</keyword>
+    <keyword ref="tqtextcodecplugin.html#names">names</keyword>
+    <keyword ref="tqtextcodecplugin.html#~TQTextCodecPlugin">~TQTextCodecPlugin</keyword>
+    <section ref="tqtextcodecplugin-members.html" title="List of All Member Functions"/>
+    <section ref="tqtextcodecplugin-h.html" title="Header File"/>
 </section>
-<section ref="qtextdecoder.html" title="QTextDecoder Class Reference">
-    <keyword ref="qtextdecoder.html">QTextDecoder</keyword>
-    <keyword ref="qtextdecoder.html#toUnicode">toUnicode</keyword>
-    <keyword ref="qtextdecoder.html#~QTextDecoder">~QTextDecoder</keyword>
-    <section ref="qtextdecoder-members.html" title="List of All Member Functions"/>
-    <section ref="qtextcodec-h.html" title="Header File"/>
+<section ref="tqtextdecoder.html" title="TQTextDecoder Class Reference">
+    <keyword ref="tqtextdecoder.html">TQTextDecoder</keyword>
+    <keyword ref="tqtextdecoder.html#toUnicode">toUnicode</keyword>
+    <keyword ref="tqtextdecoder.html#~TQTextDecoder">~TQTextDecoder</keyword>
+    <section ref="tqtextdecoder-members.html" title="List of All Member Functions"/>
+    <section ref="tqtextcodec-h.html" title="Header File"/>
 </section>
-<section ref="qtextdrag.html" title="QTextDrag Class Reference">
-    <keyword ref="qtextdrag.html">QTextDrag</keyword>
-    <keyword ref="qtextdrag.html#canDecode">canDecode</keyword>
-    <keyword ref="qtextdrag.html#decode">decode</keyword>
-    <keyword ref="qtextdrag.html#setSubtype">setSubtype</keyword>
-    <keyword ref="qtextdrag.html#setText">setText</keyword>
-    <keyword ref="qtextdrag.html#~QTextDrag">~QTextDrag</keyword>
-    <section ref="qtextdrag-members.html" title="List of All Member Functions"/>
+<section ref="tqtextdrag.html" title="TQTextDrag Class Reference">
+    <keyword ref="tqtextdrag.html">TQTextDrag</keyword>
+    <keyword ref="tqtextdrag.html#canDecode">canDecode</keyword>
+    <keyword ref="tqtextdrag.html#decode">decode</keyword>
+    <keyword ref="tqtextdrag.html#setSubtype">setSubtype</keyword>
+    <keyword ref="tqtextdrag.html#setText">setText</keyword>
+    <keyword ref="tqtextdrag.html#~TQTextDrag">~TQTextDrag</keyword>
+    <section ref="tqtextdrag-members.html" title="List of All Member Functions"/>
     <section ref="qdragobject-h.html" title="Header File"/>
 </section>
-<section ref="ntqtextedit.html" title="QTextEdit Class Reference">
-    <keyword ref="ntqtextedit.html">QTextEdit</keyword>
-    <keyword ref="ntqtextedit.html#AutoFormatting">AutoFormatting</keyword>
-    <keyword ref="ntqtextedit.html#CursorAction">CursorAction</keyword>
-    <keyword ref="ntqtextedit.html#KeyboardAction">KeyboardAction</keyword>
-    <keyword ref="ntqtextedit.html#VerticalAlignment">VerticalAlignment</keyword>
-    <keyword ref="ntqtextedit.html#WordWrap">WordWrap</keyword>
-    <keyword ref="ntqtextedit.html#WrapPolicy">WrapPolicy</keyword>
-    <keyword ref="ntqtextedit.html#alignment">alignment</keyword>
-    <keyword ref="ntqtextedit.html#anchorAt">anchorAt</keyword>
-    <keyword ref="ntqtextedit.html#append">append</keyword>
-    <keyword ref="ntqtextedit.html#autoFormatting">autoFormatting</keyword>
-    <keyword ref="ntqtextedit.html#autoFormatting-prop">autoFormatting</keyword>
-    <keyword ref="ntqtextedit.html#bold">bold</keyword>
-    <keyword ref="ntqtextedit.html#charAt">charAt</keyword>
-    <keyword ref="ntqtextedit.html#clear">clear</keyword>
-    <keyword ref="ntqtextedit.html#clearParagraphBackground">clearParagraphBackground</keyword>
-    <keyword ref="ntqtextedit.html#clicked">clicked</keyword>
-    <keyword ref="ntqtextedit.html#color">color</keyword>
-    <keyword ref="ntqtextedit.html#context">context</keyword>
-    <keyword ref="ntqtextedit.html#copy">copy</keyword>
-    <keyword ref="ntqtextedit.html#copyAvailable">copyAvailable</keyword>
-    <keyword ref="ntqtextedit.html#createPopupMenu">createPopupMenu</keyword>
-    <keyword ref="ntqtextedit.html#currentAlignmentChanged">currentAlignmentChanged</keyword>
-    <keyword ref="ntqtextedit.html#currentColorChanged">currentColorChanged</keyword>
-    <keyword ref="ntqtextedit.html#currentFont">currentFont</keyword>
-    <keyword ref="ntqtextedit.html#currentFontChanged">currentFontChanged</keyword>
-    <keyword ref="ntqtextedit.html#currentVerticalAlignmentChanged">currentVerticalAlignmentChanged</keyword>
-    <keyword ref="ntqtextedit.html#cursorPositionChanged">cursorPositionChanged</keyword>
-    <keyword ref="ntqtextedit.html#cut">cut</keyword>
-    <keyword ref="ntqtextedit.html#del">del</keyword>
-    <keyword ref="ntqtextedit.html#doKeyboardAction">doKeyboardAction</keyword>
-    <keyword ref="ntqtextedit.html#documentTitle">documentTitle</keyword>
-    <keyword ref="ntqtextedit.html#documentTitle-prop">documentTitle</keyword>
-    <keyword ref="ntqtextedit.html#doubleClicked">doubleClicked</keyword>
-    <keyword ref="ntqtextedit.html#ensureCursorVisible">ensureCursorVisible</keyword>
-    <keyword ref="ntqtextedit.html#family">family</keyword>
-    <keyword ref="ntqtextedit.html#find">find</keyword>
-    <keyword ref="ntqtextedit.html#focusNextPrevChild">focusNextPrevChild</keyword>
-    <keyword ref="ntqtextedit.html#getCursorPosition">getCursorPosition</keyword>
-    <keyword ref="ntqtextedit.html#getSelection">getSelection</keyword>
-    <keyword ref="ntqtextedit.html#hasSelectedText">hasSelectedText</keyword>
-    <keyword ref="ntqtextedit.html#hasSelectedText-prop">hasSelectedText</keyword>
-    <keyword ref="ntqtextedit.html#heightForWidth">heightForWidth</keyword>
-    <keyword ref="ntqtextedit.html#insert">insert</keyword>
-    <keyword ref="ntqtextedit.html#insertAt">insertAt</keyword>
-    <keyword ref="ntqtextedit.html#insertParagraph">insertParagraph</keyword>
-    <keyword ref="ntqtextedit.html#isModified">isModified</keyword>
-    <keyword ref="ntqtextedit.html#isOverwriteMode">isOverwriteMode</keyword>
-    <keyword ref="ntqtextedit.html#isReadOnly">isReadOnly</keyword>
-    <keyword ref="ntqtextedit.html#isRedoAvailable">isRedoAvailable</keyword>
-    <keyword ref="ntqtextedit.html#isUndoAvailable">isUndoAvailable</keyword>
-    <keyword ref="ntqtextedit.html#isUndoRedoEnabled">isUndoRedoEnabled</keyword>
-    <keyword ref="ntqtextedit.html#italic">italic</keyword>
-    <keyword ref="ntqtextedit.html#keyPressEvent">keyPressEvent</keyword>
-    <keyword ref="ntqtextedit.html#length">length</keyword>
-    <keyword ref="ntqtextedit.html#length-prop">length</keyword>
-    <keyword ref="ntqtextedit.html#lineOfChar">lineOfChar</keyword>
-    <keyword ref="ntqtextedit.html#lines">lines</keyword>
-    <keyword ref="ntqtextedit.html#linesOfParagraph">linesOfParagraph</keyword>
-    <keyword ref="ntqtextedit.html#linkUnderline">linkUnderline</keyword>
-    <keyword ref="ntqtextedit.html#linkUnderline-prop">linkUnderline</keyword>
-    <keyword ref="ntqtextedit.html#maxLogLines">maxLogLines</keyword>
-    <keyword ref="ntqtextedit.html#mimeSourceFactory">mimeSourceFactory</keyword>
-    <keyword ref="ntqtextedit.html#modificationChanged">modificationChanged</keyword>
-    <keyword ref="ntqtextedit.html#modified-prop">modified</keyword>
-    <keyword ref="ntqtextedit.html#moveCursor">moveCursor</keyword>
-    <keyword ref="ntqtextedit.html#optimCheckLimit">optimCheckLimit</keyword>
-    <keyword ref="ntqtextedit.html#overwriteMode-prop">overwriteMode</keyword>
-    <keyword ref="ntqtextedit.html#paper">paper</keyword>
-    <keyword ref="ntqtextedit.html#paper-prop">paper</keyword>
-    <keyword ref="ntqtextedit.html#paragraphAt">paragraphAt</keyword>
-    <keyword ref="ntqtextedit.html#paragraphBackgroundColor">paragraphBackgroundColor</keyword>
-    <keyword ref="ntqtextedit.html#paragraphLength">paragraphLength</keyword>
-    <keyword ref="ntqtextedit.html#paragraphRect">paragraphRect</keyword>
-    <keyword ref="ntqtextedit.html#paragraphs">paragraphs</keyword>
-    <keyword ref="ntqtextedit.html#paste">paste</keyword>
-    <keyword ref="ntqtextedit.html#pasteSpecial">pasteSpecial</keyword>
-    <keyword ref="ntqtextedit.html#pasteSubType">pasteSubType</keyword>
-    <keyword ref="ntqtextedit.html#placeCursor">placeCursor</keyword>
-    <keyword ref="ntqtextedit.html#pointSize">pointSize</keyword>
-    <keyword ref="ntqtextedit.html#readOnly-prop">readOnly</keyword>
-    <keyword ref="ntqtextedit.html#redo">redo</keyword>
-    <keyword ref="ntqtextedit.html#redoAvailable">redoAvailable</keyword>
-    <keyword ref="ntqtextedit.html#removeParagraph">removeParagraph</keyword>
-    <keyword ref="ntqtextedit.html#removeSelectedText">removeSelectedText</keyword>
-    <keyword ref="ntqtextedit.html#removeSelection">removeSelection</keyword>
-    <keyword ref="ntqtextedit.html#repaintChanged">repaintChanged</keyword>
-    <keyword ref="ntqtextedit.html#returnPressed">returnPressed</keyword>
-    <keyword ref="ntqtextedit.html#scrollToAnchor">scrollToAnchor</keyword>
-    <keyword ref="ntqtextedit.html#scrollToBottom">scrollToBottom</keyword>
-    <keyword ref="ntqtextedit.html#selectAll">selectAll</keyword>
-    <keyword ref="ntqtextedit.html#selectedText">selectedText</keyword>
-    <keyword ref="ntqtextedit.html#selectedText-prop">selectedText</keyword>
-    <keyword ref="ntqtextedit.html#selectionChanged">selectionChanged</keyword>
-    <keyword ref="ntqtextedit.html#setAlignment">setAlignment</keyword>
-    <keyword ref="ntqtextedit.html#setAutoFormatting">setAutoFormatting</keyword>
-    <keyword ref="ntqtextedit.html#setBold">setBold</keyword>
-    <keyword ref="ntqtextedit.html#setColor">setColor</keyword>
-    <keyword ref="ntqtextedit.html#setCurrentFont">setCurrentFont</keyword>
-    <keyword ref="ntqtextedit.html#setCursorPosition">setCursorPosition</keyword>
-    <keyword ref="ntqtextedit.html#setFamily">setFamily</keyword>
-    <keyword ref="ntqtextedit.html#setItalic">setItalic</keyword>
-    <keyword ref="ntqtextedit.html#setLinkUnderline">setLinkUnderline</keyword>
-    <keyword ref="ntqtextedit.html#setMaxLogLines">setMaxLogLines</keyword>
-    <keyword ref="ntqtextedit.html#setMimeSourceFactory">setMimeSourceFactory</keyword>
-    <keyword ref="ntqtextedit.html#setModified">setModified</keyword>
-    <keyword ref="ntqtextedit.html#setOverwriteMode">setOverwriteMode</keyword>
-    <keyword ref="ntqtextedit.html#setPaper">setPaper</keyword>
-    <keyword ref="ntqtextedit.html#setParagraphBackgroundColor">setParagraphBackgroundColor</keyword>
-    <keyword ref="ntqtextedit.html#setPointSize">setPointSize</keyword>
-    <keyword ref="ntqtextedit.html#setReadOnly">setReadOnly</keyword>
-    <keyword ref="ntqtextedit.html#setSelection">setSelection</keyword>
-    <keyword ref="ntqtextedit.html#setSelectionAttributes">setSelectionAttributes</keyword>
-    <keyword ref="ntqtextedit.html#setStyleSheet">setStyleSheet</keyword>
-    <keyword ref="ntqtextedit.html#setTabChangesFocus">setTabChangesFocus</keyword>
-    <keyword ref="ntqtextedit.html#setTabStopWidth">setTabStopWidth</keyword>
-    <keyword ref="ntqtextedit.html#setText">setText</keyword>
-    <keyword ref="ntqtextedit.html#setTextFormat">setTextFormat</keyword>
-    <keyword ref="ntqtextedit.html#setUnderline">setUnderline</keyword>
-    <keyword ref="ntqtextedit.html#setUndoDepth">setUndoDepth</keyword>
-    <keyword ref="ntqtextedit.html#setUndoRedoEnabled">setUndoRedoEnabled</keyword>
-    <keyword ref="ntqtextedit.html#setVerticalAlignment">setVerticalAlignment</keyword>
-    <keyword ref="ntqtextedit.html#setWordWrap">setWordWrap</keyword>
-    <keyword ref="ntqtextedit.html#setWrapColumnOrWidth">setWrapColumnOrWidth</keyword>
-    <keyword ref="ntqtextedit.html#setWrapPolicy">setWrapPolicy</keyword>
-    <keyword ref="ntqtextedit.html#styleSheet">styleSheet</keyword>
-    <keyword ref="ntqtextedit.html#sync">sync</keyword>
-    <keyword ref="ntqtextedit.html#syntaxHighlighter">syntaxHighlighter</keyword>
-    <keyword ref="ntqtextedit.html#tabChangesFocus">tabChangesFocus</keyword>
-    <keyword ref="ntqtextedit.html#tabChangesFocus-prop">tabChangesFocus</keyword>
-    <keyword ref="ntqtextedit.html#tabStopWidth">tabStopWidth</keyword>
-    <keyword ref="ntqtextedit.html#tabStopWidth-prop">tabStopWidth</keyword>
-    <keyword ref="ntqtextedit.html#text">text</keyword>
-    <keyword ref="ntqtextedit.html#text-prop">text</keyword>
-    <keyword ref="ntqtextedit.html#textChanged">textChanged</keyword>
-    <keyword ref="ntqtextedit.html#textCursor">textCursor</keyword>
-    <keyword ref="ntqtextedit.html#textFormat">textFormat</keyword>
-    <keyword ref="ntqtextedit.html#textFormat-prop">textFormat</keyword>
-    <keyword ref="ntqtextedit.html#underline">underline</keyword>
-    <keyword ref="ntqtextedit.html#undo">undo</keyword>
-    <keyword ref="ntqtextedit.html#undoAvailable">undoAvailable</keyword>
-    <keyword ref="ntqtextedit.html#undoDepth">undoDepth</keyword>
-    <keyword ref="ntqtextedit.html#undoDepth-prop">undoDepth</keyword>
-    <keyword ref="ntqtextedit.html#undoRedoEnabled-prop">undoRedoEnabled</keyword>
-    <keyword ref="ntqtextedit.html#wordWrap">wordWrap</keyword>
-    <keyword ref="ntqtextedit.html#wordWrap-prop">wordWrap</keyword>
-    <keyword ref="ntqtextedit.html#wrapColumnOrWidth">wrapColumnOrWidth</keyword>
-    <keyword ref="ntqtextedit.html#wrapColumnOrWidth-prop">wrapColumnOrWidth</keyword>
-    <keyword ref="ntqtextedit.html#wrapPolicy">wrapPolicy</keyword>
-    <keyword ref="ntqtextedit.html#wrapPolicy-prop">wrapPolicy</keyword>
-    <keyword ref="ntqtextedit.html#zoomIn">zoomIn</keyword>
-    <keyword ref="ntqtextedit.html#zoomOut">zoomOut</keyword>
-    <keyword ref="ntqtextedit.html#zoomTo">zoomTo</keyword>
-    <section ref="qtextedit-members.html" title="List of All Member Functions"/>
-    <section ref="qtextedit-h.html" title="Header File"/>
+<section ref="tqtextedit.html" title="TQTextEdit Class Reference">
+    <keyword ref="tqtextedit.html">TQTextEdit</keyword>
+    <keyword ref="tqtextedit.html#AutoFormatting">AutoFormatting</keyword>
+    <keyword ref="tqtextedit.html#CursorAction">CursorAction</keyword>
+    <keyword ref="tqtextedit.html#KeyboardAction">KeyboardAction</keyword>
+    <keyword ref="tqtextedit.html#VerticalAlignment">VerticalAlignment</keyword>
+    <keyword ref="tqtextedit.html#WordWrap">WordWrap</keyword>
+    <keyword ref="tqtextedit.html#WrapPolicy">WrapPolicy</keyword>
+    <keyword ref="tqtextedit.html#alignment">alignment</keyword>
+    <keyword ref="tqtextedit.html#anchorAt">anchorAt</keyword>
+    <keyword ref="tqtextedit.html#append">append</keyword>
+    <keyword ref="tqtextedit.html#autoFormatting">autoFormatting</keyword>
+    <keyword ref="tqtextedit.html#autoFormatting-prop">autoFormatting</keyword>
+    <keyword ref="tqtextedit.html#bold">bold</keyword>
+    <keyword ref="tqtextedit.html#charAt">charAt</keyword>
+    <keyword ref="tqtextedit.html#clear">clear</keyword>
+    <keyword ref="tqtextedit.html#clearParagraphBackground">clearParagraphBackground</keyword>
+    <keyword ref="tqtextedit.html#clicked">clicked</keyword>
+    <keyword ref="tqtextedit.html#color">color</keyword>
+    <keyword ref="tqtextedit.html#context">context</keyword>
+    <keyword ref="tqtextedit.html#copy">copy</keyword>
+    <keyword ref="tqtextedit.html#copyAvailable">copyAvailable</keyword>
+    <keyword ref="tqtextedit.html#createPopupMenu">createPopupMenu</keyword>
+    <keyword ref="tqtextedit.html#currentAlignmentChanged">currentAlignmentChanged</keyword>
+    <keyword ref="tqtextedit.html#currentColorChanged">currentColorChanged</keyword>
+    <keyword ref="tqtextedit.html#currentFont">currentFont</keyword>
+    <keyword ref="tqtextedit.html#currentFontChanged">currentFontChanged</keyword>
+    <keyword ref="tqtextedit.html#currentVerticalAlignmentChanged">currentVerticalAlignmentChanged</keyword>
+    <keyword ref="tqtextedit.html#cursorPositionChanged">cursorPositionChanged</keyword>
+    <keyword ref="tqtextedit.html#cut">cut</keyword>
+    <keyword ref="tqtextedit.html#del">del</keyword>
+    <keyword ref="tqtextedit.html#doKeyboardAction">doKeyboardAction</keyword>
+    <keyword ref="tqtextedit.html#documentTitle">documentTitle</keyword>
+    <keyword ref="tqtextedit.html#documentTitle-prop">documentTitle</keyword>
+    <keyword ref="tqtextedit.html#doubleClicked">doubleClicked</keyword>
+    <keyword ref="tqtextedit.html#ensureCursorVisible">ensureCursorVisible</keyword>
+    <keyword ref="tqtextedit.html#family">family</keyword>
+    <keyword ref="tqtextedit.html#find">find</keyword>
+    <keyword ref="tqtextedit.html#focusNextPrevChild">focusNextPrevChild</keyword>
+    <keyword ref="tqtextedit.html#getCursorPosition">getCursorPosition</keyword>
+    <keyword ref="tqtextedit.html#getSelection">getSelection</keyword>
+    <keyword ref="tqtextedit.html#hasSelectedText">hasSelectedText</keyword>
+    <keyword ref="tqtextedit.html#hasSelectedText-prop">hasSelectedText</keyword>
+    <keyword ref="tqtextedit.html#heightForWidth">heightForWidth</keyword>
+    <keyword ref="tqtextedit.html#insert">insert</keyword>
+    <keyword ref="tqtextedit.html#insertAt">insertAt</keyword>
+    <keyword ref="tqtextedit.html#insertParagraph">insertParagraph</keyword>
+    <keyword ref="tqtextedit.html#isModified">isModified</keyword>
+    <keyword ref="tqtextedit.html#isOverwriteMode">isOverwriteMode</keyword>
+    <keyword ref="tqtextedit.html#isReadOnly">isReadOnly</keyword>
+    <keyword ref="tqtextedit.html#isRedoAvailable">isRedoAvailable</keyword>
+    <keyword ref="tqtextedit.html#isUndoAvailable">isUndoAvailable</keyword>
+    <keyword ref="tqtextedit.html#isUndoRedoEnabled">isUndoRedoEnabled</keyword>
+    <keyword ref="tqtextedit.html#italic">italic</keyword>
+    <keyword ref="tqtextedit.html#keyPressEvent">keyPressEvent</keyword>
+    <keyword ref="tqtextedit.html#length">length</keyword>
+    <keyword ref="tqtextedit.html#length-prop">length</keyword>
+    <keyword ref="tqtextedit.html#lineOfChar">lineOfChar</keyword>
+    <keyword ref="tqtextedit.html#lines">lines</keyword>
+    <keyword ref="tqtextedit.html#linesOfParagraph">linesOfParagraph</keyword>
+    <keyword ref="tqtextedit.html#linkUnderline">linkUnderline</keyword>
+    <keyword ref="tqtextedit.html#linkUnderline-prop">linkUnderline</keyword>
+    <keyword ref="tqtextedit.html#maxLogLines">maxLogLines</keyword>
+    <keyword ref="tqtextedit.html#mimeSourceFactory">mimeSourceFactory</keyword>
+    <keyword ref="tqtextedit.html#modificationChanged">modificationChanged</keyword>
+    <keyword ref="tqtextedit.html#modified-prop">modified</keyword>
+    <keyword ref="tqtextedit.html#moveCursor">moveCursor</keyword>
+    <keyword ref="tqtextedit.html#optimCheckLimit">optimCheckLimit</keyword>
+    <keyword ref="tqtextedit.html#overwriteMode-prop">overwriteMode</keyword>
+    <keyword ref="tqtextedit.html#paper">paper</keyword>
+    <keyword ref="tqtextedit.html#paper-prop">paper</keyword>
+    <keyword ref="tqtextedit.html#paragraphAt">paragraphAt</keyword>
+    <keyword ref="tqtextedit.html#paragraphBackgroundColor">paragraphBackgroundColor</keyword>
+    <keyword ref="tqtextedit.html#paragraphLength">paragraphLength</keyword>
+    <keyword ref="tqtextedit.html#paragraphRect">paragraphRect</keyword>
+    <keyword ref="tqtextedit.html#paragraphs">paragraphs</keyword>
+    <keyword ref="tqtextedit.html#paste">paste</keyword>
+    <keyword ref="tqtextedit.html#pasteSpecial">pasteSpecial</keyword>
+    <keyword ref="tqtextedit.html#pasteSubType">pasteSubType</keyword>
+    <keyword ref="tqtextedit.html#placeCursor">placeCursor</keyword>
+    <keyword ref="tqtextedit.html#pointSize">pointSize</keyword>
+    <keyword ref="tqtextedit.html#readOnly-prop">readOnly</keyword>
+    <keyword ref="tqtextedit.html#redo">redo</keyword>
+    <keyword ref="tqtextedit.html#redoAvailable">redoAvailable</keyword>
+    <keyword ref="tqtextedit.html#removeParagraph">removeParagraph</keyword>
+    <keyword ref="tqtextedit.html#removeSelectedText">removeSelectedText</keyword>
+    <keyword ref="tqtextedit.html#removeSelection">removeSelection</keyword>
+    <keyword ref="tqtextedit.html#repaintChanged">repaintChanged</keyword>
+    <keyword ref="tqtextedit.html#returnPressed">returnPressed</keyword>
+    <keyword ref="tqtextedit.html#scrollToAnchor">scrollToAnchor</keyword>
+    <keyword ref="tqtextedit.html#scrollToBottom">scrollToBottom</keyword>
+    <keyword ref="tqtextedit.html#selectAll">selectAll</keyword>
+    <keyword ref="tqtextedit.html#selectedText">selectedText</keyword>
+    <keyword ref="tqtextedit.html#selectedText-prop">selectedText</keyword>
+    <keyword ref="tqtextedit.html#selectionChanged">selectionChanged</keyword>
+    <keyword ref="tqtextedit.html#setAlignment">setAlignment</keyword>
+    <keyword ref="tqtextedit.html#setAutoFormatting">setAutoFormatting</keyword>
+    <keyword ref="tqtextedit.html#setBold">setBold</keyword>
+    <keyword ref="tqtextedit.html#setColor">setColor</keyword>
+    <keyword ref="tqtextedit.html#setCurrentFont">setCurrentFont</keyword>
+    <keyword ref="tqtextedit.html#setCursorPosition">setCursorPosition</keyword>
+    <keyword ref="tqtextedit.html#setFamily">setFamily</keyword>
+    <keyword ref="tqtextedit.html#setItalic">setItalic</keyword>
+    <keyword ref="tqtextedit.html#setLinkUnderline">setLinkUnderline</keyword>
+    <keyword ref="tqtextedit.html#setMaxLogLines">setMaxLogLines</keyword>
+    <keyword ref="tqtextedit.html#setMimeSourceFactory">setMimeSourceFactory</keyword>
+    <keyword ref="tqtextedit.html#setModified">setModified</keyword>
+    <keyword ref="tqtextedit.html#setOverwriteMode">setOverwriteMode</keyword>
+    <keyword ref="tqtextedit.html#setPaper">setPaper</keyword>
+    <keyword ref="tqtextedit.html#setParagraphBackgroundColor">setParagraphBackgroundColor</keyword>
+    <keyword ref="tqtextedit.html#setPointSize">setPointSize</keyword>
+    <keyword ref="tqtextedit.html#setReadOnly">setReadOnly</keyword>
+    <keyword ref="tqtextedit.html#setSelection">setSelection</keyword>
+    <keyword ref="tqtextedit.html#setSelectionAttributes">setSelectionAttributes</keyword>
+    <keyword ref="tqtextedit.html#setStyleSheet">setStyleSheet</keyword>
+    <keyword ref="tqtextedit.html#setTabChangesFocus">setTabChangesFocus</keyword>
+    <keyword ref="tqtextedit.html#setTabStopWidth">setTabStopWidth</keyword>
+    <keyword ref="tqtextedit.html#setText">setText</keyword>
+    <keyword ref="tqtextedit.html#setTextFormat">setTextFormat</keyword>
+    <keyword ref="tqtextedit.html#setUnderline">setUnderline</keyword>
+    <keyword ref="tqtextedit.html#setUndoDepth">setUndoDepth</keyword>
+    <keyword ref="tqtextedit.html#setUndoRedoEnabled">setUndoRedoEnabled</keyword>
+    <keyword ref="tqtextedit.html#setVerticalAlignment">setVerticalAlignment</keyword>
+    <keyword ref="tqtextedit.html#setWordWrap">setWordWrap</keyword>
+    <keyword ref="tqtextedit.html#setWrapColumnOrWidth">setWrapColumnOrWidth</keyword>
+    <keyword ref="tqtextedit.html#setWrapPolicy">setWrapPolicy</keyword>
+    <keyword ref="tqtextedit.html#styleSheet">styleSheet</keyword>
+    <keyword ref="tqtextedit.html#sync">sync</keyword>
+    <keyword ref="tqtextedit.html#syntaxHighlighter">syntaxHighlighter</keyword>
+    <keyword ref="tqtextedit.html#tabChangesFocus">tabChangesFocus</keyword>
+    <keyword ref="tqtextedit.html#tabChangesFocus-prop">tabChangesFocus</keyword>
+    <keyword ref="tqtextedit.html#tabStopWidth">tabStopWidth</keyword>
+    <keyword ref="tqtextedit.html#tabStopWidth-prop">tabStopWidth</keyword>
+    <keyword ref="tqtextedit.html#text">text</keyword>
+    <keyword ref="tqtextedit.html#text-prop">text</keyword>
+    <keyword ref="tqtextedit.html#textChanged">textChanged</keyword>
+    <keyword ref="tqtextedit.html#textCursor">textCursor</keyword>
+    <keyword ref="tqtextedit.html#textFormat">textFormat</keyword>
+    <keyword ref="tqtextedit.html#textFormat-prop">textFormat</keyword>
+    <keyword ref="tqtextedit.html#underline">underline</keyword>
+    <keyword ref="tqtextedit.html#undo">undo</keyword>
+    <keyword ref="tqtextedit.html#undoAvailable">undoAvailable</keyword>
+    <keyword ref="tqtextedit.html#undoDepth">undoDepth</keyword>
+    <keyword ref="tqtextedit.html#undoDepth-prop">undoDepth</keyword>
+    <keyword ref="tqtextedit.html#undoRedoEnabled-prop">undoRedoEnabled</keyword>
+    <keyword ref="tqtextedit.html#wordWrap">wordWrap</keyword>
+    <keyword ref="tqtextedit.html#wordWrap-prop">wordWrap</keyword>
+    <keyword ref="tqtextedit.html#wrapColumnOrWidth">wrapColumnOrWidth</keyword>
+    <keyword ref="tqtextedit.html#wrapColumnOrWidth-prop">wrapColumnOrWidth</keyword>
+    <keyword ref="tqtextedit.html#wrapPolicy">wrapPolicy</keyword>
+    <keyword ref="tqtextedit.html#wrapPolicy-prop">wrapPolicy</keyword>
+    <keyword ref="tqtextedit.html#zoomIn">zoomIn</keyword>
+    <keyword ref="tqtextedit.html#zoomOut">zoomOut</keyword>
+    <keyword ref="tqtextedit.html#zoomTo">zoomTo</keyword>
+    <section ref="tqtextedit-members.html" title="List of All Member Functions"/>
+    <section ref="tqtextedit-h.html" title="Header File"/>
 </section>
-<section ref="qtextencoder.html" title="QTextEncoder Class Reference">
-    <keyword ref="qtextencoder.html">QTextEncoder</keyword>
-    <keyword ref="qtextencoder.html#fromUnicode">fromUnicode</keyword>
-    <keyword ref="qtextencoder.html#~QTextEncoder">~QTextEncoder</keyword>
-    <section ref="qtextencoder-members.html" title="List of All Member Functions"/>
-    <section ref="qtextcodec-h.html" title="Header File"/>
+<section ref="tqtextencoder.html" title="TQTextEncoder Class Reference">
+    <keyword ref="tqtextencoder.html">TQTextEncoder</keyword>
+    <keyword ref="tqtextencoder.html#fromUnicode">fromUnicode</keyword>
+    <keyword ref="tqtextencoder.html#~TQTextEncoder">~TQTextEncoder</keyword>
+    <section ref="tqtextencoder-members.html" title="List of All Member Functions"/>
+    <section ref="tqtextcodec-h.html" title="Header File"/>
 </section>
-<section ref="qtextistream.html" title="QTextIStream Class Reference">
-    <keyword ref="qtextistream.html">QTextIStream</keyword>
-    <section ref="qtextistream-members.html" title="List of All Member Functions"/>
-    <section ref="qtextstream-h.html" title="Header File"/>
+<section ref="tqtextistream.html" title="TQTextIStream Class Reference">
+    <keyword ref="tqtextistream.html">TQTextIStream</keyword>
+    <section ref="tqtextistream-members.html" title="List of All Member Functions"/>
+    <section ref="tqtextstream-h.html" title="Header File"/>
 </section>
-<section ref="qtextostream.html" title="QTextOStream Class Reference">
-    <keyword ref="qtextostream.html">QTextOStream</keyword>
-    <section ref="qtextostream-members.html" title="List of All Member Functions"/>
-    <section ref="qtextstream-h.html" title="Header File"/>
+<section ref="tqtextostream.html" title="TQTextOStream Class Reference">
+    <keyword ref="tqtextostream.html">TQTextOStream</keyword>
+    <section ref="tqtextostream-members.html" title="List of All Member Functions"/>
+    <section ref="tqtextstream-h.html" title="Header File"/>
 </section>
-<section ref="ntqtextstream.html" title="QTextStream Class Reference">
-    <keyword ref="ntqtextstream.html">QTextStream</keyword>
-    <keyword ref="ntqtextstream.html#Encoding">Encoding</keyword>
-    <keyword ref="ntqtextstream.html#atEnd">atEnd</keyword>
-    <keyword ref="ntqtextstream.html#codec">codec</keyword>
-    <keyword ref="ntqtextstream.html#device">device</keyword>
-    <keyword ref="ntqtextstream.html#fill">fill</keyword>
-    <keyword ref="ntqtextstream.html#flags">flags</keyword>
-    <keyword ref="ntqtextstream.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqtextstream.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <keyword ref="ntqtextstream.html#precision">precision</keyword>
-    <keyword ref="ntqtextstream.html#read">read</keyword>
-    <keyword ref="ntqtextstream.html#readLine">readLine</keyword>
-    <keyword ref="ntqtextstream.html#readRawBytes">readRawBytes</keyword>
-    <keyword ref="ntqtextstream.html#reset">reset</keyword>
-    <keyword ref="ntqtextstream.html#setCodec">setCodec</keyword>
-    <keyword ref="ntqtextstream.html#setDevice">setDevice</keyword>
-    <keyword ref="ntqtextstream.html#setEncoding">setEncoding</keyword>
-    <keyword ref="ntqtextstream.html#setf">setf</keyword>
-    <keyword ref="ntqtextstream.html#skipWhiteSpace">skipWhiteSpace</keyword>
-    <keyword ref="ntqtextstream.html#ts_getbuf">ts_getbuf</keyword>
-    <keyword ref="ntqtextstream.html#ts_getline">ts_getline</keyword>
-    <keyword ref="ntqtextstream.html#ts_putc">ts_putc</keyword>
-    <keyword ref="ntqtextstream.html#unsetDevice">unsetDevice</keyword>
-    <keyword ref="ntqtextstream.html#unsetf">unsetf</keyword>
-    <keyword ref="ntqtextstream.html#width">width</keyword>
-    <keyword ref="ntqtextstream.html#writeRawBytes">writeRawBytes</keyword>
-    <keyword ref="ntqtextstream.html#~QTextStream">~QTextStream</keyword>
-    <section ref="qtextstream-members.html" title="List of All Member Functions"/>
-    <section ref="qtextstream-h.html" title="Header File"/>
+<section ref="tqtextstream.html" title="TQTextStream Class Reference">
+    <keyword ref="tqtextstream.html">TQTextStream</keyword>
+    <keyword ref="tqtextstream.html#Encoding">Encoding</keyword>
+    <keyword ref="tqtextstream.html#atEnd">atEnd</keyword>
+    <keyword ref="tqtextstream.html#codec">codec</keyword>
+    <keyword ref="tqtextstream.html#device">device</keyword>
+    <keyword ref="tqtextstream.html#fill">fill</keyword>
+    <keyword ref="tqtextstream.html#flags">flags</keyword>
+    <keyword ref="tqtextstream.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqtextstream.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <keyword ref="tqtextstream.html#precision">precision</keyword>
+    <keyword ref="tqtextstream.html#read">read</keyword>
+    <keyword ref="tqtextstream.html#readLine">readLine</keyword>
+    <keyword ref="tqtextstream.html#readRawBytes">readRawBytes</keyword>
+    <keyword ref="tqtextstream.html#reset">reset</keyword>
+    <keyword ref="tqtextstream.html#setCodec">setCodec</keyword>
+    <keyword ref="tqtextstream.html#setDevice">setDevice</keyword>
+    <keyword ref="tqtextstream.html#setEncoding">setEncoding</keyword>
+    <keyword ref="tqtextstream.html#setf">setf</keyword>
+    <keyword ref="tqtextstream.html#skipWhiteSpace">skipWhiteSpace</keyword>
+    <keyword ref="tqtextstream.html#ts_getbuf">ts_getbuf</keyword>
+    <keyword ref="tqtextstream.html#ts_getline">ts_getline</keyword>
+    <keyword ref="tqtextstream.html#ts_putc">ts_putc</keyword>
+    <keyword ref="tqtextstream.html#unsetDevice">unsetDevice</keyword>
+    <keyword ref="tqtextstream.html#unsetf">unsetf</keyword>
+    <keyword ref="tqtextstream.html#width">width</keyword>
+    <keyword ref="tqtextstream.html#writeRawBytes">writeRawBytes</keyword>
+    <keyword ref="tqtextstream.html#~TQTextStream">~TQTextStream</keyword>
+    <section ref="tqtextstream-members.html" title="List of All Member Functions"/>
+    <section ref="tqtextstream-h.html" title="Header File"/>
 </section>
-<section ref="ntqtextview.html" title="QTextView Class Reference">
-    <keyword ref="ntqtextview.html#modified-prop">modified</keyword>
-    <keyword ref="ntqtextview.html#overwriteMode-prop">overwriteMode</keyword>
-    <keyword ref="ntqtextview.html#readOnly-prop">readOnly</keyword>
-    <keyword ref="ntqtextview.html#undoDepth-prop">undoDepth</keyword>
-    <keyword ref="ntqtextview.html#undoRedoEnabled-prop">undoRedoEnabled</keyword>
-    <section ref="qtextview-members.html" title="List of All Member Functions"/>
-    <section ref="qtextview-h.html" title="Header File"/>
+<section ref="tqtextview.html" title="TQTextView Class Reference">
+    <keyword ref="tqtextview.html#modified-prop">modified</keyword>
+    <keyword ref="tqtextview.html#overwriteMode-prop">overwriteMode</keyword>
+    <keyword ref="tqtextview.html#readOnly-prop">readOnly</keyword>
+    <keyword ref="tqtextview.html#undoDepth-prop">undoDepth</keyword>
+    <keyword ref="tqtextview.html#undoRedoEnabled-prop">undoRedoEnabled</keyword>
+    <section ref="tqtextview-members.html" title="List of All Member Functions"/>
+    <section ref="tqtextview-h.html" title="Header File"/>
 </section>
 <section ref="ntqthread.html" title="QThread Class Reference">
     <keyword ref="ntqthread.html">QThread</keyword>

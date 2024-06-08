@@ -19,7 +19,7 @@ OBJS=project.o main.o makefile.o unixmake.o unixmake2.o borland_bmake.o mingw_ma
  	metrowerks_xml.o pbuilder_pbx.o msvc_objectmodel.o property.o meta.o qtmd5.o
 
 #qt code
-QTOBJS=tqstring.o quuid.o qtextstream.o qiodevice.o qglobal.o qgdict.o qcstring.o qdatastream.o \
+QTOBJS=tqstring.o quuid.o tqtextstream.o qiodevice.o qglobal.o qgdict.o qcstring.o qdatastream.o \
  	qgarray.o qbuffer.o qglist.o tqptrcollection.o qfile.o qfile_win.o qregexp.o qgvector.o \
  	qgcache.o qbitarray.o qdir.o qfileinfo_win.o qdir_win.o qfileinfo.o qdatetime.o \
  	tqstringlist.o tqmap.o qlibrary.o qlibrary_win.o qconfig.o qsettings.o qsettings_win.o qunicodetables.o \
@@ -52,8 +52,8 @@ qlibrary.o: ..\src\tools\qlibrary.cpp
 qlibrary_win.o: ..\src\tools\qlibrary_win.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qlibrary_win.cpp
 
-qtextstream.o: ..\src\tools\qtextstream.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qtextstream.cpp
+tqtextstream.o: ..\src\tools\tqtextstream.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqtextstream.cpp
 
 qiodevice.o: ..\src\tools\qiodevice.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qiodevice.cpp
@@ -97,8 +97,8 @@ qfile.o: ..\src\tools\qfile.cpp
 qfile_win.o: ..\src\tools\qfile_win.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qfile_win.cpp
 
-qtextcodec.o: ..\src\codecs\qtextcodec.cpp
-	$(CXX) $(CXXFLAGS) ..\src\codecs\qtextcodec.cpp
+tqtextcodec.o: ..\src\codecs\tqtextcodec.cpp
+	$(CXX) $(CXXFLAGS) ..\src\codecs\tqtextcodec.cpp
 
 qregexp.o: ..\src\tools\qregexp.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qregexp.cpp

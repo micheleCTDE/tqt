@@ -43,7 +43,7 @@
 
 #include "designerapp.h"
 
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <tqobjectlist.h>
 #include <ntqsettings.h>
 #include <ntqsplashscreen.h>

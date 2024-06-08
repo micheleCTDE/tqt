@@ -83,14 +83,14 @@
 #include <ntqwizard.h>
 #include <ntqlcdnumber.h>
 #include <ntqprogressbar.h>
-#include <ntqtextview.h>
-#include <ntqtextbrowser.h>
+#include <tqtextview.h>
+#include <tqtextbrowser.h>
 #include <ntqdial.h>
 #include <ntqslider.h>
 #include <ntqframe.h>
 #include <tqwidgetstack.h>
 #include <ntqtoolbox.h>
-#include <ntqtextedit.h>
+#include <tqtextedit.h>
 #include <ntqscrollbar.h>
 #include <ntqmainwindow.h>
 #include <ntqsplitter.h>

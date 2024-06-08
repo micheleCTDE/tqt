@@ -76,8 +76,8 @@
 #endif
 #include <ntqtabwidget.h>
 #include <ntqtabwidget.h>
-#include <ntqtextcodec.h>
-#include <ntqtextstream.h>
+#include <tqtextcodec.h>
+#include <tqtextstream.h>
 #include <ntqtooltip.h>
 #include <ntqwhatsthis.h>
 #include <tqwidget.h>

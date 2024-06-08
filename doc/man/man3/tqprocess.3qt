@@ -395,13 +395,13 @@ Use of this function's return value is likely to be non-portable.
 .SH "TQString QProcess::readLineStderr ()\fC [virtual]\fR"
 Reads a line of text from standard error, excluding any trailing newline or carriage return characters and returns it. Returns TQString::null if canReadLineStderr() returns FALSE.
 .PP
-By default, the text is interpreted to be in Latin-1 encoding. If you need other codecs, you can set a different codec with QTextCodec::setCodecForCStrings().
+By default, the text is interpreted to be in Latin-1 encoding. If you need other codecs, you can set a different codec with TQTextCodec::setCodecForCStrings().
 .PP
 See also canReadLineStderr(), readyReadStderr(), readStderr(), and readLineStdout().
 .SH "TQString QProcess::readLineStdout ()\fC [virtual]\fR"
 Reads a line of text from standard output, excluding any trailing newline or carriage return characters, and returns it. Returns TQString::null if canReadLineStdout() returns FALSE.
 .PP
-By default, the text is interpreted to be in Latin-1 encoding. If you need other codecs, you can set a different codec with QTextCodec::setCodecForCStrings().
+By default, the text is interpreted to be in Latin-1 encoding. If you need other codecs, you can set a different codec with TQTextCodec::setCodecForCStrings().
 .PP
 See also canReadLineStdout(), readyReadStdout(), readStdout(), and readLineStderr().
 .SH "QByteArray QProcess::readStderr ()\fC [virtual]\fR"

@@ -74,7 +74,7 @@
 #include "ntqpainter.h"
 #include "ntqpixmapcache.h"
 #include "ntqdatetime.h"
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #include "ntqdatastream.h"
 #include "ntqbuffer.h"
 #include "ntqsocketnotifier.h"

@@ -48,7 +48,7 @@
 // We mean it.
 //
 
-#include "qtextengine_p.h"
+#include "tqtextengine_p.h"
 
 class TQString;
 struct TQCharAttributes;

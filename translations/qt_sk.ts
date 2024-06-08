@@ -1636,7 +1636,7 @@ Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
     </message>
 </context>
 <context>
-    <name>QTextEdit</name>
+    <name>TQTextEdit</name>
     <message>
         <source>&amp;Undo</source>
         <translation>V&amp;rátiť späť</translation>

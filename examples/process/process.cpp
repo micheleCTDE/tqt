@@ -10,7 +10,7 @@
 #include <tqobject.h>
 #include <ntqprocess.h>
 #include <ntqvbox.h>
-#include <ntqtextview.h>
+#include <tqtextview.h>
 #include <ntqpushbutton.h>
 #include <ntqapplication.h>
 #include <ntqmessagebox.h>

@@ -53,9 +53,9 @@
 #include <ntqapplication.h>
 #include <ntqlistview.h>
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <tqdom.h>
-#include <ntqtextcodec.h>
+#include <tqtextcodec.h>
 #include <ntqcheckbox.h>
 
 CustomWidgetEditor::CustomWidgetEditor( TQWidget *parent, MainWindow *mw )

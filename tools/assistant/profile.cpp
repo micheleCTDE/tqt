@@ -32,7 +32,7 @@
 **********************************************************************/
 #include "profile.h"
 #include <tqxml.h>
-#include <ntqtextcodec.h>
+#include <tqtextcodec.h>
 #include <ntqfileinfo.h>
 #include <ntqregexp.h>
 #include <ntqdir.h>

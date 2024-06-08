@@ -25,7 +25,7 @@ All the functions in this class are reentrant when TQt is built with thread supp
 .BI "TQXmlInputSource ( QFile & file )  \fI(obsolete)\fR"
 .br
 .ti -1c
-.BI "TQXmlInputSource ( QTextStream & stream )  \fI(obsolete)\fR"
+.BI "TQXmlInputSource ( TQTextStream & stream )  \fI(obsolete)\fR"
 .br
 .ti -1c
 .BI "virtual \fB~TQXmlInputSource\fR ()"
@@ -84,7 +84,7 @@ See also setData(), fetchData(), and TQIODevice.
 \fBThis function is obsolete.\fR It is provided to keep old source working. We strongly advise against using it in new code.
 .PP
 Constructs an input source and gets the data from the file \fIfile\fR. If the file cannot be read the input source is empty.
-.SH "TQXmlInputSource::TQXmlInputSource ( QTextStream & stream )"
+.SH "TQXmlInputSource::TQXmlInputSource ( TQTextStream & stream )"
 \fBThis function is obsolete.\fR It is provided to keep old source working. We strongly advise against using it in new code.
 .PP
 Constructs an input source and gets the data from the text stream \fIstream\fR.

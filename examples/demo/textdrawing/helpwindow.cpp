@@ -16,7 +16,7 @@
 #include <ntqtoolbutton.h>
 #include <ntqiconset.h>
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <ntqstylesheet.h>
 #include <ntqmessagebox.h>
 #include <ntqfiledialog.h>

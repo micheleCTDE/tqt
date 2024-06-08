@@ -920,7 +920,7 @@ public:
 	LogText
     };
 
-    // Documented in qtextedit.cpp
+    // Documented in tqtextedit.cpp
     enum AnchorAttribute {
 	AnchorName,
 	AnchorHref

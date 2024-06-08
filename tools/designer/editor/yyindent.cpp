@@ -1107,7 +1107,7 @@ int indentForBottomLine( const TQStringList& program, TQChar typedIn )
 */
 
 #include <ntqfile.h>
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 
 #include <errno.h>
 

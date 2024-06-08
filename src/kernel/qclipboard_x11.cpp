@@ -70,7 +70,7 @@
 #include "ntqdatetime.h"
 #include "ntqdragobject.h"
 #include "ntqbuffer.h"
-#include "ntqtextcodec.h"
+#include "tqtextcodec.h"
 #include "tqvaluelist.h"
 #include "tqmap.h"
 #include "qt_x11_p.h"

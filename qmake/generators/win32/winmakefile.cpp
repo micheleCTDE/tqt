@@ -40,7 +40,7 @@
 #include "option.h"
 #include "project.h"
 #include "meta.h"
-#include <ntqtextstream.h>
+#include <tqtextstream.h>
 #include <tqstring.h>
 #include <ntqdict.h>
 #include <ntqregexp.h>
