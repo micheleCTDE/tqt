@@ -50,7 +50,7 @@
 #include "ntqapplication.h"
 #include "tqvaluelist.h"
 #include "tqstring.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 
 #if defined(TQ_WS_WIN)
 #include "qt_windows.h"

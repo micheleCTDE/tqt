@@ -43,7 +43,7 @@
 #include "ntqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqwmatrix.h"
 #include "../kernel/qinternal_p.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

@@ -1,4 +1,4 @@
-#include <ntqstyleplugin.h>
+#include <tqstyleplugin.h>
 #include <ntqmotifstyle.h>
 
 class MotifStyle : public TQStylePlugin

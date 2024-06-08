@@ -11,7 +11,7 @@ Qt \- Namespace for miscellaneous identifiers that need to be global-like
 .SH SYNOPSIS
 \fC#include <ntqnamespace.h>\fR
 .PP
-Inherited by TQObject, QPixmap, QBrush, TQCanvasItem, QCursor, QPainter, QEvent, TQIconViewItem, QKeySequence, QListViewItem, QCustomMenuItem, QPen, QStyleSheetItem, QSyntaxHighlighter, QTab, QTableItem, QThread, QToolTip, and QWhatsThis.
+Inherited by TQObject, QPixmap, QBrush, TQCanvasItem, QCursor, QPainter, QEvent, TQIconViewItem, QKeySequence, QListViewItem, QCustomMenuItem, QPen, TQStyleSheetItem, QSyntaxHighlighter, QTab, QTableItem, QThread, QToolTip, and QWhatsThis.
 .PP
 .SS "Public Members"
 .in +1c
@@ -1216,9 +1216,9 @@ This enum is used in widgets that can display both plain text and rich text, e.g
 .TP
 \fCQt::PlainText\fR - The text string is interpreted as a plain text string.
 .TP
-\fCQt::RichText\fR - The text string is interpreted as a rich text string using the current QStyleSheet::defaultSheet().
+\fCQt::RichText\fR - The text string is interpreted as a rich text string using the current TQStyleSheet::defaultSheet().
 .TP
-\fCQt::AutoText\fR - The text string is interpreted as for RichText if QStyleSheet::mightBeRichText() returns TRUE, otherwise as PlainText.
+\fCQt::AutoText\fR - The text string is interpreted as for RichText if TQStyleSheet::mightBeRichText() returns TRUE, otherwise as PlainText.
 .TP
 \fCQt::LogText\fR - A special, limited text format which is only used by TQTextEdit in an optimized mode.
 .SH "TQt::TimeSpec"

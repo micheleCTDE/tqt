@@ -37,7 +37,7 @@
 #include <tqptrlist.h>
 #include <tqstring.h>
 #include <tqstringlist.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 #include <ntqtimer.h>
 #include <tqwidget.h>
 

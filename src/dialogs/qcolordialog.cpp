@@ -54,7 +54,7 @@
 #include "ntqdragobject.h"
 #include "ntqgridview.h"
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqsettings.h"
 #include "ntqpopupmenu.h"
 

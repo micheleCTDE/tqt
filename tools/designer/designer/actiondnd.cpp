@@ -51,7 +51,7 @@
 #include <ntqmessagebox.h>
 #include <tqobjectlist.h>
 #include <ntqpainter.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 #include <ntqtimer.h>
 
 TQAction *ActionDrag::the_action = 0;

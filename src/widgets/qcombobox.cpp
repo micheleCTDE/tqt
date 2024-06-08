@@ -53,7 +53,7 @@
 #include "qeffects_p.h"
 #include "tqstringlist.h"
 #include "ntqcombobox.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include <limits.h>
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"

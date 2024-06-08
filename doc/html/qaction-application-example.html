@@ -334,7 +334,7 @@ void <a name="f381"></a>ApplicationWindow::print()
 <a name="x1142"></a>        int dpiy = metrics.<a href="ntqpaintdevicemetrics.html#logicalDpiY">logicalDpiY</a>();
         int margin = (int) ( (2/2.54)*dpiy ); // 2 cm margins
 <a name="x1143"></a><a name="x1141"></a>        <a href="ntqrect.html">TQRect</a> view( margin, margin, metrics.<a href="ntqpaintdevicemetrics.html#width">width</a>() - 2*margin, metrics.<a href="ntqpaintdevicemetrics.html#height">height</a>() - 2*margin );
-<a name="x1163"></a>        <a href="ntqsimplerichtext.html">TQSimpleRichText</a> richText( TQStyleSheet::<a href="ntqstylesheet.html#convertFromPlainText">convertFromPlainText</a>(e-&gt;<a href="tqtextedit.html#text">text</a>()),
+<a name="x1163"></a>        <a href="ntqsimplerichtext.html">TQSimpleRichText</a> richText( TQStyleSheet::<a href="tqstylesheet.html#convertFromPlainText">convertFromPlainText</a>(e-&gt;<a href="tqtextedit.html#text">text</a>()),
                                   TQFont(),
 <a name="x1164"></a>                                  e-&gt;<a href="tqtextedit.html#context">context</a>(),
 <a name="x1169"></a>                                  e-&gt;<a href="tqtextedit.html#styleSheet">styleSheet</a>(),

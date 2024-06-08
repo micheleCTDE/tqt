@@ -42,7 +42,7 @@
 #define TQCOMMONSTYLE_H
 
 #ifndef QT_H
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #endif // QT_H
 
 #ifndef TQT_NO_STYLE

@@ -25,7 +25,7 @@
 #include <ntqmenubar.h>
 #include <ntqmessagebox.h>
 #include <ntqfont.h>
-#include <ntqstylefactory.h>
+#include <tqstylefactory.h>
 #include <ntqaction.h>
 #include <ntqsignalmapper.h>
 #include <ntqdict.h>

@@ -75,8 +75,8 @@ kernel {
 		  $$KERNEL_H/ntqsizepolicy.h \
 		  $$KERNEL_H/ntqsocketnotifier.h \
 		  $$KERNEL_H/ntqsound.h \
-		  $$KERNEL_H/ntqstyle.h \
-		  $$KERNEL_H/ntqstylesheet.h \
+		  $$KERNEL_H/tqstyle.h \
+		  $$KERNEL_H/tqstylesheet.h \
 		  $$KERNEL_H/ntqthread.h \
 		  $$KERNEL_H/ntqtimer.h \
 		  $$KERNEL_H/ntqurl.h \
@@ -245,10 +245,10 @@ kernel {
 		  $$KERNEL_CPP/qsignalmapper.cpp \
 		  $$KERNEL_CPP/qsize.cpp \
 		  $$KERNEL_CPP/qsizegrip.cpp \
-		  $$KERNEL_CPP/qstyle.cpp \
+		  $$KERNEL_CPP/tqstyle.cpp \
 		  $$KERNEL_CPP/qsocketnotifier.cpp \
 		  $$KERNEL_CPP/qsound.cpp \
-		  $$KERNEL_CPP/qstylesheet.cpp \
+		  $$KERNEL_CPP/tqstylesheet.cpp \
 		  $$KERNEL_CPP/qthread.cpp \
 		  $$KERNEL_CPP/qtimer.cpp \
 		  $$KERNEL_CPP/qurl.cpp \

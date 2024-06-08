@@ -70,7 +70,7 @@
 #include "tqstringlist.h"
 #include "ntqcleanuphandler.h"
 #include "private/qrichtext_p.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 
 #include <limits.h>
 #include <stdlib.h>

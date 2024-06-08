@@ -48,7 +48,7 @@
 #include <ntqdialog.h>
 #endif // TQT_NO_DIALOG
 #include <ntqlayout.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 #include <tqmap.h>
 
 struct TQDialogButtonsPrivate

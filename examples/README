@@ -374,7 +374,7 @@ themes
     This examples demonstrates how to draw widgets in different styles
     (themes). Example themes looking like wood and metal are
     implemented. You can switch between the different styles at
-    runtime using the menu. Shows how to create a QStyle subclass. Not
+    runtime using the menu. Shows how to create a TQStyle subclass. Not
     for the faint-hearted.
 
 tictac

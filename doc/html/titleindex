@@ -827,18 +827,18 @@ TQString Class | tqstring.html
 TQString Member List | tqstring-members.html
 TQStringList Class | tqstringlist.html
 TQStringList Member List | tqstringlist-members.html
-QStyle Class | ntqstyle.html
-QStyle Member List | qstyle-members.html
-QStyleFactory Class | ntqstylefactory.html
-QStyleFactory Member List | qstylefactory-members.html
-QStyleOption Class | qstyleoption.html
-QStyleOption Member List | qstyleoption-members.html
-QStylePlugin Class | ntqstyleplugin.html
-QStylePlugin Member List | qstyleplugin-members.html
-QStyleSheet Class | ntqstylesheet.html
-QStyleSheet Member List | qstylesheet-members.html
-QStyleSheetItem Class | qstylesheetitem.html
-QStyleSheetItem Member List | qstylesheetitem-members.html
+TQStyle Class | tqstyle.html
+TQStyle Member List | tqstyle-members.html
+TQStyleFactory Class | tqstylefactory.html
+TQStyleFactory Member List | tqstylefactory-members.html
+TQStyleOption Class | tqstyleoption.html
+TQStyleOption Member List | tqstyleoption-members.html
+TQStylePlugin Class | tqstyleplugin.html
+TQStylePlugin Member List | tqstyleplugin-members.html
+TQStyleSheet Class | tqstylesheet.html
+TQStyleSheet Member List | tqstylesheet-members.html
+TQStyleSheetItem Class | tqstylesheetitem.html
+TQStyleSheetItem Member List | tqstylesheetitem-members.html
 QSyntaxHighlighter Class | ntqsyntaxhighlighter.html
 QSyntaxHighlighter Member List | qsyntaxhighlighter-members.html
 QTab Class | qtab.html
@@ -1375,10 +1375,10 @@ ntqstatusbar.h Include File | qstatusbar-h.html
 tqstring.h Include File | tqstring-h.html
 tqstringlist.h Include File | tqstringlist-h.html
 tqstrlist.h Include File | tqstrlist-h.html
-ntqstyle.h Include File | qstyle-h.html
-ntqstylefactory.h Include File | qstylefactory-h.html
-ntqstyleplugin.h Include File | qstyleplugin-h.html
-ntqstylesheet.h Include File | qstylesheet-h.html
+tqstyle.h Include File | tqstyle-h.html
+tqstylefactory.h Include File | tqstylefactory-h.html
+tqstyleplugin.h Include File | tqstyleplugin-h.html
+tqstylesheet.h Include File | tqstylesheet-h.html
 ntqsyntaxhighlighter.h Include File | qsyntaxhighlighter-h.html
 ntqtabbar.h Include File | qtabbar-h.html
 ntqtabdialog.h Include File | qtabdialog-h.html

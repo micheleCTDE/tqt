@@ -39,7 +39,7 @@
 #include <ntqlabel.h>
 #include <ntqapplication.h>
 #include <ntqcombobox.h>
-#include <ntqstylefactory.h>
+#include <tqstylefactory.h>
 #include <ntqinputcontextfactory.h>
 #include <tqobjectlist.h>
 #include <ntqfontdatabase.h>
@@ -53,7 +53,7 @@
 #include <ntqsettings.h>
 #include <ntqmessagebox.h>
 #include <tqtextview.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 
 #include <stdlib.h>
 

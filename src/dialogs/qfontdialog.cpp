@@ -55,7 +55,7 @@
 #include "ntqlabel.h"
 #include "ntqapplication.h"
 #include "ntqfontdatabase.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include <private/qfontdata_p.h>
 #include <ntqvalidator.h>
 

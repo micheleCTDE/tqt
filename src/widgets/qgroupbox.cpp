@@ -49,7 +49,7 @@
 #include "tqobjectlist.h"
 #include "ntqdrawutil.h"
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqcheckbox.h"
 #include "ntqbuttongroup.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

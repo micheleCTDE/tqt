@@ -41,7 +41,7 @@
 #include <ntqpixmap.h>
 #include <ntqapplication.h>
 #include <ntqdragobject.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 
 StyledButton::StyledButton(TQWidget* parent, const char* name)
     : TQButton( parent, name ), pix( 0 ), spix( 0 ), edit( ColorEditor ), s( 0 ), mousePressed( FALSE )

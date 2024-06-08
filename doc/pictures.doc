@@ -42,7 +42,7 @@
 \title Pictures of Most TQt Widgets
 
 Most of these widgets are shown in either Motif or Windows style. 
-All widgets are supported in both styles (and other \link QStyle
+All widgets are supported in both styles (and other \link TQStyle
 styles\endlink), but for clarity we just present a selection.
 
 Qt provides more widgets than the selection shown below. And extra Qt

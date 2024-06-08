@@ -1,4 +1,4 @@
-#include <ntqstyleplugin.h>
+#include <tqstyleplugin.h>
 #include <ntqwindowsstyle.h>
 
 class WindowsStyle : public TQStylePlugin

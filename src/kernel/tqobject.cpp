@@ -50,7 +50,7 @@
 #include "tqptrvector.h"
 
 // TQStyleControlElementData
-#include "ntqstyle.h"
+#include "tqstyle.h"
 
 #ifdef TQT_THREAD_SUPPORT
 #include "ntqmutex.h"

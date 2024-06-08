@@ -41,7 +41,7 @@
 #include <ntqpopupmenu.h>
 #include <ntqrect.h>
 #include <ntqsize.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 #include <ntqtimer.h>
 #include "actiondnd.h"
 #include "actioneditorimpl.h"

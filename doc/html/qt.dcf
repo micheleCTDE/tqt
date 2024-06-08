@@ -7342,146 +7342,146 @@
     <section ref="tqstrlistiterator-members.html" title="List of All Member Functions"/>
     <section ref="tqstrlist-h.html" title="Header File"/>
 </section>
-<section ref="ntqstyle.html" title="QStyle Class Reference">
-    <keyword ref="ntqstyle.html">QStyle</keyword>
-    <keyword ref="ntqstyle.html#ComplexControl">ComplexControl</keyword>
-    <keyword ref="ntqstyle.html#ContentsType">ContentsType</keyword>
-    <keyword ref="ntqstyle.html#ControlElement">ControlElement</keyword>
-    <keyword ref="ntqstyle.html#PixelMetric">PixelMetric</keyword>
-    <keyword ref="ntqstyle.html#PrimitiveElement">PrimitiveElement</keyword>
-    <keyword ref="ntqstyle.html#StyleFlags">StyleFlags</keyword>
-    <keyword ref="ntqstyle.html#StyleHint">StyleHint</keyword>
-    <keyword ref="ntqstyle.html#StylePixmap">StylePixmap</keyword>
-    <keyword ref="ntqstyle.html#SubControl">SubControl</keyword>
-    <keyword ref="ntqstyle.html#SubRect">SubRect</keyword>
-    <keyword ref="ntqstyle.html#drawComplexControl">drawComplexControl</keyword>
-    <keyword ref="ntqstyle.html#drawComplexControlMask">drawComplexControlMask</keyword>
-    <keyword ref="ntqstyle.html#drawControl">drawControl</keyword>
-    <keyword ref="ntqstyle.html#drawControlMask">drawControlMask</keyword>
-    <keyword ref="ntqstyle.html#drawItem">drawItem</keyword>
-    <keyword ref="ntqstyle.html#drawPrimitive">drawPrimitive</keyword>
-    <keyword ref="ntqstyle.html#itemRect">itemRect</keyword>
-    <keyword ref="ntqstyle.html#pixelMetric">pixelMetric</keyword>
-    <keyword ref="ntqstyle.html#polish">polish</keyword>
-    <keyword ref="ntqstyle.html#polishPopupMenu">polishPopupMenu</keyword>
-    <keyword ref="ntqstyle.html#querySubControl">querySubControl</keyword>
-    <keyword ref="ntqstyle.html#querySubControlMetrics">querySubControlMetrics</keyword>
-    <keyword ref="ntqstyle.html#sizeFromContents">sizeFromContents</keyword>
-    <keyword ref="ntqstyle.html#styleHint">styleHint</keyword>
-    <keyword ref="ntqstyle.html#stylePixmap">stylePixmap</keyword>
-    <keyword ref="ntqstyle.html#subRect">subRect</keyword>
-    <keyword ref="ntqstyle.html#unPolish">unPolish</keyword>
-    <keyword ref="ntqstyle.html#visualRect">visualRect</keyword>
-    <keyword ref="ntqstyle.html#~QStyle">~QStyle</keyword>
-    <section ref="qstyle-members.html" title="List of All Member Functions"/>
-    <section ref="qstyle-h.html" title="Header File"/>
+<section ref="tqstyle.html" title="TQStyle Class Reference">
+    <keyword ref="tqstyle.html">TQStyle</keyword>
+    <keyword ref="tqstyle.html#ComplexControl">ComplexControl</keyword>
+    <keyword ref="tqstyle.html#ContentsType">ContentsType</keyword>
+    <keyword ref="tqstyle.html#ControlElement">ControlElement</keyword>
+    <keyword ref="tqstyle.html#PixelMetric">PixelMetric</keyword>
+    <keyword ref="tqstyle.html#PrimitiveElement">PrimitiveElement</keyword>
+    <keyword ref="tqstyle.html#StyleFlags">StyleFlags</keyword>
+    <keyword ref="tqstyle.html#StyleHint">StyleHint</keyword>
+    <keyword ref="tqstyle.html#StylePixmap">StylePixmap</keyword>
+    <keyword ref="tqstyle.html#SubControl">SubControl</keyword>
+    <keyword ref="tqstyle.html#SubRect">SubRect</keyword>
+    <keyword ref="tqstyle.html#drawComplexControl">drawComplexControl</keyword>
+    <keyword ref="tqstyle.html#drawComplexControlMask">drawComplexControlMask</keyword>
+    <keyword ref="tqstyle.html#drawControl">drawControl</keyword>
+    <keyword ref="tqstyle.html#drawControlMask">drawControlMask</keyword>
+    <keyword ref="tqstyle.html#drawItem">drawItem</keyword>
+    <keyword ref="tqstyle.html#drawPrimitive">drawPrimitive</keyword>
+    <keyword ref="tqstyle.html#itemRect">itemRect</keyword>
+    <keyword ref="tqstyle.html#pixelMetric">pixelMetric</keyword>
+    <keyword ref="tqstyle.html#polish">polish</keyword>
+    <keyword ref="tqstyle.html#polishPopupMenu">polishPopupMenu</keyword>
+    <keyword ref="tqstyle.html#querySubControl">querySubControl</keyword>
+    <keyword ref="tqstyle.html#querySubControlMetrics">querySubControlMetrics</keyword>
+    <keyword ref="tqstyle.html#sizeFromContents">sizeFromContents</keyword>
+    <keyword ref="tqstyle.html#styleHint">styleHint</keyword>
+    <keyword ref="tqstyle.html#stylePixmap">stylePixmap</keyword>
+    <keyword ref="tqstyle.html#subRect">subRect</keyword>
+    <keyword ref="tqstyle.html#unPolish">unPolish</keyword>
+    <keyword ref="tqstyle.html#visualRect">visualRect</keyword>
+    <keyword ref="tqstyle.html#~TQStyle">~TQStyle</keyword>
+    <section ref="tqstyle-members.html" title="List of All Member Functions"/>
+    <section ref="tqstyle-h.html" title="Header File"/>
 </section>
-<section ref="ntqstylefactory.html" title="QStyleFactory Class Reference">
-    <keyword ref="ntqstylefactory.html">QStyleFactory</keyword>
-    <keyword ref="ntqstylefactory.html#create">create</keyword>
-    <keyword ref="ntqstylefactory.html#keys">keys</keyword>
-    <section ref="qstylefactory-members.html" title="List of All Member Functions"/>
-    <section ref="qstylefactory-h.html" title="Header File"/>
+<section ref="tqstylefactory.html" title="TQStyleFactory Class Reference">
+    <keyword ref="tqstylefactory.html">TQStyleFactory</keyword>
+    <keyword ref="tqstylefactory.html#create">create</keyword>
+    <keyword ref="tqstylefactory.html#keys">keys</keyword>
+    <section ref="tqstylefactory-members.html" title="List of All Member Functions"/>
+    <section ref="tqstylefactory-h.html" title="Header File"/>
 </section>
-<section ref="qstyleoption.html" title="QStyleOption Class Reference">
-    <keyword ref="qstyleoption.html">QStyleOption</keyword>
-    <keyword ref="qstyleoption.html#StyleOptionDefault">StyleOptionDefault</keyword>
-    <keyword ref="qstyleoption.html#arrowType">arrowType</keyword>
-    <keyword ref="qstyleoption.html#checkListItem">checkListItem</keyword>
-    <keyword ref="qstyleoption.html#color">color</keyword>
-    <keyword ref="qstyleoption.html#day">day</keyword>
-    <keyword ref="qstyleoption.html#frameShadow">frameShadow</keyword>
-    <keyword ref="qstyleoption.html#frameShape">frameShape</keyword>
-    <keyword ref="qstyleoption.html#headerSection">headerSection</keyword>
-    <keyword ref="qstyleoption.html#isDefault">isDefault</keyword>
-    <keyword ref="qstyleoption.html#lineWidth">lineWidth</keyword>
-    <keyword ref="qstyleoption.html#listViewItem">listViewItem</keyword>
-    <keyword ref="qstyleoption.html#maxIconWidth">maxIconWidth</keyword>
-    <keyword ref="qstyleoption.html#menuItem">menuItem</keyword>
-    <keyword ref="qstyleoption.html#midLineWidth">midLineWidth</keyword>
-    <keyword ref="qstyleoption.html#rect">rect</keyword>
-    <keyword ref="qstyleoption.html#tab">tab</keyword>
-    <keyword ref="qstyleoption.html#tabWidth">tabWidth</keyword>
-    <keyword ref="qstyleoption.html#widget">widget</keyword>
-    <section ref="qstyleoption-members.html" title="List of All Member Functions"/>
-    <section ref="qstyle-h.html" title="Header File"/>
+<section ref="tqstyleoption.html" title="TQStyleOption Class Reference">
+    <keyword ref="tqstyleoption.html">TQStyleOption</keyword>
+    <keyword ref="tqstyleoption.html#StyleOptionDefault">StyleOptionDefault</keyword>
+    <keyword ref="tqstyleoption.html#arrowType">arrowType</keyword>
+    <keyword ref="tqstyleoption.html#checkListItem">checkListItem</keyword>
+    <keyword ref="tqstyleoption.html#color">color</keyword>
+    <keyword ref="tqstyleoption.html#day">day</keyword>
+    <keyword ref="tqstyleoption.html#frameShadow">frameShadow</keyword>
+    <keyword ref="tqstyleoption.html#frameShape">frameShape</keyword>
+    <keyword ref="tqstyleoption.html#headerSection">headerSection</keyword>
+    <keyword ref="tqstyleoption.html#isDefault">isDefault</keyword>
+    <keyword ref="tqstyleoption.html#lineWidth">lineWidth</keyword>
+    <keyword ref="tqstyleoption.html#listViewItem">listViewItem</keyword>
+    <keyword ref="tqstyleoption.html#maxIconWidth">maxIconWidth</keyword>
+    <keyword ref="tqstyleoption.html#menuItem">menuItem</keyword>
+    <keyword ref="tqstyleoption.html#midLineWidth">midLineWidth</keyword>
+    <keyword ref="tqstyleoption.html#rect">rect</keyword>
+    <keyword ref="tqstyleoption.html#tab">tab</keyword>
+    <keyword ref="tqstyleoption.html#tabWidth">tabWidth</keyword>
+    <keyword ref="tqstyleoption.html#widget">widget</keyword>
+    <section ref="tqstyleoption-members.html" title="List of All Member Functions"/>
+    <section ref="tqstyle-h.html" title="Header File"/>
 </section>
-<section ref="ntqstyleplugin.html" title="QStylePlugin Class Reference">
-    <keyword ref="ntqstyleplugin.html">QStylePlugin</keyword>
-    <keyword ref="ntqstyleplugin.html#create">create</keyword>
-    <keyword ref="ntqstyleplugin.html#keys">keys</keyword>
-    <keyword ref="ntqstyleplugin.html#~QStylePlugin">~QStylePlugin</keyword>
-    <section ref="qstyleplugin-members.html" title="List of All Member Functions"/>
-    <section ref="qstyleplugin-h.html" title="Header File"/>
+<section ref="tqstyleplugin.html" title="TQStylePlugin Class Reference">
+    <keyword ref="tqstyleplugin.html">TQStylePlugin</keyword>
+    <keyword ref="tqstyleplugin.html#create">create</keyword>
+    <keyword ref="tqstyleplugin.html#keys">keys</keyword>
+    <keyword ref="tqstyleplugin.html#~TQStylePlugin">~TQStylePlugin</keyword>
+    <section ref="tqstyleplugin-members.html" title="List of All Member Functions"/>
+    <section ref="tqstyleplugin-h.html" title="Header File"/>
 </section>
-<section ref="ntqstylesheet.html" title="QStyleSheet Class Reference">
-    <keyword ref="ntqstylesheet.html">QStyleSheet</keyword>
-    <keyword ref="ntqstylesheet.html#convertFromPlainText">convertFromPlainText</keyword>
-    <keyword ref="ntqstylesheet.html#defaultSheet">defaultSheet</keyword>
-    <keyword ref="ntqstylesheet.html#error">error</keyword>
-    <keyword ref="ntqstylesheet.html#escape">escape</keyword>
-    <keyword ref="ntqstylesheet.html#item">item</keyword>
-    <keyword ref="ntqstylesheet.html#mightBeRichText">mightBeRichText</keyword>
-    <keyword ref="ntqstylesheet.html#scaleFont">scaleFont</keyword>
-    <keyword ref="ntqstylesheet.html#setDefaultSheet">setDefaultSheet</keyword>
-    <keyword ref="ntqstylesheet.html#tag">tag</keyword>
-    <keyword ref="ntqstylesheet.html#~QStyleSheet">~QStyleSheet</keyword>
-    <section ref="qstylesheet-members.html" title="List of All Member Functions"/>
-    <section ref="qstylesheet-h.html" title="Header File"/>
+<section ref="tqstylesheet.html" title="TQStyleSheet Class Reference">
+    <keyword ref="tqstylesheet.html">TQStyleSheet</keyword>
+    <keyword ref="tqstylesheet.html#convertFromPlainText">convertFromPlainText</keyword>
+    <keyword ref="tqstylesheet.html#defaultSheet">defaultSheet</keyword>
+    <keyword ref="tqstylesheet.html#error">error</keyword>
+    <keyword ref="tqstylesheet.html#escape">escape</keyword>
+    <keyword ref="tqstylesheet.html#item">item</keyword>
+    <keyword ref="tqstylesheet.html#mightBeRichText">mightBeRichText</keyword>
+    <keyword ref="tqstylesheet.html#scaleFont">scaleFont</keyword>
+    <keyword ref="tqstylesheet.html#setDefaultSheet">setDefaultSheet</keyword>
+    <keyword ref="tqstylesheet.html#tag">tag</keyword>
+    <keyword ref="tqstylesheet.html#~TQStyleSheet">~TQStyleSheet</keyword>
+    <section ref="tqstylesheet-members.html" title="List of All Member Functions"/>
+    <section ref="tqstylesheet-h.html" title="Header File"/>
 </section>
-<section ref="qstylesheetitem.html" title="QStyleSheetItem Class Reference">
-    <keyword ref="qstylesheetitem.html">QStyleSheetItem</keyword>
-    <keyword ref="qstylesheetitem.html#DisplayMode">DisplayMode</keyword>
-    <keyword ref="qstylesheetitem.html#ListStyle">ListStyle</keyword>
-    <keyword ref="qstylesheetitem.html#Margin">Margin</keyword>
-    <keyword ref="qstylesheetitem.html#VerticalAlignment">VerticalAlignment</keyword>
-    <keyword ref="qstylesheetitem.html#WhiteSpaceMode">WhiteSpaceMode</keyword>
-    <keyword ref="qstylesheetitem.html#alignment">alignment</keyword>
-    <keyword ref="qstylesheetitem.html#allowedInContext">allowedInContext</keyword>
-    <keyword ref="qstylesheetitem.html#color">color</keyword>
-    <keyword ref="qstylesheetitem.html#contexts">contexts</keyword>
-    <keyword ref="qstylesheetitem.html#definesFontItalic">definesFontItalic</keyword>
-    <keyword ref="qstylesheetitem.html#definesFontStrikeOut">definesFontStrikeOut</keyword>
-    <keyword ref="qstylesheetitem.html#definesFontUnderline">definesFontUnderline</keyword>
-    <keyword ref="qstylesheetitem.html#displayMode">displayMode</keyword>
-    <keyword ref="qstylesheetitem.html#fontFamily">fontFamily</keyword>
-    <keyword ref="qstylesheetitem.html#fontItalic">fontItalic</keyword>
-    <keyword ref="qstylesheetitem.html#fontSize">fontSize</keyword>
-    <keyword ref="qstylesheetitem.html#fontStrikeOut">fontStrikeOut</keyword>
-    <keyword ref="qstylesheetitem.html#fontUnderline">fontUnderline</keyword>
-    <keyword ref="qstylesheetitem.html#fontWeight">fontWeight</keyword>
-    <keyword ref="qstylesheetitem.html#isAnchor">isAnchor</keyword>
-    <keyword ref="qstylesheetitem.html#listStyle">listStyle</keyword>
-    <keyword ref="qstylesheetitem.html#logicalFontSize">logicalFontSize</keyword>
-    <keyword ref="qstylesheetitem.html#logicalFontSizeStep">logicalFontSizeStep</keyword>
-    <keyword ref="qstylesheetitem.html#margin">margin</keyword>
-    <keyword ref="qstylesheetitem.html#name">name</keyword>
-    <keyword ref="qstylesheetitem.html#operator-eq">operator=</keyword>
-    <keyword ref="qstylesheetitem.html#selfNesting">selfNesting</keyword>
-    <keyword ref="qstylesheetitem.html#setAlignment">setAlignment</keyword>
-    <keyword ref="qstylesheetitem.html#setAnchor">setAnchor</keyword>
-    <keyword ref="qstylesheetitem.html#setColor">setColor</keyword>
-    <keyword ref="qstylesheetitem.html#setContexts">setContexts</keyword>
-    <keyword ref="qstylesheetitem.html#setDisplayMode">setDisplayMode</keyword>
-    <keyword ref="qstylesheetitem.html#setFontFamily">setFontFamily</keyword>
-    <keyword ref="qstylesheetitem.html#setFontItalic">setFontItalic</keyword>
-    <keyword ref="qstylesheetitem.html#setFontSize">setFontSize</keyword>
-    <keyword ref="qstylesheetitem.html#setFontStrikeOut">setFontStrikeOut</keyword>
-    <keyword ref="qstylesheetitem.html#setFontUnderline">setFontUnderline</keyword>
-    <keyword ref="qstylesheetitem.html#setFontWeight">setFontWeight</keyword>
-    <keyword ref="qstylesheetitem.html#setListStyle">setListStyle</keyword>
-    <keyword ref="qstylesheetitem.html#setLogicalFontSize">setLogicalFontSize</keyword>
-    <keyword ref="qstylesheetitem.html#setLogicalFontSizeStep">setLogicalFontSizeStep</keyword>
-    <keyword ref="qstylesheetitem.html#setMargin">setMargin</keyword>
-    <keyword ref="qstylesheetitem.html#setSelfNesting">setSelfNesting</keyword>
-    <keyword ref="qstylesheetitem.html#setVerticalAlignment">setVerticalAlignment</keyword>
-    <keyword ref="qstylesheetitem.html#setWhiteSpaceMode">setWhiteSpaceMode</keyword>
-    <keyword ref="qstylesheetitem.html#styleSheet">styleSheet</keyword>
-    <keyword ref="qstylesheetitem.html#verticalAlignment">verticalAlignment</keyword>
-    <keyword ref="qstylesheetitem.html#whiteSpaceMode">whiteSpaceMode</keyword>
-    <keyword ref="qstylesheetitem.html#~QStyleSheetItem">~QStyleSheetItem</keyword>
-    <section ref="qstylesheetitem-members.html" title="List of All Member Functions"/>
-    <section ref="qstylesheet-h.html" title="Header File"/>
+<section ref="tqstylesheetitem.html" title="TQStyleSheetItem Class Reference">
+    <keyword ref="tqstylesheetitem.html">TQStyleSheetItem</keyword>
+    <keyword ref="tqstylesheetitem.html#DisplayMode">DisplayMode</keyword>
+    <keyword ref="tqstylesheetitem.html#ListStyle">ListStyle</keyword>
+    <keyword ref="tqstylesheetitem.html#Margin">Margin</keyword>
+    <keyword ref="tqstylesheetitem.html#VerticalAlignment">VerticalAlignment</keyword>
+    <keyword ref="tqstylesheetitem.html#WhiteSpaceMode">WhiteSpaceMode</keyword>
+    <keyword ref="tqstylesheetitem.html#alignment">alignment</keyword>
+    <keyword ref="tqstylesheetitem.html#allowedInContext">allowedInContext</keyword>
+    <keyword ref="tqstylesheetitem.html#color">color</keyword>
+    <keyword ref="tqstylesheetitem.html#contexts">contexts</keyword>
+    <keyword ref="tqstylesheetitem.html#definesFontItalic">definesFontItalic</keyword>
+    <keyword ref="tqstylesheetitem.html#definesFontStrikeOut">definesFontStrikeOut</keyword>
+    <keyword ref="tqstylesheetitem.html#definesFontUnderline">definesFontUnderline</keyword>
+    <keyword ref="tqstylesheetitem.html#displayMode">displayMode</keyword>
+    <keyword ref="tqstylesheetitem.html#fontFamily">fontFamily</keyword>
+    <keyword ref="tqstylesheetitem.html#fontItalic">fontItalic</keyword>
+    <keyword ref="tqstylesheetitem.html#fontSize">fontSize</keyword>
+    <keyword ref="tqstylesheetitem.html#fontStrikeOut">fontStrikeOut</keyword>
+    <keyword ref="tqstylesheetitem.html#fontUnderline">fontUnderline</keyword>
+    <keyword ref="tqstylesheetitem.html#fontWeight">fontWeight</keyword>
+    <keyword ref="tqstylesheetitem.html#isAnchor">isAnchor</keyword>
+    <keyword ref="tqstylesheetitem.html#listStyle">listStyle</keyword>
+    <keyword ref="tqstylesheetitem.html#logicalFontSize">logicalFontSize</keyword>
+    <keyword ref="tqstylesheetitem.html#logicalFontSizeStep">logicalFontSizeStep</keyword>
+    <keyword ref="tqstylesheetitem.html#margin">margin</keyword>
+    <keyword ref="tqstylesheetitem.html#name">name</keyword>
+    <keyword ref="tqstylesheetitem.html#operator-eq">operator=</keyword>
+    <keyword ref="tqstylesheetitem.html#selfNesting">selfNesting</keyword>
+    <keyword ref="tqstylesheetitem.html#setAlignment">setAlignment</keyword>
+    <keyword ref="tqstylesheetitem.html#setAnchor">setAnchor</keyword>
+    <keyword ref="tqstylesheetitem.html#setColor">setColor</keyword>
+    <keyword ref="tqstylesheetitem.html#setContexts">setContexts</keyword>
+    <keyword ref="tqstylesheetitem.html#setDisplayMode">setDisplayMode</keyword>
+    <keyword ref="tqstylesheetitem.html#setFontFamily">setFontFamily</keyword>
+    <keyword ref="tqstylesheetitem.html#setFontItalic">setFontItalic</keyword>
+    <keyword ref="tqstylesheetitem.html#setFontSize">setFontSize</keyword>
+    <keyword ref="tqstylesheetitem.html#setFontStrikeOut">setFontStrikeOut</keyword>
+    <keyword ref="tqstylesheetitem.html#setFontUnderline">setFontUnderline</keyword>
+    <keyword ref="tqstylesheetitem.html#setFontWeight">setFontWeight</keyword>
+    <keyword ref="tqstylesheetitem.html#setListStyle">setListStyle</keyword>
+    <keyword ref="tqstylesheetitem.html#setLogicalFontSize">setLogicalFontSize</keyword>
+    <keyword ref="tqstylesheetitem.html#setLogicalFontSizeStep">setLogicalFontSizeStep</keyword>
+    <keyword ref="tqstylesheetitem.html#setMargin">setMargin</keyword>
+    <keyword ref="tqstylesheetitem.html#setSelfNesting">setSelfNesting</keyword>
+    <keyword ref="tqstylesheetitem.html#setVerticalAlignment">setVerticalAlignment</keyword>
+    <keyword ref="tqstylesheetitem.html#setWhiteSpaceMode">setWhiteSpaceMode</keyword>
+    <keyword ref="tqstylesheetitem.html#styleSheet">styleSheet</keyword>
+    <keyword ref="tqstylesheetitem.html#verticalAlignment">verticalAlignment</keyword>
+    <keyword ref="tqstylesheetitem.html#whiteSpaceMode">whiteSpaceMode</keyword>
+    <keyword ref="tqstylesheetitem.html#~TQStyleSheetItem">~TQStyleSheetItem</keyword>
+    <section ref="tqstylesheetitem-members.html" title="List of All Member Functions"/>
+    <section ref="tqstylesheet-h.html" title="Header File"/>
 </section>
 <section ref="ntqsyntaxhighlighter.html" title="QSyntaxHighlighter Class Reference">
     <keyword ref="ntqsyntaxhighlighter.html">QSyntaxHighlighter</keyword>

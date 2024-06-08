@@ -783,7 +783,7 @@ SeeAlso: ???
 Feature: STYLE
 Section: Widgets
 Requires: DRAWUTIL
-Name: QStyle
+Name: TQStyle
 SeeAlso: ???
 
 Feature: WIDGET_TOPEXTRA

@@ -47,7 +47,7 @@
 #include "ntqpushbutton.h"
 #include "tqimage.h"
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "tqobjectlist.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"

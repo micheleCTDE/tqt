@@ -317,7 +317,7 @@ public:
     };
 #endif
 
-    // documented in qstyle.cpp
+    // documented in tqstyle.cpp
 #ifdef TQT_NO_COMPAT
     enum GUIStyle {
 	WindowsStyle = 1,     // ### TQt 4.0: either remove the obsolete enums or clean up compat vs.
@@ -856,7 +856,7 @@ public:
 	WV_CE_based	= 0x0f00
     };
 
-    // documented in qstyle.cpp
+    // documented in tqstyle.cpp
     enum UIEffect {
 	UI_General,
 	UI_AnimateMenu,

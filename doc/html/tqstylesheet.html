@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qstylesheet.cpp:854 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqstylesheet.cpp:854 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -34,9 +34,9 @@ body { background: #ffffff; color: black; }
 <p>The TQStyleSheet class is a collection of styles for rich text
 rendering and a generator of tags.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qstylesheet-h.html">ntqstylesheet.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqstylesheet-h.html">tqstylesheet.h</a>&gt;</tt>
 <p>Inherits <a href="tqobject.html">TQObject</a>.
-<p><a href="qstylesheet-members.html">List of all member functions.</a>
+<p><a href="tqstylesheet-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQStyleSheet"><b>TQStyleSheet</b></a> ( TQObject&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
@@ -63,7 +63,7 @@ The TQStyleSheet class is a collection of styles for rich text
 rendering and a generator of tags.
 <p> 
 
-<p> By creating <a href="qstylesheetitem.html">TQStyleSheetItem</a> objects for a style sheet you build a
+<p> By creating <a href="tqstylesheetitem.html">TQStyleSheetItem</a> objects for a style sheet you build a
 definition of a set of tags. This definition will be used by the
 internal rich text rendering system to parse and display text
 documents to which the style sheet applies. Rich text is normally
@@ -283,16 +283,16 @@ the child still exists).
 Destroys the style sheet. All styles inserted into the style sheet
 will be deleted.
 
-<h3 class=fn><a href="tqstring.html">TQString</a> <a name="convertFromPlainText"></a>TQStyleSheet::convertFromPlainText ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;plain, <a href="qstylesheetitem.html#WhiteSpaceMode-enum">TQStyleSheetItem::WhiteSpaceMode</a>&nbsp;mode = TQStyleSheetItem::WhiteSpacePre )<tt> [static]</tt>
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="convertFromPlainText"></a>TQStyleSheet::convertFromPlainText ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;plain, <a href="tqstylesheetitem.html#WhiteSpaceMode-enum">TQStyleSheetItem::WhiteSpaceMode</a>&nbsp;mode = TQStyleSheetItem::WhiteSpacePre )<tt> [static]</tt>
 </h3>  Auxiliary function. Converts the plain text string <em>plain</em> to a
 rich text formatted paragraph while preserving most of its look.
-<p> <em>mode</em> defines the whitespace mode. Possible values are <a href="qstylesheetitem.html#WhiteSpaceMode-enum">TQStyleSheetItem::WhiteSpacePre</a> (no wrapping, all whitespaces
-preserved) and <a href="qstylesheetitem.html#WhiteSpaceMode-enum">TQStyleSheetItem::WhiteSpaceNormal</a> (wrapping,
+<p> <em>mode</em> defines the whitespace mode. Possible values are <a href="tqstylesheetitem.html#WhiteSpaceMode-enum">TQStyleSheetItem::WhiteSpacePre</a> (no wrapping, all whitespaces
+preserved) and <a href="tqstylesheetitem.html#WhiteSpaceMode-enum">TQStyleSheetItem::WhiteSpaceNormal</a> (wrapping,
 simplified whitespaces).
 <p> <p>See also <a href="#escape">escape</a>().
 
 <p>Examples: <a href="qaction-application-example.html#x1163">action/application.cpp</a>, <a href="simple-application-example.html#x1581">application/application.cpp</a>, and <a href="mdi-example.html#x2067">mdi/application.cpp</a>.
-<h3 class=fn><a href="ntqstylesheet.html">TQStyleSheet</a>&nbsp;* <a name="defaultSheet"></a>TQStyleSheet::defaultSheet ()<tt> [static]</tt>
+<h3 class=fn><a href="tqstylesheet.html">TQStyleSheet</a>&nbsp;* <a name="defaultSheet"></a>TQStyleSheet::defaultSheet ()<tt> [static]</tt>
 </h3>
 Returns the application-wide default style sheet. This style sheet
 is used by rich text rendering classes such as <a href="ntqsimplerichtext.html">TQSimpleRichText</a>,
@@ -319,11 +319,11 @@ Auxiliary function. Converts the plain text string <em>plain</em> to a
 rich text formatted string with any HTML meta-characters escaped.
 <p> <p>See also <a href="#convertFromPlainText">convertFromPlainText</a>().
 
-<h3 class=fn><a href="qstylesheetitem.html">TQStyleSheetItem</a>&nbsp;* <a name="item"></a>TQStyleSheet::item ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name )
+<h3 class=fn><a href="tqstylesheetitem.html">TQStyleSheetItem</a>&nbsp;* <a name="item"></a>TQStyleSheet::item ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name )
 </h3>
 Returns the style called <em>name</em> or 0 if there is no such style.
 
-<h3 class=fn>const&nbsp;<a href="qstylesheetitem.html">TQStyleSheetItem</a>&nbsp;* <a name="item-2"></a>TQStyleSheet::item ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name ) const
+<h3 class=fn>const&nbsp;<a href="tqstylesheetitem.html">TQStyleSheetItem</a>&nbsp;* <a name="item-2"></a>TQStyleSheet::item ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name ) const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Returns the style called <em>name</em> or 0 if there is no such style
@@ -345,9 +345,9 @@ corresponding to the logical font size <em>logicalSize</em>.
 <p> When calling this function, <em>font</em> has a point size corresponding
 to the logical font size 3.
 <p> Logical font sizes range from 1 to 7, with 1 being the smallest.
-<p> <p>See also <a href="qstylesheetitem.html#logicalFontSize">TQStyleSheetItem::logicalFontSize</a>(), <a href="qstylesheetitem.html#logicalFontSizeStep">TQStyleSheetItem::logicalFontSizeStep</a>(), and <a href="ntqfont.html#setPointSize">TQFont::setPointSize</a>().
+<p> <p>See also <a href="tqstylesheetitem.html#logicalFontSize">TQStyleSheetItem::logicalFontSize</a>(), <a href="tqstylesheetitem.html#logicalFontSizeStep">TQStyleSheetItem::logicalFontSizeStep</a>(), and <a href="ntqfont.html#setPointSize">TQFont::setPointSize</a>().
 
-<h3 class=fn>void <a name="setDefaultSheet"></a>TQStyleSheet::setDefaultSheet ( <a href="ntqstylesheet.html">TQStyleSheet</a>&nbsp;*&nbsp;sheet )<tt> [static]</tt>
+<h3 class=fn>void <a name="setDefaultSheet"></a>TQStyleSheet::setDefaultSheet ( <a href="tqstylesheet.html">TQStyleSheet</a>&nbsp;*&nbsp;sheet )<tt> [static]</tt>
 </h3>
 Sets the application-wide default style sheet to <em>sheet</em>,
 deleting any style sheet previously set. The ownership is

@@ -18,7 +18,7 @@
 #include <ntqlabel.h>
 #include <tqimage.h>
 #include <ntqpainter.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 
 
 class MyListBoxItem : public TQListBoxItem

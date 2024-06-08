@@ -47,7 +47,7 @@
 #include "ntqdrawutil.h"
 #include "ntqdatetime.h"
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqpushbutton.h"
 #include "ntqcursor.h"
 #include "ntqtimer.h"

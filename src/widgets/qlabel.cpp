@@ -49,8 +49,8 @@
 #include "ntqpicture.h"
 #include "ntqapplication.h"
 #include "ntqsimplerichtext.h"
-#include "ntqstylesheet.h"
-#include "ntqstyle.h"
+#include "tqstylesheet.h"
+#include "tqstyle.h"
 
 class TQLabelPrivate
 {

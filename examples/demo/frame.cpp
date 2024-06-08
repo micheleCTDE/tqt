@@ -16,7 +16,7 @@
 #include <ntqtoolbox.h>
 #include <ntqpainter.h>
 #include <tqwidgetstack.h>
-#include <ntqstylefactory.h>
+#include <tqstylefactory.h>
 #include <ntqaction.h>
 #include <ntqsignalmapper.h>
 #include <ntqdict.h>

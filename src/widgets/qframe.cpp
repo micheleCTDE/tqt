@@ -44,7 +44,7 @@
 #include "ntqdrawutil.h"
 #include "ntqframe.h"
 #include "ntqbitmap.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 
 /*!
     \class TQFrame

@@ -61,8 +61,8 @@
 #include "ntqlineedit.h"
 #include "ntqvbox.h"
 #include "ntqtooltip.h"
-#include "ntqstyle.h"
-#include "ntqstylesheet.h"
+#include "tqstyle.h"
+#include "tqstylesheet.h"
 #include "../kernel/qinternal_p.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"

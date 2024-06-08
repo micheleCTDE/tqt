@@ -99,7 +99,7 @@
 #include <ntqmessagebox.h>
 #include <ntqbuffer.h>
 #include <ntqdir.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 #include <ntqlabel.h>
 #include <ntqstatusbar.h>
 #include <ntqfile.h>
@@ -109,7 +109,7 @@
 #include <ntqtimer.h>
 #include <ntqlistbox.h>
 #include <ntqdockwindow.h>
-#include <ntqstylefactory.h>
+#include <tqstylefactory.h>
 #include <ntqvbox.h>
 #include <ntqprocess.h>
 #include <ntqsettings.h>

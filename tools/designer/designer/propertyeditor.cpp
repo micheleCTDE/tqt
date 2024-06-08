@@ -81,7 +81,7 @@
 #include <ntqdragobject.h>
 #include <tqdom.h>
 #include <ntqprocess.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 #include <ntqdatetimeedit.h>
 #include <ntqassistantclient.h>
 #include <ntqdrawutil.h>

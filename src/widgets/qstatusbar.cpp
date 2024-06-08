@@ -46,7 +46,7 @@
 #include "ntqpainter.h"
 #include "ntqtimer.h"
 #include "ntqdrawutil.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqsizegrip.h"
 
 /*!

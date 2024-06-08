@@ -17,7 +17,7 @@
 #include <tqiconset.h>
 #include <ntqfile.h>
 #include <tqtextstream.h>
-#include <ntqstylesheet.h>
+#include <tqstylesheet.h>
 #include <ntqmessagebox.h>
 #include <ntqfiledialog.h>
 #include <ntqapplication.h>

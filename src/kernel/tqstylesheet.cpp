@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqstylesheet.h"
+#include "tqstylesheet.h"
 
 #ifndef TQT_NO_RICHTEXT
 
@@ -78,7 +78,7 @@ public:
 };
 
 /*!
-    \class TQStyleSheetItem ntqstylesheet.h
+    \class TQStyleSheetItem tqstylesheet.h
     \brief The TQStyleSheetItem class provides an encapsulation of a set of text styles.
 
     \ingroup text
@@ -855,7 +855,7 @@ int TQStyleSheetItem::lineSpacing() const
 
 
 /*!
-    \class TQStyleSheet ntqstylesheet.h
+    \class TQStyleSheet tqstylesheet.h
     \ingroup text
     \brief The TQStyleSheet class is a collection of styles for rich text
     rendering and a generator of tags.

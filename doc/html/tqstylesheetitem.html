@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qstylesheet.cpp:77 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqstylesheet.cpp:77 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,9 +33,9 @@ body { background: #ffffff; color: black; }
 
 <p>The TQStyleSheetItem class provides an encapsulation of a set of text styles.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qstylesheet-h.html">ntqstylesheet.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqstylesheet-h.html">tqstylesheet.h</a>&gt;</tt>
 <p>Inherits <a href="ntqt.html">TQt</a>.
-<p><a href="qstylesheetitem-members.html">List of all member functions.</a>
+<p><a href="tqstylesheetitem-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQStyleSheetItem"><b>TQStyleSheetItem</b></a> ( TQStyleSheet&nbsp;*&nbsp;parent, const&nbsp;TQString&nbsp;&amp;&nbsp;name )</li>
@@ -100,7 +100,7 @@ body { background: #ffffff; color: black; }
 The TQStyleSheetItem class provides an encapsulation of a set of text styles.
 <p> 
 <p> A style sheet item consists of a name and a set of attributes that
-specifiy its font, color, etc. When used in a <a href="ntqstylesheet.html">style sheet</a> (see <a href="#styleSheet">styleSheet</a>()), items define the <a href="#name">name</a>() of
+specifiy its font, color, etc. When used in a <a href="tqstylesheet.html">style sheet</a> (see <a href="#styleSheet">styleSheet</a>()), items define the <a href="#name">name</a>() of
 a rich text tag and the display property changes associated with
 it.
 <p> The <a href="#DisplayMode-enum">display mode</a>
@@ -167,7 +167,7 @@ baseline of the parent
 </ul><p> 
 <h3 class=fn><a name="WhiteSpaceMode-enum"></a>TQStyleSheetItem::WhiteSpaceMode</h3>
 
-<p> This enum defines the ways in which <a href="ntqstylesheet.html">TQStyleSheet</a> can treat
+<p> This enum defines the ways in which <a href="tqstylesheet.html">TQStyleSheet</a> can treat
 whitespace.
 <ul>
 <li><tt>TQStyleSheetItem::WhiteSpaceNormal</tt> - any sequence of whitespace (including
@@ -179,14 +179,14 @@ WhiteSpaceNormal, but no automatic line-breaks occur. To break
 lines manually, use the <tt>&lt;br&gt;</tt> tag.
 </ul><p> 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQStyleSheetItem"></a>TQStyleSheetItem::TQStyleSheetItem ( <a href="ntqstylesheet.html">TQStyleSheet</a>&nbsp;*&nbsp;parent, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name )
+<h3 class=fn><a name="TQStyleSheetItem"></a>TQStyleSheetItem::TQStyleSheetItem ( <a href="tqstylesheet.html">TQStyleSheet</a>&nbsp;*&nbsp;parent, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name )
 </h3>
 Constructs a new style called <em>name</em> for the stylesheet <em>parent</em>.
 <p> All properties in TQStyleSheetItem are initially in the "do not
 change" state, except <a href="#DisplayMode-enum">display
     mode</a>, which defaults to <a href="#DisplayMode-enum">DisplayInline</a>.
 
-<h3 class=fn><a name="TQStyleSheetItem-2"></a>TQStyleSheetItem::TQStyleSheetItem ( const&nbsp;<a href="qstylesheetitem.html">TQStyleSheetItem</a>&nbsp;&amp;&nbsp;other )
+<h3 class=fn><a name="TQStyleSheetItem-2"></a>TQStyleSheetItem::TQStyleSheetItem ( const&nbsp;<a href="tqstylesheetitem.html">TQStyleSheetItem</a>&nbsp;&amp;&nbsp;other )
 </h3>
 Copy constructor. Constructs a copy of <em>other</em> that is not bound
 to any style sheet.
@@ -194,14 +194,14 @@ to any style sheet.
 <h3 class=fn><a name="~TQStyleSheetItem"></a>TQStyleSheetItem::~TQStyleSheetItem ()
 </h3>
 Destroys the style. Note that TQStyleSheetItem objects become
-owned by <a href="ntqstylesheet.html">TQStyleSheet</a> when they are created.
+owned by <a href="tqstylesheet.html">TQStyleSheet</a> when they are created.
 
 <h3 class=fn>int <a name="alignment"></a>TQStyleSheetItem::alignment () const
 </h3>
 Returns the alignment of this style. Possible values are <a href="ntqt.html#AlignmentFlags-enum">AlignAuto</a>, <a href="ntqt.html#AlignmentFlags-enum">AlignLeft</a>, <a href="ntqt.html#AlignmentFlags-enum">AlignRight</a>, <a href="ntqt.html#AlignmentFlags-enum">AlignCenter</a> or <a href="ntqt.html#AlignmentFlags-enum">AlignJustify</a>.
 <p> <p>See also <a href="#setAlignment">setAlignment</a>() and <a href="ntqt.html#AlignmentFlags-enum">TQt::AlignmentFlags</a>.
 
-<h3 class=fn>bool <a name="allowedInContext"></a>TQStyleSheetItem::allowedInContext ( const&nbsp;<a href="qstylesheetitem.html">TQStyleSheetItem</a>&nbsp;*&nbsp;s ) const
+<h3 class=fn>bool <a name="allowedInContext"></a>TQStyleSheetItem::allowedInContext ( const&nbsp;<a href="tqstylesheetitem.html">TQStyleSheetItem</a>&nbsp;*&nbsp;s ) const
 </h3>
 Returns TRUE if this style can be nested into an element of style
 <em>s</em>; otherwise returns FALSE.
@@ -242,7 +242,7 @@ property of the font; otherwise returns FALSE. A style does not
 define this until <a href="#setFontUnderline">setFontUnderline</a>() is called.
 <p> <p>See also <a href="#setFontUnderline">setFontUnderline</a>() and <a href="#fontUnderline">fontUnderline</a>().
 
-<h3 class=fn><a href="qstylesheetitem.html#DisplayMode-enum">DisplayMode</a> <a name="displayMode"></a>TQStyleSheetItem::displayMode () const
+<h3 class=fn><a href="tqstylesheetitem.html#DisplayMode-enum">DisplayMode</a> <a name="displayMode"></a>TQStyleSheetItem::displayMode () const
 </h3>
 Returns the <a href="#DisplayMode-enum">display
     mode</a> of the style.
@@ -294,7 +294,7 @@ Returns whether this style is an anchor.
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> Returns the linespacing
 
-<h3 class=fn><a href="qstylesheetitem.html#ListStyle-enum">ListStyle</a> <a name="listStyle"></a>TQStyleSheetItem::listStyle () const
+<h3 class=fn><a href="tqstylesheetitem.html#ListStyle-enum">ListStyle</a> <a name="listStyle"></a>TQStyleSheetItem::listStyle () const
 </h3>
 Returns the list style of the style.
 <p> <p>See also <a href="#setListStyle">setListStyle</a>() and <a href="#ListStyle-enum">ListStyle</a>.
@@ -312,7 +312,7 @@ Returns the logical font size step of this style.
 defines <tt>-1</tt>.
 <p> <p>See also <a href="#setLogicalFontSizeStep">setLogicalFontSizeStep</a>().
 
-<h3 class=fn>int <a name="margin"></a>TQStyleSheetItem::margin ( <a href="qstylesheetitem.html#Margin-enum">Margin</a>&nbsp;m ) const
+<h3 class=fn>int <a name="margin"></a>TQStyleSheetItem::margin ( <a href="tqstylesheetitem.html#Margin-enum">Margin</a>&nbsp;m ) const
 </h3>
 Returns the width of margin <em>m</em> in pixels.
 <p> The margin, <em>m</em>, can be <a href="#Margin-enum">MarginLeft</a>, <a href="#Margin-enum">MarginRight</a>, <a href="#Margin-enum">MarginTop</a>, <a href="#Margin-enum">MarginBottom</a>, or <a href="#Margin-enum">MarginFirstLine</a>.
@@ -328,7 +328,7 @@ Returns the name of the style item.
 <p> <p>See also <a href="#setNumberOfColumns">setNumberOfColumns</a>(), <a href="#displayMode">displayMode</a>(), and <a href="#setDisplayMode">setDisplayMode</a>().
 
 <p> 
-<h3 class=fn><a href="qstylesheetitem.html">TQStyleSheetItem</a>&nbsp;&amp; <a name="operator-eq"></a>TQStyleSheetItem::operator= ( const&nbsp;<a href="qstylesheetitem.html">TQStyleSheetItem</a>&nbsp;&amp;&nbsp;other )
+<h3 class=fn><a href="tqstylesheetitem.html">TQStyleSheetItem</a>&nbsp;&amp; <a name="operator-eq"></a>TQStyleSheetItem::operator= ( const&nbsp;<a href="tqstylesheetitem.html">TQStyleSheetItem</a>&nbsp;&amp;&nbsp;other )
 </h3>
 Assignment. Assings a copy of <em>other</em> that is not bound to any style sheet.
 Unbounds first from previous style sheet.
@@ -366,7 +366,7 @@ elements of this style. If <em>c</em> is empty, the style can be nested
 everywhere.
 <p> <p>See also <a href="#contexts">contexts</a>().
 
-<h3 class=fn>void <a name="setDisplayMode"></a>TQStyleSheetItem::setDisplayMode ( <a href="qstylesheetitem.html#DisplayMode-enum">DisplayMode</a>&nbsp;m )
+<h3 class=fn>void <a name="setDisplayMode"></a>TQStyleSheetItem::setDisplayMode ( <a href="tqstylesheetitem.html#DisplayMode-enum">DisplayMode</a>&nbsp;m )
 </h3>
 Sets the display mode of the style to <em>m</em>.
 <p> <p>See also <a href="#displayMode">displayMode</a>().
@@ -405,7 +405,7 @@ Sets the font weight setting of the style to <em>w</em>. Valid values
 are those defined by <a href="ntqfont.html#Weight-enum">TQFont::Weight</a>.
 <p> <p>See also <a href="ntqfont.html">TQFont</a> and <a href="#fontWeight">fontWeight</a>().
 
-<h3 class=fn>void <a name="setListStyle"></a>TQStyleSheetItem::setListStyle ( <a href="qstylesheetitem.html#ListStyle-enum">ListStyle</a>&nbsp;s )
+<h3 class=fn>void <a name="setListStyle"></a>TQStyleSheetItem::setListStyle ( <a href="tqstylesheetitem.html#ListStyle-enum">ListStyle</a>&nbsp;s )
 </h3>
 Sets the list style of the style to <em>s</em>.
 <p> This is used by nested elements that have a display mode of <a href="#DisplayMode-enum">DisplayListItem</a>.
@@ -422,7 +422,7 @@ logical sizes are 1 to 7.
 Sets the logical font size step of this style to <em>s</em>.
 <p> <p>See also <a href="#logicalFontSizeStep">logicalFontSizeStep</a>().
 
-<h3 class=fn>void <a name="setMargin"></a>TQStyleSheetItem::setMargin ( <a href="qstylesheetitem.html#Margin-enum">Margin</a>&nbsp;m, int&nbsp;v )
+<h3 class=fn>void <a name="setMargin"></a>TQStyleSheetItem::setMargin ( <a href="tqstylesheetitem.html#Margin-enum">Margin</a>&nbsp;m, int&nbsp;v )
 </h3>
 Sets the width of margin <em>m</em> to <em>v</em> pixels.
 <p> The margin, <em>m</em>, can be <a href="#Margin-enum">MarginLeft</a>, <a href="#Margin-enum">MarginRight</a>, <a href="#Margin-enum">MarginTop</a>, <a href="#Margin-enum">MarginBottom</a>, <a href="#Margin-enum">MarginFirstLine</a>, <a href="#Margin-enum">MarginAll</a>,
@@ -446,34 +446,34 @@ items <tt>&lt;li&gt;</tt> are not self-nesting. This means that starting a
 new paragraph or list item automatically closes the previous one.
 <p> <p>See also <a href="#selfNesting">selfNesting</a>().
 
-<h3 class=fn>void <a name="setVerticalAlignment"></a>TQStyleSheetItem::setVerticalAlignment ( <a href="qstylesheetitem.html#VerticalAlignment-enum">VerticalAlignment</a>&nbsp;valign )
+<h3 class=fn>void <a name="setVerticalAlignment"></a>TQStyleSheetItem::setVerticalAlignment ( <a href="tqstylesheetitem.html#VerticalAlignment-enum">VerticalAlignment</a>&nbsp;valign )
 </h3>
 Sets the vertical alignment to <em>valign</em>. Possible values are
 <a href="#VerticalAlignment-enum">VAlignBaseline</a>, <a href="#VerticalAlignment-enum">VAlignSub</a> or <a href="#VerticalAlignment-enum">VAlignSuper</a>.
 <p> The vertical alignment property is not inherited.
 <p> <p>See also <a href="#verticalAlignment">verticalAlignment</a>().
 
-<h3 class=fn>void <a name="setWhiteSpaceMode"></a>TQStyleSheetItem::setWhiteSpaceMode ( <a href="qstylesheetitem.html#WhiteSpaceMode-enum">WhiteSpaceMode</a>&nbsp;m )
+<h3 class=fn>void <a name="setWhiteSpaceMode"></a>TQStyleSheetItem::setWhiteSpaceMode ( <a href="tqstylesheetitem.html#WhiteSpaceMode-enum">WhiteSpaceMode</a>&nbsp;m )
 </h3>
 Sets the whitespace mode to <em>m</em>.
 <p> <p>See also <a href="#WhiteSpaceMode-enum">WhiteSpaceMode</a>.
 
-<h3 class=fn><a href="ntqstylesheet.html">TQStyleSheet</a>&nbsp;* <a name="styleSheet"></a>TQStyleSheetItem::styleSheet ()
+<h3 class=fn><a href="tqstylesheet.html">TQStyleSheet</a>&nbsp;* <a name="styleSheet"></a>TQStyleSheetItem::styleSheet ()
 </h3>
 Returns the style sheet this item is in.
 
-<h3 class=fn>const&nbsp;<a href="ntqstylesheet.html">TQStyleSheet</a>&nbsp;* <a name="styleSheet-2"></a>TQStyleSheetItem::styleSheet () const
+<h3 class=fn>const&nbsp;<a href="tqstylesheet.html">TQStyleSheet</a>&nbsp;* <a name="styleSheet-2"></a>TQStyleSheetItem::styleSheet () const
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Returns the style sheet this item is in.
 
-<h3 class=fn><a href="qstylesheetitem.html#VerticalAlignment-enum">VerticalAlignment</a> <a name="verticalAlignment"></a>TQStyleSheetItem::verticalAlignment () const
+<h3 class=fn><a href="tqstylesheetitem.html#VerticalAlignment-enum">VerticalAlignment</a> <a name="verticalAlignment"></a>TQStyleSheetItem::verticalAlignment () const
 </h3>
 Returns the vertical alignment of the style. Possible values are
 <a href="#VerticalAlignment-enum">VAlignBaseline</a>, <a href="#VerticalAlignment-enum">VAlignSub</a> or <a href="#VerticalAlignment-enum">VAlignSuper</a>.
 <p> <p>See also <a href="#setVerticalAlignment">setVerticalAlignment</a>().
 
-<h3 class=fn><a href="qstylesheetitem.html#WhiteSpaceMode-enum">WhiteSpaceMode</a> <a name="whiteSpaceMode"></a>TQStyleSheetItem::whiteSpaceMode () const
+<h3 class=fn><a href="tqstylesheetitem.html#WhiteSpaceMode-enum">WhiteSpaceMode</a> <a name="whiteSpaceMode"></a>TQStyleSheetItem::whiteSpaceMode () const
 </h3>
 Returns the whitespace mode.
 <p> <p>See also <a href="#setWhiteSpaceMode">setWhiteSpaceMode</a>() and <a href="#WhiteSpaceMode-enum">WhiteSpaceMode</a>.

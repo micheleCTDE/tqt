@@ -43,7 +43,7 @@
 #include "ntqtoolbutton.h"
 #include "ntqtooltip.h"
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqpainter.h"
 #include "tqiconset.h"
 #include "ntqcursor.h"

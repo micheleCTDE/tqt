@@ -85,7 +85,7 @@
 #include "ntqclipboard.h"
 #include "ntqwhatsthis.h" // ######## dependency
 #include "ntqsettings.h"
-#include "ntqstylefactory.h"
+#include "tqstylefactory.h"
 #include "ntqfileinfo.h"
 
 // Input method stuff - UNFINISHED

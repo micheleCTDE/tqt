@@ -54,7 +54,7 @@
 #include "ntqcombobox.h"
 #include "ntqtimer.h"
 #include "tqwidgetlist.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 
 static const char * const arrow_v_xpm[] = {
     "7 9 3 1",

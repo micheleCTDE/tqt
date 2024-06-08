@@ -2,7 +2,7 @@
 
 #include <ntqpopupmenu.h>
 #include <ntqmenubar.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 
 class MyPopupMenu : public TQPopupMenu
 {

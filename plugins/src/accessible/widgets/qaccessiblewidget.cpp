@@ -1,7 +1,7 @@
 #include "qaccessiblewidget.h"
 
 #include <ntqapplication.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 #include <tqobjectlist.h>
 #include <ntqpushbutton.h>
 #include <ntqslider.h>

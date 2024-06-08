@@ -50,7 +50,7 @@
 #include "ntqapplication.h"
 #include "tqmap.h"
 #include "ntqfileinfo.h"
-#include "ntqstylesheet.h"
+#include "tqstylesheet.h"
 #include "ntqmime.h"
 #include "tqimage.h"
 #include "ntqdragobject.h"
@@ -60,7 +60,7 @@
 #include "ntqcursor.h"
 #include "tqptrstack.h"
 #include "tqptrdict.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqcleanuphandler.h"
 #include "tqtextengine_p.h"
 #include <private/qunicodetables_p.h>

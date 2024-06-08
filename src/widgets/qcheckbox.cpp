@@ -47,7 +47,7 @@
 #include "ntqbitmap.h"
 #include "tqtextstream.h"
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 
 /*!
     \class TQCheckBox ntqcheckbox.h

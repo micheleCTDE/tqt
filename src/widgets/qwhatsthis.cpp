@@ -50,7 +50,7 @@
 #include "ntqbitmap.h"
 #include "ntqtooltip.h"
 #include "ntqsimplerichtext.h"
-#include "ntqstylesheet.h"
+#include "tqstylesheet.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"
 #endif

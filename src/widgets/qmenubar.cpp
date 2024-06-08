@@ -53,7 +53,7 @@
 #include "ntqlayout.h"
 #include "ntqcleanuphandler.h"
 #include "../kernel/qinternal_p.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqtimer.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"

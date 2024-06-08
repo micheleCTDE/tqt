@@ -50,7 +50,7 @@
 #include "tqptrdict.h"
 #include "ntqapplication.h"
 #include "ntqtimer.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqlistview.h"
 #ifdef TQ_WS_MAC
 # include "qt_mac.h"

@@ -1,4 +1,4 @@
-#include <ntqstyleplugin.h>
+#include <tqstyleplugin.h>
 #include <ntqcdestyle.h>
 
 class CDEStyle : public TQStylePlugin

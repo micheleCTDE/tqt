@@ -44,7 +44,7 @@
 
 #include "ntqpainter.h"
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 
 #if defined(TQ_WS_X11)
 #include "qt_x11_p.h"

@@ -50,7 +50,7 @@
 #include "tqobjectlist.h"
 #include "ntqpainter.h"
 #include "tqptrlist.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 
 const uint Default = QT_QSPLITTER_DEFAULT;
 

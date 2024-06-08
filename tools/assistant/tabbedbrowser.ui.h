@@ -11,7 +11,7 @@
 #include <ntqtoolbutton.h>
 #include <ntqpixmap.h>
 #include <tqiconset.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 #include <ntqtimer.h>
 
 #include "config.h"

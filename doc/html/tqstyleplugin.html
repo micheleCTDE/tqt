@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/styles/qstyleplugin.cpp:47 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/styles/tqstyleplugin.cpp:47 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,8 +33,8 @@ body { background: #ffffff; color: black; }
 
 <p>The TQStylePlugin class provides an abstract base for custom TQStyle plugins.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qstyleplugin-h.html">ntqstyleplugin.h</a>&gt;</tt>
-<p><a href="qstyleplugin-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqstyleplugin-h.html">tqstyleplugin.h</a>&gt;</tt>
+<p><a href="tqstyleplugin-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQStylePlugin"><b>TQStylePlugin</b></a> ()</li>
@@ -45,11 +45,11 @@ body { background: #ffffff; color: black; }
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQStylePlugin class provides an abstract base for custom <a href="ntqstyle.html">TQStyle</a> plugins.
+The TQStylePlugin class provides an abstract base for custom <a href="tqstyle.html">TQStyle</a> plugins.
 <p> 
 <p> The style plugin is a simple plugin interface that makes it easy
 to create custom styles that can be loaded dynamically into
-applications with a <a href="ntqstylefactory.html">TQStyleFactory</a>.
+applications with a <a href="tqstylefactory.html">TQStyleFactory</a>.
 <p> Writing a style plugin is achieved by subclassing this base class,
 reimplementing the pure virtual functions <a href="#keys">keys</a>() and <a href="#create">create</a>(), and
 exporting the class with the <tt>TQ_EXPORT_PLUGIN</tt> macro. See the
@@ -69,10 +69,10 @@ Destroys the style plugin.
 <p> You never have to call this explicitly. TQt destroys a plugin
 automatically when it is no longer used.
 
-<h3 class=fn><a href="ntqstyle.html">TQStyle</a>&nbsp;* <a name="create"></a>TQStylePlugin::create ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;key )<tt> [pure virtual]</tt>
+<h3 class=fn><a href="tqstyle.html">TQStyle</a>&nbsp;* <a name="create"></a>TQStylePlugin::create ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;key )<tt> [pure virtual]</tt>
 </h3>
 
-<p> Creates and returns a <a href="ntqstyle.html">TQStyle</a> object for the style key <em>key</em>. The
+<p> Creates and returns a <a href="tqstyle.html">TQStyle</a> object for the style key <em>key</em>. The
 style key is usually the class name of the required style.
 <p> <p>See also <a href="#keys">keys</a>().
 

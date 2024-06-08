@@ -58,7 +58,7 @@ The TQMacStyle class implements an Appearance Manager style.
 <p> This class is implemented as a wrapper to the Apple Appearance
 Manager. This allows your application to be styled by whatever
 theme your Macintosh is using. This is done by having primitives
-in <a href="ntqstyle.html">TQStyle</a> implemented in terms of what the Macintosh would
+in <a href="tqstyle.html">TQStyle</a> implemented in terms of what the Macintosh would
 normally theme (i.e. the Finder).
 <p> There are additional issues that should be taken
 into consideration to make an application compatible with the
@@ -76,7 +76,7 @@ does not fully implement this behaviour so as to maintain multiplatform
 compatibility. As a result some widgets sizes may be inappropriate (and
 subsequently not rendered correctly by the Appearance Manager).The
 <a href="tqwidget.html#sizeHint">TQWidget::sizeHint</a>() will return the appropriate size for many
-managed widgets (widgets enumerated in <a href="ntqstyle.html#ContentsType-enum">TQStyle::ContentsType</a>).
+managed widgets (widgets enumerated in <a href="tqstyle.html#ContentsType-enum">TQStyle::ContentsType</a>).
 <p> <li> Effects - TQMacStyle (in contrast to TQAquaStyle) is not emulating
 (except where Appearance Manager does not provide certain
 capabilities), for example <a href="ntqpushbutton.html">TQPushButton</a> pulsing effects. In this case a
@@ -90,7 +90,7 @@ your application (including the general color scheme to match the
 Aqua colors). The Guidelines mentioned above will remain current
 with new advances and design suggestions for Mac OS X.
 <p> Note that the functions provided by TQMacStyle are
-reimplementations of <a href="ntqstyle.html">TQStyle</a> functions; see TQStyle for their
+reimplementations of <a href="tqstyle.html">TQStyle</a> functions; see TQStyle for their
 documentation.
 <p>See also <a href="appearance.html">Widget Appearance and Style</a>.
 

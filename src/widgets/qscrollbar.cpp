@@ -44,7 +44,7 @@
 #include "ntqbitmap.h"
 #include "ntqapplication.h"
 #include "ntqtimer.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #ifndef TQT_NO_CURSOR
 #include <ntqcursor.h>
 #endif

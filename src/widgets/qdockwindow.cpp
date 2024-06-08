@@ -55,7 +55,7 @@
 #include "ntqtooltip.h"
 #include "ntqguardedptr.h"
 #include "ntqcursor.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 
 #if defined(TQ_WS_MAC9)
 #define MAC_DRAG_HACK

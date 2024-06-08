@@ -58,7 +58,7 @@
 #include "ntqpopupmenu.h"
 #include "tqstringlist.h"
 #include "ntqguardedptr.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqwhatsthis.h"
 #include "../kernel/qinternal_p.h"
 #include "private/tqtextlayout_p.h"

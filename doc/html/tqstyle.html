@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qstyle.cpp:306 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqstyle.cpp:306 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,10 +33,10 @@ body { background: #ffffff; color: black; }
 
 <p>The TQStyle class specifies the look and feel of a GUI.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qstyle-h.html">ntqstyle.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqstyle-h.html">tqstyle.h</a>&gt;</tt>
 <p>Inherits <a href="tqobject.html">TQObject</a>.
 <p>Inherited by <a href="ntqcommonstyle.html">TQCommonStyle</a>.
-<p><a href="qstyle-members.html">List of all member functions.</a>
+<p><a href="tqstyle-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQStyle"><b>TQStyle</b></a> ()</li>
@@ -650,7 +650,7 @@ Destroys the style and frees all allocated resources.
 
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> 
-<h3 class=fn>void <a name="drawComplexControl"></a>TQStyle::drawComplexControl ( <a href="ntqstyle.html#ComplexControl-enum">ComplexControl</a>&nbsp;control, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="qcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, SFlags&nbsp;how = Style_Default, SCFlags&nbsp;sub = SC_All, SCFlags&nbsp;subActive = SC_None, const&nbsp;<a href="qstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
+<h3 class=fn>void <a name="drawComplexControl"></a>TQStyle::drawComplexControl ( <a href="tqstyle.html#ComplexControl-enum">ComplexControl</a>&nbsp;control, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="qcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, SFlags&nbsp;how = Style_Default, SCFlags&nbsp;sub = SC_All, SCFlags&nbsp;subActive = SC_None, const&nbsp;<a href="tqstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Draws the ComplexControl <em>control</em> using the painter <em>p</em> in the
@@ -701,9 +701,9 @@ the appropriate <em>widget</em> and <em>opt</em> usage:
 <tr bgcolor="#d0d0d0"> <td valign="top"><a href="#StyleFlags-enum">Style_HasFocus</a> <td valign="top">Set if the slider has input focus.
 <tr bgcolor="#f0f0f0"> <td valign="top" colspan="1" rowspan="6"> <a href="#ComplexControl-enum">CC_ToolButton</a>(const <a href="ntqtoolbutton.html">TQToolButton</a> *)
 <td valign="top"><a href="#StyleFlags-enum">Style_Enabled</a> <td valign="top">Set if the toolbutton is enabled.
-<td valign="top" colspan="1" rowspan="6"> <a href="qstyleoption.html">TQStyleOption</a> ( <a href="ntqt.html#ArrowType-enum">ArrowType</a> t )
+<td valign="top" colspan="1" rowspan="6"> <a href="tqstyleoption.html">TQStyleOption</a> ( <a href="ntqt.html#ArrowType-enum">ArrowType</a> t )
 <ul>
-<li> opt.<a href="qstyleoption.html#arrowType">arrowType</a>()
+<li> opt.<a href="tqstyleoption.html#arrowType">arrowType</a>()
 </ul>
 <td valign="top" colspan="1" rowspan="6"> When the tool button only contains an arrow, <em>t</em> is the
 arrow's type.
@@ -721,15 +721,15 @@ contain the mouse when auto-raise is enabled.
 <td valign="top">&nbsp;
 <tr bgcolor="#f0f0f0"> <td valign="top"><a href="#ComplexControl-enum">CC_ListView</a>(const <a href="ntqlistview.html">TQListView</a> *)
 <td valign="top"><a href="#StyleFlags-enum">Style_Enabled</a> <td valign="top">Set if the titlebar is enabled.
-<td valign="top"><a href="qstyleoption.html">TQStyleOption</a> ( <a href="qlistviewitem.html">TQListViewItem</a> *item )
+<td valign="top"><a href="tqstyleoption.html">TQStyleOption</a> ( <a href="qlistviewitem.html">TQListViewItem</a> *item )
 <ul>
-<li> opt.<a href="qstyleoption.html#listViewItem">listViewItem</a>()
+<li> opt.<a href="tqstyleoption.html#listViewItem">listViewItem</a>()
 </ul>
 <td valign="top"><em>item</em> is the item that needs branches drawn
 </table></center>
 <p> <p>See also <a href="#ComplexControl-enum">ComplexControl</a> and <a href="#SubControl-enum">SubControl</a>.
 
-<h3 class=fn>void <a name="drawComplexControlMask"></a>TQStyle::drawComplexControlMask ( <a href="ntqstyle.html#ComplexControl-enum">ComplexControl</a>&nbsp;control, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="qstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
+<h3 class=fn>void <a name="drawComplexControlMask"></a>TQStyle::drawComplexControlMask ( <a href="tqstyle.html#ComplexControl-enum">ComplexControl</a>&nbsp;control, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="tqstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Draw a bitmask for the ComplexControl <em>control</em> using the painter
@@ -741,7 +741,7 @@ corrdinates into screen coordinates when using <a href="#drawPrimitive">drawPrim
 <a href="#drawControl">drawControl</a>().
 <p> <p>See also <a href="#drawComplexControl">drawComplexControl</a>() and <a href="#ComplexControl-enum">ComplexControl</a>.
 
-<h3 class=fn>void <a name="drawControl"></a>TQStyle::drawControl ( <a href="ntqstyle.html#ControlElement-enum">ControlElement</a>&nbsp;element, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="qcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, SFlags&nbsp;how = Style_Default, const&nbsp;<a href="qstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
+<h3 class=fn>void <a name="drawControl"></a>TQStyle::drawControl ( <a href="tqstyle.html#ControlElement-enum">ControlElement</a>&nbsp;element, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="qcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, SFlags&nbsp;how = Style_Default, const&nbsp;<a href="tqstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Draws the ControlElement <em>element</em> using the painter <em>p</em> in the
@@ -803,9 +803,9 @@ button or space bar is pressed on the radiobutton).
 <p> and
 <p> <a href="#ControlElement-enum">CE_TabBarLabel</a>(const <a href="ntqtabbar.html">TQTabBar</a> *)
 <p> <td valign="top"><a href="#StyleFlags-enum">Style_Enabled</a> <td valign="top">Set if the tabbar and tab is enabled.
-<td valign="top" colspan="1" rowspan="2"> <a href="qstyleoption.html">TQStyleOption</a> ( <a href="qtab.html">TQTab</a> *t )
+<td valign="top" colspan="1" rowspan="2"> <a href="tqstyleoption.html">TQStyleOption</a> ( <a href="qtab.html">TQTab</a> *t )
 <ul>
-<li> opt.<a href="qstyleoption.html#tab">tab</a>()
+<li> opt.<a href="tqstyleoption.html#tab">tab</a>()
 </ul>
 <td valign="top" colspan="1" rowspan="2"> <em>t</em> is the <a href="qtab.html">TQTab</a> being drawn.
 <tr bgcolor="#d0d0d0"> <td valign="top"><a href="#StyleFlags-enum">Style_Selected</a> <td valign="top">Set if the tab is the current tab.
@@ -820,11 +820,11 @@ button or space bar is pressed on the radiobutton).
 <tr bgcolor="#f0f0f0"> <td valign="top"><a href="#StyleFlags-enum">Style_HasFocus</a> <td valign="top">Set if the progressbar has input focus.
 <tr bgcolor="#d0d0d0"> <td valign="top" colspan="1" rowspan="3"> <a href="#ControlElement-enum">CE_PopupMenuItem</a>(const <a href="ntqpopupmenu.html">TQPopupMenu</a> *)
 <td valign="top"><a href="#StyleFlags-enum">Style_Enabled</a> <td valign="top">Set if the menuitem is enabled.
-<td valign="top" colspan="1" rowspan="3"> <a href="qstyleoption.html">TQStyleOption</a> ( TQMenuItem *mi, int tabwidth, int maxpmwidth )
+<td valign="top" colspan="1" rowspan="3"> <a href="tqstyleoption.html">TQStyleOption</a> ( TQMenuItem *mi, int tabwidth, int maxpmwidth )
 <ul>
-<li> opt.<a href="qstyleoption.html#menuItem">menuItem</a>()
-<li> opt.<a href="qstyleoption.html#tabWidth">tabWidth</a>()
-<li> opt.<a href="qstyleoption.html#maxIconWidth">maxIconWidth</a>()
+<li> opt.<a href="tqstyleoption.html#menuItem">menuItem</a>()
+<li> opt.<a href="tqstyleoption.html#tabWidth">tabWidth</a>()
+<li> opt.<a href="tqstyleoption.html#maxIconWidth">maxIconWidth</a>()
 </ul>
 <td valign="top"><em>mi</em> is the menu item being drawn. TQMenuItem is currently an
 internal class.
@@ -837,9 +837,9 @@ or space bar is pressed).
 checkmarks and iconsets are drawn.
 <tr bgcolor="#f0f0f0"> <td valign="top" colspan="1" rowspan="4"> <a href="#ControlElement-enum">CE_MenuBarItem</a>(const <a href="ntqmenubar.html">TQMenuBar</a> *)
 <td valign="top"><a href="#StyleFlags-enum">Style_Enabled</a> <td valign="top">Set if the menuitem is enabled
-<td valign="top" colspan="1" rowspan="4"> <a href="qstyleoption.html">TQStyleOption</a> ( TQMenuItem *mi )
+<td valign="top" colspan="1" rowspan="4"> <a href="tqstyleoption.html">TQStyleOption</a> ( TQMenuItem *mi )
 <ul>
-<li> opt.<a href="qstyleoption.html#menuItem">menuItem</a>()
+<li> opt.<a href="tqstyleoption.html#menuItem">menuItem</a>()
 </ul>
 <td valign="top" colspan="1" rowspan="4"> <em>mi</em> is the menu item being drawn.
 <tr bgcolor="#f0f0f0"> <td valign="top"><a href="#StyleFlags-enum">Style_Active</a> <td valign="top">Set if the menuitem is the current item.
@@ -848,9 +848,9 @@ the space bar is pressed).
 <tr bgcolor="#f0f0f0"> <td valign="top"><a href="#StyleFlags-enum">Style_HasFocus</a> <td valign="top">Set if the menubar has input focus.
 <tr bgcolor="#d0d0d0"> <td valign="top" colspan="1" rowspan="7"> <a href="#ControlElement-enum">CE_ToolButtonLabel</a>(const <a href="ntqtoolbutton.html">TQToolButton</a> *)
 <td valign="top"><a href="#StyleFlags-enum">Style_Enabled</a> <td valign="top">Set if the toolbutton is enabled.
-<td valign="top" colspan="1" rowspan="7"> <a href="qstyleoption.html">TQStyleOption</a> ( <a href="ntqt.html#ArrowType-enum">ArrowType</a> t )
+<td valign="top" colspan="1" rowspan="7"> <a href="tqstyleoption.html">TQStyleOption</a> ( <a href="ntqt.html#ArrowType-enum">ArrowType</a> t )
 <ul>
-<li> opt.<a href="qstyleoption.html#arrowType">arrowType</a>()
+<li> opt.<a href="tqstyleoption.html#arrowType">arrowType</a>()
 </ul>
 <td valign="top" colspan="1" rowspan="7"> When the tool button only contains an arrow, <em>t</em> is the
 arrow's type.
@@ -866,7 +866,7 @@ contain the mouse when auto-raise is enabled.
 </table></center>
 <p> <p>See also <a href="#ControlElement-enum">ControlElement</a> and <a href="#StyleFlags-enum">StyleFlags</a>.
 
-<h3 class=fn>void <a name="drawControlMask"></a>TQStyle::drawControlMask ( <a href="ntqstyle.html#ControlElement-enum">ControlElement</a>&nbsp;element, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="qstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
+<h3 class=fn>void <a name="drawControlMask"></a>TQStyle::drawControlMask ( <a href="tqstyle.html#ControlElement-enum">ControlElement</a>&nbsp;element, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="tqstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Draw a bitmask for the ControlElement <em>element</em> using the painter
@@ -886,7 +886,7 @@ drawn. The text is aligned and wrapped according to the alignment
 <p> By default, if both the text and the pixmap are not null, the
 pixmap is drawn and the text is ignored.
 
-<h3 class=fn>void <a name="drawPrimitive"></a>TQStyle::drawPrimitive ( <a href="ntqstyle.html#PrimitiveElement-enum">PrimitiveElement</a>&nbsp;pe, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="qcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, SFlags&nbsp;flags = Style_Default, const&nbsp;<a href="qstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
+<h3 class=fn>void <a name="drawPrimitive"></a>TQStyle::drawPrimitive ( <a href="tqstyle.html#PrimitiveElement-enum">PrimitiveElement</a>&nbsp;pe, <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r, const&nbsp;<a href="qcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, SFlags&nbsp;flags = Style_Default, const&nbsp;<a href="tqstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Draws the style PrimitiveElement <em>pe</em> using the painter <em>p</em> in
@@ -902,50 +902,50 @@ When <em>opt</em> is non-default, it is used as follows:
 <p> <center><table cellpadding="4" cellspacing="2" border="0">
 <tr bgcolor="#a2c511"> <th valign="top">PrimitiveElement <th valign="top">Options <th valign="top">Notes
 <tr bgcolor="#f0f0f0"> <td valign="top"><a href="#PrimitiveElement-enum">PE_FocusRect</a>
-<td valign="top"><a href="qstyleoption.html">TQStyleOption</a> ( const <a href="ntqcolor.html">TQColor</a> & bg )
+<td valign="top"><a href="tqstyleoption.html">TQStyleOption</a> ( const <a href="ntqcolor.html">TQColor</a> & bg )
 <ul>
-<li> opt.<a href="qstyleoption.html#color">color</a>()
+<li> opt.<a href="tqstyleoption.html#color">color</a>()
 </ul>
 <td valign="top"><em>bg</em> is the background color on which the focus rect is being drawn.
 <tr bgcolor="#d0d0d0"> <td valign="top" colspan="1" rowspan="2"> <a href="#PrimitiveElement-enum">PE_Panel</a>
-<td valign="top" colspan="1" rowspan="2"> <a href="qstyleoption.html">TQStyleOption</a> ( int linewidth, int midlinewidth )
+<td valign="top" colspan="1" rowspan="2"> <a href="tqstyleoption.html">TQStyleOption</a> ( int linewidth, int midlinewidth )
 <ul>
-<li> opt.<a href="qstyleoption.html#lineWidth">lineWidth</a>()
-<li> opt.<a href="qstyleoption.html#midLineWidth">midLineWidth</a>()
+<li> opt.<a href="tqstyleoption.html#lineWidth">lineWidth</a>()
+<li> opt.<a href="tqstyleoption.html#midLineWidth">midLineWidth</a>()
 </ul>
 <td valign="top"><em>linewidth</em> is the line width for drawing the panel.
 <tr bgcolor="#d0d0d0"> <td valign="top"><em>midlinewidth</em> is the mid-line width for drawing the panel.
 <tr bgcolor="#f0f0f0"> <td valign="top" colspan="1" rowspan="2"> <a href="#PrimitiveElement-enum">PE_PanelPopup</a>
-<td valign="top" colspan="1" rowspan="2"> <a href="qstyleoption.html">TQStyleOption</a> ( int linewidth, int midlinewidth )
+<td valign="top" colspan="1" rowspan="2"> <a href="tqstyleoption.html">TQStyleOption</a> ( int linewidth, int midlinewidth )
 <ul>
-<li> opt.<a href="qstyleoption.html#lineWidth">lineWidth</a>()
-<li> opt.<a href="qstyleoption.html#midLineWidth">midLineWidth</a>()
+<li> opt.<a href="tqstyleoption.html#lineWidth">lineWidth</a>()
+<li> opt.<a href="tqstyleoption.html#midLineWidth">midLineWidth</a>()
 </ul>
 <td valign="top"><em>linewidth</em> is the line width for drawing the panel.
 <tr bgcolor="#f0f0f0"> <td valign="top"><em>midlinewidth</em> is the mid-line width for drawing the panel.
 <tr bgcolor="#d0d0d0"> <td valign="top" colspan="1" rowspan="2"> <a href="#PrimitiveElement-enum">PE_PanelMenuBar</a>
-<td valign="top" colspan="1" rowspan="2"> <a href="qstyleoption.html">TQStyleOption</a> ( int linewidth, int midlinewidth )
+<td valign="top" colspan="1" rowspan="2"> <a href="tqstyleoption.html">TQStyleOption</a> ( int linewidth, int midlinewidth )
 <ul>
-<li> opt.<a href="qstyleoption.html#lineWidth">lineWidth</a>()
-<li> opt.<a href="qstyleoption.html#midLineWidth">midLineWidth</a>()
+<li> opt.<a href="tqstyleoption.html#lineWidth">lineWidth</a>()
+<li> opt.<a href="tqstyleoption.html#midLineWidth">midLineWidth</a>()
 </ul>
 <td valign="top"><em>linewidth</em> is the line width for drawing the panel.
 <tr bgcolor="#d0d0d0"> <td valign="top"><em>midlinewidth</em> is the mid-line width for drawing the panel.
 <tr bgcolor="#f0f0f0"> <td valign="top" colspan="1" rowspan="2"> <a href="#PrimitiveElement-enum">PE_PanelDockWindow</a>
-<td valign="top" colspan="1" rowspan="2"> <a href="qstyleoption.html">TQStyleOption</a> ( int linewidth, int midlinewidth )
+<td valign="top" colspan="1" rowspan="2"> <a href="tqstyleoption.html">TQStyleOption</a> ( int linewidth, int midlinewidth )
 <ul>
-<li> opt.<a href="qstyleoption.html#lineWidth">lineWidth</a>()
-<li> opt.<a href="qstyleoption.html#midLineWidth">midLineWidth</a>()
+<li> opt.<a href="tqstyleoption.html#lineWidth">lineWidth</a>()
+<li> opt.<a href="tqstyleoption.html#midLineWidth">midLineWidth</a>()
 </ul>
 <td valign="top"><em>linewidth</em> is the line width for drawing the panel.
 <tr bgcolor="#f0f0f0"> <td valign="top"><em>midlinewidth</em> is the mid-line width for drawing the panel.
 <tr bgcolor="#d0d0d0"> <td valign="top" colspan="1" rowspan="4"> <a href="#PrimitiveElement-enum">PE_GroupBoxFrame</a>
-<td valign="top" colspan="1" rowspan="4"> <a href="qstyleoption.html">TQStyleOption</a> ( int linewidth, int midlinewidth, int shape, int shadow )
+<td valign="top" colspan="1" rowspan="4"> <a href="tqstyleoption.html">TQStyleOption</a> ( int linewidth, int midlinewidth, int shape, int shadow )
 <ul>
-<li> opt.<a href="qstyleoption.html#lineWidth">lineWidth</a>()
-<li> opt.<a href="qstyleoption.html#midLineWidth">midLineWidth</a>()
-<li> opt.<a href="qstyleoption.html#frameShape">frameShape</a>()
-<li> opt.<a href="qstyleoption.html#frameShadow">frameShadow</a>()
+<li> opt.<a href="tqstyleoption.html#lineWidth">lineWidth</a>()
+<li> opt.<a href="tqstyleoption.html#midLineWidth">midLineWidth</a>()
+<li> opt.<a href="tqstyleoption.html#frameShape">frameShape</a>()
+<li> opt.<a href="tqstyleoption.html#frameShadow">frameShadow</a>()
 </ul>
 <td valign="top"><em>linewidth</em> is the line width for the group box.
 <tr bgcolor="#d0d0d0"> <td valign="top"><em>midlinewidth</em> is the mid-line width for the group box.
@@ -975,7 +975,7 @@ enough to render the <em>text</em> or <em>pixmap</em>).
 <p> By default, if both the text and the pixmap are not null, the
 pixmap is drawn and the text is ignored.
 
-<h3 class=fn>int <a name="pixelMetric"></a>TQStyle::pixelMetric ( <a href="ntqstyle.html#PixelMetric-enum">PixelMetric</a>&nbsp;metric, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget = 0 ) const<tt> [pure virtual]</tt>
+<h3 class=fn>int <a name="pixelMetric"></a>TQStyle::pixelMetric ( <a href="tqstyle.html#PixelMetric-enum">PixelMetric</a>&nbsp;metric, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget = 0 ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Returns the pixel metric for <em>metric</em>. The <em>widget</em> argument is
@@ -1038,7 +1038,7 @@ means setting the mouse tracking
 (<a href="tqwidget.html#setMouseTracking">TQPopupMenu::setMouseTracking</a>()) and whether the menu is
 checkable by default (<a href="ntqpopupmenu.html#setCheckable">TQPopupMenu::setCheckable</a>()).
 
-<h3 class=fn><a href="ntqstyle.html#SubControl-enum">SubControl</a> <a name="querySubControl"></a>TQStyle::querySubControl ( <a href="ntqstyle.html#ComplexControl-enum">ComplexControl</a>&nbsp;control, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;pos, const&nbsp;<a href="qstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
+<h3 class=fn><a href="tqstyle.html#SubControl-enum">SubControl</a> <a name="querySubControl"></a>TQStyle::querySubControl ( <a href="tqstyle.html#ComplexControl-enum">ComplexControl</a>&nbsp;control, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;pos, const&nbsp;<a href="tqstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Returns the SubControl for <em>widget</em> at the point <em>pos</em>. The <em>widget</em> argument is a pointer to a <a href="tqwidget.html">TQWidget</a> or one of its
@@ -1054,7 +1054,7 @@ for an explanation of the <em>widget</em> and <em>opt</em> arguments.
 coordinates.
 <p> <p>See also <a href="#drawComplexControl">drawComplexControl</a>(), <a href="#ComplexControl-enum">ComplexControl</a>, <a href="#SubControl-enum">SubControl</a>, and <a href="#querySubControlMetrics">querySubControlMetrics</a>().
 
-<h3 class=fn><a href="ntqrect.html">TQRect</a> <a name="querySubControlMetrics"></a>TQStyle::querySubControlMetrics ( <a href="ntqstyle.html#ComplexControl-enum">ComplexControl</a>&nbsp;control, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, <a href="ntqstyle.html#SubControl-enum">SubControl</a>&nbsp;subcontrol, const&nbsp;<a href="qstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
+<h3 class=fn><a href="ntqrect.html">TQRect</a> <a name="querySubControlMetrics"></a>TQStyle::querySubControlMetrics ( <a href="tqstyle.html#ComplexControl-enum">ComplexControl</a>&nbsp;control, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, <a href="tqstyle.html#SubControl-enum">SubControl</a>&nbsp;subcontrol, const&nbsp;<a href="tqstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Returns the rect for the SubControl <em>subcontrol</em> for <em>widget</em> in
@@ -1073,7 +1073,7 @@ for an explanation of the <em>widget</em> and <em>opt</em> arguments.
 
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> 
-<h3 class=fn><a href="ntqsize.html">TQSize</a> <a name="sizeFromContents"></a>TQStyle::sizeFromContents ( <a href="ntqstyle.html#ContentsType-enum">ContentsType</a>&nbsp;contents, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;&nbsp;contentsSize, const&nbsp;<a href="qstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
+<h3 class=fn><a href="ntqsize.html">TQSize</a> <a name="sizeFromContents"></a>TQStyle::sizeFromContents ( <a href="tqstyle.html#ContentsType-enum">ContentsType</a>&nbsp;contents, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;&nbsp;contentsSize, const&nbsp;<a href="tqstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Returns the size of <em>widget</em> based on the contents size <em>contentsSize</em>.
@@ -1095,22 +1095,22 @@ appropriate <em>widget</em> and <em>opt</em> usage:
 <tr bgcolor="#f0f0f0"> <td valign="top"><a href="#ContentsType-enum">CT_DockWindow</a> <td valign="top">(const <a href="ntqdockwindow.html">TQDockWindow</a> *) <td valign="top">Unused. <td valign="top">&nbsp;
 <tr bgcolor="#d0d0d0"> <td valign="top"><a href="#ContentsType-enum">CT_ProgressBar</a> <td valign="top">(const <a href="ntqprogressbar.html">TQProgressBar</a> *) <td valign="top">Unused. <td valign="top">&nbsp;
 <tr bgcolor="#f0f0f0"> <td valign="top"><a href="#ContentsType-enum">CT_PopupMenuItem</a> <td valign="top">(const <a href="ntqpopupmenu.html">TQPopupMenu</a> *)
-<td valign="top"><a href="qstyleoption.html">TQStyleOption</a> ( TQMenuItem *mi )
+<td valign="top"><a href="tqstyleoption.html">TQStyleOption</a> ( TQMenuItem *mi )
 <ul>
-<li> opt.<a href="qstyleoption.html#menuItem">menuItem</a>()
+<li> opt.<a href="tqstyleoption.html#menuItem">menuItem</a>()
 </ul>
 <td valign="top"><em>mi</em> is the menu item to use when calculating the size.
 TQMenuItem is currently an internal class.
 </table></center>
 
-<h3 class=fn>int <a name="styleHint"></a>TQStyle::styleHint ( <a href="ntqstyle.html#StyleHint-enum">StyleHint</a>&nbsp;stylehint, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget = 0, const&nbsp;<a href="qstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default, TQStyleHintReturn&nbsp;*&nbsp;returnData = 0 ) const<tt> [pure virtual]</tt>
+<h3 class=fn>int <a name="styleHint"></a>TQStyle::styleHint ( <a href="tqstyle.html#StyleHint-enum">StyleHint</a>&nbsp;stylehint, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget = 0, const&nbsp;<a href="tqstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default, TQStyleHintReturn&nbsp;*&nbsp;returnData = 0 ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Returns the style hint <em>stylehint</em> for <em>widget</em>. Currently, <em>widget</em>, <em>opt</em>, and <em>returnData</em> are unused; they're included to
 allow for future enhancements.
 <p> For an explanation of the return value see <a href="#StyleHint-enum">StyleHint</a>.
 
-<h3 class=fn><a href="ntqpixmap.html">TQPixmap</a> <a name="stylePixmap"></a>TQStyle::stylePixmap ( <a href="ntqstyle.html#StylePixmap-enum">StylePixmap</a>&nbsp;stylepixmap, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget = 0, const&nbsp;<a href="qstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
+<h3 class=fn><a href="ntqpixmap.html">TQPixmap</a> <a name="stylePixmap"></a>TQStyle::stylePixmap ( <a href="tqstyle.html#StylePixmap-enum">StylePixmap</a>&nbsp;stylepixmap, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget = 0, const&nbsp;<a href="tqstyleoption.html">TQStyleOption</a>&nbsp;&amp;&nbsp;opt = TQStyleOption::Default ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Returns a pixmap for <em>stylepixmap</em>.
@@ -1134,7 +1134,7 @@ appropriate <em>widget</em> casts:
 </table></center>
 <p> <p>See also <a href="#StylePixmap-enum">StylePixmap</a>.
 
-<h3 class=fn><a href="ntqrect.html">TQRect</a> <a name="subRect"></a>TQStyle::subRect ( <a href="ntqstyle.html#SubRect-enum">SubRect</a>&nbsp;subrect, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget ) const<tt> [pure virtual]</tt>
+<h3 class=fn><a href="ntqrect.html">TQRect</a> <a name="subRect"></a>TQStyle::subRect ( <a href="tqstyle.html#SubRect-enum">SubRect</a>&nbsp;subrect, const&nbsp;<a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget ) const<tt> [pure virtual]</tt>
 </h3>
 
 <p> Returns the sub-area <em>subrect</em> for the <em>widget</em> in logical

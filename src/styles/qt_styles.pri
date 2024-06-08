@@ -2,12 +2,12 @@
 
 styles {
 	STYLES_P = styles
-	HEADERS +=$$STYLES_H/ntqstylefactory.h \
-		  $$STYLES_P/qstyleinterface_p.h \
-		  $$STYLES_H/ntqstyleplugin.h \
+	HEADERS +=$$STYLES_H/tqstylefactory.h \
+		  $$STYLES_P/tqstyleinterface_p.h \
+		  $$STYLES_H/tqstyleplugin.h \
 		  $$STYLES_H/ntqcommonstyle.h
-	SOURCES +=$$STYLES_CPP/qstylefactory.cpp \
-		  $$STYLES_CPP/qstyleplugin.cpp \
+	SOURCES +=$$STYLES_CPP/tqstylefactory.cpp \
+		  $$STYLES_CPP/tqstyleplugin.cpp \
 		  $$STYLES_CPP/qcommonstyle.cpp
 
 	contains( styles, all ) {

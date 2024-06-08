@@ -50,7 +50,7 @@
 #include "ntqmessagebox.h"
 #include "ntqpushbutton.h"
 #include "tqstringlist.h"
-#include "ntqstylesheet.h"
+#include "tqstylesheet.h"
 #include "tqtextview.h"
 
 #include <stdio.h>

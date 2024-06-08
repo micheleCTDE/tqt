@@ -38,7 +38,7 @@
 #include <ntqlineedit.h>
 #include <ntqmainwindow.h>
 #include <ntqpainter.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 #include "command.h"
 #include "formwindow.h"
 #include "menubareditor.h"

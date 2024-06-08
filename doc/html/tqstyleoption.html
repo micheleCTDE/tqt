@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qstyle.cpp:56 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqstyle.cpp:56 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,8 +33,8 @@ body { background: #ffffff; color: black; }
 
 <p>The TQStyleOption class specifies optional parameters for TQStyle functions.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qstyle-h.html">ntqstyle.h</a>&gt;</tt>
-<p><a href="qstyleoption-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqstyle-h.html">tqstyle.h</a>&gt;</tt>
+<p><a href="tqstyleoption-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn>enum <a href="#StyleOptionDefault-enum"><b>StyleOptionDefault</b></a> { Default }</li>
@@ -73,7 +73,7 @@ body { background: #ffffff; color: black; }
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQStyleOption class specifies optional parameters for <a href="ntqstyle.html">TQStyle</a> functions.
+The TQStyleOption class specifies optional parameters for <a href="tqstyle.html">TQStyle</a> functions.
 
 <p> Some TQStyle functions take an optional argument specifying extra
 information that is required for a paritical primitive or control.
@@ -93,7 +93,7 @@ leaves the optional integer argument uninitialized.
 <p> When subclassing TQStyle, you must similarly only expect the
 default or documented arguments. The other arguments will have
 uninitialized values.
-<p> If you make your own <a href="ntqstyle.html">TQStyle</a> subclasses and your own widgets, you
+<p> If you make your own <a href="tqstyle.html">TQStyle</a> subclasses and your own widgets, you
 can make a subclass of TQStyleOption to pass additional arguments
 to your TQStyle subclass. You will need to cast the "const
 TQStyleOption&" argument to your subclass, so be sure your style
@@ -104,16 +104,16 @@ has been called from your widget.
 <h3 class=fn><a name="StyleOptionDefault-enum"></a>TQStyleOption::StyleOptionDefault</h3>
 
 <p> This enum value can be passed as the optional argument to any
-<a href="ntqstyle.html">TQStyle</a> function.
+<a href="tqstyle.html">TQStyle</a> function.
 <ul>
 <li><tt>TQStyleOption::Default</tt>
 </ul>
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQStyleOption"></a>TQStyleOption::TQStyleOption ( <a href="qstyleoption.html#StyleOptionDefault-enum">StyleOptionDefault</a> = Default )
+<h3 class=fn><a name="TQStyleOption"></a>TQStyleOption::TQStyleOption ( <a href="tqstyleoption.html#StyleOptionDefault-enum">StyleOptionDefault</a> = Default )
 </h3>
 
 <p> The default option. This can always be passed as the optional
-argument to <a href="ntqstyle.html">TQStyle</a> functions.
+argument to <a href="tqstyle.html">TQStyle</a> functions.
 
 <h3 class=fn><a name="TQStyleOption-2"></a>TQStyleOption::TQStyleOption ( int&nbsp;in1 )
 </h3>

@@ -25,7 +25,7 @@
 #include "ntqrangecontrol.h"
 #include "ntqscrollbar.h"
 #include <limits.h>
-#include "ntqstylefactory.h"
+#include "tqstylefactory.h"
 
 /* XPM */
 static const char *polish_xpm[] = {

@@ -60,7 +60,7 @@
 #include <ntqdragobject.h>
 #include <ntqevent.h>
 #include <ntqlistbox.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 #include <tqdatatable.h>
 #include <ntqvalidator.h>
 

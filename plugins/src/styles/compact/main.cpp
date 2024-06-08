@@ -1,4 +1,4 @@
-#include <ntqstyleplugin.h>
+#include <tqstyleplugin.h>
 #include <ntqcompactstyle.h>
 
 class CompactStyle : public TQStylePlugin

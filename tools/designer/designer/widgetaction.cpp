@@ -35,8 +35,8 @@
 #include <tqwidget.h>
 #include <ntqtoolbutton.h>
 #include "mainwindow.h"
-#include <ntqstylefactory.h>
-#include <ntqstyle.h>
+#include <tqstylefactory.h>
+#include <tqstyle.h>
 
 static TQStyle *windowsStyle = 0;
 

@@ -55,7 +55,7 @@
 #include "tqptrdict.h"
 #include "ntqtimer.h"
 #include "tqstringlist.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqpopupmenu.h"
 #include "ntqguardedptr.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

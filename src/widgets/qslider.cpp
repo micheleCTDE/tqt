@@ -45,7 +45,7 @@
 #include "ntqtimer.h"
 #include "ntqbitmap.h"
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"
 #endif

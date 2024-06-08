@@ -37,7 +37,7 @@
 #include <ntqcolordialog.h>
 #include <ntqpainter.h>
 #include <ntqdragobject.h>
-#include <ntqstyle.h>
+#include <tqstyle.h>
 
 
 ColorButton::ColorButton(TQWidget *parent, const char *name)

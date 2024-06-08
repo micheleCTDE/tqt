@@ -1,9 +1,9 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/include/ntqstyleplugin.h:1 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/include/tqstylefactory.h:1 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
-<title>ntqstyleplugin.h Include File</title>
+<title>tqstylefactory.h Include File</title>
 <style type="text/css"><!--
 fn { margin-left: 1cm; text-indent: -1cm; }
 a:link { color: #004faf; text-decoration: none }
@@ -29,19 +29,17 @@ body { background: #ffffff; color: black; }
  | <a href="functions.html">
 <font color="#004faf">Functions</font></a>
 </td>
-<td align="right" valign="center"><img src="logo32.png" align="right" width="64" height="32" border="0"></td></tr></table><h1 align=center>ntqstyleplugin.h</h1>
+<td align="right" valign="center"><img src="logo32.png" align="right" width="64" height="32" border="0"></td></tr></table><h1 align=center>tqstylefactory.h</h1>
 
-<p>This is the verbatim text of the ntqstyleplugin.h include file. It is provided only for illustration; the copyright remains with Trolltech.
+<p>This is the verbatim text of the tqstylefactory.h include file. It is provided only for illustration; the copyright remains with Trolltech.
 <hr>
 <pre>
 /****************************************************************************
-** $Id: qt/ntqstyleplugin.h   3.3.8   edited Jan 11 14:46 $
+** $Id: qt/tqstylefactory.h   3.3.8   edited Jan 11 14:46 $
 **
-** Definition of TQStylePlugin class
+** ...
 **
-** Created : 010920
-**
-** Copyright (C) 2005-2007 Trolltech ASA.  All rights reserved.
+** Copyright (C) 2000-2007 Trolltech ASA.  All rights reserved.
 **
 ** This file is part of the widgets module of the TQt GUI Toolkit.
 **
@@ -74,38 +72,30 @@ body { background: #ffffff; color: black; }
 **
 **********************************************************************/
 
-#ifndef TQSTYLEPLUGIN_H
-#define TQSTYLEPLUGIN_H
+#ifndef TQSTYLEFACTORY_H
+#define TQSTYLEFACTORY_H
 
 #ifndef QT_H
-#include "ntqgplugin.h"
 #include "tqstringlist.h"
 #endif // QT_H
 
 #ifndef TQT_NO_STYLE
-#ifndef TQT_NO_COMPONENT
 
+class TQString;
 class TQStyle;
-class TQStylePluginPrivate;
 
-class TQ_EXPORT TQStylePlugin : public TQGPlugin
+class TQ_EXPORT TQStyleFactory
 {
-    TQ_OBJECT
 public:
-    TQStylePlugin();
-    ~TQStylePlugin();
-
-    virtual TQStringList keys() const = 0;
-    virtual TQStyle *create( const TQString &amp;key ) = 0;
-
-private:
-    TQStylePluginPrivate *d;
+#ifndef TQT_NO_STRINGLIST
+    static TQStringList keys();
+#endif
+    static TQStyle *create( const TQString&amp; );
 };
 
-#endif // TQT_NO_COMPONENT
-#endif // TQT_NO_STYLE
+#endif //TQT_NO_STYLE
 
-#endif // TQSTYLEPLUGIN_H
+#endif //TQSTYLEFACTORY_H
 </pre>
 <!-- eof -->
 <p><address><hr><div align=center>

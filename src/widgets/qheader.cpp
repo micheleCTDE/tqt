@@ -46,7 +46,7 @@
 #include "ntqbitarray.h"
 #include "tqptrvector.h"
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 
 class TQHeaderData
 {

@@ -113,7 +113,7 @@ The available options are:
 	and tagging typed data (eg. text, images, colors) (\l QMimeSource)
      \i &nbsp;
 \row \i TQT_NO_RICHTEXT
-     \i HTML-like text (\l QStyleSheet, \l QLabel)
+     \i HTML-like text (\l TQStyleSheet, \l QLabel)
      \i TQT_NO_MIME
 \row \i TQT_NO_DRAGANDDROP
      \i Drag-and-drop data between applications (\l QDragObject)
@@ -176,7 +176,7 @@ The available options are:
 \header \i31 Painting/drawing
 \row \i TQT_NO_COLORNAMES
      \i Color names such as "red", used by some \l TQColor constructors
-	and by some HTML documents (\l TQColor, \l QStyleSheet)
+	and by some HTML documents (\l TQColor, \l TQStyleSheet)
      \i &nbsp;
 \row \i TQT_NO_TRANSFORMATIONS
      \i Used by a number of classes in Qt. With this, rotation and

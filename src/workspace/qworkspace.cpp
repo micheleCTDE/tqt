@@ -60,7 +60,7 @@
 #include "ntqwmatrix.h"
 #include "tqimage.h"
 #include "ntqscrollbar.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqbitmap.h"
 
 // magic non-mdi things

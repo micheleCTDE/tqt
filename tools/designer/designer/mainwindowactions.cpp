@@ -42,7 +42,7 @@
 #include <ntqtooltip.h>
 #include <ntqapplication.h>
 #include <ntqsignalmapper.h>
-#include <ntqstylefactory.h>
+#include <tqstylefactory.h>
 #include <ntqworkspace.h>
 #include <ntqmessagebox.h>
 #include <ntqstatusbar.h>

@@ -46,7 +46,7 @@
 #include "ntqpixmap.h"
 #include "ntqwmatrix.h"
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqmainwindow.h"
 #include "ntqtooltip.h"
 #include "ntqtoolbar.h"

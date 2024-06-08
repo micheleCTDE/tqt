@@ -1,4 +1,4 @@
-#include <ntqstyleplugin.h>
+#include <tqstyleplugin.h>
 #include <ntqsgistyle.h>
 
 class SGIStyle : public TQStylePlugin

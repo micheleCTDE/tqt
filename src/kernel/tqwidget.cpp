@@ -51,9 +51,9 @@
 #include "qapplication_p.h"
 #include "ntqbrush.h"
 #include "ntqlayout.h"
-#include "ntqstylefactory.h"
+#include "tqstylefactory.h"
 #include "ntqcleanuphandler.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqmetaobject.h"
 #include "ntqguardedptr.h"
 #if defined(TQT_THREAD_SUPPORT)

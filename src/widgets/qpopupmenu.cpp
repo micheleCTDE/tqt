@@ -53,7 +53,7 @@
 #include "ntqguardedptr.h"
 #include "qeffects_p.h"
 #include "ntqcursor.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqtimer.h"
 #include "ntqdatetime.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

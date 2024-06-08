@@ -69,7 +69,7 @@
 #include "tqobject.h"
 #include "ntqdict.h"
 #include "ntqpixmap.h"
-#include "ntqstylesheet.h"
+#include "tqstylesheet.h"
 #include "tqptrvector.h"
 #include "ntqpainter.h"
 #include "ntqlayout.h"

@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #ifndef TQT_NO_STYLE
 #include "ntqapplication.h"
 #include "ntqpainter.h"
@@ -251,7 +251,7 @@ TQStyleOption::TQStyleOption(TQWidget *w) :
 }
 
 /*!
-    \class TQStyleOption ntqstyle.h
+    \class TQStyleOption tqstyle.h
     \brief The TQStyleOption class specifies optional parameters for TQStyle functions.
     \ingroup appearance
 
@@ -501,7 +501,7 @@ TQStyleOption::TQStyleOption(TQWidget *w) :
 */
 
 /*!
-    \class TQStyle ntqstyle.h
+    \class TQStyle tqstyle.h
     \brief The TQStyle class specifies the look and feel of a GUI.
     \ingroup appearance
 

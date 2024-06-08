@@ -46,14 +46,14 @@
 
 #include <ntqcursor.h>
 #include "ntqapplication.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "ntqdatetime.h"
 #include "private/qapplication_p.h"
 #include "ntqtooltip.h"
 #include "tqimage.h"
 #include "ntqtimer.h"
 #include "ntqpainter.h"
-#include "ntqstyle.h"
+#include "tqstyle.h"
 #include "private/qinternal_p.h"
 #ifndef TQT_NO_WORKSPACE
 #include "ntqworkspace.h"

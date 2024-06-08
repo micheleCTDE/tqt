@@ -38,8 +38,8 @@
 **
 **********************************************************************/
 
-#include "qstyleinterface_p.h" // up here for GCC 2.7.* compatibility
-#include "ntqstylefactory.h"
+#include "tqstyleinterface_p.h" // up here for GCC 2.7.* compatibility
+#include "tqstylefactory.h"
 
 #ifndef TQT_NO_STYLE
 
@@ -99,7 +99,7 @@ TQStyleFactoryPrivate::~TQStyleFactoryPrivate()
 #endif //TQT_NO_COMPONENT
 
 /*!
-    \class TQStyleFactory ntqstylefactory.h
+    \class TQStyleFactory tqstylefactory.h
     \brief The TQStyleFactory class creates TQStyle objects.
 
     The style factory creates a TQStyle object for a given key with

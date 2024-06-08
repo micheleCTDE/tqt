@@ -136,8 +136,8 @@ qcharref.h tqstring.h
 qconststring.h tqstring.h
 tqstrlistiterator.h tqstrlist.h
 tqstrilist.h tqstrlist.h
-qstyleoption.h ntqstyle.h
-qstylesheetitem.h ntqstylesheet.h
+tqstyleoption.h tqstyle.h
+tqstylesheetitem.h tqstylesheet.h
 qtab.h ntqtabbar.h
 qtableselection.h ntqtable.h
 qtableitem.h ntqtable.h
