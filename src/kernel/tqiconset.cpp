@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqiconset.h"
+#include "tqiconset.h"
 
 #ifndef TQT_NO_ICONSET
 

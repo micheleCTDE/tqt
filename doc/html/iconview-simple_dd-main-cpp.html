@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/iconview/qiconview.cpp:2258 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/iconview/tqiconview.cpp:2258 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -154,7 +154,7 @@ const char* green_icon[]={
 // IconViewIcon -- high level drag and drop
 
 
-<a name="x2822"></a>bool DDIconViewItem::<a href="qiconviewitem.html#acceptDrop">acceptDrop</a>( const <a href="qmimesource.html">TQMimeSource</a> *mime ) const
+<a name="x2822"></a>bool DDIconViewItem::<a href="tqiconviewitem.html#acceptDrop">acceptDrop</a>( const <a href="qmimesource.html">TQMimeSource</a> *mime ) const
 {
 <a name="x2825"></a>    if ( mime-&gt;<a href="qmimesource.html#provides">provides</a>( "text/plain" ) )
         return TRUE;
@@ -162,7 +162,7 @@ const char* green_icon[]={
 }
 
 
-<a name="x2823"></a>void DDIconViewItem::<a href="qiconviewitem.html#dropped">dropped</a>( <a href="qdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; )
+<a name="x2823"></a>void DDIconViewItem::<a href="tqiconviewitem.html#dropped">dropped</a>( <a href="qdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; )
 {
     <a href="tqstring.html">TQString</a> label;
 
@@ -173,9 +173,9 @@ const char* green_icon[]={
 
 // IconView -- high level drag and drop
 
-<a name="x2820"></a>TQDragObject *DDIconView::<a href="ntqiconview.html#dragObject">dragObject</a>()
+<a name="x2820"></a>TQDragObject *DDIconView::<a href="tqiconview.html#dragObject">dragObject</a>()
 {
-  return new <a href="tqtextdrag.html">TQTextDrag</a>( <a href="ntqiconview.html#currentItem">currentItem</a>()-&gt;text(), this );
+  return new <a href="tqtextdrag.html">TQTextDrag</a>( <a href="tqiconview.html#currentItem">currentItem</a>()-&gt;text(), this );
 }
 
 void <a name="f1"></a>DDIconView::slotNewItem( <a href="qdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; )
@@ -184,7 +184,7 @@ void <a name="f1"></a>DDIconView::slotNewItem( <a href="qdropevent.html">TQDropE
 
     if ( TQTextDrag::<a href="tqtextdrag.html#decode">decode</a>( evt, label ) ) {
         DDIconViewItem *item = new DDIconViewItem( this, label );
-<a name="x2824"></a>        item-&gt;<a href="qiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
+<a name="x2824"></a>        item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
     }
 }
 
@@ -204,17 +204,17 @@ int main( int argc, char *argv[] )
 
     // Set up the connection so that we can drop items into the icon view
     TQObject::<a href="tqobject.html#connect">connect</a>(
-<a name="x2821"></a>        iv, TQ_SIGNAL(<a href="ntqiconview.html#dropped">dropped</a>(TQDropEvent*, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp;)),
+<a name="x2821"></a>        iv, TQ_SIGNAL(<a href="tqiconview.html#dropped">dropped</a>(TQDropEvent*, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp;)),
         iv, TQ_SLOT(slotNewItem(TQDropEvent*, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp;)));
 
     // Populate the TQIconView with icons
     DDIconViewItem *item;
     item = new DDIconViewItem( iv, "Red",   TQPixmap( red_icon ) );
-    item-&gt;<a href="qiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
+    item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
     item = new DDIconViewItem( iv, "Green", TQPixmap( green_icon ) );
-    item-&gt;<a href="qiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
+    item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
     item = new DDIconViewItem( iv, "Blue",  TQPixmap( blue_icon ) );
-    item-&gt;<a href="qiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
+    item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
 
     return app.<a href="ntqapplication.html#exec">exec</a>();
 }

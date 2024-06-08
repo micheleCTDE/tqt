@@ -52,7 +52,7 @@
 #include "ntqpopupmenu.h"
 #include "ntqmenubar.h"
 #include "ntqguardedptr.h"
-#include "ntqiconset.h"
+#include "tqiconset.h"
 #include "../widgets/tqwidgetresizehandler_p.h"
 #include "ntqfocusdata.h"
 #include "ntqdatetime.h"

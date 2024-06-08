@@ -22,13 +22,13 @@ Inherits QFrame.
 .BI "int \fBaddItem\fR ( TQWidget * w, const TQString & label )"
 .br
 .ti -1c
-.BI "int \fBaddItem\fR ( TQWidget * item, const QIconSet & iconSet, const TQString & label )"
+.BI "int \fBaddItem\fR ( TQWidget * item, const TQIconSet & iconSet, const TQString & label )"
 .br
 .ti -1c
 .BI "int \fBinsertItem\fR ( int index, TQWidget * item, const TQString & label )"
 .br
 .ti -1c
-.BI "int \fBinsertItem\fR ( int index, TQWidget * item, const QIconSet & iconSet, const TQString & label )"
+.BI "int \fBinsertItem\fR ( int index, TQWidget * item, const TQIconSet & iconSet, const TQString & label )"
 .br
 .ti -1c
 .BI "int \fBremoveItem\fR ( TQWidget * item )"
@@ -46,10 +46,10 @@ Inherits QFrame.
 .BI "TQString \fBitemLabel\fR ( int index ) const"
 .br
 .ti -1c
-.BI "void \fBsetItemIconSet\fR ( int index, const QIconSet & iconSet )"
+.BI "void \fBsetItemIconSet\fR ( int index, const TQIconSet & iconSet )"
 .br
 .ti -1c
-.BI "QIconSet \fBitemIconSet\fR ( int index ) const"
+.BI "TQIconSet \fBitemIconSet\fR ( int index ) const"
 .br
 .ti -1c
 .BI "void \fBsetItemToolTip\fR ( int index, const TQString & toolTip )"
@@ -123,7 +123,7 @@ See also QTabWidget and Advanced Widgets.
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "QToolBox::QToolBox ( TQWidget * parent = 0, const char * name = 0, WFlags f = 0 )"
 Constructs a toolbox called \fIname\fR with parent \fIparent\fR and flags \fIf\fR.
-.SH "int QToolBox::addItem ( TQWidget * item, const QIconSet & iconSet, const TQString & label )"
+.SH "int QToolBox::addItem ( TQWidget * item, const TQIconSet & iconSet, const TQString & label )"
 Adds the widget \fIitem\fR in a new tab at bottom of the toolbox. The new tab's label is set to \fIlabel\fR, and the \fIiconSet\fR is displayed to the left of the \fIlabel\fR. Returns the new tab's index.
 .SH "int QToolBox::addItem ( TQWidget * w, const TQString & label )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -139,7 +139,7 @@ Returns the index of the current item, or -1 if the toolbox is empty. See the "c
 Returns the toolbox's current item, or 0 if the toolbox is empty.
 .SH "int QToolBox::indexOf ( TQWidget * item ) const"
 Returns the index of item \fIitem\fR, or -1 if the item does not exist.
-.SH "int QToolBox::insertItem ( int index, TQWidget * item, const QIconSet & iconSet, const TQString & label )"
+.SH "int QToolBox::insertItem ( int index, TQWidget * item, const TQIconSet & iconSet, const TQString & label )"
 Inserts the widget \fIitem\fR at position \fIindex\fR, or at the bottom of the toolbox if \fIindex\fR is out of range. The new item's label is set to \fIlabel\fR, and the \fIiconSet\fR is displayed to the left of the \fIlabel\fR. Returns the new item's index.
 .SH "int QToolBox::insertItem ( int index, TQWidget * item, const TQString & label )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -149,7 +149,7 @@ Inserts the widget \fIitem\fR at position \fIindex\fR, or at the bottom of the t
 Returns TRUE if the item at position \fIindex\fR is enabled; otherwise returns FALSE.
 .SH "TQWidget * QToolBox::item ( int index ) const"
 Returns the item at position \fIindex\fR, or 0 if there is no such item.
-.SH "QIconSet QToolBox::itemIconSet ( int index ) const"
+.SH "TQIconSet QToolBox::itemIconSet ( int index ) const"
 Returns the icon of the item at position \fIindex\fR, or a null icon if \fIindex\fR is out of range.
 .SH "void QToolBox::itemInserted ( int index )\fC [virtual protected]\fR"
 This virtual handler is called after a new item was added or inserted at position \fIindex\fR.
@@ -167,7 +167,7 @@ Sets the index of the current item, or -1 if the toolbox is empty to \fIindex\fR
 Sets the current item to be \fIitem\fR.
 .SH "void QToolBox::setItemEnabled ( int index, bool enabled )"
 If \fIenabled\fR is TRUE then the item at position \fIindex\fR is enabled; otherwise item \fIindex\fR is disabled.
-.SH "void QToolBox::setItemIconSet ( int index, const QIconSet & iconSet )"
+.SH "void QToolBox::setItemIconSet ( int index, const TQIconSet & iconSet )"
 Sets the icon of the item at position \fIindex\fR to \fIiconSet\fR.
 .SH "void QToolBox::setItemLabel ( int index, const TQString & label )"
 Sets the label of the item at position \fIindex\fR to \fIlabel\fR.

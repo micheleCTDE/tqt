@@ -64,6 +64,7 @@ static bool was_in_setup = FALSE;
 // It will be removed afterwards
 static TQString converted_widgets[] =
 {
+    "TQIconView", 
     "TQTextBrowser", "TQTextEdit", "TQTextView",
     "TQWidget", "TQWidgetStack",
 };

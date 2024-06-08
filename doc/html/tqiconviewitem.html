@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/iconview/qiconview.cpp:800 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/iconview/tqiconview.cpp:800 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,9 +33,9 @@ body { background: #ffffff; color: black; }
 
 <p>The TQIconViewItem class provides a single item in a TQIconView.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qiconview-h.html">ntqiconview.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqiconview-h.html">tqiconview.h</a>&gt;</tt>
 <p>Inherits <a href="ntqt.html">TQt</a>.
-<p><a href="qiconviewitem-members.html">List of all member functions.</a>
+<p><a href="tqiconviewitem-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQIconViewItem"><b>TQIconViewItem</b></a> ( TQIconView&nbsp;*&nbsp;parent )</li>
@@ -109,7 +109,7 @@ body { background: #ffffff; color: black; }
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQIconViewItem class provides a single item in a <a href="ntqiconview.html">TQIconView</a>.
+The TQIconViewItem class provides a single item in a <a href="tqiconview.html">TQIconView</a>.
 <p> 
 
 <p> A TQIconViewItem contains an icon, a string and optionally a sort
@@ -131,7 +131,7 @@ user but calling <a href="#setRenameEnabled">setRenameEnabled</a>(TRUE) will all
 perform in-place editing of the item's text.
 <p> When the icon view is deleted all items in it are deleted
 automatically.
-<p> The <a href="ntqiconview.html#firstItem">TQIconView::firstItem</a>() and <a href="#nextItem">TQIconViewItem::nextItem</a>() functions
+<p> The <a href="tqiconview.html#firstItem">TQIconView::firstItem</a>() and <a href="#nextItem">TQIconViewItem::nextItem</a>() functions
 provide a means of iterating over all the items in a TQIconView:
 <p> <pre>
     TQIconViewItem *item;
@@ -158,48 +158,48 @@ view item also has functions for drag-and-drop which may be
 reimplemented.
 <p> <a name="pixmap-size-limit"></a>
 <b>Note:</b> Pixmaps with individual dimensions larger than 300 pixels may
-not be displayed properly, depending on the <a href="ntqiconview.html#Arrangement-enum">arrangement in use</a>. For example, pixmaps wider than 300 pixels
+not be displayed properly, depending on the <a href="tqiconview.html#Arrangement-enum">arrangement in use</a>. For example, pixmaps wider than 300 pixels
 will not be arranged correctly if the icon view uses a
-<a href="ntqiconview.html#Arrangement-enum">TQIconView::TopToBottom</a> arrangement, and pixmaps taller than 300 pixels
+<a href="tqiconview.html#Arrangement-enum">TQIconView::TopToBottom</a> arrangement, and pixmaps taller than 300 pixels
 will not be arranged correctly if the icon view uses a
-<a href="ntqiconview.html#Arrangement-enum">TQIconView::LeftToRight</a> arrangement.
+<a href="tqiconview.html#Arrangement-enum">TQIconView::LeftToRight</a> arrangement.
 <p>See also <a href="advanced.html">Advanced Widgets</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQIconViewItem"></a>TQIconViewItem::TQIconViewItem ( <a href="ntqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent )
+<h3 class=fn><a name="TQIconViewItem"></a>TQIconViewItem::TQIconViewItem ( <a href="tqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent )
 </h3>
 Constructs a TQIconViewItem and inserts it into icon view <em>parent</em>
 with no text and a default icon.
 
-<h3 class=fn><a name="TQIconViewItem-2"></a>TQIconViewItem::TQIconViewItem ( <a href="ntqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, <a href="qiconviewitem.html">TQIconViewItem</a>&nbsp;*&nbsp;after )
+<h3 class=fn><a name="TQIconViewItem-2"></a>TQIconViewItem::TQIconViewItem ( <a href="tqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, <a href="tqiconviewitem.html">TQIconViewItem</a>&nbsp;*&nbsp;after )
 </h3>
 Constructs a TQIconViewItem and inserts it into the icon view <em>parent</em> with no text and a default icon, after the icon view item
 <em>after</em>.
 
-<h3 class=fn><a name="TQIconViewItem-3"></a>TQIconViewItem::TQIconViewItem ( <a href="ntqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text )
+<h3 class=fn><a name="TQIconViewItem-3"></a>TQIconViewItem::TQIconViewItem ( <a href="tqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text )
 </h3>
 Constructs an icon view item  and inserts it into the icon view <em>parent</em> using <em>text</em> as the text and a default icon.
 
-<h3 class=fn><a name="TQIconViewItem-4"></a>TQIconViewItem::TQIconViewItem ( <a href="ntqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, <a href="qiconviewitem.html">TQIconViewItem</a>&nbsp;*&nbsp;after, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text )
+<h3 class=fn><a name="TQIconViewItem-4"></a>TQIconViewItem::TQIconViewItem ( <a href="tqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, <a href="tqiconviewitem.html">TQIconViewItem</a>&nbsp;*&nbsp;after, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text )
 </h3>
 Constructs an icon view item and inserts it into the icon view <em>parent</em> using <em>text</em> as the text and a default icon, after the
 icon view item <em>after</em>.
 
-<h3 class=fn><a name="TQIconViewItem-5"></a>TQIconViewItem::TQIconViewItem ( <a href="ntqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, const&nbsp;<a href="ntqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;icon )
+<h3 class=fn><a name="TQIconViewItem-5"></a>TQIconViewItem::TQIconViewItem ( <a href="tqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, const&nbsp;<a href="ntqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;icon )
 </h3>
 Constructs an icon view item and inserts it into the icon view <em>parent</em> using <em>text</em> as the text and <em>icon</em> as the icon.
 
-<h3 class=fn><a name="TQIconViewItem-6"></a>TQIconViewItem::TQIconViewItem ( <a href="ntqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, <a href="qiconviewitem.html">TQIconViewItem</a>&nbsp;*&nbsp;after, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, const&nbsp;<a href="ntqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;icon )
+<h3 class=fn><a name="TQIconViewItem-6"></a>TQIconViewItem::TQIconViewItem ( <a href="tqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, <a href="tqiconviewitem.html">TQIconViewItem</a>&nbsp;*&nbsp;after, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, const&nbsp;<a href="ntqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;icon )
 </h3>
 Constructs an icon view item and inserts it into the icon view <em>parent</em> using <em>text</em> as the text and <em>icon</em> as the icon, after
 the icon view item <em>after</em>.
 <p> <p>See also <a href="#setPixmap">setPixmap</a>().
 
-<h3 class=fn><a name="TQIconViewItem-7"></a>TQIconViewItem::TQIconViewItem ( <a href="ntqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, const&nbsp;<a href="ntqpicture.html">TQPicture</a>&nbsp;&amp;&nbsp;picture )
+<h3 class=fn><a name="TQIconViewItem-7"></a>TQIconViewItem::TQIconViewItem ( <a href="tqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, const&nbsp;<a href="ntqpicture.html">TQPicture</a>&nbsp;&amp;&nbsp;picture )
 </h3>
 Constructs an icon view item and inserts it into the icon view <em>parent</em> using <em>text</em> as the text and <em>picture</em> as the icon.
 
-<h3 class=fn><a name="TQIconViewItem-8"></a>TQIconViewItem::TQIconViewItem ( <a href="ntqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, <a href="qiconviewitem.html">TQIconViewItem</a>&nbsp;*&nbsp;after, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, const&nbsp;<a href="ntqpicture.html">TQPicture</a>&nbsp;&amp;&nbsp;picture )
+<h3 class=fn><a name="TQIconViewItem-8"></a>TQIconViewItem::TQIconViewItem ( <a href="tqiconview.html">TQIconView</a>&nbsp;*&nbsp;parent, <a href="tqiconviewitem.html">TQIconViewItem</a>&nbsp;*&nbsp;after, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, const&nbsp;<a href="ntqpicture.html">TQPicture</a>&nbsp;&amp;&nbsp;picture )
 </h3>
 Constructs an icon view item and inserts it into the icon view <em>parent</em> using <em>text</em> as the text and <em>picture</em> as the icon, after
 the icon view item <em>after</em>.
@@ -226,7 +226,7 @@ setRect(), <a href="#setTextRect">setTextRect</a>() and <a href="#setPixmapRect"
 for reimplementations of this function.
 <p> <em>text_</em> is an internal parameter which defaults to <a href="tqstring.html#TQString-null">TQString::null</a>.
 
-<h3 class=fn>int <a name="compare"></a>TQIconViewItem::compare ( <a href="qiconviewitem.html">TQIconViewItem</a>&nbsp;*&nbsp;i ) const<tt> [virtual]</tt>
+<h3 class=fn>int <a name="compare"></a>TQIconViewItem::compare ( <a href="tqiconviewitem.html">TQIconViewItem</a>&nbsp;*&nbsp;i ) const<tt> [virtual]</tt>
 </h3>
 Compares this icon view item to <em>i</em>. Returns -1 if this item is
 less than <em>i</em>, 0 if they are equal, and 1 if this icon view item
@@ -281,9 +281,9 @@ item; otherwise returns FALSE.
 </h3>
 
 <p> This function is called when something is dropped on the item. <em>e</em> provides all the information about the drop. If the drag object
-of the drop was a <a href="qicondrag.html">TQIconDrag</a>, <em>lst</em> contains the list of the
+of the drop was a <a href="tqicondrag.html">TQIconDrag</a>, <em>lst</em> contains the list of the
 dropped items. You can get the data by calling
-<a href="qicondragitem.html#data">TQIconDragItem::data</a>() on each item. If the <em>lst</em> is empty, i.e.
+<a href="tqicondragitem.html#data">TQIconDragItem::data</a>() on each item. If the <em>lst</em> is empty, i.e.
 the drag was not a TQIconDrag, you must decode the data in <em>e</em> and
 work with that.
 <p> The default implementation does nothing; subclasses may
@@ -294,7 +294,7 @@ reimplement this function.
 </h3>
 Returns the height of the item.
 
-<h3 class=fn><a href="ntqiconview.html">TQIconView</a>&nbsp;* <a name="iconView"></a>TQIconViewItem::iconView () const
+<h3 class=fn><a href="tqiconview.html">TQIconView</a>&nbsp;* <a name="iconView"></a>TQIconViewItem::iconView () const
 </h3>
 Returns a pointer to this item's icon view parent.
 
@@ -345,11 +345,11 @@ the y-direction.
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Moves the item by the x, y values in point <em>pnt</em>.
 
-<h3 class=fn><a href="qiconviewitem.html">TQIconViewItem</a>&nbsp;* <a name="nextItem"></a>TQIconViewItem::nextItem () const
+<h3 class=fn><a href="tqiconviewitem.html">TQIconViewItem</a>&nbsp;* <a name="nextItem"></a>TQIconViewItem::nextItem () const
 </h3>
 Returns a pointer to the next item, or 0 if this is the last item
 in the icon view.
-<p> To find the first item use <a href="ntqiconview.html#firstItem">TQIconView::firstItem</a>().
+<p> To find the first item use <a href="tqiconview.html#firstItem">TQIconView::firstItem</a>().
 <p> Example:
 <pre>
     TQIconViewItem *item;
@@ -411,11 +411,11 @@ contents coordinate system.
 </h3>
 Returns the position of the item (in contents coordinates).
 
-<h3 class=fn><a href="qiconviewitem.html">TQIconViewItem</a>&nbsp;* <a name="prevItem"></a>TQIconViewItem::prevItem () const
+<h3 class=fn><a href="tqiconviewitem.html">TQIconViewItem</a>&nbsp;* <a name="prevItem"></a>TQIconViewItem::prevItem () const
 </h3>
 Returns a pointer to the previous item, or 0 if this is the first
 item in the icon view.
-<p> <p>See also <a href="#nextItem">nextItem</a>() and <a href="ntqiconview.html#firstItem">TQIconView::firstItem</a>().
+<p> <p>See also <a href="#nextItem">nextItem</a>() and <a href="tqiconview.html#firstItem">TQIconView::firstItem</a>().
 
 <h3 class=fn><a href="ntqrect.html">TQRect</a> <a name="rect"></a>TQIconViewItem::rect () const
 </h3>
@@ -431,7 +431,7 @@ Removes the editbox that is used for in-place renaming.
 Starts in-place renaming of an icon, if allowed.
 <p> This function sets up the icon view so that the user can edit the
 item text, and then returns. When the user is done, <a href="#setText">setText</a>() will
-be called and <a href="ntqiconview.html#itemRenamed">TQIconView::itemRenamed</a>() will be emitted (unless the
+be called and <a href="tqiconview.html#itemRenamed">TQIconView::itemRenamed</a>() will be emitted (unless the
 user canceled, e.g. by pressing the Escape key).
 <p> <p>See also <a href="#setRenameEnabled">setRenameEnabled</a>().
 
@@ -492,7 +492,7 @@ might be a no-op if you reimplement <a href="#picture">picture</a>().
 Sets <em>icon</em> as the item's icon in the icon view. This function
 might be a no-op if you reimplement <a href="#pixmap">pixmap</a>().
 <p> <b>Note:</b> Pixmaps with individual dimensions larger than 300 pixels may
-not be displayed properly, depending on the <a href="ntqiconview.html#Arrangement-enum">arrangement in use</a>. See the <a href="#pixmap-size-limit">main class
+not be displayed properly, depending on the <a href="tqiconview.html#Arrangement-enum">arrangement in use</a>. See the <a href="#pixmap-size-limit">main class
     documentation</a> for details.
 <p> <p>See also <a href="#pixmap">pixmap</a>().
 
@@ -503,7 +503,7 @@ This is an overloaded member function, provided for convenience. It behaves esse
 TRUE, the icon view's layout is recalculated. If <em>redraw</em> is TRUE
 (the default), the icon view is repainted.
 <p> <b>Note:</b> Pixmaps with individual dimensions larger than 300 pixels may
-not be displayed properly, depending on the <a href="ntqiconview.html#Arrangement-enum">arrangement in use</a>. See the <a href="#pixmap-size-limit">main class
+not be displayed properly, depending on the <a href="tqiconview.html#Arrangement-enum">arrangement in use</a>. See the <a href="#pixmap-size-limit">main class
     documentation</a> for details.
 <p> <p>See also <a href="#pixmap">pixmap</a>().
 
@@ -534,7 +534,7 @@ an item in code regardless of this setting.)
 <h3 class=fn>void <a name="setSelected"></a>TQIconViewItem::setSelected ( bool&nbsp;s, bool&nbsp;cb )<tt> [virtual]</tt>
 </h3>
 Selects or unselects the item, depending on <em>s</em>; it may also
-unselect other items, depending on <a href="ntqiconview.html#selectionMode">TQIconView::selectionMode</a>() and
+unselect other items, depending on <a href="tqiconview.html#selectionMode">TQIconView::selectionMode</a>() and
 <em>cb</em>.
 <p> If <em>s</em> is FALSE, the item is unselected.
 <p> If <em>s</em> is TRUE and TQIconView::selectionMode() is <tt>Single</tt>, the

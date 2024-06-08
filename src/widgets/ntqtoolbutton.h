@@ -45,7 +45,7 @@
 #include "ntqbutton.h"
 #include "tqstring.h"
 #include "ntqpixmap.h"
-#include "ntqiconset.h"
+#include "tqiconset.h"
 #endif // QT_H
 
 #ifndef TQT_NO_TOOLBUTTON

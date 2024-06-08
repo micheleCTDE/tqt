@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/iconview/qiconview.cpp:585 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/iconview/tqiconview.cpp:585 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -34,9 +34,9 @@ body { background: #ffffff; color: black; }
 <p>The TQIconDrag class supports drag and drop operations
 within a TQIconView.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qiconview-h.html">ntqiconview.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqiconview-h.html">tqiconview.h</a>&gt;</tt>
 <p>Inherits <a href="ntqdragobject.html">TQDragObject</a>.
-<p><a href="qicondrag-members.html">List of all member functions.</a>
+<p><a href="tqicondrag-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQIconDrag"><b>TQIconDrag</b></a> ( TQWidget&nbsp;*&nbsp;dragSource, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
@@ -52,7 +52,7 @@ within a TQIconView.
 
 
 <p> The TQIconDrag class supports drag and drop operations
-within a <a href="ntqiconview.html">TQIconView</a>.
+within a <a href="tqiconview.html">TQIconView</a>.
 <p> 
 
 <p> A TQIconDrag object is used to maintain information about the
@@ -60,12 +60,12 @@ positions of dragged items and the data associated with the
 dragged items. TQIconViews are able to use this information to
 paint the dragged items in the correct positions. Internally
 TQIconDrag stores the data associated with drag items in
-<a href="qicondragitem.html">TQIconDragItem</a> objects.
+<a href="tqicondragitem.html">TQIconDragItem</a> objects.
 <p> If you want to use the extended drag-and-drop functionality of
 TQIconView, create a TQIconDrag object in a reimplementation of
-<a href="ntqiconview.html#dragObject">TQIconView::dragObject</a>(). Then create a TQIconDragItem for each item
+<a href="tqiconview.html#dragObject">TQIconView::dragObject</a>(). Then create a TQIconDragItem for each item
 which should be dragged, set the data it represents with
-<a href="qicondragitem.html#setData">TQIconDragItem::setData</a>(), and add each TQIconDragItem to the drag
+<a href="tqicondragitem.html#setData">TQIconDragItem::setData</a>(), and add each TQIconDragItem to the drag
 object using <a href="#append">append</a>().
 <p> The data in TQIconDragItems is stored in a <a href="qbytearray.html">TQByteArray</a> and is
 mime-typed (see <a href="qmimesource.html">TQMimeSource</a> and the
@@ -90,12 +90,12 @@ Constructs a drag object called <em>name</em>, which is a child of <em>dragSourc
 </h3>
 Destructor.
 
-<h3 class=fn>void <a name="append"></a>TQIconDrag::append ( const&nbsp;<a href="qicondragitem.html">TQIconDragItem</a>&nbsp;&amp;&nbsp;i, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;pr, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;tr )
+<h3 class=fn>void <a name="append"></a>TQIconDrag::append ( const&nbsp;<a href="tqicondragitem.html">TQIconDragItem</a>&nbsp;&amp;&nbsp;i, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;pr, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;tr )
 </h3>
-Append the <a href="qicondragitem.html">TQIconDragItem</a>, <em>i</em>, to the TQIconDrag object's list of
+Append the <a href="tqicondragitem.html">TQIconDragItem</a>, <em>i</em>, to the TQIconDrag object's list of
 items. You must also supply the geometry of the pixmap, <em>pr</em>, and
 the textual caption, <em>tr</em>.
-<p> <p>See also <a href="qicondragitem.html">TQIconDragItem</a>.
+<p> <p>See also <a href="tqicondragitem.html">TQIconDragItem</a>.
 
 <p>Example: <a href="fileiconview-example.html#x829">fileiconview/qfileiconview.cpp</a>.
 <h3 class=fn>bool <a name="canDecode"></a>TQIconDrag::canDecode ( <a href="qmimesource.html">TQMimeSource</a>&nbsp;*&nbsp;e )<tt> [static]</tt>

@@ -53,7 +53,7 @@
 
 #ifndef QT_H
 #include <private/qcom_p.h>
-#include "ntqiconset.h"
+#include "tqiconset.h"
 #endif // QT_H
 
 #ifndef TQT_NO_WIDGETPLUGIN

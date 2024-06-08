@@ -63,7 +63,7 @@ shows off many of Qt's widgets. (The source is in \c{examples/demo}.
 Below we have three views seperated by \l {QSplitter}s. At the
 top-left there's a \l QListBox, at the top-right there's a \l
 QListView with a \l QHeader and two \l {QScrollBar}s. And at the
-bottom there's a \l QIconView.
+bottom there's a \l TQIconView.
 
 \img splitter-views-w.png
 

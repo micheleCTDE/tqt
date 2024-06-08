@@ -36,7 +36,7 @@ Allows waiting/waking for conditions between threads. | QWaitCondition
 And its descendants manage the framebuffer and palette. | QScreen
 Animated canvas item on a TQCanvas. | TQCanvasSprite
 Application-global cache for pixmaps. | QPixmapCache
-Area with movable labelled icons. | QIconView
+Area with movable labelled icons. | TQIconView
 Array of TQCanvasPixmaps. | TQCanvasPixmapArray
 Array of bits. | QBitArray
 Array of bytes. | QByteArray
@@ -123,7 +123,7 @@ Drag object for a list of URI references. | QUriDrag
 Ellipse or ellipse segment on a TQCanvas. | TQCanvasEllipse
 Encapsulates MIME-based data transfer. | QDragObject
 Encapsulates a database record, i.e. a set of database fields. | TQSqlRecord
-Encapsulates a drag item. | QIconDragItem
+Encapsulates a drag item. | TQIconDragItem
 Encapsulates a key sequence as used by accelerators. | QKeySequence
 Encapsulates a set of database field meta data. | TQSqlRecordInfo
 Encapsulates an OpenGL rendering context. | QGLContext
@@ -315,14 +315,14 @@ Scrolling area with on-demand scroll bars. | QScrollView
 Serialization of binary data to a TQIODevice. | QDataStream
 Server-specific functionality in Qt/Embedded. | QWSServer
 Server-specific functionality in Qt/Embedded. | QWSWindow
-Set of icons with different styles and sizes. | QIconSet
-Signals that a main icon drag has begun. | QIconDragEvent
+Set of icons with different styles and sizes. | TQIconSet
+Signals that a main icon drag has begun. | TQIconDragEvent
 Simple convenience dialog to get a single value from the user. | QInputDialog
 Simple description of any widget, i.e. answering the question "What's this?". | QWhatsThis
 Simple geometry management of its children. | QGrid
 Simple stored-value drag object for arbitrary MIME data. | QStoredDrag
 Simplifies locking and unlocking QMutexes. | QMutexLocker
-Single item in a QIconView. | QIconViewItem
+Single item in a TQIconView. | TQIconViewItem
 Small displayable piece of rich text. | QSimpleRichText
 Spin box widget (spin button). | QSpinBox
 Splash screen that can be shown during application startup. | QSplashScreen
@@ -338,7 +338,7 @@ Stream of data provided to a QNPInstance by the browser. | QNPStream
 String objects using constant Unicode data. | QConstString
 Support for custom events. | QCustomEvent
 Support for socket callbacks. | QSocketNotifier
-Supports drag and drop operations within a QIconView. | QIconDrag
+Supports drag and drop operations within a TQIconView. | TQIconDrag
 System-independent file information. | QFileInfo
 TCP-based server. | QServerSocket
 Tab bar, e.g. for use in tabbed dialogs. | QTabBar
@@ -391,7 +391,7 @@ Used for installing custom colormaps into QGLWidgets. | QGLColormap
 Used to check a string against a regular expression. | QRegExpValidator
 Used to create SQL database connections and to provide transaction handling. | TQSqlDatabase
 Used to create editor widgets for QVariant data types. | TQEditorFactory
-Used to create pixmaps for a QIconSet. | QIconFactory
+Used to create pixmaps for a TQIconSet. | TQIconFactory
 Used to create the editors used by TQDataTable and TQSqlForm. | TQSqlEditorFactory
 Used to map widgets to SQL fields. | TQSqlPropertyMap
 Used to report errors with the TQXmlErrorHandler interface. | TQXmlParseException

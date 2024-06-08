@@ -14,7 +14,7 @@
 #include <ntqmenubar.h>
 #include <ntqtoolbar.h>
 #include <ntqtoolbutton.h>
-#include <ntqiconset.h>
+#include <tqiconset.h>
 #include <ntqfile.h>
 #include <tqtextstream.h>
 #include <ntqstylesheet.h>

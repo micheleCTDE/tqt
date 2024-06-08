@@ -208,7 +208,7 @@ The TQt classes that are implicitly shared are:
 \i \l QFont
 \i \l QFontInfo
 \i \l QFontMetrics
-\i \l QIconSet
+\i \l TQIconSet
 \i \l TQMap
 \i \l QPalette
 \i \l QPen

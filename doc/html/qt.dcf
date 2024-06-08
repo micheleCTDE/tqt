@@ -3342,230 +3342,230 @@
     <section ref="qhttpresponseheader-members.html" title="List of All Member Functions"/>
     <section ref="qhttp-h.html" title="Header File"/>
 </section>
-<section ref="qicondrag.html" title="QIconDrag Class Reference">
-    <keyword ref="qicondrag.html">QIconDrag</keyword>
-    <keyword ref="qicondrag.html#append">append</keyword>
-    <keyword ref="qicondrag.html#canDecode">canDecode</keyword>
-    <keyword ref="qicondrag.html#encodedData">encodedData</keyword>
-    <keyword ref="qicondrag.html#~QIconDrag">~QIconDrag</keyword>
-    <section ref="qicondrag-members.html" title="List of All Member Functions"/>
-    <section ref="qiconview-h.html" title="Header File"/>
+<section ref="tqicondrag.html" title="TQIconDrag Class Reference">
+    <keyword ref="tqicondrag.html">TQIconDrag</keyword>
+    <keyword ref="tqicondrag.html#append">append</keyword>
+    <keyword ref="tqicondrag.html#canDecode">canDecode</keyword>
+    <keyword ref="tqicondrag.html#encodedData">encodedData</keyword>
+    <keyword ref="tqicondrag.html#~TQIconDrag">~TQIconDrag</keyword>
+    <section ref="tqicondrag-members.html" title="List of All Member Functions"/>
+    <section ref="tqiconview-h.html" title="Header File"/>
 </section>
-<section ref="qicondragevent.html" title="QIconDragEvent Class Reference">
-    <keyword ref="qicondragevent.html">QIconDragEvent</keyword>
-    <keyword ref="qicondragevent.html#accept">accept</keyword>
-    <keyword ref="qicondragevent.html#ignore">ignore</keyword>
-    <keyword ref="qicondragevent.html#isAccepted">isAccepted</keyword>
-    <section ref="qicondragevent-members.html" title="List of All Member Functions"/>
+<section ref="tqicondragevent.html" title="TQIconDragEvent Class Reference">
+    <keyword ref="tqicondragevent.html">TQIconDragEvent</keyword>
+    <keyword ref="tqicondragevent.html#accept">accept</keyword>
+    <keyword ref="tqicondragevent.html#ignore">ignore</keyword>
+    <keyword ref="tqicondragevent.html#isAccepted">isAccepted</keyword>
+    <section ref="tqicondragevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="qicondragitem.html" title="QIconDragItem Class Reference">
-    <keyword ref="qicondragitem.html">QIconDragItem</keyword>
-    <keyword ref="qicondragitem.html#data">data</keyword>
-    <keyword ref="qicondragitem.html#setData">setData</keyword>
-    <keyword ref="qicondragitem.html#~QIconDragItem">~QIconDragItem</keyword>
-    <section ref="qicondragitem-members.html" title="List of All Member Functions"/>
-    <section ref="qiconview-h.html" title="Header File"/>
+<section ref="tqicondragitem.html" title="TQIconDragItem Class Reference">
+    <keyword ref="tqicondragitem.html">TQIconDragItem</keyword>
+    <keyword ref="tqicondragitem.html#data">data</keyword>
+    <keyword ref="tqicondragitem.html#setData">setData</keyword>
+    <keyword ref="tqicondragitem.html#~TQIconDragItem">~TQIconDragItem</keyword>
+    <section ref="tqicondragitem-members.html" title="List of All Member Functions"/>
+    <section ref="tqiconview-h.html" title="Header File"/>
 </section>
-<section ref="qiconfactory.html" title="QIconFactory Class Reference">
-    <keyword ref="qiconfactory.html">QIconFactory</keyword>
-    <keyword ref="qiconfactory.html#autoDelete">autoDelete</keyword>
-    <keyword ref="qiconfactory.html#createPixmap">createPixmap</keyword>
-    <keyword ref="qiconfactory.html#defaultFactory">defaultFactory</keyword>
-    <keyword ref="qiconfactory.html#installDefaultFactory">installDefaultFactory</keyword>
-    <keyword ref="qiconfactory.html#setAutoDelete">setAutoDelete</keyword>
-    <keyword ref="qiconfactory.html#~QIconFactory">~QIconFactory</keyword>
-    <section ref="qiconfactory-members.html" title="List of All Member Functions"/>
-    <section ref="qiconset-h.html" title="Header File"/>
+<section ref="tqiconfactory.html" title="TQIconFactory Class Reference">
+    <keyword ref="tqiconfactory.html">TQIconFactory</keyword>
+    <keyword ref="tqiconfactory.html#autoDelete">autoDelete</keyword>
+    <keyword ref="tqiconfactory.html#createPixmap">createPixmap</keyword>
+    <keyword ref="tqiconfactory.html#defaultFactory">defaultFactory</keyword>
+    <keyword ref="tqiconfactory.html#installDefaultFactory">installDefaultFactory</keyword>
+    <keyword ref="tqiconfactory.html#setAutoDelete">setAutoDelete</keyword>
+    <keyword ref="tqiconfactory.html#~TQIconFactory">~TQIconFactory</keyword>
+    <section ref="tqiconfactory-members.html" title="List of All Member Functions"/>
+    <section ref="tqiconset-h.html" title="Header File"/>
 </section>
-<section ref="ntqiconset.html" title="QIconSet Class Reference">
-    <keyword ref="ntqiconset.html">QIconSet</keyword>
-    <keyword ref="ntqiconset.html#Mode">Mode</keyword>
-    <keyword ref="ntqiconset.html#Size">Size</keyword>
-    <keyword ref="ntqiconset.html#State">State</keyword>
-    <keyword ref="ntqiconset.html#clearGenerated">clearGenerated</keyword>
-    <keyword ref="ntqiconset.html#createDisabled">createDisabled</keyword>
-    <keyword ref="ntqiconset.html#createScaled">createScaled</keyword>
-    <keyword ref="ntqiconset.html#detach">detach</keyword>
-    <keyword ref="ntqiconset.html#iconSize">iconSize</keyword>
-    <keyword ref="ntqiconset.html#installIconFactory">installIconFactory</keyword>
-    <keyword ref="ntqiconset.html#isGenerated">isGenerated</keyword>
-    <keyword ref="ntqiconset.html#isNull">isNull</keyword>
-    <keyword ref="ntqiconset.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqiconset.html#pixmap">pixmap</keyword>
-    <keyword ref="ntqiconset.html#reset">reset</keyword>
-    <keyword ref="ntqiconset.html#setIconSize">setIconSize</keyword>
-    <keyword ref="ntqiconset.html#setPixmap">setPixmap</keyword>
-    <keyword ref="ntqiconset.html#~QIconSet">~QIconSet</keyword>
-    <section ref="qiconset-members.html" title="List of All Member Functions"/>
-    <section ref="qiconset-h.html" title="Header File"/>
+<section ref="tqiconset.html" title="TQIconSet Class Reference">
+    <keyword ref="tqiconset.html">TQIconSet</keyword>
+    <keyword ref="tqiconset.html#Mode">Mode</keyword>
+    <keyword ref="tqiconset.html#Size">Size</keyword>
+    <keyword ref="tqiconset.html#State">State</keyword>
+    <keyword ref="tqiconset.html#clearGenerated">clearGenerated</keyword>
+    <keyword ref="tqiconset.html#createDisabled">createDisabled</keyword>
+    <keyword ref="tqiconset.html#createScaled">createScaled</keyword>
+    <keyword ref="tqiconset.html#detach">detach</keyword>
+    <keyword ref="tqiconset.html#iconSize">iconSize</keyword>
+    <keyword ref="tqiconset.html#installIconFactory">installIconFactory</keyword>
+    <keyword ref="tqiconset.html#isGenerated">isGenerated</keyword>
+    <keyword ref="tqiconset.html#isNull">isNull</keyword>
+    <keyword ref="tqiconset.html#operator-eq">operator=</keyword>
+    <keyword ref="tqiconset.html#pixmap">pixmap</keyword>
+    <keyword ref="tqiconset.html#reset">reset</keyword>
+    <keyword ref="tqiconset.html#setIconSize">setIconSize</keyword>
+    <keyword ref="tqiconset.html#setPixmap">setPixmap</keyword>
+    <keyword ref="tqiconset.html#~TQIconSet">~TQIconSet</keyword>
+    <section ref="tqiconset-members.html" title="List of All Member Functions"/>
+    <section ref="tqiconset-h.html" title="Header File"/>
 </section>
-<section ref="ntqiconview.html" title="QIconView Class Reference">
-    <keyword ref="ntqiconview.html">QIconView</keyword>
-    <keyword ref="ntqiconview.html#Arrangement">Arrangement</keyword>
-    <keyword ref="ntqiconview.html#ItemTextPos">ItemTextPos</keyword>
-    <keyword ref="ntqiconview.html#ResizeMode">ResizeMode</keyword>
-    <keyword ref="ntqiconview.html#SelectionMode">SelectionMode</keyword>
-    <keyword ref="ntqiconview.html#adjustItems">adjustItems</keyword>
-    <keyword ref="ntqiconview.html#arrangeItemsInGrid">arrangeItemsInGrid</keyword>
-    <keyword ref="ntqiconview.html#arrangement">arrangement</keyword>
-    <keyword ref="ntqiconview.html#arrangement-prop">arrangement</keyword>
-    <keyword ref="ntqiconview.html#autoArrange">autoArrange</keyword>
-    <keyword ref="ntqiconview.html#autoArrange-prop">autoArrange</keyword>
-    <keyword ref="ntqiconview.html#clear">clear</keyword>
-    <keyword ref="ntqiconview.html#clearSelection">clearSelection</keyword>
-    <keyword ref="ntqiconview.html#clicked">clicked</keyword>
-    <keyword ref="ntqiconview.html#contextMenuRequested">contextMenuRequested</keyword>
-    <keyword ref="ntqiconview.html#count">count</keyword>
-    <keyword ref="ntqiconview.html#count-prop">count</keyword>
-    <keyword ref="ntqiconview.html#currentChanged">currentChanged</keyword>
-    <keyword ref="ntqiconview.html#currentItem">currentItem</keyword>
-    <keyword ref="ntqiconview.html#doAutoScroll">doAutoScroll</keyword>
-    <keyword ref="ntqiconview.html#doubleClicked">doubleClicked</keyword>
-    <keyword ref="ntqiconview.html#dragObject">dragObject</keyword>
-    <keyword ref="ntqiconview.html#drawBackground">drawBackground</keyword>
-    <keyword ref="ntqiconview.html#drawDragShapes">drawDragShapes</keyword>
-    <keyword ref="ntqiconview.html#drawRubber">drawRubber</keyword>
-    <keyword ref="ntqiconview.html#dropped">dropped</keyword>
-    <keyword ref="ntqiconview.html#emitSelectionChanged">emitSelectionChanged</keyword>
-    <keyword ref="ntqiconview.html#ensureItemVisible">ensureItemVisible</keyword>
-    <keyword ref="ntqiconview.html#findFirstVisibleItem">findFirstVisibleItem</keyword>
-    <keyword ref="ntqiconview.html#findItem">findItem</keyword>
-    <keyword ref="ntqiconview.html#findLastVisibleItem">findLastVisibleItem</keyword>
-    <keyword ref="ntqiconview.html#firstItem">firstItem</keyword>
-    <keyword ref="ntqiconview.html#gridX">gridX</keyword>
-    <keyword ref="ntqiconview.html#gridX-prop">gridX</keyword>
-    <keyword ref="ntqiconview.html#gridY">gridY</keyword>
-    <keyword ref="ntqiconview.html#gridY-prop">gridY</keyword>
-    <keyword ref="ntqiconview.html#index">index</keyword>
-    <keyword ref="ntqiconview.html#initDragEnter">initDragEnter</keyword>
-    <keyword ref="ntqiconview.html#insertInGrid">insertInGrid</keyword>
-    <keyword ref="ntqiconview.html#insertItem">insertItem</keyword>
-    <keyword ref="ntqiconview.html#invertSelection">invertSelection</keyword>
-    <keyword ref="ntqiconview.html#isRenaming">isRenaming</keyword>
-    <keyword ref="ntqiconview.html#itemRenamed">itemRenamed</keyword>
-    <keyword ref="ntqiconview.html#itemTextBackground">itemTextBackground</keyword>
-    <keyword ref="ntqiconview.html#itemTextBackground-prop">itemTextBackground</keyword>
-    <keyword ref="ntqiconview.html#itemTextPos">itemTextPos</keyword>
-    <keyword ref="ntqiconview.html#itemTextPos-prop">itemTextPos</keyword>
-    <keyword ref="ntqiconview.html#itemsMovable">itemsMovable</keyword>
-    <keyword ref="ntqiconview.html#itemsMovable-prop">itemsMovable</keyword>
-    <keyword ref="ntqiconview.html#lastItem">lastItem</keyword>
-    <keyword ref="ntqiconview.html#makeRowLayout">makeRowLayout</keyword>
-    <keyword ref="ntqiconview.html#maxItemTextLength">maxItemTextLength</keyword>
-    <keyword ref="ntqiconview.html#maxItemTextLength-prop">maxItemTextLength</keyword>
-    <keyword ref="ntqiconview.html#maxItemWidth">maxItemWidth</keyword>
-    <keyword ref="ntqiconview.html#maxItemWidth-prop">maxItemWidth</keyword>
-    <keyword ref="ntqiconview.html#mouseButtonClicked">mouseButtonClicked</keyword>
-    <keyword ref="ntqiconview.html#mouseButtonPressed">mouseButtonPressed</keyword>
-    <keyword ref="ntqiconview.html#moved">moved</keyword>
-    <keyword ref="ntqiconview.html#onItem">onItem</keyword>
-    <keyword ref="ntqiconview.html#onViewport">onViewport</keyword>
-    <keyword ref="ntqiconview.html#pressed">pressed</keyword>
-    <keyword ref="ntqiconview.html#repaintItem">repaintItem</keyword>
-    <keyword ref="ntqiconview.html#repaintSelectedItems">repaintSelectedItems</keyword>
-    <keyword ref="ntqiconview.html#resizeMode">resizeMode</keyword>
-    <keyword ref="ntqiconview.html#resizeMode-prop">resizeMode</keyword>
-    <keyword ref="ntqiconview.html#returnPressed">returnPressed</keyword>
-    <keyword ref="ntqiconview.html#rightButtonClicked">rightButtonClicked</keyword>
-    <keyword ref="ntqiconview.html#rightButtonPressed">rightButtonPressed</keyword>
-    <keyword ref="ntqiconview.html#selectAll">selectAll</keyword>
-    <keyword ref="ntqiconview.html#selectionChanged">selectionChanged</keyword>
-    <keyword ref="ntqiconview.html#selectionMode">selectionMode</keyword>
-    <keyword ref="ntqiconview.html#selectionMode-prop">selectionMode</keyword>
-    <keyword ref="ntqiconview.html#setArrangement">setArrangement</keyword>
-    <keyword ref="ntqiconview.html#setAutoArrange">setAutoArrange</keyword>
-    <keyword ref="ntqiconview.html#setCurrentItem">setCurrentItem</keyword>
-    <keyword ref="ntqiconview.html#setGridX">setGridX</keyword>
-    <keyword ref="ntqiconview.html#setGridY">setGridY</keyword>
-    <keyword ref="ntqiconview.html#setItemTextBackground">setItemTextBackground</keyword>
-    <keyword ref="ntqiconview.html#setItemTextPos">setItemTextPos</keyword>
-    <keyword ref="ntqiconview.html#setItemsMovable">setItemsMovable</keyword>
-    <keyword ref="ntqiconview.html#setMaxItemTextLength">setMaxItemTextLength</keyword>
-    <keyword ref="ntqiconview.html#setMaxItemWidth">setMaxItemWidth</keyword>
-    <keyword ref="ntqiconview.html#setResizeMode">setResizeMode</keyword>
-    <keyword ref="ntqiconview.html#setSelected">setSelected</keyword>
-    <keyword ref="ntqiconview.html#setSelectionMode">setSelectionMode</keyword>
-    <keyword ref="ntqiconview.html#setShowToolTips">setShowToolTips</keyword>
-    <keyword ref="ntqiconview.html#setSorting">setSorting</keyword>
-    <keyword ref="ntqiconview.html#setSpacing">setSpacing</keyword>
-    <keyword ref="ntqiconview.html#setWordWrapIconText">setWordWrapIconText</keyword>
-    <keyword ref="ntqiconview.html#showToolTips">showToolTips</keyword>
-    <keyword ref="ntqiconview.html#showToolTips-prop">showToolTips</keyword>
-    <keyword ref="ntqiconview.html#slotUpdate">slotUpdate</keyword>
-    <keyword ref="ntqiconview.html#sort">sort</keyword>
-    <keyword ref="ntqiconview.html#sortDirection">sortDirection</keyword>
-    <keyword ref="ntqiconview.html#sortDirection-prop">sortDirection</keyword>
-    <keyword ref="ntqiconview.html#sorting">sorting</keyword>
-    <keyword ref="ntqiconview.html#sorting-prop">sorting</keyword>
-    <keyword ref="ntqiconview.html#spacing">spacing</keyword>
-    <keyword ref="ntqiconview.html#spacing-prop">spacing</keyword>
-    <keyword ref="ntqiconview.html#startDrag">startDrag</keyword>
-    <keyword ref="ntqiconview.html#takeItem">takeItem</keyword>
-    <keyword ref="ntqiconview.html#wordWrapIconText">wordWrapIconText</keyword>
-    <keyword ref="ntqiconview.html#wordWrapIconText-prop">wordWrapIconText</keyword>
-    <keyword ref="ntqiconview.html#~QIconView">~QIconView</keyword>
-    <section ref="qiconview-members.html" title="List of All Member Functions"/>
-    <section ref="qiconview-h.html" title="Header File"/>
+<section ref="tqiconview.html" title="TQIconView Class Reference">
+    <keyword ref="tqiconview.html">TQIconView</keyword>
+    <keyword ref="tqiconview.html#Arrangement">Arrangement</keyword>
+    <keyword ref="tqiconview.html#ItemTextPos">ItemTextPos</keyword>
+    <keyword ref="tqiconview.html#ResizeMode">ResizeMode</keyword>
+    <keyword ref="tqiconview.html#SelectionMode">SelectionMode</keyword>
+    <keyword ref="tqiconview.html#adjustItems">adjustItems</keyword>
+    <keyword ref="tqiconview.html#arrangeItemsInGrid">arrangeItemsInGrid</keyword>
+    <keyword ref="tqiconview.html#arrangement">arrangement</keyword>
+    <keyword ref="tqiconview.html#arrangement-prop">arrangement</keyword>
+    <keyword ref="tqiconview.html#autoArrange">autoArrange</keyword>
+    <keyword ref="tqiconview.html#autoArrange-prop">autoArrange</keyword>
+    <keyword ref="tqiconview.html#clear">clear</keyword>
+    <keyword ref="tqiconview.html#clearSelection">clearSelection</keyword>
+    <keyword ref="tqiconview.html#clicked">clicked</keyword>
+    <keyword ref="tqiconview.html#contextMenuRequested">contextMenuRequested</keyword>
+    <keyword ref="tqiconview.html#count">count</keyword>
+    <keyword ref="tqiconview.html#count-prop">count</keyword>
+    <keyword ref="tqiconview.html#currentChanged">currentChanged</keyword>
+    <keyword ref="tqiconview.html#currentItem">currentItem</keyword>
+    <keyword ref="tqiconview.html#doAutoScroll">doAutoScroll</keyword>
+    <keyword ref="tqiconview.html#doubleClicked">doubleClicked</keyword>
+    <keyword ref="tqiconview.html#dragObject">dragObject</keyword>
+    <keyword ref="tqiconview.html#drawBackground">drawBackground</keyword>
+    <keyword ref="tqiconview.html#drawDragShapes">drawDragShapes</keyword>
+    <keyword ref="tqiconview.html#drawRubber">drawRubber</keyword>
+    <keyword ref="tqiconview.html#dropped">dropped</keyword>
+    <keyword ref="tqiconview.html#emitSelectionChanged">emitSelectionChanged</keyword>
+    <keyword ref="tqiconview.html#ensureItemVisible">ensureItemVisible</keyword>
+    <keyword ref="tqiconview.html#findFirstVisibleItem">findFirstVisibleItem</keyword>
+    <keyword ref="tqiconview.html#findItem">findItem</keyword>
+    <keyword ref="tqiconview.html#findLastVisibleItem">findLastVisibleItem</keyword>
+    <keyword ref="tqiconview.html#firstItem">firstItem</keyword>
+    <keyword ref="tqiconview.html#gridX">gridX</keyword>
+    <keyword ref="tqiconview.html#gridX-prop">gridX</keyword>
+    <keyword ref="tqiconview.html#gridY">gridY</keyword>
+    <keyword ref="tqiconview.html#gridY-prop">gridY</keyword>
+    <keyword ref="tqiconview.html#index">index</keyword>
+    <keyword ref="tqiconview.html#initDragEnter">initDragEnter</keyword>
+    <keyword ref="tqiconview.html#insertInGrid">insertInGrid</keyword>
+    <keyword ref="tqiconview.html#insertItem">insertItem</keyword>
+    <keyword ref="tqiconview.html#invertSelection">invertSelection</keyword>
+    <keyword ref="tqiconview.html#isRenaming">isRenaming</keyword>
+    <keyword ref="tqiconview.html#itemRenamed">itemRenamed</keyword>
+    <keyword ref="tqiconview.html#itemTextBackground">itemTextBackground</keyword>
+    <keyword ref="tqiconview.html#itemTextBackground-prop">itemTextBackground</keyword>
+    <keyword ref="tqiconview.html#itemTextPos">itemTextPos</keyword>
+    <keyword ref="tqiconview.html#itemTextPos-prop">itemTextPos</keyword>
+    <keyword ref="tqiconview.html#itemsMovable">itemsMovable</keyword>
+    <keyword ref="tqiconview.html#itemsMovable-prop">itemsMovable</keyword>
+    <keyword ref="tqiconview.html#lastItem">lastItem</keyword>
+    <keyword ref="tqiconview.html#makeRowLayout">makeRowLayout</keyword>
+    <keyword ref="tqiconview.html#maxItemTextLength">maxItemTextLength</keyword>
+    <keyword ref="tqiconview.html#maxItemTextLength-prop">maxItemTextLength</keyword>
+    <keyword ref="tqiconview.html#maxItemWidth">maxItemWidth</keyword>
+    <keyword ref="tqiconview.html#maxItemWidth-prop">maxItemWidth</keyword>
+    <keyword ref="tqiconview.html#mouseButtonClicked">mouseButtonClicked</keyword>
+    <keyword ref="tqiconview.html#mouseButtonPressed">mouseButtonPressed</keyword>
+    <keyword ref="tqiconview.html#moved">moved</keyword>
+    <keyword ref="tqiconview.html#onItem">onItem</keyword>
+    <keyword ref="tqiconview.html#onViewport">onViewport</keyword>
+    <keyword ref="tqiconview.html#pressed">pressed</keyword>
+    <keyword ref="tqiconview.html#repaintItem">repaintItem</keyword>
+    <keyword ref="tqiconview.html#repaintSelectedItems">repaintSelectedItems</keyword>
+    <keyword ref="tqiconview.html#resizeMode">resizeMode</keyword>
+    <keyword ref="tqiconview.html#resizeMode-prop">resizeMode</keyword>
+    <keyword ref="tqiconview.html#returnPressed">returnPressed</keyword>
+    <keyword ref="tqiconview.html#rightButtonClicked">rightButtonClicked</keyword>
+    <keyword ref="tqiconview.html#rightButtonPressed">rightButtonPressed</keyword>
+    <keyword ref="tqiconview.html#selectAll">selectAll</keyword>
+    <keyword ref="tqiconview.html#selectionChanged">selectionChanged</keyword>
+    <keyword ref="tqiconview.html#selectionMode">selectionMode</keyword>
+    <keyword ref="tqiconview.html#selectionMode-prop">selectionMode</keyword>
+    <keyword ref="tqiconview.html#setArrangement">setArrangement</keyword>
+    <keyword ref="tqiconview.html#setAutoArrange">setAutoArrange</keyword>
+    <keyword ref="tqiconview.html#setCurrentItem">setCurrentItem</keyword>
+    <keyword ref="tqiconview.html#setGridX">setGridX</keyword>
+    <keyword ref="tqiconview.html#setGridY">setGridY</keyword>
+    <keyword ref="tqiconview.html#setItemTextBackground">setItemTextBackground</keyword>
+    <keyword ref="tqiconview.html#setItemTextPos">setItemTextPos</keyword>
+    <keyword ref="tqiconview.html#setItemsMovable">setItemsMovable</keyword>
+    <keyword ref="tqiconview.html#setMaxItemTextLength">setMaxItemTextLength</keyword>
+    <keyword ref="tqiconview.html#setMaxItemWidth">setMaxItemWidth</keyword>
+    <keyword ref="tqiconview.html#setResizeMode">setResizeMode</keyword>
+    <keyword ref="tqiconview.html#setSelected">setSelected</keyword>
+    <keyword ref="tqiconview.html#setSelectionMode">setSelectionMode</keyword>
+    <keyword ref="tqiconview.html#setShowToolTips">setShowToolTips</keyword>
+    <keyword ref="tqiconview.html#setSorting">setSorting</keyword>
+    <keyword ref="tqiconview.html#setSpacing">setSpacing</keyword>
+    <keyword ref="tqiconview.html#setWordWrapIconText">setWordWrapIconText</keyword>
+    <keyword ref="tqiconview.html#showToolTips">showToolTips</keyword>
+    <keyword ref="tqiconview.html#showToolTips-prop">showToolTips</keyword>
+    <keyword ref="tqiconview.html#slotUpdate">slotUpdate</keyword>
+    <keyword ref="tqiconview.html#sort">sort</keyword>
+    <keyword ref="tqiconview.html#sortDirection">sortDirection</keyword>
+    <keyword ref="tqiconview.html#sortDirection-prop">sortDirection</keyword>
+    <keyword ref="tqiconview.html#sorting">sorting</keyword>
+    <keyword ref="tqiconview.html#sorting-prop">sorting</keyword>
+    <keyword ref="tqiconview.html#spacing">spacing</keyword>
+    <keyword ref="tqiconview.html#spacing-prop">spacing</keyword>
+    <keyword ref="tqiconview.html#startDrag">startDrag</keyword>
+    <keyword ref="tqiconview.html#takeItem">takeItem</keyword>
+    <keyword ref="tqiconview.html#wordWrapIconText">wordWrapIconText</keyword>
+    <keyword ref="tqiconview.html#wordWrapIconText-prop">wordWrapIconText</keyword>
+    <keyword ref="tqiconview.html#~TQIconView">~TQIconView</keyword>
+    <section ref="tqiconview-members.html" title="List of All Member Functions"/>
+    <section ref="tqiconview-h.html" title="Header File"/>
 </section>
-<section ref="qiconviewitem.html" title="QIconViewItem Class Reference">
-    <keyword ref="qiconviewitem.html">QIconViewItem</keyword>
-    <keyword ref="qiconviewitem.html#acceptDrop">acceptDrop</keyword>
-    <keyword ref="qiconviewitem.html#calcRect">calcRect</keyword>
-    <keyword ref="qiconviewitem.html#cancelRenameItem">cancelRenameItem</keyword>
-    <keyword ref="qiconviewitem.html#compare">compare</keyword>
-    <keyword ref="qiconviewitem.html#contains">contains</keyword>
-    <keyword ref="qiconviewitem.html#dragEnabled">dragEnabled</keyword>
-    <keyword ref="qiconviewitem.html#dragEntered">dragEntered</keyword>
-    <keyword ref="qiconviewitem.html#dragLeft">dragLeft</keyword>
-    <keyword ref="qiconviewitem.html#dropEnabled">dropEnabled</keyword>
-    <keyword ref="qiconviewitem.html#dropped">dropped</keyword>
-    <keyword ref="qiconviewitem.html#height">height</keyword>
-    <keyword ref="qiconviewitem.html#iconView">iconView</keyword>
-    <keyword ref="qiconviewitem.html#index">index</keyword>
-    <keyword ref="qiconviewitem.html#init">init</keyword>
-    <keyword ref="qiconviewitem.html#intersects">intersects</keyword>
-    <keyword ref="qiconviewitem.html#isSelectable">isSelectable</keyword>
-    <keyword ref="qiconviewitem.html#isSelected">isSelected</keyword>
-    <keyword ref="qiconviewitem.html#key">key</keyword>
-    <keyword ref="qiconviewitem.html#move">move</keyword>
-    <keyword ref="qiconviewitem.html#moveBy">moveBy</keyword>
-    <keyword ref="qiconviewitem.html#nextItem">nextItem</keyword>
-    <keyword ref="qiconviewitem.html#paintFocus">paintFocus</keyword>
-    <keyword ref="qiconviewitem.html#paintItem">paintItem</keyword>
-    <keyword ref="qiconviewitem.html#picture">picture</keyword>
-    <keyword ref="qiconviewitem.html#pixmap">pixmap</keyword>
-    <keyword ref="qiconviewitem.html#pixmapRect">pixmapRect</keyword>
-    <keyword ref="qiconviewitem.html#pos">pos</keyword>
-    <keyword ref="qiconviewitem.html#prevItem">prevItem</keyword>
-    <keyword ref="qiconviewitem.html#rect">rect</keyword>
-    <keyword ref="qiconviewitem.html#removeRenameBox">removeRenameBox</keyword>
-    <keyword ref="qiconviewitem.html#rename">rename</keyword>
-    <keyword ref="qiconviewitem.html#renameEnabled">renameEnabled</keyword>
-    <keyword ref="qiconviewitem.html#renameItem">renameItem</keyword>
-    <keyword ref="qiconviewitem.html#repaint">repaint</keyword>
-    <keyword ref="qiconviewitem.html#rtti">rtti</keyword>
-    <keyword ref="qiconviewitem.html#setDragEnabled">setDragEnabled</keyword>
-    <keyword ref="qiconviewitem.html#setDropEnabled">setDropEnabled</keyword>
-    <keyword ref="qiconviewitem.html#setItemRect">setItemRect</keyword>
-    <keyword ref="qiconviewitem.html#setKey">setKey</keyword>
-    <keyword ref="qiconviewitem.html#setPicture">setPicture</keyword>
-    <keyword ref="qiconviewitem.html#setPixmap">setPixmap</keyword>
-    <keyword ref="qiconviewitem.html#setPixmapRect">setPixmapRect</keyword>
-    <keyword ref="qiconviewitem.html#setRenameEnabled">setRenameEnabled</keyword>
-    <keyword ref="qiconviewitem.html#setSelectable">setSelectable</keyword>
-    <keyword ref="qiconviewitem.html#setSelected">setSelected</keyword>
-    <keyword ref="qiconviewitem.html#setText">setText</keyword>
-    <keyword ref="qiconviewitem.html#setTextRect">setTextRect</keyword>
-    <keyword ref="qiconviewitem.html#size">size</keyword>
-    <keyword ref="qiconviewitem.html#text">text</keyword>
-    <keyword ref="qiconviewitem.html#textRect">textRect</keyword>
-    <keyword ref="qiconviewitem.html#width">width</keyword>
-    <keyword ref="qiconviewitem.html#x">x</keyword>
-    <keyword ref="qiconviewitem.html#y">y</keyword>
-    <keyword ref="qiconviewitem.html#~QIconViewItem">~QIconViewItem</keyword>
-    <section ref="qiconviewitem-members.html" title="List of All Member Functions"/>
-    <section ref="qiconview-h.html" title="Header File"/>
+<section ref="tqiconviewitem.html" title="TQIconViewItem Class Reference">
+    <keyword ref="tqiconviewitem.html">TQIconViewItem</keyword>
+    <keyword ref="tqiconviewitem.html#acceptDrop">acceptDrop</keyword>
+    <keyword ref="tqiconviewitem.html#calcRect">calcRect</keyword>
+    <keyword ref="tqiconviewitem.html#cancelRenameItem">cancelRenameItem</keyword>
+    <keyword ref="tqiconviewitem.html#compare">compare</keyword>
+    <keyword ref="tqiconviewitem.html#contains">contains</keyword>
+    <keyword ref="tqiconviewitem.html#dragEnabled">dragEnabled</keyword>
+    <keyword ref="tqiconviewitem.html#dragEntered">dragEntered</keyword>
+    <keyword ref="tqiconviewitem.html#dragLeft">dragLeft</keyword>
+    <keyword ref="tqiconviewitem.html#dropEnabled">dropEnabled</keyword>
+    <keyword ref="tqiconviewitem.html#dropped">dropped</keyword>
+    <keyword ref="tqiconviewitem.html#height">height</keyword>
+    <keyword ref="tqiconviewitem.html#iconView">iconView</keyword>
+    <keyword ref="tqiconviewitem.html#index">index</keyword>
+    <keyword ref="tqiconviewitem.html#init">init</keyword>
+    <keyword ref="tqiconviewitem.html#intersects">intersects</keyword>
+    <keyword ref="tqiconviewitem.html#isSelectable">isSelectable</keyword>
+    <keyword ref="tqiconviewitem.html#isSelected">isSelected</keyword>
+    <keyword ref="tqiconviewitem.html#key">key</keyword>
+    <keyword ref="tqiconviewitem.html#move">move</keyword>
+    <keyword ref="tqiconviewitem.html#moveBy">moveBy</keyword>
+    <keyword ref="tqiconviewitem.html#nextItem">nextItem</keyword>
+    <keyword ref="tqiconviewitem.html#paintFocus">paintFocus</keyword>
+    <keyword ref="tqiconviewitem.html#paintItem">paintItem</keyword>
+    <keyword ref="tqiconviewitem.html#picture">picture</keyword>
+    <keyword ref="tqiconviewitem.html#pixmap">pixmap</keyword>
+    <keyword ref="tqiconviewitem.html#pixmapRect">pixmapRect</keyword>
+    <keyword ref="tqiconviewitem.html#pos">pos</keyword>
+    <keyword ref="tqiconviewitem.html#prevItem">prevItem</keyword>
+    <keyword ref="tqiconviewitem.html#rect">rect</keyword>
+    <keyword ref="tqiconviewitem.html#removeRenameBox">removeRenameBox</keyword>
+    <keyword ref="tqiconviewitem.html#rename">rename</keyword>
+    <keyword ref="tqiconviewitem.html#renameEnabled">renameEnabled</keyword>
+    <keyword ref="tqiconviewitem.html#renameItem">renameItem</keyword>
+    <keyword ref="tqiconviewitem.html#repaint">repaint</keyword>
+    <keyword ref="tqiconviewitem.html#rtti">rtti</keyword>
+    <keyword ref="tqiconviewitem.html#setDragEnabled">setDragEnabled</keyword>
+    <keyword ref="tqiconviewitem.html#setDropEnabled">setDropEnabled</keyword>
+    <keyword ref="tqiconviewitem.html#setItemRect">setItemRect</keyword>
+    <keyword ref="tqiconviewitem.html#setKey">setKey</keyword>
+    <keyword ref="tqiconviewitem.html#setPicture">setPicture</keyword>
+    <keyword ref="tqiconviewitem.html#setPixmap">setPixmap</keyword>
+    <keyword ref="tqiconviewitem.html#setPixmapRect">setPixmapRect</keyword>
+    <keyword ref="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</keyword>
+    <keyword ref="tqiconviewitem.html#setSelectable">setSelectable</keyword>
+    <keyword ref="tqiconviewitem.html#setSelected">setSelected</keyword>
+    <keyword ref="tqiconviewitem.html#setText">setText</keyword>
+    <keyword ref="tqiconviewitem.html#setTextRect">setTextRect</keyword>
+    <keyword ref="tqiconviewitem.html#size">size</keyword>
+    <keyword ref="tqiconviewitem.html#text">text</keyword>
+    <keyword ref="tqiconviewitem.html#textRect">textRect</keyword>
+    <keyword ref="tqiconviewitem.html#width">width</keyword>
+    <keyword ref="tqiconviewitem.html#x">x</keyword>
+    <keyword ref="tqiconviewitem.html#y">y</keyword>
+    <keyword ref="tqiconviewitem.html#~TQIconViewItem">~TQIconViewItem</keyword>
+    <section ref="tqiconviewitem-members.html" title="List of All Member Functions"/>
+    <section ref="tqiconview-h.html" title="Header File"/>
 </section>
 <section ref="tqimage.html" title="TQImage Class Reference">
     <keyword ref="tqimage.html">TQImage</keyword>

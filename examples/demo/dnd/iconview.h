@@ -1,4 +1,4 @@
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #include <tqstring.h>
 
 #include "dnd.h"

@@ -53,7 +53,7 @@
 #include <ntqlayout.h>
 #include <ntqmessagebox.h>
 #include <ntqlistbox.h>
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #include <tqtextedit.h>
 #include <tqptrstack.h>
 #include <ntqheader.h>

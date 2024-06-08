@@ -47,11 +47,11 @@ view modes, rubberband selection, etc.
 **
 *****************************************************************************/
 
-#include &lt;<a href="qiconview-h.html">ntqiconview.h</a>&gt;
+#include &lt;<a href="tqiconview-h.html">tqiconview.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qdragobject-h.html">ntqdragobject.h</a>&gt;
 #include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
-#include &lt;<a href="qiconset-h.html">ntqiconset.h</a>&gt;
+#include &lt;<a href="tqiconset-h.html">tqiconset.h</a>&gt;
 
 #include &lt;<a href="qmime-h.html">ntqmime.h</a>&gt;
 #include &lt;stdio.h&gt;
@@ -90,24 +90,24 @@ int main( int argc, char **argv )
 {
     <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
 
-    <a href="ntqiconview.html">TQIconView</a> qiconview;
-<a name="x1457"></a>    qiconview.<a href="ntqiconview.html#setSelectionMode">setSelectionMode</a>( TQIconView::Extended );
+    <a href="tqiconview.html">TQIconView</a> tqiconview;
+<a name="x1457"></a>    tqiconview.<a href="tqiconview.html#setSelectionMode">setSelectionMode</a>( TQIconView::Extended );
 
     for ( unsigned int i = 0; i &lt; 3000; i++ ) {
-        <a href="qiconviewitem.html">TQIconViewItem</a> *item = new <a href="qiconviewitem.html">TQIconViewItem</a>( &amp;qiconview, TQString( "Item %1" ).arg( i + 1 ) );
-<a name="x1459"></a>        item-&gt;<a href="qiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
+        <a href="tqiconviewitem.html">TQIconViewItem</a> *item = new <a href="tqiconviewitem.html">TQIconViewItem</a>( &amp;tqiconview, TQString( "Item %1" ).arg( i + 1 ) );
+<a name="x1459"></a>        item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
     }
 
-    qiconview.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Iconview" );
+    tqiconview.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Iconview" );
 
-    ListenDND listen_dnd( &amp;qiconview );
-<a name="x1460"></a><a name="x1455"></a>    TQObject::<a href="tqobject.html#connect">connect</a>( &amp;qiconview, TQ_SIGNAL( <a href="ntqiconview.html#dropped">dropped</a>( <a href="qdropevent.html">TQDropEvent</a> *, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt; &amp; ) ),
+    ListenDND listen_dnd( &amp;tqiconview );
+<a name="x1460"></a><a name="x1455"></a>    TQObject::<a href="tqobject.html#connect">connect</a>( &amp;tqiconview, TQ_SIGNAL( <a href="tqiconview.html#dropped">dropped</a>( <a href="qdropevent.html">TQDropEvent</a> *, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt; &amp; ) ),
                       &amp;listen_dnd, TQ_SLOT( dropped( <a href="qdropevent.html">TQDropEvent</a> * ) ) );
-<a name="x1456"></a>    TQObject::<a href="tqobject.html#connect">connect</a>( &amp;qiconview, TQ_SIGNAL( <a href="ntqiconview.html#moved">moved</a>() ), &amp;listen_dnd, TQ_SLOT( moved() ) );
+<a name="x1456"></a>    TQObject::<a href="tqobject.html#connect">connect</a>( &amp;tqiconview, TQ_SIGNAL( <a href="tqiconview.html#moved">moved</a>() ), &amp;listen_dnd, TQ_SLOT( moved() ) );
 
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;qiconview );
-<a name="x1462"></a>    qiconview.<a href="tqwidget.html#show">show</a>();
-<a name="x1461"></a><a name="x1458"></a>    qiconview.<a href="tqwidget.html#resize">resize</a>( qiconview.<a href="tqwidget.html#sizeHint">sizeHint</a>() );
+    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;tqiconview );
+<a name="x1462"></a>    tqiconview.<a href="tqwidget.html#show">show</a>();
+<a name="x1461"></a><a name="x1458"></a>    tqiconview.<a href="tqwidget.html#resize">resize</a>( tqiconview.<a href="tqwidget.html#sizeHint">sizeHint</a>() );
 
     return a.<a href="ntqapplication.html#exec">exec</a>();
 }

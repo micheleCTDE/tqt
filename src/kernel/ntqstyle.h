@@ -44,7 +44,7 @@
 #include "tqobject.h"
 #include "ntqpixmap.h"
 #include "ntqcolor.h"
-#include "ntqiconset.h"
+#include "tqiconset.h"
 #include "ntqtabbar.h"
 #include "ntqtoolbutton.h"
 #endif // QT_H

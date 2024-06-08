@@ -53,7 +53,7 @@
 #include "ntqsize.h"
 #include "ntqcolor.h"
 #include "ntqpalette.h"
-#include "ntqiconset.h"
+#include "tqiconset.h"
 #include "ntqdatastream.h"
 #include "ntqregion.h"
 #include "ntqpointarray.h"

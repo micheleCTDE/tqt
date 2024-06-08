@@ -45,7 +45,7 @@
 #include <ntqlistview.h>
 #include <tqptrlist.h>
 #include <tqmap.h>
-#include <ntqiconset.h>
+#include <tqiconset.h>
 
 class TQWizard;
 class TQTabWidget;

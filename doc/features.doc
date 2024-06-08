@@ -204,7 +204,7 @@ The available options are:
      \i HTML document browsing (\l TQTextBrowser)
      \i TQT_NO_TEXTVIEW
 \row \i TQT_NO_ICONVIEW
-     \i Labelled icons (\l QIconView)
+     \i Labelled icons (\l TQIconView)
      \i TQT_NO_WIDGETS, TQT_NO_DRAGANDDROP
 \row \i TQT_NO_LISTVIEW
      \i Lists of information (\l QListView)

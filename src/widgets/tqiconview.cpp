@@ -44,7 +44,7 @@
 #include "qplatformdefs.h"
 #endif
 
-#include "ntqiconview.h"
+#include "tqiconview.h"
 
 #ifndef TQT_NO_ICONVIEW
 
@@ -441,7 +441,7 @@ void TQIconViewItemLineEdit::focusOutEvent( TQFocusEvent *e )
 
 
 /*!
-    \class TQIconDragItem ntqiconview.h
+    \class TQIconDragItem tqiconview.h
     \ingroup draganddrop
 
     \brief The TQIconDragItem class encapsulates a drag item.
@@ -529,7 +529,7 @@ bool TQIconDragData::operator==( const TQIconDragData &i ) const
 
 
 /*!
-    \class TQIconDrag ntqiconview.h
+    \class TQIconDrag tqiconview.h
 
     \brief The TQIconDrag class supports drag and drop operations
     within a TQIconView.
@@ -744,7 +744,7 @@ void TQIconDragData::setTextRect( const TQRect &r )
 
 
 /*!
-    \class TQIconViewItem ntqiconview.h
+    \class TQIconViewItem tqiconview.h
     \brief The TQIconViewItem class provides a single item in a TQIconView.
 
     \ingroup advanced
@@ -2242,7 +2242,7 @@ void TQIconViewItem::checkRect()
 
 
 /*!
-    \class TQIconView ntqiconview.h
+    \class TQIconView tqiconview.h
     \brief The TQIconView class provides an area with movable labelled icons.
 
     \module iconview
@@ -2428,7 +2428,7 @@ void TQIconViewItem::checkRect()
     \sa TQIconViewItem::setDragEnabled(), TQIconViewItem::setDropEnabled(),
 	TQIconViewItem::acceptDrop(), TQIconViewItem::dropped().
 
-    <img src=qiconview-m.png> <img src=qiconview-w.png>
+    <img src=tqiconview-m.png> <img src=tqiconview-w.png>
 */
 
 /*! \enum TQIconView::ResizeMode

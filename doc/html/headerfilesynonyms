@@ -65,7 +65,7 @@ qpaintevent.h ntqevent.h
 qmoveevent.h ntqevent.h
 qresizeevent.h ntqevent.h
 qcloseevent.h ntqevent.h
-qicondragevent.h ntqevent.h
+tqicondragevent.h ntqevent.h
 qshowevent.h ntqevent.h
 qhideevent.h ntqevent.h
 qcontextmenuevent.h ntqevent.h
@@ -86,10 +86,10 @@ qglwidget.h ntqgl.h
 qhttpheader.h ntqhttp.h
 qhttpresponseheader.h ntqhttp.h
 qhttprequestheader.h ntqhttp.h
-qiconfactory.h ntqiconset.h
-qicondragitem.h ntqiconview.h
-qicondrag.h ntqiconview.h
-qiconviewitem.h ntqiconview.h
+tqiconfactory.h tqiconset.h
+tqicondragitem.h tqiconview.h
+tqicondrag.h tqiconview.h
+tqiconviewitem.h tqiconview.h
 tqimageio.h tqimage.h
 qintcacheiterator.h ntqintcache.h
 qintdictiterator.h ntqintdict.h

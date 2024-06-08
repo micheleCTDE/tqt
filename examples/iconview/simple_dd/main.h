@@ -11,7 +11,7 @@
 #include <ntqcursor.h>
 #include <ntqsplitter.h>
 #include <ntqlistbox.h>
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #include <ntqpixmap.h>
 
 class TQDragEnterEvent;

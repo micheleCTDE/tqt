@@ -2,7 +2,7 @@
 #define CATEGORYINTERFACE_H
 
 #include <tqstring.h>
-#include <ntqiconset.h>
+#include <tqiconset.h>
 #include <tqobject.h>
 
 class TQWidgetStack;

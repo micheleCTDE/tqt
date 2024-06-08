@@ -50,7 +50,7 @@
 #include <ntqlabel.h>
 #include <ntqlineedit.h>
 #include <ntqpushbutton.h>
-#include <ntqiconview.h>
+#include <tqiconview.h>
 
 #if defined(DESIGNER)
 static ImageIconProvider *imageIconProvider = 0;

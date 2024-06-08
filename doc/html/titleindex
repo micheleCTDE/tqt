@@ -498,20 +498,20 @@ TQIODevice Class | ntqiodevice.html
 TQIODevice Member List | qiodevice-members.html
 QIODeviceSource Class | qiodevicesource.html
 QIODeviceSource Member List | qiodevicesource-members.html
-QIconDrag Class | qicondrag.html
-QIconDrag Member List | qicondrag-members.html
-QIconDragEvent Class | qicondragevent.html
-QIconDragEvent Member List | qicondragevent-members.html
-QIconDragItem Class | qicondragitem.html
-QIconDragItem Member List | qicondragitem-members.html
-QIconFactory Class | qiconfactory.html
-QIconFactory Member List | qiconfactory-members.html
-QIconSet Class | ntqiconset.html
-QIconSet Member List | qiconset-members.html
-QIconView Class | ntqiconview.html
-QIconView Member List | qiconview-members.html
-QIconViewItem Class | qiconviewitem.html
-QIconViewItem Member List | qiconviewitem-members.html
+TQIconDrag Class | tqicondrag.html
+TQIconDrag Member List | tqicondrag-members.html
+TQIconDragEvent Class | tqicondragevent.html
+TQIconDragEvent Member List | tqicondragevent-members.html
+TQIconDragItem Class | tqicondragitem.html
+TQIconDragItem Member List | tqicondragitem-members.html
+TQIconFactory Class | tqiconfactory.html
+TQIconFactory Member List | tqiconfactory-members.html
+TQIconSet Class | tqiconset.html
+TQIconSet Member List | tqiconset-members.html
+TQIconView Class | tqiconview.html
+TQIconView Member List | tqiconview-members.html
+TQIconViewItem Class | tqiconviewitem.html
+TQIconViewItem Member List | tqiconviewitem-members.html
 TQImage Class | tqimage.html
 TQImage Member List | tqimage-members.html
 TQImageConsumer Class | tqimageconsumer.html
@@ -1254,8 +1254,8 @@ ntqheader.h Include File | qheader-h.html
 ntqhgroupbox.h Include File | qhgroupbox-h.html
 ntqhostaddress.h Include File | qhostaddress-h.html
 ntqhttp.h Include File | qhttp-h.html
-ntqiconset.h Include File | qiconset-h.html
-ntqiconview.h Include File | qiconview-h.html
+tqiconset.h Include File | tqiconset-h.html
+tqiconview.h Include File | tqiconview-h.html
 tqimage.h Include File | tqimage-h.html
 tqimageformatplugin.h Include File | tqimageformatplugin-h.html
 ntqinputdialog.h Include File | qinputdialog-h.html

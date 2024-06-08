@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqwidget.h"
 #include "tqstring.h"
-#include "ntqiconset.h" // conversion TQPixmap->TQIconset
+#include "tqiconset.h" // conversion TQPixmap->TQIconset
 #endif // QT_H
 
 #ifndef TQT_NO_HEADER

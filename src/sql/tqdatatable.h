@@ -49,7 +49,7 @@
 #include "tqsqlcursor.h"
 #include "tqsqlindex.h"
 #include "tqsqleditorfactory.h"
-#include "ntqiconset.h"
+#include "tqiconset.h"
 #endif // QT_H
 
 #if !defined( TQT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )

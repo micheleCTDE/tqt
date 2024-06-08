@@ -11,7 +11,7 @@
 #include <ntqtoolbar.h>
 #include <ntqtoolbutton.h>
 #include <ntqpixmap.h>
-#include <ntqiconset.h>
+#include <tqiconset.h>
 #include <ntqapplication.h>
 #include <tqwidgetlist.h>
 #include <ntqlabel.h>

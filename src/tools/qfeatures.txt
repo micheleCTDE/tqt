@@ -176,7 +176,7 @@ SeeAlso: ???
 Feature: ICONSET
 Section: Images
 Requires: IMAGEIO IMAGE_SMOOTHSCALE PALETTE IMAGE_HEURISTIC_MASK
-Name: QIconSet
+Name: TQIconSet
 SeeAlso: ???
 
 Feature: DIR
@@ -981,7 +981,7 @@ SeeAlso: ???
 Feature: ICONVIEW
 Section: Widgets
 Requires: SCROLLVIEW IMAGEIO_XPM IMAGE_HEURISTIC_MASK
-Name: QIconView
+Name: TQIconView
 SeeAlso: ???
 
 Feature: GRIDVIEW

@@ -1,4 +1,4 @@
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #include <ntqdragobject.h>
 #include <ntqlayout.h>
 #include <ntqmultilineedit.h>

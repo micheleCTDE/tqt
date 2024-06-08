@@ -56,7 +56,7 @@
 
 #include <ntqpixmap.h>
 #include <ntqgroupbox.h>
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #ifndef TQT_NO_TABLE
 #include <ntqtable.h>
 #endif

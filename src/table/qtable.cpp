@@ -54,7 +54,7 @@
 #include <ntqapplication.h>
 #include <ntqtimer.h>
 #include <tqobjectlist.h>
-#include <ntqiconset.h>
+#include <tqiconset.h>
 #include <ntqcombobox.h>
 #include <ntqcheckbox.h>
 #include <ntqdragobject.h>

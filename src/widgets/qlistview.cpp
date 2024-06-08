@@ -52,7 +52,7 @@
 #include "ntqdatetime.h"
 #include "tqptrdict.h"
 #include "tqptrvector.h"
-#include "ntqiconset.h"
+#include "tqiconset.h"
 #include "ntqcleanuphandler.h"
 #include "ntqpixmapcache.h"
 #include "ntqpopupmenu.h"
@@ -2351,7 +2351,7 @@ void TQListViewItem::ignoreDoubleClick()
     item \a i, similar to the TQWidget::enterEvent() function.
 */
 
-// ### bug here too? see qiconview.cpp onItem/onViewport
+// ### bug here too? see tqiconview.cpp onItem/onViewport
 
 /*!
     \fn void  TQListView::onViewport()

@@ -35,7 +35,7 @@
 #define WIDGETFACTORY_H
 
 #include <ntqvariant.h>
-#include <ntqiconset.h>
+#include <tqiconset.h>
 #include <tqstring.h>
 #include <ntqintdict.h>
 #include <ntqtabwidget.h>

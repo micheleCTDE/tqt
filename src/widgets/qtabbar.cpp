@@ -45,7 +45,7 @@
 #include "ntqapplication.h"
 #include "ntqstyle.h"
 #include "ntqpainter.h"
-#include "ntqiconset.h"
+#include "tqiconset.h"
 #include "ntqcursor.h"
 #include "../kernel/qinternal_p.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

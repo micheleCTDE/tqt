@@ -194,7 +194,7 @@ body { background: #ffffff; color: black; }
                 }
                 colorTable-&gt;setCurrentCell( row, 0 );
 
-                (void) new <a href="qiconviewitem.html">TQIconViewItem</a>( colorIconView, name,
+                (void) new <a href="tqiconviewitem.html">TQIconViewItem</a>( colorIconView, name,
                                           colorSwatch( color ) );
                 m_changed = TRUE;
             }
@@ -302,8 +302,8 @@ body { background: #ffffff; color: black; }
 
         }
         else if ( <a href="tqwidget.html#visible-prop">visible</a> == iconsPage ) {
-            <a href="qiconviewitem.html">TQIconViewItem</a> *start = colorIconView-&gt;currentItem();
-            for ( <a href="qiconviewitem.html">TQIconViewItem</a> *item = start-&gt;<a href="qiconviewitem.html#nextItem">nextItem</a>(); item; item = item-&gt;<a href="qiconviewitem.html#nextItem">nextItem</a>() )
+            <a href="tqiconviewitem.html">TQIconViewItem</a> *start = colorIconView-&gt;currentItem();
+            for ( <a href="tqiconviewitem.html">TQIconViewItem</a> *item = start-&gt;<a href="tqiconviewitem.html#nextItem">nextItem</a>(); item; item = item-&gt;<a href="tqiconviewitem.html#nextItem">nextItem</a>() )
                 if ( item-&gt;<a href="qtableitem.html#text">text</a>().lower().contains( ltext ) ) {
                     colorIconView-&gt;setCurrentItem( item );
                     colorIconView-&gt;ensureItemVisible( item );

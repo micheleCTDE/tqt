@@ -33,7 +33,7 @@
 **
 *********************************************************************</comment>
 <include location="global" impldecl="in implementation">designerinterface.h</include>
-<include location="global" impldecl="in implementation">ntqiconset.h</include>
+<include location="global" impldecl="in implementation">tqiconset.h</include>
 <include location="global" impldecl="in implementation">ntqaction.h</include>
 <include location="global" impldecl="in implementation">ntqpixmap.h</include>
 <include location="global" impldecl="in implementation">ntqdict.h</include>

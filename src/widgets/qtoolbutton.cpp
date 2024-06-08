@@ -51,7 +51,7 @@
 #include "ntqtooltip.h"
 #include "ntqtoolbar.h"
 #include "tqimage.h"
-#include "ntqiconset.h"
+#include "tqiconset.h"
 #include "ntqtimer.h"
 #include "ntqpopupmenu.h"
 #include "ntqguardedptr.h"

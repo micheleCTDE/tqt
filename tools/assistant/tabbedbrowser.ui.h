@@ -10,7 +10,7 @@
 #include <ntqfileinfo.h>
 #include <ntqtoolbutton.h>
 #include <ntqpixmap.h>
-#include <ntqiconset.h>
+#include <tqiconset.h>
 #include <ntqstyle.h>
 #include <ntqtimer.h>
 

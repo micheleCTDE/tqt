@@ -65,7 +65,7 @@
 #include <ntqradiobutton.h>
 #include <ntqgroupbox.h>
 #include <ntqbuttongroup.h>
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #include <ntqheader.h>
 #ifndef TQT_NO_TABLE
 #include <ntqtable.h>

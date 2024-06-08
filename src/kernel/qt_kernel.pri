@@ -31,7 +31,7 @@ kernel {
 		  $$KERNEL_H/ntqfontmetrics.h \
 		  $$KERNEL_H/ntqguardedptr.h \
 		  $$KERNEL_H/ntqgif.h \
-		  $$KERNEL_H/ntqiconset.h \
+		  $$KERNEL_H/tqiconset.h \
 		  $$KERNEL_H/tqimage.h \
 		  $$KERNEL_P/tqimageformatinterface_p.h \
 		  $$KERNEL_H/tqimageformatplugin.h \
@@ -215,7 +215,7 @@ kernel {
 		  $$KERNEL_CPP/qfont.cpp \
 		  $$KERNEL_CPP/qfontdatabase.cpp \
 		  $$KERNEL_CPP/qguardedptr.cpp \
-		  $$KERNEL_CPP/qiconset.cpp \
+		  $$KERNEL_CPP/tqiconset.cpp \
 		  $$KERNEL_CPP/tqimage.cpp \
 		  $$KERNEL_CPP/tqimageformatplugin.cpp \
 		  $$KERNEL_CPP/qkeysequence.cpp \

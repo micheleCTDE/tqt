@@ -1,7 +1,7 @@
 #include <tqstring.h>
 #include <tqstringlist.h>
 #include <tqptrlist.h>
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #include <ntqcombobox.h>
 #include <ntqlabel.h>
 #include <ntqfiledialog.h>

@@ -44,7 +44,7 @@
 #include "projectsettingsimpl.h"
 #include "sourcefile.h"
 
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #include <ntqlabel.h>
 #include <ntqfileinfo.h>
 #include <ntqdir.h>

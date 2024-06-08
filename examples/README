@@ -113,7 +113,7 @@ extension
 
 fileiconview
     This example partially implements a very basic file manager using
-    a widget derived from QIconView to display the current directory.
+    a widget derived from TQIconView to display the current directory.
     It uses the DirectoryView widget from the dirview example to
     display the directory tree.
     It also shows how to add a QComboBox to a QToolBar and how to
@@ -159,7 +159,7 @@ i18n
 iconview
     This example implements a flexible icon view which can store lots
     of icon items. It supports Drag'n'Drop and different selection
-    modes using QIconView.
+    modes using TQIconView.
 
 kiosk [Qt/Embedded-specific]
     An MPEG player.

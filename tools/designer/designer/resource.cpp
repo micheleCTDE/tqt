@@ -59,7 +59,7 @@
 #include <ntqfeatures.h>
 #include <ntqfile.h>
 #include <ntqheader.h>
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
 #include <ntqlistbox.h>

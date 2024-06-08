@@ -68,7 +68,7 @@
 #include "tqtextcodec.h"
 #include "ntqpixmap.h"
 #include <ntqtabbar.h>
-#include "ntqiconset.h"
+#include "tqiconset.h"
 #include "ntqbutton.h"
 #include <ntqtoolbutton.h>
 #include "ntqstyle.h"
@@ -151,7 +151,7 @@
 #include <ntqlistview.h>
 #include "ntqpen.h"
 #include "ntqdragobject.h"
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #include <ntqpixmapcache.h>
 #include <ntqplatinumstyle.h>
 #include <ntqpngio.h>

@@ -157,7 +157,7 @@
 	    styleAccel = "&" + styleAccel;
 	    letterDict.insert(styleAccel.left(1), (const int *)1);
 	}
-	(void) new QAction( styleName, QIconSet(), styleAccel, parent );
+	(void) new QAction( styleName, TQIconSet(), styleAccel, parent );
     }
     \endcode
     In the example we are using the dictionary to provide fast random

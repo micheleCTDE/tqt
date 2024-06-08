@@ -38,7 +38,7 @@
 
 #include <ntqlineedit.h>
 #include <ntqlabel.h>
-#include <ntqiconview.h>
+#include <tqiconview.h>
 #include <ntqpushbutton.h>
 #include <ntqcheckbox.h>
 
