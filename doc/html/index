@@ -4,30 +4,24 @@
 "A Complete Canvas Application" canvas-chart-example.html
 "A Directory Browser" dirview-example.html
 "A Motif Dialog" motif-dialog-example.html
-"A TQt example as a scriptable ActiveX control (executable)" qaxserver-example-tetrax.html
 "A Rectangle Draw \"Benchmark\"" forever-example.html
 "A Small Application for Testing Regular Expressions" regexptester-example.html
 "A Tiny Example Featuring a Toggle Action" toggleaction-example.html
 "A Tiny QTL Example" qtl-tqvaluelist-example.html
-"A Web Browser" qaxcontainer-example-webbrowser.html
 "A qt-interest mail archive search" archivesearch-example.html
-"A simple ActiveQt control (executable)" qaxserver-example-simple.html
 "A simple HTTP daemon" httpd-example.html
 "A simple NNTP implementation" networkprotocol-example.html
 "A simple demonstration of QFont member functions" simple-font-demo-example.html
 "A simple mail client" mail-example.html
 "A small client-server example" clientserver-example.html
-"A standard ActiveX and the \"simple\" ActiveQt widget." qaxserver-demo-simple.html
 "A tiny SAX2 parser" tagreader-example.html
 "About Modules" modules.html
 "About Qt" aboutntqt.html
 "About Unicode" unicode.html
 "About the Visual Studio Integration Plugin" integration.html
-"ActiveQt Examples" activeqt-examples.html
 "Adding an accelerated graphics driver to Qt/Embedded" emb-accel.html
 "Advanced use of tool tips" tooltip-example.html
 "All Overviews and HOWTOs" overviews-list.html
-"An ActiveX Test Container" activeqt-tools-testcon.html
 "An Extension Dialog Example" extension-dialog-example.html
 "An FTP client" ftpclient-example.html
 "An MDI Application" mdi-example.html
@@ -76,7 +70,6 @@
 "How to use X11 overlays with the TQt OpenGL extension" opengl-x11-overlays.html
 "IconView Widget" iconview.html
 "Iconview" iconview-example.html
-"In Sync with Outlook" qaxcontainer-example-qutlook.html
 "Installation" installation.html
 "Installing Qt/Embedded" emb-install.html
 "Installing Qt/Mac" install-mac.html
@@ -98,8 +91,6 @@
 "Listviews with Checkable Items" checklists-example.html
 "Mainly Easy" tutorial2-04.html
 "Member Function Index" functions.html
-"Menubar merging" qaxserver-demo-menus.html
-"Menubar merging" qaxserver-example-menus.html
 "Meta Object System" metaobjects.html
 "Movies or the Story of the Animated GIF file" movies-example.html
 "Network Module" network.html
@@ -111,12 +102,10 @@
 "OpenGL Pixmap Example" opengl-pixmap-example.html
 "OpenGL Shared Box Example" opengl-sharedbox-example.html
 "OpenGL Texture Example" opengl-texture-example.html
-"OpenGL in an HTML page" qaxserver-demo-opengl.html
 "Outliner to show use of DOM" outliner-example.html
 "Painting on the Desktop" desktop-example.html
 "Picture" picture-example.html
 "Pictures of Most TQt Widgets" pictures.html
-"Play Tetrix!" qaxserver-demo-tetrax.html
 "Popup Widgets" popup-example.html
 "Porting to TQt 3.x" porting.html
 "Porting your applications to Qt/Embedded" emb-porting.html
@@ -413,110 +402,6 @@
 "QAuServer::decLoop" qauserver.html#decLoop
 "QAuServer::init" qauserver.html#init
 "QAuServer::setBucket" qauserver.html#setBucket
-"QAxAggregated" qaxaggregated.html
-"QAxAggregated::controllingUnknown" qaxaggregated.html#controllingUnknown
-"QAxAggregated::object" qaxaggregated.html#object
-"QAxAggregated::queryInterface" qaxaggregated.html#queryInterface
-"QAxAggregated::widget" qaxaggregated.html#widget
-"QAxBase" qaxbase.html
-"QAxBase::PropertyBag" qaxbase.html#PropertyBag
-"QAxBase::asVariant" qaxbase.html#asVariant
-"QAxBase::clear" qaxbase.html#clear
-"QAxBase::control" qaxbase.html#control
-"QAxBase::control" qaxbase.html#control-prop
-"QAxBase::disableClassInfo" qaxbase.html#disableClassInfo
-"QAxBase::disableEventSink" qaxbase.html#disableEventSink
-"QAxBase::disableMetaObject" qaxbase.html#disableMetaObject
-"QAxBase::dynamicCall" qaxbase.html#dynamicCall
-"QAxBase::exception" qaxbase.html#exception
-"QAxBase::generateDocumentation" qaxbase.html#generateDocumentation
-"QAxBase::initialize" qaxbase.html#initialize
-"QAxBase::initializeActive" qaxbase.html#initializeActive
-"QAxBase::initializeLicensed" qaxbase.html#initializeLicensed
-"QAxBase::initializeRemote" qaxbase.html#initializeRemote
-"QAxBase::isNull" qaxbase.html#isNull
-"QAxBase::propertyBag" qaxbase.html#propertyBag
-"QAxBase::propertyChanged" qaxbase.html#propertyChanged
-"QAxBase::propertyWritable" qaxbase.html#propertyWritable
-"QAxBase::queryInterface" qaxbase.html#queryInterface
-"QAxBase::querySubObject" qaxbase.html#querySubObject
-"QAxBase::setControl" qaxbase.html#setControl
-"QAxBase::setPropertyBag" qaxbase.html#setPropertyBag
-"QAxBase::setPropertyWritable" qaxbase.html#setPropertyWritable
-"QAxBase::signal" qaxbase.html#signal
-"QAxBase::~QAxBase" qaxbase.html#~QAxBase
-"QAxBindable" qaxbindable.html
-"QAxBindable::clientSite" qaxbindable.html#clientSite
-"QAxBindable::createAggregate" qaxbindable.html#createAggregate
-"QAxBindable::propertyChanged" qaxbindable.html#propertyChanged
-"QAxBindable::reportError" qaxbindable.html#reportError
-"QAxBindable::requestPropertyChange" qaxbindable.html#requestPropertyChange
-"QAxBindable::~QAxBindable" qaxbindable.html#~QAxBindable
-"QAxFactory" qaxfactory.html
-"QAxFactory::ServerType" qaxfactory.html#ServerType
-"QAxFactory::appID" qaxfactory.html#appID
-"QAxFactory::classID" qaxfactory.html#classID
-"QAxFactory::create" qaxfactory.html#create
-"QAxFactory::createObject" qaxfactory.html#createObject
-"QAxFactory::createObjectWrapper" qaxfactory.html#createObjectWrapper
-"QAxFactory::eventsID" qaxfactory.html#eventsID
-"QAxFactory::exposeToSuperClass" qaxfactory.html#exposeToSuperClass
-"QAxFactory::featureList" qaxfactory.html#featureList
-"QAxFactory::hasStockEvents" qaxfactory.html#hasStockEvents
-"QAxFactory::interfaceID" qaxfactory.html#interfaceID
-"QAxFactory::isServer" qaxfactory.html#isServer
-"QAxFactory::isService" qaxfactory.html#isService
-"QAxFactory::metaObject" qaxfactory.html#metaObject
-"QAxFactory::registerClass" qaxfactory.html#registerClass
-"QAxFactory::serverDirPath" qaxfactory.html#serverDirPath
-"QAxFactory::serverFilePath" qaxfactory.html#serverFilePath
-"QAxFactory::startServer" qaxfactory.html#startServer
-"QAxFactory::stayTopLevel" qaxfactory.html#stayTopLevel
-"QAxFactory::stopServer" qaxfactory.html#stopServer
-"QAxFactory::typeLibID" qaxfactory.html#typeLibID
-"QAxFactory::unregisterClass" qaxfactory.html#unregisterClass
-"QAxFactory::validateLicenseKey" qaxfactory.html#validateLicenseKey
-"QAxFactory::~QAxFactory" qaxfactory.html#~QAxFactory
-"QAxObject" qaxobject.html
-"QAxObject::~QAxObject" qaxobject.html#~QAxObject
-"QAxScript" qaxscript.html
-"QAxScript::FunctionFlags" qaxscript.html#FunctionFlags
-"QAxScript::call" qaxscript.html#call
-"QAxScript::entered" qaxscript.html#entered
-"QAxScript::error" qaxscript.html#error
-"QAxScript::finished" qaxscript.html#finished
-"QAxScript::functions" qaxscript.html#functions
-"QAxScript::load" qaxscript.html#load
-"QAxScript::scriptCode" qaxscript.html#scriptCode
-"QAxScript::scriptEngine" qaxscript.html#scriptEngine
-"QAxScript::scriptName" qaxscript.html#scriptName
-"QAxScript::stateChanged" qaxscript.html#stateChanged
-"QAxScript::~QAxScript" qaxscript.html#~QAxScript
-"QAxScriptEngine" qaxscriptengine.html
-"QAxScriptEngine::State" qaxscriptengine.html#State
-"QAxScriptEngine::addItem" qaxscriptengine.html#addItem
-"QAxScriptEngine::hasIntrospection" qaxscriptengine.html#hasIntrospection
-"QAxScriptEngine::isValid" qaxscriptengine.html#isValid
-"QAxScriptEngine::queryInterface" qaxscriptengine.html#queryInterface
-"QAxScriptEngine::scriptLanguage" qaxscriptengine.html#scriptLanguage
-"QAxScriptEngine::setState" qaxscriptengine.html#setState
-"QAxScriptEngine::state" qaxscriptengine.html#state
-"QAxScriptEngine::~QAxScriptEngine" qaxscriptengine.html#~QAxScriptEngine
-"QAxScriptManager" qaxscriptmanager.html
-"QAxScriptManager::addObject" qaxscriptmanager.html#addObject
-"QAxScriptManager::call" qaxscriptmanager.html#call
-"QAxScriptManager::error" qaxscriptmanager.html#error
-"QAxScriptManager::functions" qaxscriptmanager.html#functions
-"QAxScriptManager::load" qaxscriptmanager.html#load
-"QAxScriptManager::registerEngine" qaxscriptmanager.html#registerEngine
-"QAxScriptManager::script" qaxscriptmanager.html#script
-"QAxScriptManager::scriptFileFilter" qaxscriptmanager.html#scriptFileFilter
-"QAxScriptManager::scriptNames" qaxscriptmanager.html#scriptNames
-"QAxScriptManager::~QAxScriptManager" qaxscriptmanager.html#~QAxScriptManager
-"QAxWidget" qaxwidget.html
-"QAxWidget::createHostWindow" qaxwidget.html#createHostWindow
-"QAxWidget::translateKeyEvent" qaxwidget.html#translateKeyEvent
-"QAxWidget::~QAxWidget" qaxwidget.html#~QAxWidget
 "QBig5Codec" ntqbig5codec.html
 "QBig5hkscsCodec" qbig5hkscscodec.html
 "QBitArray" ntqbitarray.html
@@ -8121,9 +8006,6 @@
 "TQt Tutorial - Chapter 7: One Thing Leads to Another" tutorial1-07.html
 "TQt Tutorial - Chapter 8: Preparing for Battle" tutorial1-08.html
 "TQt Tutorial - Chapter 9: With Cannon You Can" tutorial1-09.html
-"TQt Widget Hierarchy" qaxserver-demo-hierarchy.html
-"TQt Widget Hierarchy (in-process)" qaxserver-example-hierarchy.html
-"Qt' OpenGL widgets as an ActiveX (executable)" qaxserver-example-opengl.html
 "Qt's Classes" classes.html
 "Qt's Main Classes" mainclasses.html
 "Qt's Tools" tools-list.html
@@ -8192,8 +8074,6 @@
 "Sound Example" sound-example.html
 "Splitter" splitter-example.html
 "Standard Accelerator Keys" accelerators.html
-"Standard TQt widgets as ActiveX controls (in-process)" qaxserver-example-wrapper.html
-"Standard TQt widgets in an HTML page" qaxserver-demo-wrapper.html
 "Starting processes with IO redirection" process-example.html
 "Style overview" customstyles.html
 "Tabdialog" tabdialog-example.html
@@ -8206,14 +8086,9 @@
 "Text Edit Example" textedit-example.html
 "Thanks!" credits.html
 "The 'Big Picture'" tutorial2-02.html
-"The ActiveQt framework" activentqt.html
 "The Coordinate System" coordsys.html
-"The DumpDoc Tool" activeqt-tools-dumpdoc.html
 "The Feature Definition File" emb-features.html
-"The IDC Tool" activeqt-tools-idc.html
 "The Project File" tutorial2-10.html
-"The QAxContainer Module" qaxcontainer.html
-"The QAxServer Module" qaxserver.html
 "The TQt FAQ" faq.html
 "The Qt/Embedded-specific classes" emb-classes.html
 "Themes (Styles)" themes-example.html
@@ -8225,8 +8100,6 @@
 "Transformed Graphics Demo" xform-example.html
 "Trivial Example" trivial-nsplugin-example.html
 "Tutorial #2" tutorial2.html
-"Two simple TQt widgets" qaxserver-demo-multiple.html
-"Two simple TQt widgets (in-process)" qaxserver-example-multiple.html
 "User Interface Compiler (uic)" uic.html
 "Using Custom QDialogs" motif-walkthrough-4.html
 "Using Existing Dialogs with QMotifDialog" motif-walkthrough-5.html
@@ -8237,7 +8110,6 @@
 "Using the Motif Event Loop" motif-customwidget-example.html
 "Walkthrough: A Simple Application" simple-application.html
 "Walkthrough: How to use the TQt SAX2 classes" xml-sax-walkthrough.html
-"Walkthrough: Using TQt objects in Microsoft .NET" activeqt-dotnet.html
 "Walkthrough: Using SAX2 features with the TQt XML classes" xml-sax-features-walkthrough.html
 "Why doesn't TQt use templates for signals and slots?" templates.html
 "Widgets Example" widgets-example.html
@@ -8250,7 +8122,6 @@
 "XML Module" xml.html
 "Year 2000 Compliance Statement" y2k.html
 "abstractwidgets" abstractwidgets.html
-"activeqt-tools" activeqt-tools.html
 "advanced" advanced.html
 "appearance" appearance.html
 "application" application.html
@@ -8406,8 +8277,6 @@
 "qVersion" ntqapplication.html#qVersion
 "qWarning" ntqapplication.html#qWarning
 "qaction-examples" qaction-examples.html
-"qaxcontainer-examples" qaxcontainer-examples.html
-"qaxserver-examples" qaxserver-examples.html
 "qfont-examples" qfont-examples.html
 "qmemmove" ntqcstring.html#qmemmove
 "qprocess-examples" qprocess-examples.html

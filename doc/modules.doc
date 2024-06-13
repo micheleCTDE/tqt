@@ -60,11 +60,6 @@ with each Edition.
 \i \link table.html Table Module\endlink
 \i \link workspace.html Workspace (MDI) Module\endlink
 \i \link xml.html XML Module\endlink
-\i \link activentqt.html ActiveQt Framework\endlink:
-    \list
-    \i \link qaxserver.html QAxServer Module\endlink
-    \i \link qaxcontainer.html QAxContainer Module\endlink
-    \endlist
 \i \link motif-extension.html QMotif Extension\endlink
 \i \link netscape-plugin.html Netscape Plugin Extension\endlink
 \endlist

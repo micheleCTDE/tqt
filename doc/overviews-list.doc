@@ -96,7 +96,6 @@
     \i \link focus.html Keyboard Focus Overview \endlink
     \i \link accelerators.html   Standard Accelerators \endlink
     \i \link netscape-plugin.html Qt-based LiveConnect Plugins \endlink
-    \i \link activentqt.html ActiveX support \endlink
     \i \link motif-extension.html Motif Support Extension \endlink
     \i \link opengl-x11-overlays.html OpenGL Overlays (X11)\endlink
     \i \link appicon.html Setting the Application Icon \endlink

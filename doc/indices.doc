@@ -150,7 +150,6 @@ Licenses &amp; Credits
 <td valign="top">
 \list
 \i \link winsystem.html Window system specific notes\endlink
-\i \link activentqt.html ActiveQt Framework\endlink
 \i \link motif-extension.html Motif Extension\endlink
 \i \link mac-differences.html Mac OS X development\endlink
 \i \link porting.html Porting from TQt 2.x to TQt 3.x\endlink
@@ -359,7 +358,6 @@ in a line-by-line coverage please refer to the tutorials
 \section1 TQt Extensions: Assorted Examples
 
 \list
-\i \link activeqt-examples.html ActiveX support extension \endlink
 \i \link motif-examples.html QMotif support extension \endlink
 \omit \i \link xt-motif-examples.html Xt/Motif support extension \endlink \endomit
 \i \link nsplugin-examples.html Qt-based plugins for web browsers \endlink
@@ -569,11 +567,6 @@ These classes deal with shared libraries, (e.g. .so and DLL files),
 and with TQt plugins. 
 
 See the \link plugins-howto.html plugins documentation\endlink.
-
-
-See also the \link activentqt.html ActiveQt framework\endlink for
-Windows.
-
 */
 
 /*! \defgroup organizers

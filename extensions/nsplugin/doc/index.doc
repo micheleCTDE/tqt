@@ -17,8 +17,7 @@
 The TQt Netscape Plugin software makes it easy to write browser plugins
 that can be used on both Unix/Linux and MS-Windows, in Netscape,
 Mozilla, and any other web browser supporting Netscape's LiveConnect
-protocol. Modern versions of MSIE do not support this protocol. Use
-the ActiveQt Framework to develop plugins for these browsers.
+protocol. Modern versions of MSIE do not support this protocol.
 
 \section1 Information
 

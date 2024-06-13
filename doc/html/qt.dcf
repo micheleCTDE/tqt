@@ -346,146 +346,6 @@
     <section ref="qasyncio-members.html" title="List of All Member Functions"/>
     <section ref="qasyncio-h.html" title="Header File"/>
 </section>
-<section ref="qaxaggregated.html" title="QAxAggregated Class Reference">
-    <keyword ref="qaxaggregated.html">QAxAggregated</keyword>
-    <keyword ref="qaxaggregated.html#controllingUnknown">controllingUnknown</keyword>
-    <keyword ref="qaxaggregated.html#object">object</keyword>
-    <keyword ref="qaxaggregated.html#queryInterface">queryInterface</keyword>
-    <keyword ref="qaxaggregated.html#widget">widget</keyword>
-    <section ref="qaxaggregated-members.html" title="List of All Member Functions"/>
-    <section ref="qaxbindable-h.html" title="Header File"/>
-</section>
-<section ref="qaxbase.html" title="QAxBase Class Reference">
-    <keyword ref="qaxbase.html">QAxBase</keyword>
-    <keyword ref="qaxbase.html#PropertyBag">PropertyBag</keyword>
-    <keyword ref="qaxbase.html#asVariant">asVariant</keyword>
-    <keyword ref="qaxbase.html#clear">clear</keyword>
-    <keyword ref="qaxbase.html#control">control</keyword>
-    <keyword ref="qaxbase.html#control-prop">control</keyword>
-    <keyword ref="qaxbase.html#disableClassInfo">disableClassInfo</keyword>
-    <keyword ref="qaxbase.html#disableEventSink">disableEventSink</keyword>
-    <keyword ref="qaxbase.html#disableMetaObject">disableMetaObject</keyword>
-    <keyword ref="qaxbase.html#dynamicCall">dynamicCall</keyword>
-    <keyword ref="qaxbase.html#exception">exception</keyword>
-    <keyword ref="qaxbase.html#generateDocumentation">generateDocumentation</keyword>
-    <keyword ref="qaxbase.html#initialize">initialize</keyword>
-    <keyword ref="qaxbase.html#initializeActive">initializeActive</keyword>
-    <keyword ref="qaxbase.html#initializeLicensed">initializeLicensed</keyword>
-    <keyword ref="qaxbase.html#initializeRemote">initializeRemote</keyword>
-    <keyword ref="qaxbase.html#isNull">isNull</keyword>
-    <keyword ref="qaxbase.html#propertyBag">propertyBag</keyword>
-    <keyword ref="qaxbase.html#propertyChanged">propertyChanged</keyword>
-    <keyword ref="qaxbase.html#propertyWritable">propertyWritable</keyword>
-    <keyword ref="qaxbase.html#queryInterface">queryInterface</keyword>
-    <keyword ref="qaxbase.html#querySubObject">querySubObject</keyword>
-    <keyword ref="qaxbase.html#setControl">setControl</keyword>
-    <keyword ref="qaxbase.html#setPropertyBag">setPropertyBag</keyword>
-    <keyword ref="qaxbase.html#setPropertyWritable">setPropertyWritable</keyword>
-    <keyword ref="qaxbase.html#signal">signal</keyword>
-    <keyword ref="qaxbase.html#~QAxBase">~QAxBase</keyword>
-    <section ref="qaxbase-members.html" title="List of All Member Functions"/>
-    <section ref="qaxbase-h.html" title="Header File"/>
-</section>
-<section ref="qaxbindable.html" title="QAxBindable Class Reference">
-    <keyword ref="qaxbindable.html">QAxBindable</keyword>
-    <keyword ref="qaxbindable.html#clientSite">clientSite</keyword>
-    <keyword ref="qaxbindable.html#createAggregate">createAggregate</keyword>
-    <keyword ref="qaxbindable.html#propertyChanged">propertyChanged</keyword>
-    <keyword ref="qaxbindable.html#reportError">reportError</keyword>
-    <keyword ref="qaxbindable.html#requestPropertyChange">requestPropertyChange</keyword>
-    <keyword ref="qaxbindable.html#~QAxBindable">~QAxBindable</keyword>
-    <section ref="qaxbindable-members.html" title="List of All Member Functions"/>
-    <section ref="qaxbindable-h.html" title="Header File"/>
-</section>
-<section ref="qaxfactory.html" title="QAxFactory Class Reference">
-    <keyword ref="qaxfactory.html">QAxFactory</keyword>
-    <keyword ref="qaxfactory.html#ServerType">ServerType</keyword>
-    <keyword ref="qaxfactory.html#appID">appID</keyword>
-    <keyword ref="qaxfactory.html#classID">classID</keyword>
-    <keyword ref="qaxfactory.html#create">create</keyword>
-    <keyword ref="qaxfactory.html#createObject">createObject</keyword>
-    <keyword ref="qaxfactory.html#createObjectWrapper">createObjectWrapper</keyword>
-    <keyword ref="qaxfactory.html#eventsID">eventsID</keyword>
-    <keyword ref="qaxfactory.html#exposeToSuperClass">exposeToSuperClass</keyword>
-    <keyword ref="qaxfactory.html#featureList">featureList</keyword>
-    <keyword ref="qaxfactory.html#hasStockEvents">hasStockEvents</keyword>
-    <keyword ref="qaxfactory.html#interfaceID">interfaceID</keyword>
-    <keyword ref="qaxfactory.html#isServer">isServer</keyword>
-    <keyword ref="qaxfactory.html#isService">isService</keyword>
-    <keyword ref="qaxfactory.html#metaObject">metaObject</keyword>
-    <keyword ref="qaxfactory.html#registerClass">registerClass</keyword>
-    <keyword ref="qaxfactory.html#serverDirPath">serverDirPath</keyword>
-    <keyword ref="qaxfactory.html#serverFilePath">serverFilePath</keyword>
-    <keyword ref="qaxfactory.html#startServer">startServer</keyword>
-    <keyword ref="qaxfactory.html#stayTopLevel">stayTopLevel</keyword>
-    <keyword ref="qaxfactory.html#stopServer">stopServer</keyword>
-    <keyword ref="qaxfactory.html#typeLibID">typeLibID</keyword>
-    <keyword ref="qaxfactory.html#unregisterClass">unregisterClass</keyword>
-    <keyword ref="qaxfactory.html#validateLicenseKey">validateLicenseKey</keyword>
-    <keyword ref="qaxfactory.html#~QAxFactory">~QAxFactory</keyword>
-    <section ref="qaxfactory-members.html" title="List of All Member Functions"/>
-    <section ref="qaxfactory-h.html" title="Header File"/>
-</section>
-<section ref="qaxobject.html" title="QAxObject Class Reference">
-    <keyword ref="qaxobject.html">QAxObject</keyword>
-    <keyword ref="qaxobject.html#~QAxObject">~QAxObject</keyword>
-    <section ref="qaxobject-members.html" title="List of All Member Functions"/>
-    <section ref="qaxobject-h.html" title="Header File"/>
-</section>
-<section ref="qaxscript.html" title="QAxScript Class Reference">
-    <keyword ref="qaxscript.html">QAxScript</keyword>
-    <keyword ref="qaxscript.html#FunctionFlags">FunctionFlags</keyword>
-    <keyword ref="qaxscript.html#call">call</keyword>
-    <keyword ref="qaxscript.html#entered">entered</keyword>
-    <keyword ref="qaxscript.html#error">error</keyword>
-    <keyword ref="qaxscript.html#finished">finished</keyword>
-    <keyword ref="qaxscript.html#functions">functions</keyword>
-    <keyword ref="qaxscript.html#load">load</keyword>
-    <keyword ref="qaxscript.html#scriptCode">scriptCode</keyword>
-    <keyword ref="qaxscript.html#scriptEngine">scriptEngine</keyword>
-    <keyword ref="qaxscript.html#scriptName">scriptName</keyword>
-    <keyword ref="qaxscript.html#stateChanged">stateChanged</keyword>
-    <keyword ref="qaxscript.html#~QAxScript">~QAxScript</keyword>
-    <section ref="qaxscript-members.html" title="List of All Member Functions"/>
-    <section ref="qaxscript-h.html" title="Header File"/>
-</section>
-<section ref="qaxscriptengine.html" title="QAxScriptEngine Class Reference">
-    <keyword ref="qaxscriptengine.html">QAxScriptEngine</keyword>
-    <keyword ref="qaxscriptengine.html#State">State</keyword>
-    <keyword ref="qaxscriptengine.html#addItem">addItem</keyword>
-    <keyword ref="qaxscriptengine.html#hasIntrospection">hasIntrospection</keyword>
-    <keyword ref="qaxscriptengine.html#isValid">isValid</keyword>
-    <keyword ref="qaxscriptengine.html#queryInterface">queryInterface</keyword>
-    <keyword ref="qaxscriptengine.html#scriptLanguage">scriptLanguage</keyword>
-    <keyword ref="qaxscriptengine.html#setState">setState</keyword>
-    <keyword ref="qaxscriptengine.html#state">state</keyword>
-    <keyword ref="qaxscriptengine.html#~QAxScriptEngine">~QAxScriptEngine</keyword>
-    <section ref="qaxscriptengine-members.html" title="List of All Member Functions"/>
-    <section ref="qaxscript-h.html" title="Header File"/>
-</section>
-<section ref="qaxscriptmanager.html" title="QAxScriptManager Class Reference">
-    <keyword ref="qaxscriptmanager.html">QAxScriptManager</keyword>
-    <keyword ref="qaxscriptmanager.html#addObject">addObject</keyword>
-    <keyword ref="qaxscriptmanager.html#call">call</keyword>
-    <keyword ref="qaxscriptmanager.html#error">error</keyword>
-    <keyword ref="qaxscriptmanager.html#functions">functions</keyword>
-    <keyword ref="qaxscriptmanager.html#load">load</keyword>
-    <keyword ref="qaxscriptmanager.html#registerEngine">registerEngine</keyword>
-    <keyword ref="qaxscriptmanager.html#script">script</keyword>
-    <keyword ref="qaxscriptmanager.html#scriptFileFilter">scriptFileFilter</keyword>
-    <keyword ref="qaxscriptmanager.html#scriptNames">scriptNames</keyword>
-    <keyword ref="qaxscriptmanager.html#~QAxScriptManager">~QAxScriptManager</keyword>
-    <section ref="qaxscriptmanager-members.html" title="List of All Member Functions"/>
-    <section ref="qaxscript-h.html" title="Header File"/>
-</section>
-<section ref="qaxwidget.html" title="QAxWidget Class Reference">
-    <keyword ref="qaxwidget.html">QAxWidget</keyword>
-    <keyword ref="qaxwidget.html#createHostWindow">createHostWindow</keyword>
-    <keyword ref="qaxwidget.html#translateKeyEvent">translateKeyEvent</keyword>
-    <keyword ref="qaxwidget.html#~QAxWidget">~QAxWidget</keyword>
-    <section ref="qaxwidget-members.html" title="List of All Member Functions"/>
-    <section ref="qaxwidget-h.html" title="Header File"/>
-</section>
 <section ref="ntqbig5codec.html" title="QBig5Codec Class Reference">
     <keyword ref="ntqbig5codec.html">QBig5Codec</keyword>
     <section ref="qbig5codec-members.html" title="List of All Member Functions"/>
@@ -9642,8 +9502,6 @@
 <section ref="motif-dialog-example.html" title="A Motif Dialog">
     <keyword ref="motif-dialog-example.html">A Motif Dialog</keyword>
 </section>
-<section ref="qaxserver-example-tetrax.html" title="A TQt example as a scriptable ActiveX control (executable)">
-    <keyword ref="qaxserver-example-tetrax.html">A TQt example as a scriptable ActiveX control (executable)</keyword>
 </section>
 <section ref="archivesearch-example.html" title="A qt-interest mail archive search">
     <keyword ref="archivesearch-example.html">A qt-interest mail archive search</keyword>
@@ -9651,8 +9509,6 @@
 <section ref="forever-example.html" title="A Rectangle Draw &quot;Benchmark&quot;">
     <keyword ref="forever-example.html">A Rectangle Draw &quot;Benchmark&quot;</keyword>
 </section>
-<section ref="qaxserver-example-simple.html" title="A simple ActiveQt control (executable)">
-    <keyword ref="qaxserver-example-simple.html">A simple ActiveQt control (executable)</keyword>
 </section>
 <section ref="simple-font-demo-example.html" title="A simple demonstration of QFont member functions">
     <keyword ref="simple-font-demo-example.html">A simple demonstration of QFont member functions</keyword>
@@ -9672,8 +9528,6 @@
 <section ref="clientserver-example.html" title="A small client-server example">
     <keyword ref="clientserver-example.html">A small client-server example</keyword>
 </section>
-<section ref="qaxserver-demo-simple.html" title="A standard ActiveX and the &quot;simple&quot; ActiveQt widget.">
-    <keyword ref="qaxserver-demo-simple.html">A standard ActiveX and the &quot;simple&quot; ActiveQt widget.</keyword>
 </section>
 <section ref="toggleaction-example.html" title="A Tiny Example Featuring a Toggle Action">
     <keyword ref="toggleaction-example.html">A Tiny Example Featuring a Toggle Action</keyword>
@@ -9684,8 +9538,6 @@
 <section ref="tagreader-example.html" title="A tiny SAX2 parser">
     <keyword ref="tagreader-example.html">A tiny SAX2 parser</keyword>
 </section>
-<section ref="qaxcontainer-example-webbrowser.html" title="A Web Browser">
-    <keyword ref="qaxcontainer-example-webbrowser.html">A Web Browser</keyword>
 </section>
 <section ref="modules.html" title="About Modules">
     <keyword ref="modules.html">About Modules</keyword>
@@ -9702,12 +9554,6 @@
 <section ref="abstractwidgets.html" title="Abstract Widget Classes">
     <keyword ref="abstractwidgets.html">abstractwidgets</keyword>
 </section>
-<section ref="activeqt-examples.html" title="ActiveQt Examples">
-    <keyword ref="activeqt-examples.html">ActiveQt Examples</keyword>
-</section>
-<section ref="activeqt-tools.html" title="ActiveQt Tools">
-    <keyword ref="activeqt-tools.html">activeqt-tools</keyword>
-</section>
 <section ref="emb-accel.html" title="Adding an accelerated graphics driver to Qt/Embedded">
     <keyword ref="emb-accel.html">Adding an accelerated graphics driver to Qt/Embedded</keyword>
 </section>
@@ -9719,9 +9565,6 @@
 </section>
 <section ref="overviews-list.html" title="All Overviews and HOWTOs">
     <keyword ref="overviews-list.html">All Overviews and HOWTOs</keyword>
-</section>
-<section ref="activeqt-tools-testcon.html" title="An ActiveX Test Container">
-    <keyword ref="activeqt-tools-testcon.html">An ActiveX Test Container</keyword>
 </section>
 <section ref="extension-dialog-example.html" title="An Extension Dialog Example">
     <keyword ref="extension-dialog-example.html">An Extension Dialog Example</keyword>
@@ -9903,8 +9746,6 @@
 <section ref="shared.html" title="Implicitly and Explicitly Shared Classes">
     <keyword ref="shared.html">shared</keyword>
 </section>
-<section ref="qaxcontainer-example-qutlook.html" title="In Sync with Outlook">
-    <keyword ref="qaxcontainer-example-qutlook.html">In Sync with Outlook</keyword>
 </section>
 <section ref="io.html" title="Input/Output and Networking">
     <keyword ref="io.html">io</keyword>
@@ -9981,11 +9822,7 @@
 <section ref="functions.html" title="Member Function Index">
     <keyword ref="functions.html">Member Function Index</keyword>
 </section>
-<section ref="qaxserver-demo-menus.html" title="Menubar merging">
-    <keyword ref="qaxserver-demo-menus.html">Menubar merging</keyword>
 </section>
-<section ref="qaxserver-example-menus.html" title="Menubar merging">
-    <keyword ref="qaxserver-example-menus.html">Menubar merging</keyword>
 </section>
 <section ref="metaobjects.html" title="Meta Object System">
     <keyword ref="metaobjects.html">Meta Object System</keyword>
@@ -10026,8 +9863,6 @@
 <section ref="opengl-gear-example.html" title="OpenGL Gear Example">
     <keyword ref="opengl-gear-example.html">OpenGL Gear Example</keyword>
 </section>
-<section ref="qaxserver-demo-opengl.html" title="OpenGL in an HTML page">
-    <keyword ref="qaxserver-demo-opengl.html">OpenGL in an HTML page</keyword>
 </section>
 <section ref="opengl-overlay-example.html" title="OpenGL Overlay Example">
     <keyword ref="opengl-overlay-example.html">OpenGL Overlay Example</keyword>
@@ -10059,8 +9894,6 @@
 <section ref="pictures.html" title="Pictures of Most TQt Widgets">
     <keyword ref="pictures.html">Pictures of Most TQt Widgets</keyword>
 </section>
-<section ref="qaxserver-demo-tetrax.html" title="Play Tetrix!">
-    <keyword ref="qaxserver-demo-tetrax.html">Play Tetrix!</keyword>
 </section>
 <section ref="plugins.html" title="Plugins">
     <keyword ref="plugins.html">plugins</keyword>
@@ -10203,17 +10036,11 @@
 <section ref="tutorial1-09.html" title="TQt Tutorial - Chapter 9: With Cannon You Can">
     <keyword ref="tutorial1-09.html">TQt Tutorial - Chapter 9: With Cannon You Can</keyword>
 </section>
-<section ref="qaxserver-demo-hierarchy.html" title="TQt Widget Hierarchy">
-    <keyword ref="qaxserver-demo-hierarchy.html">TQt Widget Hierarchy</keyword>
 </section>
-<section ref="qaxserver-example-hierarchy.html" title="TQt Widget Hierarchy (in-process)">
-    <keyword ref="qaxserver-example-hierarchy.html">TQt Widget Hierarchy (in-process)</keyword>
 </section>
 <section ref="xml-examples.html" title="TQt XML Examples">
     <keyword ref="xml-examples.html">xml-examples</keyword>
 </section>
-<section ref="qaxserver-example-opengl.html" title="Qt' OpenGL widgets as an ActiveX (executable)">
-    <keyword ref="qaxserver-example-opengl.html">Qt' OpenGL widgets as an ActiveX (executable)</keyword>
 </section>
 <section ref="classes.html" title="Qt's Classes">
     <keyword ref="classes.html">Qt's Classes</keyword>
@@ -10326,11 +10153,7 @@
 <section ref="accelerators.html" title="Standard Accelerator Keys">
     <keyword ref="accelerators.html">Standard Accelerator Keys</keyword>
 </section>
-<section ref="qaxserver-example-wrapper.html" title="Standard TQt widgets as ActiveX controls (in-process)">
-    <keyword ref="qaxserver-example-wrapper.html">Standard TQt widgets as ActiveX controls (in-process)</keyword>
 </section>
-<section ref="qaxserver-demo-wrapper.html" title="Standard TQt widgets in an HTML page">
-    <keyword ref="qaxserver-demo-wrapper.html">Standard TQt widgets in an HTML page</keyword>
 </section>
 <section ref="process-example.html" title="Starting processes with IO redirection">
     <keyword ref="process-example.html">Starting processes with IO redirection</keyword>
@@ -10377,35 +10200,18 @@
 <section ref="tutorial2-02.html" title="The 'Big Picture'">
     <keyword ref="tutorial2-02.html">The 'Big Picture'</keyword>
 </section>
-<section ref="activentqt.html" title="The ActiveQt framework">
-    <keyword ref="activentqt.html">The ActiveQt framework</keyword>
-</section>
 <section ref="coordsys.html" title="The Coordinate System">
     <keyword ref="coordsys.html">The Coordinate System</keyword>
-</section>
-<section ref="activeqt-tools-dumpdoc.html" title="The DumpDoc Tool">
-    <keyword ref="activeqt-tools-dumpdoc.html">The DumpDoc Tool</keyword>
 </section>
 <section ref="emb-features.html" title="The Feature Definition File">
     <keyword ref="emb-features.html">The Feature Definition File</keyword>
 </section>
-<section ref="activeqt-tools-idc.html" title="The IDC Tool">
-    <keyword ref="activeqt-tools-idc.html">The IDC Tool</keyword>
-</section>
 <section ref="tutorial2-10.html" title="The Project File">
     <keyword ref="tutorial2-10.html">The Project File</keyword>
 </section>
-<section ref="qaxcontainer-examples.html" title="The QAxContainer Examples">
-    <keyword ref="qaxcontainer-examples.html">qaxcontainer-examples</keyword>
 </section>
-<section ref="qaxcontainer.html" title="The QAxContainer Module">
-    <keyword ref="qaxcontainer.html">The QAxContainer Module</keyword>
 </section>
-<section ref="qaxserver-examples.html" title="The QAxServer Examples">
-    <keyword ref="qaxserver-examples.html">qaxserver-examples</keyword>
 </section>
-<section ref="qaxserver.html" title="The QAxServer Module">
-    <keyword ref="qaxserver.html">The QAxServer Module</keyword>
 </section>
 <section ref="faq.html" title="The TQt FAQ">
     <keyword ref="faq.html">The TQt FAQ</keyword>
@@ -10446,11 +10252,7 @@
 <section ref="tutorial2.html" title="Tutorial #2">
     <keyword ref="tutorial2.html">Tutorial #2</keyword>
 </section>
-<section ref="qaxserver-demo-multiple.html" title="Two simple TQt widgets">
-    <keyword ref="qaxserver-demo-multiple.html">Two simple TQt widgets</keyword>
 </section>
-<section ref="qaxserver-example-multiple.html" title="Two simple TQt widgets (in-process)">
-    <keyword ref="qaxserver-example-multiple.html">Two simple TQt widgets (in-process)</keyword>
 </section>
 <section ref="uic.html" title="User Interface Compiler (uic)">
     <keyword ref="uic.html">User Interface Compiler (uic)</keyword>
@@ -10481,9 +10283,6 @@
 </section>
 <section ref="xml-sax-walkthrough.html" title="Walkthrough: How to use the TQt SAX2 classes">
     <keyword ref="xml-sax-walkthrough.html">Walkthrough: How to use the TQt SAX2 classes</keyword>
-</section>
-<section ref="activeqt-dotnet.html" title="Walkthrough: Using TQt objects in Microsoft .NET">
-    <keyword ref="activeqt-dotnet.html">Walkthrough: Using TQt objects in Microsoft .NET</keyword>
 </section>
 <section ref="xml-sax-features-walkthrough.html" title="Walkthrough: Using SAX2 features with the TQt XML classes">
     <keyword ref="xml-sax-features-walkthrough.html">Walkthrough: Using SAX2 features with the TQt XML classes</keyword>

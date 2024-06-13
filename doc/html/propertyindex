@@ -12,7 +12,6 @@
 "QActionGroup/exclusive" qactiongroup.html#exclusive-prop
 "QActionGroup/usesDropDown" qactiongroup.html#usesDropDown-prop
 "QAssistantClient/open" ntqassistantclient.html#open-prop
-"QAxBase/control" qaxbase.html#control-prop
 "QButton/accel" ntqbutton.html#accel-prop
 "QButton/autoRepeat" ntqbutton.html#autoRepeat-prop
 "QButton/down" ntqbutton.html#down-prop

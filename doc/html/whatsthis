@@ -2,7 +2,6 @@
 2D transformations of a coordinate system. | QWMatrix
 Abstract base class for accessing SQL databases. | TQSqlDriver
 Abstract base class for custom menu items in popup menus. | QCustomMenuItem
-Abstract base class for implementations of additional COM interfaces. | QAxAggregated
 Abstract base class of internal layout iterators. | QGLayoutIterator
 Abstract base for Qt/Embedded graphics driver plugins. | QGfxDriverPlugin
 Abstract base for Qt/Embedded keyboard driver plugins. | QKbdDriverPlugin
@@ -13,7 +12,6 @@ Abstract base for custom TQTextCodec plugins. | TQTextCodecPlugin
 Abstract base for custom TQWidget plugins. | TQWidgetPlugin
 Abstract base for custom image format plugins. | TQImageFormatPlugin
 Abstract base for fixed-size grids. | QGridView
-Abstract class that provides an API to initalize and access a COM object. | QAxBase
 Abstract graphic object on a TQCanvas. | TQCanvasItem
 Abstract interface for accessing data from SQL databases. | TQSqlResult
 Abstract item that a QLayout manipulates. | QLayoutItem
@@ -46,7 +44,6 @@ Base class for QMenuBar and QPopupMenu. | QMenuData
 Base class for implementing TQTextEdit syntax highlighters. | QSyntaxHighlighter
 Basic functions for reading and writing text using a TQIODevice. | TQTextStream
 Blank space in a layout. | QSpacerItem
-Bridge between application objects and script code. | QAxScriptManager
 Browsing and editing of SQL tables and views. | TQSqlCursor
 Browsing of general SQL SELECT statements. | TQSqlSelectCursor
 Buffered TCP connection. | QSocket
@@ -100,7 +97,6 @@ Date editor. | QDateEdit
 Date functions. | QDate
 Default implementation of all the XML handler classes. | TQXmlDefaultHandler
 Defines a Universally Unique Identifier (UUID). | QUuid
-Defines a factory for the creation of COM components. | QAxFactory
 Defines a point in the plane. | QPoint
 Defines a rectangle in the plane. | QRect
 Defines an interface that exposes information about accessible objects. | QAccessibleInterface
@@ -189,7 +185,6 @@ Information about a paint device. | QPaintDeviceMetrics
 Information about the features of the DOM implementation. | TQDomImplementation
 Information about the fonts available in the underlying window system. | QFontDatabase
 Integer value within a range. | QRangeControl
-Interface between a TQWidget and an ActiveX client. | QAxBindable
 Interface for XML readers (i.e. parsers). | TQXmlReader
 Interface to report DTD content of XML data. | TQXmlDTDHandler
 Interface to report declaration content of XML data. | TQXmlDeclHandler
@@ -284,10 +279,8 @@ Polygonal canvas item on a TQCanvas. | TQCanvasPolygonalItem
 Popup menu widget. | QPopupMenu
 Powerful single-page rich text editor. | TQTextEdit
 TQObject that is a web browser plugin. | QNPInstance
-TQObject that wraps a COM object. | QAxObject
 TQPtrList of TQObjects. | TQObjectList
 TQWidget that is a web browser plugin window. | QNPWidget
-TQWidget that wraps an ActiveX control. | QAxWidget
 Quick-access button to commands or options, usually used inside a QToolBar. | QToolButton
 Radio button with a text or pixmap label. | QRadioButton
 Range checking of floating-point numbers. | QDoubleValidator
@@ -410,7 +403,5 @@ Watches the lifetime of multiple TQObjects. | TQObjectCleanupHandler
 Widget for rendering OpenGL graphics. | QGLWidget
 Widget which can be docked inside a QDockArea or floated as a top level window on the desktop. | QDockWindow
 Workspace window that can contain decorated windows, e.g. for MDI. | QWorkspace
-Wrapper around a script engine. | QAxScriptEngine
-Wrapper around script code. | QAxScript
 Wrapper for handling shared libraries. | QLibrary
 XML attributes. | TQXmlAttributes

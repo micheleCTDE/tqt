@@ -151,17 +151,6 @@ TQString Uic::createObjectImpl( const TQDomElement &e, const TQString& parentCla
 	out << objName << " = new " << createObjectInstance( objClass, parent, objName ) << ";" << endl;
     }
 
-    if ( objClass == "TQAxWidget" ) {
-	TQString controlId;
-	for ( n = e.firstChild().toElement(); !n.isNull(); n = n.nextSibling().toElement() ) {
-	    if ( n.tagName() == "property" && n.attribute( "name" ) == "control" ) {
-		controlId = n.firstChild().toElement().text();
-	    }
-	}
-	out << "    ";
-	out << objName << "->setControl(\"" << controlId << "\");" << endl;
-    }
-
     lastItem = "0";
     // set the properties and insert items
     bool hadFrameShadow = FALSE;

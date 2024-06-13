@@ -7,9 +7,6 @@ tqimageconsumer.h ntqasyncimageio.h
 tqimageformat.h ntqasyncimageio.h
 tqimageformattype.h ntqasyncimageio.h
 tqimagedecoder.h ntqasyncimageio.h
-qaxaggregated.h qaxbindable.h
-qaxscriptengine.h qaxscript.h
-qaxscriptmanager.h qaxscript.h
 qbig5hkscscodec.h ntqbig5codec.h
 qbitval.h ntqbitarray.h
 qcacheiterator.h ntqcache.h

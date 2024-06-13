@@ -4,33 +4,26 @@ A Complete Application Window with Actions | qaction-application-example.html
 A Complete Canvas Application | canvas-chart-example.html
 A Directory Browser | dirview-example.html
 A Motif Dialog | motif-dialog-example.html
-A TQt example as a scriptable ActiveX control (executable) | qaxserver-example-tetrax.html
 A Rectangle Draw "Benchmark" | forever-example.html
 A Small Application for Testing Regular Expressions | regexptester-example.html
 A Tiny Example Featuring a Toggle Action | toggleaction-example.html
 A Tiny QTL Example | qtl-tqvaluelist-example.html
-A Web Browser | qaxcontainer-example-webbrowser.html
 A qt-interest mail archive search | archivesearch-example.html
-A simple ActiveQt control (executable) | qaxserver-example-simple.html
 A simple HTTP daemon | httpd-example.html
 A simple NNTP implementation | networkprotocol-example.html
 A simple demonstration of QFont member functions | simple-font-demo-example.html
 A simple mail client | mail-example.html
 A small client-server example | clientserver-example.html
-A standard ActiveX and the "simple" ActiveQt widget. | qaxserver-demo-simple.html
 A tiny SAX2 parser | tagreader-example.html
 About Modules | modules.html
 About TQt | aboutntqt.html
 About Unicode | unicode.html
 About the Visual Studio Integration Plugin | integration.html
 Abstract Widget Classes | abstractwidgets.html
-ActiveQt Examples | activeqt-examples.html
-ActiveQt Tools | activeqt-tools.html
 Adding an accelerated graphics driver to Qt/Embedded | emb-accel.html
 Advanced Widgets | advanced.html
 Advanced use of tool tips | tooltip-example.html
 All Overviews and HOWTOs | overviews-list.html
-An ActiveX Test Container | activeqt-tools-testcon.html
 An Extension Dialog Example | extension-dialog-example.html
 An FTP client | ftpclient-example.html
 An MDI Application | mdi-example.html
@@ -91,7 +84,6 @@ IconView Widget | iconview.html
 Iconview | iconview-example.html
 Image Processing Classes | images.html
 Implicitly and Explicitly Shared Classes | shared.html
-In Sync with Outlook | qaxcontainer-example-qutlook.html
 Input/Output and Networking | io.html
 Installation | installation.html
 Installing Qt/Embedded | emb-install.html
@@ -116,8 +108,6 @@ Listviews with Checkable Items | checklists-example.html
 Main Window and Related Classes | application.html
 Mainly Easy | tutorial2-04.html
 Member Function Index | functions.html
-Menubar merging | qaxserver-demo-menus.html
-Menubar merging | qaxserver-example-menus.html
 Meta Object System | metaobjects.html
 Miscellaneous Classes | misc.html
 Movies or the Story of the Animated GIF file | movies-example.html
@@ -136,13 +126,11 @@ OpenGL Overlay X11 Example | opengl-overlay-x11-example.html
 OpenGL Pixmap Example | opengl-pixmap-example.html
 OpenGL Shared Box Example | opengl-sharedbox-example.html
 OpenGL Texture Example | opengl-texture-example.html
-OpenGL in an HTML page | qaxserver-demo-opengl.html
 Organizers | organizers.html
 Outliner to show use of DOM | outliner-example.html
 Painting on the Desktop | desktop-example.html
 Picture | picture-example.html
 Pictures of Most TQt Widgets | pictures.html
-Play Tetrix! | qaxserver-demo-tetrax.html
 Plugins | plugins.html
 Popup Widgets | popup-example.html
 Porting to TQt 3.x | porting.html
@@ -179,24 +167,6 @@ QAssistantClient Class | ntqassistantclient.html
 QAssistantClient Member List | qassistantclient-members.html
 QAsyncIO Class | ntqasyncio.html
 QAsyncIO Member List | qasyncio-members.html
-QAxAggregated Class | qaxaggregated.html
-QAxAggregated Member List | qaxaggregated-members.html
-QAxBase Class | qaxbase.html
-QAxBase Member List | qaxbase-members.html
-QAxBindable Class | qaxbindable.html
-QAxBindable Member List | qaxbindable-members.html
-QAxFactory Class | qaxfactory.html
-QAxFactory Member List | qaxfactory-members.html
-QAxObject Class | qaxobject.html
-QAxObject Member List | qaxobject-members.html
-QAxScript Class | qaxscript.html
-QAxScript Member List | qaxscript-members.html
-QAxScriptEngine Class | qaxscriptengine.html
-QAxScriptEngine Member List | qaxscriptengine-members.html
-QAxScriptManager Class | qaxscriptmanager.html
-QAxScriptManager Member List | qaxscriptmanager-members.html
-QAxWidget Class | qaxwidget.html
-QAxWidget Member List | qaxwidget-members.html
 QBig5Codec Class | ntqbig5codec.html
 QBig5Codec Member List | qbig5codec-members.html
 QBig5hkscsCodec Class | qbig5hkscscodec.html
@@ -1040,10 +1010,7 @@ Qt Tutorial - Chapter 6: Building Blocks Galore! | tutorial1-06.html
 Qt Tutorial - Chapter 7: One Thing Leads to Another | tutorial1-07.html
 Qt Tutorial - Chapter 8: Preparing for Battle | tutorial1-08.html
 Qt Tutorial - Chapter 9: With Cannon You Can | tutorial1-09.html
-Qt Widget Hierarchy | qaxserver-demo-hierarchy.html
-Qt Widget Hierarchy (in-process) | qaxserver-example-hierarchy.html
 Qt XML Examples | xml-examples.html
-Qt' OpenGL widgets as an ActiveX (executable) | qaxserver-example-opengl.html
 Qt's Classes | classes.html
 Qt's Main Classes | mainclasses.html
 Qt's Tools | tools-list.html
@@ -1081,8 +1048,6 @@ Small Table Example | small-table-example-example.html
 Sound Example | sound-example.html
 Splitter | splitter-example.html
 Standard Accelerator Keys | accelerators.html
-Standard TQt widgets as ActiveX controls (in-process) | qaxserver-example-wrapper.html
-Standard TQt widgets in an HTML page | qaxserver-demo-wrapper.html
 Starting processes with IO redirection | process-example.html
 Step-by-step Examples | step-by-step-examples.html
 Style overview | customstyles.html
@@ -1098,16 +1063,9 @@ Text Edit Example | textedit-example.html
 Text Related Classes | text.html
 Thanks! | credits.html
 The 'Big Picture' | tutorial2-02.html
-The ActiveQt framework | activentqt.html
 The Coordinate System | coordsys.html
-The DumpDoc Tool | activeqt-tools-dumpdoc.html
 The Feature Definition File | emb-features.html
-The IDC Tool | activeqt-tools-idc.html
 The Project File | tutorial2-10.html
-The QAxContainer Examples | qaxcontainer-examples.html
-The QAxContainer Module | qaxcontainer.html
-The QAxServer Examples | qaxserver-examples.html
-The QAxServer Module | qaxserver.html
 The TQt FAQ | faq.html
 The Qt/Embedded-specific classes | emb-classes.html
 Themes (Styles) | themes-example.html
@@ -1121,8 +1079,6 @@ Trademarks | trademarks.html
 Transformed Graphics Demo | xform-example.html
 Trivial Example | trivial-nsplugin-example.html
 Tutorial #2 | tutorial2.html
-Two simple TQt widgets | qaxserver-demo-multiple.html
-Two simple TQt widgets (in-process) | qaxserver-example-multiple.html
 User Interface Compiler (uic) | uic.html
 Using Custom QDialogs | motif-walkthrough-4.html
 Using Existing Dialogs with QMotifDialog | motif-walkthrough-5.html
@@ -1133,7 +1089,6 @@ Using the Meta Object Compiler | moc.html
 Using the Motif Event Loop | motif-customwidget-example.html
 Walkthrough: A Simple Application | simple-application.html
 Walkthrough: How to use the TQt SAX2 classes | xml-sax-walkthrough.html
-Walkthrough: Using TQt objects in Microsoft .NET | activeqt-dotnet.html
 Walkthrough: Using SAX2 features with the TQt XML classes | xml-sax-features-walkthrough.html
 Why doesn't TQt use templates for signals and slots? | templates.html
 Widget Appearance and Style | appearance.html
@@ -1174,12 +1129,6 @@ ntqasciidict.h Include File | qasciidict-h.html
 ntqassistantclient.h Include File | qassistantclient-h.html
 ntqasyncimageio.h Include File | qasyncimageio-h.html
 ntqasyncio.h Include File | qasyncio-h.html
-qaxbase.h Include File | qaxbase-h.html
-qaxbindable.h Include File | qaxbindable-h.html
-qaxfactory.h Include File | qaxfactory-h.html
-qaxobject.h Include File | qaxobject-h.html
-qaxscript.h Include File | qaxscript-h.html
-qaxwidget.h Include File | qaxwidget-h.html
 ntqbig5codec.h Include File | qbig5codec-h.html
 ntqbitarray.h Include File | qbitarray-h.html
 ntqbitmap.h Include File | qbitmap-h.html
