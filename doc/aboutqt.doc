@@ -27,13 +27,12 @@ Qt is supported on the following platforms:
  \i <b>Unix/X11</b> -- Linux, Sun Solaris, HP-UX, Compaq Tru64 UNIX,
 	    IBM AIX, SGI IRIX and a wide range of others
  \i <b>Macintosh</b> -- Mac OS X
- \i <b>Embedded</b> -- Linux platforms with framebuffer support.
 \endlist
 
 Qt is released in following edition(s):
 \list
 \i The \link opensourceedition.html <b>TQt Open Source Edition\endlink</b> is
-available for Unix/X11, Macintosh and Embedded Linux. The Open Source Edition
+available for Unix/X11 and Macintosh. The Open Source Edition
 is for the development of \e {Free and Open
 Source software} only. It is provided free of charge under the terms
 of both the \link license.html Q Public License\endlink and the \link

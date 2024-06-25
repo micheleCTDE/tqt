@@ -134,9 +134,6 @@ public:
     http://quicktime.apple.com QuickTime\endlink) for sound, this
     means all QuickTime formats are supported by TQt/Mac.
 
-    On TQt/Embedded, a built-in mixing sound server is used, which
-    accesses \c /dev/dsp directly. Only the WAVE format is supported.
-
     The availability of sound can be tested with
     TQSound::isAvailable().
 */

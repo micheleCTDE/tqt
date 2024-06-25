@@ -78,9 +78,6 @@ desktop
     and also demonstrates how one can treat the desktop as a widget
     like any other.
 
-directpainter [Qt/Embedded-specific]
-    Shows the use of QDirectPainter.
-
 dirview
     This example program demonstrates how to use a QListView and
     QListViewItems to build a multi-column hierarchical, memory- and
@@ -160,12 +157,6 @@ iconview
     This example implements a flexible icon view which can store lots
     of icon items. It supports Drag'n'Drop and different selection
     modes using TQIconView.
-
-kiosk [Qt/Embedded-specific]
-    An MPEG player.
-
-launcher [Qt/Embedded-specific]
-    A program launcher.
 
 layout [obsolete]
     This example shows simple and intermediate use of Qt's layout

@@ -201,9 +201,6 @@ public:
     TQFontCache();
     ~TQFontCache();
 
-#ifdef TQ_WS_QWS
-    void clear();
-#endif
     // universal key structure.  TQFontEngineDatas and TQFontEngines are cached using
     // the same keys
     struct Key {
@@ -259,7 +256,7 @@ public:
     TQFontEngine *findEngine( const Key &key );
     void insertEngine( const Key &key, TQFontEngine *engine );
 
-#if defined(TQ_WS_WIN) || defined(TQ_WS_QWS)
+#if defined(TQ_WS_WIN)
     void cleanupPrinterFonts();
 #endif
 

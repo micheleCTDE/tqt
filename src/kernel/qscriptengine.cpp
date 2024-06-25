@@ -1619,6 +1619,4 @@ static bool arabic_shape(TQShaperItem *item)
 # include "qscriptengine_win.cpp"
 #elif defined(TQ_WS_MAC)
 # include "qscriptengine_mac.cpp"
-#elif defined(TQ_WS_QWS)
-# include "qscriptengine_qws.cpp"
 #endif

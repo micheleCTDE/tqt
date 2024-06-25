@@ -9,7 +9,6 @@ no-png {
     unix:SUBDIRS	+= qtconfig \
 			tqtmergetr \
 			qconfig \
-			maketqpf \
 			msg2tqm \
 			qembed
 }

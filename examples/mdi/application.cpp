@@ -337,9 +337,6 @@ void MDIWindow::load( const TQString& fn )
 	medit->hide();
 	delete medit;
 	TQMovie * qm=new TQMovie(fn);
-#ifdef TQ_WS_QWS // temporary speed-test hack
-	qm->setDisplayWidget(tmp);
-#endif
 	tmp->setBackgroundMode(TQWidget::NoBackground);
 	tmp->show();
 	mmovie=qm;

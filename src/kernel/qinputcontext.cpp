@@ -520,8 +520,6 @@ void TQInputContext::sendIMEventInternal( TQEvent::Type type,
 
 #if defined(TQ_WS_X11)
     receiver = d->composingWidget;
-#elif defined(TQ_WS_QWS)
-    // just a placeholder
 #endif
     if ( ! receiver )
 	return;
@@ -702,10 +700,6 @@ void TQInputContext::setMicroFocus( int x, int y, int w, int h, TQFont *f )
     TQEvent::MouseButtonRelease or \c TQEvent::MouseButtonDblClick or \c
     TQEvent::MouseButtonMove. Refer \a button and \a state to determine
     what operation has performed.
-
-    The method interface is imported from
-    TQWSInputMethod::mouseHandler() of TQt/Embedded 2.3.7 and extended
-    for desktop system.
  */
 void TQInputContext::mouseHandler( int x, TQEvent::Type type,
 				  TQt::ButtonState button,
@@ -828,8 +822,7 @@ TQPtrList<TQInputContextMenu> *TQInputContext::menus()
     text widgets to add the submenus to its own context menu. If you
     want to insert the submenus in more flexible way, use
     TQInputContext::menus() manually. \a popup is not restricted to
-    context menu of a text widget. For example, the owner may be a
-    input method menu of TQtopia taskbar in TQt/Embedded platform.
+    context menu of a text widget.
 
     \sa menus(), TQInputContextMenu::Action
 */

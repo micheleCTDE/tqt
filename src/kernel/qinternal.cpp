@@ -74,8 +74,8 @@ bool TQSharedDoubleBuffer::dblbufr = TRUE;
  */
 static const int hardLimitWidth = -1;
 static const int hardLimitHeight = -1;
-#if defined( TQ_WS_QWS ) || defined( TQ_WS_MAC9 )
-// Small in TQt/Embedded / Mac9 - 5K on 32bpp
+#if defined( TQ_WS_MAC9 )
+// Small in Mac9 - 5K on 32bpp
 static const int sharedLimitWidth = 64;
 static const int sharedLimitHeight = 20;
 #else

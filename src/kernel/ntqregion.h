@@ -102,9 +102,6 @@ public:
     Region handle() const { if(!data->rgn) updateX11Region(); return data->rgn; }
 #elif defined(TQ_WS_MAC)
     RgnHandle handle(bool require_rgn=FALSE) const;
-#elif defined(TQ_WS_QWS)
-    // TQGfx_QWS needs this for region drawing
-    void * handle() const { return data->rgn; }
 #endif
 
 #ifndef TQT_NO_DATASTREAM
@@ -135,8 +132,6 @@ private:
 	uint is_rect:1;
 	TQRect rect;
 	RgnHandle rgn;
-#elif defined(TQ_WS_QWS)
-	void * rgn;
 #endif
 	bool   is_null;
     } *data;

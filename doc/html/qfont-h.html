@@ -227,14 +227,7 @@ public:
 #endif //TQT_NO_STRINGLIST
     static void initialize();
     static void cleanup();
-#ifndef TQ_WS_QWS
     static void cacheStatistics();
-#endif
-
-#if defined(TQ_WS_QWS)
-    void qwsRenderToDisk(bool all=TRUE);
-#endif
-
 
     // a copy of this lives in qunicodetables.cpp, as we can't include
     // ntqfont.h it in tools/. Do not modify without changing the script

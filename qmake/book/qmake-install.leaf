@@ -31,12 +31,6 @@ freebsd-g++  irix-64    macx-pbuilder reliant-cds ultrix-g++   win32-visa
 hpux-acc     irix-g++   macx-g++      sco-g++     unixware-g        	
 hpux-acc     irix-n32   solaris-64    unixware7-cc 
 
-The environment variable should be set to qws/envvar where envvar is
-one of the following:
-
-linux-arm-g++      linux-generic-g++  linux-mips-g++     linux-x86-g++
-linux-freebsd-g++  linux-ipaq-g++     linux-solaris-g++  qnx-rtp-g++
-
 \i TQTDIR \BR This must be set to where TQt is (or will be) installed.
 For example, \e {c:\\qt} and \e {\\local\\qt} 
 \endlist

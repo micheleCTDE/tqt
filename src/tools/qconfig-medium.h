@@ -9,8 +9,6 @@
 /* #define TQT_NO_IMAGEIO_PNG */
 #define TQT_NO_ASYNC_IO
 #define TQT_NO_ASYNC_IMAGE_IO
-/* #define TQT_NO_FREETYPE */
-#define TQT_NO_BDF
 //#define TQT_NO_FONTDATABASE
 #define TQT_NO_TRANSLATION
 #define TQT_NO_DRAGANDDROP
@@ -53,7 +51,6 @@
 
 /* #define TQT_NO_TEXTSTREAM */
 #define TQT_NO_DATASTREAM
-#define TQT_NO_QWS_SAVEFONTS
 
 #define TQT_NO_SESSIONMANAGER
 
@@ -61,9 +58,6 @@
 /* #define TQT_NO_DIALOG */
 
 #define TQT_NO_EFFECTS
-#define TQT_NO_COP
-
-#define TQT_NO_QWS_PROPERTIES
 
 /* #define TQT_NO_RANGECONTROL */
 /* #define TQT_NO_SPLITTER */
@@ -99,8 +93,3 @@
 #define TQT_NO_WIZARD
 #define TQT_NO_EFFECTS
 
-/* #define TQT_NO_QWS_HYDRO_WM_STYLE */
-#define TQT_NO_QWS_BEOS_WM_STYLE
-#define TQT_NO_QWS_KDE2_WM_STYLE
-#define TQT_NO_QWS_KDE_WM_STYLE
-/* #define TQT_NO_QWS_WINDOWS_WM_STYLE */

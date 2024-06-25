@@ -164,9 +164,6 @@ QFont \- Font used for drawing text
 .BI "bool \fBfromString\fR ( const TQString & descrip )"
 .br
 .ti -1c
-.BI "void \fBqwsRenderToDisk\fR ( bool all = TRUE )"
-.br
-.ti -1c
 .BI "enum \fBScript\fR { Latin, Greek, Cyrillic, Armenian, Georgian, Runic, Ogham, SpacingModifiers, CombiningMarks, Hebrew, Arabic, Syriac, Thaana, Devanagari, Bengali, Gurmukhi, Gujarati, Oriya, Tamil, Telugu, Kannada, Malayalam, Sinhala, Thai, Lao, Tibetan, Myanmar, Khmer, Han, Hiragana, Katakana, Hangul, Bopomofo, Yi, Ethiopic, Cherokee, CanadianAboriginal, Mongolian, CurrencySymbols, LetterlikeSymbols, NumberForms, MathematicalOperators, TechnicalSymbols, GeometricSymbols, MiscellaneousSymbols, EnclosedAndSquare, Braille, Unicode, Tagalog, Hanunoo, Buhid, Tagbanwa, KatakanaHalfWidth, Limbu, TaiLe }"
 .br
 .ti -1c
@@ -676,12 +673,6 @@ Examples:
 Returns the point size of the font. Returns -1 if the font size was specified in pixels.
 .PP
 See also pointSize(), setPointSizeFloat(), pixelSize(), QFontInfo::pointSize(), and QFontInfo::pixelSize().
-.SH "void QFont::qwsRenderToDisk ( bool all = TRUE )"
-Saves the glyphs in the font that have previously been accessed as a QPF file. If \fIall\fR is TRUE (the default), then before saving, all glyphs are marked as used.
-.PP
-If the font is large and you are sure that only a subset of characters will ever be required on the target device, passing FALSE for the \fIall\fR parameter can save a significant amount of disk space.
-.PP
-Note that this function is only applicable on Qt/Embedded.
 .SH "bool QFont::rawMode () const"
 Returns TRUE if raw mode is used for font name matching; otherwise returns FALSE.
 .PP

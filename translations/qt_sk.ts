@@ -1265,15 +1265,14 @@ na
         <translation>&amp;Ignorovať</translation>
     </message>
     <message>
-        <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;TQt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;TQt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br&gt;TQt is also available for embedded devices.&lt;/p&gt;&lt;p&gt;TQt is a Trolltech product. See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
+        <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;TQt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;TQt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;/p&gt;&lt;p&gt;See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;O Qt&lt;/h3&gt;
 &lt;p&gt;Tento program používa TQt verziu %1.&lt;/p&gt;
 &lt;p&gt;TQt je C++ knižnica pre multiplatformové GUI &amp;amp; vývoj 
 aplikácii.&lt;/p&gt;
 &lt;p&gt;Poskytuje prenosnosť jednotného kódu na MS&amp;nbsp;Windows, 
 Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
-&lt;br&gt;TQt je dostupné aj pre malé zariadenia.&lt;/p&gt;
-&lt;p&gt;TQt je produkt firmy TrollTech. Pre ďalšie informácie navštívte 
+&lt;/p&gt;&lt;p&gt;Pre ďalšie informácie navštívte 
 &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt;.&lt;/p&gt;</translation>
     </message>
 </context>
@@ -1741,57 +1740,6 @@ Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
     <message>
         <source>(unknown)</source>
         <translation>(neznáme)</translation>
-    </message>
-</context>
-<context>
-    <name>QWSDecoration</name>
-    <message>
-        <source>&amp;Restore</source>
-        <translation>&amp;Obnoviť</translation>
-    </message>
-    <message>
-        <source>&amp;Move</source>
-        <translation>&amp;Presunúť</translation>
-    </message>
-    <message>
-        <source>&amp;Size</source>
-        <translation>&amp;Veľkosť</translation>
-    </message>
-    <message>
-        <source>Mi&amp;nimize</source>
-        <translation>Mi&amp;nimalizovať</translation>
-    </message>
-    <message>
-        <source>Ma&amp;ximize</source>
-        <translation>Ma&amp;ximalizovať</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>Zavrieť</translation>
-    </message>
-    <message>
-        <source>Windows</source>
-        <translation>Windows</translation>
-    </message>
-    <message>
-        <source>KDE</source>
-        <translation>KDE</translation>
-    </message>
-    <message>
-        <source>KDE2</source>
-        <translation>KDE2</translation>
-    </message>
-    <message>
-        <source>BeOS</source>
-        <translation>BeOS</translation>
-    </message>
-    <message>
-        <source>Hydro</source>
-        <translation>Hydro</translation>
-    </message>
-    <message>
-        <source>Default</source>
-        <translation>Predvolené</translation>
     </message>
 </context>
 <context>

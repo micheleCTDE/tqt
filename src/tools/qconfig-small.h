@@ -14,8 +14,6 @@
 /* #define TQT_NO_IMAGEIO_PNG //done by configure -no-png */
 #define TQT_NO_ASYNC_IO
 #define TQT_NO_ASYNC_IMAGE_IO
-/* #define TQT_NO_FREETYPE //done by configure -no-freetype */
-#define TQT_NO_BDF
 //#define TQT_NO_FONTDATABASE
 #define TQT_NO_TRANSLATION
 #define TQT_NO_MIME
@@ -23,7 +21,6 @@
 #define TQT_NO_PROPERTIES
 #define TQT_NO_SYNTAXHIGHLIGHTER
 
-#define TQT_NO_QWS_GFX_SPEED
 #define TQT_NO_NETWORK /* ?????????????? */
 #define TQT_NO_COLORNAMES
 #define TQT_NO_TRANSFORMATIONS
@@ -37,7 +34,6 @@
 
 #define TQT_NO_TEXTSTREAM
 #define TQT_NO_DATASTREAM
-#define TQT_NO_QWS_SAVEFONTS
 //#define TQT_NO_STRINGLIST
 #define TQT_NO_SESSIONMANAGER
 
@@ -47,9 +43,6 @@
 /* #define TQT_NO_STYLE //will require substantial work... */
 
 #define TQT_NO_EFFECTS
-#define TQT_NO_COP
-
-#define TQT_NO_QWS_PROPERTIES
 
 #define TQT_NO_RANGECONTROL
 #define TQT_NO_SPLITTER
@@ -70,13 +63,6 @@
 #define TQT_NO_PROGRESSBAR
 
 
-#define TQT_NO_QWS_HYDRO_WM_STYLE
-#define TQT_NO_QWS_BEOS_WM_STYLE
-#define TQT_NO_QWS_KDE2_WM_STYLE
-#define TQT_NO_QWS_KDE_WM_STYLE
-#define TQT_NO_QWS_WINDOWS_WM_STYLE
-
-
 /* other widgets that could be removed: */
 /*
 #define TQT_NO_MENUDATA
@@ -87,6 +73,4 @@
 /*
 #define TQT_NO_CURSOR
 #define TQT_NO_LAYOUT
-#define TQT_NO_QWS_MANAGER
-#define TQT_NO_QWS_KEYBOARD
 */

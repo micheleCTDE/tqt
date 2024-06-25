@@ -209,7 +209,6 @@ TQClipboard::~TQClipboard()
  *****************************************************************************/
 
 #ifndef TQT_NO_MIMECLIPBOARD
-// text handling is done directly in qclipboard_qws, for now
 
 /*!
     \overload

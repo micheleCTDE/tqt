@@ -161,7 +161,6 @@ kernel {
 
 	!x11:mac {
 	    exists(qsound_mac.cpp):SOURCES += $$KERNEL_CPP/qsound_mac.cpp
-	    else:SOURCES += $$KERNEL_CPP/qsound_qws.cpp
 	}
         !embedded:!x11:mac {
 	      SOURCES += $$KERNEL_CPP/qapplication_mac.cpp \
@@ -269,9 +268,6 @@ kernel {
 
 	unix:HEADERS   += $$KERNEL_P/qpsprinter_p.h \
 			  $$KERNEL_H/ntqfontdatabase.h
-
-	embedded:SOURCES += $$KERNEL_CPP/qsharedmemory_p.cpp \
-		  	    $$KERNEL_CPP/qfontengine_qws.cpp
 
 	accessibility {
 	      HEADERS += $$KERNEL_H/ntqaccessible.h

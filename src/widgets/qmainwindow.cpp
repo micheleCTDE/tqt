@@ -1537,7 +1537,6 @@ TQSize TQMainWindow::sizeHint() const
     TQMainWindow* that = (TQMainWindow*) this;
     // Workaround: because d->tll get's deleted in
     // totalSizeHint->polish->sendPostedEvents->childEvent->triggerLayout
-    // [eg. canvas example on TQt/Embedded]
     TQApplication::sendPostedEvents( that, TQEvent::ChildInserted );
     if ( !that->d->tll )
 	that->setUpLayout();

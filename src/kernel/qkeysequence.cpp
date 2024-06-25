@@ -474,7 +474,7 @@ int TQKeySequence::decodeString( const TQString& str )
 TQString TQKeySequence::encodeString( int key )
 {
     TQString s;
-#if defined(Q_OS_MAC) && !defined(TQWS)
+#if defined(Q_OS_MAC)
     // On MAC the order is Meta, Alt, Shift, Control.
     if ( (key & META) == META )
 	s += TQMAC_META;

@@ -1263,7 +1263,7 @@ to
         <translation>ت&amp;جاهل</translation>
     </message>
     <message>
-        <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;Qt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;Qt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br&gt;Qt is also available for embedded devices.&lt;/p&gt;&lt;p&gt;Qt is a Trolltech product. See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
+        <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;Qt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;Qt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;/p&gt;&lt;p&gt;See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
         <translation>&lt;h3&gt;حول Qt&lt;/h3&gt;&lt;p&gt;هذا البرنامج يستعمل TQt إصدار %1.&lt;/p&gt;&lt;p&gt;Qt هو عبارة عن طقم أدوات C++ لتطوير البرامج البيانية على جميع المنصّات.&lt;/p&gt;&lt;p&gt;Qt تمكّن من حمل نفس المصدر إلى مايكروسوفت&amp;nbsp;ويندوز، نظام &amp;nbsp;التّشغيل ماكX، لينكس، وجميع أنظمة يونيكس التّجارية الرّائدة.&lt;br&gt;Qt متوفّر كذلك للآلات المحمولة.&lt;/p&gt;&lt;p&gt;Qt منتوج لشركة ترولتك. أنظر &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; للمزيد من المعلومات.&lt;/p&gt;</translation>
     </message>
 </context>
@@ -1731,57 +1731,6 @@ to
     <message>
         <source>(unknown)</source>
         <translation>(مجهول)</translation>
-    </message>
-</context>
-<context>
-    <name>QWSDecoration</name>
-    <message>
-        <source>&amp;Restore</source>
-        <translation>ا&amp;ستعاد</translation>
-    </message>
-    <message>
-        <source>&amp;Move</source>
-        <translation>&amp;تحريك</translation>
-    </message>
-    <message>
-        <source>&amp;Size</source>
-        <translation>&amp;حجم</translation>
-    </message>
-    <message>
-        <source>Mi&amp;nimize</source>
-        <translation>ت&amp;صغير</translation>
-    </message>
-    <message>
-        <source>Ma&amp;ximize</source>
-        <translation>ت&amp;كبير</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>إغلاق</translation>
-    </message>
-    <message>
-        <source>Windows</source>
-        <translation>وندوز</translation>
-    </message>
-    <message>
-        <source>KDE</source>
-        <translation>كيدي</translation>
-    </message>
-    <message>
-        <source>KDE2</source>
-        <translation>كيدي2</translation>
-    </message>
-    <message>
-        <source>BeOS</source>
-        <translation>نظام التّشغيل بي</translation>
-    </message>
-    <message>
-        <source>Hydro</source>
-        <translation>هيدرو</translation>
-    </message>
-    <message>
-        <source>Default</source>
-        <translation>افتراضي</translation>
     </message>
 </context>
 <context>

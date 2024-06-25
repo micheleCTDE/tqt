@@ -165,7 +165,7 @@ bool tqSysInfo( int *wordSize, bool *bigEndian )
     return TRUE;
 }
 
-#if !defined(TQWS) && defined(Q_OS_MAC)
+#if defined(Q_OS_MAC)
 
 #include "qt_mac.h"
 
@@ -861,8 +861,8 @@ TQtMsgHandler qInstallMsgHandler( TQtMsgHandler h )
 
 /*
     Dijkstra's bisection algorithm to find the square root as an integer.
-    Deliberately not exported as part of the TQt API, but used in both
-    qsimplerichtext.cpp and qgfxraster_qws.cpp
+    Deliberately not exported as part of the TQt API, but used in
+    qsimplerichtext.cpp
 */
 unsigned int qt_int_sqrt( unsigned int n )
 {

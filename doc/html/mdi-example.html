@@ -463,9 +463,6 @@ void <a name="f548"></a>MDIWindow::load( const <a href="tqstring.html">TQString<
 <a name="x2079"></a>        medit-&gt;<a href="tqwidget.html#hide">hide</a>();
         delete medit;
         <a href="ntqmovie.html">TQMovie</a> * qm=new <a href="ntqmovie.html">TQMovie</a>(fn);
-#ifdef TQ_WS_QWS // temporary speed-test hack
-<a name="x2039"></a>        qm-&gt;setDisplayWidget(tmp);
-#endif
 <a name="x2082"></a>        tmp-&gt;<a href="tqwidget.html#setBackgroundMode">setBackgroundMode</a>(TQWidget::NoBackground);
         tmp-&gt;<a href="tqwidget.html#show">show</a>();
         mmovie=qm;

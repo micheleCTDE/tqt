@@ -26,9 +26,6 @@
 // Dialogs
 //#define TQT_NO_DIALOG
 
-// TQDirectPainter
-//#define TQT_NO_DIRECTPAINTER
-
 // Special widget effects (fading, scrolling)
 //#define TQT_NO_EFFECTS
 
@@ -58,75 +55,6 @@
 
 // Palettes
 //#define TQT_NO_PALETTE
-
-// Alpha-blended cursor
-//#define TQT_NO_QWS_ALPHA_CURSOR
-
-// 1-bit monochrome
-//#define TQT_NO_QWS_DEPTH_1
-
-// 15 or 16-bit color
-//#define TQT_NO_QWS_DEPTH_16
-
-// 24-bit color
-//#define TQT_NO_QWS_DEPTH_24
-
-// 32-bit color
-//#define TQT_NO_QWS_DEPTH_32
-
-// 4-bit grayscale
-//#define TQT_NO_QWS_DEPTH_4
-
-// 8-bit color
-//#define TQT_NO_QWS_DEPTH_8
-
-// 8-bit grayscale
-//#define TQT_NO_QWS_DEPTH_8GRAYSCALE
-
-// Favour code size over graphics speed
-//#define TQT_NO_QWS_GFX_SPEED
-
-// Console keyboard
-//#define TQT_NO_QWS_KEYBOARD
-
-// Linux framebuffer
-//#define TQT_NO_QWS_LINUXFB
-
-// Mach64 acceleration
-//#define TQT_NO_QWS_MACH64
-
-// Window Manager
-//#define TQT_NO_QWS_MANAGER
-
-// Matrox MGA acceleration
-//#define TQT_NO_QWS_MATROX
-
-// Autodetecting mouse driver
-//#define TQT_NO_QWS_MOUSE_AUTO
-
-// Non-autodetecting mouse driver
-//#define TQT_NO_QWS_MOUSE_MANUAL
-
-// TQt/Embedded window system properties.
-//#define TQT_NO_QWS_PROPERTIES
-
-// Repeater display
-//#define TQT_NO_QWS_REPEATER
-
-// Saving of fonts
-//#define TQT_NO_QWS_SAVEFONTS
-
-// Shadow frame buffer
-//#define TQT_NO_QWS_SHADOWFB
-
-// Virtual frame buffer
-//#define TQT_NO_QWS_VFB
-
-// 4-bit VGA
-//#define TQT_NO_QWS_VGA_16
-
-// Voodoo3 acceleration
-//#define TQT_NO_QWS_VOODOO3
 
 // Range-control widgets
 //#define TQT_NO_RANGECONTROL
@@ -172,11 +100,6 @@
 #define TQT_NO_CODECS
 #endif
 
-// TQCop IPC
-#if !defined(TQT_NO_COP) && (defined(TQT_NO_DATASTREAM))
-#define TQT_NO_COP
-#endif
-
 // TQFontDatabase
 #if !defined(TQT_NO_FONTDATABASE) && (defined(TQT_NO_STRINGLIST))
 #define TQT_NO_FONTDATABASE
@@ -210,61 +133,6 @@
 // Convert UUID to/from string
 #if !defined(TQT_NO_QUUID_STRING) && (defined(TQT_NO_STRINGLIST))
 #define TQT_NO_QUUID_STRING
-#endif
-
-// The "BeOS" style
-#if !defined(TQT_NO_QWS_BEOS_WM_STYLE) && (defined(TQT_NO_QWS_MANAGER))
-#define TQT_NO_QWS_BEOS_WM_STYLE
-#endif
-
-// Visible cursor
-#if !defined(TQT_NO_QWS_CURSOR) && (defined(TQT_NO_CURSOR))
-#define TQT_NO_QWS_CURSOR
-#endif
-
-// 32-bit color, BGR order
-#if !defined(TQT_NO_QWS_DEPTH_32_BGR) && (defined(TQT_NO_QWS_DEPTH_32))
-#define TQT_NO_QWS_DEPTH_32_BGR
-#endif
-
-// The "Hydro" style
-#if !defined(TQT_NO_QWS_HYDRO_WM_STYLE) && (defined(TQT_NO_QWS_MANAGER))
-#define TQT_NO_QWS_HYDRO_WM_STYLE
-#endif
-
-// Keyboard for SHARP Zaurus SL5xxx devices
-#if !defined(TQT_NO_QWS_KBD_SHARP) && (defined(TQT_NO_QWS_KEYBOARD))
-#define TQT_NO_QWS_KBD_SHARP
-#endif
-
-// The "KDE2" style
-#if !defined(TQT_NO_QWS_KDE2_WM_STYLE) && (defined(TQT_NO_QWS_MANAGER))
-#define TQT_NO_QWS_KDE2_WM_STYLE
-#endif
-
-// The "KDE" style
-#if !defined(TQT_NO_QWS_KDE_WM_STYLE) && (defined(TQT_NO_QWS_MANAGER))
-#define TQT_NO_QWS_KDE_WM_STYLE
-#endif
-
-// Multi-process architecture
-#if !defined(TQT_NO_QWS_MULTIPROCESS) && (defined(TQT_NO_NETWORK))
-#define TQT_NO_QWS_MULTIPROCESS
-#endif
-
-// Transformed frame buffer
-#if !defined(TQT_NO_QWS_TRANSFORMED) && (defined(TQT_NO_QWS_LINUXFB))
-#define TQT_NO_QWS_TRANSFORMED
-#endif
-
-// Remote frame buffer (VNC)
-#if !defined(TQT_NO_QWS_VNC) && (defined(TQT_NO_NETWORK))
-#define TQT_NO_QWS_VNC
-#endif
-
-// The "Windows" style
-#if !defined(TQT_NO_QWS_WINDOWS_WM_STYLE) && (defined(TQT_NO_QWS_MANAGER))
-#define TQT_NO_QWS_WINDOWS_WM_STYLE
 #endif
 
 // Regular expression anchors
@@ -340,11 +208,6 @@
 // Asynchronous image I/O
 #if !defined(TQT_NO_ASYNC_IMAGE_IO) && (defined(TQT_NO_IMAGEIO))
 #define TQT_NO_ASYNC_IMAGE_IO
-#endif
-
-// BDF font files
-#if !defined(TQT_NO_BDF) && (defined(TQT_NO_TEXTSTREAM) || defined(TQT_NO_STRINGLIST))
-#define TQT_NO_BDF
 #endif
 
 // TQDir
@@ -623,7 +486,7 @@
 #endif
 
 // Cut and paste
-#if !defined(TQT_NO_CLIPBOARD) && (defined(TQT_NO_QWS_PROPERTIES) || defined(TQT_NO_MIME))
+#if !defined(TQT_NO_CLIPBOARD) && defined(TQT_NO_MIME)
 #define TQT_NO_CLIPBOARD
 #endif
 
@@ -692,11 +555,6 @@
 #define TQT_NO_HBUTTONGROUP
 #endif
 
-// Server to play sound
-#if !defined(TQT_NO_QWS_SOUNDSERVER) && (defined(TQT_NO_SOUND) || defined(TQT_NO_DIR) || defined(TQT_NO_DNS))
-#define TQT_NO_QWS_SOUNDSERVER
-#endif
-
 // TQHeader
 #if !defined(TQT_NO_HEADER) && (defined(TQT_NO_STYLE) || defined(TQT_NO_ICONSET))
 #define TQT_NO_HEADER
@@ -748,7 +606,7 @@
 #endif
 
 // Drag and drop
-#if !defined(TQT_NO_DRAGANDDROP) && (defined(TQT_NO_MIME) || defined(TQT_NO_QWS_PROPERTIES) || defined(TQT_NO_IMAGEIO_XPM))
+#if !defined(TQT_NO_DRAGANDDROP) && (defined(TQT_NO_MIME) || defined(TQT_NO_IMAGEIO_XPM))
 #define TQT_NO_DRAGANDDROP
 #endif
 

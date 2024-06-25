@@ -80,9 +80,6 @@ public:
 
 	// Apple MacOS types
 	Mac,
-
-	// Trolltech TQWS types
-	TQWS
     };
 
     TQFontEngine() {
@@ -161,71 +158,6 @@ public:
 #ifdef TQ_WS_X11
     TransformedFont *transformed_fonts;
 #endif
-};
-#elif defined( TQ_WS_QWS )
-class TQGfx;
-
-class TQFontEngine : public TQShared
-{
-public:
-    TQFontEngine( const TQFontDef&, const TQPaintDevice * = 0 );
-   ~TQFontEngine();
-    /*TQMemoryManager::FontID*/ void *handle() const;
-
-    enum Type {
-	// X11 types
-	Box,
-	XLFD,
-	Xft,
-
-	// MS Windows types
-	Win,
-	Uniscribe,
-
-	// Apple MacOS types
-	Mac,
-
-	// Trolltech TQWS types
-	Qws
-    };
-
-    enum TextFlags {
-	Underline = 0x01,
-	Overline  = 0x02,
-	StrikeOut = 0x04
-    };
-
-    enum Error {
-	NoError,
-	OutOfMemory
-    };
-    /* returns 0 as glyph index for non existant glyphs */
-    Error stringToCMap( const TQChar *str, int len, glyph_t *glyphs, advance_t *advances, int *nglyphs, bool mirrored ) const;
-
-    void draw( TQPainter *p, int x, int y, const TQTextEngine *engine, const TQScriptItem *si, int textFlags );
-
-    glyph_metrics_t boundingBox( const glyph_t *glyphs,
-			       const advance_t *advances, const qoffset_t *offsets, int numGlyphs );
-    glyph_metrics_t boundingBox( glyph_t glyph );
-
-    int ascent() const;
-    int descent() const;
-    int leading() const;
-    int maxCharWidth() const;
-    int minLeftBearing() const;
-    int minRightBearing() const;
-    int underlinePosition() const;
-    int lineThickness() const;
-
-    Type type() { return Qws; }
-
-    bool canRender( const TQChar *string,  int len );
-    inline const char *name() const { return 0; }
-    TQFontDef fontDef;
-    /*TQMemoryManager::FontID*/ void *id;
-    int cache_cost;
-    int cache_count;
-    int scale;
 };
 #endif // WIN || X11 || MAC
 

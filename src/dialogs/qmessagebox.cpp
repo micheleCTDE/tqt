@@ -593,10 +593,8 @@ void TQMessageBox::init( int button0, int button1, int button2 )
 	    "application development.</p>"
 	    "<p>TQt provides single-source "
 	    "portability across MS&nbsp;Windows, Mac&nbsp;OS&nbsp;X, "
-	    "Linux, and all major commercial Unix variants."
-	    "<br>TQt is also available for embedded devices.</p>"
-	    "<p>TQt is a Trolltech product. "
-	    "See <tt>https://trinitydesktop.org/docs/qt3/</tt> "
+	    "Linux, and all major commercial Unix variants.</p>"
+	    "<p>See <tt>https://trinitydesktop.org/docs/qt3/</tt> "
 	    "for more information.</p>"
 	    ).arg( TQT_VERSION_STR );
 

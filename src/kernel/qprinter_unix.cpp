@@ -126,11 +126,7 @@ TQPrinter::TQPrinter( PrinterMode m )
     paper_source = OnlyOne;
     switch ( m ) {
 	case ScreenResolution:
-#ifdef TQ_WS_QWS
-	    res = 72;
-#else
 	    res = TQPaintDevice::x11AppDpiY();
-#endif
 	    break;
 	case Compatible:
 	case PrinterResolution:

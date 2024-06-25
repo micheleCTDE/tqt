@@ -1355,15 +1355,7 @@ to
         <translation type="obsolete">&lt;div dir=rtl&gt;&lt;h3&gt;אודות Qt&lt;/h3&gt;&lt;/div&gt;&lt;p dir=rtl&gt;יישום זה נוצר באמצעות TQt גירסה %1.&lt;/p&gt;</translation>
     </message>
     <message>
-        <source>&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;Qt is a C++ toolkit for cross-platform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;Qt provides single-source portability across Windows 95/98/NT4/ME/2000, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, Solaris, HP-UX and many other versions of Unix with X11.&lt;br&gt;Qt is also available for embedded devices.&lt;/p&gt;&lt;p&gt;Qt is a Trolltech product. See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;p dir=rtl&gt;תוכנית זו עושה שימוש ב-Qt גירסה %1.&lt;/p&gt;&lt;p dir=rtl&gt;Qt הינה חבילת כלי ++C לפיתוח מרובה פלטפורמות של ממשקי משתמש גרפיים ויישומים.&lt;/p&gt;&lt;p dir=rtl&gt;Qt מספק ניידות קוד מקור בודד בין Windows 95/98/NT4/ME/2000, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, Solaris, HP-UX וגירסאות רבות נוספות של יוניקס עם X11.&lt;br&gt;Qt זמין גם להתקנים מוטבעים.&lt;/p&gt;&lt;p&gt;Qt הינו מוצר של Trolltech product. עיין ב-&lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; למידע נוסף.&lt;/p&gt;</translation>
-    </message>
-    <message>
-        <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;Qt is a C++ toolkit for cross-platform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;Qt provides single-source portability across Windows 95/98/NT4/ME/2000, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, Solaris, HP-UX and many other versions of Unix with X11.&lt;br&gt;Qt is also available for embedded devices.&lt;/p&gt;&lt;p&gt;Qt is a Trolltech product. See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
-        <translation type="obsolete">&lt;div dir=rtl&gt;&lt;h3&gt;אודות Qt&lt;/h3&gt;&lt;/div&gt;&lt;p dir=rtl&gt;תוכנית זו עושה שימוש ב-Qt גירסה %1.&lt;/p&gt;&lt;p dir=rtl&gt;Qt הינה חבילת כלי ++C לפיתוח מרובה פלטפורמות של ממשקי משתמש גרפיים ויישומים.&lt;/p&gt;&lt;p dir=rtl&gt;Qt מספק ניידות קוד מקור בודד בין Windows 95/98/NT4/ME/2000, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, Solaris, HP-UX וגירסאות רבות נוספות של יוניקס עם X11.&lt;br&gt;Qt זמין גם להתקנים מוטבעים.&lt;/p&gt;&lt;p&gt;Qt הינו מוצר של Trolltech. עיין ב-&lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; למידע נוסף.&lt;/p&gt;</translation>
-    </message>
-    <message>
-        <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;Qt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;Qt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br&gt;Qt is also available for embedded devices.&lt;/p&gt;&lt;p&gt;Qt is a Trolltech product. See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
+        <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;Qt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;Qt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;/p&gt;&lt;p&gt;See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
         <translation>&lt;div dir=rtl&gt;&lt;h3&gt;אודות Qt&lt;/h3&gt;&lt;/div&gt;
 &lt;p dir=rtl&gt;תוכנית זו עושה שימוש ב-Qt גירסה %1.&lt;/p&gt;
 &lt;p dir=rtl&gt;Qt הינה חבילת כלי ++C לפיתוח מרובה פלטפורמות של ממשקי משתמש גרפיים ויישומים.&lt;/p&gt;
@@ -1835,64 +1827,6 @@ to
     <message>
         <source>(unknown)</source>
         <translation>(לא ידוע)</translation>
-    </message>
-</context>
-<context>
-    <name>QWSDecoration</name>
-    <message>
-        <source>&amp;Restore</source>
-        <translation>ש&amp;חזר</translation>
-    </message>
-    <message>
-        <source>&amp;Move</source>
-        <translation>ה&amp;זז</translation>
-    </message>
-    <message>
-        <source>&amp;Size</source>
-        <translation>&amp;שנה גודל</translation>
-    </message>
-    <message>
-        <source>Mi&amp;nimize</source>
-        <translation>&amp;מזער</translation>
-    </message>
-    <message>
-        <source>Ma&amp;ximize</source>
-        <translation>&amp;הגדל</translation>
-    </message>
-    <message>
-        <source>Close</source>
-        <translation>סגור</translation>
-    </message>
-    <message>
-        <source>Windows</source>
-        <translation>חלונות</translation>
-    </message>
-    <message>
-        <source>KDE</source>
-        <translation>KDE</translation>
-    </message>
-    <message>
-        <source>KDE2</source>
-        <translation>KDE2</translation>
-    </message>
-    <message>
-        <source>BeOS</source>
-        <translation>BeOS</translation>
-    </message>
-    <message>
-        <source>Hydro</source>
-        <translation>Hydro</translation>
-    </message>
-    <message>
-        <source>Default</source>
-        <translation>ברירת מחדל</translation>
-    </message>
-</context>
-<context>
-    <name>QWSManager</name>
-    <message>
-        <source>Style</source>
-        <translation type="obsolete">סגנון</translation>
     </message>
 </context>
 <context>

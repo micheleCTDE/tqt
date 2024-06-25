@@ -46,11 +46,6 @@
 #include "ntqrect.h"
 #endif // QT_H
 
-#if defined(TQ_WS_QWS)
-class TQWSDisplay;
-class TQGfx;
-#endif
-
 class TQIODevice;
 class TQString;
 class TQTextItem;
@@ -102,8 +97,6 @@ public:
     virtual TQt::HANDLE  x11RenderHandle() const;
 #elif defined(TQ_WS_MAC)
     virtual TQt::HANDLE      handle() const;
-#elif defined(TQ_WS_QWS)
-    virtual TQt::HANDLE	handle() const;
 #endif
 
 #if defined(TQ_WS_X11)
@@ -144,13 +137,6 @@ public:
     static int      x11AppDpiY( int );
     static void     x11SetAppDpiX( int, int );
     static void     x11SetAppDpiY( int, int );
-#endif
-
-#if defined(TQ_WS_QWS)
-    static TQWSDisplay *qwsDisplay();
-    virtual unsigned char * scanLine(int) const;
-    virtual int bytesPerLine() const;
-    virtual TQGfx * graphicsContext(bool clip_children=TRUE) const;
 #endif
 
     enum PDevCmd {
@@ -230,8 +216,6 @@ protected:
     CGContextRef ctx;
 #endif
     void * hd;
-#elif defined(TQ_WS_QWS)
-    TQt::HANDLE hd;
 #endif
 
     virtual bool cmd( int, TQPainter *, TQPDevCmdParam * );

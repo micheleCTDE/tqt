@@ -70,10 +70,6 @@ class TQString;
 #include "qt_windows.h"
 #endif
 
-#ifdef TQ_WS_QWS
-class TQWSIMEvent;
-#endif
-
 class TQInputContext
 {
 public:
@@ -97,14 +93,6 @@ public:
     XFontSet fontset;
     TQMemArray<bool> selectedChars;
 #endif // TQ_WS_X11
-
-#ifdef TQ_WS_QWS
-    static void translateIMEvent( TQWSIMEvent *, TQWidget * );
-    static void reset();
-private:
-    static TQWidget* focusWidget;
-    static TQString* composition;
-#endif //TQ_WS_QWS
 
 #ifdef TQ_WS_WIN
     static void init();

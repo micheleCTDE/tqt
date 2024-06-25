@@ -1265,8 +1265,8 @@ til
       <translation>&amp;Ignorer</translation>
     </message>
     <message>
-      <source>&lt;h3>About Qt&lt;/h3>&lt;p>This program uses TQt version %1.&lt;/p>&lt;p>TQt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p>&lt;p>TQt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;br>TQt is also available for embedded devices.&lt;/p>&lt;p>TQt is a Trolltech product. See &lt;tt>https://trinitydesktop.org/docs/qt3/&lt;/tt> for more information.&lt;/p></source>
-      <translation>&lt;h3&gt; Om Qt&lt;/h3&gt;&lt;p&gt;Dette programmet bruker TQt versjon %1.&lt;/p&gt;&lt;p&gt;Qt er et C++ bibliotek for multiplattform GUI &amp;amp; applikasjonsutvikling.&lt;/p&gt;&lt;p&gt;Qt gir lik-kildekode portabilitet for MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, og alle de viktigste kommersielle varianter av Unix.&lt;br&gt;Qt er ogs tilgjengelig for integrerte (embedded) enheter.&lt;/p&gt;&lt;p&gt;Qt er et Trolltech produkt. &lt;tt&gt;Se https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for mer informasjon.&lt;/p&gt;</translation>
+      <source>&lt;h3>About Qt&lt;/h3>&lt;p>This program uses TQt version %1.&lt;/p>&lt;p>TQt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p>&lt;p>TQt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;/p&gt;&lt;p&gt;See &lt;tt>https://trinitydesktop.org/docs/qt3/&lt;/tt> for more information.&lt;/p></source>
+      <translation>&lt;h3&gt; Om Qt&lt;/h3&gt;&lt;p&gt;Dette programmet bruker TQt versjon %1.&lt;/p&gt;&lt;p&gt;Qt er et C++ bibliotek for multiplattform GUI &amp;amp; applikasjonsutvikling.&lt;/p&gt;&lt;p&gt;Qt gir lik-kildekode portabilitet for MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, og alle de viktigste kommersielle varianter av Unix.&lt;/p&gt;&lt;p&gt;&lt;tt&gt;Se https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for mer informasjon.&lt;/p&gt;</translation>
     </message>
   </context>
   <context>
@@ -1733,57 +1733,6 @@ til
     <message>
       <source>(unknown)</source>
       <translation>(ukjent)</translation>
-    </message>
-  </context>
-  <context>
-    <name>QWSDecoration</name>
-    <message>
-      <source>&amp;Restore</source>
-      <translation>Gjenopp&amp;rett</translation>
-    </message>
-    <message>
-      <source>&amp;Move</source>
-      <translation>&amp;Flytt</translation>
-    </message>
-    <message>
-      <source>&amp;Size</source>
-      <translation>&amp;Størrelse</translation>
-    </message>
-    <message>
-      <source>Mi&amp;nimize</source>
-      <translation>Mi&amp;nimer</translation>
-    </message>
-    <message>
-      <source>Ma&amp;ximize</source>
-      <translation>Ma&amp;ksimer</translation>
-    </message>
-    <message>
-      <source>Close</source>
-      <translation>Lukk</translation>
-    </message>
-    <message>
-      <source>Windows</source>
-      <translation>Windows</translation>
-    </message>
-    <message>
-      <source>KDE</source>
-      <translation>KDE</translation>
-    </message>
-    <message>
-      <source>KDE2</source>
-      <translation>KDE2</translation>
-    </message>
-    <message>
-      <source>BeOS</source>
-      <translation>BeOS</translation>
-    </message>
-    <message>
-      <source>Hydro</source>
-      <translation>Hydro</translation>
-    </message>
-    <message>
-      <source>Default</source>
-      <translation>Standard</translation>
     </message>
   </context>
   <context>

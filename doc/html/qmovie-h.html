@@ -132,11 +132,6 @@ public:
     void connectUpdate(TQObject* receiver, const char *member);
     void disconnectUpdate(TQObject* receiver, const char *member=0);
 
-#ifdef TQ_WS_QWS
-    // Temporary hack
-    void setDisplayWidget(TQWidget * w);
-#endif
-
     enum Status { SourceEmpty=-2,
 		  UnrecognizedFormat=-1,
 		  Paused=1,

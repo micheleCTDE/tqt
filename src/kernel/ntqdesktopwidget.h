@@ -95,9 +95,6 @@ private:
 #endif
 
     friend class TQApplication;
-#ifdef TQ_WS_QWS
-    friend class TQWSDisplay;
-#endif
 };
 
 #endif //TQDESKTOPWIDGET_H

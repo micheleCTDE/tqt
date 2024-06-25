@@ -2803,8 +2803,6 @@ TQMemArray<TQRect> TQRegion::rects() const
     <li> The rectangles must be sorted ascendingly by Y as the major sort key
 		and X as the minor sort key.
    </ul>
-  \internal
-  Only some platforms have that restriction (TQWS and X11).
 */
 void TQRegion::setRects( const TQRect *rects, int num )
 {

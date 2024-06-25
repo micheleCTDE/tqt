@@ -6276,9 +6276,6 @@ TQCString TQString::local8Bit() const
     *d->cString = isNull() ? TQCString("") : qt_winTQString2MB( *this );
     return *d->cString;
 #endif
-#ifdef TQ_WS_QWS
-    return utf8(); // ### if there is any 8 bit format supported?
-#endif
 #endif
 }
 
@@ -6324,9 +6321,6 @@ TQString TQString::fromLocal8Bit( const char* local8Bit, int len )
 	return qt_winMB2TQString(s);
     }
     return qt_winMB2TQString( local8Bit );
-#endif
-#ifdef TQ_WS_QWS
-    return fromUtf8(local8Bit,len);
 #endif
 #endif // TQT_NO_TEXTCODEC
 }

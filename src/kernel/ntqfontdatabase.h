@@ -58,10 +58,6 @@ struct TQtFontFamily;
 struct TQtFontFoundry;
 struct TQFontDef;
 class TQFontEngine;
-#ifdef TQ_WS_QWS
-class TQDiskFont;
-#endif
-
 class TQFontDatabasePrivate;
 
 class TQ_EXPORT TQFontDatabase
@@ -91,10 +87,6 @@ public:
 
     static TQString scriptName(TQFont::Script);
     static TQString scriptSample(TQFont::Script);
-
-#ifdef TQ_WS_QWS
-    static void qwsAddDiskFont( TQDiskFont *qdf );
-#endif
 
     // For source compatibility with < 3.0
 #ifndef TQT_NO_COMPAT

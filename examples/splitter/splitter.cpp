@@ -83,10 +83,6 @@ int main( int argc, char ** argv )
     t5->setMinimumSize( 80, 50 );
     t5->setBackgroundColor( TQt::yellow );
 
-#ifdef TQ_WS_QWS
-    // TQt/Embedded XOR drawing not yet implemented.
-    s1->setOpaqueResize( TRUE );
-#endif
     s2->setOpaqueResize( TRUE );
     s3->setOpaqueResize( TRUE );
 

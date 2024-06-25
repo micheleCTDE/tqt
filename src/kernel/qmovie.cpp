@@ -52,10 +52,6 @@
 
 #ifndef TQT_NO_MOVIE
 
-#ifdef TQ_WS_QWS
-#include "qgfx_qws.h"
-#endif
-
 #include "ntqasyncio.h"
 #include "ntqasyncimageio.h"
 
@@ -396,28 +392,6 @@ void TQMoviePrivate::updatePixmapFromImage(const TQPoint& off,
 	copyBlt( &mypixmap, area.left(), area.top(),
 		 &lines, off.x(), off.y(), area.width(), area.height() );
     }
-
-#ifdef TQ_WS_QWS
-    if(display_widget) {
-	TQGfx * mygfx=display_widget->graphicsContext();
-	if(mygfx) {
-	    double xscale,yscale;
-	    xscale=display_widget->width();
-	    yscale=display_widget->height();
-	    xscale=xscale/((double)mypixmap.width());
-	    yscale=yscale/((double)mypixmap.height());
-	    double xh,yh;
-	    xh=xscale*((double)area.left());
-	    yh=yscale*((double)area.top());
-	    mygfx->setSource(&mypixmap);
-	    mygfx->setAlphaType(TQGfx::IgnoreAlpha);
-	    mygfx->stretchBlt(0,0,display_widget->width(),
-			      display_widget->height(),mypixmap.width(),
-			      mypixmap.height());
-	    delete mygfx;
-	}
-    }
-#endif
 }
 
 void TQMoviePrivate::showChanges()
@@ -678,16 +652,6 @@ void TQMovie::pushData(const uchar* data, int length)
 {
     d->receive(data,length);
 }
-
-#ifdef TQ_WS_QWS // ##### Temporary performance experiment
-/*!
-    \internal
-*/
-void TQMovie::setDisplayWidget(TQWidget * w)
-{
-    d->display_widget=w;
-}
-#endif
 
 /*!
     Constructs a TQMovie that reads an image sequence from the given

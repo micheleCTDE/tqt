@@ -171,7 +171,7 @@ protected:
 #endif
 
 private:
-#if defined(TQ_WS_X11) || defined(TQ_WS_QWS)
+#if defined(TQ_WS_X11)
     TQPaintDevice *pdrv;
     int         pid;
 #endif

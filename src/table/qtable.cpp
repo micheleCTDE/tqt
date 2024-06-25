@@ -159,11 +159,6 @@ private:
 
 };
 
-#ifdef _WS_QWS_
-# define NO_LINE_WIDGET
-#endif
-
-
 
 struct TQTablePrivate
 {

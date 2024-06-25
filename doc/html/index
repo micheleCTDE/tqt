@@ -19,7 +19,6 @@
 "About Qt" aboutntqt.html
 "About Unicode" unicode.html
 "About the Visual Studio Integration Plugin" integration.html
-"Adding an accelerated graphics driver to Qt/Embedded" emb-accel.html
 "Advanced use of tool tips" tooltip-example.html
 "All Overviews and HOWTOs" overviews-list.html
 "An Extension Dialog Example" extension-dialog-example.html
@@ -34,7 +33,6 @@
 "Canvas Control" tutorial2-06.html
 "Canvas Example" canvas-example.html
 "Canvas Module" canvas.html
-"Character input in Qt/Embedded" emb-charinput.html
 "Class Inheritance Hierarchy" hierarchy.html
 "Company Information" troll.html
 "Connect the Points" drawlines-example.html
@@ -51,11 +49,9 @@
 "Drag and Drop" dragdrop-example.html
 "Drag and Drop (Simple)" simple_dd-example.html
 "Draw Demo" drawdemo-example.html
-"Enabling the Linux Framebuffer" emb-framebuffer-howto.html
 "Events and Event Filters" eventsandfilters.html
 "File Handling" tutorial2-07.html
 "Font Displayer" qfd-example.html
-"Fonts in Qt/Embedded" emb-fonts.html
 "Format of the QDataStream Operators" datastreamformat.html
 "GNU General Public License" gpl.html
 "Getting Started" motif-walkthrough-1.html
@@ -71,13 +67,11 @@
 "IconView Widget" iconview.html
 "Iconview" iconview-example.html
 "Installation" installation.html
-"Installing Qt/Embedded" emb-install.html
 "Installing Qt/Mac" install-mac.html
 "Installing Qt/Windows" install-win.html
 "Installing Qt/X11" install-x11.html
 "Internationalization" i18n-example.html
 "Introduction" tutorial2-01.html
-"Issues to be aware of when porting Qt/Embedded" embedporting.html
 "Key Features in TQt 3.0" keyfeatures30.html
 "Keyboard Focus Overview" focus.html
 "KeyboardFilter" keyboardfilter.html
@@ -108,7 +102,6 @@
 "Pictures of Most TQt Widgets" pictures.html
 "Popup Widgets" popup-example.html
 "Porting to TQt 3.x" porting.html
-"Porting your applications to Qt/Embedded" emb-porting.html
 "Preparing to Migrate the User Interface" motif-walkthrough-2.html
 "Presenting the GUI" tutorial2-05.html
 "Progress Bar" progressbar-example.html
@@ -275,10 +268,6 @@
 "QApplication::postEvent" ntqapplication.html#postEvent
 "QApplication::processEvents" ntqapplication.html#processEvents
 "QApplication::quit" ntqapplication.html#quit
-"QApplication::qwsDecoration" ntqapplication.html#qwsDecoration
-"QApplication::qwsEventFilter" ntqapplication.html#qwsEventFilter
-"QApplication::qwsSetCustomColors" ntqapplication.html#qwsSetCustomColors
-"QApplication::qwsSetDecoration" ntqapplication.html#qwsSetDecoration
 "QApplication::removeLibraryPath" ntqapplication.html#removeLibraryPath
 "QApplication::removePostedEvent" ntqapplication.html#removePostedEvent
 "QApplication::removePostedEvents" ntqapplication.html#removePostedEvents
@@ -1061,13 +1050,6 @@
 "QContextMenuEvent::state" qcontextmenuevent.html#state
 "QContextMenuEvent::x" qcontextmenuevent.html#x
 "QContextMenuEvent::y" qcontextmenuevent.html#y
-"QCopChannel" qcopchannel.html
-"QCopChannel::channel" qcopchannel.html#channel
-"QCopChannel::isRegistered" qcopchannel.html#isRegistered
-"QCopChannel::receive" qcopchannel.html#receive
-"QCopChannel::received" qcopchannel.html#received
-"QCopChannel::send" qcopchannel.html#send
-"QCopChannel::~QCopChannel" qcopchannel.html#~QCopChannel
 "QCursor" ntqcursor.html
 "QCursor::bitmap" ntqcursor.html#bitmap
 "QCursor::cleanup" ntqcursor.html#cleanup
@@ -1533,24 +1515,6 @@
 "QDir::setSorting" ntqdir.html#setSorting
 "QDir::sorting" ntqdir.html#sorting
 "QDir::~QDir" ntqdir.html#~QDir
-"QDirectPainter" qdirectpainter.html
-"QDirectPainter::depth" qdirectpainter.html#depth
-"QDirectPainter::frameBuffer" qdirectpainter.html#frameBuffer
-"QDirectPainter::height" qdirectpainter.html#height
-"QDirectPainter::lineStep" qdirectpainter.html#lineStep
-"QDirectPainter::numRects" qdirectpainter.html#numRects
-"QDirectPainter::offset" qdirectpainter.html#offset
-"QDirectPainter::rect" qdirectpainter.html#rect
-"QDirectPainter::region" qdirectpainter.html#region
-"QDirectPainter::setAreaChanged" qdirectpainter.html#setAreaChanged
-"QDirectPainter::size" qdirectpainter.html#size
-"QDirectPainter::transformOrientation" qdirectpainter.html#transformOrientation
-"QDirectPainter::width" qdirectpainter.html#width
-"QDirectPainter::xOffset" qdirectpainter.html#xOffset
-"QDirectPainter::yOffset" qdirectpainter.html#yOffset
-"QDirectPainter::~QDirectPainter" qdirectpainter.html#~QDirectPainter
-"QDiskFont::fontDef" qdiskfont.html#fontDef
-"QDiskFont::load" qdiskfont.html#load
 "QDns" ntqdns.html
 "QDns::RecordType" ntqdns.html#RecordType
 "QDns::addresses" ntqdns.html#addresses
@@ -2121,7 +2085,6 @@
 "QFont::pixelSize" ntqfont.html#pixelSize
 "QFont::pointSize" ntqfont.html#pointSize
 "QFont::pointSizeFloat" ntqfont.html#pointSizeFloat
-"QFont::qwsRenderToDisk" ntqfont.html#qwsRenderToDisk
 "QFont::rawMode" ntqfont.html#rawMode
 "QFont::rawName" ntqfont.html#rawName
 "QFont::removeSubstitution" ntqfont.html#removeSubstitution
@@ -2185,11 +2148,6 @@
 "QFontInfo::styleHint" ntqfontinfo.html#styleHint
 "QFontInfo::weight" ntqfontinfo.html#weight
 "QFontInfo::~QFontInfo" ntqfontinfo.html#~QFontInfo
-"QFontManager" qfontmanager.html
-"QFontManager::cleanup" qfontmanager.html#cleanup
-"QFontManager::get" qfontmanager.html#get
-"QFontManager::initialize" qfontmanager.html#initialize
-"QFontManager::~QFontManager" qfontmanager.html#~QFontManager
 "QFontMetrics" ntqfontmetrics.html
 "QFontMetrics::ascent" ntqfontmetrics.html#ascent
 "QFontMetrics::boundingRect" ntqfontmetrics.html#boundingRect
@@ -2513,14 +2471,6 @@
 "QGb18030Codec" ntqgb18030codec.html
 "QGb2312Codec" qgb2312codec.html
 "QGbkCodec" ntqgbkcodec.html
-"QGfxDriverFactory" qgfxdriverfactory.html
-"QGfxDriverFactory::create" qgfxdriverfactory.html#create
-"QGfxDriverFactory::keys" qgfxdriverfactory.html#keys
-"QGfxDriverPlugin" qgfxdriverplugin.html
-"QGfxDriverPlugin::create" qgfxdriverplugin.html#create
-"QGfxDriverPlugin::keys" qgfxdriverplugin.html#keys
-"QGfxDriverPlugin::~QGfxDriverPlugin" qgfxdriverplugin.html#~QGfxDriverPlugin
-"QGfxRaster::vline" qgfxraster.html#vline
 "QGrid" ntqgrid.html
 "QGrid::setSpacing" ntqgrid.html#setSpacing
 "QGridLayout" qgridlayout.html
@@ -3222,13 +3172,6 @@
 "QIntValidator::~QIntValidator" qintvalidator.html#~QIntValidator
 "QJisCodec" ntqjiscodec.html
 "QJisCodec::mimeName" ntqjiscodec.html#mimeName
-"QKbdDriverFactory" qkbddriverfactory.html
-"QKbdDriverFactory::create" qkbddriverfactory.html#create
-"QKbdDriverFactory::keys" qkbddriverfactory.html#keys
-"QKbdDriverPlugin" qkbddriverplugin.html
-"QKbdDriverPlugin::create" qkbddriverplugin.html#create
-"QKbdDriverPlugin::keys" qkbddriverplugin.html#keys
-"QKbdDriverPlugin::~QKbdDriverPlugin" qkbddriverplugin.html#~QKbdDriverPlugin
 "QKeyEvent" qkeyevent.html
 "QKeyEvent::accept" qkeyevent.html#accept
 "QKeyEvent::ascii" qkeyevent.html#ascii
@@ -3803,12 +3746,6 @@
 "QLocale::toULong" ntqlocale.html#toULong
 "QLocale::toULongLong" ntqlocale.html#toULongLong
 "QLocale::toUShort" ntqlocale.html#toUShort
-"QLock::Type" qlock.html#Type
-"QLock::isValid" qlock.html#isValid
-"QLock::lock" qlock.html#lock
-"QLock::locked" qlock.html#locked
-"QLock::unlock" qlock.html#unlock
-"QLock::~QLock" qlock.html#~QLock
 "QMacMime" qmacmime.html
 "QMacMime::all" qmacmime.html#all
 "QMacMime::canConvert" qmacmime.html#canConvert
@@ -4121,13 +4058,6 @@
 "QMotifWidget" qmotifwidget.html
 "QMotifWidget::motifWidget" qmotifwidget.html#motifWidget
 "QMotifWidget::~QMotifWidget" qmotifwidget.html#~QMotifWidget
-"QMouseDriverFactory" qmousedriverfactory.html
-"QMouseDriverFactory::create" qmousedriverfactory.html#create
-"QMouseDriverFactory::keys" qmousedriverfactory.html#keys
-"QMouseDriverPlugin" qmousedriverplugin.html
-"QMouseDriverPlugin::create" qmousedriverplugin.html#create
-"QMouseDriverPlugin::keys" qmousedriverplugin.html#keys
-"QMouseDriverPlugin::~QMouseDriverPlugin" qmousedriverplugin.html#~QMouseDriverPlugin
 "QMouseEvent" qmouseevent.html
 "QMouseEvent::accept" qmouseevent.html#accept
 "QMouseEvent::button" qmouseevent.html#button
@@ -5128,62 +5058,11 @@
 "QRegion::translate" ntqregion.html#translate
 "QRegion::unite" ntqregion.html#unite
 "QRegion::~QRegion" ntqregion.html#~QRegion
-"QRenderedFont::ascent" qrenderedfont.html#ascent
-"QRenderedFont::descent" qrenderedfont.html#descent
-"QRenderedFont::leftBearing" qrenderedfont.html#leftBearing
-"QRenderedFont::maxWidth" qrenderedfont.html#maxWidth
-"QRenderedFont::minLeftBearing" qrenderedfont.html#minLeftBearing
-"QRenderedFont::minRightBearing" qrenderedfont.html#minRightBearing
-"QRenderedFont::rightBearing" qrenderedfont.html#rightBearing
-"QRenderedFont::width" qrenderedfont.html#width
-"QRenderedFont::~QRenderedFont" qrenderedfont.html#~QRenderedFont
 "QResizeEvent" qresizeevent.html
 "QResizeEvent::oldSize" qresizeevent.html#oldSize
 "QResizeEvent::size" qresizeevent.html#size
 "QSGIStyle" ntqsgistyle.html
 "QSGIStyle::~QSGIStyle" ntqsgistyle.html#~QSGIStyle
-"QScreen" qscreen.html
-"QScreen::alloc" qscreen.html#alloc
-"QScreen::base" qscreen.html#base
-"QScreen::blank" qscreen.html#blank
-"QScreen::cache" qscreen.html#cache
-"QScreen::clut" qscreen.html#clut
-"QScreen::connect" qscreen.html#connect
-"QScreen::createGfx" qscreen.html#createGfx
-"QScreen::depth" qscreen.html#depth
-"QScreen::deviceHeight" qscreen.html#deviceHeight
-"QScreen::deviceWidth" qscreen.html#deviceWidth
-"QScreen::disconnect" qscreen.html#disconnect
-"QScreen::height" qscreen.html#height
-"QScreen::initCursor" qscreen.html#initCursor
-"QScreen::initDevice" qscreen.html#initDevice
-"QScreen::isInterlaced" qscreen.html#isInterlaced
-"QScreen::isTransformed" qscreen.html#isTransformed
-"QScreen::lastOp" qscreen.html#lastOp
-"QScreen::linestep" qscreen.html#linestep
-"QScreen::mapFromDevice" qscreen.html#mapFromDevice
-"QScreen::mapToDevice" qscreen.html#mapToDevice
-"QScreen::numCols" qscreen.html#numCols
-"QScreen::onCard" qscreen.html#onCard
-"QScreen::opType" qscreen.html#opType
-"QScreen::pixelType" qscreen.html#pixelType
-"QScreen::pixmapDepth" qscreen.html#pixmapDepth
-"QScreen::pixmapLinestepAlignment" qscreen.html#pixmapLinestepAlignment
-"QScreen::pixmapOffsetAlignment" qscreen.html#pixmapOffsetAlignment
-"QScreen::restore" qscreen.html#restore
-"QScreen::save" qscreen.html#save
-"QScreen::screenGfx" qscreen.html#screenGfx
-"QScreen::screenSize" qscreen.html#screenSize
-"QScreen::set" qscreen.html#set
-"QScreen::setDirty" qscreen.html#setDirty
-"QScreen::setMode" qscreen.html#setMode
-"QScreen::shutdownDevice" qscreen.html#shutdownDevice
-"QScreen::supportsDepth" qscreen.html#supportsDepth
-"QScreen::totalSize" qscreen.html#totalSize
-"QScreen::transformOrientation" qscreen.html#transformOrientation
-"QScreen::uncache" qscreen.html#uncache
-"QScreen::width" qscreen.html#width
-"QScreen::~QScreen" qscreen.html#~QScreen
 "QScrollBar" ntqscrollbar.html
 "QScrollBar::doAutoRepeat" ntqscrollbar.html#doAutoRepeat
 "QScrollBar::draggingSlider" ntqscrollbar.html#draggingSlider
@@ -7370,84 +7249,6 @@
 "QWMatrix::shear" ntqwmatrix.html#shear
 "QWMatrix::transformationMode" ntqwmatrix.html#transformationMode
 "QWMatrix::translate" ntqwmatrix.html#translate
-"QWSDecoration" qwsdecoration.html
-"QWSDecoration::Region" qwsdecoration.html#Region
-"QWSDecoration::close" qwsdecoration.html#close
-"QWSDecoration::maximize" qwsdecoration.html#maximize
-"QWSDecoration::menu" qwsdecoration.html#menu
-"QWSDecoration::minimize" qwsdecoration.html#minimize
-"QWSDecoration::paint" qwsdecoration.html#paint
-"QWSDecoration::paintButton" qwsdecoration.html#paintButton
-"QWSDecoration::region" qwsdecoration.html#region
-"QWSDecoration::~QWSDecoration" qwsdecoration.html#~QWSDecoration
-"QWSInputMethod" qwsinputmethod.html
-"QWSInputMethod::filter" qwsinputmethod.html#filter
-"QWSInputMethod::reset" qwsinputmethod.html#reset
-"QWSInputMethod::sendIMEvent" qwsinputmethod.html#sendIMEvent
-"QWSInputMethod::setFont" qwsinputmethod.html#setFont
-"QWSInputMethod::setMicroFocus" qwsinputmethod.html#setMicroFocus
-"QWSInputMethod::~QWSInputMethod" qwsinputmethod.html#~QWSInputMethod
-"QWSKeyboardHandler" qwskeyboardhandler.html
-"QWSKeyboardHandler::processKeyEvent" qwskeyboardhandler.html#processKeyEvent
-"QWSKeyboardHandler::~QWSKeyboardHandler" qwskeyboardhandler.html#~QWSKeyboardHandler
-"QWSMouseHandler" qwsmousehandler.html
-"QWSMouseHandler::calibrate" qwsmousehandler.html#calibrate
-"QWSMouseHandler::clearCalibration" qwsmousehandler.html#clearCalibration
-"QWSMouseHandler::limitToScreen" qwsmousehandler.html#limitToScreen
-"QWSMouseHandler::mouseChanged" qwsmousehandler.html#mouseChanged
-"QWSMouseHandler::pos" qwsmousehandler.html#pos
-"QWSMouseHandler::~QWSMouseHandler" qwsmousehandler.html#~QWSMouseHandler
-"QWSServer" qwsserver.html
-"QWSServer::GUIMode" qwsserver.html#GUIMode
-"QWSServer::ServerFlags" qwsserver.html#ServerFlags
-"QWSServer::WindowEvent" qwsserver.html#WindowEvent
-"QWSServer::clientWindows" qwsserver.html#clientWindows
-"QWSServer::closeKeyboard" qwsserver.html#closeKeyboard
-"QWSServer::closeMouse" qwsserver.html#closeMouse
-"QWSServer::enablePainting" qwsserver.html#enablePainting
-"QWSServer::isCursorVisible" qwsserver.html#isCursorVisible
-"QWSServer::keyMap" qwsserver.html#keyMap
-"QWSServer::keyboardHandler" qwsserver.html#keyboardHandler
-"QWSServer::manager" qwsserver.html#manager
-"QWSServer::mouseHandler" qwsserver.html#mouseHandler
-"QWSServer::newChannel" qwsserver.html#newChannel
-"QWSServer::openKeyboard" qwsserver.html#openKeyboard
-"QWSServer::openMouse" qwsserver.html#openMouse
-"QWSServer::refresh" qwsserver.html#refresh
-"QWSServer::removedChannel" qwsserver.html#removedChannel
-"QWSServer::screenSaverActivate" qwsserver.html#screenSaverActivate
-"QWSServer::screenSaverActive" qwsserver.html#screenSaverActive
-"QWSServer::sendIMEvent" qwsserver.html#sendIMEvent
-"QWSServer::sendKeyEvent" qwsserver.html#sendKeyEvent
-"QWSServer::setCursorVisible" qwsserver.html#setCursorVisible
-"QWSServer::setDefaultKeyboard" qwsserver.html#setDefaultKeyboard
-"QWSServer::setDefaultMouse" qwsserver.html#setDefaultMouse
-"QWSServer::setDesktopBackground" qwsserver.html#setDesktopBackground
-"QWSServer::setKeyboardFilter" qwsserver.html#setKeyboardFilter
-"QWSServer::setKeyboardHandler" qwsserver.html#setKeyboardHandler
-"QWSServer::setMaxWindowRect" qwsserver.html#setMaxWindowRect
-"QWSServer::setScreenSaverInterval" qwsserver.html#setScreenSaverInterval
-"QWSServer::setScreenSaverIntervals" qwsserver.html#setScreenSaverIntervals
-"QWSServer::setWindowRegion" qwsserver.html#setWindowRegion
-"QWSServer::windowAt" qwsserver.html#windowAt
-"QWSServer::windowEvent" qwsserver.html#windowEvent
-"QWSServer::~QWSServer" qwsserver.html#~QWSServer
-"QWSWindow" qwswindow.html
-"QWSWindow::allocation" qwswindow.html#allocation
-"QWSWindow::caption" qwswindow.html#caption
-"QWSWindow::client" qwswindow.html#client
-"QWSWindow::hide" qwswindow.html#hide
-"QWSWindow::isFullyObscured" qwswindow.html#isFullyObscured
-"QWSWindow::isPartiallyObscured" qwswindow.html#isPartiallyObscured
-"QWSWindow::isVisible" qwswindow.html#isVisible
-"QWSWindow::lower" qwswindow.html#lower
-"QWSWindow::name" qwswindow.html#name
-"QWSWindow::raise" qwswindow.html#raise
-"QWSWindow::requested" qwswindow.html#requested
-"QWSWindow::setActiveWindow" qwswindow.html#setActiveWindow
-"QWSWindow::show" qwswindow.html#show
-"QWSWindow::winId" qwswindow.html#winId
-"QWSWindow::~QWSWindow" qwswindow.html#~QWSWindow
 "QWaitCondition" ntqwaitcondition.html
 "QWaitCondition::wait" ntqwaitcondition.html#wait
 "QWaitCondition::wakeAll" ntqwaitcondition.html#wakeAll
@@ -7658,7 +7459,6 @@
 "TQWidget::polish" tqwidget.html#polish
 "TQWidget::pos" tqwidget.html#pos
 "TQWidget::pos" tqwidget.html#pos-prop
-"TQWidget::qwsEvent" tqwidget.html#qwsEvent
 "TQWidget::raise" tqwidget.html#raise
 "TQWidget::rect" tqwidget.html#rect
 "TQWidget::rect" tqwidget.html#rect-prop
@@ -8009,11 +7809,6 @@
 "Qt's Classes" classes.html
 "Qt's Main Classes" mainclasses.html
 "Qt's Tools" tools-list.html
-"Qt/Embedded Performance Tuning" emb-performance.html
-"Qt/Embedded Pointer Handling" emb-pointer.html
-"Qt/Embedded Virtual Framebuffer" emb-tqvfb.html
-"Qt/Embedded as a VNC Server" emb-vnc.html
-"Qt/Embedded environment variables" emb-envvars.html
 "Qt/Mac Issues" mac-differences.html
 "Qt/Mac is Mac OS X Native" qtmac-as-native.html
 "TQt::AlignmentFlags" ntqt.html#AlignmentFlags
@@ -8054,7 +7849,6 @@
 "Replacing the View Widget" motif-walkthrough-8.html
 "Richtext" richtext-example.html
 "Rot13" rot-example.html
-"Running Qt/Embedded applications" emb-running.html
 "SQL Module" sql.html
 "SQL Module - Drivers" sql-driver.html
 "SQL Table" sqltable-example.html
@@ -8087,10 +7881,8 @@
 "Thanks!" credits.html
 "The 'Big Picture'" tutorial2-02.html
 "The Coordinate System" coordsys.html
-"The Feature Definition File" emb-features.html
 "The Project File" tutorial2-10.html
 "The TQt FAQ" faq.html
-"The Qt/Embedded-specific classes" emb-classes.html
 "Themes (Styles)" themes-example.html
 "Thread Support in Qt" threads.html
 "Tic Tac Toe" tictac-example.html
@@ -8142,7 +7934,6 @@
 "i18n" i18n.html
 "images" images.html
 "io" io.html
-"maketqpf" maketqpf.html
 "misc" misc.html
 "motif-examples" motif-examples.html
 "multimedia" multimedia.html
@@ -8290,7 +8081,6 @@
 "qstrnicmp" ntqcstring.html#qstrnicmp
 "qt_find_obj_child" tqobject.html#qt_find_obj_child
 "qtl" ntqtl.html
-"qws" qws.html
 "shared" shared.html
 "sql-examples" sql-examples.html
 "step-by-step-examples" step-by-step-examples.html

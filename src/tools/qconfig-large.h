@@ -8,8 +8,6 @@
 #define TQT_NO_IMAGEIO_PPM
 #define TQT_NO_ASYNC_IO
 #define TQT_NO_ASYNC_IMAGE_IO
-/* #define TQT_NO_FREETYPE */
-#define TQT_NO_BDF
 //#define TQT_NO_FONTDATABASE
 #define TQT_NO_TRANSLATION
 #define TQT_NO_DRAGANDDROP

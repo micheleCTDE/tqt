@@ -62,7 +62,7 @@
 #    include <fenv.h>
 #endif
 
-#if !defined( TQWS ) && defined( Q_OS_MAC )
+#if defined( Q_OS_MAC )
 #   include <Carbon/Carbon.h>
 #endif
 
@@ -1849,7 +1849,7 @@ const char* TQLocalePrivate::systemLocaleName()
     static TQCString lang;
     lang = getenv( "LANG" );
 
-#if !defined( TQWS ) && defined( Q_OS_MAC )
+#if defined( Q_OS_MAC )
     if ( !lang.isEmpty() )
         return lang;
 

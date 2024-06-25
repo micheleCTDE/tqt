@@ -1,7 +1,6 @@
 # TQt project file
 TEMPLATE	= lib
 TARGET		= qt
-embedded:TARGET	= qte
 VERSION		= 3.5
 DESTDIR		= $$QMAKE_LIBDIR_TQT
 DLLDESTDIR	= ../bin
@@ -39,7 +38,6 @@ WORKSPACE_CPP	= workspace
 INPUTMETHOD_CPP	= inputmethod
 XML_CPP	        = xml
 STYLES_CPP	= styles
-EMBEDDED_CPP	= embedded
 
 win32 {
 	contains(QT_PRODUCT,qt-internal) {
@@ -100,7 +98,7 @@ unix {
         INPUTMETHOD_H 	= $$INPUTMETHOD_CPP
 	XML_H		= $$XML_CPP
 	STYLES_H	= $$STYLES_CPP
-	!embedded:!mac:CONFIG	   += x11 x11inc
+	!mac:CONFIG	   += x11 x11inc
 }
 
 aix-g++ {
@@ -108,19 +106,13 @@ aix-g++ {
 	QMAKE_CXXFLAGS += -mminimal-toc
 }
 
-embedded {
-	EMBEDDED_H	= $$EMBEDDED_CPP
-}
-
 DEPENDPATH += ;$$NETWORK_H;$$KERNEL_H;$$WIDGETS_H;$$INPUTMETHOD_H;$$SQL_H;$$TABLE_H;$$DIALOGS_H;
 DEPENDPATH += $$OPENGL_H;$$TOOLS_H;$$CODECS_H;$$WORKSPACE_H;$$XML_H;
 DEPENDPATH += $$CANVAS_H;$$STYLES_H
-embedded:DEPENDPATH += ;$$EMBEDDED_H
 
 thread {
 	!win32-borland:TARGET = tqt-mt
 	win32-borland:TARGET = qtmt
-	embedded:TARGET = qte-mt
 	DEFINES += TQT_THREAD_SUPPORT
 }
 
@@ -139,7 +131,6 @@ include($$KERNEL_CPP/qt_compat.pri)
 x11:include($$KERNEL_CPP/qt_x11.pri)
 mac:include($$KERNEL_CPP/qt_mac.pri)
 win32:include($$KERNEL_CPP/qt_win.pri)
-embedded:include($$KERNEL_CPP/qt_qws.pri)
 
 #modules
 include($$KERNEL_CPP/qt_kernel.pri)
@@ -157,7 +148,6 @@ include($$KERNEL_CPP/qt_gfx.pri)
 include($$TOOLS_CPP/qt_tools.pri)
 include($$CODECS_CPP/qt_codecs.pri)
 include($$STYLES_CPP/qt_styles.pri)
-embedded:include($$EMBEDDED_CPP/qt_embedded.pri)
 
 # qconfig.cpp
 exists($$QT_BUILD_TREE/src/tools/qconfig.cpp) {

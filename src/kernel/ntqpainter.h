@@ -53,7 +53,6 @@
 #include "ntqwmatrix.h"
 #endif // QT_H
 
-class TQGfx;
 class TQTextCodec;
 class TQTextParag;
 class TQPaintDevice;
@@ -62,10 +61,6 @@ class TQTextItem;
 class TQMacSavedPortInfo;
 #endif
 class TQPainterPrivate;
-
-#if defined(TQ_WS_QWS)
-class TQScreen;
-#endif
 
 class TQ_EXPORT TQPainter : public TQt
 {
@@ -81,13 +76,6 @@ public:
     bool	begin( const TQPaintDevice *, const TQWidget *, bool unclipped = FALSE );
     bool	end();
     TQPaintDevice *device() const;
-
-#ifdef TQ_WS_QWS
-    TQGfx * internalGfx();
-#ifdef QT_QWS_EXPERIMENTAL_SCREENPAINTER
-    bool begin(TQScreen *screen);
-#endif
-#endif
 
     static void redirect( TQPaintDevice *pdev, TQPaintDevice *replacement );
     static TQPaintDevice *redirect( TQPaintDevice *pdev );
@@ -410,10 +398,6 @@ protected:
     friend const TQRegion &qt_mac_update_painter(TQPainter *, bool);
     friend class TQFontEngineMac;
     friend class TQMacPainter;
-#elif defined(TQ_WS_QWS)
-    friend class TQFontEngine;
-    TQGfx * gfx;
-    friend void qwsUpdateActivePainters();
 #endif
     friend class TQFontMetrics;
     friend class TQFontInfo;
@@ -710,12 +694,5 @@ inline TQRect TQPainter::boundingRect( int x, int y, int w, int h, int tf,
     TQRect r(x, y, w, h);
     return boundingRect( r, tf, str, len, i );
 }
-
-#if defined(TQ_WS_QWS)
-inline TQGfx * TQPainter::internalGfx()
-{
-    return gfx;
-}
-#endif
 
 #endif // TQPAINTER_H

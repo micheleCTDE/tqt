@@ -292,10 +292,7 @@
 /* can we just compare the structures? */
 #    define TQ_FULL_TEMPLATE_INSTANTIATION_MEMCMP
 /* these are not useful to our customers */
-#    define QT_QWS_NO_SHM
-#    define TQT_NO_QWS_MULTIPROCESS
 #    define TQT_NO_SQL
-#    define TQT_NO_QWS_CURSOR
 #  endif
 
 #elif defined(__GNUC__)
@@ -556,7 +553,6 @@
 
      MACX	- Mac OS X
      MAC9	- Mac OS 9
-     TQWS	- TQt/Embedded
      WIN32	- Windows
      X11	- X Window System
      PM		- unsupported
@@ -579,10 +575,7 @@
 #  define TQ_WS_PM
 #  error "TQt does not work with OS/2 Presentation Manager or Workplace Shell"
 #elif defined(Q_OS_UNIX)
-#  if defined(TQWS)
-#    define TQ_WS_QWS
-#    define TQT_NO_QWS_IM
-#  elif defined(Q_OS_MACX)
+#  if defined(Q_OS_MACX)
 #    define TQ_WS_MACX
 #  else
 #    define TQ_WS_X11
@@ -596,7 +589,7 @@
 #  define TQ_WS_WIN
 #endif
 
-#if (defined(TQ_WS_MAC9) || defined(TQ_WS_MACX)) && !defined(TQ_WS_QWS) && !defined(TQ_WS_X11)
+#if (defined(TQ_WS_MAC9) || defined(TQ_WS_MACX)) && !defined(TQ_WS_X11)
 #  define TQ_WS_MAC
 #endif
 
@@ -812,10 +805,6 @@ class TQString;
 #  ifndef TQMAC_QMENUBAR_NO_EVENT
 #    define TQMAC_QMENUBAR_NO_EVENT
 #  endif
-#endif
-
-#if !defined(TQ_WS_QWS) && !defined(TQT_NO_COP)
-#  define TQT_NO_COP
 #endif
 
 #ifndef QT_H

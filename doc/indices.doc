@@ -765,13 +765,6 @@ These classes are relevant to threaded applications.
 These classes are relevant to XML users.
 */
 
-/*! \defgroup qws
-
-\title Qt/Embedded
-
-These classes are relevant to Qt/Embedded users.
-*/
-
 /*! \defgroup text
 
 \title Text Related Classes

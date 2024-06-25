@@ -48,7 +48,6 @@
 #include "ntqnamespace.h"
 #endif // QT_H
 
-class TQGfx;
 class TQPixmapPrivate;
 
 #if defined(TQ_WS_WIN)
@@ -164,13 +163,7 @@ public:
     void	freeCell( bool = FALSE );
 #endif
 
-#if defined(TQ_WS_QWS)
-    virtual TQGfx * graphicsContext(bool clip_children=TRUE) const;
-    virtual unsigned char * scanLine(int) const;
-    virtual int bytesPerLine() const;
-    TQRgb * clut() const;
-    int numCols() const;
-#elif defined(TQ_WS_X11)
+#if defined(TQ_WS_X11)
     static int x11SetDefaultScreen( int screen );
     void x11SetScreen( int screen );
 #endif
@@ -218,13 +211,6 @@ protected:
 #elif defined(TQ_WS_MAC)
 	ColorTable *clut;
 	TQPixmap *alphapm;
-#elif defined(TQ_WS_QWS)
-	int id; // ### should use TQPaintDevice::hd, since it is there
-	TQRgb * clut;
-	int numcols;
-	int rw;
-	int rh;
-	bool hasAlpha;
 #endif
 	Optimization optim;
 #if defined(TQ_WS_WIN)

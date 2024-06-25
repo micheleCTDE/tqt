@@ -132,8 +132,6 @@ public:
     TQCursor( HANDLE );
 #elif defined(TQ_WS_MAC)
     HANDLE handle() const;
-#elif defined(TQ_WS_QWS)
-    HANDLE	  handle()  const;
 #endif
 
     static TQPoint pos();

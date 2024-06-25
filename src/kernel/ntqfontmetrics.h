@@ -46,10 +46,6 @@
 #include "ntqrect.h"
 #endif // QT_H
 
-#ifdef TQ_WS_QWS
-class TQFontEngine;
-#endif
-
 class TQTextCodec;
 class TQTextParag;
 

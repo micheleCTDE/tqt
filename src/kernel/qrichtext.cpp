@@ -102,8 +102,6 @@ static inline int scale( int value, TQPainter *painter )
 	ReleaseDC( 0, hdc );
 #elif defined (TQ_WS_MAC)
 	value = value * metrics.logicalDpiY() / 75; // ##### FIXME
-#elif defined (TQ_WS_QWS)
-	value = value * metrics.logicalDpiY() / 75;
 #endif
     }
     return value;

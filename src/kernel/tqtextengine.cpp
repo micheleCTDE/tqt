@@ -875,7 +875,7 @@ static void calcLineBreaks(const TQString &str, TQCharAttributes *charAttributes
     }
 }
 
-#if defined( TQ_WS_X11 ) || defined ( TQ_WS_QWS )
+#if defined( TQ_WS_X11 )
 # include "tqtextengine_unix.cpp"
 #elif defined( TQ_WS_WIN )
 # include "tqtextengine_win.cpp"

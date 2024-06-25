@@ -427,9 +427,8 @@ public:
 	Key_Direction_L = 0x1059,
 	Key_Direction_R = 0x1060,
 
-	// International input method support (X keycode - 0xEE00, the
-	// definition follows TQt/Embedded 2.3.7) Only interesting if
-	// you are writing your own input method
+	// International input method support (X keycode - 0xEE00).
+	// Only interesting if you are writing your own input method
         
 	// International & multi-key character composition
 	Key_Multi_key           = 0x1120,  // Multi-key character compose
@@ -1013,8 +1012,6 @@ public:
     typedef void *HANDLE;
 #elif defined(TQ_WS_X11)
     typedef unsigned long HANDLE;
-#elif defined(TQ_WS_QWS)
-    typedef void * HANDLE;
 #endif
 };
 

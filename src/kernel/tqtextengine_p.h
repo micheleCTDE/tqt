@@ -86,7 +86,7 @@ struct glyph_metrics_t
     int yoff;
 };
 
-#if defined( TQ_WS_X11 ) || defined ( TQ_WS_QWS )
+#if defined( TQ_WS_X11 )
 typedef unsigned short glyph_t;
 
 struct qoffset_t {

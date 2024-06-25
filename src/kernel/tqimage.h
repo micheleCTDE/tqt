@@ -83,11 +83,6 @@ public:
     TQImage( uchar* data, int w, int h, int depth,
 		TQRgb* colortable, int numColors,
 		Endian bitOrder );
-#ifdef TQ_WS_QWS
-    TQImage( uchar* data, int w, int h, int depth, int pbl,
-		TQRgb* colortable, int numColors,
-		Endian bitOrder );
-#endif
     TQImage( const TQImage & );
    ~TQImage();
 
@@ -128,10 +123,6 @@ public:
     TQRgb       *colorTable()	const;
     int		numBytes()	const;
     int		bytesPerLine()	const;
-
-#ifdef TQ_WS_QWS
-    TQGfx * graphicsContext();
-#endif
 
     bool	create( int width, int height, int depth, int numColors=0,
 			Endian bitOrder=IgnoreEndian );
