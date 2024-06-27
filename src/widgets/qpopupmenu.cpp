@@ -47,15 +47,15 @@
 #include "ntqapplication.h"
 #include "ntqpixmap.h"
 #include "ntqpixmapcache.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqwhatsthis.h"
 #include "tqobjectlist.h"
 #include "ntqguardedptr.h"
 #include "qeffects_p.h"
 #include "ntqcursor.h"
 #include "tqstyle.h"
-#include "ntqtimer.h"
-#include "ntqdatetime.h"
+#include "tqtimer.h"
+#include "tqdatetime.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"
 #endif

@@ -42,7 +42,7 @@
 #include <ntqregexp.h>
 #include "arghintwidget.h"
 #include <ntqsizegrip.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 
 static TQColor getColor( const TQString &type )
 {

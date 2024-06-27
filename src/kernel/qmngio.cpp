@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 
 #ifndef TQT_NO_IMAGEIO_MNG
 

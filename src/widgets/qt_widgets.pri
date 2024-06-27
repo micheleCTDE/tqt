@@ -58,7 +58,7 @@ widgets {
 		  $$WIDGETS_H/ntqwhatsthis.h \
 		  $$WIDGETS_H/tqwidgetstack.h \
 		  $$WIDGETS_H/ntqaction.h \
-		  $$WIDGETS_H/ntqdatetimeedit.h \
+		  $$WIDGETS_H/tqdatetimeedit.h \
 		  $$WIDGETS_H/tqtextview.h \
 		  $$WIDGETS_H/tqtextbrowser.h \
 		  $$WIDGETS_H/tqtextedit.h \
@@ -120,7 +120,7 @@ widgets {
 		  $$WIDGETS_CPP/qwhatsthis.cpp \
 		  $$WIDGETS_CPP/tqwidgetstack.cpp \
 		  $$WIDGETS_CPP/qaction.cpp \
-		  $$WIDGETS_CPP/qdatetimeedit.cpp \
+		  $$WIDGETS_CPP/tqdatetimeedit.cpp \
 		  $$WIDGETS_CPP/qeffects.cpp \
 		  $$WIDGETS_CPP/tqtextview.cpp \
 		  $$WIDGETS_CPP/tqtextbrowser.cpp \

@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqobject.h"
 #include "ntqsignal.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #endif // QT_H
 
 #ifndef TQT_NO_ASYNC_IO

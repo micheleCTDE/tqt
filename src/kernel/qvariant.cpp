@@ -59,7 +59,7 @@
 #include "ntqpointarray.h"
 #include "ntqbitmap.h"
 #include "ntqcursor.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "ntqsizepolicy.h"
 #include "ntqshared.h"
 #include "ntqbitarray.h"

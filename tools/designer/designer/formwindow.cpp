@@ -56,7 +56,7 @@
 #include <ntqpen.h>
 #include <ntqlabel.h>
 #include <tqobjectlist.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqapplication.h>
 #include <ntqlayout.h>
 #include <ntqspinbox.h>

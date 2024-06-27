@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqdatetimeedit.h"
+#include "tqdatetimeedit.h"
 
 #ifndef TQT_NO_DATETIMEEDIT
 
@@ -845,7 +845,7 @@ public:
 
 
 /*!
-    \class TQDateEdit ntqdatetimeedit.h
+    \class TQDateEdit tqdatetimeedit.h
     \brief The TQDateEdit class provides a date editor.
 
     \ingroup advanced
@@ -1781,7 +1781,7 @@ public:
 };
 
 /*!
-    \class TQTimeEdit ntqdatetimeedit.h
+    \class TQTimeEdit tqdatetimeedit.h
     \brief The TQTimeEdit class provides a time editor.
 
     \ingroup advanced
@@ -2600,7 +2600,7 @@ public:
 };
 
 /*!
-    \class TQDateTimeEdit ntqdatetimeedit.h
+    \class TQDateTimeEdit tqdatetimeedit.h
     \brief The TQDateTimeEdit class combines a TQDateEdit and TQTimeEdit
     widget into a single widget for editing datetimes.
 
@@ -2837,6 +2837,6 @@ bool TQDateTimeEdit::autoAdvance() const
     datetime.
 */
 
-#include "qdatetimeedit.moc"
+#include "tqdatetimeedit.moc"
 
 #endif

@@ -26,7 +26,7 @@
 #include <ntqapplication.h>
 #include <ntqbitmap.h>
 #include <ntqcursor.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <ntqglobal.h>
 #include <tqimage.h>
 #include <ntqmetaobject.h>  // All moc genereated code has this include
@@ -38,7 +38,7 @@
 #include <tqstring.h>
 #include <tqstringlist.h>
 #include <tqstyle.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <tqwidget.h>
 
 #include <limits.h>

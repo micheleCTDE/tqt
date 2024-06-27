@@ -67,7 +67,7 @@
 #include "ntqapplication.h"
 #include "ntqeventloop.h"
 #include "ntqbitmap.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "ntqdragobject.h"
 #include "ntqbuffer.h"
 #include "tqtextcodec.h"

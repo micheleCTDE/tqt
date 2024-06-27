@@ -12,7 +12,7 @@
 #include <tqtextstream.h>
 #include <ntqsocket.h>
 #include <ntqdns.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqapplication.h>
 #include <ntqmessagebox.h>
 #include <ntqregexp.h>

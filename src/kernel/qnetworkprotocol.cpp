@@ -44,7 +44,7 @@
 
 #include "ntqlocalfs.h"
 #include "ntqurloperator.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "tqmap.h"
 #include "tqptrqueue.h"
 

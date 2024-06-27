@@ -71,13 +71,13 @@ distributed with TQt.
 #include &lt;<a href="qlineedit-h.html">ntqlineedit.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
-#include &lt;<a href="qtimer-h.html">ntqtimer.h</a>&gt;
+#include &lt;<a href="tqtimer-h.html">tqtimer.h</a>&gt;
 
 
 void Distributor::init()
 {
-    timer = new <a href="ntqtimer.html">TQTimer</a>( this );
-<a name="x2672"></a>    connect( timer, TQ_SIGNAL(<a href="ntqtimer.html#timeout">timeout</a>()), TQ_SLOT(checkLibData()) );
+    timer = new <a href="tqtimer.html">TQTimer</a>( this );
+<a name="x2672"></a>    connect( timer, TQ_SIGNAL(<a href="tqtimer.html#timeout">timeout</a>()), TQ_SLOT(checkLibData()) );
 
     cancelButton()-&gt;setAutoDefault( FALSE );
     backButton()-&gt;setAutoDefault( FALSE );
@@ -142,7 +142,7 @@ void Distributor::checkLibFilename( const <a href="tqstring.html">TQString</a> &
 <a name="x2661"></a>    if ( ! filename.<a href="tqstring.html#isEmpty">isEmpty</a>() &amp;&amp; fileinfo.<a href="ntqfileinfo.html#exists">exists</a>() &amp;&amp;
 <a name="x2665"></a><a name="x2663"></a>         fileinfo.<a href="ntqfileinfo.html#isReadable">isReadable</a>() &amp;&amp; fileinfo.<a href="ntqfileinfo.html#isWritable">isWritable</a>() &amp;&amp;
 <a name="x2664"></a><a name="x2662"></a>         fileinfo.<a href="ntqfileinfo.html#isFile">isFile</a>() &amp;&amp; !fileinfo.<a href="ntqfileinfo.html#isSymLink">isSymLink</a>() )
-<a name="x2671"></a>        timer-&gt;<a href="ntqtimer.html#start">start</a>( 500, TRUE );
+<a name="x2671"></a>        timer-&gt;<a href="tqtimer.html#start">start</a>( 500, TRUE );
 }
 
 void Distributor::browseLibFilename()

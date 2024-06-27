@@ -38,7 +38,7 @@
 **********************************************************************/
 
 #include "tqsqlcachedresult.h"
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 
 #ifndef TQT_NO_SQL
 static const uint initial_cache_size = 128;

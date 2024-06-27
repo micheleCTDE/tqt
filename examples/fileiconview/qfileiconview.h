@@ -15,7 +15,7 @@
 #include <tqstring.h>
 #include <ntqfileinfo.h>
 #include <ntqdir.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <tqiconview.h>
 
 class TQtFileIconView;

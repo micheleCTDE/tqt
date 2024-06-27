@@ -77,12 +77,12 @@
 #include <ntqwhatsthis.h>
 #include <ntqaccel.h>
 #include <ntqworkspace.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqdragobject.h>
 #include <tqdom.h>
 #include <ntqprocess.h>
 #include <tqstyle.h>
-#include <ntqdatetimeedit.h>
+#include <tqdatetimeedit.h>
 #include <ntqassistantclient.h>
 #include <ntqdrawutil.h>
 #include <ntqmultilineedit.h> // FIXME: obsolete

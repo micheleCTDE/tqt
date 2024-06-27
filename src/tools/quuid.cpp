@@ -401,7 +401,7 @@ TQUuid TQUuid::createUuid()
     return TQUuid(uuid_string);
 }
 #else // !Q_OS_LINUX
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "stdlib.h" // For srand/rand
 TQUuid TQUuid::createUuid()
 {

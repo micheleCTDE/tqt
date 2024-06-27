@@ -39,7 +39,7 @@
 #include <ntqapplication.h>
 #include "completion.h"
 #include <designerinterface.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 
 EditorInterfaceImpl::EditorInterfaceImpl()
     : EditorInterface(), viewManager( 0 ), dIface( 0 )

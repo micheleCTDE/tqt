@@ -54,7 +54,7 @@
 #include "ntqcleanuphandler.h"
 #include "../kernel/qinternal_p.h"
 #include "tqstyle.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"
 #endif

@@ -48,7 +48,7 @@
 #include "ntqlineedit.h"
 #include "ntqspinbox.h"
 #include "ntqcombobox.h"
-#include "ntqdatetimeedit.h"
+#include "tqdatetimeedit.h"
 
 /*!
     \class TQSqlEditorFactory tqsqleditorfactory.h

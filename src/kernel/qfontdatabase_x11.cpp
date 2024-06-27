@@ -40,7 +40,7 @@
 
 #include <qplatformdefs.h>
 
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <ntqpaintdevicemetrics.h>
 
 #include "qt_x11_p.h"

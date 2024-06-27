@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/widgets/qdatetimeedit.cpp:2599 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/widgets/tqdatetimeedit.cpp:2599 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -34,9 +34,9 @@ body { background: #ffffff; color: black; }
 <p>The TQDateTimeEdit class combines a TQDateEdit and TQTimeEdit
 widget into a single widget for editing datetimes.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qdatetimeedit-h.html">ntqdatetimeedit.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqdatetimeedit-h.html">tqdatetimeedit.h</a>&gt;</tt>
 <p>Inherits <a href="tqwidget.html">TQWidget</a>.
-<p><a href="qdatetimeedit-members.html">List of all member functions.</a>
+<p><a href="tqdatetimeedit-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQDateTimeEdit"><b>TQDateTimeEdit</b></a> ( TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
@@ -63,7 +63,7 @@ widget into a single widget for editing datetimes.
 <hr><a name="details"></a><h2>Detailed Description</h2>
 
 
-The TQDateTimeEdit class combines a <a href="qdateedit.html">TQDateEdit</a> and <a href="qtimeedit.html">TQTimeEdit</a>
+The TQDateTimeEdit class combines a <a href="tqdateedit.html">TQDateEdit</a> and <a href="tqtimeedit.html">TQTimeEdit</a>
 widget into a single widget for editing datetimes.
 <p> 
 
@@ -78,12 +78,12 @@ using <a href="#setAutoAdvance">setAutoAdvance</a>(). The datetime can be set wi
 <a href="#setDateTime">setDateTime</a>().
 <p> The date format is read from the system's locale settings. It is
 set to year, month, day order if that is not possible. See
-<a href="qdateedit.html#setOrder">TQDateEdit::setOrder</a>() to change this. Times appear in the order
+<a href="tqdateedit.html#setOrder">TQDateEdit::setOrder</a>() to change this. Times appear in the order
 hours, minutes, seconds using the 24 hour clock.
 <p> It is recommended that the TQDateTimeEdit is initialised with a
 datetime, e.g.
 <pre>
-    TQDateTimeEdit *dateTimeEdit = new TQDateTimeEdit( TQDateTime::<a href="ntqdatetime.html#currentDateTime">currentDateTime</a>(), this );
+    TQDateTimeEdit *dateTimeEdit = new TQDateTimeEdit( TQDateTime::<a href="tqdatetime.html#currentDateTime">currentDateTime</a>(), this );
     dateTimeEdit-&gt;<a href="#dateEdit">dateEdit</a>()-&gt;setRange( TQDateTime::currentDate(),
                                         TQDateTime::currentDate().addDays( 7 ) );
     </pre>
@@ -91,14 +91,14 @@ datetime, e.g.
 Here we've created a new TQDateTimeEdit set to the current date and
 time, and set the date to have a minimum date of now and a maximum
 date of a week from now.
-<p> Terminology: A <a href="qdateedit.html">TQDateEdit</a> widget consists of three 'sections', one
-each for the year, month and day. Similarly a <a href="qtimeedit.html">TQTimeEdit</a> consists
+<p> Terminology: A <a href="tqdateedit.html">TQDateEdit</a> widget consists of three 'sections', one
+each for the year, month and day. Similarly a <a href="tqtimeedit.html">TQTimeEdit</a> consists
 of three sections, one each for the hour, minute and second. The
 character that separates each date section is specified with
 setDateSeparator(); similarly setTimeSeparator() is used for the
 time sections.
 <p> <center><img src="datetimewidgets.png" alt="Date Time Widgets"></center> 
-<p> <p>See also <a href="qdateedit.html">TQDateEdit</a>, <a href="qtimeedit.html">TQTimeEdit</a>, <a href="advanced.html">Advanced Widgets</a>, and <a href="time.html">Time and Date</a>.
+<p> <p>See also <a href="tqdateedit.html">TQDateEdit</a>, <a href="tqtimeedit.html">TQTimeEdit</a>, <a href="advanced.html">Advanced Widgets</a>, and <a href="time.html">Time and Date</a>.
 
 <hr><h2>Member Function Documentation</h2>
 <h3 class=fn><a name="TQDateTimeEdit"></a>TQDateTimeEdit::TQDateTimeEdit ( <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
@@ -106,7 +106,7 @@ time sections.
 Constructs an empty datetime edit with parent <em>parent</em> and called
 <em>name</em>.
 
-<h3 class=fn><a name="TQDateTimeEdit-2"></a>TQDateTimeEdit::TQDateTimeEdit ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;datetime, <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQDateTimeEdit-2"></a>TQDateTimeEdit::TQDateTimeEdit ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;datetime, <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Constructs a datetime edit with the initial value <em>datetime</em>,
@@ -121,37 +121,37 @@ Destroys the object and frees any allocated resources.
 Returns TRUE if auto-advance is enabled, otherwise returns FALSE.
 <p> <p>See also <a href="#setAutoAdvance">setAutoAdvance</a>().
 
-<h3 class=fn><a href="qdateedit.html">TQDateEdit</a>&nbsp;* <a name="dateEdit"></a>TQDateTimeEdit::dateEdit ()
+<h3 class=fn><a href="tqdateedit.html">TQDateEdit</a>&nbsp;* <a name="dateEdit"></a>TQDateTimeEdit::dateEdit ()
 </h3>
 
 <p> Returns the internal widget used for editing the date part of the
 datetime.
 
-<h3 class=fn><a href="ntqdatetime.html">TQDateTime</a> <a name="dateTime"></a>TQDateTimeEdit::dateTime () const
+<h3 class=fn><a href="tqdatetime.html">TQDateTime</a> <a name="dateTime"></a>TQDateTimeEdit::dateTime () const
 </h3><p>Returns the editor's datetime value.
-See the <a href="ntqdatetimeedit.html#dateTime-prop">"dateTime"</a> property for details.
+See the <a href="tqdatetimeedit.html#dateTime-prop">"dateTime"</a> property for details.
 <h3 class=fn>void <a name="setAutoAdvance"></a>TQDateTimeEdit::setAutoAdvance ( bool&nbsp;advance )<tt> [virtual]</tt>
 </h3>
 Sets the auto advance property of the editor to <em>advance</em>. If set
 to TRUE, the editor will automatically advance focus to the next
 date or time section if the user has completed a section.
 
-<h3 class=fn>void <a name="setDateTime"></a>TQDateTimeEdit::setDateTime ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt )<tt> [virtual slot]</tt>
+<h3 class=fn>void <a name="setDateTime"></a>TQDateTimeEdit::setDateTime ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt )<tt> [virtual slot]</tt>
 </h3><p>Sets the editor's datetime value to <em>dt</em>.
-See the <a href="ntqdatetimeedit.html#dateTime-prop">"dateTime"</a> property for details.
-<h3 class=fn><a href="qtimeedit.html">TQTimeEdit</a>&nbsp;* <a name="timeEdit"></a>TQDateTimeEdit::timeEdit ()
+See the <a href="tqdatetimeedit.html#dateTime-prop">"dateTime"</a> property for details.
+<h3 class=fn><a href="tqtimeedit.html">TQTimeEdit</a>&nbsp;* <a name="timeEdit"></a>TQDateTimeEdit::timeEdit ()
 </h3>
 
 <p> Returns the internal widget used for editing the time part of the
 datetime.
 
-<h3 class=fn>void <a name="valueChanged"></a>TQDateTimeEdit::valueChanged ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;datetime )<tt> [signal]</tt>
+<h3 class=fn>void <a name="valueChanged"></a>TQDateTimeEdit::valueChanged ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;datetime )<tt> [signal]</tt>
 </h3>
 
 <p> This signal is emitted every time the date or time changes. The <em>datetime</em> argument is the new datetime.
 
 <hr><h2>Property Documentation</h2>
-<h3 class=fn><a href="ntqdatetime.html">TQDateTime</a> <a name="dateTime-prop"></a>dateTime</h3>
+<h3 class=fn><a href="tqdatetime.html">TQDateTime</a> <a name="dateTime-prop"></a>dateTime</h3>
 <p>This property holds the editor's datetime value.
 <p>The datetime edit's datetime which may be an invalid datetime.
 

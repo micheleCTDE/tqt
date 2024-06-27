@@ -497,7 +497,7 @@ formats. Such localizations can be accomplished using appropriate tr()
 strings.
 
 \code
-    void Clock::setTime(const QTime& t)
+    void Clock::setTime(const TQTime& t)
     {
         if ( tr("AMPM") == "AMPM" ) {
             // 12-hour clock

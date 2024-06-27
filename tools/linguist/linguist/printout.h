@@ -39,7 +39,7 @@
 #include <ntqpainter.h>
 #include <ntqrect.h>
 #include <tqvaluelist.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 
 class TQPrinter;
 class TQFontMetrics;

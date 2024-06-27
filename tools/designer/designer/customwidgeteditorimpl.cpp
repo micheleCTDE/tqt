@@ -49,7 +49,7 @@
 #include <ntqmessagebox.h>
 #include <ntqfiledialog.h>
 #include <ntqmessagebox.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqapplication.h>
 #include <ntqlistview.h>
 #include <ntqfile.h>

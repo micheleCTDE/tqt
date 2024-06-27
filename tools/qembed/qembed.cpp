@@ -21,7 +21,7 @@
 #include <ntqfileinfo.h>
 #include <tqptrlist.h>
 #include <tqtextstream.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <tqimage.h>
 #include <ntqdict.h>
 #include <ntqdir.h>

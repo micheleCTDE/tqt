@@ -339,7 +339,7 @@ The nice way to end a process and to be sure that it is finished, is to do somet
 .br
         process->tryTerminate();
 .br
-        QTimer::singleShot( 5000, process, TQ_SLOT( kill() ) );
+        TQTimer::singleShot( 5000, process, TQ_SLOT( kill() ) );
 .br
 .fi
 .PP

@@ -12,7 +12,7 @@
 
 #include <unistd.h>
 
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqeventloop.h>
 
 void WorkerObject::run()

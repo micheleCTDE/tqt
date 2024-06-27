@@ -48,7 +48,7 @@
 #include <ntqmessagebox.h>
 #include <tqptrstack.h>
 #include <ntqsettings.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqtoolbutton.h>
 #include <ntqtabwidget.h>
 #include <tqmap.h>

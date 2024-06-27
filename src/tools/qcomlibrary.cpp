@@ -42,7 +42,7 @@
 #include <ntqapplication.h>
 #include <ntqsettings.h>
 #include <ntqfileinfo.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <ntqcleanuphandler.h>
 #ifndef NO_ERRNO_H
 #include <errno.h>

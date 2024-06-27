@@ -55,7 +55,7 @@
 #include "tqiconset.h"
 #include "../widgets/tqwidgetresizehandler_p.h"
 #include "ntqfocusdata.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "ntqtooltip.h"
 #include "ntqwmatrix.h"
 #include "tqimage.h"
@@ -64,7 +64,7 @@
 #include "ntqbitmap.h"
 
 // magic non-mdi things
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqdockarea.h"
 #include "ntqstatusbar.h"
 #include "ntqmainwindow.h"

@@ -10,7 +10,7 @@
 #include <tqwidget.h>
 #include <tqptrlist.h>
 #include <ntqintdict.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <tqcanvas.h>
 #include "sprites.h"
 

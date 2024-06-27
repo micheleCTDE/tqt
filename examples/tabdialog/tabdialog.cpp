@@ -12,7 +12,7 @@
 #include <ntqvbox.h>
 #include <ntqlabel.h>
 #include <ntqlineedit.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <ntqbuttongroup.h>
 #include <ntqcheckbox.h>
 #include <ntqlistbox.h>

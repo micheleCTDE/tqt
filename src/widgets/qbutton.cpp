@@ -43,7 +43,7 @@
 #include "ntqbuttongroup.h"
 #include "ntqbitmap.h"
 #include "ntqpainter.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqaccel.h"
 #include "ntqpixmapcache.h"
 #include "ntqapplication.h"

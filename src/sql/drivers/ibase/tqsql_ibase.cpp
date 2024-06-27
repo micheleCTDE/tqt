@@ -14,7 +14,7 @@
 
 #include "tqsql_ibase.h"
 
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <private/tqsqlextension_p.h>
 
 #include <ibase.h>

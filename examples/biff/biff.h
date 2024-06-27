@@ -11,7 +11,7 @@
 #define BIFF_H
 
 #include <tqwidget.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <ntqpixmap.h>
 
 

@@ -170,7 +170,7 @@ SeeAlso: ???
 Feature: DATESTRING
 Section: Data structures
 Requires:
-Name: QDate/QTime/QDateTime toString() and fromString()
+Name: TQDate/TQTime/TQDateTime toString() and fromString()
 SeeAlso: ???
 
 Feature: ICONSET
@@ -1048,7 +1048,7 @@ SeeAlso: ???
 Feature: DATETIMEEDIT
 Section: Widgets
 Requires: RICHTEXT SPINWIDGET DATESTRING
-Name: QDateTimeEdit
+Name: TQDateTimeEdit
 SeeAlso: ???
 
 Feature: TEXTCODECPLUGIN

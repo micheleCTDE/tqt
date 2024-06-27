@@ -272,16 +272,16 @@ TQDataTable Class | tqdatatable.html
 TQDataTable Member List | tqdatatable-members.html
 TQDataView Class | tqdataview.html
 TQDataView Member List | tqdataview-members.html
-QDate Class | qdate.html
-QDate Member List | qdate-members.html
-QDateEdit Class | qdateedit.html
-QDateEdit Member List | qdateedit-members.html
-QDateTime Class | ntqdatetime.html
-QDateTime Member List | qdatetime-members.html
-QDateTimeEdit Class | ntqdatetimeedit.html
-QDateTimeEdit Member List | qdatetimeedit-members.html
-QDateTimeEditBase Class | qdatetimeeditbase.html
-QDateTimeEditBase Member List | qdatetimeeditbase-members.html
+TQDate Class | tqdate.html
+TQDate Member List | tqdate-members.html
+TQDateEdit Class | tqdateedit.html
+TQDateEdit Member List | tqdateedit-members.html
+TQDateTime Class | tqdatetime.html
+TQDateTime Member List | tqdatetime-members.html
+TQDateTimeEdit Class | tqdatetimeedit.html
+TQDateTimeEdit Member List | tqdatetimeedit-members.html
+TQDateTimeEditBase Class | tqdatetimeeditbase.html
+TQDateTimeEditBase Member List | tqdatetimeeditbase-members.html
 QDeepCopy Class | ntqdeepcopy.html
 QDeepCopy Member List | qdeepcopy-members.html
 QDesktopWidget Class | ntqdesktopwidget.html
@@ -826,14 +826,14 @@ QThread Class | ntqthread.html
 QThread Member List | qthread-members.html
 QThreadStorage Class | ntqthreadstorage.html
 QThreadStorage Member List | qthreadstorage-members.html
-QTime Class | qtime.html
-QTime Member List | qtime-members.html
-QTimeEdit Class | qtimeedit.html
-QTimeEdit Member List | qtimeedit-members.html
-QTimer Class | ntqtimer.html
-QTimer Member List | qtimer-members.html
-QTimerEvent Class | qtimerevent.html
-QTimerEvent Member List | qtimerevent-members.html
+TQTime Class | tqtime.html
+TQTime Member List | tqtime-members.html
+TQTimeEdit Class | tqtimeedit.html
+TQTimeEdit Member List | tqtimeedit-members.html
+TQTimer Class | tqtimer.html
+TQTimer Member List | tqtimer-members.html
+TQTimerEvent Class | tqtimerevent.html
+TQTimerEvent Member List | tqtimerevent-members.html
 QToolBar Class | ntqtoolbar.html
 QToolBar Member List | qtoolbar-members.html
 QToolBox Class | ntqtoolbox.html
@@ -1102,8 +1102,8 @@ tqdatabrowser.h Include File | tqdatabrowser-h.html
 ntqdatastream.h Include File | qdatastream-h.html
 tqdatatable.h Include File | tqdatatable-h.html
 tqdataview.h Include File | tqdataview-h.html
-ntqdatetime.h Include File | qdatetime-h.html
-ntqdatetimeedit.h Include File | qdatetimeedit-h.html
+tqdatetime.h Include File | tqdatetime-h.html
+tqdatetimeedit.h Include File | tqdatetimeedit-h.html
 ntqdeepcopy.h Include File | qdeepcopy-h.html
 ntqdesktopwidget.h Include File | qdesktopwidget-h.html
 ntqdial.h Include File | qdial-h.html
@@ -1279,7 +1279,7 @@ tqtextstream.h Include File | tqtextstream-h.html
 tqtextview.h Include File | tqtextview-h.html
 ntqthread.h Include File | qthread-h.html
 ntqthreadstorage.h Include File | qthreadstorage-h.html
-ntqtimer.h Include File | qtimer-h.html
+tqtimer.h Include File | tqtimer-h.html
 ntqtoolbar.h Include File | qtoolbar-h.html
 ntqtoolbox.h Include File | qtoolbox-h.html
 ntqtoolbutton.h Include File | qtoolbutton-h.html

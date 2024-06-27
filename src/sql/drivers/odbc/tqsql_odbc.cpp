@@ -45,7 +45,7 @@
 #include <qt_windows.h>
 #include <ntqapplication.h>
 #endif
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <private/tqsqlextension_p.h>
 #include <private/qinternal_p.h>
 #include <stdlib.h>

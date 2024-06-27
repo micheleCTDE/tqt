@@ -948,14 +948,14 @@ public:
     // compatibility
     typedef Dock ToolBarDock;
 
-    // documented in qdatetime.cpp
+    // documented in tqdatetime.cpp
     enum DateFormat {
 	TextDate,      // default TQt
 	ISODate,       // ISO 8601
 	LocalDate      // locale dependent
     };
 
-    // documented in qdatetime.cpp
+    // documented in tqdatetime.cpp
     enum TimeSpec {
 	LocalTime,
 	UTC

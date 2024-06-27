@@ -44,7 +44,7 @@
 #ifndef TQT_NO_SYNTAXHIGHLIGHTER
 #include "../kernel/qrichtext_p.h"
 #include "tqtextedit.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 
 /*!
     \class TQSyntaxHighlighter ntqsyntaxhighlighter.h

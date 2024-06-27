@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/tools/qdatetime.cpp:1861 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/tools/tqdatetime.cpp:1861 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -34,8 +34,8 @@ body { background: #ffffff; color: black; }
 <p>The TQDateTime class provides date and time functions.
 <a href="#details">More...</a>
 <p>All the functions in this class are <a href="threads.html#reentrant">reentrant</a> when TQt is built with thread support.</p>
-<p><tt>#include &lt;<a href="qdatetime-h.html">ntqdatetime.h</a>&gt;</tt>
-<p><a href="qdatetime-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqdatetime-h.html">tqdatetime.h</a>&gt;</tt>
+<p><a href="tqdatetime-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQDateTime"><b>TQDateTime</b></a> ()</li>
@@ -84,7 +84,7 @@ The TQDateTime class provides date and time functions.
 <p> 
 
 <p> A TQDateTime object contains a calendar date and a clock time (a
-"datetime"). It is a combination of the <a href="qdate.html">TQDate</a> and <a href="qtime.html">TQTime</a> classes.
+"datetime"). It is a combination of the <a href="tqdate.html">TQDate</a> and <a href="tqtime.html">TQTime</a> classes.
 It can read the current datetime from the system clock. It
 provides functions for comparing datetimes and for manipulating a
 datetime by adding a number of seconds, days, months or years.
@@ -109,8 +109,8 @@ use <a href="#addMonths">addMonths</a>() and <a href="#addYears">addYears</a>().
 number of days between two datetimes, and <a href="#secsTo">secsTo</a>() returns the
 number of seconds between two datetimes.
 <p> The range of a datetime object is constrained to the ranges of the
-<a href="qdate.html">TQDate</a> and <a href="qtime.html">TQTime</a> objects which it embodies.
-<p> <p>See also <a href="qdate.html">TQDate</a>, <a href="qtime.html">TQTime</a>, <a href="ntqdatetimeedit.html">TQDateTimeEdit</a>, and <a href="time.html">Time and Date</a>.
+<a href="tqdate.html">TQDate</a> and <a href="tqtime.html">TQTime</a> objects which it embodies.
+<p> <p>See also <a href="tqdate.html">TQDate</a>, <a href="tqtime.html">TQTime</a>, <a href="tqdatetimeedit.html">TQDateTimeEdit</a>, and <a href="time.html">Time and Date</a>.
 
 <hr><h2>Member Function Documentation</h2>
 <h3 class=fn><a name="TQDateTime"></a>TQDateTime::TQDateTime ()
@@ -120,30 +120,30 @@ number of seconds between two datetimes.
 datetime is invalid, since the date is invalid.
 <p> <p>See also <a href="#isValid">isValid</a>().
 
-<h3 class=fn><a name="TQDateTime-2"></a>TQDateTime::TQDateTime ( const&nbsp;<a href="qdate.html">TQDate</a>&nbsp;&amp;&nbsp;date )
+<h3 class=fn><a name="TQDateTime-2"></a>TQDateTime::TQDateTime ( const&nbsp;<a href="tqdate.html">TQDate</a>&nbsp;&amp;&nbsp;date )
 </h3>
 Constructs a datetime with date <em>date</em> and null (but valid) time
 (00:00:00.000).
 
-<h3 class=fn><a name="TQDateTime-3"></a>TQDateTime::TQDateTime ( const&nbsp;<a href="qdate.html">TQDate</a>&nbsp;&amp;&nbsp;date, const&nbsp;<a href="qtime.html">TQTime</a>&nbsp;&amp;&nbsp;time )
+<h3 class=fn><a name="TQDateTime-3"></a>TQDateTime::TQDateTime ( const&nbsp;<a href="tqdate.html">TQDate</a>&nbsp;&amp;&nbsp;date, const&nbsp;<a href="tqtime.html">TQTime</a>&nbsp;&amp;&nbsp;time )
 </h3>
 Constructs a datetime with date <em>date</em> and time <em>time</em>.
 
-<h3 class=fn><a href="ntqdatetime.html">TQDateTime</a> <a name="addDays"></a>TQDateTime::addDays ( int&nbsp;ndays ) const
+<h3 class=fn><a href="tqdatetime.html">TQDateTime</a> <a name="addDays"></a>TQDateTime::addDays ( int&nbsp;ndays ) const
 </h3>
 Returns a TQDateTime object containing a datetime <em>ndays</em> days
 later than the datetime of this object (or earlier if <em>ndays</em> is
 negative).
 <p> <p>See also <a href="#daysTo">daysTo</a>(), <a href="#addMonths">addMonths</a>(), <a href="#addYears">addYears</a>(), and <a href="#addSecs">addSecs</a>().
 
-<h3 class=fn><a href="ntqdatetime.html">TQDateTime</a> <a name="addMonths"></a>TQDateTime::addMonths ( int&nbsp;nmonths ) const
+<h3 class=fn><a href="tqdatetime.html">TQDateTime</a> <a name="addMonths"></a>TQDateTime::addMonths ( int&nbsp;nmonths ) const
 </h3>
 Returns a TQDateTime object containing a datetime <em>nmonths</em> months
 later than the datetime of this object (or earlier if <em>nmonths</em>
 is negative).
 <p> <p>See also <a href="#daysTo">daysTo</a>(), <a href="#addDays">addDays</a>(), <a href="#addYears">addYears</a>(), and <a href="#addSecs">addSecs</a>().
 
-<h3 class=fn><a href="ntqdatetime.html">TQDateTime</a> <a name="addSecs"></a>TQDateTime::addSecs ( int&nbsp;nsecs ) const
+<h3 class=fn><a href="tqdatetime.html">TQDateTime</a> <a name="addSecs"></a>TQDateTime::addSecs ( int&nbsp;nsecs ) const
 </h3>
 Returns a TQDateTime object containing a datetime <em>nsecs</em> seconds
 later than the datetime of this object (or earlier if <em>nsecs</em> is
@@ -151,39 +151,39 @@ negative).
 <p> <p>See also <a href="#secsTo">secsTo</a>(), <a href="#addDays">addDays</a>(), <a href="#addMonths">addMonths</a>(), and <a href="#addYears">addYears</a>().
 
 <p>Example: <a href="listviews-example.html#x136">listviews/listviews.cpp</a>.
-<h3 class=fn><a href="ntqdatetime.html">TQDateTime</a> <a name="addYears"></a>TQDateTime::addYears ( int&nbsp;nyears ) const
+<h3 class=fn><a href="tqdatetime.html">TQDateTime</a> <a name="addYears"></a>TQDateTime::addYears ( int&nbsp;nyears ) const
 </h3>
 Returns a TQDateTime object containing a datetime <em>nyears</em> years
 later than the datetime of this object (or earlier if <em>nyears</em> is
 negative).
 <p> <p>See also <a href="#daysTo">daysTo</a>(), <a href="#addDays">addDays</a>(), <a href="#addMonths">addMonths</a>(), and <a href="#addSecs">addSecs</a>().
 
-<h3 class=fn><a href="ntqdatetime.html">TQDateTime</a> <a name="currentDateTime"></a>TQDateTime::currentDateTime ( <a href="ntqt.html#TimeSpec-enum">TQt::TimeSpec</a>&nbsp;ts )<tt> [static]</tt>
+<h3 class=fn><a href="tqdatetime.html">TQDateTime</a> <a name="currentDateTime"></a>TQDateTime::currentDateTime ( <a href="ntqt.html#TimeSpec-enum">TQt::TimeSpec</a>&nbsp;ts )<tt> [static]</tt>
 </h3>
 Returns the current datetime, as reported by the system clock, for the
 TimeSpec <em>ts</em>. The default TimeSpec is LocalTime.
-<p> <p>See also <a href="qdate.html#currentDate">TQDate::currentDate</a>(), <a href="qtime.html#currentTime">TQTime::currentTime</a>(), and <a href="ntqt.html#TimeSpec-enum">TQt::TimeSpec</a>.
+<p> <p>See also <a href="tqdate.html#currentDate">TQDate::currentDate</a>(), <a href="tqtime.html#currentTime">TQTime::currentTime</a>(), and <a href="ntqt.html#TimeSpec-enum">TQt::TimeSpec</a>.
 
 <p>Example: <a href="listviews-example.html#x137">listviews/listviews.cpp</a>.
-<h3 class=fn><a href="ntqdatetime.html">TQDateTime</a> <a name="currentDateTime-2"></a>TQDateTime::currentDateTime ()<tt> [static]</tt>
+<h3 class=fn><a href="tqdatetime.html">TQDateTime</a> <a name="currentDateTime-2"></a>TQDateTime::currentDateTime ()<tt> [static]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Returns the current datetime, as reported by the system clock.
-<p> <p>See also <a href="qdate.html#currentDate">TQDate::currentDate</a>() and <a href="qtime.html#currentTime">TQTime::currentTime</a>().
+<p> <p>See also <a href="tqdate.html#currentDate">TQDate::currentDate</a>() and <a href="tqtime.html#currentTime">TQTime::currentTime</a>().
 
-<h3 class=fn><a href="qdate.html">TQDate</a> <a name="date"></a>TQDateTime::date () const
+<h3 class=fn><a href="tqdate.html">TQDate</a> <a name="date"></a>TQDateTime::date () const
 </h3>
 
 <p> Returns the date part of the datetime.
 <p> <p>See also <a href="#setDate">setDate</a>() and <a href="#time">time</a>().
 
-<h3 class=fn>int <a name="daysTo"></a>TQDateTime::daysTo ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
+<h3 class=fn>int <a name="daysTo"></a>TQDateTime::daysTo ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
 </h3>
 Returns the number of days from this datetime to <em>dt</em> (which is
 negative if <em>dt</em> is earlier than this datetime).
 <p> <p>See also <a href="#addDays">addDays</a>() and <a href="#secsTo">secsTo</a>().
 
-<h3 class=fn><a href="ntqdatetime.html">TQDateTime</a> <a name="fromString"></a>TQDateTime::fromString ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s, <a href="ntqt.html#DateFormat-enum">TQt::DateFormat</a>&nbsp;f = TQt::TextDate )<tt> [static]</tt>
+<h3 class=fn><a href="tqdatetime.html">TQDateTime</a> <a name="fromString"></a>TQDateTime::fromString ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;s, <a href="ntqt.html#DateFormat-enum">TQt::DateFormat</a>&nbsp;f = TQt::TextDate )<tt> [static]</tt>
 </h3>
 Returns the TQDateTime represented by the string <em>s</em>, using the
 format <em>f</em>, or an invalid datetime if this is not possible.
@@ -197,47 +197,47 @@ names can also be used, they depend on the user's locale settings.
 
 <p> Returns TRUE if both the date and the time are null; otherwise
 returns FALSE. A null datetime is invalid.
-<p> <p>See also <a href="qdate.html#isNull">TQDate::isNull</a>() and <a href="qtime.html#isNull">TQTime::isNull</a>().
+<p> <p>See also <a href="tqdate.html#isNull">TQDate::isNull</a>() and <a href="tqtime.html#isNull">TQTime::isNull</a>().
 
 <h3 class=fn>bool <a name="isValid"></a>TQDateTime::isValid () const
 </h3>
 
 <p> Returns TRUE if both the date and the time are valid; otherwise
 returns FALSE.
-<p> <p>See also <a href="qdate.html#isValid">TQDate::isValid</a>() and <a href="qtime.html#isValid">TQTime::isValid</a>().
+<p> <p>See also <a href="tqdate.html#isValid">TQDate::isValid</a>() and <a href="tqtime.html#isValid">TQTime::isValid</a>().
 
-<h3 class=fn>bool <a name="operator!-eq"></a>TQDateTime::operator!= ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
+<h3 class=fn>bool <a name="operator!-eq"></a>TQDateTime::operator!= ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
 </h3>
 Returns TRUE if this datetime is different from <em>dt</em>; otherwise
 returns FALSE.
 <p> <p>See also <a href="#operator-eq-eq">operator==</a>().
 
-<h3 class=fn>bool <a name="operator-lt"></a>TQDateTime::operator&lt; ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
+<h3 class=fn>bool <a name="operator-lt"></a>TQDateTime::operator&lt; ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
 </h3>
 Returns TRUE if this datetime is earlier than <em>dt</em>; otherwise
 returns FALSE.
 
-<h3 class=fn>bool <a name="operator-lt-eq"></a>TQDateTime::operator&lt;= ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
+<h3 class=fn>bool <a name="operator-lt-eq"></a>TQDateTime::operator&lt;= ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
 </h3>
 Returns TRUE if this datetime is earlier than or equal to <em>dt</em>;
 otherwise returns FALSE.
 
-<h3 class=fn>bool <a name="operator-eq-eq"></a>TQDateTime::operator== ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
+<h3 class=fn>bool <a name="operator-eq-eq"></a>TQDateTime::operator== ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
 </h3>
 Returns TRUE if this datetime is equal to <em>dt</em>; otherwise returns FALSE.
 <p> <p>See also <a href="#operator!-eq">operator!=</a>().
 
-<h3 class=fn>bool <a name="operator-gt"></a>TQDateTime::operator&gt; ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
+<h3 class=fn>bool <a name="operator-gt"></a>TQDateTime::operator&gt; ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
 </h3>
 Returns TRUE if this datetime is later than <em>dt</em>; otherwise
 returns FALSE.
 
-<h3 class=fn>bool <a name="operator-gt-eq"></a>TQDateTime::operator&gt;= ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
+<h3 class=fn>bool <a name="operator-gt-eq"></a>TQDateTime::operator&gt;= ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
 </h3>
 Returns TRUE if this datetime is later than or equal to <em>dt</em>;
 otherwise returns FALSE.
 
-<h3 class=fn>int <a name="secsTo"></a>TQDateTime::secsTo ( const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
+<h3 class=fn>int <a name="secsTo"></a>TQDateTime::secsTo ( const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt ) const
 </h3>
 Returns the number of seconds from this datetime to <em>dt</em> (which
 is negative if <em>dt</em> is earlier than this datetime).
@@ -248,15 +248,15 @@ is negative if <em>dt</em> is earlier than this datetime).
     <a href="ntqapplication.html#qDebug">tqDebug</a>( "There are %d seconds to Christmas", dt.<a href="#secsTo">secsTo</a>(xmas) );
     </pre>
  
-<p> <p>See also <a href="#addSecs">addSecs</a>(), <a href="#daysTo">daysTo</a>(), and <a href="qtime.html#secsTo">TQTime::secsTo</a>().
+<p> <p>See also <a href="#addSecs">addSecs</a>(), <a href="#daysTo">daysTo</a>(), and <a href="tqtime.html#secsTo">TQTime::secsTo</a>().
 
-<h3 class=fn>void <a name="setDate"></a>TQDateTime::setDate ( const&nbsp;<a href="qdate.html">TQDate</a>&nbsp;&amp;&nbsp;date )
+<h3 class=fn>void <a name="setDate"></a>TQDateTime::setDate ( const&nbsp;<a href="tqdate.html">TQDate</a>&nbsp;&amp;&nbsp;date )
 </h3>
 
 <p> Sets the date part of this datetime to <em>date</em>.
 <p> <p>See also <a href="#date">date</a>() and <a href="#setTime">setTime</a>().
 
-<h3 class=fn>void <a name="setTime"></a>TQDateTime::setTime ( const&nbsp;<a href="qtime.html">TQTime</a>&nbsp;&amp;&nbsp;time )
+<h3 class=fn>void <a name="setTime"></a>TQDateTime::setTime ( const&nbsp;<a href="tqtime.html">TQTime</a>&nbsp;&amp;&nbsp;time )
 </h3>
 
 <p> Sets the time part of this datetime to <em>time</em>.
@@ -278,7 +278,7 @@ This is an overloaded member function, provided for convenience. It behaves esse
 <p> Convenience function that sets the date and time to local time
 based on the given UTC time.
 
-<h3 class=fn><a href="qtime.html">TQTime</a> <a name="time"></a>TQDateTime::time () const
+<h3 class=fn><a href="tqtime.html">TQTime</a> <a name="time"></a>TQDateTime::time () const
 </h3>
 
 <p> Returns the time part of the datetime.
@@ -295,18 +295,18 @@ determines the format of the result string.
 <tr bgcolor="#d0d0d0"> <td valign="top">dd <td valign="top">the day as number with a leading zero (01-31)
 <tr bgcolor="#f0f0f0"> <td valign="top">ddd
 <td valign="top">the abbreviated localized day name (e.g. 'Mon'..'Sun').
-Uses <a href="qdate.html#shortDayName">TQDate::shortDayName</a>().
+Uses <a href="tqdate.html#shortDayName">TQDate::shortDayName</a>().
 <tr bgcolor="#d0d0d0"> <td valign="top">dddd
 <td valign="top">the long localized day name (e.g. 'Monday'..'Sunday').
-Uses <a href="qdate.html#longDayName">TQDate::longDayName</a>().
+Uses <a href="tqdate.html#longDayName">TQDate::longDayName</a>().
 <tr bgcolor="#f0f0f0"> <td valign="top">M <td valign="top">the month as number without a leading zero (1-12)
 <tr bgcolor="#d0d0d0"> <td valign="top">MM <td valign="top">the month as number with a leading zero (01-12)
 <tr bgcolor="#f0f0f0"> <td valign="top">MMM
 <td valign="top">the abbreviated localized month name (e.g. 'Jan'..'Dec').
-Uses <a href="qdate.html#shortMonthName">TQDate::shortMonthName</a>().
+Uses <a href="tqdate.html#shortMonthName">TQDate::shortMonthName</a>().
 <tr bgcolor="#d0d0d0"> <td valign="top">MMMM
 <td valign="top">the long localized month name (e.g. 'January'..'December').
-Uses <a href="qdate.html#longMonthName">TQDate::longMonthName</a>().
+Uses <a href="tqdate.html#longMonthName">TQDate::longMonthName</a>().
 <tr bgcolor="#f0f0f0"> <td valign="top">yy <td valign="top">the year as two digit number (00-99)
 <tr bgcolor="#d0d0d0"> <td valign="top">yyyy <td valign="top">the year as four digit number (1752-8000)
 </table></center>
@@ -339,7 +339,7 @@ Uses <a href="qdate.html#longMonthName">TQDate::longMonthName</a>().
 <tr bgcolor="#d0d0d0"> <td valign="top">h:m:s ap	    <td valign="top" colspan="1" rowspan="1"> 2:13:9 pm
 </table></center>
 <p> If the datetime is an invalid datetime, then <a href="tqstring.html#TQString-null">TQString::null</a> will be returned.
-<p> <p>See also <a href="qdate.html#toString">TQDate::toString</a>() and <a href="qtime.html#toString">TQTime::toString</a>().
+<p> <p>See also <a href="tqdate.html#toString">TQDate::toString</a>() and <a href="tqtime.html#toString">TQTime::toString</a>().
 
 <h3 class=fn><a href="tqstring.html">TQString</a> <a name="toString-2"></a>TQDateTime::toString ( <a href="ntqt.html#DateFormat-enum">TQt::DateFormat</a>&nbsp;f = TQt::TextDate ) const
 </h3>
@@ -347,8 +347,8 @@ This is an overloaded member function, provided for convenience. It behaves esse
 <p> Returns the datetime as a string. The <em>f</em> parameter determines
 the format of the string.
 <p> If <em>f</em> is <a href="ntqt.html#DateFormat-enum">TQt::TextDate</a>, the string format is "Wed May 20
-03:40:13 1998" (using <a href="qdate.html#shortDayName">TQDate::shortDayName</a>(), <a href="qdate.html#shortMonthName">TQDate::shortMonthName</a>(),
-and <a href="qtime.html#toString">TQTime::toString</a>() to generate the string, so the day and month
+03:40:13 1998" (using <a href="tqdate.html#shortDayName">TQDate::shortDayName</a>(), <a href="tqdate.html#shortMonthName">TQDate::shortMonthName</a>(),
+and <a href="tqtime.html#toString">TQTime::toString</a>() to generate the string, so the day and month
 names will have localized names).
 <p> If <em>f</em> is <a href="ntqt.html#DateFormat-enum">TQt::ISODate</a>, the string format corresponds to the
 ISO 8601 extended specification for representations of dates and
@@ -357,7 +357,7 @@ times, which is YYYY-MM-DDTHH:MM:SS.
 locale settings of the system.
 <p> If the format <em>f</em> is invalid or the datetime is invalid, <a href="#toString">toString</a>()
 returns a null string.
-<p> <p>See also <a href="qdate.html#toString">TQDate::toString</a>() and <a href="qtime.html#toString">TQTime::toString</a>().
+<p> <p>See also <a href="tqdate.html#toString">TQDate::toString</a>() and <a href="tqtime.html#toString">TQTime::toString</a>().
 
 <h3 class=fn>uint <a name="toTime_t"></a>TQDateTime::toTime_t () const
 </h3>
@@ -368,13 +368,13 @@ behave as if local time were UTC.
 <p> <p>See also <a href="#setTime_t">setTime_t</a>().
 
 <hr><h2>Related Functions</h2>
-<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-lt-lt"></a>operator&lt;&lt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, const&nbsp;<a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt )
+<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-lt-lt"></a>operator&lt;&lt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, const&nbsp;<a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt )
 </h3>
 
 <p> Writes the datetime <em>dt</em> to the stream <em>s</em>.
 <p> <p>See also <a href="datastreamformat.html">Format of the TQDataStream operators</a>.
 
-<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-gt-gt"></a>operator&gt;&gt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, <a href="ntqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt )
+<h3 class=fn><a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp; <a name="operator-gt-gt"></a>operator&gt;&gt; ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;s, <a href="tqdatetime.html">TQDateTime</a>&nbsp;&amp;&nbsp;dt )
 </h3>
 
 <p> Reads a datetime from the stream <em>s</em> into <em>dt</em>.

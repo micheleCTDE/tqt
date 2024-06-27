@@ -175,7 +175,7 @@ for ( int i = 0; i < numFiles; i++ ) {
 progress.setProgress( numFiles );
 .fi
 .PP
-A modeless progress dialog is suitable for operations that take place in the background, where the user is able to interact with the application. Such operations are typically based on QTimer (or TQObject::timerEvent()), QSocketNotifier, or QUrlOperator; or performed in a separate thread. A QProgressBar in the status bar of your main window is often an alternative to a modeless progress dialog.
+A modeless progress dialog is suitable for operations that take place in the background, where the user is able to interact with the application. Such operations are typically based on TQTimer (or TQObject::timerEvent()), QSocketNotifier, or QUrlOperator; or performed in a separate thread. A QProgressBar in the status bar of your main window is often an alternative to a modeless progress dialog.
 .PP
 You need to have an event loop to be running, connect the canceled() signal to a slot that stops the operation, and call setProgress() at intervals. For example:
 .PP
@@ -191,7 +191,7 @@ Operation::Operation( TQObject *parent = 0 )
 .br
     connect( pd, TQ_SIGNAL(canceled()), this, TQ_SLOT(cancel()) );
 .br
-    t = new QTimer( this );
+    t = new TQTimer( this );
 .br
     connect( t, TQ_SIGNAL(timeout()), this, TQ_SLOT(perform()) );
 .br

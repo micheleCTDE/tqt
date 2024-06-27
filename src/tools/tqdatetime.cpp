@@ -40,7 +40,7 @@
 
 #include "qplatformdefs.h"
 
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "ntqdatastream.h"
 #include "ntqregexp.h"
 
@@ -202,7 +202,7 @@ static TQString fmtDateTime( const TQString& f, const TQTime* dt = 0, const TQDa
  *****************************************************************************/
 
 /*!
-    \class TQDate ntqdatetime.h
+    \class TQDate tqdatetime.h
     \reentrant
     \brief The TQDate class provides date functions.
 
@@ -1240,7 +1240,7 @@ void TQDate::julianToGregorian( uint jd, int &y, int &m, int &d )
  *****************************************************************************/
 
 /*!
-    \class TQTime ntqdatetime.h
+    \class TQTime tqdatetime.h
     \reentrant
 
     \brief The TQTime class provides clock time functions.
@@ -1862,7 +1862,7 @@ int TQTime::elapsed() const
  *****************************************************************************/
 
 /*!
-    \class TQDateTime ntqdatetime.h
+    \class TQDateTime tqdatetime.h
     \reentrant
     \brief The TQDateTime class provides date and time functions.
 

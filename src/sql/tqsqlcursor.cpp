@@ -44,7 +44,7 @@
 
 #include "tqsqldriver.h"
 #include "tqsqlresult.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "tqsqldatabase.h"
 #include "tqsql.h"
 

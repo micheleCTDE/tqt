@@ -40,7 +40,7 @@
 
 #include "ntqlistview.h"
 #ifndef TQT_NO_LISTVIEW
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqheader.h"
 #include "ntqpainter.h"
 #include "ntqcursor.h"
@@ -49,7 +49,7 @@
 #include "tqstrlist.h"
 #include "ntqapplication.h"
 #include "ntqbitmap.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "tqptrdict.h"
 #include "tqptrvector.h"
 #include "tqiconset.h"

@@ -53,7 +53,7 @@
 #include "tqptrqueue.h"
 #include "tqptrlist.h"
 #include "ntqsocketnotifier.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqcleanuphandler.h"
 #include "ntqregexp.h"
 #include "private/qinternal_p.h"

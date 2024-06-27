@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqfile.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #endif // QT_H
 
 

@@ -1,56 +1,20 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/include/ntqdatetimeedit.h:1 -->
-<html>
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
-<title>ntqdatetimeedit.h Include File</title>
-<style type="text/css"><!--
-fn { margin-left: 1cm; text-indent: -1cm; }
-a:link { color: #004faf; text-decoration: none }
-a:visited { color: #672967; text-decoration: none }
-body { background: #ffffff; color: black; }
---></style>
-</head>
-<body>
-
-<table border="0" cellpadding="0" cellspacing="0" width="100%">
-<tr bgcolor="#E5E5E5">
-<td valign=center>
- <a href="index.html">
-<font color="#004faf">Home</font></a>
- | <a href="classes.html">
-<font color="#004faf">All&nbsp;Classes</font></a>
- | <a href="mainclasses.html">
-<font color="#004faf">Main&nbsp;Classes</font></a>
- | <a href="annotated.html">
-<font color="#004faf">Annotated</font></a>
- | <a href="groups.html">
-<font color="#004faf">Grouped&nbsp;Classes</font></a>
- | <a href="functions.html">
-<font color="#004faf">Functions</font></a>
-</td>
-<td align="right" valign="center"><img src="logo32.png" align="right" width="64" height="32" border="0"></td></tr></table><h1 align=center>ntqdatetimeedit.h</h1>
-
-<p>This is the verbatim text of the ntqdatetimeedit.h include file. It is provided only for illustration; the copyright remains with Trolltech.
-<hr>
-<pre>
 /****************************************************************************
-** $Id: qt/ntqdatetimeedit.h   3.3.8   edited Jan 11 14:46 $
 **
 ** Definition of date and time edit classes
 **
 ** Created : 001103
 **
-** Copyright (C) 2005-2007 Trolltech ASA.  All rights reserved.
+** Copyright (C) 2005-2008 Trolltech ASA.  All rights reserved.
 **
 ** This file is part of the widgets module of the TQt GUI Toolkit.
 **
-** This file may be used under the terms of the GNU General Public
-** License versions 2.0 or 3.0 as published by the Free Software
-** Foundation and appearing in the file LICENSE.GPL included in the
-** packaging of this file. Alternatively you may (at your option) use any
-** later version of the GNU General Public License if such license has
-** been publicly approved by Trolltech ASA (or its successors, if any)
+** This file may be used under the terms of the GNU General
+** Public License versions 2.0 or 3.0 as published by the Free
+** Software Foundation and appearing in the files LICENSE.GPL2
+** and LICENSE.GPL3 included in the packaging of this file.
+** Alternatively you may (at your option) use any later version
+** of the GNU General Public License if such license has been
+** publicly approved by Trolltech ASA (or its successors, if any)
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
@@ -80,7 +44,7 @@ body { background: #ffffff; color: black; }
 #ifndef QT_H
 #include "tqwidget.h"
 #include "tqstring.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #endif // QT_H
 
 #ifndef TQT_NO_DATETIMEEDIT
@@ -103,8 +67,8 @@ public slots:
 
 private:
 #if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
-    TQDateTimeEditBase( const TQDateTimeEditBase &amp; );
-    TQDateTimeEditBase &amp;operator=( const TQDateTimeEditBase &amp; );
+    TQDateTimeEditBase( const TQDateTimeEditBase & );
+    TQDateTimeEditBase &operator=( const TQDateTimeEditBase & );
 #endif
 };
 
@@ -122,7 +86,7 @@ class TQ_EXPORT TQDateEdit : public TQDateTimeEditBase
 
 public:
     TQDateEdit( TQWidget* parent=0,  const char* name=0 );
-    TQDateEdit( const TQDate&amp; date, TQWidget* parent=0,  const char* name=0 );
+    TQDateEdit( const TQDate& date, TQWidget* parent=0,  const char* name=0 );
     ~TQDateEdit();
 
     enum Order { DMY, MDY, YMD, YDM };
@@ -131,7 +95,7 @@ public:
     TQSize minimumSizeHint() const;
 
 public slots:
-    virtual void setDate( const TQDate&amp; date );
+    virtual void setDate( const TQDate& date );
 
 public:
     TQDate date() const;
@@ -140,19 +104,19 @@ public:
     virtual void setAutoAdvance( bool advance );
     bool autoAdvance() const;
 
-    virtual void setMinValue( const TQDate&amp; d ) { setRange( d, maxValue() ); }
+    virtual void setMinValue( const TQDate& d ) { setRange( d, maxValue() ); }
     TQDate minValue() const;
-    virtual void setMaxValue( const TQDate&amp; d ) { setRange( minValue(), d ); }
+    virtual void setMaxValue( const TQDate& d ) { setRange( minValue(), d ); }
     TQDate maxValue() const;
-    virtual void setRange( const TQDate&amp; min, const TQDate&amp; max );
+    virtual void setRange( const TQDate& min, const TQDate& max );
     TQString separator() const;
-    virtual void setSeparator( const TQString&amp; s );
+    virtual void setSeparator( const TQString& s );
 
     // Make removeFirstNumber() virtual in TQDateTimeEditBase in 4.0
     void removeFirstNumber( int sec );
 
 signals:
-    void valueChanged( const TQDate&amp; date );
+    void valueChanged( const TQDate& date );
 
 protected:
     bool event( TQEvent *e );
@@ -183,8 +147,8 @@ private:
     TQDateEditPrivate* d;
 
 #if defined(TQ_DISABLE_COPY)
-    TQDateEdit( const TQDateEdit &amp; );
-    TQDateEdit &amp;operator=( const TQDateEdit &amp; );
+    TQDateEdit( const TQDateEdit & );
+    TQDateEdit &operator=( const TQDateEdit & );
 #endif
 };
 
@@ -210,27 +174,27 @@ public:
     };
 
     TQTimeEdit( TQWidget* parent=0,  const char* name=0 );
-    TQTimeEdit( const TQTime&amp; time, TQWidget* parent=0,  const char* name=0 );
+    TQTimeEdit( const TQTime& time, TQWidget* parent=0,  const char* name=0 );
     ~TQTimeEdit();
 
     TQSize sizeHint() const;
     TQSize minimumSizeHint() const;
 
 public slots:
-    virtual void setTime( const TQTime&amp; time );
+    virtual void setTime( const TQTime& time );
 
 public:
     TQTime time() const;
     virtual void setAutoAdvance( bool advance );
     bool autoAdvance() const;
 
-    virtual void setMinValue( const TQTime&amp; d ) { setRange( d, maxValue() ); }
+    virtual void setMinValue( const TQTime& d ) { setRange( d, maxValue() ); }
     TQTime minValue() const;
-    virtual void setMaxValue( const TQTime&amp; d ) { setRange( minValue(), d ); }
+    virtual void setMaxValue( const TQTime& d ) { setRange( minValue(), d ); }
     TQTime maxValue() const;
-    virtual void setRange( const TQTime&amp; min, const TQTime&amp; max );
+    virtual void setRange( const TQTime& min, const TQTime& max );
     TQString separator() const;
-    virtual void setSeparator( const TQString&amp; s );
+    virtual void setSeparator( const TQString& s );
 
     uint display() const;
     void setDisplay( uint disp );
@@ -239,7 +203,7 @@ public:
     void removeFirstNumber( int sec );
 
 signals:
-    void valueChanged( const TQTime&amp; time );
+    void valueChanged( const TQTime& time );
 
 protected:
     bool event( TQEvent *e );
@@ -266,8 +230,8 @@ private:
     TQTimeEditPrivate* d;
 
 #if defined(TQ_DISABLE_COPY)
-    TQTimeEdit( const TQTimeEdit &amp; );
-    TQTimeEdit &amp;operator=( const TQTimeEdit &amp; );
+    TQTimeEdit( const TQTimeEdit & );
+    TQTimeEdit &operator=( const TQTimeEdit & );
 #endif
 };
 
@@ -281,7 +245,7 @@ class TQ_EXPORT TQDateTimeEdit : public TQWidget
 
 public:
     TQDateTimeEdit( TQWidget* parent=0, const char* name=0 );
-    TQDateTimeEdit( const TQDateTime&amp; datetime, TQWidget* parent=0,
+    TQDateTimeEdit( const TQDateTime& datetime, TQWidget* parent=0,
 		   const char* name=0 );
     ~TQDateTimeEdit();
 
@@ -289,7 +253,7 @@ public:
     TQSize minimumSizeHint() const;
 
 public slots:
-    virtual void setDateTime( const TQDateTime &amp; dt );
+    virtual void setDateTime( const TQDateTime & dt );
 
 public:
     TQDateTime dateTime() const;
@@ -301,7 +265,7 @@ public:
     bool autoAdvance() const;
 
 signals:
-    void valueChanged( const TQDateTime&amp; datetime );
+    void valueChanged( const TQDateTime& datetime );
 
 protected:
     // ### make init() private in TQt 4.0
@@ -311,8 +275,8 @@ protected:
 protected slots:
     // ### make these two functions private in TQt 4.0,
     //     and merge them into one with no parameter
-    void newValue( const TQDate&amp; d );
-    void newValue( const TQTime&amp; t );
+    void newValue( const TQDate& d );
+    void newValue( const TQTime& t );
 
 private:
     TQDateEdit* de;
@@ -320,19 +284,10 @@ private:
     TQDateTimeEditPrivate* d;
 
 #if defined(TQ_DISABLE_COPY)
-    TQDateTimeEdit( const TQDateTimeEdit &amp; );
-    TQDateTimeEdit &amp;operator=( const TQDateTimeEdit &amp; );
+    TQDateTimeEdit( const TQDateTimeEdit & );
+    TQDateTimeEdit &operator=( const TQDateTimeEdit & );
 #endif
 };
 
 #endif
 #endif
-</pre>
-<!-- eof -->
-<p><address><hr><div align=center>
-<table width=100% cellspacing=0 border=0><tr>
-<td>Copyright &copy; 2007
-<a href="troll.html">Trolltech</a><td align=center><a href="trademarks.html">Trademarks</a>
-<td align=right><div align=right>TQt 3.3.8</div>
-</table></div></address></body>
-</html>

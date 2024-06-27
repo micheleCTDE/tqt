@@ -41,7 +41,7 @@
 #include "tqsql_mysql.h"
 #include <private/tqsqlextension_p.h>
 
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <tqvaluevector.h>
 #include <tqsqlrecord.h>
 

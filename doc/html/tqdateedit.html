@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/widgets/qdatetimeedit.cpp:844 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/widgets/tqdatetimeedit.cpp:844 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,9 +33,9 @@ body { background: #ffffff; color: black; }
 
 <p>The TQDateEdit class provides a date editor.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qdatetimeedit-h.html">ntqdatetimeedit.h</a>&gt;</tt>
-<p>Inherits <a href="qdatetimeeditbase.html">TQDateTimeEditBase</a>.
-<p><a href="qdateedit-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqdatetimeedit-h.html">tqdatetimeedit.h</a>&gt;</tt>
+<p>Inherits <a href="tqdatetimeeditbase.html">TQDateTimeEditBase</a>.
+<p><a href="tqdateedit-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQDateEdit"><b>TQDateEdit</b></a> ( TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
@@ -98,9 +98,9 @@ or in year, month, day order if the system doesn't provide this
 information. It is recommended that the TQDateEdit be initialised
 with a date, e.g.
 <p> <pre>
-    TQDateEdit *dateEdit = new TQDateEdit( TQDate::<a href="qdate.html#currentDate">currentDate</a>(), this );
-    dateEdit-&gt;<a href="#setRange">setRange</a>( TQDate::<a href="qdate.html#currentDate">currentDate</a>().addDays( -365 ),
-                        TQDate::<a href="qdate.html#currentDate">currentDate</a>().addDays(  365 ) );
+    TQDateEdit *dateEdit = new TQDateEdit( TQDate::<a href="tqdate.html#currentDate">currentDate</a>(), this );
+    dateEdit-&gt;<a href="#setRange">setRange</a>( TQDate::<a href="tqdate.html#currentDate">currentDate</a>().addDays( -365 ),
+                        TQDate::<a href="tqdate.html#currentDate">currentDate</a>().addDays(  365 ) );
     dateEdit-&gt;<a href="#setOrder">setOrder</a>( TQDateEdit::<a href="#Order-enum">MDY</a> );
     dateEdit-&gt;<a href="#setAutoAdvance">setAutoAdvance</a>( TRUE );
     </pre>
@@ -112,7 +112,7 @@ advance property is TRUE (as we've set it here) when the user
 completes a section of the date, e.g. enters two digits for the
 month, they are automatically taken to the next section.
 <p> The maximum and minimum values for a date value in the date editor
-default to the maximum and minimum values for a <a href="qdate.html">TQDate</a>. You can
+default to the maximum and minimum values for a <a href="tqdate.html">TQDate</a>. You can
 change this by calling <a href="#setMinValue">setMinValue</a>(), <a href="#setMaxValue">setMaxValue</a>() or <a href="#setRange">setRange</a>().
 <p> Terminology: A TQDateEdit widget comprises three 'sections', one
 each for the year, month and day. You can change the separator
@@ -120,7 +120,7 @@ character using TQDateTimeEditor::setSeparator(), by default the
 separator will be taken from the systems settings. If that is
 not possible, it defaults to "-".
 <p> <center><img src="datetimewidgets.png" alt="Date Time Widgets"></center> 
-<p> <p>See also <a href="qdate.html">TQDate</a>, <a href="qtimeedit.html">TQTimeEdit</a>, <a href="ntqdatetimeedit.html">TQDateTimeEdit</a>, <a href="advanced.html">Advanced Widgets</a>, and <a href="time.html">Time and Date</a>.
+<p> <p>See also <a href="tqdate.html">TQDate</a>, <a href="tqtimeedit.html">TQTimeEdit</a>, <a href="tqdatetimeedit.html">TQDateTimeEdit</a>, <a href="advanced.html">Advanced Widgets</a>, and <a href="time.html">Time and Date</a>.
 
 <hr><h2>Member Type Documentation</h2>
 <h3 class=fn><a name="Order-enum"></a>TQDateEdit::Order</h3>
@@ -140,7 +140,7 @@ not be used)
 Constructs an empty date editor which is a child of <em>parent</em> and
 called name <em>name</em>.
 
-<h3 class=fn><a name="TQDateEdit-2"></a>TQDateEdit::TQDateEdit ( const&nbsp;<a href="qdate.html">TQDate</a>&nbsp;&amp;&nbsp;date, <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
+<h3 class=fn><a name="TQDateEdit-2"></a>TQDateEdit::TQDateEdit ( const&nbsp;<a href="tqdate.html">TQDate</a>&nbsp;&amp;&nbsp;date, <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Constructs a date editor with the initial value <em>date</em>, parent <em>parent</em> and called <em>name</em>.
@@ -152,10 +152,10 @@ Destroys the object and frees any allocated resources.
 
 <h3 class=fn>bool <a name="autoAdvance"></a>TQDateEdit::autoAdvance () const
 </h3><p>Returns TRUE if the editor automatically advances to the next section; otherwise returns FALSE.
-See the <a href="qdateedit.html#autoAdvance-prop">"autoAdvance"</a> property for details.
-<h3 class=fn><a href="qdate.html">TQDate</a> <a name="date"></a>TQDateEdit::date () const
+See the <a href="tqdateedit.html#autoAdvance-prop">"autoAdvance"</a> property for details.
+<h3 class=fn><a href="tqdate.html">TQDate</a> <a name="date"></a>TQDateEdit::date () const
 </h3><p>Returns the editor's date value.
-See the <a href="qdateedit.html#date-prop">"date"</a> property for details.
+See the <a href="tqdateedit.html#date-prop">"date"</a> property for details.
 <h3 class=fn>void <a name="fix"></a>TQDateEdit::fix ()<tt> [virtual protected]</tt>
 </h3>
 Attempts to fix any invalid date entries.
@@ -171,15 +171,15 @@ in the range 2100..2999.
 minimum valid day\month in the range.
 </ul>
 <p> 
-<h3 class=fn><a href="qdate.html">TQDate</a> <a name="maxValue"></a>TQDateEdit::maxValue () const
+<h3 class=fn><a href="tqdate.html">TQDate</a> <a name="maxValue"></a>TQDateEdit::maxValue () const
 </h3><p>Returns the editor's maximum value.
-See the <a href="qdateedit.html#maxValue-prop">"maxValue"</a> property for details.
-<h3 class=fn><a href="qdate.html">TQDate</a> <a name="minValue"></a>TQDateEdit::minValue () const
+See the <a href="tqdateedit.html#maxValue-prop">"maxValue"</a> property for details.
+<h3 class=fn><a href="tqdate.html">TQDate</a> <a name="minValue"></a>TQDateEdit::minValue () const
 </h3><p>Returns the editor's minimum value.
-See the <a href="qdateedit.html#minValue-prop">"minValue"</a> property for details.
-<h3 class=fn><a href="qdateedit.html#Order-enum">Order</a> <a name="order"></a>TQDateEdit::order () const
+See the <a href="tqdateedit.html#minValue-prop">"minValue"</a> property for details.
+<h3 class=fn><a href="tqdateedit.html#Order-enum">Order</a> <a name="order"></a>TQDateEdit::order () const
 </h3><p>Returns the order in which the year, month and day appear.
-See the <a href="qdateedit.html#order-prop">"order"</a> property for details.
+See the <a href="tqdateedit.html#order-prop">"order"</a> property for details.
 <h3 class=fn><a href="tqstring.html">TQString</a> <a name="sectionFormattedText"></a>TQDateEdit::sectionFormattedText ( int&nbsp;sec )<tt> [virtual protected]</tt>
 </h3>
 Returns the formatted number for section <em>sec</em>. This will
@@ -193,30 +193,30 @@ Returns the editor's separator.
 
 <h3 class=fn>void <a name="setAutoAdvance"></a>TQDateEdit::setAutoAdvance ( bool&nbsp;advance )<tt> [virtual]</tt>
 </h3><p>Sets whether the editor automatically advances to the next section to <em>advance</em>.
-See the <a href="qdateedit.html#autoAdvance-prop">"autoAdvance"</a> property for details.
-<h3 class=fn>void <a name="setDate"></a>TQDateEdit::setDate ( const&nbsp;<a href="qdate.html">TQDate</a>&nbsp;&amp;&nbsp;date )<tt> [virtual slot]</tt>
+See the <a href="tqdateedit.html#autoAdvance-prop">"autoAdvance"</a> property for details.
+<h3 class=fn>void <a name="setDate"></a>TQDateEdit::setDate ( const&nbsp;<a href="tqdate.html">TQDate</a>&nbsp;&amp;&nbsp;date )<tt> [virtual slot]</tt>
 </h3><p>Sets the editor's date value to <em>date</em>.
-See the <a href="qdateedit.html#date-prop">"date"</a> property for details.
+See the <a href="tqdateedit.html#date-prop">"date"</a> property for details.
 <h3 class=fn>void <a name="setDay"></a>TQDateEdit::setDay ( int&nbsp;day )<tt> [virtual protected]</tt>
 </h3>
 Sets the day to <em>day</em>, which must be a valid day. The function
 will ensure that the <em>day</em> set is valid for the month and year.
 
-<h3 class=fn>void <a name="setMaxValue"></a>TQDateEdit::setMaxValue ( const&nbsp;<a href="qdate.html">TQDate</a>&nbsp;&amp;&nbsp;d )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="setMaxValue"></a>TQDateEdit::setMaxValue ( const&nbsp;<a href="tqdate.html">TQDate</a>&nbsp;&amp;&nbsp;d )<tt> [virtual]</tt>
 </h3><p>Sets the editor's maximum value to <em>d</em>.
-See the <a href="qdateedit.html#maxValue-prop">"maxValue"</a> property for details.
-<h3 class=fn>void <a name="setMinValue"></a>TQDateEdit::setMinValue ( const&nbsp;<a href="qdate.html">TQDate</a>&nbsp;&amp;&nbsp;d )<tt> [virtual]</tt>
+See the <a href="tqdateedit.html#maxValue-prop">"maxValue"</a> property for details.
+<h3 class=fn>void <a name="setMinValue"></a>TQDateEdit::setMinValue ( const&nbsp;<a href="tqdate.html">TQDate</a>&nbsp;&amp;&nbsp;d )<tt> [virtual]</tt>
 </h3><p>Sets the editor's minimum value to <em>d</em>.
-See the <a href="qdateedit.html#minValue-prop">"minValue"</a> property for details.
+See the <a href="tqdateedit.html#minValue-prop">"minValue"</a> property for details.
 <h3 class=fn>void <a name="setMonth"></a>TQDateEdit::setMonth ( int&nbsp;month )<tt> [virtual protected]</tt>
 </h3>
 Sets the month to <em>month</em>, which must be a valid month, i.e.
 between 1 and 12.
 
-<h3 class=fn>void <a name="setOrder"></a>TQDateEdit::setOrder ( <a href="qdateedit.html#Order-enum">Order</a>&nbsp;order )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="setOrder"></a>TQDateEdit::setOrder ( <a href="tqdateedit.html#Order-enum">Order</a>&nbsp;order )<tt> [virtual]</tt>
 </h3><p>Sets the order in which the year, month and day appear to <em>order</em>.
-See the <a href="qdateedit.html#order-prop">"order"</a> property for details.
-<h3 class=fn>void <a name="setRange"></a>TQDateEdit::setRange ( const&nbsp;<a href="qdate.html">TQDate</a>&nbsp;&amp;&nbsp;min, const&nbsp;<a href="qdate.html">TQDate</a>&nbsp;&amp;&nbsp;max )<tt> [virtual]</tt>
+See the <a href="tqdateedit.html#order-prop">"order"</a> property for details.
+<h3 class=fn>void <a name="setRange"></a>TQDateEdit::setRange ( const&nbsp;<a href="tqdate.html">TQDate</a>&nbsp;&amp;&nbsp;min, const&nbsp;<a href="tqdate.html">TQDate</a>&nbsp;&amp;&nbsp;max )<tt> [virtual]</tt>
 </h3>
 Sets the valid input range for the editor to be from <em>min</em> to <em>max</em> inclusive. If <em>min</em> is invalid no minimum date will be set.
 Similarly, if <em>max</em> is invalid no maximum date will be set.
@@ -230,14 +230,14 @@ character of <em>s</em> is used.
 </h3>
 Sets the year to <em>year</em>, which must be a valid year. The range
 currently supported is from 1752 to 8000.
-<p> <p>See also <a href="qdate.html">TQDate</a>.
+<p> <p>See also <a href="tqdate.html">TQDate</a>.
 
 <h3 class=fn>void <a name="updateButtons"></a>TQDateEdit::updateButtons ()<tt> [protected slot]</tt>
 </h3>
 Enables/disables the push buttons according to the min/max date
 for this widget.
 
-<h3 class=fn>void <a name="valueChanged"></a>TQDateEdit::valueChanged ( const&nbsp;<a href="qdate.html">TQDate</a>&nbsp;&amp;&nbsp;date )<tt> [signal]</tt>
+<h3 class=fn>void <a name="valueChanged"></a>TQDateEdit::valueChanged ( const&nbsp;<a href="tqdate.html">TQDate</a>&nbsp;&amp;&nbsp;date )<tt> [signal]</tt>
 </h3>
 
 <p> This signal is emitted whenever the editor's value changes. The <em>date</em> parameter is the new value.
@@ -250,7 +250,7 @@ focus to the next date section if a user has completed a section.
 The default is FALSE.
 
 <p>Set this property's value with <a href="#setAutoAdvance">setAutoAdvance</a>() and get this property's value with <a href="#autoAdvance">autoAdvance</a>().
-<h3 class=fn><a href="qdate.html">TQDate</a> <a name="date-prop"></a>date</h3>
+<h3 class=fn><a href="tqdate.html">TQDate</a> <a name="date-prop"></a>date</h3>
 <p>This property holds the editor's date value.
 <p>If the date property is not valid, the editor displays all zeroes
 and <a href="#date">TQDateEdit::date</a>() will return an invalid date. It is strongly
@@ -261,7 +261,7 @@ invalid date will fail.
 <a href="#minValue">minValue</a>(), or is greater than <a href="#maxValue">maxValue</a>(), nothing happens.
 
 <p>Set this property's value with <a href="#setDate">setDate</a>() and get this property's value with <a href="#date">date</a>().
-<h3 class=fn><a href="qdate.html">TQDate</a> <a name="maxValue-prop"></a>maxValue</h3>
+<h3 class=fn><a href="tqdate.html">TQDate</a> <a name="maxValue-prop"></a>maxValue</h3>
 <p>This property holds the editor's maximum value.
 <p>Setting the maximum date value for the editor is equivalent to
 calling <a href="#setRange">TQDateEdit::setRange</a>( <a href="#minValue">minValue</a>(), <em>d</em> ), where <em>d</em> is the
@@ -269,7 +269,7 @@ maximum date. The default maximum date is 8000-12-31.
 <p> <p>See also <a href="#minValue-prop">minValue</a> and <a href="#setRange">setRange</a>().
 
 <p>Set this property's value with <a href="#setMaxValue">setMaxValue</a>() and get this property's value with <a href="#maxValue">maxValue</a>().
-<h3 class=fn><a href="qdate.html">TQDate</a> <a name="minValue-prop"></a>minValue</h3>
+<h3 class=fn><a href="tqdate.html">TQDate</a> <a name="minValue-prop"></a>minValue</h3>
 <p>This property holds the editor's minimum value.
 <p>Setting the minimum date value is equivalent to calling
 <a href="#setRange">TQDateEdit::setRange</a>( <em>d</em>, <a href="#maxValue">maxValue</a>() ), where <em>d</em> is the minimum
@@ -277,7 +277,7 @@ date. The default minimum date is 1752-09-14.
 <p> <p>See also <a href="#maxValue-prop">maxValue</a> and <a href="#setRange">setRange</a>().
 
 <p>Set this property's value with <a href="#setMinValue">setMinValue</a>() and get this property's value with <a href="#minValue">minValue</a>().
-<h3 class=fn><a href="qdateedit.html#Order-enum">Order</a> <a name="order-prop"></a>order</h3>
+<h3 class=fn><a href="tqdateedit.html#Order-enum">Order</a> <a name="order-prop"></a>order</h3>
 <p>This property holds the order in which the year, month and day appear.
 <p>The default order is locale dependent.
 <p> <p>See also <a href="#Order-enum">Order</a>.

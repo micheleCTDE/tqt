@@ -78,7 +78,7 @@ kernel {
 		  $$KERNEL_H/tqstyle.h \
 		  $$KERNEL_H/tqstylesheet.h \
 		  $$KERNEL_H/ntqthread.h \
-		  $$KERNEL_H/ntqtimer.h \
+		  $$KERNEL_H/tqtimer.h \
 		  $$KERNEL_H/ntqurl.h \
 		  $$KERNEL_H/ntqlocalfs.h \
 		  $$KERNEL_H/ntqurloperator.h \
@@ -249,7 +249,7 @@ kernel {
 		  $$KERNEL_CPP/qsound.cpp \
 		  $$KERNEL_CPP/tqstylesheet.cpp \
 		  $$KERNEL_CPP/qthread.cpp \
-		  $$KERNEL_CPP/qtimer.cpp \
+		  $$KERNEL_CPP/tqtimer.cpp \
 		  $$KERNEL_CPP/qurl.cpp \
 		  $$KERNEL_CPP/qlocalfs.cpp \
 		  $$KERNEL_CPP/qurloperator.cpp \

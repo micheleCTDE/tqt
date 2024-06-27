@@ -1,7 +1,7 @@
 #include "graph.h"
 #include <tqcanvas.h>
 #include <stdlib.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <ntqhbox.h>
 #include <ntqpushbutton.h>
 #include <ntqslider.h>

@@ -48,7 +48,7 @@
 #include "ntqurloperator.h"
 #include "tqstringlist.h"
 #include "ntqregexp.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqfileinfo.h"
 #include "tqptrdict.h" // binary compatibility
 

@@ -16,7 +16,7 @@ SOURCES		= ../tools/qbuffer.cpp	    \
 		  ../tools/tqptrcollection.cpp  \
 		  ../tools/qcstring.cpp	    \
 		  ../tools/qdatastream.cpp  \
-		  ../tools/qdatetime.cpp    \
+		  ../tools/tqdatetime.cpp    \
 		  ../tools/qfile.cpp	    \
 		  ../tools/qdir.cpp	    \
 		  ../tools/qfileinfo.cpp    \

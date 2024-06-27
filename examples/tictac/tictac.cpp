@@ -16,7 +16,7 @@
 #include <ntqlabel.h>
 #include <ntqlayout.h>
 #include <stdlib.h>				// rand() function
-#include <ntqdatetime.h>				// seed for rand()
+#include <tqdatetime.h>				// seed for rand()
 
 
 //***************************************************************************

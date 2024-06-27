@@ -52,7 +52,7 @@
 #include <tqobjectlist.h>
 #include <ntqpainter.h>
 #include <tqstyle.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 
 TQAction *ActionDrag::the_action = 0;
 

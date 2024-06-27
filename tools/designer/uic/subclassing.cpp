@@ -37,7 +37,7 @@
 #include "domtool.h"
 #include <ntqfile.h>
 #include <tqstringlist.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #define NO_STATIC_COLORS
 #include <globaldefs.h>
 #include <ntqregexp.h>

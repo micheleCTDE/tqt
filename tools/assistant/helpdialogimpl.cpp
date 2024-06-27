@@ -61,7 +61,7 @@
 #include <ntqtabwidget.h>
 #include <tqtextbrowser.h>
 #include <tqtextstream.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqurl.h>
 #include <ntqvalidator.h>
 

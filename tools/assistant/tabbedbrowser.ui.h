@@ -12,7 +12,7 @@
 #include <ntqpixmap.h>
 #include <tqiconset.h>
 #include <tqstyle.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 
 #include "config.h"
 

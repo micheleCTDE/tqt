@@ -51,7 +51,7 @@
 #include <ntqcombobox.h>
 #include <ntqspinbox.h>
 #include <ntqinputdialog.h>
-#include <ntqdatetimeedit.h>
+#include <tqdatetimeedit.h>
 #include <tqtextedit.h>
 
 #include "defs.h"

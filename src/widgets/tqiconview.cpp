@@ -56,7 +56,7 @@
 #include "tqimage.h"
 #include "ntqpen.h"
 #include "ntqbrush.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqcursor.h"
 #include "ntqapplication.h"
 #include "tqtextedit.h"

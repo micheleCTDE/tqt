@@ -53,7 +53,7 @@
 #include "ntqpixmap.h"
 #include "ntqapplication.h"
 #include "tqptrdict.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "tqstringlist.h"
 #include "tqstyle.h"
 #include "ntqpopupmenu.h"

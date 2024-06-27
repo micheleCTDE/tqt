@@ -48,7 +48,7 @@
 #include "tqobjectlist.h"
 #include "ntqlayout.h"
 #include "tqtextcodec.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "ntqcursor.h"
 #include "qt_x11_p.h"
 #include <stdlib.h>

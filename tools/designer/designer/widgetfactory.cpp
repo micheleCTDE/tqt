@@ -63,7 +63,7 @@
 #ifndef TQT_NO_SQL
 #include <tqdatatable.h>
 #endif
-#include <ntqdatetimeedit.h>
+#include <tqdatetimeedit.h>
 #include <ntqlineedit.h>
 #include <ntqspinbox.h>
 #include <ntqmultilineedit.h>
@@ -87,7 +87,7 @@
 #include <tqwidgetstack.h>
 #include <ntqwizard.h>
 #include <tqvaluelist.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqscrollbar.h>
 #include <ntqmainwindow.h>
 #include <ntqmenubar.h>

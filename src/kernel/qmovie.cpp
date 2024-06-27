@@ -40,7 +40,7 @@
 
 // #define QT_SAVE_MOVIE_HACK
 
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqpainter.h"
 #include "tqptrlist.h"
 #include "ntqbitmap.h"

@@ -11,7 +11,7 @@
 
 #include <ntqpainter.h>
 #include <ntqlayout.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqpushbutton.h>
 #include <ntqframe.h>
 #include <ntqdial.h>

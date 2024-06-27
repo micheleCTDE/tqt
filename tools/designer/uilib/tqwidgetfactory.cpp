@@ -98,7 +98,7 @@
 #include <ntqpopupmenu.h>
 #include <ntqmenubar.h>
 #include <ntqpopupmenu.h>
-#include <ntqdatetimeedit.h>
+#include <tqdatetimeedit.h>
 #include <ntqvbox.h>
 #include <ntqhbox.h>
 #include <ntqgrid.h>

@@ -136,7 +136,7 @@ over (luckily for the player :-).
         timerCount = 0;
         shoot_ang = ang;
         shoot_f = f;
-    <a name="x2407"></a>    autoShootTimer-&gt;<a href="ntqtimer.html#start">start</a>( 50 );
+    <a name="x2407"></a>    autoShootTimer-&gt;<a href="tqtimer.html#start">start</a>( 50 );
         emit canShoot( FALSE );
     }
 </pre>
@@ -148,7 +148,7 @@ cannot shoot now.
         if ( gameEnded )
             return;
         if ( isShooting() )
-            autoShootTimer-&gt;<a href="ntqtimer.html#stop">stop</a>();
+            autoShootTimer-&gt;<a href="tqtimer.html#stop">stop</a>();
         gameEnded = TRUE;
         <a href="tqwidget.html#repaint">repaint</a>();
     }
@@ -165,7 +165,7 @@ widget.
 <p> <pre>    void CannonField::restartGame()
     {
         if ( isShooting() )
-    <a name="x2408"></a>        autoShootTimer-&gt;<a href="ntqtimer.html#stop">stop</a>();
+    <a name="x2408"></a>        autoShootTimer-&gt;<a href="tqtimer.html#stop">stop</a>();
         gameEnded = FALSE;
         <a href="tqwidget.html#repaint">repaint</a>();
         emit canShoot( TRUE );

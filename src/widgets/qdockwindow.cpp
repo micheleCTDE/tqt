@@ -51,7 +51,7 @@
 #include "ntqtoolbar.h"
 #include "ntqlayout.h"
 #include "ntqmainwindow.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqtooltip.h"
 #include "ntqguardedptr.h"
 #include "ntqcursor.h"

@@ -50,7 +50,7 @@
 #include "ntqcstring.h"
 #include "ntqbuffer.h"
 #include "ntqurloperator.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "private/qinternal_p.h"
 
 //#define TQHTTP_DEBUG

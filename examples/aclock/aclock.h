@@ -11,7 +11,7 @@
 #define ACLOCK_H
 
 #include <tqwidget.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 
 class TQTimer;
 class AnalogClock : public TQWidget		// analog clock widget

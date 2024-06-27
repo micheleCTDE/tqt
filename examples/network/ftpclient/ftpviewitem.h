@@ -11,7 +11,7 @@
 #define FTPVIEWITEM_H
 
 #include <ntqlistview.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 
 class FtpViewItem : public TQListViewItem
 {

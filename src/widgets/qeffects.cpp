@@ -44,8 +44,8 @@
 #include "qeffects_p.h"
 #include "ntqpixmap.h"
 #include "tqimage.h"
-#include "ntqtimer.h"
-#include "ntqdatetime.h"
+#include "tqtimer.h"
+#include "tqdatetime.h"
 #include "ntqguardedptr.h"
 #include "ntqscrollview.h"
 

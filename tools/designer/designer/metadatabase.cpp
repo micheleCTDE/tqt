@@ -52,7 +52,7 @@
 #include <ntqmainwindow.h>
 #include <ntqregexp.h>
 #include <private/qpluginmanager_p.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
 #include <tqtextstream.h>

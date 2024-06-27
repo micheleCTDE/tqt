@@ -52,7 +52,7 @@
 #include "ntqtoolbutton.h"
 #include "ntqpopupmenu.h"
 #include "ntqcombobox.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "tqwidgetlist.h"
 #include "tqstyle.h"
 

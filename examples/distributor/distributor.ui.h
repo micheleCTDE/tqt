@@ -16,7 +16,7 @@
 #include <ntqlineedit.h>
 #include <ntqmessagebox.h>
 #include <ntqpushbutton.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 
 
 void Distributor::init()

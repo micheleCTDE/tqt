@@ -42,7 +42,7 @@
 #include "ntqpaintdevicemetrics.h"
 #include "ntqpixmap.h"
 #include "ntqpainter.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "tqptrdict.h"
 #include "ntqtoolbutton.h"
 #include "ntqshared.h"

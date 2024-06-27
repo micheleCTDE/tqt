@@ -35,7 +35,7 @@
 #include <ntqfile.h>
 #include <tqimage.h>
 #include <tqstringlist.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <ntqfileinfo.h>
 #include <stdio.h>
 #include <ctype.h>

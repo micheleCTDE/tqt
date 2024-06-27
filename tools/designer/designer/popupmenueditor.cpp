@@ -42,7 +42,7 @@
 #include <ntqrect.h>
 #include <ntqsize.h>
 #include <tqstyle.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include "actiondnd.h"
 #include "actioneditorimpl.h"
 #include "command.h"

@@ -45,7 +45,7 @@
 #include "ntqcombobox.h"
 
 #include "tqeditorfactory.h"
-#include "ntqdatetimeedit.h"
+#include "tqdatetimeedit.h"
 
 #ifndef TQT_NO_SQL_EDIT_WIDGETS
 

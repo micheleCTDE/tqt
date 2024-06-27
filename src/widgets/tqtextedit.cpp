@@ -57,7 +57,7 @@
 #include "tqstyle.h"
 #include "ntqsize.h"
 #include "ntqevent.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqapplication.h"
 #include "ntqlistbox.h"
 #include "ntqvbox.h"

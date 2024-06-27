@@ -59,7 +59,7 @@
 #include <ntqtabbar.h>
 #include <ntqfeatures.h>
 #include <ntqapplication.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include "../interfaces/languageinterface.h"
 #include <ntqworkspace.h>
 #include <ntqaccel.h>

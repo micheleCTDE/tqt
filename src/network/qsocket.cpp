@@ -41,7 +41,7 @@
 #include "ntqsocket.h"
 #ifndef TQT_NO_NETWORK
 #include "tqptrlist.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqsocketdevice.h"
 #include "ntqdns.h"
 #include "private/qinternal_p.h"

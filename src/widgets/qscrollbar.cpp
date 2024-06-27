@@ -43,7 +43,7 @@
 #include "ntqpainter.h"
 #include "ntqbitmap.h"
 #include "ntqapplication.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "tqstyle.h"
 #ifndef TQT_NO_CURSOR
 #include <ntqcursor.h>

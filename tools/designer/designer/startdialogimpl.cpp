@@ -12,7 +12,7 @@
 #include <ntqlayout.h>
 #include <ntqfileinfo.h>
 #include <tqmap.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <ntqapplication.h>
 #include <ntqcheckbox.h>
 #include <ntqurl.h>

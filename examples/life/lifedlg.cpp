@@ -13,7 +13,7 @@
 #include <ntqlabel.h>
 #include <ntqslider.h>
 #include <ntqcombobox.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <stdlib.h>
 
 #include "patterns.cpp"

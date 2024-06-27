@@ -49,7 +49,7 @@
 #include "ntqscrollview.h"
 #include "tqptrdict.h"
 #include "ntqapplication.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "tqstyle.h"
 #include "ntqlistview.h"
 #ifdef TQ_WS_MAC

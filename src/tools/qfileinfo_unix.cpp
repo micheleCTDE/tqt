@@ -41,7 +41,7 @@
 #include "qplatformdefs.h"
 #include "ntqfileinfo.h"
 #include "qfiledefs_p.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "ntqdir.h"
 
 #include <limits.h>

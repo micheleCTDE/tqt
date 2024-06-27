@@ -10,7 +10,7 @@
 #include "qtetrix.h"
 #include <ntqapplication.h>
 #include <ntqlabel.h>
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 
 
 void drawTetrixButton( TQPainter *p, int x, int y, int w, int h,

@@ -45,12 +45,12 @@
 #include "ntqaccel.h"
 #include "ntqpainter.h"
 #include "ntqdrawutil.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #include "ntqpushbutton.h"
 #include "ntqcursor.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include <limits.h>
 
 // If the operation is expected to take this long (as predicted by

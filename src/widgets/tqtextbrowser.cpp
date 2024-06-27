@@ -52,7 +52,7 @@
 #include "tqtextstream.h"
 #include "ntqlayout.h"
 #include "ntqbitmap.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "tqimage.h"
 #include "ntqsimplerichtext.h"
 #include "ntqdragobject.h"

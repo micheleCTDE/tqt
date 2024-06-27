@@ -347,7 +347,7 @@ tryTerminate().
 is to do something like this:
 <pre>
         process-&gt;tryTerminate();
-        TQTimer::<a href="ntqtimer.html#singleShot">singleShot</a>( 5000, process, TQ_SLOT( <a href="#kill">kill</a>() ) );
+        TQTimer::<a href="tqtimer.html#singleShot">singleShot</a>( 5000, process, TQ_SLOT( <a href="#kill">kill</a>() ) );
     </pre>
  
 <p> This tries to terminate the process the nice way. If the process

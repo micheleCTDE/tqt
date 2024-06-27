@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_SQL
 
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "tqsqlextension_p.h"
 
 // database states

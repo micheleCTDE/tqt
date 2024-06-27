@@ -42,7 +42,7 @@
 #define TQSETTINGS_H
 
 #ifndef QT_H
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "tqstringlist.h"
 #endif // QT_H
 

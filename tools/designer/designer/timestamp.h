@@ -35,8 +35,8 @@
 #define TIMESTAMP_H
 
 #include <tqobject.h>
-#include <ntqdatetime.h>
-#include <ntqtimer.h>
+#include <tqdatetime.h>
+#include <tqtimer.h>
 
 class TimeStamp : public TQObject
 {

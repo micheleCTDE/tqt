@@ -36,7 +36,7 @@
 #include <ntqsocket.h>
 #include <tqtextstream.h>
 #include <ntqprocess.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqfileinfo.h>
 
 class TQAssistantClientPrivate

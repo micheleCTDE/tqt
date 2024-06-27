@@ -1,4 +1,4 @@
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #include <ntqmainwindow.h>
 #include <ntqstatusbar.h>
 #include <ntqmessagebox.h>

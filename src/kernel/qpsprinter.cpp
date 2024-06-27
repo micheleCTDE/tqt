@@ -60,7 +60,7 @@
 #include "ntqapplication.h"
 #include "ntqpaintdevicemetrics.h"
 #include "tqimage.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "tqstring.h"
 #include "ntqdict.h"
 #include "ntqmemarray.h"
@@ -5351,7 +5351,7 @@ static void emitBits( char *out, int & byte, int & bit,
 
 //#define DEBUG_COMPRESS
 #ifdef DEBUG_COMPRESS
-#include <ntqdatetime.h>
+#include <tqdatetime.h>
 #endif
 
 static TQByteArray compress( const TQImage & image, bool gray ) {

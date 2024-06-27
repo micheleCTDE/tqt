@@ -105,7 +105,7 @@ The function returns TRUE if the caller should delete the original copy of the d
 .PP
 If the drag contains \fIreferences\fR to information (e.g. file names in a QUriDrag are references) then the return value should always be ignored, as the target is expected to manipulate the referred-to content directly. On X11 the return value should always be correct anyway, but on Windows this is not necessarily the case (e.g. the file manager starts a background process to move files, so the source \fImust not\fR delete the files!)
 .PP
-Note that on Windows the drag operation will spin a blocking modal event loop that will not dispatch any QTimers.
+Note that on Windows the drag operation will spin a blocking modal event loop that will not dispatch any TQTimers.
 .PP
 Example: dirview/dirview.cpp.
 .SH "bool QDragObject::drag ( DragMode mode )\fC [virtual protected]\fR"

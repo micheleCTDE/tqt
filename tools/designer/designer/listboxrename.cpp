@@ -33,7 +33,7 @@
 
 #include <ntqheader.h>
 #include <ntqlineedit.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include "listboxrename.h"
 
 class EditableListBoxItem : public TQListBoxItem

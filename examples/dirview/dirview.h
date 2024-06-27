@@ -14,7 +14,7 @@
 #include <tqstring.h>
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 
 class TQWidget;
 class TQDragEnterEvent;

@@ -51,9 +51,9 @@
 #include "ntqpopupmenu.h"
 #include "tqvaluelist.h"
 #include "tqsqlmanager_p.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "ntqcursor.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 
 //#define QT_DEBUG_DATATABLE
 

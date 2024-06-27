@@ -49,7 +49,7 @@
 #include "ntqapplication.h"
 #include "ntqdragobject.h"
 #include "ntqpopupmenu.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqdict.h"
 #include "../kernel/qrichtext_p.h"
 

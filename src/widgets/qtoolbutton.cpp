@@ -52,7 +52,7 @@
 #include "ntqtoolbar.h"
 #include "tqimage.h"
 #include "tqiconset.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqpopupmenu.h"
 #include "ntqguardedptr.h"
 

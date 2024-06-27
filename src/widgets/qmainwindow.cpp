@@ -41,7 +41,7 @@
 #include "ntqmainwindow.h"
 #ifndef TQT_NO_MAINWINDOW
 
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqlayout.h"
 #include "tqobjectlist.h"
 #include "ntqintdict.h"
@@ -56,7 +56,7 @@
 #include "ntqstatusbar.h"
 #include "ntqscrollview.h"
 #include "ntqtooltip.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "ntqwhatsthis.h"
 #include "ntqbitmap.h"
 #include "ntqdockarea.h"

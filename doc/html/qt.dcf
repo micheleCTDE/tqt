@@ -1474,124 +1474,124 @@
     <section ref="tqdataview-members.html" title="List of All Member Functions"/>
     <section ref="tqdataview-h.html" title="Header File"/>
 </section>
-<section ref="qdate.html" title="QDate Class Reference">
-    <keyword ref="qdate.html">QDate</keyword>
-    <keyword ref="qdate.html#addDays">addDays</keyword>
-    <keyword ref="qdate.html#addMonths">addMonths</keyword>
-    <keyword ref="qdate.html#addYears">addYears</keyword>
-    <keyword ref="qdate.html#currentDate">currentDate</keyword>
-    <keyword ref="qdate.html#day">day</keyword>
-    <keyword ref="qdate.html#dayOfWeek">dayOfWeek</keyword>
-    <keyword ref="qdate.html#dayOfYear">dayOfYear</keyword>
-    <keyword ref="qdate.html#daysInMonth">daysInMonth</keyword>
-    <keyword ref="qdate.html#daysInYear">daysInYear</keyword>
-    <keyword ref="qdate.html#daysTo">daysTo</keyword>
-    <keyword ref="qdate.html#fromString">fromString</keyword>
-    <keyword ref="qdate.html#isNull">isNull</keyword>
-    <keyword ref="qdate.html#isValid">isValid</keyword>
-    <keyword ref="qdate.html#leapYear">leapYear</keyword>
-    <keyword ref="qdate.html#longDayName">longDayName</keyword>
-    <keyword ref="qdate.html#longMonthName">longMonthName</keyword>
-    <keyword ref="qdate.html#month">month</keyword>
-    <keyword ref="qdate.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qdate.html#operator-lt">operator&lt;</keyword>
-    <keyword ref="qdate.html#operator-lt-eq">operator&lt;=</keyword>
-    <keyword ref="qdate.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qdate.html#operator-gt">operator&gt;</keyword>
-    <keyword ref="qdate.html#operator-gt-eq">operator&gt;=</keyword>
-    <keyword ref="qdate.html#setYMD">setYMD</keyword>
-    <keyword ref="qdate.html#shortDayName">shortDayName</keyword>
-    <keyword ref="qdate.html#shortMonthName">shortMonthName</keyword>
-    <keyword ref="qdate.html#toString">toString</keyword>
-    <keyword ref="qdate.html#weekNumber">weekNumber</keyword>
-    <keyword ref="qdate.html#year">year</keyword>
-    <keyword ref="qdate.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="qdate.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qdate-members.html" title="List of All Member Functions"/>
-    <section ref="qdatetime-h.html" title="Header File"/>
+<section ref="tqdate.html" title="TQDate Class Reference">
+    <keyword ref="tqdate.html">TQDate</keyword>
+    <keyword ref="tqdate.html#addDays">addDays</keyword>
+    <keyword ref="tqdate.html#addMonths">addMonths</keyword>
+    <keyword ref="tqdate.html#addYears">addYears</keyword>
+    <keyword ref="tqdate.html#currentDate">currentDate</keyword>
+    <keyword ref="tqdate.html#day">day</keyword>
+    <keyword ref="tqdate.html#dayOfWeek">dayOfWeek</keyword>
+    <keyword ref="tqdate.html#dayOfYear">dayOfYear</keyword>
+    <keyword ref="tqdate.html#daysInMonth">daysInMonth</keyword>
+    <keyword ref="tqdate.html#daysInYear">daysInYear</keyword>
+    <keyword ref="tqdate.html#daysTo">daysTo</keyword>
+    <keyword ref="tqdate.html#fromString">fromString</keyword>
+    <keyword ref="tqdate.html#isNull">isNull</keyword>
+    <keyword ref="tqdate.html#isValid">isValid</keyword>
+    <keyword ref="tqdate.html#leapYear">leapYear</keyword>
+    <keyword ref="tqdate.html#longDayName">longDayName</keyword>
+    <keyword ref="tqdate.html#longMonthName">longMonthName</keyword>
+    <keyword ref="tqdate.html#month">month</keyword>
+    <keyword ref="tqdate.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqdate.html#operator-lt">operator&lt;</keyword>
+    <keyword ref="tqdate.html#operator-lt-eq">operator&lt;=</keyword>
+    <keyword ref="tqdate.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqdate.html#operator-gt">operator&gt;</keyword>
+    <keyword ref="tqdate.html#operator-gt-eq">operator&gt;=</keyword>
+    <keyword ref="tqdate.html#setYMD">setYMD</keyword>
+    <keyword ref="tqdate.html#shortDayName">shortDayName</keyword>
+    <keyword ref="tqdate.html#shortMonthName">shortMonthName</keyword>
+    <keyword ref="tqdate.html#toString">toString</keyword>
+    <keyword ref="tqdate.html#weekNumber">weekNumber</keyword>
+    <keyword ref="tqdate.html#year">year</keyword>
+    <keyword ref="tqdate.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqdate.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqdate-members.html" title="List of All Member Functions"/>
+    <section ref="tqdatetime-h.html" title="Header File"/>
 </section>
-<section ref="qdateedit.html" title="QDateEdit Class Reference">
-    <keyword ref="qdateedit.html">QDateEdit</keyword>
-    <keyword ref="qdateedit.html#Order">Order</keyword>
-    <keyword ref="qdateedit.html#autoAdvance">autoAdvance</keyword>
-    <keyword ref="qdateedit.html#autoAdvance-prop">autoAdvance</keyword>
-    <keyword ref="qdateedit.html#date">date</keyword>
-    <keyword ref="qdateedit.html#date-prop">date</keyword>
-    <keyword ref="qdateedit.html#fix">fix</keyword>
-    <keyword ref="qdateedit.html#maxValue">maxValue</keyword>
-    <keyword ref="qdateedit.html#maxValue-prop">maxValue</keyword>
-    <keyword ref="qdateedit.html#minValue">minValue</keyword>
-    <keyword ref="qdateedit.html#minValue-prop">minValue</keyword>
-    <keyword ref="qdateedit.html#order">order</keyword>
-    <keyword ref="qdateedit.html#order-prop">order</keyword>
-    <keyword ref="qdateedit.html#sectionFormattedText">sectionFormattedText</keyword>
-    <keyword ref="qdateedit.html#sectionLength">sectionLength</keyword>
-    <keyword ref="qdateedit.html#sectionText">sectionText</keyword>
-    <keyword ref="qdateedit.html#separator">separator</keyword>
-    <keyword ref="qdateedit.html#setAutoAdvance">setAutoAdvance</keyword>
-    <keyword ref="qdateedit.html#setDate">setDate</keyword>
-    <keyword ref="qdateedit.html#setDay">setDay</keyword>
-    <keyword ref="qdateedit.html#setMaxValue">setMaxValue</keyword>
-    <keyword ref="qdateedit.html#setMinValue">setMinValue</keyword>
-    <keyword ref="qdateedit.html#setMonth">setMonth</keyword>
-    <keyword ref="qdateedit.html#setOrder">setOrder</keyword>
-    <keyword ref="qdateedit.html#setRange">setRange</keyword>
-    <keyword ref="qdateedit.html#setSeparator">setSeparator</keyword>
-    <keyword ref="qdateedit.html#setYear">setYear</keyword>
-    <keyword ref="qdateedit.html#updateButtons">updateButtons</keyword>
-    <keyword ref="qdateedit.html#valueChanged">valueChanged</keyword>
-    <keyword ref="qdateedit.html#~QDateEdit">~QDateEdit</keyword>
-    <section ref="qdateedit-members.html" title="List of All Member Functions"/>
-    <section ref="qdatetimeedit-h.html" title="Header File"/>
+<section ref="tqdateedit.html" title="TQDateEdit Class Reference">
+    <keyword ref="tqdateedit.html">TQDateEdit</keyword>
+    <keyword ref="tqdateedit.html#Order">Order</keyword>
+    <keyword ref="tqdateedit.html#autoAdvance">autoAdvance</keyword>
+    <keyword ref="tqdateedit.html#autoAdvance-prop">autoAdvance</keyword>
+    <keyword ref="tqdateedit.html#date">date</keyword>
+    <keyword ref="tqdateedit.html#date-prop">date</keyword>
+    <keyword ref="tqdateedit.html#fix">fix</keyword>
+    <keyword ref="tqdateedit.html#maxValue">maxValue</keyword>
+    <keyword ref="tqdateedit.html#maxValue-prop">maxValue</keyword>
+    <keyword ref="tqdateedit.html#minValue">minValue</keyword>
+    <keyword ref="tqdateedit.html#minValue-prop">minValue</keyword>
+    <keyword ref="tqdateedit.html#order">order</keyword>
+    <keyword ref="tqdateedit.html#order-prop">order</keyword>
+    <keyword ref="tqdateedit.html#sectionFormattedText">sectionFormattedText</keyword>
+    <keyword ref="tqdateedit.html#sectionLength">sectionLength</keyword>
+    <keyword ref="tqdateedit.html#sectionText">sectionText</keyword>
+    <keyword ref="tqdateedit.html#separator">separator</keyword>
+    <keyword ref="tqdateedit.html#setAutoAdvance">setAutoAdvance</keyword>
+    <keyword ref="tqdateedit.html#setDate">setDate</keyword>
+    <keyword ref="tqdateedit.html#setDay">setDay</keyword>
+    <keyword ref="tqdateedit.html#setMaxValue">setMaxValue</keyword>
+    <keyword ref="tqdateedit.html#setMinValue">setMinValue</keyword>
+    <keyword ref="tqdateedit.html#setMonth">setMonth</keyword>
+    <keyword ref="tqdateedit.html#setOrder">setOrder</keyword>
+    <keyword ref="tqdateedit.html#setRange">setRange</keyword>
+    <keyword ref="tqdateedit.html#setSeparator">setSeparator</keyword>
+    <keyword ref="tqdateedit.html#setYear">setYear</keyword>
+    <keyword ref="tqdateedit.html#updateButtons">updateButtons</keyword>
+    <keyword ref="tqdateedit.html#valueChanged">valueChanged</keyword>
+    <keyword ref="tqdateedit.html#~TQDateEdit">~TQDateEdit</keyword>
+    <section ref="tqdateedit-members.html" title="List of All Member Functions"/>
+    <section ref="tqdatetimeedit-h.html" title="Header File"/>
 </section>
-<section ref="ntqdatetime.html" title="QDateTime Class Reference">
-    <keyword ref="ntqdatetime.html">QDateTime</keyword>
-    <keyword ref="ntqdatetime.html#addDays">addDays</keyword>
-    <keyword ref="ntqdatetime.html#addMonths">addMonths</keyword>
-    <keyword ref="ntqdatetime.html#addSecs">addSecs</keyword>
-    <keyword ref="ntqdatetime.html#addYears">addYears</keyword>
-    <keyword ref="ntqdatetime.html#currentDateTime">currentDateTime</keyword>
-    <keyword ref="ntqdatetime.html#date">date</keyword>
-    <keyword ref="ntqdatetime.html#daysTo">daysTo</keyword>
-    <keyword ref="ntqdatetime.html#fromString">fromString</keyword>
-    <keyword ref="ntqdatetime.html#isNull">isNull</keyword>
-    <keyword ref="ntqdatetime.html#isValid">isValid</keyword>
-    <keyword ref="ntqdatetime.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqdatetime.html#operator-lt">operator&lt;</keyword>
-    <keyword ref="ntqdatetime.html#operator-lt-eq">operator&lt;=</keyword>
-    <keyword ref="ntqdatetime.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqdatetime.html#operator-gt">operator&gt;</keyword>
-    <keyword ref="ntqdatetime.html#operator-gt-eq">operator&gt;=</keyword>
-    <keyword ref="ntqdatetime.html#secsTo">secsTo</keyword>
-    <keyword ref="ntqdatetime.html#setDate">setDate</keyword>
-    <keyword ref="ntqdatetime.html#setTime">setTime</keyword>
-    <keyword ref="ntqdatetime.html#setTime_t">setTime_t</keyword>
-    <keyword ref="ntqdatetime.html#time">time</keyword>
-    <keyword ref="ntqdatetime.html#toString">toString</keyword>
-    <keyword ref="ntqdatetime.html#toTime_t">toTime_t</keyword>
-    <keyword ref="ntqdatetime.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqdatetime.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qdatetime-members.html" title="List of All Member Functions"/>
-    <section ref="qdatetime-h.html" title="Header File"/>
+<section ref="tqdatetime.html" title="TQDateTime Class Reference">
+    <keyword ref="tqdatetime.html">TQDateTime</keyword>
+    <keyword ref="tqdatetime.html#addDays">addDays</keyword>
+    <keyword ref="tqdatetime.html#addMonths">addMonths</keyword>
+    <keyword ref="tqdatetime.html#addSecs">addSecs</keyword>
+    <keyword ref="tqdatetime.html#addYears">addYears</keyword>
+    <keyword ref="tqdatetime.html#currentDateTime">currentDateTime</keyword>
+    <keyword ref="tqdatetime.html#date">date</keyword>
+    <keyword ref="tqdatetime.html#daysTo">daysTo</keyword>
+    <keyword ref="tqdatetime.html#fromString">fromString</keyword>
+    <keyword ref="tqdatetime.html#isNull">isNull</keyword>
+    <keyword ref="tqdatetime.html#isValid">isValid</keyword>
+    <keyword ref="tqdatetime.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqdatetime.html#operator-lt">operator&lt;</keyword>
+    <keyword ref="tqdatetime.html#operator-lt-eq">operator&lt;=</keyword>
+    <keyword ref="tqdatetime.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqdatetime.html#operator-gt">operator&gt;</keyword>
+    <keyword ref="tqdatetime.html#operator-gt-eq">operator&gt;=</keyword>
+    <keyword ref="tqdatetime.html#secsTo">secsTo</keyword>
+    <keyword ref="tqdatetime.html#setDate">setDate</keyword>
+    <keyword ref="tqdatetime.html#setTime">setTime</keyword>
+    <keyword ref="tqdatetime.html#setTime_t">setTime_t</keyword>
+    <keyword ref="tqdatetime.html#time">time</keyword>
+    <keyword ref="tqdatetime.html#toString">toString</keyword>
+    <keyword ref="tqdatetime.html#toTime_t">toTime_t</keyword>
+    <keyword ref="tqdatetime.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqdatetime.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqdatetime-members.html" title="List of All Member Functions"/>
+    <section ref="tqdatetime-h.html" title="Header File"/>
 </section>
-<section ref="ntqdatetimeedit.html" title="QDateTimeEdit Class Reference">
-    <keyword ref="ntqdatetimeedit.html">QDateTimeEdit</keyword>
-    <keyword ref="ntqdatetimeedit.html#autoAdvance">autoAdvance</keyword>
-    <keyword ref="ntqdatetimeedit.html#dateEdit">dateEdit</keyword>
-    <keyword ref="ntqdatetimeedit.html#dateTime">dateTime</keyword>
-    <keyword ref="ntqdatetimeedit.html#dateTime-prop">dateTime</keyword>
-    <keyword ref="ntqdatetimeedit.html#setAutoAdvance">setAutoAdvance</keyword>
-    <keyword ref="ntqdatetimeedit.html#setDateTime">setDateTime</keyword>
-    <keyword ref="ntqdatetimeedit.html#timeEdit">timeEdit</keyword>
-    <keyword ref="ntqdatetimeedit.html#valueChanged">valueChanged</keyword>
-    <keyword ref="ntqdatetimeedit.html#~QDateTimeEdit">~QDateTimeEdit</keyword>
-    <section ref="qdatetimeedit-members.html" title="List of All Member Functions"/>
-    <section ref="qdatetimeedit-h.html" title="Header File"/>
+<section ref="tqdatetimeedit.html" title="TQDateTimeEdit Class Reference">
+    <keyword ref="tqdatetimeedit.html">TQDateTimeEdit</keyword>
+    <keyword ref="tqdatetimeedit.html#autoAdvance">autoAdvance</keyword>
+    <keyword ref="tqdatetimeedit.html#dateEdit">dateEdit</keyword>
+    <keyword ref="tqdatetimeedit.html#dateTime">dateTime</keyword>
+    <keyword ref="tqdatetimeedit.html#dateTime-prop">dateTime</keyword>
+    <keyword ref="tqdatetimeedit.html#setAutoAdvance">setAutoAdvance</keyword>
+    <keyword ref="tqdatetimeedit.html#setDateTime">setDateTime</keyword>
+    <keyword ref="tqdatetimeedit.html#timeEdit">timeEdit</keyword>
+    <keyword ref="tqdatetimeedit.html#valueChanged">valueChanged</keyword>
+    <keyword ref="tqdatetimeedit.html#~TQDateTimeEdit">~TQDateTimeEdit</keyword>
+    <section ref="tqdatetimeedit-members.html" title="List of All Member Functions"/>
+    <section ref="tqdatetimeedit-h.html" title="Header File"/>
 </section>
-<section ref="qdatetimeeditbase.html" title="QDateTimeEditBase Class Reference">
-    <keyword ref="qdatetimeeditbase.html">QDateTimeEditBase</keyword>
-    <section ref="qdatetimeeditbase-members.html" title="List of All Member Functions"/>
-    <section ref="qdatetimeedit-h.html" title="Header File"/>
+<section ref="tqdatetimeeditbase.html" title="TQDateTimeEditBase Class Reference">
+    <keyword ref="tqdatetimeeditbase.html">TQDateTimeEditBase</keyword>
+    <section ref="tqdatetimeeditbase-members.html" title="List of All Member Functions"/>
+    <section ref="tqdatetimeedit-h.html" title="Header File"/>
 </section>
 <section ref="ntqdeepcopy.html" title="QDeepCopy Class Reference">
     <keyword ref="ntqdeepcopy.html">QDeepCopy</keyword>
@@ -7936,83 +7936,83 @@
     <section ref="qthreadstorage-members.html" title="List of All Member Functions"/>
     <section ref="qthreadstorage-h.html" title="Header File"/>
 </section>
-<section ref="qtime.html" title="QTime Class Reference">
-    <keyword ref="qtime.html">QTime</keyword>
-    <keyword ref="qtime.html#addMSecs">addMSecs</keyword>
-    <keyword ref="qtime.html#addSecs">addSecs</keyword>
-    <keyword ref="qtime.html#currentTime">currentTime</keyword>
-    <keyword ref="qtime.html#elapsed">elapsed</keyword>
-    <keyword ref="qtime.html#fromString">fromString</keyword>
-    <keyword ref="qtime.html#hour">hour</keyword>
-    <keyword ref="qtime.html#isNull">isNull</keyword>
-    <keyword ref="qtime.html#isValid">isValid</keyword>
-    <keyword ref="qtime.html#minute">minute</keyword>
-    <keyword ref="qtime.html#msec">msec</keyword>
-    <keyword ref="qtime.html#msecsTo">msecsTo</keyword>
-    <keyword ref="qtime.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qtime.html#operator-lt">operator&lt;</keyword>
-    <keyword ref="qtime.html#operator-lt-eq">operator&lt;=</keyword>
-    <keyword ref="qtime.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qtime.html#operator-gt">operator&gt;</keyword>
-    <keyword ref="qtime.html#operator-gt-eq">operator&gt;=</keyword>
-    <keyword ref="qtime.html#restart">restart</keyword>
-    <keyword ref="qtime.html#second">second</keyword>
-    <keyword ref="qtime.html#secsTo">secsTo</keyword>
-    <keyword ref="qtime.html#setHMS">setHMS</keyword>
-    <keyword ref="qtime.html#start">start</keyword>
-    <keyword ref="qtime.html#toString">toString</keyword>
-    <keyword ref="qtime.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="qtime.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qtime-members.html" title="List of All Member Functions"/>
-    <section ref="qdatetime-h.html" title="Header File"/>
+<section ref="tqtime.html" title="TQTime Class Reference">
+    <keyword ref="tqtime.html">TQTime</keyword>
+    <keyword ref="tqtime.html#addMSecs">addMSecs</keyword>
+    <keyword ref="tqtime.html#addSecs">addSecs</keyword>
+    <keyword ref="tqtime.html#currentTime">currentTime</keyword>
+    <keyword ref="tqtime.html#elapsed">elapsed</keyword>
+    <keyword ref="tqtime.html#fromString">fromString</keyword>
+    <keyword ref="tqtime.html#hour">hour</keyword>
+    <keyword ref="tqtime.html#isNull">isNull</keyword>
+    <keyword ref="tqtime.html#isValid">isValid</keyword>
+    <keyword ref="tqtime.html#minute">minute</keyword>
+    <keyword ref="tqtime.html#msec">msec</keyword>
+    <keyword ref="tqtime.html#msecsTo">msecsTo</keyword>
+    <keyword ref="tqtime.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqtime.html#operator-lt">operator&lt;</keyword>
+    <keyword ref="tqtime.html#operator-lt-eq">operator&lt;=</keyword>
+    <keyword ref="tqtime.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqtime.html#operator-gt">operator&gt;</keyword>
+    <keyword ref="tqtime.html#operator-gt-eq">operator&gt;=</keyword>
+    <keyword ref="tqtime.html#restart">restart</keyword>
+    <keyword ref="tqtime.html#second">second</keyword>
+    <keyword ref="tqtime.html#secsTo">secsTo</keyword>
+    <keyword ref="tqtime.html#setHMS">setHMS</keyword>
+    <keyword ref="tqtime.html#start">start</keyword>
+    <keyword ref="tqtime.html#toString">toString</keyword>
+    <keyword ref="tqtime.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqtime.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqtime-members.html" title="List of All Member Functions"/>
+    <section ref="tqdatetime-h.html" title="Header File"/>
 </section>
-<section ref="qtimeedit.html" title="QTimeEdit Class Reference">
-    <keyword ref="qtimeedit.html">QTimeEdit</keyword>
-    <keyword ref="qtimeedit.html#Display">Display</keyword>
-    <keyword ref="qtimeedit.html#autoAdvance">autoAdvance</keyword>
-    <keyword ref="qtimeedit.html#autoAdvance-prop">autoAdvance</keyword>
-    <keyword ref="qtimeedit.html#display">display</keyword>
-    <keyword ref="qtimeedit.html#display-prop">display</keyword>
-    <keyword ref="qtimeedit.html#maxValue">maxValue</keyword>
-    <keyword ref="qtimeedit.html#maxValue-prop">maxValue</keyword>
-    <keyword ref="qtimeedit.html#minValue">minValue</keyword>
-    <keyword ref="qtimeedit.html#minValue-prop">minValue</keyword>
-    <keyword ref="qtimeedit.html#sectionFormattedText">sectionFormattedText</keyword>
-    <keyword ref="qtimeedit.html#separator">separator</keyword>
-    <keyword ref="qtimeedit.html#setAutoAdvance">setAutoAdvance</keyword>
-    <keyword ref="qtimeedit.html#setDisplay">setDisplay</keyword>
-    <keyword ref="qtimeedit.html#setHour">setHour</keyword>
-    <keyword ref="qtimeedit.html#setMaxValue">setMaxValue</keyword>
-    <keyword ref="qtimeedit.html#setMinValue">setMinValue</keyword>
-    <keyword ref="qtimeedit.html#setMinute">setMinute</keyword>
-    <keyword ref="qtimeedit.html#setRange">setRange</keyword>
-    <keyword ref="qtimeedit.html#setSecond">setSecond</keyword>
-    <keyword ref="qtimeedit.html#setSeparator">setSeparator</keyword>
-    <keyword ref="qtimeedit.html#setTime">setTime</keyword>
-    <keyword ref="qtimeedit.html#time">time</keyword>
-    <keyword ref="qtimeedit.html#time-prop">time</keyword>
-    <keyword ref="qtimeedit.html#valueChanged">valueChanged</keyword>
-    <keyword ref="qtimeedit.html#~QTimeEdit">~QTimeEdit</keyword>
-    <section ref="qtimeedit-members.html" title="List of All Member Functions"/>
-    <section ref="qdatetimeedit-h.html" title="Header File"/>
+<section ref="tqtimeedit.html" title="TQTimeEdit Class Reference">
+    <keyword ref="tqtimeedit.html">TQTimeEdit</keyword>
+    <keyword ref="tqtimeedit.html#Display">Display</keyword>
+    <keyword ref="tqtimeedit.html#autoAdvance">autoAdvance</keyword>
+    <keyword ref="tqtimeedit.html#autoAdvance-prop">autoAdvance</keyword>
+    <keyword ref="tqtimeedit.html#display">display</keyword>
+    <keyword ref="tqtimeedit.html#display-prop">display</keyword>
+    <keyword ref="tqtimeedit.html#maxValue">maxValue</keyword>
+    <keyword ref="tqtimeedit.html#maxValue-prop">maxValue</keyword>
+    <keyword ref="tqtimeedit.html#minValue">minValue</keyword>
+    <keyword ref="tqtimeedit.html#minValue-prop">minValue</keyword>
+    <keyword ref="tqtimeedit.html#sectionFormattedText">sectionFormattedText</keyword>
+    <keyword ref="tqtimeedit.html#separator">separator</keyword>
+    <keyword ref="tqtimeedit.html#setAutoAdvance">setAutoAdvance</keyword>
+    <keyword ref="tqtimeedit.html#setDisplay">setDisplay</keyword>
+    <keyword ref="tqtimeedit.html#setHour">setHour</keyword>
+    <keyword ref="tqtimeedit.html#setMaxValue">setMaxValue</keyword>
+    <keyword ref="tqtimeedit.html#setMinValue">setMinValue</keyword>
+    <keyword ref="tqtimeedit.html#setMinute">setMinute</keyword>
+    <keyword ref="tqtimeedit.html#setRange">setRange</keyword>
+    <keyword ref="tqtimeedit.html#setSecond">setSecond</keyword>
+    <keyword ref="tqtimeedit.html#setSeparator">setSeparator</keyword>
+    <keyword ref="tqtimeedit.html#setTime">setTime</keyword>
+    <keyword ref="tqtimeedit.html#time">time</keyword>
+    <keyword ref="tqtimeedit.html#time-prop">time</keyword>
+    <keyword ref="tqtimeedit.html#valueChanged">valueChanged</keyword>
+    <keyword ref="tqtimeedit.html#~TQTimeEdit">~TQTimeEdit</keyword>
+    <section ref="tqtimeedit-members.html" title="List of All Member Functions"/>
+    <section ref="tqdatetimeedit-h.html" title="Header File"/>
 </section>
-<section ref="ntqtimer.html" title="QTimer Class Reference">
-    <keyword ref="ntqtimer.html">QTimer</keyword>
-    <keyword ref="ntqtimer.html#changeInterval">changeInterval</keyword>
-    <keyword ref="ntqtimer.html#isActive">isActive</keyword>
-    <keyword ref="ntqtimer.html#singleShot">singleShot</keyword>
-    <keyword ref="ntqtimer.html#start">start</keyword>
-    <keyword ref="ntqtimer.html#stop">stop</keyword>
-    <keyword ref="ntqtimer.html#timeout">timeout</keyword>
-    <keyword ref="ntqtimer.html#timerId">timerId</keyword>
-    <keyword ref="ntqtimer.html#~QTimer">~QTimer</keyword>
-    <section ref="qtimer-members.html" title="List of All Member Functions"/>
-    <section ref="qtimer-h.html" title="Header File"/>
+<section ref="tqtimer.html" title="TQTimer Class Reference">
+    <keyword ref="tqtimer.html">TQTimer</keyword>
+    <keyword ref="tqtimer.html#changeInterval">changeInterval</keyword>
+    <keyword ref="tqtimer.html#isActive">isActive</keyword>
+    <keyword ref="tqtimer.html#singleShot">singleShot</keyword>
+    <keyword ref="tqtimer.html#start">start</keyword>
+    <keyword ref="tqtimer.html#stop">stop</keyword>
+    <keyword ref="tqtimer.html#timeout">timeout</keyword>
+    <keyword ref="tqtimer.html#timerId">timerId</keyword>
+    <keyword ref="tqtimer.html#~TQTimer">~TQTimer</keyword>
+    <section ref="tqtimer-members.html" title="List of All Member Functions"/>
+    <section ref="tqtimer-h.html" title="Header File"/>
 </section>
-<section ref="qtimerevent.html" title="QTimerEvent Class Reference">
-    <keyword ref="qtimerevent.html">QTimerEvent</keyword>
-    <keyword ref="qtimerevent.html#timerId">timerId</keyword>
-    <section ref="qtimerevent-members.html" title="List of All Member Functions"/>
+<section ref="tqtimerevent.html" title="TQTimerEvent Class Reference">
+    <keyword ref="tqtimerevent.html">TQTimerEvent</keyword>
+    <keyword ref="tqtimerevent.html#timerId">timerId</keyword>
+    <section ref="tqtimerevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
 <section ref="ntqtoolbar.html" title="QToolBar Class Reference">

@@ -88,7 +88,7 @@
 #include "ntqsplitter.h"
 #include "tqstrlist.h"
 #include "tqstyle.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqtoolbutton.h"
 #include "ntqtooltip.h"
 #include "ntqvbox.h"

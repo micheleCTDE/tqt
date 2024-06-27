@@ -64,11 +64,11 @@
 
 #ifndef TQT_NO_DNS
 
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "ntqdict.h"
 #include "tqptrlist.h"
 #include "tqstring.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqapplication.h"
 #include "tqptrvector.h"
 #include "tqstrlist.h"

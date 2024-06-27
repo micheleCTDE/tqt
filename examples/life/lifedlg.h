@@ -10,7 +10,7 @@
 #ifndef LIFEDLG_H
 #define LIFEDLG_H
 
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <tqwidget.h>
 
 class TQSlider;

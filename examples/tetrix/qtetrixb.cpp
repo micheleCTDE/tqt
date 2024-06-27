@@ -9,7 +9,7 @@
 
 #include "qtetrixb.h"
 #include "qtetrix.h"
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqpainter.h>
 
 const int waitAfterLineTime = 500;

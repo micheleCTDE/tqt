@@ -24,11 +24,11 @@ tqcanvasline.h tqcanvas.h
 tqcanvasellipse.h tqcanvas.h
 tqcanvastext.h tqcanvas.h
 qbytearray.h ntqcstring.h
-qdate.h ntqdatetime.h
-qtime.h ntqdatetime.h
-qdatetimeeditbase.h ntqdatetimeedit.h
-qdateedit.h ntqdatetimeedit.h
-qtimeedit.h ntqdatetimeedit.h
+tqdate.h tqdatetime.h
+tqtime.h tqdatetime.h
+tqdatetimeeditbase.h tqdatetimeedit.h
+tqdateedit.h tqdatetimeedit.h
+tqtimeedit.h tqdatetimeedit.h
 qdictiterator.h ntqdict.h
 tqdomimplementation.h tqdom.h
 tqdomnode.h tqdom.h
@@ -52,7 +52,7 @@ tqtextdrag.h ntqdragobject.h
 tqimagedrag.h ntqdragobject.h
 quridrag.h ntqdragobject.h
 qcolordrag.h ntqdragobject.h
-qtimerevent.h ntqevent.h
+tqtimerevent.h ntqevent.h
 qmouseevent.h ntqevent.h
 qwheelevent.h ntqevent.h
 qtabletevent.h ntqevent.h

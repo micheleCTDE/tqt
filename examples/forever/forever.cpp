@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <ntqpainter.h>
 #include <ntqapplication.h>
 #include <stdlib.h>				// defines rand() function

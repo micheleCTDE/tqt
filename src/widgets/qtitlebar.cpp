@@ -47,11 +47,11 @@
 #include <ntqcursor.h>
 #include "ntqapplication.h"
 #include "tqstyle.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "private/qapplication_p.h"
 #include "ntqtooltip.h"
 #include "tqimage.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqpainter.h"
 #include "tqstyle.h"
 #include "private/qinternal_p.h"

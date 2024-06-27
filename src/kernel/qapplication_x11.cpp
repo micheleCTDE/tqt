@@ -73,7 +73,7 @@
 #include "ntqbitarray.h"
 #include "ntqpainter.h"
 #include "ntqpixmapcache.h"
-#include "ntqdatetime.h"
+#include "tqdatetime.h"
 #include "tqtextcodec.h"
 #include "ntqdatastream.h"
 #include "ntqbuffer.h"

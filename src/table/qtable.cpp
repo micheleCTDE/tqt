@@ -52,7 +52,7 @@
 #include <ntqlineedit.h>
 #include <ntqcursor.h>
 #include <ntqapplication.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 #include <tqobjectlist.h>
 #include <tqiconset.h>
 #include <ntqcombobox.h>

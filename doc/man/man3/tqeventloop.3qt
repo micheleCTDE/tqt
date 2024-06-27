@@ -145,7 +145,7 @@ It is necessary to call this function to start event handling. The main event lo
 .PP
 Generally speaking, no user interaction can take place before calling exec(). As a special case, modal widgets like QMessageBox can be used before calling exec(), because modal widgets call exec() to start a local event loop.
 .PP
-To make your application perform idle processing, i.e. executing a special function whenever there are no pending events, use a QTimer with 0 timeout. More advanced idle processing schemes can be achieved using processEvents().
+To make your application perform idle processing, i.e. executing a special function whenever there are no pending events, use a TQTimer with 0 timeout. More advanced idle processing schemes can be achieved using processEvents().
 .PP
 See also QApplication::quit(), exit(), and processEvents().
 .SH "void QEventLoop::exit ( int retcode = 0 )\fC [virtual]\fR"

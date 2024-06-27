@@ -46,7 +46,7 @@
 #include "tqptrdict.h"
 #include "ntqpainter.h"
 #include "ntqpolygonscanner.h"
-#include "ntqtimer.h"
+#include "tqtimer.h"
 #include "ntqtl.h"
 
 #include <stdlib.h>

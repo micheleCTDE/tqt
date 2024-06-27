@@ -39,7 +39,7 @@
 #include "paragdata.h"
 #include <tqobjectlist.h>
 #include <ntqlabel.h>
-#include <ntqtimer.h>
+#include <tqtimer.h>
 
 ViewManager::ViewManager( TQWidget *parent, const char *name )
     : TQWidget( parent, name ), curView( 0 )
