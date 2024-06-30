@@ -54,7 +54,7 @@
 #include "ntqpaintdevicemetrics.h"
 #include "tqtextcodec.h"
 
-#include <private/qfontcodecs_p.h>
+#include <private/tqfontcodecs_p.h>
 #include <private/qunicodetables_p.h>
 #include "qfontdata_p.h"
 #include "qfontengine_p.h"

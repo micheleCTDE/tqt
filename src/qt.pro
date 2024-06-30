@@ -146,7 +146,7 @@ include($$OPENGL_CPP/qt_opengl.pri)
 include($$SQL_CPP/qt_sql.pri)
 include($$KERNEL_CPP/qt_gfx.pri)
 include($$TOOLS_CPP/qt_tools.pri)
-include($$CODECS_CPP/qt_codecs.pri)
+include($$CODECS_CPP/tqt_codecs.pri)
 include($$STYLES_CPP/qt_styles.pri)
 
 # qconfig.cpp

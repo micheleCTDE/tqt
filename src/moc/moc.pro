@@ -36,7 +36,7 @@ SOURCES		= ../tools/qbuffer.cpp	    \
 		  ../tools/tqmap.cpp         \
 		  ../tools/qgcache.cpp      \
 		  ../codecs/tqtextcodec.cpp \
-		  ../codecs/qutfcodec.cpp
+		  ../codecs/tqutfcodec.cpp
 
 isEmpty(QT_PRODUCT)|contains(QT_PRODUCT, qt-internal) {
     LEXSOURCES  = moc.l

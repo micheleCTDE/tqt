@@ -3,8 +3,8 @@
 #include <tqptrlist.h>
 #include <ntqapplication.h>
 
-#include <ntqgb18030codec.h>
-#include <private/qfontcodecs_p.h>
+#include <tqgb18030codec.h>
+#include <private/tqfontcodecs_p.h>
 
 
 class CNTextCodecs : public TQTextCodecPlugin

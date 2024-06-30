@@ -66,17 +66,17 @@ Const iterator for TQValueList. | TQValueListConstIterator
 Convenience class for input streams. | TQTextIStream
 Convenience class for output streams. | TQTextOStream
 Conversion between text encodings. | TQTextCodec
-Conversion to and from EUC-JP character sets. | QEucJpCodec
-Conversion to and from EUC-KR character sets. | QEucKrCodec
-Conversion to and from JIS character sets. | QJisCodec
-Conversion to and from Shift-JIS. | QSjisCodec
-Conversion to and from the Big5 encoding. | QBig5Codec
-Conversion to and from the Big5-HKSCS encoding. | QBig5hkscsCodec
-Conversion to and from the Chinese GB18030/GBK/GB2312 encoding. | QGb18030Codec
-Conversion to and from the Chinese GB2312 encoding. | QGb2312Codec
-Conversion to and from the Chinese GBK encoding. | QGbkCodec
-Conversion to and from the Tamil TSCII encoding. | QTsciiCodec
-Conversion to and from visually ordered Hebrew. | QHebrewCodec
+Conversion to and from EUC-JP character sets. | TQEucJpCodec
+Conversion to and from EUC-KR character sets. | TQEucKrCodec
+Conversion to and from JIS character sets. | TQJisCodec
+Conversion to and from Shift-JIS. | TQSjisCodec
+Conversion to and from the Big5 encoding. | TQBig5Codec
+Conversion to and from the Big5-HKSCS encoding. | TQBig5hkscsCodec
+Conversion to and from the Chinese GB18030/GBK/GB2312 encoding. | TQGb18030Codec
+Conversion to and from the Chinese GB2312 encoding. | TQGb2312Codec
+Conversion to and from the Chinese GBK encoding. | TQGbkCodec
+Conversion to and from the Tamil TSCII encoding. | TQTsciiCodec
+Conversion to and from visually ordered Hebrew. | TQHebrewCodec
 Converts between numbers and their string representations in various languages. | QLocale
 Corner-grip for resizing a top-level window. | QSizeGrip
 Creates TQStyle objects. | TQStyleFactory

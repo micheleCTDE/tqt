@@ -160,10 +160,10 @@ QAssistantClient Class | ntqassistantclient.html
 QAssistantClient Member List | qassistantclient-members.html
 QAsyncIO Class | ntqasyncio.html
 QAsyncIO Member List | qasyncio-members.html
-QBig5Codec Class | ntqbig5codec.html
-QBig5Codec Member List | qbig5codec-members.html
-QBig5hkscsCodec Class | qbig5hkscscodec.html
-QBig5hkscsCodec Member List | qbig5hkscscodec-members.html
+TQBig5Codec Class | tqbig5codec.html
+TQBig5Codec Member List | tqbig5codec-members.html
+TQBig5hkscsCodec Class | tqbig5hkscscodec.html
+TQBig5hkscsCodec Member List | tqbig5hkscscodec-members.html
 QBitArray Class | ntqbitarray.html
 QBitArray Member List | qbitarray-members.html
 QBitVal Class | qbitval.html
@@ -356,10 +356,10 @@ TQEditorFactory Member List | tqeditorfactory-members.html
 QEmbed - File and Image Embedder | qembed.html
 QErrorMessage Class | ntqerrormessage.html
 QErrorMessage Member List | qerrormessage-members.html
-QEucJpCodec Class | ntqeucjpcodec.html
-QEucJpCodec Member List | qeucjpcodec-members.html
-QEucKrCodec Class | ntqeuckrcodec.html
-QEucKrCodec Member List | qeuckrcodec-members.html
+TQEucJpCodec Class | tqeucjpcodec.html
+TQEucJpCodec Member List | tqeucjpcodec-members.html
+TQEucKrCodec Class | tqeuckrcodec.html
+TQEucKrCodec Member List | tqeuckrcodec-members.html
 QEvent Class | ntqevent.html
 QEvent Member List | qevent-members.html
 QEventLoop Class | ntqeventloop.html
@@ -405,12 +405,12 @@ QGLWidget Class | qglwidget.html
 QGLWidget Member List | qglwidget-members.html
 QGLayoutIterator Class | qglayoutiterator.html
 QGLayoutIterator Member List | qglayoutiterator-members.html
-QGb18030Codec Class | ntqgb18030codec.html
-QGb18030Codec Member List | qgb18030codec-members.html
-QGb2312Codec Class | qgb2312codec.html
-QGb2312Codec Member List | qgb2312codec-members.html
-QGbkCodec Class | ntqgbkcodec.html
-QGbkCodec Member List | qgbkcodec-members.html
+TQGb18030Codec Class | tqgb18030codec.html
+TQGb18030Codec Member List | tqgb18030codec-members.html
+TQGb2312Codec Class | tqgb2312codec.html
+TQGb2312Codec Member List | tqgb2312codec-members.html
+TQGbkCodec Class | tqgbkcodec.html
+TQGbkCodec Member List | tqgbkcodec-members.html
 QGrid Class | ntqgrid.html
 QGrid Member List | qgrid-members.html
 QGridLayout Class | qgridlayout.html
@@ -431,8 +431,8 @@ QHGroupBox Class | ntqhgroupbox.html
 QHGroupBox Member List | qhgroupbox-members.html
 QHeader Class | ntqheader.html
 QHeader Member List | qheader-members.html
-QHebrewCodec Class | qhebrewcodec.html
-QHebrewCodec Member List | qhebrewcodec-members.html
+TQHebrewCodec Class | tqhebrewcodec.html
+TQHebrewCodec Member List | tqhebrewcodec-members.html
 QHideEvent Class | qhideevent.html
 QHideEvent Member List | qhideevent-members.html
 QHostAddress Class | ntqhostaddress.html
@@ -493,8 +493,8 @@ QIntDictIterator Class | qintdictiterator.html
 QIntDictIterator Member List | qintdictiterator-members.html
 QIntValidator Class | qintvalidator.html
 QIntValidator Member List | qintvalidator-members.html
-QJisCodec Class | ntqjiscodec.html
-QJisCodec Member List | qjiscodec-members.html
+TQJisCodec Class | tqjiscodec.html
+TQJisCodec Member List | tqjiscodec-members.html
 QKeyEvent Class | qkeyevent.html
 QKeyEvent Member List | qkeyevent-members.html
 QKeySequence Class | ntqkeysequence.html
@@ -702,8 +702,8 @@ QSizeGrip Class | ntqsizegrip.html
 QSizeGrip Member List | qsizegrip-members.html
 QSizePolicy Class | ntqsizepolicy.html
 QSizePolicy Member List | qsizepolicy-members.html
-QSjisCodec Class | ntqsjiscodec.html
-QSjisCodec Member List | qsjiscodec-members.html
+TQSjisCodec Class | tqsjiscodec.html
+TQSjisCodec Member List | tqsjiscodec-members.html
 QSlider Class | ntqslider.html
 QSlider Member List | qslider-members.html
 QSocket Class | ntqsocket.html
@@ -848,8 +848,8 @@ QTranslator Class | ntqtranslator.html
 QTranslator Member List | qtranslator-members.html
 QTranslatorMessage Class | qtranslatormessage.html
 QTranslatorMessage Member List | qtranslatormessage-members.html
-QTsciiCodec Class | ntqtsciicodec.html
-QTsciiCodec Member List | qtsciicodec-members.html
+TQTsciiCodec Class | tqtsciicodec.html
+TQTsciiCodec Member List | tqtsciicodec-members.html
 QUriDrag Class | quridrag.html
 QUriDrag Member List | quridrag-members.html
 QUrl Class | ntqurl.html
@@ -1080,7 +1080,7 @@ ntqasciidict.h Include File | qasciidict-h.html
 ntqassistantclient.h Include File | qassistantclient-h.html
 ntqasyncimageio.h Include File | qasyncimageio-h.html
 ntqasyncio.h Include File | qasyncio-h.html
-ntqbig5codec.h Include File | qbig5codec-h.html
+tqbig5codec.h Include File | tqbig5codec-h.html
 ntqbitarray.h Include File | qbitarray-h.html
 ntqbitmap.h Include File | qbitmap-h.html
 ntqbrush.h Include File | qbrush-h.html
@@ -1119,8 +1119,8 @@ ntqdrawutil.h Include File | qdrawutil-h.html
 ntqdropsite.h Include File | qdropsite-h.html
 tqeditorfactory.h Include File | tqeditorfactory-h.html
 ntqerrormessage.h Include File | qerrormessage-h.html
-ntqeucjpcodec.h Include File | qeucjpcodec-h.html
-ntqeuckrcodec.h Include File | qeuckrcodec-h.html
+tqeucjpcodec.h Include File | tqeucjpcodec-h.html
+tqeuckrcodec.h Include File | tqeuckrcodec-h.html
 ntqevent.h Include File | qevent-h.html
 ntqeventloop.h Include File | qeventloop-h.html
 ntqfile.h Include File | qfile-h.html
@@ -1134,7 +1134,7 @@ ntqfontinfo.h Include File | qfontinfo-h.html
 ntqfontmetrics.h Include File | qfontmetrics-h.html
 ntqframe.h Include File | qframe-h.html
 ntqftp.h Include File | qftp-h.html
-ntqgb18030codec.h Include File | qgb18030codec-h.html
+tqgb18030codec.h Include File | tqgb18030codec-h.html
 ntqgl.h Include File | qgl-h.html
 ntqglcolormap.h Include File | qglcolormap-h.html
 ntqglobal.h Include File | qglobal-h.html
@@ -1156,7 +1156,7 @@ ntqinputdialog.h Include File | qinputdialog-h.html
 ntqintcache.h Include File | qintcache-h.html
 ntqintdict.h Include File | qintdict-h.html
 ntqiodevice.h Include File | qiodevice-h.html
-ntqjiscodec.h Include File | qjiscodec-h.html
+tqjiscodec.h Include File | tqjiscodec-h.html
 ntqlabel.h Include File | qlabel-h.html
 ntqlayout.h Include File | qlayout-h.html
 ntqlcdnumber.h Include File | qlcdnumber-h.html
@@ -1220,7 +1220,7 @@ ntqrangecontrol.h Include File | qrangecontrol-h.html
 ntqrect.h Include File | qrect-h.html
 ntqregexp.h Include File | qregexp-h.html
 ntqregion.h Include File | qregion-h.html
-ntqrtlcodec.h Include File | qrtlcodec-h.html
+tqhebrewcodec.h Include File | tqhebrewcodec-h.html
 ntqscrollbar.h Include File | qscrollbar-h.html
 ntqscrollview.h Include File | qscrollview-h.html
 tqsemaphore.h Include File | tqsemaphore-h.html
@@ -1234,7 +1234,7 @@ ntqsimplerichtext.h Include File | qsimplerichtext-h.html
 ntqsize.h Include File | qsize-h.html
 ntqsizegrip.h Include File | qsizegrip-h.html
 ntqsizepolicy.h Include File | qsizepolicy-h.html
-ntqsjiscodec.h Include File | qsjiscodec-h.html
+tqsjiscodec.h Include File | tqsjiscodec-h.html
 ntqslider.h Include File | qslider-h.html
 ntqsocket.h Include File | qsocket-h.html
 ntqsocketdevice.h Include File | qsocketdevice-h.html
@@ -1285,7 +1285,7 @@ ntqtoolbox.h Include File | qtoolbox-h.html
 ntqtoolbutton.h Include File | qtoolbutton-h.html
 ntqtooltip.h Include File | qtooltip-h.html
 ntqtranslator.h Include File | qtranslator-h.html
-ntqtsciicodec.h Include File | qtsciicodec-h.html
+tqtsciicodec.h Include File | tqtsciicodec-h.html
 ntqurl.h Include File | qurl-h.html
 ntqurlinfo.h Include File | qurlinfo-h.html
 ntqurloperator.h Include File | qurloperator-h.html

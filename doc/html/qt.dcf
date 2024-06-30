@@ -342,15 +342,15 @@
     <section ref="qasyncio-members.html" title="List of All Member Functions"/>
     <section ref="qasyncio-h.html" title="Header File"/>
 </section>
-<section ref="ntqbig5codec.html" title="QBig5Codec Class Reference">
-    <keyword ref="ntqbig5codec.html">QBig5Codec</keyword>
-    <section ref="qbig5codec-members.html" title="List of All Member Functions"/>
-    <section ref="qbig5codec-h.html" title="Header File"/>
+<section ref="tqbig5codec.html" title="TQBig5Codec Class Reference">
+    <keyword ref="tqbig5codec.html">TQBig5Codec</keyword>
+    <section ref="tqbig5codec-members.html" title="List of All Member Functions"/>
+    <section ref="tqbig5codec-h.html" title="Header File"/>
 </section>
-<section ref="qbig5hkscscodec.html" title="QBig5hkscsCodec Class Reference">
-    <keyword ref="qbig5hkscscodec.html">QBig5hkscsCodec</keyword>
-    <section ref="qbig5hkscscodec-members.html" title="List of All Member Functions"/>
-    <section ref="qbig5codec-h.html" title="Header File"/>
+<section ref="tqbig5hkscscodec.html" title="TQBig5hkscsCodec Class Reference">
+    <keyword ref="tqbig5hkscscodec.html">TQBig5hkscsCodec</keyword>
+    <section ref="tqbig5hkscscodec-members.html" title="List of All Member Functions"/>
+    <section ref="tqbig5codec-h.html" title="Header File"/>
 </section>
 <section ref="ntqbitarray.html" title="QBitArray Class Reference">
     <keyword ref="ntqbitarray.html">QBitArray</keyword>
@@ -2256,19 +2256,19 @@
     <section ref="qerrormessage-members.html" title="List of All Member Functions"/>
     <section ref="qerrormessage-h.html" title="Header File"/>
 </section>
-<section ref="ntqeucjpcodec.html" title="QEucJpCodec Class Reference">
-    <keyword ref="ntqeucjpcodec.html">QEucJpCodec</keyword>
-    <keyword ref="ntqeucjpcodec.html#mibEnum">mibEnum</keyword>
-    <keyword ref="ntqeucjpcodec.html#mimeName">mimeName</keyword>
-    <keyword ref="ntqeucjpcodec.html#~QEucJpCodec">~QEucJpCodec</keyword>
-    <section ref="qeucjpcodec-members.html" title="List of All Member Functions"/>
-    <section ref="qeucjpcodec-h.html" title="Header File"/>
+<section ref="tqeucjpcodec.html" title="TQEucJpCodec Class Reference">
+    <keyword ref="tqeucjpcodec.html">TQEucJpCodec</keyword>
+    <keyword ref="tqeucjpcodec.html#mibEnum">mibEnum</keyword>
+    <keyword ref="tqeucjpcodec.html#mimeName">mimeName</keyword>
+    <keyword ref="tqeucjpcodec.html#~TQEucJpCodec">~TQEucJpCodec</keyword>
+    <section ref="tqeucjpcodec-members.html" title="List of All Member Functions"/>
+    <section ref="tqeucjpcodec-h.html" title="Header File"/>
 </section>
-<section ref="ntqeuckrcodec.html" title="QEucKrCodec Class Reference">
-    <keyword ref="ntqeuckrcodec.html">QEucKrCodec</keyword>
-    <keyword ref="ntqeuckrcodec.html#mimeName">mimeName</keyword>
-    <section ref="qeuckrcodec-members.html" title="List of All Member Functions"/>
-    <section ref="qeuckrcodec-h.html" title="Header File"/>
+<section ref="tqeuckrcodec.html" title="TQEucKrCodec Class Reference">
+    <keyword ref="tqeuckrcodec.html">TQEucKrCodec</keyword>
+    <keyword ref="tqeuckrcodec.html#mimeName">mimeName</keyword>
+    <section ref="tqeuckrcodec-members.html" title="List of All Member Functions"/>
+    <section ref="tqeuckrcodec-h.html" title="Header File"/>
 </section>
 <section ref="ntqevent.html" title="QEvent Class Reference">
     <keyword ref="ntqevent.html">QEvent</keyword>
@@ -2691,20 +2691,20 @@
     <section ref="qftp-members.html" title="List of All Member Functions"/>
     <section ref="qftp-h.html" title="Header File"/>
 </section>
-<section ref="ntqgb18030codec.html" title="QGb18030Codec Class Reference">
-    <keyword ref="ntqgb18030codec.html">QGb18030Codec</keyword>
-    <section ref="qgb18030codec-members.html" title="List of All Member Functions"/>
-    <section ref="qgb18030codec-h.html" title="Header File"/>
+<section ref="tqgb18030codec.html" title="TQGb18030Codec Class Reference">
+    <keyword ref="tqgb18030codec.html">TQGb18030Codec</keyword>
+    <section ref="tqgb18030codec-members.html" title="List of All Member Functions"/>
+    <section ref="tqgb18030codec-h.html" title="Header File"/>
 </section>
-<section ref="qgb2312codec.html" title="QGb2312Codec Class Reference">
-    <keyword ref="qgb2312codec.html">QGb2312Codec</keyword>
-    <section ref="qgb2312codec-members.html" title="List of All Member Functions"/>
-    <section ref="qgb18030codec-h.html" title="Header File"/>
+<section ref="tqgb2312codec.html" title="TQGb2312Codec Class Reference">
+    <keyword ref="tqgb2312codec.html">TQGb2312Codec</keyword>
+    <section ref="tqgb2312codec-members.html" title="List of All Member Functions"/>
+    <section ref="tqgb18030codec-h.html" title="Header File"/>
 </section>
-<section ref="ntqgbkcodec.html" title="QGbkCodec Class Reference">
-    <keyword ref="ntqgbkcodec.html">QGbkCodec</keyword>
-    <section ref="qgbkcodec-members.html" title="List of All Member Functions"/>
-    <section ref="qgb18030codec-h.html" title="Header File"/>
+<section ref="tqgbkcodec.html" title="TQGbkCodec Class Reference">
+    <keyword ref="tqgbkcodec.html">TQGbkCodec</keyword>
+    <section ref="tqgbkcodec-members.html" title="List of All Member Functions"/>
+    <section ref="tqgb18030codec-h.html" title="Header File"/>
 </section>
 <section ref="ntqgl.html" title="QGL Class Reference">
     <keyword ref="ntqgl.html">QGL</keyword>
@@ -3032,12 +3032,12 @@
     <section ref="qheader-members.html" title="List of All Member Functions"/>
     <section ref="qheader-h.html" title="Header File"/>
 </section>
-<section ref="qhebrewcodec.html" title="QHebrewCodec Class Reference">
-    <keyword ref="qhebrewcodec.html">QHebrewCodec</keyword>
-    <keyword ref="qhebrewcodec.html#fromUnicode">fromUnicode</keyword>
-    <keyword ref="qhebrewcodec.html#mimeName">mimeName</keyword>
-    <section ref="qhebrewcodec-members.html" title="List of All Member Functions"/>
-    <section ref="qrtlcodec-h.html" title="Header File"/>
+<section ref="tqhebrewcodec.html" title="TQHebrewCodec Class Reference">
+    <keyword ref="tqhebrewcodec.html">TQHebrewCodec</keyword>
+    <keyword ref="tqhebrewcodec.html#fromUnicode">fromUnicode</keyword>
+    <keyword ref="tqhebrewcodec.html#mimeName">mimeName</keyword>
+    <section ref="tqhebrewcodec-members.html" title="List of All Member Functions"/>
+    <section ref="tqhebrewcodec-h.html" title="Header File"/>
 </section>
 <section ref="ntqhgroupbox.html" title="QHGroupBox Class Reference">
     <keyword ref="ntqhgroupbox.html">QHGroupBox</keyword>
@@ -3703,11 +3703,11 @@
     <section ref="qiodevicesource-members.html" title="List of All Member Functions"/>
     <section ref="qasyncio-h.html" title="Header File"/>
 </section>
-<section ref="ntqjiscodec.html" title="QJisCodec Class Reference">
-    <keyword ref="ntqjiscodec.html">QJisCodec</keyword>
-    <keyword ref="ntqjiscodec.html#mimeName">mimeName</keyword>
-    <section ref="qjiscodec-members.html" title="List of All Member Functions"/>
-    <section ref="qjiscodec-h.html" title="Header File"/>
+<section ref="tqjiscodec.html" title="TQJisCodec Class Reference">
+    <keyword ref="tqjiscodec.html">TQJisCodec</keyword>
+    <keyword ref="tqjiscodec.html#mimeName">mimeName</keyword>
+    <section ref="tqjiscodec-members.html" title="List of All Member Functions"/>
+    <section ref="tqjiscodec-h.html" title="Header File"/>
 </section>
 <section ref="qkeyevent.html" title="QKeyEvent Class Reference">
     <keyword ref="qkeyevent.html">QKeyEvent</keyword>
@@ -6287,12 +6287,12 @@
     <section ref="qsizepolicy-members.html" title="List of All Member Functions"/>
     <section ref="qsizepolicy-h.html" title="Header File"/>
 </section>
-<section ref="ntqsjiscodec.html" title="QSjisCodec Class Reference">
-    <keyword ref="ntqsjiscodec.html">QSjisCodec</keyword>
-    <keyword ref="ntqsjiscodec.html#mimeName">mimeName</keyword>
-    <keyword ref="ntqsjiscodec.html#~QSjisCodec">~QSjisCodec</keyword>
-    <section ref="qsjiscodec-members.html" title="List of All Member Functions"/>
-    <section ref="qsjiscodec-h.html" title="Header File"/>
+<section ref="tqsjiscodec.html" title="TQSjisCodec Class Reference">
+    <keyword ref="tqsjiscodec.html">TQSjisCodec</keyword>
+    <keyword ref="tqsjiscodec.html#mimeName">mimeName</keyword>
+    <keyword ref="tqsjiscodec.html#~TQSjisCodec">~TQSjisCodec</keyword>
+    <section ref="tqsjiscodec-members.html" title="List of All Member Functions"/>
+    <section ref="tqsjiscodec-h.html" title="Header File"/>
 </section>
 <section ref="ntqslider.html" title="QSlider Class Reference">
     <keyword ref="ntqslider.html">QSlider</keyword>
@@ -8168,10 +8168,10 @@
     <section ref="qtranslatormessage-members.html" title="List of All Member Functions"/>
     <section ref="qtranslator-h.html" title="Header File"/>
 </section>
-<section ref="ntqtsciicodec.html" title="QTsciiCodec Class Reference">
-    <keyword ref="ntqtsciicodec.html">QTsciiCodec</keyword>
-    <section ref="qtsciicodec-members.html" title="List of All Member Functions"/>
-    <section ref="qtsciicodec-h.html" title="Header File"/>
+<section ref="tqtsciicodec.html" title="TQTsciiCodec Class Reference">
+    <keyword ref="tqtsciicodec.html">TQTsciiCodec</keyword>
+    <section ref="tqtsciicodec-members.html" title="List of All Member Functions"/>
+    <section ref="tqtsciicodec-h.html" title="Header File"/>
 </section>
 <section ref="quridrag.html" title="QUriDrag Class Reference">
     <keyword ref="quridrag.html">QUriDrag</keyword>

@@ -7,7 +7,7 @@ tqimageconsumer.h ntqasyncimageio.h
 tqimageformat.h ntqasyncimageio.h
 tqimageformattype.h ntqasyncimageio.h
 tqimagedecoder.h ntqasyncimageio.h
-qbig5hkscscodec.h ntqbig5codec.h
+tqbig5hkscscodec.h tqbig5codec.h
 qbitval.h ntqbitarray.h
 qcacheiterator.h ntqcache.h
 tqcanvasitemlist.h tqcanvas.h
@@ -75,8 +75,8 @@ qchildevent.h ntqevent.h
 qcustomevent.h ntqevent.h
 qfileiconprovider.h ntqfiledialog.h
 qfilepreview.h ntqfiledialog.h
-ntqgbkcodec.h ntqgb18030codec.h
-qgb2312codec.h ntqgb18030codec.h
+tqgbkcodec.h tqgb18030codec.h
+tqgb2312codec.h tqgb18030codec.h
 qglformat.h ntqgl.h
 qglcontext.h ntqgl.h
 qglwidget.h ntqgl.h
@@ -125,7 +125,6 @@ qcolorgroup.h ntqpalette.h
 qpngimagepacker.h ntqpngio.h
 tqptrdictiterator.h tqptrdict.h
 tqptrlistiterator.h tqptrlist.h
-qhebrewcodec.h ntqrtlcodec.h
 tqsqlfieldinfo.h tqsqlfield.h
 tqsqlrecordinfo.h tqsqlrecord.h
 qchar.h tqstring.h
