@@ -579,10 +579,10 @@ QMovie Class | ntqmovie.html
 QMovie Member List | qmovie-members.html
 QMultiLineEdit Class | ntqmultilineedit.html
 QMultiLineEdit Member List | qmultilineedit-members.html
-QMutex Class | ntqmutex.html
-QMutex Member List | qmutex-members.html
-QMutexLocker Class | qmutexlocker.html
-QMutexLocker Member List | qmutexlocker-members.html
+TQMutex Class | tqmutex.html
+TQMutex Member List | tqmutex-members.html
+TQMutexLocker Class | tqmutexlocker.html
+TQMutexLocker Member List | tqmutexlocker-members.html
 QNPInstance Class | qnpinstance.html
 QNPInstance Member List | qnpinstance-members.html
 QNPStream Class | qnpstream.html
@@ -680,8 +680,8 @@ QScrollBar Class | ntqscrollbar.html
 QScrollBar Member List | qscrollbar-members.html
 QScrollView Class | ntqscrollview.html
 QScrollView Member List | qscrollview-members.html
-QSemaphore Class | ntqsemaphore.html
-QSemaphore Member List | qsemaphore-members.html
+TQSemaphore Class | tqsemaphore.html
+TQSemaphore Member List | tqsemaphore-members.html
 QServerSocket Class | ntqserversocket.html
 QServerSocket Member List | qserversocket-members.html
 QSessionManager Class | ntqsessionmanager.html
@@ -822,10 +822,10 @@ TQTextStream Class | tqtextstream.html
 TQTextStream Member List | tqtextstream-members.html
 TQTextView Class | tqtextview.html
 TQTextView Member List | tqtextview-members.html
-QThread Class | ntqthread.html
-QThread Member List | qthread-members.html
-QThreadStorage Class | ntqthreadstorage.html
-QThreadStorage Member List | qthreadstorage-members.html
+TQThread Class | tqthread.html
+TQThread Member List | tqthread-members.html
+TQThreadStorage Class | tqthreadstorage.html
+TQThreadStorage Member List | tqthreadstorage-members.html
 TQTime Class | tqtime.html
 TQTime Member List | tqtime-members.html
 TQTimeEdit Class | tqtimeedit.html
@@ -884,8 +884,8 @@ QVariant Class | ntqvariant.html
 QVariant Member List | qvariant-members.html
 QWMatrix Class | ntqwmatrix.html
 QWMatrix Member List | qwmatrix-members.html
-QWaitCondition Class | ntqwaitcondition.html
-QWaitCondition Member List | qwaitcondition-members.html
+TQWaitCondition Class | tqwaitcondition.html
+TQWaitCondition Member List | tqwaitcondition-members.html
 QWhatsThis Class | ntqwhatsthis.html
 QWhatsThis Member List | qwhatsthis-members.html
 QWheelEvent Class | qwheelevent.html
@@ -1182,7 +1182,7 @@ ntqmotifstyle.h Include File | qmotifstyle-h.html
 qmotifwidget.h Include File | qmotifwidget-h.html
 ntqmovie.h Include File | qmovie-h.html
 ntqmultilineedit.h Include File | qmultilineedit-h.html
-ntqmutex.h Include File | qmutex-h.html
+tqmutex.h Include File | tqmutex-h.html
 ntqnamespace.h Include File | qnamespace-h.html
 ntqnetwork.h Example File | qnetwork-h.html
 ntqnetworkprotocol.h Include File | qnetworkprotocol-h.html
@@ -1223,7 +1223,7 @@ ntqregion.h Include File | qregion-h.html
 ntqrtlcodec.h Include File | qrtlcodec-h.html
 ntqscrollbar.h Include File | qscrollbar-h.html
 ntqscrollview.h Include File | qscrollview-h.html
-ntqsemaphore.h Include File | qsemaphore-h.html
+tqsemaphore.h Include File | tqsemaphore-h.html
 ntqserversocket.h Include File | qserversocket-h.html
 ntqsessionmanager.h Include File | qsessionmanager-h.html
 ntqsettings.h Include File | qsettings-h.html
@@ -1277,8 +1277,8 @@ tqtextcodecplugin.h Include File | tqtextcodecplugin-h.html
 tqtextedit.h Include File | tqtextedit-h.html
 tqtextstream.h Include File | tqtextstream-h.html
 tqtextview.h Include File | tqtextview-h.html
-ntqthread.h Include File | qthread-h.html
-ntqthreadstorage.h Include File | qthreadstorage-h.html
+tqthread.h Include File | tqthread-h.html
+tqthreadstorage.h Include File | tqthreadstorage-h.html
 tqtimer.h Include File | tqtimer-h.html
 ntqtoolbar.h Include File | qtoolbar-h.html
 ntqtoolbox.h Include File | qtoolbox-h.html
@@ -1298,7 +1298,7 @@ ntqvariant.h Include File | qvariant-h.html
 ntqvbox.h Include File | qvbox-h.html
 ntqvbuttongroup.h Include File | qvbuttongroup-h.html
 ntqvgroupbox.h Include File | qvgroupbox-h.html
-ntqwaitcondition.h Include File | qwaitcondition-h.html
+tqwaitcondition.h Include File | tqwaitcondition-h.html
 ntqwhatsthis.h Include File | qwhatsthis-h.html
 tqwidget.h Include File | tqwidget-h.html
 tqwidgetfactory.h Include File | tqwidgetfactory-h.html

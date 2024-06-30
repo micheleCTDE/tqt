@@ -40,7 +40,7 @@
 #include "ntqeventloop.h"
 #include "ntqapplication.h"
 #include "ntqbitarray.h"
-#include "ntqmutex.h"
+#include "tqmutex.h"
 #include <stdlib.h>
 #include <sys/types.h>
 

@@ -264,7 +264,7 @@
     makes a copy and modifies its private copy; it thus does not
     affect the other instances. This is often called "copy on write".
     If a TQValueVector is being used in a multi-threaded program, you
-    must protect all access to the vector. See QMutex.
+    must protect all access to the vector. See TQMutex.
 
     There are several ways to insert elements into the vector. The
     push_back() function insert elements into the end of the vector,

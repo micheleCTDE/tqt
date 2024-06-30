@@ -42,7 +42,7 @@
 #include "ntqasciidict.h"
 
 #ifdef TQT_THREAD_SUPPORT
-#include <private/qmutexpool_p.h>
+#include <private/tqmutexpool_p.h>
 #endif // TQT_THREAD_SUPPORT
 
 /*!

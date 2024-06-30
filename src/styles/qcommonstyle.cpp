@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_STYLE
 
-#include "ntqmutex.h"
+#include "tqmutex.h"
 #include "ntqmenubar.h"
 #include "ntqapplication.h"
 #include "ntqpainter.h"

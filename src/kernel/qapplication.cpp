@@ -66,9 +66,9 @@
 #include "qfontdata_p.h"
 
 #if defined(TQT_THREAD_SUPPORT)
-#  include "ntqmutex.h"
-#  include "ntqthread.h"
-#  include <private/qthreadinstance_p.h>
+#  include "tqmutex.h"
+#  include "tqthread.h"
+#  include <private/tqthreadinstance_p.h>
 #endif // TQT_THREAD_SUPPORT
 
 #include <stdlib.h>

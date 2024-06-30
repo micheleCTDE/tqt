@@ -44,7 +44,7 @@
 #include "tqvaluelist.h"
 
 #if defined(TQT_THREAD_SUPPORT)
-  #include "ntqmutex.h"
+  #include "tqmutex.h"
 #endif // defined(TQT_THREAD_SUPPORT)
 
 /*!

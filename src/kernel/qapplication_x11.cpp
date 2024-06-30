@@ -95,7 +95,7 @@
 #include "qinternal_p.h" // shared double buffer cleanup
 
 #if defined(TQT_THREAD_SUPPORT)
-# include "ntqthread.h"
+# include "tqthread.h"
 #endif
 
 #if defined(QT_DEBUG) && defined(Q_OS_LINUX)

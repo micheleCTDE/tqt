@@ -52,7 +52,7 @@
 #include <stdlib.h>
 
 #ifdef TQT_THREAD_SUPPORT
-#  include <private/qmutexpool_p.h>
+#  include <private/tqmutexpool_p.h>
 #endif // TQT_THREAD_SUPPORT
 
 #define USE_MALLOC				// comment to use new/delete

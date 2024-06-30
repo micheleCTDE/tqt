@@ -114,7 +114,7 @@ qmimesource.h ntqmime.h
 qmimesourcefactory.h ntqmime.h
 qwindowsmime.h ntqmime.h
 qmacmime.h ntqmime.h
-qmutexlocker.h ntqmutex.h
+tqmutexlocker.h tqmutex.h
 qnetworkoperation.h ntqnetworkprotocol.h
 qnpstream.h ntqnp.h
 qnpwidget.h ntqnp.h

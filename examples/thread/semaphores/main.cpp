@@ -10,9 +10,9 @@
 #include <tqwidget.h>
 #include <ntqpushbutton.h>
 #include <ntqmultilineedit.h>
-#include <ntqthread.h>
-#include <ntqsemaphore.h>
-#include <ntqmutex.h>
+#include <tqthread.h>
+#include <tqsemaphore.h>
+#include <tqmutex.h>
 #include <ntqlayout.h>
 #include <ntqmessagebox.h>
 #include <ntqlabel.h>

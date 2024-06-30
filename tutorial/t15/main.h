@@ -14,7 +14,7 @@
 #include <ntqapplication.h>
 #include <tqobject.h>
 #include <ntqpushbutton.h>
-#include <ntqthread.h>
+#include <tqthread.h>
 
 class MainObject;
 

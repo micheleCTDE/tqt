@@ -4835,22 +4835,22 @@
     <section ref="qmultilineedit-members.html" title="List of All Member Functions"/>
     <section ref="qmultilineedit-h.html" title="Header File"/>
 </section>
-<section ref="ntqmutex.html" title="QMutex Class Reference">
-    <keyword ref="ntqmutex.html">QMutex</keyword>
-    <keyword ref="ntqmutex.html#lock">lock</keyword>
-    <keyword ref="ntqmutex.html#locked">locked</keyword>
-    <keyword ref="ntqmutex.html#tryLock">tryLock</keyword>
-    <keyword ref="ntqmutex.html#unlock">unlock</keyword>
-    <keyword ref="ntqmutex.html#~QMutex">~QMutex</keyword>
-    <section ref="qmutex-members.html" title="List of All Member Functions"/>
-    <section ref="qmutex-h.html" title="Header File"/>
+<section ref="tqmutex.html" title="TQMutex Class Reference">
+    <keyword ref="tqmutex.html">TQMutex</keyword>
+    <keyword ref="tqmutex.html#lock">lock</keyword>
+    <keyword ref="tqmutex.html#locked">locked</keyword>
+    <keyword ref="tqmutex.html#tryLock">tryLock</keyword>
+    <keyword ref="tqmutex.html#unlock">unlock</keyword>
+    <keyword ref="tqmutex.html#~TQMutex">~TQMutex</keyword>
+    <section ref="tqmutex-members.html" title="List of All Member Functions"/>
+    <section ref="tqmutex-h.html" title="Header File"/>
 </section>
-<section ref="qmutexlocker.html" title="QMutexLocker Class Reference">
-    <keyword ref="qmutexlocker.html">QMutexLocker</keyword>
-    <keyword ref="qmutexlocker.html#mutex">mutex</keyword>
-    <keyword ref="qmutexlocker.html#~QMutexLocker">~QMutexLocker</keyword>
-    <section ref="qmutexlocker-members.html" title="List of All Member Functions"/>
-    <section ref="qmutex-h.html" title="Header File"/>
+<section ref="tqmutexlocker.html" title="TQMutexLocker Class Reference">
+    <keyword ref="tqmutexlocker.html">TQMutexLocker</keyword>
+    <keyword ref="tqmutexlocker.html#mutex">mutex</keyword>
+    <keyword ref="tqmutexlocker.html#~TQMutexLocker">~TQMutexLocker</keyword>
+    <section ref="tqmutexlocker-members.html" title="List of All Member Functions"/>
+    <section ref="tqmutex-h.html" title="Header File"/>
 </section>
 <section ref="qnetworkoperation.html" title="QNetworkOperation Class Reference">
     <keyword ref="qnetworkoperation.html">QNetworkOperation</keyword>
@@ -6100,18 +6100,18 @@
     <section ref="qscrollview-members.html" title="List of All Member Functions"/>
     <section ref="qscrollview-h.html" title="Header File"/>
 </section>
-<section ref="ntqsemaphore.html" title="QSemaphore Class Reference">
-    <keyword ref="ntqsemaphore.html">QSemaphore</keyword>
-    <keyword ref="ntqsemaphore.html#available">available</keyword>
-    <keyword ref="ntqsemaphore.html#operator++">operator++</keyword>
-    <keyword ref="ntqsemaphore.html#operator+-eq">operator+=</keyword>
-    <keyword ref="ntqsemaphore.html#operator--">operator--</keyword>
-    <keyword ref="ntqsemaphore.html#operator--eq">operator-=</keyword>
-    <keyword ref="ntqsemaphore.html#total">total</keyword>
-    <keyword ref="ntqsemaphore.html#tryAccess">tryAccess</keyword>
-    <keyword ref="ntqsemaphore.html#~QSemaphore">~QSemaphore</keyword>
-    <section ref="qsemaphore-members.html" title="List of All Member Functions"/>
-    <section ref="qsemaphore-h.html" title="Header File"/>
+<section ref="tqsemaphore.html" title="TQSemaphore Class Reference">
+    <keyword ref="tqsemaphore.html">TQSemaphore</keyword>
+    <keyword ref="tqsemaphore.html#available">available</keyword>
+    <keyword ref="tqsemaphore.html#operator++">operator++</keyword>
+    <keyword ref="tqsemaphore.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqsemaphore.html#operator--">operator--</keyword>
+    <keyword ref="tqsemaphore.html#operator--eq">operator-=</keyword>
+    <keyword ref="tqsemaphore.html#total">total</keyword>
+    <keyword ref="tqsemaphore.html#tryAccess">tryAccess</keyword>
+    <keyword ref="tqsemaphore.html#~TQSemaphore">~TQSemaphore</keyword>
+    <section ref="tqsemaphore-members.html" title="List of All Member Functions"/>
+    <section ref="tqsemaphore-h.html" title="Header File"/>
 </section>
 <section ref="ntqserversocket.html" title="QServerSocket Class Reference">
     <keyword ref="ntqserversocket.html">QServerSocket</keyword>
@@ -7909,32 +7909,32 @@
     <section ref="tqtextview-members.html" title="List of All Member Functions"/>
     <section ref="tqtextview-h.html" title="Header File"/>
 </section>
-<section ref="ntqthread.html" title="QThread Class Reference">
-    <keyword ref="ntqthread.html">QThread</keyword>
-    <keyword ref="ntqthread.html#Priority">Priority</keyword>
-    <keyword ref="ntqthread.html#currentThread">currentThread</keyword>
-    <keyword ref="ntqthread.html#exit">exit</keyword>
-    <keyword ref="ntqthread.html#finished">finished</keyword>
-    <keyword ref="ntqthread.html#msleep">msleep</keyword>
-    <keyword ref="ntqthread.html#run">run</keyword>
-    <keyword ref="ntqthread.html#running">running</keyword>
-    <keyword ref="ntqthread.html#sleep">sleep</keyword>
-    <keyword ref="ntqthread.html#start">start</keyword>
-    <keyword ref="ntqthread.html#terminate">terminate</keyword>
-    <keyword ref="ntqthread.html#usleep">usleep</keyword>
-    <keyword ref="ntqthread.html#wait">wait</keyword>
-    <keyword ref="ntqthread.html#~QThread">~QThread</keyword>
-    <section ref="qthread-members.html" title="List of All Member Functions"/>
-    <section ref="qthread-h.html" title="Header File"/>
+<section ref="tqthread.html" title="TQThread Class Reference">
+    <keyword ref="tqthread.html">TQThread</keyword>
+    <keyword ref="tqthread.html#Priority">Priority</keyword>
+    <keyword ref="tqthread.html#currentThread">currentThread</keyword>
+    <keyword ref="tqthread.html#exit">exit</keyword>
+    <keyword ref="tqthread.html#finished">finished</keyword>
+    <keyword ref="tqthread.html#msleep">msleep</keyword>
+    <keyword ref="tqthread.html#run">run</keyword>
+    <keyword ref="tqthread.html#running">running</keyword>
+    <keyword ref="tqthread.html#sleep">sleep</keyword>
+    <keyword ref="tqthread.html#start">start</keyword>
+    <keyword ref="tqthread.html#terminate">terminate</keyword>
+    <keyword ref="tqthread.html#usleep">usleep</keyword>
+    <keyword ref="tqthread.html#wait">wait</keyword>
+    <keyword ref="tqthread.html#~TQThread">~TQThread</keyword>
+    <section ref="tqthread-members.html" title="List of All Member Functions"/>
+    <section ref="tqthread-h.html" title="Header File"/>
 </section>
-<section ref="ntqthreadstorage.html" title="QThreadStorage Class Reference">
-    <keyword ref="ntqthreadstorage.html">QThreadStorage</keyword>
-    <keyword ref="ntqthreadstorage.html#hasLocalData">hasLocalData</keyword>
-    <keyword ref="ntqthreadstorage.html#localData">localData</keyword>
-    <keyword ref="ntqthreadstorage.html#setLocalData">setLocalData</keyword>
-    <keyword ref="ntqthreadstorage.html#~QThreadStorage">~QThreadStorage</keyword>
-    <section ref="qthreadstorage-members.html" title="List of All Member Functions"/>
-    <section ref="qthreadstorage-h.html" title="Header File"/>
+<section ref="tqthreadstorage.html" title="TQThreadStorage Class Reference">
+    <keyword ref="tqthreadstorage.html">TQThreadStorage</keyword>
+    <keyword ref="tqthreadstorage.html#hasLocalData">hasLocalData</keyword>
+    <keyword ref="tqthreadstorage.html#localData">localData</keyword>
+    <keyword ref="tqthreadstorage.html#setLocalData">setLocalData</keyword>
+    <keyword ref="tqthreadstorage.html#~TQThreadStorage">~TQThreadStorage</keyword>
+    <section ref="tqthreadstorage-members.html" title="List of All Member Functions"/>
+    <section ref="tqthreadstorage-h.html" title="Header File"/>
 </section>
 <section ref="tqtime.html" title="TQTime Class Reference">
     <keyword ref="tqtime.html">TQTime</keyword>
@@ -8578,14 +8578,14 @@
     <section ref="qvgroupbox-members.html" title="List of All Member Functions"/>
     <section ref="qvgroupbox-h.html" title="Header File"/>
 </section>
-<section ref="ntqwaitcondition.html" title="QWaitCondition Class Reference">
-    <keyword ref="ntqwaitcondition.html">QWaitCondition</keyword>
-    <keyword ref="ntqwaitcondition.html#wait">wait</keyword>
-    <keyword ref="ntqwaitcondition.html#wakeAll">wakeAll</keyword>
-    <keyword ref="ntqwaitcondition.html#wakeOne">wakeOne</keyword>
-    <keyword ref="ntqwaitcondition.html#~QWaitCondition">~QWaitCondition</keyword>
-    <section ref="qwaitcondition-members.html" title="List of All Member Functions"/>
-    <section ref="qwaitcondition-h.html" title="Header File"/>
+<section ref="tqwaitcondition.html" title="TQWaitCondition Class Reference">
+    <keyword ref="tqwaitcondition.html">TQWaitCondition</keyword>
+    <keyword ref="tqwaitcondition.html#wait">wait</keyword>
+    <keyword ref="tqwaitcondition.html#wakeAll">wakeAll</keyword>
+    <keyword ref="tqwaitcondition.html#wakeOne">wakeOne</keyword>
+    <keyword ref="tqwaitcondition.html#~TQWaitCondition">~TQWaitCondition</keyword>
+    <section ref="tqwaitcondition-members.html" title="List of All Member Functions"/>
+    <section ref="tqwaitcondition-h.html" title="Header File"/>
 </section>
 <section ref="ntqwhatsthis.html" title="QWhatsThis Class Reference">
     <keyword ref="ntqwhatsthis.html">QWhatsThis</keyword>

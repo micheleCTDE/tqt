@@ -203,7 +203,7 @@
     does not affect the other instances; this takes O(n) time. This is
     often called "copy on write". If a TQValueList is being used in a
     multi-threaded program, you must protect all access to the list.
-    See \l QMutex.
+    See \l TQMutex.
 
     There are several ways to insert items into the list. The
     prepend() and append() functions insert items at the beginning and

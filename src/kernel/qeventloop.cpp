@@ -42,8 +42,8 @@
 #include "tqdatetime.h"
 
 #ifdef TQT_THREAD_SUPPORT
-#  include "ntqthread.h"
-#  include "private/qthreadinstance_p.h"
+#  include "tqthread.h"
+#  include "private/tqthreadinstance_p.h"
 #endif
 
 /*!

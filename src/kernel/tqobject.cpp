@@ -53,9 +53,9 @@
 #include "tqstyle.h"
 
 #ifdef TQT_THREAD_SUPPORT
-#include "ntqmutex.h"
-#include <private/qmutexpool_p.h>
-#include "ntqthread.h"
+#include "tqmutex.h"
+#include <private/tqmutexpool_p.h>
+#include "tqthread.h"
 #endif
 
 #include <ctype.h>

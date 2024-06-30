@@ -48,8 +48,8 @@
 #include "ntqnamespace.h"
 
 #ifdef QT_QLOCALE_USES_FCVT
-# include <ntqmutex.h>
-# include <private/qmutexpool_p.h>
+# include <tqmutex.h>
+# include <private/tqmutexpool_p.h>
 #endif
 
 #if defined (Q_OS_WIN)

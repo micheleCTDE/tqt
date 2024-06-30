@@ -53,8 +53,8 @@
 #include "ntqtl.h"
 
 #ifdef TQT_THREAD_SUPPORT
-#include "ntqthreadstorage.h"
-#include <private/qthreadinstance_p.h>
+#include "tqthreadstorage.h"
+#include <private/tqthreadinstance_p.h>
 #endif // TQT_THREAD_SUPPORT
 
 #undef TQT_TRANSLATE_NOOP

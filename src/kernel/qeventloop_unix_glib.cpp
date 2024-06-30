@@ -40,10 +40,10 @@
 #include "ntqeventloop.h"
 #include "ntqapplication.h"
 #include "ntqbitarray.h"
-#include "ntqmutex.h"
+#include "tqmutex.h"
 
 #if defined(TQT_THREAD_SUPPORT)
-  #include "ntqthread.h"
+  #include "tqthread.h"
 #endif
 
 #include <stdlib.h>

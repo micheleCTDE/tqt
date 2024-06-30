@@ -136,7 +136,7 @@
 #include <ntqcdestyle.h>
 #include <ntqmovie.h>
 #include "tqptrvector.h"
-#include "ntqmutex.h"
+#include "tqmutex.h"
 #include <ntqnetwork.h>
 #include <ntqftp.h>
 #include "ntqguardedptr.h"
@@ -178,7 +178,7 @@
 #include <ntqrtlcodec.h>
 #include <ntqlistbox.h>
 #include <ntqgridview.h>
-#include "ntqsemaphore.h"
+#include "tqsemaphore.h"
 #include <ntqprogressdialog.h>
 #include "ntqsocketdevice.h"
 #include <ntqsessionmanager.h>
@@ -236,7 +236,7 @@
 #include <ntqmultilineedit.h>
 #include "ntqtoolbar.h"
 #include <tqtextview.h>
-#include "ntqwaitcondition.h"
+#include "tqwaitcondition.h"
 #include <ntqasyncio.h>
 #include <ntqfontdatabase.h>
 #include <ntqmainwindow.h>
@@ -257,7 +257,7 @@
 #include <ntqvbox.h>
 #include <ntqvbuttongroup.h>
 #include <ntqvgroupbox.h>
-#include <ntqthread.h>
+#include <tqthread.h>
 #include <ntqwhatsthis.h>
 #include <ntqapplication.h>
 #include <tqwidgetintdict.h>

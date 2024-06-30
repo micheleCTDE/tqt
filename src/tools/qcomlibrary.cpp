@@ -49,7 +49,7 @@
 #endif // NO_ERROR_H
 
 #ifdef TQT_THREAD_SUPPORT
-#  include "qmutexpool_p.h"
+#  include "tqmutexpool_p.h"
 #endif // TQT_THREAD_SUPPORT
 
 #ifndef QT_DEBUG_COMPONENT

@@ -57,7 +57,7 @@
 #include "ntqmetaobject.h"
 #include "ntqguardedptr.h"
 #if defined(TQT_THREAD_SUPPORT)
-#include "ntqthread.h"
+#include "tqthread.h"
 #endif
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"

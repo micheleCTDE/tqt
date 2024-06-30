@@ -1,6 +1,6 @@
-#include <ntqthread.h>
-#include <ntqwaitcondition.h>
-#include <ntqmutex.h>
+#include <tqthread.h>
+#include <tqwaitcondition.h>
+#include <tqmutex.h>
 #include <ntqapplication.h>
 #include <tqwidget.h>
 #include <ntqpushbutton.h>

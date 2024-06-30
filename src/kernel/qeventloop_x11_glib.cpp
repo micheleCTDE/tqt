@@ -47,8 +47,8 @@
 #include "qt_x11_p.h"
 
 #if defined(TQT_THREAD_SUPPORT)
-#  include "ntqmutex.h"
-#  include "ntqthread.h"
+#  include "tqmutex.h"
+#  include "tqthread.h"
 #endif // TQT_THREAD_SUPPORT
 
 #include <errno.h>

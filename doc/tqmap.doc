@@ -210,7 +210,7 @@
     data and one is modifying the map's data, this modifying instance
     makes a copy and modifies its private copy: so it does not affect
     other instances. If a TQMap is being used in a multi-threaded
-    program, you must protect all access to the map. See \l QMutex.
+    program, you must protect all access to the map. See \l TQMutex.
 
     There are a couple of ways of inserting new items into the map.
     One uses the insert() method; the other uses operator[]:
