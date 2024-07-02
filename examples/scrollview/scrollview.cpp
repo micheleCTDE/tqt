@@ -9,8 +9,8 @@
 
 #include <ntqscrollview.h>
 #include <ntqapplication.h>
-#include <ntqmenubar.h>
-#include <ntqpopupmenu.h>
+#include <tqmenubar.h>
+#include <tqpopupmenu.h>
 #include <ntqpushbutton.h>
 #include <ntqpainter.h>
 #include <ntqpixmap.h>
@@ -18,7 +18,7 @@
 #include <ntqlayout.h>
 #include <ntqlabel.h>
 #include <ntqmultilineedit.h>
-#include <ntqsizegrip.h>
+#include <tqsizegrip.h>
 #include <stdlib.h>
 
 

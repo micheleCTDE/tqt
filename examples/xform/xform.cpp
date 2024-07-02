@@ -18,7 +18,7 @@
 #include <ntqbuttongroup.h>
 #include <ntqlcdnumber.h>
 #include <ntqslider.h>
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqfontdialog.h>
 #include <ntqlayout.h>
 #include <ntqvbox.h>

@@ -71,12 +71,12 @@
 #include <ntqcolordialog.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
-#include <ntqsizepolicy.h>
+#include <tqsizepolicy.h>
 #include <ntqbitmap.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 #include <ntqwhatsthis.h>
 #include <ntqaccel.h>
-#include <ntqworkspace.h>
+#include <tqworkspace.h>
 #include <tqtimer.h>
 #include <ntqdragobject.h>
 #include <tqdom.h>

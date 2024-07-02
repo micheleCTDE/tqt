@@ -47,7 +47,7 @@
 #include "statistics.h"
 
 #include <ntqaccel.h>
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqapplication.h>
 #include <ntqbitmap.h>
 #include <ntqdict.h>
@@ -59,13 +59,13 @@
 #include <ntqheader.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqmessagebox.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqregexp.h>
 #include <ntqsettings.h>
-#include <ntqstatusbar.h>
-#include <ntqtoolbar.h>
+#include <tqstatusbar.h>
+#include <tqtoolbar.h>
 #include <ntqwhatsthis.h>
 #include <ntqprocess.h>
 #include <ntqassistantclient.h>

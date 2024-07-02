@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <tqwidget.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 
 
 class DynamicTip : public TQToolTip

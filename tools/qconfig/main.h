@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <tqmap.h>
 #include <tqstringlist.h>
 #include <tqtextbrowser.h>

@@ -6,7 +6,7 @@
 #include <tqtextstream.h>
 #include <ntqbuffer.h>
 #include <ntqpixmap.h>
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqpushbutton.h>
 #include <tqptrlist.h>
 #include <ntqmessagebox.h>

@@ -2,14 +2,14 @@
 #include "wrapper.h"
 #include "../textdrawing/textedit.h"
 
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqlayout.h>
 #include <ntqvbox.h>
-#include <ntqworkspace.h>
-#include <ntqpopupmenu.h>
-#include <ntqmenubar.h>
-#include <ntqtoolbar.h>
-#include <ntqtoolbutton.h>
+#include <tqworkspace.h>
+#include <tqpopupmenu.h>
+#include <tqmenubar.h>
+#include <tqtoolbar.h>
+#include <tqtoolbutton.h>
 #include <ntqpixmap.h>
 #include <tqiconset.h>
 #include <ntqapplication.h>

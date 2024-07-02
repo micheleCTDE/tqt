@@ -542,7 +542,7 @@ This example is a slightly more involved and introduces a key
 \i \c arrowpad.h contains the definition of \c ArrowPad, a custom widget;
 \i \c arrowpad.cpp contains the implementation of \c ArrowPad;
 \i \c mainwindow.h contains the definition of \c MainWindow, a subclass of
-   \l QMainWindow
+   \l TQMainWindow
 \i \c mainwindow.cpp contains the implementation of \c MainWindow;
 \i \c main.cpp contains main().
 \endlist
@@ -627,8 +627,8 @@ user-visible text.
 \index MainWindow!in Translation Tutorial
 
 \quotefile tt2/mainwindow.h
-\skipto QMainWindow
-\printline QMainWindow
+\skipto TQMainWindow
+\printline TQMainWindow
 \printuntil TQ_OBJECT
 
 In the \e {Tutorial 2 Screenshot, English version}, above, the whole

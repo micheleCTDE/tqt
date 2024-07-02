@@ -51,7 +51,7 @@
 #include <ntqpushbutton.h>
 #include <stdlib.h>
 #include <ntqcombobox.h>
-#include <ntqworkspace.h>
+#include <tqworkspace.h>
 #include <ntqmessagebox.h>
 
 static int forms = 0;

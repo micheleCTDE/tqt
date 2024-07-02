@@ -43,9 +43,9 @@
 #include "workspace.h"
 #include <ntqmessagebox.h>
 #include <ntqfile.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include "propertyeditor.h"
-#include <ntqworkspace.h>
+#include <tqworkspace.h>
 #include <stdlib.h>
 #include "designerappiface.h"
 #include <ntqapplication.h>

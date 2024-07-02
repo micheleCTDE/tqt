@@ -48,7 +48,7 @@
 #include "ntqapplication.h"
 #include "ntqlayout.h"
 #include "ntqpainter.h"
-#include "ntqpopupmenu.h"
+#include "tqpopupmenu.h"
 #include "tqvaluelist.h"
 #include "tqsqlmanager_p.h"
 #include "tqdatetime.h"

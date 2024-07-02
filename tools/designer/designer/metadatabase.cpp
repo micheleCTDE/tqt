@@ -49,7 +49,7 @@
 #include <tqstrlist.h>
 #include <ntqmetaobject.h>
 #include <tqwidgetlist.h>
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <ntqregexp.h>
 #include <private/qpluginmanager_p.h>
 #include <tqdatetime.h>

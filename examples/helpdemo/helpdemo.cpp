@@ -1,8 +1,8 @@
 #include <ntqassistantclient.h>
 #include <ntqmessagebox.h>
 #include <ntqlineedit.h>
-#include <ntqaction.h>
-#include <ntqpopupmenu.h>
+#include <tqaction.h>
+#include <tqpopupmenu.h>
 #include <ntqcheckbox.h>
 #include <ntqprocess.h>
 #include <ntqpushbutton.h>

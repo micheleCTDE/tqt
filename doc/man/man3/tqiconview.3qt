@@ -196,7 +196,7 @@ Inherits QScrollView.
 .SS "Public Slots"
 .in +1c
 .ti -1c
-.BI "virtual void \fBarrangeItemsInGrid\fR ( const QSize & grid, bool update = TRUE )"
+.BI "virtual void \fBarrangeItemsInGrid\fR ( const TQSize & grid, bool update = TRUE )"
 .br
 .ti -1c
 .BI "virtual void \fBarrangeItemsInGrid\fR ( bool update = TRUE )"
@@ -519,8 +519,8 @@ Constructs an empty icon view called \fIname\fR, with parent \fIparent\fR and us
 Destroys the icon view and deletes all items.
 .SH "void TQIconView::adjustItems ()\fC [virtual protected slot]\fR"
 Adjusts the positions of the items to the geometry of the icon view.
-.SH "void TQIconView::arrangeItemsInGrid ( const QSize & grid, bool update = TRUE )\fC [virtual slot]\fR"
-This variant uses \fIgrid\fR instead of (gridX(), gridY()). If \fIgrid\fR is invalid (see QSize::isValid()), arrangeItemsInGrid() calculates a valid grid itself and uses that.
+.SH "void TQIconView::arrangeItemsInGrid ( const TQSize & grid, bool update = TRUE )\fC [virtual slot]\fR"
+This variant uses \fIgrid\fR instead of (gridX(), gridY()). If \fIgrid\fR is invalid (see TQSize::isValid()), arrangeItemsInGrid() calculates a valid grid itself and uses that.
 .PP
 If \fIupdate\fR is TRUE (the default) the viewport is repainted.
 .PP

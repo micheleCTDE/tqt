@@ -21,12 +21,12 @@
 
 #include <ntqtabwidget.h>
 #include <ntqapplication.h>
-#include <ntqpopupmenu.h>
-#include <ntqmenubar.h>
+#include <tqpopupmenu.h>
+#include <tqmenubar.h>
 #include <ntqmessagebox.h>
 #include <ntqfont.h>
 #include <tqstylefactory.h>
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqsignalmapper.h>
 #include <ntqdict.h>
 

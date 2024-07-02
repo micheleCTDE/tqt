@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqfileinfo.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include <ntqpixmap.h>
 #include <tqiconset.h>
 #include <tqstyle.h>

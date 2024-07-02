@@ -35,7 +35,7 @@
 #define PREVIEWFRAME_H
 
 #include <ntqvbox.h>
-#include <ntqworkspace.h>
+#include <tqworkspace.h>
 
 #include "previewwidgetimpl.h"
 

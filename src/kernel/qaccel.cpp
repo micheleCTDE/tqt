@@ -48,7 +48,7 @@
 #include "tqptrlist.h"
 #include "ntqwhatsthis.h"
 #include "ntqguardedptr.h"
-#include "ntqstatusbar.h"
+#include "tqstatusbar.h"
 #include "ntqdockwindow.h"
 #include "ntqsignalslotimp.h"
 /*!

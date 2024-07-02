@@ -1189,7 +1189,7 @@ in
     </message>
 </context>
 <context>
-    <name>QMainWindow</name>
+    <name>TQMainWindow</name>
     <message>
         <source>Line up</source>
         <translation>Su di una riga</translation>
@@ -1200,7 +1200,7 @@ in
     </message>
 </context>
 <context>
-    <name>QMenuBar</name>
+    <name>TQMenuBar</name>
     <message>
         <source>About</source>
         <translation>Informazioni su</translation>
@@ -1690,7 +1690,7 @@ in
     </message>
 </context>
 <context>
-    <name>QToolBar</name>
+    <name>TQToolBar</name>
     <message>
         <source>More...</source>
         <translation>Max...</translation>
@@ -1766,7 +1766,7 @@ in
     </message>
 </context>
 <context>
-    <name>QWorkspace</name>
+    <name>TQWorkspace</name>
     <message>
         <source>&amp;Restore</source>
         <translation>&amp;Ripristina</translation>

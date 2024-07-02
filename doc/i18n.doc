@@ -270,7 +270,7 @@ your application, translators won't be able to override
 it. The correct idiom is
 
 \code
-    QPopupMenu *file = new QPopupMenu( this );
+    TQPopupMenu *file = new TQPopupMenu( this );
     file->insertItem( tr("&Quit"), this, TQ_SLOT(quit()),
                       QKeySequence(tr("Ctrl+Q", "File|Quit")) );
 \endcode

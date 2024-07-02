@@ -3,7 +3,7 @@
 
 #include "element.h"
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <tqstringlist.h>
 
 

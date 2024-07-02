@@ -1,6 +1,6 @@
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include <ntqmessagebox.h>
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqapplication.h>
 #include <tqimage.h>
 

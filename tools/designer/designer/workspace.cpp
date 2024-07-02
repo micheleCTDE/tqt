@@ -50,8 +50,8 @@
 #include <ntqpainter.h>
 #include <ntqpen.h>
 #include <tqobjectlist.h>
-#include <ntqworkspace.h>
-#include <ntqpopupmenu.h>
+#include <tqworkspace.h>
+#include <tqpopupmenu.h>
 #include <tqtextstream.h>
 #include "qcompletionedit.h"
 

@@ -46,7 +46,7 @@
 #include <ntqprinter.h>
 #include <ntqshared.h>
 #include <tqstring.h>
-#include <ntqsize.h>
+#include <tqsize.h>
 #endif // QT_H
 
 class TQPrinterPrivate

@@ -52,7 +52,7 @@
 #include <ntqpalette.h>
 #include <tqobjectlist.h>
 #include <ntqheader.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqtabwidget.h>
 #include <ntqwizard.h>
 #include <tqwidgetstack.h>
@@ -61,7 +61,7 @@
 #include <ntqapplication.h>
 #include <tqtimer.h>
 #include "../interfaces/languageinterface.h"
-#include <ntqworkspace.h>
+#include <tqworkspace.h>
 #include <ntqaccel.h>
 #include <ntqmessagebox.h>
 

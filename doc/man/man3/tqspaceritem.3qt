@@ -16,22 +16,22 @@ Inherits QLayoutItem.
 .SS "Public Members"
 .in +1c
 .ti -1c
-.BI "\fBQSpacerItem\fR ( int w, int h, QSizePolicy::SizeType hData = QSizePolicy::Minimum, QSizePolicy::SizeType vData = QSizePolicy::Minimum )"
+.BI "\fBQSpacerItem\fR ( int w, int h, TQSizePolicy::SizeType hData = TQSizePolicy::Minimum, TQSizePolicy::SizeType vData = TQSizePolicy::Minimum )"
 .br
 .ti -1c
-.BI "void \fBchangeSize\fR ( int w, int h, QSizePolicy::SizeType hData = QSizePolicy::Minimum, QSizePolicy::SizeType vData = QSizePolicy::Minimum )"
+.BI "void \fBchangeSize\fR ( int w, int h, TQSizePolicy::SizeType hData = TQSizePolicy::Minimum, TQSizePolicy::SizeType vData = TQSizePolicy::Minimum )"
 .br
 .ti -1c
-.BI "virtual QSize \fBsizeHint\fR () const"
+.BI "virtual TQSize \fBsizeHint\fR () const"
 .br
 .ti -1c
-.BI "virtual QSize \fBminimumSize\fR () const"
+.BI "virtual TQSize \fBminimumSize\fR () const"
 .br
 .ti -1c
-.BI "virtual QSize \fBmaximumSize\fR () const"
+.BI "virtual TQSize \fBmaximumSize\fR () const"
 .br
 .ti -1c
-.BI "virtual QSizePolicy::ExpandData \fBexpanding\fR () const"
+.BI "virtual TQSizePolicy::ExpandData \fBexpanding\fR () const"
 .br
 .ti -1c
 .BI "virtual bool \fBisEmpty\fR () const"
@@ -47,29 +47,29 @@ This class is used by custom layouts.
 .PP
 See also QLayout, QLayout::spacerItem(), Widget Appearance and Style, and Layout Management.
 .SH MEMBER FUNCTION DOCUMENTATION
-.SH "QSpacerItem::QSpacerItem ( int w, int h, QSizePolicy::SizeType hData = QSizePolicy::Minimum, QSizePolicy::SizeType vData = QSizePolicy::Minimum )"
+.SH "QSpacerItem::QSpacerItem ( int w, int h, TQSizePolicy::SizeType hData = TQSizePolicy::Minimum, TQSizePolicy::SizeType vData = TQSizePolicy::Minimum )"
 Constructs a spacer item with preferred width \fIw\fR, preferred height \fIh\fR, horizontal size policy \fIhData\fR and vertical size policy \fIvData\fR.
 .PP
 The default values provide a gap that is able to stretch if nothing else wants the space.
-.SH "void QSpacerItem::changeSize ( int w, int h, QSizePolicy::SizeType hData = QSizePolicy::Minimum, QSizePolicy::SizeType vData = QSizePolicy::Minimum )"
+.SH "void QSpacerItem::changeSize ( int w, int h, TQSizePolicy::SizeType hData = TQSizePolicy::Minimum, TQSizePolicy::SizeType vData = TQSizePolicy::Minimum )"
 Changes this spacer item to have preferred width \fIw\fR, preferred height \fIh\fR, horizontal size policy \fIhData\fR and vertical size policy \fIvData\fR.
 .PP
 The default values provide a gap that is able to stretch if nothing else wants the space.
-.SH "QSizePolicy::ExpandData QSpacerItem::expanding () const\fC [virtual]\fR"
+.SH "TQSizePolicy::ExpandData QSpacerItem::expanding () const\fC [virtual]\fR"
 Returns the direction in which this spacer item will expand.
 .PP
-See also QSizePolicy::ExpandData.
+See also TQSizePolicy::ExpandData.
 .PP
 Reimplemented from QLayoutItem.
 .SH "bool QSpacerItem::isEmpty () const\fC [virtual]\fR"
 Returns TRUE because a spacer item never contains widgets.
 .PP
 Reimplemented from QLayoutItem.
-.SH "QSize QSpacerItem::maximumSize () const\fC [virtual]\fR"
+.SH "TQSize QSpacerItem::maximumSize () const\fC [virtual]\fR"
 Returns the maximum size of this spacer item.
 .PP
 Reimplemented from QLayoutItem.
-.SH "QSize QSpacerItem::minimumSize () const\fC [virtual]\fR"
+.SH "TQSize QSpacerItem::minimumSize () const\fC [virtual]\fR"
 Returns the minimum size of this spacer item.
 .PP
 Reimplemented from QLayoutItem.
@@ -77,7 +77,7 @@ Reimplemented from QLayoutItem.
 Stores the spacer item's rect \fIr\fR so that it can be returned by geometry().
 .PP
 Reimplemented from QLayoutItem.
-.SH "QSize QSpacerItem::sizeHint () const\fC [virtual]\fR"
+.SH "TQSize QSpacerItem::sizeHint () const\fC [virtual]\fR"
 Returns the preferred size of this spacer item.
 .PP
 Reimplemented from QLayoutItem.

@@ -48,8 +48,8 @@
 #include <ntqspinbox.h>
 #include <ntqcheckbox.h>
 #include <ntqfiledialog.h>
-#include <ntqaction.h>
-#include <ntqstatusbar.h>
+#include <tqaction.h>
+#include <tqstatusbar.h>
 #include <ntqsettings.h>
 #include <ntqmessagebox.h>
 #include <tqtextview.h>

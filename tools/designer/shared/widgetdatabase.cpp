@@ -65,9 +65,12 @@ static bool was_in_setup = FALSE;
 static TQString converted_widgets[] =
 {
     "TQDateTimeEdit",
-    "TQIconView", 
-    "TQTextBrowser", "TQTextEdit", "TQTextView",
-    "TQWidget", "TQWidgetStack",
+    "TQIconView",
+    "TQMainWindow", "TQMenuBar",
+    "TQPopupMenu",
+    "TQStatusBar", "TQSizeGrip",
+    "TQTextBrowser", "TQTextEdit", "TQTextView", "TQToolBar", "TQToolBox", "TQToolButton", "TQToolTip",
+    "TQWidget", "TQWidgetStack", "TQWorkspace"
 };
 size_t converted_widgets_size = sizeof(converted_widgets) / sizeof(TQString);
 
@@ -526,7 +529,7 @@ void WidgetDatabase::setupDataBase( int id )
     r = new WidgetDatabaseRecord;
     r->iconSet = "";
     r->name = "TQMainWindow";
-    r->includeFile = "ntqmainwindow.h";
+    r->includeFile = "tqmainwindow.h";
     r->group = widgetGroup( "Temp" );
     r->isContainer = TRUE;
 
@@ -535,7 +538,7 @@ void WidgetDatabase::setupDataBase( int id )
     r = new WidgetDatabaseRecord;
     r->iconSet = "";
     r->name = "TQDesignerAction";
-    r->includeFile = "ntqaction.h";
+    r->includeFile = "tqaction.h";
     r->group = widgetGroup( "Temp" );
     r->isContainer = FALSE;
 
@@ -544,7 +547,7 @@ void WidgetDatabase::setupDataBase( int id )
     r = new WidgetDatabaseRecord;
     r->iconSet = "";
     r->name = "TQDesignerActionGroup";
-    r->includeFile = "ntqaction.h";
+    r->includeFile = "tqaction.h";
     r->group = widgetGroup( "Temp" );
     r->isContainer = FALSE;
 

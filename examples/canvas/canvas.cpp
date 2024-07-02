@@ -1,8 +1,8 @@
 #include <tqdatetime.h>
-#include <ntqmainwindow.h>
-#include <ntqstatusbar.h>
+#include <tqmainwindow.h>
+#include <tqstatusbar.h>
 #include <ntqmessagebox.h>
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqapplication.h>
 #include <ntqpainter.h>
 #include <ntqprinter.h>

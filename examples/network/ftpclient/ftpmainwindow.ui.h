@@ -21,7 +21,7 @@
 #include <ntqftp.h>
 #include <ntqlineedit.h>
 #include <ntqspinbox.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include <ntqmessagebox.h>
 #include <ntqfiledialog.h>
 #include <ntqprogressdialog.h>

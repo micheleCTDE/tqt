@@ -12,7 +12,7 @@ Abstract base for fixed-size grids. | QGridView
 Abstract graphic object on a TQCanvas. | TQCanvasItem
 Abstract interface for accessing data from SQL databases. | TQSqlResult
 Abstract item that a QLayout manipulates. | QLayoutItem
-Abstract user interface action that can appear both in menus and tool bars. | QAction
+Abstract user interface action that can appear both in menus and tool bars. | TQAction
 Abstraction for date and edit editors. | TQDateTimeEditBase
 Abstraction of Unicode text and the classic C '&#92;0'-terminated char array. | TQString
 Abstraction of objects which provide formatted data of a certain MIME type. | QMimeSource
@@ -23,7 +23,7 @@ Access to a selected area in a QTable. | QTableSelection
 Access to directory structures and their contents in a platform-independent way. | QDir
 Access to screen information on multi-head systems. | QDesktopWidget
 Access to the platform audio facilities. | QSound
-Access to the session manager. | QSessionManager
+Access to the session manager. | TQSessionManager
 Access to the window system clipboard. | QClipboard
 Acts like a union for the most common TQt data types. | QVariant
 Allows waiting/waking for conditions between threads. | TQWaitCondition
@@ -35,7 +35,7 @@ Array of bits. | QBitArray
 Array of bytes. | QByteArray
 Array of points. | QPointArray
 Asynchronous DNS lookups. | QDns
-Base class for QMenuBar and QPopupMenu. | QMenuData
+Base class for TQMenuBar and TQPopupMenu. | TQMenuData
 Base class for implementing TQTextEdit syntax highlighters. | QSyntaxHighlighter
 Basic functions for reading and writing text using a TQIODevice. | TQTextStream
 Blank space in a layout. | QSpacerItem
@@ -52,10 +52,10 @@ Clip region for a painter. | QRegion
 Clock time functions. | TQTime
 Collection of nodes that can be accessed by name. | TQDomNamedNodeMap
 Collection of styles for rich text rendering and a generator of tags. | TQStyleSheet
-Collects tool tips into related groups. | QToolTipGroup
+Collects tool tips into related groups. | TQToolTipGroup
 Color groups for each widget state. | QPalette
 Colors based on RGB or HSV values. | TQColor
-Column of tabbed widget items. | QToolBox
+Column of tabbed widget items. | TQToolBox
 Combined button and popup list. | QComboBox
 Combines a TQDateEdit and TQTimeEdit widget into a single widget for editing datetimes. | TQDateTimeEdit
 Command button. | QPushButton
@@ -78,7 +78,7 @@ Conversion to and from the Chinese GBK encoding. | TQGbkCodec
 Conversion to and from the Tamil TSCII encoding. | TQTsciiCodec
 Conversion to and from visually ordered Hebrew. | TQHebrewCodec
 Converts between numbers and their string representations in various languages. | QLocale
-Corner-grip for resizing a top-level window. | QSizeGrip
+Corner-grip for resizing a top-level window. | TQSizeGrip
 Creates TQStyle objects. | TQStyleFactory
 Creates and manages data entry forms tied to SQL databases. | TQSqlForm
 Creates well-compressed PNG animations. | QPNGImagePacker
@@ -93,7 +93,7 @@ Defines a rectangle in the plane. | QRect
 Defines an interface that exposes information about accessible objects. | QAccessibleInterface
 Defines how a QPainter should draw lines and outlines of shapes. | QPen
 Defines the fill pattern of shapes drawn by a QPainter. | QBrush
-Defines the size of a two-dimensional object. | QSize
+Defines the size of a two-dimensional object. | TQSize
 Describes a key event. | QKeyEvent
 Dialog widget for selecting a font. | QFontDialog
 Dialog widget for specifying colors. | QColorDialog
@@ -142,16 +142,16 @@ Functions to manipulate and describe TQSqlCursor and TQSqlDatabase indexes. | TQ
 General information about fonts. | QFontInfo
 Group box frame with a title. | QGroupBox
 Group of widget colors. | QColorGroup
-Groups actions together. | QActionGroup
+Groups actions together. | TQActionGroup
 Handles keyboard accelerator and shortcut keys. | QAccel
 Hardware-independent pixmap representation with direct access to the pixel data. | TQImage
 Header information for HTTP. | QHttpHeader
 Header row or column, e.g. for tables and listviews. | QHeader
 Helper class for TQString. | QCharRef
 Helper class for XML readers which want to include namespace support. | TQXmlNamespaceSupport
-Horizontal bar suitable for presenting status information. | QStatusBar
+Horizontal bar suitable for presenting status information. | TQStatusBar
 Horizontal geometry management for its child widgets. | QHBox
-Horizontal menu bar. | QMenuBar
+Horizontal menu bar. | TQMenuBar
 Horizontal progress bar. | QProgressBar
 I/O device that operates on a QByteArray. | QBuffer
 I/O device that operates on files. | QFile
@@ -197,7 +197,7 @@ Iterator for TQValueList. | TQValueListIterator
 Iterator for collections of QListViewItems. | QListViewItemIterator
 Iterator for the TQStrList and TQStrIList classes. | TQStrListIterator
 Iterators over QLayoutItem. | QLayoutIterator
-Layout attribute describing horizontal and vertical resizing policy. | QSizePolicy
+Layout attribute describing horizontal and vertical resizing policy. | TQSizePolicy
 Layout item that represents a widget. | TQWidgetItem
 Lays out widgets in a grid. | QGridLayout
 Lightweight Unicode character. | TQChar
@@ -212,7 +212,7 @@ List of TQDomNode objects. | TQDomNodeList
 List of selectable, read-only items. | QListBox
 List of strings. | TQStringList
 Mac/Platinum look and feel. | QPlatinumStyle
-Main application window, with a menu bar, dock windows (e.g. for toolbars), and a status bar. | QMainWindow
+Main application window, with a menu bar, dock windows (e.g. for toolbars), and a status bar. | TQMainWindow
 Maintains the list of widgets in the focus chain. | QFocusData
 Manages and lays out QDockWindows. | QDockArea
 Manages the GUI application's control flow and main settings. | QApplication
@@ -230,7 +230,7 @@ Monochrome (1-bit depth) pixmaps. | QBitmap
 More sophisticated Motif-ish look and feel. | QMotifPlusStyle
 Motif look and feel. | QMotifStyle
 Mouse cursor with an arbitrary shape. | QCursor
-Movable panel containing widgets such as tool buttons. | QToolBar
+Movable panel containing widgets such as tool buttons. | TQToolBar
 Multi-bezier splines on a TQCanvas. | TQCanvasSpline
 Namespace for TQt SQL identifiers that need to be global-like. | TQSql
 Namespace for miscellaneous identifiers in the TQt OpenGL module. | QGL
@@ -262,12 +262,12 @@ Platform-independent low-level socket API. | QSocketDevice
 Platform-independent threads. | TQThread
 Polygon on a TQCanvas. | TQCanvasPolygon
 Polygonal canvas item on a TQCanvas. | TQCanvasPolygonalItem
-Popup menu widget. | QPopupMenu
+Popup menu widget. | TQPopupMenu
 Powerful single-page rich text editor. | TQTextEdit
 TQObject that is a web browser plugin. | QNPInstance
 TQPtrList of TQObjects. | TQObjectList
 TQWidget that is a web browser plugin window. | QNPWidget
-Quick-access button to commands or options, usually used inside a QToolBar. | QToolButton
+Quick-access button to commands or options, usually used inside a TQToolBar. | TQToolButton
 Radio button with a text or pixmap label. | QRadioButton
 Range checking of floating-point numbers. | QDoubleValidator
 Read-only SQL forms. | TQDataView
@@ -360,7 +360,7 @@ The representation of the DTD in the document tree. | TQDomDocumentType
 The structures in a QTabBar. | QTab
 Time editor. | TQTimeEdit
 Timer signals and single-shot timers. | TQTimer
-Tool tips (balloon help) for any widget or rectangular part of a widget. | QToolTip
+Tool tips (balloon help) for any widget or rectangular part of a widget. | TQToolTip
 Translator message and its properties. | QTranslatorMessage
 Tree of TQDomNodes which is not usually a complete TQDomDocument. | TQDomDocumentFragment
 URL parser and simplifies working with URLs. | QUrl
@@ -386,6 +386,6 @@ Vertical or horizontal slider. | QSlider
 Watches the lifetime of multiple TQObjects. | TQObjectCleanupHandler
 Widget for rendering OpenGL graphics. | QGLWidget
 Widget which can be docked inside a QDockArea or floated as a top level window on the desktop. | QDockWindow
-Workspace window that can contain decorated windows, e.g. for MDI. | QWorkspace
+Workspace window that can contain decorated windows, e.g. for MDI. | TQWorkspace
 Wrapper for handling shared libraries. | QLibrary
 XML attributes. | TQXmlAttributes

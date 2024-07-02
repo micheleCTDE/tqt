@@ -9,8 +9,8 @@
 
 #include <ntqprogressdialog.h>
 #include <ntqapplication.h>
-#include <ntqmenubar.h>
-#include <ntqpopupmenu.h>
+#include <tqmenubar.h>
+#include <tqpopupmenu.h>
 #include <ntqpainter.h>
 #include <stdlib.h>
 

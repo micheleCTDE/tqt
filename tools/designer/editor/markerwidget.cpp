@@ -36,7 +36,7 @@
 #include <private/qrichtext_p.h>
 #include "editor.h"
 #include <ntqpainter.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include "paragdata.h"
 
 static const char * error_xpm[] = {

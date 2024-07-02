@@ -91,9 +91,9 @@ details.
 The workspace module provides a workspace window that can contain
 decorated document windows for Multiple Document Interfaces (MDI).
 
-It is implemented in a single class \l QWorkspace.
+It is implemented in a single class \l TQWorkspace.
 
-Please see the \link ntqworkspace.html class documentation \endlink for
+Please see the \link tqworkspace.html class documentation \endlink for
 details.
 
 */

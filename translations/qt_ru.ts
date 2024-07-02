@@ -1387,7 +1387,7 @@ to
     </message>
 </context>
 <context>
-    <name>QMainWindow</name>
+    <name>TQMainWindow</name>
     <message>
         <source>Line up</source>
         <translation>Выровнять</translation>
@@ -1398,7 +1398,7 @@ to
     </message>
 </context>
 <context>
-    <name>QMenuBar</name>
+    <name>TQMenuBar</name>
     <message>
         <source>About</source>
         <translation type="obsolete">О программе</translation>
@@ -1911,7 +1911,7 @@ to
     </message>
 </context>
 <context>
-    <name>QToolBar</name>
+    <name>TQToolBar</name>
     <message>
         <source>More...</source>
         <translation>Больше...</translation>
@@ -1987,7 +1987,7 @@ to
     </message>
 </context>
 <context>
-    <name>QWorkspace</name>
+    <name>TQWorkspace</name>
     <message>
         <source>&amp;Restore</source>
         <translation>&amp;Восстановить</translation>

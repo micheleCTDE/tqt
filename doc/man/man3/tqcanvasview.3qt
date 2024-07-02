@@ -46,7 +46,7 @@ Inherits QScrollView.
 .BI "virtual void \fBdrawContents\fR ( QPainter * p, int cx, int cy, int cw, int ch )"
 .br
 .ti -1c
-.BI "virtual QSize \fBsizeHint\fR () const"
+.BI "virtual TQSize \fBsizeHint\fR () const"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -153,7 +153,7 @@ Returns FALSE if \fIwm\fR is not invertable; otherwise returns TRUE.
 See also worldMatrix(), inverseWorldMatrix(), and QWMatrix::isInvertible().
 .PP
 Example: canvas/canvas.cpp.
-.SH "QSize TQCanvasView::sizeHint () const\fC [virtual protected]\fR"
+.SH "TQSize TQCanvasView::sizeHint () const\fC [virtual protected]\fR"
 Suggests a size sufficient to view the entire canvas.
 .SH "const QWMatrix & TQCanvasView::worldMatrix () const"
 Returns a reference to the canvas view's current transformation matrix.

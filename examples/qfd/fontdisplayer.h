@@ -11,7 +11,7 @@
 #define FontDisplayer_H
 
 #include <ntqframe.h>
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 
 class TQSlider;
 

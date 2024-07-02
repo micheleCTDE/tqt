@@ -18,7 +18,7 @@
 	QHttpNormalRequest::*;
 	QHttpRequest::*;
 	QHttpResponseHeader::*;
-	QMainWindowLayout::*;
+	TQMainWindowLayout::*;
 	Q*Private::*;    # collides with QGuardedPtrPrivate
 	QPSPrinter*;
 	Q*RegExpEngine::*;
@@ -39,7 +39,7 @@
 	QUnicodeTables::*;
 	QViewportWidget::*;
 	QWFlagWidget::*;
-	QWorkspaceChild::*;
+	TQWorkspaceChild::*;
 	QFontDef::*;
 	QFontStruct::*;
 	QFont*Codec::*;

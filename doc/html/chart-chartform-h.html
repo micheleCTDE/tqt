@@ -37,7 +37,7 @@ body { background: #ffffff; color: black; }
 
 #include "element.h"
 
-#include &lt;<a href="qmainwindow-h.html">ntqmainwindow.h</a>&gt;
+#include &lt;<a href="tqmainwindow-h.html">tqmainwindow.h</a>&gt;
 #include &lt;<a href="tqstringlist-h.html">tqstringlist.h</a>&gt;
 
 
@@ -50,7 +50,7 @@ class TQPrinter;
 class TQString;
 
 
-class ChartForm: public <a href="ntqmainwindow.html">TQMainWindow</a>
+class ChartForm: public <a href="tqmainwindow.html">TQMainWindow</a>
 {
     TQ_OBJECT
 public:
@@ -66,7 +66,7 @@ public:
     void setChanged( bool changed = TRUE ) { m_changed = changed; }
     void drawElements();
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a> *optionsMenu; // Why public? See canvasview.cpp
+    <a href="tqpopupmenu.html">TQPopupMenu</a> *optionsMenu; // Why public? See canvasview.cpp
 
 protected:
     virtual void closeEvent( <a href="qcloseevent.html">TQCloseEvent</a> * );
@@ -81,7 +81,7 @@ private slots:
     void filePrint();
     void fileQuit();
     void optionsSetData();
-    void updateChartType( <a href="ntqaction.html">TQAction</a> *action );
+    void updateChartType( <a href="tqaction.html">TQAction</a> *action );
     void optionsSetFont();
     void optionsSetOptions();
     void helpHelp();
@@ -102,10 +102,10 @@ private:
     void updateRecentFilesMenu();
     void setChartType( ChartType chartType );
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a> *fileMenu;
-    <a href="ntqaction.html">TQAction</a> *optionsPieChartAction;
-    <a href="ntqaction.html">TQAction</a> *optionsHorizontalBarChartAction;
-    <a href="ntqaction.html">TQAction</a> *optionsVerticalBarChartAction;
+    <a href="tqpopupmenu.html">TQPopupMenu</a> *fileMenu;
+    <a href="tqaction.html">TQAction</a> *optionsPieChartAction;
+    <a href="tqaction.html">TQAction</a> *optionsHorizontalBarChartAction;
+    <a href="tqaction.html">TQAction</a> *optionsVerticalBarChartAction;
 
 
     <a href="tqstring.html">TQString</a> m_filename;

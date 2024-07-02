@@ -49,14 +49,14 @@
 #include "tqstyle.h"
 #include "tqdatetime.h"
 #include "private/qapplication_p.h"
-#include "ntqtooltip.h"
+#include "tqtooltip.h"
 #include "tqimage.h"
 #include "tqtimer.h"
 #include "ntqpainter.h"
 #include "tqstyle.h"
 #include "private/qinternal_p.h"
 #ifndef TQT_NO_WORKSPACE
-#include "ntqworkspace.h"
+#include "tqworkspace.h"
 #endif
 #if defined(TQ_WS_WIN)
 #include "qt_windows.h"

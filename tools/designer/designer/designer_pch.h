@@ -9,7 +9,7 @@
 #if defined __cplusplus
 
 #include <private/qucomextra_p.h>
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqapplication.h>
 #include <ntqcheckbox.h>
 #include <ntqcombobox.h>
@@ -29,7 +29,7 @@
 #include <ntqpushbutton.h>
 #include <ntqspinbox.h>
 #include <tqstring.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 #include <ntqvariant.h>
 #include <ntqwhatsthis.h>
 #include <tqwidget.h>

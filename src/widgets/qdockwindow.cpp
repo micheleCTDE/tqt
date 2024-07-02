@@ -47,12 +47,12 @@
 #include "qtitlebar_p.h"
 #include "ntqpainter.h"
 #include "ntqapplication.h"
-#include "ntqtoolbutton.h"
-#include "ntqtoolbar.h"
+#include "tqtoolbutton.h"
+#include "tqtoolbar.h"
 #include "ntqlayout.h"
-#include "ntqmainwindow.h"
+#include "tqmainwindow.h"
 #include "tqtimer.h"
-#include "ntqtooltip.h"
+#include "tqtooltip.h"
 #include "ntqguardedptr.h"
 #include "ntqcursor.h"
 #include "tqstyle.h"
@@ -715,7 +715,7 @@ void TQDockWindowTitleBar::mouseDoubleClickEvent( TQMouseEvent * )
     functionality provided for dock windows is available with the same
     API for toolbars.
 
-    \img qmainwindow-qdockareas.png TQDockWindows in a TQDockArea
+    \img tqmainwindow-qdockareas.png TQDockWindows in a TQDockArea
     \caption Two TQDockWindows (\l{TQToolBar}s) in a \l TQDockArea
 
     \img qdockwindow.png A TQDockWindow

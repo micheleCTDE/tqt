@@ -31,8 +31,8 @@
 **
 **********************************************************************/
 
-#include <ntqmenubar.h>
-#include <ntqpopupmenu.h>
+#include <tqmenubar.h>
+#include <tqpopupmenu.h>
 #include "designerappiface.h"
 #include "mainwindow.h"
 #include "project.h"
@@ -45,7 +45,7 @@
 #include <ntqvariant.h>
 #include <ntqlistview.h>
 #include <tqtextedit.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include "pixmapcollection.h"
 #include "hierarchyview.h"
 #include <stdlib.h>

@@ -63,7 +63,7 @@
 #include "tqstringlist.h"
 #include "ntqfont.h"
 #include "ntqcolor.h"
-#include "ntqsize.h"
+#include "tqsize.h"
 #include "tqvaluelist.h"
 #include "tqvaluestack.h"
 #include "tqobject.h"

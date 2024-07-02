@@ -48,9 +48,9 @@
 #include "tqobjectlist.h"
 #include "tqwidgetlist.h"
 #include "ntqlayout.h"
-#include "ntqsizegrip.h"
+#include "tqsizegrip.h"
 #include "ntqwhatsthis.h"
-#include "ntqpopupmenu.h"
+#include "tqpopupmenu.h"
 #include "ntqcursor.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"

@@ -13,7 +13,7 @@
 #include <tqxml.h>
 #include <ntqlistview.h>
 #include <ntqgrid.h>
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <ntqlabel.h>
 
 int main( int argc, char **argv )

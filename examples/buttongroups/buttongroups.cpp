@@ -9,7 +9,7 @@
 
 #include "buttongroups.h"
 
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqbuttongroup.h>
 #include <ntqlayout.h>
 #include <ntqradiobutton.h>

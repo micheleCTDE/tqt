@@ -925,7 +925,7 @@ public:
 	AnchorHref
     };
 
-    // Documented in qmainwindow.cpp
+    // Documented in tqmainwindow.cpp
     enum Dock {
 	DockUnmanaged,
 	DockTornOff,

@@ -10,7 +10,7 @@
 #ifndef HELPWINDOW_H
 #define HELPWINDOW_H
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <tqtextbrowser.h>
 #include <tqstringlist.h>
 #include <tqmap.h>

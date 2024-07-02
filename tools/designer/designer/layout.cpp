@@ -43,7 +43,7 @@
 #include <ntqbitmap.h>
 #include <ntqsplitter.h>
 #include <tqvaluevector.h>
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 
 bool operator<( const TQGuardedPtr<TQWidget> &p1, const TQGuardedPtr<TQWidget> &p2 )
 {

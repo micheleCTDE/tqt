@@ -14,9 +14,9 @@
 #include <ntqlcdnumber.h>
 #include <ntqprogressbar.h>
 #include <ntqgroupbox.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include <ntqwhatsthis.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 #include <ntqscrollview.h>
 #include <ntqheader.h>
 #include <ntqtabbar.h>

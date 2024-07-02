@@ -11,7 +11,7 @@
 #include <ntqapplication.h>
 #include <ntqfile.h>
 #include <ntqfiledialog.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <tqtextstream.h>
 #include <ntqpainter.h>
 #include <ntqmessagebox.h>

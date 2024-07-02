@@ -41,7 +41,7 @@
 #include <ntqpixmap.h>
 #include <tqvaluelist.h>
 #include <tqmap.h>
-#include <ntqaction.h>
+#include <tqaction.h>
 #endif // QT_H
 
 class TQDomDocument;

@@ -38,9 +38,9 @@
 #include <ntqlineedit.h>
 #include <tqobjectlist.h>
 #include <ntqpainter.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqrect.h>
-#include <ntqsize.h>
+#include <tqsize.h>
 #include <tqstyle.h>
 #include <tqtimer.h>
 #include "actiondnd.h"

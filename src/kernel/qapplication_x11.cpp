@@ -78,7 +78,7 @@
 #include "ntqdatastream.h"
 #include "ntqbuffer.h"
 #include "ntqsocketnotifier.h"
-#include "ntqsessionmanager.h"
+#include "tqsessionmanager.h"
 #include "tqvaluelist.h"
 #include "ntqdict.h"
 #include "ntqguardedptr.h"

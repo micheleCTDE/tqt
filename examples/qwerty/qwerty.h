@@ -11,7 +11,7 @@
 #define TQWERTY_H
 
 #include <tqwidget.h>
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqmultilineedit.h>
 #include <ntqprinter.h>
 

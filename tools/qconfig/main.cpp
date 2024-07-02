@@ -39,10 +39,10 @@
 #include <ntqhbox.h>
 #include <ntqlabel.h>
 #include <ntqmessagebox.h>
-#include <ntqpopupmenu.h>
-#include <ntqmenubar.h>
-#include <ntqtoolbutton.h>
-#include <ntqstatusbar.h>
+#include <tqpopupmenu.h>
+#include <tqmenubar.h>
+#include <tqtoolbutton.h>
+#include <tqstatusbar.h>
 #include <ntqsplitter.h>
 #include <ntqregexp.h>
 #if defined(Q_OS_WIN32)

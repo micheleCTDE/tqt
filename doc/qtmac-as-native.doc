@@ -59,7 +59,7 @@ it can interact with specific components of the Mac OS X experience:
 \list
 \i <b>The global menubar</b><br>
 
-   Qt/Mac does this via the QMenuBar abstraction. Mac users expect to
+   Qt/Mac does this via the TQMenuBar abstraction. Mac users expect to
    have a menubar at the top of the screen and Qt/Mac honors this.
 
    Additionally, users expect certain conventions to be respected, for

@@ -50,7 +50,7 @@
 
 #include "ntqtranslator.h"
 #include "tqtextcodec.h"
-#include "ntqsessionmanager.h"
+#include "tqsessionmanager.h"
 #include "ntqdragobject.h"
 #include "ntqclipboard.h"
 #include "ntqcursor.h"
@@ -4480,7 +4480,7 @@ bool TQApplication::reverseLayout()
 
 
 /*!
-  \class TQSessionManager ntqsessionmanager.h
+  \class TQSessionManager tqsessionmanager.h
   \brief The TQSessionManager class provides access to the session manager.
 
   \ingroup application

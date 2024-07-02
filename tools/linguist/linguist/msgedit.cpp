@@ -54,7 +54,7 @@
 #include <tqtextview.h>
 #include <ntqwhatsthis.h>
 #include <ntqvbox.h>
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <ntqheader.h>
 #include <ntqregexp.h>
 #include <ntqdockarea.h>

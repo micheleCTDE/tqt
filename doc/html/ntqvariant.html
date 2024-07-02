@@ -272,8 +272,8 @@ contain.
 <li><tt>TQVariant::PointArray</tt> - a <a href="ntqpointarray.html">TQPointArray</a>
 <li><tt>TQVariant::Rect</tt> - a <a href="ntqrect.html">TQRect</a>
 <li><tt>TQVariant::Region</tt> - a <a href="ntqregion.html">TQRegion</a>
-<li><tt>TQVariant::Size</tt> - a <a href="ntqsize.html">TQSize</a>
-<li><tt>TQVariant::SizePolicy</tt> - a <a href="ntqsizepolicy.html">TQSizePolicy</a>
+<li><tt>TQVariant::Size</tt> - a <a href="tqsize.html">TQSize</a>
+<li><tt>TQVariant::SizePolicy</tt> - a <a href="tqsizepolicy.html">TQSizePolicy</a>
 <li><tt>TQVariant::String</tt> - a <a href="tqstring.html">TQString</a>
 <li><tt>TQVariant::CString</tt> - a <a href="ntqcstring.html">TQCString</a>
 <li><tt>TQVariant::StringList</tt> - a <a href="tqstringlist.html">TQStringList</a>
@@ -297,7 +297,7 @@ compilers.
 </h3>
 Constructs a new variant with a floating point value, <em>val</em>.
 
-<h3 class=fn><a name="TQVariant-12"></a>TQVariant::TQVariant ( <a href="ntqsizepolicy.html">TQSizePolicy</a>&nbsp;val )
+<h3 class=fn><a name="TQVariant-12"></a>TQVariant::TQVariant ( <a href="tqsizepolicy.html">TQSizePolicy</a>&nbsp;val )
 </h3>
 Constructs a new variant with a size policy value, <em>val</em>.
 
@@ -359,7 +359,7 @@ Constructs a new variant with a point value, <em>val</em>.
 </h3>
 Constructs a new variant with a rect value, <em>val</em>.
 
-<h3 class=fn><a name="TQVariant-e"></a>TQVariant::TQVariant ( const&nbsp;<a href="ntqsize.html">TQSize</a>&nbsp;&amp;&nbsp;val )
+<h3 class=fn><a name="TQVariant-e"></a>TQVariant::TQVariant ( const&nbsp;<a href="tqsize.html">TQSize</a>&nbsp;&amp;&nbsp;val )
 </h3>
 Constructs a new variant with a size value, <em>val</em>.
 
@@ -672,18 +672,18 @@ not possible the variant is set to a null region.
 <p> Returns a reference to the stored region.
 <p> <p>See also <a href="#toRegion">toRegion</a>().
 
-<h3 class=fn><a href="ntqsize.html">TQSize</a>&nbsp;&amp; <a name="asSize"></a>TQVariant::asSize ()
+<h3 class=fn><a href="tqsize.html">TQSize</a>&nbsp;&amp; <a name="asSize"></a>TQVariant::asSize ()
 </h3>
 
-<p> Tries to convert the variant to hold a <a href="ntqsize.html">TQSize</a> value. If that is not
+<p> Tries to convert the variant to hold a <a href="tqsize.html">TQSize</a> value. If that is not
 possible the variant is set to an invalid size.
 <p> Returns a reference to the stored size.
-<p> <p>See also <a href="#toSize">toSize</a>() and <a href="ntqsize.html#isValid">TQSize::isValid</a>().
+<p> <p>See also <a href="#toSize">toSize</a>() and <a href="tqsize.html#isValid">TQSize::isValid</a>().
 
-<h3 class=fn><a href="ntqsizepolicy.html">TQSizePolicy</a>&nbsp;&amp; <a name="asSizePolicy"></a>TQVariant::asSizePolicy ()
+<h3 class=fn><a href="tqsizepolicy.html">TQSizePolicy</a>&nbsp;&amp; <a name="asSizePolicy"></a>TQVariant::asSizePolicy ()
 </h3>
 
-<p> Tries to convert the variant to hold a <a href="ntqsizepolicy.html">TQSizePolicy</a> value. If that
+<p> Tries to convert the variant to hold a <a href="tqsizepolicy.html">TQSizePolicy</a> value. If that
 fails, the variant is set to an arbitrary (valid) size policy.
 
 <h3 class=fn><a href="tqstring.html">TQString</a>&nbsp;&amp; <a name="asString"></a>TQVariant::asString ()
@@ -1056,15 +1056,15 @@ Returns the variant as a <a href="ntqregion.html">TQRegion</a> if the variant ha
 otherwise returns an empty TQRegion.
 <p> <p>See also <a href="#asRegion">asRegion</a>().
 
-<h3 class=fn>const&nbsp;<a href="ntqsize.html">TQSize</a> <a name="toSize"></a>TQVariant::toSize () const
+<h3 class=fn>const&nbsp;<a href="tqsize.html">TQSize</a> <a name="toSize"></a>TQVariant::toSize () const
 </h3>
-Returns the variant as a <a href="ntqsize.html">TQSize</a> if the variant has <a href="#type">type</a>() Size;
+Returns the variant as a <a href="tqsize.html">TQSize</a> if the variant has <a href="#type">type</a>() Size;
 otherwise returns an invalid size.
 <p> <p>See also <a href="#asSize">asSize</a>().
 
-<h3 class=fn><a href="ntqsizepolicy.html">TQSizePolicy</a> <a name="toSizePolicy"></a>TQVariant::toSizePolicy () const
+<h3 class=fn><a href="tqsizepolicy.html">TQSizePolicy</a> <a name="toSizePolicy"></a>TQVariant::toSizePolicy () const
 </h3>
-Returns the variant as a <a href="ntqsizepolicy.html">TQSizePolicy</a> if the variant has <a href="#type">type</a>()
+Returns the variant as a <a href="tqsizepolicy.html">TQSizePolicy</a> if the variant has <a href="#type">type</a>()
 SizePolicy; otherwise returns an undefined (but legal) size
 policy.
 

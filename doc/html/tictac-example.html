@@ -73,10 +73,10 @@ public:
     enum Type { Blank, Circle, Cross };
     Type        type() const            { return t; }
     void        setType( Type type )    { t = type; repaint(); }
-    <a href="ntqsizepolicy.html">TQSizePolicy</a> sizePolicy() const
+    <a href="tqsizepolicy.html">TQSizePolicy</a> sizePolicy() const
     { return TQSizePolicy( TQSizePolicy::Preferred, TQSizePolicy::Preferred ); }
-    <a href="ntqsize.html">TQSize</a> sizeHint() const { return TQSize( 32, 32 ); }
-    <a href="ntqsize.html">TQSize</a> minimumSizeHint() const { return TQSize( 10, 10 ); }
+    <a href="tqsize.html">TQSize</a> sizeHint() const { return TQSize( 32, 32 ); }
+    <a href="tqsize.html">TQSize</a> minimumSizeHint() const { return TQSize( 10, 10 ); }
 protected:
     void        drawButtonLabel( <a href="ntqpainter.html">TQPainter</a> * );
 private:

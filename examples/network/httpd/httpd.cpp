@@ -11,7 +11,7 @@
 #include <ntqregexp.h>
 #include <ntqserversocket.h>
 #include <ntqapplication.h>
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <tqtextstream.h>
 #include <ntqvbox.h>
 #include <ntqlabel.h>

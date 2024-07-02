@@ -12,7 +12,7 @@
 #include <ntqapplication.h>
 #include <ntqslider.h>
 #include <ntqpainter.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 
 
 

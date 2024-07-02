@@ -89,12 +89,12 @@
 #include <tqvaluelist.h>
 #include <tqtimer.h>
 #include <ntqscrollbar.h>
-#include <ntqmainwindow.h>
-#include <ntqmenubar.h>
+#include <tqmainwindow.h>
+#include <tqmenubar.h>
 #include <ntqapplication.h>
 #include <ntqsplitter.h>
-#include <ntqtoolbox.h>
-#include <ntqsizegrip.h>
+#include <tqtoolbox.h>
+#include <tqsizegrip.h>
 #ifndef TQT_NO_SQL
 #include "database.h"
 #endif

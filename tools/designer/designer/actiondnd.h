@@ -34,14 +34,14 @@
 #ifndef ACTIONDND_H
 #define ACTIONDND_H
 
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqdragobject.h>
 #include <tqmap.h>
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqpixmap.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <tqptrlist.h>
-#include <ntqtoolbar.h>
+#include <tqtoolbar.h>
 #include <ntqguardedptr.h>
 #include "../shared/widgetdatabase.h"
 

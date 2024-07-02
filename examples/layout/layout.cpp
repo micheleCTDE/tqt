@@ -14,8 +14,8 @@
 #include <ntqlayout.h>
 #include <ntqlineedit.h>
 #include <ntqmultilineedit.h>
-#include <ntqmenubar.h>
-#include <ntqpopupmenu.h>
+#include <tqmenubar.h>
+#include <tqpopupmenu.h>
 
 class ExampleWidget : public TQWidget
 {

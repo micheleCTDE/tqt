@@ -87,7 +87,7 @@ space, so we've omitted it.
 <p> There are four exceptions to the above.  The <tt>Open()</tt>, <tt>Save()</tt>, <tt>EditPage()</tt> and <tt>DeletePage()</tt> callbacks accept a pointer to the
 toplevel <a href="tqwidget.html">TQWidget</a> as argument 2 (the <em>client_data</em> argument).  For
 these four functions, we pass <em>this</em> as the second argument, which is
-a toplevel <tt>MainWindow</tt> derived from <a href="ntqmainwindow.html">TQMainWindow</a>.
+a toplevel <tt>MainWindow</tt> derived from <a href="tqmainwindow.html">TQMainWindow</a>.
 <p> <h2> Replacing the <em>Main Window</em>
 </h2>
 <a name="2"></a><p> The next step is to use the new <em>Main Window</em> in our application.
@@ -112,7 +112,7 @@ either.  We remove it and all references to it in the <tt>New()</tt>, <tt>Save()
 <p> We remove all of the code used to create the Motif menus.  The
 remaining code in <tt>main()</tt> is self-explanatory.
 <p> <pre></pre>
-<p> Our application is now using <a href="ntqmainwindow.html">TQMainWindow</a> instead of <tt>XmMainWindow</tt>.
+<p> Our application is now using <a href="tqmainwindow.html">TQMainWindow</a> instead of <tt>XmMainWindow</tt>.
 After we build the project, the application runs and operates as
 expected.
 <p> [ <a href="motif-walkthrough-5.html">Previous: Using Existing Dialogs with TQMotifDialog</a> ]

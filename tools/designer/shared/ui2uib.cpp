@@ -44,7 +44,7 @@
 #include <ntqfont.h>
 #include <tqobject.h>
 #include <ntqrect.h>
-#include <ntqsizepolicy.h>
+#include <tqsizepolicy.h>
 
 /*
     The .uib file format is the binary counterpart of the .ui file

@@ -36,7 +36,7 @@
 
 #include <tqwidget.h>
 #include <tqptrlist.h>
-#include <ntqaction.h>
+#include <tqaction.h>
 
 class PopupMenuEditor;
 class TQMenuItem;
@@ -102,7 +102,7 @@ class FormWindow;
 class MainWindow;
 class TQLineEdit;
 
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 
 class PopupMenuEditor : public TQWidget
 {

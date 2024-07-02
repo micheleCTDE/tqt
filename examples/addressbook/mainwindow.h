@@ -10,7 +10,7 @@
 #ifndef AB_MAINWINDOW_H
 #define AB_MAINWINDOW_H
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <tqstring.h>
 
 class TQToolBar;

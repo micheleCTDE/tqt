@@ -177,7 +177,7 @@ The available options are:
      \i Value control (\l QDial)
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_WORKSPACE
-     \i MDI (Multiple Document Interface) (\l QWorkspace)
+     \i MDI (Multiple Document Interface) (\l TQWorkspace)
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_LCDNUMBER
      \i LCD-like number display (\l QLCDNumber)

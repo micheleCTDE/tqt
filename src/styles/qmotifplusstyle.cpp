@@ -42,7 +42,7 @@
 
 #if !defined(TQT_NO_STYLE_MOTIFPLUS) || defined(QT_PLUGIN)
 
-#include "ntqmenubar.h"
+#include "tqmenubar.h"
 #include "ntqapplication.h"
 #include "ntqpainter.h"
 #include "ntqpalette.h"
@@ -57,7 +57,7 @@
 #include "ntqdrawutil.h"
 #include "ntqscrollbar.h"
 #include "ntqtabbar.h"
-#include "ntqtoolbar.h"
+#include "tqtoolbar.h"
 #include "ntqguardedptr.h"
 #include "ntqlayout.h"
 

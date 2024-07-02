@@ -248,7 +248,7 @@
     <tabstop>PushButton2</tabstop>
 </tabstops>
 <includes>
-    <include location="global" impldecl="in implementation">ntqstatusbar.h</include>
+    <include location="global" impldecl="in implementation">tqstatusbar.h</include>
     <include location="global" impldecl="in implementation">tqtextbrowser.h</include>
     <include location="local" impldecl="in implementation">mainwindow.h</include>
     <include location="local" impldecl="in implementation">tabbedbrowser.h</include>

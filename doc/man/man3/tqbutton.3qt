@@ -13,7 +13,7 @@ QButton \- The abstract base class of button widgets, providing functionality co
 .PP
 Inherits TQWidget.
 .PP
-Inherited by QCheckBox, QPushButton, QRadioButton, and QToolButton.
+Inherited by QCheckBox, QPushButton, QRadioButton, and TQToolButton.
 .PP
 .SS "Public Members"
 .in +1c
@@ -172,7 +172,7 @@ The QButton class is the abstract base class of button widgets, providing functi
 .PP
 The QButton class implements an \fIabstract\fR button, and lets subclasses specify how to reply to user actions and how to draw the button.
 .PP
-QButton provides both push and toggle buttons. The QRadioButton and QCheckBox classes provide only toggle buttons; QPushButton and QToolButton provide both toggle and push buttons.
+QButton provides both push and toggle buttons. The QRadioButton and QCheckBox classes provide only toggle buttons; QPushButton and TQToolButton provide both toggle and push buttons.
 .PP
 Any button can have either a text or pixmap label. setText() sets the button to be a text button and setPixmap() sets it to be a pixmap button. The text/pixmap is manipulated as necessary to create the "disabled" appearance when the button is disabled.
 .PP
@@ -224,7 +224,7 @@ You can also set a custom accelerator using the setAccel() function. This is use
 .br
 .fi
 .PP
-All of the buttons provided by TQt (QPushButton, QToolButton, QCheckBox and QRadioButton) can display both text and pixmaps.
+All of the buttons provided by TQt (QPushButton, TQToolButton, QCheckBox and QRadioButton) can display both text and pixmaps.
 .PP
 To subclass QButton, you must reimplement at least drawButton() (to draw the button's outline) and drawButtonLabel() (to draw its text or pixmap). It is generally advisable to reimplement sizeHint() as well, and sometimes hitButton() (to determine whether a button press is within the button).
 .PP

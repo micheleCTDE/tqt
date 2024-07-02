@@ -1,8 +1,8 @@
 #ifndef EXAMPLE_H
 #define EXAMPLE_H
 
-#include <ntqpopupmenu.h>
-#include <ntqmainwindow.h>
+#include <tqpopupmenu.h>
+#include <tqmainwindow.h>
 #include <ntqintdict.h>
 #include <tqcanvas.h>
 

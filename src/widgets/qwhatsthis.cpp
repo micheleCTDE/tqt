@@ -44,11 +44,11 @@
 #include "ntqpainter.h"
 #include "tqtimer.h"
 #include "tqptrdict.h"
-#include "ntqtoolbutton.h"
+#include "tqtoolbutton.h"
 #include "ntqshared.h"
 #include "ntqcursor.h"
 #include "ntqbitmap.h"
-#include "ntqtooltip.h"
+#include "tqtooltip.h"
 #include "ntqsimplerichtext.h"
 #include "tqstylesheet.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

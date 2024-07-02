@@ -185,8 +185,8 @@ have been changed:
 \list
 \i QLineEdit::hasMarkedText. Use TQLineEdit::hasSelectedText instead.
 \i QLineEdit::markedText. Use TQLineEdit::selectedText instead.
-\i QToolButton::offIconSet. Use TQToolButton::iconSet instead.
-\i QToolButton::onIconSet. Use TQToolButton::iconSet instead.
+\i TQToolButton::offIconSet. Use TQToolButton::iconSet instead.
+\i TQToolButton::onIconSet. Use TQToolButton::iconSet instead.
 \endlist
 
 \section1 Removed Functions
@@ -202,8 +202,8 @@ All these functions have been removed in TQt 3.x:
 \i QLineEdit::hasMarkedText() const. Use TQLineEdit::hasSelectedText() instead.
 \i QLineEdit::markedText() const. Use TQLineEdit::selectedText() instead.
 \i QLineEdit::repaintArea(int, int). Use TQLineEdit::update() instead.
-\i QMenuBar::setActItem()
-\i QMenuBar::setWindowsAltMode()
+\i TQMenuBar::setActItem()
+\i TQMenuBar::setWindowsAltMode()
 \i TQObject::initMetaObject()
 \i QPainter::drawQuadBezier()
 \i QPalette::normal(). Use TQPalette::active() instead.
@@ -221,12 +221,12 @@ All these functions have been removed in TQt 3.x:
 \i TQStyle::set...() functions
 \i TQStyle::drawArrow()
 \i TQThread::postEvent(TQObject *receiver, TQEvent *event). Use TQApplication::postEvent() instead.
-\i QToolButton::iconSet(bool on) const
-\i QToolButton::offIconSet() const
-\i QToolButton::onIconSet() const
-\i QToolButton::setIconSet(const TQIconSet \&set, bool on)
-\i QToolButton::setOffIconSet(const TQIconSet \&)
-\i QToolButton::setOnIconSet(const TQIconSet \&)
+\i TQToolButton::iconSet(bool on) const
+\i TQToolButton::offIconSet() const
+\i TQToolButton::onIconSet() const
+\i TQToolButton::setIconSet(const TQIconSet \&set, bool on)
+\i TQToolButton::setOffIconSet(const TQIconSet \&)
+\i TQToolButton::setOnIconSet(const TQIconSet \&)
 \i TQWidget::setFontPropagation()
 \i TQWidget::setPalettePropagation()
 \endlist
@@ -253,7 +253,7 @@ new code.
 \list
 \i QAccel::keyToString( QKeySequence k )
 \i QAccel::stringToKey( const TQString \& s )
-\i QActionGroup::insert( QAction *a )
+\i TQActionGroup::insert( TQAction *a )
 \i TQCanvasItem::active() const
 \i TQCanvasItem::enabled() const
 \i TQCanvasItem::selected() const
@@ -302,15 +302,15 @@ new code.
 \i QListBoxItem::selected() const
 \i QListView::removeItem( QListViewItem *item )
 \i QListViewItem::removeItem( QListViewItem *item )
-\i QMainWindow::addToolBar( QDockWindow *, Dock = DockTop, bool newLine = FALSE )
-\i QMainWindow::addToolBar( QDockWindow *, const TQString \& label, Dock = DockTop, bool newLine = FALSE )
-\i QMainWindow::lineUpToolBars( bool keepNewLines = FALSE )
-\i QMainWindow::moveToolBar( QDockWindow *, Dock = DockTop )
-\i QMainWindow::moveToolBar( QDockWindow *, Dock, bool nl, int index, int extraOffset = -1 )
-\i QMainWindow::removeToolBar( QDockWindow *)
-\i QMainWindow::setToolBarsMovable( bool )
-\i QMainWindow::toolBarPositionChanged( QToolBar *)
-\i QMainWindow::toolBarsMovable() const
+\i TQMainWindow::addToolBar( QDockWindow *, Dock = DockTop, bool newLine = FALSE )
+\i TQMainWindow::addToolBar( QDockWindow *, const TQString \& label, Dock = DockTop, bool newLine = FALSE )
+\i TQMainWindow::lineUpToolBars( bool keepNewLines = FALSE )
+\i TQMainWindow::moveToolBar( QDockWindow *, Dock = DockTop )
+\i TQMainWindow::moveToolBar( QDockWindow *, Dock, bool nl, int index, int extraOffset = -1 )
+\i TQMainWindow::removeToolBar( QDockWindow *)
+\i TQMainWindow::setToolBarsMovable( bool )
+\i TQMainWindow::toolBarPositionChanged( TQToolBar *)
+\i TQMainWindow::toolBarsMovable() const
 \i QMessageBox::message( const TQString \& caption, const TQString \& text, const TQString \& buttonText = TQString::null, TQWidget *parent = 0, const char *= 0 )
 \i QMessageBox::query( const TQString \& caption, const TQString \& text, const TQString \& yesButtonText = TQString::null, const TQString \& noButtonText = TQString::null, TQWidget *parent = 0, const char *= 0 )
 \i QMessageBox::standardIcon( Icon icon, GUIStyle style )
@@ -329,9 +329,9 @@ new code.
 \i QTabDialog::selected( const TQString \& tabLabel )
 \i QTabDialog::setTabEnabled( const char *name, bool enable )
 \i TQTextStream::TQTextStream( TQString \& str, int filemode )
-\i QToolBar::QToolBar( const TQString \& label, QMainWindow *, ToolBarDock = DockTop, bool newLine = FALSE, const char *name = 0 )
-\i QToolTip::enabled()
-\i QToolTip::setEnabled( bool enable )
+\i TQToolBar::TQToolBar( const TQString \& label, TQMainWindow *, ToolBarDock = DockTop, bool newLine = FALSE, const char *name = 0 )
+\i TQToolTip::enabled()
+\i TQToolTip::setEnabled( bool enable )
 \i QTranslator::find( const char *context, const char *sourceText, const char *comment = 0 ) const
 \i QTranslator::insert( const char *context, const char *sourceText, const TQString \& translation )
 \i QTranslator::remove( const char *context, const char *sourceText )
@@ -655,24 +655,24 @@ renamed from QTableView to QtTableView to avoid name clashes. To use
 it, simply include it in your project and rename QTableView to
 QtTableView throughout.
 
-\section1 QToolButton
+\section1 TQToolButton
 
-The \l QToolButton class used to distinguish between "on" and "off"
+The \l TQToolButton class used to distinguish between "on" and "off"
 icons. In 3.0, this mechanism was moved into the \l TQIconSet class
 (see \l TQIconSet::State). The two TQToolButton::onIconSet and
 TQToolButton::offIconSet properties have been removed, together with
 the following two functions as well.
 
 \list
-\i void QToolButton::setIconSet ( const TQIconSet \& set, bool on )
-\i TQIconSet QToolButton::iconSet ( bool on ) const
+\i void TQToolButton::setIconSet ( const TQIconSet \& set, bool on )
+\i TQIconSet TQToolButton::iconSet ( bool on ) const
 \endlist
 
 New code should use the following functions instead:
 
 \list
-\i void QToolButton::setIconSet( const TQIconSet \& set )
-\i TQIconSet QToolButton::iconSet() const
+\i void TQToolButton::setIconSet( const TQIconSet \& set )
+\i TQIconSet TQToolButton::iconSet() const
 \endlist
 
 \section1 TQTextStream

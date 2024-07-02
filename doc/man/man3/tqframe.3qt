@@ -13,7 +13,7 @@ QFrame \- The base class of widgets that can have a frame
 .PP
 Inherits TQWidget.
 .PP
-Inherited by QGroupBox, QScrollView, QDockWindow, QGrid, QHBox, QLabel, QLCDNumber, QLineEdit, QMenuBar, QPopupMenu, QProgressBar, QSplitter, QToolBox, and TQWidgetStack.
+Inherited by QGroupBox, QScrollView, QDockWindow, QGrid, QHBox, QLabel, QLCDNumber, QLineEdit, TQMenuBar, TQPopupMenu, QProgressBar, QSplitter, TQToolBox, and TQWidgetStack.
 .PP
 .SS "Public Members"
 .in +1c
@@ -125,7 +125,7 @@ The QFrame class is the base class of widgets that can have a frame.
 .PP
 It draws a frame and calls a virtual function, drawContents(), to fill in the frame. This function is reimplemented by subclasses. There are also two other less useful functions: drawFrame() and frameChanged().
 .PP
-QPopupMenu uses this to "raise" the menu above the surrounding screen. QProgressBar has a "sunken" look. QLabel has a flat look. The frames of widgets like these can be changed.
+TQPopupMenu uses this to "raise" the menu above the surrounding screen. QProgressBar has a "sunken" look. QLabel has a flat look. The frames of widgets like these can be changed.
 .PP
 .nf
 .br
@@ -228,7 +228,7 @@ This function is reimplemented by subclasses that draw something inside the fram
 .PP
 See also contentsRect and QPainter::setClipRect().
 .PP
-Reimplemented in QLabel, QLCDNumber, QMenuBar, and QPopupMenu.
+Reimplemented in QLabel, QLCDNumber, TQMenuBar, and TQPopupMenu.
 .SH "void QFrame::drawFrame ( QPainter * p )\fC [virtual protected]\fR"
 Draws the frame using the painter \fIp\fR and the current frame attributes and color group. The rectangle inside the frame is not affected.
 .PP

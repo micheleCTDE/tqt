@@ -42,7 +42,7 @@
 #include <ntqmetaobject.h>
 #include <ntqcombobox.h>
 #include <ntqlistbox.h>
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <tqdatabrowser.h>
 
 static const char* const ignore_slots[] = {

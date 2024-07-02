@@ -9,10 +9,10 @@
 
 #include "showimg.h"
 #include "imagetexteditor.h"
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqfiledialog.h>
 #include <ntqmessagebox.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqlabel.h>
 #include <ntqpainter.h>
 #include <ntqapplication.h>

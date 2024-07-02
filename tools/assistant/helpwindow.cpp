@@ -44,8 +44,8 @@
 #include <ntqdir.h>
 #include <ntqfile.h>
 #include <ntqprocess.h>
-#include <ntqpopupmenu.h>
-#include <ntqaction.h>
+#include <tqpopupmenu.h>
+#include <tqaction.h>
 #include <ntqfileinfo.h>
 #include <ntqevent.h>
 #include <tqtextstream.h>

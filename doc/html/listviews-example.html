@@ -193,7 +193,7 @@ protected:
 
     <a href="ntqlistview.html">TQListView</a> *messages, *folders;
     <a href="ntqlabel.html">TQLabel</a> *message;
-    <a href="ntqpopupmenu.html">TQPopupMenu</a>* menu;
+    <a href="tqpopupmenu.html">TQPopupMenu</a>* menu;
 
     <a href="tqptrlist.html">TQPtrList</a>&lt;Folder&gt; lstFolders;
 
@@ -225,7 +225,7 @@ protected slots:
 #include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
 #include &lt;<a href="qpalette-h.html">ntqpalette.h</a>&gt;
 #include &lt;<a href="tqobjectlist-h.html">tqobjectlist.h</a>&gt;
-#include &lt;<a href="qpopupmenu-h.html">ntqpopupmenu.h</a>&gt;
+#include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="qheader-h.html">ntqheader.h</a>&gt;
 #include &lt;<a href="qregexp-h.html">ntqregexp.h</a>&gt;
 
@@ -336,9 +336,9 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
 <a name="x150"></a>    messages-&gt;<a href="ntqlistview.html#setColumnAlignment">setColumnAlignment</a>( 1, TQt::AlignRight );
 <a name="x149"></a>    messages-&gt;<a href="ntqlistview.html#setAllColumnsShowFocus">setAllColumnsShowFocus</a>( TRUE );
 <a name="x155"></a>    messages-&gt;<a href="ntqlistview.html#setShowSortIndicator">setShowSortIndicator</a>( TRUE );
-    menu = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( messages );
+    menu = new <a href="tqpopupmenu.html">TQPopupMenu</a>( messages );
     for( int i = 1; i &lt;= 10; i++ )
-        menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( TQString( "Context Item %1" ).arg( i ) );
+        menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( TQString( "Context Item %1" ).arg( i ) );
 <a name="x143"></a>    <a href="tqobject.html#connect">connect</a>(messages, TQ_SIGNAL( <a href="ntqlistview.html#contextMenuRequested">contextMenuRequested</a>( <a href="qlistviewitem.html">TQListViewItem</a> *, const <a href="ntqpoint.html">TQPoint</a>&amp; , int ) ),
             this, TQ_SLOT( slotRMB( <a href="qlistviewitem.html">TQListViewItem</a> *, const <a href="ntqpoint.html">TQPoint</a> &amp;, int ) ) );
 <a name="x161"></a>    vsplitter-&gt;<a href="ntqsplitter.html#setResizeMode">setResizeMode</a>( messages, TQSplitter::KeepSize );
@@ -423,7 +423,7 @@ void <a name="f214"></a>ListViews::setupFolders()
 void <a name="f215"></a>ListViews::slotRMB( <a href="qlistviewitem.html">TQListViewItem</a>* Item, const <a href="ntqpoint.html">TQPoint</a> &amp; point, int )
 {
     if( Item )
-<a name="x159"></a>        menu-&gt;<a href="ntqpopupmenu.html#popup">popup</a>( point );
+<a name="x159"></a>        menu-&gt;<a href="tqpopupmenu.html#popup">popup</a>( point );
 }
 
 

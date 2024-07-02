@@ -130,7 +130,7 @@ Inherits Qt.
 .BI "int \fBheight\fR () const"
 .br
 .ti -1c
-.BI "QSize \fBsize\fR () const"
+.BI "TQSize \fBsize\fR () const"
 .br
 .ti -1c
 .BI "QPoint \fBpos\fR () const"
@@ -529,7 +529,7 @@ See also text().
 Sets the bounding rectangle of the item's text to \fIr\fR. This function is provided for subclasses which reimplement calcRect(), so that they can set the calculated rectangle. \fIAny other use is discouraged.\fR
 .PP
 See also calcRect(), textRect(), setItemRect(), and setPixmapRect().
-.SH "QSize TQIconViewItem::size () const"
+.SH "TQSize TQIconViewItem::size () const"
 Returns the size of the item.
 .SH "TQString TQIconViewItem::text () const\fC [virtual]\fR"
 Returns the text of the icon view item. Normally you set the text of the item with setText(), but sometimes it's inconvenient to call setText() for every item; so you can subclass TQIconViewItem, reimplement this function, and return the text of the item. If you do this, you must call calcRect() manually each time the text (and therefore its size) changes.

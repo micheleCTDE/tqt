@@ -524,7 +524,7 @@
     <include location="local" impldecl="in implementation">ntqcolor.h</include>
     <include location="local" impldecl="in implementation">tqstring.h</include>
     <include location="local" impldecl="in implementation">ntqpainter.h</include>
-    <include location="local" impldecl="in implementation">ntqstatusbar.h</include>
+    <include location="local" impldecl="in implementation">tqstatusbar.h</include>
     <include location="local" impldecl="in implementation">ntqmessagebox.h</include>
     <include location="local" impldecl="in implementation">ntqclipboard.h</include>
     <include location="local" impldecl="in implementation">ntqlabel.h</include>

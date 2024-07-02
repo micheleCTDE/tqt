@@ -59,7 +59,7 @@
 #include "qcompletionedit.h"
 #include "sourcefile.h"
 #include "orderindicator.h"
-#include <ntqtoolbox.h>
+#include <tqtoolbox.h>
 #include "widgetaction.h"
 #include "propertyobject.h"
 #include "popupmenueditor.h"
@@ -88,12 +88,12 @@
 #include "gotolinedialog.h"
 
 #include <ntqinputdialog.h>
-#include <ntqtoolbar.h>
+#include <tqtoolbar.h>
 #include <ntqfeatures.h>
 #include <ntqmetaobject.h>
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqpixmap.h>
-#include <ntqworkspace.h>
+#include <tqworkspace.h>
 #include <ntqfiledialog.h>
 #include <ntqclipboard.h>
 #include <ntqmessagebox.h>
@@ -101,7 +101,7 @@
 #include <ntqdir.h>
 #include <tqstyle.h>
 #include <ntqlabel.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include <ntqfile.h>
 #include <ntqcheckbox.h>
 #include <ntqwhatsthis.h>
@@ -114,8 +114,8 @@
 #include <ntqprocess.h>
 #include <ntqsettings.h>
 #include <ntqaccel.h>
-#include <ntqtooltip.h>
-#include <ntqsizegrip.h>
+#include <tqtooltip.h>
+#include <tqsizegrip.h>
 #include <tqtextview.h>
 #include <ntqassistantclient.h>
 #include <stdlib.h>
@@ -768,10 +768,10 @@ void MainWindow::helpContents()
 	    } else if ( cp == "layoutSpacing" ) {
 		source = propertyDocumentation[ "TQLayout/spacing" ];
 	    } else if ( cp == "toolTip" ) {
-		source = "ntqtooltip.html#details";
+		source = "tqtooltip.html#details";
 	    } else if ( mo && qstrcmp( mo->className(), "Spacer" ) == 0 ) {
 		if ( cp != "name" )
-		    source = "ntqsizepolicy.html#SizeType";
+		    source = "tqsizepolicy.html#SizeType";
 		else
 		    source = propertyDocumentation[ "TQObject/name" ];
 	    } else {

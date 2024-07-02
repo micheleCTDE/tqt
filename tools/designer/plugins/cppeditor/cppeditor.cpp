@@ -39,7 +39,7 @@
 #include "cppbrowser.h"
 #include <parenmatcher.h>
 #include <ntqsettings.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqinputdialog.h>
 #include <designerinterface.h>
 

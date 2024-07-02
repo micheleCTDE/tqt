@@ -89,10 +89,10 @@ system:
      \i A single 2D point in the coordinate system. Most functions in
 	Qt that deal with points can accept either a QPoint argument
 	or two ints, for example \l QPainter::drawPoint().
-\row \i \l QSize
-     \i A single 2D vector. Internally, QPoint and QSize are the same,
+\row \i \l TQSize
+     \i A single 2D vector. Internally, QPoint and TQSize are the same,
 	but a point is not the same as a size, so both classes exist.
-	Again, most functions accept either a QSize or two ints, for
+	Again, most functions accept either a TQSize or two ints, for
 	example \l TQWidget::resize().
 \row \i \l QRect
      \i A 2D rectangle. Most functions accept either a QRect or four

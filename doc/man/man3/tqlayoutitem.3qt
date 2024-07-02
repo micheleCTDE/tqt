@@ -22,16 +22,16 @@ Inherited by QLayout, QSpacerItem, and TQWidgetItem.
 .BI "virtual \fB~QLayoutItem\fR ()"
 .br
 .ti -1c
-.BI "virtual QSize \fBsizeHint\fR () const = 0"
+.BI "virtual TQSize \fBsizeHint\fR () const = 0"
 .br
 .ti -1c
-.BI "virtual QSize \fBminimumSize\fR () const = 0"
+.BI "virtual TQSize \fBminimumSize\fR () const = 0"
 .br
 .ti -1c
-.BI "virtual QSize \fBmaximumSize\fR () const = 0"
+.BI "virtual TQSize \fBmaximumSize\fR () const = 0"
 .br
 .ti -1c
-.BI "virtual QSizePolicy::ExpandData \fBexpanding\fR () const = 0"
+.BI "virtual TQSizePolicy::ExpandData \fBexpanding\fR () const = 0"
 .br
 .ti -1c
 .BI "virtual void \fBsetGeometry\fR ( const QRect & r ) = 0"
@@ -89,7 +89,7 @@ Constructs a layout item with an \fIalignment\fR that is a bitwise OR of the TQt
 Destroys the QLayoutItem.
 .SH "int QLayoutItem::alignment () const"
 Returns the alignment of this item.
-.SH "QSizePolicy::ExpandData QLayoutItem::expanding () const\fC [pure virtual]\fR"
+.SH "TQSizePolicy::ExpandData QLayoutItem::expanding () const\fC [pure virtual]\fR"
 Implemented in subclasses to return the direction(s) this item" wants" to expand in (if any).
 .PP
 Reimplemented in QLayout, QSpacerItem, and TQWidgetItem.
@@ -164,11 +164,11 @@ Reimplement this function in subclasses that can have children.
 Reimplemented in QLayout.
 .SH "QLayout * QLayoutItem::layout ()\fC [virtual]\fR"
 If this item is a QLayout, it is returned as a QLayout; otherwise 0 is returned. This function provides type-safe casting.
-.SH "QSize QLayoutItem::maximumSize () const\fC [pure virtual]\fR"
+.SH "TQSize QLayoutItem::maximumSize () const\fC [pure virtual]\fR"
 Implemented in subclasses to return the maximum size of this item.
 .PP
 Reimplemented in QLayout, QSpacerItem, and TQWidgetItem.
-.SH "QSize QLayoutItem::minimumSize () const\fC [pure virtual]\fR"
+.SH "TQSize QLayoutItem::minimumSize () const\fC [pure virtual]\fR"
 Implemented in subclasses to return the minimum size of this item.
 .PP
 Examples:
@@ -186,7 +186,7 @@ Examples:
 .)l customlayout/border.cpp, customlayout/card.cpp, and customlayout/flow.cpp.
 .PP
 Reimplemented in QLayout, QSpacerItem, and TQWidgetItem.
-.SH "QSize QLayoutItem::sizeHint () const\fC [pure virtual]\fR"
+.SH "TQSize QLayoutItem::sizeHint () const\fC [pure virtual]\fR"
 Implemented in subclasses to return the preferred size of this item.
 .PP
 Examples:

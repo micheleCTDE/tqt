@@ -63,7 +63,7 @@
 #include "ntqmemarray.h"
 #include "tqptrlist.h"
 #include "ntqvbox.h"
-#include "ntqtooltip.h"
+#include "tqtooltip.h"
 #include "ntqbitmap.h"
 #include "ntqpixmapcache.h"
 #include "tqptrdict.h"

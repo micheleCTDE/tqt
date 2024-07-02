@@ -54,8 +54,8 @@ classes, <a href="qgridlayout.html">TQGridLayout</a>, <a href="qboxlayout.html">
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
 #include &lt;<a href="qlineedit-h.html">ntqlineedit.h</a>&gt;
 #include &lt;<a href="qmultilineedit-h.html">ntqmultilineedit.h</a>&gt;
-#include &lt;<a href="qmenubar-h.html">ntqmenubar.h</a>&gt;
-#include &lt;<a href="qpopupmenu-h.html">ntqpopupmenu.h</a>&gt;
+#include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
+#include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 
 class ExampleWidget : public <a href="tqwidget.html">TQWidget</a>
 {
@@ -72,12 +72,12 @@ public:
     <a href="qboxlayout.html">TQBoxLayout</a> *topLayout = new <a href="qvboxlayout.html">TQVBoxLayout</a>( this, 5 );
 
     // Create a menubar...
-    <a href="ntqmenubar.html">TQMenuBar</a> *menubar = new <a href="ntqmenubar.html">TQMenuBar</a>( this );
-<a name="x540"></a>    menubar-&gt;<a href="ntqmenubar.html#setSeparator">setSeparator</a>( TQMenuBar::InWindowsStyle );
-    <a href="ntqpopupmenu.html">TQPopupMenu</a>* popup;
-    popup = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( this );
-    popup-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Quit", tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
-    menubar-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;File", popup );
+    <a href="tqmenubar.html">TQMenuBar</a> *menubar = new <a href="tqmenubar.html">TQMenuBar</a>( this );
+<a name="x540"></a>    menubar-&gt;<a href="tqmenubar.html#setSeparator">setSeparator</a>( TQMenuBar::InWindowsStyle );
+    <a href="tqpopupmenu.html">TQPopupMenu</a>* popup;
+    popup = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
+    popup-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Quit", tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    menubar-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;File", popup );
 
     // ...and tell the layout about it.
 <a name="x539"></a>    topLayout-&gt;<a href="ntqlayout.html#setMenuBar">setMenuBar</a>( menubar );

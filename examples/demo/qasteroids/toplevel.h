@@ -7,7 +7,7 @@
 #ifndef __KAST_TOPLEVEL_H__
 #define __KAST_TOPLEVEL_H__
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <ntqdict.h>
 #include <tqmap.h>
 

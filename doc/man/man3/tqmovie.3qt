@@ -193,7 +193,7 @@ Destroys the QMovie. If this is the last reference to the data of the movie, the
 .SH "const TQColor & QMovie::backgroundColor () const"
 Returns the background color of the movie set by setBackgroundColor().
 .SH "void QMovie::connectResize ( TQObject * receiver, const char * member )"
-Connects the \fIreceiver\fR's \fImember\fR of type \fCvoid member(const QSize&)\fR so that it is signalled when the movie changes size.
+Connects the \fIreceiver\fR's \fImember\fR of type \fCvoid member(const TQSize&)\fR so that it is signalled when the movie changes size.
 .PP
 Note that due to the explicit sharing of QMovie objects, these connections persist until they are explicitly disconnected with disconnectResize() or until \fIevery\fR shared copy of the movie is deleted.
 .PP

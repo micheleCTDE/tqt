@@ -64,7 +64,7 @@
 #include <ntqlayout.h>
 #include <ntqlistbox.h>
 #include <ntqlistview.h>
-#include <ntqmenudata.h>
+#include <tqmenudata.h>
 #include <ntqmessagebox.h>
 #include <ntqmetaobject.h>
 #include <tqobject.h>
@@ -78,13 +78,13 @@
 #include <ntqtabwidget.h>
 #include <tqtextcodec.h>
 #include <tqtextstream.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 #include <ntqwhatsthis.h>
 #include <tqwidget.h>
 #include <tqwidgetstack.h>
 #include <ntqwizard.h>
-#include <ntqworkspace.h>
-#include <ntqworkspace.h>
+#include <tqworkspace.h>
+#include <tqworkspace.h>
 #include <ntqsplitter.h>
 #include <private/qucom_p.h>
 

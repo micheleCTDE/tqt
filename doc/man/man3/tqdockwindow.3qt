@@ -13,7 +13,7 @@ QDockWindow \- Widget which can be docked inside a QDockArea or floated as a top
 .PP
 Inherits QFrame.
 .PP
-Inherited by QToolBar.
+Inherited by TQToolBar.
 .PP
 .SS "Public Members"
 .in +1c
@@ -102,7 +102,7 @@ Inherited by QToolBar.
 .BI "virtual void \fBsetFixedExtentHeight\fR ( int h )"
 .br
 .ti -1c
-.BI "QSize \fBfixedExtent\fR () const"
+.BI "TQSize \fBfixedExtent\fR () const"
 .br
 .ti -1c
 .BI "virtual void \fBsetNewLine\fR ( bool b )"
@@ -183,13 +183,13 @@ Inherited by QToolBar.
 .SH DESCRIPTION
 The QDockWindow class provides a widget which can be docked inside a QDockArea or floated as a top level window on the desktop.
 .PP
-This class handles moving, resizing, docking and undocking dock windows. QToolBar is a subclass of QDockWindow so the functionality provided for dock windows is available with the same API for toolbars.
+This class handles moving, resizing, docking and undocking dock windows. TQToolBar is a subclass of QDockWindow so the functionality provided for dock windows is available with the same API for toolbars.
 .PP
 <center>
 .ce 1
 .B "[Image Omitted]"
 .PP
-</center> <blockquote><p align="center">\fI Two QDockWindows (QToolBars) in a QDockArea \fR</p> </blockquote>
+</center> <blockquote><p align="center">\fI Two QDockWindows (TQToolBars) in a QDockArea \fR</p> </blockquote>
 .PP
 <center>
 .ce 1
@@ -199,25 +199,25 @@ This class handles moving, resizing, docking and undocking dock windows. QToolBa
 .PP
 If the user drags the dock window into the dock area the dock window will be docked. If the user drags the dock area outside any dock areas the dock window will be undocked (floated) and will become a top level window. Double clicking a floating dock window's titlebar will dock the dock window to the last dock area it was docked in. Double clicking a docked dock window's handle will undock (float) the dock window. If the user clicks the close button (which does not appear on dock windows by default - see closeMode) the dock window will disappear. You can control whether or not a dock window has a close button with setCloseMode().
 .PP
-QMainWindow provides four dock areas (top, left, right and bottom) which can be used by dock windows. For many applications using the dock areas provided by QMainWindow is sufficient. (See the QDockArea documentation if you want to create your own dock areas.) In QMainWindow a right-click popup menu (the dock window menu) is available which lists dock windows and can be used to show or hide them. (The popup menu only lists dock windows that have a caption.)
+TQMainWindow provides four dock areas (top, left, right and bottom) which can be used by dock windows. For many applications using the dock areas provided by TQMainWindow is sufficient. (See the QDockArea documentation if you want to create your own dock areas.) In TQMainWindow a right-click popup menu (the dock window menu) is available which lists dock windows and can be used to show or hide them. (The popup menu only lists dock windows that have a caption.)
 .PP
-When you construct a dock window you \fImust\fR pass it a QDockArea or a QMainWindow as its parent if you want it docked. Pass 0 for the parent if you want it floated.
+When you construct a dock window you \fImust\fR pass it a QDockArea or a TQMainWindow as its parent if you want it docked. Pass 0 for the parent if you want it floated.
 .PP
 .nf
 .br
-    QToolBar *fileTools = new QToolBar( this, "File Actions" );
+    TQToolBar *fileTools = new TQToolBar( this, "File Actions" );
 .br
     moveDockWindow( fileTools, Left );
 .br
 .fi
 .PP
-In the example above we create a new QToolBar in the constructor of a QMainWindow subclass (so that the \fIthis\fR pointer points to the QMainWindow). By default the toolbar will be added to the Top dock area, but we've moved it to the Left dock area.
+In the example above we create a new TQToolBar in the constructor of a TQMainWindow subclass (so that the \fIthis\fR pointer points to the TQMainWindow). By default the toolbar will be added to the Top dock area, but we've moved it to the Left dock area.
 .PP
 A dock window is often used to contain a single widget. In these cases the widget can be set by calling setWidget(). If you're constructing a dock window that contains multiple widgets, e.g. a toolbar, arrange the widgets within a box layout inside the dock window. To do this use the boxLayout() function to get a pointer to the dock window's box layout, then add widgets to the layout using the box layout's QBoxLayout::addWidget() function. The dock window will dynamically set the orientation of the layout to be vertical or horizontal as necessary, although you can control this yourself with setOrientation().
 .PP
 Although a common use of dock windows is for toolbars, they can be used with any widgets. (See the TQt Designer and TQt Linguist applications, for example.) When using larger widgets it may make sense for the dock window to be resizable by calling setResizeEnabled(). Resizable dock windows are given splitter-like handles to allow the user to resize them within their dock area. When resizable dock windows are undocked they become top level windows and can be resized like any other top level windows, e.g. by dragging a corner or edge.
 .PP
-Dock windows can be docked and undocked using dock() and undock(). A dock window's orientation can be set with setOrientation(). You can also use QDockArea::moveDockWindow(). If you're using a QMainWindow, QMainWindow::moveDockWindow() and QMainWindow::removeDockWindow() are available.
+Dock windows can be docked and undocked using dock() and undock(). A dock window's orientation can be set with setOrientation(). You can also use QDockArea::moveDockWindow(). If you're using a TQMainWindow, TQMainWindow::moveDockWindow() and TQMainWindow::removeDockWindow() are available.
 .PP
 A dock window can have some preferred settings, for example, you can set a preferred offset from the left edge (or top edge for vertical dock areas) of the dock area using setOffset(). If you'd prefer a dock window to start on a new line when it is docked use setNewLine(). The setFixedExtentWidth() and setFixedExtentHeight() functions can be used to define the dock window's preferred size, and the setHorizontallyStretchable() and setVerticallyStretchable() functions set whether the dock window can be stretched or not. Dock windows can be moved by default, but this can be changed with setMovingEnabled(). When a dock window is moved it is shown as a rectangular outline, but it can be shown normally using setOpaqueMoving().
 .PP
@@ -245,11 +245,11 @@ This enum specifies the possible locations for a QDockWindow:
 .SH "QDockWindow::QDockWindow ( Place p = InDock, TQWidget * parent = 0, const char * name = 0, WFlags f = 0 )"
 Constructs a QDockWindow with parent \fIparent\fR, called \fIname\fR and with widget flags \fIf\fR.
 .PP
-If \fIp\fR is InDock, the dock window is docked into a dock area and \fIparent\fR \fImust\fR be a QDockArea or a QMainWindow. If the \fIparent\fR is a QMainWindow the dock window will be docked in the main window's Top dock area.
+If \fIp\fR is InDock, the dock window is docked into a dock area and \fIparent\fR \fImust\fR be a QDockArea or a TQMainWindow. If the \fIparent\fR is a TQMainWindow the dock window will be docked in the main window's Top dock area.
 .PP
 If \fIp\fR is OutsideDock, the dock window is created as a floating window.
 .PP
-We recommend creating the dock area InDock with a QMainWindow as parent then calling QMainWindow::moveDockWindow() to move the dock window where you want it.
+We recommend creating the dock area InDock with a TQMainWindow as parent then calling TQMainWindow::moveDockWindow() to move the dock window where you want it.
 .SH "QDockWindow::QDockWindow ( TQWidget * parent, const char * name = 0, WFlags f = 0 )"
 Constructs a QDockWindow with parent \fIparent\fR, called \fIname\fR and with widget flags \fIf\fR.
 .SH "QDockArea * QDockWindow::area () const"
@@ -269,8 +269,8 @@ If the dock window has no last dock area (e.g. it was created as a floating wind
 .PP
 The dock window will dock with the dock area regardless of the return value of QDockArea::isDockWindowAccepted().
 .PP
-See also undock(), QDockArea::moveDockWindow(), QDockArea::removeDockWindow(), QMainWindow::moveDockWindow(), QMainWindow::removeDockWindow(), and QDockArea::isDockWindowAccepted().
-.SH "QSize QDockWindow::fixedExtent () const"
+See also undock(), QDockArea::moveDockWindow(), QDockArea::removeDockWindow(), TQMainWindow::moveDockWindow(), TQMainWindow::removeDockWindow(), and QDockArea::isDockWindowAccepted().
+.SH "TQSize QDockWindow::fixedExtent () const"
 Returns the dock window's preferred size (fixed extent).
 .PP
 See also setFixedExtentWidth() and setFixedExtentHeight().
@@ -307,11 +307,11 @@ This signal is emitted when the orientation of the dock window is changed. The n
 .SH "Place QDockWindow::place () const"
 This function returns where the dock window is placed. This is either InDock or OutsideDock.
 .PP
-See also QDockArea::moveDockWindow(), QDockArea::removeDockWindow(), QMainWindow::moveDockWindow(), and QMainWindow::removeDockWindow().
+See also QDockArea::moveDockWindow(), QDockArea::removeDockWindow(), TQMainWindow::moveDockWindow(), and TQMainWindow::removeDockWindow().
 .SH "void QDockWindow::placeChanged ( QDockWindow::Place p )\fC [signal]\fR"
 This signal is emitted when the dock window is docked (\fIp\fR is InDock), undocked (\fIp\fR is OutsideDock) or moved inside the the dock area.
 .PP
-See also QDockArea::moveDockWindow(), QDockArea::removeDockWindow(), QMainWindow::moveDockWindow(), and QMainWindow::removeDockWindow().
+See also QDockArea::moveDockWindow(), QDockArea::removeDockWindow(), TQMainWindow::moveDockWindow(), and TQMainWindow::removeDockWindow().
 .SH "void QDockWindow::setCloseMode ( int m )\fC [virtual]\fR"
 Sets the close mode of a dock window to \fIm\fR. See the "closeMode" property for details.
 .SH "void QDockWindow::setFixedExtentHeight ( int h )\fC [virtual]\fR"
@@ -337,7 +337,7 @@ Sets whether the dock window will be shown normally whilst it is being moved to 
 .SH "void QDockWindow::setOrientation ( Orientation o )\fC [virtual slot]\fR"
 Sets the orientation of the dock window to \fIo\fR. The orientation is propagated to the layout boxLayout().
 .PP
-\fBWarning:\fR All undocked QToolBars will always have a horizontal orientation.
+\fBWarning:\fR All undocked TQToolBars will always have a horizontal orientation.
 .SH "void QDockWindow::setResizeEnabled ( bool b )\fC [virtual]\fR"
 Sets whether the dock window is resizeable to \fIb\fR. See the "resizeEnabled" property for details.
 .SH "void QDockWindow::setVerticalStretchable ( bool b )"
@@ -351,11 +351,11 @@ See also boxLayout().
 .SH "void QDockWindow::undock ()\fC [virtual slot]\fR"
 Undocks the QDockWindow from its current dock area if it is docked; otherwise does nothing.
 .PP
-See also dock(), QDockArea::moveDockWindow(), QDockArea::removeDockWindow(), QMainWindow::moveDockWindow(), and QMainWindow::removeDockWindow().
+See also dock(), QDockArea::moveDockWindow(), QDockArea::removeDockWindow(), TQMainWindow::moveDockWindow(), and TQMainWindow::removeDockWindow().
 .SH "void QDockWindow::visibilityChanged ( bool visible )\fC [signal]\fR"
 This signal is emitted when the visibility of the dock window relatively to its dock area is changed. If \fIvisible\fR is TRUE, the QDockWindow is now visible to the dock area, otherwise it has been hidden.
 .PP
-A dock window can be hidden if it has a close button which the user has clicked. In the case of a QMainWindow a dock window can have its visibility changed (hidden or shown) by clicking its name in the dock window menu that lists the QMainWindow's dock windows.
+A dock window can be hidden if it has a close button which the user has clicked. In the case of a TQMainWindow a dock window can have its visibility changed (hidden or shown) by clicking its name in the dock window menu that lists the TQMainWindow's dock windows.
 .SH "TQWidget * QDockWindow::widget () const"
 Returns the dock window's main widget.
 .PP

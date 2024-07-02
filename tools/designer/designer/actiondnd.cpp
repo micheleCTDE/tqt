@@ -40,14 +40,14 @@
 #include "widgetfactory.h"
 #include "hierarchyview.h"
 
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqapplication.h>
 #include <ntqbitmap.h>
 #include <ntqdragobject.h>
 #include <ntqinputdialog.h>
 #include <ntqlayout.h>
-#include <ntqmainwindow.h>
-#include <ntqmenudata.h>
+#include <tqmainwindow.h>
+#include <tqmenudata.h>
 #include <ntqmessagebox.h>
 #include <tqobjectlist.h>
 #include <ntqpainter.h>

@@ -46,8 +46,8 @@
 #include "ntqpalette.h"
 #include "ntqpainter.h"
 #include "ntqdrawutil.h"
-#include "ntqmenudata.h"
-#include "ntqpopupmenu.h"
+#include "tqmenudata.h"
+#include "tqpopupmenu.h"
 
 TQCompactStyle::TQCompactStyle()
 : TQWindowsStyle()

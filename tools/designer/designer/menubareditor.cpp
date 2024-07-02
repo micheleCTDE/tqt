@@ -31,12 +31,12 @@
 **
 **********************************************************************/
 
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqapplication.h>
 #include <ntqbitmap.h>
 #include <ntqdragobject.h>
 #include <ntqlineedit.h>
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <ntqpainter.h>
 #include <tqstyle.h>
 #include "command.h"

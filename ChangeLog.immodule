@@ -141,7 +141,7 @@
 	    required feature for immodule. See also changes of ntqfeatures.h
 	* src/input/qinputcontextfactory.cpp
 	  - Add #include "ntqinputcontext.h"
-	  - Remove unnecessary #include "ntqpopupmenu.h"
+	  - Remove unnecessary #include "qpopupmenu.h"
 	  - Remove inappropriate #ifndef TQT_NO_STRINGLIST. QStringList is now
 	    required feature for immodule. See also changes of ntqfeatures.h
 	

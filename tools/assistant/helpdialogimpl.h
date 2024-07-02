@@ -44,9 +44,9 @@
 #include <tqmap.h>
 #include <tqstringlist.h>
 #include <ntqvalidator.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqdict.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 
 class TQProgressBar;
 class MainWindow;

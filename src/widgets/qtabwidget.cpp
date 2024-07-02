@@ -48,7 +48,7 @@
 #include "ntqaccel.h"
 #include "tqstyle.h"
 #include "ntqpainter.h"
-#include "ntqtoolbutton.h"
+#include "tqtoolbutton.h"
 
 #ifdef Q_OS_MACX
 #include <qmacstyle_mac.h>

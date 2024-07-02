@@ -1189,7 +1189,7 @@ na(new line)
     </message>
   </context>
   <context>
-    <name>QMainWindow</name>
+    <name>TQMainWindow</name>
     <message>
       <source>Line up</source>
       <translation>Zarovnat</translation>
@@ -1200,7 +1200,7 @@ na(new line)
     </message>
   </context>
   <context>
-    <name>QMenuBar</name>
+    <name>TQMenuBar</name>
     <message>
       <source>About</source>
       <translation>Informace o aplikaci</translation>
@@ -1696,7 +1696,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QToolBar</name>
+    <name>TQToolBar</name>
     <message>
       <source>More...</source>
       <translation>Více...</translation>
@@ -1772,7 +1772,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QWorkspace</name>
+    <name>TQWorkspace</name>
     <message>
       <source>&amp;Restore</source>
       <translation>Obno&amp;vit</translation>

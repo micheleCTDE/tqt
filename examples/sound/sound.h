@@ -10,7 +10,7 @@
 #define PLAY_H
 
 #include "ntqsound.h"
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 
 class SoundPlayer : public TQMainWindow {
     TQ_OBJECT

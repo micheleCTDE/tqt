@@ -46,7 +46,7 @@
 #include <ntqscrollview.h>
 #include <ntqpixmap.h>
 #include <ntqbitmap.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 
 class TQAccel;
 class TQDockArea;

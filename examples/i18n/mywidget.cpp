@@ -16,9 +16,9 @@
 #include <ntqhbox.h>
 #include <ntqvbox.h>
 #include <ntqaccel.h>
-#include <ntqpopupmenu.h>
-#include <ntqmenubar.h>
-#include <ntqstatusbar.h>
+#include <tqpopupmenu.h>
+#include <tqmenubar.h>
+#include <tqstatusbar.h>
 #include <ntqapplication.h>
 
 #include "mywidget.h"

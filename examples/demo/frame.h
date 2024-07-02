@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <ntqintdict.h>
 #include "categoryinterface.h"
 

@@ -209,7 +209,7 @@ and to read back into the same TQt integer type when reading.
 	\i The number of rectangles (TQ_UINT32)
 	\i The rectangles in sequential order (QRect)
 	\endlist
-\row \i QSize
+\row \i TQSize
      \i \list
 	\i width (TQ_INT32)
 	\i height (TQ_INT32)

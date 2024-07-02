@@ -109,8 +109,8 @@ static const struct {
     { "DlgWidget", "FocusPolicy", "focusPolicy", "enum" },
     { "DlgWidget", "Font", "font", "qfont" },
     { "DlgWidget", "FontPropagation", 0, 0 },
-    { "DlgWidget", "MaximumSize", "maximumSize", "qsize" },
-    { "DlgWidget", "MinimumSize", "minimumSize", "qsize" },
+    { "DlgWidget", "MaximumSize", "maximumSize", "tqsize" },
+    { "DlgWidget", "MinimumSize", "minimumSize", "tqsize" },
     { "DlgWidget", "Name", 0, 0 },
     { "DlgWidget", "Palette", "palette", "qpalette" },
     { "DlgWidget", "PalettePropagation", 0, 0 },
@@ -573,7 +573,7 @@ void Dlg2Ui::emitSpacer( int spacing, int stretch )
 		  TQString("Spacer%1").arg(uniqueSpacer++).latin1() );
     emitProperty( TQString("orientation"), orientationStr, TQString("enum") );
     if ( spacing > 0 )
-	emitProperty( TQString("sizeHint"), sizeHint, TQString("qsize") );
+	emitProperty( TQString("sizeHint"), sizeHint, TQString("tqsize") );
     emitProperty( TQString("sizeType"), sizeType, TQString("enum") );
     emitClosing( TQString("spacer") );
 }
@@ -902,7 +902,7 @@ TQVariant Dlg2Ui::getValue( const TQDomElement& e, const TQString& tagName,
     } else {
 	TQDomNodeList children = e.childNodes();
 
-	if ( type == TQString("qsize") ) {
+	if ( type == TQString("tqsize") ) {
 	    int width = getValue( children, TQString("Width"),
 				  TQString("integer") ).toInt();
 	    int height = getValue( children, TQString("Height"),
@@ -1373,12 +1373,12 @@ void Dlg2Ui::matchWidgetLayoutCommon( const TQDomElement& widgetLayoutCommon )
 #if 1
     TQPoint initialPos = getValue( children, TQString("InitialPos"),
 				  TQString("qpoint") ).toPoint();
-    TQSize size = getValue( children, TQString("Size"), TQString("qsize") )
+    TQSize size = getValue( children, TQString("Size"), TQString("tqsize") )
 		 .toSize();
 #endif
-    TQSize minSize = getValue( children, TQString("MinSize"), TQString("qsize") )
+    TQSize minSize = getValue( children, TQString("MinSize"), TQString("tqsize") )
 		    .toSize();
-    TQSize maxSize = getValue( children, TQString("MaxSize"), TQString("qsize") )
+    TQSize maxSize = getValue( children, TQString("MaxSize"), TQString("tqsize") )
 		    .toSize();
 
 #if 1

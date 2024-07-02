@@ -46,8 +46,8 @@
 #include "../interfaces/sourcetemplateiface.h"
 #include "sourceeditor.h"
 
-#include <ntqaction.h>
-#include <ntqmainwindow.h>
+#include <tqaction.h>
+#include <tqmainwindow.h>
 #include <tqmap.h>
 #include <ntqguardedptr.h>
 #include <private/qpluginmanager_p.h>
@@ -75,7 +75,7 @@ class FormFile;
 class TQAssistantClient;
 
 #if defined(TQ_FULL_TEMPLATE_INSTANTIATION)
-#include <ntqtoolbar.h>
+#include <tqtoolbar.h>
 #else
 class TQToolBar;
 #endif

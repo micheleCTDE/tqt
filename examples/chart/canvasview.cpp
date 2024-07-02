@@ -3,8 +3,8 @@
 
 #include <ntqcursor.h>
 #include <ntqpoint.h>
-#include <ntqpopupmenu.h>
-#include <ntqstatusbar.h>
+#include <tqpopupmenu.h>
+#include <tqstatusbar.h>
 
 
 void CanvasView::contentsContextMenuEvent( TQContextMenuEvent * )

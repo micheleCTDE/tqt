@@ -57,7 +57,7 @@
 #include <ntqpushbutton.h>
 #include <ntqregexp.h>
 #include <ntqsettings.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include <ntqtabwidget.h>
 #include <tqtextbrowser.h>
 #include <tqtextstream.h>

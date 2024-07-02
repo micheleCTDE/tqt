@@ -1,7 +1,7 @@
 Feature: WORKSPACE
 Section: Widgets
 Requires: SCROLLBAR VBOX TITLEBAR RESIZEHANDLER POPUPMENU LABEL TOOLBUTTON MAINWINDOW TOOLBAR MENUBAR
-Name: QWorkSpace
+Name: TQWorkspace
 SeeAlso: ???
 
 Feature: WHEELEVENT
@@ -886,7 +886,7 @@ SeeAlso: ???
 Feature: SIZEGRIP
 Section: Widgets
 Requires: STYLE
-Name: QSizeGrip
+Name: TQSizeGrip
 SeeAlso: ???
 
 Feature: HEADER
@@ -910,7 +910,7 @@ SeeAlso: ???
 Feature: ACTION
 Section: Kernel
 Requires: TOOLBUTTON COMBOBOX
-Name: QAction
+Name: TQAction
 SeeAlso: ???
 
 Feature: COMBOBOX

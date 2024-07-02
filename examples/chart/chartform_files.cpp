@@ -5,7 +5,7 @@
 #include <ntqfiledialog.h>
 #include <ntqpainter.h>
 #include <ntqprinter.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 
 
 void ChartForm::load( const TQString& filename )

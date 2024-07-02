@@ -53,7 +53,7 @@
 #include <ntqmessagebox.h>
 #include <ntqapplication.h>
 #include "mainwindow.h"
-#include <ntqworkspace.h>
+#include <tqworkspace.h>
 
 #ifndef TQT_NO_SQL
 #include <tqsqldatabase.h>

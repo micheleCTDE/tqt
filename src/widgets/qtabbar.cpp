@@ -40,8 +40,8 @@
 #ifndef TQT_NO_TABBAR
 #include "ntqaccel.h"
 #include "ntqbitmap.h"
-#include "ntqtoolbutton.h"
-#include "ntqtooltip.h"
+#include "tqtoolbutton.h"
+#include "tqtooltip.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #include "ntqpainter.h"

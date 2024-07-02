@@ -33,7 +33,7 @@
 
 #include "widgetaction.h"
 #include <tqwidget.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include "mainwindow.h"
 #include <tqstylefactory.h>
 #include <tqstyle.h>

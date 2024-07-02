@@ -12,8 +12,8 @@
 #include <ntqslider.h>
 #include <ntqspinbox.h>
 #include <ntqpainter.h>
-#include <ntqtoolbar.h>
-#include <ntqstatusbar.h>
+#include <tqtoolbar.h>
+#include <tqstatusbar.h>
 #include <ntqlabel.h>
 #include <ntqpushbutton.h>
 #include <ntqfontdialog.h>

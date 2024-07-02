@@ -38,7 +38,7 @@
 
 #include <metatranslator.h>
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <tqptrlist.h>
 #include <ntqdict.h>
 #include <ntqprinter.h>

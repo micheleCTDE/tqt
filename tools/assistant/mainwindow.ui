@@ -570,7 +570,7 @@
     </connection>
 </connections>
 <includes>
-    <include location="global" impldecl="in implementation">ntqtoolbutton.h</include>
+    <include location="global" impldecl="in implementation">tqtoolbutton.h</include>
     <include location="local" impldecl="in implementation">settingsdialogimpl.h</include>
     <include location="global" impldecl="in implementation">ntqmessagebox.h</include>
     <include location="global" impldecl="in implementation">ntqfontdatabase.h</include>
@@ -591,7 +591,7 @@
     <include location="global" impldecl="in implementation">ntqprinter.h</include>
     <include location="global" impldecl="in implementation">ntqpainter.h</include>
     <include location="global" impldecl="in implementation">ntqurl.h</include>
-    <include location="global" impldecl="in implementation">ntqstatusbar.h</include>
+    <include location="global" impldecl="in implementation">tqstatusbar.h</include>
     <include location="global" impldecl="in implementation">ntqlineedit.h</include>
     <include location="global" impldecl="in implementation">ntqsettings.h</include>
     <include location="global" impldecl="in implementation">ntqcheckbox.h</include>

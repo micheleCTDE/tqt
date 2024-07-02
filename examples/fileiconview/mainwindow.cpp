@@ -14,11 +14,11 @@
 #include <ntqsplitter.h>
 #include <ntqprogressbar.h>
 #include <ntqlabel.h>
-#include <ntqstatusbar.h>
-#include <ntqtoolbar.h>
+#include <tqstatusbar.h>
+#include <tqtoolbar.h>
 #include <ntqcombobox.h>
 #include <ntqpixmap.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include <ntqdir.h>
 #include <ntqfileinfo.h>
 

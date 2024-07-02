@@ -48,7 +48,7 @@
 #include "ntqregexp.h"
 #include "ntqapplication.h"
 #include "ntqdragobject.h"
-#include "ntqpopupmenu.h"
+#include "tqpopupmenu.h"
 #include "tqtimer.h"
 #include "ntqdict.h"
 #include "../kernel/qrichtext_p.h"

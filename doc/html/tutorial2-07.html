@@ -42,7 +42,7 @@ body { background: #ffffff; color: black; }
     {
         <a href="ntqfile.html">TQFile</a> file( filename );
         if ( !file.<a href="ntqfile.html#open">open</a>( <a href="ntqfile.html#open">IO_ReadOnly</a> ) ) {
-            <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Failed to load \'%1\'" ).
+            <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Failed to load \'%1\'" ).
                                     arg( filename ), 2000 );
             return;
         }
@@ -77,7 +77,7 @@ draw the chart and mark it as unchanged.
     {
 </pre><pre>        <a href="ntqfile.html">TQFile</a> file( m_filename );
     <a name="x2591"></a>    if ( !file.<a href="ntqfile.html#open">open</a>( <a href="ntqfile.html#open">IO_WriteOnly</a> ) ) {
-            <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Failed to save \'%1\'" ).
+            <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Failed to save \'%1\'" ).
                                     arg( m_filename ), 2000 );
             return;
         }
@@ -89,7 +89,7 @@ draw the chart and mark it as unchanged.
         file.<a href="ntqfile.html#close">close</a>();
 
         <a href="tqwidget.html#setCaption">setCaption</a>( TQString( "Chart -- %1" ).arg( m_filename ) );
-        <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Saved \'%1\'" ).arg( m_filename ), 2000 );
+        <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Saved \'%1\'" ).arg( m_filename ), 2000 );
         m_changed = FALSE;
     }
 </pre>

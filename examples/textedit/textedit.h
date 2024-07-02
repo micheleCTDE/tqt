@@ -10,7 +10,7 @@
 #ifndef TEXTEDIT_H
 #define TEXTEDIT_H
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <tqmap.h>
 
 class TQAction;

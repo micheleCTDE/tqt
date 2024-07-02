@@ -89,7 +89,7 @@ will occur.
 If you intend sorting your data you must implement \c{operator<()} for
 your data's class.
 
-Good candidates for value based classes are QRect, QPoint, QSize,
+Good candidates for value based classes are QRect, QPoint, TQSize,
 TQString and all simple C++ types, such as int, bool or double.
 
 The TQt Template Library is designed for speed. Iterators are extremely

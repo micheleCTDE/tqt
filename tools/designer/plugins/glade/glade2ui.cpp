@@ -43,7 +43,7 @@
 #include <ntqmessagebox.h>
 #include <ntqrect.h>
 #include <ntqregexp.h>
-#include <ntqsizepolicy.h>
+#include <tqsizepolicy.h>
 
 #include <ctype.h>
 

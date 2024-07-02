@@ -11,7 +11,7 @@
 #define MENU_H
 
 #include <tqwidget.h>
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqlabel.h>
 
 

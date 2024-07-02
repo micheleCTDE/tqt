@@ -19,8 +19,8 @@
 #include <ntqlayout.h>
 #include <ntqframe.h>
 #include <ntqlabel.h>
-#include <ntqmenubar.h>
-#include <ntqpopupmenu.h>
+#include <tqmenubar.h>
+#include <tqpopupmenu.h>
 #include <ntqapplication.h>
 #include <ntqkeycode.h>
 #include <ntqpixmap.h>

@@ -10,7 +10,7 @@
 #include "qdragapp.h"
 #include "tqptrlist.h"
 #include "ntqintdict.h"
-#include "ntqpopupmenu.h"
+#include "tqpopupmenu.h"
 #include "ntqguardedptr.h"
 #include "ntqcolor.h"
 #include "tqwidget.h"

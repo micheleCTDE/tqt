@@ -340,7 +340,7 @@ in a line-by-line coverage please refer to the tutorials
 \section1 TQt Base Classes: Assorted Examples
 
 \list
-\i \link qaction-examples.html QAction and QActionGroup \endlink
+\i \link tqaction-examples.html TQAction and TQActionGroup \endlink
 \i \link qfont-examples.html QFont, QFontMetrics, QFontInfo and QFontDatabase \endlink
 \i \link qprocess-examples.html QProcess \endlink
 \endlist
@@ -367,12 +367,12 @@ in a line-by-line coverage please refer to the tutorials
 
 */
 
-/*! \defgroup qaction-examples 
+/*! \defgroup tqaction-examples 
 
-\title QAction Examples 
+\title TQAction Examples 
 
 The following example programs show how to use the 
-QAction and QActionGroup classes.
+TQAction and TQActionGroup classes.
 
 */
 

@@ -52,7 +52,7 @@ context menu.
 #define MENU_H
 
 #include &lt;<a href="tqwidget-h.html">tqwidget.h</a>&gt;
-#include &lt;<a href="qmenubar-h.html">ntqmenubar.h</a>&gt;
+#include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
 #include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
 
 
@@ -89,7 +89,7 @@ private:
     void contextMenuEvent ( <a href="qcontextmenuevent.html">TQContextMenuEvent</a> * );
 
 
-    <a href="ntqmenubar.html">TQMenuBar</a> *menu;
+    <a href="tqmenubar.html">TQMenuBar</a> *menu;
     <a href="ntqlabel.html">TQLabel</a>   *label;
     bool isBold;
     bool isUnderline;
@@ -114,7 +114,7 @@ private:
 
 #include "menu.h"
 #include &lt;<a href="qcursor-h.html">ntqcursor.h</a>&gt;
-#include &lt;<a href="qpopupmenu-h.html">ntqpopupmenu.h</a>&gt;
+#include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
@@ -208,7 +208,7 @@ public:
         p-&gt;<a href="ntqpainter.html#drawText">drawText</a>( x, y, w, h, AlignLeft | AlignVCenter | DontClip | ShowPrefix, string );
     }
 
-    <a href="ntqsize.html">TQSize</a> sizeHint()
+    <a href="tqsize.html">TQSize</a> sizeHint()
     {
         return TQFontMetrics( font ).size( AlignLeft | AlignVCenter | ShowPrefix | DontClip,  string );
     }
@@ -224,71 +224,71 @@ private:
     <a href="ntqpixmap.html">TQPixmap</a> p1( p1_xpm );
     <a href="ntqpixmap.html">TQPixmap</a> p2( p2_xpm );
     <a href="ntqpixmap.html">TQPixmap</a> p3( p3_xpm );
-    <a href="ntqpopupmenu.html">TQPopupMenu</a> *print = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( this );
+    <a href="tqpopupmenu.html">TQPopupMenu</a> *print = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
     <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( print );
-<a name="x1879"></a>    print-&gt;<a href="ntqpopupmenu.html#insertTearOffHandle">insertTearOffHandle</a>();
-<a name="x1869"></a>    print-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Print to printer", this, TQ_SLOT(printer()) );
-    print-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "Print to &amp;file", this, TQ_SLOT(file()) );
-    print-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "Print to fa&amp;x", this, TQ_SLOT(fax()) );
-<a name="x1870"></a>    print-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
-    print-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "Printer &amp;Setup", this, TQ_SLOT(printerSetup()) );
+<a name="x1879"></a>    print-&gt;<a href="tqpopupmenu.html#insertTearOffHandle">insertTearOffHandle</a>();
+<a name="x1869"></a>    print-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Print to printer", this, TQ_SLOT(printer()) );
+    print-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "Print to &amp;file", this, TQ_SLOT(file()) );
+    print-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "Print to fa&amp;x", this, TQ_SLOT(fax()) );
+<a name="x1870"></a>    print-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
+    print-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "Printer &amp;Setup", this, TQ_SLOT(printerSetup()) );
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a> *file = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( this );
+    <a href="tqpopupmenu.html">TQPopupMenu</a> *file = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
     <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( file );
-    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( p1, "&amp;Open",  this, TQ_SLOT(open()), CTRL+Key_O );
-    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( p2, "&amp;New", this, TQ_SLOT(news()), CTRL+Key_N );
-    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( p3, "&amp;Save", this, TQ_SLOT(save()), CTRL+Key_S );
-    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Close", this, TQ_SLOT(closeDoc()), CTRL+Key_W );
-    file-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
-    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Print", print, CTRL+Key_P );
-    file-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
-    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "E&amp;xit",  tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()), CTRL+Key_Q );
+    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( p1, "&amp;Open",  this, TQ_SLOT(open()), CTRL+Key_O );
+    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( p2, "&amp;New", this, TQ_SLOT(news()), CTRL+Key_N );
+    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( p3, "&amp;Save", this, TQ_SLOT(save()), CTRL+Key_S );
+    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Close", this, TQ_SLOT(closeDoc()), CTRL+Key_W );
+    file-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
+    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Print", print, CTRL+Key_P );
+    file-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
+    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "E&amp;xit",  tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()), CTRL+Key_Q );
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a> *edit = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( this );
+    <a href="tqpopupmenu.html">TQPopupMenu</a> *edit = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
     <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( edit );
-    int undoID = edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Undo", this, TQ_SLOT(undo()) );
-    int redoID = edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Redo", this, TQ_SLOT(redo()) );
-<a name="x1873"></a>    edit-&gt;<a href="ntqmenudata.html#setItemEnabled">setItemEnabled</a>( undoID, FALSE );
-    edit-&gt;<a href="ntqmenudata.html#setItemEnabled">setItemEnabled</a>( redoID, FALSE );
+    int undoID = edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Undo", this, TQ_SLOT(undo()) );
+    int redoID = edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Redo", this, TQ_SLOT(redo()) );
+<a name="x1873"></a>    edit-&gt;<a href="tqmenudata.html#setItemEnabled">setItemEnabled</a>( undoID, FALSE );
+    edit-&gt;<a href="tqmenudata.html#setItemEnabled">setItemEnabled</a>( redoID, FALSE );
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a>* options = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( this );
+    <a href="tqpopupmenu.html">TQPopupMenu</a>* options = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
     <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( options );
-    options-&gt;<a href="ntqpopupmenu.html#insertTearOffHandle">insertTearOffHandle</a>();
+    options-&gt;<a href="tqpopupmenu.html#insertTearOffHandle">insertTearOffHandle</a>();
     options-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("Options");
-    options-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Normal Font", this, TQ_SLOT(normal()) );
-    options-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
+    options-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Normal Font", this, TQ_SLOT(normal()) );
+    options-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
 
 <a name="x1883"></a>    options-&gt;<a href="tqwidget.html#polish">polish</a>(); // adjust system settings
 <a name="x1882"></a>    <a href="ntqfont.html">TQFont</a> f = options-&gt;<a href="tqwidget.html#font">font</a>();
 <a name="x1860"></a>    f.<a href="ntqfont.html#setBold">setBold</a>( TRUE );
-    boldID = options-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( new MyMenuItem( "Bold", f ) );
-<a name="x1871"></a>    options-&gt;<a href="ntqmenudata.html#setAccel">setAccel</a>( CTRL+Key_B, boldID );
-<a name="x1868"></a>    options-&gt;<a href="ntqmenudata.html#connectItem">connectItem</a>( boldID, this, TQ_SLOT(bold()) );
+    boldID = options-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( new MyMenuItem( "Bold", f ) );
+<a name="x1871"></a>    options-&gt;<a href="tqmenudata.html#setAccel">setAccel</a>( CTRL+Key_B, boldID );
+<a name="x1868"></a>    options-&gt;<a href="tqmenudata.html#connectItem">connectItem</a>( boldID, this, TQ_SLOT(bold()) );
     f = <a href="tqwidget.html#font">font</a>();
 <a name="x1861"></a>    f.<a href="ntqfont.html#setUnderline">setUnderline</a>( TRUE );
-    underlineID = options-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( new MyMenuItem( "Underline", f ) );
-    options-&gt;<a href="ntqmenudata.html#setAccel">setAccel</a>( CTRL+Key_U, underlineID );
-    options-&gt;<a href="ntqmenudata.html#connectItem">connectItem</a>( underlineID, this, TQ_SLOT(underline()) );
+    underlineID = options-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( new MyMenuItem( "Underline", f ) );
+    options-&gt;<a href="tqmenudata.html#setAccel">setAccel</a>( CTRL+Key_U, underlineID );
+    options-&gt;<a href="tqmenudata.html#connectItem">connectItem</a>( underlineID, this, TQ_SLOT(underline()) );
 
     isBold = FALSE;
     isUnderline = FALSE;
-<a name="x1880"></a>    options-&gt;<a href="ntqpopupmenu.html#setCheckable">setCheckable</a>( TRUE );
+<a name="x1880"></a>    options-&gt;<a href="tqpopupmenu.html#setCheckable">setCheckable</a>( TRUE );
 
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a> *help = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( this );
+    <a href="tqpopupmenu.html">TQPopupMenu</a> *help = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
     <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( help );
-    help-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;About", this, TQ_SLOT(about()), CTRL+Key_H );
-    help-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "About &amp;TQt", this, TQ_SLOT(aboutTQt()) );
+    help-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;About", this, TQ_SLOT(about()), CTRL+Key_H );
+    help-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "About &amp;TQt", this, TQ_SLOT(aboutTQt()) );
 
     // If we used a TQMainWindow we could use its built-in menuBar().
-    menu = new <a href="ntqmenubar.html">TQMenuBar</a>( this );
+    menu = new <a href="tqmenubar.html">TQMenuBar</a>( this );
     <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( menu );
-    menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;File", file );
-    menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Edit", edit );
-    menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Options", options );
-    menu-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
-    menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Help", help );
-<a name="x1867"></a>    menu-&gt;<a href="ntqmenubar.html#setSeparator">setSeparator</a>( TQMenuBar::InWindowsStyle );
+    menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;File", file );
+    menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Edit", edit );
+    menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Options", options );
+    menu-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
+    menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Help", help );
+<a name="x1867"></a>    menu-&gt;<a href="tqmenubar.html#setSeparator">setSeparator</a>( TQMenuBar::InWindowsStyle );
 
 
     <a href="ntqlabel.html">TQLabel</a> *msg = new <a href="ntqlabel.html">TQLabel</a>( this );
@@ -316,22 +316,22 @@ private:
 
 <a name="x1881"></a>void MenuExample::<a href="tqwidget.html#contextMenuEvent">contextMenuEvent</a>( <a href="qcontextmenuevent.html">TQContextMenuEvent</a> * )
 {
-    <a href="ntqpopupmenu.html">TQPopupMenu</a>* contextMenu = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( this );
+    <a href="tqpopupmenu.html">TQPopupMenu</a>* contextMenu = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
     <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( contextMenu );
     <a href="ntqlabel.html">TQLabel</a> *caption = new <a href="ntqlabel.html">TQLabel</a>( "&lt;font color=darkblue&gt;&lt;u&gt;&lt;b&gt;"
         "Context Menu&lt;/b&gt;&lt;/u&gt;&lt;/font&gt;", this );
     caption-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignCenter );
-    contextMenu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( caption );
-    contextMenu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;New",  this, TQ_SLOT(news()), CTRL+Key_N );
-    contextMenu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Open...", this, TQ_SLOT(open()), CTRL+Key_O );
-    contextMenu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Save", this, TQ_SLOT(save()), CTRL+Key_S );
-    <a href="ntqpopupmenu.html">TQPopupMenu</a> *submenu = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( this );
+    contextMenu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( caption );
+    contextMenu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;New",  this, TQ_SLOT(news()), CTRL+Key_N );
+    contextMenu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Open...", this, TQ_SLOT(open()), CTRL+Key_O );
+    contextMenu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Save", this, TQ_SLOT(save()), CTRL+Key_S );
+    <a href="tqpopupmenu.html">TQPopupMenu</a> *submenu = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
     <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( submenu );
-    submenu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Print to printer", this, TQ_SLOT(printer()) );
-    submenu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "Print to &amp;file", this, TQ_SLOT(file()) );
-    submenu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "Print to fa&amp;x", this, TQ_SLOT(fax()) );
-    contextMenu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( "&amp;Print", submenu );
-<a name="x1878"></a><a name="x1859"></a>    contextMenu-&gt;<a href="ntqpopupmenu.html#exec">exec</a>( TQCursor::<a href="ntqcursor.html#pos">pos</a>() );
+    submenu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Print to printer", this, TQ_SLOT(printer()) );
+    submenu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "Print to &amp;file", this, TQ_SLOT(file()) );
+    submenu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "Print to fa&amp;x", this, TQ_SLOT(fax()) );
+    contextMenu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Print", submenu );
+<a name="x1878"></a><a name="x1859"></a>    contextMenu-&gt;<a href="tqpopupmenu.html#exec">exec</a>( TQCursor::<a href="ntqcursor.html#pos">pos</a>() );
     delete contextMenu;
 }
 
@@ -377,8 +377,8 @@ void <a name="f508"></a>MenuExample::normal()
     isUnderline = FALSE;
     <a href="ntqfont.html">TQFont</a> font;
 <a name="x1865"></a>    label-&gt;<a href="ntqlabel.html#setFont">setFont</a>( font );
-<a name="x1872"></a>    menu-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>( boldID, isBold );
-    menu-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>( underlineID, isUnderline );
+<a name="x1872"></a>    menu-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( boldID, isBold );
+    menu-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( underlineID, isUnderline );
     emit explain( "Options/Normal selected" );
 }
 
@@ -390,7 +390,7 @@ void <a name="f509"></a>MenuExample::bold()
     font.<a href="ntqfont.html#setBold">setBold</a>( isBold );
     font.<a href="ntqfont.html#setUnderline">setUnderline</a>( isUnderline );
     label-&gt;<a href="ntqlabel.html#setFont">setFont</a>( font );
-    menu-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>( boldID, isBold );
+    menu-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( boldID, isBold );
     emit explain( "Options/Bold selected" );
 }
 
@@ -402,7 +402,7 @@ void <a name="f510"></a>MenuExample::underline()
     font.<a href="ntqfont.html#setBold">setBold</a>( isBold );
     font.<a href="ntqfont.html#setUnderline">setUnderline</a>( isUnderline );
     label-&gt;<a href="ntqlabel.html#setFont">setFont</a>( font );
-    menu-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>( underlineID, isUnderline );
+    menu-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( underlineID, isUnderline );
     emit explain( "Options/Underline selected" );
 }
 

@@ -49,7 +49,7 @@
 #include "ntqfont.h"
 #include "ntqfontmetrics.h"
 #include "ntqfontinfo.h"
-#include "ntqsizepolicy.h"
+#include "tqsizepolicy.h"
 #endif // QT_H
 
 #if defined(TQ_WS_X11)

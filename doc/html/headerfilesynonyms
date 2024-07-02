@@ -1,6 +1,6 @@
 qaccessibleinterface.h ntqaccessible.h
 qaccessibleobject.h ntqaccessible.h
-qactiongroup.h ntqaction.h
+tqactiongroup.h tqaction.h
 qasciicacheiterator.h ntqasciicache.h
 qasciidictiterator.h ntqasciidict.h
 tqimageconsumer.h ntqasyncimageio.h
@@ -108,7 +108,7 @@ qlistviewitemiterator.h ntqlistview.h
 qmacstyle.h qmacstyle_mac.h
 tqmapiterator.h tqmap.h
 tqmapconstiterator.h tqmap.h
-qcustommenuitem.h ntqmenudata.h
+qcustommenuitem.h tqmenudata.h
 qmetaproperty.h ntqmetaobject.h
 qmimesource.h ntqmime.h
 qmimesourcefactory.h ntqmime.h
@@ -143,7 +143,7 @@ tqtextencoder.h tqtextcodec.h
 tqtextdecoder.h tqtextcodec.h
 tqtextistream.h tqtextstream.h
 tqtextostream.h tqtextstream.h
-qtooltipgroup.h ntqtooltip.h
+tqtooltipgroup.h tqtooltip.h
 qtranslatormessage.h ntqtranslator.h
 qintvalidator.h ntqvalidator.h
 qdoublevalidator.h ntqvalidator.h

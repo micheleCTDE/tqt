@@ -42,7 +42,7 @@
 
 #if !defined(TQT_NO_STYLE_WINDOWS) || defined(QT_PLUGIN)
 
-#include "ntqpopupmenu.h"
+#include "tqpopupmenu.h"
 #include "ntqapplication.h"
 #include "ntqpainter.h"
 #include "ntqdrawutil.h" // for now
@@ -64,7 +64,7 @@
 #include "ntqcleanuphandler.h"
 #include "ntqdockwindow.h"
 #include "tqobjectlist.h"
-#include "ntqmenubar.h"
+#include "tqmenubar.h"
 
 #include <limits.h>
 

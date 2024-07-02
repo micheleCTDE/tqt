@@ -33,12 +33,12 @@
 
 #include "domtool.h"
 
-#include <ntqsizepolicy.h>
+#include <tqsizepolicy.h>
 #include <ntqcolor.h>
 #include <ntqcursor.h>
 #include <tqdatetime.h>
 #include <ntqrect.h>
-#include <ntqsize.h>
+#include <tqsize.h>
 #include <ntqfont.h>
 #include <tqdom.h>
 

@@ -40,7 +40,7 @@
 
 #include "ntqcombobox.h"
 #ifndef TQT_NO_COMBOBOX
-#include "ntqpopupmenu.h"
+#include "tqpopupmenu.h"
 #include "ntqlistbox.h"
 #include "ntqpainter.h"
 #include "ntqdrawutil.h"

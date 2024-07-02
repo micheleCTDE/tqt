@@ -504,10 +504,10 @@ Inherited by QMultiLineEdit, TQTextBrowser, and TQTextView.
 .BI "TQTextCursor * \fBtextCursor\fR () const"
 .br
 .ti -1c
-.BI "virtual QPopupMenu * \fBcreatePopupMenu\fR ( const QPoint & pos )"
+.BI "virtual TQPopupMenu * \fBcreatePopupMenu\fR ( const QPoint & pos )"
 .br
 .ti -1c
-.BI "virtual QPopupMenu * createPopupMenu ()  \fI(obsolete)\fR"
+.BI "virtual TQPopupMenu * createPopupMenu ()  \fI(obsolete)\fR"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -835,11 +835,11 @@ When text is selected this signal will be emitted with \fIyes\fR set to TRUE. If
 If \fIyes\fR is TRUE then copy() can be used to copy the selection to the clipboard. If \fIyes\fR is FALSE then copy() does nothing.
 .PP
 See also selectionChanged().
-.SH "QPopupMenu * TQTextEdit::createPopupMenu ( const QPoint & pos )\fC [virtual protected]\fR"
+.SH "TQPopupMenu * TQTextEdit::createPopupMenu ( const QPoint & pos )\fC [virtual protected]\fR"
 This function is called to create a right mouse button popup menu at the document position \fIpos\fR. If you want to create a custom popup menu, reimplement this function and return the created popup menu. Ownership of the popup menu is transferred to the caller.
 .PP
-\fBWarning:\fR The QPopupMenu ID values 0-7 are reserved, and they map to the standard operations. When inserting items into your custom popup menu, be sure to specify ID values larger than 7.
-.SH "QPopupMenu * TQTextEdit::createPopupMenu ()\fC [virtual protected]\fR"
+\fBWarning:\fR The TQPopupMenu ID values 0-7 are reserved, and they map to the standard operations. When inserting items into your custom popup menu, be sure to specify ID values larger than 7.
+.SH "TQPopupMenu * TQTextEdit::createPopupMenu ()\fC [virtual protected]\fR"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 \fBThis function is obsolete.\fR It is provided to keep old source working. We strongly advise against using it in new code.

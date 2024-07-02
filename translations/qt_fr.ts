@@ -1289,7 +1289,7 @@ en
     </message>
 </context>
 <context>
-    <name>QMainWindow</name>
+    <name>TQMainWindow</name>
     <message>
         <source>Line up</source>
         <translation>Aligner</translation>
@@ -1300,7 +1300,7 @@ en
     </message>
 </context>
 <context>
-    <name>QMenuBar</name>
+    <name>TQMenuBar</name>
     <message>
         <source>About</source>
         <translation>À propos</translation>
@@ -1813,7 +1813,7 @@ en
     </message>
 </context>
 <context>
-    <name>QToolBar</name>
+    <name>TQToolBar</name>
     <message>
         <source>More...</source>
         <translation>Reste...</translation>
@@ -1909,7 +1909,7 @@ en
     </message>
 </context>
 <context>
-    <name>QWorkspace</name>
+    <name>TQWorkspace</name>
     <message>
         <source>&amp;Restore</source>
         <translation>&amp;Restaurer</translation>

@@ -42,7 +42,7 @@
 
 #if !defined(TQT_NO_STYLE_SGI) || defined(QT_PLUGIN)
 
-#include "ntqpopupmenu.h"
+#include "tqpopupmenu.h"
 #include "ntqapplication.h"
 #include "ntqbutton.h"
 #include "ntqpainter.h"
@@ -55,9 +55,9 @@
 #include "ntqcombobox.h"
 #include "ntqslider.h"
 #include "tqtextedit.h"
-#include "ntqtoolbar.h"
+#include "tqtoolbar.h"
 #include "ntqlineedit.h"
-#include "ntqmenubar.h"
+#include "tqmenubar.h"
 #include <limits.h>
 
 #ifndef TQT_NO_SLIDER

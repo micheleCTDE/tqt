@@ -10,7 +10,7 @@
 #ifndef THEMES_H
 #define THEMES_H
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <ntqfont.h>
 
 class TQTabWidget;

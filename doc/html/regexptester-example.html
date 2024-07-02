@@ -76,7 +76,7 @@ public:
     <a href="ntqpushbutton.html">TQPushButton</a> *executePushButton;
     <a href="ntqpushbutton.html">TQPushButton</a> *copyPushButton;
     <a href="ntqpushbutton.html">TQPushButton</a> *quitPushButton;
-    <a href="ntqstatusbar.html">TQStatusBar</a> *statusBar;
+    <a href="tqstatusbar.html">TQStatusBar</a> *statusBar;
 
 public slots:
     void copy();
@@ -99,7 +99,7 @@ private:
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="qregexp-h.html">ntqregexp.h</a>&gt;
-#include &lt;<a href="qstatusbar-h.html">ntqstatusbar.h</a>&gt;
+#include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 #include &lt;<a href="qtable-h.html">ntqtable.h</a>&gt;
 
 #include "regexptester.h"
@@ -133,7 +133,7 @@ private:
 <a name="x2484"></a>    executePushButton-&gt;<a href="ntqpushbutton.html#setDefault">setDefault</a>(true);
     copyPushButton = new <a href="ntqpushbutton.html">TQPushButton</a>(this);
     quitPushButton = new <a href="ntqpushbutton.html">TQPushButton</a>(this);
-    statusBar = new <a href="ntqstatusbar.html">TQStatusBar</a>(this);
+    statusBar = new <a href="tqstatusbar.html">TQStatusBar</a>(this);
 
     <a href="qgridlayout.html">TQGridLayout</a> *gridLayout = new <a href="qgridlayout.html">TQGridLayout</a>(2, 2, 6);
     gridLayout-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>(regexLabel, 0, 0);
@@ -181,7 +181,7 @@ void <a name="f557"></a>RegexpTester::execute()
         bool wildcard = wildcardCheckBox-&gt;<a href="ntqcheckbox.html#isChecked">isChecked</a>();
 <a name="x2493"></a>        re.<a href="ntqregexp.html#setWildcard">setWildcard</a>(wildcard);
 <a name="x2487"></a>        if (!re.<a href="ntqregexp.html#isValid">isValid</a>()) {
-<a name="x2494"></a>            statusBar-&gt;<a href="ntqstatusbar.html#message">message</a>(<a href="tqobject.html#tr">tr</a>("Invalid <a href="ntqregexp.html#regular-expression">regular expression</a>: %1")
+<a name="x2494"></a>            statusBar-&gt;<a href="tqstatusbar.html#message">message</a>(<a href="tqobject.html#tr">tr</a>("Invalid <a href="ntqregexp.html#regular-expression">regular expression</a>: %1")
 <a name="x2486"></a>                                .arg(re.<a href="ntqregexp.html#errorString">errorString</a>()));
             return;
         }
@@ -234,11 +234,11 @@ void <a name="f557"></a>RegexpTester::execute()
 <a name="x2498"></a>        resultTable-&gt;<a href="ntqtable.html#adjustColumn">adjustColumn</a>(0);
         resultTable-&gt;<a href="ntqtable.html#adjustColumn">adjustColumn</a>(1);
         resultTable-&gt;<a href="ntqtable.html#adjustColumn">adjustColumn</a>(2);
-        statusBar-&gt;<a href="ntqstatusbar.html#message">message</a>(<a href="tqobject.html#tr">tr</a>("Executed \"%1\" on \"%2\"")
+        statusBar-&gt;<a href="tqstatusbar.html#message">message</a>(<a href="tqobject.html#tr">tr</a>("Executed \"%1\" on \"%2\"")
                                 .arg(escaped).arg(text));
     }
     else
-        statusBar-&gt;<a href="ntqstatusbar.html#message">message</a>(<a href="tqobject.html#tr">tr</a>("A regular expression and a text must be given"));
+        statusBar-&gt;<a href="tqstatusbar.html#message">message</a>(<a href="tqobject.html#tr">tr</a>("A regular expression and a text must be given"));
 }
 
 void <a name="f558"></a>RegexpTester::copy()
@@ -250,7 +250,7 @@ void <a name="f558"></a>RegexpTester::copy()
 <a name="x2476"></a>        cb-&gt;<a href="ntqclipboard.html#setText">setText</a>(escaped, TQClipboard::Clipboard);
 <a name="x2477"></a>        if (cb-&gt;<a href="ntqclipboard.html#supportsSelection">supportsSelection</a>())
             cb-&gt;<a href="ntqclipboard.html#setText">setText</a>(escaped, TQClipboard::Selection);
-        statusBar-&gt;<a href="ntqstatusbar.html#message">message</a>(<a href="tqobject.html#tr">tr</a>("Copied \"%1\" to the clipboard")
+        statusBar-&gt;<a href="tqstatusbar.html#message">message</a>(<a href="tqobject.html#tr">tr</a>("Copied \"%1\" to the clipboard")
                                 .arg(escaped));
     }
 }

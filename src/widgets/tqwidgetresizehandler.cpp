@@ -44,7 +44,7 @@
 #include "ntqframe.h"
 #include "ntqapplication.h"
 #include "ntqcursor.h"
-#include "ntqsizegrip.h"
+#include "tqsizegrip.h"
 #if defined(TQ_WS_WIN)
 #include "qt_windows.h"
 #endif

@@ -39,12 +39,12 @@ body { background: #ffffff; color: black; }
 <p> <pre>#ifndef MAINWINDOW_H
 #define MAINWINDOW_H
 
-#include &lt;<a href="qmainwindow-h.html">ntqmainwindow.h</a>&gt;
+#include &lt;<a href="tqmainwindow-h.html">tqmainwindow.h</a>&gt;
 
 
 class TQMotifWidget;
 
-class MainWindow : public <a href="ntqmainwindow.html">TQMainWindow</a>
+class MainWindow : public <a href="tqmainwindow.html">TQMainWindow</a>
 {
 public:
     MainWindow();
@@ -82,9 +82,9 @@ int main( int argc, char **argv )
 <p> <pre>#include "mainwindow.h"
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qmenubar-h.html">ntqmenubar.h</a>&gt;
-#include &lt;<a href="qpopupmenu-h.html">ntqpopupmenu.h</a>&gt;
-#include &lt;<a href="qstatusbar-h.html">ntqstatusbar.h</a>&gt;
+#include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
+#include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
+#include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 
 #include &lt;<a href="qmotifwidget-h.html">qmotifwidget.h</a>&gt;
 
@@ -94,13 +94,13 @@ int main( int argc, char **argv )
 
 
 <a name="f563"></a>MainWindow::MainWindow()
-    : <a href="ntqmainwindow.html">TQMainWindow</a>( 0, "mainwindow" )
+    : <a href="tqmainwindow.html">TQMainWindow</a>( 0, "mainwindow" )
 {
-    <a href="ntqpopupmenu.html">TQPopupMenu</a> *filemenu = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( this );
-    filemenu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>( <a href="tqobject.html#tr">tr</a>("&amp;Quit"), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    <a href="tqpopupmenu.html">TQPopupMenu</a> *filemenu = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
+    filemenu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( <a href="tqobject.html#tr">tr</a>("&amp;Quit"), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
 
-    <a href="ntqmainwindow.html#menuBar">menuBar</a>()-&gt;insertItem( <a href="tqobject.html#tr">tr</a>("&amp;File"), filemenu );
-    <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( <a href="tqobject.html#tr">tr</a>("This is a TQMainWindow with an XmText widget.") );
+    <a href="tqmainwindow.html#menuBar">menuBar</a>()-&gt;insertItem( <a href="tqobject.html#tr">tr</a>("&amp;File"), filemenu );
+    <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( <a href="tqobject.html#tr">tr</a>("This is a TQMainWindow with an XmText widget.") );
 
     customwidget =
         new <a href="qmotifwidget.html">TQMotifWidget</a>( this, xmFormWidgetClass, NULL, 0, "form" );
@@ -129,7 +129,7 @@ int main( int argc, char **argv )
     XtManageChild( texteditor );
     XtManageChild( button );
 
-    <a href="ntqmainwindow.html#setCentralWidget">setCentralWidget</a>( customwidget );
+    <a href="tqmainwindow.html#setCentralWidget">setCentralWidget</a>( customwidget );
 
     <a href="tqwidget.html#resize">resize</a>( 400, 600 );
 }

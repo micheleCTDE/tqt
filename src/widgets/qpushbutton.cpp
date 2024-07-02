@@ -46,10 +46,10 @@
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
 #include "ntqbitmap.h"
-#include "ntqpopupmenu.h"
+#include "tqpopupmenu.h"
 #include "ntqguardedptr.h"
 #include "ntqapplication.h"
-#include "ntqtoolbar.h"
+#include "tqtoolbar.h"
 #include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"

@@ -6,7 +6,7 @@
 #include <ntqlayout.h>
 #include <ntqpushbutton.h>
 #include <ntqregexp.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include <ntqtable.h>
 
 #include "regexptester.h"

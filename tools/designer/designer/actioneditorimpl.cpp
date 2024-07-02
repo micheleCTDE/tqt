@@ -40,14 +40,14 @@
 #include "hierarchyview.h"
 #include "formfile.h"
 
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqlineedit.h>
 #include <ntqlabel.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include <ntqlistview.h>
 #include <ntqcheckbox.h>
 #include <ntqpushbutton.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <tqobjectlist.h>
 
 ActionEditor::ActionEditor( TQWidget* parent,  const char* name, WFlags fl )

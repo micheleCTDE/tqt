@@ -827,13 +827,13 @@ void Uic::createFormImpl( const TQDomElement &e )
     }
 
     out << "#include <ntqlayout.h>" << endl;
-    out << "#include <ntqtooltip.h>" << endl;
+    out << "#include <tqtooltip.h>" << endl;
     out << "#include <ntqwhatsthis.h>" << endl;
     if ( objClass == "TQMainWindow" ) {
-	out << "#include <ntqaction.h>" << endl;
-	out << "#include <ntqmenubar.h>" << endl;
-	out << "#include <ntqpopupmenu.h>" << endl;
-	out << "#include <ntqtoolbar.h>" << endl;
+	out << "#include <tqaction.h>" << endl;
+	out << "#include <tqmenubar.h>" << endl;
+	out << "#include <tqpopupmenu.h>" << endl;
+	out << "#include <tqtoolbar.h>" << endl;
     }
 
     // find out what images are required

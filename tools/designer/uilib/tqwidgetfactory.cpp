@@ -45,7 +45,7 @@
 #include <domtool.h>
 #include <uib.h>
 #include <ntqapplication.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 #include <ntqwhatsthis.h>
 #include <tqobjectlist.h>
 #include <private/qpluginmanager_p.h>
@@ -60,7 +60,7 @@
 
 // include all TQt widgets we support
 #include <ntqpushbutton.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include <ntqcheckbox.h>
 #include <ntqradiobutton.h>
 #include <ntqgroupbox.h>
@@ -89,15 +89,15 @@
 #include <ntqslider.h>
 #include <ntqframe.h>
 #include <tqwidgetstack.h>
-#include <ntqtoolbox.h>
+#include <tqtoolbox.h>
 #include <tqtextedit.h>
 #include <ntqscrollbar.h>
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <ntqsplitter.h>
-#include <ntqaction.h>
-#include <ntqpopupmenu.h>
-#include <ntqmenubar.h>
-#include <ntqpopupmenu.h>
+#include <tqaction.h>
+#include <tqpopupmenu.h>
+#include <tqmenubar.h>
+#include <tqpopupmenu.h>
 #include <tqdatetimeedit.h>
 #include <ntqvbox.h>
 #include <ntqhbox.h>

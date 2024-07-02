@@ -9,9 +9,9 @@
 
 #include <ntqaccel.h>
 #include <ntqapplication.h>
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqmessagebox.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 
 MainWindow::MainWindow( TQWidget *parent, const char *name )
     : TQMainWindow( parent, name )

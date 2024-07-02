@@ -42,7 +42,7 @@
 #define TQRECT_H
 
 #ifndef QT_H
-#include "ntqsize.h"
+#include "tqsize.h"
 #endif // QT_H
 
 #if defined(topLeft)

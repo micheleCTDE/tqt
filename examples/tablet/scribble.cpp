@@ -13,10 +13,10 @@
 #include <ntqapplication.h>
 #include <ntqevent.h>
 #include <ntqpainter.h>
-#include <ntqtoolbar.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbar.h>
+#include <tqtoolbutton.h>
 #include <ntqspinbox.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 #include <ntqrect.h>
 #include <ntqpoint.h>
 #include <ntqcolordialog.h>
@@ -24,7 +24,7 @@
 #include <ntqcursor.h>
 #include <tqimage.h>
 #include <tqstrlist.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqintdict.h>
 
 

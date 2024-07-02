@@ -34,7 +34,7 @@
 #ifndef DEFS_H
 #define DEFS_H
 
-#include <ntqsizepolicy.h>
+#include <tqsizepolicy.h>
 #include <tqstring.h>
 
 #define POINTER_TOOL 32000

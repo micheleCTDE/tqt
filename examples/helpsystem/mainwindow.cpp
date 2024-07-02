@@ -10,13 +10,13 @@
 #include <ntqapplication.h>
 #include <ntqassistantclient.h>
 #include <ntqfiledialog.h>
-#include <ntqmenubar.h>
-#include <ntqpopupmenu.h>
-#include <ntqstatusbar.h>
+#include <tqmenubar.h>
+#include <tqpopupmenu.h>
+#include <tqstatusbar.h>
 #include <ntqtable.h>
-#include <ntqtoolbar.h>
-#include <ntqtoolbutton.h>
-#include <ntqtooltip.h>
+#include <tqtoolbar.h>
+#include <tqtoolbutton.h>
+#include <tqtooltip.h>
 
 #include "mainwindow.h"
 #include "tooltip.h"

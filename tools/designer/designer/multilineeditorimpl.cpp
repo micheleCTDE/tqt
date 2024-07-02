@@ -43,9 +43,9 @@
 #include <./private/qrichtext_p.h>
 #include <ntqpushbutton.h>
 #include <ntqlayout.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include <ntqapplication.h>
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqmetaobject.h>
 
 ToolBarItem::ToolBarItem( TQWidget *parent, TQWidget *toolBar,

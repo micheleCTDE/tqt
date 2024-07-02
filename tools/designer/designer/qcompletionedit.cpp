@@ -33,7 +33,7 @@
 
 #include "qcompletionedit.h"
 #include <ntqlistbox.h>
-#include <ntqsizegrip.h>
+#include <tqsizegrip.h>
 #include <ntqapplication.h>
 #include <ntqvbox.h>
 

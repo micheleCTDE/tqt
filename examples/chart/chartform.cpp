@@ -3,24 +3,24 @@
 #include "optionsform.h"
 #include "setdataform.h"
 
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqapplication.h>
 #include <ntqcombobox.h>
 #include <ntqfile.h>
 #include <ntqfiledialog.h>
 #include <ntqfont.h>
 #include <ntqfontdialog.h>
-#include <ntqmenubar.h>
+#include <tqmenubar.h>
 #include <ntqmessagebox.h>
 #include <ntqpixmap.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqprinter.h>
 #include <ntqradiobutton.h>
 #include <ntqsettings.h>
 #include <ntqspinbox.h>
-#include <ntqstatusbar.h>
-#include <ntqtoolbar.h>
-#include <ntqtoolbutton.h>
+#include <tqstatusbar.h>
+#include <tqtoolbar.h>
+#include <tqtoolbutton.h>
 
 #include "images/file_new.xpm"
 #include "images/file_open.xpm"

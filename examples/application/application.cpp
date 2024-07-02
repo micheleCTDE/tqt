@@ -11,14 +11,14 @@
 
 #include <tqimage.h>
 #include <ntqpixmap.h>
-#include <ntqtoolbar.h>
-#include <ntqtoolbutton.h>
-#include <ntqpopupmenu.h>
-#include <ntqmenubar.h>
+#include <tqtoolbar.h>
+#include <tqtoolbutton.h>
+#include <tqpopupmenu.h>
+#include <tqmenubar.h>
 #include <tqtextedit.h>
 #include <ntqfile.h>
 #include <ntqfiledialog.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include <ntqmessagebox.h>
 #include <ntqprinter.h>
 #include <ntqapplication.h>

@@ -1188,7 +1188,7 @@ a
     </message>
   </context>
   <context>
-    <name>QMainWindow</name>
+    <name>TQMainWindow</name>
     <message>
       <source>Line up</source>
       <translation>Alínia</translation>
@@ -1199,7 +1199,7 @@ a
     </message>
   </context>
   <context>
-    <name>QMenuBar</name>
+    <name>TQMenuBar</name>
     <message>
       <source>About</source>
       <translation>Quant a</translation>
@@ -1696,7 +1696,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QToolBar</name>
+    <name>TQToolBar</name>
     <message>
       <source>More...</source>
       <translation>Més...</translation>
@@ -1772,7 +1772,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QWorkspace</name>
+    <name>TQWorkspace</name>
     <message>
       <source>&amp;Restore</source>
       <translation>&amp;Restaura</translation>

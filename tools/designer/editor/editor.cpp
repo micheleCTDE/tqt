@@ -37,7 +37,7 @@
 #include <private/qrichtext_p.h>
 #include "conf.h"
 #include <ntqapplication.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqaccel.h>
 
 Editor::Editor( const TQString &fn, TQWidget *parent, const char *name )

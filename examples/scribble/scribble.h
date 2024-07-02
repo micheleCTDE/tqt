@@ -10,7 +10,7 @@
 #ifndef SCRIBBLE_H
 #define SCRIBBLE_H
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <ntqpen.h>
 #include <ntqpoint.h>
 #include <ntqpixmap.h>

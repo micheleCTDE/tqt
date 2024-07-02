@@ -22,12 +22,12 @@
 #include <ntqheader.h>
 #include <ntqevent.h>
 #include <ntqpainter.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqpushbutton.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include <ntqfile.h>
 #include <tqtextstream.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 
 #include <stdlib.h>
 

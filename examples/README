@@ -19,9 +19,9 @@ action
     A single document interface application example with a menu bar,
     tool bar and status bar that provides simple text editing.
     It shows how to implement a typical modern application, how to
-    create a QMainWindow subclass, and how to create actions that can
-    be assigned to menus (QPopupMenu) and toolbars (QToolBar) using
-    QAction. It also shows how to print using QSimpleRichText.
+    create a TQMainWindow subclass, and how to create actions that can
+    be assigned to menus (TQPopupMenu) and toolbars (TQToolBar) using
+    TQAction. It also shows how to print using QSimpleRichText.
 
 addressbook [obsolete]
 
@@ -35,7 +35,7 @@ buttongroups
     This examples shows different types of group boxes (QButtonGroup,
     and QGroupBox), and different kinds of buttons (QCheckBox,
     QRadioButton, and QPushButton). It also shows how to add a
-    QPopupMenu to a button.
+    TQPopupMenu to a button.
 
 canvas
     This examples demonstrates many of TQCanvasView's facilities, but
@@ -113,8 +113,8 @@ fileiconview
     a widget derived from TQIconView to display the current directory.
     It uses the DirectoryView widget from the dirview example to
     display the directory tree.
-    It also shows how to add a QComboBox to a QToolBar and how to
-    implement a context menu using QPopupMenu.
+    It also shows how to add a QComboBox to a TQToolBar and how to
+    implement a context menu using TQPopupMenu.
 
 fonts [obsolete; see the qfd example instead]
 
@@ -136,7 +136,7 @@ helpdemo
 
 helpsystem
     This example shows how to implement context-sensitive help in
-    various ways in a TQt application using QToolTip, QWhatsThis, and
+    various ways in a TQt application using TQToolTip, QWhatsThis, and
     QAssistantClient to control TQt Assistant.
 
 helpviewer
@@ -182,8 +182,8 @@ listviews
 
 mdi
     Similar to the action example, but this time using MDI (Multiple
-    Document Interface). It subclasses QMainWindow and uses the
-    QWorkspace class to provide MDI and shows how to implement an MDI
+    Document Interface). It subclasses TQMainWindow and uses the
+    TQWorkspace class to provide MDI and shows how to implement an MDI
     Window menu.
 
 menu
@@ -299,8 +299,8 @@ scribble
     with different pen colors and widths and save the result as a
     pixmap in various formats. It shows how to do drawing using a
     TQWidget subclass (rather than a TQCanvas for example). It also
-    shows how to add a QSpinBox to a QToolBar and how to implement a
-    button that pops up a menu (using QPushButton and QPopupMenu), and
+    shows how to add a QSpinBox to a TQToolBar and how to implement a
+    button that pops up a menu (using QPushButton and TQPopupMenu), and
     also how to use the QColorDialog.
 
 scrollview
@@ -373,7 +373,7 @@ tictac
 
 tooltip
     This example widget demonstrates how to use tool tips for static
-    and dynamic regions within a widget using a QToolTip subclass.
+    and dynamic regions within a widget using a TQToolTip subclass.
 
 toplevel
     This program allows you to set all the flags for a widget and then

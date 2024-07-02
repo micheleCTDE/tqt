@@ -56,7 +56,7 @@
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #include "ntqsettings.h"
-#include "ntqpopupmenu.h"
+#include "tqpopupmenu.h"
 
 #ifdef TQ_WS_MAC
 TQRgb macGetRgba( TQRgb initial, bool *ok, TQWidget *parent, const char* name );

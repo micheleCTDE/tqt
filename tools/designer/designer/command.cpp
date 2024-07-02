@@ -61,7 +61,7 @@
 #ifndef TQT_NO_TABLE
 #include <ntqtable.h>
 #endif
-#include <ntqaction.h>
+#include <tqaction.h>
 
 CommandHistory::CommandHistory( int s )
     : current( -1 ), steps( s ), savedAt( -1 )

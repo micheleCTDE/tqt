@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqobject.h"
-#include "ntqsizepolicy.h"
+#include "tqsizepolicy.h"
 #include "tqwidget.h"
 #endif // QT_H
 

@@ -41,8 +41,8 @@ example provides a taste of what can be done.
 <p> <pre>#ifndef EXAMPLE_H
 #define EXAMPLE_H
 
-#include &lt;<a href="qpopupmenu-h.html">ntqpopupmenu.h</a>&gt;
-#include &lt;<a href="qmainwindow-h.html">ntqmainwindow.h</a>&gt;
+#include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
+#include &lt;<a href="tqmainwindow-h.html">tqmainwindow.h</a>&gt;
 #include &lt;<a href="qintdict-h.html">ntqintdict.h</a>&gt;
 #include &lt;<a href="tqcanvas-h.html">tqcanvas.h</a>&gt;
 
@@ -75,7 +75,7 @@ private:
     <a href="ntqpoint.html">TQPoint</a> moving_start;
 };
 
-class Main : public <a href="ntqmainwindow.html">TQMainWindow</a> {
+class Main : public <a href="tqmainwindow.html">TQMainWindow</a> {
     TQ_OBJECT
 
 public:
@@ -123,7 +123,7 @@ private:
     <a href="tqcanvas.html">TQCanvas</a>&amp; canvas;
     FigureEditor *editor;
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a>* options;
+    <a href="tqpopupmenu.html">TQPopupMenu</a>* options;
     <a href="ntqprinter.html">TQPrinter</a>* printer;
     int dbf_id;
 };
@@ -134,10 +134,10 @@ private:
 <p> <hr>
 <p> Implementation:
 <p> <pre>#include &lt;<a href="tqdatetime-h.html">tqdatetime.h</a>&gt;
-#include &lt;<a href="qmainwindow-h.html">ntqmainwindow.h</a>&gt;
-#include &lt;<a href="qstatusbar-h.html">ntqstatusbar.h</a>&gt;
+#include &lt;<a href="tqmainwindow-h.html">tqmainwindow.h</a>&gt;
+#include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
-#include &lt;<a href="qmenubar-h.html">ntqmenubar.h</a>&gt;
+#include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
 #include &lt;<a href="qprinter-h.html">ntqprinter.h</a>&gt;
@@ -433,65 +433,65 @@ static TQImage *butterflyimg;
 static TQImage *logoimg;
 
 <a name="f625"></a>Main::Main(TQCanvas&amp; c, TQWidget* parent, const char* name, WFlags f) :
-    <a href="ntqmainwindow.html">TQMainWindow</a>(parent,name,f),
+    <a href="tqmainwindow.html">TQMainWindow</a>(parent,name,f),
     canvas(c)
 {
     editor = new FigureEditor(canvas,this);
-    <a href="ntqmenubar.html">TQMenuBar</a>* menu = <a href="ntqmainwindow.html#menuBar">menuBar</a>();
+    <a href="tqmenubar.html">TQMenuBar</a>* menu = <a href="tqmainwindow.html#menuBar">menuBar</a>();
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a>* file = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( menu );
-<a name="x2936"></a>    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Fill canvas", this, TQ_SLOT(init()), CTRL+Key_F);
-    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Erase canvas", this, TQ_SLOT(clear()), CTRL+Key_E);
-    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;New view", this, TQ_SLOT(newView()), CTRL+Key_N);
-    file-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
-    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Print...", this, TQ_SLOT(print()), CTRL+Key_P);
-    file-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
-    file-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("E&amp;xit", tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()), CTRL+Key_Q);
-    menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;File", file);
+    <a href="tqpopupmenu.html">TQPopupMenu</a>* file = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menu );
+<a name="x2936"></a>    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;Fill canvas", this, TQ_SLOT(init()), CTRL+Key_F);
+    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;Erase canvas", this, TQ_SLOT(clear()), CTRL+Key_E);
+    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;New view", this, TQ_SLOT(newView()), CTRL+Key_N);
+    file-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
+    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;Print...", this, TQ_SLOT(print()), CTRL+Key_P);
+    file-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
+    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("E&amp;xit", tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()), CTRL+Key_Q);
+    menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;File", file);
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a>* edit = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( menu );
-    edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Add &amp;Circle", this, TQ_SLOT(addCircle()), ALT+Key_C);
-    edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Add &amp;Hexagon", this, TQ_SLOT(addHexagon()), ALT+Key_H);
-    edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Add &amp;Polygon", this, TQ_SLOT(addPolygon()), ALT+Key_P);
-    edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Add Spl&amp;ine", this, TQ_SLOT(addSpline()), ALT+Key_I);
-    edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Add &amp;Text", this, TQ_SLOT(addText()), ALT+Key_T);
-    edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Add &amp;Line", this, TQ_SLOT(addLine()), ALT+Key_L);
-    edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Add &amp;Rectangle", this, TQ_SLOT(addRectangle()), ALT+Key_R);
-    edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Add &amp;Sprite", this, TQ_SLOT(addSprite()), ALT+Key_S);
-    edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Create &amp;Mesh", this, TQ_SLOT(addMesh()), ALT+Key_M );
-    edit-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Add &amp;Alpha-blended image", this, TQ_SLOT(addButterfly()), ALT+Key_A);
-    menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Edit", edit);
+    <a href="tqpopupmenu.html">TQPopupMenu</a>* edit = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menu );
+    edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Add &amp;Circle", this, TQ_SLOT(addCircle()), ALT+Key_C);
+    edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Add &amp;Hexagon", this, TQ_SLOT(addHexagon()), ALT+Key_H);
+    edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Add &amp;Polygon", this, TQ_SLOT(addPolygon()), ALT+Key_P);
+    edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Add Spl&amp;ine", this, TQ_SLOT(addSpline()), ALT+Key_I);
+    edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Add &amp;Text", this, TQ_SLOT(addText()), ALT+Key_T);
+    edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Add &amp;Line", this, TQ_SLOT(addLine()), ALT+Key_L);
+    edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Add &amp;Rectangle", this, TQ_SLOT(addRectangle()), ALT+Key_R);
+    edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Add &amp;Sprite", this, TQ_SLOT(addSprite()), ALT+Key_S);
+    edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Create &amp;Mesh", this, TQ_SLOT(addMesh()), ALT+Key_M );
+    edit-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Add &amp;Alpha-blended image", this, TQ_SLOT(addButterfly()), ALT+Key_A);
+    menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;Edit", edit);
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a>* view = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( menu );
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Enlarge", this, TQ_SLOT(enlarge()), SHIFT+CTRL+Key_Plus);
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Shr&amp;ink", this, TQ_SLOT(shrink()), SHIFT+CTRL+Key_Minus);
-    view-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Rotate clockwise", this, TQ_SLOT(rotateClockwise()), CTRL+Key_PageDown);
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Rotate &amp;counterclockwise", this, TQ_SLOT(rotateCounterClockwise()), CTRL+Key_PageUp);
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Zoom in", this, TQ_SLOT(zoomIn()), CTRL+Key_Plus);
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Zoom &amp;out", this, TQ_SLOT(zoomOut()), CTRL+Key_Minus);
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Translate left", this, TQ_SLOT(moveL()), CTRL+Key_Left);
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Translate right", this, TQ_SLOT(moveR()), CTRL+Key_Right);
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Translate up", this, TQ_SLOT(moveU()), CTRL+Key_Up);
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Translate down", this, TQ_SLOT(moveD()), CTRL+Key_Down);
-    view-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Mirror", this, TQ_SLOT(mirror()), CTRL+Key_Home);
-    menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;View", view);
+    <a href="tqpopupmenu.html">TQPopupMenu</a>* view = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menu );
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;Enlarge", this, TQ_SLOT(enlarge()), SHIFT+CTRL+Key_Plus);
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Shr&amp;ink", this, TQ_SLOT(shrink()), SHIFT+CTRL+Key_Minus);
+    view-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;Rotate clockwise", this, TQ_SLOT(rotateClockwise()), CTRL+Key_PageDown);
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Rotate &amp;counterclockwise", this, TQ_SLOT(rotateCounterClockwise()), CTRL+Key_PageUp);
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;Zoom in", this, TQ_SLOT(zoomIn()), CTRL+Key_Plus);
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Zoom &amp;out", this, TQ_SLOT(zoomOut()), CTRL+Key_Minus);
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Translate left", this, TQ_SLOT(moveL()), CTRL+Key_Left);
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Translate right", this, TQ_SLOT(moveR()), CTRL+Key_Right);
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Translate up", this, TQ_SLOT(moveU()), CTRL+Key_Up);
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Translate down", this, TQ_SLOT(moveD()), CTRL+Key_Down);
+    view-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;Mirror", this, TQ_SLOT(mirror()), CTRL+Key_Home);
+    menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;View", view);
 
-    options = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( menu );
-    dbf_id = options-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Double buffer", this, TQ_SLOT(toggleDoubleBuffer()));
-<a name="x2939"></a>    options-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>(dbf_id, TRUE);
-    menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Options",options);
+    options = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menu );
+    dbf_id = options-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("Double buffer", this, TQ_SLOT(toggleDoubleBuffer()));
+<a name="x2939"></a>    options-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>(dbf_id, TRUE);
+    menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;Options",options);
 
-    menu-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
+    menu-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
 
-    <a href="ntqpopupmenu.html">TQPopupMenu</a>* help = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( menu );
-    help-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;About", this, TQ_SLOT(help()), Key_F1);
-    help-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>(dbf_id, TRUE);
-    menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Help",help);
+    <a href="tqpopupmenu.html">TQPopupMenu</a>* help = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menu );
+    help-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;About", this, TQ_SLOT(help()), Key_F1);
+    help-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>(dbf_id, TRUE);
+    menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>("&amp;Help",help);
 
-    <a href="ntqmainwindow.html#statusBar">statusBar</a>();
+    <a href="tqmainwindow.html#statusBar">statusBar</a>();
 
-    <a href="ntqmainwindow.html#setCentralWidget">setCentralWidget</a>(editor);
+    <a href="tqmainwindow.html#setCentralWidget">setCentralWidget</a>(editor);
 
     printer = 0;
 
@@ -568,8 +568,8 @@ void <a name="f630"></a>Main::aboutTQt()
 
 void <a name="f631"></a>Main::toggleDoubleBuffer()
 {
-<a name="x2938"></a>    bool s = !options-&gt;<a href="ntqmenudata.html#isItemChecked">isItemChecked</a>(dbf_id);
-    options-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>(dbf_id,s);
+<a name="x2938"></a>    bool s = !options-&gt;<a href="tqmenudata.html#isItemChecked">isItemChecked</a>(dbf_id);
+    options-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>(dbf_id,s);
 <a name="x2911"></a>    canvas.<a href="tqcanvas.html#setDoubleBuffering">setDoubleBuffering</a>(s);
 }
 
@@ -876,9 +876,9 @@ void <a name="f654"></a>Main::addRectangle()
 
 <p> <hr>
 <p> Main:
-<p> <pre>#include &lt;<a href="qstatusbar-h.html">ntqstatusbar.h</a>&gt;
+<p> <pre>#include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
-#include &lt;<a href="qmenubar-h.html">ntqmenubar.h</a>&gt;
+#include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="tqimage-h.html">tqimage.h</a>&gt;
 

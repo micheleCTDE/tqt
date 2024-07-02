@@ -66,13 +66,13 @@ kernel {
 		  $$KERNEL_H/ntqprocess.h \
 		  $$KERNEL_H/ntqrect.h \
 		  $$KERNEL_H/ntqregion.h \
-		  $$KERNEL_H/ntqsessionmanager.h \
+		  $$KERNEL_H/tqsessionmanager.h \
 		  $$KERNEL_H/ntqsignal.h \
 		  $$KERNEL_H/ntqsignalmapper.h \
 		  $$KERNEL_H/ntqsignalslotimp.h \
-		  $$KERNEL_H/ntqsize.h \
-		  $$KERNEL_H/ntqsizegrip.h \
-		  $$KERNEL_H/ntqsizepolicy.h \
+		  $$KERNEL_H/tqsize.h \
+		  $$KERNEL_H/tqsizegrip.h \
+		  $$KERNEL_H/tqsizepolicy.h \
 		  $$KERNEL_H/ntqsocketnotifier.h \
 		  $$KERNEL_H/ntqsound.h \
 		  $$KERNEL_H/tqstyle.h \
@@ -242,8 +242,8 @@ kernel {
 		  $$KERNEL_CPP/qregion.cpp \
 		  $$KERNEL_CPP/qsignal.cpp \
 		  $$KERNEL_CPP/qsignalmapper.cpp \
-		  $$KERNEL_CPP/qsize.cpp \
-		  $$KERNEL_CPP/qsizegrip.cpp \
+		  $$KERNEL_CPP/tqsize.cpp \
+		  $$KERNEL_CPP/tqsizegrip.cpp \
 		  $$KERNEL_CPP/tqstyle.cpp \
 		  $$KERNEL_CPP/qsocketnotifier.cpp \
 		  $$KERNEL_CPP/qsound.cpp \

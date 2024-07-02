@@ -14,9 +14,9 @@
 
 // Standard TQt widgets
 
-#include <ntqtoolbar.h>
-#include <ntqmenubar.h>
-#include <ntqpopupmenu.h>
+#include <tqtoolbar.h>
+#include <tqmenubar.h>
+#include <tqpopupmenu.h>
 #include <ntqbuttongroup.h>
 #include <ntqcheckbox.h>
 #include <ntqcombobox.h>
@@ -30,11 +30,11 @@
 #include <ntqpushbutton.h>
 #include <ntqradiobutton.h>
 #include <ntqslider.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 #include <ntqspinbox.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include <ntqwhatsthis.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include <ntqvbox.h>
 #include <ntqtabbar.h>
 #include <ntqtabwidget.h>

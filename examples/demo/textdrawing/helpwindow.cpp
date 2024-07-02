@@ -8,12 +8,12 @@
 *****************************************************************************/
 
 #include "helpwindow.h"
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include <ntqpixmap.h>
-#include <ntqpopupmenu.h>
-#include <ntqmenubar.h>
-#include <ntqtoolbar.h>
-#include <ntqtoolbutton.h>
+#include <tqpopupmenu.h>
+#include <tqmenubar.h>
+#include <tqtoolbar.h>
+#include <tqtoolbutton.h>
 #include <tqiconset.h>
 #include <ntqfile.h>
 #include <tqtextstream.h>

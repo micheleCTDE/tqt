@@ -9,7 +9,7 @@
 
 #include "menu.h"
 #include <ntqcursor.h>
-#include <ntqpopupmenu.h>
+#include <tqpopupmenu.h>
 #include <ntqapplication.h>
 #include <ntqmessagebox.h>
 #include <ntqpixmap.h>

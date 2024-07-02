@@ -14,7 +14,7 @@
 #ifndef WIDGETS_H
 #define WIDGETS_H
 
-#include <ntqmainwindow.h>
+#include <tqmainwindow.h>
 #include <ntqmovie.h>
 #include <ntqlistview.h>
 class TQLabel;

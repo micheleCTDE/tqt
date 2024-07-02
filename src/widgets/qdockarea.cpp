@@ -48,7 +48,7 @@
 #include "ntqpainter.h"
 #include "tqwidgetlist.h"
 #include "tqmap.h"
-#include "ntqmainwindow.h"
+#include "tqmainwindow.h"
 
 //#define TQDOCKAREA_DEBUG
 
@@ -474,7 +474,7 @@ int TQDockAreaLayout::widthForHeight( int h ) const
     that you create a subclass of TQWidget and add your TQDockAreas to
     your subclass.
 
-    \img qmainwindow-qdockareas.png TQMainWindow's TQDockAreas
+    \img tqmainwindow-qdockareas.png TQMainWindow's TQDockAreas
 
     \target lines
     \e Lines. TQDockArea uses the concept of lines. A line is a

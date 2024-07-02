@@ -1097,7 +1097,7 @@ example:
     MyWidget* widget = new MyWidget
     ...
     QPoint p = widget->pos();	// store position
-    QSize s = widget->size();	// store size
+    TQSize s = widget->size();	// store size
     ...
     widget = new MyWidget;
     widget->resize( s ); 	// restore size

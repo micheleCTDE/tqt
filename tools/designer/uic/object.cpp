@@ -35,7 +35,7 @@
 #include "parser.h"
 #include "domtool.h"
 #include <ntqregexp.h>
-#include <ntqsizepolicy.h>
+#include <tqsizepolicy.h>
 #include <tqstringlist.h>
 #define NO_STATIC_COLORS
 #include <globaldefs.h>

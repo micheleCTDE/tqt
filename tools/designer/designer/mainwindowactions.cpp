@@ -34,18 +34,18 @@
 #include "mainwindow.h"
 
 #include <stdlib.h>
-#include <ntqaction.h>
+#include <tqaction.h>
 #include <ntqwhatsthis.h>
-#include <ntqpopupmenu.h>
-#include <ntqmenubar.h>
+#include <tqpopupmenu.h>
+#include <tqmenubar.h>
 #include <ntqlineedit.h>
-#include <ntqtooltip.h>
+#include <tqtooltip.h>
 #include <ntqapplication.h>
 #include <ntqsignalmapper.h>
 #include <tqstylefactory.h>
-#include <ntqworkspace.h>
+#include <tqworkspace.h>
 #include <ntqmessagebox.h>
-#include <ntqstatusbar.h>
+#include <tqstatusbar.h>
 #include <ntqlistbox.h>
 #include <ntqclipboard.h>
 #include <ntqcombobox.h>
@@ -79,7 +79,7 @@
 #include "dbconnectionimpl.h"
 #endif
 #include "widgetaction.h"
-#include <ntqtoolbox.h>
+#include <tqtoolbox.h>
 #include "startdialogimpl.h"
 #include "designerappiface.h"
 #include "connectiondialog.h"

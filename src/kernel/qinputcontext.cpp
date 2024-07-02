@@ -43,7 +43,7 @@
 
 #include "ntqapplication.h"
 #include "tqwidget.h"
-#include "ntqpopupmenu.h"
+#include "tqpopupmenu.h"
 
 #include <stdlib.h>
 #include <limits.h>

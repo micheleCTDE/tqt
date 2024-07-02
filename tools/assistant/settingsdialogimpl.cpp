@@ -49,7 +49,7 @@
 #include <tqptrstack.h>
 #include <ntqsettings.h>
 #include <tqtimer.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include <ntqtabwidget.h>
 #include <tqmap.h>
 

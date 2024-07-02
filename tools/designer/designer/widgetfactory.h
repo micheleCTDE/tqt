@@ -40,7 +40,7 @@
 #include <ntqintdict.h>
 #include <ntqtabwidget.h>
 #include <ntqpixmap.h>
-#include <ntqsize.h>
+#include <tqsize.h>
 #include <ntqpainter.h>
 #include <ntqevent.h>
 #include <tqobjectlist.h>
@@ -48,13 +48,13 @@
 #include <ntqwizard.h>
 #include <tqptrdict.h>
 #include <ntqpushbutton.h>
-#include <ntqtoolbutton.h>
+#include <tqtoolbutton.h>
 #include <ntqcheckbox.h>
 #include <ntqradiobutton.h>
 #include <ntqbuttongroup.h>
 #include <tqwidgetstack.h>
 #include <ntqguardedptr.h>
-#include <ntqtoolbox.h>
+#include <tqtoolbox.h>
 
 #include "metadatabase.h"
 #include "tqwidgetfactory.h"

@@ -10,10 +10,10 @@
 #include "textedit.h"
 
 #include <tqtextedit.h>
-#include <ntqaction.h>
-#include <ntqmenubar.h>
-#include <ntqpopupmenu.h>
-#include <ntqtoolbar.h>
+#include <tqaction.h>
+#include <tqmenubar.h>
+#include <tqpopupmenu.h>
+#include <tqtoolbar.h>
 #include <ntqtabwidget.h>
 #include <ntqapplication.h>
 #include <ntqfontdatabase.h>

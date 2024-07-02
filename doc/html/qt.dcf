@@ -64,71 +64,71 @@
     <section ref="qaccessibleobject-members.html" title="List of All Member Functions"/>
     <section ref="qaccessible-h.html" title="Header File"/>
 </section>
-<section ref="ntqaction.html" title="QAction Class Reference">
-    <keyword ref="ntqaction.html">QAction</keyword>
-    <keyword ref="ntqaction.html#accel">accel</keyword>
-    <keyword ref="ntqaction.html#accel-prop">accel</keyword>
-    <keyword ref="ntqaction.html#activate">activate</keyword>
-    <keyword ref="ntqaction.html#activated">activated</keyword>
-    <keyword ref="ntqaction.html#addTo">addTo</keyword>
-    <keyword ref="ntqaction.html#addedTo">addedTo</keyword>
-    <keyword ref="ntqaction.html#clearStatusText">clearStatusText</keyword>
-    <keyword ref="ntqaction.html#enabled-prop">enabled</keyword>
-    <keyword ref="ntqaction.html#iconSet">iconSet</keyword>
-    <keyword ref="ntqaction.html#iconSet-prop">iconSet</keyword>
-    <keyword ref="ntqaction.html#isEnabled">isEnabled</keyword>
-    <keyword ref="ntqaction.html#isOn">isOn</keyword>
-    <keyword ref="ntqaction.html#isToggleAction">isToggleAction</keyword>
-    <keyword ref="ntqaction.html#isVisible">isVisible</keyword>
-    <keyword ref="ntqaction.html#menuStatusText">menuStatusText</keyword>
-    <keyword ref="ntqaction.html#menuText">menuText</keyword>
-    <keyword ref="ntqaction.html#menuText-prop">menuText</keyword>
-    <keyword ref="ntqaction.html#on-prop">on</keyword>
-    <keyword ref="ntqaction.html#removeFrom">removeFrom</keyword>
-    <keyword ref="ntqaction.html#setAccel">setAccel</keyword>
-    <keyword ref="ntqaction.html#setDisabled">setDisabled</keyword>
-    <keyword ref="ntqaction.html#setEnabled">setEnabled</keyword>
-    <keyword ref="ntqaction.html#setIconSet">setIconSet</keyword>
-    <keyword ref="ntqaction.html#setMenuText">setMenuText</keyword>
-    <keyword ref="ntqaction.html#setOn">setOn</keyword>
-    <keyword ref="ntqaction.html#setStatusTip">setStatusTip</keyword>
-    <keyword ref="ntqaction.html#setText">setText</keyword>
-    <keyword ref="ntqaction.html#setToggleAction">setToggleAction</keyword>
-    <keyword ref="ntqaction.html#setToolTip">setToolTip</keyword>
-    <keyword ref="ntqaction.html#setVisible">setVisible</keyword>
-    <keyword ref="ntqaction.html#setWhatsThis">setWhatsThis</keyword>
-    <keyword ref="ntqaction.html#showStatusText">showStatusText</keyword>
-    <keyword ref="ntqaction.html#statusTip">statusTip</keyword>
-    <keyword ref="ntqaction.html#statusTip-prop">statusTip</keyword>
-    <keyword ref="ntqaction.html#text">text</keyword>
-    <keyword ref="ntqaction.html#text-prop">text</keyword>
-    <keyword ref="ntqaction.html#toggle">toggle</keyword>
-    <keyword ref="ntqaction.html#toggleAction-prop">toggleAction</keyword>
-    <keyword ref="ntqaction.html#toggled">toggled</keyword>
-    <keyword ref="ntqaction.html#toolTip">toolTip</keyword>
-    <keyword ref="ntqaction.html#toolTip-prop">toolTip</keyword>
-    <keyword ref="ntqaction.html#visible-prop">visible</keyword>
-    <keyword ref="ntqaction.html#whatsThis">whatsThis</keyword>
-    <keyword ref="ntqaction.html#whatsThis-prop">whatsThis</keyword>
-    <keyword ref="ntqaction.html#~QAction">~QAction</keyword>
-    <section ref="qaction-members.html" title="List of All Member Functions"/>
-    <section ref="qaction-h.html" title="Header File"/>
+<section ref="tqaction.html" title="TQAction Class Reference">
+    <keyword ref="tqaction.html">TQAction</keyword>
+    <keyword ref="tqaction.html#accel">accel</keyword>
+    <keyword ref="tqaction.html#accel-prop">accel</keyword>
+    <keyword ref="tqaction.html#activate">activate</keyword>
+    <keyword ref="tqaction.html#activated">activated</keyword>
+    <keyword ref="tqaction.html#addTo">addTo</keyword>
+    <keyword ref="tqaction.html#addedTo">addedTo</keyword>
+    <keyword ref="tqaction.html#clearStatusText">clearStatusText</keyword>
+    <keyword ref="tqaction.html#enabled-prop">enabled</keyword>
+    <keyword ref="tqaction.html#iconSet">iconSet</keyword>
+    <keyword ref="tqaction.html#iconSet-prop">iconSet</keyword>
+    <keyword ref="tqaction.html#isEnabled">isEnabled</keyword>
+    <keyword ref="tqaction.html#isOn">isOn</keyword>
+    <keyword ref="tqaction.html#isToggleAction">isToggleAction</keyword>
+    <keyword ref="tqaction.html#isVisible">isVisible</keyword>
+    <keyword ref="tqaction.html#menuStatusText">menuStatusText</keyword>
+    <keyword ref="tqaction.html#menuText">menuText</keyword>
+    <keyword ref="tqaction.html#menuText-prop">menuText</keyword>
+    <keyword ref="tqaction.html#on-prop">on</keyword>
+    <keyword ref="tqaction.html#removeFrom">removeFrom</keyword>
+    <keyword ref="tqaction.html#setAccel">setAccel</keyword>
+    <keyword ref="tqaction.html#setDisabled">setDisabled</keyword>
+    <keyword ref="tqaction.html#setEnabled">setEnabled</keyword>
+    <keyword ref="tqaction.html#setIconSet">setIconSet</keyword>
+    <keyword ref="tqaction.html#setMenuText">setMenuText</keyword>
+    <keyword ref="tqaction.html#setOn">setOn</keyword>
+    <keyword ref="tqaction.html#setStatusTip">setStatusTip</keyword>
+    <keyword ref="tqaction.html#setText">setText</keyword>
+    <keyword ref="tqaction.html#setToggleAction">setToggleAction</keyword>
+    <keyword ref="tqaction.html#setToolTip">setToolTip</keyword>
+    <keyword ref="tqaction.html#setVisible">setVisible</keyword>
+    <keyword ref="tqaction.html#setWhatsThis">setWhatsThis</keyword>
+    <keyword ref="tqaction.html#showStatusText">showStatusText</keyword>
+    <keyword ref="tqaction.html#statusTip">statusTip</keyword>
+    <keyword ref="tqaction.html#statusTip-prop">statusTip</keyword>
+    <keyword ref="tqaction.html#text">text</keyword>
+    <keyword ref="tqaction.html#text-prop">text</keyword>
+    <keyword ref="tqaction.html#toggle">toggle</keyword>
+    <keyword ref="tqaction.html#toggleAction-prop">toggleAction</keyword>
+    <keyword ref="tqaction.html#toggled">toggled</keyword>
+    <keyword ref="tqaction.html#toolTip">toolTip</keyword>
+    <keyword ref="tqaction.html#toolTip-prop">toolTip</keyword>
+    <keyword ref="tqaction.html#visible-prop">visible</keyword>
+    <keyword ref="tqaction.html#whatsThis">whatsThis</keyword>
+    <keyword ref="tqaction.html#whatsThis-prop">whatsThis</keyword>
+    <keyword ref="tqaction.html#~TQAction">~TQAction</keyword>
+    <section ref="tqaction-members.html" title="List of All Member Functions"/>
+    <section ref="tqaction-h.html" title="Header File"/>
 </section>
-<section ref="qactiongroup.html" title="QActionGroup Class Reference">
-    <keyword ref="qactiongroup.html">QActionGroup</keyword>
-    <keyword ref="qactiongroup.html#add">add</keyword>
-    <keyword ref="qactiongroup.html#addSeparator">addSeparator</keyword>
-    <keyword ref="qactiongroup.html#addTo">addTo</keyword>
-    <keyword ref="qactiongroup.html#exclusive-prop">exclusive</keyword>
-    <keyword ref="qactiongroup.html#isExclusive">isExclusive</keyword>
-    <keyword ref="qactiongroup.html#selected">selected</keyword>
-    <keyword ref="qactiongroup.html#setExclusive">setExclusive</keyword>
-    <keyword ref="qactiongroup.html#setUsesDropDown">setUsesDropDown</keyword>
-    <keyword ref="qactiongroup.html#usesDropDown">usesDropDown</keyword>
-    <keyword ref="qactiongroup.html#usesDropDown-prop">usesDropDown</keyword>
-    <keyword ref="qactiongroup.html#~QActionGroup">~QActionGroup</keyword>
-    <section ref="qactiongroup-members.html" title="List of All Member Functions"/>
-    <section ref="qaction-h.html" title="Header File"/>
+<section ref="tqactiongroup.html" title="TQActionGroup Class Reference">
+    <keyword ref="tqactiongroup.html">TQActionGroup</keyword>
+    <keyword ref="tqactiongroup.html#add">add</keyword>
+    <keyword ref="tqactiongroup.html#addSeparator">addSeparator</keyword>
+    <keyword ref="tqactiongroup.html#addTo">addTo</keyword>
+    <keyword ref="tqactiongroup.html#exclusive-prop">exclusive</keyword>
+    <keyword ref="tqactiongroup.html#isExclusive">isExclusive</keyword>
+    <keyword ref="tqactiongroup.html#selected">selected</keyword>
+    <keyword ref="tqactiongroup.html#setExclusive">setExclusive</keyword>
+    <keyword ref="tqactiongroup.html#setUsesDropDown">setUsesDropDown</keyword>
+    <keyword ref="tqactiongroup.html#usesDropDown">usesDropDown</keyword>
+    <keyword ref="tqactiongroup.html#usesDropDown-prop">usesDropDown</keyword>
+    <keyword ref="tqactiongroup.html#~TQActionGroup">~TQActionGroup</keyword>
+    <section ref="tqactiongroup-members.html" title="List of All Member Functions"/>
+    <section ref="tqaction-h.html" title="Header File"/>
 </section>
 <section ref="ntqapplication.html" title="QApplication Class Reference">
     <keyword ref="ntqapplication.html">QApplication</keyword>
@@ -1252,7 +1252,7 @@
     <keyword ref="qcustommenuitem.html#sizeHint">sizeHint</keyword>
     <keyword ref="qcustommenuitem.html#~QCustomMenuItem">~QCustomMenuItem</keyword>
     <section ref="qcustommenuitem-members.html" title="List of All Member Functions"/>
-    <section ref="qmenudata-h.html" title="Header File"/>
+    <section ref="tqmenudata-h.html" title="Header File"/>
 </section>
 <section ref="tqdatabrowser.html" title="TQDataBrowser Class Reference">
     <keyword ref="tqdatabrowser.html">TQDataBrowser</keyword>
@@ -4373,63 +4373,63 @@
     <section ref="qmacstyle-members.html" title="List of All Member Functions"/>
     <section ref="qmacstyle_mac-h.html" title="Header File"/>
 </section>
-<section ref="ntqmainwindow.html" title="QMainWindow Class Reference">
-    <keyword ref="ntqmainwindow.html">QMainWindow</keyword>
-    <keyword ref="ntqmainwindow.html#DockWindows">DockWindows</keyword>
-    <keyword ref="ntqmainwindow.html#addDockWindow">addDockWindow</keyword>
-    <keyword ref="ntqmainwindow.html#appropriate">appropriate</keyword>
-    <keyword ref="ntqmainwindow.html#bottomDock">bottomDock</keyword>
-    <keyword ref="ntqmainwindow.html#centralWidget">centralWidget</keyword>
-    <keyword ref="ntqmainwindow.html#childEvent">childEvent</keyword>
-    <keyword ref="ntqmainwindow.html#createDockWindowMenu">createDockWindowMenu</keyword>
-    <keyword ref="ntqmainwindow.html#customize">customize</keyword>
-    <keyword ref="ntqmainwindow.html#dockWindowPositionChanged">dockWindowPositionChanged</keyword>
-    <keyword ref="ntqmainwindow.html#dockWindows">dockWindows</keyword>
-    <keyword ref="ntqmainwindow.html#dockWindowsMovable">dockWindowsMovable</keyword>
-    <keyword ref="ntqmainwindow.html#dockWindowsMovable-prop">dockWindowsMovable</keyword>
-    <keyword ref="ntqmainwindow.html#getLocation">getLocation</keyword>
-    <keyword ref="ntqmainwindow.html#hasDockWindow">hasDockWindow</keyword>
-    <keyword ref="ntqmainwindow.html#isCustomizable">isCustomizable</keyword>
-    <keyword ref="ntqmainwindow.html#isDockEnabled">isDockEnabled</keyword>
-    <keyword ref="ntqmainwindow.html#isDockMenuEnabled">isDockMenuEnabled</keyword>
-    <keyword ref="ntqmainwindow.html#leftDock">leftDock</keyword>
-    <keyword ref="ntqmainwindow.html#lineUpDockWindows">lineUpDockWindows</keyword>
-    <keyword ref="ntqmainwindow.html#menuAboutToShow">menuAboutToShow</keyword>
-    <keyword ref="ntqmainwindow.html#menuBar">menuBar</keyword>
-    <keyword ref="ntqmainwindow.html#moveDockWindow">moveDockWindow</keyword>
-    <keyword ref="ntqmainwindow.html#opaqueMoving">opaqueMoving</keyword>
-    <keyword ref="ntqmainwindow.html#opaqueMoving-prop">opaqueMoving</keyword>
-    <keyword ref="ntqmainwindow.html#pixmapSizeChanged">pixmapSizeChanged</keyword>
-    <keyword ref="ntqmainwindow.html#removeDockWindow">removeDockWindow</keyword>
-    <keyword ref="ntqmainwindow.html#rightDock">rightDock</keyword>
-    <keyword ref="ntqmainwindow.html#setAppropriate">setAppropriate</keyword>
-    <keyword ref="ntqmainwindow.html#setCentralWidget">setCentralWidget</keyword>
-    <keyword ref="ntqmainwindow.html#setDockEnabled">setDockEnabled</keyword>
-    <keyword ref="ntqmainwindow.html#setDockMenuEnabled">setDockMenuEnabled</keyword>
-    <keyword ref="ntqmainwindow.html#setDockWindowsMovable">setDockWindowsMovable</keyword>
-    <keyword ref="ntqmainwindow.html#setMenuBar">setMenuBar</keyword>
-    <keyword ref="ntqmainwindow.html#setOpaqueMoving">setOpaqueMoving</keyword>
-    <keyword ref="ntqmainwindow.html#setStatusBar">setStatusBar</keyword>
-    <keyword ref="ntqmainwindow.html#setToolTipGroup">setToolTipGroup</keyword>
-    <keyword ref="ntqmainwindow.html#setUpLayout">setUpLayout</keyword>
-    <keyword ref="ntqmainwindow.html#setUsesBigPixmaps">setUsesBigPixmaps</keyword>
-    <keyword ref="ntqmainwindow.html#setUsesTextLabel">setUsesTextLabel</keyword>
-    <keyword ref="ntqmainwindow.html#showDockMenu">showDockMenu</keyword>
-    <keyword ref="ntqmainwindow.html#statusBar">statusBar</keyword>
-    <keyword ref="ntqmainwindow.html#toolBars">toolBars</keyword>
-    <keyword ref="ntqmainwindow.html#toolTipGroup">toolTipGroup</keyword>
-    <keyword ref="ntqmainwindow.html#topDock">topDock</keyword>
-    <keyword ref="ntqmainwindow.html#usesBigPixmaps">usesBigPixmaps</keyword>
-    <keyword ref="ntqmainwindow.html#usesBigPixmaps-prop">usesBigPixmaps</keyword>
-    <keyword ref="ntqmainwindow.html#usesTextLabel">usesTextLabel</keyword>
-    <keyword ref="ntqmainwindow.html#usesTextLabel-prop">usesTextLabel</keyword>
-    <keyword ref="ntqmainwindow.html#usesTextLabelChanged">usesTextLabelChanged</keyword>
-    <keyword ref="ntqmainwindow.html#whatsThis">whatsThis</keyword>
-    <keyword ref="ntqmainwindow.html#~QMainWindow">~QMainWindow</keyword>
-    <keyword ref="ntqmainwindow.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqmainwindow.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qmainwindow-members.html" title="List of All Member Functions"/>
-    <section ref="qmainwindow-h.html" title="Header File"/>
+<section ref="tqmainwindow.html" title="TQMainWindow Class Reference">
+    <keyword ref="tqmainwindow.html">TQMainWindow</keyword>
+    <keyword ref="tqmainwindow.html#DockWindows">DockWindows</keyword>
+    <keyword ref="tqmainwindow.html#addDockWindow">addDockWindow</keyword>
+    <keyword ref="tqmainwindow.html#appropriate">appropriate</keyword>
+    <keyword ref="tqmainwindow.html#bottomDock">bottomDock</keyword>
+    <keyword ref="tqmainwindow.html#centralWidget">centralWidget</keyword>
+    <keyword ref="tqmainwindow.html#childEvent">childEvent</keyword>
+    <keyword ref="tqmainwindow.html#createDockWindowMenu">createDockWindowMenu</keyword>
+    <keyword ref="tqmainwindow.html#customize">customize</keyword>
+    <keyword ref="tqmainwindow.html#dockWindowPositionChanged">dockWindowPositionChanged</keyword>
+    <keyword ref="tqmainwindow.html#dockWindows">dockWindows</keyword>
+    <keyword ref="tqmainwindow.html#dockWindowsMovable">dockWindowsMovable</keyword>
+    <keyword ref="tqmainwindow.html#dockWindowsMovable-prop">dockWindowsMovable</keyword>
+    <keyword ref="tqmainwindow.html#getLocation">getLocation</keyword>
+    <keyword ref="tqmainwindow.html#hasDockWindow">hasDockWindow</keyword>
+    <keyword ref="tqmainwindow.html#isCustomizable">isCustomizable</keyword>
+    <keyword ref="tqmainwindow.html#isDockEnabled">isDockEnabled</keyword>
+    <keyword ref="tqmainwindow.html#isDockMenuEnabled">isDockMenuEnabled</keyword>
+    <keyword ref="tqmainwindow.html#leftDock">leftDock</keyword>
+    <keyword ref="tqmainwindow.html#lineUpDockWindows">lineUpDockWindows</keyword>
+    <keyword ref="tqmainwindow.html#menuAboutToShow">menuAboutToShow</keyword>
+    <keyword ref="tqmainwindow.html#menuBar">menuBar</keyword>
+    <keyword ref="tqmainwindow.html#moveDockWindow">moveDockWindow</keyword>
+    <keyword ref="tqmainwindow.html#opaqueMoving">opaqueMoving</keyword>
+    <keyword ref="tqmainwindow.html#opaqueMoving-prop">opaqueMoving</keyword>
+    <keyword ref="tqmainwindow.html#pixmapSizeChanged">pixmapSizeChanged</keyword>
+    <keyword ref="tqmainwindow.html#removeDockWindow">removeDockWindow</keyword>
+    <keyword ref="tqmainwindow.html#rightDock">rightDock</keyword>
+    <keyword ref="tqmainwindow.html#setAppropriate">setAppropriate</keyword>
+    <keyword ref="tqmainwindow.html#setCentralWidget">setCentralWidget</keyword>
+    <keyword ref="tqmainwindow.html#setDockEnabled">setDockEnabled</keyword>
+    <keyword ref="tqmainwindow.html#setDockMenuEnabled">setDockMenuEnabled</keyword>
+    <keyword ref="tqmainwindow.html#setDockWindowsMovable">setDockWindowsMovable</keyword>
+    <keyword ref="tqmainwindow.html#setMenuBar">setMenuBar</keyword>
+    <keyword ref="tqmainwindow.html#setOpaqueMoving">setOpaqueMoving</keyword>
+    <keyword ref="tqmainwindow.html#setStatusBar">setStatusBar</keyword>
+    <keyword ref="tqmainwindow.html#setToolTipGroup">setToolTipGroup</keyword>
+    <keyword ref="tqmainwindow.html#setUpLayout">setUpLayout</keyword>
+    <keyword ref="tqmainwindow.html#setUsesBigPixmaps">setUsesBigPixmaps</keyword>
+    <keyword ref="tqmainwindow.html#setUsesTextLabel">setUsesTextLabel</keyword>
+    <keyword ref="tqmainwindow.html#showDockMenu">showDockMenu</keyword>
+    <keyword ref="tqmainwindow.html#statusBar">statusBar</keyword>
+    <keyword ref="tqmainwindow.html#toolBars">toolBars</keyword>
+    <keyword ref="tqmainwindow.html#toolTipGroup">toolTipGroup</keyword>
+    <keyword ref="tqmainwindow.html#topDock">topDock</keyword>
+    <keyword ref="tqmainwindow.html#usesBigPixmaps">usesBigPixmaps</keyword>
+    <keyword ref="tqmainwindow.html#usesBigPixmaps-prop">usesBigPixmaps</keyword>
+    <keyword ref="tqmainwindow.html#usesTextLabel">usesTextLabel</keyword>
+    <keyword ref="tqmainwindow.html#usesTextLabel-prop">usesTextLabel</keyword>
+    <keyword ref="tqmainwindow.html#usesTextLabelChanged">usesTextLabelChanged</keyword>
+    <keyword ref="tqmainwindow.html#whatsThis">whatsThis</keyword>
+    <keyword ref="tqmainwindow.html#~TQMainWindow">~TQMainWindow</keyword>
+    <keyword ref="tqmainwindow.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqmainwindow.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqmainwindow-members.html" title="List of All Member Functions"/>
+    <section ref="tqmainwindow-h.html" title="Header File"/>
 </section>
 <section ref="tqmap.html" title="TQMap Class Reference">
     <keyword ref="tqmap.html">TQMap</keyword>
@@ -4542,66 +4542,66 @@
     <section ref="qmemarray-members.html" title="List of All Member Functions"/>
     <section ref="qmemarray-h.html" title="Header File"/>
 </section>
-<section ref="ntqmenubar.html" title="QMenuBar Class Reference">
-    <keyword ref="ntqmenubar.html">QMenuBar</keyword>
-    <keyword ref="ntqmenubar.html#Separator">Separator</keyword>
-    <keyword ref="ntqmenubar.html#activated">activated</keyword>
-    <keyword ref="ntqmenubar.html#defaultUp-prop">defaultUp</keyword>
-    <keyword ref="ntqmenubar.html#drawContents">drawContents</keyword>
-    <keyword ref="ntqmenubar.html#heightForWidth">heightForWidth</keyword>
-    <keyword ref="ntqmenubar.html#hide">hide</keyword>
-    <keyword ref="ntqmenubar.html#highlighted">highlighted</keyword>
-    <keyword ref="ntqmenubar.html#isDefaultUp">isDefaultUp</keyword>
-    <keyword ref="ntqmenubar.html#menuContentsChanged">menuContentsChanged</keyword>
-    <keyword ref="ntqmenubar.html#menuStateChanged">menuStateChanged</keyword>
-    <keyword ref="ntqmenubar.html#setDefaultUp">setDefaultUp</keyword>
-    <keyword ref="ntqmenubar.html#setupAccelerators">setupAccelerators</keyword>
-    <keyword ref="ntqmenubar.html#show">show</keyword>
-    <keyword ref="ntqmenubar.html#~QMenuBar">~QMenuBar</keyword>
-    <section ref="qmenubar-members.html" title="List of All Member Functions"/>
-    <section ref="qmenubar-h.html" title="Header File"/>
+<section ref="tqmenubar.html" title="TQMenuBar Class Reference">
+    <keyword ref="tqmenubar.html">TQMenuBar</keyword>
+    <keyword ref="tqmenubar.html#Separator">Separator</keyword>
+    <keyword ref="tqmenubar.html#activated">activated</keyword>
+    <keyword ref="tqmenubar.html#defaultUp-prop">defaultUp</keyword>
+    <keyword ref="tqmenubar.html#drawContents">drawContents</keyword>
+    <keyword ref="tqmenubar.html#heightForWidth">heightForWidth</keyword>
+    <keyword ref="tqmenubar.html#hide">hide</keyword>
+    <keyword ref="tqmenubar.html#highlighted">highlighted</keyword>
+    <keyword ref="tqmenubar.html#isDefaultUp">isDefaultUp</keyword>
+    <keyword ref="tqmenubar.html#menuContentsChanged">menuContentsChanged</keyword>
+    <keyword ref="tqmenubar.html#menuStateChanged">menuStateChanged</keyword>
+    <keyword ref="tqmenubar.html#setDefaultUp">setDefaultUp</keyword>
+    <keyword ref="tqmenubar.html#setupAccelerators">setupAccelerators</keyword>
+    <keyword ref="tqmenubar.html#show">show</keyword>
+    <keyword ref="tqmenubar.html#~TQMenuBar">~TQMenuBar</keyword>
+    <section ref="tqmenubar-members.html" title="List of All Member Functions"/>
+    <section ref="tqmenubar-h.html" title="Header File"/>
 </section>
-<section ref="ntqmenudata.html" title="QMenuData Class Reference">
-    <keyword ref="ntqmenudata.html">QMenuData</keyword>
-    <keyword ref="ntqmenudata.html#accel">accel</keyword>
-    <keyword ref="ntqmenudata.html#activateItemAt">activateItemAt</keyword>
-    <keyword ref="ntqmenudata.html#changeItem">changeItem</keyword>
-    <keyword ref="ntqmenudata.html#changeItemIconSet">changeItemIconSet</keyword>
-    <keyword ref="ntqmenudata.html#clear">clear</keyword>
-    <keyword ref="ntqmenudata.html#connectItem">connectItem</keyword>
-    <keyword ref="ntqmenudata.html#count">count</keyword>
-    <keyword ref="ntqmenudata.html#disconnectItem">disconnectItem</keyword>
-    <keyword ref="ntqmenudata.html#findItem">findItem</keyword>
-    <keyword ref="ntqmenudata.html#iconSet">iconSet</keyword>
-    <keyword ref="ntqmenudata.html#idAt">idAt</keyword>
-    <keyword ref="ntqmenudata.html#indexOf">indexOf</keyword>
-    <keyword ref="ntqmenudata.html#insertItem">insertItem</keyword>
-    <keyword ref="ntqmenudata.html#insertSeparator">insertSeparator</keyword>
-    <keyword ref="ntqmenudata.html#isItemActive">isItemActive</keyword>
-    <keyword ref="ntqmenudata.html#isItemChecked">isItemChecked</keyword>
-    <keyword ref="ntqmenudata.html#isItemEnabled">isItemEnabled</keyword>
-    <keyword ref="ntqmenudata.html#isItemVisible">isItemVisible</keyword>
-    <keyword ref="ntqmenudata.html#itemParameter">itemParameter</keyword>
-    <keyword ref="ntqmenudata.html#menuContentsChanged">menuContentsChanged</keyword>
-    <keyword ref="ntqmenudata.html#menuDelPopup">menuDelPopup</keyword>
-    <keyword ref="ntqmenudata.html#menuInsPopup">menuInsPopup</keyword>
-    <keyword ref="ntqmenudata.html#menuStateChanged">menuStateChanged</keyword>
-    <keyword ref="ntqmenudata.html#pixmap">pixmap</keyword>
-    <keyword ref="ntqmenudata.html#removeItem">removeItem</keyword>
-    <keyword ref="ntqmenudata.html#removeItemAt">removeItemAt</keyword>
-    <keyword ref="ntqmenudata.html#setAccel">setAccel</keyword>
-    <keyword ref="ntqmenudata.html#setId">setId</keyword>
-    <keyword ref="ntqmenudata.html#setItemChecked">setItemChecked</keyword>
-    <keyword ref="ntqmenudata.html#setItemEnabled">setItemEnabled</keyword>
-    <keyword ref="ntqmenudata.html#setItemParameter">setItemParameter</keyword>
-    <keyword ref="ntqmenudata.html#setItemVisible">setItemVisible</keyword>
-    <keyword ref="ntqmenudata.html#setWhatsThis">setWhatsThis</keyword>
-    <keyword ref="ntqmenudata.html#text">text</keyword>
-    <keyword ref="ntqmenudata.html#updateItem">updateItem</keyword>
-    <keyword ref="ntqmenudata.html#whatsThis">whatsThis</keyword>
-    <keyword ref="ntqmenudata.html#~QMenuData">~QMenuData</keyword>
-    <section ref="qmenudata-members.html" title="List of All Member Functions"/>
-    <section ref="qmenudata-h.html" title="Header File"/>
+<section ref="tqmenudata.html" title="TQMenuData Class Reference">
+    <keyword ref="tqmenudata.html">TQMenuData</keyword>
+    <keyword ref="tqmenudata.html#accel">accel</keyword>
+    <keyword ref="tqmenudata.html#activateItemAt">activateItemAt</keyword>
+    <keyword ref="tqmenudata.html#changeItem">changeItem</keyword>
+    <keyword ref="tqmenudata.html#changeItemIconSet">changeItemIconSet</keyword>
+    <keyword ref="tqmenudata.html#clear">clear</keyword>
+    <keyword ref="tqmenudata.html#connectItem">connectItem</keyword>
+    <keyword ref="tqmenudata.html#count">count</keyword>
+    <keyword ref="tqmenudata.html#disconnectItem">disconnectItem</keyword>
+    <keyword ref="tqmenudata.html#findItem">findItem</keyword>
+    <keyword ref="tqmenudata.html#iconSet">iconSet</keyword>
+    <keyword ref="tqmenudata.html#idAt">idAt</keyword>
+    <keyword ref="tqmenudata.html#indexOf">indexOf</keyword>
+    <keyword ref="tqmenudata.html#insertItem">insertItem</keyword>
+    <keyword ref="tqmenudata.html#insertSeparator">insertSeparator</keyword>
+    <keyword ref="tqmenudata.html#isItemActive">isItemActive</keyword>
+    <keyword ref="tqmenudata.html#isItemChecked">isItemChecked</keyword>
+    <keyword ref="tqmenudata.html#isItemEnabled">isItemEnabled</keyword>
+    <keyword ref="tqmenudata.html#isItemVisible">isItemVisible</keyword>
+    <keyword ref="tqmenudata.html#itemParameter">itemParameter</keyword>
+    <keyword ref="tqmenudata.html#menuContentsChanged">menuContentsChanged</keyword>
+    <keyword ref="tqmenudata.html#menuDelPopup">menuDelPopup</keyword>
+    <keyword ref="tqmenudata.html#menuInsPopup">menuInsPopup</keyword>
+    <keyword ref="tqmenudata.html#menuStateChanged">menuStateChanged</keyword>
+    <keyword ref="tqmenudata.html#pixmap">pixmap</keyword>
+    <keyword ref="tqmenudata.html#removeItem">removeItem</keyword>
+    <keyword ref="tqmenudata.html#removeItemAt">removeItemAt</keyword>
+    <keyword ref="tqmenudata.html#setAccel">setAccel</keyword>
+    <keyword ref="tqmenudata.html#setId">setId</keyword>
+    <keyword ref="tqmenudata.html#setItemChecked">setItemChecked</keyword>
+    <keyword ref="tqmenudata.html#setItemEnabled">setItemEnabled</keyword>
+    <keyword ref="tqmenudata.html#setItemParameter">setItemParameter</keyword>
+    <keyword ref="tqmenudata.html#setItemVisible">setItemVisible</keyword>
+    <keyword ref="tqmenudata.html#setWhatsThis">setWhatsThis</keyword>
+    <keyword ref="tqmenudata.html#text">text</keyword>
+    <keyword ref="tqmenudata.html#updateItem">updateItem</keyword>
+    <keyword ref="tqmenudata.html#whatsThis">whatsThis</keyword>
+    <keyword ref="tqmenudata.html#~TQMenuData">~TQMenuData</keyword>
+    <section ref="tqmenudata-members.html" title="List of All Member Functions"/>
+    <section ref="tqmenudata-h.html" title="Header File"/>
 </section>
 <section ref="ntqmessagebox.html" title="QMessageBox Class Reference">
     <keyword ref="ntqmessagebox.html">QMessageBox</keyword>
@@ -5393,28 +5393,28 @@
     <section ref="qpointarray-members.html" title="List of All Member Functions"/>
     <section ref="qpointarray-h.html" title="Header File"/>
 </section>
-<section ref="ntqpopupmenu.html" title="QPopupMenu Class Reference">
-    <keyword ref="ntqpopupmenu.html">QPopupMenu</keyword>
-    <keyword ref="ntqpopupmenu.html#aboutToHide">aboutToHide</keyword>
-    <keyword ref="ntqpopupmenu.html#aboutToShow">aboutToShow</keyword>
-    <keyword ref="ntqpopupmenu.html#activated">activated</keyword>
-    <keyword ref="ntqpopupmenu.html#checkable-prop">checkable</keyword>
-    <keyword ref="ntqpopupmenu.html#columns">columns</keyword>
-    <keyword ref="ntqpopupmenu.html#drawContents">drawContents</keyword>
-    <keyword ref="ntqpopupmenu.html#drawItem">drawItem</keyword>
-    <keyword ref="ntqpopupmenu.html#exec">exec</keyword>
-    <keyword ref="ntqpopupmenu.html#highlighted">highlighted</keyword>
-    <keyword ref="ntqpopupmenu.html#idAt">idAt</keyword>
-    <keyword ref="ntqpopupmenu.html#insertTearOffHandle">insertTearOffHandle</keyword>
-    <keyword ref="ntqpopupmenu.html#isCheckable">isCheckable</keyword>
-    <keyword ref="ntqpopupmenu.html#itemHeight">itemHeight</keyword>
-    <keyword ref="ntqpopupmenu.html#popup">popup</keyword>
-    <keyword ref="ntqpopupmenu.html#setActiveItem">setActiveItem</keyword>
-    <keyword ref="ntqpopupmenu.html#setCheckable">setCheckable</keyword>
-    <keyword ref="ntqpopupmenu.html#updateItem">updateItem</keyword>
-    <keyword ref="ntqpopupmenu.html#~QPopupMenu">~QPopupMenu</keyword>
-    <section ref="qpopupmenu-members.html" title="List of All Member Functions"/>
-    <section ref="qpopupmenu-h.html" title="Header File"/>
+<section ref="tqpopupmenu.html" title="TQPopupMenu Class Reference">
+    <keyword ref="tqpopupmenu.html">TQPopupMenu</keyword>
+    <keyword ref="tqpopupmenu.html#aboutToHide">aboutToHide</keyword>
+    <keyword ref="tqpopupmenu.html#aboutToShow">aboutToShow</keyword>
+    <keyword ref="tqpopupmenu.html#activated">activated</keyword>
+    <keyword ref="tqpopupmenu.html#checkable-prop">checkable</keyword>
+    <keyword ref="tqpopupmenu.html#columns">columns</keyword>
+    <keyword ref="tqpopupmenu.html#drawContents">drawContents</keyword>
+    <keyword ref="tqpopupmenu.html#drawItem">drawItem</keyword>
+    <keyword ref="tqpopupmenu.html#exec">exec</keyword>
+    <keyword ref="tqpopupmenu.html#highlighted">highlighted</keyword>
+    <keyword ref="tqpopupmenu.html#idAt">idAt</keyword>
+    <keyword ref="tqpopupmenu.html#insertTearOffHandle">insertTearOffHandle</keyword>
+    <keyword ref="tqpopupmenu.html#isCheckable">isCheckable</keyword>
+    <keyword ref="tqpopupmenu.html#itemHeight">itemHeight</keyword>
+    <keyword ref="tqpopupmenu.html#popup">popup</keyword>
+    <keyword ref="tqpopupmenu.html#setActiveItem">setActiveItem</keyword>
+    <keyword ref="tqpopupmenu.html#setCheckable">setCheckable</keyword>
+    <keyword ref="tqpopupmenu.html#updateItem">updateItem</keyword>
+    <keyword ref="tqpopupmenu.html#~TQPopupMenu">~TQPopupMenu</keyword>
+    <section ref="tqpopupmenu-members.html" title="List of All Member Functions"/>
+    <section ref="tqpopupmenu-h.html" title="Header File"/>
 </section>
 <section ref="ntqprinter.html" title="QPrinter Class Reference">
     <keyword ref="ntqprinter.html">QPrinter</keyword>
@@ -6126,27 +6126,27 @@
     <section ref="qserversocket-members.html" title="List of All Member Functions"/>
     <section ref="qserversocket-h.html" title="Header File"/>
 </section>
-<section ref="ntqsessionmanager.html" title="QSessionManager Class Reference">
-    <keyword ref="ntqsessionmanager.html">QSessionManager</keyword>
-    <keyword ref="ntqsessionmanager.html#RestartHint">RestartHint</keyword>
-    <keyword ref="ntqsessionmanager.html#allowsErrorInteraction">allowsErrorInteraction</keyword>
-    <keyword ref="ntqsessionmanager.html#allowsInteraction">allowsInteraction</keyword>
-    <keyword ref="ntqsessionmanager.html#cancel">cancel</keyword>
-    <keyword ref="ntqsessionmanager.html#discardCommand">discardCommand</keyword>
-    <keyword ref="ntqsessionmanager.html#handle">handle</keyword>
-    <keyword ref="ntqsessionmanager.html#isPhase2">isPhase2</keyword>
-    <keyword ref="ntqsessionmanager.html#release">release</keyword>
-    <keyword ref="ntqsessionmanager.html#requestPhase2">requestPhase2</keyword>
-    <keyword ref="ntqsessionmanager.html#restartCommand">restartCommand</keyword>
-    <keyword ref="ntqsessionmanager.html#restartHint">restartHint</keyword>
-    <keyword ref="ntqsessionmanager.html#sessionId">sessionId</keyword>
-    <keyword ref="ntqsessionmanager.html#sessionKey">sessionKey</keyword>
-    <keyword ref="ntqsessionmanager.html#setDiscardCommand">setDiscardCommand</keyword>
-    <keyword ref="ntqsessionmanager.html#setManagerProperty">setManagerProperty</keyword>
-    <keyword ref="ntqsessionmanager.html#setRestartCommand">setRestartCommand</keyword>
-    <keyword ref="ntqsessionmanager.html#setRestartHint">setRestartHint</keyword>
-    <section ref="qsessionmanager-members.html" title="List of All Member Functions"/>
-    <section ref="qsessionmanager-h.html" title="Header File"/>
+<section ref="tqsessionmanager.html" title="TQSessionManager Class Reference">
+    <keyword ref="tqsessionmanager.html">TQSessionManager</keyword>
+    <keyword ref="tqsessionmanager.html#RestartHint">RestartHint</keyword>
+    <keyword ref="tqsessionmanager.html#allowsErrorInteraction">allowsErrorInteraction</keyword>
+    <keyword ref="tqsessionmanager.html#allowsInteraction">allowsInteraction</keyword>
+    <keyword ref="tqsessionmanager.html#cancel">cancel</keyword>
+    <keyword ref="tqsessionmanager.html#discardCommand">discardCommand</keyword>
+    <keyword ref="tqsessionmanager.html#handle">handle</keyword>
+    <keyword ref="tqsessionmanager.html#isPhase2">isPhase2</keyword>
+    <keyword ref="tqsessionmanager.html#release">release</keyword>
+    <keyword ref="tqsessionmanager.html#requestPhase2">requestPhase2</keyword>
+    <keyword ref="tqsessionmanager.html#restartCommand">restartCommand</keyword>
+    <keyword ref="tqsessionmanager.html#restartHint">restartHint</keyword>
+    <keyword ref="tqsessionmanager.html#sessionId">sessionId</keyword>
+    <keyword ref="tqsessionmanager.html#sessionKey">sessionKey</keyword>
+    <keyword ref="tqsessionmanager.html#setDiscardCommand">setDiscardCommand</keyword>
+    <keyword ref="tqsessionmanager.html#setManagerProperty">setManagerProperty</keyword>
+    <keyword ref="tqsessionmanager.html#setRestartCommand">setRestartCommand</keyword>
+    <keyword ref="tqsessionmanager.html#setRestartHint">setRestartHint</keyword>
+    <section ref="tqsessionmanager-members.html" title="List of All Member Functions"/>
+    <section ref="tqsessionmanager-h.html" title="Header File"/>
 </section>
 <section ref="ntqsettings.html" title="QSettings Class Reference">
     <keyword ref="ntqsettings.html">QSettings</keyword>
@@ -6221,71 +6221,71 @@
     <section ref="qsimplerichtext-members.html" title="List of All Member Functions"/>
     <section ref="qsimplerichtext-h.html" title="Header File"/>
 </section>
-<section ref="ntqsize.html" title="QSize Class Reference">
-    <keyword ref="ntqsize.html">QSize</keyword>
-    <keyword ref="ntqsize.html#ScaleMode">ScaleMode</keyword>
-    <keyword ref="ntqsize.html#boundedTo">boundedTo</keyword>
-    <keyword ref="ntqsize.html#expandedTo">expandedTo</keyword>
-    <keyword ref="ntqsize.html#height">height</keyword>
-    <keyword ref="ntqsize.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqsize.html#isNull">isNull</keyword>
-    <keyword ref="ntqsize.html#isValid">isValid</keyword>
-    <keyword ref="ntqsize.html#operator*-eq">operator*=</keyword>
-    <keyword ref="ntqsize.html#operator+-eq">operator+=</keyword>
-    <keyword ref="ntqsize.html#operator--eq">operator-=</keyword>
-    <keyword ref="ntqsize.html#operator/-eq">operator/=</keyword>
-    <keyword ref="ntqsize.html#rheight">rheight</keyword>
-    <keyword ref="ntqsize.html#rwidth">rwidth</keyword>
-    <keyword ref="ntqsize.html#scale">scale</keyword>
-    <keyword ref="ntqsize.html#setHeight">setHeight</keyword>
-    <keyword ref="ntqsize.html#setWidth">setWidth</keyword>
-    <keyword ref="ntqsize.html#transpose">transpose</keyword>
-    <keyword ref="ntqsize.html#width">width</keyword>
-    <keyword ref="ntqsize.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqsize.html#operator*">operator*</keyword>
-    <keyword ref="ntqsize.html#operator+">operator+</keyword>
-    <keyword ref="ntqsize.html#operator-">operator-</keyword>
-    <keyword ref="ntqsize.html#operator/">operator/</keyword>
-    <keyword ref="ntqsize.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqsize.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqsize.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qsize-members.html" title="List of All Member Functions"/>
-    <section ref="qsize-h.html" title="Header File"/>
+<section ref="tqsize.html" title="TQSize Class Reference">
+    <keyword ref="tqsize.html">TQSize</keyword>
+    <keyword ref="tqsize.html#ScaleMode">ScaleMode</keyword>
+    <keyword ref="tqsize.html#boundedTo">boundedTo</keyword>
+    <keyword ref="tqsize.html#expandedTo">expandedTo</keyword>
+    <keyword ref="tqsize.html#height">height</keyword>
+    <keyword ref="tqsize.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqsize.html#isNull">isNull</keyword>
+    <keyword ref="tqsize.html#isValid">isValid</keyword>
+    <keyword ref="tqsize.html#operator*-eq">operator*=</keyword>
+    <keyword ref="tqsize.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqsize.html#operator--eq">operator-=</keyword>
+    <keyword ref="tqsize.html#operator/-eq">operator/=</keyword>
+    <keyword ref="tqsize.html#rheight">rheight</keyword>
+    <keyword ref="tqsize.html#rwidth">rwidth</keyword>
+    <keyword ref="tqsize.html#scale">scale</keyword>
+    <keyword ref="tqsize.html#setHeight">setHeight</keyword>
+    <keyword ref="tqsize.html#setWidth">setWidth</keyword>
+    <keyword ref="tqsize.html#transpose">transpose</keyword>
+    <keyword ref="tqsize.html#width">width</keyword>
+    <keyword ref="tqsize.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqsize.html#operator*">operator*</keyword>
+    <keyword ref="tqsize.html#operator+">operator+</keyword>
+    <keyword ref="tqsize.html#operator-">operator-</keyword>
+    <keyword ref="tqsize.html#operator/">operator/</keyword>
+    <keyword ref="tqsize.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqsize.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqsize.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqsize-members.html" title="List of All Member Functions"/>
+    <section ref="tqsize-h.html" title="Header File"/>
 </section>
-<section ref="ntqsizegrip.html" title="QSizeGrip Class Reference">
-    <keyword ref="ntqsizegrip.html">QSizeGrip</keyword>
-    <keyword ref="ntqsizegrip.html#mouseMoveEvent">mouseMoveEvent</keyword>
-    <keyword ref="ntqsizegrip.html#mousePressEvent">mousePressEvent</keyword>
-    <keyword ref="ntqsizegrip.html#paintEvent">paintEvent</keyword>
-    <keyword ref="ntqsizegrip.html#sizeHint">sizeHint</keyword>
-    <keyword ref="ntqsizegrip.html#~QSizeGrip">~QSizeGrip</keyword>
-    <section ref="qsizegrip-members.html" title="List of All Member Functions"/>
-    <section ref="qsizegrip-h.html" title="Header File"/>
+<section ref="tqsizegrip.html" title="TQSizeGrip Class Reference">
+    <keyword ref="tqsizegrip.html">TQSizeGrip</keyword>
+    <keyword ref="tqsizegrip.html#mouseMoveEvent">mouseMoveEvent</keyword>
+    <keyword ref="tqsizegrip.html#mousePressEvent">mousePressEvent</keyword>
+    <keyword ref="tqsizegrip.html#paintEvent">paintEvent</keyword>
+    <keyword ref="tqsizegrip.html#sizeHint">sizeHint</keyword>
+    <keyword ref="tqsizegrip.html#~TQSizeGrip">~TQSizeGrip</keyword>
+    <section ref="tqsizegrip-members.html" title="List of All Member Functions"/>
+    <section ref="tqsizegrip-h.html" title="Header File"/>
 </section>
-<section ref="ntqsizepolicy.html" title="QSizePolicy Class Reference">
-    <keyword ref="ntqsizepolicy.html">QSizePolicy</keyword>
-    <keyword ref="ntqsizepolicy.html#ExpandData">ExpandData</keyword>
-    <keyword ref="ntqsizepolicy.html#SizeType">SizeType</keyword>
-    <keyword ref="ntqsizepolicy.html#expanding">expanding</keyword>
-    <keyword ref="ntqsizepolicy.html#hasHeightForWidth">hasHeightForWidth</keyword>
-    <keyword ref="ntqsizepolicy.html#horData">horData</keyword>
-    <keyword ref="ntqsizepolicy.html#horStretch">horStretch</keyword>
-    <keyword ref="ntqsizepolicy.html#mayGrowHorizontally">mayGrowHorizontally</keyword>
-    <keyword ref="ntqsizepolicy.html#mayGrowVertically">mayGrowVertically</keyword>
-    <keyword ref="ntqsizepolicy.html#mayShrinkHorizontally">mayShrinkHorizontally</keyword>
-    <keyword ref="ntqsizepolicy.html#mayShrinkVertically">mayShrinkVertically</keyword>
-    <keyword ref="ntqsizepolicy.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqsizepolicy.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqsizepolicy.html#setHeightForWidth">setHeightForWidth</keyword>
-    <keyword ref="ntqsizepolicy.html#setHorData">setHorData</keyword>
-    <keyword ref="ntqsizepolicy.html#setHorStretch">setHorStretch</keyword>
-    <keyword ref="ntqsizepolicy.html#setVerData">setVerData</keyword>
-    <keyword ref="ntqsizepolicy.html#setVerStretch">setVerStretch</keyword>
-    <keyword ref="ntqsizepolicy.html#transpose">transpose</keyword>
-    <keyword ref="ntqsizepolicy.html#verData">verData</keyword>
-    <keyword ref="ntqsizepolicy.html#verStretch">verStretch</keyword>
-    <section ref="qsizepolicy-members.html" title="List of All Member Functions"/>
-    <section ref="qsizepolicy-h.html" title="Header File"/>
+<section ref="tqsizepolicy.html" title="TQSizePolicy Class Reference">
+    <keyword ref="tqsizepolicy.html">TQSizePolicy</keyword>
+    <keyword ref="tqsizepolicy.html#ExpandData">ExpandData</keyword>
+    <keyword ref="tqsizepolicy.html#SizeType">SizeType</keyword>
+    <keyword ref="tqsizepolicy.html#expanding">expanding</keyword>
+    <keyword ref="tqsizepolicy.html#hasHeightForWidth">hasHeightForWidth</keyword>
+    <keyword ref="tqsizepolicy.html#horData">horData</keyword>
+    <keyword ref="tqsizepolicy.html#horStretch">horStretch</keyword>
+    <keyword ref="tqsizepolicy.html#mayGrowHorizontally">mayGrowHorizontally</keyword>
+    <keyword ref="tqsizepolicy.html#mayGrowVertically">mayGrowVertically</keyword>
+    <keyword ref="tqsizepolicy.html#mayShrinkHorizontally">mayShrinkHorizontally</keyword>
+    <keyword ref="tqsizepolicy.html#mayShrinkVertically">mayShrinkVertically</keyword>
+    <keyword ref="tqsizepolicy.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqsizepolicy.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqsizepolicy.html#setHeightForWidth">setHeightForWidth</keyword>
+    <keyword ref="tqsizepolicy.html#setHorData">setHorData</keyword>
+    <keyword ref="tqsizepolicy.html#setHorStretch">setHorStretch</keyword>
+    <keyword ref="tqsizepolicy.html#setVerData">setVerData</keyword>
+    <keyword ref="tqsizepolicy.html#setVerStretch">setVerStretch</keyword>
+    <keyword ref="tqsizepolicy.html#transpose">transpose</keyword>
+    <keyword ref="tqsizepolicy.html#verData">verData</keyword>
+    <keyword ref="tqsizepolicy.html#verStretch">verStretch</keyword>
+    <section ref="tqsizepolicy-members.html" title="List of All Member Functions"/>
+    <section ref="tqsizepolicy-h.html" title="Header File"/>
 </section>
 <section ref="tqsjiscodec.html" title="TQSjisCodec Class Reference">
     <keyword ref="tqsjiscodec.html">TQSjisCodec</keyword>
@@ -6922,22 +6922,22 @@
     <section ref="tqsqlselectcursor-members.html" title="List of All Member Functions"/>
     <section ref="tqsqlselectcursor-h.html" title="Header File"/>
 </section>
-<section ref="ntqstatusbar.html" title="QStatusBar Class Reference">
-    <keyword ref="ntqstatusbar.html">QStatusBar</keyword>
-    <keyword ref="ntqstatusbar.html#addWidget">addWidget</keyword>
-    <keyword ref="ntqstatusbar.html#clear">clear</keyword>
-    <keyword ref="ntqstatusbar.html#hideOrShow">hideOrShow</keyword>
-    <keyword ref="ntqstatusbar.html#isSizeGripEnabled">isSizeGripEnabled</keyword>
-    <keyword ref="ntqstatusbar.html#message">message</keyword>
-    <keyword ref="ntqstatusbar.html#messageChanged">messageChanged</keyword>
-    <keyword ref="ntqstatusbar.html#paintEvent">paintEvent</keyword>
-    <keyword ref="ntqstatusbar.html#reformat">reformat</keyword>
-    <keyword ref="ntqstatusbar.html#removeWidget">removeWidget</keyword>
-    <keyword ref="ntqstatusbar.html#setSizeGripEnabled">setSizeGripEnabled</keyword>
-    <keyword ref="ntqstatusbar.html#sizeGripEnabled-prop">sizeGripEnabled</keyword>
-    <keyword ref="ntqstatusbar.html#~QStatusBar">~QStatusBar</keyword>
-    <section ref="qstatusbar-members.html" title="List of All Member Functions"/>
-    <section ref="qstatusbar-h.html" title="Header File"/>
+<section ref="tqstatusbar.html" title="TQStatusBar Class Reference">
+    <keyword ref="tqstatusbar.html">TQStatusBar</keyword>
+    <keyword ref="tqstatusbar.html#addWidget">addWidget</keyword>
+    <keyword ref="tqstatusbar.html#clear">clear</keyword>
+    <keyword ref="tqstatusbar.html#hideOrShow">hideOrShow</keyword>
+    <keyword ref="tqstatusbar.html#isSizeGripEnabled">isSizeGripEnabled</keyword>
+    <keyword ref="tqstatusbar.html#message">message</keyword>
+    <keyword ref="tqstatusbar.html#messageChanged">messageChanged</keyword>
+    <keyword ref="tqstatusbar.html#paintEvent">paintEvent</keyword>
+    <keyword ref="tqstatusbar.html#reformat">reformat</keyword>
+    <keyword ref="tqstatusbar.html#removeWidget">removeWidget</keyword>
+    <keyword ref="tqstatusbar.html#setSizeGripEnabled">setSizeGripEnabled</keyword>
+    <keyword ref="tqstatusbar.html#sizeGripEnabled-prop">sizeGripEnabled</keyword>
+    <keyword ref="tqstatusbar.html#~TQStatusBar">~TQStatusBar</keyword>
+    <section ref="tqstatusbar-members.html" title="List of All Member Functions"/>
+    <section ref="tqstatusbar-h.html" title="Header File"/>
 </section>
 <section ref="qstoreddrag.html" title="QStoredDrag Class Reference">
     <keyword ref="qstoreddrag.html">QStoredDrag</keyword>
@@ -8015,119 +8015,119 @@
     <section ref="tqtimerevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqtoolbar.html" title="QToolBar Class Reference">
-    <keyword ref="ntqtoolbar.html">QToolBar</keyword>
-    <keyword ref="ntqtoolbar.html#addSeparator">addSeparator</keyword>
-    <keyword ref="ntqtoolbar.html#clear">clear</keyword>
-    <keyword ref="ntqtoolbar.html#label">label</keyword>
-    <keyword ref="ntqtoolbar.html#label-prop">label</keyword>
-    <keyword ref="ntqtoolbar.html#mainWindow">mainWindow</keyword>
-    <keyword ref="ntqtoolbar.html#setLabel">setLabel</keyword>
-    <keyword ref="ntqtoolbar.html#setStretchableWidget">setStretchableWidget</keyword>
-    <section ref="qtoolbar-members.html" title="List of All Member Functions"/>
-    <section ref="qtoolbar-h.html" title="Header File"/>
+<section ref="tqtoolbar.html" title="TQToolBar Class Reference">
+    <keyword ref="tqtoolbar.html">TQToolBar</keyword>
+    <keyword ref="tqtoolbar.html#addSeparator">addSeparator</keyword>
+    <keyword ref="tqtoolbar.html#clear">clear</keyword>
+    <keyword ref="tqtoolbar.html#label">label</keyword>
+    <keyword ref="tqtoolbar.html#label-prop">label</keyword>
+    <keyword ref="tqtoolbar.html#mainWindow">mainWindow</keyword>
+    <keyword ref="tqtoolbar.html#setLabel">setLabel</keyword>
+    <keyword ref="tqtoolbar.html#setStretchableWidget">setStretchableWidget</keyword>
+    <section ref="tqtoolbar-members.html" title="List of All Member Functions"/>
+    <section ref="tqtoolbar-h.html" title="Header File"/>
 </section>
-<section ref="ntqtoolbox.html" title="QToolBox Class Reference">
-    <keyword ref="ntqtoolbox.html">QToolBox</keyword>
-    <keyword ref="ntqtoolbox.html#addItem">addItem</keyword>
-    <keyword ref="ntqtoolbox.html#count">count</keyword>
-    <keyword ref="ntqtoolbox.html#count-prop">count</keyword>
-    <keyword ref="ntqtoolbox.html#currentChanged">currentChanged</keyword>
-    <keyword ref="ntqtoolbox.html#currentIndex">currentIndex</keyword>
-    <keyword ref="ntqtoolbox.html#currentIndex-prop">currentIndex</keyword>
-    <keyword ref="ntqtoolbox.html#currentItem">currentItem</keyword>
-    <keyword ref="ntqtoolbox.html#indexOf">indexOf</keyword>
-    <keyword ref="ntqtoolbox.html#insertItem">insertItem</keyword>
-    <keyword ref="ntqtoolbox.html#isItemEnabled">isItemEnabled</keyword>
-    <keyword ref="ntqtoolbox.html#item">item</keyword>
-    <keyword ref="ntqtoolbox.html#itemIconSet">itemIconSet</keyword>
-    <keyword ref="ntqtoolbox.html#itemInserted">itemInserted</keyword>
-    <keyword ref="ntqtoolbox.html#itemLabel">itemLabel</keyword>
-    <keyword ref="ntqtoolbox.html#itemRemoved">itemRemoved</keyword>
-    <keyword ref="ntqtoolbox.html#itemToolTip">itemToolTip</keyword>
-    <keyword ref="ntqtoolbox.html#removeItem">removeItem</keyword>
-    <keyword ref="ntqtoolbox.html#setCurrentIndex">setCurrentIndex</keyword>
-    <keyword ref="ntqtoolbox.html#setCurrentItem">setCurrentItem</keyword>
-    <keyword ref="ntqtoolbox.html#setItemEnabled">setItemEnabled</keyword>
-    <keyword ref="ntqtoolbox.html#setItemIconSet">setItemIconSet</keyword>
-    <keyword ref="ntqtoolbox.html#setItemLabel">setItemLabel</keyword>
-    <keyword ref="ntqtoolbox.html#setItemToolTip">setItemToolTip</keyword>
-    <section ref="qtoolbox-members.html" title="List of All Member Functions"/>
-    <section ref="qtoolbox-h.html" title="Header File"/>
+<section ref="tqtoolbox.html" title="TQToolBox Class Reference">
+    <keyword ref="tqtoolbox.html">TQToolBox</keyword>
+    <keyword ref="tqtoolbox.html#addItem">addItem</keyword>
+    <keyword ref="tqtoolbox.html#count">count</keyword>
+    <keyword ref="tqtoolbox.html#count-prop">count</keyword>
+    <keyword ref="tqtoolbox.html#currentChanged">currentChanged</keyword>
+    <keyword ref="tqtoolbox.html#currentIndex">currentIndex</keyword>
+    <keyword ref="tqtoolbox.html#currentIndex-prop">currentIndex</keyword>
+    <keyword ref="tqtoolbox.html#currentItem">currentItem</keyword>
+    <keyword ref="tqtoolbox.html#indexOf">indexOf</keyword>
+    <keyword ref="tqtoolbox.html#insertItem">insertItem</keyword>
+    <keyword ref="tqtoolbox.html#isItemEnabled">isItemEnabled</keyword>
+    <keyword ref="tqtoolbox.html#item">item</keyword>
+    <keyword ref="tqtoolbox.html#itemIconSet">itemIconSet</keyword>
+    <keyword ref="tqtoolbox.html#itemInserted">itemInserted</keyword>
+    <keyword ref="tqtoolbox.html#itemLabel">itemLabel</keyword>
+    <keyword ref="tqtoolbox.html#itemRemoved">itemRemoved</keyword>
+    <keyword ref="tqtoolbox.html#itemToolTip">itemToolTip</keyword>
+    <keyword ref="tqtoolbox.html#removeItem">removeItem</keyword>
+    <keyword ref="tqtoolbox.html#setCurrentIndex">setCurrentIndex</keyword>
+    <keyword ref="tqtoolbox.html#setCurrentItem">setCurrentItem</keyword>
+    <keyword ref="tqtoolbox.html#setItemEnabled">setItemEnabled</keyword>
+    <keyword ref="tqtoolbox.html#setItemIconSet">setItemIconSet</keyword>
+    <keyword ref="tqtoolbox.html#setItemLabel">setItemLabel</keyword>
+    <keyword ref="tqtoolbox.html#setItemToolTip">setItemToolTip</keyword>
+    <section ref="tqtoolbox-members.html" title="List of All Member Functions"/>
+    <section ref="tqtoolbox-h.html" title="Header File"/>
 </section>
-<section ref="ntqtoolbutton.html" title="QToolButton Class Reference">
-    <keyword ref="ntqtoolbutton.html">QToolButton</keyword>
-    <keyword ref="ntqtoolbutton.html#TextPosition">TextPosition</keyword>
-    <keyword ref="ntqtoolbutton.html#autoRaise">autoRaise</keyword>
-    <keyword ref="ntqtoolbutton.html#autoRaise-prop">autoRaise</keyword>
-    <keyword ref="ntqtoolbutton.html#backgroundMode-prop">backgroundMode</keyword>
-    <keyword ref="ntqtoolbutton.html#iconSet">iconSet</keyword>
-    <keyword ref="ntqtoolbutton.html#iconSet-prop">iconSet</keyword>
-    <keyword ref="ntqtoolbutton.html#on-prop">on</keyword>
-    <keyword ref="ntqtoolbutton.html#openPopup">openPopup</keyword>
-    <keyword ref="ntqtoolbutton.html#pixmap-prop">pixmap</keyword>
-    <keyword ref="ntqtoolbutton.html#popup">popup</keyword>
-    <keyword ref="ntqtoolbutton.html#popupDelay">popupDelay</keyword>
-    <keyword ref="ntqtoolbutton.html#popupDelay-prop">popupDelay</keyword>
-    <keyword ref="ntqtoolbutton.html#setAutoRaise">setAutoRaise</keyword>
-    <keyword ref="ntqtoolbutton.html#setIconSet">setIconSet</keyword>
-    <keyword ref="ntqtoolbutton.html#setOn">setOn</keyword>
-    <keyword ref="ntqtoolbutton.html#setPopup">setPopup</keyword>
-    <keyword ref="ntqtoolbutton.html#setPopupDelay">setPopupDelay</keyword>
-    <keyword ref="ntqtoolbutton.html#setTextLabel">setTextLabel</keyword>
-    <keyword ref="ntqtoolbutton.html#setTextPosition">setTextPosition</keyword>
-    <keyword ref="ntqtoolbutton.html#setToggleButton">setToggleButton</keyword>
-    <keyword ref="ntqtoolbutton.html#setUsesBigPixmap">setUsesBigPixmap</keyword>
-    <keyword ref="ntqtoolbutton.html#setUsesTextLabel">setUsesTextLabel</keyword>
-    <keyword ref="ntqtoolbutton.html#textLabel">textLabel</keyword>
-    <keyword ref="ntqtoolbutton.html#textLabel-prop">textLabel</keyword>
-    <keyword ref="ntqtoolbutton.html#textPosition">textPosition</keyword>
-    <keyword ref="ntqtoolbutton.html#textPosition-prop">textPosition</keyword>
-    <keyword ref="ntqtoolbutton.html#toggle">toggle</keyword>
-    <keyword ref="ntqtoolbutton.html#toggleButton-prop">toggleButton</keyword>
-    <keyword ref="ntqtoolbutton.html#uses3D">uses3D</keyword>
-    <keyword ref="ntqtoolbutton.html#usesBigPixmap">usesBigPixmap</keyword>
-    <keyword ref="ntqtoolbutton.html#usesBigPixmap-prop">usesBigPixmap</keyword>
-    <keyword ref="ntqtoolbutton.html#usesTextLabel">usesTextLabel</keyword>
-    <keyword ref="ntqtoolbutton.html#usesTextLabel-prop">usesTextLabel</keyword>
-    <keyword ref="ntqtoolbutton.html#~QToolButton">~QToolButton</keyword>
-    <section ref="qtoolbutton-members.html" title="List of All Member Functions"/>
-    <section ref="qtoolbutton-h.html" title="Header File"/>
+<section ref="tqtoolbutton.html" title="TQToolButton Class Reference">
+    <keyword ref="tqtoolbutton.html">TQToolButton</keyword>
+    <keyword ref="tqtoolbutton.html#TextPosition">TextPosition</keyword>
+    <keyword ref="tqtoolbutton.html#autoRaise">autoRaise</keyword>
+    <keyword ref="tqtoolbutton.html#autoRaise-prop">autoRaise</keyword>
+    <keyword ref="tqtoolbutton.html#backgroundMode-prop">backgroundMode</keyword>
+    <keyword ref="tqtoolbutton.html#iconSet">iconSet</keyword>
+    <keyword ref="tqtoolbutton.html#iconSet-prop">iconSet</keyword>
+    <keyword ref="tqtoolbutton.html#on-prop">on</keyword>
+    <keyword ref="tqtoolbutton.html#openPopup">openPopup</keyword>
+    <keyword ref="tqtoolbutton.html#pixmap-prop">pixmap</keyword>
+    <keyword ref="tqtoolbutton.html#popup">popup</keyword>
+    <keyword ref="tqtoolbutton.html#popupDelay">popupDelay</keyword>
+    <keyword ref="tqtoolbutton.html#popupDelay-prop">popupDelay</keyword>
+    <keyword ref="tqtoolbutton.html#setAutoRaise">setAutoRaise</keyword>
+    <keyword ref="tqtoolbutton.html#setIconSet">setIconSet</keyword>
+    <keyword ref="tqtoolbutton.html#setOn">setOn</keyword>
+    <keyword ref="tqtoolbutton.html#setPopup">setPopup</keyword>
+    <keyword ref="tqtoolbutton.html#setPopupDelay">setPopupDelay</keyword>
+    <keyword ref="tqtoolbutton.html#setTextLabel">setTextLabel</keyword>
+    <keyword ref="tqtoolbutton.html#setTextPosition">setTextPosition</keyword>
+    <keyword ref="tqtoolbutton.html#setToggleButton">setToggleButton</keyword>
+    <keyword ref="tqtoolbutton.html#setUsesBigPixmap">setUsesBigPixmap</keyword>
+    <keyword ref="tqtoolbutton.html#setUsesTextLabel">setUsesTextLabel</keyword>
+    <keyword ref="tqtoolbutton.html#textLabel">textLabel</keyword>
+    <keyword ref="tqtoolbutton.html#textLabel-prop">textLabel</keyword>
+    <keyword ref="tqtoolbutton.html#textPosition">textPosition</keyword>
+    <keyword ref="tqtoolbutton.html#textPosition-prop">textPosition</keyword>
+    <keyword ref="tqtoolbutton.html#toggle">toggle</keyword>
+    <keyword ref="tqtoolbutton.html#toggleButton-prop">toggleButton</keyword>
+    <keyword ref="tqtoolbutton.html#uses3D">uses3D</keyword>
+    <keyword ref="tqtoolbutton.html#usesBigPixmap">usesBigPixmap</keyword>
+    <keyword ref="tqtoolbutton.html#usesBigPixmap-prop">usesBigPixmap</keyword>
+    <keyword ref="tqtoolbutton.html#usesTextLabel">usesTextLabel</keyword>
+    <keyword ref="tqtoolbutton.html#usesTextLabel-prop">usesTextLabel</keyword>
+    <keyword ref="tqtoolbutton.html#~TQToolButton">~TQToolButton</keyword>
+    <section ref="tqtoolbutton-members.html" title="List of All Member Functions"/>
+    <section ref="tqtoolbutton-h.html" title="Header File"/>
 </section>
-<section ref="ntqtooltip.html" title="QToolTip Class Reference">
-    <keyword ref="ntqtooltip.html">QToolTip</keyword>
-    <keyword ref="ntqtooltip.html#add">add</keyword>
-    <keyword ref="ntqtooltip.html#clear">clear</keyword>
-    <keyword ref="ntqtooltip.html#font">font</keyword>
-    <keyword ref="ntqtooltip.html#group">group</keyword>
-    <keyword ref="ntqtooltip.html#hide">hide</keyword>
-    <keyword ref="ntqtooltip.html#isGloballyEnabled">isGloballyEnabled</keyword>
-    <keyword ref="ntqtooltip.html#maybeTip">maybeTip</keyword>
-    <keyword ref="ntqtooltip.html#palette">palette</keyword>
-    <keyword ref="ntqtooltip.html#parentWidget">parentWidget</keyword>
-    <keyword ref="ntqtooltip.html#remove">remove</keyword>
-    <keyword ref="ntqtooltip.html#setFont">setFont</keyword>
-    <keyword ref="ntqtooltip.html#setGloballyEnabled">setGloballyEnabled</keyword>
-    <keyword ref="ntqtooltip.html#setPalette">setPalette</keyword>
-    <keyword ref="ntqtooltip.html#setWakeUpDelay">setWakeUpDelay</keyword>
-    <keyword ref="ntqtooltip.html#textFor">textFor</keyword>
-    <keyword ref="ntqtooltip.html#tip">tip</keyword>
-    <section ref="qtooltip-members.html" title="List of All Member Functions"/>
-    <section ref="qtooltip-h.html" title="Header File"/>
+<section ref="tqtooltip.html" title="TQToolTip Class Reference">
+    <keyword ref="tqtooltip.html">TQToolTip</keyword>
+    <keyword ref="tqtooltip.html#add">add</keyword>
+    <keyword ref="tqtooltip.html#clear">clear</keyword>
+    <keyword ref="tqtooltip.html#font">font</keyword>
+    <keyword ref="tqtooltip.html#group">group</keyword>
+    <keyword ref="tqtooltip.html#hide">hide</keyword>
+    <keyword ref="tqtooltip.html#isGloballyEnabled">isGloballyEnabled</keyword>
+    <keyword ref="tqtooltip.html#maybeTip">maybeTip</keyword>
+    <keyword ref="tqtooltip.html#palette">palette</keyword>
+    <keyword ref="tqtooltip.html#parentWidget">parentWidget</keyword>
+    <keyword ref="tqtooltip.html#remove">remove</keyword>
+    <keyword ref="tqtooltip.html#setFont">setFont</keyword>
+    <keyword ref="tqtooltip.html#setGloballyEnabled">setGloballyEnabled</keyword>
+    <keyword ref="tqtooltip.html#setPalette">setPalette</keyword>
+    <keyword ref="tqtooltip.html#setWakeUpDelay">setWakeUpDelay</keyword>
+    <keyword ref="tqtooltip.html#textFor">textFor</keyword>
+    <keyword ref="tqtooltip.html#tip">tip</keyword>
+    <section ref="tqtooltip-members.html" title="List of All Member Functions"/>
+    <section ref="tqtooltip-h.html" title="Header File"/>
 </section>
-<section ref="qtooltipgroup.html" title="QToolTipGroup Class Reference">
-    <keyword ref="qtooltipgroup.html">QToolTipGroup</keyword>
-    <keyword ref="qtooltipgroup.html#delay">delay</keyword>
-    <keyword ref="qtooltipgroup.html#delay-prop">delay</keyword>
-    <keyword ref="qtooltipgroup.html#enabled">enabled</keyword>
-    <keyword ref="qtooltipgroup.html#enabled-prop">enabled</keyword>
-    <keyword ref="qtooltipgroup.html#removeTip">removeTip</keyword>
-    <keyword ref="qtooltipgroup.html#setDelay">setDelay</keyword>
-    <keyword ref="qtooltipgroup.html#setEnabled">setEnabled</keyword>
-    <keyword ref="qtooltipgroup.html#showTip">showTip</keyword>
-    <keyword ref="qtooltipgroup.html#~QToolTipGroup">~QToolTipGroup</keyword>
-    <section ref="qtooltipgroup-members.html" title="List of All Member Functions"/>
-    <section ref="qtooltip-h.html" title="Header File"/>
+<section ref="tqtooltipgroup.html" title="TQToolTipGroup Class Reference">
+    <keyword ref="tqtooltipgroup.html">TQToolTipGroup</keyword>
+    <keyword ref="tqtooltipgroup.html#delay">delay</keyword>
+    <keyword ref="tqtooltipgroup.html#delay-prop">delay</keyword>
+    <keyword ref="tqtooltipgroup.html#enabled">enabled</keyword>
+    <keyword ref="tqtooltipgroup.html#enabled-prop">enabled</keyword>
+    <keyword ref="tqtooltipgroup.html#removeTip">removeTip</keyword>
+    <keyword ref="tqtooltipgroup.html#setDelay">setDelay</keyword>
+    <keyword ref="tqtooltipgroup.html#setEnabled">setEnabled</keyword>
+    <keyword ref="tqtooltipgroup.html#showTip">showTip</keyword>
+    <keyword ref="tqtooltipgroup.html#~TQToolTipGroup">~TQToolTipGroup</keyword>
+    <section ref="tqtooltipgroup-members.html" title="List of All Member Functions"/>
+    <section ref="tqtooltip-h.html" title="Header File"/>
 </section>
 <section ref="ntqtranslator.html" title="QTranslator Class Reference">
     <keyword ref="ntqtranslator.html">QTranslator</keyword>
@@ -9054,24 +9054,24 @@
     <section ref="qwmatrix-members.html" title="List of All Member Functions"/>
     <section ref="qwmatrix-h.html" title="Header File"/>
 </section>
-<section ref="ntqworkspace.html" title="QWorkspace Class Reference">
-    <keyword ref="ntqworkspace.html">QWorkspace</keyword>
-    <keyword ref="ntqworkspace.html#WindowOrder">WindowOrder</keyword>
-    <keyword ref="ntqworkspace.html#activateNextWindow">activateNextWindow</keyword>
-    <keyword ref="ntqworkspace.html#activatePrevWindow">activatePrevWindow</keyword>
-    <keyword ref="ntqworkspace.html#activeWindow">activeWindow</keyword>
-    <keyword ref="ntqworkspace.html#cascade">cascade</keyword>
-    <keyword ref="ntqworkspace.html#closeActiveWindow">closeActiveWindow</keyword>
-    <keyword ref="ntqworkspace.html#closeAllWindows">closeAllWindows</keyword>
-    <keyword ref="ntqworkspace.html#scrollBarsEnabled">scrollBarsEnabled</keyword>
-    <keyword ref="ntqworkspace.html#scrollBarsEnabled-prop">scrollBarsEnabled</keyword>
-    <keyword ref="ntqworkspace.html#setScrollBarsEnabled">setScrollBarsEnabled</keyword>
-    <keyword ref="ntqworkspace.html#tile">tile</keyword>
-    <keyword ref="ntqworkspace.html#windowActivated">windowActivated</keyword>
-    <keyword ref="ntqworkspace.html#windowList">windowList</keyword>
-    <keyword ref="ntqworkspace.html#~QWorkspace">~QWorkspace</keyword>
-    <section ref="qworkspace-members.html" title="List of All Member Functions"/>
-    <section ref="qworkspace-h.html" title="Header File"/>
+<section ref="tqworkspace.html" title="TQWorkspace Class Reference">
+    <keyword ref="tqworkspace.html">TQWorkspace</keyword>
+    <keyword ref="tqworkspace.html#WindowOrder">WindowOrder</keyword>
+    <keyword ref="tqworkspace.html#activateNextWindow">activateNextWindow</keyword>
+    <keyword ref="tqworkspace.html#activatePrevWindow">activatePrevWindow</keyword>
+    <keyword ref="tqworkspace.html#activeWindow">activeWindow</keyword>
+    <keyword ref="tqworkspace.html#cascade">cascade</keyword>
+    <keyword ref="tqworkspace.html#closeActiveWindow">closeActiveWindow</keyword>
+    <keyword ref="tqworkspace.html#closeAllWindows">closeAllWindows</keyword>
+    <keyword ref="tqworkspace.html#scrollBarsEnabled">scrollBarsEnabled</keyword>
+    <keyword ref="tqworkspace.html#scrollBarsEnabled-prop">scrollBarsEnabled</keyword>
+    <keyword ref="tqworkspace.html#setScrollBarsEnabled">setScrollBarsEnabled</keyword>
+    <keyword ref="tqworkspace.html#tile">tile</keyword>
+    <keyword ref="tqworkspace.html#windowActivated">windowActivated</keyword>
+    <keyword ref="tqworkspace.html#windowList">windowList</keyword>
+    <keyword ref="tqworkspace.html#~TQWorkspace">~TQWorkspace</keyword>
+    <section ref="tqworkspace-members.html" title="List of All Member Functions"/>
+    <section ref="tqworkspace-h.html" title="Header File"/>
 </section>
 <section ref="tqxmlattributes.html" title="TQXmlAttributes Class Reference">
     <keyword ref="tqxmlattributes.html">TQXmlAttributes</keyword>
@@ -9251,8 +9251,8 @@
 <section ref="simple-application-example.html" title="A Complete Application Window">
     <keyword ref="simple-application-example.html">A Complete Application Window</keyword>
 </section>
-<section ref="qaction-application-example.html" title="A Complete Application Window with Actions">
-    <keyword ref="qaction-application-example.html">A Complete Application Window with Actions</keyword>
+<section ref="tqaction-application-example.html" title="A Complete Application Window with Actions">
+    <keyword ref="tqaction-application-example.html">A Complete Application Window with Actions</keyword>
 </section>
 <section ref="canvas-chart-example.html" title="A Complete Canvas Application">
     <keyword ref="canvas-chart-example.html">A Complete Canvas Application</keyword>
@@ -9659,8 +9659,8 @@
 <section ref="properties.html" title="Properties">
     <keyword ref="properties.html">Properties</keyword>
 </section>
-<section ref="qaction-examples.html" title="QAction Examples">
-    <keyword ref="qaction-examples.html">qaction-examples</keyword>
+<section ref="tqaction-examples.html" title="TQAction Examples">
+    <keyword ref="tqaction-examples.html">tqaction-examples</keyword>
 </section>
 <section ref="qdir-example.html" title="QDir">
     <keyword ref="qdir-example.html">QDir</keyword>
