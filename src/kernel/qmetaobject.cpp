@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqmetaobject.h"
-#include "ntqasciidict.h"
+#include "tqasciidict.h"
 
 #ifdef TQT_THREAD_SUPPORT
 #include <private/tqmutexpool_p.h>

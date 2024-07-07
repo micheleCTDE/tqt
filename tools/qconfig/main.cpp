@@ -44,7 +44,7 @@
 #include <tqtoolbutton.h>
 #include <tqstatusbar.h>
 #include <ntqsplitter.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #if defined(Q_OS_WIN32)
 #include <direct.h>
 #else

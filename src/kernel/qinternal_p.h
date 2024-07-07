@@ -56,7 +56,7 @@
 #include "ntqnamespace.h"
 #include "ntqrect.h"
 #include "tqptrlist.h"
-#include "ntqcstring.h"
+#include "tqcstring.h"
 #include "ntqiodevice.h"
 #endif // QT_H
 

@@ -47,7 +47,7 @@
 #include "tqtoolbutton.h"
 #include "ntqshared.h"
 #include "ntqcursor.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqtooltip.h"
 #include "ntqsimplerichtext.h"
 #include "tqstylesheet.h"

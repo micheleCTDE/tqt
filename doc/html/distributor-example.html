@@ -176,7 +176,7 @@ static char *find_pattern( char *h, const char *n, ulong hlen )
 
         if ( nlen &gt; hlen )
             return 0;
-    } while ( <a href="ntqcstring.html#qstrncmp">tqstrncmp</a>( h, n, nlen ) != 0 );
+    } while ( <a href="tqcstring.html#qstrncmp">tqstrncmp</a>( h, n, nlen ) != 0 );
     return h + nlen;
 }
 
@@ -184,7 +184,7 @@ void Distributor::checkLibData()
 {
     struct step {
         const char *key;
-        <a href="ntqcstring.html">TQCString</a> value;
+        <a href="tqcstring.html">TQCString</a> value;
         bool done;
     } steps[7];
 
@@ -330,7 +330,7 @@ void Distributor::accept()
 {
     struct step {
         const char *key;
-        <a href="ntqcstring.html">TQCString</a> value;
+        <a href="tqcstring.html">TQCString</a> value;
         bool done;
     } steps[7];
 
@@ -400,7 +400,7 @@ void Distributor::accept()
                         continue;
                     }
 
-                    <a href="ntqcstring.html#qstrcpy">qstrcpy</a>( s, steps[x].value );
+                    <a href="tqcstring.html#qstrcpy">qstrcpy</a>( s, steps[x].value );
                     steps[x].done = TRUE;
 
                     ++completed;

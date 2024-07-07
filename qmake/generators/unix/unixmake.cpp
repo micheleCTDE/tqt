@@ -38,9 +38,9 @@
 
 #include "unixmake.h"
 #include "option.h"
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqfile.h>
-#include <ntqdict.h>
+#include <tqdict.h>
 #include <ntqdir.h>
 #include <time.h>
 

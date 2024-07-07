@@ -45,7 +45,7 @@
 #include "ntqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqpopupmenu.h"
 #include "ntqguardedptr.h"
 #include "ntqapplication.h"

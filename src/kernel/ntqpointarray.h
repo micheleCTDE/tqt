@@ -42,7 +42,7 @@
 #define TQPOINTARRAY_H
 
 #ifndef QT_H
-#include "ntqmemarray.h"
+#include "tqmemarray.h"
 #include "ntqpoint.h"
 #endif // QT_H
 

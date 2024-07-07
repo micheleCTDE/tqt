@@ -45,12 +45,12 @@
 #include "ntqcursor.h"
 #include "ntqclipboard.h"
 #include "ntqpixmap.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "ntqapplication.h"
 #include "tqdragobject.h"
 #include "tqpopupmenu.h"
 #include "tqtimer.h"
-#include "ntqdict.h"
+#include "tqdict.h"
 #include "../kernel/qrichtext_p.h"
 
 

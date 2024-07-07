@@ -42,8 +42,8 @@
 #include "meta.h"
 #include <tqtextstream.h>
 #include <tqstring.h>
-#include <ntqdict.h>
-#include <ntqregexp.h>
+#include <tqdict.h>
+#include <tqregexp.h>
 #include <tqstringlist.h>
 #include <ntqdir.h>
 

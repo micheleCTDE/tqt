@@ -28,7 +28,7 @@
 #include <tqstylefactory.h>
 #include <tqaction.h>
 #include <ntqsignalmapper.h>
-#include <ntqdict.h>
+#include <tqdict.h>
 
 Themes::Themes( TQWidget *parent, const char *name, WFlags f )
     : TQMainWindow( parent, name, f )

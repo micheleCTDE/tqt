@@ -1627,7 +1627,7 @@ en
     </message>
 </context>
 <context>
-    <name>QRegExp</name>
+    <name>TQRegExp</name>
     <message>
         <source>no error occurred</source>
         <translation>aucune erreur ne s&apos;est produite</translation>

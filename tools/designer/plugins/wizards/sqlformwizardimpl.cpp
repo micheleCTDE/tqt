@@ -41,7 +41,7 @@
 #include <ntqlabel.h>
 #include <ntqgroupbox.h>
 #include <ntqlayout.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqpushbutton.h>
 #include <ntqmultilineedit.h>
 #include <ntqlistview.h>

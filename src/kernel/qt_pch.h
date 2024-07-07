@@ -24,7 +24,7 @@
 #include <tqmap.h>		    // I must be first!
 #include <private/qucomextra_p.h>  // All moc genereated code has this include
 #include <ntqapplication.h>
-#include <ntqbitmap.h>
+#include <tqbitmap.h>
 #include <ntqcursor.h>
 #include <tqdatetime.h>
 #include <ntqglobal.h>

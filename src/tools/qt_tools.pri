@@ -2,20 +2,20 @@
 
 tools {
 	TOOLS_P		= tools
-	HEADERS +=  $$TOOLS_H/ntqmemarray.h \
-		  $$TOOLS_H/ntqasciicache.h \
-		  $$TOOLS_H/ntqasciidict.h \
-		  $$TOOLS_H/ntqbitarray.h \
+	HEADERS +=  $$TOOLS_H/tqmemarray.h \
+		  $$TOOLS_H/tqasciicache.h \
+		  $$TOOLS_H/tqasciidict.h \
+		  $$TOOLS_H/tqbitarray.h \
 		  $$TOOLS_H/ntqbuffer.h \
-		  $$TOOLS_H/ntqcache.h \
+		  $$TOOLS_H/tqcache.h \
 		  $$TOOLS_H/ntqcleanuphandler.h \
 		  $$TOOLS_P/qcomponentfactory_p.h \
 		  $$TOOLS_P/qcomlibrary_p.h \
-		  $$TOOLS_H/ntqcstring.h \
+		  $$TOOLS_H/tqcstring.h \
 		  $$TOOLS_H/ntqdatastream.h \
 		  $$TOOLS_H/tqdatetime.h \
-		  $$TOOLS_H/ntqdeepcopy.h \
-		  $$TOOLS_H/ntqdict.h \
+		  $$TOOLS_H/tqdeepcopy.h \
+		  $$TOOLS_H/tqdict.h \
 		  $$TOOLS_H/ntqdir.h \
 		  $$TOOLS_P/qdir_p.h \
 		  $$TOOLS_H/ntqfile.h \
@@ -29,8 +29,8 @@ tools {
 		  $$TOOLS_H/ntqglobal.h \
 		  $$TOOLS_P/qgpluginmanager_p.h \
 		  $$TOOLS_H/ntqgvector.h \
-		  $$TOOLS_H/ntqintcache.h \
-		  $$TOOLS_H/ntqintdict.h \
+		  $$TOOLS_H/tqintcache.h \
+		  $$TOOLS_H/tqintdict.h \
 		  $$TOOLS_H/ntqiodevice.h \
 		  $$TOOLS_H/ntqlibrary.h \
 		  $$TOOLS_P/qlibrary_p.h \
@@ -45,7 +45,7 @@ tools {
 		  $$TOOLS_H/tqptrcollection.h \
 		  $$TOOLS_H/tqptrdict.h \
 		  $$TOOLS_H/tqptrqueue.h \
-		  $$TOOLS_H/ntqregexp.h \
+		  $$TOOLS_H/tqregexp.h \
 		  $$TOOLS_H/tqsemaphore.h \
 		  $$TOOLS_H/ntqsettings.h \
 		  $$TOOLS_P/qsettings_p.h \
@@ -106,14 +106,14 @@ tools {
 	    }
 	unix:SOURCES += $$TOOLS_CPP/qlibrary_unix.cpp
 
-	SOURCES += $$TOOLS_CPP/qbitarray.cpp \
+	SOURCES += $$TOOLS_CPP/tqbitarray.cpp \
 		  $$TOOLS_CPP/qbuffer.cpp \
 		  $$TOOLS_CPP/qcomponentfactory.cpp \
 		  $$TOOLS_CPP/qcomlibrary.cpp \
-		  $$TOOLS_CPP/qcstring.cpp \
+		  $$TOOLS_CPP/tqcstring.cpp \
 		  $$TOOLS_CPP/qdatastream.cpp \
 		  $$TOOLS_CPP/tqdatetime.cpp \
-		  $$TOOLS_CPP/qdeepcopy.cpp \
+		  $$TOOLS_CPP/tqdeepcopy.cpp \
 		  $$TOOLS_CPP/qdir.cpp \
 		  $$TOOLS_CPP/qfile.cpp \
 		  $$TOOLS_CPP/qfileinfo.cpp \
@@ -130,7 +130,7 @@ tools {
 		  $$TOOLS_CPP/tqmap.cpp \
 		  $$TOOLS_CPP/tqmutexpool.cpp \
 		  $$TOOLS_CPP/tqptrcollection.cpp \
-		  $$TOOLS_CPP/qregexp.cpp \
+		  $$TOOLS_CPP/tqregexp.cpp \
 		  $$TOOLS_CPP/tqstring.cpp \
 		  $$TOOLS_CPP/tqsemaphore.cpp \
 		  $$TOOLS_CPP/qsettings.cpp \

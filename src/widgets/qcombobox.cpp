@@ -49,7 +49,7 @@
 #include "tqtimer.h"
 #include "ntqapplication.h"
 #include "ntqlineedit.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "qeffects_p.h"
 #include "tqstringlist.h"
 #include "ntqcombobox.h"

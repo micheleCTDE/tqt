@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqobject.h"
 #include "tqstring.h" // char*->TQString conversion
-#include "ntqregexp.h" // TQString->TQRegExp conversion
+#include "tqregexp.h" // TQString->TQRegExp conversion
 #endif // QT_H
 
 #ifndef TQT_NO_VALIDATOR

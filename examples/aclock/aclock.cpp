@@ -10,7 +10,7 @@
 #include "aclock.h"
 #include <tqtimer.h>
 #include <ntqpainter.h>
-#include <ntqbitmap.h>
+#include <tqbitmap.h>
 
 //
 // Constructs an analog clock widget that uses an internal TQTimer.

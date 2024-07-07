@@ -8,7 +8,7 @@
 *****************************************************************************/
 #include <stdlib.h>
 #include <ntqsocket.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqserversocket.h>
 #include <ntqapplication.h>
 #include <tqmainwindow.h>

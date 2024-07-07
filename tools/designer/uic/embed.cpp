@@ -137,7 +137,7 @@ void Uic::embed( TQTextStream& out, const char* project, const TQStringList& ima
     out << "\n";
 
     out << "#include <tqimage.h>\n";
-    out << "#include <ntqdict.h>\n";
+    out << "#include <tqdict.h>\n";
     out << "#include <tqmime.h>\n";
     out << "#include <tqdragobject.h>\n";
     out << "\n";

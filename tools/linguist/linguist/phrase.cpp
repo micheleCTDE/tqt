@@ -34,10 +34,10 @@
 #include "phrase.h"
 
 #include <ntqapplication.h>
-#include <ntqcstring.h>
+#include <tqcstring.h>
 #include <ntqfile.h>
 #include <ntqmessagebox.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <tqtextstream.h>
 #include <tqxml.h>
 

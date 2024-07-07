@@ -43,7 +43,7 @@ example provides a taste of what can be done.
 
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="tqmainwindow-h.html">tqmainwindow.h</a>&gt;
-#include &lt;<a href="qintdict-h.html">ntqintdict.h</a>&gt;
+#include &lt;<a href="tqintdict-h.html">tqintdict.h</a>&gt;
 #include &lt;<a href="tqcanvas-h.html">tqcanvas.h</a>&gt;
 
 class BouncyLogo : public <a href="tqcanvassprite.html">TQCanvasSprite</a> {
@@ -821,7 +821,7 @@ void <a name="f653"></a>Main::addMesh()
                               this, "progress", TRUE );
 #endif
 
-    <a href="ntqmemarray.html">TQMemArray</a>&lt;NodeItem*&gt; lastRow(cols);
+    <a href="tqmemarray.html">TQMemArray</a>&lt;NodeItem*&gt; lastRow(cols);
     for ( int j = 0; j &lt; rows; j++ ) {
         int n = j%2 ? cols-1 : cols;
         NodeItem *prev = 0;

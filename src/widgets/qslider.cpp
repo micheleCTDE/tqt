@@ -43,7 +43,7 @@
 #include "ntqpainter.h"
 #include "ntqdrawutil.h"
 #include "tqtimer.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

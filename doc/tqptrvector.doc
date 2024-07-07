@@ -57,9 +57,9 @@
     to X (X*).
 
     A vector is the same as an array. The main difference between
-    TQPtrVector and QMemArray is that TQPtrVector stores pointers to the
-    elements, whereas QMemArray stores the elements themselves (i.e.
-    QMemArray is value-based and TQPtrVector is pointer-based).
+    TQPtrVector and TQMemArray is that TQPtrVector stores pointers to the
+    elements, whereas TQMemArray stores the elements themselves (i.e.
+    TQMemArray is value-based and TQPtrVector is pointer-based).
 
     Items are added to the vector using insert() or fill(). Items are
     removed with remove(). You can get a pointer to an item at a
@@ -82,7 +82,7 @@
     number of times an item appears in the vector with contains() or
     containsRef().
 
-    \sa QMemArray
+    \sa TQMemArray
 */
 
 /*!

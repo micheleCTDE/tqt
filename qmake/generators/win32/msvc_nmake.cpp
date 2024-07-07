@@ -38,8 +38,8 @@
 
 #include "msvc_nmake.h"
 #include "option.h"
-#include <ntqregexp.h>
-#include <ntqdict.h>
+#include <tqregexp.h>
+#include <tqdict.h>
 #include <ntqdir.h>
 #include <stdlib.h>
 #include <time.h>

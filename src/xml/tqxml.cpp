@@ -41,7 +41,7 @@
 #include "tqxml.h"
 #include "tqtextcodec.h"
 #include "ntqbuffer.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "tqptrstack.h"
 #include "tqmap.h"
 #include "tqvaluestack.h"

@@ -517,7 +517,7 @@
     <include location="local" impldecl="in implementation">ntqcheckbox.h</include>
     <include location="local" impldecl="in implementation">colornameform.h</include>
     <include location="local" impldecl="in implementation">ntqcolordialog.h</include>
-    <include location="local" impldecl="in implementation">ntqregexp.h</include>
+    <include location="local" impldecl="in implementation">tqregexp.h</include>
     <include location="local" impldecl="in implementation">ntqfile.h</include>
     <include location="local" impldecl="in implementation">ntqfiledialog.h</include>
     <include location="local" impldecl="in implementation">ntqapplication.h</include>

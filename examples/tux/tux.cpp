@@ -2,7 +2,7 @@
 #include <tqwidget.h>
 #include <tqimage.h>
 #include <ntqpixmap.h>
-#include <ntqbitmap.h>
+#include <tqbitmap.h>
 #include <ntqfile.h>
 
 #include <stdlib.h>

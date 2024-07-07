@@ -62,17 +62,17 @@
 #include "tqimage.h"
 #include "tqdatetime.h"
 #include "tqstring.h"
-#include "ntqdict.h"
-#include "ntqmemarray.h"
+#include "tqdict.h"
+#include "tqmemarray.h"
 #include "ntqfile.h"
 #include "ntqbuffer.h"
-#include "ntqintdict.h"
+#include "tqintdict.h"
 #include "tqtextcodec.h"
 #include "ntqsettings.h"
 #include "tqmap.h"
 #include "ntqfontdatabase.h"
-#include "ntqregexp.h"
-#include "ntqbitmap.h"
+#include "tqregexp.h"
+#include "tqbitmap.h"
 #include <private/qunicodetables_p.h>
 
 #if defined(Q_OS_WIN32)

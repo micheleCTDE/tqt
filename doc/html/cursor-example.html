@@ -47,7 +47,7 @@ This example shows how to set a mouse cursor for a widget.
 *****************************************************************************/
 
 #include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
-#include &lt;<a href="qbitmap-h.html">ntqbitmap.h</a>&gt;
+#include &lt;<a href="tqbitmap-h.html">tqbitmap.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
 #include &lt;<a href="qcursor-h.html">ntqcursor.h</a>&gt;
@@ -157,8 +157,8 @@ CursorView::CursorView()                        // construct view
 
 
 
-    <a href="ntqbitmap.html">TQBitmap</a> cb( cb_width, cb_height, cb_bits, TRUE );
-    <a href="ntqbitmap.html">TQBitmap</a> cm( cm_width, cm_height, cm_bits, TRUE );
+    <a href="tqbitmap.html">TQBitmap</a> cb( cb_width, cb_height, cb_bits, TRUE );
+    <a href="tqbitmap.html">TQBitmap</a> cm( cm_width, cm_height, cm_bits, TRUE );
     <a href="ntqcursor.html">TQCursor</a> custom( cb, cm );                   // create bitmap cursor
 
     label = new <a href="ntqlabel.html">TQLabel</a>( this );                 // create the big label

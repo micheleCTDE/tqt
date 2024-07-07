@@ -41,7 +41,7 @@
 #include "option.h"
 #include "makefile.h"
 #include <ntqnamespace.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqdir.h>
 #include <stdio.h>
 #include <stdlib.h>

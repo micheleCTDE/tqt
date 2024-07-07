@@ -74,7 +74,7 @@ termination).
     void cacheObject( const <a href="tqstring.html">TQString</a> &amp;key, SomeClass *object )
     {
         if ( ! caches.hasLocalData() )
-            caches.setLocalData( new <a href="ntqcache.html">TQCache</a>&lt;SomeClass&gt; );
+            caches.setLocalData( new <a href="tqcache.html">TQCache</a>&lt;SomeClass&gt; );
 
         caches.localData()-&gt;insert( key, object );
     }

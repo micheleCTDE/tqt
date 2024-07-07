@@ -40,8 +40,8 @@
 #include "option.h"
 #include "meta.h"
 #include <ntqdir.h>
-#include <ntqdict.h>
-#include <ntqregexp.h>
+#include <tqdict.h>
+#include <tqregexp.h>
 #include <stdlib.h>
 #include <time.h>
 #include "qtmd5.h"

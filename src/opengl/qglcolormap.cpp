@@ -98,7 +98,7 @@
 */
 
 #include "ntqglcolormap.h"
-#include "ntqmemarray.h"
+#include "tqmemarray.h"
 
 
 /*!

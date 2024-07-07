@@ -42,7 +42,7 @@
 #include "ntqpointarray.h"
 #include "ntqbuffer.h"
 #include "tqimage.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "qt_x11_p.h"
 
 #include <stdlib.h>

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <tqimage.h>
-#include <ntqbitmap.h>
+#include <tqbitmap.h>
 #include <ntqpainter.h>
 #include <ntqapplication.h>
 #include <tqdropsite.h>

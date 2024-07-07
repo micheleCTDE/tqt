@@ -55,7 +55,7 @@
 //
 
 #ifndef QT_H
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "tqvaluelist.h"
 #endif // QT_H
 

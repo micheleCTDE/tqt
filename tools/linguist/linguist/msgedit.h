@@ -45,7 +45,7 @@
 #include <tqvaluelist.h>
 #include <ntqscrollview.h>
 #include <ntqpixmap.h>
-#include <ntqbitmap.h>
+#include <tqbitmap.h>
 #include <tqtooltip.h>
 
 class TQAccel;

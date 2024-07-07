@@ -72,7 +72,7 @@
 #include <ntqlabel.h>
 #include <ntqlayout.h>
 #include <tqsizepolicy.h>
-#include <ntqbitmap.h>
+#include <tqbitmap.h>
 #include <tqtooltip.h>
 #include <ntqwhatsthis.h>
 #include <ntqaccel.h>

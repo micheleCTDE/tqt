@@ -36,7 +36,7 @@
 #include <ntqfile.h>
 #include <ntqdir.h>
 #include <tqstringlist.h>
-#include <ntqdict.h>
+#include <tqdict.h>
 #include <ntqapplication.h>
 
 #include <ctype.h>

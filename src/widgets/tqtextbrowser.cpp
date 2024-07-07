@@ -51,7 +51,7 @@
 #include "ntqfile.h"
 #include "tqtextstream.h"
 #include "ntqlayout.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqtimer.h"
 #include "tqimage.h"
 #include "ntqsimplerichtext.h"

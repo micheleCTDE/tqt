@@ -49,7 +49,7 @@ For example, the following code uses TQThreadStorage to store a single cache for
 .PP
 .nf
 .br
-    TQThreadStorage<QCache<SomeClass> *> caches;
+    TQThreadStorage<TQCache<SomeClass> *> caches;
 .br
 .br
     void cacheObject( const TQString &key, SomeClass *object )
@@ -58,7 +58,7 @@ For example, the following code uses TQThreadStorage to store a single cache for
 .br
         if ( ! caches.hasLocalData() )
 .br
-            caches.setLocalData( new QCache<SomeClass> );
+            caches.setLocalData( new TQCache<SomeClass> );
 .br
 .br
         caches.localData()->insert( key, object );

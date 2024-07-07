@@ -39,7 +39,7 @@
 #include "unixmake.h"
 #include "option.h"
 #include "meta.h"
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqfile.h>
 #include <ntqdir.h>
 #include <time.h>

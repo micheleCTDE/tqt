@@ -39,7 +39,7 @@
 
 #include "phraselv.h"
 
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqwhatsthis.h>
 #include <ntqheader.h>
 

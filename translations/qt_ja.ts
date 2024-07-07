@@ -1521,7 +1521,7 @@ to
     </message>
 </context>
 <context>
-    <name>QRegExp</name>
+    <name>TQRegExp</name>
     <message>
         <source>no error occurred</source>
         <translation>nエラーは発生しませんでした</translation>

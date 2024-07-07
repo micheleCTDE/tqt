@@ -69,7 +69,7 @@
 #include "tqdragobject.h"
 #include "ntqurl.h"
 #include "ntqcursor.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "tqpopupmenu.h"
 #include "tqptrstack.h"
 #include "ntqmetaobject.h"

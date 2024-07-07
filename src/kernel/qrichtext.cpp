@@ -6694,7 +6694,7 @@ void TQTextImage::adjustToPainter( TQPainter* p )
 }
 
 #if !defined(TQ_WS_X11)
-#include <ntqbitmap.h>
+#include <tqbitmap.h>
 #include <ntqcleanuphandler.h>
 static TQPixmap *qrt_selection = 0;
 static TQSingleCleanupHandler<TQPixmap> qrt_cleanup_pixmap;

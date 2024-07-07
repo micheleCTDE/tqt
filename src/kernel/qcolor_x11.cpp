@@ -58,7 +58,7 @@
   this TQt application.
  *****************************************************************************/
 
-#include "ntqintdict.h"
+#include "tqintdict.h"
 
 struct TQColorData {
     uint pix;					// allocated pixel value

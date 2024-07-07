@@ -39,8 +39,8 @@
 #include "metrowerks_xml.h"
 #include "option.h"
 #include <ntqdir.h>
-#include <ntqdict.h>
-#include <ntqregexp.h>
+#include <tqdict.h>
+#include <tqregexp.h>
 #include <stdlib.h>
 #include <time.h>
 #if defined(Q_OS_MAC)

@@ -41,7 +41,7 @@
 #include "ntqscrollbar.h"
 #ifndef TQT_NO_SCROLLBAR
 #include "ntqpainter.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqapplication.h"
 #include "tqtimer.h"
 #include "tqstyle.h"

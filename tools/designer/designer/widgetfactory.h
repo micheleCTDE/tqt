@@ -37,7 +37,7 @@
 #include <ntqvariant.h>
 #include <tqiconset.h>
 #include <tqstring.h>
-#include <ntqintdict.h>
+#include <tqintdict.h>
 #include <ntqtabwidget.h>
 #include <ntqpixmap.h>
 #include <tqsize.h>

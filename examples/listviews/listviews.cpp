@@ -15,7 +15,7 @@
 #include <tqobjectlist.h>
 #include <tqpopupmenu.h>
 #include <ntqheader.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 
 // -----------------------------------------------------------------
 

@@ -1529,7 +1529,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QRegExp</name>
+    <name>TQRegExp</name>
     <message>
       <source>no error occurred</source>
       <translation>nedošlo k žádné chybě</translation>

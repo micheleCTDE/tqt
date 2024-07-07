@@ -41,10 +41,10 @@
 // #define FONTENGINE_DEBUG
 
 #include <tqwidget.h>
-#include <ntqcstring.h>
+#include <tqcstring.h>
 #include <tqtextcodec.h>
 
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqfontdatabase.h"
 #include "ntqpaintdevice.h"
 #include "ntqpaintdevicemetrics.h"

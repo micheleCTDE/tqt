@@ -44,7 +44,7 @@
 #include "ntqpaintdevicemetrics.h"
 #include "ntqfile.h"
 #include "tqmap.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "tqvaluelist.h"
 #include "tqtextstream.h"
 #include "tqimage.h"

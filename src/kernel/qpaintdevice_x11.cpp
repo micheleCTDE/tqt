@@ -42,7 +42,7 @@
 #include "ntqpaintdevicemetrics.h"
 #include "ntqpainter.h"
 #include "tqwidget.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqapplication.h"
 #include "qt_x11_p.h"
 

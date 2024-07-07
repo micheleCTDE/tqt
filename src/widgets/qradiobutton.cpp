@@ -45,7 +45,7 @@
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
 #include "ntqpixmapcache.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqtextstream.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"

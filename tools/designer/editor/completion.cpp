@@ -39,7 +39,7 @@
 #include <tqmap.h>
 #include <private/qrichtext_p.h>
 #include <ntqapplication.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include "arghintwidget.h"
 #include <tqsizegrip.h>
 #include <tqtimer.h>

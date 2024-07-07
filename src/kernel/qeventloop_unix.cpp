@@ -39,7 +39,7 @@
 #include "qeventloop_p.h" // includes qplatformdefs.h
 #include "ntqeventloop.h"
 #include "ntqapplication.h"
-#include "ntqbitarray.h"
+#include "tqbitarray.h"
 #include "tqmutex.h"
 #include <stdlib.h>
 #include <sys/types.h>

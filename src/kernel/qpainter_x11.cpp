@@ -43,7 +43,7 @@
 #include "ntqfont.h"
 #include "ntqpainter.h"
 #include "tqwidget.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqpixmapcache.h"
 #include "tqtextcodec.h"
 #include "ntqpaintdevicemetrics.h"

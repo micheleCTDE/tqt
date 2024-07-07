@@ -46,7 +46,7 @@
 #include "ntqpixmap.h"
 #include "ntqapplication.h"
 
-#include "ntqintdict.h"
+#include "tqintdict.h"
 #include "private/qfontengine_p.h"
 
 #define INT8  dummy_INT8

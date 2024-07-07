@@ -39,7 +39,7 @@
 #include "ntqtabbar.h"
 #ifndef TQT_NO_TABBAR
 #include "ntqaccel.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqtoolbutton.h"
 #include "tqtooltip.h"
 #include "ntqapplication.h"

@@ -62,7 +62,7 @@ static inline int qt_open( const char *pathname, int flags, mode_t mode )
 #include "ntqfileinfo.h"
 #include "tqmap.h"
 #include "tqtextstream.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include <private/qsettings_p.h>
 #ifndef NO_ERRNO_H
 #include <errno.h>

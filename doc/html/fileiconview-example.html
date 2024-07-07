@@ -79,7 +79,7 @@ public:
     TQtFileIconDrag( <a href="tqwidget.html">TQWidget</a> * dragSource, const char* name = 0 );
 
     const char* format( int i ) const;
-    <a href="qbytearray.html">TQByteArray</a> encodedData( const char* mime ) const;
+    <a href="tqbytearray.html">TQByteArray</a> encodedData( const char* mime ) const;
     static bool canDecode( <a href="tqmimesource.html">TQMimeSource</a>* e );
     void append( const <a href="tqicondragitem.html">TQIconDragItem</a> &amp;item, const <a href="ntqrect.html">TQRect</a> &amp;pr, const <a href="ntqrect.html">TQRect</a> &amp;tr, const <a href="tqstring.html">TQString</a> &amp;url );
 
@@ -486,13 +486,13 @@ static void cleanup()
 
 <a name="x831"></a>TQByteArray TQtFileIconDrag::<a href="tqicondrag.html#encodedData">encodedData</a>( const char* mime ) const
 {
-    <a href="qbytearray.html">TQByteArray</a> a;
+    <a href="tqbytearray.html">TQByteArray</a> a;
     if ( TQString( mime ) == "application/x-qiconlist" ) {
         a = TQIconDrag::<a href="tqicondrag.html#encodedData">encodedData</a>( mime );
     } else if ( TQString( mime ) == "text/uri-list" ) {
         <a href="tqstring.html">TQString</a> s = urls.join( "\r\n" );
-<a name="x870"></a><a name="x856"></a>        a.<a href="ntqmemarray.html#resize">resize</a>( s.<a href="tqstring.html#length">length</a>() );
-<a name="x869"></a><a name="x855"></a>        memcpy( a.<a href="ntqmemarray.html#data">data</a>(), s.<a href="tqstring.html#latin1">latin1</a>(), s.<a href="tqstring.html#length">length</a>() );
+<a name="x870"></a><a name="x856"></a>        a.<a href="tqmemarray.html#resize">resize</a>( s.<a href="tqstring.html#length">length</a>() );
+<a name="x869"></a><a name="x855"></a>        memcpy( a.<a href="tqmemarray.html#data">data</a>(), s.<a href="tqstring.html#latin1">latin1</a>(), s.<a href="tqstring.html#length">length</a>() );
     }
     return a;
 }

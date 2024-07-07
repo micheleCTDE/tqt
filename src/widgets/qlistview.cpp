@@ -48,7 +48,7 @@
 #include "tqptrlist.h"
 #include "tqstrlist.h"
 #include "ntqapplication.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqdatetime.h"
 #include "tqptrdict.h"
 #include "tqptrvector.h"

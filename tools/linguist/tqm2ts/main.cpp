@@ -33,7 +33,7 @@
 
 #include <metatranslator.h>
 
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <tqstring.h>
 #include <ntqtranslator.h>
 

@@ -15,7 +15,7 @@
 #include <tqtimer.h>
 #include <ntqapplication.h>
 #include <ntqmessagebox.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 
 
 Smtp::Smtp( const TQString &from, const TQString &to,

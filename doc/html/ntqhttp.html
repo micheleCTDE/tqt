@@ -470,12 +470,12 @@ emitted. When it is finished the requestFinished() signal is
 emitted.
 <p> <p>See also <a href="#setHost">setHost</a>(), <a href="#get">get</a>(), <a href="#head">head</a>(), <a href="#request">request</a>(), <a href="#requestStarted">requestStarted</a>(), <a href="#requestFinished">requestFinished</a>(), and <a href="#done">done</a>().
 
-<h3 class=fn>int <a name="post-2"></a>TQHttp::post ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;path, const&nbsp;<a href="qbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;data, <a href="ntqiodevice.html">TQIODevice</a>&nbsp;*&nbsp;to = 0 )
+<h3 class=fn>int <a name="post-2"></a>TQHttp::post ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;path, const&nbsp;<a href="tqbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;data, <a href="ntqiodevice.html">TQIODevice</a>&nbsp;*&nbsp;to = 0 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <em>data</em> is used as the content data of the HTTP request.
 
-<h3 class=fn><a href="qbytearray.html">TQByteArray</a> <a name="readAll"></a>TQHttp::readAll ()
+<h3 class=fn><a href="tqbytearray.html">TQByteArray</a> <a name="readAll"></a>TQHttp::readAll ()
 </h3>
 Reads all the bytes from the response content and returns them.
 <p> <p>See also <a href="#get">get</a>(), <a href="#post">post</a>(), <a href="#request">request</a>(), <a href="#readyRead">readyRead</a>(), <a href="#bytesAvailable">bytesAvailable</a>(), and <a href="#readBlock">readBlock</a>().
@@ -523,7 +523,7 @@ emitted. When it is finished the requestFinished() signal is
 emitted.
 <p> <p>See also <a href="#setHost">setHost</a>(), <a href="#get">get</a>(), <a href="#post">post</a>(), <a href="#head">head</a>(), <a href="#requestStarted">requestStarted</a>(), <a href="#requestFinished">requestFinished</a>(), and <a href="#done">done</a>().
 
-<h3 class=fn>int <a name="request-2"></a>TQHttp::request ( const&nbsp;<a href="qhttprequestheader.html">TQHttpRequestHeader</a>&nbsp;&amp;&nbsp;header, const&nbsp;<a href="qbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;data, <a href="ntqiodevice.html">TQIODevice</a>&nbsp;*&nbsp;to = 0 )
+<h3 class=fn>int <a name="request-2"></a>TQHttp::request ( const&nbsp;<a href="qhttprequestheader.html">TQHttpRequestHeader</a>&nbsp;&amp;&nbsp;header, const&nbsp;<a href="tqbytearray.html">TQByteArray</a>&nbsp;&amp;&nbsp;data, <a href="ntqiodevice.html">TQIODevice</a>&nbsp;*&nbsp;to = 0 )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> <em>data</em> is used as the content data of the HTTP request.

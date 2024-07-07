@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqframe.h"
-#include "ntqbitarray.h"
+#include "tqbitarray.h"
 #endif // QT_H
 
 #ifndef TQT_NO_LCDNUMBER

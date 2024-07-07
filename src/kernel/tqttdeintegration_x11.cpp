@@ -7,7 +7,7 @@
 #include <ntqfiledialog.h>
 #include <ntqfontdialog.h>
 #include <ntqlibrary.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqmessagebox.h>
 #include <stdlib.h>
 

@@ -49,8 +49,8 @@
 #include <ntqaccel.h>
 #include <tqaction.h>
 #include <ntqapplication.h>
-#include <ntqbitmap.h>
-#include <ntqdict.h>
+#include <tqbitmap.h>
+#include <tqdict.h>
 #include <ntqdockarea.h>
 #include <ntqdockwindow.h>
 #include <ntqfile.h>
@@ -62,7 +62,7 @@
 #include <tqmenubar.h>
 #include <ntqmessagebox.h>
 #include <tqpopupmenu.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqsettings.h>
 #include <tqstatusbar.h>
 #include <tqtoolbar.h>

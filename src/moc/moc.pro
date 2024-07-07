@@ -14,7 +14,7 @@ LIBS		=
 OBJECTS_DIR	= .
 SOURCES		= ../tools/qbuffer.cpp	    \
 		  ../tools/tqptrcollection.cpp  \
-		  ../tools/qcstring.cpp	    \
+		  ../tools/tqcstring.cpp	    \
 		  ../tools/qdatastream.cpp  \
 		  ../tools/tqdatetime.cpp    \
 		  ../tools/qfile.cpp	    \
@@ -26,13 +26,13 @@ SOURCES		= ../tools/qbuffer.cpp	    \
 		  ../tools/qglobal.cpp	    \
 		  ../tools/qgvector.cpp	    \
 		  ../tools/qiodevice.cpp    \
-		  ../tools/qregexp.cpp	    \
+		  ../tools/tqregexp.cpp	    \
 		  ../tools/tqstring.cpp	    \
 		  ../tools/qlocale.cpp	    \
                   ../tools/qunicodetables.cpp \
 		  ../tools/tqstringlist.cpp  \
 		  ../tools/tqtextstream.cpp  \
-		  ../tools/qbitarray.cpp    \
+		  ../tools/tqbitarray.cpp    \
 		  ../tools/tqmap.cpp         \
 		  ../tools/qgcache.cpp      \
 		  ../codecs/tqtextcodec.cpp \

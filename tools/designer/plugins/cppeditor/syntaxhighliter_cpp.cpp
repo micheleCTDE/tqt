@@ -38,7 +38,7 @@
 #include "tqstringlist.h"
 #include "tqmap.h"
 #include "ntqapplication.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 
 const char * const SyntaxHighlighter_CPP::keywords[] = {
     // C++ keywords

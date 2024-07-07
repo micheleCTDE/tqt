@@ -46,11 +46,11 @@
 #include "ntqpixmap.h"
 #include "tqptrvector.h"
 #include "ntqheader.h"
-#include "ntqmemarray.h"
+#include "tqmemarray.h"
 #include "tqptrlist.h"
 #include "ntqguardedptr.h"
 #include "ntqshared.h"
-#include "ntqintdict.h"
+#include "tqintdict.h"
 #include "tqstringlist.h"
 #endif // QT_H
 

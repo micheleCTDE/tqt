@@ -34,7 +34,7 @@
 #include "metatranslator.h"
 
 #include <ntqapplication.h>
-#include <ntqcstring.h>
+#include <tqcstring.h>
 #include <ntqfile.h>
 #include <ntqmessagebox.h>
 #include <tqtextcodec.h>

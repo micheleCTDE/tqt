@@ -42,7 +42,7 @@
 #ifndef TQT_NO_GROUPBOX
 #include "ntqlayout.h"
 #include "ntqpainter.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqaccel.h"
 #include "ntqradiobutton.h"
 #include "ntqfocusdata.h"

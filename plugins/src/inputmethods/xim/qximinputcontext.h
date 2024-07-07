@@ -54,7 +54,7 @@
 #include "ntqglobal.h"
 #include <ntqinputcontext.h>
 #include <ntqfont.h>
-#include <ntqcstring.h>
+#include <tqcstring.h>
 
 class TQKeyEvent;
 class TQWidget;
@@ -63,7 +63,7 @@ class TQString;
 
 
 #ifdef TQ_WS_X11
-#include "ntqmemarray.h"
+#include "tqmemarray.h"
 #include "ntqwindowdefs.h"
 #include <private/qt_x11_p.h>
 #endif

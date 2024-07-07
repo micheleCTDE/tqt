@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqmetaobject.h"
-#include "ntqasciidict.h"
+#include "tqasciidict.h"
 #endif // QT_H
 
 

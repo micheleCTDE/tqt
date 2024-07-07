@@ -127,14 +127,14 @@ void ArchiveDialog::searchDone( bool error )
     } else {
         <a href="tqstring.html">TQString</a> result(articleSearcher.readAll());
 
-        <a href="ntqregexp.html">TQRegExp</a> rx("&lt;a href=\"(http://lists\\.trolltech\\.com/qt-interest/.*)\"&gt;(.*)&lt;/a&gt;");
-<a name="x482"></a>        rx.<a href="ntqregexp.html#setMinimal">setMinimal</a>(TRUE);
+        <a href="tqregexp.html">TQRegExp</a> rx("&lt;a href=\"(http://lists\\.trolltech\\.com/qt-interest/.*)\"&gt;(.*)&lt;/a&gt;");
+<a name="x482"></a>        rx.<a href="tqregexp.html#setMinimal">setMinimal</a>(TRUE);
         int pos = 0;
         while (pos &gt;= 0) {
-<a name="x481"></a>            pos = rx.<a href="ntqregexp.html#search">search</a>(result, pos);
+<a name="x481"></a>            pos = rx.<a href="tqregexp.html#search">search</a>(result, pos);
             if (pos &gt; -1) {
-<a name="x480"></a>                pos += rx.<a href="ntqregexp.html#matchedLength">matchedLength</a>();
-<a name="x479"></a>                new <a href="qlistviewitem.html">TQListViewItem</a>(myListView, rx.<a href="ntqregexp.html#cap">cap</a>(2), rx.<a href="ntqregexp.html#cap">cap</a>(1));
+<a name="x480"></a>                pos += rx.<a href="tqregexp.html#matchedLength">matchedLength</a>();
+<a name="x479"></a>                new <a href="qlistviewitem.html">TQListViewItem</a>(myListView, rx.<a href="tqregexp.html#cap">cap</a>(2), rx.<a href="tqregexp.html#cap">cap</a>(1));
             }
         }
     }

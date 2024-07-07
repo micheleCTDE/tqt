@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqdesktopwidget.h"
-#include "ntqasciidict.h"
+#include "tqasciidict.h"
 #include "ntqpalette.h"
 #include "ntqtranslator.h"
 #include "tqstrlist.h"

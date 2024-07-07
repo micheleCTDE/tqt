@@ -37,7 +37,7 @@
 #include <ntqdir.h>
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <tqstring.h>
 #include <tqxml.h>
 

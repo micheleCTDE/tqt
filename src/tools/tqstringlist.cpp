@@ -41,7 +41,7 @@
 #include "tqstringlist.h"
 
 #ifndef TQT_NO_STRINGLIST
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "tqstrlist.h"
 #include "ntqdatastream.h"
 #include "ntqtl.h"
@@ -388,7 +388,7 @@ TQStringList& TQStringList::gres( const TQString &before, const TQString &after,
     // list == ["olpha", "beta", "gamma", "epsilon"]
     \endcode
 
-    For regexps containing \link ntqregexp.html#capturing-text
+    For regexps containing \link tqregexp.html#capturing-text
     capturing parentheses \endlink, occurrences of <b>\\1</b>,
     <b>\\2</b>, ..., in \a after are replaced with \a{rx}.cap(1),
     cap(2), ...

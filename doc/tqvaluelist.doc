@@ -61,7 +61,7 @@
     values that all have the class T. Note that TQValueList does not
     store pointers to the members of the list; it holds a copy of
     every member. This is why these kinds of classes are called "value
-    based"; TQPtrList and QDict are "pointer based".
+    based"; TQPtrList and TQDict are "pointer based".
 
     TQValueList contains and manages a collection of objects of type T
     and provides iterators that allow the contained objects to be

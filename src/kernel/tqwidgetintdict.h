@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqwidget.h"
-#include "ntqintdict.h"
+#include "tqintdict.h"
 #endif // QT_H
 
 

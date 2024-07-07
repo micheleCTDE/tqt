@@ -84,7 +84,7 @@
 
 #include "tqjpunicode.h"
 #ifndef TQT_NO_BIG_CODECS
-#include "ntqcstring.h"
+#include "tqcstring.h"
 #ifdef Q_OS_TEMP
 #include "qwinfunctions_wce.h"
 #endif

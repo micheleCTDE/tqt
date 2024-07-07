@@ -55,7 +55,7 @@
 #include <tqptrlist.h>
 #include <tqptrstack.h>
 #include <ntqpushbutton.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqsettings.h>
 #include <tqstatusbar.h>
 #include <ntqtabwidget.h>

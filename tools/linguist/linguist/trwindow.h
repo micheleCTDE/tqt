@@ -40,7 +40,7 @@
 
 #include <tqmainwindow.h>
 #include <tqptrlist.h>
-#include <ntqdict.h>
+#include <tqdict.h>
 #include <ntqprinter.h>
 #include <tqstringlist.h>
 #include <ntqpixmap.h>

@@ -84,7 +84,7 @@
 #include "tqobject.h"
 #include "ntqguardedptr.h"
 #include "ntqcleanuphandler.h"
-#include "ntqdict.h"
+#include "tqdict.h"
 #include <stdlib.h>
 
 const char * const TQSqlDatabase::defaultConnection = "qt_sql_default_connection";

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqlabel.h>
-#include <ntqbitmap.h>
+#include <tqbitmap.h>
 #include <ntqapplication.h>
 #include <ntqlayout.h>
 #include <ntqcursor.h>

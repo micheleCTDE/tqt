@@ -45,7 +45,7 @@
 
 #include "qdir_p.h"
 #include "ntqfileinfo.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "tqstringlist.h"
 
 #ifdef TQT_THREAD_SUPPORT

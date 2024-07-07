@@ -3,7 +3,7 @@
 
 #include <tqpopupmenu.h>
 #include <tqmainwindow.h>
-#include <ntqintdict.h>
+#include <tqintdict.h>
 #include <tqcanvas.h>
 
 class BouncyLogo : public TQCanvasSprite {

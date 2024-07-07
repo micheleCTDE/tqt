@@ -41,7 +41,7 @@
 #include "option.h"
 #include <ntqfile.h>
 #include <ntqdir.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <tqtextstream.h>
 #include <tqvaluestack.h>
 #ifdef Q_OS_UNIX

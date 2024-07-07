@@ -44,7 +44,7 @@
 #include "tqdatetime.h"
 #include "ntqdir.h"
 #include "qfiledefs_p.h"
-#include "ntqdeepcopy.h"
+#include "tqdeepcopy.h"
 #if defined(QT_LARGEFILE_SUPPORT)
 #include <limits.h>
 #endif

@@ -40,7 +40,7 @@
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
 #include <ntqdir.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #define NO_STATIC_COLORS
 #include <globaldefs.h>
 

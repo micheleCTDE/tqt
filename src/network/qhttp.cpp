@@ -47,7 +47,7 @@
 #include "tqmap.h"
 #include "tqstring.h"
 #include "tqstringlist.h"
-#include "ntqcstring.h"
+#include "tqcstring.h"
 #include "ntqbuffer.h"
 #include "ntqurloperator.h"
 #include "tqtimer.h"

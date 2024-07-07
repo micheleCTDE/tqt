@@ -43,7 +43,7 @@
 #include "ntqvariant.h"
 #ifndef TQT_NO_VARIANT
 #include "tqstring.h"
-#include "ntqcstring.h"
+#include "tqcstring.h"
 #include "ntqfont.h"
 #include "ntqpixmap.h"
 #include "tqimage.h"
@@ -57,12 +57,12 @@
 #include "ntqdatastream.h"
 #include "ntqregion.h"
 #include "ntqpointarray.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqcursor.h"
 #include "tqdatetime.h"
 #include "tqsizepolicy.h"
 #include "ntqshared.h"
-#include "ntqbitarray.h"
+#include "tqbitarray.h"
 #include "ntqkeysequence.h"
 #include "ntqpen.h"
 

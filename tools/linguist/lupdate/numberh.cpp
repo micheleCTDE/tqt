@@ -33,8 +33,8 @@
 
 #include <metatranslator.h>
 
-#include <ntqmemarray.h>
-#include <ntqcstring.h>
+#include <tqmemarray.h>
+#include <tqcstring.h>
 #include <tqmap.h>
 #include <tqstringlist.h>
 

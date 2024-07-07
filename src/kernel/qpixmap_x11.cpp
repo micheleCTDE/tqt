@@ -67,7 +67,7 @@
 #undef QT_MITSHM_XFORM
 #endif
 
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqpaintdevicemetrics.h"
 #include "tqimage.h"
 #include "ntqwmatrix.h"

@@ -61,7 +61,7 @@
 #include "tqimage.h"
 #include "ntqscrollbar.h"
 #include "tqstyle.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 
 // magic non-mdi things
 #include "tqtimer.h"

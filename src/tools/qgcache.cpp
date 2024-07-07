@@ -40,7 +40,7 @@
 
 #include "ntqgcache.h"
 #include "tqptrlist.h"
-#include "ntqdict.h"
+#include "tqdict.h"
 #include "tqstring.h"
 
 /*!

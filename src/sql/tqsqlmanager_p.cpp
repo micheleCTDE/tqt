@@ -49,7 +49,7 @@
 #include "tqsqldriver.h"
 #include "tqstring.h"
 #include "ntqmessagebox.h"
-#include "ntqbitarray.h"
+#include "tqbitarray.h"
 
 //#define QT_DEBUG_DATAMANAGER
 

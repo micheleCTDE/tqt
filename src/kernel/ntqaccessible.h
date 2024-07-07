@@ -44,7 +44,7 @@
 #include <private/qcom_p.h>
 #include "ntqrect.h"
 #include "ntqguardedptr.h"
-#include "ntqmemarray.h"
+#include "tqmemarray.h"
 #endif // QT_H
 
 #if defined(QT_ACCESSIBILITY_SUPPORT)

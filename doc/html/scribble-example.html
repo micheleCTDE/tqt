@@ -156,7 +156,7 @@ protected slots:
 #include &lt;<a href="tqimage-h.html">tqimage.h</a>&gt;
 #include &lt;<a href="tqstrlist-h.html">tqstrlist.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
-#include &lt;<a href="qintdict-h.html">ntqintdict.h</a>&gt;
+#include &lt;<a href="tqintdict-h.html">tqintdict.h</a>&gt;
 
 const bool no_writing = FALSE;
 
@@ -238,8 +238,8 @@ void <a name="f340"></a>Canvas::clearScreen()
 {
     TQWidget::<a href="tqwidget.html#paintEvent">paintEvent</a>( e );
 
-<a name="x920"></a>    <a href="ntqmemarray.html">TQMemArray</a>&lt;TQRect&gt; rects = e-&gt;<a href="qpaintevent.html#region">region</a>().rects();
-<a name="x913"></a>    for ( uint i = 0; i &lt; rects.<a href="ntqmemarray.html#count">count</a>(); i++ ) {
+<a name="x920"></a>    <a href="tqmemarray.html">TQMemArray</a>&lt;TQRect&gt; rects = e-&gt;<a href="qpaintevent.html#region">region</a>().rects();
+<a name="x913"></a>    for ( uint i = 0; i &lt; rects.<a href="tqmemarray.html#count">count</a>(); i++ ) {
         <a href="ntqrect.html">TQRect</a> r = rects[(int)i];
         <a href="tqimage.html#bitBlt">bitBlt</a>( this, r.<a href="ntqrect.html#x">x</a>(), r.<a href="ntqrect.html#y">y</a>(), &amp;buffer, r.<a href="ntqrect.html#x">x</a>(), r.<a href="ntqrect.html#y">y</a>(), r.<a href="ntqrect.html#width">width</a>(), r.<a href="ntqrect.html#height">height</a>() );
     }
@@ -279,12 +279,12 @@ void <a name="f340"></a>Canvas::clearScreen()
 void <a name="f342"></a>Scribble::slotSave()
 {
     <a href="tqpopupmenu.html">TQPopupMenu</a> *menu = new <a href="tqpopupmenu.html">TQPopupMenu</a>( 0 );
-    <a href="ntqintdict.html">TQIntDict</a>&lt;TQString&gt; formats;
+    <a href="tqintdict.html">TQIntDict</a>&lt;TQString&gt; formats;
 <a name="x924"></a>    formats.<a href="tqptrcollection.html#setAutoDelete">setAutoDelete</a>( TRUE );
 
     for ( unsigned int i = 0; i &lt; TQImageIO::<a href="tqimageio.html#outputFormats">outputFormats</a>().count(); i++ ) {
 <a name="x911"></a>        <a href="tqstring.html">TQString</a> str = TQString( TQImageIO::<a href="tqimageio.html#outputFormats">outputFormats</a>().at( i ) );
-<a name="x912"></a>        formats.<a href="ntqintdict.html#insert">insert</a>( menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( TQString( "%1..." ).arg( str ) ), new <a href="tqstring.html">TQString</a>( str ) );
+<a name="x912"></a>        formats.<a href="tqintdict.html#insert">insert</a>( menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( TQString( "%1..." ).arg( str ) ), new <a href="tqstring.html">TQString</a>( str ) );
     }
 
 <a name="x953"></a>    menu-&gt;<a href="tqwidget.html#setMouseTracking">setMouseTracking</a>( TRUE );

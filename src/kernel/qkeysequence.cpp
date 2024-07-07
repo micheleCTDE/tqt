@@ -46,7 +46,7 @@
 #include "ntqshared.h"
 #include "tqvaluelist.h"
 #ifndef TQT_NO_REGEXP
-# include "ntqregexp.h"
+# include "tqregexp.h"
 #endif
 
 #ifdef TQ_WS_MAC

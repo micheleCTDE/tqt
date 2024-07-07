@@ -50,7 +50,7 @@
 #include <ntqmetaobject.h>
 #include <tqwidgetlist.h>
 #include <tqmainwindow.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <private/qpluginmanager_p.h>
 #include <tqdatetime.h>
 #include <ntqfile.h>

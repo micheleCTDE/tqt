@@ -36,7 +36,7 @@
 #include <tqobject.h>
 #include <ntqmetaobject.h>
 #include <tqobjectlist.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 
 CppEditorCompletion::CppEditorCompletion( Editor *e )
     : EditorCompletion( e )

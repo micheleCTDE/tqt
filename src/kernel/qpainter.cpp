@@ -40,7 +40,7 @@
 
 #include "ntqpainter.h"
 #include "qpainter_p.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqptrstack.h"
 #include "tqptrdict.h"
 #include "ntqdatastream.h"
@@ -49,7 +49,7 @@
 #include "ntqpaintdevicemetrics.h"
 #include "ntqapplication.h"
 #include "qrichtext_p.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "ntqcleanuphandler.h"
 #include <string.h>
 

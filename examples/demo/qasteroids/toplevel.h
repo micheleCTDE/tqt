@@ -8,7 +8,7 @@
 #define __KAST_TOPLEVEL_H__
 
 #include <tqmainwindow.h>
-#include <ntqdict.h>
+#include <tqdict.h>
 #include <tqmap.h>
 
 #include "view.h"

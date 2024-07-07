@@ -38,7 +38,7 @@
 #include <ntqfile.h>
 #include <ntqframe.h>
 #include <ntqmessagebox.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <tqtextstream.h>
 
 /*
@@ -870,7 +870,7 @@ bool Dlg2Ui::checkTagName( const TQDomElement& e, const TQString& tagName )
 TQString Dlg2Ui::normalizeType( const TQString& type )
 {
     TQString t = type;
-    if ( t.isEmpty() || t == TQString("enum") || t == TQString( "qcstring" ) ||
+    if ( t.isEmpty() || t == TQString("enum") || t == TQString( "tqcstring" ) ||
 	 t == TQString("set") )
 	t = TQString( "tqstring" );
     return t;
@@ -894,7 +894,7 @@ TQVariant Dlg2Ui::getValue( const TQDomElement& e, const TQString& tagName,
 	return TQVariant( isTrue(getTextValue(e)) );
     } else if ( type == TQString("double") ) {
 	return getTextValue( e ).toDouble();
-    } else if ( type == TQString("qcstring") ) {
+    } else if ( type == TQString("tqcstring") ) {
 	return getTextValue( e ).latin1();
     } else if ( type == TQString("enum") || type == TQString("tqstring") ||
 		type == TQString("set") ) {

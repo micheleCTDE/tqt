@@ -42,7 +42,7 @@
 
 #include "tqdatetime.h"
 #include "ntqdatastream.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 
 #include <stdio.h>
 #ifndef Q_OS_TEMP

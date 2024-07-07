@@ -73,7 +73,7 @@
 #include <ntqfeatures.h>
 #include <ntqaccel.h>
 #include <ntqpixmapcache.h>
-#include <ntqbitmap.h>
+#include <tqbitmap.h>
 #include <ntqsplitter.h>
 
 // FormWindow should be able to work to some limited degree

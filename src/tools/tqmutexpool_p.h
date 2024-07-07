@@ -55,7 +55,7 @@
 
 #ifndef QT_H
 #include "tqmutex.h"
-#include "ntqmemarray.h"
+#include "tqmemarray.h"
 #endif // QT_H
 
 class TQ_EXPORT TQMutexPool

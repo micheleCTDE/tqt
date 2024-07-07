@@ -39,7 +39,7 @@
 #include "qeventloop_glib_p.h" // includes qplatformdefs.h
 #include "ntqeventloop.h"
 #include "ntqapplication.h"
-#include "ntqbitarray.h"
+#include "tqbitarray.h"
 #include "tqmutex.h"
 
 #if defined(TQT_THREAD_SUPPORT)

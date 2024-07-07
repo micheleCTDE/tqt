@@ -42,7 +42,7 @@
 #ifndef TQT_NO_STYLE
 #include "ntqapplication.h"
 #include "ntqpainter.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqpixmapcache.h"
 #include "ntqframe.h"
 #include "ntqlayout.h"

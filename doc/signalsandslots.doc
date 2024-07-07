@@ -324,7 +324,7 @@ Here is a simple commented example (code fragments from \l ntqlcdnumber.h ).
 
 \code
     #include "ntqframe.h"
-    #include "ntqbitarray.h"
+    #include "tqbitarray.h"
 
     class QLCDNumber : public QFrame
 \endcode

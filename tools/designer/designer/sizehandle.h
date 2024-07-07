@@ -35,7 +35,7 @@
 #define SIZEHANDLE_H
 
 #include <tqwidget.h>
-#include <ntqintdict.h>
+#include <tqintdict.h>
 #include <tqptrdict.h>
 
 class TQMouseEvent;

@@ -38,7 +38,7 @@
 #include "project.h"
 #include "mainwindow.h"
 #include "../interfaces/languageinterface.h"
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include "project.h"
 #include "sourcefile.h"
 #include "hierarchyview.h"

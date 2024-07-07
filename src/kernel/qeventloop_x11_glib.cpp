@@ -42,7 +42,7 @@
 #include "qeventloop_glib_p.h" // includes qplatformdefs.h
 #include "ntqeventloop.h"
 #include "ntqapplication.h"
-#include "ntqbitarray.h"
+#include "tqbitarray.h"
 #include "qcolor_p.h"
 #include "qt_x11_p.h"
 

@@ -52,7 +52,7 @@
 #include "tqwidget.h"
 #include "ntqbuffer.h"
 #include "ntqgif.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "ntqdir.h"
 #include <ctype.h>
 

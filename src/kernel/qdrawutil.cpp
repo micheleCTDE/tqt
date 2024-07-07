@@ -40,7 +40,7 @@
 
 #include "ntqdrawutil.h"
 #ifndef TQT_NO_DRAWUTIL
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqpixmapcache.h"
 #include "ntqapplication.h"
 #include "ntqpainter.h"

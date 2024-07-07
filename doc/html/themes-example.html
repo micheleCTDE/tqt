@@ -2195,7 +2195,7 @@ private:
 #include &lt;<a href="tqstylefactory-h.html">tqstylefactory.h</a>&gt;
 #include &lt;<a href="tqaction-h.html">tqaction.h</a>&gt;
 #include &lt;<a href="qsignalmapper-h.html">ntqsignalmapper.h</a>&gt;
-#include &lt;<a href="qdict-h.html">ntqdict.h</a>&gt;
+#include &lt;<a href="tqdict-h.html">tqdict.h</a>&gt;
 
 <a name="f231"></a>Themes::Themes( <a href="tqwidget.html">TQWidget</a> *parent, const char *name, WFlags f )
     : <a href="tqmainwindow.html">TQMainWindow</a>( parent, name, f )
@@ -2231,20 +2231,20 @@ private:
 <a name="x346"></a><a name="x344"></a>    list.<a href="tqvaluelist.html#insert">insert</a>(list.<a href="tqvaluelist.html#begin">begin</a>(), "Norwegian Wood");
     list.<a href="tqvaluelist.html#insert">insert</a>(list.<a href="tqvaluelist.html#begin">begin</a>(), "Metal");
 #endif
-    <a href="ntqdict.html">TQDict</a>&lt;int&gt; stylesDict( 17, FALSE );
+    <a href="tqdict.html">TQDict</a>&lt;int&gt; stylesDict( 17, FALSE );
 <a name="x345"></a>    for ( TQStringList::Iterator it = list.<a href="tqvaluelist.html#begin">begin</a>(); it != list.<a href="tqvaluelist.html#end">end</a>(); ++it ) {
         <a href="tqstring.html">TQString</a> styleStr = *it;
         <a href="tqstring.html">TQString</a> styleAccel = styleStr;
 <a name="x338"></a>        if ( stylesDict[styleAccel.<a href="tqstring.html#left">left</a>(1)] ) {
 <a name="x339"></a>            for ( uint i = 0; i &lt; styleAccel.<a href="tqstring.html#length">length</a>(); i++ ) {
 <a name="x340"></a>                if ( !stylesDict[styleAccel.<a href="tqstring.html#mid">mid</a>( i, 1 )] ) {
-<a name="x326"></a>                    stylesDict.<a href="ntqdict.html#insert">insert</a>(styleAccel.<a href="tqstring.html#mid">mid</a>( i, 1 ), (const int *)1);
+<a name="x326"></a>                    stylesDict.<a href="tqdict.html#insert">insert</a>(styleAccel.<a href="tqstring.html#mid">mid</a>( i, 1 ), (const int *)1);
 <a name="x337"></a>                    styleAccel = styleAccel.<a href="tqstring.html#insert">insert</a>( i, '&amp;' );
                     break;
                 }
             }
         } else {
-            stylesDict.<a href="ntqdict.html#insert">insert</a>(styleAccel.<a href="tqstring.html#left">left</a>(1), (const int *)1);
+            stylesDict.<a href="tqdict.html#insert">insert</a>(styleAccel.<a href="tqstring.html#left">left</a>(1), (const int *)1);
             styleAccel = "&amp;"+styleAccel;
         }
 <a name="x319"></a>        <a href="tqaction.html">TQAction</a> *a = new <a href="tqaction.html">TQAction</a>( styleStr, TQIconSet(), styleAccel, 0, ag, 0, ag-&gt;<a href="tqactiongroup.html#isExclusive">isExclusive</a>() );

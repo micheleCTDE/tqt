@@ -70,7 +70,7 @@
   string literals are removed beforehand.
 */
 
-#include <ntqregexp.h>
+#include <tqregexp.h>
 
 /* qmake ignore TQ_OBJECT */
 

@@ -34,7 +34,7 @@
 #include "uic.h"
 #include "parser.h"
 #include "domtool.h"
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <tqsizepolicy.h>
 #include <tqstringlist.h>
 #define NO_STATIC_COLORS

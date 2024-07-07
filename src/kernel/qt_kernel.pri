@@ -9,7 +9,7 @@ kernel {
 		  $$KERNEL_P/qapplication_p.h \
 		  $$KERNEL_H/ntqasyncimageio.h \
 		  $$KERNEL_H/ntqasyncio.h \
-		  $$KERNEL_H/ntqbitmap.h \
+		  $$KERNEL_H/tqbitmap.h \
 		  $$KERNEL_H/ntqbrush.h \
 		  $$KERNEL_H/ntqclipboard.h \
 		  $$KERNEL_H/ntqcolor.h \
@@ -199,7 +199,7 @@ kernel {
 		  $$KERNEL_CPP/qapplication.cpp \
 		  $$KERNEL_CPP/qasyncimageio.cpp \
 		  $$KERNEL_CPP/qasyncio.cpp \
-		  $$KERNEL_CPP/qbitmap.cpp \
+		  $$KERNEL_CPP/tqbitmap.cpp \
 		  $$KERNEL_CPP/qclipboard.cpp \
 		  $$KERNEL_CPP/qcolor.cpp \
 		  $$KERNEL_CPP/qcolor_p.cpp \

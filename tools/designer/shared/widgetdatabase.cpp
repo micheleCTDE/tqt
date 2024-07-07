@@ -38,7 +38,7 @@
 #define NO_STATIC_COLORS
 #include <globaldefs.h>
 #include <tqstrlist.h>
-#include <ntqdict.h>
+#include <tqdict.h>
 #include <ntqfile.h>
 #include <tqtextstream.h>
 #include <ntqcleanuphandler.h>

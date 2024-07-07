@@ -7,7 +7,7 @@
 
   \title How to create a large, sparse QTable 
  
-    This example shows a sparse table implementation using a QIntDict to
+    This example shows a sparse table implementation using a TQIntDict to
     keep track of the cells that are actually in use.
 
   <hr>

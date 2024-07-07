@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqcolor.h"
-#include "ntqmemarray.h"
+#include "tqmemarray.h"
 #include "ntqshared.h"
 #endif // QT_H
 

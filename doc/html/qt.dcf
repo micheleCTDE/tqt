@@ -245,80 +245,80 @@
     <section ref="qapplication-members.html" title="List of All Member Functions"/>
     <section ref="qapplication-h.html" title="Header File"/>
 </section>
-<section ref="ntqasciicache.html" title="QAsciiCache Class Reference">
-    <keyword ref="ntqasciicache.html">QAsciiCache</keyword>
-    <keyword ref="ntqasciicache.html#clear">clear</keyword>
-    <keyword ref="ntqasciicache.html#count">count</keyword>
-    <keyword ref="ntqasciicache.html#find">find</keyword>
-    <keyword ref="ntqasciicache.html#insert">insert</keyword>
-    <keyword ref="ntqasciicache.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqasciicache.html#maxCost">maxCost</keyword>
-    <keyword ref="ntqasciicache.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqasciicache.html#remove">remove</keyword>
-    <keyword ref="ntqasciicache.html#setMaxCost">setMaxCost</keyword>
-    <keyword ref="ntqasciicache.html#size">size</keyword>
-    <keyword ref="ntqasciicache.html#statistics">statistics</keyword>
-    <keyword ref="ntqasciicache.html#take">take</keyword>
-    <keyword ref="ntqasciicache.html#totalCost">totalCost</keyword>
-    <keyword ref="ntqasciicache.html#~QAsciiCache">~QAsciiCache</keyword>
-    <section ref="qasciicache-members.html" title="List of All Member Functions"/>
-    <section ref="qasciicache-h.html" title="Header File"/>
+<section ref="tqasciicache.html" title="TQAsciiCache Class Reference">
+    <keyword ref="tqasciicache.html">TQAsciiCache</keyword>
+    <keyword ref="tqasciicache.html#clear">clear</keyword>
+    <keyword ref="tqasciicache.html#count">count</keyword>
+    <keyword ref="tqasciicache.html#find">find</keyword>
+    <keyword ref="tqasciicache.html#insert">insert</keyword>
+    <keyword ref="tqasciicache.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqasciicache.html#maxCost">maxCost</keyword>
+    <keyword ref="tqasciicache.html#operator[]">operator[]</keyword>
+    <keyword ref="tqasciicache.html#remove">remove</keyword>
+    <keyword ref="tqasciicache.html#setMaxCost">setMaxCost</keyword>
+    <keyword ref="tqasciicache.html#size">size</keyword>
+    <keyword ref="tqasciicache.html#statistics">statistics</keyword>
+    <keyword ref="tqasciicache.html#take">take</keyword>
+    <keyword ref="tqasciicache.html#totalCost">totalCost</keyword>
+    <keyword ref="tqasciicache.html#~TQAsciiCache">~TQAsciiCache</keyword>
+    <section ref="tqasciicache-members.html" title="List of All Member Functions"/>
+    <section ref="tqasciicache-h.html" title="Header File"/>
 </section>
-<section ref="qasciicacheiterator.html" title="QAsciiCacheIterator Class Reference">
-    <keyword ref="qasciicacheiterator.html">QAsciiCacheIterator</keyword>
-    <keyword ref="qasciicacheiterator.html#atFirst">atFirst</keyword>
-    <keyword ref="qasciicacheiterator.html#atLast">atLast</keyword>
-    <keyword ref="qasciicacheiterator.html#count">count</keyword>
-    <keyword ref="qasciicacheiterator.html#current">current</keyword>
-    <keyword ref="qasciicacheiterator.html#currentKey">currentKey</keyword>
-    <keyword ref="qasciicacheiterator.html#isEmpty">isEmpty</keyword>
-    <keyword ref="qasciicacheiterator.html#operator-type-*">operator type *</keyword>
-    <keyword ref="qasciicacheiterator.html#operator()">operator()</keyword>
-    <keyword ref="qasciicacheiterator.html#operator++">operator++</keyword>
-    <keyword ref="qasciicacheiterator.html#operator+-eq">operator+=</keyword>
-    <keyword ref="qasciicacheiterator.html#operator--">operator--</keyword>
-    <keyword ref="qasciicacheiterator.html#operator--eq">operator-=</keyword>
-    <keyword ref="qasciicacheiterator.html#operator-eq">operator=</keyword>
-    <keyword ref="qasciicacheiterator.html#toFirst">toFirst</keyword>
-    <keyword ref="qasciicacheiterator.html#toLast">toLast</keyword>
-    <section ref="qasciicacheiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qasciicache-h.html" title="Header File"/>
+<section ref="tqasciicacheiterator.html" title="TQAsciiCacheIterator Class Reference">
+    <keyword ref="tqasciicacheiterator.html">TQAsciiCacheIterator</keyword>
+    <keyword ref="tqasciicacheiterator.html#atFirst">atFirst</keyword>
+    <keyword ref="tqasciicacheiterator.html#atLast">atLast</keyword>
+    <keyword ref="tqasciicacheiterator.html#count">count</keyword>
+    <keyword ref="tqasciicacheiterator.html#current">current</keyword>
+    <keyword ref="tqasciicacheiterator.html#currentKey">currentKey</keyword>
+    <keyword ref="tqasciicacheiterator.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqasciicacheiterator.html#operator-type-*">operator type *</keyword>
+    <keyword ref="tqasciicacheiterator.html#operator()">operator()</keyword>
+    <keyword ref="tqasciicacheiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqasciicacheiterator.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqasciicacheiterator.html#operator--">operator--</keyword>
+    <keyword ref="tqasciicacheiterator.html#operator--eq">operator-=</keyword>
+    <keyword ref="tqasciicacheiterator.html#operator-eq">operator=</keyword>
+    <keyword ref="tqasciicacheiterator.html#toFirst">toFirst</keyword>
+    <keyword ref="tqasciicacheiterator.html#toLast">toLast</keyword>
+    <section ref="tqasciicacheiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqasciicache-h.html" title="Header File"/>
 </section>
-<section ref="ntqasciidict.html" title="QAsciiDict Class Reference">
-    <keyword ref="ntqasciidict.html">QAsciiDict</keyword>
-    <keyword ref="ntqasciidict.html#clear">clear</keyword>
-    <keyword ref="ntqasciidict.html#count">count</keyword>
-    <keyword ref="ntqasciidict.html#find">find</keyword>
-    <keyword ref="ntqasciidict.html#insert">insert</keyword>
-    <keyword ref="ntqasciidict.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqasciidict.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqasciidict.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqasciidict.html#read">read</keyword>
-    <keyword ref="ntqasciidict.html#remove">remove</keyword>
-    <keyword ref="ntqasciidict.html#replace">replace</keyword>
-    <keyword ref="ntqasciidict.html#resize">resize</keyword>
-    <keyword ref="ntqasciidict.html#size">size</keyword>
-    <keyword ref="ntqasciidict.html#statistics">statistics</keyword>
-    <keyword ref="ntqasciidict.html#take">take</keyword>
-    <keyword ref="ntqasciidict.html#write">write</keyword>
-    <keyword ref="ntqasciidict.html#~QAsciiDict">~QAsciiDict</keyword>
-    <section ref="qasciidict-members.html" title="List of All Member Functions"/>
-    <section ref="qasciidict-h.html" title="Header File"/>
+<section ref="tqasciidict.html" title="TQAsciiDict Class Reference">
+    <keyword ref="tqasciidict.html">TQAsciiDict</keyword>
+    <keyword ref="tqasciidict.html#clear">clear</keyword>
+    <keyword ref="tqasciidict.html#count">count</keyword>
+    <keyword ref="tqasciidict.html#find">find</keyword>
+    <keyword ref="tqasciidict.html#insert">insert</keyword>
+    <keyword ref="tqasciidict.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqasciidict.html#operator-eq">operator=</keyword>
+    <keyword ref="tqasciidict.html#operator[]">operator[]</keyword>
+    <keyword ref="tqasciidict.html#read">read</keyword>
+    <keyword ref="tqasciidict.html#remove">remove</keyword>
+    <keyword ref="tqasciidict.html#replace">replace</keyword>
+    <keyword ref="tqasciidict.html#resize">resize</keyword>
+    <keyword ref="tqasciidict.html#size">size</keyword>
+    <keyword ref="tqasciidict.html#statistics">statistics</keyword>
+    <keyword ref="tqasciidict.html#take">take</keyword>
+    <keyword ref="tqasciidict.html#write">write</keyword>
+    <keyword ref="tqasciidict.html#~TQAsciiDict">~TQAsciiDict</keyword>
+    <section ref="tqasciidict-members.html" title="List of All Member Functions"/>
+    <section ref="tqasciidict-h.html" title="Header File"/>
 </section>
-<section ref="qasciidictiterator.html" title="QAsciiDictIterator Class Reference">
-    <keyword ref="qasciidictiterator.html">QAsciiDictIterator</keyword>
-    <keyword ref="qasciidictiterator.html#count">count</keyword>
-    <keyword ref="qasciidictiterator.html#current">current</keyword>
-    <keyword ref="qasciidictiterator.html#currentKey">currentKey</keyword>
-    <keyword ref="qasciidictiterator.html#isEmpty">isEmpty</keyword>
-    <keyword ref="qasciidictiterator.html#operator-type-*">operator type *</keyword>
-    <keyword ref="qasciidictiterator.html#operator()">operator()</keyword>
-    <keyword ref="qasciidictiterator.html#operator++">operator++</keyword>
-    <keyword ref="qasciidictiterator.html#operator+-eq">operator+=</keyword>
-    <keyword ref="qasciidictiterator.html#toFirst">toFirst</keyword>
-    <keyword ref="qasciidictiterator.html#~QAsciiDictIterator">~QAsciiDictIterator</keyword>
-    <section ref="qasciidictiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qasciidict-h.html" title="Header File"/>
+<section ref="tqasciidictiterator.html" title="TQAsciiDictIterator Class Reference">
+    <keyword ref="tqasciidictiterator.html">TQAsciiDictIterator</keyword>
+    <keyword ref="tqasciidictiterator.html#count">count</keyword>
+    <keyword ref="tqasciidictiterator.html#current">current</keyword>
+    <keyword ref="tqasciidictiterator.html#currentKey">currentKey</keyword>
+    <keyword ref="tqasciidictiterator.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqasciidictiterator.html#operator-type-*">operator type *</keyword>
+    <keyword ref="tqasciidictiterator.html#operator()">operator()</keyword>
+    <keyword ref="tqasciidictiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqasciidictiterator.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqasciidictiterator.html#toFirst">toFirst</keyword>
+    <keyword ref="tqasciidictiterator.html#~TQAsciiDictIterator">~TQAsciiDictIterator</keyword>
+    <section ref="tqasciidictiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqasciidict-h.html" title="Header File"/>
 </section>
 <section ref="ntqassistantclient.html" title="QAssistantClient Class Reference">
     <keyword ref="ntqassistantclient.html">QAssistantClient</keyword>
@@ -352,46 +352,46 @@
     <section ref="tqbig5hkscscodec-members.html" title="List of All Member Functions"/>
     <section ref="tqbig5codec-h.html" title="Header File"/>
 </section>
-<section ref="ntqbitarray.html" title="QBitArray Class Reference">
-    <keyword ref="ntqbitarray.html">QBitArray</keyword>
-    <keyword ref="ntqbitarray.html#at">at</keyword>
-    <keyword ref="ntqbitarray.html#clearBit">clearBit</keyword>
-    <keyword ref="ntqbitarray.html#copy">copy</keyword>
-    <keyword ref="ntqbitarray.html#detach">detach</keyword>
-    <keyword ref="ntqbitarray.html#fill">fill</keyword>
-    <keyword ref="ntqbitarray.html#operator-and-eq">operator&amp;=</keyword>
-    <keyword ref="ntqbitarray.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqbitarray.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqbitarray.html#operator^-eq">operator^=</keyword>
-    <keyword ref="ntqbitarray.html#operator|-eq">operator|=</keyword>
-    <keyword ref="ntqbitarray.html#operator~">operator~</keyword>
-    <keyword ref="ntqbitarray.html#pad0">pad0</keyword>
-    <keyword ref="ntqbitarray.html#resize">resize</keyword>
-    <keyword ref="ntqbitarray.html#setBit">setBit</keyword>
-    <keyword ref="ntqbitarray.html#size">size</keyword>
-    <keyword ref="ntqbitarray.html#testBit">testBit</keyword>
-    <keyword ref="ntqbitarray.html#toggleBit">toggleBit</keyword>
-    <keyword ref="ntqbitarray.html#operator-and">operator&amp;</keyword>
-    <keyword ref="ntqbitarray.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqbitarray.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <keyword ref="ntqbitarray.html#operator^">operator^</keyword>
-    <keyword ref="ntqbitarray.html#operator|">operator|</keyword>
-    <section ref="qbitarray-members.html" title="List of All Member Functions"/>
-    <section ref="qbitarray-h.html" title="Header File"/>
+<section ref="tqbitarray.html" title="TQBitArray Class Reference">
+    <keyword ref="tqbitarray.html">TQBitArray</keyword>
+    <keyword ref="tqbitarray.html#at">at</keyword>
+    <keyword ref="tqbitarray.html#clearBit">clearBit</keyword>
+    <keyword ref="tqbitarray.html#copy">copy</keyword>
+    <keyword ref="tqbitarray.html#detach">detach</keyword>
+    <keyword ref="tqbitarray.html#fill">fill</keyword>
+    <keyword ref="tqbitarray.html#operator-and-eq">operator&amp;=</keyword>
+    <keyword ref="tqbitarray.html#operator-eq">operator=</keyword>
+    <keyword ref="tqbitarray.html#operator[]">operator[]</keyword>
+    <keyword ref="tqbitarray.html#operator^-eq">operator^=</keyword>
+    <keyword ref="tqbitarray.html#operator|-eq">operator|=</keyword>
+    <keyword ref="tqbitarray.html#operator~">operator~</keyword>
+    <keyword ref="tqbitarray.html#pad0">pad0</keyword>
+    <keyword ref="tqbitarray.html#resize">resize</keyword>
+    <keyword ref="tqbitarray.html#setBit">setBit</keyword>
+    <keyword ref="tqbitarray.html#size">size</keyword>
+    <keyword ref="tqbitarray.html#testBit">testBit</keyword>
+    <keyword ref="tqbitarray.html#toggleBit">toggleBit</keyword>
+    <keyword ref="tqbitarray.html#operator-and">operator&amp;</keyword>
+    <keyword ref="tqbitarray.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqbitarray.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <keyword ref="tqbitarray.html#operator^">operator^</keyword>
+    <keyword ref="tqbitarray.html#operator|">operator|</keyword>
+    <section ref="tqbitarray-members.html" title="List of All Member Functions"/>
+    <section ref="tqbitarray-h.html" title="Header File"/>
 </section>
-<section ref="ntqbitmap.html" title="QBitmap Class Reference">
-    <keyword ref="ntqbitmap.html">QBitmap</keyword>
-    <keyword ref="ntqbitmap.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqbitmap.html#xForm">xForm</keyword>
-    <section ref="qbitmap-members.html" title="List of All Member Functions"/>
-    <section ref="qbitmap-h.html" title="Header File"/>
+<section ref="tqbitmap.html" title="TQBitmap Class Reference">
+    <keyword ref="tqbitmap.html">TQBitmap</keyword>
+    <keyword ref="tqbitmap.html#operator-eq">operator=</keyword>
+    <keyword ref="tqbitmap.html#xForm">xForm</keyword>
+    <section ref="tqbitmap-members.html" title="List of All Member Functions"/>
+    <section ref="tqbitmap-h.html" title="Header File"/>
 </section>
-<section ref="qbitval.html" title="QBitVal Class Reference">
-    <keyword ref="qbitval.html">QBitVal</keyword>
-    <keyword ref="qbitval.html#operator-int">operator int</keyword>
-    <keyword ref="qbitval.html#operator-eq">operator=</keyword>
-    <section ref="qbitval-members.html" title="List of All Member Functions"/>
-    <section ref="qbitarray-h.html" title="Header File"/>
+<section ref="tqbitval.html" title="TQBitVal Class Reference">
+    <keyword ref="tqbitval.html">TQBitVal</keyword>
+    <keyword ref="tqbitval.html#operator-int">operator int</keyword>
+    <keyword ref="tqbitval.html#operator-eq">operator=</keyword>
+    <section ref="tqbitval-members.html" title="List of All Member Functions"/>
+    <section ref="tqbitarray-h.html" title="Header File"/>
 </section>
 <section ref="qboxlayout.html" title="QBoxLayout Class Reference">
     <keyword ref="qboxlayout.html">QBoxLayout</keyword>
@@ -527,51 +527,51 @@
     <section ref="qbuttongroup-members.html" title="List of All Member Functions"/>
     <section ref="qbuttongroup-h.html" title="Header File"/>
 </section>
-<section ref="qbytearray.html" title="QByteArray Class Reference">
-    <keyword ref="qbytearray.html">QByteArray</keyword>
-    <keyword ref="qbytearray.html#qCompress">tqCompress</keyword>
-    <keyword ref="qbytearray.html#qUncompress">tqUncompress</keyword>
-    <section ref="qbytearray-members.html" title="List of All Member Functions"/>
-    <section ref="qcstring-h.html" title="Header File"/>
+<section ref="tqbytearray.html" title="TQByteArray Class Reference">
+    <keyword ref="tqbytearray.html">TQByteArray</keyword>
+    <keyword ref="tqbytearray.html#qCompress">tqCompress</keyword>
+    <keyword ref="tqbytearray.html#qUncompress">tqUncompress</keyword>
+    <section ref="tqbytearray-members.html" title="List of All Member Functions"/>
+    <section ref="tqcstring-h.html" title="Header File"/>
 </section>
-<section ref="ntqcache.html" title="QCache Class Reference">
-    <keyword ref="ntqcache.html">QCache</keyword>
-    <keyword ref="ntqcache.html#clear">clear</keyword>
-    <keyword ref="ntqcache.html#count">count</keyword>
-    <keyword ref="ntqcache.html#find">find</keyword>
-    <keyword ref="ntqcache.html#insert">insert</keyword>
-    <keyword ref="ntqcache.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqcache.html#maxCost">maxCost</keyword>
-    <keyword ref="ntqcache.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqcache.html#remove">remove</keyword>
-    <keyword ref="ntqcache.html#setMaxCost">setMaxCost</keyword>
-    <keyword ref="ntqcache.html#size">size</keyword>
-    <keyword ref="ntqcache.html#statistics">statistics</keyword>
-    <keyword ref="ntqcache.html#take">take</keyword>
-    <keyword ref="ntqcache.html#totalCost">totalCost</keyword>
-    <keyword ref="ntqcache.html#~QCache">~QCache</keyword>
-    <section ref="qcache-members.html" title="List of All Member Functions"/>
-    <section ref="qcache-h.html" title="Header File"/>
+<section ref="tqcache.html" title="TQCache Class Reference">
+    <keyword ref="tqcache.html">TQCache</keyword>
+    <keyword ref="tqcache.html#clear">clear</keyword>
+    <keyword ref="tqcache.html#count">count</keyword>
+    <keyword ref="tqcache.html#find">find</keyword>
+    <keyword ref="tqcache.html#insert">insert</keyword>
+    <keyword ref="tqcache.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqcache.html#maxCost">maxCost</keyword>
+    <keyword ref="tqcache.html#operator[]">operator[]</keyword>
+    <keyword ref="tqcache.html#remove">remove</keyword>
+    <keyword ref="tqcache.html#setMaxCost">setMaxCost</keyword>
+    <keyword ref="tqcache.html#size">size</keyword>
+    <keyword ref="tqcache.html#statistics">statistics</keyword>
+    <keyword ref="tqcache.html#take">take</keyword>
+    <keyword ref="tqcache.html#totalCost">totalCost</keyword>
+    <keyword ref="tqcache.html#~TQCache">~TQCache</keyword>
+    <section ref="tqcache-members.html" title="List of All Member Functions"/>
+    <section ref="tqcache-h.html" title="Header File"/>
 </section>
-<section ref="qcacheiterator.html" title="QCacheIterator Class Reference">
-    <keyword ref="qcacheiterator.html">QCacheIterator</keyword>
-    <keyword ref="qcacheiterator.html#atFirst">atFirst</keyword>
-    <keyword ref="qcacheiterator.html#atLast">atLast</keyword>
-    <keyword ref="qcacheiterator.html#count">count</keyword>
-    <keyword ref="qcacheiterator.html#current">current</keyword>
-    <keyword ref="qcacheiterator.html#currentKey">currentKey</keyword>
-    <keyword ref="qcacheiterator.html#isEmpty">isEmpty</keyword>
-    <keyword ref="qcacheiterator.html#operator-type-*">operator type *</keyword>
-    <keyword ref="qcacheiterator.html#operator()">operator()</keyword>
-    <keyword ref="qcacheiterator.html#operator++">operator++</keyword>
-    <keyword ref="qcacheiterator.html#operator+-eq">operator+=</keyword>
-    <keyword ref="qcacheiterator.html#operator--">operator--</keyword>
-    <keyword ref="qcacheiterator.html#operator--eq">operator-=</keyword>
-    <keyword ref="qcacheiterator.html#operator-eq">operator=</keyword>
-    <keyword ref="qcacheiterator.html#toFirst">toFirst</keyword>
-    <keyword ref="qcacheiterator.html#toLast">toLast</keyword>
-    <section ref="qcacheiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qcache-h.html" title="Header File"/>
+<section ref="tqcacheiterator.html" title="TQCacheIterator Class Reference">
+    <keyword ref="tqcacheiterator.html">TQCacheIterator</keyword>
+    <keyword ref="tqcacheiterator.html#atFirst">atFirst</keyword>
+    <keyword ref="tqcacheiterator.html#atLast">atLast</keyword>
+    <keyword ref="tqcacheiterator.html#count">count</keyword>
+    <keyword ref="tqcacheiterator.html#current">current</keyword>
+    <keyword ref="tqcacheiterator.html#currentKey">currentKey</keyword>
+    <keyword ref="tqcacheiterator.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqcacheiterator.html#operator-type-*">operator type *</keyword>
+    <keyword ref="tqcacheiterator.html#operator()">operator()</keyword>
+    <keyword ref="tqcacheiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqcacheiterator.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqcacheiterator.html#operator--">operator--</keyword>
+    <keyword ref="tqcacheiterator.html#operator--eq">operator-=</keyword>
+    <keyword ref="tqcacheiterator.html#operator-eq">operator=</keyword>
+    <keyword ref="tqcacheiterator.html#toFirst">toFirst</keyword>
+    <keyword ref="tqcacheiterator.html#toLast">toLast</keyword>
+    <section ref="tqcacheiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqcache-h.html" title="Header File"/>
 </section>
 <section ref="tqcanvas.html" title="TQCanvas Class Reference">
     <keyword ref="tqcanvas.html">TQCanvas</keyword>
@@ -1155,67 +1155,67 @@
     <section ref="qcontextmenuevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqcstring.html" title="QCString Class Reference">
-    <keyword ref="ntqcstring.html">QCString</keyword>
-    <keyword ref="ntqcstring.html#append">append</keyword>
-    <keyword ref="ntqcstring.html#contains">contains</keyword>
-    <keyword ref="ntqcstring.html#copy">copy</keyword>
-    <keyword ref="ntqcstring.html#fill">fill</keyword>
-    <keyword ref="ntqcstring.html#find">find</keyword>
-    <keyword ref="ntqcstring.html#findRev">findRev</keyword>
-    <keyword ref="ntqcstring.html#insert">insert</keyword>
-    <keyword ref="ntqcstring.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqcstring.html#isNull">isNull</keyword>
-    <keyword ref="ntqcstring.html#left">left</keyword>
-    <keyword ref="ntqcstring.html#leftJustify">leftJustify</keyword>
-    <keyword ref="ntqcstring.html#length">length</keyword>
-    <keyword ref="ntqcstring.html#lower">lower</keyword>
-    <keyword ref="ntqcstring.html#mid">mid</keyword>
-    <keyword ref="ntqcstring.html#operator-const-char-*">operator const char *</keyword>
-    <keyword ref="ntqcstring.html#operator+-eq">operator+=</keyword>
-    <keyword ref="ntqcstring.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqcstring.html#prepend">prepend</keyword>
-    <keyword ref="ntqcstring.html#remove">remove</keyword>
-    <keyword ref="ntqcstring.html#replace">replace</keyword>
-    <keyword ref="ntqcstring.html#resize">resize</keyword>
-    <keyword ref="ntqcstring.html#right">right</keyword>
-    <keyword ref="ntqcstring.html#rightJustify">rightJustify</keyword>
-    <keyword ref="ntqcstring.html#setExpand">setExpand</keyword>
-    <keyword ref="ntqcstring.html#setNum">setNum</keyword>
-    <keyword ref="ntqcstring.html#setStr">setStr</keyword>
-    <keyword ref="ntqcstring.html#simplifyWhiteSpace">simplifyWhiteSpace</keyword>
-    <keyword ref="ntqcstring.html#sprintf">sprintf</keyword>
-    <keyword ref="ntqcstring.html#stripWhiteSpace">stripWhiteSpace</keyword>
-    <keyword ref="ntqcstring.html#toDouble">toDouble</keyword>
-    <keyword ref="ntqcstring.html#toFloat">toFloat</keyword>
-    <keyword ref="ntqcstring.html#toInt">toInt</keyword>
-    <keyword ref="ntqcstring.html#toLong">toLong</keyword>
-    <keyword ref="ntqcstring.html#toShort">toShort</keyword>
-    <keyword ref="ntqcstring.html#toUInt">toUInt</keyword>
-    <keyword ref="ntqcstring.html#toULong">toULong</keyword>
-    <keyword ref="ntqcstring.html#toUShort">toUShort</keyword>
-    <keyword ref="ntqcstring.html#truncate">truncate</keyword>
-    <keyword ref="ntqcstring.html#upper">upper</keyword>
-    <keyword ref="ntqcstring.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqcstring.html#operator+">operator+</keyword>
-    <keyword ref="ntqcstring.html#operator-lt">operator&lt;</keyword>
-    <keyword ref="ntqcstring.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqcstring.html#operator-lt-eq">operator&lt;=</keyword>
-    <keyword ref="ntqcstring.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqcstring.html#operator-gt">operator&gt;</keyword>
-    <keyword ref="ntqcstring.html#operator-gt-eq">operator&gt;=</keyword>
-    <keyword ref="ntqcstring.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <keyword ref="ntqcstring.html#qmemmove">tqmemmove</keyword>
-    <keyword ref="ntqcstring.html#qstrcmp">qstrcmp</keyword>
-    <keyword ref="ntqcstring.html#qstrcpy">qstrcpy</keyword>
-    <keyword ref="ntqcstring.html#qstrdup">tqstrdup</keyword>
-    <keyword ref="ntqcstring.html#qstricmp">tqstricmp</keyword>
-    <keyword ref="ntqcstring.html#qstrlen">tqstrlen</keyword>
-    <keyword ref="ntqcstring.html#qstrncmp">tqstrncmp</keyword>
-    <keyword ref="ntqcstring.html#qstrncpy">tqstrncpy</keyword>
-    <keyword ref="ntqcstring.html#qstrnicmp">tqstrnicmp</keyword>
-    <section ref="qcstring-members.html" title="List of All Member Functions"/>
-    <section ref="qcstring-h.html" title="Header File"/>
+<section ref="tqcstring.html" title="TQCString Class Reference">
+    <keyword ref="tqcstring.html">TQCString</keyword>
+    <keyword ref="tqcstring.html#append">append</keyword>
+    <keyword ref="tqcstring.html#contains">contains</keyword>
+    <keyword ref="tqcstring.html#copy">copy</keyword>
+    <keyword ref="tqcstring.html#fill">fill</keyword>
+    <keyword ref="tqcstring.html#find">find</keyword>
+    <keyword ref="tqcstring.html#findRev">findRev</keyword>
+    <keyword ref="tqcstring.html#insert">insert</keyword>
+    <keyword ref="tqcstring.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqcstring.html#isNull">isNull</keyword>
+    <keyword ref="tqcstring.html#left">left</keyword>
+    <keyword ref="tqcstring.html#leftJustify">leftJustify</keyword>
+    <keyword ref="tqcstring.html#length">length</keyword>
+    <keyword ref="tqcstring.html#lower">lower</keyword>
+    <keyword ref="tqcstring.html#mid">mid</keyword>
+    <keyword ref="tqcstring.html#operator-const-char-*">operator const char *</keyword>
+    <keyword ref="tqcstring.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqcstring.html#operator-eq">operator=</keyword>
+    <keyword ref="tqcstring.html#prepend">prepend</keyword>
+    <keyword ref="tqcstring.html#remove">remove</keyword>
+    <keyword ref="tqcstring.html#replace">replace</keyword>
+    <keyword ref="tqcstring.html#resize">resize</keyword>
+    <keyword ref="tqcstring.html#right">right</keyword>
+    <keyword ref="tqcstring.html#rightJustify">rightJustify</keyword>
+    <keyword ref="tqcstring.html#setExpand">setExpand</keyword>
+    <keyword ref="tqcstring.html#setNum">setNum</keyword>
+    <keyword ref="tqcstring.html#setStr">setStr</keyword>
+    <keyword ref="tqcstring.html#simplifyWhiteSpace">simplifyWhiteSpace</keyword>
+    <keyword ref="tqcstring.html#sprintf">sprintf</keyword>
+    <keyword ref="tqcstring.html#stripWhiteSpace">stripWhiteSpace</keyword>
+    <keyword ref="tqcstring.html#toDouble">toDouble</keyword>
+    <keyword ref="tqcstring.html#toFloat">toFloat</keyword>
+    <keyword ref="tqcstring.html#toInt">toInt</keyword>
+    <keyword ref="tqcstring.html#toLong">toLong</keyword>
+    <keyword ref="tqcstring.html#toShort">toShort</keyword>
+    <keyword ref="tqcstring.html#toUInt">toUInt</keyword>
+    <keyword ref="tqcstring.html#toULong">toULong</keyword>
+    <keyword ref="tqcstring.html#toUShort">toUShort</keyword>
+    <keyword ref="tqcstring.html#truncate">truncate</keyword>
+    <keyword ref="tqcstring.html#upper">upper</keyword>
+    <keyword ref="tqcstring.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqcstring.html#operator+">operator+</keyword>
+    <keyword ref="tqcstring.html#operator-lt">operator&lt;</keyword>
+    <keyword ref="tqcstring.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqcstring.html#operator-lt-eq">operator&lt;=</keyword>
+    <keyword ref="tqcstring.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqcstring.html#operator-gt">operator&gt;</keyword>
+    <keyword ref="tqcstring.html#operator-gt-eq">operator&gt;=</keyword>
+    <keyword ref="tqcstring.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <keyword ref="tqcstring.html#qmemmove">tqmemmove</keyword>
+    <keyword ref="tqcstring.html#qstrcmp">qstrcmp</keyword>
+    <keyword ref="tqcstring.html#qstrcpy">qstrcpy</keyword>
+    <keyword ref="tqcstring.html#qstrdup">tqstrdup</keyword>
+    <keyword ref="tqcstring.html#qstricmp">tqstricmp</keyword>
+    <keyword ref="tqcstring.html#qstrlen">tqstrlen</keyword>
+    <keyword ref="tqcstring.html#qstrncmp">tqstrncmp</keyword>
+    <keyword ref="tqcstring.html#qstrncpy">tqstrncpy</keyword>
+    <keyword ref="tqcstring.html#qstrnicmp">tqstrnicmp</keyword>
+    <section ref="tqcstring-members.html" title="List of All Member Functions"/>
+    <section ref="tqcstring-h.html" title="Header File"/>
 </section>
 <section ref="ntqcursor.html" title="QCursor Class Reference">
     <keyword ref="ntqcursor.html">QCursor</keyword>
@@ -1593,12 +1593,12 @@
     <section ref="tqdatetimeeditbase-members.html" title="List of All Member Functions"/>
     <section ref="tqdatetimeedit-h.html" title="Header File"/>
 </section>
-<section ref="ntqdeepcopy.html" title="QDeepCopy Class Reference">
-    <keyword ref="ntqdeepcopy.html">QDeepCopy</keyword>
-    <keyword ref="ntqdeepcopy.html#operator-T">operator T</keyword>
-    <keyword ref="ntqdeepcopy.html#operator-eq">operator=</keyword>
-    <section ref="qdeepcopy-members.html" title="List of All Member Functions"/>
-    <section ref="qdeepcopy-h.html" title="Header File"/>
+<section ref="tqdeepcopy.html" title="TQDeepCopy Class Reference">
+    <keyword ref="tqdeepcopy.html">TQDeepCopy</keyword>
+    <keyword ref="tqdeepcopy.html#operator-T">operator T</keyword>
+    <keyword ref="tqdeepcopy.html#operator-eq">operator=</keyword>
+    <section ref="tqdeepcopy-members.html" title="List of All Member Functions"/>
+    <section ref="tqdeepcopy-h.html" title="Header File"/>
 </section>
 <section ref="ntqdesktopwidget.html" title="QDesktopWidget Class Reference">
     <keyword ref="ntqdesktopwidget.html">QDesktopWidget</keyword>
@@ -1685,40 +1685,40 @@
     <section ref="qdialog-members.html" title="List of All Member Functions"/>
     <section ref="qdialog-h.html" title="Header File"/>
 </section>
-<section ref="ntqdict.html" title="QDict Class Reference">
-    <keyword ref="ntqdict.html">QDict</keyword>
-    <keyword ref="ntqdict.html#clear">clear</keyword>
-    <keyword ref="ntqdict.html#count">count</keyword>
-    <keyword ref="ntqdict.html#find">find</keyword>
-    <keyword ref="ntqdict.html#insert">insert</keyword>
-    <keyword ref="ntqdict.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqdict.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqdict.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqdict.html#read">read</keyword>
-    <keyword ref="ntqdict.html#remove">remove</keyword>
-    <keyword ref="ntqdict.html#replace">replace</keyword>
-    <keyword ref="ntqdict.html#resize">resize</keyword>
-    <keyword ref="ntqdict.html#size">size</keyword>
-    <keyword ref="ntqdict.html#statistics">statistics</keyword>
-    <keyword ref="ntqdict.html#take">take</keyword>
-    <keyword ref="ntqdict.html#write">write</keyword>
-    <keyword ref="ntqdict.html#~QDict">~QDict</keyword>
-    <section ref="qdict-members.html" title="List of All Member Functions"/>
-    <section ref="qdict-h.html" title="Header File"/>
+<section ref="tqdict.html" title="TQDict Class Reference">
+    <keyword ref="tqdict.html">TQDict</keyword>
+    <keyword ref="tqdict.html#clear">clear</keyword>
+    <keyword ref="tqdict.html#count">count</keyword>
+    <keyword ref="tqdict.html#find">find</keyword>
+    <keyword ref="tqdict.html#insert">insert</keyword>
+    <keyword ref="tqdict.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqdict.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdict.html#operator[]">operator[]</keyword>
+    <keyword ref="tqdict.html#read">read</keyword>
+    <keyword ref="tqdict.html#remove">remove</keyword>
+    <keyword ref="tqdict.html#replace">replace</keyword>
+    <keyword ref="tqdict.html#resize">resize</keyword>
+    <keyword ref="tqdict.html#size">size</keyword>
+    <keyword ref="tqdict.html#statistics">statistics</keyword>
+    <keyword ref="tqdict.html#take">take</keyword>
+    <keyword ref="tqdict.html#write">write</keyword>
+    <keyword ref="tqdict.html#~TQDict">~TQDict</keyword>
+    <section ref="tqdict-members.html" title="List of All Member Functions"/>
+    <section ref="tqdict-h.html" title="Header File"/>
 </section>
-<section ref="qdictiterator.html" title="QDictIterator Class Reference">
-    <keyword ref="qdictiterator.html">QDictIterator</keyword>
-    <keyword ref="qdictiterator.html#count">count</keyword>
-    <keyword ref="qdictiterator.html#current">current</keyword>
-    <keyword ref="qdictiterator.html#currentKey">currentKey</keyword>
-    <keyword ref="qdictiterator.html#isEmpty">isEmpty</keyword>
-    <keyword ref="qdictiterator.html#operator-type-*">operator type *</keyword>
-    <keyword ref="qdictiterator.html#operator()">operator()</keyword>
-    <keyword ref="qdictiterator.html#operator++">operator++</keyword>
-    <keyword ref="qdictiterator.html#toFirst">toFirst</keyword>
-    <keyword ref="qdictiterator.html#~QDictIterator">~QDictIterator</keyword>
-    <section ref="qdictiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qdict-h.html" title="Header File"/>
+<section ref="tqdictiterator.html" title="TQDictIterator Class Reference">
+    <keyword ref="tqdictiterator.html">TQDictIterator</keyword>
+    <keyword ref="tqdictiterator.html#count">count</keyword>
+    <keyword ref="tqdictiterator.html#current">current</keyword>
+    <keyword ref="tqdictiterator.html#currentKey">currentKey</keyword>
+    <keyword ref="tqdictiterator.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqdictiterator.html#operator-type-*">operator type *</keyword>
+    <keyword ref="tqdictiterator.html#operator()">operator()</keyword>
+    <keyword ref="tqdictiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqdictiterator.html#toFirst">toFirst</keyword>
+    <keyword ref="tqdictiterator.html#~TQDictIterator">~TQDictIterator</keyword>
+    <section ref="tqdictiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqdict-h.html" title="Header File"/>
 </section>
 <section ref="ntqdir.html" title="QDir Class Reference">
     <keyword ref="ntqdir.html">QDir</keyword>
@@ -3560,80 +3560,80 @@
     <section ref="qinputdialog-members.html" title="List of All Member Functions"/>
     <section ref="qinputdialog-h.html" title="Header File"/>
 </section>
-<section ref="ntqintcache.html" title="QIntCache Class Reference">
-    <keyword ref="ntqintcache.html">QIntCache</keyword>
-    <keyword ref="ntqintcache.html#clear">clear</keyword>
-    <keyword ref="ntqintcache.html#count">count</keyword>
-    <keyword ref="ntqintcache.html#find">find</keyword>
-    <keyword ref="ntqintcache.html#insert">insert</keyword>
-    <keyword ref="ntqintcache.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqintcache.html#maxCost">maxCost</keyword>
-    <keyword ref="ntqintcache.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqintcache.html#remove">remove</keyword>
-    <keyword ref="ntqintcache.html#setMaxCost">setMaxCost</keyword>
-    <keyword ref="ntqintcache.html#size">size</keyword>
-    <keyword ref="ntqintcache.html#statistics">statistics</keyword>
-    <keyword ref="ntqintcache.html#take">take</keyword>
-    <keyword ref="ntqintcache.html#totalCost">totalCost</keyword>
-    <keyword ref="ntqintcache.html#~QIntCache">~QIntCache</keyword>
-    <section ref="qintcache-members.html" title="List of All Member Functions"/>
-    <section ref="qintcache-h.html" title="Header File"/>
+<section ref="tqintcache.html" title="TQIntCache Class Reference">
+    <keyword ref="tqintcache.html">TQIntCache</keyword>
+    <keyword ref="tqintcache.html#clear">clear</keyword>
+    <keyword ref="tqintcache.html#count">count</keyword>
+    <keyword ref="tqintcache.html#find">find</keyword>
+    <keyword ref="tqintcache.html#insert">insert</keyword>
+    <keyword ref="tqintcache.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqintcache.html#maxCost">maxCost</keyword>
+    <keyword ref="tqintcache.html#operator[]">operator[]</keyword>
+    <keyword ref="tqintcache.html#remove">remove</keyword>
+    <keyword ref="tqintcache.html#setMaxCost">setMaxCost</keyword>
+    <keyword ref="tqintcache.html#size">size</keyword>
+    <keyword ref="tqintcache.html#statistics">statistics</keyword>
+    <keyword ref="tqintcache.html#take">take</keyword>
+    <keyword ref="tqintcache.html#totalCost">totalCost</keyword>
+    <keyword ref="tqintcache.html#~TQIntCache">~TQIntCache</keyword>
+    <section ref="tqintcache-members.html" title="List of All Member Functions"/>
+    <section ref="tqintcache-h.html" title="Header File"/>
 </section>
-<section ref="qintcacheiterator.html" title="QIntCacheIterator Class Reference">
-    <keyword ref="qintcacheiterator.html">QIntCacheIterator</keyword>
-    <keyword ref="qintcacheiterator.html#atFirst">atFirst</keyword>
-    <keyword ref="qintcacheiterator.html#atLast">atLast</keyword>
-    <keyword ref="qintcacheiterator.html#count">count</keyword>
-    <keyword ref="qintcacheiterator.html#current">current</keyword>
-    <keyword ref="qintcacheiterator.html#currentKey">currentKey</keyword>
-    <keyword ref="qintcacheiterator.html#isEmpty">isEmpty</keyword>
-    <keyword ref="qintcacheiterator.html#operator-type-*">operator type *</keyword>
-    <keyword ref="qintcacheiterator.html#operator()">operator()</keyword>
-    <keyword ref="qintcacheiterator.html#operator++">operator++</keyword>
-    <keyword ref="qintcacheiterator.html#operator+-eq">operator+=</keyword>
-    <keyword ref="qintcacheiterator.html#operator--">operator--</keyword>
-    <keyword ref="qintcacheiterator.html#operator--eq">operator-=</keyword>
-    <keyword ref="qintcacheiterator.html#operator-eq">operator=</keyword>
-    <keyword ref="qintcacheiterator.html#toFirst">toFirst</keyword>
-    <keyword ref="qintcacheiterator.html#toLast">toLast</keyword>
-    <section ref="qintcacheiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qintcache-h.html" title="Header File"/>
+<section ref="tqintcacheiterator.html" title="TQIntCacheIterator Class Reference">
+    <keyword ref="tqintcacheiterator.html">TQIntCacheIterator</keyword>
+    <keyword ref="tqintcacheiterator.html#atFirst">atFirst</keyword>
+    <keyword ref="tqintcacheiterator.html#atLast">atLast</keyword>
+    <keyword ref="tqintcacheiterator.html#count">count</keyword>
+    <keyword ref="tqintcacheiterator.html#current">current</keyword>
+    <keyword ref="tqintcacheiterator.html#currentKey">currentKey</keyword>
+    <keyword ref="tqintcacheiterator.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqintcacheiterator.html#operator-type-*">operator type *</keyword>
+    <keyword ref="tqintcacheiterator.html#operator()">operator()</keyword>
+    <keyword ref="tqintcacheiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqintcacheiterator.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqintcacheiterator.html#operator--">operator--</keyword>
+    <keyword ref="tqintcacheiterator.html#operator--eq">operator-=</keyword>
+    <keyword ref="tqintcacheiterator.html#operator-eq">operator=</keyword>
+    <keyword ref="tqintcacheiterator.html#toFirst">toFirst</keyword>
+    <keyword ref="tqintcacheiterator.html#toLast">toLast</keyword>
+    <section ref="tqintcacheiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqintcache-h.html" title="Header File"/>
 </section>
-<section ref="ntqintdict.html" title="QIntDict Class Reference">
-    <keyword ref="ntqintdict.html">QIntDict</keyword>
-    <keyword ref="ntqintdict.html#clear">clear</keyword>
-    <keyword ref="ntqintdict.html#count">count</keyword>
-    <keyword ref="ntqintdict.html#find">find</keyword>
-    <keyword ref="ntqintdict.html#insert">insert</keyword>
-    <keyword ref="ntqintdict.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqintdict.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqintdict.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqintdict.html#read">read</keyword>
-    <keyword ref="ntqintdict.html#remove">remove</keyword>
-    <keyword ref="ntqintdict.html#replace">replace</keyword>
-    <keyword ref="ntqintdict.html#resize">resize</keyword>
-    <keyword ref="ntqintdict.html#size">size</keyword>
-    <keyword ref="ntqintdict.html#statistics">statistics</keyword>
-    <keyword ref="ntqintdict.html#take">take</keyword>
-    <keyword ref="ntqintdict.html#write">write</keyword>
-    <keyword ref="ntqintdict.html#~QIntDict">~QIntDict</keyword>
-    <section ref="qintdict-members.html" title="List of All Member Functions"/>
-    <section ref="qintdict-h.html" title="Header File"/>
+<section ref="tqintdict.html" title="TQIntDict Class Reference">
+    <keyword ref="tqintdict.html">TQIntDict</keyword>
+    <keyword ref="tqintdict.html#clear">clear</keyword>
+    <keyword ref="tqintdict.html#count">count</keyword>
+    <keyword ref="tqintdict.html#find">find</keyword>
+    <keyword ref="tqintdict.html#insert">insert</keyword>
+    <keyword ref="tqintdict.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqintdict.html#operator-eq">operator=</keyword>
+    <keyword ref="tqintdict.html#operator[]">operator[]</keyword>
+    <keyword ref="tqintdict.html#read">read</keyword>
+    <keyword ref="tqintdict.html#remove">remove</keyword>
+    <keyword ref="tqintdict.html#replace">replace</keyword>
+    <keyword ref="tqintdict.html#resize">resize</keyword>
+    <keyword ref="tqintdict.html#size">size</keyword>
+    <keyword ref="tqintdict.html#statistics">statistics</keyword>
+    <keyword ref="tqintdict.html#take">take</keyword>
+    <keyword ref="tqintdict.html#write">write</keyword>
+    <keyword ref="tqintdict.html#~TQIntDict">~TQIntDict</keyword>
+    <section ref="tqintdict-members.html" title="List of All Member Functions"/>
+    <section ref="tqintdict-h.html" title="Header File"/>
 </section>
-<section ref="qintdictiterator.html" title="QIntDictIterator Class Reference">
-    <keyword ref="qintdictiterator.html">QIntDictIterator</keyword>
-    <keyword ref="qintdictiterator.html#count">count</keyword>
-    <keyword ref="qintdictiterator.html#current">current</keyword>
-    <keyword ref="qintdictiterator.html#currentKey">currentKey</keyword>
-    <keyword ref="qintdictiterator.html#isEmpty">isEmpty</keyword>
-    <keyword ref="qintdictiterator.html#operator-type-*">operator type *</keyword>
-    <keyword ref="qintdictiterator.html#operator()">operator()</keyword>
-    <keyword ref="qintdictiterator.html#operator++">operator++</keyword>
-    <keyword ref="qintdictiterator.html#operator+-eq">operator+=</keyword>
-    <keyword ref="qintdictiterator.html#toFirst">toFirst</keyword>
-    <keyword ref="qintdictiterator.html#~QIntDictIterator">~QIntDictIterator</keyword>
-    <section ref="qintdictiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qintdict-h.html" title="Header File"/>
+<section ref="tqintdictiterator.html" title="TQIntDictIterator Class Reference">
+    <keyword ref="tqintdictiterator.html">TQIntDictIterator</keyword>
+    <keyword ref="tqintdictiterator.html#count">count</keyword>
+    <keyword ref="tqintdictiterator.html#current">current</keyword>
+    <keyword ref="tqintdictiterator.html#currentKey">currentKey</keyword>
+    <keyword ref="tqintdictiterator.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqintdictiterator.html#operator-type-*">operator type *</keyword>
+    <keyword ref="tqintdictiterator.html#operator()">operator()</keyword>
+    <keyword ref="tqintdictiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqintdictiterator.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqintdictiterator.html#toFirst">toFirst</keyword>
+    <keyword ref="tqintdictiterator.html#~TQIntDictIterator">~TQIntDictIterator</keyword>
+    <section ref="tqintdictiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqintdict-h.html" title="Header File"/>
 </section>
 <section ref="qintvalidator.html" title="QIntValidator Class Reference">
     <keyword ref="qintvalidator.html">QIntValidator</keyword>
@@ -4504,43 +4504,43 @@
     <section ref="tqmapiterator-members.html" title="List of All Member Functions"/>
     <section ref="tqmap-h.html" title="Header File"/>
 </section>
-<section ref="ntqmemarray.html" title="QMemArray Class Reference">
-    <keyword ref="ntqmemarray.html">QMemArray</keyword>
-    <keyword ref="ntqmemarray.html#ConstIterator">ConstIterator</keyword>
-    <keyword ref="ntqmemarray.html#Iterator">Iterator</keyword>
-    <keyword ref="ntqmemarray.html#assign">assign</keyword>
-    <keyword ref="ntqmemarray.html#at">at</keyword>
-    <keyword ref="ntqmemarray.html#begin">begin</keyword>
-    <keyword ref="ntqmemarray.html#bsearch">bsearch</keyword>
-    <keyword ref="ntqmemarray.html#contains">contains</keyword>
-    <keyword ref="ntqmemarray.html#copy">copy</keyword>
-    <keyword ref="ntqmemarray.html#count">count</keyword>
-    <keyword ref="ntqmemarray.html#data">data</keyword>
-    <keyword ref="ntqmemarray.html#detach">detach</keyword>
-    <keyword ref="ntqmemarray.html#duplicate">duplicate</keyword>
-    <keyword ref="ntqmemarray.html#end">end</keyword>
-    <keyword ref="ntqmemarray.html#fill">fill</keyword>
-    <keyword ref="ntqmemarray.html#find">find</keyword>
-    <keyword ref="ntqmemarray.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqmemarray.html#isNull">isNull</keyword>
-    <keyword ref="ntqmemarray.html#nrefs">nrefs</keyword>
-    <keyword ref="ntqmemarray.html#operator-const-type-*">operator const type *</keyword>
-    <keyword ref="ntqmemarray.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqmemarray.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqmemarray.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqmemarray.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqmemarray.html#resetRawData">resetRawData</keyword>
-    <keyword ref="ntqmemarray.html#resize">resize</keyword>
-    <keyword ref="ntqmemarray.html#setRawData">setRawData</keyword>
-    <keyword ref="ntqmemarray.html#size">size</keyword>
-    <keyword ref="ntqmemarray.html#sort">sort</keyword>
-    <keyword ref="ntqmemarray.html#truncate">truncate</keyword>
-    <keyword ref="ntqmemarray.html#~QMemArray">~QMemArray</keyword>
-    <keyword ref="ntqmemarray.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqmemarray.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <keyword ref="ntqmemarray.html#qChecksum">tqChecksum</keyword>
-    <section ref="qmemarray-members.html" title="List of All Member Functions"/>
-    <section ref="qmemarray-h.html" title="Header File"/>
+<section ref="tqmemarray.html" title="TQMemArray Class Reference">
+    <keyword ref="tqmemarray.html">TQMemArray</keyword>
+    <keyword ref="tqmemarray.html#ConstIterator">ConstIterator</keyword>
+    <keyword ref="tqmemarray.html#Iterator">Iterator</keyword>
+    <keyword ref="tqmemarray.html#assign">assign</keyword>
+    <keyword ref="tqmemarray.html#at">at</keyword>
+    <keyword ref="tqmemarray.html#begin">begin</keyword>
+    <keyword ref="tqmemarray.html#bsearch">bsearch</keyword>
+    <keyword ref="tqmemarray.html#contains">contains</keyword>
+    <keyword ref="tqmemarray.html#copy">copy</keyword>
+    <keyword ref="tqmemarray.html#count">count</keyword>
+    <keyword ref="tqmemarray.html#data">data</keyword>
+    <keyword ref="tqmemarray.html#detach">detach</keyword>
+    <keyword ref="tqmemarray.html#duplicate">duplicate</keyword>
+    <keyword ref="tqmemarray.html#end">end</keyword>
+    <keyword ref="tqmemarray.html#fill">fill</keyword>
+    <keyword ref="tqmemarray.html#find">find</keyword>
+    <keyword ref="tqmemarray.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqmemarray.html#isNull">isNull</keyword>
+    <keyword ref="tqmemarray.html#nrefs">nrefs</keyword>
+    <keyword ref="tqmemarray.html#operator-const-type-*">operator const type *</keyword>
+    <keyword ref="tqmemarray.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqmemarray.html#operator-eq">operator=</keyword>
+    <keyword ref="tqmemarray.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqmemarray.html#operator[]">operator[]</keyword>
+    <keyword ref="tqmemarray.html#resetRawData">resetRawData</keyword>
+    <keyword ref="tqmemarray.html#resize">resize</keyword>
+    <keyword ref="tqmemarray.html#setRawData">setRawData</keyword>
+    <keyword ref="tqmemarray.html#size">size</keyword>
+    <keyword ref="tqmemarray.html#sort">sort</keyword>
+    <keyword ref="tqmemarray.html#truncate">truncate</keyword>
+    <keyword ref="tqmemarray.html#~TQMemArray">~TQMemArray</keyword>
+    <keyword ref="tqmemarray.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqmemarray.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <keyword ref="tqmemarray.html#qChecksum">tqChecksum</keyword>
+    <section ref="tqmemarray-members.html" title="List of All Member Functions"/>
+    <section ref="tqmemarray-h.html" title="Header File"/>
 </section>
 <section ref="tqmenubar.html" title="TQMenuBar Class Reference">
     <keyword ref="tqmenubar.html">TQMenuBar</keyword>
@@ -5298,7 +5298,7 @@
     <keyword ref="ntqpixmap.html#height">height</keyword>
     <keyword ref="ntqpixmap.html#imageFormat">imageFormat</keyword>
     <keyword ref="ntqpixmap.html#isNull">isNull</keyword>
-    <keyword ref="ntqpixmap.html#isQBitmap">isQBitmap</keyword>
+    <keyword ref="ntqpixmap.html#isTQBitmap">isTQBitmap</keyword>
     <keyword ref="ntqpixmap.html#load">load</keyword>
     <keyword ref="ntqpixmap.html#loadFromData">loadFromData</keyword>
     <keyword ref="ntqpixmap.html#mask">mask</keyword>
@@ -5888,43 +5888,43 @@
     <section ref="qrect-members.html" title="List of All Member Functions"/>
     <section ref="qrect-h.html" title="Header File"/>
 </section>
-<section ref="ntqregexp.html" title="QRegExp Class Reference">
-    <keyword ref="ntqregexp.html">QRegExp</keyword>
-    <keyword ref="ntqregexp.html#CaretMode">CaretMode</keyword>
-    <keyword ref="ntqregexp.html#cap">cap</keyword>
-    <keyword ref="ntqregexp.html#capturedTexts">capturedTexts</keyword>
-    <keyword ref="ntqregexp.html#caseSensitive">caseSensitive</keyword>
-    <keyword ref="ntqregexp.html#errorString">errorString</keyword>
-    <keyword ref="ntqregexp.html#escape">escape</keyword>
-    <keyword ref="ntqregexp.html#exactMatch">exactMatch</keyword>
-    <keyword ref="ntqregexp.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqregexp.html#isValid">isValid</keyword>
-    <keyword ref="ntqregexp.html#matchedLength">matchedLength</keyword>
-    <keyword ref="ntqregexp.html#minimal">minimal</keyword>
-    <keyword ref="ntqregexp.html#numCaptures">numCaptures</keyword>
-    <keyword ref="ntqregexp.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqregexp.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqregexp.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqregexp.html#pattern">pattern</keyword>
-    <keyword ref="ntqregexp.html#pos">pos</keyword>
-    <keyword ref="ntqregexp.html#search">search</keyword>
-    <keyword ref="ntqregexp.html#searchRev">searchRev</keyword>
-    <keyword ref="ntqregexp.html#setCaseSensitive">setCaseSensitive</keyword>
-    <keyword ref="ntqregexp.html#setMinimal">setMinimal</keyword>
-    <keyword ref="ntqregexp.html#setPattern">setPattern</keyword>
-    <keyword ref="ntqregexp.html#setWildcard">setWildcard</keyword>
-    <keyword ref="ntqregexp.html#wildcard">wildcard</keyword>
-    <keyword ref="ntqregexp.html#~QRegExp">~QRegExp</keyword>
-    <section ref="qregexp-members.html" title="List of All Member Functions"/>
-    <section ref="qregexp-h.html" title="Header File"/>
+<section ref="tqregexp.html" title="TQRegExp Class Reference">
+    <keyword ref="tqregexp.html">TQRegExp</keyword>
+    <keyword ref="tqregexp.html#CaretMode">CaretMode</keyword>
+    <keyword ref="tqregexp.html#cap">cap</keyword>
+    <keyword ref="tqregexp.html#capturedTexts">capturedTexts</keyword>
+    <keyword ref="tqregexp.html#caseSensitive">caseSensitive</keyword>
+    <keyword ref="tqregexp.html#errorString">errorString</keyword>
+    <keyword ref="tqregexp.html#escape">escape</keyword>
+    <keyword ref="tqregexp.html#exactMatch">exactMatch</keyword>
+    <keyword ref="tqregexp.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqregexp.html#isValid">isValid</keyword>
+    <keyword ref="tqregexp.html#matchedLength">matchedLength</keyword>
+    <keyword ref="tqregexp.html#minimal">minimal</keyword>
+    <keyword ref="tqregexp.html#numCaptures">numCaptures</keyword>
+    <keyword ref="tqregexp.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqregexp.html#operator-eq">operator=</keyword>
+    <keyword ref="tqregexp.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqregexp.html#pattern">pattern</keyword>
+    <keyword ref="tqregexp.html#pos">pos</keyword>
+    <keyword ref="tqregexp.html#search">search</keyword>
+    <keyword ref="tqregexp.html#searchRev">searchRev</keyword>
+    <keyword ref="tqregexp.html#setCaseSensitive">setCaseSensitive</keyword>
+    <keyword ref="tqregexp.html#setMinimal">setMinimal</keyword>
+    <keyword ref="tqregexp.html#setPattern">setPattern</keyword>
+    <keyword ref="tqregexp.html#setWildcard">setWildcard</keyword>
+    <keyword ref="tqregexp.html#wildcard">wildcard</keyword>
+    <keyword ref="tqregexp.html#~TQRegExp">~TQRegExp</keyword>
+    <section ref="tqregexp-members.html" title="List of All Member Functions"/>
+    <section ref="tqregexp-h.html" title="Header File"/>
 </section>
-<section ref="qregexpvalidator.html" title="QRegExpValidator Class Reference">
-    <keyword ref="qregexpvalidator.html">QRegExpValidator</keyword>
-    <keyword ref="qregexpvalidator.html#regExp">regExp</keyword>
-    <keyword ref="qregexpvalidator.html#setRegExp">setRegExp</keyword>
-    <keyword ref="qregexpvalidator.html#validate">validate</keyword>
-    <keyword ref="qregexpvalidator.html#~QRegExpValidator">~QRegExpValidator</keyword>
-    <section ref="qregexpvalidator-members.html" title="List of All Member Functions"/>
+<section ref="tqregexpvalidator.html" title="TQRegExpValidator Class Reference">
+    <keyword ref="tqregexpvalidator.html">TQRegExpValidator</keyword>
+    <keyword ref="tqregexpvalidator.html#regExp">regExp</keyword>
+    <keyword ref="tqregexpvalidator.html#setRegExp">setRegExp</keyword>
+    <keyword ref="tqregexpvalidator.html#validate">validate</keyword>
+    <keyword ref="tqregexpvalidator.html#~TQRegExpValidator">~TQRegExpValidator</keyword>
+    <section ref="tqregexpvalidator-members.html" title="List of All Member Functions"/>
     <section ref="qvalidator-h.html" title="Header File"/>
 </section>
 <section ref="ntqregion.html" title="QRegion Class Reference">

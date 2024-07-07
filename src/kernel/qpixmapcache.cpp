@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqpixmapcache.h"
-#include "ntqcache.h"
+#include "tqcache.h"
 #include "tqobject.h"
 #include "ntqcleanuphandler.h"
 

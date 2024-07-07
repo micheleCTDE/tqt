@@ -42,8 +42,8 @@
 #include <ntqdir.h>
 #include <ntqfile.h>
 #include <tqtextstream.h>
-#include <ntqregexp.h>
-#include <ntqdict.h>
+#include <tqregexp.h>
+#include <tqdict.h>
 #if defined(Q_OS_UNIX)
 #include <unistd.h>
 #else

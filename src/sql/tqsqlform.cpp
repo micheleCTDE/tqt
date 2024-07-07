@@ -47,7 +47,7 @@
 #include "tqsqlrecord.h"
 #include "tqstringlist.h"
 #include "tqwidget.h"
-#include "ntqdict.h"
+#include "tqdict.h"
 
 class TQSqlFormPrivate
 {

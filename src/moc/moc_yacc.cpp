@@ -72,13 +72,13 @@
 void yyerror( const char *msg );
 
 #include "qplatformdefs.h"
-#include "ntqasciidict.h"
+#include "tqasciidict.h"
 #include "tqdatetime.h"
-#include "ntqdict.h"
+#include "tqdict.h"
 #include "ntqfile.h"
 #include "ntqdir.h"
 #include "tqptrlist.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "tqstrlist.h"
 #ifdef MOC_MWERKS_PLUGIN
 # ifdef Q_OS_MACX

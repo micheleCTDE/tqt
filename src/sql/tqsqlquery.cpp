@@ -48,7 +48,7 @@
 #include "tqsqldriver.h"
 #include "tqsqldatabase.h"
 #include "tqsql.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "private/tqsqlextension_p.h"
 
 

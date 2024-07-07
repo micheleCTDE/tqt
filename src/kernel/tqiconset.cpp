@@ -43,7 +43,7 @@
 #ifndef TQT_NO_ICONSET
 
 #include "ntqapplication.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqcleanuphandler.h"
 #include "tqimage.h"
 #include "ntqpainter.h"

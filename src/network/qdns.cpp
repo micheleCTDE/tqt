@@ -65,7 +65,7 @@
 #ifndef TQT_NO_DNS
 
 #include "tqdatetime.h"
-#include "ntqdict.h"
+#include "tqdict.h"
 #include "tqptrlist.h"
 #include "tqstring.h"
 #include "tqtimer.h"

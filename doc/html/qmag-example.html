@@ -58,7 +58,7 @@ magnified area as a .bmp file.
 #include &lt;<a href="tqimage-h.html">tqimage.h</a>&gt;
 #include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
 #include &lt;<a href="qfiledialog-h.html">ntqfiledialog.h</a>&gt;
-#include &lt;<a href="qregexp-h.html">ntqregexp.h</a>&gt;
+#include &lt;<a href="tqregexp-h.html">tqregexp.h</a>&gt;
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
@@ -401,10 +401,10 @@ void <a name="f490"></a>MagWidget::grabAround(TQPoint pos)
     grab();
 /*
     if ( multiSaveButton-&gt;<a href="ntqbutton.html#isOn">isOn</a>() &amp;&amp; !multifn.<a href="tqstring.html#isEmpty">isEmpty</a>() ) {
-        <a href="ntqregexp.html">TQRegExp</a> num("[0-9][0-9]*");
+        <a href="tqregexp.html">TQRegExp</a> num("[0-9][0-9]*");
         int start;
         int len;
-<a name="x1791"></a>        if ((start=num.<a href="ntqregexp.html#match">match</a>(multifn,0,&amp;len))&gt;=0)
+<a name="x1791"></a>        if ((start=num.<a href="tqregexp.html#match">match</a>(multifn,0,&amp;len))&gt;=0)
 <a name="x1794"></a>            multifn.<a href="tqstring.html#replace">replace</a>(num,
 <a name="x1793"></a>                TQString().setNum(multifn.<a href="tqstring.html#mid">mid</a>(start,len).toInt()+1)
             );

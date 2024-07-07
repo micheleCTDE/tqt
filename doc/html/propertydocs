@@ -245,7 +245,7 @@ The default is FALSE.
     <name>QButton::pixmap</name>
     <doc href="ntqbutton.html#pixmap-prop">
 &lt;p&gt;This property holds the pixmap shown on the button.
-&lt;p&gt;If the pixmap is monochrome (i.e. it is a &lt;a href="ntqbitmap.html"&gt;QBitmap&lt;/a&gt; or its &lt;a href="ntqpixmap.html#depth"&gt;depth&lt;/a&gt; is 1) and it does not have a mask,
+&lt;p&gt;If the pixmap is monochrome (i.e. it is a &lt;a href="tqbitmap.html"&gt;TQBitmap&lt;/a&gt; or its &lt;a href="ntqpixmap.html#depth"&gt;depth&lt;/a&gt; is 1) and it does not have a mask,
 this property will set the pixmap to be its own mask. The purpose
 of this is to draw transparent bitmaps which are important for
 toggle buttons, for example.

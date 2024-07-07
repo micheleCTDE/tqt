@@ -34,7 +34,7 @@
 #include <tqxml.h>
 #include <tqtextcodec.h>
 #include <ntqfileinfo.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqdir.h>
 
 #define QT_TITLE "TQt Reference Documentation"

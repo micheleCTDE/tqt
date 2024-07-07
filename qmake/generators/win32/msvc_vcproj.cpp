@@ -40,8 +40,8 @@
 #include "option.h"
 #include "qtmd5.h" // SG's MD5 addon
 #include <ntqdir.h>
-#include <ntqregexp.h>
-#include <ntqdict.h>
+#include <tqregexp.h>
+#include <tqdict.h>
 #include <ntquuid.h>
 #include <stdlib.h>
 #include <ntqsettings.h>

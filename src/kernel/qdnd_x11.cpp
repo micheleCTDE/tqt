@@ -45,14 +45,14 @@
 #ifndef TQT_NO_DRAGANDDROP
 
 #include "tqwidget.h"
-#include "ntqintdict.h"
+#include "tqintdict.h"
 #include "tqdatetime.h"
-#include "ntqdict.h"
+#include "tqdict.h"
 #include "ntqguardedptr.h"
 #include "tqdragobject.h"
 #include "tqobjectlist.h"
 #include "ntqcursor.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqpainter.h"
 
 #include "qt_x11_p.h"

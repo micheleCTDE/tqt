@@ -43,7 +43,7 @@
 #define TQSTRING_H
 
 #ifndef QT_H
-#include "ntqcstring.h"
+#include "tqcstring.h"
 #endif // QT_H
 
 #ifndef TQT_NO_CAST_ASCII

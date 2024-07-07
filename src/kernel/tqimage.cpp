@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqimage.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "ntqfile.h"
 #include "ntqdatastream.h"
 #include "tqtextstream.h"
@@ -3878,7 +3878,7 @@ static TQImageHandler *get_image_handler( const char *format )
 
 /*!
     Defines an image I/O handler for the image format called \a
-    format, which is recognized using the \link ntqregexp.html#details
+    format, which is recognized using the \link tqregexp.html#details
     regular expression\endlink \a header, read using \a readImage and
     written using \a writeImage.
 

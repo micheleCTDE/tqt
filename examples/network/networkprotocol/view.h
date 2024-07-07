@@ -11,7 +11,7 @@
 #define VIEW_H
 
 #include <ntqvbox.h>
-#include <ntqcstring.h>
+#include <tqcstring.h>
 #include <ntqurloperator.h>
 
 class TQMultiLineEdit;

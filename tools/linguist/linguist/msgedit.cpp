@@ -56,7 +56,7 @@
 #include <ntqvbox.h>
 #include <tqmainwindow.h>
 #include <ntqheader.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <ntqdockarea.h>
 #include <ntqdockwindow.h>
 #include <ntqscrollview.h>

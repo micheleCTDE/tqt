@@ -40,7 +40,7 @@
 
 #include "ntqpixmap.h"
 
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqimage.h"
 #include "tqwidget.h"
 #include "ntqpainter.h"

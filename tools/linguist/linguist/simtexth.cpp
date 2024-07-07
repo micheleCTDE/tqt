@@ -35,8 +35,8 @@
 
 #include <metatranslator.h>
 
-#include <ntqcstring.h>
-#include <ntqdict.h>
+#include <tqcstring.h>
+#include <tqdict.h>
 #include <tqmap.h>
 #include <tqstring.h>
 #include <tqstringlist.h>

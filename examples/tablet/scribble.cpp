@@ -25,7 +25,7 @@
 #include <tqimage.h>
 #include <tqstrlist.h>
 #include <tqpopupmenu.h>
-#include <ntqintdict.h>
+#include <tqintdict.h>
 
 
 

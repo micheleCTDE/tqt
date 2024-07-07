@@ -10,7 +10,7 @@
 #ifndef INFODATA_H
 #define INFODATA_H
 
-#include <ntqdict.h>
+#include <tqdict.h>
 #include <tqstringlist.h>
 
 

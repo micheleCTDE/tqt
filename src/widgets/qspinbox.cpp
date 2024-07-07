@@ -44,7 +44,7 @@
 #include "ntqcursor.h"
 #include "ntqpushbutton.h"
 #include "ntqpainter.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqlineedit.h"
 #include "ntqvalidator.h"
 #include "ntqpixmapcache.h"

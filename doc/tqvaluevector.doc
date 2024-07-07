@@ -60,7 +60,7 @@
     of values that all have the class T. TQValueVector does not store
     pointers to the members of the vector; it holds a copy of every
     member. TQValueVector is said to be value based; in contrast,
-    TQPtrList and QDict are pointer based.
+    TQPtrList and TQDict are pointer based.
 
     TQValueVector contains and manages a collection of objects of type
     T and provides random access iterators that allow the contained

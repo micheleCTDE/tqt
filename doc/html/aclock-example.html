@@ -98,7 +98,7 @@ private:
 #include "aclock.h"
 #include &lt;<a href="tqtimer-h.html">tqtimer.h</a>&gt;
 #include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
-#include &lt;<a href="qbitmap-h.html">ntqbitmap.h</a>&gt;
+#include &lt;<a href="tqbitmap-h.html">tqbitmap.h</a>&gt;
 
 //
 // Constructs an analog clock widget that uses an internal TQTimer.
@@ -172,7 +172,7 @@ void AnalogClock::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="qp
 
 void AnalogClock::updateMask()  // paint clock mask
 {
-    <a href="ntqbitmap.html">TQBitmap</a> bm( <a href="tqwidget.html#size">size</a>() );
+    <a href="tqbitmap.html">TQBitmap</a> bm( <a href="tqwidget.html#size">size</a>() );
     bm.<a href="ntqpixmap.html#fill">fill</a>( color0 );                  //transparent
 
     <a href="ntqpainter.html">TQPainter</a> paint;

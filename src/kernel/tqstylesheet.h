@@ -45,7 +45,7 @@
 #include "tqstring.h"
 #include "tqvaluelist.h"
 #include "tqptrvector.h"
-#include "ntqdict.h"
+#include "tqdict.h"
 #include "tqobject.h"
 #endif // QT_H
 

@@ -49,7 +49,7 @@ const int XKeyRelease = KeyRelease;
 #include "tqwidget.h"
 #include "tqstring.h"
 #include "tqptrlist.h"
-#include "ntqintdict.h"
+#include "tqintdict.h"
 #include "tqtextcodec.h"
 
 #include <stdlib.h>

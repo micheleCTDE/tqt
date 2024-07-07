@@ -60,7 +60,7 @@
 #include "ntqtabwidget.h"
 #include "ntqtabbar.h"
 #include "ntqlistview.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqcleanuphandler.h"
 #include "ntqdockwindow.h"
 #include "tqobjectlist.h"

@@ -70,7 +70,7 @@
 #include "tqobjectlist.h"
 #include "tqwidgetlist.h"
 #include "tqwidgetintdict.h"
-#include "ntqbitarray.h"
+#include "tqbitarray.h"
 #include "ntqpainter.h"
 #include "ntqpixmapcache.h"
 #include "tqdatetime.h"
@@ -80,7 +80,7 @@
 #include "ntqsocketnotifier.h"
 #include "tqsessionmanager.h"
 #include "tqvaluelist.h"
-#include "ntqdict.h"
+#include "tqdict.h"
 #include "ntqguardedptr.h"
 #include "ntqclipboard.h"
 #include "ntqwhatsthis.h" // ######## dependency

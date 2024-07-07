@@ -19,9 +19,9 @@ OBJS=project.o main.o makefile.o unixmake.o unixmake2.o borland_bmake.o mingw_ma
  	metrowerks_xml.o pbuilder_pbx.o msvc_objectmodel.o property.o meta.o qtmd5.o
 
 #qt code
-QTOBJS=tqstring.o quuid.o tqtextstream.o qiodevice.o qglobal.o qgdict.o qcstring.o qdatastream.o \
- 	qgarray.o qbuffer.o qglist.o tqptrcollection.o qfile.o qfile_win.o qregexp.o qgvector.o \
- 	qgcache.o qbitarray.o qdir.o qfileinfo_win.o qdir_win.o qfileinfo.o tqdatetime.o \
+QTOBJS=tqstring.o quuid.o tqtextstream.o qiodevice.o qglobal.o qgdict.o tqcstring.o qdatastream.o \
+ 	qgarray.o qbuffer.o qglist.o tqptrcollection.o qfile.o qfile_win.o tqregexp.o qgvector.o \
+ 	qgcache.o tqbitarray.o qdir.o qfileinfo_win.o qdir_win.o qfileinfo.o tqdatetime.o \
  	tqstringlist.o tqmap.o qlibrary.o qlibrary_win.o qconfig.o qsettings.o qsettings_win.o qunicodetables.o \
 	qlocale.o
 
@@ -64,8 +64,8 @@ qglobal.o: ..\src\tools\qglobal.cpp
 qgdict.o: ..\src\tools\qgdict.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qgdict.cpp
 
-qcstring.o: ..\src\tools\qcstring.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qcstring.cpp
+tqcstring.o: ..\src\tools\tqcstring.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqcstring.cpp
 
 tqstring.o: ..\src\tools\tqstring.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqstring.cpp
@@ -100,8 +100,8 @@ qfile_win.o: ..\src\tools\qfile_win.cpp
 tqtextcodec.o: ..\src\codecs\tqtextcodec.cpp
 	$(CXX) $(CXXFLAGS) ..\src\codecs\tqtextcodec.cpp
 
-qregexp.o: ..\src\tools\qregexp.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qregexp.cpp
+tqregexp.o: ..\src\tools\tqregexp.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqregexp.cpp
 
 qgvector.o: ..\src\tools\qgvector.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qgvector.cpp
@@ -109,8 +109,8 @@ qgvector.o: ..\src\tools\qgvector.cpp
 qgcache.o: ..\src\tools\qgcache.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qgcache.cpp
 
-qbitarray.o: ..\src\tools\qbitarray.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qbitarray.cpp
+tqbitarray.o: ..\src\tools\tqbitarray.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqbitarray.cpp
 
 qdir.o: ..\src\tools\qdir.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qdir.cpp

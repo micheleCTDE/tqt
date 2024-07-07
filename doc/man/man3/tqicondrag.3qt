@@ -25,7 +25,7 @@ Inherits TQDragObject.
 .BI "void \fBappend\fR ( const TQIconDragItem & i, const QRect & pr, const QRect & tr )"
 .br
 .ti -1c
-.BI "virtual QByteArray \fBencodedData\fR ( const char * mime ) const"
+.BI "virtual TQByteArray \fBencodedData\fR ( const char * mime ) const"
 .br
 .in -1c
 .SS "Static Public Members"
@@ -41,7 +41,7 @@ A TQIconDrag object is used to maintain information about the positions of dragg
 .PP
 If you want to use the extended drag-and-drop functionality of TQIconView, create a TQIconDrag object in a reimplementation of TQIconView::dragObject(). Then create a TQIconDragItem for each item which should be dragged, set the data it represents with TQIconDragItem::setData(), and add each TQIconDragItem to the drag object using append().
 .PP
-The data in TQIconDragItems is stored in a QByteArray and is mime-typed (see TQMimeSource and the Drag and Drop overview). If you want to use your own mime-types derive a class from TQIconDrag and reimplement format(), encodedData() and canDecode().
+The data in TQIconDragItems is stored in a TQByteArray and is mime-typed (see TQMimeSource and the Drag and Drop overview). If you want to use your own mime-types derive a class from TQIconDrag and reimplement format(), encodedData() and canDecode().
 .PP
 The fileiconview example program demonstrates the use of the TQIconDrag class including subclassing and reimplementing dragObject(), format(), encodedData() and canDecode(). See the files \fCqt/examples/fileiconview/qfileiconview.h\fR and \fCqt/examples/fileiconview/qfileiconview.cpp\fR.
 .PP
@@ -63,7 +63,7 @@ Example: fileiconview/qfileiconview.cpp.
 Returns TRUE if \fIe\fR can be decoded by the TQIconDrag, otherwise return FALSE.
 .PP
 Example: fileiconview/qfileiconview.cpp.
-.SH "QByteArray TQIconDrag::encodedData ( const char * mime ) const\fC [virtual]\fR"
+.SH "TQByteArray TQIconDrag::encodedData ( const char * mime ) const\fC [virtual]\fR"
 Returns the encoded data of the drag object if \fImime\fR is application/x-qiconlist.
 .PP
 Example: fileiconview/qfileiconview.cpp.

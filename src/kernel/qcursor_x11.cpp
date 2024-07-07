@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqcursor.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqimage.h"
 #include "ntqapplication.h"
 #include "ntqdatastream.h"

@@ -240,7 +240,7 @@ Subclasses of TQDragObject will override the
 const char* format(int i) const
 \endlink and
 \link TQDragObject::encodedData()
-QByteArray encodedData(const char* mimetype) const
+TQByteArray encodedData(const char* mimetype) const
 \endlink
 members, and provide a set-method to encode the media data and static
 members canDecode() and decode() to decode incoming data, similar to
@@ -248,7 +248,7 @@ members canDecode() and decode() to decode incoming data, similar to
 bool canDecode(TQMimeSource*) const
 \endlink and
 \link TQImageDrag::decode()
-QByteArray decode(TQMimeSource*) const
+TQByteArray decode(TQMimeSource*) const
 \endlink
 of TQImageDrag.
 Of course, you can provide drag-only or drop-only support for a media

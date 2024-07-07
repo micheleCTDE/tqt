@@ -65,7 +65,7 @@
 #include "ntqlistview.h"
 #include "ntqcheckbox.h"
 #include "ntqradiobutton.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "ntqprogressbar.h"
 #include "ntqlistbox.h"
 #include "private/qdialogbuttons_p.h"

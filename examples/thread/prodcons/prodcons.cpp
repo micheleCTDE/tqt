@@ -9,7 +9,7 @@
 #include <ntqlayout.h>
 #include <ntqevent.h>
 #include <ntqlabel.h>
-#include <ntqcstring.h>
+#include <tqcstring.h>
 #include <tqtextstream.h>
 #include <ntqfile.h>
 

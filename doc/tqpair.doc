@@ -58,7 +58,7 @@
     that TQPair does not store pointers to the two elements; it holds a
     copy of every member. This is why these kinds of classes are
     called \e{value based}. If you're interested in \e{pointer based}
-    classes see, for example, TQPtrList and QDict.
+    classes see, for example, TQPtrList and TQDict.
 
     TQPair holds one copy of type T1 and one copy of type T2, but does
     not provide iterators to access these elements. Instead, the two

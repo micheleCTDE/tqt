@@ -43,7 +43,7 @@
 #include "ntqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
-#include "ntqbitarray.h"
+#include "tqbitarray.h"
 #include "tqptrvector.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"

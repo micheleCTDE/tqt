@@ -37,7 +37,7 @@
 #include "formwindow.h"
 
 #include <ntqpainter.h>
-#include <ntqbitmap.h>
+#include <tqbitmap.h>
 #include <ntqapplication.h>
 
 OrderIndicator::OrderIndicator( int i, TQWidget* w, FormWindow *fw )

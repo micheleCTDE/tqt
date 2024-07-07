@@ -13,7 +13,7 @@
 #include <tqimage.h>
 #include <ntqlabel.h>
 #include <ntqfiledialog.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 
 #include <ntqapplication.h>
 #include <ntqpainter.h>

@@ -5,7 +5,7 @@
 #include <ntqlabel.h>
 #include <ntqlayout.h>
 #include <ntqpushbutton.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <tqstatusbar.h>
 #include <ntqtable.h>
 

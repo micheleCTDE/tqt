@@ -12,7 +12,7 @@
 #include <stdlib.h>
 #include <ntqurloperator.h>
 #include <tqstringlist.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 
 Nntp::Nntp()
     : TQNetworkProtocol(), connectionReady( FALSE ),

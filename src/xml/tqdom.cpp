@@ -44,11 +44,11 @@
 
 #include "tqxml.h"
 #include "tqptrlist.h"
-#include "ntqdict.h"
+#include "tqdict.h"
 #include "tqtextstream.h"
 #include "tqtextcodec.h"
 #include "ntqiodevice.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "ntqbuffer.h"
 
 /*

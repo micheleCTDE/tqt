@@ -43,7 +43,7 @@
 #include "tqobject.h"
 #include "tqobjectlist.h"
 #include "ntqsignalslotimp.h"
-#include "ntqregexp.h"
+#include "tqregexp.h"
 #include "ntqmetaobject.h"
 #include <private/qucom_p.h>
 #include "qucomextra_p.h"

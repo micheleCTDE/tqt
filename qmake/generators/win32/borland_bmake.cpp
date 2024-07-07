@@ -39,7 +39,7 @@
 #include "borland_bmake.h"
 #include "option.h"
 #include <ntqdir.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 #include <time.h>
 #include <stdlib.h>
 

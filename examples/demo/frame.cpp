@@ -19,7 +19,7 @@
 #include <tqstylefactory.h>
 #include <tqaction.h>
 #include <ntqsignalmapper.h>
-#include <ntqdict.h>
+#include <tqdict.h>
 #include <ntqdir.h>
 #include <tqtextcodec.h>
 #include <stdlib.h>

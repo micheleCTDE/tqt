@@ -40,7 +40,7 @@
 
 #include "qplatformdefs.h"
 
-#include "ntqasciidict.h"
+#include "tqasciidict.h"
 #include <tqdatetime.h>
 #include <limits.h>
 #include <stdio.h>

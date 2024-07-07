@@ -43,7 +43,7 @@
 #include "ntqnamespace.h"
 #include "ntqpaintdevicemetrics.h"
 #include "ntqpainter.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqimage.h"
 #include "tqobjectlist.h"
 #include "ntqlayout.h"

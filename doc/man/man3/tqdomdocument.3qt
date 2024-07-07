@@ -87,10 +87,10 @@ Inherits TQDomNode.
 .BI "TQDomElement \fBdocumentElement\fR () const"
 .br
 .ti -1c
-.BI "bool \fBsetContent\fR ( const QCString & buffer, bool namespaceProcessing, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
+.BI "bool \fBsetContent\fR ( const TQCString & buffer, bool namespaceProcessing, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
 .br
 .ti -1c
-.BI "bool \fBsetContent\fR ( const QByteArray & buffer, bool namespaceProcessing, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
+.BI "bool \fBsetContent\fR ( const TQByteArray & buffer, bool namespaceProcessing, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
 .br
 .ti -1c
 .BI "bool \fBsetContent\fR ( const TQString & text, bool namespaceProcessing, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
@@ -99,10 +99,10 @@ Inherits TQDomNode.
 .BI "bool \fBsetContent\fR ( TQIODevice * dev, bool namespaceProcessing, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
 .br
 .ti -1c
-.BI "bool \fBsetContent\fR ( const QCString & buffer, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
+.BI "bool \fBsetContent\fR ( const TQCString & buffer, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
 .br
 .ti -1c
-.BI "bool \fBsetContent\fR ( const QByteArray & buffer, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
+.BI "bool \fBsetContent\fR ( const TQByteArray & buffer, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
 .br
 .ti -1c
 .BI "bool \fBsetContent\fR ( const TQString & text, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
@@ -126,10 +126,10 @@ Inherits TQDomNode.
 .BI "TQString \fBtoString\fR ( int indent ) const"
 .br
 .ti -1c
-.BI "QCString \fBtoCString\fR () const"
+.BI "TQCString \fBtoCString\fR () const"
 .br
 .ti -1c
-.BI "QCString \fBtoCString\fR ( int indent ) const"
+.BI "TQCString \fBtoCString\fR ( int indent ) const"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -344,7 +344,7 @@ Reimplemented from TQDomNode.
 Assigns \fIx\fR to this DOM document.
 .PP
 The data of the copy is shared (shallow copy): modifying one node will also change the other. If you want to make a deep copy, use cloneNode().
-.SH "bool TQDomDocument::setContent ( const QByteArray & buffer, bool namespaceProcessing, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
+.SH "bool TQDomDocument::setContent ( const TQByteArray & buffer, bool namespaceProcessing, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
 This function parses the XML document from the byte array \fIbuffer\fR and sets it as the content of the document. It tries to detect the encoding of the document as required by the XML specification.
 .PP
 If \fInamespaceProcessing\fR is TRUE, the parser recognizes namespaces in the XML file and sets the prefix name, local name and namespace URI to appropriate values. If \fInamespaceProcessing\fR is FALSE, the parser does no namespace processing when it reads the XML file.
@@ -356,7 +356,7 @@ If \fInamespaceProcessing\fR is TRUE, the function TQDomNode::prefix() returns a
 If \fInamespaceProcessing\fR is FALSE, the functions TQDomNode::prefix(), TQDomNode::localName() and TQDomNode::namespaceURI() return TQString::null.
 .PP
 See also TQDomNode::namespaceURI(), TQDomNode::localName(), TQDomNode::prefix(), TQString::isNull(), and TQString::isEmpty().
-.SH "bool TQDomDocument::setContent ( const QCString & buffer, bool namespaceProcessing, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
+.SH "bool TQDomDocument::setContent ( const TQCString & buffer, bool namespaceProcessing, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 This function reads the XML document from the C string \fIbuffer\fR.
@@ -370,7 +370,7 @@ This function reads the XML document from the string \fItext\fR. Since \fItext\f
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 This function reads the XML document from the IO device \fIdev\fR.
-.SH "bool TQDomDocument::setContent ( const QCString & buffer, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
+.SH "bool TQDomDocument::setContent ( const TQCString & buffer, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 This function reads the XML document from the C string \fIbuffer\fR.
@@ -378,7 +378,7 @@ This function reads the XML document from the C string \fIbuffer\fR.
 No namespace processing is performed.
 .PP
 \fBWarning:\fR This function does not try to detect the encoding: instead it assumes that the C string is UTF-8 encoded.
-.SH "bool TQDomDocument::setContent ( const QByteArray & buffer, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
+.SH "bool TQDomDocument::setContent ( const TQByteArray & buffer, TQString * errorMsg = 0, int * errorLine = 0, int * errorColumn = 0 )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 This function reads the XML document from the byte array \fIbuffer\fR.
@@ -404,11 +404,11 @@ This function reads the XML document from the TQXmlInputSource \fIsource\fR and 
 This function doesn't change the features of the \fIreader\fR. If you want to use certain features for parsing you can use this function to set up the reader appropriate.
 .PP
 See also TQXmlSimpleReader.
-.SH "QCString TQDomDocument::toCString () const"
-Converts the parsed document back to its textual representation and returns a QCString for that is encoded in UTF-8.
+.SH "TQCString TQDomDocument::toCString () const"
+Converts the parsed document back to its textual representation and returns a TQCString for that is encoded in UTF-8.
 .PP
 See also toString().
-.SH "QCString TQDomDocument::toCString ( int indent ) const"
+.SH "TQCString TQDomDocument::toCString ( int indent ) const"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 This function uses \fIindent\fR as the amount of space to indent subelements.

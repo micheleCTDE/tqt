@@ -41,7 +41,7 @@
 #include <ntqdir.h>
 #include <ntqfile.h>
 #include <ntqfileinfo.h>
-#include <ntqregexp.h>
+#include <tqregexp.h>
 
 TQString project_builtin_regx() //calculate the builtin regular expression..
 { 

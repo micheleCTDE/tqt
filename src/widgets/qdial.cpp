@@ -47,7 +47,7 @@
 #include "ntqcolor.h"
 #include "ntqapplication.h"
 #include "ntqregion.h"
-#include "ntqbitmap.h"
+#include "tqbitmap.h"
 #include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"

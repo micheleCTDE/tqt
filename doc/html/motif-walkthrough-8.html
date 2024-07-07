@@ -127,7 +127,7 @@ number (with an indication that the page is invalid).
 the new widgets in our <em>Main Window</em> widget.
 <p> Note: <a href="tqtextedit.html#text">TQTextEdit::text</a>() returns a <a href="tqstring.html">TQString</a>, which needs to be converted
 into a normal <tt>char*</tt> array.  To do this we create a copy of the
-string in the local encoding.  We need to make the copy using <a href="ntqcstring.html#qstrdup">tqstrdup</a>() because the data contained in the <a href="ntqcstring.html">TQCString</a> returned by
+string in the local encoding.  We need to make the copy using <a href="tqcstring.html#qstrdup">tqstrdup</a>() because the data contained in the <a href="tqcstring.html">TQCString</a> returned by
 <a href="tqstring.html#local8Bit">TQString::local8Bit</a>() is deallocated when the TQCString is destroyed.
 <p> <pre></pre>
 <p> The <tt>TextChanged()</tt> function does nothing more than set the <tt>modified</tt> variable to 1.  Our new <tt>MainWindow::textChanged()</tt> function
@@ -163,7 +163,7 @@ values.
 currently displayed, so we use <a href="tqtextedit.html#text">TQTextEdit::text</a>() instead of <tt>XmTextGetString()</tt>.  Note: TQTextEdit::text() returns a <a href="tqstring.html">TQString</a>, which
 needs to be converted into a normal <tt>char*</tt> array.  To do this we
 create a copy of the string in the local encoding.  We need to make
-the copy using <a href="ntqcstring.html#qstrdup">tqstrdup</a>() because the data contained in the <a href="ntqcstring.html">TQCString</a>
+the copy using <a href="tqcstring.html#qstrdup">tqstrdup</a>() because the data contained in the <a href="tqcstring.html">TQCString</a>
 returned by <a href="tqstring.html#local8Bit">TQString::local8Bit</a>() is deallocated when the TQCString is
 destroyed.
 <p> <pre></pre>
