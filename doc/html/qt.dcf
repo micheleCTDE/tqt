@@ -1011,13 +1011,13 @@
     <section ref="qcolordialog-members.html" title="List of All Member Functions"/>
     <section ref="qcolordialog-h.html" title="Header File"/>
 </section>
-<section ref="qcolordrag.html" title="QColorDrag Class Reference">
-    <keyword ref="qcolordrag.html">QColorDrag</keyword>
-    <keyword ref="qcolordrag.html#canDecode">canDecode</keyword>
-    <keyword ref="qcolordrag.html#decode">decode</keyword>
-    <keyword ref="qcolordrag.html#setColor">setColor</keyword>
-    <section ref="qcolordrag-members.html" title="List of All Member Functions"/>
-    <section ref="qdragobject-h.html" title="Header File"/>
+<section ref="tqcolordrag.html" title="TQColorDrag Class Reference">
+    <keyword ref="tqcolordrag.html">TQColorDrag</keyword>
+    <keyword ref="tqcolordrag.html#canDecode">canDecode</keyword>
+    <keyword ref="tqcolordrag.html#decode">decode</keyword>
+    <keyword ref="tqcolordrag.html#setColor">setColor</keyword>
+    <section ref="tqcolordrag-members.html" title="List of All Member Functions"/>
+    <section ref="tqdragobject-h.html" title="Header File"/>
 </section>
 <section ref="qcolorgroup.html" title="QColorGroup Class Reference">
     <keyword ref="qcolorgroup.html">QColorGroup</keyword>
@@ -2181,63 +2181,63 @@
     <section ref="qdoublevalidator-members.html" title="List of All Member Functions"/>
     <section ref="qvalidator-h.html" title="Header File"/>
 </section>
-<section ref="qdragenterevent.html" title="QDragEnterEvent Class Reference">
-    <keyword ref="qdragenterevent.html">QDragEnterEvent</keyword>
-    <section ref="qdragenterevent-members.html" title="List of All Member Functions"/>
+<section ref="tqdragenterevent.html" title="TQDragEnterEvent Class Reference">
+    <keyword ref="tqdragenterevent.html">TQDragEnterEvent</keyword>
+    <section ref="tqdragenterevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="qdragleaveevent.html" title="QDragLeaveEvent Class Reference">
-    <keyword ref="qdragleaveevent.html">QDragLeaveEvent</keyword>
-    <section ref="qdragleaveevent-members.html" title="List of All Member Functions"/>
+<section ref="tqdragleaveevent.html" title="TQDragLeaveEvent Class Reference">
+    <keyword ref="tqdragleaveevent.html">TQDragLeaveEvent</keyword>
+    <section ref="tqdragleaveevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="qdragmoveevent.html" title="QDragMoveEvent Class Reference">
-    <keyword ref="qdragmoveevent.html">QDragMoveEvent</keyword>
-    <keyword ref="qdragmoveevent.html#accept">accept</keyword>
-    <keyword ref="qdragmoveevent.html#answerRect">answerRect</keyword>
-    <keyword ref="qdragmoveevent.html#ignore">ignore</keyword>
-    <section ref="qdragmoveevent-members.html" title="List of All Member Functions"/>
+<section ref="tqdragmoveevent.html" title="TQDragMoveEvent Class Reference">
+    <keyword ref="tqdragmoveevent.html">TQDragMoveEvent</keyword>
+    <keyword ref="tqdragmoveevent.html#accept">accept</keyword>
+    <keyword ref="tqdragmoveevent.html#answerRect">answerRect</keyword>
+    <keyword ref="tqdragmoveevent.html#ignore">ignore</keyword>
+    <section ref="tqdragmoveevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqdragobject.html" title="QDragObject Class Reference">
-    <keyword ref="ntqdragobject.html">QDragObject</keyword>
-    <keyword ref="ntqdragobject.html#DragMode">DragMode</keyword>
-    <keyword ref="ntqdragobject.html#drag">drag</keyword>
-    <keyword ref="ntqdragobject.html#dragCopy">dragCopy</keyword>
-    <keyword ref="ntqdragobject.html#dragLink">dragLink</keyword>
-    <keyword ref="ntqdragobject.html#dragMove">dragMove</keyword>
-    <keyword ref="ntqdragobject.html#pixmap">pixmap</keyword>
-    <keyword ref="ntqdragobject.html#pixmapHotSpot">pixmapHotSpot</keyword>
-    <keyword ref="ntqdragobject.html#setPixmap">setPixmap</keyword>
-    <keyword ref="ntqdragobject.html#source">source</keyword>
-    <keyword ref="ntqdragobject.html#target">target</keyword>
-    <keyword ref="ntqdragobject.html#~QDragObject">~QDragObject</keyword>
-    <section ref="qdragobject-members.html" title="List of All Member Functions"/>
-    <section ref="qdragobject-h.html" title="Header File"/>
+<section ref="tqdragobject.html" title="TQDragObject Class Reference">
+    <keyword ref="tqdragobject.html">TQDragObject</keyword>
+    <keyword ref="tqdragobject.html#DragMode">DragMode</keyword>
+    <keyword ref="tqdragobject.html#drag">drag</keyword>
+    <keyword ref="tqdragobject.html#dragCopy">dragCopy</keyword>
+    <keyword ref="tqdragobject.html#dragLink">dragLink</keyword>
+    <keyword ref="tqdragobject.html#dragMove">dragMove</keyword>
+    <keyword ref="tqdragobject.html#pixmap">pixmap</keyword>
+    <keyword ref="tqdragobject.html#pixmapHotSpot">pixmapHotSpot</keyword>
+    <keyword ref="tqdragobject.html#setPixmap">setPixmap</keyword>
+    <keyword ref="tqdragobject.html#source">source</keyword>
+    <keyword ref="tqdragobject.html#target">target</keyword>
+    <keyword ref="tqdragobject.html#~TQDragObject">~TQDragObject</keyword>
+    <section ref="tqdragobject-members.html" title="List of All Member Functions"/>
+    <section ref="tqdragobject-h.html" title="Header File"/>
 </section>
-<section ref="qdropevent.html" title="QDropEvent Class Reference">
-    <keyword ref="qdropevent.html">QDropEvent</keyword>
-    <keyword ref="qdropevent.html#Action">Action</keyword>
-    <keyword ref="qdropevent.html#accept">accept</keyword>
-    <keyword ref="qdropevent.html#acceptAction">acceptAction</keyword>
-    <keyword ref="qdropevent.html#action">action</keyword>
-    <keyword ref="qdropevent.html#encodedData">encodedData</keyword>
-    <keyword ref="qdropevent.html#format">format</keyword>
-    <keyword ref="qdropevent.html#ignore">ignore</keyword>
-    <keyword ref="qdropevent.html#isAccepted">isAccepted</keyword>
-    <keyword ref="qdropevent.html#isActionAccepted">isActionAccepted</keyword>
-    <keyword ref="qdropevent.html#pos">pos</keyword>
-    <keyword ref="qdropevent.html#provides">provides</keyword>
-    <keyword ref="qdropevent.html#setAction">setAction</keyword>
-    <keyword ref="qdropevent.html#setPoint">setPoint</keyword>
-    <keyword ref="qdropevent.html#source">source</keyword>
-    <section ref="qdropevent-members.html" title="List of All Member Functions"/>
+<section ref="tqdropevent.html" title="TQDropEvent Class Reference">
+    <keyword ref="tqdropevent.html">TQDropEvent</keyword>
+    <keyword ref="tqdropevent.html#Action">Action</keyword>
+    <keyword ref="tqdropevent.html#accept">accept</keyword>
+    <keyword ref="tqdropevent.html#acceptAction">acceptAction</keyword>
+    <keyword ref="tqdropevent.html#action">action</keyword>
+    <keyword ref="tqdropevent.html#encodedData">encodedData</keyword>
+    <keyword ref="tqdropevent.html#format">format</keyword>
+    <keyword ref="tqdropevent.html#ignore">ignore</keyword>
+    <keyword ref="tqdropevent.html#isAccepted">isAccepted</keyword>
+    <keyword ref="tqdropevent.html#isActionAccepted">isActionAccepted</keyword>
+    <keyword ref="tqdropevent.html#pos">pos</keyword>
+    <keyword ref="tqdropevent.html#provides">provides</keyword>
+    <keyword ref="tqdropevent.html#setAction">setAction</keyword>
+    <keyword ref="tqdropevent.html#setPoint">setPoint</keyword>
+    <keyword ref="tqdropevent.html#source">source</keyword>
+    <section ref="tqdropevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqdropsite.html" title="QDropSite Class Reference">
-    <keyword ref="ntqdropsite.html#~QDropSite">~QDropSite</keyword>
-    <section ref="qdropsite-members.html" title="List of All Member Functions"/>
-    <section ref="qdropsite-h.html" title="Header File"/>
+<section ref="tqdropsite.html" title="TQDropSite Class Reference">
+    <keyword ref="tqdropsite.html#~TQDropSite">~TQDropSite</keyword>
+    <section ref="tqdropsite-members.html" title="List of All Member Functions"/>
+    <section ref="tqdropsite-h.html" title="Header File"/>
 </section>
 <section ref="tqeditorfactory.html" title="TQEditorFactory Class Reference">
     <keyword ref="tqeditorfactory.html">TQEditorFactory</keyword>
@@ -3477,7 +3477,7 @@
     <keyword ref="tqimagedrag.html#setImage">setImage</keyword>
     <keyword ref="tqimagedrag.html#~TQImageDrag">~TQImageDrag</keyword>
     <section ref="tqimagedrag-members.html" title="List of All Member Functions"/>
-    <section ref="qdragobject-h.html" title="Header File"/>
+    <section ref="tqdragobject-h.html" title="Header File"/>
 </section>
 <section ref="tqimageformat.html" title="TQImageFormat Class Reference">
     <keyword ref="tqimageformat.html">TQImageFormat</keyword>
@@ -4344,22 +4344,22 @@
     <section ref="qlocalfs-members.html" title="List of All Member Functions"/>
     <section ref="qlocalfs-h.html" title="Header File"/>
 </section>
-<section ref="qmacmime.html" title="QMacMime Class Reference">
-    <keyword ref="qmacmime.html">QMacMime</keyword>
-    <keyword ref="qmacmime.html#all">all</keyword>
-    <keyword ref="qmacmime.html#canConvert">canConvert</keyword>
-    <keyword ref="qmacmime.html#convertFromMime">convertFromMime</keyword>
-    <keyword ref="qmacmime.html#convertToMime">convertToMime</keyword>
-    <keyword ref="qmacmime.html#convertor">convertor</keyword>
-    <keyword ref="qmacmime.html#convertorName">convertorName</keyword>
-    <keyword ref="qmacmime.html#countFlavors">countFlavors</keyword>
-    <keyword ref="qmacmime.html#flavor">flavor</keyword>
-    <keyword ref="qmacmime.html#flavorFor">flavorFor</keyword>
-    <keyword ref="qmacmime.html#flavorToMime">flavorToMime</keyword>
-    <keyword ref="qmacmime.html#mimeFor">mimeFor</keyword>
-    <keyword ref="qmacmime.html#~QMacMime">~QMacMime</keyword>
-    <section ref="qmacmime-members.html" title="List of All Member Functions"/>
-    <section ref="qmime-h.html" title="Header File"/>
+<section ref="tqmacmime.html" title="TQMacMime Class Reference">
+    <keyword ref="tqmacmime.html">TQMacMime</keyword>
+    <keyword ref="tqmacmime.html#all">all</keyword>
+    <keyword ref="tqmacmime.html#canConvert">canConvert</keyword>
+    <keyword ref="tqmacmime.html#convertFromMime">convertFromMime</keyword>
+    <keyword ref="tqmacmime.html#convertToMime">convertToMime</keyword>
+    <keyword ref="tqmacmime.html#convertor">convertor</keyword>
+    <keyword ref="tqmacmime.html#convertorName">convertorName</keyword>
+    <keyword ref="tqmacmime.html#countFlavors">countFlavors</keyword>
+    <keyword ref="tqmacmime.html#flavor">flavor</keyword>
+    <keyword ref="tqmacmime.html#flavorFor">flavorFor</keyword>
+    <keyword ref="tqmacmime.html#flavorToMime">flavorToMime</keyword>
+    <keyword ref="tqmacmime.html#mimeFor">mimeFor</keyword>
+    <keyword ref="tqmacmime.html#~TQMacMime">~TQMacMime</keyword>
+    <section ref="tqmacmime-members.html" title="List of All Member Functions"/>
+    <section ref="tqmime-h.html" title="Header File"/>
 </section>
 <section ref="qmacstyle.html" title="QMacStyle Class Reference">
     <keyword ref="qmacstyle.html">QMacStyle</keyword>
@@ -4670,36 +4670,36 @@
     <section ref="qmetaproperty-members.html" title="List of All Member Functions"/>
     <section ref="qmetaobject-h.html" title="Header File"/>
 </section>
-<section ref="qmimesource.html" title="QMimeSource Class Reference">
-    <keyword ref="qmimesource.html">QMimeSource</keyword>
-    <keyword ref="qmimesource.html#encodedData">encodedData</keyword>
-    <keyword ref="qmimesource.html#format">format</keyword>
-    <keyword ref="qmimesource.html#provides">provides</keyword>
-    <keyword ref="qmimesource.html#serialNumber">serialNumber</keyword>
-    <keyword ref="qmimesource.html#~QMimeSource">~QMimeSource</keyword>
-    <section ref="qmimesource-members.html" title="List of All Member Functions"/>
-    <section ref="qmime-h.html" title="Header File"/>
+<section ref="tqmimesource.html" title="TQMimeSource Class Reference">
+    <keyword ref="tqmimesource.html">TQMimeSource</keyword>
+    <keyword ref="tqmimesource.html#encodedData">encodedData</keyword>
+    <keyword ref="tqmimesource.html#format">format</keyword>
+    <keyword ref="tqmimesource.html#provides">provides</keyword>
+    <keyword ref="tqmimesource.html#serialNumber">serialNumber</keyword>
+    <keyword ref="tqmimesource.html#~TQMimeSource">~TQMimeSource</keyword>
+    <section ref="tqmimesource-members.html" title="List of All Member Functions"/>
+    <section ref="tqmime-h.html" title="Header File"/>
 </section>
-<section ref="qmimesourcefactory.html" title="QMimeSourceFactory Class Reference">
-    <keyword ref="qmimesourcefactory.html">QMimeSourceFactory</keyword>
-    <keyword ref="qmimesourcefactory.html#addFactory">addFactory</keyword>
-    <keyword ref="qmimesourcefactory.html#addFilePath">addFilePath</keyword>
-    <keyword ref="qmimesourcefactory.html#data">data</keyword>
-    <keyword ref="qmimesourcefactory.html#defaultFactory">defaultFactory</keyword>
-    <keyword ref="qmimesourcefactory.html#filePath">filePath</keyword>
-    <keyword ref="qmimesourcefactory.html#makeAbsolute">makeAbsolute</keyword>
-    <keyword ref="qmimesourcefactory.html#removeFactory">removeFactory</keyword>
-    <keyword ref="qmimesourcefactory.html#setData">setData</keyword>
-    <keyword ref="qmimesourcefactory.html#setDefaultFactory">setDefaultFactory</keyword>
-    <keyword ref="qmimesourcefactory.html#setExtensionType">setExtensionType</keyword>
-    <keyword ref="qmimesourcefactory.html#setFilePath">setFilePath</keyword>
-    <keyword ref="qmimesourcefactory.html#setImage">setImage</keyword>
-    <keyword ref="qmimesourcefactory.html#setPixmap">setPixmap</keyword>
-    <keyword ref="qmimesourcefactory.html#setText">setText</keyword>
-    <keyword ref="qmimesourcefactory.html#takeDefaultFactory">takeDefaultFactory</keyword>
-    <keyword ref="qmimesourcefactory.html#~QMimeSourceFactory">~QMimeSourceFactory</keyword>
-    <section ref="qmimesourcefactory-members.html" title="List of All Member Functions"/>
-    <section ref="qmime-h.html" title="Header File"/>
+<section ref="tqmimesourcefactory.html" title="TQMimeSourceFactory Class Reference">
+    <keyword ref="tqmimesourcefactory.html">TQMimeSourceFactory</keyword>
+    <keyword ref="tqmimesourcefactory.html#addFactory">addFactory</keyword>
+    <keyword ref="tqmimesourcefactory.html#addFilePath">addFilePath</keyword>
+    <keyword ref="tqmimesourcefactory.html#data">data</keyword>
+    <keyword ref="tqmimesourcefactory.html#defaultFactory">defaultFactory</keyword>
+    <keyword ref="tqmimesourcefactory.html#filePath">filePath</keyword>
+    <keyword ref="tqmimesourcefactory.html#makeAbsolute">makeAbsolute</keyword>
+    <keyword ref="tqmimesourcefactory.html#removeFactory">removeFactory</keyword>
+    <keyword ref="tqmimesourcefactory.html#setData">setData</keyword>
+    <keyword ref="tqmimesourcefactory.html#setDefaultFactory">setDefaultFactory</keyword>
+    <keyword ref="tqmimesourcefactory.html#setExtensionType">setExtensionType</keyword>
+    <keyword ref="tqmimesourcefactory.html#setFilePath">setFilePath</keyword>
+    <keyword ref="tqmimesourcefactory.html#setImage">setImage</keyword>
+    <keyword ref="tqmimesourcefactory.html#setPixmap">setPixmap</keyword>
+    <keyword ref="tqmimesourcefactory.html#setText">setText</keyword>
+    <keyword ref="tqmimesourcefactory.html#takeDefaultFactory">takeDefaultFactory</keyword>
+    <keyword ref="tqmimesourcefactory.html#~TQMimeSourceFactory">~TQMimeSourceFactory</keyword>
+    <section ref="tqmimesourcefactory-members.html" title="List of All Member Functions"/>
+    <section ref="tqmime-h.html" title="Header File"/>
 </section>
 <section ref="qmotif.html" title="QMotif Class Reference">
     <keyword ref="qmotif.html">QMotif</keyword>
@@ -6939,13 +6939,13 @@
     <section ref="tqstatusbar-members.html" title="List of All Member Functions"/>
     <section ref="tqstatusbar-h.html" title="Header File"/>
 </section>
-<section ref="qstoreddrag.html" title="QStoredDrag Class Reference">
-    <keyword ref="qstoreddrag.html">QStoredDrag</keyword>
-    <keyword ref="qstoreddrag.html#encodedData">encodedData</keyword>
-    <keyword ref="qstoreddrag.html#setEncodedData">setEncodedData</keyword>
-    <keyword ref="qstoreddrag.html#~QStoredDrag">~QStoredDrag</keyword>
-    <section ref="qstoreddrag-members.html" title="List of All Member Functions"/>
-    <section ref="qdragobject-h.html" title="Header File"/>
+<section ref="tqstoreddrag.html" title="TQStoredDrag Class Reference">
+    <keyword ref="tqstoreddrag.html">TQStoredDrag</keyword>
+    <keyword ref="tqstoreddrag.html#encodedData">encodedData</keyword>
+    <keyword ref="tqstoreddrag.html#setEncodedData">setEncodedData</keyword>
+    <keyword ref="tqstoreddrag.html#~TQStoredDrag">~TQStoredDrag</keyword>
+    <section ref="tqstoreddrag-members.html" title="List of All Member Functions"/>
+    <section ref="tqdragobject-h.html" title="Header File"/>
 </section>
 <section ref="tqstrilist.html" title="TQStrIList Class Reference">
     <keyword ref="tqstrilist.html">TQStrIList</keyword>
@@ -7693,7 +7693,7 @@
     <keyword ref="tqtextdrag.html#setText">setText</keyword>
     <keyword ref="tqtextdrag.html#~TQTextDrag">~TQTextDrag</keyword>
     <section ref="tqtextdrag-members.html" title="List of All Member Functions"/>
-    <section ref="qdragobject-h.html" title="Header File"/>
+    <section ref="tqdragobject-h.html" title="Header File"/>
 </section>
 <section ref="tqtextedit.html" title="TQTextEdit Class Reference">
     <keyword ref="tqtextedit.html">TQTextEdit</keyword>
@@ -8173,22 +8173,22 @@
     <section ref="tqtsciicodec-members.html" title="List of All Member Functions"/>
     <section ref="tqtsciicodec-h.html" title="Header File"/>
 </section>
-<section ref="quridrag.html" title="QUriDrag Class Reference">
-    <keyword ref="quridrag.html">QUriDrag</keyword>
-    <keyword ref="quridrag.html#canDecode">canDecode</keyword>
-    <keyword ref="quridrag.html#decode">decode</keyword>
-    <keyword ref="quridrag.html#decodeLocalFiles">decodeLocalFiles</keyword>
-    <keyword ref="quridrag.html#decodeToUnicodeUris">decodeToUnicodeUris</keyword>
-    <keyword ref="quridrag.html#localFileToUri">localFileToUri</keyword>
-    <keyword ref="quridrag.html#setFileNames">setFileNames</keyword>
-    <keyword ref="quridrag.html#setUnicodeUris">setUnicodeUris</keyword>
-    <keyword ref="quridrag.html#setUris">setUris</keyword>
-    <keyword ref="quridrag.html#unicodeUriToUri">unicodeUriToUri</keyword>
-    <keyword ref="quridrag.html#uriToLocalFile">uriToLocalFile</keyword>
-    <keyword ref="quridrag.html#uriToUnicodeUri">uriToUnicodeUri</keyword>
-    <keyword ref="quridrag.html#~QUriDrag">~QUriDrag</keyword>
-    <section ref="quridrag-members.html" title="List of All Member Functions"/>
-    <section ref="qdragobject-h.html" title="Header File"/>
+<section ref="tquridrag.html" title="TQUriDrag Class Reference">
+    <keyword ref="tquridrag.html">TQUriDrag</keyword>
+    <keyword ref="tquridrag.html#canDecode">canDecode</keyword>
+    <keyword ref="tquridrag.html#decode">decode</keyword>
+    <keyword ref="tquridrag.html#decodeLocalFiles">decodeLocalFiles</keyword>
+    <keyword ref="tquridrag.html#decodeToUnicodeUris">decodeToUnicodeUris</keyword>
+    <keyword ref="tquridrag.html#localFileToUri">localFileToUri</keyword>
+    <keyword ref="tquridrag.html#setFileNames">setFileNames</keyword>
+    <keyword ref="tquridrag.html#setUnicodeUris">setUnicodeUris</keyword>
+    <keyword ref="tquridrag.html#setUris">setUris</keyword>
+    <keyword ref="tquridrag.html#unicodeUriToUri">unicodeUriToUri</keyword>
+    <keyword ref="tquridrag.html#uriToLocalFile">uriToLocalFile</keyword>
+    <keyword ref="tquridrag.html#uriToUnicodeUri">uriToUnicodeUri</keyword>
+    <keyword ref="tquridrag.html#~TQUriDrag">~TQUriDrag</keyword>
+    <section ref="tquridrag-members.html" title="List of All Member Functions"/>
+    <section ref="tqdragobject-h.html" title="Header File"/>
 </section>
 <section ref="ntqurl.html" title="QUrl Class Reference">
     <keyword ref="ntqurl.html">QUrl</keyword>
@@ -8960,23 +8960,23 @@
     <section ref="tqwidgetstack-members.html" title="List of All Member Functions"/>
     <section ref="tqwidgetstack-h.html" title="Header File"/>
 </section>
-<section ref="qwindowsmime.html" title="QWindowsMime Class Reference">
-    <keyword ref="qwindowsmime.html">QWindowsMime</keyword>
-    <keyword ref="qwindowsmime.html#all">all</keyword>
-    <keyword ref="qwindowsmime.html#canConvert">canConvert</keyword>
-    <keyword ref="qwindowsmime.html#cf">cf</keyword>
-    <keyword ref="qwindowsmime.html#cfFor">cfFor</keyword>
-    <keyword ref="qwindowsmime.html#cfToMime">cfToMime</keyword>
-    <keyword ref="qwindowsmime.html#convertFromMime">convertFromMime</keyword>
-    <keyword ref="qwindowsmime.html#convertToMime">convertToMime</keyword>
-    <keyword ref="qwindowsmime.html#convertor">convertor</keyword>
-    <keyword ref="qwindowsmime.html#convertorName">convertorName</keyword>
-    <keyword ref="qwindowsmime.html#countCf">countCf</keyword>
-    <keyword ref="qwindowsmime.html#initialize">initialize</keyword>
-    <keyword ref="qwindowsmime.html#mimeFor">mimeFor</keyword>
-    <keyword ref="qwindowsmime.html#~QWindowsMime">~QWindowsMime</keyword>
-    <section ref="qwindowsmime-members.html" title="List of All Member Functions"/>
-    <section ref="qmime-h.html" title="Header File"/>
+<section ref="tqwindowsmime.html" title="TQWindowsMime Class Reference">
+    <keyword ref="tqwindowsmime.html">TQWindowsMime</keyword>
+    <keyword ref="tqwindowsmime.html#all">all</keyword>
+    <keyword ref="tqwindowsmime.html#canConvert">canConvert</keyword>
+    <keyword ref="tqwindowsmime.html#cf">cf</keyword>
+    <keyword ref="tqwindowsmime.html#cfFor">cfFor</keyword>
+    <keyword ref="tqwindowsmime.html#cfToMime">cfToMime</keyword>
+    <keyword ref="tqwindowsmime.html#convertFromMime">convertFromMime</keyword>
+    <keyword ref="tqwindowsmime.html#convertToMime">convertToMime</keyword>
+    <keyword ref="tqwindowsmime.html#convertor">convertor</keyword>
+    <keyword ref="tqwindowsmime.html#convertorName">convertorName</keyword>
+    <keyword ref="tqwindowsmime.html#countCf">countCf</keyword>
+    <keyword ref="tqwindowsmime.html#initialize">initialize</keyword>
+    <keyword ref="tqwindowsmime.html#mimeFor">mimeFor</keyword>
+    <keyword ref="tqwindowsmime.html#~TQWindowsMime">~TQWindowsMime</keyword>
+    <section ref="tqwindowsmime-members.html" title="List of All Member Functions"/>
+    <section ref="tqmime-h.html" title="Header File"/>
 </section>
 <section ref="ntqwindowsstyle.html" title="QWindowsStyle Class Reference">
     <keyword ref="ntqwindowsstyle.html">QWindowsStyle</keyword>

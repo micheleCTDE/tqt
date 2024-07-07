@@ -15,7 +15,7 @@
 #include "secret.h"
 #include <ntqevent.h>
 #include <ntqpixmap.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <tqimage.h>
 #include <ntqdir.h>
 

@@ -36,7 +36,7 @@
 #include <ntqapplication.h>
 #include <ntqcolordialog.h>
 #include <ntqpainter.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <tqstyle.h>
 
 

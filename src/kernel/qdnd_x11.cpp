@@ -49,7 +49,7 @@
 #include "tqdatetime.h"
 #include "ntqdict.h"
 #include "ntqguardedptr.h"
-#include "ntqdragobject.h"
+#include "tqdragobject.h"
 #include "tqobjectlist.h"
 #include "ntqcursor.h"
 #include "ntqbitmap.h"

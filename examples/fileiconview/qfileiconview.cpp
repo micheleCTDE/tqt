@@ -11,9 +11,9 @@
 #include <ntqpainter.h>
 #include <tqstringlist.h>
 #include <ntqpixmap.h>
-#include <ntqmime.h>
+#include <tqmime.h>
 #include <tqstrlist.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <ntqmessagebox.h>
 #include <ntqevent.h>
 #include <tqpopupmenu.h>

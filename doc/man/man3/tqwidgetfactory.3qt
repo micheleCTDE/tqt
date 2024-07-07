@@ -103,7 +103,7 @@ Subclass TQWidgetFactory. Then reimplement this function to create and return an
 where MyWidgetFactory is your TQWidgetFactory subclass.
 .IP
 .SH "void TQWidgetFactory::loadImages ( const TQString & dir )\fC [static]\fR"
-If you use a pixmap collection (which is the default for new projects) rather than saving the pixmaps within the .ui XML file, you must load the pixmap collection. TQWidgetFactory looks in the default QMimeSourceFactory for the pixmaps. Either add it there manually, or call this function and specify the directory where the images can be found, as \fIdir\fR. This is normally the directory called \fCimages\fR in the project's directory.
+If you use a pixmap collection (which is the default for new projects) rather than saving the pixmaps within the .ui XML file, you must load the pixmap collection. TQWidgetFactory looks in the default TQMimeSourceFactory for the pixmaps. Either add it there manually, or call this function and specify the directory where the images can be found, as \fIdir\fR. This is normally the directory called \fCimages\fR in the project's directory.
 .SH "bool TQWidgetFactory::supportsWidget ( const TQString & widget )\fC [static]\fR"
 Returns TRUE if the widget factory can create the specified \fIwidget\fR; otherwise returns FALSE.
 .SH "TQStringList TQWidgetFactory::widgets ()\fC [static]\fR"

@@ -42,7 +42,7 @@
 #include <tqimage.h>
 #include <ntqpixmap.h>
 #include <ntqapplication.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <tqstyle.h>
 
 StyledButton::StyledButton(TQWidget* parent, const char* name)

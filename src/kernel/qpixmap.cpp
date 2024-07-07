@@ -49,8 +49,8 @@
 #include "tqobjectlist.h"
 #include "ntqapplication.h"
 #include <private/qinternal_p.h>
-#include "ntqmime.h"
-#include "ntqdragobject.h"
+#include "tqmime.h"
+#include "tqdragobject.h"
 #include "ntqfile.h"
 
 /*!

@@ -582,7 +582,7 @@
     <include location="global" impldecl="in implementation">tqtextstream.h</include>
     <include location="global" impldecl="in implementation">ntqdockwindow.h</include>
     <include location="global" impldecl="in implementation">stdlib.h</include>
-    <include location="global" impldecl="in implementation">ntqmime.h</include>
+    <include location="global" impldecl="in implementation">tqmime.h</include>
     <include location="local" impldecl="in implementation">helpwindow.h</include>
     <include location="global" impldecl="in implementation">tqstylesheet.h</include>
     <include location="global" impldecl="in implementation">ntqapplication.h</include>

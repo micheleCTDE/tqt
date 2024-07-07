@@ -57,7 +57,7 @@
 #include <tqiconset.h>
 #include <ntqcombobox.h>
 #include <ntqcheckbox.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <ntqevent.h>
 #include <ntqlistbox.h>
 #include <tqstyle.h>

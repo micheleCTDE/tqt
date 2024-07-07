@@ -335,7 +335,7 @@ new code.
 \i QTranslator::find( const char *context, const char *sourceText, const char *comment = 0 ) const
 \i QTranslator::insert( const char *context, const char *sourceText, const TQString \& translation )
 \i QTranslator::remove( const char *context, const char *sourceText )
-\i QUriDrag::setFilenames( const TQStringList \& fnames )
+\i TQUriDrag::setFilenames( const TQStringList \& fnames )
 \i TQWidget::backgroundColor() const
 \i TQWidget::backgroundPixmap() const
 \i TQWidget::iconify()

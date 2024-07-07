@@ -35,7 +35,7 @@
 #define ACTIONDND_H
 
 #include <tqaction.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <tqmap.h>
 #include <tqmenubar.h>
 #include <ntqpixmap.h>

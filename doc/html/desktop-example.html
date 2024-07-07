@@ -53,8 +53,8 @@ any other.
 #include &lt;<a href="qbitmap-h.html">ntqbitmap.h</a>&gt;
 #include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qdropsite-h.html">ntqdropsite.h</a>&gt;
-#include &lt;<a href="qdragobject-h.html">ntqdragobject.h</a>&gt;
+#include &lt;<a href="tqdropsite-h.html">tqdropsite.h</a>&gt;
+#include &lt;<a href="tqdragobject-h.html">tqdragobject.h</a>&gt;
 #include &lt;stdio.h&gt;
 
 
@@ -234,22 +234,22 @@ public:
    ~DesktopWidget();
     void paintEvent( <a href="qpaintevent.html">TQPaintEvent</a> * );
 
-    void dragEnterEvent( <a href="qdragenterevent.html">TQDragEnterEvent</a> *e )
+    void dragEnterEvent( <a href="tqdragenterevent.html">TQDragEnterEvent</a> *e )
     {
 <a name="x1731"></a>        if ( TQImageDrag::<a href="tqimagedrag.html#canDecode">canDecode</a>(e) )
-<a name="x1727"></a>            e-&gt;<a href="qdragmoveevent.html#accept">accept</a>();
+<a name="x1727"></a>            e-&gt;<a href="tqdragmoveevent.html#accept">accept</a>();
     }
 
-    void dragLeaveEvent( <a href="qdragleaveevent.html">TQDragLeaveEvent</a> * )
+    void dragLeaveEvent( <a href="tqdragleaveevent.html">TQDragLeaveEvent</a> * )
     {
     }
 
-    void dragMoveEvent( <a href="qdragmoveevent.html">TQDragMoveEvent</a> *e )
+    void dragMoveEvent( <a href="tqdragmoveevent.html">TQDragMoveEvent</a> *e )
     {
-        e-&gt;<a href="qdragmoveevent.html#accept">accept</a>();
+        e-&gt;<a href="tqdragmoveevent.html#accept">accept</a>();
     }
 
-    void dropEvent( <a href="qdropevent.html">TQDropEvent</a> * e )
+    void dropEvent( <a href="tqdropevent.html">TQDropEvent</a> * e )
     {
         <a href="ntqpixmap.html">TQPixmap</a> pmp;
 <a name="x1732"></a>        if ( TQImageDrag::<a href="tqimagedrag.html#decode">decode</a>( e, pmp ) ) {

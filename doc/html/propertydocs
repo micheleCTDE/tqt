@@ -3085,7 +3085,7 @@ works only if the viewport accepts drops. Specifying FALSE
 disables this autoscroll feature.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Enabling this property might not be enough to
 effectively turn on autoscrolling. If you put a custom widget in
-the QScrollView, you might need to call QDragEvent::ignore() on
+the QScrollView, you might need to call TQDragEvent::ignore() on
 the event in the &lt;a href="tqwidget.html#dragEnterEvent"&gt;dragEnterEvent&lt;/a&gt;() and &lt;a href="tqwidget.html#dragMoveEvent"&gt;dragMoveEvent&lt;/a&gt;()
 reimplementations.
 
@@ -3823,7 +3823,7 @@ source factory, you must ensure that the factory knows about the
 encoding of specified files; otherwise no data will be available.
 The default factory handles a couple of common file extensions
 such as &lt;tt&gt;*.html&lt;/tt&gt; and &lt;tt&gt;*.txt&lt;/tt&gt; with reasonable defaults. See
-&lt;a href="qmimesourcefactory.html#data"&gt;QMimeSourceFactory::data&lt;/a&gt;() for details.
+&lt;a href="tqmimesourcefactory.html#data"&gt;TQMimeSourceFactory::data&lt;/a&gt;() for details.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqtextbrowser.html#setSource"&gt;setSource&lt;/a&gt;() and get this property's value with &lt;a href="tqtextbrowser.html#source"&gt;source&lt;/a&gt;().
 </doc>

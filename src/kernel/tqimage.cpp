@@ -54,8 +54,8 @@
 #include "tqimageformatinterface_p.h"
 #include "ntqwmatrix.h"
 #include "ntqapplication.h"
-#include "ntqmime.h"
-#include "ntqdragobject.h"
+#include "tqmime.h"
+#include "tqdragobject.h"
 #include <ctype.h>
 #include <stdlib.h>
 

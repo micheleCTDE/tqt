@@ -44,7 +44,7 @@
 
 #include "ntqapplication.h"
 #include "qapplication_p.h"
-#include "ntqdragobject.h"
+#include "tqdragobject.h"
 #include "ntqpixmap.h"
 
 /*!

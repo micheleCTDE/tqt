@@ -34,7 +34,7 @@
 #include <tqaction.h>
 #include <ntqapplication.h>
 #include <ntqbitmap.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <ntqlineedit.h>
 #include <tqmainwindow.h>
 #include <ntqpainter.h>

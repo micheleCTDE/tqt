@@ -16,7 +16,7 @@
 
 #include <ntqlabel.h>
 #include <ntqmovie.h>
-#include "ntqdropsite.h"
+#include "tqdropsite.h"
 
 class TQDragObject;
 

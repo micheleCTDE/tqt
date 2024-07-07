@@ -59,8 +59,8 @@ class DDListBox : public <a href="ntqlistbox.html">TQListBox</a>
 public:
     DDListBox( <a href="tqwidget.html">TQWidget</a> * parent = 0, const char * name = 0, WFlags f = 0 );
     // Low-level drag and drop
-    void dragEnterEvent( <a href="qdragenterevent.html">TQDragEnterEvent</a> *evt );
-    void dropEvent( <a href="qdropevent.html">TQDropEvent</a> *evt );
+    void dragEnterEvent( <a href="tqdragenterevent.html">TQDragEnterEvent</a> *evt );
+    void dropEvent( <a href="tqdropevent.html">TQDropEvent</a> *evt );
     void mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> *evt );
     void mouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
 private:
@@ -76,8 +76,8 @@ public:
     DDIconViewItem( <a href="tqiconview.html">TQIconView</a> *parent, const <a href="tqstring.html">TQString</a> &amp;text ) :
         <a href="tqiconviewitem.html">TQIconViewItem</a>( parent, text ) {}
     // High-level drag and drop
-    bool acceptDrop( const <a href="qmimesource.html">TQMimeSource</a> *mime ) const;
-    void dropped( <a href="qdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; );
+    bool acceptDrop( const <a href="tqmimesource.html">TQMimeSource</a> *mime ) const;
+    void dropped( <a href="tqdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; );
 };
 
 
@@ -88,9 +88,9 @@ public:
     DDIconView( <a href="tqwidget.html">TQWidget</a> * parent = 0, const char * name = 0, WFlags f = 0 ) :
         <a href="tqiconview.html">TQIconView</a>( parent, name, f ) {}
     // High-level drag and drop
-    <a href="ntqdragobject.html">TQDragObject</a> *dragObject();
+    <a href="tqdragobject.html">TQDragObject</a> *dragObject();
 public slots:
-    void slotNewItem( <a href="qdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; list );
+    void slotNewItem( <a href="tqdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; list );
 };
 
 </pre><!-- eof -->

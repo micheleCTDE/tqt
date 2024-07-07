@@ -53,7 +53,7 @@
 #include "ntqclipboard.h"
 #include "ntqapplication.h"
 #include "ntqvalidator.h"
-#include "ntqdragobject.h"
+#include "tqdragobject.h"
 #include "tqtimer.h"
 #include "tqpopupmenu.h"
 #include "tqstringlist.h"

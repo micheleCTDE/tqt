@@ -57,7 +57,7 @@
 #include "ntqpixmapcache.h"
 #include "tqpopupmenu.h"
 #include "ntqtl.h"
-#include "ntqdragobject.h"
+#include "tqdragobject.h"
 #include "ntqlineedit.h"
 #include "ntqvbox.h"
 #include "tqtooltip.h"

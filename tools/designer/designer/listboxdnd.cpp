@@ -35,7 +35,7 @@
 #include <tqwidget.h>
 #include <ntqheader.h>
 #include <ntqpainter.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <tqvaluelist.h>
 
 // The Dragobject Declaration ---------------------------------------

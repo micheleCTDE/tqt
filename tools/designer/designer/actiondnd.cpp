@@ -43,7 +43,7 @@
 #include <tqaction.h>
 #include <ntqapplication.h>
 #include <ntqbitmap.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <ntqinputdialog.h>
 #include <ntqlayout.h>
 #include <tqmainwindow.h>

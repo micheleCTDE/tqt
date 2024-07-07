@@ -11,8 +11,8 @@
 #include <ntqbitmap.h>
 #include <ntqpainter.h>
 #include <ntqapplication.h>
-#include <ntqdropsite.h>
-#include <ntqdragobject.h>
+#include <tqdropsite.h>
+#include <tqdragobject.h>
 #include <stdio.h>
 
 

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "qtetrix.h"
-#include "qdragapp.h"
+#include "tqdragapp.h"
 #include "ntqfont.h"
 
 int main( int argc, char **argv )

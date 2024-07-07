@@ -16,8 +16,8 @@
 #include <ntqevent.h>
 #include <ntqpoint.h>
 #include <ntqmessagebox.h>
-#include <ntqdragobject.h>
-#include <ntqmime.h>
+#include <tqdragobject.h>
+#include <tqmime.h>
 #include <tqstrlist.h>
 #include <tqstringlist.h>
 #include <ntqapplication.h>

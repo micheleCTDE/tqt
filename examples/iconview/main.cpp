@@ -9,11 +9,11 @@
 
 #include <tqiconview.h>
 #include <ntqapplication.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <ntqpixmap.h>
 #include <tqiconset.h>
 
-#include <ntqmime.h>
+#include <tqmime.h>
 #include <stdio.h>
 
 class ListenDND : public TQObject

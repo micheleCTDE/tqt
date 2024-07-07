@@ -13,7 +13,7 @@ QEvent \- The base class of all event classes. Event objects contain event param
 .PP
 Inherits Qt.
 .PP
-Inherited by TQTimerEvent, QMouseEvent, QWheelEvent, QTabletEvent, QKeyEvent, QFocusEvent, QPaintEvent, QMoveEvent, QResizeEvent, QCloseEvent, TQIconDragEvent, QShowEvent, QHideEvent, QContextMenuEvent, QIMEvent, QDropEvent, QDragLeaveEvent, QChildEvent, and QCustomEvent.
+Inherited by TQTimerEvent, QMouseEvent, QWheelEvent, QTabletEvent, QKeyEvent, QFocusEvent, QPaintEvent, QMoveEvent, QResizeEvent, QCloseEvent, TQIconDragEvent, QShowEvent, QHideEvent, QContextMenuEvent, QIMEvent, TQDropEvent, TQDragLeaveEvent, QChildEvent, and QCustomEvent.
 .PP
 .SS "Public Members"
 .in +1c
@@ -141,13 +141,13 @@ This enum type defines the valid event types in Qt. The event types and the spec
 .TP
 \fCQEvent::SockAct\fR - Socket activated, used to implement QSocketNotifier.
 .TP
-\fCQEvent::DragEnter\fR - A drag-and-drop enters widget, QDragEnterEvent.
+\fCQEvent::DragEnter\fR - A drag-and-drop enters widget, TQDragEnterEvent.
 .TP
-\fCQEvent::DragMove\fR - A drag-and-drop is in progress, QDragMoveEvent.
+\fCQEvent::DragMove\fR - A drag-and-drop is in progress, TQDragMoveEvent.
 .TP
-\fCQEvent::DragLeave\fR - A drag-and-drop leaves widget, QDragLeaveEvent.
+\fCQEvent::DragLeave\fR - A drag-and-drop leaves widget, TQDragLeaveEvent.
 .TP
-\fCQEvent::Drop\fR - A drag-and-drop is completed, QDropEvent.
+\fCQEvent::Drop\fR - A drag-and-drop is completed, TQDropEvent.
 .TP
 \fCQEvent::DragResponse\fR - Internal event used by TQt on some platforms.
 .TP

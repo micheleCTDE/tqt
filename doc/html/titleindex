@@ -238,8 +238,8 @@ TQColor Class | ntqcolor.html
 TQColor Member List | qcolor-members.html
 QColorDialog Class | ntqcolordialog.html
 QColorDialog Member List | qcolordialog-members.html
-QColorDrag Class | qcolordrag.html
-QColorDrag Member List | qcolordrag-members.html
+TQColorDrag Class | tqcolordrag.html
+TQColorDrag Member List | tqcolordrag-members.html
 QColorGroup Class | qcolorgroup.html
 QColorGroup Member List | qcolorgroup-members.html
 QComboBox Class | ntqcombobox.html
@@ -339,18 +339,18 @@ TQDomText Class | tqdomtext.html
 TQDomText Member List | tqdomtext-members.html
 QDoubleValidator Class | qdoublevalidator.html
 QDoubleValidator Member List | qdoublevalidator-members.html
-QDragEnterEvent Class | qdragenterevent.html
-QDragEnterEvent Member List | qdragenterevent-members.html
-QDragLeaveEvent Class | qdragleaveevent.html
-QDragLeaveEvent Member List | qdragleaveevent-members.html
-QDragMoveEvent Class | qdragmoveevent.html
-QDragMoveEvent Member List | qdragmoveevent-members.html
-QDragObject Class | ntqdragobject.html
-QDragObject Member List | qdragobject-members.html
-QDropEvent Class | qdropevent.html
-QDropEvent Member List | qdropevent-members.html
-QDropSite Class | ntqdropsite.html
-QDropSite Member List | qdropsite-members.html
+TQDragEnterEvent Class | tqdragenterevent.html
+TQDragEnterEvent Member List | tqdragenterevent-members.html
+TQDragLeaveEvent Class | tqdragleaveevent.html
+TQDragLeaveEvent Member List | tqdragleaveevent-members.html
+TQDragMoveEvent Class | tqdragmoveevent.html
+TQDragMoveEvent Member List | tqdragmoveevent-members.html
+TQDragObject Class | tqdragobject.html
+TQDragObject Member List | tqdragobject-members.html
+TQDropEvent Class | tqdropevent.html
+TQDropEvent Member List | tqdropevent-members.html
+TQDropSite Class | tqdropsite.html
+TQDropSite Member List | tqdropsite-members.html
 TQEditorFactory Class | tqeditorfactory.html
 TQEditorFactory Member List | tqeditorfactory-members.html
 QEmbed - File and Image Embedder | qembed.html
@@ -531,8 +531,8 @@ QLocalFs Class | ntqlocalfs.html
 QLocalFs Member List | qlocalfs-members.html
 QLocale Class | ntqlocale.html
 QLocale Member List | qlocale-members.html
-QMacMime Class | qmacmime.html
-QMacMime Member List | qmacmime-members.html
+TQMacMime Class | tqmacmime.html
+TQMacMime Member List | tqmacmime-members.html
 QMacStyle Class | qmacstyle.html
 QMacStyle Member List | qmacstyle-members.html
 QMag | qmag-example.html
@@ -556,10 +556,10 @@ QMetaObject Class | ntqmetaobject.html
 QMetaObject Member List | qmetaobject-members.html
 QMetaProperty Class | qmetaproperty.html
 QMetaProperty Member List | qmetaproperty-members.html
-QMimeSource Class | qmimesource.html
-QMimeSource Member List | qmimesource-members.html
-QMimeSourceFactory Class | qmimesourcefactory.html
-QMimeSourceFactory Member List | qmimesourcefactory-members.html
+TQMimeSource Class | tqmimesource.html
+TQMimeSource Member List | tqmimesource-members.html
+TQMimeSourceFactory Class | tqmimesourcefactory.html
+TQMimeSourceFactory Member List | tqmimesourcefactory-members.html
 QMotif Class | qmotif.html
 QMotif Member List | qmotif-members.html
 QMotif Support Extension | motif-examples.html
@@ -758,8 +758,8 @@ TQSqlSelectCursor Class | tqsqlselectcursor.html
 TQSqlSelectCursor Member List | tqsqlselectcursor-members.html
 TQStatusBar Class | tqstatusbar.html
 TQStatusBar Member List | tqstatusbar-members.html
-QStoredDrag Class | qstoreddrag.html
-QStoredDrag Member List | qstoreddrag-members.html
+TQStoredDrag Class | tqstoreddrag.html
+TQStoredDrag Member List | tqstoreddrag-members.html
 TQStrIList Class | tqstrilist.html
 TQStrIList Member List | tqstrilist-members.html
 TQStrList Class | tqstrlist.html
@@ -850,8 +850,8 @@ QTranslatorMessage Class | qtranslatormessage.html
 QTranslatorMessage Member List | qtranslatormessage-members.html
 TQTsciiCodec Class | tqtsciicodec.html
 TQTsciiCodec Member List | tqtsciicodec-members.html
-QUriDrag Class | quridrag.html
-QUriDrag Member List | quridrag-members.html
+TQUriDrag Class | tquridrag.html
+TQUriDrag Member List | tquridrag-members.html
 QUrl Class | ntqurl.html
 QUrl Member List | qurl-members.html
 QUrlInfo Class | ntqurlinfo.html
@@ -900,8 +900,8 @@ TQWidgetPlugin Class | tqwidgetplugin.html
 TQWidgetPlugin Member List | tqwidgetplugin-members.html
 TQWidgetStack Class | tqwidgetstack.html
 TQWidgetStack Member List | tqwidgetstack-members.html
-QWindowsMime Class | qwindowsmime.html
-QWindowsMime Member List | qwindowsmime-members.html
+TQWindowsMime Class | tqwindowsmime.html
+TQWindowsMime Member List | tqwindowsmime-members.html
 QWindowsStyle Class | ntqwindowsstyle.html
 QWindowsStyle Member List | qwindowsstyle-members.html
 QWizard Class | ntqwizard.html
@@ -1114,9 +1114,9 @@ ntqdns.h Include File | qdns-h.html
 ntqdockarea.h Include File | qdockarea-h.html
 ntqdockwindow.h Include File | qdockwindow-h.html
 tqdom.h Include File | tqdom-h.html
-ntqdragobject.h Include File | qdragobject-h.html
+tqdragobject.h Include File | tqdragobject-h.html
 ntqdrawutil.h Include File | qdrawutil-h.html
-ntqdropsite.h Include File | qdropsite-h.html
+tqdropsite.h Include File | tqdropsite-h.html
 tqeditorfactory.h Include File | tqeditorfactory-h.html
 ntqerrormessage.h Include File | qerrormessage-h.html
 tqeucjpcodec.h Include File | tqeucjpcodec-h.html
@@ -1174,7 +1174,7 @@ tqmenubar.h Include File | tqmenubar-h.html
 tqmenudata.h Include File | tqmenudata-h.html
 ntqmessagebox.h Include File | qmessagebox-h.html
 ntqmetaobject.h Include File | qmetaobject-h.html
-ntqmime.h Include File | qmime-h.html
+tqmime.h Include File | tqmime-h.html
 qmotif.h Include File | qmotif-h.html
 qmotifdialog.h Include File | qmotifdialog-h.html
 ntqmotifplusstyle.h Include File | qmotifplusstyle-h.html

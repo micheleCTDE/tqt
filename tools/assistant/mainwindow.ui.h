@@ -38,7 +38,7 @@
 #include <ntqaccel.h>
 #include <tqobjectlist.h>
 #include <tqtimer.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <ntqfontinfo.h>
 #include <ntqaccel.h>
 #include <ntqmetaobject.h>

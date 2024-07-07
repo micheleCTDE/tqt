@@ -44,7 +44,7 @@
 #include "propertyeditor.h"
 
 #include <ntqheader.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <ntqfileinfo.h>
 #include <ntqapplication.h>
 #include <ntqpainter.h>

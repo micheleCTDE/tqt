@@ -78,7 +78,7 @@
 #include <ntqaccel.h>
 #include <tqworkspace.h>
 #include <tqtimer.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <tqdom.h>
 #include <ntqprocess.h>
 #include <tqstyle.h>

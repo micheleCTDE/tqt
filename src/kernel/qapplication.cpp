@@ -51,7 +51,7 @@
 #include "ntqtranslator.h"
 #include "tqtextcodec.h"
 #include "tqsessionmanager.h"
-#include "ntqdragobject.h"
+#include "tqdragobject.h"
 #include "ntqclipboard.h"
 #include "ntqcursor.h"
 #include "tqstyle.h"

@@ -138,8 +138,8 @@ void Uic::embed( TQTextStream& out, const char* project, const TQStringList& ima
 
     out << "#include <tqimage.h>\n";
     out << "#include <ntqdict.h>\n";
-    out << "#include <ntqmime.h>\n";
-    out << "#include <ntqdragobject.h>\n";
+    out << "#include <tqmime.h>\n";
+    out << "#include <tqdragobject.h>\n";
     out << "\n";
 
     TQPtrList<EmbedImage> list_image;

@@ -55,7 +55,7 @@
 #include "tqtimer.h"
 #include "tqimage.h"
 #include "ntqsimplerichtext.h"
-#include "ntqdragobject.h"
+#include "tqdragobject.h"
 #include "ntqurl.h"
 #include "ntqcursor.h"
 

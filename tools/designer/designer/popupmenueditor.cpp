@@ -34,7 +34,7 @@
 #include <ntqapplication.h>
 #include <ntqcstring.h>
 #include <ntqdatastream.h>
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <ntqlineedit.h>
 #include <tqobjectlist.h>
 #include <ntqpainter.h>

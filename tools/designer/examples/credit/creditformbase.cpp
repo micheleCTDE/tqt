@@ -13,8 +13,8 @@
 #include <ntqpushbutton.h>
 #include <ntqradiobutton.h>
 #include <ntqspinbox.h>
-#include <ntqmime.h>
-#include <ntqdragobject.h>
+#include <tqmime.h>
+#include <tqdragobject.h>
 #include <ntqlayout.h>
 #include <tqtooltip.h>
 #include <ntqwhatsthis.h>

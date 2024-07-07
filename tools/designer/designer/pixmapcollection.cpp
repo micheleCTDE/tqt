@@ -34,7 +34,7 @@
 #include "pixmapcollection.h"
 #include "project.h"
 #include "mainwindow.h"
-#include <ntqmime.h>
+#include <tqmime.h>
 #include <ntqdir.h>
 #include <ntqfileinfo.h>
 #include <tqtextstream.h>

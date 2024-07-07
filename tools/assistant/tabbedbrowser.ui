@@ -82,7 +82,7 @@
     <include location="local" impldecl="in implementation">helpwindow.h</include>
     <include location="local" impldecl="in implementation">mainwindow.h</include>
     <include location="global" impldecl="in implementation">tqstylesheet.h</include>
-    <include location="global" impldecl="in implementation">ntqmime.h</include>
+    <include location="global" impldecl="in implementation">tqmime.h</include>
     <include location="local" impldecl="in implementation">tabbedbrowser.ui.h</include>
 </includes>
 <forwards>

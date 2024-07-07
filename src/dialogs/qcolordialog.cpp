@@ -51,7 +51,7 @@
 #include "ntqpixmap.h"
 #include "ntqdrawutil.h"
 #include "ntqvalidator.h"
-#include "ntqdragobject.h"
+#include "tqdragobject.h"
 #include "ntqgridview.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"

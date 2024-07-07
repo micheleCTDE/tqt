@@ -22,7 +22,7 @@ Enjoy!
 P.S. Tetrix has later been updated to show new versions of Qt.
 
 P.P.S The tetrix program uses a special application object called
-      QDragApplication. Try to guess what it does.
+      TQDragApplication. Try to guess what it does.
       Hint: Try pressing the right mouse button somewhere in the
             tetrix window and start dragging....
 

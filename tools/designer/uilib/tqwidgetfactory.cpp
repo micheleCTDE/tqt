@@ -49,8 +49,8 @@
 #include <ntqwhatsthis.h>
 #include <tqobjectlist.h>
 #include <private/qpluginmanager_p.h>
-#include <ntqmime.h>
-#include <ntqdragobject.h>
+#include <tqmime.h>
+#include <tqdragobject.h>
 
 #ifndef TQT_NO_SQL
 #include <tqsqlrecord.h>

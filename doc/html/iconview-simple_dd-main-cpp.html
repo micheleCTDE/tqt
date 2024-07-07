@@ -118,14 +118,14 @@ const char* green_icon[]={
 }
 
 
-<a name="x2829"></a>void DDListBox::<a href="tqwidget.html#dragEnterEvent">dragEnterEvent</a>( <a href="qdragenterevent.html">TQDragEnterEvent</a> *evt )
+<a name="x2829"></a>void DDListBox::<a href="tqwidget.html#dragEnterEvent">dragEnterEvent</a>( <a href="tqdragenterevent.html">TQDragEnterEvent</a> *evt )
 {
 <a name="x2827"></a>    if ( TQTextDrag::<a href="tqtextdrag.html#canDecode">canDecode</a>( evt ) )
-<a name="x2819"></a>        evt-&gt;<a href="qdragmoveevent.html#accept">accept</a>();
+<a name="x2819"></a>        evt-&gt;<a href="tqdragmoveevent.html#accept">accept</a>();
 }
 
 
-<a name="x2830"></a>void DDListBox::<a href="tqwidget.html#dropEvent">dropEvent</a>( <a href="qdropevent.html">TQDropEvent</a> *evt )
+<a name="x2830"></a>void DDListBox::<a href="tqwidget.html#dropEvent">dropEvent</a>( <a href="tqdropevent.html">TQDropEvent</a> *evt )
 {
     <a href="tqstring.html">TQString</a> text;
 
@@ -144,8 +144,8 @@ const char* green_icon[]={
 <a name="x2831"></a>void DDListBox::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * )
 {
     if ( dragging ) {
-        <a href="ntqdragobject.html">TQDragObject</a> *d = new <a href="tqtextdrag.html">TQTextDrag</a>( currentText(), this );
-<a name="x2818"></a>        d-&gt;<a href="ntqdragobject.html#dragCopy">dragCopy</a>(); // do NOT delete d.
+        <a href="tqdragobject.html">TQDragObject</a> *d = new <a href="tqtextdrag.html">TQTextDrag</a>( currentText(), this );
+<a name="x2818"></a>        d-&gt;<a href="tqdragobject.html#dragCopy">dragCopy</a>(); // do NOT delete d.
         dragging = FALSE;
     }
 }
@@ -154,15 +154,15 @@ const char* green_icon[]={
 // IconViewIcon -- high level drag and drop
 
 
-<a name="x2822"></a>bool DDIconViewItem::<a href="tqiconviewitem.html#acceptDrop">acceptDrop</a>( const <a href="qmimesource.html">TQMimeSource</a> *mime ) const
+<a name="x2822"></a>bool DDIconViewItem::<a href="tqiconviewitem.html#acceptDrop">acceptDrop</a>( const <a href="tqmimesource.html">TQMimeSource</a> *mime ) const
 {
-<a name="x2825"></a>    if ( mime-&gt;<a href="qmimesource.html#provides">provides</a>( "text/plain" ) )
+<a name="x2825"></a>    if ( mime-&gt;<a href="tqmimesource.html#provides">provides</a>( "text/plain" ) )
         return TRUE;
     return FALSE;
 }
 
 
-<a name="x2823"></a>void DDIconViewItem::<a href="tqiconviewitem.html#dropped">dropped</a>( <a href="qdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; )
+<a name="x2823"></a>void DDIconViewItem::<a href="tqiconviewitem.html#dropped">dropped</a>( <a href="tqdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; )
 {
     <a href="tqstring.html">TQString</a> label;
 
@@ -178,7 +178,7 @@ const char* green_icon[]={
   return new <a href="tqtextdrag.html">TQTextDrag</a>( <a href="tqiconview.html#currentItem">currentItem</a>()-&gt;text(), this );
 }
 
-void <a name="f1"></a>DDIconView::slotNewItem( <a href="qdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; )
+void <a name="f1"></a>DDIconView::slotNewItem( <a href="tqdropevent.html">TQDropEvent</a> *evt, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt;&amp; )
 {
     <a href="tqstring.html">TQString</a> label;
 

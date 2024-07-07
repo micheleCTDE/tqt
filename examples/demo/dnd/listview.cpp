@@ -1,4 +1,4 @@
-#include <ntqdragobject.h>
+#include <tqdragobject.h>
 #include <ntqapplication.h>
 #include "listview.h"
 #include "dnd.h"

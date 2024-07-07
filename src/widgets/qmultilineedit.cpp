@@ -47,7 +47,7 @@
 #include "ntqpixmap.h"
 #include "ntqregexp.h"
 #include "ntqapplication.h"
-#include "ntqdragobject.h"
+#include "tqdragobject.h"
 #include "tqpopupmenu.h"
 #include "tqtimer.h"
 #include "ntqdict.h"

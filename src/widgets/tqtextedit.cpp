@@ -66,7 +66,7 @@
 #include "ntqcolordialog.h"
 #include "ntqfontdialog.h"
 #include "tqstylesheet.h"
-#include "ntqdragobject.h"
+#include "tqdragobject.h"
 #include "ntqurl.h"
 #include "ntqcursor.h"
 #include "ntqregexp.h"
