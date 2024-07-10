@@ -140,10 +140,10 @@ TQColor \- Colors based on RGB or HSV values
 .SH RELATED FUNCTION DOCUMENTATION
 .in +1c
 .ti -1c
-.BI "QDataStream & \fBoperator<<\fR ( QDataStream & s, const TQColor & c )"
+.BI "TQDataStream & \fBoperator<<\fR ( TQDataStream & s, const TQColor & c )"
 .br
 .ti -1c
-.BI "QDataStream & \fBoperator>>\fR ( QDataStream & s, TQColor & c )"
+.BI "TQDataStream & \fBoperator>>\fR ( TQDataStream & s, TQColor & c )"
 .br
 .ti -1c
 .BI "int \fBqRed\fR ( TQRgb rgb )"
@@ -523,14 +523,14 @@ The type \fIQRgb\fR is equivalent to \fCunsigned\fR \fCint\fR.
 .PP
 See also rgb() and setHsv().
 .SH RELATED FUNCTION DOCUMENTATION
-.SH "QDataStream & operator<< ( QDataStream & s, const TQColor & c )"
+.SH "TQDataStream & operator<< ( TQDataStream & s, const TQColor & c )"
 Writes a color object, \fIc\fR to the stream, \fIs\fR.
 .PP
-See also Format of the QDataStream operators.
-.SH "QDataStream & operator>> ( QDataStream & s, TQColor & c )"
+See also Format of the TQDataStream operators.
+.SH "TQDataStream & operator>> ( TQDataStream & s, TQColor & c )"
 Reads a color object, \fIc\fR, from the stream, \fIs\fR.
 .PP
-See also Format of the QDataStream operators.
+See also Format of the TQDataStream operators.
 .SH "int tqAlpha ( TQRgb rgba )"
 Returns the alpha component of the RGBA quadruplet \fIrgba\fR.
 .SH "int tqBlue ( TQRgb rgb )"

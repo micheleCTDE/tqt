@@ -35,7 +35,7 @@
 #include "languageinterfaceimpl.h"
 #include <tqobject.h>
 #include <designerinterface.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include "yyreg.h"
 #include <ntqmetaobject.h>
 

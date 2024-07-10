@@ -39,7 +39,7 @@
 #include <globaldefs.h>
 #include <tqstrlist.h>
 #include <tqdict.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqtextstream.h>
 #include <ntqcleanuphandler.h>
 #include <ntqfeatures.h>
@@ -65,6 +65,7 @@ static bool was_in_setup = FALSE;
 static TQString converted_widgets[] =
 {
     "TQDateTimeEdit",
+    "TQFileDialog",
     "TQIconView",
     "TQMainWindow", "TQMenuBar",
     "TQPopupMenu",

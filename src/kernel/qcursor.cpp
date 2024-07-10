@@ -44,7 +44,7 @@
 
 #include "tqbitmap.h"
 #include "tqimage.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 
 
 /*!

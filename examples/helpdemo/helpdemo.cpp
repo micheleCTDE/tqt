@@ -4,9 +4,9 @@
 #include <tqaction.h>
 #include <tqpopupmenu.h>
 #include <ntqcheckbox.h>
-#include <ntqprocess.h>
+#include <tqprocess.h>
 #include <ntqpushbutton.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 
 #include "helpdemo.h"
 

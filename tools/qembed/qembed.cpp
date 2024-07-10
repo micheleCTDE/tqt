@@ -17,14 +17,14 @@
 *****************************************************************************/
 
 #include <tqstring.h>
-#include <ntqfile.h>
-#include <ntqfileinfo.h>
+#include <tqfile.h>
+#include <tqfileinfo.h>
 #include <tqptrlist.h>
 #include <tqtextstream.h>
 #include <tqdatetime.h>
 #include <tqimage.h>
 #include <tqdict.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <ctype.h>
 #include <stdlib.h>
 

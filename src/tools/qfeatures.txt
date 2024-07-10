@@ -182,7 +182,7 @@ SeeAlso: ???
 Feature: DIR
 Section: File I/O
 Requires: STRINGLIST REGEXP
-Name: QDir
+Name: TQDir
 SeeAlso: ???
 
 Feature: PALETTE
@@ -200,7 +200,7 @@ SeeAlso: ???
 Feature: DATASTREAM
 Section: File I/O
 Requires:
-Name: QDataStream
+Name: TQDataStream
 SeeAlso: ???
 
 Feature: LIBRARY
@@ -224,7 +224,7 @@ SeeAlso: ???
 Feature: SIGNALMAPPER
 Section: Widgets
 Requires:
-Name: QSignalMapper
+Name: TQSignalMapper
 SeeAlso: ???
 
 Feature: IMAGEIO
@@ -1006,7 +1006,7 @@ SeeAlso: ???
 Feature: FILEDIALOG
 Section: Widgets
 Requires: MESSAGEBOX LISTVIEW NETWORKPROTOCOL COMBOBOX DIALOG REGEXP_CAPTURE TOOLBUTTON BUTTONGROUP VBOX SPLITTER PROGRESSBAR WIDGETSTACK DATESTRING
-Name: QFileDialog
+Name: TQFileDialog
 SeeAlso: ???
 
 Feature: FONTDIALOG

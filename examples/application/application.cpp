@@ -16,8 +16,8 @@
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <tqtextedit.h>
-#include <ntqfile.h>
-#include <ntqfiledialog.h>
+#include <tqfile.h>
+#include <tqfiledialog.h>
 #include <tqstatusbar.h>
 #include <ntqmessagebox.h>
 #include <ntqprinter.h>

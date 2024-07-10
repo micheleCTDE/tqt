@@ -40,7 +40,7 @@
 #include <ntqcursor.h>
 #include <tqdatetime.h>
 #include <tqdom.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <ntqfont.h>
 #include <tqobject.h>
 #include <ntqrect.h>

@@ -206,7 +206,7 @@
 */
 
 /*!
-    \fn QDataStream& TQPtrQueue::read( QDataStream& s,
+    \fn TQDataStream& TQPtrQueue::read( TQDataStream& s,
 					TQPtrCollection::Item& item )
 
     Reads a queue item, \a item, from the stream \a s and returns a
@@ -218,7 +218,7 @@
 */
 
 /*!
-    \fn QDataStream& TQPtrQueue::write( QDataStream& s,
+    \fn TQDataStream& TQPtrQueue::write( TQDataStream& s,
 					TQPtrCollection::Item item ) const
 
     Writes a queue item, \a item, to the stream \a s and returns a

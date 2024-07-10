@@ -32,7 +32,7 @@
 **
 **********************************************************************/
 
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqtextstream.h>
 #include <tqtextcodec.h>
 #include <ntqtranslator.h>

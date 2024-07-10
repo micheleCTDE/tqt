@@ -55,7 +55,7 @@
 #include "ntqgridview.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
-#include "ntqsettings.h"
+#include "tqsettings.h"
 #include "tqpopupmenu.h"
 
 #ifdef TQ_WS_MAC

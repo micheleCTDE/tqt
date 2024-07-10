@@ -1,10 +1,10 @@
 <!DOCTYPE UI><UI version="3.0" stdsetdef="1">
 <class>EditorForm</class>
-<include location="global" impldecl="in implementation">ntqfile.h</include>
+<include location="global" impldecl="in implementation">tqfile.h</include>
 <include location="global" impldecl="in implementation">ntqfontdatabase.h</include>
 <include location="global" impldecl="in implementation">ntqmessagebox.h</include>
 <include location="global" impldecl="in implementation">ntqapplication.h</include>
-<include location="global" impldecl="in implementation">ntqfiledialog.h</include>
+<include location="global" impldecl="in implementation">tqfiledialog.h</include>
 <include location="global" impldecl="in implementation">tqtextstream.h</include>
 <include location="local" implDecl="in declaration">richedit.ui.h</include>
 <variable>TQString fileName;</variable>

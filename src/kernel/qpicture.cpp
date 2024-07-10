@@ -45,8 +45,8 @@
 #include "ntqpainter.h"
 #include "ntqpixmap.h"
 #include "tqimage.h"
-#include "ntqfile.h"
-#include "ntqdatastream.h"
+#include "tqfile.h"
+#include "tqdatastream.h"
 #include "ntqpaintdevicemetrics.h"
 
 #ifndef TQT_NO_SVG

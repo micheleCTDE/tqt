@@ -422,7 +422,7 @@
     static char bindata[] = { 231, 1, 44, ... };
     TQByteArray	a;
     a.setRawData( bindata, sizeof(bindata) );	// a points to bindata
-    QDataStream s( a, IO_ReadOnly );		// open on a's data
+    TQDataStream s( a, IO_ReadOnly );		// open on a's data
     s >> <something>;				// read raw bindata
     a.resetRawData( bindata, sizeof(bindata) ); // finished
     \endcode

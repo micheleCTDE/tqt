@@ -50,10 +50,10 @@
 #include "ntqapplication.h"
 #include "ntqpoint.h"
 #include "tqwidget.h"
-#include "ntqbuffer.h"
+#include "tqbuffer.h"
 #include "ntqgif.h"
 #include "tqregexp.h"
-#include "ntqdir.h"
+#include "tqdir.h"
 #include <ctype.h>
 
 // both a struct for storing stuff in and a wrapper to avoid polluting
@@ -578,7 +578,7 @@ TQWidget * TQDragObject::source()
 
     TQDragObject is the base class for all data that needs to be
     transferred between and within applications, both for drag and
-    drop and for the \link ntqclipboard.html clipboard\endlink.
+    drop and for the \link tqclipboard.html clipboard\endlink.
 
     See the \link dnd.html Drag-and-drop documentation\endlink for an
     overview of how to provide drag and drop in your application.

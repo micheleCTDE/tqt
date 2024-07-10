@@ -36,12 +36,12 @@
 #include "config.h"
 
 #include <ntqapplication.h>
-#include <ntqserversocket.h>
-#include <ntqsocket.h>
+#include <tqserversocket.h>
+#include <tqsocket.h>
 #include <ntqpixmap.h>
 #include <tqptrlist.h>
 #include <tqstringlist.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <ntqmessagebox.h>
 #include <ntqguardedptr.h>
 #include <stdlib.h>

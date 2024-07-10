@@ -46,7 +46,7 @@
 #include <tqstringlist.h>
 #include <tqpopupmenu.h>
 #ifndef TQT_NO_IM_EXTENSIONS
-#include <ntqsettings.h>
+#include <tqsettings.h>
 #endif
 
 #include <cstdlib>

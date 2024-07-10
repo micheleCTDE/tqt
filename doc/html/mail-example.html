@@ -33,7 +33,7 @@ body { background: #ffffff; color: black; }
 
  
 <p> 
-<p> This example shows how to use the <a href="ntqsocket.html">TQSocket</a> class. The client can only be
+<p> This example shows how to use the <a href="tqsocket.html">TQSocket</a> class. The client can only be
 used to send mails. The interesting part is the implementation of the
 SMTP protocol.
 <p> <hr>
@@ -89,11 +89,11 @@ private:
     <a href="tqstring.html">TQString</a> message;
     <a href="tqstring.html">TQString</a> from;
     <a href="tqstring.html">TQString</a> rcpt;
-    <a href="ntqsocket.html">TQSocket</a> *socket;
+    <a href="tqsocket.html">TQSocket</a> *socket;
     <a href="tqtextstream.html">TQTextStream</a> * t;
     int state;
     <a href="tqstring.html">TQString</a> response;
-    <a href="ntqdns.html">TQDns</a> * mxLookup;
+    <a href="tqdns.html">TQDns</a> * mxLookup;
 };
 
 #endif
@@ -114,8 +114,8 @@ private:
 #include "smtp.h"
 
 #include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
-#include &lt;<a href="qsocket-h.html">ntqsocket.h</a>&gt;
-#include &lt;<a href="qdns-h.html">ntqdns.h</a>&gt;
+#include &lt;<a href="tqsocket-h.html">tqsocket.h</a>&gt;
+#include &lt;<a href="tqdns-h.html">tqdns.h</a>&gt;
 #include &lt;<a href="tqtimer-h.html">tqtimer.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
@@ -126,14 +126,14 @@ private:
             const <a href="tqstring.html">TQString</a> &amp;subject,
             const <a href="tqstring.html">TQString</a> &amp;body )
 {
-    socket = new <a href="ntqsocket.html">TQSocket</a>( this );
-<a name="x714"></a>    <a href="tqobject.html#connect">connect</a> ( socket, TQ_SIGNAL( <a href="ntqsocket.html#readyRead">readyRead</a>() ),
+    socket = new <a href="tqsocket.html">TQSocket</a>( this );
+<a name="x714"></a>    <a href="tqobject.html#connect">connect</a> ( socket, TQ_SIGNAL( <a href="tqsocket.html#readyRead">readyRead</a>() ),
               this, TQ_SLOT( readyRead() ) );
-<a name="x711"></a>    <a href="tqobject.html#connect">connect</a> ( socket, TQ_SIGNAL( <a href="ntqsocket.html#connected">connected</a>() ),
+<a name="x711"></a>    <a href="tqobject.html#connect">connect</a> ( socket, TQ_SIGNAL( <a href="tqsocket.html#connected">connected</a>() ),
               this, TQ_SLOT( connected() ) );
 
-<a name="x717"></a><a name="x715"></a>    mxLookup = new <a href="ntqdns.html">TQDns</a>( to.<a href="tqstring.html#mid">mid</a>( to.<a href="tqstring.html#find">find</a>( '@' )+1 ), TQDns::Mx );
-<a name="x707"></a>    <a href="tqobject.html#connect">connect</a>( mxLookup, TQ_SIGNAL(<a href="ntqdns.html#resultsReady">resultsReady</a>()),
+<a name="x717"></a><a name="x715"></a>    mxLookup = new <a href="tqdns.html">TQDns</a>( to.<a href="tqstring.html#mid">mid</a>( to.<a href="tqstring.html#find">find</a>( '@' )+1 ), TQDns::Mx );
+<a name="x707"></a>    <a href="tqobject.html#connect">connect</a>( mxLookup, TQ_SIGNAL(<a href="tqdns.html#resultsReady">resultsReady</a>()),
              this, TQ_SLOT(dnsLookupHelper()) );
 
 <a name="x716"></a>    message = TQString::<a href="tqstring.html#fromLatin1">fromLatin1</a>( "From: " ) + from +
@@ -161,36 +161,36 @@ Smtp::~Smtp()
 
 void <a name="f298"></a>Smtp::dnsLookupHelper()
 {
-<a name="x706"></a>    <a href="tqvaluelist.html">TQValueList</a>&lt;TQDns::MailServer&gt; s = mxLookup-&gt;<a href="ntqdns.html#mailServers">mailServers</a>();
+<a name="x706"></a>    <a href="tqvaluelist.html">TQValueList</a>&lt;TQDns::MailServer&gt; s = mxLookup-&gt;<a href="tqdns.html#mailServers">mailServers</a>();
 <a name="x720"></a>    if ( s.<a href="tqvaluelist.html#isEmpty">isEmpty</a>() ) {
-<a name="x705"></a>        if ( !mxLookup-&gt;<a href="ntqdns.html#isWorking">isWorking</a>() )
+<a name="x705"></a>        if ( !mxLookup-&gt;<a href="tqdns.html#isWorking">isWorking</a>() )
             emit status( <a href="tqobject.html#tr">tr</a>( "Error in MX record lookup" ) );
         return;
     }
 
 <a name="x719"></a>    emit status( <a href="tqobject.html#tr">tr</a>( "Connecting to %1" ).arg( s.<a href="tqvaluelist.html#first">first</a>().name ) );
 
-<a name="x710"></a>    socket-&gt;<a href="ntqsocket.html#connectToHost">connectToHost</a>( s.<a href="tqvaluelist.html#first">first</a>().name, 25 );
+<a name="x710"></a>    socket-&gt;<a href="tqsocket.html#connectToHost">connectToHost</a>( s.<a href="tqvaluelist.html#first">first</a>().name, 25 );
     t = new <a href="tqtextstream.html">TQTextStream</a>( socket );
 }
 
 
 void <a name="f299"></a>Smtp::connected()
 {
-<a name="x712"></a>    emit status( <a href="tqobject.html#tr">tr</a>( "Connected to %1" ).arg( socket-&gt;<a href="ntqsocket.html#peerName">peerName</a>() ) );
+<a name="x712"></a>    emit status( <a href="tqobject.html#tr">tr</a>( "Connected to %1" ).arg( socket-&gt;<a href="tqsocket.html#peerName">peerName</a>() ) );
 }
 
 void <a name="f300"></a>Smtp::readyRead()
 {
     // SMTP is line-oriented
-<a name="x709"></a>    if ( !socket-&gt;<a href="ntqsocket.html#canReadLine">canReadLine</a>() )
+<a name="x709"></a>    if ( !socket-&gt;<a href="tqsocket.html#canReadLine">canReadLine</a>() )
         return;
 
     <a href="tqstring.html">TQString</a> responseLine;
     do {
-<a name="x713"></a>        responseLine = socket-&gt;<a href="ntqsocket.html#readLine">readLine</a>();
+<a name="x713"></a>        responseLine = socket-&gt;<a href="tqsocket.html#readLine">readLine</a>();
         response += responseLine;
-    } while( socket-&gt;<a href="ntqsocket.html#canReadLine">canReadLine</a>() &amp;&amp; responseLine[3] != ' ' );
+    } while( socket-&gt;<a href="tqsocket.html#canReadLine">canReadLine</a>() &amp;&amp; responseLine[3] != ' ' );
 <a name="x718"></a>    responseLine.<a href="tqstring.html#truncate">truncate</a>( 3 );
 
     if ( state == Init &amp;&amp; responseLine[0] == '2' ) {

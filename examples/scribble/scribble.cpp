@@ -19,7 +19,7 @@
 #include <ntqrect.h>
 #include <ntqpoint.h>
 #include <ntqcolordialog.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <ntqcursor.h>
 #include <tqimage.h>
 #include <tqstrlist.h>

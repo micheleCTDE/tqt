@@ -52,7 +52,7 @@
 
 #if defined(Q_OS_MACX)
 #include <stdlib.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 #endif
 
 #include "categoryinterface.h"

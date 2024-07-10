@@ -1,7 +1,7 @@
 #include "filechooser.h"
 #include <ntqlineedit.h>
 #include <ntqpushbutton.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <ntqlayout.h>
 
 FileChooser::FileChooser( TQWidget *parent, const char *name )

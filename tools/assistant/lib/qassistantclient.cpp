@@ -33,11 +33,11 @@
 
 #include "ntqassistantclient.h"
 
-#include <ntqsocket.h>
+#include <tqsocket.h>
 #include <tqtextstream.h>
-#include <ntqprocess.h>
+#include <tqprocess.h>
 #include <tqtimer.h>
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 
 class TQAssistantClientPrivate
 {

@@ -2,8 +2,8 @@
 
 #include <ntqpushbutton.h>
 #include <ntqlineedit.h>
-#include <ntqsocket.h>
-#include <ntqfiledialog.h>
+#include <tqsocket.h>
+#include <tqfiledialog.h>
 #include <ntqcolordialog.h>
 #include <tqimage.h>
 

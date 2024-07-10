@@ -578,7 +578,7 @@
     <include location="global" impldecl="in implementation">ntqcombobox.h</include>
     <include location="global" impldecl="in implementation">ntqpaintdevicemetrics.h</include>
     <include location="global" impldecl="in implementation">ntqsimplerichtext.h</include>
-    <include location="global" impldecl="in implementation">ntqfileinfo.h</include>
+    <include location="global" impldecl="in implementation">tqfileinfo.h</include>
     <include location="global" impldecl="in implementation">tqtextstream.h</include>
     <include location="global" impldecl="in implementation">ntqdockwindow.h</include>
     <include location="global" impldecl="in implementation">stdlib.h</include>
@@ -587,13 +587,13 @@
     <include location="global" impldecl="in implementation">tqstylesheet.h</include>
     <include location="global" impldecl="in implementation">ntqapplication.h</include>
     <include location="local" impldecl="in implementation">helpdialogimpl.h</include>
-    <include location="global" impldecl="in implementation">ntqdir.h</include>
+    <include location="global" impldecl="in implementation">tqdir.h</include>
     <include location="global" impldecl="in implementation">ntqprinter.h</include>
     <include location="global" impldecl="in implementation">ntqpainter.h</include>
-    <include location="global" impldecl="in implementation">ntqurl.h</include>
+    <include location="global" impldecl="in implementation">tqurl.h</include>
     <include location="global" impldecl="in implementation">tqstatusbar.h</include>
     <include location="global" impldecl="in implementation">ntqlineedit.h</include>
-    <include location="global" impldecl="in implementation">ntqsettings.h</include>
+    <include location="global" impldecl="in implementation">tqsettings.h</include>
     <include location="global" impldecl="in implementation">ntqcheckbox.h</include>
     <include location="local" impldecl="in implementation">tabbedbrowser.h</include>
     <include location="global" impldecl="in declaration">tqptrlist.h</include>

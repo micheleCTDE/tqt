@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_ACCEL
 
-#include "ntqsignal.h"
+#include "tqsignal.h"
 #include "ntqapplication.h"
 #include "tqwidget.h"
 #include "tqptrlist.h"
@@ -50,7 +50,7 @@
 #include "ntqguardedptr.h"
 #include "tqstatusbar.h"
 #include "ntqdockwindow.h"
-#include "ntqsignalslotimp.h"
+#include "tqsignalslotimp.h"
 /*!
     \class TQAccel ntqaccel.h
     \brief The TQAccel class handles keyboard accelerator and shortcut keys.

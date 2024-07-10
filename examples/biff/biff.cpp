@@ -9,7 +9,7 @@
 
 #include "biff.h"
 #include <tqstring.h>
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 #include <ntqpainter.h>
 
 #include <unistd.h>

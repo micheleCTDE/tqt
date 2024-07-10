@@ -144,7 +144,7 @@ program.
 <p> 
 
 <p> <pre>    #include "structureparser.h"
-    #include &lt;<a href="qfile-h.html">ntqfile.h</a>&gt;
+    #include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
     #include &lt;<a href="tqxml-h.html">tqxml.h</a>&gt;
     #include &lt;<a href="qwindowdefs-h.html">ntqwindowdefs.h</a>&gt;
 
@@ -169,7 +169,7 @@ we simply register it as the content handler of our choice.
 <p> <pre>        for ( int i=1; i &lt; argc; i++ ) {
 </pre>
 <p> Successively we deal with all files given as command line arguments.
-<p> <pre>            <a href="ntqfile.html">TQFile</a> xmlFile( argv[i] );
+<p> <pre>            <a href="tqfile.html">TQFile</a> xmlFile( argv[i] );
             <a href="tqxmlinputsource.html">TQXmlInputSource</a> source( &amp;xmlFile );
 </pre>
 <p> Then we create a

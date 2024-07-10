@@ -11,7 +11,7 @@
 #include <ntqlabel.h>
 #include <tqcstring.h>
 #include <tqtextstream.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 
 #include <stdio.h>
 

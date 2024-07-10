@@ -185,8 +185,8 @@ parent, set the icon view's geometry and show it.
 For example:
 <pre>
     TQIconView *iv = new TQIconView( this );
-    <a href="ntqdir.html">TQDir</a> dir( path, "*.xpm" );
-    for ( uint i = 0; i &lt; dir.<a href="ntqdir.html#count">count</a>(); i++ ) {
+    <a href="tqdir.html">TQDir</a> dir( path, "*.xpm" );
+    for ( uint i = 0; i &lt; dir.<a href="tqdir.html#count">count</a>(); i++ ) {
         (void) new <a href="tqiconviewitem.html">TQIconViewItem</a>( iv, dir[i], TQPixmap( path + dir[i] ) );
     }
     iv-&gt;<a href="tqwidget.html#resize">resize</a>( 600, 400 );
@@ -403,7 +403,7 @@ This variant uses <em>grid</em> instead of (<a href="#gridX">gridX</a>(), <a hre
 calculates a valid grid itself and uses that.
 <p> If <em>update</em> is TRUE (the default) the viewport is repainted.
 
-<p>Example: <a href="fileiconview-example.html#x807">fileiconview/qfileiconview.h</a>.
+<p>Example: <a href="fileiconview-example.html#x807">fileiconview/tqfileiconview.h</a>.
 <h3 class=fn>void <a name="arrangeItemsInGrid-2"></a>TQIconView::arrangeItemsInGrid ( bool&nbsp;update = TRUE )<tt> [virtual slot]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
@@ -492,7 +492,7 @@ get the dragobject that should be used for the drag. Subclasses
 may reimplement this.
 <p> <p>See also <a href="tqicondrag.html">TQIconDrag</a>.
 
-<p>Examples: <a href="fileiconview-example.html#x834">fileiconview/qfileiconview.cpp</a> and <a href="simple_dd-example.html#x2820">iconview/simple_dd/main.cpp</a>.
+<p>Examples: <a href="fileiconview-example.html#x834">fileiconview/tqfileiconview.cpp</a> and <a href="simple_dd-example.html#x2820">iconview/simple_dd/main.cpp</a>.
 <h3 class=fn>void <a name="drawBackground"></a>TQIconView::drawBackground ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r )<tt> [virtual protected]</tt>
 </h3>
 This function is called to draw the rectangle <em>r</em> of the

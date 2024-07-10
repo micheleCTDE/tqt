@@ -39,13 +39,13 @@ Inherited by QMotif.
 .BI "virtual bool \fBhasPendingEvents\fR () const"
 .br
 .ti -1c
-.BI "virtual void \fBregisterSocketNotifier\fR ( QSocketNotifier * notifier )"
+.BI "virtual void \fBregisterSocketNotifier\fR ( TQSocketNotifier * notifier )"
 .br
 .ti -1c
-.BI "virtual void \fBunregisterSocketNotifier\fR ( QSocketNotifier * notifier )"
+.BI "virtual void \fBunregisterSocketNotifier\fR ( TQSocketNotifier * notifier )"
 .br
 .ti -1c
-.BI "void \fBsetSocketNotifierPending\fR ( QSocketNotifier * notifier )"
+.BI "void \fBsetSocketNotifierPending\fR ( TQSocketNotifier * notifier )"
 .br
 .ti -1c
 .BI "int \fBactivateSocketNotifiers\fR ()"
@@ -195,9 +195,9 @@ NOTE: This function will not process events continuously; it returns after all a
 This function returns TRUE if an event was processed; otherwise it returns FALSE.
 .PP
 See also ProcessEvents and hasPendingEvents().
-.SH "void QEventLoop::registerSocketNotifier ( QSocketNotifier * notifier )\fC [virtual]\fR"
+.SH "void QEventLoop::registerSocketNotifier ( TQSocketNotifier * notifier )\fC [virtual]\fR"
 Registers \fInotifier\fR with the event loop. Subclasses need to reimplement this method to tie a socket notifier into another event loop. Reimplementations \fIMUST\fR call the base implementation.
-.SH "void QEventLoop::setSocketNotifierPending ( QSocketNotifier * notifier )"
+.SH "void QEventLoop::setSocketNotifierPending ( TQSocketNotifier * notifier )"
 Marks \fInotifier\fR as pending. The socket notifier will be activated the next time activateSocketNotifiers() is called.
 .SH "int QEventLoop::timeToWait () const"
 Returns the number of milliseconds that TQt needs to handle its timers or -1 if there are no timers running.
@@ -205,7 +205,7 @@ Returns the number of milliseconds that TQt needs to handle its timers or -1 if 
 QEventLoop subclasses that do their own timer handling need to use this to make sure that Qt's timers continue to work.
 .PP
 Note: This function is only useful on systems where \fCselect()\fR is used to block the eventloop. On Windows, this function always returns -1. On MacOS X, this function always returns -1 when the GUI is enabled. On MacOS X, this function returns the documented value when the GUI is disabled.
-.SH "void QEventLoop::unregisterSocketNotifier ( QSocketNotifier * notifier )\fC [virtual]\fR"
+.SH "void QEventLoop::unregisterSocketNotifier ( TQSocketNotifier * notifier )\fC [virtual]\fR"
 Unregisters \fInotifier\fR from the event loop. Subclasses need to reimplement this method to tie a socket notifier into another event loop. Reimplementations \fIMUST\fR call the base implementation.
 .SH "void QEventLoop::wakeUp ()\fC [virtual]\fR"
 \fBNote:\fR This function is thread-safe when TQt is built withthread support.</p>

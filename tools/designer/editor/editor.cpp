@@ -33,7 +33,7 @@
 
 #include "editor.h"
 #include "parenmatcher.h"
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <private/qrichtext_p.h>
 #include "conf.h"
 #include <ntqapplication.h>

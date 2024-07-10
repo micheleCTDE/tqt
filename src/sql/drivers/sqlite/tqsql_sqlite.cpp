@@ -16,7 +16,7 @@
 
 #include <tqdatetime.h>
 #include <tqregexp.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqptrvector.h>
 #if !defined TQ_WS_WIN32
 #  include <unistd.h>

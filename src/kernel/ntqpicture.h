@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqpaintdevice.h"
-#include "ntqbuffer.h"
+#include "tqbuffer.h"
 #endif // QT_H
 
 #ifndef TQT_NO_PICTURE

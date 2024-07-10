@@ -40,7 +40,7 @@
 #include "option.h"
 #include <tqregexp.h>
 #include <tqdict.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <stdlib.h>
 #include <time.h>
 

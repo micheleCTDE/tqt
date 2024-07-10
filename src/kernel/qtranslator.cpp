@@ -56,14 +56,14 @@ static inline int qt_open(const char *pathname, int flags, mode_t mode)
 
 #ifndef TQT_NO_TRANSLATION
 
-#include "ntqfileinfo.h"
+#include "tqfileinfo.h"
 #include "tqwidgetlist.h"
 #include "tqintdict.h"
 #include "tqstring.h"
 #include "ntqapplication.h"
-#include "ntqfile.h"
-#include "ntqbuffer.h"
-#include "ntqdatastream.h"
+#include "tqfile.h"
+#include "tqbuffer.h"
+#include "tqdatastream.h"
 #include "tqmap.h"
 #include "ntqtl.h"
 

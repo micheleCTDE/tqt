@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqsocket.h>
+#include <tqsocket.h>
 #include <ntqapplication.h>
 #include <ntqvbox.h>
 #include <ntqhbox.h>

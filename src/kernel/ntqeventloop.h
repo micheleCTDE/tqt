@@ -41,7 +41,7 @@
 
 #ifndef QT_H
 #include "tqobject.h"
-#include "ntqsocketnotifier.h"
+#include "tqsocketnotifier.h"
 #endif // QT_H
 
 #ifdef Q_QDOC

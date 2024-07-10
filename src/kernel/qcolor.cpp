@@ -40,7 +40,7 @@
 
 #include "ntqcolor.h"
 #include "ntqnamespace.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 
 #include <stdio.h>
 

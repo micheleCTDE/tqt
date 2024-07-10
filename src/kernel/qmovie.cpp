@@ -45,8 +45,8 @@
 #include "tqptrlist.h"
 #include "tqbitmap.h"
 #include "ntqmovie.h"
-#include "ntqfile.h"
-#include "ntqbuffer.h"
+#include "tqfile.h"
+#include "tqbuffer.h"
 #include "tqobject.h"
 #include "ntqpixmapcache.h"
 

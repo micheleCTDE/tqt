@@ -40,7 +40,7 @@
 #include "msvc_vcproj.h"
 #include <tqtextstream.h>
 #include <tqstringlist.h>
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 
 extern DotNET which_dotnet_version();
 

@@ -57,7 +57,7 @@ namespace URIs.
 part: we include all the classes we need:
 <p> <pre>    #include "structureparser.h"
     #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-    #include &lt;<a href="qfile-h.html">ntqfile.h</a>&gt;
+    #include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
     #include &lt;<a href="tqxml-h.html">tqxml.h</a>&gt;
     #include &lt;<a href="qlistview-h.html">ntqlistview.h</a>&gt;
     #include &lt;<a href="qgrid-h.html">ntqgrid.h</a>&gt;
@@ -72,7 +72,7 @@ the XML parser that we implement in <a href="#structureparser.cpp">structurepars
 </pre>
 <p> As usual we then create a TQt application object and hand command line arguments
 over to it.
-<p> <pre>        <a href="ntqfile.html">TQFile</a> xmlFile( argc == 2 ? argv[1] : "fnord.xml" );
+<p> <pre>        <a href="tqfile.html">TQFile</a> xmlFile( argc == 2 ? argv[1] : "fnord.xml" );
 </pre>
 <p> If the user runs the program with one filename as
 an argument we process this file, otherwise we use the <em>fnord.xml</em> file from

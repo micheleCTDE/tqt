@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <ntqheader.h>
 #include <ntqtable.h>
 

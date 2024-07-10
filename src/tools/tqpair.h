@@ -42,7 +42,7 @@
 
 #ifndef QT_H
 #include "ntqglobal.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #endif // QT_H
 
 template <class T1, class T2>

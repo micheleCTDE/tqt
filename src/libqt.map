@@ -7,17 +7,17 @@
   local:
   extern "C++"
   {
-	QClipboardWatcher::*;
+	TQClipboardWatcher::*;
 	QColorLuminancePicker::*;
 	QErrorMessageTextView::*;
 	QETWidget::*;
 	QFDProgress*;
-	QFileDialogQFileListView::*;
-	QFtpDTP::*;
-	QFtpPI*;
-	QHttpNormalRequest::*;
-	QHttpRequest::*;
-	QHttpResponseHeader::*;
+	TQFileDialogTQFileListView::*;
+	TQFtpDTP::*;
+	TQFtpPI*;
+	TQHttpNormalRequest::*;
+	TQHttpRequest::*;
+	TQHttpResponseHeader::*;
 	TQMainWindowLayout::*;
 	Q*Private::*;    # collides with QGuardedPtrPrivate
 	QPSPrinter*;

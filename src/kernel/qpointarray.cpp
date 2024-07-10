@@ -40,7 +40,7 @@
 
 #include "ntqpointarray.h"
 #include "ntqrect.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include "ntqwmatrix.h"
 #include <stdarg.h>
 

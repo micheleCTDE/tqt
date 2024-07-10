@@ -42,7 +42,7 @@
 #define TQTEXTSTREAM_H
 
 #ifndef QT_H
-#include "ntqiodevice.h"
+#include "tqiodevice.h"
 #include "tqstring.h"
 #include <stdio.h>
 #endif // QT_H

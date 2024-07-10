@@ -45,7 +45,7 @@
 #include <tqdict.h>
 #include <tqregexp.h>
 #include <tqstringlist.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 
 
 Win32MakefileGenerator::Win32MakefileGenerator(TQMakeProject *p) : MakefileGenerator(p)

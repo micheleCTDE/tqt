@@ -41,7 +41,7 @@
 #include "ntqgdict.h"
 #include "tqptrlist.h"
 #include "tqstring.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include <ctype.h>
 
 /*!

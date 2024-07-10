@@ -34,9 +34,9 @@
 #include <metatranslator.h>
 #include <proparser.h>
 
-#include <ntqdir.h>
-#include <ntqfile.h>
-#include <ntqfileinfo.h>
+#include <tqdir.h>
+#include <tqfile.h>
+#include <tqfileinfo.h>
 #include <tqregexp.h>
 #include <tqstring.h>
 #include <tqstringlist.h>

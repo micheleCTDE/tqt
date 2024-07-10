@@ -6,8 +6,8 @@
 #include <tqaction.h>
 #include <ntqapplication.h>
 #include <ntqcombobox.h>
-#include <ntqfile.h>
-#include <ntqfiledialog.h>
+#include <tqfile.h>
+#include <tqfiledialog.h>
 #include <ntqfont.h>
 #include <ntqfontdialog.h>
 #include <tqmenubar.h>
@@ -16,7 +16,7 @@
 #include <tqpopupmenu.h>
 #include <ntqprinter.h>
 #include <ntqradiobutton.h>
-#include <ntqsettings.h>
+#include <tqsettings.h>
 #include <ntqspinbox.h>
 #include <tqstatusbar.h>
 #include <tqtoolbar.h>

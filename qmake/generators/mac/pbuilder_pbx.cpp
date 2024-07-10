@@ -39,7 +39,7 @@
 #include "pbuilder_pbx.h"
 #include "option.h"
 #include "meta.h"
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <tqdict.h>
 #include <tqregexp.h>
 #include <stdlib.h>

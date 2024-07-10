@@ -54,7 +54,7 @@
 #include "ntqcolor.h"
 #include "ntqpalette.h"
 #include "tqiconset.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include "ntqregion.h"
 #include "ntqpointarray.h"
 #include "tqbitmap.h"

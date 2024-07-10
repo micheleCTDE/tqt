@@ -40,7 +40,7 @@
 #ifndef TQT_NO_COMPONENT
 #include "qcomlibrary_p.h"
 #include "tqmap.h"
-#include "ntqdir.h"
+#include "tqdir.h"
 
 /*
   The following co-occurrence code is borrowed from TQt Linguist.

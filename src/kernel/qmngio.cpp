@@ -44,7 +44,7 @@
 
 #include "tqimage.h"
 #include "ntqasyncimageio.h"
-#include "ntqiodevice.h"
+#include "tqiodevice.h"
 #include "ntqmngio.h"
 
 // Define XMD_H prohibits the included headers of libmng.h to typedef INT32.

@@ -39,7 +39,7 @@ SUBDIRS	 =	aclock \
 		process \
 		progress \
 		progressbar \
-		qdir \
+		tqdir \
 		qfd \
 		qmag \
 		qtl \

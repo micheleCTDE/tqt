@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqsize.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 
 
 /*!

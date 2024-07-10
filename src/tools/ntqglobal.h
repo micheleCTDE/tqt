@@ -718,7 +718,7 @@ typedef TQ_UINT64		TQ_ULLONG;	// unsigned long long
 
 
 //
-// Data stream functions is provided by many classes (defined in ntqdatastream.h)
+// Data stream functions is provided by many classes (defined in tqdatastream.h)
 //
 
 class TQCString;

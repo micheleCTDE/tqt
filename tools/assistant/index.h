@@ -36,7 +36,7 @@
 
 #include <tqstringlist.h>
 #include <tqdict.h>
-#include <ntqdatastream.h>
+#include <tqdatastream.h>
 #include <tqobject.h>
 
 struct Document {

@@ -1,6 +1,6 @@
 #include <ntqapplication.h>
 #include <ntqcheckbox.h>
-#include <ntqclipboard.h>
+#include <tqclipboard.h>
 #include <ntqcombobox.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>

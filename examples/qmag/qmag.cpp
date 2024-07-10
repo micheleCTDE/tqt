@@ -12,7 +12,7 @@
 #include <ntqpixmap.h>
 #include <tqimage.h>
 #include <ntqlabel.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <tqregexp.h>
 
 #include <ntqapplication.h>

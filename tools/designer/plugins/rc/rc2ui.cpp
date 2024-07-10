@@ -33,7 +33,7 @@
 **********************************************************************/
 
 #include "rc2ui.h"
-#include <ntqdir.h>
+#include <tqdir.h>
 
 /// some little helpers ///
 

@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_IMAGEIO_JPEG
 
-#include "ntqiodevice.h"
+#include "tqiodevice.h"
 #include "ntqjpegio.h"
 
 #include <stdio.h>      // jpeglib needs this to be pre-included

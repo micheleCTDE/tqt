@@ -438,7 +438,7 @@
 
 
 /*!
-    \fn QDataStream& operator>>( QDataStream& s, TQMap<Key,T>& m )
+    \fn TQDataStream& operator>>( TQDataStream& s, TQMap<Key,T>& m )
 
     \relates TQMap
 
@@ -447,7 +447,7 @@
 */
 
 /*!
-    \fn QDataStream& operator<<( QDataStream& s, const TQMap<Key,T>& m )
+    \fn TQDataStream& operator<<( TQDataStream& s, const TQMap<Key,T>& m )
 
     \relates TQMap
 

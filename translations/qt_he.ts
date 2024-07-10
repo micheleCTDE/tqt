@@ -464,7 +464,7 @@
     </message>
 </context>
 <context>
-    <name>QFileDialog</name>
+    <name>TQFileDialog</name>
     <message>
         <source>Copy or Move a File</source>
         <translation>העתק או העבר קובץ</translation>
@@ -993,7 +993,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QFtp</name>
+    <name>TQFtp</name>
     <message>
         <source>Host %1 found</source>
         <translation>המארח %1 נמצא</translation>
@@ -1094,7 +1094,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QFtpPI</name>
+    <name>TQFtpPI</name>
     <message>
         <source>Host %1 not found</source>
         <translation type="unfinished">המארח %1 לא נמצא</translation>
@@ -1116,7 +1116,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QHttp</name>
+    <name>TQHttp</name>
     <message>
         <source>Connection refused</source>
         <translation>החיבור נדחה</translation>
@@ -1233,7 +1233,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QLocalFs</name>
+    <name>TQLocalFs</name>
     <message>
         <source>Could not rename
 %1
@@ -1364,7 +1364,7 @@ to
     </message>
 </context>
 <context>
-    <name>QNetworkProtocol</name>
+    <name>TQNetworkProtocol</name>
     <message>
         <source>Operation stopped by the user</source>
         <translation>הפעולה הופסקה על ידי המשתמש</translation>
@@ -1791,7 +1791,7 @@ to
     </message>
 </context>
 <context>
-    <name>QUrlOperator</name>
+    <name>TQUrlOperator</name>
     <message>
         <source>The protocol `%1&apos; is not supported</source>
         <translation>הפרוטוקול &quot;%1&quot; אינו נתמך</translation>

@@ -32,11 +32,11 @@
 **********************************************************************/
 
 #include "uic.h"
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqimage.h>
 #include <tqstringlist.h>
 #include <tqdatetime.h>
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 #include <stdio.h>
 #include <ctype.h>
 

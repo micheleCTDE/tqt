@@ -33,9 +33,9 @@
 #include "profile.h"
 #include <tqxml.h>
 #include <tqtextcodec.h>
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 #include <tqregexp.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 
 #define QT_TITLE "TQt Reference Documentation"
 #define DESIGNER_TITLE "TQt Designer Manual"

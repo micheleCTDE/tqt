@@ -43,9 +43,9 @@
 #include <tqwidgetfactory.h>
 #include "outputwindow.h"
 
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqtextstream.h>
-#include <ntqurl.h>
+#include <tqurl.h>
 #include <tqobjectlist.h>
 #include <ntqfeatures.h>
 #include <tqtextcodec.h>

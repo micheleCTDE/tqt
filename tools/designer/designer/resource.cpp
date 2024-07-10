@@ -52,12 +52,12 @@
 
 #include <ntqaccel.h>
 #include <ntqapplication.h>
-#include <ntqbuffer.h>
+#include <tqbuffer.h>
 #include <ntqcombobox.h>
 #include <tqdatetime.h>
 #include <tqdom.h>
 #include <ntqfeatures.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <ntqheader.h>
 #include <tqiconview.h>
 #include <ntqlabel.h>

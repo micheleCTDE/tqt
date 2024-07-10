@@ -444,7 +444,7 @@ TQObject::event(). Event delivery means that an event has occurred, the
 QEvent indicates precisely what, and the TQObject needs to respond. Most
 events are specific to \l TQWidget and its subclasses, but there are
 important events that aren't related to graphics, for example, socket
-activation, which is the event used by \l QSocketNotifier for its
+activation, which is the event used by \l TQSocketNotifier for its
 work.
 
 Some events come from the window system, e.g. \l QMouseEvent, some

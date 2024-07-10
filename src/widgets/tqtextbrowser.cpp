@@ -48,7 +48,7 @@
 
 #include "tqvaluestack.h"
 #include "stdio.h"
-#include "ntqfile.h"
+#include "tqfile.h"
 #include "tqtextstream.h"
 #include "ntqlayout.h"
 #include "tqbitmap.h"
@@ -56,7 +56,7 @@
 #include "tqimage.h"
 #include "ntqsimplerichtext.h"
 #include "tqdragobject.h"
-#include "ntqurl.h"
+#include "tqurl.h"
 #include "ntqcursor.h"
 
 /*!

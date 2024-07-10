@@ -240,10 +240,10 @@ Inherits TQByteArray.
 .BI "int \fBqstrnicmp\fR ( const char * str1, const char * str2, uint len )"
 .br
 .ti -1c
-.BI "QDataStream & \fBoperator<<\fR ( QDataStream & s, const TQCString & str )"
+.BI "TQDataStream & \fBoperator<<\fR ( TQDataStream & s, const TQCString & str )"
 .br
 .ti -1c
-.BI "QDataStream & \fBoperator>>\fR ( QDataStream & s, TQCString & str )"
+.BI "TQDataStream & \fBoperator>>\fR ( TQDataStream & s, TQCString & str )"
 .br
 .ti -1c
 .BI "bool \fBoperator==\fR ( const TQCString & s1, const TQCString & s2 )"
@@ -975,10 +975,10 @@ Returns TRUE if \fIs1\fR is less than \fIs2\fR; otherwise returns FALSE.
 Equivalent to qstrcmp(\fIs1\fR, \fIs2\fR) < 0.
 .PP
 See also Note on character comparisons.
-.SH "QDataStream & operator<< ( QDataStream & s, const TQCString & str )"
+.SH "TQDataStream & operator<< ( TQDataStream & s, const TQCString & str )"
 Writes string \fIstr\fR to the stream \fIs\fR.
 .PP
-See also Format of the QDataStream operators.
+See also Format of the TQDataStream operators.
 .SH "bool operator<= ( const TQCString & s1, const char * s2 )"
 Returns TRUE if \fIs1\fR is less than or equal to \fIs2\fR; otherwise returns FALSE.
 .PP
@@ -1037,10 +1037,10 @@ Returns TRUE if \fIs1\fR is greater than or equal to \fIs2\fR; otherwise returns
 Equivalent to qstrcmp(\fIs1\fR, \fIs2\fR) >= 0.
 .PP
 See also Note on character comparisons.
-.SH "QDataStream & operator>> ( QDataStream & s, TQCString & str )"
+.SH "TQDataStream & operator>> ( TQDataStream & s, TQCString & str )"
 Reads a string into \fIstr\fR from the stream \fIs\fR.
 .PP
-See also Format of the QDataStream operators.
+See also Format of the TQDataStream operators.
 .SH "void * tqmemmove ( void * dst, const void * src, uint len )"
 This function is normally part of the C library. TQt implements memmove() for platforms that do not provide it.
 .PP

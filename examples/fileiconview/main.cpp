@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "mainwindow.h"
-#include "qfileiconview.h"
+#include "tqfileiconview.h"
 
 #include <ntqapplication.h>
 

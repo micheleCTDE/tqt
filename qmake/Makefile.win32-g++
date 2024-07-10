@@ -19,10 +19,10 @@ OBJS=project.o main.o makefile.o unixmake.o unixmake2.o borland_bmake.o mingw_ma
  	metrowerks_xml.o pbuilder_pbx.o msvc_objectmodel.o property.o meta.o qtmd5.o
 
 #qt code
-QTOBJS=tqstring.o quuid.o tqtextstream.o qiodevice.o qglobal.o qgdict.o tqcstring.o qdatastream.o \
- 	qgarray.o qbuffer.o qglist.o tqptrcollection.o qfile.o qfile_win.o tqregexp.o qgvector.o \
- 	qgcache.o tqbitarray.o qdir.o qfileinfo_win.o qdir_win.o qfileinfo.o tqdatetime.o \
- 	tqstringlist.o tqmap.o qlibrary.o qlibrary_win.o qconfig.o qsettings.o qsettings_win.o qunicodetables.o \
+QTOBJS=tqstring.o quuid.o tqtextstream.o tqiodevice.o qglobal.o qgdict.o tqcstring.o tqdatastream.o \
+ 	qgarray.o tqbuffer.o qglist.o tqptrcollection.o tqfile.o tqfile_win.o tqregexp.o qgvector.o \
+ 	qgcache.o tqbitarray.o tqdir.o tqfileinfo_win.o tqdir_win.o tqfileinfo.o tqdatetime.o \
+ 	tqstringlist.o tqmap.o qlibrary.o qlibrary_win.o qconfig.o tqsettings.o tqsettings_win.o qunicodetables.o \
 	qlocale.o
 
 
@@ -55,8 +55,8 @@ qlibrary_win.o: ..\src\tools\qlibrary_win.cpp
 tqtextstream.o: ..\src\tools\tqtextstream.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqtextstream.cpp
 
-qiodevice.o: ..\src\tools\qiodevice.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qiodevice.cpp
+tqiodevice.o: ..\src\tools\tqiodevice.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqiodevice.cpp
 
 qglobal.o: ..\src\tools\qglobal.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qglobal.cpp
@@ -76,14 +76,14 @@ qlocale.o: ..\src\tools\qlocale.cpp
 quuid.o: ..\src\tools\quuid.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\quuid.cpp
 
-qdatastream.o: ..\src\tools\qdatastream.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qdatastream.cpp
+tqdatastream.o: ..\src\tools\tqdatastream.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqdatastream.cpp
 
 qgarray.o: ..\src\tools\qgarray.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qgarray.cpp
 
-qbuffer.o: ..\src\tools\qbuffer.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qbuffer.cpp
+tqbuffer.o: ..\src\tools\tqbuffer.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqbuffer.cpp
 
 qglist.o: ..\src\tools\qglist.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qglist.cpp
@@ -91,11 +91,11 @@ qglist.o: ..\src\tools\qglist.cpp
 tqptrcollection.o: ..\src\tools\tqptrcollection.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqptrcollection.cpp
 
-qfile.o: ..\src\tools\qfile.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qfile.cpp
+tqfile.o: ..\src\tools\tqfile.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqfile.cpp
 
-qfile_win.o: ..\src\tools\qfile_win.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qfile_win.cpp
+tqfile_win.o: ..\src\tools\tqfile_win.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqfile_win.cpp
 
 tqtextcodec.o: ..\src\codecs\tqtextcodec.cpp
 	$(CXX) $(CXXFLAGS) ..\src\codecs\tqtextcodec.cpp
@@ -112,23 +112,23 @@ qgcache.o: ..\src\tools\qgcache.cpp
 tqbitarray.o: ..\src\tools\tqbitarray.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqbitarray.cpp
 
-qdir.o: ..\src\tools\qdir.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qdir.cpp
+tqdir.o: ..\src\tools\tqdir.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqdir.cpp
 
-qsettings.o: ..\src\tools\qsettings.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qsettings.cpp
+tqsettings.o: ..\src\tools\tqsettings.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqsettings.cpp
 
-qsettings_win.o: ..\src\tools\qsettings_win.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qsettings_win.cpp
+tqsettings_win.o: ..\src\tools\tqsettings_win.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqsettings_win.cpp
 
-qfileinfo_win.o: ..\src\tools\qfileinfo_win.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qfileinfo_win.cpp
+tqfileinfo_win.o: ..\src\tools\tqfileinfo_win.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqfileinfo_win.cpp
 
-qdir_win.o: ..\src\tools\qdir_win.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qdir_win.cpp
+tqdir_win.o: ..\src\tools\tqdir_win.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqdir_win.cpp
 
-qfileinfo.o: ..\src\tools\qfileinfo.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qfileinfo.cpp
+tqfileinfo.o: ..\src\tools\tqfileinfo.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqfileinfo.cpp
 
 tqdatetime.o: ..\src\tools\tqdatetime.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqdatetime.cpp

@@ -422,7 +422,7 @@
     </message>
 </context>
 <context>
-    <name>QFileDialog</name>
+    <name>TQFileDialog</name>
     <message>
         <source>Copy or Move a File</source>
         <translation>ファイルをコピーまたは移動</translation>
@@ -927,7 +927,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QFtp</name>
+    <name>TQFtp</name>
     <message>
         <source>Host %1 found</source>
         <translation>ホスト %1 が見つかりました</translation>
@@ -1035,7 +1035,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QHttp</name>
+    <name>TQHttp</name>
     <message>
         <source>Connection refused</source>
         <translation>接続が拒否されました</translation>
@@ -1144,7 +1144,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QLocalFs</name>
+    <name>TQLocalFs</name>
     <message>
         <source>Could not rename
 %1
@@ -1268,7 +1268,7 @@ to
     </message>
 </context>
 <context>
-    <name>QNetworkProtocol</name>
+    <name>TQNetworkProtocol</name>
     <message>
         <source>Operation stopped by the user</source>
         <translation>操作がユーザによって停止されました</translation>
@@ -1695,7 +1695,7 @@ to
     </message>
 </context>
 <context>
-    <name>QUrlOperator</name>
+    <name>TQUrlOperator</name>
     <message>
         <source>The protocol `%1&apos; is not supported</source>
         <translation>プロトコル「%1」はサポートされていません</translation>

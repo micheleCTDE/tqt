@@ -1891,7 +1891,7 @@ qmake -query VARIABLE
 qmake -query #queries all current VARIABLE/VALUE pairs..
 \endcode
 
-This information will be saved into a QSettings object (meaning it
+This information will be saved into a TQSettings object (meaning it
 will be stored in different places for different platforms). As
 VARIABLE is versioned as well, you can set one value in an older
 version of qmake, and newer versions will retrieve this value, however

@@ -424,7 +424,7 @@
     </message>
   </context>
   <context>
-    <name>QFileDialog</name>
+    <name>TQFileDialog</name>
     <message>
       <source>Copy or Move a File</source>
       <translation>Kopier eller flytt en fil</translation>
@@ -929,7 +929,7 @@ Kontroller filsti og filnavn.</translation>
     </message>
   </context>
   <context>
-    <name>QFtp</name>
+    <name>TQFtp</name>
     <message>
       <source>Host %1 found</source>
       <translation>Vertsmaskinen %1 funnet</translation>
@@ -1037,7 +1037,7 @@ Kontroller filsti og filnavn.</translation>
     </message>
   </context>
   <context>
-    <name>QHttp</name>
+    <name>TQHttp</name>
     <message>
       <source>Connection refused</source>
       <translation>Tilkoblingen ble avvist</translation>
@@ -1146,7 +1146,7 @@ Kontroller filsti og filnavn.</translation>
     </message>
   </context>
   <context>
-    <name>QLocalFs</name>
+    <name>TQLocalFs</name>
     <message>
       <source>Could not rename
 %1
@@ -1270,7 +1270,7 @@ til
     </message>
   </context>
   <context>
-    <name>QNetworkProtocol</name>
+    <name>TQNetworkProtocol</name>
     <message>
       <source>Operation stopped by the user</source>
       <translation>Operasjon stanset av bruker</translation>
@@ -1697,7 +1697,7 @@ til
     </message>
   </context>
   <context>
-    <name>QUrlOperator</name>
+    <name>TQUrlOperator</name>
     <message>
       <source>The protocol `%1' is not supported</source>
       <translation>Protokollen `%1' støttes ikke</translation>

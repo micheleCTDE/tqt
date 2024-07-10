@@ -12,20 +12,20 @@ INCLUDEPATH	+= $$QT_SOURCE_TREE/include ../tools .
 DEPENDPATH	+= $$QT_SOURCE_TREE/include ../tools .
 LIBS		=
 OBJECTS_DIR	= .
-SOURCES		= ../tools/qbuffer.cpp	    \
+SOURCES		= ../tools/tqbuffer.cpp	    \
 		  ../tools/tqptrcollection.cpp  \
 		  ../tools/tqcstring.cpp	    \
-		  ../tools/qdatastream.cpp  \
+		  ../tools/tqdatastream.cpp  \
 		  ../tools/tqdatetime.cpp    \
-		  ../tools/qfile.cpp	    \
-		  ../tools/qdir.cpp	    \
-		  ../tools/qfileinfo.cpp    \
+		  ../tools/tqfile.cpp	    \
+		  ../tools/tqdir.cpp	    \
+		  ../tools/tqfileinfo.cpp    \
 		  ../tools/qgarray.cpp	    \
 		  ../tools/qgdict.cpp	    \
 		  ../tools/qglist.cpp	    \
 		  ../tools/qglobal.cpp	    \
 		  ../tools/qgvector.cpp	    \
-		  ../tools/qiodevice.cpp    \
+		  ../tools/tqiodevice.cpp    \
 		  ../tools/tqregexp.cpp	    \
 		  ../tools/tqstring.cpp	    \
 		  ../tools/qlocale.cpp	    \
@@ -45,8 +45,8 @@ isEmpty(QT_PRODUCT)|contains(QT_PRODUCT, qt-internal) {
     SOURCES   += moc_yacc.cpp
 }
 
-unix:SOURCES	+= ../tools/qfile_unix.cpp ../tools/qdir_unix.cpp ../tools/qfileinfo_unix.cpp
-win32:SOURCES	+= ../tools/qfile_win.cpp ../tools/qdir_win.cpp ../tools/qfileinfo_win.cpp
+unix:SOURCES	+= ../tools/tqfile_unix.cpp ../tools/tqdir_unix.cpp ../tools/tqfileinfo_unix.cpp
+win32:SOURCES	+= ../tools/tqfile_win.cpp ../tools/tqdir_win.cpp ../tools/tqfileinfo_win.cpp
 macx:LIBS	+= -framework Carbon
 
 target.path=$$bins.path

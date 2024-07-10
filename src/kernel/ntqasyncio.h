@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqobject.h"
-#include "ntqsignal.h"
+#include "tqsignal.h"
 #include "tqtimer.h"
 #endif // QT_H
 

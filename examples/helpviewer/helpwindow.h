@@ -14,7 +14,7 @@
 #include <tqtextbrowser.h>
 #include <tqstringlist.h>
 #include <tqmap.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 
 class TQComboBox;
 class TQPopupMenu;

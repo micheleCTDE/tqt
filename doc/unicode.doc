@@ -143,7 +143,7 @@ Since US-ASCII and ISO-8859-1 are so common, there are also especially
 fast functions for mapping to and from them. For example, to open an
 application's icon one might do this:
 \code
-	QFile f( TQString::fromLatin1("appicon.png") );
+	TQFile f( TQString::fromLatin1("appicon.png") );
 \endcode
 
 Regarding output, TQt will do a best-effort conversion from

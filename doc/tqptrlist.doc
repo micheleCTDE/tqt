@@ -1188,7 +1188,7 @@
 */
 
 /*!
-    \fn QDataStream& TQPtrList::read( QDataStream& s,
+    \fn TQDataStream& TQPtrList::read( TQDataStream& s,
 				    TQPtrCollection::Item& item )
 
     Reads a list item from the stream \a s and returns a reference to
@@ -1200,7 +1200,7 @@
 */
 
 /*!
-    \fn QDataStream& TQPtrList::write( QDataStream& s,
+    \fn TQDataStream& TQPtrList::write( TQDataStream& s,
 					TQPtrCollection::Item item ) const
 
     Writes a list item, \a item to the stream \a s and returns a

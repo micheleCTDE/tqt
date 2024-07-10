@@ -47,7 +47,7 @@
 #include "ntqpainter.h"
 #include "tqdict.h"
 #include "tqcache.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include "ntqapplication.h"
 #include "ntqcleanuphandler.h"
 #include "tqstringlist.h"

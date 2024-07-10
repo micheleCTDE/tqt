@@ -160,7 +160,7 @@ question() is useful for simple yes/no questions:
 .PP
 .nf
 .br
-    if ( QFile::exists( filename ) &&
+    if ( TQFile::exists( filename ) &&
 .br
         QMessageBox::question(
 .br
@@ -640,7 +640,7 @@ If \fIparent\fR is 0, the message box becomes an application-global modal dialog
 See also question(), warning(), and critical().
 .PP
 Examples:
-.)l action/application.cpp, application/application.cpp, dirview/dirview.cpp, fileiconview/qfileiconview.cpp, picture/picture.cpp, qwerty/qwerty.cpp, and simple/main.cpp.
+.)l action/application.cpp, application/application.cpp, dirview/dirview.cpp, fileiconview/tqfileiconview.cpp, picture/picture.cpp, qwerty/qwerty.cpp, and simple/main.cpp.
 .SH "int QMessageBox::information ( TQWidget * parent, const TQString & caption, const TQString & text, const TQString & button0Text = TQString::null, const TQString & button1Text = TQString::null, const TQString & button2Text = TQString::null, int defaultButtonNumber = 0, int escapeButtonNumber = -1 )\fC [static]\fR"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP

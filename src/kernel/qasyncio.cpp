@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqasyncio.h"
-#include "ntqiodevice.h"
+#include "tqiodevice.h"
 #include <stdlib.h>
 
 #ifndef TQT_NO_ASYNC_IO

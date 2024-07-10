@@ -106,10 +106,10 @@ Inherits TQPtrCollection.
 .BI "virtual int \fBcompareItems\fR ( TQPtrCollection::Item d1, TQPtrCollection::Item d2 )"
 .br
 .ti -1c
-.BI "virtual QDataStream & \fBread\fR ( QDataStream & s, TQPtrCollection::Item & item )"
+.BI "virtual TQDataStream & \fBread\fR ( TQDataStream & s, TQPtrCollection::Item & item )"
 .br
 .ti -1c
-.BI "virtual QDataStream & \fBwrite\fR ( QDataStream & s, TQPtrCollection::Item item ) const"
+.BI "virtual TQDataStream & \fBwrite\fR ( TQDataStream & s, TQPtrCollection::Item item ) const"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -267,7 +267,7 @@ Returns the item at position \fIi\fR, or 0 if there is no item at that position.
 Equivalent to at( \fIi\fR ).
 .PP
 See also at().
-.SH "QDataStream & TQPtrVector::read ( QDataStream & s, TQPtrCollection::Item & item )\fC [virtual protected]\fR"
+.SH "TQDataStream & TQPtrVector::read ( TQDataStream & s, TQPtrCollection::Item & item )\fC [virtual protected]\fR"
 Reads a vector item, \fIitem\fR, from the stream \fIs\fR and returns a reference to the stream.
 .PP
 The default implementation sets \fIitem\fR to 0.
@@ -318,7 +318,7 @@ Returns the item at position \fIi\fR in the vector, and removes that item from t
 Unlike remove(), this function does \fInot\fR call deleteItem() for the removed item.
 .PP
 See also remove() and at().
-.SH "QDataStream & TQPtrVector::write ( QDataStream & s, TQPtrCollection::Item item ) const\fC [virtual protected]\fR"
+.SH "TQDataStream & TQPtrVector::write ( TQDataStream & s, TQPtrCollection::Item item ) const\fC [virtual protected]\fR"
 Writes a vector item, \fIitem\fR, to the stream \fIs\fR and returns a reference to the stream.
 .PP
 The default implementation does nothing.

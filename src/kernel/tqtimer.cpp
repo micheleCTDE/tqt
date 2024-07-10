@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqtimer.h"
-#include "ntqsignal.h"
+#include "tqsignal.h"
 #include "tqobjectlist.h"
 
 /*!

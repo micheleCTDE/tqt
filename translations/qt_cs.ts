@@ -424,7 +424,7 @@
     </message>
   </context>
   <context>
-    <name>QFileDialog</name>
+    <name>TQFileDialog</name>
     <message>
       <source>Copy or Move a File</source>
       <translation>Kopírovat nebo přesunout soubor</translation>
@@ -929,7 +929,7 @@ překontrolujte cestu a jméno souboru.</translation>
     </message>
   </context>
   <context>
-    <name>QFtp</name>
+    <name>TQFtp</name>
     <message>
       <source>Host %1 found</source>
       <translation>Počítač %1 nalezen</translation>
@@ -1037,7 +1037,7 @@ překontrolujte cestu a jméno souboru.</translation>
     </message>
   </context>
   <context>
-    <name>QHttp</name>
+    <name>TQHttp</name>
     <message>
       <source>Connection refused</source>
       <translation>Spojení odmítnuto</translation>
@@ -1146,7 +1146,7 @@ překontrolujte cestu a jméno souboru.</translation>
     </message>
   </context>
   <context>
-    <name>QLocalFs</name>
+    <name>TQLocalFs</name>
     <message>
       <source>Could not rename
 %1
@@ -1276,7 +1276,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QNetworkProtocol</name>
+    <name>TQNetworkProtocol</name>
     <message>
       <source>Operation stopped by the user</source>
       <translation>Operace zastavena uživatelem</translation>
@@ -1703,7 +1703,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QUrlOperator</name>
+    <name>TQUrlOperator</name>
     <message>
       <source>The protocol `%1&apos; is not supported</source>
       <translation>Protocol `%1&apos; není podporován</translation>

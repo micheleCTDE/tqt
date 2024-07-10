@@ -9,8 +9,8 @@
 
 #include "qwerty.h"
 #include <ntqapplication.h>
-#include <ntqfile.h>
-#include <ntqfiledialog.h>
+#include <tqfile.h>
+#include <tqfiledialog.h>
 #include <tqpopupmenu.h>
 #include <tqtextstream.h>
 #include <ntqpainter.h>

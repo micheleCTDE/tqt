@@ -18,9 +18,9 @@
 #include <tqwidgetstack.h>
 #include <tqstylefactory.h>
 #include <tqaction.h>
-#include <ntqsignalmapper.h>
+#include <tqsignalmapper.h>
 #include <tqdict.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <tqtextcodec.h>
 #include <stdlib.h>
 #include <ntqbuttongroup.h>

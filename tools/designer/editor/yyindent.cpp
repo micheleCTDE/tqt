@@ -1106,7 +1106,7 @@ int indentForBottomLine( const TQStringList& program, TQChar typedIn )
   Test driver.
 */
 
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqtextstream.h>
 
 #include <errno.h>

@@ -44,7 +44,7 @@ body { background: #ffffff; color: black; }
 
 #include "statistics.h"
 
-#include &lt;<a href="qdir-h.html">ntqdir.h</a>&gt;
+#include &lt;<a href="tqdir-h.html">tqdir.h</a>&gt;
 #include &lt;<a href="tqstringlist-h.html">tqstringlist.h</a>&gt;
 #include &lt;<a href="qheader-h.html">ntqheader.h</a>&gt;
 #include &lt;<a href="qcombobox-h.html">ntqcombobox.h</a>&gt;
@@ -85,8 +85,8 @@ void <a name="f146"></a>Table::initTable()
     int i = 0;
     <a href="tqstring.html">TQString</a> srcdir( "../../../src/" );
     while ( dirs[ i ] ) {
-        <a href="ntqdir.html">TQDir</a> dir( srcdir + dirs[ i ] );
-<a name="x2780"></a>        <a href="tqstringlist.html">TQStringList</a> lst = dir.<a href="ntqdir.html#entryList">entryList</a>( "*.cpp; *.h" );
+        <a href="tqdir.html">TQDir</a> dir( srcdir + dirs[ i ] );
+<a name="x2780"></a>        <a href="tqstringlist.html">TQStringList</a> lst = dir.<a href="tqdir.html#entryList">entryList</a>( "*.cpp; *.h" );
 <a name="x2791"></a><a name="x2789"></a>        for ( TQStringList::Iterator it = lst.<a href="tqvaluelist.html#begin">begin</a>(); it != lst.<a href="tqvaluelist.html#end">end</a>(); ++it ) {
             if ( ( *it ).contains( "moc" ) )
                 continue;
@@ -103,11 +103,11 @@ void <a name="f146"></a>Table::initTable()
     // insert the data into the table
     for ( TQStringList::Iterator it = all.<a href="tqvaluelist.html#begin">begin</a>(); it != all.<a href="tqvaluelist.html#end">end</a>(); ++it ) {
         <a href="ntqtable.html#setText">setText</a>( i, 0, *it );
-        <a href="ntqfile.html">TQFile</a> f( srcdir + *it );
-<a name="x2781"></a>        <a href="ntqtable.html#setText">setText</a>( i, 1, TQString::number( (ulong)f.<a href="ntqfile.html#size">size</a>() ) );
+        <a href="tqfile.html">TQFile</a> f( srcdir + *it );
+<a name="x2781"></a>        <a href="ntqtable.html#setText">setText</a>( i, 1, TQString::number( (ulong)f.<a href="tqfile.html#size">size</a>() ) );
         ComboItem *ci = new ComboItem( this, TQTableItem::WhenCurrent );
         <a href="ntqtable.html#setItem">setItem</a>( i++, 2, ci );
-        sum += f.<a href="ntqfile.html#size">size</a>();
+        sum += f.<a href="tqfile.html#size">size</a>();
     }
 
     // last row should show the sum

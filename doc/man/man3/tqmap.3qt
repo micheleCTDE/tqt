@@ -161,10 +161,10 @@ TQMap \- Value-based template class that provides a dictionary
 .SH RELATED FUNCTION DOCUMENTATION
 .in +1c
 .ti -1c
-.BI "QDataStream & \fBoperator>>\fR ( QDataStream & s, TQMap<Key, T> & m )"
+.BI "TQDataStream & \fBoperator>>\fR ( TQDataStream & s, TQMap<Key, T> & m )"
 .br
 .ti -1c
-.BI "QDataStream & \fBoperator<<\fR ( QDataStream & s, const TQMap<Key, T> & m )"
+.BI "TQDataStream & \fBoperator<<\fR ( TQDataStream & s, const TQMap<Key, T> & m )"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -522,9 +522,9 @@ See also empty().
 .SH "TQValueList<T> TQMap::values () const"
 Returns a list of all the values in the map, in key order.
 .SH RELATED FUNCTION DOCUMENTATION
-.SH "QDataStream & operator<< ( QDataStream & s, const TQMap<Key, T> & m )"
+.SH "TQDataStream & operator<< ( TQDataStream & s, const TQMap<Key, T> & m )"
 Writes the map \fIm\fR to the stream \fIs\fR. The types \fIKey\fR and \fIT\fR must implement the streaming operator as well.
-.SH "QDataStream & operator>> ( QDataStream & s, TQMap<Key, T> & m )"
+.SH "TQDataStream & operator>> ( TQDataStream & s, TQMap<Key, T> & m )"
 Reads the map \fIm\fR from the stream \fIs\fR. The types \fIKey\fR and \fIT\fR
 must implement the streaming operator as well.
 

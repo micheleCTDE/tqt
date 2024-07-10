@@ -558,7 +558,7 @@ not be too concerned with platform-specific limitations.
     in some Unix variants. All TQt file functions allow Unicode,
     but convert filenames to the local 8-bit encoding, as
     this is the Unix convention
-    (see QFile::setEncodingFunction()
+    (see TQFile::setEncodingFunction()
         to explore alternative encodings).
 \i File I/O defaults to the local 8-bit encoding,
     with Unicode options in TQTextStream.

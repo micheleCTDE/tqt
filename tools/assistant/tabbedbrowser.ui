@@ -78,7 +78,7 @@
     </grid>
 </widget>
 <includes>
-    <include location="global" impldecl="in declaration">ntqsettings.h</include>
+    <include location="global" impldecl="in declaration">tqsettings.h</include>
     <include location="local" impldecl="in implementation">helpwindow.h</include>
     <include location="local" impldecl="in implementation">mainwindow.h</include>
     <include location="global" impldecl="in implementation">tqstylesheet.h</include>

@@ -94,15 +94,15 @@
 #include <tqaction.h>
 #include <ntqpixmap.h>
 #include <tqworkspace.h>
-#include <ntqfiledialog.h>
-#include <ntqclipboard.h>
+#include <tqfiledialog.h>
+#include <tqclipboard.h>
 #include <ntqmessagebox.h>
-#include <ntqbuffer.h>
-#include <ntqdir.h>
+#include <tqbuffer.h>
+#include <tqdir.h>
 #include <tqstyle.h>
 #include <ntqlabel.h>
 #include <tqstatusbar.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <ntqcheckbox.h>
 #include <ntqwhatsthis.h>
 #include <ntqwizard.h>
@@ -111,8 +111,8 @@
 #include <ntqdockwindow.h>
 #include <tqstylefactory.h>
 #include <ntqvbox.h>
-#include <ntqprocess.h>
-#include <ntqsettings.h>
+#include <tqprocess.h>
+#include <tqsettings.h>
 #include <ntqaccel.h>
 #include <tqtooltip.h>
 #include <tqsizegrip.h>
@@ -826,7 +826,7 @@ void MainWindow::helpAboutTQt()
 
 #if defined(_WS_WIN_)
 #include <qt_windows.h>
-#include <ntqprocess.h>
+#include <tqprocess.h>
 #endif
 
 void MainWindow::helpRegister()

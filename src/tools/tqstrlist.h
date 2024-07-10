@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqstring.h"
 #include "tqptrlist.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #endif // QT_H
 
 #if defined(Q_QDOC)

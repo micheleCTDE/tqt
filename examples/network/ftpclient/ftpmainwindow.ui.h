@@ -18,12 +18,12 @@
 **
 *****************************************************************************/
 
-#include <ntqftp.h>
+#include <tqftp.h>
 #include <ntqlineedit.h>
 #include <ntqspinbox.h>
 #include <tqstatusbar.h>
 #include <ntqmessagebox.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <ntqprogressdialog.h>
 #include <ntqapplication.h>
 

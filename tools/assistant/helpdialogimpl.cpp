@@ -42,10 +42,10 @@
 #include <ntqaccel.h>
 #include <ntqapplication.h>
 #include <ntqcursor.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <ntqeventloop.h>
-#include <ntqfile.h>
-#include <ntqfileinfo.h>
+#include <tqfile.h>
+#include <tqfileinfo.h>
 #include <ntqheader.h>
 #include <ntqlabel.h>
 #include <ntqlineedit.h>
@@ -56,13 +56,13 @@
 #include <tqptrstack.h>
 #include <ntqpushbutton.h>
 #include <tqregexp.h>
-#include <ntqsettings.h>
+#include <tqsettings.h>
 #include <tqstatusbar.h>
 #include <ntqtabwidget.h>
 #include <tqtextbrowser.h>
 #include <tqtextstream.h>
 #include <tqtimer.h>
-#include <ntqurl.h>
+#include <tqurl.h>
 #include <ntqvalidator.h>
 
 #include <stdlib.h>

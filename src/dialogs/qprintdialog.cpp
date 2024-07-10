@@ -42,8 +42,8 @@
 
 #ifndef TQT_NO_PRINTDIALOG
 
-#include "ntqfiledialog.h"
-#include "ntqfile.h"
+#include "tqfiledialog.h"
+#include "tqfile.h"
 #include "tqtextstream.h"
 #include "ntqcombobox.h"
 #include "ntqframe.h"

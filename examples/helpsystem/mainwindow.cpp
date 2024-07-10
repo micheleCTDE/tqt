@@ -9,7 +9,7 @@
 
 #include <ntqapplication.h>
 #include <ntqassistantclient.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 #include <tqstatusbar.h>

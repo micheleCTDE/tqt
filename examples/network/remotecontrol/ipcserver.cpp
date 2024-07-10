@@ -1,6 +1,6 @@
 #include "ipcserver.h"
 
-#include <ntqsocket.h>
+#include <tqsocket.h>
 #include <ntqvariant.h>
 #include <tqimage.h>
 #include <ntqpalette.h>

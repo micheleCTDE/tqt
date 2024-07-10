@@ -53,8 +53,8 @@
 #include <tqregexp.h>
 #include <private/qpluginmanager_p.h>
 #include <tqdatetime.h>
-#include <ntqfile.h>
-#include <ntqfileinfo.h>
+#include <tqfile.h>
+#include <tqfileinfo.h>
 #include <tqtextstream.h>
 
 #include <stdlib.h>

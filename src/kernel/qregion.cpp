@@ -40,8 +40,8 @@
 
 #include "ntqregion.h"
 #include "ntqpointarray.h"
-#include "ntqbuffer.h"
-#include "ntqdatastream.h"
+#include "tqbuffer.h"
+#include "tqdatastream.h"
 
 // BEING REVISED: paul
 /*!

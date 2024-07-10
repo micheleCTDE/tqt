@@ -47,12 +47,12 @@
 #include <ntqspinbox.h>
 #include <ntqlabel.h>
 #include <ntqmessagebox.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <ntqmessagebox.h>
 #include <tqtimer.h>
 #include <ntqapplication.h>
 #include <ntqlistview.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqtextstream.h>
 #include <tqdom.h>
 #include <tqtextcodec.h>

@@ -41,13 +41,13 @@
 #include <ntqlineedit.h>
 #include <tqtooltip.h>
 #include <ntqapplication.h>
-#include <ntqsignalmapper.h>
+#include <tqsignalmapper.h>
 #include <tqstylefactory.h>
 #include <tqworkspace.h>
 #include <ntqmessagebox.h>
 #include <tqstatusbar.h>
 #include <ntqlistbox.h>
-#include <ntqclipboard.h>
+#include <tqclipboard.h>
 #include <ntqcombobox.h>
 #include <ntqspinbox.h>
 #include <ntqinputdialog.h>

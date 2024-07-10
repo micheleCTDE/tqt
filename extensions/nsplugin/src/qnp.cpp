@@ -74,7 +74,7 @@
 #include <tqobjectlist.h>
 #include <ntqcursor.h>
 #include <ntqprinter.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <ntqpainter.h>
 
 #include "ntqnp.h"

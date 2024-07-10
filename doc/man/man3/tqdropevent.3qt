@@ -102,12 +102,12 @@ Example: iconview/simple_dd/main.cpp.
 Call this to indicate that the action described by action() is accepted (i.e. if \fIy\fR is TRUE, which is the default), not merely the default copy action. If you call acceptAction(TRUE), there is no need to also call accept(TRUE).
 .PP
 Examples:
-.)l dirview/dirview.cpp and fileiconview/qfileiconview.cpp.
+.)l dirview/dirview.cpp and fileiconview/tqfileiconview.cpp.
 .SH "Action TQDropEvent::action () const"
 Returns the Action which the target is requesting to be performed with the data. If your application understands the action and can process the supplied data, call acceptAction(); if your application can process the supplied data but can only perform the Copy action, call accept().
 .PP
 Examples:
-.)l dirview/dirview.cpp and fileiconview/qfileiconview.cpp.
+.)l dirview/dirview.cpp and fileiconview/tqfileiconview.cpp.
 .SH "TQByteArray TQDropEvent::data ( const char * f ) const"
 \fBThis function is obsolete.\fR It is provided to keep old source working. We strongly advise against using it in new code.
 .PP
@@ -135,7 +135,7 @@ Reimplemented from TQMimeSource.
 .SH "void TQDropEvent::ignore ()"
 The opposite of accept(), i.e. you have ignored the drop event.
 .PP
-Example: fileiconview/qfileiconview.cpp.
+Example: fileiconview/tqfileiconview.cpp.
 .SH "bool TQDropEvent::isAccepted () const"
 Returns TRUE if the drop target accepts the event; otherwise returns FALSE.
 .SH "bool TQDropEvent::isActionAccepted () const"
@@ -149,7 +149,7 @@ Returns TRUE if this event provides format \fImimeType\fR; otherwise returns FAL
 .PP
 See also data().
 .PP
-Example: fileiconview/qfileiconview.cpp.
+Example: fileiconview/tqfileiconview.cpp.
 .PP
 Reimplemented from TQMimeSource.
 .SH "void TQDropEvent::setAction ( Action a )"

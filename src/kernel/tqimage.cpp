@@ -40,10 +40,10 @@
 
 #include "tqimage.h"
 #include "tqregexp.h"
-#include "ntqfile.h"
-#include "ntqdatastream.h"
+#include "tqfile.h"
+#include "tqdatastream.h"
 #include "tqtextstream.h"
-#include "ntqbuffer.h"
+#include "tqbuffer.h"
 #include "tqptrlist.h"
 #include "ntqasyncimageio.h"
 #include "ntqpngio.h"

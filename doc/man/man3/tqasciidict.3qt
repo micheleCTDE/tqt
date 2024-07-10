@@ -76,10 +76,10 @@ Inherits TQPtrCollection.
 .SS "Protected Members"
 .in +1c
 .ti -1c
-.BI "virtual QDataStream & \fBread\fR ( QDataStream & s, TQPtrCollection::Item & item )"
+.BI "virtual TQDataStream & \fBread\fR ( TQDataStream & s, TQPtrCollection::Item & item )"
 .br
 .ti -1c
-.BI "virtual QDataStream & \fBwrite\fR ( QDataStream & s, TQPtrCollection::Item ) const"
+.BI "virtual TQDataStream & \fBwrite\fR ( TQDataStream & s, TQPtrCollection::Item ) const"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -213,7 +213,7 @@ If there are two or more items with equal keys, then the item that was most rece
 Equivalent to the find() function.
 .PP
 See also find().
-.SH "QDataStream & TQAsciiDict::read ( QDataStream & s, TQPtrCollection::Item & item )\fC [virtual protected]\fR"
+.SH "TQDataStream & TQAsciiDict::read ( TQDataStream & s, TQPtrCollection::Item & item )\fC [virtual protected]\fR"
 Reads a dictionary item from the stream \fIs\fR and returns a reference to the stream.
 .PP
 The default implementation sets \fIitem\fR to 0.
@@ -286,7 +286,7 @@ Returns a pointer to the item taken out, or 0 if the key does not exist in the d
 All dictionary iterators that refer to the taken item will be set to point to the next item in the dictionary traversal order.
 .PP
 See also remove(), clear(), and setAutoDelete().
-.SH "QDataStream & TQAsciiDict::write ( QDataStream & s, TQPtrCollection::Item ) const\fC [virtual protected]\fR"
+.SH "TQDataStream & TQAsciiDict::write ( TQDataStream & s, TQPtrCollection::Item ) const\fC [virtual protected]\fR"
 Writes a dictionary item to the stream \fIs\fR and returns a reference to the stream.
 .PP
 See also read().

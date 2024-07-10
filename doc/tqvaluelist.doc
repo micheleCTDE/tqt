@@ -440,7 +440,7 @@
 */
 
 /*!
-    \fn QDataStream& operator>>( QDataStream& s, TQValueList<T>& l )
+    \fn TQDataStream& operator>>( TQDataStream& s, TQValueList<T>& l )
 
     \relates TQValueList
 
@@ -449,7 +449,7 @@
 */
 
 /*!
-    \fn QDataStream& operator<<( QDataStream& s, const TQValueList<T>& l )
+    \fn TQDataStream& operator<<( TQDataStream& s, const TQValueList<T>& l )
 
     \overload
     \relates TQValueList

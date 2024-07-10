@@ -38,7 +38,7 @@
 
 #include "metrowerks_xml.h"
 #include "option.h"
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <tqdict.h>
 #include <tqregexp.h>
 #include <stdlib.h>

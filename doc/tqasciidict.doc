@@ -312,7 +312,7 @@
 */
 
 /*!
-    \fn QDataStream& TQAsciiDict::read( QDataStream &s,
+    \fn TQDataStream& TQAsciiDict::read( TQDataStream &s,
 					TQPtrCollection::Item &item )
 
     Reads a dictionary item from the stream \a s and returns a
@@ -324,7 +324,7 @@
 */
 
 /*!
-    \fn QDataStream& TQAsciiDict::write( QDataStream &s,
+    \fn TQDataStream& TQAsciiDict::write( TQDataStream &s,
 					TQPtrCollection::Item ) const
 
     Writes a dictionary item to the stream \a s and returns a

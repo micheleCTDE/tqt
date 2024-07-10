@@ -10,7 +10,7 @@
 #ifndef IMAGEFIP_H
 #define IMAGEFIP_H
 
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <tqstrlist.h>
 #include <ntqpixmap.h>
 

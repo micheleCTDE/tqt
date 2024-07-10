@@ -35,8 +35,8 @@
 #include "project.h"
 #include "mainwindow.h"
 #include <tqmime.h>
-#include <ntqdir.h>
-#include <ntqfileinfo.h>
+#include <tqdir.h>
+#include <tqfileinfo.h>
 #include <tqtextstream.h>
 #include <tqimage.h>
 

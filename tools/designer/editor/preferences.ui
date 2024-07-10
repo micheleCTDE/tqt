@@ -481,7 +481,7 @@
     <include location="global" impldecl="in implementation">ntqpushbutton.h</include>
     <include location="global" impldecl="in implementation">ntqcheckbox.h</include>
     <include location="global" impldecl="in implementation">ntqcolordialog.h</include>
-    <include location="global" impldecl="in implementation">ntqsettings.h</include>
+    <include location="global" impldecl="in implementation">tqsettings.h</include>
     <include location="local" impldecl="in implementation">preferences.ui.h</include>
 </includes>
 <variables>

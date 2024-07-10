@@ -4,7 +4,7 @@
 // Include other TQt classes.
 #include <ntqpainter.h>
 #include <tqtextstream.h>
-#include <ntqbuffer.h>
+#include <tqbuffer.h>
 #include <ntqpixmap.h>
 #include <tqmenubar.h>
 #include <ntqpushbutton.h>

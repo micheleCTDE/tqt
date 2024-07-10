@@ -93,7 +93,7 @@ private:
 <p> Implementation:
 <p> <pre>#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qcheckbox-h.html">ntqcheckbox.h</a>&gt;
-#include &lt;<a href="qclipboard-h.html">ntqclipboard.h</a>&gt;
+#include &lt;<a href="tqclipboard-h.html">tqclipboard.h</a>&gt;
 #include &lt;<a href="qcombobox-h.html">ntqcombobox.h</a>&gt;
 #include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
@@ -246,10 +246,10 @@ void <a name="f558"></a>RegexpTester::copy()
     <a href="tqstring.html">TQString</a> escaped = regexComboBox-&gt;<a href="ntqcombobox.html#currentText">currentText</a>();
     if (!escaped.<a href="tqstring.html#isEmpty">isEmpty</a>()) {
         escaped = escaped.<a href="tqstring.html#replace">replace</a>("\\", "\\\\");
-<a name="x2468"></a>        <a href="ntqclipboard.html">TQClipboard</a> *cb = TQApplication::<a href="ntqapplication.html#clipboard">clipboard</a>();
-<a name="x2476"></a>        cb-&gt;<a href="ntqclipboard.html#setText">setText</a>(escaped, TQClipboard::Clipboard);
-<a name="x2477"></a>        if (cb-&gt;<a href="ntqclipboard.html#supportsSelection">supportsSelection</a>())
-            cb-&gt;<a href="ntqclipboard.html#setText">setText</a>(escaped, TQClipboard::Selection);
+<a name="x2468"></a>        <a href="tqclipboard.html">TQClipboard</a> *cb = TQApplication::<a href="ntqapplication.html#clipboard">clipboard</a>();
+<a name="x2476"></a>        cb-&gt;<a href="tqclipboard.html#setText">setText</a>(escaped, TQClipboard::Clipboard);
+<a name="x2477"></a>        if (cb-&gt;<a href="tqclipboard.html#supportsSelection">supportsSelection</a>())
+            cb-&gt;<a href="tqclipboard.html#setText">setText</a>(escaped, TQClipboard::Selection);
         statusBar-&gt;<a href="tqstatusbar.html#message">message</a>(<a href="tqobject.html#tr">tr</a>("Copied \"%1\" to the clipboard")
                                 .arg(escaped));
     }

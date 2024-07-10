@@ -115,7 +115,6 @@ Makefile
 /examples/process/process
 /examples/progressbar/progressbar
 /examples/progress/progress
-/examples/qdir/qdir
 /examples/qfd/qfd
 /examples/qmag/qmag
 /examples/qtl/qtl
@@ -174,6 +173,7 @@ Makefile
 /examples/tictac/tictac
 /examples/tooltip/tooltip
 /examples/toplevel/toplevel
+/examples/tqdir/tqdir
 /examples/tux/tux
 /examples/widgets/widgets
 /examples/wizard/wizard

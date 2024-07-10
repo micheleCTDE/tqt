@@ -42,7 +42,7 @@
 #include "project.h"
 #include <tqstring.h>
 #include <tqstringlist.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 
 #define QMAKE_VERSION_MAJOR 1
 #define QMAKE_VERSION_MINOR 7

@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqbitarray.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 
 #define SHBLOCK	 ((bitarr_data*)(sharedBlock()))
 

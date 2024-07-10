@@ -33,8 +33,8 @@
 
 #include "index.h"
 
-#include <ntqfile.h>
-#include <ntqdir.h>
+#include <tqfile.h>
+#include <tqdir.h>
 #include <tqstringlist.h>
 #include <tqdict.h>
 #include <ntqapplication.h>

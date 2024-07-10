@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "mainwindow.h"
-#include "qfileiconview.h"
+#include "tqfileiconview.h"
 #include "../dirview/dirview.h"
 
 #include <ntqsplitter.h>
@@ -19,8 +19,8 @@
 #include <ntqcombobox.h>
 #include <ntqpixmap.h>
 #include <tqtoolbutton.h>
-#include <ntqdir.h>
-#include <ntqfileinfo.h>
+#include <tqdir.h>
+#include <tqfileinfo.h>
 
 static const char* cdtoparent_xpm[]={
     "15 13 3 1",

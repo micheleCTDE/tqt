@@ -37,7 +37,7 @@
 **********************************************************************/
 
 #include "option.h"
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <tqregexp.h>
 #include <stdlib.h>
 #include <stdarg.h>

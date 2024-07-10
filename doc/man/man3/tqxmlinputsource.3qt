@@ -22,7 +22,7 @@ All the functions in this class are reentrant when TQt is built with thread supp
 .BI "\fBTQXmlInputSource\fR ( TQIODevice * dev )"
 .br
 .ti -1c
-.BI "TQXmlInputSource ( QFile & file )  \fI(obsolete)\fR"
+.BI "TQXmlInputSource ( TQFile & file )  \fI(obsolete)\fR"
 .br
 .ti -1c
 .BI "TQXmlInputSource ( TQTextStream & stream )  \fI(obsolete)\fR"
@@ -80,7 +80,7 @@ See also setData().
 Constructs an input source and gets the data from device \fIdev\fR. If \fIdev\fR is not open, it is opened in read-only mode. If \fIdev\fR is 0 or it is not possible to read from the device, the input source will contain no data.
 .PP
 See also setData(), fetchData(), and TQIODevice.
-.SH "TQXmlInputSource::TQXmlInputSource ( QFile & file )"
+.SH "TQXmlInputSource::TQXmlInputSource ( TQFile & file )"
 \fBThis function is obsolete.\fR It is provided to keep old source working. We strongly advise against using it in new code.
 .PP
 Constructs an input source and gets the data from the file \fIfile\fR. If the file cannot be read the input source is empty.

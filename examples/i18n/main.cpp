@@ -9,14 +9,14 @@
 
 #include <ntqapplication.h>
 #include <ntqtranslator.h>
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 #include <ntqmessagebox.h>
 #include <ntqcheckbox.h>
 #include <ntqvbox.h>
 #include <ntqlayout.h>
 #include <ntqbuttongroup.h>
 #include <ntqpushbutton.h>
-#include <ntqsignalmapper.h>
+#include <tqsignalmapper.h>
 #include <tqtextcodec.h>
 #include <stdlib.h>
 

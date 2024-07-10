@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "outlinetree.h"
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <ntqmessagebox.h>
 
 OutlineTree::OutlineTree( const TQString fileName, TQWidget *parent, const char *name )

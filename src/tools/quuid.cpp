@@ -38,7 +38,7 @@
 
 #include "ntquuid.h"
 
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 
 /*!
     \class TQUuid ntquuid.h

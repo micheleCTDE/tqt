@@ -48,7 +48,7 @@
 #include "ntqgvector.h"
 #include "ntqglist.h"
 #include "tqstring.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include <stdlib.h>
 
 #ifdef TQT_THREAD_SUPPORT

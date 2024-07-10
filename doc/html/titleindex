@@ -62,7 +62,7 @@ Events and Event Filters | eventsandfilters.html
 Examples | examples.html
 File Handling | tutorial2-07.html
 Font Displayer | qfd-example.html
-Format of the QDataStream Operators | datastreamformat.html
+Format of the TQDataStream Operators | datastreamformat.html
 GNU General Public License | gpl.html
 Getting Started | motif-walkthrough-1.html
 Grapher Plugin | grapher-nsplugin-example.html
@@ -174,8 +174,8 @@ QBoxLayout Class | qboxlayout.html
 QBoxLayout Member List | qboxlayout-members.html
 QBrush Class | ntqbrush.html
 QBrush Member List | qbrush-members.html
-QBuffer Class | ntqbuffer.html
-QBuffer Member List | qbuffer-members.html
+TQBuffer Class | tqbuffer.html
+TQBuffer Member List | tqbuffer-members.html
 QButton Class | ntqbutton.html
 QButton Member List | qbutton-members.html
 QButtonGroup Class | ntqbuttongroup.html
@@ -230,8 +230,8 @@ QCheckTableItem Class | qchecktableitem.html
 QCheckTableItem Member List | qchecktableitem-members.html
 QChildEvent Class | qchildevent.html
 QChildEvent Member List | qchildevent-members.html
-QClipboard Class | ntqclipboard.html
-QClipboard Member List | qclipboard-members.html
+TQClipboard Class | tqclipboard.html
+TQClipboard Member List | tqclipboard-members.html
 QCloseEvent Class | qcloseevent.html
 QCloseEvent Member List | qcloseevent-members.html
 TQColor Class | ntqcolor.html
@@ -260,14 +260,14 @@ QCustomMenuItem Class | qcustommenuitem.html
 QCustomMenuItem Member List | qcustommenuitem-members.html
 TQDataBrowser Class | tqdatabrowser.html
 TQDataBrowser Member List | tqdatabrowser-members.html
-QDataPump Class | qdatapump.html
-QDataPump Member List | qdatapump-members.html
-QDataSink Class | qdatasink.html
-QDataSink Member List | qdatasink-members.html
-QDataSource Class | qdatasource.html
-QDataSource Member List | qdatasource-members.html
-QDataStream Class | ntqdatastream.html
-QDataStream Member List | qdatastream-members.html
+TQDataPump Class | tqdatapump.html
+TQDataPump Member List | tqdatapump-members.html
+TQDataSink Class | tqdatasink.html
+TQDataSink Member List | tqdatasink-members.html
+TQDataSource Class | tqdatasource.html
+TQDataSource Member List | tqdatasource-members.html
+TQDataStream Class | tqdatastream.html
+TQDataStream Member List | tqdatastream-members.html
 TQDataTable Class | tqdatatable.html
 TQDataTable Member List | tqdatatable-members.html
 TQDataView Class | tqdataview.html
@@ -294,11 +294,11 @@ TQDict Class | tqdict.html
 TQDict Member List | tqdict-members.html
 TQDictIterator Class | tqdictiterator.html
 TQDictIterator Member List | tqdictiterator-members.html
-QDir | qdir-example.html
-QDir Class | ntqdir.html
-QDir Member List | qdir-members.html
-QDns Class | ntqdns.html
-QDns Member List | qdns-members.html
+TQDir | tqdir-example.html
+TQDir Class | tqdir.html
+TQDir Member List | tqdir-members.html
+TQDns Class | tqdns.html
+TQDns Member List | tqdns-members.html
 QDockArea Class | ntqdockarea.html
 QDockArea Member List | qdockarea-members.html
 QDockWindow Class | ntqdockwindow.html
@@ -364,16 +364,16 @@ QEvent Class | ntqevent.html
 QEvent Member List | qevent-members.html
 QEventLoop Class | ntqeventloop.html
 QEventLoop Member List | qeventloop-members.html
-QFile Class | ntqfile.html
-QFile Member List | qfile-members.html
-QFileDialog Class | ntqfiledialog.html
-QFileDialog Member List | qfiledialog-members.html
-QFileIconProvider Class | qfileiconprovider.html
-QFileIconProvider Member List | qfileiconprovider-members.html
-QFileInfo Class | ntqfileinfo.html
-QFileInfo Member List | qfileinfo-members.html
-QFilePreview Class | qfilepreview.html
-QFilePreview Member List | qfilepreview-members.html
+TQFile Class | tqfile.html
+TQFile Member List | tqfile-members.html
+TQFileDialog Class | tqfiledialog.html
+TQFileDialog Member List | tqfiledialog-members.html
+TQFileIconProvider Class | tqfileiconprovider.html
+TQFileIconProvider Member List | tqfileiconprovider-members.html
+TQFileInfo Class | tqfileinfo.html
+TQFileInfo Member List | tqfileinfo-members.html
+TQFilePreview Class | tqfilepreview.html
+TQFilePreview Member List | tqfilepreview-members.html
 QFocusData Class | ntqfocusdata.html
 QFocusData Member List | qfocusdata-members.html
 QFocusEvent Class | qfocusevent.html
@@ -391,8 +391,8 @@ QFontMetrics Class | ntqfontmetrics.html
 QFontMetrics Member List | qfontmetrics-members.html
 QFrame Class | ntqframe.html
 QFrame Member List | qframe-members.html
-QFtp Class | ntqftp.html
-QFtp Member List | qftp-members.html
+TQFtp Class | tqftp.html
+TQFtp Member List | tqftp-members.html
 QGL Class | ntqgl.html
 QGL Member List | qgl-members.html
 QGLColormap Class | ntqglcolormap.html
@@ -435,22 +435,22 @@ TQHebrewCodec Class | tqhebrewcodec.html
 TQHebrewCodec Member List | tqhebrewcodec-members.html
 QHideEvent Class | qhideevent.html
 QHideEvent Member List | qhideevent-members.html
-QHostAddress Class | ntqhostaddress.html
-QHostAddress Member List | qhostaddress-members.html
-QHttp Class | ntqhttp.html
-QHttp Member List | qhttp-members.html
-QHttpHeader Class | qhttpheader.html
-QHttpHeader Member List | qhttpheader-members.html
-QHttpRequestHeader Class | qhttprequestheader.html
-QHttpRequestHeader Member List | qhttprequestheader-members.html
-QHttpResponseHeader Class | qhttpresponseheader.html
-QHttpResponseHeader Member List | qhttpresponseheader-members.html
+TQHostAddress Class | tqhostaddress.html
+TQHostAddress Member List | tqhostaddress-members.html
+TQHttp Class | tqhttp.html
+TQHttp Member List | tqhttp-members.html
+TQHttpHeader Class | tqhttpheader.html
+TQHttpHeader Member List | tqhttpheader-members.html
+TQHttpRequestHeader Class | tqhttprequestheader.html
+TQHttpRequestHeader Member List | tqhttprequestheader-members.html
+TQHttpResponseHeader Class | tqhttpresponseheader.html
+TQHttpResponseHeader Member List | tqhttpresponseheader-members.html
 QIMEvent Class | qimevent.html
 QIMEvent Member List | qimevent-members.html
-TQIODevice Class | ntqiodevice.html
-TQIODevice Member List | qiodevice-members.html
-QIODeviceSource Class | qiodevicesource.html
-QIODeviceSource Member List | qiodevicesource-members.html
+TQIODevice Class | tqiodevice.html
+TQIODevice Member List | tqiodevice-members.html
+TQIODeviceSource Class | tqiodevicesource.html
+TQIODeviceSource Member List | tqiodevicesource-members.html
 TQIconDrag Class | tqicondrag.html
 TQIconDrag Member List | tqicondrag-members.html
 TQIconDragEvent Class | tqicondragevent.html
@@ -527,8 +527,8 @@ QListViewItem Class | qlistviewitem.html
 QListViewItem Member List | qlistviewitem-members.html
 QListViewItemIterator Class | qlistviewitemiterator.html
 QListViewItemIterator Member List | qlistviewitemiterator-members.html
-QLocalFs Class | ntqlocalfs.html
-QLocalFs Member List | qlocalfs-members.html
+TQLocalFs Class | tqlocalfs.html
+TQLocalFs Member List | tqlocalfs-members.html
 QLocale Class | ntqlocale.html
 QLocale Member List | qlocale-members.html
 TQMacMime Class | tqmacmime.html
@@ -591,10 +591,10 @@ QNPWidget Class | qnpwidget.html
 QNPWidget Member List | qnpwidget-members.html
 QNPlugin Class | qnplugin.html
 QNPlugin Member List | qnplugin-members.html
-QNetworkOperation Class | qnetworkoperation.html
-QNetworkOperation Member List | qnetworkoperation-members.html
-QNetworkProtocol Class | ntqnetworkprotocol.html
-QNetworkProtocol Member List | qnetworkprotocol-members.html
+TQNetworkOperation Class | tqnetworkoperation.html
+TQNetworkOperation Member List | tqnetworkoperation-members.html
+TQNetworkProtocol Class | tqnetworkprotocol.html
+TQNetworkProtocol Member List | tqnetworkprotocol-members.html
 TQObject Class | tqobject.html
 TQObject Member List | tqobject-members.html
 TQObjectCleanupHandler Class | tqobjectcleanuphandler.html
@@ -635,9 +635,9 @@ TQPopupMenu Class | tqpopupmenu.html
 TQPopupMenu Member List | tqpopupmenu-members.html
 QPrinter Class | ntqprinter.html
 QPrinter Member List | qprinter-members.html
-QProcess Class | ntqprocess.html
-QProcess Examples | qprocess-examples.html
-QProcess Member List | qprocess-members.html
+TQProcess Class | tqprocess.html
+TQProcess Examples | tqprocess-examples.html
+TQProcess Member List | tqprocess-members.html
 QProgressBar Class | ntqprogressbar.html
 QProgressBar Member List | qprogressbar-members.html
 QProgressDialog Class | ntqprogressdialog.html
@@ -682,18 +682,18 @@ QScrollView Class | ntqscrollview.html
 QScrollView Member List | qscrollview-members.html
 TQSemaphore Class | tqsemaphore.html
 TQSemaphore Member List | tqsemaphore-members.html
-QServerSocket Class | ntqserversocket.html
-QServerSocket Member List | qserversocket-members.html
+TQServerSocket Class | tqserversocket.html
+TQServerSocket Member List | tqserversocket-members.html
 TQSessionManager Class | tqsessionmanager.html
 TQSessionManager Member List | tqsessionmanager-members.html
-QSettings Class | ntqsettings.html
-QSettings Member List | qsettings-members.html
+TQSettings Class | tqsettings.html
+TQSettings Member List | tqsettings-members.html
 QShowEvent Class | qshowevent.html
 QShowEvent Member List | qshowevent-members.html
-QSignal Class | ntqsignal.html
-QSignal Member List | qsignal-members.html
-QSignalMapper Class | ntqsignalmapper.html
-QSignalMapper Member List | qsignalmapper-members.html
+TQSignal Class | tqsignal.html
+TQSignal Member List | tqsignal-members.html
+TQSignalMapper Class | tqsignalmapper.html
+TQSignalMapper Member List | tqsignalmapper-members.html
 QSimpleRichText Class | ntqsimplerichtext.html
 QSimpleRichText Member List | qsimplerichtext-members.html
 TQSize Class | tqsize.html
@@ -706,12 +706,12 @@ TQSjisCodec Class | tqsjiscodec.html
 TQSjisCodec Member List | tqsjiscodec-members.html
 QSlider Class | ntqslider.html
 QSlider Member List | qslider-members.html
-QSocket Class | ntqsocket.html
-QSocket Member List | qsocket-members.html
-QSocketDevice Class | ntqsocketdevice.html
-QSocketDevice Member List | qsocketdevice-members.html
-QSocketNotifier Class | ntqsocketnotifier.html
-QSocketNotifier Member List | qsocketnotifier-members.html
+TQSocket Class | tqsocket.html
+TQSocket Member List | tqsocket-members.html
+TQSocketDevice Class | tqsocketdevice.html
+TQSocketDevice Member List | tqsocketdevice-members.html
+TQSocketNotifier Class | tqsocketnotifier.html
+TQSocketNotifier Member List | tqsocketnotifier-members.html
 QSound Class | ntqsound.html
 QSound Member List | qsound-members.html
 QSpacerItem Class | qspaceritem.html
@@ -852,12 +852,12 @@ TQTsciiCodec Class | tqtsciicodec.html
 TQTsciiCodec Member List | tqtsciicodec-members.html
 TQUriDrag Class | tquridrag.html
 TQUriDrag Member List | tquridrag-members.html
-QUrl Class | ntqurl.html
-QUrl Member List | qurl-members.html
-QUrlInfo Class | ntqurlinfo.html
-QUrlInfo Member List | qurlinfo-members.html
-QUrlOperator Class | ntqurloperator.html
-QUrlOperator Member List | qurloperator-members.html
+TQUrl Class | tqurl.html
+TQUrl Member List | tqurl-members.html
+TQUrlInfo Class | tqurlinfo.html
+TQUrlInfo Member List | tqurlinfo-members.html
+TQUrlOperator Class | tqurloperator.html
+TQUrlOperator Member List | tqurloperator-members.html
 QUuid Class | ntquuid.html
 QUuid Member List | quuid-members.html
 QVBox Class | ntqvbox.html
@@ -1084,14 +1084,14 @@ tqbig5codec.h Include File | tqbig5codec-h.html
 tqbitarray.h Include File | tqbitarray-h.html
 tqbitmap.h Include File | tqbitmap-h.html
 ntqbrush.h Include File | qbrush-h.html
-ntqbuffer.h Include File | qbuffer-h.html
+tqbuffer.h Include File | tqbuffer-h.html
 ntqbutton.h Include File | qbutton-h.html
 ntqbuttongroup.h Include File | qbuttongroup-h.html
 tqcache.h Include File | tqcache-h.html
 tqcanvas.h Include File | tqcanvas-h.html
 ntqcdestyle.h Include File | qcdestyle-h.html
 ntqcheckbox.h Include File | qcheckbox-h.html
-ntqclipboard.h Include File | qclipboard-h.html
+tqclipboard.h Include File | tqclipboard-h.html
 ntqcolor.h Include File | qcolor-h.html
 ntqcolordialog.h Include File | qcolordialog-h.html
 ntqcombobox.h Include File | qcombobox-h.html
@@ -1099,7 +1099,7 @@ ntqcommonstyle.h Include File | qcommonstyle-h.html
 tqcstring.h Include File | tqcstring-h.html
 ntqcursor.h Include File | qcursor-h.html
 tqdatabrowser.h Include File | tqdatabrowser-h.html
-ntqdatastream.h Include File | qdatastream-h.html
+tqdatastream.h Include File | tqdatastream-h.html
 tqdatatable.h Include File | tqdatatable-h.html
 tqdataview.h Include File | tqdataview-h.html
 tqdatetime.h Include File | tqdatetime-h.html
@@ -1109,8 +1109,8 @@ ntqdesktopwidget.h Include File | qdesktopwidget-h.html
 ntqdial.h Include File | qdial-h.html
 ntqdialog.h Include File | qdialog-h.html
 tqdict.h Include File | tqdict-h.html
-ntqdir.h Include File | qdir-h.html
-ntqdns.h Include File | qdns-h.html
+tqdir.h Include File | tqdir-h.html
+tqdns.h Include File | tqdns-h.html
 ntqdockarea.h Include File | qdockarea-h.html
 ntqdockwindow.h Include File | qdockwindow-h.html
 tqdom.h Include File | tqdom-h.html
@@ -1123,9 +1123,9 @@ tqeucjpcodec.h Include File | tqeucjpcodec-h.html
 tqeuckrcodec.h Include File | tqeuckrcodec-h.html
 ntqevent.h Include File | qevent-h.html
 ntqeventloop.h Include File | qeventloop-h.html
-ntqfile.h Include File | qfile-h.html
-ntqfiledialog.h Include File | qfiledialog-h.html
-ntqfileinfo.h Include File | qfileinfo-h.html
+tqfile.h Include File | tqfile-h.html
+tqfiledialog.h Include File | tqfiledialog-h.html
+tqfileinfo.h Include File | tqfileinfo-h.html
 ntqfocusdata.h Include File | qfocusdata-h.html
 ntqfont.h Include File | qfont-h.html
 ntqfontdatabase.h Include File | qfontdatabase-h.html
@@ -1133,7 +1133,7 @@ ntqfontdialog.h Include File | qfontdialog-h.html
 ntqfontinfo.h Include File | qfontinfo-h.html
 ntqfontmetrics.h Include File | qfontmetrics-h.html
 ntqframe.h Include File | qframe-h.html
-ntqftp.h Include File | qftp-h.html
+tqftp.h Include File | tqftp-h.html
 tqgb18030codec.h Include File | tqgb18030codec-h.html
 ntqgl.h Include File | qgl-h.html
 ntqglcolormap.h Include File | qglcolormap-h.html
@@ -1146,8 +1146,8 @@ ntqhbox.h Include File | qhbox-h.html
 ntqhbuttongroup.h Include File | qhbuttongroup-h.html
 ntqheader.h Include File | qheader-h.html
 ntqhgroupbox.h Include File | qhgroupbox-h.html
-ntqhostaddress.h Include File | qhostaddress-h.html
-ntqhttp.h Include File | qhttp-h.html
+tqhostaddress.h Include File | tqhostaddress-h.html
+tqhttp.h Include File | tqhttp-h.html
 tqiconset.h Include File | tqiconset-h.html
 tqiconview.h Include File | tqiconview-h.html
 tqimage.h Include File | tqimage-h.html
@@ -1155,7 +1155,7 @@ tqimageformatplugin.h Include File | tqimageformatplugin-h.html
 ntqinputdialog.h Include File | qinputdialog-h.html
 tqintcache.h Include File | tqintcache-h.html
 tqintdict.h Include File | tqintdict-h.html
-ntqiodevice.h Include File | qiodevice-h.html
+tqiodevice.h Include File | tqiodevice-h.html
 tqjiscodec.h Include File | tqjiscodec-h.html
 ntqlabel.h Include File | qlabel-h.html
 ntqlayout.h Include File | qlayout-h.html
@@ -1165,7 +1165,7 @@ ntqlineedit.h Include File | qlineedit-h.html
 ntqlistbox.h Include File | qlistbox-h.html
 ntqlistview.h Include File | qlistview-h.html
 ntqlocale.h Include File | qlocale-h.html
-ntqlocalfs.h Include File | qlocalfs-h.html
+tqlocalfs.h Include File | tqlocalfs-h.html
 qmacstyle_mac.h Include File | qmacstyle_mac-h.html
 tqmainwindow.h Include File | tqmainwindow-h.html
 tqmap.h Include File | tqmap-h.html
@@ -1184,8 +1184,8 @@ ntqmovie.h Include File | qmovie-h.html
 ntqmultilineedit.h Include File | qmultilineedit-h.html
 tqmutex.h Include File | tqmutex-h.html
 ntqnamespace.h Include File | qnamespace-h.html
-ntqnetwork.h Example File | qnetwork-h.html
-ntqnetworkprotocol.h Include File | qnetworkprotocol-h.html
+tqnetwork.h Example File | tqnetwork-h.html
+tqnetworkprotocol.h Include File | tqnetworkprotocol-h.html
 ntqnp.h Include File | qnp-h.html
 tqobject.h Include File | tqobject-h.html
 tqobjectcleanuphandler.h Include File | tqobjectcleanuphandler-h.html
@@ -1205,7 +1205,7 @@ ntqpoint.h Include File | qpoint-h.html
 ntqpointarray.h Include File | qpointarray-h.html
 tqpopupmenu.h Include File | tqpopupmenu-h.html
 ntqprinter.h Include File | qprinter-h.html
-ntqprocess.h Include File | qprocess-h.html
+tqprocess.h Include File | tqprocess-h.html
 ntqprogressbar.h Include File | qprogressbar-h.html
 ntqprogressdialog.h Include File | qprogressdialog-h.html
 tqptrcollection.h Include File | tqptrcollection-h.html
@@ -1224,21 +1224,21 @@ tqhebrewcodec.h Include File | tqhebrewcodec-h.html
 ntqscrollbar.h Include File | qscrollbar-h.html
 ntqscrollview.h Include File | qscrollview-h.html
 tqsemaphore.h Include File | tqsemaphore-h.html
-ntqserversocket.h Include File | qserversocket-h.html
+tqserversocket.h Include File | tqserversocket-h.html
 tqsessionmanager.h Include File | tqsessionmanager-h.html
-ntqsettings.h Include File | qsettings-h.html
+tqsettings.h Include File | tqsettings-h.html
 ntqsgistyle.h Include File | qsgistyle-h.html
-ntqsignal.h Include File | qsignal-h.html
-ntqsignalmapper.h Include File | qsignalmapper-h.html
+tqsignal.h Include File | tqsignal-h.html
+tqsignalmapper.h Include File | tqsignalmapper-h.html
 ntqsimplerichtext.h Include File | qsimplerichtext-h.html
 tqsize.h Include File | tqsize-h.html
 tqsizegrip.h Include File | tqsizegrip-h.html
 tqsizepolicy.h Include File | tqsizepolicy-h.html
 tqsjiscodec.h Include File | tqsjiscodec-h.html
 ntqslider.h Include File | qslider-h.html
-ntqsocket.h Include File | qsocket-h.html
-ntqsocketdevice.h Include File | qsocketdevice-h.html
-ntqsocketnotifier.h Include File | qsocketnotifier-h.html
+tqsocket.h Include File | tqsocket-h.html
+tqsocketdevice.h Include File | tqsocketdevice-h.html
+tqsocketnotifier.h Include File | tqsocketnotifier-h.html
 ntqsound.h Include File | qsound-h.html
 ntqspinbox.h Include File | qspinbox-h.html
 ntqsplashscreen.h Include File | qsplashscreen-h.html
@@ -1286,9 +1286,9 @@ tqtoolbutton.h Include File | tqtoolbutton-h.html
 tqtooltip.h Include File | tqtooltip-h.html
 ntqtranslator.h Include File | qtranslator-h.html
 tqtsciicodec.h Include File | tqtsciicodec-h.html
-ntqurl.h Include File | qurl-h.html
-ntqurlinfo.h Include File | qurlinfo-h.html
-ntqurloperator.h Include File | qurloperator-h.html
+tqurl.h Include File | tqurl-h.html
+tqurlinfo.h Include File | tqurlinfo-h.html
+tqurloperator.h Include File | tqurloperator-h.html
 ntquuid.h Include File | quuid-h.html
 ntqvalidator.h Include File | qvalidator-h.html
 tqvaluelist.h Include File | tqvaluelist-h.html

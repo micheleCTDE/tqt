@@ -41,7 +41,7 @@
 #include "qplatformdefs.h"
 
 #include "tqdatetime.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include "tqregexp.h"
 
 #include <stdio.h>

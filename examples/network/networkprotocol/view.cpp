@@ -12,7 +12,7 @@
 #include <ntqlabel.h>
 #include <ntqpushbutton.h>
 #include <ntqmultilineedit.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 
 View::View()
     : TQVBox()

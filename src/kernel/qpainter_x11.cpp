@@ -436,7 +436,7 @@ static void init_gc_cache()
 // #define GC_CACHE_STAT
 #if defined(GC_CACHE_STAT)
 #include "tqtextstream.h"
-#include "ntqbuffer.h"
+#include "tqbuffer.h"
 
 static int g_numhits    = 0;
 static int g_numcreates = 0;

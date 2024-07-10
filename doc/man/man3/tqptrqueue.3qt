@@ -62,10 +62,10 @@ TQPtrQueue \- Template class that provides a queue
 .SS "Protected Members"
 .in +1c
 .ti -1c
-.BI "virtual QDataStream & \fBread\fR ( QDataStream & s, TQPtrCollection::Item & item )"
+.BI "virtual TQDataStream & \fBread\fR ( TQDataStream & s, TQPtrCollection::Item & item )"
 .br
 .ti -1c
-.BI "virtual QDataStream & \fBwrite\fR ( QDataStream & s, TQPtrCollection::Item item ) const"
+.BI "virtual TQDataStream & \fBwrite\fR ( TQDataStream & s, TQPtrCollection::Item item ) const"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -133,7 +133,7 @@ Assigns \fIqueue\fR to this queue and returns a reference to this queue.
 This queue is first cleared and then each item in \fIqueue\fR is enqueued to this queue. Only the pointers are copied.
 .PP
 \fBWarning:\fR The autoDelete() flag is not modified. If it it TRUE for both \fIqueue\fR and this queue, deleting the two lists will cause \fIdouble-deletion\fR of the items.
-.SH "QDataStream & TQPtrQueue::read ( QDataStream & s, TQPtrCollection::Item & item )\fC [virtual protected]\fR"
+.SH "TQDataStream & TQPtrQueue::read ( TQDataStream & s, TQPtrCollection::Item & item )\fC [virtual protected]\fR"
 Reads a queue item, \fIitem\fR, from the stream \fIs\fR and returns a reference to the stream.
 .PP
 The default implementation sets \fIitem\fR to 0.
@@ -153,7 +153,7 @@ If auto-deleting is turned on, all the items in a queue are deleted when the que
 The default setting is FALSE, for safety. If you turn it on, be careful about copying the queue: you might find yourself with two queues deleting the same items.
 .PP
 See also autoDelete().
-.SH "QDataStream & TQPtrQueue::write ( QDataStream & s, TQPtrCollection::Item item ) const\fC [virtual protected]\fR"
+.SH "TQDataStream & TQPtrQueue::write ( TQDataStream & s, TQPtrCollection::Item item ) const\fC [virtual protected]\fR"
 Writes a queue item, \fIitem\fR, to the stream \fIs\fR and returns a reference to the stream.
 .PP
 The default implementation does nothing.

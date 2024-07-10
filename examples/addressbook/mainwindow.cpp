@@ -16,7 +16,7 @@
 #include <tqmenubar.h>
 #include <tqstatusbar.h>
 #include <ntqapplication.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 
 ABMainWindow::ABMainWindow()
     : TQMainWindow( 0, "example addressbook application" ),

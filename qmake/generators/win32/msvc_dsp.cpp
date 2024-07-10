@@ -38,7 +38,7 @@
 
 #include "msvc_dsp.h"
 #include "option.h"
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <tqregexp.h>
 #include <stdlib.h>
 #include <time.h>

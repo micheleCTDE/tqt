@@ -8,9 +8,9 @@
 
 #include "addressdetails.h"
 #include "search.h"
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqtextstream.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <ntqapplication.h>
 
 void AddressBook::fileNew()

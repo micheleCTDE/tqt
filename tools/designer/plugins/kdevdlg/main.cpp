@@ -36,7 +36,7 @@
 
 #include <ntqapplication.h>
 #include <tqstring.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 
 #include "kdevdlg2ui.h"
 

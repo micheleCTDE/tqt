@@ -109,10 +109,10 @@ All the functions in this class are reentrant when TQt is built with thread supp
 .SH RELATED FUNCTION DOCUMENTATION
 .in +1c
 .ti -1c
-.BI "QDataStream & \fBoperator<<\fR ( QDataStream & s, const TQDateTime & dt )"
+.BI "TQDataStream & \fBoperator<<\fR ( TQDataStream & s, const TQDateTime & dt )"
 .br
 .ti -1c
-.BI "QDataStream & \fBoperator>>\fR ( QDataStream & s, TQDateTime & dt )"
+.BI "TQDataStream & \fBoperator>>\fR ( TQDataStream & s, TQDateTime & dt )"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -302,14 +302,14 @@ On systems that do not support timezones, this function will behave as if local 
 .PP
 See also setTime_t().
 .SH RELATED FUNCTION DOCUMENTATION
-.SH "QDataStream & operator<< ( QDataStream & s, const TQDateTime & dt )"
+.SH "TQDataStream & operator<< ( TQDataStream & s, const TQDateTime & dt )"
 Writes the datetime \fIdt\fR to the stream \fIs\fR.
 .PP
-See also Format of the QDataStream operators.
-.SH "QDataStream & operator>> ( QDataStream & s, TQDateTime & dt )"
+See also Format of the TQDataStream operators.
+.SH "TQDataStream & operator>> ( TQDataStream & s, TQDateTime & dt )"
 Reads a datetime from the stream \fIs\fR into \fIdt\fR.
 .PP
-See also Format of the QDataStream operators.
+See also Format of the TQDataStream operators.
 
 .SH "SEE ALSO"
 .BR http://doc.trolltech.com/tqdatetime.html

@@ -43,7 +43,7 @@
 #include "tqbitmap.h"
 #include "tqptrstack.h"
 #include "tqptrdict.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include "tqwidget.h"
 #include "tqimage.h"
 #include "ntqpaintdevicemetrics.h"

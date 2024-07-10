@@ -42,12 +42,12 @@
 
 #include "tqmap.h"
 #include "tqstringlist.h"
-#include "ntqfileinfo.h"
-#include "ntqdir.h"
+#include "tqfileinfo.h"
+#include "tqdir.h"
 #include "tqdragobject.h"
 #include "ntqcleanuphandler.h"
 #include "ntqapplication.h" // ### for now
-#include "ntqclipboard.h" // ### for now
+#include "tqclipboard.h" // ### for now
 
 /*!
     \class TQMimeSource tqmime.h

@@ -442,14 +442,14 @@
     <section ref="qbrush-members.html" title="List of All Member Functions"/>
     <section ref="qbrush-h.html" title="Header File"/>
 </section>
-<section ref="ntqbuffer.html" title="QBuffer Class Reference">
-    <keyword ref="ntqbuffer.html">QBuffer</keyword>
-    <keyword ref="ntqbuffer.html#buffer">buffer</keyword>
-    <keyword ref="ntqbuffer.html#setBuffer">setBuffer</keyword>
-    <keyword ref="ntqbuffer.html#writeBlock">writeBlock</keyword>
-    <keyword ref="ntqbuffer.html#~QBuffer">~QBuffer</keyword>
-    <section ref="qbuffer-members.html" title="List of All Member Functions"/>
-    <section ref="qbuffer-h.html" title="Header File"/>
+<section ref="tqbuffer.html" title="TQBuffer Class Reference">
+    <keyword ref="tqbuffer.html">TQBuffer</keyword>
+    <keyword ref="tqbuffer.html#buffer">buffer</keyword>
+    <keyword ref="tqbuffer.html#setBuffer">setBuffer</keyword>
+    <keyword ref="tqbuffer.html#writeBlock">writeBlock</keyword>
+    <keyword ref="tqbuffer.html#~TQBuffer">~TQBuffer</keyword>
+    <section ref="tqbuffer-members.html" title="List of All Member Functions"/>
+    <section ref="tqbuffer-h.html" title="Header File"/>
 </section>
 <section ref="ntqbutton.html" title="QButton Class Reference">
     <keyword ref="ntqbutton.html">QButton</keyword>
@@ -923,25 +923,25 @@
     <section ref="qchildevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqclipboard.html" title="QClipboard Class Reference">
-    <keyword ref="ntqclipboard.html">QClipboard</keyword>
-    <keyword ref="ntqclipboard.html#Mode">Mode</keyword>
-    <keyword ref="ntqclipboard.html#clear">clear</keyword>
-    <keyword ref="ntqclipboard.html#data">data</keyword>
-    <keyword ref="ntqclipboard.html#dataChanged">dataChanged</keyword>
-    <keyword ref="ntqclipboard.html#image">image</keyword>
-    <keyword ref="ntqclipboard.html#ownsClipboard">ownsClipboard</keyword>
-    <keyword ref="ntqclipboard.html#ownsSelection">ownsSelection</keyword>
-    <keyword ref="ntqclipboard.html#pixmap">pixmap</keyword>
-    <keyword ref="ntqclipboard.html#selectionChanged">selectionChanged</keyword>
-    <keyword ref="ntqclipboard.html#setData">setData</keyword>
-    <keyword ref="ntqclipboard.html#setImage">setImage</keyword>
-    <keyword ref="ntqclipboard.html#setPixmap">setPixmap</keyword>
-    <keyword ref="ntqclipboard.html#setText">setText</keyword>
-    <keyword ref="ntqclipboard.html#supportsSelection">supportsSelection</keyword>
-    <keyword ref="ntqclipboard.html#text">text</keyword>
-    <section ref="qclipboard-members.html" title="List of All Member Functions"/>
-    <section ref="qclipboard-h.html" title="Header File"/>
+<section ref="tqclipboard.html" title="TQClipboard Class Reference">
+    <keyword ref="tqclipboard.html">TQClipboard</keyword>
+    <keyword ref="tqclipboard.html#Mode">Mode</keyword>
+    <keyword ref="tqclipboard.html#clear">clear</keyword>
+    <keyword ref="tqclipboard.html#data">data</keyword>
+    <keyword ref="tqclipboard.html#dataChanged">dataChanged</keyword>
+    <keyword ref="tqclipboard.html#image">image</keyword>
+    <keyword ref="tqclipboard.html#ownsClipboard">ownsClipboard</keyword>
+    <keyword ref="tqclipboard.html#ownsSelection">ownsSelection</keyword>
+    <keyword ref="tqclipboard.html#pixmap">pixmap</keyword>
+    <keyword ref="tqclipboard.html#selectionChanged">selectionChanged</keyword>
+    <keyword ref="tqclipboard.html#setData">setData</keyword>
+    <keyword ref="tqclipboard.html#setImage">setImage</keyword>
+    <keyword ref="tqclipboard.html#setPixmap">setPixmap</keyword>
+    <keyword ref="tqclipboard.html#setText">setText</keyword>
+    <keyword ref="tqclipboard.html#supportsSelection">supportsSelection</keyword>
+    <keyword ref="tqclipboard.html#text">text</keyword>
+    <section ref="tqclipboard-members.html" title="List of All Member Functions"/>
+    <section ref="tqclipboard-h.html" title="Header File"/>
 </section>
 <section ref="qcloseevent.html" title="QCloseEvent Class Reference">
     <keyword ref="qcloseevent.html">QCloseEvent</keyword>
@@ -1328,50 +1328,50 @@
     <section ref="tqdatabrowser-members.html" title="List of All Member Functions"/>
     <section ref="tqdatabrowser-h.html" title="Header File"/>
 </section>
-<section ref="qdatapump.html" title="QDataPump Class Reference">
-    <section ref="qdatapump-members.html" title="List of All Member Functions"/>
+<section ref="tqdatapump.html" title="TQDataPump Class Reference">
+    <section ref="tqdatapump-members.html" title="List of All Member Functions"/>
     <section ref="qasyncio-h.html" title="Header File"/>
 </section>
-<section ref="qdatasink.html" title="QDataSink Class Reference">
-    <keyword ref="qdatasink.html#eof">eof</keyword>
-    <keyword ref="qdatasink.html#maybeReady">maybeReady</keyword>
-    <keyword ref="qdatasink.html#readyToReceive">readyToReceive</keyword>
-    <keyword ref="qdatasink.html#receive">receive</keyword>
-    <section ref="qdatasink-members.html" title="List of All Member Functions"/>
+<section ref="tqdatasink.html" title="TQDataSink Class Reference">
+    <keyword ref="tqdatasink.html#eof">eof</keyword>
+    <keyword ref="tqdatasink.html#maybeReady">maybeReady</keyword>
+    <keyword ref="tqdatasink.html#readyToReceive">readyToReceive</keyword>
+    <keyword ref="tqdatasink.html#receive">receive</keyword>
+    <section ref="tqdatasink-members.html" title="List of All Member Functions"/>
     <section ref="qasyncio-h.html" title="Header File"/>
 </section>
-<section ref="qdatasource.html" title="QDataSource Class Reference">
-    <keyword ref="qdatasource.html#enableRewind">enableRewind</keyword>
-    <keyword ref="qdatasource.html#maybeReady">maybeReady</keyword>
-    <keyword ref="qdatasource.html#readyToSend">readyToSend</keyword>
-    <keyword ref="qdatasource.html#rewind">rewind</keyword>
-    <keyword ref="qdatasource.html#rewindable">rewindable</keyword>
-    <keyword ref="qdatasource.html#sendTo">sendTo</keyword>
-    <section ref="qdatasource-members.html" title="List of All Member Functions"/>
+<section ref="tqdatasource.html" title="TQDataSource Class Reference">
+    <keyword ref="tqdatasource.html#enableRewind">enableRewind</keyword>
+    <keyword ref="tqdatasource.html#maybeReady">maybeReady</keyword>
+    <keyword ref="tqdatasource.html#readyToSend">readyToSend</keyword>
+    <keyword ref="tqdatasource.html#rewind">rewind</keyword>
+    <keyword ref="tqdatasource.html#rewindable">rewindable</keyword>
+    <keyword ref="tqdatasource.html#sendTo">sendTo</keyword>
+    <section ref="tqdatasource-members.html" title="List of All Member Functions"/>
     <section ref="qasyncio-h.html" title="Header File"/>
 </section>
-<section ref="ntqdatastream.html" title="QDataStream Class Reference">
-    <keyword ref="ntqdatastream.html">QDataStream</keyword>
-    <keyword ref="ntqdatastream.html#ByteOrder">ByteOrder</keyword>
-    <keyword ref="ntqdatastream.html#atEnd">atEnd</keyword>
-    <keyword ref="ntqdatastream.html#byteOrder">byteOrder</keyword>
-    <keyword ref="ntqdatastream.html#device">device</keyword>
-    <keyword ref="ntqdatastream.html#isPrintableData">isPrintableData</keyword>
-    <keyword ref="ntqdatastream.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqdatastream.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <keyword ref="ntqdatastream.html#readBytes">readBytes</keyword>
-    <keyword ref="ntqdatastream.html#readRawBytes">readRawBytes</keyword>
-    <keyword ref="ntqdatastream.html#setByteOrder">setByteOrder</keyword>
-    <keyword ref="ntqdatastream.html#setDevice">setDevice</keyword>
-    <keyword ref="ntqdatastream.html#setPrintableData">setPrintableData</keyword>
-    <keyword ref="ntqdatastream.html#setVersion">setVersion</keyword>
-    <keyword ref="ntqdatastream.html#unsetDevice">unsetDevice</keyword>
-    <keyword ref="ntqdatastream.html#version">version</keyword>
-    <keyword ref="ntqdatastream.html#writeBytes">writeBytes</keyword>
-    <keyword ref="ntqdatastream.html#writeRawBytes">writeRawBytes</keyword>
-    <keyword ref="ntqdatastream.html#~QDataStream">~QDataStream</keyword>
-    <section ref="qdatastream-members.html" title="List of All Member Functions"/>
-    <section ref="qdatastream-h.html" title="Header File"/>
+<section ref="tqdatastream.html" title="TQDataStream Class Reference">
+    <keyword ref="tqdatastream.html">TQDataStream</keyword>
+    <keyword ref="tqdatastream.html#ByteOrder">ByteOrder</keyword>
+    <keyword ref="tqdatastream.html#atEnd">atEnd</keyword>
+    <keyword ref="tqdatastream.html#byteOrder">byteOrder</keyword>
+    <keyword ref="tqdatastream.html#device">device</keyword>
+    <keyword ref="tqdatastream.html#isPrintableData">isPrintableData</keyword>
+    <keyword ref="tqdatastream.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqdatastream.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <keyword ref="tqdatastream.html#readBytes">readBytes</keyword>
+    <keyword ref="tqdatastream.html#readRawBytes">readRawBytes</keyword>
+    <keyword ref="tqdatastream.html#setByteOrder">setByteOrder</keyword>
+    <keyword ref="tqdatastream.html#setDevice">setDevice</keyword>
+    <keyword ref="tqdatastream.html#setPrintableData">setPrintableData</keyword>
+    <keyword ref="tqdatastream.html#setVersion">setVersion</keyword>
+    <keyword ref="tqdatastream.html#unsetDevice">unsetDevice</keyword>
+    <keyword ref="tqdatastream.html#version">version</keyword>
+    <keyword ref="tqdatastream.html#writeBytes">writeBytes</keyword>
+    <keyword ref="tqdatastream.html#writeRawBytes">writeRawBytes</keyword>
+    <keyword ref="tqdatastream.html#~TQDataStream">~TQDataStream</keyword>
+    <section ref="tqdatastream-members.html" title="List of All Member Functions"/>
+    <section ref="tqdatastream-h.html" title="Header File"/>
 </section>
 <section ref="tqdatatable.html" title="TQDataTable Class Reference">
     <keyword ref="tqdatatable.html">TQDataTable</keyword>
@@ -1720,81 +1720,81 @@
     <section ref="tqdictiterator-members.html" title="List of All Member Functions"/>
     <section ref="tqdict-h.html" title="Header File"/>
 </section>
-<section ref="ntqdir.html" title="QDir Class Reference">
-    <keyword ref="ntqdir.html">QDir</keyword>
-    <keyword ref="ntqdir.html#FilterSpec">FilterSpec</keyword>
-    <keyword ref="ntqdir.html#SortSpec">SortSpec</keyword>
-    <keyword ref="ntqdir.html#absFilePath">absFilePath</keyword>
-    <keyword ref="ntqdir.html#absPath">absPath</keyword>
-    <keyword ref="ntqdir.html#canonicalPath">canonicalPath</keyword>
-    <keyword ref="ntqdir.html#cd">cd</keyword>
-    <keyword ref="ntqdir.html#cdUp">cdUp</keyword>
-    <keyword ref="ntqdir.html#cleanDirPath">cleanDirPath</keyword>
-    <keyword ref="ntqdir.html#convertSeparators">convertSeparators</keyword>
-    <keyword ref="ntqdir.html#convertToAbs">convertToAbs</keyword>
-    <keyword ref="ntqdir.html#count">count</keyword>
-    <keyword ref="ntqdir.html#current">current</keyword>
-    <keyword ref="ntqdir.html#currentDirPath">currentDirPath</keyword>
-    <keyword ref="ntqdir.html#dirName">dirName</keyword>
-    <keyword ref="ntqdir.html#drives">drives</keyword>
-    <keyword ref="ntqdir.html#entryInfoList">entryInfoList</keyword>
-    <keyword ref="ntqdir.html#entryList">entryList</keyword>
-    <keyword ref="ntqdir.html#exists">exists</keyword>
-    <keyword ref="ntqdir.html#filePath">filePath</keyword>
-    <keyword ref="ntqdir.html#filter">filter</keyword>
-    <keyword ref="ntqdir.html#home">home</keyword>
-    <keyword ref="ntqdir.html#homeDirPath">homeDirPath</keyword>
-    <keyword ref="ntqdir.html#isReadable">isReadable</keyword>
-    <keyword ref="ntqdir.html#isRelative">isRelative</keyword>
-    <keyword ref="ntqdir.html#isRelativePath">isRelativePath</keyword>
-    <keyword ref="ntqdir.html#isRoot">isRoot</keyword>
-    <keyword ref="ntqdir.html#match">match</keyword>
-    <keyword ref="ntqdir.html#matchAllDirs">matchAllDirs</keyword>
-    <keyword ref="ntqdir.html#mkdir">mkdir</keyword>
-    <keyword ref="ntqdir.html#nameFilter">nameFilter</keyword>
-    <keyword ref="ntqdir.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqdir.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqdir.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqdir.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqdir.html#path">path</keyword>
-    <keyword ref="ntqdir.html#refresh">refresh</keyword>
-    <keyword ref="ntqdir.html#remove">remove</keyword>
-    <keyword ref="ntqdir.html#rename">rename</keyword>
-    <keyword ref="ntqdir.html#rmdir">rmdir</keyword>
-    <keyword ref="ntqdir.html#root">root</keyword>
-    <keyword ref="ntqdir.html#rootDirPath">rootDirPath</keyword>
-    <keyword ref="ntqdir.html#separator">separator</keyword>
-    <keyword ref="ntqdir.html#setCurrent">setCurrent</keyword>
-    <keyword ref="ntqdir.html#setFilter">setFilter</keyword>
-    <keyword ref="ntqdir.html#setMatchAllDirs">setMatchAllDirs</keyword>
-    <keyword ref="ntqdir.html#setNameFilter">setNameFilter</keyword>
-    <keyword ref="ntqdir.html#setPath">setPath</keyword>
-    <keyword ref="ntqdir.html#setSorting">setSorting</keyword>
-    <keyword ref="ntqdir.html#sorting">sorting</keyword>
-    <keyword ref="ntqdir.html#~QDir">~QDir</keyword>
-    <section ref="qdir-members.html" title="List of All Member Functions"/>
-    <section ref="qdir-h.html" title="Header File"/>
+<section ref="tqdir.html" title="TQDir Class Reference">
+    <keyword ref="tqdir.html">TQDir</keyword>
+    <keyword ref="tqdir.html#FilterSpec">FilterSpec</keyword>
+    <keyword ref="tqdir.html#SortSpec">SortSpec</keyword>
+    <keyword ref="tqdir.html#absFilePath">absFilePath</keyword>
+    <keyword ref="tqdir.html#absPath">absPath</keyword>
+    <keyword ref="tqdir.html#canonicalPath">canonicalPath</keyword>
+    <keyword ref="tqdir.html#cd">cd</keyword>
+    <keyword ref="tqdir.html#cdUp">cdUp</keyword>
+    <keyword ref="tqdir.html#cleanDirPath">cleanDirPath</keyword>
+    <keyword ref="tqdir.html#convertSeparators">convertSeparators</keyword>
+    <keyword ref="tqdir.html#convertToAbs">convertToAbs</keyword>
+    <keyword ref="tqdir.html#count">count</keyword>
+    <keyword ref="tqdir.html#current">current</keyword>
+    <keyword ref="tqdir.html#currentDirPath">currentDirPath</keyword>
+    <keyword ref="tqdir.html#dirName">dirName</keyword>
+    <keyword ref="tqdir.html#drives">drives</keyword>
+    <keyword ref="tqdir.html#entryInfoList">entryInfoList</keyword>
+    <keyword ref="tqdir.html#entryList">entryList</keyword>
+    <keyword ref="tqdir.html#exists">exists</keyword>
+    <keyword ref="tqdir.html#filePath">filePath</keyword>
+    <keyword ref="tqdir.html#filter">filter</keyword>
+    <keyword ref="tqdir.html#home">home</keyword>
+    <keyword ref="tqdir.html#homeDirPath">homeDirPath</keyword>
+    <keyword ref="tqdir.html#isReadable">isReadable</keyword>
+    <keyword ref="tqdir.html#isRelative">isRelative</keyword>
+    <keyword ref="tqdir.html#isRelativePath">isRelativePath</keyword>
+    <keyword ref="tqdir.html#isRoot">isRoot</keyword>
+    <keyword ref="tqdir.html#match">match</keyword>
+    <keyword ref="tqdir.html#matchAllDirs">matchAllDirs</keyword>
+    <keyword ref="tqdir.html#mkdir">mkdir</keyword>
+    <keyword ref="tqdir.html#nameFilter">nameFilter</keyword>
+    <keyword ref="tqdir.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqdir.html#operator-eq">operator=</keyword>
+    <keyword ref="tqdir.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqdir.html#operator[]">operator[]</keyword>
+    <keyword ref="tqdir.html#path">path</keyword>
+    <keyword ref="tqdir.html#refresh">refresh</keyword>
+    <keyword ref="tqdir.html#remove">remove</keyword>
+    <keyword ref="tqdir.html#rename">rename</keyword>
+    <keyword ref="tqdir.html#rmdir">rmdir</keyword>
+    <keyword ref="tqdir.html#root">root</keyword>
+    <keyword ref="tqdir.html#rootDirPath">rootDirPath</keyword>
+    <keyword ref="tqdir.html#separator">separator</keyword>
+    <keyword ref="tqdir.html#setCurrent">setCurrent</keyword>
+    <keyword ref="tqdir.html#setFilter">setFilter</keyword>
+    <keyword ref="tqdir.html#setMatchAllDirs">setMatchAllDirs</keyword>
+    <keyword ref="tqdir.html#setNameFilter">setNameFilter</keyword>
+    <keyword ref="tqdir.html#setPath">setPath</keyword>
+    <keyword ref="tqdir.html#setSorting">setSorting</keyword>
+    <keyword ref="tqdir.html#sorting">sorting</keyword>
+    <keyword ref="tqdir.html#~TQDir">~TQDir</keyword>
+    <section ref="tqdir-members.html" title="List of All Member Functions"/>
+    <section ref="tqdir-h.html" title="Header File"/>
 </section>
-<section ref="ntqdns.html" title="QDns Class Reference">
-    <keyword ref="ntqdns.html">QDns</keyword>
-    <keyword ref="ntqdns.html#RecordType">RecordType</keyword>
-    <keyword ref="ntqdns.html#addresses">addresses</keyword>
-    <keyword ref="ntqdns.html#canonicalName">canonicalName</keyword>
-    <keyword ref="ntqdns.html#hostNames">hostNames</keyword>
-    <keyword ref="ntqdns.html#isWorking">isWorking</keyword>
-    <keyword ref="ntqdns.html#label">label</keyword>
-    <keyword ref="ntqdns.html#mailServers">mailServers</keyword>
-    <keyword ref="ntqdns.html#qualifiedNames">qualifiedNames</keyword>
-    <keyword ref="ntqdns.html#recordType">recordType</keyword>
-    <keyword ref="ntqdns.html#resultsReady">resultsReady</keyword>
-    <keyword ref="ntqdns.html#servers">servers</keyword>
-    <keyword ref="ntqdns.html#setLabel">setLabel</keyword>
-    <keyword ref="ntqdns.html#setRecordType">setRecordType</keyword>
-    <keyword ref="ntqdns.html#setStartQueryTimer">setStartQueryTimer</keyword>
-    <keyword ref="ntqdns.html#texts">texts</keyword>
-    <keyword ref="ntqdns.html#~QDns">~QDns</keyword>
-    <section ref="qdns-members.html" title="List of All Member Functions"/>
-    <section ref="qdns-h.html" title="Header File"/>
+<section ref="tqdns.html" title="TQDns Class Reference">
+    <keyword ref="tqdns.html">TQDns</keyword>
+    <keyword ref="tqdns.html#RecordType">RecordType</keyword>
+    <keyword ref="tqdns.html#addresses">addresses</keyword>
+    <keyword ref="tqdns.html#canonicalName">canonicalName</keyword>
+    <keyword ref="tqdns.html#hostNames">hostNames</keyword>
+    <keyword ref="tqdns.html#isWorking">isWorking</keyword>
+    <keyword ref="tqdns.html#label">label</keyword>
+    <keyword ref="tqdns.html#mailServers">mailServers</keyword>
+    <keyword ref="tqdns.html#qualifiedNames">qualifiedNames</keyword>
+    <keyword ref="tqdns.html#recordType">recordType</keyword>
+    <keyword ref="tqdns.html#resultsReady">resultsReady</keyword>
+    <keyword ref="tqdns.html#servers">servers</keyword>
+    <keyword ref="tqdns.html#setLabel">setLabel</keyword>
+    <keyword ref="tqdns.html#setRecordType">setRecordType</keyword>
+    <keyword ref="tqdns.html#setStartQueryTimer">setStartQueryTimer</keyword>
+    <keyword ref="tqdns.html#texts">texts</keyword>
+    <keyword ref="tqdns.html#~TQDns">~TQDns</keyword>
+    <section ref="tqdns-members.html" title="List of All Member Functions"/>
+    <section ref="tqdns-h.html" title="Header File"/>
 </section>
 <section ref="ntqdockarea.html" title="QDockArea Class Reference">
     <keyword ref="ntqdockarea.html">QDockArea</keyword>
@@ -2303,157 +2303,157 @@
     <section ref="qeventloop-members.html" title="List of All Member Functions"/>
     <section ref="qeventloop-h.html" title="Header File"/>
 </section>
-<section ref="ntqfile.html" title="QFile Class Reference">
-    <keyword ref="ntqfile.html">QFile</keyword>
-    <keyword ref="ntqfile.html#DecoderFn">DecoderFn</keyword>
-    <keyword ref="ntqfile.html#EncoderFn">EncoderFn</keyword>
-    <keyword ref="ntqfile.html#at">at</keyword>
-    <keyword ref="ntqfile.html#atEnd">atEnd</keyword>
-    <keyword ref="ntqfile.html#close">close</keyword>
-    <keyword ref="ntqfile.html#decodeName">decodeName</keyword>
-    <keyword ref="ntqfile.html#encodeName">encodeName</keyword>
-    <keyword ref="ntqfile.html#errorString">errorString</keyword>
-    <keyword ref="ntqfile.html#exists">exists</keyword>
-    <keyword ref="ntqfile.html#flush">flush</keyword>
-    <keyword ref="ntqfile.html#getch">getch</keyword>
-    <keyword ref="ntqfile.html#handle">handle</keyword>
-    <keyword ref="ntqfile.html#name">name</keyword>
-    <keyword ref="ntqfile.html#open">open</keyword>
-    <keyword ref="ntqfile.html#putch">putch</keyword>
-    <keyword ref="ntqfile.html#readLine">readLine</keyword>
-    <keyword ref="ntqfile.html#remove">remove</keyword>
-    <keyword ref="ntqfile.html#setDecodingFunction">setDecodingFunction</keyword>
-    <keyword ref="ntqfile.html#setEncodingFunction">setEncodingFunction</keyword>
-    <keyword ref="ntqfile.html#setErrorString">setErrorString</keyword>
-    <keyword ref="ntqfile.html#setName">setName</keyword>
-    <keyword ref="ntqfile.html#size">size</keyword>
-    <keyword ref="ntqfile.html#ungetch">ungetch</keyword>
-    <keyword ref="ntqfile.html#writeBlock">writeBlock</keyword>
-    <keyword ref="ntqfile.html#~QFile">~QFile</keyword>
-    <section ref="qfile-members.html" title="List of All Member Functions"/>
-    <section ref="qfile-h.html" title="Header File"/>
+<section ref="tqfile.html" title="TQFile Class Reference">
+    <keyword ref="tqfile.html">TQFile</keyword>
+    <keyword ref="tqfile.html#DecoderFn">DecoderFn</keyword>
+    <keyword ref="tqfile.html#EncoderFn">EncoderFn</keyword>
+    <keyword ref="tqfile.html#at">at</keyword>
+    <keyword ref="tqfile.html#atEnd">atEnd</keyword>
+    <keyword ref="tqfile.html#close">close</keyword>
+    <keyword ref="tqfile.html#decodeName">decodeName</keyword>
+    <keyword ref="tqfile.html#encodeName">encodeName</keyword>
+    <keyword ref="tqfile.html#errorString">errorString</keyword>
+    <keyword ref="tqfile.html#exists">exists</keyword>
+    <keyword ref="tqfile.html#flush">flush</keyword>
+    <keyword ref="tqfile.html#getch">getch</keyword>
+    <keyword ref="tqfile.html#handle">handle</keyword>
+    <keyword ref="tqfile.html#name">name</keyword>
+    <keyword ref="tqfile.html#open">open</keyword>
+    <keyword ref="tqfile.html#putch">putch</keyword>
+    <keyword ref="tqfile.html#readLine">readLine</keyword>
+    <keyword ref="tqfile.html#remove">remove</keyword>
+    <keyword ref="tqfile.html#setDecodingFunction">setDecodingFunction</keyword>
+    <keyword ref="tqfile.html#setEncodingFunction">setEncodingFunction</keyword>
+    <keyword ref="tqfile.html#setErrorString">setErrorString</keyword>
+    <keyword ref="tqfile.html#setName">setName</keyword>
+    <keyword ref="tqfile.html#size">size</keyword>
+    <keyword ref="tqfile.html#ungetch">ungetch</keyword>
+    <keyword ref="tqfile.html#writeBlock">writeBlock</keyword>
+    <keyword ref="tqfile.html#~TQFile">~TQFile</keyword>
+    <section ref="tqfile-members.html" title="List of All Member Functions"/>
+    <section ref="tqfile-h.html" title="Header File"/>
 </section>
-<section ref="ntqfiledialog.html" title="QFileDialog Class Reference">
-    <keyword ref="ntqfiledialog.html">QFileDialog</keyword>
-    <keyword ref="ntqfiledialog.html#Mode">Mode</keyword>
-    <keyword ref="ntqfiledialog.html#PreviewMode">PreviewMode</keyword>
-    <keyword ref="ntqfiledialog.html#ViewMode">ViewMode</keyword>
-    <keyword ref="ntqfiledialog.html#addFilter">addFilter</keyword>
-    <keyword ref="ntqfiledialog.html#addLeftWidget">addLeftWidget</keyword>
-    <keyword ref="ntqfiledialog.html#addRightWidget">addRightWidget</keyword>
-    <keyword ref="ntqfiledialog.html#addToolButton">addToolButton</keyword>
-    <keyword ref="ntqfiledialog.html#addWidgets">addWidgets</keyword>
-    <keyword ref="ntqfiledialog.html#contentsPreview-prop">contentsPreview</keyword>
-    <keyword ref="ntqfiledialog.html#dir">dir</keyword>
-    <keyword ref="ntqfiledialog.html#dirEntered">dirEntered</keyword>
-    <keyword ref="ntqfiledialog.html#dirPath">dirPath</keyword>
-    <keyword ref="ntqfiledialog.html#dirPath-prop">dirPath</keyword>
-    <keyword ref="ntqfiledialog.html#fileHighlighted">fileHighlighted</keyword>
-    <keyword ref="ntqfiledialog.html#fileNameEditDone">fileNameEditDone</keyword>
-    <keyword ref="ntqfiledialog.html#fileSelected">fileSelected</keyword>
-    <keyword ref="ntqfiledialog.html#filesSelected">filesSelected</keyword>
-    <keyword ref="ntqfiledialog.html#filterSelected">filterSelected</keyword>
-    <keyword ref="ntqfiledialog.html#fixupNameEdit">fixupNameEdit</keyword>
-    <keyword ref="ntqfiledialog.html#getExistingDirectory">getExistingDirectory</keyword>
-    <keyword ref="ntqfiledialog.html#getOpenFileName">getOpenFileName</keyword>
-    <keyword ref="ntqfiledialog.html#getOpenFileNames">getOpenFileNames</keyword>
-    <keyword ref="ntqfiledialog.html#getSaveFileName">getSaveFileName</keyword>
-    <keyword ref="ntqfiledialog.html#iconProvider">iconProvider</keyword>
-    <keyword ref="ntqfiledialog.html#infoPreview-prop">infoPreview</keyword>
-    <keyword ref="ntqfiledialog.html#isContentsPreviewEnabled">isContentsPreviewEnabled</keyword>
-    <keyword ref="ntqfiledialog.html#isInfoPreviewEnabled">isInfoPreviewEnabled</keyword>
-    <keyword ref="ntqfiledialog.html#mode">mode</keyword>
-    <keyword ref="ntqfiledialog.html#mode-prop">mode</keyword>
-    <keyword ref="ntqfiledialog.html#modeButtonsDestroyed">modeButtonsDestroyed</keyword>
-    <keyword ref="ntqfiledialog.html#previewMode">previewMode</keyword>
-    <keyword ref="ntqfiledialog.html#previewMode-prop">previewMode</keyword>
-    <keyword ref="ntqfiledialog.html#rereadDir">rereadDir</keyword>
-    <keyword ref="ntqfiledialog.html#resortDir">resortDir</keyword>
-    <keyword ref="ntqfiledialog.html#selectAll">selectAll</keyword>
-    <keyword ref="ntqfiledialog.html#selectDirectoryOrFile">selectDirectoryOrFile</keyword>
-    <keyword ref="ntqfiledialog.html#selectedFile">selectedFile</keyword>
-    <keyword ref="ntqfiledialog.html#selectedFile-prop">selectedFile</keyword>
-    <keyword ref="ntqfiledialog.html#selectedFiles">selectedFiles</keyword>
-    <keyword ref="ntqfiledialog.html#selectedFiles-prop">selectedFiles</keyword>
-    <keyword ref="ntqfiledialog.html#selectedFilter">selectedFilter</keyword>
-    <keyword ref="ntqfiledialog.html#selectedFilter-prop">selectedFilter</keyword>
-    <keyword ref="ntqfiledialog.html#setContentsPreview">setContentsPreview</keyword>
-    <keyword ref="ntqfiledialog.html#setContentsPreviewEnabled">setContentsPreviewEnabled</keyword>
-    <keyword ref="ntqfiledialog.html#setDir">setDir</keyword>
-    <keyword ref="ntqfiledialog.html#setFilter">setFilter</keyword>
-    <keyword ref="ntqfiledialog.html#setFilters">setFilters</keyword>
-    <keyword ref="ntqfiledialog.html#setIconProvider">setIconProvider</keyword>
-    <keyword ref="ntqfiledialog.html#setInfoPreview">setInfoPreview</keyword>
-    <keyword ref="ntqfiledialog.html#setInfoPreviewEnabled">setInfoPreviewEnabled</keyword>
-    <keyword ref="ntqfiledialog.html#setMode">setMode</keyword>
-    <keyword ref="ntqfiledialog.html#setPreviewMode">setPreviewMode</keyword>
-    <keyword ref="ntqfiledialog.html#setSelectedFilter">setSelectedFilter</keyword>
-    <keyword ref="ntqfiledialog.html#setSelection">setSelection</keyword>
-    <keyword ref="ntqfiledialog.html#setShowHiddenFiles">setShowHiddenFiles</keyword>
-    <keyword ref="ntqfiledialog.html#setUrl">setUrl</keyword>
-    <keyword ref="ntqfiledialog.html#setViewMode">setViewMode</keyword>
-    <keyword ref="ntqfiledialog.html#showHiddenFiles">showHiddenFiles</keyword>
-    <keyword ref="ntqfiledialog.html#showHiddenFiles-prop">showHiddenFiles</keyword>
-    <keyword ref="ntqfiledialog.html#stopCopy">stopCopy</keyword>
-    <keyword ref="ntqfiledialog.html#updateFileNameEdit">updateFileNameEdit</keyword>
-    <keyword ref="ntqfiledialog.html#updateGeometries">updateGeometries</keyword>
-    <keyword ref="ntqfiledialog.html#url">url</keyword>
-    <keyword ref="ntqfiledialog.html#viewMode">viewMode</keyword>
-    <keyword ref="ntqfiledialog.html#viewMode-prop">viewMode</keyword>
-    <keyword ref="ntqfiledialog.html#~QFileDialog">~QFileDialog</keyword>
-    <section ref="qfiledialog-members.html" title="List of All Member Functions"/>
-    <section ref="qfiledialog-h.html" title="Header File"/>
+<section ref="tqfiledialog.html" title="TQFileDialog Class Reference">
+    <keyword ref="tqfiledialog.html">TQFileDialog</keyword>
+    <keyword ref="tqfiledialog.html#Mode">Mode</keyword>
+    <keyword ref="tqfiledialog.html#PreviewMode">PreviewMode</keyword>
+    <keyword ref="tqfiledialog.html#ViewMode">ViewMode</keyword>
+    <keyword ref="tqfiledialog.html#addFilter">addFilter</keyword>
+    <keyword ref="tqfiledialog.html#addLeftWidget">addLeftWidget</keyword>
+    <keyword ref="tqfiledialog.html#addRightWidget">addRightWidget</keyword>
+    <keyword ref="tqfiledialog.html#addToolButton">addToolButton</keyword>
+    <keyword ref="tqfiledialog.html#addWidgets">addWidgets</keyword>
+    <keyword ref="tqfiledialog.html#contentsPreview-prop">contentsPreview</keyword>
+    <keyword ref="tqfiledialog.html#dir">dir</keyword>
+    <keyword ref="tqfiledialog.html#dirEntered">dirEntered</keyword>
+    <keyword ref="tqfiledialog.html#dirPath">dirPath</keyword>
+    <keyword ref="tqfiledialog.html#dirPath-prop">dirPath</keyword>
+    <keyword ref="tqfiledialog.html#fileHighlighted">fileHighlighted</keyword>
+    <keyword ref="tqfiledialog.html#fileNameEditDone">fileNameEditDone</keyword>
+    <keyword ref="tqfiledialog.html#fileSelected">fileSelected</keyword>
+    <keyword ref="tqfiledialog.html#filesSelected">filesSelected</keyword>
+    <keyword ref="tqfiledialog.html#filterSelected">filterSelected</keyword>
+    <keyword ref="tqfiledialog.html#fixupNameEdit">fixupNameEdit</keyword>
+    <keyword ref="tqfiledialog.html#getExistingDirectory">getExistingDirectory</keyword>
+    <keyword ref="tqfiledialog.html#getOpenFileName">getOpenFileName</keyword>
+    <keyword ref="tqfiledialog.html#getOpenFileNames">getOpenFileNames</keyword>
+    <keyword ref="tqfiledialog.html#getSaveFileName">getSaveFileName</keyword>
+    <keyword ref="tqfiledialog.html#iconProvider">iconProvider</keyword>
+    <keyword ref="tqfiledialog.html#infoPreview-prop">infoPreview</keyword>
+    <keyword ref="tqfiledialog.html#isContentsPreviewEnabled">isContentsPreviewEnabled</keyword>
+    <keyword ref="tqfiledialog.html#isInfoPreviewEnabled">isInfoPreviewEnabled</keyword>
+    <keyword ref="tqfiledialog.html#mode">mode</keyword>
+    <keyword ref="tqfiledialog.html#mode-prop">mode</keyword>
+    <keyword ref="tqfiledialog.html#modeButtonsDestroyed">modeButtonsDestroyed</keyword>
+    <keyword ref="tqfiledialog.html#previewMode">previewMode</keyword>
+    <keyword ref="tqfiledialog.html#previewMode-prop">previewMode</keyword>
+    <keyword ref="tqfiledialog.html#rereadDir">rereadDir</keyword>
+    <keyword ref="tqfiledialog.html#resortDir">resortDir</keyword>
+    <keyword ref="tqfiledialog.html#selectAll">selectAll</keyword>
+    <keyword ref="tqfiledialog.html#selectDirectoryOrFile">selectDirectoryOrFile</keyword>
+    <keyword ref="tqfiledialog.html#selectedFile">selectedFile</keyword>
+    <keyword ref="tqfiledialog.html#selectedFile-prop">selectedFile</keyword>
+    <keyword ref="tqfiledialog.html#selectedFiles">selectedFiles</keyword>
+    <keyword ref="tqfiledialog.html#selectedFiles-prop">selectedFiles</keyword>
+    <keyword ref="tqfiledialog.html#selectedFilter">selectedFilter</keyword>
+    <keyword ref="tqfiledialog.html#selectedFilter-prop">selectedFilter</keyword>
+    <keyword ref="tqfiledialog.html#setContentsPreview">setContentsPreview</keyword>
+    <keyword ref="tqfiledialog.html#setContentsPreviewEnabled">setContentsPreviewEnabled</keyword>
+    <keyword ref="tqfiledialog.html#setDir">setDir</keyword>
+    <keyword ref="tqfiledialog.html#setFilter">setFilter</keyword>
+    <keyword ref="tqfiledialog.html#setFilters">setFilters</keyword>
+    <keyword ref="tqfiledialog.html#setIconProvider">setIconProvider</keyword>
+    <keyword ref="tqfiledialog.html#setInfoPreview">setInfoPreview</keyword>
+    <keyword ref="tqfiledialog.html#setInfoPreviewEnabled">setInfoPreviewEnabled</keyword>
+    <keyword ref="tqfiledialog.html#setMode">setMode</keyword>
+    <keyword ref="tqfiledialog.html#setPreviewMode">setPreviewMode</keyword>
+    <keyword ref="tqfiledialog.html#setSelectedFilter">setSelectedFilter</keyword>
+    <keyword ref="tqfiledialog.html#setSelection">setSelection</keyword>
+    <keyword ref="tqfiledialog.html#setShowHiddenFiles">setShowHiddenFiles</keyword>
+    <keyword ref="tqfiledialog.html#setUrl">setUrl</keyword>
+    <keyword ref="tqfiledialog.html#setViewMode">setViewMode</keyword>
+    <keyword ref="tqfiledialog.html#showHiddenFiles">showHiddenFiles</keyword>
+    <keyword ref="tqfiledialog.html#showHiddenFiles-prop">showHiddenFiles</keyword>
+    <keyword ref="tqfiledialog.html#stopCopy">stopCopy</keyword>
+    <keyword ref="tqfiledialog.html#updateFileNameEdit">updateFileNameEdit</keyword>
+    <keyword ref="tqfiledialog.html#updateGeometries">updateGeometries</keyword>
+    <keyword ref="tqfiledialog.html#url">url</keyword>
+    <keyword ref="tqfiledialog.html#viewMode">viewMode</keyword>
+    <keyword ref="tqfiledialog.html#viewMode-prop">viewMode</keyword>
+    <keyword ref="tqfiledialog.html#~TQFileDialog">~TQFileDialog</keyword>
+    <section ref="tqfiledialog-members.html" title="List of All Member Functions"/>
+    <section ref="tqfiledialog-h.html" title="Header File"/>
 </section>
-<section ref="qfileiconprovider.html" title="QFileIconProvider Class Reference">
-    <keyword ref="qfileiconprovider.html">QFileIconProvider</keyword>
-    <keyword ref="qfileiconprovider.html#pixmap">pixmap</keyword>
-    <section ref="qfileiconprovider-members.html" title="List of All Member Functions"/>
-    <section ref="qfiledialog-h.html" title="Header File"/>
+<section ref="tqfileiconprovider.html" title="TQFileIconProvider Class Reference">
+    <keyword ref="tqfileiconprovider.html">TQFileIconProvider</keyword>
+    <keyword ref="tqfileiconprovider.html#pixmap">pixmap</keyword>
+    <section ref="tqfileiconprovider-members.html" title="List of All Member Functions"/>
+    <section ref="tqfiledialog-h.html" title="Header File"/>
 </section>
-<section ref="ntqfileinfo.html" title="QFileInfo Class Reference">
-    <keyword ref="ntqfileinfo.html">QFileInfo</keyword>
-    <keyword ref="ntqfileinfo.html#PermissionSpec">PermissionSpec</keyword>
-    <keyword ref="ntqfileinfo.html#absFilePath">absFilePath</keyword>
-    <keyword ref="ntqfileinfo.html#baseName">baseName</keyword>
-    <keyword ref="ntqfileinfo.html#caching">caching</keyword>
-    <keyword ref="ntqfileinfo.html#convertToAbs">convertToAbs</keyword>
-    <keyword ref="ntqfileinfo.html#created">created</keyword>
-    <keyword ref="ntqfileinfo.html#dir">dir</keyword>
-    <keyword ref="ntqfileinfo.html#dirPath">dirPath</keyword>
-    <keyword ref="ntqfileinfo.html#exists">exists</keyword>
-    <keyword ref="ntqfileinfo.html#extension">extension</keyword>
-    <keyword ref="ntqfileinfo.html#fileName">fileName</keyword>
-    <keyword ref="ntqfileinfo.html#filePath">filePath</keyword>
-    <keyword ref="ntqfileinfo.html#group">group</keyword>
-    <keyword ref="ntqfileinfo.html#groupId">groupId</keyword>
-    <keyword ref="ntqfileinfo.html#isDir">isDir</keyword>
-    <keyword ref="ntqfileinfo.html#isExecutable">isExecutable</keyword>
-    <keyword ref="ntqfileinfo.html#isFile">isFile</keyword>
-    <keyword ref="ntqfileinfo.html#isHidden">isHidden</keyword>
-    <keyword ref="ntqfileinfo.html#isReadable">isReadable</keyword>
-    <keyword ref="ntqfileinfo.html#isRelative">isRelative</keyword>
-    <keyword ref="ntqfileinfo.html#isSymLink">isSymLink</keyword>
-    <keyword ref="ntqfileinfo.html#isWritable">isWritable</keyword>
-    <keyword ref="ntqfileinfo.html#lastModified">lastModified</keyword>
-    <keyword ref="ntqfileinfo.html#lastRead">lastRead</keyword>
-    <keyword ref="ntqfileinfo.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqfileinfo.html#owner">owner</keyword>
-    <keyword ref="ntqfileinfo.html#ownerId">ownerId</keyword>
-    <keyword ref="ntqfileinfo.html#permission">permission</keyword>
-    <keyword ref="ntqfileinfo.html#readLink">readLink</keyword>
-    <keyword ref="ntqfileinfo.html#refresh">refresh</keyword>
-    <keyword ref="ntqfileinfo.html#setCaching">setCaching</keyword>
-    <keyword ref="ntqfileinfo.html#setFile">setFile</keyword>
-    <keyword ref="ntqfileinfo.html#size">size</keyword>
-    <keyword ref="ntqfileinfo.html#~QFileInfo">~QFileInfo</keyword>
-    <section ref="qfileinfo-members.html" title="List of All Member Functions"/>
-    <section ref="qfileinfo-h.html" title="Header File"/>
+<section ref="tqfileinfo.html" title="TQFileInfo Class Reference">
+    <keyword ref="tqfileinfo.html">TQFileInfo</keyword>
+    <keyword ref="tqfileinfo.html#PermissionSpec">PermissionSpec</keyword>
+    <keyword ref="tqfileinfo.html#absFilePath">absFilePath</keyword>
+    <keyword ref="tqfileinfo.html#baseName">baseName</keyword>
+    <keyword ref="tqfileinfo.html#caching">caching</keyword>
+    <keyword ref="tqfileinfo.html#convertToAbs">convertToAbs</keyword>
+    <keyword ref="tqfileinfo.html#created">created</keyword>
+    <keyword ref="tqfileinfo.html#dir">dir</keyword>
+    <keyword ref="tqfileinfo.html#dirPath">dirPath</keyword>
+    <keyword ref="tqfileinfo.html#exists">exists</keyword>
+    <keyword ref="tqfileinfo.html#extension">extension</keyword>
+    <keyword ref="tqfileinfo.html#fileName">fileName</keyword>
+    <keyword ref="tqfileinfo.html#filePath">filePath</keyword>
+    <keyword ref="tqfileinfo.html#group">group</keyword>
+    <keyword ref="tqfileinfo.html#groupId">groupId</keyword>
+    <keyword ref="tqfileinfo.html#isDir">isDir</keyword>
+    <keyword ref="tqfileinfo.html#isExecutable">isExecutable</keyword>
+    <keyword ref="tqfileinfo.html#isFile">isFile</keyword>
+    <keyword ref="tqfileinfo.html#isHidden">isHidden</keyword>
+    <keyword ref="tqfileinfo.html#isReadable">isReadable</keyword>
+    <keyword ref="tqfileinfo.html#isRelative">isRelative</keyword>
+    <keyword ref="tqfileinfo.html#isSymLink">isSymLink</keyword>
+    <keyword ref="tqfileinfo.html#isWritable">isWritable</keyword>
+    <keyword ref="tqfileinfo.html#lastModified">lastModified</keyword>
+    <keyword ref="tqfileinfo.html#lastRead">lastRead</keyword>
+    <keyword ref="tqfileinfo.html#operator-eq">operator=</keyword>
+    <keyword ref="tqfileinfo.html#owner">owner</keyword>
+    <keyword ref="tqfileinfo.html#ownerId">ownerId</keyword>
+    <keyword ref="tqfileinfo.html#permission">permission</keyword>
+    <keyword ref="tqfileinfo.html#readLink">readLink</keyword>
+    <keyword ref="tqfileinfo.html#refresh">refresh</keyword>
+    <keyword ref="tqfileinfo.html#setCaching">setCaching</keyword>
+    <keyword ref="tqfileinfo.html#setFile">setFile</keyword>
+    <keyword ref="tqfileinfo.html#size">size</keyword>
+    <keyword ref="tqfileinfo.html#~TQFileInfo">~TQFileInfo</keyword>
+    <section ref="tqfileinfo-members.html" title="List of All Member Functions"/>
+    <section ref="tqfileinfo-h.html" title="Header File"/>
 </section>
-<section ref="qfilepreview.html" title="QFilePreview Class Reference">
-    <keyword ref="qfilepreview.html">QFilePreview</keyword>
-    <keyword ref="qfilepreview.html#previewUrl">previewUrl</keyword>
-    <section ref="qfilepreview-members.html" title="List of All Member Functions"/>
-    <section ref="qfiledialog-h.html" title="Header File"/>
+<section ref="tqfilepreview.html" title="TQFilePreview Class Reference">
+    <keyword ref="tqfilepreview.html">TQFilePreview</keyword>
+    <keyword ref="tqfilepreview.html#previewUrl">previewUrl</keyword>
+    <section ref="tqfilepreview-members.html" title="List of All Member Functions"/>
+    <section ref="tqfiledialog-h.html" title="Header File"/>
 </section>
 <section ref="ntqfocusdata.html" title="QFocusData Class Reference">
     <keyword ref="ntqfocusdata.html">QFocusData</keyword>
@@ -2650,46 +2650,46 @@
     <section ref="qframe-members.html" title="List of All Member Functions"/>
     <section ref="qframe-h.html" title="Header File"/>
 </section>
-<section ref="ntqftp.html" title="QFtp Class Reference">
-    <keyword ref="ntqftp.html">QFtp</keyword>
-    <keyword ref="ntqftp.html#Command">Command</keyword>
-    <keyword ref="ntqftp.html#Error">Error</keyword>
-    <keyword ref="ntqftp.html#State">State</keyword>
-    <keyword ref="ntqftp.html#abort">abort</keyword>
-    <keyword ref="ntqftp.html#bytesAvailable">bytesAvailable</keyword>
-    <keyword ref="ntqftp.html#cd">cd</keyword>
-    <keyword ref="ntqftp.html#clearPendingCommands">clearPendingCommands</keyword>
-    <keyword ref="ntqftp.html#close">close</keyword>
-    <keyword ref="ntqftp.html#commandFinished">commandFinished</keyword>
-    <keyword ref="ntqftp.html#commandStarted">commandStarted</keyword>
-    <keyword ref="ntqftp.html#connectToHost">connectToHost</keyword>
-    <keyword ref="ntqftp.html#currentCommand">currentCommand</keyword>
-    <keyword ref="ntqftp.html#currentDevice">currentDevice</keyword>
-    <keyword ref="ntqftp.html#currentId">currentId</keyword>
-    <keyword ref="ntqftp.html#dataTransferProgress">dataTransferProgress</keyword>
-    <keyword ref="ntqftp.html#done">done</keyword>
-    <keyword ref="ntqftp.html#error">error</keyword>
-    <keyword ref="ntqftp.html#errorString">errorString</keyword>
-    <keyword ref="ntqftp.html#get">get</keyword>
-    <keyword ref="ntqftp.html#hasPendingCommands">hasPendingCommands</keyword>
-    <keyword ref="ntqftp.html#list">list</keyword>
-    <keyword ref="ntqftp.html#listInfo">listInfo</keyword>
-    <keyword ref="ntqftp.html#login">login</keyword>
-    <keyword ref="ntqftp.html#mkdir">mkdir</keyword>
-    <keyword ref="ntqftp.html#put">put</keyword>
-    <keyword ref="ntqftp.html#rawCommand">rawCommand</keyword>
-    <keyword ref="ntqftp.html#rawCommandReply">rawCommandReply</keyword>
-    <keyword ref="ntqftp.html#readAll">readAll</keyword>
-    <keyword ref="ntqftp.html#readBlock">readBlock</keyword>
-    <keyword ref="ntqftp.html#readyRead">readyRead</keyword>
-    <keyword ref="ntqftp.html#remove">remove</keyword>
-    <keyword ref="ntqftp.html#rename">rename</keyword>
-    <keyword ref="ntqftp.html#rmdir">rmdir</keyword>
-    <keyword ref="ntqftp.html#state">state</keyword>
-    <keyword ref="ntqftp.html#stateChanged">stateChanged</keyword>
-    <keyword ref="ntqftp.html#~QFtp">~QFtp</keyword>
-    <section ref="qftp-members.html" title="List of All Member Functions"/>
-    <section ref="qftp-h.html" title="Header File"/>
+<section ref="tqftp.html" title="TQFtp Class Reference">
+    <keyword ref="tqftp.html">TQFtp</keyword>
+    <keyword ref="tqftp.html#Command">Command</keyword>
+    <keyword ref="tqftp.html#Error">Error</keyword>
+    <keyword ref="tqftp.html#State">State</keyword>
+    <keyword ref="tqftp.html#abort">abort</keyword>
+    <keyword ref="tqftp.html#bytesAvailable">bytesAvailable</keyword>
+    <keyword ref="tqftp.html#cd">cd</keyword>
+    <keyword ref="tqftp.html#clearPendingCommands">clearPendingCommands</keyword>
+    <keyword ref="tqftp.html#close">close</keyword>
+    <keyword ref="tqftp.html#commandFinished">commandFinished</keyword>
+    <keyword ref="tqftp.html#commandStarted">commandStarted</keyword>
+    <keyword ref="tqftp.html#connectToHost">connectToHost</keyword>
+    <keyword ref="tqftp.html#currentCommand">currentCommand</keyword>
+    <keyword ref="tqftp.html#currentDevice">currentDevice</keyword>
+    <keyword ref="tqftp.html#currentId">currentId</keyword>
+    <keyword ref="tqftp.html#dataTransferProgress">dataTransferProgress</keyword>
+    <keyword ref="tqftp.html#done">done</keyword>
+    <keyword ref="tqftp.html#error">error</keyword>
+    <keyword ref="tqftp.html#errorString">errorString</keyword>
+    <keyword ref="tqftp.html#get">get</keyword>
+    <keyword ref="tqftp.html#hasPendingCommands">hasPendingCommands</keyword>
+    <keyword ref="tqftp.html#list">list</keyword>
+    <keyword ref="tqftp.html#listInfo">listInfo</keyword>
+    <keyword ref="tqftp.html#login">login</keyword>
+    <keyword ref="tqftp.html#mkdir">mkdir</keyword>
+    <keyword ref="tqftp.html#put">put</keyword>
+    <keyword ref="tqftp.html#rawCommand">rawCommand</keyword>
+    <keyword ref="tqftp.html#rawCommandReply">rawCommandReply</keyword>
+    <keyword ref="tqftp.html#readAll">readAll</keyword>
+    <keyword ref="tqftp.html#readBlock">readBlock</keyword>
+    <keyword ref="tqftp.html#readyRead">readyRead</keyword>
+    <keyword ref="tqftp.html#remove">remove</keyword>
+    <keyword ref="tqftp.html#rename">rename</keyword>
+    <keyword ref="tqftp.html#rmdir">rmdir</keyword>
+    <keyword ref="tqftp.html#state">state</keyword>
+    <keyword ref="tqftp.html#stateChanged">stateChanged</keyword>
+    <keyword ref="tqftp.html#~TQFtp">~TQFtp</keyword>
+    <section ref="tqftp-members.html" title="List of All Member Functions"/>
+    <section ref="tqftp-h.html" title="Header File"/>
 </section>
 <section ref="tqgb18030codec.html" title="TQGb18030Codec Class Reference">
     <keyword ref="tqgb18030codec.html">TQGb18030Codec</keyword>
@@ -3050,97 +3050,97 @@
     <section ref="qhideevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqhostaddress.html" title="QHostAddress Class Reference">
-    <keyword ref="ntqhostaddress.html">QHostAddress</keyword>
-    <keyword ref="ntqhostaddress.html#isIPv4Address">isIPv4Address</keyword>
-    <keyword ref="ntqhostaddress.html#isIPv6Address">isIPv6Address</keyword>
-    <keyword ref="ntqhostaddress.html#isNull">isNull</keyword>
-    <keyword ref="ntqhostaddress.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqhostaddress.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqhostaddress.html#setAddress">setAddress</keyword>
-    <keyword ref="ntqhostaddress.html#toIPv4Address">toIPv4Address</keyword>
-    <keyword ref="ntqhostaddress.html#toIPv6Address">toIPv6Address</keyword>
-    <keyword ref="ntqhostaddress.html#toString">toString</keyword>
-    <keyword ref="ntqhostaddress.html#~QHostAddress">~QHostAddress</keyword>
-    <section ref="qhostaddress-members.html" title="List of All Member Functions"/>
-    <section ref="qhostaddress-h.html" title="Header File"/>
+<section ref="tqhostaddress.html" title="TQHostAddress Class Reference">
+    <keyword ref="tqhostaddress.html">TQHostAddress</keyword>
+    <keyword ref="tqhostaddress.html#isIPv4Address">isIPv4Address</keyword>
+    <keyword ref="tqhostaddress.html#isIPv6Address">isIPv6Address</keyword>
+    <keyword ref="tqhostaddress.html#isNull">isNull</keyword>
+    <keyword ref="tqhostaddress.html#operator-eq">operator=</keyword>
+    <keyword ref="tqhostaddress.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqhostaddress.html#setAddress">setAddress</keyword>
+    <keyword ref="tqhostaddress.html#toIPv4Address">toIPv4Address</keyword>
+    <keyword ref="tqhostaddress.html#toIPv6Address">toIPv6Address</keyword>
+    <keyword ref="tqhostaddress.html#toString">toString</keyword>
+    <keyword ref="tqhostaddress.html#~TQHostAddress">~TQHostAddress</keyword>
+    <section ref="tqhostaddress-members.html" title="List of All Member Functions"/>
+    <section ref="tqhostaddress-h.html" title="Header File"/>
 </section>
-<section ref="ntqhttp.html" title="QHttp Class Reference">
-    <keyword ref="ntqhttp.html">QHttp</keyword>
-    <keyword ref="ntqhttp.html#Error">Error</keyword>
-    <keyword ref="ntqhttp.html#State">State</keyword>
-    <keyword ref="ntqhttp.html#abort">abort</keyword>
-    <keyword ref="ntqhttp.html#bytesAvailable">bytesAvailable</keyword>
-    <keyword ref="ntqhttp.html#clearPendingRequests">clearPendingRequests</keyword>
-    <keyword ref="ntqhttp.html#closeConnection">closeConnection</keyword>
-    <keyword ref="ntqhttp.html#currentDestinationDevice">currentDestinationDevice</keyword>
-    <keyword ref="ntqhttp.html#currentId">currentId</keyword>
-    <keyword ref="ntqhttp.html#currentRequest">currentRequest</keyword>
-    <keyword ref="ntqhttp.html#currentSourceDevice">currentSourceDevice</keyword>
-    <keyword ref="ntqhttp.html#dataReadProgress">dataReadProgress</keyword>
-    <keyword ref="ntqhttp.html#dataSendProgress">dataSendProgress</keyword>
-    <keyword ref="ntqhttp.html#done">done</keyword>
-    <keyword ref="ntqhttp.html#error">error</keyword>
-    <keyword ref="ntqhttp.html#errorString">errorString</keyword>
-    <keyword ref="ntqhttp.html#get">get</keyword>
-    <keyword ref="ntqhttp.html#hasPendingRequests">hasPendingRequests</keyword>
-    <keyword ref="ntqhttp.html#head">head</keyword>
-    <keyword ref="ntqhttp.html#post">post</keyword>
-    <keyword ref="ntqhttp.html#readAll">readAll</keyword>
-    <keyword ref="ntqhttp.html#readBlock">readBlock</keyword>
-    <keyword ref="ntqhttp.html#readyRead">readyRead</keyword>
-    <keyword ref="ntqhttp.html#request">request</keyword>
-    <keyword ref="ntqhttp.html#requestFinished">requestFinished</keyword>
-    <keyword ref="ntqhttp.html#requestStarted">requestStarted</keyword>
-    <keyword ref="ntqhttp.html#responseHeaderReceived">responseHeaderReceived</keyword>
-    <keyword ref="ntqhttp.html#setHost">setHost</keyword>
-    <keyword ref="ntqhttp.html#state">state</keyword>
-    <keyword ref="ntqhttp.html#stateChanged">stateChanged</keyword>
-    <keyword ref="ntqhttp.html#~QHttp">~QHttp</keyword>
-    <section ref="qhttp-members.html" title="List of All Member Functions"/>
-    <section ref="qhttp-h.html" title="Header File"/>
+<section ref="tqhttp.html" title="TQHttp Class Reference">
+    <keyword ref="tqhttp.html">TQHttp</keyword>
+    <keyword ref="tqhttp.html#Error">Error</keyword>
+    <keyword ref="tqhttp.html#State">State</keyword>
+    <keyword ref="tqhttp.html#abort">abort</keyword>
+    <keyword ref="tqhttp.html#bytesAvailable">bytesAvailable</keyword>
+    <keyword ref="tqhttp.html#clearPendingRequests">clearPendingRequests</keyword>
+    <keyword ref="tqhttp.html#closeConnection">closeConnection</keyword>
+    <keyword ref="tqhttp.html#currentDestinationDevice">currentDestinationDevice</keyword>
+    <keyword ref="tqhttp.html#currentId">currentId</keyword>
+    <keyword ref="tqhttp.html#currentRequest">currentRequest</keyword>
+    <keyword ref="tqhttp.html#currentSourceDevice">currentSourceDevice</keyword>
+    <keyword ref="tqhttp.html#dataReadProgress">dataReadProgress</keyword>
+    <keyword ref="tqhttp.html#dataSendProgress">dataSendProgress</keyword>
+    <keyword ref="tqhttp.html#done">done</keyword>
+    <keyword ref="tqhttp.html#error">error</keyword>
+    <keyword ref="tqhttp.html#errorString">errorString</keyword>
+    <keyword ref="tqhttp.html#get">get</keyword>
+    <keyword ref="tqhttp.html#hasPendingRequests">hasPendingRequests</keyword>
+    <keyword ref="tqhttp.html#head">head</keyword>
+    <keyword ref="tqhttp.html#post">post</keyword>
+    <keyword ref="tqhttp.html#readAll">readAll</keyword>
+    <keyword ref="tqhttp.html#readBlock">readBlock</keyword>
+    <keyword ref="tqhttp.html#readyRead">readyRead</keyword>
+    <keyword ref="tqhttp.html#request">request</keyword>
+    <keyword ref="tqhttp.html#requestFinished">requestFinished</keyword>
+    <keyword ref="tqhttp.html#requestStarted">requestStarted</keyword>
+    <keyword ref="tqhttp.html#responseHeaderReceived">responseHeaderReceived</keyword>
+    <keyword ref="tqhttp.html#setHost">setHost</keyword>
+    <keyword ref="tqhttp.html#state">state</keyword>
+    <keyword ref="tqhttp.html#stateChanged">stateChanged</keyword>
+    <keyword ref="tqhttp.html#~TQHttp">~TQHttp</keyword>
+    <section ref="tqhttp-members.html" title="List of All Member Functions"/>
+    <section ref="tqhttp-h.html" title="Header File"/>
 </section>
-<section ref="qhttpheader.html" title="QHttpHeader Class Reference">
-    <keyword ref="qhttpheader.html">QHttpHeader</keyword>
-    <keyword ref="qhttpheader.html#contentLength">contentLength</keyword>
-    <keyword ref="qhttpheader.html#contentType">contentType</keyword>
-    <keyword ref="qhttpheader.html#hasContentLength">hasContentLength</keyword>
-    <keyword ref="qhttpheader.html#hasContentType">hasContentType</keyword>
-    <keyword ref="qhttpheader.html#hasKey">hasKey</keyword>
-    <keyword ref="qhttpheader.html#isValid">isValid</keyword>
-    <keyword ref="qhttpheader.html#keys">keys</keyword>
-    <keyword ref="qhttpheader.html#majorVersion">majorVersion</keyword>
-    <keyword ref="qhttpheader.html#minorVersion">minorVersion</keyword>
-    <keyword ref="qhttpheader.html#operator-eq">operator=</keyword>
-    <keyword ref="qhttpheader.html#removeValue">removeValue</keyword>
-    <keyword ref="qhttpheader.html#setContentLength">setContentLength</keyword>
-    <keyword ref="qhttpheader.html#setContentType">setContentType</keyword>
-    <keyword ref="qhttpheader.html#setValue">setValue</keyword>
-    <keyword ref="qhttpheader.html#toString">toString</keyword>
-    <keyword ref="qhttpheader.html#value">value</keyword>
-    <keyword ref="qhttpheader.html#~QHttpHeader">~QHttpHeader</keyword>
-    <section ref="qhttpheader-members.html" title="List of All Member Functions"/>
-    <section ref="qhttp-h.html" title="Header File"/>
+<section ref="tqhttpheader.html" title="TQHttpHeader Class Reference">
+    <keyword ref="tqhttpheader.html">TQHttpHeader</keyword>
+    <keyword ref="tqhttpheader.html#contentLength">contentLength</keyword>
+    <keyword ref="tqhttpheader.html#contentType">contentType</keyword>
+    <keyword ref="tqhttpheader.html#hasContentLength">hasContentLength</keyword>
+    <keyword ref="tqhttpheader.html#hasContentType">hasContentType</keyword>
+    <keyword ref="tqhttpheader.html#hasKey">hasKey</keyword>
+    <keyword ref="tqhttpheader.html#isValid">isValid</keyword>
+    <keyword ref="tqhttpheader.html#keys">keys</keyword>
+    <keyword ref="tqhttpheader.html#majorVersion">majorVersion</keyword>
+    <keyword ref="tqhttpheader.html#minorVersion">minorVersion</keyword>
+    <keyword ref="tqhttpheader.html#operator-eq">operator=</keyword>
+    <keyword ref="tqhttpheader.html#removeValue">removeValue</keyword>
+    <keyword ref="tqhttpheader.html#setContentLength">setContentLength</keyword>
+    <keyword ref="tqhttpheader.html#setContentType">setContentType</keyword>
+    <keyword ref="tqhttpheader.html#setValue">setValue</keyword>
+    <keyword ref="tqhttpheader.html#toString">toString</keyword>
+    <keyword ref="tqhttpheader.html#value">value</keyword>
+    <keyword ref="tqhttpheader.html#~TQHttpHeader">~TQHttpHeader</keyword>
+    <section ref="tqhttpheader-members.html" title="List of All Member Functions"/>
+    <section ref="tqhttp-h.html" title="Header File"/>
 </section>
-<section ref="qhttprequestheader.html" title="QHttpRequestHeader Class Reference">
-    <keyword ref="qhttprequestheader.html">QHttpRequestHeader</keyword>
-    <keyword ref="qhttprequestheader.html#majorVersion">majorVersion</keyword>
-    <keyword ref="qhttprequestheader.html#method">method</keyword>
-    <keyword ref="qhttprequestheader.html#minorVersion">minorVersion</keyword>
-    <keyword ref="qhttprequestheader.html#path">path</keyword>
-    <keyword ref="qhttprequestheader.html#setRequest">setRequest</keyword>
-    <section ref="qhttprequestheader-members.html" title="List of All Member Functions"/>
-    <section ref="qhttp-h.html" title="Header File"/>
+<section ref="tqhttprequestheader.html" title="TQHttpRequestHeader Class Reference">
+    <keyword ref="tqhttprequestheader.html">TQHttpRequestHeader</keyword>
+    <keyword ref="tqhttprequestheader.html#majorVersion">majorVersion</keyword>
+    <keyword ref="tqhttprequestheader.html#method">method</keyword>
+    <keyword ref="tqhttprequestheader.html#minorVersion">minorVersion</keyword>
+    <keyword ref="tqhttprequestheader.html#path">path</keyword>
+    <keyword ref="tqhttprequestheader.html#setRequest">setRequest</keyword>
+    <section ref="tqhttprequestheader-members.html" title="List of All Member Functions"/>
+    <section ref="tqhttp-h.html" title="Header File"/>
 </section>
-<section ref="qhttpresponseheader.html" title="QHttpResponseHeader Class Reference">
-    <keyword ref="qhttpresponseheader.html">QHttpResponseHeader</keyword>
-    <keyword ref="qhttpresponseheader.html#majorVersion">majorVersion</keyword>
-    <keyword ref="qhttpresponseheader.html#minorVersion">minorVersion</keyword>
-    <keyword ref="qhttpresponseheader.html#reasonPhrase">reasonPhrase</keyword>
-    <keyword ref="qhttpresponseheader.html#setStatusLine">setStatusLine</keyword>
-    <keyword ref="qhttpresponseheader.html#statusCode">statusCode</keyword>
-    <section ref="qhttpresponseheader-members.html" title="List of All Member Functions"/>
-    <section ref="qhttp-h.html" title="Header File"/>
+<section ref="tqhttpresponseheader.html" title="TQHttpResponseHeader Class Reference">
+    <keyword ref="tqhttpresponseheader.html">TQHttpResponseHeader</keyword>
+    <keyword ref="tqhttpresponseheader.html#majorVersion">majorVersion</keyword>
+    <keyword ref="tqhttpresponseheader.html#minorVersion">minorVersion</keyword>
+    <keyword ref="tqhttpresponseheader.html#reasonPhrase">reasonPhrase</keyword>
+    <keyword ref="tqhttpresponseheader.html#setStatusLine">setStatusLine</keyword>
+    <keyword ref="tqhttpresponseheader.html#statusCode">statusCode</keyword>
+    <section ref="tqhttpresponseheader-members.html" title="List of All Member Functions"/>
+    <section ref="tqhttp-h.html" title="Header File"/>
 </section>
 <section ref="tqicondrag.html" title="TQIconDrag Class Reference">
     <keyword ref="tqicondrag.html">TQIconDrag</keyword>
@@ -3649,58 +3649,58 @@
     <section ref="qintvalidator-members.html" title="List of All Member Functions"/>
     <section ref="qvalidator-h.html" title="Header File"/>
 </section>
-<section ref="ntqiodevice.html" title="TQIODevice Class Reference">
-    <keyword ref="ntqiodevice.html">TQIODevice</keyword>
-    <keyword ref="ntqiodevice.html#Offset">Offset</keyword>
-    <keyword ref="ntqiodevice.html#at">at</keyword>
-    <keyword ref="ntqiodevice.html#atEnd">atEnd</keyword>
-    <keyword ref="ntqiodevice.html#close">close</keyword>
-    <keyword ref="ntqiodevice.html#flags">flags</keyword>
-    <keyword ref="ntqiodevice.html#flush">flush</keyword>
-    <keyword ref="ntqiodevice.html#getch">getch</keyword>
-    <keyword ref="ntqiodevice.html#isAsynchronous">isAsynchronous</keyword>
-    <keyword ref="ntqiodevice.html#isBuffered">isBuffered</keyword>
-    <keyword ref="ntqiodevice.html#isCombinedAccess">isCombinedAccess</keyword>
-    <keyword ref="ntqiodevice.html#isDirectAccess">isDirectAccess</keyword>
-    <keyword ref="ntqiodevice.html#isInactive">isInactive</keyword>
-    <keyword ref="ntqiodevice.html#isOpen">isOpen</keyword>
-    <keyword ref="ntqiodevice.html#isRaw">isRaw</keyword>
-    <keyword ref="ntqiodevice.html#isReadWrite">isReadWrite</keyword>
-    <keyword ref="ntqiodevice.html#isReadable">isReadable</keyword>
-    <keyword ref="ntqiodevice.html#isSequentialAccess">isSequentialAccess</keyword>
-    <keyword ref="ntqiodevice.html#isSynchronous">isSynchronous</keyword>
-    <keyword ref="ntqiodevice.html#isTranslated">isTranslated</keyword>
-    <keyword ref="ntqiodevice.html#isWritable">isWritable</keyword>
-    <keyword ref="ntqiodevice.html#mode">mode</keyword>
-    <keyword ref="ntqiodevice.html#open">open</keyword>
-    <keyword ref="ntqiodevice.html#putch">putch</keyword>
-    <keyword ref="ntqiodevice.html#readAll">readAll</keyword>
-    <keyword ref="ntqiodevice.html#readBlock">readBlock</keyword>
-    <keyword ref="ntqiodevice.html#readLine">readLine</keyword>
-    <keyword ref="ntqiodevice.html#reset">reset</keyword>
-    <keyword ref="ntqiodevice.html#resetStatus">resetStatus</keyword>
-    <keyword ref="ntqiodevice.html#setFlags">setFlags</keyword>
-    <keyword ref="ntqiodevice.html#setMode">setMode</keyword>
-    <keyword ref="ntqiodevice.html#setState">setState</keyword>
-    <keyword ref="ntqiodevice.html#setStatus">setStatus</keyword>
-    <keyword ref="ntqiodevice.html#setType">setType</keyword>
-    <keyword ref="ntqiodevice.html#size">size</keyword>
-    <keyword ref="ntqiodevice.html#state">state</keyword>
-    <keyword ref="ntqiodevice.html#status">status</keyword>
-    <keyword ref="ntqiodevice.html#ungetch">ungetch</keyword>
-    <keyword ref="ntqiodevice.html#writeBlock">writeBlock</keyword>
-    <keyword ref="ntqiodevice.html#~TQIODevice">~TQIODevice</keyword>
-    <section ref="qiodevice-members.html" title="List of All Member Functions"/>
-    <section ref="qiodevice-h.html" title="Header File"/>
+<section ref="tqiodevice.html" title="TQIODevice Class Reference">
+    <keyword ref="tqiodevice.html">TQIODevice</keyword>
+    <keyword ref="tqiodevice.html#Offset">Offset</keyword>
+    <keyword ref="tqiodevice.html#at">at</keyword>
+    <keyword ref="tqiodevice.html#atEnd">atEnd</keyword>
+    <keyword ref="tqiodevice.html#close">close</keyword>
+    <keyword ref="tqiodevice.html#flags">flags</keyword>
+    <keyword ref="tqiodevice.html#flush">flush</keyword>
+    <keyword ref="tqiodevice.html#getch">getch</keyword>
+    <keyword ref="tqiodevice.html#isAsynchronous">isAsynchronous</keyword>
+    <keyword ref="tqiodevice.html#isBuffered">isBuffered</keyword>
+    <keyword ref="tqiodevice.html#isCombinedAccess">isCombinedAccess</keyword>
+    <keyword ref="tqiodevice.html#isDirectAccess">isDirectAccess</keyword>
+    <keyword ref="tqiodevice.html#isInactive">isInactive</keyword>
+    <keyword ref="tqiodevice.html#isOpen">isOpen</keyword>
+    <keyword ref="tqiodevice.html#isRaw">isRaw</keyword>
+    <keyword ref="tqiodevice.html#isReadWrite">isReadWrite</keyword>
+    <keyword ref="tqiodevice.html#isReadable">isReadable</keyword>
+    <keyword ref="tqiodevice.html#isSequentialAccess">isSequentialAccess</keyword>
+    <keyword ref="tqiodevice.html#isSynchronous">isSynchronous</keyword>
+    <keyword ref="tqiodevice.html#isTranslated">isTranslated</keyword>
+    <keyword ref="tqiodevice.html#isWritable">isWritable</keyword>
+    <keyword ref="tqiodevice.html#mode">mode</keyword>
+    <keyword ref="tqiodevice.html#open">open</keyword>
+    <keyword ref="tqiodevice.html#putch">putch</keyword>
+    <keyword ref="tqiodevice.html#readAll">readAll</keyword>
+    <keyword ref="tqiodevice.html#readBlock">readBlock</keyword>
+    <keyword ref="tqiodevice.html#readLine">readLine</keyword>
+    <keyword ref="tqiodevice.html#reset">reset</keyword>
+    <keyword ref="tqiodevice.html#resetStatus">resetStatus</keyword>
+    <keyword ref="tqiodevice.html#setFlags">setFlags</keyword>
+    <keyword ref="tqiodevice.html#setMode">setMode</keyword>
+    <keyword ref="tqiodevice.html#setState">setState</keyword>
+    <keyword ref="tqiodevice.html#setStatus">setStatus</keyword>
+    <keyword ref="tqiodevice.html#setType">setType</keyword>
+    <keyword ref="tqiodevice.html#size">size</keyword>
+    <keyword ref="tqiodevice.html#state">state</keyword>
+    <keyword ref="tqiodevice.html#status">status</keyword>
+    <keyword ref="tqiodevice.html#ungetch">ungetch</keyword>
+    <keyword ref="tqiodevice.html#writeBlock">writeBlock</keyword>
+    <keyword ref="tqiodevice.html#~TQIODevice">~TQIODevice</keyword>
+    <section ref="tqiodevice-members.html" title="List of All Member Functions"/>
+    <section ref="tqiodevice-h.html" title="Header File"/>
 </section>
-<section ref="qiodevicesource.html" title="QIODeviceSource Class Reference">
-    <keyword ref="qiodevicesource.html#enableRewind">enableRewind</keyword>
-    <keyword ref="qiodevicesource.html#readyToSend">readyToSend</keyword>
-    <keyword ref="qiodevicesource.html#rewind">rewind</keyword>
-    <keyword ref="qiodevicesource.html#rewindable">rewindable</keyword>
-    <keyword ref="qiodevicesource.html#sendTo">sendTo</keyword>
-    <keyword ref="qiodevicesource.html#~QIODeviceSource">~QIODeviceSource</keyword>
-    <section ref="qiodevicesource-members.html" title="List of All Member Functions"/>
+<section ref="tqiodevicesource.html" title="TQIODeviceSource Class Reference">
+    <keyword ref="tqiodevicesource.html#enableRewind">enableRewind</keyword>
+    <keyword ref="tqiodevicesource.html#readyToSend">readyToSend</keyword>
+    <keyword ref="tqiodevicesource.html#rewind">rewind</keyword>
+    <keyword ref="tqiodevicesource.html#rewindable">rewindable</keyword>
+    <keyword ref="tqiodevicesource.html#sendTo">sendTo</keyword>
+    <keyword ref="tqiodevicesource.html#~TQIODeviceSource">~TQIODeviceSource</keyword>
+    <section ref="tqiodevicesource-members.html" title="List of All Member Functions"/>
     <section ref="qasyncio-h.html" title="Header File"/>
 </section>
 <section ref="tqjiscodec.html" title="TQJisCodec Class Reference">
@@ -4339,10 +4339,10 @@
     <section ref="qlocale-members.html" title="List of All Member Functions"/>
     <section ref="qlocale-h.html" title="Header File"/>
 </section>
-<section ref="ntqlocalfs.html" title="QLocalFs Class Reference">
-    <keyword ref="ntqlocalfs.html">QLocalFs</keyword>
-    <section ref="qlocalfs-members.html" title="List of All Member Functions"/>
-    <section ref="qlocalfs-h.html" title="Header File"/>
+<section ref="tqlocalfs.html" title="TQLocalFs Class Reference">
+    <keyword ref="tqlocalfs.html">TQLocalFs</keyword>
+    <section ref="tqlocalfs-members.html" title="List of All Member Functions"/>
+    <section ref="tqlocalfs-h.html" title="Header File"/>
 </section>
 <section ref="tqmacmime.html" title="TQMacMime Class Reference">
     <keyword ref="tqmacmime.html">TQMacMime</keyword>
@@ -4852,62 +4852,62 @@
     <section ref="tqmutexlocker-members.html" title="List of All Member Functions"/>
     <section ref="tqmutex-h.html" title="Header File"/>
 </section>
-<section ref="qnetworkoperation.html" title="QNetworkOperation Class Reference">
-    <keyword ref="qnetworkoperation.html">QNetworkOperation</keyword>
-    <keyword ref="qnetworkoperation.html#arg">arg</keyword>
-    <keyword ref="qnetworkoperation.html#errorCode">errorCode</keyword>
-    <keyword ref="qnetworkoperation.html#free">free</keyword>
-    <keyword ref="qnetworkoperation.html#operation">operation</keyword>
-    <keyword ref="qnetworkoperation.html#protocolDetail">protocolDetail</keyword>
-    <keyword ref="qnetworkoperation.html#rawArg">rawArg</keyword>
-    <keyword ref="qnetworkoperation.html#setArg">setArg</keyword>
-    <keyword ref="qnetworkoperation.html#setErrorCode">setErrorCode</keyword>
-    <keyword ref="qnetworkoperation.html#setProtocolDetail">setProtocolDetail</keyword>
-    <keyword ref="qnetworkoperation.html#setRawArg">setRawArg</keyword>
-    <keyword ref="qnetworkoperation.html#setState">setState</keyword>
-    <keyword ref="qnetworkoperation.html#state">state</keyword>
-    <keyword ref="qnetworkoperation.html#~QNetworkOperation">~QNetworkOperation</keyword>
-    <section ref="qnetworkoperation-members.html" title="List of All Member Functions"/>
-    <section ref="qnetworkprotocol-h.html" title="Header File"/>
+<section ref="tqnetworkoperation.html" title="TQNetworkOperation Class Reference">
+    <keyword ref="tqnetworkoperation.html">TQNetworkOperation</keyword>
+    <keyword ref="tqnetworkoperation.html#arg">arg</keyword>
+    <keyword ref="tqnetworkoperation.html#errorCode">errorCode</keyword>
+    <keyword ref="tqnetworkoperation.html#free">free</keyword>
+    <keyword ref="tqnetworkoperation.html#operation">operation</keyword>
+    <keyword ref="tqnetworkoperation.html#protocolDetail">protocolDetail</keyword>
+    <keyword ref="tqnetworkoperation.html#rawArg">rawArg</keyword>
+    <keyword ref="tqnetworkoperation.html#setArg">setArg</keyword>
+    <keyword ref="tqnetworkoperation.html#setErrorCode">setErrorCode</keyword>
+    <keyword ref="tqnetworkoperation.html#setProtocolDetail">setProtocolDetail</keyword>
+    <keyword ref="tqnetworkoperation.html#setRawArg">setRawArg</keyword>
+    <keyword ref="tqnetworkoperation.html#setState">setState</keyword>
+    <keyword ref="tqnetworkoperation.html#state">state</keyword>
+    <keyword ref="tqnetworkoperation.html#~TQNetworkOperation">~TQNetworkOperation</keyword>
+    <section ref="tqnetworkoperation-members.html" title="List of All Member Functions"/>
+    <section ref="tqnetworkprotocol-h.html" title="Header File"/>
 </section>
-<section ref="ntqnetworkprotocol.html" title="QNetworkProtocol Class Reference">
-    <keyword ref="ntqnetworkprotocol.html">QNetworkProtocol</keyword>
-    <keyword ref="ntqnetworkprotocol.html#ConnectionState">ConnectionState</keyword>
-    <keyword ref="ntqnetworkprotocol.html#Error">Error</keyword>
-    <keyword ref="ntqnetworkprotocol.html#Operation">Operation</keyword>
-    <keyword ref="ntqnetworkprotocol.html#State">State</keyword>
-    <keyword ref="ntqnetworkprotocol.html#addOperation">addOperation</keyword>
-    <keyword ref="ntqnetworkprotocol.html#autoDelete">autoDelete</keyword>
-    <keyword ref="ntqnetworkprotocol.html#checkConnection">checkConnection</keyword>
-    <keyword ref="ntqnetworkprotocol.html#clearOperationQueue">clearOperationQueue</keyword>
-    <keyword ref="ntqnetworkprotocol.html#connectionStateChanged">connectionStateChanged</keyword>
-    <keyword ref="ntqnetworkprotocol.html#createdDirectory">createdDirectory</keyword>
-    <keyword ref="ntqnetworkprotocol.html#data">data</keyword>
-    <keyword ref="ntqnetworkprotocol.html#dataTransferProgress">dataTransferProgress</keyword>
-    <keyword ref="ntqnetworkprotocol.html#finished">finished</keyword>
-    <keyword ref="ntqnetworkprotocol.html#getNetworkProtocol">getNetworkProtocol</keyword>
-    <keyword ref="ntqnetworkprotocol.html#hasOnlyLocalFileSystem">hasOnlyLocalFileSystem</keyword>
-    <keyword ref="ntqnetworkprotocol.html#itemChanged">itemChanged</keyword>
-    <keyword ref="ntqnetworkprotocol.html#newChild">newChild</keyword>
-    <keyword ref="ntqnetworkprotocol.html#newChildren">newChildren</keyword>
-    <keyword ref="ntqnetworkprotocol.html#operationGet">operationGet</keyword>
-    <keyword ref="ntqnetworkprotocol.html#operationInProgress">operationInProgress</keyword>
-    <keyword ref="ntqnetworkprotocol.html#operationListChildren">operationListChildren</keyword>
-    <keyword ref="ntqnetworkprotocol.html#operationMkDir">operationMkDir</keyword>
-    <keyword ref="ntqnetworkprotocol.html#operationPut">operationPut</keyword>
-    <keyword ref="ntqnetworkprotocol.html#operationRemove">operationRemove</keyword>
-    <keyword ref="ntqnetworkprotocol.html#operationRename">operationRename</keyword>
-    <keyword ref="ntqnetworkprotocol.html#registerNetworkProtocol">registerNetworkProtocol</keyword>
-    <keyword ref="ntqnetworkprotocol.html#removed">removed</keyword>
-    <keyword ref="ntqnetworkprotocol.html#setAutoDelete">setAutoDelete</keyword>
-    <keyword ref="ntqnetworkprotocol.html#setUrl">setUrl</keyword>
-    <keyword ref="ntqnetworkprotocol.html#start">start</keyword>
-    <keyword ref="ntqnetworkprotocol.html#stop">stop</keyword>
-    <keyword ref="ntqnetworkprotocol.html#supportedOperations">supportedOperations</keyword>
-    <keyword ref="ntqnetworkprotocol.html#url">url</keyword>
-    <keyword ref="ntqnetworkprotocol.html#~QNetworkProtocol">~QNetworkProtocol</keyword>
-    <section ref="qnetworkprotocol-members.html" title="List of All Member Functions"/>
-    <section ref="qnetworkprotocol-h.html" title="Header File"/>
+<section ref="tqnetworkprotocol.html" title="TQNetworkProtocol Class Reference">
+    <keyword ref="tqnetworkprotocol.html">TQNetworkProtocol</keyword>
+    <keyword ref="tqnetworkprotocol.html#ConnectionState">ConnectionState</keyword>
+    <keyword ref="tqnetworkprotocol.html#Error">Error</keyword>
+    <keyword ref="tqnetworkprotocol.html#Operation">Operation</keyword>
+    <keyword ref="tqnetworkprotocol.html#State">State</keyword>
+    <keyword ref="tqnetworkprotocol.html#addOperation">addOperation</keyword>
+    <keyword ref="tqnetworkprotocol.html#autoDelete">autoDelete</keyword>
+    <keyword ref="tqnetworkprotocol.html#checkConnection">checkConnection</keyword>
+    <keyword ref="tqnetworkprotocol.html#clearOperationQueue">clearOperationQueue</keyword>
+    <keyword ref="tqnetworkprotocol.html#connectionStateChanged">connectionStateChanged</keyword>
+    <keyword ref="tqnetworkprotocol.html#createdDirectory">createdDirectory</keyword>
+    <keyword ref="tqnetworkprotocol.html#data">data</keyword>
+    <keyword ref="tqnetworkprotocol.html#dataTransferProgress">dataTransferProgress</keyword>
+    <keyword ref="tqnetworkprotocol.html#finished">finished</keyword>
+    <keyword ref="tqnetworkprotocol.html#getNetworkProtocol">getNetworkProtocol</keyword>
+    <keyword ref="tqnetworkprotocol.html#hasOnlyLocalFileSystem">hasOnlyLocalFileSystem</keyword>
+    <keyword ref="tqnetworkprotocol.html#itemChanged">itemChanged</keyword>
+    <keyword ref="tqnetworkprotocol.html#newChild">newChild</keyword>
+    <keyword ref="tqnetworkprotocol.html#newChildren">newChildren</keyword>
+    <keyword ref="tqnetworkprotocol.html#operationGet">operationGet</keyword>
+    <keyword ref="tqnetworkprotocol.html#operationInProgress">operationInProgress</keyword>
+    <keyword ref="tqnetworkprotocol.html#operationListChildren">operationListChildren</keyword>
+    <keyword ref="tqnetworkprotocol.html#operationMkDir">operationMkDir</keyword>
+    <keyword ref="tqnetworkprotocol.html#operationPut">operationPut</keyword>
+    <keyword ref="tqnetworkprotocol.html#operationRemove">operationRemove</keyword>
+    <keyword ref="tqnetworkprotocol.html#operationRename">operationRename</keyword>
+    <keyword ref="tqnetworkprotocol.html#registerNetworkProtocol">registerNetworkProtocol</keyword>
+    <keyword ref="tqnetworkprotocol.html#removed">removed</keyword>
+    <keyword ref="tqnetworkprotocol.html#setAutoDelete">setAutoDelete</keyword>
+    <keyword ref="tqnetworkprotocol.html#setUrl">setUrl</keyword>
+    <keyword ref="tqnetworkprotocol.html#start">start</keyword>
+    <keyword ref="tqnetworkprotocol.html#stop">stop</keyword>
+    <keyword ref="tqnetworkprotocol.html#supportedOperations">supportedOperations</keyword>
+    <keyword ref="tqnetworkprotocol.html#url">url</keyword>
+    <keyword ref="tqnetworkprotocol.html#~TQNetworkProtocol">~TQNetworkProtocol</keyword>
+    <section ref="tqnetworkprotocol-members.html" title="List of All Member Functions"/>
+    <section ref="tqnetworkprotocol-h.html" title="Header File"/>
 </section>
 <section ref="qnpinstance.html" title="QNPInstance Class Reference">
     <keyword ref="qnpinstance.html">QNPInstance</keyword>
@@ -5478,41 +5478,41 @@
     <section ref="qprinter-members.html" title="List of All Member Functions"/>
     <section ref="qprinter-h.html" title="Header File"/>
 </section>
-<section ref="ntqprocess.html" title="QProcess Class Reference">
-    <keyword ref="ntqprocess.html">QProcess</keyword>
-    <keyword ref="ntqprocess.html#Communication">Communication</keyword>
-    <keyword ref="ntqprocess.html#addArgument">addArgument</keyword>
-    <keyword ref="ntqprocess.html#arguments">arguments</keyword>
-    <keyword ref="ntqprocess.html#canReadLineStderr">canReadLineStderr</keyword>
-    <keyword ref="ntqprocess.html#canReadLineStdout">canReadLineStdout</keyword>
-    <keyword ref="ntqprocess.html#clearArguments">clearArguments</keyword>
-    <keyword ref="ntqprocess.html#closeStdin">closeStdin</keyword>
-    <keyword ref="ntqprocess.html#communication">communication</keyword>
-    <keyword ref="ntqprocess.html#exitStatus">exitStatus</keyword>
-    <keyword ref="ntqprocess.html#isRunning">isRunning</keyword>
-    <keyword ref="ntqprocess.html#kill">kill</keyword>
-    <keyword ref="ntqprocess.html#launch">launch</keyword>
-    <keyword ref="ntqprocess.html#launchFinished">launchFinished</keyword>
-    <keyword ref="ntqprocess.html#normalExit">normalExit</keyword>
-    <keyword ref="ntqprocess.html#processExited">processExited</keyword>
-    <keyword ref="ntqprocess.html#processIdentifier">processIdentifier</keyword>
-    <keyword ref="ntqprocess.html#readLineStderr">readLineStderr</keyword>
-    <keyword ref="ntqprocess.html#readLineStdout">readLineStdout</keyword>
-    <keyword ref="ntqprocess.html#readStderr">readStderr</keyword>
-    <keyword ref="ntqprocess.html#readStdout">readStdout</keyword>
-    <keyword ref="ntqprocess.html#readyReadStderr">readyReadStderr</keyword>
-    <keyword ref="ntqprocess.html#readyReadStdout">readyReadStdout</keyword>
-    <keyword ref="ntqprocess.html#setArguments">setArguments</keyword>
-    <keyword ref="ntqprocess.html#setCommunication">setCommunication</keyword>
-    <keyword ref="ntqprocess.html#setWorkingDirectory">setWorkingDirectory</keyword>
-    <keyword ref="ntqprocess.html#start">start</keyword>
-    <keyword ref="ntqprocess.html#tryTerminate">tryTerminate</keyword>
-    <keyword ref="ntqprocess.html#workingDirectory">workingDirectory</keyword>
-    <keyword ref="ntqprocess.html#writeToStdin">writeToStdin</keyword>
-    <keyword ref="ntqprocess.html#wroteToStdin">wroteToStdin</keyword>
-    <keyword ref="ntqprocess.html#~QProcess">~QProcess</keyword>
-    <section ref="qprocess-members.html" title="List of All Member Functions"/>
-    <section ref="qprocess-h.html" title="Header File"/>
+<section ref="tqprocess.html" title="TQProcess Class Reference">
+    <keyword ref="tqprocess.html">TQProcess</keyword>
+    <keyword ref="tqprocess.html#Communication">Communication</keyword>
+    <keyword ref="tqprocess.html#addArgument">addArgument</keyword>
+    <keyword ref="tqprocess.html#arguments">arguments</keyword>
+    <keyword ref="tqprocess.html#canReadLineStderr">canReadLineStderr</keyword>
+    <keyword ref="tqprocess.html#canReadLineStdout">canReadLineStdout</keyword>
+    <keyword ref="tqprocess.html#clearArguments">clearArguments</keyword>
+    <keyword ref="tqprocess.html#closeStdin">closeStdin</keyword>
+    <keyword ref="tqprocess.html#communication">communication</keyword>
+    <keyword ref="tqprocess.html#exitStatus">exitStatus</keyword>
+    <keyword ref="tqprocess.html#isRunning">isRunning</keyword>
+    <keyword ref="tqprocess.html#kill">kill</keyword>
+    <keyword ref="tqprocess.html#launch">launch</keyword>
+    <keyword ref="tqprocess.html#launchFinished">launchFinished</keyword>
+    <keyword ref="tqprocess.html#normalExit">normalExit</keyword>
+    <keyword ref="tqprocess.html#processExited">processExited</keyword>
+    <keyword ref="tqprocess.html#processIdentifier">processIdentifier</keyword>
+    <keyword ref="tqprocess.html#readLineStderr">readLineStderr</keyword>
+    <keyword ref="tqprocess.html#readLineStdout">readLineStdout</keyword>
+    <keyword ref="tqprocess.html#readStderr">readStderr</keyword>
+    <keyword ref="tqprocess.html#readStdout">readStdout</keyword>
+    <keyword ref="tqprocess.html#readyReadStderr">readyReadStderr</keyword>
+    <keyword ref="tqprocess.html#readyReadStdout">readyReadStdout</keyword>
+    <keyword ref="tqprocess.html#setArguments">setArguments</keyword>
+    <keyword ref="tqprocess.html#setCommunication">setCommunication</keyword>
+    <keyword ref="tqprocess.html#setWorkingDirectory">setWorkingDirectory</keyword>
+    <keyword ref="tqprocess.html#start">start</keyword>
+    <keyword ref="tqprocess.html#tryTerminate">tryTerminate</keyword>
+    <keyword ref="tqprocess.html#workingDirectory">workingDirectory</keyword>
+    <keyword ref="tqprocess.html#writeToStdin">writeToStdin</keyword>
+    <keyword ref="tqprocess.html#wroteToStdin">wroteToStdin</keyword>
+    <keyword ref="tqprocess.html#~TQProcess">~TQProcess</keyword>
+    <section ref="tqprocess-members.html" title="List of All Member Functions"/>
+    <section ref="tqprocess-h.html" title="Header File"/>
 </section>
 <section ref="ntqprogressbar.html" title="QProgressBar Class Reference">
     <keyword ref="ntqprogressbar.html">QProgressBar</keyword>
@@ -6113,18 +6113,18 @@
     <section ref="tqsemaphore-members.html" title="List of All Member Functions"/>
     <section ref="tqsemaphore-h.html" title="Header File"/>
 </section>
-<section ref="ntqserversocket.html" title="QServerSocket Class Reference">
-    <keyword ref="ntqserversocket.html">QServerSocket</keyword>
-    <keyword ref="ntqserversocket.html#address">address</keyword>
-    <keyword ref="ntqserversocket.html#newConnection">newConnection</keyword>
-    <keyword ref="ntqserversocket.html#ok">ok</keyword>
-    <keyword ref="ntqserversocket.html#port">port</keyword>
-    <keyword ref="ntqserversocket.html#setSocket">setSocket</keyword>
-    <keyword ref="ntqserversocket.html#socket">socket</keyword>
-    <keyword ref="ntqserversocket.html#socketDevice">socketDevice</keyword>
-    <keyword ref="ntqserversocket.html#~QServerSocket">~QServerSocket</keyword>
-    <section ref="qserversocket-members.html" title="List of All Member Functions"/>
-    <section ref="qserversocket-h.html" title="Header File"/>
+<section ref="tqserversocket.html" title="TQServerSocket Class Reference">
+    <keyword ref="tqserversocket.html">TQServerSocket</keyword>
+    <keyword ref="tqserversocket.html#address">address</keyword>
+    <keyword ref="tqserversocket.html#newConnection">newConnection</keyword>
+    <keyword ref="tqserversocket.html#ok">ok</keyword>
+    <keyword ref="tqserversocket.html#port">port</keyword>
+    <keyword ref="tqserversocket.html#setSocket">setSocket</keyword>
+    <keyword ref="tqserversocket.html#socket">socket</keyword>
+    <keyword ref="tqserversocket.html#socketDevice">socketDevice</keyword>
+    <keyword ref="tqserversocket.html#~TQServerSocket">~TQServerSocket</keyword>
+    <section ref="tqserversocket-members.html" title="List of All Member Functions"/>
+    <section ref="tqserversocket-h.html" title="Header File"/>
 </section>
 <section ref="tqsessionmanager.html" title="TQSessionManager Class Reference">
     <keyword ref="tqsessionmanager.html">TQSessionManager</keyword>
@@ -6148,30 +6148,30 @@
     <section ref="tqsessionmanager-members.html" title="List of All Member Functions"/>
     <section ref="tqsessionmanager-h.html" title="Header File"/>
 </section>
-<section ref="ntqsettings.html" title="QSettings Class Reference">
-    <keyword ref="ntqsettings.html">QSettings</keyword>
-    <keyword ref="ntqsettings.html#Format">Format</keyword>
-    <keyword ref="ntqsettings.html#Scope">Scope</keyword>
-    <keyword ref="ntqsettings.html#System">System</keyword>
-    <keyword ref="ntqsettings.html#beginGroup">beginGroup</keyword>
-    <keyword ref="ntqsettings.html#endGroup">endGroup</keyword>
-    <keyword ref="ntqsettings.html#entryList">entryList</keyword>
-    <keyword ref="ntqsettings.html#group">group</keyword>
-    <keyword ref="ntqsettings.html#insertSearchPath">insertSearchPath</keyword>
-    <keyword ref="ntqsettings.html#readBoolEntry">readBoolEntry</keyword>
-    <keyword ref="ntqsettings.html#readDoubleEntry">readDoubleEntry</keyword>
-    <keyword ref="ntqsettings.html#readEntry">readEntry</keyword>
-    <keyword ref="ntqsettings.html#readListEntry">readListEntry</keyword>
-    <keyword ref="ntqsettings.html#readNumEntry">readNumEntry</keyword>
-    <keyword ref="ntqsettings.html#removeEntry">removeEntry</keyword>
-    <keyword ref="ntqsettings.html#removeSearchPath">removeSearchPath</keyword>
-    <keyword ref="ntqsettings.html#resetGroup">resetGroup</keyword>
-    <keyword ref="ntqsettings.html#setPath">setPath</keyword>
-    <keyword ref="ntqsettings.html#subkeyList">subkeyList</keyword>
-    <keyword ref="ntqsettings.html#writeEntry">writeEntry</keyword>
-    <keyword ref="ntqsettings.html#~QSettings">~QSettings</keyword>
-    <section ref="qsettings-members.html" title="List of All Member Functions"/>
-    <section ref="qsettings-h.html" title="Header File"/>
+<section ref="tqsettings.html" title="TQSettings Class Reference">
+    <keyword ref="tqsettings.html">TQSettings</keyword>
+    <keyword ref="tqsettings.html#Format">Format</keyword>
+    <keyword ref="tqsettings.html#Scope">Scope</keyword>
+    <keyword ref="tqsettings.html#System">System</keyword>
+    <keyword ref="tqsettings.html#beginGroup">beginGroup</keyword>
+    <keyword ref="tqsettings.html#endGroup">endGroup</keyword>
+    <keyword ref="tqsettings.html#entryList">entryList</keyword>
+    <keyword ref="tqsettings.html#group">group</keyword>
+    <keyword ref="tqsettings.html#insertSearchPath">insertSearchPath</keyword>
+    <keyword ref="tqsettings.html#readBoolEntry">readBoolEntry</keyword>
+    <keyword ref="tqsettings.html#readDoubleEntry">readDoubleEntry</keyword>
+    <keyword ref="tqsettings.html#readEntry">readEntry</keyword>
+    <keyword ref="tqsettings.html#readListEntry">readListEntry</keyword>
+    <keyword ref="tqsettings.html#readNumEntry">readNumEntry</keyword>
+    <keyword ref="tqsettings.html#removeEntry">removeEntry</keyword>
+    <keyword ref="tqsettings.html#removeSearchPath">removeSearchPath</keyword>
+    <keyword ref="tqsettings.html#resetGroup">resetGroup</keyword>
+    <keyword ref="tqsettings.html#setPath">setPath</keyword>
+    <keyword ref="tqsettings.html#subkeyList">subkeyList</keyword>
+    <keyword ref="tqsettings.html#writeEntry">writeEntry</keyword>
+    <keyword ref="tqsettings.html#~TQSettings">~TQSettings</keyword>
+    <section ref="tqsettings-members.html" title="List of All Member Functions"/>
+    <section ref="tqsettings-h.html" title="Header File"/>
 </section>
 <section ref="ntqsgistyle.html" title="QSGIStyle Class Reference">
     <keyword ref="ntqsgistyle.html">QSGIStyle</keyword>
@@ -6184,26 +6184,26 @@
     <section ref="qshowevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqsignal.html" title="QSignal Class Reference">
-    <keyword ref="ntqsignal.html">QSignal</keyword>
-    <keyword ref="ntqsignal.html#activate">activate</keyword>
-    <keyword ref="ntqsignal.html#connect">connect</keyword>
-    <keyword ref="ntqsignal.html#disconnect">disconnect</keyword>
-    <keyword ref="ntqsignal.html#setValue">setValue</keyword>
-    <keyword ref="ntqsignal.html#value">value</keyword>
-    <keyword ref="ntqsignal.html#~QSignal">~QSignal</keyword>
-    <section ref="qsignal-members.html" title="List of All Member Functions"/>
-    <section ref="qsignal-h.html" title="Header File"/>
+<section ref="tqsignal.html" title="TQSignal Class Reference">
+    <keyword ref="tqsignal.html">TQSignal</keyword>
+    <keyword ref="tqsignal.html#activate">activate</keyword>
+    <keyword ref="tqsignal.html#connect">connect</keyword>
+    <keyword ref="tqsignal.html#disconnect">disconnect</keyword>
+    <keyword ref="tqsignal.html#setValue">setValue</keyword>
+    <keyword ref="tqsignal.html#value">value</keyword>
+    <keyword ref="tqsignal.html#~TQSignal">~TQSignal</keyword>
+    <section ref="tqsignal-members.html" title="List of All Member Functions"/>
+    <section ref="tqsignal-h.html" title="Header File"/>
 </section>
-<section ref="ntqsignalmapper.html" title="QSignalMapper Class Reference">
-    <keyword ref="ntqsignalmapper.html">QSignalMapper</keyword>
-    <keyword ref="ntqsignalmapper.html#map">map</keyword>
-    <keyword ref="ntqsignalmapper.html#mapped">mapped</keyword>
-    <keyword ref="ntqsignalmapper.html#removeMappings">removeMappings</keyword>
-    <keyword ref="ntqsignalmapper.html#setMapping">setMapping</keyword>
-    <keyword ref="ntqsignalmapper.html#~QSignalMapper">~QSignalMapper</keyword>
-    <section ref="qsignalmapper-members.html" title="List of All Member Functions"/>
-    <section ref="qsignalmapper-h.html" title="Header File"/>
+<section ref="tqsignalmapper.html" title="TQSignalMapper Class Reference">
+    <keyword ref="tqsignalmapper.html">TQSignalMapper</keyword>
+    <keyword ref="tqsignalmapper.html#map">map</keyword>
+    <keyword ref="tqsignalmapper.html#mapped">mapped</keyword>
+    <keyword ref="tqsignalmapper.html#removeMappings">removeMappings</keyword>
+    <keyword ref="tqsignalmapper.html#setMapping">setMapping</keyword>
+    <keyword ref="tqsignalmapper.html#~TQSignalMapper">~TQSignalMapper</keyword>
+    <section ref="tqsignalmapper-members.html" title="List of All Member Functions"/>
+    <section ref="tqsignalmapper-h.html" title="Header File"/>
 </section>
 <section ref="ntqsimplerichtext.html" title="QSimpleRichText Class Reference">
     <keyword ref="ntqsimplerichtext.html">QSimpleRichText</keyword>
@@ -6340,105 +6340,105 @@
     <section ref="qslider-members.html" title="List of All Member Functions"/>
     <section ref="qslider-h.html" title="Header File"/>
 </section>
-<section ref="ntqsocket.html" title="QSocket Class Reference">
-    <keyword ref="ntqsocket.html">QSocket</keyword>
-    <keyword ref="ntqsocket.html#Error">Error</keyword>
-    <keyword ref="ntqsocket.html#State">State</keyword>
-    <keyword ref="ntqsocket.html#address">address</keyword>
-    <keyword ref="ntqsocket.html#at">at</keyword>
-    <keyword ref="ntqsocket.html#atEnd">atEnd</keyword>
-    <keyword ref="ntqsocket.html#bytesAvailable">bytesAvailable</keyword>
-    <keyword ref="ntqsocket.html#bytesToWrite">bytesToWrite</keyword>
-    <keyword ref="ntqsocket.html#bytesWritten">bytesWritten</keyword>
-    <keyword ref="ntqsocket.html#canReadLine">canReadLine</keyword>
-    <keyword ref="ntqsocket.html#clearPendingData">clearPendingData</keyword>
-    <keyword ref="ntqsocket.html#close">close</keyword>
-    <keyword ref="ntqsocket.html#connectToHost">connectToHost</keyword>
-    <keyword ref="ntqsocket.html#connected">connected</keyword>
-    <keyword ref="ntqsocket.html#connectionClosed">connectionClosed</keyword>
-    <keyword ref="ntqsocket.html#consumeWriteBuf">consumeWriteBuf</keyword>
-    <keyword ref="ntqsocket.html#delayedCloseFinished">delayedCloseFinished</keyword>
-    <keyword ref="ntqsocket.html#error">error</keyword>
-    <keyword ref="ntqsocket.html#flush">flush</keyword>
-    <keyword ref="ntqsocket.html#getch">getch</keyword>
-    <keyword ref="ntqsocket.html#hostFound">hostFound</keyword>
-    <keyword ref="ntqsocket.html#open">open</keyword>
-    <keyword ref="ntqsocket.html#peerAddress">peerAddress</keyword>
-    <keyword ref="ntqsocket.html#peerName">peerName</keyword>
-    <keyword ref="ntqsocket.html#peerPort">peerPort</keyword>
-    <keyword ref="ntqsocket.html#port">port</keyword>
-    <keyword ref="ntqsocket.html#putch">putch</keyword>
-    <keyword ref="ntqsocket.html#readBlock">readBlock</keyword>
-    <keyword ref="ntqsocket.html#readBufferSize">readBufferSize</keyword>
-    <keyword ref="ntqsocket.html#readLine">readLine</keyword>
-    <keyword ref="ntqsocket.html#readyRead">readyRead</keyword>
-    <keyword ref="ntqsocket.html#setReadBufferSize">setReadBufferSize</keyword>
-    <keyword ref="ntqsocket.html#setSocket">setSocket</keyword>
-    <keyword ref="ntqsocket.html#setSocketDevice">setSocketDevice</keyword>
-    <keyword ref="ntqsocket.html#setSocketIntern">setSocketIntern</keyword>
-    <keyword ref="ntqsocket.html#size">size</keyword>
-    <keyword ref="ntqsocket.html#socket">socket</keyword>
-    <keyword ref="ntqsocket.html#socketDevice">socketDevice</keyword>
-    <keyword ref="ntqsocket.html#state">state</keyword>
-    <keyword ref="ntqsocket.html#tryConnecting">tryConnecting</keyword>
-    <keyword ref="ntqsocket.html#ungetch">ungetch</keyword>
-    <keyword ref="ntqsocket.html#waitForMore">waitForMore</keyword>
-    <keyword ref="ntqsocket.html#writeBlock">writeBlock</keyword>
-    <keyword ref="ntqsocket.html#~QSocket">~QSocket</keyword>
-    <section ref="qsocket-members.html" title="List of All Member Functions"/>
-    <section ref="qsocket-h.html" title="Header File"/>
+<section ref="tqsocket.html" title="TQSocket Class Reference">
+    <keyword ref="tqsocket.html">TQSocket</keyword>
+    <keyword ref="tqsocket.html#Error">Error</keyword>
+    <keyword ref="tqsocket.html#State">State</keyword>
+    <keyword ref="tqsocket.html#address">address</keyword>
+    <keyword ref="tqsocket.html#at">at</keyword>
+    <keyword ref="tqsocket.html#atEnd">atEnd</keyword>
+    <keyword ref="tqsocket.html#bytesAvailable">bytesAvailable</keyword>
+    <keyword ref="tqsocket.html#bytesToWrite">bytesToWrite</keyword>
+    <keyword ref="tqsocket.html#bytesWritten">bytesWritten</keyword>
+    <keyword ref="tqsocket.html#canReadLine">canReadLine</keyword>
+    <keyword ref="tqsocket.html#clearPendingData">clearPendingData</keyword>
+    <keyword ref="tqsocket.html#close">close</keyword>
+    <keyword ref="tqsocket.html#connectToHost">connectToHost</keyword>
+    <keyword ref="tqsocket.html#connected">connected</keyword>
+    <keyword ref="tqsocket.html#connectionClosed">connectionClosed</keyword>
+    <keyword ref="tqsocket.html#consumeWriteBuf">consumeWriteBuf</keyword>
+    <keyword ref="tqsocket.html#delayedCloseFinished">delayedCloseFinished</keyword>
+    <keyword ref="tqsocket.html#error">error</keyword>
+    <keyword ref="tqsocket.html#flush">flush</keyword>
+    <keyword ref="tqsocket.html#getch">getch</keyword>
+    <keyword ref="tqsocket.html#hostFound">hostFound</keyword>
+    <keyword ref="tqsocket.html#open">open</keyword>
+    <keyword ref="tqsocket.html#peerAddress">peerAddress</keyword>
+    <keyword ref="tqsocket.html#peerName">peerName</keyword>
+    <keyword ref="tqsocket.html#peerPort">peerPort</keyword>
+    <keyword ref="tqsocket.html#port">port</keyword>
+    <keyword ref="tqsocket.html#putch">putch</keyword>
+    <keyword ref="tqsocket.html#readBlock">readBlock</keyword>
+    <keyword ref="tqsocket.html#readBufferSize">readBufferSize</keyword>
+    <keyword ref="tqsocket.html#readLine">readLine</keyword>
+    <keyword ref="tqsocket.html#readyRead">readyRead</keyword>
+    <keyword ref="tqsocket.html#setReadBufferSize">setReadBufferSize</keyword>
+    <keyword ref="tqsocket.html#setSocket">setSocket</keyword>
+    <keyword ref="tqsocket.html#setSocketDevice">setSocketDevice</keyword>
+    <keyword ref="tqsocket.html#setSocketIntern">setSocketIntern</keyword>
+    <keyword ref="tqsocket.html#size">size</keyword>
+    <keyword ref="tqsocket.html#socket">socket</keyword>
+    <keyword ref="tqsocket.html#socketDevice">socketDevice</keyword>
+    <keyword ref="tqsocket.html#state">state</keyword>
+    <keyword ref="tqsocket.html#tryConnecting">tryConnecting</keyword>
+    <keyword ref="tqsocket.html#ungetch">ungetch</keyword>
+    <keyword ref="tqsocket.html#waitForMore">waitForMore</keyword>
+    <keyword ref="tqsocket.html#writeBlock">writeBlock</keyword>
+    <keyword ref="tqsocket.html#~TQSocket">~TQSocket</keyword>
+    <section ref="tqsocket-members.html" title="List of All Member Functions"/>
+    <section ref="tqsocket-h.html" title="Header File"/>
 </section>
-<section ref="ntqsocketdevice.html" title="QSocketDevice Class Reference">
-    <keyword ref="ntqsocketdevice.html">QSocketDevice</keyword>
-    <keyword ref="ntqsocketdevice.html#Error">Error</keyword>
-    <keyword ref="ntqsocketdevice.html#Protocol">Protocol</keyword>
-    <keyword ref="ntqsocketdevice.html#Type">Type</keyword>
-    <keyword ref="ntqsocketdevice.html#accept">accept</keyword>
-    <keyword ref="ntqsocketdevice.html#address">address</keyword>
-    <keyword ref="ntqsocketdevice.html#addressReusable">addressReusable</keyword>
-    <keyword ref="ntqsocketdevice.html#bind">bind</keyword>
-    <keyword ref="ntqsocketdevice.html#blocking">blocking</keyword>
-    <keyword ref="ntqsocketdevice.html#bytesAvailable">bytesAvailable</keyword>
-    <keyword ref="ntqsocketdevice.html#connect">connect</keyword>
-    <keyword ref="ntqsocketdevice.html#createNewSocket">createNewSocket</keyword>
-    <keyword ref="ntqsocketdevice.html#error">error</keyword>
-    <keyword ref="ntqsocketdevice.html#fetchConnectionParameters">fetchConnectionParameters</keyword>
-    <keyword ref="ntqsocketdevice.html#isValid">isValid</keyword>
-    <keyword ref="ntqsocketdevice.html#listen">listen</keyword>
-    <keyword ref="ntqsocketdevice.html#option">option</keyword>
-    <keyword ref="ntqsocketdevice.html#peerAddress">peerAddress</keyword>
-    <keyword ref="ntqsocketdevice.html#peerPort">peerPort</keyword>
-    <keyword ref="ntqsocketdevice.html#port">port</keyword>
-    <keyword ref="ntqsocketdevice.html#protocol">protocol</keyword>
-    <keyword ref="ntqsocketdevice.html#readBlock">readBlock</keyword>
-    <keyword ref="ntqsocketdevice.html#receiveBufferSize">receiveBufferSize</keyword>
-    <keyword ref="ntqsocketdevice.html#sendBufferSize">sendBufferSize</keyword>
-    <keyword ref="ntqsocketdevice.html#setAddressReusable">setAddressReusable</keyword>
-    <keyword ref="ntqsocketdevice.html#setBlocking">setBlocking</keyword>
-    <keyword ref="ntqsocketdevice.html#setError">setError</keyword>
-    <keyword ref="ntqsocketdevice.html#setOption">setOption</keyword>
-    <keyword ref="ntqsocketdevice.html#setReceiveBufferSize">setReceiveBufferSize</keyword>
-    <keyword ref="ntqsocketdevice.html#setSendBufferSize">setSendBufferSize</keyword>
-    <keyword ref="ntqsocketdevice.html#setSocket">setSocket</keyword>
-    <keyword ref="ntqsocketdevice.html#socket">socket</keyword>
-    <keyword ref="ntqsocketdevice.html#type">type</keyword>
-    <keyword ref="ntqsocketdevice.html#waitForMore">waitForMore</keyword>
-    <keyword ref="ntqsocketdevice.html#writeBlock">writeBlock</keyword>
-    <keyword ref="ntqsocketdevice.html#~QSocketDevice">~QSocketDevice</keyword>
-    <section ref="qsocketdevice-members.html" title="List of All Member Functions"/>
-    <section ref="qsocketdevice-h.html" title="Header File"/>
+<section ref="tqsocketdevice.html" title="TQSocketDevice Class Reference">
+    <keyword ref="tqsocketdevice.html">TQSocketDevice</keyword>
+    <keyword ref="tqsocketdevice.html#Error">Error</keyword>
+    <keyword ref="tqsocketdevice.html#Protocol">Protocol</keyword>
+    <keyword ref="tqsocketdevice.html#Type">Type</keyword>
+    <keyword ref="tqsocketdevice.html#accept">accept</keyword>
+    <keyword ref="tqsocketdevice.html#address">address</keyword>
+    <keyword ref="tqsocketdevice.html#addressReusable">addressReusable</keyword>
+    <keyword ref="tqsocketdevice.html#bind">bind</keyword>
+    <keyword ref="tqsocketdevice.html#blocking">blocking</keyword>
+    <keyword ref="tqsocketdevice.html#bytesAvailable">bytesAvailable</keyword>
+    <keyword ref="tqsocketdevice.html#connect">connect</keyword>
+    <keyword ref="tqsocketdevice.html#createNewSocket">createNewSocket</keyword>
+    <keyword ref="tqsocketdevice.html#error">error</keyword>
+    <keyword ref="tqsocketdevice.html#fetchConnectionParameters">fetchConnectionParameters</keyword>
+    <keyword ref="tqsocketdevice.html#isValid">isValid</keyword>
+    <keyword ref="tqsocketdevice.html#listen">listen</keyword>
+    <keyword ref="tqsocketdevice.html#option">option</keyword>
+    <keyword ref="tqsocketdevice.html#peerAddress">peerAddress</keyword>
+    <keyword ref="tqsocketdevice.html#peerPort">peerPort</keyword>
+    <keyword ref="tqsocketdevice.html#port">port</keyword>
+    <keyword ref="tqsocketdevice.html#protocol">protocol</keyword>
+    <keyword ref="tqsocketdevice.html#readBlock">readBlock</keyword>
+    <keyword ref="tqsocketdevice.html#receiveBufferSize">receiveBufferSize</keyword>
+    <keyword ref="tqsocketdevice.html#sendBufferSize">sendBufferSize</keyword>
+    <keyword ref="tqsocketdevice.html#setAddressReusable">setAddressReusable</keyword>
+    <keyword ref="tqsocketdevice.html#setBlocking">setBlocking</keyword>
+    <keyword ref="tqsocketdevice.html#setError">setError</keyword>
+    <keyword ref="tqsocketdevice.html#setOption">setOption</keyword>
+    <keyword ref="tqsocketdevice.html#setReceiveBufferSize">setReceiveBufferSize</keyword>
+    <keyword ref="tqsocketdevice.html#setSendBufferSize">setSendBufferSize</keyword>
+    <keyword ref="tqsocketdevice.html#setSocket">setSocket</keyword>
+    <keyword ref="tqsocketdevice.html#socket">socket</keyword>
+    <keyword ref="tqsocketdevice.html#type">type</keyword>
+    <keyword ref="tqsocketdevice.html#waitForMore">waitForMore</keyword>
+    <keyword ref="tqsocketdevice.html#writeBlock">writeBlock</keyword>
+    <keyword ref="tqsocketdevice.html#~TQSocketDevice">~TQSocketDevice</keyword>
+    <section ref="tqsocketdevice-members.html" title="List of All Member Functions"/>
+    <section ref="tqsocketdevice-h.html" title="Header File"/>
 </section>
-<section ref="ntqsocketnotifier.html" title="QSocketNotifier Class Reference">
-    <keyword ref="ntqsocketnotifier.html">QSocketNotifier</keyword>
-    <keyword ref="ntqsocketnotifier.html#Type">Type</keyword>
-    <keyword ref="ntqsocketnotifier.html#activated">activated</keyword>
-    <keyword ref="ntqsocketnotifier.html#isEnabled">isEnabled</keyword>
-    <keyword ref="ntqsocketnotifier.html#setEnabled">setEnabled</keyword>
-    <keyword ref="ntqsocketnotifier.html#socket">socket</keyword>
-    <keyword ref="ntqsocketnotifier.html#type">type</keyword>
-    <keyword ref="ntqsocketnotifier.html#~QSocketNotifier">~QSocketNotifier</keyword>
-    <section ref="qsocketnotifier-members.html" title="List of All Member Functions"/>
-    <section ref="qsocketnotifier-h.html" title="Header File"/>
+<section ref="tqsocketnotifier.html" title="TQSocketNotifier Class Reference">
+    <keyword ref="tqsocketnotifier.html">TQSocketNotifier</keyword>
+    <keyword ref="tqsocketnotifier.html#Type">Type</keyword>
+    <keyword ref="tqsocketnotifier.html#activated">activated</keyword>
+    <keyword ref="tqsocketnotifier.html#isEnabled">isEnabled</keyword>
+    <keyword ref="tqsocketnotifier.html#setEnabled">setEnabled</keyword>
+    <keyword ref="tqsocketnotifier.html#socket">socket</keyword>
+    <keyword ref="tqsocketnotifier.html#type">type</keyword>
+    <keyword ref="tqsocketnotifier.html#~TQSocketNotifier">~TQSocketNotifier</keyword>
+    <section ref="tqsocketnotifier-members.html" title="List of All Member Functions"/>
+    <section ref="tqsocketnotifier-h.html" title="Header File"/>
 </section>
 <section ref="ntqsound.html" title="QSound Class Reference">
     <keyword ref="ntqsound.html">QSound</keyword>
@@ -8190,122 +8190,122 @@
     <section ref="tquridrag-members.html" title="List of All Member Functions"/>
     <section ref="tqdragobject-h.html" title="Header File"/>
 </section>
-<section ref="ntqurl.html" title="QUrl Class Reference">
-    <keyword ref="ntqurl.html">QUrl</keyword>
-    <keyword ref="ntqurl.html#addPath">addPath</keyword>
-    <keyword ref="ntqurl.html#cdUp">cdUp</keyword>
-    <keyword ref="ntqurl.html#decode">decode</keyword>
-    <keyword ref="ntqurl.html#dirPath">dirPath</keyword>
-    <keyword ref="ntqurl.html#encode">encode</keyword>
-    <keyword ref="ntqurl.html#encodedPathAndQuery">encodedPathAndQuery</keyword>
-    <keyword ref="ntqurl.html#fileName">fileName</keyword>
-    <keyword ref="ntqurl.html#hasHost">hasHost</keyword>
-    <keyword ref="ntqurl.html#hasPassword">hasPassword</keyword>
-    <keyword ref="ntqurl.html#hasPath">hasPath</keyword>
-    <keyword ref="ntqurl.html#hasPort">hasPort</keyword>
-    <keyword ref="ntqurl.html#hasRef">hasRef</keyword>
-    <keyword ref="ntqurl.html#hasUser">hasUser</keyword>
-    <keyword ref="ntqurl.html#host">host</keyword>
-    <keyword ref="ntqurl.html#isLocalFile">isLocalFile</keyword>
-    <keyword ref="ntqurl.html#isRelativeUrl">isRelativeUrl</keyword>
-    <keyword ref="ntqurl.html#isValid">isValid</keyword>
-    <keyword ref="ntqurl.html#operator-TQString">operator TQString</keyword>
-    <keyword ref="ntqurl.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqurl.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqurl.html#parse">parse</keyword>
-    <keyword ref="ntqurl.html#password">password</keyword>
-    <keyword ref="ntqurl.html#path">path</keyword>
-    <keyword ref="ntqurl.html#port">port</keyword>
-    <keyword ref="ntqurl.html#protocol">protocol</keyword>
-    <keyword ref="ntqurl.html#query">query</keyword>
-    <keyword ref="ntqurl.html#ref">ref</keyword>
-    <keyword ref="ntqurl.html#reset">reset</keyword>
-    <keyword ref="ntqurl.html#setEncodedPathAndQuery">setEncodedPathAndQuery</keyword>
-    <keyword ref="ntqurl.html#setFileName">setFileName</keyword>
-    <keyword ref="ntqurl.html#setHost">setHost</keyword>
-    <keyword ref="ntqurl.html#setPassword">setPassword</keyword>
-    <keyword ref="ntqurl.html#setPath">setPath</keyword>
-    <keyword ref="ntqurl.html#setPort">setPort</keyword>
-    <keyword ref="ntqurl.html#setProtocol">setProtocol</keyword>
-    <keyword ref="ntqurl.html#setQuery">setQuery</keyword>
-    <keyword ref="ntqurl.html#setRef">setRef</keyword>
-    <keyword ref="ntqurl.html#setUser">setUser</keyword>
-    <keyword ref="ntqurl.html#toString">toString</keyword>
-    <keyword ref="ntqurl.html#user">user</keyword>
-    <keyword ref="ntqurl.html#~QUrl">~QUrl</keyword>
-    <section ref="qurl-members.html" title="List of All Member Functions"/>
-    <section ref="qurl-h.html" title="Header File"/>
+<section ref="tqurl.html" title="TQUrl Class Reference">
+    <keyword ref="tqurl.html">TQUrl</keyword>
+    <keyword ref="tqurl.html#addPath">addPath</keyword>
+    <keyword ref="tqurl.html#cdUp">cdUp</keyword>
+    <keyword ref="tqurl.html#decode">decode</keyword>
+    <keyword ref="tqurl.html#dirPath">dirPath</keyword>
+    <keyword ref="tqurl.html#encode">encode</keyword>
+    <keyword ref="tqurl.html#encodedPathAndQuery">encodedPathAndQuery</keyword>
+    <keyword ref="tqurl.html#fileName">fileName</keyword>
+    <keyword ref="tqurl.html#hasHost">hasHost</keyword>
+    <keyword ref="tqurl.html#hasPassword">hasPassword</keyword>
+    <keyword ref="tqurl.html#hasPath">hasPath</keyword>
+    <keyword ref="tqurl.html#hasPort">hasPort</keyword>
+    <keyword ref="tqurl.html#hasRef">hasRef</keyword>
+    <keyword ref="tqurl.html#hasUser">hasUser</keyword>
+    <keyword ref="tqurl.html#host">host</keyword>
+    <keyword ref="tqurl.html#isLocalFile">isLocalFile</keyword>
+    <keyword ref="tqurl.html#isRelativeUrl">isRelativeUrl</keyword>
+    <keyword ref="tqurl.html#isValid">isValid</keyword>
+    <keyword ref="tqurl.html#operator-TQString">operator TQString</keyword>
+    <keyword ref="tqurl.html#operator-eq">operator=</keyword>
+    <keyword ref="tqurl.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqurl.html#parse">parse</keyword>
+    <keyword ref="tqurl.html#password">password</keyword>
+    <keyword ref="tqurl.html#path">path</keyword>
+    <keyword ref="tqurl.html#port">port</keyword>
+    <keyword ref="tqurl.html#protocol">protocol</keyword>
+    <keyword ref="tqurl.html#query">query</keyword>
+    <keyword ref="tqurl.html#ref">ref</keyword>
+    <keyword ref="tqurl.html#reset">reset</keyword>
+    <keyword ref="tqurl.html#setEncodedPathAndQuery">setEncodedPathAndQuery</keyword>
+    <keyword ref="tqurl.html#setFileName">setFileName</keyword>
+    <keyword ref="tqurl.html#setHost">setHost</keyword>
+    <keyword ref="tqurl.html#setPassword">setPassword</keyword>
+    <keyword ref="tqurl.html#setPath">setPath</keyword>
+    <keyword ref="tqurl.html#setPort">setPort</keyword>
+    <keyword ref="tqurl.html#setProtocol">setProtocol</keyword>
+    <keyword ref="tqurl.html#setQuery">setQuery</keyword>
+    <keyword ref="tqurl.html#setRef">setRef</keyword>
+    <keyword ref="tqurl.html#setUser">setUser</keyword>
+    <keyword ref="tqurl.html#toString">toString</keyword>
+    <keyword ref="tqurl.html#user">user</keyword>
+    <keyword ref="tqurl.html#~TQUrl">~TQUrl</keyword>
+    <section ref="tqurl-members.html" title="List of All Member Functions"/>
+    <section ref="tqurl-h.html" title="Header File"/>
 </section>
-<section ref="ntqurlinfo.html" title="QUrlInfo Class Reference">
-    <keyword ref="ntqurlinfo.html">QUrlInfo</keyword>
-    <keyword ref="ntqurlinfo.html#PermissionSpec">PermissionSpec</keyword>
-    <keyword ref="ntqurlinfo.html#equal">equal</keyword>
-    <keyword ref="ntqurlinfo.html#greaterThan">greaterThan</keyword>
-    <keyword ref="ntqurlinfo.html#group">group</keyword>
-    <keyword ref="ntqurlinfo.html#isDir">isDir</keyword>
-    <keyword ref="ntqurlinfo.html#isExecutable">isExecutable</keyword>
-    <keyword ref="ntqurlinfo.html#isFile">isFile</keyword>
-    <keyword ref="ntqurlinfo.html#isReadable">isReadable</keyword>
-    <keyword ref="ntqurlinfo.html#isSymLink">isSymLink</keyword>
-    <keyword ref="ntqurlinfo.html#isValid">isValid</keyword>
-    <keyword ref="ntqurlinfo.html#isWritable">isWritable</keyword>
-    <keyword ref="ntqurlinfo.html#lastModified">lastModified</keyword>
-    <keyword ref="ntqurlinfo.html#lastRead">lastRead</keyword>
-    <keyword ref="ntqurlinfo.html#lessThan">lessThan</keyword>
-    <keyword ref="ntqurlinfo.html#name">name</keyword>
-    <keyword ref="ntqurlinfo.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqurlinfo.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqurlinfo.html#owner">owner</keyword>
-    <keyword ref="ntqurlinfo.html#permissions">permissions</keyword>
-    <keyword ref="ntqurlinfo.html#setDir">setDir</keyword>
-    <keyword ref="ntqurlinfo.html#setFile">setFile</keyword>
-    <keyword ref="ntqurlinfo.html#setGroup">setGroup</keyword>
-    <keyword ref="ntqurlinfo.html#setLastModified">setLastModified</keyword>
-    <keyword ref="ntqurlinfo.html#setName">setName</keyword>
-    <keyword ref="ntqurlinfo.html#setOwner">setOwner</keyword>
-    <keyword ref="ntqurlinfo.html#setPermissions">setPermissions</keyword>
-    <keyword ref="ntqurlinfo.html#setReadable">setReadable</keyword>
-    <keyword ref="ntqurlinfo.html#setSize">setSize</keyword>
-    <keyword ref="ntqurlinfo.html#setSymLink">setSymLink</keyword>
-    <keyword ref="ntqurlinfo.html#setWritable">setWritable</keyword>
-    <keyword ref="ntqurlinfo.html#size">size</keyword>
-    <keyword ref="ntqurlinfo.html#~QUrlInfo">~QUrlInfo</keyword>
-    <section ref="qurlinfo-members.html" title="List of All Member Functions"/>
-    <section ref="qurlinfo-h.html" title="Header File"/>
+<section ref="tqurlinfo.html" title="TQUrlInfo Class Reference">
+    <keyword ref="tqurlinfo.html">TQUrlInfo</keyword>
+    <keyword ref="tqurlinfo.html#PermissionSpec">PermissionSpec</keyword>
+    <keyword ref="tqurlinfo.html#equal">equal</keyword>
+    <keyword ref="tqurlinfo.html#greaterThan">greaterThan</keyword>
+    <keyword ref="tqurlinfo.html#group">group</keyword>
+    <keyword ref="tqurlinfo.html#isDir">isDir</keyword>
+    <keyword ref="tqurlinfo.html#isExecutable">isExecutable</keyword>
+    <keyword ref="tqurlinfo.html#isFile">isFile</keyword>
+    <keyword ref="tqurlinfo.html#isReadable">isReadable</keyword>
+    <keyword ref="tqurlinfo.html#isSymLink">isSymLink</keyword>
+    <keyword ref="tqurlinfo.html#isValid">isValid</keyword>
+    <keyword ref="tqurlinfo.html#isWritable">isWritable</keyword>
+    <keyword ref="tqurlinfo.html#lastModified">lastModified</keyword>
+    <keyword ref="tqurlinfo.html#lastRead">lastRead</keyword>
+    <keyword ref="tqurlinfo.html#lessThan">lessThan</keyword>
+    <keyword ref="tqurlinfo.html#name">name</keyword>
+    <keyword ref="tqurlinfo.html#operator-eq">operator=</keyword>
+    <keyword ref="tqurlinfo.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqurlinfo.html#owner">owner</keyword>
+    <keyword ref="tqurlinfo.html#permissions">permissions</keyword>
+    <keyword ref="tqurlinfo.html#setDir">setDir</keyword>
+    <keyword ref="tqurlinfo.html#setFile">setFile</keyword>
+    <keyword ref="tqurlinfo.html#setGroup">setGroup</keyword>
+    <keyword ref="tqurlinfo.html#setLastModified">setLastModified</keyword>
+    <keyword ref="tqurlinfo.html#setName">setName</keyword>
+    <keyword ref="tqurlinfo.html#setOwner">setOwner</keyword>
+    <keyword ref="tqurlinfo.html#setPermissions">setPermissions</keyword>
+    <keyword ref="tqurlinfo.html#setReadable">setReadable</keyword>
+    <keyword ref="tqurlinfo.html#setSize">setSize</keyword>
+    <keyword ref="tqurlinfo.html#setSymLink">setSymLink</keyword>
+    <keyword ref="tqurlinfo.html#setWritable">setWritable</keyword>
+    <keyword ref="tqurlinfo.html#size">size</keyword>
+    <keyword ref="tqurlinfo.html#~TQUrlInfo">~TQUrlInfo</keyword>
+    <section ref="tqurlinfo-members.html" title="List of All Member Functions"/>
+    <section ref="tqurlinfo-h.html" title="Header File"/>
 </section>
-<section ref="ntqurloperator.html" title="QUrlOperator Class Reference">
-    <keyword ref="ntqurloperator.html">QUrlOperator</keyword>
-    <keyword ref="ntqurloperator.html#addEntry">addEntry</keyword>
-    <keyword ref="ntqurloperator.html#clearEntries">clearEntries</keyword>
-    <keyword ref="ntqurloperator.html#connectionStateChanged">connectionStateChanged</keyword>
-    <keyword ref="ntqurloperator.html#copy">copy</keyword>
-    <keyword ref="ntqurloperator.html#createdDirectory">createdDirectory</keyword>
-    <keyword ref="ntqurloperator.html#data">data</keyword>
-    <keyword ref="ntqurloperator.html#dataTransferProgress">dataTransferProgress</keyword>
-    <keyword ref="ntqurloperator.html#deleteNetworkProtocol">deleteNetworkProtocol</keyword>
-    <keyword ref="ntqurloperator.html#finished">finished</keyword>
-    <keyword ref="ntqurloperator.html#get">get</keyword>
-    <keyword ref="ntqurloperator.html#getNetworkProtocol">getNetworkProtocol</keyword>
-    <keyword ref="ntqurloperator.html#info">info</keyword>
-    <keyword ref="ntqurloperator.html#isDir">isDir</keyword>
-    <keyword ref="ntqurloperator.html#itemChanged">itemChanged</keyword>
-    <keyword ref="ntqurloperator.html#listChildren">listChildren</keyword>
-    <keyword ref="ntqurloperator.html#mkdir">mkdir</keyword>
-    <keyword ref="ntqurloperator.html#nameFilter">nameFilter</keyword>
-    <keyword ref="ntqurloperator.html#newChildren">newChildren</keyword>
-    <keyword ref="ntqurloperator.html#put">put</keyword>
-    <keyword ref="ntqurloperator.html#remove">remove</keyword>
-    <keyword ref="ntqurloperator.html#removed">removed</keyword>
-    <keyword ref="ntqurloperator.html#rename">rename</keyword>
-    <keyword ref="ntqurloperator.html#setNameFilter">setNameFilter</keyword>
-    <keyword ref="ntqurloperator.html#start">start</keyword>
-    <keyword ref="ntqurloperator.html#startOperation">startOperation</keyword>
-    <keyword ref="ntqurloperator.html#startedNextCopy">startedNextCopy</keyword>
-    <keyword ref="ntqurloperator.html#stop">stop</keyword>
-    <keyword ref="ntqurloperator.html#~QUrlOperator">~QUrlOperator</keyword>
-    <keyword ref="ntqurloperator.html#qInitNetworkProtocols">tqInitNetworkProtocols</keyword>
-    <section ref="qurloperator-members.html" title="List of All Member Functions"/>
-    <section ref="qurloperator-h.html" title="Header File"/>
+<section ref="tqurloperator.html" title="TQUrlOperator Class Reference">
+    <keyword ref="tqurloperator.html">TQUrlOperator</keyword>
+    <keyword ref="tqurloperator.html#addEntry">addEntry</keyword>
+    <keyword ref="tqurloperator.html#clearEntries">clearEntries</keyword>
+    <keyword ref="tqurloperator.html#connectionStateChanged">connectionStateChanged</keyword>
+    <keyword ref="tqurloperator.html#copy">copy</keyword>
+    <keyword ref="tqurloperator.html#createdDirectory">createdDirectory</keyword>
+    <keyword ref="tqurloperator.html#data">data</keyword>
+    <keyword ref="tqurloperator.html#dataTransferProgress">dataTransferProgress</keyword>
+    <keyword ref="tqurloperator.html#deleteNetworkProtocol">deleteNetworkProtocol</keyword>
+    <keyword ref="tqurloperator.html#finished">finished</keyword>
+    <keyword ref="tqurloperator.html#get">get</keyword>
+    <keyword ref="tqurloperator.html#getNetworkProtocol">getNetworkProtocol</keyword>
+    <keyword ref="tqurloperator.html#info">info</keyword>
+    <keyword ref="tqurloperator.html#isDir">isDir</keyword>
+    <keyword ref="tqurloperator.html#itemChanged">itemChanged</keyword>
+    <keyword ref="tqurloperator.html#listChildren">listChildren</keyword>
+    <keyword ref="tqurloperator.html#mkdir">mkdir</keyword>
+    <keyword ref="tqurloperator.html#nameFilter">nameFilter</keyword>
+    <keyword ref="tqurloperator.html#newChildren">newChildren</keyword>
+    <keyword ref="tqurloperator.html#put">put</keyword>
+    <keyword ref="tqurloperator.html#remove">remove</keyword>
+    <keyword ref="tqurloperator.html#removed">removed</keyword>
+    <keyword ref="tqurloperator.html#rename">rename</keyword>
+    <keyword ref="tqurloperator.html#setNameFilter">setNameFilter</keyword>
+    <keyword ref="tqurloperator.html#start">start</keyword>
+    <keyword ref="tqurloperator.html#startOperation">startOperation</keyword>
+    <keyword ref="tqurloperator.html#startedNextCopy">startedNextCopy</keyword>
+    <keyword ref="tqurloperator.html#stop">stop</keyword>
+    <keyword ref="tqurloperator.html#~TQUrlOperator">~TQUrlOperator</keyword>
+    <keyword ref="tqurloperator.html#qInitNetworkProtocols">tqInitNetworkProtocols</keyword>
+    <section ref="tqurloperator-members.html" title="List of All Member Functions"/>
+    <section ref="tqurloperator-h.html" title="Header File"/>
 </section>
 <section ref="ntquuid.html" title="QUuid Class Reference">
     <keyword ref="ntquuid.html">QUuid</keyword>
@@ -9441,8 +9441,8 @@
 <section ref="qfd-example.html" title="Font Displayer">
     <keyword ref="qfd-example.html">Font Displayer</keyword>
 </section>
-<section ref="datastreamformat.html" title="Format of the QDataStream Operators">
-    <keyword ref="datastreamformat.html">Format of the QDataStream Operators</keyword>
+<section ref="datastreamformat.html" title="Format of the TQDataStream Operators">
+    <keyword ref="datastreamformat.html">Format of the TQDataStream Operators</keyword>
 </section>
 <section ref="motif-walkthrough-1.html" title="Getting Started">
     <keyword ref="motif-walkthrough-1.html">Getting Started</keyword>
@@ -9662,8 +9662,8 @@
 <section ref="tqaction-examples.html" title="TQAction Examples">
     <keyword ref="tqaction-examples.html">tqaction-examples</keyword>
 </section>
-<section ref="qdir-example.html" title="QDir">
-    <keyword ref="qdir-example.html">QDir</keyword>
+<section ref="tqdir-example.html" title="TQDir">
+    <keyword ref="tqdir-example.html">TQDir</keyword>
 </section>
 <section ref="qembed.html" title="QEmbed - File and Image Embedder">
     <keyword ref="qembed.html">QEmbed - File and Image Embedder</keyword>
@@ -9677,8 +9677,8 @@
 <section ref="motif-examples.html" title="QMotif Support Extension">
     <keyword ref="motif-examples.html">motif-examples</keyword>
 </section>
-<section ref="qprocess-examples.html" title="QProcess Examples">
-    <keyword ref="qprocess-examples.html">qprocess-examples</keyword>
+<section ref="tqprocess-examples.html" title="TQProcess Examples">
+    <keyword ref="tqprocess-examples.html">tqprocess-examples</keyword>
 </section>
 <section ref="commercialeditions.html" title="TQt Commercial Editions">
     <keyword ref="commercialeditions.html">TQt Commercial Editions</keyword>
@@ -10087,8 +10087,8 @@
 <section ref="iconview-simple_dd-main-h.html" title="iconview/simple_dd/main.h Example File">
     <keyword ref="iconview-simple_dd-main-h.html">main.h</keyword>
 </section>
-<section ref="qnetwork-h.html" title="ntqnetwork.h Example File">
-    <keyword ref="qnetwork-h.html">ntqnetwork.h</keyword>
+<section ref="tqnetwork-h.html" title="tqnetwork.h Example File">
+    <keyword ref="tqnetwork-h.html">tqnetwork.h</keyword>
 </section>
 <section ref="sql-overview-basicbrowsing-main-cpp.html" title="sql/overview/basicbrowsing/main.cpp Example File">
     <keyword ref="sql-overview-basicbrowsing-main-cpp.html">main.cpp</keyword>

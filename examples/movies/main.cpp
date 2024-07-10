@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <ntqpushbutton.h>
 #include <ntqlabel.h>
 #include <ntqpainter.h>

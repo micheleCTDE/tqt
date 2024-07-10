@@ -45,9 +45,9 @@
 
 #include <tqtextstream.h>
 #include <tqobjectlist.h>
-#include <ntqsettings.h>
+#include <tqsettings.h>
 #include <ntqsplashscreen.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 
 #include <stdlib.h>
 #include <signal.h>

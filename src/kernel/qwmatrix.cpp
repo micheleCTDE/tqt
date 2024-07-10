@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqwmatrix.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include "ntqregion.h"
 #if defined(TQ_WS_X11)
 double qsincos( double, bool calcCos );		// defined in qpainter_x11.cpp

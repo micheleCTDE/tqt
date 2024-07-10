@@ -41,9 +41,9 @@
 #include "qcomponentfactory_p.h"
 
 #ifndef TQT_NO_COMPONENT
-#include "ntqsettings.h"
+#include "tqsettings.h"
 #include <private/qcomlibrary_p.h>
-#include "ntqdir.h"
+#include "tqdir.h"
 #include "ntqapplication.h"
 
 /*!

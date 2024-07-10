@@ -40,8 +40,8 @@
 
 #ifndef TQT_NO_COMPONENT
 #include <ntqapplication.h>
-#include <ntqsettings.h>
-#include <ntqfileinfo.h>
+#include <tqsettings.h>
+#include <tqfileinfo.h>
 #include <tqdatetime.h>
 #include <ntqcleanuphandler.h>
 #ifndef NO_ERRNO_H

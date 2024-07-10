@@ -66,7 +66,7 @@
 #include "tqjpunicode.h"
 #include "tqsjiscodec.h"
 #endif // TQT_NO_BIG_CODECS
-#include "ntqfile.h"
+#include "tqfile.h"
 #include "tqstrlist.h"
 #include "tqstring.h"
 #include "../tools/qlocale_p.h"

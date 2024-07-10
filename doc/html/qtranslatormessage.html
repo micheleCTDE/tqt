@@ -102,7 +102,7 @@ and <a href="tqstring.html#TQString-null">TQString::null</a> as translation.
 Constructs an translator message with the extended key (<em>h</em>, <em>context</em>, <em>sourceText</em>, <em>comment</em>), where <em>h</em> is computed from
 <em>sourceText</em> and <em>comment</em>, and possibly with a <em>translation</em>.
 
-<h3 class=fn><a name="TQTranslatorMessage-3"></a>TQTranslatorMessage::TQTranslatorMessage ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;stream )
+<h3 class=fn><a name="TQTranslatorMessage-3"></a>TQTranslatorMessage::TQTranslatorMessage ( <a href="tqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;stream )
 </h3>
 Constructs a translator message read from the <em>stream</em>. The
 resulting message may have any combination of content.
@@ -205,7 +205,7 @@ otherwise returns FALSE.
 <p> Returns the translation of the source text (e.g., "&Sauvegarder").
 <p> <p>See also <a href="#setTranslation">setTranslation</a>().
 
-<h3 class=fn>void <a name="write"></a>TQTranslatorMessage::write ( <a href="ntqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;stream, bool&nbsp;strip = FALSE, <a href="qtranslatormessage.html#Prefix-enum">Prefix</a>&nbsp;prefix = HashContextSourceTextComment ) const
+<h3 class=fn>void <a name="write"></a>TQTranslatorMessage::write ( <a href="tqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;stream, bool&nbsp;strip = FALSE, <a href="qtranslatormessage.html#Prefix-enum">Prefix</a>&nbsp;prefix = HashContextSourceTextComment ) const
 </h3>
 Writes this translator message to the <em>stream</em>. If <em>strip</em> is
 FALSE (the default), all the information in the message is

@@ -13,7 +13,7 @@
 #include <ntqpixmap.h>
 #include <tqwidget.h>
 #include <ntqmessagebox.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <ctype.h>
 
 

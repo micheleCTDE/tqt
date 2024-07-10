@@ -10,7 +10,7 @@
 #include <ntqapplication.h>
 #include <tqtextedit.h>
 #include <ntqpushbutton.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 
 #include "qip.h"
 #include "client.h"

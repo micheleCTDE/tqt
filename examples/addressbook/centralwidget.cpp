@@ -18,7 +18,7 @@
 #include <ntqlineedit.h>
 #include <ntqlabel.h>
 #include <ntqcheckbox.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqtextstream.h>
 
 ABCentralWidget::ABCentralWidget( TQWidget *parent, const char *name )

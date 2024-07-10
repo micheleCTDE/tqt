@@ -296,7 +296,7 @@
 */
 
 /*!
-    \fn QDataStream& TQPtrDict::read( QDataStream &s, TQPtrCollection::Item &item )
+    \fn TQDataStream& TQPtrDict::read( TQDataStream &s, TQPtrCollection::Item &item )
 
     Reads a dictionary item from the stream \a s and returns a
     reference to the stream.
@@ -307,7 +307,7 @@
 */
 
 /*!
-    \fn QDataStream& TQPtrDict::write( QDataStream &s, TQPtrCollection::Item ) const
+    \fn TQDataStream& TQPtrDict::write( TQDataStream &s, TQPtrCollection::Item ) const
 
     Writes a dictionary item to the stream \a s and returns a
     reference to the stream.

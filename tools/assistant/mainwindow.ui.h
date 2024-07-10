@@ -34,7 +34,7 @@
 #include "config.h"
 
 #include <ntqtabwidget.h>
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 #include <ntqaccel.h>
 #include <tqobjectlist.h>
 #include <tqtimer.h>

@@ -133,13 +133,13 @@
     Convenience wrapper for the TQPair constructor.
 */
 
-/*! \fn QDataStream& operator>>( QDataStream& s, TQPair<T1, T2>& p )
+/*! \fn TQDataStream& operator>>( TQDataStream& s, TQPair<T1, T2>& p )
 
     Reads a pair \a p from the stream \a s. The types T1 and T2 must
     implement the streaming operator as well.
 */
 
-/*! \fn QDataStream& operator<<( QDataStream& s, const TQPair<T1, T2>& p )
+/*! \fn TQDataStream& operator<<( TQDataStream& s, const TQPair<T1, T2>& p )
 
     Writes the pair \a p to the stream \a s. The types T1 and T2 must
     implement the streaming operator as well.

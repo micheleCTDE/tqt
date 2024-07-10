@@ -36,10 +36,10 @@
 #include "docuparser.h"
 
 #include <ntqapplication.h>
-#include <ntqdir.h>
-#include <ntqfile.h>
-#include <ntqfileinfo.h>
-#include <ntqsettings.h>
+#include <tqdir.h>
+#include <tqfile.h>
+#include <tqfileinfo.h>
+#include <tqsettings.h>
 #include <tqxml.h>
 
 static Config *static_configuration = 0;

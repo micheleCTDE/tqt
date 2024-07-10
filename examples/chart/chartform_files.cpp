@@ -1,8 +1,8 @@
 #include "canvasview.h"
 #include "chartform.h"
 
-#include <ntqfile.h>
-#include <ntqfiledialog.h>
+#include <tqfile.h>
+#include <tqfiledialog.h>
 #include <ntqpainter.h>
 #include <ntqprinter.h>
 #include <tqstatusbar.h>

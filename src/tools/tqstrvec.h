@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqstring.h"
 #include "tqptrvector.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #endif // QT_H
 
 class TQ_EXPORT TQStrVec : public TQPtrVector<char>

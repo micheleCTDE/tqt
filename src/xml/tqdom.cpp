@@ -47,9 +47,9 @@
 #include "tqdict.h"
 #include "tqtextstream.h"
 #include "tqtextcodec.h"
-#include "ntqiodevice.h"
+#include "tqiodevice.h"
 #include "tqregexp.h"
-#include "ntqbuffer.h"
+#include "tqbuffer.h"
 
 /*
   ### old todo comments -- I don't know if they still apply...

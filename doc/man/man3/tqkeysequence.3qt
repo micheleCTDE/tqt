@@ -64,10 +64,10 @@ Inherits Qt.
 .SH RELATED FUNCTION DOCUMENTATION
 .in +1c
 .ti -1c
-.BI "QDataStream & \fBoperator<<\fR ( QDataStream & s, const QKeySequence & keysequence )"
+.BI "TQDataStream & \fBoperator<<\fR ( TQDataStream & s, const QKeySequence & keysequence )"
 .br
 .ti -1c
-.BI "QDataStream & \fBoperator>>\fR ( QDataStream & s, QKeySequence & keysequence )"
+.BI "TQDataStream & \fBoperator>>\fR ( TQDataStream & s, QKeySequence & keysequence )"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -134,14 +134,14 @@ Returns TRUE if \fIkeysequence\fR is equal to this key sequence; otherwise retur
 .SH "int QKeySequence::operator[] ( uint index ) const"
 Returns a reference to the element at position \fIindex\fR in the key sequence. This can only be used to read an element.
 .SH RELATED FUNCTION DOCUMENTATION
-.SH "QDataStream & operator<< ( QDataStream & s, const QKeySequence & keysequence )"
+.SH "TQDataStream & operator<< ( TQDataStream & s, const QKeySequence & keysequence )"
 Writes the key sequence \fIkeysequence\fR to the stream \fIs\fR.
 .PP
-See also Format of the QDataStream operators.
-.SH "QDataStream & operator>> ( QDataStream & s, QKeySequence & keysequence )"
+See also Format of the TQDataStream operators.
+.SH "TQDataStream & operator>> ( TQDataStream & s, QKeySequence & keysequence )"
 Reads a key sequence from the stream \fIs\fR into the key sequence \fIkeysequence\fR.
 .PP
-See also Format of the QDataStream operators.
+See also Format of the TQDataStream operators.
 
 .SH "SEE ALSO"
 .BR http://doc.trolltech.com/ntqkeysequence.html

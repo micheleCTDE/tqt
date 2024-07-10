@@ -44,7 +44,7 @@
 #include <ntqlistview.h>
 #include <ntqheader.h>
 #include <tqtextbrowser.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <ntqaccel.h>
 #include <ntqmetaobject.h>
 #include <ntqpainter.h>

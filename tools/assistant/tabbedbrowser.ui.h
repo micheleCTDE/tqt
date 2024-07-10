@@ -7,7 +7,7 @@
 ** place of a destructor.
 *****************************************************************************/
 
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 #include <tqtoolbutton.h>
 #include <ntqpixmap.h>
 #include <tqiconset.h>

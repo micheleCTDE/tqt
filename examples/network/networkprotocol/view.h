@@ -12,7 +12,7 @@
 
 #include <ntqvbox.h>
 #include <tqcstring.h>
-#include <ntqurloperator.h>
+#include <tqurloperator.h>
 
 class TQMultiLineEdit;
 

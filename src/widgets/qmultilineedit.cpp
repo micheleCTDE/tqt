@@ -43,7 +43,7 @@
 #include "ntqpainter.h"
 #include "ntqscrollbar.h"
 #include "ntqcursor.h"
-#include "ntqclipboard.h"
+#include "tqclipboard.h"
 #include "ntqpixmap.h"
 #include "tqregexp.h"
 #include "ntqapplication.h"

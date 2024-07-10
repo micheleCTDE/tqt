@@ -33,7 +33,7 @@
 
 #include <ntqapplication.h>
 #include <tqcstring.h>
-#include <ntqdatastream.h>
+#include <tqdatastream.h>
 #include <tqdragobject.h>
 #include <ntqlineedit.h>
 #include <tqobjectlist.h>

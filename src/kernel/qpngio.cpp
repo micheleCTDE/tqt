@@ -43,7 +43,7 @@
 #ifndef TQT_NO_IMAGEIO_PNG
 
 #include "ntqasyncimageio.h"
-#include "ntqiodevice.h"
+#include "tqiodevice.h"
 
 #include <png.h>
 #if PNG_LIBPNG_VER>=10500

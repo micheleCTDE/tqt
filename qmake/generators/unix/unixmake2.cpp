@@ -40,8 +40,8 @@
 #include "option.h"
 #include "meta.h"
 #include <tqregexp.h>
-#include <ntqfile.h>
-#include <ntqdir.h>
+#include <tqfile.h>
+#include <tqdir.h>
 #include <time.h>
 
 TQString mkdir_p_asstring(const TQString &dir);

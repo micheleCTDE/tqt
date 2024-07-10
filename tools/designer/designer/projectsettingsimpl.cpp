@@ -44,7 +44,7 @@
 #include <ntqlineedit.h>
 #include <tqtextedit.h>
 #include <ntqcheckbox.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <ntqcombobox.h>
 #include <tqobjectlist.h>
 #include <ntqheader.h>

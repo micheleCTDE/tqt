@@ -50,7 +50,7 @@
 #include "ntqdrawutil.h"
 #include "ntqfontmetrics.h"
 #include "ntqpixmap.h"
-#include "ntqclipboard.h"
+#include "tqclipboard.h"
 #include "ntqapplication.h"
 #include "ntqvalidator.h"
 #include "tqdragobject.h"

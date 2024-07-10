@@ -353,26 +353,26 @@ the next session. You can do this by using the streaming operators
 for TQMainWindow.
 <p> To save the layout and positions of all the dock windows do this:
 <p> <pre>
-    <a href="ntqfile.html">TQFile</a> file( filename );
-    if ( file.<a href="ntqfile.html#open">open</a>( <a href="ntqfile.html#open">IO_WriteOnly</a> ) ) {
+    <a href="tqfile.html">TQFile</a> file( filename );
+    if ( file.<a href="tqfile.html#open">open</a>( <a href="tqfile.html#open">IO_WriteOnly</a> ) ) {
         <a href="tqtextstream.html">TQTextStream</a> stream( &amp;file );
         stream &lt;&lt; *mainWindow;
-        file.<a href="ntqfile.html#close">close</a>();
+        file.<a href="tqfile.html#close">close</a>();
     }
     </pre>
  
 <p> To restore the dock window positions and sizes (normally when the
 application is next started), do following:
 <p> <pre>
-    <a href="ntqfile.html">TQFile</a> file( filename );
-    if ( file.<a href="ntqfile.html#open">open</a>( <a href="ntqfile.html#open">IO_ReadOnly</a> ) ) {
+    <a href="tqfile.html">TQFile</a> file( filename );
+    if ( file.<a href="tqfile.html#open">open</a>( <a href="tqfile.html#open">IO_ReadOnly</a> ) ) {
         <a href="tqtextstream.html">TQTextStream</a> stream( &amp;file );
         stream &gt;&gt; *mainWindow;
-        file.<a href="ntqfile.html#close">close</a>();
+        file.<a href="tqfile.html#close">close</a>();
     }
     </pre>
  
-<p> The <a href="ntqsettings.html">TQSettings</a> class can be used in conjunction with the streaming
+<p> The <a href="tqsettings.html">TQSettings</a> class can be used in conjunction with the streaming
 operators to store the application's settings.
 <p> TQMainWindow's management of dock windows and toolbars is done
 transparently behind-the-scenes by <a href="ntqdockarea.html">TQDockArea</a>.
@@ -926,7 +926,7 @@ and for connecting to the main window's widget's
 
 <p> Writes the layout (sizes and positions) of the dock windows in the
 dock areas of the TQMainWindow <em>mainWindow</em>, including <a href="ntqt.html#Dock-enum">Minimized</a> and <a href="ntqt.html#Dock-enum">TornOff</a> dock windows, to the text stream <em>ts</em>.
-<p> This can be used, for example, in conjunction with <a href="ntqsettings.html">TQSettings</a> to
+<p> This can be used, for example, in conjunction with <a href="tqsettings.html">TQSettings</a> to
 save the user's layout when the \mainWindow receives a closeEvent.
 <p> <p>See also <a href="#operator-gt-gt">operator&gt;&gt;</a>() and <a href="tqwidget.html#closeEvent">closeEvent</a>().
 
@@ -939,7 +939,7 @@ dock areas of the TQMainWindow <em>mainWindow</em> from the text stream,
 Restores the dock windows and dock areas to these sizes and
 positions. The layout information must be in the format produced
 by <a href="#operator-lt-lt">operator&lt;&lt;</a>().
-<p> This can be used, for example, in conjunction with <a href="ntqsettings.html">TQSettings</a> to
+<p> This can be used, for example, in conjunction with <a href="tqsettings.html">TQSettings</a> to
 restore the user's layout.
 <p> <p>See also <a href="#operator-lt-lt">operator&lt;&lt;</a>().
 

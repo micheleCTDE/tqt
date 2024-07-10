@@ -9,9 +9,9 @@
 
 #include "dirview.h"
 
-#include <ntqdir.h>
-#include <ntqfile.h>
-#include <ntqfileinfo.h>
+#include <tqdir.h>
+#include <tqfile.h>
+#include <tqfileinfo.h>
 #include <ntqpixmap.h>
 #include <ntqevent.h>
 #include <ntqpoint.h>

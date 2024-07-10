@@ -39,7 +39,7 @@
 #include <tqtimer.h>
 #include <tqtextcodec.h>
 #include <ntqtranslator.h>
-#include <ntqsettings.h>
+#include <tqsettings.h>
 #include <ntqsplashscreen.h>
 
 int main( int argc, char **argv )

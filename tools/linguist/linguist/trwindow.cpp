@@ -53,9 +53,9 @@
 #include <tqdict.h>
 #include <ntqdockarea.h>
 #include <ntqdockwindow.h>
-#include <ntqfile.h>
-#include <ntqfiledialog.h>
-#include <ntqfileinfo.h>
+#include <tqfile.h>
+#include <tqfiledialog.h>
+#include <tqfileinfo.h>
 #include <ntqheader.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
@@ -63,11 +63,11 @@
 #include <ntqmessagebox.h>
 #include <tqpopupmenu.h>
 #include <tqregexp.h>
-#include <ntqsettings.h>
+#include <tqsettings.h>
 #include <tqstatusbar.h>
 #include <tqtoolbar.h>
 #include <ntqwhatsthis.h>
-#include <ntqprocess.h>
+#include <tqprocess.h>
 #include <ntqassistantclient.h>
 
 #include <stdlib.h>

@@ -424,7 +424,7 @@
     </message>
 </context>
 <context>
-    <name>QFileDialog</name>
+    <name>TQFileDialog</name>
     <message>
         <source>Copy or Move a File</source>
         <translation>Copiar ou Mover Arquivo</translation>
@@ -929,7 +929,7 @@ Verificar caminho e nome do arquivo.</translation>
     </message>
 </context>
 <context>
-    <name>QFtp</name>
+    <name>TQFtp</name>
     <message>
         <source>Host %1 found</source>
         <translation>Host %1 encontrado</translation>
@@ -1037,7 +1037,7 @@ Verificar caminho e nome do arquivo.</translation>
     </message>
 </context>
 <context>
-    <name>QHttp</name>
+    <name>TQHttp</name>
     <message>
         <source>Connection refused</source>
         <translation>Conexão recusada</translation>
@@ -1146,7 +1146,7 @@ Verificar caminho e nome do arquivo.</translation>
     </message>
 </context>
 <context>
-    <name>QLocalFs</name>
+    <name>TQLocalFs</name>
     <message>
         <source>Could not rename
 %1
@@ -1270,7 +1270,7 @@ para
     </message>
 </context>
 <context>
-    <name>QNetworkProtocol</name>
+    <name>TQNetworkProtocol</name>
     <message>
         <source>Operation stopped by the user</source>
         <translation>Operação interrompida pelo usuário</translation>
@@ -1697,7 +1697,7 @@ para
     </message>
 </context>
 <context>
-    <name>QUrlOperator</name>
+    <name>TQUrlOperator</name>
     <message>
         <source>The protocol `%1&apos; is not supported</source>
         <translation>Não há suporte para o protocolo `%1&apos;</translation>

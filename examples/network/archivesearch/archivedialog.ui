@@ -112,8 +112,8 @@
     </vbox>
 </widget>
 <includes>
-    <include location="global" impldecl="in declaration">ntqhttp.h</include>
-    <include location="global" impldecl="in declaration">ntqurl.h</include>
+    <include location="global" impldecl="in declaration">tqhttp.h</include>
+    <include location="global" impldecl="in declaration">tqurl.h</include>
     <include location="global" impldecl="in declaration">ntqmessagebox.h</include>
     <include location="global" impldecl="in declaration">ntqapplication.h</include>
     <include location="global" impldecl="in declaration">ntqcursor.h</include>

@@ -94,7 +94,7 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
 
 #include "biff.h"
 #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
-#include &lt;<a href="qfileinfo-h.html">ntqfileinfo.h</a>&gt;
+#include &lt;<a href="tqfileinfo-h.html">tqfileinfo.h</a>&gt;
 #include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
 
 #include &lt;unistd.h&gt;
@@ -106,15 +106,15 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
 <a name="f527"></a>Biff::Biff( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
     : <a href="tqwidget.html">TQWidget</a>( parent, name, WShowModal | WType_Dialog )
 {
-    <a href="ntqfileinfo.html">TQFileInfo</a> fi = TQString(getenv( "MAIL" ));
-<a name="x1955"></a>    if ( !fi.<a href="ntqfileinfo.html#exists">exists</a>() ) {
+    <a href="tqfileinfo.html">TQFileInfo</a> fi = TQString(getenv( "MAIL" ));
+<a name="x1955"></a>    if ( !fi.<a href="tqfileinfo.html#exists">exists</a>() ) {
         <a href="tqstring.html">TQString</a> s( "/var/spool/mail/" );
         s += getlogin();
-<a name="x1958"></a>        fi.<a href="ntqfileinfo.html#setFile">setFile</a>( s );
+<a name="x1958"></a>        fi.<a href="tqfileinfo.html#setFile">setFile</a>( s );
     }
 
-    if ( fi.<a href="ntqfileinfo.html#exists">exists</a>() ) {
-<a name="x1954"></a>        mailbox = fi.<a href="ntqfileinfo.html#absFilePath">absFilePath</a>();
+    if ( fi.<a href="tqfileinfo.html#exists">exists</a>() ) {
+<a name="x1954"></a>        mailbox = fi.<a href="tqfileinfo.html#absFilePath">absFilePath</a>();
         <a href="tqobject.html#startTimer">startTimer</a>( 1000 );
     }
 
@@ -126,18 +126,18 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
     noNewMail.loadFromData( nomail_bmp_data, nomail_bmp_len );
 
     gotMail = FALSE;
-<a name="x1956"></a>    lastModified = fi.<a href="ntqfileinfo.html#lastModified">lastModified</a>();
+<a name="x1956"></a>    lastModified = fi.<a href="tqfileinfo.html#lastModified">lastModified</a>();
 }
 
 
 <a name="x1959"></a>void Biff::<a href="tqobject.html#timerEvent">timerEvent</a>( <a href="tqtimerevent.html">TQTimerEvent</a> * )
 {
-    <a href="ntqfileinfo.html">TQFileInfo</a> fi( mailbox );
-    bool newState = ( fi.<a href="ntqfileinfo.html#lastModified">lastModified</a>() != lastModified &amp;&amp;
-<a name="x1957"></a>                      fi.<a href="ntqfileinfo.html#lastModified">lastModified</a>() &gt; fi.<a href="ntqfileinfo.html#lastRead">lastRead</a>() );
+    <a href="tqfileinfo.html">TQFileInfo</a> fi( mailbox );
+    bool newState = ( fi.<a href="tqfileinfo.html#lastModified">lastModified</a>() != lastModified &amp;&amp;
+<a name="x1957"></a>                      fi.<a href="tqfileinfo.html#lastModified">lastModified</a>() &gt; fi.<a href="tqfileinfo.html#lastRead">lastRead</a>() );
     if ( newState != gotMail ) {
         if ( gotMail )
-            lastModified = fi.<a href="ntqfileinfo.html#lastModified">lastModified</a>();
+            lastModified = fi.<a href="tqfileinfo.html#lastModified">lastModified</a>();
         gotMail = newState;
         <a href="tqwidget.html#repaint">repaint</a>( FALSE );
     }
@@ -155,8 +155,8 @@ void Biff::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="qpainteve
 
 <a name="x1960"></a>void Biff::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * )
 {
-    <a href="ntqfileinfo.html">TQFileInfo</a> fi( mailbox );
-    lastModified = fi.<a href="ntqfileinfo.html#lastModified">lastModified</a>();
+    <a href="tqfileinfo.html">TQFileInfo</a> fi( mailbox );
+    lastModified = fi.<a href="tqfileinfo.html#lastModified">lastModified</a>();
 }
 </pre>
 

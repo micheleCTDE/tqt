@@ -17,7 +17,7 @@
 #include <tqdatetime.h>
 #include <tqvaluevector.h>
 #include <tqregexp.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <sqlite3.h>
 #include <tqptrvector.h>
 #if !defined TQ_WS_WIN32

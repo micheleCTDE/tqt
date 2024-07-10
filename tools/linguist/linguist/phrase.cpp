@@ -35,7 +35,7 @@
 
 #include <ntqapplication.h>
 #include <tqcstring.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <ntqmessagebox.h>
 #include <tqregexp.h>
 #include <tqtextstream.h>

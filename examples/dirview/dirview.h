@@ -12,8 +12,8 @@
 
 #include <ntqlistview.h>
 #include <tqstring.h>
-#include <ntqfile.h>
-#include <ntqfileinfo.h>
+#include <tqfile.h>
+#include <tqfileinfo.h>
 #include <tqtimer.h>
 
 class TQWidget;

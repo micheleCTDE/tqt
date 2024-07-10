@@ -37,10 +37,10 @@
 #include "ui2uib.h"
 #endif
 #include <ntqapplication.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqstringlist.h>
 #include <tqdatetime.h>
-#include <ntqsettings.h>
+#include <tqsettings.h>
 #define NO_STATIC_COLORS
 #include <globaldefs.h>
 #include <stdio.h>

@@ -466,7 +466,7 @@
     </message>
 </context>
 <context>
-    <name>QFileDialog</name>
+    <name>TQFileDialog</name>
     <message>
         <source>Copy or Move a File</source>
         <translation>Datei kopieren oder verschieben</translation>
@@ -995,7 +995,7 @@ Datei wurde nicht gefunden.
     </message>
 </context>
 <context>
-    <name>QFtp</name>
+    <name>TQFtp</name>
     <message>
         <source>Host %1 found</source>
         <translation>Rechner %1 gefunden</translation>
@@ -1100,7 +1100,7 @@ Datei wurde nicht gefunden.
     </message>
 </context>
 <context>
-    <name>QFtpPI</name>
+    <name>TQFtpPI</name>
     <message>
         <source>Host %1 not found</source>
         <translation type="obsolete">Rechner %1 nicht gefunden</translation>
@@ -1122,7 +1122,7 @@ Datei wurde nicht gefunden.
     </message>
 </context>
 <context>
-    <name>QHttp</name>
+    <name>TQHttp</name>
     <message>
         <source>Connection refused</source>
         <translation>Verbindung verweigert</translation>
@@ -1239,7 +1239,7 @@ Datei wurde nicht gefunden.
     </message>
 </context>
 <context>
-    <name>QLocalFs</name>
+    <name>TQLocalFs</name>
     <message>
         <source>Could not rename
 %1
@@ -1367,7 +1367,7 @@ nach
     </message>
 </context>
 <context>
-    <name>QNetworkProtocol</name>
+    <name>TQNetworkProtocol</name>
     <message>
         <source>Operation stopped by the user</source>
         <translation>Operation von Benutzer angehalten</translation>
@@ -1794,7 +1794,7 @@ nach
     </message>
 </context>
 <context>
-    <name>QUrlOperator</name>
+    <name>TQUrlOperator</name>
     <message>
         <source>The protocol `%1&apos; is not supported</source>
         <translation>Das Protokoll `%1&apos; wird nicht unterstützt</translation>

@@ -35,7 +35,7 @@
 #include "parser.h"
 #include "widgetdatabase.h"
 #include "domtool.h"
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqstringlist.h>
 #include <tqdatetime.h>
 #define NO_STATIC_COLORS

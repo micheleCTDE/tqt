@@ -34,10 +34,10 @@
 #include <ntqapplication.h>
 #include <private/qpluginmanager_p.h>
 #include <tqstringlist.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <stdio.h>
 #include "filterinterface.h"
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 
 class Conv2ui {
 public:

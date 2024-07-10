@@ -125,7 +125,7 @@ private:
 *****************************************************************************/
 
 #include "structureparser.h"
-#include &lt;<a href="qfile-h.html">ntqfile.h</a>&gt;
+#include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
 #include &lt;<a href="tqxml-h.html">tqxml.h</a>&gt;
 #include &lt;<a href="qwindowdefs-h.html">ntqwindowdefs.h</a>&gt;
 
@@ -139,7 +139,7 @@ int main( int argc, char **argv )
     <a href="tqxmlsimplereader.html">TQXmlSimpleReader</a> reader;
 <a name="x1906"></a>    reader.<a href="tqxmlreader.html#setContentHandler">setContentHandler</a>( &amp;handler );
     for ( int i=1; i &lt; argc; i++ ) {
-        <a href="ntqfile.html">TQFile</a> xmlFile( argv[i] );
+        <a href="tqfile.html">TQFile</a> xmlFile( argv[i] );
         <a href="tqxmlinputsource.html">TQXmlInputSource</a> source( &amp;xmlFile );
 <a name="x1905"></a>        reader.<a href="tqxmlsimplereader.html#parse">parse</a>( source );
     }

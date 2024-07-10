@@ -8,9 +8,9 @@
 *****************************************************************************/
 
 #include "nntp.h"
-#include <ntqurlinfo.h>
+#include <tqurlinfo.h>
 #include <stdlib.h>
-#include <ntqurloperator.h>
+#include <tqurloperator.h>
 #include <tqstringlist.h>
 #include <tqregexp.h>
 

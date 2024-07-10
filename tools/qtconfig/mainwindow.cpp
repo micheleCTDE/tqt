@@ -47,10 +47,10 @@
 #include <ntqlistbox.h>
 #include <ntqspinbox.h>
 #include <ntqcheckbox.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <tqaction.h>
 #include <tqstatusbar.h>
-#include <ntqsettings.h>
+#include <tqsettings.h>
 #include <ntqmessagebox.h>
 #include <tqtextview.h>
 #include <tqstyle.h>

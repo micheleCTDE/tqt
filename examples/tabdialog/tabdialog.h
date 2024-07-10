@@ -12,7 +12,7 @@
 
 #include <ntqtabdialog.h>
 #include <tqstring.h>
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 
 class TabDialog : public TQTabDialog
 {

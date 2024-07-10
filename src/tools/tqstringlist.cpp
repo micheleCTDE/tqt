@@ -43,7 +43,7 @@
 #ifndef TQT_NO_STRINGLIST
 #include "tqregexp.h"
 #include "tqstrlist.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include "ntqtl.h"
 
 /*!

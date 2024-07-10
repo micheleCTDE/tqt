@@ -7,9 +7,9 @@
 #include <tqobject.h>
 #include <ntqpoint.h>
 #include <ntqrect.h>
-#include <ntqsignalslotimp.h>
+#include <tqsignalslotimp.h>
 #include <tqwidget.h>
-#include <ntqhttp.h>
+#include <tqhttp.h>
 #include <private/tqsqlextension_p.h>
 #include <tqsqlindex.h>
 #include <ntqtable.h>

@@ -10,8 +10,8 @@
 #include "smtp.h"
 
 #include <tqtextstream.h>
-#include <ntqsocket.h>
-#include <ntqdns.h>
+#include <tqsocket.h>
+#include <tqdns.h>
 #include <tqtimer.h>
 #include <ntqapplication.h>
 #include <ntqmessagebox.h>

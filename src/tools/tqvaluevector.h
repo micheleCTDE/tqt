@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "ntqtl.h"
 #include "ntqshared.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #endif // QT_H
 
 #ifndef TQT_NO_STL

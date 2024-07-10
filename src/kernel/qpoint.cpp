@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqpoint.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 
 
 /*!

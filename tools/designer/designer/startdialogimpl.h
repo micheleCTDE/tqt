@@ -38,7 +38,7 @@
 #include <ntqlistview.h>
 #include <tqstring.h>
 #include <tqstringlist.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <tqmap.h>
 
 #include "newformimpl.h"

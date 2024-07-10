@@ -41,7 +41,7 @@
 
 #include "tqstring.h"
 #include "tqregexp.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 
 #ifdef TQT_THREAD_SUPPORT
 #  include <private/tqmutexpool_p.h>

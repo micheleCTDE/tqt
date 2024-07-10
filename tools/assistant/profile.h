@@ -34,7 +34,7 @@
 #ifndef PROFILE_H
 #define PROFILE_H
 
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 #include <tqstring.h>
 #include <tqstringlist.h>
 #include <tqmap.h>

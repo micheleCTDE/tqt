@@ -38,8 +38,8 @@
 
 #include "property.h"
 #include "option.h"
-#include <ntqsettings.h>
-#include <ntqdir.h>
+#include <tqsettings.h>
+#include <tqdir.h>
 #include <tqmap.h>
 #include <tqstringlist.h>
 #include <stdio.h>

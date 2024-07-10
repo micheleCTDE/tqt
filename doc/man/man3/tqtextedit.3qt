@@ -567,7 +567,7 @@ Loading and saving text is achieved using setText() and text(), for example:
 .PP
 .nf
 .br
-    QFile file( fileName ); // Read the text from a file
+    TQFile file( fileName ); // Read the text from a file
 .br
     if ( file.open( IO_ReadOnly ) ) {
 .br
@@ -578,7 +578,7 @@ Loading and saving text is achieved using setText() and text(), for example:
     }
 .br
 .br
-    QFile file( fileName ); // Write the text to a file
+    TQFile file( fileName ); // Write the text to a file
 .br
     if ( file.open( IO_WriteOnly ) ) {
 .br
@@ -822,7 +822,7 @@ Returns the context of the text edit. The context is a path which the text edit'
 See also text.
 .PP
 Examples:
-.)l action/application.cpp, application/application.cpp, helpviewer/helpwindow.cpp, mdi/application.cpp, and qdir/qdir.cpp.
+.)l action/application.cpp, application/application.cpp, helpviewer/helpwindow.cpp, mdi/application.cpp, and tqdir/tqdir.cpp.
 .SH "void TQTextEdit::copy ()\fC [virtual slot]\fR"
 Copies any selected text (from selection 0) to the clipboard.
 .PP
@@ -1007,7 +1007,7 @@ Returns the TQMimeSourceFactory which is being used by this text edit.
 See also setMimeSourceFactory().
 .PP
 Examples:
-.)l action/application.cpp, application/application.cpp, helpviewer/helpwindow.cpp, mdi/application.cpp, and qdir/qdir.cpp.
+.)l action/application.cpp, application/application.cpp, helpviewer/helpwindow.cpp, mdi/application.cpp, and tqdir/tqdir.cpp.
 .SH "void TQTextEdit::modificationChanged ( bool m )\fC [signal]\fR"
 This signal is emitted when the modification status of the document has changed. If \fIm\fR is TRUE, the document was modified, otherwise the modification state has been reset to unmodified.
 .PP

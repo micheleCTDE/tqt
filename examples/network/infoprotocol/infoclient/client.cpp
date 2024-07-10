@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqsocket.h>
+#include <tqsocket.h>
 #include <ntqapplication.h>
 #include <tqtextedit.h>
 #include <ntqlineedit.h>

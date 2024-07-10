@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqtextstream.h"
-#include "ntqfile.h"
+#include "tqfile.h"
 #include "tqstring.h"
 #include "tqstringlist.h"
 #include "tqvaluevector.h"

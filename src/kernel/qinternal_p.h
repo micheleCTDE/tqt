@@ -57,7 +57,7 @@
 #include "ntqrect.h"
 #include "tqptrlist.h"
 #include "tqcstring.h"
-#include "ntqiodevice.h"
+#include "tqiodevice.h"
 #endif // QT_H
 
 class TQWidget;

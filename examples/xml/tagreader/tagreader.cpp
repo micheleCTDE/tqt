@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "structureparser.h"
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqxml.h>
 #include <ntqwindowdefs.h>
 

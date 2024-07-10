@@ -52,14 +52,14 @@
 #include "tqtextcodec.h"
 #include "tqsessionmanager.h"
 #include "tqdragobject.h"
-#include "ntqclipboard.h"
+#include "tqclipboard.h"
 #include "ntqcursor.h"
 #include "tqstyle.h"
 #include "tqstylefactory.h"
-#include "ntqfile.h"
+#include "tqfile.h"
 #include "ntqmessagebox.h"
-#include "ntqdir.h"
-#include "ntqfileinfo.h"
+#include "tqdir.h"
+#include "tqfileinfo.h"
 #ifdef TQ_WS_WIN
 #include "qinputcontext_p.h"
 #endif

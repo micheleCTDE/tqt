@@ -42,7 +42,7 @@
 #include "makefile.h"
 #include <ntqnamespace.h>
 #include <tqregexp.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <ctype.h>
@@ -53,7 +53,7 @@
 // for Borland, main is defined to qMain which breaks qmake
 #undef main
 #ifdef Q_OS_MAC
-// for qurl
+// for tqurl
 bool tqt_resolve_symlinks = FALSE;
 #endif
 

@@ -40,7 +40,7 @@
 
 #include "ntqregion.h"
 #include "ntqpointarray.h"
-#include "ntqbuffer.h"
+#include "tqbuffer.h"
 #include "tqimage.h"
 #include "tqbitmap.h"
 #include "qt_x11_p.h"

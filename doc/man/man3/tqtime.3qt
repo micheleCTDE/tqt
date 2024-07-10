@@ -106,10 +106,10 @@ All the functions in this class are reentrant when TQt is built with thread supp
 .SH RELATED FUNCTION DOCUMENTATION
 .in +1c
 .ti -1c
-.BI "QDataStream & \fBoperator<<\fR ( QDataStream & s, const TQTime & t )"
+.BI "TQDataStream & \fBoperator<<\fR ( TQDataStream & s, const TQTime & t )"
 .br
 .ti -1c
-.BI "QDataStream & \fBoperator>>\fR ( QDataStream & s, TQTime & t )"
+.BI "TQDataStream & \fBoperator>>\fR ( TQDataStream & s, TQTime & t )"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -337,14 +337,14 @@ If \fIf\fR is TQt::LocalDate, the string format depends on the locale settings o
 .PP
 If the time is an invalid time, then TQString::null will be returned.
 .SH RELATED FUNCTION DOCUMENTATION
-.SH "QDataStream & operator<< ( QDataStream & s, const TQTime & t )"
+.SH "TQDataStream & operator<< ( TQDataStream & s, const TQTime & t )"
 Writes time \fIt\fR to the stream \fIs\fR.
 .PP
-See also Format of the QDataStream operators.
-.SH "QDataStream & operator>> ( QDataStream & s, TQTime & t )"
+See also Format of the TQDataStream operators.
+.SH "TQDataStream & operator>> ( TQDataStream & s, TQTime & t )"
 Reads a time from the stream \fIs\fR into \fIt\fR.
 .PP
-See also Format of the QDataStream operators.
+See also Format of the TQDataStream operators.
 
 .SH "SEE ALSO"
 .BR http://doc.trolltech.com/tqtime.html

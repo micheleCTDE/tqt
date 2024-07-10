@@ -44,14 +44,14 @@
 #include "tqimage.h"
 #include "tqwidget.h"
 #include "ntqpainter.h"
-#include "ntqdatastream.h"
-#include "ntqbuffer.h"
+#include "tqdatastream.h"
+#include "tqbuffer.h"
 #include "tqobjectlist.h"
 #include "ntqapplication.h"
 #include <private/qinternal_p.h>
 #include "tqmime.h"
 #include "tqdragobject.h"
-#include "ntqfile.h"
+#include "tqfile.h"
 
 /*!
     \class TQPixmap ntqpixmap.h

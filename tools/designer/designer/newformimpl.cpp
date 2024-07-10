@@ -46,8 +46,8 @@
 
 #include <tqiconview.h>
 #include <ntqlabel.h>
-#include <ntqfileinfo.h>
-#include <ntqdir.h>
+#include <tqfileinfo.h>
+#include <tqdir.h>
 #include <ntqpushbutton.h>
 #include <stdlib.h>
 #include <ntqcombobox.h>

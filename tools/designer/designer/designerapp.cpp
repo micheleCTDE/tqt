@@ -36,9 +36,9 @@
 #include "mainwindow.h"
 #include "formwindow.h"
 
-#include <ntqfile.h>
-#include <ntqdir.h>
-#include <ntqsettings.h>
+#include <tqfile.h>
+#include <tqdir.h>
+#include <tqsettings.h>
 #include <ntqsplashscreen.h>
 
 #ifdef TQ_WS_WIN

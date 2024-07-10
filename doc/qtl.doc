@@ -341,7 +341,7 @@ All the containers we've mentioned can be serialized with the
 appropriate streaming operators. Here is an example.
 
 \code
-    QDataStream str(...);
+    TQDataStream str(...);
     TQValueList<QRect> list;
     // ... fill the list here
     str << list;

@@ -43,8 +43,8 @@
 #ifndef TQT_NO_TEXTSTREAM
 #include "tqtextcodec.h"
 #include "tqregexp.h"
-#include "ntqbuffer.h"
-#include "ntqfile.h"
+#include "tqbuffer.h"
+#include "tqfile.h"
 #include <stdio.h>
 #include <ctype.h>
 #include <stdlib.h>

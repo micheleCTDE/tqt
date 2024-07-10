@@ -54,8 +54,8 @@ Drag&Drop in a listview.
 
 #include &lt;<a href="qlistview-h.html">ntqlistview.h</a>&gt;
 #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
-#include &lt;<a href="qfile-h.html">ntqfile.h</a>&gt;
-#include &lt;<a href="qfileinfo-h.html">ntqfileinfo.h</a>&gt;
+#include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
+#include &lt;<a href="tqfileinfo-h.html">tqfileinfo.h</a>&gt;
 #include &lt;<a href="tqtimer-h.html">tqtimer.h</a>&gt;
 
 class TQWidget;
@@ -103,7 +103,7 @@ public:
     void setPixmap( <a href="ntqpixmap.html">TQPixmap</a> *p );
 
 private:
-    <a href="ntqfile.html">TQFile</a> f;
+    <a href="tqfile.html">TQFile</a> f;
     Directory * p;
     bool readable;
     bool showDirsOnly;
@@ -169,9 +169,9 @@ can be used in any other trees.
 
 #include "dirview.h"
 
-#include &lt;<a href="qdir-h.html">ntqdir.h</a>&gt;
-#include &lt;<a href="qfile-h.html">ntqfile.h</a>&gt;
-#include &lt;<a href="qfileinfo-h.html">ntqfileinfo.h</a>&gt;
+#include &lt;<a href="tqdir-h.html">tqdir.h</a>&gt;
+#include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
+#include &lt;<a href="tqfileinfo-h.html">tqfileinfo.h</a>&gt;
 #include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
 #include &lt;<a href="qevent-h.html">ntqevent.h</a>&gt;
 #include &lt;<a href="qpoint-h.html">ntqpoint.h</a>&gt;
@@ -358,33 +358,33 @@ Directory::Directory( <a href="ntqlistview.html">TQListView</a> * parent, const 
 
     if ( o &amp;&amp; !childCount() ) {
         <a href="tqstring.html">TQString</a> s( fullName() );
-        <a href="ntqdir.html">TQDir</a> thisDir( s );
-<a name="x1667"></a>        if ( !thisDir.<a href="ntqdir.html#isReadable">isReadable</a>() ) {
+        <a href="tqdir.html">TQDir</a> thisDir( s );
+<a name="x1667"></a>        if ( !thisDir.<a href="tqdir.html#isReadable">isReadable</a>() ) {
             readable = FALSE;
             <a href="qlistviewitem.html#setExpandable">setExpandable</a>( FALSE );
             return;
         }
 
         <a href="qlistviewitem.html#listView">listView</a>()-&gt;setUpdatesEnabled( FALSE );
-<a name="x1666"></a>        const TQFileInfoList * files = thisDir.<a href="ntqdir.html#entryInfoList">entryInfoList</a>();
+<a name="x1666"></a>        const TQFileInfoList * files = thisDir.<a href="tqdir.html#entryInfoList">entryInfoList</a>();
         if ( files ) {
             TQFileInfoListIterator it( *files );
-            <a href="ntqfileinfo.html">TQFileInfo</a> * fi;
+            <a href="tqfileinfo.html">TQFileInfo</a> * fi;
 <a name="x1694"></a>            while( (fi=it.<a href="qlistviewitemiterator.html#current">current</a>()) != 0 ) {
                 ++it;
-<a name="x1675"></a>                if ( fi-&gt;<a href="ntqfileinfo.html#fileName">fileName</a>() == "." || fi-&gt;<a href="ntqfileinfo.html#fileName">fileName</a>() == ".." )
+<a name="x1675"></a>                if ( fi-&gt;<a href="tqfileinfo.html#fileName">fileName</a>() == "." || fi-&gt;<a href="tqfileinfo.html#fileName">fileName</a>() == ".." )
                     ; // nothing
-<a name="x1678"></a>                else if ( fi-&gt;<a href="ntqfileinfo.html#isSymLink">isSymLink</a>() &amp;&amp; !showDirsOnly ) {
-                    FileItem *item = new FileItem( this, fi-&gt;<a href="ntqfileinfo.html#fileName">fileName</a>(),
+<a name="x1678"></a>                else if ( fi-&gt;<a href="tqfileinfo.html#isSymLink">isSymLink</a>() &amp;&amp; !showDirsOnly ) {
+                    FileItem *item = new FileItem( this, fi-&gt;<a href="tqfileinfo.html#fileName">fileName</a>(),
                                                      "Symbolic Link" );
                     item-&gt;<a href="qlistviewitem.html#setPixmap">setPixmap</a>( fileNormal );
                 }
-<a name="x1676"></a>                else if ( fi-&gt;<a href="ntqfileinfo.html#isDir">isDir</a>() )
-                    (void)new Directory( this, fi-&gt;<a href="ntqfileinfo.html#fileName">fileName</a>() );
+<a name="x1676"></a>                else if ( fi-&gt;<a href="tqfileinfo.html#isDir">isDir</a>() )
+                    (void)new Directory( this, fi-&gt;<a href="tqfileinfo.html#fileName">fileName</a>() );
                 else if ( !showDirsOnly ) {
                     FileItem *item
-                        = new FileItem( this, fi-&gt;<a href="ntqfileinfo.html#fileName">fileName</a>(),
-<a name="x1677"></a>                                             fi-&gt;<a href="ntqfileinfo.html#isFile">isFile</a>()?"File":"Special" );
+                        = new FileItem( this, fi-&gt;<a href="tqfileinfo.html#fileName">fileName</a>(),
+<a name="x1677"></a>                                             fi-&gt;<a href="tqfileinfo.html#isFile">isFile</a>()?"File":"Special" );
                     item-&gt;<a href="qlistviewitem.html#setPixmap">setPixmap</a>( fileNormal );
                 }
             }
@@ -578,11 +578,11 @@ static const int autoopenTime = 750;
         e-&gt;<a href="tqdragmoveevent.html#accept">accept</a>();
 
 <a name="x1699"></a>        for ( uint i = 0; i &lt; lst.<a href="tqptrlist.html#count">count</a>(); ++i ) {
-<a name="x1709"></a><a name="x1697"></a><a name="x1664"></a>            <a href="tqstring.html">TQString</a> filename = TQDir::<a href="ntqdir.html#convertSeparators">convertSeparators</a>(TQUriDrag::<a href="tquridrag.html#uriToLocalFile">uriToLocalFile</a>(lst.<a href="tqptrlist.html#at">at</a>(i)));
+<a name="x1709"></a><a name="x1697"></a><a name="x1664"></a>            <a href="tqstring.html">TQString</a> filename = TQDir::<a href="tqdir.html#convertSeparators">convertSeparators</a>(TQUriDrag::<a href="tquridrag.html#uriToLocalFile">uriToLocalFile</a>(lst.<a href="tqptrlist.html#at">at</a>(i)));
             str += filename + "\n";
         }
         str += TQString( "\nTo\n\n   %1" )
-            .arg( TQDir::<a href="ntqdir.html#convertSeparators">convertSeparators</a>(fullPath(item)) );
+            .arg( TQDir::<a href="tqdir.html#convertSeparators">convertSeparators</a>(fullPath(item)) );
 
 <a name="x1695"></a>        TQMessageBox::<a href="ntqmessagebox.html#information">information</a>( this, "Drop target", str, "Not implemented" );
     } else
@@ -602,8 +602,8 @@ TQString <a name="f481"></a>DirectoryView::fullPath(TQListViewItem* item)
     }
 #ifdef TQ_WS_WIN
 <a name="x1702"></a>        if (fullpath.<a href="tqstring.html#length">length</a>() &gt; 2 &amp;&amp; fullpath[1] != ':') {
-                <a href="ntqdir.html">TQDir</a> dir(fullpath);
-<a name="x1665"></a>                fullpath = dir.<a href="ntqdir.html#currentDirPath">currentDirPath</a>().left(2) + fullpath;
+                <a href="tqdir.html">TQDir</a> dir(fullpath);
+<a name="x1665"></a>                fullpath = dir.<a href="tqdir.html#currentDirPath">currentDirPath</a>().left(2) + fullpath;
         }
 #endif
 
@@ -633,7 +633,7 @@ TQString <a name="f481"></a>DirectoryView::fullPath(TQListViewItem* item)
         <a href="qlistviewitem.html">TQListViewItem</a> *item = itemAt( contentsToViewport(presspos) );
         if ( item ) {
             <a href="tqstring.html">TQString</a> source = fullPath(item);
-<a name="x1674"></a>            if ( TQFile::<a href="ntqfile.html#exists">exists</a>(source) ) {
+<a name="x1674"></a>            if ( TQFile::<a href="tqfile.html#exists">exists</a>(source) ) {
                 <a href="tquridrag.html">TQUriDrag</a>* ud = new <a href="tquridrag.html">TQUriDrag</a>(viewport());
 <a name="x1708"></a>                ud-&gt;<a href="tquridrag.html#setFileNames">setFileNames</a>( source );
 <a name="x1670"></a>                if ( ud-&gt;<a href="tqdragobject.html#drag">drag</a>() )
@@ -705,8 +705,8 @@ const TQPixmap *FileItem::<a href="qlistviewitem.html#pixmap">pixmap</a>( int i 
 *****************************************************************************/
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qfileinfo-h.html">ntqfileinfo.h</a>&gt;
-#include &lt;<a href="qdir-h.html">ntqdir.h</a>&gt;
+#include &lt;<a href="tqfileinfo-h.html">tqfileinfo.h</a>&gt;
+#include &lt;<a href="tqdir-h.html">tqdir.h</a>&gt;
 #include "dirview.h"
 
 int main( int argc, char ** argv )
@@ -719,12 +719,12 @@ int main( int argc, char ** argv )
     mw.<a href="ntqlistview.html#addColumn">addColumn</a>( "Type" );
 <a name="x1716"></a>    mw.<a href="ntqlistview.html#setTreeStepSize">setTreeStepSize</a>( 20 );
 
-<a name="x1712"></a>    const TQFileInfoList* roots = TQDir::<a href="ntqdir.html#drives">drives</a>();
+<a name="x1712"></a>    const TQFileInfoList* roots = TQDir::<a href="tqdir.html#drives">drives</a>();
     <a href="tqptrlistiterator.html">TQPtrListIterator</a>&lt;TQFileInfo&gt; i(*roots);
-    <a href="ntqfileinfo.html">TQFileInfo</a>* fi;
+    <a href="tqfileinfo.html">TQFileInfo</a>* fi;
     while ( (fi = *i) ) {
         ++i;
-<a name="x1713"></a>        Directory * root = new Directory( &amp;mw, fi-&gt;<a href="ntqfileinfo.html#filePath">filePath</a>() );
+<a name="x1713"></a>        Directory * root = new Directory( &amp;mw, fi-&gt;<a href="tqfileinfo.html#filePath">filePath</a>() );
         if ( roots-&gt;count() &lt;= 1 )
 <a name="x1718"></a>            root-&gt;<a href="qlistviewitem.html#setOpen">setOpen</a>( TRUE ); // be interesting
     }

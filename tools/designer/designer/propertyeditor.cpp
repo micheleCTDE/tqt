@@ -80,7 +80,7 @@
 #include <tqtimer.h>
 #include <tqdragobject.h>
 #include <tqdom.h>
-#include <ntqprocess.h>
+#include <tqprocess.h>
 #include <tqstyle.h>
 #include <tqdatetimeedit.h>
 #include <ntqassistantclient.h>

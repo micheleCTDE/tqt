@@ -40,7 +40,7 @@
 
 #include "ntqglist.h"
 #include "ntqgvector.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include "tqvaluelist.h"
 
 #if defined(TQT_THREAD_SUPPORT)

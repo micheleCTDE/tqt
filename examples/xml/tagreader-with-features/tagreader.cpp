@@ -9,7 +9,7 @@
 
 #include "structureparser.h"
 #include <ntqapplication.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqxml.h>
 #include <ntqlistview.h>
 #include <ntqgrid.h>

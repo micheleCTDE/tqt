@@ -159,10 +159,10 @@ Inherited by TQObjectList and TQStrList.
 .BI "virtual int \fBcompareItems\fR ( TQPtrCollection::Item item1, TQPtrCollection::Item item2 )"
 .br
 .ti -1c
-.BI "virtual QDataStream & \fBread\fR ( QDataStream & s, TQPtrCollection::Item & item )"
+.BI "virtual TQDataStream & \fBread\fR ( TQDataStream & s, TQPtrCollection::Item & item )"
 .br
 .ti -1c
-.BI "virtual QDataStream & \fBwrite\fR ( QDataStream & s, TQPtrCollection::Item item ) const"
+.BI "virtual TQDataStream & \fBwrite\fR ( TQDataStream & s, TQPtrCollection::Item item ) const"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -511,7 +511,7 @@ Returns a pointer to the item preceding the current item. Returns 0 if the curre
 Makes the preceding item current. If the current item before this function call was the first item, the current item will be set to 0. If the current item was 0, this function does nothing.
 .PP
 See also first(), last(), next(), and current().
-.SH "QDataStream & TQPtrList::read ( QDataStream & s, TQPtrCollection::Item & item )\fC [virtual protected]\fR"
+.SH "TQDataStream & TQPtrList::read ( TQDataStream & s, TQPtrCollection::Item & item )\fC [virtual protected]\fR"
 Reads a list item from the stream \fIs\fR and returns a reference to the stream.
 .PP
 The default implementation sets \fIitem\fR to 0.
@@ -683,7 +683,7 @@ See also removeNode() and currentNode().
 Stores all list items in the vector \fIvec\fR.
 .PP
 The vector must be of the same item type, otherwise the result will be undefined.
-.SH "QDataStream & TQPtrList::write ( QDataStream & s, TQPtrCollection::Item item ) const\fC [virtual protected]\fR"
+.SH "TQDataStream & TQPtrList::write ( TQDataStream & s, TQPtrCollection::Item item ) const\fC [virtual protected]\fR"
 Writes a list item, \fIitem\fR to the stream \fIs\fR and returns a reference to the stream.
 .PP
 The default implementation does nothing.

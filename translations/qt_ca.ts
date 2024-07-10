@@ -423,7 +423,7 @@
     </message>
   </context>
   <context>
-    <name>QFileDialog</name>
+    <name>TQFileDialog</name>
     <message>
       <source>Copy or Move a File</source>
       <translation>Copia o mou un fitxer</translation>
@@ -928,7 +928,7 @@ Comprova la ruta i el nom de fitxer.</translation>
     </message>
   </context>
   <context>
-    <name>QFtp</name>
+    <name>TQFtp</name>
     <message>
       <source>Host %1 found</source>
       <translation>Màtquina %1 trobada</translation>
@@ -1036,7 +1036,7 @@ Comprova la ruta i el nom de fitxer.</translation>
     </message>
   </context>
   <context>
-    <name>QHttp</name>
+    <name>TQHttp</name>
     <message>
       <source>Connection refused</source>
       <translation>S'ha refusat la connexió</translation>
@@ -1145,7 +1145,7 @@ Comprova la ruta i el nom de fitxer.</translation>
     </message>
   </context>
   <context>
-    <name>QLocalFs</name>
+    <name>TQLocalFs</name>
     <message>
       <source>Could not rename
 %1
@@ -1276,7 +1276,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QNetworkProtocol</name>
+    <name>TQNetworkProtocol</name>
     <message>
       <source>Operation stopped by the user</source>
       <translation>L'usuari ha aturat l'operació</translation>
@@ -1703,7 +1703,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QUrlOperator</name>
+    <name>TQUrlOperator</name>
     <message>
       <source>The protocol `%1' is not supported</source>
       <translation>El protocol '%1' no està suportat</translation>

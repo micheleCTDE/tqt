@@ -10,9 +10,9 @@
 #include <ntqapplication.h>
 #include <ntqcursor.h>
 #include <ntqeventloop.h>
-#include <ntqfile.h>
-#include <ntqfiledialog.h>
-#include <ntqfileinfo.h>
+#include <tqfile.h>
+#include <tqfiledialog.h>
+#include <tqfileinfo.h>
 #include <ntqlineedit.h>
 #include <ntqmessagebox.h>
 #include <ntqpushbutton.h>

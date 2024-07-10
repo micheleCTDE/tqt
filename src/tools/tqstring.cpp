@@ -52,7 +52,7 @@
 
 #include "tqstring.h"
 #include "tqregexp.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #ifndef TQT_NO_TEXTCODEC
 #include "tqtextcodec.h"
 #endif

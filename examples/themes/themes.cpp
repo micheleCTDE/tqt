@@ -27,7 +27,7 @@
 #include <ntqfont.h>
 #include <tqstylefactory.h>
 #include <tqaction.h>
-#include <ntqsignalmapper.h>
+#include <tqsignalmapper.h>
 #include <tqdict.h>
 
 Themes::Themes( TQWidget *parent, const char *name, WFlags f )

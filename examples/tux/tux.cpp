@@ -3,7 +3,7 @@
 #include <tqimage.h>
 #include <ntqpixmap.h>
 #include <tqbitmap.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 
 #include <stdlib.h>
 

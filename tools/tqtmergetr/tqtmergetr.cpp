@@ -31,8 +31,8 @@
 **
 **********************************************************************/
 
-#include <ntqfile.h>
-#include <ntqbuffer.h>
+#include <tqfile.h>
+#include <tqbuffer.h>
 #include <tqtextstream.h>
 
 #include <stdio.h>

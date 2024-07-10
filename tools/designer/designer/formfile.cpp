@@ -42,7 +42,7 @@
 #include "resource.h"
 #include "workspace.h"
 #include <ntqmessagebox.h>
-#include <ntqfile.h>
+#include <tqfile.h>
 #include <tqstatusbar.h>
 #include "propertyeditor.h"
 #include <tqworkspace.h>

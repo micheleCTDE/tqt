@@ -158,7 +158,7 @@ with each type of plugin in a subdirectory for that type, e.g. \c
 styles. If you want your applications to use plugins and you don't
 want to use the standard plugins path, have your installation process
 determine the path you want to use for the plugins, and save the path,
-e.g. using QSettings, for the application to read when it runs. The
+e.g. using TQSettings, for the application to read when it runs. The
 application can then call QApplication::addLibraryPath() with this
 path and your plugins will be available to the application. Note that
 the final part of the path, i.e. \c styles, \c widgets, etc., cannot

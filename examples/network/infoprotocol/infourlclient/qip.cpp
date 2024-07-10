@@ -7,9 +7,9 @@
 **
 *****************************************************************************/
 
-#include <ntqsocket.h>
-#include <ntqurlinfo.h>
-#include <ntqurloperator.h>
+#include <tqsocket.h>
+#include <tqurlinfo.h>
+#include <tqurloperator.h>
 #include <tqtextstream.h>
 
 #include "qip.h"

@@ -40,7 +40,7 @@
 
 #define	 TQRECT_C
 #include "ntqrect.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 
 /*!
     \class TQRect

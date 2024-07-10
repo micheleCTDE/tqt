@@ -148,13 +148,13 @@ private slots:
 #include "showimg.h"
 #include "imagetexteditor.h"
 #include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
-#include &lt;<a href="qfiledialog-h.html">ntqfiledialog.h</a>&gt;
+#include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
 #include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qclipboard-h.html">ntqclipboard.h</a>&gt;
+#include &lt;<a href="tqclipboard-h.html">tqclipboard.h</a>&gt;
 
 
 /*
@@ -426,7 +426,7 @@ void <a name="f408"></a>ImageViewer::updateStatus()
 void <a name="f409"></a>ImageViewer::saveImage( int item )
 {
 <a name="x1332"></a>    const char* fmt = saveimage-&gt;<a href="tqmenudata.html#text">text</a>(item);
-<a name="x1319"></a>    <a href="tqstring.html">TQString</a> savefilename = TQFileDialog::<a href="ntqfiledialog.html#getSaveFileName">getSaveFileName</a>(TQString::null, <a href="tqstring.html#TQString-null">TQString::null</a>,
+<a name="x1319"></a>    <a href="tqstring.html">TQString</a> savefilename = TQFileDialog::<a href="tqfiledialog.html#getSaveFileName">getSaveFileName</a>(TQString::null, <a href="tqstring.html#TQString-null">TQString::null</a>,
                                         this, filename);
     if ( !savefilename.<a href="tqstring.html#isEmpty">isEmpty</a>() )
         if ( !image.save( savefilename, fmt ) )
@@ -439,7 +439,7 @@ void <a name="f409"></a>ImageViewer::saveImage( int item )
 void <a name="f410"></a>ImageViewer::savePixmap( int item )
 {
     const char* fmt = savepixmap-&gt;<a href="tqmenudata.html#text">text</a>(item);
-    <a href="tqstring.html">TQString</a> savefilename = TQFileDialog::<a href="ntqfiledialog.html#getSaveFileName">getSaveFileName</a>(TQString::null,
+    <a href="tqstring.html">TQString</a> savefilename = TQFileDialog::<a href="tqfiledialog.html#getSaveFileName">getSaveFileName</a>(TQString::null,
                                         TQString::null, this, filename);
     if ( !savefilename.<a href="tqstring.html#isEmpty">isEmpty</a>() )
         if ( !pmScaled.save( savefilename, fmt ) )
@@ -459,7 +459,7 @@ void <a name="f411"></a>ImageViewer::newWindow()
 */
 void <a name="f412"></a>ImageViewer::openFile()
 {
-<a name="x1318"></a>    <a href="tqstring.html">TQString</a> newfilename = TQFileDialog::<a href="ntqfiledialog.html#getOpenFileName">getOpenFileName</a>( TQString::null,
+<a name="x1318"></a>    <a href="tqstring.html">TQString</a> newfilename = TQFileDialog::<a href="tqfiledialog.html#getOpenFileName">getOpenFileName</a>( TQString::null,
                                                         TQString::null,
                                                         this );
     if ( !newfilename.<a href="tqstring.html#isEmpty">isEmpty</a>() ) {
@@ -846,7 +846,7 @@ int main( int argc, char **argv )
     <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
 
     ImageIconProvider iip;
-<a name="x1362"></a>    TQFileDialog::<a href="ntqfiledialog.html#setIconProvider">setIconProvider</a>( &amp;iip );
+<a name="x1362"></a>    TQFileDialog::<a href="tqfiledialog.html#setIconProvider">setIconProvider</a>( &amp;iip );
 
     if ( argc &lt;= 1 ) {
         // Create a window which looks after its own existence.

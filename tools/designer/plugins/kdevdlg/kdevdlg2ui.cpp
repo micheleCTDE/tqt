@@ -33,7 +33,7 @@
 **********************************************************************/
 
 #include "kdevdlg2ui.h"
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <tqstring.h>
 #include <tqptrstack.h>
 

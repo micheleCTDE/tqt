@@ -35,7 +35,7 @@
 #include <ntqapplication.h>
 #include <ntqfont.h>
 #include <ntqcolor.h>
-#include <ntqsettings.h>
+#include <tqsettings.h>
 
 TQMap<TQString, ConfigStyle> Config::defaultStyles()
 {

@@ -3,7 +3,7 @@
 #include "maindialog.h"
 #include "ipcserver.h"
 
-#include <ntqsocket.h>
+#include <tqsocket.h>
 #include <ntqlabel.h>
 
 static const TQ_UINT16 ipcPort = 54923;

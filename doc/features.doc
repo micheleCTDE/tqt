@@ -109,7 +109,7 @@ The available options are:
      \i Drag-and-drop data between applications (\l TQDragObject)
      \i TQT_NO_MIME
 \row \i TQT_NO_CLIPBOARD
-     \i Cut-and-paste data between applications (\l QClipboard)
+     \i Cut-and-paste data between applications (\l TQClipboard)
      \i TQT_NO_MIME
 
 \header \i31 Sound
@@ -125,7 +125,7 @@ The available options are:
 \header \i31 Networking
 \row \i TQT_NO_NETWORKPROTOCOL
      \i Abstract multi-protocol data retrieval,
-	with local file retrieval included (\l QNetworkProtocol)
+	with local file retrieval included (\l TQNetworkProtocol)
      \i &nbsp;
 \row \i TQT_NO_NETWORKPROTOCOL_FTP
      \i FTP-protocol data retrieval.
@@ -207,7 +207,7 @@ The available options are:
      \i Disabling this disables all common dialogs \l TQWidget.
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_FILEDIALOG
-     \i The file selection dialog (\l QFileDialog)
+     \i The file selection dialog (\l TQFileDialog)
      \i TQT_NO_DIALOGS, TQT_NO_NETWORKPROTOCOL, TQT_NO_LISTVIEW
 \row \i TQT_NO_FONTDIALOG
      \i The font selection dialog (\l QFontDialog)

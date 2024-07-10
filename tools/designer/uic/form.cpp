@@ -37,9 +37,9 @@
 #include "domtool.h"
 #include <tqstringlist.h>
 #include <tqvaluelist.h>
-#include <ntqfile.h>
-#include <ntqfileinfo.h>
-#include <ntqdir.h>
+#include <tqfile.h>
+#include <tqfileinfo.h>
+#include <tqdir.h>
 #include <tqregexp.h>
 #define NO_STATIC_COLORS
 #include <globaldefs.h>

@@ -38,15 +38,15 @@
 #include "config.h"
 
 #include <ntqapplication.h>
-#include <ntqclipboard.h>
-#include <ntqurl.h>
+#include <tqclipboard.h>
+#include <tqurl.h>
 #include <ntqmessagebox.h>
-#include <ntqdir.h>
-#include <ntqfile.h>
-#include <ntqprocess.h>
+#include <tqdir.h>
+#include <tqfile.h>
+#include <tqprocess.h>
 #include <tqpopupmenu.h>
 #include <tqaction.h>
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 #include <ntqevent.h>
 #include <tqtextstream.h>
 #include <tqtextcodec.h>

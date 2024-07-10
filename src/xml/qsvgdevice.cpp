@@ -42,7 +42,7 @@
 
 #include "ntqpainter.h"
 #include "ntqpaintdevicemetrics.h"
-#include "ntqfile.h"
+#include "tqfile.h"
 #include "tqmap.h"
 #include "tqregexp.h"
 #include "tqvaluelist.h"

@@ -39,7 +39,7 @@
 #include "mingw_make.h"
 #include "option.h"
 #include <tqregexp.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 #include <stdlib.h>
 #include <time.h>
 

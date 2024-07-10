@@ -539,7 +539,7 @@
     </message>
 </context>
 <context>
-    <name>QFile</name>
+    <name>TQFile</name>
     <message>
         <source>Unknown error</source>
         <translation>Неизвестная ошибка</translation>
@@ -570,7 +570,7 @@
     </message>
 </context>
 <context>
-    <name>QFileDialog</name>
+    <name>TQFileDialog</name>
     <message>
         <source>Copy or Move a File</source>
         <translation>Копировать или переместить файл</translation>
@@ -1127,7 +1127,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QFtp</name>
+    <name>TQFtp</name>
     <message>
         <source>Host %1 found</source>
         <translation>Обнаружен узел %1</translation>
@@ -1235,7 +1235,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QHttp</name>
+    <name>TQHttp</name>
     <message>
         <source>Connection refused</source>
         <translation>Отказано в соединении</translation>
@@ -1344,7 +1344,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QLocalFs</name>
+    <name>TQLocalFs</name>
     <message>
         <source>Could not rename
 %1
@@ -1480,7 +1480,7 @@ to
     </message>
 </context>
 <context>
-    <name>QNetworkProtocol</name>
+    <name>TQNetworkProtocol</name>
     <message>
         <source>Operation stopped by the user</source>
         <translation>Операция прервана пользователем</translation>
@@ -1918,7 +1918,7 @@ to
     </message>
 </context>
 <context>
-    <name>QUrlOperator</name>
+    <name>TQUrlOperator</name>
     <message>
         <source>The protocol `%1&apos; is not supported</source>
         <translation>Протокол `%1&apos; не поддерживается</translation>

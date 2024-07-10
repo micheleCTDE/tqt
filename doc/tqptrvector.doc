@@ -399,7 +399,7 @@
 */
 
 /*!
-    \fn QDataStream& TQPtrVector::read( QDataStream &s,
+    \fn TQDataStream& TQPtrVector::read( TQDataStream &s,
 					TQPtrCollection::Item &item )
 
     Reads a vector item, \a item, from the stream \a s and returns a
@@ -411,7 +411,7 @@
 */
 
 /*!
-    \fn QDataStream& TQPtrVector::write( QDataStream &s,
+    \fn TQDataStream& TQPtrVector::write( TQDataStream &s,
 					TQPtrCollection::Item item ) const
 
     Writes a vector item, \a item, to the stream \a s and returns a

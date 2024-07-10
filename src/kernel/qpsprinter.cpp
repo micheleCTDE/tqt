@@ -64,11 +64,11 @@
 #include "tqstring.h"
 #include "tqdict.h"
 #include "tqmemarray.h"
-#include "ntqfile.h"
-#include "ntqbuffer.h"
+#include "tqfile.h"
+#include "tqbuffer.h"
 #include "tqintdict.h"
 #include "tqtextcodec.h"
-#include "ntqsettings.h"
+#include "tqsettings.h"
 #include "tqmap.h"
 #include "ntqfontdatabase.h"
 #include "tqregexp.h"
@@ -5155,7 +5155,7 @@ TQPSPrinterPrivate::TQPSPrinterPrivate( TQPrinter *prt, int filedes )
     scriptUsed = -1;
 
 #ifdef TQ_WS_X11
-    // append qsettings fontpath
+    // append tqsettings fontpath
     TQSettings settings;
     embedFonts = settings.readBoolEntry( "/qt/embedFonts", TRUE );
 
@@ -5207,7 +5207,7 @@ TQPSPrinterPrivate::TQPSPrinterPrivate( TQPrinter *prt, int filedes )
     }
     XFreeFontPath(font_path);
 
-    // append qsettings fontpath
+    // append tqsettings fontpath
     TQStringList fp = settings.readListEntry( "/qt/fontPath", ':' );
     if ( !fp.isEmpty() )
         fontpath += fp;

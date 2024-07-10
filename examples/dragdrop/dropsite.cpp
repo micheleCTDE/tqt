@@ -17,7 +17,7 @@
 #include <ntqpixmap.h>
 #include <tqdragobject.h>
 #include <tqimage.h>
-#include <ntqdir.h>
+#include <tqdir.h>
 
 
 DropSite::DropSite( TQWidget * parent, const char * name )

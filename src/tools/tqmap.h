@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "ntqglobal.h"
 #include "ntqshared.h"
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include "tqpair.h"
 #include "tqvaluelist.h"
 #endif // QT_H

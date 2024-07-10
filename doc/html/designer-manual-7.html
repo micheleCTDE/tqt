@@ -209,9 +209,9 @@ DBFILE   = vcr.db
     {
         <a href="tqstring.html">TQString</a> fn;
         if ( mode() == File )
-            fn = TQFileDialog::<a href="ntqfiledialog.html#getOpenFileName">getOpenFileName</a>( lineEdit-&gt;<a href="ntqlineedit.html#text">text</a>(), TQString::null, this );
+            fn = TQFileDialog::<a href="tqfiledialog.html#getOpenFileName">getOpenFileName</a>( lineEdit-&gt;<a href="ntqlineedit.html#text">text</a>(), TQString::null, this );
         else
-            fn = TQFileDialog::<a href="ntqfiledialog.html#getExistingDirectory">getExistingDirectory</a>( lineEdit-&gt;<a href="ntqlineedit.html#text">text</a>(),this );
+            fn = TQFileDialog::<a href="tqfiledialog.html#getExistingDirectory">getExistingDirectory</a>( lineEdit-&gt;<a href="ntqlineedit.html#text">text</a>(),this );
 
         if ( !fn.<a href="tqstring.html#isEmpty">isEmpty</a>() ) {
             lineEdit-&gt;<a href="ntqlineedit.html#setText">setText</a>( fn );

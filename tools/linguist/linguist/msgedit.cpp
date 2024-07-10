@@ -44,7 +44,7 @@
 
 #include <ntqapplication.h>
 #include <ntqcheckbox.h>
-#include <ntqclipboard.h>
+#include <tqclipboard.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
 #include <tqtextedit.h>

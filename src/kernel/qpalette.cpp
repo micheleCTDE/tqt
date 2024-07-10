@@ -41,7 +41,7 @@
 #include "ntqpalette.h"
 
 #ifndef TQT_NO_PALETTE
-#include "ntqdatastream.h"
+#include "tqdatastream.h"
 #include "ntqcleanuphandler.h"
 
 /*****************************************************************************

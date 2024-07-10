@@ -19,9 +19,9 @@
 #include <ntqfontdatabase.h>
 #include <ntqcombobox.h>
 #include <ntqlineedit.h>
-#include <ntqfileinfo.h>
-#include <ntqfile.h>
-#include <ntqfiledialog.h>
+#include <tqfileinfo.h>
+#include <tqfile.h>
+#include <tqfiledialog.h>
 #include <ntqprinter.h>
 #include <ntqpaintdevicemetrics.h>
 #include <ntqsimplerichtext.h>

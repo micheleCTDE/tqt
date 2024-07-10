@@ -88,7 +88,7 @@
     \omit
     \i \link component.html The TQt Component Model \endlink
     \endomit
-    \i \link datastreamformat.html Format of the QDataStream Operators \endlink
+    \i \link datastreamformat.html Format of the TQDataStream Operators \endlink
     \i \link debug.html Debugging Techniques \endlink
     \i \link dnd.html Drag and Drop \endlink
     \i \link eventsandfilters.html Events and Event Filters \endlink

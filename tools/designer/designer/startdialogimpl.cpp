@@ -4,18 +4,18 @@
 #include <tqiconview.h>
 #include <ntqcombobox.h>
 #include <ntqlabel.h>
-#include <ntqfiledialog.h>
+#include <tqfiledialog.h>
 #include <ntqtabwidget.h>
 #include <ntqpoint.h>
 #include <tqobjectlist.h>
 #include <ntqpushbutton.h>
 #include <ntqlayout.h>
-#include <ntqfileinfo.h>
+#include <tqfileinfo.h>
 #include <tqmap.h>
 #include <tqdatetime.h>
 #include <ntqapplication.h>
 #include <ntqcheckbox.h>
-#include <ntqurl.h>
+#include <tqurl.h>
 
 #include "mainwindow.h"
 #include "startdialogimpl.h"

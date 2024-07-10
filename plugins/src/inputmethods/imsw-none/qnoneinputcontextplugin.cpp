@@ -43,7 +43,7 @@
 #ifndef TQT_NO_IM
 #include "qnoneinputcontextplugin.h"
 #include <ntqinputcontextfactory.h>
-#include <ntqsettings.h>
+#include <tqsettings.h>
 #include <cstdlib>
 
 
