@@ -2,7 +2,7 @@
 
 #include <ntqbuttongroup.h>
 #include <ntqcombobox.h>
-#include <ntqfontdialog.h>
+#include <tqfontdialog.h>
 #include <ntqframe.h>
 #include <tqimage.h>
 #include <ntqlabel.h>

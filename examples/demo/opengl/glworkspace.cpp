@@ -10,7 +10,7 @@
 #include <tqmenubar.h>
 #include <tqaction.h>
 #include <ntqprinter.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqcheckbox.h>
 #include <ntqvbox.h>
 #include <tqimage.h>

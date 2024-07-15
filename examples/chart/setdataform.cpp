@@ -1,7 +1,7 @@
 #include "setdataform.h"
 #include "chartform.h"
 
-#include <ntqcolordialog.h>
+#include <tqcolordialog.h>
 #include <ntqcombobox.h>
 #include <ntqlayout.h>
 #include <ntqpixmap.h>

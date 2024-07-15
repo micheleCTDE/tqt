@@ -72,11 +72,11 @@ suitable for your event type.
     class ColorChangeEvent : public TQCustomEvent
     {
     public:
-        ColorChangeEvent( <a href="ntqcolor.html">TQColor</a> color )
+        ColorChangeEvent( <a href="tqcolor.html">TQColor</a> color )
             : TQCustomEvent( 65432 ), c( color ) {}
-        <a href="ntqcolor.html">TQColor</a> color() const { return c; }
+        <a href="tqcolor.html">TQColor</a> color() const { return c; }
     private:
-        <a href="ntqcolor.html">TQColor</a> c;
+        <a href="tqcolor.html">TQColor</a> c;
     };
 
     // To send an event of this custom event type:

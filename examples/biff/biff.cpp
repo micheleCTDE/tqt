@@ -10,7 +10,7 @@
 #include "biff.h"
 #include <tqstring.h>
 #include <tqfileinfo.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 
 #include <unistd.h>
 #include <stdlib.h>

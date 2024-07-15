@@ -423,24 +423,24 @@
     <section ref="qboxlayout-members.html" title="List of All Member Functions"/>
     <section ref="qlayout-h.html" title="Header File"/>
 </section>
-<section ref="ntqbrush.html" title="QBrush Class Reference">
-    <keyword ref="ntqbrush.html">QBrush</keyword>
-    <keyword ref="ntqbrush.html#color">color</keyword>
-    <keyword ref="ntqbrush.html#copy">copy</keyword>
-    <keyword ref="ntqbrush.html#detach">detach</keyword>
-    <keyword ref="ntqbrush.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqbrush.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqbrush.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqbrush.html#pixmap">pixmap</keyword>
-    <keyword ref="ntqbrush.html#setColor">setColor</keyword>
-    <keyword ref="ntqbrush.html#setPixmap">setPixmap</keyword>
-    <keyword ref="ntqbrush.html#setStyle">setStyle</keyword>
-    <keyword ref="ntqbrush.html#style">style</keyword>
-    <keyword ref="ntqbrush.html#~QBrush">~QBrush</keyword>
-    <keyword ref="ntqbrush.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqbrush.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qbrush-members.html" title="List of All Member Functions"/>
-    <section ref="qbrush-h.html" title="Header File"/>
+<section ref="tqbrush.html" title="TQBrush Class Reference">
+    <keyword ref="tqbrush.html">TQBrush</keyword>
+    <keyword ref="tqbrush.html#color">color</keyword>
+    <keyword ref="tqbrush.html#copy">copy</keyword>
+    <keyword ref="tqbrush.html#detach">detach</keyword>
+    <keyword ref="tqbrush.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqbrush.html#operator-eq">operator=</keyword>
+    <keyword ref="tqbrush.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqbrush.html#pixmap">pixmap</keyword>
+    <keyword ref="tqbrush.html#setColor">setColor</keyword>
+    <keyword ref="tqbrush.html#setPixmap">setPixmap</keyword>
+    <keyword ref="tqbrush.html#setStyle">setStyle</keyword>
+    <keyword ref="tqbrush.html#style">style</keyword>
+    <keyword ref="tqbrush.html#~TQBrush">~TQBrush</keyword>
+    <keyword ref="tqbrush.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqbrush.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqbrush-members.html" title="List of All Member Functions"/>
+    <section ref="tqbrush-h.html" title="Header File"/>
 </section>
 <section ref="tqbuffer.html" title="TQBuffer Class Reference">
     <keyword ref="tqbuffer.html">TQBuffer</keyword>
@@ -951,65 +951,65 @@
     <section ref="qcloseevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqcolor.html" title="TQColor Class Reference">
-    <keyword ref="ntqcolor.html">TQColor</keyword>
-    <keyword ref="ntqcolor.html#Spec">Spec</keyword>
-    <keyword ref="ntqcolor.html#alloc">alloc</keyword>
-    <keyword ref="ntqcolor.html#blue">blue</keyword>
-    <keyword ref="ntqcolor.html#cleanup">cleanup</keyword>
-    <keyword ref="ntqcolor.html#colorNames">colorNames</keyword>
-    <keyword ref="ntqcolor.html#currentAllocContext">currentAllocContext</keyword>
-    <keyword ref="ntqcolor.html#dark">dark</keyword>
-    <keyword ref="ntqcolor.html#destroyAllocContext">destroyAllocContext</keyword>
-    <keyword ref="ntqcolor.html#enterAllocContext">enterAllocContext</keyword>
-    <keyword ref="ntqcolor.html#getHsv">getHsv</keyword>
-    <keyword ref="ntqcolor.html#getRgb">getRgb</keyword>
-    <keyword ref="ntqcolor.html#green">green</keyword>
-    <keyword ref="ntqcolor.html#initGlobalColors">initGlobalColors</keyword>
-    <keyword ref="ntqcolor.html#initialize">initialize</keyword>
-    <keyword ref="ntqcolor.html#isValid">isValid</keyword>
-    <keyword ref="ntqcolor.html#leaveAllocContext">leaveAllocContext</keyword>
-    <keyword ref="ntqcolor.html#light">light</keyword>
-    <keyword ref="ntqcolor.html#maxColors">maxColors</keyword>
-    <keyword ref="ntqcolor.html#name">name</keyword>
-    <keyword ref="ntqcolor.html#numBitPlanes">numBitPlanes</keyword>
-    <keyword ref="ntqcolor.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqcolor.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqcolor.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqcolor.html#pixel">pixel</keyword>
-    <keyword ref="ntqcolor.html#red">red</keyword>
-    <keyword ref="ntqcolor.html#rgb">rgb</keyword>
-    <keyword ref="ntqcolor.html#setHsv">setHsv</keyword>
-    <keyword ref="ntqcolor.html#setNamedColor">setNamedColor</keyword>
-    <keyword ref="ntqcolor.html#setRgb">setRgb</keyword>
-    <keyword ref="ntqcolor.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqcolor.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <keyword ref="ntqcolor.html#qAlpha">tqAlpha</keyword>
-    <keyword ref="ntqcolor.html#qBlue">tqBlue</keyword>
-    <keyword ref="ntqcolor.html#qGray">tqGray</keyword>
-    <keyword ref="ntqcolor.html#qGreen">tqGreen</keyword>
-    <keyword ref="ntqcolor.html#qRed">tqRed</keyword>
-    <keyword ref="ntqcolor.html#qRgb">tqRgb</keyword>
-    <keyword ref="ntqcolor.html#qRgba">tqRgba</keyword>
-    <section ref="qcolor-members.html" title="List of All Member Functions"/>
-    <section ref="qcolor-h.html" title="Header File"/>
+<section ref="tqcolor.html" title="TQColor Class Reference">
+    <keyword ref="tqcolor.html">TQColor</keyword>
+    <keyword ref="tqcolor.html#Spec">Spec</keyword>
+    <keyword ref="tqcolor.html#alloc">alloc</keyword>
+    <keyword ref="tqcolor.html#blue">blue</keyword>
+    <keyword ref="tqcolor.html#cleanup">cleanup</keyword>
+    <keyword ref="tqcolor.html#colorNames">colorNames</keyword>
+    <keyword ref="tqcolor.html#currentAllocContext">currentAllocContext</keyword>
+    <keyword ref="tqcolor.html#dark">dark</keyword>
+    <keyword ref="tqcolor.html#destroyAllocContext">destroyAllocContext</keyword>
+    <keyword ref="tqcolor.html#enterAllocContext">enterAllocContext</keyword>
+    <keyword ref="tqcolor.html#getHsv">getHsv</keyword>
+    <keyword ref="tqcolor.html#getRgb">getRgb</keyword>
+    <keyword ref="tqcolor.html#green">green</keyword>
+    <keyword ref="tqcolor.html#initGlobalColors">initGlobalColors</keyword>
+    <keyword ref="tqcolor.html#initialize">initialize</keyword>
+    <keyword ref="tqcolor.html#isValid">isValid</keyword>
+    <keyword ref="tqcolor.html#leaveAllocContext">leaveAllocContext</keyword>
+    <keyword ref="tqcolor.html#light">light</keyword>
+    <keyword ref="tqcolor.html#maxColors">maxColors</keyword>
+    <keyword ref="tqcolor.html#name">name</keyword>
+    <keyword ref="tqcolor.html#numBitPlanes">numBitPlanes</keyword>
+    <keyword ref="tqcolor.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqcolor.html#operator-eq">operator=</keyword>
+    <keyword ref="tqcolor.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqcolor.html#pixel">pixel</keyword>
+    <keyword ref="tqcolor.html#red">red</keyword>
+    <keyword ref="tqcolor.html#rgb">rgb</keyword>
+    <keyword ref="tqcolor.html#setHsv">setHsv</keyword>
+    <keyword ref="tqcolor.html#setNamedColor">setNamedColor</keyword>
+    <keyword ref="tqcolor.html#setRgb">setRgb</keyword>
+    <keyword ref="tqcolor.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqcolor.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <keyword ref="tqcolor.html#qAlpha">tqAlpha</keyword>
+    <keyword ref="tqcolor.html#qBlue">tqBlue</keyword>
+    <keyword ref="tqcolor.html#qGray">tqGray</keyword>
+    <keyword ref="tqcolor.html#qGreen">tqGreen</keyword>
+    <keyword ref="tqcolor.html#qRed">tqRed</keyword>
+    <keyword ref="tqcolor.html#qRgb">tqRgb</keyword>
+    <keyword ref="tqcolor.html#qRgba">tqRgba</keyword>
+    <section ref="tqcolor-members.html" title="List of All Member Functions"/>
+    <section ref="tqcolor-h.html" title="Header File"/>
 </section>
-<section ref="ntqcolordialog.html" title="QColorDialog Class Reference">
-    <keyword ref="ntqcolordialog.html">QColorDialog</keyword>
-    <keyword ref="ntqcolordialog.html#color">color</keyword>
-    <keyword ref="ntqcolordialog.html#customColor">customColor</keyword>
-    <keyword ref="ntqcolordialog.html#customCount">customCount</keyword>
-    <keyword ref="ntqcolordialog.html#getColor">getColor</keyword>
-    <keyword ref="ntqcolordialog.html#getRgba">getRgba</keyword>
-    <keyword ref="ntqcolordialog.html#selectColor">selectColor</keyword>
-    <keyword ref="ntqcolordialog.html#selectedAlpha">selectedAlpha</keyword>
-    <keyword ref="ntqcolordialog.html#setColor">setColor</keyword>
-    <keyword ref="ntqcolordialog.html#setCustomColor">setCustomColor</keyword>
-    <keyword ref="ntqcolordialog.html#setSelectedAlpha">setSelectedAlpha</keyword>
-    <keyword ref="ntqcolordialog.html#setStandardColor">setStandardColor</keyword>
-    <keyword ref="ntqcolordialog.html#~QColorDialog">~QColorDialog</keyword>
-    <section ref="qcolordialog-members.html" title="List of All Member Functions"/>
-    <section ref="qcolordialog-h.html" title="Header File"/>
+<section ref="tqcolordialog.html" title="TQColorDialog Class Reference">
+    <keyword ref="tqcolordialog.html">TQColorDialog</keyword>
+    <keyword ref="tqcolordialog.html#color">color</keyword>
+    <keyword ref="tqcolordialog.html#customColor">customColor</keyword>
+    <keyword ref="tqcolordialog.html#customCount">customCount</keyword>
+    <keyword ref="tqcolordialog.html#getColor">getColor</keyword>
+    <keyword ref="tqcolordialog.html#getRgba">getRgba</keyword>
+    <keyword ref="tqcolordialog.html#selectColor">selectColor</keyword>
+    <keyword ref="tqcolordialog.html#selectedAlpha">selectedAlpha</keyword>
+    <keyword ref="tqcolordialog.html#setColor">setColor</keyword>
+    <keyword ref="tqcolordialog.html#setCustomColor">setCustomColor</keyword>
+    <keyword ref="tqcolordialog.html#setSelectedAlpha">setSelectedAlpha</keyword>
+    <keyword ref="tqcolordialog.html#setStandardColor">setStandardColor</keyword>
+    <keyword ref="tqcolordialog.html#~TQColorDialog">~TQColorDialog</keyword>
+    <section ref="tqcolordialog-members.html" title="List of All Member Functions"/>
+    <section ref="tqcolordialog-h.html" title="Header File"/>
 </section>
 <section ref="tqcolordrag.html" title="TQColorDrag Class Reference">
     <keyword ref="tqcolordrag.html">TQColorDrag</keyword>
@@ -1019,35 +1019,35 @@
     <section ref="tqcolordrag-members.html" title="List of All Member Functions"/>
     <section ref="tqdragobject-h.html" title="Header File"/>
 </section>
-<section ref="qcolorgroup.html" title="QColorGroup Class Reference">
-    <keyword ref="qcolorgroup.html">QColorGroup</keyword>
-    <keyword ref="qcolorgroup.html#ColorRole">ColorRole</keyword>
-    <keyword ref="qcolorgroup.html#background">background</keyword>
-    <keyword ref="qcolorgroup.html#base">base</keyword>
-    <keyword ref="qcolorgroup.html#brightText">brightText</keyword>
-    <keyword ref="qcolorgroup.html#brush">brush</keyword>
-    <keyword ref="qcolorgroup.html#button">button</keyword>
-    <keyword ref="qcolorgroup.html#buttonText">buttonText</keyword>
-    <keyword ref="qcolorgroup.html#color">color</keyword>
-    <keyword ref="qcolorgroup.html#dark">dark</keyword>
-    <keyword ref="qcolorgroup.html#foreground">foreground</keyword>
-    <keyword ref="qcolorgroup.html#highlight">highlight</keyword>
-    <keyword ref="qcolorgroup.html#highlightedText">highlightedText</keyword>
-    <keyword ref="qcolorgroup.html#light">light</keyword>
-    <keyword ref="qcolorgroup.html#link">link</keyword>
-    <keyword ref="qcolorgroup.html#linkVisited">linkVisited</keyword>
-    <keyword ref="qcolorgroup.html#mid">mid</keyword>
-    <keyword ref="qcolorgroup.html#midlight">midlight</keyword>
-    <keyword ref="qcolorgroup.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qcolorgroup.html#operator-eq">operator=</keyword>
-    <keyword ref="qcolorgroup.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qcolorgroup.html#setBrush">setBrush</keyword>
-    <keyword ref="qcolorgroup.html#setColor">setColor</keyword>
-    <keyword ref="qcolorgroup.html#shadow">shadow</keyword>
-    <keyword ref="qcolorgroup.html#text">text</keyword>
-    <keyword ref="qcolorgroup.html#~QColorGroup">~QColorGroup</keyword>
-    <keyword ref="qcolorgroup.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <section ref="qcolorgroup-members.html" title="List of All Member Functions"/>
+<section ref="tqcolorgroup.html" title="TQColorGroup Class Reference">
+    <keyword ref="tqcolorgroup.html">TQColorGroup</keyword>
+    <keyword ref="tqcolorgroup.html#ColorRole">ColorRole</keyword>
+    <keyword ref="tqcolorgroup.html#background">background</keyword>
+    <keyword ref="tqcolorgroup.html#base">base</keyword>
+    <keyword ref="tqcolorgroup.html#brightText">brightText</keyword>
+    <keyword ref="tqcolorgroup.html#brush">brush</keyword>
+    <keyword ref="tqcolorgroup.html#button">button</keyword>
+    <keyword ref="tqcolorgroup.html#buttonText">buttonText</keyword>
+    <keyword ref="tqcolorgroup.html#color">color</keyword>
+    <keyword ref="tqcolorgroup.html#dark">dark</keyword>
+    <keyword ref="tqcolorgroup.html#foreground">foreground</keyword>
+    <keyword ref="tqcolorgroup.html#highlight">highlight</keyword>
+    <keyword ref="tqcolorgroup.html#highlightedText">highlightedText</keyword>
+    <keyword ref="tqcolorgroup.html#light">light</keyword>
+    <keyword ref="tqcolorgroup.html#link">link</keyword>
+    <keyword ref="tqcolorgroup.html#linkVisited">linkVisited</keyword>
+    <keyword ref="tqcolorgroup.html#mid">mid</keyword>
+    <keyword ref="tqcolorgroup.html#midlight">midlight</keyword>
+    <keyword ref="tqcolorgroup.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqcolorgroup.html#operator-eq">operator=</keyword>
+    <keyword ref="tqcolorgroup.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqcolorgroup.html#setBrush">setBrush</keyword>
+    <keyword ref="tqcolorgroup.html#setColor">setColor</keyword>
+    <keyword ref="tqcolorgroup.html#shadow">shadow</keyword>
+    <keyword ref="tqcolorgroup.html#text">text</keyword>
+    <keyword ref="tqcolorgroup.html#~TQColorGroup">~TQColorGroup</keyword>
+    <keyword ref="tqcolorgroup.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <section ref="tqcolorgroup-members.html" title="List of All Member Functions"/>
     <section ref="qpalette-h.html" title="Header File"/>
 </section>
 <section ref="ntqcombobox.html" title="QComboBox Class Reference">
@@ -2478,141 +2478,141 @@
     <section ref="qfocusevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqfont.html" title="QFont Class Reference">
-    <keyword ref="ntqfont.html">QFont</keyword>
-    <keyword ref="ntqfont.html#Script">Script</keyword>
-    <keyword ref="ntqfont.html#Stretch">Stretch</keyword>
-    <keyword ref="ntqfont.html#StyleHint">StyleHint</keyword>
-    <keyword ref="ntqfont.html#StyleStrategy">StyleStrategy</keyword>
-    <keyword ref="ntqfont.html#Weight">Weight</keyword>
-    <keyword ref="ntqfont.html#bold">bold</keyword>
-    <keyword ref="ntqfont.html#deciPointSize">deciPointSize</keyword>
-    <keyword ref="ntqfont.html#defaultFamily">defaultFamily</keyword>
-    <keyword ref="ntqfont.html#dirty">dirty</keyword>
-    <keyword ref="ntqfont.html#exactMatch">exactMatch</keyword>
-    <keyword ref="ntqfont.html#family">family</keyword>
-    <keyword ref="ntqfont.html#fixedPitch">fixedPitch</keyword>
-    <keyword ref="ntqfont.html#fromString">fromString</keyword>
-    <keyword ref="ntqfont.html#handle">handle</keyword>
-    <keyword ref="ntqfont.html#insertSubstitution">insertSubstitution</keyword>
-    <keyword ref="ntqfont.html#insertSubstitutions">insertSubstitutions</keyword>
-    <keyword ref="ntqfont.html#isCopyOf">isCopyOf</keyword>
-    <keyword ref="ntqfont.html#italic">italic</keyword>
-    <keyword ref="ntqfont.html#key">key</keyword>
-    <keyword ref="ntqfont.html#lastResortFamily">lastResortFamily</keyword>
-    <keyword ref="ntqfont.html#lastResortFont">lastResortFont</keyword>
-    <keyword ref="ntqfont.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqfont.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqfont.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqfont.html#overline">overline</keyword>
-    <keyword ref="ntqfont.html#pixelSize">pixelSize</keyword>
-    <keyword ref="ntqfont.html#pointSize">pointSize</keyword>
-    <keyword ref="ntqfont.html#pointSizeFloat">pointSizeFloat</keyword>
-    <keyword ref="ntqfont.html#rawMode">rawMode</keyword>
-    <keyword ref="ntqfont.html#rawName">rawName</keyword>
-    <keyword ref="ntqfont.html#removeSubstitution">removeSubstitution</keyword>
-    <keyword ref="ntqfont.html#resolve">resolve</keyword>
-    <keyword ref="ntqfont.html#setBold">setBold</keyword>
-    <keyword ref="ntqfont.html#setFamily">setFamily</keyword>
-    <keyword ref="ntqfont.html#setFixedPitch">setFixedPitch</keyword>
-    <keyword ref="ntqfont.html#setItalic">setItalic</keyword>
-    <keyword ref="ntqfont.html#setOverline">setOverline</keyword>
-    <keyword ref="ntqfont.html#setPixelSize">setPixelSize</keyword>
-    <keyword ref="ntqfont.html#setPointSize">setPointSize</keyword>
-    <keyword ref="ntqfont.html#setPointSizeFloat">setPointSizeFloat</keyword>
-    <keyword ref="ntqfont.html#setRawMode">setRawMode</keyword>
-    <keyword ref="ntqfont.html#setRawName">setRawName</keyword>
-    <keyword ref="ntqfont.html#setStretch">setStretch</keyword>
-    <keyword ref="ntqfont.html#setStrikeOut">setStrikeOut</keyword>
-    <keyword ref="ntqfont.html#setStyleHint">setStyleHint</keyword>
-    <keyword ref="ntqfont.html#setStyleStrategy">setStyleStrategy</keyword>
-    <keyword ref="ntqfont.html#setUnderline">setUnderline</keyword>
-    <keyword ref="ntqfont.html#setWeight">setWeight</keyword>
-    <keyword ref="ntqfont.html#stretch">stretch</keyword>
-    <keyword ref="ntqfont.html#strikeOut">strikeOut</keyword>
-    <keyword ref="ntqfont.html#styleHint">styleHint</keyword>
-    <keyword ref="ntqfont.html#styleStrategy">styleStrategy</keyword>
-    <keyword ref="ntqfont.html#substitute">substitute</keyword>
-    <keyword ref="ntqfont.html#substitutes">substitutes</keyword>
-    <keyword ref="ntqfont.html#substitutions">substitutions</keyword>
-    <keyword ref="ntqfont.html#toString">toString</keyword>
-    <keyword ref="ntqfont.html#underline">underline</keyword>
-    <keyword ref="ntqfont.html#weight">weight</keyword>
-    <keyword ref="ntqfont.html#~QFont">~QFont</keyword>
-    <keyword ref="ntqfont.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqfont.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qfont-members.html" title="List of All Member Functions"/>
-    <section ref="qfont-h.html" title="Header File"/>
+<section ref="tqfont.html" title="TQFont Class Reference">
+    <keyword ref="tqfont.html">TQFont</keyword>
+    <keyword ref="tqfont.html#Script">Script</keyword>
+    <keyword ref="tqfont.html#Stretch">Stretch</keyword>
+    <keyword ref="tqfont.html#StyleHint">StyleHint</keyword>
+    <keyword ref="tqfont.html#StyleStrategy">StyleStrategy</keyword>
+    <keyword ref="tqfont.html#Weight">Weight</keyword>
+    <keyword ref="tqfont.html#bold">bold</keyword>
+    <keyword ref="tqfont.html#deciPointSize">deciPointSize</keyword>
+    <keyword ref="tqfont.html#defaultFamily">defaultFamily</keyword>
+    <keyword ref="tqfont.html#dirty">dirty</keyword>
+    <keyword ref="tqfont.html#exactMatch">exactMatch</keyword>
+    <keyword ref="tqfont.html#family">family</keyword>
+    <keyword ref="tqfont.html#fixedPitch">fixedPitch</keyword>
+    <keyword ref="tqfont.html#fromString">fromString</keyword>
+    <keyword ref="tqfont.html#handle">handle</keyword>
+    <keyword ref="tqfont.html#insertSubstitution">insertSubstitution</keyword>
+    <keyword ref="tqfont.html#insertSubstitutions">insertSubstitutions</keyword>
+    <keyword ref="tqfont.html#isCopyOf">isCopyOf</keyword>
+    <keyword ref="tqfont.html#italic">italic</keyword>
+    <keyword ref="tqfont.html#key">key</keyword>
+    <keyword ref="tqfont.html#lastResortFamily">lastResortFamily</keyword>
+    <keyword ref="tqfont.html#lastResortFont">lastResortFont</keyword>
+    <keyword ref="tqfont.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqfont.html#operator-eq">operator=</keyword>
+    <keyword ref="tqfont.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqfont.html#overline">overline</keyword>
+    <keyword ref="tqfont.html#pixelSize">pixelSize</keyword>
+    <keyword ref="tqfont.html#pointSize">pointSize</keyword>
+    <keyword ref="tqfont.html#pointSizeFloat">pointSizeFloat</keyword>
+    <keyword ref="tqfont.html#rawMode">rawMode</keyword>
+    <keyword ref="tqfont.html#rawName">rawName</keyword>
+    <keyword ref="tqfont.html#removeSubstitution">removeSubstitution</keyword>
+    <keyword ref="tqfont.html#resolve">resolve</keyword>
+    <keyword ref="tqfont.html#setBold">setBold</keyword>
+    <keyword ref="tqfont.html#setFamily">setFamily</keyword>
+    <keyword ref="tqfont.html#setFixedPitch">setFixedPitch</keyword>
+    <keyword ref="tqfont.html#setItalic">setItalic</keyword>
+    <keyword ref="tqfont.html#setOverline">setOverline</keyword>
+    <keyword ref="tqfont.html#setPixelSize">setPixelSize</keyword>
+    <keyword ref="tqfont.html#setPointSize">setPointSize</keyword>
+    <keyword ref="tqfont.html#setPointSizeFloat">setPointSizeFloat</keyword>
+    <keyword ref="tqfont.html#setRawMode">setRawMode</keyword>
+    <keyword ref="tqfont.html#setRawName">setRawName</keyword>
+    <keyword ref="tqfont.html#setStretch">setStretch</keyword>
+    <keyword ref="tqfont.html#setStrikeOut">setStrikeOut</keyword>
+    <keyword ref="tqfont.html#setStyleHint">setStyleHint</keyword>
+    <keyword ref="tqfont.html#setStyleStrategy">setStyleStrategy</keyword>
+    <keyword ref="tqfont.html#setUnderline">setUnderline</keyword>
+    <keyword ref="tqfont.html#setWeight">setWeight</keyword>
+    <keyword ref="tqfont.html#stretch">stretch</keyword>
+    <keyword ref="tqfont.html#strikeOut">strikeOut</keyword>
+    <keyword ref="tqfont.html#styleHint">styleHint</keyword>
+    <keyword ref="tqfont.html#styleStrategy">styleStrategy</keyword>
+    <keyword ref="tqfont.html#substitute">substitute</keyword>
+    <keyword ref="tqfont.html#substitutes">substitutes</keyword>
+    <keyword ref="tqfont.html#substitutions">substitutions</keyword>
+    <keyword ref="tqfont.html#toString">toString</keyword>
+    <keyword ref="tqfont.html#underline">underline</keyword>
+    <keyword ref="tqfont.html#weight">weight</keyword>
+    <keyword ref="tqfont.html#~TQFont">~TQFont</keyword>
+    <keyword ref="tqfont.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqfont.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqfont-members.html" title="List of All Member Functions"/>
+    <section ref="tqfont-h.html" title="Header File"/>
 </section>
-<section ref="ntqfontdatabase.html" title="QFontDatabase Class Reference">
-    <keyword ref="ntqfontdatabase.html">QFontDatabase</keyword>
-    <keyword ref="ntqfontdatabase.html#bold">bold</keyword>
-    <keyword ref="ntqfontdatabase.html#families">families</keyword>
-    <keyword ref="ntqfontdatabase.html#font">font</keyword>
-    <keyword ref="ntqfontdatabase.html#isBitmapScalable">isBitmapScalable</keyword>
-    <keyword ref="ntqfontdatabase.html#isFixedPitch">isFixedPitch</keyword>
-    <keyword ref="ntqfontdatabase.html#isScalable">isScalable</keyword>
-    <keyword ref="ntqfontdatabase.html#isSmoothlyScalable">isSmoothlyScalable</keyword>
-    <keyword ref="ntqfontdatabase.html#italic">italic</keyword>
-    <keyword ref="ntqfontdatabase.html#pointSizes">pointSizes</keyword>
-    <keyword ref="ntqfontdatabase.html#scriptName">scriptName</keyword>
-    <keyword ref="ntqfontdatabase.html#scriptSample">scriptSample</keyword>
-    <keyword ref="ntqfontdatabase.html#smoothSizes">smoothSizes</keyword>
-    <keyword ref="ntqfontdatabase.html#standardSizes">standardSizes</keyword>
-    <keyword ref="ntqfontdatabase.html#styleString">styleString</keyword>
-    <keyword ref="ntqfontdatabase.html#styles">styles</keyword>
-    <keyword ref="ntqfontdatabase.html#weight">weight</keyword>
-    <section ref="qfontdatabase-members.html" title="List of All Member Functions"/>
-    <section ref="qfontdatabase-h.html" title="Header File"/>
+<section ref="tqfontdatabase.html" title="TQFontDatabase Class Reference">
+    <keyword ref="tqfontdatabase.html">TQFontDatabase</keyword>
+    <keyword ref="tqfontdatabase.html#bold">bold</keyword>
+    <keyword ref="tqfontdatabase.html#families">families</keyword>
+    <keyword ref="tqfontdatabase.html#font">font</keyword>
+    <keyword ref="tqfontdatabase.html#isBitmapScalable">isBitmapScalable</keyword>
+    <keyword ref="tqfontdatabase.html#isFixedPitch">isFixedPitch</keyword>
+    <keyword ref="tqfontdatabase.html#isScalable">isScalable</keyword>
+    <keyword ref="tqfontdatabase.html#isSmoothlyScalable">isSmoothlyScalable</keyword>
+    <keyword ref="tqfontdatabase.html#italic">italic</keyword>
+    <keyword ref="tqfontdatabase.html#pointSizes">pointSizes</keyword>
+    <keyword ref="tqfontdatabase.html#scriptName">scriptName</keyword>
+    <keyword ref="tqfontdatabase.html#scriptSample">scriptSample</keyword>
+    <keyword ref="tqfontdatabase.html#smoothSizes">smoothSizes</keyword>
+    <keyword ref="tqfontdatabase.html#standardSizes">standardSizes</keyword>
+    <keyword ref="tqfontdatabase.html#styleString">styleString</keyword>
+    <keyword ref="tqfontdatabase.html#styles">styles</keyword>
+    <keyword ref="tqfontdatabase.html#weight">weight</keyword>
+    <section ref="tqfontdatabase-members.html" title="List of All Member Functions"/>
+    <section ref="tqfontdatabase-h.html" title="Header File"/>
 </section>
-<section ref="ntqfontdialog.html" title="QFontDialog Class Reference">
-    <keyword ref="ntqfontdialog.html">QFontDialog</keyword>
-    <keyword ref="ntqfontdialog.html#getFont">getFont</keyword>
-    <section ref="qfontdialog-members.html" title="List of All Member Functions"/>
-    <section ref="qfontdialog-h.html" title="Header File"/>
+<section ref="tqfontdialog.html" title="TQFontDialog Class Reference">
+    <keyword ref="tqfontdialog.html">TQFontDialog</keyword>
+    <keyword ref="tqfontdialog.html#getFont">getFont</keyword>
+    <section ref="tqfontdialog-members.html" title="List of All Member Functions"/>
+    <section ref="tqfontdialog-h.html" title="Header File"/>
 </section>
-<section ref="ntqfontinfo.html" title="QFontInfo Class Reference">
-    <keyword ref="ntqfontinfo.html">QFontInfo</keyword>
-    <keyword ref="ntqfontinfo.html#bold">bold</keyword>
-    <keyword ref="ntqfontinfo.html#exactMatch">exactMatch</keyword>
-    <keyword ref="ntqfontinfo.html#family">family</keyword>
-    <keyword ref="ntqfontinfo.html#fixedPitch">fixedPitch</keyword>
-    <keyword ref="ntqfontinfo.html#italic">italic</keyword>
-    <keyword ref="ntqfontinfo.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqfontinfo.html#pixelSize">pixelSize</keyword>
-    <keyword ref="ntqfontinfo.html#pointSize">pointSize</keyword>
-    <keyword ref="ntqfontinfo.html#rawMode">rawMode</keyword>
-    <keyword ref="ntqfontinfo.html#styleHint">styleHint</keyword>
-    <keyword ref="ntqfontinfo.html#weight">weight</keyword>
-    <keyword ref="ntqfontinfo.html#~QFontInfo">~QFontInfo</keyword>
-    <section ref="qfontinfo-members.html" title="List of All Member Functions"/>
-    <section ref="qfontinfo-h.html" title="Header File"/>
+<section ref="tqfontinfo.html" title="TQFontInfo Class Reference">
+    <keyword ref="tqfontinfo.html">TQFontInfo</keyword>
+    <keyword ref="tqfontinfo.html#bold">bold</keyword>
+    <keyword ref="tqfontinfo.html#exactMatch">exactMatch</keyword>
+    <keyword ref="tqfontinfo.html#family">family</keyword>
+    <keyword ref="tqfontinfo.html#fixedPitch">fixedPitch</keyword>
+    <keyword ref="tqfontinfo.html#italic">italic</keyword>
+    <keyword ref="tqfontinfo.html#operator-eq">operator=</keyword>
+    <keyword ref="tqfontinfo.html#pixelSize">pixelSize</keyword>
+    <keyword ref="tqfontinfo.html#pointSize">pointSize</keyword>
+    <keyword ref="tqfontinfo.html#rawMode">rawMode</keyword>
+    <keyword ref="tqfontinfo.html#styleHint">styleHint</keyword>
+    <keyword ref="tqfontinfo.html#weight">weight</keyword>
+    <keyword ref="tqfontinfo.html#~TQFontInfo">~TQFontInfo</keyword>
+    <section ref="tqfontinfo-members.html" title="List of All Member Functions"/>
+    <section ref="tqfontinfo-h.html" title="Header File"/>
 </section>
-<section ref="ntqfontmetrics.html" title="QFontMetrics Class Reference">
-    <keyword ref="ntqfontmetrics.html">QFontMetrics</keyword>
-    <keyword ref="ntqfontmetrics.html#ascent">ascent</keyword>
-    <keyword ref="ntqfontmetrics.html#boundingRect">boundingRect</keyword>
-    <keyword ref="ntqfontmetrics.html#charWidth">charWidth</keyword>
-    <keyword ref="ntqfontmetrics.html#descent">descent</keyword>
-    <keyword ref="ntqfontmetrics.html#height">height</keyword>
-    <keyword ref="ntqfontmetrics.html#inFont">inFont</keyword>
-    <keyword ref="ntqfontmetrics.html#leading">leading</keyword>
-    <keyword ref="ntqfontmetrics.html#leftBearing">leftBearing</keyword>
-    <keyword ref="ntqfontmetrics.html#lineSpacing">lineSpacing</keyword>
-    <keyword ref="ntqfontmetrics.html#lineWidth">lineWidth</keyword>
-    <keyword ref="ntqfontmetrics.html#maxWidth">maxWidth</keyword>
-    <keyword ref="ntqfontmetrics.html#minLeftBearing">minLeftBearing</keyword>
-    <keyword ref="ntqfontmetrics.html#minRightBearing">minRightBearing</keyword>
-    <keyword ref="ntqfontmetrics.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqfontmetrics.html#overlinePos">overlinePos</keyword>
-    <keyword ref="ntqfontmetrics.html#rightBearing">rightBearing</keyword>
-    <keyword ref="ntqfontmetrics.html#size">size</keyword>
-    <keyword ref="ntqfontmetrics.html#strikeOutPos">strikeOutPos</keyword>
-    <keyword ref="ntqfontmetrics.html#underlinePos">underlinePos</keyword>
-    <keyword ref="ntqfontmetrics.html#width">width</keyword>
-    <keyword ref="ntqfontmetrics.html#~QFontMetrics">~QFontMetrics</keyword>
-    <section ref="qfontmetrics-members.html" title="List of All Member Functions"/>
-    <section ref="qfontmetrics-h.html" title="Header File"/>
+<section ref="tqfontmetrics.html" title="TQFontMetrics Class Reference">
+    <keyword ref="tqfontmetrics.html">TQFontMetrics</keyword>
+    <keyword ref="tqfontmetrics.html#ascent">ascent</keyword>
+    <keyword ref="tqfontmetrics.html#boundingRect">boundingRect</keyword>
+    <keyword ref="tqfontmetrics.html#charWidth">charWidth</keyword>
+    <keyword ref="tqfontmetrics.html#descent">descent</keyword>
+    <keyword ref="tqfontmetrics.html#height">height</keyword>
+    <keyword ref="tqfontmetrics.html#inFont">inFont</keyword>
+    <keyword ref="tqfontmetrics.html#leading">leading</keyword>
+    <keyword ref="tqfontmetrics.html#leftBearing">leftBearing</keyword>
+    <keyword ref="tqfontmetrics.html#lineSpacing">lineSpacing</keyword>
+    <keyword ref="tqfontmetrics.html#lineWidth">lineWidth</keyword>
+    <keyword ref="tqfontmetrics.html#maxWidth">maxWidth</keyword>
+    <keyword ref="tqfontmetrics.html#minLeftBearing">minLeftBearing</keyword>
+    <keyword ref="tqfontmetrics.html#minRightBearing">minRightBearing</keyword>
+    <keyword ref="tqfontmetrics.html#operator-eq">operator=</keyword>
+    <keyword ref="tqfontmetrics.html#overlinePos">overlinePos</keyword>
+    <keyword ref="tqfontmetrics.html#rightBearing">rightBearing</keyword>
+    <keyword ref="tqfontmetrics.html#size">size</keyword>
+    <keyword ref="tqfontmetrics.html#strikeOutPos">strikeOutPos</keyword>
+    <keyword ref="tqfontmetrics.html#underlinePos">underlinePos</keyword>
+    <keyword ref="tqfontmetrics.html#width">width</keyword>
+    <keyword ref="tqfontmetrics.html#~TQFontMetrics">~TQFontMetrics</keyword>
+    <section ref="tqfontmetrics-members.html" title="List of All Member Functions"/>
+    <section ref="tqfontmetrics-h.html" title="Header File"/>
 </section>
 <section ref="ntqframe.html" title="QFrame Class Reference">
     <keyword ref="ntqframe.html">QFrame</keyword>
@@ -4762,38 +4762,38 @@
     <section ref="qmoveevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqmovie.html" title="QMovie Class Reference">
-    <keyword ref="ntqmovie.html">QMovie</keyword>
-    <keyword ref="ntqmovie.html#Status">Status</keyword>
-    <keyword ref="ntqmovie.html#backgroundColor">backgroundColor</keyword>
-    <keyword ref="ntqmovie.html#connectResize">connectResize</keyword>
-    <keyword ref="ntqmovie.html#connectStatus">connectStatus</keyword>
-    <keyword ref="ntqmovie.html#connectUpdate">connectUpdate</keyword>
-    <keyword ref="ntqmovie.html#disconnectResize">disconnectResize</keyword>
-    <keyword ref="ntqmovie.html#disconnectStatus">disconnectStatus</keyword>
-    <keyword ref="ntqmovie.html#disconnectUpdate">disconnectUpdate</keyword>
-    <keyword ref="ntqmovie.html#finished">finished</keyword>
-    <keyword ref="ntqmovie.html#frameImage">frameImage</keyword>
-    <keyword ref="ntqmovie.html#frameNumber">frameNumber</keyword>
-    <keyword ref="ntqmovie.html#framePixmap">framePixmap</keyword>
-    <keyword ref="ntqmovie.html#getValidRect">getValidRect</keyword>
-    <keyword ref="ntqmovie.html#isNull">isNull</keyword>
-    <keyword ref="ntqmovie.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqmovie.html#pause">pause</keyword>
-    <keyword ref="ntqmovie.html#paused">paused</keyword>
-    <keyword ref="ntqmovie.html#pushData">pushData</keyword>
-    <keyword ref="ntqmovie.html#pushSpace">pushSpace</keyword>
-    <keyword ref="ntqmovie.html#restart">restart</keyword>
-    <keyword ref="ntqmovie.html#running">running</keyword>
-    <keyword ref="ntqmovie.html#setBackgroundColor">setBackgroundColor</keyword>
-    <keyword ref="ntqmovie.html#setSpeed">setSpeed</keyword>
-    <keyword ref="ntqmovie.html#speed">speed</keyword>
-    <keyword ref="ntqmovie.html#step">step</keyword>
-    <keyword ref="ntqmovie.html#steps">steps</keyword>
-    <keyword ref="ntqmovie.html#unpause">unpause</keyword>
-    <keyword ref="ntqmovie.html#~QMovie">~QMovie</keyword>
-    <section ref="qmovie-members.html" title="List of All Member Functions"/>
-    <section ref="qmovie-h.html" title="Header File"/>
+<section ref="tqmovie.html" title="TQMovie Class Reference">
+    <keyword ref="tqmovie.html">TQMovie</keyword>
+    <keyword ref="tqmovie.html#Status">Status</keyword>
+    <keyword ref="tqmovie.html#backgroundColor">backgroundColor</keyword>
+    <keyword ref="tqmovie.html#connectResize">connectResize</keyword>
+    <keyword ref="tqmovie.html#connectStatus">connectStatus</keyword>
+    <keyword ref="tqmovie.html#connectUpdate">connectUpdate</keyword>
+    <keyword ref="tqmovie.html#disconnectResize">disconnectResize</keyword>
+    <keyword ref="tqmovie.html#disconnectStatus">disconnectStatus</keyword>
+    <keyword ref="tqmovie.html#disconnectUpdate">disconnectUpdate</keyword>
+    <keyword ref="tqmovie.html#finished">finished</keyword>
+    <keyword ref="tqmovie.html#frameImage">frameImage</keyword>
+    <keyword ref="tqmovie.html#frameNumber">frameNumber</keyword>
+    <keyword ref="tqmovie.html#framePixmap">framePixmap</keyword>
+    <keyword ref="tqmovie.html#getValidRect">getValidRect</keyword>
+    <keyword ref="tqmovie.html#isNull">isNull</keyword>
+    <keyword ref="tqmovie.html#operator-eq">operator=</keyword>
+    <keyword ref="tqmovie.html#pause">pause</keyword>
+    <keyword ref="tqmovie.html#paused">paused</keyword>
+    <keyword ref="tqmovie.html#pushData">pushData</keyword>
+    <keyword ref="tqmovie.html#pushSpace">pushSpace</keyword>
+    <keyword ref="tqmovie.html#restart">restart</keyword>
+    <keyword ref="tqmovie.html#running">running</keyword>
+    <keyword ref="tqmovie.html#setBackgroundColor">setBackgroundColor</keyword>
+    <keyword ref="tqmovie.html#setSpeed">setSpeed</keyword>
+    <keyword ref="tqmovie.html#speed">speed</keyword>
+    <keyword ref="tqmovie.html#step">step</keyword>
+    <keyword ref="tqmovie.html#steps">steps</keyword>
+    <keyword ref="tqmovie.html#unpause">unpause</keyword>
+    <keyword ref="tqmovie.html#~TQMovie">~TQMovie</keyword>
+    <section ref="tqmovie-members.html" title="List of All Member Functions"/>
+    <section ref="tqmovie-h.html" title="Header File"/>
 </section>
 <section ref="ntqmultilineedit.html" title="QMultiLineEdit Class Reference">
     <keyword ref="ntqmultilineedit.html#alignment">alignment</keyword>
@@ -5056,147 +5056,147 @@
     <section ref="tqobjectlistiterator-members.html" title="List of All Member Functions"/>
     <section ref="tqobjectlist-h.html" title="Header File"/>
 </section>
-<section ref="ntqpaintdevice.html" title="QPaintDevice Class Reference">
-    <keyword ref="ntqpaintdevice.html">QPaintDevice</keyword>
-    <keyword ref="ntqpaintdevice.html#cmd">cmd</keyword>
-    <keyword ref="ntqpaintdevice.html#handle">handle</keyword>
-    <keyword ref="ntqpaintdevice.html#isExtDev">isExtDev</keyword>
-    <keyword ref="ntqpaintdevice.html#paintingActive">paintingActive</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppCells">x11AppCells</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppColormap">x11AppColormap</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppDefaultColormap">x11AppDefaultColormap</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppDefaultVisual">x11AppDefaultVisual</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppDepth">x11AppDepth</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppDisplay">x11AppDisplay</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppDpiX">x11AppDpiX</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppDpiY">x11AppDpiY</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppRootWindow">x11AppRootWindow</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppScreen">x11AppScreen</keyword>
-    <keyword ref="ntqpaintdevice.html#x11AppVisual">x11AppVisual</keyword>
-    <keyword ref="ntqpaintdevice.html#x11Cells">x11Cells</keyword>
-    <keyword ref="ntqpaintdevice.html#x11Colormap">x11Colormap</keyword>
-    <keyword ref="ntqpaintdevice.html#x11DefaultColormap">x11DefaultColormap</keyword>
-    <keyword ref="ntqpaintdevice.html#x11DefaultVisual">x11DefaultVisual</keyword>
-    <keyword ref="ntqpaintdevice.html#x11Depth">x11Depth</keyword>
-    <keyword ref="ntqpaintdevice.html#x11Display">x11Display</keyword>
-    <keyword ref="ntqpaintdevice.html#x11Screen">x11Screen</keyword>
-    <keyword ref="ntqpaintdevice.html#x11SetAppDpiX">x11SetAppDpiX</keyword>
-    <keyword ref="ntqpaintdevice.html#x11SetAppDpiY">x11SetAppDpiY</keyword>
-    <keyword ref="ntqpaintdevice.html#x11Visual">x11Visual</keyword>
-    <keyword ref="ntqpaintdevice.html#~QPaintDevice">~QPaintDevice</keyword>
-    <keyword ref="ntqpaintdevice.html#bitBlt">bitBlt</keyword>
-    <section ref="qpaintdevice-members.html" title="List of All Member Functions"/>
-    <section ref="qpaintdevice-h.html" title="Header File"/>
+<section ref="tqpaintdevice.html" title="TQPaintDevice Class Reference">
+    <keyword ref="tqpaintdevice.html">TQPaintDevice</keyword>
+    <keyword ref="tqpaintdevice.html#cmd">cmd</keyword>
+    <keyword ref="tqpaintdevice.html#handle">handle</keyword>
+    <keyword ref="tqpaintdevice.html#isExtDev">isExtDev</keyword>
+    <keyword ref="tqpaintdevice.html#paintingActive">paintingActive</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppCells">x11AppCells</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppColormap">x11AppColormap</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppDefaultColormap">x11AppDefaultColormap</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppDefaultVisual">x11AppDefaultVisual</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppDepth">x11AppDepth</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppDisplay">x11AppDisplay</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppDpiX">x11AppDpiX</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppDpiY">x11AppDpiY</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppRootWindow">x11AppRootWindow</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppScreen">x11AppScreen</keyword>
+    <keyword ref="tqpaintdevice.html#x11AppVisual">x11AppVisual</keyword>
+    <keyword ref="tqpaintdevice.html#x11Cells">x11Cells</keyword>
+    <keyword ref="tqpaintdevice.html#x11Colormap">x11Colormap</keyword>
+    <keyword ref="tqpaintdevice.html#x11DefaultColormap">x11DefaultColormap</keyword>
+    <keyword ref="tqpaintdevice.html#x11DefaultVisual">x11DefaultVisual</keyword>
+    <keyword ref="tqpaintdevice.html#x11Depth">x11Depth</keyword>
+    <keyword ref="tqpaintdevice.html#x11Display">x11Display</keyword>
+    <keyword ref="tqpaintdevice.html#x11Screen">x11Screen</keyword>
+    <keyword ref="tqpaintdevice.html#x11SetAppDpiX">x11SetAppDpiX</keyword>
+    <keyword ref="tqpaintdevice.html#x11SetAppDpiY">x11SetAppDpiY</keyword>
+    <keyword ref="tqpaintdevice.html#x11Visual">x11Visual</keyword>
+    <keyword ref="tqpaintdevice.html#~TQPaintDevice">~TQPaintDevice</keyword>
+    <keyword ref="tqpaintdevice.html#bitBlt">bitBlt</keyword>
+    <section ref="tqpaintdevice-members.html" title="List of All Member Functions"/>
+    <section ref="tqpaintdevice-h.html" title="Header File"/>
 </section>
-<section ref="ntqpaintdevicemetrics.html" title="QPaintDeviceMetrics Class Reference">
-    <keyword ref="ntqpaintdevicemetrics.html">QPaintDeviceMetrics</keyword>
-    <keyword ref="ntqpaintdevicemetrics.html#depth">depth</keyword>
-    <keyword ref="ntqpaintdevicemetrics.html#height">height</keyword>
-    <keyword ref="ntqpaintdevicemetrics.html#heightMM">heightMM</keyword>
-    <keyword ref="ntqpaintdevicemetrics.html#logicalDpiX">logicalDpiX</keyword>
-    <keyword ref="ntqpaintdevicemetrics.html#logicalDpiY">logicalDpiY</keyword>
-    <keyword ref="ntqpaintdevicemetrics.html#numColors">numColors</keyword>
-    <keyword ref="ntqpaintdevicemetrics.html#width">width</keyword>
-    <keyword ref="ntqpaintdevicemetrics.html#widthMM">widthMM</keyword>
-    <section ref="qpaintdevicemetrics-members.html" title="List of All Member Functions"/>
-    <section ref="qpaintdevicemetrics-h.html" title="Header File"/>
+<section ref="tqpaintdevicemetrics.html" title="TQPaintDeviceMetrics Class Reference">
+    <keyword ref="tqpaintdevicemetrics.html">TQPaintDeviceMetrics</keyword>
+    <keyword ref="tqpaintdevicemetrics.html#depth">depth</keyword>
+    <keyword ref="tqpaintdevicemetrics.html#height">height</keyword>
+    <keyword ref="tqpaintdevicemetrics.html#heightMM">heightMM</keyword>
+    <keyword ref="tqpaintdevicemetrics.html#logicalDpiX">logicalDpiX</keyword>
+    <keyword ref="tqpaintdevicemetrics.html#logicalDpiY">logicalDpiY</keyword>
+    <keyword ref="tqpaintdevicemetrics.html#numColors">numColors</keyword>
+    <keyword ref="tqpaintdevicemetrics.html#width">width</keyword>
+    <keyword ref="tqpaintdevicemetrics.html#widthMM">widthMM</keyword>
+    <section ref="tqpaintdevicemetrics-members.html" title="List of All Member Functions"/>
+    <section ref="tqpaintdevicemetrics-h.html" title="Header File"/>
 </section>
-<section ref="ntqpainter.html" title="QPainter Class Reference">
-    <keyword ref="ntqpainter.html">QPainter</keyword>
-    <keyword ref="ntqpainter.html#CoordinateMode">CoordinateMode</keyword>
-    <keyword ref="ntqpainter.html#TextDirection">TextDirection</keyword>
-    <keyword ref="ntqpainter.html#backgroundColor">backgroundColor</keyword>
-    <keyword ref="ntqpainter.html#backgroundMode">backgroundMode</keyword>
-    <keyword ref="ntqpainter.html#begin">begin</keyword>
-    <keyword ref="ntqpainter.html#boundingRect">boundingRect</keyword>
-    <keyword ref="ntqpainter.html#brush">brush</keyword>
-    <keyword ref="ntqpainter.html#brushOrigin">brushOrigin</keyword>
-    <keyword ref="ntqpainter.html#clipRegion">clipRegion</keyword>
-    <keyword ref="ntqpainter.html#device">device</keyword>
-    <keyword ref="ntqpainter.html#drawArc">drawArc</keyword>
-    <keyword ref="ntqpainter.html#drawChord">drawChord</keyword>
-    <keyword ref="ntqpainter.html#drawConvexPolygon">drawConvexPolygon</keyword>
-    <keyword ref="ntqpainter.html#drawCubicBezier">drawCubicBezier</keyword>
-    <keyword ref="ntqpainter.html#drawEllipse">drawEllipse</keyword>
-    <keyword ref="ntqpainter.html#drawImage">drawImage</keyword>
-    <keyword ref="ntqpainter.html#drawLine">drawLine</keyword>
-    <keyword ref="ntqpainter.html#drawLineSegments">drawLineSegments</keyword>
-    <keyword ref="ntqpainter.html#drawPicture">drawPicture</keyword>
-    <keyword ref="ntqpainter.html#drawPie">drawPie</keyword>
-    <keyword ref="ntqpainter.html#drawPixmap">drawPixmap</keyword>
-    <keyword ref="ntqpainter.html#drawPoint">drawPoint</keyword>
-    <keyword ref="ntqpainter.html#drawPoints">drawPoints</keyword>
-    <keyword ref="ntqpainter.html#drawPolygon">drawPolygon</keyword>
-    <keyword ref="ntqpainter.html#drawPolyline">drawPolyline</keyword>
-    <keyword ref="ntqpainter.html#drawRect">drawRect</keyword>
-    <keyword ref="ntqpainter.html#drawRoundRect">drawRoundRect</keyword>
-    <keyword ref="ntqpainter.html#drawText">drawText</keyword>
-    <keyword ref="ntqpainter.html#drawTiledPixmap">drawTiledPixmap</keyword>
-    <keyword ref="ntqpainter.html#drawWinFocusRect">drawWinFocusRect</keyword>
-    <keyword ref="ntqpainter.html#end">end</keyword>
-    <keyword ref="ntqpainter.html#eraseRect">eraseRect</keyword>
-    <keyword ref="ntqpainter.html#fillRect">fillRect</keyword>
-    <keyword ref="ntqpainter.html#flush">flush</keyword>
-    <keyword ref="ntqpainter.html#font">font</keyword>
-    <keyword ref="ntqpainter.html#fontInfo">fontInfo</keyword>
-    <keyword ref="ntqpainter.html#fontMetrics">fontMetrics</keyword>
-    <keyword ref="ntqpainter.html#handle">handle</keyword>
-    <keyword ref="ntqpainter.html#hasClipping">hasClipping</keyword>
-    <keyword ref="ntqpainter.html#hasViewXForm">hasViewXForm</keyword>
-    <keyword ref="ntqpainter.html#hasWorldXForm">hasWorldXForm</keyword>
-    <keyword ref="ntqpainter.html#isActive">isActive</keyword>
-    <keyword ref="ntqpainter.html#lineTo">lineTo</keyword>
-    <keyword ref="ntqpainter.html#moveTo">moveTo</keyword>
-    <keyword ref="ntqpainter.html#pen">pen</keyword>
-    <keyword ref="ntqpainter.html#rasterOp">rasterOp</keyword>
-    <keyword ref="ntqpainter.html#redirect">redirect</keyword>
-    <keyword ref="ntqpainter.html#resetXForm">resetXForm</keyword>
-    <keyword ref="ntqpainter.html#restore">restore</keyword>
-    <keyword ref="ntqpainter.html#rotate">rotate</keyword>
-    <keyword ref="ntqpainter.html#save">save</keyword>
-    <keyword ref="ntqpainter.html#scale">scale</keyword>
-    <keyword ref="ntqpainter.html#setBackgroundColor">setBackgroundColor</keyword>
-    <keyword ref="ntqpainter.html#setBackgroundMode">setBackgroundMode</keyword>
-    <keyword ref="ntqpainter.html#setBrush">setBrush</keyword>
-    <keyword ref="ntqpainter.html#setBrushOrigin">setBrushOrigin</keyword>
-    <keyword ref="ntqpainter.html#setClipRect">setClipRect</keyword>
-    <keyword ref="ntqpainter.html#setClipRegion">setClipRegion</keyword>
-    <keyword ref="ntqpainter.html#setClipping">setClipping</keyword>
-    <keyword ref="ntqpainter.html#setFont">setFont</keyword>
-    <keyword ref="ntqpainter.html#setPen">setPen</keyword>
-    <keyword ref="ntqpainter.html#setRasterOp">setRasterOp</keyword>
-    <keyword ref="ntqpainter.html#setTabArray">setTabArray</keyword>
-    <keyword ref="ntqpainter.html#setTabStops">setTabStops</keyword>
-    <keyword ref="ntqpainter.html#setViewXForm">setViewXForm</keyword>
-    <keyword ref="ntqpainter.html#setViewport">setViewport</keyword>
-    <keyword ref="ntqpainter.html#setWindow">setWindow</keyword>
-    <keyword ref="ntqpainter.html#setWorldMatrix">setWorldMatrix</keyword>
-    <keyword ref="ntqpainter.html#setWorldXForm">setWorldXForm</keyword>
-    <keyword ref="ntqpainter.html#shear">shear</keyword>
-    <keyword ref="ntqpainter.html#tabArray">tabArray</keyword>
-    <keyword ref="ntqpainter.html#tabStops">tabStops</keyword>
-    <keyword ref="ntqpainter.html#translate">translate</keyword>
-    <keyword ref="ntqpainter.html#viewport">viewport</keyword>
-    <keyword ref="ntqpainter.html#window">window</keyword>
-    <keyword ref="ntqpainter.html#worldMatrix">worldMatrix</keyword>
-    <keyword ref="ntqpainter.html#xForm">xForm</keyword>
-    <keyword ref="ntqpainter.html#xFormDev">xFormDev</keyword>
-    <keyword ref="ntqpainter.html#~QPainter">~QPainter</keyword>
-    <keyword ref="ntqpainter.html#qDrawPlainRect">qDrawPlainRect</keyword>
-    <keyword ref="ntqpainter.html#qDrawShadeLine">qDrawShadeLine</keyword>
-    <keyword ref="ntqpainter.html#qDrawShadePanel">qDrawShadePanel</keyword>
-    <keyword ref="ntqpainter.html#qDrawShadeRect">qDrawShadeRect</keyword>
-    <keyword ref="ntqpainter.html#qDrawWinButton">qDrawWinButton</keyword>
-    <keyword ref="ntqpainter.html#qDrawWinPanel">qDrawWinPanel</keyword>
-    <section ref="qpainter-members.html" title="List of All Member Functions"/>
-    <section ref="qpainter-h.html" title="Header File"/>
+<section ref="tqpainter.html" title="TQPainter Class Reference">
+    <keyword ref="tqpainter.html">TQPainter</keyword>
+    <keyword ref="tqpainter.html#CoordinateMode">CoordinateMode</keyword>
+    <keyword ref="tqpainter.html#TextDirection">TextDirection</keyword>
+    <keyword ref="tqpainter.html#backgroundColor">backgroundColor</keyword>
+    <keyword ref="tqpainter.html#backgroundMode">backgroundMode</keyword>
+    <keyword ref="tqpainter.html#begin">begin</keyword>
+    <keyword ref="tqpainter.html#boundingRect">boundingRect</keyword>
+    <keyword ref="tqpainter.html#brush">brush</keyword>
+    <keyword ref="tqpainter.html#brushOrigin">brushOrigin</keyword>
+    <keyword ref="tqpainter.html#clipRegion">clipRegion</keyword>
+    <keyword ref="tqpainter.html#device">device</keyword>
+    <keyword ref="tqpainter.html#drawArc">drawArc</keyword>
+    <keyword ref="tqpainter.html#drawChord">drawChord</keyword>
+    <keyword ref="tqpainter.html#drawConvexPolygon">drawConvexPolygon</keyword>
+    <keyword ref="tqpainter.html#drawCubicBezier">drawCubicBezier</keyword>
+    <keyword ref="tqpainter.html#drawEllipse">drawEllipse</keyword>
+    <keyword ref="tqpainter.html#drawImage">drawImage</keyword>
+    <keyword ref="tqpainter.html#drawLine">drawLine</keyword>
+    <keyword ref="tqpainter.html#drawLineSegments">drawLineSegments</keyword>
+    <keyword ref="tqpainter.html#drawPicture">drawPicture</keyword>
+    <keyword ref="tqpainter.html#drawPie">drawPie</keyword>
+    <keyword ref="tqpainter.html#drawPixmap">drawPixmap</keyword>
+    <keyword ref="tqpainter.html#drawPoint">drawPoint</keyword>
+    <keyword ref="tqpainter.html#drawPoints">drawPoints</keyword>
+    <keyword ref="tqpainter.html#drawPolygon">drawPolygon</keyword>
+    <keyword ref="tqpainter.html#drawPolyline">drawPolyline</keyword>
+    <keyword ref="tqpainter.html#drawRect">drawRect</keyword>
+    <keyword ref="tqpainter.html#drawRoundRect">drawRoundRect</keyword>
+    <keyword ref="tqpainter.html#drawText">drawText</keyword>
+    <keyword ref="tqpainter.html#drawTiledPixmap">drawTiledPixmap</keyword>
+    <keyword ref="tqpainter.html#drawWinFocusRect">drawWinFocusRect</keyword>
+    <keyword ref="tqpainter.html#end">end</keyword>
+    <keyword ref="tqpainter.html#eraseRect">eraseRect</keyword>
+    <keyword ref="tqpainter.html#fillRect">fillRect</keyword>
+    <keyword ref="tqpainter.html#flush">flush</keyword>
+    <keyword ref="tqpainter.html#font">font</keyword>
+    <keyword ref="tqpainter.html#fontInfo">fontInfo</keyword>
+    <keyword ref="tqpainter.html#fontMetrics">fontMetrics</keyword>
+    <keyword ref="tqpainter.html#handle">handle</keyword>
+    <keyword ref="tqpainter.html#hasClipping">hasClipping</keyword>
+    <keyword ref="tqpainter.html#hasViewXForm">hasViewXForm</keyword>
+    <keyword ref="tqpainter.html#hasWorldXForm">hasWorldXForm</keyword>
+    <keyword ref="tqpainter.html#isActive">isActive</keyword>
+    <keyword ref="tqpainter.html#lineTo">lineTo</keyword>
+    <keyword ref="tqpainter.html#moveTo">moveTo</keyword>
+    <keyword ref="tqpainter.html#pen">pen</keyword>
+    <keyword ref="tqpainter.html#rasterOp">rasterOp</keyword>
+    <keyword ref="tqpainter.html#redirect">redirect</keyword>
+    <keyword ref="tqpainter.html#resetXForm">resetXForm</keyword>
+    <keyword ref="tqpainter.html#restore">restore</keyword>
+    <keyword ref="tqpainter.html#rotate">rotate</keyword>
+    <keyword ref="tqpainter.html#save">save</keyword>
+    <keyword ref="tqpainter.html#scale">scale</keyword>
+    <keyword ref="tqpainter.html#setBackgroundColor">setBackgroundColor</keyword>
+    <keyword ref="tqpainter.html#setBackgroundMode">setBackgroundMode</keyword>
+    <keyword ref="tqpainter.html#setBrush">setBrush</keyword>
+    <keyword ref="tqpainter.html#setBrushOrigin">setBrushOrigin</keyword>
+    <keyword ref="tqpainter.html#setClipRect">setClipRect</keyword>
+    <keyword ref="tqpainter.html#setClipRegion">setClipRegion</keyword>
+    <keyword ref="tqpainter.html#setClipping">setClipping</keyword>
+    <keyword ref="tqpainter.html#setFont">setFont</keyword>
+    <keyword ref="tqpainter.html#setPen">setPen</keyword>
+    <keyword ref="tqpainter.html#setRasterOp">setRasterOp</keyword>
+    <keyword ref="tqpainter.html#setTabArray">setTabArray</keyword>
+    <keyword ref="tqpainter.html#setTabStops">setTabStops</keyword>
+    <keyword ref="tqpainter.html#setViewXForm">setViewXForm</keyword>
+    <keyword ref="tqpainter.html#setViewport">setViewport</keyword>
+    <keyword ref="tqpainter.html#setWindow">setWindow</keyword>
+    <keyword ref="tqpainter.html#setWorldMatrix">setWorldMatrix</keyword>
+    <keyword ref="tqpainter.html#setWorldXForm">setWorldXForm</keyword>
+    <keyword ref="tqpainter.html#shear">shear</keyword>
+    <keyword ref="tqpainter.html#tabArray">tabArray</keyword>
+    <keyword ref="tqpainter.html#tabStops">tabStops</keyword>
+    <keyword ref="tqpainter.html#translate">translate</keyword>
+    <keyword ref="tqpainter.html#viewport">viewport</keyword>
+    <keyword ref="tqpainter.html#window">window</keyword>
+    <keyword ref="tqpainter.html#worldMatrix">worldMatrix</keyword>
+    <keyword ref="tqpainter.html#xForm">xForm</keyword>
+    <keyword ref="tqpainter.html#xFormDev">xFormDev</keyword>
+    <keyword ref="tqpainter.html#~TQPainter">~TQPainter</keyword>
+    <keyword ref="tqpainter.html#qDrawPlainRect">qDrawPlainRect</keyword>
+    <keyword ref="tqpainter.html#qDrawShadeLine">qDrawShadeLine</keyword>
+    <keyword ref="tqpainter.html#qDrawShadePanel">qDrawShadePanel</keyword>
+    <keyword ref="tqpainter.html#qDrawShadeRect">qDrawShadeRect</keyword>
+    <keyword ref="tqpainter.html#qDrawWinButton">qDrawWinButton</keyword>
+    <keyword ref="tqpainter.html#qDrawWinPanel">qDrawWinPanel</keyword>
+    <section ref="tqpainter-members.html" title="List of All Member Functions"/>
+    <section ref="tqpainter-h.html" title="Header File"/>
 </section>
-<section ref="qpaintevent.html" title="QPaintEvent Class Reference">
-    <keyword ref="qpaintevent.html">QPaintEvent</keyword>
-    <keyword ref="qpaintevent.html#erased">erased</keyword>
-    <keyword ref="qpaintevent.html#rect">rect</keyword>
-    <keyword ref="qpaintevent.html#region">region</keyword>
-    <section ref="qpaintevent-members.html" title="List of All Member Functions"/>
+<section ref="tqpaintevent.html" title="TQPaintEvent Class Reference">
+    <keyword ref="tqpaintevent.html">TQPaintEvent</keyword>
+    <keyword ref="tqpaintevent.html#erased">erased</keyword>
+    <keyword ref="tqpaintevent.html#rect">rect</keyword>
+    <keyword ref="tqpaintevent.html#region">region</keyword>
+    <section ref="tqpaintevent-members.html" title="List of All Member Functions"/>
     <section ref="qevent-h.html" title="Header File"/>
 </section>
 <section ref="tqpair.html" title="TQPair Class Reference">
@@ -9269,8 +9269,8 @@
 <section ref="forever-example.html" title="A Rectangle Draw &quot;Benchmark&quot;">
     <keyword ref="forever-example.html">A Rectangle Draw &quot;Benchmark&quot;</keyword>
 </section>
-<section ref="simple-font-demo-example.html" title="A simple demonstration of QFont member functions">
-    <keyword ref="simple-font-demo-example.html">A simple demonstration of QFont member functions</keyword>
+<section ref="simple-font-demo-example.html" title="A simple demonstration of TQFont member functions">
+    <keyword ref="simple-font-demo-example.html">A simple demonstration of TQFont member functions</keyword>
 </section>
 <section ref="httpd-example.html" title="A simple HTTP daemon">
     <keyword ref="httpd-example.html">A simple HTTP daemon</keyword>
@@ -9659,8 +9659,8 @@
 <section ref="qembed.html" title="QEmbed - File and Image Embedder">
     <keyword ref="qembed.html">QEmbed - File and Image Embedder</keyword>
 </section>
-<section ref="qfont-examples.html" title="QFont Examples">
-    <keyword ref="qfont-examples.html">qfont-examples</keyword>
+<section ref="tqfont-examples.html" title="TQFont Examples">
+    <keyword ref="tqfont-examples.html">tqfont-examples</keyword>
 </section>
 <section ref="qmag-example.html" title="QMag">
     <keyword ref="qmag-example.html">QMag</keyword>

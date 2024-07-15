@@ -34,8 +34,8 @@
 #include "colorbutton.h"
 
 #include <ntqapplication.h>
-#include <ntqcolordialog.h>
-#include <ntqpainter.h>
+#include <tqcolordialog.h>
+#include <tqpainter.h>
 #include <tqdragobject.h>
 #include <tqstyle.h>
 

@@ -58,7 +58,7 @@ qwheelevent.h ntqevent.h
 qtabletevent.h ntqevent.h
 qkeyevent.h ntqevent.h
 qfocusevent.h ntqevent.h
-qpaintevent.h ntqevent.h
+tqpaintevent.h ntqevent.h
 qmoveevent.h ntqevent.h
 qresizeevent.h ntqevent.h
 qcloseevent.h ntqevent.h
@@ -121,7 +121,7 @@ qnpwidget.h ntqnp.h
 qnpinstance.h ntqnp.h
 qnplugin.h ntqnp.h
 tqobjectlistiterator.h tqobjectlist.h
-qcolorgroup.h ntqpalette.h
+tqcolorgroup.h ntqpalette.h
 qpngimagepacker.h ntqpngio.h
 tqptrdictiterator.h tqptrdict.h
 tqptrlistiterator.h tqptrlist.h

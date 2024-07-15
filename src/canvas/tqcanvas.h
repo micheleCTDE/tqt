@@ -45,7 +45,7 @@
 #include "ntqscrollview.h"
 #include "ntqpixmap.h"
 #include "tqptrlist.h"
-#include "ntqbrush.h"
+#include "tqbrush.h"
 #include "ntqpen.h"
 #include "tqvaluelist.h"
 #include "ntqpointarray.h"

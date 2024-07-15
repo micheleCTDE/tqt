@@ -40,8 +40,8 @@
 
 #ifndef TQT_NO_SVG
 
-#include "ntqpainter.h"
-#include "ntqpaintdevicemetrics.h"
+#include "tqpainter.h"
+#include "tqpaintdevicemetrics.h"
 #include "tqfile.h"
 #include "tqmap.h"
 #include "tqregexp.h"

@@ -37,7 +37,7 @@
 #include "metadatabase.h"
 #include "widgetfactory.h"
 #include "project.h"
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqcombobox.h>
 #include <ntqmetaobject.h>
 #include <ntqcombobox.h>

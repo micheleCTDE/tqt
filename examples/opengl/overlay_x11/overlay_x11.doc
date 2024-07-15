@@ -69,7 +69,7 @@ the widget you put in the layout, and make it call setGeometry() on
 the other widget with its own geometry as parameters, thus keeping the
 two widgets' geometries synchronized.
 
-\i \e{Using together with QPalette and QColorGroup.} Instead of the
+\i \e{Using together with QPalette and TQColorGroup.} Instead of the
 simplistic setBackgroundColor( transparentColor ), you can
 use Qt's QPalette system to make your overlay widgets use
 transparent color for what you want. This way, the normal TQt widgets

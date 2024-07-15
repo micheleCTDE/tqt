@@ -19,12 +19,12 @@
 #include <ntqlcdnumber.h>
 #include <ntqslider.h>
 #include <tqmenubar.h>
-#include <ntqfontdialog.h>
+#include <tqfontdialog.h>
 #include <ntqlayout.h>
 #include <ntqvbox.h>
 #include <tqwidgetstack.h>
 
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpixmap.h>
 #include <ntqpicture.h>
 

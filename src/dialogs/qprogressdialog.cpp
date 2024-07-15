@@ -43,7 +43,7 @@
 #ifndef TQT_NO_PROGRESSDIALOG
 
 #include "ntqaccel.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "tqdatetime.h"
 #include "ntqapplication.h"

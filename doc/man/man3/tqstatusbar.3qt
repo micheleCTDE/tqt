@@ -61,7 +61,7 @@ Inherits TQWidget.
 .SS "Protected Members"
 .in +1c
 .ti -1c
-.BI "virtual void \fBpaintEvent\fR ( QPaintEvent * )"
+.BI "virtual void \fBpaintEvent\fR ( TQPaintEvent * )"
 .br
 .ti -1c
 .BI "void \fBreformat\fR ()"
@@ -159,7 +159,7 @@ Hides the normal status indications and displays \fImessage\fR for \fIms\fR mill
 This signal is emitted when the temporary status messages changes. \fImessage\fR is the new temporary message, and is a null-string when the message has been removed.
 .PP
 See also message() and clear().
-.SH "void TQStatusBar::paintEvent ( QPaintEvent * )\fC [virtual protected]\fR"
+.SH "void TQStatusBar::paintEvent ( TQPaintEvent * )\fC [virtual protected]\fR"
 Shows the temporary message, if appropriate.
 .PP
 Reimplemented from TQWidget.

@@ -101,7 +101,7 @@ United States and other countries.
 <p> <p>See also <a href="graphics.html">Graphics Classes</a> and <a href="images.html">Image Processing Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQGLContext"></a>TQGLContext::TQGLContext ( const&nbsp;<a href="qglformat.html">TQGLFormat</a>&nbsp;&amp;&nbsp;format, <a href="ntqpaintdevice.html">TQPaintDevice</a>&nbsp;*&nbsp;device )
+<h3 class=fn><a name="TQGLContext"></a>TQGLContext::TQGLContext ( const&nbsp;<a href="qglformat.html">TQGLFormat</a>&nbsp;&amp;&nbsp;format, <a href="tqpaintdevice.html">TQPaintDevice</a>&nbsp;*&nbsp;device )
 </h3>
 Constructs an OpenGL context for the paint device <em>device</em>, which
 can be a widget or a pixmap. The <em>format</em> specifies several
@@ -192,7 +192,7 @@ commands will currently be directed. Returns 0 if no context is
 current.
 <p> <p>See also <a href="#makeCurrent">makeCurrent</a>().
 
-<h3 class=fn><a href="ntqpaintdevice.html">TQPaintDevice</a>&nbsp;* <a name="device"></a>TQGLContext::device () const
+<h3 class=fn><a href="tqpaintdevice.html">TQPaintDevice</a>&nbsp;* <a name="device"></a>TQGLContext::device () const
 </h3>
 
 <p> Returns the paint device set for this context.
@@ -217,7 +217,7 @@ to call this function; TQGLContext calls it as necessary.
 subset of what was requested).
 <p> <p>See also <a href="#requestedFormat">requestedFormat</a>().
 
-<h3 class=fn>void <a name="generateFontDisplayLists"></a>TQGLContext::generateFontDisplayLists ( const&nbsp;<a href="ntqfont.html">TQFont</a>&nbsp;&amp;&nbsp;font, int&nbsp;listBase )<tt> [protected]</tt>
+<h3 class=fn>void <a name="generateFontDisplayLists"></a>TQGLContext::generateFontDisplayLists ( const&nbsp;<a href="tqfont.html">TQFont</a>&nbsp;&amp;&nbsp;font, int&nbsp;listBase )<tt> [protected]</tt>
 </h3>
 
 <p> Generates a set of 256 display lists for the 256 first characters
@@ -256,18 +256,18 @@ is made current.
 <p> In some very rare cases the underlying call may fail. If this
 occurs an error message is output to stderr.
 
-<h3 class=fn><a href="ntqcolor.html">TQColor</a> <a name="overlayTransparentColor"></a>TQGLContext::overlayTransparentColor () const
+<h3 class=fn><a href="tqcolor.html">TQColor</a> <a name="overlayTransparentColor"></a>TQGLContext::overlayTransparentColor () const
 </h3>
 
 <p> If this context is a valid context in an overlay plane, returns
-the plane's transparent color. Otherwise returns an <a href="ntqcolor.html#isValid">invalid</a> color.
-<p> The returned color's <a href="ntqcolor.html#pixel">pixel</a> value is
+the plane's transparent color. Otherwise returns an <a href="tqcolor.html#isValid">invalid</a> color.
+<p> The returned color's <a href="tqcolor.html#pixel">pixel</a> value is
 the index of the transparent color in the colormap of the overlay
 plane. (Naturally, the color's RGB values are meaningless.)
-<p> The returned <a href="ntqcolor.html">TQColor</a> object will generally work as expected only
+<p> The returned <a href="tqcolor.html">TQColor</a> object will generally work as expected only
 when passed as the argument to <a href="qglwidget.html#qglColor">TQGLWidget::qglColor</a>() or
 <a href="qglwidget.html#qglClearColor">TQGLWidget::qglClearColor</a>(). Under certain circumstances it can
-also be used to draw transparent graphics with a <a href="ntqpainter.html">TQPainter</a>. See the
+also be used to draw transparent graphics with a <a href="tqpainter.html">TQPainter</a>. See the
 examples/opengl/overlay_x11 example for details.
 
 <h3 class=fn><a href="qglformat.html">TQGLFormat</a> <a name="requestedFormat"></a>TQGLContext::requestedFormat () const

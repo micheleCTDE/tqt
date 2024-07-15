@@ -10,7 +10,7 @@
 #include <ntqapplication.h>
 #include <ntqcombobox.h>
 #include <tqmap.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqsqldatabase.h>
 #include <tqsqlcursor.h>
 #include <tqsqleditorfactory.h>

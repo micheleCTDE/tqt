@@ -726,7 +726,7 @@ immediately unless <a href="#dragObject">dragObject</a>() returns 0.
 create a <a href="tqdragobject.html">TQDragObject</a> depending on the selected items.
 <p> <p>See also <a href="#dropped">dropped</a>().
 
-<h3 class=fn>void <a name="drawContents"></a>TQTable::drawContents ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;cx, int&nbsp;cy, int&nbsp;cw, int&nbsp;ch )<tt> [virtual protected]</tt>
+<h3 class=fn>void <a name="drawContents"></a>TQTable::drawContents ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;cx, int&nbsp;cy, int&nbsp;cw, int&nbsp;ch )<tt> [virtual protected]</tt>
 </h3>
 Draws the table contents on the painter <em>p</em>. This function is
 optimized so that it only draws the cells inside the <em>cw</em> pixels
@@ -918,7 +918,7 @@ See the <a href="ntqtable.html#numRows-prop">"numRows"</a> property for details.
 <h3 class=fn>int <a name="numSelections"></a>TQTable::numSelections () const
 </h3><p>Returns the number of selections.
 See the <a href="ntqtable.html#numSelections-prop">"numSelections"</a> property for details.
-<h3 class=fn>void <a name="paintCell"></a>TQTable::paintCell ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;row, int&nbsp;col, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;cr, bool&nbsp;selected, const&nbsp;<a href="qcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="paintCell"></a>TQTable::paintCell ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;row, int&nbsp;col, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;cr, bool&nbsp;selected, const&nbsp;<a href="tqcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg )<tt> [virtual]</tt>
 </h3>
 Paints the cell at <em>row</em>, <em>col</em> on the painter <em>p</em>. The painter
 has already been translated to the cell's origin. <em>cr</em> describes
@@ -946,13 +946,13 @@ maximum efficiency. If you want clipping, use code like this:
     </pre>
  
 
-<h3 class=fn>void <a name="paintCell-2"></a>TQTable::paintCell ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;row, int&nbsp;col, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;cr, bool&nbsp;selected )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="paintCell-2"></a>TQTable::paintCell ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;row, int&nbsp;col, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;cr, bool&nbsp;selected )<tt> [virtual]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Use the other <a href="#paintCell">paintCell</a>() function. This function is only included
 for backwards compatibilty.
 
-<h3 class=fn>void <a name="paintEmptyArea"></a>TQTable::paintEmptyArea ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;cx, int&nbsp;cy, int&nbsp;cw, int&nbsp;ch )<tt> [virtual protected]</tt>
+<h3 class=fn>void <a name="paintEmptyArea"></a>TQTable::paintEmptyArea ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;cx, int&nbsp;cy, int&nbsp;cw, int&nbsp;ch )<tt> [virtual protected]</tt>
 </h3>
 This function fills the <em>cw</em> pixels wide and <em>ch</em> pixels high
 rectangle starting at position <em>cx</em>, <em>cy</em> with the background
@@ -960,7 +960,7 @@ color using the painter <em>p</em>.
 <p> <a href="#paintEmptyArea">paintEmptyArea</a>() is invoked by <a href="#drawContents">drawContents</a>() to erase or fill
 unused areas.
 
-<h3 class=fn>void <a name="paintFocus"></a>TQTable::paintFocus ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;cr )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="paintFocus"></a>TQTable::paintFocus ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;cr )<tt> [virtual]</tt>
 </h3>
 Draws the focus rectangle of the current cell (see <a href="#currentRow">currentRow</a>(),
 <a href="#currentColumn">currentColumn</a>()).

@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include <ntqvbox.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 
 #include "previewframe.h"
 

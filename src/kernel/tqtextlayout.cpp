@@ -39,9 +39,9 @@
 #include "tqtextlayout_p.h"
 #include "tqtextengine_p.h"
 
-#include <ntqfont.h>
+#include <tqfont.h>
 #include <ntqapplication.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 
 
 TQRect TQTextItem::rect() const

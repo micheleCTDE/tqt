@@ -49,7 +49,7 @@
 #include "tqptrlist.h"
 #include "tqmap.h"
 #include "ntqcursor.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqmenubar.h"
 #include "tqpopupmenu.h"
 #include "tqtoolbar.h"

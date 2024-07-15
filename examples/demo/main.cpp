@@ -41,7 +41,7 @@
 #include <tqimage.h>
 
 #include <ntqtabwidget.h>
-#include <ntqfont.h>
+#include <tqfont.h>
 #include <tqworkspace.h>
 #include <tqwidgetstack.h>
 

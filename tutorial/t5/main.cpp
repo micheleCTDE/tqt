@@ -8,7 +8,7 @@
 #include <ntqpushbutton.h>
 #include <ntqslider.h>
 #include <ntqlcdnumber.h>
-#include <ntqfont.h>
+#include <tqfont.h>
 
 #include <ntqvbox.h>
 

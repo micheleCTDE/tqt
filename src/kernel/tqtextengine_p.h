@@ -41,7 +41,7 @@
 #include "ntqglobal.h"
 #include "tqstring.h"
 #include "ntqnamespace.h"
-#include <private/qfontdata_p.h>
+#include <private/tqfontdata_p.h>
 #endif // QT_H
 
 #include <stdlib.h>

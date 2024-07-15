@@ -322,7 +322,7 @@
     </message>
 </context>
 <context>
-    <name>QColorDialog</name>
+    <name>TQColorDialog</name>
     <message>
         <source>Hu&amp;e:</source>
         <translation>&amp;Teinte :</translation>
@@ -724,7 +724,7 @@ Vérifier le chemin et le nom du fichier.</translation>
     </message>
 </context>
 <context>
-    <name>QFont</name>
+    <name>TQFont</name>
     <message>
         <source>Latin</source>
         <translation>Latin</translation>
@@ -935,7 +935,7 @@ Vérifier le chemin et le nom du fichier.</translation>
     </message>
 </context>
 <context>
-    <name>QFontDialog</name>
+    <name>TQFontDialog</name>
     <message>
         <source>&amp;Font</source>
         <translation>&amp;Police</translation>

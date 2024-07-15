@@ -49,7 +49,7 @@
 #include "tqwidgetstack.h"
 #include "ntqapplication.h"
 #include "tqptrlist.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqaccel.h"
 
 /*! \file wizard/wizard.cpp */

@@ -115,13 +115,13 @@ Inherits TQWidget.
 .SS "Protected Members"
 .in +1c
 .ti -1c
-.BI "virtual void \fBpaint\fR ( QPainter * p, QTab * t, bool selected ) const"
+.BI "virtual void \fBpaint\fR ( TQPainter * p, QTab * t, bool selected ) const"
 .br
 .ti -1c
-.BI "virtual void \fBpaintLabel\fR ( QPainter * p, const QRect & br, QTab * t, bool has_focus ) const"
+.BI "virtual void \fBpaintLabel\fR ( TQPainter * p, const QRect & br, QTab * t, bool has_focus ) const"
 .br
 .ti -1c
-.BI "virtual void \fBpaintEvent\fR ( QPaintEvent * e )"
+.BI "virtual void \fBpaintEvent\fR ( TQPaintEvent * e )"
 .br
 .ti -1c
 .BI "TQPtrList<QTab> * \fBtabList\fR ()"
@@ -204,17 +204,17 @@ Returns the id of the tab that has the keyboard focus. See the "keyboardFocusTab
 QTabBar emits the signal whenever the layout of the tab bar has been recalculated, for example when the contents of a tab change.
 .SH "void QTabBar::layoutTabs ()\fC [virtual]\fR"
 Lays out all existing tabs according to their label and their iconset.
-.SH "void QTabBar::paint ( QPainter * p, QTab * t, bool selected ) const\fC [virtual protected]\fR"
+.SH "void QTabBar::paint ( TQPainter * p, QTab * t, bool selected ) const\fC [virtual protected]\fR"
 Paints the tab \fIt\fR using painter \fIp\fR. If and only if \fIselected\fR is TRUE, \fIt\fR is drawn currently selected.
 .PP
 This virtual function may be reimplemented to change the look of QTabBar. If you decide to reimplement it, you may also need to reimplement sizeHint().
-.SH "void QTabBar::paintEvent ( QPaintEvent * e )\fC [virtual protected]\fR"
+.SH "void QTabBar::paintEvent ( TQPaintEvent * e )\fC [virtual protected]\fR"
 Repaints the tab row. All the painting is done by paint(); paintEvent() only decides which tabs need painting and in what order. The event is passed in \fIe\fR.
 .PP
 See also paint().
 .PP
 Reimplemented from TQWidget.
-.SH "void QTabBar::paintLabel ( QPainter * p, const QRect & br, QTab * t, bool has_focus ) const\fC [virtual protected]\fR"
+.SH "void QTabBar::paintLabel ( TQPainter * p, const QRect & br, QTab * t, bool has_focus ) const\fC [virtual protected]\fR"
 Paints the label of tab \fIt\fR centered in rectangle \fIbr\fR using painter \fIp\fR. A focus indication is drawn if \fIhas_focus\fR is TRUE.
 .SH "void QTabBar::removeTab ( QTab * t )\fC [virtual]\fR"
 Removes tab \fIt\fR from the tab control, and deletes the tab.

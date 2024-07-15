@@ -43,7 +43,7 @@
 
 #include "tqptrlist.h"
 #include "ntqlayout.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqtimer.h"
 #include "ntqdrawutil.h"
 #include "tqstyle.h"

@@ -43,7 +43,7 @@
 #include "ntqrect.h"
 #include "tqtimer.h"
 #include "tqstyle.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 
 class TQSpinWidgetPrivate
 {

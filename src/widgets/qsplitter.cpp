@@ -48,7 +48,7 @@
 #include "ntqdrawutil.h"
 #include "tqmemarray.h"
 #include "tqobjectlist.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqptrlist.h"
 #include "tqstyle.h"
 

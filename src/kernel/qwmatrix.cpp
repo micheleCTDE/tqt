@@ -42,7 +42,7 @@
 #include "tqdatastream.h"
 #include "ntqregion.h"
 #if defined(TQ_WS_X11)
-double qsincos( double, bool calcCos );		// defined in qpainter_x11.cpp
+double qsincos( double, bool calcCos );		// defined in tqpainter_x11.cpp
 #else
 #include <math.h>
 #endif

@@ -56,9 +56,9 @@
 
 #undef Q_PRINTER_USE_TYPE42
 
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqapplication.h"
-#include "ntqpaintdevicemetrics.h"
+#include "tqpaintdevicemetrics.h"
 #include "tqimage.h"
 #include "tqdatetime.h"
 #include "tqstring.h"
@@ -70,7 +70,7 @@
 #include "tqtextcodec.h"
 #include "tqsettings.h"
 #include "tqmap.h"
-#include "ntqfontdatabase.h"
+#include "tqfontdatabase.h"
 #include "tqregexp.h"
 #include "tqbitmap.h"
 #include <private/qunicodetables_p.h>
@@ -96,8 +96,8 @@
 #endif
 
 #if defined( TQ_WS_X11 )
-#include "qfontdata_p.h"
-#include "qfontengine_p.h"
+#include "tqfontdata_p.h"
+#include "tqfontengine_p.h"
 #include "tqtextlayout_p.h"
 #include "tqtextengine_p.h"
 extern bool tqt_has_xft;

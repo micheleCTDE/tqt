@@ -45,7 +45,7 @@
 #include <ntqbutton.h>
 #include <ntqlayout.h>
 #include <ntqscrollview.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqstyle.h>
 #include <tqobjectlist.h>
 #include <ntqapplication.h>

@@ -37,7 +37,7 @@ body { background: #ffffff; color: black; }
 
 #include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="qprinter-h.html">ntqprinter.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 
@@ -136,7 +136,7 @@ void <a name="f175"></a>ChartForm::filePrint()
     if ( !m_printer )
         m_printer = new <a href="ntqprinter.html">TQPrinter</a>;
     if ( m_printer-&gt;<a href="ntqprinter.html#setup">setup</a>() ) {
-        <a href="ntqpainter.html">TQPainter</a> painter( m_printer );
+        <a href="tqpainter.html">TQPainter</a> painter( m_printer );
         m_canvas-&gt;drawArea( TQRect( 0, 0, m_canvas-&gt;width(), m_canvas-&gt;height() ),
                             &amp;painter, FALSE );
         if ( !m_printer-&gt;<a href="ntqprinter.html#outputFileName">outputFileName</a>().isEmpty() )

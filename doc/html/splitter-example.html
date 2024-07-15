@@ -52,7 +52,7 @@ decide for themselves how much space each child item should get.
 #include &lt;<a href="qsplitter-h.html">ntqsplitter.h</a>&gt;
 #include &lt;<a href="qmultilineedit-h.html">ntqmultilineedit.h</a>&gt;
 
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 
 
 class Test : public <a href="tqwidget.html">TQWidget</a> {
@@ -72,8 +72,8 @@ private:
 
 <a name="x1302"></a>void Test::<a href="tqwidget.html#paintEvent">paintEvent</a>(TQPaintEvent* e)
 {
-    <a href="ntqpainter.html">TQPainter</a> p(this);
-<a name="x1298"></a>    p.<a href="ntqpainter.html#setClipRect">setClipRect</a>(e-&gt;rect());
+    <a href="tqpainter.html">TQPainter</a> p(this);
+<a name="x1298"></a>    p.<a href="tqpainter.html#setClipRect">setClipRect</a>(e-&gt;rect());
     const int d = 1000; //large number
     int x1 = 0;
     int x2 = <a href="tqwidget.html#width">width</a>()-1;
@@ -81,16 +81,16 @@ private:
     int y2 = <a href="tqwidget.html#height">height</a>()-1;
 
     int x = (x1+x2)/2;
-<a name="x1297"></a>    p.<a href="ntqpainter.html#drawLine">drawLine</a>( x, y1, x+d, y1+d   );
-    p.<a href="ntqpainter.html#drawLine">drawLine</a>( x, y1, x-d, y1+d   );
-    p.<a href="ntqpainter.html#drawLine">drawLine</a>( x, y2, x+d, y2-d   );
-    p.<a href="ntqpainter.html#drawLine">drawLine</a>( x, y2, x-d, y2-d   );
+<a name="x1297"></a>    p.<a href="tqpainter.html#drawLine">drawLine</a>( x, y1, x+d, y1+d   );
+    p.<a href="tqpainter.html#drawLine">drawLine</a>( x, y1, x-d, y1+d   );
+    p.<a href="tqpainter.html#drawLine">drawLine</a>( x, y2, x+d, y2-d   );
+    p.<a href="tqpainter.html#drawLine">drawLine</a>( x, y2, x-d, y2-d   );
 
     int y = (y1+y2)/2;
-    p.<a href="ntqpainter.html#drawLine">drawLine</a>( x1, y, x1+d, y+d   );
-    p.<a href="ntqpainter.html#drawLine">drawLine</a>( x1, y, x1+d, y-d   );
-    p.<a href="ntqpainter.html#drawLine">drawLine</a>( x2, y, x2-d, y+d   );
-    p.<a href="ntqpainter.html#drawLine">drawLine</a>( x2, y, x2-d, y-d   );
+    p.<a href="tqpainter.html#drawLine">drawLine</a>( x1, y, x1+d, y+d   );
+    p.<a href="tqpainter.html#drawLine">drawLine</a>( x1, y, x1+d, y-d   );
+    p.<a href="tqpainter.html#drawLine">drawLine</a>( x2, y, x2-d, y+d   );
+    p.<a href="tqpainter.html#drawLine">drawLine</a>( x2, y, x2-d, y-d   );
 }
 
 

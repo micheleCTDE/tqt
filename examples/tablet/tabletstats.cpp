@@ -9,7 +9,7 @@
 
 #include <ntqlabel.h>
 #include <ntqlayout.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <math.h>
 
 #include "tabletstats.h"

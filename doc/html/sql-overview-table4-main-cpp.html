@@ -78,7 +78,7 @@ void <a name="f14"></a>StatusPicker::setStatusId( int statusid )
 }
 
 
-void CustomTable::<a href="tqdatatable.html#paintField">paintField</a>( <a href="ntqpainter.html">TQPainter</a> * p, const <a href="tqsqlfield.html">TQSqlField</a>* field,
+void CustomTable::<a href="tqdatatable.html#paintField">paintField</a>( <a href="tqpainter.html">TQPainter</a> * p, const <a href="tqsqlfield.html">TQSqlField</a>* field,
                               const <a href="ntqrect.html">TQRect</a> &amp; cr, bool b)
 {
     if ( !field )
@@ -90,7 +90,7 @@ void CustomTable::<a href="tqdatatable.html#paintField">paintField</a>( <a href=
         if ( query.<a href="tqsqlquery.html#next">next</a>() ) {
             text = query.<a href="tqsqlquery.html#value">value</a>( 0 ).toString();
         }
-        p-&gt;<a href="ntqpainter.html#drawText">drawText</a>( 2,2, cr.<a href="ntqrect.html#width">width</a>()-4, cr.<a href="ntqrect.html#height">height</a>()-4, fieldAlignment( field ), text );
+        p-&gt;<a href="tqpainter.html#drawText">drawText</a>( 2,2, cr.<a href="ntqrect.html#width">width</a>()-4, cr.<a href="ntqrect.html#height">height</a>()-4, fieldAlignment( field ), text );
     }
     else {
         TQDataTable::<a href="tqdatatable.html#paintField">paintField</a>( p, field, cr, b) ;

@@ -44,7 +44,7 @@
 
 #include "tqpopupmenu.h"
 #include "ntqapplication.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
 #include "ntqpalette.h"

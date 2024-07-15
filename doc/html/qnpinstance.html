@@ -87,9 +87,9 @@ in which functions are called. Sometimes the browser will call
 <a href="#newWindow">newWindow</a>() first, at other times, <a href="#newStreamCreated">newStreamCreated</a>() will be
 called first (assuming the <tt>&lt;EMBED&gt;</tt> tag has a SRC parameter).
 <p> <em>None of TQt's GUI functionality</em> may be used until after the
-first call to newWindow(). This includes any use of <a href="ntqpaintdevice.html">TQPaintDevice</a>
+first call to newWindow(). This includes any use of <a href="tqpaintdevice.html">TQPaintDevice</a>
 (i.e. <a href="ntqpixmap.html">TQPixmap</a>, <a href="tqwidget.html">TQWidget</a>, and all subclasses), <a href="ntqapplication.html">TQApplication</a>, anything
-related to <a href="ntqpainter.html">TQPainter</a> (<a href="ntqbrush.html">TQBrush</a>, etc.), fonts, <a href="ntqmovie.html">TQMovie</a>, <a href="tqtooltip.html">TQToolTip</a>, etc.
+related to <a href="tqpainter.html">TQPainter</a> (<a href="tqbrush.html">TQBrush</a>, etc.), fonts, <a href="tqmovie.html">TQMovie</a>, <a href="tqtooltip.html">TQToolTip</a>, etc.
 Useful classes which specifically <em>can</em> be used are <a href="tqimage.html">TQImage</a>,
 <a href="tqfile.html">TQFile</a>, and <a href="tqbuffer.html">TQBuffer</a>.
 <p> This restriction can easily be accommodated by structuring your
@@ -244,7 +244,7 @@ Plugin API.
 <p> Passes <em>url</em>, <em>window</em>, <em>buf</em>, <em>len</em>, and <em>file</em> to
 NPN_PostURL.
 
-<h3 class=fn>void <a name="print"></a>TQNPInstance::print ( <a href="ntqpainter.html">TQPainter</a>&nbsp;* )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="print"></a>TQNPInstance::print ( <a href="tqpainter.html">TQPainter</a>&nbsp;* )<tt> [virtual]</tt>
 </h3>
 <p><b>This function is under development and is subject to change.</b>
 <p> This function is <em>not tested</em>.

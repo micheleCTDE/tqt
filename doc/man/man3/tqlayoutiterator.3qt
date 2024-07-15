@@ -53,7 +53,7 @@ The following code will draw a rectangle for each layout item in the layout stru
 .PP
 .nf
 .br
-    static void paintLayout( QPainter *p, QLayoutItem *lay )
+    static void paintLayout( TQPainter *p, QLayoutItem *lay )
 .br
     {
 .br
@@ -73,11 +73,11 @@ The following code will draw a rectangle for each layout item in the layout stru
 .br
     }
 .br
-    void ExampleWidget::paintEvent( QPaintEvent * )
+    void ExampleWidget::paintEvent( TQPaintEvent * )
 .br
     {
 .br
-        QPainter p( this );
+        TQPainter p( this );
 .br
         if ( layout() )
 .br

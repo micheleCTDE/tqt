@@ -42,7 +42,7 @@
 #ifndef TQT_NO_COMBOBOX
 #include "tqpopupmenu.h"
 #include "ntqlistbox.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "tqstrlist.h"
 #include "ntqpixmap.h"

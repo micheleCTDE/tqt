@@ -119,8 +119,8 @@ private:
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qaccel-h.html">ntqaccel.h</a>&gt;
 #include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
-#include &lt;<a href="qpaintdevicemetrics-h.html">ntqpaintdevicemetrics.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
+#include &lt;<a href="tqpaintdevicemetrics-h.html">tqpaintdevicemetrics.h</a>&gt;
 #include &lt;<a href="qwhatsthis-h.html">ntqwhatsthis.h</a>&gt;
 #include &lt;<a href="tqaction-h.html">tqaction.h</a>&gt;
 #include &lt;<a href="qsimplerichtext-h.html">ntqsimplerichtext.h</a>&gt;
@@ -324,16 +324,16 @@ void <a name="f381"></a>ApplicationWindow::print()
 <a name="x1150"></a>    printer-&gt;<a href="ntqprinter.html#setFullPage">setFullPage</a>( TRUE );
 <a name="x1151"></a>    if ( printer-&gt;<a href="ntqprinter.html#setup">setup</a>(this) ) {               // printer dialog
         <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( "Printing..." );
-        <a href="ntqpainter.html">TQPainter</a> p;
-        if( !p.<a href="ntqpainter.html#begin">begin</a>( printer ) ) {               // paint on printer
+        <a href="tqpainter.html">TQPainter</a> p;
+        if( !p.<a href="tqpainter.html#begin">begin</a>( printer ) ) {               // paint on printer
             <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( "Printing aborted", 2000 );
             return;
         }
 
-<a name="x1145"></a>        <a href="ntqpaintdevicemetrics.html">TQPaintDeviceMetrics</a> metrics( p.<a href="ntqpainter.html#device">device</a>() );
-<a name="x1142"></a>        int dpiy = metrics.<a href="ntqpaintdevicemetrics.html#logicalDpiY">logicalDpiY</a>();
+<a name="x1145"></a>        <a href="tqpaintdevicemetrics.html">TQPaintDeviceMetrics</a> metrics( p.<a href="tqpainter.html#device">device</a>() );
+<a name="x1142"></a>        int dpiy = metrics.<a href="tqpaintdevicemetrics.html#logicalDpiY">logicalDpiY</a>();
         int margin = (int) ( (2/2.54)*dpiy ); // 2 cm margins
-<a name="x1143"></a><a name="x1141"></a>        <a href="ntqrect.html">TQRect</a> view( margin, margin, metrics.<a href="ntqpaintdevicemetrics.html#width">width</a>() - 2*margin, metrics.<a href="ntqpaintdevicemetrics.html#height">height</a>() - 2*margin );
+<a name="x1143"></a><a name="x1141"></a>        <a href="ntqrect.html">TQRect</a> view( margin, margin, metrics.<a href="tqpaintdevicemetrics.html#width">width</a>() - 2*margin, metrics.<a href="tqpaintdevicemetrics.html#height">height</a>() - 2*margin );
 <a name="x1163"></a>        <a href="ntqsimplerichtext.html">TQSimpleRichText</a> richText( TQStyleSheet::<a href="tqstylesheet.html#convertFromPlainText">convertFromPlainText</a>(e-&gt;<a href="tqtextedit.html#text">text</a>()),
                                   TQFont(),
 <a name="x1164"></a>                                  e-&gt;<a href="tqtextedit.html#context">context</a>(),
@@ -345,9 +345,9 @@ void <a name="f381"></a>ApplicationWindow::print()
         do {
 <a name="x1158"></a>            richText.<a href="ntqsimplerichtext.html#draw">draw</a>( &amp;p, margin, margin, view, colorGroup() );
 <a name="x1154"></a>            view.<a href="ntqrect.html#moveBy">moveBy</a>( 0, view.<a href="ntqrect.html#height">height</a>() );
-<a name="x1148"></a>            p.<a href="ntqpainter.html#translate">translate</a>( 0 , -view.<a href="ntqrect.html#height">height</a>() );
-<a name="x1155"></a><a name="x1147"></a>            p.<a href="ntqpainter.html#drawText">drawText</a>( view.<a href="ntqrect.html#right">right</a>() - p.<a href="ntqpainter.html#fontMetrics">fontMetrics</a>().width( TQString::<a href="tqstring.html#number">number</a>( page ) ),
-<a name="x1152"></a>                        view.<a href="ntqrect.html#bottom">bottom</a>() + p.<a href="ntqpainter.html#fontMetrics">fontMetrics</a>().ascent() + 5, TQString::number( page ) );
+<a name="x1148"></a>            p.<a href="tqpainter.html#translate">translate</a>( 0 , -view.<a href="ntqrect.html#height">height</a>() );
+<a name="x1155"></a><a name="x1147"></a>            p.<a href="tqpainter.html#drawText">drawText</a>( view.<a href="ntqrect.html#right">right</a>() - p.<a href="tqpainter.html#fontMetrics">fontMetrics</a>().width( TQString::<a href="tqstring.html#number">number</a>( page ) ),
+<a name="x1152"></a>                        view.<a href="ntqrect.html#bottom">bottom</a>() + p.<a href="tqpainter.html#fontMetrics">fontMetrics</a>().ascent() + 5, TQString::number( page ) );
 <a name="x1159"></a>            if ( view.<a href="ntqrect.html#top">top</a>() - margin &gt;= richText.<a href="ntqsimplerichtext.html#height">height</a>() )
                 break;
 <a name="x1149"></a>            printer-&gt;<a href="ntqprinter.html#newPage">newPage</a>();

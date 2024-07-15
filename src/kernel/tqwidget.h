@@ -44,11 +44,11 @@
 #ifndef QT_H
 #include "ntqwindowdefs.h"
 #include "tqobject.h"
-#include "ntqpaintdevice.h"
+#include "tqpaintdevice.h"
 #include "ntqpalette.h"
-#include "ntqfont.h"
-#include "ntqfontmetrics.h"
-#include "ntqfontinfo.h"
+#include "tqfont.h"
+#include "tqfontmetrics.h"
+#include "tqfontinfo.h"
 #include "tqsizepolicy.h"
 #endif // QT_H
 

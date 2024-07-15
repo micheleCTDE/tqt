@@ -312,7 +312,7 @@
     </message>
 </context>
 <context>
-    <name>QColorDialog</name>
+    <name>TQColorDialog</name>
     <message>
         <source>Hu&amp;e:</source>
         <translation>Od&amp;tieň:</translation>
@@ -683,7 +683,7 @@ Overte cestu a názov súboru.</translation>
     </message>
 </context>
 <context>
-    <name>QFont</name>
+    <name>TQFont</name>
     <message>
         <source>Latin</source>
         <translation>Latinka</translation>
@@ -870,7 +870,7 @@ Overte cestu a názov súboru.</translation>
     </message>
 </context>
 <context>
-    <name>QFontDialog</name>
+    <name>TQFontDialog</name>
     <message>
         <source>&amp;Font</source>
         <translation>&amp;Písmo</translation>

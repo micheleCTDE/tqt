@@ -33,10 +33,10 @@
 
 #include "styledbutton.h"
 
-#include <ntqcolordialog.h>
+#include <tqcolordialog.h>
 #include <ntqpalette.h>
 #include <ntqlabel.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqimage.h>
 #include <ntqpixmap.h>
 #include <ntqapplication.h>

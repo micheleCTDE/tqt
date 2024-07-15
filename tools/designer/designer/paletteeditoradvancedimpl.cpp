@@ -41,7 +41,7 @@
 #include <ntqapplication.h>
 #include <ntqpushbutton.h>
 #include <ntqlistbox.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqgroupbox.h>
 
 /*!

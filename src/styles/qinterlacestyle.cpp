@@ -45,7 +45,7 @@
 #if !defined(TQT_NO_STYLE_INTERLACE) || defined(QT_PLUGIN)
 
 #include "ntqapplication.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h" // for now
 #include "ntqpalette.h" // for now
 #include "tqwidget.h"

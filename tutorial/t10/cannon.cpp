@@ -5,7 +5,7 @@
 ****************************************************************/
 
 #include "cannon.h"
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpixmap.h>
 
 

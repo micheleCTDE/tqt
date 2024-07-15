@@ -42,7 +42,7 @@
 #ifndef TQT_NO_POPUPMENU
 #include "tqmenubar.h"
 #include "ntqaccel.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqapplication.h"
 #include "ntqpixmap.h"

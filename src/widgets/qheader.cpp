@@ -40,7 +40,7 @@
 
 #include "ntqheader.h"
 #ifndef TQT_NO_HEADER
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
 #include "tqbitarray.h"

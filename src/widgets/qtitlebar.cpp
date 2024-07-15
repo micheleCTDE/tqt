@@ -52,7 +52,7 @@
 #include "tqtooltip.h"
 #include "tqimage.h"
 #include "tqtimer.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqstyle.h"
 #include "private/qinternal_p.h"
 #ifndef TQT_NO_WORKSPACE

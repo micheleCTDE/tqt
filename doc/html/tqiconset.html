@@ -123,9 +123,9 @@ TQt class <a href="tqtoolbutton.html">TQToolButton</a> is an example of such a w
 whichever icon is appropriate for the current state of your widget.
 For example:
 <pre>
-    void MyWidget::drawIcon( <a href="ntqpainter.html">TQPainter</a>* p, TQPoint pos )
+    void MyWidget::drawIcon( <a href="tqpainter.html">TQPainter</a>* p, TQPoint pos )
     {
-        p-&gt;<a href="ntqpainter.html#drawPixmap">drawPixmap</a>( pos, icons-&gt;pixmap(
+        p-&gt;<a href="tqpainter.html#drawPixmap">drawPixmap</a>( pos, icons-&gt;pixmap(
                                 TQIconSet::<a href="#Size-enum">Small</a>,
                                 isEnabled() ? TQIconSet::<a href="#Mode-enum">Normal</a> :
                                               TQIconSet::<a href="#Mode-enum">Disabled</a>,

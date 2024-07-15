@@ -11,12 +11,12 @@
 #include <ntqapplication.h>
 #include <ntqslider.h>
 #include <ntqspinbox.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqtoolbar.h>
 #include <tqstatusbar.h>
 #include <ntqlabel.h>
 #include <ntqpushbutton.h>
-#include <ntqfontdialog.h>
+#include <tqfontdialog.h>
 #include <stdlib.h>
 
 

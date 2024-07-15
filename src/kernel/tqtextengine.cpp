@@ -39,9 +39,9 @@
 #include "tqtextengine_p.h"
 
 #include "qscriptengine_p.h"
-#include <ntqfont.h>
-#include "qfontdata_p.h"
-#include "qfontengine_p.h"
+#include <tqfont.h>
+#include "tqfontdata_p.h"
+#include "tqfontengine_p.h"
 #include <tqstring.h>
 #include <private/qunicodetables_p.h>
 #include <stdlib.h>

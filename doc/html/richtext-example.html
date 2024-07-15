@@ -95,7 +95,7 @@ protected slots:
 #include &lt;<a href="qhbox-h.html">ntqhbox.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="tqtextview-h.html">tqtextview.h</a>&gt;
-#include &lt;<a href="qbrush-h.html">ntqbrush.h</a>&gt;
+#include &lt;<a href="tqbrush-h.html">tqbrush.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 
 static const char* sayings[] = {
@@ -163,9 +163,9 @@ static const char* sayings[] = {
 
     view = new <a href="tqtextview.html">TQTextView</a>( this );
 <a name="x465"></a>    view-&gt;<a href="tqtextedit.html#setText">setText</a>( "This is a &lt;b&gt;Test&lt;/b&gt; with &lt;i&gt;italic&lt;/i&gt; &lt;u&gt;stuff&lt;/u&gt;" );
-    <a href="ntqbrush.html">TQBrush</a> paper;
-<a name="x461"></a>    paper.<a href="ntqbrush.html#setPixmap">setPixmap</a>( TQPixmap( "../richtext/marble.png" ) );
-<a name="x460"></a>    if ( paper.<a href="ntqbrush.html#pixmap">pixmap</a>() != 0 )
+    <a href="tqbrush.html">TQBrush</a> paper;
+<a name="x461"></a>    paper.<a href="tqbrush.html#setPixmap">setPixmap</a>( TQPixmap( "../richtext/marble.png" ) );
+<a name="x460"></a>    if ( paper.<a href="tqbrush.html#pixmap">pixmap</a>() != 0 )
 <a name="x464"></a>        view-&gt;<a href="tqtextedit.html#setPaper">setPaper</a>( paper );
     else
         view-&gt;<a href="tqtextedit.html#setPaper">setPaper</a>( white );

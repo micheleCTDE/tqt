@@ -100,7 +100,7 @@ Inherits QFrame.
 .BI "void \fBmoveSplitter\fR ( QCOORD p, int id )"
 .br
 .ti -1c
-.BI "virtual void drawSplitter ( QPainter * p, QCOORD x, QCOORD y, QCOORD w, QCOORD h )  \fI(obsolete)\fR"
+.BI "virtual void drawSplitter ( TQPainter * p, QCOORD x, QCOORD y, QCOORD w, QCOORD h )  \fI(obsolete)\fR"
 .br
 .ti -1c
 .BI "int \fBadjustPos\fR ( int pos, int id )"
@@ -186,7 +186,7 @@ Tells the splitter that the child widget described by \fIc\fR has been inserted 
 Reimplemented from TQObject.
 .SH "bool QSplitter::childrenCollapsible () const"
 Returns TRUE if child widgets can be resized down to size 0 by the user; otherwise returns FALSE. See the "childrenCollapsible" property for details.
-.SH "void QSplitter::drawSplitter ( QPainter * p, QCOORD x, QCOORD y, QCOORD w, QCOORD h )\fC [virtual protected]\fR"
+.SH "void QSplitter::drawSplitter ( TQPainter * p, QCOORD x, QCOORD y, QCOORD w, QCOORD h )\fC [virtual protected]\fR"
 \fBThis function is obsolete.\fR It is provided to keep old source working. We strongly advise against using it in new code.
 .PP
 Draws the splitter handle in the rectangle described by \fIx\fR, \fIy\fR, \fIw\fR, \fIh\fR using painter \fIp\fR.

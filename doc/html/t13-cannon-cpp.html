@@ -40,7 +40,7 @@ body { background: #ffffff; color: black; }
 
 #include "cannon.h"
 #include &lt;<a href="tqtimer-h.html">tqtimer.h</a>&gt;
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
 #include &lt;<a href="tqdatetime-h.html">tqdatetime.h</a>&gt;
 
@@ -159,15 +159,15 @@ void <a name="f101"></a>CannonField::moveShot()
 }
 
 
-void CannonField::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="qpaintevent.html">TQPaintEvent</a> *e )
+void CannonField::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpaintevent.html">TQPaintEvent</a> *e )
 {
-    <a href="ntqrect.html">TQRect</a> updateR = e-&gt;<a href="qpaintevent.html#rect">rect</a>();
-    <a href="ntqpainter.html">TQPainter</a> p( this );
+    <a href="ntqrect.html">TQRect</a> updateR = e-&gt;<a href="tqpaintevent.html#rect">rect</a>();
+    <a href="tqpainter.html">TQPainter</a> p( this );
 
     if ( gameEnded ) {
-        p.<a href="ntqpainter.html#setPen">setPen</a>( black );
-        p.<a href="ntqpainter.html#setFont">setFont</a>( TQFont( "Courier", 48, TQFont::Bold ) );
-        p.<a href="ntqpainter.html#drawText">drawText</a>( <a href="tqwidget.html#rect">rect</a>(), AlignCenter, "Game Over" );
+        p.<a href="tqpainter.html#setPen">setPen</a>( black );
+        p.<a href="tqpainter.html#setFont">setFont</a>( TQFont( "Courier", 48, TQFont::Bold ) );
+        p.<a href="tqpainter.html#drawText">drawText</a>( <a href="tqwidget.html#rect">rect</a>(), AlignCenter, "Game Over" );
     }
     if ( updateR.<a href="ntqrect.html#intersects">intersects</a>( cannonRect() ) )
         paintCannon( &amp;p );
@@ -178,41 +178,41 @@ void CannonField::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="qp
 }
 
 
-void <a name="f102"></a>CannonField::paintShot( <a href="ntqpainter.html">TQPainter</a> *p )
+void <a name="f102"></a>CannonField::paintShot( <a href="tqpainter.html">TQPainter</a> *p )
 {
-    p-&gt;<a href="ntqpainter.html#setBrush">setBrush</a>( black );
-    p-&gt;<a href="ntqpainter.html#setPen">setPen</a>( NoPen );
-    p-&gt;<a href="ntqpainter.html#drawRect">drawRect</a>( shotRect() );
+    p-&gt;<a href="tqpainter.html#setBrush">setBrush</a>( black );
+    p-&gt;<a href="tqpainter.html#setPen">setPen</a>( NoPen );
+    p-&gt;<a href="tqpainter.html#drawRect">drawRect</a>( shotRect() );
 }
 
 
-void <a name="f103"></a>CannonField::paintTarget( <a href="ntqpainter.html">TQPainter</a> *p )
+void <a name="f103"></a>CannonField::paintTarget( <a href="tqpainter.html">TQPainter</a> *p )
 {
-    p-&gt;<a href="ntqpainter.html#setBrush">setBrush</a>( red );
-    p-&gt;<a href="ntqpainter.html#setPen">setPen</a>( black );
-    p-&gt;<a href="ntqpainter.html#drawRect">drawRect</a>( targetRect() );
+    p-&gt;<a href="tqpainter.html#setBrush">setBrush</a>( red );
+    p-&gt;<a href="tqpainter.html#setPen">setPen</a>( black );
+    p-&gt;<a href="tqpainter.html#drawRect">drawRect</a>( targetRect() );
 }
 
 
 const <a href="ntqrect.html">TQRect</a> barrelRect(33, -4, 15, 8);
 
-void <a name="f104"></a>CannonField::paintCannon( <a href="ntqpainter.html">TQPainter</a> *p )
+void <a name="f104"></a>CannonField::paintCannon( <a href="tqpainter.html">TQPainter</a> *p )
 {
     <a href="ntqrect.html">TQRect</a> cr = cannonRect();
     <a href="ntqpixmap.html">TQPixmap</a> pix( cr.<a href="ntqrect.html#size">size</a>() );
     pix.<a href="ntqpixmap.html#fill">fill</a>( this, cr.<a href="ntqrect.html#topLeft">topLeft</a>() );
 
-    <a href="ntqpainter.html">TQPainter</a> tmp( &amp;pix );
-    tmp.<a href="ntqpainter.html#setBrush">setBrush</a>( blue );
-    tmp.<a href="ntqpainter.html#setPen">setPen</a>( NoPen );
+    <a href="tqpainter.html">TQPainter</a> tmp( &amp;pix );
+    tmp.<a href="tqpainter.html#setBrush">setBrush</a>( blue );
+    tmp.<a href="tqpainter.html#setPen">setPen</a>( NoPen );
 
-    tmp.<a href="ntqpainter.html#translate">translate</a>( 0, pix.<a href="ntqpixmap.html#height">height</a>() - 1 );
-    tmp.<a href="ntqpainter.html#drawPie">drawPie</a>( TQRect( -35,-35, 70, 70 ), 0, 90*16 );
-    tmp.<a href="ntqpainter.html#rotate">rotate</a>( -ang );
-    tmp.<a href="ntqpainter.html#drawRect">drawRect</a>( barrelRect );
-    tmp.<a href="ntqpainter.html#end">end</a>();
+    tmp.<a href="tqpainter.html#translate">translate</a>( 0, pix.<a href="ntqpixmap.html#height">height</a>() - 1 );
+    tmp.<a href="tqpainter.html#drawPie">drawPie</a>( TQRect( -35,-35, 70, 70 ), 0, 90*16 );
+    tmp.<a href="tqpainter.html#rotate">rotate</a>( -ang );
+    tmp.<a href="tqpainter.html#drawRect">drawRect</a>( barrelRect );
+    tmp.<a href="tqpainter.html#end">end</a>();
 
-    p-&gt;<a href="ntqpainter.html#drawPixmap">drawPixmap</a>( cr.<a href="ntqrect.html#topLeft">topLeft</a>(), pix );
+    p-&gt;<a href="tqpainter.html#drawPixmap">drawPixmap</a>( cr.<a href="ntqrect.html#topLeft">topLeft</a>(), pix );
 }
 
 

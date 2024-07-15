@@ -176,15 +176,15 @@ We then reset the <tt>gameEnded</tt> variable and repaint the widget.
 <p> moveShot() too emits the new canShoot(TRUE) signal at the same time as
 either hit() or miss().
 <p> Modifications in CannonField::paintEvent():
-<p> <pre>    void CannonField::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="qpaintevent.html">TQPaintEvent</a> *e )
+<p> <pre>    void CannonField::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpaintevent.html">TQPaintEvent</a> *e )
     {
-    <a name="x2405"></a>    <a href="ntqrect.html">TQRect</a> updateR = e-&gt;<a href="qpaintevent.html#rect">rect</a>();
-        <a href="ntqpainter.html">TQPainter</a> p( this );
+    <a name="x2405"></a>    <a href="ntqrect.html">TQRect</a> updateR = e-&gt;<a href="tqpaintevent.html#rect">rect</a>();
+        <a href="tqpainter.html">TQPainter</a> p( this );
 
         if ( gameEnded ) {
-            p.<a href="ntqpainter.html#setPen">setPen</a>( black );
-    <a name="x2403"></a>        p.<a href="ntqpainter.html#setFont">setFont</a>( TQFont( "Courier", 48, TQFont::Bold ) );
-            p.<a href="ntqpainter.html#drawText">drawText</a>( <a href="tqwidget.html#rect">rect</a>(), AlignCenter, "Game Over" );
+            p.<a href="tqpainter.html#setPen">setPen</a>( black );
+    <a name="x2403"></a>        p.<a href="tqpainter.html#setFont">setFont</a>( TQFont( "Courier", 48, TQFont::Bold ) );
+            p.<a href="tqpainter.html#drawText">drawText</a>( <a href="tqwidget.html#rect">rect</a>(), AlignCenter, "Game Over" );
         }
 </pre>
 <p> The paint event has been enhanced to display the text "Game Over" if

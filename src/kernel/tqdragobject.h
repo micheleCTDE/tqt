@@ -49,7 +49,7 @@ class TQImageDragData;
 #include "tqobject.h"
 #include "tqimage.h"
 #include "tqstrlist.h"
-#include "ntqcolor.h"
+#include "tqcolor.h"
 #endif // QT_H
 
 #ifndef TQT_NO_MIME

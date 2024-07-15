@@ -6,7 +6,7 @@
 
 #include "cannon.h"
 #include <tqtimer.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpixmap.h>
 
 #include <math.h>

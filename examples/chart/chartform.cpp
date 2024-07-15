@@ -8,8 +8,8 @@
 #include <ntqcombobox.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>
-#include <ntqfont.h>
-#include <ntqfontdialog.h>
+#include <tqfont.h>
+#include <tqfontdialog.h>
 #include <tqmenubar.h>
 #include <ntqmessagebox.h>
 #include <ntqpixmap.h>

@@ -3,7 +3,7 @@
 
 #include <tqfile.h>
 #include <tqfiledialog.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqprinter.h>
 #include <tqstatusbar.h>
 

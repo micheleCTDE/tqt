@@ -12,7 +12,7 @@
 #include <ntqsplitter.h>
 #include <ntqmultilineedit.h>
 
-#include <ntqpainter.h>
+#include <tqpainter.h>
 
 
 class Test : public TQWidget {

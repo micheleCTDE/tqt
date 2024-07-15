@@ -1,7 +1,7 @@
 #ifndef ELEMENT_H
 #define ELEMENT_H
 
-#include <ntqcolor.h>
+#include <tqcolor.h>
 #include <ntqnamespace.h>
 #include <tqstring.h>
 #include <tqvaluevector.h>

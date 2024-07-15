@@ -15,7 +15,7 @@
 #define WIDGETS_H
 
 #include <tqmainwindow.h>
-#include <ntqmovie.h>
+#include <tqmovie.h>
 #include <ntqlistview.h>
 class TQLabel;
 class TQCheckBox;

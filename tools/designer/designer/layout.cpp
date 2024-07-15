@@ -38,7 +38,7 @@
 
 #include <ntqlayout.h>
 #include <ntqevent.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpen.h>
 #include <tqbitmap.h>
 #include <ntqsplitter.h>

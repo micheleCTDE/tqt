@@ -15,7 +15,7 @@
 #include <tqtoolbutton.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
-#include <ntqmovie.h>
+#include <tqmovie.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>
 #include <ntqlabel.h>
@@ -27,8 +27,8 @@
 #include <ntqaccel.h>
 #include <tqtextstream.h>
 #include <tqtextedit.h>
-#include <ntqpainter.h>
-#include <ntqpaintdevicemetrics.h>
+#include <tqpainter.h>
+#include <tqpaintdevicemetrics.h>
 #include <ntqwhatsthis.h>
 #include <tqobjectlist.h>
 #include <ntqvbox.h>

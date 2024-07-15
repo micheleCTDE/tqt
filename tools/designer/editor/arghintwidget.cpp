@@ -35,7 +35,7 @@
 #include <ntqbutton.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpixmap.h>
 
 static const char * left_xpm[] = {

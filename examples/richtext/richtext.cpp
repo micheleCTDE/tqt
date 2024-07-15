@@ -13,7 +13,7 @@
 #include <ntqhbox.h>
 #include <ntqpushbutton.h>
 #include <tqtextview.h>
-#include <ntqbrush.h>
+#include <tqbrush.h>
 #include <ntqapplication.h>
 
 static const char* sayings[] = {

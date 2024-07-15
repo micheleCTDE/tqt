@@ -17,7 +17,7 @@
 #include <ntqpixmap.h>
 #include <ntqlabel.h>
 #include <tqimage.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqstyle.h>
 
 

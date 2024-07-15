@@ -9,7 +9,7 @@
 
 #include "tooltip.h"
 #include <ntqapplication.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <stdlib.h>
 
 

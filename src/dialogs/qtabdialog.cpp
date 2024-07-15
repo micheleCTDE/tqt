@@ -46,7 +46,7 @@
 #include "ntqtabbar.h"
 #include "ntqtabwidget.h"
 #include "ntqpushbutton.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqpixmap.h"
 #include "ntqapplication.h"
 #include "ntqtabwidget.h"

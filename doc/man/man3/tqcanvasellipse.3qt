@@ -52,13 +52,13 @@ Inherits TQCanvasPolygonalItem.
 .SS "Protected Members"
 .in +1c
 .ti -1c
-.BI "virtual void \fBdrawShape\fR ( QPainter & p )"
+.BI "virtual void \fBdrawShape\fR ( TQPainter & p )"
 .br
 .in -1c
 .SH DESCRIPTION
 The TQCanvasEllipse class provides an ellipse or ellipse segment on a TQCanvas.
 .PP
-A canvas item that paints an ellipse or ellipse segment with a QBrush. The ellipse's height, width, start angle and angle length can be set at construction time. The size can be changed at runtime with setSize(), and the angles can be changed (if you're displaying an ellipse segment rather than a whole ellipse) with setAngles().
+A canvas item that paints an ellipse or ellipse segment with a TQBrush. The ellipse's height, width, start angle and angle length can be set at construction time. The size can be changed at runtime with setSize(), and the angles can be changed (if you're displaying an ellipse segment rather than a whole ellipse) with setAngles().
 .PP
 Note that angles are specified in 16ths of a degree.
 .PP
@@ -96,7 +96,7 @@ See also setAngles() and angleStart().
 Returns the start angle in 16ths of a degree. Initially this will be 0.
 .PP
 See also setAngles() and angleLength().
-.SH "void TQCanvasEllipse::drawShape ( QPainter & p )\fC [virtual protected]\fR"
+.SH "void TQCanvasEllipse::drawShape ( TQPainter & p )\fC [virtual protected]\fR"
 Draws the ellipse, centered at x(), y() using the painter \fIp\fR.
 .PP
 Note that TQCanvasEllipse does not support an outline (the pen is always NoPen).

@@ -53,7 +53,7 @@
 
 #include "ntqglobal.h"
 #include <ntqinputcontext.h>
-#include <ntqfont.h>
+#include <tqfont.h>
 #include <tqcstring.h>
 
 class TQKeyEvent;

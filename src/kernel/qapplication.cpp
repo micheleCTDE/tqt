@@ -63,7 +63,7 @@
 #ifdef TQ_WS_WIN
 #include "qinputcontext_p.h"
 #endif
-#include "qfontdata_p.h"
+#include "tqfontdata_p.h"
 
 #if defined(TQT_THREAD_SUPPORT)
 #  include "tqmutex.h"

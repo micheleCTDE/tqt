@@ -41,7 +41,7 @@
 #ifndef TQT_NO_SPLASHSCREEN
 
 #include "ntqapplication.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqpixmap.h"
 
 class TQSplashScreenPrivate

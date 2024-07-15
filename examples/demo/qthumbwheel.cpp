@@ -41,7 +41,7 @@
 #include "qthumbwheel.h"
 
 #ifndef TQT_NO_THUMBWHEEL
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqdrawutil.h>
 #include <ntqpixmap.h>
 #include <math.h>

@@ -54,7 +54,7 @@
 //
 
 #ifndef QT_H
-#include "ntqpaintdevice.h"
+#include "tqpaintdevice.h"
 #include "ntqrect.h"
 #include "tqdom.h"
 #endif // QT_H

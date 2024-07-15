@@ -88,7 +88,7 @@ Given the above, a QGLWidget will by default use the main plane
 visual, while all other widgets will use the overlay visual. Thus, we
 can place a normal widget on top of the QGLWidget, and do drawing on
 it, without destroying the image in the OpenGL window. In other words,
-we can use all the drawing capabilities of QPainter to draw the
+we can use all the drawing capabilities of TQPainter to draw the
 annotations, rubberbands, etc. For the typical use of overlays,
 this is much easier than using OpenGL for rendering the annotations.
 

@@ -25,7 +25,7 @@
 #include <ntqkeycode.h>
 #include <ntqpixmap.h>
 #include <tqimage.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include "globjwin.h"
 #include "glbox.h"
 

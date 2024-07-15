@@ -2,7 +2,7 @@
 #include "ntqnp.h"
 
 // Include other TQt classes.
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqtextstream.h>
 #include <tqbuffer.h>
 #include <ntqpixmap.h>

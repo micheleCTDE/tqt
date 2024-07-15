@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqptrlist.h"
 #include "ntqpixmap.h"
-#include "ntqcolor.h"
+#include "tqcolor.h"
 #include "tqtextedit.h"
 #endif // QT_H
 

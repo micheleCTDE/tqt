@@ -42,8 +42,8 @@
 #define TQPIXMAP_H
 
 #ifndef QT_H
-#include "ntqpaintdevice.h"
-#include "ntqcolor.h" // char*->TQColor conversion
+#include "tqpaintdevice.h"
+#include "tqcolor.h" // char*->TQColor conversion
 #include "tqstring.h" // char*->TQString conversion
 #include "ntqnamespace.h"
 #endif // QT_H

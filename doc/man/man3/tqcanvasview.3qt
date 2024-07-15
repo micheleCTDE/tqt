@@ -43,7 +43,7 @@ Inherits QScrollView.
 .SS "Protected Members"
 .in +1c
 .ti -1c
-.BI "virtual void \fBdrawContents\fR ( QPainter * p, int cx, int cy, int cw, int ch )"
+.BI "virtual void \fBdrawContents\fR ( TQPainter * p, int cx, int cy, int cw, int ch )"
 .br
 .ti -1c
 .BI "virtual TQSize \fBsizeHint\fR () const"
@@ -116,7 +116,7 @@ The following code finds the part of the canvas that is visible in this view, i.
 .br
 .fi
 .PP
-See also QWMatrix, QPainter::setWorldMatrix(), Graphics Classes, and Image Processing Classes.
+See also QWMatrix, TQPainter::setWorldMatrix(), Graphics Classes, and Image Processing Classes.
 .PP
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "TQCanvasView::TQCanvasView ( TQWidget * parent = 0, const char * name = 0, WFlags f = 0 )"
@@ -129,7 +129,7 @@ Constructs a TQCanvasView which views canvas \fIcanvas\fR, with parent \fIparent
 Destroys the canvas view. The associated canvas is \fInot\fR deleted.
 .SH "TQCanvas * TQCanvasView::canvas () const"
 Returns a pointer to the canvas which the TQCanvasView is currently showing.
-.SH "void TQCanvasView::drawContents ( QPainter * p, int cx, int cy, int cw, int ch )\fC [virtual protected]\fR"
+.SH "void TQCanvasView::drawContents ( TQPainter * p, int cx, int cy, int cw, int ch )\fC [virtual protected]\fR"
 Repaints part of the TQCanvas that the canvas view is showing starting at \fIcx\fR by \fIcy\fR, with a width of \fIcw\fR and a height of \fIch\fR using the painter \fIp\fR.
 .PP
 \fBWarning:\fR When double buffering is enabled, drawContents() will not respect the current settings of the painter when setting up the painter for the double buffer (e.g., viewport() and window()). Also, be aware that TQCanvas::update() bypasses drawContents(), which means any reimplementation of drawContents() is not called.

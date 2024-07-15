@@ -4,7 +4,7 @@
 #include <ntqmessagebox.h>
 #include <tqmenubar.h>
 #include <ntqapplication.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqprinter.h>
 #include <ntqlabel.h>
 #include <tqimage.h>

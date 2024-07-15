@@ -114,11 +114,11 @@ private:
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
-#include &lt;<a href="qpaintdevicemetrics-h.html">ntqpaintdevicemetrics.h</a>&gt;
+#include &lt;<a href="tqpaintdevicemetrics-h.html">tqpaintdevicemetrics.h</a>&gt;
 #include &lt;<a href="tqptrlist-h.html">tqptrlist.h</a>&gt;
-#include &lt;<a href="qfontdialog-h.html">ntqfontdialog.h</a>&gt;
+#include &lt;<a href="tqfontdialog-h.html">tqfontdialog.h</a>&gt;
 
 #include &lt;<a href="tqtextcodec-h.html">tqtextcodec.h</a>&gt;
 
@@ -179,7 +179,7 @@ enum { Uni = 0, MBug = 1, Lat1 = 2, Local = 3, Guess = 4, Codec = 5 };
     // Unifont only comes in one pixel size, so we cannot let
     // it change pixel size as the display DPI changes.
     //
-<a name="x367"></a>    <a href="ntqfont.html">TQFont</a> unifont("unifont",16,50); unifont.<a href="ntqfont.html#setPixelSize">setPixelSize</a>(16);
+<a name="x367"></a>    <a href="tqfont.html">TQFont</a> unifont("unifont",16,50); unifont.<a href="tqfont.html#setPixelSize">setPixelSize</a>(16);
 <a name="x397"></a>    e-&gt;<a href="tqwidget.html#setFont">setFont</a>( unifont );
 
     e-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();
@@ -193,7 +193,7 @@ Editor::~Editor()
 {
 #ifndef TQT_NO_FONTDIALOG
     bool ok;
-<a name="x396"></a><a name="x368"></a>    <a href="ntqfont.html">TQFont</a> f = TQFontDialog::<a href="ntqfontdialog.html#getFont">getFont</a>( &amp;ok, e-&gt;<a href="tqtextedit.html#font">font</a>() );
+<a name="x396"></a><a name="x368"></a>    <a href="tqfont.html">TQFont</a> f = TQFontDialog::<a href="tqfontdialog.html#getFont">getFont</a>( &amp;ok, e-&gt;<a href="tqtextedit.html#font">font</a>() );
     if ( ok ) {
         e-&gt;<a href="tqwidget.html#setFont">setFont</a>( f );
     }
@@ -379,29 +379,29 @@ void <a name="f244"></a>Editor::print()
 #ifndef TQT_NO_PRINTER
     if ( printer.setup(this) ) {                // opens printer dialog
         printer.setFullPage(TRUE);              // we'll set our own margins
-        <a href="ntqpainter.html">TQPainter</a> p;
-        p.<a href="ntqpainter.html#begin">begin</a>( &amp;printer );                    // paint on printer
-<a name="x385"></a>        p.<a href="ntqpainter.html#setFont">setFont</a>( e-&gt;<a href="tqtextedit.html#font">font</a>() );
-<a name="x384"></a>        <a href="ntqfontmetrics.html">TQFontMetrics</a> fm = p.<a href="ntqpainter.html#fontMetrics">fontMetrics</a>();
-        <a href="ntqpaintdevicemetrics.html">TQPaintDeviceMetrics</a> metrics( &amp;printer ); // need width/height
+        <a href="tqpainter.html">TQPainter</a> p;
+        p.<a href="tqpainter.html#begin">begin</a>( &amp;printer );                    // paint on printer
+<a name="x385"></a>        p.<a href="tqpainter.html#setFont">setFont</a>( e-&gt;<a href="tqtextedit.html#font">font</a>() );
+<a name="x384"></a>        <a href="tqfontmetrics.html">TQFontMetrics</a> fm = p.<a href="tqpainter.html#fontMetrics">fontMetrics</a>();
+        <a href="tqpaintdevicemetrics.html">TQPaintDeviceMetrics</a> metrics( &amp;printer ); // need width/height
                                                  // of printer surface
-<a name="x379"></a>        const int MARGIN = metrics.<a href="ntqpaintdevicemetrics.html#logicalDpiX">logicalDpiX</a>() / 2; // half-inch margin
+<a name="x379"></a>        const int MARGIN = metrics.<a href="tqpaintdevicemetrics.html#logicalDpiX">logicalDpiX</a>() / 2; // half-inch margin
         int yPos        = MARGIN;               // y position for each line
 
 <a name="x375"></a>        for( int i = 0 ; i &lt; e-&gt;<a href="ntqmultilineedit.html#numLines">numLines</a>() ; i++ ) {
             if ( printer.aborted() )
                 break;
-<a name="x378"></a><a name="x369"></a>            if ( yPos + fm.<a href="ntqfontmetrics.html#lineSpacing">lineSpacing</a>() &gt; metrics.<a href="ntqpaintdevicemetrics.html#height">height</a>() - MARGIN ) {
+<a name="x378"></a><a name="x369"></a>            if ( yPos + fm.<a href="tqfontmetrics.html#lineSpacing">lineSpacing</a>() &gt; metrics.<a href="tqpaintdevicemetrics.html#height">height</a>() - MARGIN ) {
                 // no more room on this page
                 if ( !printer.newPage() )          // start new page
                     break;                           // some error
                 yPos = MARGIN;                   // back to top of page
             }
-<a name="x380"></a>            p.<a href="ntqpainter.html#drawText">drawText</a>( MARGIN, yPos, metrics.<a href="ntqpaintdevicemetrics.html#width">width</a>() - 2*MARGIN,
-<a name="x377"></a>                        fm.<a href="ntqfontmetrics.html#lineSpacing">lineSpacing</a>(), ExpandTabs, e-&gt;<a href="ntqmultilineedit.html#textLine">textLine</a>( i ) );
-            yPos += fm.<a href="ntqfontmetrics.html#lineSpacing">lineSpacing</a>();
+<a name="x380"></a>            p.<a href="tqpainter.html#drawText">drawText</a>( MARGIN, yPos, metrics.<a href="tqpaintdevicemetrics.html#width">width</a>() - 2*MARGIN,
+<a name="x377"></a>                        fm.<a href="tqfontmetrics.html#lineSpacing">lineSpacing</a>(), ExpandTabs, e-&gt;<a href="ntqmultilineedit.html#textLine">textLine</a>( i ) );
+            yPos += fm.<a href="tqfontmetrics.html#lineSpacing">lineSpacing</a>();
         }
-        p.<a href="ntqpainter.html#end">end</a>();                                // send job to printer
+        p.<a href="tqpainter.html#end">end</a>();                                // send job to printer
     }
 #endif
 }

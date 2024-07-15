@@ -10,7 +10,7 @@
 #include "listviews.h"
 
 #include <ntqlabel.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpalette.h>
 #include <tqobjectlist.h>
 #include <tqpopupmenu.h>

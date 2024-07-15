@@ -516,14 +516,14 @@
     <include location="local" impldecl="in implementation">ntqradiobutton.h</include>
     <include location="local" impldecl="in implementation">ntqcheckbox.h</include>
     <include location="local" impldecl="in implementation">colornameform.h</include>
-    <include location="local" impldecl="in implementation">ntqcolordialog.h</include>
+    <include location="local" impldecl="in implementation">tqcolordialog.h</include>
     <include location="local" impldecl="in implementation">tqregexp.h</include>
     <include location="local" impldecl="in implementation">tqfile.h</include>
     <include location="local" impldecl="in implementation">tqfiledialog.h</include>
     <include location="local" impldecl="in implementation">ntqapplication.h</include>
-    <include location="local" impldecl="in implementation">ntqcolor.h</include>
+    <include location="local" impldecl="in implementation">tqcolor.h</include>
     <include location="local" impldecl="in implementation">tqstring.h</include>
-    <include location="local" impldecl="in implementation">ntqpainter.h</include>
+    <include location="local" impldecl="in implementation">tqpainter.h</include>
     <include location="local" impldecl="in implementation">tqstatusbar.h</include>
     <include location="local" impldecl="in implementation">ntqmessagebox.h</include>
     <include location="local" impldecl="in implementation">tqclipboard.h</include>

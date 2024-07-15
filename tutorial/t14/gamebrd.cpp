@@ -6,7 +6,7 @@
 
 #include "gamebrd.h"
 
-#include <ntqfont.h>
+#include <tqfont.h>
 #include <ntqapplication.h>
 #include <ntqlabel.h>
 #include <ntqaccel.h>

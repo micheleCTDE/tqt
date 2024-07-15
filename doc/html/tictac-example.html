@@ -78,7 +78,7 @@ public:
     <a href="tqsize.html">TQSize</a> sizeHint() const { return TQSize( 32, 32 ); }
     <a href="tqsize.html">TQSize</a> minimumSizeHint() const { return TQSize( 10, 10 ); }
 protected:
-    void        drawButtonLabel( <a href="ntqpainter.html">TQPainter</a> * );
+    void        drawButtonLabel( <a href="tqpainter.html">TQPainter</a> * );
 private:
     Type t;
 };
@@ -164,7 +164,7 @@ private:
 
 #include "tictac.h"
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="qdrawutil-h.html">ntqdrawutil.h</a>&gt;
 #include &lt;<a href="qcombobox-h.html">ntqcombobox.h</a>&gt;
 #include &lt;<a href="qcheckbox-h.html">ntqcheckbox.h</a>&gt;
@@ -191,15 +191,15 @@ private:
 // Paints TicTacButton
 //
 
-<a name="x31"></a>void TicTacButton::<a href="ntqbutton.html#drawButtonLabel">drawButtonLabel</a>( <a href="ntqpainter.html">TQPainter</a> *p )
+<a name="x31"></a>void TicTacButton::<a href="ntqbutton.html#drawButtonLabel">drawButtonLabel</a>( <a href="tqpainter.html">TQPainter</a> *p )
 {
     <a href="ntqrect.html">TQRect</a> r = <a href="tqwidget.html#rect">rect</a>();
-    p-&gt;<a href="ntqpainter.html#setPen">setPen</a>( TQPen( white,2 ) );               // set fat pen
+    p-&gt;<a href="tqpainter.html#setPen">setPen</a>( TQPen( white,2 ) );               // set fat pen
     if ( t == Circle ) {
-<a name="x36"></a><a name="x35"></a><a name="x28"></a>        p-&gt;<a href="ntqpainter.html#drawEllipse">drawEllipse</a>( r.<a href="ntqrect.html#left">left</a>()+4, r.<a href="ntqrect.html#top">top</a>()+4, r.<a href="ntqrect.html#width">width</a>()-8, r.<a href="ntqrect.html#height">height</a>()-8 );
+<a name="x36"></a><a name="x35"></a><a name="x28"></a>        p-&gt;<a href="tqpainter.html#drawEllipse">drawEllipse</a>( r.<a href="ntqrect.html#left">left</a>()+4, r.<a href="ntqrect.html#top">top</a>()+4, r.<a href="ntqrect.html#width">width</a>()-8, r.<a href="ntqrect.html#height">height</a>()-8 );
     } else if ( t == Cross ) {                  // draw cross
-<a name="x37"></a><a name="x33"></a>        p-&gt;<a href="ntqpainter.html#drawLine">drawLine</a>( r.<a href="ntqrect.html#topLeft">topLeft</a>()   +TQPoint(4,4), r.<a href="ntqrect.html#bottomRight">bottomRight</a>()-TQPoint(4,4));
-<a name="x38"></a><a name="x32"></a>        p-&gt;<a href="ntqpainter.html#drawLine">drawLine</a>( r.<a href="ntqrect.html#bottomLeft">bottomLeft</a>()+TQPoint(4,-4),r.<a href="ntqrect.html#topRight">topRight</a>()   -TQPoint(4,-4));
+<a name="x37"></a><a name="x33"></a>        p-&gt;<a href="tqpainter.html#drawLine">drawLine</a>( r.<a href="ntqrect.html#topLeft">topLeft</a>()   +TQPoint(4,4), r.<a href="ntqrect.html#bottomRight">bottomRight</a>()-TQPoint(4,4));
+<a name="x38"></a><a name="x32"></a>        p-&gt;<a href="tqpainter.html#drawLine">drawLine</a>( r.<a href="ntqrect.html#bottomLeft">bottomLeft</a>()+TQPoint(4,-4),r.<a href="ntqrect.html#topRight">topRight</a>()   -TQPoint(4,-4));
     }
 }
 

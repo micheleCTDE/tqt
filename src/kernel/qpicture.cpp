@@ -42,12 +42,12 @@
 
 #ifndef TQT_NO_PICTURE
 
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqpixmap.h"
 #include "tqimage.h"
 #include "tqfile.h"
 #include "tqdatastream.h"
-#include "ntqpaintdevicemetrics.h"
+#include "tqpaintdevicemetrics.h"
 
 #ifndef TQT_NO_SVG
 #include "private/qsvgdevice_p.h"

@@ -47,7 +47,7 @@
 #include "tqsqlpropertymap.h"
 #include "ntqapplication.h"
 #include "ntqlayout.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqpopupmenu.h"
 #include "tqvaluelist.h"
 #include "tqsqlmanager_p.h"

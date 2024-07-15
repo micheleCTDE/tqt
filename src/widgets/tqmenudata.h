@@ -47,7 +47,7 @@
 #include "ntqkeysequence.h"
 #include "tqstring.h"
 #include "tqsignal.h"
-#include "ntqfont.h"
+#include "tqfont.h"
 #endif // QT_H
 
 #ifndef TQT_NO_MENUDATA

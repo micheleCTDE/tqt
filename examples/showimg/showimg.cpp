@@ -14,7 +14,7 @@
 #include <ntqmessagebox.h>
 #include <tqpopupmenu.h>
 #include <ntqlabel.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqapplication.h>
 #include <tqclipboard.h>
 

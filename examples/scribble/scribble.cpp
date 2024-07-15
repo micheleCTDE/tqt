@@ -11,14 +11,14 @@
 
 #include <ntqapplication.h>
 #include <ntqevent.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqtoolbar.h>
 #include <tqtoolbutton.h>
 #include <ntqspinbox.h>
 #include <tqtooltip.h>
 #include <ntqrect.h>
 #include <ntqpoint.h>
-#include <ntqcolordialog.h>
+#include <tqcolordialog.h>
 #include <tqfiledialog.h>
 #include <ntqcursor.h>
 #include <tqimage.h>

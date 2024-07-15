@@ -52,7 +52,7 @@ optimized for very large contents.
 #include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
@@ -187,11 +187,11 @@ protected:
 
         // The Numbers
         {
-            <a href="ntqfontmetrics.html">TQFontMetrics</a> fm=p-&gt;fontMetrics();
-<a name="x620"></a>            int rowheight=fm.<a href="ntqfontmetrics.html#lineSpacing">lineSpacing</a>();
+            <a href="tqfontmetrics.html">TQFontMetrics</a> fm=p-&gt;fontMetrics();
+<a name="x620"></a>            int rowheight=fm.<a href="tqfontmetrics.html#lineSpacing">lineSpacing</a>();
             int toprow=cy/rowheight;
             int bottomrow=(cy+ch+rowheight-1)/rowheight;
-<a name="x621"></a>            int colwidth=fm.<a href="ntqfontmetrics.html#width">width</a>("00000,000000 ")+3;
+<a name="x621"></a>            int colwidth=fm.<a href="tqfontmetrics.html#width">width</a>("00000,000000 ")+3;
             int leftcol=cx/colwidth;
             int rightcol=(cx+cw+colwidth-1)/colwidth;
             <a href="tqstring.html">TQString</a> str;
@@ -200,7 +200,7 @@ protected:
                 for (int c=leftcol; c&lt;=rightcol; c++) {
                     int px=c*colwidth;
                     str.<a href="tqstring.html#sprintf">sprintf</a>("%d,%d",c,r);
-<a name="x619"></a>                    p-&gt;drawText(px+3, py+fm.<a href="ntqfontmetrics.html#ascent">ascent</a>(), str);
+<a name="x619"></a>                    p-&gt;drawText(px+3, py+fm.<a href="tqfontmetrics.html#ascent">ascent</a>(), str);
                 }
             }
 

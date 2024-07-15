@@ -15,7 +15,7 @@
 #define DROPSITE_H
 
 #include <ntqlabel.h>
-#include <ntqmovie.h>
+#include <tqmovie.h>
 #include "tqdropsite.h"
 
 class TQDragObject;

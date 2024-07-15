@@ -47,7 +47,7 @@
 #include "ntqapplication.h"
 
 #include "tqintdict.h"
-#include "private/qfontengine_p.h"
+#include "private/tqfontengine_p.h"
 
 #define INT8  dummy_INT8
 #define INT32 dummy_INT32

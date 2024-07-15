@@ -34,9 +34,9 @@
 #ifndef PRINTOUT_H
 #define PRINTOUT_H
 
-#include <ntqfont.h>
-#include <ntqpaintdevicemetrics.h>
-#include <ntqpainter.h>
+#include <tqfont.h>
+#include <tqpaintdevicemetrics.h>
+#include <tqpainter.h>
 #include <ntqrect.h>
 #include <tqvaluelist.h>
 #include <tqdatetime.h>

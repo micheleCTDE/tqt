@@ -60,7 +60,7 @@
 #include <ntqdockarea.h>
 #include <ntqdockwindow.h>
 #include <ntqscrollview.h>
-#include <ntqfont.h>
+#include <tqfont.h>
 #include <ntqaccel.h>
 #include <private/qrichtext_p.h>
 

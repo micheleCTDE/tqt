@@ -40,7 +40,7 @@
 
 #include "ntqmultilineedit.h"
 #ifndef TQT_NO_MULTILINEEDIT
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqscrollbar.h"
 #include "ntqcursor.h"
 #include "tqclipboard.h"

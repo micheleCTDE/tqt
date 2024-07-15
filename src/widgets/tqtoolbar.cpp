@@ -47,7 +47,7 @@
 #include "ntqlayout.h"
 #include "ntqframe.h"
 #include "tqobjectlist.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "tqtoolbutton.h"
 #include "tqpopupmenu.h"

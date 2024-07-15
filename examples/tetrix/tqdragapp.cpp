@@ -12,9 +12,9 @@
 #include "tqintdict.h"
 #include "tqpopupmenu.h"
 #include "ntqguardedptr.h"
-#include "ntqcolor.h"
+#include "tqcolor.h"
 #include "tqwidget.h"
-#include "ntqfontmetrics.h"
+#include "tqfontmetrics.h"
 #include "ntqcursor.h"
 #include "tqobjectlist.h"
 

@@ -44,7 +44,7 @@
 #include "tqtooltip.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqiconset.h"
 #include "ntqcursor.h"
 #include "../kernel/qinternal_p.h"

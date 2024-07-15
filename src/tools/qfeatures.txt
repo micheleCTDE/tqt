@@ -308,7 +308,7 @@ SeeAlso: ???
 Feature: FONTDATABASE
 Section: Fonts
 Requires: STRINGLIST
-Name: QFontDatabase
+Name: TQFontDatabase
 SeeAlso: ???
 
 Feature: TRANSLATION
@@ -982,7 +982,7 @@ SeeAlso: ???
 Feature: COLORDIALOG
 Section: Widgets
 Requires: DIALOG LABEL PUSHBUTTON LINEEDIT VALIDATOR GRIDVIEW LAYOUT
-Name: QColorDialog
+Name: TQColorDialog
 SeeAlso: ???
 
 Feature: MESSAGEBOX
@@ -1012,7 +1012,7 @@ SeeAlso: ???
 Feature: FONTDIALOG
 Section: Widgets
 Requires: DIALOG FONTDATABASE COMBOBOX LABEL CHECKBOX PUSHBUTTON VGROUPBOX VALIDATOR
-Name: QFontDialog
+Name: TQFontDialog
 SeeAlso: ???
 
 Feature: PRINTDIALOG

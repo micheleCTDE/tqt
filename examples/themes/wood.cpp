@@ -13,7 +13,7 @@
 
 #include "ntqapplication.h"
 #include "ntqcombobox.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h" // for now
 #include "ntqpixmap.h" // for now
 #include "ntqpalette.h" // for now

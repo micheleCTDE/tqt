@@ -47,7 +47,7 @@
 #include "tqbitmap.h"
 #include "ntqaccel.h"
 #include "tqstyle.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqtoolbutton.h"
 
 #ifdef Q_OS_MACX

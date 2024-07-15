@@ -156,13 +156,13 @@ Inherited by QCheckBox, QPushButton, QRadioButton, and TQToolButton.
 .BI "virtual bool \fBhitButton\fR ( const QPoint & pos ) const"
 .br
 .ti -1c
-.BI "virtual void \fBdrawButton\fR ( QPainter * )"
+.BI "virtual void \fBdrawButton\fR ( TQPainter * )"
 .br
 .ti -1c
-.BI "virtual void \fBdrawButtonLabel\fR ( QPainter * )"
+.BI "virtual void \fBdrawButtonLabel\fR ( TQPainter * )"
 .br
 .ti -1c
-.BI "virtual void \fBpaintEvent\fR ( QPaintEvent * )"
+.BI "virtual void \fBpaintEvent\fR ( TQPaintEvent * )"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -278,13 +278,13 @@ See also pressed(), released(), toggled(), autoRepeat, and down.
 .PP
 Examples:
 .)l chart/setdataform.cpp, listbox/listbox.cpp, network/clientserver/client/client.cpp, progressbar/progressbar.cpp, richtext/richtext.cpp, t2/main.cpp, and t4/main.cpp.
-.SH "void QButton::drawButton ( QPainter * )\fC [virtual protected]\fR"
+.SH "void QButton::drawButton ( TQPainter * )\fC [virtual protected]\fR"
 Draws the button. The default implementation does nothing.
 .PP
 This virtual function is reimplemented by subclasses to draw real buttons. At some point, these reimplementations should call drawButtonLabel().
 .PP
 See also drawButtonLabel() and paintEvent().
-.SH "void QButton::drawButtonLabel ( QPainter * )\fC [virtual protected]\fR"
+.SH "void QButton::drawButtonLabel ( TQPainter * )\fC [virtual protected]\fR"
 Draws the button text or pixmap.
 .PP
 This virtual function is reimplemented by subclasses to draw real buttons. It is invoked by drawButton().
@@ -308,7 +308,7 @@ Returns TRUE if the button is an exclusive toggle; otherwise returns FALSE. See 
 Returns TRUE if the button is toggled; otherwise returns FALSE. See the "on" property for details.
 .SH "bool QButton::isToggleButton () const"
 Returns TRUE if the button is a toggle button; otherwise returns FALSE. See the "toggleButton" property for details.
-.SH "void QButton::paintEvent ( QPaintEvent * )\fC [virtual protected]\fR"
+.SH "void QButton::paintEvent ( TQPaintEvent * )\fC [virtual protected]\fR"
 Handles paint events for buttons. Small and typically complex buttons are painted double-buffered to reduce flicker. The actually drawing is done in the virtual functions drawButton() and drawButtonLabel().
 .PP
 See also drawButton() and drawButtonLabel().

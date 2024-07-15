@@ -8,7 +8,7 @@
   extern "C++"
   {
 	TQClipboardWatcher::*;
-	QColorLuminancePicker::*;
+	TQColorLuminancePicker::*;
 	QErrorMessageTextView::*;
 	QETWidget::*;
 	QFDProgress*;
@@ -40,9 +40,9 @@
 	QViewportWidget::*;
 	QWFlagWidget::*;
 	TQWorkspaceChild::*;
-	QFontDef::*;
-	QFontStruct::*;
-	QFont*Codec::*;
+	TQFontDef::*;
+	TQFontStruct::*;
+	TQFont*Codec::*;
 	QInputContext::*
   };
   TT_*;

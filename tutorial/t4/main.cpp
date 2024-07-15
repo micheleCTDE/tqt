@@ -6,7 +6,7 @@
 
 #include <ntqapplication.h>
 #include <ntqpushbutton.h>
-#include <ntqfont.h>
+#include <tqfont.h>
 
 
 class MyWidget : public TQWidget

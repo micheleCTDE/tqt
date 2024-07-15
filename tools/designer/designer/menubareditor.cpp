@@ -37,7 +37,7 @@
 #include <tqdragobject.h>
 #include <ntqlineedit.h>
 #include <tqmainwindow.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqstyle.h>
 #include "command.h"
 #include "formwindow.h"

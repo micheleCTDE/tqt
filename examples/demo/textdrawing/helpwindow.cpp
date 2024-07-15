@@ -30,8 +30,8 @@
 #include <tqdatastream.h>
 #include <ntqprinter.h>
 #include <ntqsimplerichtext.h>
-#include <ntqpainter.h>
-#include <ntqpaintdevicemetrics.h>
+#include <tqpainter.h>
+#include <tqpaintdevicemetrics.h>
 
 #include <ctype.h>
 

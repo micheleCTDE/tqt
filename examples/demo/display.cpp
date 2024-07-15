@@ -9,7 +9,7 @@
 
 #include "display.h"
 
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqlayout.h>
 #include <tqtimer.h>
 #include <ntqpushbutton.h>

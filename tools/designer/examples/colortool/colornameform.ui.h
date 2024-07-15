@@ -5,7 +5,7 @@
 ** update this file, preserving your code. Create an init() function in place
 ** of a constructor, and a destroy() function in place of a destructor.
 *****************************************************************************/
-#include <ntqcolor.h>
+#include <tqcolor.h>
 #include <tqmap.h>
 #include <tqstring.h>
 

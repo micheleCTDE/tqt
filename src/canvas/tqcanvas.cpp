@@ -44,7 +44,7 @@
 #include "tqbitmap.h"
 #include "tqimage.h"
 #include "tqptrdict.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqpolygonscanner.h"
 #include "tqtimer.h"
 #include "ntqtl.h"

@@ -41,8 +41,8 @@
 #include "ntqpushbutton.h"
 #ifndef TQT_NO_PUSHBUTTON
 #include "ntqdialog.h"
-#include "ntqfontmetrics.h"
-#include "ntqpainter.h"
+#include "tqfontmetrics.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
 #include "tqbitmap.h"

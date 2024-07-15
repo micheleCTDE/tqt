@@ -48,14 +48,14 @@
 
 #ifndef TQT_NO_ICONVIEW
 
-#include "ntqfontmetrics.h"
-#include "ntqpainter.h"
+#include "tqfontmetrics.h"
+#include "tqpainter.h"
 #include "ntqevent.h"
 #include "ntqpalette.h"
 #include "tqmime.h"
 #include "tqimage.h"
 #include "ntqpen.h"
-#include "ntqbrush.h"
+#include "tqbrush.h"
 #include "tqtimer.h"
 #include "ntqcursor.h"
 #include "ntqapplication.h"

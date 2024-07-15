@@ -37,10 +37,10 @@ Inherits QDialog.
 .BI "void \fBsetTitle\fR ( TQWidget * page, const TQString & title )"
 .br
 .ti -1c
-.BI "QFont \fBtitleFont\fR () const"
+.BI "TQFont \fBtitleFont\fR () const"
 .br
 .ti -1c
-.BI "void \fBsetTitleFont\fR ( const QFont & )"
+.BI "void \fBsetTitleFont\fR ( const TQFont & )"
 .br
 .ti -1c
 .BI "virtual void \fBshowPage\fR ( TQWidget * page )"
@@ -109,7 +109,7 @@ Inherits QDialog.
 .SS "Properties"
 .in +1c
 .ti -1c
-.BI "QFont \fBtitleFont\fR - the font used for page titles"
+.BI "TQFont \fBtitleFont\fR - the font used for page titles"
 .br
 .in -1c
 .SS "Protected Members"
@@ -242,7 +242,7 @@ If \fIenable\fR is TRUE, page \fIpage\fR has a Help button; otherwise \fIpage\fR
 If \fIenable\fR is TRUE, page \fIpage\fR has a Next button; otherwise the Next button on \fIpage\fR is disabled. By default all pages have this button.
 .SH "void QWizard::setTitle ( TQWidget * page, const TQString & title )"
 Sets the title for page \fIpage\fR to \fItitle\fR.
-.SH "void QWizard::setTitleFont ( const QFont & )"
+.SH "void QWizard::setTitleFont ( const TQFont & )"
 Sets the font used for page titles. See the "titleFont" property for details.
 .SH "void QWizard::showPage ( TQWidget * page )\fC [virtual]\fR"
 Makes \fIpage\fR the current page and emits the selected() signal.
@@ -253,10 +253,10 @@ Examples:
 .)l distributor/distributor.ui.h and wizard/wizard.cpp.
 .SH "TQString QWizard::title ( TQWidget * page ) const"
 Returns the title of page \fIpage\fR.
-.SH "QFont QWizard::titleFont () const"
+.SH "TQFont QWizard::titleFont () const"
 Returns the font used for page titles. See the "titleFont" property for details.
 .SS "Property Documentation"
-.SH "QFont titleFont"
+.SH "TQFont titleFont"
 This property holds the font used for page titles.
 .PP
 The default is QApplication::font().

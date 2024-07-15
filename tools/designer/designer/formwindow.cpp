@@ -52,7 +52,7 @@
 #include <stdlib.h>
 
 #include <ntqevent.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpen.h>
 #include <ntqlabel.h>
 #include <tqobjectlist.h>

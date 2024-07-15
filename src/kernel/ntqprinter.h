@@ -42,7 +42,7 @@
 #define TQPRINTER_H
 
 #ifndef QT_H
-#include "ntqpaintdevice.h"
+#include "tqpaintdevice.h"
 #include "tqstring.h"
 #include "tqstringlist.h"
 #endif // QT_H

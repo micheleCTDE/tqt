@@ -34,7 +34,7 @@
 #ifndef GLOBALDEFS_H
 #define GLOBALDEFS_H
 
-#include <ntqcolor.h>
+#include <tqcolor.h>
 #include <ntqapplication.h>
 
 #define BOXLAYOUT_DEFAULT_MARGIN 11

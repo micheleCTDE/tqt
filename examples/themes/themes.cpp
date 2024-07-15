@@ -24,7 +24,7 @@
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <ntqmessagebox.h>
-#include <ntqfont.h>
+#include <tqfont.h>
 #include <tqstylefactory.h>
 #include <tqaction.h>
 #include <tqsignalmapper.h>

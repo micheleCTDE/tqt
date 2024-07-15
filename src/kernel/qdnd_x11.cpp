@@ -53,7 +53,7 @@
 #include "tqobjectlist.h"
 #include "ntqcursor.h"
 #include "tqbitmap.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 
 #include "qt_x11_p.h"
 

@@ -45,7 +45,7 @@
 #include "ntqdockarea.h"
 #include "tqwidgetresizehandler_p.h"
 #include "qtitlebar_p.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqapplication.h"
 #include "tqtoolbutton.h"
 #include "tqtoolbar.h"

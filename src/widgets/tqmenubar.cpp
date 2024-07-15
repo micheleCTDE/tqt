@@ -46,7 +46,7 @@
 #include "tqmenubar.h"
 #include "tqpopupmenu.h"
 #include "ntqaccel.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqapplication.h"
 #include "ntqguardedptr.h"

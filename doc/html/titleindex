@@ -11,7 +11,7 @@ A Tiny QTL Example | qtl-tqvaluelist-example.html
 A qt-interest mail archive search | archivesearch-example.html
 A simple HTTP daemon | httpd-example.html
 A simple NNTP implementation | networkprotocol-example.html
-A simple demonstration of QFont member functions | simple-font-demo-example.html
+A simple demonstration of TQFont member functions | simple-font-demo-example.html
 A simple mail client | mail-example.html
 A small client-server example | clientserver-example.html
 A tiny SAX2 parser | tagreader-example.html
@@ -172,8 +172,8 @@ TQBitmap Class | tqbitmap.html
 TQBitmap Member List | tqbitmap-members.html
 QBoxLayout Class | qboxlayout.html
 QBoxLayout Member List | qboxlayout-members.html
-QBrush Class | ntqbrush.html
-QBrush Member List | qbrush-members.html
+TQBrush Class | tqbrush.html
+TQBrush Member List | tqbrush-members.html
 TQBuffer Class | tqbuffer.html
 TQBuffer Member List | tqbuffer-members.html
 QButton Class | ntqbutton.html
@@ -234,14 +234,14 @@ TQClipboard Class | tqclipboard.html
 TQClipboard Member List | tqclipboard-members.html
 QCloseEvent Class | qcloseevent.html
 QCloseEvent Member List | qcloseevent-members.html
-TQColor Class | ntqcolor.html
-TQColor Member List | qcolor-members.html
-QColorDialog Class | ntqcolordialog.html
-QColorDialog Member List | qcolordialog-members.html
+TQColor Class | tqcolor.html
+TQColor Member List | tqcolor-members.html
+TQColorDialog Class | tqcolordialog.html
+TQColorDialog Member List | tqcolordialog-members.html
 TQColorDrag Class | tqcolordrag.html
 TQColorDrag Member List | tqcolordrag-members.html
-QColorGroup Class | qcolorgroup.html
-QColorGroup Member List | qcolorgroup-members.html
+TQColorGroup Class | tqcolorgroup.html
+TQColorGroup Member List | tqcolorgroup-members.html
 QComboBox Class | ntqcombobox.html
 QComboBox Member List | qcombobox-members.html
 QComboTableItem Class | qcombotableitem.html
@@ -378,17 +378,17 @@ QFocusData Class | ntqfocusdata.html
 QFocusData Member List | qfocusdata-members.html
 QFocusEvent Class | qfocusevent.html
 QFocusEvent Member List | qfocusevent-members.html
-QFont Class | ntqfont.html
-QFont Examples | qfont-examples.html
-QFont Member List | qfont-members.html
-QFontDatabase Class | ntqfontdatabase.html
-QFontDatabase Member List | qfontdatabase-members.html
-QFontDialog Class | ntqfontdialog.html
-QFontDialog Member List | qfontdialog-members.html
-QFontInfo Class | ntqfontinfo.html
-QFontInfo Member List | qfontinfo-members.html
-QFontMetrics Class | ntqfontmetrics.html
-QFontMetrics Member List | qfontmetrics-members.html
+TQFont Class | tqfont.html
+TQFont Examples | tqfont-examples.html
+TQFont Member List | tqfont-members.html
+TQFontDatabase Class | tqfontdatabase.html
+TQFontDatabase Member List | tqfontdatabase-members.html
+TQFontDialog Class | tqfontdialog.html
+TQFontDialog Member List | tqfontdialog-members.html
+TQFontInfo Class | tqfontinfo.html
+TQFontInfo Member List | tqfontinfo-members.html
+TQFontMetrics Class | tqfontmetrics.html
+TQFontMetrics Member List | tqfontmetrics-members.html
 QFrame Class | ntqframe.html
 QFrame Member List | qframe-members.html
 TQFtp Class | tqftp.html
@@ -575,8 +575,8 @@ QMouseEvent Class | qmouseevent.html
 QMouseEvent Member List | qmouseevent-members.html
 QMoveEvent Class | qmoveevent.html
 QMoveEvent Member List | qmoveevent-members.html
-QMovie Class | ntqmovie.html
-QMovie Member List | qmovie-members.html
+TQMovie Class | tqmovie.html
+TQMovie Member List | tqmovie-members.html
 QMultiLineEdit Class | ntqmultilineedit.html
 QMultiLineEdit Member List | qmultilineedit-members.html
 TQMutex Class | tqmutex.html
@@ -605,14 +605,14 @@ TQObjectListIterator Class | tqobjectlistiterator.html
 TQObjectListIterator Member List | tqobjectlistiterator-members.html
 QPNGImagePacker Class | qpngimagepacker.html
 QPNGImagePacker Member List | qpngimagepacker-members.html
-QPaintDevice Class | ntqpaintdevice.html
-QPaintDevice Member List | qpaintdevice-members.html
-QPaintDeviceMetrics Class | ntqpaintdevicemetrics.html
-QPaintDeviceMetrics Member List | qpaintdevicemetrics-members.html
-QPaintEvent Class | qpaintevent.html
-QPaintEvent Member List | qpaintevent-members.html
-QPainter Class | ntqpainter.html
-QPainter Member List | qpainter-members.html
+TQPaintDevice Class | tqpaintdevice.html
+TQPaintDevice Member List | tqpaintdevice-members.html
+TQPaintDeviceMetrics Class | tqpaintdevicemetrics.html
+TQPaintDeviceMetrics Member List | tqpaintdevicemetrics-members.html
+TQPaintEvent Class | tqpaintevent.html
+TQPaintEvent Member List | tqpaintevent-members.html
+TQPainter Class | tqpainter.html
+TQPainter Member List | tqpainter-members.html
 TQPair Class | tqpair.html
 TQPair Member List | tqpair-members.html
 QPalette Class | ntqpalette.html
@@ -1083,7 +1083,7 @@ ntqasyncio.h Include File | qasyncio-h.html
 tqbig5codec.h Include File | tqbig5codec-h.html
 tqbitarray.h Include File | tqbitarray-h.html
 tqbitmap.h Include File | tqbitmap-h.html
-ntqbrush.h Include File | qbrush-h.html
+tqbrush.h Include File | tqbrush-h.html
 tqbuffer.h Include File | tqbuffer-h.html
 ntqbutton.h Include File | qbutton-h.html
 ntqbuttongroup.h Include File | qbuttongroup-h.html
@@ -1092,8 +1092,8 @@ tqcanvas.h Include File | tqcanvas-h.html
 ntqcdestyle.h Include File | qcdestyle-h.html
 ntqcheckbox.h Include File | qcheckbox-h.html
 tqclipboard.h Include File | tqclipboard-h.html
-ntqcolor.h Include File | qcolor-h.html
-ntqcolordialog.h Include File | qcolordialog-h.html
+tqcolor.h Include File | tqcolor-h.html
+tqcolordialog.h Include File | tqcolordialog-h.html
 ntqcombobox.h Include File | qcombobox-h.html
 ntqcommonstyle.h Include File | qcommonstyle-h.html
 tqcstring.h Include File | tqcstring-h.html
@@ -1127,11 +1127,11 @@ tqfile.h Include File | tqfile-h.html
 tqfiledialog.h Include File | tqfiledialog-h.html
 tqfileinfo.h Include File | tqfileinfo-h.html
 ntqfocusdata.h Include File | qfocusdata-h.html
-ntqfont.h Include File | qfont-h.html
-ntqfontdatabase.h Include File | qfontdatabase-h.html
-ntqfontdialog.h Include File | qfontdialog-h.html
-ntqfontinfo.h Include File | qfontinfo-h.html
-ntqfontmetrics.h Include File | qfontmetrics-h.html
+tqfont.h Include File | tqfont-h.html
+tqfontdatabase.h Include File | tqfontdatabase-h.html
+tqfontdialog.h Include File | tqfontdialog-h.html
+tqfontinfo.h Include File | tqfontinfo-h.html
+tqfontmetrics.h Include File | tqfontmetrics-h.html
 ntqframe.h Include File | qframe-h.html
 tqftp.h Include File | tqftp-h.html
 tqgb18030codec.h Include File | tqgb18030codec-h.html
@@ -1180,7 +1180,7 @@ qmotifdialog.h Include File | qmotifdialog-h.html
 ntqmotifplusstyle.h Include File | qmotifplusstyle-h.html
 ntqmotifstyle.h Include File | qmotifstyle-h.html
 qmotifwidget.h Include File | qmotifwidget-h.html
-ntqmovie.h Include File | qmovie-h.html
+tqmovie.h Include File | tqmovie-h.html
 ntqmultilineedit.h Include File | qmultilineedit-h.html
 tqmutex.h Include File | tqmutex-h.html
 ntqnamespace.h Include File | qnamespace-h.html
@@ -1190,9 +1190,9 @@ ntqnp.h Include File | qnp-h.html
 tqobject.h Include File | tqobject-h.html
 tqobjectcleanuphandler.h Include File | tqobjectcleanuphandler-h.html
 tqobjectlist.h Include File | tqobjectlist-h.html
-ntqpaintdevice.h Include File | qpaintdevice-h.html
-ntqpaintdevicemetrics.h Include File | qpaintdevicemetrics-h.html
-ntqpainter.h Include File | qpainter-h.html
+tqpaintdevice.h Include File | tqpaintdevice-h.html
+tqpaintdevicemetrics.h Include File | tqpaintdevicemetrics-h.html
+tqpainter.h Include File | tqpainter-h.html
 tqpair.h Include File | tqpair-h.html
 ntqpalette.h Include File | qpalette-h.html
 ntqpen.h Include File | qpen-h.html

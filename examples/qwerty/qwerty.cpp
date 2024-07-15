@@ -13,11 +13,11 @@
 #include <tqfiledialog.h>
 #include <tqpopupmenu.h>
 #include <tqtextstream.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqmessagebox.h>
-#include <ntqpaintdevicemetrics.h>
+#include <tqpaintdevicemetrics.h>
 #include <tqptrlist.h>
-#include <ntqfontdialog.h>
+#include <tqfontdialog.h>
 
 #include <tqtextcodec.h>
 

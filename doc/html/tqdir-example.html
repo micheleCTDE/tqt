@@ -59,7 +59,7 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="qmultilineedit-h.html">ntqmultilineedit.h</a>&gt;
 #include &lt;<a href="qheader-h.html">ntqheader.h</a>&gt;
 #include &lt;<a href="qevent-h.html">ntqevent.h</a>&gt;
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="tqtoolbutton-h.html">tqtoolbutton.h</a>&gt;
@@ -135,10 +135,10 @@ void <a name="f496"></a>PixmapView::setPixmap( const <a href="ntqpixmap.html">TQ
     <a href="ntqscrollview.html#viewport">viewport</a>()-&gt;repaint( FALSE );
 }
 
-<a name="x1837"></a>void PixmapView::<a href="ntqscrollview.html#drawContents">drawContents</a>( <a href="ntqpainter.html">TQPainter</a> *p, int cx, int cy, int cw, int ch )
+<a name="x1837"></a>void PixmapView::<a href="ntqscrollview.html#drawContents">drawContents</a>( <a href="tqpainter.html">TQPainter</a> *p, int cx, int cy, int cw, int ch )
 {
-<a name="x1833"></a>    p-&gt;<a href="ntqpainter.html#fillRect">fillRect</a>( cx, cy, cw, ch, colorGroup().brush( TQColorGroup::Base ) );
-<a name="x1832"></a>    p-&gt;<a href="ntqpainter.html#drawPixmap">drawPixmap</a>( 0, 0, pixmap );
+<a name="x1833"></a>    p-&gt;<a href="tqpainter.html#fillRect">fillRect</a>( cx, cy, cw, ch, colorGroup().brush( TQColorGroup::Base ) );
+<a name="x1832"></a>    p-&gt;<a href="tqpainter.html#drawPixmap">drawPixmap</a>( 0, 0, pixmap );
 }
 
 // ****************************************************************************************************

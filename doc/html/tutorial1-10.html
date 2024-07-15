@@ -122,9 +122,9 @@ the drawing a little bit.
 <p> The implementation of setForce() is quite similar to that of
 setAngle(). The only difference is that because we don't show the force
 value, we don't need to repaint the widget.
-<p> <pre>    void CannonField::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="qpaintevent.html">TQPaintEvent</a> *e )
+<p> <pre>    void CannonField::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpaintevent.html">TQPaintEvent</a> *e )
     {
-    <a name="x2357"></a>    if ( !e-&gt;<a href="qpaintevent.html#rect">rect</a>().intersects( cannonRect() ) )
+    <a name="x2357"></a>    if ( !e-&gt;<a href="tqpaintevent.html#rect">rect</a>().intersects( cannonRect() ) )
             return;
 </pre>
 <p> We have now optimized the paint event to repaint only the parts of the
@@ -144,20 +144,20 @@ not any more. We've kept the code for educational purposes.
 <p> <pre>    <a name="x2362"></a><a name="x2358"></a>    pix.<a href="ntqpixmap.html#fill">fill</a>( this, cr.<a href="ntqrect.html#topLeft">topLeft</a>() );
 </pre>
 <p> We fill the pixmap with the background from this widget.
-<p> <pre>        <a href="ntqpainter.html">TQPainter</a> p( &amp;pix );
-    <a name="x2354"></a>    p.<a href="ntqpainter.html#setBrush">setBrush</a>( blue );
-        p.<a href="ntqpainter.html#setPen">setPen</a>( NoPen );
-    <a name="x2359"></a><a name="x2356"></a>    p.<a href="ntqpainter.html#translate">translate</a>( 0, pix.<a href="ntqpixmap.html#height">height</a>() - 1 );
-    <a name="x2349"></a>    p.<a href="ntqpainter.html#drawPie">drawPie</a>( TQRect( -35,-35, 70, 70 ), 0, 90*16 );
-    <a name="x2353"></a>    p.<a href="ntqpainter.html#rotate">rotate</a>( -ang );
-    <a name="x2351"></a>    p.<a href="ntqpainter.html#drawRect">drawRect</a>( TQRect(33, -4, 15, 8) );
-    <a name="x2352"></a>    p.<a href="ntqpainter.html#end">end</a>();
+<p> <pre>        <a href="tqpainter.html">TQPainter</a> p( &amp;pix );
+    <a name="x2354"></a>    p.<a href="tqpainter.html#setBrush">setBrush</a>( blue );
+        p.<a href="tqpainter.html#setPen">setPen</a>( NoPen );
+    <a name="x2359"></a><a name="x2356"></a>    p.<a href="tqpainter.html#translate">translate</a>( 0, pix.<a href="ntqpixmap.html#height">height</a>() - 1 );
+    <a name="x2349"></a>    p.<a href="tqpainter.html#drawPie">drawPie</a>( TQRect( -35,-35, 70, 70 ), 0, 90*16 );
+    <a name="x2353"></a>    p.<a href="tqpainter.html#rotate">rotate</a>( -ang );
+    <a name="x2351"></a>    p.<a href="tqpainter.html#drawRect">drawRect</a>( TQRect(33, -4, 15, 8) );
+    <a name="x2352"></a>    p.<a href="tqpainter.html#end">end</a>();
 </pre>
 <p> We paint, as in Chapter 9, but now we paint in the pixmap.
 <p> At this point, we have a painter variable and a pixmap that looks
 precisely right, but we still haven't painted on the screen.
-<p> <pre>    <a name="x2348"></a>    p.<a href="ntqpainter.html#begin">begin</a>( this );
-    <a name="x2350"></a>    p.<a href="ntqpainter.html#drawPixmap">drawPixmap</a>( cr.<a href="ntqrect.html#topLeft">topLeft</a>(), pix );
+<p> <pre>    <a name="x2348"></a>    p.<a href="tqpainter.html#begin">begin</a>( this );
+    <a name="x2350"></a>    p.<a href="tqpainter.html#drawPixmap">drawPixmap</a>( cr.<a href="ntqrect.html#topLeft">topLeft</a>(), pix );
 </pre>
 <p> So we open the painter on the CannonField itself and then draw the pixmap.
 <p> That's all. A couple of extra lines at the top and a couple at the

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "tqfileiconview.h"
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqstringlist.h>
 #include <ntqpixmap.h>
 #include <tqmime.h>

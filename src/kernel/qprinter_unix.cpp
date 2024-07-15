@@ -51,7 +51,7 @@ static inline int qt_open(const char *pathname, int flags, mode_t mode)
 
 #ifndef TQT_NO_PRINTER
 
-#include "ntqpaintdevicemetrics.h"
+#include "tqpaintdevicemetrics.h"
 #include "qpsprinter_p.h"
 #include "ntqprintdialog.h"
 #include "ntqapplication.h"

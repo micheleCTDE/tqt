@@ -122,14 +122,14 @@ TQTextStream &amp;operator&gt;&gt;( <a href="tqtextstream.html">TQTextStream</a>
         double value = fields[0].toDouble( &amp;ok );
         if ( !ok )
             errors++;
-        <a href="ntqcolor.html">TQColor</a> valueColor = TQColor( fields[1] );
-        if ( !valueColor.<a href="ntqcolor.html#isValid">isValid</a>() )
+        <a href="tqcolor.html">TQColor</a> valueColor = TQColor( fields[1] );
+        if ( !valueColor.<a href="tqcolor.html#isValid">isValid</a>() )
             errors++;
         int valuePattern = fields[2].toInt( &amp;ok );
         if ( !ok )
             errors++;
-        <a href="ntqcolor.html">TQColor</a> labelColor = TQColor( fields[3] );
-        if ( !labelColor.<a href="ntqcolor.html#isValid">isValid</a>() )
+        <a href="tqcolor.html">TQColor</a> labelColor = TQColor( fields[3] );
+        if ( !labelColor.<a href="tqcolor.html#isValid">isValid</a>() )
             errors++;
         <a href="tqstringlist.html">TQStringList</a> propoints = TQStringList::<a href="tqstringlist.html#split">split</a>( PROPOINT_SEP, fields[4] );
         <a href="tqstring.html">TQString</a> label = data.<a href="tqstring.html#section">section</a>( FIELD_SEP, 5 );

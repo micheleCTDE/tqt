@@ -41,7 +41,7 @@
 #include "ntqradiobutton.h"
 #ifndef TQT_NO_RADIOBUTTON
 #include "ntqbuttongroup.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
 #include "ntqpixmapcache.h"

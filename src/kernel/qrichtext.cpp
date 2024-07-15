@@ -44,7 +44,7 @@
 
 
 #include "tqstringlist.h"
-#include "ntqfont.h"
+#include "tqfont.h"
 #include "tqtextstream.h"
 #include "tqfile.h"
 #include "ntqapplication.h"
@@ -54,8 +54,8 @@
 #include "tqmime.h"
 #include "tqimage.h"
 #include "tqdragobject.h"
-#include "ntqpaintdevicemetrics.h"
-#include "ntqpainter.h"
+#include "tqpaintdevicemetrics.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqcursor.h"
 #include "tqptrstack.h"

@@ -15,11 +15,11 @@
 
 #include <ntqapplication.h>
 #include <ntqlabel.h>
-#include <ntqcolor.h>
+#include <tqcolor.h>
 #include <ntqgroupbox.h>
 #include <ntqpushbutton.h>
 #include <ntqmultilineedit.h>
-#include <ntqcolor.h>
+#include <tqcolor.h>
 
 int main( int argc, char **argv )
 {

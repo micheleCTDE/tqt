@@ -44,7 +44,7 @@
 
 #include "tqmenubar.h"
 #include "ntqapplication.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqpalette.h"
 #include "ntqframe.h"
 #include "ntqpushbutton.h"

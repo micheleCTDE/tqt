@@ -42,7 +42,7 @@
 #include <tqstylefactory.h>
 #include <ntqinputcontextfactory.h>
 #include <tqobjectlist.h>
-#include <ntqfontdatabase.h>
+#include <tqfontdatabase.h>
 #include <ntqlineedit.h>
 #include <ntqlistbox.h>
 #include <ntqspinbox.h>

@@ -48,7 +48,7 @@
 
 #ifndef TQT_NO_TABLE
 
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqlineedit.h>
 #include <ntqcursor.h>
 #include <ntqapplication.h>

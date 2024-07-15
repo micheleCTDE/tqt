@@ -453,7 +453,7 @@ application program. TQt is symmetric, as usual, so you can send
 events in exactly the same ways as Qt's own event loop does.
 
 Most events types have special classes, most commonly \l QResizeEvent,
-\l QPaintEvent, \l QMouseEvent, \l QKeyEvent and \l QCloseEvent.
+\l TQPaintEvent, \l QMouseEvent, \l QKeyEvent and \l QCloseEvent.
 There are many others, perhaps forty or so, but most are rather odd.
 
 Each class subclasses QEvent and adds event-specific functions; see,
@@ -470,7 +470,7 @@ event delivery mechanisms are flexible. The documentation for
 will explain enough for 99% of applications.
 
 The normal way for an event to be delivered is by calling a virtual
-function. For example, \l QPaintEvent is delivered by calling \l
+function. For example, \l TQPaintEvent is delivered by calling \l
 TQWidget::paintEvent(). This virtual function is responsible for
 reacting appropriately, normally by repainting the widget. If you
 do not perform all the necessary work in your implementation of the

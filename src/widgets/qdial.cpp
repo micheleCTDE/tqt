@@ -42,9 +42,9 @@
 
 #ifndef TQT_NO_DIAL
 
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqpointarray.h"
-#include "ntqcolor.h"
+#include "tqcolor.h"
 #include "ntqapplication.h"
 #include "ntqregion.h"
 #include "tqbitmap.h"
@@ -54,7 +54,7 @@
 #endif
 
 #include <math.h> // sin(), cos(), atan()
-//### Forutsetter linking med math lib - Jfr kommentar i qpainter_x11.cpp!
+//### Forutsetter linking med math lib - Jfr kommentar i tqpainter_x11.cpp!
 
 static const double m_pi = 3.14159265358979323846;
 static const double rad_factor = 180.0 / m_pi;

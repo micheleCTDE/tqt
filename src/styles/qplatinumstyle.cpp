@@ -45,7 +45,7 @@
 #include "ntqapplication.h"
 #include "ntqcombobox.h"
 #include "ntqdrawutil.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqpalette.h"
 #include "ntqpixmap.h"
 #include "ntqpushbutton.h"

@@ -9,7 +9,7 @@
 
 #include <ntqapplication.h>
 #include <ntqgridview.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 
 // Grid size
 const int numRows = 100;

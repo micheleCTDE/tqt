@@ -40,7 +40,7 @@
 
 #include "ntqprogressbar.h"
 #ifndef TQT_NO_PROGRESSBAR
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
 #include "tqstyle.h"

@@ -37,7 +37,7 @@
 #include <tqdragobject.h>
 #include <ntqlineedit.h>
 #include <tqobjectlist.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqpopupmenu.h>
 #include <ntqrect.h>
 #include <tqsize.h>

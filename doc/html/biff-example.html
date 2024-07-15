@@ -63,7 +63,7 @@ public:
 
 protected:
     void        timerEvent( <a href="tqtimerevent.html">TQTimerEvent</a> * );
-    void        paintEvent( <a href="qpaintevent.html">TQPaintEvent</a> * );
+    void        paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> * );
     void        mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
 
 private:
@@ -95,7 +95,7 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
 #include "biff.h"
 #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
 #include &lt;<a href="tqfileinfo-h.html">tqfileinfo.h</a>&gt;
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 
 #include &lt;unistd.h&gt;
 #include &lt;stdlib.h&gt;
@@ -144,7 +144,7 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
 }
 
 
-void Biff::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="qpaintevent.html">TQPaintEvent</a> * )
+void Biff::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpaintevent.html">TQPaintEvent</a> * )
 {
     if ( gotMail )
         <a href="tqimage.html#bitBlt">bitBlt</a>( this, 0, 0, &amp;hasNewMail );

@@ -47,7 +47,7 @@
 #include "ntqrect.h"
 #include "ntqpoint.h"
 #include "tqsize.h"
-#include "ntqfont.h" // TQString->TQFont conversion
+#include "tqfont.h" // TQString->TQFont conversion
 #include "tqdragobject.h"
 #include "tqbitmap.h"
 #include "ntqpicture.h"

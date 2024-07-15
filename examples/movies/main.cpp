@@ -11,9 +11,9 @@
 #include <tqfiledialog.h>
 #include <ntqpushbutton.h>
 #include <ntqlabel.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqmessagebox.h>
-#include <ntqmovie.h>
+#include <tqmovie.h>
 #include <ntqvbox.h>
 
 

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <tqwidget.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqprinter.h>
 #include <ntqpushbutton.h>
 #include <ntqradiobutton.h>

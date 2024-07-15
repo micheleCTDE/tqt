@@ -24,8 +24,8 @@
 #include <ntqapplication.h>
 #include <ntqaccel.h>
 #include <tqtextstream.h>
-#include <ntqpainter.h>
-#include <ntqpaintdevicemetrics.h>
+#include <tqpainter.h>
+#include <tqpaintdevicemetrics.h>
 #include <ntqwhatsthis.h>
 #include <ntqsimplerichtext.h>
 

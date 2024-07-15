@@ -139,7 +139,7 @@ private:
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="qprinter-h.html">ntqprinter.h</a>&gt;
 #include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
 #include &lt;<a href="tqimage-h.html">tqimage.h</a>&gt;
@@ -178,7 +178,7 @@ public:
     int rtti () const { return imageRTTI; }
     bool hit( const <a href="ntqpoint.html">TQPoint</a>&amp;) const;
 protected:
-    void drawShape( <a href="ntqpainter.html">TQPainter</a> &amp; );
+    void drawShape( <a href="tqpainter.html">TQPainter</a> &amp; );
 private:
     <a href="tqimage.html">TQImage</a> image;
     <a href="ntqpixmap.html">TQPixmap</a> pixmap;
@@ -194,9 +194,9 @@ private:
 }
 
 
-<a name="x2925"></a>void ImageItem::<a href="tqcanvasrectangle.html#drawShape">drawShape</a>( <a href="ntqpainter.html">TQPainter</a> &amp;p )
+<a name="x2925"></a>void ImageItem::<a href="tqcanvasrectangle.html#drawShape">drawShape</a>( <a href="tqpainter.html">TQPainter</a> &amp;p )
 {
-    p.<a href="ntqpainter.html#drawPixmap">drawPixmap</a>( int(<a href="tqcanvasitem.html#x">x</a>()), int(<a href="tqcanvasitem.html#y">y</a>()), pixmap );
+    p.<a href="tqpainter.html#drawPixmap">drawPixmap</a>( int(<a href="tqcanvasitem.html#x">x</a>()), int(<a href="tqcanvasitem.html#y">y</a>()), pixmap );
 }
 
 bool <a name="f624"></a>ImageItem::hit( const <a href="ntqpoint.html">TQPoint</a> &amp;p ) const
@@ -650,7 +650,7 @@ void <a name="f643"></a>Main::print()
 {
     if ( !printer ) printer = new <a href="ntqprinter.html">TQPrinter</a>;
     if ( printer-&gt;setup(this) ) {
-        <a href="ntqpainter.html">TQPainter</a> pp(printer);
+        <a href="tqpainter.html">TQPainter</a> pp(printer);
 <a name="x2908"></a>        canvas.<a href="tqcanvas.html#drawArea">drawArea</a>(TQRect(0,0,canvas.<a href="tqcanvas.html#width">width</a>(),canvas.<a href="tqcanvas.html#height">height</a>()),&amp;pp,FALSE);
     }
 }
@@ -804,7 +804,7 @@ void <a name="f653"></a>Main::addMesh()
     int x0 = 0;
     int y0 = 0;
 
-    if ( !tb ) tb = new <a href="ntqbrush.html">TQBrush</a>( TQt::red );
+    if ( !tb ) tb = new <a href="tqbrush.html">TQBrush</a>( TQt::red );
     if ( !tp ) tp = new <a href="ntqpen.html">TQPen</a>( TQt::black );
 
     int nodecount = 0;

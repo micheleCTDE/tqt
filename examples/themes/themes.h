@@ -11,7 +11,7 @@
 #define THEMES_H
 
 #include <tqmainwindow.h>
-#include <ntqfont.h>
+#include <tqfont.h>
 
 class TQTabWidget;
 

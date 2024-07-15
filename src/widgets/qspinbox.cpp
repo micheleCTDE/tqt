@@ -43,7 +43,7 @@
 
 #include "ntqcursor.h"
 #include "ntqpushbutton.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqbitmap.h"
 #include "ntqlineedit.h"
 #include "ntqvalidator.h"

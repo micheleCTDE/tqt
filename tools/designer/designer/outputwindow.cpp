@@ -42,7 +42,7 @@
 #include <ntqheader.h>
 #include <stdlib.h>
 #include <stdio.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 
 static TQTextEdit *debugoutput = 0;
 TQ_EXPORT bool debugToStderr = FALSE;

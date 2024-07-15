@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_SIZEGRIP
 
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
 

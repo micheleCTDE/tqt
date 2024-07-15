@@ -9,7 +9,7 @@
 
 #include <tqimage.h>
 #include <tqbitmap.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqapplication.h>
 #include <tqdropsite.h>
 #include <tqdragobject.h>

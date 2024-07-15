@@ -46,7 +46,7 @@ to the Plugins directory of your WWW browser.
 Implementation:
 <p> <pre>// TQt stuff
 #include "ntqnp.h"
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 
 class Trivial : public <a href="qnpwidget.html">TQNPWidget</a> {
@@ -59,11 +59,11 @@ public:
 
     void paintEvent(TQPaintEvent* event)
     {
-        <a href="ntqpainter.html">TQPainter</a> p(this);
-<a name="x2739"></a>        p.<a href="ntqpainter.html#setClipRect">setClipRect</a>(event-&gt;rect());
+        <a href="tqpainter.html">TQPainter</a> p(this);
+<a name="x2739"></a>        p.<a href="tqpainter.html#setClipRect">setClipRect</a>(event-&gt;rect());
         int w = width();
-<a name="x2737"></a>        p.<a href="ntqpainter.html#drawRect">drawRect</a>(rect());
-<a name="x2738"></a>        p.<a href="ntqpainter.html#drawText">drawText</a>(w/8, 0, w-w/4, height(), AlignCenter|WordBreak, "Trivial!");
+<a name="x2737"></a>        p.<a href="tqpainter.html#drawRect">drawRect</a>(rect());
+<a name="x2738"></a>        p.<a href="tqpainter.html#drawText">drawText</a>(w/8, 0, w-w/4, height(), AlignCenter|WordBreak, "Trivial!");
     }
 };
 
@@ -77,7 +77,7 @@ public:
 
     void print(TQPainter* p)
     {
-        p-&gt;<a href="ntqpainter.html#drawText">drawText</a>(0,0,"Hello");
+        p-&gt;<a href="tqpainter.html#drawText">drawText</a>(0,0,"Hello");
     }
 };
 

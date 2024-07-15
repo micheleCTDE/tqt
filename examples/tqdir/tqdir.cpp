@@ -21,7 +21,7 @@
 #include <ntqmultilineedit.h>
 #include <ntqheader.h>
 #include <ntqevent.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqpopupmenu.h>
 #include <ntqpushbutton.h>
 #include <tqtoolbutton.h>

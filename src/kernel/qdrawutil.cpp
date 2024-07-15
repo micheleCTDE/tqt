@@ -43,7 +43,7 @@
 #include "tqbitmap.h"
 #include "ntqpixmapcache.h"
 #include "ntqapplication.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 
 /*!
     \relates TQPainter

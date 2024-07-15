@@ -42,7 +42,7 @@
 #define TQPEN_H
 
 #ifndef QT_H
-#include "ntqcolor.h"
+#include "tqcolor.h"
 #include "ntqshared.h"
 #endif // QT_H
 

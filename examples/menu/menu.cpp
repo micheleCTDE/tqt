@@ -13,7 +13,7 @@
 #include <ntqapplication.h>
 #include <ntqmessagebox.h>
 #include <ntqpixmap.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 
 /* XPM */
 static const char * p1_xpm[] = {

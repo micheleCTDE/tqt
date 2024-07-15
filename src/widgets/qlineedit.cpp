@@ -46,9 +46,9 @@
 #include "ntqinputcontext.h"
 #endif
 
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
-#include "ntqfontmetrics.h"
+#include "tqfontmetrics.h"
 #include "ntqpixmap.h"
 #include "tqclipboard.h"
 #include "ntqapplication.h"

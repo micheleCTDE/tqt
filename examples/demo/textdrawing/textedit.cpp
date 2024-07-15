@@ -16,17 +16,17 @@
 #include <tqtoolbar.h>
 #include <ntqtabwidget.h>
 #include <ntqapplication.h>
-#include <ntqfontdatabase.h>
+#include <tqfontdatabase.h>
 #include <ntqcombobox.h>
 #include <ntqlineedit.h>
 #include <tqfileinfo.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>
 #include <ntqprinter.h>
-#include <ntqpaintdevicemetrics.h>
+#include <tqpaintdevicemetrics.h>
 #include <ntqsimplerichtext.h>
-#include <ntqcolordialog.h>
-#include <ntqpainter.h>
+#include <tqcolordialog.h>
+#include <tqpainter.h>
 
 TextEdit::TextEdit( TQWidget *parent, const char *name )
     : TQMainWindow( parent, name, 0 )

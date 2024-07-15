@@ -40,7 +40,7 @@
 
 #include "ntqframe.h"
 #ifndef TQT_NO_FRAME
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqframe.h"
 #include "tqbitmap.h"

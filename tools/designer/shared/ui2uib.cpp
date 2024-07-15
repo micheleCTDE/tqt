@@ -36,12 +36,12 @@
 
 #include <domtool.h>
 
-#include <ntqcolor.h>
+#include <tqcolor.h>
 #include <ntqcursor.h>
 #include <tqdatetime.h>
 #include <tqdom.h>
 #include <tqfile.h>
-#include <ntqfont.h>
+#include <tqfont.h>
 #include <tqobject.h>
 #include <ntqrect.h>
 #include <tqsizepolicy.h>

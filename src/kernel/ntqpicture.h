@@ -42,7 +42,7 @@
 #define TQPICTURE_H
 
 #ifndef QT_H
-#include "ntqpaintdevice.h"
+#include "tqpaintdevice.h"
 #include "tqbuffer.h"
 #endif // QT_H
 

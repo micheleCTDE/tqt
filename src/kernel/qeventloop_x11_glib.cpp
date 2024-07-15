@@ -43,7 +43,7 @@
 #include "ntqeventloop.h"
 #include "ntqapplication.h"
 #include "tqbitarray.h"
-#include "qcolor_p.h"
+#include "tqcolor_p.h"
 #include "qt_x11_p.h"
 
 #if defined(TQT_THREAD_SUPPORT)

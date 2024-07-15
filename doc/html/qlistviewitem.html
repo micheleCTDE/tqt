@@ -519,7 +519,7 @@ This function is called if the user presses Enter during in-place
 renaming of the item in column <em>col</em>.
 <p> <p>See also <a href="#cancelRename">cancelRename</a>().
 
-<h3 class=fn>void <a name="paintBranches"></a>TQListViewItem::paintBranches ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="qcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, int&nbsp;w, int&nbsp;y, int&nbsp;h )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="paintBranches"></a>TQListViewItem::paintBranches ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, int&nbsp;w, int&nbsp;y, int&nbsp;h )<tt> [virtual]</tt>
 </h3>
 Paints a set of branches from this item to (some of) its children.
 <p> Painter <em>p</em> is set up with clipping and translation so that you
@@ -532,11 +532,11 @@ system's allowed coordinate range).
 is called; this function must draw on <em>all</em> of the pixels.
 <p> <p>See also <a href="#paintCell">paintCell</a>() and <a href="ntqlistview.html#drawContentsOffset">TQListView::drawContentsOffset</a>().
 
-<h3 class=fn>void <a name="paintCell"></a>TQListViewItem::paintCell ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="qcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, int&nbsp;column, int&nbsp;width, int&nbsp;align )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="paintCell"></a>TQListViewItem::paintCell ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, int&nbsp;column, int&nbsp;width, int&nbsp;align )<tt> [virtual]</tt>
 </h3>
 This virtual function paints the contents of one column of an item
 and aligns it as described by <em>align</em>.
-<p> <em>p</em> is a <a href="ntqpainter.html">TQPainter</a> open on the relevant paint device. <em>p</em> is
+<p> <em>p</em> is a <a href="tqpainter.html">TQPainter</a> open on the relevant paint device. <em>p</em> is
 translated so (0, 0) is the top-left pixel in the cell and <em>width-1</em>, <a href="#height">height</a>()-1 is the bottom-right pixel <em>in</em> the cell. The
 other properties of <em>p</em> (pen, brush, etc) are undefined. <em>cg</em> is
 the color group to use. <em>column</em> is the logical column number
@@ -554,7 +554,7 @@ painter <em>p</em> has the right font on entry.
 
 <p>Example: <a href="listviews-example.html#x157">listviews/listviews.cpp</a>.
 <p>Reimplemented in <a href="qchecklistitem.html#paintCell">TQCheckListItem</a>.
-<h3 class=fn>void <a name="paintFocus"></a>TQListViewItem::paintFocus ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="qcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="paintFocus"></a>TQListViewItem::paintFocus ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;r )<tt> [virtual]</tt>
 </h3>
 Paints a focus indicator on the rectangle <em>r</em> using painter <em>p</em>
 and colors <em>cg</em>.
@@ -777,7 +777,7 @@ item's children, and <a href="#invalidateHeight">invalidateHeight</a>() to inval
 height.
 <p> <p>See also <a href="#height">height</a>().
 
-<h3 class=fn>int <a name="width"></a>TQListViewItem::width ( const&nbsp;<a href="ntqfontmetrics.html">TQFontMetrics</a>&nbsp;&amp;&nbsp;fm, const&nbsp;<a href="ntqlistview.html">TQListView</a>&nbsp;*&nbsp;lv, int&nbsp;c ) const<tt> [virtual]</tt>
+<h3 class=fn>int <a name="width"></a>TQListViewItem::width ( const&nbsp;<a href="tqfontmetrics.html">TQFontMetrics</a>&nbsp;&amp;&nbsp;fm, const&nbsp;<a href="ntqlistview.html">TQListView</a>&nbsp;*&nbsp;lv, int&nbsp;c ) const<tt> [virtual]</tt>
 </h3>
 Returns the number of pixels of width required to draw column <em>c</em>
 of list view <em>lv</em>, using the metrics <em>fm</em> without cropping. The

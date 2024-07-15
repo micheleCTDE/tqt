@@ -40,10 +40,10 @@
 
 #include "ntqlabel.h"
 #ifndef TQT_NO_LABEL
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqaccel.h"
-#include "ntqmovie.h"
+#include "tqmovie.h"
 #include "tqimage.h"
 #include "tqbitmap.h"
 #include "ntqpicture.h"

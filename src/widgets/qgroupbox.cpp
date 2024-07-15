@@ -41,7 +41,7 @@
 #include "ntqgroupbox.h"
 #ifndef TQT_NO_GROUPBOX
 #include "ntqlayout.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqbitmap.h"
 #include "ntqaccel.h"
 #include "ntqradiobutton.h"

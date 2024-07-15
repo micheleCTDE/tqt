@@ -49,7 +49,7 @@
 #include "ntqpixmap.h"
 #include "ntqapplication.h"
 #include "qapplication_p.h"
-#include "ntqbrush.h"
+#include "tqbrush.h"
 #include "ntqlayout.h"
 #include "tqstylefactory.h"
 #include "ntqcleanuphandler.h"
@@ -66,7 +66,7 @@
 #include "qt_windows.h"
 #include "qinputcontext_p.h"
 #endif
-#include "qfontdata_p.h"
+#include "tqfontdata_p.h"
 
 
 /*!

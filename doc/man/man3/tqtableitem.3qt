@@ -99,7 +99,7 @@ Inherited by QComboTableItem and QCheckTableItem.
 .BI "int \fBcol\fR () const"
 .br
 .ti -1c
-.BI "virtual void \fBpaint\fR ( QPainter * p, const QColorGroup & cg, const QRect & cr, bool selected )"
+.BI "virtual void \fBpaint\fR ( TQPainter * p, const TQColorGroup & cg, const QRect & cr, bool selected )"
 .br
 .ti -1c
 .BI "virtual void \fBsetEnabled\fR ( bool b )"
@@ -294,7 +294,7 @@ See also setReplaceable() and EditType.
 This virtual function returns the key that should be used for sorting. The default implementation returns the text() of the relevant item.
 .PP
 See also QTable::sorting.
-.SH "void QTableItem::paint ( QPainter * p, const QColorGroup & cg, const QRect & cr, bool selected )\fC [virtual]\fR"
+.SH "void QTableItem::paint ( TQPainter * p, const TQColorGroup & cg, const QRect & cr, bool selected )\fC [virtual]\fR"
 This virtual function is used to paint the contents of an item using the painter \fIp\fR in the rectangular area \fIcr\fR using the color group \fIcg\fR.
 .PP
 If \fIselected\fR is TRUE the cell is displayed in a way that indicates that it is highlighted.
@@ -307,7 +307,7 @@ Note that the painter is not clipped by default in order to get maximum efficien
 .PP
 .nf
 .br
-    p->setClipRect( table()->cellRect(row, col), QPainter::ClipPainter );
+    p->setClipRect( table()->cellRect(row, col), TQPainter::ClipPainter );
 .br
     //... your drawing code
 .br

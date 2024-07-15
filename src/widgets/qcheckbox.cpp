@@ -40,7 +40,7 @@
 
 #include "ntqcheckbox.h"
 #ifndef TQT_NO_CHECKBOX
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqpixmap.h"
 #include "ntqpixmapcache.h"

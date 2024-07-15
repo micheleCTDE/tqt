@@ -36,7 +36,7 @@
 #include "orderindicator.h"
 #include "formwindow.h"
 
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqbitmap.h>
 #include <ntqapplication.h>
 

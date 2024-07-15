@@ -47,7 +47,7 @@
 #include <tqfiledialog.h>
 #include <ntqaccel.h>
 #include <ntqmetaobject.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 
 #include "widgets.h"
 

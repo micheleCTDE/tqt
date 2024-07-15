@@ -40,7 +40,7 @@
 
 #include "ntqslider.h"
 #ifndef TQT_NO_SLIDER
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "tqtimer.h"
 #include "tqbitmap.h"

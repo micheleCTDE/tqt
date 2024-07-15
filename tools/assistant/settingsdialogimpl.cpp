@@ -38,7 +38,7 @@
 #include <ntqapplication.h>
 #include <ntqpushbutton.h>
 #include <ntqcheckbox.h>
-#include <ntqcolordialog.h>
+#include <tqcolordialog.h>
 #include <tqdir.h>
 #include <tqfiledialog.h>
 #include <tqfileinfo.h>

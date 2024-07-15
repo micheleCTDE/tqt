@@ -41,8 +41,8 @@
 #include "ntqapplication.h"
 #include "qapplication_p.h"
 #include "ntqnamespace.h"
-#include "ntqpaintdevicemetrics.h"
-#include "ntqpainter.h"
+#include "tqpaintdevicemetrics.h"
+#include "tqpainter.h"
 #include "tqbitmap.h"
 #include "tqimage.h"
 #include "tqobjectlist.h"
@@ -95,7 +95,7 @@ extern Atom qt_net_wm_sync_request;
 extern bool qt_use_xsync;
 #endif
 
-// defined in qfont_x11.cpp
+// defined in tqfont_x11.cpp
 extern bool tqt_has_xft;
 
 int qt_x11_create_desktop_on_screen = -1;

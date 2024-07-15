@@ -36,7 +36,7 @@ body { background: #ffffff; color: black; }
 
 #include &lt;<a href="qbuttongroup-h.html">ntqbuttongroup.h</a>&gt;
 #include &lt;<a href="qcombobox-h.html">ntqcombobox.h</a>&gt;
-#include &lt;<a href="qfontdialog-h.html">ntqfontdialog.h</a>&gt;
+#include &lt;<a href="tqfontdialog-h.html">tqfontdialog.h</a>&gt;
 #include &lt;<a href="qframe-h.html">ntqframe.h</a>&gt;
 #include &lt;<a href="tqimage-h.html">tqimage.h</a>&gt;
 #include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
@@ -150,19 +150,19 @@ body { background: #ffffff; color: black; }
 void <a name="f177"></a>OptionsForm::chooseFont()
 {
     bool ok;
-    <a href="ntqfont.html">TQFont</a> font = TQFontDialog::<a href="ntqfontdialog.html#getFont">getFont</a>( &amp;ok, m_font, this );
+    <a href="tqfont.html">TQFont</a> font = TQFontDialog::<a href="tqfontdialog.html#getFont">getFont</a>( &amp;ok, m_font, this );
     if ( ok )
         <a href="tqwidget.html#setFont">setFont</a>( font );
 }
 
 
-void OptionsForm::<a href="tqwidget.html#setFont">setFont</a>( <a href="ntqfont.html">TQFont</a> font )
+void OptionsForm::<a href="tqwidget.html#setFont">setFont</a>( <a href="tqfont.html">TQFont</a> font )
 {
-    <a href="tqstring.html">TQString</a> label = font.<a href="ntqfont.html#family">family</a>() + " " +
-                    TQString::<a href="tqstring.html#number">number</a>( font.<a href="ntqfont.html#pointSize">pointSize</a>() ) + "pt";
-    if ( font.<a href="ntqfont.html#bold">bold</a>() )
+    <a href="tqstring.html">TQString</a> label = font.<a href="tqfont.html#family">family</a>() + " " +
+                    TQString::<a href="tqstring.html#number">number</a>( font.<a href="tqfont.html#pointSize">pointSize</a>() ) + "pt";
+    if ( font.<a href="tqfont.html#bold">bold</a>() )
         label += " Bold";
-    if ( font.<a href="ntqfont.html#italic">italic</a>() )
+    if ( font.<a href="tqfont.html#italic">italic</a>() )
         label += " Italic";
     fontTextLabel-&gt;<a href="ntqlabel.html#setText">setText</a>( label );
     m_font = font;

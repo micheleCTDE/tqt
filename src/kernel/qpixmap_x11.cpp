@@ -68,7 +68,7 @@
 #endif
 
 #include "tqbitmap.h"
-#include "ntqpaintdevicemetrics.h"
+#include "tqpaintdevicemetrics.h"
 #include "tqimage.h"
 #include "ntqwmatrix.h"
 #include "ntqapplication.h"
@@ -372,7 +372,7 @@ static void build_scale_table( uint **table, uint nBits )
 static int defaultScreen = -1;
 
 extern bool tqt_use_xrender; // defined in qapplication_x11.cpp
-extern bool tqt_has_xft;     // defined in qfont_x11.cpp
+extern bool tqt_has_xft;     // defined in tqfont_x11.cpp
 
 #ifndef TQT_NO_XFTFREETYPE
 #ifndef QT_XFT2

@@ -43,7 +43,7 @@
 
 #ifndef TQT_NO_GRIDVIEW
 
-#include "ntqpainter.h"
+#include "tqpainter.h"
 
 /*!
     \class TQGridView ntqgridview.h

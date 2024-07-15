@@ -11,7 +11,7 @@
 #include <ntqapplication.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <stdlib.h>
 
 class AnimatedThingy : public TQLabel {

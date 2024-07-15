@@ -526,7 +526,7 @@ Returns the widget in the corner between the two scroll bars.
 <h3 class=fn>bool <a name="dragAutoScroll"></a>TQScrollView::dragAutoScroll () const
 </h3><p>Returns TRUE if autoscrolling in drag move events is enabled; otherwise returns FALSE.
 See the <a href="ntqscrollview.html#dragAutoScroll-prop">"dragAutoScroll"</a> property for details.
-<h3 class=fn>void <a name="drawContents"></a>TQScrollView::drawContents ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;clipx, int&nbsp;clipy, int&nbsp;clipw, int&nbsp;cliph )<tt> [virtual protected]</tt>
+<h3 class=fn>void <a name="drawContents"></a>TQScrollView::drawContents ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;clipx, int&nbsp;clipy, int&nbsp;clipw, int&nbsp;cliph )<tt> [virtual protected]</tt>
 </h3>
 
 <p> Reimplement this function if you are viewing a drawing area rather
@@ -559,10 +559,10 @@ set appropriately.
 
 <p>Example: <a href="tqdir-example.html#x1837">tqdir/tqdir.cpp</a>.
 <p>Reimplemented in <a href="tqcanvasview.html#drawContents">TQCanvasView</a> and <a href="ntqtable.html#drawContents">TQTable</a>.
-<h3 class=fn>void <a name="drawContentsOffset"></a>TQScrollView::drawContentsOffset ( <a href="ntqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;offsetx, int&nbsp;offsety, int&nbsp;clipx, int&nbsp;clipy, int&nbsp;clipw, int&nbsp;cliph )<tt> [virtual protected]</tt>
+<h3 class=fn>void <a name="drawContentsOffset"></a>TQScrollView::drawContentsOffset ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, int&nbsp;offsetx, int&nbsp;offsety, int&nbsp;clipx, int&nbsp;clipy, int&nbsp;clipw, int&nbsp;cliph )<tt> [virtual protected]</tt>
 </h3>
 For backward-compatibility only. It is easier to use
-<a href="#drawContents">drawContents</a>(<a href="ntqpainter.html">TQPainter</a>*,int,int,int,int).
+<a href="#drawContents">drawContents</a>(<a href="tqpainter.html">TQPainter</a>*,int,int,int,int).
 <p> The default implementation translates the painter appropriately
 and calls drawContents(TQPainter*,int,int,int,int). See
 drawContents() for an explanation of the parameters <em>p</em>, <em>offsetx</em>, <em>offsety</em>, <em>clipx</em>, <em>clipy</em>, <em>clipw</em> and <em>cliph</em>.
@@ -817,11 +817,11 @@ Returns the viewport widget of the scrollview. This is the widget
 containing the contents widget or which is the drawing area.
 
 <p>Examples: <a href="helpsystem-example.html#x2683">helpsystem/tooltip.cpp</a> and <a href="scrollview-example.html#x655">scrollview/scrollview.cpp</a>.
-<h3 class=fn>void <a name="viewportPaintEvent"></a>TQScrollView::viewportPaintEvent ( <a href="qpaintevent.html">TQPaintEvent</a>&nbsp;*&nbsp;pe )<tt> [virtual protected]</tt>
+<h3 class=fn>void <a name="viewportPaintEvent"></a>TQScrollView::viewportPaintEvent ( <a href="tqpaintevent.html">TQPaintEvent</a>&nbsp;*&nbsp;pe )<tt> [virtual protected]</tt>
 </h3>
 This is a low-level painting routine that draws the viewport
 contents. Reimplement this if <a href="#drawContents">drawContents</a>() is too high-level
-(for example, if you don't want to open a <a href="ntqpainter.html">TQPainter</a> on the
+(for example, if you don't want to open a <a href="tqpainter.html">TQPainter</a> on the
 viewport). The paint event is passed in <em>pe</em>.
 
 <h3 class=fn>void <a name="viewportResizeEvent"></a>TQScrollView::viewportResizeEvent ( <a href="qresizeevent.html">TQResizeEvent</a>&nbsp;* )<tt> [virtual protected]</tt>

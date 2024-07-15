@@ -14,7 +14,7 @@
 #include <tqmenubar.h>
 #include <ntqaccel.h>
 #include <tqtoolbox.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqwidgetstack.h>
 #include <tqstylefactory.h>
 #include <tqaction.h>

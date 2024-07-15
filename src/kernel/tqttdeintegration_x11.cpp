@@ -3,9 +3,9 @@
 
 #include "tqttdeintegration_x11_p.h"
 
-#include <ntqcolordialog.h>
+#include <tqcolordialog.h>
 #include <tqfiledialog.h>
-#include <ntqfontdialog.h>
+#include <tqfontdialog.h>
 #include <ntqlibrary.h>
 #include <tqregexp.h>
 #include <ntqmessagebox.h>

@@ -89,14 +89,14 @@ need to be platform independent.
 
 \img qprintdlg-m.png
 
-Below is a \l QFontDialog.
+Below is a \l TQFontDialog.
 
-\img qfontdlg-w.png
+\img tqfontdlg-w.png
 \caption Windows
 
-The screenshot below shows a \l QColorDialog.
+The screenshot below shows a \l TQColorDialog.
 
-\img qcolordlg-w.png
+\img tqcolordlg-w.png
 
 Messages are presented using \l{QMessageBox}es, as shown below.
 

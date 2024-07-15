@@ -38,10 +38,10 @@
 
 #include "tqstring.h"
 #include "ntqrect.h"
-#include "ntqfont.h"
+#include "tqfont.h"
 #include <private/qunicodetables_p.h>
 #include "tqtextengine_p.h"
-#include "qfontengine_p.h"
+#include "tqfontengine_p.h"
 #include <stdlib.h>
 
 #undef None

@@ -15,7 +15,7 @@
 #include <ntqlcdnumber.h>
 #include <ntqlabel.h>
 #include <ntqpushbutton.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 
 
 class ShowNextPiece : public TQFrame

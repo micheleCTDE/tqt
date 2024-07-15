@@ -41,7 +41,7 @@
 #include "ntqlcdnumber.h"
 #ifndef TQT_NO_LCDNUMBER
 #include "tqbitarray.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 
 
 /*!

@@ -40,7 +40,7 @@
 
 #include "ntqgl.h"
 #include "ntqpixmap.h"
-#include "ntqpaintdevicemetrics.h"
+#include "tqpaintdevicemetrics.h"
 #include "tqimage.h"
 #include "ntqcleanuphandler.h"
 #include "tqptrdict.h"

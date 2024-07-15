@@ -11,7 +11,7 @@
 
 #include <ntqapplication.h>
 #include <ntqslider.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqstatusbar.h>
 
 

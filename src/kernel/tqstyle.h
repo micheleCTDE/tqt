@@ -43,7 +43,7 @@
 #ifndef QT_H
 #include "tqobject.h"
 #include "ntqpixmap.h"
-#include "ntqcolor.h"
+#include "tqcolor.h"
 #include "tqiconset.h"
 #include "ntqtabbar.h"
 #include "tqtoolbutton.h"

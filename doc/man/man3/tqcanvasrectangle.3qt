@@ -49,7 +49,7 @@ Inherits TQCanvasPolygonalItem.
 .SS "Protected Members"
 .in +1c
 .ti -1c
-.BI "virtual void \fBdrawShape\fR ( QPainter & p )"
+.BI "virtual void \fBdrawShape\fR ( TQPainter & p )"
 .br
 .ti -1c
 .BI "virtual QPointArray \fBchunks\fR () const"
@@ -78,7 +78,7 @@ Constructs a rectangle at position (\fIx\fR, \fIy\fR) and size \fIwidth\fR by \f
 Destroys the rectangle.
 .SH "QPointArray TQCanvasRectangle::chunks () const\fC [virtual protected]\fR"
 Simply calls TQCanvasItem::chunks().
-.SH "void TQCanvasRectangle::drawShape ( QPainter & p )\fC [virtual protected]\fR"
+.SH "void TQCanvasRectangle::drawShape ( TQPainter & p )\fC [virtual protected]\fR"
 Draws the rectangle on painter \fIp\fR.
 .PP
 Example: canvas/canvas.cpp.

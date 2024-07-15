@@ -50,7 +50,7 @@
 #include <tqmenudata.h>
 #include <ntqmessagebox.h>
 #include <tqobjectlist.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <tqstyle.h>
 #include <tqtimer.h>
 

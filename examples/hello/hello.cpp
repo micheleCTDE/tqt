@@ -10,7 +10,7 @@
 #include "hello.h"
 #include <ntqpushbutton.h>
 #include <tqtimer.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpixmap.h>
 
 

@@ -42,7 +42,7 @@
 #ifndef TQT_NO_TOOLBUTTON
 
 #include "ntqdrawutil.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqpixmap.h"
 #include "ntqwmatrix.h"
 #include "ntqapplication.h"

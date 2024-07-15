@@ -140,13 +140,13 @@ and completely encapsulated in TQt's text engine. This means that you
 don't need to have any knowledge about the writing system used in a
 particular language, except for the following small points:
 <ul>
-<p> <li> <a href="ntqpainter.html#drawText">TQPainter::drawText</a>( int x, int y, const <a href="tqstring.html">TQString</a> &str ) will always
+<p> <li> <a href="tqpainter.html#drawText">TQPainter::drawText</a>( int x, int y, const <a href="tqstring.html">TQString</a> &str ) will always
 draw the string with it's left edge at the position specified with
 the x, y parameters. This will usually give you left aligned strings.
 Arabic and Hebrew application strings are usually right
 aligned, so for these languages use the version of drawText() that
 takes a <a href="ntqrect.html">TQRect</a> since this will align in accordance with the language.
-<p> <li> When you write your own text input controls, use <a href="ntqfontmetrics.html#charWidth">TQFontMetrics::charWidth</a>() to determine the width of a character in a
+<p> <li> When you write your own text input controls, use <a href="tqfontmetrics.html#charWidth">TQFontMetrics::charWidth</a>() to determine the width of a character in a
 string. In some languages (e.g. Arabic or languages from the Indian
 subcontinent), the width and shape of a glyph changes depending on the
 surrounding characters. Writing input controls usually requires a

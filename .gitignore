@@ -59,7 +59,7 @@ Makefile
 /examples/extension/extension.h
 /examples/extension/mainform.cpp
 /examples/extension/mainform.h
-/examples/fonts/simple-qfont-demo/fontdemo
+/examples/fonts/simple-tqfont-demo/fontdemo
 /examples/forever/forever
 /examples/gridview/gridview
 /examples/hello/hello

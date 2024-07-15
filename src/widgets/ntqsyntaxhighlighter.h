@@ -42,8 +42,8 @@
 #define TQSYNTAXHIGHLIGHTER_H
 
 #ifndef QT_H
-#include "ntqfont.h"
-#include "ntqcolor.h"
+#include "tqfont.h"
+#include "tqcolor.h"
 #include "tqstring.h"
 #endif // QT_H
 

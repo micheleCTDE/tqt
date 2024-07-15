@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpicture.h>
 #include <ntqpixmap.h>
 #include <tqwidget.h>

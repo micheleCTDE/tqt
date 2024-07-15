@@ -12,7 +12,7 @@
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 #include <ntqpushbutton.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpixmap.h>
 #include <ntqmessagebox.h>
 #include <ntqlayout.h>

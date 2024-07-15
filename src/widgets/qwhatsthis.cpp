@@ -39,9 +39,9 @@
 #include "ntqwhatsthis.h"
 #ifndef TQT_NO_WHATSTHIS
 #include "ntqapplication.h"
-#include "ntqpaintdevicemetrics.h"
+#include "tqpaintdevicemetrics.h"
 #include "ntqpixmap.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqtimer.h"
 #include "tqptrdict.h"
 #include "tqtoolbutton.h"

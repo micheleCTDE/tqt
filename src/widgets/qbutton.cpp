@@ -42,7 +42,7 @@
 #ifndef TQT_NO_BUTTON
 #include "ntqbuttongroup.h"
 #include "tqbitmap.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqtimer.h"
 #include "ntqaccel.h"
 #include "ntqpixmapcache.h"

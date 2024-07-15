@@ -39,7 +39,7 @@
 #include <tqobjectlist.h>
 #include <tqtimer.h>
 #include <tqdragobject.h>
-#include <ntqfontinfo.h>
+#include <tqfontinfo.h>
 #include <ntqaccel.h>
 #include <ntqmetaobject.h>
 #include <ntqeventloop.h>

@@ -7,7 +7,7 @@
 #include <ntqapplication.h>
 #include <ntqpushbutton.h>
 #include <ntqlcdnumber.h>
-#include <ntqfont.h>
+#include <tqfont.h>
 #include <ntqvbox.h>
 #include <ntqgrid.h>
 

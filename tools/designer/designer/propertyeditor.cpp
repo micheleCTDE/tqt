@@ -51,7 +51,7 @@
 #include "database.h"
 #include "menubareditor.h"
 
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqpalette.h>
 #include <ntqapplication.h>
 #include <ntqheader.h>
@@ -61,14 +61,14 @@
 #include <ntqcombobox.h>
 #include <ntqpushbutton.h>
 #include <ntqhbox.h>
-#include <ntqfontdialog.h>
+#include <tqfontdialog.h>
 #include <ntqspinbox.h>
 #include <ntqevent.h>
 #include <tqobjectlist.h>
 #include <ntqlistbox.h>
-#include <ntqfontdatabase.h>
-#include <ntqcolor.h>
-#include <ntqcolordialog.h>
+#include <tqfontdatabase.h>
+#include <tqcolor.h>
+#include <tqcolordialog.h>
 #include <ntqlabel.h>
 #include <ntqlayout.h>
 #include <tqsizepolicy.h>

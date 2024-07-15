@@ -41,7 +41,7 @@
 #include <ntqtabwidget.h>
 #include <ntqpixmap.h>
 #include <tqsize.h>
-#include <ntqpainter.h>
+#include <tqpainter.h>
 #include <ntqevent.h>
 #include <tqobjectlist.h>
 #include <ntqlabel.h>

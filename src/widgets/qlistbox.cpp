@@ -47,8 +47,8 @@
 #include "ntqlistbox.h"
 #ifndef TQT_NO_LISTBOX
 #include "tqmemarray.h"
-#include "ntqfontmetrics.h"
-#include "ntqpainter.h"
+#include "tqfontmetrics.h"
+#include "tqpainter.h"
 #include "tqstrlist.h"
 #include "ntqpixmap.h"
 #include "ntqapplication.h"

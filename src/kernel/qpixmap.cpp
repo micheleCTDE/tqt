@@ -43,7 +43,7 @@
 #include "tqbitmap.h"
 #include "tqimage.h"
 #include "tqwidget.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqdatastream.h"
 #include "tqbuffer.h"
 #include "tqobjectlist.h"

@@ -195,7 +195,7 @@ public:
     virtual void dragLeft();
 
     void viewModeChanged( TQtFileIconView::ViewMode m );
-    void paintItem( <a href="ntqpainter.html">TQPainter</a> *p, const <a href="qcolorgroup.html">TQColorGroup</a> &amp;cg );
+    void paintItem( <a href="tqpainter.html">TQPainter</a> *p, const <a href="tqcolorgroup.html">TQColorGroup</a> &amp;cg );
 
 protected:
     virtual void dropped( <a href="tqdropevent.html">TQDropEvent</a> *e, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt; &amp; );
@@ -226,7 +226,7 @@ protected:
 *****************************************************************************/
 
 #include "tqfileiconview.h"
-#include &lt;<a href="qpainter-h.html">ntqpainter.h</a>&gt;
+#include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqstringlist-h.html">tqstringlist.h</a>&gt;
 #include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
 #include &lt;<a href="tqmime-h.html">tqmime.h</a>&gt;
@@ -548,12 +548,12 @@ static void cleanup()
                       <a href="tqiconviewitem.html#iconView">iconView</a>(), TQ_SLOT( openFolder() ) );
 }
 
-<a name="x842"></a>void TQtFileIconViewItem::<a href="tqiconviewitem.html#paintItem">paintItem</a>( <a href="ntqpainter.html">TQPainter</a> *p, const <a href="qcolorgroup.html">TQColorGroup</a> &amp;cg )
+<a name="x842"></a>void TQtFileIconViewItem::<a href="tqiconviewitem.html#paintItem">paintItem</a>( <a href="tqpainter.html">TQPainter</a> *p, const <a href="tqcolorgroup.html">TQColorGroup</a> &amp;cg )
 {
     if ( itemFileInfo-&gt;<a href="tqfileinfo.html#isSymLink">isSymLink</a>() ) {
-<a name="x861"></a>        <a href="ntqfont.html">TQFont</a> f( p-&gt;<a href="ntqpainter.html#font">font</a>() );
-<a name="x828"></a>        f.<a href="ntqfont.html#setItalic">setItalic</a>( TRUE );
-        p-&gt;<a href="ntqpainter.html#setFont">setFont</a>( f );
+<a name="x861"></a>        <a href="tqfont.html">TQFont</a> f( p-&gt;<a href="tqpainter.html#font">font</a>() );
+<a name="x828"></a>        f.<a href="tqfont.html#setItalic">setItalic</a>( TRUE );
+        p-&gt;<a href="tqpainter.html#setFont">setFont</a>( f );
     }
 
     TQIconViewItem::<a href="tqiconviewitem.html#paintItem">paintItem</a>( p, cg );

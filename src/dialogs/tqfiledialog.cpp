@@ -79,7 +79,7 @@
 #include "tqmime.h"
 #include "tqnetworkprotocol.h"
 #include "tqobjectlist.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "tqpopupmenu.h"
 #include "ntqprogressbar.h"
 #include "tqptrvector.h"

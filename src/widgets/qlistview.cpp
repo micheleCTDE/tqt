@@ -42,7 +42,7 @@
 #ifndef TQT_NO_LISTVIEW
 #include "tqtimer.h"
 #include "ntqheader.h"
-#include "ntqpainter.h"
+#include "tqpainter.h"
 #include "ntqcursor.h"
 #include "tqptrstack.h"
 #include "tqptrlist.h"
