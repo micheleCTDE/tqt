@@ -9263,13 +9263,11 @@
 <section ref="motif-dialog-example.html" title="A Motif Dialog">
     <keyword ref="motif-dialog-example.html">A Motif Dialog</keyword>
 </section>
-</section>
 <section ref="archivesearch-example.html" title="A qt-interest mail archive search">
     <keyword ref="archivesearch-example.html">A qt-interest mail archive search</keyword>
 </section>
 <section ref="forever-example.html" title="A Rectangle Draw &quot;Benchmark&quot;">
     <keyword ref="forever-example.html">A Rectangle Draw &quot;Benchmark&quot;</keyword>
-</section>
 </section>
 <section ref="simple-font-demo-example.html" title="A simple demonstration of QFont member functions">
     <keyword ref="simple-font-demo-example.html">A simple demonstration of QFont member functions</keyword>
@@ -9289,7 +9287,6 @@
 <section ref="clientserver-example.html" title="A small client-server example">
     <keyword ref="clientserver-example.html">A small client-server example</keyword>
 </section>
-</section>
 <section ref="toggleaction-example.html" title="A Tiny Example Featuring a Toggle Action">
     <keyword ref="toggleaction-example.html">A Tiny Example Featuring a Toggle Action</keyword>
 </section>
@@ -9298,7 +9295,6 @@
 </section>
 <section ref="tagreader-example.html" title="A tiny SAX2 parser">
     <keyword ref="tagreader-example.html">A tiny SAX2 parser</keyword>
-</section>
 </section>
 <section ref="modules.html" title="About Modules">
     <keyword ref="modules.html">About Modules</keyword>
@@ -9495,7 +9491,6 @@
 <section ref="shared.html" title="Implicitly and Explicitly Shared Classes">
     <keyword ref="shared.html">shared</keyword>
 </section>
-</section>
 <section ref="io.html" title="Input/Output and Networking">
     <keyword ref="io.html">io</keyword>
 </section>
@@ -9562,8 +9557,6 @@
 <section ref="functions.html" title="Member Function Index">
     <keyword ref="functions.html">Member Function Index</keyword>
 </section>
-</section>
-</section>
 <section ref="metaobjects.html" title="Meta Object System">
     <keyword ref="metaobjects.html">Meta Object System</keyword>
 </section>
@@ -9603,7 +9596,6 @@
 <section ref="opengl-gear-example.html" title="OpenGL Gear Example">
     <keyword ref="opengl-gear-example.html">OpenGL Gear Example</keyword>
 </section>
-</section>
 <section ref="opengl-overlay-example.html" title="OpenGL Overlay Example">
     <keyword ref="opengl-overlay-example.html">OpenGL Overlay Example</keyword>
 </section>
@@ -9633,7 +9625,6 @@
 </section>
 <section ref="pictures.html" title="Pictures of Most TQt Widgets">
     <keyword ref="pictures.html">Pictures of Most TQt Widgets</keyword>
-</section>
 </section>
 <section ref="plugins.html" title="Plugins">
     <keyword ref="plugins.html">plugins</keyword>
@@ -9773,11 +9764,8 @@
 <section ref="tutorial1-09.html" title="TQt Tutorial - Chapter 9: With Cannon You Can">
     <keyword ref="tutorial1-09.html">TQt Tutorial - Chapter 9: With Cannon You Can</keyword>
 </section>
-</section>
-</section>
 <section ref="xml-examples.html" title="TQt XML Examples">
     <keyword ref="xml-examples.html">xml-examples</keyword>
-</section>
 </section>
 <section ref="classes.html" title="Qt's Classes">
     <keyword ref="classes.html">Qt's Classes</keyword>
@@ -9869,8 +9857,6 @@
 <section ref="accelerators.html" title="Standard Accelerator Keys">
     <keyword ref="accelerators.html">Standard Accelerator Keys</keyword>
 </section>
-</section>
-</section>
 <section ref="process-example.html" title="Starting processes with IO redirection">
     <keyword ref="process-example.html">Starting processes with IO redirection</keyword>
 </section>
@@ -9922,10 +9908,6 @@
 <section ref="tutorial2-10.html" title="The Project File">
     <keyword ref="tutorial2-10.html">The Project File</keyword>
 </section>
-</section>
-</section>
-</section>
-</section>
 <section ref="faq.html" title="The TQt FAQ">
     <keyword ref="faq.html">The TQt FAQ</keyword>
 </section>
@@ -9961,8 +9943,6 @@
 </section>
 <section ref="tutorial2.html" title="Tutorial #2">
     <keyword ref="tutorial2.html">Tutorial #2</keyword>
-</section>
-</section>
 </section>
 <section ref="uic.html" title="User Interface Compiler (uic)">
     <keyword ref="uic.html">User Interface Compiler (uic)</keyword>
