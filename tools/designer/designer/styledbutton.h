@@ -35,7 +35,7 @@
 #define STYLEDBUTTON_H
 
 #include <ntqbutton.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 
 class TQColor;
 class TQBrush;

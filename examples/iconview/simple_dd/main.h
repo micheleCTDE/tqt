@@ -12,7 +12,7 @@
 #include <ntqsplitter.h>
 #include <ntqlistbox.h>
 #include <tqiconview.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 
 class TQDragEnterEvent;
 class TQDragDropEvent;

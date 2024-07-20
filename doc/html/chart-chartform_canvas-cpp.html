@@ -125,7 +125,7 @@ void <a name="f168"></a>ChartForm::drawPieChart( const double scales[], double t
                 double proY = m_elements[i].proY( PIE );
                 if ( proX &lt; 0 || proY &lt; 0 ) {
                     // Find the centre of the pie segment
-                    <a href="ntqrect.html">TQRect</a> rect = arc-&gt;<a href="tqcanvaspolygonalitem.html#boundingRect">boundingRect</a>();
+                    <a href="tqrect.html">TQRect</a> rect = arc-&gt;<a href="tqcanvaspolygonalitem.html#boundingRect">boundingRect</a>();
                     proX = ( rect.<a href="tqcanvasrectangle.html#width">width</a>() / 2 ) + rect.<a href="tqcanvasitem.html#x">x</a>();
                     proY = ( rect.<a href="tqcanvasrectangle.html#height">height</a>() / 2 ) + rect.<a href="tqcanvasitem.html#y">y</a>();
                     // Centre text over the centre of the pie segment
@@ -156,8 +156,8 @@ void <a name="f169"></a>ChartForm::drawVerticalBarChart(
     double height = m_canvas-&gt;height();
     int prowidth = int(width / count);
     int x = 0;
-    <a href="ntqpen.html">TQPen</a> pen;
-    pen.<a href="ntqpen.html#setStyle">setStyle</a>( NoPen );
+    <a href="tqpen.html">TQPen</a> pen;
+    pen.<a href="tqpen.html#setStyle">setStyle</a>( NoPen );
 
     for ( int i = 0; i &lt; MAX_ELEMENTS; ++i ) {
         if ( m_elements[i].isValid() ) {
@@ -201,8 +201,8 @@ void <a name="f170"></a>ChartForm::drawHorizontalBarChart(
     double height = m_canvas-&gt;height();
     int proheight = int(height / count);
     int y = 0;
-    <a href="ntqpen.html">TQPen</a> pen;
-    pen.<a href="ntqpen.html#setStyle">setStyle</a>( NoPen );
+    <a href="tqpen.html">TQPen</a> pen;
+    pen.<a href="tqpen.html#setStyle">setStyle</a>( NoPen );
 
     for ( int i = 0; i &lt; MAX_ELEMENTS; ++i ) {
         if ( m_elements[i].isValid() ) {

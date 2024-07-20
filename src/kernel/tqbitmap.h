@@ -42,7 +42,7 @@
 #define TQBITMAP_H
 
 #ifndef QT_H
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #endif // QT_H
 
 

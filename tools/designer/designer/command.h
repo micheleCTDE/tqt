@@ -38,7 +38,7 @@
 #include "layout.h"
 
 #include <tqstring.h>
-#include <ntqrect.h>
+#include <tqrect.h>
 #include <tqvaluelist.h>
 #include <ntqvariant.h>
 #include <tqobject.h>

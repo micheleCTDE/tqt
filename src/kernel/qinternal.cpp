@@ -40,7 +40,7 @@
 
 #include "private/qinternal_p.h"
 #include "tqwidget.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqpainter.h"
 #include "ntqcleanuphandler.h"
 

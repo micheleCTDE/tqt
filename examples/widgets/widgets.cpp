@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqmessagebox.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <ntqlayout.h>
 #include <ntqapplication.h>
 

@@ -48,7 +48,7 @@
 #include "tqfile.h"
 #include "tqbuffer.h"
 #include "tqobject.h"
-#include "ntqpixmapcache.h"
+#include "tqpixmapcache.h"
 
 #ifndef TQT_NO_MOVIE
 

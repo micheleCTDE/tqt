@@ -1048,7 +1048,7 @@
     <keyword ref="tqcolorgroup.html#~TQColorGroup">~TQColorGroup</keyword>
     <keyword ref="tqcolorgroup.html#operator-lt-lt">operator&lt;&lt;</keyword>
     <section ref="tqcolorgroup-members.html" title="List of All Member Functions"/>
-    <section ref="qpalette-h.html" title="Header File"/>
+    <section ref="tqpalette-h.html" title="Header File"/>
 </section>
 <section ref="ntqcombobox.html" title="QComboBox Class Reference">
     <keyword ref="ntqcombobox.html">QComboBox</keyword>
@@ -2706,11 +2706,11 @@
     <section ref="tqgbkcodec-members.html" title="List of All Member Functions"/>
     <section ref="tqgb18030codec-h.html" title="Header File"/>
 </section>
-<section ref="ntqgl.html" title="QGL Class Reference">
-    <keyword ref="ntqgl.html">QGL</keyword>
-    <keyword ref="ntqgl.html#FormatOption">FormatOption</keyword>
-    <section ref="qgl-members.html" title="List of All Member Functions"/>
-    <section ref="qgl-h.html" title="Header File"/>
+<section ref="tqgl.html" title="TQGL Class Reference">
+    <keyword ref="tqgl.html">TQGL</keyword>
+    <keyword ref="tqgl.html#FormatOption">FormatOption</keyword>
+    <section ref="tqgl-members.html" title="List of All Member Functions"/>
+    <section ref="tqgl-h.html" title="Header File"/>
 </section>
 <section ref="qglayoutiterator.html" title="QGLayoutIterator Class Reference">
     <keyword ref="qglayoutiterator.html">QGLayoutIterator</keyword>
@@ -2721,121 +2721,121 @@
     <section ref="qglayoutiterator-members.html" title="List of All Member Functions"/>
     <section ref="qlayout-h.html" title="Header File"/>
 </section>
-<section ref="ntqglcolormap.html" title="QGLColormap Class Reference">
-    <keyword ref="ntqglcolormap.html">QGLColormap</keyword>
-    <keyword ref="ntqglcolormap.html#detach">detach</keyword>
-    <keyword ref="ntqglcolormap.html#entryColor">entryColor</keyword>
-    <keyword ref="ntqglcolormap.html#entryRgb">entryRgb</keyword>
-    <keyword ref="ntqglcolormap.html#find">find</keyword>
-    <keyword ref="ntqglcolormap.html#findNearest">findNearest</keyword>
-    <keyword ref="ntqglcolormap.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqglcolormap.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqglcolormap.html#setEntries">setEntries</keyword>
-    <keyword ref="ntqglcolormap.html#setEntry">setEntry</keyword>
-    <keyword ref="ntqglcolormap.html#size">size</keyword>
-    <keyword ref="ntqglcolormap.html#~QGLColormap">~QGLColormap</keyword>
-    <section ref="qglcolormap-members.html" title="List of All Member Functions"/>
-    <section ref="qglcolormap-h.html" title="Header File"/>
+<section ref="tqglcolormap.html" title="TQGLColormap Class Reference">
+    <keyword ref="tqglcolormap.html">TQGLColormap</keyword>
+    <keyword ref="tqglcolormap.html#detach">detach</keyword>
+    <keyword ref="tqglcolormap.html#entryColor">entryColor</keyword>
+    <keyword ref="tqglcolormap.html#entryRgb">entryRgb</keyword>
+    <keyword ref="tqglcolormap.html#find">find</keyword>
+    <keyword ref="tqglcolormap.html#findNearest">findNearest</keyword>
+    <keyword ref="tqglcolormap.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqglcolormap.html#operator-eq">operator=</keyword>
+    <keyword ref="tqglcolormap.html#setEntries">setEntries</keyword>
+    <keyword ref="tqglcolormap.html#setEntry">setEntry</keyword>
+    <keyword ref="tqglcolormap.html#size">size</keyword>
+    <keyword ref="tqglcolormap.html#~TQGLColormap">~TQGLColormap</keyword>
+    <section ref="tqglcolormap-members.html" title="List of All Member Functions"/>
+    <section ref="tqglcolormap-h.html" title="Header File"/>
 </section>
-<section ref="qglcontext.html" title="QGLContext Class Reference">
-    <keyword ref="qglcontext.html">QGLContext</keyword>
-    <keyword ref="qglcontext.html#chooseContext">chooseContext</keyword>
-    <keyword ref="qglcontext.html#chooseMacVisual">chooseMacVisual</keyword>
-    <keyword ref="qglcontext.html#choosePixelFormat">choosePixelFormat</keyword>
-    <keyword ref="qglcontext.html#chooseVisual">chooseVisual</keyword>
-    <keyword ref="qglcontext.html#create">create</keyword>
-    <keyword ref="qglcontext.html#currentContext">currentContext</keyword>
-    <keyword ref="qglcontext.html#device">device</keyword>
-    <keyword ref="qglcontext.html#deviceIsPixmap">deviceIsPixmap</keyword>
-    <keyword ref="qglcontext.html#doneCurrent">doneCurrent</keyword>
-    <keyword ref="qglcontext.html#format">format</keyword>
-    <keyword ref="qglcontext.html#generateFontDisplayLists">generateFontDisplayLists</keyword>
-    <keyword ref="qglcontext.html#initialized">initialized</keyword>
-    <keyword ref="qglcontext.html#isSharing">isSharing</keyword>
-    <keyword ref="qglcontext.html#isValid">isValid</keyword>
-    <keyword ref="qglcontext.html#makeCurrent">makeCurrent</keyword>
-    <keyword ref="qglcontext.html#overlayTransparentColor">overlayTransparentColor</keyword>
-    <keyword ref="qglcontext.html#requestedFormat">requestedFormat</keyword>
-    <keyword ref="qglcontext.html#reset">reset</keyword>
-    <keyword ref="qglcontext.html#setFormat">setFormat</keyword>
-    <keyword ref="qglcontext.html#setInitialized">setInitialized</keyword>
-    <keyword ref="qglcontext.html#setWindowCreated">setWindowCreated</keyword>
-    <keyword ref="qglcontext.html#swapBuffers">swapBuffers</keyword>
-    <keyword ref="qglcontext.html#windowCreated">windowCreated</keyword>
-    <keyword ref="qglcontext.html#~QGLContext">~QGLContext</keyword>
-    <section ref="qglcontext-members.html" title="List of All Member Functions"/>
-    <section ref="qgl-h.html" title="Header File"/>
+<section ref="tqglcontext.html" title="TQGLContext Class Reference">
+    <keyword ref="tqglcontext.html">TQGLContext</keyword>
+    <keyword ref="tqglcontext.html#chooseContext">chooseContext</keyword>
+    <keyword ref="tqglcontext.html#chooseMacVisual">chooseMacVisual</keyword>
+    <keyword ref="tqglcontext.html#choosePixelFormat">choosePixelFormat</keyword>
+    <keyword ref="tqglcontext.html#chooseVisual">chooseVisual</keyword>
+    <keyword ref="tqglcontext.html#create">create</keyword>
+    <keyword ref="tqglcontext.html#currentContext">currentContext</keyword>
+    <keyword ref="tqglcontext.html#device">device</keyword>
+    <keyword ref="tqglcontext.html#deviceIsPixmap">deviceIsPixmap</keyword>
+    <keyword ref="tqglcontext.html#doneCurrent">doneCurrent</keyword>
+    <keyword ref="tqglcontext.html#format">format</keyword>
+    <keyword ref="tqglcontext.html#generateFontDisplayLists">generateFontDisplayLists</keyword>
+    <keyword ref="tqglcontext.html#initialized">initialized</keyword>
+    <keyword ref="tqglcontext.html#isSharing">isSharing</keyword>
+    <keyword ref="tqglcontext.html#isValid">isValid</keyword>
+    <keyword ref="tqglcontext.html#makeCurrent">makeCurrent</keyword>
+    <keyword ref="tqglcontext.html#overlayTransparentColor">overlayTransparentColor</keyword>
+    <keyword ref="tqglcontext.html#requestedFormat">requestedFormat</keyword>
+    <keyword ref="tqglcontext.html#reset">reset</keyword>
+    <keyword ref="tqglcontext.html#setFormat">setFormat</keyword>
+    <keyword ref="tqglcontext.html#setInitialized">setInitialized</keyword>
+    <keyword ref="tqglcontext.html#setWindowCreated">setWindowCreated</keyword>
+    <keyword ref="tqglcontext.html#swapBuffers">swapBuffers</keyword>
+    <keyword ref="tqglcontext.html#windowCreated">windowCreated</keyword>
+    <keyword ref="tqglcontext.html#~TQGLContext">~TQGLContext</keyword>
+    <section ref="tqglcontext-members.html" title="List of All Member Functions"/>
+    <section ref="tqgl-h.html" title="Header File"/>
 </section>
-<section ref="qglformat.html" title="QGLFormat Class Reference">
-    <keyword ref="qglformat.html">QGLFormat</keyword>
-    <keyword ref="qglformat.html#accum">accum</keyword>
-    <keyword ref="qglformat.html#alpha">alpha</keyword>
-    <keyword ref="qglformat.html#defaultFormat">defaultFormat</keyword>
-    <keyword ref="qglformat.html#defaultOverlayFormat">defaultOverlayFormat</keyword>
-    <keyword ref="qglformat.html#depth">depth</keyword>
-    <keyword ref="qglformat.html#directRendering">directRendering</keyword>
-    <keyword ref="qglformat.html#doubleBuffer">doubleBuffer</keyword>
-    <keyword ref="qglformat.html#hasOpenGL">hasOpenGL</keyword>
-    <keyword ref="qglformat.html#hasOpenGLOverlays">hasOpenGLOverlays</keyword>
-    <keyword ref="qglformat.html#hasOverlay">hasOverlay</keyword>
-    <keyword ref="qglformat.html#plane">plane</keyword>
-    <keyword ref="qglformat.html#rgba">rgba</keyword>
-    <keyword ref="qglformat.html#setAccum">setAccum</keyword>
-    <keyword ref="qglformat.html#setAlpha">setAlpha</keyword>
-    <keyword ref="qglformat.html#setDefaultFormat">setDefaultFormat</keyword>
-    <keyword ref="qglformat.html#setDefaultOverlayFormat">setDefaultOverlayFormat</keyword>
-    <keyword ref="qglformat.html#setDepth">setDepth</keyword>
-    <keyword ref="qglformat.html#setDirectRendering">setDirectRendering</keyword>
-    <keyword ref="qglformat.html#setDoubleBuffer">setDoubleBuffer</keyword>
-    <keyword ref="qglformat.html#setOption">setOption</keyword>
-    <keyword ref="qglformat.html#setOverlay">setOverlay</keyword>
-    <keyword ref="qglformat.html#setPlane">setPlane</keyword>
-    <keyword ref="qglformat.html#setRgba">setRgba</keyword>
-    <keyword ref="qglformat.html#setStencil">setStencil</keyword>
-    <keyword ref="qglformat.html#setStereo">setStereo</keyword>
-    <keyword ref="qglformat.html#stencil">stencil</keyword>
-    <keyword ref="qglformat.html#stereo">stereo</keyword>
-    <keyword ref="qglformat.html#testOption">testOption</keyword>
-    <section ref="qglformat-members.html" title="List of All Member Functions"/>
-    <section ref="qgl-h.html" title="Header File"/>
+<section ref="tqglformat.html" title="TQGLFormat Class Reference">
+    <keyword ref="tqglformat.html">TQGLFormat</keyword>
+    <keyword ref="tqglformat.html#accum">accum</keyword>
+    <keyword ref="tqglformat.html#alpha">alpha</keyword>
+    <keyword ref="tqglformat.html#defaultFormat">defaultFormat</keyword>
+    <keyword ref="tqglformat.html#defaultOverlayFormat">defaultOverlayFormat</keyword>
+    <keyword ref="tqglformat.html#depth">depth</keyword>
+    <keyword ref="tqglformat.html#directRendering">directRendering</keyword>
+    <keyword ref="tqglformat.html#doubleBuffer">doubleBuffer</keyword>
+    <keyword ref="tqglformat.html#hasOpenGL">hasOpenGL</keyword>
+    <keyword ref="tqglformat.html#hasOpenGLOverlays">hasOpenGLOverlays</keyword>
+    <keyword ref="tqglformat.html#hasOverlay">hasOverlay</keyword>
+    <keyword ref="tqglformat.html#plane">plane</keyword>
+    <keyword ref="tqglformat.html#rgba">rgba</keyword>
+    <keyword ref="tqglformat.html#setAccum">setAccum</keyword>
+    <keyword ref="tqglformat.html#setAlpha">setAlpha</keyword>
+    <keyword ref="tqglformat.html#setDefaultFormat">setDefaultFormat</keyword>
+    <keyword ref="tqglformat.html#setDefaultOverlayFormat">setDefaultOverlayFormat</keyword>
+    <keyword ref="tqglformat.html#setDepth">setDepth</keyword>
+    <keyword ref="tqglformat.html#setDirectRendering">setDirectRendering</keyword>
+    <keyword ref="tqglformat.html#setDoubleBuffer">setDoubleBuffer</keyword>
+    <keyword ref="tqglformat.html#setOption">setOption</keyword>
+    <keyword ref="tqglformat.html#setOverlay">setOverlay</keyword>
+    <keyword ref="tqglformat.html#setPlane">setPlane</keyword>
+    <keyword ref="tqglformat.html#setRgba">setRgba</keyword>
+    <keyword ref="tqglformat.html#setStencil">setStencil</keyword>
+    <keyword ref="tqglformat.html#setStereo">setStereo</keyword>
+    <keyword ref="tqglformat.html#stencil">stencil</keyword>
+    <keyword ref="tqglformat.html#stereo">stereo</keyword>
+    <keyword ref="tqglformat.html#testOption">testOption</keyword>
+    <section ref="tqglformat-members.html" title="List of All Member Functions"/>
+    <section ref="tqgl-h.html" title="Header File"/>
 </section>
-<section ref="qglwidget.html" title="QGLWidget Class Reference">
-    <keyword ref="qglwidget.html">QGLWidget</keyword>
-    <keyword ref="qglwidget.html#autoBufferSwap">autoBufferSwap</keyword>
-    <keyword ref="qglwidget.html#colormap">colormap</keyword>
-    <keyword ref="qglwidget.html#context">context</keyword>
-    <keyword ref="qglwidget.html#convertToGLFormat">convertToGLFormat</keyword>
-    <keyword ref="qglwidget.html#doneCurrent">doneCurrent</keyword>
-    <keyword ref="qglwidget.html#doubleBuffer">doubleBuffer</keyword>
-    <keyword ref="qglwidget.html#format">format</keyword>
-    <keyword ref="qglwidget.html#glDraw">glDraw</keyword>
-    <keyword ref="qglwidget.html#glInit">glInit</keyword>
-    <keyword ref="qglwidget.html#grabFrameBuffer">grabFrameBuffer</keyword>
-    <keyword ref="qglwidget.html#initializeGL">initializeGL</keyword>
-    <keyword ref="qglwidget.html#initializeOverlayGL">initializeOverlayGL</keyword>
-    <keyword ref="qglwidget.html#isSharing">isSharing</keyword>
-    <keyword ref="qglwidget.html#isValid">isValid</keyword>
-    <keyword ref="qglwidget.html#makeCurrent">makeCurrent</keyword>
-    <keyword ref="qglwidget.html#makeOverlayCurrent">makeOverlayCurrent</keyword>
-    <keyword ref="qglwidget.html#overlayContext">overlayContext</keyword>
-    <keyword ref="qglwidget.html#paintEvent">paintEvent</keyword>
-    <keyword ref="qglwidget.html#paintGL">paintGL</keyword>
-    <keyword ref="qglwidget.html#paintOverlayGL">paintOverlayGL</keyword>
-    <keyword ref="qglwidget.html#qglClearColor">qglClearColor</keyword>
-    <keyword ref="qglwidget.html#qglColor">qglColor</keyword>
-    <keyword ref="qglwidget.html#renderPixmap">renderPixmap</keyword>
-    <keyword ref="qglwidget.html#renderText">renderText</keyword>
-    <keyword ref="qglwidget.html#resizeEvent">resizeEvent</keyword>
-    <keyword ref="qglwidget.html#resizeGL">resizeGL</keyword>
-    <keyword ref="qglwidget.html#resizeOverlayGL">resizeOverlayGL</keyword>
-    <keyword ref="qglwidget.html#setAutoBufferSwap">setAutoBufferSwap</keyword>
-    <keyword ref="qglwidget.html#setColormap">setColormap</keyword>
-    <keyword ref="qglwidget.html#swapBuffers">swapBuffers</keyword>
-    <keyword ref="qglwidget.html#updateGL">updateGL</keyword>
-    <keyword ref="qglwidget.html#updateOverlayGL">updateOverlayGL</keyword>
-    <keyword ref="qglwidget.html#~QGLWidget">~QGLWidget</keyword>
-    <section ref="qglwidget-members.html" title="List of All Member Functions"/>
-    <section ref="qgl-h.html" title="Header File"/>
+<section ref="tqglwidget.html" title="TQGLWidget Class Reference">
+    <keyword ref="tqglwidget.html">TQGLWidget</keyword>
+    <keyword ref="tqglwidget.html#autoBufferSwap">autoBufferSwap</keyword>
+    <keyword ref="tqglwidget.html#colormap">colormap</keyword>
+    <keyword ref="tqglwidget.html#context">context</keyword>
+    <keyword ref="tqglwidget.html#convertToGLFormat">convertToGLFormat</keyword>
+    <keyword ref="tqglwidget.html#doneCurrent">doneCurrent</keyword>
+    <keyword ref="tqglwidget.html#doubleBuffer">doubleBuffer</keyword>
+    <keyword ref="tqglwidget.html#format">format</keyword>
+    <keyword ref="tqglwidget.html#glDraw">glDraw</keyword>
+    <keyword ref="tqglwidget.html#glInit">glInit</keyword>
+    <keyword ref="tqglwidget.html#grabFrameBuffer">grabFrameBuffer</keyword>
+    <keyword ref="tqglwidget.html#initializeGL">initializeGL</keyword>
+    <keyword ref="tqglwidget.html#initializeOverlayGL">initializeOverlayGL</keyword>
+    <keyword ref="tqglwidget.html#isSharing">isSharing</keyword>
+    <keyword ref="tqglwidget.html#isValid">isValid</keyword>
+    <keyword ref="tqglwidget.html#makeCurrent">makeCurrent</keyword>
+    <keyword ref="tqglwidget.html#makeOverlayCurrent">makeOverlayCurrent</keyword>
+    <keyword ref="tqglwidget.html#overlayContext">overlayContext</keyword>
+    <keyword ref="tqglwidget.html#paintEvent">paintEvent</keyword>
+    <keyword ref="tqglwidget.html#paintGL">paintGL</keyword>
+    <keyword ref="tqglwidget.html#paintOverlayGL">paintOverlayGL</keyword>
+    <keyword ref="tqglwidget.html#qglClearColor">qglClearColor</keyword>
+    <keyword ref="tqglwidget.html#qglColor">qglColor</keyword>
+    <keyword ref="tqglwidget.html#renderPixmap">renderPixmap</keyword>
+    <keyword ref="tqglwidget.html#renderText">renderText</keyword>
+    <keyword ref="tqglwidget.html#resizeEvent">resizeEvent</keyword>
+    <keyword ref="tqglwidget.html#resizeGL">resizeGL</keyword>
+    <keyword ref="tqglwidget.html#resizeOverlayGL">resizeOverlayGL</keyword>
+    <keyword ref="tqglwidget.html#setAutoBufferSwap">setAutoBufferSwap</keyword>
+    <keyword ref="tqglwidget.html#setColormap">setColormap</keyword>
+    <keyword ref="tqglwidget.html#swapBuffers">swapBuffers</keyword>
+    <keyword ref="tqglwidget.html#updateGL">updateGL</keyword>
+    <keyword ref="tqglwidget.html#updateOverlayGL">updateOverlayGL</keyword>
+    <keyword ref="tqglwidget.html#~TQGLWidget">~TQGLWidget</keyword>
+    <section ref="tqglwidget-members.html" title="List of All Member Functions"/>
+    <section ref="tqgl-h.html" title="Header File"/>
 </section>
 <section ref="ntqgrid.html" title="QGrid Class Reference">
     <keyword ref="ntqgrid.html">QGrid</keyword>
@@ -5207,133 +5207,133 @@
     <section ref="tqpair-members.html" title="List of All Member Functions"/>
     <section ref="tqpair-h.html" title="Header File"/>
 </section>
-<section ref="ntqpalette.html" title="QPalette Class Reference">
-    <keyword ref="ntqpalette.html">QPalette</keyword>
-    <keyword ref="ntqpalette.html#ColorGroup">ColorGroup</keyword>
-    <keyword ref="ntqpalette.html#active">active</keyword>
-    <keyword ref="ntqpalette.html#brush">brush</keyword>
-    <keyword ref="ntqpalette.html#color">color</keyword>
-    <keyword ref="ntqpalette.html#copy">copy</keyword>
-    <keyword ref="ntqpalette.html#detach">detach</keyword>
-    <keyword ref="ntqpalette.html#disabled">disabled</keyword>
-    <keyword ref="ntqpalette.html#inactive">inactive</keyword>
-    <keyword ref="ntqpalette.html#isCopyOf">isCopyOf</keyword>
-    <keyword ref="ntqpalette.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqpalette.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqpalette.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqpalette.html#serialNumber">serialNumber</keyword>
-    <keyword ref="ntqpalette.html#setActive">setActive</keyword>
-    <keyword ref="ntqpalette.html#setBrush">setBrush</keyword>
-    <keyword ref="ntqpalette.html#setColor">setColor</keyword>
-    <keyword ref="ntqpalette.html#setDisabled">setDisabled</keyword>
-    <keyword ref="ntqpalette.html#setInactive">setInactive</keyword>
-    <keyword ref="ntqpalette.html#~QPalette">~QPalette</keyword>
-    <keyword ref="ntqpalette.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqpalette.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qpalette-members.html" title="List of All Member Functions"/>
-    <section ref="qpalette-h.html" title="Header File"/>
+<section ref="tqpalette.html" title="TQPalette Class Reference">
+    <keyword ref="tqpalette.html">TQPalette</keyword>
+    <keyword ref="tqpalette.html#ColorGroup">ColorGroup</keyword>
+    <keyword ref="tqpalette.html#active">active</keyword>
+    <keyword ref="tqpalette.html#brush">brush</keyword>
+    <keyword ref="tqpalette.html#color">color</keyword>
+    <keyword ref="tqpalette.html#copy">copy</keyword>
+    <keyword ref="tqpalette.html#detach">detach</keyword>
+    <keyword ref="tqpalette.html#disabled">disabled</keyword>
+    <keyword ref="tqpalette.html#inactive">inactive</keyword>
+    <keyword ref="tqpalette.html#isCopyOf">isCopyOf</keyword>
+    <keyword ref="tqpalette.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqpalette.html#operator-eq">operator=</keyword>
+    <keyword ref="tqpalette.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqpalette.html#serialNumber">serialNumber</keyword>
+    <keyword ref="tqpalette.html#setActive">setActive</keyword>
+    <keyword ref="tqpalette.html#setBrush">setBrush</keyword>
+    <keyword ref="tqpalette.html#setColor">setColor</keyword>
+    <keyword ref="tqpalette.html#setDisabled">setDisabled</keyword>
+    <keyword ref="tqpalette.html#setInactive">setInactive</keyword>
+    <keyword ref="tqpalette.html#~TQPalette">~TQPalette</keyword>
+    <keyword ref="tqpalette.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqpalette.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqpalette-members.html" title="List of All Member Functions"/>
+    <section ref="tqpalette-h.html" title="Header File"/>
 </section>
-<section ref="ntqpen.html" title="QPen Class Reference">
-    <keyword ref="ntqpen.html">QPen</keyword>
-    <keyword ref="ntqpen.html#capStyle">capStyle</keyword>
-    <keyword ref="ntqpen.html#color">color</keyword>
-    <keyword ref="ntqpen.html#copy">copy</keyword>
-    <keyword ref="ntqpen.html#detach">detach</keyword>
-    <keyword ref="ntqpen.html#joinStyle">joinStyle</keyword>
-    <keyword ref="ntqpen.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqpen.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqpen.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqpen.html#setCapStyle">setCapStyle</keyword>
-    <keyword ref="ntqpen.html#setColor">setColor</keyword>
-    <keyword ref="ntqpen.html#setJoinStyle">setJoinStyle</keyword>
-    <keyword ref="ntqpen.html#setStyle">setStyle</keyword>
-    <keyword ref="ntqpen.html#setWidth">setWidth</keyword>
-    <keyword ref="ntqpen.html#style">style</keyword>
-    <keyword ref="ntqpen.html#width">width</keyword>
-    <keyword ref="ntqpen.html#~QPen">~QPen</keyword>
-    <keyword ref="ntqpen.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqpen.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qpen-members.html" title="List of All Member Functions"/>
-    <section ref="qpen-h.html" title="Header File"/>
+<section ref="tqpen.html" title="TQPen Class Reference">
+    <keyword ref="tqpen.html">TQPen</keyword>
+    <keyword ref="tqpen.html#capStyle">capStyle</keyword>
+    <keyword ref="tqpen.html#color">color</keyword>
+    <keyword ref="tqpen.html#copy">copy</keyword>
+    <keyword ref="tqpen.html#detach">detach</keyword>
+    <keyword ref="tqpen.html#joinStyle">joinStyle</keyword>
+    <keyword ref="tqpen.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqpen.html#operator-eq">operator=</keyword>
+    <keyword ref="tqpen.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqpen.html#setCapStyle">setCapStyle</keyword>
+    <keyword ref="tqpen.html#setColor">setColor</keyword>
+    <keyword ref="tqpen.html#setJoinStyle">setJoinStyle</keyword>
+    <keyword ref="tqpen.html#setStyle">setStyle</keyword>
+    <keyword ref="tqpen.html#setWidth">setWidth</keyword>
+    <keyword ref="tqpen.html#style">style</keyword>
+    <keyword ref="tqpen.html#width">width</keyword>
+    <keyword ref="tqpen.html#~TQPen">~TQPen</keyword>
+    <keyword ref="tqpen.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqpen.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqpen-members.html" title="List of All Member Functions"/>
+    <section ref="tqpen-h.html" title="Header File"/>
 </section>
-<section ref="ntqpicture.html" title="QPicture Class Reference">
-    <keyword ref="ntqpicture.html">QPicture</keyword>
-    <keyword ref="ntqpicture.html#boundingRect">boundingRect</keyword>
-    <keyword ref="ntqpicture.html#copy">copy</keyword>
-    <keyword ref="ntqpicture.html#data">data</keyword>
-    <keyword ref="ntqpicture.html#detach">detach</keyword>
-    <keyword ref="ntqpicture.html#isNull">isNull</keyword>
-    <keyword ref="ntqpicture.html#load">load</keyword>
-    <keyword ref="ntqpicture.html#metric">metric</keyword>
-    <keyword ref="ntqpicture.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqpicture.html#play">play</keyword>
-    <keyword ref="ntqpicture.html#save">save</keyword>
-    <keyword ref="ntqpicture.html#setBoundingRect">setBoundingRect</keyword>
-    <keyword ref="ntqpicture.html#setData">setData</keyword>
-    <keyword ref="ntqpicture.html#size">size</keyword>
-    <keyword ref="ntqpicture.html#~QPicture">~QPicture</keyword>
-    <keyword ref="ntqpicture.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqpicture.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qpicture-members.html" title="List of All Member Functions"/>
-    <section ref="qpicture-h.html" title="Header File"/>
+<section ref="tqpicture.html" title="TQPicture Class Reference">
+    <keyword ref="tqpicture.html">TQPicture</keyword>
+    <keyword ref="tqpicture.html#boundingRect">boundingRect</keyword>
+    <keyword ref="tqpicture.html#copy">copy</keyword>
+    <keyword ref="tqpicture.html#data">data</keyword>
+    <keyword ref="tqpicture.html#detach">detach</keyword>
+    <keyword ref="tqpicture.html#isNull">isNull</keyword>
+    <keyword ref="tqpicture.html#load">load</keyword>
+    <keyword ref="tqpicture.html#metric">metric</keyword>
+    <keyword ref="tqpicture.html#operator-eq">operator=</keyword>
+    <keyword ref="tqpicture.html#play">play</keyword>
+    <keyword ref="tqpicture.html#save">save</keyword>
+    <keyword ref="tqpicture.html#setBoundingRect">setBoundingRect</keyword>
+    <keyword ref="tqpicture.html#setData">setData</keyword>
+    <keyword ref="tqpicture.html#size">size</keyword>
+    <keyword ref="tqpicture.html#~TQPicture">~TQPicture</keyword>
+    <keyword ref="tqpicture.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqpicture.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqpicture-members.html" title="List of All Member Functions"/>
+    <section ref="tqpicture-h.html" title="Header File"/>
 </section>
-<section ref="ntqpixmap.html" title="QPixmap Class Reference">
-    <keyword ref="ntqpixmap.html">QPixmap</keyword>
-    <keyword ref="ntqpixmap.html#ColorMode">ColorMode</keyword>
-    <keyword ref="ntqpixmap.html#Optimization">Optimization</keyword>
-    <keyword ref="ntqpixmap.html#convertFromImage">convertFromImage</keyword>
-    <keyword ref="ntqpixmap.html#convertToImage">convertToImage</keyword>
-    <keyword ref="ntqpixmap.html#copy">copy</keyword>
-    <keyword ref="ntqpixmap.html#createHeuristicMask">createHeuristicMask</keyword>
-    <keyword ref="ntqpixmap.html#defaultDepth">defaultDepth</keyword>
-    <keyword ref="ntqpixmap.html#defaultOptimization">defaultOptimization</keyword>
-    <keyword ref="ntqpixmap.html#depth">depth</keyword>
-    <keyword ref="ntqpixmap.html#detach">detach</keyword>
-    <keyword ref="ntqpixmap.html#fill">fill</keyword>
-    <keyword ref="ntqpixmap.html#fromMimeSource">fromMimeSource</keyword>
-    <keyword ref="ntqpixmap.html#grabWidget">grabWidget</keyword>
-    <keyword ref="ntqpixmap.html#grabWindow">grabWindow</keyword>
-    <keyword ref="ntqpixmap.html#hasAlpha">hasAlpha</keyword>
-    <keyword ref="ntqpixmap.html#hasAlphaChannel">hasAlphaChannel</keyword>
-    <keyword ref="ntqpixmap.html#height">height</keyword>
-    <keyword ref="ntqpixmap.html#imageFormat">imageFormat</keyword>
-    <keyword ref="ntqpixmap.html#isNull">isNull</keyword>
-    <keyword ref="ntqpixmap.html#isTQBitmap">isTQBitmap</keyword>
-    <keyword ref="ntqpixmap.html#load">load</keyword>
-    <keyword ref="ntqpixmap.html#loadFromData">loadFromData</keyword>
-    <keyword ref="ntqpixmap.html#mask">mask</keyword>
-    <keyword ref="ntqpixmap.html#metric">metric</keyword>
-    <keyword ref="ntqpixmap.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqpixmap.html#optimization">optimization</keyword>
-    <keyword ref="ntqpixmap.html#rect">rect</keyword>
-    <keyword ref="ntqpixmap.html#resize">resize</keyword>
-    <keyword ref="ntqpixmap.html#save">save</keyword>
-    <keyword ref="ntqpixmap.html#selfMask">selfMask</keyword>
-    <keyword ref="ntqpixmap.html#serialNumber">serialNumber</keyword>
-    <keyword ref="ntqpixmap.html#setDefaultOptimization">setDefaultOptimization</keyword>
-    <keyword ref="ntqpixmap.html#setMask">setMask</keyword>
-    <keyword ref="ntqpixmap.html#setOptimization">setOptimization</keyword>
-    <keyword ref="ntqpixmap.html#size">size</keyword>
-    <keyword ref="ntqpixmap.html#trueMatrix">trueMatrix</keyword>
-    <keyword ref="ntqpixmap.html#width">width</keyword>
-    <keyword ref="ntqpixmap.html#xForm">xForm</keyword>
-    <keyword ref="ntqpixmap.html#~QPixmap">~QPixmap</keyword>
-    <keyword ref="ntqpixmap.html#copyBlt">copyBlt</keyword>
-    <keyword ref="ntqpixmap.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqpixmap.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qpixmap-members.html" title="List of All Member Functions"/>
-    <section ref="qpixmap-h.html" title="Header File"/>
+<section ref="tqpixmap.html" title="TQPixmap Class Reference">
+    <keyword ref="tqpixmap.html">TQPixmap</keyword>
+    <keyword ref="tqpixmap.html#ColorMode">ColorMode</keyword>
+    <keyword ref="tqpixmap.html#Optimization">Optimization</keyword>
+    <keyword ref="tqpixmap.html#convertFromImage">convertFromImage</keyword>
+    <keyword ref="tqpixmap.html#convertToImage">convertToImage</keyword>
+    <keyword ref="tqpixmap.html#copy">copy</keyword>
+    <keyword ref="tqpixmap.html#createHeuristicMask">createHeuristicMask</keyword>
+    <keyword ref="tqpixmap.html#defaultDepth">defaultDepth</keyword>
+    <keyword ref="tqpixmap.html#defaultOptimization">defaultOptimization</keyword>
+    <keyword ref="tqpixmap.html#depth">depth</keyword>
+    <keyword ref="tqpixmap.html#detach">detach</keyword>
+    <keyword ref="tqpixmap.html#fill">fill</keyword>
+    <keyword ref="tqpixmap.html#fromMimeSource">fromMimeSource</keyword>
+    <keyword ref="tqpixmap.html#grabWidget">grabWidget</keyword>
+    <keyword ref="tqpixmap.html#grabWindow">grabWindow</keyword>
+    <keyword ref="tqpixmap.html#hasAlpha">hasAlpha</keyword>
+    <keyword ref="tqpixmap.html#hasAlphaChannel">hasAlphaChannel</keyword>
+    <keyword ref="tqpixmap.html#height">height</keyword>
+    <keyword ref="tqpixmap.html#imageFormat">imageFormat</keyword>
+    <keyword ref="tqpixmap.html#isNull">isNull</keyword>
+    <keyword ref="tqpixmap.html#isTQBitmap">isTQBitmap</keyword>
+    <keyword ref="tqpixmap.html#load">load</keyword>
+    <keyword ref="tqpixmap.html#loadFromData">loadFromData</keyword>
+    <keyword ref="tqpixmap.html#mask">mask</keyword>
+    <keyword ref="tqpixmap.html#metric">metric</keyword>
+    <keyword ref="tqpixmap.html#operator-eq">operator=</keyword>
+    <keyword ref="tqpixmap.html#optimization">optimization</keyword>
+    <keyword ref="tqpixmap.html#rect">rect</keyword>
+    <keyword ref="tqpixmap.html#resize">resize</keyword>
+    <keyword ref="tqpixmap.html#save">save</keyword>
+    <keyword ref="tqpixmap.html#selfMask">selfMask</keyword>
+    <keyword ref="tqpixmap.html#serialNumber">serialNumber</keyword>
+    <keyword ref="tqpixmap.html#setDefaultOptimization">setDefaultOptimization</keyword>
+    <keyword ref="tqpixmap.html#setMask">setMask</keyword>
+    <keyword ref="tqpixmap.html#setOptimization">setOptimization</keyword>
+    <keyword ref="tqpixmap.html#size">size</keyword>
+    <keyword ref="tqpixmap.html#trueMatrix">trueMatrix</keyword>
+    <keyword ref="tqpixmap.html#width">width</keyword>
+    <keyword ref="tqpixmap.html#xForm">xForm</keyword>
+    <keyword ref="tqpixmap.html#~TQPixmap">~TQPixmap</keyword>
+    <keyword ref="tqpixmap.html#copyBlt">copyBlt</keyword>
+    <keyword ref="tqpixmap.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqpixmap.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqpixmap-members.html" title="List of All Member Functions"/>
+    <section ref="tqpixmap-h.html" title="Header File"/>
 </section>
-<section ref="ntqpixmapcache.html" title="QPixmapCache Class Reference">
-    <keyword ref="ntqpixmapcache.html">QPixmapCache</keyword>
-    <keyword ref="ntqpixmapcache.html#cacheLimit">cacheLimit</keyword>
-    <keyword ref="ntqpixmapcache.html#clear">clear</keyword>
-    <keyword ref="ntqpixmapcache.html#find">find</keyword>
-    <keyword ref="ntqpixmapcache.html#insert">insert</keyword>
-    <keyword ref="ntqpixmapcache.html#remove">remove</keyword>
-    <keyword ref="ntqpixmapcache.html#setCacheLimit">setCacheLimit</keyword>
-    <section ref="qpixmapcache-members.html" title="List of All Member Functions"/>
-    <section ref="qpixmapcache-h.html" title="Header File"/>
+<section ref="tqpixmapcache.html" title="TQPixmapCache Class Reference">
+    <keyword ref="tqpixmapcache.html">TQPixmapCache</keyword>
+    <keyword ref="tqpixmapcache.html#cacheLimit">cacheLimit</keyword>
+    <keyword ref="tqpixmapcache.html#clear">clear</keyword>
+    <keyword ref="tqpixmapcache.html#find">find</keyword>
+    <keyword ref="tqpixmapcache.html#insert">insert</keyword>
+    <keyword ref="tqpixmapcache.html#remove">remove</keyword>
+    <keyword ref="tqpixmapcache.html#setCacheLimit">setCacheLimit</keyword>
+    <section ref="tqpixmapcache-members.html" title="List of All Member Functions"/>
+    <section ref="tqpixmapcache-h.html" title="Header File"/>
 </section>
 <section ref="ntqplatinumstyle.html" title="QPlatinumStyle Class Reference">
     <keyword ref="ntqplatinumstyle.html">QPlatinumStyle</keyword>
@@ -5342,56 +5342,56 @@
     <section ref="qplatinumstyle-members.html" title="List of All Member Functions"/>
     <section ref="qplatinumstyle-h.html" title="Header File"/>
 </section>
-<section ref="qpngimagepacker.html" title="QPNGImagePacker Class Reference">
-    <keyword ref="qpngimagepacker.html">QPNGImagePacker</keyword>
-    <keyword ref="qpngimagepacker.html#packImage">packImage</keyword>
-    <keyword ref="qpngimagepacker.html#setPixelAlignment">setPixelAlignment</keyword>
-    <section ref="qpngimagepacker-members.html" title="List of All Member Functions"/>
-    <section ref="qpngio-h.html" title="Header File"/>
+<section ref="tqpngimagepacker.html" title="TQPNGImagePacker Class Reference">
+    <keyword ref="tqpngimagepacker.html">TQPNGImagePacker</keyword>
+    <keyword ref="tqpngimagepacker.html#packImage">packImage</keyword>
+    <keyword ref="tqpngimagepacker.html#setPixelAlignment">setPixelAlignment</keyword>
+    <section ref="tqpngimagepacker-members.html" title="List of All Member Functions"/>
+    <section ref="tqpngio-h.html" title="Header File"/>
 </section>
-<section ref="ntqpoint.html" title="QPoint Class Reference">
-    <keyword ref="ntqpoint.html">QPoint</keyword>
-    <keyword ref="ntqpoint.html#isNull">isNull</keyword>
-    <keyword ref="ntqpoint.html#manhattanLength">manhattanLength</keyword>
-    <keyword ref="ntqpoint.html#operator*-eq">operator*=</keyword>
-    <keyword ref="ntqpoint.html#operator+-eq">operator+=</keyword>
-    <keyword ref="ntqpoint.html#operator--eq">operator-=</keyword>
-    <keyword ref="ntqpoint.html#operator/-eq">operator/=</keyword>
-    <keyword ref="ntqpoint.html#rx">rx</keyword>
-    <keyword ref="ntqpoint.html#ry">ry</keyword>
-    <keyword ref="ntqpoint.html#setX">setX</keyword>
-    <keyword ref="ntqpoint.html#setY">setY</keyword>
-    <keyword ref="ntqpoint.html#x">x</keyword>
-    <keyword ref="ntqpoint.html#y">y</keyword>
-    <keyword ref="ntqpoint.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqpoint.html#operator*">operator*</keyword>
-    <keyword ref="ntqpoint.html#operator+">operator+</keyword>
-    <keyword ref="ntqpoint.html#operator-">operator-</keyword>
-    <keyword ref="ntqpoint.html#operator/">operator/</keyword>
-    <keyword ref="ntqpoint.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqpoint.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqpoint.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qpoint-members.html" title="List of All Member Functions"/>
-    <section ref="qpoint-h.html" title="Header File"/>
+<section ref="tqpoint.html" title="TQPoint Class Reference">
+    <keyword ref="tqpoint.html">TQPoint</keyword>
+    <keyword ref="tqpoint.html#isNull">isNull</keyword>
+    <keyword ref="tqpoint.html#manhattanLength">manhattanLength</keyword>
+    <keyword ref="tqpoint.html#operator*-eq">operator*=</keyword>
+    <keyword ref="tqpoint.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqpoint.html#operator--eq">operator-=</keyword>
+    <keyword ref="tqpoint.html#operator/-eq">operator/=</keyword>
+    <keyword ref="tqpoint.html#rx">rx</keyword>
+    <keyword ref="tqpoint.html#ry">ry</keyword>
+    <keyword ref="tqpoint.html#setX">setX</keyword>
+    <keyword ref="tqpoint.html#setY">setY</keyword>
+    <keyword ref="tqpoint.html#x">x</keyword>
+    <keyword ref="tqpoint.html#y">y</keyword>
+    <keyword ref="tqpoint.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqpoint.html#operator*">operator*</keyword>
+    <keyword ref="tqpoint.html#operator+">operator+</keyword>
+    <keyword ref="tqpoint.html#operator-">operator-</keyword>
+    <keyword ref="tqpoint.html#operator/">operator/</keyword>
+    <keyword ref="tqpoint.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqpoint.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqpoint.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqpoint-members.html" title="List of All Member Functions"/>
+    <section ref="tqpoint-h.html" title="Header File"/>
 </section>
-<section ref="ntqpointarray.html" title="QPointArray Class Reference">
-    <keyword ref="ntqpointarray.html">QPointArray</keyword>
-    <keyword ref="ntqpointarray.html#boundingRect">boundingRect</keyword>
-    <keyword ref="ntqpointarray.html#copy">copy</keyword>
-    <keyword ref="ntqpointarray.html#cubicBezier">cubicBezier</keyword>
-    <keyword ref="ntqpointarray.html#makeArc">makeArc</keyword>
-    <keyword ref="ntqpointarray.html#makeEllipse">makeEllipse</keyword>
-    <keyword ref="ntqpointarray.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqpointarray.html#point">point</keyword>
-    <keyword ref="ntqpointarray.html#putPoints">putPoints</keyword>
-    <keyword ref="ntqpointarray.html#setPoint">setPoint</keyword>
-    <keyword ref="ntqpointarray.html#setPoints">setPoints</keyword>
-    <keyword ref="ntqpointarray.html#translate">translate</keyword>
-    <keyword ref="ntqpointarray.html#~QPointArray">~QPointArray</keyword>
-    <keyword ref="ntqpointarray.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqpointarray.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qpointarray-members.html" title="List of All Member Functions"/>
-    <section ref="qpointarray-h.html" title="Header File"/>
+<section ref="tqpointarray.html" title="TQPointArray Class Reference">
+    <keyword ref="tqpointarray.html">TQPointArray</keyword>
+    <keyword ref="tqpointarray.html#boundingRect">boundingRect</keyword>
+    <keyword ref="tqpointarray.html#copy">copy</keyword>
+    <keyword ref="tqpointarray.html#cubicBezier">cubicBezier</keyword>
+    <keyword ref="tqpointarray.html#makeArc">makeArc</keyword>
+    <keyword ref="tqpointarray.html#makeEllipse">makeEllipse</keyword>
+    <keyword ref="tqpointarray.html#operator-eq">operator=</keyword>
+    <keyword ref="tqpointarray.html#point">point</keyword>
+    <keyword ref="tqpointarray.html#putPoints">putPoints</keyword>
+    <keyword ref="tqpointarray.html#setPoint">setPoint</keyword>
+    <keyword ref="tqpointarray.html#setPoints">setPoints</keyword>
+    <keyword ref="tqpointarray.html#translate">translate</keyword>
+    <keyword ref="tqpointarray.html#~TQPointArray">~TQPointArray</keyword>
+    <keyword ref="tqpointarray.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqpointarray.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqpointarray-members.html" title="List of All Member Functions"/>
+    <section ref="tqpointarray-h.html" title="Header File"/>
 </section>
 <section ref="tqpopupmenu.html" title="TQPopupMenu Class Reference">
     <keyword ref="tqpopupmenu.html">TQPopupMenu</keyword>
@@ -5416,67 +5416,67 @@
     <section ref="tqpopupmenu-members.html" title="List of All Member Functions"/>
     <section ref="tqpopupmenu-h.html" title="Header File"/>
 </section>
-<section ref="ntqprinter.html" title="QPrinter Class Reference">
-    <keyword ref="ntqprinter.html">QPrinter</keyword>
-    <keyword ref="ntqprinter.html#ColorMode">ColorMode</keyword>
-    <keyword ref="ntqprinter.html#Orientation">Orientation</keyword>
-    <keyword ref="ntqprinter.html#PageOrder">PageOrder</keyword>
-    <keyword ref="ntqprinter.html#PageSize">PageSize</keyword>
-    <keyword ref="ntqprinter.html#PaperSource">PaperSource</keyword>
-    <keyword ref="ntqprinter.html#PrintRange">PrintRange</keyword>
-    <keyword ref="ntqprinter.html#PrinterMode">PrinterMode</keyword>
-    <keyword ref="ntqprinter.html#PrinterOption">PrinterOption</keyword>
-    <keyword ref="ntqprinter.html#abort">abort</keyword>
-    <keyword ref="ntqprinter.html#aborted">aborted</keyword>
-    <keyword ref="ntqprinter.html#colorMode">colorMode</keyword>
-    <keyword ref="ntqprinter.html#creator">creator</keyword>
-    <keyword ref="ntqprinter.html#docName">docName</keyword>
-    <keyword ref="ntqprinter.html#fromPage">fromPage</keyword>
-    <keyword ref="ntqprinter.html#fullPage">fullPage</keyword>
-    <keyword ref="ntqprinter.html#isOptionEnabled">isOptionEnabled</keyword>
-    <keyword ref="ntqprinter.html#margins">margins</keyword>
-    <keyword ref="ntqprinter.html#maxPage">maxPage</keyword>
-    <keyword ref="ntqprinter.html#minPage">minPage</keyword>
-    <keyword ref="ntqprinter.html#newPage">newPage</keyword>
-    <keyword ref="ntqprinter.html#numCopies">numCopies</keyword>
-    <keyword ref="ntqprinter.html#orientation">orientation</keyword>
-    <keyword ref="ntqprinter.html#outputFileName">outputFileName</keyword>
-    <keyword ref="ntqprinter.html#outputToFile">outputToFile</keyword>
-    <keyword ref="ntqprinter.html#pageOrder">pageOrder</keyword>
-    <keyword ref="ntqprinter.html#pageSize">pageSize</keyword>
-    <keyword ref="ntqprinter.html#paperSource">paperSource</keyword>
-    <keyword ref="ntqprinter.html#printProgram">printProgram</keyword>
-    <keyword ref="ntqprinter.html#printRange">printRange</keyword>
-    <keyword ref="ntqprinter.html#printerName">printerName</keyword>
-    <keyword ref="ntqprinter.html#printerSelectionOption">printerSelectionOption</keyword>
-    <keyword ref="ntqprinter.html#resolution">resolution</keyword>
-    <keyword ref="ntqprinter.html#setColorMode">setColorMode</keyword>
-    <keyword ref="ntqprinter.html#setCreator">setCreator</keyword>
-    <keyword ref="ntqprinter.html#setDocName">setDocName</keyword>
-    <keyword ref="ntqprinter.html#setFromTo">setFromTo</keyword>
-    <keyword ref="ntqprinter.html#setFullPage">setFullPage</keyword>
-    <keyword ref="ntqprinter.html#setMargins">setMargins</keyword>
-    <keyword ref="ntqprinter.html#setMinMax">setMinMax</keyword>
-    <keyword ref="ntqprinter.html#setNumCopies">setNumCopies</keyword>
-    <keyword ref="ntqprinter.html#setOptionEnabled">setOptionEnabled</keyword>
-    <keyword ref="ntqprinter.html#setOrientation">setOrientation</keyword>
-    <keyword ref="ntqprinter.html#setOutputFileName">setOutputFileName</keyword>
-    <keyword ref="ntqprinter.html#setOutputToFile">setOutputToFile</keyword>
-    <keyword ref="ntqprinter.html#setPageOrder">setPageOrder</keyword>
-    <keyword ref="ntqprinter.html#setPageSize">setPageSize</keyword>
-    <keyword ref="ntqprinter.html#setPaperSource">setPaperSource</keyword>
-    <keyword ref="ntqprinter.html#setPrintProgram">setPrintProgram</keyword>
-    <keyword ref="ntqprinter.html#setPrintRange">setPrintRange</keyword>
-    <keyword ref="ntqprinter.html#setPrinterName">setPrinterName</keyword>
-    <keyword ref="ntqprinter.html#setPrinterSelectionOption">setPrinterSelectionOption</keyword>
-    <keyword ref="ntqprinter.html#setResolution">setResolution</keyword>
-    <keyword ref="ntqprinter.html#setWinPageSize">setWinPageSize</keyword>
-    <keyword ref="ntqprinter.html#setup">setup</keyword>
-    <keyword ref="ntqprinter.html#toPage">toPage</keyword>
-    <keyword ref="ntqprinter.html#winPageSize">winPageSize</keyword>
-    <keyword ref="ntqprinter.html#~QPrinter">~QPrinter</keyword>
-    <section ref="qprinter-members.html" title="List of All Member Functions"/>
-    <section ref="qprinter-h.html" title="Header File"/>
+<section ref="tqprinter.html" title="TQPrinter Class Reference">
+    <keyword ref="tqprinter.html">TQPrinter</keyword>
+    <keyword ref="tqprinter.html#ColorMode">ColorMode</keyword>
+    <keyword ref="tqprinter.html#Orientation">Orientation</keyword>
+    <keyword ref="tqprinter.html#PageOrder">PageOrder</keyword>
+    <keyword ref="tqprinter.html#PageSize">PageSize</keyword>
+    <keyword ref="tqprinter.html#PaperSource">PaperSource</keyword>
+    <keyword ref="tqprinter.html#PrintRange">PrintRange</keyword>
+    <keyword ref="tqprinter.html#PrinterMode">PrinterMode</keyword>
+    <keyword ref="tqprinter.html#PrinterOption">PrinterOption</keyword>
+    <keyword ref="tqprinter.html#abort">abort</keyword>
+    <keyword ref="tqprinter.html#aborted">aborted</keyword>
+    <keyword ref="tqprinter.html#colorMode">colorMode</keyword>
+    <keyword ref="tqprinter.html#creator">creator</keyword>
+    <keyword ref="tqprinter.html#docName">docName</keyword>
+    <keyword ref="tqprinter.html#fromPage">fromPage</keyword>
+    <keyword ref="tqprinter.html#fullPage">fullPage</keyword>
+    <keyword ref="tqprinter.html#isOptionEnabled">isOptionEnabled</keyword>
+    <keyword ref="tqprinter.html#margins">margins</keyword>
+    <keyword ref="tqprinter.html#maxPage">maxPage</keyword>
+    <keyword ref="tqprinter.html#minPage">minPage</keyword>
+    <keyword ref="tqprinter.html#newPage">newPage</keyword>
+    <keyword ref="tqprinter.html#numCopies">numCopies</keyword>
+    <keyword ref="tqprinter.html#orientation">orientation</keyword>
+    <keyword ref="tqprinter.html#outputFileName">outputFileName</keyword>
+    <keyword ref="tqprinter.html#outputToFile">outputToFile</keyword>
+    <keyword ref="tqprinter.html#pageOrder">pageOrder</keyword>
+    <keyword ref="tqprinter.html#pageSize">pageSize</keyword>
+    <keyword ref="tqprinter.html#paperSource">paperSource</keyword>
+    <keyword ref="tqprinter.html#printProgram">printProgram</keyword>
+    <keyword ref="tqprinter.html#printRange">printRange</keyword>
+    <keyword ref="tqprinter.html#printerName">printerName</keyword>
+    <keyword ref="tqprinter.html#printerSelectionOption">printerSelectionOption</keyword>
+    <keyword ref="tqprinter.html#resolution">resolution</keyword>
+    <keyword ref="tqprinter.html#setColorMode">setColorMode</keyword>
+    <keyword ref="tqprinter.html#setCreator">setCreator</keyword>
+    <keyword ref="tqprinter.html#setDocName">setDocName</keyword>
+    <keyword ref="tqprinter.html#setFromTo">setFromTo</keyword>
+    <keyword ref="tqprinter.html#setFullPage">setFullPage</keyword>
+    <keyword ref="tqprinter.html#setMargins">setMargins</keyword>
+    <keyword ref="tqprinter.html#setMinMax">setMinMax</keyword>
+    <keyword ref="tqprinter.html#setNumCopies">setNumCopies</keyword>
+    <keyword ref="tqprinter.html#setOptionEnabled">setOptionEnabled</keyword>
+    <keyword ref="tqprinter.html#setOrientation">setOrientation</keyword>
+    <keyword ref="tqprinter.html#setOutputFileName">setOutputFileName</keyword>
+    <keyword ref="tqprinter.html#setOutputToFile">setOutputToFile</keyword>
+    <keyword ref="tqprinter.html#setPageOrder">setPageOrder</keyword>
+    <keyword ref="tqprinter.html#setPageSize">setPageSize</keyword>
+    <keyword ref="tqprinter.html#setPaperSource">setPaperSource</keyword>
+    <keyword ref="tqprinter.html#setPrintProgram">setPrintProgram</keyword>
+    <keyword ref="tqprinter.html#setPrintRange">setPrintRange</keyword>
+    <keyword ref="tqprinter.html#setPrinterName">setPrinterName</keyword>
+    <keyword ref="tqprinter.html#setPrinterSelectionOption">setPrinterSelectionOption</keyword>
+    <keyword ref="tqprinter.html#setResolution">setResolution</keyword>
+    <keyword ref="tqprinter.html#setWinPageSize">setWinPageSize</keyword>
+    <keyword ref="tqprinter.html#setup">setup</keyword>
+    <keyword ref="tqprinter.html#toPage">toPage</keyword>
+    <keyword ref="tqprinter.html#winPageSize">winPageSize</keyword>
+    <keyword ref="tqprinter.html#~TQPrinter">~TQPrinter</keyword>
+    <section ref="tqprinter-members.html" title="List of All Member Functions"/>
+    <section ref="tqprinter-h.html" title="Header File"/>
 </section>
 <section ref="tqprocess.html" title="TQProcess Class Reference">
     <keyword ref="tqprocess.html">TQProcess</keyword>
@@ -5821,72 +5821,72 @@
     <section ref="qrangecontrol-members.html" title="List of All Member Functions"/>
     <section ref="qrangecontrol-h.html" title="Header File"/>
 </section>
-<section ref="ntqrect.html" title="QRect Class Reference">
-    <keyword ref="ntqrect.html">QRect</keyword>
-    <keyword ref="ntqrect.html#addCoords">addCoords</keyword>
-    <keyword ref="ntqrect.html#bottom">bottom</keyword>
-    <keyword ref="ntqrect.html#bottomLeft">bottomLeft</keyword>
-    <keyword ref="ntqrect.html#bottomRight">bottomRight</keyword>
-    <keyword ref="ntqrect.html#center">center</keyword>
-    <keyword ref="ntqrect.html#contains">contains</keyword>
-    <keyword ref="ntqrect.html#coords">coords</keyword>
-    <keyword ref="ntqrect.html#height">height</keyword>
-    <keyword ref="ntqrect.html#intersect">intersect</keyword>
-    <keyword ref="ntqrect.html#intersects">intersects</keyword>
-    <keyword ref="ntqrect.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqrect.html#isNull">isNull</keyword>
-    <keyword ref="ntqrect.html#isValid">isValid</keyword>
-    <keyword ref="ntqrect.html#left">left</keyword>
-    <keyword ref="ntqrect.html#moveBottom">moveBottom</keyword>
-    <keyword ref="ntqrect.html#moveBottomLeft">moveBottomLeft</keyword>
-    <keyword ref="ntqrect.html#moveBottomRight">moveBottomRight</keyword>
-    <keyword ref="ntqrect.html#moveBy">moveBy</keyword>
-    <keyword ref="ntqrect.html#moveCenter">moveCenter</keyword>
-    <keyword ref="ntqrect.html#moveLeft">moveLeft</keyword>
-    <keyword ref="ntqrect.html#moveRight">moveRight</keyword>
-    <keyword ref="ntqrect.html#moveTop">moveTop</keyword>
-    <keyword ref="ntqrect.html#moveTopLeft">moveTopLeft</keyword>
-    <keyword ref="ntqrect.html#moveTopRight">moveTopRight</keyword>
-    <keyword ref="ntqrect.html#normalize">normalize</keyword>
-    <keyword ref="ntqrect.html#operator-and">operator&amp;</keyword>
-    <keyword ref="ntqrect.html#operator-and-eq">operator&amp;=</keyword>
-    <keyword ref="ntqrect.html#operator|">operator|</keyword>
-    <keyword ref="ntqrect.html#operator|-eq">operator|=</keyword>
-    <keyword ref="ntqrect.html#rBottom">rBottom</keyword>
-    <keyword ref="ntqrect.html#rLeft">rLeft</keyword>
-    <keyword ref="ntqrect.html#rRight">rRight</keyword>
-    <keyword ref="ntqrect.html#rTop">rTop</keyword>
-    <keyword ref="ntqrect.html#rect">rect</keyword>
-    <keyword ref="ntqrect.html#right">right</keyword>
-    <keyword ref="ntqrect.html#setBottom">setBottom</keyword>
-    <keyword ref="ntqrect.html#setBottomLeft">setBottomLeft</keyword>
-    <keyword ref="ntqrect.html#setBottomRight">setBottomRight</keyword>
-    <keyword ref="ntqrect.html#setCoords">setCoords</keyword>
-    <keyword ref="ntqrect.html#setHeight">setHeight</keyword>
-    <keyword ref="ntqrect.html#setLeft">setLeft</keyword>
-    <keyword ref="ntqrect.html#setRect">setRect</keyword>
-    <keyword ref="ntqrect.html#setRight">setRight</keyword>
-    <keyword ref="ntqrect.html#setSize">setSize</keyword>
-    <keyword ref="ntqrect.html#setTop">setTop</keyword>
-    <keyword ref="ntqrect.html#setTopLeft">setTopLeft</keyword>
-    <keyword ref="ntqrect.html#setTopRight">setTopRight</keyword>
-    <keyword ref="ntqrect.html#setWidth">setWidth</keyword>
-    <keyword ref="ntqrect.html#setX">setX</keyword>
-    <keyword ref="ntqrect.html#setY">setY</keyword>
-    <keyword ref="ntqrect.html#size">size</keyword>
-    <keyword ref="ntqrect.html#top">top</keyword>
-    <keyword ref="ntqrect.html#topLeft">topLeft</keyword>
-    <keyword ref="ntqrect.html#topRight">topRight</keyword>
-    <keyword ref="ntqrect.html#unite">unite</keyword>
-    <keyword ref="ntqrect.html#width">width</keyword>
-    <keyword ref="ntqrect.html#x">x</keyword>
-    <keyword ref="ntqrect.html#y">y</keyword>
-    <keyword ref="ntqrect.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqrect.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqrect.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqrect.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qrect-members.html" title="List of All Member Functions"/>
-    <section ref="qrect-h.html" title="Header File"/>
+<section ref="tqrect.html" title="TQRect Class Reference">
+    <keyword ref="tqrect.html">TQRect</keyword>
+    <keyword ref="tqrect.html#addCoords">addCoords</keyword>
+    <keyword ref="tqrect.html#bottom">bottom</keyword>
+    <keyword ref="tqrect.html#bottomLeft">bottomLeft</keyword>
+    <keyword ref="tqrect.html#bottomRight">bottomRight</keyword>
+    <keyword ref="tqrect.html#center">center</keyword>
+    <keyword ref="tqrect.html#contains">contains</keyword>
+    <keyword ref="tqrect.html#coords">coords</keyword>
+    <keyword ref="tqrect.html#height">height</keyword>
+    <keyword ref="tqrect.html#intersect">intersect</keyword>
+    <keyword ref="tqrect.html#intersects">intersects</keyword>
+    <keyword ref="tqrect.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqrect.html#isNull">isNull</keyword>
+    <keyword ref="tqrect.html#isValid">isValid</keyword>
+    <keyword ref="tqrect.html#left">left</keyword>
+    <keyword ref="tqrect.html#moveBottom">moveBottom</keyword>
+    <keyword ref="tqrect.html#moveBottomLeft">moveBottomLeft</keyword>
+    <keyword ref="tqrect.html#moveBottomRight">moveBottomRight</keyword>
+    <keyword ref="tqrect.html#moveBy">moveBy</keyword>
+    <keyword ref="tqrect.html#moveCenter">moveCenter</keyword>
+    <keyword ref="tqrect.html#moveLeft">moveLeft</keyword>
+    <keyword ref="tqrect.html#moveRight">moveRight</keyword>
+    <keyword ref="tqrect.html#moveTop">moveTop</keyword>
+    <keyword ref="tqrect.html#moveTopLeft">moveTopLeft</keyword>
+    <keyword ref="tqrect.html#moveTopRight">moveTopRight</keyword>
+    <keyword ref="tqrect.html#normalize">normalize</keyword>
+    <keyword ref="tqrect.html#operator-and">operator&amp;</keyword>
+    <keyword ref="tqrect.html#operator-and-eq">operator&amp;=</keyword>
+    <keyword ref="tqrect.html#operator|">operator|</keyword>
+    <keyword ref="tqrect.html#operator|-eq">operator|=</keyword>
+    <keyword ref="tqrect.html#rBottom">rBottom</keyword>
+    <keyword ref="tqrect.html#rLeft">rLeft</keyword>
+    <keyword ref="tqrect.html#rRight">rRight</keyword>
+    <keyword ref="tqrect.html#rTop">rTop</keyword>
+    <keyword ref="tqrect.html#rect">rect</keyword>
+    <keyword ref="tqrect.html#right">right</keyword>
+    <keyword ref="tqrect.html#setBottom">setBottom</keyword>
+    <keyword ref="tqrect.html#setBottomLeft">setBottomLeft</keyword>
+    <keyword ref="tqrect.html#setBottomRight">setBottomRight</keyword>
+    <keyword ref="tqrect.html#setCoords">setCoords</keyword>
+    <keyword ref="tqrect.html#setHeight">setHeight</keyword>
+    <keyword ref="tqrect.html#setLeft">setLeft</keyword>
+    <keyword ref="tqrect.html#setRect">setRect</keyword>
+    <keyword ref="tqrect.html#setRight">setRight</keyword>
+    <keyword ref="tqrect.html#setSize">setSize</keyword>
+    <keyword ref="tqrect.html#setTop">setTop</keyword>
+    <keyword ref="tqrect.html#setTopLeft">setTopLeft</keyword>
+    <keyword ref="tqrect.html#setTopRight">setTopRight</keyword>
+    <keyword ref="tqrect.html#setWidth">setWidth</keyword>
+    <keyword ref="tqrect.html#setX">setX</keyword>
+    <keyword ref="tqrect.html#setY">setY</keyword>
+    <keyword ref="tqrect.html#size">size</keyword>
+    <keyword ref="tqrect.html#top">top</keyword>
+    <keyword ref="tqrect.html#topLeft">topLeft</keyword>
+    <keyword ref="tqrect.html#topRight">topRight</keyword>
+    <keyword ref="tqrect.html#unite">unite</keyword>
+    <keyword ref="tqrect.html#width">width</keyword>
+    <keyword ref="tqrect.html#x">x</keyword>
+    <keyword ref="tqrect.html#y">y</keyword>
+    <keyword ref="tqrect.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqrect.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqrect.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqrect.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqrect-members.html" title="List of All Member Functions"/>
+    <section ref="tqrect-h.html" title="Header File"/>
 </section>
 <section ref="tqregexp.html" title="TQRegExp Class Reference">
     <keyword ref="tqregexp.html">TQRegExp</keyword>
@@ -5927,40 +5927,40 @@
     <section ref="tqregexpvalidator-members.html" title="List of All Member Functions"/>
     <section ref="qvalidator-h.html" title="Header File"/>
 </section>
-<section ref="ntqregion.html" title="QRegion Class Reference">
-    <keyword ref="ntqregion.html">QRegion</keyword>
-    <keyword ref="ntqregion.html#RegionType">RegionType</keyword>
-    <keyword ref="ntqregion.html#boundingRect">boundingRect</keyword>
-    <keyword ref="ntqregion.html#contains">contains</keyword>
-    <keyword ref="ntqregion.html#copy">copy</keyword>
-    <keyword ref="ntqregion.html#detach">detach</keyword>
-    <keyword ref="ntqregion.html#eor">eor</keyword>
-    <keyword ref="ntqregion.html#handle">handle</keyword>
-    <keyword ref="ntqregion.html#intersect">intersect</keyword>
-    <keyword ref="ntqregion.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqregion.html#isNull">isNull</keyword>
-    <keyword ref="ntqregion.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqregion.html#operator-and">operator&amp;</keyword>
-    <keyword ref="ntqregion.html#operator-and-eq">operator&amp;=</keyword>
-    <keyword ref="ntqregion.html#operator+">operator+</keyword>
-    <keyword ref="ntqregion.html#operator+-eq">operator+=</keyword>
-    <keyword ref="ntqregion.html#operator-">operator-</keyword>
-    <keyword ref="ntqregion.html#operator--eq">operator-=</keyword>
-    <keyword ref="ntqregion.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqregion.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqregion.html#operator^">operator^</keyword>
-    <keyword ref="ntqregion.html#operator^-eq">operator^=</keyword>
-    <keyword ref="ntqregion.html#operator|">operator|</keyword>
-    <keyword ref="ntqregion.html#operator|-eq">operator|=</keyword>
-    <keyword ref="ntqregion.html#rects">rects</keyword>
-    <keyword ref="ntqregion.html#subtract">subtract</keyword>
-    <keyword ref="ntqregion.html#translate">translate</keyword>
-    <keyword ref="ntqregion.html#unite">unite</keyword>
-    <keyword ref="ntqregion.html#~QRegion">~QRegion</keyword>
-    <keyword ref="ntqregion.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqregion.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qregion-members.html" title="List of All Member Functions"/>
-    <section ref="qregion-h.html" title="Header File"/>
+<section ref="tqregion.html" title="TQRegion Class Reference">
+    <keyword ref="tqregion.html">TQRegion</keyword>
+    <keyword ref="tqregion.html#RegionType">RegionType</keyword>
+    <keyword ref="tqregion.html#boundingRect">boundingRect</keyword>
+    <keyword ref="tqregion.html#contains">contains</keyword>
+    <keyword ref="tqregion.html#copy">copy</keyword>
+    <keyword ref="tqregion.html#detach">detach</keyword>
+    <keyword ref="tqregion.html#eor">eor</keyword>
+    <keyword ref="tqregion.html#handle">handle</keyword>
+    <keyword ref="tqregion.html#intersect">intersect</keyword>
+    <keyword ref="tqregion.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqregion.html#isNull">isNull</keyword>
+    <keyword ref="tqregion.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqregion.html#operator-and">operator&amp;</keyword>
+    <keyword ref="tqregion.html#operator-and-eq">operator&amp;=</keyword>
+    <keyword ref="tqregion.html#operator+">operator+</keyword>
+    <keyword ref="tqregion.html#operator+-eq">operator+=</keyword>
+    <keyword ref="tqregion.html#operator-">operator-</keyword>
+    <keyword ref="tqregion.html#operator--eq">operator-=</keyword>
+    <keyword ref="tqregion.html#operator-eq">operator=</keyword>
+    <keyword ref="tqregion.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqregion.html#operator^">operator^</keyword>
+    <keyword ref="tqregion.html#operator^-eq">operator^=</keyword>
+    <keyword ref="tqregion.html#operator|">operator|</keyword>
+    <keyword ref="tqregion.html#operator|-eq">operator|=</keyword>
+    <keyword ref="tqregion.html#rects">rects</keyword>
+    <keyword ref="tqregion.html#subtract">subtract</keyword>
+    <keyword ref="tqregion.html#translate">translate</keyword>
+    <keyword ref="tqregion.html#unite">unite</keyword>
+    <keyword ref="tqregion.html#~TQRegion">~TQRegion</keyword>
+    <keyword ref="tqregion.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqregion.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqregion-members.html" title="List of All Member Functions"/>
+    <section ref="tqregion-h.html" title="Header File"/>
 </section>
 <section ref="qresizeevent.html" title="QResizeEvent Class Reference">
     <keyword ref="qresizeevent.html">QResizeEvent</keyword>
@@ -9020,39 +9020,39 @@
     <section ref="qwizard-members.html" title="List of All Member Functions"/>
     <section ref="qwizard-h.html" title="Header File"/>
 </section>
-<section ref="ntqwmatrix.html" title="QWMatrix Class Reference">
-    <keyword ref="ntqwmatrix.html">QWMatrix</keyword>
-    <keyword ref="ntqwmatrix.html#TransformationMode">TransformationMode</keyword>
-    <keyword ref="ntqwmatrix.html#det">det</keyword>
-    <keyword ref="ntqwmatrix.html#dx">dx</keyword>
-    <keyword ref="ntqwmatrix.html#dy">dy</keyword>
-    <keyword ref="ntqwmatrix.html#invert">invert</keyword>
-    <keyword ref="ntqwmatrix.html#isIdentity">isIdentity</keyword>
-    <keyword ref="ntqwmatrix.html#isInvertible">isInvertible</keyword>
-    <keyword ref="ntqwmatrix.html#m11">m11</keyword>
-    <keyword ref="ntqwmatrix.html#m12">m12</keyword>
-    <keyword ref="ntqwmatrix.html#m21">m21</keyword>
-    <keyword ref="ntqwmatrix.html#m22">m22</keyword>
-    <keyword ref="ntqwmatrix.html#map">map</keyword>
-    <keyword ref="ntqwmatrix.html#mapRect">mapRect</keyword>
-    <keyword ref="ntqwmatrix.html#mapToPolygon">mapToPolygon</keyword>
-    <keyword ref="ntqwmatrix.html#mapToRegion">mapToRegion</keyword>
-    <keyword ref="ntqwmatrix.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqwmatrix.html#operator*-eq">operator*=</keyword>
-    <keyword ref="ntqwmatrix.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqwmatrix.html#reset">reset</keyword>
-    <keyword ref="ntqwmatrix.html#rotate">rotate</keyword>
-    <keyword ref="ntqwmatrix.html#scale">scale</keyword>
-    <keyword ref="ntqwmatrix.html#setMatrix">setMatrix</keyword>
-    <keyword ref="ntqwmatrix.html#setTransformationMode">setTransformationMode</keyword>
-    <keyword ref="ntqwmatrix.html#shear">shear</keyword>
-    <keyword ref="ntqwmatrix.html#transformationMode">transformationMode</keyword>
-    <keyword ref="ntqwmatrix.html#translate">translate</keyword>
-    <keyword ref="ntqwmatrix.html#operator*">operator*</keyword>
-    <keyword ref="ntqwmatrix.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqwmatrix.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qwmatrix-members.html" title="List of All Member Functions"/>
-    <section ref="qwmatrix-h.html" title="Header File"/>
+<section ref="tqwmatrix.html" title="TQWMatrix Class Reference">
+    <keyword ref="tqwmatrix.html">TQWMatrix</keyword>
+    <keyword ref="tqwmatrix.html#TransformationMode">TransformationMode</keyword>
+    <keyword ref="tqwmatrix.html#det">det</keyword>
+    <keyword ref="tqwmatrix.html#dx">dx</keyword>
+    <keyword ref="tqwmatrix.html#dy">dy</keyword>
+    <keyword ref="tqwmatrix.html#invert">invert</keyword>
+    <keyword ref="tqwmatrix.html#isIdentity">isIdentity</keyword>
+    <keyword ref="tqwmatrix.html#isInvertible">isInvertible</keyword>
+    <keyword ref="tqwmatrix.html#m11">m11</keyword>
+    <keyword ref="tqwmatrix.html#m12">m12</keyword>
+    <keyword ref="tqwmatrix.html#m21">m21</keyword>
+    <keyword ref="tqwmatrix.html#m22">m22</keyword>
+    <keyword ref="tqwmatrix.html#map">map</keyword>
+    <keyword ref="tqwmatrix.html#mapRect">mapRect</keyword>
+    <keyword ref="tqwmatrix.html#mapToPolygon">mapToPolygon</keyword>
+    <keyword ref="tqwmatrix.html#mapToRegion">mapToRegion</keyword>
+    <keyword ref="tqwmatrix.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqwmatrix.html#operator*-eq">operator*=</keyword>
+    <keyword ref="tqwmatrix.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqwmatrix.html#reset">reset</keyword>
+    <keyword ref="tqwmatrix.html#rotate">rotate</keyword>
+    <keyword ref="tqwmatrix.html#scale">scale</keyword>
+    <keyword ref="tqwmatrix.html#setMatrix">setMatrix</keyword>
+    <keyword ref="tqwmatrix.html#setTransformationMode">setTransformationMode</keyword>
+    <keyword ref="tqwmatrix.html#shear">shear</keyword>
+    <keyword ref="tqwmatrix.html#transformationMode">transformationMode</keyword>
+    <keyword ref="tqwmatrix.html#translate">translate</keyword>
+    <keyword ref="tqwmatrix.html#operator*">operator*</keyword>
+    <keyword ref="tqwmatrix.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqwmatrix.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqwmatrix-members.html" title="List of All Member Functions"/>
+    <section ref="tqwmatrix-h.html" title="Header File"/>
 </section>
 <section ref="tqworkspace.html" title="TQWorkspace Class Reference">
     <keyword ref="tqworkspace.html">TQWorkspace</keyword>

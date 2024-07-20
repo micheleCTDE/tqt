@@ -1,4 +1,4 @@
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqmap.h>
 #include "dndbase.h"
 

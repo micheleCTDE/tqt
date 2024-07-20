@@ -44,7 +44,7 @@
 #include "tqfontmetrics.h"
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqbitmap.h"
 #include "tqpopupmenu.h"
 #include "ntqguardedptr.h"

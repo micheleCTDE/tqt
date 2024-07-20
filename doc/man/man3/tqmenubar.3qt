@@ -64,10 +64,10 @@ Inherits QFrame and TQMenuData.
 .BI "int \fBinsertItem\fR ( const TQIconSet & icon, const TQString & text, const TQObject * receiver, const char * member, const QKeySequence & accel = 0, int id = -1, int index = -1 )"
 .br
 .ti -1c
-.BI "int \fBinsertItem\fR ( const QPixmap & pixmap, const TQObject * receiver, const char * member, const QKeySequence & accel = 0, int id = -1, int index = -1 )"
+.BI "int \fBinsertItem\fR ( const TQPixmap & pixmap, const TQObject * receiver, const char * member, const QKeySequence & accel = 0, int id = -1, int index = -1 )"
 .br
 .ti -1c
-.BI "int \fBinsertItem\fR ( const TQIconSet & icon, const QPixmap & pixmap, const TQObject * receiver, const char * member, const QKeySequence & accel = 0, int id = -1, int index = -1 )"
+.BI "int \fBinsertItem\fR ( const TQIconSet & icon, const TQPixmap & pixmap, const TQObject * receiver, const char * member, const QKeySequence & accel = 0, int id = -1, int index = -1 )"
 .br
 .ti -1c
 .BI "int \fBinsertItem\fR ( const TQString & text, int id = -1, int index = -1 )"
@@ -82,16 +82,16 @@ Inherits QFrame and TQMenuData.
 .BI "int \fBinsertItem\fR ( const TQIconSet & icon, const TQString & text, TQPopupMenu * popup, int id = -1, int index = -1 )"
 .br
 .ti -1c
-.BI "int \fBinsertItem\fR ( const QPixmap & pixmap, int id = -1, int index = -1 )"
+.BI "int \fBinsertItem\fR ( const TQPixmap & pixmap, int id = -1, int index = -1 )"
 .br
 .ti -1c
-.BI "int \fBinsertItem\fR ( const TQIconSet & icon, const QPixmap & pixmap, int id = -1, int index = -1 )"
+.BI "int \fBinsertItem\fR ( const TQIconSet & icon, const TQPixmap & pixmap, int id = -1, int index = -1 )"
 .br
 .ti -1c
-.BI "int \fBinsertItem\fR ( const QPixmap & pixmap, TQPopupMenu * popup, int id = -1, int index = -1 )"
+.BI "int \fBinsertItem\fR ( const TQPixmap & pixmap, TQPopupMenu * popup, int id = -1, int index = -1 )"
 .br
 .ti -1c
-.BI "int \fBinsertItem\fR ( const TQIconSet & icon, const QPixmap & pixmap, TQPopupMenu * popup, int id = -1, int index = -1 )"
+.BI "int \fBinsertItem\fR ( const TQIconSet & icon, const TQPixmap & pixmap, TQPopupMenu * popup, int id = -1, int index = -1 )"
 .br
 .ti -1c
 .BI "int \fBinsertItem\fR ( TQWidget * widget, int id = -1, int index = -1 )"
@@ -316,7 +316,7 @@ If you need to translate accelerators, use tr() with the text and accelerator. (
 .PP
 In the example above, pressing Ctrl+O or selecting "Open" from the menu activates the myView->open() function.
 .PP
-Some insert functions take a TQIconSet parameter to specify the little menu item icon. Note that you can always pass a QPixmap object instead.
+Some insert functions take a TQIconSet parameter to specify the little menu item icon. Note that you can always pass a TQPixmap object instead.
 .PP
 The \fIid\fR specifies the identification number associated with the menu item. Note that only positive values are valid, as a negative value will make TQt select a unique id for the item.
 .PP
@@ -342,22 +342,22 @@ Inserts a menu item with icon \fIicon\fR, text \fItext\fR, accelerator \fIaccel\
 Returns the allocated menu identifier number (\fIid\fR if \fIid\fR >= 0).
 .PP
 See also removeItem(), changeItem(), setAccel(), connectItem(), QAccel, and ntqnamespace.h.
-.SH "int TQMenuData::insertItem ( const QPixmap & pixmap, const TQObject * receiver, const char * member, const QKeySequence & accel = 0, int id = -1, int index = -1 )"
+.SH "int TQMenuData::insertItem ( const TQPixmap & pixmap, const TQObject * receiver, const char * member, const QKeySequence & accel = 0, int id = -1, int index = -1 )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 Inserts a menu item with pixmap \fIpixmap\fR, accelerator \fIaccel\fR, optional id \fIid\fR, and optional \fIindex\fR position. The menu item is connected it to the \fIreceiver\fR's \fImember\fR slot. The icon will be displayed to the left of the text in the item.
 .PP
-To look best when being highlighted as a menu item, the pixmap should provide a mask (see QPixmap::mask()).
+To look best when being highlighted as a menu item, the pixmap should provide a mask (see TQPixmap::mask()).
 .PP
 Returns the allocated menu identifier number (\fIid\fR if \fIid\fR >= 0).
 .PP
 See also removeItem(), changeItem(), setAccel(), and connectItem().
-.SH "int TQMenuData::insertItem ( const TQIconSet & icon, const QPixmap & pixmap, const TQObject * receiver, const char * member, const QKeySequence & accel = 0, int id = -1, int index = -1 )"
+.SH "int TQMenuData::insertItem ( const TQIconSet & icon, const TQPixmap & pixmap, const TQObject * receiver, const char * member, const QKeySequence & accel = 0, int id = -1, int index = -1 )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 Inserts a menu item with icon \fIicon\fR, pixmap \fIpixmap\fR, accelerator \fIaccel\fR, optional id \fIid\fR, and optional \fIindex\fR position. The icon will be displayed to the left of the pixmap in the item. The item is connected to the \fImember\fR slot in the \fIreceiver\fR object.
 .PP
-To look best when being highlighted as a menu item, the pixmap should provide a mask (see QPixmap::mask()).
+To look best when being highlighted as a menu item, the pixmap should provide a mask (see TQPixmap::mask()).
 .PP
 Returns the allocated menu identifier number (\fIid\fR if \fIid\fR >= 0).
 .PP
@@ -398,17 +398,17 @@ The \fIpopup\fR must be deleted by the programmer or by its parent widget. It is
 Returns the allocated menu identifier number (\fIid\fR if \fIid\fR >= 0).
 .PP
 See also removeItem(), changeItem(), setAccel(), and connectItem().
-.SH "int TQMenuData::insertItem ( const QPixmap & pixmap, int id = -1, int index = -1 )"
+.SH "int TQMenuData::insertItem ( const TQPixmap & pixmap, int id = -1, int index = -1 )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 Inserts a menu item with pixmap \fIpixmap\fR, optional id \fIid\fR, and optional \fIindex\fR position.
 .PP
-To look best when being highlighted as a menu item, the pixmap should provide a mask (see QPixmap::mask()).
+To look best when being highlighted as a menu item, the pixmap should provide a mask (see TQPixmap::mask()).
 .PP
 Returns the allocated menu identifier number (\fIid\fR if \fIid\fR >= 0).
 .PP
 See also removeItem(), changeItem(), setAccel(), and connectItem().
-.SH "int TQMenuData::insertItem ( const TQIconSet & icon, const QPixmap & pixmap, int id = -1, int index = -1 )"
+.SH "int TQMenuData::insertItem ( const TQIconSet & icon, const TQPixmap & pixmap, int id = -1, int index = -1 )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 Inserts a menu item with icon \fIicon\fR, pixmap \fIpixmap\fR, optional id \fIid\fR, and optional \fIindex\fR position. The icon will be displayed to the left of the pixmap in the item.
@@ -416,7 +416,7 @@ Inserts a menu item with icon \fIicon\fR, pixmap \fIpixmap\fR, optional id \fIid
 Returns the allocated menu identifier number (\fIid\fR if \fIid\fR >= 0).
 .PP
 See also removeItem(), changeItem(), setAccel(), and connectItem().
-.SH "int TQMenuData::insertItem ( const QPixmap & pixmap, TQPopupMenu * popup, int id = -1, int index = -1 )"
+.SH "int TQMenuData::insertItem ( const TQPixmap & pixmap, TQPopupMenu * popup, int id = -1, int index = -1 )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 Inserts a menu item with pixmap \fIpixmap\fR, submenu \fIpopup\fR, optional id \fIid\fR, and optional \fIindex\fR position.
@@ -426,7 +426,7 @@ The \fIpopup\fR must be deleted by the programmer or by its parent widget. It is
 Returns the allocated menu identifier number (\fIid\fR if \fIid\fR >= 0).
 .PP
 See also removeItem(), changeItem(), setAccel(), and connectItem().
-.SH "int TQMenuData::insertItem ( const TQIconSet & icon, const QPixmap & pixmap, TQPopupMenu * popup, int id = -1, int index = -1 )"
+.SH "int TQMenuData::insertItem ( const TQIconSet & icon, const TQPixmap & pixmap, TQPopupMenu * popup, int id = -1, int index = -1 )"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 Inserts a menu item with icon \fIicon\fR, pixmap \fIpixmap\fR submenu \fIpopup\fR, optional id \fIid\fR, and optional \fIindex\fR position. The icon will be displayed to the left of the pixmap in the item.

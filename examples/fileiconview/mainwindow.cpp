@@ -17,7 +17,7 @@
 #include <tqstatusbar.h>
 #include <tqtoolbar.h>
 #include <ntqcombobox.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqtoolbutton.h>
 #include <tqdir.h>
 #include <tqfileinfo.h>

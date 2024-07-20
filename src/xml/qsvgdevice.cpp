@@ -48,7 +48,7 @@
 #include "tqvaluelist.h"
 #include "tqtextstream.h"
 #include "tqimage.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 
 #include <math.h>
 

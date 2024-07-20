@@ -22,7 +22,7 @@
 #include <tqfileinfo.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <tqpaintdevicemetrics.h>
 #include <ntqsimplerichtext.h>
 #include <tqcolordialog.h>

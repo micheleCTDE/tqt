@@ -77,9 +77,9 @@ tqfileiconprovider.h tqfiledialog.h
 tqfilepreview.h tqfiledialog.h
 tqgbkcodec.h tqgb18030codec.h
 tqgb2312codec.h tqgb18030codec.h
-qglformat.h ntqgl.h
-qglcontext.h ntqgl.h
-qglwidget.h ntqgl.h
+tqglformat.h tqgl.h
+tqglcontext.h tqgl.h
+tqglwidget.h tqgl.h
 tqhttpheader.h tqhttp.h
 tqhttpresponseheader.h tqhttp.h
 tqhttprequestheader.h tqhttp.h
@@ -121,8 +121,8 @@ qnpwidget.h ntqnp.h
 qnpinstance.h ntqnp.h
 qnplugin.h ntqnp.h
 tqobjectlistiterator.h tqobjectlist.h
-tqcolorgroup.h ntqpalette.h
-qpngimagepacker.h ntqpngio.h
+tqcolorgroup.h tqpalette.h
+tqpngimagepacker.h tqpngio.h
 tqptrdictiterator.h tqptrdict.h
 tqptrlistiterator.h tqptrlist.h
 tqsqlfieldinfo.h tqsqlfield.h

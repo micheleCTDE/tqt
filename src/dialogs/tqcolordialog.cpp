@@ -48,7 +48,7 @@
 #include "ntqpushbutton.h"
 #include "ntqlineedit.h"
 #include "tqimage.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "ntqdrawutil.h"
 #include "ntqvalidator.h"
 #include "tqdragobject.h"

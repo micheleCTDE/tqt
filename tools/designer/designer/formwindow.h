@@ -41,7 +41,7 @@
 
 #include <tqwidget.h>
 #include <tqptrdict.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqwidgetlist.h>
 #include <tqmap.h>
 

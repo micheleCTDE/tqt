@@ -98,8 +98,8 @@ jpeg {
 else:DEFINES += TQT_NO_IMAGEIO_JPEG
 
 #png support
-HEADERS+=$$KERNEL_H/ntqpngio.h
-SOURCES+=$$KERNEL_CPP/qpngio.cpp
+HEADERS+=$$KERNEL_H/tqpngio.h
+SOURCES+=$$KERNEL_CPP/tqpngio.cpp
 png {
         system-png {
 	    unix:LIBS  += -lpng

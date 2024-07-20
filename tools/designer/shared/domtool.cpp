@@ -37,7 +37,7 @@
 #include <tqcolor.h>
 #include <ntqcursor.h>
 #include <tqdatetime.h>
-#include <ntqrect.h>
+#include <tqrect.h>
 #include <tqsize.h>
 #include <tqfont.h>
 #include <tqdom.h>

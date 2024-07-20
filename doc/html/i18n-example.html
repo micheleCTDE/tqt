@@ -284,10 +284,10 @@ int main( int argc, char** argv )
 <a name="x1936"></a>            r = dlg.<a href="ntqdialog.html#exec">exec</a>();
         }
         if ( r ) {
-<a name="x1928"></a>            <a href="ntqrect.html">TQRect</a> screen = tqApp-&gt;<a href="ntqapplication.html#desktop">desktop</a>()-&gt;availableGeometry();
-            bool tight = screen.<a href="ntqrect.html#width">width</a>() &lt; 1024;
-<a name="x1942"></a>            int x=screen.<a href="ntqrect.html#left">left</a>()+5;
-            int y=screen.<a href="ntqrect.html#top">top</a>()+25;
+<a name="x1928"></a>            <a href="tqrect.html">TQRect</a> screen = tqApp-&gt;<a href="ntqapplication.html#desktop">desktop</a>()-&gt;availableGeometry();
+            bool tight = screen.<a href="tqrect.html#width">width</a>() &lt; 1024;
+<a name="x1942"></a>            int x=screen.<a href="tqrect.html#left">left</a>()+5;
+            int y=screen.<a href="tqrect.html#top">top</a>()+25;
             for ( int i=0; qm[i]; i++ ) {
                 if ( r == 2 || qmb[i]-&gt;isChecked() ) {
                     MyWidget* w = showLang((const char*)qm[i]);

@@ -92,7 +92,7 @@
 #include <ntqfeatures.h>
 #include <ntqmetaobject.h>
 #include <tqaction.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqworkspace.h>
 #include <tqfiledialog.h>
 #include <tqclipboard.h>

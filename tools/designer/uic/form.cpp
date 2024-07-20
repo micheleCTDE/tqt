@@ -199,7 +199,7 @@ void Uic::createFormDecl( const TQDomElement &e )
     out << "#include <ntqvariant.h>" << endl; // for broken HP-UX compilers
 
     if ( !imageMembers.isEmpty() )
-	out << "#include <ntqpixmap.h>" << endl;
+	out << "#include <tqpixmap.h>" << endl;
 
     TQStringList globalIncludes, localIncludes;
     int wid = WidgetDatabase::idFromClassName( objClass );
@@ -852,7 +852,7 @@ void Uic::createFormImpl( const TQDomElement &e )
 
     if ( !requiredImages.isEmpty() || externPixmaps ) {
 	out << "#include <tqimage.h>" << endl;
-	out << "#include <ntqpixmap.h>" << endl << endl;
+	out << "#include <tqpixmap.h>" << endl << endl;
     }
 
     /*

@@ -38,7 +38,7 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
-#include &lt;<a href="qprinter-h.html">ntqprinter.h</a>&gt;
+#include &lt;<a href="tqprinter-h.html">tqprinter.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 
 
@@ -122,7 +122,7 @@ void <a name="f174"></a>ChartForm::fileSaveAsPixmap()
                             TQString::null, "Images (*.png *.xpm *.jpg)",
                             this, "file save as bitmap",
                             "Chart -- File Save As Bitmap" );
-    if ( TQPixmap::<a href="ntqpixmap.html#grabWidget">grabWidget</a>( m_canvasView ).
+    if ( TQPixmap::<a href="tqpixmap.html#grabWidget">grabWidget</a>( m_canvasView ).
             save( filename,
                   filename.<a href="tqstring.html#mid">mid</a>( filename.<a href="tqstring.html#findRev">findRev</a>( '.' ) + 1 ).upper() ) )
         <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Wrote \'%1\'" ).arg( filename ), 2000 );
@@ -134,14 +134,14 @@ void <a name="f174"></a>ChartForm::fileSaveAsPixmap()
 void <a name="f175"></a>ChartForm::filePrint()
 {
     if ( !m_printer )
-        m_printer = new <a href="ntqprinter.html">TQPrinter</a>;
-    if ( m_printer-&gt;<a href="ntqprinter.html#setup">setup</a>() ) {
+        m_printer = new <a href="tqprinter.html">TQPrinter</a>;
+    if ( m_printer-&gt;<a href="tqprinter.html#setup">setup</a>() ) {
         <a href="tqpainter.html">TQPainter</a> painter( m_printer );
         m_canvas-&gt;drawArea( TQRect( 0, 0, m_canvas-&gt;width(), m_canvas-&gt;height() ),
                             &amp;painter, FALSE );
-        if ( !m_printer-&gt;<a href="ntqprinter.html#outputFileName">outputFileName</a>().isEmpty() )
+        if ( !m_printer-&gt;<a href="tqprinter.html#outputFileName">outputFileName</a>().isEmpty() )
             <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Printed \'%1\'" ).
-                                  arg( m_printer-&gt;<a href="ntqprinter.html#outputFileName">outputFileName</a>() ), 2000 );
+                                  arg( m_printer-&gt;<a href="tqprinter.html#outputFileName">outputFileName</a>() ), 2000 );
     }
 }
 

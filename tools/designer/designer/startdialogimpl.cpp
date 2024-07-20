@@ -6,7 +6,7 @@
 #include <ntqlabel.h>
 #include <tqfiledialog.h>
 #include <ntqtabwidget.h>
-#include <ntqpoint.h>
+#include <tqpoint.h>
 #include <tqobjectlist.h>
 #include <ntqpushbutton.h>
 #include <ntqlayout.h>

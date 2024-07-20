@@ -57,7 +57,7 @@
 #include "ntqfocusdata.h"
 #include "tqdatetime.h"
 #include "tqtooltip.h"
-#include "ntqwmatrix.h"
+#include "tqwmatrix.h"
 #include "tqimage.h"
 #include "ntqscrollbar.h"
 #include "tqstyle.h"

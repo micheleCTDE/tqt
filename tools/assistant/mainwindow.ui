@@ -588,7 +588,7 @@
     <include location="global" impldecl="in implementation">ntqapplication.h</include>
     <include location="local" impldecl="in implementation">helpdialogimpl.h</include>
     <include location="global" impldecl="in implementation">tqdir.h</include>
-    <include location="global" impldecl="in implementation">ntqprinter.h</include>
+    <include location="global" impldecl="in implementation">tqprinter.h</include>
     <include location="global" impldecl="in implementation">tqpainter.h</include>
     <include location="global" impldecl="in implementation">tqurl.h</include>
     <include location="global" impldecl="in implementation">tqstatusbar.h</include>

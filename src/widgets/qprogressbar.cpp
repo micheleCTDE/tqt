@@ -42,9 +42,9 @@
 #ifndef TQT_NO_PROGRESSBAR
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqstyle.h"
-#include "ntqwmatrix.h"
+#include "tqwmatrix.h"
 #include "../kernel/qinternal_p.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"

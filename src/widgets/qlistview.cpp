@@ -54,7 +54,7 @@
 #include "tqptrvector.h"
 #include "tqiconset.h"
 #include "ntqcleanuphandler.h"
-#include "ntqpixmapcache.h"
+#include "tqpixmapcache.h"
 #include "tqpopupmenu.h"
 #include "ntqtl.h"
 #include "tqdragobject.h"

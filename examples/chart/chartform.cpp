@@ -12,9 +12,9 @@
 #include <tqfontdialog.h>
 #include <tqmenubar.h>
 #include <ntqmessagebox.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqpopupmenu.h>
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <ntqradiobutton.h>
 #include <tqsettings.h>
 #include <ntqspinbox.h>

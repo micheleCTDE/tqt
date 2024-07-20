@@ -207,7 +207,7 @@ into a table with <a href="ntqtable.html#setItem">TQTable::setItem</a>().
 <p> The table takes ownership of the table item, so a table item
 should not be inserted into more than one table at a time.
 
-<h3 class=fn><a name="TQTableItem-3"></a>TQTableItem::TQTableItem ( <a href="ntqtable.html">TQTable</a>&nbsp;*&nbsp;table, <a href="qtableitem.html#EditType-enum">EditType</a>&nbsp;et, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, const&nbsp;<a href="ntqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;p )
+<h3 class=fn><a name="TQTableItem-3"></a>TQTableItem::TQTableItem ( <a href="ntqtable.html">TQTable</a>&nbsp;*&nbsp;table, <a href="qtableitem.html#EditType-enum">EditType</a>&nbsp;et, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, const&nbsp;<a href="tqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;p )
 </h3>
 Creates a table item that is a child of table <em>table</em> with text
 <em>text</em> and pixmap <em>p</em>. The item has the <a href="#EditType-enum">EditType</a> <em>et</em>.
@@ -301,7 +301,7 @@ sorting. The default implementation returns the <a href="#text">text</a>() of th
 relevant item.
 <p> <p>See also <a href="ntqtable.html#sorting-prop">TQTable::sorting</a>.
 
-<h3 class=fn>void <a name="paint"></a>TQTableItem::paint ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;cr, bool&nbsp;selected )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="paint"></a>TQTableItem::paint ( <a href="tqpainter.html">TQPainter</a>&nbsp;*&nbsp;p, const&nbsp;<a href="tqcolorgroup.html">TQColorGroup</a>&nbsp;&amp;&nbsp;cg, const&nbsp;<a href="tqrect.html">TQRect</a>&nbsp;&amp;&nbsp;cr, bool&nbsp;selected )<tt> [virtual]</tt>
 </h3>
 This virtual function is used to paint the contents of an item
 using the painter <em>p</em> in the rectangular area <em>cr</em> using the
@@ -322,7 +322,7 @@ maximum efficiency. If you want clipping, use
  
 <p> 
 <p>Example: <a href="statistics-example.html#x2786">table/statistics/statistics.cpp</a>.
-<h3 class=fn><a href="ntqpixmap.html">TQPixmap</a> <a name="pixmap"></a>TQTableItem::pixmap () const<tt> [virtual]</tt>
+<h3 class=fn><a href="tqpixmap.html">TQPixmap</a> <a name="pixmap"></a>TQTableItem::pixmap () const<tt> [virtual]</tt>
 </h3>
 Returns the table item's pixmap or a null pixmap if no pixmap has
 been set.
@@ -388,7 +388,7 @@ table item is disabled.
 <p> A disabled item doesn't respond to user interaction.
 <p> <p>See also <a href="#isEnabled">isEnabled</a>().
 
-<h3 class=fn>void <a name="setPixmap"></a>TQTableItem::setPixmap ( const&nbsp;<a href="ntqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;p )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="setPixmap"></a>TQTableItem::setPixmap ( const&nbsp;<a href="tqpixmap.html">TQPixmap</a>&nbsp;&amp;&nbsp;p )<tt> [virtual]</tt>
 </h3>
 Sets pixmap <em>p</em> to be this item's pixmap.
 <p> Note that <a href="#setPixmap">setPixmap</a>() does not update the cell the table item

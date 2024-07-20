@@ -43,7 +43,7 @@
 #include "ntqscrollbar.h"
 #include "tqobjectlist.h"
 #include "tqpainter.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "ntqcursor.h"
 #include "ntqfocusdata.h"
 #include "ntqscrollview.h"

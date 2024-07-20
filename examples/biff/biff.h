@@ -12,7 +12,7 @@
 
 #include <tqwidget.h>
 #include <tqdatetime.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 
 
 class Biff : public TQWidget

@@ -5,7 +5,7 @@
 #include <tqmenubar.h>
 #include <ntqapplication.h>
 #include <tqpainter.h>
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <ntqlabel.h>
 #include <tqimage.h>
 #include <ntqprogressdialog.h>

@@ -45,7 +45,7 @@
 #include "tqpainter.h"
 #include "tqtimer.h"
 #include "ntqaccel.h"
-#include "ntqpixmapcache.h"
+#include "tqpixmapcache.h"
 #include "ntqapplication.h"
 #include "ntqpushbutton.h"
 #include "ntqradiobutton.h"

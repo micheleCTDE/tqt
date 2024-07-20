@@ -49,7 +49,7 @@ You can easily add you own drawing functions.
 
 #include &lt;<a href="tqwidget-h.html">tqwidget.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
-#include &lt;<a href="qprinter-h.html">ntqprinter.h</a>&gt;
+#include &lt;<a href="tqprinter-h.html">tqprinter.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="qradiobutton-h.html">ntqradiobutton.h</a>&gt;
 #include &lt;<a href="qbuttongroup-h.html">ntqbuttongroup.h</a>&gt;
@@ -75,10 +75,10 @@ void drawColorWheel( <a href="tqpainter.html">TQPainter</a> *p )
 
     for ( int i=0; i&lt;36; i++ ) {                // draws 36 rotated rectangles
 
-        <a href="ntqwmatrix.html">TQWMatrix</a> matrix;
-<a name="x1097"></a>        matrix.<a href="ntqwmatrix.html#translate">translate</a>( 250.0F, 250.0F );     // move to center
-<a name="x1096"></a>        matrix.<a href="ntqwmatrix.html#shear">shear</a>( 0.0F, 0.3F );             // twist it
-<a name="x1095"></a>        matrix.<a href="ntqwmatrix.html#rotate">rotate</a>( (float)i*10 );           // rotate 0,10,20,.. degrees
+        <a href="tqwmatrix.html">TQWMatrix</a> matrix;
+<a name="x1097"></a>        matrix.<a href="tqwmatrix.html#translate">translate</a>( 250.0F, 250.0F );     // move to center
+<a name="x1096"></a>        matrix.<a href="tqwmatrix.html#shear">shear</a>( 0.0F, 0.3F );             // twist it
+<a name="x1095"></a>        matrix.<a href="tqwmatrix.html#rotate">rotate</a>( (float)i*10 );           // rotate 0,10,20,.. degrees
 <a name="x1078"></a>        p-&gt;<a href="tqpainter.html#setWorldMatrix">setWorldMatrix</a>( matrix );            // use this world matrix
 
         <a href="tqcolor.html">TQColor</a> c;
@@ -182,7 +182,7 @@ protected:
     void   paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> * );
     void   resizeEvent( <a href="qresizeevent.html">TQResizeEvent</a> * );
 private:
-    <a href="ntqprinter.html">TQPrinter</a>     *printer;
+    <a href="tqprinter.html">TQPrinter</a>     *printer;
     <a href="ntqbuttongroup.html">TQButtonGroup</a> *bgroup;
     <a href="ntqpushbutton.html">TQPushButton</a>  *print;
     int           drawindex;
@@ -253,7 +253,7 @@ private:
 
 #ifndef TQT_NO_PRINTER
 
-    printer = new <a href="ntqprinter.html">TQPrinter</a>;
+    printer = new <a href="tqprinter.html">TQPrinter</a>;
 
     // Create and setup the print button
     print = new <a href="ntqpushbutton.html">TQPushButton</a>( "Print...", bgroup );
@@ -306,7 +306,7 @@ void <a name="f369"></a>DrawView::drawIt( <a href="tqpainter.html">TQPainter</a>
 
 void <a name="f370"></a>DrawView::printIt()
 {
-<a name="x1079"></a>    if ( printer-&gt;<a href="ntqprinter.html#setup">setup</a>( this ) ) {
+<a name="x1079"></a>    if ( printer-&gt;<a href="tqprinter.html#setup">setup</a>( this ) ) {
         <a href="tqpainter.html">TQPainter</a> paint;
 <a name="x1067"></a>        if( !paint.<a href="tqpainter.html#begin">begin</a>( printer ) )
             return;

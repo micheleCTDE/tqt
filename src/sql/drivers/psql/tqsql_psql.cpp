@@ -43,7 +43,7 @@
 
 #include <math.h>
 
-#include <ntqpointarray.h>
+#include <tqpointarray.h>
 #include <tqsqlrecord.h>
 #include <tqregexp.h>
 #include <tqdatetime.h>

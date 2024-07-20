@@ -3829,7 +3829,7 @@ load these files?</source>
         <translation type="unfinished"></translation>
     </message>
     <message encoding="UTF-8">
-        <source>QPixmap(</source>
+        <source>TQPixmap(</source>
         <translation type="unfinished"></translation>
     </message>
     <message encoding="UTF-8">

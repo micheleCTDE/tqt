@@ -10,7 +10,7 @@
 #include <ntqapplication.h>
 #include <ntqtable.h>
 #include <tqimage.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqstringlist.h>
 
 // TQt logo: static const char *qtlogo_xpm[]

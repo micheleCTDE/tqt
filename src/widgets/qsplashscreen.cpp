@@ -42,7 +42,7 @@
 
 #include "ntqapplication.h"
 #include "tqpainter.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 
 class TQSplashScreenPrivate
 {

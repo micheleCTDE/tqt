@@ -142,16 +142,16 @@ The available options are:
 \row \i TQT_NO_TRANSFORMATIONS
      \i Used by a number of classes in Qt. With this, rotation and
 	scaling are possible. Without it you can only do coordinate
-	translation (\l QWMatrix)
+	translation (\l TQWMatrix)
      \i &nbsp;
 \row \i TQT_NO_PSPRINTER
      \i PostScript printer support.
      \i &nbsp;
 \row \i TQT_NO_PRINTER
-     \i Printer support (\l QPrinter)
+     \i Printer support (\l TQPrinter)
      \i TQT_NO_PSPRINTER (Unix only)
 \row \i TQT_NO_PICTURE
-     \i Save TQt drawing commands to a files (\l QPicture)
+     \i Save TQt drawing commands to a files (\l TQPicture)
      \i &nbsp;
 
 \header \i31 Widgets

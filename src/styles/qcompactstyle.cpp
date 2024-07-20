@@ -43,7 +43,7 @@
 #if !defined(TQT_NO_STYLE_COMPACT) || defined(QT_PLUGIN)
 
 #include "tqfontmetrics.h"
-#include "ntqpalette.h"
+#include "tqpalette.h"
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "tqmenudata.h"

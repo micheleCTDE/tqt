@@ -472,9 +472,9 @@
 <includes>
     <include location="global" impldecl="in declaration">tqmap.h</include>
     <include location="local" impldecl="in declaration">conf.h</include>
-    <include location="global" impldecl="in implementation">ntqpalette.h</include>
+    <include location="global" impldecl="in implementation">tqpalette.h</include>
     <include location="global" impldecl="in implementation">ntqlineedit.h</include>
-    <include location="global" impldecl="in implementation">ntqpixmap.h</include>
+    <include location="global" impldecl="in implementation">tqpixmap.h</include>
     <include location="global" impldecl="in implementation">ntqcombobox.h</include>
     <include location="global" impldecl="in implementation">tqfontdatabase.h</include>
     <include location="local" impldecl="in implementation">editor.h</include>

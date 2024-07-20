@@ -42,8 +42,8 @@
 #ifndef TQT_NO_CHECKBOX
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
-#include "ntqpixmap.h"
-#include "ntqpixmapcache.h"
+#include "tqpixmap.h"
+#include "tqpixmapcache.h"
 #include "tqbitmap.h"
 #include "tqtextstream.h"
 #include "ntqapplication.h"

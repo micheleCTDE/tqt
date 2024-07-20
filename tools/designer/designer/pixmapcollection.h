@@ -35,7 +35,7 @@
 #define PIXMAPCOLLECTION_H
 
 #include <tqstring.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqvaluelist.h>
 #include "designerappiface.h"
 

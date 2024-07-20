@@ -269,7 +269,7 @@ stage.
 \section2 SVG support
 
 SVG is a W3C standard for "Scalable Vector Graphics". TQt 3.0's XML
-support means that QPicture can optionally generate and import static
+support means that TQPicture can optionally generate and import static
 SVG documents. All the SVG features that have an equivalent in
 TQPainter are supported.
 
@@ -310,7 +310,7 @@ rendering extension (at the moment XFree 4.0.3 and later).
 
 \section2 Printing
 
-Printing support has been enhanced on all platforms. The QPrinter
+Printing support has been enhanced on all platforms. The TQPrinter
 class now supports setting a virtual resolution for the painting
 process. This makes WYSIWYG printing trivial, and also allows you to
 take full advantage of the high resolution of a printer when painting

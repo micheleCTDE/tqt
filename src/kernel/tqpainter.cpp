@@ -3083,7 +3083,7 @@ TQRect TQPainter::boundingRect( const TQRect &r, int flags,
  *****************************************************************************/
 
 /*!
-    \class TQPen ntqpen.h
+    \class TQPen tqpen.h
     \brief The TQPen class defines how a TQPainter should draw lines and outlines
     of shapes.
 

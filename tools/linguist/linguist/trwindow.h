@@ -41,9 +41,9 @@
 #include <tqmainwindow.h>
 #include <tqptrlist.h>
 #include <tqdict.h>
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <tqstringlist.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <ntqlistview.h>
 
 class TQAction;

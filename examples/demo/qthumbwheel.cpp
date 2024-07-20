@@ -43,7 +43,7 @@
 #ifndef TQT_NO_THUMBWHEEL
 #include <tqpainter.h>
 #include <ntqdrawutil.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <math.h>
 
 static const double m_pi = 3.14159265358979323846;

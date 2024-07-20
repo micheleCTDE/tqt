@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqwindowdefs.h"
-#include "ntqrect.h"
+#include "tqrect.h"
 #endif // QT_H
 
 class TQIODevice;

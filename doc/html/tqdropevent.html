@@ -91,7 +91,7 @@ supported.
 reference, for example, text/uri-list file lists (see <a href="tquridrag.html">TQUriDrag</a>).
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQDropEvent"></a>TQDropEvent::TQDropEvent ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;pos, <a href="ntqevent.html#Type-enum">Type</a>&nbsp;typ = Drop )
+<h3 class=fn><a name="TQDropEvent"></a>TQDropEvent::TQDropEvent ( const&nbsp;<a href="tqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;pos, <a href="ntqevent.html#Type-enum">Type</a>&nbsp;typ = Drop )
 </h3>
 
 <p> Constructs a drop event that drops a drop of type <em>typ</em> on point
@@ -174,7 +174,7 @@ returns FALSE.
 <p> Returns TRUE if the drop action was accepted by the drop site;
 otherwise returns FALSE.
 
-<h3 class=fn>const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp; <a name="pos"></a>TQDropEvent::pos () const
+<h3 class=fn>const&nbsp;<a href="tqpoint.html">TQPoint</a>&nbsp;&amp; <a name="pos"></a>TQDropEvent::pos () const
 </h3>
 
 <p> Returns the position where the drop was made.
@@ -195,7 +195,7 @@ returns FALSE.
 need to call this in your code: the <em>source</em> decides the action,
 not the target.
 
-<h3 class=fn>void <a name="setPoint"></a>TQDropEvent::setPoint ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;np )
+<h3 class=fn>void <a name="setPoint"></a>TQDropEvent::setPoint ( const&nbsp;<a href="tqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;np )
 </h3>
 
 <p> Sets the drop to happen at point <em>np</em>. You do not normally need

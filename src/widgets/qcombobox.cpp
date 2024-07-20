@@ -45,7 +45,7 @@
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "tqstrlist.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqtimer.h"
 #include "ntqapplication.h"
 #include "ntqlineedit.h"

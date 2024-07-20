@@ -7,10 +7,10 @@
 **
 *****************************************************************************/
 
-#include <ntqpen.h>
-#include <ntqpixmap.h>
-#include <ntqpoint.h>
-#include <ntqpointarray.h>
+#include <tqpen.h>
+#include <tqpixmap.h>
+#include <tqpoint.h>
+#include <tqpointarray.h>
 #include <tqwidget.h>
 
 

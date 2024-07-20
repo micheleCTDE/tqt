@@ -48,7 +48,7 @@
 #include <tqfileinfo.h>
 #include <ntqapplication.h>
 #include <tqpainter.h>
-#include <ntqpen.h>
+#include <tqpen.h>
 #include <tqobjectlist.h>
 #include <tqworkspace.h>
 #include <tqpopupmenu.h>

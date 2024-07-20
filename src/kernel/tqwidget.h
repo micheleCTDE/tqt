@@ -45,7 +45,7 @@
 #include "ntqwindowdefs.h"
 #include "tqobject.h"
 #include "tqpaintdevice.h"
-#include "ntqpalette.h"
+#include "tqpalette.h"
 #include "tqfont.h"
 #include "tqfontmetrics.h"
 #include "tqfontinfo.h"

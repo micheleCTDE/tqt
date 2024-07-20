@@ -16,8 +16,8 @@
 #include <tqtoolbutton.h>
 #include <ntqspinbox.h>
 #include <tqtooltip.h>
-#include <ntqrect.h>
-#include <ntqpoint.h>
+#include <tqrect.h>
+#include <tqpoint.h>
 #include <tqcolordialog.h>
 #include <tqfiledialog.h>
 #include <ntqcursor.h>

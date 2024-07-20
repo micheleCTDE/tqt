@@ -14,7 +14,7 @@
 #include "dropsite.h"
 #include "secret.h"
 #include <ntqevent.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqdragobject.h>
 #include <tqimage.h>
 #include <tqdir.h>

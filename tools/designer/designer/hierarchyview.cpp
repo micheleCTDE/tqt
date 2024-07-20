@@ -49,7 +49,7 @@
 #include "popupmenueditor.h"
 #include "menubareditor.h"
 
-#include <ntqpalette.h>
+#include <tqpalette.h>
 #include <tqobjectlist.h>
 #include <ntqheader.h>
 #include <tqpopupmenu.h>

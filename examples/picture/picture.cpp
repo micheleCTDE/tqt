@@ -9,8 +9,8 @@
 
 #include <ntqapplication.h>
 #include <tqpainter.h>
-#include <ntqpicture.h>
-#include <ntqpixmap.h>
+#include <tqpicture.h>
+#include <tqpixmap.h>
 #include <tqwidget.h>
 #include <ntqmessagebox.h>
 #include <tqfile.h>

@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "ntqnamespace.h"
 #include "tqstring.h"
-#include "ntqregion.h"
+#include "tqregion.h"
 #endif // QT_H
 
 #ifndef TQT_NO_RICHTEXT

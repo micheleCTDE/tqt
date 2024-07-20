@@ -1096,7 +1096,7 @@ example:
 \code
     MyWidget* widget = new MyWidget
     ...
-    QPoint p = widget->pos();	// store position
+    TQPoint p = widget->pos();	// store position
     TQSize s = widget->size();	// store size
     ...
     widget = new MyWidget;

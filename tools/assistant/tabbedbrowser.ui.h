@@ -9,7 +9,7 @@
 
 #include <tqfileinfo.h>
 #include <tqtoolbutton.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqiconset.h>
 #include <tqstyle.h>
 #include <tqtimer.h>

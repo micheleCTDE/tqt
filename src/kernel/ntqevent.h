@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqwindowdefs.h"
-#include "ntqregion.h"
+#include "tqregion.h"
 #include "ntqnamespace.h"
 #include "tqmime.h"
 #include "tqpair.h"

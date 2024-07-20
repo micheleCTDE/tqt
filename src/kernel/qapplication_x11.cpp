@@ -72,7 +72,7 @@
 #include "tqwidgetintdict.h"
 #include "tqbitarray.h"
 #include "tqpainter.h"
-#include "ntqpixmapcache.h"
+#include "tqpixmapcache.h"
 #include "tqdatetime.h"
 #include "tqtextcodec.h"
 #include "tqdatastream.h"

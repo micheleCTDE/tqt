@@ -15,7 +15,7 @@
 #include <tqwidgetstack.h>
 #include <ntqvbox.h>
 #include <tqurl.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqstringlist.h>
 
 class TQMultiLineEdit;

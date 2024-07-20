@@ -44,7 +44,7 @@
 #include <tqstringlist.h>
 #include <tqvaluelist.h>
 #include <ntqscrollview.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqbitmap.h>
 #include <tqtooltip.h>
 

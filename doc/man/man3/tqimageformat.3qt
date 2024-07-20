@@ -20,7 +20,7 @@ TQImageFormat \- Incremental image decoder for a specific image format
 .SH DESCRIPTION
 The TQImageFormat class is an incremental image decoder for a specific image format.
 .PP
-By making a derived class of TQImageFormatType, which in turn creates objects that are a subclass of TQImageFormat, you can add support for more incremental image formats, allowing such formats to be sources for a TQMovie or for the first frame of the image stream to be loaded as a TQImage or QPixmap.
+By making a derived class of TQImageFormatType, which in turn creates objects that are a subclass of TQImageFormat, you can add support for more incremental image formats, allowing such formats to be sources for a TQMovie or for the first frame of the image stream to be loaded as a TQImage or TQPixmap.
 .PP
 Your new subclass must reimplement the decode() function in order to process your new format.
 .PP

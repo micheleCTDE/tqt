@@ -42,7 +42,7 @@
 #define TQSIZE_H
 
 #ifndef QT_H
-#include "ntqpoint.h" // ### change to ntqwindowdefs.h?
+#include "tqpoint.h" // ### change to ntqwindowdefs.h?
 #endif // QT_H
 
 class TQ_EXPORT TQSize

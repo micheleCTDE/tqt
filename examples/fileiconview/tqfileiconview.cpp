@@ -10,7 +10,7 @@
 #include "tqfileiconview.h"
 #include <tqpainter.h>
 #include <tqstringlist.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqmime.h>
 #include <tqstrlist.h>
 #include <tqdragobject.h>
@@ -19,7 +19,7 @@
 #include <tqpopupmenu.h>
 #include <ntqcursor.h>
 #include <ntqapplication.h>
-#include <ntqwmatrix.h>
+#include <tqwmatrix.h>
 
 #include <stdlib.h>
 

@@ -38,7 +38,7 @@
 #include <tqdragobject.h>
 #include <tqmap.h>
 #include <tqmenubar.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqpopupmenu.h>
 #include <tqptrlist.h>
 #include <tqtoolbar.h>

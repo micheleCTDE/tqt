@@ -83,10 +83,10 @@ public:
     TQSizePolicy::ExpandData expanding() const;
 
 protected:
-    void setGeometry( const <a href="ntqrect.html">TQRect</a>&amp; );
+    void setGeometry( const <a href="tqrect.html">TQRect</a>&amp; );
 
 private:
-    int doLayout( const <a href="ntqrect.html">TQRect</a>&amp;, bool testonly = FALSE );
+    int doLayout( const <a href="tqrect.html">TQRect</a>&amp;, bool testonly = FALSE );
     <a href="tqptrlist.html">TQPtrList</a>&lt;TQLayoutItem&gt; list;
     int cached_width;
     int cached_hfw;
@@ -191,24 +191,24 @@ SimpleFlow::~SimpleFlow()
     return TQLayoutIterator( new SimpleFlowIterator( &amp;list ) );
 }
 
-<a name="x1471"></a>void SimpleFlow::<a href="ntqlayout.html#setGeometry">setGeometry</a>( const <a href="ntqrect.html">TQRect</a> &amp;r )
+<a name="x1471"></a>void SimpleFlow::<a href="ntqlayout.html#setGeometry">setGeometry</a>( const <a href="tqrect.html">TQRect</a> &amp;r )
 {
     TQLayout::<a href="ntqlayout.html#setGeometry">setGeometry</a>( r );
     doLayout( r );
 }
 
-int <a name="f451"></a>SimpleFlow::doLayout( const <a href="ntqrect.html">TQRect</a> &amp;r, bool testonly )
+int <a name="f451"></a>SimpleFlow::doLayout( const <a href="tqrect.html">TQRect</a> &amp;r, bool testonly )
 {
-    int x = r.<a href="ntqrect.html#x">x</a>();
-    int y = r.<a href="ntqrect.html#y">y</a>();
+    int x = r.<a href="tqrect.html#x">x</a>();
+    int y = r.<a href="tqrect.html#y">y</a>();
     int h = 0;          //height of this line so far.
     <a href="tqptrlistiterator.html">TQPtrListIterator</a>&lt;TQLayoutItem&gt; it(list);
     <a href="qlayoutitem.html">TQLayoutItem</a> *o;
 <a name="x1481"></a>    while ( (o=it.<a href="tqptrlistiterator.html#current">current</a>()) != 0 ) {
         ++it;
         int nextX = x + o-&gt;<a href="qlayoutitem.html#sizeHint">sizeHint</a>().width() + spacing();
-<a name="x1482"></a>        if ( nextX - spacing() &gt; r.<a href="ntqrect.html#right">right</a>() &amp;&amp; h &gt; 0 ) {
-            x = r.<a href="ntqrect.html#x">x</a>();
+<a name="x1482"></a>        if ( nextX - spacing() &gt; r.<a href="tqrect.html#right">right</a>() &amp;&amp; h &gt; 0 ) {
+            x = r.<a href="tqrect.html#x">x</a>();
             y = y + h + spacing();
             nextX = x + o-&gt;<a href="qlayoutitem.html#sizeHint">sizeHint</a>().width() + spacing();
             h = 0;
@@ -218,7 +218,7 @@ int <a name="f451"></a>SimpleFlow::doLayout( const <a href="ntqrect.html">TQRect
         x = nextX;
         h = TQMAX( h,  o-&gt;<a href="qlayoutitem.html#sizeHint">sizeHint</a>().height() );
     }
-    return y + h - r.<a href="ntqrect.html#y">y</a>();
+    return y + h - r.<a href="tqrect.html#y">y</a>();
 }
 
 <a name="x1470"></a>TQSize SimpleFlow::<a href="ntqlayout.html#minimumSize">minimumSize</a>() const
@@ -263,7 +263,7 @@ public:
         : <a href="tqwidgetitem.html">TQWidgetItem</a>( w )
     {}
 
-    void setGeometry( const <a href="ntqrect.html">TQRect</a> &amp;r )
+    void setGeometry( const <a href="tqrect.html">TQRect</a> &amp;r )
     { widget()-&gt;setGeometry( r ); }
 
 };
@@ -328,10 +328,10 @@ public:
     TQSizePolicy::ExpandData expanding() const;
 
 protected:
-    void setGeometry( const <a href="ntqrect.html">TQRect</a> &amp;rect );
+    void setGeometry( const <a href="tqrect.html">TQRect</a> &amp;rect );
 
 private:
-    void doLayout( const <a href="ntqrect.html">TQRect</a> &amp;rect, bool testonly = FALSE );
+    void doLayout( const <a href="tqrect.html">TQRect</a> &amp;rect, bool testonly = FALSE );
     void calcSize( SizeType st );
 
     <a href="tqptrlist.html">TQPtrList</a>&lt;BorderLayoutStruct&gt; list;
@@ -470,13 +470,13 @@ void <a name="f453"></a>BorderLayout::addWidget( <a href="tqwidget.html">TQWidge
     return TQLayoutIterator( new BorderLayoutIterator( &amp;list ) );
 }
 
-<a name="x1494"></a>void BorderLayout::<a href="ntqlayout.html#setGeometry">setGeometry</a>( const <a href="ntqrect.html">TQRect</a> &amp;rct )
+<a name="x1494"></a>void BorderLayout::<a href="ntqlayout.html#setGeometry">setGeometry</a>( const <a href="tqrect.html">TQRect</a> &amp;rct )
 {
     TQLayout::<a href="ntqlayout.html#setGeometry">setGeometry</a>( rct );
     doLayout( rct );
 }
 
-void <a name="f454"></a>BorderLayout::doLayout( const <a href="ntqrect.html">TQRect</a> &amp;rct, bool /*testonly*/ )
+void <a name="f454"></a>BorderLayout::doLayout( const <a href="tqrect.html">TQRect</a> &amp;rct, bool /*testonly*/ )
 {
     int ew = 0, ww = 0, nh = 0, sh = 0;
     int h = 0;
@@ -488,41 +488,41 @@ void <a name="f454"></a>BorderLayout::doLayout( const <a href="ntqrect.html">TQR
         ++it;
 
         if ( o-&gt;pos == North ) {
-<a name="x1506"></a><a name="x1505"></a><a name="x1498"></a>            o-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( rct.<a href="ntqrect.html#x">x</a>(), nh, rct.<a href="ntqrect.html#width">width</a>(), o-&gt;item-&gt;<a href="qlayoutitem.html#sizeHint">sizeHint</a>().height() ) );
+<a name="x1506"></a><a name="x1505"></a><a name="x1498"></a>            o-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( rct.<a href="tqrect.html#x">x</a>(), nh, rct.<a href="tqrect.html#width">width</a>(), o-&gt;item-&gt;<a href="qlayoutitem.html#sizeHint">sizeHint</a>().height() ) );
 <a name="x1495"></a>            nh += o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().height() + spacing();
         }
         if ( o-&gt;pos == South ) {
             o-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().x(), o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().y(),
-                                         rct.<a href="ntqrect.html#width">width</a>(), o-&gt;item-&gt;<a href="qlayoutitem.html#sizeHint">sizeHint</a>().height() ) );
+                                         rct.<a href="tqrect.html#width">width</a>(), o-&gt;item-&gt;<a href="qlayoutitem.html#sizeHint">sizeHint</a>().height() ) );
             sh += o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().height() + spacing();
-            o-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( rct.<a href="ntqrect.html#x">x</a>(), rct.<a href="ntqrect.html#y">y</a>() + rct.<a href="ntqrect.html#height">height</a>() - sh + spacing(),
+            o-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( rct.<a href="tqrect.html#x">x</a>(), rct.<a href="tqrect.html#y">y</a>() + rct.<a href="tqrect.html#height">height</a>() - sh + spacing(),
                                          o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().width(), o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().height() ) );
         }
         if ( o-&gt;pos == Center )
             center = o;
     }
 
-    h = rct.<a href="ntqrect.html#height">height</a>() - nh - sh;
+    h = rct.<a href="tqrect.html#height">height</a>() - nh - sh;
 
     it.toFirst();
     while ( ( o = it.currentStruct() ) != 0 ) {
         ++it;
 
         if ( o-&gt;pos == West ) {
-            o-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( rct.<a href="ntqrect.html#x">x</a>() + ww, nh, o-&gt;item-&gt;<a href="qlayoutitem.html#sizeHint">sizeHint</a>().width(), h ) );
+            o-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( rct.<a href="tqrect.html#x">x</a>() + ww, nh, o-&gt;item-&gt;<a href="qlayoutitem.html#sizeHint">sizeHint</a>().width(), h ) );
             ww += o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().width() + spacing();
         }
         if ( o-&gt;pos == East ) {
             o-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().x(), o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().y(),
                                          o-&gt;item-&gt;<a href="qlayoutitem.html#sizeHint">sizeHint</a>().width(), h ) );
             ew += o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().width() + spacing();
-            o-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( rct.<a href="ntqrect.html#x">x</a>() + rct.<a href="ntqrect.html#width">width</a>() - ew + spacing(), nh,
+            o-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( rct.<a href="tqrect.html#x">x</a>() + rct.<a href="tqrect.html#width">width</a>() - ew + spacing(), nh,
                                          o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().width(), o-&gt;item-&gt;<a href="qlayoutitem.html#geometry">geometry</a>().height() ) );
         }
     }
 
     if ( center )
-        center-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( ww, nh, rct.<a href="ntqrect.html#width">width</a>() - ew - ww, h ) );
+        center-&gt;item-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>( TQRect( ww, nh, rct.<a href="tqrect.html#width">width</a>() - ew - ww, h ) );
 }
 
 void <a name="f455"></a>BorderLayout::calcSize( SizeType st )
@@ -611,7 +611,7 @@ public:
     <a href="tqsize.html">TQSize</a> sizeHint() const;
     <a href="tqsize.html">TQSize</a> minimumSize() const;
     <a href="qlayoutiterator.html">TQLayoutIterator</a> iterator();
-    void setGeometry( const <a href="ntqrect.html">TQRect</a> &amp;rect );
+    void setGeometry( const <a href="tqrect.html">TQRect</a> &amp;rect );
 
 private:
     <a href="tqptrlist.html">TQPtrList</a>&lt;TQLayoutItem&gt; list;
@@ -684,7 +684,7 @@ CardLayout::~CardLayout()
 <a name="x1518"></a>    list.<a href="tqptrlist.html#append">append</a>( item );
 }
 
-<a name="x1514"></a>void CardLayout::<a href="ntqlayout.html#setGeometry">setGeometry</a>( const <a href="ntqrect.html">TQRect</a> &amp;rct )
+<a name="x1514"></a>void CardLayout::<a href="ntqlayout.html#setGeometry">setGeometry</a>( const <a href="tqrect.html">TQRect</a> &amp;rct )
 {
     TQLayout::<a href="ntqlayout.html#setGeometry">setGeometry</a>( rct );
 
@@ -696,12 +696,12 @@ CardLayout::~CardLayout()
 
     int i = 0;
 
-    int w = rct.<a href="ntqrect.html#width">width</a>() - ( list.<a href="tqptrlist.html#count">count</a>() - 1 ) * spacing();
-    int h = rct.<a href="ntqrect.html#height">height</a>() - ( list.<a href="tqptrlist.html#count">count</a>() - 1 ) * spacing();
+    int w = rct.<a href="tqrect.html#width">width</a>() - ( list.<a href="tqptrlist.html#count">count</a>() - 1 ) * spacing();
+    int h = rct.<a href="tqrect.html#height">height</a>() - ( list.<a href="tqptrlist.html#count">count</a>() - 1 ) * spacing();
 
 <a name="x1523"></a>    while ( ( o=it.<a href="tqptrlistiterator.html#current">current</a>() ) != 0 ) {
         ++it;
-        <a href="ntqrect.html">TQRect</a> geom( rct.<a href="ntqrect.html#x">x</a>() + i * spacing(), rct.<a href="ntqrect.html#y">y</a>() + i * spacing(),
+        <a href="tqrect.html">TQRect</a> geom( rct.<a href="tqrect.html#x">x</a>() + i * spacing(), rct.<a href="tqrect.html#y">y</a>() + i * spacing(),
                     w, h  );
 <a name="x1516"></a>        o-&gt;<a href="qlayoutitem.html#setGeometry">setGeometry</a>(  geom  );
         ++i;

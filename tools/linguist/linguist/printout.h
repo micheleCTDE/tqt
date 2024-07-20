@@ -37,7 +37,7 @@
 #include <tqfont.h>
 #include <tqpaintdevicemetrics.h>
 #include <tqpainter.h>
-#include <ntqrect.h>
+#include <tqrect.h>
 #include <tqvaluelist.h>
 #include <tqdatetime.h>
 

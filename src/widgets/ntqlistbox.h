@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqscrollview.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #endif // QT_H
 
 #ifndef TQT_NO_LISTBOX

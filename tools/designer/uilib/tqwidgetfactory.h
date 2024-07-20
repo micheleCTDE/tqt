@@ -38,7 +38,7 @@
 #include <tqstring.h>
 #include <tqptrlist.h>
 #include <tqimage.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqvaluelist.h>
 #include <tqmap.h>
 #include <tqaction.h>

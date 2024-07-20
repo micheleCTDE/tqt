@@ -35,7 +35,7 @@
 #define MARKERWIDGET_H
 
 #include <tqwidget.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 
 class ViewManager;
 class TQTextParagraph;

@@ -50,7 +50,7 @@
 #include <ntqlabel.h>
 #include <ntqlineedit.h>
 #include <ntqmessagebox.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <ntqprogressbar.h>
 #include <tqptrlist.h>
 #include <tqptrstack.h>

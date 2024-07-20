@@ -34,11 +34,11 @@
 #include "styledbutton.h"
 
 #include <tqcolordialog.h>
-#include <ntqpalette.h>
+#include <tqpalette.h>
 #include <ntqlabel.h>
 #include <tqpainter.h>
 #include <tqimage.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <ntqapplication.h>
 #include <tqdragobject.h>
 #include <tqstyle.h>

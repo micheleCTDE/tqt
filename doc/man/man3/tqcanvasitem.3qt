@@ -132,10 +132,10 @@ Inherited by TQCanvasSprite, TQCanvasPolygonalItem, and TQCanvasText.
 .BI "virtual int \fBrtti\fR () const"
 .br
 .ti -1c
-.BI "virtual QRect \fBboundingRect\fR () const = 0"
+.BI "virtual TQRect \fBboundingRect\fR () const = 0"
 .br
 .ti -1c
-.BI "virtual QRect \fBboundingRectAdvanced\fR () const"
+.BI "virtual TQRect \fBboundingRectAdvanced\fR () const"
 .br
 .ti -1c
 .BI "TQCanvas * \fBcanvas\fR () const"
@@ -218,13 +218,13 @@ Reimplemented in TQCanvasSprite.
 Returns TRUE if the canvas item is in motion; otherwise returns FALSE.
 .PP
 See also setVelocity() and setAnimated().
-.SH "QRect TQCanvasItem::boundingRect () const\fC [pure virtual]\fR"
+.SH "TQRect TQCanvasItem::boundingRect () const\fC [pure virtual]\fR"
 Returns the bounding rectangle in pixels that the canvas item covers.
 .PP
 See also boundingRectAdvanced().
 .PP
 Reimplemented in TQCanvasSprite, TQCanvasPolygonalItem, and TQCanvasText.
-.SH "QRect TQCanvasItem::boundingRectAdvanced () const\fC [virtual]\fR"
+.SH "TQRect TQCanvasItem::boundingRectAdvanced () const\fC [virtual]\fR"
 Returns the bounding rectangle of pixels that the canvas item \fIwill\fR cover after advance(1) is called.
 .PP
 See also boundingRect().

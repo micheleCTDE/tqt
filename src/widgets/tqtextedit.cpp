@@ -49,9 +49,9 @@
 
 #include "../kernel/qrichtext_p.h"
 #include "tqpainter.h"
-#include "ntqpen.h"
+#include "tqpen.h"
 #include "tqbrush.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqfont.h"
 #include "tqcolor.h"
 #include "tqstyle.h"

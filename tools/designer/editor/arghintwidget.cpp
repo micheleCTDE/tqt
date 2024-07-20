@@ -36,7 +36,7 @@
 #include <ntqlabel.h>
 #include <ntqlayout.h>
 #include <tqpainter.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 
 static const char * left_xpm[] = {
 "16 16 3 1",

@@ -40,7 +40,7 @@
 #ifndef QT_H
 #include "tqstring.h"
 #include "ntqnamespace.h"
-#include "ntqrect.h"
+#include "tqrect.h"
 #endif // QT_H
 
 class TQTextEngine;

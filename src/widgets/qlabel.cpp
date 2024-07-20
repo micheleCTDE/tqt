@@ -46,7 +46,7 @@
 #include "tqmovie.h"
 #include "tqimage.h"
 #include "tqbitmap.h"
-#include "ntqpicture.h"
+#include "tqpicture.h"
 #include "ntqapplication.h"
 #include "ntqsimplerichtext.h"
 #include "tqstylesheet.h"

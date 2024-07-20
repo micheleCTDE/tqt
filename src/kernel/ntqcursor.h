@@ -42,7 +42,7 @@
 #define TQCURSOR_H
 
 #ifndef QT_H
-#include "ntqpoint.h"
+#include "tqpoint.h"
 #include "ntqshared.h"
 #endif // QT_H
 

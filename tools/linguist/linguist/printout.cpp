@@ -33,7 +33,7 @@
 
 #include "printout.h"
 
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <tqfontmetrics.h>
 
 PrintOut::PrintOut( TQPrinter *printer )

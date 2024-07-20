@@ -13,7 +13,7 @@
 // distribution.
 //
 
-#include <ntqgl.h>
+#include <tqgl.h>
 #include <ntqapplication.h>
 #include <math.h>
 

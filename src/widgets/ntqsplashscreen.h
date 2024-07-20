@@ -40,7 +40,7 @@
 #define TQSPLASHSCREEN_H
 
 #ifndef QT_H
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqwidget.h"
 #endif // QT_H
 

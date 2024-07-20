@@ -12,7 +12,7 @@
 #include <tqpopupmenu.h>
 #include <ntqapplication.h>
 #include <ntqmessagebox.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqpainter.h>
 
 /* XPM */

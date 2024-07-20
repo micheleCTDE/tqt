@@ -23,7 +23,7 @@
 #include <tqpopupmenu.h>
 #include <ntqapplication.h>
 #include <ntqkeycode.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqimage.h>
 #include <tqpainter.h>
 #include "globjwin.h"

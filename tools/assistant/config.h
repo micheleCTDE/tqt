@@ -38,7 +38,7 @@
 
 #include <tqstring.h>
 #include <tqstringlist.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqmap.h>
 
 class Profile;

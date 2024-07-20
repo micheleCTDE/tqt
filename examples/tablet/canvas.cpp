@@ -12,7 +12,7 @@
 #include <ntqapplication.h>
 #include <tqpainter.h>
 #include <ntqevent.h>
-#include <ntqrect.h>
+#include <tqrect.h>
 
 const bool no_writing = FALSE;
 

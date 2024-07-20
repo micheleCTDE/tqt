@@ -78,7 +78,7 @@ Implementation:
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
 #include &lt;<a href="tqbuffer-h.html">tqbuffer.h</a>&gt;
-#include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
+#include &lt;<a href="tqpixmap-h.html">tqpixmap.h</a>&gt;
 #include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="tqptrlist-h.html">tqptrlist.h</a>&gt;
@@ -169,7 +169,7 @@ private:
     <a href="tqpopupmenu.html">TQPopupMenu</a>* stylemenu;
     int pieRotationTimer;
     int pieRotation;
-    <a href="ntqpixmap.html">TQPixmap</a> pm;
+    <a href="tqpixmap.html">TQPixmap</a> pm;
 
 private slots:
     void setStyleFromMenu(int id);
@@ -362,8 +362,8 @@ void <a name="f567"></a>Graph::paintPie(TQPaintEvent* event)
     const int xd = w - w/5;
     const int yd = h - h/5;
 
-<a name="x2766"></a>    pm.<a href="ntqpixmap.html#resize">resize</a>(<a href="tqwidget.html#width">width</a>(),height());
-<a name="x2765"></a>    pm.<a href="ntqpixmap.html#fill">fill</a>(<a href="tqwidget.html#backgroundColor">backgroundColor</a>());
+<a name="x2766"></a>    pm.<a href="tqpixmap.html#resize">resize</a>(<a href="tqwidget.html#width">width</a>(),height());
+<a name="x2765"></a>    pm.<a href="tqpixmap.html#fill">fill</a>(<a href="tqwidget.html#backgroundColor">backgroundColor</a>());
     <a href="tqpainter.html">TQPainter</a> p(&amp;pm);
 <a name="x2763"></a>    p.<a href="tqpainter.html#setFont">setFont</a>(<a href="tqwidget.html#font">font</a>());
 

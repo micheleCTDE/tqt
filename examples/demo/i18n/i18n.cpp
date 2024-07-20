@@ -10,7 +10,7 @@
 #include <tqmenubar.h>
 #include <tqtoolbar.h>
 #include <tqtoolbutton.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqiconset.h>
 #include <ntqapplication.h>
 #include <tqwidgetlist.h>

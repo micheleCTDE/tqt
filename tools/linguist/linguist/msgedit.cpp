@@ -48,7 +48,7 @@
 #include <ntqlabel.h>
 #include <ntqlayout.h>
 #include <tqtextedit.h>
-#include <ntqpalette.h>
+#include <tqpalette.h>
 #include <ntqpushbutton.h>
 #include <tqstring.h>
 #include <tqtextview.h>

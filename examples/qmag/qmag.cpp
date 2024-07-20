@@ -9,7 +9,7 @@
 
 #include <ntqcombobox.h>
 #include <ntqpushbutton.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqimage.h>
 #include <ntqlabel.h>
 #include <tqfiledialog.h>
@@ -17,7 +17,7 @@
 
 #include <ntqapplication.h>
 #include <tqpainter.h>
-#include <ntqwmatrix.h>
+#include <tqwmatrix.h>
 
 
 class MagWidget : public TQWidget

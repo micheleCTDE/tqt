@@ -12,7 +12,7 @@
 
 #include <tqfiledialog.h>
 #include <tqstrlist.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 
 class ImageIconProvider : public TQFileIconProvider
 {

@@ -39,7 +39,7 @@
 #include <tqobjectlist.h>
 #include <tqpainter.h>
 #include <tqpopupmenu.h>
-#include <ntqrect.h>
+#include <tqrect.h>
 #include <tqsize.h>
 #include <tqstyle.h>
 #include <tqtimer.h>

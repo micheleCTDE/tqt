@@ -172,16 +172,16 @@ body { background: #ffffff; color: black; }
         }
         color = TQColorDialog::<a href="tqcolordialog.html#getColor">getColor</a>( color, this );
         if ( color.<a href="tqcolor.html#isValid">isValid</a>() ) {
-            <a href="ntqpixmap.html">TQPixmap</a> pixmap( 80, 10 );
-            pixmap.<a href="ntqpixmap.html#fill">fill</a>( color );
+            <a href="tqpixmap.html">TQPixmap</a> pixmap( 80, 10 );
+            pixmap.<a href="tqpixmap.html#fill">fill</a>( color );
             ColorNameForm *colorForm = new ColorNameForm( this, "color", TRUE );
             colorForm-&gt;setColors( m_colors );
             colorForm-&gt;colorLabel-&gt;setPixmap( pixmap );
             if ( colorForm-&gt;exec() ) {
                 <a href="tqstring.html">TQString</a> name = colorForm-&gt;colorLineEdit-&gt;text();
                 m_colors[name] = color;
-                <a href="ntqpixmap.html">TQPixmap</a> pixmap( 22, 22 );
-                pixmap.<a href="ntqpixmap.html#fill">fill</a>( color );
+                <a href="tqpixmap.html">TQPixmap</a> pixmap( 22, 22 );
+                pixmap.<a href="tqpixmap.html#fill">fill</a>( color );
                 int row = colorTable-&gt;currentRow();
                 colorTable-&gt;insertRows( row, 1 );
                 colorTable-&gt;setText( row, COL_NAME, name );

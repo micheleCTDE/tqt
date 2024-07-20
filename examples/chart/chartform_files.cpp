@@ -4,7 +4,7 @@
 #include <tqfile.h>
 #include <tqfiledialog.h>
 #include <tqpainter.h>
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <tqstatusbar.h>
 
 

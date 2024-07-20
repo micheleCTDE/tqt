@@ -46,7 +46,7 @@
 #include "ntqapplication.h"
 #include "tqpainter.h"
 #include "ntqdrawutil.h" // for now
-#include "ntqpixmap.h" // for now
+#include "tqpixmap.h" // for now
 #include "tqwidget.h"
 #include "ntqlabel.h"
 #include "tqimage.h"

@@ -44,13 +44,13 @@
 #ifndef QT_H
 #include "ntqscrollview.h"
 #include "tqstring.h"
-#include "ntqrect.h"
-#include "ntqpoint.h"
+#include "tqrect.h"
+#include "tqpoint.h"
 #include "tqsize.h"
 #include "tqfont.h" // TQString->TQFont conversion
 #include "tqdragobject.h"
 #include "tqbitmap.h"
-#include "ntqpicture.h"
+#include "tqpicture.h"
 #endif // QT_H
 
 #ifndef TQT_NO_ICONVIEW

@@ -50,7 +50,7 @@
 #include "tqfontmetrics.h"
 #include "tqpainter.h"
 #include "tqstrlist.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "ntqapplication.h"
 #include "tqptrdict.h"
 #include "tqtimer.h"

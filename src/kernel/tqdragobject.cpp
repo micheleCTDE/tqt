@@ -48,7 +48,7 @@
 #include "tqdragobject.h"
 #include "tqtextcodec.h"
 #include "ntqapplication.h"
-#include "ntqpoint.h"
+#include "tqpoint.h"
 #include "tqwidget.h"
 #include "tqbuffer.h"
 #include "ntqgif.h"

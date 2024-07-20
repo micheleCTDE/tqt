@@ -43,10 +43,10 @@
 #ifndef TQT_NO_DIAL
 
 #include "tqpainter.h"
-#include "ntqpointarray.h"
+#include "tqpointarray.h"
 #include "tqcolor.h"
 #include "ntqapplication.h"
-#include "ntqregion.h"
+#include "tqregion.h"
 #include "tqbitmap.h"
 #include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

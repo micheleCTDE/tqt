@@ -93,7 +93,7 @@ public:
 
     void drawPrimitive( PrimitiveElement pe,
 			TQPainter *p,
-			const QRect & r,
+			const TQRect & r,
 			const TQColorGroup & cg,
 			SFlags flags = Style_Default,
 			const TQStyleOption & = TQStyleOption::Default ) const;
@@ -125,14 +125,14 @@ CustomStyle::~CustomStyle()
 
 void CustomStyle::drawPrimitive( PrimitiveElement pe,
 				 TQPainter * p,
-				 const QRect & r,
+				 const TQRect & r,
 				 const TQColorGroup & cg,
 				 SFlags flags,
 				 const TQStyleOption & opt ) const
 {
     // we are only interested in the arrows
     if (pe >= PE_ArrowUp && pe <= PE_ArrowLeft) {
-	QPointArray pa( 3 );
+	TQPointArray pa( 3 );
 	// make the arrow cover half the area it is supposed to be 
 	// painted on
 	int x = r.x();

@@ -43,8 +43,8 @@
 
 #include "ntqdrawutil.h"
 #include "tqpainter.h"
-#include "ntqpixmap.h"
-#include "ntqwmatrix.h"
+#include "tqpixmap.h"
+#include "tqwmatrix.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #include "tqmainwindow.h"

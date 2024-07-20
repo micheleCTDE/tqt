@@ -9,7 +9,7 @@
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <tqaction.h>
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <tqpainter.h>
 #include <ntqcheckbox.h>
 #include <ntqvbox.h>

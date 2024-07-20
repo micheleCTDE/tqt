@@ -38,7 +38,7 @@
 #include <ntqapplication.h>
 #include <tqserversocket.h>
 #include <tqsocket.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqptrlist.h>
 #include <tqstringlist.h>
 #include <tqdir.h>

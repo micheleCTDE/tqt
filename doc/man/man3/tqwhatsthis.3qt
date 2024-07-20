@@ -22,7 +22,7 @@ Inherits Qt.
 .BI "virtual \fB~QWhatsThis\fR ()"
 .br
 .ti -1c
-.BI "virtual TQString \fBtext\fR ( const QPoint & )"
+.BI "virtual TQString \fBtext\fR ( const TQPoint & )"
 .br
 .ti -1c
 .BI "virtual bool \fBclicked\fR ( const TQString & href )"
@@ -40,7 +40,7 @@ Inherits Qt.
 .BI "void \fBremove\fR ( TQWidget * widget )"
 .br
 .ti -1c
-.BI "TQString \fBtextFor\fR ( TQWidget * w, const QPoint & pos = QPoint ( ), bool includeParents = FALSE )"
+.BI "TQString \fBtextFor\fR ( TQWidget * w, const TQPoint & pos = TQPoint ( ), bool includeParents = FALSE )"
 .br
 .ti -1c
 .BI "TQToolButton * \fBwhatsThisButton\fR ( TQWidget * parent )"
@@ -52,10 +52,10 @@ Inherits Qt.
 .BI "bool \fBinWhatsThisMode\fR ()"
 .br
 .ti -1c
-.BI "void \fBleaveWhatsThisMode\fR ( const TQString & text = TQString::null, const QPoint & pos = QCursor::pos ( ), TQWidget * w = 0 )"
+.BI "void \fBleaveWhatsThisMode\fR ( const TQString & text = TQString::null, const TQPoint & pos = QCursor::pos ( ), TQWidget * w = 0 )"
 .br
 .ti -1c
-.BI "void \fBdisplay\fR ( const TQString & text, const QPoint & pos = QCursor::pos ( ), TQWidget * w = 0 )"
+.BI "void \fBdisplay\fR ( const TQString & text, const TQPoint & pos = QCursor::pos ( ), TQWidget * w = 0 )"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -128,7 +128,7 @@ This virtual function is called when the user clicks inside the" What's this?" w
 If the function returns TRUE (the default), the "What's this?" window is closed, otherwise it remains visible.
 .PP
 The default implementation ignores \fIhref\fR and returns TRUE.
-.SH "void QWhatsThis::display ( const TQString & text, const QPoint & pos = QCursor::pos ( ), TQWidget * w = 0 )\fC [static]\fR"
+.SH "void QWhatsThis::display ( const TQString & text, const TQPoint & pos = QCursor::pos ( ), TQWidget * w = 0 )\fC [static]\fR"
 Display \fItext\fR in a help window at the global screen position \fIpos\fR.
 .PP
 If widget \fIw\fR is not 0 and has its own dedicated QWhatsThis object, this object will receive clicked() messages when the user clicks on hyperlinks inside the help text.
@@ -146,7 +146,7 @@ See also inWhatsThisMode() and leaveWhatsThisMode().
 Returns TRUE if the application is in "What's this?" mode; otherwise returns FALSE.
 .PP
 See also enterWhatsThisMode() and leaveWhatsThisMode().
-.SH "void QWhatsThis::leaveWhatsThisMode ( const TQString & text = TQString::null, const QPoint & pos = QCursor::pos ( ), TQWidget * w = 0 )\fC [static]\fR"
+.SH "void QWhatsThis::leaveWhatsThisMode ( const TQString & text = TQString::null, const TQPoint & pos = QCursor::pos ( ), TQWidget * w = 0 )\fC [static]\fR"
 Leaves "What's this?" question mode.
 .PP
 This function is used internally by widgets that support TQWidget::customWhatsThis(); applications do not usually call it. An example of such a widget is TQPopupMenu: menus still work normally in "What's this?" mode but also provide help texts for individual menu items.
@@ -160,11 +160,11 @@ Removes the "What's this?" help associated with the \fIwidget\fR. This happens a
 See also add().
 .SH "void QWhatsThis::setFont ( const TQFont & font )\fC [static]\fR"
 Sets the font for all "What's this?" helps to \fIfont\fR.
-.SH "TQString QWhatsThis::text ( const QPoint & )\fC [virtual]\fR"
+.SH "TQString QWhatsThis::text ( const TQPoint & )\fC [virtual]\fR"
 This virtual function returns the text for position \fIp\fR in the widget that this "What's this?" object documents. If there is no" What's this?" text for the position, TQString::null is returned.
 .PP
 The default implementation returns TQString::null.
-.SH "TQString QWhatsThis::textFor ( TQWidget * w, const QPoint & pos = QPoint ( ), bool includeParents = FALSE )\fC [static]\fR"
+.SH "TQString QWhatsThis::textFor ( TQWidget * w, const TQPoint & pos = TQPoint ( ), bool includeParents = FALSE )\fC [static]\fR"
 Returns the what's this text for widget \fIw\fR or TQString::null if there is no "What's this?" help for the widget. \fIpos\fR contains the mouse position; this is useful, for example, if you've subclassed to make the text that is displayed position dependent.
 .PP
 If \fIincludeParents\fR is TRUE, parent widgets are taken into consideration as well when looking for what's this help text.

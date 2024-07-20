@@ -12,9 +12,9 @@
 #include <tqdir.h>
 #include <tqfile.h>
 #include <tqfileinfo.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <ntqevent.h>
-#include <ntqpoint.h>
+#include <tqpoint.h>
 #include <ntqmessagebox.h>
 #include <tqdragobject.h>
 #include <tqmime.h>

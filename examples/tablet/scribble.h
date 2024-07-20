@@ -11,12 +11,12 @@
 #define SCRIBBLE_H
 
 #include <tqmainwindow.h>
-#include <ntqpen.h>
-#include <ntqpoint.h>
-#include <ntqpixmap.h>
+#include <tqpen.h>
+#include <tqpoint.h>
+#include <tqpixmap.h>
 #include <tqwidget.h>
 #include <tqstring.h>
-#include <ntqpointarray.h>
+#include <tqpointarray.h>
 
 class TQMouseEvent;
 class TQResizeEvent;

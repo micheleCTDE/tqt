@@ -73,7 +73,7 @@
 #include <tqwidget.h>
 #include <tqobjectlist.h>
 #include <ntqcursor.h>
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <tqfile.h>
 #include <tqpainter.h>
 

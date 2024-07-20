@@ -10,7 +10,7 @@
 #include <tqiconview.h>
 #include <ntqapplication.h>
 #include <tqdragobject.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqiconset.h>
 
 #include <tqmime.h>

@@ -83,7 +83,7 @@ appearing as separate menu options and toolbar buttons.
 by default, only one of the actions in the group is ever active at any
 one time. We then connect the group's <a href="#selected">selected</a>() signal to our
 textAlign() slot.
-<p> <pre>    <a name="x2113"></a>    actionAlignLeft = new <a href="tqaction.html">TQAction</a>( TQPixmap::<a href="ntqpixmap.html#fromMimeSource">fromMimeSource</a>( "textleft.xpm" ), tr( "&amp;Left" ), CTRL + Key_L, grp, "textLeft" );
+<p> <pre>    <a name="x2113"></a>    actionAlignLeft = new <a href="tqaction.html">TQAction</a>( TQPixmap::<a href="tqpixmap.html#fromMimeSource">fromMimeSource</a>( "textleft.xpm" ), tr( "&amp;Left" ), CTRL + Key_L, grp, "textLeft" );
     <a name="x2111"></a>    actionAlignLeft-&gt;<a href="tqaction.html#setToggleAction">setToggleAction</a>( TRUE );
 </pre>
 <p> We create a left align action, add it to the toolbar and the menu

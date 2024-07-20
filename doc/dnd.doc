@@ -180,7 +180,7 @@ void MyWidget::load()
 \endcode
 Note how the TQDragObject subclass is called "MyCadDrag", not
 "MyDxfDrag": because in the future you might extend it to provide
-DXF, DWG, SVF, WMF, or even QPicture data to other applications.
+DXF, DWG, SVF, WMF, or even TQPicture data to other applications.
 
 \section1 Drag and Drop Actions
 
@@ -321,7 +321,7 @@ void MyWidget::dragMoveEvent(TQDragMoveEvent* event)
     if ( TQTextDrag::canDecode(event) ) {
 	MyCadItem* item = findMyItemAt(event->pos());
 	if ( item ) {
-	    QRect r = item->areaRelativeToMeClippedByAnythingInTheWay();
+	    TQRect r = item->areaRelativeToMeClippedByAnythingInTheWay();
 	    if ( item->type() == MyTextType )
 		event->accept( r );
 	    else

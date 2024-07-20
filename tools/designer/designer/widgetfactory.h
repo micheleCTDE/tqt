@@ -39,7 +39,7 @@
 #include <tqstring.h>
 #include <tqintdict.h>
 #include <ntqtabwidget.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqsize.h>
 #include <tqpainter.h>
 #include <ntqevent.h>

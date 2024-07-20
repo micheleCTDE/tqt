@@ -47,7 +47,7 @@
 #include "ntqapplication.h"
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "ntqpushbutton.h"
 #include "ntqtabbar.h"
 #include "ntqtabwidget.h"
@@ -70,7 +70,7 @@
 #include "ntqlistbox.h"
 #include "private/qdialogbuttons_p.h"
 #include <limits.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include "../widgets/qtitlebar_p.h"
 #include <tqtoolbox.h>
 

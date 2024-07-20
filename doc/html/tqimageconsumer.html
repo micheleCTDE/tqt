@@ -64,7 +64,7 @@ implementing a web browser with your own image loaders.
 <p> <p>See also <a href="tqimagedecoder.html">TQImageDecoder</a>, <a href="graphics.html">Graphics Classes</a>, <a href="images.html">Image Processing Classes</a>, and <a href="multimedia.html">Multimedia Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn>void <a name="changed"></a>TQImageConsumer::changed ( const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp; )<tt> [pure virtual]</tt>
+<h3 class=fn>void <a name="changed"></a>TQImageConsumer::changed ( const&nbsp;<a href="tqrect.html">TQRect</a>&nbsp;&amp; )<tt> [pure virtual]</tt>
 </h3>
 
 <p> Called when the given area of the image has changed.
@@ -85,7 +85,7 @@ displayed.
 <p> The decoder will not make any further changes to the image until
 the next call to <a href="tqimageformat.html#decode">TQImageFormat::decode</a>().
 
-<h3 class=fn>void <a name="frameDone-2"></a>TQImageConsumer::frameDone ( const&nbsp;<a href="ntqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;offset, const&nbsp;<a href="ntqrect.html">TQRect</a>&nbsp;&amp;&nbsp;rect )<tt> [pure virtual]</tt>
+<h3 class=fn>void <a name="frameDone-2"></a>TQImageConsumer::frameDone ( const&nbsp;<a href="tqpoint.html">TQPoint</a>&nbsp;&amp;&nbsp;offset, const&nbsp;<a href="tqrect.html">TQRect</a>&nbsp;&amp;&nbsp;rect )<tt> [pure virtual]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> One of the two <a href="#frameDone">frameDone</a>() functions will be called when a frame

@@ -42,7 +42,7 @@
 #ifndef QT_H
 #include "tqobject.h"
 #include <private/qcom_p.h>
-#include "ntqrect.h"
+#include "tqrect.h"
 #include "ntqguardedptr.h"
 #include "tqmemarray.h"
 #endif // QT_H

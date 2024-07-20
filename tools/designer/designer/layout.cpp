@@ -39,7 +39,7 @@
 #include <ntqlayout.h>
 #include <ntqevent.h>
 #include <tqpainter.h>
-#include <ntqpen.h>
+#include <tqpen.h>
 #include <tqbitmap.h>
 #include <ntqsplitter.h>
 #include <tqvaluevector.h>

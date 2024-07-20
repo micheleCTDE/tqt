@@ -25,10 +25,10 @@ Inherits TQCanvasPolygonalItem.
 .BI "void \fBsetPoints\fR ( int xa, int ya, int xb, int yb )"
 .br
 .ti -1c
-.BI "QPoint \fBstartPoint\fR () const"
+.BI "TQPoint \fBstartPoint\fR () const"
 .br
 .ti -1c
-.BI "QPoint \fBendPoint\fR () const"
+.BI "TQPoint \fBendPoint\fR () const"
 .br
 .ti -1c
 .BI "virtual int \fBrtti\fR () const"
@@ -49,7 +49,7 @@ Constructs a line from (0,0) to (0,0) on \fIcanvas\fR.
 See also setPoints().
 .SH "TQCanvasLine::~TQCanvasLine ()"
 Destroys the line.
-.SH "QPoint TQCanvasLine::endPoint () const"
+.SH "TQPoint TQCanvasLine::endPoint () const"
 Returns the end point of the line.
 .PP
 See also setPoints() and startPoint().
@@ -63,7 +63,7 @@ Reimplemented from TQCanvasPolygonalItem.
 Sets the line's start point to (\fIxa\fR, \fIya\fR) and its end point to (\fIxb\fR, \fIyb\fR).
 .PP
 Example: canvas/canvas.cpp.
-.SH "QPoint TQCanvasLine::startPoint () const"
+.SH "TQPoint TQCanvasLine::startPoint () const"
 Returns the start point of the line.
 .PP
 See also setPoints() and endPoint().

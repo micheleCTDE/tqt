@@ -89,7 +89,7 @@ private:
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="tqtimer-h.html">tqtimer.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
-#include &lt;<a href="qpixmap-h.html">ntqpixmap.h</a>&gt;
+#include &lt;<a href="tqpixmap-h.html">tqpixmap.h</a>&gt;
 
 
 /*
@@ -155,8 +155,8 @@ void Hello::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpainte
     int pmy = <a href="tqwidget.html#height">height</a>()/2 - h/2;
 
     // 2: Create the pixmap and fill it with the widget's background
-    <a href="ntqpixmap.html">TQPixmap</a> pm( w, h );
-<a name="x1638"></a>    pm.<a href="ntqpixmap.html#fill">fill</a>( this, pmx, pmy );
+    <a href="tqpixmap.html">TQPixmap</a> pm( w, h );
+<a name="x1638"></a>    pm.<a href="tqpixmap.html#fill">fill</a>( this, pmx, pmy );
 
     // 3: Paint the pixmap. Cool wave effect
     <a href="tqpainter.html">TQPainter</a> p;

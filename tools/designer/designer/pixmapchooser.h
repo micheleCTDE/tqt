@@ -36,7 +36,7 @@
 
 #include <tqfiledialog.h>
 #include <ntqscrollview.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqurl.h>
 
 class FormWindow;

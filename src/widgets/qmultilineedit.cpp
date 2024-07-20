@@ -44,7 +44,7 @@
 #include "ntqscrollbar.h"
 #include "ntqcursor.h"
 #include "tqclipboard.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqregexp.h"
 #include "ntqapplication.h"
 #include "tqdragobject.h"

@@ -47,7 +47,7 @@
 #include "tqbitmap.h"
 #include "ntqlineedit.h"
 #include "ntqvalidator.h"
-#include "ntqpixmapcache.h"
+#include "tqpixmapcache.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

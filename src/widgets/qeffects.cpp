@@ -42,7 +42,7 @@
 #ifndef TQT_NO_EFFECTS
 #include "tqwidget.h"
 #include "qeffects_p.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqimage.h"
 #include "tqtimer.h"
 #include "tqdatetime.h"

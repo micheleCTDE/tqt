@@ -10,7 +10,7 @@
 #include "application.h"
 
 #include <tqimage.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqtoolbar.h>
 #include <tqtoolbutton.h>
 #include <tqpopupmenu.h>
@@ -20,7 +20,7 @@
 #include <tqfiledialog.h>
 #include <tqstatusbar.h>
 #include <ntqmessagebox.h>
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <ntqapplication.h>
 #include <ntqaccel.h>
 #include <tqtextstream.h>

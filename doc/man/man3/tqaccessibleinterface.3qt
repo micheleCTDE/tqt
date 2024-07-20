@@ -33,7 +33,7 @@ Inherited by QAccessibleObject.
 .BI "virtual int \fBcontrolAt\fR ( int x, int y ) const = 0"
 .br
 .ti -1c
-.BI "virtual QRect \fBrect\fR ( int control ) const = 0"
+.BI "virtual TQRect \fBrect\fR ( int control ) const = 0"
 .br
 .ti -1c
 .BI "virtual int \fBnavigate\fR ( NavDirection direction, int startControl ) const = 0"
@@ -107,7 +107,7 @@ Sets \fIiface\fR to point to the implementation of the QAccessibleInterface for 
 All objects provide this information.
 .PP
 See also queryChild().
-.SH "QRect QAccessibleInterface::rect ( int control ) const\fC [pure virtual]\fR"
+.SH "TQRect QAccessibleInterface::rect ( int control ) const\fC [pure virtual]\fR"
 Returns the location of the child specified with \fIcontrol\fR in screen coordinates. This function returns the location of the object itself if \fIcontrol\fR is 0.
 .PP
 All visual objects provide this information.

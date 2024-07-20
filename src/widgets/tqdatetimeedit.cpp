@@ -46,7 +46,7 @@
 #include "../kernel/qrichtext_p.h"
 #include "ntqrangecontrol.h"
 #include "ntqapplication.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "ntqapplication.h"
 #include "tqvaluelist.h"
 #include "tqstring.h"

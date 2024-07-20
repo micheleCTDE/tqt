@@ -5,8 +5,8 @@
 #include <ntqconnection.h>
 #include <ntqguardedptr.h>
 #include <tqobject.h>
-#include <ntqpoint.h>
-#include <ntqrect.h>
+#include <tqpoint.h>
+#include <tqrect.h>
 #include <tqsignalslotimp.h>
 #include <tqwidget.h>
 #include <tqhttp.h>

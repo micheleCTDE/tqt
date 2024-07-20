@@ -16,28 +16,28 @@ Inherits QListBoxItem.
 .SS "Public Members"
 .in +1c
 .ti -1c
-.BI "\fBQListBoxPixmap\fR ( QListBox * listbox, const QPixmap & pixmap )"
+.BI "\fBQListBoxPixmap\fR ( QListBox * listbox, const TQPixmap & pixmap )"
 .br
 .ti -1c
-.BI "\fBQListBoxPixmap\fR ( const QPixmap & pixmap )"
+.BI "\fBQListBoxPixmap\fR ( const TQPixmap & pixmap )"
 .br
 .ti -1c
-.BI "\fBQListBoxPixmap\fR ( QListBox * listbox, const QPixmap & pixmap, QListBoxItem * after )"
+.BI "\fBQListBoxPixmap\fR ( QListBox * listbox, const TQPixmap & pixmap, QListBoxItem * after )"
 .br
 .ti -1c
-.BI "\fBQListBoxPixmap\fR ( QListBox * listbox, const QPixmap & pix, const TQString & text )"
+.BI "\fBQListBoxPixmap\fR ( QListBox * listbox, const TQPixmap & pix, const TQString & text )"
 .br
 .ti -1c
-.BI "\fBQListBoxPixmap\fR ( const QPixmap & pix, const TQString & text )"
+.BI "\fBQListBoxPixmap\fR ( const TQPixmap & pix, const TQString & text )"
 .br
 .ti -1c
-.BI "\fBQListBoxPixmap\fR ( QListBox * listbox, const QPixmap & pix, const TQString & text, QListBoxItem * after )"
+.BI "\fBQListBoxPixmap\fR ( QListBox * listbox, const TQPixmap & pix, const TQString & text, QListBoxItem * after )"
 .br
 .ti -1c
 .BI "\fB~QListBoxPixmap\fR ()"
 .br
 .ti -1c
-.BI "virtual const QPixmap * \fBpixmap\fR () const"
+.BI "virtual const TQPixmap * \fBpixmap\fR () const"
 .br
 .ti -1c
 .BI "virtual int \fBheight\fR ( const QListBox * lb ) const"
@@ -59,17 +59,17 @@ Items of this class are drawn with the pixmap on the left with the optional text
 .PP
 See also QListBox, QListBoxItem, and Advanced Widgets.
 .SH MEMBER FUNCTION DOCUMENTATION
-.SH "QListBoxPixmap::QListBoxPixmap ( QListBox * listbox, const QPixmap & pixmap )"
+.SH "QListBoxPixmap::QListBoxPixmap ( QListBox * listbox, const TQPixmap & pixmap )"
 Constructs a new list box item in list box \fIlistbox\fR showing the pixmap \fIpixmap\fR.
-.SH "QListBoxPixmap::QListBoxPixmap ( const QPixmap & pixmap )"
+.SH "QListBoxPixmap::QListBoxPixmap ( const TQPixmap & pixmap )"
 Constructs a new list box item showing the pixmap \fIpixmap\fR.
-.SH "QListBoxPixmap::QListBoxPixmap ( QListBox * listbox, const QPixmap & pixmap, QListBoxItem * after )"
+.SH "QListBoxPixmap::QListBoxPixmap ( QListBox * listbox, const TQPixmap & pixmap, QListBoxItem * after )"
 Constructs a new list box item in list box \fIlistbox\fR showing the pixmap \fIpixmap\fR. The item gets inserted after the item \fIafter\fR, or at the beginning if \fIafter\fR is 0.
-.SH "QListBoxPixmap::QListBoxPixmap ( QListBox * listbox, const QPixmap & pix, const TQString & text )"
+.SH "QListBoxPixmap::QListBoxPixmap ( QListBox * listbox, const TQPixmap & pix, const TQString & text )"
 Constructs a new list box item in list box \fIlistbox\fR showing the pixmap \fIpix\fR and the text \fItext\fR.
-.SH "QListBoxPixmap::QListBoxPixmap ( const QPixmap & pix, const TQString & text )"
+.SH "QListBoxPixmap::QListBoxPixmap ( const TQPixmap & pix, const TQString & text )"
 Constructs a new list box item showing the pixmap \fIpix\fR and the text to \fItext\fR.
-.SH "QListBoxPixmap::QListBoxPixmap ( QListBox * listbox, const QPixmap & pix, const TQString & text, QListBoxItem * after )"
+.SH "QListBoxPixmap::QListBoxPixmap ( QListBox * listbox, const TQPixmap & pix, const TQString & text, QListBoxItem * after )"
 Constructs a new list box item in list box \fIlistbox\fR showing the pixmap \fIpix\fR and the string \fItext\fR. The item gets inserted after the item \fIafter\fR, or at the beginning if \fIafter\fR is 0.
 .SH "QListBoxPixmap::~QListBoxPixmap ()"
 Destroys the item.
@@ -83,7 +83,7 @@ Reimplemented from QListBoxItem.
 Draws the pixmap using \fIpainter\fR.
 .PP
 Reimplemented from QListBoxItem.
-.SH "const QPixmap * QListBoxPixmap::pixmap () const\fC [virtual]\fR"
+.SH "const TQPixmap * QListBoxPixmap::pixmap () const\fC [virtual]\fR"
 Returns the pixmap associated with the item.
 .PP
 Reimplemented from QListBoxItem.

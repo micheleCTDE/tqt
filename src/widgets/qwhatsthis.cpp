@@ -40,7 +40,7 @@
 #ifndef TQT_NO_WHATSTHIS
 #include "ntqapplication.h"
 #include "tqpaintdevicemetrics.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqpainter.h"
 #include "tqtimer.h"
 #include "tqptrdict.h"

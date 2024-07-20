@@ -25,8 +25,8 @@
 #include <tqwidgetstack.h>
 
 #include <tqpainter.h>
-#include <ntqpixmap.h>
-#include <ntqpicture.h>
+#include <tqpixmap.h>
+#include <tqpicture.h>
 
 #include <stdlib.h>
 

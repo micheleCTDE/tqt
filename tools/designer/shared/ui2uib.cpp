@@ -43,7 +43,7 @@
 #include <tqfile.h>
 #include <tqfont.h>
 #include <tqobject.h>
-#include <ntqrect.h>
+#include <tqrect.h>
 #include <tqsizepolicy.h>
 
 /*

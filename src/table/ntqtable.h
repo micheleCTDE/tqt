@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqscrollview.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqptrvector.h"
 #include "ntqheader.h"
 #include "tqmemarray.h"

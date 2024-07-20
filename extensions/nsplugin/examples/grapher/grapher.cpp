@@ -5,7 +5,7 @@
 #include <tqpainter.h>
 #include <tqtextstream.h>
 #include <tqbuffer.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqmenubar.h>
 #include <ntqpushbutton.h>
 #include <tqptrlist.h>

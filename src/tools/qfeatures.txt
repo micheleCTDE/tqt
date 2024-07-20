@@ -13,7 +13,7 @@ SeeAlso: ???
 Feature: WMATRIX
 Section: Data structures
 Requires:
-Name: QWMatrix
+Name: TQWMatrix
 SeeAlso: ???
 
 Feature: STL
@@ -549,7 +549,7 @@ SeeAlso: ???
 Feature: PICTURE
 Section: Painting
 Requires: DATASTREAM IMAGEIO
-Name: QPicture
+Name: TQPicture
 SeeAlso: ???
 
 Feature: LAYOUT

@@ -56,7 +56,7 @@
 #ifndef QT_H
 #include "tqstring.h"
 #include "tqptrlist.h"
-#include "ntqrect.h"
+#include "tqrect.h"
 #include "tqfontmetrics.h"
 #include "tqintdict.h"
 #include "tqmap.h"
@@ -68,7 +68,7 @@
 #include "tqvaluestack.h"
 #include "tqobject.h"
 #include "tqdict.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqstylesheet.h"
 #include "tqptrvector.h"
 #include "tqpainter.h"

@@ -22,7 +22,7 @@ Inherits TQDragObject.
 .BI "virtual \fB~TQIconDrag\fR ()"
 .br
 .ti -1c
-.BI "void \fBappend\fR ( const TQIconDragItem & i, const QRect & pr, const QRect & tr )"
+.BI "void \fBappend\fR ( const TQIconDragItem & i, const TQRect & pr, const TQRect & tr )"
 .br
 .ti -1c
 .BI "virtual TQByteArray \fBencodedData\fR ( const char * mime ) const"
@@ -53,7 +53,7 @@ Constructs a drag object called \fIname\fR, which is a child of \fIdragSource\fR
 Note that the drag object will be deleted when \fIdragSource\fR is deleted.
 .SH "TQIconDrag::~TQIconDrag ()\fC [virtual]\fR"
 Destructor.
-.SH "void TQIconDrag::append ( const TQIconDragItem & i, const QRect & pr, const QRect & tr )"
+.SH "void TQIconDrag::append ( const TQIconDragItem & i, const TQRect & pr, const TQRect & tr )"
 Append the TQIconDragItem, \fIi\fR, to the TQIconDrag object's list of items. You must also supply the geometry of the pixmap, \fIpr\fR, and the textual caption, \fItr\fR.
 .PP
 See also TQIconDragItem.

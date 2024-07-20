@@ -52,7 +52,7 @@
 #include "menubareditor.h"
 
 #include <tqpainter.h>
-#include <ntqpalette.h>
+#include <tqpalette.h>
 #include <ntqapplication.h>
 #include <ntqheader.h>
 #include <ntqlineedit.h>

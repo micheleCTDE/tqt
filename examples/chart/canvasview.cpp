@@ -2,7 +2,7 @@
 #include "chartform.h"
 
 #include <ntqcursor.h>
-#include <ntqpoint.h>
+#include <tqpoint.h>
 #include <tqpopupmenu.h>
 #include <tqstatusbar.h>
 

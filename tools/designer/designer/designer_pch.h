@@ -25,7 +25,7 @@
 #include <ntqmetaobject.h>
 #include <tqobjectlist.h>
 #include <tqpainter.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <ntqpushbutton.h>
 #include <ntqspinbox.h>
 #include <tqstring.h>

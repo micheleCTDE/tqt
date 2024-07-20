@@ -35,7 +35,7 @@
 
 #include <ntqapplication.h>
 #include <ntqlabel.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqtimer.h>
 #include <tqtextcodec.h>
 #include <ntqtranslator.h>

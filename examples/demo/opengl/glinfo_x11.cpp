@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <tqstringlist.h>
-#include <ntqgl.h>
+#include <tqgl.h>
 #include "glinfo.h"
 
 #include <GL/glx.h>

@@ -40,7 +40,7 @@
 
 #ifndef TQT_NO_SPINWIDGET
 
-#include "ntqrect.h"
+#include "tqrect.h"
 #include "tqtimer.h"
 #include "tqstyle.h"
 #include "tqpainter.h"

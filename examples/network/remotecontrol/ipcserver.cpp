@@ -3,7 +3,7 @@
 #include <tqsocket.h>
 #include <ntqvariant.h>
 #include <tqimage.h>
-#include <ntqpalette.h>
+#include <tqpalette.h>
 #include <ntqapplication.h>
 
 class IpcSocket : public TQSocket

@@ -48,7 +48,7 @@
 //  -------------
 //
 // This file is not part of the TQt API.  It exists for the convenience
-// of qpsprinter.cpp and qprinter_x11.cpp.
+// of qpsprinter.cpp and tqprinter_x11.cpp.
 // This header file may change from version to version without notice,
 // or even be removed.
 //
@@ -58,7 +58,7 @@
 
 
 #ifndef QT_H
-#include "ntqprinter.h"
+#include "tqprinter.h"
 #include "tqtextstream.h"
 #endif // QT_H
 

@@ -46,7 +46,7 @@
 #include "tqptrdict.h"
 #include "ntqfocusdata.h"
 #include "ntqcursor.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "ntqapplication.h"
 #include "qapplication_p.h"
 #include "tqbrush.h"

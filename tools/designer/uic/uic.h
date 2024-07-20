@@ -38,7 +38,7 @@
 #include <tqstringlist.h>
 #include <tqmap.h>
 #include <tqtextstream.h>
-#include <ntqpalette.h>
+#include <tqpalette.h>
 #include <ntqvariant.h>
 
 class Uic : public TQt

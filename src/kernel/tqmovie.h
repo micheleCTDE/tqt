@@ -42,7 +42,7 @@
 #define TQMOVIE_H
 
 #ifndef QT_H
-#include "ntqpixmap.h" // ### remove or keep for users' convenience?
+#include "tqpixmap.h" // ### remove or keep for users' convenience?
 #endif // QT_H
 
 #ifndef TQT_NO_MOVIE

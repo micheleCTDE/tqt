@@ -46,11 +46,11 @@
 #include "tqcolor.h"
 #include "tqfontmetrics.h"
 #include "tqfontinfo.h"
-#include "ntqregion.h"
-#include "ntqpen.h"
+#include "tqregion.h"
+#include "tqpen.h"
 #include "tqbrush.h"
-#include "ntqpointarray.h"
-#include "ntqwmatrix.h"
+#include "tqpointarray.h"
+#include "tqwmatrix.h"
 #endif // QT_H
 
 class TQTextCodec;

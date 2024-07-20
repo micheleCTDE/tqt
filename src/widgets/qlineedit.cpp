@@ -49,7 +49,7 @@
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "tqfontmetrics.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqclipboard.h"
 #include "ntqapplication.h"
 #include "ntqvalidator.h"

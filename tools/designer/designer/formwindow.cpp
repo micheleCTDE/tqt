@@ -53,7 +53,7 @@
 
 #include <ntqevent.h>
 #include <tqpainter.h>
-#include <ntqpen.h>
+#include <tqpen.h>
 #include <ntqlabel.h>
 #include <tqobjectlist.h>
 #include <tqtimer.h>
@@ -62,7 +62,7 @@
 #include <ntqspinbox.h>
 #include <tqstatusbar.h>
 #include <ntqapplication.h>
-#include <ntqpalette.h>
+#include <tqpalette.h>
 #include <ntqmessagebox.h>
 #include <tqpopupmenu.h>
 #include <tqsizegrip.h>
@@ -72,7 +72,7 @@
 #include <tqtooltip.h>
 #include <ntqfeatures.h>
 #include <ntqaccel.h>
-#include <ntqpixmapcache.h>
+#include <tqpixmapcache.h>
 #include <tqbitmap.h>
 #include <ntqsplitter.h>
 

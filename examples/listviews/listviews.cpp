@@ -11,7 +11,7 @@
 
 #include <ntqlabel.h>
 #include <tqpainter.h>
-#include <ntqpalette.h>
+#include <tqpalette.h>
 #include <tqobjectlist.h>
 #include <tqpopupmenu.h>
 #include <ntqheader.h>

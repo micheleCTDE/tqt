@@ -5,7 +5,7 @@
 #ifdef TQT_NO_IMAGEIO_PNG
 #undef TQT_NO_IMAGEIO_PNG
 #endif
-#include "../../../../src/kernel/qpngio.cpp"
+#include "../../../../src/kernel/tqpngio.cpp"
 
 class PNGFormat : public TQImageFormatPlugin
 {

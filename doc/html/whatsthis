@@ -1,5 +1,5 @@
 2D area that can contain TQCanvasItem objects. | TQCanvas
-2D transformations of a coordinate system. | QWMatrix
+2D transformations of a coordinate system. | TQWMatrix
 Abstract base class for accessing SQL databases. | TQSqlDriver
 Abstract base class for custom menu items in popup menus. | QCustomMenuItem
 Abstract base class of internal layout iterators. | QGLayoutIterator
@@ -28,12 +28,12 @@ Access to the window system clipboard. | TQClipboard
 Acts like a union for the most common TQt data types. | QVariant
 Allows waiting/waking for conditions between threads. | TQWaitCondition
 Animated canvas item on a TQCanvas. | TQCanvasSprite
-Application-global cache for pixmaps. | QPixmapCache
+Application-global cache for pixmaps. | TQPixmapCache
 Area with movable labelled icons. | TQIconView
 Array of TQCanvasPixmaps. | TQCanvasPixmapArray
 Array of bits. | TQBitArray
 Array of bytes. | TQByteArray
-Array of points. | QPointArray
+Array of points. | TQPointArray
 Asynchronous DNS lookups. | TQDns
 Base class for TQMenuBar and TQPopupMenu. | TQMenuData
 Base class for implementing TQTextEdit syntax highlighters. | QSyntaxHighlighter
@@ -48,12 +48,12 @@ Can be used to send signals for classes that don't inherit TQObject. | TQSignal
 Checkable list view items. | QCheckListItem
 Checkbox with a text label. | QCheckBox
 Checkboxes in QTables. | QCheckTableItem
-Clip region for a painter. | QRegion
+Clip region for a painter. | TQRegion
 Clock time functions. | TQTime
 Collection of nodes that can be accessed by name. | TQDomNamedNodeMap
 Collection of styles for rich text rendering and a generator of tags. | TQStyleSheet
 Collects tool tips into related groups. | TQToolTipGroup
-Color groups for each widget state. | QPalette
+Color groups for each widget state. | TQPalette
 Colors based on RGB or HSV values. | TQColor
 Column of tabbed widget items. | TQToolBox
 Combined button and popup list. | QComboBox
@@ -81,17 +81,17 @@ Converts between numbers and their string representations in various languages. 
 Corner-grip for resizing a top-level window. | TQSizeGrip
 Creates TQStyle objects. | TQStyleFactory
 Creates and manages data entry forms tied to SQL databases. | TQSqlForm
-Creates well-compressed PNG animations. | QPNGImagePacker
+Creates well-compressed PNG animations. | TQPNGImagePacker
 Data manipulation and navigation for data entry forms. | TQDataBrowser
 Date and time functions. | TQDateTime
 Date editor. | TQDateEdit
 Date functions. | TQDate
 Default implementation of all the XML handler classes. | TQXmlDefaultHandler
 Defines a Universally Unique Identifier (UUID). | QUuid
-Defines a point in the plane. | QPoint
-Defines a rectangle in the plane. | QRect
+Defines a point in the plane. | TQPoint
+Defines a rectangle in the plane. | TQRect
 Defines an interface that exposes information about accessible objects. | QAccessibleInterface
-Defines how a TQPainter should draw lines and outlines of shapes. | QPen
+Defines how a TQPainter should draw lines and outlines of shapes. | TQPen
 Defines the fill pattern of shapes drawn by a TQPainter. | TQBrush
 Defines the size of a two-dimensional object. | TQSize
 Describes a key event. | QKeyEvent
@@ -112,7 +112,7 @@ Encapsulates a database record, i.e. a set of database fields. | TQSqlRecord
 Encapsulates a drag item. | TQIconDragItem
 Encapsulates a key sequence as used by accelerators. | QKeySequence
 Encapsulates a set of database field meta data. | TQSqlRecordInfo
-Encapsulates an OpenGL rendering context. | QGLContext
+Encapsulates an OpenGL rendering context. | TQGLContext
 Encapsulates the common Look and Feel of a GUI. | QCommonStyle
 Encapsulation of a set of text styles. | TQStyleSheetItem
 Enums and static functions relating to accessibility. | QAccessible
@@ -233,9 +233,9 @@ Mouse cursor with an arbitrary shape. | QCursor
 Movable panel containing widgets such as tool buttons. | TQToolBar
 Multi-bezier splines on a TQCanvas. | TQCanvasSpline
 Namespace for TQt SQL identifiers that need to be global-like. | TQSql
-Namespace for miscellaneous identifiers in the TQt OpenGL module. | QGL
+Namespace for miscellaneous identifiers in the TQt OpenGL module. | TQGL
 Namespace for miscellaneous identifiers that need to be global-like. | Qt
-Off-screen, pixel-based paint device. | QPixmap
+Off-screen, pixel-based paint device. | TQPixmap
 On-screen view of a TQCanvas. | TQCanvasView
 One-line text editor. | QLineEdit
 Optional parameters for TQStyle functions. | TQStyleOption
@@ -244,8 +244,8 @@ Organizes QButton widgets in a group with one horizontal row. | QHButtonGroup
 Organizes QButton widgets in a vertical column. | QVButtonGroup
 Organizes a group of widgets in a vertical column. | QVGroupBox
 Organizes widgets in a group with one horizontal row. | QHGroupBox
-Paint device that paints on a printer. | QPrinter
-Paint device that records and replays TQPainter commands. | QPicture
+Paint device that paints on a printer. | TQPrinter
+Paint device that records and replays TQPainter commands. | TQPicture
 Parameters for input method events. | QIMEvent
 Parameters for loading and saving images. | TQImageIO
 Parameters that describe a Tablet event. | QTabletEvent
@@ -352,7 +352,7 @@ The base class of objects that can be painted. | TQPaintDevice
 The base class of widgets that can have a frame. | QFrame
 The basis of the Motif Extension. | QMotif
 The cell content for QTable cells. | QTableItem
-The display format of an OpenGL rendering context. | QGLFormat
+The display format of an OpenGL rendering context. | TQGLFormat
 The input data for the TQXmlReader subclasses. | TQXmlInputSource
 The look and feel of a GUI. | TQStyle
 The main factory for plugin objects. | QNPlugin
@@ -364,7 +364,7 @@ Tool tips (balloon help) for any widget or rectangular part of a widget. | TQToo
 Translator message and its properties. | QTranslatorMessage
 Tree of TQDomNodes which is not usually a complete TQDomDocument. | TQDomDocumentFragment
 URL parser and simplifies working with URLs. | TQUrl
-Used for installing custom colormaps into QGLWidgets. | QGLColormap
+Used for installing custom colormaps into TQGLWidgets. | TQGLColormap
 Used to check a string against a regular expression. | TQRegExpValidator
 Used to create SQL database connections and to provide transaction handling. | TQSqlDatabase
 Used to create editor widgets for QVariant data types. | TQEditorFactory
@@ -384,7 +384,7 @@ Vertical geometry management of its child widgets. | QVBox
 Vertical or horizontal scroll bar. | QScrollBar
 Vertical or horizontal slider. | QSlider
 Watches the lifetime of multiple TQObjects. | TQObjectCleanupHandler
-Widget for rendering OpenGL graphics. | QGLWidget
+Widget for rendering OpenGL graphics. | TQGLWidget
 Widget which can be docked inside a QDockArea or floated as a top level window on the desktop. | QDockWindow
 Workspace window that can contain decorated windows, e.g. for MDI. | TQWorkspace
 Wrapper for handling shared libraries. | QLibrary

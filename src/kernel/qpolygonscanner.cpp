@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqpolygonscanner.h"
-#include "ntqpointarray.h"
+#include "tqpointarray.h"
 #include <stdlib.h>
 
 

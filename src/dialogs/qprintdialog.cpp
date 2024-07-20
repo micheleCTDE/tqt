@@ -50,7 +50,7 @@
 #include "ntqlabel.h"
 #include "ntqlineedit.h"
 #include "ntqpushbutton.h"
-#include "ntqprinter.h"
+#include "tqprinter.h"
 #include "ntqlistview.h"
 #include "ntqlayout.h"
 #include "ntqbuttongroup.h"

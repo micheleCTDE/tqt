@@ -9,7 +9,7 @@
 
 #include "helpwindow.h"
 #include <tqstatusbar.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <tqtoolbar.h>
@@ -28,7 +28,7 @@
 #include <tqfileinfo.h>
 #include <tqfile.h>
 #include <tqdatastream.h>
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <ntqsimplerichtext.h>
 #include <tqpainter.h>
 #include <tqpaintdevicemetrics.h>

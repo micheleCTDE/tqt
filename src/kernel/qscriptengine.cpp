@@ -37,7 +37,7 @@
 #include "qscriptengine_p.h"
 
 #include "tqstring.h"
-#include "ntqrect.h"
+#include "tqrect.h"
 #include "tqfont.h"
 #include <private/qunicodetables_p.h>
 #include "tqtextengine_p.h"

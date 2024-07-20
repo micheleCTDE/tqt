@@ -379,7 +379,7 @@ you can specify a boolean member function.
 \c STORED declares whether the property's value must be remembered
 when storing an object's state. Stored makes only sense for writable
 properties. The default value is \c TRUE. Technically superfluous
-properties (like QPoint pos if QRect geometry is already a property)
+properties (like TQPoint pos if TQRect geometry is already a property)
 define this to be \c FALSE.
 
 

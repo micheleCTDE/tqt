@@ -41,7 +41,7 @@
 #include <tqimage.h>
 #include <ntqprogressdialog.h>
 #include <ntqmessagebox.h>
-#include <ntqrect.h>
+#include <tqrect.h>
 #include <tqregexp.h>
 #include <tqsizepolicy.h>
 

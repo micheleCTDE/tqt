@@ -45,7 +45,7 @@
 #include "ntqapplication.h"
 #include "qapplication_p.h"
 #include "tqdragobject.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 
 /*!
     \class TQClipboard tqclipboard.h

@@ -393,16 +393,16 @@ QFrame Class | ntqframe.html
 QFrame Member List | qframe-members.html
 TQFtp Class | tqftp.html
 TQFtp Member List | tqftp-members.html
-QGL Class | ntqgl.html
-QGL Member List | qgl-members.html
-QGLColormap Class | ntqglcolormap.html
-QGLColormap Member List | qglcolormap-members.html
-QGLContext Class | qglcontext.html
-QGLContext Member List | qglcontext-members.html
-QGLFormat Class | qglformat.html
-QGLFormat Member List | qglformat-members.html
-QGLWidget Class | qglwidget.html
-QGLWidget Member List | qglwidget-members.html
+TQGL Class | tqgl.html
+TQGL Member List | tqgl-members.html
+TQGLColormap Class | tqglcolormap.html
+TQGLColormap Member List | tqglcolormap-members.html
+TQGLContext Class | tqglcontext.html
+TQGLContext Member List | tqglcontext-members.html
+TQGLFormat Class | tqglformat.html
+TQGLFormat Member List | tqglformat-members.html
+TQGLWidget Class | tqglwidget.html
+TQGLWidget Member List | tqglwidget-members.html
 QGLayoutIterator Class | qglayoutiterator.html
 QGLayoutIterator Member List | qglayoutiterator-members.html
 TQGb18030Codec Class | tqgb18030codec.html
@@ -603,8 +603,8 @@ TQObjectList Class | tqobjectlist.html
 TQObjectList Member List | tqobjectlist-members.html
 TQObjectListIterator Class | tqobjectlistiterator.html
 TQObjectListIterator Member List | tqobjectlistiterator-members.html
-QPNGImagePacker Class | qpngimagepacker.html
-QPNGImagePacker Member List | qpngimagepacker-members.html
+TQPNGImagePacker Class | tqpngimagepacker.html
+TQPNGImagePacker Member List | tqpngimagepacker-members.html
 TQPaintDevice Class | tqpaintdevice.html
 TQPaintDevice Member List | tqpaintdevice-members.html
 TQPaintDeviceMetrics Class | tqpaintdevicemetrics.html
@@ -615,26 +615,26 @@ TQPainter Class | tqpainter.html
 TQPainter Member List | tqpainter-members.html
 TQPair Class | tqpair.html
 TQPair Member List | tqpair-members.html
-QPalette Class | ntqpalette.html
-QPalette Member List | qpalette-members.html
-QPen Class | ntqpen.html
-QPen Member List | qpen-members.html
-QPicture Class | ntqpicture.html
-QPicture Member List | qpicture-members.html
-QPixmap Class | ntqpixmap.html
-QPixmap Member List | qpixmap-members.html
-QPixmapCache Class | ntqpixmapcache.html
-QPixmapCache Member List | qpixmapcache-members.html
+TQPalette Class | tqpalette.html
+TQPalette Member List | tqpalette-members.html
+TQPen Class | tqpen.html
+TQPen Member List | tqpen-members.html
+TQPicture Class | tqpicture.html
+TQPicture Member List | tqpicture-members.html
+TQPixmap Class | tqpixmap.html
+TQPixmap Member List | tqpixmap-members.html
+TQPixmapCache Class | tqpixmapcache.html
+TQPixmapCache Member List | tqpixmapcache-members.html
 QPlatinumStyle Class | ntqplatinumstyle.html
 QPlatinumStyle Member List | qplatinumstyle-members.html
-QPoint Class | ntqpoint.html
-QPoint Member List | qpoint-members.html
-QPointArray Class | ntqpointarray.html
-QPointArray Member List | qpointarray-members.html
+TQPoint Class | tqpoint.html
+TQPoint Member List | tqpoint-members.html
+TQPointArray Class | tqpointarray.html
+TQPointArray Member List | tqpointarray-members.html
 TQPopupMenu Class | tqpopupmenu.html
 TQPopupMenu Member List | tqpopupmenu-members.html
-QPrinter Class | ntqprinter.html
-QPrinter Member List | qprinter-members.html
+TQPrinter Class | tqprinter.html
+TQPrinter Member List | tqprinter-members.html
 TQProcess Class | tqprocess.html
 TQProcess Examples | tqprocess-examples.html
 TQProcess Member List | tqprocess-members.html
@@ -664,14 +664,14 @@ QRadioButton Class | ntqradiobutton.html
 QRadioButton Member List | qradiobutton-members.html
 QRangeControl Class | ntqrangecontrol.html
 QRangeControl Member List | qrangecontrol-members.html
-QRect Class | ntqrect.html
-QRect Member List | qrect-members.html
+TQRect Class | tqrect.html
+TQRect Member List | tqrect-members.html
 TQRegExp Class | tqregexp.html
 TQRegExp Member List | tqregexp-members.html
 TQRegExpValidator Class | tqregexpvalidator.html
 TQRegExpValidator Member List | tqregexpvalidator-members.html
-QRegion Class | ntqregion.html
-QRegion Member List | qregion-members.html
+TQRegion Class | tqregion.html
+TQRegion Member List | tqregion-members.html
 QResizeEvent Class | qresizeevent.html
 QResizeEvent Member List | qresizeevent-members.html
 QSGIStyle Class | ntqsgistyle.html
@@ -882,8 +882,8 @@ TQValueVector Class | tqvaluevector.html
 TQValueVector Member List | tqvaluevector-members.html
 QVariant Class | ntqvariant.html
 QVariant Member List | qvariant-members.html
-QWMatrix Class | ntqwmatrix.html
-QWMatrix Member List | qwmatrix-members.html
+TQWMatrix Class | tqwmatrix.html
+TQWMatrix Member List | tqwmatrix-members.html
 TQWaitCondition Class | tqwaitcondition.html
 TQWaitCondition Member List | tqwaitcondition-members.html
 QWhatsThis Class | ntqwhatsthis.html
@@ -1135,8 +1135,8 @@ tqfontmetrics.h Include File | tqfontmetrics-h.html
 ntqframe.h Include File | qframe-h.html
 tqftp.h Include File | tqftp-h.html
 tqgb18030codec.h Include File | tqgb18030codec-h.html
-ntqgl.h Include File | qgl-h.html
-ntqglcolormap.h Include File | qglcolormap-h.html
+tqgl.h Include File | tqgl-h.html
+tqglcolormap.h Include File | tqglcolormap-h.html
 ntqglobal.h Include File | qglobal-h.html
 ntqgrid.h Include File | qgrid-h.html
 ntqgridview.h Include File | qgridview-h.html
@@ -1194,17 +1194,17 @@ tqpaintdevice.h Include File | tqpaintdevice-h.html
 tqpaintdevicemetrics.h Include File | tqpaintdevicemetrics-h.html
 tqpainter.h Include File | tqpainter-h.html
 tqpair.h Include File | tqpair-h.html
-ntqpalette.h Include File | qpalette-h.html
-ntqpen.h Include File | qpen-h.html
-ntqpicture.h Include File | qpicture-h.html
-ntqpixmap.h Include File | qpixmap-h.html
-ntqpixmapcache.h Include File | qpixmapcache-h.html
+tqpalette.h Include File | tqpalette-h.html
+tqpen.h Include File | tqpen-h.html
+tqpicture.h Include File | tqpicture-h.html
+tqpixmap.h Include File | tqpixmap-h.html
+tqpixmapcache.h Include File | tqpixmapcache-h.html
 ntqplatinumstyle.h Include File | qplatinumstyle-h.html
-ntqpngio.h Include File | qpngio-h.html
-ntqpoint.h Include File | qpoint-h.html
-ntqpointarray.h Include File | qpointarray-h.html
+tqpngio.h Include File | tqpngio-h.html
+tqpoint.h Include File | tqpoint-h.html
+tqpointarray.h Include File | tqpointarray-h.html
 tqpopupmenu.h Include File | tqpopupmenu-h.html
-ntqprinter.h Include File | qprinter-h.html
+tqprinter.h Include File | tqprinter-h.html
 tqprocess.h Include File | tqprocess-h.html
 ntqprogressbar.h Include File | qprogressbar-h.html
 ntqprogressdialog.h Include File | qprogressdialog-h.html
@@ -1217,9 +1217,9 @@ tqptrvector.h Include File | tqptrvector-h.html
 ntqpushbutton.h Include File | qpushbutton-h.html
 ntqradiobutton.h Include File | qradiobutton-h.html
 ntqrangecontrol.h Include File | qrangecontrol-h.html
-ntqrect.h Include File | qrect-h.html
+tqrect.h Include File | tqrect-h.html
 tqregexp.h Include File | tqregexp-h.html
-ntqregion.h Include File | qregion-h.html
+tqregion.h Include File | tqregion-h.html
 tqhebrewcodec.h Include File | tqhebrewcodec-h.html
 ntqscrollbar.h Include File | qscrollbar-h.html
 ntqscrollview.h Include File | qscrollview-h.html
@@ -1307,7 +1307,7 @@ tqwidgetstack.h Include File | tqwidgetstack-h.html
 ntqwindowdefs.h Include File | qwindowdefs-h.html
 ntqwindowsstyle.h Include File | qwindowsstyle-h.html
 ntqwizard.h Include File | qwizard-h.html
-ntqwmatrix.h Include File | qwmatrix-h.html
+tqwmatrix.h Include File | tqwmatrix-h.html
 tqworkspace.h Include File | tqworkspace-h.html
 tqxml.h Include File | tqxml-h.html
 qxtwidget.h Include File | qxtwidget-h.html

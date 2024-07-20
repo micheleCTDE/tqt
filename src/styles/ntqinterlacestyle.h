@@ -48,7 +48,7 @@
 
 #if !defined(TQT_NO_STYLE_INTERLACE) || defined(QT_PLUGIN)
 
-#include "ntqpalette.h"
+#include "tqpalette.h"
 
 class TQ_EXPORT TQInterlaceStyle : public TQMotifStyle
 {

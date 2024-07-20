@@ -9,7 +9,7 @@
 
 #include <tqwidget.h>
 #include <tqpainter.h>
-#include <ntqprinter.h>
+#include <tqprinter.h>
 #include <ntqpushbutton.h>
 #include <ntqradiobutton.h>
 #include <ntqbuttongroup.h>

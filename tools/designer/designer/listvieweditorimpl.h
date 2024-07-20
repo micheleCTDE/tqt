@@ -37,7 +37,7 @@
 #include "listvieweditor.h"
 
 #include <tqmap.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <tqvaluelist.h>
 
 class FormWindow;

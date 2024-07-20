@@ -43,12 +43,12 @@
 
 #ifndef QT_H
 #include "ntqscrollview.h"
-#include "ntqpixmap.h"
+#include "tqpixmap.h"
 #include "tqptrlist.h"
 #include "tqbrush.h"
-#include "ntqpen.h"
+#include "tqpen.h"
 #include "tqvaluelist.h"
-#include "ntqpointarray.h"
+#include "tqpointarray.h"
 #endif // QT_H
 
 #if !defined( TQT_MODULE_CANVAS ) || defined( QT_LICENSE_PROFESSIONAL ) || defined( QT_INTERNAL_CANVAS )

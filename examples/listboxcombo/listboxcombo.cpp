@@ -14,7 +14,7 @@
 #include <ntqhbox.h>
 #include <ntqpushbutton.h>
 #include <tqstring.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <ntqlabel.h>
 #include <tqimage.h>
 #include <tqpainter.h>

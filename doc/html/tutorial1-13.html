@@ -178,7 +178,7 @@ either hit() or miss().
 <p> Modifications in CannonField::paintEvent():
 <p> <pre>    void CannonField::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpaintevent.html">TQPaintEvent</a> *e )
     {
-    <a name="x2405"></a>    <a href="ntqrect.html">TQRect</a> updateR = e-&gt;<a href="tqpaintevent.html#rect">rect</a>();
+    <a name="x2405"></a>    <a href="tqrect.html">TQRect</a> updateR = e-&gt;<a href="tqpaintevent.html#rect">rect</a>();
         <a href="tqpainter.html">TQPainter</a> p( this );
 
         if ( gameEnded ) {
@@ -198,11 +198,11 @@ rectangle. Unfortunately, on some systems (especially X servers with
 Unicode fonts) it can take a while to load such a large font. Because
 TQt caches fonts, you will notice this only the first time the font is
 used.
-<p> <pre>    <a name="x2406"></a>    if ( updateR.<a href="ntqrect.html#intersects">intersects</a>( cannonRect() ) )
+<p> <pre>    <a name="x2406"></a>    if ( updateR.<a href="tqrect.html#intersects">intersects</a>( cannonRect() ) )
             paintCannon( &amp;p );
-        if ( isShooting() &amp;&amp; updateR.<a href="ntqrect.html#intersects">intersects</a>( shotRect() ) )
+        if ( isShooting() &amp;&amp; updateR.<a href="tqrect.html#intersects">intersects</a>( shotRect() ) )
             paintShot( &amp;p );
-        if ( !gameEnded &amp;&amp; updateR.<a href="ntqrect.html#intersects">intersects</a>( targetRect() ) )
+        if ( !gameEnded &amp;&amp; updateR.<a href="tqrect.html#intersects">intersects</a>( targetRect() ) )
             paintTarget( &amp;p );
     }
 </pre>

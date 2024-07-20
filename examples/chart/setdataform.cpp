@@ -4,7 +4,7 @@
 #include <tqcolordialog.h>
 #include <ntqcombobox.h>
 #include <ntqlayout.h>
-#include <ntqpixmap.h>
+#include <tqpixmap.h>
 #include <ntqpushbutton.h>
 #include <ntqtable.h>
 
