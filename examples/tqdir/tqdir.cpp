@@ -20,7 +20,7 @@
 #include <tqlabel.h>
 #include <ntqmultilineedit.h>
 #include <ntqheader.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <tqpainter.h>
 #include <tqpopupmenu.h>
 #include <ntqpushbutton.h>

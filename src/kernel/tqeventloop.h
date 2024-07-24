@@ -56,7 +56,7 @@ class TQSocketNotifier;
 class TQTimer;
 #ifdef TQ_WS_MAC
 struct timeval; //stdc struct
-struct TimerInfo; //internal structure (qeventloop_mac.cpp)
+struct TimerInfo; //internal structure (tqeventloop_mac.cpp)
 #endif
 
 #if defined(TQT_THREAD_SUPPORT)

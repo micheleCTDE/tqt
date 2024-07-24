@@ -38,13 +38,13 @@
 **
 **********************************************************************/
 
-#include "ntqevent.h"
+#include "tqevent.h"
 #include "ntqcursor.h"
 #include "ntqapplication.h"
 
 
 /*!
-    \class TQEvent ntqevent.h
+    \class TQEvent tqevent.h
     \brief The TQEvent class is the base class of all
     event classes. Event objects contain event parameters.
 
@@ -213,7 +213,7 @@
 
 
 /*!
-    \class TQTimerEvent ntqevent.h
+    \class TQTimerEvent tqevent.h
     \brief The TQTimerEvent class contains parameters that describe a
     timer event.
 
@@ -248,7 +248,7 @@
 
 
 /*!
-    \class TQMouseEvent ntqevent.h
+    \class TQMouseEvent tqevent.h
     \ingroup events
 
     \brief The TQMouseEvent class contains parameters that describe a mouse event.
@@ -483,7 +483,7 @@ TQt::ButtonState TQMouseEvent::stateAfter() const
 
 
 /*!
-    \class TQWheelEvent ntqevent.h
+    \class TQWheelEvent tqevent.h
     \brief The TQWheelEvent class contains parameters that describe a wheel event.
 
     \ingroup events
@@ -683,7 +683,7 @@ TQWheelEvent::TQWheelEvent( const TQPoint &pos, int delta, int state, Orientatio
 */
 
 /*!
-    \class TQKeyEvent ntqevent.h
+    \class TQKeyEvent tqevent.h
     \brief The TQKeyEvent class contains describes a key event.
 
     \ingroup events
@@ -1160,7 +1160,7 @@ TQt::ButtonState TQKeyEvent::stateAfter() const
 
 
 /*!
-    \class TQFocusEvent ntqevent.h
+    \class TQFocusEvent tqevent.h
     \brief The TQFocusEvent class contains event parameters for widget focus
     events.
 
@@ -1264,7 +1264,7 @@ void TQFocusEvent::resetReason()
 
 
 /*!
-    \class TQPaintEvent ntqevent.h
+    \class TQPaintEvent tqevent.h
     \brief The TQPaintEvent class contains event parameters for paint events.
 
     \ingroup events
@@ -1336,7 +1336,7 @@ void TQFocusEvent::resetReason()
 */
 
 /*!
-    \class TQMoveEvent ntqevent.h
+    \class TQMoveEvent tqevent.h
     \brief The TQMoveEvent class contains event parameters for move events.
 
     \ingroup events
@@ -1371,7 +1371,7 @@ void TQFocusEvent::resetReason()
 
 
 /*!
-    \class TQResizeEvent ntqevent.h
+    \class TQResizeEvent tqevent.h
     \brief The TQResizeEvent class contains event parameters for resize events.
 
     \ingroup events
@@ -1405,7 +1405,7 @@ void TQFocusEvent::resetReason()
 
 
 /*!
-    \class TQCloseEvent ntqevent.h
+    \class TQCloseEvent tqevent.h
     \brief The TQCloseEvent class contains parameters that describe a close event.
 
     \ingroup events
@@ -1507,7 +1507,7 @@ void TQFocusEvent::resetReason()
 */
 
 /*!
-   \class TQIconDragEvent ntqevent.h
+   \class TQIconDragEvent tqevent.h
    \brief The TQIconDragEvent class signals that a main icon drag has begun.
 
     \ingroup events
@@ -1562,7 +1562,7 @@ void TQFocusEvent::resetReason()
 */
 
 /*!
-    \class TQContextMenuEvent ntqevent.h
+    \class TQContextMenuEvent tqevent.h
     \brief The TQContextMenuEvent class contains parameters that describe a context menu event.
 
     \ingroup events
@@ -1774,7 +1774,7 @@ TQContextMenuEvent::TQContextMenuEvent( Reason reason, const TQPoint &pos, int s
 
 
 /*!
-    \class TQIMEvent ntqevent.h
+    \class TQIMEvent tqevent.h
     \brief The TQIMEvent class provides parameters for input method events.
 
     \ingroup events
@@ -1913,7 +1913,7 @@ TQContextMenuEvent::TQContextMenuEvent( Reason reason, const TQPoint &pos, int s
 */
 
 /*!
-    \class TQTabletEvent ntqevent.h
+    \class TQTabletEvent tqevent.h
     \brief The TQTabletEvent class contains parameters that describe a Tablet
     event.
 
@@ -2156,7 +2156,7 @@ TQTabletEvent::TQTabletEvent( Type t, const TQPoint &pos, const TQPoint &globalP
 */
 
 /*!
-    \class TQChildEvent ntqevent.h
+    \class TQChildEvent tqevent.h
     \brief The TQChildEvent class contains event parameters for child object
     events.
 
@@ -2210,7 +2210,7 @@ TQTabletEvent::TQTabletEvent( Type t, const TQPoint &pos, const TQPoint &globalP
 
 
 /*!
-    \class TQCustomEvent ntqevent.h
+    \class TQCustomEvent tqevent.h
     \brief The TQCustomEvent class provides support for custom events.
 
     \ingroup events
@@ -2463,7 +2463,7 @@ TQCustomEvent::TQCustomEvent( int type )
 
 
 /*!
-    \class TQDragEnterEvent ntqevent.h
+    \class TQDragEnterEvent tqevent.h
     \brief The TQDragEnterEvent class provides an event which is sent to the widget when a drag and drop first drags onto the widget.
 
     \ingroup events
@@ -2487,7 +2487,7 @@ TQCustomEvent::TQCustomEvent( int type )
 */
 
 /*!
-    \class TQDragLeaveEvent ntqevent.h
+    \class TQDragLeaveEvent tqevent.h
     \brief The TQDragLeaveEvent class provides an event which is sent to the widget when a drag and drop leaves the widget.
 
     \ingroup events
@@ -2510,7 +2510,7 @@ TQCustomEvent::TQCustomEvent( int type )
 */
 
 /*!
-    \class TQHideEvent ntqevent.h
+    \class TQHideEvent tqevent.h
     \brief The TQHideEvent class provides an event which is sent after a widget is hidden.
 
     \ingroup events
@@ -2535,7 +2535,7 @@ TQCustomEvent::TQCustomEvent( int type )
 */
 
 /*!
-    \class TQShowEvent ntqevent.h
+    \class TQShowEvent tqevent.h
     \brief The TQShowEvent class provides an event which is sent when a widget is shown.
 
     \ingroup events

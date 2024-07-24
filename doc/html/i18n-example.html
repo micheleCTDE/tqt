@@ -166,7 +166,7 @@ void <a name="f526"></a>MyWidget::initChoices(TQWidget* parent)
 *****************************************************************************/
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qtranslator-h.html">ntqtranslator.h</a>&gt;
+#include &lt;<a href="tqtranslator-h.html">tqtranslator.h</a>&gt;
 #include &lt;<a href="tqfileinfo-h.html">tqfileinfo.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="qcheckbox-h.html">ntqcheckbox.h</a>&gt;
@@ -244,8 +244,8 @@ MyWidget* showLang(TQString lang)
 <a name="x1932"></a>        tqApp-&gt;<a href="ntqapplication.html#removeTranslator">removeTranslator</a>( translator );
         delete translator;
     }
-    translator = new <a href="ntqtranslator.html">TQTranslator</a>( 0 );
-<a name="x1950"></a>    translator-&gt;<a href="ntqtranslator.html#load">load</a>( lang, "." );
+    translator = new <a href="tqtranslator.html">TQTranslator</a>( 0 );
+<a name="x1950"></a>    translator-&gt;<a href="tqtranslator.html#load">load</a>( lang, "." );
 <a name="x1930"></a>    tqApp-&gt;<a href="ntqapplication.html#installTranslator">installTranslator</a>( translator );
     MyWidget *m = new MyWidget;
 <a name="x1951"></a>    m-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - <a href="i18n.html#i18n">i18n</a> - " + m-&gt;<a href="tqwidget.html#caption">caption</a>() );

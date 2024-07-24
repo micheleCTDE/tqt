@@ -69,7 +69,7 @@
 
 // TQt stuff
 #include <ntqapplication.h>
-#include <ntqeventloop.h>
+#include <tqeventloop.h>
 #include <tqwidget.h>
 #include <tqobjectlist.h>
 #include <ntqcursor.h>

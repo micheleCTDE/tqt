@@ -7,7 +7,7 @@
 #include <ntqcheckbox.h>
 #include <ntqprogressbar.h>
 #include <ntqlayout.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <tqlabel.h>
 #include <tqcstring.h>
 #include <tqtextstream.h>

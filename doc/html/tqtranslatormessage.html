@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qtranslator.cpp:1118 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqtranslator.cpp:1118 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -34,8 +34,8 @@ body { background: #ffffff; color: black; }
 <p>The TQTranslatorMessage class contains a translator message and its
 properties.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qtranslator-h.html">ntqtranslator.h</a>&gt;</tt>
-<p><a href="qtranslatormessage-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqtranslator-h.html">tqtranslator.h</a>&gt;</tt>
+<p><a href="tqtranslatormessage-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQTranslatorMessage"><b>TQTranslatorMessage</b></a> ()</li>
@@ -70,13 +70,13 @@ properties.
 for translation tools such as <a href="linguist-manual.html">TQt
     Linguist</a>. It is provided simply to make the API complete
 and regular.
-<p> For a <a href="ntqtranslator.html">TQTranslator</a> object, a lookup key is a triple (<em>context</em>, <em>source text</em>, <em>comment</em>) that uniquely identifies a message. An
+<p> For a <a href="tqtranslator.html">TQTranslator</a> object, a lookup key is a triple (<em>context</em>, <em>source text</em>, <em>comment</em>) that uniquely identifies a message. An
 extended key is a quadruple (<em>hash</em>, <em>context</em>, <em>source text</em>, <em>comment</em>), where <em>hash</em> is computed from the source text
 and the comment. Unless you plan to read and write messages
 yourself, you need not worry about the hash value.
 <p> TQTranslatorMessage stores this triple or quadruple and the relevant
 translation if there is any.
-<p> <p>See also <a href="ntqtranslator.html">TQTranslator</a>, <a href="environment.html">Environment Classes</a>, and <a href="i18n.html">Internationalization with TQt</a>.
+<p> <p>See also <a href="tqtranslator.html">TQTranslator</a>, <a href="environment.html">Environment Classes</a>, and <a href="i18n.html">Internationalization with TQt</a>.
 
 <hr><h2>Member Type Documentation</h2>
 <h3 class=fn><a name="Prefix-enum"></a>TQTranslatorMessage::Prefix</h3>
@@ -106,9 +106,9 @@ Constructs an translator message with the extended key (<em>h</em>, <em>context<
 </h3>
 Constructs a translator message read from the <em>stream</em>. The
 resulting message may have any combination of content.
-<p> <p>See also <a href="ntqtranslator.html#save">TQTranslator::save</a>().
+<p> <p>See also <a href="tqtranslator.html#save">TQTranslator::save</a>().
 
-<h3 class=fn><a name="TQTranslatorMessage-4"></a>TQTranslatorMessage::TQTranslatorMessage ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m )
+<h3 class=fn><a name="TQTranslatorMessage-4"></a>TQTranslatorMessage::TQTranslatorMessage ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m )
 </h3>
 Constructs a copy of translator message <em>m</em>.
 
@@ -116,10 +116,10 @@ Constructs a copy of translator message <em>m</em>.
 </h3>
 
 <p> Returns the comment for this message (e.g. "File|Save").
-<p> <b>Warning:</b> This may return 0 if the <a href="ntqtranslator.html">TQTranslator</a> object is stripped
+<p> <b>Warning:</b> This may return 0 if the <a href="tqtranslator.html">TQTranslator</a> object is stripped
 (compressed).
 
-<h3 class=fn><a href="qtranslatormessage.html#Prefix-enum">Prefix</a> <a name="commonPrefix"></a>TQTranslatorMessage::commonPrefix ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
+<h3 class=fn><a href="tqtranslatormessage.html#Prefix-enum">Prefix</a> <a name="commonPrefix"></a>TQTranslatorMessage::commonPrefix ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
 </h3>
 Returns the widest lookup prefix that is common to this translator
 message and to message <em>m</em>.
@@ -132,7 +132,7 @@ message and to message <em>m</em>.
 </h3>
 
 <p> Returns the context for this message (e.g. "MyDialog").
-<p> <b>Warning:</b> This may return 0 if the <a href="ntqtranslator.html">TQTranslator</a> object is stripped
+<p> <b>Warning:</b> This may return 0 if the <a href="tqtranslator.html">TQTranslator</a> object is stripped
 (compressed).
 
 <h3 class=fn>uint <a name="hash"></a>TQTranslatorMessage::hash () const
@@ -144,42 +144,42 @@ constructed from a stream containing invalid data.
 <p> The hashing function is unspecified, but it will remain unchanged
 in future versions of TQt.
 
-<h3 class=fn>bool <a name="operator!-eq"></a>TQTranslatorMessage::operator!= ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
+<h3 class=fn>bool <a name="operator!-eq"></a>TQTranslatorMessage::operator!= ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
 </h3>
 
 <p> Returns TRUE if the extended key of this object is different from
 that of <em>m</em>; otherwise returns FALSE.
 
-<h3 class=fn>bool <a name="operator-lt"></a>TQTranslatorMessage::operator&lt; ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
+<h3 class=fn>bool <a name="operator-lt"></a>TQTranslatorMessage::operator&lt; ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
 </h3>
 Returns TRUE if the extended key of this object is
 lexicographically before than that of <em>m</em>; otherwise returns
 FALSE.
 
-<h3 class=fn>bool <a name="operator-lt-eq"></a>TQTranslatorMessage::operator&lt;= ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
+<h3 class=fn>bool <a name="operator-lt-eq"></a>TQTranslatorMessage::operator&lt;= ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
 </h3>
 
 <p> Returns TRUE if the extended key of this object is
 lexicographically before that of <em>m</em> or if they are equal;
 otherwise returns FALSE.
 
-<h3 class=fn><a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp; <a name="operator-eq"></a>TQTranslatorMessage::operator= ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m )
+<h3 class=fn><a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp; <a name="operator-eq"></a>TQTranslatorMessage::operator= ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m )
 </h3>
 Assigns message <em>m</em> to this translator message and returns a
 reference to this translator message.
 
-<h3 class=fn>bool <a name="operator-eq-eq"></a>TQTranslatorMessage::operator== ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
+<h3 class=fn>bool <a name="operator-eq-eq"></a>TQTranslatorMessage::operator== ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
 </h3>
 Returns TRUE if the extended key of this object is equal to that of
 <em>m</em>; otherwise returns FALSE.
 
-<h3 class=fn>bool <a name="operator-gt"></a>TQTranslatorMessage::operator&gt; ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
+<h3 class=fn>bool <a name="operator-gt"></a>TQTranslatorMessage::operator&gt; ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
 </h3>
 
 <p> Returns TRUE if the extended key of this object is
 lexicographically after that of <em>m</em>; otherwise returns FALSE.
 
-<h3 class=fn>bool <a name="operator-gt-eq"></a>TQTranslatorMessage::operator&gt;= ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
+<h3 class=fn>bool <a name="operator-gt-eq"></a>TQTranslatorMessage::operator&gt;= ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;m ) const
 </h3>
 
 <p> Returns TRUE if the extended key of this object is
@@ -196,7 +196,7 @@ otherwise returns FALSE.
 </h3>
 
 <p> Returns the source text of this message (e.g. "&Save").
-<p> <b>Warning:</b> This may return 0 if the <a href="ntqtranslator.html">TQTranslator</a> object is stripped
+<p> <b>Warning:</b> This may return 0 if the <a href="tqtranslator.html">TQTranslator</a> object is stripped
 (compressed).
 
 <h3 class=fn><a href="tqstring.html">TQString</a> <a name="translation"></a>TQTranslatorMessage::translation () const
@@ -205,7 +205,7 @@ otherwise returns FALSE.
 <p> Returns the translation of the source text (e.g., "&Sauvegarder").
 <p> <p>See also <a href="#setTranslation">setTranslation</a>().
 
-<h3 class=fn>void <a name="write"></a>TQTranslatorMessage::write ( <a href="tqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;stream, bool&nbsp;strip = FALSE, <a href="qtranslatormessage.html#Prefix-enum">Prefix</a>&nbsp;prefix = HashContextSourceTextComment ) const
+<h3 class=fn>void <a name="write"></a>TQTranslatorMessage::write ( <a href="tqdatastream.html">TQDataStream</a>&nbsp;&amp;&nbsp;stream, bool&nbsp;strip = FALSE, <a href="tqtranslatormessage.html#Prefix-enum">Prefix</a>&nbsp;prefix = HashContextSourceTextComment ) const
 </h3>
 Writes this translator message to the <em>stream</em>. If <em>strip</em> is
 FALSE (the default), all the information in the message is

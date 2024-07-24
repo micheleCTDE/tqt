@@ -2,7 +2,7 @@
 #define WRAPPER_H
 
 #include <ntqvbox.h>
-#include <ntqtranslator.h>
+#include <tqtranslator.h>
 
 
 class Wrapper : public TQVBox

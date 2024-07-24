@@ -36,8 +36,8 @@
 **
 **********************************************************************/
 
-#include "qeventloop_p.h" // includes qplatformdefs.h
-#include "ntqeventloop.h"
+#include "tqeventloop_p.h" // includes qplatformdefs.h
+#include "tqeventloop.h"
 #include "ntqapplication.h"
 #include "tqbitarray.h"
 #include "tqcolor_p.h"
@@ -62,7 +62,7 @@ static const int XKeyRelease = KeyRelease;
 // from qapplication.cpp
 extern bool tqt_is_gui_used;
 
-// from qeventloop_unix.cpp
+// from tqeventloop_unix.cpp
 extern timeval *qt_wait_timer();
 extern void cleanupTimers();
 

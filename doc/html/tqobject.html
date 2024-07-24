@@ -36,7 +36,7 @@ body { background: #ffffff; color: black; }
 <p>All the functions in this class are <a href="threads.html#reentrant">reentrant</a> when TQt is built with thread support.</p>
 <p><tt>#include &lt;<a href="tqobject-h.html">tqobject.h</a>&gt;</tt>
 <p>Inherits <a href="ntqt.html">TQt</a>.
--<p>Inherited by <a href="ntqaccel.html">TQAccel</a>, <a href="qaccessibleobject.html">TQAccessibleObject</a>, <a href="tqaction.html">TQAction</a>, <a href="ntqapplication.html">TQApplication</a>, <a href="ntqassistantclient.html">TQAssistantClient</a>, <a href="tqdatapump.html">TQDataPump</a>, <a href="tqwidget.html">TQWidget</a>, <a href="tqcanvas.html">TQCanvas</a>, <a href="tqstyle.html">TQStyle</a>, <a href="tqclipboard.html">TQClipboard</a>, <a href="tqdns.html">TQDns</a>, <a href="ntqlayout.html">TQLayout</a>, <a href="tqdragobject.html">TQDragObject</a>, <a href="tqeditorfactory.html">TQEditorFactory</a>, <a href="ntqeventloop.html">TQEventLoop</a>, <a href="tqfileiconprovider.html">TQFileIconProvider</a>, <a href="tqnetworkprotocol.html">TQNetworkProtocol</a>, <a href="tqnetworkoperation.html">TQNetworkOperation</a>, <a href="qnpinstance.html">TQNPInstance</a>, <a href="tqobjectcleanuphandler.html">TQObjectCleanupHandler</a>, <a href="tqprocess.html">TQProcess</a>, <a href="tqserversocket.html">TQServerSocket</a>, <a href="tqsessionmanager.html">TQSessionManager</a>, <a href="tqsignal.html">TQSignal</a>, <a href="tqsignalmapper.html">TQSignalMapper</a>, <a href="tqsocket.html">TQSocket</a>, <a href="tqsocketnotifier.html">TQSocketNotifier</a>, <a href="ntqsound.html">TQSound</a>, <a href="tqsqldatabase.html">TQSqlDatabase</a>, <a href="tqsqldriver.html">TQSqlDriver</a>, <a href="tqsqlform.html">TQSqlForm</a>, <a href="tqstylesheet.html">TQStyleSheet</a>, <a href="tqtimer.html">TQTimer</a>, <a href="tqtooltipgroup.html">TQToolTipGroup</a>, <a href="ntqtranslator.html">TQTranslator</a>, <a href="tqurloperator.html">TQUrlOperator</a>, and <a href="ntqvalidator.html">TQValidator</a>.
+-<p>Inherited by <a href="ntqaccel.html">TQAccel</a>, <a href="qaccessibleobject.html">TQAccessibleObject</a>, <a href="tqaction.html">TQAction</a>, <a href="ntqapplication.html">TQApplication</a>, <a href="ntqassistantclient.html">TQAssistantClient</a>, <a href="tqdatapump.html">TQDataPump</a>, <a href="tqwidget.html">TQWidget</a>, <a href="tqcanvas.html">TQCanvas</a>, <a href="tqstyle.html">TQStyle</a>, <a href="tqclipboard.html">TQClipboard</a>, <a href="tqdns.html">TQDns</a>, <a href="ntqlayout.html">TQLayout</a>, <a href="tqdragobject.html">TQDragObject</a>, <a href="tqeditorfactory.html">TQEditorFactory</a>, <a href="tqeventloop.html">TQEventLoop</a>, <a href="tqfileiconprovider.html">TQFileIconProvider</a>, <a href="tqnetworkprotocol.html">TQNetworkProtocol</a>, <a href="tqnetworkoperation.html">TQNetworkOperation</a>, <a href="qnpinstance.html">TQNPInstance</a>, <a href="tqobjectcleanuphandler.html">TQObjectCleanupHandler</a>, <a href="tqprocess.html">TQProcess</a>, <a href="tqserversocket.html">TQServerSocket</a>, <a href="tqsessionmanager.html">TQSessionManager</a>, <a href="tqsignal.html">TQSignal</a>, <a href="tqsignalmapper.html">TQSignalMapper</a>, <a href="tqsocket.html">TQSocket</a>, <a href="tqsocketnotifier.html">TQSocketNotifier</a>, <a href="ntqsound.html">TQSound</a>, <a href="tqsqldatabase.html">TQSqlDatabase</a>, <a href="tqsqldriver.html">TQSqlDriver</a>, <a href="tqsqlform.html">TQSqlForm</a>, <a href="tqstylesheet.html">TQStyleSheet</a>, <a href="tqtimer.html">TQTimer</a>, <a href="tqtooltipgroup.html">TQToolTipGroup</a>, <a href="tqtranslator.html">TQTranslator</a>, <a href="tqurloperator.html">TQUrlOperator</a>, and <a href="ntqvalidator.html">TQValidator</a>.
 <p><a href="tqobject-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -231,7 +231,7 @@ This event handler can be reimplemented in a subclass to receive
 child events.
 <p> Child events are sent to objects when children are inserted or
 removed.
-<p> Note that events with <a href="ntqevent.html#type">TQEvent::type</a>() <a href="ntqevent.html#Type-enum">TQEvent::ChildInserted</a> are
+<p> Note that events with <a href="tqevent.html#type">TQEvent::type</a>() <a href="tqevent.html#Type-enum">TQEvent::ChildInserted</a> are
 posted (with <a href="ntqapplication.html#postEvent">TQApplication::postEvent</a>()) to make sure that the
 child's construction is completed before this function is called.
 <p> If a child is removed immediately after it is inserted, the <tt>ChildInserted</tt> event may be suppressed, but the <tt>ChildRemoved</tt>
@@ -356,7 +356,7 @@ signal.
 </h3>
 This event handler can be reimplemented in a subclass to receive
 custom events. Custom events are user-defined events with a type
-value at least as large as the "User" item of the <a href="ntqevent.html#Type-enum">TQEvent::Type</a>
+value at least as large as the "User" item of the <a href="tqevent.html#Type-enum">TQEvent::Type</a>
 enum, and is typically a <a href="qcustomevent.html">TQCustomEvent</a> or TQCustomEvent subclass.
 <p> <p>See also <a href="#event">event</a>() and <a href="qcustomevent.html">TQCustomEvent</a>.
 
@@ -479,7 +479,7 @@ Dumps a tree of children to the debug output.
 library has been compiled in release mode (i.e. without debugging
 information).
 
-<h3 class=fn>bool <a name="event"></a>TQObject::event ( <a href="ntqevent.html">TQEvent</a>&nbsp;*&nbsp;e )<tt> [virtual]</tt>
+<h3 class=fn>bool <a name="event"></a>TQObject::event ( <a href="tqevent.html">TQEvent</a>&nbsp;*&nbsp;e )<tt> [virtual]</tt>
 </h3>
 This virtual function receives events to an object and should
 return TRUE if the event <em>e</em> was recognized and processed.
@@ -488,7 +488,7 @@ behavior of an object.
 <p> <p>See also <a href="#installEventFilter">installEventFilter</a>(), <a href="#timerEvent">timerEvent</a>(), <a href="ntqapplication.html#sendEvent">TQApplication::sendEvent</a>(), <a href="ntqapplication.html#postEvent">TQApplication::postEvent</a>(), and <a href="tqwidget.html#event">TQWidget::event</a>().
 
 <p>Reimplemented in <a href="tqwidget.html#event">TQWidget</a>.
-<h3 class=fn>bool <a name="eventFilter"></a>TQObject::eventFilter ( <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;watched, <a href="ntqevent.html">TQEvent</a>&nbsp;*&nbsp;e )<tt> [virtual]</tt>
+<h3 class=fn>bool <a name="eventFilter"></a>TQObject::eventFilter ( <a href="tqobject.html">TQObject</a>&nbsp;*&nbsp;watched, <a href="tqevent.html">TQEvent</a>&nbsp;*&nbsp;e )<tt> [virtual]</tt>
 </h3>
 Filters events if this object has been installed as an event
 filter for the <em>watched</em> object.
@@ -867,7 +867,7 @@ some provide more. If TQt is unable to deliver the requested
 number of timer clicks, it will silently discard some.
 <p> The TQTimer class provides a high-level programming interface with
 one-shot timers and timer signals instead of events.
-<p> <p>See also <a href="#timerEvent">timerEvent</a>(), <a href="#killTimer">killTimer</a>(), <a href="#killTimers">killTimers</a>(), <a href="ntqeventloop.html#awake">TQEventLoop::awake</a>(), and <a href="ntqeventloop.html#aboutToBlock">TQEventLoop::aboutToBlock</a>().
+<p> <p>See also <a href="#timerEvent">timerEvent</a>(), <a href="#killTimer">killTimer</a>(), <a href="#killTimers">killTimers</a>(), <a href="tqeventloop.html#awake">TQEventLoop::awake</a>(), and <a href="tqeventloop.html#aboutToBlock">TQEventLoop::aboutToBlock</a>().
 
 <h3 class=fn>void <a name="timerEvent"></a>TQObject::timerEvent ( <a href="tqtimerevent.html">TQTimerEvent</a>&nbsp;* )<tt> [virtual protected]</tt>
 </h3>

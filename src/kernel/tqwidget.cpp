@@ -410,7 +410,7 @@
     \endlist
 
     There are also some rather obscure events. They are listed in
-    \c ntqevent.h and you need to reimplement event() to handle them.
+    \c tqevent.h and you need to reimplement event() to handle them.
     The default implementation of event() handles Tab and Shift+Tab
     (to move the keyboard focus), and passes on most other events to
     one of the more specialized handlers above.
@@ -6051,7 +6051,7 @@ const TQPixmap *TQWidget::backgroundPixmap() const { return erasePixmap(); }
 void TQWidget::setBackgroundPixmap( const TQPixmap &pm ) { setErasePixmap( pm ); }
 
 
-// documentation in qdesktopwidget_win.cpp
+// documentation in tqdesktopwidget_win.cpp
 void TQDesktopWidget::insertChild( TQObject *obj )
 {
     if ( obj->isWidgetType() )

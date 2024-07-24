@@ -54,7 +54,7 @@
 #include "tqpaintdevice.h"
 #include "tqfontmetrics.h"
 #include "tqdict.h"
-#include "ntqevent.h"
+#include "tqevent.h"
 #include "tqhostaddress.h"
 #include "tqstringlist.h"
 #include "tqcolor.h"
@@ -101,7 +101,7 @@
 #include <ntqhbuttongroup.h>
 #include <ntqhgroupbox.h>
 #include "tqsocketnotifier.h"
-#include <ntqeventloop.h>
+#include <tqeventloop.h>
 #include <tqhttp.h>
 #include <tqaction.h>
 #include "tqbuffer.h"
@@ -219,7 +219,7 @@
 #include <tqstatusbar.h>
 #include <tqmenubar.h>
 #include <tqcanvas.h>
-#include "ntqtranslator.h"
+#include "tqtranslator.h"
 #include <tqstrvec.h>
 #include <ntqinterlacestyle.h>
 #include <tqstylefactory.h>
@@ -242,7 +242,7 @@
 #include <tqmainwindow.h>
 #include <tqtoolbox.h>
 #include <tqtooltip.h>
-#include "ntqdesktopwidget.h"
+#include "tqdesktopwidget.h"
 #include <tqtsciicodec.h>
 #include "tqurl.h"
 #include "tqurloperator.h"

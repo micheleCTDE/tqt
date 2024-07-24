@@ -40,15 +40,15 @@
 
 #include "tqobjectlist.h"
 #include "ntqapplication.h"
-#include "ntqeventloop.h"
-#include "qeventloop_p.h"
+#include "tqeventloop.h"
+#include "tqeventloop_p.h"
 #include "tqwidget.h"
 #include "tqwidgetlist.h"
 #include "tqwidgetintdict.h"
 #include "tqptrdict.h"
 #include "ntqcleanuphandler.h"
 
-#include "ntqtranslator.h"
+#include "tqtranslator.h"
 #include "tqtextcodec.h"
 #include "tqsessionmanager.h"
 #include "tqdragobject.h"

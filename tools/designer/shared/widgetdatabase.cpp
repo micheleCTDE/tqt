@@ -65,7 +65,7 @@ static bool was_in_setup = FALSE;
 static TQString converted_widgets[] =
 {
     "TQColorDialog",
-    "TQDateTimeEdit",
+    "TQDateTimeEdit", "TQDesktopWidget",
     "TQFileDialog",
     "TQIconView",
     "TQLabel",

@@ -43,7 +43,7 @@
 #include "qsimpleinputcontext.h"
 
 #include <ntqnamespace.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <ntqglobal.h>
 #include <algorithm>
 

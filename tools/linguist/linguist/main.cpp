@@ -38,7 +38,7 @@
 #include <tqpixmap.h>
 #include <tqtimer.h>
 #include <tqtextcodec.h>
-#include <ntqtranslator.h>
+#include <tqtranslator.h>
 #include <tqsettings.h>
 #include <ntqsplashscreen.h>
 

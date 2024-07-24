@@ -9,9 +9,9 @@
 .SH NAME
 QChildEvent \- Event parameters for child object events
 .SH SYNOPSIS
-\fC#include <ntqevent.h>\fR
+\fC#include <tqevent.h>\fR
 .PP
-Inherits QEvent.
+Inherits TQEvent.
 .PP
 .SS "Public Members"
 .in +1c
@@ -44,7 +44,7 @@ See also Event Classes.
 .SH "QChildEvent::QChildEvent ( Type type, TQObject * child )"
 Constructs a child event object. The \fIchild\fR is the object that is to be removed or inserted.
 .PP
-The \fItype\fR parameter must be either QEvent::ChildInserted or QEvent::ChildRemoved.
+The \fItype\fR parameter must be either TQEvent::ChildInserted or TQEvent::ChildRemoved.
 .SH "TQObject * QChildEvent::child () const"
 Returns the child widget that was inserted or removed.
 .SH "bool QChildEvent::inserted () const"

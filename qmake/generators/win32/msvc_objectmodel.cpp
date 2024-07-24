@@ -1082,7 +1082,7 @@ TQTextStream &operator<<( TQTextStream &strm, const VCLinkerTool &tool )
 
 // Hashing routine to do fast option lookups ----
 // Slightly rewritten to stop on ':' ',' and '\0'
-// Original routine in qtranslator.cpp ----------
+// Original routine in tqtranslator.cpp ----------
 static uint elfHash( const char* name )
 {
     const uchar *k;

@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qevent.cpp:43 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqevent.cpp:43 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -34,10 +34,10 @@ body { background: #ffffff; color: black; }
 <p>The TQEvent class is the base class of all
 event classes. Event objects contain event parameters.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qevent-h.html">ntqevent.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqevent-h.html">tqevent.h</a>&gt;</tt>
 <p>Inherits <a href="ntqt.html">TQt</a>.
 <p>Inherited by <a href="tqtimerevent.html">TQTimerEvent</a>, <a href="qmouseevent.html">TQMouseEvent</a>, <a href="qwheelevent.html">TQWheelEvent</a>, <a href="qtabletevent.html">TQTabletEvent</a>, <a href="qkeyevent.html">TQKeyEvent</a>, <a href="qfocusevent.html">TQFocusEvent</a>, <a href="tqpaintevent.html">TQPaintEvent</a>, <a href="qmoveevent.html">TQMoveEvent</a>, <a href="qresizeevent.html">TQResizeEvent</a>, <a href="qcloseevent.html">TQCloseEvent</a>, <a href="tqicondragevent.html">TQIconDragEvent</a>, <a href="qshowevent.html">TQShowEvent</a>, <a href="qhideevent.html">TQHideEvent</a>, <a href="qcontextmenuevent.html">TQContextMenuEvent</a>, <a href="qimevent.html">TQIMEvent</a>, <a href="tqdropevent.html">TQDropEvent</a>, <a href="tqdragleaveevent.html">TQDragLeaveEvent</a>, <a href="qchildevent.html">TQChildEvent</a>, and <a href="qcustomevent.html">TQCustomEvent</a>.
-<p><a href="qevent-members.html">List of all member functions.</a>
+<p><a href="tqevent-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn>enum <a href="#Type-enum"><b>Type</b></a> { None = 0, Timer = 1, MouseButtonPress = 2, MouseButtonRelease = 3, MouseButtonDblClick = 4, MouseMove = 5, KeyPress = 6, KeyRelease = 7, FocusIn = 8, FocusOut = 9, Enter = 10, Leave = 11, Paint = 12, Move = 13, Resize = 14, Create = 15, Destroy = 16, Show = 17, Hide = 18, Close = 19, Quit = 20, Reparent = 21, ShowMinimized = 22, ShowNormal = 23, WindowActivate = 24, WindowDeactivate = 25, ShowToParent = 26, HideToParent = 27, ShowMaximized = 28, ShowFullScreen = 29, Accel = 30, Wheel = 31, AccelAvailable = 32, CaptionChange = 33, IconChange = 34, ParentFontChange = 35, ApplicationFontChange = 36, ParentPaletteChange = 37, ApplicationPaletteChange = 38, PaletteChange = 39, Clipboard = 40, Speech = 42, SockAct = 50, AccelOverride = 51, DeferredDelete = 52, DragEnter = 60, DragMove = 61, DragLeave = 62, Drop = 63, DragResponse = 64, ChildInserted = 70, ChildRemoved = 71, LayoutHint = 72, ShowWindowRequest = 73, WindowBlocked = 74, WindowUnblocked = 75, ActivateControl = 80, DeactivateControl = 81, ContextMenu = 82, IMStart = 83, IMCompose = 84, IMEnd = 85, Accessibility = 86, TabletMove = 87, LocaleChange = 88, LanguageChange = 89, LayoutDirectionChange = 90, Style = 91, TabletPress = 92, TabletRelease = 93, OkRequest = 94, HelpRequest = 95, WindowStateChange = 96, IconDrag = 97, User = 1000, MaxUser = 65535 }</li>
@@ -135,7 +135,7 @@ cleaned up.
 <li><tt>TQEvent::LayoutHint</tt> - Widget child has changed layout properties.
 <li><tt>TQEvent::ActivateControl</tt> - Internal event used by TQt on some platforms.
 <li><tt>TQEvent::DeactivateControl</tt> - Internal event used by TQt on some platforms.
-<li><tt>TQEvent::LanguageChange</tt> - The application translation changed, <a href="ntqtranslator.html">TQTranslator</a>
+<li><tt>TQEvent::LanguageChange</tt> - The application translation changed, <a href="tqtranslator.html">TQTranslator</a>
 <li><tt>TQEvent::LayoutDirectionChange</tt> - The direction of layouts changed
 <li><tt>TQEvent::LocaleChange</tt> - The system locale changed
 <li><tt>TQEvent::Quit</tt> - Reserved.
@@ -159,7 +159,7 @@ maximized or full-screen, has changed. See <a href="tqwidget.html#windowState">T
 </ul><p> User events should have values between User and MaxUser inclusive.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQEvent"></a>TQEvent::TQEvent ( <a href="ntqevent.html#Type-enum">Type</a>&nbsp;type )
+<h3 class=fn><a name="TQEvent"></a>TQEvent::TQEvent ( <a href="tqevent.html#Type-enum">Type</a>&nbsp;type )
 </h3>
 
 <p> Contructs an event object of type <em>type</em>.
@@ -175,7 +175,7 @@ it will be removed from the list of events to be posted.
 <p> Returns TRUE if the event originated outside the application, i.e.
 it is a system event; otherwise returns FALSE.
 
-<h3 class=fn><a href="ntqevent.html#Type-enum">Type</a> <a name="type"></a>TQEvent::type () const
+<h3 class=fn><a href="tqevent.html#Type-enum">Type</a> <a name="type"></a>TQEvent::type () const
 </h3>
 
 <p> Returns the event type.

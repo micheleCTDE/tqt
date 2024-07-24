@@ -284,8 +284,8 @@ TQDateTimeEditBase Class | tqdatetimeeditbase.html
 TQDateTimeEditBase Member List | tqdatetimeeditbase-members.html
 TQDeepCopy Class | tqdeepcopy.html
 TQDeepCopy Member List | tqdeepcopy-members.html
-QDesktopWidget Class | ntqdesktopwidget.html
-QDesktopWidget Member List | qdesktopwidget-members.html
+TQDesktopWidget Class | tqdesktopwidget.html
+TQDesktopWidget Member List | tqdesktopwidget-members.html
 QDial Class | ntqdial.html
 QDial Member List | qdial-members.html
 QDialog Class | ntqdialog.html
@@ -360,10 +360,10 @@ TQEucJpCodec Class | tqeucjpcodec.html
 TQEucJpCodec Member List | tqeucjpcodec-members.html
 TQEucKrCodec Class | tqeuckrcodec.html
 TQEucKrCodec Member List | tqeuckrcodec-members.html
-QEvent Class | ntqevent.html
-QEvent Member List | qevent-members.html
-QEventLoop Class | ntqeventloop.html
-QEventLoop Member List | qeventloop-members.html
+TQEvent Class | tqevent.html
+TQEvent Member List | tqevent-members.html
+TQEventLoop Class | tqeventloop.html
+TQEventLoop Member List | tqeventloop-members.html
 TQFile Class | tqfile.html
 TQFile Member List | tqfile-members.html
 TQFileDialog Class | tqfiledialog.html
@@ -844,10 +844,10 @@ TQToolTip Class | tqtooltip.html
 TQToolTip Member List | tqtooltip-members.html
 TQToolTipGroup Class | tqtooltipgroup.html
 TQToolTipGroup Member List | tqtooltipgroup-members.html
-QTranslator Class | ntqtranslator.html
-QTranslator Member List | qtranslator-members.html
-QTranslatorMessage Class | qtranslatormessage.html
-QTranslatorMessage Member List | qtranslatormessage-members.html
+TQTranslator Class | tqtranslator.html
+TQTranslator Member List | tqtranslator-members.html
+TQTranslatorMessage Class | tqtranslatormessage.html
+TQTranslatorMessage Member List | tqtranslatormessage-members.html
 TQTsciiCodec Class | tqtsciicodec.html
 TQTsciiCodec Member List | tqtsciicodec-members.html
 TQUriDrag Class | tquridrag.html
@@ -1105,7 +1105,7 @@ tqdataview.h Include File | tqdataview-h.html
 tqdatetime.h Include File | tqdatetime-h.html
 tqdatetimeedit.h Include File | tqdatetimeedit-h.html
 tqdeepcopy.h Include File | tqdeepcopy-h.html
-ntqdesktopwidget.h Include File | qdesktopwidget-h.html
+tqdesktopwidget.h Include File | tqdesktopwidget-h.html
 ntqdial.h Include File | qdial-h.html
 ntqdialog.h Include File | qdialog-h.html
 tqdict.h Include File | tqdict-h.html
@@ -1121,8 +1121,8 @@ tqeditorfactory.h Include File | tqeditorfactory-h.html
 ntqerrormessage.h Include File | qerrormessage-h.html
 tqeucjpcodec.h Include File | tqeucjpcodec-h.html
 tqeuckrcodec.h Include File | tqeuckrcodec-h.html
-ntqevent.h Include File | qevent-h.html
-ntqeventloop.h Include File | qeventloop-h.html
+tqevent.h Include File | tqevent-h.html
+tqeventloop.h Include File | tqeventloop-h.html
 tqfile.h Include File | tqfile-h.html
 tqfiledialog.h Include File | tqfiledialog-h.html
 tqfileinfo.h Include File | tqfileinfo-h.html
@@ -1284,7 +1284,7 @@ tqtoolbar.h Include File | tqtoolbar-h.html
 tqtoolbox.h Include File | tqtoolbox-h.html
 tqtoolbutton.h Include File | tqtoolbutton-h.html
 tqtooltip.h Include File | tqtooltip-h.html
-ntqtranslator.h Include File | qtranslator-h.html
+tqtranslator.h Include File | tqtranslator-h.html
 tqtsciicodec.h Include File | tqtsciicodec-h.html
 tqurl.h Include File | tqurl-h.html
 tqurlinfo.h Include File | tqurlinfo-h.html

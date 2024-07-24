@@ -310,7 +310,7 @@ Atom		qt_net_wm_sync_request     	= 0;
 // client leader window
 Window qt_x11_wm_client_leader = 0;
 
-// function to update the workarea of the screen - in qdesktopwidget_x11.cpp
+// function to update the workarea of the screen - in tqdesktopwidget_x11.cpp
 extern void qt_desktopwidget_update_workarea();
 
 // current focus model

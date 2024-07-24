@@ -42,7 +42,7 @@
 #include <tqpixmap.h>
 #include <tqsize.h>
 #include <tqpainter.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <tqobjectlist.h>
 #include <tqlabel.h>
 #include <ntqwizard.h>

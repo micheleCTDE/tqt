@@ -9,7 +9,7 @@
 #include <ntqapplication.h>
 #include <tqstring.h>
 #include <tqtextcodec.h>
-#include <ntqtranslator.h>
+#include <tqtranslator.h>
 
 int main( int argc, char **argv )
 {

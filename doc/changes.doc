@@ -277,7 +277,7 @@ TQPainter are supported.
 \section2 Multihead support
 
 Many professional applications, such as DTP and CAD software, are able
-to display data on two or more monitors. In TQt 3.0 the QDesktopWidget
+to display data on two or more monitors. In TQt 3.0 the TQDesktopWidget
 class provides the application with runtime information about the
 number and geometry of the desktops on the different monitors and such
 allows applications to efficiently use a multi-monitor setup.

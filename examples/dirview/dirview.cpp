@@ -13,7 +13,7 @@
 #include <tqfile.h>
 #include <tqfileinfo.h>
 #include <tqpixmap.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <tqpoint.h>
 #include <ntqmessagebox.h>
 #include <tqdragobject.h>

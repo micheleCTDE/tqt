@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qtranslator.cpp:216 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqtranslator.cpp:216 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -34,9 +34,9 @@ body { background: #ffffff; color: black; }
 <p>The TQTranslator class provides internationalization support for text
 output.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qtranslator-h.html">ntqtranslator.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqtranslator-h.html">tqtranslator.h</a>&gt;</tt>
 <p>Inherits <a href="tqobject.html">TQObject</a>.
-<p><a href="qtranslator-members.html">List of all member functions.</a>
+<p><a href="tqtranslator-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQTranslator"><b>TQTranslator</b></a> ( TQObject&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
@@ -66,7 +66,7 @@ output.
 <p> 
 
 
-<p> An object of this class contains a set of <a href="qtranslatormessage.html">TQTranslatorMessage</a>
+<p> An object of this class contains a set of <a href="tqtranslatormessage.html">TQTranslatorMessage</a>
 objects, each of which specifies a translation from a source
 language to a target language. TQTranslator provides functions to
 look up translations, add new ones, remove them, load and save
@@ -148,7 +148,7 @@ translations.
 <p> Note that when TQTranslator loads a stripped file, most functions
 do not work. The functions that do work with stripped files are
 explicitly documented as such.
-<p> <p>See also <a href="qtranslatormessage.html">TQTranslatorMessage</a>, <a href="ntqapplication.html#installTranslator">TQApplication::installTranslator</a>(), <a href="ntqapplication.html#removeTranslator">TQApplication::removeTranslator</a>(), <a href="tqobject.html#tr">TQObject::tr</a>(), <a href="ntqapplication.html#translate">TQApplication::translate</a>(), <a href="environment.html">Environment Classes</a>, and <a href="i18n.html">Internationalization with TQt</a>.
+<p> <p>See also <a href="tqtranslatormessage.html">TQTranslatorMessage</a>, <a href="ntqapplication.html#installTranslator">TQApplication::installTranslator</a>(), <a href="ntqapplication.html#removeTranslator">TQApplication::removeTranslator</a>(), <a href="tqobject.html#tr">TQObject::tr</a>(), <a href="ntqapplication.html#translate">TQApplication::translate</a>(), <a href="environment.html">Environment Classes</a>, and <a href="i18n.html">Internationalization with TQt</a>.
 
 <hr><h2>Member Type Documentation</h2>
 <h3 class=fn><a name="SaveMode-enum"></a>TQTranslator::SaveMode</h3>
@@ -193,12 +193,12 @@ Returns TRUE if this message file contains a message with the key
 <p> Returns the translation for the key (<em>context</em>, <em>sourceText</em>,
 <em>comment</em>) or <a href="tqstring.html#TQString-null">TQString::null</a> if there is none in this translator.
 
-<h3 class=fn><a href="qtranslatormessage.html">TQTranslatorMessage</a> <a name="findMessage"></a>TQTranslator::findMessage ( const&nbsp;char&nbsp;*&nbsp;context, const&nbsp;char&nbsp;*&nbsp;sourceText, const&nbsp;char&nbsp;*&nbsp;comment = 0 ) const<tt> [virtual]</tt>
-</h3>  Returns the <a href="qtranslatormessage.html">TQTranslatorMessage</a> for the key
+<h3 class=fn><a href="tqtranslatormessage.html">TQTranslatorMessage</a> <a name="findMessage"></a>TQTranslator::findMessage ( const&nbsp;char&nbsp;*&nbsp;context, const&nbsp;char&nbsp;*&nbsp;sourceText, const&nbsp;char&nbsp;*&nbsp;comment = 0 ) const<tt> [virtual]</tt>
+</h3>  Returns the <a href="tqtranslatormessage.html">TQTranslatorMessage</a> for the key
 (<em>context</em>, <em>sourceText</em>, <em>comment</em>). If none is found,
 also tries (<em>context</em>, <em>sourceText</em>, "").
 
-<h3 class=fn>void <a name="insert"></a>TQTranslator::insert ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;message )
+<h3 class=fn>void <a name="insert"></a>TQTranslator::insert ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;message )
 </h3>
 Inserts <em>message</em> into this message file.
 <p> This function does <em>not</em> work with stripped translator files. It
@@ -275,7 +275,7 @@ copy, e.g.
   </pre>
  
 
-<h3 class=fn>void <a name="remove"></a>TQTranslator::remove ( const&nbsp;<a href="qtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;message )
+<h3 class=fn>void <a name="remove"></a>TQTranslator::remove ( const&nbsp;<a href="tqtranslatormessage.html">TQTranslatorMessage</a>&nbsp;&amp;&nbsp;message )
 </h3>
 Removes <em>message</em> from this translator.
 <p> This function works with stripped translator files.
@@ -289,7 +289,7 @@ This is an overloaded member function, provided for convenience. It behaves esse
 <p> Removes the translation associated to the key (<em>context</em>, <em>sourceText</em>,
 "") from this translator.
 
-<h3 class=fn>bool <a name="save"></a>TQTranslator::save ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename, <a href="ntqtranslator.html#SaveMode-enum">SaveMode</a>&nbsp;mode = Everything )
+<h3 class=fn>bool <a name="save"></a>TQTranslator::save ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename, <a href="tqtranslator.html#SaveMode-enum">SaveMode</a>&nbsp;mode = Everything )
 </h3>
 Saves this message file to <em>filename</em>, overwriting the previous
 contents of <em>filename</em>. If <em>mode</em> is <a href="#SaveMode-enum">Everything</a> (the
@@ -297,7 +297,7 @@ default), all the information is preserved. If <em>mode</em> is <a href="#SaveMo
 is stripped away.
 <p> <p>See also <a href="#load">load</a>().
 
-<h3 class=fn>void <a name="squeeze"></a>TQTranslator::squeeze ( <a href="ntqtranslator.html#SaveMode-enum">SaveMode</a>&nbsp;mode = Everything )
+<h3 class=fn>void <a name="squeeze"></a>TQTranslator::squeeze ( <a href="tqtranslator.html#SaveMode-enum">SaveMode</a>&nbsp;mode = Everything )
 </h3>
 Converts this message file to the compact format used to store
 message files on disk.

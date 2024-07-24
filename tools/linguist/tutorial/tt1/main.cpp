@@ -6,7 +6,7 @@
 
 #include <ntqapplication.h>
 #include <ntqpushbutton.h>
-#include <ntqtranslator.h>
+#include <tqtranslator.h>
 
 
 int main( int argc, char **argv )

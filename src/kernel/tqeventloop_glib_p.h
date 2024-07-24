@@ -1,11 +1,11 @@
 /**
 ** TQt->glib main event loop integration by Norbert Frese 2005
-** code based on qeventloop_p.h 3.3.5
+** code based on tqeventloop_p.h 3.3.5
 **
 */
 
 /****************************************************************************
-** $Id: qt/qeventloop_glib_p.h
+** $Id: qt/tqeventloop_glib_p.h
 **
 ** Definition of TQEventLoop class
 **
@@ -54,7 +54,7 @@
 # undef raise
 #endif
 
-#include "ntqeventloop.h"
+#include "tqeventloop.h"
 #include "ntqwindowdefs.h"
 
 class TQSocketNotifier;

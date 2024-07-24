@@ -51,7 +51,7 @@
 
 #include <stdlib.h>
 
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <tqpainter.h>
 #include <tqpen.h>
 #include <tqlabel.h>

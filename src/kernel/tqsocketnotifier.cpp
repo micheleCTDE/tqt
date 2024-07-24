@@ -40,8 +40,8 @@
 
 #include "tqsocketnotifier.h"
 #include "ntqapplication.h"
-#include "ntqevent.h"
-#include "ntqeventloop.h"
+#include "tqevent.h"
+#include "tqeventloop.h"
 #include "qplatformdefs.h"
 
 #if defined(Q_OS_UNIX)

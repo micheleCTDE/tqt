@@ -13,7 +13,7 @@
 #include <unistd.h>
 
 #include <tqtimer.h>
-#include <ntqeventloop.h>
+#include <tqeventloop.h>
 
 void WorkerObject::run()
 {

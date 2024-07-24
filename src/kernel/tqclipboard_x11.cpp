@@ -65,7 +65,7 @@
 #ifndef TQT_NO_CLIPBOARD
 
 #include "ntqapplication.h"
-#include "ntqeventloop.h"
+#include "tqeventloop.h"
 #include "tqbitmap.h"
 #include "tqdatetime.h"
 #include "tqdragobject.h"

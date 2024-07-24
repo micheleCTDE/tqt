@@ -1,11 +1,11 @@
 /**
 ** TQt->glib main event loop integration by Norbert Frese 2005
-** code based on qeventloop_unix.cpp 3.3.5
+** code based on tqeventloop_unix.cpp 3.3.5
 **
 */
 
 /****************************************************************************
-** $Id: qt/qeventloop_unix_glib.cpp  
+** $Id: qt/tqeventloop_unix_glib.cpp  
 **
 ** Implementation of TQEventLoop class
 **
@@ -36,8 +36,8 @@
 **********************************************************************/
 
 
-#include "qeventloop_glib_p.h" // includes qplatformdefs.h
-#include "ntqeventloop.h"
+#include "tqeventloop_glib_p.h" // includes qplatformdefs.h
+#include "tqeventloop.h"
 #include "ntqapplication.h"
 #include "tqbitarray.h"
 #include "tqmutex.h"

@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qeventloop.cpp:41 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqeventloop.cpp:41 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,10 +33,10 @@ body { background: #ffffff; color: black; }
 
 <p>The TQEventLoop class manages the event queue.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qeventloop-h.html">ntqeventloop.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqeventloop-h.html">tqeventloop.h</a>&gt;</tt>
 <p>Inherits <a href="tqobject.html">TQObject</a>.
 <p>Inherited by <a href="qmotif.html">TQMotif</a>.
-<p><a href="qeventloop-members.html">List of all member functions.</a>
+<p><a href="tqeventloop-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQEventLoop"><b>TQEventLoop</b></a> ( TQObject&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
@@ -192,7 +192,7 @@ Do not call it unless you really know what you are doing.
 </h3> 
 <p> Returns the current loop level.
 
-<h3 class=fn>void <a name="processEvents"></a>TQEventLoop::processEvents ( <a href="ntqeventloop.html#ProcessEventsFlags">ProcessEventsFlags</a>&nbsp;flags, int&nbsp;maxTime )
+<h3 class=fn>void <a name="processEvents"></a>TQEventLoop::processEvents ( <a href="tqeventloop.html#ProcessEventsFlags">ProcessEventsFlags</a>&nbsp;flags, int&nbsp;maxTime )
 </h3>
 Process pending events that match <em>flags</em> for a maximum of <em>maxTime</em> milliseconds, or until there are no more events to
 process, which ever is shorter.
@@ -204,7 +204,7 @@ returns after all available events are processed.
 <p> NOTE: Specifying the <a href="#ProcessEvents-enum">WaitForMore</a> flag makes no sense and will
 be ignored.
 
-<h3 class=fn>bool <a name="processEvents-2"></a>TQEventLoop::processEvents ( <a href="ntqeventloop.html#ProcessEventsFlags">ProcessEventsFlags</a>&nbsp;flags )<tt> [virtual]</tt>
+<h3 class=fn>bool <a name="processEvents-2"></a>TQEventLoop::processEvents ( <a href="tqeventloop.html#ProcessEventsFlags">ProcessEventsFlags</a>&nbsp;flags )<tt> [virtual]</tt>
 </h3>
 
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.

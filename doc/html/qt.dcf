@@ -921,7 +921,7 @@
     <keyword ref="qchildevent.html#inserted">inserted</keyword>
     <keyword ref="qchildevent.html#removed">removed</keyword>
     <section ref="qchildevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqclipboard.html" title="TQClipboard Class Reference">
     <keyword ref="tqclipboard.html">TQClipboard</keyword>
@@ -949,7 +949,7 @@
     <keyword ref="qcloseevent.html#ignore">ignore</keyword>
     <keyword ref="qcloseevent.html#isAccepted">isAccepted</keyword>
     <section ref="qcloseevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqcolor.html" title="TQColor Class Reference">
     <keyword ref="tqcolor.html">TQColor</keyword>
@@ -1153,7 +1153,7 @@
     <keyword ref="qcontextmenuevent.html#x">x</keyword>
     <keyword ref="qcontextmenuevent.html#y">y</keyword>
     <section ref="qcontextmenuevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqcstring.html" title="TQCString Class Reference">
     <keyword ref="tqcstring.html">TQCString</keyword>
@@ -1241,7 +1241,7 @@
     <keyword ref="qcustomevent.html#data">data</keyword>
     <keyword ref="qcustomevent.html#setData">setData</keyword>
     <section ref="qcustomevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="qcustommenuitem.html" title="QCustomMenuItem Class Reference">
     <keyword ref="qcustommenuitem.html">QCustomMenuItem</keyword>
@@ -1600,19 +1600,19 @@
     <section ref="tqdeepcopy-members.html" title="List of All Member Functions"/>
     <section ref="tqdeepcopy-h.html" title="Header File"/>
 </section>
-<section ref="ntqdesktopwidget.html" title="QDesktopWidget Class Reference">
-    <keyword ref="ntqdesktopwidget.html">QDesktopWidget</keyword>
-    <keyword ref="ntqdesktopwidget.html#availableGeometry">availableGeometry</keyword>
-    <keyword ref="ntqdesktopwidget.html#isVirtualDesktop">isVirtualDesktop</keyword>
-    <keyword ref="ntqdesktopwidget.html#numScreens">numScreens</keyword>
-    <keyword ref="ntqdesktopwidget.html#primaryScreen">primaryScreen</keyword>
-    <keyword ref="ntqdesktopwidget.html#resized">resized</keyword>
-    <keyword ref="ntqdesktopwidget.html#screen">screen</keyword>
-    <keyword ref="ntqdesktopwidget.html#screenGeometry">screenGeometry</keyword>
-    <keyword ref="ntqdesktopwidget.html#screenNumber">screenNumber</keyword>
-    <keyword ref="ntqdesktopwidget.html#~QDesktopWidget">~QDesktopWidget</keyword>
-    <section ref="qdesktopwidget-members.html" title="List of All Member Functions"/>
-    <section ref="qdesktopwidget-h.html" title="Header File"/>
+<section ref="tqdesktopwidget.html" title="TQDesktopWidget Class Reference">
+    <keyword ref="tqdesktopwidget.html">TQDesktopWidget</keyword>
+    <keyword ref="tqdesktopwidget.html#availableGeometry">availableGeometry</keyword>
+    <keyword ref="tqdesktopwidget.html#isVirtualDesktop">isVirtualDesktop</keyword>
+    <keyword ref="tqdesktopwidget.html#numScreens">numScreens</keyword>
+    <keyword ref="tqdesktopwidget.html#primaryScreen">primaryScreen</keyword>
+    <keyword ref="tqdesktopwidget.html#resized">resized</keyword>
+    <keyword ref="tqdesktopwidget.html#screen">screen</keyword>
+    <keyword ref="tqdesktopwidget.html#screenGeometry">screenGeometry</keyword>
+    <keyword ref="tqdesktopwidget.html#screenNumber">screenNumber</keyword>
+    <keyword ref="tqdesktopwidget.html#~TQDesktopWidget">~TQDesktopWidget</keyword>
+    <section ref="tqdesktopwidget-members.html" title="List of All Member Functions"/>
+    <section ref="tqdesktopwidget-h.html" title="Header File"/>
 </section>
 <section ref="ntqdial.html" title="QDial Class Reference">
     <keyword ref="ntqdial.html">QDial</keyword>
@@ -2184,12 +2184,12 @@
 <section ref="tqdragenterevent.html" title="TQDragEnterEvent Class Reference">
     <keyword ref="tqdragenterevent.html">TQDragEnterEvent</keyword>
     <section ref="tqdragenterevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqdragleaveevent.html" title="TQDragLeaveEvent Class Reference">
     <keyword ref="tqdragleaveevent.html">TQDragLeaveEvent</keyword>
     <section ref="tqdragleaveevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqdragmoveevent.html" title="TQDragMoveEvent Class Reference">
     <keyword ref="tqdragmoveevent.html">TQDragMoveEvent</keyword>
@@ -2197,7 +2197,7 @@
     <keyword ref="tqdragmoveevent.html#answerRect">answerRect</keyword>
     <keyword ref="tqdragmoveevent.html#ignore">ignore</keyword>
     <section ref="tqdragmoveevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqdragobject.html" title="TQDragObject Class Reference">
     <keyword ref="tqdragobject.html">TQDragObject</keyword>
@@ -2232,7 +2232,7 @@
     <keyword ref="tqdropevent.html#setPoint">setPoint</keyword>
     <keyword ref="tqdropevent.html#source">source</keyword>
     <section ref="tqdropevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqdropsite.html" title="TQDropSite Class Reference">
     <keyword ref="tqdropsite.html#~TQDropSite">~TQDropSite</keyword>
@@ -2270,38 +2270,38 @@
     <section ref="tqeuckrcodec-members.html" title="List of All Member Functions"/>
     <section ref="tqeuckrcodec-h.html" title="Header File"/>
 </section>
-<section ref="ntqevent.html" title="QEvent Class Reference">
-    <keyword ref="ntqevent.html">QEvent</keyword>
-    <keyword ref="ntqevent.html#Type">Type</keyword>
-    <keyword ref="ntqevent.html#spontaneous">spontaneous</keyword>
-    <keyword ref="ntqevent.html#type">type</keyword>
-    <keyword ref="ntqevent.html#~QEvent">~QEvent</keyword>
-    <section ref="qevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+<section ref="tqevent.html" title="TQEvent Class Reference">
+    <keyword ref="tqevent.html">TQEvent</keyword>
+    <keyword ref="tqevent.html#Type">Type</keyword>
+    <keyword ref="tqevent.html#spontaneous">spontaneous</keyword>
+    <keyword ref="tqevent.html#type">type</keyword>
+    <keyword ref="tqevent.html#~TQEvent">~TQEvent</keyword>
+    <section ref="tqevent-members.html" title="List of All Member Functions"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqeventloop.html" title="QEventLoop Class Reference">
-    <keyword ref="ntqeventloop.html">QEventLoop</keyword>
-    <keyword ref="ntqeventloop.html#ProcessEvents">ProcessEvents</keyword>
-    <keyword ref="ntqeventloop.html#ProcessEventsFlags">ProcessEventsFlags</keyword>
-    <keyword ref="ntqeventloop.html#aboutToBlock">aboutToBlock</keyword>
-    <keyword ref="ntqeventloop.html#activateSocketNotifiers">activateSocketNotifiers</keyword>
-    <keyword ref="ntqeventloop.html#activateTimers">activateTimers</keyword>
-    <keyword ref="ntqeventloop.html#awake">awake</keyword>
-    <keyword ref="ntqeventloop.html#enterLoop">enterLoop</keyword>
-    <keyword ref="ntqeventloop.html#exec">exec</keyword>
-    <keyword ref="ntqeventloop.html#exit">exit</keyword>
-    <keyword ref="ntqeventloop.html#exitLoop">exitLoop</keyword>
-    <keyword ref="ntqeventloop.html#hasPendingEvents">hasPendingEvents</keyword>
-    <keyword ref="ntqeventloop.html#loopLevel">loopLevel</keyword>
-    <keyword ref="ntqeventloop.html#processEvents">processEvents</keyword>
-    <keyword ref="ntqeventloop.html#registerSocketNotifier">registerSocketNotifier</keyword>
-    <keyword ref="ntqeventloop.html#setSocketNotifierPending">setSocketNotifierPending</keyword>
-    <keyword ref="ntqeventloop.html#timeToWait">timeToWait</keyword>
-    <keyword ref="ntqeventloop.html#unregisterSocketNotifier">unregisterSocketNotifier</keyword>
-    <keyword ref="ntqeventloop.html#wakeUp">wakeUp</keyword>
-    <keyword ref="ntqeventloop.html#~QEventLoop">~QEventLoop</keyword>
-    <section ref="qeventloop-members.html" title="List of All Member Functions"/>
-    <section ref="qeventloop-h.html" title="Header File"/>
+<section ref="tqeventloop.html" title="TQEventLoop Class Reference">
+    <keyword ref="tqeventloop.html">TQEventLoop</keyword>
+    <keyword ref="tqeventloop.html#ProcessEvents">ProcessEvents</keyword>
+    <keyword ref="tqeventloop.html#ProcessEventsFlags">ProcessEventsFlags</keyword>
+    <keyword ref="tqeventloop.html#aboutToBlock">aboutToBlock</keyword>
+    <keyword ref="tqeventloop.html#activateSocketNotifiers">activateSocketNotifiers</keyword>
+    <keyword ref="tqeventloop.html#activateTimers">activateTimers</keyword>
+    <keyword ref="tqeventloop.html#awake">awake</keyword>
+    <keyword ref="tqeventloop.html#enterLoop">enterLoop</keyword>
+    <keyword ref="tqeventloop.html#exec">exec</keyword>
+    <keyword ref="tqeventloop.html#exit">exit</keyword>
+    <keyword ref="tqeventloop.html#exitLoop">exitLoop</keyword>
+    <keyword ref="tqeventloop.html#hasPendingEvents">hasPendingEvents</keyword>
+    <keyword ref="tqeventloop.html#loopLevel">loopLevel</keyword>
+    <keyword ref="tqeventloop.html#processEvents">processEvents</keyword>
+    <keyword ref="tqeventloop.html#registerSocketNotifier">registerSocketNotifier</keyword>
+    <keyword ref="tqeventloop.html#setSocketNotifierPending">setSocketNotifierPending</keyword>
+    <keyword ref="tqeventloop.html#timeToWait">timeToWait</keyword>
+    <keyword ref="tqeventloop.html#unregisterSocketNotifier">unregisterSocketNotifier</keyword>
+    <keyword ref="tqeventloop.html#wakeUp">wakeUp</keyword>
+    <keyword ref="tqeventloop.html#~TQEventLoop">~TQEventLoop</keyword>
+    <section ref="tqeventloop-members.html" title="List of All Member Functions"/>
+    <section ref="tqeventloop-h.html" title="Header File"/>
 </section>
 <section ref="tqfile.html" title="TQFile Class Reference">
     <keyword ref="tqfile.html">TQFile</keyword>
@@ -2476,7 +2476,7 @@
     <keyword ref="qfocusevent.html#resetReason">resetReason</keyword>
     <keyword ref="qfocusevent.html#setReason">setReason</keyword>
     <section ref="qfocusevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqfont.html" title="TQFont Class Reference">
     <keyword ref="tqfont.html">TQFont</keyword>
@@ -3048,7 +3048,7 @@
 <section ref="qhideevent.html" title="QHideEvent Class Reference">
     <keyword ref="qhideevent.html">QHideEvent</keyword>
     <section ref="qhideevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqhostaddress.html" title="TQHostAddress Class Reference">
     <keyword ref="tqhostaddress.html">TQHostAddress</keyword>
@@ -3157,7 +3157,7 @@
     <keyword ref="tqicondragevent.html#ignore">ignore</keyword>
     <keyword ref="tqicondragevent.html#isAccepted">isAccepted</keyword>
     <section ref="tqicondragevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqicondragitem.html" title="TQIconDragItem Class Reference">
     <keyword ref="tqicondragitem.html">TQIconDragItem</keyword>
@@ -3541,7 +3541,7 @@
     <keyword ref="qimevent.html#selectionLength">selectionLength</keyword>
     <keyword ref="qimevent.html#text">text</keyword>
     <section ref="qimevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="ntqinputdialog.html" title="QInputDialog Class Reference">
     <keyword ref="ntqinputdialog.html">QInputDialog</keyword>
@@ -3722,7 +3722,7 @@
     <keyword ref="qkeyevent.html#stateAfter">stateAfter</keyword>
     <keyword ref="qkeyevent.html#text">text</keyword>
     <section ref="qkeyevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="ntqkeysequence.html" title="QKeySequence Class Reference">
     <keyword ref="ntqkeysequence.html">QKeySequence</keyword>
@@ -4753,14 +4753,14 @@
     <keyword ref="qmouseevent.html#x">x</keyword>
     <keyword ref="qmouseevent.html#y">y</keyword>
     <section ref="qmouseevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="qmoveevent.html" title="QMoveEvent Class Reference">
     <keyword ref="qmoveevent.html">QMoveEvent</keyword>
     <keyword ref="qmoveevent.html#oldPos">oldPos</keyword>
     <keyword ref="qmoveevent.html#pos">pos</keyword>
     <section ref="qmoveevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqmovie.html" title="TQMovie Class Reference">
     <keyword ref="tqmovie.html">TQMovie</keyword>
@@ -5197,7 +5197,7 @@
     <keyword ref="tqpaintevent.html#rect">rect</keyword>
     <keyword ref="tqpaintevent.html#region">region</keyword>
     <section ref="tqpaintevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqpair.html" title="TQPair Class Reference">
     <keyword ref="tqpair.html">TQPair</keyword>
@@ -5967,7 +5967,7 @@
     <keyword ref="qresizeevent.html#oldSize">oldSize</keyword>
     <keyword ref="qresizeevent.html#size">size</keyword>
     <section ref="qresizeevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="ntqscrollbar.html" title="QScrollBar Class Reference">
     <keyword ref="ntqscrollbar.html">QScrollBar</keyword>
@@ -6182,7 +6182,7 @@
 <section ref="qshowevent.html" title="QShowEvent Class Reference">
     <keyword ref="qshowevent.html">QShowEvent</keyword>
     <section ref="qshowevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqsignal.html" title="TQSignal Class Reference">
     <keyword ref="tqsignal.html">TQSignal</keyword>
@@ -7564,7 +7564,7 @@
     <keyword ref="qtabletevent.html#y">y</keyword>
     <keyword ref="qtabletevent.html#yTilt">yTilt</keyword>
     <section ref="qtabletevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="ntqtabwidget.html" title="QTabWidget Class Reference">
     <keyword ref="ntqtabwidget.html">QTabWidget</keyword>
@@ -8013,7 +8013,7 @@
     <keyword ref="tqtimerevent.html">TQTimerEvent</keyword>
     <keyword ref="tqtimerevent.html#timerId">timerId</keyword>
     <section ref="tqtimerevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqtoolbar.html" title="TQToolBar Class Reference">
     <keyword ref="tqtoolbar.html">TQToolBar</keyword>
@@ -8129,44 +8129,44 @@
     <section ref="tqtooltipgroup-members.html" title="List of All Member Functions"/>
     <section ref="tqtooltip-h.html" title="Header File"/>
 </section>
-<section ref="ntqtranslator.html" title="QTranslator Class Reference">
-    <keyword ref="ntqtranslator.html">QTranslator</keyword>
-    <keyword ref="ntqtranslator.html#SaveMode">SaveMode</keyword>
-    <keyword ref="ntqtranslator.html#clear">clear</keyword>
-    <keyword ref="ntqtranslator.html#contains">contains</keyword>
-    <keyword ref="ntqtranslator.html#findMessage">findMessage</keyword>
-    <keyword ref="ntqtranslator.html#insert">insert</keyword>
-    <keyword ref="ntqtranslator.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqtranslator.html#load">load</keyword>
-    <keyword ref="ntqtranslator.html#messages">messages</keyword>
-    <keyword ref="ntqtranslator.html#remove">remove</keyword>
-    <keyword ref="ntqtranslator.html#save">save</keyword>
-    <keyword ref="ntqtranslator.html#squeeze">squeeze</keyword>
-    <keyword ref="ntqtranslator.html#unsqueeze">unsqueeze</keyword>
-    <keyword ref="ntqtranslator.html#~QTranslator">~QTranslator</keyword>
-    <section ref="qtranslator-members.html" title="List of All Member Functions"/>
-    <section ref="qtranslator-h.html" title="Header File"/>
+<section ref="tqtranslator.html" title="TQTranslator Class Reference">
+    <keyword ref="tqtranslator.html">TQTranslator</keyword>
+    <keyword ref="tqtranslator.html#SaveMode">SaveMode</keyword>
+    <keyword ref="tqtranslator.html#clear">clear</keyword>
+    <keyword ref="tqtranslator.html#contains">contains</keyword>
+    <keyword ref="tqtranslator.html#findMessage">findMessage</keyword>
+    <keyword ref="tqtranslator.html#insert">insert</keyword>
+    <keyword ref="tqtranslator.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqtranslator.html#load">load</keyword>
+    <keyword ref="tqtranslator.html#messages">messages</keyword>
+    <keyword ref="tqtranslator.html#remove">remove</keyword>
+    <keyword ref="tqtranslator.html#save">save</keyword>
+    <keyword ref="tqtranslator.html#squeeze">squeeze</keyword>
+    <keyword ref="tqtranslator.html#unsqueeze">unsqueeze</keyword>
+    <keyword ref="tqtranslator.html#~TQTranslator">~TQTranslator</keyword>
+    <section ref="tqtranslator-members.html" title="List of All Member Functions"/>
+    <section ref="tqtranslator-h.html" title="Header File"/>
 </section>
-<section ref="qtranslatormessage.html" title="QTranslatorMessage Class Reference">
-    <keyword ref="qtranslatormessage.html">QTranslatorMessage</keyword>
-    <keyword ref="qtranslatormessage.html#Prefix">Prefix</keyword>
-    <keyword ref="qtranslatormessage.html#comment">comment</keyword>
-    <keyword ref="qtranslatormessage.html#commonPrefix">commonPrefix</keyword>
-    <keyword ref="qtranslatormessage.html#context">context</keyword>
-    <keyword ref="qtranslatormessage.html#hash">hash</keyword>
-    <keyword ref="qtranslatormessage.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qtranslatormessage.html#operator-lt">operator&lt;</keyword>
-    <keyword ref="qtranslatormessage.html#operator-lt-eq">operator&lt;=</keyword>
-    <keyword ref="qtranslatormessage.html#operator-eq">operator=</keyword>
-    <keyword ref="qtranslatormessage.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qtranslatormessage.html#operator-gt">operator&gt;</keyword>
-    <keyword ref="qtranslatormessage.html#operator-gt-eq">operator&gt;=</keyword>
-    <keyword ref="qtranslatormessage.html#setTranslation">setTranslation</keyword>
-    <keyword ref="qtranslatormessage.html#sourceText">sourceText</keyword>
-    <keyword ref="qtranslatormessage.html#translation">translation</keyword>
-    <keyword ref="qtranslatormessage.html#write">write</keyword>
-    <section ref="qtranslatormessage-members.html" title="List of All Member Functions"/>
-    <section ref="qtranslator-h.html" title="Header File"/>
+<section ref="tqtranslatormessage.html" title="TQTranslatorMessage Class Reference">
+    <keyword ref="tqtranslatormessage.html">TQTranslatorMessage</keyword>
+    <keyword ref="tqtranslatormessage.html#Prefix">Prefix</keyword>
+    <keyword ref="tqtranslatormessage.html#comment">comment</keyword>
+    <keyword ref="tqtranslatormessage.html#commonPrefix">commonPrefix</keyword>
+    <keyword ref="tqtranslatormessage.html#context">context</keyword>
+    <keyword ref="tqtranslatormessage.html#hash">hash</keyword>
+    <keyword ref="tqtranslatormessage.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqtranslatormessage.html#operator-lt">operator&lt;</keyword>
+    <keyword ref="tqtranslatormessage.html#operator-lt-eq">operator&lt;=</keyword>
+    <keyword ref="tqtranslatormessage.html#operator-eq">operator=</keyword>
+    <keyword ref="tqtranslatormessage.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqtranslatormessage.html#operator-gt">operator&gt;</keyword>
+    <keyword ref="tqtranslatormessage.html#operator-gt-eq">operator&gt;=</keyword>
+    <keyword ref="tqtranslatormessage.html#setTranslation">setTranslation</keyword>
+    <keyword ref="tqtranslatormessage.html#sourceText">sourceText</keyword>
+    <keyword ref="tqtranslatormessage.html#translation">translation</keyword>
+    <keyword ref="tqtranslatormessage.html#write">write</keyword>
+    <section ref="tqtranslatormessage-members.html" title="List of All Member Functions"/>
+    <section ref="tqtranslator-h.html" title="Header File"/>
 </section>
 <section ref="tqtsciicodec.html" title="TQTsciiCodec Class Reference">
     <keyword ref="tqtsciicodec.html">TQTsciiCodec</keyword>
@@ -8619,7 +8619,7 @@
     <keyword ref="qwheelevent.html#x">x</keyword>
     <keyword ref="qwheelevent.html#y">y</keyword>
     <section ref="qwheelevent-members.html" title="List of All Member Functions"/>
-    <section ref="qevent-h.html" title="Header File"/>
+    <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqwidget.html" title="TQWidget Class Reference">
     <keyword ref="tqwidget.html">TQWidget</keyword>

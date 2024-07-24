@@ -303,7 +303,7 @@ Inherited by TQCanvasView, QTable, QGridView, TQIconView, QListBox, QListView, a
 .BI "virtual void \fBsetVBarGeometry\fR ( QScrollBar & vbar, int x, int y, int w, int h )"
 .br
 .ti -1c
-.BI "virtual bool \fBeventFilter\fR ( TQObject * obj, QEvent * e )"
+.BI "virtual bool \fBeventFilter\fR ( TQObject * obj, TQEvent * e )"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -656,7 +656,7 @@ Scrolls the content so that the point \fI(x, y)\fR is visible with at least 50-p
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
 Scrolls the content so that the point \fI(x, y)\fR is visible with at least the \fIxmargin\fR and \fIymargin\fR margins (if possible, otherwise centered).
-.SH "bool QScrollView::eventFilter ( TQObject * obj, QEvent * e )\fC [virtual protected]\fR"
+.SH "bool QScrollView::eventFilter ( TQObject * obj, TQEvent * e )\fC [virtual protected]\fR"
 This event filter ensures the scroll bars are updated when a single contents widget is resized, shown, hidden or destroyed; it passes mouse events to the QScrollView. The event is in \fIe\fR and the object is in \fIobj\fR.
 .PP
 Reimplemented from TQObject.

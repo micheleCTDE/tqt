@@ -1484,7 +1484,7 @@ bool qt_xdnd_handle_badwindow()
 
 
 /*!
-    \class TQDragMoveEvent ntqevent.h
+    \class TQDragMoveEvent tqevent.h
     \ingroup events
     \ingroup draganddrop
     \brief The TQDragMoveEvent class provides an event which is sent while a drag and drop is in progress.
@@ -1658,7 +1658,7 @@ bool qt_dnd_enable( TQWidget* w, bool on )
 
 
 /*!
-    \class TQDropEvent ntqevent.h
+    \class TQDropEvent tqevent.h
     \ingroup events
     \ingroup draganddrop
 

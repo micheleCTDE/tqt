@@ -124,7 +124,7 @@ translation support, like this:
 \endcode
 
 tr() (simplifying somewhat) maps from \c{const char *} to a
-Unicode string, and uses installable \l QTranslator objects to do the
+Unicode string, and uses installable \l TQTranslator objects to do the
 mapping.
 
 Qt provides a number of built-in \l TQTextCodec classes, that is,

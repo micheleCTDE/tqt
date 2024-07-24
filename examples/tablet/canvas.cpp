@@ -11,7 +11,7 @@
 
 #include <ntqapplication.h>
 #include <tqpainter.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <tqrect.h>
 
 const bool no_writing = FALSE;

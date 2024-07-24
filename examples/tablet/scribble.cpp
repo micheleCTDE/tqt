@@ -11,7 +11,7 @@
 #include "scribble.h"
 
 #include <ntqapplication.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <tqpainter.h>
 #include <tqtoolbar.h>
 #include <tqtoolbutton.h>

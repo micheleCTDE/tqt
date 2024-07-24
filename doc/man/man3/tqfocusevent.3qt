@@ -9,9 +9,9 @@
 .SH NAME
 QFocusEvent \- Event parameters for widget focus events
 .SH SYNOPSIS
-\fC#include <ntqevent.h>\fR
+\fC#include <tqevent.h>\fR
 .PP
-Inherits QEvent.
+Inherits TQEvent.
 .PP
 .SS "Public Members"
 .in +1c
@@ -73,7 +73,7 @@ See the keyboard focus overview for more about focus.
 .SH "QFocusEvent::QFocusEvent ( Type type )"
 Constructs a focus event object.
 .PP
-The \fItype\fR parameter must be either QEvent::FocusIn or QEvent::FocusOut.
+The \fItype\fR parameter must be either TQEvent::FocusIn or TQEvent::FocusOut.
 .SH "bool QFocusEvent::gotFocus () const"
 Returns TRUE if the widget received the text input focus; otherwise returns FALSE.
 .SH "bool QFocusEvent::lostFocus () const"

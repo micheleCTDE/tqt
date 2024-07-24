@@ -47,7 +47,7 @@
 #include <tqpopupmenu.h>
 #include <tqaction.h>
 #include <tqfileinfo.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <tqtextstream.h>
 #include <tqtextcodec.h>
 

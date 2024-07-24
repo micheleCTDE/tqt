@@ -50,7 +50,7 @@
 //
 
 #if defined(QT_USE_GLIBMAINLOOP)
-#include "qeventloop_glib_p.h"  // use a different header file!!!
+#include "tqeventloop_glib_p.h"  // use a different header file!!!
 #else
 
 #ifndef QT_H

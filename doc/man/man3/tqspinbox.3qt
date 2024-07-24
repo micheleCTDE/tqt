@@ -184,7 +184,7 @@ Inherits TQWidget and QRangeControl.
 .BI "virtual void \fBrangeChange\fR ()"
 .br
 .ti -1c
-.BI "virtual bool \fBeventFilter\fR ( TQObject * o, QEvent * ev )"
+.BI "virtual bool \fBeventFilter\fR ( TQObject * o, TQEvent * ev )"
 .br
 .in -1c
 .SS "Protected Slots"
@@ -304,7 +304,7 @@ Returns the full text calculated from the current value, including any prefix an
 Returns the geometry of the "down" button.
 .SH "QLineEdit * QSpinBox::editor () const\fC [protected]\fR"
 Returns a pointer to the embedded QLineEdit.
-.SH "bool QSpinBox::eventFilter ( TQObject * o, QEvent * ev )\fC [virtual protected]\fR"
+.SH "bool QSpinBox::eventFilter ( TQObject * o, TQEvent * ev )\fC [virtual protected]\fR"
 Intercepts and handles the events coming to the embedded QLineEdit that have special meaning for the QSpinBox. The object is passed as \fIo\fR and the event is passed as \fIev\fR.
 .PP
 Reimplemented from TQObject.

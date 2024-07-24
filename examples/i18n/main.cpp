@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqtranslator.h>
+#include <tqtranslator.h>
 #include <tqfileinfo.h>
 #include <ntqmessagebox.h>
 #include <ntqcheckbox.h>

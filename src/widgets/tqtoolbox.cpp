@@ -53,7 +53,7 @@
 #include <ntqlayout.h>
 #include <tqvaluelist.h>
 #include <tqtooltip.h>
-#include <ntqeventloop.h>
+#include <tqeventloop.h>
 #include <tqdatetime.h>
 
 class TQToolBoxButton : public TQButton

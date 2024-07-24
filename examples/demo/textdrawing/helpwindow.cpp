@@ -22,7 +22,7 @@
 #include <tqfiledialog.h>
 #include <ntqapplication.h>
 #include <ntqcombobox.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <ntqlineedit.h>
 #include <tqobjectlist.h>
 #include <tqfileinfo.h>

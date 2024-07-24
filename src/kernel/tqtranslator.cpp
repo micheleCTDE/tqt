@@ -52,7 +52,7 @@ static inline int qt_open(const char *pathname, int flags, mode_t mode)
 # undef truncate
 #endif
 
-#include "ntqtranslator.h"
+#include "tqtranslator.h"
 
 #ifndef TQT_NO_TRANSLATION
 

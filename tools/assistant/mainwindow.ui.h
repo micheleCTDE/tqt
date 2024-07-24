@@ -42,7 +42,7 @@
 #include <tqfontinfo.h>
 #include <ntqaccel.h>
 #include <ntqmetaobject.h>
-#include <ntqeventloop.h>
+#include <tqeventloop.h>
 
 TQPtrList<MainWindow> *MainWindow::windows = 0;
 

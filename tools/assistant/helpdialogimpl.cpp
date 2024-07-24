@@ -43,7 +43,7 @@
 #include <ntqapplication.h>
 #include <ntqcursor.h>
 #include <tqdir.h>
-#include <ntqeventloop.h>
+#include <tqeventloop.h>
 #include <tqfile.h>
 #include <tqfileinfo.h>
 #include <ntqheader.h>

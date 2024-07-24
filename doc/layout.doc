@@ -266,7 +266,7 @@ custom widget as described above. Reimplement TQWidget::resizeEvent()
 to calculate the required distribution of sizes and call \link
 TQWidget::setGeometry() setGeometry\endlink() on each child.
 
-The widget will get an event with \link QEvent::type() type \endlink
+The widget will get an event with \link TQEvent::type() type \endlink
 \c LayoutHint when the layout needs to be recalculated. Reimplement
 TQWidget::event() to be notified of \c LayoutHint events.
 

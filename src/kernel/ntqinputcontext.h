@@ -41,7 +41,7 @@
 #ifndef QT_H
 #include "tqobject.h"
 #include "ntqglobal.h"
-#include "ntqevent.h"
+#include "tqevent.h"
 #include "tqstring.h"
 #include "tqptrlist.h"
 #endif

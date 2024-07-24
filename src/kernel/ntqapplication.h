@@ -42,10 +42,10 @@
 #define TQAPPLICATION_H
 
 #ifndef QT_H
-#include "ntqdesktopwidget.h"
+#include "tqdesktopwidget.h"
 #include "tqasciidict.h"
 #include "tqpalette.h"
-#include "ntqtranslator.h"
+#include "tqtranslator.h"
 #include "tqstrlist.h"
 #include "tqstringlist.h"
 #endif // QT_H

@@ -41,7 +41,7 @@
 #include "ntqdockwindow.h"
 
 #ifndef TQT_NO_MAINWINDOW
-#include "ntqdesktopwidget.h"
+#include "tqdesktopwidget.h"
 #include "ntqdockarea.h"
 #include "tqwidgetresizehandler_p.h"
 #include "qtitlebar_p.h"

@@ -9,7 +9,7 @@
 
 #include <ntqapplication.h>
 #include <ntqcursor.h>
-#include <ntqeventloop.h>
+#include <tqeventloop.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>
 #include <tqfileinfo.h>

@@ -41,7 +41,7 @@
 #include "qplatformdefs.h"
 
 #include "tqthread.h"
-#include "ntqeventloop.h"
+#include "tqeventloop.h"
 #include <private/tqthreadinstance_p.h>
 
 #ifndef QT_H

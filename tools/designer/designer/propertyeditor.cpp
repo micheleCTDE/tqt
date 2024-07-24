@@ -63,7 +63,7 @@
 #include <ntqhbox.h>
 #include <tqfontdialog.h>
 #include <ntqspinbox.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <tqobjectlist.h>
 #include <ntqlistbox.h>
 #include <tqfontdatabase.h>

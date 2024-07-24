@@ -50,7 +50,7 @@
 
 #include "tqfontmetrics.h"
 #include "tqpainter.h"
-#include "ntqevent.h"
+#include "tqevent.h"
 #include "tqpalette.h"
 #include "tqmime.h"
 #include "tqimage.h"

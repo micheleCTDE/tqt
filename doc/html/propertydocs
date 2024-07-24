@@ -5056,7 +5056,7 @@ sizeHint().
 &lt;p&gt;This property holds whether the widget is under the mouse cursor.
 &lt;p&gt;This value is not updated properly during drag and drop
 operations.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqevent.html#Type-enum"&gt;QEvent::Enter&lt;/a&gt; and &lt;a href="ntqevent.html#Type-enum"&gt;QEvent::Leave&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqevent.html#Type-enum"&gt;TQEvent::Enter&lt;/a&gt; and &lt;a href="tqevent.html#Type-enum"&gt;TQEvent::Leave&lt;/a&gt;.
 
 &lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#hasMouse"&gt;hasMouse&lt;/a&gt;().
 </doc>

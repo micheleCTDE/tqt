@@ -15,7 +15,7 @@
 #include <tqstrlist.h>
 #include <tqdragobject.h>
 #include <ntqmessagebox.h>
-#include <ntqevent.h>
+#include <tqevent.h>
 #include <tqpopupmenu.h>
 #include <ntqcursor.h>
 #include <ntqapplication.h>

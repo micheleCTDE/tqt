@@ -1,11 +1,11 @@
 /**
 ** TQt->glib main event loop integration by Norbert Frese 2005
-** code based on qeventloop_x11.cpp 3.3.5
+** code based on tqeventloop_x11.cpp 3.3.5
 **
 */
 
 /****************************************************************************
-** $Id: qt/qeventloop_x11_glib.cpp
+** $Id: qt/tqeventloop_x11_glib.cpp
 **
 ** Implementation of TQEventLoop class
 **
@@ -39,8 +39,8 @@
 **
 **********************************************************************/
 
-#include "qeventloop_glib_p.h" // includes qplatformdefs.h
-#include "ntqeventloop.h"
+#include "tqeventloop_glib_p.h" // includes qplatformdefs.h
+#include "tqeventloop.h"
 #include "ntqapplication.h"
 #include "tqbitarray.h"
 #include "tqcolor_p.h"
@@ -62,7 +62,7 @@
 
 typedef struct {
 	GSource source;
-	TQEventLoop * qeventLoop;
+	TQEventLoop * tqeventLoop;
 } TQtGSource;
 
 static gboolean qt_gsource_prepare  ( GSource *source, gint *timeout );
@@ -83,7 +83,7 @@ static GSourceFuncs qt_gsource_funcs = {
 static gboolean qt_gsource_prepare ( GSource *source, gint *timeout )
 {
 	TQtGSource * qtGSource = (TQtGSource*) source;
-	TQEventLoop* candidateEventLoop = qtGSource->qeventLoop;
+	TQEventLoop* candidateEventLoop = qtGSource->tqeventLoop;
 	TQEventLoop* activeThreadEventLoop = TQApplication::eventLoop();
 
 	if (candidateEventLoop == activeThreadEventLoop) {
@@ -98,7 +98,7 @@ static gboolean qt_gsource_prepare ( GSource *source, gint *timeout )
 static gboolean qt_gsource_check ( GSource *source )
 {
 	TQtGSource * qtGSource = (TQtGSource*) source;
-	TQEventLoop* candidateEventLoop = qtGSource->qeventLoop;
+	TQEventLoop* candidateEventLoop = qtGSource->tqeventLoop;
 	TQEventLoop* activeThreadEventLoop = TQApplication::eventLoop();
 
 	if (candidateEventLoop == activeThreadEventLoop) {
@@ -116,7 +116,7 @@ static gboolean qt_gsource_dispatch ( GSource *source, GSourceFunc callback, gpo
 	Q_UNUSED(user_data);
 
 	TQtGSource * qtGSource = (TQtGSource*) source;
-	TQEventLoop* candidateEventLoop = qtGSource->qeventLoop;
+	TQEventLoop* candidateEventLoop = qtGSource->tqeventLoop;
 	TQEventLoop* activeThreadEventLoop = TQApplication::eventLoop();
 
 	if (candidateEventLoop == activeThreadEventLoop) {
@@ -143,7 +143,7 @@ static const int XKeyRelease = KeyRelease;
 // from qapplication.cpp
 extern bool tqt_is_gui_used;
 
-// from qeventloop_unix.cpp
+// from tqeventloop_unix.cpp
 extern timeval *qt_wait_timer();
 extern void cleanupTimers();
 
@@ -219,7 +219,7 @@ void TQEventLoop::init()
 	// new GSource
 	TQtGSource * qtGSource = (TQtGSource*) g_source_new(&qt_gsource_funcs, sizeof(TQtGSource));
 	g_source_set_can_recurse ((GSource*)qtGSource, TRUE);
-	qtGSource->qeventLoop = this;
+	qtGSource->tqeventLoop = this;
 
 	// init main loop and attach gsource
 #ifdef DEBUG_QT_GLIBMAINLOOP
