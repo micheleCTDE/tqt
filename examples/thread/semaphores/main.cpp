@@ -15,7 +15,7 @@
 #include <tqmutex.h>
 #include <ntqlayout.h>
 #include <ntqmessagebox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 
 #if defined(TQT_NO_THREAD)
 #  error Thread support not enabled.

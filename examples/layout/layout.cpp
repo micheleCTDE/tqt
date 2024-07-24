@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqcolor.h>
 #include <ntqpushbutton.h>
 #include <ntqlayout.h>

@@ -11,7 +11,7 @@
 #include <ntqpushbutton.h>
 #include <tqpixmap.h>
 #include <tqimage.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqfiledialog.h>
 #include <tqregexp.h>
 

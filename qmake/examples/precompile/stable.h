@@ -6,5 +6,5 @@
 # include <iostream>
 # include <ntqapplication.h>
 # include <ntqpushbutton.h>
-# include <ntqlabel.h>
+# include <tqlabel.h>
 #endif

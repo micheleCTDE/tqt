@@ -47,7 +47,7 @@
 #include <tqfile.h>
 #include <tqfileinfo.h>
 #include <ntqheader.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlineedit.h>
 #include <ntqmessagebox.h>
 #include <tqpixmap.h>

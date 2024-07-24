@@ -18,7 +18,7 @@
 #include <tqmovie.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqstatusbar.h>
 #include <ntqmessagebox.h>
 #include <tqprinter.h>
@@ -29,10 +29,10 @@
 #include <tqtextedit.h>
 #include <tqpainter.h>
 #include <tqpaintdevicemetrics.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <tqobjectlist.h>
 #include <ntqvbox.h>
-#include <ntqsimplerichtext.h>
+#include <tqsimplerichtext.h>
 
 #include "filesave.xpm"
 #include "fileopen.xpm"

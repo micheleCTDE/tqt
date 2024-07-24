@@ -13,7 +13,7 @@
 #include "qtetrixb.h"
 #include <ntqframe.h>
 #include <ntqlcdnumber.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqpushbutton.h>
 #include <tqpainter.h>
 

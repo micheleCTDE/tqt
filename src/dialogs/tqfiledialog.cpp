@@ -68,7 +68,7 @@
 #include "ntqguardedptr.h"
 #include "ntqhbox.h"
 #include "ntqheader.h"
-#include "ntqlabel.h"
+#include "tqlabel.h"
 #include "ntqlayout.h"
 #include "ntqlibrary.h"
 #include "ntqlineedit.h"

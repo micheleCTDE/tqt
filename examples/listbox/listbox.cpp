@@ -9,7 +9,7 @@
 
 #include "listbox.h"
 
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqradiobutton.h>
 #include <ntqcheckbox.h>
 #include <ntqspinbox.h>

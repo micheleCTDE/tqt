@@ -13,7 +13,7 @@
 #include <ntqcombobox.h>
 #include <ntqframe.h>
 #include <ntqvalidator.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <ntqhbox.h>
 

@@ -46,7 +46,7 @@
 #include <uib.h>
 #include <ntqapplication.h>
 #include <tqtooltip.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <tqobjectlist.h>
 #include <private/qpluginmanager_p.h>
 #include <tqmime.h>
@@ -75,7 +75,7 @@
 #include <ntqlineedit.h>
 #include <ntqspinbox.h>
 #include <ntqmultilineedit.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqwidget.h>
 #include <ntqtabwidget.h>
 #include <ntqcombobox.h>

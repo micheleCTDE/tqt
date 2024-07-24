@@ -45,7 +45,7 @@
 #include "ntqapplication.h"
 #include "ntqcheckbox.h"
 #include "tqdict.h"
-#include "ntqlabel.h"
+#include "tqlabel.h"
 #include "ntqlayout.h"
 #include "ntqmessagebox.h"
 #include "ntqpushbutton.h"

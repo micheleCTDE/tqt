@@ -45,7 +45,7 @@
 #include "sourcefile.h"
 
 #include <tqiconview.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqfileinfo.h>
 #include <tqdir.h>
 #include <ntqpushbutton.h>

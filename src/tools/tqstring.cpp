@@ -56,8 +56,8 @@
 #ifndef TQT_NO_TEXTCODEC
 #include "tqtextcodec.h"
 #endif
-#include "ntqlocale.h"
-#include "qlocale_p.h"
+#include "tqlocale.h"
+#include "tqlocale_p.h"
 
 #include "qunicodetables_p.h"
 #include <limits.h>

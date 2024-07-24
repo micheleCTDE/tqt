@@ -49,7 +49,7 @@
 #include <tqobjectlist.h>
 #include <ntqheader.h>
 #include <ntqpushbutton.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 
 /*
  *  Constructs a ProjectSettings which is a child of 'parent', with the

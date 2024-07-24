@@ -13,10 +13,10 @@
 #include <ntqlistview.h>
 #include <ntqlayout.h>
 #include <tqwidget.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqpushbutton.h>
 #include <ntqlineedit.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqcheckbox.h>
 #include <tqfile.h>
 #include <tqtextstream.h>

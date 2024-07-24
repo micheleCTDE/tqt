@@ -12,7 +12,7 @@
 
 #include <tqwidget.h>
 #include <tqmenubar.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 
 
 class MenuExample : public TQWidget

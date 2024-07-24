@@ -111,7 +111,7 @@ in Western Europe or North America, but for fast typists or people
 using special input methods using text() is beneficial.
 
 All the function arguments in TQt that may be user-visible strings, \l
-QLabel::setText() and a many others, take \c{const TQString &}s.
+TQLabel::setText() and a many others, take \c{const TQString &}s.
 \l TQString provides implicit casting from \c{const char *}
 so that things like
 \code

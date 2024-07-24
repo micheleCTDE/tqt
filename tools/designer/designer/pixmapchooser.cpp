@@ -47,7 +47,7 @@
 #include <ntqapplication.h>
 #include <tqimage.h>
 #include <tqpainter.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlineedit.h>
 #include <ntqpushbutton.h>
 #include <tqiconview.h>

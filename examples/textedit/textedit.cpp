@@ -24,7 +24,7 @@
 #include <tqfiledialog.h>
 #include <tqprinter.h>
 #include <tqpaintdevicemetrics.h>
-#include <ntqsimplerichtext.h>
+#include <tqsimplerichtext.h>
 #include <tqcolordialog.h>
 #include <tqpainter.h>
 

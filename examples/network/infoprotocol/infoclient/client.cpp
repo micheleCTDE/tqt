@@ -11,7 +11,7 @@
 #include <ntqapplication.h>
 #include <tqtextedit.h>
 #include <ntqlineedit.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqpushbutton.h>
 #include <tqtextstream.h>
 #include <ntqlistbox.h>

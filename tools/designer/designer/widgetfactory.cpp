@@ -68,7 +68,7 @@
 #include <ntqspinbox.h>
 #include <ntqmultilineedit.h>
 #include <tqtextedit.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <tqwidgetstack.h>
 #include <ntqcombobox.h>

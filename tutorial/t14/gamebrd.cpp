@@ -8,7 +8,7 @@
 
 #include <tqfont.h>
 #include <ntqapplication.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqaccel.h>
 #include <ntqpushbutton.h>
 #include <ntqlcdnumber.h>

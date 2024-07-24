@@ -1830,7 +1830,7 @@ to
     </message>
 </context>
 <context>
-    <name>QWhatsThisButton</name>
+    <name>TQWhatsThisButton</name>
     <message>
         <source>What&apos;s this?</source>
         <translation>מה זה?</translation>

@@ -35,7 +35,7 @@
 
 #include <tqcolordialog.h>
 #include <tqpalette.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqpainter.h>
 #include <tqimage.h>
 #include <tqpixmap.h>

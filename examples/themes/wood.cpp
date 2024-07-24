@@ -18,7 +18,7 @@
 #include "tqpixmap.h" // for now
 #include "tqpalette.h" // for now
 #include "tqwidget.h"
-#include "ntqlabel.h"
+#include "tqlabel.h"
 #include "tqimage.h"
 #include "ntqpushbutton.h"
 #include "tqwidget.h"

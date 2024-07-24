@@ -2,7 +2,7 @@
 #include <ntqcheckbox.h>
 #include <tqclipboard.h>
 #include <ntqcombobox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <ntqpushbutton.h>
 #include <tqregexp.h>

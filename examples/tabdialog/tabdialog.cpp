@@ -10,7 +10,7 @@
 #include "tabdialog.h"
 
 #include <ntqvbox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlineedit.h>
 #include <tqdatetime.h>
 #include <ntqbuttongroup.h>

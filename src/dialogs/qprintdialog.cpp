@@ -47,7 +47,7 @@
 #include "tqtextstream.h"
 #include "ntqcombobox.h"
 #include "ntqframe.h"
-#include "ntqlabel.h"
+#include "tqlabel.h"
 #include "ntqlineedit.h"
 #include "ntqpushbutton.h"
 #include "tqprinter.h"

@@ -46,7 +46,7 @@
 #include "ntqapplication.h"
 #include "tqwidget.h"
 #include "tqptrlist.h"
-#include "ntqwhatsthis.h"
+#include "tqwhatsthis.h"
 #include "ntqguardedptr.h"
 #include "tqstatusbar.h"
 #include "ntqdockwindow.h"

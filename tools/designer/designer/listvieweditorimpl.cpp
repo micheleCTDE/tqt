@@ -45,7 +45,7 @@
 #include <ntqlistbox.h>
 #include <ntqlineedit.h>
 #include <ntqcheckbox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqtabwidget.h>
 #include <ntqspinbox.h>
 #include <ntqpushbutton.h>

@@ -48,7 +48,7 @@
 #include "tqpixmap.h"
 #include "tqpixmapcache.h"
 #include "tqtimer.h"
-#include "ntqwhatsthis.h"
+#include "tqwhatsthis.h"
 #include "tqobjectlist.h"
 #include "ntqguardedptr.h"
 #include "qeffects_p.h"
@@ -124,7 +124,7 @@ static void popupSubMenuLater( int msec, TQPopupMenu * receiver ) {
 static bool preventAnimation = FALSE;
 
 #ifndef TQT_NO_WHATSTHIS
-extern void qWhatsThisBDH();
+extern void tqWhatsThisBDH();
 static TQMenuItem* whatsThisItem = 0;
 #endif
 
@@ -816,7 +816,7 @@ void TQPopupMenu::hideAllPopups()
 
 #ifndef TQT_NO_WHATSTHIS
     if (whatsThisItem) {
-	qWhatsThisBDH();
+	tqWhatsThisBDH();
 	whatsThisItem = 0;
     }
 #endif
@@ -2570,7 +2570,7 @@ void TQPopupMenu::setActiveItem( int i )
 	hilitSig( mi->id() );
 #ifndef TQT_NO_WHATSTHIS
     if (whatsThisItem && whatsThisItem != mi) {
-	qWhatsThisBDH();
+	tqWhatsThisBDH();
     }
     whatsThisItem = mi;
 #endif

@@ -46,7 +46,7 @@
 #include <tqstrlist.h>
 #include <ntqmessagebox.h>
 #include <ntqlayout.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqgroupbox.h>
 #include <ntqheader.h>
 #include <ntqcheckbox.h>

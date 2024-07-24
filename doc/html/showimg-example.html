@@ -92,7 +92,7 @@ private:
     <a href="tqpopupmenu.html">TQPopupMenu</a>  *options;
 
     <a href="tqwidget.html">TQWidget</a>    *helpmsg;
-    <a href="ntqlabel.html">TQLabel</a>     *status;
+    <a href="tqlabel.html">TQLabel</a>     *status;
     int         si, sp, ac, co, mo, fd, bd, // Menu item ids
                 td, ta, ba, fa, au, ad, dd,
                 ss, cc, t1, t8, t32;
@@ -151,7 +151,7 @@ private slots:
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="tqclipboard-h.html">tqclipboard.h</a>&gt;
@@ -244,7 +244,7 @@ private slots:
 
     <a href="tqobject.html#connect">connect</a>( options, TQ_SIGNAL(<a href="tqpopupmenu.html#activated">activated</a>(int)), this, TQ_SLOT(doOption(int)) );
 
-    status = new <a href="ntqlabel.html">TQLabel</a>(this);
+    status = new <a href="tqlabel.html">TQLabel</a>(this);
     status-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::WinPanel | TQFrame::Sunken );
 <a name="x1354"></a>    status-&gt;<a href="tqwidget.html#setFixedHeight">setFixedHeight</a>( <a href="tqwidget.html#fontMetrics">fontMetrics</a>().height() + 4 );
 
@@ -364,9 +364,9 @@ void <a name="f408"></a>ImageViewer::updateStatus()
 {
     if ( pm.size() == TQSize( 0, 0 ) ) {
         if ( !filename.isEmpty() )
-            status-&gt;<a href="ntqlabel.html#setText">setText</a>("Could not load image");
+            status-&gt;<a href="tqlabel.html#setText">setText</a>("Could not load image");
         else
-            status-&gt;<a href="ntqlabel.html#setText">setText</a>("No image - select Open from File menu.");
+            status-&gt;<a href="tqlabel.html#setText">setText</a>("No image - select Open from File menu.");
     } else {
         <a href="tqstring.html">TQString</a> message, moremsg;
         message.<a href="tqstring.html#sprintf">sprintf</a>("%dx%d", image.width(), image.height());
@@ -416,7 +416,7 @@ void <a name="f408"></a>ImageViewer::updateStatus()
             }
             message += moremsg;
         }
-        status-&gt;<a href="ntqlabel.html#setText">setText</a>(message);
+        status-&gt;<a href="tqlabel.html#setText">setText</a>(message);
     }
 }
 

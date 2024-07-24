@@ -284,10 +284,10 @@ protected:
 #include &lt;<a href="qlistview-h.html">ntqlistview.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
 #include &lt;<a href="tqwidget-h.html">tqwidget.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="qlineedit-h.html">ntqlineedit.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qcheckbox-h.html">ntqcheckbox.h</a>&gt;
 #include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
 #include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
@@ -352,19 +352,19 @@ void <a name="f277"></a>ABCentralWidget::setupTabWidget()
     <a href="tqwidget.html">TQWidget</a> *input = new <a href="tqwidget.html">TQWidget</a>( tabWidget );
     <a href="qgridlayout.html">TQGridLayout</a> *grid1 = new <a href="qgridlayout.html">TQGridLayout</a>( input, 2, 5, 5, 5 );
 
-    <a href="ntqlabel.html">TQLabel</a> *liFirstName = new <a href="ntqlabel.html">TQLabel</a>( "First &amp;Name", input );
+    <a href="tqlabel.html">TQLabel</a> *liFirstName = new <a href="tqlabel.html">TQLabel</a>( "First &amp;Name", input );
 <a name="x604"></a><a name="x581"></a>    liFirstName-&gt;<a href="tqwidget.html#resize">resize</a>( liFirstName-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>() );
 <a name="x578"></a>    grid1-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( liFirstName, 0, 0 );
 
-    <a href="ntqlabel.html">TQLabel</a> *liLastName = new <a href="ntqlabel.html">TQLabel</a>( "&amp;Last Name", input );
+    <a href="tqlabel.html">TQLabel</a> *liLastName = new <a href="tqlabel.html">TQLabel</a>( "&amp;Last Name", input );
     liLastName-&gt;<a href="tqwidget.html#resize">resize</a>( liLastName-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>() );
     grid1-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( liLastName, 0, 1 );
 
-    <a href="ntqlabel.html">TQLabel</a> *liAddress = new <a href="ntqlabel.html">TQLabel</a>( "Add&amp;ress", input );
+    <a href="tqlabel.html">TQLabel</a> *liAddress = new <a href="tqlabel.html">TQLabel</a>( "Add&amp;ress", input );
     liAddress-&gt;<a href="tqwidget.html#resize">resize</a>( liAddress-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>() );
     grid1-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( liAddress, 0, 2 );
 
-    <a href="ntqlabel.html">TQLabel</a> *liEMail = new <a href="ntqlabel.html">TQLabel</a>( "&amp;E-Mail", input );
+    <a href="tqlabel.html">TQLabel</a> *liEMail = new <a href="tqlabel.html">TQLabel</a>( "&amp;E-Mail", input );
     liEMail-&gt;<a href="tqwidget.html#resize">resize</a>( liEMail-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>() );
     grid1-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( liEMail, 0, 3 );
 
@@ -376,22 +376,22 @@ void <a name="f277"></a>ABCentralWidget::setupTabWidget()
     iFirstName = new <a href="ntqlineedit.html">TQLineEdit</a>( input );
 <a name="x583"></a>    iFirstName-&gt;<a href="tqwidget.html#resize">resize</a>( iFirstName-&gt;<a href="ntqlineedit.html#sizeHint">sizeHint</a>() );
     grid1-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( iFirstName, 1, 0 );
-<a name="x580"></a>    liFirstName-&gt;<a href="ntqlabel.html#setBuddy">setBuddy</a>( iFirstName );
+<a name="x580"></a>    liFirstName-&gt;<a href="tqlabel.html#setBuddy">setBuddy</a>( iFirstName );
 
     iLastName = new <a href="ntqlineedit.html">TQLineEdit</a>( input );
     iLastName-&gt;<a href="tqwidget.html#resize">resize</a>( iLastName-&gt;<a href="ntqlineedit.html#sizeHint">sizeHint</a>() );
     grid1-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( iLastName, 1, 1 );
-    liLastName-&gt;<a href="ntqlabel.html#setBuddy">setBuddy</a>( iLastName );
+    liLastName-&gt;<a href="tqlabel.html#setBuddy">setBuddy</a>( iLastName );
 
     iAddress = new <a href="ntqlineedit.html">TQLineEdit</a>( input );
     iAddress-&gt;<a href="tqwidget.html#resize">resize</a>( iAddress-&gt;<a href="ntqlineedit.html#sizeHint">sizeHint</a>() );
     grid1-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( iAddress, 1, 2 );
-    liAddress-&gt;<a href="ntqlabel.html#setBuddy">setBuddy</a>( iAddress );
+    liAddress-&gt;<a href="tqlabel.html#setBuddy">setBuddy</a>( iAddress );
 
     iEMail = new <a href="ntqlineedit.html">TQLineEdit</a>( input );
     iEMail-&gt;<a href="tqwidget.html#resize">resize</a>( iEMail-&gt;<a href="ntqlineedit.html#sizeHint">sizeHint</a>() );
     grid1-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( iEMail, 1, 3 );
-    liEMail-&gt;<a href="ntqlabel.html#setBuddy">setBuddy</a>( iEMail );
+    liEMail-&gt;<a href="tqlabel.html#setBuddy">setBuddy</a>( iEMail );
 
     change = new <a href="ntqpushbutton.html">TQPushButton</a>( "&amp;Change", input );
     change-&gt;<a href="tqwidget.html#resize">resize</a>( change-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>() );

@@ -33,7 +33,7 @@
 
 #include "topicchooserimpl.h"
 
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlistbox.h>
 #include <ntqpushbutton.h>
 

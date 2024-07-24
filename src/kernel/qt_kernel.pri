@@ -92,7 +92,7 @@ kernel {
 		  $$KERNEL_P/qrichtext_p.h \
 		  $$KERNEL_P/qinternal_p.h \
 		  $$KERNEL_H/ntqgplugin.h \
-		  $$KERNEL_H/ntqsimplerichtext.h \
+		  $$KERNEL_H/tqsimplerichtext.h \
 		  $$KERNEL_CPP/qscriptengine_p.h \
 		  $$KERNEL_CPP/tqtextengine_p.h \
 		  $$KERNEL_CPP/tqfontengine_p.h \
@@ -261,7 +261,7 @@ kernel {
 		  $$KERNEL_CPP/qinternal.cpp \
 		  $$KERNEL_CPP/qrichtext_p.cpp \
 		  $$KERNEL_CPP/qgplugin.cpp \
-		  $$KERNEL_CPP/qsimplerichtext.cpp \
+		  $$KERNEL_CPP/tqsimplerichtext.cpp \
 		  $$KERNEL_CPP/qscriptengine.cpp \
 		  $$KERNEL_CPP/tqtextlayout.cpp \
 		  $$KERNEL_CPP/tqtextengine.cpp

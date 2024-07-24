@@ -47,7 +47,7 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="tqwidget-h.html">tqwidget.h</a>&gt;
 #include &lt;<a href="qhbox-h.html">ntqhbox.h</a>&gt;
 #include &lt;<a href="qvbox-h.html">ntqvbox.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qlineedit-h.html">ntqlineedit.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="qvalidator-h.html">ntqvalidator.h</a>&gt;
@@ -68,10 +68,10 @@ void <a name="f4"></a>Wizard::setupPage1()
     page1 = new <a href="ntqhbox.html">TQHBox</a>( this );
 <a name="x2"></a>    page1-&gt;<a href="ntqhbox.html#setSpacing">setSpacing</a>(8);
 
-    <a href="ntqlabel.html">TQLabel</a> *info = new <a href="ntqlabel.html">TQLabel</a>( page1 );
+    <a href="tqlabel.html">TQLabel</a> *info = new <a href="tqlabel.html">TQLabel</a>( page1 );
 <a name="x1"></a>    info-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 11 );
 <a name="x14"></a>    info-&gt;<a href="tqwidget.html#setPalette">setPalette</a>( yellow );
-<a name="x4"></a>    info-&gt;<a href="ntqlabel.html#setText">setText</a>( "Enter your personal\n"
+<a name="x4"></a>    info-&gt;<a href="tqlabel.html#setText">setText</a>( "Enter your personal\n"
                    "key here.\n\n"
                    "Your personal key\n"
                    "consists of 4 digits" );
@@ -81,7 +81,7 @@ void <a name="f4"></a>Wizard::setupPage1()
 
     <a href="ntqhbox.html">TQHBox</a> *row1 = new <a href="ntqhbox.html">TQHBox</a>( page );
 
-    (void)new <a href="ntqlabel.html">TQLabel</a>( "Key:", row1 );
+    (void)new <a href="tqlabel.html">TQLabel</a>( "Key:", row1 );
 
     key = new <a href="ntqlineedit.html">TQLineEdit</a>( row1 );
 <a name="x6"></a>    key-&gt;<a href="ntqlineedit.html#setMaxLength">setMaxLength</a>( 4 );
@@ -101,10 +101,10 @@ void <a name="f5"></a>Wizard::setupPage2()
     page2 = new <a href="ntqhbox.html">TQHBox</a>( this );
     page2-&gt;<a href="ntqhbox.html#setSpacing">setSpacing</a>(8);
 
-    <a href="ntqlabel.html">TQLabel</a> *info = new <a href="ntqlabel.html">TQLabel</a>( page2 );
+    <a href="tqlabel.html">TQLabel</a> *info = new <a href="tqlabel.html">TQLabel</a>( page2 );
     info-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 11 );
     info-&gt;<a href="tqwidget.html#setPalette">setPalette</a>( yellow );
-    info-&gt;<a href="ntqlabel.html#setText">setText</a>( "\n"
+    info-&gt;<a href="tqlabel.html#setText">setText</a>( "\n"
                    "Enter your personal\n"
                    "data here.\n\n"
                    "The required fields are\n"
@@ -120,16 +120,16 @@ void <a name="f5"></a>Wizard::setupPage2()
     <a href="ntqhbox.html">TQHBox</a> *row4 = new <a href="ntqhbox.html">TQHBox</a>( page );
     <a href="ntqhbox.html">TQHBox</a> *row5 = new <a href="ntqhbox.html">TQHBox</a>( page );
 
-    <a href="ntqlabel.html">TQLabel</a> *label1 = new <a href="ntqlabel.html">TQLabel</a>( " First Name: ", row1 );
-<a name="x3"></a>    label1-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
-    <a href="ntqlabel.html">TQLabel</a> *label2 = new <a href="ntqlabel.html">TQLabel</a>( " Last Name: ", row2 );
-    label2-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
-    <a href="ntqlabel.html">TQLabel</a> *label3 = new <a href="ntqlabel.html">TQLabel</a>( " Address: ", row3 );
-    label3-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
-    <a href="ntqlabel.html">TQLabel</a> *label4 = new <a href="ntqlabel.html">TQLabel</a>( " Phone Number: ", row4 );
-    label4-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
-    <a href="ntqlabel.html">TQLabel</a> *label5 = new <a href="ntqlabel.html">TQLabel</a>( " E-Mail: ", row5 );
-    label5-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label1 = new <a href="tqlabel.html">TQLabel</a>( " First Name: ", row1 );
+<a name="x3"></a>    label1-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label2 = new <a href="tqlabel.html">TQLabel</a>( " Last Name: ", row2 );
+    label2-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label3 = new <a href="tqlabel.html">TQLabel</a>( " Address: ", row3 );
+    label3-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label4 = new <a href="tqlabel.html">TQLabel</a>( " Phone Number: ", row4 );
+    label4-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label5 = new <a href="tqlabel.html">TQLabel</a>( " E-Mail: ", row5 );
+    label5-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
 
 <a name="x13"></a>    label1-&gt;<a href="tqwidget.html#setMinimumWidth">setMinimumWidth</a>( label4-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>().width() );
     label2-&gt;<a href="tqwidget.html#setMinimumWidth">setMinimumWidth</a>( label4-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>().width() );
@@ -160,9 +160,9 @@ void <a name="f6"></a>Wizard::setupPage3()
     page3 = new <a href="ntqhbox.html">TQHBox</a>( this );
     page3-&gt;<a href="ntqhbox.html#setSpacing">setSpacing</a>(8);
 
-    <a href="ntqlabel.html">TQLabel</a> *info = new <a href="ntqlabel.html">TQLabel</a>( page3 );
+    <a href="tqlabel.html">TQLabel</a> *info = new <a href="tqlabel.html">TQLabel</a>( page3 );
     info-&gt;<a href="tqwidget.html#setPalette">setPalette</a>( yellow );
-    info-&gt;<a href="ntqlabel.html#setText">setText</a>( "\n"
+    info-&gt;<a href="tqlabel.html#setText">setText</a>( "\n"
                    "Look here to see of\n"
                    "the data you entered\n"
                    "is correct. To confirm,\n"
@@ -170,7 +170,7 @@ void <a name="f6"></a>Wizard::setupPage3()
                    "else go back to correct\n"
                    "mistakes." );
     info-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 11 );
-    info-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( AlignTop|AlignLeft );
+    info-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( AlignTop|AlignLeft );
     info-&gt;<a href="tqwidget.html#setMaximumWidth">setMaximumWidth</a>( info-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>().width() );
 
     <a href="ntqvbox.html">TQVBox</a> *page = new <a href="ntqvbox.html">TQVBox</a>( page3 );
@@ -182,18 +182,18 @@ void <a name="f6"></a>Wizard::setupPage3()
     <a href="ntqhbox.html">TQHBox</a> *row5 = new <a href="ntqhbox.html">TQHBox</a>( page );
     <a href="ntqhbox.html">TQHBox</a> *row6 = new <a href="ntqhbox.html">TQHBox</a>( page );
 
-    <a href="ntqlabel.html">TQLabel</a> *label1 = new <a href="ntqlabel.html">TQLabel</a>( " Personal Key: ", row1 );
-    label1-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
-    <a href="ntqlabel.html">TQLabel</a> *label2 = new <a href="ntqlabel.html">TQLabel</a>( " First Name: ", row2 );
-    label2-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
-    <a href="ntqlabel.html">TQLabel</a> *label3 = new <a href="ntqlabel.html">TQLabel</a>( " Last Name: ", row3 );
-    label3-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
-    <a href="ntqlabel.html">TQLabel</a> *label4 = new <a href="ntqlabel.html">TQLabel</a>( " Address: ", row4 );
-    label4-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
-    <a href="ntqlabel.html">TQLabel</a> *label5 = new <a href="ntqlabel.html">TQLabel</a>( " Phone Number: ", row5 );
-    label5-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
-    <a href="ntqlabel.html">TQLabel</a> *label6 = new <a href="ntqlabel.html">TQLabel</a>( " E-Mail: ", row6 );
-    label6-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label1 = new <a href="tqlabel.html">TQLabel</a>( " Personal Key: ", row1 );
+    label1-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label2 = new <a href="tqlabel.html">TQLabel</a>( " First Name: ", row2 );
+    label2-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label3 = new <a href="tqlabel.html">TQLabel</a>( " Last Name: ", row3 );
+    label3-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label4 = new <a href="tqlabel.html">TQLabel</a>( " Address: ", row4 );
+    label4-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label5 = new <a href="tqlabel.html">TQLabel</a>( " Phone Number: ", row5 );
+    label5-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
+    <a href="tqlabel.html">TQLabel</a> *label6 = new <a href="tqlabel.html">TQLabel</a>( " E-Mail: ", row6 );
+    label6-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter );
 
     label1-&gt;<a href="tqwidget.html#setMinimumWidth">setMinimumWidth</a>( label1-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>().width() );
     label2-&gt;<a href="tqwidget.html#setMinimumWidth">setMinimumWidth</a>( label1-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>().width() );
@@ -202,12 +202,12 @@ void <a name="f6"></a>Wizard::setupPage3()
     label5-&gt;<a href="tqwidget.html#setMinimumWidth">setMinimumWidth</a>( label1-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>().width() );
     label6-&gt;<a href="tqwidget.html#setMinimumWidth">setMinimumWidth</a>( label1-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>().width() );
 
-    lKey = new <a href="ntqlabel.html">TQLabel</a>( row1 );
-    lFirstName = new <a href="ntqlabel.html">TQLabel</a>( row2 );
-    lLastName = new <a href="ntqlabel.html">TQLabel</a>( row3 );
-    lAddress = new <a href="ntqlabel.html">TQLabel</a>( row4 );
-    lPhone = new <a href="ntqlabel.html">TQLabel</a>( row5 );
-    lEmail = new <a href="ntqlabel.html">TQLabel</a>( row6 );
+    lKey = new <a href="tqlabel.html">TQLabel</a>( row1 );
+    lFirstName = new <a href="tqlabel.html">TQLabel</a>( row2 );
+    lLastName = new <a href="tqlabel.html">TQLabel</a>( row3 );
+    lAddress = new <a href="tqlabel.html">TQLabel</a>( row4 );
+    lPhone = new <a href="tqlabel.html">TQLabel</a>( row5 );
+    lEmail = new <a href="tqlabel.html">TQLabel</a>( row6 );
 
     <a href="ntqwizard.html#addPage">addPage</a>( page3, "Finish" );
 
@@ -220,12 +220,12 @@ void <a name="f6"></a>Wizard::setupPage3()
     if ( page == page1 ) {
     } else if ( page == page2 ) {
     } else if ( page == page3 ) {
-<a name="x8"></a>        lKey-&gt;<a href="ntqlabel.html#setText">setText</a>( key-&gt;<a href="ntqlineedit.html#text">text</a>() );
-        lFirstName-&gt;<a href="ntqlabel.html#setText">setText</a>( firstName-&gt;<a href="ntqlineedit.html#text">text</a>() );
-        lLastName-&gt;<a href="ntqlabel.html#setText">setText</a>( lastName-&gt;<a href="ntqlineedit.html#text">text</a>() );
-        lAddress-&gt;<a href="ntqlabel.html#setText">setText</a>( address-&gt;<a href="ntqlineedit.html#text">text</a>() );
-        lPhone-&gt;<a href="ntqlabel.html#setText">setText</a>( phone-&gt;<a href="ntqlineedit.html#text">text</a>() );
-        lEmail-&gt;<a href="ntqlabel.html#setText">setText</a>( email-&gt;<a href="ntqlineedit.html#text">text</a>() );
+<a name="x8"></a>        lKey-&gt;<a href="tqlabel.html#setText">setText</a>( key-&gt;<a href="ntqlineedit.html#text">text</a>() );
+        lFirstName-&gt;<a href="tqlabel.html#setText">setText</a>( firstName-&gt;<a href="ntqlineedit.html#text">text</a>() );
+        lLastName-&gt;<a href="tqlabel.html#setText">setText</a>( lastName-&gt;<a href="ntqlineedit.html#text">text</a>() );
+        lAddress-&gt;<a href="tqlabel.html#setText">setText</a>( address-&gt;<a href="ntqlineedit.html#text">text</a>() );
+        lPhone-&gt;<a href="tqlabel.html#setText">setText</a>( phone-&gt;<a href="ntqlineedit.html#text">text</a>() );
+        lEmail-&gt;<a href="tqlabel.html#setText">setText</a>( email-&gt;<a href="ntqlineedit.html#text">text</a>() );
     }
 
     TQWizard::<a href="ntqwizard.html#showPage">showPage</a>(page);

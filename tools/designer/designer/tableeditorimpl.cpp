@@ -36,7 +36,7 @@
 #include <ntqtable.h>
 #endif
 #include "formwindow.h"
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqcombobox.h>
 #include <ntqheader.h>
 #include <ntqlistbox.h>

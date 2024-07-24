@@ -17,7 +17,7 @@
 #include <tqdragobject.h>
 #include <ntqlayout.h>
 #include <tqtooltip.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include "creditformbase.ui.h"
 #include <tqimage.h>
 #include <tqpixmap.h>

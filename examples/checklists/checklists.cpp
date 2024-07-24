@@ -11,7 +11,7 @@
 
 #include <ntqlistview.h>
 #include <ntqvbox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqvaluelist.h>
 #include <tqstring.h>
 #include <ntqpushbutton.h>

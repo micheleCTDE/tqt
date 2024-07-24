@@ -825,51 +825,51 @@
     <section ref="qcdestyle-members.html" title="List of All Member Functions"/>
     <section ref="qcdestyle-h.html" title="Header File"/>
 </section>
-<section ref="qchar.html" title="TQChar Class Reference">
-    <keyword ref="qchar.html">TQChar</keyword>
-    <keyword ref="qchar.html#Category">Category</keyword>
-    <keyword ref="qchar.html#CombiningClass">CombiningClass</keyword>
-    <keyword ref="qchar.html#Decomposition">Decomposition</keyword>
-    <keyword ref="qchar.html#Direction">Direction</keyword>
-    <keyword ref="qchar.html#Joining">Joining</keyword>
-    <keyword ref="qchar.html#category">category</keyword>
-    <keyword ref="qchar.html#cell">cell</keyword>
-    <keyword ref="qchar.html#combiningClass">combiningClass</keyword>
-    <keyword ref="qchar.html#decomposition">decomposition</keyword>
-    <keyword ref="qchar.html#decompositionTag">decompositionTag</keyword>
-    <keyword ref="qchar.html#digitValue">digitValue</keyword>
-    <keyword ref="qchar.html#direction">direction</keyword>
-    <keyword ref="qchar.html#isDigit">isDigit</keyword>
-    <keyword ref="qchar.html#isLetter">isLetter</keyword>
-    <keyword ref="qchar.html#isLetterOrNumber">isLetterOrNumber</keyword>
-    <keyword ref="qchar.html#isMark">isMark</keyword>
-    <keyword ref="qchar.html#isNull">isNull</keyword>
-    <keyword ref="qchar.html#isNumber">isNumber</keyword>
-    <keyword ref="qchar.html#isPrint">isPrint</keyword>
-    <keyword ref="qchar.html#isPunct">isPunct</keyword>
-    <keyword ref="qchar.html#isSpace">isSpace</keyword>
-    <keyword ref="qchar.html#isSymbol">isSymbol</keyword>
-    <keyword ref="qchar.html#joining">joining</keyword>
-    <keyword ref="qchar.html#latin1">latin1</keyword>
-    <keyword ref="qchar.html#lower">lower</keyword>
-    <keyword ref="qchar.html#mirrored">mirrored</keyword>
-    <keyword ref="qchar.html#mirroredChar">mirroredChar</keyword>
-    <keyword ref="qchar.html#operator-char">operator char</keyword>
-    <keyword ref="qchar.html#row">row</keyword>
-    <keyword ref="qchar.html#unicode">unicode</keyword>
-    <keyword ref="qchar.html#upper">upper</keyword>
-    <keyword ref="qchar.html#operator!-eq">operator!=</keyword>
-    <keyword ref="qchar.html#operator-lt">operator&lt;</keyword>
-    <keyword ref="qchar.html#operator-lt-eq">operator&lt;=</keyword>
-    <keyword ref="qchar.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="qchar.html#operator-gt">operator&gt;</keyword>
-    <keyword ref="qchar.html#operator-gt-eq">operator&gt;=</keyword>
-    <section ref="qchar-members.html" title="List of All Member Functions"/>
+<section ref="tqchar.html" title="TQChar Class Reference">
+    <keyword ref="tqchar.html">TQChar</keyword>
+    <keyword ref="tqchar.html#Category">Category</keyword>
+    <keyword ref="tqchar.html#CombiningClass">CombiningClass</keyword>
+    <keyword ref="tqchar.html#Decomposition">Decomposition</keyword>
+    <keyword ref="tqchar.html#Direction">Direction</keyword>
+    <keyword ref="tqchar.html#Joining">Joining</keyword>
+    <keyword ref="tqchar.html#category">category</keyword>
+    <keyword ref="tqchar.html#cell">cell</keyword>
+    <keyword ref="tqchar.html#combiningClass">combiningClass</keyword>
+    <keyword ref="tqchar.html#decomposition">decomposition</keyword>
+    <keyword ref="tqchar.html#decompositionTag">decompositionTag</keyword>
+    <keyword ref="tqchar.html#digitValue">digitValue</keyword>
+    <keyword ref="tqchar.html#direction">direction</keyword>
+    <keyword ref="tqchar.html#isDigit">isDigit</keyword>
+    <keyword ref="tqchar.html#isLetter">isLetter</keyword>
+    <keyword ref="tqchar.html#isLetterOrNumber">isLetterOrNumber</keyword>
+    <keyword ref="tqchar.html#isMark">isMark</keyword>
+    <keyword ref="tqchar.html#isNull">isNull</keyword>
+    <keyword ref="tqchar.html#isNumber">isNumber</keyword>
+    <keyword ref="tqchar.html#isPrint">isPrint</keyword>
+    <keyword ref="tqchar.html#isPunct">isPunct</keyword>
+    <keyword ref="tqchar.html#isSpace">isSpace</keyword>
+    <keyword ref="tqchar.html#isSymbol">isSymbol</keyword>
+    <keyword ref="tqchar.html#joining">joining</keyword>
+    <keyword ref="tqchar.html#latin1">latin1</keyword>
+    <keyword ref="tqchar.html#lower">lower</keyword>
+    <keyword ref="tqchar.html#mirrored">mirrored</keyword>
+    <keyword ref="tqchar.html#mirroredChar">mirroredChar</keyword>
+    <keyword ref="tqchar.html#operator-char">operator char</keyword>
+    <keyword ref="tqchar.html#row">row</keyword>
+    <keyword ref="tqchar.html#unicode">unicode</keyword>
+    <keyword ref="tqchar.html#upper">upper</keyword>
+    <keyword ref="tqchar.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqchar.html#operator-lt">operator&lt;</keyword>
+    <keyword ref="tqchar.html#operator-lt-eq">operator&lt;=</keyword>
+    <keyword ref="tqchar.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqchar.html#operator-gt">operator&gt;</keyword>
+    <keyword ref="tqchar.html#operator-gt-eq">operator&gt;=</keyword>
+    <section ref="tqchar-members.html" title="List of All Member Functions"/>
     <section ref="tqstring-h.html" title="Header File"/>
 </section>
-<section ref="qcharref.html" title="QCharRef Class Reference">
-    <keyword ref="qcharref.html">QCharRef</keyword>
-    <section ref="qcharref-members.html" title="List of All Member Functions"/>
+<section ref="tqcharref.html" title="TQCharRef Class Reference">
+    <keyword ref="tqcharref.html">TQCharRef</keyword>
+    <section ref="tqcharref-members.html" title="List of All Member Functions"/>
     <section ref="tqstring-h.html" title="Header File"/>
 </section>
 <section ref="ntqcheckbox.html" title="QCheckBox Class Reference">
@@ -1129,11 +1129,11 @@
     <section ref="qcommonstyle-members.html" title="List of All Member Functions"/>
     <section ref="qcommonstyle-h.html" title="Header File"/>
 </section>
-<section ref="qconststring.html" title="QConstString Class Reference">
-    <keyword ref="qconststring.html">QConstString</keyword>
-    <keyword ref="qconststring.html#string">string</keyword>
-    <keyword ref="qconststring.html#~QConstString">~QConstString</keyword>
-    <section ref="qconststring-members.html" title="List of All Member Functions"/>
+<section ref="tqconststring.html" title="TQConstString Class Reference">
+    <keyword ref="tqconststring.html">TQConstString</keyword>
+    <keyword ref="tqconststring.html#string">string</keyword>
+    <keyword ref="tqconststring.html#~TQConstString">~TQConstString</keyword>
+    <section ref="tqconststring-members.html" title="List of All Member Functions"/>
     <section ref="tqstring-h.html" title="Header File"/>
 </section>
 <section ref="qcontextmenuevent.html" title="QContextMenuEvent Class Reference">
@@ -3743,42 +3743,42 @@
     <section ref="qkeysequence-members.html" title="List of All Member Functions"/>
     <section ref="qkeysequence-h.html" title="Header File"/>
 </section>
-<section ref="ntqlabel.html" title="QLabel Class Reference">
-    <keyword ref="ntqlabel.html">QLabel</keyword>
-    <keyword ref="ntqlabel.html#alignment">alignment</keyword>
-    <keyword ref="ntqlabel.html#alignment-prop">alignment</keyword>
-    <keyword ref="ntqlabel.html#backgroundMode-prop">backgroundMode</keyword>
-    <keyword ref="ntqlabel.html#buddy">buddy</keyword>
-    <keyword ref="ntqlabel.html#clear">clear</keyword>
-    <keyword ref="ntqlabel.html#drawContents">drawContents</keyword>
-    <keyword ref="ntqlabel.html#hasScaledContents">hasScaledContents</keyword>
-    <keyword ref="ntqlabel.html#indent">indent</keyword>
-    <keyword ref="ntqlabel.html#indent-prop">indent</keyword>
-    <keyword ref="ntqlabel.html#movie">movie</keyword>
-    <keyword ref="ntqlabel.html#picture">picture</keyword>
-    <keyword ref="ntqlabel.html#pixmap">pixmap</keyword>
-    <keyword ref="ntqlabel.html#pixmap-prop">pixmap</keyword>
-    <keyword ref="ntqlabel.html#scaledContents-prop">scaledContents</keyword>
-    <keyword ref="ntqlabel.html#setAlignment">setAlignment</keyword>
-    <keyword ref="ntqlabel.html#setBuddy">setBuddy</keyword>
-    <keyword ref="ntqlabel.html#setFont">setFont</keyword>
-    <keyword ref="ntqlabel.html#setIndent">setIndent</keyword>
-    <keyword ref="ntqlabel.html#setMovie">setMovie</keyword>
-    <keyword ref="ntqlabel.html#setNum">setNum</keyword>
-    <keyword ref="ntqlabel.html#setPicture">setPicture</keyword>
-    <keyword ref="ntqlabel.html#setPixmap">setPixmap</keyword>
-    <keyword ref="ntqlabel.html#setScaledContents">setScaledContents</keyword>
-    <keyword ref="ntqlabel.html#setText">setText</keyword>
-    <keyword ref="ntqlabel.html#setTextFormat">setTextFormat</keyword>
-    <keyword ref="ntqlabel.html#sizeForWidth">sizeForWidth</keyword>
-    <keyword ref="ntqlabel.html#text">text</keyword>
-    <keyword ref="ntqlabel.html#text-prop">text</keyword>
-    <keyword ref="ntqlabel.html#textFormat">textFormat</keyword>
-    <keyword ref="ntqlabel.html#textFormat-prop">textFormat</keyword>
-    <keyword ref="ntqlabel.html#updateLabel">updateLabel</keyword>
-    <keyword ref="ntqlabel.html#~QLabel">~QLabel</keyword>
-    <section ref="qlabel-members.html" title="List of All Member Functions"/>
-    <section ref="qlabel-h.html" title="Header File"/>
+<section ref="tqlabel.html" title="TQLabel Class Reference">
+    <keyword ref="tqlabel.html">TQLabel</keyword>
+    <keyword ref="tqlabel.html#alignment">alignment</keyword>
+    <keyword ref="tqlabel.html#alignment-prop">alignment</keyword>
+    <keyword ref="tqlabel.html#backgroundMode-prop">backgroundMode</keyword>
+    <keyword ref="tqlabel.html#buddy">buddy</keyword>
+    <keyword ref="tqlabel.html#clear">clear</keyword>
+    <keyword ref="tqlabel.html#drawContents">drawContents</keyword>
+    <keyword ref="tqlabel.html#hasScaledContents">hasScaledContents</keyword>
+    <keyword ref="tqlabel.html#indent">indent</keyword>
+    <keyword ref="tqlabel.html#indent-prop">indent</keyword>
+    <keyword ref="tqlabel.html#movie">movie</keyword>
+    <keyword ref="tqlabel.html#picture">picture</keyword>
+    <keyword ref="tqlabel.html#pixmap">pixmap</keyword>
+    <keyword ref="tqlabel.html#pixmap-prop">pixmap</keyword>
+    <keyword ref="tqlabel.html#scaledContents-prop">scaledContents</keyword>
+    <keyword ref="tqlabel.html#setAlignment">setAlignment</keyword>
+    <keyword ref="tqlabel.html#setBuddy">setBuddy</keyword>
+    <keyword ref="tqlabel.html#setFont">setFont</keyword>
+    <keyword ref="tqlabel.html#setIndent">setIndent</keyword>
+    <keyword ref="tqlabel.html#setMovie">setMovie</keyword>
+    <keyword ref="tqlabel.html#setNum">setNum</keyword>
+    <keyword ref="tqlabel.html#setPicture">setPicture</keyword>
+    <keyword ref="tqlabel.html#setPixmap">setPixmap</keyword>
+    <keyword ref="tqlabel.html#setScaledContents">setScaledContents</keyword>
+    <keyword ref="tqlabel.html#setText">setText</keyword>
+    <keyword ref="tqlabel.html#setTextFormat">setTextFormat</keyword>
+    <keyword ref="tqlabel.html#sizeForWidth">sizeForWidth</keyword>
+    <keyword ref="tqlabel.html#text">text</keyword>
+    <keyword ref="tqlabel.html#text-prop">text</keyword>
+    <keyword ref="tqlabel.html#textFormat">textFormat</keyword>
+    <keyword ref="tqlabel.html#textFormat-prop">textFormat</keyword>
+    <keyword ref="tqlabel.html#updateLabel">updateLabel</keyword>
+    <keyword ref="tqlabel.html#~TQLabel">~TQLabel</keyword>
+    <section ref="tqlabel-members.html" title="List of All Member Functions"/>
+    <section ref="tqlabel-h.html" title="Header File"/>
 </section>
 <section ref="ntqlayout.html" title="QLayout Class Reference">
     <keyword ref="ntqlayout.html">QLayout</keyword>
@@ -4312,32 +4312,32 @@
     <section ref="qlistviewitemiterator-members.html" title="List of All Member Functions"/>
     <section ref="qlistview-h.html" title="Header File"/>
 </section>
-<section ref="ntqlocale.html" title="QLocale Class Reference">
-    <keyword ref="ntqlocale.html">QLocale</keyword>
-    <keyword ref="ntqlocale.html#Country">Country</keyword>
-    <keyword ref="ntqlocale.html#Language">Language</keyword>
-    <keyword ref="ntqlocale.html#c">c</keyword>
-    <keyword ref="ntqlocale.html#country">country</keyword>
-    <keyword ref="ntqlocale.html#countryToString">countryToString</keyword>
-    <keyword ref="ntqlocale.html#language">language</keyword>
-    <keyword ref="ntqlocale.html#languageToString">languageToString</keyword>
-    <keyword ref="ntqlocale.html#name">name</keyword>
-    <keyword ref="ntqlocale.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqlocale.html#setDefault">setDefault</keyword>
-    <keyword ref="ntqlocale.html#system">system</keyword>
-    <keyword ref="ntqlocale.html#toDouble">toDouble</keyword>
-    <keyword ref="ntqlocale.html#toFloat">toFloat</keyword>
-    <keyword ref="ntqlocale.html#toInt">toInt</keyword>
-    <keyword ref="ntqlocale.html#toLong">toLong</keyword>
-    <keyword ref="ntqlocale.html#toLongLong">toLongLong</keyword>
-    <keyword ref="ntqlocale.html#toShort">toShort</keyword>
-    <keyword ref="ntqlocale.html#toString">toString</keyword>
-    <keyword ref="ntqlocale.html#toUInt">toUInt</keyword>
-    <keyword ref="ntqlocale.html#toULong">toULong</keyword>
-    <keyword ref="ntqlocale.html#toULongLong">toULongLong</keyword>
-    <keyword ref="ntqlocale.html#toUShort">toUShort</keyword>
-    <section ref="qlocale-members.html" title="List of All Member Functions"/>
-    <section ref="qlocale-h.html" title="Header File"/>
+<section ref="tqlocale.html" title="TQLocale Class Reference">
+    <keyword ref="tqlocale.html">TQLocale</keyword>
+    <keyword ref="tqlocale.html#Country">Country</keyword>
+    <keyword ref="tqlocale.html#Language">Language</keyword>
+    <keyword ref="tqlocale.html#c">c</keyword>
+    <keyword ref="tqlocale.html#country">country</keyword>
+    <keyword ref="tqlocale.html#countryToString">countryToString</keyword>
+    <keyword ref="tqlocale.html#language">language</keyword>
+    <keyword ref="tqlocale.html#languageToString">languageToString</keyword>
+    <keyword ref="tqlocale.html#name">name</keyword>
+    <keyword ref="tqlocale.html#operator-eq">operator=</keyword>
+    <keyword ref="tqlocale.html#setDefault">setDefault</keyword>
+    <keyword ref="tqlocale.html#system">system</keyword>
+    <keyword ref="tqlocale.html#toDouble">toDouble</keyword>
+    <keyword ref="tqlocale.html#toFloat">toFloat</keyword>
+    <keyword ref="tqlocale.html#toInt">toInt</keyword>
+    <keyword ref="tqlocale.html#toLong">toLong</keyword>
+    <keyword ref="tqlocale.html#toLongLong">toLongLong</keyword>
+    <keyword ref="tqlocale.html#toShort">toShort</keyword>
+    <keyword ref="tqlocale.html#toString">toString</keyword>
+    <keyword ref="tqlocale.html#toUInt">toUInt</keyword>
+    <keyword ref="tqlocale.html#toULong">toULong</keyword>
+    <keyword ref="tqlocale.html#toULongLong">toULongLong</keyword>
+    <keyword ref="tqlocale.html#toUShort">toUShort</keyword>
+    <section ref="tqlocale-members.html" title="List of All Member Functions"/>
+    <section ref="tqlocale-h.html" title="Header File"/>
 </section>
 <section ref="tqlocalfs.html" title="TQLocalFs Class Reference">
     <keyword ref="tqlocalfs.html">TQLocalFs</keyword>
@@ -6205,21 +6205,21 @@
     <section ref="tqsignalmapper-members.html" title="List of All Member Functions"/>
     <section ref="tqsignalmapper-h.html" title="Header File"/>
 </section>
-<section ref="ntqsimplerichtext.html" title="QSimpleRichText Class Reference">
-    <keyword ref="ntqsimplerichtext.html">QSimpleRichText</keyword>
-    <keyword ref="ntqsimplerichtext.html#adjustSize">adjustSize</keyword>
-    <keyword ref="ntqsimplerichtext.html#anchorAt">anchorAt</keyword>
-    <keyword ref="ntqsimplerichtext.html#context">context</keyword>
-    <keyword ref="ntqsimplerichtext.html#draw">draw</keyword>
-    <keyword ref="ntqsimplerichtext.html#height">height</keyword>
-    <keyword ref="ntqsimplerichtext.html#inText">inText</keyword>
-    <keyword ref="ntqsimplerichtext.html#setDefaultFont">setDefaultFont</keyword>
-    <keyword ref="ntqsimplerichtext.html#setWidth">setWidth</keyword>
-    <keyword ref="ntqsimplerichtext.html#width">width</keyword>
-    <keyword ref="ntqsimplerichtext.html#widthUsed">widthUsed</keyword>
-    <keyword ref="ntqsimplerichtext.html#~QSimpleRichText">~QSimpleRichText</keyword>
-    <section ref="qsimplerichtext-members.html" title="List of All Member Functions"/>
-    <section ref="qsimplerichtext-h.html" title="Header File"/>
+<section ref="tqsimplerichtext.html" title="TQSimpleRichText Class Reference">
+    <keyword ref="tqsimplerichtext.html">TQSimpleRichText</keyword>
+    <keyword ref="tqsimplerichtext.html#adjustSize">adjustSize</keyword>
+    <keyword ref="tqsimplerichtext.html#anchorAt">anchorAt</keyword>
+    <keyword ref="tqsimplerichtext.html#context">context</keyword>
+    <keyword ref="tqsimplerichtext.html#draw">draw</keyword>
+    <keyword ref="tqsimplerichtext.html#height">height</keyword>
+    <keyword ref="tqsimplerichtext.html#inText">inText</keyword>
+    <keyword ref="tqsimplerichtext.html#setDefaultFont">setDefaultFont</keyword>
+    <keyword ref="tqsimplerichtext.html#setWidth">setWidth</keyword>
+    <keyword ref="tqsimplerichtext.html#width">width</keyword>
+    <keyword ref="tqsimplerichtext.html#widthUsed">widthUsed</keyword>
+    <keyword ref="tqsimplerichtext.html#~TQSimpleRichText">~TQSimpleRichText</keyword>
+    <section ref="tqsimplerichtext-members.html" title="List of All Member Functions"/>
+    <section ref="tqsimplerichtext-h.html" title="Header File"/>
 </section>
 <section ref="tqsize.html" title="TQSize Class Reference">
     <keyword ref="tqsize.html">TQSize</keyword>
@@ -7207,16 +7207,16 @@
     <section ref="tqstylesheetitem-members.html" title="List of All Member Functions"/>
     <section ref="tqstylesheet-h.html" title="Header File"/>
 </section>
-<section ref="ntqsyntaxhighlighter.html" title="QSyntaxHighlighter Class Reference">
-    <keyword ref="ntqsyntaxhighlighter.html">QSyntaxHighlighter</keyword>
-    <keyword ref="ntqsyntaxhighlighter.html#currentParagraph">currentParagraph</keyword>
-    <keyword ref="ntqsyntaxhighlighter.html#highlightParagraph">highlightParagraph</keyword>
-    <keyword ref="ntqsyntaxhighlighter.html#rehighlight">rehighlight</keyword>
-    <keyword ref="ntqsyntaxhighlighter.html#setFormat">setFormat</keyword>
-    <keyword ref="ntqsyntaxhighlighter.html#textEdit">textEdit</keyword>
-    <keyword ref="ntqsyntaxhighlighter.html#~QSyntaxHighlighter">~QSyntaxHighlighter</keyword>
-    <section ref="qsyntaxhighlighter-members.html" title="List of All Member Functions"/>
-    <section ref="qsyntaxhighlighter-h.html" title="Header File"/>
+<section ref="tqsyntaxhighlighter.html" title="TQSyntaxHighlighter Class Reference">
+    <keyword ref="tqsyntaxhighlighter.html">TQSyntaxHighlighter</keyword>
+    <keyword ref="tqsyntaxhighlighter.html#currentParagraph">currentParagraph</keyword>
+    <keyword ref="tqsyntaxhighlighter.html#highlightParagraph">highlightParagraph</keyword>
+    <keyword ref="tqsyntaxhighlighter.html#rehighlight">rehighlight</keyword>
+    <keyword ref="tqsyntaxhighlighter.html#setFormat">setFormat</keyword>
+    <keyword ref="tqsyntaxhighlighter.html#textEdit">textEdit</keyword>
+    <keyword ref="tqsyntaxhighlighter.html#~TQSyntaxHighlighter">~TQSyntaxHighlighter</keyword>
+    <section ref="tqsyntaxhighlighter-members.html" title="List of All Member Functions"/>
+    <section ref="tqsyntaxhighlighter-h.html" title="Header File"/>
 </section>
 <section ref="ntqt.html" title="TQt Class Reference">
     <keyword ref="ntqt.html">Qt</keyword>
@@ -8587,22 +8587,22 @@
     <section ref="tqwaitcondition-members.html" title="List of All Member Functions"/>
     <section ref="tqwaitcondition-h.html" title="Header File"/>
 </section>
-<section ref="ntqwhatsthis.html" title="QWhatsThis Class Reference">
-    <keyword ref="ntqwhatsthis.html">QWhatsThis</keyword>
-    <keyword ref="ntqwhatsthis.html#add">add</keyword>
-    <keyword ref="ntqwhatsthis.html#clicked">clicked</keyword>
-    <keyword ref="ntqwhatsthis.html#display">display</keyword>
-    <keyword ref="ntqwhatsthis.html#enterWhatsThisMode">enterWhatsThisMode</keyword>
-    <keyword ref="ntqwhatsthis.html#inWhatsThisMode">inWhatsThisMode</keyword>
-    <keyword ref="ntqwhatsthis.html#leaveWhatsThisMode">leaveWhatsThisMode</keyword>
-    <keyword ref="ntqwhatsthis.html#remove">remove</keyword>
-    <keyword ref="ntqwhatsthis.html#setFont">setFont</keyword>
-    <keyword ref="ntqwhatsthis.html#text">text</keyword>
-    <keyword ref="ntqwhatsthis.html#textFor">textFor</keyword>
-    <keyword ref="ntqwhatsthis.html#whatsThisButton">whatsThisButton</keyword>
-    <keyword ref="ntqwhatsthis.html#~QWhatsThis">~QWhatsThis</keyword>
-    <section ref="qwhatsthis-members.html" title="List of All Member Functions"/>
-    <section ref="qwhatsthis-h.html" title="Header File"/>
+<section ref="tqwhatsthis.html" title="TQWhatsThis Class Reference">
+    <keyword ref="tqwhatsthis.html">TQWhatsThis</keyword>
+    <keyword ref="tqwhatsthis.html#add">add</keyword>
+    <keyword ref="tqwhatsthis.html#clicked">clicked</keyword>
+    <keyword ref="tqwhatsthis.html#display">display</keyword>
+    <keyword ref="tqwhatsthis.html#enterWhatsThisMode">enterWhatsThisMode</keyword>
+    <keyword ref="tqwhatsthis.html#inWhatsThisMode">inWhatsThisMode</keyword>
+    <keyword ref="tqwhatsthis.html#leaveWhatsThisMode">leaveWhatsThisMode</keyword>
+    <keyword ref="tqwhatsthis.html#remove">remove</keyword>
+    <keyword ref="tqwhatsthis.html#setFont">setFont</keyword>
+    <keyword ref="tqwhatsthis.html#text">text</keyword>
+    <keyword ref="tqwhatsthis.html#textFor">textFor</keyword>
+    <keyword ref="tqwhatsthis.html#whatsThisButton">whatsThisButton</keyword>
+    <keyword ref="tqwhatsthis.html#~TQWhatsThis">~TQWhatsThis</keyword>
+    <section ref="tqwhatsthis-members.html" title="List of All Member Functions"/>
+    <section ref="tqwhatsthis-h.html" title="Header File"/>
 </section>
 <section ref="qwheelevent.html" title="QWheelEvent Class Reference">
     <keyword ref="qwheelevent.html">QWheelEvent</keyword>

@@ -1742,7 +1742,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QWhatsThisButton</name>
+    <name>TQWhatsThisButton</name>
     <message>
       <source>What&apos;s this?</source>
       <translation>Co je toto?</translation>

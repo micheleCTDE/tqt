@@ -49,7 +49,7 @@
 #include "tqwidgetlist.h"
 #include "ntqlayout.h"
 #include "tqsizegrip.h"
-#include "ntqwhatsthis.h"
+#include "tqwhatsthis.h"
 #include "tqpopupmenu.h"
 #include "ntqcursor.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

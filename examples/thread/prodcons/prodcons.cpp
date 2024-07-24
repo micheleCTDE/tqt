@@ -8,7 +8,7 @@
 #include <ntqprogressbar.h>
 #include <ntqlayout.h>
 #include <ntqevent.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqcstring.h>
 #include <tqtextstream.h>
 #include <tqfile.h>

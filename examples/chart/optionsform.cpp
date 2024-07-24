@@ -5,7 +5,7 @@
 #include <tqfontdialog.h>
 #include <ntqframe.h>
 #include <tqimage.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <ntqpushbutton.h>
 #include <ntqradiobutton.h>

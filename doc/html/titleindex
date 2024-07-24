@@ -218,10 +218,10 @@ TQCanvasText Class | tqcanvastext.html
 TQCanvasText Member List | tqcanvastext-members.html
 TQCanvasView Class | tqcanvasview.html
 TQCanvasView Member List | tqcanvasview-members.html
-TQChar Class | qchar.html
-TQChar Member List | qchar-members.html
-QCharRef Class | qcharref.html
-QCharRef Member List | qcharref-members.html
+TQChar Class | tqchar.html
+TQChar Member List | tqchar-members.html
+TQCharRef Class | tqcharref.html
+TQCharRef Member List | tqcharref-members.html
 QCheckBox Class | ntqcheckbox.html
 QCheckBox Member List | qcheckbox-members.html
 QCheckListItem Class | qchecklistitem.html
@@ -248,8 +248,8 @@ QComboTableItem Class | qcombotableitem.html
 QComboTableItem Member List | qcombotableitem-members.html
 QCommonStyle Class | ntqcommonstyle.html
 QCommonStyle Member List | qcommonstyle-members.html
-QConstString Class | qconststring.html
-QConstString Member List | qconststring-members.html
+TQConstString Class | tqconststring.html
+TQConstString Member List | tqconststring-members.html
 QContextMenuEvent Class | qcontextmenuevent.html
 QContextMenuEvent Member List | qcontextmenuevent-members.html
 QCursor Class | ntqcursor.html
@@ -501,8 +501,8 @@ QKeySequence Class | ntqkeysequence.html
 QKeySequence Member List | qkeysequence-members.html
 QLCDNumber Class | ntqlcdnumber.html
 QLCDNumber Member List | qlcdnumber-members.html
-QLabel Class | ntqlabel.html
-QLabel Member List | qlabel-members.html
+TQLabel Class | tqlabel.html
+TQLabel Member List | tqlabel-members.html
 QLayout Class | ntqlayout.html
 QLayout Member List | qlayout-members.html
 QLayoutItem Class | qlayoutitem.html
@@ -529,8 +529,8 @@ QListViewItemIterator Class | qlistviewitemiterator.html
 QListViewItemIterator Member List | qlistviewitemiterator-members.html
 TQLocalFs Class | tqlocalfs.html
 TQLocalFs Member List | tqlocalfs-members.html
-QLocale Class | ntqlocale.html
-QLocale Member List | qlocale-members.html
+TQLocale Class | tqlocale.html
+TQLocale Member List | tqlocale-members.html
 TQMacMime Class | tqmacmime.html
 TQMacMime Member List | tqmacmime-members.html
 QMacStyle Class | qmacstyle.html
@@ -694,8 +694,8 @@ TQSignal Class | tqsignal.html
 TQSignal Member List | tqsignal-members.html
 TQSignalMapper Class | tqsignalmapper.html
 TQSignalMapper Member List | tqsignalmapper-members.html
-QSimpleRichText Class | ntqsimplerichtext.html
-QSimpleRichText Member List | qsimplerichtext-members.html
+TQSimpleRichText Class | tqsimplerichtext.html
+TQSimpleRichText Member List | tqsimplerichtext-members.html
 TQSize Class | tqsize.html
 TQSize Member List | tqsize-members.html
 TQSizeGrip Class | tqsizegrip.html
@@ -782,8 +782,8 @@ TQStyleSheet Class | tqstylesheet.html
 TQStyleSheet Member List | tqstylesheet-members.html
 TQStyleSheetItem Class | tqstylesheetitem.html
 TQStyleSheetItem Member List | tqstylesheetitem-members.html
-QSyntaxHighlighter Class | ntqsyntaxhighlighter.html
-QSyntaxHighlighter Member List | qsyntaxhighlighter-members.html
+TQSyntaxHighlighter Class | tqsyntaxhighlighter.html
+TQSyntaxHighlighter Member List | tqsyntaxhighlighter-members.html
 QTab Class | qtab.html
 QTab Member List | qtab-members.html
 QTabBar Class | ntqtabbar.html
@@ -886,8 +886,8 @@ TQWMatrix Class | tqwmatrix.html
 TQWMatrix Member List | tqwmatrix-members.html
 TQWaitCondition Class | tqwaitcondition.html
 TQWaitCondition Member List | tqwaitcondition-members.html
-QWhatsThis Class | ntqwhatsthis.html
-QWhatsThis Member List | qwhatsthis-members.html
+TQWhatsThis Class | tqwhatsthis.html
+TQWhatsThis Member List | tqwhatsthis-members.html
 QWheelEvent Class | qwheelevent.html
 QWheelEvent Member List | qwheelevent-members.html
 TQWidget Class | tqwidget.html
@@ -1157,14 +1157,14 @@ tqintcache.h Include File | tqintcache-h.html
 tqintdict.h Include File | tqintdict-h.html
 tqiodevice.h Include File | tqiodevice-h.html
 tqjiscodec.h Include File | tqjiscodec-h.html
-ntqlabel.h Include File | qlabel-h.html
+tqlabel.h Include File | tqlabel-h.html
 ntqlayout.h Include File | qlayout-h.html
 ntqlcdnumber.h Include File | qlcdnumber-h.html
 ntqlibrary.h Include File | qlibrary-h.html
 ntqlineedit.h Include File | qlineedit-h.html
 ntqlistbox.h Include File | qlistbox-h.html
 ntqlistview.h Include File | qlistview-h.html
-ntqlocale.h Include File | qlocale-h.html
+tqlocale.h Include File | tqlocale-h.html
 tqlocalfs.h Include File | tqlocalfs-h.html
 qmacstyle_mac.h Include File | qmacstyle_mac-h.html
 tqmainwindow.h Include File | tqmainwindow-h.html
@@ -1230,7 +1230,7 @@ tqsettings.h Include File | tqsettings-h.html
 ntqsgistyle.h Include File | qsgistyle-h.html
 tqsignal.h Include File | tqsignal-h.html
 tqsignalmapper.h Include File | tqsignalmapper-h.html
-ntqsimplerichtext.h Include File | qsimplerichtext-h.html
+tqsimplerichtext.h Include File | tqsimplerichtext-h.html
 tqsize.h Include File | tqsize-h.html
 tqsizegrip.h Include File | tqsizegrip-h.html
 tqsizepolicy.h Include File | tqsizepolicy-h.html
@@ -1266,7 +1266,7 @@ tqstyle.h Include File | tqstyle-h.html
 tqstylefactory.h Include File | tqstylefactory-h.html
 tqstyleplugin.h Include File | tqstyleplugin-h.html
 tqstylesheet.h Include File | tqstylesheet-h.html
-ntqsyntaxhighlighter.h Include File | qsyntaxhighlighter-h.html
+tqsyntaxhighlighter.h Include File | tqsyntaxhighlighter-h.html
 ntqtabbar.h Include File | qtabbar-h.html
 ntqtabdialog.h Include File | qtabdialog-h.html
 ntqtable.h Include File | qtable-h.html
@@ -1299,7 +1299,7 @@ ntqvbox.h Include File | qvbox-h.html
 ntqvbuttongroup.h Include File | qvbuttongroup-h.html
 ntqvgroupbox.h Include File | qvgroupbox-h.html
 tqwaitcondition.h Include File | tqwaitcondition-h.html
-ntqwhatsthis.h Include File | qwhatsthis-h.html
+tqwhatsthis.h Include File | tqwhatsthis-h.html
 tqwidget.h Include File | tqwidget-h.html
 tqwidgetfactory.h Include File | tqwidgetfactory-h.html
 tqwidgetplugin.h Include File | tqwidgetplugin-h.html

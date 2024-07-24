@@ -40,7 +40,7 @@
 #include "phraselv.h"
 
 #include <tqregexp.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <ntqheader.h>
 
 class WhatPhrase : public TQWhatsThis

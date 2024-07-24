@@ -50,16 +50,16 @@ apply to all data sets in one place.
         <a href="tqfont.html">TQFont</a> font() const { return m_font; }
         void setFont( <a href="tqfont.html">TQFont</a> font );
 
-        <a href="ntqlabel.html">TQLabel</a> *chartTypeTextLabel;
+        <a href="tqlabel.html">TQLabel</a> *chartTypeTextLabel;
         <a href="ntqcombobox.html">TQComboBox</a> *chartTypeComboBox;
         <a href="ntqpushbutton.html">TQPushButton</a> *fontPushButton;
-        <a href="ntqlabel.html">TQLabel</a> *fontTextLabel;
+        <a href="tqlabel.html">TQLabel</a> *fontTextLabel;
         <a href="ntqframe.html">TQFrame</a> *addValuesFrame;
         <a href="ntqbuttongroup.html">TQButtonGroup</a> *addValuesButtonGroup;
         <a href="ntqradiobutton.html">TQRadioButton</a> *noRadioButton;
         <a href="ntqradiobutton.html">TQRadioButton</a> *yesRadioButton;
         <a href="ntqradiobutton.html">TQRadioButton</a> *asPercentageRadioButton;
-        <a href="ntqlabel.html">TQLabel</a> *decimalPlacesTextLabel;
+        <a href="tqlabel.html">TQLabel</a> *decimalPlacesTextLabel;
         <a href="ntqspinbox.html">TQSpinBox</a> *decimalPlacesSpinBox;
         <a href="ntqpushbutton.html">TQPushButton</a> *okPushButton;
         <a href="ntqpushbutton.html">TQPushButton</a> *cancelPushButton;
@@ -117,7 +117,7 @@ vertical box layout.
 <p> <pre>        chartTypeLayout = new <a href="qhboxlayout.html">TQHBoxLayout</a>( 0, 0, 6 );
 </pre>
 <p> The chart type label and combobox will be laid out side by side.
-<p> <pre>        chartTypeTextLabel = new <a href="ntqlabel.html">TQLabel</a>( "&amp;Chart Type", this );
+<p> <pre>        chartTypeTextLabel = new <a href="tqlabel.html">TQLabel</a>( "&amp;Chart Type", this );
     <a name="x2631"></a>    chartTypeLayout-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( chartTypeTextLabel );
 
         chartTypeComboBox = new <a href="ntqcombobox.html">TQComboBox</a>( FALSE, this );
@@ -143,7 +143,7 @@ vertical layout.
                                                TQSizePolicy::Minimum );
     <a name="x2629"></a>    fontLayout-&gt;<a href="qboxlayout.html#addItem">addItem</a>( spacer );
 
-        fontTextLabel = new <a href="ntqlabel.html">TQLabel</a>( this ); // Must be set by caller via setFont()
+        fontTextLabel = new <a href="tqlabel.html">TQLabel</a>( this ); // Must be set by caller via setFont()
         fontLayout-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( fontTextLabel );
         optionsFormLayout-&gt;<a href="qboxlayout.html#addLayout">addLayout</a>( fontLayout );
 </pre>
@@ -198,8 +198,8 @@ caller to read the data from the dialog's widgets and perform any
 necessary actions.
 <li> If the user clicks Cancel we call <a href="ntqdialog.html#reject">TQDialog::reject</a>().
 </ol>
-<p> <pre>    <a name="x2642"></a>    chartTypeTextLabel-&gt;<a href="ntqlabel.html#setBuddy">setBuddy</a>( chartTypeComboBox );
-        decimalPlacesTextLabel-&gt;<a href="ntqlabel.html#setBuddy">setBuddy</a>( decimalPlacesSpinBox );
+<p> <pre>    <a name="x2642"></a>    chartTypeTextLabel-&gt;<a href="tqlabel.html#setBuddy">setBuddy</a>( chartTypeComboBox );
+        decimalPlacesTextLabel-&gt;<a href="tqlabel.html#setBuddy">setBuddy</a>( decimalPlacesSpinBox );
 </pre>
 <p> We use the setBuddy() function to associate widgets with label
 accelerators.
@@ -225,7 +225,7 @@ will present a textual description of the font in the font label.
             label += " Bold";
     <a name="x2636"></a>    if ( font.<a href="tqfont.html#italic">italic</a>() )
             label += " Italic";
-        fontTextLabel-&gt;<a href="ntqlabel.html#setText">setText</a>( label );
+        fontTextLabel-&gt;<a href="tqlabel.html#setText">setText</a>( label );
         m_font = font;
     }
 </pre>

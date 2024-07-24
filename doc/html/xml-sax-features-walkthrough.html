@@ -62,7 +62,7 @@ part: we include all the classes we need:
     #include &lt;<a href="qlistview-h.html">ntqlistview.h</a>&gt;
     #include &lt;<a href="qgrid-h.html">ntqgrid.h</a>&gt;
     #include &lt;<a href="tqmainwindow-h.html">tqmainwindow.h</a>&gt;
-    #include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+    #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 </pre>
 <p> <a href="#structureparser.h">structureparser.h</a> contains the API of 
 the XML parser that we implement in <a href="#structureparser.cpp">structureparser.cpp.</a>
@@ -155,21 +155,21 @@ settings (TRUE/TRUE).
 with the feature setting <em>http://xml.org/sax/features/namespaces</em>
 FALSE and <em>http://xml.org/sax/features/namespace-prefixes</em> TRUE.
 <p> <pre>        // namespace label
-        (void) new <a href="ntqlabel.html">TQLabel</a>(
+        (void) new <a href="tqlabel.html">TQLabel</a>(
                  "Default:\n"
                  "http://xml.org/sax/features/namespaces: TRUE\n"
                  "http://xml.org/sax/features/namespace-prefixes: FALSE\n",
                  container );
 
         // namespace prefix label
-        (void) new <a href="ntqlabel.html">TQLabel</a>(
+        (void) new <a href="tqlabel.html">TQLabel</a>(
                  "\n"
                  "http://xml.org/sax/features/namespaces: TRUE\n"
                  "http://xml.org/sax/features/namespace-prefixes: TRUE\n",
                  container );
 
         // prefix label
-        (void) new <a href="ntqlabel.html">TQLabel</a>(
+        (void) new <a href="tqlabel.html">TQLabel</a>(
                  "\n"
                  "http://xml.org/sax/features/namespaces: FALSE\n"
                  "http://xml.org/sax/features/namespace-prefixes: TRUE\n",

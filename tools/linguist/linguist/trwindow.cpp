@@ -57,7 +57,7 @@
 #include <tqfiledialog.h>
 #include <tqfileinfo.h>
 #include <ntqheader.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <tqmenubar.h>
 #include <ntqmessagebox.h>
@@ -66,7 +66,7 @@
 #include <tqsettings.h>
 #include <tqstatusbar.h>
 #include <tqtoolbar.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <tqprocess.h>
 #include <ntqassistantclient.h>
 

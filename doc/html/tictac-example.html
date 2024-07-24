@@ -142,7 +142,7 @@ private:
     <a href="ntqcombobox.html">TQComboBox</a>   *whoStarts;
     <a href="ntqpushbutton.html">TQPushButton</a> *newGame;
     <a href="ntqpushbutton.html">TQPushButton</a> *quit;
-    <a href="ntqlabel.html">TQLabel</a>      *message;
+    <a href="tqlabel.html">TQLabel</a>      *message;
     TicTacGameBoard *board;
 };
 
@@ -168,7 +168,7 @@ private:
 #include &lt;<a href="qdrawutil-h.html">ntqdrawutil.h</a>&gt;
 #include &lt;<a href="qcombobox-h.html">ntqcombobox.h</a>&gt;
 #include &lt;<a href="qcheckbox-h.html">ntqcheckbox.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
 #include &lt;stdlib.h&gt;                             // rand() function
 #include &lt;<a href="tqdatetime-h.html">tqdatetime.h</a>&gt;                          // seed for rand()
@@ -447,9 +447,9 @@ void <a name="f195"></a>TicTacGameBoard::computerMove()
 
     // Create a message label
 
-    message = new <a href="ntqlabel.html">TQLabel</a>( this );
+    message = new <a href="tqlabel.html">TQLabel</a>( this );
 <a name="x24"></a>    message-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::WinPanel | TQFrame::Sunken );
-    message-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( AlignCenter );
+    message-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( AlignCenter );
     l-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( message );
 
     // Create the game board and connect the signal finished() to this
@@ -525,7 +525,7 @@ void <a name="f199"></a>TicTacToe::newState()
     static const char *msg[] = {                // TicTacGameBoard::State texts
         "Click Play to start", "Make your move",
         "You won!", "Computer won!", "It's a draw" };
-    message-&gt;<a href="ntqlabel.html#setText">setText</a>( msg[board-&gt;state()] );
+    message-&gt;<a href="tqlabel.html#setText">setText</a>( msg[board-&gt;state()] );
     return;
 }
 </pre>

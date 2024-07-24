@@ -28,7 +28,7 @@ SOURCES		= ../tools/tqbuffer.cpp	    \
 		  ../tools/tqiodevice.cpp    \
 		  ../tools/tqregexp.cpp	    \
 		  ../tools/tqstring.cpp	    \
-		  ../tools/qlocale.cpp	    \
+		  ../tools/tqlocale.cpp	    \
                   ../tools/qunicodetables.cpp \
 		  ../tools/tqstringlist.cpp  \
 		  ../tools/tqtextstream.cpp  \

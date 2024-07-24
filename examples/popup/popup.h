@@ -13,7 +13,7 @@
 
 #ifndef POPUP_H
 #define POPUP_H
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqpushbutton.h>
 #include <ntqlineedit.h>
 

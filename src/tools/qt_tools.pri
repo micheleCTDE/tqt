@@ -34,8 +34,8 @@ tools {
 		  $$TOOLS_H/tqiodevice.h \
 		  $$TOOLS_H/ntqlibrary.h \
 		  $$TOOLS_P/qlibrary_p.h \
-		  $$TOOLS_H/ntqlocale.h \
-		  $$TOOLS_P/qlocale_p.h \
+		  $$TOOLS_H/tqlocale.h \
+		  $$TOOLS_P/tqlocale_p.h \
 		  $$TOOLS_H/tqptrlist.h \
 		  $$TOOLS_H/tqmap.h \
 		  $$TOOLS_H/tqmutex.h \
@@ -126,7 +126,7 @@ tools {
 		  $$TOOLS_CPP/qgvector.cpp \
 		  $$TOOLS_CPP/tqiodevice.cpp \
 		  $$TOOLS_CPP/qlibrary.cpp \
-		  $$TOOLS_CPP/qlocale.cpp \
+		  $$TOOLS_CPP/tqlocale.cpp \
 		  $$TOOLS_CPP/tqmap.cpp \
 		  $$TOOLS_CPP/tqmutexpool.cpp \
 		  $$TOOLS_CPP/tqptrcollection.cpp \
@@ -143,7 +143,7 @@ tools {
         irix-cc* {
                 CXXFLAGS_PRELINK = $$QMAKE_CXXFLAGS
                 CXXFLAGS_PRELINK -= -O2
-                QMAKE_PRE_LINK          = $(CXX) -c $$CXXFLAGS_PRELINK -O1 $(INCPATH) -o $(OBJECTS_DIR)/qlocale.o tools/qlocale.cpp
+                QMAKE_PRE_LINK          = $(CXX) -c $$CXXFLAGS_PRELINK -O1 $(INCPATH) -o $(OBJECTS_DIR)/tqlocale.o tools/tqlocale.cpp
         }
 }
 

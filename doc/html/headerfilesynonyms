@@ -127,9 +127,9 @@ tqptrdictiterator.h tqptrdict.h
 tqptrlistiterator.h tqptrlist.h
 tqsqlfieldinfo.h tqsqlfield.h
 tqsqlrecordinfo.h tqsqlrecord.h
-qchar.h tqstring.h
-qcharref.h tqstring.h
-qconststring.h tqstring.h
+tqchar.h tqstring.h
+tqcharref.h tqstring.h
+tqconststring.h tqstring.h
 tqstrlistiterator.h tqstrlist.h
 tqstrilist.h tqstrlist.h
 tqstyleoption.h tqstyle.h

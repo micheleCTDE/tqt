@@ -55,7 +55,7 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
 #include &lt;<a href="qhbox-h.html">ntqhbox.h</a>&gt;
 #include &lt;<a href="qspinbox-h.html">ntqspinbox.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qmultilineedit-h.html">ntqmultilineedit.h</a>&gt;
 #include &lt;<a href="qheader-h.html">ntqheader.h</a>&gt;
 #include &lt;<a href="qevent-h.html">ntqevent.h</a>&gt;
@@ -205,7 +205,7 @@ void <a name="f498"></a>Preview::showPreview( const <a href="tqurl.html">TQUrl</
     setMargin( 5 );
     <a href="ntqhbox.html">TQHBox</a> *row = new <a href="ntqhbox.html">TQHBox</a>( this );
 <a name="x1826"></a>    row-&gt;<a href="ntqhbox.html#setSpacing">setSpacing</a>( 5 );
-    (void)new <a href="ntqlabel.html">TQLabel</a>( <a href="tqobject.html#tr">tr</a>( "Only show files smaller than: " ), row );
+    (void)new <a href="tqlabel.html">TQLabel</a>( <a href="tqobject.html#tr">tr</a>( "Only show files smaller than: " ), row );
     sizeSpinBox = new <a href="ntqspinbox.html">TQSpinBox</a>( 1, 10000, 1, row );
 <a name="x1838"></a>    sizeSpinBox-&gt;<a href="ntqspinbox.html#setSuffix">setSuffix</a>( " KB" );
 <a name="x1839"></a>    sizeSpinBox-&gt;<a href="ntqspinbox.html#setValue">setValue</a>( 64 );

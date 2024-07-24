@@ -828,7 +828,7 @@ void Uic::createFormImpl( const TQDomElement &e )
 
     out << "#include <ntqlayout.h>" << endl;
     out << "#include <tqtooltip.h>" << endl;
-    out << "#include <ntqwhatsthis.h>" << endl;
+    out << "#include <tqwhatsthis.h>" << endl;
     if ( objClass == "TQMainWindow" ) {
 	out << "#include <tqaction.h>" << endl;
 	out << "#include <tqmenubar.h>" << endl;

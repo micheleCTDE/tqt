@@ -40,7 +40,7 @@
 #include "listboxrename.h"
 
 #include <ntqlineedit.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlistbox.h>
 #include <ntqpushbutton.h>
 #include <ntqcheckbox.h>

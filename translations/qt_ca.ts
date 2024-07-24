@@ -1742,7 +1742,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QWhatsThisButton</name>
+    <name>TQWhatsThisButton</name>
     <message>
       <source>What's this?</source>
       <translation>Què és això?</translation>

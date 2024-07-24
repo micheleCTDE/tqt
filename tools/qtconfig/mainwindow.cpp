@@ -36,7 +36,7 @@
 #include "previewframe.h"
 #include "paletteeditoradvanced.h"
 
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqapplication.h>
 #include <ntqcombobox.h>
 #include <tqstylefactory.h>

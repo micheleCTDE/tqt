@@ -10,7 +10,7 @@
 #include <ntqapplication.h>
 
 #include <ntqdialog.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlineedit.h>
 #include <ntqpushbutton.h>
 #include <ntqcheckbox.h>

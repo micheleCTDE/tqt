@@ -37,7 +37,7 @@
 #include "pixmapchooser.h"
 
 #include <ntqlineedit.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqiconview.h>
 #include <ntqpushbutton.h>
 #include <ntqcheckbox.h>

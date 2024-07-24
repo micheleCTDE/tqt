@@ -38,7 +38,7 @@
 #include <private/qrichtext_p.h>
 #include "paragdata.h"
 #include <tqobjectlist.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqtimer.h>
 
 ViewManager::ViewManager( TQWidget *parent, const char *name )

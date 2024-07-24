@@ -34,7 +34,7 @@
 #include "trwindow.h"
 
 #include <ntqapplication.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqpixmap.h>
 #include <tqtimer.h>
 #include <tqtextcodec.h>

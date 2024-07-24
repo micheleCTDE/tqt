@@ -134,7 +134,7 @@ like in this screenshot.
 The screenshot below shows a \l QTabDialog. The tabs (\l QTabBar) or the
 more convenient class \l QTabWidget, which combines a tab bar with
 the pages, can be used separately. In the visible page you see a \l
-QLabel, the range controls \l QSlider and \l QSpinBox and below a \l
+TQLabel, the range controls \l QSlider and \l QSpinBox and below a \l
 QLCDNumber. In the bottom row there are some \l {QPushButton}s.
 
 \img qtabdlg-w.png

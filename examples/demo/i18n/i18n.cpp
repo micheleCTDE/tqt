@@ -14,7 +14,7 @@
 #include <tqiconset.h>
 #include <ntqapplication.h>
 #include <tqwidgetlist.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqtextedit.h>
 
 

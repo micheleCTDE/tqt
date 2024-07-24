@@ -192,7 +192,7 @@ protected:
     void setupFolders();
 
     <a href="ntqlistview.html">TQListView</a> *messages, *folders;
-    <a href="ntqlabel.html">TQLabel</a> *message;
+    <a href="tqlabel.html">TQLabel</a> *message;
     <a href="tqpopupmenu.html">TQPopupMenu</a>* menu;
 
     <a href="tqptrlist.html">TQPtrList</a>&lt;Folder&gt; lstFolders;
@@ -221,7 +221,7 @@ protected slots:
 
 #include "listviews.h"
 
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqpalette-h.html">tqpalette.h</a>&gt;
 #include &lt;<a href="tqobjectlist-h.html">tqobjectlist.h</a>&gt;
@@ -343,8 +343,8 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
             this, TQ_SLOT( slotRMB( <a href="qlistviewitem.html">TQListViewItem</a> *, const <a href="tqpoint.html">TQPoint</a> &amp;, int ) ) );
 <a name="x161"></a>    vsplitter-&gt;<a href="ntqsplitter.html#setResizeMode">setResizeMode</a>( messages, TQSplitter::KeepSize );
 
-    message = new <a href="ntqlabel.html">TQLabel</a>( vsplitter );
-    message-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignTop );
+    message = new <a href="tqlabel.html">TQLabel</a>( vsplitter );
+    message-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignTop );
 <a name="x163"></a>    message-&gt;<a href="tqwidget.html#setBackgroundMode">setBackgroundMode</a>( PaletteBase );
 
 <a name="x148"></a>    <a href="tqobject.html#connect">connect</a>( folders, TQ_SIGNAL( <a href="ntqlistview.html#selectionChanged">selectionChanged</a>( <a href="qlistviewitem.html">TQListViewItem</a>* ) ),
@@ -432,7 +432,7 @@ void <a name="f216"></a>ListViews::slotFolderChanged( <a href="qlistviewitem.htm
     if ( !i )
         return;
     messages-&gt;<a href="ntqlistview.html#clear">clear</a>();
-<a name="x140"></a>    message-&gt;<a href="ntqlabel.html#setText">setText</a>( "" );
+<a name="x140"></a>    message-&gt;<a href="tqlabel.html#setText">setText</a>( "" );
 
     FolderListItem *item = ( FolderListItem* )i;
 
@@ -448,7 +448,7 @@ void <a name="f217"></a>ListViews::slotMessageChanged()
         return;
 
 <a name="x156"></a>    if ( !i-&gt;<a href="qlistviewitem.html#isSelected">isSelected</a>() ) {
-        message-&gt;<a href="ntqlabel.html#setText">setText</a>( "" );
+        message-&gt;<a href="tqlabel.html#setText">setText</a>( "" );
         return;
     }
 
@@ -466,7 +466,7 @@ void <a name="f217"></a>ListViews::slotMessageChanged()
            arg( tmp ).arg( msg-&gt;header().subject() ).
            arg( msg-&gt;header().datetime().toString() ).arg( msg-&gt;body() );
 
-    message-&gt;<a href="ntqlabel.html#setText">setText</a>( text );
+    message-&gt;<a href="tqlabel.html#setText">setText</a>( text );
 
     msg-&gt;setState( Message::Read );
 }

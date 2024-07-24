@@ -14,7 +14,7 @@
 #include <ntqlistview.h>
 #include <ntqgrid.h>
 #include <tqmainwindow.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 
 int main( int argc, char **argv )
 {

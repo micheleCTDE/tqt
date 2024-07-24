@@ -18,7 +18,7 @@
 #  if defined(__GNUC__)
 #    ifndef TQT_NO_STL
 #      include <ios>
-#      undef _GLIBCPP_FULLY_COMPLIANT_HEADERS  // Makes qlocale.cpp compile
+#      undef _GLIBCPP_FULLY_COMPLIANT_HEADERS  // Makes tqlocale.cpp compile
 #    endif
 #  endif
 #include <tqmap.h>		    // I must be first!

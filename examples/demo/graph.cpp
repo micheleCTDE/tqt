@@ -5,7 +5,7 @@
 #include <ntqhbox.h>
 #include <ntqpushbutton.h>
 #include <ntqslider.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 
 const int bounce_rtti = 1234;

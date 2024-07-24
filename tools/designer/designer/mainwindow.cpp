@@ -100,11 +100,11 @@
 #include <tqbuffer.h>
 #include <tqdir.h>
 #include <tqstyle.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqstatusbar.h>
 #include <tqfile.h>
 #include <ntqcheckbox.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <ntqwizard.h>
 #include <tqtimer.h>
 #include <ntqlistbox.h>

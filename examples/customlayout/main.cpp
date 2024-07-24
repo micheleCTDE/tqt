@@ -14,7 +14,7 @@
 #include "card.h"
 
 #include <ntqapplication.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqcolor.h>
 #include <ntqgroupbox.h>
 #include <ntqpushbutton.h>

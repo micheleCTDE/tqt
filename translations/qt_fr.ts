@@ -1859,7 +1859,7 @@ en
     </message>
 </context>
 <context>
-    <name>QWhatsThisButton</name>
+    <name>TQWhatsThisButton</name>
     <message>
         <source>What&apos;s this?</source>
         <translation>Qu&apos;est-ce que c&apos;est ?</translation>

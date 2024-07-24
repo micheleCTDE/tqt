@@ -83,7 +83,7 @@
 #include "tqdict.h"
 #include "ntqguardedptr.h"
 #include "tqclipboard.h"
-#include "ntqwhatsthis.h" // ######## dependency
+#include "tqwhatsthis.h" // ######## dependency
 #include "tqsettings.h"
 #include "tqstylefactory.h"
 #include "tqfileinfo.h"

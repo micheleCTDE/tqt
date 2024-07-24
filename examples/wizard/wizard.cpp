@@ -12,7 +12,7 @@
 #include <tqwidget.h>
 #include <ntqhbox.h>
 #include <ntqvbox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlineedit.h>
 #include <ntqpushbutton.h>
 #include <ntqvalidator.h>

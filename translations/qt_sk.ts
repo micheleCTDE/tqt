@@ -1743,7 +1743,7 @@ Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
     </message>
 </context>
 <context>
-    <name>QWhatsThisButton</name>
+    <name>TQWhatsThisButton</name>
     <message>
         <source>What&apos;s this?</source>
         <translation>Čo je to?</translation>

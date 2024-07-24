@@ -44,7 +44,7 @@ body { background: #ffffff; color: black; }
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qdialog-h.html">ntqdialog.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
 #include &lt;<a href="qlineedit-h.html">ntqlineedit.h</a>&gt;
 #include &lt;<a href="tqsqldatabase-h.html">tqsqldatabase.h</a>&gt;
@@ -61,11 +61,11 @@ class FormDialog : public <a href="ntqdialog.html">TQDialog</a>
 
 <a name="f15"></a>FormDialog::FormDialog()
 {
-    <a href="ntqlabel.html">TQLabel</a> *forenameLabel   = new <a href="ntqlabel.html">TQLabel</a>( "Forename:", this );
-    <a href="ntqlabel.html">TQLabel</a> *forenameDisplay = new <a href="ntqlabel.html">TQLabel</a>( this );
-    <a href="ntqlabel.html">TQLabel</a> *surnameLabel    = new <a href="ntqlabel.html">TQLabel</a>( "Surname:", this );
-    <a href="ntqlabel.html">TQLabel</a> *surnameDisplay  = new <a href="ntqlabel.html">TQLabel</a>( this );
-    <a href="ntqlabel.html">TQLabel</a> *salaryLabel     = new <a href="ntqlabel.html">TQLabel</a>( "Salary:", this );
+    <a href="tqlabel.html">TQLabel</a> *forenameLabel   = new <a href="tqlabel.html">TQLabel</a>( "Forename:", this );
+    <a href="tqlabel.html">TQLabel</a> *forenameDisplay = new <a href="tqlabel.html">TQLabel</a>( this );
+    <a href="tqlabel.html">TQLabel</a> *surnameLabel    = new <a href="tqlabel.html">TQLabel</a>( "Surname:", this );
+    <a href="tqlabel.html">TQLabel</a> *surnameDisplay  = new <a href="tqlabel.html">TQLabel</a>( this );
+    <a href="tqlabel.html">TQLabel</a> *salaryLabel     = new <a href="tqlabel.html">TQLabel</a>( "Salary:", this );
     <a href="ntqlineedit.html">TQLineEdit</a> *salaryEdit   = new <a href="ntqlineedit.html">TQLineEdit</a>( this );
 
     <a href="qgridlayout.html">TQGridLayout</a> *grid = new <a href="qgridlayout.html">TQGridLayout</a>( this );

@@ -366,7 +366,7 @@ Notifies accessibility clients about a change in \fIobject\fR's accessibility in
 .PP
 \fIreason\fR specifies the cause of the change, for example, ValueChange when the position of a slider has been changed. \fIcontrol\fR is the ID of the child element that has changed. When \fIcontrol\fR is 0, the object itself has changed.
 .PP
-Call this function whenever the state of your accessible object or one of it's sub-elements has been changed either programmatically (e.g. by calling QLabel::setText()) or by user interaction.
+Call this function whenever the state of your accessible object or one of it's sub-elements has been changed either programmatically (e.g. by calling TQLabel::setText()) or by user interaction.
 .PP
 If there are no accessibility tools listening to this event, the
 performance penalty for calling this function is minor, but if determining

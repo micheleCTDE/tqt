@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqbitmap.h>
 #include <ntqapplication.h>
 #include <ntqlayout.h>

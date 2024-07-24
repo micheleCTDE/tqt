@@ -14,7 +14,7 @@
 #include <tqpainter.h>
 #include <tqtoolbar.h>
 #include <tqstatusbar.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqpushbutton.h>
 #include <tqfontdialog.h>
 #include <stdlib.h>

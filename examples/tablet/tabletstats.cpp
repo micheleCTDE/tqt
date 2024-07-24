@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <tqpainter.h>
 #include <math.h>

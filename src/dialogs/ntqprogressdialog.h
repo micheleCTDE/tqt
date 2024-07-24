@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqdialog.h"
-#include "ntqlabel.h"       // ### remove or keep for users' convenience?
+#include "tqlabel.h"       // ### remove or keep for users' convenience?
 #include "ntqprogressbar.h" // ### remove or keep for users' convenience?
 #endif // QT_H
 

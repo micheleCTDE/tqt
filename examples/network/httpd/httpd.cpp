@@ -14,7 +14,7 @@
 #include <tqmainwindow.h>
 #include <tqtextstream.h>
 #include <ntqvbox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqtextview.h>
 #include <ntqpushbutton.h>
 

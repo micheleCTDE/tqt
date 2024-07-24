@@ -101,7 +101,7 @@ private:
 
 #include "listbox.h"
 
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qradiobutton-h.html">ntqradiobutton.h</a>&gt;
 #include &lt;<a href="qcheckbox-h.html">ntqcheckbox.h</a>&gt;
 #include &lt;<a href="qspinbox-h.html">ntqspinbox.h</a>&gt;
@@ -116,8 +116,8 @@ private:
 {
     <a href="qgridlayout.html">TQGridLayout</a> * g = new <a href="qgridlayout.html">TQGridLayout</a>( this, 2, 2, 6 );
 
-    g-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( new <a href="ntqlabel.html">TQLabel</a>( "&lt;b&gt;Configuration:&lt;/b&gt;", this ), 0, 0 );
-    g-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( new <a href="ntqlabel.html">TQLabel</a>( "&lt;b&gt;Result:&lt;/b&gt;", this ), 0, 1 );
+    g-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( new <a href="tqlabel.html">TQLabel</a>( "&lt;b&gt;Configuration:&lt;/b&gt;", this ), 0, 0 );
+    g-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( new <a href="tqlabel.html">TQLabel</a>( "&lt;b&gt;Result:&lt;/b&gt;", this ), 0, 1 );
 
     l = new <a href="ntqlistbox.html">TQListBox</a>( this );
     g-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( l, 1, 1 );
@@ -140,7 +140,7 @@ private:
 <a name="x1422"></a>    v-&gt;<a href="qboxlayout.html#addLayout">addLayout</a>( h );
 <a name="x1423"></a>    h-&gt;<a href="qboxlayout.html#addSpacing">addSpacing</a>( 30 );
     h-&gt;<a href="qboxlayout.html#addSpacing">addSpacing</a>( 100 );
-    h-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( new <a href="ntqlabel.html">TQLabel</a>( "Columns:", this ) );
+    h-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( new <a href="tqlabel.html">TQLabel</a>( "Columns:", this ) );
     columns = new <a href="ntqspinbox.html">TQSpinBox</a>( this );
     h-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( columns );
 
@@ -165,7 +165,7 @@ private:
     v-&gt;<a href="qboxlayout.html#addLayout">addLayout</a>( h );
     h-&gt;<a href="qboxlayout.html#addSpacing">addSpacing</a>( 30 );
     h-&gt;<a href="qboxlayout.html#addSpacing">addSpacing</a>( 100 );
-    h-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( new <a href="ntqlabel.html">TQLabel</a>( "Rows:", this ) );
+    h-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( new <a href="tqlabel.html">TQLabel</a>( "Rows:", this ) );
     rows = new <a href="ntqspinbox.html">TQSpinBox</a>( this );
 <a name="x1442"></a>    rows-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
     h-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( rows );

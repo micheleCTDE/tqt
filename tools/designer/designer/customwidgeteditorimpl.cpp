@@ -45,7 +45,7 @@
 #include <ntqlineedit.h>
 #include <ntqcombobox.h>
 #include <ntqspinbox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqmessagebox.h>
 #include <tqfiledialog.h>
 #include <ntqmessagebox.h>

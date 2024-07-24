@@ -39,7 +39,7 @@
 
 #include <tqwidget.h>
 #include <ntqapplication.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 
 SizeHandle::SizeHandle( FormWindow *parent, Direction d, WidgetSelection *s )
     : TQWidget( parent )

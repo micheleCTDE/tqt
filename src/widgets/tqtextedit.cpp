@@ -75,7 +75,7 @@
 #include "ntqmetaobject.h"
 #include "tqtextbrowser.h"
 #include <private/qucom_p.h>
-#include "private/qsyntaxhighlighter_p.h"
+#include "private/tqsyntaxhighlighter_p.h"
 #include <ntqguardedptr.h>
 
 #ifndef TQT_NO_ACCEL

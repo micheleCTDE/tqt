@@ -15,7 +15,7 @@
 #define SECRETDRAG_H
 
 #include <tqdragobject.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 
 class SecretDrag: public TQStoredDrag {
 public:

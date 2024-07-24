@@ -47,7 +47,7 @@
 #include "tqtoolbutton.h"
 #include "ntqcombobox.h"
 #include "tqtooltip.h"
-#include "ntqwhatsthis.h"
+#include "tqwhatsthis.h"
 #include "tqstatusbar.h"
 #include "tqobjectlist.h"
 

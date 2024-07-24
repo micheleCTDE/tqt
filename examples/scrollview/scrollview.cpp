@@ -16,7 +16,7 @@
 #include <tqpixmap.h>
 #include <ntqmessagebox.h>
 #include <ntqlayout.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqmultilineedit.h>
 #include <tqsizegrip.h>
 #include <stdlib.h>

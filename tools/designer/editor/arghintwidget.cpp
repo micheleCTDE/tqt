@@ -33,7 +33,7 @@
 
 #include "arghintwidget.h"
 #include <ntqbutton.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <tqpainter.h>
 #include <tqpixmap.h>

@@ -6,7 +6,7 @@
 
 #include "printpanel.h"
 
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqradiobutton.h>
 #include <ntqhbuttongroup.h>
 

@@ -64,7 +64,7 @@ public:
 
 protected:
     <a href="ntqlistbox.html">TQListBox</a> *lb1, *lb2;
-    <a href="ntqlabel.html">TQLabel</a> *label1, *label2;
+    <a href="tqlabel.html">TQLabel</a> *label1, *label2;
 
 protected slots:
     void slotLeft2Right();
@@ -96,7 +96,7 @@ protected slots:
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
 #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
 #include &lt;<a href="tqpixmap-h.html">tqpixmap.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqimage-h.html">tqimage.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqstyle-h.html">tqstyle.h</a>&gt;
@@ -180,7 +180,7 @@ protected:
 
     // Create a non-editable Combobox and a label below...
     <a href="ntqcombobox.html">TQComboBox</a> *cb1 = new <a href="ntqcombobox.html">TQComboBox</a>( FALSE, box1 );
-    label1 = new <a href="ntqlabel.html">TQLabel</a>( "Current Item: Combobox Item 0", box1 );
+    label1 = new <a href="tqlabel.html">TQLabel</a>( "Current Item: Combobox Item 0", box1 );
 <a name="x1416"></a><a name="x1404"></a>    label1-&gt;<a href="tqwidget.html#setMaximumHeight">setMaximumHeight</a>( label1-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>().height() * 2 );
 <a name="x1401"></a>    label1-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
 
@@ -198,7 +198,7 @@ protected:
 
     // Create an editable Combobox and a label below...
     <a href="ntqcombobox.html">TQComboBox</a> *cb2 = new <a href="ntqcombobox.html">TQComboBox</a>( TRUE, box2 );
-    label2 = new <a href="ntqlabel.html">TQLabel</a>( "Current Item: Combobox Item 0", box2 );
+    label2 = new <a href="tqlabel.html">TQLabel</a>( "Current Item: Combobox Item 0", box2 );
     label2-&gt;<a href="tqwidget.html#setMaximumHeight">setMaximumHeight</a>( label2-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>().height() * 2 );
     label2-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
 
@@ -251,7 +251,7 @@ void <a name="f438"></a>ListBoxCombo::slotLeft2Right()
 
 void <a name="f439"></a>ListBoxCombo::slotCombo1Activated( const <a href="tqstring.html">TQString</a> &amp;s )
 {
-<a name="x1403"></a>    label1-&gt;<a href="ntqlabel.html#setText">setText</a>( TQString( "Current Item: %1" ).arg( s ) );
+<a name="x1403"></a>    label1-&gt;<a href="tqlabel.html#setText">setText</a>( TQString( "Current Item: %1" ).arg( s ) );
 }
 
 /*
@@ -264,7 +264,7 @@ void <a name="f439"></a>ListBoxCombo::slotCombo1Activated( const <a href="tqstri
 
 void <a name="f440"></a>ListBoxCombo::slotCombo2Activated( const <a href="tqstring.html">TQString</a> &amp;s )
 {
-    label2-&gt;<a href="ntqlabel.html#setText">setText</a>( TQString( "Current Item: %1" ).arg( s ) );
+    label2-&gt;<a href="tqlabel.html#setText">setText</a>( TQString( "Current Item: %1" ).arg( s ) );
 }
 </pre>
 

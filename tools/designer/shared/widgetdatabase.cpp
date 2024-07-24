@@ -68,6 +68,7 @@ static TQString converted_widgets[] =
     "TQDateTimeEdit",
     "TQFileDialog",
     "TQIconView",
+    "TQLabel",
     "TQMainWindow", "TQMenuBar",
     "TQPopupMenu",
     "TQStatusBar", "TQSizeGrip",

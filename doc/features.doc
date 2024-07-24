@@ -103,7 +103,7 @@ The available options are:
 	and tagging typed data (eg. text, images, colors) (\l TQMimeSource)
      \i &nbsp;
 \row \i TQT_NO_RICHTEXT
-     \i HTML-like text (\l TQStyleSheet, \l QLabel)
+     \i HTML-like text (\l TQStyleSheet, \l TQLabel)
      \i TQT_NO_MIME
 \row \i TQT_NO_DRAGANDDROP
      \i Drag-and-drop data between applications (\l TQDragObject)

@@ -26,9 +26,9 @@
 #include <tqtextstream.h>
 #include <tqpainter.h>
 #include <tqpaintdevicemetrics.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <tqaction.h>
-#include <ntqsimplerichtext.h>
+#include <tqsimplerichtext.h>
 
 #include "filesave.xpm"
 #include "fileopen.xpm"

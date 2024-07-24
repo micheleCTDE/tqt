@@ -1289,7 +1289,7 @@ All the widgets will be laid out within the form's vertical box layout.
 
 The chart type label and combobox will be laid out side by side.
 
-\skipto QLabel
+\skipto TQLabel
 \printuntil addLayout
 
 We create the chart type label (with an accelerator which we'll relate

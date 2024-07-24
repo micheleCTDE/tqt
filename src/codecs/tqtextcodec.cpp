@@ -69,7 +69,7 @@
 #include "tqfile.h"
 #include "tqstrlist.h"
 #include "tqstring.h"
-#include "../tools/qlocale_p.h"
+#include "../tools/tqlocale_p.h"
 
 #if !defined(TQT_NO_CODECS) && !defined(TQT_NO_BIG_CODECS) && defined(TQ_WS_X11)
 #  include "tqfontcodecs_p.h"

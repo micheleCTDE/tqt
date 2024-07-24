@@ -15,7 +15,7 @@
 #include <ntqcombobox.h>
 #include <ntqdialog.h>
 #include <ntqheader.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <ntqlineedit.h>
 #include <ntqlistbox.h>
@@ -31,7 +31,7 @@
 #include <tqstring.h>
 #include <tqtooltip.h>
 #include <ntqvariant.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <tqwidget.h>
 
 #include "command.h"

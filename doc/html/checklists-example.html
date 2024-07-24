@@ -64,7 +64,7 @@ public:
 
 protected:
     <a href="ntqlistview.html">TQListView</a> *lv1, *lv2;
-    <a href="ntqlabel.html">TQLabel</a> *label;
+    <a href="tqlabel.html">TQLabel</a> *label;
 
 protected slots:
     void copy1to2();
@@ -91,7 +91,7 @@ protected slots:
 
 #include &lt;<a href="qlistview-h.html">ntqlistview.h</a>&gt;
 #include &lt;<a href="qvbox-h.html">ntqvbox.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqvaluelist-h.html">tqvaluelist.h</a>&gt;
 #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
@@ -114,7 +114,7 @@ protected slots:
     vbox1-&gt;<a href="ntqlayout.html#setMargin">setMargin</a>( 5 );
 
     // First child: a Label
-<a name="x423"></a>    vbox1-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( new <a href="ntqlabel.html">TQLabel</a>( "Check some items!", this ) );
+<a name="x423"></a>    vbox1-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( new <a href="tqlabel.html">TQLabel</a>( "Check some items!", this ) );
 
     // Second child: the ListView
     lv1 = new <a href="ntqlistview.html">TQListView</a>( this );
@@ -157,7 +157,7 @@ protected slots:
     vbox2-&gt;<a href="ntqlayout.html#setMargin">setMargin</a>( 5 );
 
     // and another label
-    vbox2-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( new <a href="ntqlabel.html">TQLabel</a>( "Check one item!", this ) );
+    vbox2-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( new <a href="tqlabel.html">TQLabel</a>( "Check one item!", this ) );
 
     // create the second listview
     lv2 = new <a href="ntqlistview.html">TQListView</a>( this );
@@ -180,7 +180,7 @@ protected slots:
     tmp-&gt;<a href="ntqlayout.html#setMargin">setMargin</a>( 5 );
 
     // and create a label which will be at the right of the window
-    label = new <a href="ntqlabel.html">TQLabel</a>( "No Item yet...", this );
+    label = new <a href="tqlabel.html">TQLabel</a>( "No Item yet...", this );
     tmp-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( label );
 }
 
@@ -228,7 +228,7 @@ void <a name="f250"></a>CheckLists::copy2to3()
     // create an iterator which operates on the second ListView
     <a href="qlistviewitemiterator.html">TQListViewItemIterator</a> it( lv2 );
 
-    label-&gt;<a href="ntqlabel.html#setText">setText</a>( "No Item checked" );
+    label-&gt;<a href="tqlabel.html#setText">setText</a>( "No Item checked" );
 
     // iterate through the second ListView...
     for ( ; it.<a href="qlistviewitemiterator.html#current">current</a>(); ++it )
@@ -237,7 +237,7 @@ void <a name="f250"></a>CheckLists::copy2to3()
             // ...if the item is checked...
             if ( ( (TQCheckListItem*)it.<a href="qlistviewitemiterator.html#current">current</a>() )-&gt;isOn() )
                 // ...set the text of the item to the label
-                label-&gt;<a href="ntqlabel.html#setText">setText</a>( it.<a href="qlistviewitemiterator.html#current">current</a>()-&gt;text( 0 ) );
+                label-&gt;<a href="tqlabel.html#setText">setText</a>( it.<a href="qlistviewitemiterator.html#current">current</a>()-&gt;text( 0 ) );
 }
 
 </pre>

@@ -756,7 +756,7 @@ CardLayout::~CardLayout()
 #include "card.h"
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqcolor-h.html">tqcolor.h</a>&gt;
 #include &lt;<a href="qgroupbox-h.html">ntqgroupbox.h</a>&gt;
 #include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
@@ -824,10 +824,10 @@ int main( int argc, char **argv )
 
     gm-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( wid );
 
-    <a href="ntqlabel.html">TQLabel</a>* s = new <a href="ntqlabel.html">TQLabel</a>( f );
-    s-&gt;<a href="ntqlabel.html#setText">setText</a>( "outermost box" );
+    <a href="tqlabel.html">TQLabel</a>* s = new <a href="tqlabel.html">TQLabel</a>( f );
+    s-&gt;<a href="tqlabel.html#setText">setText</a>( "outermost box" );
     s-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
-    s-&gt;<a href="ntqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter | TQt::AlignHCenter );
+    s-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter | TQt::AlignHCenter );
     gm-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( s );
     a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( f );
     f-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Custom Layout");

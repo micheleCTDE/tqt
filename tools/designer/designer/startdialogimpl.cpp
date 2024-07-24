@@ -3,7 +3,7 @@
 #include <tqptrlist.h>
 #include <tqiconview.h>
 #include <ntqcombobox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqfiledialog.h>
 #include <ntqtabwidget.h>
 #include <tqpoint.h>

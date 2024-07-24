@@ -38,7 +38,7 @@
 #include <ntqcheckbox.h>
 #include <ntqlineedit.h>
 
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqgroupbox.h>
 #include <ntqlayout.h>
 #include <tqregexp.h>

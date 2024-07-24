@@ -54,7 +54,7 @@
 #include <ntqevent.h>
 #include <tqpainter.h>
 #include <tqpen.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqobjectlist.h>
 #include <tqtimer.h>
 #include <ntqapplication.h>
@@ -67,7 +67,7 @@
 #include <tqpopupmenu.h>
 #include <tqsizegrip.h>
 #include <ntqpushbutton.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <ntqmetaobject.h>
 #include <tqtooltip.h>
 #include <ntqfeatures.h>

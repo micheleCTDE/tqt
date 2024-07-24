@@ -52,7 +52,7 @@
 #include "ntqlayout.h"
 #include "ntqvgroupbox.h"
 #include "ntqhgroupbox.h"
-#include "ntqlabel.h"
+#include "tqlabel.h"
 #include "ntqapplication.h"
 #include "tqfontdatabase.h"
 #include "tqstyle.h"

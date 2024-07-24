@@ -1736,7 +1736,7 @@ til
     </message>
   </context>
   <context>
-    <name>QWhatsThisButton</name>
+    <name>TQWhatsThisButton</name>
     <message>
       <source>What's this?</source>
       <translation>Hva er dette?</translation>

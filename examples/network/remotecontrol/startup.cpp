@@ -4,7 +4,7 @@
 #include "ipcserver.h"
 
 #include <tqsocket.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 
 static const TQ_UINT16 ipcPort = 54923;
 

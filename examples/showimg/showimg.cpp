@@ -13,7 +13,7 @@
 #include <tqfiledialog.h>
 #include <ntqmessagebox.h>
 #include <tqpopupmenu.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqpainter.h>
 #include <ntqapplication.h>
 #include <tqclipboard.h>

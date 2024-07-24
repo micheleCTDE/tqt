@@ -17,7 +17,7 @@
 #include <tqtextstream.h>
 #include <ntqhbox.h>
 #include <ntqspinbox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqmultilineedit.h>
 #include <ntqheader.h>
 #include <ntqevent.h>

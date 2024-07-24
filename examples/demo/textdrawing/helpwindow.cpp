@@ -29,7 +29,7 @@
 #include <tqfile.h>
 #include <tqdatastream.h>
 #include <tqprinter.h>
-#include <ntqsimplerichtext.h>
+#include <tqsimplerichtext.h>
 #include <tqpainter.h>
 #include <tqpaintdevicemetrics.h>
 

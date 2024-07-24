@@ -44,7 +44,7 @@
 #include <tqpainter.h>
 #include <ntqevent.h>
 #include <tqobjectlist.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqwizard.h>
 #include <tqptrdict.h>
 #include <ntqpushbutton.h>

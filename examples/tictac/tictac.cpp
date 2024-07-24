@@ -13,7 +13,7 @@
 #include <ntqdrawutil.h>
 #include <ntqcombobox.h>
 #include <ntqcheckbox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <stdlib.h>				// rand() function
 #include <tqdatetime.h>				// seed for rand()

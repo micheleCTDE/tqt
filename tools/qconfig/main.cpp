@@ -37,7 +37,7 @@
 #include <tqtextstream.h>
 #include <ntqlistview.h>
 #include <ntqhbox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqmessagebox.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>

@@ -10,12 +10,12 @@
 #include <ntqscrollbar.h>
 #include <ntqslider.h>
 #include <ntqlineedit.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlcdnumber.h>
 #include <ntqprogressbar.h>
 #include <ntqgroupbox.h>
 #include <tqtoolbutton.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <tqtooltip.h>
 #include <ntqscrollview.h>
 #include <ntqheader.h>

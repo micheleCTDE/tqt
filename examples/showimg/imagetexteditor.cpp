@@ -15,7 +15,7 @@
 #include <ntqhbox.h>
 #include <ntqcombobox.h>
 #include <ntqmultilineedit.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlineedit.h>
 #include <ntqlistbox.h>
 #include <ntqpushbutton.h>

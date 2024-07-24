@@ -67,7 +67,7 @@ destroyed while you still hold a reference to it. You can safely
 test the pointer for validity.
 <p> Example:
 <pre>
-        TQGuardedPtr&lt;TQLabel&gt; label = new <a href="ntqlabel.html">TQLabel</a>( 0, "label" );
+        TQGuardedPtr&lt;TQLabel&gt; label = new <a href="tqlabel.html">TQLabel</a>( 0, "label" );
         label-&gt;setText( "I like guarded pointers" );
 
         delete (TQLabel*) label; // simulate somebody destroying the label

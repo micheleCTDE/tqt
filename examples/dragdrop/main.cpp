@@ -14,7 +14,7 @@
 #include "secret.h"
 #include <ntqlayout.h>
 #include <ntqcombobox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqpixmap.h>
 
 static void addStuff( TQWidget * parent, bool image, bool secret = FALSE )

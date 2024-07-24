@@ -45,7 +45,7 @@
 #include "tqobjectlist.h"
 #include "ntqlayout.h"
 #include "tqtoolbutton.h"
-#include "ntqlabel.h"
+#include "tqlabel.h"
 #include "ntqvbox.h"
 #include "ntqaccel.h"
 #include "ntqcursor.h"

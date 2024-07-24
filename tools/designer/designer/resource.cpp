@@ -60,7 +60,7 @@
 #include <tqfile.h>
 #include <ntqheader.h>
 #include <tqiconview.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <ntqlistbox.h>
 #include <ntqlistview.h>
@@ -79,7 +79,7 @@
 #include <tqtextcodec.h>
 #include <tqtextstream.h>
 #include <tqtooltip.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <tqwidget.h>
 #include <tqwidgetstack.h>
 #include <ntqwizard.h>

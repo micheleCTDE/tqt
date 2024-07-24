@@ -13,7 +13,7 @@
 #include <ntqlineedit.h>
 #include <ntqmultilineedit.h>
 #include <ntqpushbutton.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 
 Composer::Composer( TQWidget *parent )

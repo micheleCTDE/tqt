@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "ntqcleanuphandler.h"
-#include "ntqlabel.h"
+#include "tqlabel.h"
 #include "ntqlineedit.h"
 #include "ntqspinbox.h"
 #include "ntqcombobox.h"

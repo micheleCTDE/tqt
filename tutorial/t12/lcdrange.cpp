@@ -8,7 +8,7 @@
 
 #include <ntqslider.h>
 #include <ntqlcdnumber.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 
 
 LCDRange::LCDRange( TQWidget *parent, const char *name )

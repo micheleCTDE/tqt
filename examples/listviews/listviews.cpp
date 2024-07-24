@@ -9,7 +9,7 @@
 
 #include "listviews.h"
 
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqpainter.h>
 #include <tqpalette.h>
 #include <tqobjectlist.h>

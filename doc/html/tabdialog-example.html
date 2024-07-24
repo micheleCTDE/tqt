@@ -91,7 +91,7 @@ protected:
 #include "tabdialog.h"
 
 #include &lt;<a href="qvbox-h.html">ntqvbox.h</a>&gt;
-#include &lt;<a href="qlabel-h.html">ntqlabel.h</a>&gt;
+#include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qlineedit-h.html">ntqlineedit.h</a>&gt;
 #include &lt;<a href="tqdatetime-h.html">tqdatetime.h</a>&gt;
 #include &lt;<a href="qbuttongroup-h.html">ntqbuttongroup.h</a>&gt;
@@ -114,25 +114,25 @@ void <a name="f201"></a>TabDialog::setupTab1()
     <a href="ntqvbox.html">TQVBox</a> *tab1 = new <a href="ntqvbox.html">TQVBox</a>( this );
 <a name="x53"></a>    tab1-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 5 );
 
-    (void)new <a href="ntqlabel.html">TQLabel</a>( "Filename:", tab1 );
+    (void)new <a href="tqlabel.html">TQLabel</a>( "Filename:", tab1 );
     <a href="ntqlineedit.html">TQLineEdit</a> *fname = new <a href="ntqlineedit.html">TQLineEdit</a>( filename, tab1 );
     fname-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();
 
-    (void)new <a href="ntqlabel.html">TQLabel</a>( "Path:", tab1 );
-    <a href="ntqlabel.html">TQLabel</a> *path = new <a href="ntqlabel.html">TQLabel</a>( fileinfo.dirPath( TRUE ), tab1 );
+    (void)new <a href="tqlabel.html">TQLabel</a>( "Path:", tab1 );
+    <a href="tqlabel.html">TQLabel</a> *path = new <a href="tqlabel.html">TQLabel</a>( fileinfo.dirPath( TRUE ), tab1 );
 <a name="x52"></a>    path-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
 
-    (void)new <a href="ntqlabel.html">TQLabel</a>( "Size:", tab1 );
+    (void)new <a href="tqlabel.html">TQLabel</a>( "Size:", tab1 );
     ulong kb = (ulong)(fileinfo.size()/1024);
-    <a href="ntqlabel.html">TQLabel</a> *size = new <a href="ntqlabel.html">TQLabel</a>( TQString( "%1 KB" ).arg( kb ), tab1 );
+    <a href="tqlabel.html">TQLabel</a> *size = new <a href="tqlabel.html">TQLabel</a>( TQString( "%1 KB" ).arg( kb ), tab1 );
     size-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
 
-    (void)new <a href="ntqlabel.html">TQLabel</a>( "Last Read:", tab1 );
-    <a href="ntqlabel.html">TQLabel</a> *lread = new <a href="ntqlabel.html">TQLabel</a>( fileinfo.lastRead().toString(), tab1 );
+    (void)new <a href="tqlabel.html">TQLabel</a>( "Last Read:", tab1 );
+    <a href="tqlabel.html">TQLabel</a> *lread = new <a href="tqlabel.html">TQLabel</a>( fileinfo.lastRead().toString(), tab1 );
     lread-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
 
-    (void)new <a href="ntqlabel.html">TQLabel</a>( "Last Modified:", tab1 );
-    <a href="ntqlabel.html">TQLabel</a> *lmodif = new <a href="ntqlabel.html">TQLabel</a>( fileinfo.lastModified().toString(), tab1 );
+    (void)new <a href="tqlabel.html">TQLabel</a>( "Last Modified:", tab1 );
+    <a href="tqlabel.html">TQLabel</a> *lmodif = new <a href="tqlabel.html">TQLabel</a>( fileinfo.lastModified().toString(), tab1 );
     lmodif-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
 
     <a href="ntqtabdialog.html#addTab">addTab</a>( tab1, "General" );
@@ -159,12 +159,12 @@ void <a name="f202"></a>TabDialog::setupTab2()
 
     <a href="ntqbuttongroup.html">TQButtonGroup</a> *bg2 = new <a href="ntqbuttongroup.html">TQButtonGroup</a>( 2, TQGroupBox::Horizontal, "Owner", tab2 );
 
-    (void)new <a href="ntqlabel.html">TQLabel</a>( "Owner", bg2 );
-    <a href="ntqlabel.html">TQLabel</a> *owner = new <a href="ntqlabel.html">TQLabel</a>( fileinfo.owner(), bg2 );
+    (void)new <a href="tqlabel.html">TQLabel</a>( "Owner", bg2 );
+    <a href="tqlabel.html">TQLabel</a> *owner = new <a href="tqlabel.html">TQLabel</a>( fileinfo.owner(), bg2 );
     owner-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
 
-    (void)new <a href="ntqlabel.html">TQLabel</a>( "Group", bg2 );
-    <a href="ntqlabel.html">TQLabel</a> *group = new <a href="ntqlabel.html">TQLabel</a>( fileinfo.group(), bg2 );
+    (void)new <a href="tqlabel.html">TQLabel</a>( "Group", bg2 );
+    <a href="tqlabel.html">TQLabel</a> *group = new <a href="tqlabel.html">TQLabel</a>( fileinfo.group(), bg2 );
     group-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
 
     <a href="ntqtabdialog.html#addTab">addTab</a>( tab2, "Permissions" );
@@ -176,7 +176,7 @@ void <a name="f203"></a>TabDialog::setupTab3()
     tab3-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 5 );
 <a name="x54"></a>    tab3-&gt;<a href="ntqhbox.html#setSpacing">setSpacing</a>( 5 );
 
-    (void)new <a href="ntqlabel.html">TQLabel</a>( TQString( "Open %1 with:" ).arg( filename ), tab3 );
+    (void)new <a href="tqlabel.html">TQLabel</a>( TQString( "Open %1 with:" ).arg( filename ), tab3 );
 
     <a href="ntqlistbox.html">TQListBox</a> *prgs = new <a href="ntqlistbox.html">TQListBox</a>( tab3 );
     for ( unsigned int i = 0; i &lt; 30; i++ ) {

@@ -862,7 +862,7 @@ TQtMsgHandler qInstallMsgHandler( TQtMsgHandler h )
 /*
     Dijkstra's bisection algorithm to find the square root as an integer.
     Deliberately not exported as part of the TQt API, but used in
-    qsimplerichtext.cpp
+    tqsimplerichtext.cpp
 */
 unsigned int qt_int_sqrt( unsigned int n )
 {

@@ -22,7 +22,7 @@
 #include <ntqcombobox.h>
 #include <ntqframe.h>
 #include <ntqgroupbox.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlcdnumber.h>
 #include <ntqmultilineedit.h>
 #include <ntqlineedit.h>
@@ -33,7 +33,7 @@
 #include <tqtooltip.h>
 #include <ntqspinbox.h>
 #include <tqstatusbar.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <tqtoolbutton.h>
 #include <ntqvbox.h>
 #include <ntqtabbar.h>

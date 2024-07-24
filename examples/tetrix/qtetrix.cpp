@@ -9,7 +9,7 @@
 
 #include "qtetrix.h"
 #include <ntqapplication.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqdatetime.h>
 
 

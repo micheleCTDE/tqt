@@ -43,7 +43,7 @@
 #ifndef TQT_NO_MESSAGEBOX
 
 #include "ntqaccel.h"
-#include "ntqlabel.h"
+#include "tqlabel.h"
 #include "ntqpushbutton.h"
 #include "tqimage.h"
 #include "ntqapplication.h"

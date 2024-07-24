@@ -69,12 +69,12 @@
 #include <tqfontdatabase.h>
 #include <tqcolor.h>
 #include <tqcolordialog.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <tqsizepolicy.h>
 #include <tqbitmap.h>
 #include <tqtooltip.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <ntqaccel.h>
 #include <tqworkspace.h>
 #include <tqtimer.h>

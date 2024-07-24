@@ -48,7 +48,7 @@ TQPopupMenu, \l TQToolBar and \l TQStatusBar - classes that every
 modern application window tends to use. (See also \link tutorial2.html
 Tutorial #2\endlink.)
 
-It also illustrates some aspects of \l QWhatsThis (for simple help) and a
+It also illustrates some aspects of \l TQWhatsThis (for simple help) and a
 typical \c main() using \l QApplication.
 
 Finally, it shows a typical print function based on \l TQPrinter.
@@ -368,10 +368,10 @@ tool button.
 We present the user with the print setup dialog, and abandon printing
 if they cancel. 
 
-We create a QSimpleRichText object and give it the text. This object
+We create a TQSimpleRichText object and give it the text. This object
 is able to format the text nicely as one long page. We achieve
 pagination by printing one paper page's worth of text from the
-QSimpleRichText page at a time.
+TQSimpleRichText page at a time.
 
 
 Now let's see what happens when a user wishes to \e close()

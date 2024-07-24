@@ -184,16 +184,16 @@ large child in the TQScrollView. The child should be a child of the
 You can go on to add arbitrary child widgets to the single child
 in the scrollview as you would with any widget:
 <pre>
-        <a href="ntqlabel.html">TQLabel</a>* child1 = new <a href="ntqlabel.html">TQLabel</a>("CHILD", big_box);
-        <a href="ntqlabel.html">TQLabel</a>* child2 = new <a href="ntqlabel.html">TQLabel</a>("CHILD", big_box);
-        <a href="ntqlabel.html">TQLabel</a>* child3 = new <a href="ntqlabel.html">TQLabel</a>("CHILD", big_box);
+        <a href="tqlabel.html">TQLabel</a>* child1 = new <a href="tqlabel.html">TQLabel</a>("CHILD", big_box);
+        <a href="tqlabel.html">TQLabel</a>* child2 = new <a href="tqlabel.html">TQLabel</a>("CHILD", big_box);
+        <a href="tqlabel.html">TQLabel</a>* child3 = new <a href="tqlabel.html">TQLabel</a>("CHILD", big_box);
         ...
     </pre>
  
 <p> Here the TQScrollView has four children: the viewport(), the
 <a href="#verticalScrollBar">verticalScrollBar</a>(), the <a href="#horizontalScrollBar">horizontalScrollBar</a>() and a small
 <a href="#cornerWidget">cornerWidget</a>(). The <a href="#viewport">viewport</a>() has one child: the big <a href="ntqvbox.html">TQVBox</a>. The
-TQVBox has the three <a href="ntqlabel.html">TQLabel</a> objects as child widgets. When the view
+TQVBox has the three <a href="tqlabel.html">TQLabel</a> objects as child widgets. When the view
 is scrolled, the TQVBox is moved; its children move with it as
 child widgets normally do.
 <p> <h3> Using a Very Big View with Some Widgets
@@ -209,17 +209,17 @@ adding them with <a href="#addChild">addChild</a>() (this is the same as the pro
 the single large widget in the previous example):
 <pre>
         TQScrollView* sv = new TQScrollView(...);
-        <a href="ntqlabel.html">TQLabel</a>* child1 = new <a href="ntqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
+        <a href="tqlabel.html">TQLabel</a>* child1 = new <a href="tqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
         sv-&gt;<a href="#addChild">addChild</a>(child1);
-        <a href="ntqlabel.html">TQLabel</a>* child2 = new <a href="ntqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
+        <a href="tqlabel.html">TQLabel</a>* child2 = new <a href="tqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
         sv-&gt;<a href="#addChild">addChild</a>(child2);
-        <a href="ntqlabel.html">TQLabel</a>* child3 = new <a href="ntqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
+        <a href="tqlabel.html">TQLabel</a>* child3 = new <a href="tqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
         sv-&gt;<a href="#addChild">addChild</a>(child3);
     </pre>
  
 Here, the TQScrollView has the same four children: the <a href="#viewport">viewport</a>(),
 the <a href="#verticalScrollBar">verticalScrollBar</a>(), the <a href="#horizontalScrollBar">horizontalScrollBar</a>() and a small
-<a href="#cornerWidget">cornerWidget</a>(). The viewport() has the three <a href="ntqlabel.html">TQLabel</a> objects as
+<a href="#cornerWidget">cornerWidget</a>(). The viewport() has the three <a href="tqlabel.html">TQLabel</a> objects as
 child widgets. When the view is scrolled, the scrollview moves the
 child widgets individually.
 <p> <h3> Using a Very Big View with Many Widgets
@@ -236,11 +236,11 @@ of the <a href="#viewport">viewport</a>(), and adding them with <a href="#addChi
 <pre>
         TQScrollView* sv = new TQScrollView(...);
         sv-&gt;<a href="#enableClipper">enableClipper</a>(TRUE);
-        <a href="ntqlabel.html">TQLabel</a>* child1 = new <a href="ntqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
+        <a href="tqlabel.html">TQLabel</a>* child1 = new <a href="tqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
         sv-&gt;<a href="#addChild">addChild</a>(child1);
-        <a href="ntqlabel.html">TQLabel</a>* child2 = new <a href="ntqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
+        <a href="tqlabel.html">TQLabel</a>* child2 = new <a href="tqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
         sv-&gt;<a href="#addChild">addChild</a>(child2);
-        <a href="ntqlabel.html">TQLabel</a>* child3 = new <a href="ntqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
+        <a href="tqlabel.html">TQLabel</a>* child3 = new <a href="tqlabel.html">TQLabel</a>("CHILD", sv-&gt;<a href="#viewport">viewport</a>());
         sv-&gt;<a href="#addChild">addChild</a>(child3);
     </pre>
  

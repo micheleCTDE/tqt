@@ -57,7 +57,7 @@
 #include "ntqscrollview.h"
 #include "tqtooltip.h"
 #include "tqdatetime.h"
-#include "ntqwhatsthis.h"
+#include "tqwhatsthis.h"
 #include "tqbitmap.h"
 #include "ntqdockarea.h"
 #include "tqstringlist.h"

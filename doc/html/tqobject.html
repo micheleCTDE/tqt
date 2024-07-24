@@ -282,10 +282,10 @@ returns FALSE.
 <p> You must use the TQ_SIGNAL() and TQ_SLOT() macros when specifying the <em>signal</em>
 and the <em>member</em>, for example:
 <pre>
-    <a href="ntqlabel.html">TQLabel</a>     *label  = new <a href="ntqlabel.html">TQLabel</a>;
+    <a href="tqlabel.html">TQLabel</a>     *label  = new <a href="tqlabel.html">TQLabel</a>;
     <a href="ntqscrollbar.html">TQScrollBar</a> *scroll = new <a href="ntqscrollbar.html">TQScrollBar</a>;
     TQObject::<a href="#connect">connect</a>( scroll, TQ_SIGNAL(<a href="ntqscrollbar.html#valueChanged">valueChanged</a>(int)),
-                      label,  TQ_SLOT(<a href="ntqlabel.html#setNum">setNum</a>(int)) );
+                      label,  TQ_SLOT(<a href="tqlabel.html#setNum">setNum</a>(int)) );
     </pre>
  
 <p> This example ensures that the label always displays the current

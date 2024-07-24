@@ -45,14 +45,14 @@
 #include <ntqapplication.h>
 #include <ntqcheckbox.h>
 #include <tqclipboard.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <ntqlayout.h>
 #include <tqtextedit.h>
 #include <tqpalette.h>
 #include <ntqpushbutton.h>
 #include <tqstring.h>
 #include <tqtextview.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <ntqvbox.h>
 #include <tqmainwindow.h>
 #include <ntqheader.h>

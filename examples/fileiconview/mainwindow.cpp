@@ -13,7 +13,7 @@
 
 #include <ntqsplitter.h>
 #include <ntqprogressbar.h>
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqstatusbar.h>
 #include <tqtoolbar.h>
 #include <ntqcombobox.h>

@@ -35,7 +35,7 @@
 
 #include <stdlib.h>
 #include <tqaction.h>
-#include <ntqwhatsthis.h>
+#include <tqwhatsthis.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <ntqlineedit.h>

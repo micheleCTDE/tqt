@@ -59,7 +59,7 @@
 #include "tqstringlist.h"
 #include "ntqguardedptr.h"
 #include "tqstyle.h"
-#include "ntqwhatsthis.h"
+#include "tqwhatsthis.h"
 #include "../kernel/qinternal_p.h"
 #include "private/tqtextlayout_p.h"
 #include "tqvaluevector.h"

@@ -72,7 +72,7 @@ commands. The GUI parts are done in the Designer.
 
 void FtpMainWindow::init()
 {
-    stateFtp = new <a href="ntqlabel.html">TQLabel</a>( tr("Unconnected"), statusBar() );
+    stateFtp = new <a href="tqlabel.html">TQLabel</a>( tr("Unconnected"), statusBar() );
     statusBar()-&gt;addWidget( stateFtp, 0, TRUE );
 
     ftp = new <a href="tqftp.html">TQFtp</a>( this );
@@ -265,22 +265,22 @@ void FtpMainWindow::ftp_stateChanged( int state )
 {
     switch ( (TQFtp::State)state ) {
         case TQFtp::Unconnected:
-<a name="x765"></a>            stateFtp-&gt;<a href="ntqlabel.html#setText">setText</a>( tr("Unconnected") );
+<a name="x765"></a>            stateFtp-&gt;<a href="tqlabel.html#setText">setText</a>( tr("Unconnected") );
             break;
         case TQFtp::HostLookup:
-            stateFtp-&gt;<a href="ntqlabel.html#setText">setText</a>( tr("Host lookup") );
+            stateFtp-&gt;<a href="tqlabel.html#setText">setText</a>( tr("Host lookup") );
             break;
         case TQFtp::Connecting:
-            stateFtp-&gt;<a href="ntqlabel.html#setText">setText</a>( tr("Connecting") );
+            stateFtp-&gt;<a href="tqlabel.html#setText">setText</a>( tr("Connecting") );
             break;
         case TQFtp::Connected:
-            stateFtp-&gt;<a href="ntqlabel.html#setText">setText</a>( tr("Connected") );
+            stateFtp-&gt;<a href="tqlabel.html#setText">setText</a>( tr("Connected") );
             break;
         case TQFtp::LoggedIn:
-            stateFtp-&gt;<a href="ntqlabel.html#setText">setText</a>( tr("Logged in") );
+            stateFtp-&gt;<a href="tqlabel.html#setText">setText</a>( tr("Logged in") );
             break;
         case TQFtp::Closing:
-            stateFtp-&gt;<a href="ntqlabel.html#setText">setText</a>( tr("Closing") );
+            stateFtp-&gt;<a href="tqlabel.html#setText">setText</a>( tr("Closing") );
             break;
     }
 }

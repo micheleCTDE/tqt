@@ -14,7 +14,7 @@
 #ifndef DROPSITE_H
 #define DROPSITE_H
 
-#include <ntqlabel.h>
+#include <tqlabel.h>
 #include <tqmovie.h>
 #include "tqdropsite.h"
 
