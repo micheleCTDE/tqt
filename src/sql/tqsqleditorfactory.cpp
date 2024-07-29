@@ -45,9 +45,9 @@
 #include "tqsqlfield.h"
 #include "ntqcleanuphandler.h"
 #include "tqlabel.h"
-#include "ntqlineedit.h"
-#include "ntqspinbox.h"
-#include "ntqcombobox.h"
+#include "tqlineedit.h"
+#include "tqspinbox.h"
+#include "tqcombobox.h"
 #include "tqdatetimeedit.h"
 
 /*!

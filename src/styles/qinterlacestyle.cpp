@@ -50,10 +50,10 @@
 #include "tqpalette.h" // for now
 #include "tqwidget.h"
 #include "tqlabel.h"
-#include "ntqpushbutton.h"
+#include "tqpushbutton.h"
 #include "tqwidget.h"
 #include "ntqrangecontrol.h"
-#include "ntqscrollbar.h"
+#include "tqscrollbar.h"
 #include "ntqlistbox.h"
 
 #include <limits.h>

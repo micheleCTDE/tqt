@@ -10,8 +10,8 @@
 #include <ntqapplication.h>
 #include <tqlabel.h>
 #include <ntqaccel.h>
-#include <ntqpushbutton.h>
-#include <ntqlcdnumber.h>
+#include <tqpushbutton.h>
+#include <tqlcdnumber.h>
 #include <ntqlayout.h>
 #include <ntqvbox.h>
 

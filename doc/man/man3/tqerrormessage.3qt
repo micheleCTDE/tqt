@@ -11,7 +11,7 @@ QErrorMessage \- Error message display dialog
 .SH SYNOPSIS
 \fC#include <ntqerrormessage.h>\fR
 .PP
-Inherits QDialog.
+Inherits TQDialog.
 .PP
 .SS "Public Members"
 .in +1c
@@ -56,7 +56,7 @@ In both cases QErrorMessage will queue pending messages, and display them (or no
 See also QMessageBox, TQStatusBar::message(), Dialog Classes, and Miscellaneous Classes.
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "QErrorMessage::QErrorMessage ( TQWidget * parent, const char * name = 0 )"
-Constructs and installs an error handler window. The parent \fIparent\fR and name \fIname\fR are passed on to the QDialog constructor.
+Constructs and installs an error handler window. The parent \fIparent\fR and name \fIname\fR are passed on to the TQDialog constructor.
 .SH "QErrorMessage::~QErrorMessage ()"
 Destroys the object and frees any allocated resources. Notably, the list of "do not show again" messages is deleted.
 .SH "void QErrorMessage::message ( const TQString & m )\fC [slot]\fR"

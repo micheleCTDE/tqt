@@ -3,7 +3,7 @@
 #include <tqstring.h>
 #include <tqstringlist.h>
 #include <tqtextview.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqlayout.h>
 
 Viewer::Viewer()

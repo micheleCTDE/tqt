@@ -42,9 +42,9 @@
 #define TQINPUTDIALOG_H
 
 #ifndef QT_H
-#include "ntqdialog.h"
+#include "tqdialog.h"
 #include "tqstring.h"
-#include "ntqlineedit.h"
+#include "tqlineedit.h"
 #endif // QT_H
 
 #ifndef TQT_NO_INPUTDIALOG

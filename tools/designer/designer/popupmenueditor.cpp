@@ -35,7 +35,7 @@
 #include <tqcstring.h>
 #include <tqdatastream.h>
 #include <tqdragobject.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <tqobjectlist.h>
 #include <tqpainter.h>
 #include <tqpopupmenu.h>

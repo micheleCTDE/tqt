@@ -62,12 +62,12 @@ iterator that operates on TQPtrDict&lt;X&gt; (dictionary of X*).
 <pre>
     <a href="tqptrdict.html">TQPtrDict</a>&lt;char&gt; fields;
 
-    <a href="ntqlineedit.html">TQLineEdit</a> *le1 = new <a href="ntqlineedit.html">TQLineEdit</a>( this );
-    le1-&gt;<a href="ntqlineedit.html#setText">setText</a>( "Simpson" );
-    <a href="ntqlineedit.html">TQLineEdit</a> *le2 = new <a href="ntqlineedit.html">TQLineEdit</a>( this );
-    le2-&gt;<a href="ntqlineedit.html#setText">setText</a>( "Homer" );
-    <a href="ntqlineedit.html">TQLineEdit</a> *le3 = new <a href="ntqlineedit.html">TQLineEdit</a>( this );
-    le3-&gt;<a href="ntqlineedit.html#setText">setText</a>( "45" );
+    <a href="tqlineedit.html">TQLineEdit</a> *le1 = new <a href="tqlineedit.html">TQLineEdit</a>( this );
+    le1-&gt;<a href="tqlineedit.html#setText">setText</a>( "Simpson" );
+    <a href="tqlineedit.html">TQLineEdit</a> *le2 = new <a href="tqlineedit.html">TQLineEdit</a>( this );
+    le2-&gt;<a href="tqlineedit.html#setText">setText</a>( "Homer" );
+    <a href="tqlineedit.html">TQLineEdit</a> *le3 = new <a href="tqlineedit.html">TQLineEdit</a>( this );
+    le3-&gt;<a href="tqlineedit.html#setText">setText</a>( "45" );
 
     fields.<a href="tqptrdict.html#insert">insert</a>( le1, "Surname" );
     fields.<a href="tqptrdict.html#insert">insert</a>( le2, "Forename" );
@@ -75,8 +75,8 @@ iterator that operates on TQPtrDict&lt;X&gt; (dictionary of X*).
 
     TQPtrDictIterator&lt;char&gt; it( fields );
     for( ; it.<a href="#current">current</a>(); ++it ) {
-        <a href="ntqlineedit.html">TQLineEdit</a> *le = (TQLineEdit)it.<a href="#currentKey">currentKey</a>();
-        cout &lt;&lt; it.<a href="#current">current</a>() &lt;&lt; ": " &lt;&lt; le-&gt;<a href="ntqlineedit.html#text">text</a>() &lt;&lt; endl;
+        <a href="tqlineedit.html">TQLineEdit</a> *le = (TQLineEdit)it.<a href="#currentKey">currentKey</a>();
+        cout &lt;&lt; it.<a href="#current">current</a>() &lt;&lt; ": " &lt;&lt; le-&gt;<a href="tqlineedit.html#text">text</a>() &lt;&lt; endl;
     }
     cout &lt;&lt; endl;
 

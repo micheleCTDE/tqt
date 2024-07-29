@@ -37,11 +37,11 @@
 #endif
 #include "formwindow.h"
 #include <tqlabel.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <ntqheader.h>
 #include <ntqlistbox.h>
-#include <ntqlineedit.h>
-#include <ntqpushbutton.h>
+#include <tqlineedit.h>
+#include <tqpushbutton.h>
 #include "pixmapchooser.h"
 #include "command.h"
 #include <tqvaluelist.h>

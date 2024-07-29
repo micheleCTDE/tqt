@@ -11,7 +11,7 @@
 #define STATISTICS_H
 
 #include <ntqtable.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 
 class TableItem : public TQTableItem
 {

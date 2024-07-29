@@ -394,7 +394,7 @@
     </message>
   </context>
   <context>
-    <name>QDialog</name>
+    <name>TQDialog</name>
     <message>
       <source>What&apos;s This?</source>
       <translation>Co je toto?</translation>
@@ -1115,7 +1115,7 @@ překontrolujte cestu a jméno souboru.</translation>
     </message>
   </context>
   <context>
-    <name>QLineEdit</name>
+    <name>TQLineEdit</name>
     <message>
       <source>&amp;Undo</source>
       <translation>&amp;Zpět</translation>

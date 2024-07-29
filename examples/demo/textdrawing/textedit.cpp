@@ -17,8 +17,8 @@
 #include <ntqtabwidget.h>
 #include <ntqapplication.h>
 #include <tqfontdatabase.h>
-#include <ntqcombobox.h>
-#include <ntqlineedit.h>
+#include <tqcombobox.h>
+#include <tqlineedit.h>
 #include <tqfileinfo.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>

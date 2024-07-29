@@ -21,9 +21,9 @@
 #include <ntqmessagebox.h>
 #include <tqfiledialog.h>
 #include <ntqapplication.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <tqevent.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <tqobjectlist.h>
 #include <tqfileinfo.h>
 #include <tqfile.h>

@@ -59,14 +59,14 @@
 #include <tqtimer.h>
 #include <ntqapplication.h>
 #include <ntqlayout.h>
-#include <ntqspinbox.h>
+#include <tqspinbox.h>
 #include <tqstatusbar.h>
 #include <ntqapplication.h>
 #include <tqpalette.h>
 #include <ntqmessagebox.h>
 #include <tqpopupmenu.h>
 #include <tqsizegrip.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqwhatsthis.h>
 #include <ntqmetaobject.h>
 #include <tqtooltip.h>

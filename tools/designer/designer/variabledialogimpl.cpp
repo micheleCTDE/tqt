@@ -33,8 +33,8 @@
 
 #include <ntqlistview.h>
 #include <ntqgroupbox.h>
-#include <ntqlineedit.h>
-#include <ntqcombobox.h>
+#include <tqlineedit.h>
+#include <tqcombobox.h>
 #include <ntqmessagebox.h>
 
 #include "metadatabase.h"

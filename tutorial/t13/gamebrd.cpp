@@ -9,8 +9,8 @@
 #include <tqfont.h>
 #include <ntqapplication.h>
 #include <tqlabel.h>
-#include <ntqpushbutton.h>
-#include <ntqlcdnumber.h>
+#include <tqpushbutton.h>
+#include <tqlcdnumber.h>
 #include <ntqlayout.h>
 
 #include "lcdrange.h"

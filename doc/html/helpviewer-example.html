@@ -87,7 +87,7 @@ private:
     void readBookmarks();
 
     <a href="tqtextbrowser.html">TQTextBrowser</a>* browser;
-    <a href="ntqcombobox.html">TQComboBox</a> *pathCombo;
+    <a href="tqcombobox.html">TQComboBox</a> *pathCombo;
     int backwardId, forwardId;
     <a href="tqstringlist.html">TQStringList</a> history, bookmarks;
     <a href="tqmap.html">TQMap</a>&lt;int, TQString&gt; mHistory, mBookmarks;
@@ -129,9 +129,9 @@ private:
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qcombobox-h.html">ntqcombobox.h</a>&gt;
+#include &lt;<a href="tqcombobox-h.html">tqcombobox.h</a>&gt;
 #include &lt;<a href="tqevent-h.html">tqevent.h</a>&gt;
-#include &lt;<a href="qlineedit-h.html">ntqlineedit.h</a>&gt;
+#include &lt;<a href="tqlineedit-h.html">tqlineedit.h</a>&gt;
 #include &lt;<a href="tqobjectlist-h.html">tqobjectlist.h</a>&gt;
 #include &lt;<a href="tqfileinfo-h.html">tqfileinfo.h</a>&gt;
 #include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
@@ -240,15 +240,15 @@ private:
 
 <a name="x1033"></a>    toolbar-&gt;<a href="tqtoolbar.html#addSeparator">addSeparator</a>();
 
-    pathCombo = new <a href="ntqcombobox.html">TQComboBox</a>( TRUE, toolbar );
-<a name="x981"></a>    <a href="tqobject.html#connect">connect</a>( pathCombo, TQ_SIGNAL( <a href="ntqcombobox.html#activated">activated</a>( const <a href="tqstring.html">TQString</a> &amp; ) ),
+    pathCombo = new <a href="tqcombobox.html">TQComboBox</a>( TRUE, toolbar );
+<a name="x981"></a>    <a href="tqobject.html#connect">connect</a>( pathCombo, TQ_SIGNAL( <a href="tqcombobox.html#activated">activated</a>( const <a href="tqstring.html">TQString</a> &amp; ) ),
              this, TQ_SLOT( pathSelected( const <a href="tqstring.html">TQString</a> &amp; ) ) );
 <a name="x1034"></a>    toolbar-&gt;<a href="tqtoolbar.html#setStretchableWidget">setStretchableWidget</a>( pathCombo );
     <a href="tqmainwindow.html#setRightJustification">setRightJustification</a>( TRUE );
     <a href="tqmainwindow.html#setDockEnabled">setDockEnabled</a>( DockLeft, FALSE );
     <a href="tqmainwindow.html#setDockEnabled">setDockEnabled</a>( DockRight, FALSE );
 
-<a name="x983"></a>    pathCombo-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( home_ );
+<a name="x983"></a>    pathCombo-&gt;<a href="tqcombobox.html#insertItem">insertItem</a>( home_ );
     browser-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();
 
 }
@@ -275,18 +275,18 @@ void <a name="f353"></a>HelpWindow::sourceChanged( const <a href="tqstring.html"
     if ( !url.<a href="tqstring.html#isEmpty">isEmpty</a>() &amp;&amp; pathCombo ) {
         bool exists = FALSE;
         int i;
-<a name="x982"></a>        for ( i = 0; i &lt; pathCombo-&gt;<a href="ntqcombobox.html#count">count</a>(); ++i ) {
-<a name="x985"></a>            if ( pathCombo-&gt;<a href="ntqcombobox.html#text">text</a>( i ) == url ) {
+<a name="x982"></a>        for ( i = 0; i &lt; pathCombo-&gt;<a href="tqcombobox.html#count">count</a>(); ++i ) {
+<a name="x985"></a>            if ( pathCombo-&gt;<a href="tqcombobox.html#text">text</a>( i ) == url ) {
                 exists = TRUE;
                 break;
             }
         }
         if ( !exists ) {
-            pathCombo-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( url, 0 );
-<a name="x984"></a>            pathCombo-&gt;<a href="ntqcombobox.html#setCurrentItem">setCurrentItem</a>( 0 );
+            pathCombo-&gt;<a href="tqcombobox.html#insertItem">insertItem</a>( url, 0 );
+<a name="x984"></a>            pathCombo-&gt;<a href="tqcombobox.html#setCurrentItem">setCurrentItem</a>( 0 );
             mHistory[ hist-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( url ) ] = url;
         } else
-            pathCombo-&gt;<a href="ntqcombobox.html#setCurrentItem">setCurrentItem</a>( i );
+            pathCombo-&gt;<a href="tqcombobox.html#setCurrentItem">setCurrentItem</a>( i );
     }
 }
 

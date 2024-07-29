@@ -11,10 +11,10 @@
 
 #include <ntqvbox.h>
 #include <tqlabel.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <tqdatetime.h>
 #include <ntqbuttongroup.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <ntqlistbox.h>
 #include <ntqapplication.h>
 

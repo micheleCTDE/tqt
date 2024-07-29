@@ -40,7 +40,7 @@
 
 #include <ntqwizard.h>
 #include <ntqlistbox.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqinputdialog.h>
 
 WizardEditor::WizardEditor( TQWidget *parent, TQWizard *w, FormWindow *fw )

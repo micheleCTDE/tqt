@@ -9,8 +9,8 @@
 
 #include "progressbar.h"
 
-#include <ntqradiobutton.h>
-#include <ntqpushbutton.h>
+#include <tqradiobutton.h>
+#include <tqpushbutton.h>
 #include <ntqprogressbar.h>
 #include <ntqlayout.h>
 

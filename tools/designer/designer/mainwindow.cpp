@@ -103,7 +103,7 @@
 #include <tqlabel.h>
 #include <tqstatusbar.h>
 #include <tqfile.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <tqwhatsthis.h>
 #include <ntqwizard.h>
 #include <tqtimer.h>

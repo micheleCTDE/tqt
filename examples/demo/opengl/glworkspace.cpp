@@ -4,14 +4,14 @@
 #include "gltexobj.h"
 
 #include <tqworkspace.h>
-#include <ntqdialog.h>
+#include <tqdialog.h>
 #include <tqtoolbar.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <tqaction.h>
 #include <tqprinter.h>
 #include <tqpainter.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <ntqvbox.h>
 #include <tqimage.h>
 #include "printpreview.h"

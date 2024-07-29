@@ -222,12 +222,12 @@ TQChar Class | tqchar.html
 TQChar Member List | tqchar-members.html
 TQCharRef Class | tqcharref.html
 TQCharRef Member List | tqcharref-members.html
-QCheckBox Class | ntqcheckbox.html
-QCheckBox Member List | qcheckbox-members.html
-QCheckListItem Class | qchecklistitem.html
-QCheckListItem Member List | qchecklistitem-members.html
-QCheckTableItem Class | qchecktableitem.html
-QCheckTableItem Member List | qchecktableitem-members.html
+TQCheckBox Class | tqcheckbox.html
+TQCheckBox Member List | tqcheckbox-members.html
+TQCheckListItem Class | tqchecklistitem.html
+TQCheckListItem Member List | tqchecklistitem-members.html
+TQCheckTableItem Class | tqchecktableitem.html
+TQCheckTableItem Member List | tqchecktableitem-members.html
 QChildEvent Class | qchildevent.html
 QChildEvent Member List | qchildevent-members.html
 TQClipboard Class | tqclipboard.html
@@ -242,10 +242,10 @@ TQColorDrag Class | tqcolordrag.html
 TQColorDrag Member List | tqcolordrag-members.html
 TQColorGroup Class | tqcolorgroup.html
 TQColorGroup Member List | tqcolorgroup-members.html
-QComboBox Class | ntqcombobox.html
-QComboBox Member List | qcombobox-members.html
-QComboTableItem Class | qcombotableitem.html
-QComboTableItem Member List | qcombotableitem-members.html
+TQComboBox Class | tqcombobox.html
+TQComboBox Member List | tqcombobox-members.html
+TQComboTableItem Class | tqcombotableitem.html
+TQComboTableItem Member List | tqcombotableitem-members.html
 QCommonStyle Class | ntqcommonstyle.html
 QCommonStyle Member List | qcommonstyle-members.html
 TQConstString Class | tqconststring.html
@@ -286,10 +286,10 @@ TQDeepCopy Class | tqdeepcopy.html
 TQDeepCopy Member List | tqdeepcopy-members.html
 TQDesktopWidget Class | tqdesktopwidget.html
 TQDesktopWidget Member List | tqdesktopwidget-members.html
-QDial Class | ntqdial.html
-QDial Member List | qdial-members.html
-QDialog Class | ntqdialog.html
-QDialog Member List | qdialog-members.html
+TQDial Class | tqdial.html
+TQDial Member List | tqdial-members.html
+TQDialog Class | tqdialog.html
+TQDialog Member List | tqdialog-members.html
 TQDict Class | tqdict.html
 TQDict Member List | tqdict-members.html
 TQDictIterator Class | tqdictiterator.html
@@ -499,8 +499,8 @@ QKeyEvent Class | qkeyevent.html
 QKeyEvent Member List | qkeyevent-members.html
 QKeySequence Class | ntqkeysequence.html
 QKeySequence Member List | qkeysequence-members.html
-QLCDNumber Class | ntqlcdnumber.html
-QLCDNumber Member List | qlcdnumber-members.html
+TQLCDNumber Class | tqlcdnumber.html
+TQLCDNumber Member List | tqlcdnumber-members.html
 TQLabel Class | tqlabel.html
 TQLabel Member List | tqlabel-members.html
 QLayout Class | ntqlayout.html
@@ -511,8 +511,8 @@ QLayoutIterator Class | qlayoutiterator.html
 QLayoutIterator Member List | qlayoutiterator-members.html
 QLibrary Class | ntqlibrary.html
 QLibrary Member List | qlibrary-members.html
-QLineEdit Class | ntqlineedit.html
-QLineEdit Member List | qlineedit-members.html
+TQLineEdit Class | tqlineedit.html
+TQLineEdit Member List | tqlineedit-members.html
 QListBox Class | ntqlistbox.html
 QListBox Member List | qlistbox-members.html
 QListBoxItem Class | qlistboxitem.html
@@ -658,10 +658,10 @@ TQPtrStack Class | tqptrstack.html
 TQPtrStack Member List | tqptrstack-members.html
 TQPtrVector Class | tqptrvector.html
 TQPtrVector Member List | tqptrvector-members.html
-QPushButton Class | ntqpushbutton.html
-QPushButton Member List | qpushbutton-members.html
-QRadioButton Class | ntqradiobutton.html
-QRadioButton Member List | qradiobutton-members.html
+TQPushButton Class | tqpushbutton.html
+TQPushButton Member List | tqpushbutton-members.html
+TQRadioButton Class | tqradiobutton.html
+TQRadioButton Member List | tqradiobutton-members.html
 QRangeControl Class | ntqrangecontrol.html
 QRangeControl Member List | qrangecontrol-members.html
 TQRect Class | tqrect.html
@@ -676,10 +676,10 @@ QResizeEvent Class | qresizeevent.html
 QResizeEvent Member List | qresizeevent-members.html
 QSGIStyle Class | ntqsgistyle.html
 QSGIStyle Member List | qsgistyle-members.html
-QScrollBar Class | ntqscrollbar.html
-QScrollBar Member List | qscrollbar-members.html
-QScrollView Class | ntqscrollview.html
-QScrollView Member List | qscrollview-members.html
+TQScrollBar Class | tqscrollbar.html
+TQScrollBar Member List | tqscrollbar-members.html
+TQScrollView Class | tqscrollview.html
+TQScrollView Member List | tqscrollview-members.html
 TQSemaphore Class | tqsemaphore.html
 TQSemaphore Member List | tqsemaphore-members.html
 TQServerSocket Class | tqserversocket.html
@@ -704,8 +704,8 @@ TQSizePolicy Class | tqsizepolicy.html
 TQSizePolicy Member List | tqsizepolicy-members.html
 TQSjisCodec Class | tqsjiscodec.html
 TQSjisCodec Member List | tqsjiscodec-members.html
-QSlider Class | ntqslider.html
-QSlider Member List | qslider-members.html
+TQSlider Class | tqslider.html
+TQSlider Member List | tqslider-members.html
 TQSocket Class | tqsocket.html
 TQSocket Member List | tqsocket-members.html
 TQSocketDevice Class | tqsocketdevice.html
@@ -716,8 +716,8 @@ QSound Class | ntqsound.html
 QSound Member List | qsound-members.html
 QSpacerItem Class | qspaceritem.html
 QSpacerItem Member List | qspaceritem-members.html
-QSpinBox Class | ntqspinbox.html
-QSpinBox Member List | qspinbox-members.html
+TQSpinBox Class | tqspinbox.html
+TQSpinBox Member List | tqspinbox-members.html
 QSplashScreen Class | ntqsplashscreen.html
 QSplashScreen Member List | qsplashscreen-members.html
 QSplitter Class | ntqsplitter.html
@@ -1032,7 +1032,7 @@ Transformed Graphics Demo | xform-example.html
 Trivial Example | trivial-nsplugin-example.html
 Tutorial #2 | tutorial2.html
 User Interface Compiler (uic) | uic.html
-Using Custom QDialogs | motif-walkthrough-4.html
+Using Custom TQDialogs | motif-walkthrough-4.html
 Using Existing Dialogs with QMotifDialog | motif-walkthrough-5.html
 Using TQt Main Window Classes | motif-walkthrough-6.html
 Using TQt Standard Dialogs | motif-walkthrough-3.html
@@ -1090,11 +1090,11 @@ ntqbuttongroup.h Include File | qbuttongroup-h.html
 tqcache.h Include File | tqcache-h.html
 tqcanvas.h Include File | tqcanvas-h.html
 ntqcdestyle.h Include File | qcdestyle-h.html
-ntqcheckbox.h Include File | qcheckbox-h.html
+tqcheckbox.h Include File | tqcheckbox-h.html
 tqclipboard.h Include File | tqclipboard-h.html
 tqcolor.h Include File | tqcolor-h.html
 tqcolordialog.h Include File | tqcolordialog-h.html
-ntqcombobox.h Include File | qcombobox-h.html
+tqcombobox.h Include File | tqcombobox-h.html
 ntqcommonstyle.h Include File | qcommonstyle-h.html
 tqcstring.h Include File | tqcstring-h.html
 ntqcursor.h Include File | qcursor-h.html
@@ -1106,8 +1106,8 @@ tqdatetime.h Include File | tqdatetime-h.html
 tqdatetimeedit.h Include File | tqdatetimeedit-h.html
 tqdeepcopy.h Include File | tqdeepcopy-h.html
 tqdesktopwidget.h Include File | tqdesktopwidget-h.html
-ntqdial.h Include File | qdial-h.html
-ntqdialog.h Include File | qdialog-h.html
+tqdial.h Include File | tqdial-h.html
+tqdialog.h Include File | tqdialog-h.html
 tqdict.h Include File | tqdict-h.html
 tqdir.h Include File | tqdir-h.html
 tqdns.h Include File | tqdns-h.html
@@ -1159,9 +1159,9 @@ tqiodevice.h Include File | tqiodevice-h.html
 tqjiscodec.h Include File | tqjiscodec-h.html
 tqlabel.h Include File | tqlabel-h.html
 ntqlayout.h Include File | qlayout-h.html
-ntqlcdnumber.h Include File | qlcdnumber-h.html
+tqlcdnumber.h Include File | tqlcdnumber-h.html
 ntqlibrary.h Include File | qlibrary-h.html
-ntqlineedit.h Include File | qlineedit-h.html
+tqlineedit.h Include File | tqlineedit-h.html
 ntqlistbox.h Include File | qlistbox-h.html
 ntqlistview.h Include File | qlistview-h.html
 tqlocale.h Include File | tqlocale-h.html
@@ -1214,15 +1214,15 @@ tqptrlist.h Include File | tqptrlist-h.html
 tqptrqueue.h Include File | tqptrqueue-h.html
 tqptrstack.h Include File | tqptrstack-h.html
 tqptrvector.h Include File | tqptrvector-h.html
-ntqpushbutton.h Include File | qpushbutton-h.html
-ntqradiobutton.h Include File | qradiobutton-h.html
+tqpushbutton.h Include File | tqpushbutton-h.html
+tqradiobutton.h Include File | tqradiobutton-h.html
 ntqrangecontrol.h Include File | qrangecontrol-h.html
 tqrect.h Include File | tqrect-h.html
 tqregexp.h Include File | tqregexp-h.html
 tqregion.h Include File | tqregion-h.html
 tqhebrewcodec.h Include File | tqhebrewcodec-h.html
-ntqscrollbar.h Include File | qscrollbar-h.html
-ntqscrollview.h Include File | qscrollview-h.html
+tqscrollbar.h Include File | tqscrollbar-h.html
+tqscrollview.h Include File | tqscrollview-h.html
 tqsemaphore.h Include File | tqsemaphore-h.html
 tqserversocket.h Include File | tqserversocket-h.html
 tqsessionmanager.h Include File | tqsessionmanager-h.html
@@ -1235,12 +1235,12 @@ tqsize.h Include File | tqsize-h.html
 tqsizegrip.h Include File | tqsizegrip-h.html
 tqsizepolicy.h Include File | tqsizepolicy-h.html
 tqsjiscodec.h Include File | tqsjiscodec-h.html
-ntqslider.h Include File | qslider-h.html
+tqslider.h Include File | tqslider-h.html
 tqsocket.h Include File | tqsocket-h.html
 tqsocketdevice.h Include File | tqsocketdevice-h.html
 tqsocketnotifier.h Include File | tqsocketnotifier-h.html
 ntqsound.h Include File | qsound-h.html
-ntqspinbox.h Include File | qspinbox-h.html
+tqspinbox.h Include File | tqspinbox-h.html
 ntqsplashscreen.h Include File | qsplashscreen-h.html
 ntqsplitter.h Include File | qsplitter-h.html
 tqsql.h Include File | tqsql-h.html

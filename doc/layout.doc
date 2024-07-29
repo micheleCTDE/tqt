@@ -196,9 +196,9 @@ You can insert layouts inside a layout by giving the parent layout as
 a parameter in the constructor.
 \code
     TQWidget *main = new TQWidget;
-    QLineEdit *field = new QLineEdit( main );
-    QPushButton *ok = new QPushButton( "OK", main );
-    QPushButton *cancel = new QPushButton( "Cancel", main );
+    TQLineEdit *field = new TQLineEdit( main );
+    TQPushButton *ok = new TQPushButton( "OK", main );
+    TQPushButton *cancel = new TQPushButton( "Cancel", main );
     TQLabel *label = new TQLabel( "Write once, compile everywhere.", main );
 
     // a layout on a widget

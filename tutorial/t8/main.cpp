@@ -5,8 +5,8 @@
 ****************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqpushbutton.h>
-#include <ntqlcdnumber.h>
+#include <tqpushbutton.h>
+#include <tqlcdnumber.h>
 #include <tqfont.h>
 #include <ntqlayout.h>
 

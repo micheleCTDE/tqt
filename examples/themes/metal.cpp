@@ -12,7 +12,7 @@
 #ifndef TQT_NO_STYLE_WINDOWS
 
 #include "ntqapplication.h"
-#include "ntqcombobox.h"
+#include "tqcombobox.h"
 #include "tqpainter.h"
 #include "ntqdrawutil.h" // for now
 #include "tqpixmap.h" // for now
@@ -20,11 +20,11 @@
 #include "tqwidget.h"
 #include "tqlabel.h"
 #include "tqimage.h"
-#include "ntqpushbutton.h"
+#include "tqpushbutton.h"
 #include "tqwidget.h"
 #include "ntqrangecontrol.h"
-#include "ntqscrollbar.h"
-#include "ntqslider.h"
+#include "tqscrollbar.h"
+#include "tqslider.h"
 #include <limits.h>
 
 

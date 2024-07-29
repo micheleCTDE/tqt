@@ -56,7 +56,7 @@
 //
 
 #ifndef QT_H
-#include "ntqdialog.h"
+#include "tqdialog.h"
 #include "tqfont.h"
 #endif // QT_H
 

@@ -446,7 +446,7 @@
     </message>
 </context>
 <context>
-    <name>QDialog</name>
+    <name>TQDialog</name>
     <message>
         <source>What&apos;s This?</source>
         <translation>Что это такое?</translation>
@@ -457,7 +457,7 @@
     </message>
 </context>
 <context>
-    <name>QDialogButtons</name>
+    <name>TQDialogButtons</name>
     <message>
         <source>Yes to All</source>
         <translation>Да для всех</translation>
@@ -1313,7 +1313,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QLineEdit</name>
+    <name>TQLineEdit</name>
     <message>
         <source>&amp;Undo</source>
         <translation>&amp;Отменить</translation>

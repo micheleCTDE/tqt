@@ -36,13 +36,13 @@
 #include "config.h"
 
 #include <ntqapplication.h>
-#include <ntqpushbutton.h>
-#include <ntqcheckbox.h>
+#include <tqpushbutton.h>
+#include <tqcheckbox.h>
 #include <tqcolordialog.h>
 #include <tqdir.h>
 #include <tqfiledialog.h>
 #include <tqfileinfo.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <ntqlistbox.h>
 #include <ntqlistview.h>
 #include <ntqmessagebox.h>

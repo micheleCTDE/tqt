@@ -13,7 +13,7 @@
 
 #include <ntqapplication.h>
 #include <tqobject.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqthread.h>
 
 class MainObject;

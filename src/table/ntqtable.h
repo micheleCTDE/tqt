@@ -42,7 +42,7 @@
 #define TQTABLE_H
 
 #ifndef QT_H
-#include "ntqscrollview.h"
+#include "tqscrollview.h"
 #include "tqpixmap.h"
 #include "tqptrvector.h"
 #include "ntqheader.h"

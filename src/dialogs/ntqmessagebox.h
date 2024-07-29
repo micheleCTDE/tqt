@@ -42,7 +42,7 @@
 #define TQMESSAGEBOX_H
 
 #ifndef QT_H
-#include "ntqdialog.h"
+#include "tqdialog.h"
 #endif // QT_H
 
 #ifndef TQT_NO_MESSAGEBOX

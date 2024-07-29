@@ -904,7 +904,7 @@ SeeAlso: ???
 Feature: LCDNUMBER
 Section: Widgets
 Requires: FRAME
-Name: QLCDNumber
+Name: TQLCDNumber
 SeeAlso: ???
 
 Feature: ACTION
@@ -916,7 +916,7 @@ SeeAlso: ???
 Feature: COMBOBOX
 Section: Widgets
 Requires: LISTBOX LINEEDIT POPUPMENU
-Name: QComboBox
+Name: TQComboBox
 SeeAlso: ???
 
 Feature: LISTVIEW

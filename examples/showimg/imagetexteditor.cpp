@@ -13,12 +13,12 @@
 #include <ntqgrid.h>
 #include <ntqvbox.h>
 #include <ntqhbox.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <ntqmultilineedit.h>
 #include <tqlabel.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <ntqlistbox.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 
 
 ImageTextEditor::ImageTextEditor( TQImage& i, TQWidget *parent, const char *name, WFlags f ) :

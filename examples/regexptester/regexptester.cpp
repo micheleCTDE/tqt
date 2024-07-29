@@ -1,10 +1,10 @@
 #include <ntqapplication.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <tqclipboard.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqregexp.h>
 #include <tqstatusbar.h>
 #include <ntqtable.h>

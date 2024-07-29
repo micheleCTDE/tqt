@@ -59,7 +59,7 @@
 #include "tqtooltip.h"
 #include "tqwmatrix.h"
 #include "tqimage.h"
-#include "ntqscrollbar.h"
+#include "tqscrollbar.h"
 #include "tqstyle.h"
 #include "tqbitmap.h"
 

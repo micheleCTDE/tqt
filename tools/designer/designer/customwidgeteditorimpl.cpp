@@ -41,10 +41,10 @@
 #include "widgetdatabase.h"
 
 #include <ntqlistbox.h>
-#include <ntqpushbutton.h>
-#include <ntqlineedit.h>
-#include <ntqcombobox.h>
-#include <ntqspinbox.h>
+#include <tqpushbutton.h>
+#include <tqlineedit.h>
+#include <tqcombobox.h>
+#include <tqspinbox.h>
 #include <tqlabel.h>
 #include <ntqmessagebox.h>
 #include <tqfiledialog.h>
@@ -56,7 +56,7 @@
 #include <tqtextstream.h>
 #include <tqdom.h>
 #include <tqtextcodec.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 
 CustomWidgetEditor::CustomWidgetEditor( TQWidget *parent, MainWindow *mw )
     : CustomWidgetEditorBase( parent, 0, TRUE ), mainWindow( mw )

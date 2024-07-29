@@ -14,10 +14,10 @@
 #include <ntqlayout.h>
 #include <tqwidget.h>
 #include <tqlabel.h>
-#include <ntqpushbutton.h>
-#include <ntqlineedit.h>
+#include <tqpushbutton.h>
+#include <tqlineedit.h>
 #include <tqlabel.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <tqfile.h>
 #include <tqtextstream.h>
 

@@ -5,7 +5,7 @@
 
 #include <tqaction.h>
 #include <ntqapplication.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>
 #include <tqfont.h>
@@ -15,9 +15,9 @@
 #include <tqpixmap.h>
 #include <tqpopupmenu.h>
 #include <tqprinter.h>
-#include <ntqradiobutton.h>
+#include <tqradiobutton.h>
 #include <tqsettings.h>
-#include <ntqspinbox.h>
+#include <tqspinbox.h>
 #include <tqstatusbar.h>
 #include <tqtoolbar.h>
 #include <tqtoolbutton.h>

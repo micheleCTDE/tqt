@@ -436,7 +436,7 @@
     </message>
 </context>
 <context>
-    <name>QDialog</name>
+    <name>TQDialog</name>
     <message>
         <source>What&apos;s This?</source>
         <translation>Direkthilfe</translation>
@@ -1208,7 +1208,7 @@ Datei wurde nicht gefunden.
     </message>
 </context>
 <context>
-    <name>QLineEdit</name>
+    <name>TQLineEdit</name>
     <message>
         <source>Clear</source>
         <translation>Löschen</translation>

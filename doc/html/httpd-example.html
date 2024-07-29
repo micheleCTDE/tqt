@@ -58,7 +58,7 @@ sending the page, it closes the connection.
 #include &lt;<a href="qvbox-h.html">ntqvbox.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqtextview-h.html">tqtextview.h</a>&gt;
-#include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
+#include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 
 // HttpDaemon is the the class that implements the simple HTTP server.
 class HttpDaemon : public <a href="tqserversocket.html">TQServerSocket</a>
@@ -140,7 +140,7 @@ public:
         <a href="tqlabel.html">TQLabel</a> *lb = new <a href="tqlabel.html">TQLabel</a>( itext, this );
         lb-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( AlignHCenter );
         infoText = new <a href="tqtextview.html">TQTextView</a>( this );
-        <a href="ntqpushbutton.html">TQPushButton</a> *quit = new <a href="ntqpushbutton.html">TQPushButton</a>( "quit" , this );
+        <a href="tqpushbutton.html">TQPushButton</a> *quit = new <a href="tqpushbutton.html">TQPushButton</a>( "quit" , this );
 
         connect( httpd, TQ_SIGNAL(newConnect()), TQ_SLOT(newConnect()) );
         connect( httpd, TQ_SIGNAL(endConnect()), TQ_SLOT(endConnect()) );

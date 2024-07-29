@@ -47,10 +47,10 @@
 #include <tqlabel.h>
 #include <ntqwizard.h>
 #include <tqptrdict.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqtoolbutton.h>
-#include <ntqcheckbox.h>
-#include <ntqradiobutton.h>
+#include <tqcheckbox.h>
+#include <tqradiobutton.h>
 #include <ntqbuttongroup.h>
 #include <tqwidgetstack.h>
 #include <ntqguardedptr.h>

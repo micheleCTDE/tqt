@@ -43,7 +43,7 @@
 #include "ntqbutton.h"
 #include "tqptrlist.h"
 #include "ntqapplication.h"
-#include "ntqradiobutton.h"
+#include "tqradiobutton.h"
 
 
 

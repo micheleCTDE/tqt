@@ -394,7 +394,7 @@
     </message>
 </context>
 <context>
-    <name>QDialog</name>
+    <name>TQDialog</name>
     <message>
         <source>What&apos;s This?</source>
         <translation type="unfinished"></translation>
@@ -1104,7 +1104,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QLineEdit</name>
+    <name>TQLineEdit</name>
     <message>
         <source>&amp;Undo</source>
         <translation type="unfinished"></translation>

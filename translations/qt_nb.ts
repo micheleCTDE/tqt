@@ -394,7 +394,7 @@
     </message>
   </context>
   <context>
-    <name>QDialog</name>
+    <name>TQDialog</name>
     <message>
       <source>What's This?</source>
       <translation>Hva er dette?</translation>
@@ -1115,7 +1115,7 @@ Kontroller filsti og filnavn.</translation>
     </message>
   </context>
   <context>
-    <name>QLineEdit</name>
+    <name>TQLineEdit</name>
     <message>
       <source>&amp;Undo</source>
       <translation>&amp;Angre</translation>

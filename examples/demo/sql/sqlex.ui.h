@@ -8,9 +8,9 @@
 #include <tqsqldriver.h>
 #include <ntqmessagebox.h>
 #include <tqsqldatabase.h>
-#include <ntqlineedit.h>
-#include <ntqcombobox.h>
-#include <ntqspinbox.h>
+#include <tqlineedit.h>
+#include <tqcombobox.h>
+#include <tqspinbox.h>
 #include <tqsqlerror.h>
 #include <tqsqlcursor.h>
 #include <tqsqlselectcursor.h>

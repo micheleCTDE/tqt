@@ -100,13 +100,13 @@ public:
 
 #include "fontdisplayer.h"
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qslider-h.html">ntqslider.h</a>&gt;
-#include &lt;<a href="qspinbox-h.html">ntqspinbox.h</a>&gt;
+#include &lt;<a href="tqslider-h.html">tqslider.h</a>&gt;
+#include &lt;<a href="tqspinbox-h.html">tqspinbox.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqtoolbar-h.html">tqtoolbar.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
-#include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
+#include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqfontdialog-h.html">tqfontdialog.h</a>&gt;
 #include &lt;stdlib.h&gt;
 
@@ -233,11 +233,11 @@ void <a name="f534"></a>FontRowTable::chooseFont()
     FontRowTable* table = new FontRowTable(this);
     <a href="tqtoolbar.html">TQToolBar</a>* controls = new <a href="tqtoolbar.html">TQToolBar</a>(this);
     (void) new <a href="tqlabel.html">TQLabel</a>(<a href="tqobject.html#tr">tr</a>("Row:"), controls);
-    <a href="ntqspinbox.html">TQSpinBox</a> *row = new <a href="ntqspinbox.html">TQSpinBox</a>(0,255,1,controls);
+    <a href="tqspinbox.html">TQSpinBox</a> *row = new <a href="tqspinbox.html">TQSpinBox</a>(0,255,1,controls);
 <a name="x2010"></a>    controls-&gt;<a href="tqtoolbar.html#addSeparator">addSeparator</a>();
-    <a href="ntqpushbutton.html">TQPushButton</a> *fontbutton = new <a href="ntqpushbutton.html">TQPushButton</a>(<a href="tqobject.html#tr">tr</a>("Font..."), controls);
+    <a href="tqpushbutton.html">TQPushButton</a> *fontbutton = new <a href="tqpushbutton.html">TQPushButton</a>(<a href="tqobject.html#tr">tr</a>("Font..."), controls);
 
-<a name="x2009"></a>    <a href="tqobject.html#connect">connect</a>(row,TQ_SIGNAL(<a href="ntqspinbox.html#valueChanged">valueChanged</a>(int)),table,TQ_SLOT(setRow(int)));
+<a name="x2009"></a>    <a href="tqobject.html#connect">connect</a>(row,TQ_SIGNAL(<a href="tqspinbox.html#valueChanged">valueChanged</a>(int)),table,TQ_SLOT(setRow(int)));
     <a href="tqobject.html#connect">connect</a>(fontbutton, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), table, TQ_SLOT(chooseFont()));
     <a href="tqobject.html#connect">connect</a>(table,TQ_SIGNAL(fontInformation(const <a href="tqstring.html">TQString</a>&amp;)),
             <a href="tqmainwindow.html#statusBar">statusBar</a>(),TQ_SLOT(message(const <a href="tqstring.html">TQString</a>&amp;)));
@@ -261,7 +261,7 @@ void <a name="f534"></a>FontRowTable::chooseFont()
 #include "fontdisplayer.h"
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qslider-h.html">ntqslider.h</a>&gt;
+#include &lt;<a href="tqslider-h.html">tqslider.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 

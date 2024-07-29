@@ -44,11 +44,11 @@
 
 #include "tqfontdialog.h"
 
-#include "ntqlineedit.h"
+#include "tqlineedit.h"
 #include "ntqlistbox.h"
-#include "ntqpushbutton.h"
-#include "ntqcheckbox.h"
-#include "ntqcombobox.h"
+#include "tqpushbutton.h"
+#include "tqcheckbox.h"
+#include "tqcombobox.h"
 #include "ntqlayout.h"
 #include "ntqvgroupbox.h"
 #include "ntqhgroupbox.h"

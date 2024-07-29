@@ -35,19 +35,19 @@
 
 #include <ntqlistbox.h>
 #include <tqwidget.h>
-#include <ntqcheckbox.h>
-#include <ntqlineedit.h>
+#include <tqcheckbox.h>
+#include <tqlineedit.h>
 
 #include <tqlabel.h>
 #include <ntqgroupbox.h>
 #include <ntqlayout.h>
 #include <tqregexp.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqmultilineedit.h>
 #include <ntqlistview.h>
 #include <ntqfeatures.h>
-#include <ntqradiobutton.h>
-#include <ntqspinbox.h>
+#include <tqradiobutton.h>
+#include <tqspinbox.h>
 #include <limits.h>
 
 #ifndef TQT_NO_SQL

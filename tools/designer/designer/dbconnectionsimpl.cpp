@@ -37,10 +37,10 @@
 #include <ntqlayout.h>
 #include "project.h"
 #include <ntqlistbox.h>
-#include <ntqcombobox.h>
-#include <ntqspinbox.h>
-#include <ntqlineedit.h>
-#include <ntqpushbutton.h>
+#include <tqcombobox.h>
+#include <tqspinbox.h>
+#include <tqlineedit.h>
+#include <tqpushbutton.h>
 #include <tqsqldatabase.h>
 #include <ntqmessagebox.h>
 #include <ntqapplication.h>

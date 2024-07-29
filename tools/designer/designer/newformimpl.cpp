@@ -48,9 +48,9 @@
 #include <tqlabel.h>
 #include <tqfileinfo.h>
 #include <tqdir.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <stdlib.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <tqworkspace.h>
 #include <ntqmessagebox.h>
 

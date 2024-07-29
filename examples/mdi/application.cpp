@@ -23,7 +23,7 @@
 #include <ntqmessagebox.h>
 #include <tqprinter.h>
 #include <ntqapplication.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqaccel.h>
 #include <tqtextstream.h>
 #include <tqtextedit.h>

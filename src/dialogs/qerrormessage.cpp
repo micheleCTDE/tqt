@@ -43,12 +43,12 @@
 #ifndef TQT_NO_ERRORMESSAGE
 
 #include "ntqapplication.h"
-#include "ntqcheckbox.h"
+#include "tqcheckbox.h"
 #include "tqdict.h"
 #include "tqlabel.h"
 #include "ntqlayout.h"
 #include "ntqmessagebox.h"
-#include "ntqpushbutton.h"
+#include "tqpushbutton.h"
 #include "tqstringlist.h"
 #include "tqstylesheet.h"
 #include "tqtextview.h"

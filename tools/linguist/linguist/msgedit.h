@@ -43,7 +43,7 @@
 #include <tqstring.h>
 #include <tqstringlist.h>
 #include <tqvaluelist.h>
-#include <ntqscrollview.h>
+#include <tqscrollview.h>
 #include <tqpixmap.h>
 #include <tqbitmap.h>
 #include <tqtooltip.h>

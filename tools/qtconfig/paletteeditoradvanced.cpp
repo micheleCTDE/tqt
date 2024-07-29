@@ -34,10 +34,10 @@
 #include "paletteeditoradvanced.h"
 #include "colorbutton.h"
 
-#include <ntqcheckbox.h>
-#include <ntqcombobox.h>
+#include <tqcheckbox.h>
+#include <tqcombobox.h>
 #include <ntqapplication.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqlistbox.h>
 #include <tqpainter.h>
 #include <ntqgroupbox.h>

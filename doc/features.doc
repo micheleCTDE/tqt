@@ -174,13 +174,13 @@ The available options are:
      \i Object canvas (\l TQCanvas)
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_DIAL
-     \i Value control (\l QDial)
+     \i Value control (\l TQDial)
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_WORKSPACE
      \i MDI (Multiple Document Interface) (\l TQWorkspace)
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_LCDNUMBER
-     \i LCD-like number display (\l QLCDNumber)
+     \i LCD-like number display (\l TQLCDNumber)
      \i TQT_NO_WIDGETS
 
 \header \i31 GUI Styles

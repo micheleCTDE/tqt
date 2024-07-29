@@ -40,16 +40,16 @@
 #include "project.h"
 
 #include <ntqlistview.h>
-#include <ntqpushbutton.h>
-#include <ntqlineedit.h>
-#include <ntqcombobox.h>
+#include <tqpushbutton.h>
+#include <tqlineedit.h>
+#include <tqcombobox.h>
 #include <tqstrlist.h>
 #include <ntqmessagebox.h>
 #include <ntqlayout.h>
 #include <tqlabel.h>
 #include <ntqgroupbox.h>
 #include <ntqheader.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 
 EditFunctions::EditFunctions( TQWidget *parent, FormWindow *fw, bool justSlots )
     : EditFunctionsBase( parent, 0, TRUE ), formWindow( fw )

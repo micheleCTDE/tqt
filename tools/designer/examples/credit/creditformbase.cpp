@@ -10,9 +10,9 @@
 
 #include <ntqvariant.h>   // first for gcc 2.7.2
 #include <ntqbuttongroup.h>
-#include <ntqpushbutton.h>
-#include <ntqradiobutton.h>
-#include <ntqspinbox.h>
+#include <tqpushbutton.h>
+#include <tqradiobutton.h>
+#include <tqspinbox.h>
 #include <tqmime.h>
 #include <tqdragobject.h>
 #include <ntqlayout.h>

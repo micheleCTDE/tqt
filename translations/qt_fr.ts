@@ -435,7 +435,7 @@
     </message>
 </context>
 <context>
-    <name>QDialog</name>
+    <name>TQDialog</name>
     <message>
         <source>What&apos;s This?</source>
         <translation>Qu&apos;est-ce que c&apos;est ?</translation>
@@ -1215,7 +1215,7 @@ Vérifier le chemin et le nom du fichier.</translation>
     </message>
 </context>
 <context>
-    <name>QLineEdit</name>
+    <name>TQLineEdit</name>
     <message>
         <source>Clear</source>
         <translation>Effacer</translation>

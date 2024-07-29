@@ -7,11 +7,11 @@
 **
 *****************************************************************************/
 
-#include <ntqscrollview.h>
+#include <tqscrollview.h>
 #include <ntqapplication.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqpainter.h>
 #include <tqpixmap.h>
 #include <ntqmessagebox.h>

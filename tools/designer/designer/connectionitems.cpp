@@ -38,9 +38,9 @@
 #include "widgetfactory.h"
 #include "project.h"
 #include <tqpainter.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <ntqmetaobject.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <ntqlistbox.h>
 #include <tqaction.h>
 #include <tqdatabrowser.h>

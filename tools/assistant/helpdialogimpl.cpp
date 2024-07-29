@@ -48,13 +48,13 @@
 #include <tqfileinfo.h>
 #include <ntqheader.h>
 #include <tqlabel.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <ntqmessagebox.h>
 #include <tqpixmap.h>
 #include <ntqprogressbar.h>
 #include <tqptrlist.h>
 #include <tqptrstack.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqregexp.h>
 #include <tqsettings.h>
 #include <tqstatusbar.h>

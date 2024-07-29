@@ -43,14 +43,14 @@
 #if !defined(TQT_NO_STYLE_PLATINUM) || defined(QT_PLUGIN)
 
 #include "ntqapplication.h"
-#include "ntqcombobox.h"
+#include "tqcombobox.h"
 #include "ntqdrawutil.h"
 #include "tqpainter.h"
 #include "tqpalette.h"
 #include "tqpixmap.h"
-#include "ntqpushbutton.h"
-#include "ntqscrollbar.h"
-#include "ntqslider.h"
+#include "tqpushbutton.h"
+#include "tqscrollbar.h"
+#include "tqslider.h"
 #include <limits.h>
 
 /*!

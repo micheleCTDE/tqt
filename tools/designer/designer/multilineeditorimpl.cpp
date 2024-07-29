@@ -41,7 +41,7 @@
 
 #include <tqtextedit.h>
 #include <./private/qrichtext_p.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqlayout.h>
 #include <tqtoolbutton.h>
 #include <ntqapplication.h>

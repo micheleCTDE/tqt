@@ -30,7 +30,7 @@
 	QRollEffect::*;
 	QSharedDoubleBufferCleaner::*;
 	QSmSocketReceiver::*;
-	QSpinBoxValidator::*;
+	TQSpinBoxValidator::*;
 	QSplitterHandle::*;
 	TQSqlRecordShared::*;
 	QSVChildRec::*;

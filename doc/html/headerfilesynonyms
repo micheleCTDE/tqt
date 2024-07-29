@@ -103,7 +103,7 @@ qlistboxitem.h ntqlistbox.h
 qlistboxtext.h ntqlistbox.h
 qlistboxpixmap.h ntqlistbox.h
 qlistviewitem.h ntqlistview.h
-qchecklistitem.h ntqlistview.h
+tqchecklistitem.h ntqlistview.h
 qlistviewitemiterator.h ntqlistview.h
 qmacstyle.h qmacstyle_mac.h
 tqmapiterator.h tqmap.h
@@ -137,8 +137,8 @@ tqstylesheetitem.h tqstylesheet.h
 qtab.h ntqtabbar.h
 qtableselection.h ntqtable.h
 qtableitem.h ntqtable.h
-qcombotableitem.h ntqtable.h
-qchecktableitem.h ntqtable.h
+tqcombotableitem.h ntqtable.h
+tqchecktableitem.h ntqtable.h
 tqtextencoder.h tqtextcodec.h
 tqtextdecoder.h tqtextcodec.h
 tqtextistream.h tqtextstream.h

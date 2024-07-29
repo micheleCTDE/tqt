@@ -17,7 +17,7 @@
 #include <tqlabel.h>
 #include <tqcolor.h>
 #include <ntqgroupbox.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqmultilineedit.h>
 #include <tqcolor.h>
 

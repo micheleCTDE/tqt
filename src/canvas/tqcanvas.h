@@ -42,7 +42,7 @@
 #define TQCANVAS_H
 
 #ifndef QT_H
-#include "ntqscrollview.h"
+#include "tqscrollview.h"
 #include "tqpixmap.h"
 #include "tqptrlist.h"
 #include "tqbrush.h"

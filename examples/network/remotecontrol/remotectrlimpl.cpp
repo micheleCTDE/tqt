@@ -1,7 +1,7 @@
 #include "remotectrlimpl.h"
 
-#include <ntqpushbutton.h>
-#include <ntqlineedit.h>
+#include <tqpushbutton.h>
+#include <tqlineedit.h>
 #include <tqsocket.h>
 #include <tqfiledialog.h>
 #include <tqcolordialog.h>

@@ -113,11 +113,11 @@ Example #1:
 .PP
 .nf
 .br
-    TQDict<QLineEdit> fields; // TQString keys, QLineEdit* values
+    TQDict<TQLineEdit> fields; // TQString keys, TQLineEdit* values
 .br
-    fields.insert( "forename", new QLineEdit( this ) );
+    fields.insert( "forename", new TQLineEdit( this ) );
 .br
-    fields.insert( "surname", new QLineEdit( this ) );
+    fields.insert( "surname", new TQLineEdit( this ) );
 .br
 .br
     fields["forename"]->setText( "Homer" );
@@ -125,7 +125,7 @@ Example #1:
     fields["surname"]->setText( "Simpson" );
 .br
 .br
-    TQDictIterator<QLineEdit> it( fields ); // See TQDictIterator
+    TQDictIterator<TQLineEdit> it( fields ); // See TQDictIterator
 .br
     for( ; it.current(); ++it )
 .br

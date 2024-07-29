@@ -9,13 +9,13 @@
 
 #include "fontdisplayer.h"
 #include <ntqapplication.h>
-#include <ntqslider.h>
-#include <ntqspinbox.h>
+#include <tqslider.h>
+#include <tqspinbox.h>
 #include <tqpainter.h>
 #include <tqtoolbar.h>
 #include <tqstatusbar.h>
 #include <tqlabel.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqfontdialog.h>
 #include <stdlib.h>
 

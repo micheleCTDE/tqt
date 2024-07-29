@@ -2,10 +2,10 @@
 #include "chartform.h"
 
 #include <tqcolordialog.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <ntqlayout.h>
 #include <tqpixmap.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqtable.h>
 
 #include "images/pattern01.xpm"

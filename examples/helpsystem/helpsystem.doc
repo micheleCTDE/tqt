@@ -51,7 +51,7 @@
 
   \printuntil }
 
-  Since QTable is a QScrollView all user interaction 
+  Since QTable is a TQScrollView all user interaction 
   happens on QTable's viewport() . The TableToolTip 
   constructor passes the viewport() and the tooltip
   group to the TQToolTip constructor, and initializes the table

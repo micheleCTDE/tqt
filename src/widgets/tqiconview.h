@@ -42,7 +42,7 @@
 #define TQICONVIEW_H
 
 #ifndef QT_H
-#include "ntqscrollview.h"
+#include "tqscrollview.h"
 #include "tqstring.h"
 #include "tqrect.h"
 #include "tqpoint.h"

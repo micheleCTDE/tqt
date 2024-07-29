@@ -56,11 +56,11 @@ Example:
 .PP
 .nf
 .br
-    TQIntDict<QLineEdit> fields;
+    TQIntDict<TQLineEdit> fields;
 .br
     for ( int i = 0; i < 3; i++ )
 .br
-        fields.insert( i, new QLineEdit( this ) );
+        fields.insert( i, new TQLineEdit( this ) );
 .br
 .br
     fields[0]->setText( "Homer" );
@@ -70,7 +70,7 @@ Example:
     fields[2]->setText( "45" );
 .br
 .br
-    TQIntDictIterator<QLineEdit> it( fields );
+    TQIntDictIterator<TQLineEdit> it( fields );
 .br
 .br
     for ( ; it.current(); ++it )

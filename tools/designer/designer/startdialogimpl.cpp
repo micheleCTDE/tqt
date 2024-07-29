@@ -2,19 +2,19 @@
 #include <tqstringlist.h>
 #include <tqptrlist.h>
 #include <tqiconview.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <tqlabel.h>
 #include <tqfiledialog.h>
 #include <ntqtabwidget.h>
 #include <tqpoint.h>
 #include <tqobjectlist.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqlayout.h>
 #include <tqfileinfo.h>
 #include <tqmap.h>
 #include <tqdatetime.h>
 #include <ntqapplication.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <tqurl.h>
 
 #include "mainwindow.h"

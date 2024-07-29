@@ -106,7 +106,7 @@ In most cases, you will not need to use this class directly. Use the TQAction cl
 .PP
 .nf
 .br
-        QPushButton p( "&Exit", parent ); // automatic shortcut ALT+Key_E
+        TQPushButton p( "&Exit", parent ); // automatic shortcut ALT+Key_E
 .br
         TQPopupMenu *fileMenu = new fileMenu( parent );
 .br
@@ -120,7 +120,7 @@ Each accelerator item consists of an identifier and a QKeySequence. A single key
 .PP
 When an accelerator key is pressed, the accelerator sends out the signal activated() with a number that identifies this particular accelerator item. Accelerator items can also be individually connected, so that two different keys will activate two different slots (see connectItem() and disconnectItem()).
 .PP
-The activated() signal is \fInot\fR emitted when two or more accelerators match the same key. Instead, the first matching accelerator sends out the activatedAmbiguously() signal. By pressing the key multiple times, users can navigate between all matching accelerators. Some standard controls like QPushButton and QCheckBox connect the activatedAmbiguously() signal to the harmless setFocus() slot, whereas activated() is connected to a slot invoking the button's action. Most controls, like TQLabel and QTabBar, treat activated() and activatedAmbiguously() as equivalent.
+The activated() signal is \fInot\fR emitted when two or more accelerators match the same key. Instead, the first matching accelerator sends out the activatedAmbiguously() signal. By pressing the key multiple times, users can navigate between all matching accelerators. Some standard controls like TQPushButton and TQCheckBox connect the activatedAmbiguously() signal to the harmless setFocus() slot, whereas activated() is connected to a slot invoking the button's action. Most controls, like TQLabel and QTabBar, treat activated() and activatedAmbiguously() as equivalent.
 .PP
 Use setEnabled() to enable or disable all the items in an accelerator, or setItemEnabled() to enable or disable individual items. An item is active only when both the QAccel and the item itself are enabled.
 .PP

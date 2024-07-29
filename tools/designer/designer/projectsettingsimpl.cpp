@@ -41,14 +41,14 @@
 #include "sourcefile.h"
 #include "workspace.h"
 
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <tqtextedit.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <tqfiledialog.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <tqobjectlist.h>
 #include <ntqheader.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqlabel.h>
 
 /*

@@ -13,7 +13,7 @@ QFrame \- The base class of widgets that can have a frame
 .PP
 Inherits TQWidget.
 .PP
-Inherited by QGroupBox, QScrollView, QDockWindow, QGrid, QHBox, TQLabel, QLCDNumber, QLineEdit, TQMenuBar, TQPopupMenu, QProgressBar, QSplitter, TQToolBox, and TQWidgetStack.
+Inherited by QGroupBox, TQScrollView, QDockWindow, QGrid, QHBox, TQLabel, TQLCDNumber, TQLineEdit, TQMenuBar, TQPopupMenu, QProgressBar, QSplitter, TQToolBox, and TQWidgetStack.
 .PP
 .SS "Public Members"
 .in +1c
@@ -228,7 +228,7 @@ This function is reimplemented by subclasses that draw something inside the fram
 .PP
 See also contentsRect and TQPainter::setClipRect().
 .PP
-Reimplemented in TQLabel, QLCDNumber, TQMenuBar, and TQPopupMenu.
+Reimplemented in TQLabel, TQLCDNumber, TQMenuBar, and TQPopupMenu.
 .SH "void QFrame::drawFrame ( TQPainter * p )\fC [virtual protected]\fR"
 Draws the frame using the painter \fIp\fR and the current frame attributes and color group. The rectangle inside the frame is not affected.
 .PP

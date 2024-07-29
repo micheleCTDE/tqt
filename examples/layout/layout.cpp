@@ -10,9 +10,9 @@
 #include <ntqapplication.h>
 #include <tqlabel.h>
 #include <tqcolor.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqlayout.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <ntqmultilineedit.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>

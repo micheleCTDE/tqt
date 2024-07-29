@@ -58,7 +58,7 @@
 #include "tqpopupmenu.h"
 #include "ntqtl.h"
 #include "tqdragobject.h"
-#include "ntqlineedit.h"
+#include "tqlineedit.h"
 #include "ntqvbox.h"
 #include "tqtooltip.h"
 #include "tqstyle.h"

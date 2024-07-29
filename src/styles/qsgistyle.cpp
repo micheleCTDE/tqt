@@ -50,13 +50,13 @@
 #include "tqpixmap.h"
 #include "tqpalette.h"
 #include "tqwidget.h"
-#include "ntqpushbutton.h"
-#include "ntqscrollbar.h"
-#include "ntqcombobox.h"
-#include "ntqslider.h"
+#include "tqpushbutton.h"
+#include "tqscrollbar.h"
+#include "tqcombobox.h"
+#include "tqslider.h"
 #include "tqtextedit.h"
 #include "tqtoolbar.h"
-#include "ntqlineedit.h"
+#include "tqlineedit.h"
 #include "tqmenubar.h"
 #include <limits.h>
 

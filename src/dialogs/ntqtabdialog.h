@@ -42,7 +42,7 @@
 #define TQTABDIALOG_H
 
 #ifndef QT_H
-#include "ntqdialog.h"
+#include "tqdialog.h"
 #include "tqiconset.h"
 #endif // QT_H
 

@@ -11,7 +11,7 @@
 
 #include <ntqhbox.h>
 #include <ntqhbox.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqtextview.h>
 #include <tqbrush.h>
 #include <ntqapplication.h>

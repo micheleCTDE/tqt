@@ -10,9 +10,9 @@
 #include "composer.h"
 #include "smtp.h"
 
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <ntqmultilineedit.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
 

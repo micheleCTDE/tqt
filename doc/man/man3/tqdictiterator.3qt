@@ -57,13 +57,13 @@ Example:
 .PP
 .nf
 .br
-    TQDict<QLineEdit> fields;
+    TQDict<TQLineEdit> fields;
 .br
-    fields.insert( "forename", new QLineEdit( this ) );
+    fields.insert( "forename", new TQLineEdit( this ) );
 .br
-    fields.insert( "surname", new QLineEdit( this ) );
+    fields.insert( "surname", new TQLineEdit( this ) );
 .br
-    fields.insert( "age", new QLineEdit( this ) );
+    fields.insert( "age", new TQLineEdit( this ) );
 .br
 .br
     fields["forename"]->setText( "Homer" );
@@ -73,7 +73,7 @@ Example:
     fields["age"]->setText( "45" );
 .br
 .br
-    TQDictIterator<QLineEdit> it( fields );
+    TQDictIterator<TQLineEdit> it( fields );
 .br
     for( ; it.current(); ++it )
 .br

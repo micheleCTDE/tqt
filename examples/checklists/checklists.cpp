@@ -14,7 +14,7 @@
 #include <tqlabel.h>
 #include <tqvaluelist.h>
 #include <tqstring.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqlayout.h>
 
 /*

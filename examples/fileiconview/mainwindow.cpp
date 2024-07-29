@@ -16,7 +16,7 @@
 #include <tqlabel.h>
 #include <tqstatusbar.h>
 #include <tqtoolbar.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <tqpixmap.h>
 #include <tqtoolbutton.h>
 #include <tqdir.h>

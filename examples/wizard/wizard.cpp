@@ -13,8 +13,8 @@
 #include <ntqhbox.h>
 #include <ntqvbox.h>
 #include <tqlabel.h>
-#include <ntqlineedit.h>
-#include <ntqpushbutton.h>
+#include <tqlineedit.h>
+#include <tqpushbutton.h>
 #include <ntqvalidator.h>
 #include <ntqapplication.h>
 

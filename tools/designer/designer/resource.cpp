@@ -53,7 +53,7 @@
 #include <ntqaccel.h>
 #include <ntqapplication.h>
 #include <tqbuffer.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <tqdatetime.h>
 #include <tqdom.h>
 #include <ntqfeatures.h>

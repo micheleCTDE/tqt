@@ -19,8 +19,8 @@
 *****************************************************************************/
 
 #include <tqftp.h>
-#include <ntqlineedit.h>
-#include <ntqspinbox.h>
+#include <tqlineedit.h>
+#include <tqspinbox.h>
 #include <tqstatusbar.h>
 #include <ntqmessagebox.h>
 #include <tqfiledialog.h>

@@ -51,7 +51,7 @@
 #include "ntqdrawutil.h"
 #include "tqtoolbutton.h"
 #include "tqpopupmenu.h"
-#include "ntqcombobox.h"
+#include "tqcombobox.h"
 #include "tqtimer.h"
 #include "tqwidgetlist.h"
 #include "tqstyle.h"

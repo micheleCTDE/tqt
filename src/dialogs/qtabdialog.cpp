@@ -45,7 +45,7 @@
 #include "tqobjectlist.h"
 #include "ntqtabbar.h"
 #include "ntqtabwidget.h"
-#include "ntqpushbutton.h"
+#include "tqpushbutton.h"
 #include "tqpainter.h"
 #include "tqpixmap.h"
 #include "ntqapplication.h"

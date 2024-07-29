@@ -575,7 +575,7 @@
     <include location="global" impldecl="in implementation">ntqmessagebox.h</include>
     <include location="global" impldecl="in implementation">tqfontdatabase.h</include>
     <include location="global" impldecl="in implementation">ntqaccel.h</include>
-    <include location="global" impldecl="in implementation">ntqcombobox.h</include>
+    <include location="global" impldecl="in implementation">tqcombobox.h</include>
     <include location="global" impldecl="in implementation">tqpaintdevicemetrics.h</include>
     <include location="global" impldecl="in implementation">tqsimplerichtext.h</include>
     <include location="global" impldecl="in implementation">tqfileinfo.h</include>
@@ -592,9 +592,9 @@
     <include location="global" impldecl="in implementation">tqpainter.h</include>
     <include location="global" impldecl="in implementation">tqurl.h</include>
     <include location="global" impldecl="in implementation">tqstatusbar.h</include>
-    <include location="global" impldecl="in implementation">ntqlineedit.h</include>
+    <include location="global" impldecl="in implementation">tqlineedit.h</include>
     <include location="global" impldecl="in implementation">tqsettings.h</include>
-    <include location="global" impldecl="in implementation">ntqcheckbox.h</include>
+    <include location="global" impldecl="in implementation">tqcheckbox.h</include>
     <include location="local" impldecl="in implementation">tabbedbrowser.h</include>
     <include location="global" impldecl="in declaration">tqptrlist.h</include>
     <include location="global" impldecl="in declaration">ntqguardedptr.h</include>

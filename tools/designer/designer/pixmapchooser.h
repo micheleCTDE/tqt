@@ -35,7 +35,7 @@
 #define PIXMAPCHOOSER_H
 
 #include <tqfiledialog.h>
-#include <ntqscrollview.h>
+#include <tqscrollview.h>
 #include <tqpixmap.h>
 #include <tqurl.h>
 

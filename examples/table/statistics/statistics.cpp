@@ -12,7 +12,7 @@
 #include <tqdir.h>
 #include <tqstringlist.h>
 #include <ntqheader.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <stdlib.h>
 
 const char* dirs[] = {

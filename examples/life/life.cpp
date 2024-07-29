@@ -11,7 +11,7 @@
 
 #include <tqpainter.h>
 #include <ntqdrawutil.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <tqevent.h>
 #include <ntqapplication.h>
 

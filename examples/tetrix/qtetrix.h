@@ -12,9 +12,9 @@
 
 #include "qtetrixb.h"
 #include <ntqframe.h>
-#include <ntqlcdnumber.h>
+#include <tqlcdnumber.h>
 #include <tqlabel.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqpainter.h>
 
 

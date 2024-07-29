@@ -14,8 +14,8 @@
 ****************************************************************************/
 
 
-#include <ntqpushbutton.h>
-#include <ntqslider.h>
+#include <tqpushbutton.h>
+#include <tqslider.h>
 #include <ntqlayout.h>
 #include <ntqframe.h>
 #include <tqlabel.h>

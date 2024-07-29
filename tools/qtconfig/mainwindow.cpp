@@ -38,15 +38,15 @@
 
 #include <tqlabel.h>
 #include <ntqapplication.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <tqstylefactory.h>
 #include <ntqinputcontextfactory.h>
 #include <tqobjectlist.h>
 #include <tqfontdatabase.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <ntqlistbox.h>
-#include <ntqspinbox.h>
-#include <ntqcheckbox.h>
+#include <tqspinbox.h>
+#include <tqcheckbox.h>
 #include <tqfiledialog.h>
 #include <tqaction.h>
 #include <tqstatusbar.h>

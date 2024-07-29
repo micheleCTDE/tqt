@@ -11,7 +11,7 @@
 #include <tqprocess.h>
 #include <ntqvbox.h>
 #include <tqtextview.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqapplication.h>
 #include <ntqmessagebox.h>
 

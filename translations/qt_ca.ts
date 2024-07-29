@@ -393,7 +393,7 @@
     </message>
   </context>
   <context>
-    <name>QDialog</name>
+    <name>TQDialog</name>
     <message>
       <source>What's This?</source>
       <translation>Què és això?</translation>
@@ -1114,7 +1114,7 @@ Comprova la ruta i el nom de fitxer.</translation>
     </message>
   </context>
   <context>
-    <name>QLineEdit</name>
+    <name>TQLineEdit</name>
     <message>
       <source>&amp;Undo</source>
       <translation>&amp;Desfés</translation>

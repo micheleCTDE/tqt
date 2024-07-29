@@ -42,7 +42,7 @@
 #define TQTEXTEDIT_H
 
 #ifndef QT_H
-#include "ntqscrollview.h"
+#include "tqscrollview.h"
 #include "tqstylesheet.h"
 #include "tqptrvector.h"
 #include "tqvaluelist.h"

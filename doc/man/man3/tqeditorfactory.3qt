@@ -39,7 +39,7 @@ Inherited by TQSqlEditorFactory.
 .SH DESCRIPTION
 The TQEditorFactory class is used to create editor widgets for QVariant data types.
 .PP
-Each editor factory provides the createEditor() function which given a QVariant will create and return a TQWidget that can edit that QVariant. For example if you have a QVariant::String type, a QLineEdit would be the default editor returned, whereas a QVariant::Int's default editor would be a QSpinBox.
+Each editor factory provides the createEditor() function which given a QVariant will create and return a TQWidget that can edit that QVariant. For example if you have a QVariant::String type, a TQLineEdit would be the default editor returned, whereas a QVariant::Int's default editor would be a TQSpinBox.
 .PP
 If you want to create different editors for fields with the same data type, subclass TQEditorFactory and reimplement the createEditor() function.
 .PP

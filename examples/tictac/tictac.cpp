@@ -11,8 +11,8 @@
 #include <ntqapplication.h>
 #include <tqpainter.h>
 #include <ntqdrawutil.h>
-#include <ntqcombobox.h>
-#include <ntqcheckbox.h>
+#include <tqcombobox.h>
+#include <tqcheckbox.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
 #include <stdlib.h>				// rand() function

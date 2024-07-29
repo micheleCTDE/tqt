@@ -95,11 +95,11 @@ Example:
 .PP
 .nf
 .br
-    TQAsciiDict<QLineEdit> fields; // char* keys, QLineEdit* values
+    TQAsciiDict<TQLineEdit> fields; // char* keys, TQLineEdit* values
 .br
-    fields.insert( "forename", new QLineEdit( this ) );
+    fields.insert( "forename", new TQLineEdit( this ) );
 .br
-    fields.insert( "surname", new QLineEdit( this ) );
+    fields.insert( "surname", new TQLineEdit( this ) );
 .br
 .br
     fields["forename"]->setText( "Homer" );
@@ -107,7 +107,7 @@ Example:
     fields["surname"]->setText( "Simpson" );
 .br
 .br
-    TQAsciiDictIterator<QLineEdit> it( fields ); // See TQAsciiDictIterator
+    TQAsciiDictIterator<TQLineEdit> it( fields ); // See TQAsciiDictIterator
 .br
     for( ; it.current(); ++it )
 .br

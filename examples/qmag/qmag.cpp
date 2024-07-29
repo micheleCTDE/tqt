@@ -7,8 +7,8 @@
 **
 *****************************************************************************/
 
-#include <ntqcombobox.h>
-#include <ntqpushbutton.h>
+#include <tqcombobox.h>
+#include <tqpushbutton.h>
 #include <tqpixmap.h>
 #include <tqimage.h>
 #include <tqlabel.h>

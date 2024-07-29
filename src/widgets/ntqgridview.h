@@ -42,7 +42,7 @@
 #define TQGRIDVIEW_H
 
 #ifndef QT_H
-#include "ntqscrollview.h"
+#include "tqscrollview.h"
 #endif // QT_H
 
 #ifndef TQT_NO_GRIDVIEW

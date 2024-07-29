@@ -15,7 +15,7 @@
 #include <tqpainter.h>
 #include <tqtoolbar.h>
 #include <tqtoolbutton.h>
-#include <ntqspinbox.h>
+#include <tqspinbox.h>
 #include <tqtooltip.h>
 #include <tqrect.h>
 #include <tqpoint.h>

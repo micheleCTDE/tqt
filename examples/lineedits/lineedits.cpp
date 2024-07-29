@@ -9,8 +9,8 @@
 
 #include "lineedits.h"
 
-#include <ntqlineedit.h>
-#include <ntqcombobox.h>
+#include <tqlineedit.h>
+#include <tqcombobox.h>
 #include <ntqframe.h>
 #include <ntqvalidator.h>
 #include <tqlabel.h>

@@ -392,7 +392,7 @@
     </message>
 </context>
 <context>
-    <name>QDialog</name>
+    <name>TQDialog</name>
     <message>
         <source>What&apos;s This?</source>
         <translation>這是什麼？</translation>
@@ -1113,7 +1113,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QLineEdit</name>
+    <name>TQLineEdit</name>
     <message>
         <source>&amp;Undo</source>
         <translation>復原(&amp;U)</translation>

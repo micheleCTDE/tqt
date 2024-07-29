@@ -3055,7 +3055,7 @@ void TQWidget::destroyInputContext()
 
 /*!
     This function is called when text widgets need to be neutral state to
-    execute text operations properly. See qlineedit.cpp and tqtextedit.cpp as
+    execute text operations properly. See tqlineedit.cpp and tqtextedit.cpp as
     example.
 
     Ordinary reset that along with changing focus to another widget,

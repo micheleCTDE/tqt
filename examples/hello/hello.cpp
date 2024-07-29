@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "hello.h"
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqtimer.h>
 #include <tqpainter.h>
 #include <tqpixmap.h>

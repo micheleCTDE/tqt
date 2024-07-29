@@ -7,7 +7,7 @@
 #include <tqbuffer.h>
 #include <tqpixmap.h>
 #include <tqmenubar.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqptrlist.h>
 #include <ntqmessagebox.h>
 

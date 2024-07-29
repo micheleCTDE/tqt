@@ -7,7 +7,7 @@
 #include "printpanel.h"
 
 #include <tqlabel.h>
-#include <ntqradiobutton.h>
+#include <tqradiobutton.h>
 #include <ntqhbuttongroup.h>
 
 PrintPanel::PrintPanel( TQWidget *parent, const char *name )

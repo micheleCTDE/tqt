@@ -56,9 +56,9 @@ For an editable combobox that accepts URLs, any well-formed URL is Acceptable, "
 For a spin box that accepts lengths, "11cm" and "1in" are Acceptable, "11" and the empty string are Intermediate and" http://www.trolltech.com" and "hour" are Invalid.
 .IP
 .PP
-fixup() is provided for validators that can repair some user errors. The default implementation does nothing. QLineEdit, for example, will call fixup() if the user presses Enter (or Return) and the content is not currently valid. This allows the fixup() function the opportunity of performing some magic to make an Invalid string Acceptable.
+fixup() is provided for validators that can repair some user errors. The default implementation does nothing. TQLineEdit, for example, will call fixup() if the user presses Enter (or Return) and the content is not currently valid. This allows the fixup() function the opportunity of performing some magic to make an Invalid string Acceptable.
 .PP
-QValidator is typically used with QLineEdit, QSpinBox and QComboBox.
+QValidator is typically used with TQLineEdit, TQSpinBox and TQComboBox.
 .PP
 See also Miscellaneous Classes.
 .SS "Member Type Documentation"

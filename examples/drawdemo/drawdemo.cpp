@@ -10,8 +10,8 @@
 #include <tqwidget.h>
 #include <tqpainter.h>
 #include <tqprinter.h>
-#include <ntqpushbutton.h>
-#include <ntqradiobutton.h>
+#include <tqpushbutton.h>
+#include <tqradiobutton.h>
 #include <ntqbuttongroup.h>
 #include <ntqapplication.h>
 #include <math.h>

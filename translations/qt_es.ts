@@ -394,7 +394,7 @@
     </message>
 </context>
 <context>
-    <name>QDialog</name>
+    <name>TQDialog</name>
     <message>
         <source>What&apos;s This?</source>
         <translation>¿Qué es ésto?</translation>
@@ -1115,7 +1115,7 @@ Comprueba la ruta y el nombre del fichero.</translation>
     </message>
 </context>
 <context>
-    <name>QLineEdit</name>
+    <name>TQLineEdit</name>
     <message>
         <source>&amp;Undo</source>
         <translation>&amp;Deshacer</translation>

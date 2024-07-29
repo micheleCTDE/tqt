@@ -10,9 +10,9 @@
 #include <tqsocket.h>
 #include <ntqapplication.h>
 #include <tqtextedit.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <tqlabel.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqtextstream.h>
 #include <ntqlistbox.h>
 

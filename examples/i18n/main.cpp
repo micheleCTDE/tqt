@@ -11,11 +11,11 @@
 #include <tqtranslator.h>
 #include <tqfileinfo.h>
 #include <ntqmessagebox.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <ntqvbox.h>
 #include <ntqlayout.h>
 #include <ntqbuttongroup.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqsignalmapper.h>
 #include <tqtextcodec.h>
 #include <stdlib.h>

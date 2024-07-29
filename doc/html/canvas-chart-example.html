@@ -251,7 +251,7 @@ private:
 
 #include &lt;<a href="tqaction-h.html">tqaction.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qcombobox-h.html">ntqcombobox.h</a>&gt;
+#include &lt;<a href="tqcombobox-h.html">tqcombobox.h</a>&gt;
 #include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
 #include &lt;<a href="tqfont-h.html">tqfont.h</a>&gt;
@@ -261,9 +261,9 @@ private:
 #include &lt;<a href="tqpixmap-h.html">tqpixmap.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="tqprinter-h.html">tqprinter.h</a>&gt;
-#include &lt;<a href="qradiobutton-h.html">ntqradiobutton.h</a>&gt;
+#include &lt;<a href="tqradiobutton-h.html">tqradiobutton.h</a>&gt;
 #include &lt;<a href="tqsettings-h.html">tqsettings.h</a>&gt;
-#include &lt;<a href="qspinbox-h.html">ntqspinbox.h</a>&gt;
+#include &lt;<a href="tqspinbox-h.html">tqspinbox.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 #include &lt;<a href="tqtoolbar-h.html">tqtoolbar.h</a>&gt;
 #include &lt;<a href="tqtoolbutton-h.html">tqtoolbutton.h</a>&gt;
@@ -669,7 +669,7 @@ void <a name="f606"></a>ChartForm::saveOptions()
 void <a name="f607"></a>ChartForm::optionsSetData()
 {
     SetDataForm *setDataForm = new SetDataForm( &amp;m_elements, m_decimalPlaces, this );
-<a name="x2877"></a>    if ( setDataForm-&gt;<a href="ntqdialog.html#exec">exec</a>() ) {
+<a name="x2877"></a>    if ( setDataForm-&gt;<a href="tqdialog.html#exec">exec</a>() ) {
         m_changed = TRUE;
         drawElements();
     }
@@ -738,7 +738,7 @@ void <a name="f611"></a>ChartForm::optionsSetOptions()
             break;
     }
     optionsForm-&gt;decimalPlacesSpinBox-&gt;setValue( m_decimalPlaces );
-    if ( optionsForm-&gt;<a href="ntqdialog.html#exec">exec</a>() ) {
+    if ( optionsForm-&gt;<a href="tqdialog.html#exec">exec</a>() ) {
         setChartType( ChartType(
                 optionsForm-&gt;chartTypeComboBox-&gt;currentItem()) );
 <a name="x2897"></a>        m_font = optionsForm-&gt;<a href="tqwidget.html#font">font</a>();

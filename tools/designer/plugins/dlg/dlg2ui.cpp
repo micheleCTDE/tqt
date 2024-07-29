@@ -660,7 +660,7 @@ void Dlg2Ui::emitWidgetBody( const TQDomElement& e, bool layouted )
     TQRegExp connex( TQString(
 	    "\\s*\\[(BaseClass|P(?:ublic|rotected))\\]\\s*([0-9A-Z_a-z]+)\\s*"
 	    "-->\\s*([0-9A-Z_a-z]+)\\s*(\\([^()]*\\))\\s*") );
-    TQRegExp qdialogSlots( TQString(
+    TQRegExp tqdialogSlots( TQString(
 	    "done\\(\\s*int\\s*\\)|(?:accept|reject)\\(\\s*\\)") );
 
     TQString userClassHeader;
@@ -749,7 +749,7 @@ void Dlg2Ui::emitWidgetBody( const TQDomElement& e, bool layouted )
 
 					if ( connex.cap(1) !=
 					     TQString("BaseClass") &&
-					     !qdialogSlots.exactMatch(c.slot) )
+					     !tqdialogSlots.exactMatch(c.slot) )
 					    yySlots.insert( c.slot,
 							    connex.cap(1) );
 				    }

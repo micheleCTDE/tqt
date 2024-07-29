@@ -48,7 +48,7 @@
 #include "ntqlayout.h"
 #include "ntqlistview.h"
 #include "tqpopupmenu.h"
-#include "ntqpushbutton.h"
+#include "tqpushbutton.h"
 #include "tqobjectlist.h"
 #include "tqwidgetlist.h"
 

@@ -9,10 +9,10 @@
 
 #include "lifedlg.h"
 #include <ntqapplication.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqlabel.h>
-#include <ntqslider.h>
-#include <ntqcombobox.h>
+#include <tqslider.h>
+#include <tqcombobox.h>
 #include <tqdatetime.h>
 #include <stdlib.h>
 

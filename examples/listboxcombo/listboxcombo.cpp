@@ -9,10 +9,10 @@
 
 #include "listboxcombo.h"
 
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <ntqlistbox.h>
 #include <ntqhbox.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqstring.h>
 #include <tqpixmap.h>
 #include <tqlabel.h>

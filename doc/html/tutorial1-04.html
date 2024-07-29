@@ -42,7 +42,7 @@ minimum and maximum sizes of a widget, and introduces widget names.
 ****************************************************************/
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
+#include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqfont-h.html">tqfont.h</a>&gt;
 
 
@@ -59,7 +59,7 @@ public:
     <a href="tqwidget.html#setMinimumSize">setMinimumSize</a>( 200, 120 );
     <a href="tqwidget.html#setMaximumSize">setMaximumSize</a>( 200, 120 );
 
-    <a href="ntqpushbutton.html">TQPushButton</a> *quit = new <a href="ntqpushbutton.html">TQPushButton</a>( "Quit", this, "quit" );
+    <a href="tqpushbutton.html">TQPushButton</a> *quit = new <a href="tqpushbutton.html">TQPushButton</a>( "Quit", this, "quit" );
     quit-&gt;<a href="tqwidget.html#setGeometry">setGeometry</a>( 62, 40, 75, 30 );
     quit-&gt;<a href="tqwidget.html#setFont">setFont</a>( TQFont( "Times", 18, TQFont::Bold ) );
 
@@ -116,7 +116,7 @@ constructor.
 <p> Because this widget doesn't know how to handle resizing, we fix its size
 by setting the minimum and maximum to be equal. In the next chapter
 we will show how a widget can respond to resize event from the user.
-<p> <pre>        <a href="ntqpushbutton.html">TQPushButton</a> *quit = new <a href="ntqpushbutton.html">TQPushButton</a>( "Quit", this, "quit" );
+<p> <pre>        <a href="tqpushbutton.html">TQPushButton</a> *quit = new <a href="tqpushbutton.html">TQPushButton</a>( "Quit", this, "quit" );
     <a name="x2308"></a>    quit-&gt;<a href="tqwidget.html#setGeometry">setGeometry</a>( 62, 40, 75, 30 );
     <a name="x2307"></a>    quit-&gt;<a href="tqwidget.html#setFont">setFont</a>( TQFont( "Times", 18, TQFont::Bold ) );
 </pre>
@@ -166,7 +166,7 @@ makefile and build the application.)
 <p> <h2> Exercises
 </h2>
 <a name="3"></a><p> Try to create another MyWidget object in main(). What happens?
-<p> Try to add more buttons or put in widgets other than <a href="ntqpushbutton.html">TQPushButton</a>.
+<p> Try to add more buttons or put in widgets other than <a href="tqpushbutton.html">TQPushButton</a>.
 <p> You're now ready for <a href="tutorial1-05.html">Chapter 5.</a>
 <p> [<a href="tutorial1-03.html">Previous tutorial</a>]
 [<a href="tutorial1-05.html">Next tutorial</a>]

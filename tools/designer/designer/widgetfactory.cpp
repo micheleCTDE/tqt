@@ -64,21 +64,21 @@
 #include <tqdatatable.h>
 #endif
 #include <tqdatetimeedit.h>
-#include <ntqlineedit.h>
-#include <ntqspinbox.h>
+#include <tqlineedit.h>
+#include <tqspinbox.h>
 #include <ntqmultilineedit.h>
 #include <tqtextedit.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
 #include <tqwidgetstack.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <ntqtabbar.h>
 #include <ntqlistbox.h>
 #include <ntqlistview.h>
 #include <tqobjectlist.h>
-#include <ntqlcdnumber.h>
-#include <ntqslider.h>
-#include <ntqdial.h>
+#include <tqlcdnumber.h>
+#include <tqslider.h>
+#include <tqdial.h>
 #include <ntqprogressbar.h>
 #include <tqtextview.h>
 #include <tqtextbrowser.h>
@@ -88,7 +88,7 @@
 #include <ntqwizard.h>
 #include <tqvaluelist.h>
 #include <tqtimer.h>
-#include <ntqscrollbar.h>
+#include <tqscrollbar.h>
 #include <tqmainwindow.h>
 #include <tqmenubar.h>
 #include <ntqapplication.h>

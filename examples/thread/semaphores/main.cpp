@@ -8,7 +8,7 @@
 *****************************************************************************/
 #include <ntqapplication.h>
 #include <tqwidget.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqmultilineedit.h>
 #include <tqthread.h>
 #include <tqsemaphore.h>

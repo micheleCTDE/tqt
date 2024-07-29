@@ -86,12 +86,12 @@ TQString TableWhatsThis::text( const TQPoint &p )
 	return TQString("This is a <a href=%1/html/qtableitem.html>TQTableItem</a>.").
 		       arg(docsPath);
     } else if ( TQComboTableItem::RTTI == i->rtti() ) {
-	return TQString("This is a <a href=%1/html/qcombotableitem.html>TQComboTableItem</a>."
+	return TQString("This is a <a href=%1/html/tqcombotableitem.html>TQComboTableItem</a>."
 		       "<br>It can be used to provide multiple-choice items in a table.").
 		       arg(docsPath);
     } else if ( TQCheckTableItem::RTTI == i->rtti() ) {
-	return TQString("This is a <a href=%1/html/qchecktableitem.html>TQCheckTableItem</a>."
-		       "<br>It provide <a href=%1/html/ntqcheckbox.html>checkboxes</a> in tables.").
+	return TQString("This is a <a href=%1/html/tqchecktableitem.html>TQCheckTableItem</a>."
+		       "<br>It provide <a href=%1/html/tqcheckbox.html>checkboxes</a> in tables.").
 		       arg(docsPath).arg(docsPath);
     }
 

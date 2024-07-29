@@ -43,8 +43,8 @@
 #include <ntqmodules.h>
 #include <tqptrlist.h>
 #include <ntqlayout.h>
-#include <ntqcheckbox.h>
-#include <ntqcombobox.h>
+#include <tqcheckbox.h>
+#include <tqcombobox.h>
 #include "hierarchyview.h"
 #include "metadatabase.h"
 

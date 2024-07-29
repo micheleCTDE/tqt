@@ -3,8 +3,8 @@
 #include <stdlib.h>
 #include <tqdatetime.h>
 #include <ntqhbox.h>
-#include <ntqpushbutton.h>
-#include <ntqslider.h>
+#include <tqpushbutton.h>
+#include <tqslider.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
 

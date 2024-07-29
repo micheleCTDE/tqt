@@ -1,5 +1,5 @@
 #include "vcr.h"
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqlayout.h>
 
 static const char * rewind_xpm[] = {

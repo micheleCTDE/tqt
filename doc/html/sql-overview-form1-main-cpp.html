@@ -43,16 +43,16 @@ body { background: #ffffff; color: black; }
 *****************************************************************************/
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qdialog-h.html">ntqdialog.h</a>&gt;
+#include &lt;<a href="tqdialog-h.html">tqdialog.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
-#include &lt;<a href="qlineedit-h.html">ntqlineedit.h</a>&gt;
+#include &lt;<a href="tqlineedit-h.html">tqlineedit.h</a>&gt;
 #include &lt;<a href="tqsqldatabase-h.html">tqsqldatabase.h</a>&gt;
 #include &lt;<a href="tqsqlcursor-h.html">tqsqlcursor.h</a>&gt;
 #include &lt;<a href="tqsqlform-h.html">tqsqlform.h</a>&gt;
 #include "../connection.h"
 
-class FormDialog : public <a href="ntqdialog.html">TQDialog</a>
+class FormDialog : public <a href="tqdialog.html">TQDialog</a>
 {
     public:
         FormDialog();
@@ -66,7 +66,7 @@ class FormDialog : public <a href="ntqdialog.html">TQDialog</a>
     <a href="tqlabel.html">TQLabel</a> *surnameLabel    = new <a href="tqlabel.html">TQLabel</a>( "Surname:", this );
     <a href="tqlabel.html">TQLabel</a> *surnameDisplay  = new <a href="tqlabel.html">TQLabel</a>( this );
     <a href="tqlabel.html">TQLabel</a> *salaryLabel     = new <a href="tqlabel.html">TQLabel</a>( "Salary:", this );
-    <a href="ntqlineedit.html">TQLineEdit</a> *salaryEdit   = new <a href="ntqlineedit.html">TQLineEdit</a>( this );
+    <a href="tqlineedit.html">TQLineEdit</a> *salaryEdit   = new <a href="tqlineedit.html">TQLineEdit</a>( this );
 
     <a href="qgridlayout.html">TQGridLayout</a> *grid = new <a href="qgridlayout.html">TQGridLayout</a>( this );
     grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( forenameLabel,     0, 0 );
@@ -97,7 +97,7 @@ int main( int argc, char *argv[] )
     if ( ! createConnections() ) return 1;
 
     FormDialog *formDialog = new FormDialog();
-    formDialog-&gt;<a href="ntqdialog.html#show">show</a>();
+    formDialog-&gt;<a href="tqdialog.html#show">show</a>();
     app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( formDialog );
 
     return app.<a href="ntqapplication.html#exec">exec</a>();

@@ -36,7 +36,7 @@
 
 #include "phrase.h"
 
-#include <ntqdialog.h>
+#include <tqdialog.h>
 #include <tqvaluelist.h>
 
 class TQLineEdit;

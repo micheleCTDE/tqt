@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqcombobox.h>
+#include <tqcombobox.h>
 #include <tqmap.h>
 #include <tqsqldatabase.h>
 #include <tqsqlcursor.h>

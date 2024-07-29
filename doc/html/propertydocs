@@ -313,7 +313,7 @@ in the group. The default value is FALSE.
     <name>QButtonGroup::radioButtonExclusive</name>
     <doc href="ntqbuttongroup.html#radioButtonExclusive-prop">
 &lt;p&gt;This property holds whether the radio buttons in the group are exclusive.
-&lt;p&gt;If this property is TRUE (the default), the &lt;a href="ntqradiobutton.html"&gt;radiobuttons&lt;/a&gt; in the group are treated exclusively.
+&lt;p&gt;If this property is TRUE (the default), the &lt;a href="tqradiobutton.html"&gt;radiobuttons&lt;/a&gt; in the group are treated exclusively.
 
 &lt;p&gt;Set this property's value with &lt;a href="ntqbuttongroup.html#setRadioButtonExclusive"&gt;setRadioButtonExclusive&lt;/a&gt;() and get this property's value with &lt;a href="ntqbuttongroup.html#isRadioButtonExclusive"&gt;isRadioButtonExclusive&lt;/a&gt;().
 </doc>
@@ -333,77 +333,77 @@ off.
 </doc>
 </property>
 <property>
-    <name>QCheckBox::checked</name>
-    <doc href="ntqcheckbox.html#checked-prop">
+    <name>TQCheckBox::checked</name>
+    <doc href="tqcheckbox.html#checked-prop">
 &lt;p&gt;This property holds whether the checkbox is checked.
 &lt;p&gt;The default is unchecked, i.e. FALSE.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqcheckbox.html#setChecked"&gt;setChecked&lt;/a&gt;() and get this property's value with &lt;a href="ntqcheckbox.html#isChecked"&gt;isChecked&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcheckbox.html#setChecked"&gt;setChecked&lt;/a&gt;() and get this property's value with &lt;a href="tqcheckbox.html#isChecked"&gt;isChecked&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QCheckBox::tristate</name>
-    <doc href="ntqcheckbox.html#tristate-prop">
+    <name>TQCheckBox::tristate</name>
+    <doc href="tqcheckbox.html#tristate-prop">
 &lt;p&gt;This property holds whether the checkbox is a tri-state checkbox.
 &lt;p&gt;The default is two-state, i.e. tri-state is FALSE.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqcheckbox.html#setTristate"&gt;setTristate&lt;/a&gt;() and get this property's value with &lt;a href="ntqcheckbox.html#isTristate"&gt;isTristate&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcheckbox.html#setTristate"&gt;setTristate&lt;/a&gt;() and get this property's value with &lt;a href="tqcheckbox.html#isTristate"&gt;isTristate&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QComboBox::autoCompletion</name>
-    <doc href="ntqcombobox.html#autoCompletion-prop">
+    <name>TQComboBox::autoCompletion</name>
+    <doc href="tqcombobox.html#autoCompletion-prop">
 &lt;p&gt;This property holds whether auto-completion is enabled.
 &lt;p&gt;This property can only be set for editable comboboxes, for
 non-editable comboboxes it has no effect. It is FALSE by default.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqcombobox.html#setAutoCompletion"&gt;setAutoCompletion&lt;/a&gt;() and get this property's value with &lt;a href="ntqcombobox.html#autoCompletion"&gt;autoCompletion&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setAutoCompletion"&gt;setAutoCompletion&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#autoCompletion"&gt;autoCompletion&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QComboBox::autoResize</name>
-    <doc href="ntqcombobox.html#autoResize-prop"> &lt;p&gt;This property holds whether auto resize is enabled.
+    <name>TQComboBox::autoResize</name>
+    <doc href="tqcombobox.html#autoResize-prop"> &lt;p&gt;This property holds whether auto resize is enabled.
 &lt;p&gt;&lt;b&gt;This property is obsolete.&lt;/b&gt; It is provided to keep old source working. We strongly advise against using it in new code.
 &lt;p&gt; If this property is set to TRUE then the combobox will resize itself
 whenever its contents change. The default is FALSE.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqcombobox.html#setAutoResize"&gt;setAutoResize&lt;/a&gt;() and get this property's value with &lt;a href="ntqcombobox.html#autoResize"&gt;autoResize&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setAutoResize"&gt;setAutoResize&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#autoResize"&gt;autoResize&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QComboBox::count</name>
-    <doc href="ntqcombobox.html#count-prop">
+    <name>TQComboBox::count</name>
+    <doc href="tqcombobox.html#count-prop">
 &lt;p&gt;This property holds the number of items in the combobox.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqcombobox.html#count"&gt;count&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqcombobox.html#count"&gt;count&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QComboBox::currentItem</name>
-    <doc href="ntqcombobox.html#currentItem-prop">
+    <name>TQComboBox::currentItem</name>
+    <doc href="tqcombobox.html#currentItem-prop">
 &lt;p&gt;This property holds the index of the current item in the combobox.
-&lt;p&gt;Note that the &lt;a href="ntqcombobox.html#activated"&gt;activated&lt;/a&gt;() and &lt;a href="ntqcombobox.html#highlighted"&gt;highlighted&lt;/a&gt;() signals are only
+&lt;p&gt;Note that the &lt;a href="tqcombobox.html#activated"&gt;activated&lt;/a&gt;() and &lt;a href="tqcombobox.html#highlighted"&gt;highlighted&lt;/a&gt;() signals are only
 emitted when the user changes the current item, not when it is
 changed programmatically.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqcombobox.html#setCurrentItem"&gt;setCurrentItem&lt;/a&gt;() and get this property's value with &lt;a href="ntqcombobox.html#currentItem"&gt;currentItem&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setCurrentItem"&gt;setCurrentItem&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#currentItem"&gt;currentItem&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QComboBox::currentText</name>
-    <doc href="ntqcombobox.html#currentText-prop">
+    <name>TQComboBox::currentText</name>
+    <doc href="tqcombobox.html#currentText-prop">
 &lt;p&gt;This property holds the text of the combobox's current item.
 &lt;p&gt;
-&lt;p&gt;Set this property's value with &lt;a href="ntqcombobox.html#setCurrentText"&gt;setCurrentText&lt;/a&gt;() and get this property's value with &lt;a href="ntqcombobox.html#currentText"&gt;currentText&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setCurrentText"&gt;setCurrentText&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#currentText"&gt;currentText&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QComboBox::duplicatesEnabled</name>
-    <doc href="ntqcombobox.html#duplicatesEnabled-prop">
+    <name>TQComboBox::duplicatesEnabled</name>
+    <doc href="tqcombobox.html#duplicatesEnabled-prop">
 &lt;p&gt;This property holds whether duplicates are allowed.
 &lt;p&gt;If the combobox is editable and the user enters some text in the
-combobox's lineedit and presses Enter (and the &lt;a href="ntqcombobox.html#insertionPolicy"&gt;insertionPolicy&lt;/a&gt;()
-is not &lt;a href="ntqcombobox.html#Policy-enum"&gt;NoInsertion&lt;/a&gt;), then what happens is this:
+combobox's lineedit and presses Enter (and the &lt;a href="tqcombobox.html#insertionPolicy"&gt;insertionPolicy&lt;/a&gt;()
+is not &lt;a href="tqcombobox.html#Policy-enum"&gt;NoInsertion&lt;/a&gt;), then what happens is this:
 &lt;ul&gt;
 &lt;li&gt; If the text is not already in the list, the text is inserted.
 &lt;li&gt; If the text is in the list and this property is TRUE (the
@@ -413,53 +413,53 @@ is &lt;em&gt;not&lt;/em&gt; inserted; instead the item which has matching text b
 the current item.
 &lt;/ul&gt;
 &lt;p&gt; This property only affects user-interaction. You can use
-&lt;a href="ntqcombobox.html#insertItem"&gt;insertItem&lt;/a&gt;() to insert duplicates if you wish regardless of this
+&lt;a href="tqcombobox.html#insertItem"&gt;insertItem&lt;/a&gt;() to insert duplicates if you wish regardless of this
 setting.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqcombobox.html#setDuplicatesEnabled"&gt;setDuplicatesEnabled&lt;/a&gt;() and get this property's value with &lt;a href="ntqcombobox.html#duplicatesEnabled"&gt;duplicatesEnabled&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setDuplicatesEnabled"&gt;setDuplicatesEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#duplicatesEnabled"&gt;duplicatesEnabled&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QComboBox::editable</name>
-    <doc href="ntqcombobox.html#editable-prop">
+    <name>TQComboBox::editable</name>
+    <doc href="tqcombobox.html#editable-prop">
 &lt;p&gt;This property holds whether the combobox is editable.
 &lt;p&gt;This property's default is FALSE. Note that the combobox will be
 cleared if this property is set to TRUE for a 1.x &lt;a href="motif-extension.html#Motif"&gt;Motif&lt;/a&gt; style
-combobox. To avoid this, use &lt;a href="ntqcombobox.html#setEditable"&gt;setEditable&lt;/a&gt;() before inserting any
+combobox. To avoid this, use &lt;a href="tqcombobox.html#setEditable"&gt;setEditable&lt;/a&gt;() before inserting any
 items. Also note that the 1.x version of Motif didn't have any
 editable comboboxes, so the combobox will change it's appearance
 to a 2.0 style Motif combobox is it is set to be editable.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqcombobox.html#setEditable"&gt;setEditable&lt;/a&gt;() and get this property's value with &lt;a href="ntqcombobox.html#editable"&gt;editable&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setEditable"&gt;setEditable&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#editable"&gt;editable&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QComboBox::insertionPolicy</name>
-    <doc href="ntqcombobox.html#insertionPolicy-prop">
+    <name>TQComboBox::insertionPolicy</name>
+    <doc href="tqcombobox.html#insertionPolicy-prop">
 &lt;p&gt;This property holds the position of the items inserted by the user.
-&lt;p&gt;The default insertion policy is &lt;a href="ntqcombobox.html#Policy-enum"&gt;AtBottom&lt;/a&gt;. See &lt;a href="ntqcombobox.html#Policy-enum"&gt;Policy&lt;/a&gt;.
+&lt;p&gt;The default insertion policy is &lt;a href="tqcombobox.html#Policy-enum"&gt;AtBottom&lt;/a&gt;. See &lt;a href="tqcombobox.html#Policy-enum"&gt;Policy&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqcombobox.html#setInsertionPolicy"&gt;setInsertionPolicy&lt;/a&gt;() and get this property's value with &lt;a href="ntqcombobox.html#insertionPolicy"&gt;insertionPolicy&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setInsertionPolicy"&gt;setInsertionPolicy&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#insertionPolicy"&gt;insertionPolicy&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QComboBox::maxCount</name>
-    <doc href="ntqcombobox.html#maxCount-prop">
+    <name>TQComboBox::maxCount</name>
+    <doc href="tqcombobox.html#maxCount-prop">
 &lt;p&gt;This property holds the maximum number of items allowed in the combobox.
 &lt;p&gt;
-&lt;p&gt;Set this property's value with &lt;a href="ntqcombobox.html#setMaxCount"&gt;setMaxCount&lt;/a&gt;() and get this property's value with &lt;a href="ntqcombobox.html#maxCount"&gt;maxCount&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setMaxCount"&gt;setMaxCount&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#maxCount"&gt;maxCount&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QComboBox::sizeLimit</name>
-    <doc href="ntqcombobox.html#sizeLimit-prop">
+    <name>TQComboBox::sizeLimit</name>
+    <doc href="tqcombobox.html#sizeLimit-prop">
 &lt;p&gt;This property holds the maximum on-screen size of the combobox.
 &lt;p&gt;This property is ignored for both &lt;a href="motif-extension.html#Motif"&gt;Motif&lt;/a&gt; 1.x style and non-editable
 comboboxes in Mac style. The default limit is ten
 lines. If the number of items in the combobox is or grows larger
 than lines, a scrollbar is added.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqcombobox.html#setSizeLimit"&gt;setSizeLimit&lt;/a&gt;() and get this property's value with &lt;a href="ntqcombobox.html#sizeLimit"&gt;sizeLimit&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setSizeLimit"&gt;setSizeLimit&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#sizeLimit"&gt;sizeLimit&lt;/a&gt;().
 </doc>
 </property>
 <property>
@@ -841,136 +841,136 @@ date. The default minimum date is 1752-09-14.
 </doc>
 </property>
 <property>
-    <name>QDial::lineStep</name>
-    <doc href="ntqdial.html#lineStep-prop">
+    <name>TQDial::lineStep</name>
+    <doc href="tqdial.html#lineStep-prop">
 &lt;p&gt;This property holds the current line step.
 &lt;p&gt;setLineStep() calls the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function if the new
 line step is different from the previous setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;(), &lt;a href="ntqdial.html#pageStep-prop"&gt;pageStep&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;(), &lt;a href="tqdial.html#pageStep-prop"&gt;pageStep&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdial.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="ntqdial.html#lineStep"&gt;lineStep&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#lineStep"&gt;lineStep&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDial::maxValue</name>
-    <doc href="ntqdial.html#maxValue-prop">
+    <name>TQDial::maxValue</name>
+    <doc href="tqdial.html#maxValue-prop">
 &lt;p&gt;This property holds the current maximum value.
-&lt;p&gt;When setting this property, the &lt;a href="ntqdial.html#minValue-prop"&gt;QDial::minValue&lt;/a&gt; is adjusted if
+&lt;p&gt;When setting this property, the &lt;a href="tqdial.html#minValue-prop"&gt;TQDial::minValue&lt;/a&gt; is adjusted if
 necessary to ensure that the range remains valid.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdial.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqdial.html#maxValue"&gt;maxValue&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#maxValue"&gt;maxValue&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDial::minValue</name>
-    <doc href="ntqdial.html#minValue-prop">
+    <name>TQDial::minValue</name>
+    <doc href="tqdial.html#minValue-prop">
 &lt;p&gt;This property holds the current minimum value.
-&lt;p&gt;When setting this property, the &lt;a href="ntqdial.html#maxValue-prop"&gt;QDial::maxValue&lt;/a&gt; is adjusted if
+&lt;p&gt;When setting this property, the &lt;a href="tqdial.html#maxValue-prop"&gt;TQDial::maxValue&lt;/a&gt; is adjusted if
 necessary to ensure that the range remains valid.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdial.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqdial.html#minValue"&gt;minValue&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#minValue"&gt;minValue&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDial::notchSize</name>
-    <doc href="ntqdial.html#notchSize-prop">
+    <name>TQDial::notchSize</name>
+    <doc href="tqdial.html#notchSize-prop">
 &lt;p&gt;This property holds the current notch size.
 &lt;p&gt;The notch size is in range control units, not pixels, and if
-possible it is a multiple of &lt;a href="ntqdial.html#lineStep"&gt;lineStep&lt;/a&gt;() that results in an
-on-screen notch size near &lt;a href="ntqdial.html#notchTarget"&gt;notchTarget&lt;/a&gt;().
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdial.html#notchTarget-prop"&gt;notchTarget&lt;/a&gt; and &lt;a href="ntqdial.html#lineStep-prop"&gt;lineStep&lt;/a&gt;.
+possible it is a multiple of &lt;a href="tqdial.html#lineStep"&gt;lineStep&lt;/a&gt;() that results in an
+on-screen notch size near &lt;a href="tqdial.html#notchTarget"&gt;notchTarget&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdial.html#notchTarget-prop"&gt;notchTarget&lt;/a&gt; and &lt;a href="tqdial.html#lineStep-prop"&gt;lineStep&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqdial.html#notchSize"&gt;notchSize&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqdial.html#notchSize"&gt;notchSize&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDial::notchTarget</name>
-    <doc href="ntqdial.html#notchTarget-prop">
+    <name>TQDial::notchTarget</name>
+    <doc href="tqdial.html#notchTarget-prop">
 &lt;p&gt;This property holds the target number of pixels between notches.
-&lt;p&gt;The notch target is the number of pixels QDial attempts to put
+&lt;p&gt;The notch target is the number of pixels TQDial attempts to put
 between each notch.
 &lt;p&gt; The actual size may differ from the target size.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdial.html#setNotchTarget"&gt;setNotchTarget&lt;/a&gt;() and get this property's value with &lt;a href="ntqdial.html#notchTarget"&gt;notchTarget&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setNotchTarget"&gt;setNotchTarget&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#notchTarget"&gt;notchTarget&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDial::notchesVisible</name>
-    <doc href="ntqdial.html#notchesVisible-prop">
+    <name>TQDial::notchesVisible</name>
+    <doc href="tqdial.html#notchesVisible-prop">
 &lt;p&gt;This property holds whether the notches are shown.
 &lt;p&gt;If TRUE, the notches are shown. If FALSE (the default) notches are
 not shown.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdial.html#setNotchesVisible"&gt;setNotchesVisible&lt;/a&gt;() and get this property's value with &lt;a href="ntqdial.html#notchesVisible"&gt;notchesVisible&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setNotchesVisible"&gt;setNotchesVisible&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#notchesVisible"&gt;notchesVisible&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDial::pageStep</name>
-    <doc href="ntqdial.html#pageStep-prop">
+    <name>TQDial::pageStep</name>
+    <doc href="tqdial.html#pageStep-prop">
 &lt;p&gt;This property holds the current page step.
 &lt;p&gt;setPageStep() calls the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function if the new
 page step is different from the previous setting.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdial.html#setPageStep"&gt;setPageStep&lt;/a&gt;() and get this property's value with &lt;a href="ntqdial.html#pageStep"&gt;pageStep&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setPageStep"&gt;setPageStep&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#pageStep"&gt;pageStep&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDial::tracking</name>
-    <doc href="ntqdial.html#tracking-prop">
+    <name>TQDial::tracking</name>
+    <doc href="tqdial.html#tracking-prop">
 &lt;p&gt;This property holds whether tracking is enabled.
 &lt;p&gt;If TRUE (the default), tracking is enabled. This means that the
 arrow can be moved using the mouse; otherwise the arrow cannot be
 moved with the mouse.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdial.html#setTracking"&gt;setTracking&lt;/a&gt;() and get this property's value with &lt;a href="ntqdial.html#tracking"&gt;tracking&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setTracking"&gt;setTracking&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#tracking"&gt;tracking&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDial::value</name>
-    <doc href="ntqdial.html#value-prop">
+    <name>TQDial::value</name>
+    <doc href="tqdial.html#value-prop">
 &lt;p&gt;This property holds the current dial value.
 &lt;p&gt;This is guaranteed to be within the range
-&lt;a href="ntqdial.html#minValue-prop"&gt;QDial::minValue&lt;/a&gt;..&lt;a href="ntqdial.html#maxValue-prop"&gt;QDial::maxValue&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdial.html#minValue-prop"&gt;minValue&lt;/a&gt; and &lt;a href="ntqdial.html#maxValue-prop"&gt;maxValue&lt;/a&gt;.
+&lt;a href="tqdial.html#minValue-prop"&gt;TQDial::minValue&lt;/a&gt;..&lt;a href="tqdial.html#maxValue-prop"&gt;TQDial::maxValue&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdial.html#minValue-prop"&gt;minValue&lt;/a&gt; and &lt;a href="tqdial.html#maxValue-prop"&gt;maxValue&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdial.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqdial.html#value"&gt;value&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#value"&gt;value&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDial::wrapping</name>
-    <doc href="ntqdial.html#wrapping-prop">
+    <name>TQDial::wrapping</name>
+    <doc href="tqdial.html#wrapping-prop">
 &lt;p&gt;This property holds whether wrapping is enabled.
 &lt;p&gt;If TRUE, wrapping is enabled. This means that the arrow can be
 turned around 360°. Otherwise there is some space at the bottom of
 the dial which is skipped by the arrow.
 &lt;p&gt; This property's default is FALSE.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdial.html#setWrapping"&gt;setWrapping&lt;/a&gt;() and get this property's value with &lt;a href="ntqdial.html#wrapping"&gt;wrapping&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setWrapping"&gt;setWrapping&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#wrapping"&gt;wrapping&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDialog::modal</name>
-    <doc href="ntqdialog.html#modal-prop"> &lt;p&gt;This property holds whether &lt;a href="ntqdialog.html#show"&gt;show&lt;/a&gt;() should pop up the dialog as modal or modeless.
+    <name>TQDialog::modal</name>
+    <doc href="tqdialog.html#modal-prop"> &lt;p&gt;This property holds whether &lt;a href="tqdialog.html#show"&gt;show&lt;/a&gt;() should pop up the dialog as modal or modeless.
 &lt;p&gt;By default, this property is false and show() pops up the dialog as
 modeless.
-&lt;p&gt; &lt;a href="ntqdialog.html#exec"&gt;exec&lt;/a&gt;() ignores the value of this property and always pops up the
+&lt;p&gt; &lt;a href="tqdialog.html#exec"&gt;exec&lt;/a&gt;() ignores the value of this property and always pops up the
 dialog as modal.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqdialog.html#show"&gt;show&lt;/a&gt;() and &lt;a href="ntqdialog.html#exec"&gt;exec&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqdialog.html#show"&gt;show&lt;/a&gt;() and &lt;a href="tqdialog.html#exec"&gt;exec&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdialog.html#setModal"&gt;setModal&lt;/a&gt;() and get this property's value with &lt;a href="ntqdialog.html#isModal"&gt;isModal&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdialog.html#setModal"&gt;setModal&lt;/a&gt;() and get this property's value with &lt;a href="tqdialog.html#isModal"&gt;isModal&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QDialog::sizeGripEnabled</name>
-    <doc href="ntqdialog.html#sizeGripEnabled-prop">
+    <name>TQDialog::sizeGripEnabled</name>
+    <doc href="tqdialog.html#sizeGripEnabled-prop">
 &lt;p&gt;This property holds whether the size grip is enabled.
 &lt;p&gt;A &lt;a href="tqsizegrip.html"&gt;TQSizeGrip&lt;/a&gt; is placed in the bottom right corner of the dialog when this
 property is enabled. By default, the size grip is disabled.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqdialog.html#setSizeGripEnabled"&gt;setSizeGripEnabled&lt;/a&gt;() and get this property's value with &lt;a href="ntqdialog.html#isSizeGripEnabled"&gt;isSizeGripEnabled&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqdialog.html#setSizeGripEnabled"&gt;setSizeGripEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqdialog.html#isSizeGripEnabled"&gt;isSizeGripEnabled&lt;/a&gt;().
 </doc>
 </property>
 <property>
@@ -1751,8 +1751,8 @@ tooltip; see &lt;a href="tqiconview.html#setShowToolTips"&gt;setShowToolTips&lt;
 </doc>
 </property>
 <property>
-    <name>QLCDNumber::intValue</name>
-    <doc href="ntqlcdnumber.html#intValue-prop">
+    <name>TQLCDNumber::intValue</name>
+    <doc href="tqlcdnumber.html#intValue-prop">
 &lt;p&gt;This property holds the displayed value rounded to the nearest integer.
 &lt;p&gt;This property corresponds to the nearest integer to the current
 value displayed by the LCDNumber. This is the value used for
@@ -1760,77 +1760,77 @@ hexadecimal, octal and binary modes.
 &lt;p&gt; If the displayed value is not a number, the property has a value
 of 0.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlcdnumber.html#display"&gt;display&lt;/a&gt;() and get this property's value with &lt;a href="ntqlcdnumber.html#intValue"&gt;intValue&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlcdnumber.html#display"&gt;display&lt;/a&gt;() and get this property's value with &lt;a href="tqlcdnumber.html#intValue"&gt;intValue&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLCDNumber::mode</name>
-    <doc href="ntqlcdnumber.html#mode-prop">
+    <name>TQLCDNumber::mode</name>
+    <doc href="tqlcdnumber.html#mode-prop">
 &lt;p&gt;This property holds the current display mode (number base).
-&lt;p&gt;Corresponds to the current display mode, which is one of &lt;a href="ntqlcdnumber.html#Mode-enum"&gt;BIN&lt;/a&gt;,
-&lt;a href="ntqlcdnumber.html#Mode-enum"&gt;OCT&lt;/a&gt;, &lt;a href="ntqlcdnumber.html#Mode-enum"&gt;DEC&lt;/a&gt; (the default) and &lt;a href="ntqlcdnumber.html#Mode-enum"&gt;HEX&lt;/a&gt;. &lt;a href="ntqlcdnumber.html#Mode-enum"&gt;DEC&lt;/a&gt; mode can display
+&lt;p&gt;Corresponds to the current display mode, which is one of &lt;a href="tqlcdnumber.html#Mode-enum"&gt;BIN&lt;/a&gt;,
+&lt;a href="tqlcdnumber.html#Mode-enum"&gt;OCT&lt;/a&gt;, &lt;a href="tqlcdnumber.html#Mode-enum"&gt;DEC&lt;/a&gt; (the default) and &lt;a href="tqlcdnumber.html#Mode-enum"&gt;HEX&lt;/a&gt;. &lt;a href="tqlcdnumber.html#Mode-enum"&gt;DEC&lt;/a&gt; mode can display
 floating point values, the other modes display the integer
 equivalent.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlcdnumber.html#smallDecimalPoint-prop"&gt;smallDecimalPoint&lt;/a&gt;, &lt;a href="ntqlcdnumber.html#setHexMode"&gt;setHexMode&lt;/a&gt;(), &lt;a href="ntqlcdnumber.html#setDecMode"&gt;setDecMode&lt;/a&gt;(), &lt;a href="ntqlcdnumber.html#setOctMode"&gt;setOctMode&lt;/a&gt;(), and &lt;a href="ntqlcdnumber.html#setBinMode"&gt;setBinMode&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlcdnumber.html#smallDecimalPoint-prop"&gt;smallDecimalPoint&lt;/a&gt;, &lt;a href="tqlcdnumber.html#setHexMode"&gt;setHexMode&lt;/a&gt;(), &lt;a href="tqlcdnumber.html#setDecMode"&gt;setDecMode&lt;/a&gt;(), &lt;a href="tqlcdnumber.html#setOctMode"&gt;setOctMode&lt;/a&gt;(), and &lt;a href="tqlcdnumber.html#setBinMode"&gt;setBinMode&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlcdnumber.html#setMode"&gt;setMode&lt;/a&gt;() and get this property's value with &lt;a href="ntqlcdnumber.html#mode"&gt;mode&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlcdnumber.html#setMode"&gt;setMode&lt;/a&gt;() and get this property's value with &lt;a href="tqlcdnumber.html#mode"&gt;mode&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLCDNumber::numDigits</name>
-    <doc href="ntqlcdnumber.html#numDigits-prop">
+    <name>TQLCDNumber::numDigits</name>
+    <doc href="tqlcdnumber.html#numDigits-prop">
 &lt;p&gt;This property holds the current number of digits displayed.
-&lt;p&gt;Corresponds to the current number of digits. If &lt;a href="ntqlcdnumber.html#smallDecimalPoint-prop"&gt;QLCDNumber::smallDecimalPoint&lt;/a&gt; is FALSE, the decimal point occupies
+&lt;p&gt;Corresponds to the current number of digits. If &lt;a href="tqlcdnumber.html#smallDecimalPoint-prop"&gt;TQLCDNumber::smallDecimalPoint&lt;/a&gt; is FALSE, the decimal point occupies
 one digit position.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlcdnumber.html#smallDecimalPoint-prop"&gt;smallDecimalPoint&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlcdnumber.html#smallDecimalPoint-prop"&gt;smallDecimalPoint&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlcdnumber.html#setNumDigits"&gt;setNumDigits&lt;/a&gt;() and get this property's value with &lt;a href="ntqlcdnumber.html#numDigits"&gt;numDigits&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlcdnumber.html#setNumDigits"&gt;setNumDigits&lt;/a&gt;() and get this property's value with &lt;a href="tqlcdnumber.html#numDigits"&gt;numDigits&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLCDNumber::segmentStyle</name>
-    <doc href="ntqlcdnumber.html#segmentStyle-prop">
+    <name>TQLCDNumber::segmentStyle</name>
+    <doc href="tqlcdnumber.html#segmentStyle-prop">
 &lt;p&gt;This property holds the style of the LCDNumber.
 &lt;p&gt;&lt;center&gt;&lt;table cellpadding="4" cellspacing="2" border="0"&gt;
 &lt;tr bgcolor="#a2c511"&gt; &lt;th valign="top"&gt;Style &lt;th valign="top"&gt;Result
-&lt;tr bgcolor="#f0f0f0"&gt; &lt;td valign="top"&gt;&lt;a href="ntqlcdnumber.html#SegmentStyle-enum"&gt;Outline&lt;/a&gt;
+&lt;tr bgcolor="#f0f0f0"&gt; &lt;td valign="top"&gt;&lt;a href="tqlcdnumber.html#SegmentStyle-enum"&gt;Outline&lt;/a&gt;
 &lt;td valign="top"&gt;Produces raised segments filled with the background color
 (this is the default).
-&lt;tr bgcolor="#d0d0d0"&gt; &lt;td valign="top"&gt;&lt;a href="ntqlcdnumber.html#SegmentStyle-enum"&gt;Filled&lt;/a&gt;
+&lt;tr bgcolor="#d0d0d0"&gt; &lt;td valign="top"&gt;&lt;a href="tqlcdnumber.html#SegmentStyle-enum"&gt;Filled&lt;/a&gt;
 &lt;td valign="top"&gt;Produces raised segments filled with the foreground color.
-&lt;tr bgcolor="#f0f0f0"&gt; &lt;td valign="top"&gt;&lt;a href="ntqlcdnumber.html#SegmentStyle-enum"&gt;Flat&lt;/a&gt;
+&lt;tr bgcolor="#f0f0f0"&gt; &lt;td valign="top"&gt;&lt;a href="tqlcdnumber.html#SegmentStyle-enum"&gt;Flat&lt;/a&gt;
 &lt;td valign="top"&gt;Produces flat segments filled with the foreground color.
 &lt;/table&gt;&lt;/center&gt;
-&lt;p&gt; &lt;a href="ntqlcdnumber.html#SegmentStyle-enum"&gt;Outline&lt;/a&gt; and &lt;a href="ntqlcdnumber.html#SegmentStyle-enum"&gt;Filled&lt;/a&gt; will additionally use
+&lt;p&gt; &lt;a href="tqlcdnumber.html#SegmentStyle-enum"&gt;Outline&lt;/a&gt; and &lt;a href="tqlcdnumber.html#SegmentStyle-enum"&gt;Filled&lt;/a&gt; will additionally use
 &lt;a href="tqcolorgroup.html#light"&gt;TQColorGroup::light&lt;/a&gt;() and &lt;a href="tqcolorgroup.html#dark"&gt;TQColorGroup::dark&lt;/a&gt;() for shadow effects.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlcdnumber.html#setSegmentStyle"&gt;setSegmentStyle&lt;/a&gt;() and get this property's value with &lt;a href="ntqlcdnumber.html#segmentStyle"&gt;segmentStyle&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlcdnumber.html#setSegmentStyle"&gt;setSegmentStyle&lt;/a&gt;() and get this property's value with &lt;a href="tqlcdnumber.html#segmentStyle"&gt;segmentStyle&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLCDNumber::smallDecimalPoint</name>
-    <doc href="ntqlcdnumber.html#smallDecimalPoint-prop">
+    <name>TQLCDNumber::smallDecimalPoint</name>
+    <doc href="tqlcdnumber.html#smallDecimalPoint-prop">
 &lt;p&gt;This property holds the style of the decimal point.
 &lt;p&gt;If TRUE the decimal point is drawn between two digit positions.
 Otherwise it occupies a digit position of its own, i.e. is drawn
 in a digit position. The default is FALSE.
 &lt;p&gt; The inter-digit space is made slightly wider when the decimal
 point is drawn between the digits.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlcdnumber.html#mode-prop"&gt;mode&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlcdnumber.html#mode-prop"&gt;mode&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlcdnumber.html#setSmallDecimalPoint"&gt;setSmallDecimalPoint&lt;/a&gt;() and get this property's value with &lt;a href="ntqlcdnumber.html#smallDecimalPoint"&gt;smallDecimalPoint&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlcdnumber.html#setSmallDecimalPoint"&gt;setSmallDecimalPoint&lt;/a&gt;() and get this property's value with &lt;a href="tqlcdnumber.html#smallDecimalPoint"&gt;smallDecimalPoint&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLCDNumber::value</name>
-    <doc href="ntqlcdnumber.html#value-prop">
+    <name>TQLCDNumber::value</name>
+    <doc href="tqlcdnumber.html#value-prop">
 &lt;p&gt;This property holds the displayed value.
 &lt;p&gt;This property corresponds to the current value displayed by the
 LCDNumber.
 &lt;p&gt; If the displayed value is not a number, the property has a value
 of 0.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlcdnumber.html#display"&gt;display&lt;/a&gt;() and get this property's value with &lt;a href="ntqlcdnumber.html#value"&gt;value&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlcdnumber.html#display"&gt;display&lt;/a&gt;() and get this property's value with &lt;a href="tqlcdnumber.html#value"&gt;value&lt;/a&gt;().
 </doc>
 </property>
 <property>
@@ -1963,108 +1963,108 @@ should not override the widget's spacing.
 </doc>
 </property>
 <property>
-    <name>QLineEdit::acceptableInput</name>
-    <doc href="ntqlineedit.html#acceptableInput-prop">
+    <name>TQLineEdit::acceptableInput</name>
+    <doc href="tqlineedit.html#acceptableInput-prop">
 &lt;p&gt;This property holds whether the input satisfies the inputMask and the validator.
-&lt;p&gt;Get this property's value with &lt;a href="ntqlineedit.html#hasAcceptableInput"&gt;hasAcceptableInput&lt;/a&gt;().
-&lt;p&gt;&lt;p&gt;See also &lt;a href="ntqlineedit.html#inputMask-prop"&gt;inputMask&lt;/a&gt; and &lt;a href="ntqlineedit.html#setValidator"&gt;setValidator&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqlineedit.html#hasAcceptableInput"&gt;hasAcceptableInput&lt;/a&gt;().
+&lt;p&gt;&lt;p&gt;See also &lt;a href="tqlineedit.html#inputMask-prop"&gt;inputMask&lt;/a&gt; and &lt;a href="tqlineedit.html#setValidator"&gt;setValidator&lt;/a&gt;().
 
 </doc>
 </property>
 <property>
-    <name>QLineEdit::alignment</name>
-    <doc href="ntqlineedit.html#alignment-prop">
+    <name>TQLineEdit::alignment</name>
+    <doc href="tqlineedit.html#alignment-prop">
 &lt;p&gt;This property holds the alignment of the line edit.
 &lt;p&gt;Possible Values are &lt;a href="ntqt.html#AlignmentFlags-enum"&gt;TQt::AlignAuto&lt;/a&gt;, &lt;a href="ntqt.html#AlignmentFlags-enum"&gt;TQt::AlignLeft&lt;/a&gt;, &lt;a href="ntqt.html#AlignmentFlags-enum"&gt;TQt::AlignRight&lt;/a&gt; and &lt;a href="ntqt.html#AlignmentFlags-enum"&gt;TQt::AlignHCenter&lt;/a&gt;.
 &lt;p&gt; Attempting to set the alignment to an illegal flag combination
 does nothing.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqt.html#AlignmentFlags-enum"&gt;TQt::AlignmentFlags&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setAlignment"&gt;setAlignment&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#alignment"&gt;alignment&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlineedit.html#setAlignment"&gt;setAlignment&lt;/a&gt;() and get this property's value with &lt;a href="tqlineedit.html#alignment"&gt;alignment&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::cursorPosition</name>
-    <doc href="ntqlineedit.html#cursorPosition-prop">
+    <name>TQLineEdit::cursorPosition</name>
+    <doc href="tqlineedit.html#cursorPosition-prop">
 &lt;p&gt;This property holds the current cursor position for this line edit.
 &lt;p&gt;Setting the cursor position causes a repaint when appropriate.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setCursorPosition"&gt;setCursorPosition&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#cursorPosition"&gt;cursorPosition&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlineedit.html#setCursorPosition"&gt;setCursorPosition&lt;/a&gt;() and get this property's value with &lt;a href="tqlineedit.html#cursorPosition"&gt;cursorPosition&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::displayText</name>
-    <doc href="ntqlineedit.html#displayText-prop">
+    <name>TQLineEdit::displayText</name>
+    <doc href="tqlineedit.html#displayText-prop">
 &lt;p&gt;This property holds the displayed text.
-&lt;p&gt;If &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;EchoMode&lt;/a&gt; is &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;Normal&lt;/a&gt; this returns the same as &lt;a href="ntqlineedit.html#text"&gt;text&lt;/a&gt;(); if
-&lt;a href="ntqlineedit.html#EchoMode-enum"&gt;EchoMode&lt;/a&gt; is &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;Password&lt;/a&gt; it returns a string of asterisks
-text().length() characters long, e.g. "******"; if &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;EchoMode&lt;/a&gt; is
-&lt;a href="ntqlineedit.html#EchoMode-enum"&gt;NoEcho&lt;/a&gt; returns an empty string, "".
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlineedit.html#echoMode-prop"&gt;echoMode&lt;/a&gt;, &lt;a href="ntqlineedit.html#text-prop"&gt;text&lt;/a&gt;, and &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;EchoMode&lt;/a&gt;.
+&lt;p&gt;If &lt;a href="tqlineedit.html#EchoMode-enum"&gt;EchoMode&lt;/a&gt; is &lt;a href="tqlineedit.html#EchoMode-enum"&gt;Normal&lt;/a&gt; this returns the same as &lt;a href="tqlineedit.html#text"&gt;text&lt;/a&gt;(); if
+&lt;a href="tqlineedit.html#EchoMode-enum"&gt;EchoMode&lt;/a&gt; is &lt;a href="tqlineedit.html#EchoMode-enum"&gt;Password&lt;/a&gt; it returns a string of asterisks
+text().length() characters long, e.g. "******"; if &lt;a href="tqlineedit.html#EchoMode-enum"&gt;EchoMode&lt;/a&gt; is
+&lt;a href="tqlineedit.html#EchoMode-enum"&gt;NoEcho&lt;/a&gt; returns an empty string, "".
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlineedit.html#echoMode-prop"&gt;echoMode&lt;/a&gt;, &lt;a href="tqlineedit.html#text-prop"&gt;text&lt;/a&gt;, and &lt;a href="tqlineedit.html#EchoMode-enum"&gt;EchoMode&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqlineedit.html#displayText"&gt;displayText&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqlineedit.html#displayText"&gt;displayText&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::dragEnabled</name>
-    <doc href="ntqlineedit.html#dragEnabled-prop">
+    <name>TQLineEdit::dragEnabled</name>
+    <doc href="tqlineedit.html#dragEnabled-prop">
 &lt;p&gt;This property holds whether the lineedit starts a drag if the user presses and moves the mouse on some selected text.
 &lt;p&gt;
-&lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setDragEnabled"&gt;setDragEnabled&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#dragEnabled"&gt;dragEnabled&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlineedit.html#setDragEnabled"&gt;setDragEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqlineedit.html#dragEnabled"&gt;dragEnabled&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::echoMode</name>
-    <doc href="ntqlineedit.html#echoMode-prop">
+    <name>TQLineEdit::echoMode</name>
+    <doc href="tqlineedit.html#echoMode-prop">
 &lt;p&gt;This property holds the line edit's echo mode.
-&lt;p&gt;The initial setting is &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;Normal&lt;/a&gt;, but QLineEdit also supports &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;NoEcho&lt;/a&gt; and &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;Password&lt;/a&gt; modes.
+&lt;p&gt;The initial setting is &lt;a href="tqlineedit.html#EchoMode-enum"&gt;Normal&lt;/a&gt;, but TQLineEdit also supports &lt;a href="tqlineedit.html#EchoMode-enum"&gt;NoEcho&lt;/a&gt; and &lt;a href="tqlineedit.html#EchoMode-enum"&gt;Password&lt;/a&gt; modes.
 &lt;p&gt; The widget's display and the ability to copy or drag the text is
 affected by this setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;EchoMode&lt;/a&gt; and &lt;a href="ntqlineedit.html#displayText-prop"&gt;displayText&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlineedit.html#EchoMode-enum"&gt;EchoMode&lt;/a&gt; and &lt;a href="tqlineedit.html#displayText-prop"&gt;displayText&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setEchoMode"&gt;setEchoMode&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#echoMode"&gt;echoMode&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlineedit.html#setEchoMode"&gt;setEchoMode&lt;/a&gt;() and get this property's value with &lt;a href="tqlineedit.html#echoMode"&gt;echoMode&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::edited</name>
-    <doc href="ntqlineedit.html#edited-prop">
+    <name>TQLineEdit::edited</name>
+    <doc href="tqlineedit.html#edited-prop">
 &lt;b&gt;This function is obsolete.&lt;/b&gt; It is provided to keep old source working. We strongly advise against using it in new code.
 &lt;p&gt; &lt;p&gt;This property holds whether the line edit has been edited. Use modified instead.
 &lt;p&gt;
-&lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setEdited"&gt;setEdited&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#edited"&gt;edited&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlineedit.html#setEdited"&gt;setEdited&lt;/a&gt;() and get this property's value with &lt;a href="tqlineedit.html#edited"&gt;edited&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::frame</name>
-    <doc href="ntqlineedit.html#frame-prop">
+    <name>TQLineEdit::frame</name>
+    <doc href="tqlineedit.html#frame-prop">
 &lt;p&gt;This property holds whether the line edit draws itself with a frame.
 &lt;p&gt;If enabled (the default) the line edit draws itself inside a
 two-pixel frame, otherwise the line edit draws itself without any
 frame.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setFrame"&gt;setFrame&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#frame"&gt;frame&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlineedit.html#setFrame"&gt;setFrame&lt;/a&gt;() and get this property's value with &lt;a href="tqlineedit.html#frame"&gt;frame&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::hasSelectedText</name>
-    <doc href="ntqlineedit.html#hasSelectedText-prop">
+    <name>TQLineEdit::hasSelectedText</name>
+    <doc href="tqlineedit.html#hasSelectedText-prop">
 &lt;p&gt;This property holds whether there is any text selected.
 &lt;p&gt;hasSelectedText() returns TRUE if some or all of the text has been
 selected by the user; otherwise returns FALSE.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlineedit.html#selectedText-prop"&gt;selectedText&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlineedit.html#selectedText-prop"&gt;selectedText&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqlineedit.html#hasSelectedText"&gt;hasSelectedText&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqlineedit.html#hasSelectedText"&gt;hasSelectedText&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::inputMask</name>
-    <doc href="ntqlineedit.html#inputMask-prop">
+    <name>TQLineEdit::inputMask</name>
+    <doc href="tqlineedit.html#inputMask-prop">
 &lt;p&gt;This property holds the validation input mask.
-&lt;p&gt;If no mask is set, &lt;a href="ntqlineedit.html#inputMask"&gt;inputMask&lt;/a&gt;() returns &lt;a href="tqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
-&lt;p&gt; Sets the QLineEdit's validation mask. Validators can be used
-instead of, or in conjunction with masks; see &lt;a href="ntqlineedit.html#setValidator"&gt;setValidator&lt;/a&gt;().
-&lt;p&gt; Unset the mask and return to normal QLineEdit operation by passing
-an empty string ("") or just calling &lt;a href="ntqlineedit.html#setInputMask"&gt;setInputMask&lt;/a&gt;() with no
+&lt;p&gt;If no mask is set, &lt;a href="tqlineedit.html#inputMask"&gt;inputMask&lt;/a&gt;() returns &lt;a href="tqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
+&lt;p&gt; Sets the TQLineEdit's validation mask. Validators can be used
+instead of, or in conjunction with masks; see &lt;a href="tqlineedit.html#setValidator"&gt;setValidator&lt;/a&gt;().
+&lt;p&gt; Unset the mask and return to normal TQLineEdit operation by passing
+an empty string ("") or just calling &lt;a href="tqlineedit.html#setInputMask"&gt;setInputMask&lt;/a&gt;() with no
 arguments.
 &lt;p&gt; The mask format understands these mask characters:
 &lt;center&gt;&lt;table cellpadding="4" cellspacing="2" border="0"&gt;
@@ -2101,15 +2101,15 @@ blanks are &lt;tt&gt;-&lt;/tt&gt; and all (alphabetic) characters are converted 
 uppercase.
 &lt;/table&gt;&lt;/center&gt;
 &lt;p&gt; To get range control (e.g. for an IP address) use masks together
-with &lt;a href="ntqlineedit.html#setValidator"&gt;validators&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlineedit.html#maxLength-prop"&gt;maxLength&lt;/a&gt;.
+with &lt;a href="tqlineedit.html#setValidator"&gt;validators&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlineedit.html#maxLength-prop"&gt;maxLength&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setInputMask"&gt;setInputMask&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#inputMask"&gt;inputMask&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlineedit.html#setInputMask"&gt;setInputMask&lt;/a&gt;() and get this property's value with &lt;a href="tqlineedit.html#inputMask"&gt;inputMask&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::maxLength</name>
-    <doc href="ntqlineedit.html#maxLength-prop">
+    <name>TQLineEdit::maxLength</name>
+    <doc href="tqlineedit.html#maxLength-prop">
 &lt;p&gt;This property holds the maximum permitted length of the text.
 &lt;p&gt;If the text is too long, it is truncated at the limit.
 &lt;p&gt; If truncation occurs any selected text will be unselected, the
@@ -2117,16 +2117,16 @@ cursor position is set to 0 and the first part of the string is
 shown.
 &lt;p&gt; If the line edit has an input mask, the mask defines the maximum
 string length.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlineedit.html#inputMask-prop"&gt;inputMask&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlineedit.html#inputMask-prop"&gt;inputMask&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setMaxLength"&gt;setMaxLength&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#maxLength"&gt;maxLength&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlineedit.html#setMaxLength"&gt;setMaxLength&lt;/a&gt;() and get this property's value with &lt;a href="tqlineedit.html#maxLength"&gt;maxLength&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::modified</name>
-    <doc href="ntqlineedit.html#modified-prop">
+    <name>TQLineEdit::modified</name>
+    <doc href="tqlineedit.html#modified-prop">
 &lt;p&gt;This property holds whether the line edit's contents has been modified by the user.
-&lt;p&gt;The modified flag is never read by QLineEdit; it has a default value
+&lt;p&gt;The modified flag is never read by TQLineEdit; it has a default value
 of FALSE and is changed to TRUE whenever the user changes the line
 edit's contents.
 &lt;p&gt; This is useful for things that need to provide a default value but
@@ -2135,64 +2135,64 @@ depends on other fields on the form). Start the line edit without
 the best default, and when the default is known, if modified()
 returns FALSE (the user hasn't entered any text), insert the
 default value.
-&lt;p&gt; Calling &lt;a href="ntqlineedit.html#clearModified"&gt;clearModified&lt;/a&gt;() or &lt;a href="ntqlineedit.html#setText"&gt;setText&lt;/a&gt;() resets the modified flag to
+&lt;p&gt; Calling &lt;a href="tqlineedit.html#clearModified"&gt;clearModified&lt;/a&gt;() or &lt;a href="tqlineedit.html#setText"&gt;setText&lt;/a&gt;() resets the modified flag to
 FALSE.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqlineedit.html#isModified"&gt;isModified&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqlineedit.html#isModified"&gt;isModified&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::readOnly</name>
-    <doc href="ntqlineedit.html#readOnly-prop">
+    <name>TQLineEdit::readOnly</name>
+    <doc href="tqlineedit.html#readOnly-prop">
 &lt;p&gt;This property holds whether the line edit is read only.
 &lt;p&gt;In read-only mode, the user can still copy the text to the
-clipboard or drag-and-drop the text (if &lt;a href="ntqlineedit.html#echoMode"&gt;echoMode&lt;/a&gt;() is &lt;a href="ntqlineedit.html#EchoMode-enum"&gt;Normal&lt;/a&gt;),
+clipboard or drag-and-drop the text (if &lt;a href="tqlineedit.html#echoMode"&gt;echoMode&lt;/a&gt;() is &lt;a href="tqlineedit.html#EchoMode-enum"&gt;Normal&lt;/a&gt;),
 but cannot edit it.
-&lt;p&gt; QLineEdit does not show a cursor in read-only mode.
+&lt;p&gt; TQLineEdit does not show a cursor in read-only mode.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setReadOnly"&gt;setReadOnly&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#isReadOnly"&gt;isReadOnly&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlineedit.html#setReadOnly"&gt;setReadOnly&lt;/a&gt;() and get this property's value with &lt;a href="tqlineedit.html#isReadOnly"&gt;isReadOnly&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::redoAvailable</name>
-    <doc href="ntqlineedit.html#redoAvailable-prop">
+    <name>TQLineEdit::redoAvailable</name>
+    <doc href="tqlineedit.html#redoAvailable-prop">
 &lt;p&gt;This property holds whether redo is available.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqlineedit.html#isRedoAvailable"&gt;isRedoAvailable&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqlineedit.html#isRedoAvailable"&gt;isRedoAvailable&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::selectedText</name>
-    <doc href="ntqlineedit.html#selectedText-prop">
+    <name>TQLineEdit::selectedText</name>
+    <doc href="tqlineedit.html#selectedText-prop">
 &lt;p&gt;This property holds the selected text.
 &lt;p&gt;If there is no selected text this property's value is
 &lt;a href="tqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlineedit.html#hasSelectedText-prop"&gt;hasSelectedText&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlineedit.html#hasSelectedText-prop"&gt;hasSelectedText&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqlineedit.html#selectedText"&gt;selectedText&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqlineedit.html#selectedText"&gt;selectedText&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::text</name>
-    <doc href="ntqlineedit.html#text-prop">
+    <name>TQLineEdit::text</name>
+    <doc href="tqlineedit.html#text-prop">
 &lt;p&gt;This property holds the line edit's text.
 &lt;p&gt;Note that setting this property clears the selection, clears the
 undo/redo history, moves the cursor to the end of the line and
-resets the &lt;a href="ntqlineedit.html#modified-prop"&gt;modified&lt;/a&gt; property to FALSE. The text is not
-validated when inserted with &lt;a href="ntqlineedit.html#setText"&gt;setText&lt;/a&gt;().
-&lt;p&gt; The text is truncated to &lt;a href="ntqlineedit.html#maxLength"&gt;maxLength&lt;/a&gt;() length.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlineedit.html#insert"&gt;insert&lt;/a&gt;().
+resets the &lt;a href="tqlineedit.html#modified-prop"&gt;modified&lt;/a&gt; property to FALSE. The text is not
+validated when inserted with &lt;a href="tqlineedit.html#setText"&gt;setText&lt;/a&gt;().
+&lt;p&gt; The text is truncated to &lt;a href="tqlineedit.html#maxLength"&gt;maxLength&lt;/a&gt;() length.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlineedit.html#insert"&gt;insert&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlineedit.html#setText"&gt;setText&lt;/a&gt;() and get this property's value with &lt;a href="ntqlineedit.html#text"&gt;text&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlineedit.html#setText"&gt;setText&lt;/a&gt;() and get this property's value with &lt;a href="tqlineedit.html#text"&gt;text&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLineEdit::undoAvailable</name>
-    <doc href="ntqlineedit.html#undoAvailable-prop">
+    <name>TQLineEdit::undoAvailable</name>
+    <doc href="tqlineedit.html#undoAvailable-prop">
 &lt;p&gt;This property holds whether undo is available.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqlineedit.html#isUndoAvailable"&gt;isUndoAvailable&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqlineedit.html#isUndoAvailable"&gt;isUndoAvailable&lt;/a&gt;().
 </doc>
 </property>
 <property>
@@ -2876,8 +2876,8 @@ don't use a QProgressDialog inside a &lt;a href="tqwidget.html#paintEvent"&gt;pa
 </doc>
 </property>
 <property>
-    <name>QPushButton::autoDefault</name>
-    <doc href="ntqpushbutton.html#autoDefault-prop">
+    <name>TQPushButton::autoDefault</name>
+    <doc href="tqpushbutton.html#autoDefault-prop">
 &lt;p&gt;This property holds whether the push button is the auto default button.
 &lt;p&gt;If this property is set to TRUE then the push button is the auto
 default button in a dialog.
@@ -2885,25 +2885,25 @@ default button in a dialog.
 around it, up to 3 pixels or more. TQt automatically keeps this
 space free around auto-default buttons, i.e. auto-default buttons
 may have a slightly larger size hint.
-&lt;p&gt; This property's default is TRUE for buttons that have a &lt;a href="ntqdialog.html"&gt;QDialog&lt;/a&gt;
+&lt;p&gt; This property's default is TRUE for buttons that have a &lt;a href="tqdialog.html"&gt;TQDialog&lt;/a&gt;
 parent; otherwise it defaults to FALSE.
-&lt;p&gt; See the &lt;a href="ntqpushbutton.html#default-prop"&gt;default&lt;/a&gt; property for details of how &lt;a href="ntqpushbutton.html#default-prop"&gt;default&lt;/a&gt; and
+&lt;p&gt; See the &lt;a href="tqpushbutton.html#default-prop"&gt;default&lt;/a&gt; property for details of how &lt;a href="tqpushbutton.html#default-prop"&gt;default&lt;/a&gt; and
 auto-default interact.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqpushbutton.html#setAutoDefault"&gt;setAutoDefault&lt;/a&gt;() and get this property's value with &lt;a href="ntqpushbutton.html#autoDefault"&gt;autoDefault&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqpushbutton.html#setAutoDefault"&gt;setAutoDefault&lt;/a&gt;() and get this property's value with &lt;a href="tqpushbutton.html#autoDefault"&gt;autoDefault&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QPushButton::default</name>
-    <doc href="ntqpushbutton.html#default-prop">
+    <name>TQPushButton::default</name>
+    <doc href="tqpushbutton.html#default-prop">
 &lt;p&gt;This property holds whether the push button is the default button.
 &lt;p&gt;If this property is set to TRUE then the push button will be
 pressed if the user presses the Enter (or Return) key in a dialog.
 &lt;p&gt; Regardless of focus, if the user presses Enter: If there is a
 default button the default button is pressed; otherwise, if
-there are one or more &lt;a href="ntqpushbutton.html#autoDefault-prop"&gt;autoDefault&lt;/a&gt; buttons the first &lt;a href="ntqpushbutton.html#autoDefault-prop"&gt;autoDefault&lt;/a&gt;
+there are one or more &lt;a href="tqpushbutton.html#autoDefault-prop"&gt;autoDefault&lt;/a&gt; buttons the first &lt;a href="tqpushbutton.html#autoDefault-prop"&gt;autoDefault&lt;/a&gt;
 button that is next in the tab order is pressed. If there are no
-default or &lt;a href="ntqpushbutton.html#autoDefault-prop"&gt;autoDefault&lt;/a&gt; buttons only pressing Space on a button
+default or &lt;a href="tqpushbutton.html#autoDefault-prop"&gt;autoDefault&lt;/a&gt; buttons only pressing Space on a button
 with focus, mouse clicking, or using an accelerator will press a
 button.
 &lt;p&gt; In a dialog, only one push button at a time can be the default
@@ -2914,389 +2914,389 @@ can always be clicked from the keyboard by pressing Enter (or
 Return) or the Spacebar when the button has focus.
 &lt;p&gt; This property's default is FALSE.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqpushbutton.html#setDefault"&gt;setDefault&lt;/a&gt;() and get this property's value with &lt;a href="ntqpushbutton.html#isDefault"&gt;isDefault&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqpushbutton.html#setDefault"&gt;setDefault&lt;/a&gt;() and get this property's value with &lt;a href="tqpushbutton.html#isDefault"&gt;isDefault&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QPushButton::flat</name>
-    <doc href="ntqpushbutton.html#flat-prop">
+    <name>TQPushButton::flat</name>
+    <doc href="tqpushbutton.html#flat-prop">
 &lt;p&gt;This property holds whether the border is disabled.
 &lt;p&gt;This property's default is FALSE.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqpushbutton.html#setFlat"&gt;setFlat&lt;/a&gt;() and get this property's value with &lt;a href="ntqpushbutton.html#isFlat"&gt;isFlat&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqpushbutton.html#setFlat"&gt;setFlat&lt;/a&gt;() and get this property's value with &lt;a href="tqpushbutton.html#isFlat"&gt;isFlat&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QPushButton::iconSet</name>
-    <doc href="ntqpushbutton.html#iconSet-prop">
+    <name>TQPushButton::iconSet</name>
+    <doc href="tqpushbutton.html#iconSet-prop">
 &lt;p&gt;This property holds the icon set on the push button.
 &lt;p&gt;This property will return 0 if the push button has no iconset.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqpushbutton.html#setIconSet"&gt;setIconSet&lt;/a&gt;() and get this property's value with &lt;a href="ntqpushbutton.html#iconSet"&gt;iconSet&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqpushbutton.html#setIconSet"&gt;setIconSet&lt;/a&gt;() and get this property's value with &lt;a href="tqpushbutton.html#iconSet"&gt;iconSet&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QPushButton::menuButton</name>
-    <doc href="ntqpushbutton.html#menuButton-prop"> &lt;p&gt;This property holds whether the push button has a menu button on it.
+    <name>TQPushButton::menuButton</name>
+    <doc href="tqpushbutton.html#menuButton-prop"> &lt;p&gt;This property holds whether the push button has a menu button on it.
 &lt;p&gt;&lt;b&gt;This property is obsolete.&lt;/b&gt; It is provided to keep old source working. We strongly advise against using it in new code.
 &lt;p&gt; If this property is set to TRUE, then a down arrow is drawn on the push
 button to indicate that a menu will pop up if the user clicks on the
 arrow.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqpushbutton.html#isMenuButton"&gt;isMenuButton&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqpushbutton.html#isMenuButton"&gt;isMenuButton&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QRadioButton::checked</name>
-    <doc href="ntqradiobutton.html#checked-prop">
+    <name>TQRadioButton::checked</name>
+    <doc href="tqradiobutton.html#checked-prop">
 &lt;p&gt;This property holds whether the radio button is checked.
 &lt;p&gt;This property will not effect any other radio buttons unless they
 have been placed in the same &lt;a href="ntqbuttongroup.html"&gt;QButtonGroup&lt;/a&gt;. The default value is
 FALSE (unchecked).
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqradiobutton.html#setChecked"&gt;setChecked&lt;/a&gt;() and get this property's value with &lt;a href="ntqradiobutton.html#isChecked"&gt;isChecked&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqradiobutton.html#setChecked"&gt;setChecked&lt;/a&gt;() and get this property's value with &lt;a href="tqradiobutton.html#isChecked"&gt;isChecked&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollBar::draggingSlider</name>
-    <doc href="ntqscrollbar.html#draggingSlider-prop">
+    <name>TQScrollBar::draggingSlider</name>
+    <doc href="tqscrollbar.html#draggingSlider-prop">
 &lt;p&gt;This property holds whether the user has clicked the mouse on the slider and is currently dragging it.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqscrollbar.html#draggingSlider"&gt;draggingSlider&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqscrollbar.html#draggingSlider"&gt;draggingSlider&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollBar::lineStep</name>
-    <doc href="ntqscrollbar.html#lineStep-prop">
+    <name>TQScrollBar::lineStep</name>
+    <doc href="tqscrollbar.html#lineStep-prop">
 &lt;p&gt;This property holds the line step.
 &lt;p&gt;When setting lineStep, the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
 called if the new line step is different from the previous
 setting.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;setSteps&lt;/a&gt;(), &lt;a href="ntqrangecontrol.html#pageStep"&gt;QRangeControl::pageStep&lt;/a&gt;(), and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollbar.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollbar.html#lineStep"&gt;lineStep&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#lineStep"&gt;lineStep&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollBar::maxValue</name>
-    <doc href="ntqscrollbar.html#maxValue-prop">
+    <name>TQScrollBar::maxValue</name>
+    <doc href="tqscrollbar.html#maxValue-prop">
 &lt;p&gt;This property holds the scroll bar's maximum value.
-&lt;p&gt;When setting this property, the &lt;a href="ntqscrollbar.html#minValue-prop"&gt;QScrollBar::minValue&lt;/a&gt; is
+&lt;p&gt;When setting this property, the &lt;a href="tqscrollbar.html#minValue-prop"&gt;TQScrollBar::minValue&lt;/a&gt; is
 adjusted if necessary to ensure that the range remains valid.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollbar.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollbar.html#maxValue"&gt;maxValue&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#maxValue"&gt;maxValue&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollBar::minValue</name>
-    <doc href="ntqscrollbar.html#minValue-prop">
+    <name>TQScrollBar::minValue</name>
+    <doc href="tqscrollbar.html#minValue-prop">
 &lt;p&gt;This property holds the scroll bar's minimum value.
-&lt;p&gt;When setting this property, the &lt;a href="ntqscrollbar.html#maxValue-prop"&gt;QScrollBar::maxValue&lt;/a&gt; is
+&lt;p&gt;When setting this property, the &lt;a href="tqscrollbar.html#maxValue-prop"&gt;TQScrollBar::maxValue&lt;/a&gt; is
 adjusted if necessary to ensure that the range remains valid.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollbar.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollbar.html#minValue"&gt;minValue&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#minValue"&gt;minValue&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollBar::orientation</name>
-    <doc href="ntqscrollbar.html#orientation-prop">
+    <name>TQScrollBar::orientation</name>
+    <doc href="tqscrollbar.html#orientation-prop">
 &lt;p&gt;This property holds the orientation of the scroll bar.
 &lt;p&gt;The orientation must be &lt;a href="ntqt.html#Orientation-enum"&gt;TQt::Vertical&lt;/a&gt; (the default) or &lt;a href="ntqt.html#Orientation-enum"&gt;TQt::Horizontal&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollbar.html#setOrientation"&gt;setOrientation&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollbar.html#orientation"&gt;orientation&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setOrientation"&gt;setOrientation&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#orientation"&gt;orientation&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollBar::pageStep</name>
-    <doc href="ntqscrollbar.html#pageStep-prop">
+    <name>TQScrollBar::pageStep</name>
+    <doc href="tqscrollbar.html#pageStep-prop">
 &lt;p&gt;This property holds the page step.
 &lt;p&gt;When setting pageStep, the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
 called if the new page step is different from the previous
 setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;(), &lt;a href="ntqscrollbar.html#lineStep-prop"&gt;lineStep&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;(), &lt;a href="tqscrollbar.html#lineStep-prop"&gt;lineStep&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollbar.html#setPageStep"&gt;setPageStep&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollbar.html#pageStep"&gt;pageStep&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setPageStep"&gt;setPageStep&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#pageStep"&gt;pageStep&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollBar::tracking</name>
-    <doc href="ntqscrollbar.html#tracking-prop">
+    <name>TQScrollBar::tracking</name>
+    <doc href="tqscrollbar.html#tracking-prop">
 &lt;p&gt;This property holds whether scroll bar tracking is enabled.
 &lt;p&gt;If tracking is enabled (the default), the scroll bar emits the
-&lt;a href="ntqscrollbar.html#valueChanged"&gt;valueChanged&lt;/a&gt;() signal while the slider is being dragged. If
+&lt;a href="tqscrollbar.html#valueChanged"&gt;valueChanged&lt;/a&gt;() signal while the slider is being dragged. If
 tracking is disabled, the scroll bar emits the valueChanged()
 signal only when the user releases the mouse button after moving
 the slider.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollbar.html#setTracking"&gt;setTracking&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollbar.html#tracking"&gt;tracking&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setTracking"&gt;setTracking&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#tracking"&gt;tracking&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollBar::value</name>
-    <doc href="ntqscrollbar.html#value-prop">
+    <name>TQScrollBar::value</name>
+    <doc href="tqscrollbar.html#value-prop">
 &lt;p&gt;This property holds the scroll bar's value.
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollbar.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollbar.html#value"&gt;value&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#value"&gt;value&lt;/a&gt;().
 &lt;p&gt;&lt;p&gt;See also &lt;a href="ntqrangecontrol.html#value"&gt;QRangeControl::value&lt;/a&gt;() and &lt;a href="ntqrangecontrol.html#prevValue"&gt;prevValue&lt;/a&gt;().
 
 </doc>
 </property>
 <property>
-    <name>QScrollView::contentsHeight</name>
-    <doc href="ntqscrollview.html#contentsHeight-prop">
+    <name>TQScrollView::contentsHeight</name>
+    <doc href="tqscrollview.html#contentsHeight-prop">
 &lt;p&gt;This property holds the height of the contents area.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqscrollview.html#contentsHeight"&gt;contentsHeight&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqscrollview.html#contentsHeight"&gt;contentsHeight&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollView::contentsWidth</name>
-    <doc href="ntqscrollview.html#contentsWidth-prop">
+    <name>TQScrollView::contentsWidth</name>
+    <doc href="tqscrollview.html#contentsWidth-prop">
 &lt;p&gt;This property holds the width of the contents area.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqscrollview.html#contentsWidth"&gt;contentsWidth&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqscrollview.html#contentsWidth"&gt;contentsWidth&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollView::contentsX</name>
-    <doc href="ntqscrollview.html#contentsX-prop">
+    <name>TQScrollView::contentsX</name>
+    <doc href="tqscrollview.html#contentsX-prop">
 &lt;p&gt;This property holds the X coordinate of the contents that are at the left edge of the viewport.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqscrollview.html#contentsX"&gt;contentsX&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqscrollview.html#contentsX"&gt;contentsX&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollView::contentsY</name>
-    <doc href="ntqscrollview.html#contentsY-prop">
+    <name>TQScrollView::contentsY</name>
+    <doc href="tqscrollview.html#contentsY-prop">
 &lt;p&gt;This property holds the Y coordinate of the contents that are at the top edge of the viewport.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqscrollview.html#contentsY"&gt;contentsY&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqscrollview.html#contentsY"&gt;contentsY&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollView::dragAutoScroll</name>
-    <doc href="ntqscrollview.html#dragAutoScroll-prop">
+    <name>TQScrollView::dragAutoScroll</name>
+    <doc href="tqscrollview.html#dragAutoScroll-prop">
 &lt;p&gt;This property holds whether autoscrolling in drag move events is enabled.
-&lt;p&gt;If this property is set to TRUE (the default), the QScrollView
+&lt;p&gt;If this property is set to TRUE (the default), the TQScrollView
 automatically scrolls the contents in drag move events if the user
 moves the cursor close to a border of the view. Of course this
 works only if the viewport accepts drops. Specifying FALSE
 disables this autoscroll feature.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Enabling this property might not be enough to
 effectively turn on autoscrolling. If you put a custom widget in
-the QScrollView, you might need to call TQDragEvent::ignore() on
+the TQScrollView, you might need to call TQDragEvent::ignore() on
 the event in the &lt;a href="tqwidget.html#dragEnterEvent"&gt;dragEnterEvent&lt;/a&gt;() and &lt;a href="tqwidget.html#dragMoveEvent"&gt;dragMoveEvent&lt;/a&gt;()
 reimplementations.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollview.html#setDragAutoScroll"&gt;setDragAutoScroll&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollview.html#dragAutoScroll"&gt;dragAutoScroll&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollview.html#setDragAutoScroll"&gt;setDragAutoScroll&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollview.html#dragAutoScroll"&gt;dragAutoScroll&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollView::hScrollBarMode</name>
-    <doc href="ntqscrollview.html#hScrollBarMode-prop">
+    <name>TQScrollView::hScrollBarMode</name>
+    <doc href="tqscrollview.html#hScrollBarMode-prop">
 &lt;p&gt;This property holds the mode for the horizontal scroll bar.
-&lt;p&gt;The default mode is &lt;a href="ntqscrollview.html#ScrollBarMode-enum"&gt;QScrollView::Auto&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqscrollview.html#vScrollBarMode-prop"&gt;vScrollBarMode&lt;/a&gt;.
+&lt;p&gt;The default mode is &lt;a href="tqscrollview.html#ScrollBarMode-enum"&gt;TQScrollView::Auto&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqscrollview.html#vScrollBarMode-prop"&gt;vScrollBarMode&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollview.html#setHScrollBarMode"&gt;setHScrollBarMode&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollview.html#hScrollBarMode"&gt;hScrollBarMode&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollview.html#setHScrollBarMode"&gt;setHScrollBarMode&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollview.html#hScrollBarMode"&gt;hScrollBarMode&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollView::resizePolicy</name>
-    <doc href="ntqscrollview.html#resizePolicy-prop">
+    <name>TQScrollView::resizePolicy</name>
+    <doc href="tqscrollview.html#resizePolicy-prop">
 &lt;p&gt;This property holds the resize policy.
-&lt;p&gt;The default is &lt;a href="ntqscrollview.html#ResizePolicy-enum"&gt;Default&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqscrollview.html#ResizePolicy-enum"&gt;ResizePolicy&lt;/a&gt;.
+&lt;p&gt;The default is &lt;a href="tqscrollview.html#ResizePolicy-enum"&gt;Default&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqscrollview.html#ResizePolicy-enum"&gt;ResizePolicy&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollview.html#setResizePolicy"&gt;setResizePolicy&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollview.html#resizePolicy"&gt;resizePolicy&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollview.html#setResizePolicy"&gt;setResizePolicy&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollview.html#resizePolicy"&gt;resizePolicy&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollView::vScrollBarMode</name>
-    <doc href="ntqscrollview.html#vScrollBarMode-prop">
+    <name>TQScrollView::vScrollBarMode</name>
+    <doc href="tqscrollview.html#vScrollBarMode-prop">
 &lt;p&gt;This property holds the mode for the vertical scroll bar.
-&lt;p&gt;The default mode is &lt;a href="ntqscrollview.html#ScrollBarMode-enum"&gt;QScrollView::Auto&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqscrollview.html#hScrollBarMode-prop"&gt;hScrollBarMode&lt;/a&gt;.
+&lt;p&gt;The default mode is &lt;a href="tqscrollview.html#ScrollBarMode-enum"&gt;TQScrollView::Auto&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqscrollview.html#hScrollBarMode-prop"&gt;hScrollBarMode&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqscrollview.html#setVScrollBarMode"&gt;setVScrollBarMode&lt;/a&gt;() and get this property's value with &lt;a href="ntqscrollview.html#vScrollBarMode"&gt;vScrollBarMode&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqscrollview.html#setVScrollBarMode"&gt;setVScrollBarMode&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollview.html#vScrollBarMode"&gt;vScrollBarMode&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollView::visibleHeight</name>
-    <doc href="ntqscrollview.html#visibleHeight-prop">
+    <name>TQScrollView::visibleHeight</name>
+    <doc href="tqscrollview.html#visibleHeight-prop">
 &lt;p&gt;This property holds the vertical amount of the content that is visible.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqscrollview.html#visibleHeight"&gt;visibleHeight&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqscrollview.html#visibleHeight"&gt;visibleHeight&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QScrollView::visibleWidth</name>
-    <doc href="ntqscrollview.html#visibleWidth-prop">
+    <name>TQScrollView::visibleWidth</name>
+    <doc href="tqscrollview.html#visibleWidth-prop">
 &lt;p&gt;This property holds the horizontal amount of the content that is visible.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqscrollview.html#visibleWidth"&gt;visibleWidth&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqscrollview.html#visibleWidth"&gt;visibleWidth&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSlider::lineStep</name>
-    <doc href="ntqslider.html#lineStep-prop">
+    <name>TQSlider::lineStep</name>
+    <doc href="tqslider.html#lineStep-prop">
 &lt;p&gt;This property holds the current line step.
 &lt;p&gt;When setting lineStep, the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
 called if the new line step is different from the previous
 setting.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;setSteps&lt;/a&gt;(), &lt;a href="ntqrangecontrol.html#pageStep"&gt;QRangeControl::pageStep&lt;/a&gt;(), and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqslider.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="ntqslider.html#lineStep"&gt;lineStep&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#lineStep"&gt;lineStep&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSlider::maxValue</name>
-    <doc href="ntqslider.html#maxValue-prop">
+    <name>TQSlider::maxValue</name>
+    <doc href="tqslider.html#maxValue-prop">
 &lt;p&gt;This property holds the current maximum value of the slider.
-&lt;p&gt;When setting this property, the &lt;a href="ntqslider.html#minValue-prop"&gt;QSlider::minValue&lt;/a&gt; is adjusted,
+&lt;p&gt;When setting this property, the &lt;a href="tqslider.html#minValue-prop"&gt;TQSlider::minValue&lt;/a&gt; is adjusted,
 if necessary, to ensure that the range remains valid.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqslider.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqslider.html#maxValue"&gt;maxValue&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#maxValue"&gt;maxValue&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSlider::minValue</name>
-    <doc href="ntqslider.html#minValue-prop">
+    <name>TQSlider::minValue</name>
+    <doc href="tqslider.html#minValue-prop">
 &lt;p&gt;This property holds the current minimum value of the slider.
-&lt;p&gt;When setting this property, the &lt;a href="ntqslider.html#maxValue-prop"&gt;QSlider::maxValue&lt;/a&gt; is adjusted,
+&lt;p&gt;When setting this property, the &lt;a href="tqslider.html#maxValue-prop"&gt;TQSlider::maxValue&lt;/a&gt; is adjusted,
 if necessary, to ensure that the range remains valid.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqslider.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqslider.html#minValue"&gt;minValue&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#minValue"&gt;minValue&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSlider::orientation</name>
-    <doc href="ntqslider.html#orientation-prop">
+    <name>TQSlider::orientation</name>
+    <doc href="tqslider.html#orientation-prop">
 &lt;p&gt;This property holds the slider's orientation.
 &lt;p&gt;The orientation must be &lt;a href="ntqt.html#Orientation-enum"&gt;TQt::Vertical&lt;/a&gt; (the default) or &lt;a href="ntqt.html#Orientation-enum"&gt;TQt::Horizontal&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqslider.html#setOrientation"&gt;setOrientation&lt;/a&gt;() and get this property's value with &lt;a href="ntqslider.html#orientation"&gt;orientation&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setOrientation"&gt;setOrientation&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#orientation"&gt;orientation&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSlider::pageStep</name>
-    <doc href="ntqslider.html#pageStep-prop">
+    <name>TQSlider::pageStep</name>
+    <doc href="tqslider.html#pageStep-prop">
 &lt;p&gt;This property holds the current page step.
 &lt;p&gt;When setting pageStep, the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
 called if the new page step is different from the previous
 setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;(), &lt;a href="ntqslider.html#lineStep-prop"&gt;lineStep&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;(), &lt;a href="tqslider.html#lineStep-prop"&gt;lineStep&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqslider.html#setPageStep"&gt;setPageStep&lt;/a&gt;() and get this property's value with &lt;a href="ntqslider.html#pageStep"&gt;pageStep&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setPageStep"&gt;setPageStep&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#pageStep"&gt;pageStep&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSlider::tickInterval</name>
-    <doc href="ntqslider.html#tickInterval-prop">
+    <name>TQSlider::tickInterval</name>
+    <doc href="tqslider.html#tickInterval-prop">
 &lt;p&gt;This property holds the interval between tickmarks.
 &lt;p&gt;This is a value interval, not a pixel interval. If it is 0, the
-slider will choose between &lt;a href="ntqslider.html#lineStep"&gt;lineStep&lt;/a&gt;() and &lt;a href="ntqslider.html#pageStep"&gt;pageStep&lt;/a&gt;(). The initial
+slider will choose between &lt;a href="tqslider.html#lineStep"&gt;lineStep&lt;/a&gt;() and &lt;a href="tqslider.html#pageStep"&gt;pageStep&lt;/a&gt;(). The initial
 value of tickInterval is 0.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#lineStep"&gt;QRangeControl::lineStep&lt;/a&gt;() and &lt;a href="ntqrangecontrol.html#pageStep"&gt;QRangeControl::pageStep&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqslider.html#setTickInterval"&gt;setTickInterval&lt;/a&gt;() and get this property's value with &lt;a href="ntqslider.html#tickInterval"&gt;tickInterval&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setTickInterval"&gt;setTickInterval&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#tickInterval"&gt;tickInterval&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSlider::tickmarks</name>
-    <doc href="ntqslider.html#tickmarks-prop">
+    <name>TQSlider::tickmarks</name>
+    <doc href="tqslider.html#tickmarks-prop">
 &lt;p&gt;This property holds the tickmark settings for this slider.
-&lt;p&gt;The valid values are in &lt;a href="ntqslider.html#TickSetting-enum"&gt;QSlider::TickSetting&lt;/a&gt;. The default is
-&lt;a href="ntqslider.html#TickSetting-enum"&gt;NoMarks&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqslider.html#tickInterval-prop"&gt;tickInterval&lt;/a&gt;.
+&lt;p&gt;The valid values are in &lt;a href="tqslider.html#TickSetting-enum"&gt;TQSlider::TickSetting&lt;/a&gt;. The default is
+&lt;a href="tqslider.html#TickSetting-enum"&gt;NoMarks&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqslider.html#tickInterval-prop"&gt;tickInterval&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqslider.html#setTickmarks"&gt;setTickmarks&lt;/a&gt;() and get this property's value with &lt;a href="ntqslider.html#tickmarks"&gt;tickmarks&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setTickmarks"&gt;setTickmarks&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#tickmarks"&gt;tickmarks&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSlider::tracking</name>
-    <doc href="ntqslider.html#tracking-prop">
+    <name>TQSlider::tracking</name>
+    <doc href="tqslider.html#tracking-prop">
 &lt;p&gt;This property holds whether slider tracking is enabled.
 &lt;p&gt;If tracking is enabled (the default), the slider emits the
-&lt;a href="ntqslider.html#valueChanged"&gt;valueChanged&lt;/a&gt;() signal whenever the slider is being dragged. If
+&lt;a href="tqslider.html#valueChanged"&gt;valueChanged&lt;/a&gt;() signal whenever the slider is being dragged. If
 tracking is disabled, the slider emits the valueChanged() signal
 when the user releases the mouse button (unless the value happens
 to be the same as before).
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqslider.html#setTracking"&gt;setTracking&lt;/a&gt;() and get this property's value with &lt;a href="ntqslider.html#tracking"&gt;tracking&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setTracking"&gt;setTracking&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#tracking"&gt;tracking&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSlider::value</name>
-    <doc href="ntqslider.html#value-prop">
+    <name>TQSlider::value</name>
+    <doc href="tqslider.html#value-prop">
 &lt;p&gt;This property holds the current slider value.
-&lt;p&gt;Set this property's value with &lt;a href="ntqslider.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqslider.html#value"&gt;value&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#value"&gt;value&lt;/a&gt;().
 &lt;p&gt;&lt;p&gt;See also &lt;a href="ntqrangecontrol.html#value"&gt;QRangeControl::value&lt;/a&gt;() and &lt;a href="ntqrangecontrol.html#prevValue"&gt;prevValue&lt;/a&gt;().
 
 </doc>
 </property>
 <property>
-    <name>QSpinBox::buttonSymbols</name>
-    <doc href="ntqspinbox.html#buttonSymbols-prop">
+    <name>TQSpinBox::buttonSymbols</name>
+    <doc href="tqspinbox.html#buttonSymbols-prop">
 &lt;p&gt;This property holds the current button symbol mode.
-&lt;p&gt;The possible values can be either &lt;a href="ntqspinbox.html#ButtonSymbols-enum"&gt;UpDownArrows&lt;/a&gt; or &lt;a href="ntqspinbox.html#ButtonSymbols-enum"&gt;PlusMinus&lt;/a&gt;.
-The default is &lt;a href="ntqspinbox.html#ButtonSymbols-enum"&gt;UpDownArrows&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqspinbox.html#ButtonSymbols-enum"&gt;ButtonSymbols&lt;/a&gt;.
+&lt;p&gt;The possible values can be either &lt;a href="tqspinbox.html#ButtonSymbols-enum"&gt;UpDownArrows&lt;/a&gt; or &lt;a href="tqspinbox.html#ButtonSymbols-enum"&gt;PlusMinus&lt;/a&gt;.
+The default is &lt;a href="tqspinbox.html#ButtonSymbols-enum"&gt;UpDownArrows&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqspinbox.html#ButtonSymbols-enum"&gt;ButtonSymbols&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqspinbox.html#setButtonSymbols"&gt;setButtonSymbols&lt;/a&gt;() and get this property's value with &lt;a href="ntqspinbox.html#buttonSymbols"&gt;buttonSymbols&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setButtonSymbols"&gt;setButtonSymbols&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#buttonSymbols"&gt;buttonSymbols&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSpinBox::cleanText</name>
-    <doc href="ntqspinbox.html#cleanText-prop">
-&lt;p&gt;This property holds the spin box's text with no &lt;a href="ntqspinbox.html#prefix"&gt;prefix&lt;/a&gt;(), &lt;a href="ntqspinbox.html#suffix"&gt;suffix&lt;/a&gt;() or leading or trailing whitespace.
-&lt;p&gt;Get this property's value with &lt;a href="ntqspinbox.html#cleanText"&gt;cleanText&lt;/a&gt;().
-&lt;p&gt;&lt;p&gt;See also &lt;a href="ntqspinbox.html#text-prop"&gt;text&lt;/a&gt;, &lt;a href="ntqspinbox.html#prefix-prop"&gt;prefix&lt;/a&gt;, and &lt;a href="ntqspinbox.html#suffix-prop"&gt;suffix&lt;/a&gt;.
+    <name>TQSpinBox::cleanText</name>
+    <doc href="tqspinbox.html#cleanText-prop">
+&lt;p&gt;This property holds the spin box's text with no &lt;a href="tqspinbox.html#prefix"&gt;prefix&lt;/a&gt;(), &lt;a href="tqspinbox.html#suffix"&gt;suffix&lt;/a&gt;() or leading or trailing whitespace.
+&lt;p&gt;Get this property's value with &lt;a href="tqspinbox.html#cleanText"&gt;cleanText&lt;/a&gt;().
+&lt;p&gt;&lt;p&gt;See also &lt;a href="tqspinbox.html#text-prop"&gt;text&lt;/a&gt;, &lt;a href="tqspinbox.html#prefix-prop"&gt;prefix&lt;/a&gt;, and &lt;a href="tqspinbox.html#suffix-prop"&gt;suffix&lt;/a&gt;.
 
 </doc>
 </property>
 <property>
-    <name>QSpinBox::lineStep</name>
-    <doc href="ntqspinbox.html#lineStep-prop">
+    <name>TQSpinBox::lineStep</name>
+    <doc href="tqspinbox.html#lineStep-prop">
 &lt;p&gt;This property holds the line step.
 &lt;p&gt;When the user uses the arrows to change the spin box's value the
 value will be incremented/decremented by the amount of the line
 step.
-&lt;p&gt; The &lt;a href="ntqspinbox.html#setLineStep"&gt;setLineStep&lt;/a&gt;() function calls the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function
+&lt;p&gt; The &lt;a href="tqspinbox.html#setLineStep"&gt;setLineStep&lt;/a&gt;() function calls the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function
 if the new line step is different from the previous setting.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;() and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqspinbox.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="ntqspinbox.html#lineStep"&gt;lineStep&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#lineStep"&gt;lineStep&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSpinBox::maxValue</name>
-    <doc href="ntqspinbox.html#maxValue-prop">
+    <name>TQSpinBox::maxValue</name>
+    <doc href="tqspinbox.html#maxValue-prop">
 &lt;p&gt;This property holds the maximum value of the spin box.
-&lt;p&gt;When setting this property, &lt;a href="ntqspinbox.html#minValue-prop"&gt;QSpinBox::minValue&lt;/a&gt; is adjusted, if
+&lt;p&gt;When setting this property, &lt;a href="tqspinbox.html#minValue-prop"&gt;TQSpinBox::minValue&lt;/a&gt; is adjusted, if
 necessary, to ensure that the range remains valid.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;() and &lt;a href="ntqspinbox.html#specialValueText-prop"&gt;specialValueText&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;() and &lt;a href="tqspinbox.html#specialValueText-prop"&gt;specialValueText&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqspinbox.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqspinbox.html#maxValue"&gt;maxValue&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#maxValue"&gt;maxValue&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSpinBox::minValue</name>
-    <doc href="ntqspinbox.html#minValue-prop">
+    <name>TQSpinBox::minValue</name>
+    <doc href="tqspinbox.html#minValue-prop">
 &lt;p&gt;This property holds the minimum value of the spin box.
-&lt;p&gt;When setting this property, &lt;a href="ntqspinbox.html#maxValue-prop"&gt;QSpinBox::maxValue&lt;/a&gt; is adjusted, if
+&lt;p&gt;When setting this property, &lt;a href="tqspinbox.html#maxValue-prop"&gt;TQSpinBox::maxValue&lt;/a&gt; is adjusted, if
 necessary, to ensure that the range remains valid.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;() and &lt;a href="ntqspinbox.html#specialValueText-prop"&gt;specialValueText&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;() and &lt;a href="tqspinbox.html#specialValueText-prop"&gt;specialValueText&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqspinbox.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqspinbox.html#minValue"&gt;minValue&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#minValue"&gt;minValue&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSpinBox::prefix</name>
-    <doc href="ntqspinbox.html#prefix-prop">
+    <name>TQSpinBox::prefix</name>
+    <doc href="tqspinbox.html#prefix-prop">
 &lt;p&gt;This property holds the spin box's prefix.
 &lt;p&gt;The prefix is prepended to the start of the displayed value.
 Typical use is to display a unit of measurement or a currency
@@ -3307,16 +3307,16 @@ symbol. For example:
  
 &lt;p&gt; To turn off the prefix display, set this property to an empty
 string. The default is no prefix. The prefix is not displayed for
-the &lt;a href="ntqspinbox.html#minValue"&gt;minValue&lt;/a&gt;() if &lt;a href="ntqspinbox.html#specialValueText"&gt;specialValueText&lt;/a&gt;() is not empty.
-&lt;p&gt; If no prefix is set, &lt;a href="ntqspinbox.html#prefix"&gt;prefix&lt;/a&gt;() returns &lt;a href="tqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqspinbox.html#suffix-prop"&gt;suffix&lt;/a&gt;.
+the &lt;a href="tqspinbox.html#minValue"&gt;minValue&lt;/a&gt;() if &lt;a href="tqspinbox.html#specialValueText"&gt;specialValueText&lt;/a&gt;() is not empty.
+&lt;p&gt; If no prefix is set, &lt;a href="tqspinbox.html#prefix"&gt;prefix&lt;/a&gt;() returns &lt;a href="tqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqspinbox.html#suffix-prop"&gt;suffix&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqspinbox.html#setPrefix"&gt;setPrefix&lt;/a&gt;() and get this property's value with &lt;a href="ntqspinbox.html#prefix"&gt;prefix&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setPrefix"&gt;setPrefix&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#prefix"&gt;prefix&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSpinBox::specialValueText</name>
-    <doc href="ntqspinbox.html#specialValueText-prop">
+    <name>TQSpinBox::specialValueText</name>
+    <doc href="tqspinbox.html#specialValueText-prop">
 &lt;p&gt;This property holds the special-value text.
 &lt;p&gt;If set, the spin box will display this text instead of a numeric
 value whenever the current value is equal to minVal(). Typical use
@@ -3326,30 +3326,30 @@ width in a print dialog and your application is able to
 automatically choose a good margin width, you can set up the spin
 box like this:
 &lt;pre&gt;
-        QSpinBox marginBox( -1, 20, 1, parent, "marginBox" );
-        marginBox-&amp;gt;&lt;a href="ntqspinbox.html#setSuffix"&gt;setSuffix&lt;/a&gt;( " mm" );
-        marginBox-&amp;gt;&lt;a href="ntqspinbox.html#setSpecialValueText"&gt;setSpecialValueText&lt;/a&gt;( "Auto" );
+        TQSpinBox marginBox( -1, 20, 1, parent, "marginBox" );
+        marginBox-&amp;gt;&lt;a href="tqspinbox.html#setSuffix"&gt;setSuffix&lt;/a&gt;( " mm" );
+        marginBox-&amp;gt;&lt;a href="tqspinbox.html#setSpecialValueText"&gt;setSpecialValueText&lt;/a&gt;( "Auto" );
     &lt;/pre&gt;
  
 The user will then be able to choose a margin width from 0-20
 millimeters or select "Auto" to leave it to the application to
 choose. Your code must then interpret the spin box value of -1 as
 the user requesting automatic margin width.
-&lt;p&gt; All values are displayed with the &lt;a href="ntqspinbox.html#prefix"&gt;prefix&lt;/a&gt;() and &lt;a href="ntqspinbox.html#suffix"&gt;suffix&lt;/a&gt;() (if set),
+&lt;p&gt; All values are displayed with the &lt;a href="tqspinbox.html#prefix"&gt;prefix&lt;/a&gt;() and &lt;a href="tqspinbox.html#suffix"&gt;suffix&lt;/a&gt;() (if set),
 &lt;em&gt;except&lt;/em&gt; for the special value, which only shows the special
 value text.
 &lt;p&gt; To turn off the special-value text display, call this function
 with an empty string. The default is no special-value text, i.e.
 the numeric value is shown as usual.
-&lt;p&gt; If no special-value text is set, &lt;a href="ntqspinbox.html#specialValueText"&gt;specialValueText&lt;/a&gt;() returns
+&lt;p&gt; If no special-value text is set, &lt;a href="tqspinbox.html#specialValueText"&gt;specialValueText&lt;/a&gt;() returns
 &lt;a href="tqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqspinbox.html#setSpecialValueText"&gt;setSpecialValueText&lt;/a&gt;() and get this property's value with &lt;a href="ntqspinbox.html#specialValueText"&gt;specialValueText&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setSpecialValueText"&gt;setSpecialValueText&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#specialValueText"&gt;specialValueText&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSpinBox::suffix</name>
-    <doc href="ntqspinbox.html#suffix-prop">
+    <name>TQSpinBox::suffix</name>
+    <doc href="tqspinbox.html#suffix-prop">
 &lt;p&gt;This property holds the suffix of the spin box.
 &lt;p&gt;The suffix is appended to the end of the displayed value. Typical
 use is to display a unit of measurement or a currency symbol. For
@@ -3360,35 +3360,35 @@ example:
  
 &lt;p&gt; To turn off the suffix display, set this property to an empty
 string. The default is no suffix. The suffix is not displayed for
-the &lt;a href="ntqspinbox.html#minValue"&gt;minValue&lt;/a&gt;() if &lt;a href="ntqspinbox.html#specialValueText"&gt;specialValueText&lt;/a&gt;() is not empty.
-&lt;p&gt; If no suffix is set, &lt;a href="ntqspinbox.html#suffix"&gt;suffix&lt;/a&gt;() returns a &lt;a href="tqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqspinbox.html#prefix-prop"&gt;prefix&lt;/a&gt;.
+the &lt;a href="tqspinbox.html#minValue"&gt;minValue&lt;/a&gt;() if &lt;a href="tqspinbox.html#specialValueText"&gt;specialValueText&lt;/a&gt;() is not empty.
+&lt;p&gt; If no suffix is set, &lt;a href="tqspinbox.html#suffix"&gt;suffix&lt;/a&gt;() returns a &lt;a href="tqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqspinbox.html#prefix-prop"&gt;prefix&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqspinbox.html#setSuffix"&gt;setSuffix&lt;/a&gt;() and get this property's value with &lt;a href="ntqspinbox.html#suffix"&gt;suffix&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setSuffix"&gt;setSuffix&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#suffix"&gt;suffix&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSpinBox::text</name>
-    <doc href="ntqspinbox.html#text-prop">
-&lt;p&gt;This property holds the spin box's text, including any &lt;a href="ntqspinbox.html#prefix"&gt;prefix&lt;/a&gt;() and &lt;a href="ntqspinbox.html#suffix"&gt;suffix&lt;/a&gt;().
+    <name>TQSpinBox::text</name>
+    <doc href="tqspinbox.html#text-prop">
+&lt;p&gt;This property holds the spin box's text, including any &lt;a href="tqspinbox.html#prefix"&gt;prefix&lt;/a&gt;() and &lt;a href="tqspinbox.html#suffix"&gt;suffix&lt;/a&gt;().
 &lt;p&gt;There is no default text.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqspinbox.html#value-prop"&gt;value&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqspinbox.html#value-prop"&gt;value&lt;/a&gt;.
 
-&lt;p&gt;Get this property's value with &lt;a href="ntqspinbox.html#text"&gt;text&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqspinbox.html#text"&gt;text&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QSpinBox::value</name>
-    <doc href="ntqspinbox.html#value-prop">
+    <name>TQSpinBox::value</name>
+    <doc href="tqspinbox.html#value-prop">
 &lt;p&gt;This property holds the value of the spin box.
-&lt;p&gt;Set this property's value with &lt;a href="ntqspinbox.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="ntqspinbox.html#value"&gt;value&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#value"&gt;value&lt;/a&gt;().
 &lt;p&gt;&lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setValue"&gt;QRangeControl::setValue&lt;/a&gt;().
 
 </doc>
 </property>
 <property>
-    <name>QSpinBox::wrapping</name>
-    <doc href="ntqspinbox.html#wrapping-prop">
+    <name>TQSpinBox::wrapping</name>
+    <doc href="tqspinbox.html#wrapping-prop">
 &lt;p&gt;This property holds whether it is possible to step the value from the highest value to the lowest value and vice versa.
 &lt;p&gt;By default, wrapping is turned off.
 &lt;p&gt; If you have a range of 0..100 and wrapping is off when the user
@@ -3396,9 +3396,9 @@ reaches 100 and presses the Up Arrow nothing will happen; but if
 wrapping is on the value will change from 100 to 0, then to 1,
 etc. When wrapping is on, navigating past the highest value takes
 you to the lowest and vice versa.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqspinbox.html#minValue-prop"&gt;minValue&lt;/a&gt;, &lt;a href="ntqspinbox.html#maxValue-prop"&gt;maxValue&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqspinbox.html#minValue-prop"&gt;minValue&lt;/a&gt;, &lt;a href="tqspinbox.html#maxValue-prop"&gt;maxValue&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqspinbox.html#setWrapping"&gt;setWrapping&lt;/a&gt;() and get this property's value with &lt;a href="ntqspinbox.html#wrapping"&gt;wrapping&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setWrapping"&gt;setWrapping&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#wrapping"&gt;wrapping&lt;/a&gt;().
 </doc>
 </property>
 <property>
@@ -4461,7 +4461,7 @@ explicitly disabled.
 &lt;a href="tqwidget.html#FocusPolicy-enum"&gt;TQWidget::NoFocus&lt;/a&gt;).
 &lt;p&gt; You must enable keyboard focus for a widget if it processes
 keyboard events. This is normally done from the widget's
-constructor. For instance, the &lt;a href="ntqlineedit.html"&gt;QLineEdit&lt;/a&gt; constructor calls
+constructor. For instance, the &lt;a href="tqlineedit.html"&gt;TQLineEdit&lt;/a&gt; constructor calls
 &lt;a href="tqwidget.html#setFocusPolicy"&gt;setFocusPolicy&lt;/a&gt;(TQWidget::StrongFocus).
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#focusPolicy-prop"&gt;focusPolicy&lt;/a&gt;, &lt;a href="tqwidget.html#focusInEvent"&gt;focusInEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#focusOutEvent"&gt;focusOutEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#keyPressEvent"&gt;keyPressEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#keyReleaseEvent"&gt;keyReleaseEvent&lt;/a&gt;(), and &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;.
 
@@ -4479,7 +4479,7 @@ focus by clicking, &lt;a href="tqwidget.html#FocusPolicy-enum"&gt;TQWidget::Stro
 all.
 &lt;p&gt; You must enable keyboard focus for a widget if it processes
 keyboard events. This is normally done from the widget's
-constructor. For instance, the &lt;a href="ntqlineedit.html"&gt;QLineEdit&lt;/a&gt; constructor calls
+constructor. For instance, the &lt;a href="tqlineedit.html"&gt;TQLineEdit&lt;/a&gt; constructor calls
 &lt;a href="tqwidget.html#setFocusPolicy"&gt;setFocusPolicy&lt;/a&gt;(TQWidget::StrongFocus).
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#focusEnabled-prop"&gt;focusEnabled&lt;/a&gt;, &lt;a href="tqwidget.html#focusInEvent"&gt;focusInEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#focusOutEvent"&gt;focusOutEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#keyPressEvent"&gt;keyPressEvent&lt;/a&gt;(), &lt;a href="tqwidget.html#keyReleaseEvent"&gt;keyReleaseEvent&lt;/a&gt;(), and &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;.
 
@@ -4642,7 +4642,7 @@ active window &lt;em&gt;and&lt;/em&gt; for the popup.
 &lt;p&gt;This property holds whether the widget is a dialog widget.
 &lt;p&gt;A dialog widget is a secondary top-level widget, i.e. a top-level
 widget with a parent.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt; and &lt;a href="ntqdialog.html"&gt;QDialog&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt; and &lt;a href="tqdialog.html"&gt;TQDialog&lt;/a&gt;.
 
 &lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isDialog"&gt;isDialog&lt;/a&gt;().
 </doc>
@@ -4654,7 +4654,7 @@ widget with a parent.
 &lt;p&gt;This property only makes sense for top-level widgets. A modal
 widget prevents widgets in all other top-level widgets from
 getting any input.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt;, &lt;a href="tqwidget.html#isDialog-prop"&gt;isDialog&lt;/a&gt;, and &lt;a href="ntqdialog.html"&gt;QDialog&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#isTopLevel-prop"&gt;isTopLevel&lt;/a&gt;, &lt;a href="tqwidget.html#isDialog-prop"&gt;isDialog&lt;/a&gt;, and &lt;a href="tqdialog.html"&gt;TQDialog&lt;/a&gt;.
 
 &lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#isModal"&gt;isModal&lt;/a&gt;().
 </doc>
@@ -4681,7 +4681,7 @@ top-level widget.
 when the parent is deleted, minimized when the parent is minimized
 etc. If supported by the window manager, it will also have a
 common taskbar entry with its parent.
-&lt;p&gt; &lt;a href="ntqdialog.html"&gt;QDialog&lt;/a&gt; and &lt;a href="tqmainwindow.html"&gt;TQMainWindow&lt;/a&gt; widgets are by default top-level, even if
+&lt;p&gt; &lt;a href="tqdialog.html"&gt;TQDialog&lt;/a&gt; and &lt;a href="tqmainwindow.html"&gt;TQMainWindow&lt;/a&gt; widgets are by default top-level, even if
 a parent widget is specified in the constructor. This behavior is
 specified by the &lt;a href="ntqt.html#WidgetFlags-enum"&gt;WType_TopLevel&lt;/a&gt; widget flag.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#topLevelWidget"&gt;topLevelWidget&lt;/a&gt;(), &lt;a href="tqwidget.html#isDialog-prop"&gt;isDialog&lt;/a&gt;, &lt;a href="tqwidget.html#isModal-prop"&gt;isModal&lt;/a&gt;, &lt;a href="tqwidget.html#isPopup-prop"&gt;isPopup&lt;/a&gt;, &lt;a href="tqwidget.html#isDesktop-prop"&gt;isDesktop&lt;/a&gt;, and &lt;a href="tqwidget.html#parentWidget"&gt;parentWidget&lt;/a&gt;().
@@ -5036,13 +5036,13 @@ widget can be freely resized, but prefers to be the size
 &lt;a href="tqwidget.html#sizeHint"&gt;sizeHint&lt;/a&gt;() returns. Button-like widgets set the size policy to
 specify that they may stretch horizontally, but are fixed
 vertically. The same applies to lineedit controls (such as
-&lt;a href="ntqlineedit.html"&gt;QLineEdit&lt;/a&gt;, &lt;a href="ntqspinbox.html"&gt;QSpinBox&lt;/a&gt; or an editable &lt;a href="ntqcombobox.html"&gt;QComboBox&lt;/a&gt;) and other
+&lt;a href="tqlineedit.html"&gt;TQLineEdit&lt;/a&gt;, &lt;a href="tqspinbox.html"&gt;TQSpinBox&lt;/a&gt; or an editable &lt;a href="tqcombobox.html"&gt;TQComboBox&lt;/a&gt;) and other
 horizontally orientated widgets (such as &lt;a href="ntqprogressbar.html"&gt;QProgressBar&lt;/a&gt;).
 &lt;a href="tqtoolbutton.html"&gt;TQToolButton&lt;/a&gt;'s are normally square, so they allow growth in both
 directions. Widgets that support different directions (such as
-&lt;a href="ntqslider.html"&gt;QSlider&lt;/a&gt;, &lt;a href="ntqscrollbar.html"&gt;QScrollBar&lt;/a&gt; or &lt;a href="ntqheader.html"&gt;QHeader&lt;/a&gt;) specify stretching in the
+&lt;a href="tqslider.html"&gt;TQSlider&lt;/a&gt;, &lt;a href="tqscrollbar.html"&gt;TQScrollBar&lt;/a&gt; or &lt;a href="ntqheader.html"&gt;QHeader&lt;/a&gt;) specify stretching in the
 respective direction only. Widgets that can provide scrollbars
-(usually subclasses of &lt;a href="ntqscrollview.html"&gt;QScrollView&lt;/a&gt;) tend to specify that they can
+(usually subclasses of &lt;a href="tqscrollview.html"&gt;TQScrollView&lt;/a&gt;) tend to specify that they can
 use additional space, and that they can make do with less than
 sizeHint().
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#sizeHint-prop"&gt;sizeHint&lt;/a&gt;, &lt;a href="ntqlayout.html"&gt;QLayout&lt;/a&gt;, &lt;a href="tqsizepolicy.html"&gt;TQSizePolicy&lt;/a&gt;, and &lt;a href="tqwidget.html#updateGeometry"&gt;updateGeometry&lt;/a&gt;().

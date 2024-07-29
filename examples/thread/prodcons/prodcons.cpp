@@ -3,8 +3,8 @@
 #include <tqmutex.h>
 #include <ntqapplication.h>
 #include <tqwidget.h>
-#include <ntqpushbutton.h>
-#include <ntqcheckbox.h>
+#include <tqpushbutton.h>
+#include <tqcheckbox.h>
 #include <ntqprogressbar.h>
 #include <ntqlayout.h>
 #include <tqevent.h>

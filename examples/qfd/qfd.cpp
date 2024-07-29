@@ -10,7 +10,7 @@
 #include "fontdisplayer.h"
 
 #include <ntqapplication.h>
-#include <ntqslider.h>
+#include <tqslider.h>
 #include <tqpainter.h>
 #include <tqstatusbar.h>
 

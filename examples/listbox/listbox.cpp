@@ -10,13 +10,13 @@
 #include "listbox.h"
 
 #include <tqlabel.h>
-#include <ntqradiobutton.h>
-#include <ntqcheckbox.h>
-#include <ntqspinbox.h>
+#include <tqradiobutton.h>
+#include <tqcheckbox.h>
+#include <tqspinbox.h>
 #include <ntqlistbox.h>
 #include <ntqbuttongroup.h>
 #include <ntqlayout.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 
 
 ListBoxDemo::ListBoxDemo()

@@ -36,9 +36,9 @@
 #include "project.h"
 #include "asciivalidator.h"
 #include <ntqgroupbox.h>
-#include <ntqcombobox.h>
-#include <ntqspinbox.h>
-#include <ntqlineedit.h>
+#include <tqcombobox.h>
+#include <tqspinbox.h>
+#include <tqlineedit.h>
 #include <ntqlayout.h>
 #include <tqsqldatabase.h>
 

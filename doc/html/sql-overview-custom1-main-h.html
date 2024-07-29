@@ -43,18 +43,18 @@ body { background: #ffffff; color: black; }
 *****************************************************************************/
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qdialog-h.html">ntqdialog.h</a>&gt;
+#include &lt;<a href="tqdialog-h.html">tqdialog.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
-#include &lt;<a href="qlineedit-h.html">ntqlineedit.h</a>&gt;
-#include &lt;<a href="qpushbutton-h.html">ntqpushbutton.h</a>&gt;
+#include &lt;<a href="tqlineedit-h.html">tqlineedit.h</a>&gt;
+#include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqsqldatabase-h.html">tqsqldatabase.h</a>&gt;
 #include &lt;<a href="tqsqlcursor-h.html">tqsqlcursor.h</a>&gt;
 #include &lt;<a href="tqsqlform-h.html">tqsqlform.h</a>&gt;
 #include &lt;<a href="tqsqlpropertymap-h.html">tqsqlpropertymap.h</a>&gt;
 #include "../connection.h"
 
-class CustomEdit : public <a href="ntqlineedit.html">TQLineEdit</a>
+class CustomEdit : public <a href="tqlineedit.html">TQLineEdit</a>
 {
     TQ_OBJECT
     TQ_PROPERTY( TQString upperLine READ upperLine WRITE setUpperLine )
@@ -69,7 +69,7 @@ class CustomEdit : public <a href="ntqlineedit.html">TQLineEdit</a>
 };
 
 
-class FormDialog : public <a href="ntqdialog.html">TQDialog</a>
+class FormDialog : public <a href="tqdialog.html">TQDialog</a>
 {
     TQ_OBJECT
     public:

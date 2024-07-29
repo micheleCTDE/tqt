@@ -5,7 +5,7 @@
 ****************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqtranslator.h>
 
 

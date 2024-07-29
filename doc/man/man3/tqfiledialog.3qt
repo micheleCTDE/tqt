@@ -11,7 +11,7 @@ TQFileDialog \- Dialogs that allow users to select files or directories
 .SH SYNOPSIS
 \fC#include <tqfiledialog.h>\fR
 .PP
-Inherits QDialog.
+Inherits TQDialog.
 .PP
 .SS "Public Members"
 .in +1c
@@ -214,7 +214,7 @@ Inherits QDialog.
 .SS "Protected Members"
 .in +1c
 .ti -1c
-.BI "void \fBaddWidgets\fR ( TQLabel * l, TQWidget * w, QPushButton * b )"
+.BI "void \fBaddWidgets\fR ( TQLabel * l, TQWidget * w, TQPushButton * b )"
 .br
 .ti -1c
 .BI "void \fBaddToolButton\fR ( QButton * b, bool separator = FALSE )"
@@ -293,7 +293,7 @@ The last important function you will need to use when creating your own file dia
 .br
     TQString fileName;
 .br
-    if ( fd->exec() == QDialog::Accepted )
+    if ( fd->exec() == TQDialog::Accepted )
 .br
         fileName = fd->selectedFile();
 .br
@@ -447,7 +447,7 @@ See also addLeftWidget(), addWidgets(), and addToolButton().
 Adds the tool button \fIb\fR to the row of tool buttons at the top of the file dialog. The button is appended to the right of this row. If \fIseparator\fR is TRUE, a small space is inserted between the last button of the row and the new button \fIb\fR.
 .PP
 See also addWidgets(), addLeftWidget(), and addRightWidget().
-.SH "void TQFileDialog::addWidgets ( TQLabel * l, TQWidget * w, QPushButton * b )\fC [protected]\fR"
+.SH "void TQFileDialog::addWidgets ( TQLabel * l, TQWidget * w, TQPushButton * b )\fC [protected]\fR"
 Adds the specified widgets to the bottom of the file dialog. The label \fIl\fR is placed underneath the "file name" and the "file types" labels. The widget \fIw\fR is placed underneath the file types combobox. The button \fIb\fR is placed underneath the Cancel pushbutton.
 .PP
 .nf
@@ -460,9 +460,9 @@ Adds the specified widgets to the bottom of the file dialog. The label \fIl\fR i
 .br
         TQLabel* label = new TQLabel( "Added widgets", this );
 .br
-        QLineEdit* lineedit = new QLineEdit( this );
+        TQLineEdit* lineedit = new TQLineEdit( this );
 .br
-        QPushButton* pushbutton = new QPushButton( this );
+        TQPushButton* pushbutton = new TQPushButton( this );
 .br
 .br
         addWidgets( label, lineedit, pushbutton );

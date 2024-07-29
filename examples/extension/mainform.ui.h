@@ -8,8 +8,8 @@
 #include "dialogform.h"
 #include "extension.h"
 #include <ntqapplication.h>
-#include <ntqcheckbox.h>
-#include <ntqlineedit.h>
+#include <tqcheckbox.h>
+#include <tqlineedit.h>
 
 void MainForm::init()
 {

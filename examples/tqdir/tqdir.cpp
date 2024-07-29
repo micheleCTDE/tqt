@@ -16,14 +16,14 @@
 #include <tqfile.h>
 #include <tqtextstream.h>
 #include <ntqhbox.h>
-#include <ntqspinbox.h>
+#include <tqspinbox.h>
 #include <tqlabel.h>
 #include <ntqmultilineedit.h>
 #include <ntqheader.h>
 #include <tqevent.h>
 #include <tqpainter.h>
 #include <tqpopupmenu.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqtoolbutton.h>
 #include <tqfile.h>
 #include <tqtextstream.h>

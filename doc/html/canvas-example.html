@@ -291,7 +291,7 @@ void NodeItem::<a href="tqcanvasitem.html#moveBy">moveBy</a>(double dx, double d
 {
 }
 
-<a name="x2951"></a>void FigureEditor::<a href="ntqscrollview.html#contentsMousePressEvent">contentsMousePressEvent</a>(TQMouseEvent* e)
+<a name="x2951"></a>void FigureEditor::<a href="tqscrollview.html#contentsMousePressEvent">contentsMousePressEvent</a>(TQMouseEvent* e)
 {
     <a href="tqpoint.html">TQPoint</a> p = inverseWorldMatrix().map(e-&gt;pos());
     <a href="tqcanvasitemlist.html">TQCanvasItemList</a> l=<a href="tqcanvasitem.html#canvas">canvas</a>()-&gt;collisions(p);
@@ -318,7 +318,7 @@ void <a name="f622"></a>FigureEditor::clear()
     }
 }
 
-<a name="x2950"></a>void FigureEditor::<a href="ntqscrollview.html#contentsMouseMoveEvent">contentsMouseMoveEvent</a>(TQMouseEvent* e)
+<a name="x2950"></a>void FigureEditor::<a href="tqscrollview.html#contentsMouseMoveEvent">contentsMouseMoveEvent</a>(TQMouseEvent* e)
 {
     if ( moving ) {
         <a href="tqpoint.html">TQPoint</a> p = inverseWorldMatrix().map(e-&gt;pos());

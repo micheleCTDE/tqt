@@ -39,11 +39,11 @@
 
 #include "finddialog.h"
 
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
-#include <ntqlineedit.h>
-#include <ntqpushbutton.h>
+#include <tqlineedit.h>
+#include <tqpushbutton.h>
 #include <tqwhatsthis.h>
 
 FindDialog::FindDialog( bool replace, TQWidget *parent, const char *name,

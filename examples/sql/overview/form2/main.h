@@ -8,11 +8,11 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqdialog.h>
+#include <tqdialog.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
-#include <ntqlineedit.h>
-#include <ntqpushbutton.h>
+#include <tqlineedit.h>
+#include <tqpushbutton.h>
 #include <tqsqldatabase.h>
 #include <tqsqlcursor.h>
 #include <tqsqlform.h>

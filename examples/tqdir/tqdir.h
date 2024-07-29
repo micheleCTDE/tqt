@@ -10,7 +10,7 @@
 #ifndef TQDIREXAMPLE_H
 #define TQDIREXAMPLE_H
 
-#include <ntqscrollview.h>
+#include <tqscrollview.h>
 #include <tqfiledialog.h>
 #include <tqwidgetstack.h>
 #include <ntqvbox.h>

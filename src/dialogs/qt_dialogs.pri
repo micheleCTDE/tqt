@@ -4,7 +4,7 @@ dialogs {
 	DIALOGS_P	= dialogs
 
 	HEADERS	+= $$DIALOGS_H/tqcolordialog.h \
-		  $$DIALOGS_H/ntqdialog.h \
+		  $$DIALOGS_H/tqdialog.h \
 		  $$DIALOGS_H/ntqerrormessage.h \
 		  $$DIALOGS_H/tqfiledialog.h \
 		  $$DIALOGS_H/tqfontdialog.h \
@@ -20,7 +20,7 @@ dialogs {
 	unix:HEADERS   += $$DIALOGS_H/ntqprintdialog.h 
 
 	SOURCES += $$DIALOGS_CPP/tqcolordialog.cpp \
-		  $$DIALOGS_CPP/qdialog.cpp \
+		  $$DIALOGS_CPP/tqdialog.cpp \
 		  $$DIALOGS_CPP/qerrormessage.cpp \
 		  $$DIALOGS_CPP/tqfiledialog.cpp \
 		  $$DIALOGS_CPP/tqfontdialog.cpp \

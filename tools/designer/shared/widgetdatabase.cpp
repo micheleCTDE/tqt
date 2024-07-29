@@ -64,14 +64,15 @@ static bool was_in_setup = FALSE;
 // It will be removed afterwards
 static TQString converted_widgets[] =
 {
-    "TQColorDialog",
-    "TQDateTimeEdit", "TQDesktopWidget",
+    "TQCheckBox", "TQColorDialog", "TQComboBox",
+    "TQDateTimeEdit", "TQDesktopWidget", "TQDial", "TQDialog",
     "TQFileDialog",
     "TQIconView",
-    "TQLabel",
+    "TQLabel", "TQLCDNumber", "TQLineEdit",
     "TQMainWindow", "TQMenuBar",
-    "TQPopupMenu",
-    "TQStatusBar", "TQSizeGrip",
+    "TQPopupMenu", "TQPushButton",
+    "TQRadioButton",
+    "TQScrollBar", "TQScrollView", "TQSizeGrip", "TQSlider", "TQSpinBox", "TQStatusBar",
     "TQTextBrowser", "TQTextEdit", "TQTextView", "TQToolBar", "TQToolBox", "TQToolButton", "TQToolTip",
     "TQWidget", "TQWidgetStack", "TQWorkspace"
 };
@@ -559,7 +560,7 @@ void WidgetDatabase::setupDataBase( int id )
     r = new WidgetDatabaseRecord;
     r->iconSet = "";
     r->name = "TQScrollView";
-    r->includeFile = "ntqscrollview.h";
+    r->includeFile = "tqscrollview.h";
     r->group = widgetGroup( "Temp" );
     r->isContainer = TRUE;
 

@@ -13,9 +13,9 @@
 #include <tqfile.h>
 #include <tqfiledialog.h>
 #include <tqfileinfo.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <ntqmessagebox.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqtimer.h>
 
 

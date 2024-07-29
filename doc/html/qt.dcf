@@ -872,47 +872,47 @@
     <section ref="tqcharref-members.html" title="List of All Member Functions"/>
     <section ref="tqstring-h.html" title="Header File"/>
 </section>
-<section ref="ntqcheckbox.html" title="QCheckBox Class Reference">
-    <keyword ref="ntqcheckbox.html">QCheckBox</keyword>
-    <keyword ref="ntqcheckbox.html#autoMask-prop">autoMask</keyword>
-    <keyword ref="ntqcheckbox.html#checked-prop">checked</keyword>
-    <keyword ref="ntqcheckbox.html#isChecked">isChecked</keyword>
-    <keyword ref="ntqcheckbox.html#isTristate">isTristate</keyword>
-    <keyword ref="ntqcheckbox.html#setChecked">setChecked</keyword>
-    <keyword ref="ntqcheckbox.html#setNoChange">setNoChange</keyword>
-    <keyword ref="ntqcheckbox.html#setTristate">setTristate</keyword>
-    <keyword ref="ntqcheckbox.html#tristate-prop">tristate</keyword>
-    <section ref="qcheckbox-members.html" title="List of All Member Functions"/>
-    <section ref="qcheckbox-h.html" title="Header File"/>
+<section ref="tqcheckbox.html" title="TQCheckBox Class Reference">
+    <keyword ref="tqcheckbox.html">TQCheckBox</keyword>
+    <keyword ref="tqcheckbox.html#autoMask-prop">autoMask</keyword>
+    <keyword ref="tqcheckbox.html#checked-prop">checked</keyword>
+    <keyword ref="tqcheckbox.html#isChecked">isChecked</keyword>
+    <keyword ref="tqcheckbox.html#isTristate">isTristate</keyword>
+    <keyword ref="tqcheckbox.html#setChecked">setChecked</keyword>
+    <keyword ref="tqcheckbox.html#setNoChange">setNoChange</keyword>
+    <keyword ref="tqcheckbox.html#setTristate">setTristate</keyword>
+    <keyword ref="tqcheckbox.html#tristate-prop">tristate</keyword>
+    <section ref="tqcheckbox-members.html" title="List of All Member Functions"/>
+    <section ref="tqcheckbox-h.html" title="Header File"/>
 </section>
-<section ref="qchecklistitem.html" title="QCheckListItem Class Reference">
-    <keyword ref="qchecklistitem.html">QCheckListItem</keyword>
-    <keyword ref="qchecklistitem.html#ToggleState">ToggleState</keyword>
-    <keyword ref="qchecklistitem.html#Type">Type</keyword>
-    <keyword ref="qchecklistitem.html#activate">activate</keyword>
-    <keyword ref="qchecklistitem.html#isOn">isOn</keyword>
-    <keyword ref="qchecklistitem.html#isTristate">isTristate</keyword>
-    <keyword ref="qchecklistitem.html#paintCell">paintCell</keyword>
-    <keyword ref="qchecklistitem.html#paintFocus">paintFocus</keyword>
-    <keyword ref="qchecklistitem.html#rtti">rtti</keyword>
-    <keyword ref="qchecklistitem.html#setOn">setOn</keyword>
-    <keyword ref="qchecklistitem.html#setState">setState</keyword>
-    <keyword ref="qchecklistitem.html#setTristate">setTristate</keyword>
-    <keyword ref="qchecklistitem.html#state">state</keyword>
-    <keyword ref="qchecklistitem.html#stateChange">stateChange</keyword>
-    <keyword ref="qchecklistitem.html#text">text</keyword>
-    <keyword ref="qchecklistitem.html#turnOffChild">turnOffChild</keyword>
-    <keyword ref="qchecklistitem.html#type">type</keyword>
-    <keyword ref="qchecklistitem.html#~QCheckListItem">~QCheckListItem</keyword>
-    <section ref="qchecklistitem-members.html" title="List of All Member Functions"/>
+<section ref="tqchecklistitem.html" title="TQCheckListItem Class Reference">
+    <keyword ref="tqchecklistitem.html">TQCheckListItem</keyword>
+    <keyword ref="tqchecklistitem.html#ToggleState">ToggleState</keyword>
+    <keyword ref="tqchecklistitem.html#Type">Type</keyword>
+    <keyword ref="tqchecklistitem.html#activate">activate</keyword>
+    <keyword ref="tqchecklistitem.html#isOn">isOn</keyword>
+    <keyword ref="tqchecklistitem.html#isTristate">isTristate</keyword>
+    <keyword ref="tqchecklistitem.html#paintCell">paintCell</keyword>
+    <keyword ref="tqchecklistitem.html#paintFocus">paintFocus</keyword>
+    <keyword ref="tqchecklistitem.html#rtti">rtti</keyword>
+    <keyword ref="tqchecklistitem.html#setOn">setOn</keyword>
+    <keyword ref="tqchecklistitem.html#setState">setState</keyword>
+    <keyword ref="tqchecklistitem.html#setTristate">setTristate</keyword>
+    <keyword ref="tqchecklistitem.html#state">state</keyword>
+    <keyword ref="tqchecklistitem.html#stateChange">stateChange</keyword>
+    <keyword ref="tqchecklistitem.html#text">text</keyword>
+    <keyword ref="tqchecklistitem.html#turnOffChild">turnOffChild</keyword>
+    <keyword ref="tqchecklistitem.html#type">type</keyword>
+    <keyword ref="tqchecklistitem.html#~TQCheckListItem">~TQCheckListItem</keyword>
+    <section ref="tqchecklistitem-members.html" title="List of All Member Functions"/>
     <section ref="qlistview-h.html" title="Header File"/>
 </section>
-<section ref="qchecktableitem.html" title="QCheckTableItem Class Reference">
-    <keyword ref="qchecktableitem.html">QCheckTableItem</keyword>
-    <keyword ref="qchecktableitem.html#isChecked">isChecked</keyword>
-    <keyword ref="qchecktableitem.html#rtti">rtti</keyword>
-    <keyword ref="qchecktableitem.html#setChecked">setChecked</keyword>
-    <section ref="qchecktableitem-members.html" title="List of All Member Functions"/>
+<section ref="tqchecktableitem.html" title="TQCheckTableItem Class Reference">
+    <keyword ref="tqchecktableitem.html">TQCheckTableItem</keyword>
+    <keyword ref="tqchecktableitem.html#isChecked">isChecked</keyword>
+    <keyword ref="tqchecktableitem.html#rtti">rtti</keyword>
+    <keyword ref="tqchecktableitem.html#setChecked">setChecked</keyword>
+    <section ref="tqchecktableitem-members.html" title="List of All Member Functions"/>
     <section ref="qtable-h.html" title="Header File"/>
 </section>
 <section ref="qchildevent.html" title="QChildEvent Class Reference">
@@ -1050,78 +1050,78 @@
     <section ref="tqcolorgroup-members.html" title="List of All Member Functions"/>
     <section ref="tqpalette-h.html" title="Header File"/>
 </section>
-<section ref="ntqcombobox.html" title="QComboBox Class Reference">
-    <keyword ref="ntqcombobox.html">QComboBox</keyword>
-    <keyword ref="ntqcombobox.html#Policy">Policy</keyword>
-    <keyword ref="ntqcombobox.html#activated">activated</keyword>
-    <keyword ref="ntqcombobox.html#autoCompletion">autoCompletion</keyword>
-    <keyword ref="ntqcombobox.html#autoCompletion-prop">autoCompletion</keyword>
-    <keyword ref="ntqcombobox.html#autoMask-prop">autoMask</keyword>
-    <keyword ref="ntqcombobox.html#changeItem">changeItem</keyword>
-    <keyword ref="ntqcombobox.html#clear">clear</keyword>
-    <keyword ref="ntqcombobox.html#clearEdit">clearEdit</keyword>
-    <keyword ref="ntqcombobox.html#clearValidator">clearValidator</keyword>
-    <keyword ref="ntqcombobox.html#completionIndex">completionIndex</keyword>
-    <keyword ref="ntqcombobox.html#count">count</keyword>
-    <keyword ref="ntqcombobox.html#count-prop">count</keyword>
-    <keyword ref="ntqcombobox.html#currentItem">currentItem</keyword>
-    <keyword ref="ntqcombobox.html#currentItem-prop">currentItem</keyword>
-    <keyword ref="ntqcombobox.html#currentText">currentText</keyword>
-    <keyword ref="ntqcombobox.html#currentText-prop">currentText</keyword>
-    <keyword ref="ntqcombobox.html#duplicatesEnabled">duplicatesEnabled</keyword>
-    <keyword ref="ntqcombobox.html#duplicatesEnabled-prop">duplicatesEnabled</keyword>
-    <keyword ref="ntqcombobox.html#editable">editable</keyword>
-    <keyword ref="ntqcombobox.html#editable-prop">editable</keyword>
-    <keyword ref="ntqcombobox.html#highlighted">highlighted</keyword>
-    <keyword ref="ntqcombobox.html#insertItem">insertItem</keyword>
-    <keyword ref="ntqcombobox.html#insertStrList">insertStrList</keyword>
-    <keyword ref="ntqcombobox.html#insertStringList">insertStringList</keyword>
-    <keyword ref="ntqcombobox.html#insertionPolicy">insertionPolicy</keyword>
-    <keyword ref="ntqcombobox.html#insertionPolicy-prop">insertionPolicy</keyword>
-    <keyword ref="ntqcombobox.html#lineEdit">lineEdit</keyword>
-    <keyword ref="ntqcombobox.html#listBox">listBox</keyword>
-    <keyword ref="ntqcombobox.html#maxCount">maxCount</keyword>
-    <keyword ref="ntqcombobox.html#maxCount-prop">maxCount</keyword>
-    <keyword ref="ntqcombobox.html#pixmap">pixmap</keyword>
-    <keyword ref="ntqcombobox.html#popup">popup</keyword>
-    <keyword ref="ntqcombobox.html#removeItem">removeItem</keyword>
-    <keyword ref="ntqcombobox.html#returnPressed">returnPressed</keyword>
-    <keyword ref="ntqcombobox.html#setAutoCompletion">setAutoCompletion</keyword>
-    <keyword ref="ntqcombobox.html#setCurrentItem">setCurrentItem</keyword>
-    <keyword ref="ntqcombobox.html#setCurrentText">setCurrentText</keyword>
-    <keyword ref="ntqcombobox.html#setDuplicatesEnabled">setDuplicatesEnabled</keyword>
-    <keyword ref="ntqcombobox.html#setEditText">setEditText</keyword>
-    <keyword ref="ntqcombobox.html#setEditable">setEditable</keyword>
-    <keyword ref="ntqcombobox.html#setFont">setFont</keyword>
-    <keyword ref="ntqcombobox.html#setInsertionPolicy">setInsertionPolicy</keyword>
-    <keyword ref="ntqcombobox.html#setLineEdit">setLineEdit</keyword>
-    <keyword ref="ntqcombobox.html#setListBox">setListBox</keyword>
-    <keyword ref="ntqcombobox.html#setMaxCount">setMaxCount</keyword>
-    <keyword ref="ntqcombobox.html#setPalette">setPalette</keyword>
-    <keyword ref="ntqcombobox.html#setSizeLimit">setSizeLimit</keyword>
-    <keyword ref="ntqcombobox.html#setValidator">setValidator</keyword>
-    <keyword ref="ntqcombobox.html#sizeLimit">sizeLimit</keyword>
-    <keyword ref="ntqcombobox.html#sizeLimit-prop">sizeLimit</keyword>
-    <keyword ref="ntqcombobox.html#text">text</keyword>
-    <keyword ref="ntqcombobox.html#textChanged">textChanged</keyword>
-    <keyword ref="ntqcombobox.html#validator">validator</keyword>
-    <keyword ref="ntqcombobox.html#~QComboBox">~QComboBox</keyword>
-    <section ref="qcombobox-members.html" title="List of All Member Functions"/>
-    <section ref="qcombobox-h.html" title="Header File"/>
+<section ref="tqcombobox.html" title="TQComboBox Class Reference">
+    <keyword ref="tqcombobox.html">TQComboBox</keyword>
+    <keyword ref="tqcombobox.html#Policy">Policy</keyword>
+    <keyword ref="tqcombobox.html#activated">activated</keyword>
+    <keyword ref="tqcombobox.html#autoCompletion">autoCompletion</keyword>
+    <keyword ref="tqcombobox.html#autoCompletion-prop">autoCompletion</keyword>
+    <keyword ref="tqcombobox.html#autoMask-prop">autoMask</keyword>
+    <keyword ref="tqcombobox.html#changeItem">changeItem</keyword>
+    <keyword ref="tqcombobox.html#clear">clear</keyword>
+    <keyword ref="tqcombobox.html#clearEdit">clearEdit</keyword>
+    <keyword ref="tqcombobox.html#clearValidator">clearValidator</keyword>
+    <keyword ref="tqcombobox.html#completionIndex">completionIndex</keyword>
+    <keyword ref="tqcombobox.html#count">count</keyword>
+    <keyword ref="tqcombobox.html#count-prop">count</keyword>
+    <keyword ref="tqcombobox.html#currentItem">currentItem</keyword>
+    <keyword ref="tqcombobox.html#currentItem-prop">currentItem</keyword>
+    <keyword ref="tqcombobox.html#currentText">currentText</keyword>
+    <keyword ref="tqcombobox.html#currentText-prop">currentText</keyword>
+    <keyword ref="tqcombobox.html#duplicatesEnabled">duplicatesEnabled</keyword>
+    <keyword ref="tqcombobox.html#duplicatesEnabled-prop">duplicatesEnabled</keyword>
+    <keyword ref="tqcombobox.html#editable">editable</keyword>
+    <keyword ref="tqcombobox.html#editable-prop">editable</keyword>
+    <keyword ref="tqcombobox.html#highlighted">highlighted</keyword>
+    <keyword ref="tqcombobox.html#insertItem">insertItem</keyword>
+    <keyword ref="tqcombobox.html#insertStrList">insertStrList</keyword>
+    <keyword ref="tqcombobox.html#insertStringList">insertStringList</keyword>
+    <keyword ref="tqcombobox.html#insertionPolicy">insertionPolicy</keyword>
+    <keyword ref="tqcombobox.html#insertionPolicy-prop">insertionPolicy</keyword>
+    <keyword ref="tqcombobox.html#lineEdit">lineEdit</keyword>
+    <keyword ref="tqcombobox.html#listBox">listBox</keyword>
+    <keyword ref="tqcombobox.html#maxCount">maxCount</keyword>
+    <keyword ref="tqcombobox.html#maxCount-prop">maxCount</keyword>
+    <keyword ref="tqcombobox.html#pixmap">pixmap</keyword>
+    <keyword ref="tqcombobox.html#popup">popup</keyword>
+    <keyword ref="tqcombobox.html#removeItem">removeItem</keyword>
+    <keyword ref="tqcombobox.html#returnPressed">returnPressed</keyword>
+    <keyword ref="tqcombobox.html#setAutoCompletion">setAutoCompletion</keyword>
+    <keyword ref="tqcombobox.html#setCurrentItem">setCurrentItem</keyword>
+    <keyword ref="tqcombobox.html#setCurrentText">setCurrentText</keyword>
+    <keyword ref="tqcombobox.html#setDuplicatesEnabled">setDuplicatesEnabled</keyword>
+    <keyword ref="tqcombobox.html#setEditText">setEditText</keyword>
+    <keyword ref="tqcombobox.html#setEditable">setEditable</keyword>
+    <keyword ref="tqcombobox.html#setFont">setFont</keyword>
+    <keyword ref="tqcombobox.html#setInsertionPolicy">setInsertionPolicy</keyword>
+    <keyword ref="tqcombobox.html#setLineEdit">setLineEdit</keyword>
+    <keyword ref="tqcombobox.html#setListBox">setListBox</keyword>
+    <keyword ref="tqcombobox.html#setMaxCount">setMaxCount</keyword>
+    <keyword ref="tqcombobox.html#setPalette">setPalette</keyword>
+    <keyword ref="tqcombobox.html#setSizeLimit">setSizeLimit</keyword>
+    <keyword ref="tqcombobox.html#setValidator">setValidator</keyword>
+    <keyword ref="tqcombobox.html#sizeLimit">sizeLimit</keyword>
+    <keyword ref="tqcombobox.html#sizeLimit-prop">sizeLimit</keyword>
+    <keyword ref="tqcombobox.html#text">text</keyword>
+    <keyword ref="tqcombobox.html#textChanged">textChanged</keyword>
+    <keyword ref="tqcombobox.html#validator">validator</keyword>
+    <keyword ref="tqcombobox.html#~TQComboBox">~TQComboBox</keyword>
+    <section ref="tqcombobox-members.html" title="List of All Member Functions"/>
+    <section ref="tqcombobox-h.html" title="Header File"/>
 </section>
-<section ref="qcombotableitem.html" title="QComboTableItem Class Reference">
-    <keyword ref="qcombotableitem.html">QComboTableItem</keyword>
-    <keyword ref="qcombotableitem.html#count">count</keyword>
-    <keyword ref="qcombotableitem.html#currentItem">currentItem</keyword>
-    <keyword ref="qcombotableitem.html#currentText">currentText</keyword>
-    <keyword ref="qcombotableitem.html#isEditable">isEditable</keyword>
-    <keyword ref="qcombotableitem.html#rtti">rtti</keyword>
-    <keyword ref="qcombotableitem.html#setCurrentItem">setCurrentItem</keyword>
-    <keyword ref="qcombotableitem.html#setEditable">setEditable</keyword>
-    <keyword ref="qcombotableitem.html#setStringList">setStringList</keyword>
-    <keyword ref="qcombotableitem.html#text">text</keyword>
-    <keyword ref="qcombotableitem.html#~QComboTableItem">~QComboTableItem</keyword>
-    <section ref="qcombotableitem-members.html" title="List of All Member Functions"/>
+<section ref="tqcombotableitem.html" title="TQComboTableItem Class Reference">
+    <keyword ref="tqcombotableitem.html">TQComboTableItem</keyword>
+    <keyword ref="tqcombotableitem.html#count">count</keyword>
+    <keyword ref="tqcombotableitem.html#currentItem">currentItem</keyword>
+    <keyword ref="tqcombotableitem.html#currentText">currentText</keyword>
+    <keyword ref="tqcombotableitem.html#isEditable">isEditable</keyword>
+    <keyword ref="tqcombotableitem.html#rtti">rtti</keyword>
+    <keyword ref="tqcombotableitem.html#setCurrentItem">setCurrentItem</keyword>
+    <keyword ref="tqcombotableitem.html#setEditable">setEditable</keyword>
+    <keyword ref="tqcombotableitem.html#setStringList">setStringList</keyword>
+    <keyword ref="tqcombotableitem.html#text">text</keyword>
+    <keyword ref="tqcombotableitem.html#~TQComboTableItem">~TQComboTableItem</keyword>
+    <section ref="tqcombotableitem-members.html" title="List of All Member Functions"/>
     <section ref="qtable-h.html" title="Header File"/>
 </section>
 <section ref="ntqcommonstyle.html" title="QCommonStyle Class Reference">
@@ -1614,76 +1614,76 @@
     <section ref="tqdesktopwidget-members.html" title="List of All Member Functions"/>
     <section ref="tqdesktopwidget-h.html" title="Header File"/>
 </section>
-<section ref="ntqdial.html" title="QDial Class Reference">
-    <keyword ref="ntqdial.html">QDial</keyword>
-    <keyword ref="ntqdial.html#addLine">addLine</keyword>
-    <keyword ref="ntqdial.html#addPage">addPage</keyword>
-    <keyword ref="ntqdial.html#dialMoved">dialMoved</keyword>
-    <keyword ref="ntqdial.html#dialPressed">dialPressed</keyword>
-    <keyword ref="ntqdial.html#dialReleased">dialReleased</keyword>
-    <keyword ref="ntqdial.html#lineStep">lineStep</keyword>
-    <keyword ref="ntqdial.html#lineStep-prop">lineStep</keyword>
-    <keyword ref="ntqdial.html#maxValue">maxValue</keyword>
-    <keyword ref="ntqdial.html#maxValue-prop">maxValue</keyword>
-    <keyword ref="ntqdial.html#minValue">minValue</keyword>
-    <keyword ref="ntqdial.html#minValue-prop">minValue</keyword>
-    <keyword ref="ntqdial.html#notchSize">notchSize</keyword>
-    <keyword ref="ntqdial.html#notchSize-prop">notchSize</keyword>
-    <keyword ref="ntqdial.html#notchTarget">notchTarget</keyword>
-    <keyword ref="ntqdial.html#notchTarget-prop">notchTarget</keyword>
-    <keyword ref="ntqdial.html#notchesVisible">notchesVisible</keyword>
-    <keyword ref="ntqdial.html#notchesVisible-prop">notchesVisible</keyword>
-    <keyword ref="ntqdial.html#pageStep">pageStep</keyword>
-    <keyword ref="ntqdial.html#pageStep-prop">pageStep</keyword>
-    <keyword ref="ntqdial.html#rangeChange">rangeChange</keyword>
-    <keyword ref="ntqdial.html#repaintScreen">repaintScreen</keyword>
-    <keyword ref="ntqdial.html#setLineStep">setLineStep</keyword>
-    <keyword ref="ntqdial.html#setMaxValue">setMaxValue</keyword>
-    <keyword ref="ntqdial.html#setMinValue">setMinValue</keyword>
-    <keyword ref="ntqdial.html#setNotchTarget">setNotchTarget</keyword>
-    <keyword ref="ntqdial.html#setNotchesVisible">setNotchesVisible</keyword>
-    <keyword ref="ntqdial.html#setPageStep">setPageStep</keyword>
-    <keyword ref="ntqdial.html#setTracking">setTracking</keyword>
-    <keyword ref="ntqdial.html#setValue">setValue</keyword>
-    <keyword ref="ntqdial.html#setWrapping">setWrapping</keyword>
-    <keyword ref="ntqdial.html#subtractLine">subtractLine</keyword>
-    <keyword ref="ntqdial.html#subtractPage">subtractPage</keyword>
-    <keyword ref="ntqdial.html#tracking">tracking</keyword>
-    <keyword ref="ntqdial.html#tracking-prop">tracking</keyword>
-    <keyword ref="ntqdial.html#value">value</keyword>
-    <keyword ref="ntqdial.html#value-prop">value</keyword>
-    <keyword ref="ntqdial.html#valueChange">valueChange</keyword>
-    <keyword ref="ntqdial.html#valueChanged">valueChanged</keyword>
-    <keyword ref="ntqdial.html#wrapping">wrapping</keyword>
-    <keyword ref="ntqdial.html#wrapping-prop">wrapping</keyword>
-    <keyword ref="ntqdial.html#~QDial">~QDial</keyword>
-    <section ref="qdial-members.html" title="List of All Member Functions"/>
-    <section ref="qdial-h.html" title="Header File"/>
+<section ref="tqdial.html" title="TQDial Class Reference">
+    <keyword ref="tqdial.html">TQDial</keyword>
+    <keyword ref="tqdial.html#addLine">addLine</keyword>
+    <keyword ref="tqdial.html#addPage">addPage</keyword>
+    <keyword ref="tqdial.html#dialMoved">dialMoved</keyword>
+    <keyword ref="tqdial.html#dialPressed">dialPressed</keyword>
+    <keyword ref="tqdial.html#dialReleased">dialReleased</keyword>
+    <keyword ref="tqdial.html#lineStep">lineStep</keyword>
+    <keyword ref="tqdial.html#lineStep-prop">lineStep</keyword>
+    <keyword ref="tqdial.html#maxValue">maxValue</keyword>
+    <keyword ref="tqdial.html#maxValue-prop">maxValue</keyword>
+    <keyword ref="tqdial.html#minValue">minValue</keyword>
+    <keyword ref="tqdial.html#minValue-prop">minValue</keyword>
+    <keyword ref="tqdial.html#notchSize">notchSize</keyword>
+    <keyword ref="tqdial.html#notchSize-prop">notchSize</keyword>
+    <keyword ref="tqdial.html#notchTarget">notchTarget</keyword>
+    <keyword ref="tqdial.html#notchTarget-prop">notchTarget</keyword>
+    <keyword ref="tqdial.html#notchesVisible">notchesVisible</keyword>
+    <keyword ref="tqdial.html#notchesVisible-prop">notchesVisible</keyword>
+    <keyword ref="tqdial.html#pageStep">pageStep</keyword>
+    <keyword ref="tqdial.html#pageStep-prop">pageStep</keyword>
+    <keyword ref="tqdial.html#rangeChange">rangeChange</keyword>
+    <keyword ref="tqdial.html#repaintScreen">repaintScreen</keyword>
+    <keyword ref="tqdial.html#setLineStep">setLineStep</keyword>
+    <keyword ref="tqdial.html#setMaxValue">setMaxValue</keyword>
+    <keyword ref="tqdial.html#setMinValue">setMinValue</keyword>
+    <keyword ref="tqdial.html#setNotchTarget">setNotchTarget</keyword>
+    <keyword ref="tqdial.html#setNotchesVisible">setNotchesVisible</keyword>
+    <keyword ref="tqdial.html#setPageStep">setPageStep</keyword>
+    <keyword ref="tqdial.html#setTracking">setTracking</keyword>
+    <keyword ref="tqdial.html#setValue">setValue</keyword>
+    <keyword ref="tqdial.html#setWrapping">setWrapping</keyword>
+    <keyword ref="tqdial.html#subtractLine">subtractLine</keyword>
+    <keyword ref="tqdial.html#subtractPage">subtractPage</keyword>
+    <keyword ref="tqdial.html#tracking">tracking</keyword>
+    <keyword ref="tqdial.html#tracking-prop">tracking</keyword>
+    <keyword ref="tqdial.html#value">value</keyword>
+    <keyword ref="tqdial.html#value-prop">value</keyword>
+    <keyword ref="tqdial.html#valueChange">valueChange</keyword>
+    <keyword ref="tqdial.html#valueChanged">valueChanged</keyword>
+    <keyword ref="tqdial.html#wrapping">wrapping</keyword>
+    <keyword ref="tqdial.html#wrapping-prop">wrapping</keyword>
+    <keyword ref="tqdial.html#~TQDial">~TQDial</keyword>
+    <section ref="tqdial-members.html" title="List of All Member Functions"/>
+    <section ref="tqdial-h.html" title="Header File"/>
 </section>
-<section ref="ntqdialog.html" title="QDialog Class Reference">
-    <keyword ref="ntqdialog.html">QDialog</keyword>
-    <keyword ref="ntqdialog.html#DialogCode">DialogCode</keyword>
-    <keyword ref="ntqdialog.html#accept">accept</keyword>
-    <keyword ref="ntqdialog.html#done">done</keyword>
-    <keyword ref="ntqdialog.html#exec">exec</keyword>
-    <keyword ref="ntqdialog.html#extension">extension</keyword>
-    <keyword ref="ntqdialog.html#isModal">isModal</keyword>
-    <keyword ref="ntqdialog.html#isSizeGripEnabled">isSizeGripEnabled</keyword>
-    <keyword ref="ntqdialog.html#modal-prop">modal</keyword>
-    <keyword ref="ntqdialog.html#orientation">orientation</keyword>
-    <keyword ref="ntqdialog.html#reject">reject</keyword>
-    <keyword ref="ntqdialog.html#result">result</keyword>
-    <keyword ref="ntqdialog.html#setExtension">setExtension</keyword>
-    <keyword ref="ntqdialog.html#setModal">setModal</keyword>
-    <keyword ref="ntqdialog.html#setOrientation">setOrientation</keyword>
-    <keyword ref="ntqdialog.html#setResult">setResult</keyword>
-    <keyword ref="ntqdialog.html#setSizeGripEnabled">setSizeGripEnabled</keyword>
-    <keyword ref="ntqdialog.html#show">show</keyword>
-    <keyword ref="ntqdialog.html#showExtension">showExtension</keyword>
-    <keyword ref="ntqdialog.html#sizeGripEnabled-prop">sizeGripEnabled</keyword>
-    <keyword ref="ntqdialog.html#~QDialog">~QDialog</keyword>
-    <section ref="qdialog-members.html" title="List of All Member Functions"/>
-    <section ref="qdialog-h.html" title="Header File"/>
+<section ref="tqdialog.html" title="TQDialog Class Reference">
+    <keyword ref="tqdialog.html">TQDialog</keyword>
+    <keyword ref="tqdialog.html#DialogCode">DialogCode</keyword>
+    <keyword ref="tqdialog.html#accept">accept</keyword>
+    <keyword ref="tqdialog.html#done">done</keyword>
+    <keyword ref="tqdialog.html#exec">exec</keyword>
+    <keyword ref="tqdialog.html#extension">extension</keyword>
+    <keyword ref="tqdialog.html#isModal">isModal</keyword>
+    <keyword ref="tqdialog.html#isSizeGripEnabled">isSizeGripEnabled</keyword>
+    <keyword ref="tqdialog.html#modal-prop">modal</keyword>
+    <keyword ref="tqdialog.html#orientation">orientation</keyword>
+    <keyword ref="tqdialog.html#reject">reject</keyword>
+    <keyword ref="tqdialog.html#result">result</keyword>
+    <keyword ref="tqdialog.html#setExtension">setExtension</keyword>
+    <keyword ref="tqdialog.html#setModal">setModal</keyword>
+    <keyword ref="tqdialog.html#setOrientation">setOrientation</keyword>
+    <keyword ref="tqdialog.html#setResult">setResult</keyword>
+    <keyword ref="tqdialog.html#setSizeGripEnabled">setSizeGripEnabled</keyword>
+    <keyword ref="tqdialog.html#show">show</keyword>
+    <keyword ref="tqdialog.html#showExtension">showExtension</keyword>
+    <keyword ref="tqdialog.html#sizeGripEnabled-prop">sizeGripEnabled</keyword>
+    <keyword ref="tqdialog.html#~TQDialog">~TQDialog</keyword>
+    <section ref="tqdialog-members.html" title="List of All Member Functions"/>
+    <section ref="tqdialog-h.html" title="Header File"/>
 </section>
 <section ref="tqdict.html" title="TQDict Class Reference">
     <keyword ref="tqdict.html">TQDict</keyword>
@@ -3854,37 +3854,37 @@
     <section ref="qlayoutiterator-members.html" title="List of All Member Functions"/>
     <section ref="qlayout-h.html" title="Header File"/>
 </section>
-<section ref="ntqlcdnumber.html" title="QLCDNumber Class Reference">
-    <keyword ref="ntqlcdnumber.html">QLCDNumber</keyword>
-    <keyword ref="ntqlcdnumber.html#Mode">Mode</keyword>
-    <keyword ref="ntqlcdnumber.html#SegmentStyle">SegmentStyle</keyword>
-    <keyword ref="ntqlcdnumber.html#checkOverflow">checkOverflow</keyword>
-    <keyword ref="ntqlcdnumber.html#display">display</keyword>
-    <keyword ref="ntqlcdnumber.html#drawContents">drawContents</keyword>
-    <keyword ref="ntqlcdnumber.html#intValue">intValue</keyword>
-    <keyword ref="ntqlcdnumber.html#intValue-prop">intValue</keyword>
-    <keyword ref="ntqlcdnumber.html#mode">mode</keyword>
-    <keyword ref="ntqlcdnumber.html#mode-prop">mode</keyword>
-    <keyword ref="ntqlcdnumber.html#numDigits">numDigits</keyword>
-    <keyword ref="ntqlcdnumber.html#numDigits-prop">numDigits</keyword>
-    <keyword ref="ntqlcdnumber.html#overflow">overflow</keyword>
-    <keyword ref="ntqlcdnumber.html#segmentStyle">segmentStyle</keyword>
-    <keyword ref="ntqlcdnumber.html#segmentStyle-prop">segmentStyle</keyword>
-    <keyword ref="ntqlcdnumber.html#setBinMode">setBinMode</keyword>
-    <keyword ref="ntqlcdnumber.html#setDecMode">setDecMode</keyword>
-    <keyword ref="ntqlcdnumber.html#setHexMode">setHexMode</keyword>
-    <keyword ref="ntqlcdnumber.html#setMode">setMode</keyword>
-    <keyword ref="ntqlcdnumber.html#setNumDigits">setNumDigits</keyword>
-    <keyword ref="ntqlcdnumber.html#setOctMode">setOctMode</keyword>
-    <keyword ref="ntqlcdnumber.html#setSegmentStyle">setSegmentStyle</keyword>
-    <keyword ref="ntqlcdnumber.html#setSmallDecimalPoint">setSmallDecimalPoint</keyword>
-    <keyword ref="ntqlcdnumber.html#smallDecimalPoint">smallDecimalPoint</keyword>
-    <keyword ref="ntqlcdnumber.html#smallDecimalPoint-prop">smallDecimalPoint</keyword>
-    <keyword ref="ntqlcdnumber.html#value">value</keyword>
-    <keyword ref="ntqlcdnumber.html#value-prop">value</keyword>
-    <keyword ref="ntqlcdnumber.html#~QLCDNumber">~QLCDNumber</keyword>
-    <section ref="qlcdnumber-members.html" title="List of All Member Functions"/>
-    <section ref="qlcdnumber-h.html" title="Header File"/>
+<section ref="tqlcdnumber.html" title="TQLCDNumber Class Reference">
+    <keyword ref="tqlcdnumber.html">TQLCDNumber</keyword>
+    <keyword ref="tqlcdnumber.html#Mode">Mode</keyword>
+    <keyword ref="tqlcdnumber.html#SegmentStyle">SegmentStyle</keyword>
+    <keyword ref="tqlcdnumber.html#checkOverflow">checkOverflow</keyword>
+    <keyword ref="tqlcdnumber.html#display">display</keyword>
+    <keyword ref="tqlcdnumber.html#drawContents">drawContents</keyword>
+    <keyword ref="tqlcdnumber.html#intValue">intValue</keyword>
+    <keyword ref="tqlcdnumber.html#intValue-prop">intValue</keyword>
+    <keyword ref="tqlcdnumber.html#mode">mode</keyword>
+    <keyword ref="tqlcdnumber.html#mode-prop">mode</keyword>
+    <keyword ref="tqlcdnumber.html#numDigits">numDigits</keyword>
+    <keyword ref="tqlcdnumber.html#numDigits-prop">numDigits</keyword>
+    <keyword ref="tqlcdnumber.html#overflow">overflow</keyword>
+    <keyword ref="tqlcdnumber.html#segmentStyle">segmentStyle</keyword>
+    <keyword ref="tqlcdnumber.html#segmentStyle-prop">segmentStyle</keyword>
+    <keyword ref="tqlcdnumber.html#setBinMode">setBinMode</keyword>
+    <keyword ref="tqlcdnumber.html#setDecMode">setDecMode</keyword>
+    <keyword ref="tqlcdnumber.html#setHexMode">setHexMode</keyword>
+    <keyword ref="tqlcdnumber.html#setMode">setMode</keyword>
+    <keyword ref="tqlcdnumber.html#setNumDigits">setNumDigits</keyword>
+    <keyword ref="tqlcdnumber.html#setOctMode">setOctMode</keyword>
+    <keyword ref="tqlcdnumber.html#setSegmentStyle">setSegmentStyle</keyword>
+    <keyword ref="tqlcdnumber.html#setSmallDecimalPoint">setSmallDecimalPoint</keyword>
+    <keyword ref="tqlcdnumber.html#smallDecimalPoint">smallDecimalPoint</keyword>
+    <keyword ref="tqlcdnumber.html#smallDecimalPoint-prop">smallDecimalPoint</keyword>
+    <keyword ref="tqlcdnumber.html#value">value</keyword>
+    <keyword ref="tqlcdnumber.html#value-prop">value</keyword>
+    <keyword ref="tqlcdnumber.html#~TQLCDNumber">~TQLCDNumber</keyword>
+    <section ref="tqlcdnumber-members.html" title="List of All Member Functions"/>
+    <section ref="tqlcdnumber-h.html" title="Header File"/>
 </section>
 <section ref="ntqlibrary.html" title="QLibrary Class Reference">
     <keyword ref="ntqlibrary.html">QLibrary</keyword>
@@ -3899,84 +3899,84 @@
     <section ref="qlibrary-members.html" title="List of All Member Functions"/>
     <section ref="qlibrary-h.html" title="Header File"/>
 </section>
-<section ref="ntqlineedit.html" title="QLineEdit Class Reference">
-    <keyword ref="ntqlineedit.html">QLineEdit</keyword>
-    <keyword ref="ntqlineedit.html#EchoMode">EchoMode</keyword>
-    <keyword ref="ntqlineedit.html#acceptableInput-prop">acceptableInput</keyword>
-    <keyword ref="ntqlineedit.html#alignment">alignment</keyword>
-    <keyword ref="ntqlineedit.html#alignment-prop">alignment</keyword>
-    <keyword ref="ntqlineedit.html#backspace">backspace</keyword>
-    <keyword ref="ntqlineedit.html#clear">clear</keyword>
-    <keyword ref="ntqlineedit.html#clearModified">clearModified</keyword>
-    <keyword ref="ntqlineedit.html#clearValidator">clearValidator</keyword>
-    <keyword ref="ntqlineedit.html#copy">copy</keyword>
-    <keyword ref="ntqlineedit.html#createPopupMenu">createPopupMenu</keyword>
-    <keyword ref="ntqlineedit.html#cursorBackward">cursorBackward</keyword>
-    <keyword ref="ntqlineedit.html#cursorForward">cursorForward</keyword>
-    <keyword ref="ntqlineedit.html#cursorPosition">cursorPosition</keyword>
-    <keyword ref="ntqlineedit.html#cursorPosition-prop">cursorPosition</keyword>
-    <keyword ref="ntqlineedit.html#cursorWordBackward">cursorWordBackward</keyword>
-    <keyword ref="ntqlineedit.html#cursorWordForward">cursorWordForward</keyword>
-    <keyword ref="ntqlineedit.html#cut">cut</keyword>
-    <keyword ref="ntqlineedit.html#del">del</keyword>
-    <keyword ref="ntqlineedit.html#deselect">deselect</keyword>
-    <keyword ref="ntqlineedit.html#displayText">displayText</keyword>
-    <keyword ref="ntqlineedit.html#displayText-prop">displayText</keyword>
-    <keyword ref="ntqlineedit.html#dragEnabled">dragEnabled</keyword>
-    <keyword ref="ntqlineedit.html#dragEnabled-prop">dragEnabled</keyword>
-    <keyword ref="ntqlineedit.html#echoMode">echoMode</keyword>
-    <keyword ref="ntqlineedit.html#echoMode-prop">echoMode</keyword>
-    <keyword ref="ntqlineedit.html#end">end</keyword>
-    <keyword ref="ntqlineedit.html#frame">frame</keyword>
-    <keyword ref="ntqlineedit.html#frame-prop">frame</keyword>
-    <keyword ref="ntqlineedit.html#hasAcceptableInput">hasAcceptableInput</keyword>
-    <keyword ref="ntqlineedit.html#hasSelectedText">hasSelectedText</keyword>
-    <keyword ref="ntqlineedit.html#hasSelectedText-prop">hasSelectedText</keyword>
-    <keyword ref="ntqlineedit.html#home">home</keyword>
-    <keyword ref="ntqlineedit.html#inputMask">inputMask</keyword>
-    <keyword ref="ntqlineedit.html#inputMask-prop">inputMask</keyword>
-    <keyword ref="ntqlineedit.html#insert">insert</keyword>
-    <keyword ref="ntqlineedit.html#isModified">isModified</keyword>
-    <keyword ref="ntqlineedit.html#isReadOnly">isReadOnly</keyword>
-    <keyword ref="ntqlineedit.html#isRedoAvailable">isRedoAvailable</keyword>
-    <keyword ref="ntqlineedit.html#isUndoAvailable">isUndoAvailable</keyword>
-    <keyword ref="ntqlineedit.html#keyPressEvent">keyPressEvent</keyword>
-    <keyword ref="ntqlineedit.html#lostFocus">lostFocus</keyword>
-    <keyword ref="ntqlineedit.html#maxLength">maxLength</keyword>
-    <keyword ref="ntqlineedit.html#maxLength-prop">maxLength</keyword>
-    <keyword ref="ntqlineedit.html#minimumSizeHint">minimumSizeHint</keyword>
-    <keyword ref="ntqlineedit.html#modified-prop">modified</keyword>
-    <keyword ref="ntqlineedit.html#paste">paste</keyword>
-    <keyword ref="ntqlineedit.html#readOnly-prop">readOnly</keyword>
-    <keyword ref="ntqlineedit.html#redo">redo</keyword>
-    <keyword ref="ntqlineedit.html#redoAvailable-prop">redoAvailable</keyword>
-    <keyword ref="ntqlineedit.html#returnPressed">returnPressed</keyword>
-    <keyword ref="ntqlineedit.html#selectAll">selectAll</keyword>
-    <keyword ref="ntqlineedit.html#selectedText">selectedText</keyword>
-    <keyword ref="ntqlineedit.html#selectedText-prop">selectedText</keyword>
-    <keyword ref="ntqlineedit.html#selectionChanged">selectionChanged</keyword>
-    <keyword ref="ntqlineedit.html#selectionStart">selectionStart</keyword>
-    <keyword ref="ntqlineedit.html#setAlignment">setAlignment</keyword>
-    <keyword ref="ntqlineedit.html#setCursorPosition">setCursorPosition</keyword>
-    <keyword ref="ntqlineedit.html#setDragEnabled">setDragEnabled</keyword>
-    <keyword ref="ntqlineedit.html#setEchoMode">setEchoMode</keyword>
-    <keyword ref="ntqlineedit.html#setFrame">setFrame</keyword>
-    <keyword ref="ntqlineedit.html#setInputMask">setInputMask</keyword>
-    <keyword ref="ntqlineedit.html#setMaxLength">setMaxLength</keyword>
-    <keyword ref="ntqlineedit.html#setReadOnly">setReadOnly</keyword>
-    <keyword ref="ntqlineedit.html#setSelection">setSelection</keyword>
-    <keyword ref="ntqlineedit.html#setText">setText</keyword>
-    <keyword ref="ntqlineedit.html#setValidator">setValidator</keyword>
-    <keyword ref="ntqlineedit.html#sizeHint">sizeHint</keyword>
-    <keyword ref="ntqlineedit.html#text">text</keyword>
-    <keyword ref="ntqlineedit.html#text-prop">text</keyword>
-    <keyword ref="ntqlineedit.html#textChanged">textChanged</keyword>
-    <keyword ref="ntqlineedit.html#undo">undo</keyword>
-    <keyword ref="ntqlineedit.html#undoAvailable-prop">undoAvailable</keyword>
-    <keyword ref="ntqlineedit.html#validator">validator</keyword>
-    <keyword ref="ntqlineedit.html#~QLineEdit">~QLineEdit</keyword>
-    <section ref="qlineedit-members.html" title="List of All Member Functions"/>
-    <section ref="qlineedit-h.html" title="Header File"/>
+<section ref="tqlineedit.html" title="TQLineEdit Class Reference">
+    <keyword ref="tqlineedit.html">TQLineEdit</keyword>
+    <keyword ref="tqlineedit.html#EchoMode">EchoMode</keyword>
+    <keyword ref="tqlineedit.html#acceptableInput-prop">acceptableInput</keyword>
+    <keyword ref="tqlineedit.html#alignment">alignment</keyword>
+    <keyword ref="tqlineedit.html#alignment-prop">alignment</keyword>
+    <keyword ref="tqlineedit.html#backspace">backspace</keyword>
+    <keyword ref="tqlineedit.html#clear">clear</keyword>
+    <keyword ref="tqlineedit.html#clearModified">clearModified</keyword>
+    <keyword ref="tqlineedit.html#clearValidator">clearValidator</keyword>
+    <keyword ref="tqlineedit.html#copy">copy</keyword>
+    <keyword ref="tqlineedit.html#createPopupMenu">createPopupMenu</keyword>
+    <keyword ref="tqlineedit.html#cursorBackward">cursorBackward</keyword>
+    <keyword ref="tqlineedit.html#cursorForward">cursorForward</keyword>
+    <keyword ref="tqlineedit.html#cursorPosition">cursorPosition</keyword>
+    <keyword ref="tqlineedit.html#cursorPosition-prop">cursorPosition</keyword>
+    <keyword ref="tqlineedit.html#cursorWordBackward">cursorWordBackward</keyword>
+    <keyword ref="tqlineedit.html#cursorWordForward">cursorWordForward</keyword>
+    <keyword ref="tqlineedit.html#cut">cut</keyword>
+    <keyword ref="tqlineedit.html#del">del</keyword>
+    <keyword ref="tqlineedit.html#deselect">deselect</keyword>
+    <keyword ref="tqlineedit.html#displayText">displayText</keyword>
+    <keyword ref="tqlineedit.html#displayText-prop">displayText</keyword>
+    <keyword ref="tqlineedit.html#dragEnabled">dragEnabled</keyword>
+    <keyword ref="tqlineedit.html#dragEnabled-prop">dragEnabled</keyword>
+    <keyword ref="tqlineedit.html#echoMode">echoMode</keyword>
+    <keyword ref="tqlineedit.html#echoMode-prop">echoMode</keyword>
+    <keyword ref="tqlineedit.html#end">end</keyword>
+    <keyword ref="tqlineedit.html#frame">frame</keyword>
+    <keyword ref="tqlineedit.html#frame-prop">frame</keyword>
+    <keyword ref="tqlineedit.html#hasAcceptableInput">hasAcceptableInput</keyword>
+    <keyword ref="tqlineedit.html#hasSelectedText">hasSelectedText</keyword>
+    <keyword ref="tqlineedit.html#hasSelectedText-prop">hasSelectedText</keyword>
+    <keyword ref="tqlineedit.html#home">home</keyword>
+    <keyword ref="tqlineedit.html#inputMask">inputMask</keyword>
+    <keyword ref="tqlineedit.html#inputMask-prop">inputMask</keyword>
+    <keyword ref="tqlineedit.html#insert">insert</keyword>
+    <keyword ref="tqlineedit.html#isModified">isModified</keyword>
+    <keyword ref="tqlineedit.html#isReadOnly">isReadOnly</keyword>
+    <keyword ref="tqlineedit.html#isRedoAvailable">isRedoAvailable</keyword>
+    <keyword ref="tqlineedit.html#isUndoAvailable">isUndoAvailable</keyword>
+    <keyword ref="tqlineedit.html#keyPressEvent">keyPressEvent</keyword>
+    <keyword ref="tqlineedit.html#lostFocus">lostFocus</keyword>
+    <keyword ref="tqlineedit.html#maxLength">maxLength</keyword>
+    <keyword ref="tqlineedit.html#maxLength-prop">maxLength</keyword>
+    <keyword ref="tqlineedit.html#minimumSizeHint">minimumSizeHint</keyword>
+    <keyword ref="tqlineedit.html#modified-prop">modified</keyword>
+    <keyword ref="tqlineedit.html#paste">paste</keyword>
+    <keyword ref="tqlineedit.html#readOnly-prop">readOnly</keyword>
+    <keyword ref="tqlineedit.html#redo">redo</keyword>
+    <keyword ref="tqlineedit.html#redoAvailable-prop">redoAvailable</keyword>
+    <keyword ref="tqlineedit.html#returnPressed">returnPressed</keyword>
+    <keyword ref="tqlineedit.html#selectAll">selectAll</keyword>
+    <keyword ref="tqlineedit.html#selectedText">selectedText</keyword>
+    <keyword ref="tqlineedit.html#selectedText-prop">selectedText</keyword>
+    <keyword ref="tqlineedit.html#selectionChanged">selectionChanged</keyword>
+    <keyword ref="tqlineedit.html#selectionStart">selectionStart</keyword>
+    <keyword ref="tqlineedit.html#setAlignment">setAlignment</keyword>
+    <keyword ref="tqlineedit.html#setCursorPosition">setCursorPosition</keyword>
+    <keyword ref="tqlineedit.html#setDragEnabled">setDragEnabled</keyword>
+    <keyword ref="tqlineedit.html#setEchoMode">setEchoMode</keyword>
+    <keyword ref="tqlineedit.html#setFrame">setFrame</keyword>
+    <keyword ref="tqlineedit.html#setInputMask">setInputMask</keyword>
+    <keyword ref="tqlineedit.html#setMaxLength">setMaxLength</keyword>
+    <keyword ref="tqlineedit.html#setReadOnly">setReadOnly</keyword>
+    <keyword ref="tqlineedit.html#setSelection">setSelection</keyword>
+    <keyword ref="tqlineedit.html#setText">setText</keyword>
+    <keyword ref="tqlineedit.html#setValidator">setValidator</keyword>
+    <keyword ref="tqlineedit.html#sizeHint">sizeHint</keyword>
+    <keyword ref="tqlineedit.html#text">text</keyword>
+    <keyword ref="tqlineedit.html#text-prop">text</keyword>
+    <keyword ref="tqlineedit.html#textChanged">textChanged</keyword>
+    <keyword ref="tqlineedit.html#undo">undo</keyword>
+    <keyword ref="tqlineedit.html#undoAvailable-prop">undoAvailable</keyword>
+    <keyword ref="tqlineedit.html#validator">validator</keyword>
+    <keyword ref="tqlineedit.html#~TQLineEdit">~TQLineEdit</keyword>
+    <section ref="tqlineedit-members.html" title="List of All Member Functions"/>
+    <section ref="tqlineedit-h.html" title="Header File"/>
 </section>
 <section ref="ntqlistbox.html" title="QListBox Class Reference">
     <keyword ref="ntqlistbox.html">QListBox</keyword>
@@ -5759,39 +5759,39 @@
     <section ref="tqptrvector-members.html" title="List of All Member Functions"/>
     <section ref="tqptrvector-h.html" title="Header File"/>
 </section>
-<section ref="ntqpushbutton.html" title="QPushButton Class Reference">
-    <keyword ref="ntqpushbutton.html">QPushButton</keyword>
-    <keyword ref="ntqpushbutton.html#autoDefault">autoDefault</keyword>
-    <keyword ref="ntqpushbutton.html#autoDefault-prop">autoDefault</keyword>
-    <keyword ref="ntqpushbutton.html#autoMask-prop">autoMask</keyword>
-    <keyword ref="ntqpushbutton.html#default-prop">default</keyword>
-    <keyword ref="ntqpushbutton.html#flat-prop">flat</keyword>
-    <keyword ref="ntqpushbutton.html#iconSet">iconSet</keyword>
-    <keyword ref="ntqpushbutton.html#iconSet-prop">iconSet</keyword>
-    <keyword ref="ntqpushbutton.html#isDefault">isDefault</keyword>
-    <keyword ref="ntqpushbutton.html#isFlat">isFlat</keyword>
-    <keyword ref="ntqpushbutton.html#on-prop">on</keyword>
-    <keyword ref="ntqpushbutton.html#popup">popup</keyword>
-    <keyword ref="ntqpushbutton.html#setAutoDefault">setAutoDefault</keyword>
-    <keyword ref="ntqpushbutton.html#setDefault">setDefault</keyword>
-    <keyword ref="ntqpushbutton.html#setFlat">setFlat</keyword>
-    <keyword ref="ntqpushbutton.html#setIconSet">setIconSet</keyword>
-    <keyword ref="ntqpushbutton.html#setOn">setOn</keyword>
-    <keyword ref="ntqpushbutton.html#setPopup">setPopup</keyword>
-    <keyword ref="ntqpushbutton.html#setToggleButton">setToggleButton</keyword>
-    <keyword ref="ntqpushbutton.html#toggleButton-prop">toggleButton</keyword>
-    <keyword ref="ntqpushbutton.html#~QPushButton">~QPushButton</keyword>
-    <section ref="qpushbutton-members.html" title="List of All Member Functions"/>
-    <section ref="qpushbutton-h.html" title="Header File"/>
+<section ref="tqpushbutton.html" title="TQPushButton Class Reference">
+    <keyword ref="tqpushbutton.html">TQPushButton</keyword>
+    <keyword ref="tqpushbutton.html#autoDefault">autoDefault</keyword>
+    <keyword ref="tqpushbutton.html#autoDefault-prop">autoDefault</keyword>
+    <keyword ref="tqpushbutton.html#autoMask-prop">autoMask</keyword>
+    <keyword ref="tqpushbutton.html#default-prop">default</keyword>
+    <keyword ref="tqpushbutton.html#flat-prop">flat</keyword>
+    <keyword ref="tqpushbutton.html#iconSet">iconSet</keyword>
+    <keyword ref="tqpushbutton.html#iconSet-prop">iconSet</keyword>
+    <keyword ref="tqpushbutton.html#isDefault">isDefault</keyword>
+    <keyword ref="tqpushbutton.html#isFlat">isFlat</keyword>
+    <keyword ref="tqpushbutton.html#on-prop">on</keyword>
+    <keyword ref="tqpushbutton.html#popup">popup</keyword>
+    <keyword ref="tqpushbutton.html#setAutoDefault">setAutoDefault</keyword>
+    <keyword ref="tqpushbutton.html#setDefault">setDefault</keyword>
+    <keyword ref="tqpushbutton.html#setFlat">setFlat</keyword>
+    <keyword ref="tqpushbutton.html#setIconSet">setIconSet</keyword>
+    <keyword ref="tqpushbutton.html#setOn">setOn</keyword>
+    <keyword ref="tqpushbutton.html#setPopup">setPopup</keyword>
+    <keyword ref="tqpushbutton.html#setToggleButton">setToggleButton</keyword>
+    <keyword ref="tqpushbutton.html#toggleButton-prop">toggleButton</keyword>
+    <keyword ref="tqpushbutton.html#~TQPushButton">~TQPushButton</keyword>
+    <section ref="tqpushbutton-members.html" title="List of All Member Functions"/>
+    <section ref="tqpushbutton-h.html" title="Header File"/>
 </section>
-<section ref="ntqradiobutton.html" title="QRadioButton Class Reference">
-    <keyword ref="ntqradiobutton.html">QRadioButton</keyword>
-    <keyword ref="ntqradiobutton.html#autoMask-prop">autoMask</keyword>
-    <keyword ref="ntqradiobutton.html#checked-prop">checked</keyword>
-    <keyword ref="ntqradiobutton.html#isChecked">isChecked</keyword>
-    <keyword ref="ntqradiobutton.html#setChecked">setChecked</keyword>
-    <section ref="qradiobutton-members.html" title="List of All Member Functions"/>
-    <section ref="qradiobutton-h.html" title="Header File"/>
+<section ref="tqradiobutton.html" title="TQRadioButton Class Reference">
+    <keyword ref="tqradiobutton.html">TQRadioButton</keyword>
+    <keyword ref="tqradiobutton.html#autoMask-prop">autoMask</keyword>
+    <keyword ref="tqradiobutton.html#checked-prop">checked</keyword>
+    <keyword ref="tqradiobutton.html#isChecked">isChecked</keyword>
+    <keyword ref="tqradiobutton.html#setChecked">setChecked</keyword>
+    <section ref="tqradiobutton-members.html" title="List of All Member Functions"/>
+    <section ref="tqradiobutton-h.html" title="Header File"/>
 </section>
 <section ref="ntqrangecontrol.html" title="QRangeControl Class Reference">
     <keyword ref="ntqrangecontrol.html">QRangeControl</keyword>
@@ -5969,136 +5969,136 @@
     <section ref="qresizeevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqscrollbar.html" title="QScrollBar Class Reference">
-    <keyword ref="ntqscrollbar.html">QScrollBar</keyword>
-    <keyword ref="ntqscrollbar.html#doAutoRepeat">doAutoRepeat</keyword>
-    <keyword ref="ntqscrollbar.html#draggingSlider">draggingSlider</keyword>
-    <keyword ref="ntqscrollbar.html#draggingSlider-prop">draggingSlider</keyword>
-    <keyword ref="ntqscrollbar.html#hideEvent">hideEvent</keyword>
-    <keyword ref="ntqscrollbar.html#lineStep">lineStep</keyword>
-    <keyword ref="ntqscrollbar.html#lineStep-prop">lineStep</keyword>
-    <keyword ref="ntqscrollbar.html#maxValue">maxValue</keyword>
-    <keyword ref="ntqscrollbar.html#maxValue-prop">maxValue</keyword>
-    <keyword ref="ntqscrollbar.html#minValue">minValue</keyword>
-    <keyword ref="ntqscrollbar.html#minValue-prop">minValue</keyword>
-    <keyword ref="ntqscrollbar.html#nextLine">nextLine</keyword>
-    <keyword ref="ntqscrollbar.html#nextPage">nextPage</keyword>
-    <keyword ref="ntqscrollbar.html#orientation">orientation</keyword>
-    <keyword ref="ntqscrollbar.html#orientation-prop">orientation</keyword>
-    <keyword ref="ntqscrollbar.html#pageStep">pageStep</keyword>
-    <keyword ref="ntqscrollbar.html#pageStep-prop">pageStep</keyword>
-    <keyword ref="ntqscrollbar.html#prevLine">prevLine</keyword>
-    <keyword ref="ntqscrollbar.html#prevPage">prevPage</keyword>
-    <keyword ref="ntqscrollbar.html#setLineStep">setLineStep</keyword>
-    <keyword ref="ntqscrollbar.html#setMaxValue">setMaxValue</keyword>
-    <keyword ref="ntqscrollbar.html#setMinValue">setMinValue</keyword>
-    <keyword ref="ntqscrollbar.html#setOrientation">setOrientation</keyword>
-    <keyword ref="ntqscrollbar.html#setPageStep">setPageStep</keyword>
-    <keyword ref="ntqscrollbar.html#setPalette">setPalette</keyword>
-    <keyword ref="ntqscrollbar.html#setTracking">setTracking</keyword>
-    <keyword ref="ntqscrollbar.html#setValue">setValue</keyword>
-    <keyword ref="ntqscrollbar.html#sliderMoved">sliderMoved</keyword>
-    <keyword ref="ntqscrollbar.html#sliderPressed">sliderPressed</keyword>
-    <keyword ref="ntqscrollbar.html#sliderRect">sliderRect</keyword>
-    <keyword ref="ntqscrollbar.html#sliderReleased">sliderReleased</keyword>
-    <keyword ref="ntqscrollbar.html#sliderStart">sliderStart</keyword>
-    <keyword ref="ntqscrollbar.html#startAutoRepeat">startAutoRepeat</keyword>
-    <keyword ref="ntqscrollbar.html#stopAutoRepeat">stopAutoRepeat</keyword>
-    <keyword ref="ntqscrollbar.html#tracking">tracking</keyword>
-    <keyword ref="ntqscrollbar.html#tracking-prop">tracking</keyword>
-    <keyword ref="ntqscrollbar.html#value">value</keyword>
-    <keyword ref="ntqscrollbar.html#value-prop">value</keyword>
-    <keyword ref="ntqscrollbar.html#valueChanged">valueChanged</keyword>
-    <keyword ref="ntqscrollbar.html#~QScrollBar">~QScrollBar</keyword>
-    <section ref="qscrollbar-members.html" title="List of All Member Functions"/>
-    <section ref="qscrollbar-h.html" title="Header File"/>
+<section ref="tqscrollbar.html" title="TQScrollBar Class Reference">
+    <keyword ref="tqscrollbar.html">TQScrollBar</keyword>
+    <keyword ref="tqscrollbar.html#doAutoRepeat">doAutoRepeat</keyword>
+    <keyword ref="tqscrollbar.html#draggingSlider">draggingSlider</keyword>
+    <keyword ref="tqscrollbar.html#draggingSlider-prop">draggingSlider</keyword>
+    <keyword ref="tqscrollbar.html#hideEvent">hideEvent</keyword>
+    <keyword ref="tqscrollbar.html#lineStep">lineStep</keyword>
+    <keyword ref="tqscrollbar.html#lineStep-prop">lineStep</keyword>
+    <keyword ref="tqscrollbar.html#maxValue">maxValue</keyword>
+    <keyword ref="tqscrollbar.html#maxValue-prop">maxValue</keyword>
+    <keyword ref="tqscrollbar.html#minValue">minValue</keyword>
+    <keyword ref="tqscrollbar.html#minValue-prop">minValue</keyword>
+    <keyword ref="tqscrollbar.html#nextLine">nextLine</keyword>
+    <keyword ref="tqscrollbar.html#nextPage">nextPage</keyword>
+    <keyword ref="tqscrollbar.html#orientation">orientation</keyword>
+    <keyword ref="tqscrollbar.html#orientation-prop">orientation</keyword>
+    <keyword ref="tqscrollbar.html#pageStep">pageStep</keyword>
+    <keyword ref="tqscrollbar.html#pageStep-prop">pageStep</keyword>
+    <keyword ref="tqscrollbar.html#prevLine">prevLine</keyword>
+    <keyword ref="tqscrollbar.html#prevPage">prevPage</keyword>
+    <keyword ref="tqscrollbar.html#setLineStep">setLineStep</keyword>
+    <keyword ref="tqscrollbar.html#setMaxValue">setMaxValue</keyword>
+    <keyword ref="tqscrollbar.html#setMinValue">setMinValue</keyword>
+    <keyword ref="tqscrollbar.html#setOrientation">setOrientation</keyword>
+    <keyword ref="tqscrollbar.html#setPageStep">setPageStep</keyword>
+    <keyword ref="tqscrollbar.html#setPalette">setPalette</keyword>
+    <keyword ref="tqscrollbar.html#setTracking">setTracking</keyword>
+    <keyword ref="tqscrollbar.html#setValue">setValue</keyword>
+    <keyword ref="tqscrollbar.html#sliderMoved">sliderMoved</keyword>
+    <keyword ref="tqscrollbar.html#sliderPressed">sliderPressed</keyword>
+    <keyword ref="tqscrollbar.html#sliderRect">sliderRect</keyword>
+    <keyword ref="tqscrollbar.html#sliderReleased">sliderReleased</keyword>
+    <keyword ref="tqscrollbar.html#sliderStart">sliderStart</keyword>
+    <keyword ref="tqscrollbar.html#startAutoRepeat">startAutoRepeat</keyword>
+    <keyword ref="tqscrollbar.html#stopAutoRepeat">stopAutoRepeat</keyword>
+    <keyword ref="tqscrollbar.html#tracking">tracking</keyword>
+    <keyword ref="tqscrollbar.html#tracking-prop">tracking</keyword>
+    <keyword ref="tqscrollbar.html#value">value</keyword>
+    <keyword ref="tqscrollbar.html#value-prop">value</keyword>
+    <keyword ref="tqscrollbar.html#valueChanged">valueChanged</keyword>
+    <keyword ref="tqscrollbar.html#~TQScrollBar">~TQScrollBar</keyword>
+    <section ref="tqscrollbar-members.html" title="List of All Member Functions"/>
+    <section ref="tqscrollbar-h.html" title="Header File"/>
 </section>
-<section ref="ntqscrollview.html" title="QScrollView Class Reference">
-    <keyword ref="ntqscrollview.html">QScrollView</keyword>
-    <keyword ref="ntqscrollview.html#ResizePolicy">ResizePolicy</keyword>
-    <keyword ref="ntqscrollview.html#ScrollBarMode">ScrollBarMode</keyword>
-    <keyword ref="ntqscrollview.html#addChild">addChild</keyword>
-    <keyword ref="ntqscrollview.html#bottomMargin">bottomMargin</keyword>
-    <keyword ref="ntqscrollview.html#center">center</keyword>
-    <keyword ref="ntqscrollview.html#childX">childX</keyword>
-    <keyword ref="ntqscrollview.html#childY">childY</keyword>
-    <keyword ref="ntqscrollview.html#clipper">clipper</keyword>
-    <keyword ref="ntqscrollview.html#contentsContextMenuEvent">contentsContextMenuEvent</keyword>
-    <keyword ref="ntqscrollview.html#contentsDragEnterEvent">contentsDragEnterEvent</keyword>
-    <keyword ref="ntqscrollview.html#contentsDragLeaveEvent">contentsDragLeaveEvent</keyword>
-    <keyword ref="ntqscrollview.html#contentsDragMoveEvent">contentsDragMoveEvent</keyword>
-    <keyword ref="ntqscrollview.html#contentsDropEvent">contentsDropEvent</keyword>
-    <keyword ref="ntqscrollview.html#contentsHeight">contentsHeight</keyword>
-    <keyword ref="ntqscrollview.html#contentsHeight-prop">contentsHeight</keyword>
-    <keyword ref="ntqscrollview.html#contentsMouseDoubleClickEvent">contentsMouseDoubleClickEvent</keyword>
-    <keyword ref="ntqscrollview.html#contentsMouseMoveEvent">contentsMouseMoveEvent</keyword>
-    <keyword ref="ntqscrollview.html#contentsMousePressEvent">contentsMousePressEvent</keyword>
-    <keyword ref="ntqscrollview.html#contentsMouseReleaseEvent">contentsMouseReleaseEvent</keyword>
-    <keyword ref="ntqscrollview.html#contentsMoving">contentsMoving</keyword>
-    <keyword ref="ntqscrollview.html#contentsToViewport">contentsToViewport</keyword>
-    <keyword ref="ntqscrollview.html#contentsWheelEvent">contentsWheelEvent</keyword>
-    <keyword ref="ntqscrollview.html#contentsWidth">contentsWidth</keyword>
-    <keyword ref="ntqscrollview.html#contentsWidth-prop">contentsWidth</keyword>
-    <keyword ref="ntqscrollview.html#contentsX">contentsX</keyword>
-    <keyword ref="ntqscrollview.html#contentsX-prop">contentsX</keyword>
-    <keyword ref="ntqscrollview.html#contentsY">contentsY</keyword>
-    <keyword ref="ntqscrollview.html#contentsY-prop">contentsY</keyword>
-    <keyword ref="ntqscrollview.html#cornerWidget">cornerWidget</keyword>
-    <keyword ref="ntqscrollview.html#dragAutoScroll">dragAutoScroll</keyword>
-    <keyword ref="ntqscrollview.html#dragAutoScroll-prop">dragAutoScroll</keyword>
-    <keyword ref="ntqscrollview.html#drawContents">drawContents</keyword>
-    <keyword ref="ntqscrollview.html#drawContentsOffset">drawContentsOffset</keyword>
-    <keyword ref="ntqscrollview.html#enableClipper">enableClipper</keyword>
-    <keyword ref="ntqscrollview.html#ensureVisible">ensureVisible</keyword>
-    <keyword ref="ntqscrollview.html#eventFilter">eventFilter</keyword>
-    <keyword ref="ntqscrollview.html#hScrollBarMode">hScrollBarMode</keyword>
-    <keyword ref="ntqscrollview.html#hScrollBarMode-prop">hScrollBarMode</keyword>
-    <keyword ref="ntqscrollview.html#hasStaticBackground">hasStaticBackground</keyword>
-    <keyword ref="ntqscrollview.html#horizontalScrollBar">horizontalScrollBar</keyword>
-    <keyword ref="ntqscrollview.html#horizontalSliderPressed">horizontalSliderPressed</keyword>
-    <keyword ref="ntqscrollview.html#horizontalSliderReleased">horizontalSliderReleased</keyword>
-    <keyword ref="ntqscrollview.html#isHorizontalSliderPressed">isHorizontalSliderPressed</keyword>
-    <keyword ref="ntqscrollview.html#isVerticalSliderPressed">isVerticalSliderPressed</keyword>
-    <keyword ref="ntqscrollview.html#leftMargin">leftMargin</keyword>
-    <keyword ref="ntqscrollview.html#moveChild">moveChild</keyword>
-    <keyword ref="ntqscrollview.html#moveContents">moveContents</keyword>
-    <keyword ref="ntqscrollview.html#removeChild">removeChild</keyword>
-    <keyword ref="ntqscrollview.html#repaintContents">repaintContents</keyword>
-    <keyword ref="ntqscrollview.html#resizeContents">resizeContents</keyword>
-    <keyword ref="ntqscrollview.html#resizePolicy">resizePolicy</keyword>
-    <keyword ref="ntqscrollview.html#resizePolicy-prop">resizePolicy</keyword>
-    <keyword ref="ntqscrollview.html#rightMargin">rightMargin</keyword>
-    <keyword ref="ntqscrollview.html#scrollBy">scrollBy</keyword>
-    <keyword ref="ntqscrollview.html#setContentsPos">setContentsPos</keyword>
-    <keyword ref="ntqscrollview.html#setCornerWidget">setCornerWidget</keyword>
-    <keyword ref="ntqscrollview.html#setDragAutoScroll">setDragAutoScroll</keyword>
-    <keyword ref="ntqscrollview.html#setHBarGeometry">setHBarGeometry</keyword>
-    <keyword ref="ntqscrollview.html#setHScrollBarMode">setHScrollBarMode</keyword>
-    <keyword ref="ntqscrollview.html#setMargins">setMargins</keyword>
-    <keyword ref="ntqscrollview.html#setResizePolicy">setResizePolicy</keyword>
-    <keyword ref="ntqscrollview.html#setStaticBackground">setStaticBackground</keyword>
-    <keyword ref="ntqscrollview.html#setVBarGeometry">setVBarGeometry</keyword>
-    <keyword ref="ntqscrollview.html#setVScrollBarMode">setVScrollBarMode</keyword>
-    <keyword ref="ntqscrollview.html#topMargin">topMargin</keyword>
-    <keyword ref="ntqscrollview.html#updateContents">updateContents</keyword>
-    <keyword ref="ntqscrollview.html#updateScrollBars">updateScrollBars</keyword>
-    <keyword ref="ntqscrollview.html#vScrollBarMode">vScrollBarMode</keyword>
-    <keyword ref="ntqscrollview.html#vScrollBarMode-prop">vScrollBarMode</keyword>
-    <keyword ref="ntqscrollview.html#verticalScrollBar">verticalScrollBar</keyword>
-    <keyword ref="ntqscrollview.html#verticalSliderPressed">verticalSliderPressed</keyword>
-    <keyword ref="ntqscrollview.html#verticalSliderReleased">verticalSliderReleased</keyword>
-    <keyword ref="ntqscrollview.html#viewport">viewport</keyword>
-    <keyword ref="ntqscrollview.html#viewportPaintEvent">viewportPaintEvent</keyword>
-    <keyword ref="ntqscrollview.html#viewportResizeEvent">viewportResizeEvent</keyword>
-    <keyword ref="ntqscrollview.html#viewportSize">viewportSize</keyword>
-    <keyword ref="ntqscrollview.html#viewportToContents">viewportToContents</keyword>
-    <keyword ref="ntqscrollview.html#visibleHeight">visibleHeight</keyword>
-    <keyword ref="ntqscrollview.html#visibleHeight-prop">visibleHeight</keyword>
-    <keyword ref="ntqscrollview.html#visibleWidth">visibleWidth</keyword>
-    <keyword ref="ntqscrollview.html#visibleWidth-prop">visibleWidth</keyword>
-    <keyword ref="ntqscrollview.html#~QScrollView">~QScrollView</keyword>
-    <section ref="qscrollview-members.html" title="List of All Member Functions"/>
-    <section ref="qscrollview-h.html" title="Header File"/>
+<section ref="tqscrollview.html" title="TQScrollView Class Reference">
+    <keyword ref="tqscrollview.html">TQScrollView</keyword>
+    <keyword ref="tqscrollview.html#ResizePolicy">ResizePolicy</keyword>
+    <keyword ref="tqscrollview.html#ScrollBarMode">ScrollBarMode</keyword>
+    <keyword ref="tqscrollview.html#addChild">addChild</keyword>
+    <keyword ref="tqscrollview.html#bottomMargin">bottomMargin</keyword>
+    <keyword ref="tqscrollview.html#center">center</keyword>
+    <keyword ref="tqscrollview.html#childX">childX</keyword>
+    <keyword ref="tqscrollview.html#childY">childY</keyword>
+    <keyword ref="tqscrollview.html#clipper">clipper</keyword>
+    <keyword ref="tqscrollview.html#contentsContextMenuEvent">contentsContextMenuEvent</keyword>
+    <keyword ref="tqscrollview.html#contentsDragEnterEvent">contentsDragEnterEvent</keyword>
+    <keyword ref="tqscrollview.html#contentsDragLeaveEvent">contentsDragLeaveEvent</keyword>
+    <keyword ref="tqscrollview.html#contentsDragMoveEvent">contentsDragMoveEvent</keyword>
+    <keyword ref="tqscrollview.html#contentsDropEvent">contentsDropEvent</keyword>
+    <keyword ref="tqscrollview.html#contentsHeight">contentsHeight</keyword>
+    <keyword ref="tqscrollview.html#contentsHeight-prop">contentsHeight</keyword>
+    <keyword ref="tqscrollview.html#contentsMouseDoubleClickEvent">contentsMouseDoubleClickEvent</keyword>
+    <keyword ref="tqscrollview.html#contentsMouseMoveEvent">contentsMouseMoveEvent</keyword>
+    <keyword ref="tqscrollview.html#contentsMousePressEvent">contentsMousePressEvent</keyword>
+    <keyword ref="tqscrollview.html#contentsMouseReleaseEvent">contentsMouseReleaseEvent</keyword>
+    <keyword ref="tqscrollview.html#contentsMoving">contentsMoving</keyword>
+    <keyword ref="tqscrollview.html#contentsToViewport">contentsToViewport</keyword>
+    <keyword ref="tqscrollview.html#contentsWheelEvent">contentsWheelEvent</keyword>
+    <keyword ref="tqscrollview.html#contentsWidth">contentsWidth</keyword>
+    <keyword ref="tqscrollview.html#contentsWidth-prop">contentsWidth</keyword>
+    <keyword ref="tqscrollview.html#contentsX">contentsX</keyword>
+    <keyword ref="tqscrollview.html#contentsX-prop">contentsX</keyword>
+    <keyword ref="tqscrollview.html#contentsY">contentsY</keyword>
+    <keyword ref="tqscrollview.html#contentsY-prop">contentsY</keyword>
+    <keyword ref="tqscrollview.html#cornerWidget">cornerWidget</keyword>
+    <keyword ref="tqscrollview.html#dragAutoScroll">dragAutoScroll</keyword>
+    <keyword ref="tqscrollview.html#dragAutoScroll-prop">dragAutoScroll</keyword>
+    <keyword ref="tqscrollview.html#drawContents">drawContents</keyword>
+    <keyword ref="tqscrollview.html#drawContentsOffset">drawContentsOffset</keyword>
+    <keyword ref="tqscrollview.html#enableClipper">enableClipper</keyword>
+    <keyword ref="tqscrollview.html#ensureVisible">ensureVisible</keyword>
+    <keyword ref="tqscrollview.html#eventFilter">eventFilter</keyword>
+    <keyword ref="tqscrollview.html#hScrollBarMode">hScrollBarMode</keyword>
+    <keyword ref="tqscrollview.html#hScrollBarMode-prop">hScrollBarMode</keyword>
+    <keyword ref="tqscrollview.html#hasStaticBackground">hasStaticBackground</keyword>
+    <keyword ref="tqscrollview.html#horizontalScrollBar">horizontalScrollBar</keyword>
+    <keyword ref="tqscrollview.html#horizontalSliderPressed">horizontalSliderPressed</keyword>
+    <keyword ref="tqscrollview.html#horizontalSliderReleased">horizontalSliderReleased</keyword>
+    <keyword ref="tqscrollview.html#isHorizontalSliderPressed">isHorizontalSliderPressed</keyword>
+    <keyword ref="tqscrollview.html#isVerticalSliderPressed">isVerticalSliderPressed</keyword>
+    <keyword ref="tqscrollview.html#leftMargin">leftMargin</keyword>
+    <keyword ref="tqscrollview.html#moveChild">moveChild</keyword>
+    <keyword ref="tqscrollview.html#moveContents">moveContents</keyword>
+    <keyword ref="tqscrollview.html#removeChild">removeChild</keyword>
+    <keyword ref="tqscrollview.html#repaintContents">repaintContents</keyword>
+    <keyword ref="tqscrollview.html#resizeContents">resizeContents</keyword>
+    <keyword ref="tqscrollview.html#resizePolicy">resizePolicy</keyword>
+    <keyword ref="tqscrollview.html#resizePolicy-prop">resizePolicy</keyword>
+    <keyword ref="tqscrollview.html#rightMargin">rightMargin</keyword>
+    <keyword ref="tqscrollview.html#scrollBy">scrollBy</keyword>
+    <keyword ref="tqscrollview.html#setContentsPos">setContentsPos</keyword>
+    <keyword ref="tqscrollview.html#setCornerWidget">setCornerWidget</keyword>
+    <keyword ref="tqscrollview.html#setDragAutoScroll">setDragAutoScroll</keyword>
+    <keyword ref="tqscrollview.html#setHBarGeometry">setHBarGeometry</keyword>
+    <keyword ref="tqscrollview.html#setHScrollBarMode">setHScrollBarMode</keyword>
+    <keyword ref="tqscrollview.html#setMargins">setMargins</keyword>
+    <keyword ref="tqscrollview.html#setResizePolicy">setResizePolicy</keyword>
+    <keyword ref="tqscrollview.html#setStaticBackground">setStaticBackground</keyword>
+    <keyword ref="tqscrollview.html#setVBarGeometry">setVBarGeometry</keyword>
+    <keyword ref="tqscrollview.html#setVScrollBarMode">setVScrollBarMode</keyword>
+    <keyword ref="tqscrollview.html#topMargin">topMargin</keyword>
+    <keyword ref="tqscrollview.html#updateContents">updateContents</keyword>
+    <keyword ref="tqscrollview.html#updateScrollBars">updateScrollBars</keyword>
+    <keyword ref="tqscrollview.html#vScrollBarMode">vScrollBarMode</keyword>
+    <keyword ref="tqscrollview.html#vScrollBarMode-prop">vScrollBarMode</keyword>
+    <keyword ref="tqscrollview.html#verticalScrollBar">verticalScrollBar</keyword>
+    <keyword ref="tqscrollview.html#verticalSliderPressed">verticalSliderPressed</keyword>
+    <keyword ref="tqscrollview.html#verticalSliderReleased">verticalSliderReleased</keyword>
+    <keyword ref="tqscrollview.html#viewport">viewport</keyword>
+    <keyword ref="tqscrollview.html#viewportPaintEvent">viewportPaintEvent</keyword>
+    <keyword ref="tqscrollview.html#viewportResizeEvent">viewportResizeEvent</keyword>
+    <keyword ref="tqscrollview.html#viewportSize">viewportSize</keyword>
+    <keyword ref="tqscrollview.html#viewportToContents">viewportToContents</keyword>
+    <keyword ref="tqscrollview.html#visibleHeight">visibleHeight</keyword>
+    <keyword ref="tqscrollview.html#visibleHeight-prop">visibleHeight</keyword>
+    <keyword ref="tqscrollview.html#visibleWidth">visibleWidth</keyword>
+    <keyword ref="tqscrollview.html#visibleWidth-prop">visibleWidth</keyword>
+    <keyword ref="tqscrollview.html#~TQScrollView">~TQScrollView</keyword>
+    <section ref="tqscrollview-members.html" title="List of All Member Functions"/>
+    <section ref="tqscrollview-h.html" title="Header File"/>
 </section>
 <section ref="tqsemaphore.html" title="TQSemaphore Class Reference">
     <keyword ref="tqsemaphore.html">TQSemaphore</keyword>
@@ -6294,51 +6294,51 @@
     <section ref="tqsjiscodec-members.html" title="List of All Member Functions"/>
     <section ref="tqsjiscodec-h.html" title="Header File"/>
 </section>
-<section ref="ntqslider.html" title="QSlider Class Reference">
-    <keyword ref="ntqslider.html">QSlider</keyword>
-    <keyword ref="ntqslider.html#TickSetting">TickSetting</keyword>
-    <keyword ref="ntqslider.html#addStep">addStep</keyword>
-    <keyword ref="ntqslider.html#lineStep">lineStep</keyword>
-    <keyword ref="ntqslider.html#lineStep-prop">lineStep</keyword>
-    <keyword ref="ntqslider.html#maxValue">maxValue</keyword>
-    <keyword ref="ntqslider.html#maxValue-prop">maxValue</keyword>
-    <keyword ref="ntqslider.html#minValue">minValue</keyword>
-    <keyword ref="ntqslider.html#minValue-prop">minValue</keyword>
-    <keyword ref="ntqslider.html#moveSlider">moveSlider</keyword>
-    <keyword ref="ntqslider.html#orientation">orientation</keyword>
-    <keyword ref="ntqslider.html#orientation-prop">orientation</keyword>
-    <keyword ref="ntqslider.html#pageStep">pageStep</keyword>
-    <keyword ref="ntqslider.html#pageStep-prop">pageStep</keyword>
-    <keyword ref="ntqslider.html#rangeChange">rangeChange</keyword>
-    <keyword ref="ntqslider.html#setLineStep">setLineStep</keyword>
-    <keyword ref="ntqslider.html#setMaxValue">setMaxValue</keyword>
-    <keyword ref="ntqslider.html#setMinValue">setMinValue</keyword>
-    <keyword ref="ntqslider.html#setOrientation">setOrientation</keyword>
-    <keyword ref="ntqslider.html#setPageStep">setPageStep</keyword>
-    <keyword ref="ntqslider.html#setPalette">setPalette</keyword>
-    <keyword ref="ntqslider.html#setTickInterval">setTickInterval</keyword>
-    <keyword ref="ntqslider.html#setTickmarks">setTickmarks</keyword>
-    <keyword ref="ntqslider.html#setTracking">setTracking</keyword>
-    <keyword ref="ntqslider.html#setValue">setValue</keyword>
-    <keyword ref="ntqslider.html#sliderMoved">sliderMoved</keyword>
-    <keyword ref="ntqslider.html#sliderPressed">sliderPressed</keyword>
-    <keyword ref="ntqslider.html#sliderRect">sliderRect</keyword>
-    <keyword ref="ntqslider.html#sliderReleased">sliderReleased</keyword>
-    <keyword ref="ntqslider.html#sliderStart">sliderStart</keyword>
-    <keyword ref="ntqslider.html#subtractStep">subtractStep</keyword>
-    <keyword ref="ntqslider.html#tickInterval">tickInterval</keyword>
-    <keyword ref="ntqslider.html#tickInterval-prop">tickInterval</keyword>
-    <keyword ref="ntqslider.html#tickmarks">tickmarks</keyword>
-    <keyword ref="ntqslider.html#tickmarks-prop">tickmarks</keyword>
-    <keyword ref="ntqslider.html#tracking">tracking</keyword>
-    <keyword ref="ntqslider.html#tracking-prop">tracking</keyword>
-    <keyword ref="ntqslider.html#value">value</keyword>
-    <keyword ref="ntqslider.html#value-prop">value</keyword>
-    <keyword ref="ntqslider.html#valueChange">valueChange</keyword>
-    <keyword ref="ntqslider.html#valueChanged">valueChanged</keyword>
-    <keyword ref="ntqslider.html#~QSlider">~QSlider</keyword>
-    <section ref="qslider-members.html" title="List of All Member Functions"/>
-    <section ref="qslider-h.html" title="Header File"/>
+<section ref="tqslider.html" title="TQSlider Class Reference">
+    <keyword ref="tqslider.html">TQSlider</keyword>
+    <keyword ref="tqslider.html#TickSetting">TickSetting</keyword>
+    <keyword ref="tqslider.html#addStep">addStep</keyword>
+    <keyword ref="tqslider.html#lineStep">lineStep</keyword>
+    <keyword ref="tqslider.html#lineStep-prop">lineStep</keyword>
+    <keyword ref="tqslider.html#maxValue">maxValue</keyword>
+    <keyword ref="tqslider.html#maxValue-prop">maxValue</keyword>
+    <keyword ref="tqslider.html#minValue">minValue</keyword>
+    <keyword ref="tqslider.html#minValue-prop">minValue</keyword>
+    <keyword ref="tqslider.html#moveSlider">moveSlider</keyword>
+    <keyword ref="tqslider.html#orientation">orientation</keyword>
+    <keyword ref="tqslider.html#orientation-prop">orientation</keyword>
+    <keyword ref="tqslider.html#pageStep">pageStep</keyword>
+    <keyword ref="tqslider.html#pageStep-prop">pageStep</keyword>
+    <keyword ref="tqslider.html#rangeChange">rangeChange</keyword>
+    <keyword ref="tqslider.html#setLineStep">setLineStep</keyword>
+    <keyword ref="tqslider.html#setMaxValue">setMaxValue</keyword>
+    <keyword ref="tqslider.html#setMinValue">setMinValue</keyword>
+    <keyword ref="tqslider.html#setOrientation">setOrientation</keyword>
+    <keyword ref="tqslider.html#setPageStep">setPageStep</keyword>
+    <keyword ref="tqslider.html#setPalette">setPalette</keyword>
+    <keyword ref="tqslider.html#setTickInterval">setTickInterval</keyword>
+    <keyword ref="tqslider.html#setTickmarks">setTickmarks</keyword>
+    <keyword ref="tqslider.html#setTracking">setTracking</keyword>
+    <keyword ref="tqslider.html#setValue">setValue</keyword>
+    <keyword ref="tqslider.html#sliderMoved">sliderMoved</keyword>
+    <keyword ref="tqslider.html#sliderPressed">sliderPressed</keyword>
+    <keyword ref="tqslider.html#sliderRect">sliderRect</keyword>
+    <keyword ref="tqslider.html#sliderReleased">sliderReleased</keyword>
+    <keyword ref="tqslider.html#sliderStart">sliderStart</keyword>
+    <keyword ref="tqslider.html#subtractStep">subtractStep</keyword>
+    <keyword ref="tqslider.html#tickInterval">tickInterval</keyword>
+    <keyword ref="tqslider.html#tickInterval-prop">tickInterval</keyword>
+    <keyword ref="tqslider.html#tickmarks">tickmarks</keyword>
+    <keyword ref="tqslider.html#tickmarks-prop">tickmarks</keyword>
+    <keyword ref="tqslider.html#tracking">tracking</keyword>
+    <keyword ref="tqslider.html#tracking-prop">tracking</keyword>
+    <keyword ref="tqslider.html#value">value</keyword>
+    <keyword ref="tqslider.html#value-prop">value</keyword>
+    <keyword ref="tqslider.html#valueChange">valueChange</keyword>
+    <keyword ref="tqslider.html#valueChanged">valueChanged</keyword>
+    <keyword ref="tqslider.html#~TQSlider">~TQSlider</keyword>
+    <section ref="tqslider-members.html" title="List of All Member Functions"/>
+    <section ref="tqslider-h.html" title="Header File"/>
 </section>
 <section ref="tqsocket.html" title="TQSocket Class Reference">
     <keyword ref="tqsocket.html">TQSocket</keyword>
@@ -6467,61 +6467,61 @@
     <section ref="qspaceritem-members.html" title="List of All Member Functions"/>
     <section ref="qlayout-h.html" title="Header File"/>
 </section>
-<section ref="ntqspinbox.html" title="QSpinBox Class Reference">
-    <keyword ref="ntqspinbox.html">QSpinBox</keyword>
-    <keyword ref="ntqspinbox.html#ButtonSymbols">ButtonSymbols</keyword>
-    <keyword ref="ntqspinbox.html#buttonSymbols">buttonSymbols</keyword>
-    <keyword ref="ntqspinbox.html#buttonSymbols-prop">buttonSymbols</keyword>
-    <keyword ref="ntqspinbox.html#cleanText">cleanText</keyword>
-    <keyword ref="ntqspinbox.html#cleanText-prop">cleanText</keyword>
-    <keyword ref="ntqspinbox.html#currentValueText">currentValueText</keyword>
-    <keyword ref="ntqspinbox.html#downRect">downRect</keyword>
-    <keyword ref="ntqspinbox.html#editor">editor</keyword>
-    <keyword ref="ntqspinbox.html#eventFilter">eventFilter</keyword>
-    <keyword ref="ntqspinbox.html#interpretText">interpretText</keyword>
-    <keyword ref="ntqspinbox.html#lineStep">lineStep</keyword>
-    <keyword ref="ntqspinbox.html#lineStep-prop">lineStep</keyword>
-    <keyword ref="ntqspinbox.html#mapTextToValue">mapTextToValue</keyword>
-    <keyword ref="ntqspinbox.html#mapValueToText">mapValueToText</keyword>
-    <keyword ref="ntqspinbox.html#maxValue">maxValue</keyword>
-    <keyword ref="ntqspinbox.html#maxValue-prop">maxValue</keyword>
-    <keyword ref="ntqspinbox.html#minValue">minValue</keyword>
-    <keyword ref="ntqspinbox.html#minValue-prop">minValue</keyword>
-    <keyword ref="ntqspinbox.html#prefix">prefix</keyword>
-    <keyword ref="ntqspinbox.html#prefix-prop">prefix</keyword>
-    <keyword ref="ntqspinbox.html#rangeChange">rangeChange</keyword>
-    <keyword ref="ntqspinbox.html#selectAll">selectAll</keyword>
-    <keyword ref="ntqspinbox.html#setButtonSymbols">setButtonSymbols</keyword>
-    <keyword ref="ntqspinbox.html#setLineStep">setLineStep</keyword>
-    <keyword ref="ntqspinbox.html#setMaxValue">setMaxValue</keyword>
-    <keyword ref="ntqspinbox.html#setMinValue">setMinValue</keyword>
-    <keyword ref="ntqspinbox.html#setPrefix">setPrefix</keyword>
-    <keyword ref="ntqspinbox.html#setSpecialValueText">setSpecialValueText</keyword>
-    <keyword ref="ntqspinbox.html#setSuffix">setSuffix</keyword>
-    <keyword ref="ntqspinbox.html#setValidator">setValidator</keyword>
-    <keyword ref="ntqspinbox.html#setValue">setValue</keyword>
-    <keyword ref="ntqspinbox.html#setWrapping">setWrapping</keyword>
-    <keyword ref="ntqspinbox.html#specialValueText">specialValueText</keyword>
-    <keyword ref="ntqspinbox.html#specialValueText-prop">specialValueText</keyword>
-    <keyword ref="ntqspinbox.html#stepDown">stepDown</keyword>
-    <keyword ref="ntqspinbox.html#stepUp">stepUp</keyword>
-    <keyword ref="ntqspinbox.html#suffix">suffix</keyword>
-    <keyword ref="ntqspinbox.html#suffix-prop">suffix</keyword>
-    <keyword ref="ntqspinbox.html#text">text</keyword>
-    <keyword ref="ntqspinbox.html#text-prop">text</keyword>
-    <keyword ref="ntqspinbox.html#textChanged">textChanged</keyword>
-    <keyword ref="ntqspinbox.html#upRect">upRect</keyword>
-    <keyword ref="ntqspinbox.html#updateDisplay">updateDisplay</keyword>
-    <keyword ref="ntqspinbox.html#validator">validator</keyword>
-    <keyword ref="ntqspinbox.html#value">value</keyword>
-    <keyword ref="ntqspinbox.html#value-prop">value</keyword>
-    <keyword ref="ntqspinbox.html#valueChange">valueChange</keyword>
-    <keyword ref="ntqspinbox.html#valueChanged">valueChanged</keyword>
-    <keyword ref="ntqspinbox.html#wrapping">wrapping</keyword>
-    <keyword ref="ntqspinbox.html#wrapping-prop">wrapping</keyword>
-    <keyword ref="ntqspinbox.html#~QSpinBox">~QSpinBox</keyword>
-    <section ref="qspinbox-members.html" title="List of All Member Functions"/>
-    <section ref="qspinbox-h.html" title="Header File"/>
+<section ref="tqspinbox.html" title="TQSpinBox Class Reference">
+    <keyword ref="tqspinbox.html">TQSpinBox</keyword>
+    <keyword ref="tqspinbox.html#ButtonSymbols">ButtonSymbols</keyword>
+    <keyword ref="tqspinbox.html#buttonSymbols">buttonSymbols</keyword>
+    <keyword ref="tqspinbox.html#buttonSymbols-prop">buttonSymbols</keyword>
+    <keyword ref="tqspinbox.html#cleanText">cleanText</keyword>
+    <keyword ref="tqspinbox.html#cleanText-prop">cleanText</keyword>
+    <keyword ref="tqspinbox.html#currentValueText">currentValueText</keyword>
+    <keyword ref="tqspinbox.html#downRect">downRect</keyword>
+    <keyword ref="tqspinbox.html#editor">editor</keyword>
+    <keyword ref="tqspinbox.html#eventFilter">eventFilter</keyword>
+    <keyword ref="tqspinbox.html#interpretText">interpretText</keyword>
+    <keyword ref="tqspinbox.html#lineStep">lineStep</keyword>
+    <keyword ref="tqspinbox.html#lineStep-prop">lineStep</keyword>
+    <keyword ref="tqspinbox.html#mapTextToValue">mapTextToValue</keyword>
+    <keyword ref="tqspinbox.html#mapValueToText">mapValueToText</keyword>
+    <keyword ref="tqspinbox.html#maxValue">maxValue</keyword>
+    <keyword ref="tqspinbox.html#maxValue-prop">maxValue</keyword>
+    <keyword ref="tqspinbox.html#minValue">minValue</keyword>
+    <keyword ref="tqspinbox.html#minValue-prop">minValue</keyword>
+    <keyword ref="tqspinbox.html#prefix">prefix</keyword>
+    <keyword ref="tqspinbox.html#prefix-prop">prefix</keyword>
+    <keyword ref="tqspinbox.html#rangeChange">rangeChange</keyword>
+    <keyword ref="tqspinbox.html#selectAll">selectAll</keyword>
+    <keyword ref="tqspinbox.html#setButtonSymbols">setButtonSymbols</keyword>
+    <keyword ref="tqspinbox.html#setLineStep">setLineStep</keyword>
+    <keyword ref="tqspinbox.html#setMaxValue">setMaxValue</keyword>
+    <keyword ref="tqspinbox.html#setMinValue">setMinValue</keyword>
+    <keyword ref="tqspinbox.html#setPrefix">setPrefix</keyword>
+    <keyword ref="tqspinbox.html#setSpecialValueText">setSpecialValueText</keyword>
+    <keyword ref="tqspinbox.html#setSuffix">setSuffix</keyword>
+    <keyword ref="tqspinbox.html#setValidator">setValidator</keyword>
+    <keyword ref="tqspinbox.html#setValue">setValue</keyword>
+    <keyword ref="tqspinbox.html#setWrapping">setWrapping</keyword>
+    <keyword ref="tqspinbox.html#specialValueText">specialValueText</keyword>
+    <keyword ref="tqspinbox.html#specialValueText-prop">specialValueText</keyword>
+    <keyword ref="tqspinbox.html#stepDown">stepDown</keyword>
+    <keyword ref="tqspinbox.html#stepUp">stepUp</keyword>
+    <keyword ref="tqspinbox.html#suffix">suffix</keyword>
+    <keyword ref="tqspinbox.html#suffix-prop">suffix</keyword>
+    <keyword ref="tqspinbox.html#text">text</keyword>
+    <keyword ref="tqspinbox.html#text-prop">text</keyword>
+    <keyword ref="tqspinbox.html#textChanged">textChanged</keyword>
+    <keyword ref="tqspinbox.html#upRect">upRect</keyword>
+    <keyword ref="tqspinbox.html#updateDisplay">updateDisplay</keyword>
+    <keyword ref="tqspinbox.html#validator">validator</keyword>
+    <keyword ref="tqspinbox.html#value">value</keyword>
+    <keyword ref="tqspinbox.html#value-prop">value</keyword>
+    <keyword ref="tqspinbox.html#valueChange">valueChange</keyword>
+    <keyword ref="tqspinbox.html#valueChanged">valueChanged</keyword>
+    <keyword ref="tqspinbox.html#wrapping">wrapping</keyword>
+    <keyword ref="tqspinbox.html#wrapping-prop">wrapping</keyword>
+    <keyword ref="tqspinbox.html#~TQSpinBox">~TQSpinBox</keyword>
+    <section ref="tqspinbox-members.html" title="List of All Member Functions"/>
+    <section ref="tqspinbox-h.html" title="Header File"/>
 </section>
 <section ref="ntqsplashscreen.html" title="QSplashScreen Class Reference">
     <keyword ref="ntqsplashscreen.html">QSplashScreen</keyword>
@@ -9947,8 +9947,8 @@
 <section ref="uic.html" title="User Interface Compiler (uic)">
     <keyword ref="uic.html">User Interface Compiler (uic)</keyword>
 </section>
-<section ref="motif-walkthrough-4.html" title="Using Custom QDialogs">
-    <keyword ref="motif-walkthrough-4.html">Using Custom QDialogs</keyword>
+<section ref="motif-walkthrough-4.html" title="Using Custom TQDialogs">
+    <keyword ref="motif-walkthrough-4.html">Using Custom TQDialogs</keyword>
 </section>
 <section ref="motif-walkthrough-5.html" title="Using Existing Dialogs with QMotifDialog">
     <keyword ref="motif-walkthrough-5.html">Using Existing Dialogs with QMotifDialog</keyword>

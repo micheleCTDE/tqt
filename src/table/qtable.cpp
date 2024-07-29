@@ -49,14 +49,14 @@
 #ifndef TQT_NO_TABLE
 
 #include <tqpainter.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <ntqcursor.h>
 #include <ntqapplication.h>
 #include <tqtimer.h>
 #include <tqobjectlist.h>
 #include <tqiconset.h>
-#include <ntqcombobox.h>
-#include <ntqcheckbox.h>
+#include <tqcombobox.h>
+#include <tqcheckbox.h>
 #include <tqdragobject.h>
 #include <tqevent.h>
 #include <ntqlistbox.h>
@@ -1695,7 +1695,7 @@ TQSize TQCheckTableItem::sizeHint() const
     1, although row and column numbers within TQTable begin at 0.)
 
     If you want to use mouse tracking call setMouseTracking( TRUE ) on
-    the \e viewport; (see \link ntqscrollview.html#allviews
+    the \e viewport; (see \link tqscrollview.html#allviews
     TQScrollView\endlink).
 
     \img qtableitems.png Table Items

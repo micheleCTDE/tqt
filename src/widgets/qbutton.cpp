@@ -47,8 +47,8 @@
 #include "ntqaccel.h"
 #include "tqpixmapcache.h"
 #include "ntqapplication.h"
-#include "ntqpushbutton.h"
-#include "ntqradiobutton.h"
+#include "tqpushbutton.h"
+#include "tqradiobutton.h"
 #include "ntqguardedptr.h"
 #include "../kernel/qinternal_p.h"
 

@@ -12,10 +12,10 @@
 #include <tqpopupmenu.h>
 #include <ntqbuttongroup.h>
 #include <ntqlayout.h>
-#include <ntqradiobutton.h>
-#include <ntqcheckbox.h>
+#include <tqradiobutton.h>
+#include <tqcheckbox.h>
 #include <ntqgroupbox.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 
 /*
  * Constructor

@@ -10,7 +10,7 @@
 #include "view.h"
 
 #include <tqlabel.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqmultilineedit.h>
 #include <tqfiledialog.h>
 

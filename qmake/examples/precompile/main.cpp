@@ -1,5 +1,5 @@
 #include <ntqapplication.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqlabel.h>
 #include "myobject.h"
 #include "mydialog.h"

@@ -54,7 +54,7 @@
 #include "tqpopupmenu.h"
 #include "tqtoolbar.h"
 #include "tqstatusbar.h"
-#include "ntqscrollview.h"
+#include "tqscrollview.h"
 #include "tqtooltip.h"
 #include "tqdatetime.h"
 #include "tqwhatsthis.h"

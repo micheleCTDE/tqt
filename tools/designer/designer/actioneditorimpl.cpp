@@ -41,12 +41,12 @@
 #include "formfile.h"
 
 #include <tqaction.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <tqlabel.h>
 #include <tqtoolbutton.h>
 #include <ntqlistview.h>
-#include <ntqcheckbox.h>
-#include <ntqpushbutton.h>
+#include <tqcheckbox.h>
+#include <tqpushbutton.h>
 #include <tqpopupmenu.h>
 #include <tqobjectlist.h>
 

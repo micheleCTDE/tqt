@@ -90,7 +90,7 @@
   \printto cbBehaviorTool
   A modal widget blocks input to other toplevel widgets, unless 
   those are in a different modal group (see \c WGroupLeader).
-  Dialogs are often modal, and the QDialog class provides an easy API
+  Dialogs are often modal, and the TQDialog class provides an easy API
   to create and display them without the need to explicitly use this
   flag.
 

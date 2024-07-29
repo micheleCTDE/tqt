@@ -6,8 +6,8 @@
 
 #include "lcdrange.h"
 
-#include <ntqslider.h>
-#include <ntqlcdnumber.h>
+#include <tqslider.h>
+#include <tqlcdnumber.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
 

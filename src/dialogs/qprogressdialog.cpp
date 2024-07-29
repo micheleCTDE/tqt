@@ -48,7 +48,7 @@
 #include "tqdatetime.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
-#include "ntqpushbutton.h"
+#include "tqpushbutton.h"
 #include "ntqcursor.h"
 #include "tqtimer.h"
 #include <limits.h>

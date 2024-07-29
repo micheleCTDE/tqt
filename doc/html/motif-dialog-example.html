@@ -214,14 +214,14 @@ void <a name="f561"></a>MainWindow::showMotifDialog()
     XtAddCallback( button, XmNactivateCallback,
                    (XtCallbackProc) TQMotifDialog::acceptCallback, &amp;dialog );
 
-<a name="x2706"></a>    dialog.<a href="ntqdialog.html#exec">exec</a>();
+<a name="x2706"></a>    dialog.<a href="tqdialog.html#exec">exec</a>();
 }
 
 void <a name="f562"></a>MainWindow::showTQtDialog()
 {
     // custom TQt-based dialog using a Motif-based parent
     CustomDialog customdialog( <a href="qmotifwidget.html#motifWidget">motifWidget</a>(), "custom dialog", TRUE );
-    customdialog.<a href="ntqdialog.html#exec">exec</a>();
+    customdialog.<a href="tqdialog.html#exec">exec</a>();
 }
 </pre>
 

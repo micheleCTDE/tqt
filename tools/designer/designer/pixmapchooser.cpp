@@ -48,8 +48,8 @@
 #include <tqimage.h>
 #include <tqpainter.h>
 #include <tqlabel.h>
-#include <ntqlineedit.h>
-#include <ntqpushbutton.h>
+#include <tqlineedit.h>
+#include <tqpushbutton.h>
 #include <tqiconview.h>
 
 #if defined(DESIGNER)

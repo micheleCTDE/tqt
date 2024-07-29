@@ -43,9 +43,9 @@
 #include <ntqapplication.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <ntqmessagebox.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqwhatsthis.h>
 
 PhraseBookBox::PhraseBookBox( const TQString& filename,

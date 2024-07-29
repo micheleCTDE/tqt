@@ -38,7 +38,7 @@
 #include <tqwhatsthis.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <tqtooltip.h>
 #include <ntqapplication.h>
 #include <tqsignalmapper.h>
@@ -48,8 +48,8 @@
 #include <tqstatusbar.h>
 #include <ntqlistbox.h>
 #include <tqclipboard.h>
-#include <ntqcombobox.h>
-#include <ntqspinbox.h>
+#include <tqcombobox.h>
+#include <tqspinbox.h>
 #include <ntqinputdialog.h>
 #include <tqdatetimeedit.h>
 #include <tqtextedit.h>

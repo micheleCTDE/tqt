@@ -59,15 +59,15 @@ Example:
     TQPtrDict<char> fields;
 .br
 .br
-    QLineEdit *le1 = new QLineEdit( this );
+    TQLineEdit *le1 = new TQLineEdit( this );
 .br
     le1->setText( "Simpson" );
 .br
-    QLineEdit *le2 = new QLineEdit( this );
+    TQLineEdit *le2 = new TQLineEdit( this );
 .br
     le2->setText( "Homer" );
 .br
-    QLineEdit *le3 = new QLineEdit( this );
+    TQLineEdit *le3 = new TQLineEdit( this );
 .br
     le3->setText( "45" );
 .br
@@ -83,7 +83,7 @@ Example:
 .br
     for( ; it.current(); ++it ) {
 .br
-        QLineEdit *le = (QLineEdit)it.currentKey();
+        TQLineEdit *le = (TQLineEdit)it.currentKey();
 .br
         cout << it.current() << ": " << le->text() << endl;
 .br

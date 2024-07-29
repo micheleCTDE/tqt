@@ -12,12 +12,12 @@
 #include <tqpainter.h>
 #include <ntqlayout.h>
 #include <tqtimer.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqframe.h>
-#include <ntqdial.h>
-#include <ntqlcdnumber.h>
+#include <tqdial.h>
+#include <tqlcdnumber.h>
 #include <ntqprogressbar.h>
-#include <ntqspinbox.h>
+#include <tqspinbox.h>
 
 #include <math.h>
 

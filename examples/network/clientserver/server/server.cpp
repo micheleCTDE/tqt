@@ -13,7 +13,7 @@
 #include <ntqvbox.h>
 #include <tqtextview.h>
 #include <tqlabel.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqtextstream.h>
 
 #include <stdlib.h>

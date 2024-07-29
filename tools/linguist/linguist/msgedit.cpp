@@ -43,13 +43,13 @@
 #include "simtexth.h"
 
 #include <ntqapplication.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <tqclipboard.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
 #include <tqtextedit.h>
 #include <tqpalette.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqstring.h>
 #include <tqtextview.h>
 #include <tqwhatsthis.h>
@@ -59,7 +59,7 @@
 #include <tqregexp.h>
 #include <ntqdockarea.h>
 #include <ntqdockwindow.h>
-#include <ntqscrollview.h>
+#include <tqscrollview.h>
 #include <tqfont.h>
 #include <ntqaccel.h>
 #include <private/qrichtext_p.h>

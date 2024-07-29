@@ -16,7 +16,7 @@
 #include <ntqvbox.h>
 #include <tqlabel.h>
 #include <tqtextview.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 
 // HttpDaemon is the the class that implements the simple HTTP server.
 class HttpDaemon : public TQServerSocket

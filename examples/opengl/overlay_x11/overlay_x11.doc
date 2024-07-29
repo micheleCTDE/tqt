@@ -76,7 +76,7 @@ transparent color for what you want. This way, the normal TQt widgets
 can be used as overlays for fancy effects. Just create a palette for
 them with the transparent color for the relevant color roles, e.g.
 Background and Base, in the Normal and/or Active modes. This way, you
-can create see-through QPushButtons etc.
+can create see-through TQPushButtons etc.
 \endlist
 
 */

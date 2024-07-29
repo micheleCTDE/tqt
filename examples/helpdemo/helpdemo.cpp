@@ -1,11 +1,11 @@
 #include <ntqassistantclient.h>
 #include <ntqmessagebox.h>
-#include <ntqlineedit.h>
+#include <tqlineedit.h>
 #include <tqaction.h>
 #include <tqpopupmenu.h>
-#include <ntqcheckbox.h>
+#include <tqcheckbox.h>
 #include <tqprocess.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <tqdir.h>
 
 #include "helpdemo.h"

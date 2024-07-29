@@ -47,7 +47,7 @@
 #include "tqtimer.h"
 #include "tqdatetime.h"
 #include "ntqguardedptr.h"
-#include "ntqscrollview.h"
+#include "tqscrollview.h"
 
 /*
   Internal class to get access to protected TQWidget-members

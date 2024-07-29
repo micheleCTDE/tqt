@@ -10,7 +10,7 @@
 #include "rot13.h"
 
 #include <ntqmultilineedit.h>
-#include <ntqpushbutton.h>
+#include <tqpushbutton.h>
 #include <ntqapplication.h>
 #include <ntqlayout.h>
 

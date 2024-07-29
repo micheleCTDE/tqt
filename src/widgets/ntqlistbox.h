@@ -42,7 +42,7 @@
 #define TQLISTBOX_H
 
 #ifndef QT_H
-#include "ntqscrollview.h"
+#include "tqscrollview.h"
 #include "tqpixmap.h"
 #endif // QT_H
 
