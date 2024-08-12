@@ -47,7 +47,7 @@
 #include <tqfiledialog.h>
 #include <tqcombobox.h>
 #include <tqobjectlist.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 #include <tqpushbutton.h>
 #include <tqlabel.h>
 

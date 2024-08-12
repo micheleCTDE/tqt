@@ -105,9 +105,9 @@
 #include <tqfile.h>
 #include <tqcheckbox.h>
 #include <tqwhatsthis.h>
-#include <ntqwizard.h>
+#include <tqwizard.h>
 #include <tqtimer.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <ntqdockwindow.h>
 #include <tqstylefactory.h>
 #include <ntqvbox.h>

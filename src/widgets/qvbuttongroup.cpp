@@ -54,7 +54,7 @@
   of TQButtonGroup. Think of it as a TQVBox that offers a frame with a
   title and is specifically designed for buttons.
 
-  \img qbuttongroup-v.png TQButtonGroup
+  \img tqbuttongroup-v.png TQButtonGroup
 
   \sa TQHButtonGroup
 */

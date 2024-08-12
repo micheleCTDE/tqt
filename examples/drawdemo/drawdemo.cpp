@@ -12,7 +12,7 @@
 #include <tqprinter.h>
 #include <tqpushbutton.h>
 #include <tqradiobutton.h>
-#include <ntqbuttongroup.h>
+#include <tqbuttongroup.h>
 #include <ntqapplication.h>
 #include <math.h>
 

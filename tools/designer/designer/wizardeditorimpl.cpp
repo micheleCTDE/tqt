@@ -38,8 +38,8 @@
 #include "listboxdnd.h"
 #include "listboxrename.h"
 
-#include <ntqwizard.h>
-#include <ntqlistbox.h>
+#include <tqwizard.h>
+#include <tqlistbox.h>
 #include <tqpushbutton.h>
 #include <ntqinputdialog.h>
 

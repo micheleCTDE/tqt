@@ -33,19 +33,19 @@
 
 #include "tableeditorimpl.h"
 #ifndef TQT_NO_TABLE
-#include <ntqtable.h>
+#include <tqtable.h>
 #endif
 #include "formwindow.h"
 #include <tqlabel.h>
 #include <tqcombobox.h>
-#include <ntqheader.h>
-#include <ntqlistbox.h>
+#include <tqheader.h>
+#include <tqlistbox.h>
 #include <tqlineedit.h>
 #include <tqpushbutton.h>
 #include "pixmapchooser.h"
 #include "command.h"
 #include <tqvaluelist.h>
-#include <ntqtabwidget.h>
+#include <tqtabwidget.h>
 #include <tqdatatable.h>
 #include "project.h"
 #include "metadatabase.h"

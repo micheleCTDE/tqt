@@ -42,7 +42,7 @@
 #define TQGROUPBOX_H
 
 #ifndef QT_H
-#include "ntqframe.h"
+#include "tqframe.h"
 #endif // QT_H
 
 #ifndef TQT_NO_GROUPBOX

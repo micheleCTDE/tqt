@@ -42,7 +42,7 @@
 #define TQPUSHBUTTON_H
 
 #ifndef QT_H
-#include "ntqbutton.h"
+#include "tqbutton.h"
 #include "tqiconset.h"
 #endif // QT_H
 

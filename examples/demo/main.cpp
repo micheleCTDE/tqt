@@ -40,7 +40,7 @@
 #include <ntqapplication.h>
 #include <tqimage.h>
 
-#include <ntqtabwidget.h>
+#include <tqtabwidget.h>
 #include <tqfont.h>
 #include <tqworkspace.h>
 #include <tqwidgetstack.h>

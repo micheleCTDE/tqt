@@ -1030,7 +1030,7 @@ Overte cestu a názov súboru.</translation>
     </message>
 </context>
 <context>
-    <name>QHeader</name>
+    <name>TQHeader</name>
     <message>
         <source>%1</source>
         <translation>%1</translation>
@@ -1523,7 +1523,7 @@ Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
     </message>
 </context>
 <context>
-    <name>QProgressDialog</name>
+    <name>TQProgressDialog</name>
     <message>
         <source>Cancel</source>
         <translation>Zrušiť</translation>
@@ -1612,7 +1612,7 @@ Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
     </message>
 </context>
 <context>
-    <name>QTabDialog</name>
+    <name>TQTabDialog</name>
     <message>
         <source>OK</source>
         <translation>OK</translation>
@@ -1750,7 +1750,7 @@ Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
     </message>
 </context>
 <context>
-    <name>QWizard</name>
+    <name>TQWizard</name>
     <message>
         <source>&amp;Cancel</source>
         <translation>&amp;Zrušiť</translation>

@@ -71,7 +71,7 @@ private slots:
     void changeRight();
 
 private:
-    <a href="ntqmultilineedit.html">TQMultiLineEdit</a> * left, * right;
+    <a href="tqmultilineedit.html">TQMultiLineEdit</a> * left, * right;
 };
 
 #endif
@@ -91,26 +91,26 @@ private:
 
 #include "rot13.h"
 
-#include &lt;<a href="qmultilineedit-h.html">ntqmultilineedit.h</a>&gt;
+#include &lt;<a href="tqmultilineedit-h.html">tqmultilineedit.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
 
 <a name="f432"></a>Rot13::Rot13()
 {
-    left = new <a href="ntqmultilineedit.html">TQMultiLineEdit</a>( this, "left" );
-    right = new <a href="ntqmultilineedit.html">TQMultiLineEdit</a>( this, "right" );
+    left = new <a href="tqmultilineedit.html">TQMultiLineEdit</a>( this, "left" );
+    right = new <a href="tqmultilineedit.html">TQMultiLineEdit</a>( this, "right" );
 <a name="x1375"></a>    <a href="tqobject.html#connect">connect</a>( left, TQ_SIGNAL(<a href="tqtextedit.html#textChanged">textChanged</a>()), this, TQ_SLOT(changeRight()) );
     <a href="tqobject.html#connect">connect</a>( right, TQ_SIGNAL(<a href="tqtextedit.html#textChanged">textChanged</a>()), this, TQ_SLOT(changeLeft()) );
 
     <a href="tqpushbutton.html">TQPushButton</a> * quit = new <a href="tqpushbutton.html">TQPushButton</a>( "&amp;Quit", this );
 <a name="x1379"></a>    quit-&gt;<a href="tqwidget.html#setFocusPolicy">setFocusPolicy</a>( NoFocus );
-    <a href="tqobject.html#connect">connect</a>( quit, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    <a href="tqobject.html#connect">connect</a>( quit, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
 
-    <a href="qgridlayout.html">TQGridLayout</a> * l = new <a href="qgridlayout.html">TQGridLayout</a>( this, 2, 2, 5 );
-<a name="x1370"></a>    l-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( left, 0, 0 );
-    l-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( right, 0, 1 );
-    l-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( quit, 1, 1, AlignRight );
+    <a href="tqgridlayout.html">TQGridLayout</a> * l = new <a href="tqgridlayout.html">TQGridLayout</a>( this, 2, 2, 5 );
+<a name="x1370"></a>    l-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( left, 0, 0 );
+    l-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( right, 0, 1 );
+    l-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( quit, 1, 1, AlignRight );
 
 <a name="x1378"></a>    left-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();
 }

@@ -38,7 +38,7 @@
 #include <tqcombobox.h>
 #include <ntqapplication.h>
 #include <tqpushbutton.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <tqpainter.h>
 #include <ntqgroupbox.h>
 

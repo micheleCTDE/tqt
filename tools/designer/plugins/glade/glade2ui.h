@@ -122,7 +122,7 @@ private:
 				   const TQStringList& items );
     void emitGtkNotebookChildWidgets(
 	    const TQValueList<TQDomElement>& childWidgets );
-    void emitTQListViewColumns( const TQDomElement& qlistview );
+    void emitTQListViewColumns( const TQDomElement& tqlistview );
     void emitGtkScrolledWindowChildWidgets(
 	    const TQValueList<TQDomElement>& childWidgets,
 	    const TQString& qtClass );

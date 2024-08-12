@@ -11,7 +11,7 @@
 #include "smtp.h"
 
 #include <tqlineedit.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 #include <tqpushbutton.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>

@@ -808,7 +808,7 @@ void Uic::createFormImpl( const TQDomElement &e )
 		continue;
 	    }
 	    if (( name.mid( 1 ) == "ListView" ) || ( name.mid( 2 ) == "ListView" ))
-		globalIncludes += "ntqheader.h";
+		globalIncludes += "tqheader.h";
 	    if ( name != objClass ) {
 		int wid = WidgetDatabase::idFromClassName( name );
 		TQMap<TQString, CustomInclude>::Iterator it = customWidgetIncludes.find( name );

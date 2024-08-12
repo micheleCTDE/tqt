@@ -223,7 +223,7 @@ For this example the following sequence of signals is emitted (with small variat
 .br
 .fi
 .PP
-The dataSendProgress() and dataReadProgress() signals in the above example are useful if you want to show a progressbar to inform the user about the progress of the download. The second argument is the total size of data. In certain cases it is not possible to know the total amount in advance, in which case the second argument is 0. (If you connect to a QProgressBar a total of 0 results in a busy indicator.)
+The dataSendProgress() and dataReadProgress() signals in the above example are useful if you want to show a progressbar to inform the user about the progress of the download. The second argument is the total size of data. In certain cases it is not possible to know the total amount in advance, in which case the second argument is 0. (If you connect to a TQProgressBar a total of 0 results in a busy indicator.)
 .PP
 When the response header is read, it is reported with the responseHeaderReceived() signal.
 .PP
@@ -374,19 +374,19 @@ See also currentDestinationDevice(), post(), and request().
 .SH "void TQHttp::dataReadProgress ( int done, int total )\fC [signal]\fR"
 This signal is emitted when this object reads data from a HTTP server to indicate the current progress of the download.
 .PP
-\fIdone\fR is the amount of data that has already arrived and \fItotal\fR is the total amount of data. It is possible that the total amount of data that should be transferred cannot be determined, in which case \fItotal\fR is 0.(If you connect to a QProgressBar, the progress bar shows a busy indicator if the total is 0).
+\fIdone\fR is the amount of data that has already arrived and \fItotal\fR is the total amount of data. It is possible that the total amount of data that should be transferred cannot be determined, in which case \fItotal\fR is 0.(If you connect to a TQProgressBar, the progress bar shows a busy indicator if the total is 0).
 .PP
 \fBWarning:\fR \fIdone\fR and \fItotal\fR are not necessarily the size in bytes, since for large files these values might need to be" scaled" to avoid overflow.
 .PP
-See also dataSendProgress(), get(), post(), request(), and QProgressBar::progress.
+See also dataSendProgress(), get(), post(), request(), and TQProgressBar::progress.
 .SH "void TQHttp::dataSendProgress ( int done, int total )\fC [signal]\fR"
 This signal is emitted when this object sends data to a HTTP server to inform it about the progress of the upload.
 .PP
-\fIdone\fR is the amount of data that has already arrived and \fItotal\fR is the total amount of data. It is possible that the total amount of data that should be transferred cannot be determined, in which case \fItotal\fR is 0.(If you connect to a QProgressBar, the progress bar shows a busy indicator if the total is 0).
+\fIdone\fR is the amount of data that has already arrived and \fItotal\fR is the total amount of data. It is possible that the total amount of data that should be transferred cannot be determined, in which case \fItotal\fR is 0.(If you connect to a TQProgressBar, the progress bar shows a busy indicator if the total is 0).
 .PP
 \fBWarning:\fR \fIdone\fR and \fItotal\fR are not necessarily the size in bytes, since for large files these values might need to be" scaled" to avoid overflow.
 .PP
-See also dataReadProgress(), post(), request(), and QProgressBar::progress.
+See also dataReadProgress(), post(), request(), and TQProgressBar::progress.
 .SH "void TQHttp::done ( bool error )\fC [signal]\fR"
 This signal is emitted when the last pending request has finished; (it is emitted after the last request's requestFinished() signal). \fIerror\fR is TRUE if an error occurred during the processing; otherwise \fIerror\fR is FALSE.
 .PP

@@ -13,10 +13,10 @@
 #include <ntqlayout.h>
 #include <tqtimer.h>
 #include <tqpushbutton.h>
-#include <ntqframe.h>
+#include <tqframe.h>
 #include <tqdial.h>
 #include <tqlcdnumber.h>
-#include <ntqprogressbar.h>
+#include <tqprogressbar.h>
 #include <tqspinbox.h>
 
 #include <math.h>

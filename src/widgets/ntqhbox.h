@@ -44,7 +44,7 @@
 
 #ifndef TQT_NO_HBOX
 
-#include "ntqframe.h"
+#include "tqframe.h"
 
 class TQBoxLayout;
 

@@ -56,7 +56,7 @@
     designed for buttons. From a functionality point of view it is a
     TQButtonGroup.
 
-    \img qbuttongroup-h.png TQButtonGroup
+    \img tqbuttongroup-h.png TQButtonGroup
 
     \sa TQVButtonGroup
 */

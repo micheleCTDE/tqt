@@ -35,7 +35,7 @@
 #define LISTVIEWDND_H
 
 #include <tqptrlist.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include "listdnd.h"
 
 class TQWidget;

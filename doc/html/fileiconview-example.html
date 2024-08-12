@@ -1095,7 +1095,7 @@ protected:
 
     TQtFileIconView *fileview;
     DirectoryView *dirlist;
-    <a href="ntqprogressbar.html">TQProgressBar</a> *progress;
+    <a href="tqprogressbar.html">TQProgressBar</a> *progress;
     <a href="tqlabel.html">TQLabel</a> *label;
     <a href="tqcombobox.html">TQComboBox</a> *pathCombo;
     <a href="tqtoolbutton.html">TQToolButton</a> *upButton, *mkdirButton;
@@ -1135,7 +1135,7 @@ protected slots:
 #include "../dirview/dirview.h"
 
 #include &lt;<a href="qsplitter-h.html">ntqsplitter.h</a>&gt;
-#include &lt;<a href="qprogressbar-h.html">ntqprogressbar.h</a>&gt;
+#include &lt;<a href="tqprogressbar-h.html">tqprogressbar.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 #include &lt;<a href="tqtoolbar-h.html">tqtoolbar.h</a>&gt;
@@ -1201,10 +1201,10 @@ void <a name="f325"></a>FileMainWindow::setup()
     <a href="ntqsplitter.html">TQSplitter</a> *splitter = new <a href="ntqsplitter.html">TQSplitter</a>( this );
 
     dirlist = new DirectoryView( splitter, "dirlist", TRUE );
-<a name="x886"></a>    dirlist-&gt;<a href="ntqlistview.html#addColumn">addColumn</a>( "Name" );
-    dirlist-&gt;<a href="ntqlistview.html#addColumn">addColumn</a>( "Type" );
+<a name="x886"></a>    dirlist-&gt;<a href="tqlistview.html#addColumn">addColumn</a>( "Name" );
+    dirlist-&gt;<a href="tqlistview.html#addColumn">addColumn</a>( "Type" );
     Directory *root = new Directory( dirlist, "/" );
-<a name="x887"></a>    root-&gt;<a href="qlistviewitem.html#setOpen">setOpen</a>( TRUE );
+<a name="x887"></a>    root-&gt;<a href="tqlistviewitem.html#setOpen">setOpen</a>( TRUE );
 <a name="x894"></a>    splitter-&gt;<a href="ntqsplitter.html#setResizeMode">setResizeMode</a>( dirlist, TQSplitter::KeepSize );
 
     fileview = new TQtFileIconView( "/", splitter );
@@ -1251,7 +1251,7 @@ void <a name="f325"></a>FileMainWindow::setup()
 
     label = new <a href="tqlabel.html">TQLabel</a>( <a href="tqmainwindow.html#statusBar">statusBar</a>() );
     <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;addWidget( label, 2, TRUE );
-    progress = new <a href="ntqprogressbar.html">TQProgressBar</a>( <a href="tqmainwindow.html#statusBar">statusBar</a>() );
+    progress = new <a href="tqprogressbar.html">TQProgressBar</a>( <a href="tqmainwindow.html#statusBar">statusBar</a>() );
     <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;addWidget( progress, 1, TRUE );
 
     <a href="tqobject.html#connect">connect</a>( fileview, TQ_SIGNAL( enableUp() ),
@@ -1294,20 +1294,20 @@ void <a name="f327"></a>FileMainWindow::directoryChanged( const <a href="tqstrin
 void <a name="f328"></a>FileMainWindow::slotStartReadDir( int dirs )
 {
     label-&gt;<a href="tqlabel.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>( " Reading Directory..." ) );
-<a name="x890"></a>    progress-&gt;<a href="ntqprogressbar.html#reset">reset</a>();
-<a name="x892"></a>    progress-&gt;<a href="ntqprogressbar.html#setTotalSteps">setTotalSteps</a>( dirs );
+<a name="x890"></a>    progress-&gt;<a href="tqprogressbar.html#reset">reset</a>();
+<a name="x892"></a>    progress-&gt;<a href="tqprogressbar.html#setTotalSteps">setTotalSteps</a>( dirs );
 }
 
 void <a name="f329"></a>FileMainWindow::slotReadNextDir()
 {
-<a name="x889"></a>    int p = progress-&gt;<a href="ntqprogressbar.html#progress">progress</a>();
-<a name="x891"></a>    progress-&gt;<a href="ntqprogressbar.html#setProgress">setProgress</a>( ++p );
+<a name="x889"></a>    int p = progress-&gt;<a href="tqprogressbar.html#progress">progress</a>();
+<a name="x891"></a>    progress-&gt;<a href="tqprogressbar.html#setProgress">setProgress</a>( ++p );
 }
 
 void <a name="f330"></a>FileMainWindow::slotReadDirDone()
 {
     label-&gt;<a href="tqlabel.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>( " Reading Directory Done." ) );
-<a name="x893"></a>    progress-&gt;<a href="ntqprogressbar.html#setProgress">setProgress</a>( progress-&gt;<a href="ntqprogressbar.html#totalSteps">totalSteps</a>() );
+<a name="x893"></a>    progress-&gt;<a href="tqprogressbar.html#setProgress">setProgress</a>( progress-&gt;<a href="tqprogressbar.html#totalSteps">totalSteps</a>() );
 }
 
 void <a name="f331"></a>FileMainWindow::cdUp()

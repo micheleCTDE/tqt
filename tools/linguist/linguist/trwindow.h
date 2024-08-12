@@ -44,7 +44,7 @@
 #include <tqprinter.h>
 #include <tqstringlist.h>
 #include <tqpixmap.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 
 class TQAction;
 class TQDialog;

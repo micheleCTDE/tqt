@@ -4,7 +4,7 @@
 #include "structureparser.h"
 
 #include <tqstring.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 
 StructureParser::StructureParser( TQListView * t )
                 : TQXmlDefaultHandler()

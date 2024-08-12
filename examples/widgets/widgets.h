@@ -16,7 +16,7 @@
 
 #include <tqmainwindow.h>
 #include <tqmovie.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 class TQLabel;
 class TQCheckBox;
 class TQProgressBar;

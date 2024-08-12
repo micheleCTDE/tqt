@@ -201,7 +201,7 @@ matrix and return TRUE if it is inside the original barrel rectangle.
 </pre>
 <p> We include the class definition of <a href="ntqaccel.html">TQAccel</a>.
 <p> <pre>        <a href="ntqvbox.html">TQVBox</a> *box = new <a href="ntqvbox.html">TQVBox</a>( this, "cannonFrame" );
-        box-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::WinPanel | TQFrame::Sunken );
+        box-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::WinPanel | TQFrame::Sunken );
         cannonField = new CannonField( box, "cannonField" );
 </pre>
 <p> We create and set up a <a href="ntqvbox.html">TQVBox</a>, set its frame style, and then create
@@ -233,10 +233,10 @@ people are more used to Ctrl+Q (and anyway it shows how do do it).
 <p> CTRL, Key_Enter, Key_Return and Key_Q are all constants provided by
 TQt. They're actually TQt::Key_Enter, etc., but practically all classes
 inherit the <a href="ntqt.html">TQt</a> namespace class.
-<p> <pre>        <a href="qgridlayout.html">TQGridLayout</a> *grid = new <a href="qgridlayout.html">TQGridLayout</a>( this, 2, 2, 10 );
-    <a name="x2441"></a>    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( quit, 0, 0 );
-        grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( box, 1, 1 );
-    <a name="x2442"></a>    grid-&gt;<a href="qgridlayout.html#setColStretch">setColStretch</a>( 1, 10 );
+<p> <pre>        <a href="tqgridlayout.html">TQGridLayout</a> *grid = new <a href="tqgridlayout.html">TQGridLayout</a>( this, 2, 2, 10 );
+    <a name="x2441"></a>    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( quit, 0, 0 );
+        grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( box, 1, 1 );
+    <a name="x2442"></a>    grid-&gt;<a href="tqgridlayout.html#setColStretch">setColStretch</a>( 1, 10 );
 </pre>
 <p> We put <tt>box</tt> (the <a href="ntqvbox.html">TQVBox</a>), not the CannonField, in the lower-right
 cell.

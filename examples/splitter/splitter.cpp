@@ -10,7 +10,7 @@
 #include <ntqapplication.h>
 #include <tqlabel.h>
 #include <ntqsplitter.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 
 #include <tqpainter.h>
 

@@ -41,7 +41,7 @@
 #define TQSCROLLVIEW_H
 
 #ifndef QT_H
-#include "ntqframe.h"
+#include "tqframe.h"
 #include "tqscrollbar.h"
 #endif // QT_H
 

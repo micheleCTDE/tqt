@@ -36,7 +36,7 @@
 #include <designerinterface.h>
 #include "mainfilesettings.h"
 #include <tqlineedit.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 
 SourceTemplateInterfaceImpl::SourceTemplateInterfaceImpl()
 {

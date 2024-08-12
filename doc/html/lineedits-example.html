@@ -93,7 +93,7 @@ protected slots:
 
 #include &lt;<a href="tqlineedit-h.html">tqlineedit.h</a>&gt;
 #include &lt;<a href="tqcombobox-h.html">tqcombobox.h</a>&gt;
-#include &lt;<a href="qframe-h.html">ntqframe.h</a>&gt;
+#include &lt;<a href="tqframe-h.html">tqframe.h</a>&gt;
 #include &lt;<a href="qvalidator-h.html">ntqvalidator.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
@@ -108,7 +108,7 @@ protected slots:
 <a name="f219"></a>LineEdits::LineEdits( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
     : <a href="ntqgroupbox.html">TQGroupBox</a>( 0, Horizontal, "Line edits", parent, name )
 {
-    <a href="ntqframe.html#setMargin">setMargin</a>( 10 );
+    <a href="tqframe.html#setMargin">setMargin</a>( 10 );
 
     <a href="qvboxlayout.html">TQVBoxLayout</a>* box = new <a href="qvboxlayout.html">TQVBoxLayout</a>( <a href="tqwidget.html#layout">layout</a>() );
 
@@ -202,7 +202,7 @@ protected slots:
     // last widget used for layouting
     <a href="ntqhbox.html">TQHBox</a> *row5 = new <a href="ntqhbox.html">TQHBox</a>( this );
     box-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( row5 );
-    row5-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 5 );
+    row5-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 5 );
 
     // last label
     (void)new <a href="tqlabel.html">TQLabel</a>( "Read-Only: ", row5 );

@@ -59,7 +59,7 @@
 #include "tqevent.h"
 #include "tqtimer.h"
 #include "ntqapplication.h"
-#include "ntqlistbox.h"
+#include "tqlistbox.h"
 #include "ntqvbox.h"
 #include "ntqapplication.h"
 #include "tqclipboard.h"

@@ -240,7 +240,7 @@ range of users, including those with disabilities. In TQt 3.0, most
 widgets provide accessibility information for assistive tools that can
 be used by a wide range of disabled users. TQt standard widgets like
 buttons or range controls are fully supported. Support for complex
-widgets, like e.g. QListView, is in development. Existing applications
+widgets, like e.g. TQListView, is in development. Existing applications
 that make use of standard widgets will become accessible just by using
 Qt 3.0.
 

@@ -13,8 +13,8 @@
 #include <tqradiobutton.h>
 #include <tqcheckbox.h>
 #include <tqspinbox.h>
-#include <ntqlistbox.h>
-#include <ntqbuttongroup.h>
+#include <tqlistbox.h>
+#include <tqbuttongroup.h>
 #include <ntqlayout.h>
 #include <tqpushbutton.h>
 

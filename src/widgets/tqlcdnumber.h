@@ -42,7 +42,7 @@
 #define TQLCDNUMBER_H
 
 #ifndef QT_H
-#include "ntqframe.h"
+#include "tqframe.h"
 #include "tqbitarray.h"
 #endif // QT_H
 

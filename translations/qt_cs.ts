@@ -1030,7 +1030,7 @@ překontrolujte cestu a jméno souboru.</translation>
     </message>
   </context>
   <context>
-    <name>QHeader</name>
+    <name>TQHeader</name>
     <message>
       <source>%1</source>
       <translation>%1</translation>
@@ -1522,7 +1522,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QProgressDialog</name>
+    <name>TQProgressDialog</name>
     <message>
       <source>Cancel</source>
       <translation>Zrušit</translation>
@@ -1611,7 +1611,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QTabDialog</name>
+    <name>TQTabDialog</name>
     <message>
       <source>OK</source>
       <translation>OK</translation>
@@ -1749,7 +1749,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QWizard</name>
+    <name>TQWizard</name>
     <message>
       <source>&amp;Cancel</source>
       <translation>Z&amp;rušit</translation>

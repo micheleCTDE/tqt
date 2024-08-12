@@ -36,10 +36,10 @@
 #include "metadatabase.h"
 #include "mainwindow.h"
 
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <tqtextedit.h>
 #include <ntqapplication.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 #include <stdlib.h>
 #include <stdio.h>
 #include <tqpainter.h>

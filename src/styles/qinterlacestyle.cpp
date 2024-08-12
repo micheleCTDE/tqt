@@ -54,7 +54,7 @@
 #include "tqwidget.h"
 #include "ntqrangecontrol.h"
 #include "tqscrollbar.h"
-#include "ntqlistbox.h"
+#include "tqlistbox.h"
 
 #include <limits.h>
 

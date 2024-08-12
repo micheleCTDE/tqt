@@ -11,7 +11,7 @@
 
 #include <tqlineedit.h>
 #include <tqcombobox.h>
-#include <ntqframe.h>
+#include <tqframe.h>
 #include <ntqvalidator.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>

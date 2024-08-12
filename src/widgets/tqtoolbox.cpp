@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_TOOLBOX
 
-#include <ntqbutton.h>
+#include <tqbutton.h>
 #include <ntqlayout.h>
 #include <tqscrollview.h>
 #include <tqpainter.h>

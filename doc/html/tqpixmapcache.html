@@ -63,7 +63,7 @@ cache.
 <p> For example, <a href="tqradiobutton.html">TQRadioButton</a> has a non-trivial visual representation
 so we don't want to regenerate a pixmap whenever a radio button is
 displayed or changes state. In the function
-<a href="ntqbutton.html#drawButton">TQRadioButton::drawButton</a>(), we do not draw the radio button
+<a href="tqbutton.html#drawButton">TQRadioButton::drawButton</a>(), we do not draw the radio button
 directly. Instead, we first check the global pixmap cache for a
 pixmap with the key "$qt_radio_nnn_", where <tt>nnn</tt> is a numerical
 value that specifies the the radio button state. If a pixmap is

@@ -42,7 +42,7 @@
 #define TQRADIOBUTTON_H
 
 #ifndef QT_H
-#include "ntqbutton.h"
+#include "tqbutton.h"
 #endif // QT_H
 
 #ifndef TQT_NO_RADIOBUTTON

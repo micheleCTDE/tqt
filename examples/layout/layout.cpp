@@ -13,7 +13,7 @@
 #include <tqpushbutton.h>
 #include <ntqlayout.h>
 #include <tqlineedit.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 

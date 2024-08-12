@@ -18,8 +18,8 @@
 #include <ntqhbox.h>
 #include <tqspinbox.h>
 #include <tqlabel.h>
-#include <ntqmultilineedit.h>
-#include <ntqheader.h>
+#include <tqmultilineedit.h>
+#include <tqheader.h>
 #include <tqevent.h>
 #include <tqpainter.h>
 #include <tqpopupmenu.h>

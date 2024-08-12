@@ -34,7 +34,7 @@
 #ifndef STYLEDBUTTON_H
 #define STYLEDBUTTON_H
 
-#include <ntqbutton.h>
+#include <tqbutton.h>
 #include <tqpixmap.h>
 
 class TQColor;

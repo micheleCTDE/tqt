@@ -19,7 +19,7 @@
 #include "../rangecontrols/rangecontrols.h"
 #include "../richtext/richtext.h"
 
-#include <ntqtabwidget.h>
+#include <tqtabwidget.h>
 #include <ntqapplication.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>

@@ -1336,7 +1336,7 @@ TQApplication::~TQApplication()
 	// showargs.cpp - displays program arguments in a list box
 
 	#include <ntqapplication.h>
-	#include <ntqlistbox.h>
+	#include <tqlistbox.h>
 
 	int main( int argc, char **argv )
 	{

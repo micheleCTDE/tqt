@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "ntqglobal.h"
-#include "ntqframe.h"
+#include "tqframe.h"
 #endif // QT_H
 
 #ifndef TQT_NO_RANGECONTROL

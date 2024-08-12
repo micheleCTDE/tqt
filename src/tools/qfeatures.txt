@@ -38,7 +38,7 @@ SeeAlso: ???
 Feature: TABLE
 Section: Widgets
 Requires: COMBOBOX HEADER CHECKBOX
-Name: QTable
+Name: TQTable
 SeeAlso: ???
 
 Feature: XML
@@ -765,7 +765,7 @@ SeeAlso: ???
 Feature: GRIDVIEW
 Section: Widgets
 Requires: SCROLLVIEW
-Name: QGridView
+Name: TQGridView
 SeeAlso: ???
 
 Feature: TEXTVIEW
@@ -874,7 +874,7 @@ SeeAlso: ???
 Feature: LISTBOX
 Section: Widgets
 Requires: SCROLLVIEW STRINGLIST
-Name: QListBox
+Name: TQListBox
 SeeAlso: ???
 
 Feature: ACCEL
@@ -892,7 +892,7 @@ SeeAlso: ???
 Feature: HEADER
 Section: Widgets
 Requires: STYLE ICONSET
-Name: QHeader
+Name: TQHeader
 SeeAlso: ???
 
 Feature: TITLEBAR
@@ -922,7 +922,7 @@ SeeAlso: ???
 Feature: LISTVIEW
 Section: Widgets
 Requires: SCROLLVIEW HEADER LINEEDIT
-Name: QListView
+Name: TQListView
 SeeAlso: ???
 
 Feature: STYLE_WINDOWS
@@ -994,13 +994,13 @@ SeeAlso: ???
 Feature: TABDIALOG
 Section: Widgets
 Requires: DIALOG PUSHBUTTON LAYOUT TABWIDGET
-Name: QTabDialog
+Name: TQTabDialog
 SeeAlso: ???
 
 Feature: WIZARD
 Section: Widgets
 Requires: DIALOG WIDGETSTACK PUSHBUTTON LAYOUT LABEL
-Name: QWizard
+Name: TQWizard
 SeeAlso: ???
 
 Feature: FILEDIALOG
@@ -1024,7 +1024,7 @@ SeeAlso: ???
 Feature: PROGRESSDIALOG
 Section: Widgets
 Requires: DIALOG LABEL PUSHBUTTON PROGRESSBAR
-Name: QProgressDialog
+Name: TQProgressDialog
 SeeAlso: ???
 
 Feature: INPUTDIALOG

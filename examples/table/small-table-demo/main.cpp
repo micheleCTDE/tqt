@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqtable.h>
+#include <tqtable.h>
 #include <tqimage.h>
 #include <tqpixmap.h>
 #include <tqstringlist.h>

@@ -5,7 +5,7 @@
 #include <tqcombobox.h>
 #include <tqlabel.h>
 #include <tqfiledialog.h>
-#include <ntqtabwidget.h>
+#include <tqtabwidget.h>
 #include <tqpoint.h>
 #include <tqobjectlist.h>
 #include <tqpushbutton.h>

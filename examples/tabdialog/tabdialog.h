@@ -10,7 +10,7 @@
 #ifndef TABDIALOG_H
 #define TABDIALOG_H
 
-#include <ntqtabdialog.h>
+#include <tqtabdialog.h>
 #include <tqstring.h>
 #include <tqfileinfo.h>
 

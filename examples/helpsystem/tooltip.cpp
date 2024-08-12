@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <tqtooltip.h>
-#include <ntqtable.h>
+#include <tqtable.h>
 
 #include "tooltip.h"
 

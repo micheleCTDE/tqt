@@ -9,9 +9,9 @@ dialogs {
 		  $$DIALOGS_H/tqfiledialog.h \
 		  $$DIALOGS_H/tqfontdialog.h \
 		  $$DIALOGS_H/ntqmessagebox.h \
-		  $$DIALOGS_H/ntqprogressdialog.h \
-		  $$DIALOGS_H/ntqtabdialog.h \
-		  $$DIALOGS_H/ntqwizard.h \
+		  $$DIALOGS_H/tqprogressdialog.h \
+		  $$DIALOGS_H/tqtabdialog.h \
+		  $$DIALOGS_H/tqwizard.h \
 		  $$DIALOGS_H/ntqinputdialog.h
 
         !embedded:mac:SOURCES  += $$DIALOGS_CPP/tqfiledialog_mac.cpp $$DIALOGS_CPP/tqcolordialog_mac.cpp
@@ -25,8 +25,8 @@ dialogs {
 		  $$DIALOGS_CPP/tqfiledialog.cpp \
 		  $$DIALOGS_CPP/tqfontdialog.cpp \
 		  $$DIALOGS_CPP/qmessagebox.cpp \
-		  $$DIALOGS_CPP/qprogressdialog.cpp \
-		  $$DIALOGS_CPP/qtabdialog.cpp \
-		  $$DIALOGS_CPP/qwizard.cpp \
+		  $$DIALOGS_CPP/tqprogressdialog.cpp \
+		  $$DIALOGS_CPP/tqtabdialog.cpp \
+		  $$DIALOGS_CPP/tqwizard.cpp \
 		  $$DIALOGS_CPP/qinputdialog.cpp
 }

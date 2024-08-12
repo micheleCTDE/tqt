@@ -9,7 +9,7 @@
 #include "creditformbase.h"
 
 #include <ntqvariant.h>   // first for gcc 2.7.2
-#include <ntqbuttongroup.h>
+#include <tqbuttongroup.h>
 #include <tqpushbutton.h>
 #include <tqradiobutton.h>
 #include <tqspinbox.h>

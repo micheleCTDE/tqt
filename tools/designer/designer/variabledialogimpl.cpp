@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <ntqgroupbox.h>
 #include <tqlineedit.h>
 #include <tqcombobox.h>

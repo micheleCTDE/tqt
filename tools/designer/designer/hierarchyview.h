@@ -35,8 +35,8 @@
 #define HIRARCHYVIEW_H
 
 #include <ntqvariant.h>
-#include <ntqlistview.h>
-#include <ntqtabwidget.h>
+#include <tqlistview.h>
+#include <tqtabwidget.h>
 #include <ntqguardedptr.h>
 #include <private/qcom_p.h>
 #include "../interfaces/classbrowserinterface.h"

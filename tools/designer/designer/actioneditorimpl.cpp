@@ -44,7 +44,7 @@
 #include <tqlineedit.h>
 #include <tqlabel.h>
 #include <tqtoolbutton.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <tqcheckbox.h>
 #include <tqpushbutton.h>
 #include <tqpopupmenu.h>

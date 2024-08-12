@@ -17,7 +17,7 @@
 #include <ntqmessagebox.h>
 #include <ntqlayout.h>
 #include <tqlabel.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 #include <tqsizegrip.h>
 #include <stdlib.h>
 

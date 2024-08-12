@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqpopupmenu.h" // ### remove or keep for users' convenience?
-#include "ntqframe.h"
+#include "tqframe.h"
 #include "tqmenudata.h"
 #endif // QT_H
 

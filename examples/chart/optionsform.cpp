@@ -1,9 +1,9 @@
 #include "optionsform.h"
 
-#include <ntqbuttongroup.h>
+#include <tqbuttongroup.h>
 #include <tqcombobox.h>
 #include <tqfontdialog.h>
-#include <ntqframe.h>
+#include <tqframe.h>
 #include <tqimage.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>

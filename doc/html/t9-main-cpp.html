@@ -61,7 +61,7 @@ public:
     <a href="tqpushbutton.html">TQPushButton</a> *quit = new <a href="tqpushbutton.html">TQPushButton</a>( "&amp;Quit", this, "quit" );
     quit-&gt;<a href="tqwidget.html#setFont">setFont</a>( TQFont( "Times", 18, TQFont::Bold ) );
 
-    <a href="tqobject.html#connect">connect</a>( quit, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    <a href="tqobject.html#connect">connect</a>( quit, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
 
     LCDRange *angle = new LCDRange( this, "angle" );
     angle-&gt;setRange( 5, 70 );
@@ -73,11 +73,11 @@ public:
     <a href="tqobject.html#connect">connect</a>( cannonField, TQ_SIGNAL(angleChanged(int)),
              angle, TQ_SLOT(setValue(int)) );
 
-    <a href="qgridlayout.html">TQGridLayout</a> *grid = new <a href="qgridlayout.html">TQGridLayout</a>( this, 2, 2, 10 );
-    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( quit, 0, 0 );
-    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( angle, 1, 0, TQt::AlignTop );
-    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( cannonField, 1, 1 );
-    grid-&gt;<a href="qgridlayout.html#setColStretch">setColStretch</a>( 1, 10 );
+    <a href="tqgridlayout.html">TQGridLayout</a> *grid = new <a href="tqgridlayout.html">TQGridLayout</a>( this, 2, 2, 10 );
+    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( quit, 0, 0 );
+    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( angle, 1, 0, TQt::AlignTop );
+    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( cannonField, 1, 1 );
+    grid-&gt;<a href="tqgridlayout.html#setColStretch">setColStretch</a>( 1, 10 );
 
     angle-&gt;setValue( 60 );
     angle-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();

@@ -15,7 +15,7 @@
 #include <tqpushbutton.h>
 #include <tqcheckbox.h>
 #include <tqradiobutton.h>
-#include <ntqbuttongroup.h>
+#include <tqbuttongroup.h>
 #include <tqlcdnumber.h>
 #include <tqslider.h>
 #include <tqmenubar.h>

@@ -33,7 +33,7 @@
 
 #include "sqlformwizardimpl.h"
 
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <tqwidget.h>
 #include <tqcheckbox.h>
 #include <tqlineedit.h>
@@ -43,8 +43,8 @@
 #include <ntqlayout.h>
 #include <tqregexp.h>
 #include <tqpushbutton.h>
-#include <ntqmultilineedit.h>
-#include <ntqlistview.h>
+#include <tqmultilineedit.h>
+#include <tqlistview.h>
 #include <ntqfeatures.h>
 #include <tqradiobutton.h>
 #include <tqspinbox.h>

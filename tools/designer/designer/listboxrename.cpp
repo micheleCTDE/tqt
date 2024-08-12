@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <ntqheader.h>
+#include <tqheader.h>
 #include <tqlineedit.h>
 #include <tqtimer.h>
 #include "listboxrename.h"

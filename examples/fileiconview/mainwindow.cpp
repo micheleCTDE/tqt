@@ -12,7 +12,7 @@
 #include "../dirview/dirview.h"
 
 #include <ntqsplitter.h>
-#include <ntqprogressbar.h>
+#include <tqprogressbar.h>
 #include <tqlabel.h>
 #include <tqstatusbar.h>
 #include <tqtoolbar.h>

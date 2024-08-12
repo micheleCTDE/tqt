@@ -42,7 +42,7 @@
 #define TQSPLITTER_H
 
 #ifndef QT_H
-#include "ntqframe.h"
+#include "tqframe.h"
 #include "tqvaluelist.h"
 #endif // QT_H
 

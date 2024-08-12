@@ -205,7 +205,7 @@ body { background: #ffffff; color: black; }
 <p>Click the viewActionGroup action group in the Action Editor, and drag it to the View menu; drop it on this menu (when the horizontal red line appears beneath the View menu). Because we dragged the action group, <em>all</em> its actions (in our case the viewTableAction and viewIconsAction) are added to the relevant menu. We'll also make the view actions available on the toolbar. Click the viewActionGroup once again, and drag it to the toolbar; drop it the right of the separator at the far right of the toolbar, and drop it on the toolbar's edge. (Again, a vertical red line will indicate the position.)</p>
 <p>Don't forget that you can preview to see things in action with <b>Ctrl+T</b>, and to click <b>File|Save</b> (or press <b>Ctrl+S</b>) regularly! If you preview now you will find that if you click the view toolbar buttons and menu options that both the toolbar buttons and the menu items automatically stay in sync.</p>
 <h3><a name="5"></a>Creating the Main Widget</h3>
-<p>Most main-window style applications consist of a menu bar, a toolbar, a status bar and a central widget. We've already created a menu bar and toolbar, and since we've created a <a href="tqmainwindow.html">TQMainWindow</a> (via the main window wizard), we also have a status bar. Widgets commonly used as an application's main widget are <a href="ntqlistview.html">TQListView</a> (which provides a tree view), <a href="ntqtable.html">TQTable</a> and <a href="tqtextedit.html">TQTextEdit</a>. Since we want to provide our users with two different views of the same data, we'll use a <a href="tqwidgetstack.html">TQWidgetStack</a> as our main widget. The <a href="tqwidgetstack.html">TQWidgetStack</a> has no visual representation of its own; you place one or more widgets on each <a href="tqwidgetstack.html">TQWidgetStack</a> "page", as if each page was a form in its own right, and then provide the user with some mechanism for switching between pages. (This is similar in principle to using a <a href="ntqtabwidget.html">TQTabWidget</a>.) We want to provide our users with two views: a tabular view that lists colors and their names, and an icon-based view that shows color swatches. In our example we only place a single widget on each <a href="tqwidgetstack.html">TQWidgetStack</a> page; but this merely reflects the application's design -- we could have placed any number of widgets on each page.</p>
+<p>Most main-window style applications consist of a menu bar, a toolbar, a status bar and a central widget. We've already created a menu bar and toolbar, and since we've created a <a href="tqmainwindow.html">TQMainWindow</a> (via the main window wizard), we also have a status bar. Widgets commonly used as an application's main widget are <a href="tqlistview.html">TQListView</a> (which provides a tree view), <a href="tqtable.html">TQTable</a> and <a href="tqtextedit.html">TQTextEdit</a>. Since we want to provide our users with two different views of the same data, we'll use a <a href="tqwidgetstack.html">TQWidgetStack</a> as our main widget. The <a href="tqwidgetstack.html">TQWidgetStack</a> has no visual representation of its own; you place one or more widgets on each <a href="tqwidgetstack.html">TQWidgetStack</a> "page", as if each page was a form in its own right, and then provide the user with some mechanism for switching between pages. (This is similar in principle to using a <a href="tqtabwidget.html">TQTabWidget</a>.) We want to provide our users with two views: a tabular view that lists colors and their names, and an icon-based view that shows color swatches. In our example we only place a single widget on each <a href="tqwidgetstack.html">TQWidgetStack</a> page; but this merely reflects the application's design -- we could have placed any number of widgets on each page.</p>
 <p>Click the Toolbox's Containers button, then click WidgetStack. Click approximately in the middle of the form to place the widget stack. Change the widget stack's <em>name</em> property to "colorWidgetStack".</p>
 <p align="center"><img align="middle" src="mw-addmainwidg.png" width="641" height="394">
 </p>
@@ -518,7 +518,7 @@ body { background: #ffffff; color: black; }
 <h4><a name="6-17"></a>changedIconColor()</h4>
 <pre>    void MainForm::changedIconColor( <a href="tqiconviewitem.html">TQIconViewItem</a> *item )
     {
-        changedColor( item-&gt;<a href="qtableitem.html#text">text</a>() );
+        changedColor( item-&gt;<a href="tqtableitem.html#text">text</a>() );
     }
 </pre>
  <p>This slot is connected for the same purpose as <tt>changedTableColor()</tt>, above. It also calls <tt>changedColor()</tt> with the name of the current color. (If you're cutting and pasting the code don't forget to name the <a href="tqiconviewitem.html">TQIconViewItem</a> parameter "item".)</p>
@@ -782,7 +782,7 @@ Captures:        cap(1)      cap(2)      cap(3)      cap(4)
         }
         else if ( <a href="tqwidget.html#visible-prop">visible</a> == iconsPage &amp;&amp; colorIconView-&gt;currentItem() ) {
             <a href="tqiconviewitem.html">TQIconViewItem</a> *item = colorIconView-&gt;currentItem();
-            <a href="tqobject.html#name-prop">name</a> = item-&gt;<a href="qtableitem.html#text">text</a>();
+            <a href="tqobject.html#name-prop">name</a> = item-&gt;<a href="tqtableitem.html#text">text</a>();
             if ( colorIconView-&gt;count() == 1 )
                 colorIconView-&gt;clear();
             else {
@@ -819,7 +819,7 @@ Captures:        cap(1)      cap(2)      cap(3)      cap(4)
         }
         else if ( <a href="tqwidget.html#visible-prop">visible</a> == iconsPage &amp;&amp; colorIconView-&gt;currentItem() ) {
             <a href="tqiconviewitem.html">TQIconViewItem</a> *item = colorIconView-&gt;currentItem();
-            text = item-&gt;<a href="qtableitem.html#text">text</a>();
+            text = item-&gt;<a href="tqtableitem.html#text">text</a>();
         }
         if ( ! text.<a href="tqstring.html#isNull">isNull</a>() ) {
             <a href="tqcolor.html">TQColor</a> color = m_colors[text];

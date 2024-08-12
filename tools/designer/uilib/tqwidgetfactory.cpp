@@ -64,30 +64,30 @@
 #include <tqcheckbox.h>
 #include <tqradiobutton.h>
 #include <ntqgroupbox.h>
-#include <ntqbuttongroup.h>
+#include <tqbuttongroup.h>
 #include <tqiconview.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 #ifndef TQT_NO_TABLE
-#include <ntqtable.h>
+#include <tqtable.h>
 #endif
-#include <ntqlistbox.h>
-#include <ntqlistview.h>
+#include <tqlistbox.h>
+#include <tqlistview.h>
 #include <tqlineedit.h>
 #include <tqspinbox.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 #include <tqlabel.h>
 #include <tqwidget.h>
-#include <ntqtabwidget.h>
+#include <tqtabwidget.h>
 #include <tqcombobox.h>
 #include <tqdialog.h>
-#include <ntqwizard.h>
+#include <tqwizard.h>
 #include <tqlcdnumber.h>
-#include <ntqprogressbar.h>
+#include <tqprogressbar.h>
 #include <tqtextview.h>
 #include <tqtextbrowser.h>
 #include <tqdial.h>
 #include <tqslider.h>
-#include <ntqframe.h>
+#include <tqframe.h>
 #include <tqwidgetstack.h>
 #include <tqtoolbox.h>
 #include <tqtextedit.h>
@@ -101,7 +101,7 @@
 #include <tqdatetimeedit.h>
 #include <ntqvbox.h>
 #include <ntqhbox.h>
-#include <ntqgrid.h>
+#include <tqgrid.h>
 
 #include <stdlib.h>
 

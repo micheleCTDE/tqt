@@ -7,7 +7,7 @@
 #include <tqpushbutton.h>
 #include <tqregexp.h>
 #include <tqstatusbar.h>
-#include <ntqtable.h>
+#include <tqtable.h>
 
 #include "regexptester.h"
 

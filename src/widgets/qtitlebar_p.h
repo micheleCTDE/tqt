@@ -56,7 +56,7 @@
 
 
 #ifndef QT_H
-#include "ntqbutton.h"
+#include "tqbutton.h"
 #include "tqlabel.h"
 #endif // QT_H
 

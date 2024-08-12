@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqgridview.h>
+#include <tqgridview.h>
 #include <tqpainter.h>
 
 // Grid size

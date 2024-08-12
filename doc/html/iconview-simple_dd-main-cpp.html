@@ -111,7 +111,7 @@ const char* green_icon[]={
 // ListBox -- low level drag and drop
 
 <a name="f2"></a>DDListBox::DDListBox( <a href="tqwidget.html">TQWidget</a> * parent, const char * name, WFlags f ) :
-    <a href="ntqlistbox.html">TQListBox</a>( parent, name, f )
+    <a href="tqlistbox.html">TQListBox</a>( parent, name, f )
 {
     <a href="tqwidget.html#setAcceptDrops">setAcceptDrops</a>( TRUE );
     dragging = FALSE;
@@ -130,7 +130,7 @@ const char* green_icon[]={
     <a href="tqstring.html">TQString</a> text;
 
 <a name="x2828"></a>    if ( TQTextDrag::<a href="tqtextdrag.html#decode">decode</a>( evt, text ) )
-        <a href="ntqlistbox.html#insertItem">insertItem</a>( text );
+        <a href="tqlistbox.html#insertItem">insertItem</a>( text );
 }
 
 

@@ -13,9 +13,9 @@
 #include <tqlabel.h>
 #include <tqlineedit.h>
 #include <tqdatetime.h>
-#include <ntqbuttongroup.h>
+#include <tqbuttongroup.h>
 #include <tqcheckbox.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <ntqapplication.h>
 
 TabDialog::TabDialog( TQWidget *parent, const char *name, const TQString &_filename )

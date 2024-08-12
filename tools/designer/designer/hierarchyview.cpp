@@ -51,12 +51,12 @@
 
 #include <tqpalette.h>
 #include <tqobjectlist.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 #include <tqpopupmenu.h>
-#include <ntqtabwidget.h>
-#include <ntqwizard.h>
+#include <tqtabwidget.h>
+#include <tqwizard.h>
 #include <tqwidgetstack.h>
-#include <ntqtabbar.h>
+#include <tqtabbar.h>
 #include <ntqfeatures.h>
 #include <ntqapplication.h>
 #include <tqtimer.h>

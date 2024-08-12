@@ -96,7 +96,7 @@ public:
 	Vertical
     };
 
-    // documented in qlistview.cpp
+    // documented in tqlistview.cpp
     enum SortOrder {
 	Ascending,
 	Descending
@@ -996,7 +996,7 @@ public:
         ExactMatch      = 0x00010  // 1 0000
     };
 
-    // Documented in qtabwidget.cpp
+    // Documented in tqtabwidget.cpp
     enum Corner {
 	TopLeft     = 0x00000,
 	TopRight    = 0x00001,

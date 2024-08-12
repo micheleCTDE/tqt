@@ -45,7 +45,7 @@
 #include "tqtooltip.h"
 #include "ntqcursor.h"
 #include "ntqlayout.h"
-#include "ntqframe.h"
+#include "tqframe.h"
 #include "tqobjectlist.h"
 #include "tqpainter.h"
 #include "ntqdrawutil.h"

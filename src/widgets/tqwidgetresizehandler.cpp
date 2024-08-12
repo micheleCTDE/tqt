@@ -41,7 +41,7 @@
 #include "tqwidgetresizehandler_p.h"
 
 #ifndef TQT_NO_RESIZEHANDLER
-#include "ntqframe.h"
+#include "tqframe.h"
 #include "ntqapplication.h"
 #include "ntqcursor.h"
 #include "tqsizegrip.h"

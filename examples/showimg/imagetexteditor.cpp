@@ -10,14 +10,14 @@
 #include "imagetexteditor.h"
 #include <tqimage.h>
 #include <ntqlayout.h>
-#include <ntqgrid.h>
+#include <tqgrid.h>
 #include <ntqvbox.h>
 #include <ntqhbox.h>
 #include <tqcombobox.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 #include <tqlabel.h>
 #include <tqlineedit.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <tqpushbutton.h>
 
 

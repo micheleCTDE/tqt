@@ -23,7 +23,7 @@
 #include <tqdir.h>
 #include <tqtextcodec.h>
 #include <stdlib.h>
-#include <ntqbuttongroup.h>
+#include <tqbuttongroup.h>
 #include <tqtoolbutton.h>
 
 static TQTranslator *translator = 0;

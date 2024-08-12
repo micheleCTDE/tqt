@@ -55,7 +55,7 @@ arbitrarily.
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqcheckbox-h.html">tqcheckbox.h</a>&gt;
 #include &lt;<a href="tqradiobutton-h.html">tqradiobutton.h</a>&gt;
-#include &lt;<a href="qbuttongroup-h.html">ntqbuttongroup.h</a>&gt;
+#include &lt;<a href="tqbuttongroup-h.html">tqbuttongroup.h</a>&gt;
 #include &lt;<a href="tqlcdnumber-h.html">tqlcdnumber.h</a>&gt;
 #include &lt;<a href="tqslider-h.html">tqslider.h</a>&gt;
 #include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
@@ -155,7 +155,7 @@ private:
         : <a href="ntqvbox.html">TQVBox</a>( parent, name )
 {
     <a href="ntqhbox.html#setSpacing">setSpacing</a>(6);
-    <a href="ntqframe.html#setMargin">setMargin</a>(6);
+    <a href="tqframe.html#setMargin">setMargin</a>(6);
     currentFont = initialFont;
     mode = Image;
 
@@ -192,22 +192,22 @@ private:
     shearS-&gt;<a href="tqslider.html#setValue">setValue</a>( 0 );
     <a href="tqobject.html#connect">connect</a>( shearS, TQ_SIGNAL(<a href="tqslider.html#valueChanged">valueChanged</a>(int)), TQ_SLOT(newMtx()) );
 
-<a name="x1220"></a>    mirror-&gt;<a href="ntqbutton.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>("Mirror") );
-    <a href="tqobject.html#connect">connect</a>( mirror, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), TQ_SLOT(newMtx()) );
+<a name="x1220"></a>    mirror-&gt;<a href="tqbutton.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>("Mirror") );
+    <a href="tqobject.html#connect">connect</a>( mirror, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), TQ_SLOT(newMtx()) );
 
-    <a href="ntqbuttongroup.html">TQButtonGroup</a> *bg = new <a href="ntqbuttongroup.html">TQButtonGroup</a>(this);
+    <a href="tqbuttongroup.html">TQButtonGroup</a> *bg = new <a href="tqbuttongroup.html">TQButtonGroup</a>(this);
 <a name="x1267"></a>    bg-&gt;<a href="tqwidget.html#hide">hide</a>();
-<a name="x1222"></a>    bg-&gt;<a href="ntqbuttongroup.html#insert">insert</a>(rb_txt,0);
-    bg-&gt;<a href="ntqbuttongroup.html#insert">insert</a>(rb_img,1);
-    bg-&gt;<a href="ntqbuttongroup.html#insert">insert</a>(rb_pic,2);
-    rb_txt-&gt;<a href="ntqbutton.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>("Text") );
-    rb_img-&gt;<a href="ntqbutton.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>("Image") );
+<a name="x1222"></a>    bg-&gt;<a href="tqbuttongroup.html#insert">insert</a>(rb_txt,0);
+    bg-&gt;<a href="tqbuttongroup.html#insert">insert</a>(rb_img,1);
+    bg-&gt;<a href="tqbuttongroup.html#insert">insert</a>(rb_pic,2);
+    rb_txt-&gt;<a href="tqbutton.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>("Text") );
+    rb_img-&gt;<a href="tqbutton.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>("Image") );
 <a name="x1249"></a>    rb_img-&gt;<a href="tqradiobutton.html#setChecked">setChecked</a>(TRUE);
-    rb_pic-&gt;<a href="ntqbutton.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>("Picture") );
-<a name="x1221"></a>    <a href="tqobject.html#connect">connect</a>( bg, TQ_SIGNAL(<a href="ntqbuttongroup.html#clicked">clicked</a>(int)), TQ_SLOT(changeMode(int)) );
+    rb_pic-&gt;<a href="tqbutton.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>("Picture") );
+<a name="x1221"></a>    <a href="tqobject.html#connect">connect</a>( bg, TQ_SIGNAL(<a href="tqbuttongroup.html#clicked">clicked</a>(int)), TQ_SLOT(changeMode(int)) );
 
-    fpb-&gt;<a href="ntqbutton.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>("Select font...") );
-    <a href="tqobject.html#connect">connect</a>( fpb, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), TQ_SLOT(selectFont()) );
+    fpb-&gt;<a href="tqbutton.html#setText">setText</a>( <a href="tqobject.html#tr">tr</a>("Select font...") );
+    <a href="tqobject.html#connect">connect</a>( fpb, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), TQ_SLOT(selectFont()) );
 
 <a name="x1230"></a>    textEd-&gt;<a href="tqlineedit.html#setText">setText</a>( "Troll" );
 <a name="x1231"></a>    <a href="tqobject.html#connect">connect</a>( textEd, TQ_SIGNAL(<a href="tqlineedit.html#textChanged">textChanged</a>(const <a href="tqstring.html">TQString</a>&amp;)),
@@ -517,8 +517,8 @@ void <a name="f395"></a>XFormCenter::newMode( int m )
     xc = new XFormControl( f, this );
     sx = new ShowXForm( f, this );
     <a href="ntqhbox.html#setStretchFactor">setStretchFactor</a>(sx,1);
-    xc-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Raised );
-<a name="x1227"></a>    xc-&gt;<a href="ntqframe.html#setLineWidth">setLineWidth</a>( 2 );
+    xc-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Raised );
+<a name="x1227"></a>    xc-&gt;<a href="tqframe.html#setLineWidth">setLineWidth</a>( 2 );
     <a href="tqobject.html#connect">connect</a>( xc, TQ_SIGNAL(newText(const <a href="tqstring.html">TQString</a>&amp;)), sx,
                  TQ_SLOT(setText(const <a href="tqstring.html">TQString</a>&amp;)) );
     <a href="tqobject.html#connect">connect</a>( xc, TQ_SIGNAL(newMatrix(TQWMatrix)),

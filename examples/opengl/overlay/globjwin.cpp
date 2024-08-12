@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqlayout.h>
-#include <ntqframe.h>
+#include <tqframe.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 #include <ntqapplication.h>

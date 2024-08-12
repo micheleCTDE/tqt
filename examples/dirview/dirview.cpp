@@ -21,7 +21,7 @@
 #include <tqstrlist.h>
 #include <tqstringlist.h>
 #include <ntqapplication.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 
 static const char* folder_closed_xpm[]={
     "16 16 9 1",

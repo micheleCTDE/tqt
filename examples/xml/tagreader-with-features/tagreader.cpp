@@ -11,8 +11,8 @@
 #include <ntqapplication.h>
 #include <tqfile.h>
 #include <tqxml.h>
-#include <ntqlistview.h>
-#include <ntqgrid.h>
+#include <tqlistview.h>
+#include <tqgrid.h>
 #include <tqmainwindow.h>
 #include <tqlabel.h>
 

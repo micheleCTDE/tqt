@@ -9,7 +9,7 @@
 #include <ntqapplication.h>
 #include <tqwidget.h>
 #include <tqpushbutton.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 #include <tqthread.h>
 #include <tqsemaphore.h>
 #include <tqmutex.h>

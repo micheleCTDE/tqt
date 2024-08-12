@@ -68,13 +68,13 @@ class FormDialog : public <a href="tqdialog.html">TQDialog</a>
     <a href="tqlabel.html">TQLabel</a> *salaryLabel     = new <a href="tqlabel.html">TQLabel</a>( "Salary:", this );
     <a href="tqlineedit.html">TQLineEdit</a> *salaryEdit   = new <a href="tqlineedit.html">TQLineEdit</a>( this );
 
-    <a href="qgridlayout.html">TQGridLayout</a> *grid = new <a href="qgridlayout.html">TQGridLayout</a>( this );
-    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( forenameLabel,     0, 0 );
-    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( forenameDisplay,   0, 1 );
-    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( surnameLabel,      1, 0 );
-    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( surnameDisplay,    1, 1 );
-    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( salaryLabel,       2, 0 );
-    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( salaryEdit,        2, 1 );
+    <a href="tqgridlayout.html">TQGridLayout</a> *grid = new <a href="tqgridlayout.html">TQGridLayout</a>( this );
+    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( forenameLabel,     0, 0 );
+    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( forenameDisplay,   0, 1 );
+    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( surnameLabel,      1, 0 );
+    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( surnameDisplay,    1, 1 );
+    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( salaryLabel,       2, 0 );
+    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( salaryEdit,        2, 1 );
     grid-&gt;<a href="ntqlayout.html#activate">activate</a>();
 
     <a href="tqsqlcursor.html">TQSqlCursor</a> staffCursor( "staff" );

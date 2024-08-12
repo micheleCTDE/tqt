@@ -35,7 +35,7 @@
 #define LISTBOXRENAME_H
 
 #include <tqobject.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 
 class TQLineEdit;
 

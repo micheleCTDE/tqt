@@ -1029,7 +1029,7 @@ Comprova la ruta i el nom de fitxer.</translation>
     </message>
   </context>
   <context>
-    <name>QHeader</name>
+    <name>TQHeader</name>
     <message>
       <source>%1</source>
       <translation>%1</translation>
@@ -1522,7 +1522,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QProgressDialog</name>
+    <name>TQProgressDialog</name>
     <message>
       <source>Cancel</source>
       <translation>Cancel·la</translation>
@@ -1611,7 +1611,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QTabDialog</name>
+    <name>TQTabDialog</name>
     <message>
       <source>OK</source>
       <translation>Bé</translation>
@@ -1749,7 +1749,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QWizard</name>
+    <name>TQWizard</name>
     <message>
       <source>&amp;Cancel</source>
       <translation>&amp;Cancel·la</translation>

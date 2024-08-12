@@ -14,12 +14,12 @@
 #include <tqcheckbox.h>
 #include <tqcombobox.h>
 #include <tqdialog.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
 #include <tqlineedit.h>
-#include <ntqlistbox.h>
-#include <ntqlistview.h>
+#include <tqlistbox.h>
+#include <tqlistview.h>
 #include <tqmap.h>
 #include <ntqmessagebox.h>
 #include <ntqmetaobject.h>

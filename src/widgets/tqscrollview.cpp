@@ -51,7 +51,7 @@
 #include "ntqapplication.h"
 #include "tqtimer.h"
 #include "tqstyle.h"
-#include "ntqlistview.h"
+#include "tqlistview.h"
 #ifdef TQ_WS_MAC
 # include "qt_mac.h"
 #endif

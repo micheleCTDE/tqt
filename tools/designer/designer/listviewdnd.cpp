@@ -33,7 +33,7 @@
 
 #include "listviewdnd.h"
 #include <tqwidget.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 #include <tqpainter.h>
 #include <tqdragobject.h>
 #include <tqvaluelist.h>

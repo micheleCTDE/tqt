@@ -8,7 +8,7 @@ Abstract base for custom TQStyle plugins. | TQStylePlugin
 Abstract base for custom TQTextCodec plugins. | TQTextCodecPlugin
 Abstract base for custom TQWidget plugins. | TQWidgetPlugin
 Abstract base for custom image format plugins. | TQImageFormatPlugin
-Abstract base for fixed-size grids. | QGridView
+Abstract base for fixed-size grids. | TQGridView
 Abstract graphic object on a TQCanvas. | TQCanvasItem
 Abstract interface for accessing data from SQL databases. | TQSqlResult
 Abstract item that a QLayout manipulates. | QLayoutItem
@@ -19,7 +19,7 @@ Abstraction of objects which provide formatted data of a certain MIME type. | TQ
 Abstraction of the classic C zero-terminated char array (char *). | TQCString
 Abstraction used by TQImageDecoder. | TQImageConsumer
 Access serialization between threads. | TQMutex
-Access to a selected area in a QTable. | QTableSelection
+Access to a selected area in a TQTable. | TQTableSelection
 Access to directory structures and their contents in a platform-independent way. | TQDir
 Access to screen information on multi-head systems. | TQDesktopWidget
 Access to the platform audio facilities. | QSound
@@ -47,7 +47,7 @@ CDE look and feel. | QCDEStyle
 Can be used to send signals for classes that don't inherit TQObject. | TQSignal
 Checkable list view items. | TQCheckListItem
 Checkbox with a text label. | TQCheckBox
-Checkboxes in QTables. | TQCheckTableItem
+Checkboxes in TQTables. | TQCheckTableItem
 Clip region for a painter. | TQRegion
 Clock time functions. | TQTime
 Collection of nodes that can be accessed by name. | TQDomNamedNodeMap
@@ -130,14 +130,14 @@ Event which is sent when a widget is shown. | QShowEvent
 Event which is sent while a drag and drop is in progress. | TQDragMoveEvent
 Extensible provider of mime-typed data. | TQMimeSourceFactory
 Factory that makes TQImageFormat objects. | TQImageFormatType
-Feedback on the progress of a slow operation. | QProgressDialog
+Feedback on the progress of a slow operation. | TQProgressDialog
 File previewing in TQFileDialog. | TQFilePreview
 Flexible SQL table widget that supports browsing and editing. | TQDataTable
-Flexible editable table widget. | QTable
+Flexible editable table widget. | TQTable
 Font metrics information. | TQFontMetrics
 Font used for drawing text. | TQFont
 For the dynamic creation of widgets from TQt Designer .ui files. | TQWidgetFactory
-Framework for wizard dialogs. | QWizard
+Framework for wizard dialogs. | TQWizard
 Functions to manipulate and describe TQSqlCursor and TQSqlDatabase indexes. | TQSqlIndex
 General information about fonts. | TQFontInfo
 Group box frame with a title. | QGroupBox
@@ -146,13 +146,13 @@ Groups actions together. | TQActionGroup
 Handles keyboard accelerator and shortcut keys. | QAccel
 Hardware-independent pixmap representation with direct access to the pixel data. | TQImage
 Header information for HTTP. | TQHttpHeader
-Header row or column, e.g. for tables and listviews. | QHeader
+Header row or column, e.g. for tables and listviews. | TQHeader
 Helper class for TQString. | TQCharRef
 Helper class for XML readers which want to include namespace support. | TQXmlNamespaceSupport
 Horizontal bar suitable for presenting status information. | TQStatusBar
 Horizontal geometry management for its child widgets. | QHBox
 Horizontal menu bar. | TQMenuBar
-Horizontal progress bar. | QProgressBar
+Horizontal progress bar. | TQProgressBar
 I/O device that operates on a TQByteArray. | TQBuffer
 I/O device that operates on files. | TQFile
 IP address. | TQHostAddress
@@ -161,8 +161,8 @@ Implementation of a TQNetworkProtocol that works on the local file system. | TQL
 Implementation of a simple XML reader (parser). | TQXmlSimpleReader
 Implementation of the FTP protocol. | TQFtp
 Implementation of the HTTP protocol. | TQHttp
-Implements a list view item. | QListViewItem
-Implements a list/tree view. | QListView
+Implements a list view item. | TQListViewItem
+Implements a list/tree view. | TQListView
 Implements a splitter widget. | QSplitter
 Implements an Appearance Manager style. | QMacStyle
 Implements parts of the QAccessibleInterface for TQObjects. | QAccessibleObject
@@ -194,22 +194,22 @@ Iterator for TQObjectLists. | TQObjectListIterator
 Iterator for TQPtrDict collections. | TQPtrDictIterator
 Iterator for TQPtrList collections. | TQPtrListIterator
 Iterator for TQValueList. | TQValueListIterator
-Iterator for collections of QListViewItems. | QListViewItemIterator
+Iterator for collections of TQListViewItems. | TQListViewItemIterator
 Iterator for the TQStrList and TQStrIList classes. | TQStrListIterator
 Iterators over QLayoutItem. | QLayoutIterator
 Layout attribute describing horizontal and vertical resizing policy. | TQSizePolicy
 Layout item that represents a widget. | TQWidgetItem
-Lays out widgets in a grid. | QGridLayout
+Lays out widgets in a grid. | TQGridLayout
 Lightweight Unicode character. | TQChar
 Line on a TQCanvas. | TQCanvasLine
 Lines up child widgets horizontally or vertically. | QBoxLayout
 Lines up widgets horizontally. | QHBoxLayout
 Lines up widgets vertically. | QVBoxLayout
-List box items that display text. | QListBoxText
-List box items with a pixmap and optional text. | QListBoxPixmap
+List box items that display text. | TQListBoxText
+List box items with a pixmap and optional text. | TQListBoxPixmap
 List of TQCanvasItems. | TQCanvasItemList
 List of TQDomNode objects. | TQDomNodeList
-List of selectable, read-only items. | QListBox
+List of selectable, read-only items. | TQListBox
 List of strings. | TQStringList
 Mac/Platinum look and feel. | QPlatinumStyle
 Main application window, with a menu bar, dock windows (e.g. for toolbars), and a status bar. | TQMainWindow
@@ -222,7 +222,7 @@ Maps open-standard MIME to Mac flavors. | TQMacMime
 Maps open-standard MIME to Window Clipboard formats. | TQWindowsMime
 Means of executing and manipulating SQL statements. | TQSqlQuery
 Means of using TQt Assistant as an application's help tool. | QAssistantClient
-Means of using comboboxes in QTables. | TQComboTableItem
+Means of using comboboxes in TQTables. | TQComboTableItem
 Meta information about TQt objects. | QMetaObject
 Microsoft Windows-like look and feel. | QWindowsStyle
 Modal dialog with a short message, an icon, and some buttons. | QMessageBox
@@ -239,16 +239,16 @@ Off-screen, pixel-based paint device. | TQPixmap
 On-screen view of a TQCanvas. | TQCanvasView
 One-line text editor. | TQLineEdit
 Optional parameters for TQStyle functions. | TQStyleOption
-Organizes QButton widgets in a group. | QButtonGroup
-Organizes QButton widgets in a group with one horizontal row. | QHButtonGroup
-Organizes QButton widgets in a vertical column. | QVButtonGroup
+Organizes TQButton widgets in a group. | TQButtonGroup
+Organizes TQButton widgets in a group with one horizontal row. | QHButtonGroup
+Organizes TQButton widgets in a vertical column. | QVButtonGroup
 Organizes a group of widgets in a vertical column. | QVGroupBox
 Organizes widgets in a group with one horizontal row. | QHGroupBox
 Paint device that paints on a printer. | TQPrinter
 Paint device that records and replays TQPainter commands. | TQPicture
 Parameters for input method events. | QIMEvent
 Parameters for loading and saving images. | TQImageIO
-Parameters that describe a Tablet event. | QTabletEvent
+Parameters that describe a Tablet event. | TQTabletEvent
 Parameters that describe a close event. | QCloseEvent
 Parameters that describe a context menu event. | QContextMenuEvent
 Parameters that describe a mouse event. | QMouseEvent
@@ -296,15 +296,15 @@ Set of icons with different styles and sizes. | TQIconSet
 Signals that a main icon drag has begun. | TQIconDragEvent
 Simple convenience dialog to get a single value from the user. | QInputDialog
 Simple description of any widget, i.e. answering the question "What's this?". | TQWhatsThis
-Simple geometry management of its children. | QGrid
+Simple geometry management of its children. | TQGrid
 Simple stored-value drag object for arbitrary MIME data. | TQStoredDrag
 Simplifies locking and unlocking TQMutexes. | TQMutexLocker
 Single item in a TQIconView. | TQIconViewItem
 Small displayable piece of rich text. | TQSimpleRichText
 Spin box widget (spin button). | TQSpinBox
 Splash screen that can be shown during application startup. | QSplashScreen
-Stack of tabbed widgets. | QTabDialog
-Stack of tabbed widgets. | QTabWidget
+Stack of tabbed widgets. | TQTabDialog
+Stack of tabbed widgets. | TQTabWidget
 Stack of widgets of which only the top widget is user-visible. | TQWidgetStack
 State-based decoder. | TQTextDecoder
 State-based encoder. | TQTextEncoder
@@ -318,7 +318,7 @@ Support for socket callbacks. | TQSocketNotifier
 Supports drag and drop operations within a TQIconView. | TQIconDrag
 System-independent file information. | TQFileInfo
 TCP-based server. | TQServerSocket
-Tab bar, e.g. for use in tabbed dialogs. | QTabBar
+Tab bar, e.g. for use in tabbed dialogs. | TQTabBar
 Template class that provides a cache based on TQString keys. | TQCache
 Template class that provides a cache based on char* keys. | TQAsciiCache
 Template class that provides a cache based on long keys. | TQIntCache
@@ -338,26 +338,26 @@ Text or image display. | TQLabel
 The TQDialog API for Motif-based dialogs. | QMotifDialog
 The TQWidget API for Xt/Motif widgets. | QMotifWidget
 The XML handler classes with information about the parsing position within a file. | TQXmlLocator
-The abstract base class of button widgets, providing functionality common to buttons. | QButton
+The abstract base class of button widgets, providing functionality common to buttons. | TQButton
 The base class for all the nodes in a DOM tree. | TQDomNode
 The base class of I/O devices. | TQIODevice
 The base class of all TQt objects. | TQObject
 The base class of all event classes. Event objects contain event parameters. | TQEvent
-The base class of all list box items. | QListBoxItem
+The base class of all list box items. | TQListBoxItem
 The base class of all user interface objects. | TQWidget
 The base class of dialog windows. | TQDialog
 The base class of geometry managers. | QLayout
 The base class of most pointer-based TQt collections. | TQPtrCollection
 The base class of objects that can be painted. | TQPaintDevice
-The base class of widgets that can have a frame. | QFrame
+The base class of widgets that can have a frame. | TQFrame
 The basis of the Motif Extension. | QMotif
-The cell content for QTable cells. | QTableItem
+The cell content for TQTable cells. | TQTableItem
 The display format of an OpenGL rendering context. | TQGLFormat
 The input data for the TQXmlReader subclasses. | TQXmlInputSource
 The look and feel of a GUI. | TQStyle
 The main factory for plugin objects. | QNPlugin
 The representation of the DTD in the document tree. | TQDomDocumentType
-The structures in a QTabBar. | QTab
+The structures in a TQTabBar. | TQTab
 Time editor. | TQTimeEdit
 Timer signals and single-shot timers. | TQTimer
 Tool tips (balloon help) for any widget or rectangular part of a widget. | TQToolTip

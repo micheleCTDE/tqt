@@ -43,7 +43,7 @@
 #include "outputwindow.h"
 #include "../shared/widgetdatabase.h"
 #include <ntqvariant.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <tqtextedit.h>
 #include <tqstatusbar.h>
 #include "pixmapcollection.h"

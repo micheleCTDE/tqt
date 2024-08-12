@@ -9,8 +9,8 @@
 
 #include "centralwidget.h"
 
-#include <ntqtabwidget.h>
-#include <ntqlistview.h>
+#include <tqtabwidget.h>
+#include <tqlistview.h>
 #include <ntqlayout.h>
 #include <tqwidget.h>
 #include <tqlabel.h>

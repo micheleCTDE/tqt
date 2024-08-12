@@ -11,7 +11,7 @@
 
 #include <tqradiobutton.h>
 #include <tqpushbutton.h>
-#include <ntqprogressbar.h>
+#include <tqprogressbar.h>
 #include <ntqlayout.h>
 
 #include <ntqmotifstyle.h>

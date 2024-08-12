@@ -57,7 +57,7 @@ optimized for very large contents.
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
-#include &lt;<a href="qmultilineedit-h.html">ntqmultilineedit.h</a>&gt;
+#include &lt;<a href="tqmultilineedit-h.html">tqmultilineedit.h</a>&gt;
 #include &lt;<a href="tqsizegrip-h.html">tqsizegrip.h</a>&gt;
 #include &lt;stdlib.h&gt;
 
@@ -71,19 +71,19 @@ static const int max_mlw        = 5;
 static const int max_mw         = 10;
 
 
-class BigShrinker : public <a href="ntqframe.html">TQFrame</a> {
+class BigShrinker : public <a href="tqframe.html">TQFrame</a> {
     <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
 public:
     BigShrinker(TQWidget* parent) :
-        <a href="ntqframe.html">TQFrame</a>(parent)
+        <a href="tqframe.html">TQFrame</a>(parent)
     {
         setFrameStyle(TQFrame::Box|TQFrame::Sunken);
         int h=35;
         int b=0;
         for (int y=0; y&lt;2000-h; y+=h+10) {
             if (y == 0) {
-                <a href="ntqbutton.html">TQButton</a>* q=new <a href="tqpushbutton.html">TQPushButton</a>("Quit", this);
-                connect(q, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()));
+                <a href="tqbutton.html">TQButton</a>* q=new <a href="tqpushbutton.html">TQPushButton</a>("Quit", this);
+                connect(q, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()));
             } else {
                 <a href="tqstring.html">TQString</a> str;
                 if ( b &gt; 0 ) {
@@ -119,7 +119,7 @@ signals:
 };
 
 class BigMatrix : public <a href="tqscrollview.html">TQScrollView</a> {
-    <a href="ntqmultilineedit.html">TQMultiLineEdit</a> *dragging;
+    <a href="tqmultilineedit.html">TQMultiLineEdit</a> *dragging;
 public:
     BigMatrix(TQWidget* parent) :
         <a href="tqscrollview.html">TQScrollView</a>(parent,"matrix", WStaticContents),
@@ -135,7 +135,7 @@ public:
     {
         int x, y;
         viewportToContents( e-&gt;x(),  e-&gt;y(), x, y );
-        dragging = new <a href="ntqmultilineedit.html">TQMultiLineEdit</a>(viewport(),"Another");
+        dragging = new <a href="tqmultilineedit.html">TQMultiLineEdit</a>(viewport(),"Another");
 <a name="x657"></a>        dragging-&gt;<a href="tqtextedit.html#setText">setText</a>("Thanks!");
 <a name="x650"></a>        dragging-&gt;<a href="tqwidget.html#resize">resize</a>(100,100);
         addChild(dragging, x, y);
@@ -279,7 +279,7 @@ public:
 <a name="x648"></a>                vp-&gt;<a href="tqscrollview.html#enableClipper">enableClipper</a>(TRUE);
             srand(1);
             for (int i=0; i&lt;30; i++) {
-                <a href="ntqmultilineedit.html">TQMultiLineEdit</a> *l = new <a href="ntqmultilineedit.html">TQMultiLineEdit</a>(vp-&gt;<a href="tqscrollview.html#viewport">viewport</a>(),"First");
+                <a href="tqmultilineedit.html">TQMultiLineEdit</a> *l = new <a href="tqmultilineedit.html">TQMultiLineEdit</a>(vp-&gt;<a href="tqscrollview.html#viewport">viewport</a>(),"First");
                 l-&gt;<a href="tqtextedit.html#setText">setText</a>("Drag out more of these.");
                 l-&gt;<a href="tqwidget.html#resize">resize</a>(100,100);
                 vp-&gt;<a href="tqscrollview.html#addChild">addChild</a>(l, rand()%800, rand()%10000);
@@ -398,19 +398,19 @@ private slots:
             if (id == style_id) {
                 sty = 0;
             } else if (id &amp; TQFrame::MShape) {
-<a name="x622"></a>                sty = vp-&gt;<a href="ntqframe.html#frameStyle">frameStyle</a>()&amp;TQFrame::MShadow;
-                sty = (sty ? sty : <a href="ntqframe.html">TQFrame</a>::Plain) | (id&amp;TQFrame::MShape);
+<a name="x622"></a>                sty = vp-&gt;<a href="tqframe.html#frameStyle">frameStyle</a>()&amp;TQFrame::MShadow;
+                sty = (sty ? sty : <a href="tqframe.html">TQFrame</a>::Plain) | (id&amp;TQFrame::MShape);
             } else {
-                sty = vp-&gt;<a href="ntqframe.html#frameStyle">frameStyle</a>()&amp;TQFrame::MShape;
-                sty = (sty ? sty : <a href="ntqframe.html">TQFrame</a>::Box) | (id&amp;TQFrame::MShadow);
+                sty = vp-&gt;<a href="tqframe.html#frameStyle">frameStyle</a>()&amp;TQFrame::MShape;
+                sty = (sty ? sty : <a href="tqframe.html">TQFrame</a>::Box) | (id&amp;TQFrame::MShadow);
             }
-<a name="x626"></a>            vp-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>(sty);
+<a name="x626"></a>            vp-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>(sty);
         } else if (id &amp; lw_id) {
-<a name="x627"></a>            vp-&gt;<a href="ntqframe.html#setLineWidth">setLineWidth</a>(id&amp;~lw_id);
+<a name="x627"></a>            vp-&gt;<a href="tqframe.html#setLineWidth">setLineWidth</a>(id&amp;~lw_id);
         } else if (id &amp; mlw_id) {
-<a name="x629"></a>            vp-&gt;<a href="ntqframe.html#setMidLineWidth">setMidLineWidth</a>(id&amp;~mlw_id);
+<a name="x629"></a>            vp-&gt;<a href="tqframe.html#setMidLineWidth">setMidLineWidth</a>(id&amp;~mlw_id);
         } else {
-<a name="x628"></a>            vp-&gt;<a href="ntqframe.html#setMargin">setMargin</a>(id&amp;~mw_id);
+<a name="x628"></a>            vp-&gt;<a href="tqframe.html#setMargin">setMargin</a>(id&amp;~mw_id);
         }
 
 <a name="x662"></a>        vp-&gt;<a href="tqwidget.html#update">update</a>();
@@ -419,7 +419,7 @@ private slots:
 
     void setFMenuItems()
     {
-        int sty = vp-&gt;<a href="ntqframe.html#frameStyle">frameStyle</a>();
+        int sty = vp-&gt;<a href="tqframe.html#frameStyle">frameStyle</a>();
 
         f_options-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( style_id, !sty );
 
@@ -434,13 +434,13 @@ private slots:
         }
 
         for (int lw=1; lw&lt;=max_lw; lw++)
-<a name="x623"></a>            lw_options-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( lw_id|lw, vp-&gt;<a href="ntqframe.html#lineWidth">lineWidth</a>() == lw );
+<a name="x623"></a>            lw_options-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( lw_id|lw, vp-&gt;<a href="tqframe.html#lineWidth">lineWidth</a>() == lw );
 
         for (int mlw=0; mlw&lt;=max_mlw; mlw++)
-<a name="x625"></a>            mlw_options-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( mlw_id|mlw, vp-&gt;<a href="ntqframe.html#midLineWidth">midLineWidth</a>() == mlw );
+<a name="x625"></a>            mlw_options-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( mlw_id|mlw, vp-&gt;<a href="tqframe.html#midLineWidth">midLineWidth</a>() == mlw );
 
         for (int mw=0; mw&lt;=max_mw; mw++)
-<a name="x624"></a>            mw_options-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( mw_id|mw, vp-&gt;<a href="ntqframe.html#margin">margin</a>() == mw );
+<a name="x624"></a>            mw_options-&gt;<a href="tqmenudata.html#setItemChecked">setItemChecked</a>( mw_id|mw, vp-&gt;<a href="tqframe.html#margin">margin</a>() == mw );
     }
 
 private:

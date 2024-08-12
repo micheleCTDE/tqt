@@ -39,7 +39,7 @@
 #include <tqstring.h>
 #include <tqptrlist.h>
 #include <tqregexp.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 
 class LVI : public TQListViewItem
 {

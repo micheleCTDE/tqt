@@ -42,7 +42,7 @@
 #include <tqvaluelist.h>
 #include <ntqvariant.h>
 #include <tqobject.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <tqptrlist.h>
 #include <tqmap.h>
 #include <tqiconset.h>

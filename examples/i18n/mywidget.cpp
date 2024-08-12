@@ -7,10 +7,10 @@
 **
 *****************************************************************************/
 
-#include <ntqbuttongroup.h>
+#include <tqbuttongroup.h>
 #include <tqradiobutton.h>
 #include <tqlabel.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <tqcombobox.h>
 #include <tqlabel.h>
 #include <ntqhbox.h>

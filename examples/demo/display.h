@@ -12,7 +12,7 @@
 
 #ifndef QT_H
 #include <tqwidget.h>
-#include <ntqframe.h>
+#include <tqframe.h>
 #endif // QT_H
 
 class TQTimer;

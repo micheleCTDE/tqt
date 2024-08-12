@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqstring.h"
 #include "ntqvariant.h"
-#include "ntqtable.h"
+#include "tqtable.h"
 #include "tqsql.h"
 #include "tqsqlcursor.h"
 #include "tqsqlindex.h"

@@ -51,7 +51,7 @@
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #include "tqcheckbox.h"
-#include "ntqbuttongroup.h"
+#include "tqbuttongroup.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"
 #endif

@@ -256,12 +256,12 @@ void <a name="f340"></a>Canvas::clearScreen()
     <a href="tqtoolbar.html">TQToolBar</a> *tools = new <a href="tqtoolbar.html">TQToolBar</a>( this );
 
     bSave = new <a href="tqtoolbutton.html">TQToolButton</a>( TQPixmap(), "Save", "Save as PNG image", this, TQ_SLOT( slotSave() ), tools );
-<a name="x944"></a>    bSave-&gt;<a href="ntqbutton.html#setText">setText</a>( "Save as..." );
+<a name="x944"></a>    bSave-&gt;<a href="tqbutton.html#setText">setText</a>( "Save as..." );
 
 <a name="x943"></a>    tools-&gt;<a href="tqtoolbar.html#addSeparator">addSeparator</a>();
 
     bPColor = new <a href="tqtoolbutton.html">TQToolButton</a>( TQPixmap(), "Choose Pen Color", "Choose Pen Color", this, TQ_SLOT( slotColor() ), tools );
-    bPColor-&gt;<a href="ntqbutton.html#setText">setText</a>( "Choose Pen Color..." );
+    bPColor-&gt;<a href="tqbutton.html#setText">setText</a>( "Choose Pen Color..." );
 
     tools-&gt;<a href="tqtoolbar.html#addSeparator">addSeparator</a>();
 
@@ -273,7 +273,7 @@ void <a name="f340"></a>Canvas::clearScreen()
     tools-&gt;<a href="tqtoolbar.html#addSeparator">addSeparator</a>();
 
     bClear = new <a href="tqtoolbutton.html">TQToolButton</a>( TQPixmap(), "Clear Screen", "Clear Screen", this, TQ_SLOT( slotClear() ), tools );
-    bClear-&gt;<a href="ntqbutton.html#setText">setText</a>( "Clear Screen" );
+    bClear-&gt;<a href="tqbutton.html#setText">setText</a>( "Clear Screen" );
 }
 
 void <a name="f342"></a>Scribble::slotSave()

@@ -1019,7 +1019,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QHeader</name>
+    <name>TQHeader</name>
     <message>
         <source>%1</source>
         <translation type="unfinished"></translation>
@@ -1497,7 +1497,7 @@ to
     </message>
 </context>
 <context>
-    <name>QProgressDialog</name>
+    <name>TQProgressDialog</name>
     <message>
         <source>Cancel</source>
         <translation type="unfinished"></translation>
@@ -1586,7 +1586,7 @@ to
     </message>
 </context>
 <context>
-    <name>QTabDialog</name>
+    <name>TQTabDialog</name>
     <message>
         <source>OK</source>
         <translation type="unfinished"></translation>
@@ -1724,7 +1724,7 @@ to
     </message>
 </context>
 <context>
-    <name>QWizard</name>
+    <name>TQWizard</name>
     <message>
         <source>&amp;Cancel</source>
         <translation type="unfinished"></translation>

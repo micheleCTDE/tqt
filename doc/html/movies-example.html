@@ -58,7 +58,7 @@ The Movies example displays MNG and animated GIF files using the <a href="tqmovi
 #include &lt;<a href="qvbox-h.html">ntqvbox.h</a>&gt;
 
 
-class MovieScreen : public <a href="ntqframe.html">TQFrame</a> {
+class MovieScreen : public <a href="tqframe.html">TQFrame</a> {
     <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
     <a href="tqmovie.html">TQMovie</a> movie;
     <a href="tqstring.html">TQString</a> filename;
@@ -66,7 +66,7 @@ class MovieScreen : public <a href="ntqframe.html">TQFrame</a> {
 
 public:
     MovieScreen(const char* fname, TQMovie m, TQWidget* p=0, const char* name=0, WFlags f=0) :
-        <a href="ntqframe.html">TQFrame</a>(p, name, f),
+        <a href="tqframe.html">TQFrame</a>(p, name, f),
         sh(100,100)
     {
         setCaption(fname);
@@ -245,13 +245,13 @@ public:
         <a href="ntqhbox.html">TQHBox</a>* hb = new <a href="ntqhbox.html">TQHBox</a>(this);
         <a href="tqpushbutton.html">TQPushButton</a>* btn;
         btn = new <a href="tqpushbutton.html">TQPushButton</a>("&lt;&lt;", hb);
-        <a href="tqobject.html#connect">connect</a>(btn, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), movie, TQ_SLOT(<a href="tqmovie.html#restart">restart</a>()));
+        <a href="tqobject.html#connect">connect</a>(btn, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), movie, TQ_SLOT(<a href="tqmovie.html#restart">restart</a>()));
         btn = new <a href="tqpushbutton.html">TQPushButton</a>("||", hb);
-        <a href="tqobject.html#connect">connect</a>(btn, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), movie, TQ_SLOT(togglePause()));
+        <a href="tqobject.html#connect">connect</a>(btn, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), movie, TQ_SLOT(togglePause()));
         btn = new <a href="tqpushbutton.html">TQPushButton</a>("&gt;|", hb);
-        <a href="tqobject.html#connect">connect</a>(btn, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), movie, TQ_SLOT(<a href="tqmovie.html#step">step</a>()));
+        <a href="tqobject.html#connect">connect</a>(btn, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), movie, TQ_SLOT(<a href="tqmovie.html#step">step</a>()));
         btn = new <a href="tqpushbutton.html">TQPushButton</a>("&gt;&gt;|", hb);
-        <a href="tqobject.html#connect">connect</a>(btn, TQ_SIGNAL(<a href="ntqbutton.html#clicked">clicked</a>()), movie, TQ_SLOT(step10()));
+        <a href="tqobject.html#connect">connect</a>(btn, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), movie, TQ_SLOT(step10()));
     }
 };
 

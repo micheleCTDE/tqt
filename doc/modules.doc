@@ -72,8 +72,8 @@ with each Edition.
 \title IconView Module
 
 The icon view module provides a powerful visualization widget called
-\l TQIconView. API and feature-wise it is similar to \l QListView and
-\l QListBox. It contains optionally labelled pixmap items that the user
+\l TQIconView. API and feature-wise it is similar to \l TQListView and
+\l TQListBox. It contains optionally labelled pixmap items that the user
 can select, drag around, rename, delete, etc.
 
 <center><a href="tqiconview.html"><img src="tqiconview-w.png" alt="Screenshot of TQIconVIew"></a></center>

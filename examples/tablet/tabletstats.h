@@ -11,7 +11,7 @@
 #define _TABLET_STATS_
 
 #include <tqwidget.h>
-#include <ntqframe.h>
+#include <tqframe.h>
 #include "canvas.h"
 #include "tabletstatsbase.h"
 

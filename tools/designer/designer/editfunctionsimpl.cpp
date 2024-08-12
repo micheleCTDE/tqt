@@ -39,7 +39,7 @@
 #include "hierarchyview.h"
 #include "project.h"
 
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <tqpushbutton.h>
 #include <tqlineedit.h>
 #include <tqcombobox.h>
@@ -48,7 +48,7 @@
 #include <ntqlayout.h>
 #include <tqlabel.h>
 #include <ntqgroupbox.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 #include <tqcheckbox.h>
 
 EditFunctions::EditFunctions( TQWidget *parent, FormWindow *fw, bool justSlots )

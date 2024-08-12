@@ -14,7 +14,7 @@
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 #include <tqtoolbar.h>
-#include <ntqtabwidget.h>
+#include <tqtabwidget.h>
 #include <ntqapplication.h>
 #include <tqfontdatabase.h>
 #include <tqcombobox.h>

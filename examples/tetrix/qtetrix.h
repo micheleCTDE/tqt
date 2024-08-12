@@ -11,7 +11,7 @@
 #define TQTETRIX_H
 
 #include "qtetrixb.h"
-#include <ntqframe.h>
+#include <tqframe.h>
 #include <tqlcdnumber.h>
 #include <tqlabel.h>
 #include <tqpushbutton.h>

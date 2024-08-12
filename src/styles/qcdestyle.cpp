@@ -44,7 +44,7 @@
 
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
-#include "ntqbutton.h"
+#include "tqbutton.h"
 #include <limits.h>
 
 /*!

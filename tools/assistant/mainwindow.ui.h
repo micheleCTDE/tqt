@@ -33,7 +33,7 @@
 
 #include "config.h"
 
-#include <ntqtabwidget.h>
+#include <tqtabwidget.h>
 #include <tqfileinfo.h>
 #include <ntqaccel.h>
 #include <tqobjectlist.h>

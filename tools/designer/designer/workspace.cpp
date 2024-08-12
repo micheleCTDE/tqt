@@ -43,7 +43,7 @@
 #include "sourceeditor.h"
 #include "propertyeditor.h"
 
-#include <ntqheader.h>
+#include <tqheader.h>
 #include <tqdragobject.h>
 #include <tqfileinfo.h>
 #include <ntqapplication.h>

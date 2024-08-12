@@ -52,7 +52,7 @@
 #include "ntqdrawutil.h"
 #include "ntqvalidator.h"
 #include "tqdragobject.h"
-#include "ntqgridview.h"
+#include "tqgridview.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #include "tqsettings.h"

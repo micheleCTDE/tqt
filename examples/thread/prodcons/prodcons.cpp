@@ -5,7 +5,7 @@
 #include <tqwidget.h>
 #include <tqpushbutton.h>
 #include <tqcheckbox.h>
-#include <ntqprogressbar.h>
+#include <tqprogressbar.h>
 #include <ntqlayout.h>
 #include <tqevent.h>
 #include <tqlabel.h>

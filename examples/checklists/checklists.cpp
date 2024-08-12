@@ -9,7 +9,7 @@
 
 #include "checklists.h"
 
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <ntqvbox.h>
 #include <tqlabel.h>
 #include <tqvaluelist.h>

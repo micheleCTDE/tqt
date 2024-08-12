@@ -40,13 +40,13 @@
 #include "listboxdnd.h"
 #include "listboxrename.h"
 
-#include <ntqlistview.h>
-#include <ntqheader.h>
-#include <ntqlistbox.h>
+#include <tqlistview.h>
+#include <tqheader.h>
+#include <tqlistbox.h>
 #include <tqlineedit.h>
 #include <tqcheckbox.h>
 #include <tqlabel.h>
-#include <ntqtabwidget.h>
+#include <tqtabwidget.h>
 #include <tqspinbox.h>
 #include <tqpushbutton.h>
 #include <tqptrstack.h>

@@ -42,7 +42,7 @@
 #define TQTOOLBUTTON_H
 
 #ifndef QT_H
-#include "ntqbutton.h"
+#include "tqbutton.h"
 #include "tqstring.h"
 #include "tqpixmap.h"
 #include "tqiconset.h"

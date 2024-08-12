@@ -39,7 +39,7 @@
 #include "mainwindow.h"
 #include "project.h"
 
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 #include <tqpushbutton.h>
 #include <tqcombobox.h>
 #include <tqradiobutton.h>

@@ -9,7 +9,7 @@
 #include <tqlcdnumber.h>
 #include <tqfont.h>
 #include <ntqvbox.h>
-#include <ntqgrid.h>
+#include <tqgrid.h>
 
 #include "lcdrange.h"
 

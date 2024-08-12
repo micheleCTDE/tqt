@@ -43,14 +43,14 @@
 #include <tqfiledialog.h>
 #include <tqfileinfo.h>
 #include <tqlineedit.h>
-#include <ntqlistbox.h>
-#include <ntqlistview.h>
+#include <tqlistbox.h>
+#include <tqlistview.h>
 #include <ntqmessagebox.h>
 #include <tqptrstack.h>
 #include <tqsettings.h>
 #include <tqtimer.h>
 #include <tqtoolbutton.h>
-#include <ntqtabwidget.h>
+#include <tqtabwidget.h>
 #include <tqmap.h>
 
 

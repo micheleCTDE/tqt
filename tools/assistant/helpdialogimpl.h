@@ -39,8 +39,8 @@
 #include "helpwindow.h"
 #include "docuparser.h"
 
-#include <ntqlistbox.h>
-#include <ntqlistview.h>
+#include <tqlistbox.h>
+#include <tqlistview.h>
 #include <tqmap.h>
 #include <tqstringlist.h>
 #include <ntqvalidator.h>

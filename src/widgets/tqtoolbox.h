@@ -42,7 +42,7 @@
 #define TQTOOLBOX_H
 
 #ifndef QT_H
-#include <ntqframe.h>
+#include <tqframe.h>
 #include <tqiconset.h>
 #endif // QT_H
 

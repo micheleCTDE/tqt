@@ -18,7 +18,7 @@
 #include <tqcolor.h>
 #include <ntqgroupbox.h>
 #include <tqpushbutton.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 #include <tqcolor.h>
 
 int main( int argc, char **argv )

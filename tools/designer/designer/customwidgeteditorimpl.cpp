@@ -40,7 +40,7 @@
 #include "widgetfactory.h"
 #include "widgetdatabase.h"
 
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <tqpushbutton.h>
 #include <tqlineedit.h>
 #include <tqcombobox.h>
@@ -51,7 +51,7 @@
 #include <ntqmessagebox.h>
 #include <tqtimer.h>
 #include <ntqapplication.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <tqfile.h>
 #include <tqtextstream.h>
 #include <tqdom.h>

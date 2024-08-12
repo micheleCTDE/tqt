@@ -10,7 +10,7 @@
 #ifndef DIRVIEW_H
 #define DIRVIEW_H
 
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <tqstring.h>
 #include <tqfile.h>
 #include <tqfileinfo.h>

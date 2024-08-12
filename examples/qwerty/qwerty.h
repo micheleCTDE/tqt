@@ -12,7 +12,7 @@
 
 #include <tqwidget.h>
 #include <tqmenubar.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 #include <tqprinter.h>
 
 class Editor : public TQWidget

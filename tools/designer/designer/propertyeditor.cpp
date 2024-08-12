@@ -54,7 +54,7 @@
 #include <tqpainter.h>
 #include <tqpalette.h>
 #include <ntqapplication.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 #include <tqlineedit.h>
 #include <tqstrlist.h>
 #include <ntqmetaobject.h>
@@ -65,7 +65,7 @@
 #include <tqspinbox.h>
 #include <tqevent.h>
 #include <tqobjectlist.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <tqfontdatabase.h>
 #include <tqcolor.h>
 #include <tqcolordialog.h>
@@ -85,7 +85,7 @@
 #include <tqdatetimeedit.h>
 #include <ntqassistantclient.h>
 #include <ntqdrawutil.h>
-#include <ntqmultilineedit.h> // FIXME: obsolete
+#include <tqmultilineedit.h> // FIXME: obsolete
 #include <ntqsplitter.h>
 #include <tqdatatable.h>
 #include <tqtextview.h>

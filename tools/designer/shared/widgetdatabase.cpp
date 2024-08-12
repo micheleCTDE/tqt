@@ -64,17 +64,20 @@ static bool was_in_setup = FALSE;
 // It will be removed afterwards
 static TQString converted_widgets[] =
 {
+    "TQButton", "TQButtonGroup",
     "TQCheckBox", "TQColorDialog", "TQComboBox",
     "TQDateTimeEdit", "TQDesktopWidget", "TQDial", "TQDialog",
-    "TQFileDialog",
+    "TQFileDialog", "TQFrame",
+    "TQGrid", "TQGridView",
+    "TQHeader",
     "TQIconView",
-    "TQLabel", "TQLCDNumber", "TQLineEdit",
-    "TQMainWindow", "TQMenuBar",
-    "TQPopupMenu", "TQPushButton",
+    "TQLabel", "TQLCDNumber", "TQLineEdit", "TQListBox", "TQListView", 
+    "TQMainWindow", "TQMenuBar", "TQMultiLineEdit",
+    "TQPopupMenu", "TQProgressBar", "TQProgressDialog", "TQPushButton",
     "TQRadioButton",
     "TQScrollBar", "TQScrollView", "TQSizeGrip", "TQSlider", "TQSpinBox", "TQStatusBar",
-    "TQTextBrowser", "TQTextEdit", "TQTextView", "TQToolBar", "TQToolBox", "TQToolButton", "TQToolTip",
-    "TQWidget", "TQWidgetStack", "TQWorkspace"
+    "TQTabBar", "TQTabDialog", "TQTabWidget", "TQTable", "TQTextBrowser", "TQTextEdit", "TQTextView", "TQToolBar", "TQToolBox", "TQToolButton", "TQToolTip",
+    "TQWidget", "TQWidgetStack", "TQWizard", "TQWorkspace"
 };
 size_t converted_widgets_size = sizeof(converted_widgets) / sizeof(TQString);
 
@@ -424,7 +427,7 @@ void WidgetDatabase::setupDataBase( int id )
     r->name = "Line";
     r->group = widgetGroup( "Display" );
     r->toolTip = "Line";
-    r->includeFile = "ntqframe.h";
+    r->includeFile = "tqframe.h";
     r->whatsThis = "The Line widget provides horizontal and vertical lines.";
 
     append( r );

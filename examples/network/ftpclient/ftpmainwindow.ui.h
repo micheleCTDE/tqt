@@ -24,7 +24,7 @@
 #include <tqstatusbar.h>
 #include <ntqmessagebox.h>
 #include <tqfiledialog.h>
-#include <ntqprogressdialog.h>
+#include <tqprogressdialog.h>
 #include <ntqapplication.h>
 
 #include "connectdialog.h"

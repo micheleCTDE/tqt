@@ -15,7 +15,7 @@
 #include <tqobject.h>
 #include <tqdatetime.h>
 #include <tqptrlist.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 
 class TQListView;
 class TQLabel;

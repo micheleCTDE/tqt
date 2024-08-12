@@ -1,7 +1,7 @@
 #include <tqiconview.h>
 #include <tqdragobject.h>
 #include <ntqlayout.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 
 #include "dnd.h"
 #include "styledbutton.h"

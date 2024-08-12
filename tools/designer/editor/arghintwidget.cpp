@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include "arghintwidget.h"
-#include <ntqbutton.h>
+#include <tqbutton.h>
 #include <tqlabel.h>
 #include <ntqlayout.h>
 #include <tqpainter.h>

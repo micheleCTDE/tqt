@@ -8,7 +8,7 @@
 #include <tqprinter.h>
 #include <tqlabel.h>
 #include <tqimage.h>
-#include <ntqprogressdialog.h>
+#include <tqprogressdialog.h>
 #include "canvas.h"
 
 #include <stdlib.h>

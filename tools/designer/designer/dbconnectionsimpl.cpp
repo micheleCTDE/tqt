@@ -36,7 +36,7 @@
 #include <ntqgroupbox.h>
 #include <ntqlayout.h>
 #include "project.h"
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <tqcombobox.h>
 #include <tqspinbox.h>
 #include <tqlineedit.h>

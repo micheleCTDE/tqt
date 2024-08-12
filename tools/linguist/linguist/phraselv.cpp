@@ -41,7 +41,7 @@
 
 #include <tqregexp.h>
 #include <tqwhatsthis.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 
 class WhatPhrase : public TQWhatsThis
 {

@@ -42,7 +42,7 @@
 #define TQWIDGETSTACK_H
 
 #ifndef QT_H
-#include "ntqframe.h"
+#include "tqframe.h"
 #include "tqintdict.h"
 #include "tqptrdict.h"
 #endif // QT_H

@@ -36,10 +36,10 @@
 
 #include <ntqfeatures.h>
 #include <ntqvariant.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <tqptrlist.h>
 #include <ntqguardedptr.h>
-#include <ntqtabwidget.h>
+#include <tqtabwidget.h>
 #include <ntqmodules.h>
 #include <tqptrlist.h>
 #include <ntqlayout.h>

@@ -11,7 +11,7 @@
 
 #include <tqlabel.h>
 #include <tqpushbutton.h>
-#include <ntqmultilineedit.h>
+#include <tqmultilineedit.h>
 #include <tqfiledialog.h>
 
 View::View()

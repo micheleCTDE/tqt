@@ -98,8 +98,8 @@ private:
     <a href="ntqhbox.html">TQHBox</a> *row1 = new <a href="ntqhbox.html">TQHBox</a>( this );
 
     <a href="ntqvbox.html">TQVBox</a> *cell2 = new <a href="ntqvbox.html">TQVBox</a>( row1 );
-<a name="x1382"></a>    cell2-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 10 );
-<a name="x1381"></a>    cell2-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::WinPanel | TQFrame::Sunken );
+<a name="x1382"></a>    cell2-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 10 );
+<a name="x1381"></a>    cell2-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::WinPanel | TQFrame::Sunken );
 
     (void)new <a href="tqwidget.html">TQWidget</a>( cell2 );
 
@@ -125,8 +125,8 @@ private:
     <a href="ntqhbox.html">TQHBox</a> *row2 = new <a href="ntqhbox.html">TQHBox</a>( this );
 
     <a href="ntqvbox.html">TQVBox</a> *cell3 = new <a href="ntqvbox.html">TQVBox</a>( row2 );
-    cell3-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 10 );
-    cell3-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::WinPanel | TQFrame::Sunken );
+    cell3-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 10 );
+    cell3-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::WinPanel | TQFrame::Sunken );
     <a href="tqslider.html">TQSlider</a> *hslider = new <a href="tqslider.html">TQSlider</a>( 0, 64, 1, 33, TQt::Horizontal, cell3, "horizontal_s" );
     <a href="tqlcdnumber.html">TQLCDNumber</a> *lcd2 = new <a href="tqlcdnumber.html">TQLCDNumber</a>( 2, cell3 );
 <a name="x1384"></a>    lcd2-&gt;<a href="tqlcdnumber.html#display">display</a>( 33 );
@@ -134,8 +134,8 @@ private:
 <a name="x1386"></a>    <a href="tqobject.html#connect">connect</a>( hslider, TQ_SIGNAL( <a href="tqslider.html#valueChanged">valueChanged</a>( int ) ), lcd2, TQ_SLOT( <a href="tqlcdnumber.html#display">display</a>( int ) ) );
 
     <a href="ntqhbox.html">TQHBox</a> *cell4 = new <a href="ntqhbox.html">TQHBox</a>( row2 );
-    cell4-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::WinPanel | TQFrame::Sunken );
-    cell4-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 10 );
+    cell4-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::WinPanel | TQFrame::Sunken );
+    cell4-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 10 );
     <a href="tqslider.html">TQSlider</a> *vslider = new <a href="tqslider.html">TQSlider</a>( 0, 64, 1, 8, TQt::Vertical, cell4 );
     <a href="tqlcdnumber.html">TQLCDNumber</a> *lcd3 = new <a href="tqlcdnumber.html">TQLCDNumber</a>( 3, cell4 );
     lcd3-&gt;<a href="tqlcdnumber.html#display">display</a>( 8 );

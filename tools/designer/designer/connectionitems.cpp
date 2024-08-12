@@ -41,7 +41,7 @@
 #include <tqcombobox.h>
 #include <ntqmetaobject.h>
 #include <tqcombobox.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <tqaction.h>
 #include <tqdatabrowser.h>
 

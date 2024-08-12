@@ -6,7 +6,7 @@
 #include <ntqlayout.h>
 #include <tqpixmap.h>
 #include <tqpushbutton.h>
-#include <ntqtable.h>
+#include <tqtable.h>
 
 #include "images/pattern01.xpm"
 #include "images/pattern02.xpm"

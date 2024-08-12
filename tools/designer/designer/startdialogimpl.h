@@ -35,7 +35,7 @@
 #define STARTDIALOGIMPL_H
 
 #include <tqiconview.h>
-#include <ntqlistview.h>
+#include <tqlistview.h>
 #include <tqstring.h>
 #include <tqstringlist.h>
 #include <tqfiledialog.h>

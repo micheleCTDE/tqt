@@ -46,7 +46,7 @@
 #include <tqworkspace.h>
 #include <ntqmessagebox.h>
 #include <tqstatusbar.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <tqclipboard.h>
 #include <tqcombobox.h>
 #include <tqspinbox.h>

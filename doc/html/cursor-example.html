@@ -129,7 +129,7 @@ CursorView::CursorView()                        // construct view
 
     setCaption( "CursorView" );                 // set window caption
 
-    <a href="qgridlayout.html">TQGridLayout</a>* grid = new <a href="qgridlayout.html">TQGridLayout</a>( this, 5, 4, 20 );
+    <a href="tqgridlayout.html">TQGridLayout</a>* grid = new <a href="tqgridlayout.html">TQGridLayout</a>( this, 5, 4, 20 );
     <a href="tqlabel.html">TQLabel</a> *label;
 
     int i=0;
@@ -139,9 +139,9 @@ CursorView::CursorView()                        // construct view
 <a name="x1121"></a>            label-&gt;<a href="tqwidget.html#setCursor">setCursor</a>( TQCursor( list[i].shape ) );
 <a name="x1119"></a>            label-&gt;<a href="tqlabel.html#setText">setText</a>( list[i].name );
 <a name="x1118"></a>            label-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( AlignCenter );
-<a name="x1115"></a>            label-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 10 );
-<a name="x1114"></a>            label-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Box | TQFrame::Raised );
-            grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( label, x, y );
+<a name="x1115"></a>            label-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 10 );
+<a name="x1114"></a>            label-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Box | TQFrame::Raised );
+            grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( label, x, y );
             i++;
         }
     }
@@ -151,9 +151,9 @@ CursorView::CursorView()                        // construct view
     label-&gt;<a href="tqwidget.html#setCursor">setCursor</a>( TQCursor( list[i].shape ) );
     label-&gt;<a href="tqlabel.html#setText">setText</a>( list[i].name );
     label-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( AlignCenter );
-    label-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 10 );
-    label-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Box | TQFrame::Raised );
-    grid-&gt;<a href="qgridlayout.html#addWidget">addWidget</a>( label, 4, 0 );
+    label-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 10 );
+    label-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Box | TQFrame::Raised );
+    grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( label, 4, 0 );
 
 
 
@@ -165,9 +165,9 @@ CursorView::CursorView()                        // construct view
     label-&gt;<a href="tqwidget.html#setCursor">setCursor</a>( custom );
     label-&gt;<a href="tqlabel.html#setText">setText</a>( "Custom bitmap cursor" );
     label-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( AlignCenter );
-    label-&gt;<a href="ntqframe.html#setMargin">setMargin</a>( 10 );
-    label-&gt;<a href="ntqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Box | TQFrame::Sunken );
-<a name="x1116"></a>    grid-&gt;<a href="qgridlayout.html#addMultiCellWidget">addMultiCellWidget</a>( label, 4, 4, 1, 3 );
+    label-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 10 );
+    label-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Box | TQFrame::Sunken );
+<a name="x1116"></a>    grid-&gt;<a href="tqgridlayout.html#addMultiCellWidget">addMultiCellWidget</a>( label, 4, 4, 1, 3 );
 
 }
 

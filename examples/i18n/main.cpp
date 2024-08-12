@@ -14,7 +14,7 @@
 #include <tqcheckbox.h>
 #include <ntqvbox.h>
 #include <ntqlayout.h>
-#include <ntqbuttongroup.h>
+#include <tqbuttongroup.h>
 #include <tqpushbutton.h>
 #include <tqsignalmapper.h>
 #include <tqtextcodec.h>

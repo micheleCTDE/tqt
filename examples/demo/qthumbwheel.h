@@ -42,7 +42,7 @@
 #define TQTHUMBWHEEL_H
 
 #ifndef QT_H
-#include "ntqframe.h"
+#include "tqframe.h"
 #include "ntqrangecontrol.h"
 #endif // QT_H
 

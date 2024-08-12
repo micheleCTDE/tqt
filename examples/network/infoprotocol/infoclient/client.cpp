@@ -14,7 +14,7 @@
 #include <tqlabel.h>
 #include <tqpushbutton.h>
 #include <tqtextstream.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 
 #include "client.h"
 

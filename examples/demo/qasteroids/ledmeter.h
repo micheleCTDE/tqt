@@ -7,7 +7,7 @@
 #ifndef __LEDMETER_H__
 #define __LEDMETER_H__
 
-#include <ntqframe.h>
+#include <tqframe.h>
 #include <tqptrlist.h>
 
 

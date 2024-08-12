@@ -44,7 +44,7 @@
 #include <tqobjectlist.h>
 #include <tqfontdatabase.h>
 #include <tqlineedit.h>
-#include <ntqlistbox.h>
+#include <tqlistbox.h>
 #include <tqspinbox.h>
 #include <tqcheckbox.h>
 #include <tqfiledialog.h>

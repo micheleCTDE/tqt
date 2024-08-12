@@ -13,7 +13,7 @@
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 #include <tqstatusbar.h>
-#include <ntqtable.h>
+#include <tqtable.h>
 #include <tqtoolbar.h>
 #include <tqtoolbutton.h>
 #include <tqtooltip.h>

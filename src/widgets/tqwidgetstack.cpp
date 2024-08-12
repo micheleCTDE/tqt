@@ -45,8 +45,8 @@
 
 #include "tqobjectlist.h"
 #include "ntqfocusdata.h"
-#include "ntqbutton.h"
-#include "ntqbuttongroup.h"
+#include "tqbutton.h"
+#include "tqbuttongroup.h"
 
 #include "ntqapplication.h"
 

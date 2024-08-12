@@ -47,7 +47,7 @@ class TQValidator;
 class TQPopupMenu;
 
 #ifndef QT_H
-#include "ntqframe.h"
+#include "tqframe.h"
 #include "tqstring.h"
 #endif // QT_H
 

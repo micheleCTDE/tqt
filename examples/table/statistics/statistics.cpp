@@ -11,7 +11,7 @@
 
 #include <tqdir.h>
 #include <tqstringlist.h>
-#include <ntqheader.h>
+#include <tqheader.h>
 #include <tqcombobox.h>
 #include <stdlib.h>
 

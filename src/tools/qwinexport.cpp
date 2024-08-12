@@ -12,7 +12,7 @@
 #include <tqhttp.h>
 #include <private/tqsqlextension_p.h>
 #include <tqsqlindex.h>
-#include <ntqtable.h>
+#include <tqtable.h>
 #include <tqasciidict.h>
 #include <tqcstring.h>
 #include <tqdict.h>

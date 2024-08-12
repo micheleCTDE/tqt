@@ -45,7 +45,7 @@
 #include "tqfontdialog.h"
 
 #include "tqlineedit.h"
-#include "ntqlistbox.h"
+#include "tqlistbox.h"
 #include "tqpushbutton.h"
 #include "tqcheckbox.h"
 #include "tqcombobox.h"
