@@ -988,8 +988,8 @@ TQWidget::~TQWidget()
 	    tqApp->quit();
     }
 
-    if ( hasFocus() )
-	clearFocus();
+    if ( tqApp && hasFocus() )
+        clearFocus();
 
     if ( isTopLevel() && isShown() && winId() )
 	hide();
