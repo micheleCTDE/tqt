@@ -16,7 +16,7 @@
 
 #include <tqpushbutton.h>
 #include <tqslider.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqframe.h>
 #include <tqlabel.h>
 #include <tqmenubar.h>

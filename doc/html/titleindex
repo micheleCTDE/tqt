@@ -170,8 +170,8 @@ TQBitVal Class | tqbitval.html
 TQBitVal Member List | tqbitval-members.html
 TQBitmap Class | tqbitmap.html
 TQBitmap Member List | tqbitmap-members.html
-QBoxLayout Class | qboxlayout.html
-QBoxLayout Member List | qboxlayout-members.html
+TQBoxLayout Class | tqboxlayout.html
+TQBoxLayout Member List | tqboxlayout-members.html
 TQBrush Class | tqbrush.html
 TQBrush Member List | tqbrush-members.html
 TQBuffer Class | tqbuffer.html
@@ -403,8 +403,8 @@ TQGLFormat Class | tqglformat.html
 TQGLFormat Member List | tqglformat-members.html
 TQGLWidget Class | tqglwidget.html
 TQGLWidget Member List | tqglwidget-members.html
-QGLayoutIterator Class | qglayoutiterator.html
-QGLayoutIterator Member List | qglayoutiterator-members.html
+TQGLayoutIterator Class | tqglayoutiterator.html
+TQGLayoutIterator Member List | tqglayoutiterator-members.html
 TQGb18030Codec Class | tqgb18030codec.html
 TQGb18030Codec Member List | tqgb18030codec-members.html
 TQGb2312Codec Class | tqgb2312codec.html
@@ -417,18 +417,18 @@ TQGridLayout Class | tqgridlayout.html
 TQGridLayout Member List | tqgridlayout-members.html
 TQGridView Class | tqgridview.html
 TQGridView Member List | tqgridview-members.html
-QGroupBox Class | ntqgroupbox.html
-QGroupBox Member List | qgroupbox-members.html
+TQGroupBox Class | tqgroupbox.html
+TQGroupBox Member List | tqgroupbox-members.html
 QGuardedPtr Class | ntqguardedptr.html
 QGuardedPtr Member List | qguardedptr-members.html
-QHBox Class | ntqhbox.html
-QHBox Member List | qhbox-members.html
-QHBoxLayout Class | qhboxlayout.html
-QHBoxLayout Member List | qhboxlayout-members.html
-QHButtonGroup Class | ntqhbuttongroup.html
-QHButtonGroup Member List | qhbuttongroup-members.html
-QHGroupBox Class | ntqhgroupbox.html
-QHGroupBox Member List | qhgroupbox-members.html
+TQHBox Class | tqhbox.html
+TQHBox Member List | tqhbox-members.html
+TQHBoxLayout Class | tqhboxlayout.html
+TQHBoxLayout Member List | tqhboxlayout-members.html
+TQHButtonGroup Class | tqhbuttongroup.html
+TQHButtonGroup Member List | tqhbuttongroup-members.html
+TQHGroupBox Class | tqhgroupbox.html
+TQHGroupBox Member List | tqhgroupbox-members.html
 TQHeader Class | tqheader.html
 TQHeader Member List | tqheader-members.html
 TQHebrewCodec Class | tqhebrewcodec.html
@@ -503,12 +503,12 @@ TQLCDNumber Class | tqlcdnumber.html
 TQLCDNumber Member List | tqlcdnumber-members.html
 TQLabel Class | tqlabel.html
 TQLabel Member List | tqlabel-members.html
-QLayout Class | ntqlayout.html
-QLayout Member List | qlayout-members.html
-QLayoutItem Class | qlayoutitem.html
-QLayoutItem Member List | qlayoutitem-members.html
-QLayoutIterator Class | qlayoutiterator.html
-QLayoutIterator Member List | qlayoutiterator-members.html
+TQLayout Class | tqlayout.html
+TQLayout Member List | tqlayout-members.html
+TQLayoutItem Class | tqlayoutitem.html
+TQLayoutItem Member List | tqlayoutitem-members.html
+TQLayoutIterator Class | tqlayoutiterator.html
+TQLayoutIterator Member List | tqlayoutiterator-members.html
 QLibrary Class | ntqlibrary.html
 QLibrary Member List | qlibrary-members.html
 TQLineEdit Class | tqlineedit.html
@@ -714,8 +714,8 @@ TQSocketNotifier Class | tqsocketnotifier.html
 TQSocketNotifier Member List | tqsocketnotifier-members.html
 QSound Class | ntqsound.html
 QSound Member List | qsound-members.html
-QSpacerItem Class | qspaceritem.html
-QSpacerItem Member List | qspaceritem-members.html
+TQSpacerItem Class | tqspaceritem.html
+TQSpacerItem Member List | tqspaceritem-members.html
 TQSpinBox Class | tqspinbox.html
 TQSpinBox Member List | tqspinbox-members.html
 QSplashScreen Class | ntqsplashscreen.html
@@ -860,14 +860,14 @@ TQUrlOperator Class | tqurloperator.html
 TQUrlOperator Member List | tqurloperator-members.html
 QUuid Class | ntquuid.html
 QUuid Member List | quuid-members.html
-QVBox Class | ntqvbox.html
-QVBox Member List | qvbox-members.html
-QVBoxLayout Class | qvboxlayout.html
-QVBoxLayout Member List | qvboxlayout-members.html
-QVButtonGroup Class | ntqvbuttongroup.html
-QVButtonGroup Member List | qvbuttongroup-members.html
-QVGroupBox Class | ntqvgroupbox.html
-QVGroupBox Member List | qvgroupbox-members.html
+TQVBox Class | tqvbox.html
+TQVBox Member List | tqvbox-members.html
+TQVBoxLayout Class | tqvboxlayout.html
+TQVBoxLayout Member List | tqvboxlayout-members.html
+TQVButtonGroup Class | tqvbuttongroup.html
+TQVButtonGroup Member List | tqvbuttongroup-members.html
+TQVGroupBox Class | tqvgroupbox.html
+TQVGroupBox Member List | tqvgroupbox-members.html
 QValidator Class | ntqvalidator.html
 QValidator Member List | qvalidator-members.html
 TQValueList Class | tqvaluelist.html
@@ -1140,12 +1140,12 @@ tqglcolormap.h Include File | tqglcolormap-h.html
 ntqglobal.h Include File | qglobal-h.html
 tqgrid.h Include File | tqgrid-h.html
 tqgridview.h Include File | tqgridview-h.html
-ntqgroupbox.h Include File | qgroupbox-h.html
+tqgroupbox.h Include File | tqgroupbox-h.html
 ntqguardedptr.h Include File | qguardedptr-h.html
-ntqhbox.h Include File | qhbox-h.html
-ntqhbuttongroup.h Include File | qhbuttongroup-h.html
+tqhbox.h Include File | tqhbox-h.html
+tqhbuttongroup.h Include File | tqhbuttongroup-h.html
 tqheader.h Include File | tqheader-h.html
-ntqhgroupbox.h Include File | qhgroupbox-h.html
+tqhgroupbox.h Include File | tqhgroupbox-h.html
 tqhostaddress.h Include File | tqhostaddress-h.html
 tqhttp.h Include File | tqhttp-h.html
 tqiconset.h Include File | tqiconset-h.html
@@ -1158,7 +1158,7 @@ tqintdict.h Include File | tqintdict-h.html
 tqiodevice.h Include File | tqiodevice-h.html
 tqjiscodec.h Include File | tqjiscodec-h.html
 tqlabel.h Include File | tqlabel-h.html
-ntqlayout.h Include File | qlayout-h.html
+tqlayout.h Include File | tqlayout-h.html
 tqlcdnumber.h Include File | tqlcdnumber-h.html
 ntqlibrary.h Include File | qlibrary-h.html
 tqlineedit.h Include File | tqlineedit-h.html
@@ -1295,9 +1295,9 @@ tqvaluelist.h Include File | tqvaluelist-h.html
 tqvaluestack.h Include File | tqvaluestack-h.html
 tqvaluevector.h Include File | tqvaluevector-h.html
 ntqvariant.h Include File | qvariant-h.html
-ntqvbox.h Include File | qvbox-h.html
-ntqvbuttongroup.h Include File | qvbuttongroup-h.html
-ntqvgroupbox.h Include File | qvgroupbox-h.html
+tqvbox.h Include File | tqvbox-h.html
+tqvbuttongroup.h Include File | tqvbuttongroup-h.html
+tqvgroupbox.h Include File | tqvgroupbox-h.html
 tqwaitcondition.h Include File | tqwaitcondition-h.html
 tqwhatsthis.h Include File | tqwhatsthis-h.html
 tqwidget.h Include File | tqwidget-h.html

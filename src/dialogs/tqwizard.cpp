@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_WIZARD
 
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqpushbutton.h"
 #include "ntqcursor.h"
 #include "tqlabel.h"

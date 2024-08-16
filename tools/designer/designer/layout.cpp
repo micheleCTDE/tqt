@@ -36,7 +36,7 @@
 #include <widgetdatabase.h>
 #include "widgetfactory.h"
 
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqevent.h>
 #include <tqpainter.h>
 #include <tqpen.h>

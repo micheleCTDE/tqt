@@ -6,7 +6,7 @@
 #include <tqframe.h>
 #include <tqimage.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqpushbutton.h>
 #include <tqradiobutton.h>
 #include <tqspinbox.h>

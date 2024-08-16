@@ -9,7 +9,7 @@
 
 #include "tabdialog.h"
 
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqlabel.h>
 #include <tqlineedit.h>
 #include <tqdatetime.h>

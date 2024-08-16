@@ -3,7 +3,7 @@
 
 #include <tqcolordialog.h>
 #include <tqcombobox.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqpixmap.h>
 #include <tqpushbutton.h>
 #include <tqtable.h>

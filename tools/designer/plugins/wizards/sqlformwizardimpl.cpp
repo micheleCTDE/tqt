@@ -39,8 +39,8 @@
 #include <tqlineedit.h>
 
 #include <tqlabel.h>
-#include <ntqgroupbox.h>
-#include <ntqlayout.h>
+#include <tqgroupbox.h>
+#include <tqlayout.h>
 #include <tqregexp.h>
 #include <tqpushbutton.h>
 #include <tqmultilineedit.h>

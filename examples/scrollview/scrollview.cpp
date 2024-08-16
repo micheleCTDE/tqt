@@ -15,7 +15,7 @@
 #include <tqpainter.h>
 #include <tqpixmap.h>
 #include <ntqmessagebox.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqlabel.h>
 #include <tqmultilineedit.h>
 #include <tqsizegrip.h>

@@ -12,8 +12,8 @@
 #include <ntqaccel.h>
 #include <tqpushbutton.h>
 #include <tqlcdnumber.h>
-#include <ntqlayout.h>
-#include <ntqvbox.h>
+#include <tqlayout.h>
+#include <tqvbox.h>
 
 #include "lcdrange.h"
 #include "cannon.h"

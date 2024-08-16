@@ -20,8 +20,8 @@
 #include <tqslider.h>
 #include <tqmenubar.h>
 #include <tqfontdialog.h>
-#include <ntqlayout.h>
-#include <ntqvbox.h>
+#include <tqlayout.h>
+#include <tqvbox.h>
 #include <tqwidgetstack.h>
 
 #include <tqpainter.h>

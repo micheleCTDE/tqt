@@ -15,11 +15,11 @@ widgets {
 		  $$WIDGETS_H/tqframe.h \
 		  $$WIDGETS_H/tqgrid.h \
 		  $$WIDGETS_H/tqgridview.h \
-		  $$WIDGETS_H/ntqgroupbox.h \
-		  $$WIDGETS_H/ntqhbuttongroup.h \
+		  $$WIDGETS_H/tqgroupbox.h \
+		  $$WIDGETS_H/tqhbuttongroup.h \
 		  $$WIDGETS_H/tqheader.h \
-		  $$WIDGETS_H/ntqhgroupbox.h \
-		  $$WIDGETS_H/ntqhbox.h \
+		  $$WIDGETS_H/tqhgroupbox.h \
+		  $$WIDGETS_H/tqhbox.h \
 		  $$WIDGETS_H/tqiconview.h \
 		  $$WIDGETS_H/tqlabel.h \
 		  $$WIDGETS_H/tqlcdnumber.h \
@@ -52,9 +52,9 @@ widgets {
 		  $$WIDGETS_H/tqtoolbutton.h \
 		  $$WIDGETS_H/tqtooltip.h \
 		  $$WIDGETS_H/ntqvalidator.h \
-		  $$WIDGETS_H/ntqvbox.h \
-		  $$WIDGETS_H/ntqvbuttongroup.h \
-		  $$WIDGETS_H/ntqvgroupbox.h \
+		  $$WIDGETS_H/tqvbox.h \
+		  $$WIDGETS_H/tqvbuttongroup.h \
+		  $$WIDGETS_H/tqvgroupbox.h \
 		  $$WIDGETS_H/tqwhatsthis.h \
 		  $$WIDGETS_H/tqwidgetstack.h \
 		  $$WIDGETS_H/tqaction.h \
@@ -77,11 +77,11 @@ widgets {
 		  $$WIDGETS_CPP/tqframe.cpp \
 		  $$WIDGETS_CPP/tqgrid.cpp \
 		  $$WIDGETS_CPP/tqgridview.cpp \
-		  $$WIDGETS_CPP/qgroupbox.cpp \
-		  $$WIDGETS_CPP/qhbuttongroup.cpp \
+		  $$WIDGETS_CPP/tqgroupbox.cpp \
+		  $$WIDGETS_CPP/tqhbuttongroup.cpp \
 		  $$WIDGETS_CPP/tqheader.cpp \
-		  $$WIDGETS_CPP/qhgroupbox.cpp \
-		  $$WIDGETS_CPP/qhbox.cpp \
+		  $$WIDGETS_CPP/tqhgroupbox.cpp \
+		  $$WIDGETS_CPP/tqhbox.cpp \
 		  $$WIDGETS_CPP/tqiconview.cpp \
 		  $$WIDGETS_CPP/tqlabel.cpp \
 		  $$WIDGETS_CPP/tqlcdnumber.cpp \
@@ -114,9 +114,9 @@ widgets {
 		  $$WIDGETS_CPP/tqtoolbutton.cpp \
 		  $$WIDGETS_CPP/tqtooltip.cpp \
 		  $$WIDGETS_CPP/qvalidator.cpp \
-		  $$WIDGETS_CPP/qvbox.cpp \
-		  $$WIDGETS_CPP/qvbuttongroup.cpp \
-		  $$WIDGETS_CPP/qvgroupbox.cpp \
+		  $$WIDGETS_CPP/tqvbox.cpp \
+		  $$WIDGETS_CPP/tqvbuttongroup.cpp \
+		  $$WIDGETS_CPP/tqvgroupbox.cpp \
 		  $$WIDGETS_CPP/tqwhatsthis.cpp \
 		  $$WIDGETS_CPP/tqwidgetstack.cpp \
 		  $$WIDGETS_CPP/tqaction.cpp \

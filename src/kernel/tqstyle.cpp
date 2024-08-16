@@ -45,7 +45,7 @@
 #include "tqbitmap.h"
 #include "tqpixmapcache.h"
 #include "tqframe.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqlistview.h"
 #include "tqpopupmenu.h"
 #include "tqpushbutton.h"

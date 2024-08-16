@@ -90,7 +90,7 @@ protected:
 
 #include "tabdialog.h"
 
-#include &lt;<a href="qvbox-h.html">ntqvbox.h</a>&gt;
+#include &lt;<a href="tqvbox-h.html">tqvbox.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqlineedit-h.html">tqlineedit.h</a>&gt;
 #include &lt;<a href="tqdatetime-h.html">tqdatetime.h</a>&gt;
@@ -111,7 +111,7 @@ protected:
 
 void <a name="f201"></a>TabDialog::setupTab1()
 {
-    <a href="ntqvbox.html">TQVBox</a> *tab1 = new <a href="ntqvbox.html">TQVBox</a>( this );
+    <a href="tqvbox.html">TQVBox</a> *tab1 = new <a href="tqvbox.html">TQVBox</a>( this );
 <a name="x53"></a>    tab1-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 5 );
 
     (void)new <a href="tqlabel.html">TQLabel</a>( "Filename:", tab1 );
@@ -140,7 +140,7 @@ void <a name="f201"></a>TabDialog::setupTab1()
 
 void <a name="f202"></a>TabDialog::setupTab2()
 {
-    <a href="ntqvbox.html">TQVBox</a> *tab2 = new <a href="ntqvbox.html">TQVBox</a>( this );
+    <a href="tqvbox.html">TQVBox</a> *tab2 = new <a href="tqvbox.html">TQVBox</a>( this );
     tab2-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 5 );
 
     <a href="tqbuttongroup.html">TQButtonGroup</a> *bg = new <a href="tqbuttongroup.html">TQButtonGroup</a>( 1, TQGroupBox::Horizontal, "Permissions", tab2 );
@@ -172,9 +172,9 @@ void <a name="f202"></a>TabDialog::setupTab2()
 
 void <a name="f203"></a>TabDialog::setupTab3()
 {
-    <a href="ntqvbox.html">TQVBox</a> *tab3 = new <a href="ntqvbox.html">TQVBox</a>( this );
+    <a href="tqvbox.html">TQVBox</a> *tab3 = new <a href="tqvbox.html">TQVBox</a>( this );
     tab3-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 5 );
-<a name="x54"></a>    tab3-&gt;<a href="ntqhbox.html#setSpacing">setSpacing</a>( 5 );
+<a name="x54"></a>    tab3-&gt;<a href="tqhbox.html#setSpacing">setSpacing</a>( 5 );
 
     (void)new <a href="tqlabel.html">TQLabel</a>( TQString( "Open %1 with:" ).arg( filename ), tab3 );
 

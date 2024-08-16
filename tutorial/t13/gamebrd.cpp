@@ -11,7 +11,7 @@
 #include <tqlabel.h>
 #include <tqpushbutton.h>
 #include <tqlcdnumber.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 
 #include "lcdrange.h"
 #include "cannon.h"

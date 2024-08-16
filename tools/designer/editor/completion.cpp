@@ -35,7 +35,7 @@
 #include "paragdata.h"
 #include "editor.h"
 #include <tqlistbox.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqmap.h>
 #include <private/qrichtext_p.h>
 #include <ntqapplication.h>

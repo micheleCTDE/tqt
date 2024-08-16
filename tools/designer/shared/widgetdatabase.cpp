@@ -68,8 +68,8 @@ static TQString converted_widgets[] =
     "TQCheckBox", "TQColorDialog", "TQComboBox",
     "TQDateTimeEdit", "TQDesktopWidget", "TQDial", "TQDialog",
     "TQFileDialog", "TQFrame",
-    "TQGrid", "TQGridView",
-    "TQHeader",
+    "TQGrid", "TQGridView", "TQGroupBox",
+    "TQHBox", "TQHButtonGroup", "TQHeader", "TQHGroupBox",
     "TQIconView",
     "TQLabel", "TQLCDNumber", "TQLineEdit", "TQListBox", "TQListView", 
     "TQMainWindow", "TQMenuBar", "TQMultiLineEdit",
@@ -77,6 +77,7 @@ static TQString converted_widgets[] =
     "TQRadioButton",
     "TQScrollBar", "TQScrollView", "TQSizeGrip", "TQSlider", "TQSpinBox", "TQStatusBar",
     "TQTabBar", "TQTabDialog", "TQTabWidget", "TQTable", "TQTextBrowser", "TQTextEdit", "TQTextView", "TQToolBar", "TQToolBox", "TQToolButton", "TQToolTip",
+    "TQVBox", "TQVButtonGroup", "TQVGroupBox",
     "TQWidget", "TQWidgetStack", "TQWizard", "TQWorkspace"
 };
 size_t converted_widgets_size = sizeof(converted_widgets) / sizeof(TQString);

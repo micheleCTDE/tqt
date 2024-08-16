@@ -37,8 +37,8 @@ kernel {
 		  $$KERNEL_H/tqimageformatplugin.h \
 		  $$KERNEL_H/ntqkeycode.h \
 		  $$KERNEL_H/ntqkeysequence.h \
-		  $$KERNEL_H/ntqlayout.h \
-		  $$KERNEL_P/qlayoutengine_p.h \
+		  $$KERNEL_H/tqlayout.h \
+		  $$KERNEL_P/tqlayoutengine_p.h \
 		  $$KERNEL_H/tqtranslator.h \
 		  $$KERNEL_H/ntqmetaobject.h \
 		  $$KERNEL_H/tqmime.h \
@@ -218,8 +218,8 @@ kernel {
 		  $$KERNEL_CPP/tqimage.cpp \
 		  $$KERNEL_CPP/tqimageformatplugin.cpp \
 		  $$KERNEL_CPP/qkeysequence.cpp \
-		  $$KERNEL_CPP/qlayout.cpp \
-		  $$KERNEL_CPP/qlayoutengine.cpp \
+		  $$KERNEL_CPP/tqlayout.cpp \
+		  $$KERNEL_CPP/tqlayoutengine.cpp \
 		  $$KERNEL_CPP/tqtranslator.cpp \
 		  $$KERNEL_CPP/qmetaobject.cpp \
 		  $$KERNEL_CPP/tqmime.cpp \

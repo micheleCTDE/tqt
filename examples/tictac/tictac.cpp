@@ -14,7 +14,7 @@
 #include <tqcombobox.h>
 #include <tqcheckbox.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <stdlib.h>				// rand() function
 #include <tqdatetime.h>				// seed for rand()
 

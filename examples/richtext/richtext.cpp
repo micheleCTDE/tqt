@@ -9,8 +9,8 @@
 
 #include "richtext.h"
 
-#include <ntqhbox.h>
-#include <ntqhbox.h>
+#include <tqhbox.h>
+#include <tqhbox.h>
 #include <tqpushbutton.h>
 #include <tqtextview.h>
 #include <tqbrush.h>

@@ -10,7 +10,7 @@
 #ifndef VIEW_H
 #define VIEW_H
 
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqcstring.h>
 #include <tqurloperator.h>
 

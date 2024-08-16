@@ -57,7 +57,7 @@ implementation.
 </pre>
 <p> We name declare <a href="tqlabel.html">TQLabel</a> because we want to use a pointer to it in the class
 definition.
-<p> <pre>    class LCDRange : public <a href="ntqvbox.html">TQVBox</a>
+<p> <pre>    class LCDRange : public <a href="tqvbox.html">TQVBox</a>
     {
         <a href="metaobjects.html#TQ_OBJECT">TQ_OBJECT</a>
     public:
@@ -91,7 +91,7 @@ frame.
 </pre>
 <p> Here we include the <a href="tqlabel.html">TQLabel</a> class definition.
 <p> <pre>    LCDRange::LCDRange( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
-            : <a href="ntqvbox.html">TQVBox</a>( parent, name )
+            : <a href="tqvbox.html">TQVBox</a>( parent, name )
     {
         init();
     }
@@ -100,7 +100,7 @@ frame.
 initialization code.
 <p> <pre>    LCDRange::LCDRange( const char *s, TQWidget *parent,
                         const char *name )
-            : <a href="ntqvbox.html">TQVBox</a>( parent, name )
+            : <a href="tqvbox.html">TQVBox</a>( parent, name )
     {
         init();
         setText( s );
@@ -296,7 +296,7 @@ changed the constructor to set the new LCDRange text labels.
 <p> <h2> Behavior
 </h2>
 <a name="2"></a><p> The LCDRange widgets look a bit strange - the built-in layout
-management in <a href="ntqvbox.html">TQVBox</a> gives the labels too much space and the rest not
+management in <a href="tqvbox.html">TQVBox</a> gives the labels too much space and the rest not
 enough. We'll fix that in the next chapter.
 <p> (See <a href="tutorial1-07.html#compiling">Compiling</a> for how to create a
 makefile and build the application.)

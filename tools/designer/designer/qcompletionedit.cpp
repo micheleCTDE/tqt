@@ -35,7 +35,7 @@
 #include <tqlistbox.h>
 #include <tqsizegrip.h>
 #include <ntqapplication.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 
 TQCompletionEdit::TQCompletionEdit( TQWidget *parent, const char *name )
     : TQLineEdit( parent, name ), aAdd( FALSE ), caseSensitive( FALSE )

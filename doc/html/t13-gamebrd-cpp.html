@@ -45,7 +45,7 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqlcdnumber-h.html">tqlcdnumber.h</a>&gt;
-#include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
+#include &lt;<a href="tqlayout-h.html">tqlayout.h</a>&gt;
 
 #include "lcdrange.h"
 #include "cannon.h"
@@ -105,20 +105,20 @@ body { background: #ffffff; color: black; }
     grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( cannonField, 1, 1 );
     grid-&gt;<a href="tqgridlayout.html#setColStretch">setColStretch</a>( 1, 10 );
 
-    <a href="qvboxlayout.html">TQVBoxLayout</a> *leftBox = new <a href="qvboxlayout.html">TQVBoxLayout</a>;
+    <a href="tqvboxlayout.html">TQVBoxLayout</a> *leftBox = new <a href="tqvboxlayout.html">TQVBoxLayout</a>;
     grid-&gt;<a href="tqgridlayout.html#addLayout">addLayout</a>( leftBox, 1, 0 );
-    leftBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( angle );
-    leftBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( force );
+    leftBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( angle );
+    leftBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( force );
 
-    <a href="qhboxlayout.html">TQHBoxLayout</a> *topBox = new <a href="qhboxlayout.html">TQHBoxLayout</a>;
+    <a href="tqhboxlayout.html">TQHBoxLayout</a> *topBox = new <a href="tqhboxlayout.html">TQHBoxLayout</a>;
     grid-&gt;<a href="tqgridlayout.html#addLayout">addLayout</a>( topBox, 0, 1 );
-    topBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( shoot );
-    topBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( hits );
-    topBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( hitsL );
-    topBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( shotsLeft );
-    topBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( shotsLeftL );
-    topBox-&gt;<a href="qboxlayout.html#addStretch">addStretch</a>( 1 );
-    topBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( restart );
+    topBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( shoot );
+    topBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( hits );
+    topBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( hitsL );
+    topBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( shotsLeft );
+    topBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( shotsLeftL );
+    topBox-&gt;<a href="tqboxlayout.html#addStretch">addStretch</a>( 1 );
+    topBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( restart );
 
     angle-&gt;setValue( 60 );
     force-&gt;setValue( 25 );

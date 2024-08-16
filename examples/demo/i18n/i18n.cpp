@@ -3,8 +3,8 @@
 #include "../textdrawing/textedit.h"
 
 #include <tqaction.h>
-#include <ntqlayout.h>
-#include <ntqvbox.h>
+#include <tqlayout.h>
+#include <tqvbox.h>
 #include <tqworkspace.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>

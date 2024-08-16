@@ -107,7 +107,7 @@ also be used as a separate widget.
 
 \img qprogdlg-w.png
 
-In the screenshot below we have a \l QGroupBox that contains a \l
+In the screenshot below we have a \l TQGroupBox that contains a \l
 TQLineEdit, a read-only \l TQComboBox and an editable \l TQComboBox.
 
 \img groupbox-w.png

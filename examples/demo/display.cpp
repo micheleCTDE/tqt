@@ -10,7 +10,7 @@
 #include "display.h"
 
 #include <tqpainter.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqtimer.h>
 #include <tqpushbutton.h>
 #include <tqframe.h>

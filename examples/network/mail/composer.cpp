@@ -14,7 +14,7 @@
 #include <tqmultilineedit.h>
 #include <tqpushbutton.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 
 Composer::Composer( TQWidget *parent )
     : TQWidget( parent )

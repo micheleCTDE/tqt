@@ -37,7 +37,7 @@ body { background: #ffffff; color: black; }
 
 #include &lt;<a href="tqcolordialog-h.html">tqcolordialog.h</a>&gt;
 #include &lt;<a href="tqcombobox-h.html">tqcombobox.h</a>&gt;
-#include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
+#include &lt;<a href="tqlayout-h.html">tqlayout.h</a>&gt;
 #include &lt;<a href="tqpixmap-h.html">tqpixmap.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqtable-h.html">tqtable.h</a>&gt;
@@ -72,7 +72,7 @@ const int MAX_PATTERNS = 14;
     <a href="tqwidget.html#setCaption">setCaption</a>( "Chart -- Set Data" );
     <a href="tqwidget.html#resize">resize</a>( 540, 440 );
 
-    tableButtonBox = new <a href="qvboxlayout.html">TQVBoxLayout</a>( this, 11, 6, "table button box layout" );
+    tableButtonBox = new <a href="tqvboxlayout.html">TQVBoxLayout</a>( this, 11, 6, "table button box layout" );
 
     table = new <a href="tqtable.html">TQTable</a>( this, "data table" );
     table-&gt;<a href="tqtable.html#setNumCols">setNumCols</a>( 5 );
@@ -91,30 +91,30 @@ const int MAX_PATTERNS = 14;
     th-&gt;<a href="tqheader.html#setLabel">setLabel</a>( 2, "Pattern" );
     th-&gt;<a href="tqheader.html#setLabel">setLabel</a>( 3, "Label" );
     th-&gt;<a href="tqheader.html#setLabel">setLabel</a>( 4, "Color" );
-    tableButtonBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( table );
+    tableButtonBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( table );
 
-    buttonBox = new <a href="qhboxlayout.html">TQHBoxLayout</a>( 0, 0, 6, "button box layout" );
+    buttonBox = new <a href="tqhboxlayout.html">TQHBoxLayout</a>( 0, 0, 6, "button box layout" );
 
     colorPushButton = new <a href="tqpushbutton.html">TQPushButton</a>( this, "color button" );
     colorPushButton-&gt;<a href="tqbutton.html#setText">setText</a>( "&amp;Color..." );
     colorPushButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
-    buttonBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( colorPushButton );
+    buttonBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( colorPushButton );
 
-    <a href="qspaceritem.html">TQSpacerItem</a> *spacer = new <a href="qspaceritem.html">TQSpacerItem</a>( 0, 0, TQSizePolicy::Expanding,
+    <a href="tqspaceritem.html">TQSpacerItem</a> *spacer = new <a href="tqspaceritem.html">TQSpacerItem</a>( 0, 0, TQSizePolicy::Expanding,
                                                  TQSizePolicy::Minimum );
-    buttonBox-&gt;<a href="qboxlayout.html#addItem">addItem</a>( spacer );
+    buttonBox-&gt;<a href="tqboxlayout.html#addItem">addItem</a>( spacer );
 
     okPushButton = new <a href="tqpushbutton.html">TQPushButton</a>( this, "ok button" );
     okPushButton-&gt;<a href="tqbutton.html#setText">setText</a>( "OK" );
     okPushButton-&gt;<a href="tqpushbutton.html#setDefault">setDefault</a>( TRUE );
-    buttonBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( okPushButton );
+    buttonBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( okPushButton );
 
     cancelPushButton = new <a href="tqpushbutton.html">TQPushButton</a>( this, "cancel button" );
     cancelPushButton-&gt;<a href="tqbutton.html#setText">setText</a>( "Cancel" );
     cancelPushButton-&gt;<a href="tqbutton.html#setAccel">setAccel</a>( Key_Escape );
-    buttonBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( cancelPushButton );
+    buttonBox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( cancelPushButton );
 
-    tableButtonBox-&gt;<a href="qboxlayout.html#addLayout">addLayout</a>( buttonBox );
+    tableButtonBox-&gt;<a href="tqboxlayout.html#addLayout">addLayout</a>( buttonBox );
 
     <a href="tqobject.html#connect">connect</a>( table, TQ_SIGNAL( <a href="tqtable.html#clicked">clicked</a>(int,int,int,const <a href="tqpoint.html">TQPoint</a>&amp;) ),
              this, TQ_SLOT( setColor(int,int) ) );

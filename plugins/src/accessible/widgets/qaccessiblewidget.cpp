@@ -13,7 +13,7 @@
 #include <tqlabel.h>
 #include <tqlcdnumber.h>
 #include <tqprogressbar.h>
-#include <ntqgroupbox.h>
+#include <tqgroupbox.h>
 #include <tqtoolbutton.h>
 #include <tqwhatsthis.h>
 #include <tqtooltip.h>

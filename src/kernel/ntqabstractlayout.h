@@ -47,7 +47,7 @@
 
 #ifndef QT_H
 #ifndef TQT_NO_COMPAT
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #endif
 #endif // QT_H
 

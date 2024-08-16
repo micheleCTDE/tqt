@@ -42,7 +42,7 @@
 #define TQBUTTONGROUP_H
 
 #ifndef QT_H
-#include "ntqgroupbox.h"
+#include "tqgroupbox.h"
 #endif // QT_H
 
 #ifndef TQT_NO_BUTTONGROUP

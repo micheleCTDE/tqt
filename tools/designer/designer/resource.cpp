@@ -61,7 +61,7 @@
 #include <tqheader.h>
 #include <tqiconview.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqlistbox.h>
 #include <tqlistview.h>
 #include <tqmenudata.h>

@@ -3,7 +3,7 @@
 #include <tqclipboard.h>
 #include <tqcombobox.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqpushbutton.h>
 #include <tqregexp.h>
 #include <tqstatusbar.h>

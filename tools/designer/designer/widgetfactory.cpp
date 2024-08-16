@@ -55,7 +55,7 @@
 #include <ntqfeatures.h>
 
 #include <tqpixmap.h>
-#include <ntqgroupbox.h>
+#include <tqgroupbox.h>
 #include <tqiconview.h>
 #ifndef TQT_NO_TABLE
 #include <tqtable.h>
@@ -69,7 +69,7 @@
 #include <tqmultilineedit.h>
 #include <tqtextedit.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqwidgetstack.h>
 #include <tqcombobox.h>
 #include <tqtabbar.h>

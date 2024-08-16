@@ -46,7 +46,7 @@
 #include "tqbitmap.h"
 #include "tqimage.h"
 #include "tqobjectlist.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqtextcodec.h"
 #include "tqdatetime.h"
 #include "ntqcursor.h"

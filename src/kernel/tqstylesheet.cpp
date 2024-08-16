@@ -43,7 +43,7 @@
 #ifndef TQT_NO_RICHTEXT
 
 #include "private/qrichtext_p.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqpainter.h"
 #include "ntqcleanuphandler.h"
 

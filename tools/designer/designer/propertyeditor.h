@@ -42,7 +42,7 @@
 #include <tqtabwidget.h>
 #include <ntqmodules.h>
 #include <tqptrlist.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqcheckbox.h>
 #include <tqcombobox.h>
 #include "hierarchyview.h"

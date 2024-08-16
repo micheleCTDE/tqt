@@ -60,7 +60,7 @@
 #include "tqtimer.h"
 #include "ntqapplication.h"
 #include "tqlistbox.h"
-#include "ntqvbox.h"
+#include "tqvbox.h"
 #include "ntqapplication.h"
 #include "tqclipboard.h"
 #include "tqcolordialog.h"

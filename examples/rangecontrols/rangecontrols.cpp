@@ -9,7 +9,7 @@
 
 #include "rangecontrols.h"
 
-#include <ntqhbox.h>
+#include <tqhbox.h>
 #include <tqlcdnumber.h>
 #include <tqspinbox.h>
 #include <tqlabel.h>

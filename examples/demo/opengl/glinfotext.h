@@ -1,4 +1,4 @@
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqtextview.h>
 #include <tqfont.h>
 #include "glinfo.h"

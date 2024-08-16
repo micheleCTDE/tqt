@@ -59,10 +59,10 @@ can put all kinds of TQt widgets (your own or standard TQt widgets) on
 top of the OpenGL image (widget), e.g. pushbuttons etc., and they can
 be moved, resized, or removed without destroying the OpenGL image.
 
-\i \e{Using with geometry management.} The QLayout classes don't permit
+\i \e{Using with geometry management.} The TQLayout classes don't permit
 putting one widget (the overlay) on top of another (the OpenGL
 widget); that would defy the whole purpose of the automatic layout.
-The solution is to add just one of them to the QLayout object. Have it
+The solution is to add just one of them to the TQLayout object. Have it
 keep a pointer to the other (i.e. the TQGLWidget knows about its
 overlay widget or vice versa). Implement the resizeEvent() method of
 the widget you put in the layout, and make it call setGeometry() on

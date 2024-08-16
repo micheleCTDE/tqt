@@ -7,7 +7,7 @@
 #include <ntqapplication.h>
 #include <tqpushbutton.h>
 #include <tqfont.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 
 int main( int argc, char **argv )
 {

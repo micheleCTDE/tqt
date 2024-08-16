@@ -55,7 +55,7 @@ optimized for very large contents.
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqpixmap-h.html">tqpixmap.h</a>&gt;
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
-#include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
+#include &lt;<a href="tqlayout-h.html">tqlayout.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqmultilineedit-h.html">tqmultilineedit.h</a>&gt;
 #include &lt;<a href="tqsizegrip-h.html">tqsizegrip.h</a>&gt;
@@ -341,11 +341,11 @@ public:
         setVPMenuItems();
         setFMenuItems();
 
-        <a href="qvboxlayout.html">TQVBoxLayout</a>* vbox = new <a href="qvboxlayout.html">TQVBoxLayout</a>(this);
-<a name="x631"></a>        vbox-&gt;<a href="ntqlayout.html#setMenuBar">setMenuBar</a>(menubar);
+        <a href="tqvboxlayout.html">TQVBoxLayout</a>* vbox = new <a href="tqvboxlayout.html">TQVBoxLayout</a>(this);
+<a name="x631"></a>        vbox-&gt;<a href="tqlayout.html#setMenuBar">setMenuBar</a>(menubar);
 <a name="x632"></a>        menubar-&gt;<a href="tqmenubar.html#setSeparator">setSeparator</a>(TQMenuBar::InWindowsStyle);
-        vbox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>(vp);
-<a name="x630"></a>        vbox-&gt;<a href="ntqlayout.html#activate">activate</a>();
+        vbox-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>(vp);
+<a name="x630"></a>        vbox-&gt;<a href="tqlayout.html#activate">activate</a>();
 
         corner = new <a href="tqsizegrip.html">TQSizeGrip</a>(this);
 <a name="x658"></a>        corner-&gt;<a href="tqwidget.html#hide">hide</a>();

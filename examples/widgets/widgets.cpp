@@ -9,7 +9,7 @@
 
 #include <ntqmessagebox.h>
 #include <tqpixmap.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <ntqapplication.h>
 
 // Standard TQt widgets
@@ -21,7 +21,7 @@
 #include <tqcheckbox.h>
 #include <tqcombobox.h>
 #include <tqframe.h>
-#include <ntqgroupbox.h>
+#include <tqgroupbox.h>
 #include <tqlabel.h>
 #include <tqlcdnumber.h>
 #include <tqmultilineedit.h>
@@ -35,7 +35,7 @@
 #include <tqstatusbar.h>
 #include <tqwhatsthis.h>
 #include <tqtoolbutton.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqtabbar.h>
 #include <tqtabwidget.h>
 #include <tqwidgetstack.h>

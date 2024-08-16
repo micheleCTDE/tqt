@@ -50,7 +50,7 @@
 #include "ntqdrawutil.h"
 #include "ntqapplication.h"
 #include "ntqguardedptr.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "ntqcleanuphandler.h"
 #include "../kernel/qinternal_p.h"
 #include "tqstyle.h"

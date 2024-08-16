@@ -33,8 +33,8 @@
 
 #include "dbconnectionsimpl.h"
 #include <tqptrlist.h>
-#include <ntqgroupbox.h>
-#include <ntqlayout.h>
+#include <tqgroupbox.h>
+#include <tqlayout.h>
 #include "project.h"
 #include <tqlistbox.h>
 #include <tqcombobox.h>

@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqpainter.h>
 
 #include "previewframe.h"

@@ -45,9 +45,9 @@
 #include <tqcombobox.h>
 #include <tqstrlist.h>
 #include <ntqmessagebox.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqlabel.h>
-#include <ntqgroupbox.h>
+#include <tqgroupbox.h>
 #include <tqheader.h>
 #include <tqcheckbox.h>
 

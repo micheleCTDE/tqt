@@ -9,7 +9,7 @@
 #include <tqslider.h>
 #include <tqlcdnumber.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 
 
 LCDRange::LCDRange( TQWidget *parent, const char *name )

@@ -46,7 +46,7 @@
 #include "tqsqleditorfactory.h"
 #include "tqsqlpropertymap.h"
 #include "ntqapplication.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqpainter.h"
 #include "tqpopupmenu.h"
 #include "tqvaluelist.h"

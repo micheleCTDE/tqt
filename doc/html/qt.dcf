@@ -393,35 +393,35 @@
     <section ref="tqbitval-members.html" title="List of All Member Functions"/>
     <section ref="tqbitarray-h.html" title="Header File"/>
 </section>
-<section ref="qboxlayout.html" title="QBoxLayout Class Reference">
-    <keyword ref="qboxlayout.html">QBoxLayout</keyword>
-    <keyword ref="qboxlayout.html#Direction">Direction</keyword>
-    <keyword ref="qboxlayout.html#addItem">addItem</keyword>
-    <keyword ref="qboxlayout.html#addLayout">addLayout</keyword>
-    <keyword ref="qboxlayout.html#addSpacing">addSpacing</keyword>
-    <keyword ref="qboxlayout.html#addStretch">addStretch</keyword>
-    <keyword ref="qboxlayout.html#addStrut">addStrut</keyword>
-    <keyword ref="qboxlayout.html#addWidget">addWidget</keyword>
-    <keyword ref="qboxlayout.html#direction">direction</keyword>
-    <keyword ref="qboxlayout.html#expanding">expanding</keyword>
-    <keyword ref="qboxlayout.html#findWidget">findWidget</keyword>
-    <keyword ref="qboxlayout.html#hasHeightForWidth">hasHeightForWidth</keyword>
-    <keyword ref="qboxlayout.html#heightForWidth">heightForWidth</keyword>
-    <keyword ref="qboxlayout.html#insertItem">insertItem</keyword>
-    <keyword ref="qboxlayout.html#insertLayout">insertLayout</keyword>
-    <keyword ref="qboxlayout.html#insertSpacing">insertSpacing</keyword>
-    <keyword ref="qboxlayout.html#insertStretch">insertStretch</keyword>
-    <keyword ref="qboxlayout.html#insertWidget">insertWidget</keyword>
-    <keyword ref="qboxlayout.html#invalidate">invalidate</keyword>
-    <keyword ref="qboxlayout.html#maximumSize">maximumSize</keyword>
-    <keyword ref="qboxlayout.html#minimumSize">minimumSize</keyword>
-    <keyword ref="qboxlayout.html#setDirection">setDirection</keyword>
-    <keyword ref="qboxlayout.html#setGeometry">setGeometry</keyword>
-    <keyword ref="qboxlayout.html#setStretchFactor">setStretchFactor</keyword>
-    <keyword ref="qboxlayout.html#sizeHint">sizeHint</keyword>
-    <keyword ref="qboxlayout.html#~QBoxLayout">~QBoxLayout</keyword>
-    <section ref="qboxlayout-members.html" title="List of All Member Functions"/>
-    <section ref="qlayout-h.html" title="Header File"/>
+<section ref="tqboxlayout.html" title="TQBoxLayout Class Reference">
+    <keyword ref="tqboxlayout.html">TQBoxLayout</keyword>
+    <keyword ref="tqboxlayout.html#Direction">Direction</keyword>
+    <keyword ref="tqboxlayout.html#addItem">addItem</keyword>
+    <keyword ref="tqboxlayout.html#addLayout">addLayout</keyword>
+    <keyword ref="tqboxlayout.html#addSpacing">addSpacing</keyword>
+    <keyword ref="tqboxlayout.html#addStretch">addStretch</keyword>
+    <keyword ref="tqboxlayout.html#addStrut">addStrut</keyword>
+    <keyword ref="tqboxlayout.html#addWidget">addWidget</keyword>
+    <keyword ref="tqboxlayout.html#direction">direction</keyword>
+    <keyword ref="tqboxlayout.html#expanding">expanding</keyword>
+    <keyword ref="tqboxlayout.html#findWidget">findWidget</keyword>
+    <keyword ref="tqboxlayout.html#hasHeightForWidth">hasHeightForWidth</keyword>
+    <keyword ref="tqboxlayout.html#heightForWidth">heightForWidth</keyword>
+    <keyword ref="tqboxlayout.html#insertItem">insertItem</keyword>
+    <keyword ref="tqboxlayout.html#insertLayout">insertLayout</keyword>
+    <keyword ref="tqboxlayout.html#insertSpacing">insertSpacing</keyword>
+    <keyword ref="tqboxlayout.html#insertStretch">insertStretch</keyword>
+    <keyword ref="tqboxlayout.html#insertWidget">insertWidget</keyword>
+    <keyword ref="tqboxlayout.html#invalidate">invalidate</keyword>
+    <keyword ref="tqboxlayout.html#maximumSize">maximumSize</keyword>
+    <keyword ref="tqboxlayout.html#minimumSize">minimumSize</keyword>
+    <keyword ref="tqboxlayout.html#setDirection">setDirection</keyword>
+    <keyword ref="tqboxlayout.html#setGeometry">setGeometry</keyword>
+    <keyword ref="tqboxlayout.html#setStretchFactor">setStretchFactor</keyword>
+    <keyword ref="tqboxlayout.html#sizeHint">sizeHint</keyword>
+    <keyword ref="tqboxlayout.html#~TQBoxLayout">~TQBoxLayout</keyword>
+    <section ref="tqboxlayout-members.html" title="List of All Member Functions"/>
+    <section ref="tqlayout-h.html" title="Header File"/>
 </section>
 <section ref="tqbrush.html" title="TQBrush Class Reference">
     <keyword ref="tqbrush.html">TQBrush</keyword>
@@ -2712,14 +2712,14 @@
     <section ref="tqgl-members.html" title="List of All Member Functions"/>
     <section ref="tqgl-h.html" title="Header File"/>
 </section>
-<section ref="qglayoutiterator.html" title="QGLayoutIterator Class Reference">
-    <keyword ref="qglayoutiterator.html">QGLayoutIterator</keyword>
-    <keyword ref="qglayoutiterator.html#current">current</keyword>
-    <keyword ref="qglayoutiterator.html#next">next</keyword>
-    <keyword ref="qglayoutiterator.html#takeCurrent">takeCurrent</keyword>
-    <keyword ref="qglayoutiterator.html#~QGLayoutIterator">~QGLayoutIterator</keyword>
-    <section ref="qglayoutiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qlayout-h.html" title="Header File"/>
+<section ref="tqglayoutiterator.html" title="TQGLayoutIterator Class Reference">
+    <keyword ref="tqglayoutiterator.html">TQGLayoutIterator</keyword>
+    <keyword ref="tqglayoutiterator.html#current">current</keyword>
+    <keyword ref="tqglayoutiterator.html#next">next</keyword>
+    <keyword ref="tqglayoutiterator.html#takeCurrent">takeCurrent</keyword>
+    <keyword ref="tqglayoutiterator.html#~TQGLayoutIterator">~TQGLayoutIterator</keyword>
+    <section ref="tqglayoutiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqlayout-h.html" title="Header File"/>
 </section>
 <section ref="tqglcolormap.html" title="TQGLColormap Class Reference">
     <keyword ref="tqglcolormap.html">TQGLColormap</keyword>
@@ -2879,7 +2879,7 @@
     <keyword ref="tqgridlayout.html#sizeHint">sizeHint</keyword>
     <keyword ref="tqgridlayout.html#~TQGridLayout">~TQGridLayout</keyword>
     <section ref="tqgridlayout-members.html" title="List of All Member Functions"/>
-    <section ref="qlayout-h.html" title="Header File"/>
+    <section ref="tqlayout-h.html" title="Header File"/>
 </section>
 <section ref="tqgridview.html" title="TQGridView Class Reference">
     <keyword ref="tqgridview.html">TQGridView</keyword>
@@ -2910,39 +2910,39 @@
     <section ref="tqgridview-members.html" title="List of All Member Functions"/>
     <section ref="tqgridview-h.html" title="Header File"/>
 </section>
-<section ref="ntqgroupbox.html" title="QGroupBox Class Reference">
-    <keyword ref="ntqgroupbox.html">QGroupBox</keyword>
-    <keyword ref="ntqgroupbox.html#addSpace">addSpace</keyword>
-    <keyword ref="ntqgroupbox.html#alignment">alignment</keyword>
-    <keyword ref="ntqgroupbox.html#alignment-prop">alignment</keyword>
-    <keyword ref="ntqgroupbox.html#checkable-prop">checkable</keyword>
-    <keyword ref="ntqgroupbox.html#checked-prop">checked</keyword>
-    <keyword ref="ntqgroupbox.html#columns">columns</keyword>
-    <keyword ref="ntqgroupbox.html#columns-prop">columns</keyword>
-    <keyword ref="ntqgroupbox.html#flat-prop">flat</keyword>
-    <keyword ref="ntqgroupbox.html#insideMargin">insideMargin</keyword>
-    <keyword ref="ntqgroupbox.html#insideSpacing">insideSpacing</keyword>
-    <keyword ref="ntqgroupbox.html#isCheckable">isCheckable</keyword>
-    <keyword ref="ntqgroupbox.html#isChecked">isChecked</keyword>
-    <keyword ref="ntqgroupbox.html#isFlat">isFlat</keyword>
-    <keyword ref="ntqgroupbox.html#orientation">orientation</keyword>
-    <keyword ref="ntqgroupbox.html#orientation-prop">orientation</keyword>
-    <keyword ref="ntqgroupbox.html#setAlignment">setAlignment</keyword>
-    <keyword ref="ntqgroupbox.html#setCheckable">setCheckable</keyword>
-    <keyword ref="ntqgroupbox.html#setChecked">setChecked</keyword>
-    <keyword ref="ntqgroupbox.html#setColumnLayout">setColumnLayout</keyword>
-    <keyword ref="ntqgroupbox.html#setColumns">setColumns</keyword>
-    <keyword ref="ntqgroupbox.html#setFlat">setFlat</keyword>
-    <keyword ref="ntqgroupbox.html#setInsideMargin">setInsideMargin</keyword>
-    <keyword ref="ntqgroupbox.html#setInsideSpacing">setInsideSpacing</keyword>
-    <keyword ref="ntqgroupbox.html#setOrientation">setOrientation</keyword>
-    <keyword ref="ntqgroupbox.html#setTitle">setTitle</keyword>
-    <keyword ref="ntqgroupbox.html#title">title</keyword>
-    <keyword ref="ntqgroupbox.html#title-prop">title</keyword>
-    <keyword ref="ntqgroupbox.html#toggled">toggled</keyword>
-    <keyword ref="ntqgroupbox.html#~QGroupBox">~QGroupBox</keyword>
-    <section ref="qgroupbox-members.html" title="List of All Member Functions"/>
-    <section ref="qgroupbox-h.html" title="Header File"/>
+<section ref="tqgroupbox.html" title="TQGroupBox Class Reference">
+    <keyword ref="tqgroupbox.html">TQGroupBox</keyword>
+    <keyword ref="tqgroupbox.html#addSpace">addSpace</keyword>
+    <keyword ref="tqgroupbox.html#alignment">alignment</keyword>
+    <keyword ref="tqgroupbox.html#alignment-prop">alignment</keyword>
+    <keyword ref="tqgroupbox.html#checkable-prop">checkable</keyword>
+    <keyword ref="tqgroupbox.html#checked-prop">checked</keyword>
+    <keyword ref="tqgroupbox.html#columns">columns</keyword>
+    <keyword ref="tqgroupbox.html#columns-prop">columns</keyword>
+    <keyword ref="tqgroupbox.html#flat-prop">flat</keyword>
+    <keyword ref="tqgroupbox.html#insideMargin">insideMargin</keyword>
+    <keyword ref="tqgroupbox.html#insideSpacing">insideSpacing</keyword>
+    <keyword ref="tqgroupbox.html#isCheckable">isCheckable</keyword>
+    <keyword ref="tqgroupbox.html#isChecked">isChecked</keyword>
+    <keyword ref="tqgroupbox.html#isFlat">isFlat</keyword>
+    <keyword ref="tqgroupbox.html#orientation">orientation</keyword>
+    <keyword ref="tqgroupbox.html#orientation-prop">orientation</keyword>
+    <keyword ref="tqgroupbox.html#setAlignment">setAlignment</keyword>
+    <keyword ref="tqgroupbox.html#setCheckable">setCheckable</keyword>
+    <keyword ref="tqgroupbox.html#setChecked">setChecked</keyword>
+    <keyword ref="tqgroupbox.html#setColumnLayout">setColumnLayout</keyword>
+    <keyword ref="tqgroupbox.html#setColumns">setColumns</keyword>
+    <keyword ref="tqgroupbox.html#setFlat">setFlat</keyword>
+    <keyword ref="tqgroupbox.html#setInsideMargin">setInsideMargin</keyword>
+    <keyword ref="tqgroupbox.html#setInsideSpacing">setInsideSpacing</keyword>
+    <keyword ref="tqgroupbox.html#setOrientation">setOrientation</keyword>
+    <keyword ref="tqgroupbox.html#setTitle">setTitle</keyword>
+    <keyword ref="tqgroupbox.html#title">title</keyword>
+    <keyword ref="tqgroupbox.html#title-prop">title</keyword>
+    <keyword ref="tqgroupbox.html#toggled">toggled</keyword>
+    <keyword ref="tqgroupbox.html#~TQGroupBox">~TQGroupBox</keyword>
+    <section ref="tqgroupbox-members.html" title="List of All Member Functions"/>
+    <section ref="tqgroupbox-h.html" title="Header File"/>
 </section>
 <section ref="ntqguardedptr.html" title="QGuardedPtr Class Reference">
     <keyword ref="ntqguardedptr.html">QGuardedPtr</keyword>
@@ -2957,24 +2957,24 @@
     <section ref="qguardedptr-members.html" title="List of All Member Functions"/>
     <section ref="qguardedptr-h.html" title="Header File"/>
 </section>
-<section ref="ntqhbox.html" title="QHBox Class Reference">
-    <keyword ref="ntqhbox.html">QHBox</keyword>
-    <keyword ref="ntqhbox.html#setSpacing">setSpacing</keyword>
-    <keyword ref="ntqhbox.html#setStretchFactor">setStretchFactor</keyword>
-    <section ref="qhbox-members.html" title="List of All Member Functions"/>
-    <section ref="qhbox-h.html" title="Header File"/>
+<section ref="tqhbox.html" title="TQHBox Class Reference">
+    <keyword ref="tqhbox.html">TQHBox</keyword>
+    <keyword ref="tqhbox.html#setSpacing">setSpacing</keyword>
+    <keyword ref="tqhbox.html#setStretchFactor">setStretchFactor</keyword>
+    <section ref="tqhbox-members.html" title="List of All Member Functions"/>
+    <section ref="tqhbox-h.html" title="Header File"/>
 </section>
-<section ref="qhboxlayout.html" title="QHBoxLayout Class Reference">
-    <keyword ref="qhboxlayout.html">QHBoxLayout</keyword>
-    <keyword ref="qhboxlayout.html#~QHBoxLayout">~QHBoxLayout</keyword>
-    <section ref="qhboxlayout-members.html" title="List of All Member Functions"/>
-    <section ref="qlayout-h.html" title="Header File"/>
+<section ref="tqhboxlayout.html" title="TQHBoxLayout Class Reference">
+    <keyword ref="tqhboxlayout.html">TQHBoxLayout</keyword>
+    <keyword ref="tqhboxlayout.html#~TQHBoxLayout">~TQHBoxLayout</keyword>
+    <section ref="tqhboxlayout-members.html" title="List of All Member Functions"/>
+    <section ref="tqlayout-h.html" title="Header File"/>
 </section>
-<section ref="ntqhbuttongroup.html" title="QHButtonGroup Class Reference">
-    <keyword ref="ntqhbuttongroup.html">QHButtonGroup</keyword>
-    <keyword ref="ntqhbuttongroup.html#~QHButtonGroup">~QHButtonGroup</keyword>
-    <section ref="qhbuttongroup-members.html" title="List of All Member Functions"/>
-    <section ref="qhbuttongroup-h.html" title="Header File"/>
+<section ref="tqhbuttongroup.html" title="TQHButtonGroup Class Reference">
+    <keyword ref="tqhbuttongroup.html">TQHButtonGroup</keyword>
+    <keyword ref="tqhbuttongroup.html#~TQHButtonGroup">~TQHButtonGroup</keyword>
+    <section ref="tqhbuttongroup-members.html" title="List of All Member Functions"/>
+    <section ref="tqhbuttongroup-h.html" title="Header File"/>
 </section>
 <section ref="tqheader.html" title="TQHeader Class Reference">
     <keyword ref="tqheader.html">TQHeader</keyword>
@@ -3039,11 +3039,11 @@
     <section ref="tqhebrewcodec-members.html" title="List of All Member Functions"/>
     <section ref="tqhebrewcodec-h.html" title="Header File"/>
 </section>
-<section ref="ntqhgroupbox.html" title="QHGroupBox Class Reference">
-    <keyword ref="ntqhgroupbox.html">QHGroupBox</keyword>
-    <keyword ref="ntqhgroupbox.html#~QHGroupBox">~QHGroupBox</keyword>
-    <section ref="qhgroupbox-members.html" title="List of All Member Functions"/>
-    <section ref="qhgroupbox-h.html" title="Header File"/>
+<section ref="tqhgroupbox.html" title="TQHGroupBox Class Reference">
+    <keyword ref="tqhgroupbox.html">TQHGroupBox</keyword>
+    <keyword ref="tqhgroupbox.html#~TQHGroupBox">~TQHGroupBox</keyword>
+    <section ref="tqhgroupbox-members.html" title="List of All Member Functions"/>
+    <section ref="tqhgroupbox-h.html" title="Header File"/>
 </section>
 <section ref="qhideevent.html" title="QHideEvent Class Reference">
     <keyword ref="qhideevent.html">QHideEvent</keyword>
@@ -3780,79 +3780,79 @@
     <section ref="tqlabel-members.html" title="List of All Member Functions"/>
     <section ref="tqlabel-h.html" title="Header File"/>
 </section>
-<section ref="ntqlayout.html" title="QLayout Class Reference">
-    <keyword ref="ntqlayout.html">QLayout</keyword>
-    <keyword ref="ntqlayout.html#ResizeMode">ResizeMode</keyword>
-    <keyword ref="ntqlayout.html#activate">activate</keyword>
-    <keyword ref="ntqlayout.html#add">add</keyword>
-    <keyword ref="ntqlayout.html#addChildLayout">addChildLayout</keyword>
-    <keyword ref="ntqlayout.html#addItem">addItem</keyword>
-    <keyword ref="ntqlayout.html#alignmentRect">alignmentRect</keyword>
-    <keyword ref="ntqlayout.html#autoAdd">autoAdd</keyword>
-    <keyword ref="ntqlayout.html#deleteAllItems">deleteAllItems</keyword>
-    <keyword ref="ntqlayout.html#expanding">expanding</keyword>
-    <keyword ref="ntqlayout.html#invalidate">invalidate</keyword>
-    <keyword ref="ntqlayout.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqlayout.html#isEnabled">isEnabled</keyword>
-    <keyword ref="ntqlayout.html#isTopLevel">isTopLevel</keyword>
-    <keyword ref="ntqlayout.html#iterator">iterator</keyword>
-    <keyword ref="ntqlayout.html#mainWidget">mainWidget</keyword>
-    <keyword ref="ntqlayout.html#margin">margin</keyword>
-    <keyword ref="ntqlayout.html#margin-prop">margin</keyword>
-    <keyword ref="ntqlayout.html#maximumSize">maximumSize</keyword>
-    <keyword ref="ntqlayout.html#menuBar">menuBar</keyword>
-    <keyword ref="ntqlayout.html#minimumSize">minimumSize</keyword>
-    <keyword ref="ntqlayout.html#remove">remove</keyword>
-    <keyword ref="ntqlayout.html#removeItem">removeItem</keyword>
-    <keyword ref="ntqlayout.html#resizeMode">resizeMode</keyword>
-    <keyword ref="ntqlayout.html#resizeMode-prop">resizeMode</keyword>
-    <keyword ref="ntqlayout.html#setAutoAdd">setAutoAdd</keyword>
-    <keyword ref="ntqlayout.html#setEnabled">setEnabled</keyword>
-    <keyword ref="ntqlayout.html#setGeometry">setGeometry</keyword>
-    <keyword ref="ntqlayout.html#setMargin">setMargin</keyword>
-    <keyword ref="ntqlayout.html#setMenuBar">setMenuBar</keyword>
-    <keyword ref="ntqlayout.html#setResizeMode">setResizeMode</keyword>
-    <keyword ref="ntqlayout.html#setSpacing">setSpacing</keyword>
-    <keyword ref="ntqlayout.html#setSupportsMargin">setSupportsMargin</keyword>
-    <keyword ref="ntqlayout.html#setWidgetLayout">setWidgetLayout</keyword>
-    <keyword ref="ntqlayout.html#spacing">spacing</keyword>
-    <keyword ref="ntqlayout.html#spacing-prop">spacing</keyword>
-    <keyword ref="ntqlayout.html#supportsMargin">supportsMargin</keyword>
-    <section ref="qlayout-members.html" title="List of All Member Functions"/>
-    <section ref="qlayout-h.html" title="Header File"/>
+<section ref="tqlayout.html" title="TQLayout Class Reference">
+    <keyword ref="tqlayout.html">TQLayout</keyword>
+    <keyword ref="tqlayout.html#ResizeMode">ResizeMode</keyword>
+    <keyword ref="tqlayout.html#activate">activate</keyword>
+    <keyword ref="tqlayout.html#add">add</keyword>
+    <keyword ref="tqlayout.html#addChildLayout">addChildLayout</keyword>
+    <keyword ref="tqlayout.html#addItem">addItem</keyword>
+    <keyword ref="tqlayout.html#alignmentRect">alignmentRect</keyword>
+    <keyword ref="tqlayout.html#autoAdd">autoAdd</keyword>
+    <keyword ref="tqlayout.html#deleteAllItems">deleteAllItems</keyword>
+    <keyword ref="tqlayout.html#expanding">expanding</keyword>
+    <keyword ref="tqlayout.html#invalidate">invalidate</keyword>
+    <keyword ref="tqlayout.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqlayout.html#isEnabled">isEnabled</keyword>
+    <keyword ref="tqlayout.html#isTopLevel">isTopLevel</keyword>
+    <keyword ref="tqlayout.html#iterator">iterator</keyword>
+    <keyword ref="tqlayout.html#mainWidget">mainWidget</keyword>
+    <keyword ref="tqlayout.html#margin">margin</keyword>
+    <keyword ref="tqlayout.html#margin-prop">margin</keyword>
+    <keyword ref="tqlayout.html#maximumSize">maximumSize</keyword>
+    <keyword ref="tqlayout.html#menuBar">menuBar</keyword>
+    <keyword ref="tqlayout.html#minimumSize">minimumSize</keyword>
+    <keyword ref="tqlayout.html#remove">remove</keyword>
+    <keyword ref="tqlayout.html#removeItem">removeItem</keyword>
+    <keyword ref="tqlayout.html#resizeMode">resizeMode</keyword>
+    <keyword ref="tqlayout.html#resizeMode-prop">resizeMode</keyword>
+    <keyword ref="tqlayout.html#setAutoAdd">setAutoAdd</keyword>
+    <keyword ref="tqlayout.html#setEnabled">setEnabled</keyword>
+    <keyword ref="tqlayout.html#setGeometry">setGeometry</keyword>
+    <keyword ref="tqlayout.html#setMargin">setMargin</keyword>
+    <keyword ref="tqlayout.html#setMenuBar">setMenuBar</keyword>
+    <keyword ref="tqlayout.html#setResizeMode">setResizeMode</keyword>
+    <keyword ref="tqlayout.html#setSpacing">setSpacing</keyword>
+    <keyword ref="tqlayout.html#setSupportsMargin">setSupportsMargin</keyword>
+    <keyword ref="tqlayout.html#setWidgetLayout">setWidgetLayout</keyword>
+    <keyword ref="tqlayout.html#spacing">spacing</keyword>
+    <keyword ref="tqlayout.html#spacing-prop">spacing</keyword>
+    <keyword ref="tqlayout.html#supportsMargin">supportsMargin</keyword>
+    <section ref="tqlayout-members.html" title="List of All Member Functions"/>
+    <section ref="tqlayout-h.html" title="Header File"/>
 </section>
-<section ref="qlayoutitem.html" title="QLayoutItem Class Reference">
-    <keyword ref="qlayoutitem.html">QLayoutItem</keyword>
-    <keyword ref="qlayoutitem.html#alignment">alignment</keyword>
-    <keyword ref="qlayoutitem.html#expanding">expanding</keyword>
-    <keyword ref="qlayoutitem.html#geometry">geometry</keyword>
-    <keyword ref="qlayoutitem.html#hasHeightForWidth">hasHeightForWidth</keyword>
-    <keyword ref="qlayoutitem.html#heightForWidth">heightForWidth</keyword>
-    <keyword ref="qlayoutitem.html#invalidate">invalidate</keyword>
-    <keyword ref="qlayoutitem.html#isEmpty">isEmpty</keyword>
-    <keyword ref="qlayoutitem.html#iterator">iterator</keyword>
-    <keyword ref="qlayoutitem.html#layout">layout</keyword>
-    <keyword ref="qlayoutitem.html#maximumSize">maximumSize</keyword>
-    <keyword ref="qlayoutitem.html#minimumSize">minimumSize</keyword>
-    <keyword ref="qlayoutitem.html#setAlignment">setAlignment</keyword>
-    <keyword ref="qlayoutitem.html#setGeometry">setGeometry</keyword>
-    <keyword ref="qlayoutitem.html#sizeHint">sizeHint</keyword>
-    <keyword ref="qlayoutitem.html#spacerItem">spacerItem</keyword>
-    <keyword ref="qlayoutitem.html#widget">widget</keyword>
-    <keyword ref="qlayoutitem.html#~QLayoutItem">~QLayoutItem</keyword>
-    <section ref="qlayoutitem-members.html" title="List of All Member Functions"/>
-    <section ref="qlayout-h.html" title="Header File"/>
+<section ref="tqlayoutitem.html" title="TQLayoutItem Class Reference">
+    <keyword ref="tqlayoutitem.html">TQLayoutItem</keyword>
+    <keyword ref="tqlayoutitem.html#alignment">alignment</keyword>
+    <keyword ref="tqlayoutitem.html#expanding">expanding</keyword>
+    <keyword ref="tqlayoutitem.html#geometry">geometry</keyword>
+    <keyword ref="tqlayoutitem.html#hasHeightForWidth">hasHeightForWidth</keyword>
+    <keyword ref="tqlayoutitem.html#heightForWidth">heightForWidth</keyword>
+    <keyword ref="tqlayoutitem.html#invalidate">invalidate</keyword>
+    <keyword ref="tqlayoutitem.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqlayoutitem.html#iterator">iterator</keyword>
+    <keyword ref="tqlayoutitem.html#layout">layout</keyword>
+    <keyword ref="tqlayoutitem.html#maximumSize">maximumSize</keyword>
+    <keyword ref="tqlayoutitem.html#minimumSize">minimumSize</keyword>
+    <keyword ref="tqlayoutitem.html#setAlignment">setAlignment</keyword>
+    <keyword ref="tqlayoutitem.html#setGeometry">setGeometry</keyword>
+    <keyword ref="tqlayoutitem.html#sizeHint">sizeHint</keyword>
+    <keyword ref="tqlayoutitem.html#spacerItem">spacerItem</keyword>
+    <keyword ref="tqlayoutitem.html#widget">widget</keyword>
+    <keyword ref="tqlayoutitem.html#~TQLayoutItem">~TQLayoutItem</keyword>
+    <section ref="tqlayoutitem-members.html" title="List of All Member Functions"/>
+    <section ref="tqlayout-h.html" title="Header File"/>
 </section>
-<section ref="qlayoutiterator.html" title="QLayoutIterator Class Reference">
-    <keyword ref="qlayoutiterator.html">QLayoutIterator</keyword>
-    <keyword ref="qlayoutiterator.html#current">current</keyword>
-    <keyword ref="qlayoutiterator.html#deleteCurrent">deleteCurrent</keyword>
-    <keyword ref="qlayoutiterator.html#operator++">operator++</keyword>
-    <keyword ref="qlayoutiterator.html#operator-eq">operator=</keyword>
-    <keyword ref="qlayoutiterator.html#takeCurrent">takeCurrent</keyword>
-    <keyword ref="qlayoutiterator.html#~QLayoutIterator">~QLayoutIterator</keyword>
-    <section ref="qlayoutiterator-members.html" title="List of All Member Functions"/>
-    <section ref="qlayout-h.html" title="Header File"/>
+<section ref="tqlayoutiterator.html" title="TQLayoutIterator Class Reference">
+    <keyword ref="tqlayoutiterator.html">TQLayoutIterator</keyword>
+    <keyword ref="tqlayoutiterator.html#current">current</keyword>
+    <keyword ref="tqlayoutiterator.html#deleteCurrent">deleteCurrent</keyword>
+    <keyword ref="tqlayoutiterator.html#operator++">operator++</keyword>
+    <keyword ref="tqlayoutiterator.html#operator-eq">operator=</keyword>
+    <keyword ref="tqlayoutiterator.html#takeCurrent">takeCurrent</keyword>
+    <keyword ref="tqlayoutiterator.html#~TQLayoutIterator">~TQLayoutIterator</keyword>
+    <section ref="tqlayoutiterator-members.html" title="List of All Member Functions"/>
+    <section ref="tqlayout-h.html" title="Header File"/>
 </section>
 <section ref="tqlcdnumber.html" title="TQLCDNumber Class Reference">
     <keyword ref="tqlcdnumber.html">TQLCDNumber</keyword>
@@ -6455,17 +6455,17 @@
     <section ref="qsound-members.html" title="List of All Member Functions"/>
     <section ref="qsound-h.html" title="Header File"/>
 </section>
-<section ref="qspaceritem.html" title="QSpacerItem Class Reference">
-    <keyword ref="qspaceritem.html">QSpacerItem</keyword>
-    <keyword ref="qspaceritem.html#changeSize">changeSize</keyword>
-    <keyword ref="qspaceritem.html#expanding">expanding</keyword>
-    <keyword ref="qspaceritem.html#isEmpty">isEmpty</keyword>
-    <keyword ref="qspaceritem.html#maximumSize">maximumSize</keyword>
-    <keyword ref="qspaceritem.html#minimumSize">minimumSize</keyword>
-    <keyword ref="qspaceritem.html#setGeometry">setGeometry</keyword>
-    <keyword ref="qspaceritem.html#sizeHint">sizeHint</keyword>
-    <section ref="qspaceritem-members.html" title="List of All Member Functions"/>
-    <section ref="qlayout-h.html" title="Header File"/>
+<section ref="tqspaceritem.html" title="TQSpacerItem Class Reference">
+    <keyword ref="tqspaceritem.html">TQSpacerItem</keyword>
+    <keyword ref="tqspaceritem.html#changeSize">changeSize</keyword>
+    <keyword ref="tqspaceritem.html#expanding">expanding</keyword>
+    <keyword ref="tqspaceritem.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqspaceritem.html#maximumSize">maximumSize</keyword>
+    <keyword ref="tqspaceritem.html#minimumSize">minimumSize</keyword>
+    <keyword ref="tqspaceritem.html#setGeometry">setGeometry</keyword>
+    <keyword ref="tqspaceritem.html#sizeHint">sizeHint</keyword>
+    <section ref="tqspaceritem-members.html" title="List of All Member Functions"/>
+    <section ref="tqlayout-h.html" title="Header File"/>
 </section>
 <section ref="tqspinbox.html" title="TQSpinBox Class Reference">
     <keyword ref="tqspinbox.html">TQSpinBox</keyword>
@@ -8555,28 +8555,28 @@
     <section ref="qvariant-members.html" title="List of All Member Functions"/>
     <section ref="qvariant-h.html" title="Header File"/>
 </section>
-<section ref="ntqvbox.html" title="QVBox Class Reference">
-    <keyword ref="ntqvbox.html">QVBox</keyword>
-    <section ref="qvbox-members.html" title="List of All Member Functions"/>
-    <section ref="qvbox-h.html" title="Header File"/>
+<section ref="tqvbox.html" title="TQVBox Class Reference">
+    <keyword ref="tqvbox.html">TQVBox</keyword>
+    <section ref="tqvbox-members.html" title="List of All Member Functions"/>
+    <section ref="tqvbox-h.html" title="Header File"/>
 </section>
-<section ref="qvboxlayout.html" title="QVBoxLayout Class Reference">
-    <keyword ref="qvboxlayout.html">QVBoxLayout</keyword>
-    <keyword ref="qvboxlayout.html#~QVBoxLayout">~QVBoxLayout</keyword>
-    <section ref="qvboxlayout-members.html" title="List of All Member Functions"/>
-    <section ref="qlayout-h.html" title="Header File"/>
+<section ref="tqvboxlayout.html" title="TQVBoxLayout Class Reference">
+    <keyword ref="tqvboxlayout.html">TQVBoxLayout</keyword>
+    <keyword ref="tqvboxlayout.html#~TQVBoxLayout">~TQVBoxLayout</keyword>
+    <section ref="tqvboxlayout-members.html" title="List of All Member Functions"/>
+    <section ref="tqlayout-h.html" title="Header File"/>
 </section>
-<section ref="ntqvbuttongroup.html" title="QVButtonGroup Class Reference">
-    <keyword ref="ntqvbuttongroup.html">QVButtonGroup</keyword>
-    <keyword ref="ntqvbuttongroup.html#~QVButtonGroup">~QVButtonGroup</keyword>
-    <section ref="qvbuttongroup-members.html" title="List of All Member Functions"/>
-    <section ref="qvbuttongroup-h.html" title="Header File"/>
+<section ref="tqvbuttongroup.html" title="TQVButtonGroup Class Reference">
+    <keyword ref="tqvbuttongroup.html">TQVButtonGroup</keyword>
+    <keyword ref="tqvbuttongroup.html#~TQVButtonGroup">~TQVButtonGroup</keyword>
+    <section ref="tqvbuttongroup-members.html" title="List of All Member Functions"/>
+    <section ref="tqvbuttongroup-h.html" title="Header File"/>
 </section>
-<section ref="ntqvgroupbox.html" title="QVGroupBox Class Reference">
-    <keyword ref="ntqvgroupbox.html">QVGroupBox</keyword>
-    <keyword ref="ntqvgroupbox.html#~QVGroupBox">~QVGroupBox</keyword>
-    <section ref="qvgroupbox-members.html" title="List of All Member Functions"/>
-    <section ref="qvgroupbox-h.html" title="Header File"/>
+<section ref="tqvgroupbox.html" title="TQVGroupBox Class Reference">
+    <keyword ref="tqvgroupbox.html">TQVGroupBox</keyword>
+    <keyword ref="tqvgroupbox.html#~TQVGroupBox">~TQVGroupBox</keyword>
+    <section ref="tqvgroupbox-members.html" title="List of All Member Functions"/>
+    <section ref="tqvgroupbox-h.html" title="Header File"/>
 </section>
 <section ref="tqwaitcondition.html" title="TQWaitCondition Class Reference">
     <keyword ref="tqwaitcondition.html">TQWaitCondition</keyword>
@@ -8930,7 +8930,7 @@
     <keyword ref="tqwidgetitem.html#sizeHint">sizeHint</keyword>
     <keyword ref="tqwidgetitem.html#widget">widget</keyword>
     <section ref="tqwidgetitem-members.html" title="List of All Member Functions"/>
-    <section ref="qlayout-h.html" title="Header File"/>
+    <section ref="tqlayout-h.html" title="Header File"/>
 </section>
 <section ref="tqwidgetplugin.html" title="TQWidgetPlugin Class Reference">
     <keyword ref="tqwidgetplugin.html">TQWidgetPlugin</keyword>

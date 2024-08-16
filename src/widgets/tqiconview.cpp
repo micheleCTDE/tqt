@@ -62,7 +62,7 @@
 #include "tqtextedit.h"
 #include "tqmemarray.h"
 #include "tqptrlist.h"
-#include "ntqvbox.h"
+#include "tqvbox.h"
 #include "tqtooltip.h"
 #include "tqbitmap.h"
 #include "tqpixmapcache.h"

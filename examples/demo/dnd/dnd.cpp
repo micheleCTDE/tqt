@@ -1,6 +1,6 @@
 #include <tqiconview.h>
 #include <tqdragobject.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqmultilineedit.h>
 
 #include "dnd.h"

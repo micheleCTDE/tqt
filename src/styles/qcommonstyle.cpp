@@ -60,7 +60,7 @@
 #include "tqheader.h"
 #include "tqspinbox.h"
 #include "ntqrangecontrol.h"
-#include "ntqgroupbox.h"
+#include "tqgroupbox.h"
 #include "tqslider.h"
 #include "tqlistview.h"
 #include "tqcheckbox.h"

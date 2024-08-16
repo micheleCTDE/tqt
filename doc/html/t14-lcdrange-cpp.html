@@ -43,7 +43,7 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="tqslider-h.html">tqslider.h</a>&gt;
 #include &lt;<a href="tqlcdnumber-h.html">tqlcdnumber.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
-#include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
+#include &lt;<a href="tqlayout-h.html">tqlayout.h</a>&gt;
 
 
 <a name="f114"></a>LCDRange::LCDRange( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
@@ -78,10 +78,10 @@ void <a name="f115"></a>LCDRange::init()
 
     <a href="tqwidget.html#setFocusProxy">setFocusProxy</a>( slider );
 
-    <a href="qvboxlayout.html">TQVBoxLayout</a> * l = new <a href="qvboxlayout.html">TQVBoxLayout</a>( this );
-    l-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( lcd, 1 );
-    l-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( slider );
-    l-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( label );
+    <a href="tqvboxlayout.html">TQVBoxLayout</a> * l = new <a href="tqvboxlayout.html">TQVBoxLayout</a>( this );
+    l-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( lcd, 1 );
+    l-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( slider );
+    l-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( label );
 }
 
 

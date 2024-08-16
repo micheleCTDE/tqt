@@ -9,8 +9,8 @@
 
 #include <tqsocket.h>
 #include <ntqapplication.h>
-#include <ntqvbox.h>
-#include <ntqhbox.h>
+#include <tqvbox.h>
+#include <tqhbox.h>
 #include <tqtextview.h>
 #include <tqlineedit.h>
 #include <tqlabel.h>

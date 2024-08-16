@@ -6,7 +6,7 @@
 //	--- toplevel.cpp ---
 #include <ntqaccel.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqlcdnumber.h>
 #include <tqpushbutton.h>
 

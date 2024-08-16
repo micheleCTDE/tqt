@@ -13,8 +13,8 @@
 #include <tqlistbox.h>
 #include <tqcombobox.h>
 #include <tqlabel.h>
-#include <ntqhbox.h>
-#include <ntqvbox.h>
+#include <tqhbox.h>
+#include <tqvbox.h>
 #include <ntqaccel.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>

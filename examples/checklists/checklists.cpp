@@ -10,12 +10,12 @@
 #include "checklists.h"
 
 #include <tqlistview.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqlabel.h>
 #include <tqvaluelist.h>
 #include <tqstring.h>
 #include <tqpushbutton.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 
 /*
  * Constructor

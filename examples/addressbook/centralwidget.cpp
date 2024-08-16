@@ -11,7 +11,7 @@
 
 #include <tqtabwidget.h>
 #include <tqlistview.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqwidget.h>
 #include <tqlabel.h>
 #include <tqpushbutton.h>

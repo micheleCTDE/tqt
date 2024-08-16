@@ -42,7 +42,7 @@
 #include <tqpushbutton.h>
 #include <tqlistbox.h>
 #include <tqpainter.h>
-#include <ntqgroupbox.h>
+#include <tqgroupbox.h>
 
 /*!
     Class used by PaletteEditor for bold combobox items

@@ -177,7 +177,7 @@ large child in the TQScrollView. The child should be a child of the
 <a href="#viewport">viewport</a>() of the scrollview and be added with addChild():
 <pre>
         TQScrollView* sv = new TQScrollView(...);
-        <a href="ntqvbox.html">TQVBox</a>* big_box = new <a href="ntqvbox.html">TQVBox</a>(sv-&gt;<a href="#viewport">viewport</a>());
+        <a href="tqvbox.html">TQVBox</a>* big_box = new <a href="tqvbox.html">TQVBox</a>(sv-&gt;<a href="#viewport">viewport</a>());
         sv-&gt;<a href="#addChild">addChild</a>(big_box);
     </pre>
  
@@ -192,7 +192,7 @@ in the scrollview as you would with any widget:
  
 <p> Here the TQScrollView has four children: the viewport(), the
 <a href="#verticalScrollBar">verticalScrollBar</a>(), the <a href="#horizontalScrollBar">horizontalScrollBar</a>() and a small
-<a href="#cornerWidget">cornerWidget</a>(). The <a href="#viewport">viewport</a>() has one child: the big <a href="ntqvbox.html">TQVBox</a>. The
+<a href="#cornerWidget">cornerWidget</a>(). The <a href="#viewport">viewport</a>() has one child: the big <a href="tqvbox.html">TQVBox</a>. The
 TQVBox has the three <a href="tqlabel.html">TQLabel</a> objects as child widgets. When the view
 is scrolled, the TQVBox is moved; its children move with it as
 child widgets normally do.

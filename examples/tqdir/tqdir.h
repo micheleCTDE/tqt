@@ -13,7 +13,7 @@
 #include <tqscrollview.h>
 #include <tqfiledialog.h>
 #include <tqwidgetstack.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqurl.h>
 #include <tqpixmap.h>
 #include <tqstringlist.h>

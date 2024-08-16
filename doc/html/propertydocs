@@ -1399,8 +1399,8 @@ frame and the outermost pixel of &lt;a href="tqframe.html#contentsRect"&gt;conte
 </doc>
 </property>
 <property>
-    <name>QGroupBox::alignment</name>
-    <doc href="ntqgroupbox.html#alignment-prop">
+    <name>TQGroupBox::alignment</name>
+    <doc href="tqgroupbox.html#alignment-prop">
 &lt;p&gt;This property holds the alignment of the group box title.
 &lt;p&gt;The title is always placed on the upper frame line. The horizontal
 alignment can be specified by the alignment parameter.
@@ -1415,62 +1415,62 @@ usually to the left.
 &lt;p&gt; The default alignment is &lt;a href="ntqt.html#AlignmentFlags-enum"&gt;AlignAuto&lt;/a&gt;.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="ntqt.html#AlignmentFlags-enum"&gt;TQt::AlignmentFlags&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqgroupbox.html#setAlignment"&gt;setAlignment&lt;/a&gt;() and get this property's value with &lt;a href="ntqgroupbox.html#alignment"&gt;alignment&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqgroupbox.html#setAlignment"&gt;setAlignment&lt;/a&gt;() and get this property's value with &lt;a href="tqgroupbox.html#alignment"&gt;alignment&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QGroupBox::checkable</name>
-    <doc href="ntqgroupbox.html#checkable-prop">
+    <name>TQGroupBox::checkable</name>
+    <doc href="tqgroupbox.html#checkable-prop">
 &lt;p&gt;This property holds whether the group box has a checkbox in its title.
 &lt;p&gt;If this property is TRUE, the group box has a checkbox. If the
 checkbox is checked (which is the default), the group box's
 children are enabled.
-&lt;p&gt; &lt;a href="ntqgroupbox.html#setCheckable"&gt;setCheckable&lt;/a&gt;() controls whether or not the group box has a
-checkbox, and &lt;a href="ntqgroupbox.html#isCheckable"&gt;isCheckable&lt;/a&gt;() controls whether the checkbox is
+&lt;p&gt; &lt;a href="tqgroupbox.html#setCheckable"&gt;setCheckable&lt;/a&gt;() controls whether or not the group box has a
+checkbox, and &lt;a href="tqgroupbox.html#isCheckable"&gt;isCheckable&lt;/a&gt;() controls whether the checkbox is
 checked or not.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqgroupbox.html#setCheckable"&gt;setCheckable&lt;/a&gt;() and get this property's value with &lt;a href="ntqgroupbox.html#isCheckable"&gt;isCheckable&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqgroupbox.html#setCheckable"&gt;setCheckable&lt;/a&gt;() and get this property's value with &lt;a href="tqgroupbox.html#isCheckable"&gt;isCheckable&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QGroupBox::checked</name>
-    <doc href="ntqgroupbox.html#checked-prop">
+    <name>TQGroupBox::checked</name>
+    <doc href="tqgroupbox.html#checked-prop">
 &lt;p&gt;This property holds whether the group box's checkbox is checked.
-&lt;p&gt;If the group box has a check box (see &lt;a href="ntqgroupbox.html#isCheckable"&gt;isCheckable&lt;/a&gt;()), and the
-check box is checked (see &lt;a href="ntqgroupbox.html#isChecked"&gt;isChecked&lt;/a&gt;()), the group box's children
+&lt;p&gt;If the group box has a check box (see &lt;a href="tqgroupbox.html#isCheckable"&gt;isCheckable&lt;/a&gt;()), and the
+check box is checked (see &lt;a href="tqgroupbox.html#isChecked"&gt;isChecked&lt;/a&gt;()), the group box's children
 are enabled. If the checkbox is unchecked the children are
 disabled.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqgroupbox.html#setChecked"&gt;setChecked&lt;/a&gt;() and get this property's value with &lt;a href="ntqgroupbox.html#isChecked"&gt;isChecked&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqgroupbox.html#setChecked"&gt;setChecked&lt;/a&gt;() and get this property's value with &lt;a href="tqgroupbox.html#isChecked"&gt;isChecked&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QGroupBox::columns</name>
-    <doc href="ntqgroupbox.html#columns-prop">
-&lt;p&gt;This property holds the number of columns or rows (depending on &lt;a href="ntqgroupbox.html#orientation-prop"&gt;QGroupBox::orientation&lt;/a&gt;) in the group box.
+    <name>TQGroupBox::columns</name>
+    <doc href="tqgroupbox.html#columns-prop">
+&lt;p&gt;This property holds the number of columns or rows (depending on &lt;a href="tqgroupbox.html#orientation-prop"&gt;TQGroupBox::orientation&lt;/a&gt;) in the group box.
 &lt;p&gt;Usually it is not a good idea to set this property because it is
 slow (it does a complete layout). It is best to set the number
 of columns directly in the constructor.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqgroupbox.html#setColumns"&gt;setColumns&lt;/a&gt;() and get this property's value with &lt;a href="ntqgroupbox.html#columns"&gt;columns&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqgroupbox.html#setColumns"&gt;setColumns&lt;/a&gt;() and get this property's value with &lt;a href="tqgroupbox.html#columns"&gt;columns&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QGroupBox::flat</name>
-    <doc href="ntqgroupbox.html#flat-prop">
+    <name>TQGroupBox::flat</name>
+    <doc href="tqgroupbox.html#flat-prop">
 &lt;p&gt;This property holds whether the group box is painted flat or has a frame.
 &lt;p&gt;By default a group box has a surrounding frame, with the title
 being placed on the upper frame line. In flat mode the right, left
 and bottom frame lines are omitted, and only the thin line at the
 top is drawn.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqgroupbox.html#title-prop"&gt;title&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqgroupbox.html#title-prop"&gt;title&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqgroupbox.html#setFlat"&gt;setFlat&lt;/a&gt;() and get this property's value with &lt;a href="ntqgroupbox.html#isFlat"&gt;isFlat&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqgroupbox.html#setFlat"&gt;setFlat&lt;/a&gt;() and get this property's value with &lt;a href="tqgroupbox.html#isFlat"&gt;isFlat&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QGroupBox::orientation</name>
-    <doc href="ntqgroupbox.html#orientation-prop">
+    <name>TQGroupBox::orientation</name>
+    <doc href="tqgroupbox.html#orientation-prop">
 &lt;p&gt;This property holds the group box's orientation.
 &lt;p&gt;A horizontal group box arranges it's children in columns, while a
 vertical group box arranges them in rows.
@@ -1478,12 +1478,12 @@ vertical group box arranges them in rows.
 slow (it does a complete layout). It is better to set the
 orientation directly in the constructor.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqgroupbox.html#setOrientation"&gt;setOrientation&lt;/a&gt;() and get this property's value with &lt;a href="ntqgroupbox.html#orientation"&gt;orientation&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqgroupbox.html#setOrientation"&gt;setOrientation&lt;/a&gt;() and get this property's value with &lt;a href="tqgroupbox.html#orientation"&gt;orientation&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QGroupBox::title</name>
-    <doc href="ntqgroupbox.html#title-prop">
+    <name>TQGroupBox::title</name>
+    <doc href="tqgroupbox.html#title-prop">
 &lt;p&gt;This property holds the group box title text.
 &lt;p&gt;The group box title text will have a focus-change keyboard
 accelerator if the title contains &amp;amp;, followed by a letter.
@@ -1494,7 +1494,7 @@ accelerator if the title contains &amp;amp;, followed by a letter.
 This produces "&lt;u&gt;U&lt;/u&gt;ser information"; Alt+U moves the &lt;a href="focus.html#keyboard-focus"&gt;keyboard focus&lt;/a&gt; to the group box.
 &lt;p&gt; There is no default title text.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqgroupbox.html#setTitle"&gt;setTitle&lt;/a&gt;() and get this property's value with &lt;a href="ntqgroupbox.html#title"&gt;title&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqgroupbox.html#setTitle"&gt;setTitle&lt;/a&gt;() and get this property's value with &lt;a href="tqgroupbox.html#title"&gt;title&lt;/a&gt;().
 </doc>
 </property>
 <property>
@@ -1930,36 +1930,36 @@ options.
 </doc>
 </property>
 <property>
-    <name>QLayout::margin</name>
-    <doc href="ntqlayout.html#margin-prop">
+    <name>TQLayout::margin</name>
+    <doc href="tqlayout.html#margin-prop">
 &lt;p&gt;This property holds the width of the outside border of the layout.
 &lt;p&gt;For some layout classes this property has an effect only on
-top-level layouts; &lt;a href="qboxlayout.html"&gt;QBoxLayout&lt;/a&gt; and &lt;a href="tqgridlayout.html"&gt;TQGridLayout&lt;/a&gt; support margins for
+top-level layouts; &lt;a href="tqboxlayout.html"&gt;TQBoxLayout&lt;/a&gt; and &lt;a href="tqgridlayout.html"&gt;TQGridLayout&lt;/a&gt; support margins for
 child layouts. The default value is 0.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlayout.html#spacing-prop"&gt;spacing&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlayout.html#spacing-prop"&gt;spacing&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlayout.html#setMargin"&gt;setMargin&lt;/a&gt;() and get this property's value with &lt;a href="ntqlayout.html#margin"&gt;margin&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlayout.html#setMargin"&gt;setMargin&lt;/a&gt;() and get this property's value with &lt;a href="tqlayout.html#margin"&gt;margin&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLayout::resizeMode</name>
-    <doc href="ntqlayout.html#resizeMode-prop">
+    <name>TQLayout::resizeMode</name>
+    <doc href="tqlayout.html#resizeMode-prop">
 &lt;p&gt;This property holds the resize mode of the layout.
-&lt;p&gt;The default mode is &lt;a href="ntqlayout.html#ResizeMode-enum"&gt;Auto&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlayout.html#ResizeMode-enum"&gt;QLayout::ResizeMode&lt;/a&gt;.
+&lt;p&gt;The default mode is &lt;a href="tqlayout.html#ResizeMode-enum"&gt;Auto&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlayout.html#ResizeMode-enum"&gt;TQLayout::ResizeMode&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlayout.html#setResizeMode"&gt;setResizeMode&lt;/a&gt;() and get this property's value with &lt;a href="ntqlayout.html#resizeMode"&gt;resizeMode&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlayout.html#setResizeMode"&gt;setResizeMode&lt;/a&gt;() and get this property's value with &lt;a href="tqlayout.html#resizeMode"&gt;resizeMode&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QLayout::spacing</name>
-    <doc href="ntqlayout.html#spacing-prop">
+    <name>TQLayout::spacing</name>
+    <doc href="tqlayout.html#spacing-prop">
 &lt;p&gt;This property holds the spacing between widgets inside the layout.
 &lt;p&gt;The default value is -1, which signifies that the layout's spacing
 should not override the widget's spacing.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqlayout.html#margin-prop"&gt;margin&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqlayout.html#margin-prop"&gt;margin&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqlayout.html#setSpacing"&gt;setSpacing&lt;/a&gt;() and get this property's value with &lt;a href="ntqlayout.html#spacing"&gt;spacing&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqlayout.html#setSpacing"&gt;setSpacing&lt;/a&gt;() and get this property's value with &lt;a href="tqlayout.html#spacing"&gt;spacing&lt;/a&gt;().
 </doc>
 </property>
 <property>
@@ -4773,8 +4773,8 @@ widget size. The widget's size is forced to the minimum size if
 the current size is smaller.
 &lt;p&gt; If you use a layout inside the widget, the minimum size will be
 set by the layout and not by &lt;a href="tqwidget.html#setMinimumSize"&gt;setMinimumSize&lt;/a&gt;(), unless you set the
-layout's resize mode to QLayout::FreeResize.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#minimumWidth-prop"&gt;minimumWidth&lt;/a&gt;, &lt;a href="tqwidget.html#minimumHeight-prop"&gt;minimumHeight&lt;/a&gt;, &lt;a href="tqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;, &lt;a href="tqwidget.html#sizeIncrement-prop"&gt;sizeIncrement&lt;/a&gt;, and &lt;a href="ntqlayout.html#resizeMode-prop"&gt;QLayout::resizeMode&lt;/a&gt;.
+layout's resize mode to TQLayout::FreeResize.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#minimumWidth-prop"&gt;minimumWidth&lt;/a&gt;, &lt;a href="tqwidget.html#minimumHeight-prop"&gt;minimumHeight&lt;/a&gt;, &lt;a href="tqwidget.html#maximumSize-prop"&gt;maximumSize&lt;/a&gt;, &lt;a href="tqwidget.html#sizeIncrement-prop"&gt;sizeIncrement&lt;/a&gt;, and &lt;a href="tqlayout.html#resizeMode-prop"&gt;TQLayout::resizeMode&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setMinimumSize"&gt;setMinimumSize&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#minimumSize"&gt;minimumSize&lt;/a&gt;().
 </doc>
@@ -4789,7 +4789,7 @@ is recommended.
 size if there is no layout for this widget, and returns the
 layout's minimum size otherwise. Most built-in widgets reimplement
 minimumSizeHint().
-&lt;p&gt; &lt;a href="ntqlayout.html"&gt;QLayout&lt;/a&gt; will never resize a widget to a size smaller than
+&lt;p&gt; &lt;a href="tqlayout.html"&gt;TQLayout&lt;/a&gt; will never resize a widget to a size smaller than
 minimumSizeHint.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqsize.html#isValid"&gt;TQSize::isValid&lt;/a&gt;(), &lt;a href="tqwidget.html#size-prop"&gt;size&lt;/a&gt;, &lt;a href="tqwidget.html#minimumSize-prop"&gt;minimumSize&lt;/a&gt;, and &lt;a href="tqwidget.html#sizePolicy-prop"&gt;sizePolicy&lt;/a&gt;.
 
@@ -4977,7 +4977,7 @@ visible, it is guaranteed to receive an event before it is shown.
 at least &lt;a href="tqsize.html"&gt;TQSize&lt;/a&gt;(1, 1). For toplevel widgets, the minimum size
 might be larger, depending on the window manager.
 &lt;p&gt; If you want a top-level window to have a fixed size, call
-setResizeMode( QLayout::FreeResize ) on its layout.
+setResizeMode( TQLayout::FreeResize ) on its layout.
 &lt;p&gt; &lt;a href="tqwidget.html#resize"&gt;resize&lt;/a&gt;() is virtual, and all other overloaded resize()
 implementations in TQt call it.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Calling resize() or &lt;a href="tqwidget.html#setGeometry"&gt;setGeometry&lt;/a&gt;() inside resizeEvent() can
@@ -5028,9 +5028,9 @@ be disregarded by the window manager on X.
     <name>TQWidget::sizePolicy</name>
     <doc href="tqwidget.html#sizePolicy-prop">
 &lt;p&gt;This property holds the default layout behavior of the widget.
-&lt;p&gt;If there is a &lt;a href="ntqlayout.html"&gt;QLayout&lt;/a&gt; that manages this widget's children, the
+&lt;p&gt;If there is a &lt;a href="tqlayout.html"&gt;TQLayout&lt;/a&gt; that manages this widget's children, the
 size policy specified by that layout is used. If there is no such
-QLayout, the result of this function is used.
+TQLayout, the result of this function is used.
 &lt;p&gt; The default policy is Preferred/Preferred, which means that the
 widget can be freely resized, but prefers to be the size
 &lt;a href="tqwidget.html#sizeHint"&gt;sizeHint&lt;/a&gt;() returns. Button-like widgets set the size policy to
@@ -5045,7 +5045,7 @@ respective direction only. Widgets that can provide scrollbars
 (usually subclasses of &lt;a href="tqscrollview.html"&gt;TQScrollView&lt;/a&gt;) tend to specify that they can
 use additional space, and that they can make do with less than
 sizeHint().
-&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#sizeHint-prop"&gt;sizeHint&lt;/a&gt;, &lt;a href="ntqlayout.html"&gt;QLayout&lt;/a&gt;, &lt;a href="tqsizepolicy.html"&gt;TQSizePolicy&lt;/a&gt;, and &lt;a href="tqwidget.html#updateGeometry"&gt;updateGeometry&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#sizeHint-prop"&gt;sizeHint&lt;/a&gt;, &lt;a href="tqlayout.html"&gt;TQLayout&lt;/a&gt;, &lt;a href="tqsizepolicy.html"&gt;TQSizePolicy&lt;/a&gt;, and &lt;a href="tqwidget.html#updateGeometry"&gt;updateGeometry&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setSizePolicy"&gt;setSizePolicy&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#sizePolicy"&gt;sizePolicy&lt;/a&gt;().
 </doc>

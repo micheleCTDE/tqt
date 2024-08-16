@@ -4,7 +4,7 @@
 #include <tqstringlist.h>
 #include <tqtextview.h>
 #include <tqpushbutton.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 
 Viewer::Viewer()
        :TQWidget()

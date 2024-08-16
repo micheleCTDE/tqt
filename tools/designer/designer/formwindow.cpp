@@ -58,7 +58,7 @@
 #include <tqobjectlist.h>
 #include <tqtimer.h>
 #include <ntqapplication.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqspinbox.h>
 #include <tqstatusbar.h>
 #include <ntqapplication.h>

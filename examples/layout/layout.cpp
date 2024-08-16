@@ -11,7 +11,7 @@
 #include <tqlabel.h>
 #include <tqcolor.h>
 #include <tqpushbutton.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqlineedit.h>
 #include <tqmultilineedit.h>
 #include <tqmenubar.h>

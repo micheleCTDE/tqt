@@ -52,7 +52,7 @@
 #include "tqpushbutton.h"
 #include "tqprinter.h"
 #include "tqlistview.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqbuttongroup.h"
 #include "tqradiobutton.h"
 #include "tqspinbox.h"

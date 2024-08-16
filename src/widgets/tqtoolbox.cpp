@@ -43,14 +43,14 @@
 #ifndef TQT_NO_TOOLBOX
 
 #include <tqbutton.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqscrollview.h>
 #include <tqpainter.h>
 #include <tqstyle.h>
 #include <tqobjectlist.h>
 #include <ntqapplication.h>
 #include <tqwidgetlist.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqvaluelist.h>
 #include <tqtooltip.h>
 #include <tqeventloop.h>

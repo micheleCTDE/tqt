@@ -11,10 +11,10 @@
 
 #include <tqpopupmenu.h>
 #include <tqbuttongroup.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqradiobutton.h>
 #include <tqcheckbox.h>
-#include <ntqgroupbox.h>
+#include <tqgroupbox.h>
 #include <tqpushbutton.h>
 
 /*

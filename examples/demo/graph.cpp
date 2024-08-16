@@ -2,11 +2,11 @@
 #include <tqcanvas.h>
 #include <stdlib.h>
 #include <tqdatetime.h>
-#include <ntqhbox.h>
+#include <tqhbox.h>
 #include <tqpushbutton.h>
 #include <tqslider.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 
 const int bounce_rtti = 1234;
 

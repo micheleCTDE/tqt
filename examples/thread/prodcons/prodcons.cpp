@@ -6,7 +6,7 @@
 #include <tqpushbutton.h>
 #include <tqcheckbox.h>
 #include <tqprogressbar.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqevent.h>
 #include <tqlabel.h>
 #include <tqcstring.h>

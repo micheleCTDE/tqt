@@ -14,8 +14,8 @@
 #include <tqframe.h>
 #include <ntqvalidator.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
-#include <ntqhbox.h>
+#include <tqlayout.h>
+#include <tqhbox.h>
 
 /*
  * Constructor

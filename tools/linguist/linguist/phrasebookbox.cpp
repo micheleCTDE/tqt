@@ -42,7 +42,7 @@
 
 #include <ntqapplication.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqlineedit.h>
 #include <ntqmessagebox.h>
 #include <tqpushbutton.h>

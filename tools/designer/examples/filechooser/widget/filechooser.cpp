@@ -2,7 +2,7 @@
 #include <tqlineedit.h>
 #include <tqpushbutton.h>
 #include <tqfiledialog.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 
 FileChooser::FileChooser( TQWidget *parent, const char *name )
     : TQWidget( parent, name ), md( File )

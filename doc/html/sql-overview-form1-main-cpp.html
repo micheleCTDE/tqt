@@ -45,7 +45,7 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="tqdialog-h.html">tqdialog.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
-#include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
+#include &lt;<a href="tqlayout-h.html">tqlayout.h</a>&gt;
 #include &lt;<a href="tqlineedit-h.html">tqlineedit.h</a>&gt;
 #include &lt;<a href="tqsqldatabase-h.html">tqsqldatabase.h</a>&gt;
 #include &lt;<a href="tqsqlcursor-h.html">tqsqlcursor.h</a>&gt;
@@ -75,7 +75,7 @@ class FormDialog : public <a href="tqdialog.html">TQDialog</a>
     grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( surnameDisplay,    1, 1 );
     grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( salaryLabel,       2, 0 );
     grid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( salaryEdit,        2, 1 );
-    grid-&gt;<a href="ntqlayout.html#activate">activate</a>();
+    grid-&gt;<a href="tqlayout.html#activate">activate</a>();
 
     <a href="tqsqlcursor.html">TQSqlCursor</a> staffCursor( "staff" );
     staffCursor.<a href="tqsqlcursor.html#select">select</a>();

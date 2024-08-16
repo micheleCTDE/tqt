@@ -8,7 +8,7 @@
 
 #include <tqlabel.h>
 #include <tqradiobutton.h>
-#include <ntqhbuttongroup.h>
+#include <tqhbuttongroup.h>
 
 PrintPanel::PrintPanel( TQWidget *parent, const char *name )
     : TQVBox( parent, name )

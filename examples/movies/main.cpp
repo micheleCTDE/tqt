@@ -14,7 +14,7 @@
 #include <tqpainter.h>
 #include <ntqmessagebox.h>
 #include <tqmovie.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 
 
 class MovieScreen : public TQFrame {

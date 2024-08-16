@@ -164,7 +164,7 @@ click-to-focus.
 It's not unusual for keyboard shortcuts to move the focus. This can
 happen implicitly by opening modal dialogs, but also explicitly using
 focus accelerators such as those provided by \l TQLabel::setBuddy(), \l
-QGroupBox and \l TQTabBar.
+TQGroupBox and \l TQTabBar.
 
 We advise supporting shortcut focus for all widgets that the user may
 want to jump to. For example, a tab dialog can have keyboard shortcuts

@@ -45,7 +45,7 @@
 #include "tqwidget.h"
 #include "tqptrlist.h"
 #include "ntqdockwindow.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqvaluelist.h"
 #include "ntqguardedptr.h"
 #include "tqtextstream.h"

@@ -66,10 +66,10 @@
 #include "tqdragobject.h"
 #include "tqfile.h"
 #include "ntqguardedptr.h"
-#include "ntqhbox.h"
+#include "tqhbox.h"
 #include "tqheader.h"
 #include "tqlabel.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "ntqlibrary.h"
 #include "tqlineedit.h"
 #include "tqlistbox.h"
@@ -91,7 +91,7 @@
 #include "tqtimer.h"
 #include "tqtoolbutton.h"
 #include "tqtooltip.h"
-#include "ntqvbox.h"
+#include "tqvbox.h"
 #include "tqwidgetstack.h"
 
 #ifdef TQ_WS_X11

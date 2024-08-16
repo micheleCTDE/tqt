@@ -39,8 +39,8 @@
 **********************************************************************/
 
 #include "tqwidgetstack.h"
-#include "ntqlayout.h"
-#include "../kernel/qlayoutengine_p.h"
+#include "tqlayout.h"
+#include "../kernel/tqlayoutengine_p.h"
 #ifndef TQT_NO_WIDGETSTACK
 
 #include "tqobjectlist.h"

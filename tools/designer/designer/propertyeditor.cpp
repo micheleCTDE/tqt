@@ -60,7 +60,7 @@
 #include <ntqmetaobject.h>
 #include <tqcombobox.h>
 #include <tqpushbutton.h>
-#include <ntqhbox.h>
+#include <tqhbox.h>
 #include <tqfontdialog.h>
 #include <tqspinbox.h>
 #include <tqevent.h>
@@ -70,7 +70,7 @@
 #include <tqcolor.h>
 #include <tqcolordialog.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqsizepolicy.h>
 #include <tqbitmap.h>
 #include <tqtooltip.h>

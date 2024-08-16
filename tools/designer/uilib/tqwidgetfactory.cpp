@@ -40,7 +40,7 @@
 #include "../designer/database2.h"
 #include <tqdom.h>
 #include <tqdir.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <ntqmetaobject.h>
 #include <domtool.h>
 #include <uib.h>
@@ -63,7 +63,7 @@
 #include <tqtoolbutton.h>
 #include <tqcheckbox.h>
 #include <tqradiobutton.h>
-#include <ntqgroupbox.h>
+#include <tqgroupbox.h>
 #include <tqbuttongroup.h>
 #include <tqiconview.h>
 #include <tqheader.h>
@@ -99,8 +99,8 @@
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 #include <tqdatetimeedit.h>
-#include <ntqvbox.h>
-#include <ntqhbox.h>
+#include <tqvbox.h>
+#include <tqhbox.h>
 #include <tqgrid.h>
 
 #include <stdlib.h>

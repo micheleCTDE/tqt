@@ -43,14 +43,14 @@
 #include "../kernel/qrichtext_p.h"
 
 #include "ntqapplication.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqpainter.h"
 
 #include "tqvaluestack.h"
 #include "stdio.h"
 #include "tqfile.h"
 #include "tqtextstream.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqbitmap.h"
 #include "tqtimer.h"
 #include "tqimage.h"

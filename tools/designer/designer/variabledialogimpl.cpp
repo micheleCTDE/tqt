@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include <tqlistview.h>
-#include <ntqgroupbox.h>
+#include <tqgroupbox.h>
 #include <tqlineedit.h>
 #include <tqcombobox.h>
 #include <ntqmessagebox.h>

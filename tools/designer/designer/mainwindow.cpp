@@ -110,7 +110,7 @@
 #include <tqlistbox.h>
 #include <ntqdockwindow.h>
 #include <tqstylefactory.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqprocess.h>
 #include <tqsettings.h>
 #include <ntqaccel.h>
@@ -785,7 +785,7 @@ void MainWindow::helpContents()
 	TQString classname =  WidgetFactory::classNameOf( propertyEditor->widget() );
 	if ( source.isEmpty() || source == "designer-manual.html" ) {
 	    if ( classname.lower() == "spacer" )
-		source = "qspaceritem.html#details";
+		source = "tqspaceritem.html#details";
 	    else if ( classname == "TQLayoutWidget" )
 		source = "layout.html";
 	    else

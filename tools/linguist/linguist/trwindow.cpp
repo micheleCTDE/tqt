@@ -58,7 +58,7 @@
 #include <tqfileinfo.h>
 #include <tqheader.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqmenubar.h>
 #include <ntqmessagebox.h>
 #include <tqpopupmenu.h>

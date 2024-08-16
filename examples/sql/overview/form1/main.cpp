@@ -10,7 +10,7 @@
 #include <ntqapplication.h>
 #include <tqdialog.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqlineedit.h>
 #include <tqsqldatabase.h>
 #include <tqsqlcursor.h>

@@ -51,7 +51,7 @@
 #include "ntqapplication.h"
 #include "tqtabwidget.h"
 #include "tqwidgetstack.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 
 /*!
   \class TQTabDialog tqtabdialog.h

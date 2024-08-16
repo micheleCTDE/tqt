@@ -43,7 +43,7 @@
 #ifndef TQT_NO_COLORDIALOG
 
 #include "tqpainter.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqlabel.h"
 #include "tqpushbutton.h"
 #include "tqlineedit.h"

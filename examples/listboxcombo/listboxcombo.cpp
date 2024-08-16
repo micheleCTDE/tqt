@@ -11,7 +11,7 @@
 
 #include <tqcombobox.h>
 #include <tqlistbox.h>
-#include <ntqhbox.h>
+#include <tqhbox.h>
 #include <tqpushbutton.h>
 #include <tqstring.h>
 #include <tqpixmap.h>

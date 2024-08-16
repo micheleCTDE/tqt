@@ -15,7 +15,7 @@
 #include <tqspinbox.h>
 #include <tqlistbox.h>
 #include <tqbuttongroup.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqpushbutton.h>
 
 

@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_INPUTDIALOG
 
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqlabel.h"
 #include "tqlineedit.h"
 #include "tqpushbutton.h"

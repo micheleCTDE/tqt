@@ -38,7 +38,7 @@
 #include <tqmap.h>
 #include <ntqguardedptr.h>
 #include <tqobject.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqmap.h>
 #include <tqwidgetlist.h>
 

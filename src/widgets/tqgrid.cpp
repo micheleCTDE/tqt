@@ -37,7 +37,7 @@
 
 #include "tqgrid.h"
 #ifndef TQT_NO_GRID
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "ntqapplication.h"
 
 /*!

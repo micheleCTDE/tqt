@@ -811,11 +811,11 @@ TQString Uic::createLayoutImpl( const TQDomElement &e, const TQString& parentCla
     TQString objClass, objName;
     objClass = e.tagName();
 
-    TQString qlayout = "TQVBoxLayout";
+    TQString tqlayout = "TQVBoxLayout";
     if ( objClass == "hbox" )
-	qlayout = "TQHBoxLayout";
+	tqlayout = "TQHBoxLayout";
     else if ( objClass == "grid" )
-	qlayout = "TQGridLayout";
+	tqlayout = "TQGridLayout";
 
     bool isGrid = e.tagName() == "grid" ;
     objName = registerObject( getLayoutName( e ) );
@@ -833,10 +833,10 @@ TQString Uic::createLayoutImpl( const TQDomElement &e, const TQString& parentCla
 	out << indent << parent << "->setColumnLayout(0, TQt::Vertical );" << endl;
 	out << indent << parent << "->layout()->setSpacing( " << spacing << " );" << endl;
 	out << indent << parent << "->layout()->setMargin( " << margin << " );" << endl;
-	out << indent << objName << " = new " << qlayout << "( " << parent << "->layout() );" << endl;
+	out << indent << objName << " = new " << tqlayout << "( " << parent << "->layout() );" << endl;
 	out << indent << objName << "->setAlignment( TQt::AlignTop );" << endl;
     } else {
-	out << indent << objName << " = new " << qlayout << "( ";
+	out << indent << objName << " = new " << tqlayout << "( ";
 	if ( layout.isEmpty() )
 	    out << parent;
 	else {

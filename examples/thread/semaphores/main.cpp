@@ -13,7 +13,7 @@
 #include <tqthread.h>
 #include <tqsemaphore.h>
 #include <tqmutex.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <ntqmessagebox.h>
 #include <tqlabel.h>
 

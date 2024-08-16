@@ -59,7 +59,7 @@
 #include "tqtabbar.h"
 #include "tqtoolbar.h"
 #include "ntqguardedptr.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 
 
 struct TQMotifPlusStylePrivate

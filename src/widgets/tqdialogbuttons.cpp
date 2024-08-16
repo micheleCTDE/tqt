@@ -47,7 +47,7 @@
 #ifndef TQT_NO_DIALOG
 #include <tqdialog.h>
 #endif // TQT_NO_DIALOG
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqstyle.h>
 #include <tqmap.h>
 

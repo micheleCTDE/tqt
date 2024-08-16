@@ -12,7 +12,7 @@
 #include <tqprinter.h>
 #include <tqpainter.h>
 #include <tqcheckbox.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqimage.h>
 #include "printpreview.h"
 

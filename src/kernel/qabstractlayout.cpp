@@ -38,11 +38,11 @@
 **
 **********************************************************************/
 
-#include "ntqlayout.h"
+#include "tqlayout.h"
 
 #ifndef TQT_NO_LAYOUT
 #include "ntqapplication.h"
-#include "qlayoutengine_p.h"
+#include "tqlayoutengine_p.h"
 #include "tqmenubar.h"
 #include "tqtoolbar.h"
 

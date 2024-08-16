@@ -12,7 +12,7 @@
 #include <ntqapplication.h>
 #include "dropsite.h"
 #include "secret.h"
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqcombobox.h>
 #include <tqlabel.h>
 #include <tqpixmap.h>

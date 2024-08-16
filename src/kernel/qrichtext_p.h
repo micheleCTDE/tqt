@@ -72,7 +72,7 @@
 #include "tqstylesheet.h"
 #include "tqptrvector.h"
 #include "tqpainter.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqobject.h"
 #include "ntqapplication.h"
 #endif // QT_H

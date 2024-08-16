@@ -50,7 +50,7 @@
 #include <tqwidget.h>
 #include <ntqmetaobject.h>
 #include <ntqapplication.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <ntqmessagebox.h>
 #include <tqlistbox.h>
 #include <tqiconview.h>

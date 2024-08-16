@@ -59,7 +59,7 @@
 #include "ntqtl.h"
 #include "tqdragobject.h"
 #include "tqlineedit.h"
-#include "ntqvbox.h"
+#include "tqvbox.h"
 #include "tqtooltip.h"
 #include "tqstyle.h"
 #include "tqstylesheet.h"

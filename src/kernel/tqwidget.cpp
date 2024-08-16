@@ -50,7 +50,7 @@
 #include "ntqapplication.h"
 #include "qapplication_p.h"
 #include "tqbrush.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqstylefactory.h"
 #include "ntqcleanuphandler.h"
 #include "tqstyle.h"

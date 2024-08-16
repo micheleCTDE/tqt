@@ -15,7 +15,7 @@
 #include <tqspinbox.h>
 #include <tqmime.h>
 #include <tqdragobject.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqtooltip.h>
 #include <tqwhatsthis.h>
 #include "creditformbase.ui.h"

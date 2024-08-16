@@ -424,7 +424,7 @@ TRANSLATIONS    = tt3_pt.ts
 <li><p><tt>tt3_pt.ts</tt> is the Portuguese message file.</p>
 </ul><h5><a name="2-3-1"></a>Line by Line Walk-through</h5>
 <p>The PrintPanel is defined in <tt>printpanel.h</tt>.</p>
-<pre>    class PrintPanel : public <a href="ntqvbox.html">TQVBox</a>
+<pre>    class PrintPanel : public <a href="tqvbox.html">TQVBox</a>
     {
         TQ_OBJECT
 </pre>
@@ -436,13 +436,13 @@ TRANSLATIONS    = tt3_pt.ts
     */
 </pre>
 <!-- index Troll Print --> <p>Some of the code is commented out in Troll Print 1.0; you will uncomment it later, for Troll Print 1.1.</p>
-<pre>        <a href="ntqhbuttongroup.html">TQHButtonGroup</a> *twoSided = new <a href="ntqhbuttongroup.html">TQHButtonGroup</a>( this );
-        twoSided-&gt;<a href="ntqgroupbox.html#setTitle">setTitle</a>( <a href="tqobject.html#tr">tr</a>("2-sided") );
+<pre>        <a href="tqhbuttongroup.html">TQHButtonGroup</a> *twoSided = new <a href="tqhbuttongroup.html">TQHButtonGroup</a>( this );
+        twoSided-&gt;<a href="tqgroupbox.html#setTitle">setTitle</a>( <a href="tqobject.html#tr">tr</a>("2-sided") );
         but = new <a href="tqradiobutton.html">TQRadioButton</a>( <a href="tqobject.html#tr">tr</a>("Enabled"), twoSided );
         but = new <a href="tqradiobutton.html">TQRadioButton</a>( <a href="tqobject.html#tr">tr</a>("Disabled"), twoSided );
         but-&gt;<a href="tqbutton.html#toggle">toggle</a>();
-        <a href="ntqhbuttongroup.html">TQHButtonGroup</a> *colors = new <a href="ntqhbuttongroup.html">TQHButtonGroup</a>( this );
-        colors-&gt;<a href="ntqgroupbox.html#setTitle">setTitle</a>( <a href="tqobject.html#tr">tr</a>("Colors") );
+        <a href="tqhbuttongroup.html">TQHButtonGroup</a> *colors = new <a href="tqhbuttongroup.html">TQHButtonGroup</a>( this );
+        colors-&gt;<a href="tqgroupbox.html#setTitle">setTitle</a>( <a href="tqobject.html#tr">tr</a>("Colors") );
         but = new <a href="tqradiobutton.html">TQRadioButton</a>( <a href="tqobject.html#tr">tr</a>("Enabled"), colors );
         but = new <a href="tqradiobutton.html">TQRadioButton</a>( <a href="tqobject.html#tr">tr</a>("Disabled"), colors );
         but-&gt;<a href="tqbutton.html#toggle">toggle</a>();

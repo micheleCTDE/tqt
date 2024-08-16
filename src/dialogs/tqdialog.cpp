@@ -47,7 +47,7 @@
 #include "ntqapplication.h"
 #include "tqobjectlist.h"
 #include "tqwidgetlist.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqsizegrip.h"
 #include "tqwhatsthis.h"
 #include "tqpopupmenu.h"

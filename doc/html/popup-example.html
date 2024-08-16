@@ -112,7 +112,7 @@ private:
 
 #include "popup.h"
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qlayout-h.html">ntqlayout.h</a>&gt;
+#include &lt;<a href="tqlayout-h.html">tqlayout.h</a>&gt;
 
 <a name="f468"></a>FancyPopup::FancyPopup( <a href="tqwidget.html">TQWidget</a>* parent, const char*  name ):
     <a href="tqlabel.html">TQLabel</a>( parent, name, WType_Popup ){
@@ -171,12 +171,12 @@ void <a name="f469"></a>FancyPopup::popup( <a href="tqwidget.html">TQWidget</a>*
     button2 = new <a href="tqpushbutton.html">TQPushButton</a>("Fancy Popup", this);
 <a name="x1606"></a>    <a href="tqobject.html#connect">connect</a> ( button2, TQ_SIGNAL( <a href="tqbutton.html#pressed">pressed</a>() ), TQ_SLOT( button2Pressed() ) );
 
-    <a href="qboxlayout.html">TQBoxLayout</a> * l = new <a href="qhboxlayout.html">TQHBoxLayout</a>( this );
+    <a href="tqboxlayout.html">TQBoxLayout</a> * l = new <a href="tqhboxlayout.html">TQHBoxLayout</a>( this );
 <a name="x1627"></a><a name="x1614"></a>    button1-&gt;<a href="tqwidget.html#setMaximumSize">setMaximumSize</a>(button1-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>());
     button2-&gt;<a href="tqwidget.html#setMaximumSize">setMaximumSize</a>(button2-&gt;<a href="tqwidget.html#sizeHint">sizeHint</a>());
-    l-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( button1 );
-    l-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( button2 );
-<a name="x1609"></a>    l-&gt;<a href="ntqlayout.html#activate">activate</a>();
+    l-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( button1 );
+    l-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( button2 );
+<a name="x1609"></a>    l-&gt;<a href="tqlayout.html#activate">activate</a>();
 
 <a name="x1613"></a>//     button1-&gt;<a href="tqwidget.html#setGeometry">setGeometry</a>(20,20,100,30);
 //     button2-&gt;<a href="tqwidget.html#setGeometry">setGeometry</a>(140,20,100,30);

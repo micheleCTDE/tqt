@@ -44,13 +44,13 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqfont-h.html">tqfont.h</a>&gt;
-#include &lt;<a href="qvbox-h.html">ntqvbox.h</a>&gt;
+#include &lt;<a href="tqvbox-h.html">tqvbox.h</a>&gt;
 
 int main( int argc, char **argv )
 {
     <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
 
-    <a href="ntqvbox.html">TQVBox</a> box;
+    <a href="tqvbox.html">TQVBox</a> box;
     box.<a href="tqwidget.html#resize">resize</a>( 200, 120 );
 
     <a href="tqpushbutton.html">TQPushButton</a> quit( "Quit", &amp;box );
@@ -69,12 +69,12 @@ int main( int argc, char **argv )
 
 <p> <h2> Line-by-line Walkthrough
 </h2>
-<a name="1"></a><p> <pre>    #include &lt;<a href="qvbox-h.html">ntqvbox.h</a>&gt;
+<a name="1"></a><p> <pre>    #include &lt;<a href="tqvbox-h.html">tqvbox.h</a>&gt;
 </pre>
-<p> We add an include of ntqvbox.h to get the layout class we'll use.
-<p> <pre>        <a href="ntqvbox.html">TQVBox</a> box;
+<p> We add an include of tqvbox.h to get the layout class we'll use.
+<p> <pre>        <a href="tqvbox.html">TQVBox</a> box;
 </pre>
-<p> Here we simply create a vertical box container. The <a href="ntqvbox.html">TQVBox</a> arranges
+<p> Here we simply create a vertical box container. The <a href="tqvbox.html">TQVBox</a> arranges
 its child widgets in a vertical row, one above the other, handing out
 space according to each child's <a href="tqwidget.html#sizePolicy">TQWidget::sizePolicy</a>().
 <p> <pre>    <a name="x2300"></a>    box.<a href="tqwidget.html#resize">resize</a>( 200, 120 );

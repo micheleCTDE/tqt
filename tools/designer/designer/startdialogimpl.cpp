@@ -9,7 +9,7 @@
 #include <tqpoint.h>
 #include <tqobjectlist.h>
 #include <tqpushbutton.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqfileinfo.h>
 #include <tqmap.h>
 #include <tqdatetime.h>

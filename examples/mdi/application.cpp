@@ -31,7 +31,7 @@
 #include <tqpaintdevicemetrics.h>
 #include <tqwhatsthis.h>
 #include <tqobjectlist.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqsimplerichtext.h>
 
 #include "filesave.xpm"

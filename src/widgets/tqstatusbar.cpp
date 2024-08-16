@@ -42,7 +42,7 @@
 #ifndef TQT_NO_STATUSBAR
 
 #include "tqptrlist.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqpainter.h"
 #include "tqtimer.h"
 #include "ntqdrawutil.h"

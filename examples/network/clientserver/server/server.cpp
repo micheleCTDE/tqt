@@ -10,7 +10,7 @@
 #include <tqsocket.h>
 #include <tqserversocket.h>
 #include <ntqapplication.h>
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <tqtextview.h>
 #include <tqlabel.h>
 #include <tqpushbutton.h>

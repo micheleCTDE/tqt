@@ -41,8 +41,8 @@
 #include "ntqsplitter.h"
 #ifndef TQT_NO_SPLITTER
 
-#include "ntqlayout.h"
-#include "../kernel/qlayoutengine_p.h"
+#include "tqlayout.h"
+#include "../kernel/tqlayoutengine_p.h"
 #include "ntqapplication.h"
 #include "tqbitmap.h"
 #include "ntqdrawutil.h"

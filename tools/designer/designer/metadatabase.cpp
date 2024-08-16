@@ -43,7 +43,7 @@
 
 #include <ntqapplication.h>
 #include <tqobject.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqptrdict.h>
 #include <tqobjectlist.h>
 #include <tqstrlist.h>

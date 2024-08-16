@@ -10,8 +10,8 @@
 #include "wizard.h"
 
 #include <tqwidget.h>
-#include <ntqhbox.h>
-#include <ntqvbox.h>
+#include <tqhbox.h>
+#include <tqvbox.h>
 #include <tqlabel.h>
 #include <tqlineedit.h>
 #include <tqpushbutton.h>

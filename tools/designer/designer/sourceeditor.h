@@ -35,7 +35,7 @@
 #define SOURCEEDITOR_H
 
 #include "../interfaces/editorinterface.h"
-#include <ntqvbox.h>
+#include <tqvbox.h>
 #include <ntqguardedptr.h>
 
 class FormWindow;

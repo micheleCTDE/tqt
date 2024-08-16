@@ -848,8 +848,8 @@ Version 1.0 consists of these files:
 The PrintPanel is defined in \c printpanel.h.
 
 \quotefile tt3/printpanel.h
-\skipto QVBox
-\printline QVBox
+\skipto TQVBox
+\printline TQVBox
 \printuntil TQ_OBJECT
 
 \index TQ_OBJECT

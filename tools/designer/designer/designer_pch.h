@@ -16,7 +16,7 @@
 #include <tqdialog.h>
 #include <tqheader.h>
 #include <tqlabel.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 #include <tqlineedit.h>
 #include <tqlistbox.h>
 #include <tqlistview.h>

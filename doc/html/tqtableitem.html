@@ -126,12 +126,12 @@ content.
 table as normal. Therefore, if the widget returned by createEditor()
 does not itself accept the keyboard focus, it is necessary to
 nominate a child widget to do so on its behalf. For example, a
-<a href="ntqhbox.html">TQHBox</a> with two child TQLineEdit widgets may use one of them to
+<a href="tqhbox.html">TQHBox</a> with two child TQLineEdit widgets may use one of them to
 accept the keyboard focus:
 <p> <pre>
     TQWidget* MyTableItem::createEditor() const
     {
-        <a href="ntqhbox.html">TQHBox</a>* hbox = new <a href="ntqhbox.html">TQHBox</a>( <a href="#table">table</a>()-&gt;viewport() );
+        <a href="tqhbox.html">TQHBox</a>* hbox = new <a href="tqhbox.html">TQHBox</a>( <a href="#table">table</a>()-&gt;viewport() );
         hbox-&gt;<a href="tqwidget.html#setFocusProxy">setFocusProxy</a>(new <a href="tqlineedit.html">TQLineEdit</a>( hbox ));
         new <a href="tqlineedit.html">TQLineEdit</a>( hbox );
         return hbox;

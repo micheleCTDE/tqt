@@ -8,7 +8,7 @@
 #include <tqpushbutton.h>
 #include <tqlcdnumber.h>
 #include <tqfont.h>
-#include <ntqlayout.h>
+#include <tqlayout.h>
 
 #include "lcdrange.h"
 #include "cannon.h"

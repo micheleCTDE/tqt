@@ -42,7 +42,7 @@
 #ifndef TQT_NO_MAINWINDOW
 
 #include "tqtimer.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqobjectlist.h"
 #include "tqintdict.h"
 #include "ntqapplication.h"

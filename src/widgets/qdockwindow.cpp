@@ -49,7 +49,7 @@
 #include "ntqapplication.h"
 #include "tqtoolbutton.h"
 #include "tqtoolbar.h"
-#include "ntqlayout.h"
+#include "tqlayout.h"
 #include "tqmainwindow.h"
 #include "tqtimer.h"
 #include "tqtooltip.h"

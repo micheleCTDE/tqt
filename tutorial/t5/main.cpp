@@ -10,7 +10,7 @@
 #include <tqlcdnumber.h>
 #include <tqfont.h>
 
-#include <ntqvbox.h>
+#include <tqvbox.h>
 
 class MyWidget : public TQVBox
 {

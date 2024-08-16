@@ -15,7 +15,7 @@
 #include <tqfileinfo.h>
 #include <tqfile.h>
 #include <tqtextstream.h>
-#include <ntqhbox.h>
+#include <tqhbox.h>
 #include <tqspinbox.h>
 #include <tqlabel.h>
 #include <tqmultilineedit.h>
