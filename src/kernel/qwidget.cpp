@@ -1008,7 +1008,10 @@ TQWidget::~TQWidget()
 	childObjects = 0;
     }
 
-    TQApplication::removePostedEvents( this );
+    if ( tqApp )
+    {
+	TQApplication::removePostedEvents( this );
+    }
 
     destroy();					// platform-dependent cleanup
     if ( extra )
