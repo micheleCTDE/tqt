@@ -747,7 +747,10 @@ TQObject::~TQObject()
     if ( pendTimer ) {				// might be pending timers
 	qKillTimer( this );
     }
-    TQApplication::removePostedEvents( this );
+    if ( tqApp )
+    {
+	TQApplication::removePostedEvents( this );
+    }
     if ( isTree ) {
 	remove_tree( this );		// remove from global root list
 	isTree = FALSE;
