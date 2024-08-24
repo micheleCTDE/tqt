@@ -738,7 +738,7 @@ public:
 	Key_unknown = 0xffff
     };
 
-    // documented in qcommonstyle.cpp
+    // documented in tqcommonstyle.cpp
     enum ArrowType {
 	UpArrow,
 	DownArrow,

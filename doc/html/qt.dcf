@@ -819,11 +819,11 @@
     <section ref="tqcanvasview-members.html" title="List of All Member Functions"/>
     <section ref="tqcanvas-h.html" title="Header File"/>
 </section>
-<section ref="ntqcdestyle.html" title="QCDEStyle Class Reference">
-    <keyword ref="ntqcdestyle.html">QCDEStyle</keyword>
-    <keyword ref="ntqcdestyle.html#~QCDEStyle">~QCDEStyle</keyword>
-    <section ref="qcdestyle-members.html" title="List of All Member Functions"/>
-    <section ref="qcdestyle-h.html" title="Header File"/>
+<section ref="tqcdestyle.html" title="TQCDEStyle Class Reference">
+    <keyword ref="tqcdestyle.html">TQCDEStyle</keyword>
+    <keyword ref="tqcdestyle.html#~TQCDEStyle">~TQCDEStyle</keyword>
+    <section ref="tqcdestyle-members.html" title="List of All Member Functions"/>
+    <section ref="tqcdestyle-h.html" title="Header File"/>
 </section>
 <section ref="tqchar.html" title="TQChar Class Reference">
     <keyword ref="tqchar.html">TQChar</keyword>
@@ -1124,10 +1124,10 @@
     <section ref="tqcombotableitem-members.html" title="List of All Member Functions"/>
     <section ref="tqtable-h.html" title="Header File"/>
 </section>
-<section ref="ntqcommonstyle.html" title="QCommonStyle Class Reference">
-    <keyword ref="ntqcommonstyle.html">QCommonStyle</keyword>
-    <section ref="qcommonstyle-members.html" title="List of All Member Functions"/>
-    <section ref="qcommonstyle-h.html" title="Header File"/>
+<section ref="tqcommonstyle.html" title="TQCommonStyle Class Reference">
+    <keyword ref="tqcommonstyle.html">TQCommonStyle</keyword>
+    <section ref="tqcommonstyle-members.html" title="List of All Member Functions"/>
+    <section ref="tqcommonstyle-h.html" title="Header File"/>
 </section>
 <section ref="tqconststring.html" title="TQConstString Class Reference">
     <keyword ref="tqconststring.html">TQConstString</keyword>
@@ -4701,42 +4701,42 @@
     <section ref="tqmimesourcefactory-members.html" title="List of All Member Functions"/>
     <section ref="tqmime-h.html" title="Header File"/>
 </section>
-<section ref="qmotif.html" title="QMotif Class Reference">
-    <keyword ref="qmotif.html">QMotif</keyword>
-    <keyword ref="qmotif.html#applicationContext">applicationContext</keyword>
-    <keyword ref="qmotif.html#x11Display">x11Display</keyword>
-    <keyword ref="qmotif.html#~QMotif">~QMotif</keyword>
-    <section ref="qmotif-members.html" title="List of All Member Functions"/>
-    <section ref="qmotif-h.html" title="Header File"/>
+<section ref="tqmotif.html" title="TQMotif Class Reference">
+    <keyword ref="tqmotif.html">TQMotif</keyword>
+    <keyword ref="tqmotif.html#applicationContext">applicationContext</keyword>
+    <keyword ref="tqmotif.html#x11Display">x11Display</keyword>
+    <keyword ref="tqmotif.html#~TQMotif">~TQMotif</keyword>
+    <section ref="tqmotif-members.html" title="List of All Member Functions"/>
+    <section ref="tqmotif-h.html" title="Header File"/>
 </section>
-<section ref="qmotifdialog.html" title="QMotifDialog Class Reference">
-    <keyword ref="qmotifdialog.html">QMotifDialog</keyword>
-    <keyword ref="qmotifdialog.html#acceptCallback">acceptCallback</keyword>
-    <keyword ref="qmotifdialog.html#dialog">dialog</keyword>
-    <keyword ref="qmotifdialog.html#rejectCallback">rejectCallback</keyword>
-    <keyword ref="qmotifdialog.html#shell">shell</keyword>
-    <keyword ref="qmotifdialog.html#~QMotifDialog">~QMotifDialog</keyword>
-    <section ref="qmotifdialog-members.html" title="List of All Member Functions"/>
-    <section ref="qmotifdialog-h.html" title="Header File"/>
+<section ref="tqmotifdialog.html" title="TQMotifDialog Class Reference">
+    <keyword ref="tqmotifdialog.html">TQMotifDialog</keyword>
+    <keyword ref="tqmotifdialog.html#acceptCallback">acceptCallback</keyword>
+    <keyword ref="tqmotifdialog.html#dialog">dialog</keyword>
+    <keyword ref="tqmotifdialog.html#rejectCallback">rejectCallback</keyword>
+    <keyword ref="tqmotifdialog.html#shell">shell</keyword>
+    <keyword ref="tqmotifdialog.html#~TQMotifDialog">~TQMotifDialog</keyword>
+    <section ref="tqmotifdialog-members.html" title="List of All Member Functions"/>
+    <section ref="tqmotifdialog-h.html" title="Header File"/>
 </section>
-<section ref="ntqmotifplusstyle.html" title="QMotifPlusStyle Class Reference">
-    <keyword ref="ntqmotifplusstyle.html">QMotifPlusStyle</keyword>
-    <section ref="qmotifplusstyle-members.html" title="List of All Member Functions"/>
-    <section ref="qmotifplusstyle-h.html" title="Header File"/>
+<section ref="tqmotifplusstyle.html" title="TQMotifPlusStyle Class Reference">
+    <keyword ref="tqmotifplusstyle.html">TQMotifPlusStyle</keyword>
+    <section ref="tqmotifplusstyle-members.html" title="List of All Member Functions"/>
+    <section ref="tqmotifplusstyle-h.html" title="Header File"/>
 </section>
-<section ref="ntqmotifstyle.html" title="QMotifStyle Class Reference">
-    <keyword ref="ntqmotifstyle.html">QMotifStyle</keyword>
-    <keyword ref="ntqmotifstyle.html#setUseHighlightColors">setUseHighlightColors</keyword>
-    <keyword ref="ntqmotifstyle.html#useHighlightColors">useHighlightColors</keyword>
-    <section ref="qmotifstyle-members.html" title="List of All Member Functions"/>
-    <section ref="qmotifstyle-h.html" title="Header File"/>
+<section ref="tqmotifstyle.html" title="TQMotifStyle Class Reference">
+    <keyword ref="tqmotifstyle.html">TQMotifStyle</keyword>
+    <keyword ref="tqmotifstyle.html#setUseHighlightColors">setUseHighlightColors</keyword>
+    <keyword ref="tqmotifstyle.html#useHighlightColors">useHighlightColors</keyword>
+    <section ref="tqmotifstyle-members.html" title="List of All Member Functions"/>
+    <section ref="tqmotifstyle-h.html" title="Header File"/>
 </section>
-<section ref="qmotifwidget.html" title="QMotifWidget Class Reference">
-    <keyword ref="qmotifwidget.html">QMotifWidget</keyword>
-    <keyword ref="qmotifwidget.html#motifWidget">motifWidget</keyword>
-    <keyword ref="qmotifwidget.html#~QMotifWidget">~QMotifWidget</keyword>
-    <section ref="qmotifwidget-members.html" title="List of All Member Functions"/>
-    <section ref="qmotifwidget-h.html" title="Header File"/>
+<section ref="tqmotifwidget.html" title="TQMotifWidget Class Reference">
+    <keyword ref="tqmotifwidget.html">TQMotifWidget</keyword>
+    <keyword ref="tqmotifwidget.html#motifWidget">motifWidget</keyword>
+    <keyword ref="tqmotifwidget.html#~TQMotifWidget">~TQMotifWidget</keyword>
+    <section ref="tqmotifwidget-members.html" title="List of All Member Functions"/>
+    <section ref="tqmotifwidget-h.html" title="Header File"/>
 </section>
 <section ref="qmouseevent.html" title="QMouseEvent Class Reference">
     <keyword ref="qmouseevent.html">QMouseEvent</keyword>
@@ -5335,12 +5335,12 @@
     <section ref="tqpixmapcache-members.html" title="List of All Member Functions"/>
     <section ref="tqpixmapcache-h.html" title="Header File"/>
 </section>
-<section ref="ntqplatinumstyle.html" title="QPlatinumStyle Class Reference">
-    <keyword ref="ntqplatinumstyle.html">QPlatinumStyle</keyword>
-    <keyword ref="ntqplatinumstyle.html#drawRiffles">drawRiffles</keyword>
-    <keyword ref="ntqplatinumstyle.html#mixedColor">mixedColor</keyword>
-    <section ref="qplatinumstyle-members.html" title="List of All Member Functions"/>
-    <section ref="qplatinumstyle-h.html" title="Header File"/>
+<section ref="tqplatinumstyle.html" title="TQPlatinumStyle Class Reference">
+    <keyword ref="tqplatinumstyle.html">TQPlatinumStyle</keyword>
+    <keyword ref="tqplatinumstyle.html#drawRiffles">drawRiffles</keyword>
+    <keyword ref="tqplatinumstyle.html#mixedColor">mixedColor</keyword>
+    <section ref="tqplatinumstyle-members.html" title="List of All Member Functions"/>
+    <section ref="tqplatinumstyle-h.html" title="Header File"/>
 </section>
 <section ref="tqpngimagepacker.html" title="TQPNGImagePacker Class Reference">
     <keyword ref="tqpngimagepacker.html">TQPNGImagePacker</keyword>
@@ -6173,11 +6173,11 @@
     <section ref="tqsettings-members.html" title="List of All Member Functions"/>
     <section ref="tqsettings-h.html" title="Header File"/>
 </section>
-<section ref="ntqsgistyle.html" title="QSGIStyle Class Reference">
-    <keyword ref="ntqsgistyle.html">QSGIStyle</keyword>
-    <keyword ref="ntqsgistyle.html#~QSGIStyle">~QSGIStyle</keyword>
-    <section ref="qsgistyle-members.html" title="List of All Member Functions"/>
-    <section ref="qsgistyle-h.html" title="Header File"/>
+<section ref="tqsgistyle.html" title="TQSGIStyle Class Reference">
+    <keyword ref="tqsgistyle.html">TQSGIStyle</keyword>
+    <keyword ref="tqsgistyle.html#~TQSGIStyle">~TQSGIStyle</keyword>
+    <section ref="tqsgistyle-members.html" title="List of All Member Functions"/>
+    <section ref="tqsgistyle-h.html" title="Header File"/>
 </section>
 <section ref="qshowevent.html" title="QShowEvent Class Reference">
     <keyword ref="qshowevent.html">QShowEvent</keyword>
@@ -8978,10 +8978,10 @@
     <section ref="tqwindowsmime-members.html" title="List of All Member Functions"/>
     <section ref="tqmime-h.html" title="Header File"/>
 </section>
-<section ref="ntqwindowsstyle.html" title="QWindowsStyle Class Reference">
-    <keyword ref="ntqwindowsstyle.html">QWindowsStyle</keyword>
-    <section ref="qwindowsstyle-members.html" title="List of All Member Functions"/>
-    <section ref="qwindowsstyle-h.html" title="Header File"/>
+<section ref="tqwindowsstyle.html" title="TQWindowsStyle Class Reference">
+    <keyword ref="tqwindowsstyle.html">TQWindowsStyle</keyword>
+    <section ref="tqwindowsstyle-members.html" title="List of All Member Functions"/>
+    <section ref="tqwindowsstyle-h.html" title="Header File"/>
 </section>
 <section ref="tqwizard.html" title="TQWizard Class Reference">
     <keyword ref="tqwizard.html">TQWizard</keyword>
@@ -9665,7 +9665,7 @@
 <section ref="qmag-example.html" title="QMag">
     <keyword ref="qmag-example.html">QMag</keyword>
 </section>
-<section ref="motif-examples.html" title="QMotif Support Extension">
+<section ref="motif-examples.html" title="TQMotif Support Extension">
     <keyword ref="motif-examples.html">motif-examples</keyword>
 </section>
 <section ref="tqprocess-examples.html" title="TQProcess Examples">
@@ -9950,8 +9950,8 @@
 <section ref="motif-walkthrough-4.html" title="Using Custom TQDialogs">
     <keyword ref="motif-walkthrough-4.html">Using Custom TQDialogs</keyword>
 </section>
-<section ref="motif-walkthrough-5.html" title="Using Existing Dialogs with QMotifDialog">
-    <keyword ref="motif-walkthrough-5.html">Using Existing Dialogs with QMotifDialog</keyword>
+<section ref="motif-walkthrough-5.html" title="Using Existing Dialogs with TQMotifDialog">
+    <keyword ref="motif-walkthrough-5.html">Using Existing Dialogs with TQMotifDialog</keyword>
 </section>
 <section ref="menu-example.html" title="Using menus">
     <keyword ref="menu-example.html">Using menus</keyword>

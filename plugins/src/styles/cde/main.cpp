@@ -1,5 +1,5 @@
 #include <tqstyleplugin.h>
-#include <ntqcdestyle.h>
+#include <tqcdestyle.h>
 
 class CDEStyle : public TQStylePlugin
 {

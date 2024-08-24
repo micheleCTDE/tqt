@@ -49,7 +49,7 @@
 //
 // This file is not part of the TQt API.  It exists for the convenience
 // of tqmenudata.cpp, tqmenubar.cpp, tqmenubar.cpp, tqpopupmenu.cpp,
-// qmotifstyle.cpp and qwindowssstyle.cpp.  This header file may change
+// tqmotifstyle.cpp and tqwindowssstyle.cpp.  This header file may change
 // from version to version without notice, or even be removed.
 //
 // We mean it.

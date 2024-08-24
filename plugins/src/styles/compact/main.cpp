@@ -1,5 +1,5 @@
 #include <tqstyleplugin.h>
-#include <ntqcompactstyle.h>
+#include <tqcompactstyle.h>
 
 class CompactStyle : public TQStylePlugin
 {

@@ -182,8 +182,8 @@ TQButtonGroup Class | tqbuttongroup.html
 TQButtonGroup Member List | tqbuttongroup-members.html
 TQByteArray Class | tqbytearray.html
 TQByteArray Member List | tqbytearray-members.html
-QCDEStyle Class | ntqcdestyle.html
-QCDEStyle Member List | qcdestyle-members.html
+TQCDEStyle Class | tqcdestyle.html
+TQCDEStyle Member List | tqcdestyle-members.html
 TQCString Class | tqcstring.html
 TQCString Member List | tqcstring-members.html
 TQCache Class | tqcache.html
@@ -246,8 +246,8 @@ TQComboBox Class | tqcombobox.html
 TQComboBox Member List | tqcombobox-members.html
 TQComboTableItem Class | tqcombotableitem.html
 TQComboTableItem Member List | tqcombotableitem-members.html
-QCommonStyle Class | ntqcommonstyle.html
-QCommonStyle Member List | qcommonstyle-members.html
+TQCommonStyle Class | tqcommonstyle.html
+TQCommonStyle Member List | tqcommonstyle-members.html
 TQConstString Class | tqconststring.html
 TQConstString Member List | tqconststring-members.html
 QContextMenuEvent Class | qcontextmenuevent.html
@@ -560,17 +560,17 @@ TQMimeSource Class | tqmimesource.html
 TQMimeSource Member List | tqmimesource-members.html
 TQMimeSourceFactory Class | tqmimesourcefactory.html
 TQMimeSourceFactory Member List | tqmimesourcefactory-members.html
-QMotif Class | qmotif.html
-QMotif Member List | qmotif-members.html
-QMotif Support Extension | motif-examples.html
-QMotifDialog Class | qmotifdialog.html
-QMotifDialog Member List | qmotifdialog-members.html
-QMotifPlusStyle Class | ntqmotifplusstyle.html
-QMotifPlusStyle Member List | qmotifplusstyle-members.html
-QMotifStyle Class | ntqmotifstyle.html
-QMotifStyle Member List | qmotifstyle-members.html
-QMotifWidget Class | qmotifwidget.html
-QMotifWidget Member List | qmotifwidget-members.html
+TQMotif Class | tqmotif.html
+TQMotif Member List | tqmotif-members.html
+TQMotif Support Extension | motif-examples.html
+TQMotifDialog Class | tqmotifdialog.html
+TQMotifDialog Member List | tqmotifdialog-members.html
+TQMotifPlusStyle Class | tqmotifplusstyle.html
+TQMotifPlusStyle Member List | tqmotifplusstyle-members.html
+TQMotifStyle Class | tqmotifstyle.html
+TQMotifStyle Member List | tqmotifstyle-members.html
+TQMotifWidget Class | tqmotifwidget.html
+TQMotifWidget Member List | tqmotifwidget-members.html
 QMouseEvent Class | qmouseevent.html
 QMouseEvent Member List | qmouseevent-members.html
 QMoveEvent Class | qmoveevent.html
@@ -625,8 +625,8 @@ TQPixmap Class | tqpixmap.html
 TQPixmap Member List | tqpixmap-members.html
 TQPixmapCache Class | tqpixmapcache.html
 TQPixmapCache Member List | tqpixmapcache-members.html
-QPlatinumStyle Class | ntqplatinumstyle.html
-QPlatinumStyle Member List | qplatinumstyle-members.html
+TQPlatinumStyle Class | tqplatinumstyle.html
+TQPlatinumStyle Member List | tqplatinumstyle-members.html
 TQPoint Class | tqpoint.html
 TQPoint Member List | tqpoint-members.html
 TQPointArray Class | tqpointarray.html
@@ -674,8 +674,8 @@ TQRegion Class | tqregion.html
 TQRegion Member List | tqregion-members.html
 QResizeEvent Class | qresizeevent.html
 QResizeEvent Member List | qresizeevent-members.html
-QSGIStyle Class | ntqsgistyle.html
-QSGIStyle Member List | qsgistyle-members.html
+TQSGIStyle Class | tqsgistyle.html
+TQSGIStyle Member List | tqsgistyle-members.html
 TQScrollBar Class | tqscrollbar.html
 TQScrollBar Member List | tqscrollbar-members.html
 TQScrollView Class | tqscrollview.html
@@ -902,8 +902,8 @@ TQWidgetStack Class | tqwidgetstack.html
 TQWidgetStack Member List | tqwidgetstack-members.html
 TQWindowsMime Class | tqwindowsmime.html
 TQWindowsMime Member List | tqwindowsmime-members.html
-QWindowsStyle Class | ntqwindowsstyle.html
-QWindowsStyle Member List | qwindowsstyle-members.html
+TQWindowsStyle Class | tqwindowsstyle.html
+TQWindowsStyle Member List | tqwindowsstyle-members.html
 TQWizard Class | tqwizard.html
 TQWizard Member List | tqwizard-members.html
 TQWorkspace Class | tqworkspace.html
@@ -1033,7 +1033,7 @@ Trivial Example | trivial-nsplugin-example.html
 Tutorial #2 | tutorial2.html
 User Interface Compiler (uic) | uic.html
 Using Custom TQDialogs | motif-walkthrough-4.html
-Using Existing Dialogs with QMotifDialog | motif-walkthrough-5.html
+Using Existing Dialogs with TQMotifDialog | motif-walkthrough-5.html
 Using TQt Main Window Classes | motif-walkthrough-6.html
 Using TQt Standard Dialogs | motif-walkthrough-3.html
 Using menus | menu-example.html
@@ -1089,13 +1089,13 @@ tqbutton.h Include File | tqbutton-h.html
 tqbuttongroup.h Include File | tqbuttongroup-h.html
 tqcache.h Include File | tqcache-h.html
 tqcanvas.h Include File | tqcanvas-h.html
-ntqcdestyle.h Include File | qcdestyle-h.html
+tqcdestyle.h Include File | tqcdestyle-h.html
 tqcheckbox.h Include File | tqcheckbox-h.html
 tqclipboard.h Include File | tqclipboard-h.html
 tqcolor.h Include File | tqcolor-h.html
 tqcolordialog.h Include File | tqcolordialog-h.html
 tqcombobox.h Include File | tqcombobox-h.html
-ntqcommonstyle.h Include File | qcommonstyle-h.html
+tqcommonstyle.h Include File | tqcommonstyle-h.html
 tqcstring.h Include File | tqcstring-h.html
 ntqcursor.h Include File | qcursor-h.html
 tqdatabrowser.h Include File | tqdatabrowser-h.html
@@ -1175,11 +1175,11 @@ tqmenudata.h Include File | tqmenudata-h.html
 ntqmessagebox.h Include File | qmessagebox-h.html
 ntqmetaobject.h Include File | qmetaobject-h.html
 tqmime.h Include File | tqmime-h.html
-qmotif.h Include File | qmotif-h.html
-qmotifdialog.h Include File | qmotifdialog-h.html
-ntqmotifplusstyle.h Include File | qmotifplusstyle-h.html
-ntqmotifstyle.h Include File | qmotifstyle-h.html
-qmotifwidget.h Include File | qmotifwidget-h.html
+tqmotif.h Include File | tqmotif-h.html
+tqmotifdialog.h Include File | tqmotifdialog-h.html
+tqmotifplusstyle.h Include File | tqmotifplusstyle-h.html
+tqmotifstyle.h Include File | tqmotifstyle-h.html
+tqmotifwidget.h Include File | tqmotifwidget-h.html
 tqmovie.h Include File | tqmovie-h.html
 tqmultilineedit.h Include File | tqmultilineedit-h.html
 tqmutex.h Include File | tqmutex-h.html
@@ -1199,7 +1199,7 @@ tqpen.h Include File | tqpen-h.html
 tqpicture.h Include File | tqpicture-h.html
 tqpixmap.h Include File | tqpixmap-h.html
 tqpixmapcache.h Include File | tqpixmapcache-h.html
-ntqplatinumstyle.h Include File | qplatinumstyle-h.html
+tqplatinumstyle.h Include File | tqplatinumstyle-h.html
 tqpngio.h Include File | tqpngio-h.html
 tqpoint.h Include File | tqpoint-h.html
 tqpointarray.h Include File | tqpointarray-h.html
@@ -1227,7 +1227,7 @@ tqsemaphore.h Include File | tqsemaphore-h.html
 tqserversocket.h Include File | tqserversocket-h.html
 tqsessionmanager.h Include File | tqsessionmanager-h.html
 tqsettings.h Include File | tqsettings-h.html
-ntqsgistyle.h Include File | qsgistyle-h.html
+tqsgistyle.h Include File | tqsgistyle-h.html
 tqsignal.h Include File | tqsignal-h.html
 tqsignalmapper.h Include File | tqsignalmapper-h.html
 tqsimplerichtext.h Include File | tqsimplerichtext-h.html
@@ -1305,7 +1305,7 @@ tqwidgetfactory.h Include File | tqwidgetfactory-h.html
 tqwidgetplugin.h Include File | tqwidgetplugin-h.html
 tqwidgetstack.h Include File | tqwidgetstack-h.html
 ntqwindowdefs.h Include File | qwindowdefs-h.html
-ntqwindowsstyle.h Include File | qwindowsstyle-h.html
+tqwindowsstyle.h Include File | tqwindowsstyle-h.html
 tqwizard.h Include File | tqwizard-h.html
 tqwmatrix.h Include File | tqwmatrix-h.html
 tqworkspace.h Include File | tqworkspace-h.html

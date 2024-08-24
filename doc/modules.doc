@@ -60,7 +60,7 @@ with each Edition.
 \i \link table.html Table Module\endlink
 \i \link workspace.html Workspace (MDI) Module\endlink
 \i \link xml.html XML Module\endlink
-\i \link motif-extension.html QMotif Extension\endlink
+\i \link motif-extension.html TQMotif Extension\endlink
 \i \link netscape-plugin.html Netscape Plugin Extension\endlink
 \endlist
 

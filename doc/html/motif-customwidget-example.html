@@ -50,7 +50,7 @@ public:
     MainWindow();
 
 private:
-    <a href="qmotifwidget.html">TQMotifWidget</a> *customwidget;
+    <a href="tqmotifwidget.html">TQMotifWidget</a> *customwidget;
 };
 
 #endif // MAINWINDOW_H
@@ -61,14 +61,14 @@ private:
 <p> <pre>#include "mainwindow.h"
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qmotif-h.html">qmotif.h</a>&gt;
+#include &lt;<a href="tqmotif-h.html">tqmotif.h</a>&gt;
 
 
 int main( int argc, char **argv )
 {
     XtSetLanguageProc( NULL, NULL, NULL );
 
-    <a href="qmotif.html">TQMotif</a> integrator( "customwidget" );
+    <a href="tqmotif.html">TQMotif</a> integrator( "customwidget" );
     <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
 
     MainWindow mainwindow;
@@ -86,7 +86,7 @@ int main( int argc, char **argv )
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 
-#include &lt;<a href="qmotifwidget-h.html">qmotifwidget.h</a>&gt;
+#include &lt;<a href="tqmotifwidget-h.html">tqmotifwidget.h</a>&gt;
 
 #include &lt;Xm/Form.h&gt;
 #include &lt;Xm/PushB.h&gt;
@@ -103,7 +103,7 @@ int main( int argc, char **argv )
     <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( <a href="tqobject.html#tr">tr</a>("This is a TQMainWindow with an XmText widget.") );
 
     customwidget =
-        new <a href="qmotifwidget.html">TQMotifWidget</a>( this, xmFormWidgetClass, NULL, 0, "form" );
+        new <a href="tqmotifwidget.html">TQMotifWidget</a>( this, xmFormWidgetClass, NULL, 0, "form" );
 
     XmString str;
     Arg args[6];

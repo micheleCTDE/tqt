@@ -14,7 +14,7 @@
 #include <tqprogressbar.h>
 #include <tqlayout.h>
 
-#include <ntqmotifstyle.h>
+#include <tqmotifstyle.h>
 
 /*
  * Constructor

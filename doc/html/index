@@ -530,8 +530,8 @@
 "TQButtonGroup::setExclusive" tqbuttongroup.html#setExclusive
 "TQButtonGroup::setRadioButtonExclusive" tqbuttongroup.html#setRadioButtonExclusive
 "TQByteArray" tqbytearray.html
-"QCDEStyle" ntqcdestyle.html
-"QCDEStyle::~QCDEStyle" ntqcdestyle.html#~QCDEStyle
+"TQCDEStyle" tqcdestyle.html
+"TQCDEStyle::~TQCDEStyle" tqcdestyle.html#~TQCDEStyle
 "TQCString" tqcstring.html
 "TQCString::append" tqcstring.html#append
 "TQCString::contains" tqcstring.html#contains
@@ -1020,7 +1020,7 @@
 "TQComboTableItem::setStringList" tqcombotableitem.html#setStringList
 "TQComboTableItem::text" tqcombotableitem.html#text
 "TQComboTableItem::~TQComboTableItem" tqcombotableitem.html#~TQComboTableItem
-"QCommonStyle" ntqcommonstyle.html
+"TQCommonStyle" tqcommonstyle.html
 "QComponentFactory::createInstance" qcomponentfactory.html#createInstance
 "QComponentFactory::registerComponent" qcomponentfactory.html#registerComponent
 "QComponentFactory::registerServer" qcomponentfactory.html#registerServer
@@ -4041,23 +4041,23 @@
 "TQMimeSourceFactory::setText" tqmimesourcefactory.html#setText
 "TQMimeSourceFactory::takeDefaultFactory" tqmimesourcefactory.html#takeDefaultFactory
 "TQMimeSourceFactory::~TQMimeSourceFactory" tqmimesourcefactory.html#~TQMimeSourceFactory
-"QMotif" qmotif.html
-"QMotif::applicationContext" qmotif.html#applicationContext
-"QMotif::x11Display" qmotif.html#x11Display
-"QMotif::~QMotif" qmotif.html#~QMotif
-"QMotifDialog" qmotifdialog.html
-"QMotifDialog::acceptCallback" qmotifdialog.html#acceptCallback
-"QMotifDialog::dialog" qmotifdialog.html#dialog
-"QMotifDialog::rejectCallback" qmotifdialog.html#rejectCallback
-"QMotifDialog::shell" qmotifdialog.html#shell
-"QMotifDialog::~QMotifDialog" qmotifdialog.html#~QMotifDialog
-"QMotifPlusStyle" ntqmotifplusstyle.html
-"QMotifStyle" ntqmotifstyle.html
-"QMotifStyle::setUseHighlightColors" ntqmotifstyle.html#setUseHighlightColors
-"QMotifStyle::useHighlightColors" ntqmotifstyle.html#useHighlightColors
-"QMotifWidget" qmotifwidget.html
-"QMotifWidget::motifWidget" qmotifwidget.html#motifWidget
-"QMotifWidget::~QMotifWidget" qmotifwidget.html#~QMotifWidget
+"TQMotif" tqmotif.html
+"TQMotif::applicationContext" tqmotif.html#applicationContext
+"TQMotif::x11Display" tqmotif.html#x11Display
+"TQMotif::~TQMotif" tqmotif.html#~TQMotif
+"TQMotifDialog" tqmotifdialog.html
+"TQMotifDialog::acceptCallback" tqmotifdialog.html#acceptCallback
+"TQMotifDialog::dialog" tqmotifdialog.html#dialog
+"TQMotifDialog::rejectCallback" tqmotifdialog.html#rejectCallback
+"TQMotifDialog::shell" tqmotifdialog.html#shell
+"TQMotifDialog::~TQMotifDialog" tqmotifdialog.html#~TQMotifDialog
+"TQMotifPlusStyle" tqmotifplusstyle.html
+"TQMotifStyle" tqmotifstyle.html
+"TQMotifStyle::setUseHighlightColors" tqmotifstyle.html#setUseHighlightColors
+"TQMotifStyle::useHighlightColors" tqmotifstyle.html#useHighlightColors
+"TQMotifWidget" tqmotifwidget.html
+"TQMotifWidget::motifWidget" tqmotifwidget.html#motifWidget
+"TQMotifWidget::~TQMotifWidget" tqmotifwidget.html#~TQMotifWidget
 "QMouseEvent" qmouseevent.html
 "QMouseEvent::accept" qmouseevent.html#accept
 "QMouseEvent::button" qmouseevent.html#button
@@ -4538,9 +4538,9 @@
 "TQPixmapCache::insert" tqpixmapcache.html#insert
 "TQPixmapCache::remove" tqpixmapcache.html#remove
 "TQPixmapCache::setCacheLimit" tqpixmapcache.html#setCacheLimit
-"QPlatinumStyle" ntqplatinumstyle.html
-"QPlatinumStyle::drawRiffles" ntqplatinumstyle.html#drawRiffles
-"QPlatinumStyle::mixedColor" ntqplatinumstyle.html#mixedColor
+"TQPlatinumStyle" tqplatinumstyle.html
+"TQPlatinumStyle::drawRiffles" tqplatinumstyle.html#drawRiffles
+"TQPlatinumStyle::mixedColor" tqplatinumstyle.html#mixedColor
 "QPluginManager::queryInterface" qpluginmanager.html#queryInterface
 "TQPoint" tqpoint.html
 "TQPoint::isNull" tqpoint.html#isNull
@@ -5061,8 +5061,8 @@
 "QResizeEvent" qresizeevent.html
 "QResizeEvent::oldSize" qresizeevent.html#oldSize
 "QResizeEvent::size" qresizeevent.html#size
-"QSGIStyle" ntqsgistyle.html
-"QSGIStyle::~QSGIStyle" ntqsgistyle.html#~QSGIStyle
+"TQSGIStyle" tqsgistyle.html
+"TQSGIStyle::~TQSGIStyle" tqsgistyle.html#~TQSGIStyle
 "TQScrollBar" tqscrollbar.html
 "TQScrollBar::doAutoRepeat" tqscrollbar.html#doAutoRepeat
 "TQScrollBar::draggingSlider" tqscrollbar.html#draggingSlider
@@ -7613,7 +7613,7 @@
 "TQWindowsMime::initialize" tqwindowsmime.html#initialize
 "TQWindowsMime::mimeFor" tqwindowsmime.html#mimeFor
 "TQWindowsMime::~TQWindowsMime" tqwindowsmime.html#~TQWindowsMime
-"QWindowsStyle" ntqwindowsstyle.html
+"TQWindowsStyle" tqwindowsstyle.html
 "TQWizard" tqwizard.html
 "TQWizard::addPage" tqwizard.html#addPage
 "TQWizard::appropriate" tqwizard.html#appropriate
@@ -7894,7 +7894,7 @@
 "Tutorial #2" tutorial2.html
 "User Interface Compiler (uic)" uic.html
 "Using Custom TQDialogs" motif-walkthrough-4.html
-"Using Existing Dialogs with QMotifDialog" motif-walkthrough-5.html
+"Using Existing Dialogs with TQMotifDialog" motif-walkthrough-5.html
 "Using TQt Main Window Classes" motif-walkthrough-6.html
 "Using TQt Standard Dialogs" motif-walkthrough-3.html
 "Using menus" menu-example.html

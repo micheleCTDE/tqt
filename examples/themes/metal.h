@@ -19,7 +19,7 @@
 
 #ifndef TQT_NO_STYLE_WINDOWS
 
-#include <ntqwindowsstyle.h>
+#include <tqwindowsstyle.h>
 
 
 class MetalStyle : public TQWindowsStyle

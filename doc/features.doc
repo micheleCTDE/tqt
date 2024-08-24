@@ -185,21 +185,21 @@ The available options are:
 
 \header \i31 GUI Styles
 \row \i TQT_NO_STYLE_WINDOWS
-     \i Microsoft Windows style (\l QWindowsStyle)
+     \i Microsoft Windows style (\l TQWindowsStyle)
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_STYLE_MOTIF
-     \i OSF Motif style (\l QMotifStyle)
+     \i OSF Motif style (\l TQMotifStyle)
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_STYLE_CDE
-     \i Open Group CDE style (\l QCDEStyle)
+     \i Open Group CDE style (\l TQCDEStyle)
      \i TQT_NO_STYLE_MOTIF
 \row \i TQT_NO_STYLE_AQUA
      \i MacOS X style (\l QAquaStyle)
 \row \i TQT_NO_STYLE_PLATINUM
-     \i MacOS 9 style (\l QPlatinumStyle)
+     \i MacOS 9 style (\l TQPlatinumStyle)
      \i TQT_NO_WIDGETS
 \row \i TQT_NO_STYLE_SGI
-     \i SGI style (\l QSGIStyle)
+     \i SGI style (\l TQSGIStyle)
      \i TQT_NO_STYLE_MOTIF
 
 \header \i31 Dialogs

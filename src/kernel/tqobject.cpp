@@ -61,7 +61,7 @@
 #include <ctype.h>
 #include <stdlib.h>
 
-// Keep in sync with duplicate definition in qcommonstyle.cpp
+// Keep in sync with duplicate definition in tqcommonstyle.cpp
 class TQStyleControlElementDataPrivate {
 	public:
 		bool isTQPushButton;

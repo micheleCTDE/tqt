@@ -96,7 +96,7 @@ static TQFontDatabase *fontDataBase = 0;
 TQString assistantPath();
 
 #ifdef TQ_WS_MAC
-#include <ntqwindowsstyle.h>
+#include <tqwindowsstyle.h>
 static void setupStyle(TQWidget *w)
 {
     static TQStyle *windowsStyle = 0;

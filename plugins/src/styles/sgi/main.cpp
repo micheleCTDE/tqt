@@ -1,5 +1,5 @@
 #include <tqstyleplugin.h>
-#include <ntqsgistyle.h>
+#include <tqsgistyle.h>
 
 class SGIStyle : public TQStylePlugin
 {
