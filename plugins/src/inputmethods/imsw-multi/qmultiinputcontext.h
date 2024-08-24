@@ -48,7 +48,7 @@
 #include <ntqnamespace.h>
 #include <tqwidget.h>
 #include <ntqinputcontext.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 #include <tqintdict.h>
 
 class TQPopupMenu;

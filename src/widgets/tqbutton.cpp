@@ -49,7 +49,7 @@
 #include "ntqapplication.h"
 #include "tqpushbutton.h"
 #include "tqradiobutton.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "../kernel/qinternal_p.h"
 
 #if defined(QT_ACCESSIBILITY_SUPPORT)

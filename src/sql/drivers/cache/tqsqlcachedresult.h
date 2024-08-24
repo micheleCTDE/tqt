@@ -51,7 +51,7 @@
 //
 //
 
-#include <ntqglobal.h>
+#include <tqglobal.h>
 #include <ntqvariant.h>
 #include <tqptrvector.h>
 #include <tqvaluevector.h>

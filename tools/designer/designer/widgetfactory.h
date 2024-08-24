@@ -53,7 +53,7 @@
 #include <tqradiobutton.h>
 #include <tqbuttongroup.h>
 #include <tqwidgetstack.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 #include <tqtoolbox.h>
 
 #include "metadatabase.h"

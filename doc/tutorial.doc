@@ -1654,7 +1654,7 @@ the point calculated above. In the same operation we convert the
 point into the widget's coordinate system (see \link coordsys.html The
 Coordinate System\endlink).
 
-The tqRound() function is an inline function defined in ntqglobal.h (included
+The tqRound() function is an inline function defined in tqglobal.h (included
 by all other TQt header files). tqRound() rounds a double to the closest
 integer.
 

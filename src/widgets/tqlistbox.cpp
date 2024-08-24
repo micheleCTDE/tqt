@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #if defined(Q_CC_BOR)
 // needed for qsort() because of a std namespace problem on Borland
 #include "qplatformdefs.h"
@@ -57,7 +57,7 @@
 #include "tqstringlist.h"
 #include "tqstyle.h"
 #include "tqpopupmenu.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "ntqaccessible.h"
 #endif

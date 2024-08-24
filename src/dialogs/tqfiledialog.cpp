@@ -65,7 +65,7 @@
 #include "ntqcursor.h"
 #include "tqdragobject.h"
 #include "tqfile.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqhbox.h"
 #include "tqheader.h"
 #include "tqlabel.h"
@@ -115,7 +115,7 @@
 
 #ifdef TQ_WS_MAC
 #include "qt_mac.h"
-extern TQString qt_mac_precomposeFileName(const TQString &); // qglobal.cpp
+extern TQString qt_mac_precomposeFileName(const TQString &); // tqglobal.cpp
 #undef check
 #endif
 

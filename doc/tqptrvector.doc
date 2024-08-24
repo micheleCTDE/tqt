@@ -360,7 +360,7 @@
 
 
 /*!
-    \fn void TQPtrVector::toList( QGList *list ) const
+    \fn void TQPtrVector::toList( TQGList *list ) const
 
     \internal
 

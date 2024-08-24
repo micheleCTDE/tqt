@@ -38,8 +38,8 @@
 **
 **********************************************************************/
 
-#include "ntqglist.h"
-#include "ntqgvector.h"
+#include "tqglist.h"
+#include "tqgvector.h"
 #include "tqdatastream.h"
 #include "tqvaluelist.h"
 
@@ -48,7 +48,7 @@
 #endif // defined(TQT_THREAD_SUPPORT)
 
 /*!
-  \class TQLNode ntqglist.h
+  \class TQLNode tqglist.h
   \reentrant
   \ingroup collection
   \brief The TQLNode class is an internal class for the TQPtrList template collection.
@@ -78,7 +78,7 @@
 
 
 /*!
-  \class TQGList ntqglist.h
+  \class TQGList tqglist.h
   \reentrant
   \ingroup collection
   \brief The TQGList class is an internal class for implementing TQt collection classes.
@@ -1379,7 +1379,7 @@ TQLNode* TQGList::erase( TQLNode* it )
  *****************************************************************************/
 
 /*!
-  \class TQGListIterator ntqglist.h
+  \class TQGListIterator tqglist.h
   \reentrant
   \ingroup collection
   \brief The TQGListIterator class is an internal class for implementing TQPtrListIterator.

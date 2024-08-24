@@ -2,7 +2,7 @@
   global:
   extern "C++"
   {
-	QGuardedPtrPrivate::*
+	TQGuardedPtrPrivate::*
   };
   local:
   extern "C++"
@@ -19,7 +19,7 @@
 	TQHttpRequest::*;
 	TQHttpResponseHeader::*;
 	TQMainWindowLayout::*;
-	Q*Private::*;    # collides with QGuardedPtrPrivate
+	Q*Private::*;    # collides with TQGuardedPtrPrivate
 	QPSPrinter*;
 	Q*RegExpEngine::*;
 	Q*SvgDevice::*;

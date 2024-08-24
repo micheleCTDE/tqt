@@ -419,8 +419,8 @@ TQGridView Class | tqgridview.html
 TQGridView Member List | tqgridview-members.html
 TQGroupBox Class | tqgroupbox.html
 TQGroupBox Member List | tqgroupbox-members.html
-QGuardedPtr Class | ntqguardedptr.html
-QGuardedPtr Member List | qguardedptr-members.html
+TQGuardedPtr Class | tqguardedptr.html
+TQGuardedPtr Member List | tqguardedptr-members.html
 TQHBox Class | tqhbox.html
 TQHBox Member List | tqhbox-members.html
 TQHBoxLayout Class | tqhboxlayout.html
@@ -1137,11 +1137,11 @@ tqftp.h Include File | tqftp-h.html
 tqgb18030codec.h Include File | tqgb18030codec-h.html
 tqgl.h Include File | tqgl-h.html
 tqglcolormap.h Include File | tqglcolormap-h.html
-ntqglobal.h Include File | qglobal-h.html
+tqglobal.h Include File | tqglobal-h.html
 tqgrid.h Include File | tqgrid-h.html
 tqgridview.h Include File | tqgridview-h.html
 tqgroupbox.h Include File | tqgroupbox-h.html
-ntqguardedptr.h Include File | qguardedptr-h.html
+tqguardedptr.h Include File | tqguardedptr-h.html
 tqhbox.h Include File | tqhbox-h.html
 tqhbuttongroup.h Include File | tqhbuttongroup-h.html
 tqheader.h Include File | tqheader-h.html

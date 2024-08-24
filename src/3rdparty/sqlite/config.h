@@ -1,4 +1,4 @@
-#include <ntqglobal.h>
+#include <tqglobal.h>
 #include <ntqconfig.h>
 
 #ifndef TQT_POINTER_SIZE

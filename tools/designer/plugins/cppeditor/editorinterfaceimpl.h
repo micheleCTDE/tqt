@@ -37,7 +37,7 @@
 
 #include <editorinterface.h>
 #include <tqobject.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 
 class TQTimer;
 class ViewManager;

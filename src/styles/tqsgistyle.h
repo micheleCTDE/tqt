@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqmotifstyle.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqwidget.h"
 #endif // QT_H
 

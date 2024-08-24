@@ -50,7 +50,7 @@
 #include "tqtimer.h"
 #include "tqwhatsthis.h"
 #include "tqobjectlist.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "qeffects_p.h"
 #include "ntqcursor.h"
 #include "tqstyle.h"

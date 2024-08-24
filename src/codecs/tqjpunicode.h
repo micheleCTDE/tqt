@@ -71,7 +71,7 @@
 #define TQJPUNICODE_H
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #endif // QT_H
 
 #ifndef TQT_NO_BIG_CODECS

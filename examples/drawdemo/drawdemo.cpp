@@ -176,7 +176,7 @@ DrawView::DrawView()
     // ourDrawFunctions-array.
     for ( i=0; (n=ourDrawFunctions[i].name) != 0; i++ ) {
         int w = fm.width( n );
-        maxwidth = TQMAX(w,maxwidth); // TQMAX is a macro defined in ntqglobal.h
+        maxwidth = TQMAX(w,maxwidth); // TQMAX is a macro defined in tqglobal.h
                                      // and returns the biggest of to values.
 	// Due to its macro nature one should use it with care and with
 	// constant parameters only. 

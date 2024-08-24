@@ -1,12 +1,10 @@
 /****************************************************************************
 **
-** Macros for pasting tokens; utilized by our generic classes
+** ...
 **
-** Created : 920529
+** Copyright (C) 2001-2008 Trolltech ASA.  All rights reserved.
 **
-** Copyright (C) 1992-2008 Trolltech ASA.  All rights reserved.
-**
-** This file is part of the tools module of the TQt GUI Toolkit.
+** This file is part of the kernel module of the TQt GUI Toolkit.
 **
 ** This file may be used under the terms of the GNU General
 ** Public License versions 2.0 or 3.0 as published by the Free
@@ -38,9 +36,37 @@
 **
 **********************************************************************/
 
-#ifndef TQGENERIC_H
-#define TQGENERIC_H
+#include "tqgplugin.h"
 
-#error "do not include ntqgeneric.h any more"
+#ifndef TQT_NO_COMPONENT
 
-#endif // TQGENERIC_H
+#include <private/qcom_p.h>
+
+TQGPlugin::TQGPlugin()
+    : _iface( 0 )
+{
+}
+
+TQGPlugin::TQGPlugin( TQUnknownInterface *i )
+    : _iface( i )
+{
+}
+
+TQGPlugin::~TQGPlugin()
+{
+}
+
+TQUnknownInterface* TQGPlugin::iface()
+{
+    Q_ASSERT( _iface );
+    TQUnknownInterface *i;
+    _iface->queryInterface( IID_QUnknown, &i );
+    return i;
+}
+
+void TQGPlugin::setIface( TQUnknownInterface *iface )
+{
+    _iface = iface;
+}
+
+#endif // TQT_NO_COMPONENT

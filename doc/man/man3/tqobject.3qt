@@ -203,7 +203,7 @@ TQObjects organize themselves in object trees. When you create a TQObject with a
 .PP
 Every object has an object name() and can report its className() and whether it inherits() another class in the TQObject inheritance hierarchy.
 .PP
-When an object is deleted, it emits a destroyed() signal. You can catch this signal to avoid dangling references to TQObjects. The QGuardedPtr class provides an elegant way to use this feature.
+When an object is deleted, it emits a destroyed() signal. You can catch this signal to avoid dangling references to TQObjects. The TQGuardedPtr class provides an elegant way to use this feature.
 .PP
 TQObjects can receive events through event() and filter the events of other objects. See installEventFilter() and eventFilter() for details. A convenience handler, childEvent(), can be reimplemented to catch child events.
 .PP

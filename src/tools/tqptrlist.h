@@ -40,7 +40,7 @@
 #define TQPTRLIST_H
 
 #ifndef QT_H
-#include "ntqglist.h"
+#include "tqglist.h"
 #endif // QT_H
 
 template<class type>

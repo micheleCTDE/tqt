@@ -52,7 +52,7 @@
 //
 //
 
-#include "ntqglobal.h"
+#include "tqglobal.h"
 
 class TQKeyEvent;
 class TQWidget;

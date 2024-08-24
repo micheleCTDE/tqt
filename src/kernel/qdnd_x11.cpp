@@ -48,7 +48,7 @@
 #include "tqintdict.h"
 #include "tqdatetime.h"
 #include "tqdict.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqdragobject.h"
 #include "tqobjectlist.h"
 #include "ntqcursor.h"

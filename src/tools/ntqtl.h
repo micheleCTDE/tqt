@@ -42,7 +42,7 @@
 #define TQTL_H
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #include "tqtextstream.h"
 #include "tqstring.h"
 #endif // QT_H

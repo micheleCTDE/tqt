@@ -42,7 +42,7 @@
 #include <tqpopupmenu.h>
 #include <tqptrlist.h>
 #include <tqtoolbar.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 #include "../shared/widgetdatabase.h"
 
 //class TQDesignerPopupMenu;

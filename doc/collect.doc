@@ -105,7 +105,7 @@ The rest of this page dicusses the pointer-based containers.
 \section1 Architecture of the pointer-based containers
 
 There are four internal base classes for the pointer-based
-containers (QGCache, QGDict, QGList and QGVector) that operate on
+containers (TQGCache, TQGDict, TQGList and TQGVector) that operate on
 void pointers. A thin template layer implements the actual
 collections by casting item pointers to and from void pointers.
 

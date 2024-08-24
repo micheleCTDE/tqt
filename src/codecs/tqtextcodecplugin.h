@@ -42,7 +42,7 @@
 #define TQTEXTCODECPLUGIN_H
 
 #ifndef QT_H
-#include "ntqgplugin.h"
+#include "tqgplugin.h"
 #include "tqstringlist.h"
 #endif // QT_H
 

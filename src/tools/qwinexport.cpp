@@ -3,7 +3,7 @@
 #include <tqcanvas.h>
 #include <ntqaccessible.h>
 #include <ntqconnection.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 #include <tqobject.h>
 #include <tqpoint.h>
 #include <tqrect.h>

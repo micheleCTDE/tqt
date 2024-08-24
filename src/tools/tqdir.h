@@ -42,7 +42,7 @@
 #define TQDIR_H
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #include "tqstrlist.h"
 #include "tqfileinfo.h"
 #endif // QT_H

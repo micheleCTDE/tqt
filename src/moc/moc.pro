@@ -20,11 +20,11 @@ SOURCES		= ../tools/tqbuffer.cpp	    \
 		  ../tools/tqfile.cpp	    \
 		  ../tools/tqdir.cpp	    \
 		  ../tools/tqfileinfo.cpp    \
-		  ../tools/qgarray.cpp	    \
-		  ../tools/qgdict.cpp	    \
-		  ../tools/qglist.cpp	    \
-		  ../tools/qglobal.cpp	    \
-		  ../tools/qgvector.cpp	    \
+		  ../tools/tqgarray.cpp	    \
+		  ../tools/tqgdict.cpp	    \
+		  ../tools/tqglist.cpp	    \
+		  ../tools/tqglobal.cpp	    \
+		  ../tools/tqgvector.cpp	    \
 		  ../tools/tqiodevice.cpp    \
 		  ../tools/tqregexp.cpp	    \
 		  ../tools/tqstring.cpp	    \
@@ -34,7 +34,7 @@ SOURCES		= ../tools/tqbuffer.cpp	    \
 		  ../tools/tqtextstream.cpp  \
 		  ../tools/tqbitarray.cpp    \
 		  ../tools/tqmap.cpp         \
-		  ../tools/qgcache.cpp      \
+		  ../tools/tqgcache.cpp      \
 		  ../codecs/tqtextcodec.cpp \
 		  ../codecs/tqutfcodec.cpp
 

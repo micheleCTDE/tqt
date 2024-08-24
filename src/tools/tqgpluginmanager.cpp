@@ -36,7 +36,7 @@
 **
 **********************************************************************/
 
-#include "qgpluginmanager_p.h"
+#include "tqgpluginmanager_p.h"
 #ifndef TQT_NO_COMPONENT
 #include "qcomlibrary_p.h"
 #include "tqmap.h"

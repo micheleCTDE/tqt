@@ -43,7 +43,7 @@
 #include <tqstringlist.h>
 #include <tqdir.h>
 #include <ntqmessagebox.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 #include <stdlib.h>
 #include <stdio.h>
 #include <tqtextcodec.h>

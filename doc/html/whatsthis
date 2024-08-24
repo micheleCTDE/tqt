@@ -330,7 +330,7 @@ Template class that provides a list. | TQPtrList
 Template class that provides a queue. | TQPtrQueue
 Template class that provides a stack. | TQPtrStack
 Template class that provides arrays of simple types. | TQMemArray
-Template class that provides guarded pointers to TQObjects. | QGuardedPtr
+Template class that provides guarded pointers to TQObjects. | TQGuardedPtr
 Template class which ensures that implicitly shared and explicitly shared classes reference unique data. | TQDeepCopy
 Template collection class that provides a vector (array). | TQPtrVector
 Text object on a TQCanvas. | TQCanvasText

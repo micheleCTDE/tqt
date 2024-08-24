@@ -2944,18 +2944,18 @@
     <section ref="tqgroupbox-members.html" title="List of All Member Functions"/>
     <section ref="tqgroupbox-h.html" title="Header File"/>
 </section>
-<section ref="ntqguardedptr.html" title="QGuardedPtr Class Reference">
-    <keyword ref="ntqguardedptr.html">QGuardedPtr</keyword>
-    <keyword ref="ntqguardedptr.html#isNull">isNull</keyword>
-    <keyword ref="ntqguardedptr.html#operator-T-*">operator T *</keyword>
-    <keyword ref="ntqguardedptr.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqguardedptr.html#operator*">operator*</keyword>
-    <keyword ref="ntqguardedptr.html#operator--gt">operator-&gt;</keyword>
-    <keyword ref="ntqguardedptr.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqguardedptr.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqguardedptr.html#~QGuardedPtr">~QGuardedPtr</keyword>
-    <section ref="qguardedptr-members.html" title="List of All Member Functions"/>
-    <section ref="qguardedptr-h.html" title="Header File"/>
+<section ref="tqguardedptr.html" title="TQGuardedPtr Class Reference">
+    <keyword ref="tqguardedptr.html">TQGuardedPtr</keyword>
+    <keyword ref="tqguardedptr.html#isNull">isNull</keyword>
+    <keyword ref="tqguardedptr.html#operator-T-*">operator T *</keyword>
+    <keyword ref="tqguardedptr.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqguardedptr.html#operator*">operator*</keyword>
+    <keyword ref="tqguardedptr.html#operator--gt">operator-&gt;</keyword>
+    <keyword ref="tqguardedptr.html#operator-eq">operator=</keyword>
+    <keyword ref="tqguardedptr.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqguardedptr.html#~TQGuardedPtr">~TQGuardedPtr</keyword>
+    <section ref="tqguardedptr-members.html" title="List of All Member Functions"/>
+    <section ref="tqguardedptr-h.html" title="Header File"/>
 </section>
 <section ref="tqhbox.html" title="TQHBox Class Reference">
     <keyword ref="tqhbox.html">TQHBox</keyword>

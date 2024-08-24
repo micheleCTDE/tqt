@@ -667,7 +667,7 @@ void tqSystemWarning( const char* msg, int code )
     Prints a warning message containing the source code file name and
     line number if \a test is FALSE.
 
-    This is really a macro defined in \c ntqglobal.h.
+    This is really a macro defined in \c tqglobal.h.
 
     Q_ASSERT is useful for testing pre- and post-conditions.
 
@@ -677,7 +677,7 @@ void tqSystemWarning( const char* msg, int code )
 	// File: div.cpp
 	//
 
-	#include <ntqglobal.h>
+	#include <tqglobal.h>
 
 	int divide( int a, int b )
 	{
@@ -704,7 +704,7 @@ void tqSystemWarning( const char* msg, int code )
     If \a p is 0, prints a warning message containing the source code file
     name and line number, saying that the program ran out of memory.
 
-    This is really a macro defined in \c ntqglobal.h.
+    This is really a macro defined in \c tqglobal.h.
 
     Example:
     \code

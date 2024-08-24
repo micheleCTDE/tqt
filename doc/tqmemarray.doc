@@ -288,8 +288,8 @@
 
     New elements are not initialized.
 
-    \a optim is either \c QGArray::MemOptim (the default) or
-    \c QGArray::SpeedOptim.
+    \a optim is either \c TQGArray::MemOptim (the default) or
+    \c TQGArray::SpeedOptim.
 
     <b>Note:</b> By default, \c SpeedOptim is not available for general
     use since it is only available if TQt is built in a particular

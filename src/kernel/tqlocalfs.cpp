@@ -47,7 +47,7 @@
 #include "tqurlinfo.h"
 #include "ntqapplication.h"
 #include "tqurloperator.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 
 //#define TQLOCALFS_DEBUG
 

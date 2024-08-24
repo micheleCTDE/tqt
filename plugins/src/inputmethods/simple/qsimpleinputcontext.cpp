@@ -44,7 +44,7 @@
 
 #include <ntqnamespace.h>
 #include <tqevent.h>
-#include <ntqglobal.h>
+#include <tqglobal.h>
 #include <algorithm>
 
 static const int ignoreKeys[] = {

@@ -42,7 +42,7 @@
 #define TQCACHE_H
 
 #ifndef QT_H
-#include "ntqgcache.h"
+#include "tqgcache.h"
 #endif // QT_H
 
 template<class type>

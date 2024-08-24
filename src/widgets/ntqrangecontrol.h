@@ -42,7 +42,7 @@
 #define TQRANGECONTROL_H
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #include "tqframe.h"
 #endif // QT_H
 

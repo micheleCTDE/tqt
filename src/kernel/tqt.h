@@ -22,7 +22,7 @@ Boston, MA 02110-1301, USA.
 #ifndef TQT_H
 #define TQT_H
 
-#include <ntqglobal.h>
+#include <tqglobal.h>
 
 #define Qt TQt
 

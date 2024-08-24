@@ -29,7 +29,7 @@ kernel {
 		  $$KERNEL_P/tqfontdata_p.h \
 		  $$KERNEL_H/tqfontinfo.h \
 		  $$KERNEL_H/tqfontmetrics.h \
-		  $$KERNEL_H/ntqguardedptr.h \
+		  $$KERNEL_H/tqguardedptr.h \
 		  $$KERNEL_H/ntqgif.h \
 		  $$KERNEL_H/tqiconset.h \
 		  $$KERNEL_H/tqimage.h \
@@ -91,7 +91,7 @@ kernel {
 		  $$KERNEL_H/ntqvariant.h \
 		  $$KERNEL_P/qrichtext_p.h \
 		  $$KERNEL_P/qinternal_p.h \
-		  $$KERNEL_H/ntqgplugin.h \
+		  $$KERNEL_H/tqgplugin.h \
 		  $$KERNEL_H/tqsimplerichtext.h \
 		  $$KERNEL_CPP/qscriptengine_p.h \
 		  $$KERNEL_CPP/tqtextengine_p.h \
@@ -213,7 +213,7 @@ kernel {
 		  $$KERNEL_CPP/qfocusdata.cpp \
 		  $$KERNEL_CPP/tqfont.cpp \
 		  $$KERNEL_CPP/tqfontdatabase.cpp \
-		  $$KERNEL_CPP/qguardedptr.cpp \
+		  $$KERNEL_CPP/tqguardedptr.cpp \
 		  $$KERNEL_CPP/tqiconset.cpp \
 		  $$KERNEL_CPP/tqimage.cpp \
 		  $$KERNEL_CPP/tqimageformatplugin.cpp \
@@ -260,7 +260,7 @@ kernel {
 		  $$KERNEL_CPP/qrichtext.cpp \
 		  $$KERNEL_CPP/qinternal.cpp \
 		  $$KERNEL_CPP/qrichtext_p.cpp \
-		  $$KERNEL_CPP/qgplugin.cpp \
+		  $$KERNEL_CPP/tqgplugin.cpp \
 		  $$KERNEL_CPP/tqsimplerichtext.cpp \
 		  $$KERNEL_CPP/qscriptengine.cpp \
 		  $$KERNEL_CPP/tqtextlayout.cpp \

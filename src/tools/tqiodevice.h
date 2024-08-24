@@ -42,7 +42,7 @@
 #define TQIODEVICE_H
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #include "tqcstring.h"
 #endif // QT_H
 

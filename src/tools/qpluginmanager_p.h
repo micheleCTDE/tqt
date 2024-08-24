@@ -54,7 +54,7 @@
 //
 
 #ifndef QT_H
-#include "qgpluginmanager_p.h"
+#include "tqgpluginmanager_p.h"
 #endif // QT_H
 
 #ifndef TQT_NO_COMPONENT

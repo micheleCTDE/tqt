@@ -3,7 +3,7 @@ diff -du ./config.h /home/harald/troll/qt-3.3/src/3rdparty/sqlite/config.h
 +++ /home/harald/troll/qt-3.3/src/3rdparty/sqlite/config.h	2004-01-08 14:29:23.000000000 +0100
 @@ -1 +1,23 @@
 -#define SQLITE_PTR_SZ 4
-+#include <ntqglobal.h>
++#include <tqglobal.h>
 +#include <ntqconfig.h>
 +
 +#ifndef TQT_POINTER_SIZE

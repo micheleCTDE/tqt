@@ -36,7 +36,7 @@
 
 #include "../interfaces/editorinterface.h"
 #include <tqvbox.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 
 class FormWindow;
 class TQCloseEvent;

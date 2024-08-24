@@ -42,7 +42,7 @@
 #ifdef TQT_THREAD_SUPPORT
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #endif // QT_H
 
 class TQ_EXPORT TQThreadStorageData

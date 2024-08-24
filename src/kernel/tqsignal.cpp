@@ -40,7 +40,7 @@
 
 #include "tqsignal.h"
 #include "ntqmetaobject.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 
 /*!
     \class TQSignal tqsignal.h

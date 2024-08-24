@@ -42,7 +42,7 @@
 #define TQDEEPCOPY_H
 
 #ifndef QT_H
-#  include "ntqglobal.h"
+#  include "tqglobal.h"
 #endif // QT_H
 
 template <class T>

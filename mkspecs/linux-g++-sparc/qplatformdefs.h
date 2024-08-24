@@ -3,7 +3,7 @@
 
 // Get TQt defines/settings
 
-#include "ntqglobal.h"
+#include "tqglobal.h"
 
 #ifndef _DEFAULT_SOURCE
 #  define _DEFAULT_SOURCE

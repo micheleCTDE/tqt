@@ -58,7 +58,7 @@
 #include "tqscrollbar.h"
 #include "tqtabbar.h"
 #include "tqtoolbar.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqlayout.h"
 
 

@@ -42,7 +42,7 @@
 #define TQSIZEPOLICY_H
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #endif // QT_H
 
 // Documentation is in qabstractlayout.cpp.

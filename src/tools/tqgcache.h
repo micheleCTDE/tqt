@@ -43,8 +43,8 @@
 
 #ifndef QT_H
 #include "tqptrcollection.h"
-#include "ntqglist.h"
-#include "ntqgdict.h"
+#include "tqglist.h"
+#include "tqgdict.h"
 #endif // QT_H
 
 

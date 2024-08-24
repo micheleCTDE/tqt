@@ -1,6 +1,6 @@
 /****************************************************************************
 **
-** QGuardedPtr class documentation
+** TQGuardedPtr class documentation
 **
 ** Copyright (C) 1992-2008 Trolltech ASA.  All rights reserved.
 **
@@ -38,7 +38,7 @@
 
 
 /*****************************************************************************
-  QGuardedPtr documentation
+  TQGuardedPtr documentation
  *****************************************************************************/
 
 // Moved to ../src/kernel/qguarderptr.cpp

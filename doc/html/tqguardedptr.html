@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qguardedptr.cpp:40 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqguardedptr.cpp:40 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,8 +33,8 @@ body { background: #ffffff; color: black; }
 
 <p>The TQGuardedPtr class is a template class that provides guarded pointers to TQObjects.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qguardedptr-h.html">ntqguardedptr.h</a>&gt;</tt>
-<p><a href="qguardedptr-members.html">List of all member functions.</a>
+<p><tt>#include &lt;<a href="tqguardedptr-h.html">tqguardedptr.h</a>&gt;</tt>
+<p><a href="tqguardedptr-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQGuardedPtr"><b>TQGuardedPtr</b></a> ()</li>
@@ -114,7 +114,7 @@ or link error will result.
 <p> Constructs a guarded pointer that points to same object as <em>p</em>
 points to.
 
-<h3 class=fn><a name="TQGuardedPtr-3"></a>TQGuardedPtr::TQGuardedPtr ( const&nbsp;<a href="ntqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp;&nbsp;p )
+<h3 class=fn><a name="TQGuardedPtr-3"></a>TQGuardedPtr::TQGuardedPtr ( const&nbsp;<a href="tqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp;&nbsp;p )
 </h3>
 
 <p> Copy one guarded pointer from another. The constructed guarded
@@ -141,7 +141,7 @@ there is no referenced object; otherwise returns FALSE.
 function you can pass a TQGuardedPtr&lt;X&gt; to a function where an X*
 is required.
 
-<h3 class=fn>bool <a name="operator!-eq"></a>TQGuardedPtr::operator!= ( const&nbsp;<a href="ntqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp;&nbsp;p ) const
+<h3 class=fn>bool <a name="operator!-eq"></a>TQGuardedPtr::operator!= ( const&nbsp;<a href="tqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp;&nbsp;p ) const
 </h3>
 
 <p> Inequality operator; implements pointer semantics, the negation of
@@ -160,19 +160,19 @@ operator as you would with a normal C++ pointer.
 <p> Overloaded arrow operator; implements pointer semantics. Just use
 this operator as you would with a normal C++ pointer.
 
-<h3 class=fn><a href="ntqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp; <a name="operator-eq"></a>TQGuardedPtr::operator= ( const&nbsp;<a href="ntqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp;&nbsp;p )
+<h3 class=fn><a href="tqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp; <a name="operator-eq"></a>TQGuardedPtr::operator= ( const&nbsp;<a href="tqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp;&nbsp;p )
 </h3>
 
 <p> Assignment operator. This guarded pointer then points to the same
 object as <em>p</em> points to.
 
-<h3 class=fn><a href="ntqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp; <a name="operator-eq-2"></a>TQGuardedPtr::operator= ( T&nbsp;*&nbsp;p )
+<h3 class=fn><a href="tqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp; <a name="operator-eq-2"></a>TQGuardedPtr::operator= ( T&nbsp;*&nbsp;p )
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Assignment operator. This guarded pointer then points to the same
 object as <em>p</em> points to.
 
-<h3 class=fn>bool <a name="operator-eq-eq"></a>TQGuardedPtr::operator== ( const&nbsp;<a href="ntqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp;&nbsp;p ) const
+<h3 class=fn>bool <a name="operator-eq-eq"></a>TQGuardedPtr::operator== ( const&nbsp;<a href="tqguardedptr.html">TQGuardedPtr</a>&lt;T&gt;&nbsp;&amp;&nbsp;p ) const
 </h3>
 
 <p> Equality operator; implements traditional pointer semantics.

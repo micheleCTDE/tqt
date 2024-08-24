@@ -41,7 +41,7 @@
 #ifndef TQJPEGIO_H
 #define TQJPEGIO_H
 
-#include "ntqglobal.h"
+#include "tqglobal.h"
 
 #ifndef TQT_NO_IMAGEIO_JPEG
 

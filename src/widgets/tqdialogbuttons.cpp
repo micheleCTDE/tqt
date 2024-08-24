@@ -41,7 +41,7 @@
 
 #include <ntqapplication.h>
 #include <tqpushbutton.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 #include <tqmap.h>
 #include <ntqvariant.h>
 #ifndef TQT_NO_DIALOG

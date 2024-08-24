@@ -9,7 +9,7 @@
 
 // Get TQt defines/settings
 
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #define Q_FS_FAT
 
 #define _POSIX_

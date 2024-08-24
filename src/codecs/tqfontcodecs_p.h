@@ -51,7 +51,7 @@
 //
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #include "tqtextcodec.h"
 #endif // QT_H
 

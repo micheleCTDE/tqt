@@ -41,7 +41,7 @@
 #define TQPAIR_H
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #include "tqdatastream.h"
 #endif // QT_H
 

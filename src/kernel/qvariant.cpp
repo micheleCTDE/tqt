@@ -475,7 +475,7 @@ void TQVariant::Private::clear()
     \value UInt  an unsigned int
 
     Note that TQt's definition of bool depends on the compiler.
-    \c ntqglobal.h has the system-dependent definition of bool.
+    \c tqglobal.h has the system-dependent definition of bool.
 */
 
 /*!

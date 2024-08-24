@@ -47,7 +47,7 @@
 #include "tqmap.h"
 #include "tqdir.h"
 #include "tqptrdict.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 
 //#define TQURLOPERATOR_DEBUG
 

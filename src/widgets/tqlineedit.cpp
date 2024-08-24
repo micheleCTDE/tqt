@@ -57,7 +57,7 @@
 #include "tqtimer.h"
 #include "tqpopupmenu.h"
 #include "tqstringlist.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqstyle.h"
 #include "tqwhatsthis.h"
 #include "../kernel/qinternal_p.h"

@@ -41,7 +41,7 @@
 #include "tqlabel.h"
 #include "tqptrdict.h"
 #include "ntqapplication.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqtimer.h"
 #include "qeffects_p.h"
 

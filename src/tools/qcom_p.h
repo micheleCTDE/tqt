@@ -289,7 +289,7 @@ public:		   \
 #endif
 #endif
 
-// this is duplicated at Q_PLUGIN_VERIFICATION_DATA in ntqgplugin.h
+// this is duplicated at Q_PLUGIN_VERIFICATION_DATA in tqgplugin.h
 // NOTE: if you change pattern, you MUST change the pattern in
 // qcomlibrary.cpp as well.  changing the pattern will break all
 // backwards compatibility as well (no old plugins will be loaded).

@@ -597,7 +597,7 @@
     <include location="global" impldecl="in implementation">tqcheckbox.h</include>
     <include location="local" impldecl="in implementation">tabbedbrowser.h</include>
     <include location="global" impldecl="in declaration">tqptrlist.h</include>
-    <include location="global" impldecl="in declaration">ntqguardedptr.h</include>
+    <include location="global" impldecl="in declaration">tqguardedptr.h</include>
     <include location="global" impldecl="in declaration">tqmap.h</include>
     <include location="local" impldecl="in declaration">finddialog.h</include>
     <include location="global" impldecl="in declaration">tqstringlist.h</include>

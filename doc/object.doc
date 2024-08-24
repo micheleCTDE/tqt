@@ -63,7 +63,7 @@ Qt adds these features to C++:
   event-driven GUI;
 \i hierarchical and queryable \link objecttrees.html object
   trees \endlink that organize object ownership in a natural way;
-\i guarded pointers, \l QGuardedPtr, that are automatically
+\i guarded pointers, \l TQGuardedPtr, that are automatically
   set to 0 when the referenced object is destroyed, unlike normal C++
   pointers which become "dangling pointers" when their objects are destroyed.
 \endlist

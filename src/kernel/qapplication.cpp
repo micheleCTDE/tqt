@@ -283,7 +283,7 @@
 
   \headerfile ntqnamespace.h
   \headerfile ntqwindowdefs.h
-  \headerfile ntqglobal.h
+  \headerfile tqglobal.h
 */
 
 /*! \enum TQt::HANDLE

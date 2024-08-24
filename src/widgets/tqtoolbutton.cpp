@@ -54,7 +54,7 @@
 #include "tqiconset.h"
 #include "tqtimer.h"
 #include "tqpopupmenu.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 
 class TQToolButtonPrivate
 {

@@ -49,7 +49,7 @@
 #include <tqaction.h>
 #include <tqmainwindow.h>
 #include <tqmap.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 #include <private/qpluginmanager_p.h>
 #include <tqobjectlist.h>
 

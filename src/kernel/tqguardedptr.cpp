@@ -38,10 +38,10 @@
 **
 **********************************************************************/
 
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 
 /*!
-    \class TQGuardedPtr ntqguardedptr.h
+    \class TQGuardedPtr tqguardedptr.h
     \brief The TQGuardedPtr class is a template class that provides guarded pointers to TQObjects.
 
     \ingroup objectmodel

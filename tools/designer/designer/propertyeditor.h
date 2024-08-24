@@ -38,7 +38,7 @@
 #include <ntqvariant.h>
 #include <tqlistview.h>
 #include <tqptrlist.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 #include <tqtabwidget.h>
 #include <ntqmodules.h>
 #include <tqptrlist.h>

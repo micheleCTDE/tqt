@@ -46,7 +46,7 @@
 #include "tqimage.h"
 #include "tqtimer.h"
 #include "tqdatetime.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqscrollview.h"
 
 /*

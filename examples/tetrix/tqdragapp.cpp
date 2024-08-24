@@ -11,7 +11,7 @@
 #include "tqptrlist.h"
 #include "tqintdict.h"
 #include "tqpopupmenu.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqcolor.h"
 #include "tqwidget.h"
 #include "tqfontmetrics.h"

@@ -43,7 +43,7 @@
 #include "tqpopupmenu.h"
 #include "tqmenubar.h"
 #include "ntqapplication.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 
 class TQMenuItemData {
 public:

@@ -42,7 +42,7 @@
 #define TQMEMARRAY_H
 
 #ifndef QT_H
-#include "ntqgarray.h"
+#include "tqgarray.h"
 #endif // QT_H
 
 

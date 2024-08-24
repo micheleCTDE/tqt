@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #if defined(Q_CC_BOR)
     // needed for qsort() because of a std namespace problem on Borland
 #   include "qplatformdefs.h"
@@ -48,7 +48,7 @@
 #endif
 
 #define	 TQGARRAY_CPP
-#include "ntqgarray.h"
+#include "tqgarray.h"
 #include <stdlib.h>
 #include <string.h>
 
@@ -94,7 +94,7 @@
 */
 
 /*!
-  \class TQGArray ntqgarray.h
+  \class TQGArray tqgarray.h
   \reentrant
   \ingroup shared
   \ingroup collection

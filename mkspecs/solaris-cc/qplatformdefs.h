@@ -3,7 +3,7 @@
 
 // Get TQt defines/settings
 
-#include "ntqglobal.h"
+#include "tqglobal.h"
 
 // Set any POSIX/XOPEN defines at the top of this file to turn on specific APIs
 #define _POSIX_PTHREAD_SEMANTICS

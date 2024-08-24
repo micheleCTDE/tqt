@@ -42,7 +42,7 @@
 #define TQMENUDATA_H
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #include "tqiconset.h" // conversion TQPixmap->TQIconset
 #include "ntqkeysequence.h"
 #include "tqstring.h"

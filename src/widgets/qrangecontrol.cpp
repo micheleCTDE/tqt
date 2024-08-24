@@ -40,7 +40,7 @@
 
 #include "ntqrangecontrol.h"
 #ifndef TQT_NO_RANGECONTROL
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #include <limits.h>
 
 static bool sumOutOfRange(int current, int add);

@@ -19,9 +19,9 @@ OBJS=project.o main.o makefile.o unixmake.o unixmake2.o borland_bmake.o mingw_ma
  	metrowerks_xml.o pbuilder_pbx.o msvc_objectmodel.o property.o meta.o qtmd5.o
 
 #qt code
-QTOBJS=tqstring.o quuid.o tqtextstream.o tqiodevice.o qglobal.o qgdict.o tqcstring.o tqdatastream.o \
- 	qgarray.o tqbuffer.o qglist.o tqptrcollection.o tqfile.o tqfile_win.o tqregexp.o qgvector.o \
- 	qgcache.o tqbitarray.o tqdir.o tqfileinfo_win.o tqdir_win.o tqfileinfo.o tqdatetime.o \
+QTOBJS=tqstring.o quuid.o tqtextstream.o tqiodevice.o tqglobal.o tqgdict.o tqcstring.o tqdatastream.o \
+ 	tqgarray.o tqbuffer.o tqglist.o tqptrcollection.o tqfile.o tqfile_win.o tqregexp.o tqgvector.o \
+ 	tqgcache.o tqbitarray.o tqdir.o tqfileinfo_win.o tqdir_win.o tqfileinfo.o tqdatetime.o \
  	tqstringlist.o tqmap.o qlibrary.o qlibrary_win.o qconfig.o tqsettings.o tqsettings_win.o qunicodetables.o \
 	tqlocale.o
 
@@ -58,11 +58,11 @@ tqtextstream.o: ..\src\tools\tqtextstream.cpp
 tqiodevice.o: ..\src\tools\tqiodevice.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqiodevice.cpp
 
-qglobal.o: ..\src\tools\qglobal.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qglobal.cpp
+tqglobal.o: ..\src\tools\tqglobal.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqglobal.cpp
 
-qgdict.o: ..\src\tools\qgdict.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qgdict.cpp
+tqgdict.o: ..\src\tools\tqgdict.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqgdict.cpp
 
 tqcstring.o: ..\src\tools\tqcstring.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqcstring.cpp
@@ -79,14 +79,14 @@ quuid.o: ..\src\tools\quuid.cpp
 tqdatastream.o: ..\src\tools\tqdatastream.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqdatastream.cpp
 
-qgarray.o: ..\src\tools\qgarray.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qgarray.cpp
+tqgarray.o: ..\src\tools\tqgarray.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqgarray.cpp
 
 tqbuffer.o: ..\src\tools\tqbuffer.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqbuffer.cpp
 
-qglist.o: ..\src\tools\qglist.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qglist.cpp
+tqglist.o: ..\src\tools\tqglist.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqglist.cpp
 
 tqptrcollection.o: ..\src\tools\tqptrcollection.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqptrcollection.cpp
@@ -103,11 +103,11 @@ tqtextcodec.o: ..\src\codecs\tqtextcodec.cpp
 tqregexp.o: ..\src\tools\tqregexp.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqregexp.cpp
 
-qgvector.o: ..\src\tools\qgvector.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qgvector.cpp
+tqgvector.o: ..\src\tools\tqgvector.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqgvector.cpp
 
-qgcache.o: ..\src\tools\qgcache.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qgcache.cpp
+tqgcache.o: ..\src\tools\tqgcache.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqgcache.cpp
 
 tqbitarray.o: ..\src\tools\tqbitarray.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqbitarray.cpp

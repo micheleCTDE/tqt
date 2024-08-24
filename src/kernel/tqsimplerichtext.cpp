@@ -54,7 +54,7 @@ public:
     void adjustSize(TQPainter *p = 0);
 };
 
-// Pull this private function in from qglobal.cpp
+// Pull this private function in from tqglobal.cpp
 extern unsigned int qt_int_sqrt( unsigned int n );
 
 void TQSimpleRichTextData::adjustSize(TQPainter *p) {

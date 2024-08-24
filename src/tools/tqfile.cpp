@@ -628,7 +628,7 @@ TQString locale_decoder( const TQCString &localFileName )
 #ifndef TQ_WS_MAC
     return TQString::fromLocal8Bit(localFileName);
 #else
-    extern TQString qt_mac_precomposeFileName(const TQString &); // qglobal.cpp
+    extern TQString qt_mac_precomposeFileName(const TQString &); // tqglobal.cpp
     return qt_mac_precomposeFileName(TQString::fromLocal8Bit(localFileName));
 #endif
 }

@@ -42,7 +42,7 @@
 #define TQMAP_H
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #include "ntqshared.h"
 #include "tqdatastream.h"
 #include "tqpair.h"

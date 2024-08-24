@@ -82,7 +82,7 @@
 #include <private/qpluginmanager_p.h>
 #include <private/tqsqlextension_p.h>
 #include "tqobject.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "ntqcleanuphandler.h"
 #include "tqdict.h"
 #include <stdlib.h>

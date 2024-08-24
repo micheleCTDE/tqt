@@ -42,7 +42,7 @@
 #define TQWIDGETPLUGIN_H
 
 #ifndef QT_H
-#include "ntqgplugin.h"
+#include "tqgplugin.h"
 #include "tqstringlist.h"
 #include "tqiconset.h"
 #endif // QT_H

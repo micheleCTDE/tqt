@@ -47,7 +47,7 @@
 #include "tqpixmap.h"
 #include "tqbitmap.h"
 #include "tqpopupmenu.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "ntqapplication.h"
 #include "tqtoolbar.h"
 #include "tqstyle.h"

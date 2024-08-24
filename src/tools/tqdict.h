@@ -42,7 +42,7 @@
 #define TQDICT_H
 
 #ifndef QT_H
-#include "ntqgdict.h"
+#include "tqgdict.h"
 #endif // QT_H
 
 template<class type>

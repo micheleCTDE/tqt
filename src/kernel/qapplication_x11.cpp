@@ -81,7 +81,7 @@
 #include "tqsessionmanager.h"
 #include "tqvaluelist.h"
 #include "tqdict.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqclipboard.h"
 #include "tqwhatsthis.h" // ######## dependency
 #include "tqsettings.h"

@@ -27,7 +27,7 @@
 #include <tqbitmap.h>
 #include <ntqcursor.h>
 #include <tqdatetime.h>
-#include <ntqglobal.h>
+#include <tqglobal.h>
 #include <tqimage.h>
 #include <ntqmetaobject.h>  // All moc genereated code has this include
 #include <tqobject.h>

@@ -177,7 +177,7 @@ TQString TQFileInfo::readLink() const
                 if(FSNewAlias(0, &fref, &alias) == noErr && alias) {
                     CFStringRef cfstr;
                     if(FSCopyAliasInfo(alias, 0, 0, &cfstr, 0, 0) == noErr) {
-                        TQString cfstring2qstring(CFStringRef str); //qglobal.cpp
+                        TQString cfstring2qstring(CFStringRef str); //tqglobal.cpp
                         return cfstring2qstring(cfstr);
                     }
                 }

@@ -38,7 +38,7 @@
 #define TQTEXTENGINE_P_H
 
 #ifndef QT_H
-#include "ntqglobal.h"
+#include "tqglobal.h"
 #include "tqstring.h"
 #include "ntqnamespace.h"
 #include <private/tqfontdata_p.h>

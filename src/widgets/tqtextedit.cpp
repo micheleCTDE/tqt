@@ -76,7 +76,7 @@
 #include "tqtextbrowser.h"
 #include <private/qucom_p.h>
 #include "private/tqsyntaxhighlighter_p.h"
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 
 #ifndef TQT_NO_ACCEL
 #include <ntqkeysequence.h>

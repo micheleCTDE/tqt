@@ -42,7 +42,7 @@
 #define TQPTRVECTOR_H
 
 #ifndef QT_H
-#include "ntqgvector.h"
+#include "tqgvector.h"
 #endif // QT_H
 
 template<class type>

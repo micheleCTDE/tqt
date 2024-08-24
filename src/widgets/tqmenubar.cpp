@@ -49,7 +49,7 @@
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqapplication.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqlayout.h"
 #include "ntqcleanuphandler.h"
 #include "../kernel/qinternal_p.h"

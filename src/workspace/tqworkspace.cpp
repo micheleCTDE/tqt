@@ -51,7 +51,7 @@
 #include "ntqcursor.h"
 #include "tqpopupmenu.h"
 #include "tqmenubar.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "tqiconset.h"
 #include "../widgets/tqwidgetresizehandler_p.h"
 #include "ntqfocusdata.h"

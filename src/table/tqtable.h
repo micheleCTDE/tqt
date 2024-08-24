@@ -48,7 +48,7 @@
 #include "tqheader.h"
 #include "tqmemarray.h"
 #include "tqptrlist.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "ntqshared.h"
 #include "tqintdict.h"
 #include "tqstringlist.h"

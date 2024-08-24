@@ -37,7 +37,7 @@
 #include <ntqvariant.h>
 #include <tqlistview.h>
 #include <tqtabwidget.h>
-#include <ntqguardedptr.h>
+#include <tqguardedptr.h>
 #include <private/qcom_p.h>
 #include "../interfaces/classbrowserinterface.h"
 

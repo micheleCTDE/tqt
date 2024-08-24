@@ -53,7 +53,7 @@
 #include "tqmainwindow.h"
 #include "tqtimer.h"
 #include "tqtooltip.h"
-#include "ntqguardedptr.h"
+#include "tqguardedptr.h"
 #include "ntqcursor.h"
 #include "tqstyle.h"
 
