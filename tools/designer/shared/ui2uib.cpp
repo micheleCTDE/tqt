@@ -37,7 +37,7 @@
 #include <domtool.h>
 
 #include <tqcolor.h>
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <tqdatetime.h>
 #include <tqdom.h>
 #include <tqfile.h>

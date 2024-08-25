@@ -45,18 +45,18 @@
 #ifndef TQT_NO_MENUBAR
 #include "tqmenubar.h"
 #include "tqpopupmenu.h"
-#include "ntqaccel.h"
+#include "tqaccel.h"
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqapplication.h"
 #include "tqguardedptr.h"
 #include "tqlayout.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "../kernel/qinternal_p.h"
 #include "tqstyle.h"
 #include "tqtimer.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 class TQMenuDataData {

@@ -20,7 +20,7 @@
 #include <tqpoint.h>
 #include <tqcolordialog.h>
 #include <tqfiledialog.h>
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <tqimage.h>
 #include <tqstrlist.h>
 #include <tqpopupmenu.h>

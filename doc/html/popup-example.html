@@ -67,7 +67,7 @@ public:
 protected:
     virtual void mouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
     virtual void mouseReleaseEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
-    virtual void closeEvent( <a href="qcloseevent.html">TQCloseEvent</a> * );
+    virtual void closeEvent( <a href="tqcloseevent.html">TQCloseEvent</a> * );
 
 private:
     <a href="tqwidget.html">TQWidget</a>* popupParent;
@@ -137,8 +137,8 @@ private:
         <a href="tqwidget.html#close">close</a>();
 }
 
-<a name="x1617"></a>void FancyPopup::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="qcloseevent.html">TQCloseEvent</a> *e ){
-<a name="x1607"></a>    e-&gt;<a href="qcloseevent.html#accept">accept</a>();
+<a name="x1617"></a>void FancyPopup::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="tqcloseevent.html">TQCloseEvent</a> *e ){
+<a name="x1607"></a>    e-&gt;<a href="tqcloseevent.html#accept">accept</a>();
     moves = 0;
     if (!popupParent)
         return;

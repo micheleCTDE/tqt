@@ -43,7 +43,7 @@
 #include "tqtimer.h"
 #include "tqheader.h"
 #include "tqpainter.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqptrstack.h"
 #include "tqptrlist.h"
 #include "tqstrlist.h"
@@ -53,7 +53,7 @@
 #include "tqptrdict.h"
 #include "tqptrvector.h"
 #include "tqiconset.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqpixmapcache.h"
 #include "tqpopupmenu.h"
 #include "ntqtl.h"
@@ -65,7 +65,7 @@
 #include "tqstylesheet.h"
 #include "../kernel/qinternal_p.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 const int Unsorted = 16383;

@@ -95,7 +95,7 @@ private:
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqhbox-h.html">tqhbox.h</a>&gt;
 #include &lt;<a href="tqvbox-h.html">tqvbox.h</a>&gt;
-#include &lt;<a href="qaccel-h.html">ntqaccel.h</a>&gt;
+#include &lt;<a href="tqaccel-h.html">tqaccel.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
@@ -113,7 +113,7 @@ private:
 
     <a href="tqpopupmenu.html">TQPopupMenu</a>* file = new <a href="tqpopupmenu.html">TQPopupMenu</a>(this);
     file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( <a href="tqobject.html#tr">tr</a>("E&amp;xit"), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()),
-<a name="x1921"></a>            TQAccel::<a href="ntqaccel.html#stringToKey">stringToKey</a>(<a href="tqobject.html#tr">tr</a>("Ctrl+Q")) );
+<a name="x1921"></a>            TQAccel::<a href="tqaccel.html#stringToKey">stringToKey</a>(<a href="tqobject.html#tr">tr</a>("Ctrl+Q")) );
     <a href="tqmainwindow.html#menuBar">menuBar</a>()-&gt;insertItem( <a href="tqobject.html#tr">tr</a>("&amp;File"), file );
 
     <a href="tqwidget.html#setCaption">setCaption</a>( <a href="tqobject.html#tr">tr</a>( "Internationalization Example" ) );

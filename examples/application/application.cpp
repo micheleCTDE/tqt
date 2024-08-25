@@ -22,7 +22,7 @@
 #include <ntqmessagebox.h>
 #include <tqprinter.h>
 #include <ntqapplication.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqtextstream.h>
 #include <tqpainter.h>
 #include <tqpaintdevicemetrics.h>

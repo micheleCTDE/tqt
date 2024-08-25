@@ -118,7 +118,7 @@ Returns the type of device that generated the event. Useful if you want one end 
 .PP
 See also TabletDevice.
 .SH "const TQPoint & TQTabletEvent::globalPos () const"
-Returns the global position of the device \fIat the time of the event\fR. This is important on asynchronous windows systems like X11; whenever you move your widgets around in response to mouse events, globalPos() can differ significantly from the current position QCursor::pos().
+Returns the global position of the device \fIat the time of the event\fR. This is important on asynchronous windows systems like X11; whenever you move your widgets around in response to mouse events, globalPos() can differ significantly from the current position TQCursor::pos().
 .PP
 See also globalX() and globalY().
 .SH "int TQTabletEvent::globalX () const"

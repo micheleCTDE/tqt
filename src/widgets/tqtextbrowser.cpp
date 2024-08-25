@@ -57,7 +57,7 @@
 #include "tqsimplerichtext.h"
 #include "tqdragobject.h"
 #include "tqurl.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 
 /*!
     \class TQTextBrowser tqtextbrowser.h

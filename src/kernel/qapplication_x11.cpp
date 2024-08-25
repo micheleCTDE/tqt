@@ -64,7 +64,7 @@
 #include "ntqapplication.h"
 #include "qapplication_p.h"
 #include "tqcolor_p.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqwidget.h"
 #include "tqwidget_p.h"
 #include "tqobjectlist.h"
@@ -446,7 +446,7 @@ int		qt_visual_option = -1;
 bool		qt_cmap_option	 = FALSE;
 TQWidget	       *qt_button_down	 = 0;		// widget got last button-down
 
-extern bool tqt_tryAccelEvent( TQWidget*, TQKeyEvent* ); // def in qaccel.cpp
+extern bool tqt_tryAccelEvent( TQWidget*, TQKeyEvent* ); // def in tqaccel.cpp
 
 struct TQScrollInProgress {
     static long serial;

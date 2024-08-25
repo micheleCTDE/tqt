@@ -235,7 +235,7 @@ protected:
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="tqevent-h.html">tqevent.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
-#include &lt;<a href="qcursor-h.html">ntqcursor.h</a>&gt;
+#include &lt;<a href="tqcursor-h.html">tqcursor.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="tqwmatrix-h.html">tqwmatrix.h</a>&gt;
 
@@ -877,7 +877,7 @@ void <a name="f308"></a>TQtFileIconView::itemDoubleClicked( <a href="tqiconviewi
     if ( !currentItem() )
         return 0;
 
-<a name="x809"></a>    <a href="tqpoint.html">TQPoint</a> orig = <a href="tqscrollview.html#viewportToContents">viewportToContents</a>( <a href="tqscrollview.html#viewport">viewport</a>()-&gt;mapFromGlobal( TQCursor::<a href="ntqcursor.html#pos">pos</a>() ) );
+<a name="x809"></a>    <a href="tqpoint.html">TQPoint</a> orig = <a href="tqscrollview.html#viewportToContents">viewportToContents</a>( <a href="tqscrollview.html#viewport">viewport</a>()-&gt;mapFromGlobal( TQCursor::<a href="tqcursor.html#pos">pos</a>() ) );
     TQtFileIconDrag *drag = new TQtFileIconDrag( <a href="tqscrollview.html#viewport">viewport</a>() );
 <a name="x815"></a>    drag-&gt;<a href="tqdragobject.html#setPixmap">setPixmap</a>( *currentItem()-&gt;pixmap(),
                      TQPoint( <a href="tqiconview.html#currentItem">currentItem</a>()-&gt;pixmapRect().width() / 2, currentItem()-&gt;pixmapRect().height() / 2 ) );
@@ -1016,7 +1016,7 @@ void <a name="f320"></a>TQtFileIconView::slotRightPressed( <a href="tqiconviewit
         menu.<a href="tqmenudata.html#insertItem">insertItem</a>( "Sort &amp;descending", this, TQ_SLOT( sortDescending() ) );
 
 <a name="x875"></a>        menu.<a href="tqwidget.html#setMouseTracking">setMouseTracking</a>( TRUE );
-<a name="x866"></a>        menu.<a href="tqpopupmenu.html#exec">exec</a>( TQCursor::<a href="ntqcursor.html#pos">pos</a>() );
+<a name="x866"></a>        menu.<a href="tqpopupmenu.html#exec">exec</a>( TQCursor::<a href="tqcursor.html#pos">pos</a>() );
     } else { // on item
         <a href="tqpopupmenu.html">TQPopupMenu</a> menu( this );
 
@@ -1024,7 +1024,7 @@ void <a name="f320"></a>TQtFileIconView::slotRightPressed( <a href="tqiconviewit
         int REMOVE_ITEM = menu.<a href="tqmenudata.html#insertItem">insertItem</a>( "Remove Item" );
 
         menu.<a href="tqwidget.html#setMouseTracking">setMouseTracking</a>( TRUE );
-        int id = menu.<a href="tqpopupmenu.html#exec">exec</a>( TQCursor::<a href="ntqcursor.html#pos">pos</a>() );
+        int id = menu.<a href="tqpopupmenu.html#exec">exec</a>( TQCursor::<a href="tqcursor.html#pos">pos</a>() );
 
         if ( id == -1 )
             return;

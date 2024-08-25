@@ -204,7 +204,7 @@ The TQt classes that are implicitly shared are:
 \list
 \i \l TQBitmap
 \i \l TQBrush
-\i \l QCursor
+\i \l TQCursor
 \i \l TQFont
 \i \l TQFontInfo
 \i \l TQFontMetrics

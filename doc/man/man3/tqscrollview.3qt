@@ -273,7 +273,7 @@ Inherited by TQCanvasView, TQTable, TQGridView, TQIconView, TQListBox, TQListVie
 .BI "virtual void \fBcontentsWheelEvent\fR ( QWheelEvent * e )"
 .br
 .ti -1c
-.BI "virtual void \fBcontentsContextMenuEvent\fR ( QContextMenuEvent * e )"
+.BI "virtual void \fBcontentsContextMenuEvent\fR ( TQContextMenuEvent * e )"
 .br
 .ti -1c
 .BI "virtual void \fBviewportPaintEvent\fR ( TQPaintEvent * pe )"
@@ -517,7 +517,7 @@ Returns the clipper widget. Contents in the scrollview are ultimately clipped to
 You should not need to use this function.
 .PP
 See also visibleWidth and visibleHeight.
-.SH "void TQScrollView::contentsContextMenuEvent ( QContextMenuEvent * e )\fC [virtual protected]\fR"
+.SH "void TQScrollView::contentsContextMenuEvent ( TQContextMenuEvent * e )\fC [virtual protected]\fR"
 This event handler is called whenever the TQScrollView receives a contextMenuEvent() in \fIe\fR: the mouse position is translated to be a point on the contents.
 .PP
 Example: chart/canvasview.cpp.

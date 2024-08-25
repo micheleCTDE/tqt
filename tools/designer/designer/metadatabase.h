@@ -42,7 +42,7 @@
 #include <tqsizepolicy.h>
 #include <tqsize.h>
 #include <tqwidgetlist.h>
-#include <ntqcursor.h>
+#include <tqcursor.h>
 
 #include "pixmapchooser.h"
 #include "../interfaces/languageinterface.h"

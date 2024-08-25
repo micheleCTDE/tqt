@@ -42,7 +42,7 @@
 #define TQMETAOBJECT_H
 
 #ifndef QT_H
-#include "ntqconnection.h"
+#include "tqconnection.h"
 #include "tqstrlist.h"
 #endif // QT_H
 

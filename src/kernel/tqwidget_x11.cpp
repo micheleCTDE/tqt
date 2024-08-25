@@ -49,7 +49,7 @@
 #include "tqlayout.h"
 #include "tqtextcodec.h"
 #include "tqdatetime.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "qt_x11_p.h"
 #include <stdlib.h>
 

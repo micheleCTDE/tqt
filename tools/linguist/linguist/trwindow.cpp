@@ -46,7 +46,7 @@
 #include "phraselv.h"
 #include "statistics.h"
 
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqaction.h>
 #include <ntqapplication.h>
 #include <tqbitmap.h>
@@ -68,7 +68,7 @@
 #include <tqtoolbar.h>
 #include <tqwhatsthis.h>
 #include <tqprocess.h>
-#include <ntqassistantclient.h>
+#include <tqassistantclient.h>
 
 #include <stdlib.h>
 

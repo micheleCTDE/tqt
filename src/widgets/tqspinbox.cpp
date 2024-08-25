@@ -41,7 +41,7 @@
 #include "tqspinbox.h"
 #ifndef TQT_NO_SPINBOX
 
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqpushbutton.h"
 #include "tqpainter.h"
 #include "tqbitmap.h"
@@ -51,7 +51,7 @@
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 static bool sumOutOfRange(int current, int add)

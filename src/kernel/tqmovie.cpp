@@ -52,8 +52,8 @@
 
 #ifndef TQT_NO_MOVIE
 
-#include "ntqasyncio.h"
-#include "ntqasyncimageio.h"
+#include "tqasyncio.h"
+#include "tqasyncimageio.h"
 
 #include <stdlib.h>
 

@@ -74,7 +74,7 @@ The available options are:
 
 \header \i31 Animation
 \row \i TQT_NO_ASYNC_IO
-     \i Asynchronous I/O (\l QAsyncIO)
+     \i Asynchronous I/O (\l TQAsyncIO)
      \i &nbsp;
 \row \i TQT_NO_ASYNC_IMAGE_IO
      \i Asynchronous Image I/O and GIF image support (\l TQImageDecoder, ...)

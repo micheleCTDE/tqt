@@ -1,7 +1,7 @@
 #include "canvasview.h"
 #include "chartform.h"
 
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <tqpoint.h>
 #include <tqpopupmenu.h>
 #include <tqstatusbar.h>

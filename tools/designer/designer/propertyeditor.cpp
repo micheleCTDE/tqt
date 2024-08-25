@@ -75,7 +75,7 @@
 #include <tqbitmap.h>
 #include <tqtooltip.h>
 #include <tqwhatsthis.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqworkspace.h>
 #include <tqtimer.h>
 #include <tqdragobject.h>
@@ -83,7 +83,7 @@
 #include <tqprocess.h>
 #include <tqstyle.h>
 #include <tqdatetimeedit.h>
-#include <ntqassistantclient.h>
+#include <tqassistantclient.h>
 #include <ntqdrawutil.h>
 #include <tqmultilineedit.h> // FIXME: obsolete
 #include <ntqsplitter.h>

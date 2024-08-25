@@ -41,7 +41,7 @@
 #include "tqpixmapcache.h"
 #include "tqcache.h"
 #include "tqobject.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 
 
 // REVISED: paul

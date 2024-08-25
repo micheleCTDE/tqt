@@ -44,7 +44,7 @@
 #include "tqbitmap.h"
 #include "tqpainter.h"
 #include "tqtimer.h"
-#include "ntqaccel.h"
+#include "tqaccel.h"
 #include "tqpixmapcache.h"
 #include "ntqapplication.h"
 #include "tqpushbutton.h"
@@ -53,7 +53,7 @@
 #include "../kernel/qinternal_p.h"
 
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 #define AUTO_REPEAT_DELAY  300

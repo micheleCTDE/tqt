@@ -50,7 +50,7 @@
 
 #include <tqpainter.h>
 #include <tqlineedit.h>
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <ntqapplication.h>
 #include <tqtimer.h>
 #include <tqobjectlist.h>

@@ -42,7 +42,7 @@
 #ifndef TQT_NO_LABEL
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
-#include "ntqaccel.h"
+#include "tqaccel.h"
 #include "tqmovie.h"
 #include "tqimage.h"
 #include "tqbitmap.h"

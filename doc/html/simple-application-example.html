@@ -66,7 +66,7 @@ public:
     ~ApplicationWindow();
 
 protected:
-    void closeEvent( <a href="qcloseevent.html">TQCloseEvent</a>* );
+    void closeEvent( <a href="tqcloseevent.html">TQCloseEvent</a>* );
 
 private slots:
     void newDoc();
@@ -116,7 +116,7 @@ private:
 #include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
 #include &lt;<a href="tqprinter-h.html">tqprinter.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qaccel-h.html">ntqaccel.h</a>&gt;
+#include &lt;<a href="tqaccel-h.html">tqaccel.h</a>&gt;
 #include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqpaintdevicemetrics-h.html">tqpaintdevicemetrics.h</a>&gt;
@@ -347,10 +347,10 @@ void <a name="f465"></a>ApplicationWindow::print()
     }
 }
 
-<a name="x1592"></a>void ApplicationWindow::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="qcloseevent.html">TQCloseEvent</a>* ce )
+<a name="x1592"></a>void ApplicationWindow::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="tqcloseevent.html">TQCloseEvent</a>* ce )
 {
 <a name="x1583"></a>    if ( !e-&gt;<a href="tqtextedit.html#isModified">isModified</a>() ) {
-<a name="x1545"></a>        ce-&gt;<a href="qcloseevent.html#accept">accept</a>();
+<a name="x1545"></a>        ce-&gt;<a href="tqcloseevent.html#accept">accept</a>();
         return;
     }
 
@@ -361,14 +361,14 @@ void <a name="f465"></a>ApplicationWindow::print()
                                       0, 1 ) ) {
     case 0:
         save();
-        ce-&gt;<a href="qcloseevent.html#accept">accept</a>();
+        ce-&gt;<a href="tqcloseevent.html#accept">accept</a>();
         break;
     case 1:
-        ce-&gt;<a href="qcloseevent.html#accept">accept</a>();
+        ce-&gt;<a href="tqcloseevent.html#accept">accept</a>();
         break;
     case 2:
     default: // just for sanity
-<a name="x1546"></a>        ce-&gt;<a href="qcloseevent.html#ignore">ignore</a>();
+<a name="x1546"></a>        ce-&gt;<a href="tqcloseevent.html#ignore">ignore</a>();
         break;
     }
 }

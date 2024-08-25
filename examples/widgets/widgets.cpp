@@ -45,7 +45,7 @@
 #include <tqheader.h>
 #include <tqtextbrowser.h>
 #include <tqfiledialog.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <ntqmetaobject.h>
 #include <tqpainter.h>
 

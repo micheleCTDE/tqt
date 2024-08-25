@@ -574,7 +574,7 @@
     <include location="local" impldecl="in implementation">settingsdialogimpl.h</include>
     <include location="global" impldecl="in implementation">ntqmessagebox.h</include>
     <include location="global" impldecl="in implementation">tqfontdatabase.h</include>
-    <include location="global" impldecl="in implementation">ntqaccel.h</include>
+    <include location="global" impldecl="in implementation">tqaccel.h</include>
     <include location="global" impldecl="in implementation">tqcombobox.h</include>
     <include location="global" impldecl="in implementation">tqpaintdevicemetrics.h</include>
     <include location="global" impldecl="in implementation">tqsimplerichtext.h</include>

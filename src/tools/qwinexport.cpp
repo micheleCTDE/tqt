@@ -1,8 +1,8 @@
 #define Q_EXPORT_TEMPLATES
 
 #include <tqcanvas.h>
-#include <ntqaccessible.h>
-#include <ntqconnection.h>
+#include <tqaccessible.h>
+#include <tqconnection.h>
 #include <tqguardedptr.h>
 #include <tqobject.h>
 #include <tqpoint.h>

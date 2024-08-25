@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqlabel.h"
 #include "tqlineedit.h"
 #include "tqspinbox.h"

@@ -35,7 +35,7 @@
 
 #include <tqsizepolicy.h>
 #include <tqcolor.h>
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <tqdatetime.h>
 #include <tqrect.h>
 #include <tqsize.h>

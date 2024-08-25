@@ -57,7 +57,7 @@
 #include "tqpen.h"
 #include "tqbrush.h"
 #include "tqtimer.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "ntqapplication.h"
 #include "tqtextedit.h"
 #include "tqmemarray.h"
@@ -68,7 +68,7 @@
 #include "tqpixmapcache.h"
 #include "tqptrdict.h"
 #include "tqstringlist.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "private/qrichtext_p.h"
 #include "tqstyle.h"
 

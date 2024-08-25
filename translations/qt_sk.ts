@@ -2,7 +2,7 @@
 <!DOCTYPE TS>
 <TS language="sk">
 <context>
-    <name>QAccel</name>
+    <name>TQAccel</name>
     <message>
         <source>Space</source>
         <translation>Medzerník</translation>

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <tqeventloop.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>

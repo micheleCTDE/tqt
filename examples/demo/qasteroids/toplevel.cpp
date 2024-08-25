@@ -4,7 +4,7 @@
  * Part of the KDE project
  */
 //	--- toplevel.cpp ---
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqlabel.h>
 #include <tqlayout.h>
 #include <tqlcdnumber.h>

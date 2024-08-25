@@ -8,7 +8,7 @@
 #include <math.h>
 #include <ntqapplication.h>
 #include <ntqkeycode.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <ntqmessagebox.h>
 
 #include "view.h"

@@ -45,14 +45,14 @@
 #include "tqwidgetintdict.h"
 #include "tqptrdict.h"
 #include "ntqfocusdata.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqpixmap.h"
 #include "ntqapplication.h"
 #include "qapplication_p.h"
 #include "tqbrush.h"
 #include "tqlayout.h"
 #include "tqstylefactory.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqstyle.h"
 #include "ntqmetaobject.h"
 #include "tqguardedptr.h"
@@ -60,7 +60,7 @@
 #include "tqthread.h"
 #endif
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 #if defined(TQ_WS_WIN)
 #include "qt_windows.h"

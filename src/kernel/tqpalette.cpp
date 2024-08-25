@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_PALETTE
 #include "tqdatastream.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 
 /*****************************************************************************
   TQColorGroup member functions

@@ -44,13 +44,13 @@
 
 #include "tqlayout.h"
 #include "tqpushbutton.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqlabel.h"
 #include "tqwidgetstack.h"
 #include "ntqapplication.h"
 #include "tqptrlist.h"
 #include "tqpainter.h"
-#include "ntqaccel.h"
+#include "tqaccel.h"
 
 /*! \file wizard/wizard.cpp */
 /*! \file wizard/wizard.h */

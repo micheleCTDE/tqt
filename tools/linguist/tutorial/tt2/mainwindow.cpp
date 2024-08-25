@@ -7,7 +7,7 @@
 #include "arrowpad.h"
 #include "mainwindow.h"
 
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <ntqapplication.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>

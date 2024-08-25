@@ -24,7 +24,7 @@
 #include <tqprinter.h>
 #include <ntqapplication.h>
 #include <tqpushbutton.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqtextstream.h>
 #include <tqtextedit.h>
 #include <tqpainter.h>

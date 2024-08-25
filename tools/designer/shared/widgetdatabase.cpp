@@ -41,7 +41,7 @@
 #include <tqdict.h>
 #include <tqfile.h>
 #include <tqtextstream.h>
-#include <ntqcleanuphandler.h>
+#include <tqcleanuphandler.h>
 #include <ntqfeatures.h>
 
 #include <stdlib.h>

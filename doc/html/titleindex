@@ -133,14 +133,14 @@ Presenting the GUI | tutorial2-05.html
 Progress Bar | progressbar-example.html
 Progress Bar and Dialog Example | progress-example.html
 Properties | properties.html
-QAccel Class | ntqaccel.html
-QAccel Member List | qaccel-members.html
-QAccessible Class | ntqaccessible.html
-QAccessible Member List | qaccessible-members.html
-QAccessibleInterface Class | qaccessibleinterface.html
-QAccessibleInterface Member List | qaccessibleinterface-members.html
-QAccessibleObject Class | qaccessibleobject.html
-QAccessibleObject Member List | qaccessibleobject-members.html
+TQAccel Class | tqaccel.html
+TQAccel Member List | tqaccel-members.html
+TQAccessible Class | tqaccessible.html
+TQAccessible Member List | tqaccessible-members.html
+TQAccessibleInterface Class | tqaccessibleinterface.html
+TQAccessibleInterface Member List | tqaccessibleinterface-members.html
+TQAccessibleObject Class | tqaccessibleobject.html
+TQAccessibleObject Member List | tqaccessibleobject-members.html
 TQAction Class | tqaction.html
 TQAction Examples | tqaction-examples.html
 TQAction Member List | tqaction-members.html
@@ -156,10 +156,10 @@ TQAsciiDict Class | tqasciidict.html
 TQAsciiDict Member List | tqasciidict-members.html
 TQAsciiDictIterator Class | tqasciidictiterator.html
 TQAsciiDictIterator Member List | tqasciidictiterator-members.html
-QAssistantClient Class | ntqassistantclient.html
-QAssistantClient Member List | qassistantclient-members.html
-QAsyncIO Class | ntqasyncio.html
-QAsyncIO Member List | qasyncio-members.html
+TQAssistantClient Class | tqassistantclient.html
+TQAssistantClient Member List | tqassistantclient-members.html
+TQAsyncIO Class | tqasyncio.html
+TQAsyncIO Member List | tqasyncio-members.html
 TQBig5Codec Class | tqbig5codec.html
 TQBig5Codec Member List | tqbig5codec-members.html
 TQBig5hkscsCodec Class | tqbig5hkscscodec.html
@@ -228,12 +228,12 @@ TQCheckListItem Class | tqchecklistitem.html
 TQCheckListItem Member List | tqchecklistitem-members.html
 TQCheckTableItem Class | tqchecktableitem.html
 TQCheckTableItem Member List | tqchecktableitem-members.html
-QChildEvent Class | qchildevent.html
-QChildEvent Member List | qchildevent-members.html
+TQChildEvent Class | tqchildevent.html
+TQChildEvent Member List | tqchildevent-members.html
 TQClipboard Class | tqclipboard.html
 TQClipboard Member List | tqclipboard-members.html
-QCloseEvent Class | qcloseevent.html
-QCloseEvent Member List | qcloseevent-members.html
+TQCloseEvent Class | tqcloseevent.html
+TQCloseEvent Member List | tqcloseevent-members.html
 TQColor Class | tqcolor.html
 TQColor Member List | tqcolor-members.html
 TQColorDialog Class | tqcolordialog.html
@@ -250,14 +250,14 @@ TQCommonStyle Class | tqcommonstyle.html
 TQCommonStyle Member List | tqcommonstyle-members.html
 TQConstString Class | tqconststring.html
 TQConstString Member List | tqconststring-members.html
-QContextMenuEvent Class | qcontextmenuevent.html
-QContextMenuEvent Member List | qcontextmenuevent-members.html
-QCursor Class | ntqcursor.html
-QCursor Member List | qcursor-members.html
-QCustomEvent Class | qcustomevent.html
-QCustomEvent Member List | qcustomevent-members.html
-QCustomMenuItem Class | qcustommenuitem.html
-QCustomMenuItem Member List | qcustommenuitem-members.html
+TQContextMenuEvent Class | tqcontextmenuevent.html
+TQContextMenuEvent Member List | tqcontextmenuevent-members.html
+TQCursor Class | tqcursor.html
+TQCursor Member List | tqcursor-members.html
+TQCustomEvent Class | tqcustomevent.html
+TQCustomEvent Member List | tqcustomevent-members.html
+TQCustomMenuItem Class | tqcustommenuitem.html
+TQCustomMenuItem Member List | tqcustommenuitem-members.html
 TQDataBrowser Class | tqdatabrowser.html
 TQDataBrowser Member List | tqdatabrowser-members.html
 TQDataPump Class | tqdatapump.html
@@ -1071,15 +1071,15 @@ chart/setdataform.cpp Example File | chart-setdataform-cpp.html
 chart/setdataform.h Example File | chart-setdataform-h.html
 iconview/simple_dd/main.cpp Example File | iconview-simple_dd-main-cpp.html
 iconview/simple_dd/main.h Example File | iconview-simple_dd-main-h.html
-ntqaccel.h Include File | qaccel-h.html
-ntqaccessible.h Include File | qaccessible-h.html
+tqaccel.h Include File | tqaccel-h.html
+tqaccessible.h Include File | tqaccessible-h.html
 tqaction.h Include File | tqaction-h.html
 ntqapplication.h Include File | qapplication-h.html
 tqasciicache.h Include File | tqasciicache-h.html
 tqasciidict.h Include File | tqasciidict-h.html
-ntqassistantclient.h Include File | qassistantclient-h.html
-ntqasyncimageio.h Include File | qasyncimageio-h.html
-ntqasyncio.h Include File | qasyncio-h.html
+tqassistantclient.h Include File | tqassistantclient-h.html
+tqasyncimageio.h Include File | tqasyncimageio-h.html
+tqasyncio.h Include File | tqasyncio-h.html
 tqbig5codec.h Include File | tqbig5codec-h.html
 tqbitarray.h Include File | tqbitarray-h.html
 tqbitmap.h Include File | tqbitmap-h.html
@@ -1097,7 +1097,7 @@ tqcolordialog.h Include File | tqcolordialog-h.html
 tqcombobox.h Include File | tqcombobox-h.html
 tqcommonstyle.h Include File | tqcommonstyle-h.html
 tqcstring.h Include File | tqcstring-h.html
-ntqcursor.h Include File | qcursor-h.html
+tqcursor.h Include File | tqcursor-h.html
 tqdatabrowser.h Include File | tqdatabrowser-h.html
 tqdatastream.h Include File | tqdatastream-h.html
 tqdatatable.h Include File | tqdatatable-h.html

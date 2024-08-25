@@ -45,7 +45,7 @@
 #include "private/qrichtext_p.h"
 #include "tqlayout.h"
 #include "tqpainter.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 
 #include <stdio.h>
 

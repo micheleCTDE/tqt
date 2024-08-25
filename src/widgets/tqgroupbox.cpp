@@ -43,7 +43,7 @@
 #include "tqlayout.h"
 #include "tqpainter.h"
 #include "tqbitmap.h"
-#include "ntqaccel.h"
+#include "tqaccel.h"
 #include "tqradiobutton.h"
 #include "ntqfocusdata.h"
 #include "tqobjectlist.h"
@@ -53,7 +53,7 @@
 #include "tqcheckbox.h"
 #include "tqbuttongroup.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 /*!

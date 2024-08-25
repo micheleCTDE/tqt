@@ -61,7 +61,7 @@
 #include "tqtabbar.h"
 #include "tqlistview.h"
 #include "tqbitmap.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "ntqdockwindow.h"
 #include "tqobjectlist.h"
 #include "tqmenubar.h"

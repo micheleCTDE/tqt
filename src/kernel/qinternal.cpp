@@ -42,7 +42,7 @@
 #include "tqwidget.h"
 #include "tqpixmap.h"
 #include "tqpainter.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 
 // Modern systems (year 2011) have very large screens in excess of 1000 pixels wide
 // Some may even have screens in excess of 4000 pixels wide(!)

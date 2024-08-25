@@ -46,10 +46,10 @@
 #include "tqtimer.h"
 #include "tqstyle.h"
 #ifndef TQT_NO_CURSOR
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #endif
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 #include <limits.h>
 

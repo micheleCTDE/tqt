@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "menu.h"
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <tqpopupmenu.h>
 #include <ntqapplication.h>
 #include <ntqmessagebox.h>

@@ -54,7 +54,7 @@
 #include "tqptrlist.h"
 #include "tqsocketnotifier.h"
 #include "tqtimer.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqregexp.h"
 #include "private/qinternal_p.h"
 

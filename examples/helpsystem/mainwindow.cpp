@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqassistantclient.h>
+#include <tqassistantclient.h>
 #include <tqfiledialog.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
@@ -114,5 +114,5 @@ MainWindow::~MainWindow()
 void MainWindow::assistantSlot()
 {
     TQString docsPath = TQDir("../../doc").absPath();
-    assistant->showPage( TQString("%1/html/ntqassistantclient.html").arg(docsPath) );
+    assistant->showPage( TQString("%1/html/tqassistantclient.html").arg(docsPath) );
 }

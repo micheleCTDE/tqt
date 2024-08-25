@@ -128,7 +128,7 @@ and to read back into the same TQt integer type when reading.
 	\i highlight (TQBrush)
 	\i highlightedText (TQBrush)
 	\endlist
-\row \i QCursor
+\row \i TQCursor
      \i \list
 	\i Shape id (TQ_INT16)
 	\i If shape is BitmapCursor: The bitmap (TQPixmap), mask (TQPixmap) and hot spot (TQPoint)

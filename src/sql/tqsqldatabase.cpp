@@ -83,7 +83,7 @@
 #include <private/tqsqlextension_p.h>
 #include "tqobject.h"
 #include "tqguardedptr.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqdict.h"
 #include <stdlib.h>
 

@@ -52,7 +52,7 @@
 #include "tqtoolbar.h"
 #include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 /*!

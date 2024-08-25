@@ -45,7 +45,7 @@
 #include "ntqapplication.h"
 #include "tqwidgetstack.h"
 #include "tqbitmap.h"
-#include "ntqaccel.h"
+#include "tqaccel.h"
 #include "tqstyle.h"
 #include "tqpainter.h"
 #include "tqtoolbutton.h"

@@ -42,7 +42,7 @@
 #ifndef TQT_NO_MULTILINEEDIT
 #include "tqpainter.h"
 #include "tqscrollbar.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqclipboard.h"
 #include "tqpixmap.h"
 #include "tqregexp.h"

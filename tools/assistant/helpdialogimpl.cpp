@@ -39,9 +39,9 @@
 #include "config.h"
 #include "tabbedbrowser.h"
 
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <ntqapplication.h>
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <tqdir.h>
 #include <tqeventloop.h>
 #include <tqfile.h>

@@ -76,7 +76,7 @@
 #include "tqfile.h"
 #include "tqtextstream.h"
 #include "tqsocketdevice.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include <limits.h>
 #ifdef Q_OS_MAC
 #include "../3rdparty/dlcompat/dlfcn.h"

@@ -46,7 +46,7 @@
 
 #include "tqfont.h"
 #include "ntqapplication.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqfontinfo.h"
 #include "tqfontdatabase.h"
 #include "tqfontmetrics.h"

@@ -113,11 +113,11 @@
 #include <tqvbox.h>
 #include <tqprocess.h>
 #include <tqsettings.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqtooltip.h>
 #include <tqsizegrip.h>
 #include <tqtextview.h>
-#include <ntqassistantclient.h>
+#include <tqassistantclient.h>
 #include <stdlib.h>
 
 static bool mblockNewForms = FALSE;

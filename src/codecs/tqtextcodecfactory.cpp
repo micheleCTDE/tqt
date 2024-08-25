@@ -44,7 +44,7 @@
 
 #ifndef TQT_NO_COMPONENT
 #include "ntqapplication.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include <private/qpluginmanager_p.h>
 #include "tqtextcodecinterface_p.h"
 

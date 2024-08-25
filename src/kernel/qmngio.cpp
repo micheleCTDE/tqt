@@ -43,7 +43,7 @@
 #ifndef TQT_NO_IMAGEIO_MNG
 
 #include "tqimage.h"
-#include "ntqasyncimageio.h"
+#include "tqasyncimageio.h"
 #include "tqiodevice.h"
 #include "ntqmngio.h"
 
@@ -237,7 +237,7 @@ TODO: decide on this point.  gIFg gives disposal types, so it can be done.
 */
 
 /*
-  \class TQMNGFormatType ntqasyncimageio.h
+  \class TQMNGFormatType tqasyncimageio.h
   \brief Incremental image decoder for MNG image format.
 
   \ingroup images

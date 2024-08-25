@@ -50,7 +50,7 @@
 #include <domtool.h>
 #include <widgetdatabase.h>
 
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <ntqapplication.h>
 #include <tqbuffer.h>
 #include <tqcombobox.h>

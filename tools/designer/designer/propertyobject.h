@@ -3,7 +3,7 @@
 
 #include <tqobject.h>
 #include <tqwidgetlist.h>
-#include <ntqcursor.h>
+#include <tqcursor.h>
 
 class PropertyObject : public TQObject
 {

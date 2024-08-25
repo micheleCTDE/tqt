@@ -43,7 +43,7 @@
 
 #include "tqmainwindow.h"
 #include "tqtooltip.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqlayout.h"
 #include "tqframe.h"
 #include "tqobjectlist.h"

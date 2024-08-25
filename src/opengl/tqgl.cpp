@@ -42,7 +42,7 @@
 #include "tqpixmap.h"
 #include "tqpaintdevicemetrics.h"
 #include "tqimage.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqptrdict.h"
 
 static TQGLFormat* qgl_default_format = 0;

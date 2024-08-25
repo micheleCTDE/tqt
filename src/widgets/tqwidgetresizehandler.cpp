@@ -43,7 +43,7 @@
 #ifndef TQT_NO_RESIZEHANDLER
 #include "tqframe.h"
 #include "ntqapplication.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqsizegrip.h"
 #if defined(TQ_WS_WIN)
 #include "qt_windows.h"

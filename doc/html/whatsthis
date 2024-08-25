@@ -1,7 +1,7 @@
 2D area that can contain TQCanvasItem objects. | TQCanvas
 2D transformations of a coordinate system. | TQWMatrix
 Abstract base class for accessing SQL databases. | TQSqlDriver
-Abstract base class for custom menu items in popup menus. | QCustomMenuItem
+Abstract base class for custom menu items in popup menus. | TQCustomMenuItem
 Abstract base class of internal layout iterators. | TQGLayoutIterator
 Abstract base for custom TQSqlDriver plugins. | TQSqlDriverPlugin
 Abstract base for custom TQStyle plugins. | TQStylePlugin
@@ -90,7 +90,7 @@ Default implementation of all the XML handler classes. | TQXmlDefaultHandler
 Defines a Universally Unique Identifier (UUID). | QUuid
 Defines a point in the plane. | TQPoint
 Defines a rectangle in the plane. | TQRect
-Defines an interface that exposes information about accessible objects. | QAccessibleInterface
+Defines an interface that exposes information about accessible objects. | TQAccessibleInterface
 Defines how a TQPainter should draw lines and outlines of shapes. | TQPen
 Defines the fill pattern of shapes drawn by a TQPainter. | TQBrush
 Defines the size of a two-dimensional object. | TQSize
@@ -115,9 +115,9 @@ Encapsulates a set of database field meta data. | TQSqlRecordInfo
 Encapsulates an OpenGL rendering context. | TQGLContext
 Encapsulates the common Look and Feel of a GUI. | TQCommonStyle
 Encapsulation of a set of text styles. | TQStyleSheetItem
-Enums and static functions relating to accessibility. | QAccessible
+Enums and static functions relating to accessibility. | TQAccessible
 Error message display dialog. | QErrorMessage
-Event parameters for child object events. | QChildEvent
+Event parameters for child object events. | TQChildEvent
 Event parameters for move events. | QMoveEvent
 Event parameters for paint events. | TQPaintEvent
 Event parameters for resize events. | QResizeEvent
@@ -143,7 +143,7 @@ General information about fonts. | TQFontInfo
 Group box frame with a title. | TQGroupBox
 Group of widget colors. | TQColorGroup
 Groups actions together. | TQActionGroup
-Handles keyboard accelerator and shortcut keys. | QAccel
+Handles keyboard accelerator and shortcut keys. | TQAccel
 Hardware-independent pixmap representation with direct access to the pixel data. | TQImage
 Header information for HTTP. | TQHttpHeader
 Header row or column, e.g. for tables and listviews. | TQHeader
@@ -165,7 +165,7 @@ Implements a list view item. | TQListViewItem
 Implements a list/tree view. | TQListView
 Implements a splitter widget. | QSplitter
 Implements an Appearance Manager style. | QMacStyle
-Implements parts of the QAccessibleInterface for TQObjects. | QAccessibleObject
+Implements parts of the TQAccessibleInterface for TQObjects. | TQAccessibleObject
 Incremental image decoder for a specific image format. | TQImageFormat
 Incremental image decoder for all supported image formats. | TQImageDecoder
 Incremental loading of animations or images, signalling as it progresses. | TQMovie
@@ -221,7 +221,7 @@ Manipulates the fields in SQL database tables and views. | TQSqlField
 Maps open-standard MIME to Mac flavors. | TQMacMime
 Maps open-standard MIME to Window Clipboard formats. | TQWindowsMime
 Means of executing and manipulating SQL statements. | TQSqlQuery
-Means of using TQt Assistant as an application's help tool. | QAssistantClient
+Means of using TQt Assistant as an application's help tool. | TQAssistantClient
 Means of using comboboxes in TQTables. | TQComboTableItem
 Meta information about TQt objects. | QMetaObject
 Microsoft Windows-like look and feel. | TQWindowsStyle
@@ -229,7 +229,7 @@ Modal dialog with a short message, an icon, and some buttons. | QMessageBox
 Monochrome (1-bit depth) pixmaps. | TQBitmap
 More sophisticated Motif-ish look and feel. | TQMotifPlusStyle
 Motif look and feel. | TQMotifStyle
-Mouse cursor with an arbitrary shape. | QCursor
+Mouse cursor with an arbitrary shape. | TQCursor
 Movable panel containing widgets such as tool buttons. | TQToolBar
 Multi-bezier splines on a TQCanvas. | TQCanvasSpline
 Namespace for TQt SQL identifiers that need to be global-like. | TQSql
@@ -249,8 +249,8 @@ Paint device that records and replays TQPainter commands. | TQPicture
 Parameters for input method events. | QIMEvent
 Parameters for loading and saving images. | TQImageIO
 Parameters that describe a Tablet event. | TQTabletEvent
-Parameters that describe a close event. | QCloseEvent
-Parameters that describe a context menu event. | QContextMenuEvent
+Parameters that describe a close event. | TQCloseEvent
+Parameters that describe a context menu event. | TQContextMenuEvent
 Parameters that describe a mouse event. | QMouseEvent
 Parameters that describe a timer event. | TQTimerEvent
 Parameters that describe a wheel event. | QWheelEvent
@@ -313,7 +313,7 @@ Stores meta data about a property. | QMetaProperty
 Stores meta data associated with a SQL field. | TQSqlFieldInfo
 Stream of data provided to a QNPInstance by the browser. | QNPStream
 String objects using constant Unicode data. | TQConstString
-Support for custom events. | QCustomEvent
+Support for custom events. | TQCustomEvent
 Support for socket callbacks. | TQSocketNotifier
 Supports drag and drop operations within a TQIconView. | TQIconDrag
 System-independent file information. | TQFileInfo

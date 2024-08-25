@@ -45,7 +45,7 @@
 
 #ifndef TQT_NO_WHATSTHIS
 
-#include "ntqcursor.h"
+#include "tqcursor.h"
 
 class TQToolButton;
 class TQPopupMenu;

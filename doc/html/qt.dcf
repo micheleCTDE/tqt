@@ -1,68 +1,68 @@
 <!DOCTYPE DCF>
 <DCF ref="index.html" icon="qt.png" imagedir="../../gif" title="TQt Reference Documentation">
-<section ref="ntqaccel.html" title="QAccel Class Reference">
-    <keyword ref="ntqaccel.html">QAccel</keyword>
-    <keyword ref="ntqaccel.html#activated">activated</keyword>
-    <keyword ref="ntqaccel.html#activatedAmbiguously">activatedAmbiguously</keyword>
-    <keyword ref="ntqaccel.html#clear">clear</keyword>
-    <keyword ref="ntqaccel.html#connectItem">connectItem</keyword>
-    <keyword ref="ntqaccel.html#count">count</keyword>
-    <keyword ref="ntqaccel.html#disconnectItem">disconnectItem</keyword>
-    <keyword ref="ntqaccel.html#findKey">findKey</keyword>
-    <keyword ref="ntqaccel.html#insertItem">insertItem</keyword>
-    <keyword ref="ntqaccel.html#isEnabled">isEnabled</keyword>
-    <keyword ref="ntqaccel.html#isItemEnabled">isItemEnabled</keyword>
-    <keyword ref="ntqaccel.html#key">key</keyword>
-    <keyword ref="ntqaccel.html#removeItem">removeItem</keyword>
-    <keyword ref="ntqaccel.html#setEnabled">setEnabled</keyword>
-    <keyword ref="ntqaccel.html#setItemEnabled">setItemEnabled</keyword>
-    <keyword ref="ntqaccel.html#setWhatsThis">setWhatsThis</keyword>
-    <keyword ref="ntqaccel.html#shortcutKey">shortcutKey</keyword>
-    <keyword ref="ntqaccel.html#whatsThis">whatsThis</keyword>
-    <keyword ref="ntqaccel.html#~QAccel">~QAccel</keyword>
-    <section ref="qaccel-members.html" title="List of All Member Functions"/>
-    <section ref="qaccel-h.html" title="Header File"/>
+<section ref="tqaccel.html" title="TQAccel Class Reference">
+    <keyword ref="tqaccel.html">TQAccel</keyword>
+    <keyword ref="tqaccel.html#activated">activated</keyword>
+    <keyword ref="tqaccel.html#activatedAmbiguously">activatedAmbiguously</keyword>
+    <keyword ref="tqaccel.html#clear">clear</keyword>
+    <keyword ref="tqaccel.html#connectItem">connectItem</keyword>
+    <keyword ref="tqaccel.html#count">count</keyword>
+    <keyword ref="tqaccel.html#disconnectItem">disconnectItem</keyword>
+    <keyword ref="tqaccel.html#findKey">findKey</keyword>
+    <keyword ref="tqaccel.html#insertItem">insertItem</keyword>
+    <keyword ref="tqaccel.html#isEnabled">isEnabled</keyword>
+    <keyword ref="tqaccel.html#isItemEnabled">isItemEnabled</keyword>
+    <keyword ref="tqaccel.html#key">key</keyword>
+    <keyword ref="tqaccel.html#removeItem">removeItem</keyword>
+    <keyword ref="tqaccel.html#setEnabled">setEnabled</keyword>
+    <keyword ref="tqaccel.html#setItemEnabled">setItemEnabled</keyword>
+    <keyword ref="tqaccel.html#setWhatsThis">setWhatsThis</keyword>
+    <keyword ref="tqaccel.html#shortcutKey">shortcutKey</keyword>
+    <keyword ref="tqaccel.html#whatsThis">whatsThis</keyword>
+    <keyword ref="tqaccel.html#~TQAccel">~TQAccel</keyword>
+    <section ref="tqaccel-members.html" title="List of All Member Functions"/>
+    <section ref="tqaccel-h.html" title="Header File"/>
 </section>
-<section ref="ntqaccessible.html" title="QAccessible Class Reference">
-    <keyword ref="ntqaccessible.html">QAccessible</keyword>
-    <keyword ref="ntqaccessible.html#Event">Event</keyword>
-    <keyword ref="ntqaccessible.html#NavDirection">NavDirection</keyword>
-    <keyword ref="ntqaccessible.html#Role">Role</keyword>
-    <keyword ref="ntqaccessible.html#State">State</keyword>
-    <keyword ref="ntqaccessible.html#Text">Text</keyword>
-    <keyword ref="ntqaccessible.html#isActive">isActive</keyword>
-    <keyword ref="ntqaccessible.html#queryAccessibleInterface">queryAccessibleInterface</keyword>
-    <keyword ref="ntqaccessible.html#updateAccessibility">updateAccessibility</keyword>
-    <section ref="qaccessible-members.html" title="List of All Member Functions"/>
-    <section ref="qaccessible-h.html" title="Header File"/>
+<section ref="tqaccessible.html" title="TQAccessible Class Reference">
+    <keyword ref="tqaccessible.html">TQAccessible</keyword>
+    <keyword ref="tqaccessible.html#Event">Event</keyword>
+    <keyword ref="tqaccessible.html#NavDirection">NavDirection</keyword>
+    <keyword ref="tqaccessible.html#Role">Role</keyword>
+    <keyword ref="tqaccessible.html#State">State</keyword>
+    <keyword ref="tqaccessible.html#Text">Text</keyword>
+    <keyword ref="tqaccessible.html#isActive">isActive</keyword>
+    <keyword ref="tqaccessible.html#queryAccessibleInterface">queryAccessibleInterface</keyword>
+    <keyword ref="tqaccessible.html#updateAccessibility">updateAccessibility</keyword>
+    <section ref="tqaccessible-members.html" title="List of All Member Functions"/>
+    <section ref="tqaccessible-h.html" title="Header File"/>
 </section>
-<section ref="qaccessibleinterface.html" title="QAccessibleInterface Class Reference">
-    <keyword ref="qaccessibleinterface.html">QAccessibleInterface</keyword>
-    <keyword ref="qaccessibleinterface.html#childCount">childCount</keyword>
-    <keyword ref="qaccessibleinterface.html#clearSelection">clearSelection</keyword>
-    <keyword ref="qaccessibleinterface.html#controlAt">controlAt</keyword>
-    <keyword ref="qaccessibleinterface.html#doDefaultAction">doDefaultAction</keyword>
-    <keyword ref="qaccessibleinterface.html#isValid">isValid</keyword>
-    <keyword ref="qaccessibleinterface.html#navigate">navigate</keyword>
-    <keyword ref="qaccessibleinterface.html#queryChild">queryChild</keyword>
-    <keyword ref="qaccessibleinterface.html#queryParent">queryParent</keyword>
-    <keyword ref="qaccessibleinterface.html#rect">rect</keyword>
-    <keyword ref="qaccessibleinterface.html#role">role</keyword>
-    <keyword ref="qaccessibleinterface.html#selection">selection</keyword>
-    <keyword ref="qaccessibleinterface.html#setFocus">setFocus</keyword>
-    <keyword ref="qaccessibleinterface.html#setSelected">setSelected</keyword>
-    <keyword ref="qaccessibleinterface.html#setText">setText</keyword>
-    <keyword ref="qaccessibleinterface.html#state">state</keyword>
-    <keyword ref="qaccessibleinterface.html#text">text</keyword>
-    <section ref="qaccessibleinterface-members.html" title="List of All Member Functions"/>
-    <section ref="qaccessible-h.html" title="Header File"/>
+<section ref="tqaccessibleinterface.html" title="TQAccessibleInterface Class Reference">
+    <keyword ref="tqaccessibleinterface.html">TQAccessibleInterface</keyword>
+    <keyword ref="tqaccessibleinterface.html#childCount">childCount</keyword>
+    <keyword ref="tqaccessibleinterface.html#clearSelection">clearSelection</keyword>
+    <keyword ref="tqaccessibleinterface.html#controlAt">controlAt</keyword>
+    <keyword ref="tqaccessibleinterface.html#doDefaultAction">doDefaultAction</keyword>
+    <keyword ref="tqaccessibleinterface.html#isValid">isValid</keyword>
+    <keyword ref="tqaccessibleinterface.html#navigate">navigate</keyword>
+    <keyword ref="tqaccessibleinterface.html#queryChild">queryChild</keyword>
+    <keyword ref="tqaccessibleinterface.html#queryParent">queryParent</keyword>
+    <keyword ref="tqaccessibleinterface.html#rect">rect</keyword>
+    <keyword ref="tqaccessibleinterface.html#role">role</keyword>
+    <keyword ref="tqaccessibleinterface.html#selection">selection</keyword>
+    <keyword ref="tqaccessibleinterface.html#setFocus">setFocus</keyword>
+    <keyword ref="tqaccessibleinterface.html#setSelected">setSelected</keyword>
+    <keyword ref="tqaccessibleinterface.html#setText">setText</keyword>
+    <keyword ref="tqaccessibleinterface.html#state">state</keyword>
+    <keyword ref="tqaccessibleinterface.html#text">text</keyword>
+    <section ref="tqaccessibleinterface-members.html" title="List of All Member Functions"/>
+    <section ref="tqaccessible-h.html" title="Header File"/>
 </section>
-<section ref="qaccessibleobject.html" title="QAccessibleObject Class Reference">
-    <keyword ref="qaccessibleobject.html">QAccessibleObject</keyword>
-    <keyword ref="qaccessibleobject.html#object">object</keyword>
-    <keyword ref="qaccessibleobject.html#~QAccessibleObject">~QAccessibleObject</keyword>
-    <section ref="qaccessibleobject-members.html" title="List of All Member Functions"/>
-    <section ref="qaccessible-h.html" title="Header File"/>
+<section ref="tqaccessibleobject.html" title="TQAccessibleObject Class Reference">
+    <keyword ref="tqaccessibleobject.html">TQAccessibleObject</keyword>
+    <keyword ref="tqaccessibleobject.html#object">object</keyword>
+    <keyword ref="tqaccessibleobject.html#~TQAccessibleObject">~TQAccessibleObject</keyword>
+    <section ref="tqaccessibleobject-members.html" title="List of All Member Functions"/>
+    <section ref="tqaccessible-h.html" title="Header File"/>
 </section>
 <section ref="tqaction.html" title="TQAction Class Reference">
     <keyword ref="tqaction.html">TQAction</keyword>
@@ -320,27 +320,27 @@
     <section ref="tqasciidictiterator-members.html" title="List of All Member Functions"/>
     <section ref="tqasciidict-h.html" title="Header File"/>
 </section>
-<section ref="ntqassistantclient.html" title="QAssistantClient Class Reference">
-    <keyword ref="ntqassistantclient.html">QAssistantClient</keyword>
-    <keyword ref="ntqassistantclient.html#assistantClosed">assistantClosed</keyword>
-    <keyword ref="ntqassistantclient.html#assistantOpened">assistantOpened</keyword>
-    <keyword ref="ntqassistantclient.html#closeAssistant">closeAssistant</keyword>
-    <keyword ref="ntqassistantclient.html#error">error</keyword>
-    <keyword ref="ntqassistantclient.html#isOpen">isOpen</keyword>
-    <keyword ref="ntqassistantclient.html#open-prop">open</keyword>
-    <keyword ref="ntqassistantclient.html#openAssistant">openAssistant</keyword>
-    <keyword ref="ntqassistantclient.html#setArguments">setArguments</keyword>
-    <keyword ref="ntqassistantclient.html#showPage">showPage</keyword>
-    <keyword ref="ntqassistantclient.html#~QAssistantClient">~QAssistantClient</keyword>
-    <section ref="qassistantclient-members.html" title="List of All Member Functions"/>
-    <section ref="qassistantclient-h.html" title="Header File"/>
+<section ref="tqassistantclient.html" title="TQAssistantClient Class Reference">
+    <keyword ref="tqassistantclient.html">TQAssistantClient</keyword>
+    <keyword ref="tqassistantclient.html#assistantClosed">assistantClosed</keyword>
+    <keyword ref="tqassistantclient.html#assistantOpened">assistantOpened</keyword>
+    <keyword ref="tqassistantclient.html#closeAssistant">closeAssistant</keyword>
+    <keyword ref="tqassistantclient.html#error">error</keyword>
+    <keyword ref="tqassistantclient.html#isOpen">isOpen</keyword>
+    <keyword ref="tqassistantclient.html#open-prop">open</keyword>
+    <keyword ref="tqassistantclient.html#openAssistant">openAssistant</keyword>
+    <keyword ref="tqassistantclient.html#setArguments">setArguments</keyword>
+    <keyword ref="tqassistantclient.html#showPage">showPage</keyword>
+    <keyword ref="tqassistantclient.html#~TQAssistantClient">~TQAssistantClient</keyword>
+    <section ref="tqassistantclient-members.html" title="List of All Member Functions"/>
+    <section ref="tqassistantclient-h.html" title="Header File"/>
 </section>
-<section ref="ntqasyncio.html" title="QAsyncIO Class Reference">
-    <keyword ref="ntqasyncio.html#connect">connect</keyword>
-    <keyword ref="ntqasyncio.html#ready">ready</keyword>
-    <keyword ref="ntqasyncio.html#~QAsyncIO">~QAsyncIO</keyword>
-    <section ref="qasyncio-members.html" title="List of All Member Functions"/>
-    <section ref="qasyncio-h.html" title="Header File"/>
+<section ref="tqasyncio.html" title="TQAsyncIO Class Reference">
+    <keyword ref="tqasyncio.html#connect">connect</keyword>
+    <keyword ref="tqasyncio.html#ready">ready</keyword>
+    <keyword ref="tqasyncio.html#~TQAsyncIO">~TQAsyncIO</keyword>
+    <section ref="tqasyncio-members.html" title="List of All Member Functions"/>
+    <section ref="tqasyncio-h.html" title="Header File"/>
 </section>
 <section ref="tqbig5codec.html" title="TQBig5Codec Class Reference">
     <keyword ref="tqbig5codec.html">TQBig5Codec</keyword>
@@ -915,12 +915,12 @@
     <section ref="tqchecktableitem-members.html" title="List of All Member Functions"/>
     <section ref="tqtable-h.html" title="Header File"/>
 </section>
-<section ref="qchildevent.html" title="QChildEvent Class Reference">
-    <keyword ref="qchildevent.html">QChildEvent</keyword>
-    <keyword ref="qchildevent.html#child">child</keyword>
-    <keyword ref="qchildevent.html#inserted">inserted</keyword>
-    <keyword ref="qchildevent.html#removed">removed</keyword>
-    <section ref="qchildevent-members.html" title="List of All Member Functions"/>
+<section ref="tqchildevent.html" title="TQChildEvent Class Reference">
+    <keyword ref="tqchildevent.html">TQChildEvent</keyword>
+    <keyword ref="tqchildevent.html#child">child</keyword>
+    <keyword ref="tqchildevent.html#inserted">inserted</keyword>
+    <keyword ref="tqchildevent.html#removed">removed</keyword>
+    <section ref="tqchildevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqclipboard.html" title="TQClipboard Class Reference">
@@ -943,12 +943,12 @@
     <section ref="tqclipboard-members.html" title="List of All Member Functions"/>
     <section ref="tqclipboard-h.html" title="Header File"/>
 </section>
-<section ref="qcloseevent.html" title="QCloseEvent Class Reference">
-    <keyword ref="qcloseevent.html">QCloseEvent</keyword>
-    <keyword ref="qcloseevent.html#accept">accept</keyword>
-    <keyword ref="qcloseevent.html#ignore">ignore</keyword>
-    <keyword ref="qcloseevent.html#isAccepted">isAccepted</keyword>
-    <section ref="qcloseevent-members.html" title="List of All Member Functions"/>
+<section ref="tqcloseevent.html" title="TQCloseEvent Class Reference">
+    <keyword ref="tqcloseevent.html">TQCloseEvent</keyword>
+    <keyword ref="tqcloseevent.html#accept">accept</keyword>
+    <keyword ref="tqcloseevent.html#ignore">ignore</keyword>
+    <keyword ref="tqcloseevent.html#isAccepted">isAccepted</keyword>
+    <section ref="tqcloseevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqcolor.html" title="TQColor Class Reference">
@@ -1136,23 +1136,23 @@
     <section ref="tqconststring-members.html" title="List of All Member Functions"/>
     <section ref="tqstring-h.html" title="Header File"/>
 </section>
-<section ref="qcontextmenuevent.html" title="QContextMenuEvent Class Reference">
-    <keyword ref="qcontextmenuevent.html">QContextMenuEvent</keyword>
-    <keyword ref="qcontextmenuevent.html#Reason">Reason</keyword>
-    <keyword ref="qcontextmenuevent.html#accept">accept</keyword>
-    <keyword ref="qcontextmenuevent.html#consume">consume</keyword>
-    <keyword ref="qcontextmenuevent.html#globalPos">globalPos</keyword>
-    <keyword ref="qcontextmenuevent.html#globalX">globalX</keyword>
-    <keyword ref="qcontextmenuevent.html#globalY">globalY</keyword>
-    <keyword ref="qcontextmenuevent.html#ignore">ignore</keyword>
-    <keyword ref="qcontextmenuevent.html#isAccepted">isAccepted</keyword>
-    <keyword ref="qcontextmenuevent.html#isConsumed">isConsumed</keyword>
-    <keyword ref="qcontextmenuevent.html#pos">pos</keyword>
-    <keyword ref="qcontextmenuevent.html#reason">reason</keyword>
-    <keyword ref="qcontextmenuevent.html#state">state</keyword>
-    <keyword ref="qcontextmenuevent.html#x">x</keyword>
-    <keyword ref="qcontextmenuevent.html#y">y</keyword>
-    <section ref="qcontextmenuevent-members.html" title="List of All Member Functions"/>
+<section ref="tqcontextmenuevent.html" title="TQContextMenuEvent Class Reference">
+    <keyword ref="tqcontextmenuevent.html">TQContextMenuEvent</keyword>
+    <keyword ref="tqcontextmenuevent.html#Reason">Reason</keyword>
+    <keyword ref="tqcontextmenuevent.html#accept">accept</keyword>
+    <keyword ref="tqcontextmenuevent.html#consume">consume</keyword>
+    <keyword ref="tqcontextmenuevent.html#globalPos">globalPos</keyword>
+    <keyword ref="tqcontextmenuevent.html#globalX">globalX</keyword>
+    <keyword ref="tqcontextmenuevent.html#globalY">globalY</keyword>
+    <keyword ref="tqcontextmenuevent.html#ignore">ignore</keyword>
+    <keyword ref="tqcontextmenuevent.html#isAccepted">isAccepted</keyword>
+    <keyword ref="tqcontextmenuevent.html#isConsumed">isConsumed</keyword>
+    <keyword ref="tqcontextmenuevent.html#pos">pos</keyword>
+    <keyword ref="tqcontextmenuevent.html#reason">reason</keyword>
+    <keyword ref="tqcontextmenuevent.html#state">state</keyword>
+    <keyword ref="tqcontextmenuevent.html#x">x</keyword>
+    <keyword ref="tqcontextmenuevent.html#y">y</keyword>
+    <section ref="tqcontextmenuevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqcstring.html" title="TQCString Class Reference">
@@ -1217,41 +1217,41 @@
     <section ref="tqcstring-members.html" title="List of All Member Functions"/>
     <section ref="tqcstring-h.html" title="Header File"/>
 </section>
-<section ref="ntqcursor.html" title="QCursor Class Reference">
-    <keyword ref="ntqcursor.html">QCursor</keyword>
-    <keyword ref="ntqcursor.html#bitmap">bitmap</keyword>
-    <keyword ref="ntqcursor.html#cleanup">cleanup</keyword>
-    <keyword ref="ntqcursor.html#handle">handle</keyword>
-    <keyword ref="ntqcursor.html#hotSpot">hotSpot</keyword>
-    <keyword ref="ntqcursor.html#initialize">initialize</keyword>
-    <keyword ref="ntqcursor.html#mask">mask</keyword>
-    <keyword ref="ntqcursor.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqcursor.html#pos">pos</keyword>
-    <keyword ref="ntqcursor.html#setPos">setPos</keyword>
-    <keyword ref="ntqcursor.html#setShape">setShape</keyword>
-    <keyword ref="ntqcursor.html#shape">shape</keyword>
-    <keyword ref="ntqcursor.html#~QCursor">~QCursor</keyword>
-    <keyword ref="ntqcursor.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqcursor.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qcursor-members.html" title="List of All Member Functions"/>
-    <section ref="qcursor-h.html" title="Header File"/>
+<section ref="tqcursor.html" title="TQCursor Class Reference">
+    <keyword ref="tqcursor.html">TQCursor</keyword>
+    <keyword ref="tqcursor.html#bitmap">bitmap</keyword>
+    <keyword ref="tqcursor.html#cleanup">cleanup</keyword>
+    <keyword ref="tqcursor.html#handle">handle</keyword>
+    <keyword ref="tqcursor.html#hotSpot">hotSpot</keyword>
+    <keyword ref="tqcursor.html#initialize">initialize</keyword>
+    <keyword ref="tqcursor.html#mask">mask</keyword>
+    <keyword ref="tqcursor.html#operator-eq">operator=</keyword>
+    <keyword ref="tqcursor.html#pos">pos</keyword>
+    <keyword ref="tqcursor.html#setPos">setPos</keyword>
+    <keyword ref="tqcursor.html#setShape">setShape</keyword>
+    <keyword ref="tqcursor.html#shape">shape</keyword>
+    <keyword ref="tqcursor.html#~TQCursor">~TQCursor</keyword>
+    <keyword ref="tqcursor.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqcursor.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqcursor-members.html" title="List of All Member Functions"/>
+    <section ref="tqcursor-h.html" title="Header File"/>
 </section>
-<section ref="qcustomevent.html" title="QCustomEvent Class Reference">
-    <keyword ref="qcustomevent.html">QCustomEvent</keyword>
-    <keyword ref="qcustomevent.html#data">data</keyword>
-    <keyword ref="qcustomevent.html#setData">setData</keyword>
-    <section ref="qcustomevent-members.html" title="List of All Member Functions"/>
+<section ref="tqcustomevent.html" title="TQCustomEvent Class Reference">
+    <keyword ref="tqcustomevent.html">TQCustomEvent</keyword>
+    <keyword ref="tqcustomevent.html#data">data</keyword>
+    <keyword ref="tqcustomevent.html#setData">setData</keyword>
+    <section ref="tqcustomevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
-<section ref="qcustommenuitem.html" title="QCustomMenuItem Class Reference">
-    <keyword ref="qcustommenuitem.html">QCustomMenuItem</keyword>
-    <keyword ref="qcustommenuitem.html#fullSpan">fullSpan</keyword>
-    <keyword ref="qcustommenuitem.html#isSeparator">isSeparator</keyword>
-    <keyword ref="qcustommenuitem.html#paint">paint</keyword>
-    <keyword ref="qcustommenuitem.html#setFont">setFont</keyword>
-    <keyword ref="qcustommenuitem.html#sizeHint">sizeHint</keyword>
-    <keyword ref="qcustommenuitem.html#~QCustomMenuItem">~QCustomMenuItem</keyword>
-    <section ref="qcustommenuitem-members.html" title="List of All Member Functions"/>
+<section ref="tqcustommenuitem.html" title="TQCustomMenuItem Class Reference">
+    <keyword ref="tqcustommenuitem.html">TQCustomMenuItem</keyword>
+    <keyword ref="tqcustommenuitem.html#fullSpan">fullSpan</keyword>
+    <keyword ref="tqcustommenuitem.html#isSeparator">isSeparator</keyword>
+    <keyword ref="tqcustommenuitem.html#paint">paint</keyword>
+    <keyword ref="tqcustommenuitem.html#setFont">setFont</keyword>
+    <keyword ref="tqcustommenuitem.html#sizeHint">sizeHint</keyword>
+    <keyword ref="tqcustommenuitem.html#~TQCustomMenuItem">~TQCustomMenuItem</keyword>
+    <section ref="tqcustommenuitem-members.html" title="List of All Member Functions"/>
     <section ref="tqmenudata-h.html" title="Header File"/>
 </section>
 <section ref="tqdatabrowser.html" title="TQDataBrowser Class Reference">
@@ -1330,7 +1330,7 @@
 </section>
 <section ref="tqdatapump.html" title="TQDataPump Class Reference">
     <section ref="tqdatapump-members.html" title="List of All Member Functions"/>
-    <section ref="qasyncio-h.html" title="Header File"/>
+    <section ref="tqasyncio-h.html" title="Header File"/>
 </section>
 <section ref="tqdatasink.html" title="TQDataSink Class Reference">
     <keyword ref="tqdatasink.html#eof">eof</keyword>
@@ -1338,7 +1338,7 @@
     <keyword ref="tqdatasink.html#readyToReceive">readyToReceive</keyword>
     <keyword ref="tqdatasink.html#receive">receive</keyword>
     <section ref="tqdatasink-members.html" title="List of All Member Functions"/>
-    <section ref="qasyncio-h.html" title="Header File"/>
+    <section ref="tqasyncio-h.html" title="Header File"/>
 </section>
 <section ref="tqdatasource.html" title="TQDataSource Class Reference">
     <keyword ref="tqdatasource.html#enableRewind">enableRewind</keyword>
@@ -1348,7 +1348,7 @@
     <keyword ref="tqdatasource.html#rewindable">rewindable</keyword>
     <keyword ref="tqdatasource.html#sendTo">sendTo</keyword>
     <section ref="tqdatasource-members.html" title="List of All Member Functions"/>
-    <section ref="qasyncio-h.html" title="Header File"/>
+    <section ref="tqasyncio-h.html" title="Header File"/>
 </section>
 <section ref="tqdatastream.html" title="TQDataStream Class Reference">
     <keyword ref="tqdatastream.html">TQDataStream</keyword>
@@ -3455,7 +3455,7 @@
     <keyword ref="tqimageconsumer.html#setLooping">setLooping</keyword>
     <keyword ref="tqimageconsumer.html#setSize">setSize</keyword>
     <section ref="tqimageconsumer-members.html" title="List of All Member Functions"/>
-    <section ref="qasyncimageio-h.html" title="Header File"/>
+    <section ref="tqasyncimageio-h.html" title="Header File"/>
 </section>
 <section ref="tqimagedecoder.html" title="TQImageDecoder Class Reference">
     <keyword ref="tqimagedecoder.html">TQImageDecoder</keyword>
@@ -3468,7 +3468,7 @@
     <keyword ref="tqimagedecoder.html#unregisterDecoderFactory">unregisterDecoderFactory</keyword>
     <keyword ref="tqimagedecoder.html#~TQImageDecoder">~TQImageDecoder</keyword>
     <section ref="tqimagedecoder-members.html" title="List of All Member Functions"/>
-    <section ref="qasyncimageio-h.html" title="Header File"/>
+    <section ref="tqasyncimageio-h.html" title="Header File"/>
 </section>
 <section ref="tqimagedrag.html" title="TQImageDrag Class Reference">
     <keyword ref="tqimagedrag.html">TQImageDrag</keyword>
@@ -3483,7 +3483,7 @@
     <keyword ref="tqimageformat.html">TQImageFormat</keyword>
     <keyword ref="tqimageformat.html#decode">decode</keyword>
     <section ref="tqimageformat-members.html" title="List of All Member Functions"/>
-    <section ref="qasyncimageio-h.html" title="Header File"/>
+    <section ref="tqasyncimageio-h.html" title="Header File"/>
 </section>
 <section ref="tqimageformatplugin.html" title="TQImageFormatPlugin Class Reference">
     <keyword ref="tqimageformatplugin.html">TQImageFormatPlugin</keyword>
@@ -3499,7 +3499,7 @@
     <keyword ref="tqimageformattype.html#formatName">formatName</keyword>
     <keyword ref="tqimageformattype.html#~TQImageFormatType">~TQImageFormatType</keyword>
     <section ref="tqimageformattype-members.html" title="List of All Member Functions"/>
-    <section ref="qasyncimageio-h.html" title="Header File"/>
+    <section ref="tqasyncimageio-h.html" title="Header File"/>
 </section>
 <section ref="tqimageio.html" title="TQImageIO Class Reference">
     <keyword ref="tqimageio.html">TQImageIO</keyword>
@@ -3701,7 +3701,7 @@
     <keyword ref="tqiodevicesource.html#sendTo">sendTo</keyword>
     <keyword ref="tqiodevicesource.html#~TQIODeviceSource">~TQIODeviceSource</keyword>
     <section ref="tqiodevicesource-members.html" title="List of All Member Functions"/>
-    <section ref="qasyncio-h.html" title="Header File"/>
+    <section ref="tqasyncio-h.html" title="Header File"/>
 </section>
 <section ref="tqjiscodec.html" title="TQJisCodec Class Reference">
     <keyword ref="tqjiscodec.html">TQJisCodec</keyword>

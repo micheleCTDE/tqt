@@ -51,9 +51,9 @@
 #include "tqsizegrip.h"
 #include "tqwhatsthis.h"
 #include "tqpopupmenu.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 #if defined( Q_OS_TEMP )
 #include "qt_windows.h"

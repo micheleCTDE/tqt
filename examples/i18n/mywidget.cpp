@@ -15,7 +15,7 @@
 #include <tqlabel.h>
 #include <tqhbox.h>
 #include <tqvbox.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <tqstatusbar.h>

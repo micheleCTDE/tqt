@@ -75,7 +75,7 @@
 #include <sys/mman.h>
 #endif
 #if !defined( TQT_NO_COMPONENT ) && !defined( QT_LITE_COMPONENT )
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #endif
 
 #if defined(Q_OS_LINUX)

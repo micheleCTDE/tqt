@@ -61,7 +61,7 @@
 #include <ntqdockwindow.h>
 #include <tqscrollview.h>
 #include <tqfont.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <private/qrichtext_p.h>
 
 static const int MaxCandidates = 5;

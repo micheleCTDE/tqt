@@ -1,7 +1,7 @@
 <!DOCTYPE TS>
 <TS>
   <context>
-    <name>QAccel</name>
+    <name>TQAccel</name>
     <message>
       <source>Space</source>
       <translation>Mellomrom</translation>

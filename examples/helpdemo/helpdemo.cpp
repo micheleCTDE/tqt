@@ -1,4 +1,4 @@
-#include <ntqassistantclient.h>
+#include <tqassistantclient.h>
 #include <ntqmessagebox.h>
 #include <tqlineedit.h>
 #include <tqaction.h>

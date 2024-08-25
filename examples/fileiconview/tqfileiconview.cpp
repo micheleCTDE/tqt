@@ -17,7 +17,7 @@
 #include <ntqmessagebox.h>
 #include <tqevent.h>
 #include <tqpopupmenu.h>
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <ntqapplication.h>
 #include <tqwmatrix.h>
 

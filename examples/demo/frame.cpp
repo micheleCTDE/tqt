@@ -12,7 +12,7 @@
 #include <ntqapplication.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqtoolbox.h>
 #include <tqpainter.h>
 #include <tqwidgetstack.h>

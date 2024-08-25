@@ -67,7 +67,7 @@
 #include <sys/mman.h>
 #endif
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 #ifndef TQT_NO_ACCEL

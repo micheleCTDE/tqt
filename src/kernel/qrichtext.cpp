@@ -57,11 +57,11 @@
 #include "tqpaintdevicemetrics.h"
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqptrstack.h"
 #include "tqptrdict.h"
 #include "tqstyle.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqtextengine_p.h"
 #include <private/qunicodetables_p.h>
 
@@ -6695,7 +6695,7 @@ void TQTextImage::adjustToPainter( TQPainter* p )
 
 #if !defined(TQ_WS_X11)
 #include <tqbitmap.h>
-#include <ntqcleanuphandler.h>
+#include <tqcleanuphandler.h>
 static TQPixmap *qrt_selection = 0;
 static TQSingleCleanupHandler<TQPixmap> qrt_cleanup_pixmap;
 static void qrt_createSelectionPixmap( const TQColorGroup &cg )

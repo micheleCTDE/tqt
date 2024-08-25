@@ -9,7 +9,7 @@
 #include <tqfont.h>
 #include <ntqapplication.h>
 #include <tqlabel.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqpushbutton.h>
 #include <tqlcdnumber.h>
 #include <tqlayout.h>

@@ -71,7 +71,7 @@
 #include <ntqmetaobject.h>
 #include <tqtooltip.h>
 #include <ntqfeatures.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqpixmapcache.h>
 #include <tqbitmap.h>
 #include <ntqsplitter.h>

@@ -73,7 +73,7 @@ public slots:
     void font();
 protected:
     void resizeEvent( <a href="qresizeevent.html">TQResizeEvent</a> * );
-    void closeEvent( <a href="qcloseevent.html">TQCloseEvent</a> * );
+    void closeEvent( <a href="tqcloseevent.html">TQCloseEvent</a> * );
 
 private slots:
     void saveAsEncoding( int );
@@ -412,9 +412,9 @@ void Editor::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="qresi
         e-&gt;<a href="tqwidget.html#setGeometry">setGeometry</a>( 0, m-&gt;<a href="tqwidget.html#height">height</a>(), width(), height() - m-&gt;<a href="tqwidget.html#height">height</a>() );
 }
 
-<a name="x404"></a>void Editor::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="qcloseevent.html">TQCloseEvent</a> *event )
+<a name="x404"></a>void Editor::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="tqcloseevent.html">TQCloseEvent</a> *event )
 {
-<a name="x360"></a>    event-&gt;<a href="qcloseevent.html#accept">accept</a>();
+<a name="x360"></a>    event-&gt;<a href="tqcloseevent.html#accept">accept</a>();
 
     if ( changed ) { // the text has been changed
         switch ( TQMessageBox::<a href="ntqmessagebox.html#warning">warning</a>( this, "Qwerty",
@@ -425,15 +425,15 @@ void Editor::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="qresi
                                         0, 2) ) {
         case 0: // yes
             if ( save() )
-                event-&gt;<a href="qcloseevent.html#accept">accept</a>();
+                event-&gt;<a href="tqcloseevent.html#accept">accept</a>();
             else
-<a name="x361"></a>                event-&gt;<a href="qcloseevent.html#ignore">ignore</a>();
+<a name="x361"></a>                event-&gt;<a href="tqcloseevent.html#ignore">ignore</a>();
             break;
         case 1: // no
-            event-&gt;<a href="qcloseevent.html#accept">accept</a>();
+            event-&gt;<a href="tqcloseevent.html#accept">accept</a>();
             break;
         default: // cancel
-            event-&gt;<a href="qcloseevent.html#ignore">ignore</a>();
+            event-&gt;<a href="tqcloseevent.html#ignore">ignore</a>();
             break;
         }
     }

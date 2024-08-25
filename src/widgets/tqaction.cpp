@@ -43,7 +43,7 @@
 #include "tqtoolbar.h"
 #include "tqptrlist.h"
 #include "tqpopupmenu.h"
-#include "ntqaccel.h"
+#include "tqaccel.h"
 #include "tqtoolbutton.h"
 #include "tqcombobox.h"
 #include "tqtooltip.h"

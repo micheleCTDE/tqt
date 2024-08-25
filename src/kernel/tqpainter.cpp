@@ -50,7 +50,7 @@
 #include "ntqapplication.h"
 #include "qrichtext_p.h"
 #include "tqregexp.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include <string.h>
 
 #include "tqtextlayout_p.h"

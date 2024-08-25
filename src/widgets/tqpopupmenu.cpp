@@ -41,7 +41,7 @@
 #include "tqpopupmenu.h"
 #ifndef TQT_NO_POPUPMENU
 #include "tqmenubar.h"
-#include "ntqaccel.h"
+#include "tqaccel.h"
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "ntqapplication.h"
@@ -52,12 +52,12 @@
 #include "tqobjectlist.h"
 #include "tqguardedptr.h"
 #include "qeffects_p.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqstyle.h"
 #include "tqtimer.h"
 #include "tqdatetime.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 //#define ANIMATED_POPUP

@@ -54,7 +54,7 @@
 #include "tqtimer.h"
 #include "tqtooltip.h"
 #include "tqguardedptr.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqstyle.h"
 
 #if defined(TQ_WS_MAC9)

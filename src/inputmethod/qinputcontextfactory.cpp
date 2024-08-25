@@ -49,7 +49,7 @@
 
 #include <stdlib.h>
 
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include <private/qpluginmanager_p.h>
 #ifndef TQT_NO_COMPONENT
 

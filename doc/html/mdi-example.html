@@ -73,7 +73,7 @@ public:
     void print( <a href="tqprinter.html">TQPrinter</a>* );
 
 protected:
-    void closeEvent( <a href="qcloseevent.html">TQCloseEvent</a> * );
+    void closeEvent( <a href="tqcloseevent.html">TQCloseEvent</a> * );
 
 signals:
     void message(const <a href="tqstring.html">TQString</a>&amp;, int );
@@ -93,7 +93,7 @@ public:
     ~ApplicationWindow();
 
 protected:
-    void closeEvent( <a href="qcloseevent.html">TQCloseEvent</a> * );
+    void closeEvent( <a href="tqcloseevent.html">TQCloseEvent</a> * );
 
 private slots:
     MDIWindow* newDoc();
@@ -150,7 +150,7 @@ private:
 #include &lt;<a href="tqprinter-h.html">tqprinter.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
-#include &lt;<a href="qaccel-h.html">ntqaccel.h</a>&gt;
+#include &lt;<a href="tqaccel-h.html">tqaccel.h</a>&gt;
 #include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
 #include &lt;<a href="tqtextedit-h.html">tqtextedit.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
@@ -392,14 +392,14 @@ void <a name="f546"></a>ApplicationWindow::tileHorizontal()
     }
 }
 
-<a name="x2077"></a>void ApplicationWindow::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="qcloseevent.html">TQCloseEvent</a> *e )
+<a name="x2077"></a>void ApplicationWindow::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="tqcloseevent.html">TQCloseEvent</a> *e )
 {
     TQWidgetList windows = ws-&gt;<a href="tqworkspace.html#windowList">windowList</a>();
     if ( windows.count() ) {
         for ( int i = 0; i &lt; int(windows.count()); ++i ) {
             <a href="tqwidget.html">TQWidget</a> *window = windows.at( i );
             if ( !window-&gt;<a href="tqwidget.html#close">close</a>() ) {
-<a name="x2022"></a>                e-&gt;<a href="qcloseevent.html#ignore">ignore</a>();
+<a name="x2022"></a>                e-&gt;<a href="tqcloseevent.html#ignore">ignore</a>();
                 return;
             }
         }
@@ -422,7 +422,7 @@ MDIWindow::~MDIWindow()
     delete mmovie;
 }
 
-void MDIWindow::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="qcloseevent.html">TQCloseEvent</a> *e )
+void MDIWindow::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="tqcloseevent.html">TQCloseEvent</a> *e )
 {
 <a name="x2069"></a>    if ( medit-&gt;<a href="tqtextedit.html#isModified">isModified</a>() ) {
         switch( TQMessageBox::<a href="ntqmessagebox.html#warning">warning</a>( this, "Save Changes",
@@ -432,20 +432,20 @@ void MDIWindow::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="qclo
             {
                 save();
                 if ( !filename.isEmpty() )
-<a name="x2021"></a>                    e-&gt;<a href="qcloseevent.html#accept">accept</a>();
+<a name="x2021"></a>                    e-&gt;<a href="tqcloseevent.html#accept">accept</a>();
                 else
-                    e-&gt;<a href="qcloseevent.html#ignore">ignore</a>();
+                    e-&gt;<a href="tqcloseevent.html#ignore">ignore</a>();
             }
             break;
         case 1:
-            e-&gt;<a href="qcloseevent.html#accept">accept</a>();
+            e-&gt;<a href="tqcloseevent.html#accept">accept</a>();
             break;
         default:
-            e-&gt;<a href="qcloseevent.html#ignore">ignore</a>();
+            e-&gt;<a href="tqcloseevent.html#ignore">ignore</a>();
             break;
         }
     } else {
-        e-&gt;<a href="qcloseevent.html#accept">accept</a>();
+        e-&gt;<a href="tqcloseevent.html#accept">accept</a>();
     }
 }
 

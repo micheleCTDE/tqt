@@ -2,7 +2,7 @@
 <!DOCTYPE TS>
 <TS language="pt">
 <context>
-    <name>QAccel</name>
+    <name>TQAccel</name>
     <message>
         <source>Space</source>
         <translation>Espaço</translation>

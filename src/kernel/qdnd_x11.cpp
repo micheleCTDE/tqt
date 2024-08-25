@@ -51,7 +51,7 @@
 #include "tqguardedptr.h"
 #include "tqdragobject.h"
 #include "tqobjectlist.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqbitmap.h"
 #include "tqpainter.h"
 

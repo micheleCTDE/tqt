@@ -35,12 +35,12 @@
 
 #include <tqtabwidget.h>
 #include <tqfileinfo.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <tqobjectlist.h>
 #include <tqtimer.h>
 #include <tqdragobject.h>
 #include <tqfontinfo.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <ntqmetaobject.h>
 #include <tqeventloop.h>
 

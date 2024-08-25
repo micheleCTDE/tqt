@@ -44,7 +44,7 @@
 
 #ifndef TQT_NO_TITLEBAR
 
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #include "tqdatetime.h"

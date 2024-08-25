@@ -15,7 +15,7 @@
 #include "tqcolor.h"
 #include "tqwidget.h"
 #include "tqfontmetrics.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqobjectlist.h"
 
 TQWidget *cursorWidget( TQPoint * = 0 );

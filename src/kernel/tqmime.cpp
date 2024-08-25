@@ -45,7 +45,7 @@
 #include "tqfileinfo.h"
 #include "tqdir.h"
 #include "tqdragobject.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "ntqapplication.h" // ### for now
 #include "tqclipboard.h" // ### for now
 

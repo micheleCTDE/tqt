@@ -8,8 +8,8 @@ tools {
 		  $$TOOLS_H/tqbitarray.h \
 		  $$TOOLS_H/tqbuffer.h \
 		  $$TOOLS_H/tqcache.h \
-		  $$TOOLS_H/ntqcleanuphandler.h \
-		  $$TOOLS_P/qcomponentfactory_p.h \
+		  $$TOOLS_H/tqcleanuphandler.h \
+		  $$TOOLS_P/tqcomponentfactory_p.h \
 		  $$TOOLS_P/qcomlibrary_p.h \
 		  $$TOOLS_H/tqcstring.h \
 		  $$TOOLS_H/tqdatastream.h \
@@ -107,7 +107,7 @@ tools {
 
 	SOURCES += $$TOOLS_CPP/tqbitarray.cpp \
 		  $$TOOLS_CPP/tqbuffer.cpp \
-		  $$TOOLS_CPP/qcomponentfactory.cpp \
+		  $$TOOLS_CPP/tqcomponentfactory.cpp \
 		  $$TOOLS_CPP/qcomlibrary.cpp \
 		  $$TOOLS_CPP/tqcstring.cpp \
 		  $$TOOLS_CPP/tqdatastream.cpp \

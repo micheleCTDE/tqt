@@ -13,7 +13,7 @@
     </message>
 </context>
 <context>
-    <name>QAccel</name>
+    <name>TQAccel</name>
     <message>
         <source>Space</source>
         <translation>Leertaste</translation>

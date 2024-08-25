@@ -43,7 +43,7 @@
 #include <tqsettings.h>
 #include <tqfileinfo.h>
 #include <tqdatetime.h>
-#include <ntqcleanuphandler.h>
+#include <tqcleanuphandler.h>
 #ifndef NO_ERRNO_H
 #include <errno.h>
 #endif // NO_ERROR_H

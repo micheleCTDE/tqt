@@ -46,13 +46,13 @@
 #include "tqptrdict.h"
 #include "tqtoolbutton.h"
 #include "ntqshared.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqbitmap.h"
 #include "tqtooltip.h"
 #include "tqsimplerichtext.h"
 #include "tqstylesheet.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 #if defined(TQ_WS_WIN)
 #include "qt_windows.h"

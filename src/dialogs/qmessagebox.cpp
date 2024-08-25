@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_MESSAGEBOX
 
-#include "ntqaccel.h"
+#include "tqaccel.h"
 #include "tqlabel.h"
 #include "tqpushbutton.h"
 #include "tqimage.h"
@@ -50,7 +50,7 @@
 #include "tqstyle.h"
 #include "tqobjectlist.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 #ifdef TQ_WS_X11

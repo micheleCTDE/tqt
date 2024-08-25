@@ -1,5 +1,5 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/qasyncio.cpp:85 -->
+<!-- /home/espenr/tmp/qt-3.3.8-espenr-2499/qt-x11-free-3.3.8/src/kernel/tqasyncio.cpp:85 -->
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -33,8 +33,8 @@ body { background: #ffffff; color: black; }
 
 <p>The TQDataSink class is an asynchronous consumer of data.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qasyncio-h.html">ntqasyncio.h</a>&gt;</tt>
-<p>Inherits <a href="ntqasyncio.html">TQAsyncIO</a>.
+<p><tt>#include &lt;<a href="tqasyncio-h.html">tqasyncio.h</a>&gt;</tt>
+<p>Inherits <a href="tqasyncio.html">TQAsyncIO</a>.
 <p><a href="tqdatasink-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
@@ -53,7 +53,7 @@ asynchronous manner.  This means that at some time not determined by
 the data sink, blocks of data are given to it from processing.  The
 data sink is able to limit the maximum size of such blocks which it
 is currently able to process.
-<p> <p>See also <a href="ntqasyncio.html">TQAsyncIO</a>, <a href="tqdatasource.html">TQDataSource</a>, and <a href="tqdatapump.html">TQDataPump</a>.
+<p> <p>See also <a href="tqasyncio.html">TQAsyncIO</a>, <a href="tqdatasource.html">TQDataSource</a>, and <a href="tqdatapump.html">TQDataPump</a>.
 
 <hr><h2>Member Function Documentation</h2>
 <h3 class=fn>void <a name="eof"></a>TQDataSink::eof ()<tt> [pure virtual]</tt>
@@ -65,7 +65,7 @@ processing.
 <h3 class=fn>void <a name="maybeReady"></a>TQDataSink::maybeReady ()
 </h3>
 This should be called whenever <a href="#readyToReceive">readyToReceive</a>() might have become non-zero.
-It is merely calls <a href="ntqasyncio.html#ready">TQAsyncIO::ready</a>() if readyToReceive() is non-zero.
+It is merely calls <a href="tqasyncio.html#ready">TQAsyncIO::ready</a>() if readyToReceive() is non-zero.
 
 <h3 class=fn>int <a name="readyToReceive"></a>TQDataSink::readyToReceive ()<tt> [pure virtual]</tt>
 </h3>

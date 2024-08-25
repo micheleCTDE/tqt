@@ -43,7 +43,7 @@
 #ifndef TQT_NO_SQL_EDIT_WIDGETS
 
 #include "tqsqlfield.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqlabel.h"
 #include "tqlineedit.h"
 #include "tqspinbox.h"

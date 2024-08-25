@@ -49,7 +49,7 @@
 #include "tqcache.h"
 #include "tqdatastream.h"
 #include "ntqapplication.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqstringlist.h"
 #ifdef TQ_WS_MAC
 #include "tqpaintdevicemetrics.h"

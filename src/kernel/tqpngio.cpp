@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_IMAGEIO_PNG
 
-#include "ntqasyncimageio.h"
+#include "tqasyncimageio.h"
 #include "tqiodevice.h"
 
 #include <png.h>
@@ -999,7 +999,7 @@ class TQPNGFormatType : public TQImageFormatType
 */
 
 /*
-  \class TQPNGFormatType ntqasyncimageio.h
+  \class TQPNGFormatType tqasyncimageio.h
   \brief The TQPNGFormatType class provides an incremental image decoder
   for PNG image format.
 

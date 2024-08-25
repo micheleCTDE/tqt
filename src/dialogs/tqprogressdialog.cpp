@@ -42,14 +42,14 @@
 
 #ifndef TQT_NO_PROGRESSDIALOG
 
-#include "ntqaccel.h"
+#include "tqaccel.h"
 #include "tqpainter.h"
 #include "ntqdrawutil.h"
 #include "tqdatetime.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #include "tqpushbutton.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqtimer.h"
 #include <limits.h>
 

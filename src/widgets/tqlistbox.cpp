@@ -59,7 +59,7 @@
 #include "tqpopupmenu.h"
 #include "tqguardedptr.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 #include <stdlib.h>

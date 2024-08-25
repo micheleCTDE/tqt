@@ -42,7 +42,7 @@
 #define TQSIGNALSLOTIMP_H
 
 #ifndef QT_H
-#include "ntqconnection.h"
+#include "tqconnection.h"
 #include "tqptrlist.h"
 #include "tqptrvector.h"
 #endif // QT_H

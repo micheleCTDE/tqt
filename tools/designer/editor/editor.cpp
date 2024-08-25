@@ -38,7 +38,7 @@
 #include "conf.h"
 #include <ntqapplication.h>
 #include <tqpopupmenu.h>
-#include <ntqaccel.h>
+#include <tqaccel.h>
 
 Editor::Editor( const TQString &fn, TQWidget *parent, const char *name )
     : TQTextEdit( parent, name ), hasError( FALSE )

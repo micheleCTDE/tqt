@@ -1,5 +1,5 @@
-#include "qaccessiblewidget.h"
-#include "qaccessiblemenu.h"
+#include "tqaccessiblewidget.h"
+#include "tqaccessiblemenu.h"
 
 #include <tqtoolbutton.h>
 #include <tqtoolbar.h>

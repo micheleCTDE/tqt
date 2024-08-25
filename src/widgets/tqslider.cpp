@@ -47,7 +47,7 @@
 #include "ntqapplication.h"
 #include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 static const int thresholdTime = 300;

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <ntqapplication.h>
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <ntqsplitter.h>
 #include <tqlistbox.h>
 #include <tqiconview.h>

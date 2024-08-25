@@ -38,7 +38,7 @@
 
 #include "tqtabbar.h"
 #ifndef TQT_NO_TABBAR
-#include "ntqaccel.h"
+#include "tqaccel.h"
 #include "tqbitmap.h"
 #include "tqtoolbutton.h"
 #include "tqtooltip.h"
@@ -46,10 +46,10 @@
 #include "tqstyle.h"
 #include "tqpainter.h"
 #include "tqiconset.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "../kernel/qinternal_p.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
-#include "ntqaccessible.h"
+#include "tqaccessible.h"
 #endif
 
 #ifdef TQ_WS_MACX

@@ -48,7 +48,7 @@
 #include <private/qunicodetables_p.h>
 #include "tqfontengine_p.h"
 
-#include <ntqcleanuphandler.h>
+#include <tqcleanuphandler.h>
 
 #ifdef TQ_WS_X11
 #include <locale.h>

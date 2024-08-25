@@ -7,7 +7,7 @@
 #include "mainwindow.h"
 #include "printpanel.h"
 
-#include <ntqaccel.h>
+#include <tqaccel.h>
 #include <ntqapplication.h>
 #include <tqmenubar.h>
 #include <ntqmessagebox.h>

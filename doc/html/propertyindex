@@ -11,7 +11,7 @@
 "TQAction/whatsThis" tqaction.html#whatsThis-prop
 "TQActionGroup/exclusive" tqactiongroup.html#exclusive-prop
 "TQActionGroup/usesDropDown" tqactiongroup.html#usesDropDown-prop
-"QAssistantClient/open" ntqassistantclient.html#open-prop
+"TQAssistantClient/open" tqassistantclient.html#open-prop
 "TQButton/accel" tqbutton.html#accel-prop
 "TQButton/autoRepeat" tqbutton.html#autoRepeat-prop
 "TQButton/down" tqbutton.html#down-prop

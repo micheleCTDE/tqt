@@ -45,7 +45,7 @@
 #include "tqmemarray.h"
 #include "tqbitarray.h"
 #include "tqcache.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqintdict.h"
 #include "tqmap.h"
 #include "tqptrvector.h"

@@ -182,11 +182,11 @@ calls to their &lt;a href="tqaction.html#setVisible"&gt;TQAction::setVisible&lt;
 </doc>
 </property>
 <property>
-    <name>QAssistantClient::open</name>
-    <doc href="ntqassistantclient.html#open-prop">
+    <name>TQAssistantClient::open</name>
+    <doc href="tqassistantclient.html#open-prop">
 &lt;p&gt;This property holds whether TQt Assistant is open.
 &lt;p&gt;
-&lt;p&gt;Get this property's value with &lt;a href="ntqassistantclient.html#isOpen"&gt;isOpen&lt;/a&gt;().
+&lt;p&gt;Get this property's value with &lt;a href="tqassistantclient.html#isOpen"&gt;isOpen&lt;/a&gt;().
 </doc>
 </property>
 <property>

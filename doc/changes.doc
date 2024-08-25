@@ -139,7 +139,7 @@ application with 3rd party styles, database drivers or text codecs.
 Qt Designer supports custom widgets in plugins, and will use the
 widgets both when designing and previewing forms.
 
-QComponentFactory makes it easy to register any kind of component in a
+TQComponentFactory makes it easy to register any kind of component in a
 global database (e.g. the Windows Registry) and to use any registered
 component.
 \endomit

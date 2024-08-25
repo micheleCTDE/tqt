@@ -58,7 +58,7 @@
 #include "tqregion.h"
 #include "tqpointarray.h"
 #include "tqbitmap.h"
-#include "ntqcursor.h"
+#include "tqcursor.h"
 #include "tqdatetime.h"
 #include "tqsizepolicy.h"
 #include "ntqshared.h"

@@ -44,7 +44,7 @@
 
 #include "ntqapplication.h"
 #include "tqbitmap.h"
-#include "ntqcleanuphandler.h"
+#include "tqcleanuphandler.h"
 #include "tqimage.h"
 #include "tqpainter.h"
 

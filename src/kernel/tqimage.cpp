@@ -45,7 +45,7 @@
 #include "tqtextstream.h"
 #include "tqbuffer.h"
 #include "tqptrlist.h"
-#include "ntqasyncimageio.h"
+#include "tqasyncimageio.h"
 #include "tqpngio.h"
 #include "ntqmngio.h"
 #include "ntqjpegio.h"

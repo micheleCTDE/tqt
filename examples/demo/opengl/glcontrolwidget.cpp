@@ -1,6 +1,6 @@
 #include "glcontrolwidget.h"
 
-#include <ntqcursor.h>
+#include <tqcursor.h>
 #include <tqtimer.h>
 
 #include <math.h>
