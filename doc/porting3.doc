@@ -444,9 +444,8 @@ for the \c echo parameter.
 
 The definitions of \l TQGLayoutIterator, \l TQLayout, \l TQLayoutItem, \l
 TQLayoutIterator, \l TQSpacerItem and \l TQWidgetItem have been moved from \c
-<ntqabstractlayout.h> to \c <tqlayout.h>. The header \c
-<ntqabstractlayout.h> now includes \c <tqlayout.h> for compatibility. It
-might be removed in a future version.
+<tqabstractlayout.h> to \c <tqlayout.h>. The header \c
+<tqabstractlayout.h> has been removed.
 
 \section1 TQListViewItem
 

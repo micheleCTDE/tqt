@@ -191,7 +191,6 @@
 #include <tqsimplerichtext.h>
 #include "tqwmatrix.h"
 #include <tqsizegrip.h>
-#include <ntqabstractlayout.h>
 #include <tqsjiscodec.h>
 #include <tqslider.h>
 #include <tqsocket.h>

@@ -59,10 +59,6 @@
 //
 
 
-#ifndef QT_H
-#include "ntqabstractlayout.h"
-#endif // QT_H
-
 #ifndef TQT_NO_LAYOUT
 
 struct TQLayoutStruct

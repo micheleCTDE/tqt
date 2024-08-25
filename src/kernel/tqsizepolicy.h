@@ -45,7 +45,7 @@
 #include "tqglobal.h"
 #endif // QT_H
 
-// Documentation is in qabstractlayout.cpp.
+// Documentation is in tqabstractlayout.cpp.
 
 class TQ_EXPORT TQSizePolicy
 {

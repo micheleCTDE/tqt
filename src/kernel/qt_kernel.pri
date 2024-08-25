@@ -2,7 +2,7 @@
 
 kernel {
 	KERNEL_P	= kernel
-	HEADERS += $$KERNEL_H/ntqabstractlayout.h \
+	HEADERS += \
 		  $$KERNEL_H/ntqaccel.h \
 		  $$KERNEL_P/qucomextra_p.h \
 		  $$KERNEL_H/ntqapplication.h \
@@ -193,7 +193,7 @@ kernel {
 	unix:SOURCES += $$KERNEL_CPP/tqprocess_unix.cpp \
 		        $$KERNEL_CPP/tqthread_unix.cpp
 
-	SOURCES += $$KERNEL_CPP/qabstractlayout.cpp \
+	SOURCES += $$KERNEL_CPP/tqabstractlayout.cpp \
 		  $$KERNEL_CPP/qucomextra.cpp \
 		  $$KERNEL_CPP/qaccel.cpp \
 		  $$KERNEL_CPP/qapplication.cpp \
