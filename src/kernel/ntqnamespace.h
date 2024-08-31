@@ -335,7 +335,7 @@ public:
     };
 #endif
 
-    // documented in qkeysequence.cpp
+    // documented in tqkeysequence.cpp
     enum SequenceMatch {
 	NoMatch,
 	PartialMatch,

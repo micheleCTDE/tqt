@@ -61,7 +61,7 @@
 #include "tqdir.h"
 #include "tqfileinfo.h"
 #ifdef TQ_WS_WIN
-#include "qinputcontext_p.h"
+#include "tqinputcontext_p.h"
 #endif
 #include "tqfontdata_p.h"
 

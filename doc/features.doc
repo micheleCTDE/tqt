@@ -216,7 +216,7 @@ The available options are:
      \i The color selection dialog (\l TQColorDialog)
      \i TQT_NO_DIALOGS
 \row \i TQT_NO_INPUTDIALOG
-     \i Text input dialog (\l QInputDialog)
+     \i Text input dialog (\l TQInputDialog)
      \i TQT_NO_DIALOGS
 \row \i TQT_NO_MESSAGEBOX
      \i Message/prompting dialog (\l QMessageBox)

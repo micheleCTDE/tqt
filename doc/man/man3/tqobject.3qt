@@ -553,7 +553,7 @@ Example:
 .br
             if ( e->type() == TQEvent::KeyPress ) {
 .br
-                QKeyEvent *k = (QKeyEvent*)ev;
+                TQKeyEvent *k = (TQKeyEvent*)ev;
 .br
                 tqDebug( "Ate key press %d", k->key() );
 .br
@@ -666,7 +666,7 @@ Here's a \fCKeyPressEater\fR class that eats the key presses of its monitored ob
 .br
             // special processing for key press
 .br
-            QKeyEvent *k = (QKeyEvent *)e;
+            TQKeyEvent *k = (TQKeyEvent *)e;
 .br
             tqDebug( "Ate key press %d", k->key() );
 .br

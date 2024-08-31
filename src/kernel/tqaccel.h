@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqobject.h"
-#include "ntqkeysequence.h"
+#include "tqkeysequence.h"
 #endif // QT_H
 
 #ifndef TQT_NO_ACCEL

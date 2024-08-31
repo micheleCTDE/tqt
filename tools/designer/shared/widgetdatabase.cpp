@@ -70,7 +70,7 @@ static TQString converted_widgets[] =
     "TQFileDialog", "TQFrame",
     "TQGrid", "TQGridView", "TQGroupBox",
     "TQHBox", "TQHButtonGroup", "TQHeader", "TQHGroupBox",
-    "TQIconView",
+    "TQIconView", "TQInputDialog",
     "TQLabel", "TQLCDNumber", "TQLineEdit", "TQListBox", "TQListView", 
     "TQMainWindow", "TQMenuBar", "TQMultiLineEdit",
     "TQPopupMenu", "TQProgressBar", "TQProgressDialog", "TQPushButton",

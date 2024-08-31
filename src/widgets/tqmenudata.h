@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqglobal.h"
 #include "tqiconset.h" // conversion TQPixmap->TQIconset
-#include "ntqkeysequence.h"
+#include "tqkeysequence.h"
 #include "tqstring.h"
 #include "tqsignal.h"
 #include "tqfont.h"

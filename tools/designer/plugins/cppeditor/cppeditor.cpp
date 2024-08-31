@@ -40,7 +40,7 @@
 #include <parenmatcher.h>
 #include <tqsettings.h>
 #include <tqpopupmenu.h>
-#include <ntqinputdialog.h>
+#include <tqinputdialog.h>
 #include <designerinterface.h>
 
 CppEditor::CppEditor( const TQString &fn, TQWidget *parent, const char *name, DesignerInterface *i )

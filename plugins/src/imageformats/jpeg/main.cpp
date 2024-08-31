@@ -5,7 +5,7 @@
 #ifdef TQT_NO_IMAGEIO_JPEG
 #undef TQT_NO_IMAGEIO_JPEG
 #endif
-#include "../../../../src/kernel/qjpegio.cpp"
+#include "../../../../src/kernel/tqjpegio.cpp"
 
 class JPEGFormat : public TQImageFormatPlugin
 {

@@ -17,7 +17,7 @@
 #include <tqcstring.h>
 #include <tqdict.h>
 #include <tqintdict.h>
-#include <ntqlibrary.h>
+#include <tqlibrary.h>
 #include <tqmap.h>
 #include <tqmemarray.h>
 #include <tqptrlist.h>

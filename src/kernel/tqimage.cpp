@@ -48,7 +48,7 @@
 #include "tqasyncimageio.h"
 #include "tqpngio.h"
 #include "ntqmngio.h"
-#include "ntqjpegio.h"
+#include "tqjpegio.h"
 #include "tqmap.h"
 #include <private/qpluginmanager_p.h>
 #include "tqimageformatinterface_p.h"

@@ -521,8 +521,8 @@ TRUE; otherwise return FALSE.
     {
         if ( obj == textEdit ) {
             if ( e-&gt;type() == TQEvent::KeyPress ) {
-                <a href="qkeyevent.html">TQKeyEvent</a> *k = (TQKeyEvent*)ev;
-                <a href="ntqapplication.html#qDebug">tqDebug</a>( "Ate key press %d", k-&gt;<a href="qkeyevent.html#key">key</a>() );
+                <a href="tqkeyevent.html">TQKeyEvent</a> *k = (TQKeyEvent*)ev;
+                <a href="ntqapplication.html#qDebug">tqDebug</a>( "Ate key press %d", k-&gt;<a href="tqkeyevent.html#key">key</a>() );
                 return TRUE;
             } else {
                 return FALSE;
@@ -615,8 +615,8 @@ monitored objects:
     {
         if ( e-&gt;type() == TQEvent::KeyPress ) {
             // special processing for key press
-            <a href="qkeyevent.html">TQKeyEvent</a> *k = (TQKeyEvent *)e;
-            <a href="ntqapplication.html#qDebug">tqDebug</a>( "Ate key press %d", k-&gt;<a href="qkeyevent.html#key">key</a>() );
+            <a href="tqkeyevent.html">TQKeyEvent</a> *k = (TQKeyEvent *)e;
+            <a href="ntqapplication.html#qDebug">tqDebug</a>( "Ate key press %d", k-&gt;<a href="tqkeyevent.html#key">key</a>() );
             return TRUE; // eat event
         } else {
             // standard event processing

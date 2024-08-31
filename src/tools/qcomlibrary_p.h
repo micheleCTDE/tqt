@@ -53,7 +53,7 @@
 
 #ifndef QT_H
 #include "qcom_p.h"
-#include "ntqlibrary.h"
+#include "tqlibrary.h"
 #endif // QT_H
 
 #ifndef TQT_NO_COMPONENT

@@ -1030,7 +1030,7 @@ SeeAlso: ???
 Feature: INPUTDIALOG
 Section: Widgets
 Requires: DIALOG COMBOBOX LABEL PUSHBUTTON SPINBOX WIDGETSTACK LAYOUT
-Name: QInputDialog
+Name: TQInputDialog
 SeeAlso: ???
 
 Feature: ERRORMESSAGE

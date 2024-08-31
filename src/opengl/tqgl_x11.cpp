@@ -74,7 +74,7 @@ extern "C" {
 
 #include "tqgl_x11_p.h"
 #ifdef QT_DLOPEN_OPENGL
-#include "ntqlibrary.h"
+#include "tqlibrary.h"
 
 extern "C" {
 _glCallLists qt_glCallLists;

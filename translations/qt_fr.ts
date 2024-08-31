@@ -1204,7 +1204,7 @@ Vérifier le chemin et le nom du fichier.</translation>
     </message>
 </context>
 <context>
-    <name>QInputDialog</name>
+    <name>TQInputDialog</name>
     <message>
         <source>OK</source>
         <translation>OK</translation>

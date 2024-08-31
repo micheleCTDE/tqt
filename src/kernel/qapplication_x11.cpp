@@ -90,7 +90,7 @@
 
 // Input method stuff - UNFINISHED
 #ifndef TQT_NO_IM
-#include "ntqinputcontext.h"
+#include "tqinputcontext.h"
 #endif // TQT_NO_IM
 #include "qinternal_p.h" // shared double buffer cleanup
 

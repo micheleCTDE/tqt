@@ -45,7 +45,7 @@
 #include "tqobject.h"
 #include "tqiconset.h"
 #include "tqstring.h"
-#include "ntqkeysequence.h"
+#include "tqkeysequence.h"
 #endif // QT_H
 
 #ifndef TQT_NO_ACTION

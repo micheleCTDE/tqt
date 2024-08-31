@@ -41,7 +41,7 @@
 **********************************************************************/
 
 #ifndef TQT_NO_IM
-#include <ntqinputcontextplugin.h>
+#include <tqinputcontextplugin.h>
 #include <tqstringlist.h>
 
 

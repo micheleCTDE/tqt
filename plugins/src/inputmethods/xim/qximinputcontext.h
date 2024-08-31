@@ -52,7 +52,7 @@
 #if !defined(Q_NO_IM)
 
 #include "tqglobal.h"
-#include <ntqinputcontext.h>
+#include <tqinputcontext.h>
 #include <tqfont.h>
 #include <tqcstring.h>
 

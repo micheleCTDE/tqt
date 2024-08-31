@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_IM
 #include "qmultiinputcontext.h"
-#include <ntqinputcontextplugin.h>
+#include <tqinputcontextplugin.h>
 #include <tqstringlist.h>
 
 

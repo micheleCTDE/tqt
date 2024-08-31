@@ -64,7 +64,7 @@
 #endif
 #if defined(TQ_WS_WIN)
 #include "qt_windows.h"
-#include "qinputcontext_p.h"
+#include "tqinputcontext_p.h"
 #endif
 #include "tqfontdata_p.h"
 

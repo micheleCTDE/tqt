@@ -45,7 +45,7 @@ from other sources, e.g. <a href="tqtimerevent.html">TQTimerEvent</a>, and some 
 application program. TQt is symmetric, as usual, so you can send
 events in exactly the same ways as TQt's own event loop does.
 <p> Most events types have special classes, most commonly <a href="qresizeevent.html">TQResizeEvent</a>,
-<a href="tqpaintevent.html">TQPaintEvent</a>, <a href="qmouseevent.html">TQMouseEvent</a>, <a href="qkeyevent.html">TQKeyEvent</a> and <a href="tqcloseevent.html">TQCloseEvent</a>.
+<a href="tqpaintevent.html">TQPaintEvent</a>, <a href="qmouseevent.html">TQMouseEvent</a>, <a href="tqkeyevent.html">TQKeyEvent</a> and <a href="tqcloseevent.html">TQCloseEvent</a>.
 There are many others, perhaps forty or so, but most are rather odd.
 <p> Each class subclasses <a href="tqevent.html">TQEvent</a> and adds event-specific functions; see,
 for example, <a href="qresizeevent.html">TQResizeEvent</a>. In the case of <a href="qresizeevent.html">TQResizeEvent</a>, <a href="qresizeevent.html#size">TQResizeEvent::size</a>() and <a href="qresizeevent.html#oldSize">TQResizeEvent::oldSize</a>() are added.
@@ -87,10 +87,10 @@ contain:
 <p> <pre>
   bool MyClass:event( <a href="tqevent.html">TQEvent</a> *evt ) {
       if ( evt-&gt;<a href="tqevent.html#type">type</a>() == TQEvent::KeyPress ) {
-          <a href="qkeyevent.html">TQKeyEvent</a> *ke = (TQKeyEvent *)evt;
-          if ( ke-&gt;<a href="qkeyevent.html#key">key</a>() == Key_Tab ) {
+          <a href="tqkeyevent.html">TQKeyEvent</a> *ke = (TQKeyEvent *)evt;
+          if ( ke-&gt;<a href="tqkeyevent.html#key">key</a>() == Key_Tab ) {
               // special tab handling here
-              ke-&gt;<a href="qkeyevent.html#accept">accept</a>();
+              ke-&gt;<a href="tqkeyevent.html#accept">accept</a>();
               return TRUE;
           }
       } else if ( evt-&gt;<a href="tqevent.html#type">type</a>() &gt;= TQEvent::User ) {

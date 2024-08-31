@@ -6,7 +6,7 @@
 #include <tqcolordialog.h>
 #include <tqfiledialog.h>
 #include <tqfontdialog.h>
-#include <ntqlibrary.h>
+#include <tqlibrary.h>
 #include <tqregexp.h>
 #include <ntqmessagebox.h>
 #include <stdlib.h>

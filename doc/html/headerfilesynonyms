@@ -56,7 +56,7 @@ tqtimerevent.h tqevent.h
 qmouseevent.h tqevent.h
 qwheelevent.h tqevent.h
 tqtabletevent.h tqevent.h
-qkeyevent.h tqevent.h
+tqkeyevent.h tqevent.h
 tqfocusevent.h tqevent.h
 tqpaintevent.h tqevent.h
 qmoveevent.h tqevent.h
@@ -66,7 +66,7 @@ tqicondragevent.h tqevent.h
 qshowevent.h tqevent.h
 tqhideevent.h tqevent.h
 tqcontextmenuevent.h tqevent.h
-qimevent.h tqevent.h
+tqimevent.h tqevent.h
 tqdropevent.h tqevent.h
 tqdragmoveevent.h tqevent.h
 tqdragenterevent.h tqevent.h
@@ -145,7 +145,7 @@ tqtextistream.h tqtextstream.h
 tqtextostream.h tqtextstream.h
 tqtooltipgroup.h tqtooltip.h
 tqtranslatormessage.h tqtranslator.h
-qintvalidator.h tqvalidator.h
+tqintvalidator.h tqvalidator.h
 tqdoublevalidator.h tqvalidator.h
 tqregexpvalidator.h tqvalidator.h
 tqvaluelistiterator.h tqvaluelist.h

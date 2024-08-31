@@ -3532,33 +3532,33 @@
     <section ref="tqimageio-members.html" title="List of All Member Functions"/>
     <section ref="tqimage-h.html" title="Header File"/>
 </section>
-<section ref="qimevent.html" title="QIMEvent Class Reference">
-    <keyword ref="qimevent.html">QIMEvent</keyword>
-    <keyword ref="qimevent.html#accept">accept</keyword>
-    <keyword ref="qimevent.html#cursorPos">cursorPos</keyword>
-    <keyword ref="qimevent.html#ignore">ignore</keyword>
-    <keyword ref="qimevent.html#isAccepted">isAccepted</keyword>
-    <keyword ref="qimevent.html#selectionLength">selectionLength</keyword>
-    <keyword ref="qimevent.html#text">text</keyword>
-    <section ref="qimevent-members.html" title="List of All Member Functions"/>
+<section ref="tqimevent.html" title="TQIMEvent Class Reference">
+    <keyword ref="tqimevent.html">TQIMEvent</keyword>
+    <keyword ref="tqimevent.html#accept">accept</keyword>
+    <keyword ref="tqimevent.html#cursorPos">cursorPos</keyword>
+    <keyword ref="tqimevent.html#ignore">ignore</keyword>
+    <keyword ref="tqimevent.html#isAccepted">isAccepted</keyword>
+    <keyword ref="tqimevent.html#selectionLength">selectionLength</keyword>
+    <keyword ref="tqimevent.html#text">text</keyword>
+    <section ref="tqimevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqinputdialog.html" title="QInputDialog Class Reference">
-    <keyword ref="ntqinputdialog.html">QInputDialog</keyword>
-    <keyword ref="ntqinputdialog.html#Type">Type</keyword>
-    <keyword ref="ntqinputdialog.html#comboBox">comboBox</keyword>
-    <keyword ref="ntqinputdialog.html#editableComboBox">editableComboBox</keyword>
-    <keyword ref="ntqinputdialog.html#getDouble">getDouble</keyword>
-    <keyword ref="ntqinputdialog.html#getInteger">getInteger</keyword>
-    <keyword ref="ntqinputdialog.html#getItem">getItem</keyword>
-    <keyword ref="ntqinputdialog.html#getText">getText</keyword>
-    <keyword ref="ntqinputdialog.html#lineEdit">lineEdit</keyword>
-    <keyword ref="ntqinputdialog.html#setType">setType</keyword>
-    <keyword ref="ntqinputdialog.html#spinBox">spinBox</keyword>
-    <keyword ref="ntqinputdialog.html#type">type</keyword>
-    <keyword ref="ntqinputdialog.html#~QInputDialog">~QInputDialog</keyword>
-    <section ref="qinputdialog-members.html" title="List of All Member Functions"/>
-    <section ref="qinputdialog-h.html" title="Header File"/>
+<section ref="tqinputdialog.html" title="TQInputDialog Class Reference">
+    <keyword ref="tqinputdialog.html">TQInputDialog</keyword>
+    <keyword ref="tqinputdialog.html#Type">Type</keyword>
+    <keyword ref="tqinputdialog.html#comboBox">comboBox</keyword>
+    <keyword ref="tqinputdialog.html#editableComboBox">editableComboBox</keyword>
+    <keyword ref="tqinputdialog.html#getDouble">getDouble</keyword>
+    <keyword ref="tqinputdialog.html#getInteger">getInteger</keyword>
+    <keyword ref="tqinputdialog.html#getItem">getItem</keyword>
+    <keyword ref="tqinputdialog.html#getText">getText</keyword>
+    <keyword ref="tqinputdialog.html#lineEdit">lineEdit</keyword>
+    <keyword ref="tqinputdialog.html#setType">setType</keyword>
+    <keyword ref="tqinputdialog.html#spinBox">spinBox</keyword>
+    <keyword ref="tqinputdialog.html#type">type</keyword>
+    <keyword ref="tqinputdialog.html#~TQInputDialog">~TQInputDialog</keyword>
+    <section ref="tqinputdialog-members.html" title="List of All Member Functions"/>
+    <section ref="tqinputdialog-h.html" title="Header File"/>
 </section>
 <section ref="tqintcache.html" title="TQIntCache Class Reference">
     <keyword ref="tqintcache.html">TQIntCache</keyword>
@@ -3635,18 +3635,18 @@
     <section ref="tqintdictiterator-members.html" title="List of All Member Functions"/>
     <section ref="tqintdict-h.html" title="Header File"/>
 </section>
-<section ref="qintvalidator.html" title="QIntValidator Class Reference">
-    <keyword ref="qintvalidator.html">QIntValidator</keyword>
-    <keyword ref="qintvalidator.html#bottom">bottom</keyword>
-    <keyword ref="qintvalidator.html#bottom-prop">bottom</keyword>
-    <keyword ref="qintvalidator.html#setBottom">setBottom</keyword>
-    <keyword ref="qintvalidator.html#setRange">setRange</keyword>
-    <keyword ref="qintvalidator.html#setTop">setTop</keyword>
-    <keyword ref="qintvalidator.html#top">top</keyword>
-    <keyword ref="qintvalidator.html#top-prop">top</keyword>
-    <keyword ref="qintvalidator.html#validate">validate</keyword>
-    <keyword ref="qintvalidator.html#~QIntValidator">~QIntValidator</keyword>
-    <section ref="qintvalidator-members.html" title="List of All Member Functions"/>
+<section ref="tqintvalidator.html" title="TQIntValidator Class Reference">
+    <keyword ref="tqintvalidator.html">TQIntValidator</keyword>
+    <keyword ref="tqintvalidator.html#bottom">bottom</keyword>
+    <keyword ref="tqintvalidator.html#bottom-prop">bottom</keyword>
+    <keyword ref="tqintvalidator.html#setBottom">setBottom</keyword>
+    <keyword ref="tqintvalidator.html#setRange">setRange</keyword>
+    <keyword ref="tqintvalidator.html#setTop">setTop</keyword>
+    <keyword ref="tqintvalidator.html#top">top</keyword>
+    <keyword ref="tqintvalidator.html#top-prop">top</keyword>
+    <keyword ref="tqintvalidator.html#validate">validate</keyword>
+    <keyword ref="tqintvalidator.html#~TQIntValidator">~TQIntValidator</keyword>
+    <section ref="tqintvalidator-members.html" title="List of All Member Functions"/>
     <section ref="tqvalidator-h.html" title="Header File"/>
 </section>
 <section ref="tqiodevice.html" title="TQIODevice Class Reference">
@@ -3709,39 +3709,39 @@
     <section ref="tqjiscodec-members.html" title="List of All Member Functions"/>
     <section ref="tqjiscodec-h.html" title="Header File"/>
 </section>
-<section ref="qkeyevent.html" title="QKeyEvent Class Reference">
-    <keyword ref="qkeyevent.html">QKeyEvent</keyword>
-    <keyword ref="qkeyevent.html#accept">accept</keyword>
-    <keyword ref="qkeyevent.html#ascii">ascii</keyword>
-    <keyword ref="qkeyevent.html#count">count</keyword>
-    <keyword ref="qkeyevent.html#ignore">ignore</keyword>
-    <keyword ref="qkeyevent.html#isAccepted">isAccepted</keyword>
-    <keyword ref="qkeyevent.html#isAutoRepeat">isAutoRepeat</keyword>
-    <keyword ref="qkeyevent.html#key">key</keyword>
-    <keyword ref="qkeyevent.html#state">state</keyword>
-    <keyword ref="qkeyevent.html#stateAfter">stateAfter</keyword>
-    <keyword ref="qkeyevent.html#text">text</keyword>
-    <section ref="qkeyevent-members.html" title="List of All Member Functions"/>
+<section ref="tqkeyevent.html" title="TQKeyEvent Class Reference">
+    <keyword ref="tqkeyevent.html">TQKeyEvent</keyword>
+    <keyword ref="tqkeyevent.html#accept">accept</keyword>
+    <keyword ref="tqkeyevent.html#ascii">ascii</keyword>
+    <keyword ref="tqkeyevent.html#count">count</keyword>
+    <keyword ref="tqkeyevent.html#ignore">ignore</keyword>
+    <keyword ref="tqkeyevent.html#isAccepted">isAccepted</keyword>
+    <keyword ref="tqkeyevent.html#isAutoRepeat">isAutoRepeat</keyword>
+    <keyword ref="tqkeyevent.html#key">key</keyword>
+    <keyword ref="tqkeyevent.html#state">state</keyword>
+    <keyword ref="tqkeyevent.html#stateAfter">stateAfter</keyword>
+    <keyword ref="tqkeyevent.html#text">text</keyword>
+    <section ref="tqkeyevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
-<section ref="ntqkeysequence.html" title="QKeySequence Class Reference">
-    <keyword ref="ntqkeysequence.html">QKeySequence</keyword>
-    <keyword ref="ntqkeysequence.html#assign">assign</keyword>
-    <keyword ref="ntqkeysequence.html#count">count</keyword>
-    <keyword ref="ntqkeysequence.html#decodeString">decodeString</keyword>
-    <keyword ref="ntqkeysequence.html#encodeString">encodeString</keyword>
-    <keyword ref="ntqkeysequence.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqkeysequence.html#matches">matches</keyword>
-    <keyword ref="ntqkeysequence.html#operator-TQString">operator TQString</keyword>
-    <keyword ref="ntqkeysequence.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqkeysequence.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqkeysequence.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqkeysequence.html#operator[]">operator[]</keyword>
-    <keyword ref="ntqkeysequence.html#~QKeySequence">~QKeySequence</keyword>
-    <keyword ref="ntqkeysequence.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqkeysequence.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qkeysequence-members.html" title="List of All Member Functions"/>
-    <section ref="qkeysequence-h.html" title="Header File"/>
+<section ref="tqkeysequence.html" title="TQKeySequence Class Reference">
+    <keyword ref="tqkeysequence.html">TQKeySequence</keyword>
+    <keyword ref="tqkeysequence.html#assign">assign</keyword>
+    <keyword ref="tqkeysequence.html#count">count</keyword>
+    <keyword ref="tqkeysequence.html#decodeString">decodeString</keyword>
+    <keyword ref="tqkeysequence.html#encodeString">encodeString</keyword>
+    <keyword ref="tqkeysequence.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqkeysequence.html#matches">matches</keyword>
+    <keyword ref="tqkeysequence.html#operator-TQString">operator TQString</keyword>
+    <keyword ref="tqkeysequence.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqkeysequence.html#operator-eq">operator=</keyword>
+    <keyword ref="tqkeysequence.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqkeysequence.html#operator[]">operator[]</keyword>
+    <keyword ref="tqkeysequence.html#~TQKeySequence">~TQKeySequence</keyword>
+    <keyword ref="tqkeysequence.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqkeysequence.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqkeysequence-members.html" title="List of All Member Functions"/>
+    <section ref="tqkeysequence-h.html" title="Header File"/>
 </section>
 <section ref="tqlabel.html" title="TQLabel Class Reference">
     <keyword ref="tqlabel.html">TQLabel</keyword>
@@ -3886,18 +3886,18 @@
     <section ref="tqlcdnumber-members.html" title="List of All Member Functions"/>
     <section ref="tqlcdnumber-h.html" title="Header File"/>
 </section>
-<section ref="ntqlibrary.html" title="QLibrary Class Reference">
-    <keyword ref="ntqlibrary.html">QLibrary</keyword>
-    <keyword ref="ntqlibrary.html#autoUnload">autoUnload</keyword>
-    <keyword ref="ntqlibrary.html#isLoaded">isLoaded</keyword>
-    <keyword ref="ntqlibrary.html#library">library</keyword>
-    <keyword ref="ntqlibrary.html#load">load</keyword>
-    <keyword ref="ntqlibrary.html#resolve">resolve</keyword>
-    <keyword ref="ntqlibrary.html#setAutoUnload">setAutoUnload</keyword>
-    <keyword ref="ntqlibrary.html#unload">unload</keyword>
-    <keyword ref="ntqlibrary.html#~QLibrary">~QLibrary</keyword>
-    <section ref="qlibrary-members.html" title="List of All Member Functions"/>
-    <section ref="qlibrary-h.html" title="Header File"/>
+<section ref="tqlibrary.html" title="TQLibrary Class Reference">
+    <keyword ref="tqlibrary.html">TQLibrary</keyword>
+    <keyword ref="tqlibrary.html#autoUnload">autoUnload</keyword>
+    <keyword ref="tqlibrary.html#isLoaded">isLoaded</keyword>
+    <keyword ref="tqlibrary.html#library">library</keyword>
+    <keyword ref="tqlibrary.html#load">load</keyword>
+    <keyword ref="tqlibrary.html#resolve">resolve</keyword>
+    <keyword ref="tqlibrary.html#setAutoUnload">setAutoUnload</keyword>
+    <keyword ref="tqlibrary.html#unload">unload</keyword>
+    <keyword ref="tqlibrary.html#~TQLibrary">~TQLibrary</keyword>
+    <section ref="tqlibrary-members.html" title="List of All Member Functions"/>
+    <section ref="tqlibrary-h.html" title="Header File"/>
 </section>
 <section ref="tqlineedit.html" title="TQLineEdit Class Reference">
     <keyword ref="tqlineedit.html">TQLineEdit</keyword>

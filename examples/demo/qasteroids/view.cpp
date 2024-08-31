@@ -7,7 +7,7 @@
 #include <stdlib.h>
 #include <math.h>
 #include <ntqapplication.h>
-#include <ntqkeycode.h>
+#include <tqkeycode.h>
 #include <tqaccel.h>
 #include <ntqmessagebox.h>
 

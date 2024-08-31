@@ -43,7 +43,7 @@
 	TQFontDef::*;
 	TQFontStruct::*;
 	TQFont*Codec::*;
-	QInputContext::*
+	TQInputContext::*
   };
   TT_*;
   TTO_*;

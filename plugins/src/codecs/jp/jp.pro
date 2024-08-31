@@ -1,5 +1,5 @@
 TEMPLATE = lib
-TARGET	 = qjpcodecs
+TARGET	 = tqjpcodecs
 
 CONFIG	+= qt warn_on plugin
 DESTDIR	 = ../../../codecs

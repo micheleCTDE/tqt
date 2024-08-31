@@ -87,7 +87,7 @@
 #include "replacedialog.h"
 #include "gotolinedialog.h"
 
-#include <ntqinputdialog.h>
+#include <tqinputdialog.h>
 #include <tqtoolbar.h>
 #include <tqfeatures.h>
 #include <ntqmetaobject.h>

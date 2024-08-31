@@ -66,8 +66,8 @@ bool qt_wstate_iconified( WId );
 void qt_updated_rootinfo();
 
 #ifndef TQT_NO_IM
-#include "ntqinputcontext.h"
-#include "ntqinputcontextfactory.h"
+#include "tqinputcontext.h"
+#include "tqinputcontextfactory.h"
 #endif
 
 // Paint event clipping magic

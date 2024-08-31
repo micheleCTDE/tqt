@@ -62,7 +62,7 @@
 #include "tqstring.h"
 #include "tqregexp.h"
 #if !defined(TQT_NO_CUPS) || !defined(TQT_NO_NIS)
-#include "ntqlibrary.h"
+#include "tqlibrary.h"
 #endif
 
 #ifndef TQT_NO_NIS

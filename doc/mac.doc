@@ -259,7 +259,7 @@ used whenever a default menubar is needed.
 in popupmenus that are not in the Mac native menubar.
 
 \i Items with accelerators that have more than one keystroke
-(QKeySequence) will not be honored, and the first key will be used.
+(TQKeySequence) will not be honored, and the first key will be used.
 
 \endlist
 

@@ -40,7 +40,7 @@
 #include <ntqapplication.h>
 #include <tqcombobox.h>
 #include <tqstylefactory.h>
-#include <ntqinputcontextfactory.h>
+#include <tqinputcontextfactory.h>
 #include <tqobjectlist.h>
 #include <tqfontdatabase.h>
 #include <tqlineedit.h>

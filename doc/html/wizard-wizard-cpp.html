@@ -85,7 +85,7 @@ void <a name="f4"></a>Wizard::setupPage1()
 
     key = new <a href="tqlineedit.html">TQLineEdit</a>( row1 );
 <a name="x6"></a>    key-&gt;<a href="tqlineedit.html#setMaxLength">setMaxLength</a>( 4 );
-<a name="x7"></a>    key-&gt;<a href="tqlineedit.html#setValidator">setValidator</a>( new <a href="qintvalidator.html">TQIntValidator</a>( 1000, 9999, key ) );
+<a name="x7"></a>    key-&gt;<a href="tqlineedit.html#setValidator">setValidator</a>( new <a href="tqintvalidator.html">TQIntValidator</a>( 1000, 9999, key ) );
 
 <a name="x9"></a>    <a href="tqobject.html#connect">connect</a>( key, TQ_SIGNAL( <a href="tqlineedit.html#textChanged">textChanged</a>( const <a href="tqstring.html">TQString</a> &amp; ) ),
              this, TQ_SLOT( keyChanged( const <a href="tqstring.html">TQString</a> &amp; ) ) );

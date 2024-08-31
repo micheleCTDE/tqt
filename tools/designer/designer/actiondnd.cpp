@@ -44,7 +44,7 @@
 #include <ntqapplication.h>
 #include <tqbitmap.h>
 #include <tqdragobject.h>
-#include <ntqinputdialog.h>
+#include <tqinputdialog.h>
 #include <tqlayout.h>
 #include <tqmainwindow.h>
 #include <tqmenudata.h>

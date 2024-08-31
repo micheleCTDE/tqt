@@ -1103,7 +1103,7 @@ Comprova la ruta i el nom de fitxer.</translation>
     </message>
   </context>
   <context>
-    <name>QInputDialog</name>
+    <name>TQInputDialog</name>
     <message>
       <source>OK</source>
       <translation>Bé</translation>

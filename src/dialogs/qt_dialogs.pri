@@ -12,7 +12,7 @@ dialogs {
 		  $$DIALOGS_H/tqprogressdialog.h \
 		  $$DIALOGS_H/tqtabdialog.h \
 		  $$DIALOGS_H/tqwizard.h \
-		  $$DIALOGS_H/ntqinputdialog.h
+		  $$DIALOGS_H/tqinputdialog.h
 
         !embedded:mac:SOURCES  += $$DIALOGS_CPP/tqfiledialog_mac.cpp $$DIALOGS_CPP/tqcolordialog_mac.cpp
 	win32:SOURCES += $$DIALOGS_CPP/tqfiledialog_win.cpp
@@ -28,5 +28,5 @@ dialogs {
 		  $$DIALOGS_CPP/tqprogressdialog.cpp \
 		  $$DIALOGS_CPP/tqtabdialog.cpp \
 		  $$DIALOGS_CPP/tqwizard.cpp \
-		  $$DIALOGS_CPP/qinputdialog.cpp
+		  $$DIALOGS_CPP/tqinputdialog.cpp
 }

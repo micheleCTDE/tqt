@@ -448,7 +448,7 @@ void TQSettingsHeading::parseLine(TQTextStream &stream)
 
 #ifdef TQ_WS_WIN // for homedirpath reading from registry
 #include "qt_windows.h"
-#include "ntqlibrary.h"
+#include "tqlibrary.h"
 
 #ifndef CSIDL_APPDATA
 #define CSIDL_APPDATA                   0x001a        // <user name>\Application Data

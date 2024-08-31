@@ -39,8 +39,8 @@ mng {
 else:DEFINES += TQT_NO_IMAGEIO_MNG
 
 #jpeg support..
-HEADERS += $$KERNEL_H/ntqjpegio.h 
-SOURCES += $$KERNEL_CPP/qjpegio.cpp
+HEADERS += $$KERNEL_H/tqjpegio.h 
+SOURCES += $$KERNEL_CPP/tqjpegio.cpp
 jpeg {
         system-jpeg {
 	   unix:LIBS += -ljpeg

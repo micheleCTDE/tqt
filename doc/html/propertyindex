@@ -148,8 +148,8 @@
 "TQIconView/sorting" tqiconview.html#sorting-prop
 "TQIconView/spacing" tqiconview.html#spacing-prop
 "TQIconView/wordWrapIconText" tqiconview.html#wordWrapIconText-prop
-"QIntValidator/bottom" qintvalidator.html#bottom-prop
-"QIntValidator/top" qintvalidator.html#top-prop
+"TQIntValidator/bottom" tqintvalidator.html#bottom-prop
+"TQIntValidator/top" tqintvalidator.html#top-prop
 "TQLCDNumber/intValue" tqlcdnumber.html#intValue-prop
 "TQLCDNumber/mode" tqlcdnumber.html#mode-prop
 "TQLCDNumber/numDigits" tqlcdnumber.html#numDigits-prop

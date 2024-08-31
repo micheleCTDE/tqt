@@ -150,7 +150,7 @@ protected:
     void readDir( const <a href="tqdir.html">TQDir</a> &amp;dir );
     virtual TQDragObject *dragObject();
 
-    virtual void keyPressEvent( <a href="qkeyevent.html">TQKeyEvent</a> *e );
+    virtual void keyPressEvent( <a href="tqkeyevent.html">TQKeyEvent</a> *e );
 
     <a href="tqdir.html">TQDir</a> viewDir;
     int newFolderNum;
@@ -900,10 +900,10 @@ void <a name="f308"></a>TQtFileIconView::itemDoubleClicked( <a href="tqiconviewi
     return drag;
 }
 
-<a name="x835"></a>void TQtFileIconView::<a href="tqwidget.html#keyPressEvent">keyPressEvent</a>( <a href="qkeyevent.html">TQKeyEvent</a> *e )
+<a name="x835"></a>void TQtFileIconView::<a href="tqwidget.html#keyPressEvent">keyPressEvent</a>( <a href="tqkeyevent.html">TQKeyEvent</a> *e )
 {
-<a name="x853"></a>    if ( e-&gt;<a href="qkeyevent.html#key">key</a>() == Key_N &amp;&amp;
-<a name="x854"></a>         ( e-&gt;<a href="qkeyevent.html#state">state</a>() &amp; ControlButton ) )
+<a name="x853"></a>    if ( e-&gt;<a href="tqkeyevent.html#key">key</a>() == Key_N &amp;&amp;
+<a name="x854"></a>         ( e-&gt;<a href="tqkeyevent.html#state">state</a>() &amp; ControlButton ) )
         newDirectory();
     else
         TQIconView::<a href="tqwidget.html#keyPressEvent">keyPressEvent</a>( e );

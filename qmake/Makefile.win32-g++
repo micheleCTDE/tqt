@@ -22,7 +22,7 @@ OBJS=project.o main.o makefile.o unixmake.o unixmake2.o borland_bmake.o mingw_ma
 QTOBJS=tqstring.o quuid.o tqtextstream.o tqiodevice.o tqglobal.o tqgdict.o tqcstring.o tqdatastream.o \
  	tqgarray.o tqbuffer.o tqglist.o tqptrcollection.o tqfile.o tqfile_win.o tqregexp.o tqgvector.o \
  	tqgcache.o tqbitarray.o tqdir.o tqfileinfo_win.o tqdir_win.o tqfileinfo.o tqdatetime.o \
- 	tqstringlist.o tqmap.o qlibrary.o qlibrary_win.o qconfig.o tqsettings.o tqsettings_win.o qunicodetables.o \
+ 	tqstringlist.o tqmap.o tqlibrary.o tqlibrary_win.o qconfig.o tqsettings.o tqsettings_win.o qunicodetables.o \
 	tqlocale.o
 
 
@@ -46,11 +46,11 @@ distclean:: clean
 qconfig.o: ..\src\tools\qconfig.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\qconfig.cpp
 
-qlibrary.o: ..\src\tools\qlibrary.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qlibrary.cpp
+tqlibrary.o: ..\src\tools\tqlibrary.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqlibrary.cpp
 
-qlibrary_win.o: ..\src\tools\qlibrary_win.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qlibrary_win.cpp
+tqlibrary_win.o: ..\src\tools\tqlibrary_win.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqlibrary_win.cpp
 
 tqtextstream.o: ..\src\tools\tqtextstream.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqtextstream.cpp

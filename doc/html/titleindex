@@ -445,8 +445,8 @@ TQHttpRequestHeader Class | tqhttprequestheader.html
 TQHttpRequestHeader Member List | tqhttprequestheader-members.html
 TQHttpResponseHeader Class | tqhttpresponseheader.html
 TQHttpResponseHeader Member List | tqhttpresponseheader-members.html
-QIMEvent Class | qimevent.html
-QIMEvent Member List | qimevent-members.html
+TQIMEvent Class | tqimevent.html
+TQIMEvent Member List | tqimevent-members.html
 TQIODevice Class | tqiodevice.html
 TQIODevice Member List | tqiodevice-members.html
 TQIODeviceSource Class | tqiodevicesource.html
@@ -481,8 +481,8 @@ TQImageFormatType Class | tqimageformattype.html
 TQImageFormatType Member List | tqimageformattype-members.html
 TQImageIO Class | tqimageio.html
 TQImageIO Member List | tqimageio-members.html
-QInputDialog Class | ntqinputdialog.html
-QInputDialog Member List | qinputdialog-members.html
+TQInputDialog Class | tqinputdialog.html
+TQInputDialog Member List | tqinputdialog-members.html
 TQIntCache Class | tqintcache.html
 TQIntCache Member List | tqintcache-members.html
 TQIntCacheIterator Class | tqintcacheiterator.html
@@ -491,14 +491,14 @@ TQIntDict Class | tqintdict.html
 TQIntDict Member List | tqintdict-members.html
 TQIntDictIterator Class | tqintdictiterator.html
 TQIntDictIterator Member List | tqintdictiterator-members.html
-QIntValidator Class | qintvalidator.html
-QIntValidator Member List | qintvalidator-members.html
+TQIntValidator Class | tqintvalidator.html
+TQIntValidator Member List | tqintvalidator-members.html
 TQJisCodec Class | tqjiscodec.html
 TQJisCodec Member List | tqjiscodec-members.html
-QKeyEvent Class | qkeyevent.html
-QKeyEvent Member List | qkeyevent-members.html
-QKeySequence Class | ntqkeysequence.html
-QKeySequence Member List | qkeysequence-members.html
+TQKeyEvent Class | tqkeyevent.html
+TQKeyEvent Member List | tqkeyevent-members.html
+TQKeySequence Class | tqkeysequence.html
+TQKeySequence Member List | tqkeysequence-members.html
 TQLCDNumber Class | tqlcdnumber.html
 TQLCDNumber Member List | tqlcdnumber-members.html
 TQLabel Class | tqlabel.html
@@ -509,8 +509,8 @@ TQLayoutItem Class | tqlayoutitem.html
 TQLayoutItem Member List | tqlayoutitem-members.html
 TQLayoutIterator Class | tqlayoutiterator.html
 TQLayoutIterator Member List | tqlayoutiterator-members.html
-QLibrary Class | ntqlibrary.html
-QLibrary Member List | qlibrary-members.html
+TQLibrary Class | tqlibrary.html
+TQLibrary Member List | tqlibrary-members.html
 TQLineEdit Class | tqlineedit.html
 TQLineEdit Member List | tqlineedit-members.html
 TQListBox Class | tqlistbox.html
@@ -1152,7 +1152,7 @@ tqiconset.h Include File | tqiconset-h.html
 tqiconview.h Include File | tqiconview-h.html
 tqimage.h Include File | tqimage-h.html
 tqimageformatplugin.h Include File | tqimageformatplugin-h.html
-ntqinputdialog.h Include File | qinputdialog-h.html
+tqinputdialog.h Include File | tqinputdialog-h.html
 tqintcache.h Include File | tqintcache-h.html
 tqintdict.h Include File | tqintdict-h.html
 tqiodevice.h Include File | tqiodevice-h.html
@@ -1160,7 +1160,7 @@ tqjiscodec.h Include File | tqjiscodec-h.html
 tqlabel.h Include File | tqlabel-h.html
 tqlayout.h Include File | tqlayout-h.html
 tqlcdnumber.h Include File | tqlcdnumber-h.html
-ntqlibrary.h Include File | qlibrary-h.html
+tqlibrary.h Include File | tqlibrary-h.html
 tqlineedit.h Include File | tqlineedit-h.html
 tqlistbox.h Include File | tqlistbox-h.html
 tqlistview.h Include File | tqlistview-h.html

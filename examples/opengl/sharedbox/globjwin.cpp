@@ -14,7 +14,7 @@
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 #include <ntqapplication.h>
-#include <ntqkeycode.h>
+#include <tqkeycode.h>
 #include "globjwin.h"
 #include "glbox.h"
 

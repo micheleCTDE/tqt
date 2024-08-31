@@ -105,7 +105,7 @@ even on Windows platforms that do not support it natively.
 
 To fully benefit from Unicode, we recommend using TQString for storing
 all user-visible strings, and performing all text file I/O using
-TQTextStream. Use \l QKeyEvent::text() for keyboard input in any custom
+TQTextStream. Use \l TQKeyEvent::text() for keyboard input in any custom
 widgets you write; it does not make much difference for slow typists
 in Western Europe or North America, but for fast typists or people
 using special input methods using text() is beneficial.

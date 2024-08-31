@@ -50,7 +50,7 @@
 #include <tqclipboard.h>
 #include <tqcombobox.h>
 #include <tqspinbox.h>
-#include <ntqinputdialog.h>
+#include <tqinputdialog.h>
 #include <tqdatetimeedit.h>
 #include <tqtextedit.h>
 

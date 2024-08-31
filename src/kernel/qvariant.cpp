@@ -63,7 +63,7 @@
 #include "tqsizepolicy.h"
 #include "ntqshared.h"
 #include "tqbitarray.h"
-#include "ntqkeysequence.h"
+#include "tqkeysequence.h"
 #include "tqpen.h"
 
 #ifndef DBL_DIG

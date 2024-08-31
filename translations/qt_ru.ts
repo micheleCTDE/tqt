@@ -1302,7 +1302,7 @@ Check path and filename.</source>
     </message>
 </context>
 <context>
-    <name>QInputDialog</name>
+    <name>TQInputDialog</name>
     <message>
         <source>OK</source>
         <translation>OK</translation>

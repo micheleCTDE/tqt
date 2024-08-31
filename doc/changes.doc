@@ -126,7 +126,7 @@ terms of Qt's signals/slots mechanism directly in TQt Designer.
 \omit
 \section2 Component model - plugins
 
-The QLibrary class provides a platform independent wrapper for runtime
+The TQLibrary class provides a platform independent wrapper for runtime
 loading of shared libraries. Access to the shared libraries uses a
 COM-like interface. QPluginManager makes it trivial to implement
 plugin support in applications. The TQt library is able to load
@@ -145,7 +145,7 @@ component.
 \endomit
 \section2 Plugins
 
-The QLibrary class provides a platform independent wrapper for runtime
+The TQLibrary class provides a platform independent wrapper for runtime
 loading of shared libraries. QPluginManager makes it trivial to implement
 plugin support in applications. The TQt library is able to load
 additional styles, database drivers and text codecs from plugins. 

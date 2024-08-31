@@ -28,7 +28,7 @@
 #include "tqstring.h"
 #include "tqptrlist.h"
 #include "tqiodevice.h"
-#include "ntqkeysequence.h"
+#include "tqkeysequence.h"
 #include "ntqwindowdefs.h"
 #include "tqgdict.h"
 #include "tqfont.h"
@@ -114,13 +114,13 @@
 #include "tqpicture.h"
 #include <tqjiscodec.h>
 #include <tqeucjpcodec.h>
-#include <ntqkeycode.h>
+#include <tqkeycode.h>
 #include <tqaccel.h>
 #include "tqlabel.h"
 #include "tqlayout.h"
 #include <tqlcdnumber.h>
-#include <ntqlibrary.h>
-#include <ntqinputdialog.h>
+#include <tqlibrary.h>
+#include <tqinputdialog.h>
 #include "tqscrollbar.h"
 #include "tqscrollview.h"
 #include "tqdir.h"
@@ -302,7 +302,7 @@
 #include "private/tqdialogbuttons_p.h"
 #include "private/tqwidgetinterface_p.h"
 #include "private/tqwidgetresizehandler_p.h"
-#include "private/qlibrary_p.h"
+#include "private/tqlibrary_p.h"
 #endif // Private headers
 
 

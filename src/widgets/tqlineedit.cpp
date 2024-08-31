@@ -43,7 +43,7 @@
 
 // Keep this position to avoid patch rejection
 #ifndef TQT_NO_IM
-#include "ntqinputcontext.h"
+#include "tqinputcontext.h"
 #endif
 
 #include "tqpainter.h"
@@ -71,7 +71,7 @@
 #endif
 
 #ifndef TQT_NO_ACCEL
-#include "ntqkeysequence.h"
+#include "tqkeysequence.h"
 #define ACCEL_KEY(k) "\t" + TQString(TQKeySequence( TQt::CTRL | TQt::Key_ ## k ))
 #else
 #define ACCEL_KEY(k) "\t" + TQString("Ctrl+" #k)

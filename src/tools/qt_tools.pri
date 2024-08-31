@@ -31,8 +31,8 @@ tools {
 		  $$TOOLS_H/tqintcache.h \
 		  $$TOOLS_H/tqintdict.h \
 		  $$TOOLS_H/tqiodevice.h \
-		  $$TOOLS_H/ntqlibrary.h \
-		  $$TOOLS_P/qlibrary_p.h \
+		  $$TOOLS_H/tqlibrary.h \
+		  $$TOOLS_P/tqlibrary_p.h \
 		  $$TOOLS_H/tqlocale.h \
 		  $$TOOLS_P/tqlocale_p.h \
 		  $$TOOLS_H/tqptrlist.h \
@@ -70,7 +70,7 @@ tools {
 	win32:SOURCES += $$TOOLS_CPP/tqdir_win.cpp \
 	 	  $$TOOLS_CPP/tqfile_win.cpp \
 		  $$TOOLS_CPP/tqfileinfo_win.cpp \
-		  $$TOOLS_CPP/qlibrary_win.cpp \
+		  $$TOOLS_CPP/tqlibrary_win.cpp \
 		  $$TOOLS_CPP/tqsettings_win.cpp \
 		  $$TOOLS_CPP/tqmutex_win.cpp \
 		  $$TOOLS_CPP/tqwaitcondition_win.cpp \
@@ -103,7 +103,7 @@ tools {
 		SOURCES+=3rdparty/dlcompat/dlfcn.c
 		INCLUDEPATH+=3rdparty/dlcompat
 	    }
-	unix:SOURCES += $$TOOLS_CPP/qlibrary_unix.cpp
+	unix:SOURCES += $$TOOLS_CPP/tqlibrary_unix.cpp
 
 	SOURCES += $$TOOLS_CPP/tqbitarray.cpp \
 		  $$TOOLS_CPP/tqbuffer.cpp \
@@ -124,7 +124,7 @@ tools {
 		  $$TOOLS_CPP/tqgpluginmanager.cpp \
 		  $$TOOLS_CPP/tqgvector.cpp \
 		  $$TOOLS_CPP/tqiodevice.cpp \
-		  $$TOOLS_CPP/qlibrary.cpp \
+		  $$TOOLS_CPP/tqlibrary.cpp \
 		  $$TOOLS_CPP/tqlocale.cpp \
 		  $$TOOLS_CPP/tqmap.cpp \
 		  $$TOOLS_CPP/tqmutexpool.cpp \

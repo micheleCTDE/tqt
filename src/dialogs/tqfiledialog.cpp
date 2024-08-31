@@ -70,7 +70,7 @@
 #include "tqheader.h"
 #include "tqlabel.h"
 #include "tqlayout.h"
-#include "ntqlibrary.h"
+#include "tqlibrary.h"
 #include "tqlineedit.h"
 #include "tqlistbox.h"
 #include "tqlistview.h"

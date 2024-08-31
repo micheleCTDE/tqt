@@ -1733,20 +1733,20 @@ tooltip; see &lt;a href="tqiconview.html#setShowToolTips"&gt;setShowToolTips&lt;
 </doc>
 </property>
 <property>
-    <name>QIntValidator::bottom</name>
-    <doc href="qintvalidator.html#bottom-prop">
+    <name>TQIntValidator::bottom</name>
+    <doc href="tqintvalidator.html#bottom-prop">
 &lt;p&gt;This property holds the validator's lowest acceptable value.
-&lt;p&gt;Set this property's value with &lt;a href="qintvalidator.html#setBottom"&gt;setBottom&lt;/a&gt;() and get this property's value with &lt;a href="qintvalidator.html#bottom"&gt;bottom&lt;/a&gt;().
-&lt;p&gt;&lt;p&gt;See also &lt;a href="qintvalidator.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqintvalidator.html#setBottom"&gt;setBottom&lt;/a&gt;() and get this property's value with &lt;a href="tqintvalidator.html#bottom"&gt;bottom&lt;/a&gt;().
+&lt;p&gt;&lt;p&gt;See also &lt;a href="tqintvalidator.html#setRange"&gt;setRange&lt;/a&gt;().
 
 </doc>
 </property>
 <property>
-    <name>QIntValidator::top</name>
-    <doc href="qintvalidator.html#top-prop">
+    <name>TQIntValidator::top</name>
+    <doc href="tqintvalidator.html#top-prop">
 &lt;p&gt;This property holds the validator's highest acceptable value.
-&lt;p&gt;Set this property's value with &lt;a href="qintvalidator.html#setTop"&gt;setTop&lt;/a&gt;() and get this property's value with &lt;a href="qintvalidator.html#top"&gt;top&lt;/a&gt;().
-&lt;p&gt;&lt;p&gt;See also &lt;a href="qintvalidator.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqintvalidator.html#setTop"&gt;setTop&lt;/a&gt;() and get this property's value with &lt;a href="tqintvalidator.html#top"&gt;top&lt;/a&gt;().
+&lt;p&gt;&lt;p&gt;See also &lt;a href="tqintvalidator.html#setRange"&gt;setRange&lt;/a&gt;().
 
 </doc>
 </property>
@@ -4438,7 +4438,7 @@ can reimplement the &lt;a href="tqwidget.html#enabledChange"&gt;enabledChange&lt
 &lt;p&gt; Disabling a widget implicitly disables all its children. Enabling
 respectively enables all child widgets unless they have been
 explicitly disabled.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;, &lt;a href="tqwidget.html#isEnabledTo"&gt;isEnabledTo&lt;/a&gt;(), &lt;a href="qkeyevent.html"&gt;QKeyEvent&lt;/a&gt;, &lt;a href="qmouseevent.html"&gt;QMouseEvent&lt;/a&gt;, and &lt;a href="tqwidget.html#enabledChange"&gt;enabledChange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;, &lt;a href="tqwidget.html#isEnabledTo"&gt;isEnabledTo&lt;/a&gt;(), &lt;a href="tqkeyevent.html"&gt;TQKeyEvent&lt;/a&gt;, &lt;a href="qmouseevent.html"&gt;QMouseEvent&lt;/a&gt;, and &lt;a href="tqwidget.html#enabledChange"&gt;enabledChange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setEnabled"&gt;setEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#isEnabled"&gt;isEnabled&lt;/a&gt;().
 </doc>

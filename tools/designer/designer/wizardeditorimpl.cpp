@@ -41,7 +41,7 @@
 #include <tqwizard.h>
 #include <tqlistbox.h>
 #include <tqpushbutton.h>
-#include <ntqinputdialog.h>
+#include <tqinputdialog.h>
 
 WizardEditor::WizardEditor( TQWidget *parent, TQWizard *w, FormWindow *fw )
     : WizardEditorBase( parent, 0 ), formwindow( fw ), wizard( w ), draggedItem( 0 )
