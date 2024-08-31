@@ -267,10 +267,10 @@ new code.
 \i TQDate::monthName( int month )
 \i TQDir::encodedEntryList( const TQString \& nameFilter, int filterSpec = DefaultFilter, int sortSpec = DefaultSort ) const
 \i TQDir::encodedEntryList( int filterSpec = DefaultFilter, int sortSpec = DefaultSort ) const
-\i QDockWindow::isHorizontalStretchable() const
-\i QDockWindow::isVerticalStretchable() const
-\i QDockWindow::setHorizontalStretchable( bool b )
-\i QDockWindow::setVerticalStretchable( bool b )
+\i TQDockWindow::isHorizontalStretchable() const
+\i TQDockWindow::isVerticalStretchable() const
+\i TQDockWindow::setHorizontalStretchable( bool b )
+\i TQDockWindow::setVerticalStretchable( bool b )
 \i TQFont::defaultFont()
 \i TQFont::setDefaultFont( const TQFont \& f )
 \i TQFont::setPixelSizeFloat( float pixelSize )
@@ -302,12 +302,12 @@ new code.
 \i TQListBoxItem::selected() const
 \i TQListView::removeItem( TQListViewItem *item )
 \i TQListViewItem::removeItem( TQListViewItem *item )
-\i TQMainWindow::addToolBar( QDockWindow *, Dock = DockTop, bool newLine = FALSE )
-\i TQMainWindow::addToolBar( QDockWindow *, const TQString \& label, Dock = DockTop, bool newLine = FALSE )
+\i TQMainWindow::addToolBar( TQDockWindow *, Dock = DockTop, bool newLine = FALSE )
+\i TQMainWindow::addToolBar( TQDockWindow *, const TQString \& label, Dock = DockTop, bool newLine = FALSE )
 \i TQMainWindow::lineUpToolBars( bool keepNewLines = FALSE )
-\i TQMainWindow::moveToolBar( QDockWindow *, Dock = DockTop )
-\i TQMainWindow::moveToolBar( QDockWindow *, Dock, bool nl, int index, int extraOffset = -1 )
-\i TQMainWindow::removeToolBar( QDockWindow *)
+\i TQMainWindow::moveToolBar( TQDockWindow *, Dock = DockTop )
+\i TQMainWindow::moveToolBar( TQDockWindow *, Dock, bool nl, int index, int extraOffset = -1 )
+\i TQMainWindow::removeToolBar( TQDockWindow *)
 \i TQMainWindow::setToolBarsMovable( bool )
 \i TQMainWindow::toolBarPositionChanged( TQToolBar *)
 \i TQMainWindow::toolBarsMovable() const

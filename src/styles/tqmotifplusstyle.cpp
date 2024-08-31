@@ -54,7 +54,7 @@
 #include "tqlineedit.h"
 #include "tqspinbox.h"
 #include "tqslider.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqscrollbar.h"
 #include "tqtabbar.h"
 #include "tqtoolbar.h"

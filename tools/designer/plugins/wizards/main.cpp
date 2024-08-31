@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include <designerinterface.h>
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 #include <tqwidget.h>
 #include <templatewizardiface.h>
 #ifndef TQT_NO_SQL

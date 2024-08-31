@@ -34,7 +34,7 @@
 #ifndef PROPERTYEDITOR_H
 #define PROPERTYEDITOR_H
 
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 #include <ntqvariant.h>
 #include <tqlistview.h>
 #include <tqptrlist.h>

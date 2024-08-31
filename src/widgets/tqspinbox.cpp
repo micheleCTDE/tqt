@@ -46,7 +46,7 @@
 #include "tqpainter.h"
 #include "tqbitmap.h"
 #include "tqlineedit.h"
-#include "ntqvalidator.h"
+#include "tqvalidator.h"
 #include "tqpixmapcache.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"

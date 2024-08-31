@@ -44,7 +44,7 @@
 #ifndef TQT_NO_WIDGETSTACK
 
 #include "tqobjectlist.h"
-#include "ntqfocusdata.h"
+#include "tqfocusdata.h"
 #include "tqbutton.h"
 #include "tqbuttongroup.h"
 

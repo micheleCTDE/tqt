@@ -34,7 +34,7 @@
 #ifndef DATABASE_H
 #define DATABASE_H
 
-#include "ntqfeatures.h"
+#include "tqfeatures.h"
 
 #ifndef TQT_NO_SQL
 #include <tqdataview.h>

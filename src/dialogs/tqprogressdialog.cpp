@@ -44,7 +44,7 @@
 
 #include "tqaccel.h"
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqdatetime.h"
 #include "ntqapplication.h"
 #include "tqstyle.h"

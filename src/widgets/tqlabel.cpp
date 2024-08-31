@@ -41,7 +41,7 @@
 #include "tqlabel.h"
 #ifndef TQT_NO_LABEL
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqaccel.h"
 #include "tqmovie.h"
 #include "tqimage.h"

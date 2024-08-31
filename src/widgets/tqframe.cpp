@@ -41,7 +41,7 @@
 #include "tqframe.h"
 #ifndef TQT_NO_FRAME
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqframe.h"
 #include "tqbitmap.h"
 #include "tqstyle.h"

@@ -7,7 +7,7 @@
 ** place of a destructor.
 *****************************************************************************/
 
-#include <ntqvalidator.h>
+#include <tqvalidator.h>
 
 void ConversionForm::init()
 {

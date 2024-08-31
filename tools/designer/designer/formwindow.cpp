@@ -70,7 +70,7 @@
 #include <tqwhatsthis.h>
 #include <ntqmetaobject.h>
 #include <tqtooltip.h>
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 #include <tqaccel.h>
 #include <tqpixmapcache.h>
 #include <tqbitmap.h>

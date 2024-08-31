@@ -400,7 +400,7 @@
     </message>
   </context>
   <context>
-    <name>QErrorMessage</name>
+    <name>TQErrorMessage</name>
     <message>
       <source>&amp;Show this message again</source>
       <translation>Mo&amp;stra aquest missatge una altra vegada</translation>

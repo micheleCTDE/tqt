@@ -47,7 +47,7 @@
 #include <tqtextstream.h>
 #include <tqurl.h>
 #include <tqobjectlist.h>
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 #include <tqtextcodec.h>
 #include <tqdom.h>
 #include <ntqmessagebox.h>

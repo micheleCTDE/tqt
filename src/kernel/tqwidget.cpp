@@ -44,7 +44,7 @@
 #include "tqwidgetlist.h"
 #include "tqwidgetintdict.h"
 #include "tqptrdict.h"
-#include "ntqfocusdata.h"
+#include "tqfocusdata.h"
 #include "tqcursor.h"
 #include "tqpixmap.h"
 #include "ntqapplication.h"

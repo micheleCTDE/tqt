@@ -62,7 +62,7 @@
 #include <tqlistbox.h>
 #include <tqstyle.h>
 #include <tqdatatable.h>
-#include <ntqvalidator.h>
+#include <tqvalidator.h>
 
 #include <stdlib.h>
 #include <limits.h>

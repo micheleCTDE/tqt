@@ -14,7 +14,7 @@
 #include "ntqapplication.h"
 #include "tqcombobox.h"
 #include "tqpainter.h"
-#include "ntqdrawutil.h" // for now
+#include "tqdrawutil.h" // for now
 #include "tqpixmap.h" // for now
 #include "tqpalette.h" // for now
 #include "tqwidget.h"

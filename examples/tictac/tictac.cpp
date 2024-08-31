@@ -10,7 +10,7 @@
 #include "tictac.h"
 #include <ntqapplication.h>
 #include <tqpainter.h>
-#include <ntqdrawutil.h>
+#include <tqdrawutil.h>
 #include <tqcombobox.h>
 #include <tqcheckbox.h>
 #include <tqlabel.h>

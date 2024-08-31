@@ -59,7 +59,7 @@
 #include "tqdatetime.h"
 #include "tqwhatsthis.h"
 #include "tqbitmap.h"
-#include "ntqdockarea.h"
+#include "tqdockarea.h"
 #include "tqstringlist.h"
 #include "tqstyle.h"
 #ifdef TQ_WS_MACX

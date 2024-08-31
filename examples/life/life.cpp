@@ -10,7 +10,7 @@
 #include "life.h"
 
 #include <tqpainter.h>
-#include <ntqdrawutil.h>
+#include <tqdrawutil.h>
 #include <tqcheckbox.h>
 #include <tqevent.h>
 #include <ntqapplication.h>

@@ -410,8 +410,8 @@ TQEventLoop* TQApplication::currentEventLoop() {
 #endif
 
 #ifndef TQT_NO_ACCEL
-extern bool tqt_dispatchAccelEvent( TQWidget*, TQKeyEvent* ); // def in qaccel.cpp
-extern bool tqt_tryComposeUnicode( TQWidget*, TQKeyEvent* ); // def in qaccel.cpp
+extern bool tqt_dispatchAccelEvent( TQWidget*, TQKeyEvent* ); // def in tqaccel.cpp
+extern bool tqt_tryComposeUnicode( TQWidget*, TQKeyEvent* ); // def in tqaccel.cpp
 #endif
 
 #if defined(QT_TABLET_SUPPORT)

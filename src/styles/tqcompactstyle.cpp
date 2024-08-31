@@ -45,7 +45,7 @@
 #include "tqfontmetrics.h"
 #include "tqpalette.h"
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqmenudata.h"
 #include "tqpopupmenu.h"
 

@@ -43,7 +43,7 @@
 #include "tqdialog.h"
 #include "tqfontmetrics.h"
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqpixmap.h"
 #include "tqbitmap.h"
 #include "tqpopupmenu.h"

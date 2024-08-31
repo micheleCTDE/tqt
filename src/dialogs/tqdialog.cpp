@@ -43,7 +43,7 @@
 #ifndef TQT_NO_DIALOG
 
 #include "tqpushbutton.h"
-#include "ntqfocusdata.h"
+#include "tqfocusdata.h"
 #include "ntqapplication.h"
 #include "tqobjectlist.h"
 #include "tqwidgetlist.h"

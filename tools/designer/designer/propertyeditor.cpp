@@ -84,7 +84,7 @@
 #include <tqstyle.h>
 #include <tqdatetimeedit.h>
 #include <tqassistantclient.h>
-#include <ntqdrawutil.h>
+#include <tqdrawutil.h>
 #include <tqmultilineedit.h> // FIXME: obsolete
 #include <ntqsplitter.h>
 #include <tqdatatable.h>

@@ -299,10 +299,10 @@ TQDir Class | tqdir.html
 TQDir Member List | tqdir-members.html
 TQDns Class | tqdns.html
 TQDns Member List | tqdns-members.html
-QDockArea Class | ntqdockarea.html
-QDockArea Member List | qdockarea-members.html
-QDockWindow Class | ntqdockwindow.html
-QDockWindow Member List | qdockwindow-members.html
+TQDockArea Class | tqdockarea.html
+TQDockArea Member List | tqdockarea-members.html
+TQDockWindow Class | tqdockwindow.html
+TQDockWindow Member List | tqdockwindow-members.html
 TQDomAttr Class | tqdomattr.html
 TQDomAttr Member List | tqdomattr-members.html
 TQDomCDATASection Class | tqdomcdatasection.html
@@ -337,8 +337,8 @@ TQDomProcessingInstruction Class | tqdomprocessinginstruction.html
 TQDomProcessingInstruction Member List | tqdomprocessinginstruction-members.html
 TQDomText Class | tqdomtext.html
 TQDomText Member List | tqdomtext-members.html
-QDoubleValidator Class | qdoublevalidator.html
-QDoubleValidator Member List | qdoublevalidator-members.html
+TQDoubleValidator Class | tqdoublevalidator.html
+TQDoubleValidator Member List | tqdoublevalidator-members.html
 TQDragEnterEvent Class | tqdragenterevent.html
 TQDragEnterEvent Member List | tqdragenterevent-members.html
 TQDragLeaveEvent Class | tqdragleaveevent.html
@@ -354,8 +354,8 @@ TQDropSite Member List | tqdropsite-members.html
 TQEditorFactory Class | tqeditorfactory.html
 TQEditorFactory Member List | tqeditorfactory-members.html
 QEmbed - File and Image Embedder | qembed.html
-QErrorMessage Class | ntqerrormessage.html
-QErrorMessage Member List | qerrormessage-members.html
+TQErrorMessage Class | tqerrormessage.html
+TQErrorMessage Member List | tqerrormessage-members.html
 TQEucJpCodec Class | tqeucjpcodec.html
 TQEucJpCodec Member List | tqeucjpcodec-members.html
 TQEucKrCodec Class | tqeuckrcodec.html
@@ -374,10 +374,10 @@ TQFileInfo Class | tqfileinfo.html
 TQFileInfo Member List | tqfileinfo-members.html
 TQFilePreview Class | tqfilepreview.html
 TQFilePreview Member List | tqfilepreview-members.html
-QFocusData Class | ntqfocusdata.html
-QFocusData Member List | qfocusdata-members.html
-QFocusEvent Class | qfocusevent.html
-QFocusEvent Member List | qfocusevent-members.html
+TQFocusData Class | tqfocusdata.html
+TQFocusData Member List | tqfocusdata-members.html
+TQFocusEvent Class | tqfocusevent.html
+TQFocusEvent Member List | tqfocusevent-members.html
 TQFont Class | tqfont.html
 TQFont Examples | tqfont-examples.html
 TQFont Member List | tqfont-members.html
@@ -433,8 +433,8 @@ TQHeader Class | tqheader.html
 TQHeader Member List | tqheader-members.html
 TQHebrewCodec Class | tqhebrewcodec.html
 TQHebrewCodec Member List | tqhebrewcodec-members.html
-QHideEvent Class | qhideevent.html
-QHideEvent Member List | qhideevent-members.html
+TQHideEvent Class | tqhideevent.html
+TQHideEvent Member List | tqhideevent-members.html
 TQHostAddress Class | tqhostaddress.html
 TQHostAddress Member List | tqhostaddress-members.html
 TQHttp Class | tqhttp.html
@@ -868,8 +868,8 @@ TQVButtonGroup Class | tqvbuttongroup.html
 TQVButtonGroup Member List | tqvbuttongroup-members.html
 TQVGroupBox Class | tqvgroupbox.html
 TQVGroupBox Member List | tqvgroupbox-members.html
-QValidator Class | ntqvalidator.html
-QValidator Member List | qvalidator-members.html
+TQValidator Class | tqvalidator.html
+TQValidator Member List | tqvalidator-members.html
 TQValueList Class | tqvaluelist.html
 TQValueList Member List | tqvaluelist-members.html
 TQValueListConstIterator Class | tqvaluelistconstiterator.html
@@ -1111,14 +1111,14 @@ tqdialog.h Include File | tqdialog-h.html
 tqdict.h Include File | tqdict-h.html
 tqdir.h Include File | tqdir-h.html
 tqdns.h Include File | tqdns-h.html
-ntqdockarea.h Include File | qdockarea-h.html
-ntqdockwindow.h Include File | qdockwindow-h.html
+tqdockarea.h Include File | tqdockarea-h.html
+tqdockwindow.h Include File | tqdockwindow-h.html
 tqdom.h Include File | tqdom-h.html
 tqdragobject.h Include File | tqdragobject-h.html
-ntqdrawutil.h Include File | qdrawutil-h.html
+tqdrawutil.h Include File | tqdrawutil-h.html
 tqdropsite.h Include File | tqdropsite-h.html
 tqeditorfactory.h Include File | tqeditorfactory-h.html
-ntqerrormessage.h Include File | qerrormessage-h.html
+tqerrormessage.h Include File | tqerrormessage-h.html
 tqeucjpcodec.h Include File | tqeucjpcodec-h.html
 tqeuckrcodec.h Include File | tqeuckrcodec-h.html
 tqevent.h Include File | tqevent-h.html
@@ -1126,7 +1126,7 @@ tqeventloop.h Include File | tqeventloop-h.html
 tqfile.h Include File | tqfile-h.html
 tqfiledialog.h Include File | tqfiledialog-h.html
 tqfileinfo.h Include File | tqfileinfo-h.html
-ntqfocusdata.h Include File | qfocusdata-h.html
+tqfocusdata.h Include File | tqfocusdata-h.html
 tqfont.h Include File | tqfont-h.html
 tqfontdatabase.h Include File | tqfontdatabase-h.html
 tqfontdialog.h Include File | tqfontdialog-h.html
@@ -1290,7 +1290,7 @@ tqurl.h Include File | tqurl-h.html
 tqurlinfo.h Include File | tqurlinfo-h.html
 tqurloperator.h Include File | tqurloperator-h.html
 ntquuid.h Include File | quuid-h.html
-ntqvalidator.h Include File | qvalidator-h.html
+tqvalidator.h Include File | tqvalidator-h.html
 tqvaluelist.h Include File | tqvaluelist-h.html
 tqvaluestack.h Include File | tqvaluestack-h.html
 tqvaluevector.h Include File | tqvaluevector-h.html

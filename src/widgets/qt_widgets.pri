@@ -10,8 +10,8 @@ widgets {
 		  $$WIDGETS_H/tqcombobox.h \
 		  $$WIDGETS_P/tqwidgetresizehandler_p.h \
 		  $$WIDGETS_H/tqdial.h \
-		  $$WIDGETS_H/ntqdockarea.h \
-		  $$WIDGETS_H/ntqdockwindow.h \
+		  $$WIDGETS_H/tqdockarea.h \
+		  $$WIDGETS_H/tqdockwindow.h \
 		  $$WIDGETS_H/tqframe.h \
 		  $$WIDGETS_H/tqgrid.h \
 		  $$WIDGETS_H/tqgridview.h \
@@ -51,7 +51,7 @@ widgets {
 		  $$WIDGETS_H/tqtoolbox.h \
 		  $$WIDGETS_H/tqtoolbutton.h \
 		  $$WIDGETS_H/tqtooltip.h \
-		  $$WIDGETS_H/ntqvalidator.h \
+		  $$WIDGETS_H/tqvalidator.h \
 		  $$WIDGETS_H/tqvbox.h \
 		  $$WIDGETS_H/tqvbuttongroup.h \
 		  $$WIDGETS_H/tqvgroupbox.h \
@@ -72,8 +72,8 @@ widgets {
 		  $$WIDGETS_CPP/tqcombobox.cpp \
 		  $$WIDGETS_CPP/tqwidgetresizehandler.cpp \
 		  $$WIDGETS_CPP/tqdial.cpp \
-		  $$WIDGETS_CPP/qdockarea.cpp \
-		  $$WIDGETS_CPP/qdockwindow.cpp \
+		  $$WIDGETS_CPP/tqdockarea.cpp \
+		  $$WIDGETS_CPP/tqdockwindow.cpp \
 		  $$WIDGETS_CPP/tqframe.cpp \
 		  $$WIDGETS_CPP/tqgrid.cpp \
 		  $$WIDGETS_CPP/tqgridview.cpp \
@@ -113,7 +113,7 @@ widgets {
 		  $$WIDGETS_CPP/tqtoolbox.cpp \
 		  $$WIDGETS_CPP/tqtoolbutton.cpp \
 		  $$WIDGETS_CPP/tqtooltip.cpp \
-		  $$WIDGETS_CPP/qvalidator.cpp \
+		  $$WIDGETS_CPP/tqvalidator.cpp \
 		  $$WIDGETS_CPP/tqvbox.cpp \
 		  $$WIDGETS_CPP/tqvbuttongroup.cpp \
 		  $$WIDGETS_CPP/tqvgroupbox.cpp \

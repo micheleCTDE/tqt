@@ -89,8 +89,8 @@ moves focus along the circular list in one direction, Shift+Tab in the
 other. The order in which Tab presses move from widget to widget is
 called the tab order.
 
-In Qt, this list is kept in the \l QFocusData class. There is one
-QFocusData object per window, and widgets automatically append
+In Qt, this list is kept in the \l TQFocusData class. There is one
+TQFocusData object per window, and widgets automatically append
 themselves to the end of it when \l TQWidget::setFocusPolicy() is
 called with an appropriate \l TQWidget::FocusPolicy. You can customize
 the tab order using \l TQWidget::setTabOrder(). (If you don't, Tab

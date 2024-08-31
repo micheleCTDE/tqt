@@ -43,7 +43,7 @@
 #include <tqlistview.h>
 #include <tqmap.h>
 #include <tqstringlist.h>
-#include <ntqvalidator.h>
+#include <tqvalidator.h>
 #include <tqpopupmenu.h>
 #include <tqdict.h>
 #include <tqpopupmenu.h>

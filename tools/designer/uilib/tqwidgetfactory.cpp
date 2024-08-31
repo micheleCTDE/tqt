@@ -36,7 +36,7 @@
 #include "../interfaces/languageinterface.h"
 #include "../interfaces/widgetinterface.h"
 
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 #include "../designer/database2.h"
 #include <tqdom.h>
 #include <tqdir.h>

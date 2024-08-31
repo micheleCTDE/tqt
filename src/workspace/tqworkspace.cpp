@@ -54,7 +54,7 @@
 #include "tqguardedptr.h"
 #include "tqiconset.h"
 #include "../widgets/tqwidgetresizehandler_p.h"
-#include "ntqfocusdata.h"
+#include "tqfocusdata.h"
 #include "tqdatetime.h"
 #include "tqtooltip.h"
 #include "tqwmatrix.h"
@@ -65,10 +65,10 @@
 
 // magic non-mdi things
 #include "tqtimer.h"
-#include "ntqdockarea.h"
+#include "tqdockarea.h"
 #include "tqstatusbar.h"
 #include "tqmainwindow.h"
-#include "ntqdockwindow.h"
+#include "tqdockwindow.h"
 #include "tqtoolbar.h"
 
 #define BUTTON_WIDTH	16

@@ -1758,7 +1758,7 @@ Configure options:
 
  *  -no-gif ............ Do not compile in GIF reading support.
     -qt-gif ............ Compile in GIF reading support.
-			 See src/kernel/ntqgif.h
+			 See src/kernel/tqgif.h
 
  *  -qt-zlib ........... Use the zlib bundled with Qt.
     -system-zlib ....... Use zlib from the operating system.

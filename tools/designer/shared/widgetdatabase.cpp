@@ -42,7 +42,7 @@
 #include <tqfile.h>
 #include <tqtextstream.h>
 #include <tqcleanuphandler.h>
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 
 #include <stdlib.h>
 
@@ -66,7 +66,7 @@ static TQString converted_widgets[] =
 {
     "TQButton", "TQButtonGroup",
     "TQCheckBox", "TQColorDialog", "TQComboBox",
-    "TQDateTimeEdit", "TQDesktopWidget", "TQDial", "TQDialog",
+    "TQDateTimeEdit", "TQDesktopWidget", "TQDial", "TQDialog", "TQDockArea", "TQDockWindow",
     "TQFileDialog", "TQFrame",
     "TQGrid", "TQGridView", "TQGroupBox",
     "TQHBox", "TQHButtonGroup", "TQHeader", "TQHGroupBox",

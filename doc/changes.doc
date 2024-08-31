@@ -68,7 +68,7 @@ languages.
 
 Many new classes have been added to the TQt Library. Amongst them are
 classes that provide a docking architecture
-(\l{QDockArea}/\l{QDockWindow}), a powerful rich text editor
+(\l{TQDockArea}/\l{TQDockWindow}), a powerful rich text editor
 (TQTextEdit), a class to store and access application settings
 (TQSettings) and a class to create and communicate with processes
 (TQProcess).

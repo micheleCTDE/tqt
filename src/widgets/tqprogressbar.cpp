@@ -41,7 +41,7 @@
 #include "tqprogressbar.h"
 #ifndef TQT_NO_PROGRESSBAR
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqpixmap.h"
 #include "tqstyle.h"
 #include "tqwmatrix.h"

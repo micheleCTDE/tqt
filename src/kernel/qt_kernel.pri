@@ -18,19 +18,19 @@ kernel {
 		  $$KERNEL_H/tqcursor.h \
 		  $$KERNEL_H/tqdesktopwidget.h \
 		  $$KERNEL_H/tqdragobject.h \
-		  $$KERNEL_H/ntqdrawutil.h \
+		  $$KERNEL_H/tqdrawutil.h \
 		  $$KERNEL_H/tqdropsite.h \
 		  $$KERNEL_H/tqevent.h \
 		  $$KERNEL_H/tqeventloop.h \
 		  $$KERNEL_P/tqeventloop_p.h \
 		  $$KERNEL_P/tqeventloop_glib_p.h \
-		  $$KERNEL_H/ntqfocusdata.h \
+		  $$KERNEL_H/tqfocusdata.h \
 		  $$KERNEL_H/tqfont.h \
 		  $$KERNEL_P/tqfontdata_p.h \
 		  $$KERNEL_H/tqfontinfo.h \
 		  $$KERNEL_H/tqfontmetrics.h \
 		  $$KERNEL_H/tqguardedptr.h \
-		  $$KERNEL_H/ntqgif.h \
+		  $$KERNEL_H/tqgif.h \
 		  $$KERNEL_H/tqiconset.h \
 		  $$KERNEL_H/tqimage.h \
 		  $$KERNEL_P/tqimageformatinterface_p.h \
@@ -206,11 +206,11 @@ kernel {
 		  $$KERNEL_CPP/tqconnection.cpp \
 		  $$KERNEL_CPP/tqcursor.cpp \
 		  $$KERNEL_CPP/tqdragobject.cpp \
-		  $$KERNEL_CPP/qdrawutil.cpp \
+		  $$KERNEL_CPP/tqdrawutil.cpp \
 		  $$KERNEL_CPP/tqdropsite.cpp \
 		  $$KERNEL_CPP/tqevent.cpp \
 		  $$KERNEL_CPP/tqeventloop.cpp \
-		  $$KERNEL_CPP/qfocusdata.cpp \
+		  $$KERNEL_CPP/tqfocusdata.cpp \
 		  $$KERNEL_CPP/tqfont.cpp \
 		  $$KERNEL_CPP/tqfontdatabase.cpp \
 		  $$KERNEL_CPP/tqguardedptr.cpp \

@@ -63,7 +63,7 @@
 #include <tqtextstream.h>
 #include <tqtimer.h>
 #include <tqurl.h>
-#include <ntqvalidator.h>
+#include <tqvalidator.h>
 
 #include <stdlib.h>
 #include <limits.h>

@@ -89,7 +89,7 @@
 
 #include <ntqinputdialog.h>
 #include <tqtoolbar.h>
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 #include <ntqmetaobject.h>
 #include <tqaction.h>
 #include <tqpixmap.h>
@@ -108,7 +108,7 @@
 #include <tqwizard.h>
 #include <tqtimer.h>
 #include <tqlistbox.h>
-#include <ntqdockwindow.h>
+#include <tqdockwindow.h>
 #include <tqstylefactory.h>
 #include <tqvbox.h>
 #include <tqprocess.h>

@@ -57,7 +57,7 @@
 #include "tqfontdatabase.h"
 #include "tqstyle.h"
 #include <private/tqfontdata_p.h>
-#include <ntqvalidator.h>
+#include <tqvalidator.h>
 
 #ifdef TQ_WS_X11
 #include "private/tqttdeintegration_x11_p.h"

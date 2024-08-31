@@ -49,7 +49,7 @@
 #include "tqwhatsthis.h"
 #include "tqguardedptr.h"
 #include "tqstatusbar.h"
-#include "ntqdockwindow.h"
+#include "tqdockwindow.h"
 #include "tqsignalslotimp.h"
 /*!
     \class TQAccel tqaccel.h

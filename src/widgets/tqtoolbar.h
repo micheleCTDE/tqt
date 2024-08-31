@@ -42,7 +42,7 @@
 #define TQTOOLBAR_H
 
 #ifndef QT_H
-#include "ntqdockwindow.h"
+#include "tqdockwindow.h"
 #endif // QT_H
 
 #ifndef TQT_NO_TOOLBAR

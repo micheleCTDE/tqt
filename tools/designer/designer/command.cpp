@@ -46,7 +46,7 @@
 #include "menubareditor.h"
 #include "popupmenueditor.h"
 
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 #include <tqwidget.h>
 #include <ntqmetaobject.h>
 #include <ntqapplication.h>

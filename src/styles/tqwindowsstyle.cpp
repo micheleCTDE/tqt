@@ -45,7 +45,7 @@
 #include "tqpopupmenu.h"
 #include "ntqapplication.h"
 #include "tqpainter.h"
-#include "ntqdrawutil.h" // for now
+#include "tqdrawutil.h" // for now
 #include "tqpixmap.h" // for now
 #include "tqwidget.h"
 #include "tqlabel.h"
@@ -62,7 +62,7 @@
 #include "tqlistview.h"
 #include "tqbitmap.h"
 #include "tqcleanuphandler.h"
-#include "ntqdockwindow.h"
+#include "tqdockwindow.h"
 #include "tqobjectlist.h"
 #include "tqmenubar.h"
 

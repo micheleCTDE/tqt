@@ -45,7 +45,7 @@
 #include "tqlayout.h"
 #include "tqpainter.h"
 #include "tqtimer.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqstyle.h"
 #include "tqsizegrip.h"
 

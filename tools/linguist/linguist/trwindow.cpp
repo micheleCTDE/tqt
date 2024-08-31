@@ -51,8 +51,8 @@
 #include <ntqapplication.h>
 #include <tqbitmap.h>
 #include <tqdict.h>
-#include <ntqdockarea.h>
-#include <ntqdockwindow.h>
+#include <tqdockarea.h>
+#include <tqdockwindow.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>
 #include <tqfileinfo.h>

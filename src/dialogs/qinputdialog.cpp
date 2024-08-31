@@ -49,7 +49,7 @@
 #include "tqspinbox.h"
 #include "tqcombobox.h"
 #include "tqwidgetstack.h"
-#include "ntqvalidator.h"
+#include "tqvalidator.h"
 #include "ntqapplication.h"
 
 class TQInputDialogPrivate

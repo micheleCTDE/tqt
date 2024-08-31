@@ -51,7 +51,7 @@
 #include "tqpoint.h"
 #include "tqwidget.h"
 #include "tqbuffer.h"
-#include "ntqgif.h"
+#include "tqgif.h"
 #include "tqregexp.h"
 #include "tqdir.h"
 #include <ctype.h>

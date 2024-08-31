@@ -34,7 +34,7 @@
 #ifndef PROJECT_H
 #define PROJECT_H
 
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 
 #include <tqstring.h>
 #include <tqstringlist.h>

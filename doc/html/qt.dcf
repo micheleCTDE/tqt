@@ -1796,78 +1796,78 @@
     <section ref="tqdns-members.html" title="List of All Member Functions"/>
     <section ref="tqdns-h.html" title="Header File"/>
 </section>
-<section ref="ntqdockarea.html" title="QDockArea Class Reference">
-    <keyword ref="ntqdockarea.html">QDockArea</keyword>
-    <keyword ref="ntqdockarea.html#HandlePosition">HandlePosition</keyword>
-    <keyword ref="ntqdockarea.html#count">count</keyword>
-    <keyword ref="ntqdockarea.html#count-prop">count</keyword>
-    <keyword ref="ntqdockarea.html#dockWindowList">dockWindowList</keyword>
-    <keyword ref="ntqdockarea.html#empty-prop">empty</keyword>
-    <keyword ref="ntqdockarea.html#handlePosition">handlePosition</keyword>
-    <keyword ref="ntqdockarea.html#handlePosition-prop">handlePosition</keyword>
-    <keyword ref="ntqdockarea.html#hasDockWindow">hasDockWindow</keyword>
-    <keyword ref="ntqdockarea.html#isDockWindowAccepted">isDockWindowAccepted</keyword>
-    <keyword ref="ntqdockarea.html#isEmpty">isEmpty</keyword>
-    <keyword ref="ntqdockarea.html#lineUp">lineUp</keyword>
-    <keyword ref="ntqdockarea.html#moveDockWindow">moveDockWindow</keyword>
-    <keyword ref="ntqdockarea.html#orientation">orientation</keyword>
-    <keyword ref="ntqdockarea.html#orientation-prop">orientation</keyword>
-    <keyword ref="ntqdockarea.html#removeDockWindow">removeDockWindow</keyword>
-    <keyword ref="ntqdockarea.html#setAcceptDockWindow">setAcceptDockWindow</keyword>
-    <keyword ref="ntqdockarea.html#~QDockArea">~QDockArea</keyword>
-    <keyword ref="ntqdockarea.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqdockarea.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qdockarea-members.html" title="List of All Member Functions"/>
-    <section ref="qdockarea-h.html" title="Header File"/>
+<section ref="tqdockarea.html" title="TQDockArea Class Reference">
+    <keyword ref="tqdockarea.html">TQDockArea</keyword>
+    <keyword ref="tqdockarea.html#HandlePosition">HandlePosition</keyword>
+    <keyword ref="tqdockarea.html#count">count</keyword>
+    <keyword ref="tqdockarea.html#count-prop">count</keyword>
+    <keyword ref="tqdockarea.html#dockWindowList">dockWindowList</keyword>
+    <keyword ref="tqdockarea.html#empty-prop">empty</keyword>
+    <keyword ref="tqdockarea.html#handlePosition">handlePosition</keyword>
+    <keyword ref="tqdockarea.html#handlePosition-prop">handlePosition</keyword>
+    <keyword ref="tqdockarea.html#hasDockWindow">hasDockWindow</keyword>
+    <keyword ref="tqdockarea.html#isDockWindowAccepted">isDockWindowAccepted</keyword>
+    <keyword ref="tqdockarea.html#isEmpty">isEmpty</keyword>
+    <keyword ref="tqdockarea.html#lineUp">lineUp</keyword>
+    <keyword ref="tqdockarea.html#moveDockWindow">moveDockWindow</keyword>
+    <keyword ref="tqdockarea.html#orientation">orientation</keyword>
+    <keyword ref="tqdockarea.html#orientation-prop">orientation</keyword>
+    <keyword ref="tqdockarea.html#removeDockWindow">removeDockWindow</keyword>
+    <keyword ref="tqdockarea.html#setAcceptDockWindow">setAcceptDockWindow</keyword>
+    <keyword ref="tqdockarea.html#~TQDockArea">~TQDockArea</keyword>
+    <keyword ref="tqdockarea.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqdockarea.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqdockarea-members.html" title="List of All Member Functions"/>
+    <section ref="tqdockarea-h.html" title="Header File"/>
 </section>
-<section ref="ntqdockwindow.html" title="QDockWindow Class Reference">
-    <keyword ref="ntqdockwindow.html">QDockWindow</keyword>
-    <keyword ref="ntqdockwindow.html#CloseMode">CloseMode</keyword>
-    <keyword ref="ntqdockwindow.html#Place">Place</keyword>
-    <keyword ref="ntqdockwindow.html#area">area</keyword>
-    <keyword ref="ntqdockwindow.html#boxLayout">boxLayout</keyword>
-    <keyword ref="ntqdockwindow.html#closeMode">closeMode</keyword>
-    <keyword ref="ntqdockwindow.html#closeMode-prop">closeMode</keyword>
-    <keyword ref="ntqdockwindow.html#dock">dock</keyword>
-    <keyword ref="ntqdockwindow.html#fixedExtent">fixedExtent</keyword>
-    <keyword ref="ntqdockwindow.html#horizontallyStretchable-prop">horizontallyStretchable</keyword>
-    <keyword ref="ntqdockwindow.html#isCloseEnabled">isCloseEnabled</keyword>
-    <keyword ref="ntqdockwindow.html#isHorizontallyStretchable">isHorizontallyStretchable</keyword>
-    <keyword ref="ntqdockwindow.html#isMovingEnabled">isMovingEnabled</keyword>
-    <keyword ref="ntqdockwindow.html#isResizeEnabled">isResizeEnabled</keyword>
-    <keyword ref="ntqdockwindow.html#isStretchable">isStretchable</keyword>
-    <keyword ref="ntqdockwindow.html#isVerticallyStretchable">isVerticallyStretchable</keyword>
-    <keyword ref="ntqdockwindow.html#movingEnabled-prop">movingEnabled</keyword>
-    <keyword ref="ntqdockwindow.html#newLine">newLine</keyword>
-    <keyword ref="ntqdockwindow.html#newLine-prop">newLine</keyword>
-    <keyword ref="ntqdockwindow.html#offset">offset</keyword>
-    <keyword ref="ntqdockwindow.html#offset-prop">offset</keyword>
-    <keyword ref="ntqdockwindow.html#opaqueMoving">opaqueMoving</keyword>
-    <keyword ref="ntqdockwindow.html#opaqueMoving-prop">opaqueMoving</keyword>
-    <keyword ref="ntqdockwindow.html#orientation">orientation</keyword>
-    <keyword ref="ntqdockwindow.html#orientationChanged">orientationChanged</keyword>
-    <keyword ref="ntqdockwindow.html#place">place</keyword>
-    <keyword ref="ntqdockwindow.html#placeChanged">placeChanged</keyword>
-    <keyword ref="ntqdockwindow.html#resizeEnabled-prop">resizeEnabled</keyword>
-    <keyword ref="ntqdockwindow.html#setCloseMode">setCloseMode</keyword>
-    <keyword ref="ntqdockwindow.html#setFixedExtentHeight">setFixedExtentHeight</keyword>
-    <keyword ref="ntqdockwindow.html#setFixedExtentWidth">setFixedExtentWidth</keyword>
-    <keyword ref="ntqdockwindow.html#setHorizontallyStretchable">setHorizontallyStretchable</keyword>
-    <keyword ref="ntqdockwindow.html#setMovingEnabled">setMovingEnabled</keyword>
-    <keyword ref="ntqdockwindow.html#setNewLine">setNewLine</keyword>
-    <keyword ref="ntqdockwindow.html#setOffset">setOffset</keyword>
-    <keyword ref="ntqdockwindow.html#setOpaqueMoving">setOpaqueMoving</keyword>
-    <keyword ref="ntqdockwindow.html#setOrientation">setOrientation</keyword>
-    <keyword ref="ntqdockwindow.html#setResizeEnabled">setResizeEnabled</keyword>
-    <keyword ref="ntqdockwindow.html#setVerticallyStretchable">setVerticallyStretchable</keyword>
-    <keyword ref="ntqdockwindow.html#setWidget">setWidget</keyword>
-    <keyword ref="ntqdockwindow.html#stretchable-prop">stretchable</keyword>
-    <keyword ref="ntqdockwindow.html#undock">undock</keyword>
-    <keyword ref="ntqdockwindow.html#verticallyStretchable-prop">verticallyStretchable</keyword>
-    <keyword ref="ntqdockwindow.html#visibilityChanged">visibilityChanged</keyword>
-    <keyword ref="ntqdockwindow.html#widget">widget</keyword>
-    <section ref="qdockwindow-members.html" title="List of All Member Functions"/>
-    <section ref="qdockwindow-h.html" title="Header File"/>
+<section ref="tqdockwindow.html" title="TQDockWindow Class Reference">
+    <keyword ref="tqdockwindow.html">TQDockWindow</keyword>
+    <keyword ref="tqdockwindow.html#CloseMode">CloseMode</keyword>
+    <keyword ref="tqdockwindow.html#Place">Place</keyword>
+    <keyword ref="tqdockwindow.html#area">area</keyword>
+    <keyword ref="tqdockwindow.html#boxLayout">boxLayout</keyword>
+    <keyword ref="tqdockwindow.html#closeMode">closeMode</keyword>
+    <keyword ref="tqdockwindow.html#closeMode-prop">closeMode</keyword>
+    <keyword ref="tqdockwindow.html#dock">dock</keyword>
+    <keyword ref="tqdockwindow.html#fixedExtent">fixedExtent</keyword>
+    <keyword ref="tqdockwindow.html#horizontallyStretchable-prop">horizontallyStretchable</keyword>
+    <keyword ref="tqdockwindow.html#isCloseEnabled">isCloseEnabled</keyword>
+    <keyword ref="tqdockwindow.html#isHorizontallyStretchable">isHorizontallyStretchable</keyword>
+    <keyword ref="tqdockwindow.html#isMovingEnabled">isMovingEnabled</keyword>
+    <keyword ref="tqdockwindow.html#isResizeEnabled">isResizeEnabled</keyword>
+    <keyword ref="tqdockwindow.html#isStretchable">isStretchable</keyword>
+    <keyword ref="tqdockwindow.html#isVerticallyStretchable">isVerticallyStretchable</keyword>
+    <keyword ref="tqdockwindow.html#movingEnabled-prop">movingEnabled</keyword>
+    <keyword ref="tqdockwindow.html#newLine">newLine</keyword>
+    <keyword ref="tqdockwindow.html#newLine-prop">newLine</keyword>
+    <keyword ref="tqdockwindow.html#offset">offset</keyword>
+    <keyword ref="tqdockwindow.html#offset-prop">offset</keyword>
+    <keyword ref="tqdockwindow.html#opaqueMoving">opaqueMoving</keyword>
+    <keyword ref="tqdockwindow.html#opaqueMoving-prop">opaqueMoving</keyword>
+    <keyword ref="tqdockwindow.html#orientation">orientation</keyword>
+    <keyword ref="tqdockwindow.html#orientationChanged">orientationChanged</keyword>
+    <keyword ref="tqdockwindow.html#place">place</keyword>
+    <keyword ref="tqdockwindow.html#placeChanged">placeChanged</keyword>
+    <keyword ref="tqdockwindow.html#resizeEnabled-prop">resizeEnabled</keyword>
+    <keyword ref="tqdockwindow.html#setCloseMode">setCloseMode</keyword>
+    <keyword ref="tqdockwindow.html#setFixedExtentHeight">setFixedExtentHeight</keyword>
+    <keyword ref="tqdockwindow.html#setFixedExtentWidth">setFixedExtentWidth</keyword>
+    <keyword ref="tqdockwindow.html#setHorizontallyStretchable">setHorizontallyStretchable</keyword>
+    <keyword ref="tqdockwindow.html#setMovingEnabled">setMovingEnabled</keyword>
+    <keyword ref="tqdockwindow.html#setNewLine">setNewLine</keyword>
+    <keyword ref="tqdockwindow.html#setOffset">setOffset</keyword>
+    <keyword ref="tqdockwindow.html#setOpaqueMoving">setOpaqueMoving</keyword>
+    <keyword ref="tqdockwindow.html#setOrientation">setOrientation</keyword>
+    <keyword ref="tqdockwindow.html#setResizeEnabled">setResizeEnabled</keyword>
+    <keyword ref="tqdockwindow.html#setVerticallyStretchable">setVerticallyStretchable</keyword>
+    <keyword ref="tqdockwindow.html#setWidget">setWidget</keyword>
+    <keyword ref="tqdockwindow.html#stretchable-prop">stretchable</keyword>
+    <keyword ref="tqdockwindow.html#undock">undock</keyword>
+    <keyword ref="tqdockwindow.html#verticallyStretchable-prop">verticallyStretchable</keyword>
+    <keyword ref="tqdockwindow.html#visibilityChanged">visibilityChanged</keyword>
+    <keyword ref="tqdockwindow.html#widget">widget</keyword>
+    <section ref="tqdockwindow-members.html" title="List of All Member Functions"/>
+    <section ref="tqdockwindow-h.html" title="Header File"/>
 </section>
 <section ref="tqdomattr.html" title="TQDomAttr Class Reference">
     <keyword ref="tqdomattr.html">TQDomAttr</keyword>
@@ -2164,22 +2164,22 @@
     <section ref="tqdomtext-members.html" title="List of All Member Functions"/>
     <section ref="tqdom-h.html" title="Header File"/>
 </section>
-<section ref="qdoublevalidator.html" title="QDoubleValidator Class Reference">
-    <keyword ref="qdoublevalidator.html">QDoubleValidator</keyword>
-    <keyword ref="qdoublevalidator.html#bottom">bottom</keyword>
-    <keyword ref="qdoublevalidator.html#bottom-prop">bottom</keyword>
-    <keyword ref="qdoublevalidator.html#decimals">decimals</keyword>
-    <keyword ref="qdoublevalidator.html#decimals-prop">decimals</keyword>
-    <keyword ref="qdoublevalidator.html#setBottom">setBottom</keyword>
-    <keyword ref="qdoublevalidator.html#setDecimals">setDecimals</keyword>
-    <keyword ref="qdoublevalidator.html#setRange">setRange</keyword>
-    <keyword ref="qdoublevalidator.html#setTop">setTop</keyword>
-    <keyword ref="qdoublevalidator.html#top">top</keyword>
-    <keyword ref="qdoublevalidator.html#top-prop">top</keyword>
-    <keyword ref="qdoublevalidator.html#validate">validate</keyword>
-    <keyword ref="qdoublevalidator.html#~QDoubleValidator">~QDoubleValidator</keyword>
-    <section ref="qdoublevalidator-members.html" title="List of All Member Functions"/>
-    <section ref="qvalidator-h.html" title="Header File"/>
+<section ref="tqdoublevalidator.html" title="TQDoubleValidator Class Reference">
+    <keyword ref="tqdoublevalidator.html">TQDoubleValidator</keyword>
+    <keyword ref="tqdoublevalidator.html#bottom">bottom</keyword>
+    <keyword ref="tqdoublevalidator.html#bottom-prop">bottom</keyword>
+    <keyword ref="tqdoublevalidator.html#decimals">decimals</keyword>
+    <keyword ref="tqdoublevalidator.html#decimals-prop">decimals</keyword>
+    <keyword ref="tqdoublevalidator.html#setBottom">setBottom</keyword>
+    <keyword ref="tqdoublevalidator.html#setDecimals">setDecimals</keyword>
+    <keyword ref="tqdoublevalidator.html#setRange">setRange</keyword>
+    <keyword ref="tqdoublevalidator.html#setTop">setTop</keyword>
+    <keyword ref="tqdoublevalidator.html#top">top</keyword>
+    <keyword ref="tqdoublevalidator.html#top-prop">top</keyword>
+    <keyword ref="tqdoublevalidator.html#validate">validate</keyword>
+    <keyword ref="tqdoublevalidator.html#~TQDoubleValidator">~TQDoubleValidator</keyword>
+    <section ref="tqdoublevalidator-members.html" title="List of All Member Functions"/>
+    <section ref="tqvalidator-h.html" title="Header File"/>
 </section>
 <section ref="tqdragenterevent.html" title="TQDragEnterEvent Class Reference">
     <keyword ref="tqdragenterevent.html">TQDragEnterEvent</keyword>
@@ -2248,13 +2248,13 @@
     <section ref="tqeditorfactory-members.html" title="List of All Member Functions"/>
     <section ref="tqeditorfactory-h.html" title="Header File"/>
 </section>
-<section ref="ntqerrormessage.html" title="QErrorMessage Class Reference">
-    <keyword ref="ntqerrormessage.html">QErrorMessage</keyword>
-    <keyword ref="ntqerrormessage.html#message">message</keyword>
-    <keyword ref="ntqerrormessage.html#qtHandler">qtHandler</keyword>
-    <keyword ref="ntqerrormessage.html#~QErrorMessage">~QErrorMessage</keyword>
-    <section ref="qerrormessage-members.html" title="List of All Member Functions"/>
-    <section ref="qerrormessage-h.html" title="Header File"/>
+<section ref="tqerrormessage.html" title="TQErrorMessage Class Reference">
+    <keyword ref="tqerrormessage.html">TQErrorMessage</keyword>
+    <keyword ref="tqerrormessage.html#message">message</keyword>
+    <keyword ref="tqerrormessage.html#qtHandler">qtHandler</keyword>
+    <keyword ref="tqerrormessage.html#~TQErrorMessage">~TQErrorMessage</keyword>
+    <section ref="tqerrormessage-members.html" title="List of All Member Functions"/>
+    <section ref="tqerrormessage-h.html" title="Header File"/>
 </section>
 <section ref="tqeucjpcodec.html" title="TQEucJpCodec Class Reference">
     <keyword ref="tqeucjpcodec.html">TQEucJpCodec</keyword>
@@ -2455,27 +2455,27 @@
     <section ref="tqfilepreview-members.html" title="List of All Member Functions"/>
     <section ref="tqfiledialog-h.html" title="Header File"/>
 </section>
-<section ref="ntqfocusdata.html" title="QFocusData Class Reference">
-    <keyword ref="ntqfocusdata.html">QFocusData</keyword>
-    <keyword ref="ntqfocusdata.html#count">count</keyword>
-    <keyword ref="ntqfocusdata.html#first">first</keyword>
-    <keyword ref="ntqfocusdata.html#focusWidget">focusWidget</keyword>
-    <keyword ref="ntqfocusdata.html#home">home</keyword>
-    <keyword ref="ntqfocusdata.html#last">last</keyword>
-    <keyword ref="ntqfocusdata.html#next">next</keyword>
-    <keyword ref="ntqfocusdata.html#prev">prev</keyword>
-    <section ref="qfocusdata-members.html" title="List of All Member Functions"/>
-    <section ref="qfocusdata-h.html" title="Header File"/>
+<section ref="tqfocusdata.html" title="TQFocusData Class Reference">
+    <keyword ref="tqfocusdata.html">TQFocusData</keyword>
+    <keyword ref="tqfocusdata.html#count">count</keyword>
+    <keyword ref="tqfocusdata.html#first">first</keyword>
+    <keyword ref="tqfocusdata.html#focusWidget">focusWidget</keyword>
+    <keyword ref="tqfocusdata.html#home">home</keyword>
+    <keyword ref="tqfocusdata.html#last">last</keyword>
+    <keyword ref="tqfocusdata.html#next">next</keyword>
+    <keyword ref="tqfocusdata.html#prev">prev</keyword>
+    <section ref="tqfocusdata-members.html" title="List of All Member Functions"/>
+    <section ref="tqfocusdata-h.html" title="Header File"/>
 </section>
-<section ref="qfocusevent.html" title="QFocusEvent Class Reference">
-    <keyword ref="qfocusevent.html">QFocusEvent</keyword>
-    <keyword ref="qfocusevent.html#Reason">Reason</keyword>
-    <keyword ref="qfocusevent.html#gotFocus">gotFocus</keyword>
-    <keyword ref="qfocusevent.html#lostFocus">lostFocus</keyword>
-    <keyword ref="qfocusevent.html#reason">reason</keyword>
-    <keyword ref="qfocusevent.html#resetReason">resetReason</keyword>
-    <keyword ref="qfocusevent.html#setReason">setReason</keyword>
-    <section ref="qfocusevent-members.html" title="List of All Member Functions"/>
+<section ref="tqfocusevent.html" title="TQFocusEvent Class Reference">
+    <keyword ref="tqfocusevent.html">TQFocusEvent</keyword>
+    <keyword ref="tqfocusevent.html#Reason">Reason</keyword>
+    <keyword ref="tqfocusevent.html#gotFocus">gotFocus</keyword>
+    <keyword ref="tqfocusevent.html#lostFocus">lostFocus</keyword>
+    <keyword ref="tqfocusevent.html#reason">reason</keyword>
+    <keyword ref="tqfocusevent.html#resetReason">resetReason</keyword>
+    <keyword ref="tqfocusevent.html#setReason">setReason</keyword>
+    <section ref="tqfocusevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqfont.html" title="TQFont Class Reference">
@@ -3045,9 +3045,9 @@
     <section ref="tqhgroupbox-members.html" title="List of All Member Functions"/>
     <section ref="tqhgroupbox-h.html" title="Header File"/>
 </section>
-<section ref="qhideevent.html" title="QHideEvent Class Reference">
-    <keyword ref="qhideevent.html">QHideEvent</keyword>
-    <section ref="qhideevent-members.html" title="List of All Member Functions"/>
+<section ref="tqhideevent.html" title="TQHideEvent Class Reference">
+    <keyword ref="tqhideevent.html">TQHideEvent</keyword>
+    <section ref="tqhideevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqhostaddress.html" title="TQHostAddress Class Reference">
@@ -3647,7 +3647,7 @@
     <keyword ref="qintvalidator.html#validate">validate</keyword>
     <keyword ref="qintvalidator.html#~QIntValidator">~QIntValidator</keyword>
     <section ref="qintvalidator-members.html" title="List of All Member Functions"/>
-    <section ref="qvalidator-h.html" title="Header File"/>
+    <section ref="tqvalidator-h.html" title="Header File"/>
 </section>
 <section ref="tqiodevice.html" title="TQIODevice Class Reference">
     <keyword ref="tqiodevice.html">TQIODevice</keyword>
@@ -5925,7 +5925,7 @@
     <keyword ref="tqregexpvalidator.html#validate">validate</keyword>
     <keyword ref="tqregexpvalidator.html#~TQRegExpValidator">~TQRegExpValidator</keyword>
     <section ref="tqregexpvalidator-members.html" title="List of All Member Functions"/>
-    <section ref="qvalidator-h.html" title="Header File"/>
+    <section ref="tqvalidator-h.html" title="Header File"/>
 </section>
 <section ref="tqregion.html" title="TQRegion Class Reference">
     <keyword ref="tqregion.html">TQRegion</keyword>
@@ -8327,14 +8327,14 @@
     <section ref="quuid-members.html" title="List of All Member Functions"/>
     <section ref="quuid-h.html" title="Header File"/>
 </section>
-<section ref="ntqvalidator.html" title="QValidator Class Reference">
-    <keyword ref="ntqvalidator.html">QValidator</keyword>
-    <keyword ref="ntqvalidator.html#State">State</keyword>
-    <keyword ref="ntqvalidator.html#fixup">fixup</keyword>
-    <keyword ref="ntqvalidator.html#validate">validate</keyword>
-    <keyword ref="ntqvalidator.html#~QValidator">~QValidator</keyword>
-    <section ref="qvalidator-members.html" title="List of All Member Functions"/>
-    <section ref="qvalidator-h.html" title="Header File"/>
+<section ref="tqvalidator.html" title="TQValidator Class Reference">
+    <keyword ref="tqvalidator.html">TQValidator</keyword>
+    <keyword ref="tqvalidator.html#State">State</keyword>
+    <keyword ref="tqvalidator.html#fixup">fixup</keyword>
+    <keyword ref="tqvalidator.html#validate">validate</keyword>
+    <keyword ref="tqvalidator.html#~TQValidator">~TQValidator</keyword>
+    <section ref="tqvalidator-members.html" title="List of All Member Functions"/>
+    <section ref="tqvalidator-h.html" title="Header File"/>
 </section>
 <section ref="tqvaluelist.html" title="TQValueList Class Reference">
     <keyword ref="tqvaluelist.html">TQValueList</keyword>

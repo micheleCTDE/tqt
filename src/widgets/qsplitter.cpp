@@ -45,7 +45,7 @@
 #include "../kernel/tqlayoutengine_p.h"
 #include "ntqapplication.h"
 #include "tqbitmap.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqmemarray.h"
 #include "tqobjectlist.h"
 #include "tqpainter.h"

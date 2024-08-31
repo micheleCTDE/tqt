@@ -56,7 +56,7 @@
 #include <tqcombobox.h>
 #include <tqdatetime.h>
 #include <tqdom.h>
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 #include <tqfile.h>
 #include <tqheader.h>
 #include <tqiconview.h>

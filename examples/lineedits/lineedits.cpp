@@ -12,7 +12,7 @@
 #include <tqlineedit.h>
 #include <tqcombobox.h>
 #include <tqframe.h>
-#include <ntqvalidator.h>
+#include <tqvalidator.h>
 #include <tqlabel.h>
 #include <tqlayout.h>
 #include <tqhbox.h>

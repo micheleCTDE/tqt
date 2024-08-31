@@ -43,7 +43,7 @@
 #include "tqpopupmenu.h"
 #include "tqlistbox.h"
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqstrlist.h"
 #include "tqpixmap.h"
 #include "tqtimer.h"

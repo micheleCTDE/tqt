@@ -580,7 +580,7 @@
     <include location="global" impldecl="in implementation">tqsimplerichtext.h</include>
     <include location="global" impldecl="in implementation">tqfileinfo.h</include>
     <include location="global" impldecl="in implementation">tqtextstream.h</include>
-    <include location="global" impldecl="in implementation">ntqdockwindow.h</include>
+    <include location="global" impldecl="in implementation">tqdockwindow.h</include>
     <include location="global" impldecl="in implementation">stdlib.h</include>
     <include location="global" impldecl="in implementation">tqmime.h</include>
     <include location="local" impldecl="in implementation">helpwindow.h</include>

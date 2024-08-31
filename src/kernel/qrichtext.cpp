@@ -56,7 +56,7 @@
 #include "tqdragobject.h"
 #include "tqpaintdevicemetrics.h"
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqcursor.h"
 #include "tqptrstack.h"
 #include "tqptrdict.h"

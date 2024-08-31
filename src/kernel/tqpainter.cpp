@@ -232,7 +232,7 @@ typedef TQPtrStack<TQWMatrix> TQWMatrixStack;
     platforms may behave incorrectly with coordinates as small as
     +/-4000.
 
-    \headerfile ntqdrawutil.h
+    \headerfile tqdrawutil.h
 
     \sa TQPaintDevice TQWidget TQPixmap TQPrinter TQPicture
 	\link simple-application.html Application Walkthrough \endlink

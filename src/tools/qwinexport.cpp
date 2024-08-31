@@ -25,5 +25,5 @@
 #include <tqstring.h>
 #include <tqvaluelist.h>
 #include <tqvaluevector.h>
-#include <ntqdockarea.h>
-#include <ntqdockwindow.h>
+#include <tqdockarea.h>
+#include <tqdockwindow.h>

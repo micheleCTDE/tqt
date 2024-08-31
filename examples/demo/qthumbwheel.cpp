@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_THUMBWHEEL
 #include <tqpainter.h>
-#include <ntqdrawutil.h>
+#include <tqdrawutil.h>
 #include <tqpixmap.h>
 #include <math.h>
 

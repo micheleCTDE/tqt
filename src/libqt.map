@@ -9,7 +9,7 @@
   {
 	TQClipboardWatcher::*;
 	TQColorLuminancePicker::*;
-	QErrorMessageTextView::*;
+	TQErrorMessageTextView::*;
 	QETWidget::*;
 	QFDProgress*;
 	TQFileDialogTQFileListView::*;

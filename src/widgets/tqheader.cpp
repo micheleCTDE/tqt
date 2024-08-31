@@ -41,7 +41,7 @@
 #include "tqheader.h"
 #ifndef TQT_NO_HEADER
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqpixmap.h"
 #include "tqbitarray.h"
 #include "tqptrvector.h"

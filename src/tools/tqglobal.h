@@ -808,7 +808,7 @@ class TQString;
 #endif
 
 #ifndef QT_H
-#include "ntqfeatures.h"
+#include "tqfeatures.h"
 #endif /* QT_H */
 
 

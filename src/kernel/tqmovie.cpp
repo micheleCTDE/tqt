@@ -90,7 +90,7 @@
 
     The supported formats are MNG (if TQt is configured with MNG
     support enabled) and GIF (if TQt is configured with GIF support
-    enabled, see ntqgif.h).
+    enabled, see tqgif.h).
 
     If TQt is configured to support GIF reading, we are required to
     state that "The Graphics Interchange Format(c) is the Copyright

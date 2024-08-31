@@ -41,7 +41,7 @@
 #include "tqtoolbutton.h"
 #ifndef TQT_NO_TOOLBUTTON
 
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqpainter.h"
 #include "tqpixmap.h"
 #include "tqwmatrix.h"
@@ -115,7 +115,7 @@ public:
     TQToolButton you can set a popup menu using setPopup(). The default
     delay is 600ms; you can adjust it with setPopupDelay().
 
-    \img qdockwindow.png Toolbar with Toolbuttons \caption A floating
+    \img tqdockwindow.png Toolbar with Toolbuttons \caption A floating
     TQToolbar with TQToolbuttons
 
     \sa TQPushButton TQToolBar TQMainWindow \link guibooks.html#fowler

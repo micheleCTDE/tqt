@@ -48,7 +48,7 @@ configure is used to select the configuration.
 
 The \c ntqconfig.h definition file simply defines macros to disable
 features. Some features are dependent on other features and these
-dependencies are expressed in \c ntqfeatures.h.
+dependencies are expressed in \c tqfeatures.h.
 
 The available options are:
 

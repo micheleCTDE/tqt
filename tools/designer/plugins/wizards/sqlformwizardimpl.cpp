@@ -45,7 +45,7 @@
 #include <tqpushbutton.h>
 #include <tqmultilineedit.h>
 #include <tqlistview.h>
-#include <ntqfeatures.h>
+#include <tqfeatures.h>
 #include <tqradiobutton.h>
 #include <tqspinbox.h>
 #include <limits.h>

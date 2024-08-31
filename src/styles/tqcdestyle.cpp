@@ -43,7 +43,7 @@
 #if !defined(TQT_NO_STYLE_CDE) || defined(QT_PLUGIN)
 
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqbutton.h"
 #include <limits.h>
 

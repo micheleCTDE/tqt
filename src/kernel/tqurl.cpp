@@ -126,13 +126,13 @@ static void slashify( TQString& s, bool allowMultiple = TRUE )
 
     Example:
 
-    <tt>http://doc.trolltech.com/ntqdockarea.html#lines</tt>
+    <tt>http://doc.trolltech.com/tqdockarea.html#lines</tt>
 
     \table
     \header \i Function	    \i Returns
     \row \i \l protocol()   \i "http"
     \row \i \l host()	    \i "doc.trolltech.com"
-    \row \i \l fileName()   \i "ntqdockarea.html"
+    \row \i \l fileName()   \i "tqdockarea.html"
     \row \i \l ref()	    \i "lines"
     \endtable
 

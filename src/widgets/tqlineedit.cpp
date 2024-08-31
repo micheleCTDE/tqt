@@ -47,12 +47,12 @@
 #endif
 
 #include "tqpainter.h"
-#include "ntqdrawutil.h"
+#include "tqdrawutil.h"
 #include "tqfontmetrics.h"
 #include "tqpixmap.h"
 #include "tqclipboard.h"
 #include "ntqapplication.h"
-#include "ntqvalidator.h"
+#include "tqvalidator.h"
 #include "tqdragobject.h"
 #include "tqtimer.h"
 #include "tqpopupmenu.h"

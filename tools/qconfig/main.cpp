@@ -582,7 +582,7 @@ void Main::loadConfig(const TQString& filename)
 	    if ( i )
 		i->setDefined(TRUE);
 	    else
-		tqDebug("The item %s is not used by ntqfeatures.h", token[1].latin1());
+		tqDebug("The item %s is not used by tqfeatures.h", token[1].latin1());
 	}
     } while (!s.atEnd());
 }
@@ -713,18 +713,18 @@ int main(int argc, char** argv)
     TQApplication app(argc,argv);
     Main m;
     TQString qtdir = getenv("TQTDIR");
-    TQString qfeatures = qtdir + "/src/tools/qfeatures.txt";
-    //TQString qfeatures = qtdir + "/include/ntqfeatures.h";
+    TQString tqfeatures = qtdir + "/src/tools/tqfeatures.txt";
+    //TQString tqfeatures = qtdir + "/include/tqfeatures.h";
     TQString qconfig = qtdir + "/include/ntqconfig.h";
     for (int i=1; i<argc; i++) {
 	TQString arg = argv[i];
 	if ( arg == "-f" && i+i<argc ) {
-	    qfeatures = argv[++i];
+	    tqfeatures = argv[++i];
 	} else {
 	    qconfig = argv[i];
 	}
     }
-    m.loadFeatures(qfeatures);
+    m.loadFeatures(tqfeatures);
     m.loadConfig(qconfig);
     m.resize(m.sizeHint()+TQSize(500,300));
     app.setMainWidget(&m);
