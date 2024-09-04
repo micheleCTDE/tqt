@@ -89,7 +89,7 @@ setting and getting \link properties.html object properties\endlink by
 name.
 
 \i the \link TQObject::metaObject() metaObject() \endlink function that
-returns the associated \link QMetaObject meta object \endlink for the
+returns the associated \link TQMetaObject meta object \endlink for the
 class.
 
 \endlist

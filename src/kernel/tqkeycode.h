@@ -42,7 +42,7 @@
 #define TQKEYCODE_H
 
 #ifndef QT_H
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #endif // QT_H
 
 // all key codes are now in the TQt namespace class

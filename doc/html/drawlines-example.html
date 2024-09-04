@@ -70,9 +70,9 @@ public:
    ~ConnectWidget();
 protected:
     void        paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> * );
-    void        mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> *);
-    void        mouseReleaseEvent( <a href="qmouseevent.html">TQMouseEvent</a> *);
-    void        mouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> *);
+    void        mousePressEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *);
+    void        mouseReleaseEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *);
+    void        mouseMoveEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *);
 private:
     <a href="tqpoint.html">TQPoint</a>     *points;                         // point array
     <a href="tqcolor.html">TQColor</a>     *colors;                         // color array
@@ -124,7 +124,7 @@ ConnectWidget::~ConnectWidget()
 // Handles mouse press events for the connect widget.
 //
 
-<a name="x1659"></a>void ConnectWidget::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * )
+<a name="x1659"></a>void ConnectWidget::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> * )
 {
     down = TRUE;
     count = 0;                                  // start recording points
@@ -136,7 +136,7 @@ ConnectWidget::~ConnectWidget()
 // Handles mouse release events for the connect widget.
 //
 
-<a name="x1660"></a>void ConnectWidget::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * )
+<a name="x1660"></a>void ConnectWidget::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> * )
 {
     down = FALSE;                               // done recording points
     <a href="tqwidget.html#update">update</a>();                                   // draw the lines
@@ -147,12 +147,12 @@ ConnectWidget::~ConnectWidget()
 // Handles mouse move events for the connect widget.
 //
 
-<a name="x1658"></a>void ConnectWidget::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+<a name="x1658"></a>void ConnectWidget::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
     if ( down &amp;&amp; count &lt; MAXPOINTS ) {
         <a href="tqpainter.html">TQPainter</a> paint( this );
-<a name="x1654"></a>        points[count++] = e-&gt;<a href="qmouseevent.html#pos">pos</a>();             // add point
-<a name="x1656"></a>        paint.<a href="tqpainter.html#drawPoint">drawPoint</a>( e-&gt;<a href="qmouseevent.html#pos">pos</a>() );            // plot point
+<a name="x1654"></a>        points[count++] = e-&gt;<a href="tqmouseevent.html#pos">pos</a>();             // add point
+<a name="x1656"></a>        paint.<a href="tqpainter.html#drawPoint">drawPoint</a>( e-&gt;<a href="tqmouseevent.html#pos">pos</a>() );            // plot point
     }
 }
 

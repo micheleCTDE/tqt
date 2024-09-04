@@ -40,10 +40,10 @@ kernel {
 		  $$KERNEL_H/tqlayout.h \
 		  $$KERNEL_P/tqlayoutengine_p.h \
 		  $$KERNEL_H/tqtranslator.h \
-		  $$KERNEL_H/ntqmetaobject.h \
+		  $$KERNEL_H/tqmetaobject.h \
 		  $$KERNEL_H/tqmime.h \
 		  $$KERNEL_H/tqmovie.h \
-		  $$KERNEL_H/ntqnamespace.h \
+		  $$KERNEL_H/tqnamespace.h \
 		  $$KERNEL_H/tqnetworkprotocol.h \
 		  $$KERNEL_H/tqobject.h \
  		  $$KERNEL_H/tqobjectcleanuphandler.h \
@@ -61,7 +61,7 @@ kernel {
 		  $$KERNEL_H/tqpixmapcache.h \
 		  $$KERNEL_H/tqpointarray.h \
 		  $$KERNEL_H/tqpoint.h \
-		  $$KERNEL_H/ntqpolygonscanner.h \
+		  $$KERNEL_H/tqpolygonscanner.h \
 		  $$KERNEL_H/tqprinter.h \
 		  $$KERNEL_H/tqprocess.h \
 		  $$KERNEL_H/tqrect.h \
@@ -221,7 +221,7 @@ kernel {
 		  $$KERNEL_CPP/tqlayout.cpp \
 		  $$KERNEL_CPP/tqlayoutengine.cpp \
 		  $$KERNEL_CPP/tqtranslator.cpp \
-		  $$KERNEL_CPP/qmetaobject.cpp \
+		  $$KERNEL_CPP/tqmetaobject.cpp \
 		  $$KERNEL_CPP/tqmime.cpp \
 		  $$KERNEL_CPP/tqmovie.cpp \
 		  $$KERNEL_CPP/tqnetworkprotocol.cpp \
@@ -235,7 +235,7 @@ kernel {
 		  $$KERNEL_CPP/tqpixmapcache.cpp \
 		  $$KERNEL_CPP/tqpointarray.cpp \
 		  $$KERNEL_CPP/tqpoint.cpp \
-		  $$KERNEL_CPP/qpolygonscanner.cpp \
+		  $$KERNEL_CPP/tqpolygonscanner.cpp \
 		  $$KERNEL_CPP/tqprinter.cpp \
 		  $$KERNEL_CPP/tqprocess.cpp \
 		  $$KERNEL_CPP/tqrect.cpp \

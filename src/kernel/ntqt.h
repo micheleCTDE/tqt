@@ -21,7 +21,7 @@
 #include "tqptrcollection.h"
 #include "tqglist.h"
 #include "tqobjectdefs.h"
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #include "tqgarray.h"
 #include "tqmemarray.h"
 #include "tqcstring.h"
@@ -93,7 +93,7 @@
 #include <tqdropsite.h>
 #include "tqgplugin.h"
 #include <tqgrid.h>
-#include "ntqrangecontrol.h"
+#include "tqrangecontrol.h"
 #include "tqbuttongroup.h"
 #include <tqdatetimeedit.h>
 #include "tqgvector.h"
@@ -129,8 +129,8 @@
 #include "tqbitmap.h"
 #include "ntqvariant.h"
 #include "tqsignal.h"
-#include <ntqmessagebox.h>
-#include "ntqmetaobject.h"
+#include <tqmessagebox.h>
+#include "tqmetaobject.h"
 #include "tqheader.h"
 #include <tqmotifplusstyle.h>
 #include <tqcdestyle.h>
@@ -157,9 +157,9 @@
 #include <tqpngio.h>
 #include <tqcursor.h>
 #include <tqerrormessage.h>
-#include <ntqpolygonscanner.h>
+#include <tqpolygonscanner.h>
 #include "tqpopupmenu.h"
-#include <ntqprintdialog.h>
+#include <tqprintdialog.h>
 #include <tqprinter.h>
 #include <tqprocess.h>
 #include "tqprogressbar.h"
@@ -312,7 +312,7 @@
 
 #ifdef TQ_WS_MAC
 #include <qaquastyle.h>
-#include <qmacstyle_mac.h>
+#include <tqmacstyle_mac.h>
 #endif // TQ_WS_MAC
 
 #ifdef TQ_WS_WIN

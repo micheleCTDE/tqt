@@ -23,7 +23,7 @@
 #include <ntqapplication.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqfont.h>
 #include <tqstylefactory.h>
 #include <tqaction.h>

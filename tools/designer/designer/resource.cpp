@@ -65,8 +65,8 @@
 #include <tqlistbox.h>
 #include <tqlistview.h>
 #include <tqmenudata.h>
-#include <ntqmessagebox.h>
-#include <ntqmetaobject.h>
+#include <tqmessagebox.h>
+#include <tqmetaobject.h>
 #include <tqobject.h>
 #include <tqobjectlist.h>
 #include <tqtabbar.h>

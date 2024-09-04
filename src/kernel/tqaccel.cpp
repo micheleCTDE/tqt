@@ -85,7 +85,7 @@
     combined with modifiers (\c SHIFT, \c CTRL, \c ALT or \c
     UNICODE_ACCEL). For example, \c{CTRL + Key_P} could be a shortcut
     for printing a document. The key codes are listed in \c
-    ntqnamespace.h. As an alternative, use \c UNICODE_ACCEL with the
+    tqnamespace.h. As an alternative, use \c UNICODE_ACCEL with the
     unicode code point of the character. For example, \c{UNICODE_ACCEL
     + 'A'} gives the same accelerator as \c Key_A.
 

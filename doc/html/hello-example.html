@@ -61,7 +61,7 @@ public:
 signals:
     void clicked();
 protected:
-    void mouseReleaseEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
+    void mouseReleaseEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
     void paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> * );
 private slots:
     void animate();
@@ -125,9 +125,9 @@ void <a name="f474"></a>Hello::animate()
   the widget.
 */
 
-<a name="x1641"></a>void Hello::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+<a name="x1641"></a>void Hello::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
-    if ( <a href="tqwidget.html#rect">rect</a>().contains( e-&gt;<a href="qmouseevent.html#pos">pos</a>() ) )
+    if ( <a href="tqwidget.html#rect">rect</a>().contains( e-&gt;<a href="tqmouseevent.html#pos">pos</a>() ) )
         emit clicked();
 }
 

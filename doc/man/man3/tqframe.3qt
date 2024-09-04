@@ -108,7 +108,7 @@ Inherited by TQGroupBox, TQScrollView, TQDockWindow, TQGrid, TQHBox, TQLabel, TQ
 .BI "virtual void \fBpaintEvent\fR ( TQPaintEvent * event )"
 .br
 .ti -1c
-.BI "virtual void \fBresizeEvent\fR ( QResizeEvent * e )"
+.BI "virtual void \fBresizeEvent\fR ( TQResizeEvent * e )"
 .br
 .ti -1c
 .BI "virtual void \fBdrawFrame\fR ( TQPainter * p )"
@@ -274,7 +274,7 @@ Examples:
 .)l life/life.cpp and qfd/fontdisplayer.cpp.
 .PP
 Reimplemented from TQWidget.
-.SH "void TQFrame::resizeEvent ( QResizeEvent * e )\fC [virtual protected]\fR"
+.SH "void TQFrame::resizeEvent ( TQResizeEvent * e )\fC [virtual protected]\fR"
 Processes the resize event \fIe\fR.
 .PP
 Adjusts the frame rectangle for the resized widget. The frame rectangle is elastic, and the surrounding area is static.

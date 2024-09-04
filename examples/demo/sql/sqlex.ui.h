@@ -6,7 +6,7 @@
 ** a constructor, and a destroy() slot in place of a destructor.
 *****************************************************************************/
 #include <tqsqldriver.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqsqldatabase.h>
 #include <tqlineedit.h>
 #include <tqcombobox.h>

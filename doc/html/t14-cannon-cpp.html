@@ -161,20 +161,20 @@ void <a name="f128"></a>CannonField::moveShot()
 }
 
 
-void CannonField::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+void CannonField::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
-    if ( e-&gt;<a href="qmouseevent.html#button">button</a>() != LeftButton )
+    if ( e-&gt;<a href="tqmouseevent.html#button">button</a>() != LeftButton )
         return;
-    if ( barrelHit( e-&gt;<a href="qmouseevent.html#pos">pos</a>() ) )
+    if ( barrelHit( e-&gt;<a href="tqmouseevent.html#pos">pos</a>() ) )
         barrelPressed = TRUE;
 }
 
 
-void CannonField::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+void CannonField::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
     if ( !barrelPressed )
         return;
-    <a href="tqpoint.html">TQPoint</a> pnt = e-&gt;<a href="qmouseevent.html#pos">pos</a>();
+    <a href="tqpoint.html">TQPoint</a> pnt = e-&gt;<a href="tqmouseevent.html#pos">pos</a>();
     if ( pnt.<a href="tqpoint.html#x">x</a>() &lt;= 0 )
         pnt.<a href="tqpoint.html#setX">setX</a>( 1 );
     if ( pnt.<a href="tqpoint.html#y">y</a>() &gt;= <a href="tqwidget.html#height">height</a>() )
@@ -184,9 +184,9 @@ void CannonField::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a 
 }
 
 
-void CannonField::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+void CannonField::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
-    if ( e-&gt;<a href="qmouseevent.html#button">button</a>() == LeftButton )
+    if ( e-&gt;<a href="tqmouseevent.html#button">button</a>() == LeftButton )
         barrelPressed = FALSE;
 }
 

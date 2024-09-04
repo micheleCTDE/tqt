@@ -53,7 +53,7 @@ The Movies example displays MNG and animated GIF files using the <a href="tqmovi
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
-#include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
+#include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqmovie-h.html">tqmovie.h</a>&gt;
 #include &lt;<a href="tqvbox-h.html">tqvbox.h</a>&gt;
 
@@ -227,7 +227,7 @@ private slots:
         if (status &lt; 0) {
             <a href="tqstring.html">TQString</a> msg;
             msg.<a href="tqstring.html#sprintf">sprintf</a>("Could not play movie \"%s\"", (const char*)filename);
-            TQMessageBox::<a href="ntqmessagebox.html#warning">warning</a>(this, "movies", msg);
+            TQMessageBox::<a href="tqmessagebox.html#warning">warning</a>(this, "movies", msg);
             <a href="tqwidget.html#parentWidget">parentWidget</a>()-&gt;close();
         } else if (status == TQMovie::Paused || status == TQMovie::EndOfMovie) {
             <a href="tqwidget.html#repaint">repaint</a>(); // Ensure status text is displayed

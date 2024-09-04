@@ -46,9 +46,9 @@
 #include <tqcombobox.h>
 #include <tqspinbox.h>
 #include <tqlabel.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqfiledialog.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqtimer.h>
 #include <ntqapplication.h>
 #include <tqlistview.h>

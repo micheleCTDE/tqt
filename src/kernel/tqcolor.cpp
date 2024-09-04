@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqcolor.h"
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #include "tqdatastream.h"
 
 #include <stdio.h>

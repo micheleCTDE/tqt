@@ -68,9 +68,9 @@ public slots:
 
 protected:
     virtual void paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> * );
-    virtual void mouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
-    virtual void mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
-    virtual void resizeEvent( <a href="qresizeevent.html">TQResizeEvent</a> * );
+    virtual void mouseMoveEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
+    virtual void mousePressEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
+    virtual void resizeEvent( <a href="tqresizeevent.html">TQResizeEvent</a> * );
     void         mouseHandle( const <a href="tqpoint.html">TQPoint</a> &amp;pos );
 
 private:
@@ -152,10 +152,10 @@ void <a name="f518"></a>LifeWidget::clear()
 // this is not in general TRUE, but in practice it's good enough for
 // this program
 
-<a name="x1889"></a>void LifeWidget::<a href="tqframe.html#resizeEvent">resizeEvent</a>( <a href="qresizeevent.html">TQResizeEvent</a> * e )
+<a name="x1889"></a>void LifeWidget::<a href="tqframe.html#resizeEvent">resizeEvent</a>( <a href="tqresizeevent.html">TQResizeEvent</a> * e )
 {
-<a name="x1895"></a>    maxi = (e-&gt;<a href="qresizeevent.html#size">size</a>().width()  - 2 * BORDER) / SCALE;
-    maxj = (e-&gt;<a href="qresizeevent.html#size">size</a>().height() - 2 * BORDER) / SCALE;
+<a name="x1895"></a>    maxi = (e-&gt;<a href="tqresizeevent.html#size">size</a>().width()  - 2 * BORDER) / SCALE;
+    maxj = (e-&gt;<a href="tqresizeevent.html#size">size</a>().height() - 2 * BORDER) / SCALE;
 }
 
 
@@ -176,16 +176,16 @@ void <a name="f520"></a>LifeWidget::mouseHandle( const <a href="tqpoint.html">TQ
 }
 
 
-<a name="x1896"></a>void LifeWidget::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+<a name="x1896"></a>void LifeWidget::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
-<a name="x1891"></a>    mouseHandle( e-&gt;<a href="qmouseevent.html#pos">pos</a>() );
+<a name="x1891"></a>    mouseHandle( e-&gt;<a href="tqmouseevent.html#pos">pos</a>() );
 }
 
 
-<a name="x1897"></a>void LifeWidget::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+<a name="x1897"></a>void LifeWidget::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
-<a name="x1890"></a>    if ( e-&gt;<a href="qmouseevent.html#button">button</a>() == TQMouseEvent::LeftButton )
-        mouseHandle( e-&gt;<a href="qmouseevent.html#pos">pos</a>() );
+<a name="x1890"></a>    if ( e-&gt;<a href="tqmouseevent.html#button">button</a>() == TQMouseEvent::LeftButton )
+        mouseHandle( e-&gt;<a href="tqmouseevent.html#pos">pos</a>() );
 }
 
 

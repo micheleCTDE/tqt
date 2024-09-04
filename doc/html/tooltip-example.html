@@ -75,8 +75,8 @@ public:
 
 protected:
     void paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> * );
-    void mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
-    void resizeEvent( <a href="qresizeevent.html">TQResizeEvent</a> * );
+    void mousePressEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
+    void resizeEvent( <a href="tqresizeevent.html">TQResizeEvent</a> * );
 
 private:
     <a href="tqrect.html">TQRect</a> randomRect();
@@ -170,17 +170,17 @@ void TellMe::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpaint
 }
 
 
-<a name="x452"></a>void TellMe::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * e )
+<a name="x452"></a>void TellMe::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> * e )
 {
-<a name="x443"></a>    if ( r1.contains( e-&gt;<a href="qmouseevent.html#pos">pos</a>() ) )
+<a name="x443"></a>    if ( r1.contains( e-&gt;<a href="tqmouseevent.html#pos">pos</a>() ) )
         r1 = randomRect();
-    if ( r2.contains( e-&gt;<a href="qmouseevent.html#pos">pos</a>() ) )
+    if ( r2.contains( e-&gt;<a href="tqmouseevent.html#pos">pos</a>() ) )
         r2 = randomRect();
     <a href="tqwidget.html#repaint">repaint</a>();
 }
 
 
-<a name="x454"></a>void TellMe::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="qresizeevent.html">TQResizeEvent</a> * )
+<a name="x454"></a>void TellMe::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="tqresizeevent.html">TQResizeEvent</a> * )
 {
     if ( !rect().contains( r1 ) )
          r1 = randomRect();

@@ -76,12 +76,12 @@ function calls are equivalent:
 <p> Equivalent, that is, except that the first is faster, and provides
 much better diagnostics at compile time. When practical, the first is
 better. However, since you can get a list of all available properties
-for any TQObject through its <a href="ntqmetaobject.html">TQMetaObject</a>, <a href="tqobject.html#setProperty">TQObject::setProperty</a>()
+for any TQObject through its <a href="tqmetaobject.html">TQMetaObject</a>, <a href="tqobject.html#setProperty">TQObject::setProperty</a>()
 can give you control over classes that weren't available at compile
 time.
-<p> As well as <a href="tqobject.html#setProperty">TQObject::setProperty</a>(), there is a corresponding <a href="tqobject.html#property">TQObject::property</a>() function. <a href="ntqmetaobject.html#propertyNames">TQMetaObject::propertyNames</a>() returns
-the names of all available properties. <a href="ntqmetaobject.html#property">TQMetaObject::property</a>()
-returns the property data for a named property: a <a href="qmetaproperty.html">TQMetaProperty</a>
+<p> As well as <a href="tqobject.html#setProperty">TQObject::setProperty</a>(), there is a corresponding <a href="tqobject.html#property">TQObject::property</a>() function. <a href="tqmetaobject.html#propertyNames">TQMetaObject::propertyNames</a>() returns
+the names of all available properties. <a href="tqmetaobject.html#property">TQMetaObject::property</a>()
+returns the property data for a named property: a <a href="tqmetaproperty.html">TQMetaProperty</a>
 object.
 <p> Here's a simple example that shows the most important property
 functions in use:
@@ -173,7 +173,7 @@ meta object, for example:
 </pre>
  
 <p> Like other meta data, class information is accessible at runtime
-through the meta object, see <a href="ntqmetaobject.html#classInfo">TQMetaObject::classInfo</a>() for details.
+through the meta object, see <a href="tqmetaobject.html#classInfo">TQMetaObject::classInfo</a>() for details.
 <p> <a name="override"></a>
 <h2> TQ_OVERRIDE
 </h2>

@@ -31,10 +31,10 @@ Inherits TQWidget.
 .BI "virtual void \fBpaintEvent\fR ( TQPaintEvent * e )"
 .br
 .ti -1c
-.BI "virtual void \fBmousePressEvent\fR ( QMouseEvent * e )"
+.BI "virtual void \fBmousePressEvent\fR ( TQMouseEvent * e )"
 .br
 .ti -1c
-.BI "virtual void \fBmouseMoveEvent\fR ( QMouseEvent * e )"
+.BI "virtual void \fBmouseMoveEvent\fR ( TQMouseEvent * e )"
 .br
 .in -1c
 .SH DESCRIPTION
@@ -57,11 +57,11 @@ See also TQStatusBar, Widget Appearance and Style, Main Window and Related Class
 Constructs a resize corner called \fIname\fR, as a child widget of \fIparent\fR.
 .SH "TQSizeGrip::~TQSizeGrip ()"
 Destroys the size grip.
-.SH "void TQSizeGrip::mouseMoveEvent ( QMouseEvent * e )\fC [virtual protected]\fR"
+.SH "void TQSizeGrip::mouseMoveEvent ( TQMouseEvent * e )\fC [virtual protected]\fR"
 Resizes the top-level widget containing this widget. The event is in \fIe\fR.
 .PP
 Reimplemented from TQWidget.
-.SH "void TQSizeGrip::mousePressEvent ( QMouseEvent * e )\fC [virtual protected]\fR"
+.SH "void TQSizeGrip::mousePressEvent ( TQMouseEvent * e )\fC [virtual protected]\fR"
 Primes the resize operation. The event is in \fIe\fR.
 .PP
 Reimplemented from TQWidget.

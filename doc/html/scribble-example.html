@@ -88,10 +88,10 @@ public:
     void clearScreen();
 
 protected:
-    void mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> *e );
-    void mouseReleaseEvent( <a href="qmouseevent.html">TQMouseEvent</a> *e );
-    void mouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> *e );
-    void resizeEvent( <a href="qresizeevent.html">TQResizeEvent</a> *e );
+    void mousePressEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *e );
+    void mouseReleaseEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *e );
+    void mouseMoveEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *e );
+    void resizeEvent( <a href="tqresizeevent.html">TQResizeEvent</a> *e );
     void paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> *e );
 
     <a href="tqpen.html">TQPen</a> pen;
@@ -185,18 +185,18 @@ void <a name="f340"></a>Canvas::clearScreen()
     <a href="tqwidget.html#repaint">repaint</a>( FALSE );
 }
 
-<a name="x949"></a>void Canvas::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+<a name="x949"></a>void Canvas::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
     mousePressed = TRUE;
-    polyline[2] = polyline[1] = polyline[0] = e-&gt;<a href="qmouseevent.html#pos">pos</a>();
+    polyline[2] = polyline[1] = polyline[0] = e-&gt;<a href="tqmouseevent.html#pos">pos</a>();
 }
 
-<a name="x950"></a>void Canvas::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * )
+<a name="x950"></a>void Canvas::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> * )
 {
     mousePressed = FALSE;
 }
 
-<a name="x948"></a>void Canvas::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+<a name="x948"></a>void Canvas::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
     if ( mousePressed ) {
         <a href="tqpainter.html">TQPainter</a> painter;
@@ -204,7 +204,7 @@ void <a name="f340"></a>Canvas::clearScreen()
         painter.<a href="tqpainter.html#setPen">setPen</a>( pen );
         polyline[2] = polyline[1];
         polyline[1] = polyline[0];
-        polyline[0] = e-&gt;<a href="qmouseevent.html#pos">pos</a>();
+        polyline[0] = e-&gt;<a href="tqmouseevent.html#pos">pos</a>();
 <a name="x917"></a>        painter.<a href="tqpainter.html#drawPolyline">drawPolyline</a>( polyline );
 <a name="x918"></a>        painter.<a href="tqpainter.html#end">end</a>();
 
@@ -219,7 +219,7 @@ void <a name="f340"></a>Canvas::clearScreen()
     }
 }
 
-<a name="x952"></a>void Canvas::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="qresizeevent.html">TQResizeEvent</a> *e )
+<a name="x952"></a>void Canvas::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="tqresizeevent.html">TQResizeEvent</a> *e )
 {
     TQWidget::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( e );
 

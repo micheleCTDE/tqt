@@ -12,7 +12,7 @@
 #include <tqpicture.h>
 #include <tqpixmap.h>
 #include <tqwidget.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqfile.h>
 #include <ctype.h>
 

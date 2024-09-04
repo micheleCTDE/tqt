@@ -35,7 +35,7 @@
 #include <tqtextstream.h>
 #include <tqvaluelist.h>
 #include <tqstrlist.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <ntqapplication.h>
 
 // STEP1: Include header files of the widgets for which a description

@@ -41,7 +41,7 @@
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 
 #include "tqptrdict.h"
-#include "ntqmetaobject.h"
+#include "tqmetaobject.h"
 #include <private/qpluginmanager_p.h>
 #include "ntqapplication.h"
 #include <stdlib.h>

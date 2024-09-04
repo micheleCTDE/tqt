@@ -38,7 +38,7 @@
 #include <tqlistview.h>
 #include <tqhbox.h>
 #include <tqlabel.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <tqtoolbutton.h>

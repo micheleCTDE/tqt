@@ -41,7 +41,7 @@
 #include "../interfaces/languageinterface.h"
 #include "resource.h"
 #include "workspace.h"
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqfile.h>
 #include <tqstatusbar.h>
 #include "propertyeditor.h"

@@ -50,7 +50,7 @@
 #include <tqfeatures.h>
 #include <tqtextcodec.h>
 #include <tqdom.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <ntqapplication.h>
 #include "mainwindow.h"
 #include <tqworkspace.h>

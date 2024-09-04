@@ -61,7 +61,7 @@ public:
 
 protected:                                      // event handlers
     void        timerEvent( <a href="tqtimerevent.html">TQTimerEvent</a> * );
-    void        mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
+    void        mousePressEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
 
 private slots:                                  // internal slots
     void        stopDate();
@@ -131,9 +131,9 @@ private:                                        // internal data
 // Enters date mode when the left mouse button is pressed.
 //
 
-void DigitalClock::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+void DigitalClock::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
-<a name="x1101"></a>    if ( e-&gt;<a href="qmouseevent.html#button">button</a>() == TQMouseEvent::LeftButton )               // left button pressed
+<a name="x1101"></a>    if ( e-&gt;<a href="tqmouseevent.html#button">button</a>() == TQMouseEvent::LeftButton )               // left button pressed
         showDate();
 }
 

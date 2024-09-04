@@ -57,7 +57,7 @@
 #include <tqheader.h>
 #include <tqlineedit.h>
 #include <tqstrlist.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <tqcombobox.h>
 #include <tqpushbutton.h>
 #include <tqhbox.h>

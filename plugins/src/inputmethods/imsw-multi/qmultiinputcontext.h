@@ -45,7 +45,7 @@
 
 #ifndef TQT_NO_IM
 
-#include <ntqnamespace.h>
+#include <tqnamespace.h>
 #include <tqwidget.h>
 #include <tqinputcontext.h>
 #include <tqguardedptr.h>

@@ -45,7 +45,7 @@
 #include "tqpaintdevice.h"
 #include "tqcolor.h" // char*->TQColor conversion
 #include "tqstring.h" // char*->TQString conversion
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #endif // QT_H
 
 class TQPixmapPrivate;

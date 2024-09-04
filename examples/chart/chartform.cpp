@@ -11,7 +11,7 @@
 #include <tqfont.h>
 #include <tqfontdialog.h>
 #include <tqmenubar.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpixmap.h>
 #include <tqpopupmenu.h>
 #include <tqprinter.h>

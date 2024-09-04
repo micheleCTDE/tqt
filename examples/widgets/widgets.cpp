@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpixmap.h>
 #include <tqlayout.h>
 #include <ntqapplication.h>
@@ -46,7 +46,7 @@
 #include <tqtextbrowser.h>
 #include <tqfiledialog.h>
 #include <tqaccel.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <tqpainter.h>
 
 #include "widgets.h"

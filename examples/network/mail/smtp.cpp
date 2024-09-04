@@ -14,7 +14,7 @@
 #include <tqdns.h>
 #include <tqtimer.h>
 #include <ntqapplication.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqregexp.h>
 
 

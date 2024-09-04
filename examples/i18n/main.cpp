@@ -10,7 +10,7 @@
 #include <ntqapplication.h>
 #include <tqtranslator.h>
 #include <tqfileinfo.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqcheckbox.h>
 #include <tqvbox.h>
 #include <tqlayout.h>

@@ -46,7 +46,7 @@
 #include <tqtoolbutton.h>
 #include <ntqapplication.h>
 #include <tqaction.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 
 ToolBarItem::ToolBarItem( TQWidget *parent, TQWidget *toolBar,
 			  const TQString &label, const TQString &tagstr,

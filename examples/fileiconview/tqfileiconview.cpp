@@ -14,7 +14,7 @@
 #include <tqmime.h>
 #include <tqstrlist.h>
 #include <tqdragobject.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqevent.h>
 #include <tqpopupmenu.h>
 #include <tqcursor.h>

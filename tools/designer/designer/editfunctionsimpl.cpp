@@ -44,7 +44,7 @@
 #include <tqlineedit.h>
 #include <tqcombobox.h>
 #include <tqstrlist.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqlayout.h>
 #include <tqlabel.h>
 #include <tqgroupbox.h>

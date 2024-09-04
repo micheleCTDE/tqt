@@ -67,10 +67,10 @@ public:
     bool        loadImage( const <a href="tqstring.html">TQString</a>&amp; );
 protected:
     void        paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> * );
-    void        resizeEvent( <a href="qresizeevent.html">TQResizeEvent</a> * );
-    void        mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
-    void        mouseReleaseEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
-    void        mouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
+    void        resizeEvent( <a href="tqresizeevent.html">TQResizeEvent</a> * );
+    void        mousePressEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
+    void        mouseReleaseEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
+    void        mouseMoveEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
 
 private:
     void        scale();
@@ -78,7 +78,7 @@ private:
     bool        smooth() const;
     bool        useColorContext() const;
     int         alloc_context;
-    bool        convertEvent( <a href="qmouseevent.html">TQMouseEvent</a>* e, int&amp; x, int&amp; y );
+    bool        convertEvent( <a href="tqmouseevent.html">TQMouseEvent</a>* e, int&amp; x, int&amp; y );
     <a href="tqstring.html">TQString</a>     filename;
     <a href="tqimage.html">TQImage</a>      image;                  // the loaded image
     <a href="tqpixmap.html">TQPixmap</a>     pm;                     // the converted pixmap
@@ -149,7 +149,7 @@ private slots:
 #include "imagetexteditor.h"
 #include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
-#include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
+#include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
@@ -430,7 +430,7 @@ void <a name="f409"></a>ImageViewer::saveImage( int item )
                                         this, filename);
     if ( !savefilename.<a href="tqstring.html#isEmpty">isEmpty</a>() )
         if ( !image.save( savefilename, fmt ) )
-<a name="x1333"></a>            TQMessageBox::<a href="ntqmessagebox.html#warning">warning</a>( this, "Save failed", "Error saving file" );
+<a name="x1333"></a>            TQMessageBox::<a href="tqmessagebox.html#warning">warning</a>( this, "Save failed", "Error saving file" );
 }
 
 /*
@@ -443,7 +443,7 @@ void <a name="f410"></a>ImageViewer::savePixmap( int item )
                                         TQString::null, this, filename);
     if ( !savefilename.<a href="tqstring.html#isEmpty">isEmpty</a>() )
         if ( !pmScaled.save( savefilename, fmt ) )
-            TQMessageBox::<a href="ntqmessagebox.html#warning">warning</a>( this, "Save failed", "Error saving file" );
+            TQMessageBox::<a href="tqmessagebox.html#warning">warning</a>( this, "Save failed", "Error saving file" );
 }
 
 
@@ -595,7 +595,7 @@ void <a name="f417"></a>ImageViewer::scale()
   scale() to fit the pixmap to the new widget size.
 */
 
-<a name="x1353"></a>void ImageViewer::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="qresizeevent.html">TQResizeEvent</a> * )
+<a name="x1353"></a>void ImageViewer::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="tqresizeevent.html">TQResizeEvent</a> * )
 {
 <a name="x1355"></a>    status-&gt;<a href="tqwidget.html#setGeometry">setGeometry</a>(0, height() - status-&gt;<a href="tqwidget.html#height">height</a>(),
                         <a href="tqwidget.html#width">width</a>(), status-&gt;<a href="tqwidget.html#height">height</a>());
@@ -613,12 +613,12 @@ void <a name="f417"></a>ImageViewer::scale()
         <a href="tqwidget.html#erase">erase</a>();
 }
 
-bool <a name="f418"></a>ImageViewer::convertEvent( <a href="qmouseevent.html">TQMouseEvent</a>* e, int&amp; x, int&amp; y)
+bool <a name="f418"></a>ImageViewer::convertEvent( <a href="tqmouseevent.html">TQMouseEvent</a>* e, int&amp; x, int&amp; y)
 {
     if ( pm.size() != TQSize( 0, 0 ) ) {
         int h = <a href="tqwidget.html#height">height</a>() - menubar-&gt;<a href="tqmenubar.html#heightForWidth">heightForWidth</a>( <a href="tqwidget.html#width">width</a>() ) - status-&gt;<a href="tqwidget.html#height">height</a>();
-<a name="x1335"></a>        int nx = e-&gt;<a href="qmouseevent.html#x">x</a>() * image.width() / width();
-<a name="x1336"></a>        int ny = (e-&gt;<a href="qmouseevent.html#y">y</a>()-menubar-&gt;<a href="tqmenubar.html#heightForWidth">heightForWidth</a>( <a href="tqwidget.html#width">width</a>() )) * image.height() / h;
+<a name="x1335"></a>        int nx = e-&gt;<a href="tqmouseevent.html#x">x</a>() * image.width() / width();
+<a name="x1336"></a>        int ny = (e-&gt;<a href="tqmouseevent.html#y">y</a>()-menubar-&gt;<a href="tqmenubar.html#heightForWidth">heightForWidth</a>( <a href="tqwidget.html#width">width</a>() )) * image.height() / h;
         if (nx != x || ny != y ) {
             x = nx;
             y = ny;
@@ -629,12 +629,12 @@ bool <a name="f418"></a>ImageViewer::convertEvent( <a href="qmouseevent.html">TQ
     return FALSE;
 }
 
-void ImageViewer::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+void ImageViewer::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
     may_be_other = convertEvent(e, clickx, clicky);
 }
 
-<a name="x1350"></a>void ImageViewer::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * )
+<a name="x1350"></a>void ImageViewer::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> * )
 {
     if ( may_be_other )
         other = this;
@@ -643,11 +643,11 @@ void ImageViewer::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <
 /*
   Record the pixel position of interest.
 */
-void ImageViewer::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+void ImageViewer::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
     if (convertEvent(e,pickx,picky)) {
         updateStatus();
-<a name="x1334"></a>        if ((e-&gt;<a href="qmouseevent.html#state">state</a>()&amp;LeftButton)) {
+<a name="x1334"></a>        if ((e-&gt;<a href="tqmouseevent.html#state">state</a>()&amp;LeftButton)) {
             may_be_other = FALSE;
             if ( clickx &gt;= 0 &amp;&amp; other) {
                 copyFrom(other);
@@ -687,7 +687,7 @@ void <a name="f419"></a>ImageViewer::giveHelp()
 <a name="x1321"></a>        helptext += TQImage::<a href="tqimage.html#inputFormatList">inputFormatList</a>().join(", ");
         helptext += "&lt;/blockquote&gt;";
 
-        helpmsg = new <a href="ntqmessagebox.html">TQMessageBox</a>( "Help", helptext,
+        helpmsg = new <a href="tqmessagebox.html">TQMessageBox</a>( "Help", helptext,
             TQMessageBox::Information, TQMessageBox::Ok, 0, 0, 0, 0, FALSE );
     }
 <a name="x1317"></a>    helpmsg-&gt;<a href="tqdialog.html#show">show</a>();

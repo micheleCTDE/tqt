@@ -219,7 +219,7 @@ The available options are:
      \i Text input dialog (\l TQInputDialog)
      \i TQT_NO_DIALOGS
 \row \i TQT_NO_MESSAGEBOX
-     \i Message/prompting dialog (\l QMessageBox)
+     \i Message/prompting dialog (\l TQMessageBox)
      \i TQT_NO_DIALOGS
 \row \i TQT_NO_PROGRESSDIALOG
      \i Long-computation progress dialog (\l TQProgressDialog)

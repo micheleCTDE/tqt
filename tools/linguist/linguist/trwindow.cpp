@@ -60,7 +60,7 @@
 #include <tqlabel.h>
 #include <tqlayout.h>
 #include <tqmenubar.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpopupmenu.h>
 #include <tqregexp.h>
 #include <tqsettings.h>

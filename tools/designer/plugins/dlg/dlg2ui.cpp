@@ -37,7 +37,7 @@
 #include "dlg2ui.h"
 #include <tqfile.h>
 #include <tqframe.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqregexp.h>
 #include <tqtextstream.h>
 

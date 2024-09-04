@@ -4361,17 +4361,17 @@
     <section ref="tqmacmime-members.html" title="List of All Member Functions"/>
     <section ref="tqmime-h.html" title="Header File"/>
 </section>
-<section ref="qmacstyle.html" title="QMacStyle Class Reference">
-    <keyword ref="qmacstyle.html">QMacStyle</keyword>
-    <keyword ref="qmacstyle.html#FocusRectPolicy">FocusRectPolicy</keyword>
-    <keyword ref="qmacstyle.html#WidgetSizePolicy">WidgetSizePolicy</keyword>
-    <keyword ref="qmacstyle.html#focusRectPolicy">focusRectPolicy</keyword>
-    <keyword ref="qmacstyle.html#setFocusRectPolicy">setFocusRectPolicy</keyword>
-    <keyword ref="qmacstyle.html#setWidgetSizePolicy">setWidgetSizePolicy</keyword>
-    <keyword ref="qmacstyle.html#widgetSizePolicy">widgetSizePolicy</keyword>
-    <keyword ref="qmacstyle.html#~QMacStyle">~QMacStyle</keyword>
-    <section ref="qmacstyle-members.html" title="List of All Member Functions"/>
-    <section ref="qmacstyle_mac-h.html" title="Header File"/>
+<section ref="tqmacstyle.html" title="TQMacStyle Class Reference">
+    <keyword ref="tqmacstyle.html">TQMacStyle</keyword>
+    <keyword ref="tqmacstyle.html#FocusRectPolicy">FocusRectPolicy</keyword>
+    <keyword ref="tqmacstyle.html#WidgetSizePolicy">WidgetSizePolicy</keyword>
+    <keyword ref="tqmacstyle.html#focusRectPolicy">focusRectPolicy</keyword>
+    <keyword ref="tqmacstyle.html#setFocusRectPolicy">setFocusRectPolicy</keyword>
+    <keyword ref="tqmacstyle.html#setWidgetSizePolicy">setWidgetSizePolicy</keyword>
+    <keyword ref="tqmacstyle.html#widgetSizePolicy">widgetSizePolicy</keyword>
+    <keyword ref="tqmacstyle.html#~TQMacStyle">~TQMacStyle</keyword>
+    <section ref="tqmacstyle-members.html" title="List of All Member Functions"/>
+    <section ref="tqmacstyle_mac-h.html" title="Header File"/>
 </section>
 <section ref="tqmainwindow.html" title="TQMainWindow Class Reference">
     <keyword ref="tqmainwindow.html">TQMainWindow</keyword>
@@ -4603,72 +4603,72 @@
     <section ref="tqmenudata-members.html" title="List of All Member Functions"/>
     <section ref="tqmenudata-h.html" title="Header File"/>
 </section>
-<section ref="ntqmessagebox.html" title="QMessageBox Class Reference">
-    <keyword ref="ntqmessagebox.html">QMessageBox</keyword>
-    <keyword ref="ntqmessagebox.html#Icon">Icon</keyword>
-    <keyword ref="ntqmessagebox.html#about">about</keyword>
-    <keyword ref="ntqmessagebox.html#aboutTQt">aboutTQt</keyword>
-    <keyword ref="ntqmessagebox.html#adjustSize">adjustSize</keyword>
-    <keyword ref="ntqmessagebox.html#buttonText">buttonText</keyword>
-    <keyword ref="ntqmessagebox.html#critical">critical</keyword>
-    <keyword ref="ntqmessagebox.html#icon">icon</keyword>
-    <keyword ref="ntqmessagebox.html#icon-prop">icon</keyword>
-    <keyword ref="ntqmessagebox.html#iconPixmap">iconPixmap</keyword>
-    <keyword ref="ntqmessagebox.html#iconPixmap-prop">iconPixmap</keyword>
-    <keyword ref="ntqmessagebox.html#information">information</keyword>
-    <keyword ref="ntqmessagebox.html#question">question</keyword>
-    <keyword ref="ntqmessagebox.html#setButtonText">setButtonText</keyword>
-    <keyword ref="ntqmessagebox.html#setIcon">setIcon</keyword>
-    <keyword ref="ntqmessagebox.html#setIconPixmap">setIconPixmap</keyword>
-    <keyword ref="ntqmessagebox.html#setText">setText</keyword>
-    <keyword ref="ntqmessagebox.html#setTextFormat">setTextFormat</keyword>
-    <keyword ref="ntqmessagebox.html#standardIcon">standardIcon</keyword>
-    <keyword ref="ntqmessagebox.html#text">text</keyword>
-    <keyword ref="ntqmessagebox.html#text-prop">text</keyword>
-    <keyword ref="ntqmessagebox.html#textFormat">textFormat</keyword>
-    <keyword ref="ntqmessagebox.html#textFormat-prop">textFormat</keyword>
-    <keyword ref="ntqmessagebox.html#warning">warning</keyword>
-    <keyword ref="ntqmessagebox.html#~QMessageBox">~QMessageBox</keyword>
-    <section ref="qmessagebox-members.html" title="List of All Member Functions"/>
-    <section ref="qmessagebox-h.html" title="Header File"/>
+<section ref="tqmessagebox.html" title="TQMessageBox Class Reference">
+    <keyword ref="tqmessagebox.html">TQMessageBox</keyword>
+    <keyword ref="tqmessagebox.html#Icon">Icon</keyword>
+    <keyword ref="tqmessagebox.html#about">about</keyword>
+    <keyword ref="tqmessagebox.html#aboutTQt">aboutTQt</keyword>
+    <keyword ref="tqmessagebox.html#adjustSize">adjustSize</keyword>
+    <keyword ref="tqmessagebox.html#buttonText">buttonText</keyword>
+    <keyword ref="tqmessagebox.html#critical">critical</keyword>
+    <keyword ref="tqmessagebox.html#icon">icon</keyword>
+    <keyword ref="tqmessagebox.html#icon-prop">icon</keyword>
+    <keyword ref="tqmessagebox.html#iconPixmap">iconPixmap</keyword>
+    <keyword ref="tqmessagebox.html#iconPixmap-prop">iconPixmap</keyword>
+    <keyword ref="tqmessagebox.html#information">information</keyword>
+    <keyword ref="tqmessagebox.html#question">question</keyword>
+    <keyword ref="tqmessagebox.html#setButtonText">setButtonText</keyword>
+    <keyword ref="tqmessagebox.html#setIcon">setIcon</keyword>
+    <keyword ref="tqmessagebox.html#setIconPixmap">setIconPixmap</keyword>
+    <keyword ref="tqmessagebox.html#setText">setText</keyword>
+    <keyword ref="tqmessagebox.html#setTextFormat">setTextFormat</keyword>
+    <keyword ref="tqmessagebox.html#standardIcon">standardIcon</keyword>
+    <keyword ref="tqmessagebox.html#text">text</keyword>
+    <keyword ref="tqmessagebox.html#text-prop">text</keyword>
+    <keyword ref="tqmessagebox.html#textFormat">textFormat</keyword>
+    <keyword ref="tqmessagebox.html#textFormat-prop">textFormat</keyword>
+    <keyword ref="tqmessagebox.html#warning">warning</keyword>
+    <keyword ref="tqmessagebox.html#~TQMessageBox">~TQMessageBox</keyword>
+    <section ref="tqmessagebox-members.html" title="List of All Member Functions"/>
+    <section ref="tqmessagebox-h.html" title="Header File"/>
 </section>
-<section ref="ntqmetaobject.html" title="QMetaObject Class Reference">
-    <keyword ref="ntqmetaobject.html">QMetaObject</keyword>
-    <keyword ref="ntqmetaobject.html#classInfo">classInfo</keyword>
-    <keyword ref="ntqmetaobject.html#className">className</keyword>
-    <keyword ref="ntqmetaobject.html#findProperty">findProperty</keyword>
-    <keyword ref="ntqmetaobject.html#inherits">inherits</keyword>
-    <keyword ref="ntqmetaobject.html#numClassInfo">numClassInfo</keyword>
-    <keyword ref="ntqmetaobject.html#numProperties">numProperties</keyword>
-    <keyword ref="ntqmetaobject.html#numSignals">numSignals</keyword>
-    <keyword ref="ntqmetaobject.html#numSlots">numSlots</keyword>
-    <keyword ref="ntqmetaobject.html#property">property</keyword>
-    <keyword ref="ntqmetaobject.html#propertyNames">propertyNames</keyword>
-    <keyword ref="ntqmetaobject.html#signalNames">signalNames</keyword>
-    <keyword ref="ntqmetaobject.html#slotNames">slotNames</keyword>
-    <keyword ref="ntqmetaobject.html#superClass">superClass</keyword>
-    <keyword ref="ntqmetaobject.html#superClassName">superClassName</keyword>
-    <section ref="qmetaobject-members.html" title="List of All Member Functions"/>
-    <section ref="qmetaobject-h.html" title="Header File"/>
+<section ref="tqmetaobject.html" title="TQMetaObject Class Reference">
+    <keyword ref="tqmetaobject.html">TQMetaObject</keyword>
+    <keyword ref="tqmetaobject.html#classInfo">classInfo</keyword>
+    <keyword ref="tqmetaobject.html#className">className</keyword>
+    <keyword ref="tqmetaobject.html#findProperty">findProperty</keyword>
+    <keyword ref="tqmetaobject.html#inherits">inherits</keyword>
+    <keyword ref="tqmetaobject.html#numClassInfo">numClassInfo</keyword>
+    <keyword ref="tqmetaobject.html#numProperties">numProperties</keyword>
+    <keyword ref="tqmetaobject.html#numSignals">numSignals</keyword>
+    <keyword ref="tqmetaobject.html#numSlots">numSlots</keyword>
+    <keyword ref="tqmetaobject.html#property">property</keyword>
+    <keyword ref="tqmetaobject.html#propertyNames">propertyNames</keyword>
+    <keyword ref="tqmetaobject.html#signalNames">signalNames</keyword>
+    <keyword ref="tqmetaobject.html#slotNames">slotNames</keyword>
+    <keyword ref="tqmetaobject.html#superClass">superClass</keyword>
+    <keyword ref="tqmetaobject.html#superClassName">superClassName</keyword>
+    <section ref="tqmetaobject-members.html" title="List of All Member Functions"/>
+    <section ref="tqmetaobject-h.html" title="Header File"/>
 </section>
-<section ref="qmetaproperty.html" title="QMetaProperty Class Reference">
-    <keyword ref="qmetaproperty.html">QMetaProperty</keyword>
-    <keyword ref="qmetaproperty.html#designable">designable</keyword>
-    <keyword ref="qmetaproperty.html#enumKeys">enumKeys</keyword>
-    <keyword ref="qmetaproperty.html#isEnumType">isEnumType</keyword>
-    <keyword ref="qmetaproperty.html#isSetType">isSetType</keyword>
-    <keyword ref="qmetaproperty.html#keyToValue">keyToValue</keyword>
-    <keyword ref="qmetaproperty.html#keysToValue">keysToValue</keyword>
-    <keyword ref="qmetaproperty.html#name">name</keyword>
-    <keyword ref="qmetaproperty.html#reset">reset</keyword>
-    <keyword ref="qmetaproperty.html#scriptable">scriptable</keyword>
-    <keyword ref="qmetaproperty.html#stored">stored</keyword>
-    <keyword ref="qmetaproperty.html#type">type</keyword>
-    <keyword ref="qmetaproperty.html#valueToKey">valueToKey</keyword>
-    <keyword ref="qmetaproperty.html#valueToKeys">valueToKeys</keyword>
-    <keyword ref="qmetaproperty.html#writable">writable</keyword>
-    <section ref="qmetaproperty-members.html" title="List of All Member Functions"/>
-    <section ref="qmetaobject-h.html" title="Header File"/>
+<section ref="tqmetaproperty.html" title="TQMetaProperty Class Reference">
+    <keyword ref="tqmetaproperty.html">TQMetaProperty</keyword>
+    <keyword ref="tqmetaproperty.html#designable">designable</keyword>
+    <keyword ref="tqmetaproperty.html#enumKeys">enumKeys</keyword>
+    <keyword ref="tqmetaproperty.html#isEnumType">isEnumType</keyword>
+    <keyword ref="tqmetaproperty.html#isSetType">isSetType</keyword>
+    <keyword ref="tqmetaproperty.html#keyToValue">keyToValue</keyword>
+    <keyword ref="tqmetaproperty.html#keysToValue">keysToValue</keyword>
+    <keyword ref="tqmetaproperty.html#name">name</keyword>
+    <keyword ref="tqmetaproperty.html#reset">reset</keyword>
+    <keyword ref="tqmetaproperty.html#scriptable">scriptable</keyword>
+    <keyword ref="tqmetaproperty.html#stored">stored</keyword>
+    <keyword ref="tqmetaproperty.html#type">type</keyword>
+    <keyword ref="tqmetaproperty.html#valueToKey">valueToKey</keyword>
+    <keyword ref="tqmetaproperty.html#valueToKeys">valueToKeys</keyword>
+    <keyword ref="tqmetaproperty.html#writable">writable</keyword>
+    <section ref="tqmetaproperty-members.html" title="List of All Member Functions"/>
+    <section ref="tqmetaobject-h.html" title="Header File"/>
 </section>
 <section ref="tqmimesource.html" title="TQMimeSource Class Reference">
     <keyword ref="tqmimesource.html">TQMimeSource</keyword>
@@ -4738,28 +4738,28 @@
     <section ref="tqmotifwidget-members.html" title="List of All Member Functions"/>
     <section ref="tqmotifwidget-h.html" title="Header File"/>
 </section>
-<section ref="qmouseevent.html" title="QMouseEvent Class Reference">
-    <keyword ref="qmouseevent.html">QMouseEvent</keyword>
-    <keyword ref="qmouseevent.html#accept">accept</keyword>
-    <keyword ref="qmouseevent.html#button">button</keyword>
-    <keyword ref="qmouseevent.html#globalPos">globalPos</keyword>
-    <keyword ref="qmouseevent.html#globalX">globalX</keyword>
-    <keyword ref="qmouseevent.html#globalY">globalY</keyword>
-    <keyword ref="qmouseevent.html#ignore">ignore</keyword>
-    <keyword ref="qmouseevent.html#isAccepted">isAccepted</keyword>
-    <keyword ref="qmouseevent.html#pos">pos</keyword>
-    <keyword ref="qmouseevent.html#state">state</keyword>
-    <keyword ref="qmouseevent.html#stateAfter">stateAfter</keyword>
-    <keyword ref="qmouseevent.html#x">x</keyword>
-    <keyword ref="qmouseevent.html#y">y</keyword>
-    <section ref="qmouseevent-members.html" title="List of All Member Functions"/>
+<section ref="tqmouseevent.html" title="TQMouseEvent Class Reference">
+    <keyword ref="tqmouseevent.html">TQMouseEvent</keyword>
+    <keyword ref="tqmouseevent.html#accept">accept</keyword>
+    <keyword ref="tqmouseevent.html#button">button</keyword>
+    <keyword ref="tqmouseevent.html#globalPos">globalPos</keyword>
+    <keyword ref="tqmouseevent.html#globalX">globalX</keyword>
+    <keyword ref="tqmouseevent.html#globalY">globalY</keyword>
+    <keyword ref="tqmouseevent.html#ignore">ignore</keyword>
+    <keyword ref="tqmouseevent.html#isAccepted">isAccepted</keyword>
+    <keyword ref="tqmouseevent.html#pos">pos</keyword>
+    <keyword ref="tqmouseevent.html#state">state</keyword>
+    <keyword ref="tqmouseevent.html#stateAfter">stateAfter</keyword>
+    <keyword ref="tqmouseevent.html#x">x</keyword>
+    <keyword ref="tqmouseevent.html#y">y</keyword>
+    <section ref="tqmouseevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
-<section ref="qmoveevent.html" title="QMoveEvent Class Reference">
-    <keyword ref="qmoveevent.html">QMoveEvent</keyword>
-    <keyword ref="qmoveevent.html#oldPos">oldPos</keyword>
-    <keyword ref="qmoveevent.html#pos">pos</keyword>
-    <section ref="qmoveevent-members.html" title="List of All Member Functions"/>
+<section ref="tqmoveevent.html" title="TQMoveEvent Class Reference">
+    <keyword ref="tqmoveevent.html">TQMoveEvent</keyword>
+    <keyword ref="tqmoveevent.html#oldPos">oldPos</keyword>
+    <keyword ref="tqmoveevent.html#pos">pos</keyword>
+    <section ref="tqmoveevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqmovie.html" title="TQMovie Class Reference">
@@ -4909,77 +4909,77 @@
     <section ref="tqnetworkprotocol-members.html" title="List of All Member Functions"/>
     <section ref="tqnetworkprotocol-h.html" title="Header File"/>
 </section>
-<section ref="qnpinstance.html" title="QNPInstance Class Reference">
-    <keyword ref="qnpinstance.html">QNPInstance</keyword>
-    <keyword ref="qnpinstance.html#InstanceMode">InstanceMode</keyword>
-    <keyword ref="qnpinstance.html#Reason">Reason</keyword>
-    <keyword ref="qnpinstance.html#StreamMode">StreamMode</keyword>
-    <keyword ref="qnpinstance.html#arg">arg</keyword>
-    <keyword ref="qnpinstance.html#argc">argc</keyword>
-    <keyword ref="qnpinstance.html#argn">argn</keyword>
-    <keyword ref="qnpinstance.html#argv">argv</keyword>
-    <keyword ref="qnpinstance.html#getJavaPeer">getJavaPeer</keyword>
-    <keyword ref="qnpinstance.html#getURL">getURL</keyword>
-    <keyword ref="qnpinstance.html#getURLNotify">getURLNotify</keyword>
-    <keyword ref="qnpinstance.html#mode">mode</keyword>
-    <keyword ref="qnpinstance.html#newStream">newStream</keyword>
-    <keyword ref="qnpinstance.html#newStreamCreated">newStreamCreated</keyword>
-    <keyword ref="qnpinstance.html#newWindow">newWindow</keyword>
-    <keyword ref="qnpinstance.html#notifyURL">notifyURL</keyword>
-    <keyword ref="qnpinstance.html#postURL">postURL</keyword>
-    <keyword ref="qnpinstance.html#print">print</keyword>
-    <keyword ref="qnpinstance.html#printFullPage">printFullPage</keyword>
-    <keyword ref="qnpinstance.html#status">status</keyword>
-    <keyword ref="qnpinstance.html#streamAsFile">streamAsFile</keyword>
-    <keyword ref="qnpinstance.html#streamDestroyed">streamDestroyed</keyword>
-    <keyword ref="qnpinstance.html#userAgent">userAgent</keyword>
-    <keyword ref="qnpinstance.html#widget">widget</keyword>
-    <keyword ref="qnpinstance.html#write">write</keyword>
-    <keyword ref="qnpinstance.html#writeReady">writeReady</keyword>
-    <keyword ref="qnpinstance.html#~QNPInstance">~QNPInstance</keyword>
-    <section ref="qnpinstance-members.html" title="List of All Member Functions"/>
-    <section ref="qnp-h.html" title="Header File"/>
+<section ref="tqnpinstance.html" title="TQNPInstance Class Reference">
+    <keyword ref="tqnpinstance.html">TQNPInstance</keyword>
+    <keyword ref="tqnpinstance.html#InstanceMode">InstanceMode</keyword>
+    <keyword ref="tqnpinstance.html#Reason">Reason</keyword>
+    <keyword ref="tqnpinstance.html#StreamMode">StreamMode</keyword>
+    <keyword ref="tqnpinstance.html#arg">arg</keyword>
+    <keyword ref="tqnpinstance.html#argc">argc</keyword>
+    <keyword ref="tqnpinstance.html#argn">argn</keyword>
+    <keyword ref="tqnpinstance.html#argv">argv</keyword>
+    <keyword ref="tqnpinstance.html#getJavaPeer">getJavaPeer</keyword>
+    <keyword ref="tqnpinstance.html#getURL">getURL</keyword>
+    <keyword ref="tqnpinstance.html#getURLNotify">getURLNotify</keyword>
+    <keyword ref="tqnpinstance.html#mode">mode</keyword>
+    <keyword ref="tqnpinstance.html#newStream">newStream</keyword>
+    <keyword ref="tqnpinstance.html#newStreamCreated">newStreamCreated</keyword>
+    <keyword ref="tqnpinstance.html#newWindow">newWindow</keyword>
+    <keyword ref="tqnpinstance.html#notifyURL">notifyURL</keyword>
+    <keyword ref="tqnpinstance.html#postURL">postURL</keyword>
+    <keyword ref="tqnpinstance.html#print">print</keyword>
+    <keyword ref="tqnpinstance.html#printFullPage">printFullPage</keyword>
+    <keyword ref="tqnpinstance.html#status">status</keyword>
+    <keyword ref="tqnpinstance.html#streamAsFile">streamAsFile</keyword>
+    <keyword ref="tqnpinstance.html#streamDestroyed">streamDestroyed</keyword>
+    <keyword ref="tqnpinstance.html#userAgent">userAgent</keyword>
+    <keyword ref="tqnpinstance.html#widget">widget</keyword>
+    <keyword ref="tqnpinstance.html#write">write</keyword>
+    <keyword ref="tqnpinstance.html#writeReady">writeReady</keyword>
+    <keyword ref="tqnpinstance.html#~TQNPInstance">~TQNPInstance</keyword>
+    <section ref="tqnpinstance-members.html" title="List of All Member Functions"/>
+    <section ref="tqnp-h.html" title="Header File"/>
 </section>
-<section ref="qnplugin.html" title="QNPlugin Class Reference">
-    <keyword ref="qnplugin.html">QNPlugin</keyword>
-    <keyword ref="qnplugin.html#actual">actual</keyword>
-    <keyword ref="qnplugin.html#create">create</keyword>
-    <keyword ref="qnplugin.html#getJavaClass">getJavaClass</keyword>
-    <keyword ref="qnplugin.html#getJavaEnv">getJavaEnv</keyword>
-    <keyword ref="qnplugin.html#getMIMEDescription">getMIMEDescription</keyword>
-    <keyword ref="qnplugin.html#getPluginDescriptionString">getPluginDescriptionString</keyword>
-    <keyword ref="qnplugin.html#getPluginNameString">getPluginNameString</keyword>
-    <keyword ref="qnplugin.html#getVersionInfo">getVersionInfo</keyword>
-    <keyword ref="qnplugin.html#newInstance">newInstance</keyword>
-    <keyword ref="qnplugin.html#unuseJavaClass">unuseJavaClass</keyword>
-    <keyword ref="qnplugin.html#~QNPlugin">~QNPlugin</keyword>
-    <section ref="qnplugin-members.html" title="List of All Member Functions"/>
-    <section ref="qnp-h.html" title="Header File"/>
+<section ref="tqnplugin.html" title="TQNPlugin Class Reference">
+    <keyword ref="tqnplugin.html">TQNPlugin</keyword>
+    <keyword ref="tqnplugin.html#actual">actual</keyword>
+    <keyword ref="tqnplugin.html#create">create</keyword>
+    <keyword ref="tqnplugin.html#getJavaClass">getJavaClass</keyword>
+    <keyword ref="tqnplugin.html#getJavaEnv">getJavaEnv</keyword>
+    <keyword ref="tqnplugin.html#getMIMEDescription">getMIMEDescription</keyword>
+    <keyword ref="tqnplugin.html#getPluginDescriptionString">getPluginDescriptionString</keyword>
+    <keyword ref="tqnplugin.html#getPluginNameString">getPluginNameString</keyword>
+    <keyword ref="tqnplugin.html#getVersionInfo">getVersionInfo</keyword>
+    <keyword ref="tqnplugin.html#newInstance">newInstance</keyword>
+    <keyword ref="tqnplugin.html#unuseJavaClass">unuseJavaClass</keyword>
+    <keyword ref="tqnplugin.html#~TQNPlugin">~TQNPlugin</keyword>
+    <section ref="tqnplugin-members.html" title="List of All Member Functions"/>
+    <section ref="tqnp-h.html" title="Header File"/>
 </section>
-<section ref="qnpstream.html" title="QNPStream Class Reference">
-    <keyword ref="qnpstream.html">QNPStream</keyword>
-    <keyword ref="qnpstream.html#complete">complete</keyword>
-    <keyword ref="qnpstream.html#end">end</keyword>
-    <keyword ref="qnpstream.html#instance">instance</keyword>
-    <keyword ref="qnpstream.html#lastModified">lastModified</keyword>
-    <keyword ref="qnpstream.html#okay">okay</keyword>
-    <keyword ref="qnpstream.html#requestRead">requestRead</keyword>
-    <keyword ref="qnpstream.html#seekable">seekable</keyword>
-    <keyword ref="qnpstream.html#type">type</keyword>
-    <keyword ref="qnpstream.html#url">url</keyword>
-    <keyword ref="qnpstream.html#write">write</keyword>
-    <keyword ref="qnpstream.html#~QNPStream">~QNPStream</keyword>
-    <section ref="qnpstream-members.html" title="List of All Member Functions"/>
-    <section ref="qnp-h.html" title="Header File"/>
+<section ref="tqnpstream.html" title="TQNPStream Class Reference">
+    <keyword ref="tqnpstream.html">TQNPStream</keyword>
+    <keyword ref="tqnpstream.html#complete">complete</keyword>
+    <keyword ref="tqnpstream.html#end">end</keyword>
+    <keyword ref="tqnpstream.html#instance">instance</keyword>
+    <keyword ref="tqnpstream.html#lastModified">lastModified</keyword>
+    <keyword ref="tqnpstream.html#okay">okay</keyword>
+    <keyword ref="tqnpstream.html#requestRead">requestRead</keyword>
+    <keyword ref="tqnpstream.html#seekable">seekable</keyword>
+    <keyword ref="tqnpstream.html#type">type</keyword>
+    <keyword ref="tqnpstream.html#url">url</keyword>
+    <keyword ref="tqnpstream.html#write">write</keyword>
+    <keyword ref="tqnpstream.html#~TQNPStream">~TQNPStream</keyword>
+    <section ref="tqnpstream-members.html" title="List of All Member Functions"/>
+    <section ref="tqnp-h.html" title="Header File"/>
 </section>
-<section ref="qnpwidget.html" title="QNPWidget Class Reference">
-    <keyword ref="qnpwidget.html">QNPWidget</keyword>
-    <keyword ref="qnpwidget.html#enterInstance">enterInstance</keyword>
-    <keyword ref="qnpwidget.html#instance">instance</keyword>
-    <keyword ref="qnpwidget.html#leaveInstance">leaveInstance</keyword>
-    <keyword ref="qnpwidget.html#~QNPWidget">~QNPWidget</keyword>
-    <section ref="qnpwidget-members.html" title="List of All Member Functions"/>
-    <section ref="qnp-h.html" title="Header File"/>
+<section ref="tqnpwidget.html" title="TQNPWidget Class Reference">
+    <keyword ref="tqnpwidget.html">TQNPWidget</keyword>
+    <keyword ref="tqnpwidget.html#enterInstance">enterInstance</keyword>
+    <keyword ref="tqnpwidget.html#instance">instance</keyword>
+    <keyword ref="tqnpwidget.html#leaveInstance">leaveInstance</keyword>
+    <keyword ref="tqnpwidget.html#~TQNPWidget">~TQNPWidget</keyword>
+    <section ref="tqnpwidget-members.html" title="List of All Member Functions"/>
+    <section ref="tqnp-h.html" title="Header File"/>
 </section>
 <section ref="tqobject.html" title="TQObject Class Reference">
     <keyword ref="tqobject.html">TQObject</keyword>
@@ -5793,33 +5793,33 @@
     <section ref="tqradiobutton-members.html" title="List of All Member Functions"/>
     <section ref="tqradiobutton-h.html" title="Header File"/>
 </section>
-<section ref="ntqrangecontrol.html" title="QRangeControl Class Reference">
-    <keyword ref="ntqrangecontrol.html">QRangeControl</keyword>
-    <keyword ref="ntqrangecontrol.html#addLine">addLine</keyword>
-    <keyword ref="ntqrangecontrol.html#addPage">addPage</keyword>
-    <keyword ref="ntqrangecontrol.html#bound">bound</keyword>
-    <keyword ref="ntqrangecontrol.html#directSetValue">directSetValue</keyword>
-    <keyword ref="ntqrangecontrol.html#lineStep">lineStep</keyword>
-    <keyword ref="ntqrangecontrol.html#maxValue">maxValue</keyword>
-    <keyword ref="ntqrangecontrol.html#minValue">minValue</keyword>
-    <keyword ref="ntqrangecontrol.html#pageStep">pageStep</keyword>
-    <keyword ref="ntqrangecontrol.html#positionFromValue">positionFromValue</keyword>
-    <keyword ref="ntqrangecontrol.html#prevValue">prevValue</keyword>
-    <keyword ref="ntqrangecontrol.html#rangeChange">rangeChange</keyword>
-    <keyword ref="ntqrangecontrol.html#setMaxValue">setMaxValue</keyword>
-    <keyword ref="ntqrangecontrol.html#setMinValue">setMinValue</keyword>
-    <keyword ref="ntqrangecontrol.html#setRange">setRange</keyword>
-    <keyword ref="ntqrangecontrol.html#setSteps">setSteps</keyword>
-    <keyword ref="ntqrangecontrol.html#setValue">setValue</keyword>
-    <keyword ref="ntqrangecontrol.html#stepChange">stepChange</keyword>
-    <keyword ref="ntqrangecontrol.html#subtractLine">subtractLine</keyword>
-    <keyword ref="ntqrangecontrol.html#subtractPage">subtractPage</keyword>
-    <keyword ref="ntqrangecontrol.html#value">value</keyword>
-    <keyword ref="ntqrangecontrol.html#valueChange">valueChange</keyword>
-    <keyword ref="ntqrangecontrol.html#valueFromPosition">valueFromPosition</keyword>
-    <keyword ref="ntqrangecontrol.html#~QRangeControl">~QRangeControl</keyword>
-    <section ref="qrangecontrol-members.html" title="List of All Member Functions"/>
-    <section ref="qrangecontrol-h.html" title="Header File"/>
+<section ref="tqrangecontrol.html" title="TQRangeControl Class Reference">
+    <keyword ref="tqrangecontrol.html">TQRangeControl</keyword>
+    <keyword ref="tqrangecontrol.html#addLine">addLine</keyword>
+    <keyword ref="tqrangecontrol.html#addPage">addPage</keyword>
+    <keyword ref="tqrangecontrol.html#bound">bound</keyword>
+    <keyword ref="tqrangecontrol.html#directSetValue">directSetValue</keyword>
+    <keyword ref="tqrangecontrol.html#lineStep">lineStep</keyword>
+    <keyword ref="tqrangecontrol.html#maxValue">maxValue</keyword>
+    <keyword ref="tqrangecontrol.html#minValue">minValue</keyword>
+    <keyword ref="tqrangecontrol.html#pageStep">pageStep</keyword>
+    <keyword ref="tqrangecontrol.html#positionFromValue">positionFromValue</keyword>
+    <keyword ref="tqrangecontrol.html#prevValue">prevValue</keyword>
+    <keyword ref="tqrangecontrol.html#rangeChange">rangeChange</keyword>
+    <keyword ref="tqrangecontrol.html#setMaxValue">setMaxValue</keyword>
+    <keyword ref="tqrangecontrol.html#setMinValue">setMinValue</keyword>
+    <keyword ref="tqrangecontrol.html#setRange">setRange</keyword>
+    <keyword ref="tqrangecontrol.html#setSteps">setSteps</keyword>
+    <keyword ref="tqrangecontrol.html#setValue">setValue</keyword>
+    <keyword ref="tqrangecontrol.html#stepChange">stepChange</keyword>
+    <keyword ref="tqrangecontrol.html#subtractLine">subtractLine</keyword>
+    <keyword ref="tqrangecontrol.html#subtractPage">subtractPage</keyword>
+    <keyword ref="tqrangecontrol.html#value">value</keyword>
+    <keyword ref="tqrangecontrol.html#valueChange">valueChange</keyword>
+    <keyword ref="tqrangecontrol.html#valueFromPosition">valueFromPosition</keyword>
+    <keyword ref="tqrangecontrol.html#~TQRangeControl">~TQRangeControl</keyword>
+    <section ref="tqrangecontrol-members.html" title="List of All Member Functions"/>
+    <section ref="tqrangecontrol-h.html" title="Header File"/>
 </section>
 <section ref="tqrect.html" title="TQRect Class Reference">
     <keyword ref="tqrect.html">TQRect</keyword>
@@ -5962,11 +5962,11 @@
     <section ref="tqregion-members.html" title="List of All Member Functions"/>
     <section ref="tqregion-h.html" title="Header File"/>
 </section>
-<section ref="qresizeevent.html" title="QResizeEvent Class Reference">
-    <keyword ref="qresizeevent.html">QResizeEvent</keyword>
-    <keyword ref="qresizeevent.html#oldSize">oldSize</keyword>
-    <keyword ref="qresizeevent.html#size">size</keyword>
-    <section ref="qresizeevent-members.html" title="List of All Member Functions"/>
+<section ref="tqresizeevent.html" title="TQResizeEvent Class Reference">
+    <keyword ref="tqresizeevent.html">TQResizeEvent</keyword>
+    <keyword ref="tqresizeevent.html#oldSize">oldSize</keyword>
+    <keyword ref="tqresizeevent.html#size">size</keyword>
+    <section ref="tqresizeevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqscrollbar.html" title="TQScrollBar Class Reference">
@@ -7253,7 +7253,7 @@
     <keyword ref="ntqt.html#WindowState">WindowState</keyword>
     <keyword ref="ntqt.html#WindowsVersion">WindowsVersion</keyword>
     <section ref="qt-members.html" title="List of All Member Functions"/>
-    <section ref="qnamespace-h.html" title="Header File"/>
+    <section ref="tqnamespace-h.html" title="Header File"/>
 </section>
 <section ref="tqtab.html" title="TQTab Class Reference">
     <keyword ref="tqtab.html">TQTab</keyword>

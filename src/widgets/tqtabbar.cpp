@@ -53,7 +53,7 @@
 #endif
 
 #ifdef TQ_WS_MACX
-#include <qmacstyle_mac.h>
+#include <tqmacstyle_mac.h>
 #endif
 
 

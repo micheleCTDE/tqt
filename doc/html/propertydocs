@@ -844,9 +844,9 @@ date. The default minimum date is 1752-09-14.
     <name>TQDial::lineStep</name>
     <doc href="tqdial.html#lineStep-prop">
 &lt;p&gt;This property holds the current line step.
-&lt;p&gt;setLineStep() calls the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function if the new
+&lt;p&gt;setLineStep() calls the virtual &lt;a href="tqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function if the new
 line step is different from the previous setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;(), &lt;a href="tqdial.html#pageStep-prop"&gt;pageStep&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setSteps"&gt;TQRangeControl::setSteps&lt;/a&gt;(), &lt;a href="tqdial.html#pageStep-prop"&gt;pageStep&lt;/a&gt;, and &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#lineStep"&gt;lineStep&lt;/a&gt;().
 </doc>
@@ -857,7 +857,7 @@ line step is different from the previous setting.
 &lt;p&gt;This property holds the current maximum value.
 &lt;p&gt;When setting this property, the &lt;a href="tqdial.html#minValue-prop"&gt;TQDial::minValue&lt;/a&gt; is adjusted if
 necessary to ensure that the range remains valid.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#maxValue"&gt;maxValue&lt;/a&gt;().
 </doc>
@@ -868,7 +868,7 @@ necessary to ensure that the range remains valid.
 &lt;p&gt;This property holds the current minimum value.
 &lt;p&gt;When setting this property, the &lt;a href="tqdial.html#maxValue-prop"&gt;TQDial::maxValue&lt;/a&gt; is adjusted if
 necessary to ensure that the range remains valid.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#minValue"&gt;minValue&lt;/a&gt;().
 </doc>
@@ -910,9 +910,9 @@ not shown.
     <name>TQDial::pageStep</name>
     <doc href="tqdial.html#pageStep-prop">
 &lt;p&gt;This property holds the current page step.
-&lt;p&gt;setPageStep() calls the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function if the new
+&lt;p&gt;setPageStep() calls the virtual &lt;a href="tqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function if the new
 page step is different from the previous setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setPageStep"&gt;setPageStep&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#pageStep"&gt;pageStep&lt;/a&gt;().
 </doc>
@@ -2590,61 +2590,61 @@ used automatically.
 </doc>
 </property>
 <property>
-    <name>QMessageBox::icon</name>
-    <doc href="ntqmessagebox.html#icon-prop">
+    <name>TQMessageBox::icon</name>
+    <doc href="tqmessagebox.html#icon-prop">
 &lt;p&gt;This property holds the message box's icon.
 &lt;p&gt;The icon of the message box can be one of the following predefined
 icons:
 &lt;ul&gt;
-&lt;li&gt; QMessageBox::NoIcon
-&lt;li&gt; QMessageBox::Question
-&lt;li&gt; QMessageBox::Information
-&lt;li&gt; QMessageBox::Warning
-&lt;li&gt; QMessageBox::Critical
+&lt;li&gt; TQMessageBox::NoIcon
+&lt;li&gt; TQMessageBox::Question
+&lt;li&gt; TQMessageBox::Information
+&lt;li&gt; TQMessageBox::Warning
+&lt;li&gt; TQMessageBox::Critical
 &lt;/ul&gt;
 &lt;p&gt; The actual pixmap used for displaying the icon depends on the
 current &lt;a href="tqwidget.html#style"&gt;GUI style&lt;/a&gt;. You can also set
-a custom pixmap icon using the &lt;a href="ntqmessagebox.html#iconPixmap-prop"&gt;QMessageBox::iconPixmap&lt;/a&gt;
-property. The default icon is QMessageBox::NoIcon.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqmessagebox.html#iconPixmap-prop"&gt;iconPixmap&lt;/a&gt;.
+a custom pixmap icon using the &lt;a href="tqmessagebox.html#iconPixmap-prop"&gt;TQMessageBox::iconPixmap&lt;/a&gt;
+property. The default icon is TQMessageBox::NoIcon.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqmessagebox.html#iconPixmap-prop"&gt;iconPixmap&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqmessagebox.html#setIcon"&gt;setIcon&lt;/a&gt;() and get this property's value with &lt;a href="ntqmessagebox.html#icon"&gt;icon&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqmessagebox.html#setIcon"&gt;setIcon&lt;/a&gt;() and get this property's value with &lt;a href="tqmessagebox.html#icon"&gt;icon&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QMessageBox::iconPixmap</name>
-    <doc href="ntqmessagebox.html#iconPixmap-prop">
+    <name>TQMessageBox::iconPixmap</name>
+    <doc href="tqmessagebox.html#iconPixmap-prop">
 &lt;p&gt;This property holds the current icon.
 &lt;p&gt;The icon currently used by the message box. Note that it's often
 hard to draw one pixmap that looks appropriate in both &lt;a href="motif-extension.html#Motif"&gt;Motif&lt;/a&gt; and
 Windows GUI styles; you may want to draw two pixmaps.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqmessagebox.html#icon-prop"&gt;icon&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqmessagebox.html#icon-prop"&gt;icon&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqmessagebox.html#setIconPixmap"&gt;setIconPixmap&lt;/a&gt;() and get this property's value with &lt;a href="ntqmessagebox.html#iconPixmap"&gt;iconPixmap&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqmessagebox.html#setIconPixmap"&gt;setIconPixmap&lt;/a&gt;() and get this property's value with &lt;a href="tqmessagebox.html#iconPixmap"&gt;iconPixmap&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QMessageBox::text</name>
-    <doc href="ntqmessagebox.html#text-prop">
+    <name>TQMessageBox::text</name>
+    <doc href="tqmessagebox.html#text-prop">
 &lt;p&gt;This property holds the message box text to be displayed.
 &lt;p&gt;The text will be interpreted either as a plain text or as rich
-text, depending on the text format setting (&lt;a href="ntqmessagebox.html#textFormat-prop"&gt;QMessageBox::textFormat&lt;/a&gt;). The default setting is &lt;a href="ntqt.html#TextFormat-enum"&gt;AutoText&lt;/a&gt;, i.e.
+text, depending on the text format setting (&lt;a href="tqmessagebox.html#textFormat-prop"&gt;TQMessageBox::textFormat&lt;/a&gt;). The default setting is &lt;a href="ntqt.html#TextFormat-enum"&gt;AutoText&lt;/a&gt;, i.e.
 the message box will try to auto-detect the format of the text.
 &lt;p&gt; The default value of this property is &lt;a href="tqstring.html#TQString-null"&gt;TQString::null&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqmessagebox.html#textFormat-prop"&gt;textFormat&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqmessagebox.html#textFormat-prop"&gt;textFormat&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqmessagebox.html#setText"&gt;setText&lt;/a&gt;() and get this property's value with &lt;a href="ntqmessagebox.html#text"&gt;text&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqmessagebox.html#setText"&gt;setText&lt;/a&gt;() and get this property's value with &lt;a href="tqmessagebox.html#text"&gt;text&lt;/a&gt;().
 </doc>
 </property>
 <property>
-    <name>QMessageBox::textFormat</name>
-    <doc href="ntqmessagebox.html#textFormat-prop">
+    <name>TQMessageBox::textFormat</name>
+    <doc href="tqmessagebox.html#textFormat-prop">
 &lt;p&gt;This property holds the format of the text displayed by the message box.
 &lt;p&gt;The current text format used by the message box. See the &lt;a href="ntqt.html#TextFormat-enum"&gt;TQt::TextFormat&lt;/a&gt; enum for an explanation of the possible options.
 &lt;p&gt; The default format is &lt;a href="ntqt.html#TextFormat-enum"&gt;AutoText&lt;/a&gt;.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqmessagebox.html#text-prop"&gt;text&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqmessagebox.html#text-prop"&gt;text&lt;/a&gt;.
 
-&lt;p&gt;Set this property's value with &lt;a href="ntqmessagebox.html#setTextFormat"&gt;setTextFormat&lt;/a&gt;() and get this property's value with &lt;a href="ntqmessagebox.html#textFormat"&gt;textFormat&lt;/a&gt;().
+&lt;p&gt;Set this property's value with &lt;a href="tqmessagebox.html#setTextFormat"&gt;setTextFormat&lt;/a&gt;() and get this property's value with &lt;a href="tqmessagebox.html#textFormat"&gt;textFormat&lt;/a&gt;().
 </doc>
 </property>
 <property>
@@ -2969,10 +2969,10 @@ FALSE (unchecked).
     <name>TQScrollBar::lineStep</name>
     <doc href="tqscrollbar.html#lineStep-prop">
 &lt;p&gt;This property holds the line step.
-&lt;p&gt;When setting lineStep, the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
+&lt;p&gt;When setting lineStep, the virtual &lt;a href="tqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
 called if the new line step is different from the previous
 setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;setSteps&lt;/a&gt;(), &lt;a href="ntqrangecontrol.html#pageStep"&gt;QRangeControl::pageStep&lt;/a&gt;(), and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setSteps"&gt;setSteps&lt;/a&gt;(), &lt;a href="tqrangecontrol.html#pageStep"&gt;TQRangeControl::pageStep&lt;/a&gt;(), and &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#lineStep"&gt;lineStep&lt;/a&gt;().
 </doc>
@@ -2983,7 +2983,7 @@ setting.
 &lt;p&gt;This property holds the scroll bar's maximum value.
 &lt;p&gt;When setting this property, the &lt;a href="tqscrollbar.html#minValue-prop"&gt;TQScrollBar::minValue&lt;/a&gt; is
 adjusted if necessary to ensure that the range remains valid.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#maxValue"&gt;maxValue&lt;/a&gt;().
 </doc>
@@ -2994,7 +2994,7 @@ adjusted if necessary to ensure that the range remains valid.
 &lt;p&gt;This property holds the scroll bar's minimum value.
 &lt;p&gt;When setting this property, the &lt;a href="tqscrollbar.html#maxValue-prop"&gt;TQScrollBar::maxValue&lt;/a&gt; is
 adjusted if necessary to ensure that the range remains valid.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#minValue"&gt;minValue&lt;/a&gt;().
 </doc>
@@ -3012,10 +3012,10 @@ adjusted if necessary to ensure that the range remains valid.
     <name>TQScrollBar::pageStep</name>
     <doc href="tqscrollbar.html#pageStep-prop">
 &lt;p&gt;This property holds the page step.
-&lt;p&gt;When setting pageStep, the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
+&lt;p&gt;When setting pageStep, the virtual &lt;a href="tqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
 called if the new page step is different from the previous
 setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;(), &lt;a href="tqscrollbar.html#lineStep-prop"&gt;lineStep&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setSteps"&gt;TQRangeControl::setSteps&lt;/a&gt;(), &lt;a href="tqscrollbar.html#lineStep-prop"&gt;lineStep&lt;/a&gt;, and &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setPageStep"&gt;setPageStep&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#pageStep"&gt;pageStep&lt;/a&gt;().
 </doc>
@@ -3038,7 +3038,7 @@ the slider.
     <doc href="tqscrollbar.html#value-prop">
 &lt;p&gt;This property holds the scroll bar's value.
 &lt;p&gt;Set this property's value with &lt;a href="tqscrollbar.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="tqscrollbar.html#value"&gt;value&lt;/a&gt;().
-&lt;p&gt;&lt;p&gt;See also &lt;a href="ntqrangecontrol.html#value"&gt;QRangeControl::value&lt;/a&gt;() and &lt;a href="ntqrangecontrol.html#prevValue"&gt;prevValue&lt;/a&gt;().
+&lt;p&gt;&lt;p&gt;See also &lt;a href="tqrangecontrol.html#value"&gt;TQRangeControl::value&lt;/a&gt;() and &lt;a href="tqrangecontrol.html#prevValue"&gt;prevValue&lt;/a&gt;().
 
 </doc>
 </property>
@@ -3142,10 +3142,10 @@ reimplementations.
     <name>TQSlider::lineStep</name>
     <doc href="tqslider.html#lineStep-prop">
 &lt;p&gt;This property holds the current line step.
-&lt;p&gt;When setting lineStep, the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
+&lt;p&gt;When setting lineStep, the virtual &lt;a href="tqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
 called if the new line step is different from the previous
 setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;setSteps&lt;/a&gt;(), &lt;a href="ntqrangecontrol.html#pageStep"&gt;QRangeControl::pageStep&lt;/a&gt;(), and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setSteps"&gt;setSteps&lt;/a&gt;(), &lt;a href="tqrangecontrol.html#pageStep"&gt;TQRangeControl::pageStep&lt;/a&gt;(), and &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#lineStep"&gt;lineStep&lt;/a&gt;().
 </doc>
@@ -3156,7 +3156,7 @@ setting.
 &lt;p&gt;This property holds the current maximum value of the slider.
 &lt;p&gt;When setting this property, the &lt;a href="tqslider.html#minValue-prop"&gt;TQSlider::minValue&lt;/a&gt; is adjusted,
 if necessary, to ensure that the range remains valid.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#maxValue"&gt;maxValue&lt;/a&gt;().
 </doc>
@@ -3167,7 +3167,7 @@ if necessary, to ensure that the range remains valid.
 &lt;p&gt;This property holds the current minimum value of the slider.
 &lt;p&gt;When setting this property, the &lt;a href="tqslider.html#maxValue-prop"&gt;TQSlider::maxValue&lt;/a&gt; is adjusted,
 if necessary, to ensure that the range remains valid.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#minValue"&gt;minValue&lt;/a&gt;().
 </doc>
@@ -3185,10 +3185,10 @@ if necessary, to ensure that the range remains valid.
     <name>TQSlider::pageStep</name>
     <doc href="tqslider.html#pageStep-prop">
 &lt;p&gt;This property holds the current page step.
-&lt;p&gt;When setting pageStep, the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
+&lt;p&gt;When setting pageStep, the virtual &lt;a href="tqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function will be
 called if the new page step is different from the previous
 setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;(), &lt;a href="tqslider.html#lineStep-prop"&gt;lineStep&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setSteps"&gt;TQRangeControl::setSteps&lt;/a&gt;(), &lt;a href="tqslider.html#lineStep-prop"&gt;lineStep&lt;/a&gt;, and &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setPageStep"&gt;setPageStep&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#pageStep"&gt;pageStep&lt;/a&gt;().
 </doc>
@@ -3200,7 +3200,7 @@ setting.
 &lt;p&gt;This is a value interval, not a pixel interval. If it is 0, the
 slider will choose between &lt;a href="tqslider.html#lineStep"&gt;lineStep&lt;/a&gt;() and &lt;a href="tqslider.html#pageStep"&gt;pageStep&lt;/a&gt;(). The initial
 value of tickInterval is 0.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#lineStep"&gt;QRangeControl::lineStep&lt;/a&gt;() and &lt;a href="ntqrangecontrol.html#pageStep"&gt;QRangeControl::pageStep&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#lineStep"&gt;TQRangeControl::lineStep&lt;/a&gt;() and &lt;a href="tqrangecontrol.html#pageStep"&gt;TQRangeControl::pageStep&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setTickInterval"&gt;setTickInterval&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#tickInterval"&gt;tickInterval&lt;/a&gt;().
 </doc>
@@ -3234,7 +3234,7 @@ to be the same as before).
     <doc href="tqslider.html#value-prop">
 &lt;p&gt;This property holds the current slider value.
 &lt;p&gt;Set this property's value with &lt;a href="tqslider.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="tqslider.html#value"&gt;value&lt;/a&gt;().
-&lt;p&gt;&lt;p&gt;See also &lt;a href="ntqrangecontrol.html#value"&gt;QRangeControl::value&lt;/a&gt;() and &lt;a href="ntqrangecontrol.html#prevValue"&gt;prevValue&lt;/a&gt;().
+&lt;p&gt;&lt;p&gt;See also &lt;a href="tqrangecontrol.html#value"&gt;TQRangeControl::value&lt;/a&gt;() and &lt;a href="tqrangecontrol.html#prevValue"&gt;prevValue&lt;/a&gt;().
 
 </doc>
 </property>
@@ -3265,9 +3265,9 @@ The default is &lt;a href="tqspinbox.html#ButtonSymbols-enum"&gt;UpDownArrows&lt
 &lt;p&gt;When the user uses the arrows to change the spin box's value the
 value will be incremented/decremented by the amount of the line
 step.
-&lt;p&gt; The &lt;a href="tqspinbox.html#setLineStep"&gt;setLineStep&lt;/a&gt;() function calls the virtual &lt;a href="ntqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function
+&lt;p&gt; The &lt;a href="tqspinbox.html#setLineStep"&gt;setLineStep&lt;/a&gt;() function calls the virtual &lt;a href="tqrangecontrol.html#stepChange"&gt;stepChange&lt;/a&gt;() function
 if the new line step is different from the previous setting.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setSteps"&gt;QRangeControl::setSteps&lt;/a&gt;() and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setSteps"&gt;TQRangeControl::setSteps&lt;/a&gt;() and &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setLineStep"&gt;setLineStep&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#lineStep"&gt;lineStep&lt;/a&gt;().
 </doc>
@@ -3278,7 +3278,7 @@ if the new line step is different from the previous setting.
 &lt;p&gt;This property holds the maximum value of the spin box.
 &lt;p&gt;When setting this property, &lt;a href="tqspinbox.html#minValue-prop"&gt;TQSpinBox::minValue&lt;/a&gt; is adjusted, if
 necessary, to ensure that the range remains valid.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;() and &lt;a href="tqspinbox.html#specialValueText-prop"&gt;specialValueText&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;() and &lt;a href="tqspinbox.html#specialValueText-prop"&gt;specialValueText&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setMaxValue"&gt;setMaxValue&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#maxValue"&gt;maxValue&lt;/a&gt;().
 </doc>
@@ -3289,7 +3289,7 @@ necessary, to ensure that the range remains valid.
 &lt;p&gt;This property holds the minimum value of the spin box.
 &lt;p&gt;When setting this property, &lt;a href="tqspinbox.html#maxValue-prop"&gt;TQSpinBox::maxValue&lt;/a&gt; is adjusted, if
 necessary, to ensure that the range remains valid.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;() and &lt;a href="tqspinbox.html#specialValueText-prop"&gt;specialValueText&lt;/a&gt;.
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;() and &lt;a href="tqspinbox.html#specialValueText-prop"&gt;specialValueText&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setMinValue"&gt;setMinValue&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#minValue"&gt;minValue&lt;/a&gt;().
 </doc>
@@ -3382,7 +3382,7 @@ the &lt;a href="tqspinbox.html#minValue"&gt;minValue&lt;/a&gt;() if &lt;a href="
     <doc href="tqspinbox.html#value-prop">
 &lt;p&gt;This property holds the value of the spin box.
 &lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setValue"&gt;setValue&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#value"&gt;value&lt;/a&gt;().
-&lt;p&gt;&lt;p&gt;See also &lt;a href="ntqrangecontrol.html#setValue"&gt;QRangeControl::setValue&lt;/a&gt;().
+&lt;p&gt;&lt;p&gt;See also &lt;a href="tqrangecontrol.html#setValue"&gt;TQRangeControl::setValue&lt;/a&gt;().
 
 </doc>
 </property>
@@ -3396,7 +3396,7 @@ reaches 100 and presses the Up Arrow nothing will happen; but if
 wrapping is on the value will change from 100 to 0, then to 1,
 etc. When wrapping is on, navigating past the highest value takes
 you to the lowest and vice versa.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="tqspinbox.html#minValue-prop"&gt;minValue&lt;/a&gt;, &lt;a href="tqspinbox.html#maxValue-prop"&gt;maxValue&lt;/a&gt;, and &lt;a href="ntqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqspinbox.html#minValue-prop"&gt;minValue&lt;/a&gt;, &lt;a href="tqspinbox.html#maxValue-prop"&gt;maxValue&lt;/a&gt;, and &lt;a href="tqrangecontrol.html#setRange"&gt;setRange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqspinbox.html#setWrapping"&gt;setWrapping&lt;/a&gt;() and get this property's value with &lt;a href="tqspinbox.html#wrapping"&gt;wrapping&lt;/a&gt;().
 </doc>
@@ -4438,7 +4438,7 @@ can reimplement the &lt;a href="tqwidget.html#enabledChange"&gt;enabledChange&lt
 &lt;p&gt; Disabling a widget implicitly disables all its children. Enabling
 respectively enables all child widgets unless they have been
 explicitly disabled.
-&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;, &lt;a href="tqwidget.html#isEnabledTo"&gt;isEnabledTo&lt;/a&gt;(), &lt;a href="tqkeyevent.html"&gt;TQKeyEvent&lt;/a&gt;, &lt;a href="qmouseevent.html"&gt;QMouseEvent&lt;/a&gt;, and &lt;a href="tqwidget.html#enabledChange"&gt;enabledChange&lt;/a&gt;().
+&lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#enabled-prop"&gt;enabled&lt;/a&gt;, &lt;a href="tqwidget.html#isEnabledTo"&gt;isEnabledTo&lt;/a&gt;(), &lt;a href="tqkeyevent.html"&gt;TQKeyEvent&lt;/a&gt;, &lt;a href="tqmouseevent.html"&gt;TQMouseEvent&lt;/a&gt;, and &lt;a href="tqwidget.html#enabledChange"&gt;enabledChange&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setEnabled"&gt;setEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#isEnabled"&gt;isEnabled&lt;/a&gt;().
 </doc>

@@ -4,8 +4,8 @@
   \title Grapher Plugin
 
   This example graphs data from a simple text file.  It
-  demonstrates the use of the QNPInstance::writeReady()
-  and QNPInstance::write() functions.
+  demonstrates the use of the TQNPInstance::writeReady()
+  and TQNPInstance::write() functions.
 
   To build the example, you must first build the
   <a href=nsplugin.html>TQt Netscape Plugin Extension</a> library.

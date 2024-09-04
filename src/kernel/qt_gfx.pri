@@ -1,8 +1,8 @@
 # TQt graphics 
 
 #mng support
-HEADERS += $$KERNEL_H/ntqmngio.h
-SOURCES += $$KERNEL_CPP/qmngio.cpp
+HEADERS += $$KERNEL_H/tqmngio.h
+SOURCES += $$KERNEL_CPP/tqmngio.cpp
 mng {
         system-mng {
 	    win32:LIBS += libmng.lib

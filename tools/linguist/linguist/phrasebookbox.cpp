@@ -44,7 +44,7 @@
 #include <tqlabel.h>
 #include <tqlayout.h>
 #include <tqlineedit.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpushbutton.h>
 #include <tqwhatsthis.h>
 

@@ -47,7 +47,7 @@
 #include "tqstring.h"
 #include "tqevent.h"
 #include "tqmutex.h"
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #endif // QT_H
 
 #include <tqt.h>

@@ -41,7 +41,7 @@
 #include <tqdom.h>
 #include <tqdir.h>
 #include <tqlayout.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <domtool.h>
 #include <uib.h>
 #include <ntqapplication.h>

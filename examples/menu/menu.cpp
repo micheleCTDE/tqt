@@ -11,7 +11,7 @@
 #include <tqcursor.h>
 #include <tqpopupmenu.h>
 #include <ntqapplication.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpixmap.h>
 #include <tqpainter.h>
 

@@ -22,7 +22,7 @@
 #include <tqlineedit.h>
 #include <tqspinbox.h>
 #include <tqstatusbar.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqfiledialog.h>
 #include <tqprogressdialog.h>
 #include <ntqapplication.h>

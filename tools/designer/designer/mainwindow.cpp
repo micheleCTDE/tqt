@@ -90,13 +90,13 @@
 #include <tqinputdialog.h>
 #include <tqtoolbar.h>
 #include <tqfeatures.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <tqaction.h>
 #include <tqpixmap.h>
 #include <tqworkspace.h>
 #include <tqfiledialog.h>
 #include <tqclipboard.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqbuffer.h>
 #include <tqdir.h>
 #include <tqstyle.h>

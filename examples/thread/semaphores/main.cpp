@@ -14,7 +14,7 @@
 #include <tqsemaphore.h>
 #include <tqmutex.h>
 #include <tqlayout.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqlabel.h>
 
 #if defined(TQT_NO_THREAD)

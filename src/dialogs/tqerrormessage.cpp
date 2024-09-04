@@ -47,7 +47,7 @@
 #include "tqdict.h"
 #include "tqlabel.h"
 #include "tqlayout.h"
-#include "ntqmessagebox.h"
+#include "tqmessagebox.h"
 #include "tqpushbutton.h"
 #include "tqstringlist.h"
 #include "tqstylesheet.h"

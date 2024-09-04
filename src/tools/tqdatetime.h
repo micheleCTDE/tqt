@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqstring.h"
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #endif // QT_H
 
 #include <time.h>

@@ -9,7 +9,7 @@
 
 #include "outlinetree.h"
 #include <tqfile.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 
 OutlineTree::OutlineTree( const TQString fileName, TQWidget *parent, const char *name )
     : TQListView( parent, name )

@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqsqlerror.h"
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 
 #ifndef TQT_NO_SQL
 

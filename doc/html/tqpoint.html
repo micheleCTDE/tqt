@@ -99,9 +99,9 @@ approximation of the length of the TQPoint interpreted as a vector.
 <p> Example:
 <pre>
         //TQPoint oldPos is defined somewhere else
-        MyWidget::mouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+        MyWidget::mouseMoveEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
         {
-            TQPoint vector = e-&gt;<a href="qmouseevent.html#pos">pos</a>() - oldPos;
+            TQPoint vector = e-&gt;<a href="tqmouseevent.html#pos">pos</a>() - oldPos;
             if ( vector.<a href="#manhattanLength">manhattanLength</a>() &gt; 3 )
             ... //mouse has moved more than 3 pixels since oldPos
         }

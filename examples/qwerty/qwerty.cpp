@@ -14,7 +14,7 @@
 #include <tqpopupmenu.h>
 #include <tqtextstream.h>
 #include <tqpainter.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpaintdevicemetrics.h>
 #include <tqptrlist.h>
 #include <tqfontdialog.h>

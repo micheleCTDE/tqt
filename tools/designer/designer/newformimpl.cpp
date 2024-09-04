@@ -52,7 +52,7 @@
 #include <stdlib.h>
 #include <tqcombobox.h>
 #include <tqworkspace.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 
 static int forms = 0;
 

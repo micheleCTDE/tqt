@@ -134,9 +134,9 @@ protected:
     void contentsDragMoveEvent( <a href="tqdragmoveevent.html">TQDragMoveEvent</a> *e );
     void contentsDragLeaveEvent( <a href="tqdragleaveevent.html">TQDragLeaveEvent</a> *e );
     void contentsDropEvent( <a href="tqdropevent.html">TQDropEvent</a> *e );
-    void contentsMouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> *e );
-    void contentsMousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> *e );
-    void contentsMouseReleaseEvent( <a href="qmouseevent.html">TQMouseEvent</a> *e );
+    void contentsMouseMoveEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *e );
+    void contentsMousePressEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *e );
+    void contentsMouseReleaseEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *e );
 
 private:
     <a href="tqstring.html">TQString</a> fullPath(TQListViewItem* item);
@@ -175,7 +175,7 @@ can be used in any other trees.
 #include &lt;<a href="tqpixmap-h.html">tqpixmap.h</a>&gt;
 #include &lt;<a href="tqevent-h.html">tqevent.h</a>&gt;
 #include &lt;<a href="tqpoint-h.html">tqpoint.h</a>&gt;
-#include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
+#include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqdragobject-h.html">tqdragobject.h</a>&gt;
 #include &lt;<a href="tqmime-h.html">tqmime.h</a>&gt;
 #include &lt;<a href="tqstrlist-h.html">tqstrlist.h</a>&gt;
@@ -584,7 +584,7 @@ static const int autoopenTime = 750;
         str += TQString( "\nTo\n\n   %1" )
             .arg( TQDir::<a href="tqdir.html#convertSeparators">convertSeparators</a>(fullPath(item)) );
 
-<a name="x1695"></a>        TQMessageBox::<a href="ntqmessagebox.html#information">information</a>( this, "Drop target", str, "Not implemented" );
+<a name="x1695"></a>        TQMessageBox::<a href="tqmessagebox.html#information">information</a>( this, "Drop target", str, "Not implemented" );
     } else
         e-&gt;<a href="tqdragmoveevent.html#ignore">ignore</a>();
 
@@ -610,7 +610,7 @@ TQString <a name="f481"></a>DirectoryView::fullPath(TQListViewItem* item)
     return fullpath;
 }
 
-<a name="x1684"></a>void DirectoryView::<a href="tqlistview.html#contentsMousePressEvent">contentsMousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a>* e )
+<a name="x1684"></a>void DirectoryView::<a href="tqlistview.html#contentsMousePressEvent">contentsMousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a>* e )
 {
     TQListView::<a href="tqlistview.html#contentsMousePressEvent">contentsMousePressEvent</a>(e);
     <a href="tqpoint.html">TQPoint</a> p( contentsToViewport( e-&gt;<a href="tqdropevent.html#pos">pos</a>() ) );
@@ -626,7 +626,7 @@ TQString <a name="f481"></a>DirectoryView::fullPath(TQListViewItem* item)
     }
 }
 
-<a name="x1683"></a>void DirectoryView::<a href="tqlistview.html#contentsMouseMoveEvent">contentsMouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a>* e )
+<a name="x1683"></a>void DirectoryView::<a href="tqlistview.html#contentsMouseMoveEvent">contentsMouseMoveEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a>* e )
 {
     if ( mousePressed &amp;&amp; ( presspos - e-&gt;<a href="tqdropevent.html#pos">pos</a>() ).manhattanLength() &gt; TQApplication::<a href="ntqapplication.html#startDragDistance">startDragDistance</a>() ) {
         mousePressed = FALSE;
@@ -637,14 +637,14 @@ TQString <a name="f481"></a>DirectoryView::fullPath(TQListViewItem* item)
                 <a href="tquridrag.html">TQUriDrag</a>* ud = new <a href="tquridrag.html">TQUriDrag</a>(viewport());
 <a name="x1708"></a>                ud-&gt;<a href="tquridrag.html#setFileNames">setFileNames</a>( source );
 <a name="x1670"></a>                if ( ud-&gt;<a href="tqdragobject.html#drag">drag</a>() )
-                    TQMessageBox::<a href="ntqmessagebox.html#information">information</a>( this, "Drag source",
+                    TQMessageBox::<a href="tqmessagebox.html#information">information</a>( this, "Drag source",
                     TQString("Delete ") + TQDir::convertSeparators(source), "Not implemented" );
             }
         }
     }
 }
 
-<a name="x1685"></a>void DirectoryView::<a href="tqlistview.html#contentsMouseReleaseEvent">contentsMouseReleaseEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * )
+<a name="x1685"></a>void DirectoryView::<a href="tqlistview.html#contentsMouseReleaseEvent">contentsMouseReleaseEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> * )
 {
     mousePressed = FALSE;
 }

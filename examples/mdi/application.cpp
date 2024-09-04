@@ -20,7 +20,7 @@
 #include <tqfiledialog.h>
 #include <tqlabel.h>
 #include <tqstatusbar.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqprinter.h>
 #include <ntqapplication.h>
 #include <tqpushbutton.h>

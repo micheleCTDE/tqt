@@ -79,12 +79,12 @@ public slots:
 
 protected:
     void        paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> * );
-    void        mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
-    void        mouseReleaseEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
-    void        mouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
+    void        mousePressEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
+    void        mouseReleaseEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
+    void        mouseMoveEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
     void        focusOutEvent( <a href="tqfocusevent.html">TQFocusEvent</a> * );
     void        timerEvent( <a href="tqtimerevent.html">TQTimerEvent</a> * );
-    void        resizeEvent( <a href="qresizeevent.html">TQResizeEvent</a> * );
+    void        resizeEvent( <a href="tqresizeevent.html">TQResizeEvent</a> * );
 
 private:
     void        grabAround(TQPoint pos);
@@ -304,7 +304,7 @@ void <a name="f489"></a>MagWidget::grab()
 }
 
 
-<a name="x1801"></a>void MagWidget::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+<a name="x1801"></a>void MagWidget::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
     if ( !grabbing ) {          // prepare to grab...
         grabbing = TRUE;
@@ -313,18 +313,18 @@ void <a name="f489"></a>MagWidget::grab()
         grabx = -1;
         graby = -1;
     } else {                    // REALLY prepare to grab
-<a name="x1780"></a>        grabx = <a href="tqwidget.html#mapToGlobal">mapToGlobal</a>(e-&gt;<a href="qmouseevent.html#pos">pos</a>()).x();
-        graby = <a href="tqwidget.html#mapToGlobal">mapToGlobal</a>(e-&gt;<a href="qmouseevent.html#pos">pos</a>()).y();
+<a name="x1780"></a>        grabx = <a href="tqwidget.html#mapToGlobal">mapToGlobal</a>(e-&gt;<a href="tqmouseevent.html#pos">pos</a>()).x();
+        graby = <a href="tqwidget.html#mapToGlobal">mapToGlobal</a>(e-&gt;<a href="tqmouseevent.html#pos">pos</a>()).y();
     }
 }
 
 
 
-<a name="x1802"></a>void MagWidget::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * e )
+<a name="x1802"></a>void MagWidget::<a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> * e )
 {
     if ( grabbing &amp;&amp; grabx &gt;= 0 &amp;&amp; graby &gt;= 0 ) {
         grabbing = FALSE;
-        grabAround(e-&gt;<a href="qmouseevent.html#pos">pos</a>());
+        grabAround(e-&gt;<a href="tqmouseevent.html#pos">pos</a>());
         <a href="tqwidget.html#releaseMouse">releaseMouse</a>();
     }
 }
@@ -364,16 +364,16 @@ void <a name="f490"></a>MagWidget::grabAround(TQPoint pos)
 }
 
 
-<a name="x1800"></a>void MagWidget::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+<a name="x1800"></a>void MagWidget::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
     if ( grabbing || pm.<a href="tqpixmap.html#isNull">isNull</a>() ||
-         e-&gt;<a href="qmouseevent.html#pos">pos</a>().y() &gt; height() - (zoom ? zoom-&gt;<a href="tqwidget.html#fontMetrics">fontMetrics</a>().height() - 4 : 0) ||
-         e-&gt;<a href="qmouseevent.html#pos">pos</a>().y() &lt; (zoom ? zoom-&gt;<a href="tqwidget.html#height">height</a>()+4 : 4) ) {
+         e-&gt;<a href="tqmouseevent.html#pos">pos</a>().y() &gt; height() - (zoom ? zoom-&gt;<a href="tqwidget.html#fontMetrics">fontMetrics</a>().height() - 4 : 0) ||
+         e-&gt;<a href="tqmouseevent.html#pos">pos</a>().y() &lt; (zoom ? zoom-&gt;<a href="tqwidget.html#height">height</a>()+4 : 4) ) {
         rgb-&gt;<a href="tqlabel.html#setText">setText</a>( "" );
     } else {
         int x,y;
-        x = e-&gt;<a href="qmouseevent.html#pos">pos</a>().x() / z;
-        y = (e-&gt;<a href="qmouseevent.html#pos">pos</a>().y() - ( zoom ? zoom-&gt;<a href="tqwidget.html#height">height</a>() : 0 ) - 4) / z;
+        x = e-&gt;<a href="tqmouseevent.html#pos">pos</a>().x() / z;
+        y = (e-&gt;<a href="tqmouseevent.html#pos">pos</a>().y() - ( zoom ? zoom-&gt;<a href="tqwidget.html#height">height</a>() : 0 ) - 4) / z;
         <a href="tqstring.html">TQString</a> pixelinfo;
 <a name="x1777"></a>        if ( image.<a href="tqimage.html#valid">valid</a>(x,y) )
         {
@@ -414,7 +414,7 @@ void <a name="f490"></a>MagWidget::grabAround(TQPoint pos)
 }
 
 
-<a name="x1806"></a>void MagWidget::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="qresizeevent.html">TQResizeEvent</a> * )
+<a name="x1806"></a>void MagWidget::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="tqresizeevent.html">TQResizeEvent</a> * )
 {
     rgb-&gt;<a href="tqwidget.html#setGeometry">setGeometry</a>( 0, height() - rgb-&gt;<a href="tqwidget.html#height">height</a>(), width(), rgb-&gt;<a href="tqwidget.html#height">height</a>() );
     grab();

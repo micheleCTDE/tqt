@@ -214,10 +214,10 @@
 "TQMainWindow/usesTextLabel" tqmainwindow.html#usesTextLabel-prop
 "TQMenuBar/defaultUp" tqmenubar.html#defaultUp-prop
 "TQMenuBar/separator" tqmenubar.html#separator-prop
-"QMessageBox/icon" ntqmessagebox.html#icon-prop
-"QMessageBox/iconPixmap" ntqmessagebox.html#iconPixmap-prop
-"QMessageBox/text" ntqmessagebox.html#text-prop
-"QMessageBox/textFormat" ntqmessagebox.html#textFormat-prop
+"TQMessageBox/icon" tqmessagebox.html#icon-prop
+"TQMessageBox/iconPixmap" tqmessagebox.html#iconPixmap-prop
+"TQMessageBox/text" tqmessagebox.html#text-prop
+"TQMessageBox/textFormat" tqmessagebox.html#textFormat-prop
 "TQMultiLineEdit/alignment" tqmultilineedit.html#alignment-prop
 "TQMultiLineEdit/atBeginning" tqmultilineedit.html#atBeginning-prop
 "TQMultiLineEdit/atEnd" tqmultilineedit.html#atEnd-prop

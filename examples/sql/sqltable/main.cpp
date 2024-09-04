@@ -11,7 +11,7 @@
 #include <tqsqldatabase.h>
 #include <tqdatatable.h>
 #include <tqsqlcursor.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 
 /* Modify the following to match your environment */
 #define DRIVER       "TQSQLITE"  /* see the TQt SQL documentation for a list of available drivers */

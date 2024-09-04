@@ -16,9 +16,9 @@ styles {
 
 	x11|embedded|!macx-*:styles -= mac
 	contains( styles, mac ) {
-		HEADERS +=$$STYLES_H/qmacstyle_mac.h \
-                          $$STYLES_H/qmacstylepixmaps_mac_p.h
-		SOURCES +=$$STYLES_CPP/qmacstyle_mac.cpp
+		HEADERS +=$$STYLES_H/tqmacstyle_mac.h \
+                          $$STYLES_H/tqmacstylepixmaps_mac_p.h
+		SOURCES +=$$STYLES_CPP/tqmacstyle_mac.cpp
 		HEADERS *= $$STYLES_CPP/qaquastyle_p.h 
 		SOURCES *= $$STYLES_CPP/qaquastyle_p.cpp 
 

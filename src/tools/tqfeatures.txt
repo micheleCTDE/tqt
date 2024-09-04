@@ -988,7 +988,7 @@ SeeAlso: ???
 Feature: MESSAGEBOX
 Section: Widgets
 Requires: DIALOG PUSHBUTTON LABEL
-Name: QMessageBox
+Name: TQMessageBox
 SeeAlso: ???
 
 Feature: TABDIALOG
@@ -1018,7 +1018,7 @@ SeeAlso: ???
 Feature: PRINTDIALOG
 Section: Widgets
 Requires: DIALOG LISTVIEW PRINTER COMBOBOX LABEL BUTTONGROUP SPINBOX RADIOBUTTON PUSHBUTTON DIR
-Name: QPrintDialog
+Name: TQPrintDialog
 SeeAlso: ???
 
 Feature: PROGRESSDIALOG

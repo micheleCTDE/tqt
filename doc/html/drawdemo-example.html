@@ -180,7 +180,7 @@ public slots:
 protected:
     void   drawIt( <a href="tqpainter.html">TQPainter</a> * );
     void   paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> * );
-    void   resizeEvent( <a href="qresizeevent.html">TQResizeEvent</a> * );
+    void   resizeEvent( <a href="tqresizeevent.html">TQResizeEvent</a> * );
 private:
     <a href="tqprinter.html">TQPrinter</a>     *printer;
     <a href="tqbuttongroup.html">TQButtonGroup</a> *bgroup;
@@ -329,7 +329,7 @@ void DrawView::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpai
 // Moves the button group to the upper right corner
 // of the widget.
 
-<a name="x1089"></a>void DrawView::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="qresizeevent.html">TQResizeEvent</a> * )
+<a name="x1089"></a>void DrawView::<a href="tqwidget.html#resizeEvent">resizeEvent</a>( <a href="tqresizeevent.html">TQResizeEvent</a> * )
 {
 <a name="x1086"></a>    bgroup-&gt;<a href="tqwidget.html#move">move</a>( <a href="tqwidget.html#width">width</a>()-bgroup-&gt;<a href="tqwidget.html#width">width</a>(), 0 );
 }

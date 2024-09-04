@@ -40,7 +40,7 @@
 #include <ntqapplication.h>
 #include <tqclipboard.h>
 #include <tqurl.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqdir.h>
 #include <tqfile.h>
 #include <tqprocess.h>

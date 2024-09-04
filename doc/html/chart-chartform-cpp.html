@@ -45,7 +45,7 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="tqfont-h.html">tqfont.h</a>&gt;
 #include &lt;<a href="tqfontdialog-h.html">tqfontdialog.h</a>&gt;
 #include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
-#include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
+#include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqpixmap-h.html">tqpixmap.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="tqprinter-h.html">tqprinter.h</a>&gt;
@@ -346,7 +346,7 @@ void <a name="f152"></a>ChartForm::fileSaveAs()
     if ( !filename.<a href="tqstring.html#isEmpty">isEmpty</a>() ) {
         int answer = 0;
 <a name="x2878"></a>        if ( TQFile::<a href="tqfile.html#exists">exists</a>( filename ) )
-<a name="x2889"></a>            answer = TQMessageBox::<a href="ntqmessagebox.html#warning">warning</a>(
+<a name="x2889"></a>            answer = TQMessageBox::<a href="tqmessagebox.html#warning">warning</a>(
                             this, "Chart -- Overwrite File",
                             TQString( "Overwrite\n\'%1\'?" ).
                                 arg( filename ),
@@ -417,7 +417,7 @@ bool <a name="f157"></a>ChartForm::okToClear()
             msg = TQString( "Chart '%1'\n" ).arg( m_filename );
         msg += "has been changed.";
 
-        int x = TQMessageBox::<a href="ntqmessagebox.html#information">information</a>( this, "Chart -- Unsaved Changes",
+        int x = TQMessageBox::<a href="tqmessagebox.html#information">information</a>( this, "Chart -- Unsaved Changes",
                                           msg, "&amp;Save", "Cancel", "&amp;Abandon",
                                           0, 1 );
         switch( x ) {
@@ -551,7 +551,7 @@ void <a name="f164"></a>ChartForm::helpHelp()
 
 void <a name="f165"></a>ChartForm::helpAbout()
 {
-<a name="x2886"></a>    TQMessageBox::<a href="ntqmessagebox.html#about">about</a>( this, "Chart -- About",
+<a name="x2886"></a>    TQMessageBox::<a href="tqmessagebox.html#about">about</a>( this, "Chart -- About",
                         "&lt;center&gt;&lt;h1&gt;&lt;font color=blue&gt;Chart&lt;font&gt;&lt;/h1&gt;&lt;/center&gt;"
                         "&lt;p&gt;Chart your data with &lt;i&gt;chart&lt;/i&gt;.&lt;/p&gt;"
                         );
@@ -560,7 +560,7 @@ void <a name="f165"></a>ChartForm::helpAbout()
 
 void <a name="f166"></a>ChartForm::helpAboutTQt()
 {
-<a name="x2887"></a>    TQMessageBox::<a href="ntqmessagebox.html#aboutTQt">aboutTQt</a>( this, "Chart -- About TQt" );
+<a name="x2887"></a>    TQMessageBox::<a href="tqmessagebox.html#aboutTQt">aboutTQt</a>( this, "Chart -- About TQt" );
 }
 
 </pre><!-- eof -->

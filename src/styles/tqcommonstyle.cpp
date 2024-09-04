@@ -59,7 +59,7 @@
 #include "tqdockarea.h"
 #include "tqheader.h"
 #include "tqspinbox.h"
-#include "ntqrangecontrol.h"
+#include "tqrangecontrol.h"
 #include "tqgroupbox.h"
 #include "tqslider.h"
 #include "tqlistview.h"
@@ -170,7 +170,7 @@ static void tqt_style_control_element_data_null_cleanup() {
     TQStyleControlElementData_null =0;
 }
 
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 
 // Keep in sync with duplicate definition in tqobject.cpp
 class TQStyleControlElementDataPrivate {

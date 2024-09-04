@@ -43,7 +43,7 @@
 #include "tqimage.h"
 #include "ntqapplication.h"
 #include "tqdatastream.h"
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #include "qt_x11_p.h"
 #include <X11/cursorfont.h>
 

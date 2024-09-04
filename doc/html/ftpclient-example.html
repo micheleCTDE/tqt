@@ -62,7 +62,7 @@ commands. The GUI parts are done in the Designer.
 #include &lt;<a href="tqlineedit-h.html">tqlineedit.h</a>&gt;
 #include &lt;<a href="tqspinbox-h.html">tqspinbox.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
-#include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
+#include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
 #include &lt;<a href="tqprogressdialog-h.html">tqprogressdialog.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
@@ -109,7 +109,7 @@ void FtpMainWindow::uploadFile()
 
     <a href="tqfile.html">TQFile</a> *file = new <a href="tqfile.html">TQFile</a>( fileName );
     if ( !file-&gt;<a href="tqfile.html#open">open</a>( <a href="tqfile.html#open">IO_ReadOnly</a> ) ) {
-<a name="x767"></a>        TQMessageBox::<a href="ntqmessagebox.html#critical">critical</a>( this, tr("Upload error"),
+<a name="x767"></a>        TQMessageBox::<a href="tqmessagebox.html#critical">critical</a>( this, tr("Upload error"),
                 tr("Can't open file '%1' for reading.").arg(fileName) );
         delete file;
         return;
@@ -155,7 +155,7 @@ void FtpMainWindow::downloadFile()
     // asynchronous download operation
     <a href="tqfile.html">TQFile</a> *file = new <a href="tqfile.html">TQFile</a>( fileName );
     if ( !file-&gt;<a href="tqfile.html#open">open</a>( <a href="tqfile.html#open">IO_WriteOnly</a> ) ) {
-        TQMessageBox::<a href="ntqmessagebox.html#critical">critical</a>( this, tr("Download error"),
+        TQMessageBox::<a href="tqmessagebox.html#critical">critical</a>( this, tr("Download error"),
                 tr("Can't open file '%1' for writing.").arg(fileName) );
         delete file;
         return;
@@ -251,7 +251,7 @@ void FtpMainWindow::ftp_commandFinished()
 void FtpMainWindow::ftp_done( bool error )
 {
     if ( error ) {
-<a name="x754"></a>        TQMessageBox::<a href="ntqmessagebox.html#critical">critical</a>( this, tr("FTP Error"), ftp-&gt;<a href="tqftp.html#errorString">errorString</a>() );
+<a name="x754"></a>        TQMessageBox::<a href="tqmessagebox.html#critical">critical</a>( this, tr("FTP Error"), ftp-&gt;<a href="tqftp.html#errorString">errorString</a>() );
 
         // If we are connected, but not logged in, it is not meaningful to stay
         // connected to the server since the error is a really fatal one (login

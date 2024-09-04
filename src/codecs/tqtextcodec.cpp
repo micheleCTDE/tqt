@@ -51,7 +51,7 @@
 #include "tqvaluelist.h"
 #include "tqtextcodecfactory.h"
 #include "tqutfcodec.h"
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #ifndef TQT_NO_CODECS
 #include "tqhebrewcodec.h"
 #include "tqtsciicodec.h"

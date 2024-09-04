@@ -51,7 +51,7 @@
 #include <tqaction.h>
 #include <tqstatusbar.h>
 #include <tqsettings.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqtextview.h>
 #include <tqstyle.h>
 

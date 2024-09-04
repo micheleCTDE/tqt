@@ -57,7 +57,7 @@
 #include "tqstyle.h"
 #include "tqstylefactory.h"
 #include "tqfile.h"
-#include "ntqmessagebox.h"
+#include "tqmessagebox.h"
 #include "tqdir.h"
 #include "tqfileinfo.h"
 #ifdef TQ_WS_WIN
@@ -281,7 +281,7 @@
   TQApplication. This can be useful if you wish to share code between
   a non-GUI server and a GUI client.
 
-  \headerfile ntqnamespace.h
+  \headerfile tqnamespace.h
   \headerfile ntqwindowdefs.h
   \headerfile tqglobal.h
 */

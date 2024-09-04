@@ -2,7 +2,7 @@
 <class>EditorForm</class>
 <include location="global" impldecl="in implementation">tqfile.h</include>
 <include location="global" impldecl="in implementation">tqfontdatabase.h</include>
-<include location="global" impldecl="in implementation">ntqmessagebox.h</include>
+<include location="global" impldecl="in implementation">tqmessagebox.h</include>
 <include location="global" impldecl="in implementation">ntqapplication.h</include>
 <include location="global" impldecl="in implementation">tqfiledialog.h</include>
 <include location="global" impldecl="in implementation">tqtextstream.h</include>

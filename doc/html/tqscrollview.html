@@ -453,7 +453,7 @@ contents.
 <h3 class=fn>int <a name="contentsHeight"></a>TQScrollView::contentsHeight () const
 </h3><p>Returns the height of the contents area.
 See the <a href="tqscrollview.html#contentsHeight-prop">"contentsHeight"</a> property for details.
-<h3 class=fn>void <a name="contentsMouseDoubleClickEvent"></a>TQScrollView::contentsMouseDoubleClickEvent ( <a href="qmouseevent.html">TQMouseEvent</a>&nbsp;*&nbsp;e )<tt> [virtual protected]</tt>
+<h3 class=fn>void <a name="contentsMouseDoubleClickEvent"></a>TQScrollView::contentsMouseDoubleClickEvent ( <a href="tqmouseevent.html">TQMouseEvent</a>&nbsp;*&nbsp;e )<tt> [virtual protected]</tt>
 </h3>
 This event handler is called whenever the TQScrollView receives a
 <a href="tqwidget.html#mouseDoubleClickEvent">mouseDoubleClickEvent</a>(): the click position in <em>e</em> is translated to be a
@@ -461,7 +461,7 @@ point on the contents.
 <p> The default implementation generates a normal mouse press event.
 
 <p>Reimplemented in <a href="tqlistview.html#contentsMouseDoubleClickEvent">TQListView</a>.
-<h3 class=fn>void <a name="contentsMouseMoveEvent"></a>TQScrollView::contentsMouseMoveEvent ( <a href="qmouseevent.html">TQMouseEvent</a>&nbsp;*&nbsp;e )<tt> [virtual protected]</tt>
+<h3 class=fn>void <a name="contentsMouseMoveEvent"></a>TQScrollView::contentsMouseMoveEvent ( <a href="tqmouseevent.html">TQMouseEvent</a>&nbsp;*&nbsp;e )<tt> [virtual protected]</tt>
 </h3>
 This event handler is called whenever the TQScrollView receives a
 <a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>(): the mouse position in <em>e</em> is translated to be a point
@@ -469,7 +469,7 @@ on the contents.
 
 <p>Examples: <a href="canvas-example.html#x2950">canvas/canvas.cpp</a> and <a href="tutorial2-06.html#x2585">chart/canvasview.cpp</a>.
 <p>Reimplemented in <a href="tqlistview.html#contentsMouseMoveEvent">TQListView</a>.
-<h3 class=fn>void <a name="contentsMousePressEvent"></a>TQScrollView::contentsMousePressEvent ( <a href="qmouseevent.html">TQMouseEvent</a>&nbsp;*&nbsp;e )<tt> [virtual protected]</tt>
+<h3 class=fn>void <a name="contentsMousePressEvent"></a>TQScrollView::contentsMousePressEvent ( <a href="tqmouseevent.html">TQMouseEvent</a>&nbsp;*&nbsp;e )<tt> [virtual protected]</tt>
 </h3>
 This event handler is called whenever the TQScrollView receives a
 <a href="tqwidget.html#mousePressEvent">mousePressEvent</a>(): the press position in <em>e</em> is translated to be a point
@@ -477,7 +477,7 @@ on the contents.
 
 <p>Examples: <a href="canvas-example.html#x2951">canvas/canvas.cpp</a> and <a href="tutorial2-06.html#x2586">chart/canvasview.cpp</a>.
 <p>Reimplemented in <a href="tqlistview.html#contentsMousePressEvent">TQListView</a>.
-<h3 class=fn>void <a name="contentsMouseReleaseEvent"></a>TQScrollView::contentsMouseReleaseEvent ( <a href="qmouseevent.html">TQMouseEvent</a>&nbsp;*&nbsp;e )<tt> [virtual protected]</tt>
+<h3 class=fn>void <a name="contentsMouseReleaseEvent"></a>TQScrollView::contentsMouseReleaseEvent ( <a href="tqmouseevent.html">TQMouseEvent</a>&nbsp;*&nbsp;e )<tt> [virtual protected]</tt>
 </h3>
 This event handler is called whenever the TQScrollView receives a
 <a href="tqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>(): the release position in <em>e</em> is translated to be a
@@ -824,7 +824,7 @@ contents. Reimplement this if <a href="#drawContents">drawContents</a>() is too 
 (for example, if you don't want to open a <a href="tqpainter.html">TQPainter</a> on the
 viewport). The paint event is passed in <em>pe</em>.
 
-<h3 class=fn>void <a name="viewportResizeEvent"></a>TQScrollView::viewportResizeEvent ( <a href="qresizeevent.html">TQResizeEvent</a>&nbsp;* )<tt> [virtual protected]</tt>
+<h3 class=fn>void <a name="viewportResizeEvent"></a>TQScrollView::viewportResizeEvent ( <a href="tqresizeevent.html">TQResizeEvent</a>&nbsp;* )<tt> [virtual protected]</tt>
 </h3>
 To provide simple processing of events on the contents, this
 function receives all resize events sent to the viewport.

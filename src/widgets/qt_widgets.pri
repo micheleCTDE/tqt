@@ -34,7 +34,7 @@ widgets {
 		  $$WIDGETS_H/tqprogressbar.h \
 		  $$WIDGETS_H/tqpushbutton.h \
 		  $$WIDGETS_H/tqradiobutton.h \
-		  $$WIDGETS_H/ntqrangecontrol.h \
+		  $$WIDGETS_H/tqrangecontrol.h \
 		  $$WIDGETS_H/tqscrollbar.h \
 		  $$WIDGETS_H/tqscrollview.h \
 		  $$WIDGETS_H/tqslider.h \
@@ -96,7 +96,7 @@ widgets {
 		  $$WIDGETS_CPP/tqprogressbar.cpp \
 		  $$WIDGETS_CPP/tqpushbutton.cpp \
 		  $$WIDGETS_CPP/tqradiobutton.cpp \
-		  $$WIDGETS_CPP/qrangecontrol.cpp \
+		  $$WIDGETS_CPP/tqrangecontrol.cpp \
 		  $$WIDGETS_CPP/tqscrollbar.cpp \
 		  $$WIDGETS_CPP/tqscrollview.cpp \
 		  $$WIDGETS_CPP/tqslider.cpp \

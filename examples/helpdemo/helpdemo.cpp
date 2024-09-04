@@ -1,5 +1,5 @@
 #include <tqassistantclient.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqlineedit.h>
 #include <tqaction.h>
 #include <tqpopupmenu.h>

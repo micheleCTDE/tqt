@@ -72,7 +72,7 @@
 #include "tqregexp.h"
 #include "tqpopupmenu.h"
 #include "tqptrstack.h"
-#include "ntqmetaobject.h"
+#include "tqmetaobject.h"
 #include "tqtextbrowser.h"
 #include <private/qucom_p.h>
 #include "private/tqsyntaxhighlighter_p.h"

@@ -42,7 +42,7 @@
 #include "project.h"
 #include "sourcefile.h"
 #include "hierarchyview.h"
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqtextstream.h>
 
 SourceEditor::SourceEditor( TQWidget *parent, EditorInterface *iface, LanguageInterface *liface )

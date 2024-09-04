@@ -36,7 +36,7 @@
 **
 **********************************************************************/
 
-#include "ntqrangecontrol.h"
+#include "tqrangecontrol.h"
 
 #ifndef TQT_NO_SPINWIDGET
 

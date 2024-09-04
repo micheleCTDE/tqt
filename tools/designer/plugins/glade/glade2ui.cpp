@@ -40,7 +40,7 @@
 #include <tqfile.h>
 #include <tqimage.h>
 #include <tqprogressdialog.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqrect.h>
 #include <tqregexp.h>
 #include <tqsizepolicy.h>

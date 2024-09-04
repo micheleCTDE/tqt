@@ -42,7 +42,7 @@
 #define TQOBJECTDICT_H
 
 #ifndef QT_H
-#include "ntqmetaobject.h"
+#include "tqmetaobject.h"
 #include "tqasciidict.h"
 #endif // QT_H
 

@@ -2435,7 +2435,7 @@ TQRect TQFontMetrics::boundingRect( TQChar ch ) const
     If several of the horizontal or several of the vertical alignment
     flags are set, the resulting alignment is undefined.
 
-    These flags are defined in \c ntqnamespace.h.
+    These flags are defined in \c tqnamespace.h.
 
     If \c ExpandTabs is set in \a flgs, then: if \a tabarray is
     non-null, it specifies a 0-terminated sequence of pixel-positions
@@ -2497,7 +2497,7 @@ TQRect TQFontMetrics::boundingRect( int x, int y, int w, int h, int flgs,
     \i \c WordBreak breaks the text to fit the rectangle.
     \endlist
 
-    These flags are defined in \c ntqnamespace.h.
+    These flags are defined in \c tqnamespace.h.
 
     If \c ExpandTabs is set in \a flgs, then: if \a tabarray is
     non-null, it specifies a 0-terminated sequence of pixel-positions

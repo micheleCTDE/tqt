@@ -1234,7 +1234,7 @@ a
     </message>
   </context>
   <context>
-    <name>QMessageBox</name>
+    <name>TQMessageBox</name>
     <message>
       <source>OK</source>
       <translation>Bé</translation>
@@ -1283,7 +1283,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QPrintDialog</name>
+    <name>TQPrintDialog</name>
     <message>
       <source>locally connected</source>
       <translation>connectat localment</translation>

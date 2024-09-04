@@ -39,7 +39,7 @@
 #include "metadatabase.h"
 #include "../interfaces/languageinterface.h"
 #include <tqfiledialog.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include "mainwindow.h"
 #include "workspace.h"
 #include <stdlib.h>

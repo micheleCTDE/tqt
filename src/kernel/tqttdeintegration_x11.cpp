@@ -8,7 +8,7 @@
 #include <tqfontdialog.h>
 #include <tqlibrary.h>
 #include <tqregexp.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <stdlib.h>
 
 bool TQTDEIntegration::inited = false;

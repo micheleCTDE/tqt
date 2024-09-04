@@ -54,7 +54,7 @@
 #include "tqstylefactory.h"
 #include "tqcleanuphandler.h"
 #include "tqstyle.h"
-#include "ntqmetaobject.h"
+#include "tqmetaobject.h"
 #include "tqguardedptr.h"
 #if defined(TQT_THREAD_SUPPORT)
 #include "tqthread.h"

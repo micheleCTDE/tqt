@@ -42,7 +42,7 @@
 #define TQDRAWUTIL_H
 
 #ifndef QT_H
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #include "tqstring.h" // char*->TQString conversion
 #endif // QT_H
 

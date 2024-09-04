@@ -8,7 +8,7 @@ dialogs {
 		  $$DIALOGS_H/tqerrormessage.h \
 		  $$DIALOGS_H/tqfiledialog.h \
 		  $$DIALOGS_H/tqfontdialog.h \
-		  $$DIALOGS_H/ntqmessagebox.h \
+		  $$DIALOGS_H/tqmessagebox.h \
 		  $$DIALOGS_H/tqprogressdialog.h \
 		  $$DIALOGS_H/tqtabdialog.h \
 		  $$DIALOGS_H/tqwizard.h \
@@ -16,15 +16,15 @@ dialogs {
 
         !embedded:mac:SOURCES  += $$DIALOGS_CPP/tqfiledialog_mac.cpp $$DIALOGS_CPP/tqcolordialog_mac.cpp
 	win32:SOURCES += $$DIALOGS_CPP/tqfiledialog_win.cpp
-	unix:SOURCES += $$DIALOGS_CPP/qprintdialog.cpp
-	unix:HEADERS   += $$DIALOGS_H/ntqprintdialog.h 
+	unix:SOURCES += $$DIALOGS_CPP/tqprintdialog.cpp
+	unix:HEADERS   += $$DIALOGS_H/tqprintdialog.h 
 
 	SOURCES += $$DIALOGS_CPP/tqcolordialog.cpp \
 		  $$DIALOGS_CPP/tqdialog.cpp \
 		  $$DIALOGS_CPP/tqerrormessage.cpp \
 		  $$DIALOGS_CPP/tqfiledialog.cpp \
 		  $$DIALOGS_CPP/tqfontdialog.cpp \
-		  $$DIALOGS_CPP/qmessagebox.cpp \
+		  $$DIALOGS_CPP/tqmessagebox.cpp \
 		  $$DIALOGS_CPP/tqprogressdialog.cpp \
 		  $$DIALOGS_CPP/tqtabdialog.cpp \
 		  $$DIALOGS_CPP/tqwizard.cpp \

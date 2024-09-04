@@ -67,8 +67,8 @@ public:
     // Low-level drag and drop
     void dragEnterEvent( <a href="tqdragenterevent.html">TQDragEnterEvent</a> *evt );
     void dropEvent( <a href="tqdropevent.html">TQDropEvent</a> *evt );
-    void mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> *evt );
-    void mouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> * );
+    void mousePressEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *evt );
+    void mouseMoveEvent( <a href="tqmouseevent.html">TQMouseEvent</a> * );
 private:
     int dragging;
 };
@@ -205,14 +205,14 @@ const char* green_icon[]={
 }
 
 
-<a name="x2832"></a>void DDListBox::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *evt )
+<a name="x2832"></a>void DDListBox::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *evt )
 {
     TQListBox::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( evt );
     dragging = TRUE;
 }
 
 
-<a name="x2831"></a>void DDListBox::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> * )
+<a name="x2831"></a>void DDListBox::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> * )
 {
     if ( dragging ) {
         <a href="tqdragobject.html">TQDragObject</a> *d = new <a href="tqtextdrag.html">TQTextDrag</a>( currentText(), this );

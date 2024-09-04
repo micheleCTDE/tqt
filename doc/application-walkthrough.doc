@@ -395,7 +395,7 @@ will be closed, and because we used the \e WDestructiveClose widget
 flag in the \link #ApplicationWindow <i>ApplicationWindow()</i> constructor\endlink, 
 the widget will be deleted.
 
-\printline QMessageBox
+\printline TQMessageBox
 \printuntil {
 
 Otherwise we ask the user: What do you want to do?  

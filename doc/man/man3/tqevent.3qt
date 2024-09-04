@@ -13,7 +13,7 @@ TQEvent \- The base class of all event classes. Event objects contain event para
 .PP
 Inherits Qt.
 .PP
-Inherited by TQTimerEvent, QMouseEvent, QWheelEvent, TQTabletEvent, TQKeyEvent, TQFocusEvent, TQPaintEvent, QMoveEvent, QResizeEvent, TQCloseEvent, TQIconDragEvent, QShowEvent, TQHideEvent, TQContextMenuEvent, TQIMEvent, TQDropEvent, TQDragLeaveEvent, TQChildEvent, and TQCustomEvent.
+Inherited by TQTimerEvent, TQMouseEvent, QWheelEvent, TQTabletEvent, TQKeyEvent, TQFocusEvent, TQPaintEvent, TQMoveEvent, TQResizeEvent, TQCloseEvent, TQIconDragEvent, QShowEvent, TQHideEvent, TQContextMenuEvent, TQIMEvent, TQDropEvent, TQDragLeaveEvent, TQChildEvent, and TQCustomEvent.
 .PP
 .SS "Public Members"
 .in +1c
@@ -55,13 +55,13 @@ This enum type defines the valid event types in Qt. The event types and the spec
 .TP
 \fCTQEvent::Timer\fR - Regular timer events, TQTimerEvent.
 .TP
-\fCTQEvent::MouseButtonPress\fR - Mouse press, QMouseEvent.
+\fCTQEvent::MouseButtonPress\fR - Mouse press, TQMouseEvent.
 .TP
-\fCTQEvent::MouseButtonRelease\fR - Mouse release, QMouseEvent.
+\fCTQEvent::MouseButtonRelease\fR - Mouse release, TQMouseEvent.
 .TP
-\fCTQEvent::MouseButtonDblClick\fR - Mouse press again, QMouseEvent.
+\fCTQEvent::MouseButtonDblClick\fR - Mouse press again, TQMouseEvent.
 .TP
-\fCTQEvent::MouseMove\fR - Mouse move, QMouseEvent.
+\fCTQEvent::MouseMove\fR - Mouse move, TQMouseEvent.
 .TP
 \fCTQEvent::KeyPress\fR - Key press (including Shift, for example), TQKeyEvent.
 .TP
@@ -83,9 +83,9 @@ This enum type defines the valid event types in Qt. The event types and the spec
 .TP
 \fCTQEvent::Paint\fR - Screen update necessary, TQPaintEvent.
 .TP
-\fCTQEvent::Move\fR - Widget's position changed, QMoveEvent.
+\fCTQEvent::Move\fR - Widget's position changed, TQMoveEvent.
 .TP
-\fCTQEvent::Resize\fR - Widget's size changed, QResizeEvent.
+\fCTQEvent::Resize\fR - Widget's size changed, TQResizeEvent.
 .TP
 \fCTQEvent::Show\fR - Widget was shown on screen, QShowEvent.
 .TP

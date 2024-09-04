@@ -44,7 +44,7 @@
 #define TQSIMPLEINPUT_CONTEXT_H
 
 #include <tqinputcontext.h>
-#include <ntqnamespace.h>
+#include <tqnamespace.h>
 
 #define QT_KEYSEQUENCE_MAX_LEN 6
 #define UNITIZE(tqkey) (0x02000000|tqkey)

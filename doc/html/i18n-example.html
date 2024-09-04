@@ -168,7 +168,7 @@ void <a name="f526"></a>MyWidget::initChoices(TQWidget* parent)
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="tqtranslator-h.html">tqtranslator.h</a>&gt;
 #include &lt;<a href="tqfileinfo-h.html">tqfileinfo.h</a>&gt;
-#include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
+#include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqcheckbox-h.html">tqcheckbox.h</a>&gt;
 #include &lt;<a href="tqvbox-h.html">tqvbox.h</a>&gt;
 #include &lt;<a href="tqlayout-h.html">tqlayout.h</a>&gt;
@@ -235,7 +235,7 @@ MyWidget* showLang(TQString lang)
     <a href="tqfileinfo.html">TQFileInfo</a> fi( lang );
 
 <a name="x1937"></a>    if ( !fi.<a href="tqfileinfo.html#exists">exists</a>() ) {
-<a name="x1940"></a>        TQMessageBox::<a href="ntqmessagebox.html#warning">warning</a>( 0, "File error",
+<a name="x1940"></a>        TQMessageBox::<a href="tqmessagebox.html#warning">warning</a>( 0, "File error",
                               TQString("Cannot find translation for language: "+lang+
                                       "\n(try eg. 'de', 'ko' or 'no')") );
         return 0;

@@ -56,7 +56,7 @@
 //
 
 #ifndef QT_H
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #endif // QT_H
 
 #ifndef TQT_NO_EFFECTS

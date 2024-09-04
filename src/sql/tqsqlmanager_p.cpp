@@ -48,7 +48,7 @@
 #include "tqsqlform.h"
 #include "tqsqldriver.h"
 #include "tqstring.h"
-#include "ntqmessagebox.h"
+#include "tqmessagebox.h"
 #include "tqbitarray.h"
 
 //#define QT_DEBUG_DATAMANAGER

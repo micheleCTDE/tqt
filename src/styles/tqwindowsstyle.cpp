@@ -54,7 +54,7 @@
 #include "tqcombobox.h"
 #include "tqlistbox.h"
 #include "tqwidget.h"
-#include "ntqrangecontrol.h"
+#include "tqrangecontrol.h"
 #include "tqscrollbar.h"
 #include "tqslider.h"
 #include "tqtabwidget.h"

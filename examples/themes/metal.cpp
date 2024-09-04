@@ -22,7 +22,7 @@
 #include "tqimage.h"
 #include "tqpushbutton.h"
 #include "tqwidget.h"
-#include "ntqrangecontrol.h"
+#include "tqrangecontrol.h"
 #include "tqscrollbar.h"
 #include "tqslider.h"
 #include <limits.h>

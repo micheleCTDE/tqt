@@ -13,7 +13,7 @@
 #include <tqtextview.h>
 #include <tqpushbutton.h>
 #include <ntqapplication.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 
 #include <stdlib.h>
 

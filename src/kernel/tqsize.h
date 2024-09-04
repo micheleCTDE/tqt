@@ -49,7 +49,7 @@ class TQ_EXPORT TQSize
 // ### Make TQSize inherit TQt in TQt 4.0
 {
 public:
-    // ### Move this enum to ntqnamespace.h in TQt 4.0
+    // ### Move this enum to tqnamespace.h in TQt 4.0
     enum ScaleMode {
 	ScaleFree,
 	ScaleMin,

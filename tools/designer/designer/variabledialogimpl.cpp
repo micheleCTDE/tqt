@@ -35,7 +35,7 @@
 #include <tqgroupbox.h>
 #include <tqlineedit.h>
 #include <tqcombobox.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 
 #include "metadatabase.h"
 #include "formwindow.h"

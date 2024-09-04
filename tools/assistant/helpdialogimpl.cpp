@@ -49,7 +49,7 @@
 #include <tqheader.h>
 #include <tqlabel.h>
 #include <tqlineedit.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpixmap.h>
 #include <tqprogressbar.h>
 #include <tqptrlist.h>

@@ -49,7 +49,7 @@
 #include "pixmapcollection.h"
 #include "hierarchyview.h"
 #include <stdlib.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include "popupmenueditor.h"
 #include "menubareditor.h"
 

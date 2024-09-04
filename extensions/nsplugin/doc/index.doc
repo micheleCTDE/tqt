@@ -23,10 +23,10 @@ protocol. Modern versions of MSIE do not support this protocol.
 
 The Netscape Plugin Extension consists of the follow classes:
 \list
-\i \l QNPlugin
-\i \l QNPInstance
-\i \l QNPWidget
-\i \l QNPStream
+\i \l TQNPlugin
+\i \l TQNPInstance
+\i \l TQNPWidget
+\i \l TQNPStream
 \endlist
 
 \section1 How-to
@@ -48,7 +48,7 @@ The Netscape Plugin Extension consists of the follow classes:
  \i Build the Netscape Plugin extension library, found in the
 	\c{extensions/nsplugin/src} directory of your TQt distribution.
 	This produces a static library to be linked with your plugin code.
- \i Read the \link qnplugin.html plugin class documentation \endlink, and
+ \i Read the \link tqnplugin.html plugin class documentation \endlink, and
 	examine the \link nsplugin-examples.html example plugins \endlink.
  \i Do most of your development as a stand-alone TQt application - debugging
 	Netscape Plugins is cumbersome.  You may want to use \c{signal(2)}

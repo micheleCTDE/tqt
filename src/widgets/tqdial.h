@@ -44,7 +44,7 @@
 
 #ifndef QT_H
 #include "tqwidget.h"
-#include "ntqrangecontrol.h"
+#include "tqrangecontrol.h"
 #endif // QT_H
 
 #ifndef TQT_NO_DIAL

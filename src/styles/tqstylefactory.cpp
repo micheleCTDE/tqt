@@ -64,7 +64,7 @@
 #if !defined( TQT_NO_STYLE_MAC ) && defined( TQ_WS_MAC )
 TQString p2qstring(const unsigned char *c); //tqglobal.cpp
 #include "qt_mac.h"
-#include "qmacstyle_mac.h"
+#include "tqmacstyle_mac.h"
 #endif
 #include <stdlib.h>
 

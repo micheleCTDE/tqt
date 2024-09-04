@@ -209,9 +209,9 @@ private:
     while( ++i &lt;= 2560 )
 <a name="x1446"></a><a name="x1433"></a>        l-&gt;<a href="tqlistbox.html#insertItem">insertItem</a>( TQString::<a href="tqstring.html#fromLatin1">fromLatin1</a>( "Item " ) + TQString::number( i ),
                        i );
-<a name="x1441"></a>    columns-&gt;<a href="ntqrangecontrol.html#setRange">setRange</a>( 1, 256 );
+<a name="x1441"></a>    columns-&gt;<a href="tqrangecontrol.html#setRange">setRange</a>( 1, 256 );
 <a name="x1443"></a>    columns-&gt;<a href="tqspinbox.html#setValue">setValue</a>( 1 );
-    rows-&gt;<a href="ntqrangecontrol.html#setRange">setRange</a>( 1, 256 );
+    rows-&gt;<a href="tqrangecontrol.html#setRange">setRange</a>( 1, 256 );
     rows-&gt;<a href="tqspinbox.html#setValue">setValue</a>( 256 );
 
 <a name="x1445"></a>    <a href="tqobject.html#connect">connect</a>( columns, TQ_SIGNAL(<a href="tqspinbox.html#valueChanged">valueChanged</a>(int)), this, TQ_SLOT(setNumCols()) );

@@ -45,7 +45,7 @@
 
 #include "tqlocale.h"
 #include "tqlocale_p.h"
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 
 #ifdef QT_QLOCALE_USES_FCVT
 # include <tqmutex.h>

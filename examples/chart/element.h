@@ -2,7 +2,7 @@
 #define ELEMENT_H
 
 #include <tqcolor.h>
-#include <ntqnamespace.h>
+#include <tqnamespace.h>
 #include <tqstring.h>
 #include <tqvaluevector.h>
 

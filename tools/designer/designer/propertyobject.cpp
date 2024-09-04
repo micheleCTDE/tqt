@@ -35,7 +35,7 @@
 #include "metadatabase.h"
 #include <tqptrvector.h>
 #include <tqptrlist.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <ntqvariant.h>
 
 PropertyObject::PropertyObject( const TQWidgetList &objs )

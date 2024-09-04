@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqsignal.h"
-#include "ntqmetaobject.h"
+#include "tqmetaobject.h"
 #include "tqguardedptr.h"
 
 /*!

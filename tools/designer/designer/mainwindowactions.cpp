@@ -44,7 +44,7 @@
 #include <tqsignalmapper.h>
 #include <tqstylefactory.h>
 #include <tqworkspace.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqstatusbar.h>
 #include <tqlistbox.h>
 #include <tqclipboard.h>

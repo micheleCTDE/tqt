@@ -15,7 +15,7 @@
 #include <tqpixmap.h>
 #include <tqevent.h>
 #include <tqpoint.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqdragobject.h>
 #include <tqmime.h>
 #include <tqstrlist.h>

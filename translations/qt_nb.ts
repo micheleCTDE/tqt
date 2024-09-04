@@ -1235,7 +1235,7 @@ til
     </message>
   </context>
   <context>
-    <name>QMessageBox</name>
+    <name>TQMessageBox</name>
     <message>
       <source>OK</source>
       <translation>OK</translation>
@@ -1277,7 +1277,7 @@ til
     </message>
   </context>
   <context>
-    <name>QPrintDialog</name>
+    <name>TQPrintDialog</name>
     <message>
       <source>locally connected</source>
       <translation>lokal tilkobling</translation>

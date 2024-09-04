@@ -41,7 +41,7 @@
 #include <tqdragobject.h>
 #include <tqfontinfo.h>
 #include <tqaccel.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <tqeventloop.h>
 
 TQPtrList<MainWindow> *MainWindow::windows = 0;

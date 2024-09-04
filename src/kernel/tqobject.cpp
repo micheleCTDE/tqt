@@ -44,7 +44,7 @@
 #include "tqobjectlist.h"
 #include "tqsignalslotimp.h"
 #include "tqregexp.h"
-#include "ntqmetaobject.h"
+#include "tqmetaobject.h"
 #include <private/qucom_p.h>
 #include "qucomextra_p.h"
 #include "tqptrvector.h"
@@ -314,7 +314,7 @@ TQMetaCallEvent::~TQMetaCallEvent()
 { }
 
 /*!
-    \class TQt ntqnamespace.h
+    \class TQt tqnamespace.h
 
     \brief The TQt class is a namespace for miscellaneous identifiers
     that need to be global-like.

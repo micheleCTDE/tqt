@@ -47,7 +47,7 @@
 #include <tqptrdict.h>
 #include <tqobjectlist.h>
 #include <tqstrlist.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <tqwidgetlist.h>
 #include <tqmainwindow.h>
 #include <tqregexp.h>

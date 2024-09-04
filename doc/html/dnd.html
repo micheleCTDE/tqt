@@ -173,7 +173,7 @@ void MyWidget::load()
     <a href="tqfile.html">TQFile</a> in(current_file_name);
     if ( in.<a href="tqfile.html#open">open</a>(IO_ReadOnly) ) {
         if ( !MyCadDrag::decode(in.<a href="tqiodevice.html#readAll">readAll</a>(), current_design) ) {
-            TQMessageBox::<a href="ntqmessagebox.html#warning">warning</a>( this, "Format error",
+            TQMessageBox::<a href="tqmessagebox.html#warning">warning</a>( this, "Format error",
                 tr("The file \"%1\" is not in any supported format")
                     .arg(current_file_name)
             );

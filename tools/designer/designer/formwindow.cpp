@@ -63,12 +63,12 @@
 #include <tqstatusbar.h>
 #include <ntqapplication.h>
 #include <tqpalette.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpopupmenu.h>
 #include <tqsizegrip.h>
 #include <tqpushbutton.h>
 #include <tqwhatsthis.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <tqtooltip.h>
 #include <tqfeatures.h>
 #include <tqaccel.h>

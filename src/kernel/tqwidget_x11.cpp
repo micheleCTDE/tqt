@@ -40,7 +40,7 @@
 
 #include "ntqapplication.h"
 #include "qapplication_p.h"
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #include "tqpaintdevicemetrics.h"
 #include "tqpainter.h"
 #include "tqbitmap.h"

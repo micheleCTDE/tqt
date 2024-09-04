@@ -63,8 +63,8 @@ public:
 protected:
     void updateMask();
     void paintEvent( <a href="tqpaintevent.html">TQPaintEvent</a> *);
-    void mousePressEvent( <a href="qmouseevent.html">TQMouseEvent</a> *);
-    void mouseMoveEvent( <a href="qmouseevent.html">TQMouseEvent</a> *);
+    void mousePressEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *);
+    void mouseMoveEvent( <a href="tqmouseevent.html">TQMouseEvent</a> *);
     void drawClock( <a href="tqpainter.html">TQPainter</a>* );
 
 private slots:
@@ -113,16 +113,16 @@ private:
 <a name="x1204"></a>    internalTimer-&gt;<a href="tqtimer.html#start">start</a>( 5000 );               // emit signal every 5 seconds
 }
 
-void AnalogClock::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+void AnalogClock::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
     if(<a href="tqwidget.html#isTopLevel">isTopLevel</a>())
-        clickPos = e-&gt;<a href="qmouseevent.html#pos">pos</a>() + TQPoint(<a href="tqwidget.html#geometry">geometry</a>().topLeft() - frameGeometry().topLeft());
+        clickPos = e-&gt;<a href="tqmouseevent.html#pos">pos</a>() + TQPoint(<a href="tqwidget.html#geometry">geometry</a>().topLeft() - frameGeometry().topLeft());
 }
 
-<a name="x1206"></a>void AnalogClock::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
+<a name="x1206"></a>void AnalogClock::<a href="tqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *e )
 {
     if(<a href="tqwidget.html#isTopLevel">isTopLevel</a>())
-<a name="x1181"></a>        <a href="tqwidget.html#move">move</a>( e-&gt;<a href="qmouseevent.html#globalPos">globalPos</a>() - clickPos );
+<a name="x1181"></a>        <a href="tqwidget.html#move">move</a>( e-&gt;<a href="tqmouseevent.html#globalPos">globalPos</a>() - clickPos );
 }
 
 //

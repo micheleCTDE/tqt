@@ -344,8 +344,8 @@ void TQDialog::hideDefault()
   Hides special buttons which are rather shown in the titlebar
   on WinCE, to conserve screen space.
 */
-# include "ntqmessagebox.h"
-extern const char * mb_texts[]; // Defined in qmessagebox.cpp
+# include "tqmessagebox.h"
+extern const char * mb_texts[]; // Defined in tqmessagebox.cpp
 void TQDialog::hideSpecial()
 {
     // "OK"     buttons are hidden, and (Ok) shown on titlebar

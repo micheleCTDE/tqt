@@ -42,7 +42,7 @@
 #include <tqptrlist.h>
 #include <tqstringlist.h>
 #include <tqdir.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqguardedptr.h>
 #include <stdlib.h>
 #include <stdio.h>

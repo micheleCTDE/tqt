@@ -83,7 +83,7 @@
 #include <tqtextview.h>
 #include <tqtextbrowser.h>
 #include <tqframe.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <tqwidgetstack.h>
 #include <tqwizard.h>
 #include <tqvaluelist.h>

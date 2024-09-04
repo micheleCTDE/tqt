@@ -48,10 +48,10 @@
 
 #include <tqfeatures.h>
 #include <tqwidget.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <ntqapplication.h>
 #include <tqlayout.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqlistbox.h>
 #include <tqiconview.h>
 #include <tqtextedit.h>

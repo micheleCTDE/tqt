@@ -9,7 +9,7 @@
 #include <ntqapplication.h>
 #include <tqkeycode.h>
 #include <tqaccel.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 
 #include "view.h"
 

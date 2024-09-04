@@ -77,7 +77,7 @@ void ArchiveDialog::fetch( <a href="tqlistviewitem.html">TQListViewItem</a> *it 
 void ArchiveDialog::fetchDone( bool error )
 {
     if (error) {
-<a name="x478"></a>        TQMessageBox::<a href="ntqmessagebox.html#critical">critical</a>(this, "Error fetching",
+<a name="x478"></a>        TQMessageBox::<a href="tqmessagebox.html#critical">critical</a>(this, "Error fetching",
                               "An error occurred when fetching this document: "
                               + articleFetcher.errorString(),
                               TQMessageBox::Ok, TQMessageBox::NoButton);
@@ -96,7 +96,7 @@ void ArchiveDialog::search()
     }
 
     if (myLineEdit-&gt;text() == "") {
-        TQMessageBox::<a href="ntqmessagebox.html#critical">critical</a>(this, "Empty query",
+        TQMessageBox::<a href="tqmessagebox.html#critical">critical</a>(this, "Empty query",
                               "Please type a search string.",
                               TQMessageBox::Ok, TQMessageBox::NoButton);
     } else {
@@ -120,7 +120,7 @@ void ArchiveDialog::search()
 void ArchiveDialog::searchDone( bool error )
 {
     if (error) {
-        TQMessageBox::<a href="ntqmessagebox.html#critical">critical</a>(this, "Error searching",
+        TQMessageBox::<a href="tqmessagebox.html#critical">critical</a>(this, "Error searching",
                               "An error occurred when searching: "
                               + articleSearcher.errorString(),
                               TQMessageBox::Ok, TQMessageBox::NoButton);

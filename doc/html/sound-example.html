@@ -93,7 +93,7 @@ private:
 
 #include "sound.h"
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
-#include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
+#include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
 
 <a name="f581"></a>SoundPlayer::SoundPlayer() :
@@ -105,7 +105,7 @@ private:
         // Bail out.  Programs in which sound is not critical
         // could just silently (hehe) ignore the lack of a server.
         //
-<a name="x2812"></a>        TQMessageBox::<a href="ntqmessagebox.html#warning">warning</a>(this,"No Sound",
+<a name="x2812"></a>        TQMessageBox::<a href="tqmessagebox.html#warning">warning</a>(this,"No Sound",
                 "&lt;p&gt;&lt;b&gt;Sorry, you are not running the Network Audio System.&lt;/b&gt;"
                 "&lt;p&gt;If you have the `au' command, run it in the background before this program. "
                 "The latest release of the Network Audio System can be obtained from:"

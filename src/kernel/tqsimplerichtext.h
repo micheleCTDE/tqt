@@ -42,7 +42,7 @@
 #define TQSIMPLERICHTEXT_H
 
 #ifndef QT_H
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #include "tqstring.h"
 #include "tqregion.h"
 #endif // QT_H

@@ -29,7 +29,7 @@
 #include <tqdatetime.h>
 #include <tqglobal.h>
 #include <tqimage.h>
-#include <ntqmetaobject.h>  // All moc genereated code has this include
+#include <tqmetaobject.h>  // All moc genereated code has this include
 #include <tqobject.h>
 #include <tqpainter.h>
 #include <tqpixmap.h>

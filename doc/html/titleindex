@@ -533,8 +533,8 @@ TQLocale Class | tqlocale.html
 TQLocale Member List | tqlocale-members.html
 TQMacMime Class | tqmacmime.html
 TQMacMime Member List | tqmacmime-members.html
-QMacStyle Class | qmacstyle.html
-QMacStyle Member List | qmacstyle-members.html
+TQMacStyle Class | tqmacstyle.html
+TQMacStyle Member List | tqmacstyle-members.html
 QMag | qmag-example.html
 TQMainWindow Class | tqmainwindow.html
 TQMainWindow Member List | tqmainwindow-members.html
@@ -550,12 +550,12 @@ TQMenuBar Class | tqmenubar.html
 TQMenuBar Member List | tqmenubar-members.html
 TQMenuData Class | tqmenudata.html
 TQMenuData Member List | tqmenudata-members.html
-QMessageBox Class | ntqmessagebox.html
-QMessageBox Member List | qmessagebox-members.html
-QMetaObject Class | ntqmetaobject.html
-QMetaObject Member List | qmetaobject-members.html
-QMetaProperty Class | qmetaproperty.html
-QMetaProperty Member List | qmetaproperty-members.html
+TQMessageBox Class | tqmessagebox.html
+TQMessageBox Member List | tqmessagebox-members.html
+TQMetaObject Class | tqmetaobject.html
+TQMetaObject Member List | tqmetaobject-members.html
+TQMetaProperty Class | tqmetaproperty.html
+TQMetaProperty Member List | tqmetaproperty-members.html
 TQMimeSource Class | tqmimesource.html
 TQMimeSource Member List | tqmimesource-members.html
 TQMimeSourceFactory Class | tqmimesourcefactory.html
@@ -571,10 +571,10 @@ TQMotifStyle Class | tqmotifstyle.html
 TQMotifStyle Member List | tqmotifstyle-members.html
 TQMotifWidget Class | tqmotifwidget.html
 TQMotifWidget Member List | tqmotifwidget-members.html
-QMouseEvent Class | qmouseevent.html
-QMouseEvent Member List | qmouseevent-members.html
-QMoveEvent Class | qmoveevent.html
-QMoveEvent Member List | qmoveevent-members.html
+TQMouseEvent Class | tqmouseevent.html
+TQMouseEvent Member List | tqmouseevent-members.html
+TQMoveEvent Class | tqmoveevent.html
+TQMoveEvent Member List | tqmoveevent-members.html
 TQMovie Class | tqmovie.html
 TQMovie Member List | tqmovie-members.html
 TQMultiLineEdit Class | tqmultilineedit.html
@@ -583,14 +583,14 @@ TQMutex Class | tqmutex.html
 TQMutex Member List | tqmutex-members.html
 TQMutexLocker Class | tqmutexlocker.html
 TQMutexLocker Member List | tqmutexlocker-members.html
-QNPInstance Class | qnpinstance.html
-QNPInstance Member List | qnpinstance-members.html
-QNPStream Class | qnpstream.html
-QNPStream Member List | qnpstream-members.html
-QNPWidget Class | qnpwidget.html
-QNPWidget Member List | qnpwidget-members.html
-QNPlugin Class | qnplugin.html
-QNPlugin Member List | qnplugin-members.html
+TQNPInstance Class | tqnpinstance.html
+TQNPInstance Member List | tqnpinstance-members.html
+TQNPStream Class | tqnpstream.html
+TQNPStream Member List | tqnpstream-members.html
+TQNPWidget Class | tqnpwidget.html
+TQNPWidget Member List | tqnpwidget-members.html
+TQNPlugin Class | tqnplugin.html
+TQNPlugin Member List | tqnplugin-members.html
 TQNetworkOperation Class | tqnetworkoperation.html
 TQNetworkOperation Member List | tqnetworkoperation-members.html
 TQNetworkProtocol Class | tqnetworkprotocol.html
@@ -662,8 +662,8 @@ TQPushButton Class | tqpushbutton.html
 TQPushButton Member List | tqpushbutton-members.html
 TQRadioButton Class | tqradiobutton.html
 TQRadioButton Member List | tqradiobutton-members.html
-QRangeControl Class | ntqrangecontrol.html
-QRangeControl Member List | qrangecontrol-members.html
+TQRangeControl Class | tqrangecontrol.html
+TQRangeControl Member List | tqrangecontrol-members.html
 TQRect Class | tqrect.html
 TQRect Member List | tqrect-members.html
 TQRegExp Class | tqregexp.html
@@ -672,8 +672,8 @@ TQRegExpValidator Class | tqregexpvalidator.html
 TQRegExpValidator Member List | tqregexpvalidator-members.html
 TQRegion Class | tqregion.html
 TQRegion Member List | tqregion-members.html
-QResizeEvent Class | qresizeevent.html
-QResizeEvent Member List | qresizeevent-members.html
+TQResizeEvent Class | tqresizeevent.html
+TQResizeEvent Member List | tqresizeevent-members.html
 TQSGIStyle Class | tqsgistyle.html
 TQSGIStyle Member List | tqsgistyle-members.html
 TQScrollBar Class | tqscrollbar.html
@@ -1166,14 +1166,14 @@ tqlistbox.h Include File | tqlistbox-h.html
 tqlistview.h Include File | tqlistview-h.html
 tqlocale.h Include File | tqlocale-h.html
 tqlocalfs.h Include File | tqlocalfs-h.html
-qmacstyle_mac.h Include File | qmacstyle_mac-h.html
+tqmacstyle_mac.h Include File | tqmacstyle_mac-h.html
 tqmainwindow.h Include File | tqmainwindow-h.html
 tqmap.h Include File | tqmap-h.html
 tqmemarray.h Include File | tqmemarray-h.html
 tqmenubar.h Include File | tqmenubar-h.html
 tqmenudata.h Include File | tqmenudata-h.html
-ntqmessagebox.h Include File | qmessagebox-h.html
-ntqmetaobject.h Include File | qmetaobject-h.html
+tqmessagebox.h Include File | tqmessagebox-h.html
+tqmetaobject.h Include File | tqmetaobject-h.html
 tqmime.h Include File | tqmime-h.html
 tqmotif.h Include File | tqmotif-h.html
 tqmotifdialog.h Include File | tqmotifdialog-h.html
@@ -1183,10 +1183,10 @@ tqmotifwidget.h Include File | tqmotifwidget-h.html
 tqmovie.h Include File | tqmovie-h.html
 tqmultilineedit.h Include File | tqmultilineedit-h.html
 tqmutex.h Include File | tqmutex-h.html
-ntqnamespace.h Include File | qnamespace-h.html
+tqnamespace.h Include File | tqnamespace-h.html
 tqnetwork.h Example File | tqnetwork-h.html
 tqnetworkprotocol.h Include File | tqnetworkprotocol-h.html
-ntqnp.h Include File | qnp-h.html
+tqnp.h Include File | tqnp-h.html
 tqobject.h Include File | tqobject-h.html
 tqobjectcleanuphandler.h Include File | tqobjectcleanuphandler-h.html
 tqobjectlist.h Include File | tqobjectlist-h.html
@@ -1216,7 +1216,7 @@ tqptrstack.h Include File | tqptrstack-h.html
 tqptrvector.h Include File | tqptrvector-h.html
 tqpushbutton.h Include File | tqpushbutton-h.html
 tqradiobutton.h Include File | tqradiobutton-h.html
-ntqrangecontrol.h Include File | qrangecontrol-h.html
+tqrangecontrol.h Include File | tqrangecontrol-h.html
 tqrect.h Include File | tqrect-h.html
 tqregexp.h Include File | tqregexp-h.html
 tqregion.h Include File | tqregion-h.html

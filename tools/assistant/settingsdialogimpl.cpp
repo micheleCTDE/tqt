@@ -45,7 +45,7 @@
 #include <tqlineedit.h>
 #include <tqlistbox.h>
 #include <tqlistview.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqptrstack.h>
 #include <tqsettings.h>
 #include <tqtimer.h>

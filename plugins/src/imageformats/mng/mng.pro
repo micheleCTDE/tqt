@@ -1,5 +1,5 @@
 TEMPLATE = lib
-TARGET  += qmng
+TARGET  += tqmng
 
 CONFIG  += qt plugin
 DESTDIR  = ../../../imageformats

@@ -34,7 +34,7 @@
 
 #include "cppcompletion.h"
 #include <tqobject.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <tqobjectlist.h>
 #include <tqregexp.h>
 

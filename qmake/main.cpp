@@ -40,7 +40,7 @@
 #include "property.h"
 #include "option.h"
 #include "makefile.h"
-#include <ntqnamespace.h>
+#include <tqnamespace.h>
 #include <tqregexp.h>
 #include <tqdir.h>
 #include <stdio.h>

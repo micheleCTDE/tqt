@@ -51,7 +51,7 @@
 #include "tqtoolbutton.h"
 
 #ifdef Q_OS_MACX
-#include <qmacstyle_mac.h>
+#include <tqmacstyle_mac.h>
 #endif
 
 /*!

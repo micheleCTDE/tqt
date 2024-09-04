@@ -14,7 +14,7 @@
 #include <tqpushbutton.h>
 #include <tqpainter.h>
 #include <tqpixmap.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqlayout.h>
 #include <tqlabel.h>
 #include <tqmultilineedit.h>

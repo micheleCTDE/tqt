@@ -45,7 +45,7 @@
 #ifndef QT_H
 #include "tqobjectdefs.h"
 #include "tqstring.h"
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #endif // QT_H
 
 // Class forward definitions

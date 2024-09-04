@@ -10,7 +10,7 @@
 #include <tqaccel.h>
 #include <ntqapplication.h>
 #include <tqmenubar.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpopupmenu.h>
 
 MainWindow::MainWindow( TQWidget *parent, const char *name )

@@ -48,7 +48,7 @@
 #include <tqlayout.h>
 #include <tqmainwindow.h>
 #include <tqmenudata.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqobjectlist.h>
 #include <tqpainter.h>
 #include <tqstyle.h>

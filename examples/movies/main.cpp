@@ -12,7 +12,7 @@
 #include <tqpushbutton.h>
 #include <tqlabel.h>
 #include <tqpainter.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqmovie.h>
 #include <tqvbox.h>
 

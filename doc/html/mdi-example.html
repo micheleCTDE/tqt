@@ -146,7 +146,7 @@ private:
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
-#include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
+#include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqprinter-h.html">tqprinter.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
@@ -329,7 +329,7 @@ void <a name="f541"></a>ApplicationWindow::closeWindow()
 
 void <a name="f542"></a>ApplicationWindow::about()
 {
-<a name="x2036"></a>    TQMessageBox::<a href="ntqmessagebox.html#about">about</a>( this, "TQt Application Example",
+<a name="x2036"></a>    TQMessageBox::<a href="tqmessagebox.html#about">about</a>( this, "TQt Application Example",
                         "This example demonstrates simple use of\n "
                         "TQt's Multiple Document Interface (MDI).");
 }
@@ -337,7 +337,7 @@ void <a name="f542"></a>ApplicationWindow::about()
 
 void <a name="f543"></a>ApplicationWindow::aboutTQt()
 {
-    TQMessageBox::<a href="ntqmessagebox.html#aboutTQt">aboutTQt</a>( this, "TQt Application Example" );
+    TQMessageBox::<a href="tqmessagebox.html#aboutTQt">aboutTQt</a>( this, "TQt Application Example" );
 }
 
 
@@ -425,7 +425,7 @@ MDIWindow::~MDIWindow()
 void MDIWindow::<a href="tqwidget.html#closeEvent">closeEvent</a>( <a href="tqcloseevent.html">TQCloseEvent</a> *e )
 {
 <a name="x2069"></a>    if ( medit-&gt;<a href="tqtextedit.html#isModified">isModified</a>() ) {
-        switch( TQMessageBox::<a href="ntqmessagebox.html#warning">warning</a>( this, "Save Changes",
+        switch( TQMessageBox::<a href="tqmessagebox.html#warning">warning</a>( this, "Save Changes",
             <a href="tqobject.html#tr">tr</a>("Save changes to %1?").arg( <a href="tqwidget.html#caption">caption</a>() ),
             <a href="tqobject.html#tr">tr</a>("Yes"), tr("No"), tr("Cancel") ) ) {
         case 0:

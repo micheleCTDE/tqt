@@ -21,7 +21,7 @@
 #include <tqheader.h>
 #include <tqtabbar.h>
 #include <tqcombobox.h>
-#include <ntqrangecontrol.h>
+#include <tqrangecontrol.h>
 #include <tqlistbox.h>
 #include <tqlistview.h>
 #include <tqiconview.h>

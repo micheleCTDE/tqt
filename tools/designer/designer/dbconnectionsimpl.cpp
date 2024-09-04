@@ -42,7 +42,7 @@
 #include <tqlineedit.h>
 #include <tqpushbutton.h>
 #include <tqsqldatabase.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <ntqapplication.h>
 #include "mainwindow.h"
 #include "asciivalidator.h"

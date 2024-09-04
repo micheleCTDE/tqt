@@ -1,5 +1,5 @@
 // Include TQt Netscape Plugin classes.
-#include "ntqnp.h"
+#include "tqnp.h"
 
 // Include other TQt classes.
 #include <tqpainter.h>
@@ -9,7 +9,7 @@
 #include <tqmenubar.h>
 #include <tqpushbutton.h>
 #include <tqptrlist.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 
 // Include some C library functions.
 #include <math.h>

@@ -19,7 +19,7 @@
 #include "globjwin.h"
 #include <ntqapplication.h>
 #include <tqgl.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 
 /*
   The main program is here. 

@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqframe.h"
-#include "ntqrangecontrol.h"
+#include "tqrangecontrol.h"
 #endif // QT_H
 
 #ifndef TQT_NO_THUMBWHEEL

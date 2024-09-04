@@ -63,7 +63,7 @@
 #include "../interfaces/languageinterface.h"
 #include <tqworkspace.h>
 #include <tqaccel.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 
 #include <stdlib.h>
 

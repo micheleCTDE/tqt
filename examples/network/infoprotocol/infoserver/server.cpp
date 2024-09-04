@@ -11,7 +11,7 @@
 #include <tqpushbutton.h>
 #include <tqtextstream.h>
 #include <ntqapplication.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <stdlib.h>
 
 #include "server.h"

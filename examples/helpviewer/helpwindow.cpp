@@ -18,7 +18,7 @@
 #include <tqfile.h>
 #include <tqtextstream.h>
 #include <tqstylesheet.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqfiledialog.h>
 #include <ntqapplication.h>
 #include <tqcombobox.h>

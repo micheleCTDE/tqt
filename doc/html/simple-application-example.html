@@ -113,7 +113,7 @@ private:
 #include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
-#include &lt;<a href="qmessagebox-h.html">ntqmessagebox.h</a>&gt;
+#include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqprinter-h.html">tqprinter.h</a>&gt;
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="tqaccel-h.html">tqaccel.h</a>&gt;
@@ -354,7 +354,7 @@ void <a name="f465"></a>ApplicationWindow::print()
         return;
     }
 
-<a name="x1557"></a>    switch( TQMessageBox::<a href="ntqmessagebox.html#information">information</a>( this, "TQt Application Example",
+<a name="x1557"></a>    switch( TQMessageBox::<a href="tqmessagebox.html#information">information</a>( this, "TQt Application Example",
                                       "Do you want to save the changes"
                                       " to the document?",
                                       "Yes", "No", "Cancel",
@@ -376,7 +376,7 @@ void <a name="f465"></a>ApplicationWindow::print()
 
 void <a name="f466"></a>ApplicationWindow::about()
 {
-<a name="x1555"></a>    TQMessageBox::<a href="ntqmessagebox.html#about">about</a>( this, "TQt Application Example",
+<a name="x1555"></a>    TQMessageBox::<a href="tqmessagebox.html#about">about</a>( this, "TQt Application Example",
                         "This example demonstrates simple use of "
                         "TQMainWindow,\nTQMenuBar and TQToolBar.");
 }
@@ -384,7 +384,7 @@ void <a name="f466"></a>ApplicationWindow::about()
 
 void <a name="f467"></a>ApplicationWindow::aboutTQt()
 {
-<a name="x1556"></a>    TQMessageBox::<a href="ntqmessagebox.html#aboutTQt">aboutTQt</a>( this, "TQt Application Example" );
+<a name="x1556"></a>    TQMessageBox::<a href="tqmessagebox.html#aboutTQt">aboutTQt</a>( this, "TQt Application Example" );
 }
 </pre>
 

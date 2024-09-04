@@ -53,7 +53,7 @@
 //
 //
 #ifndef QT_H
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #include "tqrect.h"
 #include "tqptrlist.h"
 #include "tqcstring.h"

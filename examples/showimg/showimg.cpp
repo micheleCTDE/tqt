@@ -11,7 +11,7 @@
 #include "imagetexteditor.h"
 #include <tqmenubar.h>
 #include <tqfiledialog.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqpopupmenu.h>
 #include <tqlabel.h>
 #include <tqpainter.h>

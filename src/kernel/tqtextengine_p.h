@@ -40,7 +40,7 @@
 #ifndef QT_H
 #include "tqglobal.h"
 #include "tqstring.h"
-#include "ntqnamespace.h"
+#include "tqnamespace.h"
 #include <private/tqfontdata_p.h>
 #endif // QT_H
 

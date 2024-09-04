@@ -39,7 +39,7 @@
 #include "project.h"
 #include <tqpainter.h>
 #include <tqcombobox.h>
-#include <ntqmetaobject.h>
+#include <tqmetaobject.h>
 #include <tqcombobox.h>
 #include <tqlistbox.h>
 #include <tqaction.h>

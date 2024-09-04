@@ -15,7 +15,7 @@
 
 #include "sound.h"
 #include <ntqapplication.h>
-#include <ntqmessagebox.h>
+#include <tqmessagebox.h>
 #include <tqmenubar.h>
 
 SoundPlayer::SoundPlayer() :

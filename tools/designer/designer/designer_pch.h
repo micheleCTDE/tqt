@@ -21,8 +21,8 @@
 #include <tqlistbox.h>
 #include <tqlistview.h>
 #include <tqmap.h>
-#include <ntqmessagebox.h>
-#include <ntqmetaobject.h>
+#include <tqmessagebox.h>
+#include <tqmetaobject.h>
 #include <tqobjectlist.h>
 #include <tqpainter.h>
 #include <tqpixmap.h>
