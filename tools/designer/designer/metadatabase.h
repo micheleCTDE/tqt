@@ -34,7 +34,7 @@
 #ifndef METADATABASE_H
 #define METADATABASE_H
 
-#include <ntqvariant.h>
+#include <tqvariant.h>
 #include <tqstring.h>
 #include <tqstringlist.h>
 #include <tqmap.h>

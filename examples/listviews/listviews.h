@@ -10,7 +10,7 @@
 #ifndef LISTVIEWS_H
 #define LISTVIEWS_H
 
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 #include <tqstring.h>
 #include <tqobject.h>
 #include <tqdatetime.h>

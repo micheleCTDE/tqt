@@ -3,7 +3,7 @@
 
 #include <tqtoolbutton.h>
 #include <tqtoolbar.h>
-#include <ntqvariant.h>
+#include <tqvariant.h>
 
 class AccessibleFactory : public TQAccessibleFactoryInterface, public TQLibraryInterface
 {

@@ -42,7 +42,7 @@
 #define TQSQLPROPERTYMAP_H
 
 #ifndef QT_H
-#include "ntqvariant.h"
+#include "tqvariant.h"
 #include "tqstring.h"
 #endif // QT_H
 

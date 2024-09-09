@@ -51,7 +51,7 @@ and works like the main window of a mail client.
 #ifndef LISTVIEWS_H
 #define LISTVIEWS_H
 
-#include &lt;<a href="qsplitter-h.html">ntqsplitter.h</a>&gt;
+#include &lt;<a href="tqsplitter-h.html">tqsplitter.h</a>&gt;
 #include &lt;<a href="tqstring-h.html">tqstring.h</a>&gt;
 #include &lt;<a href="tqobject-h.html">tqobject.h</a>&gt;
 #include &lt;<a href="tqdatetime-h.html">tqdatetime.h</a>&gt;
@@ -177,7 +177,7 @@ protected:
 
 // -----------------------------------------------------------------
 
-class ListViews : public <a href="ntqsplitter.html">TQSplitter</a>
+class ListViews : public <a href="tqsplitter.html">TQSplitter</a>
 {
     TQ_OBJECT
 
@@ -313,7 +313,7 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
 // -----------------------------------------------------------------
 
 <a name="f211"></a>ListViews::ListViews( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
-    : <a href="ntqsplitter.html">TQSplitter</a>( TQt::Horizontal, parent, name )
+    : <a href="tqsplitter.html">TQSplitter</a>( TQt::Horizontal, parent, name )
 {
     lstFolders.setAutoDelete( TRUE );
 
@@ -325,9 +325,9 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
     setupFolders();
 
 <a name="x152"></a>    folders-&gt;<a href="tqlistview.html#setRootIsDecorated">setRootIsDecorated</a>( TRUE );
-    <a href="ntqsplitter.html#setResizeMode">setResizeMode</a>( folders, TQSplitter::KeepSize );
+    <a href="tqsplitter.html#setResizeMode">setResizeMode</a>( folders, TQSplitter::KeepSize );
 
-    <a href="ntqsplitter.html">TQSplitter</a> *vsplitter = new <a href="ntqsplitter.html">TQSplitter</a>( TQt::Vertical, this );
+    <a href="tqsplitter.html">TQSplitter</a> *vsplitter = new <a href="tqsplitter.html">TQSplitter</a>( TQt::Vertical, this );
 
     messages = new <a href="tqlistview.html">TQListView</a>( vsplitter );
     messages-&gt;<a href="tqlistview.html#addColumn">addColumn</a>( "Sender" );
@@ -341,7 +341,7 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
         menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( TQString( "Context Item %1" ).arg( i ) );
 <a name="x143"></a>    <a href="tqobject.html#connect">connect</a>(messages, TQ_SIGNAL( <a href="tqlistview.html#contextMenuRequested">contextMenuRequested</a>( <a href="tqlistviewitem.html">TQListViewItem</a> *, const <a href="tqpoint.html">TQPoint</a>&amp; , int ) ),
             this, TQ_SLOT( slotRMB( <a href="tqlistviewitem.html">TQListViewItem</a> *, const <a href="tqpoint.html">TQPoint</a> &amp;, int ) ) );
-<a name="x161"></a>    vsplitter-&gt;<a href="ntqsplitter.html#setResizeMode">setResizeMode</a>( messages, TQSplitter::KeepSize );
+<a name="x161"></a>    vsplitter-&gt;<a href="tqsplitter.html#setResizeMode">setResizeMode</a>( messages, TQSplitter::KeepSize );
 
     message = new <a href="tqlabel.html">TQLabel</a>( vsplitter );
     message-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignTop );
@@ -367,7 +367,7 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
 
     <a href="tqvaluelist.html">TQValueList</a>&lt;int&gt; lst;
 <a name="x160"></a>    lst.<a href="tqptrlist.html#append">append</a>( 170 );
-    <a href="ntqsplitter.html#setSizes">setSizes</a>( lst );
+    <a href="tqsplitter.html#setSizes">setSizes</a>( lst );
 }
 
 void <a name="f212"></a>ListViews::initFolders()

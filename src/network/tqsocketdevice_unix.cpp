@@ -84,7 +84,7 @@ static inline int qt_socket_socket(int domain, int type, int protocol)
 
 #ifndef TQT_NO_NETWORK
 
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 
 #include <errno.h>
 #include <sys/types.h>

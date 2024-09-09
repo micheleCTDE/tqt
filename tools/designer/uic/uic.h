@@ -39,7 +39,7 @@
 #include <tqmap.h>
 #include <tqtextstream.h>
 #include <tqpalette.h>
-#include <ntqvariant.h>
+#include <tqvariant.h>
 
 class Uic : public TQt
 {

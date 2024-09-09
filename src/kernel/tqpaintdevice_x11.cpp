@@ -271,7 +271,7 @@ TQPaintDeviceX11Data* TQPaintDevice::getX11Data( bool def ) const
     low-level access. Using this function is not portable.
 
     The HANDLE type varies with platform; see \c tqpaintdevice.h and
-    \c ntqwindowdefs.h for details.
+    \c tqwindowdefs.h for details.
 
     \sa x11Display()
 */

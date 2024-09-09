@@ -64,7 +64,7 @@ class TQString;
 
 #ifdef TQ_WS_X11
 #include "tqmemarray.h"
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include <private/qt_x11_p.h>
 #endif
 

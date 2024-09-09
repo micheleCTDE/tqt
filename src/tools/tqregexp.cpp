@@ -50,7 +50,7 @@
 #include "tqmap.h"
 #include "tqptrvector.h"
 #include "tqstring.h"
-#include "ntqtl.h"
+#include "tqtl.h"
 
 #ifdef TQT_THREAD_SUPPORT
 #include "tqthreadstorage.h"

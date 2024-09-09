@@ -43,7 +43,7 @@
 #ifndef TQT_NO_ACCEL
 
 #include "tqaccel.h"
-#include "ntqshared.h"
+#include "tqshared.h"
 #include "tqvaluelist.h"
 #ifndef TQT_NO_REGEXP
 # include "tqregexp.h"

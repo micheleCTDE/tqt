@@ -272,5 +272,5 @@ inline bool TQRect::contains( int x, int y ) const
 	   y >= y1 && y <= y2;
 }
 #define Q_DEFINED_QRECT
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQRECT_H

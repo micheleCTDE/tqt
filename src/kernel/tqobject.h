@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqobjectdefs.h"
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqstring.h"
 #include "tqevent.h"
 #include "tqmutex.h"
@@ -288,5 +288,5 @@ inline TQString TQObject::trUtf8( const char *sourceText, const char * ) {
 
 
 #define Q_DEFINED_QOBJECT
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQOBJECT_H

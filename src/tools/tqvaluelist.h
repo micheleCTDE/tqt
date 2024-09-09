@@ -42,8 +42,8 @@
 #define TQVALUELIST_H
 
 #ifndef QT_H
-#include "ntqtl.h"
-#include "ntqshared.h"
+#include "tqtl.h"
+#include "tqshared.h"
 #include "tqdatastream.h"
 #endif // QT_H
 
@@ -677,5 +677,5 @@ TQ_INLINE_TEMPLATES TQDataStream& operator<<( TQDataStream& s, const TQValueList
 
 #define Q_DEFINED_QVALUELIST
 #define Q_DEFINED_QVALUELIST
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQVALUELIST_H

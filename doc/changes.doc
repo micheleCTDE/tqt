@@ -331,10 +331,10 @@ This class provides a simple interface for HTTP downloads and uploads.
 \section2 Compatibility with the Standard Template Library (STL)
 
 Support for the C++ Standard Template Library has been added to the
-\link qt-template-lib.html TQt Template Library (QTL)\endlink.  The QTL
+\link qt-template-lib.html TQt Template Library (TQTL)\endlink.  The TQTL
 classes now contain appropriate copy constructors and typedefs so that
 they can be freely mixed with other STL containers and algorithms.  In
-addition, new member functions have been added to QTL template classes
+addition, new member functions have been added to TQTL template classes
 which correspond to STL-style naming conventions (e.g., push_back()).
 
 

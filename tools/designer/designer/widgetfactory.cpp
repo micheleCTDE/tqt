@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <ntqvariant.h> // HP-UX compiler need this here
+#include <tqvariant.h> // HP-UX compiler need this here
 #include "widgetfactory.h"
 #include <widgetdatabase.h>
 #include "metadatabase.h"
@@ -92,7 +92,7 @@
 #include <tqmainwindow.h>
 #include <tqmenubar.h>
 #include <ntqapplication.h>
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 #include <tqtoolbox.h>
 #include <tqsizegrip.h>
 #ifndef TQT_NO_SQL

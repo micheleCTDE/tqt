@@ -34,7 +34,7 @@
 #ifndef WIDGETFACTORY_H
 #define WIDGETFACTORY_H
 
-#include <ntqvariant.h>
+#include <tqvariant.h>
 #include <tqiconset.h>
 #include <tqstring.h>
 #include <tqintdict.h>

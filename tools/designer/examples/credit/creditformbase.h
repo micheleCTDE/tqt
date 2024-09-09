@@ -9,7 +9,7 @@
 #ifndef CREDITFORMBASE_H
 #define CREDITFORMBASE_H
 
-#include <ntqvariant.h>
+#include <tqvariant.h>
 #include <tqdialog.h>
 class TQVBoxLayout; 
 class TQHBoxLayout; 

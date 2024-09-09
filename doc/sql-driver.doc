@@ -709,7 +709,7 @@ public:
     QNullResult( const TQSqlDriver* d ): TQSqlResult( d ) {}
     ~QNullResult() {}
 protected:
-    QVariant    data( int ) { return QVariant(); }
+    TQVariant    data( int ) { return TQVariant(); }
     bool        reset ( const TQString& ) { return FALSE; }
     bool        fetch( int ) { return FALSE; }
     bool        fetchFirst() { return FALSE; }

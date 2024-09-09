@@ -13,7 +13,7 @@ TQWidget \- The base class of all user interface objects
 .PP
 Inherits TQObject and TQPaintDevice.
 .PP
-Inherited by TQButton, TQFrame, TQDialog, TQComboBox, TQDataBrowser, TQDataView, TQDateTimeEditBase, TQDateTimeEdit, TQDesktopWidget, TQDial, TQDockArea, TQGLWidget, TQHeader, TQMainWindow, TQMotifWidget, TQNPWidget, TQScrollBar, TQSizeGrip, TQSlider, TQSpinBox, QSplashScreen, TQStatusBar, TQTabBar, TQTabWidget, TQWorkspace, and QXtWidget.
+Inherited by TQButton, TQFrame, TQDialog, TQComboBox, TQDataBrowser, TQDataView, TQDateTimeEditBase, TQDateTimeEdit, TQDesktopWidget, TQDial, TQDockArea, TQGLWidget, TQHeader, TQMainWindow, TQMotifWidget, TQNPWidget, TQScrollBar, TQSizeGrip, TQSlider, TQSpinBox, TQSplashScreen, TQStatusBar, TQTabBar, TQTabWidget, TQWorkspace, and QXtWidget.
 .PP
 .SS "Public Members"
 .in +1c
@@ -927,7 +927,7 @@ Inherited by TQButton, TQFrame, TQDialog, TQComboBox, TQDataBrowser, TQDataView,
 .BI "virtual void \fBdropEvent\fR ( TQDropEvent * )"
 .br
 .ti -1c
-.BI "virtual void \fBshowEvent\fR ( QShowEvent * )"
+.BI "virtual void \fBshowEvent\fR ( TQShowEvent * )"
 .br
 .ti -1c
 .BI "virtual void \fBhideEvent\fR ( TQHideEvent * )"
@@ -1389,7 +1389,7 @@ Reimplemented from TQObject.
 .SH "TQWidget * TQWidget::find ( WId id )\fC [static]\fR"
 Returns a pointer to the widget with window identifer/handle \fIid\fR.
 .PP
-The window identifier type depends on the underlying window system, see ntqwindowdefs.h for the actual definition. If there is no widget with this identifier, 0 is returned.
+The window identifier type depends on the underlying window system, see tqwindowdefs.h for the actual definition. If there is no widget with this identifier, 0 is returned.
 .SH "TQFocusData * TQWidget::focusData ()\fC [protected]\fR"
 Returns the focus data for this widget's top-level widget.
 .PP
@@ -2288,12 +2288,12 @@ Examples:
 .)l aclock/main.cpp, life/main.cpp, popup/popup.cpp, t1/main.cpp, t3/main.cpp, t4/main.cpp, and toplevel/options.ui.h.
 .PP
 Reimplemented in TQDialog and TQMenuBar.
-.SH "void TQWidget::showEvent ( QShowEvent * )\fC [virtual protected]\fR"
+.SH "void TQWidget::showEvent ( TQShowEvent * )\fC [virtual protected]\fR"
 This event handler can be reimplemented in a subclass to receive widget show events.
 .PP
 Non-spontaneous show events are sent to widgets immediately before they are shown. The spontaneous show events of top-level widgets are delivered afterwards.
 .PP
-See also event() and QShowEvent.
+See also event() and TQShowEvent.
 .PP
 Example: tqdir/tqdir.cpp.
 .SH "void TQWidget::showFullScreen ()\fC [slot]\fR"

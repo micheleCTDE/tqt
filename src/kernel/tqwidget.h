@@ -42,7 +42,7 @@
 #define TQWIDGET_H
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqobject.h"
 #include "tqpaintdevice.h"
 #include "tqpalette.h"
@@ -1042,6 +1042,6 @@ struct TQ_EXPORT TQWExtra {
 };
 
 #define Q_DEFINED_QWIDGET
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 
 #endif // TQWIDGET_H

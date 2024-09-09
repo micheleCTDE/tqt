@@ -57,7 +57,7 @@
 #include "tqmap.h"
 #include "tqvaluevector.h"
 #include "tqstring.h"
-#include "ntqvariant.h"
+#include "tqvariant.h"
 #include "tqsql.h"
 #endif // QT_H
 
@@ -87,7 +87,7 @@ struct Holder {
 };
 
 #define Q_DEFINED_QSQLEXTENSION
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 
 class TQM_EXPORT_SQL TQSqlExtension {
 public:

@@ -55,7 +55,7 @@
 
 #ifndef QT_H
 #include "tqmutex.h"
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #endif // QT_H
 
 #ifdef Q_OS_UNIX

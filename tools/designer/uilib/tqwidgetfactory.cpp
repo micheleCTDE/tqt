@@ -93,7 +93,7 @@
 #include <tqtextedit.h>
 #include <tqscrollbar.h>
 #include <tqmainwindow.h>
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 #include <tqaction.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>

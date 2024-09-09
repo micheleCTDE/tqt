@@ -63,7 +63,7 @@ tqmoveevent.h tqevent.h
 tqresizeevent.h tqevent.h
 tqcloseevent.h tqevent.h
 tqicondragevent.h tqevent.h
-qshowevent.h tqevent.h
+tqshowevent.h tqevent.h
 tqhideevent.h tqevent.h
 tqcontextmenuevent.h tqevent.h
 tqimevent.h tqevent.h

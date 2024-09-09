@@ -42,7 +42,7 @@ SUBDIRS	 =	aclock \
 		tqdir \
 		qfd \
 		qmag \
-		qtl \
+		tqtl \
 		qwerty \
 		rangecontrols \
 		richtext \

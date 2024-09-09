@@ -40,7 +40,7 @@
 #include <tqstring.h>
 #include <tqrect.h>
 #include <tqvaluelist.h>
-#include <ntqvariant.h>
+#include <tqvariant.h>
 #include <tqobject.h>
 #include <tqlistview.h>
 #include <tqptrlist.h>

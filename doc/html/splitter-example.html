@@ -49,7 +49,7 @@ decide for themselves how much space each child item should get.
 
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
-#include &lt;<a href="qsplitter-h.html">ntqsplitter.h</a>&gt;
+#include &lt;<a href="tqsplitter-h.html">tqsplitter.h</a>&gt;
 #include &lt;<a href="tqmultilineedit-h.html">tqmultilineedit.h</a>&gt;
 
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
@@ -98,9 +98,9 @@ int main( int argc, char ** argv )
 {
     <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
 
-    <a href="ntqsplitter.html">TQSplitter</a> *s1 = new <a href="ntqsplitter.html">TQSplitter</a>( TQSplitter::Vertical, 0 , "main" );
+    <a href="tqsplitter.html">TQSplitter</a> *s1 = new <a href="tqsplitter.html">TQSplitter</a>( TQSplitter::Vertical, 0 , "main" );
 
-    <a href="ntqsplitter.html">TQSplitter</a> *s2 = new <a href="ntqsplitter.html">TQSplitter</a>( TQSplitter::Horizontal, s1, "top" );
+    <a href="tqsplitter.html">TQSplitter</a> *s2 = new <a href="tqsplitter.html">TQSplitter</a>( TQSplitter::Horizontal, s1, "top" );
 
     Test *t1 = new Test( s2, "topLeft" );
 <a name="x1303"></a>    t1-&gt;<a href="tqwidget.html#setBackgroundColor">setBackgroundColor</a>( TQt::blue.light( 180 ) );
@@ -108,10 +108,10 @@ int main( int argc, char ** argv )
 
     Test *t2 = new Test( s2, "topRight" );
     t2-&gt;<a href="tqwidget.html#setBackgroundColor">setBackgroundColor</a>( TQt::green.light( 180 ) );
-<a name="x1301"></a>    s2-&gt;<a href="ntqsplitter.html#setResizeMode">setResizeMode</a>( t2, TQSplitter::KeepSize );
-<a name="x1299"></a>    s2-&gt;<a href="ntqsplitter.html#moveToFirst">moveToFirst</a>( t2 );
+<a name="x1301"></a>    s2-&gt;<a href="tqsplitter.html#setResizeMode">setResizeMode</a>( t2, TQSplitter::KeepSize );
+<a name="x1299"></a>    s2-&gt;<a href="tqsplitter.html#moveToFirst">moveToFirst</a>( t2 );
 
-    <a href="ntqsplitter.html">TQSplitter</a> *s3 = new <a href="ntqsplitter.html">TQSplitter</a>( TQSplitter::Horizontal,  s1, "bottom" );
+    <a href="tqsplitter.html">TQSplitter</a> *s3 = new <a href="tqsplitter.html">TQSplitter</a>( TQSplitter::Horizontal,  s1, "bottom" );
 
     Test *t3 = new Test( s3, "bottomLeft" );
     t3-&gt;<a href="tqwidget.html#setBackgroundColor">setBackgroundColor</a>( TQt::red );
@@ -123,8 +123,8 @@ int main( int argc, char ** argv )
     t5-&gt;<a href="tqwidget.html#setMinimumSize">setMinimumSize</a>( 80, 50 );
     t5-&gt;<a href="tqwidget.html#setBackgroundColor">setBackgroundColor</a>( TQt::yellow );
 
-    s2-&gt;<a href="ntqsplitter.html#setOpaqueResize">setOpaqueResize</a>( TRUE );
-    s3-&gt;<a href="ntqsplitter.html#setOpaqueResize">setOpaqueResize</a>( TRUE );
+    s2-&gt;<a href="tqsplitter.html#setOpaqueResize">setOpaqueResize</a>( TRUE );
+    s3-&gt;<a href="tqsplitter.html#setOpaqueResize">setOpaqueResize</a>( TRUE );
 
     a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( s1 );
     s1-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Splitters");

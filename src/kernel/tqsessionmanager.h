@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqobject.h"
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqstring.h"
 #include "tqstringlist.h"
 #endif // QT_H

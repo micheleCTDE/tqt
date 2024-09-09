@@ -42,7 +42,7 @@
 #define TQREGION_H
 
 #ifndef QT_H
-#include "ntqshared.h"
+#include "tqshared.h"
 #include "tqrect.h"
 #endif // QT_H
 

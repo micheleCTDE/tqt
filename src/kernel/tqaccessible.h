@@ -289,7 +289,7 @@ private:
 };
 
 #define Q_DEFINED_QACCESSIBLE_OBJECT
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif //QT_ACCESSIBILITY_SUPPORT
 
 #endif //TQACCESSIBLE_H

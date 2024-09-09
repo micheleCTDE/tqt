@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 
 #ifndef TQT_NO_FONTDIALOG
 

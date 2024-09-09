@@ -314,10 +314,10 @@ showimg
 
 sound
     Shows how to play sounds from a TQt application (and how to see if
-    sound is supported) using QSound.
+    sound is supported) using TQSound.
 
 splitter
-    This example shows how to use QSplitter to give the user control
+    This example shows how to use TQSplitter to give the user control
     over how much vertical or horizontal space is given to child
     widgets.
 

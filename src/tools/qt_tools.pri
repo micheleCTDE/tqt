@@ -48,7 +48,7 @@ tools {
 		  $$TOOLS_H/tqsemaphore.h \
 		  $$TOOLS_H/tqsettings.h \
 		  $$TOOLS_P/tqsettings_p.h \
-		  $$TOOLS_H/ntqshared.h \
+		  $$TOOLS_H/tqshared.h \
 		  $$TOOLS_H/tqptrstack.h \
 		  $$TOOLS_H/tqstring.h \
 		  $$TOOLS_H/tqstringlist.h \
@@ -65,7 +65,7 @@ tools {
 		  $$TOOLS_H/tqwaitcondition.h \
 		  $$TOOLS_P/qcom_p.h \
 		  $$TOOLS_P/qucom_p.h \
-		  $$TOOLS_H/ntquuid.h
+		  $$TOOLS_H/tquuid.h
 
 	win32:SOURCES += $$TOOLS_CPP/tqdir_win.cpp \
 	 	  $$TOOLS_CPP/tqfile_win.cpp \
@@ -77,7 +77,7 @@ tools {
 		  $$TOOLS_CPP/tqthreadstorage_win.cpp \
 		  $$TOOLS_CPP/qcriticalsection_p.cpp
 
-	win32-borland:SOURCES += $$TOOLS_CPP/qwinexport.cpp
+	win32-borland:SOURCES += $$TOOLS_CPP/tqwinexport.cpp
 
 	wince-* {
 		SOURCES -= $$TOOLS_CPP/tqdir_win.cpp \
@@ -137,7 +137,7 @@ tools {
 		  $$TOOLS_CPP/tqtextstream.cpp \
 		  $$TOOLS_CPP/qunicodetables.cpp \
 		  $$TOOLS_CPP/qucom.cpp \
-		  $$TOOLS_CPP/quuid.cpp
+		  $$TOOLS_CPP/tquuid.cpp
 
         irix-cc* {
                 CXXFLAGS_PRELINK = $$QMAKE_CXXFLAGS

@@ -44,7 +44,7 @@
 
 #include "tqregexp.h"
 #include "tqvaluevector.h"
-#include "ntqshared.h"
+#include "tqshared.h"
 #include "tqnamespace.h"
 
 class TQSqlRecordPrivate

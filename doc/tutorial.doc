@@ -50,7 +50,7 @@ Chapter one starts with a ten-line hello-world and each subsequent
 chapter introduces one or a few more concepts. By Chapter 14, the ten
 lines from Chapter 1 have turned into a 650-line game.
 
-If you're completely new to Qt, please read \link how-to-learn-ntqt.html
+If you're completely new to Qt, please read \link how-to-learn-tqt.html
 How to Learn Qt\endlink if you haven't already done so.
 
 Tutorial chapters:

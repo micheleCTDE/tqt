@@ -55,7 +55,7 @@
 #endif
 
 #include "tqeventloop.h"
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 
 class TQSocketNotifier;
 

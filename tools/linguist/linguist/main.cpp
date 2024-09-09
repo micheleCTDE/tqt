@@ -40,7 +40,7 @@
 #include <tqtextcodec.h>
 #include <tqtranslator.h>
 #include <tqsettings.h>
-#include <ntqsplashscreen.h>
+#include <tqsplashscreen.h>
 
 int main( int argc, char **argv )
 {

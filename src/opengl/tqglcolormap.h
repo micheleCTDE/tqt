@@ -44,7 +44,7 @@
 #ifndef QT_H
 #include "tqcolor.h"
 #include "tqmemarray.h"
-#include "ntqshared.h"
+#include "tqshared.h"
 #endif // QT_H
 
 #if !defined( TQT_MODULE_OPENGL ) || defined( QT_LICENSE_PROFESSIONAL )

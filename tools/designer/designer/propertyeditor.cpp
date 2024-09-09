@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <ntqvariant.h> // HP-UX compiler needs this here
+#include <tqvariant.h> // HP-UX compiler needs this here
 
 #include "propertyeditor.h"
 #include "formwindow.h"
@@ -86,7 +86,7 @@
 #include <tqassistantclient.h>
 #include <tqdrawutil.h>
 #include <tqmultilineedit.h> // FIXME: obsolete
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 #include <tqdatatable.h>
 #include <tqtextview.h>
 

@@ -45,7 +45,7 @@
 #include "tqtimer.h"
 #include "tqptrdict.h"
 #include "tqtoolbutton.h"
-#include "ntqshared.h"
+#include "tqshared.h"
 #include "tqcursor.h"
 #include "tqbitmap.h"
 #include "tqtooltip.h"

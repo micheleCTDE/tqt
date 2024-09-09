@@ -283,10 +283,10 @@
 "TQSpinBox/text" tqspinbox.html#text-prop
 "TQSpinBox/value" tqspinbox.html#value-prop
 "TQSpinBox/wrapping" tqspinbox.html#wrapping-prop
-"QSplitter/childrenCollapsible" ntqsplitter.html#childrenCollapsible-prop
-"QSplitter/handleWidth" ntqsplitter.html#handleWidth-prop
-"QSplitter/opaqueResize" ntqsplitter.html#opaqueResize-prop
-"QSplitter/orientation" ntqsplitter.html#orientation-prop
+"TQSplitter/childrenCollapsible" tqsplitter.html#childrenCollapsible-prop
+"TQSplitter/handleWidth" tqsplitter.html#handleWidth-prop
+"TQSplitter/opaqueResize" tqsplitter.html#opaqueResize-prop
+"TQSplitter/orientation" tqsplitter.html#orientation-prop
 "TQSqlDatabase/connectOptions" tqsqldatabase.html#connectOptions-prop
 "TQSqlDatabase/databaseName" tqsqldatabase.html#databaseName-prop
 "TQSqlDatabase/hostName" tqsqldatabase.html#hostName-prop

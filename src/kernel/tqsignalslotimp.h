@@ -93,5 +93,5 @@ public:
 };
 
 #define Q_DEFINED_QCONNECTION_LIST
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQSIGNALSLOTIMP_H

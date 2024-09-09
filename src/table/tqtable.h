@@ -49,7 +49,7 @@
 #include "tqmemarray.h"
 #include "tqptrlist.h"
 #include "tqguardedptr.h"
-#include "ntqshared.h"
+#include "tqshared.h"
 #include "tqintdict.h"
 #include "tqstringlist.h"
 #endif // QT_H
@@ -111,7 +111,7 @@ private:
 };
 
 #define Q_DEFINED_QTABLE_SELECTION
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 
 class TQM_EXPORT_TABLE TQTableItem : public TQt
 {
@@ -178,7 +178,7 @@ private:
 };
 
 #define Q_DEFINED_QTABLE_ITEM
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 
 class TQM_EXPORT_TABLE TQComboTableItem : public TQTableItem
 {
@@ -556,6 +556,6 @@ private:
 };
 
 #define Q_DEFINED_QTABLE
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQT_NO_TABLE
 #endif // TABLE_H

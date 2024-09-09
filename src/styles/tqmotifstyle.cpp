@@ -54,7 +54,7 @@
 #include "tqtabbar.h"
 #include "tqtabwidget.h"
 #include "tqlistview.h"
-#include "ntqsplitter.h"
+#include "tqsplitter.h"
 #include "tqslider.h"
 #include "tqcombobox.h"
 #include "tqdockwindow.h"

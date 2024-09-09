@@ -74,7 +74,7 @@ kernel {
 		  $$KERNEL_H/tqsizegrip.h \
 		  $$KERNEL_H/tqsizepolicy.h \
 		  $$KERNEL_H/tqsocketnotifier.h \
-		  $$KERNEL_H/ntqsound.h \
+		  $$KERNEL_H/tqsound.h \
 		  $$KERNEL_H/tqstyle.h \
 		  $$KERNEL_H/tqstylesheet.h \
 		  $$KERNEL_H/tqthread.h \
@@ -86,9 +86,9 @@ kernel {
 		  $$KERNEL_H/tqwidget.h \
 		  $$KERNEL_H/tqwidgetintdict.h \
 		  $$KERNEL_H/tqwidgetlist.h \
-		  $$KERNEL_H/ntqwindowdefs.h \
+		  $$KERNEL_H/tqwindowdefs.h \
 		  $$KERNEL_H/tqwmatrix.h \
-		  $$KERNEL_H/ntqvariant.h \
+		  $$KERNEL_H/tqvariant.h \
 		  $$KERNEL_P/qrichtext_p.h \
 		  $$KERNEL_P/qinternal_p.h \
 		  $$KERNEL_H/tqgplugin.h \
@@ -126,7 +126,7 @@ kernel {
 		  $$KERNEL_CPP/tqpaintdevice_win.cpp \
 		  $$KERNEL_CPP/tqpainter_win.cpp \
 		  $$KERNEL_CPP/tqregion_win.cpp \
-		  $$KERNEL_CPP/qsound_win.cpp \
+		  $$KERNEL_CPP/tqsound_win.cpp \
 		  $$KERNEL_CPP/tqthread_win.cpp \
 		  $$KERNEL_CPP/tqwidget_win.cpp \
 		  $$KERNEL_CPP/qole_win.c \
@@ -147,7 +147,7 @@ kernel {
 			  $$KERNEL_CPP/tqpaintdevice_x11.cpp \
 			  $$KERNEL_CPP/tqpainter_x11.cpp \
 			  $$KERNEL_CPP/tqregion_x11.cpp \
-			  $$KERNEL_CPP/qsound_x11.cpp \
+			  $$KERNEL_CPP/tqsound_x11.cpp \
 			  $$KERNEL_CPP/tqwidget_x11.cpp \
 			  $$KERNEL_CPP/tqwidgetcreate_x11.cpp \
 		          $$KERNEL_CPP/tqfontengine_x11.cpp
@@ -160,7 +160,7 @@ kernel {
 	}
 
 	!x11:mac {
-	    exists(qsound_mac.cpp):SOURCES += $$KERNEL_CPP/qsound_mac.cpp
+	    exists(tqsound_mac.cpp):SOURCES += $$KERNEL_CPP/tqsound_mac.cpp
 	}
         !embedded:!x11:mac {
 	      SOURCES += $$KERNEL_CPP/qapplication_mac.cpp \
@@ -246,7 +246,7 @@ kernel {
 		  $$KERNEL_CPP/tqsizegrip.cpp \
 		  $$KERNEL_CPP/tqstyle.cpp \
 		  $$KERNEL_CPP/tqsocketnotifier.cpp \
-		  $$KERNEL_CPP/qsound.cpp \
+		  $$KERNEL_CPP/tqsound.cpp \
 		  $$KERNEL_CPP/tqstylesheet.cpp \
 		  $$KERNEL_CPP/tqthread.cpp \
 		  $$KERNEL_CPP/tqtimer.cpp \
@@ -256,7 +256,7 @@ kernel {
 		  $$KERNEL_CPP/tqurlinfo.cpp \
 		  $$KERNEL_CPP/tqwidget.cpp \
 		  $$KERNEL_CPP/tqwmatrix.cpp \
-		  $$KERNEL_CPP/qvariant.cpp \
+		  $$KERNEL_CPP/tqvariant.cpp \
 		  $$KERNEL_CPP/qrichtext.cpp \
 		  $$KERNEL_CPP/qinternal.cpp \
 		  $$KERNEL_CPP/qrichtext_p.cpp \

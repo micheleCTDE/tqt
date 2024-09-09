@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqglobal.h"
-#include "ntqshared.h"
+#include "tqshared.h"
 #include "tqdatastream.h"
 #include "tqpair.h"
 #include "tqvaluelist.h"
@@ -877,5 +877,5 @@ TQ_INLINE_TEMPLATES TQDataStream& operator<<( TQDataStream& s, const TQMap<Key,T
 #endif
 
 #define Q_DEFINED_QMAP
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQMAP_H

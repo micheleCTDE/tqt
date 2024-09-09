@@ -34,7 +34,7 @@
 #ifndef HIRARCHYVIEW_H
 #define HIRARCHYVIEW_H
 
-#include <ntqvariant.h>
+#include <tqvariant.h>
 #include <tqlistview.h>
 #include <tqtabwidget.h>
 #include <tqguardedptr.h>

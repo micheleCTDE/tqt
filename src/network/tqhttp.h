@@ -272,6 +272,6 @@ private:
 };
 
 #define Q_DEFINED_QHTTP
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif
 #endif

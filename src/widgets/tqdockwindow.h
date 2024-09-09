@@ -231,7 +231,7 @@ inline TQDockArea *TQDockWindow::area() const
 }
 
 #define Q_DEFINED_QDOCKWINDOW
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif
 
 #endif // TQDOCKWINDOW_H

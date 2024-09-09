@@ -44,7 +44,7 @@
 
 #ifndef QT_H
 #include <tqprinter.h>
-#include <ntqshared.h>
+#include <tqshared.h>
 #include <tqstring.h>
 #include <tqsize.h>
 #endif // QT_H

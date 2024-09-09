@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqvariant.h"
+#include "tqvariant.h"
 #include "ntqapplication.h"
 #include "tqobject.h"
 #include "tqobjectlist.h"

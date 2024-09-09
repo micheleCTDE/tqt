@@ -114,7 +114,7 @@ The available options are:
 
 \header \i31 Sound
 \row \i TQT_NO_SOUND
-     \i Playing audio files (\l QSound)
+     \i Playing audio files (\l TQSound)
      \i &nbsp;
 
 \header \i31 Scripting

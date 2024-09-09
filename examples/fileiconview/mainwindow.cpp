@@ -11,7 +11,7 @@
 #include "tqfileiconview.h"
 #include "../dirview/dirview.h"
 
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 #include <tqprogressbar.h>
 #include <tqlabel.h>
 #include <tqstatusbar.h>

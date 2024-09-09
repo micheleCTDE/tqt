@@ -7,7 +7,7 @@ A Motif Dialog | motif-dialog-example.html
 A Rectangle Draw "Benchmark" | forever-example.html
 A Small Application for Testing Regular Expressions | regexptester-example.html
 A Tiny Example Featuring a Toggle Action | toggleaction-example.html
-A Tiny QTL Example | qtl-tqvaluelist-example.html
+A Tiny TQTL Example | tqtl-tqvaluelist-example.html
 A qt-interest mail archive search | archivesearch-example.html
 A simple HTTP daemon | httpd-example.html
 A simple NNTP implementation | networkprotocol-example.html
@@ -16,7 +16,7 @@ A simple mail client | mail-example.html
 A small client-server example | clientserver-example.html
 A tiny SAX2 parser | tagreader-example.html
 About Modules | modules.html
-About TQt | aboutntqt.html
+About TQt | abouttqt.html
 About Unicode | unicode.html
 About the Visual Studio Integration Plugin | integration.html
 Abstract Widget Classes | abstractwidgets.html
@@ -48,7 +48,7 @@ Data Elements | tutorial2-03.html
 Database Classes | database.html
 Debugging Techniques | debug.html
 Demonstration of SAX2 features | tagreader-with-features-example.html
-Deploying TQt Applications | distributingntqt.html
+Deploying TQt Applications | distributingtqt.html
 Dialog Classes | dialogs.html
 Digital Clock | dclock-example.html
 Drag And Drop Classes | draganddrop.html
@@ -72,7 +72,7 @@ Header File Index | headers.html
 Hello, World | hello-example.html
 Help System | helpsystem.html
 Helpsystem | helpsystem-example.html
-How to Learn TQt | how-to-learn-ntqt.html
+How to Learn TQt | how-to-learn-tqt.html
 How to Report A Bug | bughowto.html
 How to create a large, sparse TQTable | bigtable-example.html
 How to use X11 overlays with the TQt OpenGL extension | opengl-x11-overlays.html
@@ -688,8 +688,8 @@ TQSessionManager Class | tqsessionmanager.html
 TQSessionManager Member List | tqsessionmanager-members.html
 TQSettings Class | tqsettings.html
 TQSettings Member List | tqsettings-members.html
-QShowEvent Class | qshowevent.html
-QShowEvent Member List | qshowevent-members.html
+TQShowEvent Class | tqshowevent.html
+TQShowEvent Member List | tqshowevent-members.html
 TQSignal Class | tqsignal.html
 TQSignal Member List | tqsignal-members.html
 TQSignalMapper Class | tqsignalmapper.html
@@ -712,16 +712,16 @@ TQSocketDevice Class | tqsocketdevice.html
 TQSocketDevice Member List | tqsocketdevice-members.html
 TQSocketNotifier Class | tqsocketnotifier.html
 TQSocketNotifier Member List | tqsocketnotifier-members.html
-QSound Class | ntqsound.html
-QSound Member List | qsound-members.html
+TQSound Class | tqsound.html
+TQSound Member List | tqsound-members.html
 TQSpacerItem Class | tqspaceritem.html
 TQSpacerItem Member List | tqspaceritem-members.html
 TQSpinBox Class | tqspinbox.html
 TQSpinBox Member List | tqspinbox-members.html
-QSplashScreen Class | ntqsplashscreen.html
-QSplashScreen Member List | qsplashscreen-members.html
-QSplitter Class | ntqsplitter.html
-QSplitter Member List | qsplitter-members.html
+TQSplashScreen Class | tqsplashscreen.html
+TQSplashScreen Member List | tqsplashscreen-members.html
+TQSplitter Class | tqsplitter.html
+TQSplitter Member List | tqsplitter-members.html
 TQSql Class | tqsql.html
 TQSql Member List | tqsql-members.html
 TQSqlCursor Class | tqsqlcursor.html
@@ -858,8 +858,8 @@ TQUrlInfo Class | tqurlinfo.html
 TQUrlInfo Member List | tqurlinfo-members.html
 TQUrlOperator Class | tqurloperator.html
 TQUrlOperator Member List | tqurloperator-members.html
-QUuid Class | ntquuid.html
-QUuid Member List | quuid-members.html
+TQUuid Class | tquuid.html
+TQUuid Member List | tquuid-members.html
 TQVBox Class | tqvbox.html
 TQVBox Member List | tqvbox-members.html
 TQVBoxLayout Class | tqvboxlayout.html
@@ -880,8 +880,8 @@ TQValueStack Class | tqvaluestack.html
 TQValueStack Member List | tqvaluestack-members.html
 TQValueVector Class | tqvaluevector.html
 TQValueVector Member List | tqvaluevector-members.html
-QVariant Class | ntqvariant.html
-QVariant Member List | qvariant-members.html
+TQVariant Class | tqvariant.html
+TQVariant Member List | tqvariant-members.html
 TQWMatrix Class | tqwmatrix.html
 TQWMatrix Member List | tqwmatrix-members.html
 TQWaitCondition Class | tqwaitcondition.html
@@ -938,7 +938,7 @@ TQXmlSimpleReader Class | tqxmlsimplereader.html
 TQXmlSimpleReader Member List | tqxmlsimplereader-members.html
 QXtWidget Class | qxtwidget.html
 QXtWidget Member List | qxtwidget-members.html
-Qt Class | ntqt.html
+Qt Class | tqt.html
 Qt Commercial Editions | commercialeditions.html
 Qt Demo | demo-example.html
 Qt Distribution Example | distributor-example.html
@@ -955,7 +955,7 @@ Qt Plugins HOWTO | plugins-howto.html
 Qt Reference Documentation (Open Source Edition) | index.html
 Qt SQL Examples | sql-examples.html
 Qt Template Library | qt-template-lib.html
-Qt Template Library Classes | ntqtl.html
+Qt Template Library Classes | tqtl.html
 Qt Tutorial #1 - The 14 Steps | tutorial.html
 Qt Tutorial - Chapter 10: Smooth as Silk | tutorial1-10.html
 Qt Tutorial - Chapter 11: Giving It a Shot | tutorial1-11.html
@@ -1239,10 +1239,10 @@ tqslider.h Include File | tqslider-h.html
 tqsocket.h Include File | tqsocket-h.html
 tqsocketdevice.h Include File | tqsocketdevice-h.html
 tqsocketnotifier.h Include File | tqsocketnotifier-h.html
-ntqsound.h Include File | qsound-h.html
+tqsound.h Include File | tqsound-h.html
 tqspinbox.h Include File | tqspinbox-h.html
-ntqsplashscreen.h Include File | qsplashscreen-h.html
-ntqsplitter.h Include File | qsplitter-h.html
+tqsplashscreen.h Include File | tqsplashscreen-h.html
+tqsplitter.h Include File | tqsplitter-h.html
 tqsql.h Include File | tqsql-h.html
 tqsqlcursor.h Include File | tqsqlcursor-h.html
 tqsqldatabase.h Include File | tqsqldatabase-h.html
@@ -1289,12 +1289,12 @@ tqtsciicodec.h Include File | tqtsciicodec-h.html
 tqurl.h Include File | tqurl-h.html
 tqurlinfo.h Include File | tqurlinfo-h.html
 tqurloperator.h Include File | tqurloperator-h.html
-ntquuid.h Include File | quuid-h.html
+tquuid.h Include File | tquuid-h.html
 tqvalidator.h Include File | tqvalidator-h.html
 tqvaluelist.h Include File | tqvaluelist-h.html
 tqvaluestack.h Include File | tqvaluestack-h.html
 tqvaluevector.h Include File | tqvaluevector-h.html
-ntqvariant.h Include File | qvariant-h.html
+tqvariant.h Include File | tqvariant-h.html
 tqvbox.h Include File | tqvbox-h.html
 tqvbuttongroup.h Include File | tqvbuttongroup-h.html
 tqvgroupbox.h Include File | tqvgroupbox-h.html
@@ -1304,7 +1304,7 @@ tqwidget.h Include File | tqwidget-h.html
 tqwidgetfactory.h Include File | tqwidgetfactory-h.html
 tqwidgetplugin.h Include File | tqwidgetplugin-h.html
 tqwidgetstack.h Include File | tqwidgetstack-h.html
-ntqwindowdefs.h Include File | qwindowdefs-h.html
+tqwindowdefs.h Include File | tqwindowdefs-h.html
 tqwindowsstyle.h Include File | tqwindowsstyle-h.html
 tqwizard.h Include File | tqwizard-h.html
 tqwmatrix.h Include File | tqwmatrix-h.html

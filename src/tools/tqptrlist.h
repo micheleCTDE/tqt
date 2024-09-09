@@ -186,6 +186,6 @@ public:
 };
 
 #define Q_DEFINED_QPTRLIST
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 
 #endif // TQPTRLIST_H

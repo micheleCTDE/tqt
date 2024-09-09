@@ -54,7 +54,7 @@
 
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #endif // QT_H
 
 // the following is necessary to work around breakage in many versions

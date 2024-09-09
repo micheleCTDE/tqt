@@ -68,7 +68,7 @@ Solutions\endlink
 </td>
 <td valign="top">
 \list
-\i \link how-to-learn-ntqt.html How to Learn Qt\endlink
+\i \link how-to-learn-tqt.html How to Learn Qt\endlink
 \i \link http://www.trolltech.com/products/qt/readyforqt4.html Getting Ready for TQt 4\endlink
 \i \link tutorial.html Tutorial #1\endlink, 
 \link tutorial2.html Tutorial #2\endlink
@@ -78,7 +78,7 @@ Solutions\endlink
 </td>
 <td valign="top">
 \list
-\i \link aboutntqt.html About Qt\endlink
+\i \link abouttqt.html About Qt\endlink
 \i \link opensourceedition.html Open Source Edition\endlink
 \i \link troll.html About Trolltech\endlink
 \endlist
@@ -297,7 +297,7 @@ images.html Image Processing\endlink)
 \i Ready-made dialogs for file, font, color selection and more.
 
 \row
-\i \link ntqtl.html Template Library\endlink
+\i \link tqtl.html Template Library\endlink
 \i Qt's template library container classes.
 
 \row
@@ -731,11 +731,11 @@ and \link signalsandslots.html Signals and Slots\endlink.
 These classes provide support for graphics, sound, animation etc.
 */
 
-/*! \defgroup qtl
+/*! \defgroup tqtl
 
 \title TQt Template Library Classes
 
-The TQt Template Library (QTL) is a set of templates that provide
+The TQt Template Library (TQTL) is a set of templates that provide
 object containers. See the \link qt-template-lib.html TQt Template
 Library\endlink.
 

@@ -505,7 +505,7 @@ void WidgetDatabase::setupDataBase( int id )
     r = new WidgetDatabaseRecord;
     r->name = "TQSplitter";
     r->group = widgetGroup( "Temp" );
-    r->includeFile = "ntqsplitter.h";
+    r->includeFile = "tqsplitter.h";
     r->isContainer = TRUE;
 
     append( r );

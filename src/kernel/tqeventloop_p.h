@@ -62,7 +62,7 @@
 # undef raise
 #endif
 
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 
 class TQSocketNotifier;
 #ifdef Q_OS_MAC

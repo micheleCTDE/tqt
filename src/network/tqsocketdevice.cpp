@@ -41,7 +41,7 @@
 #include "tqsocketdevice.h"
 #ifndef TQT_NO_NETWORK
 
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include <string.h>
 
 

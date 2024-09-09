@@ -133,7 +133,7 @@ Inherits TQTable.
 .BI "virtual TQString \fBtext\fR ( int row, int col ) const"
 .br
 .ti -1c
-.BI "QVariant \fBvalue\fR ( int row, int col ) const"
+.BI "TQVariant \fBvalue\fR ( int row, int col ) const"
 .br
 .ti -1c
 .BI "TQSqlRecord * \fBcurrentRecord\fR () const"
@@ -305,7 +305,7 @@ Since the data table can perform edits, it must be able to uniquely identify eve
 .PP
 TQDataTable creates editors using the default TQSqlEditorFactory. Different editor factories can be used by calling installEditorFactory(). A property map is used to map between the cell's value and the editor. You can use your own property map with installPropertyMap().
 .PP
-The contents of a cell is available as a TQString with text() or as a QVariant with value(). The current record is returned by currentRecord(). Use the find() function to search for a string in the table.
+The contents of a cell is available as a TQString with text() or as a TQVariant with value(). The current record is returned by currentRecord(). Use the find() function to search for a string in the table.
 .PP
 Editing actions can be applied programatically. For example, the insertCurrent() function reads the fields from the current record into the cursor and performs the insert. The updateCurrent() and deleteCurrent() functions perform similarly to update and delete the current record respectively.
 .PP
@@ -546,7 +546,7 @@ Returns the text used to represent true values. See the "trueText" property for 
 For an editable table, issues an update using the cursor's edit buffer. If there is no current cursor or there is no current selection, nothing happens. If confirmEdits() or confirmUpdate() is TRUE, confirmEdit() is called to confirm the update. Returns TRUE if the update succeeded; otherwise returns FALSE.
 .PP
 The underlying cursor must have a valid primary index to ensure that a unique record is updated within the database otherwise the database may be changed to an inconsistent state.
-.SH "QVariant TQDataTable::value ( int row, int col ) const"
+.SH "TQVariant TQDataTable::value ( int row, int col ) const"
 Returns the value in cell \fIrow\fR, \fIcol\fR, or an invalid value if the cell does not exist or has no value.
 .SS "Property Documentation"
 .SH "bool autoEdit"

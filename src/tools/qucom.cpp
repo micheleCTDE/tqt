@@ -41,7 +41,7 @@
 #include "private/qucom_p.h"
 #include "private/qucomextra_p.h"
 
-#include "ntqvariant.h"
+#include "tqvariant.h"
 
 #include <new>
 

@@ -1134,7 +1134,7 @@ protected slots:
 #include "tqfileiconview.h"
 #include "../dirview/dirview.h"
 
-#include &lt;<a href="qsplitter-h.html">ntqsplitter.h</a>&gt;
+#include &lt;<a href="tqsplitter-h.html">tqsplitter.h</a>&gt;
 #include &lt;<a href="tqprogressbar-h.html">tqprogressbar.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
@@ -1198,14 +1198,14 @@ void FileMainWindow::<a href="tqwidget.html#show">show</a>()
 
 void <a name="f325"></a>FileMainWindow::setup()
 {
-    <a href="ntqsplitter.html">TQSplitter</a> *splitter = new <a href="ntqsplitter.html">TQSplitter</a>( this );
+    <a href="tqsplitter.html">TQSplitter</a> *splitter = new <a href="tqsplitter.html">TQSplitter</a>( this );
 
     dirlist = new DirectoryView( splitter, "dirlist", TRUE );
 <a name="x886"></a>    dirlist-&gt;<a href="tqlistview.html#addColumn">addColumn</a>( "Name" );
     dirlist-&gt;<a href="tqlistview.html#addColumn">addColumn</a>( "Type" );
     Directory *root = new Directory( dirlist, "/" );
 <a name="x887"></a>    root-&gt;<a href="tqlistviewitem.html#setOpen">setOpen</a>( TRUE );
-<a name="x894"></a>    splitter-&gt;<a href="ntqsplitter.html#setResizeMode">setResizeMode</a>( dirlist, TQSplitter::KeepSize );
+<a name="x894"></a>    splitter-&gt;<a href="tqsplitter.html#setResizeMode">setResizeMode</a>( dirlist, TQSplitter::KeepSize );
 
     fileview = new TQtFileIconView( "/", splitter );
 <a name="x884"></a>    fileview-&gt;<a href="tqiconview.html#setSelectionMode">setSelectionMode</a>( TQIconView::Extended );

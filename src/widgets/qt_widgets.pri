@@ -38,9 +38,9 @@ widgets {
 		  $$WIDGETS_H/tqscrollbar.h \
 		  $$WIDGETS_H/tqscrollview.h \
 		  $$WIDGETS_H/tqslider.h \
-		  $$WIDGETS_H/ntqsplashscreen.h \
+		  $$WIDGETS_H/tqsplashscreen.h \
 		  $$WIDGETS_H/tqspinbox.h \
-		  $$WIDGETS_H/ntqsplitter.h \
+		  $$WIDGETS_H/tqsplitter.h \
 		  $$WIDGETS_H/tqstatusbar.h \
 		  $$WIDGETS_H/tqtabbar.h \
 		  $$WIDGETS_H/tqsyntaxhighlighter.h \
@@ -100,10 +100,10 @@ widgets {
 		  $$WIDGETS_CPP/tqscrollbar.cpp \
 		  $$WIDGETS_CPP/tqscrollview.cpp \
 		  $$WIDGETS_CPP/tqslider.cpp \
-		  $$WIDGETS_CPP/qsplashscreen.cpp \
+		  $$WIDGETS_CPP/tqsplashscreen.cpp \
 		  $$WIDGETS_CPP/tqspinbox.cpp \
 		  $$WIDGETS_CPP/tqspinwidget.cpp \
-		  $$WIDGETS_CPP/qsplitter.cpp \
+		  $$WIDGETS_CPP/tqsplitter.cpp \
 		  $$WIDGETS_CPP/tqstatusbar.cpp \
 		  $$WIDGETS_CPP/tqsyntaxhighlighter.cpp \
 		  $$WIDGETS_CPP/tqtabbar.cpp \
@@ -134,8 +134,8 @@ wince-* {
 	HEADERS += $$WIDGETS_H/ce/qcemainwindow.h
 
 	SOURCES -= $$WIDGETS_CPP/tqsyntaxhighlighter.cpp \
-		   $$WIDGETS_CPP/qsplashscreen.cpp
+		   $$WIDGETS_CPP/tqsplashscreen.cpp
 
 	HEADERS -= $$WIDGETS_H/tqsyntaxhighlighter.h \
-		   $$WIDGETS_H/ntqsplashscreen.h
+		   $$WIDGETS_H/tqsplashscreen.h
 }

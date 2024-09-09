@@ -30,7 +30,7 @@
 #include <tqspinbox.h>
 #include <tqstring.h>
 #include <tqtooltip.h>
-#include <ntqvariant.h>
+#include <tqvariant.h>
 #include <tqwhatsthis.h>
 #include <tqwidget.h>
 

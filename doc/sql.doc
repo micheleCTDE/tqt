@@ -372,7 +372,7 @@ wrote earlier.
 After creating the initial \c SELECT statement, isActive() is checked
 to see if the query executed successfully. The next() function is
 used to iterate through the query results. The value() function
-returns the contents of fields as QVariants. The insertions are
+returns the contents of fields as TQVariants. The insertions are
 achieved by creating and executing queries against the default
 database using the \c target TQSqlQuery.
 
@@ -1231,7 +1231,7 @@ of the calculateField() function since we will be reimplementing it.
 \quotefile sql/overview/subclass3/main.cpp
 \skipto InvoiceItem
 \printline InvoiceItem
-\printuntil return QVariant
+\printuntil return TQVariant
 \printline
 \caption From \l sql/overview/subclass3/main.cpp
 
@@ -1283,7 +1283,7 @@ must calculate the value of three different fields. The productname
 and price fields are produced by looking up the corresponding values
 in the prices table keyed by pricesid. The cost field is calculated
 simply by multiplying the price by the quantity. Note that we cast the
-cost to a QVariant since that is the type that calculateField() must
+cost to a TQVariant since that is the type that calculateField() must
 return.
 
 We've written three separate queries rather than one to make the

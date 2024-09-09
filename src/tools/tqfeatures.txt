@@ -92,13 +92,13 @@ SeeAlso: ???
 Feature: TEMPLATE_VARIANT
 Section: Data structures
 Requires: VARIANT STRINGLIST
-Name: Template classes in QVariant
+Name: Template classes in TQVariant
 SeeAlso: ???
 
 Feature: VARIANT
 Section: Data structures
 Requires:
-Name: QVariant
+Name: TQVariant
 SeeAlso: ???
 
 Feature: REGEXP_OPTIM

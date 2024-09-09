@@ -810,7 +810,7 @@ private:
 };
 
 #define Q_DEFINED_QCANVAS
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQT_NO_CANVAS
 
 #endif // TQCANVAS_H

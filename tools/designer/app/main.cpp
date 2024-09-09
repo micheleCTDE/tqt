@@ -46,7 +46,7 @@
 #include <tqtextstream.h>
 #include <tqobjectlist.h>
 #include <tqsettings.h>
-#include <ntqsplashscreen.h>
+#include <tqsplashscreen.h>
 #include <tqdir.h>
 
 #include <stdlib.h>

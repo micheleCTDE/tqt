@@ -378,5 +378,5 @@ TQ_EXPORT inline const TQCString operator+( char c1, const TQCString &s2 )
     tmp += s2;
     return tmp;
 }
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQCSTRING_H

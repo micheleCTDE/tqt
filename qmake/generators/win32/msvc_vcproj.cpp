@@ -42,7 +42,7 @@
 #include <tqdir.h>
 #include <tqregexp.h>
 #include <tqdict.h>
-#include <ntquuid.h>
+#include <tquuid.h>
 #include <stdlib.h>
 #include <tqsettings.h>
 

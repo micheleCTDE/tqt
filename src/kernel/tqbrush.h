@@ -43,7 +43,7 @@
 
 #ifndef QT_H
 #include "tqcolor.h"
-#include "ntqshared.h"
+#include "tqshared.h"
 #endif // QT_H
 
 

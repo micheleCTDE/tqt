@@ -38,7 +38,7 @@
 #include <tqdom.h>
 #include <tqmap.h>
 #include <tqstring.h>
-#include <ntqvariant.h>
+#include <tqvariant.h>
 
 typedef TQMap<TQString, TQString> AttributeMap;
 

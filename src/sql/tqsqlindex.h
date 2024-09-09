@@ -94,6 +94,6 @@ private:
 };
 
 #define Q_DEFINED_QSQLINDEX
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif	// TQT_NO_SQL
 #endif

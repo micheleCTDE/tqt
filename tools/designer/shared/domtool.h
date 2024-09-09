@@ -34,7 +34,7 @@
 #ifndef DOMTOOL_H
 #define DOMTOOL_H
 
-#include <ntqvariant.h>
+#include <tqvariant.h>
 #include <tqnamespace.h>
 
 class TQDomElement;

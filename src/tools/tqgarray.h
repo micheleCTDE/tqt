@@ -42,7 +42,7 @@
 #define TQGARRAY_H
 
 #ifndef QT_H
-#include "ntqshared.h"
+#include "tqshared.h"
 #endif // QT_H
 
 

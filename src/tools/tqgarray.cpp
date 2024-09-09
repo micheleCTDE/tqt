@@ -77,7 +77,7 @@
 #endif
 
 /*!
-  \class TQShared ntqshared.h
+  \class TQShared tqshared.h
   \reentrant
   \ingroup shared
   \brief The TQShared class is used internally for implementing shared classes.

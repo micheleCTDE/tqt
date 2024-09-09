@@ -117,7 +117,7 @@ Makefile
 /examples/progress/progress
 /examples/qfd/qfd
 /examples/qmag/qmag
-/examples/qtl/qtl
+/examples/tqtl/tqtl
 /examples/qwerty/qwerty
 /examples/rangecontrols/rangecontrols
 /examples/regexptester/regexptester

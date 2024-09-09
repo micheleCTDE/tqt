@@ -42,7 +42,7 @@
 #define TQFONTDATABASE_H
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqstring.h"
 #include "tqstringlist.h"
 #include "tqfont.h"

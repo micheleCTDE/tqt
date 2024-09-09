@@ -42,7 +42,7 @@
 #define TQCOLOR_H
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqstringlist.h"
 #endif // QT_H
 

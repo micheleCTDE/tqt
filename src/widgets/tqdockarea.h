@@ -185,7 +185,7 @@ TQ_EXPORT TQTextStream &operator>>( TQTextStream &, TQDockArea & );
 #endif
 
 #define Q_DEFINED_QDOCKAREA
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif
 
 #endif //TQT_NO_MAINWINDOW

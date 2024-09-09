@@ -42,7 +42,7 @@
 #define TQCLIPBOARD_H
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqobject.h"
 #endif // QT_H
 

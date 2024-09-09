@@ -42,7 +42,7 @@
 #include "command.h"
 #include "outputwindow.h"
 #include "../shared/widgetdatabase.h"
-#include <ntqvariant.h>
+#include <tqvariant.h>
 #include <tqlistview.h>
 #include <tqtextedit.h>
 #include <tqstatusbar.h>

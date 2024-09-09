@@ -46,7 +46,7 @@
     \brief The TQMap class is a value-based template class that
     provides a dictionary.
 
-    \ingroup qtl
+    \ingroup tqtl
     \ingroup tools
     \ingroup shared
     \mainclass
@@ -54,7 +54,7 @@
     TQMap is a TQt implementation of an STL-like map container. It can
     be used in your application if the standard \c map is not
     available on all your target platforms. TQMap is part of the \link
-    ntqtl.html TQt Template Library\endlink.
+    tqtl.html TQt Template Library\endlink.
 
     TQMap\<Key, Data\> defines a template instance to create a
     dictionary with keys of type Key and values of type Data. TQMap
@@ -608,7 +608,7 @@
     \class TQMapIterator tqmap.h
     \brief The TQMapIterator class provides an iterator for TQMap.
 
-    \ingroup qtl
+    \ingroup tqtl
     \ingroup tools
 
     You cannot create an iterator by yourself. Instead, you must ask a
@@ -777,7 +777,7 @@
     \class TQMapConstIterator tqmap.h
     \brief The TQMapConstIterator class provides an iterator for TQMap.
 
-    \ingroup qtl
+    \ingroup tqtl
     \ingroup tools
 
     In contrast to TQMapIterator, this class is used to iterate over a

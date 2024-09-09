@@ -51,7 +51,7 @@
 
   A size is specified by a width and a height.
 
-  The coordinate type is TQCOORD (defined in \c <ntqwindowdefs.h> as \c int).
+  The coordinate type is TQCOORD (defined in \c <tqwindowdefs.h> as \c int).
   The minimum value of TQCOORD is TQCOORD_MIN (-2147483648) and the maximum
   value is TQCOORD_MAX (2147483647).
 

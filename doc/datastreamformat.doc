@@ -229,7 +229,7 @@ and to read back into the same TQt integer type when reading.
 	\i The number of list elements (TQ_UINT32)
 	\i All the elements in sequential order
 	\endlist
-\row \i QVariant
+\row \i TQVariant
      \i \list
 	\i The type of the data (TQ_UINT32)
 	\i The data of the specified type

@@ -42,7 +42,7 @@
 #ifndef QT_H
 #include "tqdict.h"
 #include "tqlibrary.h"
-#include "ntquuid.h"
+#include "tquuid.h"
 #include "tqstringlist.h"
 #include "qcom_p.h"
 #endif // QT_H

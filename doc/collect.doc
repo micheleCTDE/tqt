@@ -97,7 +97,7 @@ is a class for traversing the items in a collection:
 
 The value-based collections plus algorithms operating on them are
 grouped together in the \link qt-template-lib.html TQt Template
-Library\endlink; see also the \link ntqtl.html TQt Template
+Library\endlink; see also the \link tqtl.html TQt Template
 Library Classes\endlink.
 
 The rest of this page dicusses the pointer-based containers.

@@ -140,5 +140,5 @@ inline TQObject* TQGuardedPtrPrivate::object() const
 }
 
 #define Q_DEFINED_QGUARDEDPTR
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif

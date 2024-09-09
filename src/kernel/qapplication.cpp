@@ -282,7 +282,7 @@
   a non-GUI server and a GUI client.
 
   \headerfile tqnamespace.h
-  \headerfile ntqwindowdefs.h
+  \headerfile tqwindowdefs.h
   \headerfile tqglobal.h
 */
 

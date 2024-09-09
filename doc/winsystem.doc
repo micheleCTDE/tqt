@@ -51,7 +51,7 @@ appropriate \c{#ifdef} statements (see below).
 For information about which platforms are supported by Qt, see the
 \link http://www.trolltech.com/products/platforms/ Platform
 Notes\endlink. For information on distributing TQt applications, see
-\link distributingntqt.html Deploying TQt Applications\endlink.
+\link distributingtqt.html Deploying TQt Applications\endlink.
 
 \target x11
 \section1 Qt/X11

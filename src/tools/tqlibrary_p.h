@@ -58,7 +58,7 @@
 #ifndef TQT_NO_LIBRARY
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #endif // QT_H
 
 class TQLibraryPrivate

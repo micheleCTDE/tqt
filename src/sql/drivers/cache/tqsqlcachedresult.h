@@ -52,7 +52,7 @@
 //
 
 #include <tqglobal.h>
-#include <ntqvariant.h>
+#include <tqvariant.h>
 #include <tqptrvector.h>
 #include <tqvaluevector.h>
 #include <tqsqlresult.h>

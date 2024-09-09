@@ -42,7 +42,7 @@
 #define TQPOINT_H
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #endif // QT_H
 
 
@@ -215,5 +215,5 @@ inline const TQPoint operator/( const TQPoint &p, double c )
 }
 
 #define Q_DEFINED_QPOINT
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQPOINT_H

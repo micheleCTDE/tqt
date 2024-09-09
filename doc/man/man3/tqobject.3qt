@@ -15,7 +15,7 @@ All the functions in this class are reentrant when TQt is built with thread supp
 .PP
 Inherits Qt.
 .PP
--Inherited by TQAccel, TQAccessibleObject, TQAction, QApplication, TQAssistantClient, TQDataPump, TQWidget, TQCanvas, TQStyle, TQClipboard, TQDns, TQLayout, TQDragObject, TQEditorFactory, TQEventLoop, TQFileIconProvider, TQNetworkProtocol, TQNetworkOperation, TQNPInstance, TQObjectCleanupHandler, TQProcess, TQServerSocket, TQSessionManager, TQSignal, TQSignalMapper, TQSocket, TQSocketNotifier, QSound, TQSqlDatabase, TQSqlDriver, TQSqlForm, TQStyleSheet, TQTimer, TQToolTipGroup, TQTranslator, TQUrlOperator, and TQValidator.
+-Inherited by TQAccel, TQAccessibleObject, TQAction, QApplication, TQAssistantClient, TQDataPump, TQWidget, TQCanvas, TQStyle, TQClipboard, TQDns, TQLayout, TQDragObject, TQEditorFactory, TQEventLoop, TQFileIconProvider, TQNetworkProtocol, TQNetworkOperation, TQNPInstance, TQObjectCleanupHandler, TQProcess, TQServerSocket, TQSessionManager, TQSignal, TQSignalMapper, TQSocket, TQSocketNotifier, TQSound, TQSqlDatabase, TQSqlDriver, TQSqlForm, TQStyleSheet, TQTimer, TQToolTipGroup, TQTranslator, TQUrlOperator, and TQValidator.
 .PP
 .SS "Public Members"
 .in +1c
@@ -110,10 +110,10 @@ Inherits Qt.
 .BI "void \fBdumpObjectInfo\fR ()"
 .br
 .ti -1c
-.BI "virtual bool \fBsetProperty\fR ( const char * name, const QVariant & value )"
+.BI "virtual bool \fBsetProperty\fR ( const char * name, const TQVariant & value )"
 .br
 .ti -1c
-.BI "virtual QVariant \fBproperty\fR ( const char * name ) const"
+.BI "virtual TQVariant \fBproperty\fR ( const char * name ) const"
 .br
 .ti -1c
 .BI "TQObject * \fBparent\fR () const"
@@ -274,7 +274,7 @@ in functions that depend on the state. One notable example is TQWidget::sizeHint
 .PP
 See also event() and TQChildEvent.
 .PP
-Reimplemented in TQMainWindow and QSplitter.
+Reimplemented in TQMainWindow and TQSplitter.
 .SH "const TQObjectList * TQObject::children () const"
 Returns a list of child objects, or 0 if this object has no children.
 .PP
@@ -764,14 +764,14 @@ See also children(), parent(), insertChild(), and removeChild().
 Returns a pointer to the parent object.
 .PP
 See also children().
-.SH "QVariant TQObject::property ( const char * name ) const\fC [virtual]\fR"
+.SH "TQVariant TQObject::property ( const char * name ) const\fC [virtual]\fR"
 Returns the value of the object's \fIname\fR property.
 .PP
 If no such property exists, the returned variant is invalid.
 .PP
 Information about all available properties are provided through the metaObject().
 .PP
-See also setProperty(), QVariant::isValid(), metaObject(), TQMetaObject::propertyNames(), and TQMetaObject::property().
+See also setProperty(), TQVariant::isValid(), metaObject(), TQMetaObject::propertyNames(), and TQMetaObject::property().
 .PP
 Example: qutlook/centralwidget.cpp.
 .SH "TQObjectList * TQObject::queryList ( const char * inheritsClass = 0, const char * objName = 0, bool regexpMatch = TRUE, bool recursiveSearch = TRUE ) const"
@@ -837,7 +837,7 @@ The pointer returned by this function becomes invalid if the sender is destroyed
 \fBWarning:\fR This function violates the object-oriented principle of modularity. However, getting access to the sender might be useful when many signals are connected to a single slot. The sender is undefined if the slot is called as a normal C++ function.
 .SH "void TQObject::setName ( const char * name )\fC [virtual]\fR"
 Sets the object's name to \fIname\fR.
-.SH "bool TQObject::setProperty ( const char * name, const QVariant & value )\fC [virtual]\fR"
+.SH "bool TQObject::setProperty ( const char * name, const TQVariant & value )\fC [virtual]\fR"
 Sets the value of the object's \fIname\fR property to \fIvalue\fR.
 .PP
 Returns TRUE if the operation was successful; otherwise returns FALSE.

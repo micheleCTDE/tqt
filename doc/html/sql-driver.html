@@ -597,7 +597,7 @@ public:
     TQNullResult( const <a href="tqsqldriver.html">TQSqlDriver</a>* d ): <a href="tqsqlresult.html">TQSqlResult</a>( d ) {}
     ~TQNullResult() {}
 protected:
-    <a href="ntqvariant.html">TQVariant</a>    data( int ) { return TQVariant(); }
+    <a href="tqvariant.html">TQVariant</a>    data( int ) { return TQVariant(); }
     bool        reset ( const <a href="tqstring.html">TQString</a>&amp; ) { return FALSE; }
     bool        fetch( int ) { return FALSE; }
     bool        fetchFirst() { return FALSE; }

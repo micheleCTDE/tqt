@@ -41,7 +41,7 @@
 #include <tqpainter.h>
 #include <tqpen.h>
 #include <tqbitmap.h>
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 #include <tqvaluevector.h>
 #include <tqmainwindow.h>
 

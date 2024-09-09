@@ -9,7 +9,7 @@
 
 #include <ntqapplication.h>
 #include <tqcursor.h>
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 #include <tqlistbox.h>
 #include <tqiconview.h>
 #include <tqpixmap.h>

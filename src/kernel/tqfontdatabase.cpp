@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_FONTDATABASE
 
-#include <ntqtl.h>
+#include <tqtl.h>
 #include <ntqapplication.h>
 
 #include <private/qunicodetables_p.h>

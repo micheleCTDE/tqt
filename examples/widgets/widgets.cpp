@@ -40,7 +40,7 @@
 #include <tqtabwidget.h>
 #include <tqwidgetstack.h>
 #include <tqprogressbar.h>
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 #include <tqlistview.h>
 #include <tqheader.h>
 #include <tqtextbrowser.h>

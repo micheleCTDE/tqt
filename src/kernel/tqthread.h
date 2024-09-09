@@ -44,7 +44,7 @@
 #if defined(TQT_THREAD_SUPPORT)
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #endif // QT_H
 
 #include <limits.h>

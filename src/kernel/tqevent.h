@@ -42,7 +42,7 @@
 #define TQEVENT_H
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqregion.h"
 #include "tqnamespace.h"
 #include "tqmime.h"

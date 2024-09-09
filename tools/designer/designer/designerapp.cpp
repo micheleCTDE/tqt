@@ -39,7 +39,7 @@
 #include <tqfile.h>
 #include <tqdir.h>
 #include <tqsettings.h>
-#include <ntqsplashscreen.h>
+#include <tqsplashscreen.h>
 
 #ifdef TQ_WS_WIN
 #include <qt_windows.h>

@@ -81,6 +81,6 @@ private:	// Disabled copy constructor and operator=
 };
 
 #define Q_DEFINED_QLIBRARY
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif //TQT_NO_LIBRARY
 #endif //TQLIBRARY_H

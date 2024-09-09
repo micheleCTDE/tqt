@@ -42,7 +42,7 @@
 #define TQPAINTDEVICE_H
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqrect.h"
 #endif // QT_H
 

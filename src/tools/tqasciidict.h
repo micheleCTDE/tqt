@@ -119,5 +119,5 @@ public:
 };
 
 #define Q_DEFINED_QASCIIDICT
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQASCIIDICT_H

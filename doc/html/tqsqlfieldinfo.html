@@ -72,12 +72,12 @@ using <a href="#isRequired">isRequired</a>(), <a href="#type">type</a>(), <a hre
 <p>See also <a href="database.html">Database Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQSqlFieldInfo"></a>TQSqlFieldInfo::TQSqlFieldInfo ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name = TQString::null, <a href="ntqvariant.html#Type-enum">TQVariant::Type</a>&nbsp;typ = TQVariant::Invalid, int&nbsp;required = -1, int&nbsp;len = -1, int&nbsp;prec = -1, const&nbsp;<a href="ntqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;defValue = TQVariant ( ), int&nbsp;typeID = 0, bool&nbsp;generated = TRUE, bool&nbsp;trim = FALSE, bool&nbsp;calculated = FALSE )
+<h3 class=fn><a name="TQSqlFieldInfo"></a>TQSqlFieldInfo::TQSqlFieldInfo ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;name = TQString::null, <a href="tqvariant.html#Type-enum">TQVariant::Type</a>&nbsp;typ = TQVariant::Invalid, int&nbsp;required = -1, int&nbsp;len = -1, int&nbsp;prec = -1, const&nbsp;<a href="tqvariant.html">TQVariant</a>&nbsp;&amp;&nbsp;defValue = TQVariant ( ), int&nbsp;typeID = 0, bool&nbsp;generated = TRUE, bool&nbsp;trim = FALSE, bool&nbsp;calculated = FALSE )
 </h3>
 Constructs a TQSqlFieldInfo with the following parameters:
 <center><table cellpadding="4" cellspacing="2" border="0">
 <tr bgcolor="#f0f0f0"> <td valign="top"><em>name</em>  <td valign="top">the name of the field.
-<tr bgcolor="#d0d0d0"> <td valign="top"><em>typ</em>   <td valign="top">the field's type in a <a href="ntqvariant.html">TQVariant</a>.
+<tr bgcolor="#d0d0d0"> <td valign="top"><em>typ</em>   <td valign="top">the field's type in a <a href="tqvariant.html">TQVariant</a>.
 <tr bgcolor="#f0f0f0"> <td valign="top"><em>required</em>  <td valign="top">greater than 0 if the field is required, 0
 if its value can be NULL and less than 0 if it cannot be
 determined whether the field is required or not.
@@ -117,9 +117,9 @@ included in auto-generated SQL statments, e.g. in <a href="tqsqlcursor.html">TQS
 </h3>
 Destroys the object and frees any allocated resources.
 
-<h3 class=fn><a href="ntqvariant.html">TQVariant</a> <a name="defaultValue"></a>TQSqlFieldInfo::defaultValue () const
+<h3 class=fn><a href="tqvariant.html">TQVariant</a> <a name="defaultValue"></a>TQSqlFieldInfo::defaultValue () const
 </h3>
-Returns the field's default value or an empty <a href="ntqvariant.html">TQVariant</a> if the
+Returns the field's default value or an empty <a href="tqvariant.html">TQVariant</a> if the
 field has no default value or the value couldn't be determined.
 The default value is the value inserted in the database when it
 is not explicitly specified by the user.
@@ -202,7 +202,7 @@ its representation inside widgets.
 Returns an empty <a href="tqsqlfield.html">TQSqlField</a> based on the information in this
 TQSqlFieldInfo.
 
-<h3 class=fn><a href="ntqvariant.html#Type-enum">TQVariant::Type</a> <a name="type"></a>TQSqlFieldInfo::type () const
+<h3 class=fn><a href="tqvariant.html#Type-enum">TQVariant::Type</a> <a name="type"></a>TQSqlFieldInfo::type () const
 </h3>
 Returns the field's type or TQVariant::Invalid if the type is
 unknown.

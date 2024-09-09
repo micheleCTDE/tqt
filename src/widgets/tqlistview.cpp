@@ -56,7 +56,7 @@
 #include "tqcleanuphandler.h"
 #include "tqpixmapcache.h"
 #include "tqpopupmenu.h"
-#include "ntqtl.h"
+#include "tqtl.h"
 #include "tqdragobject.h"
 #include "tqlineedit.h"
 #include "tqvbox.h"

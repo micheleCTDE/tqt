@@ -1252,7 +1252,7 @@ void TQWidget::deactivateWidgetCleanup()
     id.
 
     The window identifier type depends on the underlying window
-    system, see \c ntqwindowdefs.h for the actual definition. If there
+    system, see \c tqwindowdefs.h for the actual definition. If there
     is no widget with this identifier, 0 is returned.
 */
 

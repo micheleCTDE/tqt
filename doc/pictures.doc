@@ -60,7 +60,7 @@ shows off many of Qt's widgets. (The source is in \c{examples/demo}.
 \endomit
 
 
-Below we have three views seperated by \l {QSplitter}s. At the
+Below we have three views seperated by \l {TQSplitter}s. At the
 top-left there's a \l TQListBox, at the top-right there's a \l
 TQListView with a \l TQHeader and two \l {TQScrollBar}s. And at the
 bottom there's a \l TQIconView.

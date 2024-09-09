@@ -53,7 +53,7 @@
 
 #ifndef QT_H
 #include "tqstringlist.h"
-#include "ntquuid.h"
+#include "tquuid.h"
 #endif // QT_H
 
 #if __GNUC__ - 0 > 3

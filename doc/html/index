@@ -7,7 +7,7 @@
 "A Rectangle Draw \"Benchmark\"" forever-example.html
 "A Small Application for Testing Regular Expressions" regexptester-example.html
 "A Tiny Example Featuring a Toggle Action" toggleaction-example.html
-"A Tiny QTL Example" qtl-tqvaluelist-example.html
+"A Tiny TQTL Example" tqtl-tqvaluelist-example.html
 "A qt-interest mail archive search" archivesearch-example.html
 "A simple HTTP daemon" httpd-example.html
 "A simple NNTP implementation" networkprotocol-example.html
@@ -16,7 +16,7 @@
 "A small client-server example" clientserver-example.html
 "A tiny SAX2 parser" tagreader-example.html
 "About Modules" modules.html
-"About Qt" aboutntqt.html
+"About Qt" abouttqt.html
 "About Unicode" unicode.html
 "About the Visual Studio Integration Plugin" integration.html
 "Advanced use of tool tips" tooltip-example.html
@@ -43,7 +43,7 @@
 "Data Elements" tutorial2-03.html
 "Debugging Techniques" debug.html
 "Demonstration of SAX2 features" tagreader-with-features-example.html
-"Deploying TQt Applications" distributingntqt.html
+"Deploying TQt Applications" distributingtqt.html
 "Digital Clock" dclock-example.html
 "Drag and Drop" dnd.html
 "Drag and Drop" dragdrop-example.html
@@ -60,7 +60,7 @@
 "Header File Index" headers.html
 "Hello, World" hello-example.html
 "Helpsystem" helpsystem-example.html
-"How to Learn Qt" how-to-learn-ntqt.html
+"How to Learn Qt" how-to-learn-tqt.html
 "How to Report A Bug" bughowto.html
 "How to create a large, sparse TQTable" bigtable-example.html
 "How to use X11 overlays with the TQt OpenGL extension" opengl-x11-overlays.html
@@ -5243,7 +5243,7 @@
 "TQSettings::subkeyList" tqsettings.html#subkeyList
 "TQSettings::writeEntry" tqsettings.html#writeEntry
 "TQSettings::~TQSettings" tqsettings.html#~TQSettings
-"QShowEvent" qshowevent.html
+"TQShowEvent" tqshowevent.html
 "TQSignal" tqsignal.html
 "TQSignal::activate" tqsignal.html#activate
 "TQSignal::connect" tqsignal.html#connect
@@ -5448,17 +5448,17 @@
 "TQSocketNotifier::socket" tqsocketnotifier.html#socket
 "TQSocketNotifier::type" tqsocketnotifier.html#type
 "TQSocketNotifier::~TQSocketNotifier" tqsocketnotifier.html#~TQSocketNotifier
-"QSound" ntqsound.html
-"QSound::available" ntqsound.html#available
-"QSound::fileName" ntqsound.html#fileName
-"QSound::isAvailable" ntqsound.html#isAvailable
-"QSound::isFinished" ntqsound.html#isFinished
-"QSound::loops" ntqsound.html#loops
-"QSound::loopsRemaining" ntqsound.html#loopsRemaining
-"QSound::play" ntqsound.html#play
-"QSound::setLoops" ntqsound.html#setLoops
-"QSound::stop" ntqsound.html#stop
-"QSound::~QSound" ntqsound.html#~QSound
+"TQSound" tqsound.html
+"TQSound::available" tqsound.html#available
+"TQSound::fileName" tqsound.html#fileName
+"TQSound::isAvailable" tqsound.html#isAvailable
+"TQSound::isFinished" tqsound.html#isFinished
+"TQSound::loops" tqsound.html#loops
+"TQSound::loopsRemaining" tqsound.html#loopsRemaining
+"TQSound::play" tqsound.html#play
+"TQSound::setLoops" tqsound.html#setLoops
+"TQSound::stop" tqsound.html#stop
+"TQSound::~TQSound" tqsound.html#~TQSound
 "TQSpacerItem" tqspaceritem.html
 "TQSpacerItem::changeSize" tqspaceritem.html#changeSize
 "TQSpacerItem::expanding" tqspaceritem.html#expanding
@@ -5540,45 +5540,45 @@
 "TQSpinWidget::updateDisplay" tqspinwidget.html#updateDisplay
 "TQSpinWidget::wheelEvent" tqspinwidget.html#wheelEvent
 "TQSpinWidget::~TQSpinWidget" tqspinwidget.html#~TQSpinWidget
-"QSplashScreen" ntqsplashscreen.html
-"QSplashScreen::clear" ntqsplashscreen.html#clear
-"QSplashScreen::drawContents" ntqsplashscreen.html#drawContents
-"QSplashScreen::finish" ntqsplashscreen.html#finish
-"QSplashScreen::message" ntqsplashscreen.html#message
-"QSplashScreen::messageChanged" ntqsplashscreen.html#messageChanged
-"QSplashScreen::pixmap" ntqsplashscreen.html#pixmap
-"QSplashScreen::repaint" ntqsplashscreen.html#repaint
-"QSplashScreen::setPixmap" ntqsplashscreen.html#setPixmap
-"QSplashScreen::~QSplashScreen" ntqsplashscreen.html#~QSplashScreen
-"QSplitter" ntqsplitter.html
-"QSplitter::ResizeMode" ntqsplitter.html#ResizeMode
-"QSplitter::adjustPos" ntqsplitter.html#adjustPos
-"QSplitter::childEvent" ntqsplitter.html#childEvent
-"QSplitter::childrenCollapsible" ntqsplitter.html#childrenCollapsible
-"QSplitter::childrenCollapsible" ntqsplitter.html#childrenCollapsible-prop
-"QSplitter::getRange" ntqsplitter.html#getRange
-"QSplitter::handleWidth" ntqsplitter.html#handleWidth
-"QSplitter::handleWidth" ntqsplitter.html#handleWidth-prop
-"QSplitter::idAfter" ntqsplitter.html#idAfter
-"QSplitter::moveSplitter" ntqsplitter.html#moveSplitter
-"QSplitter::moveToFirst" ntqsplitter.html#moveToFirst
-"QSplitter::moveToLast" ntqsplitter.html#moveToLast
-"QSplitter::opaqueResize" ntqsplitter.html#opaqueResize
-"QSplitter::opaqueResize" ntqsplitter.html#opaqueResize-prop
-"QSplitter::orientation" ntqsplitter.html#orientation
-"QSplitter::orientation" ntqsplitter.html#orientation-prop
-"QSplitter::processChildEvents" ntqsplitter.html#processChildEvents
-"QSplitter::refresh" ntqsplitter.html#refresh
-"QSplitter::setChildrenCollapsible" ntqsplitter.html#setChildrenCollapsible
-"QSplitter::setCollapsible" ntqsplitter.html#setCollapsible
-"QSplitter::setHandleWidth" ntqsplitter.html#setHandleWidth
-"QSplitter::setOpaqueResize" ntqsplitter.html#setOpaqueResize
-"QSplitter::setOrientation" ntqsplitter.html#setOrientation
-"QSplitter::setResizeMode" ntqsplitter.html#setResizeMode
-"QSplitter::setRubberband" ntqsplitter.html#setRubberband
-"QSplitter::setSizes" ntqsplitter.html#setSizes
-"QSplitter::sizes" ntqsplitter.html#sizes
-"QSplitter::~QSplitter" ntqsplitter.html#~QSplitter
+"TQSplashScreen" tqsplashscreen.html
+"TQSplashScreen::clear" tqsplashscreen.html#clear
+"TQSplashScreen::drawContents" tqsplashscreen.html#drawContents
+"TQSplashScreen::finish" tqsplashscreen.html#finish
+"TQSplashScreen::message" tqsplashscreen.html#message
+"TQSplashScreen::messageChanged" tqsplashscreen.html#messageChanged
+"TQSplashScreen::pixmap" tqsplashscreen.html#pixmap
+"TQSplashScreen::repaint" tqsplashscreen.html#repaint
+"TQSplashScreen::setPixmap" tqsplashscreen.html#setPixmap
+"TQSplashScreen::~TQSplashScreen" tqsplashscreen.html#~TQSplashScreen
+"TQSplitter" tqsplitter.html
+"TQSplitter::ResizeMode" tqsplitter.html#ResizeMode
+"TQSplitter::adjustPos" tqsplitter.html#adjustPos
+"TQSplitter::childEvent" tqsplitter.html#childEvent
+"TQSplitter::childrenCollapsible" tqsplitter.html#childrenCollapsible
+"TQSplitter::childrenCollapsible" tqsplitter.html#childrenCollapsible-prop
+"TQSplitter::getRange" tqsplitter.html#getRange
+"TQSplitter::handleWidth" tqsplitter.html#handleWidth
+"TQSplitter::handleWidth" tqsplitter.html#handleWidth-prop
+"TQSplitter::idAfter" tqsplitter.html#idAfter
+"TQSplitter::moveSplitter" tqsplitter.html#moveSplitter
+"TQSplitter::moveToFirst" tqsplitter.html#moveToFirst
+"TQSplitter::moveToLast" tqsplitter.html#moveToLast
+"TQSplitter::opaqueResize" tqsplitter.html#opaqueResize
+"TQSplitter::opaqueResize" tqsplitter.html#opaqueResize-prop
+"TQSplitter::orientation" tqsplitter.html#orientation
+"TQSplitter::orientation" tqsplitter.html#orientation-prop
+"TQSplitter::processChildEvents" tqsplitter.html#processChildEvents
+"TQSplitter::refresh" tqsplitter.html#refresh
+"TQSplitter::setChildrenCollapsible" tqsplitter.html#setChildrenCollapsible
+"TQSplitter::setCollapsible" tqsplitter.html#setCollapsible
+"TQSplitter::setHandleWidth" tqsplitter.html#setHandleWidth
+"TQSplitter::setOpaqueResize" tqsplitter.html#setOpaqueResize
+"TQSplitter::setOrientation" tqsplitter.html#setOrientation
+"TQSplitter::setResizeMode" tqsplitter.html#setResizeMode
+"TQSplitter::setRubberband" tqsplitter.html#setRubberband
+"TQSplitter::setSizes" tqsplitter.html#setSizes
+"TQSplitter::sizes" tqsplitter.html#sizes
+"TQSplitter::~TQSplitter" tqsplitter.html#~TQSplitter
 "TQSql" tqsql.html
 "TQSql::Confirm" tqsql.html#Confirm
 "TQSql::Location" tqsql.html#Location
@@ -7003,20 +7003,20 @@
 "TQUrlOperator::startedNextCopy" tqurloperator.html#startedNextCopy
 "TQUrlOperator::stop" tqurloperator.html#stop
 "TQUrlOperator::~TQUrlOperator" tqurloperator.html#~TQUrlOperator
-"QUuid" ntquuid.html
-"QUuid::Variant" ntquuid.html#Variant
-"QUuid::Version" ntquuid.html#Version
-"QUuid::createUuid" ntquuid.html#createUuid
-"QUuid::isNull" ntquuid.html#isNull
-"QUuid::operator TQString" ntquuid.html#operator-TQString
-"QUuid::operator!=" ntquuid.html#operator!-eq
-"QUuid::operator<" ntquuid.html#operator-lt
-"QUuid::operator=" ntquuid.html#operator-eq
-"QUuid::operator==" ntquuid.html#operator-eq-eq
-"QUuid::operator>" ntquuid.html#operator-gt
-"QUuid::toString" ntquuid.html#toString
-"QUuid::variant" ntquuid.html#variant
-"QUuid::version" ntquuid.html#version
+"TQUuid" tquuid.html
+"TQUuid::Variant" tquuid.html#Variant
+"TQUuid::Version" tquuid.html#Version
+"TQUuid::createUuid" tquuid.html#createUuid
+"TQUuid::isNull" tquuid.html#isNull
+"TQUuid::operator TQString" tquuid.html#operator-TQString
+"TQUuid::operator!=" tquuid.html#operator!-eq
+"TQUuid::operator<" tquuid.html#operator-lt
+"TQUuid::operator=" tquuid.html#operator-eq
+"TQUuid::operator==" tquuid.html#operator-eq-eq
+"TQUuid::operator>" tquuid.html#operator-gt
+"TQUuid::toString" tquuid.html#toString
+"TQUuid::variant" tquuid.html#variant
+"TQUuid::version" tquuid.html#version
 "TQVBox" tqvbox.html
 "TQVBoxLayout" tqvboxlayout.html
 "TQVBoxLayout::~TQVBoxLayout" tqvboxlayout.html#~TQVBoxLayout
@@ -7139,89 +7139,89 @@
 "TQValueVector::size_type" tqvaluevector.html#size_type
 "TQValueVector::value_type" tqvaluevector.html#value_type
 "TQValueVector::~TQValueVector" tqvaluevector.html#~TQValueVector
-"QVariant" ntqvariant.html
-"QVariant::Type" ntqvariant.html#Type
-"QVariant::asBitArray" ntqvariant.html#asBitArray
-"QVariant::asBitmap" ntqvariant.html#asBitmap
-"QVariant::asBool" ntqvariant.html#asBool
-"QVariant::asBrush" ntqvariant.html#asBrush
-"QVariant::asByteArray" ntqvariant.html#asByteArray
-"QVariant::asCString" ntqvariant.html#asCString
-"QVariant::asColor" ntqvariant.html#asColor
-"QVariant::asColorGroup" ntqvariant.html#asColorGroup
-"QVariant::asCursor" ntqvariant.html#asCursor
-"QVariant::asDate" ntqvariant.html#asDate
-"QVariant::asDateTime" ntqvariant.html#asDateTime
-"QVariant::asDouble" ntqvariant.html#asDouble
-"QVariant::asFont" ntqvariant.html#asFont
-"QVariant::asIconSet" ntqvariant.html#asIconSet
-"QVariant::asImage" ntqvariant.html#asImage
-"QVariant::asInt" ntqvariant.html#asInt
-"QVariant::asKeySequence" ntqvariant.html#asKeySequence
-"QVariant::asList" ntqvariant.html#asList
-"QVariant::asLongLong" ntqvariant.html#asLongLong
-"QVariant::asMap" ntqvariant.html#asMap
-"QVariant::asPalette" ntqvariant.html#asPalette
-"QVariant::asPen" ntqvariant.html#asPen
-"QVariant::asPixmap" ntqvariant.html#asPixmap
-"QVariant::asPoint" ntqvariant.html#asPoint
-"QVariant::asPointArray" ntqvariant.html#asPointArray
-"QVariant::asRect" ntqvariant.html#asRect
-"QVariant::asRegion" ntqvariant.html#asRegion
-"QVariant::asSize" ntqvariant.html#asSize
-"QVariant::asSizePolicy" ntqvariant.html#asSizePolicy
-"QVariant::asString" ntqvariant.html#asString
-"QVariant::asStringList" ntqvariant.html#asStringList
-"QVariant::asTime" ntqvariant.html#asTime
-"QVariant::asUInt" ntqvariant.html#asUInt
-"QVariant::asULongLong" ntqvariant.html#asULongLong
-"QVariant::canCast" ntqvariant.html#canCast
-"QVariant::cast" ntqvariant.html#cast
-"QVariant::clear" ntqvariant.html#clear
-"QVariant::isNull" ntqvariant.html#isNull
-"QVariant::isValid" ntqvariant.html#isValid
-"QVariant::nameToType" ntqvariant.html#nameToType
-"QVariant::operator!=" ntqvariant.html#operator!-eq
-"QVariant::operator=" ntqvariant.html#operator-eq
-"QVariant::operator==" ntqvariant.html#operator-eq-eq
-"QVariant::toBitArray" ntqvariant.html#toBitArray
-"QVariant::toBitmap" ntqvariant.html#toBitmap
-"QVariant::toBool" ntqvariant.html#toBool
-"QVariant::toBrush" ntqvariant.html#toBrush
-"QVariant::toByteArray" ntqvariant.html#toByteArray
-"QVariant::toCString" ntqvariant.html#toCString
-"QVariant::toColor" ntqvariant.html#toColor
-"QVariant::toColorGroup" ntqvariant.html#toColorGroup
-"QVariant::toCursor" ntqvariant.html#toCursor
-"QVariant::toDate" ntqvariant.html#toDate
-"QVariant::toDateTime" ntqvariant.html#toDateTime
-"QVariant::toDouble" ntqvariant.html#toDouble
-"QVariant::toFont" ntqvariant.html#toFont
-"QVariant::toIconSet" ntqvariant.html#toIconSet
-"QVariant::toImage" ntqvariant.html#toImage
-"QVariant::toInt" ntqvariant.html#toInt
-"QVariant::toKeySequence" ntqvariant.html#toKeySequence
-"QVariant::toList" ntqvariant.html#toList
-"QVariant::toLongLong" ntqvariant.html#toLongLong
-"QVariant::toMap" ntqvariant.html#toMap
-"QVariant::toPalette" ntqvariant.html#toPalette
-"QVariant::toPen" ntqvariant.html#toPen
-"QVariant::toPixmap" ntqvariant.html#toPixmap
-"QVariant::toPoint" ntqvariant.html#toPoint
-"QVariant::toPointArray" ntqvariant.html#toPointArray
-"QVariant::toRect" ntqvariant.html#toRect
-"QVariant::toRegion" ntqvariant.html#toRegion
-"QVariant::toSize" ntqvariant.html#toSize
-"QVariant::toSizePolicy" ntqvariant.html#toSizePolicy
-"QVariant::toString" ntqvariant.html#toString
-"QVariant::toStringList" ntqvariant.html#toStringList
-"QVariant::toTime" ntqvariant.html#toTime
-"QVariant::toUInt" ntqvariant.html#toUInt
-"QVariant::toULongLong" ntqvariant.html#toULongLong
-"QVariant::type" ntqvariant.html#type
-"QVariant::typeName" ntqvariant.html#typeName
-"QVariant::typeToName" ntqvariant.html#typeToName
-"QVariant::~QVariant" ntqvariant.html#~QVariant
+"TQVariant" tqvariant.html
+"TQVariant::Type" tqvariant.html#Type
+"TQVariant::asBitArray" tqvariant.html#asBitArray
+"TQVariant::asBitmap" tqvariant.html#asBitmap
+"TQVariant::asBool" tqvariant.html#asBool
+"TQVariant::asBrush" tqvariant.html#asBrush
+"TQVariant::asByteArray" tqvariant.html#asByteArray
+"TQVariant::asCString" tqvariant.html#asCString
+"TQVariant::asColor" tqvariant.html#asColor
+"TQVariant::asColorGroup" tqvariant.html#asColorGroup
+"TQVariant::asCursor" tqvariant.html#asCursor
+"TQVariant::asDate" tqvariant.html#asDate
+"TQVariant::asDateTime" tqvariant.html#asDateTime
+"TQVariant::asDouble" tqvariant.html#asDouble
+"TQVariant::asFont" tqvariant.html#asFont
+"TQVariant::asIconSet" tqvariant.html#asIconSet
+"TQVariant::asImage" tqvariant.html#asImage
+"TQVariant::asInt" tqvariant.html#asInt
+"TQVariant::asKeySequence" tqvariant.html#asKeySequence
+"TQVariant::asList" tqvariant.html#asList
+"TQVariant::asLongLong" tqvariant.html#asLongLong
+"TQVariant::asMap" tqvariant.html#asMap
+"TQVariant::asPalette" tqvariant.html#asPalette
+"TQVariant::asPen" tqvariant.html#asPen
+"TQVariant::asPixmap" tqvariant.html#asPixmap
+"TQVariant::asPoint" tqvariant.html#asPoint
+"TQVariant::asPointArray" tqvariant.html#asPointArray
+"TQVariant::asRect" tqvariant.html#asRect
+"TQVariant::asRegion" tqvariant.html#asRegion
+"TQVariant::asSize" tqvariant.html#asSize
+"TQVariant::asSizePolicy" tqvariant.html#asSizePolicy
+"TQVariant::asString" tqvariant.html#asString
+"TQVariant::asStringList" tqvariant.html#asStringList
+"TQVariant::asTime" tqvariant.html#asTime
+"TQVariant::asUInt" tqvariant.html#asUInt
+"TQVariant::asULongLong" tqvariant.html#asULongLong
+"TQVariant::canCast" tqvariant.html#canCast
+"TQVariant::cast" tqvariant.html#cast
+"TQVariant::clear" tqvariant.html#clear
+"TQVariant::isNull" tqvariant.html#isNull
+"TQVariant::isValid" tqvariant.html#isValid
+"TQVariant::nameToType" tqvariant.html#nameToType
+"TQVariant::operator!=" tqvariant.html#operator!-eq
+"TQVariant::operator=" tqvariant.html#operator-eq
+"TQVariant::operator==" tqvariant.html#operator-eq-eq
+"TQVariant::toBitArray" tqvariant.html#toBitArray
+"TQVariant::toBitmap" tqvariant.html#toBitmap
+"TQVariant::toBool" tqvariant.html#toBool
+"TQVariant::toBrush" tqvariant.html#toBrush
+"TQVariant::toByteArray" tqvariant.html#toByteArray
+"TQVariant::toCString" tqvariant.html#toCString
+"TQVariant::toColor" tqvariant.html#toColor
+"TQVariant::toColorGroup" tqvariant.html#toColorGroup
+"TQVariant::toCursor" tqvariant.html#toCursor
+"TQVariant::toDate" tqvariant.html#toDate
+"TQVariant::toDateTime" tqvariant.html#toDateTime
+"TQVariant::toDouble" tqvariant.html#toDouble
+"TQVariant::toFont" tqvariant.html#toFont
+"TQVariant::toIconSet" tqvariant.html#toIconSet
+"TQVariant::toImage" tqvariant.html#toImage
+"TQVariant::toInt" tqvariant.html#toInt
+"TQVariant::toKeySequence" tqvariant.html#toKeySequence
+"TQVariant::toList" tqvariant.html#toList
+"TQVariant::toLongLong" tqvariant.html#toLongLong
+"TQVariant::toMap" tqvariant.html#toMap
+"TQVariant::toPalette" tqvariant.html#toPalette
+"TQVariant::toPen" tqvariant.html#toPen
+"TQVariant::toPixmap" tqvariant.html#toPixmap
+"TQVariant::toPoint" tqvariant.html#toPoint
+"TQVariant::toPointArray" tqvariant.html#toPointArray
+"TQVariant::toRect" tqvariant.html#toRect
+"TQVariant::toRegion" tqvariant.html#toRegion
+"TQVariant::toSize" tqvariant.html#toSize
+"TQVariant::toSizePolicy" tqvariant.html#toSizePolicy
+"TQVariant::toString" tqvariant.html#toString
+"TQVariant::toStringList" tqvariant.html#toStringList
+"TQVariant::toTime" tqvariant.html#toTime
+"TQVariant::toUInt" tqvariant.html#toUInt
+"TQVariant::toULongLong" tqvariant.html#toULongLong
+"TQVariant::type" tqvariant.html#type
+"TQVariant::typeName" tqvariant.html#typeName
+"TQVariant::typeToName" tqvariant.html#typeToName
+"TQVariant::~TQVariant" tqvariant.html#~TQVariant
 "TQWMatrix" tqwmatrix.html
 "TQWMatrix::TransformationMode" tqwmatrix.html#TransformationMode
 "TQWMatrix::det" tqwmatrix.html#det
@@ -7776,7 +7776,7 @@
 "QXtWidget::~QXtWidget" qxtwidget.html#~QXtWidget
 "Q_ASSERT" ntqapplication.html#Q_ASSERT
 "TQ_CHECK_PTR" ntqapplication.html#TQ_CHECK_PTR
-"Qt" ntqt.html
+"Qt" tqt.html
 "TQt Commercial Editions" commercialeditions.html
 "TQt Demo" demo-example.html
 "TQt Distribution Example" distributor-example.html
@@ -7811,38 +7811,38 @@
 "Qt's Tools" tools-list.html
 "Qt/Mac Issues" mac-differences.html
 "Qt/Mac is Mac OS X Native" qtmac-as-native.html
-"TQt::AlignmentFlags" ntqt.html#AlignmentFlags
-"TQt::AnchorAttribute" ntqt.html#AnchorAttribute
-"TQt::ArrowType" ntqt.html#ArrowType
-"TQt::BGMode" ntqt.html#BGMode
-"TQt::BackgroundMode" ntqt.html#BackgroundMode
-"TQt::BrushStyle" ntqt.html#BrushStyle
-"TQt::ButtonState" ntqt.html#ButtonState
-"TQt::Corner" ntqt.html#Corner
-"TQt::CursorShape" ntqt.html#CursorShape
-"TQt::DateFormat" ntqt.html#DateFormat
-"TQt::Dock" ntqt.html#Dock
-"TQt::ImageConversionFlags" ntqt.html#ImageConversionFlags
-"TQt::Key" ntqt.html#Key
-"TQt::MacintoshVersion" ntqt.html#MacintoshVersion
-"TQt::Modifier" ntqt.html#Modifier
-"TQt::Orientation" ntqt.html#Orientation
-"TQt::PaintUnit" ntqt.html#PaintUnit
-"TQt::PenCapStyle" ntqt.html#PenCapStyle
-"TQt::PenJoinStyle" ntqt.html#PenJoinStyle
-"TQt::PenStyle" ntqt.html#PenStyle
-"TQt::RasterOp" ntqt.html#RasterOp
-"TQt::SequenceMatch" ntqt.html#SequenceMatch
-"TQt::SortOrder" ntqt.html#SortOrder
-"TQt::StringComparisonMode" ntqt.html#StringComparisonMode
-"TQt::TextFlags" ntqt.html#TextFlags
-"TQt::TextFormat" ntqt.html#TextFormat
-"TQt::TimeSpec" ntqt.html#TimeSpec
-"TQt::UIEffect" ntqt.html#UIEffect
-"TQt::WidgetFlags" ntqt.html#WidgetFlags
-"TQt::WidgetState" ntqt.html#WidgetState
-"TQt::WindowState" ntqt.html#WindowState
-"TQt::WindowsVersion" ntqt.html#WindowsVersion
+"TQt::AlignmentFlags" tqt.html#AlignmentFlags
+"TQt::AnchorAttribute" tqt.html#AnchorAttribute
+"TQt::ArrowType" tqt.html#ArrowType
+"TQt::BGMode" tqt.html#BGMode
+"TQt::BackgroundMode" tqt.html#BackgroundMode
+"TQt::BrushStyle" tqt.html#BrushStyle
+"TQt::ButtonState" tqt.html#ButtonState
+"TQt::Corner" tqt.html#Corner
+"TQt::CursorShape" tqt.html#CursorShape
+"TQt::DateFormat" tqt.html#DateFormat
+"TQt::Dock" tqt.html#Dock
+"TQt::ImageConversionFlags" tqt.html#ImageConversionFlags
+"TQt::Key" tqt.html#Key
+"TQt::MacintoshVersion" tqt.html#MacintoshVersion
+"TQt::Modifier" tqt.html#Modifier
+"TQt::Orientation" tqt.html#Orientation
+"TQt::PaintUnit" tqt.html#PaintUnit
+"TQt::PenCapStyle" tqt.html#PenCapStyle
+"TQt::PenJoinStyle" tqt.html#PenJoinStyle
+"TQt::PenStyle" tqt.html#PenStyle
+"TQt::RasterOp" tqt.html#RasterOp
+"TQt::SequenceMatch" tqt.html#SequenceMatch
+"TQt::SortOrder" tqt.html#SortOrder
+"TQt::StringComparisonMode" tqt.html#StringComparisonMode
+"TQt::TextFlags" tqt.html#TextFlags
+"TQt::TextFormat" tqt.html#TextFormat
+"TQt::TimeSpec" tqt.html#TimeSpec
+"TQt::UIEffect" tqt.html#UIEffect
+"TQt::WidgetFlags" tqt.html#WidgetFlags
+"TQt::WidgetState" tqt.html#WidgetState
+"TQt::WindowState" tqt.html#WindowState
+"TQt::WindowsVersion" tqt.html#WindowsVersion
 "Range controls" rangecontrols-example.html
 "Refactoring Existing Code" motif-walkthrough-7.html
 "Replacing the Print Dialog" motif-walkthrough-9.html
@@ -7987,10 +7987,10 @@
 "operator<<" tqrect.html#operator-lt-lt
 "operator<<" tqregion.html#operator-lt-lt
 "operator<<" tqsize.html#operator-lt-lt
-"operator<<" ntqsplitter.html#operator-lt-lt
+"operator<<" tqsplitter.html#operator-lt-lt
 "operator<<" tqstring.html#operator-lt-lt
 "operator<<" tqtime.html#operator-lt-lt
-"operator<<" ntquuid.html#operator-lt-lt
+"operator<<" tquuid.html#operator-lt-lt
 "operator<<" tqvaluelist.html#operator-lt-lt
 "operator<<" tqwmatrix.html#operator-lt-lt
 "operator<=" tqchar.html#operator-lt-eq
@@ -8031,10 +8031,10 @@
 "operator>>" tqrect.html#operator-gt-gt
 "operator>>" tqregion.html#operator-gt-gt
 "operator>>" tqsize.html#operator-gt-gt
-"operator>>" ntqsplitter.html#operator-gt-gt
+"operator>>" tqsplitter.html#operator-gt-gt
 "operator>>" tqstring.html#operator-gt-gt
 "operator>>" tqtime.html#operator-gt-gt
-"operator>>" ntquuid.html#operator-gt-gt
+"operator>>" tquuid.html#operator-gt-gt
 "operator>>" tqvaluelist.html#operator-gt-gt
 "operator>>" tqwmatrix.html#operator-gt-gt
 "operator^" tqbitarray.html#operator^
@@ -8080,7 +8080,7 @@
 "qstrncpy" tqcstring.html#qstrncpy
 "qstrnicmp" tqcstring.html#qstrnicmp
 "qt_find_obj_child" tqobject.html#qt_find_obj_child
-"qtl" ntqtl.html
+"tqtl" tqtl.html
 "shared" shared.html
 "sql-examples" sql-examples.html
 "step-by-step-examples" step-by-step-examples.html

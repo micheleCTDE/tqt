@@ -42,7 +42,7 @@
 #define TQMIME_H
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqmap.h"
 #endif // QT_H
 

@@ -113,5 +113,5 @@ public:
 };
 
 #define Q_DEFINED_QMEMARRAY
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif

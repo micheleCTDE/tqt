@@ -41,7 +41,7 @@
 #ifndef TQFONTDIALOG_H
 #define TQFONTDIALOG_H
 
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 
 #ifndef TQT_NO_FONTDIALOG
 

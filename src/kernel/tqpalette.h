@@ -42,9 +42,9 @@
 #define TQPALETTE_H
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqcolor.h"
-#include "ntqshared.h"
+#include "tqshared.h"
 #include "tqbrush.h" // TQColor->TQBrush conversion
 #endif // QT_H
 

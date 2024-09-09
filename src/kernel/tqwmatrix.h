@@ -42,7 +42,7 @@
 #define TQWMATRIX_H
 
 #ifndef QT_H
-#include "ntqwindowdefs.h"
+#include "tqwindowdefs.h"
 #include "tqpointarray.h"
 #include "tqrect.h"
 #include "tqregion.h"

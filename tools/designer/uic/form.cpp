@@ -196,7 +196,7 @@ void Uic::createFormDecl( const TQDomElement &e )
     out << "#ifndef " << protector << endl;
     out << "#define " << protector << endl;
     out << endl;
-    out << "#include <ntqvariant.h>" << endl; // for broken HP-UX compilers
+    out << "#include <tqvariant.h>" << endl; // for broken HP-UX compilers
 
     if ( !imageMembers.isEmpty() )
 	out << "#include <tqpixmap.h>" << endl;
@@ -818,7 +818,7 @@ void Uic::createFormImpl( const TQDomElement &e )
 	}
     }
 
-    out << "#include <ntqvariant.h>" << endl; // first for gcc 2.7.2
+    out << "#include <tqvariant.h>" << endl; // first for gcc 2.7.2
 
     globalIncludes = unique( globalIncludes );
     for ( it = globalIncludes.begin(); it != globalIncludes.end(); ++it ) {

@@ -115,5 +115,5 @@ public:
 };
 
 #define Q_DEFINED_QINTDICT
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQINTDICT_H

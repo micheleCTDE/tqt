@@ -41,7 +41,7 @@
 #include "tqdockarea.h"
 
 #ifndef TQT_NO_MAINWINDOW
-#include "ntqsplitter.h"
+#include "tqsplitter.h"
 #include "tqlayout.h"
 #include "tqptrvector.h"
 #include "ntqapplication.h"

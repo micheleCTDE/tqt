@@ -74,7 +74,7 @@
 #include <tqaccel.h>
 #include <tqpixmapcache.h>
 #include <tqbitmap.h>
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 
 // FormWindow should be able to work to some limited degree
 // (existance, loading) without a MainWindow. Functions which require

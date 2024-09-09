@@ -42,8 +42,8 @@
 #include <cstddef>
 
 #ifndef QT_H
-#include "ntqtl.h"
-#include "ntqshared.h"
+#include "tqtl.h"
+#include "tqshared.h"
 #include "tqdatastream.h"
 #endif // QT_H
 
@@ -573,5 +573,5 @@ TQ_INLINE_TEMPLATES TQDataStream& operator<<( TQDataStream& s, const TQValueVect
 #endif // TQT_NO_DATASTREAM
 
 #define Q_DEFINED_QVALUEVECTOR
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQVALUEVECTOR_H

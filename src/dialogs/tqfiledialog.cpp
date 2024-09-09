@@ -85,7 +85,7 @@
 #include "tqptrvector.h"
 #include "tqpushbutton.h"
 #include "tqregexp.h"
-#include "ntqsplitter.h"
+#include "tqsplitter.h"
 #include "tqstrlist.h"
 #include "tqstyle.h"
 #include "tqtimer.h"

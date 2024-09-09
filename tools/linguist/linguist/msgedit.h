@@ -39,7 +39,7 @@
 
 #include <metatranslator.h>
 
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 #include <tqstring.h>
 #include <tqstringlist.h>
 #include <tqvaluelist.h>

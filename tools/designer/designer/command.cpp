@@ -57,7 +57,7 @@
 #include <tqtextedit.h>
 #include <tqptrstack.h>
 #include <tqheader.h>
-#include <ntqsplitter.h>
+#include <tqsplitter.h>
 #ifndef TQT_NO_TABLE
 #include <tqtable.h>
 #endif

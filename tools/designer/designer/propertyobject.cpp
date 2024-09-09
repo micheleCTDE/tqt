@@ -36,7 +36,7 @@
 #include <tqptrvector.h>
 #include <tqptrlist.h>
 #include <tqmetaobject.h>
-#include <ntqvariant.h>
+#include <tqvariant.h>
 
 PropertyObject::PropertyObject( const TQWidgetList &objs )
     : TQObject(), objects( objs ), mobj( 0 )

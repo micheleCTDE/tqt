@@ -6179,9 +6179,9 @@
     <section ref="tqsgistyle-members.html" title="List of All Member Functions"/>
     <section ref="tqsgistyle-h.html" title="Header File"/>
 </section>
-<section ref="qshowevent.html" title="QShowEvent Class Reference">
-    <keyword ref="qshowevent.html">QShowEvent</keyword>
-    <section ref="qshowevent-members.html" title="List of All Member Functions"/>
+<section ref="tqshowevent.html" title="TQShowEvent Class Reference">
+    <keyword ref="tqshowevent.html">TQShowEvent</keyword>
+    <section ref="tqshowevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>
 </section>
 <section ref="tqsignal.html" title="TQSignal Class Reference">
@@ -6440,20 +6440,20 @@
     <section ref="tqsocketnotifier-members.html" title="List of All Member Functions"/>
     <section ref="tqsocketnotifier-h.html" title="Header File"/>
 </section>
-<section ref="ntqsound.html" title="QSound Class Reference">
-    <keyword ref="ntqsound.html">QSound</keyword>
-    <keyword ref="ntqsound.html#available">available</keyword>
-    <keyword ref="ntqsound.html#fileName">fileName</keyword>
-    <keyword ref="ntqsound.html#isAvailable">isAvailable</keyword>
-    <keyword ref="ntqsound.html#isFinished">isFinished</keyword>
-    <keyword ref="ntqsound.html#loops">loops</keyword>
-    <keyword ref="ntqsound.html#loopsRemaining">loopsRemaining</keyword>
-    <keyword ref="ntqsound.html#play">play</keyword>
-    <keyword ref="ntqsound.html#setLoops">setLoops</keyword>
-    <keyword ref="ntqsound.html#stop">stop</keyword>
-    <keyword ref="ntqsound.html#~QSound">~QSound</keyword>
-    <section ref="qsound-members.html" title="List of All Member Functions"/>
-    <section ref="qsound-h.html" title="Header File"/>
+<section ref="tqsound.html" title="TQSound Class Reference">
+    <keyword ref="tqsound.html">TQSound</keyword>
+    <keyword ref="tqsound.html#available">available</keyword>
+    <keyword ref="tqsound.html#fileName">fileName</keyword>
+    <keyword ref="tqsound.html#isAvailable">isAvailable</keyword>
+    <keyword ref="tqsound.html#isFinished">isFinished</keyword>
+    <keyword ref="tqsound.html#loops">loops</keyword>
+    <keyword ref="tqsound.html#loopsRemaining">loopsRemaining</keyword>
+    <keyword ref="tqsound.html#play">play</keyword>
+    <keyword ref="tqsound.html#setLoops">setLoops</keyword>
+    <keyword ref="tqsound.html#stop">stop</keyword>
+    <keyword ref="tqsound.html#~TQSound">~TQSound</keyword>
+    <section ref="tqsound-members.html" title="List of All Member Functions"/>
+    <section ref="tqsound-h.html" title="Header File"/>
 </section>
 <section ref="tqspaceritem.html" title="TQSpacerItem Class Reference">
     <keyword ref="tqspaceritem.html">TQSpacerItem</keyword>
@@ -6523,54 +6523,54 @@
     <section ref="tqspinbox-members.html" title="List of All Member Functions"/>
     <section ref="tqspinbox-h.html" title="Header File"/>
 </section>
-<section ref="ntqsplashscreen.html" title="QSplashScreen Class Reference">
-    <keyword ref="ntqsplashscreen.html">QSplashScreen</keyword>
-    <keyword ref="ntqsplashscreen.html#clear">clear</keyword>
-    <keyword ref="ntqsplashscreen.html#drawContents">drawContents</keyword>
-    <keyword ref="ntqsplashscreen.html#finish">finish</keyword>
-    <keyword ref="ntqsplashscreen.html#message">message</keyword>
-    <keyword ref="ntqsplashscreen.html#messageChanged">messageChanged</keyword>
-    <keyword ref="ntqsplashscreen.html#pixmap">pixmap</keyword>
-    <keyword ref="ntqsplashscreen.html#repaint">repaint</keyword>
-    <keyword ref="ntqsplashscreen.html#setPixmap">setPixmap</keyword>
-    <keyword ref="ntqsplashscreen.html#~QSplashScreen">~QSplashScreen</keyword>
-    <section ref="qsplashscreen-members.html" title="List of All Member Functions"/>
-    <section ref="qsplashscreen-h.html" title="Header File"/>
+<section ref="tqsplashscreen.html" title="TQSplashScreen Class Reference">
+    <keyword ref="tqsplashscreen.html">TQSplashScreen</keyword>
+    <keyword ref="tqsplashscreen.html#clear">clear</keyword>
+    <keyword ref="tqsplashscreen.html#drawContents">drawContents</keyword>
+    <keyword ref="tqsplashscreen.html#finish">finish</keyword>
+    <keyword ref="tqsplashscreen.html#message">message</keyword>
+    <keyword ref="tqsplashscreen.html#messageChanged">messageChanged</keyword>
+    <keyword ref="tqsplashscreen.html#pixmap">pixmap</keyword>
+    <keyword ref="tqsplashscreen.html#repaint">repaint</keyword>
+    <keyword ref="tqsplashscreen.html#setPixmap">setPixmap</keyword>
+    <keyword ref="tqsplashscreen.html#~TQSplashScreen">~TQSplashScreen</keyword>
+    <section ref="tqsplashscreen-members.html" title="List of All Member Functions"/>
+    <section ref="tqsplashscreen-h.html" title="Header File"/>
 </section>
-<section ref="ntqsplitter.html" title="QSplitter Class Reference">
-    <keyword ref="ntqsplitter.html">QSplitter</keyword>
-    <keyword ref="ntqsplitter.html#ResizeMode">ResizeMode</keyword>
-    <keyword ref="ntqsplitter.html#adjustPos">adjustPos</keyword>
-    <keyword ref="ntqsplitter.html#childEvent">childEvent</keyword>
-    <keyword ref="ntqsplitter.html#childrenCollapsible">childrenCollapsible</keyword>
-    <keyword ref="ntqsplitter.html#childrenCollapsible-prop">childrenCollapsible</keyword>
-    <keyword ref="ntqsplitter.html#getRange">getRange</keyword>
-    <keyword ref="ntqsplitter.html#handleWidth">handleWidth</keyword>
-    <keyword ref="ntqsplitter.html#handleWidth-prop">handleWidth</keyword>
-    <keyword ref="ntqsplitter.html#idAfter">idAfter</keyword>
-    <keyword ref="ntqsplitter.html#moveSplitter">moveSplitter</keyword>
-    <keyword ref="ntqsplitter.html#moveToFirst">moveToFirst</keyword>
-    <keyword ref="ntqsplitter.html#moveToLast">moveToLast</keyword>
-    <keyword ref="ntqsplitter.html#opaqueResize">opaqueResize</keyword>
-    <keyword ref="ntqsplitter.html#opaqueResize-prop">opaqueResize</keyword>
-    <keyword ref="ntqsplitter.html#orientation">orientation</keyword>
-    <keyword ref="ntqsplitter.html#orientation-prop">orientation</keyword>
-    <keyword ref="ntqsplitter.html#processChildEvents">processChildEvents</keyword>
-    <keyword ref="ntqsplitter.html#refresh">refresh</keyword>
-    <keyword ref="ntqsplitter.html#setChildrenCollapsible">setChildrenCollapsible</keyword>
-    <keyword ref="ntqsplitter.html#setCollapsible">setCollapsible</keyword>
-    <keyword ref="ntqsplitter.html#setHandleWidth">setHandleWidth</keyword>
-    <keyword ref="ntqsplitter.html#setOpaqueResize">setOpaqueResize</keyword>
-    <keyword ref="ntqsplitter.html#setOrientation">setOrientation</keyword>
-    <keyword ref="ntqsplitter.html#setResizeMode">setResizeMode</keyword>
-    <keyword ref="ntqsplitter.html#setRubberband">setRubberband</keyword>
-    <keyword ref="ntqsplitter.html#setSizes">setSizes</keyword>
-    <keyword ref="ntqsplitter.html#sizes">sizes</keyword>
-    <keyword ref="ntqsplitter.html#~QSplitter">~QSplitter</keyword>
-    <keyword ref="ntqsplitter.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntqsplitter.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="qsplitter-members.html" title="List of All Member Functions"/>
-    <section ref="qsplitter-h.html" title="Header File"/>
+<section ref="tqsplitter.html" title="TQSplitter Class Reference">
+    <keyword ref="tqsplitter.html">TQSplitter</keyword>
+    <keyword ref="tqsplitter.html#ResizeMode">ResizeMode</keyword>
+    <keyword ref="tqsplitter.html#adjustPos">adjustPos</keyword>
+    <keyword ref="tqsplitter.html#childEvent">childEvent</keyword>
+    <keyword ref="tqsplitter.html#childrenCollapsible">childrenCollapsible</keyword>
+    <keyword ref="tqsplitter.html#childrenCollapsible-prop">childrenCollapsible</keyword>
+    <keyword ref="tqsplitter.html#getRange">getRange</keyword>
+    <keyword ref="tqsplitter.html#handleWidth">handleWidth</keyword>
+    <keyword ref="tqsplitter.html#handleWidth-prop">handleWidth</keyword>
+    <keyword ref="tqsplitter.html#idAfter">idAfter</keyword>
+    <keyword ref="tqsplitter.html#moveSplitter">moveSplitter</keyword>
+    <keyword ref="tqsplitter.html#moveToFirst">moveToFirst</keyword>
+    <keyword ref="tqsplitter.html#moveToLast">moveToLast</keyword>
+    <keyword ref="tqsplitter.html#opaqueResize">opaqueResize</keyword>
+    <keyword ref="tqsplitter.html#opaqueResize-prop">opaqueResize</keyword>
+    <keyword ref="tqsplitter.html#orientation">orientation</keyword>
+    <keyword ref="tqsplitter.html#orientation-prop">orientation</keyword>
+    <keyword ref="tqsplitter.html#processChildEvents">processChildEvents</keyword>
+    <keyword ref="tqsplitter.html#refresh">refresh</keyword>
+    <keyword ref="tqsplitter.html#setChildrenCollapsible">setChildrenCollapsible</keyword>
+    <keyword ref="tqsplitter.html#setCollapsible">setCollapsible</keyword>
+    <keyword ref="tqsplitter.html#setHandleWidth">setHandleWidth</keyword>
+    <keyword ref="tqsplitter.html#setOpaqueResize">setOpaqueResize</keyword>
+    <keyword ref="tqsplitter.html#setOrientation">setOrientation</keyword>
+    <keyword ref="tqsplitter.html#setResizeMode">setResizeMode</keyword>
+    <keyword ref="tqsplitter.html#setRubberband">setRubberband</keyword>
+    <keyword ref="tqsplitter.html#setSizes">setSizes</keyword>
+    <keyword ref="tqsplitter.html#sizes">sizes</keyword>
+    <keyword ref="tqsplitter.html#~TQSplitter">~TQSplitter</keyword>
+    <keyword ref="tqsplitter.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tqsplitter.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tqsplitter-members.html" title="List of All Member Functions"/>
+    <section ref="tqsplitter-h.html" title="Header File"/>
 </section>
 <section ref="tqsql.html" title="TQSql Class Reference">
     <keyword ref="tqsql.html">TQSql</keyword>
@@ -7218,40 +7218,40 @@
     <section ref="tqsyntaxhighlighter-members.html" title="List of All Member Functions"/>
     <section ref="tqsyntaxhighlighter-h.html" title="Header File"/>
 </section>
-<section ref="ntqt.html" title="TQt Class Reference">
-    <keyword ref="ntqt.html">Qt</keyword>
-    <keyword ref="ntqt.html#AlignmentFlags">AlignmentFlags</keyword>
-    <keyword ref="ntqt.html#AnchorAttribute">AnchorAttribute</keyword>
-    <keyword ref="ntqt.html#ArrowType">ArrowType</keyword>
-    <keyword ref="ntqt.html#BGMode">BGMode</keyword>
-    <keyword ref="ntqt.html#BackgroundMode">BackgroundMode</keyword>
-    <keyword ref="ntqt.html#BrushStyle">BrushStyle</keyword>
-    <keyword ref="ntqt.html#ButtonState">ButtonState</keyword>
-    <keyword ref="ntqt.html#Corner">Corner</keyword>
-    <keyword ref="ntqt.html#CursorShape">CursorShape</keyword>
-    <keyword ref="ntqt.html#DateFormat">DateFormat</keyword>
-    <keyword ref="ntqt.html#Dock">Dock</keyword>
-    <keyword ref="ntqt.html#ImageConversionFlags">ImageConversionFlags</keyword>
-    <keyword ref="ntqt.html#Key">Key</keyword>
-    <keyword ref="ntqt.html#MacintoshVersion">MacintoshVersion</keyword>
-    <keyword ref="ntqt.html#Modifier">Modifier</keyword>
-    <keyword ref="ntqt.html#Orientation">Orientation</keyword>
-    <keyword ref="ntqt.html#PaintUnit">PaintUnit</keyword>
-    <keyword ref="ntqt.html#PenCapStyle">PenCapStyle</keyword>
-    <keyword ref="ntqt.html#PenJoinStyle">PenJoinStyle</keyword>
-    <keyword ref="ntqt.html#PenStyle">PenStyle</keyword>
-    <keyword ref="ntqt.html#RasterOp">RasterOp</keyword>
-    <keyword ref="ntqt.html#SequenceMatch">SequenceMatch</keyword>
-    <keyword ref="ntqt.html#SortOrder">SortOrder</keyword>
-    <keyword ref="ntqt.html#StringComparisonMode">StringComparisonMode</keyword>
-    <keyword ref="ntqt.html#TextFlags">TextFlags</keyword>
-    <keyword ref="ntqt.html#TextFormat">TextFormat</keyword>
-    <keyword ref="ntqt.html#TimeSpec">TimeSpec</keyword>
-    <keyword ref="ntqt.html#UIEffect">UIEffect</keyword>
-    <keyword ref="ntqt.html#WidgetFlags">WidgetFlags</keyword>
-    <keyword ref="ntqt.html#WidgetState">WidgetState</keyword>
-    <keyword ref="ntqt.html#WindowState">WindowState</keyword>
-    <keyword ref="ntqt.html#WindowsVersion">WindowsVersion</keyword>
+<section ref="tqt.html" title="TQt Class Reference">
+    <keyword ref="tqt.html">Qt</keyword>
+    <keyword ref="tqt.html#AlignmentFlags">AlignmentFlags</keyword>
+    <keyword ref="tqt.html#AnchorAttribute">AnchorAttribute</keyword>
+    <keyword ref="tqt.html#ArrowType">ArrowType</keyword>
+    <keyword ref="tqt.html#BGMode">BGMode</keyword>
+    <keyword ref="tqt.html#BackgroundMode">BackgroundMode</keyword>
+    <keyword ref="tqt.html#BrushStyle">BrushStyle</keyword>
+    <keyword ref="tqt.html#ButtonState">ButtonState</keyword>
+    <keyword ref="tqt.html#Corner">Corner</keyword>
+    <keyword ref="tqt.html#CursorShape">CursorShape</keyword>
+    <keyword ref="tqt.html#DateFormat">DateFormat</keyword>
+    <keyword ref="tqt.html#Dock">Dock</keyword>
+    <keyword ref="tqt.html#ImageConversionFlags">ImageConversionFlags</keyword>
+    <keyword ref="tqt.html#Key">Key</keyword>
+    <keyword ref="tqt.html#MacintoshVersion">MacintoshVersion</keyword>
+    <keyword ref="tqt.html#Modifier">Modifier</keyword>
+    <keyword ref="tqt.html#Orientation">Orientation</keyword>
+    <keyword ref="tqt.html#PaintUnit">PaintUnit</keyword>
+    <keyword ref="tqt.html#PenCapStyle">PenCapStyle</keyword>
+    <keyword ref="tqt.html#PenJoinStyle">PenJoinStyle</keyword>
+    <keyword ref="tqt.html#PenStyle">PenStyle</keyword>
+    <keyword ref="tqt.html#RasterOp">RasterOp</keyword>
+    <keyword ref="tqt.html#SequenceMatch">SequenceMatch</keyword>
+    <keyword ref="tqt.html#SortOrder">SortOrder</keyword>
+    <keyword ref="tqt.html#StringComparisonMode">StringComparisonMode</keyword>
+    <keyword ref="tqt.html#TextFlags">TextFlags</keyword>
+    <keyword ref="tqt.html#TextFormat">TextFormat</keyword>
+    <keyword ref="tqt.html#TimeSpec">TimeSpec</keyword>
+    <keyword ref="tqt.html#UIEffect">UIEffect</keyword>
+    <keyword ref="tqt.html#WidgetFlags">WidgetFlags</keyword>
+    <keyword ref="tqt.html#WidgetState">WidgetState</keyword>
+    <keyword ref="tqt.html#WindowState">WindowState</keyword>
+    <keyword ref="tqt.html#WindowsVersion">WindowsVersion</keyword>
     <section ref="qt-members.html" title="List of All Member Functions"/>
     <section ref="tqnamespace-h.html" title="Header File"/>
 </section>
@@ -8307,25 +8307,25 @@
     <section ref="tqurloperator-members.html" title="List of All Member Functions"/>
     <section ref="tqurloperator-h.html" title="Header File"/>
 </section>
-<section ref="ntquuid.html" title="QUuid Class Reference">
-    <keyword ref="ntquuid.html">QUuid</keyword>
-    <keyword ref="ntquuid.html#Variant">Variant</keyword>
-    <keyword ref="ntquuid.html#Version">Version</keyword>
-    <keyword ref="ntquuid.html#createUuid">createUuid</keyword>
-    <keyword ref="ntquuid.html#isNull">isNull</keyword>
-    <keyword ref="ntquuid.html#operator-TQString">operator TQString</keyword>
-    <keyword ref="ntquuid.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntquuid.html#operator-lt">operator&lt;</keyword>
-    <keyword ref="ntquuid.html#operator-eq">operator=</keyword>
-    <keyword ref="ntquuid.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntquuid.html#operator-gt">operator&gt;</keyword>
-    <keyword ref="ntquuid.html#toString">toString</keyword>
-    <keyword ref="ntquuid.html#variant">variant</keyword>
-    <keyword ref="ntquuid.html#version">version</keyword>
-    <keyword ref="ntquuid.html#operator-lt-lt">operator&lt;&lt;</keyword>
-    <keyword ref="ntquuid.html#operator-gt-gt">operator&gt;&gt;</keyword>
-    <section ref="quuid-members.html" title="List of All Member Functions"/>
-    <section ref="quuid-h.html" title="Header File"/>
+<section ref="tquuid.html" title="TQUuid Class Reference">
+    <keyword ref="tquuid.html">TQUuid</keyword>
+    <keyword ref="tquuid.html#Variant">Variant</keyword>
+    <keyword ref="tquuid.html#Version">Version</keyword>
+    <keyword ref="tquuid.html#createUuid">createUuid</keyword>
+    <keyword ref="tquuid.html#isNull">isNull</keyword>
+    <keyword ref="tquuid.html#operator-TQString">operator TQString</keyword>
+    <keyword ref="tquuid.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tquuid.html#operator-lt">operator&lt;</keyword>
+    <keyword ref="tquuid.html#operator-eq">operator=</keyword>
+    <keyword ref="tquuid.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tquuid.html#operator-gt">operator&gt;</keyword>
+    <keyword ref="tquuid.html#toString">toString</keyword>
+    <keyword ref="tquuid.html#variant">variant</keyword>
+    <keyword ref="tquuid.html#version">version</keyword>
+    <keyword ref="tquuid.html#operator-lt-lt">operator&lt;&lt;</keyword>
+    <keyword ref="tquuid.html#operator-gt-gt">operator&gt;&gt;</keyword>
+    <section ref="tquuid-members.html" title="List of All Member Functions"/>
+    <section ref="tquuid-h.html" title="Header File"/>
 </section>
 <section ref="tqvalidator.html" title="TQValidator Class Reference">
     <keyword ref="tqvalidator.html">TQValidator</keyword>
@@ -8468,92 +8468,92 @@
     <section ref="tqvaluevector-members.html" title="List of All Member Functions"/>
     <section ref="tqvaluevector-h.html" title="Header File"/>
 </section>
-<section ref="ntqvariant.html" title="QVariant Class Reference">
-    <keyword ref="ntqvariant.html">QVariant</keyword>
-    <keyword ref="ntqvariant.html#Type">Type</keyword>
-    <keyword ref="ntqvariant.html#asBitArray">asBitArray</keyword>
-    <keyword ref="ntqvariant.html#asBitmap">asBitmap</keyword>
-    <keyword ref="ntqvariant.html#asBool">asBool</keyword>
-    <keyword ref="ntqvariant.html#asBrush">asBrush</keyword>
-    <keyword ref="ntqvariant.html#asByteArray">asByteArray</keyword>
-    <keyword ref="ntqvariant.html#asCString">asCString</keyword>
-    <keyword ref="ntqvariant.html#asColor">asColor</keyword>
-    <keyword ref="ntqvariant.html#asColorGroup">asColorGroup</keyword>
-    <keyword ref="ntqvariant.html#asCursor">asCursor</keyword>
-    <keyword ref="ntqvariant.html#asDate">asDate</keyword>
-    <keyword ref="ntqvariant.html#asDateTime">asDateTime</keyword>
-    <keyword ref="ntqvariant.html#asDouble">asDouble</keyword>
-    <keyword ref="ntqvariant.html#asFont">asFont</keyword>
-    <keyword ref="ntqvariant.html#asIconSet">asIconSet</keyword>
-    <keyword ref="ntqvariant.html#asImage">asImage</keyword>
-    <keyword ref="ntqvariant.html#asInt">asInt</keyword>
-    <keyword ref="ntqvariant.html#asKeySequence">asKeySequence</keyword>
-    <keyword ref="ntqvariant.html#asList">asList</keyword>
-    <keyword ref="ntqvariant.html#asLongLong">asLongLong</keyword>
-    <keyword ref="ntqvariant.html#asMap">asMap</keyword>
-    <keyword ref="ntqvariant.html#asPalette">asPalette</keyword>
-    <keyword ref="ntqvariant.html#asPen">asPen</keyword>
-    <keyword ref="ntqvariant.html#asPixmap">asPixmap</keyword>
-    <keyword ref="ntqvariant.html#asPoint">asPoint</keyword>
-    <keyword ref="ntqvariant.html#asPointArray">asPointArray</keyword>
-    <keyword ref="ntqvariant.html#asRect">asRect</keyword>
-    <keyword ref="ntqvariant.html#asRegion">asRegion</keyword>
-    <keyword ref="ntqvariant.html#asSize">asSize</keyword>
-    <keyword ref="ntqvariant.html#asSizePolicy">asSizePolicy</keyword>
-    <keyword ref="ntqvariant.html#asString">asString</keyword>
-    <keyword ref="ntqvariant.html#asStringList">asStringList</keyword>
-    <keyword ref="ntqvariant.html#asTime">asTime</keyword>
-    <keyword ref="ntqvariant.html#asUInt">asUInt</keyword>
-    <keyword ref="ntqvariant.html#asULongLong">asULongLong</keyword>
-    <keyword ref="ntqvariant.html#canCast">canCast</keyword>
-    <keyword ref="ntqvariant.html#cast">cast</keyword>
-    <keyword ref="ntqvariant.html#clear">clear</keyword>
-    <keyword ref="ntqvariant.html#isNull">isNull</keyword>
-    <keyword ref="ntqvariant.html#isValid">isValid</keyword>
-    <keyword ref="ntqvariant.html#nameToType">nameToType</keyword>
-    <keyword ref="ntqvariant.html#operator!-eq">operator!=</keyword>
-    <keyword ref="ntqvariant.html#operator-eq">operator=</keyword>
-    <keyword ref="ntqvariant.html#operator-eq-eq">operator==</keyword>
-    <keyword ref="ntqvariant.html#toBitArray">toBitArray</keyword>
-    <keyword ref="ntqvariant.html#toBitmap">toBitmap</keyword>
-    <keyword ref="ntqvariant.html#toBool">toBool</keyword>
-    <keyword ref="ntqvariant.html#toBrush">toBrush</keyword>
-    <keyword ref="ntqvariant.html#toByteArray">toByteArray</keyword>
-    <keyword ref="ntqvariant.html#toCString">toCString</keyword>
-    <keyword ref="ntqvariant.html#toColor">toColor</keyword>
-    <keyword ref="ntqvariant.html#toColorGroup">toColorGroup</keyword>
-    <keyword ref="ntqvariant.html#toCursor">toCursor</keyword>
-    <keyword ref="ntqvariant.html#toDate">toDate</keyword>
-    <keyword ref="ntqvariant.html#toDateTime">toDateTime</keyword>
-    <keyword ref="ntqvariant.html#toDouble">toDouble</keyword>
-    <keyword ref="ntqvariant.html#toFont">toFont</keyword>
-    <keyword ref="ntqvariant.html#toIconSet">toIconSet</keyword>
-    <keyword ref="ntqvariant.html#toImage">toImage</keyword>
-    <keyword ref="ntqvariant.html#toInt">toInt</keyword>
-    <keyword ref="ntqvariant.html#toKeySequence">toKeySequence</keyword>
-    <keyword ref="ntqvariant.html#toList">toList</keyword>
-    <keyword ref="ntqvariant.html#toLongLong">toLongLong</keyword>
-    <keyword ref="ntqvariant.html#toMap">toMap</keyword>
-    <keyword ref="ntqvariant.html#toPalette">toPalette</keyword>
-    <keyword ref="ntqvariant.html#toPen">toPen</keyword>
-    <keyword ref="ntqvariant.html#toPixmap">toPixmap</keyword>
-    <keyword ref="ntqvariant.html#toPoint">toPoint</keyword>
-    <keyword ref="ntqvariant.html#toPointArray">toPointArray</keyword>
-    <keyword ref="ntqvariant.html#toRect">toRect</keyword>
-    <keyword ref="ntqvariant.html#toRegion">toRegion</keyword>
-    <keyword ref="ntqvariant.html#toSize">toSize</keyword>
-    <keyword ref="ntqvariant.html#toSizePolicy">toSizePolicy</keyword>
-    <keyword ref="ntqvariant.html#toString">toString</keyword>
-    <keyword ref="ntqvariant.html#toStringList">toStringList</keyword>
-    <keyword ref="ntqvariant.html#toTime">toTime</keyword>
-    <keyword ref="ntqvariant.html#toUInt">toUInt</keyword>
-    <keyword ref="ntqvariant.html#toULongLong">toULongLong</keyword>
-    <keyword ref="ntqvariant.html#type">type</keyword>
-    <keyword ref="ntqvariant.html#typeName">typeName</keyword>
-    <keyword ref="ntqvariant.html#typeToName">typeToName</keyword>
-    <keyword ref="ntqvariant.html#~QVariant">~QVariant</keyword>
-    <section ref="qvariant-members.html" title="List of All Member Functions"/>
-    <section ref="qvariant-h.html" title="Header File"/>
+<section ref="tqvariant.html" title="TQVariant Class Reference">
+    <keyword ref="tqvariant.html">TQVariant</keyword>
+    <keyword ref="tqvariant.html#Type">Type</keyword>
+    <keyword ref="tqvariant.html#asBitArray">asBitArray</keyword>
+    <keyword ref="tqvariant.html#asBitmap">asBitmap</keyword>
+    <keyword ref="tqvariant.html#asBool">asBool</keyword>
+    <keyword ref="tqvariant.html#asBrush">asBrush</keyword>
+    <keyword ref="tqvariant.html#asByteArray">asByteArray</keyword>
+    <keyword ref="tqvariant.html#asCString">asCString</keyword>
+    <keyword ref="tqvariant.html#asColor">asColor</keyword>
+    <keyword ref="tqvariant.html#asColorGroup">asColorGroup</keyword>
+    <keyword ref="tqvariant.html#asCursor">asCursor</keyword>
+    <keyword ref="tqvariant.html#asDate">asDate</keyword>
+    <keyword ref="tqvariant.html#asDateTime">asDateTime</keyword>
+    <keyword ref="tqvariant.html#asDouble">asDouble</keyword>
+    <keyword ref="tqvariant.html#asFont">asFont</keyword>
+    <keyword ref="tqvariant.html#asIconSet">asIconSet</keyword>
+    <keyword ref="tqvariant.html#asImage">asImage</keyword>
+    <keyword ref="tqvariant.html#asInt">asInt</keyword>
+    <keyword ref="tqvariant.html#asKeySequence">asKeySequence</keyword>
+    <keyword ref="tqvariant.html#asList">asList</keyword>
+    <keyword ref="tqvariant.html#asLongLong">asLongLong</keyword>
+    <keyword ref="tqvariant.html#asMap">asMap</keyword>
+    <keyword ref="tqvariant.html#asPalette">asPalette</keyword>
+    <keyword ref="tqvariant.html#asPen">asPen</keyword>
+    <keyword ref="tqvariant.html#asPixmap">asPixmap</keyword>
+    <keyword ref="tqvariant.html#asPoint">asPoint</keyword>
+    <keyword ref="tqvariant.html#asPointArray">asPointArray</keyword>
+    <keyword ref="tqvariant.html#asRect">asRect</keyword>
+    <keyword ref="tqvariant.html#asRegion">asRegion</keyword>
+    <keyword ref="tqvariant.html#asSize">asSize</keyword>
+    <keyword ref="tqvariant.html#asSizePolicy">asSizePolicy</keyword>
+    <keyword ref="tqvariant.html#asString">asString</keyword>
+    <keyword ref="tqvariant.html#asStringList">asStringList</keyword>
+    <keyword ref="tqvariant.html#asTime">asTime</keyword>
+    <keyword ref="tqvariant.html#asUInt">asUInt</keyword>
+    <keyword ref="tqvariant.html#asULongLong">asULongLong</keyword>
+    <keyword ref="tqvariant.html#canCast">canCast</keyword>
+    <keyword ref="tqvariant.html#cast">cast</keyword>
+    <keyword ref="tqvariant.html#clear">clear</keyword>
+    <keyword ref="tqvariant.html#isNull">isNull</keyword>
+    <keyword ref="tqvariant.html#isValid">isValid</keyword>
+    <keyword ref="tqvariant.html#nameToType">nameToType</keyword>
+    <keyword ref="tqvariant.html#operator!-eq">operator!=</keyword>
+    <keyword ref="tqvariant.html#operator-eq">operator=</keyword>
+    <keyword ref="tqvariant.html#operator-eq-eq">operator==</keyword>
+    <keyword ref="tqvariant.html#toBitArray">toBitArray</keyword>
+    <keyword ref="tqvariant.html#toBitmap">toBitmap</keyword>
+    <keyword ref="tqvariant.html#toBool">toBool</keyword>
+    <keyword ref="tqvariant.html#toBrush">toBrush</keyword>
+    <keyword ref="tqvariant.html#toByteArray">toByteArray</keyword>
+    <keyword ref="tqvariant.html#toCString">toCString</keyword>
+    <keyword ref="tqvariant.html#toColor">toColor</keyword>
+    <keyword ref="tqvariant.html#toColorGroup">toColorGroup</keyword>
+    <keyword ref="tqvariant.html#toCursor">toCursor</keyword>
+    <keyword ref="tqvariant.html#toDate">toDate</keyword>
+    <keyword ref="tqvariant.html#toDateTime">toDateTime</keyword>
+    <keyword ref="tqvariant.html#toDouble">toDouble</keyword>
+    <keyword ref="tqvariant.html#toFont">toFont</keyword>
+    <keyword ref="tqvariant.html#toIconSet">toIconSet</keyword>
+    <keyword ref="tqvariant.html#toImage">toImage</keyword>
+    <keyword ref="tqvariant.html#toInt">toInt</keyword>
+    <keyword ref="tqvariant.html#toKeySequence">toKeySequence</keyword>
+    <keyword ref="tqvariant.html#toList">toList</keyword>
+    <keyword ref="tqvariant.html#toLongLong">toLongLong</keyword>
+    <keyword ref="tqvariant.html#toMap">toMap</keyword>
+    <keyword ref="tqvariant.html#toPalette">toPalette</keyword>
+    <keyword ref="tqvariant.html#toPen">toPen</keyword>
+    <keyword ref="tqvariant.html#toPixmap">toPixmap</keyword>
+    <keyword ref="tqvariant.html#toPoint">toPoint</keyword>
+    <keyword ref="tqvariant.html#toPointArray">toPointArray</keyword>
+    <keyword ref="tqvariant.html#toRect">toRect</keyword>
+    <keyword ref="tqvariant.html#toRegion">toRegion</keyword>
+    <keyword ref="tqvariant.html#toSize">toSize</keyword>
+    <keyword ref="tqvariant.html#toSizePolicy">toSizePolicy</keyword>
+    <keyword ref="tqvariant.html#toString">toString</keyword>
+    <keyword ref="tqvariant.html#toStringList">toStringList</keyword>
+    <keyword ref="tqvariant.html#toTime">toTime</keyword>
+    <keyword ref="tqvariant.html#toUInt">toUInt</keyword>
+    <keyword ref="tqvariant.html#toULongLong">toULongLong</keyword>
+    <keyword ref="tqvariant.html#type">type</keyword>
+    <keyword ref="tqvariant.html#typeName">typeName</keyword>
+    <keyword ref="tqvariant.html#typeToName">typeToName</keyword>
+    <keyword ref="tqvariant.html#~TQVariant">~TQVariant</keyword>
+    <section ref="tqvariant-members.html" title="List of All Member Functions"/>
+    <section ref="tqvariant-h.html" title="Header File"/>
 </section>
 <section ref="tqvbox.html" title="TQVBox Class Reference">
     <keyword ref="tqvbox.html">TQVBox</keyword>
@@ -9290,8 +9290,8 @@
 <section ref="toggleaction-example.html" title="A Tiny Example Featuring a Toggle Action">
     <keyword ref="toggleaction-example.html">A Tiny Example Featuring a Toggle Action</keyword>
 </section>
-<section ref="qtl-tqvaluelist-example.html" title="A Tiny QTL Example">
-    <keyword ref="qtl-tqvaluelist-example.html">A Tiny QTL Example</keyword>
+<section ref="tqtl-tqvaluelist-example.html" title="A Tiny TQTL Example">
+    <keyword ref="tqtl-tqvaluelist-example.html">A Tiny TQTL Example</keyword>
 </section>
 <section ref="tagreader-example.html" title="A tiny SAX2 parser">
     <keyword ref="tagreader-example.html">A tiny SAX2 parser</keyword>
@@ -9299,8 +9299,8 @@
 <section ref="modules.html" title="About Modules">
     <keyword ref="modules.html">About Modules</keyword>
 </section>
-<section ref="aboutntqt.html" title="About Qt">
-    <keyword ref="aboutntqt.html">About Qt</keyword>
+<section ref="abouttqt.html" title="About Qt">
+    <keyword ref="abouttqt.html">About Qt</keyword>
 </section>
 <section ref="integration.html" title="About the Visual Studio Integration Plugin">
     <keyword ref="integration.html">About the Visual Studio Integration Plugin</keyword>
@@ -9395,8 +9395,8 @@
 <section ref="tagreader-with-features-example.html" title="Demonstration of SAX2 features">
     <keyword ref="tagreader-with-features-example.html">Demonstration of SAX2 features</keyword>
 </section>
-<section ref="distributingntqt.html" title="Deploying TQt Applications">
-    <keyword ref="distributingntqt.html">Deploying TQt Applications</keyword>
+<section ref="distributingtqt.html" title="Deploying TQt Applications">
+    <keyword ref="distributingtqt.html">Deploying TQt Applications</keyword>
 </section>
 <section ref="dialogs.html" title="Dialog Classes">
     <keyword ref="dialogs.html">dialogs</keyword>
@@ -9470,8 +9470,8 @@
 <section ref="bigtable-example.html" title="How to create a large, sparse TQTable">
     <keyword ref="bigtable-example.html">How to create a large, sparse TQTable</keyword>
 </section>
-<section ref="how-to-learn-ntqt.html" title="How to Learn Qt">
-    <keyword ref="how-to-learn-ntqt.html">How to Learn Qt</keyword>
+<section ref="how-to-learn-tqt.html" title="How to Learn Qt">
+    <keyword ref="how-to-learn-tqt.html">How to Learn Qt</keyword>
 </section>
 <section ref="bughowto.html" title="How to Report A Bug">
     <keyword ref="bughowto.html">How to Report A Bug</keyword>
@@ -9716,8 +9716,8 @@
 <section ref="qt-template-lib.html" title="TQt Template Library">
     <keyword ref="qt-template-lib.html">TQt Template Library</keyword>
 </section>
-<section ref="ntqtl.html" title="TQt Template Library Classes">
-    <keyword ref="ntqtl.html">qtl</keyword>
+<section ref="tqtl.html" title="TQt Template Library Classes">
+    <keyword ref="tqtl.html">tqtl</keyword>
 </section>
 <section ref="tutorial.html" title="TQt Tutorial #1 - The 14 Steps">
     <keyword ref="tutorial.html">TQt Tutorial #1 - The 14 Steps</keyword>

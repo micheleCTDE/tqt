@@ -74,5 +74,5 @@ private:	// Disabled copy constructor and operator=
 };
 
 #define Q_DEFINED_QCONNECTION
-#include "ntqwinexport.h"
+#include "tqwinexport.h"
 #endif // TQCONNECTION_H
