@@ -35,7 +35,7 @@
 #include "editorinterfaceimpl.h"
 #include <viewmanager.h>
 #include "cppeditor.h"
-#include <private/qrichtext_p.h>
+#include <private/tqrichtext_p.h>
 #include <ntqapplication.h>
 #include "completion.h"
 #include <designerinterface.h>

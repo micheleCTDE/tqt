@@ -219,7 +219,7 @@ private:
 #endif
 
 #ifdef TQ_WS_X11
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 
 struct TransformedFont
@@ -406,7 +406,7 @@ class TQTextEngine;
 
 #ifndef TQT_NO_XFTFREETYPE
 
-#include "qscriptengine_p.h"
+#include "tqscriptengine_p.h"
 #include "tqtextengine_p.h"
 #include <ft2build.h>
 #include FT_FREETYPE_H

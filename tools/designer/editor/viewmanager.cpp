@@ -35,7 +35,7 @@
 #include "editor.h"
 #include "markerwidget.h"
 #include <tqlayout.h>
-#include <private/qrichtext_p.h>
+#include <private/tqrichtext_p.h>
 #include "paragdata.h"
 #include <tqobjectlist.h>
 #include <tqlabel.h>

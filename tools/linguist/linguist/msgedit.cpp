@@ -62,7 +62,7 @@
 #include <tqscrollview.h>
 #include <tqfont.h>
 #include <tqaccel.h>
-#include <private/qrichtext_p.h>
+#include <private/tqrichtext_p.h>
 
 static const int MaxCandidates = 5;
 

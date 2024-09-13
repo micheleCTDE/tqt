@@ -43,7 +43,7 @@
 
 #ifndef TQT_NO_SYNTAXHIGHLIGHTER
 #include "tqsyntaxhighlighter.h"
-#include "private/qrichtext_p.h"
+#include "private/tqrichtext_p.h"
 
 class TQSyntaxHighlighterPrivate
 {

@@ -33,7 +33,7 @@
 **********************************************************************/
 
 #include "cppbrowser.h"
-#include <private/qrichtext_p.h>
+#include <private/tqrichtext_p.h>
 #include <tqprocess.h>
 #include <tqmainwindow.h>
 #include <tqstatusbar.h>

@@ -59,7 +59,7 @@
 #include "tqlocale.h"
 #include "tqlocale_p.h"
 
-#include "qunicodetables_p.h"
+#include "tqunicodetables_p.h"
 #include <limits.h>
 #include <stdarg.h>
 #include <stdio.h>

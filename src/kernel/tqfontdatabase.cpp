@@ -45,7 +45,7 @@
 #include <tqtl.h>
 #include <ntqapplication.h>
 
-#include <private/qunicodetables_p.h>
+#include <private/tqunicodetables_p.h>
 #include "tqfontengine_p.h"
 
 #include <tqcleanuphandler.h>

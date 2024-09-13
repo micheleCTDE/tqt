@@ -44,7 +44,7 @@
 #include "tqdesktopwidget.h"
 #include "tqdockarea.h"
 #include "tqwidgetresizehandler_p.h"
-#include "qtitlebar_p.h"
+#include "tqtitlebar_p.h"
 #include "tqpainter.h"
 #include "ntqapplication.h"
 #include "tqtoolbutton.h"

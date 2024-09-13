@@ -47,7 +47,7 @@
 #include "tqstyle.h"
 
 #if defined(TQ_WS_X11)
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 extern Atom qt_sizegrip;			// defined in qapplication_x11.cpp
 #elif defined (TQ_WS_WIN )
 #include "tqobjectlist.h"

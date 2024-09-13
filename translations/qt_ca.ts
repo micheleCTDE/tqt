@@ -1665,7 +1665,7 @@ per a més informació.&lt;/p></translation>
     </message>
   </context>
   <context>
-    <name>QTitleBar</name>
+    <name>TQTitleBar</name>
     <message>
       <source>System Menu</source>
       <translation>Menú del sistema</translation>

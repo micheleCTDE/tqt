@@ -72,7 +72,7 @@
 #include "tqimage.h"
 #include "tqwmatrix.h"
 #include "ntqapplication.h"
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 #include <stdlib.h>
 

@@ -1659,7 +1659,7 @@ para
     </message>
 </context>
 <context>
-    <name>QTitleBar</name>
+    <name>TQTitleBar</name>
     <message>
         <source>System Menu</source>
         <translation>Menu do Sistema</translation>

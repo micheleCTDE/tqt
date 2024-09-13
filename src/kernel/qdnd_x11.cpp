@@ -55,7 +55,7 @@
 #include "tqbitmap.h"
 #include "tqpainter.h"
 
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 // conflict resolution
 

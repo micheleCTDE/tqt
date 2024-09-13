@@ -8,7 +8,7 @@
 
 #if defined __cplusplus
 
-#include <private/qucomextra_p.h>
+#include <private/tqucomextra_p.h>
 #include <tqaction.h>
 #include <ntqapplication.h>
 #include <tqcheckbox.h>

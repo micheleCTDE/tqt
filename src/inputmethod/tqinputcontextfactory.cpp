@@ -50,7 +50,7 @@
 #include <stdlib.h>
 
 #include "tqcleanuphandler.h"
-#include <private/qpluginmanager_p.h>
+#include <private/tqpluginmanager_p.h>
 #ifndef TQT_NO_COMPONENT
 
 

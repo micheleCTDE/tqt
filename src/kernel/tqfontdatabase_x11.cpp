@@ -43,7 +43,7 @@
 #include <tqdatetime.h>
 #include <tqpaintdevicemetrics.h>
 
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 #include <ctype.h>
 #include <stdlib.h>

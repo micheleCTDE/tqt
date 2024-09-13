@@ -1665,7 +1665,7 @@ dalšími verzemi Unixu s grafickým prostředím X11.
     </message>
   </context>
   <context>
-    <name>QTitleBar</name>
+    <name>TQTitleBar</name>
     <message>
       <source>System Menu</source>
       <translation>Systémová nabídka</translation>

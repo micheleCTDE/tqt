@@ -68,7 +68,7 @@ TQString p2qstring(const unsigned char *c); //tqglobal.cpp
 #endif
 #include <stdlib.h>
 
-#include <private/qpluginmanager_p.h>
+#include <private/tqpluginmanager_p.h>
 #ifndef TQT_NO_COMPONENT
 class TQStyleFactoryPrivate : public TQObject
 {

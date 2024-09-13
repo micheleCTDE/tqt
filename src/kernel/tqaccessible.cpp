@@ -42,7 +42,7 @@
 
 #include "tqptrdict.h"
 #include "tqmetaobject.h"
-#include <private/qpluginmanager_p.h>
+#include <private/tqpluginmanager_p.h>
 #include "ntqapplication.h"
 #include <stdlib.h>
 

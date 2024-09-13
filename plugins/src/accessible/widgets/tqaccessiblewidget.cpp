@@ -27,7 +27,7 @@
 #include <tqiconview.h>
 #include <tqtextedit.h>
 #include <tqwidgetstack.h>
-#include <private/qtitlebar_p.h>
+#include <private/tqtitlebar_p.h>
 
 
 TQString buddyString( TQWidget *widget )

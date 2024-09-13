@@ -47,7 +47,7 @@
 //
 //
 
-#include <private/qcom_p.h>
+#include <private/tqcom_p.h>
 #include <tqstring.h>
 
 // {1b3446a4-1c71-424b-8789-1f34eb5697d8}

@@ -1657,7 +1657,7 @@ to
     </message>
 </context>
 <context>
-    <name>QTitleBar</name>
+    <name>TQTitleBar</name>
     <message>
         <source>System Menu</source>
         <translation>قائمة خيارات النّظام</translation>

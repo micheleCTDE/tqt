@@ -42,8 +42,8 @@
 
 #ifndef TQT_NO_DATETIMEEDIT
 
-#include "../kernel/qinternal_p.h"
-#include "../kernel/qrichtext_p.h"
+#include "../kernel/tqinternal_p.h"
+#include "../kernel/tqrichtext_p.h"
 #include "tqrangecontrol.h"
 #include "ntqapplication.h"
 #include "tqpixmap.h"

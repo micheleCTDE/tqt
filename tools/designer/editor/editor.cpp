@@ -34,7 +34,7 @@
 #include "editor.h"
 #include "parenmatcher.h"
 #include <tqfile.h>
-#include <private/qrichtext_p.h>
+#include <private/tqrichtext_p.h>
 #include "conf.h"
 #include <ntqapplication.h>
 #include <tqpopupmenu.h>

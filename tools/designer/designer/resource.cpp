@@ -86,7 +86,7 @@
 #include <tqworkspace.h>
 #include <tqworkspace.h>
 #include <tqsplitter.h>
-#include <private/qucom_p.h>
+#include <private/tqucom_p.h>
 
 static TQString makeIndent( int indent )
 {

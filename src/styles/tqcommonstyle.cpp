@@ -71,7 +71,7 @@
 #include "private/tqdialogbuttons_p.h"
 #include <limits.h>
 #include <tqpixmap.h>
-#include "../widgets/qtitlebar_p.h"
+#include "../widgets/tqtitlebar_p.h"
 #include <tqtoolbox.h>
 
 /*!

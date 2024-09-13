@@ -22,7 +22,7 @@
  * PERFORMANCE OF THIS SOFTWARE.
  */
 
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 #if !defined(TQT_NO_XFTFREETYPE) && !defined(QT_XFT2)
 

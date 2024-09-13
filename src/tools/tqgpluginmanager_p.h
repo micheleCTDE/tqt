@@ -44,7 +44,7 @@
 #include "tqlibrary.h"
 #include "tquuid.h"
 #include "tqstringlist.h"
-#include "qcom_p.h"
+#include "tqcom_p.h"
 #endif // QT_H
 
 //

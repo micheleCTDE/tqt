@@ -55,7 +55,7 @@
 #include "tqpaintdevicemetrics.h"
 #endif
 
-#include <private/qunicodetables_p.h>
+#include <private/tqunicodetables_p.h>
 #include "tqfontdata_p.h"
 #include "tqfontengine_p.h"
 #include "tqpainter_p.h"

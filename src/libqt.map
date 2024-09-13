@@ -20,10 +20,10 @@
 	TQHttpResponseHeader::*;
 	TQMainWindowLayout::*;
 	Q*Private::*;    # collides with TQGuardedPtrPrivate
-	QPSPrinter*;
+	TQPSPrinter*;
 	Q*RegExpEngine::*;
 	Q*SvgDevice::*;
-	*QSvgDeviceState*;
+	*TQSvgDeviceState*;
 	ImgElement::*;
 	PixElement::*;
 	QRenameEdit::*;
@@ -36,7 +36,7 @@
 	QSVChildRec::*;
 	qt_xdnd_*;
 	QTipLabel::*;
-	QUnicodeTables::*;
+	TQUnicodeTables::*;
 	QViewportWidget::*;
 	QWFlagWidget::*;
 	TQWorkspaceChild::*;

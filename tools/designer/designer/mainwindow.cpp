@@ -56,7 +56,7 @@
 #include "projectsettingsimpl.h"
 #include "tqwidgetfactory.h"
 #include "pixmapcollection.h"
-#include "qcompletionedit.h"
+#include "tqcompletionedit.h"
 #include "sourcefile.h"
 #include "orderindicator.h"
 #include <tqtoolbox.h>

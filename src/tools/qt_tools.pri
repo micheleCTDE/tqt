@@ -10,7 +10,7 @@ tools {
 		  $$TOOLS_H/tqcache.h \
 		  $$TOOLS_H/tqcleanuphandler.h \
 		  $$TOOLS_P/tqcomponentfactory_p.h \
-		  $$TOOLS_P/qcomlibrary_p.h \
+		  $$TOOLS_P/tqcomlibrary_p.h \
 		  $$TOOLS_H/tqcstring.h \
 		  $$TOOLS_H/tqdatastream.h \
 		  $$TOOLS_H/tqdatetime.h \
@@ -40,7 +40,7 @@ tools {
 		  $$TOOLS_H/tqmutex.h \
 		  $$TOOLS_P/tqmutex_p.h \
 		  $$TOOLS_P/tqmutexpool_p.h \
-		  $$TOOLS_P/qpluginmanager_p.h \
+		  $$TOOLS_P/tqpluginmanager_p.h \
 		  $$TOOLS_H/tqptrcollection.h \
 		  $$TOOLS_H/tqptrdict.h \
 		  $$TOOLS_H/tqptrqueue.h \
@@ -57,14 +57,14 @@ tools {
 		  $$TOOLS_H/tqtextstream.h \
 		  $$TOOLS_P/tqthreadinstance_p.h \
 		  $$TOOLS_H/tqthreadstorage.h\
-		  $$TOOLS_P/qunicodetables_p.h \
+		  $$TOOLS_P/tqunicodetables_p.h \
 		  $$TOOLS_H/tqptrvector.h \
 	          $$TOOLS_H/tqvaluelist.h \
 		  $$TOOLS_H/tqvaluestack.h \
 		  $$TOOLS_H/tqvaluevector.h \
 		  $$TOOLS_H/tqwaitcondition.h \
-		  $$TOOLS_P/qcom_p.h \
-		  $$TOOLS_P/qucom_p.h \
+		  $$TOOLS_P/tqcom_p.h \
+		  $$TOOLS_P/tqucom_p.h \
 		  $$TOOLS_H/tquuid.h
 
 	win32:SOURCES += $$TOOLS_CPP/tqdir_win.cpp \
@@ -75,7 +75,7 @@ tools {
 		  $$TOOLS_CPP/tqmutex_win.cpp \
 		  $$TOOLS_CPP/tqwaitcondition_win.cpp \
 		  $$TOOLS_CPP/tqthreadstorage_win.cpp \
-		  $$TOOLS_CPP/qcriticalsection_p.cpp
+		  $$TOOLS_CPP/tqcriticalsection_p.cpp
 
 	win32-borland:SOURCES += $$TOOLS_CPP/tqwinexport.cpp
 
@@ -108,7 +108,7 @@ tools {
 	SOURCES += $$TOOLS_CPP/tqbitarray.cpp \
 		  $$TOOLS_CPP/tqbuffer.cpp \
 		  $$TOOLS_CPP/tqcomponentfactory.cpp \
-		  $$TOOLS_CPP/qcomlibrary.cpp \
+		  $$TOOLS_CPP/tqcomlibrary.cpp \
 		  $$TOOLS_CPP/tqcstring.cpp \
 		  $$TOOLS_CPP/tqdatastream.cpp \
 		  $$TOOLS_CPP/tqdatetime.cpp \
@@ -135,8 +135,8 @@ tools {
 		  $$TOOLS_CPP/tqsettings.cpp \
 		  $$TOOLS_CPP/tqstringlist.cpp \
 		  $$TOOLS_CPP/tqtextstream.cpp \
-		  $$TOOLS_CPP/qunicodetables.cpp \
-		  $$TOOLS_CPP/qucom.cpp \
+		  $$TOOLS_CPP/tqunicodetables.cpp \
+		  $$TOOLS_CPP/tqucom.cpp \
 		  $$TOOLS_CPP/tquuid.cpp
 
         irix-cc* {

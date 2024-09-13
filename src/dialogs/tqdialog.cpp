@@ -673,7 +673,7 @@ bool TQDialog::event( TQEvent *e )
 
 #if defined(TQ_WS_X11)
 extern "C" { int XSetTransientForHint( Display *, unsigned long, unsigned long ); }
-#include <private/qt_x11_p.h>
+#include <private/tqt_x11_p.h>
 #undef FocusIn
 // defined in qapplication_x11.cpp
 extern Atom qt_net_wm_full_placement;

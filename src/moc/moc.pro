@@ -29,7 +29,7 @@ SOURCES		= ../tools/tqbuffer.cpp	    \
 		  ../tools/tqregexp.cpp	    \
 		  ../tools/tqstring.cpp	    \
 		  ../tools/tqlocale.cpp	    \
-                  ../tools/qunicodetables.cpp \
+                  ../tools/tqunicodetables.cpp \
 		  ../tools/tqstringlist.cpp  \
 		  ../tools/tqtextstream.cpp  \
 		  ../tools/tqbitarray.cpp    \

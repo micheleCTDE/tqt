@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_COMPONENT
 #include "tqsettings.h"
-#include <private/qcomlibrary_p.h>
+#include <private/tqcomlibrary_p.h>
 #include "tqdir.h"
 #include "ntqapplication.h"
 

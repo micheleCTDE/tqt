@@ -45,7 +45,7 @@
 #include "tqpixmap.h"
 #include "tqstyle.h"
 #include "tqwmatrix.h"
-#include "../kernel/qinternal_p.h"
+#include "../kernel/tqinternal_p.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "tqaccessible.h"
 #endif

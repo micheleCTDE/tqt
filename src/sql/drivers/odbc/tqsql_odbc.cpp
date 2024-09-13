@@ -47,7 +47,7 @@
 #endif
 #include <tqdatetime.h>
 #include <private/tqsqlextension_p.h>
-#include <private/qinternal_p.h>
+#include <private/tqinternal_p.h>
 #include <stdlib.h>
 
 // undefine this to prevent initial check of the ODBC driver

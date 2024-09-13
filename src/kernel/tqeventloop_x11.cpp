@@ -41,7 +41,7 @@
 #include "ntqapplication.h"
 #include "tqbitarray.h"
 #include "tqcolor_p.h"
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 #if defined(TQT_THREAD_SUPPORT)
 #  include "tqmutex.h"

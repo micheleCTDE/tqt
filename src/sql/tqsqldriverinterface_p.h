@@ -54,7 +54,7 @@
 //
 
 #ifndef QT_H
-#include <private/qcom_p.h>
+#include <private/tqcom_p.h>
 #endif // QT_H
 
 #if !defined( TQT_MODULE_SQL ) || defined( QT_LICENSE_PROFESSIONAL )

@@ -47,7 +47,7 @@
 #include "tqinputcontext.h"
 #endif
 
-#include "../kernel/qrichtext_p.h"
+#include "../kernel/tqrichtext_p.h"
 #include "tqpainter.h"
 #include "tqpen.h"
 #include "tqbrush.h"
@@ -74,7 +74,7 @@
 #include "tqptrstack.h"
 #include "tqmetaobject.h"
 #include "tqtextbrowser.h"
-#include <private/qucom_p.h>
+#include <private/tqucom_p.h>
 #include "private/tqsyntaxhighlighter_p.h"
 #include <tqguardedptr.h>
 

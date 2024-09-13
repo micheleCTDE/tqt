@@ -74,9 +74,9 @@
 #define Q_PLUGIN_FLAGS_STRING "01"
 #endif
 
-// this is duplicated at Q_UCM_VERIFICATION_DATA in qcom_p.h
+// this is duplicated at Q_UCM_VERIFICATION_DATA in tqcom_p.h
 // NOTE: if you change pattern, you MUST change the pattern in
-// qcomlibrary.cpp as well.  changing the pattern will break all
+// tqcomlibrary.cpp as well.  changing the pattern will break all
 // backwards compatibility as well (no old plugins will be loaded).
 #ifndef Q_PLUGIN_VERIFICATION_DATA
 #  define Q_PLUGIN_VERIFICATION_DATA \

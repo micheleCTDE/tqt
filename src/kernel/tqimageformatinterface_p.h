@@ -40,7 +40,7 @@
 #define TQIMAGEFORMATINTERFACE_P_H
 
 #ifndef QT_H
-#include <private/qcom_p.h>
+#include <private/tqcom_p.h>
 #endif // QT_H
 
 #if __GNUC__ - 0 > 3

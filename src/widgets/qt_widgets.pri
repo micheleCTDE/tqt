@@ -46,7 +46,7 @@ widgets {
 		  $$WIDGETS_H/tqsyntaxhighlighter.h \
 		  $$WIDGETS_P/tqsyntaxhighlighter_p.h \
 		  $$WIDGETS_H/tqtabwidget.h \
-		  $$WIDGETS_P/qtitlebar_p.h \
+		  $$WIDGETS_P/tqtitlebar_p.h \
 		  $$WIDGETS_H/tqtoolbar.h \
 		  $$WIDGETS_H/tqtoolbox.h \
 		  $$WIDGETS_H/tqtoolbutton.h \
@@ -108,7 +108,7 @@ widgets {
 		  $$WIDGETS_CPP/tqsyntaxhighlighter.cpp \
 		  $$WIDGETS_CPP/tqtabbar.cpp \
 		  $$WIDGETS_CPP/tqtabwidget.cpp \
-		  $$WIDGETS_CPP/qtitlebar.cpp \
+		  $$WIDGETS_CPP/tqtitlebar.cpp \
 		  $$WIDGETS_CPP/tqtoolbar.cpp \
 		  $$WIDGETS_CPP/tqtoolbox.cpp \
 		  $$WIDGETS_CPP/tqtoolbutton.cpp \
@@ -121,7 +121,7 @@ widgets {
 		  $$WIDGETS_CPP/tqwidgetstack.cpp \
 		  $$WIDGETS_CPP/tqaction.cpp \
 		  $$WIDGETS_CPP/tqdatetimeedit.cpp \
-		  $$WIDGETS_CPP/qeffects.cpp \
+		  $$WIDGETS_CPP/tqeffects.cpp \
 		  $$WIDGETS_CPP/tqtextview.cpp \
 		  $$WIDGETS_CPP/tqtextbrowser.cpp \
 		  $$WIDGETS_CPP/tqtextedit.cpp \

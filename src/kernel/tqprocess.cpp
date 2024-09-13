@@ -46,7 +46,7 @@
 #ifndef TQT_NO_PROCESS
 
 #include "ntqapplication.h"
-#include "private/qinternal_p.h"
+#include "private/tqinternal_p.h"
 
 
 //#define QT_QPROCESS_DEBUG

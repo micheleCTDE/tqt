@@ -1666,7 +1666,7 @@ Mac&amp;nbsp;OS&amp;nbsp;X, Linux, a mnohé ďalšie komerčné verzie Unixu.
     </message>
 </context>
 <context>
-    <name>QTitleBar</name>
+    <name>TQTitleBar</name>
     <message>
         <source>System Menu</source>
         <translation>Systémová ponuka</translation>

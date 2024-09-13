@@ -128,7 +128,7 @@ terms of Qt's signals/slots mechanism directly in TQt Designer.
 
 The TQLibrary class provides a platform independent wrapper for runtime
 loading of shared libraries. Access to the shared libraries uses a
-COM-like interface. QPluginManager makes it trivial to implement
+COM-like interface. TQPluginManager makes it trivial to implement
 plugin support in applications. The TQt library is able to load
 additional styles, database drivers and text codecs from plugins which
 implement the relevant interfaces, e.g. TQStyleFactoryInterface,
@@ -146,7 +146,7 @@ component.
 \section2 Plugins
 
 The TQLibrary class provides a platform independent wrapper for runtime
-loading of shared libraries. QPluginManager makes it trivial to implement
+loading of shared libraries. TQPluginManager makes it trivial to implement
 plugin support in applications. The TQt library is able to load
 additional styles, database drivers and text codecs from plugins. 
 

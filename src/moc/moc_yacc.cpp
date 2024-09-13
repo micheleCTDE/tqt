@@ -5781,7 +5781,7 @@ void generateClass()		      // generate C++ source code for a class
 	}
 	fprintf( out, "#include <%stqmetaobject.h>\n", (const char*)g->qtPath );
 	fprintf( out, "#include <%sntqapplication.h>\n\n", (const char*)g->qtPath );
-	fprintf( out, "#include <%sprivate/qucomextra_p.h>\n", (const char*)g->qtPath );
+	fprintf( out, "#include <%sprivate/tqucomextra_p.h>\n", (const char*)g->qtPath );
 	fprintf( out, "#if !defined(Q_MOC_OUTPUT_REVISION) || (Q_MOC_OUTPUT_REVISION != %d)\n", formatRevision );
 	fprintf( out, "#error \"This file was generated using the moc from %s."
 		 " It\"\n#error \"cannot be used with the include files from"

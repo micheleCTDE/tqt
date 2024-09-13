@@ -38,7 +38,7 @@
 
 #include "tqgpluginmanager_p.h"
 #ifndef TQT_NO_COMPONENT
-#include "qcomlibrary_p.h"
+#include "tqcomlibrary_p.h"
 #include "tqmap.h"
 #include "tqdir.h"
 
@@ -205,7 +205,7 @@ static int similarity( const TQString& s1, const TQString& s2 )
 }
 
 /*!
-  \class TQPluginManager qpluginmanager.h
+  \class TQPluginManager tqpluginmanager.h
   \reentrant
   \brief The TQPluginManager class provides basic functions to access a certain kind of functionality in libraries.
   \ingroup componentmodel

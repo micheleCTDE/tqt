@@ -36,7 +36,7 @@
 
 #include <tqaction.h>
 #include <tqtextedit.h>
-#include <private/qrichtext_p.h>
+#include <private/tqrichtext_p.h>
 #include "multilineeditor.h"
 
 class FormWindow;

@@ -44,7 +44,7 @@
 #include "tqpaintdevice.h"
 #include "ntqapplication.h"
 #include "qapplication_p.h"
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 // NOT REVISED
 

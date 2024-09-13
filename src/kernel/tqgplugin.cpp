@@ -40,7 +40,7 @@
 
 #ifndef TQT_NO_COMPONENT
 
-#include <private/qcom_p.h>
+#include <private/tqcom_p.h>
 
 TQGPlugin::TQGPlugin()
     : _iface( 0 )

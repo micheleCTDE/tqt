@@ -43,7 +43,7 @@
 #include "ntqapplication.h"
 #include "tqguardedptr.h"
 #include "tqtimer.h"
-#include "qeffects_p.h"
+#include "tqeffects_p.h"
 
 static bool globally_enabled = TRUE;
 

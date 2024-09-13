@@ -50,7 +50,7 @@
 #include "tqpaintdevicemetrics.h"
 
 #ifndef TQT_NO_SVG
-#include "private/qsvgdevice_p.h"
+#include "private/tqsvgdevice_p.h"
 #endif
 
 /*!

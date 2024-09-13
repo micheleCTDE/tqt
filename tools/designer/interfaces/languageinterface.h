@@ -47,7 +47,7 @@
 //
 //
 
-#include <private/qcom_p.h>
+#include <private/tqcom_p.h>
 #include <tqvaluelist.h>
 #include <tqstringlist.h>
 #include <tqmap.h>

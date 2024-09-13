@@ -44,7 +44,7 @@
 #include "tqtimer.h"
 #include "tqsocketdevice.h"
 #include "tqdns.h"
-#include "private/qinternal_p.h"
+#include "private/tqinternal_p.h"
 
 #include <string.h>
 #ifndef NO_ERRNO_H

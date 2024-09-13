@@ -55,12 +55,12 @@
 #include "tqtextcodec.h"
 
 #include <private/tqfontcodecs_p.h>
-#include <private/qunicodetables_p.h>
+#include <private/tqunicodetables_p.h>
 #include "tqfontdata_p.h"
 #include "tqfontengine_p.h"
 #include "tqtextengine_p.h"
 
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 #include <time.h>
 #include <stdlib.h>

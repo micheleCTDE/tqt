@@ -51,7 +51,7 @@
 #include "tqbuffer.h"
 #include "tqurloperator.h"
 #include "tqtimer.h"
-#include "private/qinternal_p.h"
+#include "private/tqinternal_p.h"
 
 //#define TQHTTP_DEBUG
 

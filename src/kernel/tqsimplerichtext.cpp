@@ -41,7 +41,7 @@
 #include "tqsimplerichtext.h"
 
 #ifndef TQT_NO_RICHTEXT
-#include "qrichtext_p.h"
+#include "tqrichtext_p.h"
 #include "ntqapplication.h"
 
 class TQSimpleRichTextData

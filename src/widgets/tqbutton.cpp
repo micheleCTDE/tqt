@@ -50,7 +50,7 @@
 #include "tqpushbutton.h"
 #include "tqradiobutton.h"
 #include "tqguardedptr.h"
-#include "../kernel/qinternal_p.h"
+#include "../kernel/tqinternal_p.h"
 
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "tqaccessible.h"

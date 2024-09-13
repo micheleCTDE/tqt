@@ -49,7 +49,7 @@ static TQGLFormat* qgl_default_format = 0;
 static TQGLFormat* qgl_default_overlay_format = 0;
 
 #if defined(TQ_WS_X11)
-#include "private/qt_x11_p.h"
+#include "private/tqt_x11_p.h"
 #define INT32 dummy_INT32
 #define INT8 dummy_INT8
 #include <GL/glx.h>

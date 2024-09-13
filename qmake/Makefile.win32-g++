@@ -22,7 +22,7 @@ OBJS=project.o main.o makefile.o unixmake.o unixmake2.o borland_bmake.o mingw_ma
 QTOBJS=tqstring.o tquuid.o tqtextstream.o tqiodevice.o tqglobal.o tqgdict.o tqcstring.o tqdatastream.o \
  	tqgarray.o tqbuffer.o tqglist.o tqptrcollection.o tqfile.o tqfile_win.o tqregexp.o tqgvector.o \
  	tqgcache.o tqbitarray.o tqdir.o tqfileinfo_win.o tqdir_win.o tqfileinfo.o tqdatetime.o \
- 	tqstringlist.o tqmap.o tqlibrary.o tqlibrary_win.o qconfig.o tqsettings.o tqsettings_win.o qunicodetables.o \
+ 	tqstringlist.o tqmap.o tqlibrary.o tqlibrary_win.o qconfig.o tqsettings.o tqsettings_win.o tqunicodetables.o \
 	tqlocale.o
 
 
@@ -139,8 +139,8 @@ tqstringlist.o: ..\src\tools\tqstringlist.cpp
 tqmap.o: ..\src\tools\tqmap.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqmap.cpp
 
-qunicodetables.o: ..\src\tools\qunicodetables.cpp
-	$(CXX) $(CXXFLAGS) ..\src\tools\qunicodetables.cpp
+tqunicodetables.o: ..\src\tools\tqunicodetables.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqunicodetables.cpp
 
 makefile.o: generators\makefile.cpp
 	$(CXX) $(CXXFLAGS) generators\makefile.cpp

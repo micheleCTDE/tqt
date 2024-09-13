@@ -73,7 +73,7 @@
 #include "tqtextcodec.h"
 #include "tqvaluelist.h"
 #include "tqmap.h"
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 #include "qapplication_p.h"
 
 

@@ -50,7 +50,7 @@
 #include "tqmngio.h"
 #include "tqjpegio.h"
 #include "tqmap.h"
-#include <private/qpluginmanager_p.h>
+#include <private/tqpluginmanager_p.h>
 #include "tqimageformatinterface_p.h"
 #include "tqwmatrix.h"
 #include "ntqapplication.h"

@@ -51,12 +51,12 @@
 #include "tqpainter.h"
 #include "tqimage.h"
 
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 #include "tqfont.h"
 #include "tqtextengine_p.h"
 
-#include <private/qunicodetables_p.h>
+#include <private/tqunicodetables_p.h>
 
 #include <limits.h>
 
@@ -2234,7 +2234,7 @@ TQFontEngine::Type TQFontEngineXft::type() const
 
 #ifndef TQT_NO_XFTFREETYPE
 
-#include "qscriptengine_p.h"
+#include "tqscriptengine_p.h"
 
 //#define OT_DEBUG
 

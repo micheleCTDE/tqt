@@ -48,7 +48,7 @@
 #include "tqtextcodec.h"
 #include "tqpaintdevicemetrics.h"
 
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 #include "tqtextlayout_p.h"
 #include "tqfontdata_p.h"

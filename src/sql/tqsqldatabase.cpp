@@ -79,7 +79,7 @@
 #include "tqsqlresult.h"
 #include "tqsqldriver.h"
 #include "tqsqldriverinterface_p.h"
-#include <private/qpluginmanager_p.h>
+#include <private/tqpluginmanager_p.h>
 #include <private/tqsqlextension_p.h>
 #include "tqobject.h"
 #include "tqguardedptr.h"

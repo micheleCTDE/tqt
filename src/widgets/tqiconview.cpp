@@ -69,7 +69,7 @@
 #include "tqptrdict.h"
 #include "tqstringlist.h"
 #include "tqcleanuphandler.h"
-#include "private/qrichtext_p.h"
+#include "private/tqrichtext_p.h"
 #include "tqstyle.h"
 
 #include <limits.h>

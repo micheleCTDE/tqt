@@ -45,8 +45,8 @@
 #include "tqsignalslotimp.h"
 #include "tqregexp.h"
 #include "tqmetaobject.h"
-#include <private/qucom_p.h>
-#include "qucomextra_p.h"
+#include <private/tqucom_p.h>
+#include "tqucomextra_p.h"
 #include "tqptrvector.h"
 
 // TQStyleControlElementData

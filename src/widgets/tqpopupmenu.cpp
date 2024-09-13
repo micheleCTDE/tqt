@@ -51,7 +51,7 @@
 #include "tqwhatsthis.h"
 #include "tqobjectlist.h"
 #include "tqguardedptr.h"
-#include "qeffects_p.h"
+#include "tqeffects_p.h"
 #include "tqcursor.h"
 #include "tqstyle.h"
 #include "tqtimer.h"

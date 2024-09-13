@@ -42,7 +42,7 @@
 #define TQCOMPONENTFACTORY_P_H
 
 #ifndef QT_H
-#include "qcom_p.h"
+#include "tqcom_p.h"
 #endif // QT_H
 
 //

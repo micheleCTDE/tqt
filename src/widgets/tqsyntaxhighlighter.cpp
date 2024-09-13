@@ -42,7 +42,7 @@
 #include "private/tqsyntaxhighlighter_p.h"
 
 #ifndef TQT_NO_SYNTAXHIGHLIGHTER
-#include "../kernel/qrichtext_p.h"
+#include "../kernel/tqrichtext_p.h"
 #include "tqtextedit.h"
 #include "tqtimer.h"
 

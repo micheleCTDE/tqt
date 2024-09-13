@@ -44,7 +44,7 @@
 #include "ntqapplication.h"
 #include "tqdatastream.h"
 #include "tqnamespace.h"
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 #include <X11/cursorfont.h>
 
 #ifndef TQT_NO_XCURSOR

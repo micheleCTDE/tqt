@@ -39,7 +39,7 @@
 #include "tqdesktopwidget.h"
 #include "ntqapplication.h"
 #include "tqobjectlist.h"
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 #include <cstdlib>
 
 // defined in tqwidget_x11.cpp

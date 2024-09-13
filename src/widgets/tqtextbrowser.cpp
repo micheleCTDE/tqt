@@ -40,7 +40,7 @@
 
 #include "tqtextbrowser.h"
 #ifndef TQT_NO_TEXTBROWSER
-#include "../kernel/qrichtext_p.h"
+#include "../kernel/tqrichtext_p.h"
 
 #include "ntqapplication.h"
 #include "tqlayout.h"

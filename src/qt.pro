@@ -128,7 +128,7 @@ largefile {
 include($$KERNEL_CPP/qt_compat.pri)
 
 #platforms
-x11:include($$KERNEL_CPP/qt_x11.pri)
+x11:include($$KERNEL_CPP/tqt_x11.pri)
 mac:include($$KERNEL_CPP/qt_mac.pri)
 win32:include($$KERNEL_CPP/qt_win.pri)
 
@@ -168,14 +168,14 @@ unix {
 wince-* {
 	CONFIG -= incremental
 	message( ...removing plugin stuff... (not permanent) )
-	HEADERS -= $$TOOLS_CPP/qcomlibrary.h \
+	HEADERS -= $$TOOLS_CPP/tqcomlibrary.h \
 		   $$KERNEL_CPP/tqgplugin.h \
 		   $$KERNEL_CPP/tqimageformatplugin.h \
 		   $$STYLES_CPP/tqstyleplugin.h \
 		   $$CODECS_CPP/tqtextcodecplugin.h \
 		   $$WIDGETS_CPP/tqwidgetplugin.h
 
-	SOURCES -= $$TOOLS_CPP/qcomlibrary.cpp \
+	SOURCES -= $$TOOLS_CPP/tqcomlibrary.cpp \
 		   $$KERNEL_CPP/tqgplugin.cpp \
 		   $$KERNEL_CPP/tqimageformatplugin.cpp \
 		   $$STYLES_CPP/tqstyleplugin.cpp \

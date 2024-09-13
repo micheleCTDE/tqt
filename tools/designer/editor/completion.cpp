@@ -37,7 +37,7 @@
 #include <tqlistbox.h>
 #include <tqvbox.h>
 #include <tqmap.h>
-#include <private/qrichtext_p.h>
+#include <private/tqrichtext_p.h>
 #include <ntqapplication.h>
 #include <tqregexp.h>
 #include "arghintwidget.h"

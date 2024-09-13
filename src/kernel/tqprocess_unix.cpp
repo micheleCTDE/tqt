@@ -56,7 +56,7 @@
 #include "tqtimer.h"
 #include "tqcleanuphandler.h"
 #include "tqregexp.h"
-#include "private/qinternal_p.h"
+#include "private/tqinternal_p.h"
 
 #include <stdlib.h>
 #include <errno.h>

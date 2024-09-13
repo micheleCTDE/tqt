@@ -38,7 +38,7 @@
 #include <tqlistview.h>
 #include <tqtabwidget.h>
 #include <tqguardedptr.h>
-#include <private/qcom_p.h>
+#include <private/tqcom_p.h>
 #include "../interfaces/classbrowserinterface.h"
 
 class FormWindow;

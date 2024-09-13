@@ -50,7 +50,7 @@
 #include "ntqapplication.h"
 #include "tqlineedit.h"
 #include "tqbitmap.h"
-#include "qeffects_p.h"
+#include "tqeffects_p.h"
 #include "tqstringlist.h"
 #include "tqcombobox.h"
 #include "tqstyle.h"

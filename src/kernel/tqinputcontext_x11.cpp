@@ -45,7 +45,7 @@
 #include "ntqapplication.h"
 #include "tqwidget.h"
 
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 /*!
     This function may be overridden only if input method is depending

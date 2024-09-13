@@ -52,7 +52,7 @@
 #include "tqguardedptr.h"
 #include "tqlayout.h"
 #include "tqcleanuphandler.h"
-#include "../kernel/qinternal_p.h"
+#include "../kernel/tqinternal_p.h"
 #include "tqstyle.h"
 #include "tqtimer.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

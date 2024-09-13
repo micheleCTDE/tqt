@@ -52,7 +52,7 @@
 //
 
 #ifndef QT_H
-#include <private/qcom_p.h>
+#include <private/tqcom_p.h>
 #include "tqiconset.h"
 #endif // QT_H
 

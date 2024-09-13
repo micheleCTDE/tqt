@@ -51,7 +51,7 @@
 #include "tqpopupmenu.h"
 #include "tqtimer.h"
 #include "tqdict.h"
-#include "../kernel/qrichtext_p.h"
+#include "../kernel/tqrichtext_p.h"
 
 
 /*!

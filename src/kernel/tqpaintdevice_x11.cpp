@@ -44,7 +44,7 @@
 #include "tqwidget.h"
 #include "tqbitmap.h"
 #include "ntqapplication.h"
-#include "qt_x11_p.h"
+#include "tqt_x11_p.h"
 
 
 /*!
