@@ -905,7 +905,7 @@ Controllare il percorso e il nome del file.</translation>
     </message>
     <message>
         <source>Scr&amp;ipt</source>
-        <translation>Scr&amp;ipt</translation>
+        <translation>&amp;Testo</translation>
     </message>
     <message>
         <source>OK</source>
