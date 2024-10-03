@@ -63,9 +63,7 @@
     be delivered.
 
     TQEventLoop also allows the integration of an external event loop
-    with the TQt event loop.  The Motif Extension included with TQt
-    includes a reimplementation of TQEventLoop for merging TQt and Motif
-    events together.
+    with the TQt event loop.
 
     To use your own instance of TQEventLoop or TQEventLoop subclass create 
     it before you create the TQApplication object.

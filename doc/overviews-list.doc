@@ -94,7 +94,6 @@
     \i \link eventsandfilters.html Events and Event Filters \endlink
     \i \link focus.html Keyboard Focus Overview \endlink
     \i \link accelerators.html   Standard Accelerators \endlink
-    \i \link motif-extension.html Motif Support Extension \endlink
     \i \link opengl-x11-overlays.html OpenGL Overlays (X11)\endlink
     \i \link appicon.html Setting the Application Icon \endlink
     \i \link session.html Session Management \endlink
@@ -105,7 +104,6 @@
     \i \link timers.html Timers \endlink
     \i \link pictures.html Pictures of Most TQt Widgets \endlink
     \i \link distributingtqt.html Deploying TQt Applications\endlink
-\omit    \i \link xt.html TQt Xt/Motif Support Extension \endlink \endomit
     \endlist
 \endtable
 

@@ -3,7 +3,6 @@ A Complete Application Window | simple-application-example.html
 A Complete Application Window with Actions | tqaction-application-example.html
 A Complete Canvas Application | canvas-chart-example.html
 A Directory Browser | dirview-example.html
-A Motif Dialog | motif-dialog-example.html
 A Rectangle Draw "Benchmark" | forever-example.html
 A Small Application for Testing Regular Expressions | regexptester-example.html
 A Tiny Example Featuring a Toggle Action | toggleaction-example.html
@@ -40,7 +39,6 @@ Class Inheritance Hierarchy | hierarchy.html
 Collection Classes | collection.html
 Company Information | troll.html
 Connect the Points | drawlines-example.html
-Continuing Development | motif-walkthrough-10.html
 Conway's Game of Life | life-example.html
 Cursors | cursor-example.html
 Customized Layoutmanager | customlayout-example.html
@@ -64,7 +62,6 @@ File Handling | tutorial2-07.html
 Font Displayer | qfd-example.html
 Format of the TQDataStream Operators | datastreamformat.html
 GNU General Public License | gpl.html
-Getting Started | motif-walkthrough-1.html
 Graphics Classes | graphics.html
 Grouped Classes | groups.html
 Header File Index | headers.html
@@ -126,7 +123,6 @@ Pictures of Most TQt Widgets | pictures.html
 Plugins | plugins.html
 Popup Widgets | popup-example.html
 Porting to TQt 3.x | porting.html
-Preparing to Migrate the User Interface | motif-walkthrough-2.html
 Presenting the GUI | tutorial2-05.html
 Progress Bar | progressbar-example.html
 Progress Bar and Dialog Example | progress-example.html
@@ -558,17 +554,10 @@ TQMimeSource Class | tqmimesource.html
 TQMimeSource Member List | tqmimesource-members.html
 TQMimeSourceFactory Class | tqmimesourcefactory.html
 TQMimeSourceFactory Member List | tqmimesourcefactory-members.html
-TQMotif Class | tqmotif.html
-TQMotif Member List | tqmotif-members.html
-TQMotif Support Extension | motif-examples.html
-TQMotifDialog Class | tqmotifdialog.html
-TQMotifDialog Member List | tqmotifdialog-members.html
 TQMotifPlusStyle Class | tqmotifplusstyle.html
 TQMotifPlusStyle Member List | tqmotifplusstyle-members.html
 TQMotifStyle Class | tqmotifstyle.html
 TQMotifStyle Member List | tqmotifstyle-members.html
-TQMotifWidget Class | tqmotifwidget.html
-TQMotifWidget Member List | tqmotifwidget-members.html
 TQMouseEvent Class | tqmouseevent.html
 TQMouseEvent Member List | tqmouseevent-members.html
 TQMoveEvent Class | tqmoveevent.html
@@ -926,16 +915,12 @@ TQXmlReader Class | tqxmlreader.html
 TQXmlReader Member List | tqxmlreader-members.html
 TQXmlSimpleReader Class | tqxmlsimplereader.html
 TQXmlSimpleReader Member List | tqxmlsimplereader-members.html
-QXtWidget Class | qxtwidget.html
-QXtWidget Member List | qxtwidget-members.html
 Qt Class | tqt.html
 Qt Commercial Editions | commercialeditions.html
 Qt Demo | demo-example.html
 Qt Distribution Example | distributor-example.html
 Qt Editions | editions.html
 Qt Member List | qt-members.html
-Qt Motif Extension | motif-extension.html
-Qt Motif Extension - A Migration Walkthrough | motif-walkthrough.html
 Qt Object Model | object.html
 Qt Open Source Edition | opensourceedition.html
 Qt Open Source Edition License Agreement | license.html
@@ -967,9 +952,6 @@ Qt's Tools | tools-list.html
 Qt/Mac Issues | mac-differences.html
 Qt/Mac is Mac OS X Native | qtmac-as-native.html
 Range controls | rangecontrols-example.html
-Refactoring Existing Code | motif-walkthrough-7.html
-Replacing the Print Dialog | motif-walkthrough-9.html
-Replacing the View Widget | motif-walkthrough-8.html
 Richtext | richtext-example.html
 Rot13 | rot-example.html
 SQL Module | sql.html
@@ -1020,13 +1002,8 @@ Trademarks | trademarks.html
 Transformed Graphics Demo | xform-example.html
 Tutorial #2 | tutorial2.html
 User Interface Compiler (uic) | uic.html
-Using Custom TQDialogs | motif-walkthrough-4.html
-Using Existing Dialogs with TQMotifDialog | motif-walkthrough-5.html
-Using TQt Main Window Classes | motif-walkthrough-6.html
-Using TQt Standard Dialogs | motif-walkthrough-3.html
 Using menus | menu-example.html
 Using the Meta Object Compiler | moc.html
-Using the Motif Event Loop | motif-customwidget-example.html
 Walkthrough: A Simple Application | simple-application.html
 Walkthrough: How to use the TQt SAX2 classes | xml-sax-walkthrough.html
 Walkthrough: Using SAX2 features with the TQt XML classes | xml-sax-features-walkthrough.html
@@ -1163,11 +1140,8 @@ tqmenudata.h Include File | tqmenudata-h.html
 tqmessagebox.h Include File | tqmessagebox-h.html
 tqmetaobject.h Include File | tqmetaobject-h.html
 tqmime.h Include File | tqmime-h.html
-tqmotif.h Include File | tqmotif-h.html
-tqmotifdialog.h Include File | tqmotifdialog-h.html
 tqmotifplusstyle.h Include File | tqmotifplusstyle-h.html
 tqmotifstyle.h Include File | tqmotifstyle-h.html
-tqmotifwidget.h Include File | tqmotifwidget-h.html
 tqmovie.h Include File | tqmovie-h.html
 tqmultilineedit.h Include File | tqmultilineedit-h.html
 tqmutex.h Include File | tqmutex-h.html
@@ -1297,7 +1271,6 @@ tqwizard.h Include File | tqwizard-h.html
 tqwmatrix.h Include File | tqwmatrix-h.html
 tqworkspace.h Include File | tqworkspace-h.html
 tqxml.h Include File | tqxml-h.html
-qxtwidget.h Include File | qxtwidget-h.html
 sql/overview/basicbrowsing/main.cpp Example File | sql-overview-basicbrowsing-main-cpp.html
 sql/overview/basicbrowsing2/main.cpp Example File | sql-overview-basicbrowsing2-main-cpp.html
 sql/overview/basicdatamanip/main.cpp Example File | sql-overview-basicdatamanip-main-cpp.html

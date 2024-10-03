@@ -4701,24 +4701,6 @@
     <section ref="tqmimesourcefactory-members.html" title="List of All Member Functions"/>
     <section ref="tqmime-h.html" title="Header File"/>
 </section>
-<section ref="tqmotif.html" title="TQMotif Class Reference">
-    <keyword ref="tqmotif.html">TQMotif</keyword>
-    <keyword ref="tqmotif.html#applicationContext">applicationContext</keyword>
-    <keyword ref="tqmotif.html#x11Display">x11Display</keyword>
-    <keyword ref="tqmotif.html#~TQMotif">~TQMotif</keyword>
-    <section ref="tqmotif-members.html" title="List of All Member Functions"/>
-    <section ref="tqmotif-h.html" title="Header File"/>
-</section>
-<section ref="tqmotifdialog.html" title="TQMotifDialog Class Reference">
-    <keyword ref="tqmotifdialog.html">TQMotifDialog</keyword>
-    <keyword ref="tqmotifdialog.html#acceptCallback">acceptCallback</keyword>
-    <keyword ref="tqmotifdialog.html#dialog">dialog</keyword>
-    <keyword ref="tqmotifdialog.html#rejectCallback">rejectCallback</keyword>
-    <keyword ref="tqmotifdialog.html#shell">shell</keyword>
-    <keyword ref="tqmotifdialog.html#~TQMotifDialog">~TQMotifDialog</keyword>
-    <section ref="tqmotifdialog-members.html" title="List of All Member Functions"/>
-    <section ref="tqmotifdialog-h.html" title="Header File"/>
-</section>
 <section ref="tqmotifplusstyle.html" title="TQMotifPlusStyle Class Reference">
     <keyword ref="tqmotifplusstyle.html">TQMotifPlusStyle</keyword>
     <section ref="tqmotifplusstyle-members.html" title="List of All Member Functions"/>
@@ -4730,13 +4712,6 @@
     <keyword ref="tqmotifstyle.html#useHighlightColors">useHighlightColors</keyword>
     <section ref="tqmotifstyle-members.html" title="List of All Member Functions"/>
     <section ref="tqmotifstyle-h.html" title="Header File"/>
-</section>
-<section ref="tqmotifwidget.html" title="TQMotifWidget Class Reference">
-    <keyword ref="tqmotifwidget.html">TQMotifWidget</keyword>
-    <keyword ref="tqmotifwidget.html#motifWidget">motifWidget</keyword>
-    <keyword ref="tqmotifwidget.html#~TQMotifWidget">~TQMotifWidget</keyword>
-    <section ref="tqmotifwidget-members.html" title="List of All Member Functions"/>
-    <section ref="tqmotifwidget-h.html" title="Header File"/>
 </section>
 <section ref="tqmouseevent.html" title="TQMouseEvent Class Reference">
     <keyword ref="tqmouseevent.html">TQMouseEvent</keyword>
@@ -9164,15 +9139,6 @@
     <section ref="tqxmlsimplereader-members.html" title="List of All Member Functions"/>
     <section ref="tqxml-h.html" title="Header File"/>
 </section>
-<section ref="qxtwidget.html" title="QXtWidget Class Reference">
-    <keyword ref="qxtwidget.html#isActiveWindow">isActiveWindow</keyword>
-    <keyword ref="qxtwidget.html#setActiveWindow">setActiveWindow</keyword>
-    <keyword ref="qxtwidget.html#x11Event">x11Event</keyword>
-    <keyword ref="qxtwidget.html#xtWidget">xtWidget</keyword>
-    <keyword ref="qxtwidget.html#~QXtWidget">~QXtWidget</keyword>
-    <section ref="qxtwidget-members.html" title="List of All Member Functions"/>
-    <section ref="qxtwidget-h.html" title="Header File"/>
-</section>
 <section ref="3rdparty.html" title="3rd Party Licenses used in Qt">
     <keyword ref="3rdparty.html">3rd Party Licenses used in Qt</keyword>
 </section>
@@ -9187,9 +9153,6 @@
 </section>
 <section ref="dirview-example.html" title="A Directory Browser">
     <keyword ref="dirview-example.html">A Directory Browser</keyword>
-</section>
-<section ref="motif-dialog-example.html" title="A Motif Dialog">
-    <keyword ref="motif-dialog-example.html">A Motif Dialog</keyword>
 </section>
 <section ref="archivesearch-example.html" title="A qt-interest mail archive search">
     <keyword ref="archivesearch-example.html">A qt-interest mail archive search</keyword>
@@ -9299,9 +9262,6 @@
 <section ref="drawlines-example.html" title="Connect the Points">
     <keyword ref="drawlines-example.html">Connect the Points</keyword>
 </section>
-<section ref="motif-walkthrough-10.html" title="Continuing Development">
-    <keyword ref="motif-walkthrough-10.html">Continuing Development</keyword>
-</section>
 <section ref="life-example.html" title="Conway's Game of Life">
     <keyword ref="life-example.html">Conway's Game of Life</keyword>
 </section>
@@ -9367,9 +9327,6 @@
 </section>
 <section ref="datastreamformat.html" title="Format of the TQDataStream Operators">
     <keyword ref="datastreamformat.html">Format of the TQDataStream Operators</keyword>
-</section>
-<section ref="motif-walkthrough-1.html" title="Getting Started">
-    <keyword ref="motif-walkthrough-1.html">Getting Started</keyword>
 </section>
 <section ref="gpl.html" title="GNU General Public License">
     <keyword ref="gpl.html">GNU General Public License</keyword>
@@ -9557,9 +9514,6 @@
 <section ref="porting.html" title="Porting to TQt 3.x">
     <keyword ref="porting.html">Porting to TQt 3.x</keyword>
 </section>
-<section ref="motif-walkthrough-2.html" title="Preparing to Migrate the User Interface">
-    <keyword ref="motif-walkthrough-2.html">Preparing to Migrate the User Interface</keyword>
-</section>
 <section ref="tutorial2-05.html" title="Presenting the GUI">
     <keyword ref="tutorial2-05.html">Presenting the GUI</keyword>
 </section>
@@ -9587,9 +9541,6 @@
 <section ref="qmag-example.html" title="QMag">
     <keyword ref="qmag-example.html">QMag</keyword>
 </section>
-<section ref="motif-examples.html" title="TQMotif Support Extension">
-    <keyword ref="motif-examples.html">motif-examples</keyword>
-</section>
 <section ref="tqprocess-examples.html" title="TQProcess Examples">
     <keyword ref="tqprocess-examples.html">tqprocess-examples</keyword>
 </section>
@@ -9604,12 +9555,6 @@
 </section>
 <section ref="editions.html" title="TQt Editions">
     <keyword ref="editions.html">TQt Editions</keyword>
-</section>
-<section ref="motif-extension.html" title="TQt Motif Extension">
-    <keyword ref="motif-extension.html">TQt Motif Extension</keyword>
-</section>
-<section ref="motif-walkthrough.html" title="TQt Motif Extension - A Migration Walkthrough">
-    <keyword ref="motif-walkthrough.html">TQt Motif Extension - A Migration Walkthrough</keyword>
 </section>
 <section ref="object.html" title="TQt Object Model">
     <keyword ref="object.html">TQt Object Model</keyword>
@@ -9703,15 +9648,6 @@
 </section>
 <section ref="rangecontrols-example.html" title="Range controls">
     <keyword ref="rangecontrols-example.html">Range controls</keyword>
-</section>
-<section ref="motif-walkthrough-7.html" title="Refactoring Existing Code">
-    <keyword ref="motif-walkthrough-7.html">Refactoring Existing Code</keyword>
-</section>
-<section ref="motif-walkthrough-9.html" title="Replacing the Print Dialog">
-    <keyword ref="motif-walkthrough-9.html">Replacing the Print Dialog</keyword>
-</section>
-<section ref="motif-walkthrough-8.html" title="Replacing the View Widget">
-    <keyword ref="motif-walkthrough-8.html">Replacing the View Widget</keyword>
 </section>
 <section ref="richtext-example.html" title="Richtext">
     <keyword ref="richtext-example.html">Richtext</keyword>
@@ -9863,26 +9799,11 @@
 <section ref="uic.html" title="User Interface Compiler (uic)">
     <keyword ref="uic.html">User Interface Compiler (uic)</keyword>
 </section>
-<section ref="motif-walkthrough-4.html" title="Using Custom TQDialogs">
-    <keyword ref="motif-walkthrough-4.html">Using Custom TQDialogs</keyword>
-</section>
-<section ref="motif-walkthrough-5.html" title="Using Existing Dialogs with TQMotifDialog">
-    <keyword ref="motif-walkthrough-5.html">Using Existing Dialogs with TQMotifDialog</keyword>
-</section>
 <section ref="menu-example.html" title="Using menus">
     <keyword ref="menu-example.html">Using menus</keyword>
 </section>
-<section ref="motif-walkthrough-6.html" title="Using TQt Main Window Classes">
-    <keyword ref="motif-walkthrough-6.html">Using TQt Main Window Classes</keyword>
-</section>
-<section ref="motif-walkthrough-3.html" title="Using TQt Standard Dialogs">
-    <keyword ref="motif-walkthrough-3.html">Using TQt Standard Dialogs</keyword>
-</section>
 <section ref="moc.html" title="Using the Meta Object Compiler">
     <keyword ref="moc.html">Using the Meta Object Compiler</keyword>
-</section>
-<section ref="motif-customwidget-example.html" title="Using the Motif Event Loop">
-    <keyword ref="motif-customwidget-example.html">Using the Motif Event Loop</keyword>
 </section>
 <section ref="simple-application.html" title="Walkthrough: A Simple Application">
     <keyword ref="simple-application.html">Walkthrough: A Simple Application</keyword>

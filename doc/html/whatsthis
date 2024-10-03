@@ -332,8 +332,6 @@ Template class which ensures that implicitly shared and explicitly shared classe
 Template collection class that provides a vector (array). | TQPtrVector
 Text object on a TQCanvas. | TQCanvasText
 Text or image display. | TQLabel
-The TQDialog API for Motif-based dialogs. | TQMotifDialog
-The TQWidget API for Xt/Motif widgets. | TQMotifWidget
 The XML handler classes with information about the parsing position within a file. | TQXmlLocator
 The abstract base class of button widgets, providing functionality common to buttons. | TQButton
 The base class for all the nodes in a DOM tree. | TQDomNode
@@ -347,7 +345,6 @@ The base class of geometry managers. | TQLayout
 The base class of most pointer-based TQt collections. | TQPtrCollection
 The base class of objects that can be painted. | TQPaintDevice
 The base class of widgets that can have a frame. | TQFrame
-The basis of the Motif Extension. | TQMotif
 The cell content for TQTable cells. | TQTableItem
 The display format of an OpenGL rendering context. | TQGLFormat
 The input data for the TQXmlReader subclasses. | TQXmlInputSource

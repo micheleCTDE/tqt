@@ -3,7 +3,6 @@
 "A Complete Application Window with Actions" tqaction-application-example.html
 "A Complete Canvas Application" canvas-chart-example.html
 "A Directory Browser" dirview-example.html
-"A Motif Dialog" motif-dialog-example.html
 "A Rectangle Draw \"Benchmark\"" forever-example.html
 "A Small Application for Testing Regular Expressions" regexptester-example.html
 "A Tiny Example Featuring a Toggle Action" toggleaction-example.html
@@ -36,7 +35,6 @@
 "Class Inheritance Hierarchy" hierarchy.html
 "Company Information" troll.html
 "Connect the Points" drawlines-example.html
-"Continuing Development" motif-walkthrough-10.html
 "Conway's Game of Life" life-example.html
 "Cursors" cursor-example.html
 "Customized Layoutmanager" customlayout-example.html
@@ -54,7 +52,6 @@
 "Font Displayer" qfd-example.html
 "Format of the TQDataStream Operators" datastreamformat.html
 "GNU General Public License" gpl.html
-"Getting Started" motif-walkthrough-1.html
 "Grouped Classes" groups.html
 "Header File Index" headers.html
 "Hello, World" hello-example.html
@@ -101,7 +98,6 @@
 "Pictures of Most TQt Widgets" pictures.html
 "Popup Widgets" popup-example.html
 "Porting to TQt 3.x" porting.html
-"Preparing to Migrate the User Interface" motif-walkthrough-2.html
 "Presenting the GUI" tutorial2-05.html
 "Progress Bar" progressbar-example.html
 "Progress Bar and Dialog Example" progress-example.html
@@ -4040,23 +4036,10 @@
 "TQMimeSourceFactory::setText" tqmimesourcefactory.html#setText
 "TQMimeSourceFactory::takeDefaultFactory" tqmimesourcefactory.html#takeDefaultFactory
 "TQMimeSourceFactory::~TQMimeSourceFactory" tqmimesourcefactory.html#~TQMimeSourceFactory
-"TQMotif" tqmotif.html
-"TQMotif::applicationContext" tqmotif.html#applicationContext
-"TQMotif::x11Display" tqmotif.html#x11Display
-"TQMotif::~TQMotif" tqmotif.html#~TQMotif
-"TQMotifDialog" tqmotifdialog.html
-"TQMotifDialog::acceptCallback" tqmotifdialog.html#acceptCallback
-"TQMotifDialog::dialog" tqmotifdialog.html#dialog
-"TQMotifDialog::rejectCallback" tqmotifdialog.html#rejectCallback
-"TQMotifDialog::shell" tqmotifdialog.html#shell
-"TQMotifDialog::~TQMotifDialog" tqmotifdialog.html#~TQMotifDialog
 "TQMotifPlusStyle" tqmotifplusstyle.html
 "TQMotifStyle" tqmotifstyle.html
 "TQMotifStyle::setUseHighlightColors" tqmotifstyle.html#setUseHighlightColors
 "TQMotifStyle::useHighlightColors" tqmotifstyle.html#useHighlightColors
-"TQMotifWidget" tqmotifwidget.html
-"TQMotifWidget::motifWidget" tqmotifwidget.html#motifWidget
-"TQMotifWidget::~TQMotifWidget" tqmotifwidget.html#~TQMotifWidget
 "TQMouseEvent" tqmouseevent.html
 "TQMouseEvent::accept" tqmouseevent.html#accept
 "TQMouseEvent::button" tqmouseevent.html#button
@@ -7712,11 +7695,6 @@
 "TQXmlSimpleReader::parseContinue" tqxmlsimplereader.html#parseContinue
 "TQXmlSimpleReader::setFeature" tqxmlsimplereader.html#setFeature
 "TQXmlSimpleReader::~TQXmlSimpleReader" tqxmlsimplereader.html#~TQXmlSimpleReader
-"QXtWidget::isActiveWindow" qxtwidget.html#isActiveWindow
-"QXtWidget::setActiveWindow" qxtwidget.html#setActiveWindow
-"QXtWidget::x11Event" qxtwidget.html#x11Event
-"QXtWidget::xtWidget" qxtwidget.html#xtWidget
-"QXtWidget::~QXtWidget" qxtwidget.html#~QXtWidget
 "Q_ASSERT" ntqapplication.html#Q_ASSERT
 "TQ_CHECK_PTR" ntqapplication.html#TQ_CHECK_PTR
 "Qt" tqt.html
@@ -7724,8 +7702,6 @@
 "TQt Demo" demo-example.html
 "TQt Distribution Example" distributor-example.html
 "TQt Editions" editions.html
-"TQt Motif Extension" motif-extension.html
-"TQt Motif Extension - A Migration Walkthrough" motif-walkthrough.html
 "TQt Object Model" object.html
 "TQt Open Source Edition" opensourceedition.html
 "TQt Open Source Edition License Agreement" license.html
@@ -7786,9 +7762,6 @@
 "TQt::WindowState" tqt.html#WindowState
 "TQt::WindowsVersion" tqt.html#WindowsVersion
 "Range controls" rangecontrols-example.html
-"Refactoring Existing Code" motif-walkthrough-7.html
-"Replacing the Print Dialog" motif-walkthrough-9.html
-"Replacing the View Widget" motif-walkthrough-8.html
 "Richtext" richtext-example.html
 "Rot13" rot-example.html
 "SQL Module" sql.html
@@ -7834,13 +7807,8 @@
 "Transformed Graphics Demo" xform-example.html
 "Tutorial #2" tutorial2.html
 "User Interface Compiler (uic)" uic.html
-"Using Custom TQDialogs" motif-walkthrough-4.html
-"Using Existing Dialogs with TQMotifDialog" motif-walkthrough-5.html
-"Using TQt Main Window Classes" motif-walkthrough-6.html
-"Using TQt Standard Dialogs" motif-walkthrough-3.html
 "Using menus" menu-example.html
 "Using the Meta Object Compiler" moc.html
-"Using the Motif Event Loop" motif-customwidget-example.html
 "Walkthrough: A Simple Application" simple-application.html
 "Walkthrough: How to use the TQt SAX2 classes" xml-sax-walkthrough.html
 "Walkthrough: Using SAX2 features with the TQt XML classes" xml-sax-features-walkthrough.html
@@ -7876,7 +7844,6 @@
 "images" images.html
 "io" io.html
 "misc" misc.html
-"motif-examples" motif-examples.html
 "multimedia" multimedia.html
 "network-examples" network-examples.html
 "objectmodel" objectmodel.html

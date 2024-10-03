@@ -150,7 +150,6 @@ Licenses &amp; Credits
 <td valign="top">
 \list
 \i \link winsystem.html Window system specific notes\endlink
-\i \link motif-extension.html Motif Extension\endlink
 \i \link mac-differences.html Mac OS X development\endlink
 \i \link porting.html Porting from TQt 2.x to TQt 3.x\endlink
 \endlist
@@ -355,15 +354,6 @@ in a line-by-line coverage please refer to the tutorials
 \i \link sql-examples.html SQL examples \endlink
 \endlist
 
-\section1 TQt Extensions: Assorted Examples
-
-\list
-\i \link motif-examples.html TQMotif support extension \endlink
-\omit \i \link xt-motif-examples.html Xt/Motif support extension \endlink \endomit
-\endlist
-
-\section1 Miscellaneous Examples
-
 */
 
 /*! \defgroup tqaction-examples 
@@ -436,31 +426,6 @@ Qt SQL classes.
 The following example programs show how to use the 
 Qt XML classes.
 
-*/
-
-/*! \defgroup motif-examples 
-
-\title TQMotif Support Extension
-
-The following example programs illustrate the use of the TQMotif Extension
-assisting in the migration process of old Xt and Motif based code
-to the more comfortable TQt toolkit.
-
-For more information see the \link motif-extension.html TQMotif
-Support Extension documentation. \endlink
-*/
-
-/*
-\defgroup xt-motif-examples 
-
-\title TQt Xt/Motif Support Extension
-
-The following example programs illustrate the use of the TQt Xt/Motif Extension
-assisting in the migration process of old Xt and Motif based code
-to the more comfortable TQt toolkit.
-
-For more information see the \link xt.html TQt Xt/Motif Support
-Extension documentation. \endlink
 */
 
 /*! \defgroup step-by-step-examples
