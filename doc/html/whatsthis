@@ -264,9 +264,7 @@ Polygon on a TQCanvas. | TQCanvasPolygon
 Polygonal canvas item on a TQCanvas. | TQCanvasPolygonalItem
 Popup menu widget. | TQPopupMenu
 Powerful single-page rich text editor. | TQTextEdit
-TQObject that is a web browser plugin. | TQNPInstance
 TQPtrList of TQObjects. | TQObjectList
-TQWidget that is a web browser plugin window. | TQNPWidget
 Quick-access button to commands or options, usually used inside a TQToolBar. | TQToolButton
 Radio button with a text or pixmap label. | TQRadioButton
 Range checking of floating-point numbers. | TQDoubleValidator
@@ -311,7 +309,6 @@ State-based encoder. | TQTextEncoder
 Stores information about URLs. | TQUrlInfo
 Stores meta data about a property. | TQMetaProperty
 Stores meta data associated with a SQL field. | TQSqlFieldInfo
-Stream of data provided to a TQNPInstance by the browser. | TQNPStream
 String objects using constant Unicode data. | TQConstString
 Support for custom events. | TQCustomEvent
 Support for socket callbacks. | TQSocketNotifier
@@ -355,7 +352,6 @@ The cell content for TQTable cells. | TQTableItem
 The display format of an OpenGL rendering context. | TQGLFormat
 The input data for the TQXmlReader subclasses. | TQXmlInputSource
 The look and feel of a GUI. | TQStyle
-The main factory for plugin objects. | TQNPlugin
 The representation of the DTD in the document tree. | TQDomDocumentType
 The structures in a TQTabBar. | TQTab
 Time editor. | TQTimeEdit

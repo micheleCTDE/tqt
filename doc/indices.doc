@@ -360,7 +360,6 @@ in a line-by-line coverage please refer to the tutorials
 \list
 \i \link motif-examples.html TQMotif support extension \endlink
 \omit \i \link xt-motif-examples.html Xt/Motif support extension \endlink \endomit
-\i \link nsplugin-examples.html Qt-based plugins for web browsers \endlink
 \endlist
 
 \section1 Miscellaneous Examples
@@ -437,17 +436,6 @@ Qt SQL classes.
 The following example programs show how to use the 
 Qt XML classes.
 
-*/
-
-/*! \defgroup nsplugin-examples 
-
-\title Netscape Plugin Examples
-
-The following example programs show how to write plugins 
-that can be used with web browsers supporting the LiveConnect
-protocol.
-
-For more information see the \link netscape-plugin.html Plugin Howto \endlink.
 */
 
 /*! \defgroup motif-examples 

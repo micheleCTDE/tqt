@@ -116,10 +116,6 @@ tqwindowsmime.h tqmime.h
 tqmacmime.h tqmime.h
 tqmutexlocker.h tqmutex.h
 tqnetworkoperation.h tqnetworkprotocol.h
-tqnpstream.h tqnp.h
-tqnpwidget.h tqnp.h
-tqnpinstance.h tqnp.h
-tqnplugin.h tqnp.h
 tqobjectlistiterator.h tqobjectlist.h
 tqcolorgroup.h tqpalette.h
 tqpngimagepacker.h tqpngio.h
