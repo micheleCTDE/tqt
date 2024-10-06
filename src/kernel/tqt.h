@@ -26,7 +26,4 @@ Boston, MA 02110-1301, USA.
 
 #define Qt TQt
 
-#define tqmoc	moc
-#define TQMOC	MOC
-
 #endif /* TQT_H */

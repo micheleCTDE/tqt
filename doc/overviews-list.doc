@@ -55,7 +55,7 @@
     \i \link signalsandslots.html Signals and Slots \endlink
     \i \link metaobjects.html Meta Object System \endlink
     \i \link properties.html Properties \endlink
-    \i \link moc.html Using the Meta Object Compiler \endlink
+    \i \link tqmoc.html Using the Meta Object Compiler \endlink
     \i \link templates.html Why doesn't TQt use templates for signals and slots? \endlink
     \endlist
 

@@ -984,10 +984,10 @@ void TQVariant::clear()
 
 /* Attention!
 
-   For dependency reasons, this table is duplicated in moc.y. If you
+   For dependency reasons, this table is duplicated in tqmoc.y. If you
    change one, change both.
 
-   (Search for the word 'Attention' in moc.y.)
+   (Search for the word 'Attention' in tqmoc.y.)
 */
 static const int ntypes = 35;
 static const char* const type_map[ntypes] =

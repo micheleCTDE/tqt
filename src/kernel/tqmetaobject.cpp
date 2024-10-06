@@ -109,7 +109,7 @@
     The number of pairs is returned by numClassInfo(), and values are
     returned by classInfo().
 
-    \sa \link moc.html moc (Meta Object Compiler)\endlink
+    \sa \link tqmoc.html tqmoc (Meta Object Compiler)\endlink
 
 */
 
@@ -118,7 +118,7 @@
   The private object.
  *****************************************************************************/
 
-// extra flags from moc.y
+// extra flags from tqmoc.y
 enum Flags  {
     Invalid		= 0x00000000,
     Readable		= 0x00000001,
@@ -660,7 +660,7 @@ const TQMetaProperty* TQMetaObject::resolveProperty( const TQMetaProperty* p ) c
 
   \overload
 
-  The version of resolveProperty that is used by moc generated code
+  The version of resolveProperty that is used by tqmoc generated code
 */
 
 int TQMetaObject::resolveProperty( int index ) const
@@ -1197,7 +1197,7 @@ bool TQMetaProperty::reset( TQObject* o ) const
 #endif // TQT_NO_PROPERTIES
 
 /*
- * TQMetaObjectCleanUp is used as static global object in the moc-generated cpp
+ * TQMetaObjectCleanUp is used as static global object in the tqmoc-generated cpp
  * files and deletes the TQMetaObject provided with setMetaObject. It sets the
  * TQObject reference to the metaObj to NULL when it is destroyed.
  */

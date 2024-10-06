@@ -71,7 +71,7 @@
 #endif
 
 // The following macros are our "extensions" to C++
-// They are used, strictly speaking, only by the moc.
+// They are used, strictly speaking, only by tqmoc.
 struct TQUObject;
 
 #ifdef QT_MOC_CPP

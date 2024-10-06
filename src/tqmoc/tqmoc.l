@@ -39,9 +39,9 @@
 *****************************************************************************/
 
 %{
-#ifdef MOC_YACC_CODE
+#ifdef TQMOC_YACC_CODE
 
-#ifdef MOC_MWERKS_PLUGIN
+#ifdef TQMOC_MWERKS_PLUGIN
 #ifdef Q_OS_MAC9
 # define isascii(c)   ((int)( (unsigned int) (c) <= (unsigned char)0x7F ))
 #endif
@@ -102,7 +102,7 @@ class TQString;
 
 extern void addExpressionChar( const char );
 extern void addExpressionString( const char * );
-extern void moc_warn( const char *msg );
+extern void tqmoc_warn( const char *msg );
 %}
 
 %start OUTSIDE QT_DEF IN_CLASS IN_NAMESPACE IN_ENUM IN_EXPR IN_DEF_ARG IN_FCT IN_TEMPL_ARGS GIMME_SEMICOLON SKIP IN_PROPERTY IN_CLASSINFO
@@ -148,7 +148,7 @@ STRING		{ALMOSTSTRING}\"
 				  if ( classPLevel == 1 )
 				      return TQ_OBJECT;
 				  else if ( classPLevel > 1 )
-				      moc_warn( "Cannot use TQ_OBJECT in nested class." );
+				      tqmoc_warn( "Cannot use TQ_OBJECT in nested class." );
 				}
 <IN_CLASS>"TQ_PROPERTY"		{ X;if( classPLevel == 1 ) return TQ_PROPERTY; }
 <IN_CLASS>"TQ_OVERRIDE"		{ X;if( classPLevel == 1 ) return TQ_OVERRIDE; }
@@ -443,7 +443,7 @@ STRING		{ALMOSTSTRING}\"
                           } else
                           if ( s.contains( "MOC_SKIP_END" ) ) {
                             if ( skipLevel == 0 ) {
-                              moc_warn(" MOC_SKIP_END without MOC_SKIP_BEGIN");
+                              tqmoc_warn(" MOC_SKIP_END without MOC_SKIP_BEGIN");
                             } else {
                               skipLevel--;
                               if ( skipLevel == 0 ) {
@@ -495,4 +495,4 @@ STRING		{ALMOSTSTRING}\"
 
 %%
 
-#endif // MOC_YACC_CODE
+#endif // TQMOC_YACC_CODE

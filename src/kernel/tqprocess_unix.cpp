@@ -1345,7 +1345,7 @@ void TQProcess::flushStdin()
 }
 
 /*
-  This private slot is only used under Windows (but moc does not know about #if
+  This private slot is only used under Windows (but tqmoc does not know about #if
   defined()).
 */
 void TQProcess::timeout()

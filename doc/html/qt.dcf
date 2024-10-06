@@ -9802,8 +9802,8 @@
 <section ref="menu-example.html" title="Using menus">
     <keyword ref="menu-example.html">Using menus</keyword>
 </section>
-<section ref="moc.html" title="Using the Meta Object Compiler">
-    <keyword ref="moc.html">Using the Meta Object Compiler</keyword>
+<section ref="tqmoc.html" title="Using the Meta Object Compiler">
+    <keyword ref="tqmoc.html">Using the Meta Object Compiler</keyword>
 </section>
 <section ref="simple-application.html" title="Walkthrough: A Simple Application">
     <keyword ref="simple-application.html">Walkthrough: A Simple Application</keyword>

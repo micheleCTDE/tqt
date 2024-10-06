@@ -984,9 +984,9 @@ char *yytext;
 **
 *****************************************************************************/
 #line 42 "moc.l"
-#ifdef MOC_YACC_CODE
+#ifdef TQMOC_YACC_CODE
 
-#ifdef MOC_MWERKS_PLUGIN
+#ifdef TQMOC_MWERKS_PLUGIN
 #ifdef Q_OS_MAC9
 # define isascii(c)   ((int)( (unsigned int) (c) <= (unsigned char)0x7F ))
 #endif
@@ -1047,7 +1047,7 @@ class TQString;
 
 extern void addExpressionChar( const char );
 extern void addExpressionString( const char * );
-extern void moc_warn( const char *msg );
+extern void tqmoc_warn( const char *msg );
 
 #line 1053 "lex.yy.c"
 
@@ -1465,7 +1465,7 @@ YY_RULE_SETUP
 				  if ( classPLevel == 1 )
 				      return TQ_OBJECT;
 				  else if ( classPLevel > 1 )
-				      moc_warn( "Cannot use TQ_OBJECT in nested class." );
+				      tqmoc_warn( "Cannot use TQ_OBJECT in nested class." );
 				}
 	YY_BREAK
 case 24:
@@ -2180,7 +2180,7 @@ YY_RULE_SETUP
                           } else
                           if ( s.contains( "MOC_SKIP_END" ) ) {
                             if ( skipLevel == 0 ) {
-                              moc_warn(" MOC_SKIP_END without MOC_SKIP_BEGIN");
+                              tqmoc_warn(" MOC_SKIP_END without MOC_SKIP_BEGIN");
                             } else {
                               skipLevel--;
                               if ( skipLevel == 0 ) {
@@ -3311,5 +3311,5 @@ void yyfree (void * ptr )
 
 
 
-#endif // MOC_YACC_CODE
+#endif // TQMOC_YACC_CODE
 

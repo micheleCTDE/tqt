@@ -687,7 +687,7 @@ UnixMakefileGenerator::writeMakeParts(TQTextStream &t)
 	//moc itself shouldn't have this dependency - this is a little kludgy but it is
 	//better than the alternative for now.
 	TQString moc = project->first("QMAKE_MOC"), target = project->first("TARGET"),
-	    moc_dir = "$(TQTDIR)/src/moc";
+	    moc_dir = "$(TQTDIR)/src/tqmoc";
 	if(!project->isEmpty("QMAKE_MOC_SRC"))
 	    moc_dir = project->first("QMAKE_MOC_SRC");
 	fixEnvVariables(target);
@@ -777,7 +777,7 @@ UnixMakefileGenerator::writeMakeParts(TQTextStream &t)
 
     TQString clean_targets;
     t << "mocclean:" << "\n";
-    if(mocAware()) {
+    if(tqmocAware()) {
 	if(!objMoc.isEmpty() || !srcMoc.isEmpty() || moc_incremental) {
 	    if(!objMoc.isEmpty())
 		t << "\t-$(DEL_FILE) $(OBJMOC)" << '\n';

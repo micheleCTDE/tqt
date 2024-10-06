@@ -39,10 +39,10 @@ SOURCES		= ../tools/tqbuffer.cpp	    \
 		  ../codecs/tqutfcodec.cpp
 
 isEmpty(QT_PRODUCT)|contains(QT_PRODUCT, qt-internal) {
-    LEXSOURCES  = moc.l
-    YACCSOURCES = moc.y
+    LEXSOURCES  = tqmoc.l
+    YACCSOURCES = tqmoc.y
 } else {
-    SOURCES   += moc_yacc.cpp
+    SOURCES   += tqmoc_yacc.cpp
 }
 
 unix:SOURCES	+= ../tools/tqfile_unix.cpp ../tools/tqdir_unix.cpp ../tools/tqfileinfo_unix.cpp
@@ -57,7 +57,7 @@ INSTALLS += target
    TARGET = McMoc
    CONFIG -= static
    CONFIG += shared plugin
-   DEFINES += MOC_MWERKS_PLUGIN
+   DEFINES += TQMOC_MWERKS_PLUGIN
    MWERKSDIR = $QT_SOURCE_TREE/util/mwerks_plugin
    INCLUDEPATH += $$MWERKSDIR/Headers
    LIBS += $$MWERKSDIR/Libraries/PluginLib4.shlb

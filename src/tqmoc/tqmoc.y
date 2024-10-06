@@ -55,7 +55,7 @@
 *****************************************************************************/
 
 %{
-#define MOC_YACC_CODE
+#define TQMOC_YACC_CODE
 void yyerror( const char *msg );
 
 #include "qplatformdefs.h"
@@ -67,7 +67,7 @@ void yyerror( const char *msg );
 #include "tqptrlist.h"
 #include "tqregexp.h"
 #include "tqstrlist.h"
-#ifdef MOC_MWERKS_PLUGIN
+#ifdef TQMOC_MWERKS_PLUGIN
 # ifdef Q_OS_MACX
 #  undef OLD_DEBUG
 #  ifdef DEBUG
@@ -108,9 +108,9 @@ static void selectOutsideClassState();
 static void registerClassInNamespace();
 static bool suppress_func_warn = FALSE;
 static void func_warn( const char *msg );
-static void moc_warn( const char *msg );
-static void moc_err( const char *s );
-static void moc_err( const char *s1, const char *s2 );
+static void tqmoc_warn( const char *msg );
+static void tqmoc_err( const char *s );
+static void tqmoc_err( const char *s1, const char *s2 );
 static void operatorError();
 static void checkPropertyName( const char* ident );
 
@@ -681,8 +681,8 @@ extern "C" int hack_isatty( int )
 # endif
 
 # define YYDEBUG 1
-# include "moc_yacc.h"
-# include "moc_lex.cpp"
+# include "tqmoc_yacc.h"
+# include "tqmoc_lex.cpp"
 #endif //YYBISON
 %}
 
@@ -1236,7 +1236,7 @@ obj_member_list:	  obj_member_list obj_member_area
 
 
 qt_access_specifier:	  access_specifier	{ tmpAccess = $1; }
-			| SLOTS	      { moc_err( "Missing access specifier"
+			| SLOTS	      { tqmoc_err( "Missing access specifier"
 						   " before \"slots:\"." ); }
 			;
 
@@ -1246,7 +1246,7 @@ obj_member_area:	  qt_access_specifier	{ BEGIN QT_DEF; }
 			  ':'  opt_signal_declarations
 			| TQ_OBJECT		{
 			      if ( tmpAccess )
-				  moc_warn("TQ_OBJECT is not in the private"
+				  tqmoc_warn("TQ_OBJECT is not in the private"
 					   " section of the class.\n"
 					   "TQ_OBJECT is a macro that resets"
 					   " access permission to \"private\".");
@@ -1287,7 +1287,7 @@ obj_member_area:	  qt_access_specifier	{ BEGIN QT_DEF; }
 			  opt_property_candidates
 			;
 
-slot_area:		  SIGNALS ':'	{ moc_err( "Signals cannot "
+slot_area:		  SIGNALS ':'	{ tqmoc_err( "Signals cannot "
 						 "have access specifiers" ); }
 			| SLOTS	  ':' opt_slot_declarations
 			| ':'		{ if ( tmpAccess == Public && TQ_PROPERTYdetected )
@@ -1302,7 +1302,7 @@ slot_area:		  SIGNALS ':'	{ moc_err( "Signals cannot "
 					}
 			| IDENTIFIER	{ BEGIN IN_CLASS;
 					   if ( classPLevel != 1 )
-					       moc_warn( "unexpected access"
+					       tqmoc_warn( "unexpected access"
 							 "specifier" );
 					}
 			;
@@ -1488,7 +1488,7 @@ signal_or_slot:		type_and_name fct_decl opt_semicolons
 				{ func_warn("Unexpected using declaration."); }
 			| NAMESPACE IDENTIFIER '{'
 				{ classPLevel++;
-				  moc_err("Unexpected namespace declaration."); }
+				  tqmoc_err("Unexpected namespace declaration."); }
 			| nested_class_head ';' opt_semicolons
 				{ func_warn("Unexpected class declaration.");}
 			| nested_class_head
@@ -1570,14 +1570,14 @@ property:		IDENTIFIER IDENTIFIER
 			prop_statements
 				{
 				    if ( g->propRead.isEmpty() && !g->propOverride )
-					moc_err( "A property must at least feature a read method." );
+					tqmoc_err( "A property must at least feature a read method." );
 				    checkPropertyName( $2 );
 				    TQ_PROPERTYdetected = TRUE;
 				    // Avoid duplicates
 				    for( TQPtrListIterator<Property> lit( g->props ); lit.current(); ++lit ) {
 					if ( lit.current()->name == $2 ) {
 					    if ( displayWarnings )
-						moc_err( "Property '%s' defined twice.",
+						tqmoc_err( "Property '%s' defined twice.",
 							 (const char*)lit.current()->name );
 					}
 				    }
@@ -1619,7 +1619,7 @@ extern "C" int hack_isatty( int )
 # else
 # include <unistd.h>
 # endif
-# include "moc_lex.cpp"
+# include "tqmoc_lex.cpp"
 #endif //YYBISON
 
 void      cleanup();
@@ -1673,7 +1673,7 @@ void setDefaultIncludeFile()
 #define ErrorFormatString "%s:%d:"
 #endif
 
-#ifndef MOC_MWERKS_PLUGIN
+#ifndef TQMOC_MWERKS_PLUGIN
 int main( int argc, char **argv )
 {
     init();
@@ -1771,21 +1771,21 @@ int main( int argc, char **argv )
     } else if ( argc < 2 || error ) {		// incomplete/wrong args
 	fprintf( stderr, "TQt meta object compiler\n" );
 	if ( error )
-	    fprintf( stderr, "moc: %s\n", error );
-	fprintf( stderr, "Usage:  moc [options] <header-file>\n"
+	    fprintf( stderr, "tqmoc: %s\n", error );
+	fprintf( stderr, "Usage:  tqmoc [options] <header-file>\n"
 		 "\t-o file    Write output to file rather than stdout\n"
 		 "\t-f[file]   Force #include, optional file name\n"
 		 "\t-p path    Path prefix for included file\n"
 		 "\t-i         Do not generate an #include statement\n"
 		 "\t-k         Do not stop on errors\n"
 		 "\t-nw        Do not display warnings\n"
-		 "\t-v         Display version of moc\n" );
+		 "\t-v         Display version of tqmoc\n" );
 	cleanup();
 	return 1;
     } else {
 	yyin = fopen( (const char *)g->fileName, "r" );
 	if ( !yyin ) {
-	    fprintf( stderr, "moc: %s: No such file\n", (const char*)g->fileName);
+	    fprintf( stderr, "tqmoc: %s: No such file\n", (const char*)g->fileName);
 	    cleanup();
 	    return 1;
 	}
@@ -1793,7 +1793,7 @@ int main( int argc, char **argv )
     if ( !g->outputFile.isEmpty() ) {		// output file specified
 	out = fopen( (const char *)g->outputFile, "w" );	// create output file
 	if ( !out ) {
-	    fprintf( stderr, "moc: Cannot create %s\n",
+	    fprintf( stderr, "tqmoc: Cannot create %s\n",
 		     (const char*)g->outputFile );
 	    cleanup();
 	    return 1;
@@ -1835,7 +1835,7 @@ const unsigned char *p_str(const char *, int =-1);
 
 CWPluginContext g_ctx;
 
-moc_status do_moc( CWPluginContext ctx, const TQCString &fin, const TQCString &fout, CWFileSpec *dspec, bool i)
+tqmoc_status do_moc( CWPluginContext ctx, const TQCString &fin, const TQCString &fout, CWFileSpec *dspec, bool i)
 {
     init();
 
@@ -1853,7 +1853,7 @@ moc_status do_moc( CWPluginContext ctx, const TQCString &fin, const TQCString &f
 	fi.isdependentoffile = kCurrentCompiledFile;
     if(CWFindAndLoadFile( ctx, fin.data(), &fi) != cwNoErr) {
 	cleanup();
-	return moc_no_source;
+	return tqmoc_no_source;
     }
 
     if(dspec) {
@@ -1872,7 +1872,7 @@ moc_status do_moc( CWPluginContext ctx, const TQCString &fin, const TQCString &f
     char tmp[sizeof(Str63)+2];
     if(NewAlias( NULL, &fi.filespec, &alias) != noErr) {
 	cleanup();
-	return moc_general_error;
+	return tqmoc_general_error;
     }
     for(;;) {
 	 GetAliasInfo(alias, x++, str);
@@ -1889,18 +1889,18 @@ moc_status do_moc( CWPluginContext ctx, const TQCString &fin, const TQCString &f
     struct stat istat, ostat;
     if(stat(inpath, &istat) == -1) {
 	cleanup();
-	return moc_no_source;
+	return tqmoc_no_source;
     }
     if(stat(outpath, &ostat) == 0 && istat.st_mtime < ostat.st_mtime) {
 	cleanup();
-	return moc_not_time;
+	return tqmoc_not_time;
     }
 
     unlink(outpath.data());
     out = fopen(outpath.data(), "w+");
     if(!out) {
 	cleanup();
-	return moc_general_error;
+	return tqmoc_general_error;
     }
 
     yyparse();
@@ -1909,13 +1909,13 @@ moc_status do_moc( CWPluginContext ctx, const TQCString &fin, const TQCString &f
 
    if(g->mocError || !g->generatedCode) {
 	unlink(outpath.data());
-	moc_status ret = !g->generatedCode ? moc_no_qobject : moc_parse_error;
+	tqmoc_status ret = !g->generatedCode ? tqmoc_no_qobject : tqmoc_parse_error;
 	cleanup();
 	return ret;
     }
 
     cleanup();
-    return moc_success;
+    return tqmoc_success;
 }
 #endif
 void replace( char *s, char c1, char c2 )
@@ -1996,7 +1996,7 @@ void init()					// initialize
     tmpFunc	 = new Function;
     tmpEnum	 = new Enum;
 
-#ifdef MOC_MWERKS_PLUGIN
+#ifdef TQMOC_MWERKS_PLUGIN
     buf_buffer = NULL;
     buf_index = 0;
     buf_size_total = 0;
@@ -2008,7 +2008,7 @@ void cleanup()
     delete g;
     g = NULL;
 
-#ifdef MOC_MWERKS_PLUGIN
+#ifdef TQMOC_MWERKS_PLUGIN
     if(buf_buffer && g_ctx)
 	CWReleaseFileText(g_ctx, buf_buffer);
 #endif
@@ -2191,7 +2191,7 @@ void addExpressionChar( const char c )
 void yyerror( const char *msg )			// print yacc error message
 {
     g->mocError = TRUE;
-#ifndef MOC_MWERKS_PLUGIN
+#ifndef TQMOC_MWERKS_PLUGIN
     fprintf( stderr, ErrorFormatString" Error: %s\n", g->fileName.data(), lineNo, msg );
 #else
     char	msg2[200];
@@ -2205,25 +2205,25 @@ void yyerror( const char *msg )			// print yacc error message
     }
 }
 
-void moc_err( const char *s )
+void tqmoc_err( const char *s )
 {
     yyerror( s );
 }
 
-void moc_err( const char *s1, const char *s2 )
+void tqmoc_err( const char *s1, const char *s2 )
 {
     static char tmp[1024];
     sprintf( tmp, s1, s2 );
     yyerror( tmp );
 }
 
-void moc_warn( const char *msg )
+void tqmoc_warn( const char *msg )
 {
     if ( displayWarnings )
 	fprintf( stderr, ErrorFormatString" Warning: %s\n", g->fileName.data(), lineNo, msg);
 }
 
-void moc_warn( char *s1, char *s2 )
+void tqmoc_warn( char *s1, char *s2 )
 {
     static char tmp[1024];
     sprintf( tmp, s1, s2 );
@@ -2234,14 +2234,14 @@ void moc_warn( char *s1, char *s2 )
 void func_warn( const char *msg )
 {
     if ( !suppress_func_warn )
-	moc_warn( msg );
+	tqmoc_warn( msg );
     skipFunc = TRUE;
 }
 
 void operatorError()
 {
     if ( !suppress_func_warn )
-	moc_warn("Operator functions cannot be signals or slots.");
+	tqmoc_warn("Operator functions cannot be signals or slots.");
     skipFunc = TRUE;
 }
 
@@ -2732,7 +2732,7 @@ int generateProps()
     //
     if ( g->props.count() )   {
 	if ( displayWarnings && !TQ_OBJECTdetected )
-		moc_err("The declaration of the class \"%s\" contains properties"
+		tqmoc_err("The declaration of the class \"%s\" contains properties"
 		" but no TQ_OBJECT macro.", g->className.data());
 
 	fprintf( out, "#ifndef TQT_NO_PROPERTIES\n" );
@@ -2814,7 +2814,7 @@ int generateClassInfos()
 	return 0;
 
     if ( displayWarnings && !TQ_OBJECTdetected )
-	moc_err("The declaration of the class \"%s\" contains class infos"
+	tqmoc_err("The declaration of the class \"%s\" contains class infos"
 		" but no TQ_OBJECT macro.", g->className.data());
 
     fprintf( out, "    static const TQClassInfo classinfo_tbl[] = {\n" );
@@ -2845,17 +2845,17 @@ void generateClass()		      // generate C++ source code for a class
 	if ( g->signals.count() == 0 && g->slots.count() == 0 && g->props.count() == 0 && g->infos.count() == 0 )
 	    return;
 	if ( displayWarnings && (g->signals.count() + g->slots.count()) != 0 )
-	    moc_err("The declaration of the class \"%s\" contains signals "
+	    tqmoc_err("The declaration of the class \"%s\" contains signals "
 		    "or slots\n\t but no TQ_OBJECT macro.", g->className.data());
     } else {
 	if ( g->superClassName.isEmpty() )
-	    moc_err("The declaration of the class \"%s\" contains the\n"
+	    tqmoc_err("The declaration of the class \"%s\" contains the\n"
 		    "\tTQ_OBJECT macro but does not inherit from any class!\n"
 		    "\tInherit from TQObject or one of its descendants"
 		    " or remove TQ_OBJECT.", g->className.data() );
     }
     if ( templateClass ) {			// don't generate for class
-	moc_err( "Sorry, TQt does not support templates that contain\n"
+	tqmoc_err( "Sorry, TQt does not support templates that contain\n"
 		 "\tsignals, slots or TQ_OBJECT." );
 	return;
     }
@@ -2908,9 +2908,9 @@ void generateClass()		      // generate C++ source code for a class
 	fprintf( out, "#include <%sntqapplication.h>\n\n", (const char*)g->qtPath );
 	fprintf( out, "#include <%sprivate/tqucomextra_p.h>\n", (const char*)g->qtPath );
 	fprintf( out, "#if !defined(Q_MOC_OUTPUT_REVISION) || (Q_MOC_OUTPUT_REVISION != %d)\n", formatRevision );
-	fprintf( out, "#error \"This file was generated using the moc from %s."
+	fprintf( out, "#error \"This file was generated using the tqmoc from %s."
 		 " It\"\n#error \"cannot be used with the include files from"
-		 " this version of TQt.\"\n#error \"(The moc has changed too"
+		 " this version of TQt.\"\n#error \"(TQMoc has changed too"
 		 " much.)\"\n", TQT_VERSION_STR );
 	fprintf( out, "#endif\n\n" );
     } else {
@@ -3540,7 +3540,7 @@ void addEnum()
 	if ( lit.current()->name == tmpEnum->name )
 	{
 	    if ( displayWarnings )
-		moc_err( "Enum %s defined twice.", (const char*)tmpEnum->name );
+		tqmoc_err( "Enum %s defined twice.", (const char*)tmpEnum->name );
 	}
     }
 
@@ -3601,7 +3601,7 @@ void addMember( Member m )
 void checkPropertyName( const char* ident )
 {
     if ( ident[0] == '_' ) {
-	moc_err( "Invalid property name '%s'.", ident );
+	tqmoc_err( "Invalid property name '%s'.", ident );
 	return;
     }
 }

@@ -1003,7 +1003,7 @@ Transformed Graphics Demo | xform-example.html
 Tutorial #2 | tutorial2.html
 User Interface Compiler (uic) | uic.html
 Using menus | menu-example.html
-Using the Meta Object Compiler | moc.html
+Using the Meta Object Compiler | tqmoc.html
 Walkthrough: A Simple Application | simple-application.html
 Walkthrough: How to use the TQt SAX2 classes | xml-sax-walkthrough.html
 Walkthrough: Using SAX2 features with the TQt XML classes | xml-sax-features-walkthrough.html

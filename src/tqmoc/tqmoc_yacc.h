@@ -157,7 +157,7 @@ typedef union YYSTYPE
 {
 
 /* Line 2068 of yacc.c  */
-#line 692 "moc.y"
+#line 692 "tqmoc.y"
 
     char	char_val;
     int		int_val;
@@ -171,7 +171,7 @@ typedef union YYSTYPE
 
 
 /* Line 2068 of yacc.c  */
-#line 175 "moc_yacc.h"
+#line 175 "tqmoc_yacc.h"
 } YYSTYPE;
 # define YYSTYPE_IS_TRIVIAL 1
 # define yystype YYSTYPE /* obsolescent; will be withdrawn */

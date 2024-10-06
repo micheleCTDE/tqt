@@ -51,7 +51,7 @@
 
 #ifndef TQT_NO_TEXTEDIT
 // uncomment below to enable optimization mode - also uncomment the
-// optimDoAutoScroll() private slot since moc ignores #ifdefs..
+// optimDoAutoScroll() private slot since tqmoc ignores #ifdefs..
 #define QT_TEXTEDIT_OPTIMIZATION
 
 class TQPainter;

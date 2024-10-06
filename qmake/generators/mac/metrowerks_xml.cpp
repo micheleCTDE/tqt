@@ -453,7 +453,7 @@ MetrowerksMakefileGenerator::writeMakeParts(TQTextStream &t)
     t << endl;
     file.close();
 
-    if(mocAware()) { 
+    if(tqmocAware()) { 
 	TQString mocs = project->first("MOCS");
 	TQFile mocfile(mocs);
 	if(!mocfile.open(IO_WriteOnly)) {
@@ -558,7 +558,7 @@ MetrowerksMakefileGenerator::init()
 	if(project->first("TEMPLATE") == "lib")
 	    mocfile += project->isActiveConfig("staticlib") ? "_static" : "_shared";
 	project->variables()["MOCS"].append(mocfile + ".mocs");
-	setMocAware(TRUE);
+	setTQMocAware(TRUE);
     }
     if(!project->isEmpty("FORMS")) {
 	TQString uicfile = project->first("TARGET");
