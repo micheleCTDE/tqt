@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include "uic.h"
+#include "tquic.h"
 #include "parser.h"
 #include "domtool.h"
 #include <tqregexp.h>
@@ -49,7 +49,7 @@
 
   \sa createObjectImpl()
  */
-void Uic::createObjectDecl( const TQDomElement& e )
+void TQUic::createObjectDecl( const TQDomElement& e )
 {
     if ( e.tagName() == "vbox" ) {
 	out << "    TQVBoxLayout* " << registerObject(getLayoutName(e) ) << ";" << endl;
@@ -90,7 +90,7 @@ void Uic::createObjectDecl( const TQDomElement& e )
 
 static bool createdCentralWidget = FALSE;
 
-TQString Uic::createObjectImpl( const TQDomElement &e, const TQString& parentClass, const TQString& par, const TQString& layout )
+TQString TQUic::createObjectImpl( const TQDomElement &e, const TQString& parentClass, const TQString& par, const TQString& layout )
 {
     TQString parent( par );
     if ( parent == "this" && isMainWindow ) {
@@ -351,7 +351,7 @@ TQString Uic::createObjectImpl( const TQDomElement &e, const TQString& parentCla
   \sa createObjectDecl()
 */
 
-void Uic::createSpacerDecl( const TQDomElement &e )
+void TQUic::createSpacerDecl( const TQDomElement &e )
 {
     for ( TQDomElement n = e.firstChild().toElement();
 	  !n.isNull(); n = n.nextSibling().toElement() )
@@ -369,7 +369,7 @@ void Uic::createSpacerDecl( const TQDomElement &e )
   application font or palette change handlers in createFormImpl().
 
  */
-void Uic::createExclusiveProperty( const TQDomElement & e, const TQString& exclusiveProp )
+void TQUic::createExclusiveProperty( const TQDomElement & e, const TQString& exclusiveProp )
 {
     TQDomElement n;
     TQString objClass = getClassName( e );
@@ -402,7 +402,7 @@ void Uic::createExclusiveProperty( const TQDomElement & e, const TQString& exclu
   Resource::saveProperty() and DomTool::elementToVariant. If you
   change one, change all.
  */
-TQString Uic::setObjectProperty( const TQString& objClass, const TQString& obj, const TQString &prop, const TQDomElement &e, bool stdset )
+TQString TQUic::setObjectProperty( const TQString& objClass, const TQString& obj, const TQString &prop, const TQDomElement &e, bool stdset )
 {
     TQString v;
     if ( e.tagName() == "rect" ) {
@@ -721,7 +721,7 @@ TQString Uic::setObjectProperty( const TQString& objClass, const TQString& obj, 
 
 /*! Extracts a named object property from \a e.
  */
-TQDomElement Uic::getObjectProperty( const TQDomElement& e, const TQString& name )
+TQDomElement TQUic::getObjectProperty( const TQDomElement& e, const TQString& name )
 {
     TQDomElement n;
     for ( n = e.firstChild().toElement();

@@ -66,7 +66,7 @@ enum DotNET {
 enum customBuildCheck {
     none,
     moc,
-    uic,
+    tquic,
     lexyacc,
     resource
 };

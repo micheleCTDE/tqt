@@ -1,6 +1,6 @@
 TEMPLATE	= app
 CONFIG		+= qt console warn_on release professional
-HEADERS	= uic.h \
+HEADERS	= tquic.h \
 		  ../shared/widgetdatabase.h \
 		  ../shared/domtool.h \
 		  ../shared/parser.h \
@@ -9,7 +9,7 @@ HEADERS	= uic.h \
 #HEADERS +=	  ../shared/ui2uib.h \
 #		  ../shared/uib.h
 
-SOURCES	= main.cpp uic.cpp form.cpp object.cpp \
+SOURCES	= main.cpp tquic.cpp form.cpp object.cpp \
 		   subclassing.cpp embed.cpp\
 		  ../shared/widgetdatabase.cpp  \
 		  ../shared/domtool.cpp \
@@ -23,7 +23,7 @@ include( ../../../src/qt_professional.pri )
 
 TARGET		= tquic
 INCLUDEPATH	+= ../shared
-DEFINES 	+= UIC
+DEFINES 	+= TQUIC
 DESTDIR		= ../../../bin
 
 target.path=$$bins.path

@@ -9,7 +9,7 @@
 
 /****************************************************************************
 **
-** ui.h extension file, included from the uic-generated form implementation.
+** ui.h extension file, included from the tquic-generated form implementation.
 **
 ** The init() function is used in place of a constructor.
 ** The destroy() function is used in place of a destructor.

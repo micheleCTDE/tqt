@@ -358,9 +358,9 @@ void VcprojGenerator::writeSubDirs(TQTextStream &t)
 			if(newDep->target.endsWith(".dll"))
 			    newDep->target = newDep->target.left(newDep->target.length()-3) + "lib";
 
-			// All projects using Forms are dependent on uic.exe
+			// All projects using Forms are dependent on tquic.exe
 			if(!tmp_proj.isEmpty("FORMS"))
-			    newDep->dependencies << "uic.exe";
+			    newDep->dependencies << "tquic.exe";
 
 			// Add all unknown libs to the deps
 			TQStringList where("QMAKE_LIBS");
@@ -970,7 +970,7 @@ void VcprojGenerator::initFormsFiles()
 			   vcProject.FormFiles.flat_files );
     vcProject.FormFiles.Project = this;
     vcProject.FormFiles.Config = &(vcProject.Configuration);
-    vcProject.FormFiles.CustomBuild = uic;
+    vcProject.FormFiles.CustomBuild = tquic;
 }
 
 void VcprojGenerator::initTranslationFiles()

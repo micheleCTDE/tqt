@@ -41,10 +41,10 @@
 #include <tqpalette.h>
 #include <tqvariant.h>
 
-class Uic : public TQt
+class TQUic : public TQt
 {
 public:
-    Uic( const TQString &fn, const char *outputFn, TQTextStream& out,
+    TQUic( const TQString &fn, const char *outputFn, TQTextStream& out,
 	 TQDomDocument doc, bool decl, bool subcl, const TQString &trm,
 	 const TQString& subclname, bool omitForwardDecls );
 

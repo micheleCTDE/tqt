@@ -89,7 +89,7 @@ private:
 };
 
 /*
-  uic uses insertCString(), insertString(), and block();
+  tquic uses insertCString(), insertString(), and block();
   TQWidgetFactory uses readBlock(), asCString(), and asString(). By
   implementing these functions inline, we ensure that the binaries
   don't contain needless code.

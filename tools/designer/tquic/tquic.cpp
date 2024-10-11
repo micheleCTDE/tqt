@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include "uic.h"
+#include "tquic.h"
 #include "parser.h"
 #include "widgetdatabase.h"
 #include "domtool.h"
@@ -44,9 +44,9 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-bool Uic::isMainWindow = FALSE;
+bool TQUic::isMainWindow = FALSE;
 
-TQString Uic::getComment( const TQDomNode& n )
+TQString TQUic::getComment( const TQDomNode& n )
 {
     TQDomNode child = n.firstChild();
     while ( !child.isNull() ) {
@@ -57,22 +57,22 @@ TQString Uic::getComment( const TQDomNode& n )
     return TQString::null;
 }
 
-TQString Uic::mkBool( bool b )
+TQString TQUic::mkBool( bool b )
 {
     return b? "TRUE" : "FALSE";
 }
 
-TQString Uic::mkBool( const TQString& s )
+TQString TQUic::mkBool( const TQString& s )
 {
     return mkBool( s == "true" || s == "1" );
 }
 
-bool Uic::toBool( const TQString& s )
+bool TQUic::toBool( const TQString& s )
 {
     return s == "true" || s.toInt() != 0;
 }
 
-TQString Uic::fixString( const TQString &str, bool encode )
+TQString TQUic::fixString( const TQString &str, bool encode )
 {
     TQString s;
     if ( !encode ) {
@@ -98,7 +98,7 @@ TQString Uic::fixString( const TQString &str, bool encode )
     return "\"" + s + "\"";
 }
 
-TQString Uic::trcall( const TQString& sourceText, const TQString& comment )
+TQString TQUic::trcall( const TQString& sourceText, const TQString& comment )
 {
     if ( sourceText.isEmpty() && comment.isEmpty() )
 	return "TQString::null";
@@ -124,7 +124,7 @@ TQString Uic::trcall( const TQString& sourceText, const TQString& comment )
     }
 }
 
-TQString Uic::mkStdSet( const TQString& prop )
+TQString TQUic::mkStdSet( const TQString& prop )
 {
     return TQString( "set" ) + prop[0].upper() + prop.mid(1);
 }
@@ -132,12 +132,12 @@ TQString Uic::mkStdSet( const TQString& prop )
 
 
 /*!
-  \class Uic uic.h
+  \class TQUic tquic.h
   \brief User Interface Compiler
 
-  The class Uic encapsulates the user interface compiler (uic).
+  The class TQUic encapsulates the user interface compiler (tquic).
  */
-Uic::Uic( const TQString &fn, const char *outputFn, TQTextStream &outStream,
+TQUic::TQUic( const TQString &fn, const char *outputFn, TQTextStream &outStream,
 	  TQDomDocument doc, bool decl, bool subcl, const TQString &trm,
 	  const TQString& subClass, bool omitForwardDecls )
     : out( outStream ), trout( &languageChangeBody ),
@@ -215,7 +215,7 @@ Uic::Uic( const TQString &fn, const char *outputFn, TQTextStream &outStream,
 
 /*! Extracts a pixmap loader function from \a e
  */
-TQString Uic::getPixmapLoaderFunction( const TQDomElement& e )
+TQString TQUic::getPixmapLoaderFunction( const TQDomElement& e )
 {
     TQDomElement n;
     for ( n = e.firstChild().toElement(); !n.isNull(); n = n.nextSibling().toElement() ) {
@@ -228,7 +228,7 @@ TQString Uic::getPixmapLoaderFunction( const TQDomElement& e )
 
 /*! Extracts the forms class name from \a e
  */
-TQString Uic::getFormClassName( const TQDomElement& e )
+TQString TQUic::getFormClassName( const TQDomElement& e )
 {
     TQDomElement n;
     TQString cn;
@@ -246,7 +246,7 @@ TQString Uic::getFormClassName( const TQDomElement& e )
 
 /*! Extracts a class name from \a e.
  */
-TQString Uic::getClassName( const TQDomElement& e )
+TQString TQUic::getClassName( const TQDomElement& e )
 {
     TQString s = e.attribute( "class" );
     if ( s.isEmpty() && e.tagName() == "toolbar" )
@@ -259,7 +259,7 @@ TQString Uic::getClassName( const TQDomElement& e )
 /*! Returns TRUE if database framework code is generated, else FALSE.
 */
 
-bool Uic::isFrameworkCodeGenerated( const TQDomElement& e )
+bool TQUic::isFrameworkCodeGenerated( const TQDomElement& e )
 {
     TQDomElement n = getObjectProperty( e, "frameworkCode" );
     if ( n.attribute("name") == "frameworkCode" &&
@@ -271,7 +271,7 @@ bool Uic::isFrameworkCodeGenerated( const TQDomElement& e )
 /*! Extracts an object name from \a e. It's stored in the 'name'
  property.
  */
-TQString Uic::getObjectName( const TQDomElement& e )
+TQString TQUic::getObjectName( const TQDomElement& e )
 {
     TQDomElement n = getObjectProperty( e, "name" );
     if ( n.firstChild().toElement().tagName() == "cstring" )
@@ -282,7 +282,7 @@ TQString Uic::getObjectName( const TQDomElement& e )
 /*! Extracts an layout name from \a e. It's stored in the 'name'
  property of the preceeding sibling (the first child of a TQLayoutWidget).
  */
-TQString Uic::getLayoutName( const TQDomElement& e )
+TQString TQUic::getLayoutName( const TQDomElement& e )
 {
     TQDomElement p = e.parentNode().toElement();
     TQString name;
@@ -299,7 +299,7 @@ TQString Uic::getLayoutName( const TQDomElement& e )
 }
 
 
-TQString Uic::getDatabaseInfo( const TQDomElement& e, const TQString& tag )
+TQString TQUic::getDatabaseInfo( const TQDomElement& e, const TQString& tag )
 {
     TQDomElement n;
     TQDomElement n1;
@@ -327,7 +327,7 @@ TQString Uic::getDatabaseInfo( const TQDomElement& e, const TQString& tag )
 }
 
 
-void Uic::registerLayouts( const TQDomElement &e )
+void TQUic::registerLayouts( const TQDomElement &e )
 {
     if ( layouts.contains(e.tagName())) {
 	createObjectDecl(e);
@@ -345,7 +345,7 @@ void Uic::registerLayouts( const TQDomElement &e )
 /*!
   Returns include file for class \a className or a null string.
  */
-TQString Uic::getInclude( const TQString& className )
+TQString TQUic::getInclude( const TQString& className )
 {
     int wid = WidgetDatabase::idFromClassName( className );
     if ( wid != -1 )
@@ -354,7 +354,7 @@ TQString Uic::getInclude( const TQString& className )
 }
 
 
-void Uic::createActionDecl( const TQDomElement& e )
+void TQUic::createActionDecl( const TQDomElement& e )
 {
     TQString objClass = e.tagName() == "action" ? "TQAction" : "TQActionGroup";
     TQString objName = getObjectName( e );
@@ -369,13 +369,13 @@ void Uic::createActionDecl( const TQDomElement& e )
     }
 }
 
-void Uic::createToolbarDecl( const TQDomElement &e )
+void TQUic::createToolbarDecl( const TQDomElement &e )
 {
     if ( e.tagName() == "toolbar" )
 	out << "    " << "TQToolBar *" << getObjectName( e ) << ";" << endl;
 }
 
-void Uic::createMenuBarDecl( const TQDomElement &e )
+void TQUic::createMenuBarDecl( const TQDomElement &e )
 {
     if ( e.tagName() == "item" ) {
 	out << "    " << "TQPopupMenu *" << e.attribute( "name" ) << ";" << endl;
@@ -383,7 +383,7 @@ void Uic::createMenuBarDecl( const TQDomElement &e )
     }
 }
 
-void Uic::createPopupMenuDecl( const TQDomElement &e )
+void TQUic::createPopupMenuDecl( const TQDomElement &e )
 {
     for ( TQDomElement n = e.firstChild().toElement(); !n.isNull(); n = n.nextSibling().toElement() ) {
 	if ( n.tagName() == "action" || n.tagName() == "actiongroup" ) {
@@ -397,7 +397,7 @@ void Uic::createPopupMenuDecl( const TQDomElement &e )
     }
 }
 
-void Uic::createActionImpl( const TQDomElement &n, const TQString &parent )
+void TQUic::createActionImpl( const TQDomElement &n, const TQString &parent )
 {
     for ( TQDomElement ae = n; !ae.isNull(); ae = ae.nextSibling().toElement() ) {
 	TQString objName = registerObject( getObjectName( ae ) );
@@ -470,7 +470,7 @@ TQString get_dock( const TQString &d )
     return "";
 }
 
-void Uic::createToolbarImpl( const TQDomElement &n, const TQString &parentClass, const TQString &parent )
+void TQUic::createToolbarImpl( const TQDomElement &n, const TQString &parentClass, const TQString &parent )
 {
     TQDomNodeList nl = n.elementsByTagName( "toolbar" );
     for ( int i = 0; i < (int) nl.length(); i++ ) {
@@ -498,7 +498,7 @@ void Uic::createToolbarImpl( const TQDomElement &n, const TQString &parentClass,
     }
 }
 
-void Uic::createMenuBarImpl( const TQDomElement &n, const TQString &parentClass, const TQString &parent )
+void TQUic::createMenuBarImpl( const TQDomElement &n, const TQString &parentClass, const TQString &parent )
 {
     TQString objName = getObjectName( n );
     out << indent << objName << " = new TQMenuBar( this, \"" << objName << "\" );" << endl;
@@ -525,7 +525,7 @@ void Uic::createMenuBarImpl( const TQDomElement &n, const TQString &parentClass,
     }
 }
 
-void Uic::createPopupMenuImpl( const TQDomElement &e, const TQString &parentClass, const TQString &parent )
+void TQUic::createPopupMenuImpl( const TQDomElement &e, const TQString &parentClass, const TQString &parent )
 {
     int i = 0;
     for ( TQDomElement n = e.firstChild().toElement(); !n.isNull(); n = n.nextSibling().toElement() ) {
@@ -555,7 +555,7 @@ void Uic::createPopupMenuImpl( const TQDomElement &e, const TQString &parentClas
   Creates implementation of an listbox item tag.
 */
 
-TQString Uic::createListBoxItemImpl( const TQDomElement &e, const TQString &parent,
+TQString TQUic::createListBoxItemImpl( const TQDomElement &e, const TQString &parent,
 				    TQString *value )
 {
     TQDomElement n = e.firstChild().toElement();
@@ -594,7 +594,7 @@ TQString Uic::createListBoxItemImpl( const TQDomElement &e, const TQString &pare
   Creates implementation of an iconview item tag.
 */
 
-TQString Uic::createIconViewItemImpl( const TQDomElement &e, const TQString &parent )
+TQString TQUic::createIconViewItemImpl( const TQDomElement &e, const TQString &parent )
 {
     TQDomElement n = e.firstChild().toElement();
     TQString txt;
@@ -628,7 +628,7 @@ TQString Uic::createIconViewItemImpl( const TQDomElement &e, const TQString &par
   Creates implementation of an listview item tag.
 */
 
-TQString Uic::createListViewItemImpl( const TQDomElement &e, const TQString &parent,
+TQString TQUic::createListViewItemImpl( const TQDomElement &e, const TQString &parent,
 				     const TQString &parentItem )
 {
     TQString s;
@@ -693,7 +693,7 @@ TQString Uic::createListViewItemImpl( const TQDomElement &e, const TQString &par
   Creates implementation of an listview column tag.
 */
 
-TQString Uic::createListViewColumnImpl( const TQDomElement &e, const TQString &parent,
+TQString TQUic::createListViewColumnImpl( const TQDomElement &e, const TQString &parent,
 				       TQString *value )
 {
     TQDomElement n = e.firstChild().toElement();
@@ -736,7 +736,7 @@ TQString Uic::createListViewColumnImpl( const TQDomElement &e, const TQString &p
     return s;
 }
 
-TQString Uic::createTableRowColumnImpl( const TQDomElement &e, const TQString &parent,
+TQString TQUic::createTableRowColumnImpl( const TQDomElement &e, const TQString &parent,
 				       TQString *value )
 {
     TQString objClass = getClassName( e.parentNode().toElement() );
@@ -805,7 +805,7 @@ TQString Uic::createTableRowColumnImpl( const TQDomElement &e, const TQString &p
 /*!
   Creates the implementation of a layout tag. Called from createObjectImpl().
  */
-TQString Uic::createLayoutImpl( const TQDomElement &e, const TQString& parentClass, const TQString& parent, const TQString& layout )
+TQString TQUic::createLayoutImpl( const TQDomElement &e, const TQString& parentClass, const TQString& parent, const TQString& layout )
 {
     TQDomElement n;
     TQString objClass, objName;
@@ -902,7 +902,7 @@ TQString Uic::createLayoutImpl( const TQDomElement &e, const TQString& parentCla
 
 
 
-TQString Uic::createSpacerImpl( const TQDomElement &e, const TQString& /*parentClass*/, const TQString& /*parent*/, const TQString& /*layout*/)
+TQString TQUic::createSpacerImpl( const TQDomElement &e, const TQString& /*parentClass*/, const TQString& /*parent*/, const TQString& /*layout*/)
 {
     TQDomElement n;
     TQString objClass, objName;
@@ -941,7 +941,7 @@ static const char* const ColorRole[] = {
 /*!
   Creates a colorgroup with name \a name from the color group \a cg
  */
-void Uic::createColorGroupImpl( const TQString& name, const TQDomElement& e )
+void TQUic::createColorGroupImpl( const TQString& name, const TQDomElement& e )
 {
     TQColorGroup cg;
     int r = -1;
@@ -977,7 +977,7 @@ void Uic::createColorGroupImpl( const TQString& name, const TQDomElement& e )
   Auxiliary function to load a color group. The colorgroup must not
   contain pixmaps.
  */
-TQColorGroup Uic::loadColorGroup( const TQDomElement &e )
+TQColorGroup TQUic::loadColorGroup( const TQDomElement &e )
 {
     TQColorGroup cg;
     int r = -1;
@@ -997,7 +997,7 @@ TQColorGroup Uic::loadColorGroup( const TQDomElement &e )
   the database \a connection and \a table.
 */
 
-bool Uic::isWidgetInTable( const TQDomElement& e, const TQString& connection, const TQString& table )
+bool TQUic::isWidgetInTable( const TQDomElement& e, const TQString& connection, const TQString& table )
 {
     TQString conn = getDatabaseInfo( e, "connection" );
     TQString tab = getDatabaseInfo( e, "table" );
@@ -1010,7 +1010,7 @@ bool Uic::isWidgetInTable( const TQDomElement& e, const TQString& connection, co
   Registers all database connections, cursors and forms.
 */
 
-void Uic::registerDatabases( const TQDomElement& e )
+void TQUic::registerDatabases( const TQDomElement& e )
 {
     TQDomElement n;
     TQDomNodeList nl;
@@ -1040,7 +1040,7 @@ void Uic::registerDatabases( const TQDomElement& e )
 
   \sa registeredName(), isObjectRegistered()
  */
-TQString Uic::registerObject( const TQString& name )
+TQString TQUic::registerObject( const TQString& name )
 {
     if ( objectNames.isEmpty() ) {
 	// some temporary variables we need
@@ -1074,7 +1074,7 @@ TQString Uic::registerObject( const TQString& name )
 
   \sa registerObject(), isObjectRegistered()
  */
-TQString Uic::registeredName( const TQString& name )
+TQString TQUic::registeredName( const TQString& name )
 {
     if ( !objectMapper.contains( name ) )
 	return name;
@@ -1084,7 +1084,7 @@ TQString Uic::registeredName( const TQString& name )
 /*!
   Returns whether the object \a name was registered yet or not.
  */
-bool Uic::isObjectRegistered( const TQString& name )
+bool TQUic::isObjectRegistered( const TQString& name )
 {
     return objectMapper.contains( name );
 }
@@ -1093,7 +1093,7 @@ bool Uic::isObjectRegistered( const TQString& name )
 /*!
   Unifies the entries in stringlist \a list. Should really be a TQStringList feature.
  */
-TQStringList Uic::unique( const TQStringList& list )
+TQStringList TQUic::unique( const TQStringList& list )
 {
     if ( list.isEmpty() )
 	return list;
@@ -1111,7 +1111,7 @@ TQStringList Uic::unique( const TQStringList& list )
 /*!
   Creates an instance of class \a objClass, with parent \a parent and name \a objName
  */
-TQString Uic::createObjectInstance( const TQString& objClass, const TQString& parent, const TQString& objName )
+TQString TQUic::createObjectInstance( const TQString& objClass, const TQString& parent, const TQString& objName )
 {
 
     if (( objClass.mid( 1 ) == "ComboBox" ) || ( objClass.mid( 2 ) == "ComboBox" )) {
@@ -1120,7 +1120,7 @@ TQString Uic::createObjectInstance( const TQString& objClass, const TQString& pa
     return objClass + "( " + parent + ", \"" + objName + "\" )";
 }
 
-bool Uic::isLayout( const TQString& name ) const
+bool TQUic::isLayout( const TQString& name ) const
 {
     return layoutObjects.contains( name );
 }

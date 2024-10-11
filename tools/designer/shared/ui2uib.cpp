@@ -126,7 +126,7 @@
 	specified.
 
     6.  Some of the information stored in a .ui file is useful only
-	by uic, not to TQLayoutFactory. That information is, for now,
+	by tquic, not to TQLayoutFactory. That information is, for now,
 	not taken along in the .uib file. Likewise, needless
 	TQLayoutWidget objects are not taken along.
 

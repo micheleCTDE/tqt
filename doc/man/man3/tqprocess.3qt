@@ -149,7 +149,7 @@ As an example, suppose we want to start the \fCuic\fR command (a TQt command lin
 .PP
 .nf
 .br
-    uic -tr i18n small_dialog.ui
+    tquic -tr i18n small_dialog.ui
 .br
 .fi
 .PP
@@ -169,7 +169,7 @@ A code snippet for this with the TQProcess class might look like this:
 .PP
 .nf
 .br
-        proc->addArgument( "uic" );
+        proc->addArgument( "tquic" );
 .br
         proc->addArgument( "-tr" );
 .br

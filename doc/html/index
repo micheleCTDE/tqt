@@ -7806,7 +7806,7 @@
 "Trademarks" trademarks.html
 "Transformed Graphics Demo" xform-example.html
 "Tutorial #2" tutorial2.html
-"User Interface Compiler (uic)" uic.html
+"User Interface Compiler (tquic)" tquic.html
 "Using menus" menu-example.html
 "Using the Meta Object Compiler" tqmoc.html
 "Walkthrough: A Simple Application" simple-application.html

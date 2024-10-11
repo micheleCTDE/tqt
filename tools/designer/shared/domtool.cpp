@@ -47,7 +47,7 @@
   \brief Tools for the dom
 
   A collection of static functions used by Resource (part of the
-  designer) and Uic.
+  designer) and TQUic.
 
 */
 

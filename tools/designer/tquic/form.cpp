@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include "uic.h"
+#include "tquic.h"
 #include "parser.h"
 #include "widgetdatabase.h"
 #include "domtool.h"
@@ -123,7 +123,7 @@ TQCString combinePath( const char *infile, const char *outfile )
 
   \sa createFormImpl(), createObjectDecl()
 */
-void Uic::createFormDecl( const TQDomElement &e )
+void TQUic::createFormDecl( const TQDomElement &e )
 {
     TQDomElement n;
     TQDomNodeList nl;
@@ -296,7 +296,7 @@ void Uic::createFormDecl( const TQDomElement &e )
 		forwardDecl += s;
 	    if ( (s.mid( 2 ) == "ListBox") || (s.mid( 2 ) == "ListView") || (s.mid( 2 ) == "IconView") )
 		forwardDecl += "TQ" + s.mid( 2 ) + "Item";
-	    if ( s == "TQDataTable" ) { // other convenience classes which are used in TQDataTable signals, and thus should be forward-declared by uic for us
+	    if ( s == "TQDataTable" ) { // other convenience classes which are used in TQDataTable signals, and thus should be forward-declared by tquic for us
 		forwardDecl += "TQSqlRecord";
 	    }
 	}
@@ -624,7 +624,7 @@ void Uic::createFormDecl( const TQDomElement &e )
     out << "#endif // " << protector << endl;
 }
 
-void Uic::writeFunctionsDecl( const TQStringList &fuLst, const TQStringList &typLst, const TQStringList &specLst )
+void TQUic::writeFunctionsDecl( const TQStringList &fuLst, const TQStringList &typLst, const TQStringList &specLst )
 {
     TQValueListConstIterator<TQString> it, it2, it3;
     for ( it = fuLst.begin(), it2 = typLst.begin(), it3 = specLst.begin();
@@ -656,7 +656,7 @@ void Uic::writeFunctionsDecl( const TQStringList &fuLst, const TQStringList &typ
 
   \sa createFormDecl(), createObjectImpl()
  */
-void Uic::createFormImpl( const TQDomElement &e )
+void TQUic::createFormImpl( const TQDomElement &e )
 {
     TQDomElement n;
     TQDomNodeList nl;
@@ -897,7 +897,7 @@ void Uic::createFormImpl( const TQDomElement &e )
 			TQByteArray baunzip = unzipXPM( data, length );
 			length = baunzip.size();
 			// shouldn't we test the initial 'length' against the
-			// resulting 'length' to catch corrupt UIC files?
+			// resulting 'length' to catch corrupt TQUIC files?
 			int a = 0;
 			int column = 0;
 			bool inQuote = FALSE;
@@ -1435,7 +1435,7 @@ void Uic::createFormImpl( const TQDomElement &e )
   Traverses recursively over all children.
  */
 
-void Uic::createFormImpl( const TQDomElement& e, const TQString& form, const TQString& connection, const TQString& table )
+void TQUic::createFormImpl( const TQDomElement& e, const TQString& form, const TQString& connection, const TQString& table )
 {
     if ( e.tagName() == "widget" &&
 	 e.attribute( "class" ) != "TQDataTable" ) {

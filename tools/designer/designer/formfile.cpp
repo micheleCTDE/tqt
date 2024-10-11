@@ -509,7 +509,7 @@ TQString FormFile::codeExtension() const
 TQString FormFile::codeComment() const
 {
     return TQString( "/****************************************************************************\n"
-    "** ui.h extension file, included from the uic-generated form implementation.\n"
+    "** ui.h extension file, included from the tquic-generated form implementation.\n"
     "**\n"
     "** If you want to add, delete, or rename functions or slots, use\n"
     "** TQt Designer to update this file, preserving your code.\n"

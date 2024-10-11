@@ -1834,7 +1834,7 @@ bool FormWindow::checkCustomWidgets()
 			  "but are not known to TQt Designer:\n" ).arg( name() );
 	for ( TQStringList::Iterator sit = missingCustomWidgets.begin(); sit != missingCustomWidgets.end(); ++sit )
 	    txt += "   " + *sit + "\n";
-	txt += "If you save this form and generate code for it using uic, \n"
+	txt += "If you save this form and generate code for it using tquic, \n"
 	       "the generated code will not compile.\n"
 	       "Do you want to save this form now?";
 	if ( TQMessageBox::information( mainWindow(), tr( "Save Form" ), txt ) == 1 )

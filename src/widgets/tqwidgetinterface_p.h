@@ -91,7 +91,7 @@ public:
     virtual TQIconSet iconSet( const TQString &widget ) const = 0;
 
     /*! In the implementation return the include file which is needed
-      for the widget \a widget in the generated code which uic
+      for the widget \a widget in the generated code which tquic
       generates. */
     virtual TQString includeFile( const TQString &widget ) const = 0;
 

@@ -2,7 +2,7 @@
 ** Form implementation generated from reading ui file 'creditformbase.ui'
 **
 ** Created: Fri Aug 10 09:48:16 2001
-**      by:  The User Interface Compiler (uic)
+**      by:  The User Interface Compiler (tquic)
 **
 ** WARNING! All changes made in this file will be lost!
 ****************************************************************************/

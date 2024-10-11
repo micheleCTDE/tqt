@@ -2219,7 +2219,7 @@ TQWidget *Resource::createSpacer( const TQDomElement &e, TQWidget *parent, TQLay
 }
 
 /*!
-  Attention: this function has to be in sync with Uic::setObjectProperty(). If you change one, change both.
+  Attention: this function has to be in sync with TQUic::setObjectProperty(). If you change one, change both.
 */
 void Resource::setObjectProperty( TQObject* obj, const TQString &prop, const TQDomElement &e )
 {

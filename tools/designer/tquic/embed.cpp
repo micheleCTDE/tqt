@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include "uic.h"
+#include "tquic.h"
 #include <tqfile.h>
 #include <tqimage.h>
 #include <tqstringlist.h>
@@ -117,7 +117,7 @@ static void embedData( TQTextStream& out, const TQRgb* input, int n )
     out << dec; // back to decimal mode
 }
 
-void Uic::embed( TQTextStream& out, const char* project, const TQStringList& images )
+void TQUic::embed( TQTextStream& out, const char* project, const TQStringList& images )
 {
 
     TQString cProject = convertToCIdentifier( project );
@@ -148,7 +148,7 @@ void Uic::embed( TQTextStream& out, const char* project, const TQStringList& ima
     for ( it = images.begin(); it != images.end(); ++it ) {
 	TQImage img;
 	if ( !img.load( *it ) ) {
-	    fprintf( stderr, "uic: cannot load image file %s\n", (*it).latin1() );
+	    fprintf( stderr, "tquic: cannot load image file %s\n", (*it).latin1() );
 	    continue;
 	}
 	EmbedImage *e = new EmbedImage;

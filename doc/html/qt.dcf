@@ -9796,8 +9796,8 @@
 <section ref="tutorial2.html" title="Tutorial #2">
     <keyword ref="tutorial2.html">Tutorial #2</keyword>
 </section>
-<section ref="uic.html" title="User Interface Compiler (uic)">
-    <keyword ref="uic.html">User Interface Compiler (uic)</keyword>
+<section ref="tquic.html" title="User Interface Compiler (tquic)">
+    <keyword ref="tquic.html">User Interface Compiler (tquic)</keyword>
 </section>
 <section ref="menu-example.html" title="Using menus">
     <keyword ref="menu-example.html">Using menus</keyword>

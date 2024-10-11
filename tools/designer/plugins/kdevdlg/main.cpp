@@ -89,7 +89,7 @@ TQStringList KDevDlgFilter::import( const TQString &, const TQString& filename )
 {
     TQFile file( filename );
     if ( !file.open( IO_ReadOnly ) )
-	tqWarning( "uic: Could not open file '%s' ", filename.latin1() );
+	tqWarning( "tquic: Could not open file '%s' ", filename.latin1() );
     TQTextStream in;
     in.setDevice( &file );
 

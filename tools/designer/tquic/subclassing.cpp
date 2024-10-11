@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include "uic.h"
+#include "tquic.h"
 #include "parser.h"
 #include "widgetdatabase.h"
 #include "domtool.h"
@@ -50,7 +50,7 @@
 
   \sa createSubImpl()
  */
-void Uic::createSubDecl( const TQDomElement &e, const TQString& subClass )
+void TQUic::createSubDecl( const TQDomElement &e, const TQString& subClass )
 {
     TQDomElement n;
     TQDomNodeList nl;
@@ -177,7 +177,7 @@ void Uic::createSubDecl( const TQDomElement &e, const TQString& subClass )
     out << "};" << endl;
 }
 
-void Uic::writeFunctionsSubDecl( const TQStringList &fuLst, const TQStringList &typLst, const TQStringList &specLst )
+void TQUic::writeFunctionsSubDecl( const TQStringList &fuLst, const TQStringList &typLst, const TQStringList &specLst )
 {
     TQValueListConstIterator<TQString> it, it2, it3;
     for ( it = fuLst.begin(), it2 = typLst.begin(), it3 = specLst.begin();
@@ -198,7 +198,7 @@ void Uic::writeFunctionsSubDecl( const TQStringList &fuLst, const TQStringList &
 
   \sa createSubDecl()
  */
-void Uic::createSubImpl( const TQDomElement &e, const TQString& subClass )
+void TQUic::createSubImpl( const TQDomElement &e, const TQString& subClass )
 {
     TQDomElement n;
     TQDomNodeList nl;
@@ -329,7 +329,7 @@ void Uic::createSubImpl( const TQDomElement &e, const TQString& subClass )
 	writeFunctionsSubImpl( privateSlots, privateSlotTypes, privateSlotSpecifier, subClass, "private slot" );
 }
 
-void Uic::writeFunctionsSubImpl( const TQStringList &fuLst, const TQStringList &typLst, const TQStringList &specLst,
+void TQUic::writeFunctionsSubImpl( const TQStringList &fuLst, const TQStringList &typLst, const TQStringList &specLst,
 				 const TQString &subClass, const TQString &descr )
 {
     TQValueListConstIterator<TQString> it, it2, it3;

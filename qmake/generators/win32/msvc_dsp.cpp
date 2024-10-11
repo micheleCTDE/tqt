@@ -365,7 +365,7 @@ DspMakefileGenerator::writeDspParts(TQTextStream &t)
 		    list.sort();
 		TQStringList::Iterator it;
 
-		// dump the image list to a file UIC can read.
+		// dump the image list to a file TQUIC can read.
 		TQFile f( "images.tmp" );
 		f.open( IO_WriteOnly );
 		TQTextStream ts( &f );
@@ -464,7 +464,7 @@ DspMakefileGenerator::writeDspParts(TQTextStream &t)
 
 		    t << "USERDEP_" << base << "=\"$(TQTDIR)\\bin\\tqmoc.exe\" \"$(TQTDIR)\\bin\\tquic.exe\"" << endl << endl;
 
-		    TQString build = "\n\n# Begin Custom Build - Uic'ing " + base + "...\n"
+		    TQString build = "\n\n# Begin Custom Build - TQUic'ing " + base + "...\n"
 			"InputPath=.\\" + base + "\n\n" "BuildCmds= \\\n\t" + uicpath + base +
 				    " -o " + uiHeadersDir + fname + ".h \\\n" "\t" + uicpath  + base +
 				    " -i " + fname + ".h -o " + uiSourcesDir + fname + ".cpp \\\n"

@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include "uic.h"
+#include "tquic.h"
 #include "domtool.h"
 #if defined(UIB)
 #include "ui2uib.h"
@@ -197,7 +197,7 @@ int main( int argc, char * argv[] )
     if ( argc < 2 || error || (!fileName && !imagecollection ) ) {
 	fprintf( stderr, "TQt user interface compiler.\n" );
 	if ( error )
-	    fprintf( stderr, "uic: %s\n", error );
+	    fprintf( stderr, "tquic: %s\n", error );
 
 	fprintf( stderr, "Usage: %s  [options] [mode] <uifile>\n\n"
 		 "Generate declaration:\n"
@@ -230,7 +230,7 @@ int main( int argc, char * argv[] )
 		 "\t-nounload       Don't unload plugins after processing\n"
 		 "\t-tr func        Use func() instead of tr() for i18n\n"
 		 "\t-L path         Additional plugin search path\n"
-		 "\t-version        Display version of uic\n"
+		 "\t-version        Display version of tquic\n"
 		 "\t-help           Display this information\n"
 		 , argv[0], argv[0], argv[0], argv[0], argv[0], argv[0], argv[0]
 #if defined(UIB)
@@ -265,7 +265,7 @@ int main( int argc, char * argv[] )
     if ( !outputFile.isEmpty() ) {
 	fileOut.setName( outputFile );
 	if (!fileOut.open( IO_WriteOnly ) ) {
-	    tqWarning( "uic: Could not open output file '%s'", outputFile.data() );
+	    tqWarning( "tquic: Could not open output file '%s'", outputFile.data() );
 	    return 1;
 	}
     } else {
@@ -275,7 +275,7 @@ int main( int argc, char * argv[] )
 
     if ( imagecollection ) {
 	out.setEncoding( TQTextStream::Latin1 );
-	Uic::embed( out, projectName, images );
+	TQUic::embed( out, projectName, images );
 	return 0;
     }
 
@@ -283,7 +283,7 @@ int main( int argc, char * argv[] )
 
     TQFile file( fileName );
     if ( !file.open( IO_ReadOnly ) ) {
-	tqWarning( "uic: Could not open file '%s'", fileName );
+	tqWarning( "tquic: Could not open file '%s'", fileName );
 	return 1;
     }
 
@@ -291,13 +291,13 @@ int main( int argc, char * argv[] )
     TQString errMsg;
     int errLine;
     if ( !doc.setContent( &file, &errMsg, &errLine ) ) {
-	tqWarning( TQString("uic: Failed to parse %s: ") + errMsg + TQString (" in line %d"), fileName, errLine );
+	tqWarning( TQString("tquic: Failed to parse %s: ") + errMsg + TQString (" in line %d"), fileName, errLine );
 	return 1;
     }
 
     TQDomElement e = doc.firstChild().toElement();
     if ( e.hasAttribute("version") && e.attribute("version").toDouble() > 3.3 ) {
-	tqWarning( TQString("uic: File generated with too recent version of TQt Designer (%s vs. %s)"),
+	tqWarning( TQString("tquic: File generated with too recent version of TQt Designer (%s vs. %s)"),
 		  e.attribute("version").latin1(), TQT_VERSION_STR );
 	return 1;
     }
@@ -343,14 +343,14 @@ int main( int argc, char * argv[] )
 	out << "#include \"" << headerFile << "\"" << endl << endl;
     }
 
-    Uic( fileName, outputFile, out, doc, !impl, subcl, trmacro, className, nofwd );
+    TQUic( fileName, outputFile, out, doc, !impl, subcl, trmacro, className, nofwd );
 
     if ( !protector.isEmpty() ) {
 	out << endl;
 	out << "#endif // " << protector << endl;
     }
     if ( fileOut.status() != IO_Ok ) {
-	tqWarning( "uic: Error writing to file" );
+	tqWarning( "tquic: Error writing to file" );
 	if ( !outputFile.isEmpty() )
 	    remove( outputFile );
     }
