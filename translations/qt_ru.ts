@@ -1751,7 +1751,7 @@ to
     </message>
     <message>
         <source>disabled feature used</source>
-        <translation>использовались отключенные возможности</translation>
+        <translation>использовались отключённые возможности</translation>
     </message>
     <message>
         <source>bad char class syntax</source>
