@@ -43,12 +43,12 @@
 #ifndef TQT_NO_SIZEGRIP
 
 #include "tqpainter.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 
 #if defined(TQ_WS_X11)
 #include "tqt_x11_p.h"
-extern Atom qt_sizegrip;			// defined in qapplication_x11.cpp
+extern Atom qt_sizegrip;			// defined in tqapplication_x11.cpp
 #elif defined (TQ_WS_WIN )
 #include "tqobjectlist.h"
 #include "qt_windows.h"

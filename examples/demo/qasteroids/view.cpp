@@ -6,7 +6,7 @@
 
 #include <stdlib.h>
 #include <math.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqkeycode.h>
 #include <tqaccel.h>
 #include <tqmessagebox.h>

@@ -53,7 +53,7 @@ output of the command.
 #include &lt;<a href="tqvbox-h.html">tqvbox.h</a>&gt;
 #include &lt;<a href="tqtextview-h.html">tqtextview.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 
 #include &lt;stdlib.h&gt;
@@ -82,7 +82,7 @@ private:
     output = new <a href="tqtextview.html">TQTextView</a>( this );
     quitButton = new <a href="tqpushbutton.html">TQPushButton</a>( <a href="tqobject.html#tr">tr</a>("Quit"), this );
     <a href="tqobject.html#connect">connect</a>( quitButton, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()),
-            tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+            tqApp, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
     <a href="tqwidget.html#resize">resize</a>( 500, 500 );
 
     // TQProcess related code
@@ -125,11 +125,11 @@ void <a name="f206"></a>UicManager::scrollToTop()
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
     UicManager manager;
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;manager );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;manager );
     manager.<a href="tqwidget.html#show">show</a>();
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 
 #include "process.moc"

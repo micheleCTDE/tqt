@@ -44,7 +44,7 @@
 #include <tqpushbutton.h>
 #include <tqlayout.h>
 #include <tqtoolbutton.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqaction.h>
 #include <tqmetaobject.h>
 

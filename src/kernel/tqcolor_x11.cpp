@@ -42,8 +42,8 @@
 #include "tqcolor_p.h"
 #include "string.h"
 #include "tqpaintdevice.h"
-#include "ntqapplication.h"
-#include "qapplication_p.h"
+#include "tqapplication.h"
+#include "tqapplication_p.h"
 #include "tqt_x11_p.h"
 
 // NOT REVISED

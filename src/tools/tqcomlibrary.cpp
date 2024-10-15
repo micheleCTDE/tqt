@@ -39,7 +39,7 @@
 #include "tqcomlibrary_p.h"
 
 #ifndef TQT_NO_COMPONENT
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqsettings.h>
 #include <tqfileinfo.h>
 #include <tqdatetime.h>

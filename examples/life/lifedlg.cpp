@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "lifedlg.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpushbutton.h>
 #include <tqlabel.h>
 #include <tqslider.h>

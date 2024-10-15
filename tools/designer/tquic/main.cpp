@@ -36,7 +36,7 @@
 #if defined(UIB)
 #include "ui2uib.h"
 #endif
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqfile.h>
 #include <tqstringlist.h>
 #include <tqdatetime.h>

@@ -41,7 +41,7 @@
 #include "tqlayout.h"
 
 #ifndef TQT_NO_LAYOUT
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqlayoutengine_p.h"
 #include "tqmenubar.h"
 #include "tqtoolbar.h"

@@ -34,7 +34,7 @@
 #include "widgetdatabase.h"
 #include "../interfaces/widgetinterface.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #define NO_STATIC_COLORS
 #include <globaldefs.h>
 #include <tqstrlist.h>

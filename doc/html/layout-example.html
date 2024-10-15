@@ -46,7 +46,7 @@ classes, <a href="tqgridlayout.html">TQGridLayout</a>, <a href="tqboxlayout.html
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqcolor-h.html">tqcolor.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
@@ -75,7 +75,7 @@ public:
 <a name="x540"></a>    menubar-&gt;<a href="tqmenubar.html#setSeparator">setSeparator</a>( TQMenuBar::InWindowsStyle );
     <a href="tqpopupmenu.html">TQPopupMenu</a>* popup;
     popup = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
-    popup-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Quit", tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    popup-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Quit", tqApp, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
     menubar-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;File", popup );
 
     // ...and tell the layout about it.
@@ -187,14 +187,14 @@ ExampleWidget::~ExampleWidget()
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     ExampleWidget f;
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>(&amp;f);
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>(&amp;f);
     f.<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Layouts");
     f.<a href="tqwidget.html#show">show</a>();
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

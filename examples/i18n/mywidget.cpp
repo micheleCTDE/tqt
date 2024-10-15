@@ -19,7 +19,7 @@
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <tqstatusbar.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 #include "mywidget.h"
 

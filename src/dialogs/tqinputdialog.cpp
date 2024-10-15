@@ -50,7 +50,7 @@
 #include "tqcombobox.h"
 #include "tqwidgetstack.h"
 #include "tqvalidator.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 class TQInputDialogPrivate
 {

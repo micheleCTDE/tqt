@@ -40,7 +40,7 @@
 
 #include "tqworkspace.h"
 #ifndef TQT_NO_WORKSPACE
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "../widgets/tqtitlebar_p.h"
 #include "tqobjectlist.h"
 #include "tqlayout.h"

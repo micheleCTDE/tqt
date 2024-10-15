@@ -42,7 +42,7 @@
 #ifndef TQT_NO_MENUDATA
 #include "tqpopupmenu.h"
 #include "tqmenubar.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqguardedptr.h"
 
 class TQMenuItemData {

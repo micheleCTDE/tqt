@@ -75,7 +75,7 @@
 #include "drivers/ibase/tqsql_ibase.h"
 #endif
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqsqlresult.h"
 #include "tqsqldriver.h"
 #include "tqsqldriverinterface_p.h"

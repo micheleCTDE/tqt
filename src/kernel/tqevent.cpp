@@ -40,7 +40,7 @@
 
 #include "tqevent.h"
 #include "tqcursor.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 
 /*!

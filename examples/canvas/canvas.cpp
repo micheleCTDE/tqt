@@ -3,7 +3,7 @@
 #include <tqstatusbar.h>
 #include <tqmessagebox.h>
 #include <tqmenubar.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpainter.h>
 #include <tqprinter.h>
 #include <tqlabel.h>

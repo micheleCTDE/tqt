@@ -70,7 +70,7 @@ seconds or milliseconds, and is thus Year 2000 Compliant.
 
 This applies to the above four classes and also to \l TQFileDialog
 (which can sort files by time/date), \l TQFileInfo (which operates on
-file times/dates) and \l QApplication (which does various internal
+file times/dates) and \l TQApplication (which does various internal
 housekeeping tasks).
 
 The conversion to <tt>year/month/date</tt> format in TQDate (and

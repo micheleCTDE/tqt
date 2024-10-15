@@ -44,7 +44,7 @@
 #include "pixmapcollection.h"
 #include "project.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqimage.h>
 #include <tqpainter.h>
 #include <tqlabel.h>

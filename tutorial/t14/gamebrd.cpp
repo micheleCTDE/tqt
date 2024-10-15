@@ -7,7 +7,7 @@
 #include "gamebrd.h"
 
 #include <tqfont.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqlabel.h>
 #include <tqaccel.h>
 #include <tqpushbutton.h>

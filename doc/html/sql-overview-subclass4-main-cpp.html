@@ -90,14 +90,14 @@ TQVariant InvoiceItemCursor::<a href="tqsqlcursor.html#calculateField">calculate
 
 int main( int argc, char *argv[] )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
 
     if ( createConnections() ) {
         InvoiceItemCursor invoiceItemCursor;
 
         <a href="tqdatatable.html">TQDataTable</a> *invoiceItemTable = new <a href="tqdatatable.html">TQDataTable</a>( &amp;invoiceItemCursor );
 
-        app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( invoiceItemTable );
+        app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( invoiceItemTable );
 
         invoiceItemTable-&gt;<a href="tqdatatable.html#addColumn">addColumn</a>( "productname", "Product" );
         invoiceItemTable-&gt;<a href="tqdatatable.html#addColumn">addColumn</a>( "price",       "Price" );
@@ -108,7 +108,7 @@ int main( int argc, char *argv[] )
         invoiceItemTable-&gt;<a href="tqdatatable.html#refresh">refresh</a>();
         invoiceItemTable-&gt;<a href="tqwidget.html#show">show</a>();
 
-        return app.<a href="ntqapplication.html#exec">exec</a>();
+        return app.<a href="tqapplication.html#exec">exec</a>();
     }
 
     return 1;

@@ -47,7 +47,7 @@ typedef pthread_mutex_t Q_MUTEX_T;
 #include <private/tqmutex_p.h>
 #include <private/tqmutexpool_p.h>
 #include <tqthreadstorage.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 #include <errno.h>
 #include <sched.h>

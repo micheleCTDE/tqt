@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "tictac.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpainter.h>
 #include <tqdrawutil.h>
 #include <tqcombobox.h>

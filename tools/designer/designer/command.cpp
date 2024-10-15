@@ -49,7 +49,7 @@
 #include <tqfeatures.h>
 #include <tqwidget.h>
 #include <tqmetaobject.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqlayout.h>
 #include <tqmessagebox.h>
 #include <tqlistbox.h>

@@ -37,7 +37,7 @@ body { background: #ffffff; color: black; }
 **
 ****************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqlcdnumber-h.html">tqlcdnumber.h</a>&gt;
 #include &lt;<a href="tqfont-h.html">tqfont.h</a>&gt;
@@ -60,7 +60,7 @@ public:
     <a href="tqpushbutton.html">TQPushButton</a> *quit = new <a href="tqpushbutton.html">TQPushButton</a>( "&amp;Quit", this, "quit" );
     quit-&gt;<a href="tqwidget.html#setFont">setFont</a>( TQFont( "Times", 18, TQFont::Bold ) );
 
-    <a href="tqobject.html#connect">connect</a>( quit, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    <a href="tqobject.html#connect">connect</a>( quit, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
 
     LCDRange *angle = new LCDRange( this, "angle" );
     angle-&gt;setRange( 5, 70 );
@@ -107,14 +107,14 @@ public:
 
 int main( int argc, char **argv )
 {
-    TQApplication::<a href="ntqapplication.html#setColorSpec">setColorSpec</a>( TQApplication::CustomColor );
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    TQApplication::<a href="tqapplication.html#setColorSpec">setColorSpec</a>( TQApplication::CustomColor );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     MyWidget w;
     w.<a href="tqwidget.html#setGeometry">setGeometry</a>( 100, 100, 500, 355 );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;w );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;w );
     w.<a href="tqwidget.html#show">show</a>();
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre><!-- eof -->
 <p><address><hr><div align=center>

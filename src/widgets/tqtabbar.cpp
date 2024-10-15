@@ -42,7 +42,7 @@
 #include "tqbitmap.h"
 #include "tqtoolbutton.h"
 #include "tqtooltip.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 #include "tqpainter.h"
 #include "tqiconset.h"

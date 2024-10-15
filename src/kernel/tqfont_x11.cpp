@@ -45,7 +45,7 @@
 #include "qplatformdefs.h"
 
 #include "tqfont.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqcleanuphandler.h"
 #include "tqfontinfo.h"
 #include "tqfontdatabase.h"

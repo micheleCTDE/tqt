@@ -54,8 +54,8 @@
 
 #ifndef TQT_NO_FILEDIALOG
 
-#include "private/qapplication_p.h"
-#include "ntqapplication.h"
+#include "private/tqapplication_p.h"
+#include "tqapplication.h"
 #include "tqbitmap.h"
 #include "tqbuttongroup.h"
 #include "tqcheckbox.h"
@@ -3405,7 +3405,7 @@ void TQFileDialog::rereadDir()
   \sa selectedFilter()
 */
 
-extern bool tqt_resolve_symlinks; // defined in qapplication.cpp
+extern bool tqt_resolve_symlinks; // defined in tqapplication.cpp
 bool TQ_EXPORT tqt_use_native_dialogs = TRUE;
 
 /*!

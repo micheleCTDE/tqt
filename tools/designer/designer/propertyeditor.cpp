@@ -53,7 +53,7 @@
 
 #include <tqpainter.h>
 #include <tqpalette.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqheader.h>
 #include <tqlineedit.h>
 #include <tqstrlist.h>

@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include "main.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqfile.h>
 #include <tqtextstream.h>
 #include <tqlistview.h>
@@ -363,11 +363,11 @@ void Main::testAll()
     // system("./feature_size_calculator");
 
 #if 0
-    system("mv ../include/ntqconfig.h ../include/ntqconfig.h-orig");
+    system("mv ../include/tqconfig.h ../include/tqconfig.h-orig");
     for (TQStringList::ConstIterator it = choices.begin(); it != choices.end(); ++it)
     {
 	TQString choice = *it;
-	TQFile f("../include/ntqconfig.h");
+	TQFile f("../include/tqconfig.h");
 	f.open(IO_WriteOnly);
 	TQCString s = "#define ";
 	s += choice.latin1();
@@ -378,7 +378,7 @@ void Main::testAll()
 	if ( err != 0 )
 	    break;
     }
-    system("mv ../include/ntqconfig.h-orig ../include/ntqconfig.h");
+    system("mv ../include/tqconfig.h-orig ../include/tqconfig.h");
 #endif
 }
 
@@ -686,7 +686,7 @@ void Info::setSource(const TQString& name)
 
 void Main::about()
 {
-    TQMessageBox::about(this, "About qconfig",
+    TQMessageBox::about(this, "About tqconfig",
 	"<p><b><font size=+2>TQt/Embedded build configuration</font></b></p>"
 	"<p></p>"
 	"<p>Version 1.0</p>"
@@ -705,7 +705,7 @@ void Main::about()
 
 void Main::aboutTQt()
 {
-    TQMessageBox::aboutTQt( this, tr("qconfig") );
+    TQMessageBox::aboutTQt( this, tr("tqconfig") );
 }
 
 int main(int argc, char** argv)
@@ -715,17 +715,17 @@ int main(int argc, char** argv)
     TQString qtdir = getenv("TQTDIR");
     TQString tqfeatures = qtdir + "/src/tools/tqfeatures.txt";
     //TQString tqfeatures = qtdir + "/include/tqfeatures.h";
-    TQString qconfig = qtdir + "/include/ntqconfig.h";
+    TQString tqconfig = qtdir + "/include/tqconfig.h";
     for (int i=1; i<argc; i++) {
 	TQString arg = argv[i];
 	if ( arg == "-f" && i+i<argc ) {
 	    tqfeatures = argv[++i];
 	} else {
-	    qconfig = argv[i];
+	    tqconfig = argv[i];
 	}
     }
     m.loadFeatures(tqfeatures);
-    m.loadConfig(qconfig);
+    m.loadConfig(tqconfig);
     m.resize(m.sizeHint()+TQSize(500,300));
     app.setMainWidget(&m);
     m.show();

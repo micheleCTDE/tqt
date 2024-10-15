@@ -43,7 +43,7 @@
 
 #include "tqlayout.h"
 #include "../kernel/tqlayoutengine_p.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqbitmap.h"
 #include "tqdrawutil.h"
 #include "tqmemarray.h"

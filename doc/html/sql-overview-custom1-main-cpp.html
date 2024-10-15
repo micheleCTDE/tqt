@@ -130,16 +130,16 @@ void <a name="f21"></a>FormDialog::save()
 
 int main( int argc, char *argv[] )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
 
     if ( ! createConnections() )
         return 1;
 
     FormDialog *formDialog = new FormDialog();
     formDialog-&gt;<a href="tqdialog.html#show">show</a>();
-    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( formDialog );
+    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( formDialog );
 
-    return app.<a href="ntqapplication.html#exec">exec</a>();
+    return app.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre><!-- eof -->
 <p><address><hr><div align=center>

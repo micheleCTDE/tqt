@@ -47,7 +47,7 @@ optimized for very large contents.
 *****************************************************************************/
 
 #include &lt;<a href="tqscrollview-h.html">tqscrollview.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqmenubar-h.html">tqmenubar.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
@@ -82,7 +82,7 @@ public:
         for (int y=0; y&lt;2000-h; y+=h+10) {
             if (y == 0) {
                 <a href="tqbutton.html">TQButton</a>* q=new <a href="tqpushbutton.html">TQPushButton</a>("Quit", this);
-                connect(q, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()));
+                connect(q, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()));
             } else {
                 <a href="tqstring.html">TQString</a> str;
                 if ( b &gt; 0 ) {
@@ -241,15 +241,15 @@ public:
         <a href="tqwidget.html">TQWidget</a>(parent,name)
     {
         <a href="tqmenubar.html">TQMenuBar</a>* menubar = new <a href="tqmenubar.html">TQMenuBar</a>(this);
-        <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( menubar );
+        <a href="tqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( menubar );
 
         <a href="tqpopupmenu.html">TQPopupMenu</a>* file = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menubar );
-        <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( file );
+        <a href="tqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( file );
 <a name="x634"></a>        menubar-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;File", file );
-        file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "Quit", tqApp,  TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+        file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "Quit", tqApp,  TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
 
         vp_options = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menubar );
-        <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( vp_options );
+        <a href="tqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( vp_options );
 <a name="x644"></a>        vp_options-&gt;<a href="tqpopupmenu.html#setCheckable">setCheckable</a>( TRUE );
         menubar-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;ScrollView", vp_options );
 <a name="x642"></a>        connect( vp_options, TQ_SIGNAL(<a href="tqpopupmenu.html#activated">activated</a>(int)),
@@ -287,7 +287,7 @@ public:
         }
 
         f_options = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menubar );
-        <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( f_options );
+        <a href="tqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( f_options );
         f_options-&gt;<a href="tqpopupmenu.html#setCheckable">setCheckable</a>( TRUE );
         menubar-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "F&amp;rame", f_options );
         connect( f_options, TQ_SIGNAL(<a href="tqpopupmenu.html#activated">activated</a>(int)),
@@ -304,7 +304,7 @@ public:
             f_options-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "Sunken", style_id|TQFrame::Sunken ));
         f_options-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
         lw_options = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menubar );
-        <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( lw_options );
+        <a href="tqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( lw_options );
         lw_options-&gt;<a href="tqpopupmenu.html#setCheckable">setCheckable</a>( TRUE );
         for (int lw = 1; lw &lt;= max_lw; lw++) {
             <a href="tqstring.html">TQString</a> str;
@@ -315,7 +315,7 @@ public:
         connect( lw_options, TQ_SIGNAL(<a href="tqpopupmenu.html#activated">activated</a>(int)),
             this, TQ_SLOT(doFMenuItem(int)) );
         mlw_options = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menubar );
-        <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( mlw_options );
+        <a href="tqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( mlw_options );
         mlw_options-&gt;<a href="tqpopupmenu.html#setCheckable">setCheckable</a>( TRUE );
         for (int mlw = 0; mlw &lt;= max_mlw; mlw++) {
             <a href="tqstring.html">TQString</a> str;
@@ -326,7 +326,7 @@ public:
         connect( mlw_options, TQ_SIGNAL(<a href="tqpopupmenu.html#activated">activated</a>(int)),
             this, TQ_SLOT(doFMenuItem(int)) );
         mw_options = new <a href="tqpopupmenu.html">TQPopupMenu</a>( menubar );
-        <a href="ntqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( mw_options );
+        <a href="tqapplication.html#TQ_CHECK_PTR">TQ_CHECK_PTR</a>( mw_options );
         mw_options-&gt;<a href="tqpopupmenu.html#setCheckable">setCheckable</a>( TRUE );
         for (int mw = 0; mw &lt;= max_mw; mw++) {
             <a href="tqstring.html">TQString</a> str;
@@ -460,7 +460,7 @@ private:
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     ScrollViewExample ve1(1,0,"ve1");
     ScrollViewExample ve2(2,0,"ve2");
@@ -472,9 +472,9 @@ int main( int argc, char **argv )
     ve3.<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Scrollviews");
     ve3.<a href="tqwidget.html#show">show</a>();
 
-    TQObject::<a href="tqobject.html#connect">connect</a>(tqApp, TQ_SIGNAL(<a href="ntqapplication.html#lastWindowClosed">lastWindowClosed</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()));
+    TQObject::<a href="tqobject.html#connect">connect</a>(tqApp, TQ_SIGNAL(<a href="tqapplication.html#lastWindowClosed">lastWindowClosed</a>()), tqApp, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()));
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 
 #include "scrollview.moc"

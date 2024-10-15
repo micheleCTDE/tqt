@@ -1,7 +1,7 @@
 #include <tqtextcodecplugin.h>
 #include <tqtextcodec.h>
 #include <tqptrlist.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 #include <tqgb18030codec.h>
 #include <private/tqfontcodecs_p.h>

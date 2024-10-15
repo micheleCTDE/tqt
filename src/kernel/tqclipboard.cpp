@@ -42,8 +42,8 @@
 
 #ifndef TQT_NO_CLIPBOARD
 
-#include "ntqapplication.h"
-#include "qapplication_p.h"
+#include "tqapplication.h"
+#include "tqapplication_p.h"
 #include "tqdragobject.h"
 #include "tqpixmap.h"
 

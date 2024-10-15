@@ -18,7 +18,7 @@
 #include <tqevent.h>
 #include <tqpopupmenu.h>
 #include <tqcursor.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqwmatrix.h>
 
 #include <stdlib.h>

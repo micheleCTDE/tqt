@@ -9,7 +9,7 @@
 
 #include <tqsocket.h>
 #include <tqserversocket.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqvbox.h>
 #include <tqtextview.h>
 #include <tqlabel.h>

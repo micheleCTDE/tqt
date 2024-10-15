@@ -47,7 +47,7 @@
 #include "tqfont.h"
 #include "tqtextstream.h"
 #include "tqfile.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqmap.h"
 #include "tqfileinfo.h"
 #include "tqstylesheet.h"

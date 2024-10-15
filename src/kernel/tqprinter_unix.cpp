@@ -54,7 +54,7 @@ static inline int qt_open(const char *pathname, int flags, mode_t mode)
 #include "tqpaintdevicemetrics.h"
 #include "tqpsprinter_p.h"
 #include "tqprintdialog.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqprinter_p.h"
 
 #include <unistd.h> // For ::sleep()

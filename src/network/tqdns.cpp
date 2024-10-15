@@ -69,7 +69,7 @@
 #include "tqptrlist.h"
 #include "tqstring.h"
 #include "tqtimer.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqptrvector.h"
 #include "tqstrlist.h"
 #include "tqptrdict.h"

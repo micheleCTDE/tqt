@@ -46,7 +46,7 @@
 #include "tqpainter.h"
 #include "tqdrawutil.h"
 #include "tqdatetime.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 #include "tqpushbutton.h"
 #include "tqcursor.h"

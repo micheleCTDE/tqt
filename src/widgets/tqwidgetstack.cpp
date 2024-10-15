@@ -48,7 +48,7 @@
 #include "tqbutton.h"
 #include "tqbuttongroup.h"
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 class TQWidgetStackPrivate {
 public:

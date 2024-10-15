@@ -41,7 +41,7 @@
 #include "hierarchyview.h"
 
 #include <tqaction.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqbitmap.h>
 #include <tqdragobject.h>
 #include <tqinputdialog.h>

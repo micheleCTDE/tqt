@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqtextedit.h>
 #include <tqpushbutton.h>
 #include <tqfiledialog.h>

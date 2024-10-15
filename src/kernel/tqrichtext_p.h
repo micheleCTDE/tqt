@@ -74,7 +74,7 @@
 #include "tqpainter.h"
 #include "tqlayout.h"
 #include "tqobject.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #endif // QT_H
 
 #ifndef TQT_NO_RICHTEXT

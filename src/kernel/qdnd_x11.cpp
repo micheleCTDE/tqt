@@ -40,7 +40,7 @@
 
 #include "qplatformdefs.h"
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 #ifndef TQT_NO_DRAGANDDROP
 

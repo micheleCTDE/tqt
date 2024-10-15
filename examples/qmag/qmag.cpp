@@ -15,7 +15,7 @@
 #include <tqfiledialog.h>
 #include <tqregexp.h>
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpainter.h>
 #include <tqwmatrix.h>
 

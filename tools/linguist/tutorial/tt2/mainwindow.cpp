@@ -8,7 +8,7 @@
 #include "mainwindow.h"
 
 #include <tqaccel.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 

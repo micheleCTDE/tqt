@@ -7,7 +7,7 @@
 *****************************************************************************/
 #include "dialogform.h"
 #include "extension.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcheckbox.h>
 #include <tqlineedit.h>
 

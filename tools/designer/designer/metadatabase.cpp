@@ -41,7 +41,7 @@
 #include "project.h"
 #include "mainwindow.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqobject.h>
 #include <tqlayout.h>
 #include <tqptrdict.h>

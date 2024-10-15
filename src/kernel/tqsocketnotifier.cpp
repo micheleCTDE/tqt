@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqsocketnotifier.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqevent.h"
 #include "tqeventloop.h"
 #include "qplatformdefs.h"

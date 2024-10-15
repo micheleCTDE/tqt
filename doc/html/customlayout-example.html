@@ -754,7 +754,7 @@ CardLayout::~CardLayout()
 #include "border.h"
 #include "card.h"
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqcolor-h.html">tqcolor.h</a>&gt;
 #include &lt;<a href="tqgroupbox-h.html">tqgroupbox.h</a>&gt;
@@ -764,7 +764,7 @@ CardLayout::~CardLayout()
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     <a href="tqwidget.html">TQWidget</a> *f = new <a href="tqwidget.html">TQWidget</a>;
     <a href="tqboxlayout.html">TQBoxLayout</a> *gm = new <a href="tqvboxlayout.html">TQVBoxLayout</a>( f, 5 );
@@ -828,11 +828,11 @@ int main( int argc, char **argv )
     s-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
     s-&gt;<a href="tqlabel.html#setAlignment">setAlignment</a>( TQt::AlignVCenter | TQt::AlignHCenter );
     gm-&gt;<a href="tqboxlayout.html#addWidget">addWidget</a>( s );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( f );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( f );
     f-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Custom Layout");
     f-&gt;<a href="tqwidget.html#show">show</a>();
 
-    int result = a.<a href="ntqapplication.html#exec">exec</a>();
+    int result = a.<a href="tqapplication.html#exec">exec</a>();
     delete f;
     return result;
 }

@@ -42,7 +42,7 @@
 #include "phraselv.h"
 #include "simtexth.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcheckbox.h>
 #include <tqclipboard.h>
 #include <tqlabel.h>

@@ -9,7 +9,7 @@
 
 #include <tqtimer.h>
 #include <tqpainter.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <stdlib.h>				// defines rand() function
 
 #include "forever.h"

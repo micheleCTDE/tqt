@@ -120,7 +120,7 @@
 
     int main(int argc, char **argv)
     {
-	QApplication app( argc, argv );
+	TQApplication app( argc, argv );
 
 	typedef TQMap<TQString, Employee> EmployeeMap;
 	EmployeeMap map;

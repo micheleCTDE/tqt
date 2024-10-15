@@ -41,7 +41,7 @@
 
 #ifndef TQT_NO_IM
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 #ifdef TQT_THREAD_SUPPORT
 #include <private/tqmutexpool_p.h>

@@ -40,7 +40,7 @@
 #include "tqtextengine_p.h"
 
 #include <tqfont.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpainter.h>
 
 

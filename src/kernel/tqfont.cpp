@@ -48,7 +48,7 @@
 #include "tqdict.h"
 #include "tqcache.h"
 #include "tqdatastream.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqcleanuphandler.h"
 #include "tqstringlist.h"
 #ifdef TQ_WS_MAC

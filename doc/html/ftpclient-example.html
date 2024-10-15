@@ -64,7 +64,7 @@ commands. The GUI parts are done in the Designer.
 #include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqfiledialog-h.html">tqfiledialog.h</a>&gt;
 #include &lt;<a href="tqprogressdialog-h.html">tqprogressdialog.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 #include "connectdialog.h"
 #include "ftpviewitem.h"
@@ -233,7 +233,7 @@ void FtpMainWindow::changePathOrDownload( <a href="tqlistviewitem.html">TQListVi
 
 void FtpMainWindow::ftp_commandStarted()
 {
-<a name="x738"></a>    TQApplication::<a href="ntqapplication.html#setOverrideCursor">setOverrideCursor</a>( TQCursor(TQt::WaitCursor) );
+<a name="x738"></a>    TQApplication::<a href="tqapplication.html#setOverrideCursor">setOverrideCursor</a>( TQCursor(TQt::WaitCursor) );
 <a name="x750"></a>    if ( ftp-&gt;<a href="tqftp.html#currentCommand">currentCommand</a>() == TQFtp::List ) {
         remoteView-&gt;clear();
         if ( currentFtpDir != "/" )
@@ -243,7 +243,7 @@ void FtpMainWindow::ftp_commandStarted()
 
 void FtpMainWindow::ftp_commandFinished()
 {
-<a name="x737"></a>    TQApplication::<a href="ntqapplication.html#restoreOverrideCursor">restoreOverrideCursor</a>();
+<a name="x737"></a>    TQApplication::<a href="tqapplication.html#restoreOverrideCursor">restoreOverrideCursor</a>();
 <a name="x751"></a>    delete ftp-&gt;<a href="tqftp.html#currentDevice">currentDevice</a>();
 }
 
@@ -324,19 +324,19 @@ void FtpMainWindow::ftp_rawCommandReply( int code, const <a href="tqstring.html"
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include "ftpmainwindow.h"
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     FtpMainWindow m;
-<a name="x779"></a>    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;m );
+<a name="x779"></a>    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;m );
     m.show();
-<a name="x778"></a>    a.<a href="ntqapplication.html#processEvents">processEvents</a>();
+<a name="x778"></a>    a.<a href="tqapplication.html#processEvents">processEvents</a>();
     m.connectToHost();
-<a name="x777"></a>    return a.<a href="ntqapplication.html#exec">exec</a>();
+<a name="x777"></a>    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

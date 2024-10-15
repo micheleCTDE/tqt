@@ -8,7 +8,7 @@ no-png {
 		      linguist
     unix:SUBDIRS	+= qtconfig \
 			tqtmergetr \
-			qconfig \
+			tqconfig \
 			msg2tqm \
 			qembed
 }

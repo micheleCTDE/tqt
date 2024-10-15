@@ -51,7 +51,7 @@ sending the page, it closes the connection.
 #include &lt;<a href="tqsocket-h.html">tqsocket.h</a>&gt;
 #include &lt;<a href="tqregexp-h.html">tqregexp.h</a>&gt;
 #include &lt;<a href="tqserversocket-h.html">tqserversocket.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqmainwindow-h.html">tqmainwindow.h</a>&gt;
 #include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
 #include &lt;<a href="tqvbox-h.html">tqvbox.h</a>&gt;
@@ -68,7 +68,7 @@ public:
         <a href="tqserversocket.html">TQServerSocket</a>(8080,1,parent)
     {
         if ( !ok() ) {
-            <a href="ntqapplication.html#qWarning">tqWarning</a>("Failed to bind to port 8080");
+            <a href="tqapplication.html#qWarning">tqWarning</a>("Failed to bind to port 8080");
             exit( 1 );
         }
     }
@@ -144,7 +144,7 @@ public:
         connect( httpd, TQ_SIGNAL(newConnect()), TQ_SLOT(newConnect()) );
         connect( httpd, TQ_SIGNAL(endConnect()), TQ_SLOT(endConnect()) );
         connect( httpd, TQ_SIGNAL(wroteToClient()), TQ_SLOT(wroteToClient()) );
-<a name="x724"></a>        connect( quit, TQ_SIGNAL(<a href="tqbutton.html#pressed">pressed</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+<a name="x724"></a>        connect( quit, TQ_SIGNAL(<a href="tqbutton.html#pressed">pressed</a>()), tqApp, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
     }
 
     ~HttpInfo()
@@ -172,11 +172,11 @@ private:
 
 int main( int argc, char** argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
     HttpInfo info;
-    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;info );
+    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;info );
     info.<a href="tqwidget.html#show">show</a>();
-    return app.<a href="ntqapplication.html#exec">exec</a>();
+    return app.<a href="tqapplication.html#exec">exec</a>();
 }
 
 #include "httpd.moc"

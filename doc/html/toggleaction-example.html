@@ -36,7 +36,7 @@ body { background: #ffffff; color: black; }
 in its incarnation as a toggle action.
 <p> <hr>
 <p> Main:
-<p> <pre>#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+<p> <pre>#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqmainwindow-h.html">tqmainwindow.h</a>&gt;
 #include &lt;<a href="tqtoolbar-h.html">tqtoolbar.h</a>&gt;
 #include &lt;<a href="tqaction-h.html">tqaction.h</a>&gt;
@@ -45,7 +45,7 @@ in its incarnation as a toggle action.
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
     <a href="tqmainwindow.html">TQMainWindow</a> * window = new <a href="tqmainwindow.html">TQMainWindow</a>;
     window-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Toggleaction");
     <a href="tqtoolbar.html">TQToolBar</a> * toolbar = new <a href="tqtoolbar.html">TQToolBar</a>( window );
@@ -62,9 +62,9 @@ int main( int argc, char **argv )
 
 <a name="x2971"></a>    labelonoffaction-&gt;<a href="tqaction.html#addTo">addTo</a>( toolbar );
 
-    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( window );
+    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( window );
     window-&gt;<a href="tqwidget.html#show">show</a>();
-    return app.<a href="ntqapplication.html#exec">exec</a>();
+    return app.<a href="tqapplication.html#exec">exec</a>();
 }
 
 </pre>

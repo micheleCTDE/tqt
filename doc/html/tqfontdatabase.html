@@ -103,18 +103,18 @@ description of a <a href="tqfont.html#Script-enum">script</a> using
 <a href="#scriptSample">scriptSample</a>().
 <p> Example:
 <pre>
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqfontdatabase-h.html">tqfontdatabase.h</a>&gt;
 #include &lt;else.h&gt;
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
     TQFontDatabase fdb;
     <a href="tqstringlist.html">TQStringList</a> families = fdb.<a href="#families">families</a>();
     for ( TQStringList::Iterator f = families.<a href="tqvaluelist.html#begin">begin</a>(); f != families.<a href="tqvaluelist.html#end">end</a>(); ++f ) {
         <a href="tqstring.html">TQString</a> family = *f;
-        <a href="ntqapplication.html#qDebug">tqDebug</a>( family );
+        <a href="tqapplication.html#qDebug">tqDebug</a>( family );
         <a href="tqstringlist.html">TQStringList</a> styles = fdb.<a href="#styles">styles</a>( family );
         for ( TQStringList::Iterator s = styles.<a href="tqvaluelist.html#begin">begin</a>(); s != styles.<a href="tqvaluelist.html#end">end</a>(); ++s ) {
             <a href="tqstring.html">TQString</a> style = *s;
@@ -125,7 +125,7 @@ int main( int argc, char **argv )
                 dstyle += TQString::<a href="tqstring.html#number">number</a>( *points ) + " ";
             }
             dstyle = dstyle.<a href="tqstring.html#left">left</a>( dstyle.<a href="tqstring.html#length">length</a>() - 1 ) + ")";
-            <a href="ntqapplication.html#qDebug">tqDebug</a>( dstyle );
+            <a href="tqapplication.html#qDebug">tqDebug</a>( dstyle );
         }
     }
     return 0;

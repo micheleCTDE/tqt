@@ -10,7 +10,7 @@
 
 #include <private/tqucomextra_p.h>
 #include <tqaction.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcheckbox.h>
 #include <tqcombobox.h>
 #include <tqdialog.h>

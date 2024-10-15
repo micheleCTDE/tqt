@@ -43,7 +43,7 @@
 
 #ifndef TQT_NO_STYLE
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqwindowsstyle.h"
 #include "tqmotifstyle.h"
 #include "tqcdestyle.h"

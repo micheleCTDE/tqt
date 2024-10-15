@@ -14,7 +14,7 @@
 #include <tqpushbutton.h>
 #include <tqtextview.h>
 #include <tqbrush.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 static const char* sayings[] = {
     "<b>Saying 1:</b><br>"

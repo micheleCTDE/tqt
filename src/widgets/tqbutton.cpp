@@ -46,7 +46,7 @@
 #include "tqtimer.h"
 #include "tqaccel.h"
 #include "tqpixmapcache.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqpushbutton.h"
 #include "tqradiobutton.h"
 #include "tqguardedptr.h"

@@ -768,17 +768,17 @@ class TQDataStream;
 
 #if !defined(QT_MOC)
 #if defined(TQCONFIG_LOCAL)
-#include "qconfig-local.h"
+#include "tqconfig-local.h"
 #elif defined(TQCONFIG_MINIMAL)
-#include "qconfig-minimal.h"
+#include "tqconfig-minimal.h"
 #elif defined(TQCONFIG_SMALL)
-#include "qconfig-small.h"
+#include "tqconfig-small.h"
 #elif defined(TQCONFIG_MEDIUM)
-#include "qconfig-medium.h"
+#include "tqconfig-medium.h"
 #elif defined(TQCONFIG_LARGE)
-#include "qconfig-large.h"
+#include "tqconfig-large.h"
 #else // everything...
-#include "ntqconfig.h"
+#include "tqconfig.h"
 #endif
 #endif
 
@@ -788,7 +788,7 @@ class TQDataStream;
 #endif
 
 // prune to local config
-#include "ntqmodules.h"
+#include "tqmodules.h"
 #ifndef TQT_MODULE_DIALOGS
 # define TQT_NO_DIALOG
 #endif

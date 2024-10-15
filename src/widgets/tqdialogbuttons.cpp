@@ -39,7 +39,7 @@
 #include "tqdialogbuttons_p.h"
 #ifndef TQT_NO_DIALOGBUTTONS
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpushbutton.h>
 #include <tqguardedptr.h>
 #include <tqmap.h>

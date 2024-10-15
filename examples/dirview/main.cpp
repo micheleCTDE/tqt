@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqfileinfo.h>
 #include <tqdir.h>
 #include "dirview.h"

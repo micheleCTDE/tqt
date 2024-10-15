@@ -42,7 +42,7 @@
 #ifndef TQT_NO_TEXTBROWSER
 #include "../kernel/tqrichtext_p.h"
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqlayout.h"
 #include "tqpainter.h"
 

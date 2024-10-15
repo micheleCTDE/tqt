@@ -17,7 +17,7 @@
 #include "dnd/dnd.h"
 #include "i18n/i18n.h"
 
-#include <ntqmodules.h>
+#include <tqmodules.h>
 
 #if defined(TQT_MODULE_OPENGL)
 #include "opengl/glworkspace.h"
@@ -37,7 +37,7 @@
 
 #include <stdlib.h>
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqimage.h>
 
 #include <tqtabwidget.h>

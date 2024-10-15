@@ -66,7 +66,7 @@ DBFILE          = extension.db
 *****************************************************************************/
 #include "dialogform.h"
 #include "extension.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqcheckbox-h.html">tqcheckbox.h</a>&gt;
 #include &lt;<a href="tqlineedit-h.html">tqlineedit.h</a>&gt;
 
@@ -101,7 +101,7 @@ void MainForm::optionsDlg()
 
 void MainForm::quit()
 {
-<a name="x2865"></a>    TQApplication::<a href="ntqapplication.html#exit">exit</a>( 0 );
+<a name="x2865"></a>    TQApplication::<a href="tqapplication.html#exit">exit</a>( 0 );
 }
 </pre>
 
@@ -142,16 +142,16 @@ void DialogForm::toggleDetails()
 
 <p> <hr>
 <p> Main:
-<p> <pre>#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+<p> <pre>#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include "mainform.h"
 
 int main( int argc, char ** argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
     MainForm *w = new MainForm;
     w-&gt;show();
-<a name="x2868"></a><a name="x2867"></a>    a.<a href="tqobject.html#connect">connect</a>( &amp;a, TQ_SIGNAL( <a href="ntqapplication.html#lastWindowClosed">lastWindowClosed</a>() ), w, TQ_SLOT( quit() ) );
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+<a name="x2868"></a><a name="x2867"></a>    a.<a href="tqobject.html#connect">connect</a>( &amp;a, TQ_SIGNAL( <a href="tqapplication.html#lastWindowClosed">lastWindowClosed</a>() ), w, TQ_SLOT( quit() ) );
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

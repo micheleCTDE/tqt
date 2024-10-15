@@ -14,7 +14,7 @@
 //
 
 #include "sound.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqmessagebox.h>
 #include <tqmenubar.h>
 

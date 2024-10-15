@@ -13,7 +13,7 @@
 #include <tqframe.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqkeycode.h>
 #include "globjwin.h"
 #include "glbox.h"

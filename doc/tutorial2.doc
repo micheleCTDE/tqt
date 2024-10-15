@@ -332,7 +332,7 @@ to what you want to store.
 \printline
 
 We have kept the main() function simple and small. We create a
-QApplication object and pass it the command line arguments. We are
+TQApplication object and pass it the command line arguments. We are
 allowing users to invoke the program with \c{chart mychart.cht}, so if
 they've added a filename we pass that through to the chart form
 constructor. Most of the action takes place within the chart form

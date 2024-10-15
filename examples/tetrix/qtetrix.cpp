@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "qtetrix.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqlabel.h>
 #include <tqdatetime.h>
 

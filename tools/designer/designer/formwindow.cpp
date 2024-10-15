@@ -57,11 +57,10 @@
 #include <tqlabel.h>
 #include <tqobjectlist.h>
 #include <tqtimer.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqlayout.h>
 #include <tqspinbox.h>
 #include <tqstatusbar.h>
-#include <ntqapplication.h>
 #include <tqpalette.h>
 #include <tqmessagebox.h>
 #include <tqpopupmenu.h>

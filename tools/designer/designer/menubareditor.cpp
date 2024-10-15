@@ -32,7 +32,7 @@
 **********************************************************************/
 
 #include <tqaction.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqbitmap.h>
 #include <tqdragobject.h>
 #include <tqlineedit.h>

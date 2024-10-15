@@ -48,7 +48,7 @@
 #include "tqfocusdata.h"
 #include "tqscrollview.h"
 #include "tqptrdict.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqtimer.h"
 #include "tqstyle.h"
 #include "tqlistview.h"

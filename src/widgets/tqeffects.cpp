@@ -38,7 +38,7 @@
 **
 **********************************************************************/
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #ifndef TQT_NO_EFFECTS
 #include "tqwidget.h"
 #include "tqeffects_p.h"

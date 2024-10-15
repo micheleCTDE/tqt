@@ -37,7 +37,7 @@
 #include "tqhbox.h"
 #ifndef TQT_NO_HBOX
 #include "tqlayout.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqobjectlist.h"
 
 

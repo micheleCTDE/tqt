@@ -41,7 +41,7 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqsqldatabase-h.html">tqsqldatabase.h</a>&gt;
 #include &lt;<a href="tqsqlcursor-h.html">tqsqlcursor.h</a>&gt;
 #include &lt;<a href="tqdatatable-h.html">tqdatatable.h</a>&gt;
@@ -49,14 +49,14 @@ body { background: #ffffff; color: black; }
 
 int main( int argc, char *argv[] )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
 
     if ( createConnections() ) {
         <a href="tqsqlcursor.html">TQSqlCursor</a> invoiceItemCursor( "invoiceitem" );
 
         <a href="tqdatatable.html">TQDataTable</a> *invoiceItemTable = new <a href="tqdatatable.html">TQDataTable</a>( &amp;invoiceItemCursor );
 
-        app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( invoiceItemTable );
+        app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( invoiceItemTable );
 
         invoiceItemTable-&gt;<a href="tqdatatable.html#addColumn">addColumn</a>( "pricesid", "PriceID" );
         invoiceItemTable-&gt;<a href="tqdatatable.html#addColumn">addColumn</a>( "quantity", "Quantity" );
@@ -65,7 +65,7 @@ int main( int argc, char *argv[] )
         invoiceItemTable-&gt;<a href="tqdatatable.html#refresh">refresh</a>();
         invoiceItemTable-&gt;<a href="tqwidget.html#show">show</a>();
 
-        return app.<a href="ntqapplication.html#exec">exec</a>();
+        return app.<a href="tqapplication.html#exec">exec</a>();
     }
 
     return 1;

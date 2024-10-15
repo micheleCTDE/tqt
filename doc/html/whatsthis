@@ -215,7 +215,7 @@ Mac/Platinum look and feel. | TQPlatinumStyle
 Main application window, with a menu bar, dock windows (e.g. for toolbars), and a status bar. | TQMainWindow
 Maintains the list of widgets in the focus chain. | TQFocusData
 Manages and lays out TQDockWindows. | TQDockArea
-Manages the GUI application's control flow and main settings. | QApplication
+Manages the GUI application's control flow and main settings. | TQApplication
 Manages the event queue. | TQEventLoop
 Manipulates the fields in SQL database tables and views. | TQSqlField
 Maps open-standard MIME to Mac flavors. | TQMacMime

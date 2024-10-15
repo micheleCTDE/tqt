@@ -9,7 +9,7 @@
 **
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include "dropsite.h"
 #include "secret.h"
 #include <tqlayout.h>

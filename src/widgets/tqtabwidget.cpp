@@ -42,7 +42,7 @@
 #ifndef TQT_NO_TABWIDGET
 #include "tqobjectlist.h"
 #include "tqtabbar.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqwidgetstack.h"
 #include "tqbitmap.h"
 #include "tqaccel.h"

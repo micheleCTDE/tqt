@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqassistantclient.h>
 #include <tqfiledialog.h>
 #include <tqmenubar.h>

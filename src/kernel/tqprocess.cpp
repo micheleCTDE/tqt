@@ -45,7 +45,7 @@
 
 #ifndef TQT_NO_PROCESS
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "private/tqinternal_p.h"
 
 

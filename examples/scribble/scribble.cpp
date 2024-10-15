@@ -9,7 +9,7 @@
 
 #include "scribble.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqevent.h>
 #include <tqpainter.h>
 #include <tqtoolbar.h>

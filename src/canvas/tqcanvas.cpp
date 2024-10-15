@@ -40,7 +40,7 @@
 
 #include "tqcanvas.h"
 #ifndef TQT_NO_CANVAS
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqbitmap.h"
 #include "tqimage.h"
 #include "tqptrdict.h"

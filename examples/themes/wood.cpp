@@ -11,7 +11,7 @@
 
 #ifndef TQT_NO_STYLE_WINDOWS
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqcombobox.h"
 #include "tqpainter.h"
 #include "tqdrawutil.h" // for now

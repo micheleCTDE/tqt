@@ -147,7 +147,7 @@ private:
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
 #include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqprinter-h.html">tqprinter.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqaccel-h.html">tqaccel.h</a>&gt;
 #include &lt;<a href="tqtextstream-h.html">tqtextstream.h</a>&gt;
@@ -232,7 +232,7 @@ const char * filePrintText = "Click this button to print the file you "
 #endif
     file-&gt;<a href="tqmenudata.html#insertSeparator">insertSeparator</a>();
     file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Close", this, TQ_SLOT(closeWindow()), CTRL+Key_W );
-<a name="x2020"></a>    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Quit", tqApp, TQ_SLOT( <a href="ntqapplication.html#closeAllWindows">closeAllWindows</a>() ), CTRL+Key_Q );
+<a name="x2020"></a>    file-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( "&amp;Quit", tqApp, TQ_SLOT( <a href="tqapplication.html#closeAllWindows">closeAllWindows</a>() ), CTRL+Key_Q );
 
     windowsMenu = new <a href="tqpopupmenu.html">TQPopupMenu</a>( this );
 <a name="x2049"></a>    windowsMenu-&gt;<a href="tqpopupmenu.html#setCheckable">setCheckable</a>( TRUE );
@@ -569,17 +569,17 @@ void <a name="f551"></a>MDIWindow::print( <a href="tqprinter.html">TQPrinter</a>
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include "application.h"
 
 int main( int argc, char ** argv ) {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
     ApplicationWindow * mw = new ApplicationWindow();
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>(mw);
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>(mw);
     mw-&gt;<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Multiple Documents Interface (MDI)" );
     mw-&gt;<a href="tqwidget.html#show">show</a>();
-<a name="x2097"></a><a name="x2096"></a>    a.<a href="tqobject.html#connect">connect</a>( &amp;a, TQ_SIGNAL(<a href="ntqapplication.html#lastWindowClosed">lastWindowClosed</a>()), &amp;a, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
-    int res = a.<a href="ntqapplication.html#exec">exec</a>();
+<a name="x2097"></a><a name="x2096"></a>    a.<a href="tqobject.html#connect">connect</a>( &amp;a, TQ_SIGNAL(<a href="tqapplication.html#lastWindowClosed">lastWindowClosed</a>()), &amp;a, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
+    int res = a.<a href="tqapplication.html#exec">exec</a>();
     return res;
 }
 </pre>

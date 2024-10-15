@@ -16,7 +16,7 @@
 #include <tqlineedit.h>
 #include <tqpushbutton.h>
 #include <tqvalidator.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 Wizard::Wizard( TQWidget *parent, const char *name )
     : TQWizard( parent, name, TRUE )

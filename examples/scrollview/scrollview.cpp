@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <tqscrollview.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 #include <tqpushbutton.h>

@@ -46,7 +46,7 @@
 #include "tqlabel.h"
 #include "tqpushbutton.h"
 #include "tqimage.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 #include "tqobjectlist.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

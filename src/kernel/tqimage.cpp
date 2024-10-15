@@ -53,7 +53,7 @@
 #include <private/tqpluginmanager_p.h>
 #include "tqimageformatinterface_p.h"
 #include "tqwmatrix.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqmime.h"
 #include "tqdragobject.h"
 #include <ctype.h>

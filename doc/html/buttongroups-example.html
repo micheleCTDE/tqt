@@ -211,19 +211,19 @@ void <a name="f262"></a>ButtonsGroups::slotChangeGrp3State()
 *****************************************************************************/
 
 #include "buttongroups.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     ButtonsGroups buttonsgroups;
     buttonsgroups.<a href="tqwidget.html#resize">resize</a>( 500, 250 );
     buttonsgroups.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Buttongroups" );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;buttonsgroups );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;buttonsgroups );
     buttonsgroups.<a href="tqwidget.html#show">show</a>();
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

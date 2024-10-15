@@ -9,7 +9,7 @@
 
 #include "frame.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <tqaccel.h>

@@ -191,7 +191,7 @@ void Hello::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpainte
 *****************************************************************************/
 
 #include "hello.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 
 /*
@@ -201,7 +201,7 @@ void Hello::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpainte
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a(argc,argv);
+    <a href="tqapplication.html">TQApplication</a> a(argc,argv);
     <a href="tqstring.html">TQString</a> s;
     for ( int i=1; i&lt;argc; i++ ) {
         s += argv[i];
@@ -214,12 +214,12 @@ int main( int argc, char **argv )
 #ifndef TQT_NO_WIDGET_TOPEXTRA   // for TQt/Embedded minimal build
     h.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt says hello" );
 #endif
-    TQObject::<a href="tqobject.html#connect">connect</a>( &amp;h, TQ_SIGNAL(clicked()), &amp;a, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    TQObject::<a href="tqobject.html#connect">connect</a>( &amp;h, TQ_SIGNAL(clicked()), &amp;a, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
 <a name="x1650"></a>    h.<a href="tqwidget.html#setFont">setFont</a>( TQFont("times",32,TQFont::Bold) );         // default font
 <a name="x1648"></a>    h.<a href="tqwidget.html#setBackgroundColor">setBackgroundColor</a>( TQt::white );                  // default bg color
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;h );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;h );
     h.<a href="tqwidget.html#show">show</a>();
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

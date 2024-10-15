@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqvariant.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqobject.h"
 #include "tqobjectlist.h"
 #include "tqsignalslotimp.h"
@@ -454,7 +454,7 @@ static TQCString qt_rmWS( const char *s )
 }
 
 
-// Event functions, implemented in qapplication_xxx.cpp
+// Event functions, implemented in tqapplication_xxx.cpp
 
 int   qStartTimer( int interval, TQObject *obj );
 bool  qKillTimer( int id );

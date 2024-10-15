@@ -58,7 +58,7 @@
 #include "tqbrush.h"
 #include "tqtimer.h"
 #include "tqcursor.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqtextedit.h"
 #include "tqmemarray.h"
 #include "tqptrlist.h"

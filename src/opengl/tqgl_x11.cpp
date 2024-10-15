@@ -44,7 +44,7 @@
 
 #include "tqmap.h"
 #include "tqpixmap.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 #include "tqintdict.h"
 #include "private/tqfontengine_p.h"

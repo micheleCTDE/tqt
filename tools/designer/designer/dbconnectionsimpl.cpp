@@ -43,7 +43,7 @@
 #include <tqpushbutton.h>
 #include <tqsqldatabase.h>
 #include <tqmessagebox.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include "mainwindow.h"
 #include "asciivalidator.h"
 

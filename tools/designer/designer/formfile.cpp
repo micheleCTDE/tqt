@@ -48,7 +48,7 @@
 #include <tqworkspace.h>
 #include <stdlib.h>
 #include "designerappiface.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 static TQString make_func_pretty( const TQString &s )
 {

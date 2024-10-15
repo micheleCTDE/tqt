@@ -41,14 +41,14 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqsqldatabase-h.html">tqsqldatabase.h</a>&gt;
 #include &lt;<a href="tqsqlcursor-h.html">tqsqlcursor.h</a>&gt;
 #include "../connection.h"
 
 int main( int argc, char *argv[] )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv, FALSE );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv, FALSE );
 
     if ( createConnections() ) {
         <a href="tqsqlcursor.html">TQSqlCursor</a> cur( "creditors" );
@@ -67,7 +67,7 @@ int main( int argc, char *argv[] )
             int id = cur.<a href="tqsqlquery.html#value">value</a>( "id" ).toInt();
             <a href="tqstring.html">TQString</a> name = cur.<a href="tqsqlquery.html#value">value</a>( "forename" ).toString() + " " +
                            cur.<a href="tqsqlquery.html#value">value</a>( "surname" ).toString();
-            <a href="ntqapplication.html#qDebug">tqDebug</a>( TQString::<a href="tqstring.html#number">number</a>( id ) + ": " + name );
+            <a href="tqapplication.html#qDebug">tqDebug</a>( TQString::<a href="tqstring.html#number">number</a>( id ) + ": " + name );
         }
     }
 

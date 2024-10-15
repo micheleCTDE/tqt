@@ -51,7 +51,7 @@
 #include <widgetdatabase.h>
 
 #include <tqaccel.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqbuffer.h>
 #include <tqcombobox.h>
 #include <tqdatetime.h>

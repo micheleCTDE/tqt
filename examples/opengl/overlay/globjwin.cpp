@@ -11,7 +11,7 @@
 #include <tqframe.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqmessagebox.h>
 #include "globjwin.h"
 #include "glteapots.h"

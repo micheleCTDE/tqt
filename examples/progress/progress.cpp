@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <tqprogressdialog.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqmenubar.h>
 #include <tqpopupmenu.h>
 #include <tqpainter.h>

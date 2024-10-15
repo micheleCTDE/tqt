@@ -60,7 +60,7 @@ static inline int qt_open(const char *pathname, int flags, mode_t mode)
 #include "tqwidgetlist.h"
 #include "tqintdict.h"
 #include "tqstring.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqfile.h"
 #include "tqbuffer.h"
 #include "tqdatastream.h"

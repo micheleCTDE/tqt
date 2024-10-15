@@ -43,7 +43,7 @@
 #include "tqpainter.h"
 #include "tqwidget.h"
 #include "tqbitmap.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqt_x11_p.h"
 
 

@@ -44,7 +44,7 @@
 #include "tqsplitter.h"
 #include "tqlayout.h"
 #include "tqptrvector.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqpainter.h"
 #include "tqwidgetlist.h"
 #include "tqmap.h"

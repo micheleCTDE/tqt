@@ -47,7 +47,7 @@ This example shows how to set a mouse cursor for a widget.
 
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqbitmap-h.html">tqbitmap.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqlayout-h.html">tqlayout.h</a>&gt;
 #include &lt;<a href="tqcursor-h.html">tqcursor.h</a>&gt;
 
@@ -177,12 +177,12 @@ CursorView::CursorView()                        // construct view
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );               // application object
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );               // application object
     CursorView   v;                             // cursor view
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;v );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;v );
     v.<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Cursors");
     v.<a href="tqwidget.html#show">show</a>();
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

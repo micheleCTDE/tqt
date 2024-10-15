@@ -13,7 +13,7 @@
 #include <tqdrawutil.h>
 #include <tqcheckbox.h>
 #include <tqevent.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 // The main game of life widget
 

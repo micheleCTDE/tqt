@@ -38,7 +38,7 @@
 
 #include "tqwhatsthis.h"
 #ifndef TQT_NO_WHATSTHIS
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqpaintdevicemetrics.h"
 #include "tqpixmap.h"
 #include "tqpainter.h"

@@ -33,9 +33,9 @@ body { background: #ffffff; color: black; }
 <p>The TQApplication class manages the GUI application's control
 flow and main settings.
 <a href="#details">More...</a>
-<p><tt>#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;</tt>
+<p><tt>#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;</tt>
 <p>Inherits <a href="tqobject.html">TQObject</a>.
-<p><a href="qapplication-members.html">List of all member functions.</a>
+<p><a href="tqapplication-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
 <li class=fn><a href="#TQApplication"><b>TQApplication</b></a> ( int&nbsp;&amp;&nbsp;argc, char&nbsp;**&nbsp;argv )</li>
@@ -482,7 +482,7 @@ uses a graphical interface when available.
 </pre>
  
 
-<h3 class=fn><a name="TQApplication-3"></a>TQApplication::TQApplication ( int&nbsp;&amp;&nbsp;argc, char&nbsp;**&nbsp;argv, <a href="ntqapplication.html#Type-enum">Type</a>&nbsp;type )
+<h3 class=fn><a name="TQApplication-3"></a>TQApplication::TQApplication ( int&nbsp;&amp;&nbsp;argc, char&nbsp;**&nbsp;argv, <a href="tqapplication.html#Type-enum">Type</a>&nbsp;type )
 </h3>
 Constructs an application object with <em>argc</em> command line arguments
 in <em>argv</em>.
@@ -644,7 +644,7 @@ and a few more options.
 <pre>
         // showargs.cpp - displays program arguments in a list box
 
-        #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+        #include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
         #include &lt;<a href="tqlistbox-h.html">tqlistbox.h</a>&gt;
 
         int main( int argc, char **argv )
@@ -1614,7 +1614,7 @@ the tooltip if no tooltip is currently shown.
 The widgets in the list may be deleted by someone else at any time.
 <p> <p>See also <a href="#allWidgets">allWidgets</a>(), <a href="tqwidget.html#isTopLevel-prop">TQWidget::isTopLevel</a>, <a href="tqwidget.html#visible-prop">TQWidget::visible</a>, and <a href="tqptrlist.html#isEmpty">TQPtrList::isEmpty</a>().
 
-<h3 class=fn><a href="tqstring.html">TQString</a> <a name="translate"></a>TQApplication::translate ( const&nbsp;char&nbsp;*&nbsp;context, const&nbsp;char&nbsp;*&nbsp;sourceText, const&nbsp;char&nbsp;*&nbsp;comment = 0, <a href="ntqapplication.html#Encoding-enum">Encoding</a>&nbsp;encoding = DefaultCodec ) const
+<h3 class=fn><a href="tqstring.html">TQString</a> <a name="translate"></a>TQApplication::translate ( const&nbsp;char&nbsp;*&nbsp;context, const&nbsp;char&nbsp;*&nbsp;sourceText, const&nbsp;char&nbsp;*&nbsp;comment = 0, <a href="tqapplication.html#Encoding-enum">Encoding</a>&nbsp;encoding = DefaultCodec ) const
 </h3><p><b>Note:</b> This function is <a href="threads.html#reentrant">reentrant</a> when TQt is built with thread support.</p>
  
 Returns the translation text for <em>sourceText</em>, by querying the
@@ -1652,7 +1652,7 @@ waiting for the lock to become available.
 successfully lock it.
 <p> <p>See also <a href="#lock">lock</a>(), <a href="#unlock">unlock</a>(), and <a href="threads.html">Thread Support in TQt</a>.
 
-<h3 class=fn><a href="ntqapplication.html#Type-enum">Type</a> <a name="type"></a>TQApplication::type () const
+<h3 class=fn><a href="tqapplication.html#Type-enum">Type</a> <a name="type"></a>TQApplication::type () const
 </h3>
 Returns the type of application, Tty, GuiClient or GuiServer.
 
@@ -1903,7 +1903,7 @@ done on an application-wide basis to control debug output.
 <p> To restore the message handler, call <tt>qInstallMsgHandler(0)</tt>.
 <p> Example:
 <pre>
-        #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+        #include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
         #include &lt;stdio.h&gt;
         #include &lt;stdlib.h&gt;
 

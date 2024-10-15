@@ -11,7 +11,7 @@
 #include <tqfile.h>
 #include <tqtextstream.h>
 #include <tqfiledialog.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 void AddressBook::fileNew()
 {

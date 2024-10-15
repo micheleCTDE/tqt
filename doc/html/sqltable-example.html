@@ -44,7 +44,7 @@ This example shows how to use a <a href="tqdatatable.html">TQDataTable</a> to br
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqsqldatabase-h.html">tqsqldatabase.h</a>&gt;
 #include &lt;<a href="tqdatatable-h.html">tqdatatable.h</a>&gt;
 #include &lt;<a href="tqsqlcursor-h.html">tqsqlcursor.h</a>&gt;
@@ -75,7 +75,7 @@ protected:
 
 int main( int argc, char ** argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
 <a name="x2454"></a>    <a href="tqsqldatabase.html">TQSqlDatabase</a> * db = TQSqlDatabase::<a href="tqsqldatabase.html#addDatabase">addDatabase</a>( DRIVER );
 <a name="x2457"></a>    db-&gt;<a href="tqsqldatabase.html#setDatabaseName">setDatabaseName</a>( DATABASE );
@@ -100,11 +100,11 @@ int main( int argc, char ** argv )
     table.<a href="tqdatatable.html#addColumn">addColumn</a>( "address", "Address" );
 <a name="x2465"></a>    table.<a href="tqtable.html#setSorting">setSorting</a>( TRUE );
 
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;table );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;table );
 <a name="x2452"></a>    table.<a href="tqdatatable.html#refresh">refresh</a>(); /* load data */
     table.<a href="tqwidget.html#show">show</a>();    /* show widget */
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

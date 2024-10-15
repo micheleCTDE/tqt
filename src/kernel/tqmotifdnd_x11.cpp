@@ -68,7 +68,7 @@ in doc/dnd.doc, where the documentation system can see it. */
 
 #include "qplatformdefs.h"
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 #ifndef TQT_NO_DRAGANDDROP
 

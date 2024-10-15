@@ -36,7 +36,7 @@
 #include <tqfile.h>
 #include <private/tqrichtext_p.h>
 #include "conf.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpopupmenu.h>
 #include <tqaccel.h>
 

@@ -39,7 +39,7 @@
 #include "sqlformwizardimpl.h"
 #endif
 #include "mainwindowwizard.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 class StandardTemplateWizardInterface : public TemplateWizardInterface, public TQLibraryInterface
 {

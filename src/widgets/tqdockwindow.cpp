@@ -46,7 +46,7 @@
 #include "tqwidgetresizehandler_p.h"
 #include "tqtitlebar_p.h"
 #include "tqpainter.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqtoolbutton.h"
 #include "tqtoolbar.h"
 #include "tqlayout.h"

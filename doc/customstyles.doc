@@ -195,8 +195,8 @@ application's main() function:
 
 int main( int argc, char ** argv )
 {
-    QApplication::setStyle( new CustomStyle() );
-    // do the usual routine on creating your QApplication object etc.
+    TQApplication::setStyle( new CustomStyle() );
+    // do the usual routine on creating your TQApplication object etc.
 }
 \endcode
 

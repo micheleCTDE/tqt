@@ -181,8 +181,8 @@ Makefile
 /examples/xml/outliner/outliner
 /examples/xml/tagreader/tagreader
 /examples/xml/tagreader-with-features/tagreader-with-features
-/include/ntqconfig.h
-/include/ntqmodules.h
+/include/tqconfig.h
+/include/tqmodules.h
 /listvieweditor.h
 /mkspecs/default
 /plugins/designer/
@@ -191,7 +191,7 @@ Makefile
 /plugins/sqldrivers/
 /plugins/styles/
 /qmake/tqmake
-/src/tools/qconfig.cpp
+/src/tools/tqconfig.cpp
 /tools/assistant/finddialog.cpp
 /tools/assistant/finddialog.h
 /tools/assistant/helpdialog.cpp
@@ -294,7 +294,7 @@ Makefile
 /tools/linguist/tutorial/tt2/tt2
 /tools/linguist/tutorial/tt3/tt3
 /tools/msg2tqm/msg2tqm
-/tools/qconfig/qconfig
+/tools/tqconfig/tqconfig
 /tools/qembed/tqembed
 /tools/qtconfig/mainwindowbase.cpp
 /tools/qtconfig/mainwindowbase.h

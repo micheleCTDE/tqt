@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "fontdisplayer.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqslider.h>
 #include <tqspinbox.h>
 #include <tqpainter.h>

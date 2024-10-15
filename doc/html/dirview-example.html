@@ -179,7 +179,7 @@ can be used in any other trees.
 #include &lt;<a href="tqmime-h.html">tqmime.h</a>&gt;
 #include &lt;<a href="tqstrlist-h.html">tqstrlist.h</a>&gt;
 #include &lt;<a href="tqstringlist-h.html">tqstringlist.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqheader-h.html">tqheader.h</a>&gt;
 
 static const char* folder_closed_xpm[]={
@@ -627,7 +627,7 @@ TQString <a name="f481"></a>DirectoryView::fullPath(TQListViewItem* item)
 
 <a name="x1683"></a>void DirectoryView::<a href="tqlistview.html#contentsMouseMoveEvent">contentsMouseMoveEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a>* e )
 {
-    if ( mousePressed &amp;&amp; ( presspos - e-&gt;<a href="tqdropevent.html#pos">pos</a>() ).manhattanLength() &gt; TQApplication::<a href="ntqapplication.html#startDragDistance">startDragDistance</a>() ) {
+    if ( mousePressed &amp;&amp; ( presspos - e-&gt;<a href="tqdropevent.html#pos">pos</a>() ).manhattanLength() &gt; TQApplication::<a href="tqapplication.html#startDragDistance">startDragDistance</a>() ) {
         mousePressed = FALSE;
         <a href="tqlistviewitem.html">TQListViewItem</a> *item = itemAt( contentsToViewport(presspos) );
         if ( item ) {
@@ -703,14 +703,14 @@ const TQPixmap *FileItem::<a href="tqlistviewitem.html#pixmap">pixmap</a>( int i
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqfileinfo-h.html">tqfileinfo.h</a>&gt;
 #include &lt;<a href="tqdir-h.html">tqdir.h</a>&gt;
 #include "dirview.h"
 
 int main( int argc, char ** argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     DirectoryView mw;
 
@@ -731,10 +731,10 @@ int main( int argc, char ** argv )
 <a name="x1719"></a>    mw.<a href="tqwidget.html#resize">resize</a>( 400, 400 );
     mw.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Directory Browser" );
 <a name="x1715"></a>    mw.<a href="tqlistview.html#setAllColumnsShowFocus">setAllColumnsShowFocus</a>( TRUE );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;mw );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;mw );
 <a name="x1717"></a>    mw.<a href="tqwidget.html#show">show</a>();
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

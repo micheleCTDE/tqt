@@ -51,7 +51,7 @@
 #include "tqfontmetrics.h"
 #include "tqpixmap.h"
 #include "tqclipboard.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqvalidator.h"
 #include "tqdragobject.h"
 #include "tqtimer.h"

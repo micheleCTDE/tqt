@@ -38,7 +38,7 @@
 #include "widgetfactory.h"
 
 #include <tqwidget.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqlabel.h>
 
 SizeHandle::SizeHandle( FormWindow *parent, Direction d, WidgetSelection *s )

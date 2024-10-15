@@ -12,7 +12,7 @@
 #include <tqtoolbutton.h>
 #include <tqpixmap.h>
 #include <tqiconset.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqwidgetlist.h>
 #include <tqlabel.h>
 #include <tqtextedit.h>

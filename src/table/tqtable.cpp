@@ -51,7 +51,7 @@
 #include <tqpainter.h>
 #include <tqlineedit.h>
 #include <tqcursor.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqtimer.h>
 #include <tqobjectlist.h>
 #include <tqiconset.h>

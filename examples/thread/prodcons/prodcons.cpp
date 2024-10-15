@@ -1,7 +1,7 @@
 #include <tqthread.h>
 #include <tqwaitcondition.h>
 #include <tqmutex.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqwidget.h>
 #include <tqpushbutton.h>
 #include <tqcheckbox.h>

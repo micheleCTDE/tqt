@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <private/tqpluginmanager_p.h>
 #include <tqstringlist.h>
 #include <tqdir.h>

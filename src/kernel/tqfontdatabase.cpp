@@ -43,7 +43,7 @@
 #ifndef TQT_NO_FONTDATABASE
 
 #include <tqtl.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 #include <private/tqunicodetables_p.h>
 #include "tqfontengine_p.h"
@@ -1330,7 +1330,7 @@ TQString TQFontDatabase::styleString( const TQFont &f )
 
     Example:
 \code
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqfontdatabase.h>
 #include <else.h>
 

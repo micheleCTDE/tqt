@@ -150,7 +150,7 @@ void <a name="f529"></a>StructureParser::setListView( <a href="tqlistview.html">
 *****************************************************************************/
 
 #include "structureparser.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
 #include &lt;<a href="tqxml-h.html">tqxml.h</a>&gt;
 #include &lt;<a href="tqlistview-h.html">tqlistview.h</a>&gt;
@@ -160,7 +160,7 @@ void <a name="f529"></a>StructureParser::setListView( <a href="tqlistview.html">
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
 
     <a href="tqfile.html">TQFile</a> xmlFile( argc == 2 ? argv[1] : "fnord.xml" );
     <a href="tqxmlinputsource.html">TQXmlInputSource</a> source( &amp;xmlFile );
@@ -210,9 +210,9 @@ int main( int argc, char **argv )
              container );
 
 
-    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( container );
+    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( container );
     container-&gt;<a href="tqwidget.html#show">show</a>();
-    return app.<a href="ntqapplication.html#exec">exec</a>();
+    return app.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

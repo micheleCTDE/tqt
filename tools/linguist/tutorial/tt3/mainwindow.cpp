@@ -8,7 +8,7 @@
 #include "printpanel.h"
 
 #include <tqaccel.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqmenubar.h>
 #include <tqmessagebox.h>
 #include <tqpopupmenu.h>

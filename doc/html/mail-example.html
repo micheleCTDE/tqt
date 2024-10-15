@@ -116,7 +116,7 @@ private:
 #include &lt;<a href="tqsocket-h.html">tqsocket.h</a>&gt;
 #include &lt;<a href="tqdns-h.html">tqdns.h</a>&gt;
 #include &lt;<a href="tqtimer-h.html">tqtimer.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqmessagebox-h.html">tqmessagebox.h</a>&gt;
 #include &lt;<a href="tqregexp-h.html">tqregexp.h</a>&gt;
 
@@ -219,7 +219,7 @@ void <a name="f300"></a>Smtp::readyRead()
         return;
     } else {
         // something broke.
-<a name="x708"></a><a name="x704"></a>        TQMessageBox::<a href="tqmessagebox.html#warning">warning</a>( tqApp-&gt;<a href="ntqapplication.html#activeWindow">activeWindow</a>(),
+<a name="x708"></a><a name="x704"></a>        TQMessageBox::<a href="tqmessagebox.html#warning">warning</a>( tqApp-&gt;<a href="tqapplication.html#activeWindow">activeWindow</a>(),
                               <a href="tqobject.html#tr">tr</a>( "TQt Mail Example" ),
                               <a href="tqobject.html#tr">tr</a>( "Unexpected reply from SMTP server:\n\n" ) +
                               response );

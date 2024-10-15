@@ -814,7 +814,7 @@ public:
 	CustomPattern=24
     };
 
-    // documented in qapplication_mac.cpp
+    // documented in tqapplication_mac.cpp
     enum MacintoshVersion {
 	//Unknown
 	MV_Unknown      = 0x0000,
@@ -835,7 +835,7 @@ public:
 	MV_TIGER        = MV_10_DOT_4
     };
 
-    // documented in qapplication_win.cpp
+    // documented in tqapplication_win.cpp
     enum WindowsVersion {
 	WV_32s 		= 0x0001,
 	WV_95 		= 0x0002,
@@ -1005,7 +1005,7 @@ public:
     };
 
     // "handle" type for system objects. Documented as \internal in
-    // qapplication.cpp
+    // tqapplication.cpp
 #if defined(TQ_WS_MAC)
     typedef void * HANDLE;
 #elif defined(TQ_WS_WIN)

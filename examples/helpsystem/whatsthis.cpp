@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqdir.h>
 #include <tqheader.h>
 #include <tqtable.h>

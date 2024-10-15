@@ -45,7 +45,7 @@
 #include "tqpainter.h"
 #include "tqpointarray.h"
 #include "tqcolor.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqregion.h"
 #include "tqbitmap.h"
 #include "tqstyle.h"

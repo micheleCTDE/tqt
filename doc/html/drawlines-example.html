@@ -50,7 +50,7 @@ release the button, and watch the lines get drawn.
 
 #include &lt;<a href="tqwidget-h.html">tqwidget.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;stdlib.h&gt;
 
 
@@ -162,14 +162,14 @@ ConnectWidget::~ConnectWidget()
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
     ConnectWidget connect;
 #ifndef TQT_NO_WIDGET_TOPEXTRA   // for TQt/Embedded minimal build
     connect.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Draw lines");
 #endif
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;connect );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;connect );
     connect.<a href="tqwidget.html#show">show</a>();
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

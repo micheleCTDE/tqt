@@ -10,7 +10,7 @@
 #include <tqimage.h>
 #include <tqbitmap.h>
 #include <tqpainter.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqdropsite.h>
 #include <tqdragobject.h>
 #include <stdio.h>

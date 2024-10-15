@@ -40,7 +40,7 @@
 #ifndef TQT_NO_TOOLTIP
 #include "tqlabel.h"
 #include "tqptrdict.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqguardedptr.h"
 #include "tqtimer.h"
 #include "tqeffects_p.h"

@@ -50,7 +50,7 @@
 #include <tqfiledialog.h>
 #include <tqmessagebox.h>
 #include <tqtimer.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqlistview.h>
 #include <tqfile.h>
 #include <tqtextstream.h>

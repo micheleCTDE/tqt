@@ -42,7 +42,7 @@
 #ifndef TQT_NO_SCROLLBAR
 #include "tqpainter.h"
 #include "tqbitmap.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqtimer.h"
 #include "tqstyle.h"
 #ifndef TQT_NO_CURSOR

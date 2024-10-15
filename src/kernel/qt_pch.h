@@ -23,7 +23,7 @@
 #  endif
 #include <tqmap.h>		    // I must be first!
 #include <private/tqucomextra_p.h>  // All moc genereated code has this include
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqbitmap.h>
 #include <tqcursor.h>
 #include <tqdatetime.h>

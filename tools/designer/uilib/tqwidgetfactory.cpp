@@ -44,7 +44,7 @@
 #include <tqmetaobject.h>
 #include <domtool.h>
 #include <uib.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqtooltip.h>
 #include <tqwhatsthis.h>
 #include <tqobjectlist.h>

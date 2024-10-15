@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "popup.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqlayout.h>
 
 FancyPopup::FancyPopup( TQWidget* parent, const char*  name ):

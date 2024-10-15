@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_LAYOUT
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqwidget.h"
 #include "tqptrlist.h"
 #include "tqsizepolicy.h"

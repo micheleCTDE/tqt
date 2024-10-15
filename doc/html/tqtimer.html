@@ -140,15 +140,15 @@ to bother with a <a href="tqobject.html#timerEvent">timerEvent</a> or
 to create a local TQTimer object.
 <p> Example:
 <pre>
-        #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+        #include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
         #include &lt;<a href="tqtimer-h.html">tqtimer.h</a>&gt;
 
         int main( int argc, char **argv )
         {
-            <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
-            TQTimer::<a href="#singleShot">singleShot</a>( 10*60*1000, &amp;a, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+            <a href="tqapplication.html">TQApplication</a> a( argc, argv );
+            TQTimer::<a href="#singleShot">singleShot</a>( 10*60*1000, &amp;a, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
                 ... // create and show your widgets
-            return a.<a href="ntqapplication.html#exec">exec</a>();
+            return a.<a href="tqapplication.html#exec">exec</a>();
         }
     </pre>
  

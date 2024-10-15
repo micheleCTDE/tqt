@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <tqsocket.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqvbox.h>
 #include <tqhbox.h>
 #include <tqtextview.h>

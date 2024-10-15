@@ -484,19 +484,19 @@ void <a name="f217"></a>ListViews::slotMessageChanged()
 *****************************************************************************/
 
 #include "listviews.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     ListViews listViews;
 <a name="x166"></a>    listViews.<a href="tqwidget.html#resize">resize</a>( 640, 480 );
 <a name="x167"></a>    listViews.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Listview" );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;listViews );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;listViews );
     listViews.<a href="tqwidget.html#show">show</a>();
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

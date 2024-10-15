@@ -90,7 +90,7 @@ Creates the desktop widget.
 .PP
 If the system supports a virtual desktop, this widget will have the size of the virtual desktop; otherwise this widget will have the size of the primary screen.
 .PP
-Instead of using TQDesktopWidget directly, use QApplication::desktop().
+Instead of using TQDesktopWidget directly, use TQApplication::desktop().
 .SH "TQDesktopWidget::~TQDesktopWidget ()"
 Destroy the object and free allocated resources.
 .SH "const TQRect & TQDesktopWidget::availableGeometry ( int screen = -1 ) const"
@@ -128,7 +128,7 @@ Returns a widget that represents the screen with index \fIscreen\fR. This widget
 .PP
 .nf
 .br
-    TQPainter paint( QApplication::desktop()->screen( 0 ), TRUE );
+    TQPainter paint( TQApplication::desktop()->screen( 0 ), TRUE );
 .br
     paint.draw...
 .br

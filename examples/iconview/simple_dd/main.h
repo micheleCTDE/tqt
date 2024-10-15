@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcursor.h>
 #include <tqsplitter.h>
 #include <tqlistbox.h>

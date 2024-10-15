@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqsqldatabase.h>
 #include "book.h"
 #include "../connection.h"

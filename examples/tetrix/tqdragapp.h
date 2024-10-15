@@ -10,7 +10,7 @@
 #ifndef TQDRAGAPP_H
 #define TQDRAGAPP_H
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 class TQDragger;
 

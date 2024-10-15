@@ -9,7 +9,7 @@
 
 #include <tqlabel.h>
 #include <tqbitmap.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqlayout.h>
 #include <tqcursor.h>
 

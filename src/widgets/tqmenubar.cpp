@@ -48,7 +48,7 @@
 #include "tqaccel.h"
 #include "tqpainter.h"
 #include "tqdrawutil.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqguardedptr.h"
 #include "tqlayout.h"
 #include "tqcleanuphandler.h"
@@ -72,7 +72,7 @@ static bool inMenu = FALSE;
 #endif
 
 #if defined(TQ_WS_X11)
-extern int qt_xfocusout_grab_counter; // defined in qapplication_x11.cpp
+extern int qt_xfocusout_grab_counter; // defined in tqapplication_x11.cpp
 #endif
 
 /*!

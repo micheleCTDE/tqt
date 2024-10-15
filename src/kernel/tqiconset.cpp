@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_ICONSET
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqbitmap.h"
 #include "tqcleanuphandler.h"
 #include "tqimage.h"

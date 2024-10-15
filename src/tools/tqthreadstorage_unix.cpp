@@ -38,7 +38,7 @@
 
 #ifdef TQT_THREAD_SUPPORT
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqthread.h"
 #include "qplatformdefs.h"
 

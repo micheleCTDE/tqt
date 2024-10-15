@@ -50,8 +50,8 @@ An example of a complete \c .pro file with four translation source files:
 		      superapp_se.ts
 \endcode
 
-\index QApplication!defaultCodec()
-\index defaultCodec()!QApplication
+\index TQApplication!defaultCodec()
+\index defaultCodec()!TQApplication
 \index DEFAULTCODEC!in Project Files
 \index Chinese Language
 \index Japanese Language

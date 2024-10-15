@@ -56,7 +56,7 @@
 #include "tqbuttongroup.h"
 #include "tqradiobutton.h"
 #include "tqspinbox.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqheader.h"
 #include "tqstyle.h"
 #include "tqstring.h"
@@ -724,11 +724,11 @@ static void parseSpoolInterface( TQListView * printers )
 // Every unix must have its own.  It's a standard.  Here is AIX.
 static void parseQconfig( TQListView * printers )
 {
-    TQFile qconfig( TQString::fromLatin1("/etc/qconfig") );
-    if ( !qconfig.open( IO_ReadOnly ) )
+    TQFile tqconfig( TQString::fromLatin1("/etc/tqconfig") );
+    if ( !tqconfig.open( IO_ReadOnly ) )
 	return;
 
-    TQTextStream ts( &qconfig );
+    TQTextStream ts( &tqconfig );
     TQString line;
 
     TQString stanzaName; // either a queue or a device name

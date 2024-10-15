@@ -10,7 +10,7 @@
 #include "menu.h"
 #include <tqcursor.h>
 #include <tqpopupmenu.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqmessagebox.h>
 #include <tqpixmap.h>
 #include <tqpainter.h>

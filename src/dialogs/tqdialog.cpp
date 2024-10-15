@@ -44,7 +44,7 @@
 
 #include "tqpushbutton.h"
 #include "tqfocusdata.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqobjectlist.h"
 #include "tqwidgetlist.h"
 #include "tqlayout.h"
@@ -675,7 +675,7 @@ bool TQDialog::event( TQEvent *e )
 extern "C" { int XSetTransientForHint( Display *, unsigned long, unsigned long ); }
 #include <private/tqt_x11_p.h>
 #undef FocusIn
-// defined in qapplication_x11.cpp
+// defined in tqapplication_x11.cpp
 extern Atom qt_net_wm_full_placement;
 extern bool qt_net_supports(Atom atom);
 #endif // TQ_WS_X11

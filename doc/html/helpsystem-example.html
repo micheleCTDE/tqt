@@ -455,16 +455,16 @@ location of the documentation files and shows the specified page
 in TQt Assistant.
 
 
-<pre>    #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+<pre>    #include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
     #include "mainwindow.h"
 
     int main( int argc, char** argv )
     {
-        <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+        <a href="tqapplication.html">TQApplication</a> app( argc, argv );
         MainWindow main;
         main.<a href="tqwidget.html#show">show</a>();
-    <a name="x2701"></a>    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;main );
-    <a name="x2700"></a>    return app.<a href="ntqapplication.html#exec">exec</a>();
+    <a name="x2701"></a>    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;main );
+    <a name="x2700"></a>    return app.<a href="tqapplication.html#exec">exec</a>();
     }
 </pre>
 <p> The main function is a standard implementation opening

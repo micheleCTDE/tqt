@@ -13,7 +13,7 @@
 #include <tqfileinfo.h>
 #include <tqmap.h>
 #include <tqdatetime.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcheckbox.h>
 #include <tqurl.h>
 

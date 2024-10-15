@@ -41,7 +41,7 @@
 #include "tqcursor.h"
 #include "tqbitmap.h"
 #include "tqimage.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqdatastream.h"
 #include "tqnamespace.h"
 #include "tqt_x11_p.h"

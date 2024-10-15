@@ -98,7 +98,7 @@ private:
 *****************************************************************************/
 
 #include "tooltip.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;stdlib.h&gt;
 
@@ -218,19 +218,19 @@ TQRect <a name="f254"></a>TellMe::tip( const <a href="tqpoint.html">TQPoint</a> 
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include "tooltip.h"
 
 int main( int argc, char ** argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     TellMe mw;
     mw.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Dynamic Tool Tips" );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;mw );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;mw );
     mw.<a href="tqwidget.html#show">show</a>();
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

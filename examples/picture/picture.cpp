@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpainter.h>
 #include <tqpicture.h>
 #include <tqpixmap.h>

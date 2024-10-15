@@ -47,7 +47,7 @@
 #include "tqwidget.h"
 #include "tqimage.h"
 #include "tqpaintdevicemetrics.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqrichtext_p.h"
 #include "tqregexp.h"
 #include "tqcleanuphandler.h"

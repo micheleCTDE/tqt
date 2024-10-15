@@ -46,7 +46,7 @@ a set of drawing commands.
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqpicture-h.html">tqpicture.h</a>&gt;
 #include &lt;<a href="tqpixmap-h.html">tqpixmap.h</a>&gt;
@@ -132,7 +132,7 @@ void PictureDisplay::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href=
             <a href="tqwidget.html#update">update</a>();
             break;
         case 'q':                               // quit
-<a name="x106"></a>            TQApplication::<a href="ntqapplication.html#exit">exit</a>();
+<a name="x106"></a>            TQApplication::<a href="tqapplication.html#exit">exit</a>();
             break;
     }
 }
@@ -140,7 +140,7 @@ void PictureDisplay::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href=
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );               // TQApplication required!
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );               // TQApplication required!
 
     const char *fileName = "car.pic";           // default picture file name
 
@@ -160,11 +160,11 @@ int main( int argc, char **argv )
         return 0;
     } else {
         PictureDisplay test( fileName );        // create picture display
-        a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;test);                // set main widget
+        a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;test);                // set main widget
         test.<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Picture");
         test.<a href="tqwidget.html#show">show</a>();                            // show it
 
-        return a.<a href="ntqapplication.html#exec">exec</a>();                        // start event loop
+        return a.<a href="tqapplication.html#exec">exec</a>();                        // start event loop
     }
 }
 </pre>

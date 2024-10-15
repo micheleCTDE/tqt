@@ -43,7 +43,7 @@
 
 #if defined (Q_OS_WIN32)
 #include <qt_windows.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #endif
 #include <tqdatetime.h>
 #include <private/tqsqlextension_p.h>

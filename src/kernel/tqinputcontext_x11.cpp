@@ -42,7 +42,7 @@
 
 #include "qplatformdefs.h"
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqwidget.h"
 
 #include "tqt_x11_p.h"

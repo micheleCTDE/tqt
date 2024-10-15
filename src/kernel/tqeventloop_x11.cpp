@@ -38,7 +38,7 @@
 
 #include "tqeventloop_p.h" // includes qplatformdefs.h
 #include "tqeventloop.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqbitarray.h"
 #include "tqcolor_p.h"
 #include "tqt_x11_p.h"
@@ -59,7 +59,7 @@ static const int XKeyRelease = KeyRelease;
 #undef KeyPress
 #undef KeyRelease
 
-// from qapplication.cpp
+// from tqapplication.cpp
 extern bool tqt_is_gui_used;
 
 // from tqeventloop_unix.cpp
@@ -170,7 +170,7 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 				
 						case ClientMessage:
 							{
-							// from qapplication_x11.cpp
+							// from tqapplication_x11.cpp
 							extern Atom tqt_wm_protocols;
 							extern Atom tqt_wm_take_focus;
 							extern Atom qt_qt_scrolldone;
@@ -405,7 +405,7 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 
 bool TQEventLoop::hasPendingEvents() const
 {
-    extern uint qGlobalPostedEventsCount(); // from qapplication.cpp
+    extern uint qGlobalPostedEventsCount(); // from tqapplication.cpp
     return ( qGlobalPostedEventsCount() || XPending( TQPaintDevice::x11AppDisplay() ) );
 }
 

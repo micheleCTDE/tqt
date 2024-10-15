@@ -1,6 +1,6 @@
 #include "tqaccessiblewidget.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqstyle.h>
 #include <tqobjectlist.h>
 #include <tqpushbutton.h>

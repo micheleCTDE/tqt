@@ -64,28 +64,28 @@ void Element::setValuePattern( int valuePattern )
 
 double Element::proX( int index ) const
 {
-    <a href="ntqapplication.html#Q_ASSERT">Q_ASSERT</a>(index &gt;= 0 &amp;&amp; index &lt; MAX_PROPOINTS);
+    <a href="tqapplication.html#Q_ASSERT">Q_ASSERT</a>(index &gt;= 0 &amp;&amp; index &lt; MAX_PROPOINTS);
     return m_propoints[2 * index];
 }
 
 
 double Element::proY( int index ) const
 {
-    <a href="ntqapplication.html#Q_ASSERT">Q_ASSERT</a>(index &gt;= 0 &amp;&amp; index &lt; MAX_PROPOINTS);
+    <a href="tqapplication.html#Q_ASSERT">Q_ASSERT</a>(index &gt;= 0 &amp;&amp; index &lt; MAX_PROPOINTS);
     return m_propoints[(2 * index) + 1];
 }
 
 
 void Element::setProX( int index, double value )
 {
-    <a href="ntqapplication.html#Q_ASSERT">Q_ASSERT</a>(index &gt;= 0 &amp;&amp; index &lt; MAX_PROPOINTS);
+    <a href="tqapplication.html#Q_ASSERT">Q_ASSERT</a>(index &gt;= 0 &amp;&amp; index &lt; MAX_PROPOINTS);
     m_propoints[2 * index] = value;
 }
 
 
 void Element::setProY( int index, double value )
 {
-    <a href="ntqapplication.html#Q_ASSERT">Q_ASSERT</a>(index &gt;= 0 &amp;&amp; index &lt; MAX_PROPOINTS);
+    <a href="tqapplication.html#Q_ASSERT">Q_ASSERT</a>(index &gt;= 0 &amp;&amp; index &lt; MAX_PROPOINTS);
     m_propoints[(2 * index) + 1] = value;
 }
 

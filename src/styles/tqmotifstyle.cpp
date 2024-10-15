@@ -43,7 +43,7 @@
 #if !defined(TQT_NO_STYLE_MOTIF) || defined(QT_PLUGIN)
 
 #include "tqpopupmenu.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqpainter.h"
 #include "tqdrawutil.h"
 #include "tqpixmap.h"

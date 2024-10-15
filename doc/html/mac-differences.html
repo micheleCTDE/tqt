@@ -203,7 +203,7 @@ do this:
                                                kCFURLPOSIXPathStyle);
         const char *pathPtr = CFStringGetCStringPtr(macPath, 
                                                CFStringGetSystemEncoding());
-        <a href="ntqapplication.html#qDebug">tqDebug</a>("Path = %s", pathPtr);
+        <a href="tqapplication.html#qDebug">tqDebug</a>("Path = %s", pathPtr);
         CFRelease(pluginRef);
         CFRelease(macPath);
 </pre>
@@ -253,7 +253,7 @@ one-button mouse support.
 into Mac native menubars. Fitting this into your existing TQt application
 will normally be automatic, however, if you have special needs the TQt/Mac
 implementation currently selects a menubar by starting at the active window
-(ie <a href="ntqapplication.html#activeWindow">TQApplication::activeWindow</a>()), and applying:
+(ie <a href="tqapplication.html#activeWindow">TQApplication::activeWindow</a>()), and applying:
 <p> 1) If the window has a <a href="tqmenubar.html">TQMenuBar</a> then it is used.
 2) If the window is a modal then its menubar is used. If no menubar is
 specified then a default menubar is used (as documented below)

@@ -39,7 +39,7 @@
 **********************************************************************/
 
 #include "tqobjectlist.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqeventloop.h"
 #include "tqeventloop_p.h"
 #include "tqwidget.h"
@@ -78,7 +78,7 @@
 #endif
 
 /*!
-  \class TQApplication ntqapplication.h
+  \class TQApplication tqapplication.h
   \brief The TQApplication class manages the GUI application's control
   flow and main settings.
 
@@ -312,7 +312,7 @@
 
 /*
   The tqt_init() and tqt_cleanup() functions are implemented in the
-  qapplication_xyz.cpp file.
+  tqapplication_xyz.cpp file.
 */
 
 void tqt_init( int *, char **, TQApplication::Type );
@@ -1365,7 +1365,7 @@ TQApplication::~TQApplication()
     \code
 	// showargs.cpp - displays program arguments in a list box
 
-	#include <ntqapplication.h>
+	#include <tqapplication.h>
 	#include <tqlistbox.h>
 
 	int main( int argc, char **argv )
@@ -3155,7 +3155,7 @@ bool TQApplication::hasPendingEvents()
 
 #if !defined(TQ_WS_X11)
 
-// The doc and X implementation of these functions is in qapplication_x11.cpp
+// The doc and X implementation of these functions is in tqapplication_x11.cpp
 
 void TQApplication::flushX()	{}		// do nothing
 
@@ -4045,13 +4045,13 @@ TQ_EXPORT void tqt_dispatchEnterLeave( TQWidget* enter, TQWidget* leave ) {
 
 
 #ifdef TQ_WS_MACX
-extern TQWidget *tqt_tryModalHelperMac( TQWidget * top ); //qapplication_mac.cpp
+extern TQWidget *tqt_tryModalHelperMac( TQWidget * top ); //tqapplication_mac.cpp
 #endif
 
 
 /*!\internal
 
-  Called from qapplication_<platform>.cpp, returns TRUE
+  Called from tqapplication_<platform>.cpp, returns TRUE
   if the widget should accept the event.
  */
 TQ_EXPORT bool tqt_tryModalHelper( TQWidget *widget, TQWidget **rettop ) {

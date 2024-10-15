@@ -9,7 +9,7 @@
 
 #include "scribble.h"
 #include "tabletstats.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqtabwidget.h>
 
 

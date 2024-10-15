@@ -313,11 +313,11 @@ See also setDoubleBuffer().
 .SH "bool TQGLFormat::hasOpenGL ()\fC [static]\fR"
 Returns TRUE if the window system has any OpenGL support; otherwise returns FALSE.
 .PP
-\fBWarning:\fR This function must not be called until the QApplication object has been created.
+\fBWarning:\fR This function must not be called until the TQApplication object has been created.
 .SH "bool TQGLFormat::hasOpenGLOverlays ()\fC [static]\fR"
 Returns TRUE if the window system supports OpenGL overlays; otherwise returns FALSE.
 .PP
-\fBWarning:\fR This function must not be called until the QApplication object has been created.
+\fBWarning:\fR This function must not be called until the TQApplication object has been created.
 .SH "bool TQGLFormat::hasOverlay () const"
 Returns TRUE if overlay plane is enabled; otherwise returns FALSE.
 .PP
@@ -353,7 +353,7 @@ Sets a new default TQGLFormat for the application to \fIf\fR. For example, to se
 .PP
 .nf
 .br
-    QApplication a(argc, argv);
+    TQApplication a(argc, argv);
 .br
     TQGLFormat f;
 .br

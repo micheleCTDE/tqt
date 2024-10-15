@@ -40,14 +40,14 @@ body { background: #ffffff; color: black; }
 **
 ****************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqfont-h.html">tqfont.h</a>&gt;
 #include &lt;<a href="tqvbox-h.html">tqvbox.h</a>&gt;
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     <a href="tqvbox.html">TQVBox</a> box;
     box.<a href="tqwidget.html#resize">resize</a>( 200, 120 );
@@ -55,12 +55,12 @@ int main( int argc, char **argv )
     <a href="tqpushbutton.html">TQPushButton</a> quit( "Quit", &amp;box );
     quit.<a href="tqwidget.html#setFont">setFont</a>( TQFont( "Times", 18, TQFont::Bold ) );
 
-    TQObject::<a href="tqobject.html#connect">connect</a>( &amp;quit, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), &amp;a, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    TQObject::<a href="tqobject.html#connect">connect</a>( &amp;quit, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), &amp;a, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
 
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;box );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;box );
     box.<a href="tqwidget.html#show">show</a>();
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

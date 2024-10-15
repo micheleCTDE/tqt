@@ -41,7 +41,7 @@
 #include <tqpainter.h>
 #include <tqimage.h>
 #include <tqpixmap.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqdragobject.h>
 #include <tqstyle.h>
 

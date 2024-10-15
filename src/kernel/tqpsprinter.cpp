@@ -57,7 +57,7 @@
 #undef Q_PRINTER_USE_TYPE42
 
 #include "tqpainter.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqpaintdevicemetrics.h"
 #include "tqimage.h"
 #include "tqdatetime.h"

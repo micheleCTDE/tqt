@@ -13,7 +13,7 @@
 #include <tqsocket.h>
 #include <tqdns.h>
 #include <tqtimer.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqmessagebox.h>
 #include <tqregexp.h>
 

@@ -520,7 +520,7 @@
     <include location="local" impldecl="in implementation">tqregexp.h</include>
     <include location="local" impldecl="in implementation">tqfile.h</include>
     <include location="local" impldecl="in implementation">tqfiledialog.h</include>
-    <include location="local" impldecl="in implementation">ntqapplication.h</include>
+    <include location="local" impldecl="in implementation">tqapplication.h</include>
     <include location="local" impldecl="in implementation">tqcolor.h</include>
     <include location="local" impldecl="in implementation">tqstring.h</include>
     <include location="local" impldecl="in implementation">tqpainter.h</include>

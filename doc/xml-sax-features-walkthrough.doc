@@ -80,7 +80,7 @@ the XML parser that we implement in \link #structureparser.cpp
 structureparser.cpp. \endlink
 
 \printline main
-\printuntil QApplication
+\printuntil TQApplication
 
 As usual we then create a TQt application object and hand command line arguments
 over to it.

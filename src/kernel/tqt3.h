@@ -258,7 +258,7 @@
 #include <tqvgroupbox.h>
 #include <tqthread.h>
 #include <tqwhatsthis.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqwidgetintdict.h>
 #include <tqfocusdata.h>
 #include <tqwidgetplugin.h>

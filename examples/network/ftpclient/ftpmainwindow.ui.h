@@ -25,7 +25,7 @@
 #include <tqmessagebox.h>
 #include <tqfiledialog.h>
 #include <tqprogressdialog.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 #include "connectdialog.h"
 #include "ftpviewitem.h"

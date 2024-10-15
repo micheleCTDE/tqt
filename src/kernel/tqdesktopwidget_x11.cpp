@@ -37,7 +37,7 @@
 **********************************************************************/
 
 #include "tqdesktopwidget.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqobjectlist.h"
 #include "tqt_x11_p.h"
 #include <cstdlib>
@@ -45,7 +45,7 @@
 // defined in tqwidget_x11.cpp
 extern int qt_x11_create_desktop_on_screen;
 
-// defined in qapplication_x11.cpp
+// defined in tqapplication_x11.cpp
 extern Atom qt_net_workarea;
 extern bool qt_net_supports(Atom atom);
 

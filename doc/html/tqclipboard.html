@@ -82,15 +82,15 @@ between applications.
 uses similar mechanisms. For advanced clipboard usage
 read <a href="dnd.html">the drag-and-drop documentation</a>.
 <p> There is a single TQClipboard object in an application, and you can
-access it using <a href="ntqapplication.html#clipboard">TQApplication::clipboard</a>().
+access it using <a href="tqapplication.html#clipboard">TQApplication::clipboard</a>().
 <p> Example:
 <pre>
-    TQClipboard *cb = TQApplication::<a href="ntqapplication.html#clipboard">clipboard</a>();
+    TQClipboard *cb = TQApplication::<a href="tqapplication.html#clipboard">clipboard</a>();
 
     // Copy text from the clipboard (paste)
     <a href="tqstring.html">TQString</a> text = cb-&gt;<a href="#text">text</a>(TQClipboard::<a href="#Mode-enum">Clipboard</a>);
     if ( !text.<a href="tqstring.html#isNull">isNull</a>() )
-        <a href="ntqapplication.html#qDebug">tqDebug</a>( "The clipboard contains: " + text );
+        <a href="tqapplication.html#qDebug">tqDebug</a>( "The clipboard contains: " + text );
 
     // Copy text into the clipboard
     cb-&gt;<a href="#setText">setText</a>( "This text can be pasted by other programs",

@@ -35,7 +35,7 @@
 #include "syntaxhighlighter_html.h"
 #include "tqstring.h"
 #include "tqmap.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 
 SyntaxHighlighter_HTML::SyntaxHighlighter_HTML()

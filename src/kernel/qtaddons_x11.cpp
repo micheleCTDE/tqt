@@ -32,7 +32,7 @@
 #include <string.h>
 #include <stdlib.h>
 
-extern bool tqt_use_xrender; // defined in qapplication_x11.cpp
+extern bool tqt_use_xrender; // defined in tqapplication_x11.cpp
 
 extern "C" {
 

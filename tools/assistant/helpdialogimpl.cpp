@@ -40,7 +40,7 @@
 #include "tabbedbrowser.h"
 
 #include <tqaccel.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcursor.h>
 #include <tqdir.h>
 #include <tqeventloop.h>

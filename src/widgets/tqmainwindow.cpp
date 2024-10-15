@@ -45,7 +45,7 @@
 #include "tqlayout.h"
 #include "tqobjectlist.h"
 #include "tqintdict.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqptrlist.h"
 #include "tqmap.h"
 #include "tqcursor.h"

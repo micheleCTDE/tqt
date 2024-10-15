@@ -44,7 +44,7 @@
 
 #include "tqptrdict.h"
 #include "tqsocketnotifier.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 
 #ifdef QT_NAS_SUPPORT

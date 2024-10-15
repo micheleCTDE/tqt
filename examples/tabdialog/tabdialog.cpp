@@ -16,7 +16,7 @@
 #include <tqbuttongroup.h>
 #include <tqcheckbox.h>
 #include <tqlistbox.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 TabDialog::TabDialog( TQWidget *parent, const char *name, const TQString &_filename )
     : TQTabDialog( parent, name ), filename( _filename ), fileinfo( filename )

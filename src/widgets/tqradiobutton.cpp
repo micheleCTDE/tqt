@@ -47,7 +47,7 @@
 #include "tqpixmapcache.h"
 #include "tqbitmap.h"
 #include "tqtextstream.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 
 /*!

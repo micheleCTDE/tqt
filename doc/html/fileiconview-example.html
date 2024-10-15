@@ -235,7 +235,7 @@ protected:
 #include &lt;<a href="tqevent-h.html">tqevent.h</a>&gt;
 #include &lt;<a href="tqpopupmenu-h.html">tqpopupmenu.h</a>&gt;
 #include &lt;<a href="tqcursor-h.html">tqcursor.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqwmatrix-h.html">tqwmatrix.h</a>&gt;
 
 #include &lt;stdlib.h&gt;
@@ -688,7 +688,7 @@ TQtFileIconViewItem::~TQtFileIconViewItem()
     : <a href="tqiconview.html">TQIconView</a>( parent, name ), viewDir( dir ), newFolderNum( 0 )
 {
     if ( !iconFolderLockedLarge ) {
-        <a href="ntqapplication.html#qAddPostRoutine">tqAddPostRoutine</a>( cleanup );
+        <a href="tqapplication.html#qAddPostRoutine">tqAddPostRoutine</a>( cleanup );
         <a href="tqwmatrix.html">TQWMatrix</a> m;
 <a name="x876"></a>        m.<a href="tqwmatrix.html#scale">scale</a>( 0.6, 0.6 );
         <a href="tqpixmap.html">TQPixmap</a> iconpix( folder_locked_icon );
@@ -771,7 +771,7 @@ void <a name="f305"></a>TQtFileIconView::newDirectory()
 <a name="x849"></a>        item-&gt;<a href="tqiconviewitem.html#setSelected">setSelected</a>( TRUE, TRUE );
         <a href="tqiconview.html#setCurrentItem">setCurrentItem</a>( item );
         <a href="tqiconview.html#repaintItem">repaintItem</a>( item );
-<a name="x808"></a>        tqApp-&gt;<a href="ntqapplication.html#processEvents">processEvents</a>();
+<a name="x808"></a>        tqApp-&gt;<a href="tqapplication.html#processEvents">processEvents</a>();
 <a name="x845"></a>        item-&gt;<a href="tqiconviewitem.html#rename">rename</a>();
     }
     <a href="tqiconview.html#setAutoArrange">setAutoArrange</a>( TRUE );
@@ -1365,19 +1365,19 @@ void <a name="f337"></a>FileMainWindow::disableMkdir()
 #include "mainwindow.h"
 #include "tqfileiconview.h"
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     FileMainWindow mw;
     mw.<a href="tqwidget.html#resize">resize</a>( 680, 480 );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;mw );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;mw );
     mw.fileView()-&gt;setDirectory( "/" );
 <a name="x900"></a>    mw.<a href="tqwidget.html#show">show</a>();
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

@@ -40,7 +40,7 @@
 
 #ifndef TQT_NO_SPLASHSCREEN
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqpainter.h"
 #include "tqpixmap.h"
 

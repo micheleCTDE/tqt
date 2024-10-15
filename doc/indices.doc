@@ -231,7 +231,7 @@ related classes together. Some classes may appear in more than one group.
 \row 
 \i \link tools.html  Utility Classes \endlink
 \i Collection classes such as list, queue, stack and string, along
-with other classes that can be used without needing QApplication.
+with other classes that can be used without needing TQApplication.
 
 \row 
 \i \link graphics.html   Graphics and Printing \endlink
@@ -450,7 +450,7 @@ programmers and try to make learning TQt as painless as possible.
 The non-GUI classes are general-purpose collection and string classes
 that may be used independently of the GUI classes.
 
-In particular, these classes do not depend on QApplication at all,
+In particular, these classes do not depend on TQApplication at all,
 and so can be used in non-GUI programs.
 
 See also the \link collection.html introduction to the TQt collection

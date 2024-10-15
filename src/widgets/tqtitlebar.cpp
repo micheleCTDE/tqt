@@ -45,10 +45,10 @@
 #ifndef TQT_NO_TITLEBAR
 
 #include <tqcursor.h>
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 #include "tqdatetime.h"
-#include "private/qapplication_p.h"
+#include "private/tqapplication_p.h"
 #include "tqtooltip.h"
 #include "tqimage.h"
 #include "tqtimer.h"

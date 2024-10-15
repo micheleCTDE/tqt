@@ -45,7 +45,7 @@
 #include <private/tqthreadinstance_p.h>
 
 #ifndef QT_H
-#  include "ntqapplication.h"
+#  include "tqapplication.h"
 #endif // QT_H
 
 

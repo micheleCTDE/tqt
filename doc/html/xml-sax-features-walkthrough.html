@@ -55,7 +55,7 @@ namespace URIs.
 <p> Let's begin with the main program of the application. First the boring 
 part: we include all the classes we need:
 <p> <pre>    #include "structureparser.h"
-    #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+    #include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
     #include &lt;<a href="tqfile-h.html">tqfile.h</a>&gt;
     #include &lt;<a href="tqxml-h.html">tqxml.h</a>&gt;
     #include &lt;<a href="tqlistview-h.html">tqlistview.h</a>&gt;
@@ -67,7 +67,7 @@ part: we include all the classes we need:
 the XML parser that we implement in <a href="#structureparser.cpp">structureparser.cpp.</a>
 <p> <pre>    int main( int argc, char **argv )
     {
-        <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+        <a href="tqapplication.html">TQApplication</a> app( argc, argv );
 </pre>
 <p> As usual we then create a TQt application object and hand command line arguments
 over to it.
@@ -176,9 +176,9 @@ FALSE and <em>http://xml.org/sax/features/namespace-prefixes</em> TRUE.
 </pre>
 <p> The second row of the <em>container</em> grid is filled with three labels
 denoting the reader settings that belong to the above listview.
-<p> <pre>        app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( container );
+<p> <pre>        app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( container );
         container-&gt;<a href="tqwidget.html#show">show</a>();
-        return app.<a href="ntqapplication.html#exec">exec</a>();
+        return app.<a href="tqapplication.html#exec">exec</a>();
     }
 </pre>
 <p> Same procedure as with every TQt GUI program: the grid serves as the

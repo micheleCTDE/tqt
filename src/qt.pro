@@ -149,9 +149,9 @@ include($$TOOLS_CPP/qt_tools.pri)
 include($$CODECS_CPP/tqt_codecs.pri)
 include($$STYLES_CPP/qt_styles.pri)
 
-# qconfig.cpp
-exists($$QT_BUILD_TREE/src/tools/qconfig.cpp) {
-    SOURCES += $$QT_BUILD_TREE/src/tools/qconfig.cpp
+# tqconfig.cpp
+exists($$QT_BUILD_TREE/src/tools/tqconfig.cpp) {
+    SOURCES += $$QT_BUILD_TREE/src/tools/tqconfig.cpp
 }
 
 #install directives

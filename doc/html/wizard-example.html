@@ -104,7 +104,7 @@ protected slots:
 #include &lt;<a href="tqlineedit-h.html">tqlineedit.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqvalidator-h.html">tqvalidator.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 <a name="f182"></a>Wizard::Wizard( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
     : <a href="tqwizard.html">TQWizard</a>( parent, name, TRUE )
@@ -327,11 +327,11 @@ void <a name="f187"></a>Wizard::dataChanged( const <a href="tqstring.html">TQStr
 *****************************************************************************/
 
 #include "wizard.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 int main(int argc,char **argv)
 {
-    <a href="ntqapplication.html">TQApplication</a> a(argc,argv);
+    <a href="tqapplication.html">TQApplication</a> a(argc,argv);
 
     Wizard wizard;
     wizard.<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Wizard");

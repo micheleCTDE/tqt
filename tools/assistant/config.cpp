@@ -35,7 +35,7 @@
 #include "profile.h"
 #include "docuparser.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqdir.h>
 #include <tqfile.h>
 #include <tqfileinfo.h>

@@ -20,7 +20,7 @@
 #include <tqstylesheet.h>
 #include <tqmessagebox.h>
 #include <tqfiledialog.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcombobox.h>
 #include <tqevent.h>
 #include <tqlineedit.h>

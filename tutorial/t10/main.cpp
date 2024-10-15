@@ -4,7 +4,7 @@
 **
 ****************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpushbutton.h>
 #include <tqlcdnumber.h>
 #include <tqfont.h>

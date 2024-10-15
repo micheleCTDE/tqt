@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcstring.h>
 #include <tqdatastream.h>
 #include <tqdragobject.h>

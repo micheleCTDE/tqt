@@ -47,7 +47,7 @@
 #include "tqcursor.h"
 #include "tqlabel.h"
 #include "tqwidgetstack.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqptrlist.h"
 #include "tqpainter.h"
 #include "tqaccel.h"

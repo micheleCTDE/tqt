@@ -6,7 +6,7 @@
 ** program may be used, distributed and modified without limitation.
 **
 *****************************************************************************/
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqwidget.h>
 #include <tqpushbutton.h>
 #include <tqmultilineedit.h>

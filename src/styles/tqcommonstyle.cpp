@@ -44,7 +44,7 @@
 
 #include "tqmutex.h"
 #include "tqmenubar.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqpainter.h"
 #include "tqdrawutil.h"
 #include "tqpixmap.h"

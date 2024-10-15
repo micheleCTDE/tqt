@@ -42,7 +42,7 @@
 #ifndef TQT_NO_DRAWUTIL
 #include "tqbitmap.h"
 #include "tqpixmapcache.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqpainter.h"
 
 /*!

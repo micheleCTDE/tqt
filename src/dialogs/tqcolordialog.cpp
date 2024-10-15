@@ -53,7 +53,7 @@
 #include "tqvalidator.h"
 #include "tqdragobject.h"
 #include "tqgridview.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 #include "tqsettings.h"
 #include "tqpopupmenu.h"

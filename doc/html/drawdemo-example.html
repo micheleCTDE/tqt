@@ -52,7 +52,7 @@ You can easily add you own drawing functions.
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqradiobutton-h.html">tqradiobutton.h</a>&gt;
 #include &lt;<a href="tqbuttongroup-h.html">tqbuttongroup.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;math.h&gt;
 
 //
@@ -342,12 +342,12 @@ void DrawView::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpai
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
     DrawView   draw;
-    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;draw );
+    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;draw );
     draw.<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Drawdemo");
     draw.<a href="tqwidget.html#show">show</a>();
-    return app.<a href="ntqapplication.html#exec">exec</a>();
+    return app.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

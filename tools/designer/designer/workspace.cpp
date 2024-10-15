@@ -46,7 +46,7 @@
 #include <tqheader.h>
 #include <tqdragobject.h>
 #include <tqfileinfo.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpainter.h>
 #include <tqpen.h>
 #include <tqobjectlist.h>

@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqtranslator.h>
 #include <tqfileinfo.h>
 #include <tqmessagebox.h>

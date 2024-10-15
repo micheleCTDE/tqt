@@ -22,7 +22,7 @@
 #include <tqstatusbar.h>
 #include <tqmessagebox.h>
 #include <tqprinter.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpushbutton.h>
 #include <tqaccel.h>
 #include <tqtextstream.h>

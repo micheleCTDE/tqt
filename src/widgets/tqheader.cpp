@@ -45,7 +45,7 @@
 #include "tqpixmap.h"
 #include "tqbitarray.h"
 #include "tqptrvector.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 
 class TQHeaderData

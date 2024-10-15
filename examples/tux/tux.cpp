@@ -1,4 +1,4 @@
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqwidget.h>
 #include <tqimage.h>
 #include <tqpixmap.h>

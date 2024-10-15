@@ -155,19 +155,19 @@ private:
 *****************************************************************************/
 
 #include "rangecontrols.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     RangeControls rangecontrols;
     rangecontrols.<a href="tqwidget.html#resize">resize</a>( 500, 300 );
     rangecontrols.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Range Control Widgets" );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;rangecontrols );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;rangecontrols );
     rangecontrols.<a href="tqwidget.html#show">show</a>();
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

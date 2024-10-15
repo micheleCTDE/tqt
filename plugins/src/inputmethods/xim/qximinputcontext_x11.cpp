@@ -45,7 +45,7 @@ const int XKeyRelease = KeyRelease;
 
 #include "qplatformdefs.h"
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqwidget.h"
 #include "tqstring.h"
 #include "tqptrlist.h"
@@ -63,7 +63,7 @@ const int XKeyRelease = KeyRelease;
 
 // #define QT_XIM_DEBUG
 
-// from qapplication_x11.cpp
+// from tqapplication_x11.cpp
 static XIM	qt_xim = 0;
 extern XIMStyle	qt_xim_style;
 extern XIMStyle	qt_xim_preferred_style;

@@ -7,7 +7,7 @@
 ** place of a destructor.
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcursor.h>
 #include <tqeventloop.h>
 #include <tqfile.h>

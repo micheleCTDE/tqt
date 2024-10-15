@@ -410,9 +410,9 @@ always returns TRUE.
 <pre>
         TQFileInfo fi( "/tmp/archive.tar.gz" );
         if ( fi.<a href="#permission">permission</a>( TQFileInfo::<a href="#PermissionSpec-enum">WriteUser</a> | TQFileInfo::<a href="#PermissionSpec-enum">ReadGroup</a> ) )
-            <a href="ntqapplication.html#qWarning">tqWarning</a>( "I can change the file; my group can read the file" );
+            <a href="tqapplication.html#qWarning">tqWarning</a>( "I can change the file; my group can read the file" );
         if ( fi.<a href="#permission">permission</a>( TQFileInfo::<a href="#PermissionSpec-enum">WriteGroup</a> | TQFileInfo::<a href="#PermissionSpec-enum">WriteOther</a> ) )
-            <a href="ntqapplication.html#qWarning">tqWarning</a>( "The group or others can change the file" );
+            <a href="tqapplication.html#qWarning">tqWarning</a>( "The group or others can change the file" );
     </pre>
  
 <p> <p>See also <a href="#isReadable">isReadable</a>(), <a href="#isWritable">isWritable</a>(), and <a href="#isExecutable">isExecutable</a>().

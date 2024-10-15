@@ -40,7 +40,7 @@
 #include <tqmenubar.h>
 #include <tqlineedit.h>
 #include <tqtooltip.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqsignalmapper.h>
 #include <tqstylefactory.h>
 #include <tqworkspace.h>

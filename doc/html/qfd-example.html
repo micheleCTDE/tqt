@@ -98,7 +98,7 @@ public:
 *****************************************************************************/
 
 #include "fontdisplayer.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqslider-h.html">tqslider.h</a>&gt;
 #include &lt;<a href="tqspinbox-h.html">tqspinbox.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
@@ -117,7 +117,7 @@ public:
     <a href="tqframe.html#setFrameStyle">setFrameStyle</a>(Panel|Sunken);
     <a href="tqframe.html#setMargin">setMargin</a>(8);
     setRow(0);
-<a name="x1979"></a>    tablefont = TQApplication::<a href="ntqapplication.html#font">font</a>();
+<a name="x1979"></a>    tablefont = TQApplication::<a href="tqapplication.html#font">font</a>();
 }
 
 <a name="x1996"></a>TQSize FontRowTable::<a href="tqwidget.html#sizeHint">sizeHint</a>() const
@@ -259,7 +259,7 @@ void <a name="f534"></a>FontRowTable::chooseFont()
 
 #include "fontdisplayer.h"
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqslider-h.html">tqslider.h</a>&gt;
 #include &lt;<a href="tqpainter-h.html">tqpainter.h</a>&gt;
 #include &lt;<a href="tqstatusbar-h.html">tqstatusbar.h</a>&gt;
@@ -268,17 +268,17 @@ void <a name="f534"></a>FontRowTable::chooseFont()
 
 int main(int argc, char** argv)
 {
-    <a href="ntqapplication.html">TQApplication</a> app(argc,argv);
+    <a href="tqapplication.html">TQApplication</a> app(argc,argv);
 
     FontDisplayer m;
 <a name="x2013"></a>    <a href="tqsize.html">TQSize</a> sh = m.<a href="tqmainwindow.html#centralWidget">centralWidget</a>()-&gt;sizeHint();
 <a name="x2017"></a>    m.<a href="tqwidget.html#resize">resize</a>(sh.<a href="tqsize.html#width">width</a>(),
 <a name="x2016"></a><a name="x2015"></a>             sh.<a href="tqsize.html#height">height</a>()+3*m.<a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;height());
-    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>(&amp;m);
+    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>(&amp;m);
     m.<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - TQFD");
 <a name="x2014"></a>    m.<a href="tqwidget.html#show">show</a>();
 
-    return app.<a href="ntqapplication.html#exec">exec</a>();
+    return app.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

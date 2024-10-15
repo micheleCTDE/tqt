@@ -14,7 +14,7 @@
 //
 
 #include <tqgl.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <math.h>
 
 #if defined(Q_CC_MSVC)

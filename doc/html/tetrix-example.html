@@ -51,14 +51,14 @@ This is the TQt implementation of the well known game Tetris.
 
 int main( int argc, char **argv )
 {
-<a name="x354"></a>    TQApplication::<a href="ntqapplication.html#setColorSpec">setColorSpec</a>( TQApplication::CustomColor );
+<a name="x354"></a>    TQApplication::<a href="tqapplication.html#setColorSpec">setColorSpec</a>( TQApplication::CustomColor );
     TQDragApplication a(argc,argv);
     TQTetrix *tetrix = new TQTetrix;
 <a name="x356"></a>    tetrix-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("Tetrix");
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>(tetrix);
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>(tetrix);
     tetrix-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Tetrix");
     tetrix-&gt;<a href="tqwidget.html#show">show</a>();
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

@@ -1,7 +1,7 @@
 #include <tqstatusbar.h>
 #include <tqmessagebox.h>
 #include <tqmenubar.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqimage.h>
 
 #include "canvas.h"

@@ -35,7 +35,7 @@
 #define GLOBALDEFS_H
 
 #include <tqcolor.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 #define BOXLAYOUT_DEFAULT_MARGIN 11
 #define BOXLAYOUT_DEFAULT_SPACING 6

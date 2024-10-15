@@ -78,12 +78,12 @@ in child widgets.
     Classes</a>).
 <p> Example of use:
 <pre>
-    #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+    #include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
     #include &lt;<a href="tqglcolormap-h.html">tqglcolormap.h</a>&gt;
 
     int main()
     {
-        <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+        <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
         MySuperGLWidget widget( 0 ); // A TQGLWidget in color-index mode
         TQGLColormap colormap;
@@ -95,7 +95,7 @@ in child widgets.
 
         widget.setColormap( colormap );
         widget.show();
-        return a.<a href="ntqapplication.html#exec">exec</a>();
+        return a.<a href="tqapplication.html#exec">exec</a>();
     }
     </pre>
  

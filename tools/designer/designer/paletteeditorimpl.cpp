@@ -40,7 +40,7 @@
 
 #include <tqcheckbox.h>
 #include <tqcombobox.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpushbutton.h>
 
 PaletteEditor::PaletteEditor( FormWindow *fw, TQWidget * parent, const char * name, bool modal, WFlags f )

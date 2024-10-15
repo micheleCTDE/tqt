@@ -13,7 +13,7 @@
 #include <tqpushbutton.h>
 #include <tqradiobutton.h>
 #include <tqbuttongroup.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <math.h>
 
 //

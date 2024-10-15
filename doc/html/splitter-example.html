@@ -46,7 +46,7 @@ decide for themselves how much space each child item should get.
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqlabel-h.html">tqlabel.h</a>&gt;
 #include &lt;<a href="tqsplitter-h.html">tqsplitter.h</a>&gt;
 #include &lt;<a href="tqmultilineedit-h.html">tqmultilineedit.h</a>&gt;
@@ -95,7 +95,7 @@ private:
 
 int main( int argc, char ** argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     <a href="tqsplitter.html">TQSplitter</a> *s1 = new <a href="tqsplitter.html">TQSplitter</a>( TQSplitter::Vertical, 0 , "main" );
 
@@ -125,10 +125,10 @@ int main( int argc, char ** argv )
     s2-&gt;<a href="tqsplitter.html#setOpaqueResize">setOpaqueResize</a>( TRUE );
     s3-&gt;<a href="tqsplitter.html#setOpaqueResize">setOpaqueResize</a>( TRUE );
 
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( s1 );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( s1 );
     s1-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Splitters");
     s1-&gt;<a href="tqwidget.html#show">show</a>();
-    int result = a.<a href="ntqapplication.html#exec">exec</a>();
+    int result = a.<a href="tqapplication.html#exec">exec</a>();
     delete s1;
     return result;
 }

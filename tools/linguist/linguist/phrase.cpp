@@ -33,7 +33,7 @@
 
 #include "phrase.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcstring.h>
 #include <tqfile.h>
 #include <tqmessagebox.h>

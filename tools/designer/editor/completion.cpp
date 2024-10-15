@@ -38,7 +38,7 @@
 #include <tqvbox.h>
 #include <tqmap.h>
 #include <private/tqrichtext_p.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqregexp.h>
 #include "arghintwidget.h"
 #include <tqsizegrip.h>

@@ -48,7 +48,7 @@
 #include "tqbitmap.h"
 #include "tqpopupmenu.h"
 #include "tqguardedptr.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqtoolbar.h"
 #include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)

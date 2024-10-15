@@ -41,7 +41,7 @@
 
 #include "qplatformdefs.h"
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqwidget.h"
 #include "tqpopupmenu.h"
 

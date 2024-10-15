@@ -4,7 +4,7 @@
 #include "setdataform.h"
 
 #include <tqaction.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqcombobox.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>

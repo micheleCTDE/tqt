@@ -44,7 +44,7 @@
 #include "tqdrawutil.h"
 #include "tqtimer.h"
 #include "tqbitmap.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 #include "tqaccessible.h"

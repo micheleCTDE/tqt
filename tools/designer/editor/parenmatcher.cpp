@@ -36,7 +36,7 @@
 
 #include "tqtextedit.h"
 #include <private/tqrichtext_p.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 ParenMatcher::ParenMatcher()
 {

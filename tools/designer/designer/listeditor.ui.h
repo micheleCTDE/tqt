@@ -7,7 +7,7 @@
 *****************************************************************************/
 
 #include <tqheader.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 void ListEditor::init()
 {

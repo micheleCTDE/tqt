@@ -62,8 +62,8 @@ display messages which you don't need the user to see more than once. To use
 TQErrorMessage like this, you create the dialog in the usual way and call the
 <a href="#message">message</a>() slot, or connect signals to it.
 <p> <li> For developers. In this context the static <a href="#qtHandler">qtHandler</a>() installs
-a message handler using <a href="ntqapplication.html#qInstallMsgHandler">qInstallMsgHandler</a>() and creates a TQErrorMessage
-that displays <a href="ntqapplication.html#qDebug">tqDebug</a>(), <a href="ntqapplication.html#qWarning">tqWarning</a>() and <a href="ntqapplication.html#qFatal">tqFatal</a>() messages.
+a message handler using <a href="tqapplication.html#qInstallMsgHandler">qInstallMsgHandler</a>() and creates a TQErrorMessage
+that displays <a href="tqapplication.html#qDebug">tqDebug</a>(), <a href="tqapplication.html#qWarning">tqWarning</a>() and <a href="tqapplication.html#qFatal">tqFatal</a>() messages.
 </ol>
 <p> In both cases TQErrorMessage will queue pending messages, and display
 them (or not) in order, as soon as the user presses Enter or clicks OK

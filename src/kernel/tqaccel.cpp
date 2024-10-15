@@ -43,7 +43,7 @@
 #ifndef TQT_NO_ACCEL
 
 #include "tqsignal.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqwidget.h"
 #include "tqptrlist.h"
 #include "tqwhatsthis.h"

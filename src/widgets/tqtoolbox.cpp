@@ -48,7 +48,7 @@
 #include <tqpainter.h>
 #include <tqstyle.h>
 #include <tqobjectlist.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqwidgetlist.h>
 #include <tqlayout.h>
 #include <tqvaluelist.h>

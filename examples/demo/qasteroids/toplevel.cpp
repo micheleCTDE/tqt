@@ -10,7 +10,7 @@
 #include <tqlcdnumber.h>
 #include <tqpushbutton.h>
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 #include "toplevel.h"
 #include "ledmeter.h"

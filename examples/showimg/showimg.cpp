@@ -15,7 +15,7 @@
 #include <tqpopupmenu.h>
 #include <tqlabel.h>
 #include <tqpainter.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqclipboard.h>
 
 

@@ -11,7 +11,7 @@
 
 #include <tqmultilineedit.h>
 #include <tqpushbutton.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqlayout.h>
 
 Rot13::Rot13()

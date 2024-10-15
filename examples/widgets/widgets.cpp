@@ -10,7 +10,7 @@
 #include <tqmessagebox.h>
 #include <tqpixmap.h>
 #include <tqlayout.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 // Standard TQt widgets
 

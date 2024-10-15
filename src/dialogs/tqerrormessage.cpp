@@ -42,7 +42,7 @@
 
 #ifndef TQT_NO_ERRORMESSAGE
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqcheckbox.h"
 #include "tqdict.h"
 #include "tqlabel.h"

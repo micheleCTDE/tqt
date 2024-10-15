@@ -20,7 +20,7 @@
 #include "../richtext/richtext.h"
 
 #include <tqtabwidget.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpopupmenu.h>
 #include <tqmenubar.h>
 #include <tqmessagebox.h>

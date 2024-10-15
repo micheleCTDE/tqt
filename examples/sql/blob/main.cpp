@@ -7,7 +7,7 @@
 **
 *****************************************************************************/
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqsqldatabase.h>
 #include <tqsqlquery.h>
 #include <tqsqlcursor.h>

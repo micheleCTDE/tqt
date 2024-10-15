@@ -9,7 +9,7 @@
 
 #include "canvas.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpainter.h>
 #include <tqevent.h>
 #include <tqrect.h>

@@ -113,7 +113,7 @@ private:
 #include &lt;<a href="tqdrawutil-h.html">tqdrawutil.h</a>&gt;
 #include &lt;<a href="tqcheckbox-h.html">tqcheckbox.h</a>&gt;
 #include &lt;<a href="tqevent-h.html">tqevent.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 // The main game of life widget
 
@@ -249,17 +249,17 @@ void <a name="f521"></a>LifeWidget::nextGeneration()
 *****************************************************************************/
 
 #include "lifedlg.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;stdlib.h&gt;
 
 void usage()
 {
-    <a href="ntqapplication.html#qWarning">tqWarning</a>( "Usage: life [-scale scale]" );
+    <a href="tqapplication.html#qWarning">tqWarning</a>( "Usage: life [-scale scale]" );
 }
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     int scale = 10;
 
@@ -277,11 +277,11 @@ int main( int argc, char **argv )
         scale = 2;
 
     LifeDialog *life = new LifeDialog( scale );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( life );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( life );
     life-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Life");
     life-&gt;<a href="tqwidget.html#show">show</a>();
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

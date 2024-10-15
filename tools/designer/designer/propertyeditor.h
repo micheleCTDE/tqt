@@ -40,7 +40,7 @@
 #include <tqptrlist.h>
 #include <tqguardedptr.h>
 #include <tqtabwidget.h>
-#include <ntqmodules.h>
+#include <tqmodules.h>
 #include <tqptrlist.h>
 #include <tqlayout.h>
 #include <tqcheckbox.h>

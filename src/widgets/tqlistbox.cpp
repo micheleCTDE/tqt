@@ -51,7 +51,7 @@
 #include "tqpainter.h"
 #include "tqstrlist.h"
 #include "tqpixmap.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqptrdict.h"
 #include "tqtimer.h"
 #include "tqstringlist.h"

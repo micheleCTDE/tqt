@@ -35,7 +35,7 @@
 #include "helpdialogimpl.h"
 #include "config.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqserversocket.h>
 #include <tqsocket.h>
 #include <tqpixmap.h>

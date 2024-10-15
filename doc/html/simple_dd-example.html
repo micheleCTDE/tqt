@@ -47,7 +47,7 @@ functionality.
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqcursor-h.html">tqcursor.h</a>&gt;
 #include &lt;<a href="tqsplitter-h.html">tqsplitter.h</a>&gt;
 #include &lt;<a href="tqlistbox-h.html">tqlistbox.h</a>&gt;
@@ -262,13 +262,13 @@ void <a name="f588"></a>DDIconView::slotNewItem( <a href="tqdropevent.html">TQDr
 
 int main( int argc, char *argv[] )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
 
     // Create and show the widgets
     <a href="tqsplitter.html">TQSplitter</a> *split = new <a href="tqsplitter.html">TQSplitter</a>();
     DDIconView *iv   = new DDIconView( split );
     (void)             new DDListBox( split );
-    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( split );
+    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( split );
     split-&gt;<a href="tqwidget.html#resize">resize</a>( 600, 400 );
     split-&gt;<a href="tqwidget.html#show">show</a>();
 
@@ -286,7 +286,7 @@ int main( int argc, char *argv[] )
     item = new DDIconViewItem( iv, "Blue",  TQPixmap( blue_icon ) );
     item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
 
-    return app.<a href="ntqapplication.html#exec">exec</a>();
+    return app.<a href="tqapplication.html#exec">exec</a>();
 }
 
 

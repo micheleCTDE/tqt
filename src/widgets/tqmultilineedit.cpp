@@ -46,7 +46,7 @@
 #include "tqclipboard.h"
 #include "tqpixmap.h"
 #include "tqregexp.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqdragobject.h"
 #include "tqpopupmenu.h"
 #include "tqtimer.h"

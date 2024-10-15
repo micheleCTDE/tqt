@@ -36,7 +36,7 @@
 
 #include "glade2ui.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqfile.h>
 #include <tqimage.h>
 #include <tqprogressdialog.h>

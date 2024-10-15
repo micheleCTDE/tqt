@@ -804,7 +804,7 @@ void TQUic::createFormImpl( const TQDomElement &e )
 	    TQString name = getClassName( nl.item(i).toElement() );
 	    if ( name == "Spacer" ) {
 		globalIncludes += "tqlayout.h";
-		globalIncludes += "ntqapplication.h";
+		globalIncludes += "tqapplication.h";
 		continue;
 	    }
 	    if (( name.mid( 1 ) == "ListView" ) || ( name.mid( 2 ) == "ListView" ))

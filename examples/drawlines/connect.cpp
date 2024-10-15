@@ -9,7 +9,7 @@
 
 #include <tqwidget.h>
 #include <tqpainter.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <stdlib.h>
 
 

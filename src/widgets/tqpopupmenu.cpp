@@ -44,7 +44,7 @@
 #include "tqaccel.h"
 #include "tqpainter.h"
 #include "tqdrawutil.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqpixmap.h"
 #include "tqpixmapcache.h"
 #include "tqtimer.h"

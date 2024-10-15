@@ -34,7 +34,7 @@
 #include "tqcompletionedit.h"
 #include <tqlistbox.h>
 #include <tqsizegrip.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqvbox.h>
 
 TQCompletionEdit::TQCompletionEdit( TQWidget *parent, const char *name )

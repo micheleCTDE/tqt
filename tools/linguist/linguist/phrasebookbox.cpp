@@ -40,7 +40,7 @@
 #include "phrasebookbox.h"
 #include "phraselv.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqlabel.h>
 #include <tqlayout.h>
 #include <tqlineedit.h>

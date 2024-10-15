@@ -820,7 +820,7 @@ void tqObsolete(	 const char *message )
 
     Example:
     \code
-	#include <ntqapplication.h>
+	#include <tqapplication.h>
 	#include <stdio.h>
 	#include <stdlib.h>
 

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "structureparser.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqfile.h>
 #include <tqxml.h>
 #include <tqlistview.h>

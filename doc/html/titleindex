@@ -140,8 +140,8 @@ TQAction Examples | tqaction-examples.html
 TQAction Member List | tqaction-members.html
 TQActionGroup Class | tqactiongroup.html
 TQActionGroup Member List | tqactiongroup-members.html
-QApplication Class | ntqapplication.html
-QApplication Member List | qapplication-members.html
+TQApplication Class | tqapplication.html
+TQApplication Member List | tqapplication-members.html
 TQAsciiCache Class | tqasciicache.html
 TQAsciiCache Member List | tqasciicache-members.html
 TQAsciiCacheIterator Class | tqasciicacheiterator.html
@@ -1039,7 +1039,7 @@ iconview/simple_dd/main.h Example File | iconview-simple_dd-main-h.html
 tqaccel.h Include File | tqaccel-h.html
 tqaccessible.h Include File | tqaccessible-h.html
 tqaction.h Include File | tqaction-h.html
-ntqapplication.h Include File | qapplication-h.html
+tqapplication.h Include File | tqapplication-h.html
 tqasciicache.h Include File | tqasciicache-h.html
 tqasciidict.h Include File | tqasciidict-h.html
 tqassistantclient.h Include File | tqassistantclient-h.html

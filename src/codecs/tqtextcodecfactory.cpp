@@ -43,7 +43,7 @@
 #ifndef TQT_NO_TEXTCODEC
 
 #ifndef TQT_NO_COMPONENT
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqcleanuphandler.h"
 #include <private/tqpluginmanager_p.h>
 #include "tqtextcodecinterface_p.h"

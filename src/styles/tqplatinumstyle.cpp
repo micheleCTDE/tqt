@@ -42,7 +42,7 @@
 
 #if !defined(TQT_NO_STYLE_PLATINUM) || defined(QT_PLUGIN)
 
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqcombobox.h"
 #include "tqdrawutil.h"
 #include "tqpainter.h"

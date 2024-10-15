@@ -102,7 +102,7 @@ set the background color to the transparent color, so that the OpenGL
 image shows through except where explicitly overpainted.
 
 Note: to use this technique, you must not use the "ManyColor" or
-"TrueColor" ColorSpec for QApplication, because this will force
+"TrueColor" ColorSpec for TQApplication, because this will force
 the normal TQt widgets to use a TrueColor visual, which will typically
 be in the main plane, not in the overlay plane as desired.
 

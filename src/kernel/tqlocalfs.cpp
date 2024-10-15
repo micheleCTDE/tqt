@@ -45,7 +45,7 @@
 #include "tqfileinfo.h"
 #include "tqfile.h"
 #include "tqurlinfo.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqurloperator.h"
 #include "tqguardedptr.h"
 

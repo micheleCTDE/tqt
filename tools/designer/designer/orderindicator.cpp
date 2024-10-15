@@ -38,7 +38,7 @@
 
 #include <tqpainter.h>
 #include <tqbitmap.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 OrderIndicator::OrderIndicator( int i, TQWidget* w, FormWindow *fw )
     : TQWidget( fw, "order_indicator", WMouseNoMask ), formWindow( fw )

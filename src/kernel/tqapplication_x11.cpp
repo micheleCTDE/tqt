@@ -42,7 +42,7 @@
 // been in use (e.g. in the KDE wm ) before the introduction of a version
 // map. One might want to turn some of them into propert public API and
 // provide a proper alternative for others. See also the exports in
-// qapplication_win.cpp which suggest a unification.
+// tqapplication_win.cpp which suggest a unification.
 
 #include "qplatformdefs.h"
 
@@ -61,8 +61,8 @@
 # undef truncate
 #endif
 
-#include "ntqapplication.h"
-#include "qapplication_p.h"
+#include "tqapplication.h"
+#include "tqapplication_p.h"
 #include "tqcolor_p.h"
 #include "tqcursor.h"
 #include "tqwidget.h"
@@ -487,14 +487,14 @@ extern Atom qt_xdnd_finished;
 extern Atom qt_xdnd_selection;
 extern bool qt_xdnd_dragging;
 
-// gui or non-gui from qapplication.cpp
+// gui or non-gui from tqapplication.cpp
 extern bool tqt_is_gui_used;
 extern bool tqt_app_has_font;
 
 static bool qt_x11_cmdline_font = false;
 
 
-extern bool tqt_resolve_symlinks; // from qapplication.cpp
+extern bool tqt_resolve_symlinks; // from tqapplication.cpp
 
 // Paint event clipping magic
 extern void qt_set_paintevent_clipping( TQPaintDevice* dev, const TQRegion& region);
@@ -1025,7 +1025,7 @@ bool TQApplication::x11_apply_settings()
     }
 
     // read new TQStyle
-    extern bool tqt_explicit_app_style; // defined in qapplication.cpp
+    extern bool tqt_explicit_app_style; // defined in tqapplication.cpp
     TQString stylename = settings.readEntry( "/qt/style" );
     if ( !stylename.isEmpty() && !tqt_explicit_app_style ) {
 	TQApplication::setStyle( stylename );
@@ -6528,7 +6528,7 @@ void TQSmSocketReceiver::socketActivated(int)
 
 
 #undef Bool
-#include "qapplication_x11.moc"
+#include "tqapplication_x11.moc"
 
 TQSessionManager::TQSessionManager( TQApplication * app, TQString &id, TQString& key )
     : TQObject( app, "session manager" )

@@ -48,7 +48,7 @@
 
 #include <tqaccel.h>
 #include <tqaction.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqbitmap.h>
 #include <tqdict.h>
 #include <tqdockarea.h>

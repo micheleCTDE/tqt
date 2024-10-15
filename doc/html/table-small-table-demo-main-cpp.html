@@ -41,7 +41,7 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqtable-h.html">tqtable.h</a>&gt;
 #include &lt;<a href="tqimage-h.html">tqimage.h</a>&gt;
 #include &lt;<a href="tqpixmap-h.html">tqpixmap.h</a>&gt;
@@ -59,7 +59,7 @@ const int numCols = 10;
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
 
     <a href="tqtable.html">TQTable</a> table( numRows, numCols );
 
@@ -85,9 +85,9 @@ int main( int argc, char **argv )
     for ( int j = 0; j &lt; numRows; ++j )
         table.<a href="tqtable.html#setItem">setItem</a>( j, 1, new <a href="tqchecktableitem.html">TQCheckTableItem</a>( &amp;table, "Check me" ) );
 
-    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;table );
+    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;table );
     table.<a href="tqwidget.html#show">show</a>();
-    return app.<a href="ntqapplication.html#exec">exec</a>();
+    return app.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre><!-- eof -->
 <p><address><hr><div align=center>

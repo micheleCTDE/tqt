@@ -44,7 +44,7 @@
 #include "tqsettings.h"
 #include <private/tqcomlibrary_p.h>
 #include "tqdir.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 
 /*!
   \class TQComponentFactory tqcomponentfactory.h

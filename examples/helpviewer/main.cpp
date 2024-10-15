@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "helpwindow.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqdir.h>
 #include <stdlib.h>
 

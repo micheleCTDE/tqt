@@ -38,7 +38,7 @@
 
 #include "tqeventloop_p.h" // includes qplatformdefs.h
 #include "tqeventloop.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqdatetime.h"
 
 #ifdef TQT_THREAD_SUPPORT

@@ -36,7 +36,7 @@
 #include <tqvaluelist.h>
 #include <tqstrlist.h>
 #include <tqmetaobject.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 // STEP1: Include header files of the widgets for which a description
 // should be created here. If you have a widget which is defined in

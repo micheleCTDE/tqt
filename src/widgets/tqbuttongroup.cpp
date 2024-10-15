@@ -42,7 +42,7 @@
 #ifndef TQT_NO_BUTTONGROUP
 #include "tqbutton.h"
 #include "tqptrlist.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqradiobutton.h"
 
 

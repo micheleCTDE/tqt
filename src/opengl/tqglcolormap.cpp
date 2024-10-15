@@ -73,7 +73,7 @@
 
     Example of use:
     \code
-    #include <ntqapplication.h>
+    #include <tqapplication.h>
     #include <tqglcolormap.h>
 
     int main()

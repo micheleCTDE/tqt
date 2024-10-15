@@ -91,7 +91,7 @@
 #include <tqscrollbar.h>
 #include <tqmainwindow.h>
 #include <tqmenubar.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqsplitter.h>
 #include <tqtoolbox.h>
 #include <tqsizegrip.h>

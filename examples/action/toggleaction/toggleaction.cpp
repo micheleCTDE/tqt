@@ -1,4 +1,4 @@
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqmainwindow.h>
 #include <tqtoolbar.h>
 #include <tqaction.h>

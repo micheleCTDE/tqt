@@ -200,7 +200,7 @@ private:	// Disabled copy constructor and operator=
 /*
 *  Macro to be used at the beginning of main(), e.g.
 *
-*   #include <ntqapplication.h>
+*   #include <tqapplication.h>
 *   #include <tqmessagebox.h>
 *   int main( int argc, char**argv )
 *   {

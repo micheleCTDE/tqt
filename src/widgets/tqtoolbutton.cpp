@@ -45,7 +45,7 @@
 #include "tqpainter.h"
 #include "tqpixmap.h"
 #include "tqwmatrix.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 #include "tqmainwindow.h"
 #include "tqtooltip.h"

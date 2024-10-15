@@ -110,13 +110,13 @@ The clipboard offers a simple mechanism to copy and paste data between applicati
 .PP
 TQClipboard supports the same data types that TQDragObject does, and uses similar mechanisms. For advanced clipboard usage read the drag-and-drop documentation.
 .PP
-There is a single TQClipboard object in an application, and you can access it using QApplication::clipboard().
+There is a single TQClipboard object in an application, and you can access it using TQApplication::clipboard().
 .PP
 Example:
 .PP
 .nf
 .br
-    TQClipboard *cb = QApplication::clipboard();
+    TQClipboard *cb = TQApplication::clipboard();
 .br
 .br
     // Copy text from the clipboard (paste)

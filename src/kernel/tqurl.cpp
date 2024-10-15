@@ -1010,7 +1010,7 @@ void TQUrl::setEncodedPathAndQuery( const TQString& pathAndQuery )
     d->cleanPathDirty = TRUE;
 }
 
-extern bool tqt_resolve_symlinks; // defined in qapplication.cpp
+extern bool tqt_resolve_symlinks; // defined in tqapplication.cpp
 
 /*!
     Returns the path of the URL. If \a correct is TRUE, the path is

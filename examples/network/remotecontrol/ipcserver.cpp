@@ -4,7 +4,7 @@
 #include <tqvariant.h>
 #include <tqimage.h>
 #include <tqpalette.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 
 class IpcSocket : public TQSocket
 {

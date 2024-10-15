@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include <tqiconview.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqdragobject.h>
 #include <tqpixmap.h>
 #include <tqiconset.h>

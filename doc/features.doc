@@ -41,12 +41,12 @@
 
 \title The Feature Definition File
 
-By modifying the configured \c ntqconfig.h file from src/tools, you
+By modifying the configured \c tqconfig.h file from src/tools, you
 can define a subset of the full TQt functionality that you wish to
-be available in your installation. The -qconfig option to
+be available in your installation. The -tqconfig option to
 configure is used to select the configuration.
 
-The \c ntqconfig.h definition file simply defines macros to disable
+The \c tqconfig.h definition file simply defines macros to disable
 features. Some features are dependent on other features and these
 dependencies are expressed in \c tqfeatures.h.
 

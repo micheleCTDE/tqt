@@ -366,18 +366,18 @@ void <a name="f224"></a>LineEdits::slotReadOnlyChanged( int i )
 *****************************************************************************/
 
 #include "lineedits.h"
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     LineEdits lineedits;
     lineedits.<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Lineedits" );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;lineedits );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;lineedits );
     lineedits.<a href="tqwidget.html#show">show</a>();
 
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

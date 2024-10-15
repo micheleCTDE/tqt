@@ -302,7 +302,7 @@ bool TQSingleShotTimer::event( TQEvent * )
 
     Example:
     \code
-	#include <ntqapplication.h>
+	#include <tqapplication.h>
 	#include <tqtimer.h>
 
 	int main( int argc, char **argv )

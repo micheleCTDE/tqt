@@ -58,7 +58,7 @@
 #include <tqwidgetstack.h>
 #include <tqtabbar.h>
 #include <tqfeatures.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqtimer.h>
 #include "../interfaces/languageinterface.h"
 #include <tqworkspace.h>

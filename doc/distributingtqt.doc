@@ -100,7 +100,7 @@ Qt searches in the following directories for plugin categories:
 \endlist
 
 Application specific plugin paths can be added using 
-QApplication::addLibraryPath(). The build-directory of TQt is hardcoded
+TQApplication::addLibraryPath(). The build-directory of TQt is hardcoded
 in the TQt library and can be changed as a part of the installation
 process (see the \l distributor-example.html Distributor example).
 

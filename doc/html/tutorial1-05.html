@@ -40,7 +40,7 @@ by using signals and slots, and how to handle resize events.
 **
 ****************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
 #include &lt;<a href="tqslider-h.html">tqslider.h</a>&gt;
 #include &lt;<a href="tqlcdnumber-h.html">tqlcdnumber.h</a>&gt;
@@ -61,7 +61,7 @@ public:
     <a href="tqpushbutton.html">TQPushButton</a> *quit = new <a href="tqpushbutton.html">TQPushButton</a>( "Quit", this, "quit" );
     quit-&gt;<a href="tqwidget.html#setFont">setFont</a>( TQFont( "Times", 18, TQFont::Bold ) );
 
-    <a href="tqobject.html#connect">connect</a>( quit, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    <a href="tqobject.html#connect">connect</a>( quit, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
 
     <a href="tqlcdnumber.html">TQLCDNumber</a> *lcd  = new <a href="tqlcdnumber.html">TQLCDNumber</a>( 2, this, "lcd" );
 
@@ -74,12 +74,12 @@ public:
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
 
     MyWidget w;
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;w );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;w );
     w.<a href="tqwidget.html#show">show</a>();
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 
@@ -87,7 +87,7 @@ int main( int argc, char **argv )
 
 <p> <h2> Line-by-line Walkthrough
 </h2>
-<a name="1"></a><p> <pre>    #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+<a name="1"></a><p> <pre>    #include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
     #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
     #include &lt;<a href="tqslider-h.html">tqslider.h</a>&gt;
     #include &lt;<a href="tqlcdnumber-h.html">tqlcdnumber.h</a>&gt;

@@ -92,7 +92,7 @@ private:
 
 #include &lt;<a href="tqmultilineedit-h.html">tqmultilineedit.h</a>&gt;
 #include &lt;<a href="tqpushbutton-h.html">tqpushbutton.h</a>&gt;
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqlayout-h.html">tqlayout.h</a>&gt;
 
 <a name="f432"></a>Rot13::Rot13()
@@ -104,7 +104,7 @@ private:
 
     <a href="tqpushbutton.html">TQPushButton</a> * quit = new <a href="tqpushbutton.html">TQPushButton</a>( "&amp;Quit", this );
 <a name="x1379"></a>    quit-&gt;<a href="tqwidget.html#setFocusPolicy">setFocusPolicy</a>( NoFocus );
-    <a href="tqobject.html#connect">connect</a>( quit, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="ntqapplication.html#quit">quit</a>()) );
+    <a href="tqobject.html#connect">connect</a>( quit, TQ_SIGNAL(<a href="tqbutton.html#clicked">clicked</a>()), tqApp, TQ_SLOT(<a href="tqapplication.html#quit">quit</a>()) );
 
     <a href="tqgridlayout.html">TQGridLayout</a> * l = new <a href="tqgridlayout.html">TQGridLayout</a>( this, 2, 2, 5 );
 <a name="x1370"></a>    l-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( left, 0, 0 );
@@ -149,13 +149,13 @@ TQString <a name="f435"></a>Rot13::rot13( const <a href="tqstring.html">TQString
 
 int main( int argc, char ** argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> a( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> a( argc, argv );
     Rot13 r;
     r.<a href="tqwidget.html#resize">resize</a>( 400, 400 );
-    a.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;r );
+    a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;r );
     r.<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - ROT13");
     r.<a href="tqwidget.html#show">show</a>();
-    return a.<a href="ntqapplication.html#exec">exec</a>();
+    return a.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

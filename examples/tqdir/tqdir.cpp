@@ -10,7 +10,7 @@
 #include "../dirview/dirview.h"
 #include "tqdir.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqtextview.h>
 #include <tqfileinfo.h>
 #include <tqfile.h>

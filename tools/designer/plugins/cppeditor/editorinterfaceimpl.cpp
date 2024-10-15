@@ -36,7 +36,7 @@
 #include <viewmanager.h>
 #include "cppeditor.h"
 #include <private/tqrichtext_p.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include "completion.h"
 #include <designerinterface.h>
 #include <tqtimer.h>

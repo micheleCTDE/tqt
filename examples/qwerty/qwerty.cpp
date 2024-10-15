@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "qwerty.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqfile.h>
 #include <tqfiledialog.h>
 #include <tqpopupmenu.h>

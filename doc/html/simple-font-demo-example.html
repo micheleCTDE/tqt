@@ -247,16 +247,16 @@ void <a name="f595"></a>Viewer::setFontSubstitutions()
 
 #include "viewer.h"
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
     Viewer * textViewer = new Viewer();
     textViewer-&gt;<a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Simple TQFont Demo" );
-    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( textViewer );
+    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( textViewer );
     textViewer-&gt;<a href="tqwidget.html#show">show</a>();
-    return app.<a href="ntqapplication.html#exec">exec</a>();
+    return app.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre>
 

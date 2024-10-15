@@ -47,7 +47,7 @@
 #include "tqstrlist.h"
 #include "tqpixmap.h"
 #include "tqtimer.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqlineedit.h"
 #include "tqbitmap.h"
 #include "tqeffects_p.h"

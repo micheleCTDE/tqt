@@ -20,7 +20,7 @@
 #include <tqmime.h>
 #include <tqstrlist.h>
 #include <tqstringlist.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqheader.h>
 
 static const char* folder_closed_xpm[]={

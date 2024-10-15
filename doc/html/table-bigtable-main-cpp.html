@@ -41,7 +41,7 @@ body { background: #ffffff; color: black; }
 **
 *****************************************************************************/
 
-#include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
+#include &lt;<a href="tqapplication-h.html">tqapplication.h</a>&gt;
 #include &lt;<a href="tqtable-h.html">tqtable.h</a>&gt;
 
 // Table size
@@ -88,12 +88,12 @@ private:
 
 int main( int argc, char **argv )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv );
+    <a href="tqapplication.html">TQApplication</a> app( argc, argv );
 
     MyTable table( numRows, numCols );
-    app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( &amp;table );
+    app.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( &amp;table );
 <a name="x1292"></a>    table.<a href="tqwidget.html#show">show</a>();
-    return app.<a href="ntqapplication.html#exec">exec</a>();
+    return app.<a href="tqapplication.html#exec">exec</a>();
 }
 </pre><!-- eof -->
 <p><address><hr><div align=center>

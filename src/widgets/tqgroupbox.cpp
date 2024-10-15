@@ -48,7 +48,7 @@
 #include "tqfocusdata.h"
 #include "tqobjectlist.h"
 #include "tqdrawutil.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqstyle.h"
 #include "tqcheckbox.h"
 #include "tqbuttongroup.h"

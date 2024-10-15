@@ -35,7 +35,7 @@
 #include "docuparser.h"
 #include "config.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpushbutton.h>
 #include <tqcheckbox.h>
 #include <tqcolordialog.h>

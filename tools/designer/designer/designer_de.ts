@@ -4444,7 +4444,7 @@ load these files?</source>
     </message>
 </context>
 <context>
-    <name>QApplication</name>
+    <name>TQApplication</name>
     <message>
         <source>Connection</source>
         <translation type="unfinished"></translation>

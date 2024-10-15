@@ -6,7 +6,7 @@
 
 #include "mainwindow.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqstring.h>
 #include <tqtextcodec.h>
 #include <tqtranslator.h>

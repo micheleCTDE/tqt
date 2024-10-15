@@ -37,7 +37,7 @@
 #include "helpdialogimpl.h"
 #include "config.h"
 
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqclipboard.h>
 #include <tqurl.h>
 #include <tqmessagebox.h>

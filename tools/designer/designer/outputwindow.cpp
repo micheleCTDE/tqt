@@ -38,7 +38,7 @@
 
 #include <tqlistview.h>
 #include <tqtextedit.h>
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqheader.h>
 #include <stdlib.h>
 #include <stdio.h>

@@ -8,7 +8,7 @@
 *****************************************************************************/
 
 #include "tooltip.h"
-#include <ntqapplication.h>
+#include <tqapplication.h>
 #include <tqpainter.h>
 #include <stdlib.h>
 

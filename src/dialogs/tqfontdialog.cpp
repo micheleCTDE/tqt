@@ -53,7 +53,7 @@
 #include "tqvgroupbox.h"
 #include "tqhgroupbox.h"
 #include "tqlabel.h"
-#include "ntqapplication.h"
+#include "tqapplication.h"
 #include "tqfontdatabase.h"
 #include "tqstyle.h"
 #include <private/tqfontdata_p.h>
