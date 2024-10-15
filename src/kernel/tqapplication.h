@@ -67,6 +67,12 @@ class TQThread;
 class TQApplication;
 extern TQ_EXPORT TQApplication *tqApp;		// global application object
 
+// X11/X.h defines Time as unsigned long
+TQ_EXPORT void set_tqt_x_time(unsigned long x);
+TQ_EXPORT void set_tqt_x_user_time(unsigned long x);
+TQ_EXPORT unsigned long get_tqt_x_time(void);
+TQ_EXPORT unsigned long get_tqt_x_user_time(void);
+
 
 class TQ_EXPORT TQApplication : public TQObject
 {
