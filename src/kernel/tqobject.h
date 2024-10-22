@@ -50,8 +50,6 @@
 #include "tqnamespace.h"
 #endif // QT_H
 
-#include <tqt.h>
-
 #define TQT_TR_NOOP(x) (x)
 #define TQT_TRANSLATE_NOOP(scope,x) (x)
 

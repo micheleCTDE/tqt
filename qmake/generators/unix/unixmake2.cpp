@@ -1607,18 +1607,18 @@ UnixMakefileGenerator::writePkgConfigFile()     // ### does make sense only for 
 	libs << "QMAKE_LIBS"; //obvious one
     if(project->isActiveConfig("thread"))
 	libs << "QMAKE_LFLAGS_THREAD"; //not sure about this one, but what about things like -pthread?
-    t << "Libs: -L${libdir} -l" << lname.left(lname.length()-Option::libtool_ext.length()) << " ";
-    for(TQStringList::ConstIterator it = libs.begin(); it != libs.end(); ++it)
-	t << project->variables()[(*it)].join(" ") << " ";
+    t << "Libs: -L${libdir} -l" << lname.left(lname.length()-Option::libtool_ext.length());
+    // for(TQStringList::ConstIterator it = libs.begin(); it != libs.end(); ++it)
+	// t << project->variables()[(*it)].join(" ") << " ";
     t << endl;
 
     // flags
     // ### too many
     t << "Cflags: "
-	// << var("QMAKE_CXXFLAGS") << " "
-      << varGlue("PRL_EXPORT_DEFINES","-D"," -D"," ")
-      << project->variables()["PRL_EXPORT_CXXFLAGS"].join(" ")
-	//      << varGlue("DEFINES","-D"," -D"," ")
-      << " -I${includedir}";
+    //  << var("QMAKE_CXXFLAGS") << " "
+    //  << varGlue("PRL_EXPORT_DEFINES","-D"," -D"," ")
+    //  << project->variables()["PRL_EXPORT_CXXFLAGS"].join(" ")
+    //  << varGlue("DEFINES","-D"," -D"," ")
+      << "-DTQT_NO_ASCII_CAST -DTQT_NO_STL -DTQT_NO_COMPAT -DTQT_NO_TRANSLATION -DTQT_THREAD_SUPPORT -D_REENTRANT -I${includedir}";
     t << endl;
 }
