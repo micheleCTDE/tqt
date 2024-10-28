@@ -39,11 +39,6 @@
 **********************************************************************/
 
 #include "ntqglobal.h"
-#if defined(Q_CC_BOR)
-// needed for qsort() because of a std namespace problem on Borland
-#include "qplatformdefs.h"
-#endif
-
 #include "ntqiconview.h"
 
 #ifndef TQT_NO_ICONVIEW
@@ -431,7 +426,6 @@ void TQIconViewItemLineEdit::keyPressEvent( TQKeyEvent *e )
 
 void TQIconViewItemLineEdit::focusOutEvent( TQFocusEvent *e )
 {
-    Q_UNUSED(e) // I need this to get rid of a Borland warning
     if ( e->reason() != TQFocusEvent::Popup )
 	item->cancelRenameItem();
 }

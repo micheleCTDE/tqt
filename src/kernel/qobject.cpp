@@ -418,16 +418,7 @@ static inline bool isIdentChar( char x )
 
 static inline bool isSpace( char x )
 {
-#if defined(Q_CC_BOR)
-  /*
-    Borland C++ 4.5 has a weird isspace() bug.
-    isspace() usually works, but not here.
-    This implementation is sufficient for our internal use: rmWS()
-  */
-    return (uchar) x <= 32;
-#else
     return isspace( (uchar) x );
-#endif
 }
 
 static TQCString qt_rmWS( const char *s )

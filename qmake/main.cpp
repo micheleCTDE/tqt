@@ -50,8 +50,6 @@
 #include <sys/types.h>
 #include <sys/stat.h>
 
-// for Borland, main is defined to qMain which breaks qmake
-#undef main
 #ifdef Q_OS_MAC
 // for qurl
 bool tqt_resolve_symlinks = FALSE;

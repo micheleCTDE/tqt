@@ -79,8 +79,6 @@ tools {
 		  $$TOOLS_CPP/qthreadstorage_win.cpp \
 		  $$TOOLS_CPP/qcriticalsection_p.cpp
 
-	win32-borland:SOURCES += $$TOOLS_CPP/qwinexport.cpp
-
 	wince-* {
 		SOURCES -= $$TOOLS_CPP/qdir_win.cpp \
 			   $$TOOLS_CPP/qfile_win.cpp \

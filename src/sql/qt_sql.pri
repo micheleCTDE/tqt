@@ -74,9 +74,6 @@ sql {
 #				LIBS *= delayimp.lib
 #				QMAKE_LFLAGS += /DELAYLOAD:libpqdll.dll
 #			}
-#			win32-borland: {
-#				QMAKE_LFLAGS += /dlibpqdll.dll
-#			}		
 		}
 	}
 
@@ -96,9 +93,6 @@ sql {
 #			win32-msvc: { 
 #				LIBS *= delayimp.lib
 #				QMAKE_LFLAGS += /DELAYLOAD:libmysql.dll
-#			}
-#			win32-borland: {
-#				QMAKE_LFLAGS += /dlibmysql.dll
 #			}
 		}
 	}
@@ -121,8 +115,7 @@ sql {
 		}
 
 		win32 {
-			!win32-borland:LIBS     *= odbc32.lib
-			win32-borland:LIBS      *= $(BCB)/lib/PSDK/odbc32.lib
+			LIBS     *= odbc32.lib
 		}
 
 	}
@@ -142,9 +135,6 @@ sql {
 #				LIBS *= delayimp.lib
 #				QMAKE_LFLAGS += /DELAYLOAD:oci.dll
 #			}
-#			win32-borland: {
-#				QMAKE_LFLAGS += /doci.dll
-#			}		
 		}
 	}
 
@@ -158,15 +148,11 @@ sql {
 			LIBS += -L$SYBASE/lib -lsybdb
 		}
 		win32 {
-			!win32-borland:LIBS += NTWDBLIB.LIB
-			win32-borland:LIBS += $(BCB)/lib/PSDK/NTWDBLIB.LIB
+			LIBS += NTWDBLIB.LIB
 #			win32-msvc: { 
 #				LIBS *= delayimp.lib
 #				QMAKE_LFLAGS += /DELAYLOAD:ntwdblib.dll
 #			}
-#			win32-borland: {
-#				QMAKE_LFLAGS += /dntwdblib.dll
-#			}		
 		}
 	}
 
@@ -178,8 +164,7 @@ sql {
 			LIBS += -ldb2
 		}
 		win32 {
-			!win32-borland:LIBS += db2cli.lib
-#			win32-borland:LIBS  += $(BCB)/lib/PSDK/db2cli.lib
+			LIBS += db2cli.lib
 		}
 	}
 
@@ -191,8 +176,7 @@ sql {
                         LIBS *= -lfbclient
                 }
                 win32 {
-			!win32-borland:LIBS *= gds32_ms.lib
-			win32-borland:LIBS  += gds32.lib
+			LIBS *= gds32_ms.lib
                 }
 	}
 

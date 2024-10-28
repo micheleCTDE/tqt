@@ -22,9 +22,6 @@ win32 {
 #		LIBS *= delayimp.lib
 #		QMAKE_LFLAGS += /DELAYLOAD:sqlite3.dll
 #	}
-#	win32-borland: {
-#		QMAKE_LFLAGS += /dsqlite3.dll
-#	}
 }
 
 REQUIRES	= sql

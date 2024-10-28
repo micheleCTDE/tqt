@@ -18,9 +18,6 @@ win32 {
 #		LIBS *= delayimp.lib
 #		QMAKE_LFLAGS += /DELAYLOAD:libsqlite.dll
 #	}
-#	win32-borland: {
-#		QMAKE_LFLAGS += /dlibsqlite.dll
-#	}
 }
 
 !contains( LIBS, .*sqlite.* ) {

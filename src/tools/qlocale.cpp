@@ -5684,14 +5684,12 @@ static char *qdtoa ( double d, int mode, int ndigits, int *decpt, int *sign, cha
     // Some values of the floating-point control word can cause _qdtoa to crash with an underflow.
     // We set a safe value here.
 #ifdef Q_OS_WIN
-#ifndef Q_CC_BOR
     unsigned int oldbits = _control87(0, 0);
 #ifndef _M_X64 //x64 does not support precition control
     _control87(0x9001F, 0xFFFFF);
 #else
     _control87(0x9001F, _MCW_DN|_MCW_EM|_MCW_RC);
 #endif //_M_X64
-#endif
 #endif
 
 #ifdef Q_OS_LINUX
@@ -5702,14 +5700,12 @@ static char *qdtoa ( double d, int mode, int ndigits, int *decpt, int *sign, cha
     char *s = _qdtoa(d, mode, ndigits, decpt, sign, rve, resultp);
 
 #ifdef Q_OS_WIN
-#ifndef Q_CC_BOR
     _clear87();
 #ifndef _M_X64
     _control87(oldbits, 0xFFFFF);
 #else
     _control87(oldbits, _MCW_DN|_MCW_EM|_MCW_RC);
 #endif //_M_X64
-#endif
 #endif
 
 #ifdef Q_OS_LINUX

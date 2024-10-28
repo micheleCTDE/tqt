@@ -40,11 +40,6 @@
 **********************************************************************/
 
 #include "ntqglobal.h"
-#if defined(Q_CC_BOR)
-// needed for qsort() because of a std namespace problem on Borland
-#include "qplatformdefs.h"
-#endif
-
 #include "ntqcolor.h"
 
 #ifndef TQT_NO_COLORNAMES

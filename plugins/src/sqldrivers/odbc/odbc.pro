@@ -23,8 +23,7 @@ unix {
 
 win32 {
 	OBJECTS_DIR		= obj
-	!win32-borland:LIBS	*= -lodbc32
-    	win32-borland:LIBS	*= $(BCB)/lib/PSDK/odbc32.lib
+	LIBS	*= -lodbc32
 }
 
 REQUIRES	= sql

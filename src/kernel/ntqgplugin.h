@@ -93,11 +93,7 @@
 	    return i->iface(); \
 	}
 
-#if defined(TQ_WS_WIN) && defined(Q_CC_BOR)
-#   define Q_STDCALL __stdcall
-#else
-#   define Q_STDCALL
-#endif
+#define Q_STDCALL
 
 #define TQ_EXPORT_PLUGIN(PLUGIN) \
 	    Q_PLUGIN_VERIFICATION_DATA \

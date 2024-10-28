@@ -13,7 +13,7 @@ sql:SOURCES += 		  ../designer/database.cpp
 sql:HEADERS +=		  ../designer/database2.h
 
 DEFINES += QT_INTERNAL_XML
-!win32-borland:DEFINES += Q_TEMPLATE_EXTERN=extern
+DEFINES += Q_TEMPLATE_EXTERN=extern
 include( ../../../src/qt_professional.pri )
 TARGET		= tqui
 INCLUDEPATH	+= ../shared

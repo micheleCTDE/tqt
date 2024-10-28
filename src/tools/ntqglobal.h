@@ -199,7 +199,6 @@
      MPW	- MPW C++
      MWERKS	- Metrowerks CodeWarrior
      MSVC	- Microsoft Visual C/C++, Intel C++ for Windows
-     BOR	- Borland/Turbo C++
      WAT	- Watcom C++
      GNU	- GNU C++
      COMEAU	- Comeau C++
@@ -265,14 +264,6 @@
 #  else
 #    define Q_NO_USING_KEYWORD /* ### check "using" status */
 #  endif
-
-#elif defined(__BORLANDC__) || defined(__TURBOC__)
-#  define Q_CC_BOR
-#  if __BORLANDC__ < 0x502
-#    define Q_NO_BOOL_TYPE
-#    define Q_NO_EXPLICIT_KEYWORD
-#  endif
-#  define Q_NO_USING_KEYWORD /* ### check "using" status */
 
 #elif defined(__WATCOMC__)
 #  define Q_CC_WAT
@@ -852,17 +843,6 @@ class TQString;
 #    endif
 #    undef  TQ_DISABLE_COPY	/* avoid unresolved externals */
 #  endif
-#elif defined(Q_OS_LINUX) && defined(Q_CC_BOR)
-#  if defined(QT_SHARED)	/* create a TQt shared library */
-#    define TQ_EXPORT  __declspec(dllexport)
-#    define Q_TEMPLATEDLL
-#    define Q_TEMPLATE_EXTERN
-#    undef  TQ_DISABLE_COPY	/* avoid unresolved externals */
-#  else
-#    define Q_TEMPLATEDLL
-#    define Q_TEMPLATE_EXTERN
-#    undef  TQ_DISABLE_COPY 	/* avoid unresolved externals */
-#  endif
 #elif defined(Q_CC_GNU) && __GNUC__ - 0 >= 4
 #    define TQ_EXPORT __attribute__((visibility("default")))
 #    undef QT_MAKEDLL		/* ignore these for other platforms */
@@ -1083,14 +1063,6 @@ TQ_EXPORT const char *tqInstallPathShare();
 #    pragma warning(disable: 4355) // 'this' : used in base member initializer list
 #    pragma warning(disable: 4231) // nonstandard extension used : 'extern' before template explicit instantiation
 #    pragma warning(disable: 4710) // function not inlined
-#  elif defined(Q_CC_BOR)
-#    pragma option -w-inl
-#    pragma option -w-aus
-#    pragma warn -inl
-#    pragma warn -pia
-#    pragma warn -ccc
-#    pragma warn -rch
-#    pragma warn -sig
 #  endif
 #endif
 
