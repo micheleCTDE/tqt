@@ -1809,10 +1809,6 @@ MakefileGenerator::writeImageSrc(TQTextStream &t, const TQString &src)
 	    t << (*it) << ": " << findDependencies((*it)).join(" \\\n\t\t") << "\n\t"
 		<< "$(TQUIC)  -o " << (*it) << " -embed " << project->first("QMAKE_ORIG_TARGET")
 		<< " -f <<\n" << findDependencies((*it)).join(" ") << "\n<<" << endl << endl;
-	} else if ( gen == "BMAKE" ) {
-	    t << (*it) << ": " << findDependencies((*it)).join(" \\\n\t\t") << "\n\t"
-		<< "$(TQUIC) " << " -embed " << project->first("QMAKE_ORIG_TARGET")
-		<< " -f &&|\n" << findDependencies((*it)).join(" ") << "\n| -o " << (*it) << endl << endl;
 	} else {
 	    t << (*it) << ": " << findDependencies((*it)).join(" \\\n\t\t") << "\n\t"
 		<< "$(TQUIC) " << " -embed " << project->first("QMAKE_ORIG_TARGET")
@@ -2447,7 +2443,6 @@ MakefileGenerator::openOutput(TQFile &file) const
 //Factory thing
 #include "unixmake.h"
 #include "msvc_nmake.h"
-#include "borland_bmake.h"
 #include "mingw_make.h"
 #include "msvc_dsp.h"
 #include "msvc_vcproj.h"
@@ -2480,8 +2475,6 @@ MakefileGenerator::create(TQMakeProject *proj)
 	    mkfile = new VcprojGenerator(proj);
 	else
 	    mkfile = new NmakeMakefileGenerator(proj);
-    } else if(gen == "BMAKE") {
-	mkfile = new BorlandMakefileGenerator(proj);
     } else if(gen == "MINGW") {
 	mkfile = new MingwMakefileGenerator(proj);
     } else if(gen == "METROWERKS") {

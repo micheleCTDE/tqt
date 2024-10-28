@@ -47,13 +47,6 @@
 #include "tqiodevice.h"
 #include "tqmngio.h"
 
-// Define XMD_H prohibits the included headers of libmng.h to typedef INT32.
-// This is needed for Borland with STL support, since in that case, INT32 is
-// already defined by some Borland header.
-#define XMD_H
-#if defined(Q_OS_UNIXWARE)
-#  define HAVE_BOOLEAN  // libjpeg under Unixware seems to need this
-#endif
 #include <libmng.h>
 #include <stdlib.h>
 

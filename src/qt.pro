@@ -10,15 +10,6 @@ CONFIG          += qmake_cache
 
 win32:!shared:CONFIG += staticlib
 
-win32-borland {
-	mng:QMAKE_CFLAGS_WARN_ON	+= -w-par
-	mng:QMAKE_CXXFLAGS_WARN_ON	+= -w-par
-	# Keep the size of the .tds file for the TQt library smaller than
-	# 34 Mbytes to avoid linking problems
-	QMAKE_CFLAGS_DEBUG += -vi -y-
-	QMAKE_CXXFLAGS_DEBUG += -vi -y-
-}
-
 linux-*:version_script {
    QMAKE_LFLAGS += -Wl,--version-script=libtqt.map
    TARGETDEPS += libtqt.map
@@ -81,7 +72,6 @@ win32 {
 	    exists(qt.rc):RC_FILE = qt.rc
 	}
 }
-win32-borland:INCLUDEPATH += kernel
 
 unix {
 	CANVAS_H	= $$CANVAS_CPP
@@ -111,8 +101,7 @@ DEPENDPATH += $$OPENGL_H;$$TOOLS_H;$$CODECS_H;$$WORKSPACE_H;$$XML_H;
 DEPENDPATH += $$CANVAS_H;$$STYLES_H
 
 thread {
-	!win32-borland:TARGET = tqt-mt
-	win32-borland:TARGET = qtmt
+	TARGET = tqt-mt
 	DEFINES += TQT_THREAD_SUPPORT
 }
 

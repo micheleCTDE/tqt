@@ -312,22 +312,12 @@ public:		   \
 #endif // Q_CREATE_INSTANCE
 
 #    ifdef TQ_WS_WIN
-#	ifdef Q_CC_BOR
-#	    define Q_EXPORT_COMPONENT() \
-	        Q_UCM_VERIFICATION_DATA \
-		TQ_EXTERN_C __declspec(dllexport) \
-                const char * __stdcall qt_ucm_query_verification_data() \
-                { return qt_ucm_verification_data; } \
-		TQ_EXTERN_C TQ_EXPORT __declspec(dllexport) TQUnknownInterface* \
-                __stdcall ucm_instantiate()
-#	else
 #	    define Q_EXPORT_COMPONENT() \
 	        Q_UCM_VERIFICATION_DATA \
 		TQ_EXTERN_C __declspec(dllexport) \
                 const char *qt_ucm_query_verification_data() \
                 { return qt_ucm_verification_data; } \
 		TQ_EXTERN_C TQ_EXPORT __declspec(dllexport) TQUnknownInterface* ucm_instantiate()
-#	endif
 #    else
 #	define Q_EXPORT_COMPONENT() \
 	    Q_UCM_VERIFICATION_DATA \

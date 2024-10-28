@@ -1378,30 +1378,6 @@ value of this variable is typically handled by \e qmake or
 
 
 
-\section3 QMAKE_LIBS_RT
-
-\e {This is used with Borland compilers only}
-
-This variable contains the runtime library needed to link against when
-building an application.  The 
-value of this variable is typically handled by \e qmake or
- \link #QMAKESPEC qmake.conf \endlink and rarely needs to be modified.
-
-
-
-
-
-\section3 QMAKE_LIBS_RTMT
-
-\e {This is used with Borland compilers only}
-
-This variable contains the runtime library needed to link against when
-building a multi-threaded application.  The 
-value of this variable is typically handled by \e qmake or
- \link #QMAKESPEC qmake.conf \endlink and rarely needs to be modified.
-
-
-
 \section3 QMAKE_LIBS_THREAD
 
 \e {This is used on Unix platforms only}

@@ -439,11 +439,7 @@ void TQComLibrary::createInstanceInternal()
 		return;
 	}
 
-#  ifdef Q_CC_BOR
-	typedef const char * __stdcall (*UCMQueryVerificationDataProc)();
-#  else
 	typedef const char * (*UCMQueryVerificationDataProc)();
-#  endif
 	UCMQueryVerificationDataProc ucmQueryVerificationdataProc;
 	ucmQueryVerificationdataProc =
 	    (UCMQueryVerificationDataProc) resolve( "qt_ucm_query_verification_data" );
@@ -490,11 +486,7 @@ void TQComLibrary::createInstanceInternal()
 	    return;
     }
 
-#ifdef Q_CC_BOR
-    typedef TQUnknownInterface* __stdcall (*UCMInstanceProc)();
-#else
     typedef TQUnknownInterface* (*UCMInstanceProc)();
-#endif
     UCMInstanceProc ucmInstanceProc;
     ucmInstanceProc = (UCMInstanceProc) resolve( "ucm_instantiate" );
 #if defined(QT_DEBUG_COMPONENT)

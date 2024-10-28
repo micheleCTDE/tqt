@@ -21,9 +21,6 @@ win32 {
 #		LIBS *= delayimp.lib
 #		QMAKE_LFLAGS += /DELAYLOAD:libpq.dll
 #	}
-#	win32-borland: {
-#		QMAKE_LFLAGS += /dlibpq.dll
-#	}
 }
 
 REQUIRES	= sql

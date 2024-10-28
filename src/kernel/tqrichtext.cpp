@@ -2257,7 +2257,7 @@ TQString TQTextDocument::plainText() const
     TQTextParagraph *p = fParag;
     while ( p ) {
 	if ( !p->mightHaveCustomItems ) {
-	    const TQTextString *ts = p->string(); // workaround VC++ and Borland
+	    const TQTextString *ts = p->string();
 	    s = ts->toString(); // with FALSE we don't fix spaces (nbsp)
 	} else {
 	    for ( int i = 0; i < p->length() - 1; ++i ) {

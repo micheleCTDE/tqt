@@ -39,11 +39,6 @@
 **********************************************************************/
 
 #include "tqglobal.h"
-#if defined(Q_CC_BOR)
-// needed for qsort() because of a std namespace problem on Borland
-#include "qplatformdefs.h"
-#endif
-
 #include "tqtable.h"
 
 #ifndef TQT_NO_TABLE

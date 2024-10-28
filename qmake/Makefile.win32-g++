@@ -14,7 +14,7 @@ ADDCLEAN    =
 
 
 #tqmake code
-OBJS=project.o main.o makefile.o unixmake.o unixmake2.o borland_bmake.o mingw_make.o \
+OBJS=project.o main.o makefile.o unixmake.o unixmake2.o mingw_make.o \
 	msvc_nmake.o msvc_dsp.o msvc_vcproj.o option.o winmakefile.o projectgenerator.o \
  	metrowerks_xml.o pbuilder_pbx.o msvc_objectmodel.o property.o meta.o qtmd5.o
 
@@ -153,9 +153,6 @@ unixmake2.o: generators\unix\unixmake2.cpp
 
 winmakefile.o: generators/win32/winmakefile.cpp
 	$(CXX) $(CXXFLAGS) generators/win32/winmakefile.cpp
-
-borland_bmake.o: generators/win32/borland_bmake.cpp
-	$(CXX) $(CXXFLAGS) generators/win32/borland_bmake.cpp
 
 mingw_make.o: generators/win32/mingw_make.cpp
 	$(CXX) $(CXXFLAGS) generators/win32/mingw_make.cpp
