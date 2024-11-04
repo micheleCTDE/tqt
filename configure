@@ -490,9 +490,6 @@ while [ "$#" -gt 0 ]; do
 	irix-cc-n64)
 	    PLATFORM=irix-cc-64
 	    ;;
-	reliant-64)
-	    PLATFORM=reliant-cds-64
-	    ;;
 	solaris-64)
 	    PLATFORM=solaris-cc-64
 	    ;;
@@ -1333,13 +1330,6 @@ if [ -z "$PLATFORM" ]; then
 	#PLATFORM=solaris-cc64
 	PLATFORM_NOTES="
 	    - Also available for Solaris: solaris-g++ solaris-cc-64
-	"
-	;;
-     ReliantUNIX-*:*|SINIX-*:*)
-	PLATFORM=reliant-cds
-	#PLATFORM=reliant-cds-64
-	PLATFORM_NOTES="
-	    - Also available for Reliant UNIX: reliant-cds-64
 	"
 	;;
      CYGWIN*:*)
