@@ -2,7 +2,7 @@
 
 XKB=yes
 XPLATFORM=`basename $1`
-XCONFIG=$1/qmake.conf
+XCONFIG=$1/tqmake.conf
 VERBOSE=$2
 shift 2
 IN_INCDIRS=""

@@ -334,7 +334,7 @@ TQStringList Config::docFiles() const
 
 TQPixmap Config::docIcon( const TQString &title ) const
 {
-    // ### To allow qdoc generated dcf files to reference the doc icons from qmake_image_col
+    // ### To allow qdoc generated dcf files to reference the doc icons from tqmake_image_col
     if (!TQFile::exists(profil->icons[title]))
 	return TQPixmap::fromMimeSource( TQFileInfo(profil->icons[title]).fileName() );
     return TQPixmap::fromMimeSource( profil->icons[title] );

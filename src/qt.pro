@@ -6,7 +6,7 @@ DESTDIR		= $$QMAKE_LIBDIR_TQT
 DLLDESTDIR	= ../bin
 
 CONFIG		+= qt warn_on depend_includepath
-CONFIG          += qmake_cache
+CONFIG          += tqmake_cache
 
 win32:!shared:CONFIG += staticlib
 

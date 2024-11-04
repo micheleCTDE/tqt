@@ -3,8 +3,8 @@
 \index Release Manager
 
 Two tools are provided for the release manager, \l lupdate and \l
-lrelease. These tools depend on \e qmake project files. You don't
-have to use \e qmake, though.
+lrelease. These tools depend on \e tqmake project files. You don't
+have to use \e tqmake, though.
 
 A third tool, \c tqm2ts, can be used for converting TQt 2.x message
 files to \c .ts files.
@@ -13,7 +13,7 @@ files to \c .ts files.
 
 \index .pro Files
 \index Project Files
-\index qmake!Project Files
+\index tqmake!Project Files
 
 \l lupdate and \l lrelease depend on information in the application's
 \c .pro TQt project file. There must be an entry in the \c TRANSLATIONS

@@ -86,7 +86,7 @@ Makefile
 /examples/network/ftpclient/ftpclient
 /examples/network/ftpclient/ftpmainwindow.cpp
 /examples/network/ftpclient/ftpmainwindow.h
-/examples/network/ftpclient/qmake_image_collection.cpp
+/examples/network/ftpclient/tqmake_image_collection.cpp
 /examples/network/httpd/httpd
 /examples/network/infoprotocol/infoclient/clientbase.cpp
 /examples/network/infoprotocol/infoclient/clientbase.h
@@ -165,7 +165,7 @@ Makefile
 /examples/tablet/tabletstatsbase.cpp
 /examples/tablet/tabletstatsbase.h
 /examples/tetrix/tetrix
-/examples/textedit/qmake_image_collection.cpp
+/examples/textedit/tqmake_image_collection.cpp
 /examples/textedit/textedit
 /examples/themes/themes
 /examples/thread/prodcons/prodcons
@@ -190,7 +190,7 @@ Makefile
 /plugins/inputmethods/
 /plugins/sqldrivers/
 /plugins/styles/
-/qmake/tqmake
+/tqmake/tqmake
 /src/tools/tqconfig.cpp
 /tools/assistant/finddialog.cpp
 /tools/assistant/finddialog.h
@@ -198,7 +198,7 @@ Makefile
 /tools/assistant/helpdialog.h
 /tools/assistant/mainwindow.cpp
 /tools/assistant/mainwindow.h
-/tools/assistant/qmake_image_collection.cpp
+/tools/assistant/tqmake_image_collection.cpp
 /tools/assistant/settingsdialog.cpp
 /tools/assistant/settingsdialog.h
 /tools/assistant/tabbedbrowser.cpp
@@ -258,7 +258,7 @@ Makefile
 /tools/designer/designer/previewwidget.h
 /tools/designer/designer/projectsettings.cpp
 /tools/designer/designer/projectsettings.h
-/tools/designer/designer/qmake_image_collection.cpp
+/tools/designer/designer/tqmake_image_collection.cpp
 /tools/designer/designer/replacedialog.cpp
 /tools/designer/designer/replacedialog.h
 /tools/designer/designer/richtextfontdialog.cpp
@@ -280,13 +280,13 @@ Makefile
 /tools/designer/plugins/cppeditor/projectsettings.h
 /tools/designer/plugins/wizards/mainwindowwizard.cpp
 /tools/designer/plugins/wizards/mainwindowwizard.h
-/tools/designer/plugins/wizards/qmake_image_collection.cpp
+/tools/designer/plugins/wizards/tqmake_image_collection.cpp
 /tools/designer/plugins/wizards/sqlformwizard.cpp
 /tools/designer/plugins/wizards/sqlformwizard.h
 /tools/designer/tools/tqtcreatecw/tqtcreatecw
 /tools/linguist/linguist/about.cpp
 /tools/linguist/linguist/about.h
-/tools/linguist/linguist/qmake_image_collection.cpp
+/tools/linguist/linguist/tqmake_image_collection.cpp
 /tools/linguist/linguist/statistics.cpp
 /tools/linguist/linguist/statistics.h
 /tools/linguist/linguist/tqlinguist.png
@@ -302,6 +302,6 @@ Makefile
 /tools/qtconfig/paletteeditoradvancedbase.h
 /tools/qtconfig/previewwidgetbase.cpp
 /tools/qtconfig/previewwidgetbase.h
-/tools/qtconfig/qmake_image_collection.cpp
+/tools/qtconfig/tqmake_image_collection.cpp
 /tools/qtconfig/tqtconfig.png
 /tools/tqtmergetr/tqtmergetr

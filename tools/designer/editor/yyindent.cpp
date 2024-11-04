@@ -72,7 +72,7 @@
 
 #include <tqregexp.h>
 
-/* qmake ignore TQ_OBJECT */
+/* tqmake ignore TQ_OBJECT */
 
 /*
   The indenter avoids getting stuck in almost infinite loops by

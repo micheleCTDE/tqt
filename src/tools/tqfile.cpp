@@ -57,7 +57,7 @@
 
 
 // Duplicated from tqobject.h, but we cannot include tqobject.h here since
-// it causes qmake to not build on irix g++
+// it causes tqmake to not build on irix g++
 #define TQT_TRANSLATE_NOOP(scope,x) (x)
 
 const char* qt_fileerr_unknown	= TQT_TRANSLATE_NOOP( "TQFile", "Unknown error" );

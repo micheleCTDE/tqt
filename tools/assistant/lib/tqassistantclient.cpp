@@ -87,7 +87,7 @@ static TQAssistantClientPrivate *data( const TQAssistantClient *client, bool cre
     must link against \c libtqassistantclient.a (Unix) or \c
     tqassistantclient.lib (Windows), which is built into \c INSTALL/lib
     if you built the TQt tools (\c INSTALL is the directory where TQt is
-    installed). If you use qmake, then you can simply add the following
+    installed). If you use tqmake, then you can simply add the following
     line to your pro file:
 
     \code

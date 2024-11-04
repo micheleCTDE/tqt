@@ -17,8 +17,8 @@ Change the commands to suit your needs.
 TODO
 ----
 
-* installation with qmake.
-* optional man pages compression with qmake
+* installation with tqmake.
+* optional man pages compression with tqmake
 
 -------
 ORIGINS

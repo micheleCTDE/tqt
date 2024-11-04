@@ -15,7 +15,7 @@ include		TQt include files
 lib		Place for the TQt libraries
 mkspecs		Platform/compiler configuration files
 plugins		TQt plugins
-qmake		TQt build system
+tqmake		TQt build system
 src		TQt library source code
 tools		TQt tools source code
 tutorial	TQt tutorial source code

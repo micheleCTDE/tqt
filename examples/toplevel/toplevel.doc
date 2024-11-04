@@ -127,6 +127,6 @@
   \footnote
   We use \c TQTDIR to stand for the directory where TQt is installed.
   \endfootnote
-  and run \c qmake to generate the makefile, then use the make tool to
+  and run \c tqmake to generate the makefile, then use the make tool to
   build the library. 
 */

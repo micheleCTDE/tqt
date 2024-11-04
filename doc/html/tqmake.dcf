@@ -1,0 +1,11 @@
+<!DOCTYPE DCF>
+<DCF ref="tqmake-manual.html" imagedir="../../gif" title="tqmake User Guide">
+<section ref="tqmake-manual-1.html" title="Introduction to tqmake"/>
+<section ref="tqmake-manual-2.html" title="Installing tqmake"/>
+<section ref="tqmake-manual-3.html" title="The 10 minute guide to using tqmake"/>
+<section ref="tqmake-manual-4.html" title="tqmake Tutorial"/>
+<section ref="tqmake-manual-5.html" title="tqmake Concepts"/>
+<section ref="tqmake-manual-6.html" title="tqmake's Advanced Concepts"/>
+<section ref="tqmake-manual-7.html" title="Using Precompiled Headers"/>
+<section ref="tqmake-manual-8.html" title=" tqmake Command Reference"/>
+</DCF>

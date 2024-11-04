@@ -45,7 +45,7 @@
 #include <stdio.h>
 #include <string.h>
 
-/* qmake ignore TQ_OBJECT */
+/* tqmake ignore TQ_OBJECT */
 
 static const char MagicComment[] = "TRANSLATOR ";
 

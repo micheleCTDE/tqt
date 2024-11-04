@@ -2,7 +2,7 @@
 
 XFT=yes
 XFT2_HEADER=no
-XCONFIG=$1/qmake.conf
+XCONFIG=$1/tqmake.conf
 VERBOSE=$2
 SRCDIR=$3
 OUTDIR=$4

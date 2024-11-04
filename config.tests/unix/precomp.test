@@ -2,7 +2,7 @@
 
 PRECOMP_SUPPORT=no
 XPLATFORM=`basename $1`
-XCONFIG=$1/qmake.conf
+XCONFIG=$1/tqmake.conf
 VERBOSE=$2
 
 >precomp_header.h

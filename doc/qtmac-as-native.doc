@@ -141,15 +141,15 @@ it can interact with specific components of the Mac OS X experience:
    between their development toolkit and the platform's developer
    tools (for example MSVC, gmake, etc). Qt/Mac supports both Unix
    style Makefiles, and ProjectBuilder/Xcode project files by using
-   the qmake tool. For example:
+   the tqmake tool. For example:
 
    \code
-   qmake -spec macx-pbuilder project.pro
+   tqmake -spec macx-pbuilder project.pro
    \endcode
 
-   will generate an Xcode project file from project.pro. With qmake
+   will generate an Xcode project file from project.pro. With tqmake
    you do not have to worry about rules for TQt's preprocessors (tqmoc
-   and tquic) since qmake automatically handles them and ensures that
+   and tquic) since tqmake automatically handles them and ensures that
    everything necessary is linked into your application.
 
    TQt does not entirely interact with the development environment (for

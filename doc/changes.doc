@@ -442,12 +442,12 @@ used by both TQt Designer and TQt Linguist for browsing their help
 documentation.
 
 
-\section1 qmake
+\section1 tqmake
 
-To ease portability we now provide the \link qmake-manual.book
-qmake\endlink utility to replace tmake. QMake is a C++ version of
+To ease portability we now provide the \link tqmake-manual.book
+tqmake\endlink utility to replace tmake. TQMake is a C++ version of
 tmake which offers additional functionallity that is difficult to
-reproduce in tmake. Trolltech uses qmake in its build system for Qt
+reproduce in tmake. Trolltech uses tqmake in its build system for Qt
 and related products and we have released it as free software.
 
 */

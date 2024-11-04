@@ -160,7 +160,7 @@ Licenses &amp; Credits
 \i \link designer-manual.book TQt Designer\endlink
 \i \link linguist-manual.book TQt Linguist\endlink
 \i \link assistant.book TQt Assistant\endlink
-\i \link qmake-manual.book qmake\endlink
+\i \link tqmake-manual.book tqmake\endlink
 \endlist
 </td>
 <td valign="top">

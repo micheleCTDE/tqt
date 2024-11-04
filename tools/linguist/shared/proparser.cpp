@@ -189,7 +189,7 @@ TQMap<TQString, TQString> proFileTagMap( const TQString& text )
 	    int i = 0;
 	    while ( (i = callToSystem.search((*it), i)) != -1 ) {
 		/*
-		  This code is stolen from qmake's project.cpp file.
+		  This code is stolen from tqmake's project.cpp file.
 		  Ideally we would use the same parser, so we wouldn't
 		  have this code duplication.
 		*/

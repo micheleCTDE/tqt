@@ -376,7 +376,7 @@ startup page, and application icon.
 When it is started without any options, \QA displays a default set of
 documentation. When TQt is installed, the default documentation set in
 \QA contains the TQt reference documentation as well as the tools that
-come with Qt, such as \QD and qmake.
+come with Qt, such as \QD and tqmake.
 
 Documentation can be added or removed from \QA by
 adding and removing the content files. The format of the content files are

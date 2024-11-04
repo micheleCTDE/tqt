@@ -1,7 +1,7 @@
 #!/bin/sh
 
 XSHAPE=yes
-XCONFIG=$1/qmake.conf
+XCONFIG=$1/tqmake.conf
 VERBOSE=$2
 shift 2
 IN_LIBDIRS=

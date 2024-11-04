@@ -43,7 +43,7 @@ called e.g. "myapp.rc" in which you put a single line of text:
 IDI_ICON1               ICON    DISCARDABLE     "myappico.ico"
 \endcode
 
-Finally, assuming you are using \link qmake-manual.book qmake\endlink
+Finally, assuming you are using \link tqmake-manual.book tqmake\endlink
 to generate your makefiles, add this line to your "myapp.pro" file:
 
 \code
@@ -53,7 +53,7 @@ RC_FILE = myapp.rc
 Regenerate your makefile and your application. The .exe file will now be
 represented with your icon e.g. in Explorer.
 
-If you do not use \link qmake-manual.book qmake\endlink, the necessary
+If you do not use \link tqmake-manual.book tqmake\endlink, the necessary
 steps are: first, run the "rc" program on the .rc file, then link your
 application with the resulting .res file.
 
@@ -76,7 +76,7 @@ different sized icons (for use in different contexts) as well as the masks
 that go with them. Save the set of icons to a file in your project
 directory.
 
-If you are using \link qmake-manual.book qmake\endlink to generate
+If you are using \link tqmake-manual.book tqmake\endlink to generate
 your make files, you only need to add a single line to your \c .pro
 project file. For example, if the name of your icon file is
 \c{myapp.icns}, and your project file is \c{myapp.pro}, add this line
@@ -84,11 +84,11 @@ to \c{myapp.pro}:
 \code
 RC_FILE = myapp.icns
 \endcode
-This will ensure that \link qmake-manual.book qmake\endlink puts your
+This will ensure that \link tqmake-manual.book tqmake\endlink puts your
 icons in the proper place and creates an \c{Info.plist} entry for the
 icon.
 
-If you do not use \link qmake-manual.book qmake\endlink, you must do
+If you do not use \link tqmake-manual.book tqmake\endlink, you must do
 the following manually:
 \list 1
 \i Create an Info.plist file for your application (using the

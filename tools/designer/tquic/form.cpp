@@ -373,7 +373,7 @@ void TQUic::createFormDecl( const TQDomElement &e )
 	out << exportMacro << " ";
     out << bareNameOfClass << " : public " << objClass << endl << "{" << endl;
 
-    /* qmake ignore TQ_OBJECT */
+    /* tqmake ignore TQ_OBJECT */
     out << "    TQ_OBJECT" << endl;
     out << endl;
     out << "public:" << endl;

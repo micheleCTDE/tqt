@@ -1380,10 +1380,10 @@ chooseFont().
 
 By using a project file we can insulate ourselves from having to
 create Makefiles for the platforms we wish to target. To generate a
-Makefile all we need do is run \link qmake-manual.book qmake\endlink,
+Makefile all we need do is run \link tqmake-manual.book tqmake\endlink,
 e.g.
 \code
-qmake -o Makefile chart.pro
+tqmake -o Makefile chart.pro
 \endcode
 
 <p align="right">
