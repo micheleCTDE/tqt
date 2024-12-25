@@ -915,42 +915,42 @@ TQXmlReader Class | tqxmlreader.html
 TQXmlReader Member List | tqxmlreader-members.html
 TQXmlSimpleReader Class | tqxmlsimplereader.html
 TQXmlSimpleReader Member List | tqxmlsimplereader-members.html
-Qt Class | tqt.html
-Qt Commercial Editions | commercialeditions.html
-Qt Demo | demo-example.html
-Qt Distribution Example | distributor-example.html
-Qt Editions | editions.html
-Qt Member List | qt-members.html
-Qt Object Model | object.html
-Qt Open Source Edition | opensourceedition.html
-Qt Open Source Edition License Agreement | license.html
-Qt OpenGL 3D Graphics | opengl.html
-Qt Plugins HOWTO | plugins-howto.html
-Qt Reference Documentation (Open Source Edition) | index.html
-Qt SQL Examples | sql-examples.html
-Qt Template Library | qt-template-lib.html
-Qt Template Library Classes | tqtl.html
-Qt Tutorial #1 - The 14 Steps | tutorial.html
-Qt Tutorial - Chapter 10: Smooth as Silk | tutorial1-10.html
-Qt Tutorial - Chapter 11: Giving It a Shot | tutorial1-11.html
-Qt Tutorial - Chapter 12: Hanging in the Air the Way Bricks Don't | tutorial1-12.html
-Qt Tutorial - Chapter 13: Game Over | tutorial1-13.html
-Qt Tutorial - Chapter 14: Facing the Wall | tutorial1-14.html
-Qt Tutorial - Chapter 1: Hello, World! | tutorial1-01.html
-Qt Tutorial - Chapter 2: Calling it Quits | tutorial1-02.html
-Qt Tutorial - Chapter 3: Family Values | tutorial1-03.html
-Qt Tutorial - Chapter 4: Let There Be Widgets | tutorial1-04.html
-Qt Tutorial - Chapter 5: Building Blocks | tutorial1-05.html
-Qt Tutorial - Chapter 6: Building Blocks Galore! | tutorial1-06.html
-Qt Tutorial - Chapter 7: One Thing Leads to Another | tutorial1-07.html
-Qt Tutorial - Chapter 8: Preparing for Battle | tutorial1-08.html
-Qt Tutorial - Chapter 9: With Cannon You Can | tutorial1-09.html
-Qt XML Examples | xml-examples.html
-Qt's Classes | classes.html
-Qt's Main Classes | mainclasses.html
-Qt's Tools | tools-list.html
-Qt/Mac Issues | mac-differences.html
-Qt/Mac is Mac OS X Native | qtmac-as-native.html
+TQt Class | tqt.html
+TQt Commercial Editions | commercialeditions.html
+TQt Demo | demo-example.html
+TQt Distribution Example | distributor-example.html
+TQt Editions | editions.html
+TQt Member List | tqt-members.html
+TQt Object Model | object.html
+TQt Open Source Edition | opensourceedition.html
+TQt Open Source Edition License Agreement | license.html
+TQt OpenGL 3D Graphics | opengl.html
+TQt Plugins HOWTO | plugins-howto.html
+TQt Reference Documentation (Open Source Edition) | index.html
+TQt SQL Examples | sql-examples.html
+TQt Template Library | qt-template-lib.html
+TQt Template Library Classes | tqtl.html
+TQt Tutorial #1 - The 14 Steps | tutorial.html
+TQt Tutorial - Chapter 10: Smooth as Silk | tutorial1-10.html
+TQt Tutorial - Chapter 11: Giving It a Shot | tutorial1-11.html
+TQt Tutorial - Chapter 12: Hanging in the Air the Way Bricks Don't | tutorial1-12.html
+TQt Tutorial - Chapter 13: Game Over | tutorial1-13.html
+TQt Tutorial - Chapter 14: Facing the Wall | tutorial1-14.html
+TQt Tutorial - Chapter 1: Hello, World! | tutorial1-01.html
+TQt Tutorial - Chapter 2: Calling it Quits | tutorial1-02.html
+TQt Tutorial - Chapter 3: Family Values | tutorial1-03.html
+TQt Tutorial - Chapter 4: Let There Be Widgets | tutorial1-04.html
+TQt Tutorial - Chapter 5: Building Blocks | tutorial1-05.html
+TQt Tutorial - Chapter 6: Building Blocks Galore! | tutorial1-06.html
+TQt Tutorial - Chapter 7: One Thing Leads to Another | tutorial1-07.html
+TQt Tutorial - Chapter 8: Preparing for Battle | tutorial1-08.html
+TQt Tutorial - Chapter 9: With Cannon You Can | tutorial1-09.html
+TQt XML Examples | xml-examples.html
+TQt's Classes | classes.html
+TQt's Main Classes | mainclasses.html
+TQt's Tools | tools-list.html
+TQt/Mac Issues | mac-differences.html
+TQt/Mac is Mac OS X Native | qtmac-as-native.html
 Range controls | rangecontrols-example.html
 Richtext | richtext-example.html
 Rot13 | rot-example.html
