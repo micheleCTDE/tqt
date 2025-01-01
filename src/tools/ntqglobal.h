@@ -105,8 +105,6 @@
 #  define Q_OS_WIN64
 #elif !defined(SAG_COM) && (defined(WIN32) || defined(_WIN32) || defined(__WIN32__) || defined(__NT__))
 #  define Q_OS_WIN32
-#elif defined(__MWERKS__) && defined(__INTEL__)
-#  define Q_OS_WIN32
 #elif defined(__sun) || defined(sun)
 #  define Q_OS_SOLARIS
 #elif defined(hpux) || defined(__hpux)
@@ -197,7 +195,6 @@
 
      SYM	- Symantec C++ for both PC and Macintosh
      MPW	- MPW C++
-     MWERKS	- Metrowerks CodeWarrior
      MSVC	- Microsoft Visual C/C++, Intel C++ for Windows
      WAT	- Watcom C++
      GNU	- GNU C++
@@ -237,11 +234,6 @@
 #  define Q_NO_BOOL_TYPE
 #  define Q_NO_EXPLICIT_KEYWORD
 #  define Q_NO_USING_KEYWORD
-
-#elif defined(__MWERKS__)
-#  define Q_CC_MWERKS
-/* "explicit" recognized since 4.0d1 */
-#  define TQMAC_PASCAL pascal
 
 #elif defined(_MSC_VER)
 #  define Q_CC_MSVC

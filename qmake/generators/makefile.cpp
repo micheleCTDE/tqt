@@ -2446,7 +2446,6 @@ MakefileGenerator::openOutput(TQFile &file) const
 #include "mingw_make.h"
 #include "msvc_dsp.h"
 #include "msvc_vcproj.h"
-#include "metrowerks_xml.h"
 #include "pbuilder_pbx.h"
 #include "projectgenerator.h"
 
@@ -2477,8 +2476,6 @@ MakefileGenerator::create(TQMakeProject *proj)
 	    mkfile = new NmakeMakefileGenerator(proj);
     } else if(gen == "MINGW") {
 	mkfile = new MingwMakefileGenerator(proj);
-    } else if(gen == "METROWERKS") {
-	mkfile = new MetrowerksMakefileGenerator(proj);
     } else if(gen == "PROJECTBUILDER") {
 	mkfile = new ProjectBuilderMakefileGenerator(proj);
     } else {
