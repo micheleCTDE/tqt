@@ -51,15 +51,3 @@ macx:LIBS	+= -framework Carbon
 
 target.path=$$bins.path
 INSTALLS += target
-
-*-mwerks {
-   TEMPLATE = lib
-   TARGET = McMoc
-   CONFIG -= static
-   CONFIG += shared plugin
-   DEFINES += TQMOC_MWERKS_PLUGIN
-   MWERKSDIR = $QT_SOURCE_TREE/util/mwerks_plugin
-   INCLUDEPATH += $$MWERKSDIR/Headers
-   LIBS += $$MWERKSDIR/Libraries/PluginLib4.shlb
-   SOURCES += mwerks_mac.cpp
-}
