@@ -48,12 +48,12 @@
 #if !defined(TQT_NO_STYLE_COMPACT) || defined(QT_PLUGIN)
 
 #if defined(QT_PLUGIN)
-#define Q_EXPORT_STYLE_COMPACT
+#define TQ_EXPORT_STYLE_COMPACT
 #else
-#define Q_EXPORT_STYLE_COMPACT TQ_EXPORT
+#define TQ_EXPORT_STYLE_COMPACT TQ_EXPORT
 #endif
 
-class Q_EXPORT_STYLE_COMPACT TQCompactStyle : public TQWindowsStyle
+class TQ_EXPORT_STYLE_COMPACT TQCompactStyle : public TQWindowsStyle
 {
 public:
     TQCompactStyle();

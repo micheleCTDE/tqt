@@ -53,9 +53,9 @@
 #include <mysql.h>
 
 #ifdef QT_PLUGIN
-#define Q_EXPORT_SQLDRIVER_MYSQL
+#define TQ_EXPORT_SQLDRIVER_MYSQL
 #else
-#define Q_EXPORT_SQLDRIVER_MYSQL TQ_EXPORT
+#define TQ_EXPORT_SQLDRIVER_MYSQL TQ_EXPORT
 #endif
 
 class TQMYSQLDriverPrivate;
@@ -86,7 +86,7 @@ private:
     TQMYSQLResultPrivate* d;
 };
 
-class Q_EXPORT_SQLDRIVER_MYSQL TQMYSQLDriver : public TQSqlDriver
+class TQ_EXPORT_SQLDRIVER_MYSQL TQMYSQLDriver : public TQSqlDriver
 {
     friend class TQMYSQLResult;
 public:

@@ -47,9 +47,9 @@
 #include <libpq-fe.h>
 
 #ifdef QT_PLUGIN
-#define Q_EXPORT_SQLDRIVER_PSQL
+#define TQ_EXPORT_SQLDRIVER_PSQL
 #else
-#define Q_EXPORT_SQLDRIVER_PSQL TQ_EXPORT
+#define TQ_EXPORT_SQLDRIVER_PSQL TQ_EXPORT
 #endif
 
 class TQPSQLPrivate;
@@ -78,7 +78,7 @@ private:
     TQPSQLPrivate*	d;
 };
 
-class Q_EXPORT_SQLDRIVER_PSQL TQPSQLDriver : public TQSqlDriver
+class TQ_EXPORT_SQLDRIVER_PSQL TQPSQLDriver : public TQSqlDriver
 {
 public:
     enum Protocol {

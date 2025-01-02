@@ -272,7 +272,7 @@ public:		   \
     ulong addRef() {return qtrefcount++;} \
     ulong release() {if(!--qtrefcount){delete this;return 0;}return qtrefcount;}
 
-#ifndef Q_EXPORT_COMPONENT
+#ifndef TQ_EXPORT_COMPONENT
 #if defined(TQT_THREAD_SUPPORT)
 #define QT_THREADED_BUILD 1
 #define Q_UCM_FLAGS_STRING "11"
@@ -312,21 +312,21 @@ public:		   \
 #endif // Q_CREATE_INSTANCE
 
 #    ifdef TQ_WS_WIN
-#	    define Q_EXPORT_COMPONENT() \
+#	    define TQ_EXPORT_COMPONENT() \
 	        Q_UCM_VERIFICATION_DATA \
 		TQ_EXTERN_C __declspec(dllexport) \
                 const char *qt_ucm_query_verification_data() \
                 { return qt_ucm_verification_data; } \
 		TQ_EXTERN_C TQ_EXPORT __declspec(dllexport) TQUnknownInterface* ucm_instantiate()
 #    else
-#	define Q_EXPORT_COMPONENT() \
+#	define TQ_EXPORT_COMPONENT() \
 	    Q_UCM_VERIFICATION_DATA \
 	    TQ_EXTERN_C \
             const char *qt_ucm_query_verification_data() \
             { return qt_ucm_verification_data; } \
 	    TQ_EXTERN_C TQ_EXPORT TQUnknownInterface* ucm_instantiate()
 #    endif
-#    define Q_EXPORT_INTERFACE() Q_EXPORT_COMPONENT()
+#    define TQ_EXPORT_INTERFACE() TQ_EXPORT_COMPONENT()
 #endif
 
 #endif //TQT_NO_COMPONENT
