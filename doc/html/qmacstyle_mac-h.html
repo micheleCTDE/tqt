@@ -86,14 +86,14 @@ body { background: #ffffff; color: black; }
 class TQPalette;
 
 #if defined(QT_PLUGIN)
-#define Q_EXPORT_STYLE_MAC
+#define TQ_EXPORT_STYLE_MAC
 #else
-#define Q_EXPORT_STYLE_MAC TQ_EXPORT
+#define TQ_EXPORT_STYLE_MAC TQ_EXPORT
 #endif
 
 class TQMacStylePrivate;
 
-class Q_EXPORT_STYLE_MAC TQMacStyle : public TQWindowsStyle
+class TQ_EXPORT_STYLE_MAC TQMacStyle : public TQWindowsStyle
 {
     TQ_OBJECT
 public:

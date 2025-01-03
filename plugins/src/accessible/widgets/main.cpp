@@ -220,7 +220,7 @@ bool AccessibleFactory::canUnload() const
     return (TQAccessibleWidget::objects == 0);
 }
 
-Q_EXPORT_COMPONENT()
+TQ_EXPORT_COMPONENT()
 {
     Q_CREATE_INSTANCE( AccessibleFactory )
 }

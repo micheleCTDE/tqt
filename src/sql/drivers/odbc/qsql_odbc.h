@@ -60,9 +60,9 @@
 #endif
 
 #ifdef QT_PLUGIN
-#define Q_EXPORT_SQLDRIVER_ODBC
+#define TQ_EXPORT_SQLDRIVER_ODBC
 #else
-#define Q_EXPORT_SQLDRIVER_ODBC TQ_EXPORT
+#define TQ_EXPORT_SQLDRIVER_ODBC TQ_EXPORT
 #endif
 
 #ifdef Q_OS_UNIX
@@ -115,7 +115,7 @@ private:
     NullCache nullCache;
 };
 
-class Q_EXPORT_SQLDRIVER_ODBC TQODBCDriver : public TQSqlDriver
+class TQ_EXPORT_SQLDRIVER_ODBC TQODBCDriver : public TQSqlDriver
 {
 public:
     TQODBCDriver( TQObject * parent=0, const char * name=0 );

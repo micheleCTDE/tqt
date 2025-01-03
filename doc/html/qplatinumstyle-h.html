@@ -86,12 +86,12 @@ body { background: #ffffff; color: black; }
 class TQPalette;
 
 #if defined(QT_PLUGIN)
-#define Q_EXPORT_STYLE_PLATINUM
+#define TQ_EXPORT_STYLE_PLATINUM
 #else
-#define Q_EXPORT_STYLE_PLATINUM TQ_EXPORT
+#define TQ_EXPORT_STYLE_PLATINUM TQ_EXPORT
 #endif
 
-class Q_EXPORT_STYLE_PLATINUM TQPlatinumStyle : public TQWindowsStyle
+class TQ_EXPORT_STYLE_PLATINUM TQPlatinumStyle : public TQWindowsStyle
 {
     TQ_OBJECT
 public:

@@ -114,12 +114,12 @@ body { background: #ffffff; color: black; }
 #ifndef TQT_NO_BIG_CODECS
 
 #if defined(QT_PLUGIN)
-#define Q_EXPORT_CODECS_JP
+#define TQ_EXPORT_CODECS_JP
 #else
-#define Q_EXPORT_CODECS_JP TQ_EXPORT
+#define TQ_EXPORT_CODECS_JP TQ_EXPORT
 #endif
 
-class Q_EXPORT_CODECS_JP TQSjisCodec : public TQTextCodec {
+class TQ_EXPORT_CODECS_JP TQSjisCodec : public TQTextCodec {
 public:
     virtual int mibEnum() const;
     const char* name() const;

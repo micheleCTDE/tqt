@@ -50,14 +50,14 @@
 #if !defined(TQT_NO_STYLE_SGI) || defined(QT_PLUGIN)
 
 #if defined(QT_PLUGIN)
-#define Q_EXPORT_STYLE_SGI
+#define TQ_EXPORT_STYLE_SGI
 #else
-#define Q_EXPORT_STYLE_SGI TQ_EXPORT
+#define TQ_EXPORT_STYLE_SGI TQ_EXPORT
 #endif
 
 class TQSGIStylePrivate;
 
-class Q_EXPORT_STYLE_SGI TQSGIStyle: public TQMotifStyle
+class TQ_EXPORT_STYLE_SGI TQSGIStyle: public TQMotifStyle
 {
     TQ_OBJECT
 public:

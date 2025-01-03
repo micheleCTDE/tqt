@@ -1,4 +1,4 @@
-#define Q_EXPORT_TEMPLATES
+#define TQ_EXPORT_TEMPLATES
 
 #include <ntqcanvas.h>
 #include <ntqaccessible.h>

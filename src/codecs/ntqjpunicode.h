@@ -77,12 +77,12 @@
 #ifndef TQT_NO_BIG_CODECS
 
 #if defined(QT_PLUGIN)
-#define Q_EXPORT_CODECS_JP
+#define TQ_EXPORT_CODECS_JP
 #else
-#define Q_EXPORT_CODECS_JP TQ_EXPORT
+#define TQ_EXPORT_CODECS_JP TQ_EXPORT
 #endif
 
-class Q_EXPORT_CODECS_JP TQJpUnicodeConv {
+class TQ_EXPORT_CODECS_JP TQJpUnicodeConv {
 public:
     virtual ~TQJpUnicodeConv() {}
 

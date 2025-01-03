@@ -49,12 +49,12 @@
 #ifndef TQT_NO_BIG_CODECS
 
 #if defined(QT_PLUGIN)
-#define Q_EXPORT_CODECS_CN
+#define TQ_EXPORT_CODECS_CN
 #else
-#define Q_EXPORT_CODECS_CN TQ_EXPORT
+#define TQ_EXPORT_CODECS_CN TQ_EXPORT
 #endif
 
-class Q_EXPORT_CODECS_CN TQGb18030Codec : public TQTextCodec {
+class TQ_EXPORT_CODECS_CN TQGb18030Codec : public TQTextCodec {
 public:
     TQGb18030Codec();
 
@@ -73,7 +73,7 @@ public:
     int heuristicNameMatch(const char* hint) const;
 };
 
-class Q_EXPORT_CODECS_CN TQGbkCodec : public TQGb18030Codec {
+class TQ_EXPORT_CODECS_CN TQGbkCodec : public TQGb18030Codec {
 public:
     TQGbkCodec();
 
@@ -92,7 +92,7 @@ public:
     int heuristicNameMatch(const char* hint) const;
 };
 
-class Q_EXPORT_CODECS_CN TQGb2312Codec : public TQGb18030Codec {
+class TQ_EXPORT_CODECS_CN TQGb2312Codec : public TQGb18030Codec {
 public:
     TQGb2312Codec();
 
