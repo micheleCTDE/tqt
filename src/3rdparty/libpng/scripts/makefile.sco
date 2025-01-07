@@ -1,4 +1,4 @@
-# makefile for SCO OSr5  ELF and Unixware 7 with Native cc
+# makefile for Unixware 7 with Native cc
 # Contributed by Mike Hopkirk (hops@sco.com) modified from Makefile.lnx
 #   force ELF build dynamic linking, SONAME setting in lib and RPATH in app
 # Copyright (C) 2002 Glenn Randers-Pehrson

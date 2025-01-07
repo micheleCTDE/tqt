@@ -1311,13 +1311,6 @@ if [ -z "$PLATFORM" ]; then
 	    - Also available for HP-UX: hpux-g++ hpux-acc-64 hpux-acc-o64
 	"
 	;;
-     OSF1:*)
-	#PLATFORM=tru64-g++
-	PLATFORM=tru64-cxx
-	PLATFORM_NOTES="
-	    - Also available for Tru64: tru64-g++
-	"
-	;;
      Linux:*|GNU:*|GNU/*:*)
 	PLATFORM=linux-g++
 	PLATFORM_NOTES="
@@ -1350,13 +1343,6 @@ if [ -z "$PLATFORM" ]; then
 	PLATFORM=unixware-cc
 	PLATFORM_NOTES="
 	    - Also available for UnixWare: unixware-g++
-	"
-	;;
-     SCO_SV:*)
-	#PLATFORM=sco-g++
-	PLATFORM=sco-cc
-	PLATFORM_NOTES="
-	    - Also available for SCO OpenServer: sco-g++
 	"
 	;;
      UNIX_SV:*)
@@ -2322,9 +2308,6 @@ if true; then ###[ '!' -f "$outpath/bin/tqmake" ];
 	    EXTRA_CFLAGS="$EXTRA_CFLAGS \$(CARBON_CFLAGS) -DQT_MACOSX_VERSION=$QT_MAC_VERSION"
 	    EXTRA_CXXFLAGS="$EXTRA_CXXFLAGS \$(CARBON_CFLAGS) -DQT_MACOSX_VERSION=$QT_MAC_VERSION"
 	    EXTRA_SOURCES="qurl.o qsettings_mac.o"
-	elif [ "$PLATFORM" = "tru64-cxx" ]; then
-	    echo "OSF_LFLAGS = -lm"  >>$mkfile
-	    EXTRA_LFLAGS="$EXTRA_LFLAGS \$(OSF_LFLAGS)"
         elif [ "$PLATFORM_QNX" = "yes" ]; then
 	  echo "QNX_LFLAGS += -fhonor-std -fno-builtins -pipe" >>$mkfile
 	  echo "QNX_CFLAGS += -lcpp" >>$mkfile

@@ -1033,7 +1033,7 @@ void TQStyle::drawItem( TQPainter *p, const TQRect &r,
     \value PE_ScrollBarAddLine  scrollbar line increase indicator
 	(i.e. scroll down); see also TQScrollBar.
     \value PE_ScrollBarSubLine  scrollbar line decrease indicator (i.e. scroll up).
-    \value PE_ScrollBarAddPage  scolllbar page increase indicator (i.e. page down).
+    \value PE_ScrollBarAddPage  scrollbar page increase indicator (i.e. page down).
     \value PE_ScrollBarSubPage  scrollbar page decrease indicator (i.e. page up).
     \value PE_ScrollBarSlider  scrollbar slider
     \value PE_ScrollBarFirst  scrollbar first line indicator (i.e. home).
@@ -1986,7 +1986,7 @@ void TQStyle::drawItem( TQPainter *p, const TQRect &r,
 	value. If TRUE, when clicking a scrollbar SubControl, holding
 	the mouse button down and moving the pointer outside the
 	SubControl, the scrollbar continues to scroll. If FALSE, the
-	scollbar stops scrolling when the pointer leaves the
+	scrollbar stops scrolling when the pointer leaves the
 	SubControl.
 
     \value SH_TabBar_Alignment  the alignment for tabs in a
@@ -2063,7 +2063,7 @@ void TQStyle::drawItem( TQPainter *p, const TQRect &r,
 	cause a listview expansion to be selected.
 
     \value SH_TabBar_PreferNoArrows whether a tabbar should suggest a size
-        to prevent scoll arrows.
+        to prevent scroll arrows.
 
     \value SH_ComboBox_Popup allows popups as a combobox dropdown
 	menu.
