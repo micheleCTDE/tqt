@@ -49,11 +49,6 @@
 #include "qplatformdefs.h"
 #endif // QT_H
 
-// SCO OpenServer redefines raise -> kill
-#if defined(raise)
-# undef raise
-#endif
-
 #include "tqeventloop.h"
 #include "tqwindowdefs.h"
 

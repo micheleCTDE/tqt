@@ -412,7 +412,6 @@ bool TQPrinter::cmd( int c, TQPainter *paint, TQPDevCmdParam *p )
                         uint i;
                         for (i = 0; i < lphack.size(); ++i)
                             lpargs[i+1] = (char *)lphack[i].ascii();
-#ifndef Q_OS_OSF
                         if (psToStr[page_size]) {
                             lpargs[++i] = (char *)"-o";
                             lpargs[++i] = (char *)psToStr[page_size];
@@ -421,7 +420,6 @@ bool TQPrinter::cmd( int c, TQPainter *paint, TQPDevCmdParam *p )
                             media += psToStr[page_size];
                             lpargs[++i] = (char *)media.ascii();
                         }
-#endif
                         lpargs[++i] = 0;
                         char **lprargs = new char *[lprhack.size()+1];
                         lprargs[0] = (char *)"lpr";

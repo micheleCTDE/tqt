@@ -33,11 +33,6 @@
 
 #include "qplatformdefs.h"
 
-// SCO OpenServer redefines raise -> kill
-#if defined(raise)
-# undef raise
-#endif
-
 #include "mainwindow.h"
 #include "formwindow.h"
 
@@ -51,11 +46,6 @@
 
 #include <stdlib.h>
 #include <signal.h>
-
-// SCO OpenServer redefines raise -> kill
-#if defined(raise)
-# undef raise
-#endif
 
 #if defined(TQ_WS_WIN)
 #include <qt_windows.h>

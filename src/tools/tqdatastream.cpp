@@ -503,7 +503,7 @@ static TQ_INT64 read_int_ascii( TQDataStream *s )
     }
     buf[n] = '\0';
 
-#if defined(__LP64__) || defined(Q_OS_OSF)
+#if defined(__LP64__)
     // sizeof(long) == 8
     return strtol(buf, (char **)0, 10);
 #else

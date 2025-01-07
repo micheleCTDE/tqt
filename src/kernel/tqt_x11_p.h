@@ -198,9 +198,6 @@ typedef char *XPointer;
 #if defined(X11R4)
 // X11R4 does not have XIM
 #define TQT_NO_XIM
-#elif defined(Q_OS_OSF) && (XlibSpecificationRelease < 6)
-// broken in Xlib up to OSF/1 3.2
-#define TQT_NO_XIM
 #elif defined(Q_OS_AIX)
 // broken in Xlib up to what version of AIX?
 #define TQT_NO_XIM
@@ -211,9 +208,6 @@ typedef char *XPointer;
 #elif defined(Q_OS_HPUX) && defined(__LP64__)
 // XCreateIC broken when compiling 64-bit ELF on HP-UX 11.0
 #define TQT_NO_XIM
-#elif defined(Q_OS_SCO)
-// ### suggested by user...
-// ### #define TQT_NO_XIM
 #endif // TQT_NO_XIM
 
 

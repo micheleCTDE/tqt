@@ -2745,7 +2745,7 @@ static void setupLocaleMapper()
     localeMapper = TQTextCodec::codecForName( "System" );
 #else
 
-#if defined (_XOPEN_UNIX) && !defined(Q_OS_QNX6) && !defined(Q_OS_OSF) && !defined(Q_OS_MAC)
+#if defined (_XOPEN_UNIX) && !defined(Q_OS_QNX6) && !defined(Q_OS_MAC)
     char *charset = nl_langinfo (CODESET);
     if ( charset )
         localeMapper = TQTextCodec::codecForName( charset );
