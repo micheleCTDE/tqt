@@ -2135,12 +2135,7 @@ void tqt_init_internal( int *argcptr, char **argv,
 #if !defined(TQT_NO_XFTFREETYPE)
 	// defined in qfont_x11.cpp
 	extern bool tqt_has_xft;
-#ifndef QT_XFT2
-        if (!tqt_use_xrender)
-            tqt_has_xft = FALSE;
-        else
-#endif
-            tqt_has_xft = XftInit(0) && XftInitFtLibrary();
+        tqt_has_xft = XftInit(0) && XftInitFtLibrary();
 
         if (tqt_has_xft) {
             char *dpi_str = XGetDefault(appDpy, "Xft", "dpi");

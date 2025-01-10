@@ -170,15 +170,7 @@ static inline void x11ClearClipRegion(Display *dpy, GC gc, GC gc2, TQt::HANDLE d
 
 #ifndef TQT_NO_XFTFREETYPE
     if (draw) {
-#  ifdef QT_XFT2
 	XftDrawSetClip((XftDraw *) draw, None);
-#  else
-	// stupid Xft1
-	Picture pict = XftDrawPicture((XftDraw *) draw);
-	XRenderPictureAttributes pattr;
-	pattr.clip_mask = None;
-	XRenderChangePicture(dpy, pict, CPClipMask, &pattr);
-#  endif // QT_XFT2
     }
 #else
     Q_UNUSED(draw);

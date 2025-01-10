@@ -157,17 +157,6 @@ extern "C" {
 #    else
 #      include <X11/Xft/Xft.h>
 #    endif // QT_USE_XFT2_HEADER
-#    if defined(XFT_VERSION) && XFT_VERSION >= 20000
-#      define QT_XFT2
-#    else
-#      include <X11/Xft/XftFreetype.h>
-// Xft1 doesn't have these functions, so we implement them in qtaddons_x11.cpp
-extern "C" {
-    TQt::HANDLE XftDrawPicture( XftDraw * );
-    void XftDrawSetClipRectangles(XftDraw *, int, int, XRectangle *, int);
-    void XftDrawSetSubwindowMode(XftDraw *, int);
-}
-#    endif // XFT_VERSION
 #  endif // TQT_NO_XFTFREETYPE
 #else
 // make sure TQT_NO_XFTFREETYPE is defined if TQT_NO_XRENDER is defined

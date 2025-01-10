@@ -8,7 +8,6 @@ unix {
 	!xkb:DEFINES += TQT_NO_XKB
 	xft2header:DEFINES+=QT_USE_XFT2_HEADER
 
-	SOURCES += $$KERNEL_CPP/qtaddons_x11.cpp
 	PRECOMPILED_HEADER = kernel/qt_pch.h
         
         SOURCES += $$KERNEL_CPP/tqttdeintegration_x11.cpp
