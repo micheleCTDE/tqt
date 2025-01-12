@@ -48,15 +48,17 @@
 
 #include "qtextengine_p.h"
 
-class TQPaintDevice;
+typedef unsigned int glyph_t;
+typedef int advance_t;
 
 struct glyph_metrics_t;
-class TQChar;
-typedef unsigned short glyph_t;
 struct qoffset_t;
-typedef int advance_t;
-class TQOpenType;
 struct TransformedFont;
+
+class TQChar;
+class TQOpenType;
+class TQPaintDevice;
+
 
 #if defined( TQ_WS_X11 ) || defined( TQ_WS_WIN) || defined( TQ_WS_MAC )
 class TQFontEngine : public TQShared

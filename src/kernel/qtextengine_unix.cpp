@@ -80,8 +80,8 @@ void TQTextEngine::shape( int item ) const
 	si.fontEngine = fnt->engineForScript( script );
     si.fontEngine->ref();
 
-	si.ascent = si.fontEngine->ascent();
-	si.descent = si.fontEngine->descent();
+    si.ascent = si.fontEngine->ascent();
+    si.descent = si.fontEngine->descent();
     si.num_glyphs = 0;
 
     if ( si.fontEngine && si.fontEngine != (TQFontEngine*)-1 ) {
@@ -96,7 +96,6 @@ void TQTextEngine::shape( int item ) const
         shaper_item.has_positioning = FALSE;
 
         while (1) {
-//         tqDebug("    . num_glyphs=%d, used=%d, item.num_glyphs=%d", num_glyphs, used, shaper_item.num_glyphs);
             ensureSpace(shaper_item.num_glyphs);
             shaper_item.num_glyphs = num_glyphs - used;
 //          tqDebug("    .. num_glyphs=%d, used=%d, item.num_glyphs=%d", num_glyphs, used, shaper_item.num_glyphs);
