@@ -2835,7 +2835,7 @@ static void yy_load_buffer_state  (void)
 }
 
 #ifndef __cplusplus
-extern int isatty (int );
+extern int isatty (int);
 #endif /* __cplusplus */
     
 /* Initializes or reinitializes a buffer.

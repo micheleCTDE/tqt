@@ -49,7 +49,7 @@
 
 /* Make sure isatty() has a prototype.
 */
-extern int isatty();
+extern int isatty(int);
 
 /*
 ** The following is the open SQLite database.  We make a pointer
