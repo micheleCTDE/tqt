@@ -860,10 +860,18 @@ void TQLineEdit::backspace()
     if ( d->hasSelectedText() ) {
 	d->removeSelectedText();
     } else if ( d->cursor ) {
+	--d->cursor;
+	if ( d->maskData ) {
+	    d->cursor = d->prevMaskBlank( d->cursor );
+	}
+	// second half of a surrogate, check if we have the first half as well,
+	// if yes delete both at once
+	if (d->cursor > 0 && d->text.at(d->cursor).isLowSurrogate() &&
+	        d->text.at(d->cursor - 1).isHighSurrogate()) {
+	    d->del(true);
 	    --d->cursor;
-	    if ( d->maskData )
-		d->cursor = d->prevMaskBlank( d->cursor );
-	    d->del( TRUE );
+	}
+	d->del(true);
     }
     d->finishChange( priorState );
 }

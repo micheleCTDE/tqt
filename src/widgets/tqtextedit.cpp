@@ -1782,8 +1782,20 @@ void TQTextEdit::doKeyboardAction( KeyboardAction action )
 		    undoRedoInfo.index = cursor->index();
 		    undoRedoInfo.d->text = TQString::null;
 		}
-		undoRedoInfo.d->text.insert( 0, cursor->paragraph()->at( cursor->index()-1 ), TRUE );
-		undoRedoInfo.index = cursor->index()-1;
+		int cur_idx = cursor->index();
+		const TQTextParagraph *para = cursor->paragraph();
+		if (para->at(cur_idx - 1)->c.isLowSurrogate() && cur_idx > 1 &&
+		       para->at(cur_idx - 2)->c.isHighSurrogate())
+		{
+		    undoRedoInfo.d->text.insert( 0, para->at(cur_idx - 1), TRUE );
+		    undoRedoInfo.d->text.insert( 0, para->at(cur_idx - 2), TRUE );
+		    undoRedoInfo.index = cursor->index() - 2;
+		}
+		else
+		{
+		    undoRedoInfo.d->text.insert( 0, para->at(cur_idx - 1), TRUE );
+		    undoRedoInfo.index = cursor->index() - 1;
+		}
 	    }
 	    cursor->removePreviousChar();
 	    lastFormatted = cursor->paragraph();
