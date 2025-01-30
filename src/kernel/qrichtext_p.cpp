@@ -114,15 +114,15 @@ int TQTextCursor::x() const
 	return 0;
     TQTextStringChar *c = para->at( idx );
     int curx = c->x;
-    if ( !c->rightToLeft &&
-	 c->c.isSpace() &&
-	 idx > 0 &&
-	 para->at( idx - 1 )->c != '\t' &&
-	 !c->lineStart &&
-	 ( para->alignment() & TQt::AlignJustify ) == TQt::AlignJustify )
+    if ( !c->rightToLeft && c->c.isSpace() && idx > 0 && para->at( idx - 1 )->c != '\t' &&
+	 !c->lineStart && ( para->alignment() & TQt::AlignJustify ) == TQt::AlignJustify )
+    {
 	curx = para->at( idx - 1 )->x + para->string()->width( idx - 1 );
+    }
     if ( c->rightToLeft )
+    {
 	curx += para->string()->width( idx );
+    }
     return curx;
 }
 
