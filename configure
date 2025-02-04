@@ -1129,9 +1129,6 @@ if [ -z "$PLATFORM" ]; then
      QNX:*)
 	PLATFORM=qnx-g++
 	;;
-     dgux:*)
-	PLATFORM=dgux-g++
-	;;
      ULTRIX:*)
 	PLATFORM=ultrix-g++
 	;;
