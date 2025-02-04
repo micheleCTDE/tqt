@@ -70,7 +70,6 @@
      UNIXWARE	- UnixWare 7, Open UNIX 8
      AIX	- AIX
      HURD	- GNU Hurd
-     DGUX	- DG/UX
      DYNIX	- DYNIX/ptx
      TQNX	- TQNX
      TQNX6	- TQNX RTP 6.1
@@ -130,8 +129,6 @@
 #  define Q_OS_AIX
 #elif defined(__Lynx__)
 #  define Q_OS_LYNX
-#elif defined(__DGUX__)
-#  define Q_OS_DGUX
 #elif defined(__QNXNTO__)
 #  define Q_OS_QNX6
 #elif defined(__QNX__)

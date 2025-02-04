@@ -26,10 +26,10 @@ aix-64       hpux-cc    irix-032      netbsd-g++    solaris-cc
 aix-g++      hpux-g++   linux-cxx     openbsd-g++   solaris-g++
 aix-xlc      hpux-n64   linux-g++     openunix-cc   sunos-g++
 bsdi-g++     hpux-o64   linux-icc     qnx-g++       win32-msvc
-dgux-g++     hurd-g++   linux-kcc     unixware7-g++ win32-visa
-freebsd-g++  irix-64    macx-pbuilder ultrix-g++    win32-g++
+freebsd-g++  hurd-g++   linux-kcc     unixware7-g++ win32-visa
+hpux-acc     irix-64    macx-pbuilder ultrix-g++    win32-g++
 hpux-acc     irix-g++   macx-g++      unixware-g    win32-watc
-hpux-acc     irix-n32   solaris-64    unixware7-cc
+             irix-n32   solaris-64    unixware7-cc
 
 The environment variable should be set to qws/envvar where envvar is
 one of the following:
