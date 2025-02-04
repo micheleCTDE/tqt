@@ -675,22 +675,32 @@ int TQFontMetrics::width( TQChar ch ) const
     return advances[0];
 }
 
-
 int TQFontMetrics::charWidth( const TQString &str, int pos ) const
 {
-    if ( pos < 0 || pos > (int)str.length() )
+    if ( pos < 0 || pos >= (int)str.length() )
 	return 0;
 
-    const TQChar &ch = str.unicode()[ pos ];
-    if ( ch.unicode() < TQFontEngineData::widthCacheSize &&
-	 d->engineData && d->engineData->widthCache[ ch.unicode() ] )
-	return d->engineData->widthCache[ ch.unicode() ];
+    uint uc;
+    bool isSurrogate;
+    if (str[pos].isHighSurrogate() && pos < (str.length() - 1) && str[pos + 1].isLowSurrogate())
+    {
+	isSurrogate = true;
+	uc = TQChar::surrogateToUcs4(str[pos], str[pos + 1]);
+    }
+    else
+    {
+	isSurrogate = false;
+	uc = str[pos].unicode();
+    }
+    if ( uc < TQFontEngineData::widthCacheSize &&
+	 d->engineData && d->engineData->widthCache[ uc ] )
+	return d->engineData->widthCache[ uc ];
 
+    const TQChar &ch = str.unicode()[ pos ];
     TQFont::Script script;
     SCRIPT_FOR_CHAR( script, ch );
 
     int width;
-
     if ( script >= TQFont::Arabic && script <= TQFont::Khmer ) {
 	// complex script shaping. Have to do some hard work
 	int from = TQMAX( 0,  pos - 8 );
@@ -700,7 +710,7 @@ int TQFontMetrics::charWidth( const TQString &str, int pos ) const
 	layout.itemize( TQTextEngine::WidthOnly );
 	width = layout.width( pos-from, 1 );
     } else if ( ::category( ch ) == TQChar::Mark_NonSpacing || qIsZeroWidthChar(ch.unicode())) {
-        width = 0;
+	width = 0;
     } else {
 	TQFontEngine *engine = d->engineForScript( script );
 #ifdef QT_CHECK_STATE
@@ -710,10 +720,10 @@ int TQFontMetrics::charWidth( const TQString &str, int pos ) const
 	glyph_t glyphs[8];
 	advance_t advances[8];
 	int nglyphs = 7;
-	engine->stringToCMap( &ch, 1, glyphs, advances, &nglyphs, FALSE );
+	engine->stringToCMap( &ch, isSurrogate ? 2 : 1, glyphs, advances, &nglyphs, FALSE );
 	width = advances[0];
     }
-    if ( ch.unicode() < TQFontEngineData::widthCacheSize && width > 0 && width < 0x100 )
-	d->engineData->widthCache[ ch.unicode() ] = width;
+    if ( uc < TQFontEngineData::widthCacheSize && width > 0 && width < 0x100 )
+	d->engineData->widthCache[ uc ] = width;
     return width;
 }

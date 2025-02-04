@@ -83,7 +83,7 @@ public:
     int		width( char c ) const { return width( (TQChar) c ); }
 #endif
 
-    int 		charWidth( const TQString &str, int pos ) const;
+    int 	charWidth( const TQString &str, int pos ) const;
     TQRect	boundingRect( const TQString &, int len = -1 ) const;
     TQRect	boundingRect( TQChar ) const;
     TQRect	boundingRect( int x, int y, int w, int h, int flags,

@@ -352,7 +352,7 @@ public:
     FT_Face face() const { return _face; }
     XftFont *font() const { return _font; }
 
-    void recalcAdvances( int len, glyph_t *glyphs, advance_t *advances );
+    void recalcAdvances( int len, glyph_t *glyphs, advance_t *advances ) const;
 
 private:
     friend class TQFontPrivate;
