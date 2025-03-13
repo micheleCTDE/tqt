@@ -6421,11 +6421,6 @@ TQDataStream &operator<<( TQDataStream &s, const TQString &str )
 
 TQDataStream &operator>>( TQDataStream &s, TQString &str )
 {
-#ifdef QT_QSTRING_UCS_4
-#if defined(Q_CC_GNU)
-#warning "operator>> not working properly"
-#endif
-#endif
     if ( s.version() == 1 ) {
 	TQCString l;
 	s >> l;

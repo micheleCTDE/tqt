@@ -231,65 +231,42 @@ public:
 #endif
 private:
     ushort ucs;
-#if defined(QT_QSTRING_UCS_4)
-    ushort grp;
-#endif
 } TQ_PACKED;
 
 
 inline TQChar::TQChar() : ucs( 0 )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
 {
 }
+
 inline TQChar::TQChar( char c ) : ucs( (uchar)c )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
 {
 }
+
 inline TQChar::TQChar( uchar c ) : ucs( c )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
 {
 }
+
 inline TQChar::TQChar( uchar c, uchar r ) : ucs( (r << 8) | c )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
 {
 }
+
 inline TQChar::TQChar( const TQChar& c ) : ucs( c.ucs )
-#ifdef QT_QSTRING_UCS_4
-   , grp( c.grp )
-#endif
 {
 }
 
 inline TQChar::TQChar( ushort rc ) : ucs( rc )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
 {
 }
+
 inline TQChar::TQChar( short rc ) : ucs( (ushort) rc )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
 {
 }
-inline TQChar::TQChar( uint rc ) : ucs(  (ushort ) (rc & 0xffff) )
-#ifdef QT_QSTRING_UCS_4
-    , grp( (ushort) ((rc >> 16) & 0xffff) )
-#endif
+
+inline TQChar::TQChar( uint rc ) : ucs( (ushort) ( rc )
 {
 }
-inline TQChar::TQChar( int rc ) : ucs( (ushort) (rc & 0xffff) )
-#ifdef QT_QSTRING_UCS_4
-    , grp( (ushort) ((rc >> 16) & 0xffff) )
-#endif
+
+inline TQChar::TQChar( int rc ) : ucs( (ushort) ( rc ) )
 {
 }
 
