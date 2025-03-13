@@ -23,7 +23,7 @@ QTOBJS=tqstring.o tquuid.o tqtextstream.o tqiodevice.o tqglobal.o tqgdict.o tqcs
  	tqgarray.o tqbuffer.o tqglist.o tqptrcollection.o tqfile.o tqfile_win.o tqregexp.o tqgvector.o \
  	tqgcache.o tqbitarray.o tqdir.o tqfileinfo_win.o tqdir_win.o tqfileinfo.o tqdatetime.o \
  	tqstringlist.o tqmap.o tqlibrary.o tqlibrary_win.o tqconfig.o tqsettings.o tqsettings_win.o tqunicodetables.o \
-	tqlocale.o
+	tqlocale.o tqchar.o
 
 
 
@@ -66,6 +66,9 @@ tqgdict.o: ..\src\tools\tqgdict.cpp
 
 tqcstring.o: ..\src\tools\tqcstring.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqcstring.cpp
+
+tqchar.o: ..\src\tools\tqchar.cpp
+	$(CXX) $(CXXFLAGS) ..\src\tools\tqchar.cpp
 
 tqstring.o: ..\src\tools\tqstring.cpp
 	$(CXX) $(CXXFLAGS) ..\src\tools\tqstring.cpp

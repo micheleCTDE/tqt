@@ -123,7 +123,6 @@ tqptrdictiterator.h tqptrdict.h
 tqptrlistiterator.h tqptrlist.h
 tqsqlfieldinfo.h tqsqlfield.h
 tqsqlrecordinfo.h tqsqlrecord.h
-tqchar.h tqstring.h
 tqcharref.h tqstring.h
 tqconststring.h tqstring.h
 tqstrlistiterator.h tqstrlist.h

@@ -865,7 +865,7 @@
     <keyword ref="tqchar.html#operator-gt">operator&gt;</keyword>
     <keyword ref="tqchar.html#operator-gt-eq">operator&gt;=</keyword>
     <section ref="tqchar-members.html" title="List of All Member Functions"/>
-    <section ref="tqstring-h.html" title="Header File"/>
+    <section ref="tqchar-h.html" title="Header File"/>
 </section>
 <section ref="tqcharref.html" title="TQCharRef Class Reference">
     <keyword ref="tqcharref.html">TQCharRef</keyword>

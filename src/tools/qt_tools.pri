@@ -8,6 +8,7 @@ tools {
 		  $$TOOLS_H/tqbitarray.h \
 		  $$TOOLS_H/tqbuffer.h \
 		  $$TOOLS_H/tqcache.h \
+		  $$TOOLS_H/tqchar.h \
 		  $$TOOLS_H/tqcleanuphandler.h \
 		  $$TOOLS_P/tqcomponentfactory_p.h \
 		  $$TOOLS_P/tqcomlibrary_p.h \
@@ -59,7 +60,7 @@ tools {
 		  $$TOOLS_H/tqthreadstorage.h\
 		  $$TOOLS_P/tqunicodetables_p.h \
 		  $$TOOLS_H/tqptrvector.h \
-	          $$TOOLS_H/tqvaluelist.h \
+		  $$TOOLS_H/tqvaluelist.h \
 		  $$TOOLS_H/tqvaluestack.h \
 		  $$TOOLS_H/tqvaluevector.h \
 		  $$TOOLS_H/tqwaitcondition.h \
@@ -105,6 +106,7 @@ tools {
 
 	SOURCES += $$TOOLS_CPP/tqbitarray.cpp \
 		  $$TOOLS_CPP/tqbuffer.cpp \
+		  $$TOOLS_CPP/tqchar.cpp \
 		  $$TOOLS_CPP/tqcomponentfactory.cpp \
 		  $$TOOLS_CPP/tqcomlibrary.cpp \
 		  $$TOOLS_CPP/tqcstring.cpp \

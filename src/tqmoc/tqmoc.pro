@@ -14,6 +14,7 @@ LIBS		=
 OBJECTS_DIR	= .
 SOURCES		= ../tools/tqbuffer.cpp	    \
 		  ../tools/tqptrcollection.cpp  \
+		  ../tools/tqchar.cpp	    \
 		  ../tools/tqcstring.cpp	    \
 		  ../tools/tqdatastream.cpp  \
 		  ../tools/tqdatetime.cpp    \

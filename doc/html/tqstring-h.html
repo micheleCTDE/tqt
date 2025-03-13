@@ -34,22 +34,23 @@ body { background: #ffffff; color: black; }
 <hr>
 <pre>
 /****************************************************************************
-** $Id: qt/tqstring.h   3.3.8   edited Jan 11 14:38 $
 **
 ** Definition of the TQString class, and related Unicode functions.
 **
 ** Created : 920609
 **
-** Copyright (C) 1992-2007 Trolltech ASA.  All rights reserved.
+** Copyright (C) 2015 Timothy Pearson. All rights reserved.
+** Copyright (C) 1992-2008 Trolltech ASA.  All rights reserved.
 **
 ** This file is part of the tools module of the TQt GUI Toolkit.
 **
-** This file may be used under the terms of the GNU General Public
-** License versions 2.0 or 3.0 as published by the Free Software
-** Foundation and appearing in the file LICENSE.GPL included in the
-** packaging of this file. Alternatively you may (at your option) use any
-** later version of the GNU General Public License if such license has
-** been publicly approved by Trolltech ASA (or its successors, if any)
+** This file may be used under the terms of the GNU General
+** Public License versions 2.0 or 3.0 as published by the Free
+** Software Foundation and appearing in the files LICENSE.GPL2
+** and LICENSE.GPL3 included in the packaging of this file.
+** Alternatively you may (at your option) use any later version
+** of the GNU General Public License if such license has been
+** publicly approved by Trolltech ASA (or its successors, if any)
 ** and the KDE Free TQt Foundation.
 **
 ** Please review the following information to ensure GNU General
@@ -66,7 +67,7 @@ body { background: #ffffff; color: black; }
 ** Commercial licenses may use this file in accordance with the TQt
 ** Commercial License Agreement provided with the Software.
 **
-** This file is provided "AS IS" with NO WARRANTY OF ANY KIND,
+** This file is provided &quot;AS IS&quot; with NO WARRANTY OF ANY KIND,
 ** INCLUDING THE WARRANTIES OF DESIGN, MERCHANTABILITY AND FITNESS FOR
 ** A PARTICULAR PURPOSE. Trolltech reserves all rights not granted
 ** herein.
@@ -77,7 +78,7 @@ body { background: #ffffff; color: black; }
 #define TQSTRING_H
 
 #ifndef QT_H
-#include "tqcstring.h"
+#include &quot;tqcstring.h&quot;
 #endif // QT_H
 
 #ifndef TQT_NO_CAST_ASCII
@@ -98,319 +99,29 @@ body { background: #ffffff; color: black; }
 #endif
 #endif
 
+#ifndef TQT_NO_SPRINTF
+#include &lt;stdarg.h&gt;
+#endif
 
-/*****************************************************************************
-  TQString class
- *****************************************************************************/
+#include &quot;tqchar.h&quot;
 
 class TQRegExp;
 class TQString;
 class TQCharRef;
+class TQMutex;
 template &lt;class T&gt; class TQDeepCopy;
 
-class TQ_EXPORT TQChar {
-public:
-    TQChar();
-    TQChar( char c );
-    TQChar( uchar c );
-    TQChar( uchar c, uchar r );
-    TQChar( const TQChar&amp; c ); // ### remove in 4.0 to allow compiler optimization
-    TQChar( ushort rc );
-    TQChar( short rc );
-    TQChar( uint rc );
-    TQChar( int rc );
-
-    static const TQChar null;            // 0000
-    static const TQChar replacement;     // FFFD
-    static const TQChar byteOrderMark;     // FEFF
-    static const TQChar byteOrderSwapped;     // FFFE
-    static const TQChar nbsp;            // 00A0
-
-    // Unicode information
-
-    enum Category
-    {
-        NoCategory,
-
-        Mark_NonSpacing,          //   Mn
-        Mark_SpacingCombining,    //   Mc
-        Mark_Enclosing,           //   Me
-
-        Number_DecimalDigit,      //   Nd
-        Number_Letter,            //   Nl
-        Number_Other,             //   No
-
-        Separator_Space,          //   Zs
-        Separator_Line,           //   Zl
-        Separator_Paragraph,      //   Zp
-
-        Other_Control,            //   Cc
-        Other_Format,             //   Cf
-        Other_Surrogate,          //   Cs
-        Other_PrivateUse,         //   Co
-        Other_NotAssigned,        //   Cn
-
-        Letter_Uppercase,         //   Lu
-        Letter_Lowercase,         //   Ll
-        Letter_Titlecase,         //   Lt
-        Letter_Modifier,          //   Lm
-        Letter_Other,             //   Lo
-
-        Punctuation_Connector,    //   Pc
-        Punctuation_Dash,         //   Pd
-        Punctuation_Dask = Punctuation_Dash, // oops
-        Punctuation_Open,         //   Ps
-        Punctuation_Close,        //   Pe
-        Punctuation_InitialQuote, //   Pi
-        Punctuation_FinalQuote,   //   Pf
-        Punctuation_Other,        //   Po
-
-        Symbol_Math,              //   Sm
-        Symbol_Currency,          //   Sc
-        Symbol_Modifier,          //   Sk
-        Symbol_Other              //   So
-    };
-
-    enum Direction
-    {
-        DirL, DirR, DirEN, DirES, DirET, DirAN, DirCS, DirB, DirS, DirWS, DirON,
-        DirLRE, DirLRO, DirAL, DirRLE, DirRLO, DirPDF, DirNSM, DirBN
-    };
-
-    enum Decomposition
-    {
-        Single, Canonical, Font, NoBreak, Initial, Medial,
-        Final, Isolated, Circle, Super, Sub, Vertical,
-        Wide, Narrow, Small, Square, Compat, Fraction
-    };
-
-    enum Joining
-    {
-        OtherJoining, Dual, Right, Center
-    };
-
-    enum CombiningClass
-    {
-        Combining_BelowLeftAttached       = 200,
-        Combining_BelowAttached           = 202,
-        Combining_BelowRightAttached      = 204,
-        Combining_LeftAttached            = 208,
-        Combining_RightAttached           = 210,
-        Combining_AboveLeftAttached       = 212,
-        Combining_AboveAttached           = 214,
-        Combining_AboveRightAttached      = 216,
-
-        Combining_BelowLeft               = 218,
-        Combining_Below                   = 220,
-        Combining_BelowRight              = 222,
-        Combining_Left                    = 224,
-        Combining_Right                   = 226,
-        Combining_AboveLeft               = 228,
-        Combining_Above                   = 230,
-        Combining_AboveRight              = 232,
-
-        Combining_DoubleBelow             = 233,
-        Combining_DoubleAbove             = 234,
-        Combining_IotaSubscript           = 240
-    };
-
-    // ****** WHEN ADDING FUNCTIONS, CONSIDER ADDING TO TQCharRef TOO
-
-    int digitValue() const;
-    TQChar lower() const;
-    TQChar upper() const;
-
-    Category category() const;
-    Direction direction() const;
-    Joining joining() const;
-    bool mirrored() const;
-    TQChar mirroredChar() const;
-    const TQString &amp;decomposition() const; // ### return just TQString in 4.0
-    Decomposition decompositionTag() const;
-    unsigned char combiningClass() const;
-
-    char latin1() const { return ucs &gt; 0xff ? 0 : (char) ucs; }
-    ushort unicode() const { return ucs; }
-#ifdef Q_NO_PACKED_REFERENCE
-    ushort &amp;unicode() { return *(&amp;ucs); }
-#else
-    ushort &amp;unicode() { return ucs; }
-#endif
-#ifndef TQT_NO_CAST_ASCII
-    // like all ifdef'd code this is undocumented
-    operator char() const { return latin1(); }
-#endif
-
-    bool isNull() const { return unicode()==0; }
-    bool isPrint() const;
-    bool isPunct() const;
-    bool isSpace() const;
-    bool isMark() const;
-    bool isLetter() const;
-    bool isNumber() const;
-    bool isLetterOrNumber() const;
-    bool isDigit() const;
-    bool isSymbol() const;
-
-    uchar cell() const { return ((uchar) ucs &amp; 0xff); }
-    uchar row() const { return ((uchar) (ucs&gt;&gt;8)&amp;0xff); }
-    void setCell( uchar cell ) { ucs = (ucs &amp; 0xff00) + cell; }
-    void setRow( uchar row ) { ucs = (((ushort) row)&lt;&lt;8) + (ucs&amp;0xff); }
-
-    static bool networkOrdered() {
-	int wordSize;
-	bool bigEndian = FALSE;
-	tqSysInfo( &amp;wordSize, &amp;bigEndian );
-	return bigEndian;
-    }
-
-    friend inline bool operator==( char ch, TQChar c );
-    friend inline bool operator==( TQChar c, char ch );
-    friend inline bool operator==( TQChar c1, TQChar c2 );
-    friend inline bool operator!=( TQChar c1, TQChar c2 );
-    friend inline bool operator!=( char ch, TQChar c );
-    friend inline bool operator!=( TQChar c, char ch );
-    friend inline bool operator&lt;=( TQChar c, char ch );
-    friend inline bool operator&lt;=( char ch, TQChar c );
-    friend inline bool operator&lt;=( TQChar c1, TQChar c2 );
-
-private:
-    ushort ucs;
-#if defined(QT_QSTRING_UCS_4)
-    ushort grp;
-#endif
-} TQ_PACKED;
-
-inline TQChar::TQChar() : ucs( 0 )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
-{
-}
-inline TQChar::TQChar( char c ) : ucs( (uchar)c )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
-{
-}
-inline TQChar::TQChar( uchar c ) : ucs( c )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
-{
-}
-inline TQChar::TQChar( uchar c, uchar r ) : ucs( (r &lt;&lt; 8) | c )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
-{
-}
-inline TQChar::TQChar( const TQChar&amp; c ) : ucs( c.ucs )
-#ifdef QT_QSTRING_UCS_4
-   , grp( c.grp )
-#endif
-{
-}
-
-inline TQChar::TQChar( ushort rc ) : ucs( rc )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
-{
-}
-inline TQChar::TQChar( short rc ) : ucs( (ushort) rc )
-#ifdef QT_QSTRING_UCS_4
-    , grp( 0 )
-#endif
-{
-}
-inline TQChar::TQChar( uint rc ) : ucs(  (ushort ) (rc &amp; 0xffff) )
-#ifdef QT_QSTRING_UCS_4
-    , grp( (ushort) ((rc &gt;&gt; 16) &amp; 0xffff) )
-#endif
-{
-}
-inline TQChar::TQChar( int rc ) : ucs( (ushort) (rc &amp; 0xffff) )
-#ifdef QT_QSTRING_UCS_4
-    , grp( (ushort) ((rc &gt;&gt; 16) &amp; 0xffff) )
-#endif
-{
-}
-
-inline bool operator==( char ch, TQChar c )
-{
-    return ((uchar) ch) == c.ucs;
-}
-
-inline bool operator==( TQChar c, char ch )
-{
-    return ((uchar) ch) == c.ucs;
-}
-
-inline bool operator==( TQChar c1, TQChar c2 )
-{
-    return c1.ucs == c2.ucs;
-}
-
-inline bool operator!=( TQChar c1, TQChar c2 )
-{
-    return c1.ucs != c2.ucs;
-}
-
-inline bool operator!=( char ch, TQChar c )
-{
-    return ((uchar)ch) != c.ucs;
-}
-
-inline bool operator!=( TQChar c, char ch )
-{
-    return ((uchar) ch) != c.ucs;
-}
-
-inline bool operator&lt;=( TQChar c, char ch )
-{
-    return c.ucs &lt;= ((uchar) ch);
-}
-
-inline bool operator&lt;=( char ch, TQChar c )
-{
-    return ((uchar) ch) &lt;= c.ucs;
-}
-
-inline bool operator&lt;=( TQChar c1, TQChar c2 )
-{
-    return c1.ucs &lt;= c2.ucs;
-}
-
-inline bool operator&gt;=( TQChar c, char ch ) { return ch &lt;= c; }
-inline bool operator&gt;=( char ch, TQChar c ) { return c &lt;= ch; }
-inline bool operator&gt;=( TQChar c1, TQChar c2 ) { return c2 &lt;= c1; }
-inline bool operator&lt;( TQChar c, char ch ) { return !(ch&lt;=c); }
-inline bool operator&lt;( char ch, TQChar c ) { return !(c&lt;=ch); }
-inline bool operator&lt;( TQChar c1, TQChar c2 ) { return !(c2&lt;=c1); }
-inline bool operator&gt;( TQChar c, char ch ) { return !(ch&gt;=c); }
-inline bool operator&gt;( char ch, TQChar c ) { return !(c&gt;=ch); }
-inline bool operator&gt;( TQChar c1, TQChar c2 ) { return !(c2&gt;=c1); }
-
 // internal
-struct TQ_EXPORT TQStringData : public TQShared {
-    TQStringData() :
-        TQShared(), unicode(0), ascii(0), len(0), issimpletext(TRUE), maxl(0), islatin1(FALSE) { ref(); }
-    TQStringData(TQChar *u, uint l, uint m) :
-        TQShared(), unicode(u), ascii(0), len(l), issimpletext(FALSE), maxl(m), islatin1(FALSE) { }
-    ~TQStringData() { if ( unicode ) delete[] ((char*)unicode);
-                     if ( ascii ) delete[] ascii; }
+struct TQ_EXPORT TQStringData : public TQShared
+{
+    TQStringData();
+    TQStringData(TQChar *u, uint l, uint m);
+    ~TQStringData();
 
     void deleteSelf();
     TQChar *unicode;
     char *ascii;
-    void setDirty() {
-	if ( ascii ) {
-	    delete [] ascii;
-	    ascii = 0;
-	}
-	issimpletext = FALSE;
-    }
+    void setDirty();
 #ifdef Q_OS_MAC9
     uint len;
 #else
@@ -423,6 +134,11 @@ struct TQ_EXPORT TQStringData : public TQShared {
     uint maxl : 30;
 #endif
     uint islatin1 : 1;
+
+    bool security_unpaged : 1;
+
+    TQMutex* mutex;
+    TQCString *cString;
 
 private:
 #if defined(TQ_DISABLE_COPY)
@@ -476,7 +192,7 @@ public:
     TQString arg( uint a, int fieldWidth = 0, int base = 10 ) const;
     TQString arg( short a, int fieldWidth = 0, int base = 10 ) const;
     TQString arg( ushort a, int fieldWidth = 0, int base = 10 ) const;
-    TQString arg( double a, int fieldWidth = 0, char fmt = 'g',
+    TQString arg( double a, int fieldWidth = 0, char fmt = &#039;g&#039;,
 		 int prec = -1 ) const;
     TQString arg( char a, int fieldWidth = 0 ) const;
     TQString arg( TQChar a, int fieldWidth = 0 ) const;
@@ -491,6 +207,11 @@ public:
     TQString    &amp;sprintf( const char* format, ... )
 #if defined(Q_CC_GNU) &amp;&amp; !defined(__INSURE__)
         __attribute__ ((format (printf, 2, 3)))
+#endif
+        ;
+    TQString    &amp;vsprintf(const char *format, va_list ap)
+#if defined(Q_CC_GNU) &amp;&amp; !defined(__INSURE__)
+        __attribute__ ((format (printf, 2, 0)))
 #endif
         ;
 #endif
@@ -545,8 +266,8 @@ public:
     TQString     right( uint len ) const;
     TQString     mid( uint index, uint len=0xffffffff) const;
 
-    TQString     leftJustify( uint width, TQChar fill=' ', bool trunc=FALSE)const;
-    TQString     rightJustify( uint width, TQChar fill=' ',bool trunc=FALSE)const;
+    TQString     leftJustify( uint width, TQChar fill=&#039; &#039;, bool trunc=FALSE)const;
+    TQString     rightJustify( uint width, TQChar fill=&#039; &#039;,bool trunc=FALSE)const;
 
     TQString     lower() const;
     TQString     upper() const;
@@ -648,8 +369,8 @@ public:
     TQString    &amp;setNum( ulong, int base=10 );
     TQString    &amp;setNum( TQ_LLONG, int base=10 );
     TQString    &amp;setNum( TQ_ULLONG, int base=10 );
-    TQString    &amp;setNum( float, char f='g', int prec=6 );
-    TQString    &amp;setNum( double, char f='g', int prec=6 );
+    TQString    &amp;setNum( float, char f=&#039;g&#039;, int prec=6 );
+    TQString    &amp;setNum( double, char f=&#039;g&#039;, int prec=6 );
 
     static TQString number( long, int base=10 );
     static TQString number( ulong, int base=10);
@@ -657,7 +378,7 @@ public:
     static TQString number( TQ_ULLONG, int base=10);
     static TQString number( int, int base=10 );
     static TQString number( uint, int base=10);
-    static TQString number( double, char f='g', int prec=6 );
+    static TQString number( double, char f=&#039;g&#039;, int prec=6 );
 
     void        setExpand( uint index, TQChar c );
 
@@ -680,13 +401,7 @@ public:
 
     TQChar constref(uint i) const
         { return at(i); }
-    TQChar&amp; ref(uint i)
-        { // Optimized for easy-inlining by simple compilers.
-            if ( d-&gt;count != 1 || i &gt;= d-&gt;len )
-                subat( i );
-            d-&gt;setDirty();
-            return d-&gt;unicode[i];
-        }
+    TQChar&amp; ref(uint i);
 
     const TQChar* unicode() const { return d-&gt;unicode; }
     const char* ascii() const;
@@ -702,7 +417,7 @@ public:
     operator const char *() const { return ascii(); }
 #endif
 #ifndef TQT_NO_STL
-    operator std::string() const { return ascii() ? ascii() : ""; }
+    operator std::string() const { return ascii() ? ascii() : &quot;&quot;; }
 #endif
 
     static TQString fromUcs2( const unsigned short *ucs2 );
@@ -781,14 +496,21 @@ private:
 
     friend class TQConstString;
     friend class TQTextStream;
-    TQString( TQStringData* dd, bool /* dummy */ ) : d(dd) { }
+    TQString( TQStringData* dd, bool /* dummy */ );
 
     // needed for TQDeepCopy
     void detach();
+
+    void setSecurityUnPaged(bool lock);
+    static char* unicodeToLatin1( const TQChar*, uint len, bool unpaged );
+
     friend class TQDeepCopy&lt;TQString&gt;;
+    friend class TQLineEdit;
 };
 
-class TQ_EXPORT TQCharRef {
+
+class TQ_EXPORT TQCharRef
+{
     friend class TQString;
     TQString&amp; s;
     uint p;
@@ -797,8 +519,14 @@ class TQ_EXPORT TQCharRef {
 public:
     // most TQChar operations repeated here
 
-    // all this is not documented: We just say "like TQChar" and let it be.
+    // all this is not documented: We just say &quot;like TQChar&quot; and let it be.
 #ifndef Q_QDOC
+#if defined(__cplusplus) &amp;&amp; __cplusplus &gt;= 201103L
+    // tells compiler that we know what we are doing and suppresses -Wdeprecated-copy warnings
+    TQCharRef(const TQCharRef&amp;) = default;
+    ~TQCharRef() = default;
+#endif
+
     ushort unicode() const { return s.constref(p).unicode(); }
     char latin1() const { return s.constref(p).latin1(); }
 
@@ -824,6 +552,11 @@ public:
     bool isNumber() const { return s.constref(p).isNumber(); }
     bool isLetterOrNumber() { return s.constref(p).isLetterOrNumber(); }
     bool isDigit() const { return s.constref(p).isDigit(); }
+    bool isSymbol() const { return s.constref(p).isSymbol(); }
+
+    // Surrogate pairs support
+    bool isHighSurrogate() const { return s.constref(p).isHighSurrogate(); }
+    bool isLowSurrogate() const { return s.constref(p).isLowSurrogate(); }
 
     int digitValue() const { return s.constref(p).digitValue(); }
     TQChar lower() const { return s.constref(p).lower(); }
@@ -867,25 +600,6 @@ TQ_EXPORT TQDataStream &amp;operator&gt;&gt;( TQDataStream &amp;, TQString &amp;
 /*****************************************************************************
   TQString inline functions
  *****************************************************************************/
-
-// These two move code into makeSharedNull() and deletesData()
-// to improve cache-coherence (and reduce code bloat), while
-// keeping the common cases fast.
-//
-// No safe way to pre-init shared_null on ALL compilers/linkers.
-inline TQString::TQString() :
-    d(shared_null ? shared_null : makeSharedNull())
-{
-    d-&gt;ref();
-}
-//
-inline TQString::~TQString()
-{
-    if ( d-&gt;deref() ) {
-        if ( d != shared_null )
-	    d-&gt;deleteSelf();
-    }
-}
 
 // needed for TQDeepCopy
 inline void TQString::detach()
@@ -1146,7 +860,7 @@ extern TQ_EXPORT TQString qt_winMB2TQString( const char* mb, int len=-1 );
 #endif
 
 #define Q_DEFINED_QSTRING
-#include "tqwinexport.h"
+#include &quot;tqwinexport.h&quot;
 #endif // TQSTRING_H
 </pre>
 <!-- eof -->
