@@ -262,7 +262,7 @@ inline TQChar::TQChar( short rc ) : ucs( (ushort) rc )
 {
 }
 
-inline TQChar::TQChar( uint rc ) : ucs( (ushort) ( rc )
+inline TQChar::TQChar( uint rc ) : ucs( (ushort) ( rc ) )
 {
 }
 
