@@ -103,7 +103,7 @@ void TQThreadInstance::init(unsigned int stackSize)
     orphan = FALSE;
     disableThreadPostedEvents = FALSE;
 
-    pthread_cond_init(&thread_done, NULL);
+    pthread_cond_init(&thread_done, nullptr);
     thread_id = 0;
 
     eventLoop = 0;
@@ -316,9 +316,11 @@ void TQThread::usleep( unsigned long usecs )
 void TQThread::start(Priority priority)
 {
     TQMutexLocker locker( d->mutex() );
+    while ( d->running )
+    {
+	pthread_cond_wait(&d->thread_done, &locker.mutex()->d->handle);
+    }
 
-    if ( d->running )
-        pthread_cond_wait(&d->thread_done, &locker.mutex()->d->handle);
     d->running = TRUE;
     d->finished = FALSE;
 
