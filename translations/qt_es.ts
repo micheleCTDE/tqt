@@ -905,7 +905,7 @@ Comprueba la ruta y el nombre del fichero.</translation>
     </message>
     <message>
         <source>Scr&amp;ipt</source>
-        <translation type="unfinished">Script</translation>
+        <translation>Scr&amp;ipt</translation>
     </message>
     <message>
         <source>OK</source>
