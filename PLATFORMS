@@ -12,12 +12,6 @@ Supported platforms and compilers:
   freebsd-icc   irix-g++       macx-pbuilder   tru64-g++
   hpux-acc      linux-ecc-64   solaris-cc
 
-Compilation problems:
-
-  If you experience problems compiling TQt 3.x consult the platform
-  notes found at http://www.trolltech.com/developer/platforms/ where
-  we post workarounds and known issues as we become aware of them.
-
 Example:
 
   ./configure -platform irix-cc-64 -shared -debug
