@@ -455,11 +455,11 @@ así que no podés renombrarlo con ese nombre.</translation>
     </message>
     <message encoding="UTF-8">
         <source>...</source>
-        <translation type="unfinished"></translation>
+        <translation>...</translation>
     </message>
     <message encoding="UTF-8">
         <source>Select a Pixmap</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccioná un Pixmap</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Select a pixmap-file.&lt;/b&gt;&lt;p&gt;The pixmap will be used to represent the widget in forms.&lt;/b&gt;</source>
@@ -515,7 +515,7 @@ así que no podés renombrarlo con ese nombre.</translation>
     </message>
     <message encoding="UTF-8">
         <source>Pixmap:</source>
-        <translation type="unfinished"></translation>
+        <translation>Pixmap:</translation>
     </message>
     <message encoding="UTF-8">
         <source>Si&amp;ze Hint:</source>
@@ -641,11 +641,11 @@ así que no podés renombrarlo con ese nombre.</translation>
     </message>
     <message encoding="UTF-8">
         <source>Slot</source>
-        <translation type="unfinished"></translation>
+        <translation>Slot</translation>
     </message>
     <message encoding="UTF-8">
         <source>Access</source>
-        <translation type="unfinished"></translation>
+        <translation>Acceso</translation>
     </message>
     <message encoding="UTF-8">
         <source>The list of all slots of the selected custom widget.</source>
@@ -657,23 +657,23 @@ así que no podés renombrarlo con ese nombre.</translation>
     </message>
     <message encoding="UTF-8">
         <source>Change slot name</source>
-        <translation type="unfinished"></translation>
+        <translation>Cambiar el nombre del Slot</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Access:</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Acceso</translation>
     </message>
     <message encoding="UTF-8">
         <source>public</source>
-        <translation type="unfinished"></translation>
+        <translation>público</translation>
     </message>
     <message encoding="UTF-8">
         <source>protected</source>
-        <translation type="unfinished"></translation>
+        <translation>protegido/a</translation>
     </message>
     <message encoding="UTF-8">
         <source>Change slot access</source>
-        <translation type="unfinished"></translation>
+        <translation>Cambiar el acceso al Slot</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Change the access policy of the slot.&lt;/b&gt;&lt;p&gt;You can only connect to public slots of the widget.&lt;/p&gt;</source>
@@ -693,75 +693,75 @@ así que no podés renombrarlo con ese nombre.</translation>
     </message>
     <message encoding="UTF-8">
         <source>Dele&amp;te Slot</source>
-        <translation type="unfinished"></translation>
+        <translation>Elimi&amp;nar Slot</translation>
     </message>
     <message encoding="UTF-8">
         <source>Delete slot</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminar Slot</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Delete the slot.&lt;/b&gt;&lt;p&gt;All connections using this slot will be deleted, too.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Eliminar Slot.&lt;/b&gt;&lt;p&gt;También se eliminarán todas las conexiones que utilicen éste Slot.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Properties</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Propiedades</translation>
     </message>
     <message encoding="UTF-8">
         <source>N&amp;ew Property</source>
-        <translation type="unfinished"></translation>
+        <translation>N&amp;ueva Propiedad</translation>
     </message>
     <message encoding="UTF-8">
         <source>Add new property</source>
-        <translation type="unfinished"></translation>
+        <translation>Añadir nueva propiedad</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Add a new property to the current customwidget.&lt;/b&gt;&lt;p&gt;The properties have to be implemented in the class using the property system of Qt.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Agregale una propiedad nueva al customwidget que ya estás usando.&lt;/b&gt;&lt;p&gt;Las propiedades tenés que hacerlas en la clase usando el sistema de propiedades de Qt.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Dele&amp;te Property</source>
-        <translation type="unfinished"></translation>
+        <translation>Elimin&amp;ar Propiedad</translation>
     </message>
     <message encoding="UTF-8">
         <source>Delete property</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminar propiedad</translation>
     </message>
     <message encoding="UTF-8">
         <source>Deletes the selected property.</source>
-        <translation type="unfinished"></translation>
+        <translation>Elimina la propiedad seleccionada.</translation>
     </message>
     <message encoding="UTF-8">
         <source>String</source>
-        <translation type="unfinished"></translation>
+        <translation>String</translation>
     </message>
     <message encoding="UTF-8">
         <source>CString</source>
-        <translation type="unfinished"></translation>
+        <translation>CString</translation>
     </message>
     <message encoding="UTF-8">
         <source>StringList</source>
-        <translation type="unfinished"></translation>
+        <translation>StringList</translation>
     </message>
     <message encoding="UTF-8">
         <source>Bool</source>
-        <translation type="unfinished"></translation>
+        <translation>Bool</translation>
     </message>
     <message encoding="UTF-8">
         <source>Int</source>
-        <translation type="unfinished"></translation>
+        <translation>Int</translation>
     </message>
     <message encoding="UTF-8">
         <source>UInt</source>
-        <translation type="unfinished"></translation>
+        <translation>UInt</translation>
     </message>
     <message encoding="UTF-8">
         <source>Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Tipografía</translation>
     </message>
     <message encoding="UTF-8">
         <source>Color</source>
-        <translation type="unfinished"></translation>
+        <translation>Color</translation>
     </message>
     <message encoding="UTF-8">
         <source>Rect</source>
