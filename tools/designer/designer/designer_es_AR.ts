@@ -23,7 +23,7 @@
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation>&amp;Dale</translation>
+        <translation>&amp;Listo</translation>
     </message>
 </context>
 <context>
@@ -875,7 +875,7 @@ así que no podés renombrarlo con ese nombre.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation>&amp;Dale</translation>
+        <translation>&amp;Listo</translation>
     </message>
     <message encoding="UTF-8">
         <source>Connection Details</source>
@@ -1026,15 +1026,15 @@ Remove these slots?</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Delete the selected slot.&lt;/b&gt;&lt;p&gt;All connections using this slot are removed, too.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Borrar el slot seleccionado.&lt;/b&gt;&lt;p&gt;También se van a borrar todas las conexiones que lo usen.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Slot Properties</source>
-        <translation type="unfinished"></translation>
+        <translation>Propiedades del slot</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Slot:</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Slot:</translation>
     </message>
     <message encoding="UTF-8">
         <source>Change slot name</source>
@@ -1042,27 +1042,27 @@ Remove these slots?</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Change the name of the selected slot.&lt;/b&gt;&lt;p&gt;The name should include the argument list and has to be syntactically correct.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Cambiá el nombre del slot seleccionado.&lt;/b&gt;&lt;p&gt;El nombre tiene que incluir la lista de argumentos y ser sintácticamente correcto.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Return type:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tipo de &amp;retorno:</translation>
     </message>
     <message encoding="UTF-8">
         <source>S&amp;pecifier:</source>
-        <translation type="unfinished"></translation>
+        <translation>E&amp;specificador:</translation>
     </message>
     <message encoding="UTF-8">
         <source>non virtual</source>
-        <translation type="unfinished"></translation>
+        <translation>no virtual</translation>
     </message>
     <message encoding="UTF-8">
         <source>virtual</source>
-        <translation type="unfinished"></translation>
+        <translation>virtual</translation>
     </message>
     <message encoding="UTF-8">
         <source>pure virtual</source>
-        <translation type="unfinished"></translation>
+        <translation>virtual puro</translation>
     </message>
     <message encoding="UTF-8">
         <source>Change slot access</source>
@@ -1070,7 +1070,7 @@ Remove these slots?</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Change the access policy of the slot&lt;/b&gt;&lt;p&gt;All slots will be created virtual and should be reimplemented in subclasses.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Cambiá la política de acceso del slot&lt;/b&gt;&lt;p&gt;Todos los slots van a ser creados como virtuales y deberían ser reimplementados en subclases.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Access:</source>
@@ -1078,97 +1078,97 @@ Remove these slots?</source>
     </message>
     <message encoding="UTF-8">
         <source>public</source>
-        <translation type="unfinished"></translation>
+        <translation>público</translation>
     </message>
     <message encoding="UTF-8">
         <source>protected</source>
-        <translation type="unfinished"></translation>
+        <translation>protegido</translation>
     </message>
     <message encoding="UTF-8">
         <source>private</source>
-        <translation type="unfinished"></translation>
+        <translation>privado</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Help</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Ayuda</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Listo</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerrá la ventana y aplicá todos los cambios.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Cancelar</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and discard all changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerrá la ventana y descartá todos los cambios.</translation>
     </message>
 </context>
 <context>
     <name>EventList</name>
     <message>
         <source>New Signal Handler</source>
-        <translation type="unfinished"></translation>
+        <translation>Nuevo manejador de señal</translation>
     </message>
     <message>
         <source>Delete Signal Handler</source>
-        <translation type="unfinished"></translation>
+        <translation>Borrar manejador de señal</translation>
     </message>
     <message>
         <source>Remove connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Quitar conexión</translation>
     </message>
     <message>
         <source>Add connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Agregar conexión</translation>
     </message>
 </context>
 <context encoding="UTF-8">
     <name>FindDialog</name>
     <message encoding="UTF-8">
         <source>Find Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Buscar texto</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Find:</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Buscar:</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Find</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Buscar</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerrar</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Direction</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Dirección</translation>
     </message>
     <message encoding="UTF-8">
         <source>Forwar&amp;d</source>
-        <translation type="unfinished"></translation>
+        <translation>Adelant&amp;e</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Backward</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Atrás</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Options</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Opciones</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Whole words only</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Sólo palabras completas</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Case sensitive</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Distinguir mayúsculas y minúsculas</translation>
     </message>
     <message encoding="UTF-8">
         <source>Start at &amp;Beginning</source>
@@ -4597,7 +4597,7 @@ An Action can only be added once to the same toolbar.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Find</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Buscar</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Replace</source>
@@ -4609,15 +4609,15 @@ An Action can only be added once to the same toolbar.</source>
     </message>
     <message encoding="UTF-8">
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerrar</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Options</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Opciones</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Whole words only</source>
-        <translation type="unfinished"></translation>
+        <translation>Sólo palabras &amp;completas</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Case sensitive</source>
@@ -4629,15 +4629,15 @@ An Action can only be added once to the same toolbar.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Direction</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Dirección</translation>
     </message>
     <message encoding="UTF-8">
         <source>Forwar&amp;d</source>
-        <translation type="unfinished"></translation>
+        <translation>Hacia a&amp;delante</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Backward</source>
-        <translation type="unfinished"></translation>
+        <translation>Hacia &amp;atrás</translation>
     </message>
 </context>
 <context>
