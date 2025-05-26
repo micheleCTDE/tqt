@@ -23,7 +23,7 @@
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation>&amp;Listo</translation>
+        <translation>&amp;De Acuerdo</translation>
     </message>
 </context>
 <context>
@@ -186,7 +186,7 @@
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation>&amp;Listo</translation>
+        <translation>&amp;De Acuerdo</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -875,7 +875,7 @@ así que no podés renombrarlo con ese nombre.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation>&amp;Listo</translation>
+        <translation>&amp;De Acuerdo</translation>
     </message>
     <message encoding="UTF-8">
         <source>Connection Details</source>
@@ -1094,7 +1094,7 @@ Remove these slots?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation>&amp;Listo</translation>
+        <translation>&amp;De Acuerdo</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
