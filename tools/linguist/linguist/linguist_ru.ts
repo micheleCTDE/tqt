@@ -689,7 +689,7 @@ All files (*)</source>
     </message>
     <message>
         <source>&amp;Phrase Matches</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Соответствие фраз</translation>
     </message>
     <message>
         <source>&amp;Revert Sorting</source>
