@@ -5,7 +5,7 @@
     <name>TQAccel</name>
     <message>
         <source>Space</source>
-        <translation>Пробел</translation>
+        <translation>Space</translation>
     </message>
     <message>
         <source>Esc</source>
@@ -13,15 +13,15 @@
     </message>
     <message>
         <source>Tab</source>
-        <translation></translation>
+        <translation>Tab</translation>
     </message>
     <message>
         <source>Backtab</source>
-        <translation></translation>
+        <translation>Backtab</translation>
     </message>
     <message>
         <source>Backspace</source>
-        <translation></translation>
+        <translation>Backspace</translation>
     </message>
     <message>
         <source>Return</source>
@@ -45,7 +45,7 @@
     </message>
     <message>
         <source>Print</source>
-        <translation></translation>
+        <translation>Print</translation>
     </message>
     <message>
         <source>SysReq</source>
@@ -1490,7 +1490,7 @@ to
     <name>TQObject</name>
     <message>
         <source>On The Spot</source>
-        <translation></translation>
+        <translation>На месте</translation>
     </message>
 </context>
 <context>
