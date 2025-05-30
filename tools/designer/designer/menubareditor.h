@@ -95,7 +95,7 @@ public:
 
     FormWindow * formWindow();
 
-    MenuBarEditorItem * createItem( int index = -1, bool addToCmdStack = TRUE );
+    MenuBarEditorItem * createItem( int index = -1, bool addToCmdStack = true );
     void insertItem( MenuBarEditorItem * item, int index = -1 );
     void insertItem( TQString text, PopupMenuEditor * menu, int index = -1 );
     void insertItem( TQString text, TQActionGroup * group, int index = -1 );

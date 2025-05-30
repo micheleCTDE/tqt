@@ -38,7 +38,7 @@ StartDialog::StartDialog( TQWidget *parent, const TQString &templatePath )
     newForm = new NewForm( templateView, templatePath );
     recentFiles.clear();
     initFileOpen();
-    showInFuture = TRUE;
+    showInFuture = true;
 
     connect( buttonHelp, TQ_SIGNAL( clicked() ),
 	     MainWindow::self, TQ_SLOT( showDialogHelp() ) );
@@ -114,12 +114,12 @@ void StartDialog::clearFileInfo()
 
 void StartDialog::setRecentlyFiles( TQStringList &files )
 {
-    insertRecentItems( files, FALSE );
+    insertRecentItems( files, false );
 }
 
 void StartDialog::setRecentlyProjects( TQStringList &projects )
 {
-    insertRecentItems( projects, TRUE );
+    insertRecentItems( projects, true );
 }
 
 void StartDialog::insertRecentItems( TQStringList &files, bool isProject )
@@ -134,7 +134,7 @@ void StartDialog::insertRecentItems( TQStringList &files, bool isProject )
 	item = new TQIconViewItem( recentView, fi.fileName() );
 	recentFiles[recentView->index( item )] = *it;
 	item->setPixmap( TQPixmap::fromMimeSource( iconName ) );
-	item->setDragEnabled( FALSE );
+	item->setDragEnabled( false );
     }
 }
 
@@ -155,7 +155,7 @@ void StartDialog::initFileOpen()
     }
     delete l;
 
-    fd->setSizeGripEnabled ( FALSE );
+    fd->setSizeGripEnabled ( false );
     tabLayout->addWidget( fd );
 
     TQPluginManager<ImportFilterInterface> manager( IID_ImportFilter, TQApplication::libraryPaths(),

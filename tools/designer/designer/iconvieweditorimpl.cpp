@@ -43,16 +43,16 @@
 #include <tqcheckbox.h>
 
 IconViewEditor::IconViewEditor( TQWidget *parent, TQWidget *editWidget, FormWindow *fw )
-    : IconViewEditorBase( parent, 0, TRUE ), formwindow( fw )
+    : IconViewEditorBase( parent, 0, true ), formwindow( fw )
 {
     connect( buttonHelp, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
     iconview = (TQIconView*)editWidget;
 
     itemText->setText( "" );
-    itemText->setEnabled( FALSE );
+    itemText->setEnabled( false );
     itemPixmap->setText( "" );
-    itemChoosePixmap->setEnabled( FALSE );
-    itemDeletePixmap->setEnabled( FALSE );
+    itemChoosePixmap->setEnabled( false );
+    itemDeletePixmap->setEnabled( false );
 
     TQIconViewItem *i = 0;
     for ( i = iconview->firstItem(); i; i = i->nextItem() ) {
@@ -67,7 +67,7 @@ void IconViewEditor::insertNewItem()
 {
     TQIconViewItem *i = new TQIconViewItem( preview, tr( "New Item" ) );
     preview->setCurrentItem( i );
-    preview->setSelected( i, TRUE );
+    preview->setSelected( i, true );
     itemText->setFocus();
     itemText->selectAll();
 }
@@ -76,31 +76,31 @@ void IconViewEditor::deleteCurrentItem()
 {
     delete preview->currentItem();
     if ( preview->currentItem() )
-	preview->setSelected( preview->currentItem(), TRUE );
+	preview->setSelected( preview->currentItem(), true );
 }
 
 void IconViewEditor::currentItemChanged( TQIconViewItem *i )
 {
-    itemText->blockSignals( TRUE );
+    itemText->blockSignals( true );
     itemText->setText( "" );
     itemPixmap->setText( "" );
-    itemText->blockSignals( FALSE );
+    itemText->blockSignals( false );
 
     if ( !i ) {
-	itemText->setEnabled( FALSE );
-	itemChoosePixmap->setEnabled( FALSE );
+	itemText->setEnabled( false );
+	itemChoosePixmap->setEnabled( false );
 	return;
     }
 
-    itemText->blockSignals( TRUE );
-    itemText->setEnabled( TRUE );
-    itemChoosePixmap->setEnabled( TRUE );
+    itemText->blockSignals( true );
+    itemText->setEnabled( true );
+    itemChoosePixmap->setEnabled( true );
     itemDeletePixmap->setEnabled( i->pixmap() && !i->pixmap()->isNull() );
 
     itemText->setText( i->text() );
     if ( i->pixmap() )
 	itemPixmap->setPixmap( *i->pixmap() );
-    itemText->blockSignals( FALSE );
+    itemText->blockSignals( false );
 }
 
 void IconViewEditor::currentTextChanged( const TQString &txt )
@@ -156,7 +156,7 @@ void IconViewEditor::choosePixmap()
 
     preview->currentItem()->setPixmap( pix );
     itemPixmap->setPixmap( pix );
-    itemDeletePixmap->setEnabled( TRUE );
+    itemDeletePixmap->setEnabled( true );
 }
 
 void IconViewEditor::deletePixmap()
@@ -166,5 +166,5 @@ void IconViewEditor::deletePixmap()
 
     preview->currentItem()->setPixmap( TQPixmap() );
     itemPixmap->setText( "" );
-    itemDeletePixmap->setEnabled( FALSE );
+    itemDeletePixmap->setEnabled( false );
 }

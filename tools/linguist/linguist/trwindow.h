@@ -145,7 +145,7 @@ private:
     void updatePhraseDict();
     PhraseBook getPhrases( const TQString& source );
     bool danger( const TQString& source, const TQString& translation,
-		 bool verbose = FALSE );
+		 bool verbose = false );
 
     int itemToIndex( TQListView * view, TQListViewItem * item );
     TQListViewItem * indexToItem( TQListView * view, int index );

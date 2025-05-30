@@ -49,7 +49,7 @@ public:
 
     SyntaxHighlighter_HTML();
     virtual ~SyntaxHighlighter_HTML();
-    void process( TQTextDocument *doc, TQTextParagraph *string, int start, bool invalidate = TRUE );
+    void process( TQTextDocument *doc, TQTextParagraph *string, int start, bool invalidate = true );
     TQTextFormat *format( int id );
 
 private:

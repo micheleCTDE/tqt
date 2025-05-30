@@ -51,7 +51,7 @@ class PhraseBookBox : public TQDialog
 public:
     PhraseBookBox( const TQString& filename, const PhraseBook& phraseBook,
 		   TQWidget *parent = 0, const char *name = 0,
-		   bool modal = FALSE );
+		   bool modal = false );
 
     const PhraseBook& phraseBook() const { return pb; }
 

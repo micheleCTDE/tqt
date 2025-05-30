@@ -53,7 +53,7 @@ public:
 
     SyntaxHighlighter_CPP();
     virtual ~SyntaxHighlighter_CPP();
-    void process( TQTextDocument *doc, TQTextParagraph *string, int start, bool invalidate = TRUE );
+    void process( TQTextDocument *doc, TQTextParagraph *string, int start, bool invalidate = true );
     void updateStyles( const TQMap<TQString, ConfigStyle> &styles );
 
     static const char * const keywords[];

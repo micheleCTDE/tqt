@@ -21,7 +21,7 @@ bool createConnections()
 	tqWarning( "Failed to open books database: " + 
 		  defaultDB->lastError().driverText() );
 	tqWarning( defaultDB->lastError().databaseText() );
-	return FALSE;
+	return false;
     }
 
     TQSqlQuery q(TQString::null, defaultDB);
@@ -46,7 +46,7 @@ bool createConnections()
     q.exec("INSERT INTO sequence VALUES ( 'author', 2 )");
     q.exec("INSERT INTO sequence VALUES ( 'book', 5 )");
 
-    return TRUE;
+    return true;
 }
 
 

@@ -39,7 +39,7 @@
 
 TopicChooser::TopicChooser( TQWidget *parent, const TQStringList &lnkNames,
 			    const TQStringList &lnks, const TQString &title )
-    : TopicChooserBase( parent, 0, TRUE ), links( lnks ), linkNames( lnkNames )
+    : TopicChooserBase( parent, 0, true ), links( lnks ), linkNames( lnkNames )
 {
     label->setText( tr( "Choose a topic for <b>%1</b>" ).arg( title ) );
     listbox->insertStringList( linkNames );

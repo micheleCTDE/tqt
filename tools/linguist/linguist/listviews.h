@@ -48,7 +48,7 @@ public:
     LVI( TQListViewItem *parent, TQString text = TQString::null );
     virtual int compare( TQListViewItem *other, int column,
 			 bool ascending ) const;
-    virtual bool danger() const { return FALSE; }
+    virtual bool danger() const { return false; }
 
 protected:
     void drawObsoleteText( TQPainter * p, const TQColorGroup & cg, int column,

@@ -24,7 +24,7 @@ void WorkerObject::run()
 
 	TQTimer *t = new TQTimer(this);
 	connect( t, TQ_SIGNAL(timeout()), TQ_SLOT(timerHandler()) );
-	t->start( 1000, FALSE );
+	t->start( 1000, false );
 
 	for( int count = 0; count < 5; count++ ) {
 		sleep( 1 );

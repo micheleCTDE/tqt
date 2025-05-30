@@ -52,7 +52,7 @@ void EditorForm::fileSave()
 	if ( f.open( IO_WriteOnly ) ) {
 	    TQTextStream ts( &f );
 	    ts << textEdit->text();
-	    textEdit->setModified( FALSE );
+	    textEdit->setModified( false );
 	}
     }
 }

@@ -1,6 +1,6 @@
 void BookForm::editClicked()
 { 
-    EditBookForm *dialog = new EditBookForm( this, "Edit Book Form", TRUE ); 
+    EditBookForm *dialog = new EditBookForm( this, "Edit Book Form", true ); 
     dialog->exec(); 
     delete dialog; 
 }

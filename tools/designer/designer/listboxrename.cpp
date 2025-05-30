@@ -47,13 +47,13 @@ public:
 
 ListBoxRename::ListBoxRename( TQListBox * eventSource, const char * name )
     : TQObject( eventSource, name ),
-      clickedItem( 0 ), activity( FALSE )
+      clickedItem( 0 ), activity( false )
 {
     src = eventSource;
     src->installEventFilter( this );
     ed = new TQLineEdit( src->viewport() );
     ed->hide();
-    ed->setFrame( FALSE );
+    ed->setFrame( false );
 
     TQObject::connect( ed, TQ_SIGNAL( returnPressed() ),
 		      this, TQ_SLOT( renameClickedItem() ) );
@@ -71,9 +71,9 @@ bool ListBoxRename::eventFilter( TQObject *, TQEvent * event )
 		 clickedItem->isSelected() &&
 		 (clickedItem == src->itemAt( pos )) ) {
 		TQTimer::singleShot( 500, this, TQ_SLOT( showLineEdit() ) );
-		activity = FALSE; // no drags or clicks for 500 ms before we start the renaming
+		activity = false; // no drags or clicks for 500 ms before we start the renaming
 	    } else { // new item clicked
-		activity = TRUE;
+		activity = true;
 		clickedItem = src->itemAt( pos );
 		ed->hide();
 	    }
@@ -83,7 +83,7 @@ bool ListBoxRename::eventFilter( TQObject *, TQEvent * event )
     case TQEvent::MouseMove:
 
 	if ( ((TQMouseEvent *) event)->state() & TQt::LeftButton ) {
-	    activity = TRUE;  // drag
+	    activity = true;  // drag
 	}
 	break;
 	
@@ -93,7 +93,7 @@ bool ListBoxRename::eventFilter( TQObject *, TQEvent * event )
 
 	case TQt::Key_F2:
 	    
-	    activity = FALSE;
+	    activity = false;
 	    clickedItem = src->item( src->currentItem() );
 	    showLineEdit();
 	    break;
@@ -101,7 +101,7 @@ bool ListBoxRename::eventFilter( TQObject *, TQEvent * event )
 	case TQt::Key_Escape:
 	    if ( !ed->isHidden() ) {
 		hideLineEdit(); // abort rename
-		return TRUE;
+		return true;
 	    }
 	    break;
 
@@ -111,7 +111,7 @@ bool ListBoxRename::eventFilter( TQObject *, TQEvent * event )
 	case TQt::Key_PageDown:
 	    
 	    if ( !ed->isHidden() )
-		return TRUE; // Filter out the keystrokes
+		return true; // Filter out the keystrokes
 	    break;
 
 	}
@@ -130,7 +130,7 @@ bool ListBoxRename::eventFilter( TQObject *, TQEvent * event )
 	break;
     }
     
-    return FALSE;
+    return false;
 }
 
 void ListBoxRename::showLineEdit()

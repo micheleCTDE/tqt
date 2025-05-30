@@ -22,14 +22,14 @@ void ListEditor::setList( const TQStringList &l )
     for ( TQStringList::ConstIterator it = l.begin(); it != l.end(); ++it ) {
 	i = new TQListViewItem( listview, i );
 	i->setText( 0, *it );
-	i->setRenameEnabled( 0, TRUE );
+	i->setRenameEnabled( 0, true );
     }
 }
 
 void ListEditor::addItem()
 {
     TQListViewItem *i = new TQListViewItem( listview, listview->lastItem() );
-    i->setRenameEnabled( 0, TRUE );
+    i->setRenameEnabled( 0, true );
     tqApp->processEvents();
     i->startRename( 0 );
 }

@@ -47,7 +47,7 @@ class TableEditor : public TableEditorBase
 
 public:
     TableEditor( TQWidget* parent = 0, TQWidget *editWidget = 0, FormWindow *fw = 0,
-		 const char* name = 0, bool modal = FALSE, WFlags fl = 0 );
+		 const char* name = 0, bool modal = false, WFlags fl = 0 );
     ~TableEditor();
 
 protected slots:

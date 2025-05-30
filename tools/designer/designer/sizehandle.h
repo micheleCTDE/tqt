@@ -83,7 +83,7 @@ class WidgetSelection
 public:
     WidgetSelection( FormWindow *parent, TQPtrDict<WidgetSelection> *selDict );
 
-    void setWidget( TQWidget *w, bool updateDict = TRUE );
+    void setWidget( TQWidget *w, bool updateDict = true );
     bool isUsed() const;
 
     void updateGeometry();

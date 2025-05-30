@@ -66,7 +66,7 @@ BoldListBoxText::BoldListBoxText( TQString text, TQListBox* lb )
 void BoldListBoxText::paint( TQPainter* painter )
 {
     TQFont f = painter->font();
-    f.setBold( TRUE );
+    f.setBold( true );
     painter->setFont( f );
 
     TQListBoxText::paint( painter );
@@ -86,8 +86,8 @@ PaletteEditorAdvanced::PaletteEditorAdvanced( FormWindow *fw, TQWidget * parent,
     buttonPixmap->setFormWindow( formWindow );
 
     // force toggle event
-    checkBuildEffect->setChecked(FALSE);
-    checkBuildEffect->setChecked(TRUE);
+    checkBuildEffect->setChecked(false);
+    checkBuildEffect->setChecked(true);
 }
 
 PaletteEditorAdvanced::~PaletteEditorAdvanced()
@@ -133,8 +133,8 @@ void PaletteEditorAdvanced::paletteSelected(int p)
 	groupEffect->setDisabled(checkBuildDisabled->isChecked());
     }
     else {
-	groupCentral->setEnabled(TRUE);
-	groupEffect->setEnabled(TRUE);
+	groupCentral->setEnabled(true);
+	groupEffect->setEnabled(true);
     }
     updateStyledButtons();
 }
@@ -629,7 +629,7 @@ TQPalette PaletteEditorAdvanced::getPalette( bool *ok, const TQPalette &init,
 					    BackgroundMode mode, TQWidget* parent,
 					    const char* name, FormWindow *fw )
 {
-    PaletteEditorAdvanced* dlg = new PaletteEditorAdvanced( fw, parent, name, TRUE );
+    PaletteEditorAdvanced* dlg = new PaletteEditorAdvanced( fw, parent, name, true );
     dlg->setupBackgroundMode( mode );
 
     if ( init != TQPalette() )
@@ -639,11 +639,11 @@ TQPalette PaletteEditorAdvanced::getPalette( bool *ok, const TQPalette &init,
     TQPalette result = init;
     if ( resultCode == TQDialog::Accepted ) {
 	if ( ok )
-	    *ok = TRUE;
+	    *ok = true;
 	result = dlg->pal();
     } else {
 	if ( ok )
-	    *ok = FALSE;
+	    *ok = false;
     }
     delete dlg;
     return result;

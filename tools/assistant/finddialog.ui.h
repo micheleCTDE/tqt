@@ -36,7 +36,7 @@
 void FindDialog::init()
 {
     lastBrowser = 0;
-    onceFound = FALSE;
+    onceFound = false;
     findExpr = "";
     sb = new TQStatusBar( this );
     FindDialogLayout->addWidget( sb );

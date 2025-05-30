@@ -55,7 +55,7 @@ ListViewDnd::ListViewDnd( TQListView * eventSource, const char * name )
 
 void ListViewDnd::confirmDrop( TQListViewItem * )
 {
-    dropConfirmed = TRUE;
+    dropConfirmed = true;
 }
 
 bool ListViewDnd::dropEvent( TQDropEvent * event )
@@ -65,7 +65,7 @@ bool ListViewDnd::dropEvent( TQDropEvent * event )
 	if ( dMode & NullDrop ) { // combined with Move, a NullDrop will delete an item
 	    event->accept();
 	    emit dropped( 0 ); // a NullDrop
-	    return TRUE;
+	    return true;
 	}
 	
 	TQPoint pos = event->pos();
@@ -92,9 +92,9 @@ bool ListViewDnd::dropEvent( TQDropEvent * event )
     }
 
     line->hide();
-    dragInside = FALSE;
+    dragInside = false;
 
-    return TRUE;
+    return true;
 }
 
 bool ListViewDnd::mouseMoveEvent( TQMouseEvent * event )
@@ -112,7 +112,7 @@ bool ListViewDnd::mouseMoveEvent( TQMouseEvent * event )
 
 	    if ( dMode & Move ) {
 		disabledItems = list;
-		setVisibleItems( FALSE );
+		setVisibleItems( false );
 	    }
 
 	    dragobject->dragCopy();
@@ -123,29 +123,29 @@ bool ListViewDnd::mouseMoveEvent( TQMouseEvent * event )
 		    // Shouldn't autoDelete handle this?
 		    for( list.first(); list.current(); list.next() ) 
 			delete list.current();
-		    dropConfirmed = FALSE;
+		    dropConfirmed = false;
 		} else {
 		    // Reenable disabled items since 
 		    // drag'n'drop was aborted
-		    setVisibleItems( TRUE );
+		    setVisibleItems( true );
 		}
 		disabledItems.clear();
 	    }
 	}
     }
-    return FALSE;
+    return false;
 }
 
 int ListViewDnd::buildFlatList( ListViewItemList & list )
 {
-    bool addKids = FALSE;
+    bool addKids = false;
     TQListViewItem *nextSibling = 0;
     TQListViewItem *nextParent = 0;
     TQListViewItemIterator it = ((TQListView *)src)->firstChild();
     for ( ; *it; it++ ) {
 	// Hit the nextSibling, turn of child processing
 	if ( (*it) == nextSibling )
-	    addKids = FALSE;
+	    addKids = false;
 
 	if ( (*it)->isSelected() ) {
 	    if ( (*it)->childCount() == 0 ) {
@@ -155,7 +155,7 @@ int ListViewDnd::buildFlatList( ListViewItemList & list )
 		// Children processing not set, so set it
 		// Also find the item were we shall quit
 		// processing children...if any such item
-		addKids = TRUE;
+		addKids = true;
 		nextSibling = (*it)->nextSibling();
 		nextParent = (*it)->parent();
 		while ( nextParent && !nextSibling ) {
@@ -310,15 +310,15 @@ bool ListViewItemDrag::decode( TQDropEvent * event, TQListView * parent, TQListV
 	for( int i = 0; i < count; i++ ) {
 	    if ( itemParent ) {
 		insertPoint = new TQListViewItem( itemParent, insertPoint );
-		itemParent->setOpen( TRUE );
+		itemParent->setOpen( true );
 	    } else { // No parent for insertPoint, use TQListView
 		insertPoint = new TQListViewItem( parent, insertPoint );
 	    }
 	    stream >> *insertPoint;
 	}
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 }
 
 

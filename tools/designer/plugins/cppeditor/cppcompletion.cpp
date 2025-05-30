@@ -46,7 +46,7 @@ CppEditorCompletion::CppEditorCompletion( Editor *e )
 bool CppEditorCompletion::doObjectCompletion( const TQString &objName )
 {
     if ( !ths )
-	return FALSE;
+	return false;
     TQString object( objName );
     int i = -1;
     if ( ( i = object.findRev( "->" ) ) != -1 )
@@ -62,7 +62,7 @@ bool CppEditorCompletion::doObjectCompletion( const TQString &objName )
     }
 
     if ( !obj )
-	return FALSE;
+	return false;
 
     TQValueList<CompletionEntry> lst;
 
@@ -79,7 +79,7 @@ bool CppEditorCompletion::doObjectCompletion( const TQString &objName )
 	}
     }
 
-    TQStrList props = obj->metaObject()->propertyNames( TRUE );
+    TQStrList props = obj->metaObject()->propertyNames( true );
     for ( TQPtrListIterator<char> pit( props ); pit.current(); ++pit ) {
 	TQString f( pit.current() );
 	TQChar c = f[ 0 ];
@@ -96,7 +96,7 @@ bool CppEditorCompletion::doObjectCompletion( const TQString &objName )
 	    lst << ce;
     }
 
-    TQStrList slts = obj->metaObject()->slotNames( TRUE );
+    TQStrList slts = obj->metaObject()->slotNames( true );
     for ( TQPtrListIterator<char> sit( slts ); sit.current(); ++sit ) {
 	TQString f( sit.current() );
 	f = f.left( f.find( "(" ) );
@@ -109,10 +109,10 @@ bool CppEditorCompletion::doObjectCompletion( const TQString &objName )
     }
 
     if ( lst.isEmpty() )
-	return FALSE;
+	return false;
 
     showCompletion( lst );
-    return TRUE;
+    return true;
 }
 
 TQValueList<TQStringList> CppEditorCompletion::functionParameters( const TQString &expr, TQChar &separator,
@@ -185,7 +185,7 @@ TQValueList<TQStringList> CppEditorCompletion::functionParameters( const TQStrin
     if ( !obj )
 	return TQValueList<TQStringList>();
 
-    TQStrList slts = obj->metaObject()->slotNames( TRUE );
+    TQStrList slts = obj->metaObject()->slotNames( true );
     for ( TQPtrListIterator<char> sit( slts ); sit.current(); ++sit ) {
 	TQString f( sit.current() );
 	f = f.left( f.find( "(" ) );
@@ -204,7 +204,7 @@ TQValueList<TQStringList> CppEditorCompletion::functionParameters( const TQStrin
 
     const TQMetaProperty *prop =
 	obj->metaObject()->
-	property( obj->metaObject()->findProperty( func[ 3 ].lower() + func.mid( 4 ), TRUE ), TRUE );
+	property( obj->metaObject()->findProperty( func[ 3 ].lower() + func.mid( 4 ), true ), true );
     if ( prop ) {
 	TQValueList<TQStringList> l;
 	l << TQStringList( prop->type() );

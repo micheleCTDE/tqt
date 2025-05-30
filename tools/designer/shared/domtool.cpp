@@ -93,10 +93,10 @@ bool DomTool::hasProperty( const TQDomElement& e, const TQString& name )
 	if ( n.tagName() == "property" ) {
 	    if ( n.attribute( "name" ) != name )
 		continue;
-	    return TRUE;
+	    return true;
 	}
     }
-    return FALSE;
+    return false;
 }
 
 TQStringList DomTool::propertiesOfType( const TQDomElement& e, const TQString& type )
@@ -193,7 +193,7 @@ TQVariant DomTool::elementToVariant( const TQDomElement& e, const TQVariant& def
     } else if ( e.tagName() == "cstring" ) {
 	v = TQVariant( TQCString( e.firstChild().toText().data() ) );
     } else if ( e.tagName() == "number" ) {
-	bool ok = TRUE;
+	bool ok = true;
 	v = TQVariant( e.firstChild().toText().data().toInt( &ok ) );
 	if ( !ok )
 	    v = TQVariant( e.firstChild().toText().data().toDouble() );
@@ -347,10 +347,10 @@ bool DomTool::hasAttribute( const TQDomElement& e, const TQString& name )
 	if ( n.tagName() == "attribute" ) {
 	    if ( n.attribute( "name" ) != name )
 		continue;
-	    return TRUE;
+	    return true;
 	}
     }
-    return FALSE;
+    return false;
 }
 
 static bool toBool( const TQString& s )

@@ -83,7 +83,7 @@ public:
 	NoLayout
     };
 
-    static TQWidget *create( int id, TQWidget *parent, const char *name = 0, bool init = TRUE,
+    static TQWidget *create( int id, TQWidget *parent, const char *name = 0, bool init = true,
 			    const TQRect *rect = 0, TQt::Orientation orient = TQt::Horizontal );
     static TQLayout *createLayout( TQWidget *widget, TQLayout* layout, LayoutType type );
     static void deleteLayout( TQWidget *widget );
@@ -208,7 +208,7 @@ class TQDesignerWizard : public TQWizard
 
 public:
     TQDesignerWizard( TQWidget *parent, const char *name ) 
-        : TQWizard( parent, name ), modal(FALSE) {}
+        : TQWizard( parent, name ), modal(false) {}
 
     int currentPageNum() const;
     void setCurrentPage( int i );
@@ -375,7 +375,7 @@ class TQDesignerDialog : public TQDialog
 
 public:
     TQDesignerDialog( FormWindow *fw, TQWidget *parent, const char *name )
-	: TQDialog( parent, name, FALSE, WResizeNoErase ), formwindow( fw ), modal(FALSE) {}
+	: TQDialog( parent, name, false, WResizeNoErase ), formwindow( fw ), modal(false) {}
 
     bool isModal() const { return modal; }
     void setModal(bool b) { modal = b; }

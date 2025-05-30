@@ -36,7 +36,7 @@ static TQPixmap uic_load_pixmap_CreditFormBase( const TQString &name )
  *  name 'name' and widget flags set to 'f'.
  *
  *  The dialog will by default be modeless, unless you set 'modal' to
- *  TRUE to construct a modal dialog.
+ *  true to construct a modal dialog.
  */
 CreditFormBase::CreditFormBase( TQWidget* parent,  const char* name, bool modal, WFlags fl )
     : TQDialog( parent, name, modal, fl )
@@ -61,7 +61,7 @@ CreditFormBase::CreditFormBase( TQWidget* parent,  const char* name, bool modal,
 
     stdRadioButton = new TQRadioButton( creditButtonGroup, "stdRadioButton" );
     stdRadioButton->setText( trUtf8( "&Standard", "" ) );
-    stdRadioButton->setChecked( TRUE );
+    stdRadioButton->setChecked( true );
     creditButtonGroupLayout->addWidget( stdRadioButton );
 
     noneRadioButton = new TQRadioButton( creditButtonGroup, "noneRadioButton" );
@@ -74,7 +74,7 @@ CreditFormBase::CreditFormBase( TQWidget* parent,  const char* name, bool modal,
     CreditFormBaseLayout->addWidget( creditButtonGroup );
 
     amountSpinBox = new TQSpinBox( this, "amountSpinBox" );
-    amountSpinBox->setEnabled( FALSE );
+    amountSpinBox->setEnabled( false );
     amountSpinBox->setPrefix( trUtf8( "$ ", "" ) );
     amountSpinBox->setButtonSymbols( TQSpinBox::UpDownArrows );
     amountSpinBox->setMaxValue( 100000 );
@@ -89,7 +89,7 @@ CreditFormBase::CreditFormBase( TQWidget* parent,  const char* name, bool modal,
 
     okPushButton = new TQPushButton( this, "okPushButton" );
     okPushButton->setText( trUtf8( "OK", "" ) );
-    okPushButton->setDefault( TRUE );
+    okPushButton->setDefault( true );
     Layout4->addWidget( okPushButton );
     TQSpacerItem* spacer_2 = new TQSpacerItem( 20, 20, TQSizePolicy::Expanding, TQSizePolicy::Minimum );
     Layout4->addItem( spacer_2 );

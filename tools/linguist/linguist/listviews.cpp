@@ -148,11 +148,11 @@ MessageLVI::MessageLVI( TQListView *parent,
 	m.setTranslation( t );
     }
     setText( 1, fixEllipsis( text, Text0MaxLen ) );
-    fini = TRUE;
-    d = FALSE;
+    fini = true;
+    d = false;
 
     if( m.type() ==  MetaTranslatorMessage::Unfinished )
- 	setFinished( FALSE );
+ 	setFinished( false );
 }
 
 void MessageLVI::updateTranslationText()
@@ -241,7 +241,7 @@ MetaTranslatorMessage MessageLVI::message() const
 ContextLVI::ContextLVI( TQListView *lv, const TQString& context  )
     : LVI( lv ), com( "" )
 {
-    messageItems.setAutoDelete( TRUE );
+    messageItems.setAutoDelete( true );
 
     unfinishedCount = 0;
     dangerCount   = 0;

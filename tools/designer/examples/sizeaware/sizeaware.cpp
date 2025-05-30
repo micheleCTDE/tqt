@@ -31,7 +31,7 @@ void SizeAware::destroy()
     settings.insertSearchPath( TQSettings::Unix, "/Opt/" + company() + "/share" );
     settings.writeEntry( "/" + settingsFile() + "/width",   width() );
     settings.writeEntry( "/" + settingsFile() + "/height",  height() );
-    close( TRUE );
+    close( true );
 }
 
 

@@ -290,7 +290,7 @@ TQPalette PaletteEditor::pal() const
 TQPalette PaletteEditor::getPalette( bool *ok, const TQPalette &init, BackgroundMode mode,
 				    TQWidget* parent, const char* name, FormWindow *fw )
 {
-    PaletteEditor* dlg = new PaletteEditor( fw, parent, name, TRUE );
+    PaletteEditor* dlg = new PaletteEditor( fw, parent, name, true );
     dlg->setupBackgroundMode( mode );
 
     if ( init != TQPalette() )
@@ -300,11 +300,11 @@ TQPalette PaletteEditor::getPalette( bool *ok, const TQPalette &init, Background
     TQPalette result = init;
     if ( resultCode == TQDialog::Accepted ) {
 	if ( ok )
-	    *ok = TRUE;
+	    *ok = true;
 	result = dlg->pal();
     } else {
 	if ( ok )
-	    *ok = FALSE;
+	    *ok = false;
     }
     delete dlg;
     return result;

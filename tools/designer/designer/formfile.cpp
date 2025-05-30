@@ -69,8 +69,8 @@ static TQString make_func_pretty( const TQString &s )
 
 FormFile::FormFile( const TQString &fn, bool temp, Project *p, const char *name )
     : filename( fn ), fileNameTemp( temp ), pro( p ), fw( 0 ), ed( 0 ),
-      timeStamp( 0, fn + codeExtension() ), codeEdited( FALSE ), pkg( FALSE ),
-      cm( FALSE ), codeFileStat( None ), timeStampUi(0, fn)
+      timeStamp( 0, fn + codeExtension() ), codeEdited( false ), pkg( false ),
+      cm( false ), codeFileStat( None ), timeStampUi(0, fn)
 {
     MetaDataBase::addEntry( this );
     fake = qstrcmp( name, "qt_fakewindow" ) == 0;
@@ -78,7 +78,7 @@ FormFile::FormFile( const TQString &fn, bool temp, Project *p, const char *name 
     pro->addFormFile( this );
     loadCode();
     if ( !temp )
-	checkFileName( FALSE );
+	checkFileName( false );
     timeStampUi.update();
 }
 
@@ -98,7 +98,7 @@ void FormFile::setFormWindow( FormWindow *f )
     fw = f;
     if ( fw )
 	fw->setFormFile( this );
-    parseCode( cod, FALSE );
+    parseCode( cod, false );
     TQTimer::singleShot( 0, this, TQ_SLOT( notifyFormWindowChange() ) );
 }
 
@@ -112,12 +112,12 @@ void FormFile::setFileName( const TQString &fn )
     if ( fn == filename )
 	return;
     if ( fn.isEmpty() ) {
-	fileNameTemp = TRUE;
+	fileNameTemp = true;
 	if ( filename.find( "unnamed" ) != 0 )
 	    filename = createUnnamedFileName();
 	return;
     } else {
-	fileNameTemp = FALSE;
+	fileNameTemp = false;
     }
     filename = fn;
     timeStamp.setFileName( filename + codeExtension() );
@@ -169,16 +169,16 @@ bool FormFile::save( bool withMsgBox, bool ignoreModified )
     if ( fileNameTemp )
 	return saveAs();
     if ( !ignoreModified && !isModified() )
-	return TRUE;
+	return true;
     if ( ed )
 	ed->save();
     if (!shouldOverwriteUi())
-        return TRUE;
+        return true;
 
     if ( formWindow() && isModified( WFormWindow ) ) {
 	if ( withMsgBox ) {
 	    if ( !formWindow()->checkCustomWidgets() )
-		return FALSE;
+		return false;
 	}
 
 	if ( TQFile::exists( pro->makeAbsolute( filename ) ) ) {
@@ -235,7 +235,7 @@ bool FormFile::save( bool withMsgBox, bool ignoreModified )
 		MainWindow::self->statusBar()->message( tr( "Failed to save file '%1'.").arg( formCodeOnly ? codeFile(): filename ),
 							5000 );
 	    if ( formCodeOnly )
-		return FALSE;
+		return false;
 	    return saveAs();
 	}
 	if ( MainWindow::self )
@@ -244,18 +244,18 @@ bool FormFile::save( bool withMsgBox, bool ignoreModified )
 						    3000 );
     } else {
 	if ( !Resource::saveFormCode(this, MetaDataBase::languageInterface(pro->language())) )
-	    return FALSE;
+	    return false;
     }
     timeStamp.update();
     timeStampUi.update();
-    setModified( FALSE );
-    return TRUE;
+    setModified( false );
+    return true;
 }
 
 bool FormFile::shouldOverwriteUi() const
 {
     if (timeStampUi.isUpToDate())
-	return TRUE;
+	return true;
     return (TQMessageBox::information(MainWindow::self, tr( "TQt Designer" ),
                                      tr("File '%1' has been changed outside TQt Designer.\n"
                                         "Do you want to overwrite it?" ).arg(timeStampUi.fileName()),
@@ -270,7 +270,7 @@ bool FormFile::saveAs( bool ignoreModified )
 	f.replace( "::", "_" );
 	f = pro->makeAbsolute( f + ".ui" );
     }
-    bool saved = FALSE;
+    bool saved = false;
     if ( ignoreModified ) {
 	TQString dir = TQStringList::split( ':', pro->iFace()->customSetting( "TQTSCRIPT_PACKAGES" ) ).first();
 	f = TQFileInfo( f ).fileName();
@@ -284,11 +284,11 @@ bool FormFile::saveAs( bool ignoreModified )
 					   tr( "Save Form '%1' As ...").arg( formName() ),
 					   MainWindow::self ? &MainWindow::self->lastSaveFilter : 0 );
 	if ( fn.isEmpty() )
-	    return FALSE;
+	    return false;
 	TQFileInfo fi( fn );
 	if ( fi.extension() != "ui" )
 	    fn += ".ui";
-	fileNameTemp = FALSE;
+	fileNameTemp = false;
 	filename = pro->makeRelative( fn );
 	TQFileInfo relfi( filename );
 	if ( relfi.exists() ) {
@@ -296,27 +296,27 @@ bool FormFile::saveAs( bool ignoreModified )
 		tr( "The file already exists. Do you wish to overwrite it?" ),
 		TQMessageBox::Yes,
 		TQMessageBox::No ) == TQMessageBox::Yes ) {
-		saved = TRUE;
+		saved = true;
 	    } else {
 		filename = f;
 	    }
 
 	} else {
-	    saved = TRUE;
+	    saved = true;
 	}
     }
-    if ( !checkFileName( TRUE ) ) {
+    if ( !checkFileName( true ) ) {
 	filename = f;
-	return FALSE;
+	return false;
     }
-    pro->setModified( TRUE );
+    pro->setModified( true );
     timeStamp.setFileName( pro->makeAbsolute( codeFile() ) );
     if ( ed && formWindow() )
 	ed->setCaption( tr( "Edit %1" ).arg( formWindow()->name() ) );
-    setModified( TRUE );
+    setModified( true );
     if ( pro->isDummy() )
 	fw->mainWindow()->addRecentlyOpenedFile( fn );
-    return save( TRUE, ignoreModified );
+    return save( true, ignoreModified );
 }
 
 bool FormFile::close()
@@ -327,18 +327,18 @@ bool FormFile::close()
     }
     if ( formWindow() )
 	return formWindow()->close();
-    return TRUE;
+    return true;
 }
 
 bool FormFile::closeEvent()
 {
     if ( !isModified() && fileNameTemp ) {
 	pro->removeFormFile( this );
-	return TRUE;
+	return true;
     }
 
     if ( !isModified() )
-	return TRUE;
+	return true;
 
     if ( editor() )
 	editor()->save();
@@ -348,7 +348,7 @@ bool FormFile::closeEvent()
 				   tr( "&Yes" ), tr( "&No" ), tr( "&Cancel" ), 0, 2 ) ) {
     case 0: // save
 	if ( !save() )
-	    return FALSE;
+	    return false;
     case 1: // don't save
 	loadCode();
 	if ( ed )
@@ -359,16 +359,16 @@ bool FormFile::closeEvent()
 	    MainWindow::self->workspace()->update();
 	break;
     case 2: // cancel
-	return FALSE;
+	return false;
     default:
 	break;
     }
 
-    setModified( FALSE );
+    setModified( false );
     if ( MainWindow::self )
 	MainWindow::self->updateFunctionList();
-    setCodeEdited( FALSE );
-    return TRUE;
+    setCodeEdited( false );
+    return true;
 }
 
 void FormFile::setModified( bool m, int who )
@@ -391,7 +391,7 @@ bool FormFile::isModified( int who )
 bool FormFile::isFormWindowModified() const
 {
     if ( !formWindow()  || !formWindow()->commandHistory() )
-	return FALSE;
+	return false;
     return formWindow()->commandHistory()->isModified();
 }
 
@@ -440,7 +440,7 @@ void FormFile::showFormWindow()
 	formWindow()->setFocus();
 	return;
     }
-    MainWindow::self->openFormWindow( pro->makeAbsolute( filename ), TRUE, this );
+    MainWindow::self->openFormWindow( pro->makeAbsolute( filename ), true, this );
 }
 
 bool FormFile::setupUihFile( bool askForUih )
@@ -448,10 +448,10 @@ bool FormFile::setupUihFile( bool askForUih )
     if ( !pro->isCpp() || !askForUih ) {
 	if ( !hasFormCode() ) {
 	    createFormCode();
-	    setModified( TRUE );
+	    setModified( true );
 	}
 	codeFileStat = FormFile::Ok;
-	return TRUE;
+	return true;
     }
     if ( codeFileStat != FormFile::Ok && !ed ) {
 	if ( hasFormCode() ) {
@@ -461,20 +461,20 @@ bool FormFile::setupUihFile( bool askForUih )
 	                                      tr( "Use existing" ), tr( "Create new" ),
 					      tr( "Cancel" ), 2, 2 );
 	    if ( i == 2 )
-		return FALSE;
+		return false;
 	    if ( i == 1 )
 		createFormCode();
 	} else {
 	    if ( TQMessageBox::Yes != TQMessageBox::information( MainWindow::self, tr( "Creating ui.h file" ),
 						 tr( "Do you want to create an new \"ui.h\" file?" ),
 						 TQMessageBox::Yes, TQMessageBox::No ) )
-		return FALSE;
+		return false;
 	    createFormCode();
 	}
-	setModified( TRUE );
+	setModified( true );
     }
     codeFileStat = FormFile::Ok;
-    return TRUE;
+    return true;
 }
 
 SourceEditor *FormFile::showEditor( bool askForUih )
@@ -554,7 +554,7 @@ void FormFile::createFormCode()
 					   (*it).returnType, (*it).access ) +
 	       "\n" + iface->createEmptyFunction();
     }
-    parseCode( cod, FALSE );
+    parseCode( cod, false );
 }
 
 void FormFile::load()
@@ -567,21 +567,21 @@ bool FormFile::loadCode()
 {
     TQString fn = pro->makeAbsolute( codeFile() );
     if ( fn.isEmpty() )
-        return FALSE;
+        return false;
 
     TQFile f( fn );
     if ( !f.open( IO_ReadOnly ) ) {
 	cod = "";
 	setCodeFileState( FormFile::None );
-	return FALSE;
+	return false;
     }
     TQTextStream ts( &f );
     cod = ts.read();
-    parseCode( cod, FALSE );
+    parseCode( cod, false );
     if ( hasFormCode() && codeFileStat != FormFile::Ok )
 	setCodeFileState( FormFile::Deleted );
     timeStamp.update();
-    return TRUE;
+    return true;
 }
 
 bool FormFile::isCodeEdited() const
@@ -608,13 +608,13 @@ void FormFile::parseCode( const TQString &txt, bool allowModify )
     TQMap<TQString, TQString> funcs;
     for ( TQValueList<LanguageInterface::Function>::Iterator it = functions.begin();
 	  it != functions.end(); ++it ) {
-	bool found = FALSE;
+	bool found = false;
 	for ( TQValueList<MetaDataBase::Function>::Iterator fit = oldFunctions.begin();
 	      fit != oldFunctions.end(); ++fit ) {
 	    TQString f( (*fit).function );
 	    if ( MetaDataBase::normalizeFunction( f ) ==
 		 MetaDataBase::normalizeFunction( (*it).name ) ) {
-		found = TRUE;
+		found = true;
 		MetaDataBase::Function function;
 		function.function = make_func_pretty( (*it).name );
 		function.specifier = (*fit).specifier;
@@ -650,12 +650,12 @@ void FormFile::parseCode( const TQString &txt, bool allowModify )
 	    newFunctions << function;
 	    funcs.insert( (*it).name, (*it).body );
 	    if ( allowModify )
-		setFormWindowModified( TRUE );
+		setFormWindowModified( true );
 	}
     }
 
     if ( allowModify && oldFunctions.count() > 0 )
-	setFormWindowModified( TRUE );
+	setFormWindowModified( true );
 
     MetaDataBase::setFunctionList( formWindow(), newFunctions );
 }
@@ -664,7 +664,7 @@ void FormFile::syncCode()
 {
     if ( !editor() )
 	return;
-    parseCode( editor()->editorInterface()->text(), TRUE );
+    parseCode( editor()->editorInterface()->text(), true );
     cod = editor()->editorInterface()->text();
 }
 
@@ -695,13 +695,13 @@ void FormFile::checkTimeStamp()
 bool FormFile::isUihFileUpToDate()
 {
     if ( timeStamp.isUpToDate() )
-	return TRUE;
+	return true;
     if ( !editor() ) {
 	MainWindow::self->editSource();
-	parseCode( editor()->editorInterface()->text(), TRUE );
+	parseCode( editor()->editorInterface()->text(), true );
     }
     checkTimeStamp();
-    return FALSE;
+    return false;
 }
 
 void FormFile::addFunctionCode( MetaDataBase::Function function )
@@ -714,11 +714,11 @@ void FormFile::addFunctionCode( MetaDataBase::Function function )
 
     TQValueList<LanguageInterface::Function> funcs;
     iface->functions( cod, &funcs );
-    bool hasFunc = FALSE;
+    bool hasFunc = false;
     for ( TQValueList<LanguageInterface::Function>::Iterator it = funcs.begin();
 	  it != funcs.end(); ++it ) {
 	if ( MetaDataBase::normalizeFunction( (*it).name ) == MetaDataBase::normalizeFunction( function.function ) ) {
-	    hasFunc = TRUE;
+	    hasFunc = true;
 	    break;
 	}
     }
@@ -740,7 +740,7 @@ void FormFile::addFunctionCode( MetaDataBase::Function function )
 		       "\n" + iface->createEmptyFunction();
 	cod += body;
 	if ( codeEdited ) {
-	    setModified( TRUE );
+	    setModified( true );
 	    emit somethingChanged( this );
 	}
     }
@@ -878,7 +878,7 @@ bool FormFile::checkFileName( bool allowBreak )
 			      tr( "The project already contains a form with a\n"
 				  "filename of '%1'. Please choose a new filename." ).arg( filename ) );
     if (!formWindow()) // We are starting up
-        return FALSE;
+        return false;
     while ( ff ) {
 	TQString fn;
 	while ( fn.isEmpty() ) {
@@ -889,12 +889,12 @@ bool FormFile::checkFileName( bool allowBreak )
 					       arg( formWindow()->name() ),
 					       MainWindow::self ? &MainWindow::self->lastSaveFilter : 0 );
 	    if ( allowBreak && fn.isEmpty() )
-		return FALSE;
+		return false;
 	}
 	filename = pro->makeRelative( fn );
 	ff = pro->findFormFile( filename, this );
      }
-    return TRUE;
+    return true;
 }
 
 void FormFile::addConnection( const TQString &sender, const TQString &signal,

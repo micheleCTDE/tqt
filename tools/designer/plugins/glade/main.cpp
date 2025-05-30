@@ -91,7 +91,7 @@ TQStringList GladeFilter::import( const TQString &, const TQString& filename )
 
 bool GladeFilter::init()
 {
-    return TRUE;
+    return true;
 }
 
 void GladeFilter::cleanup()
@@ -100,7 +100,7 @@ void GladeFilter::cleanup()
 
 bool GladeFilter::canUnload() const
 {
-    return TRUE;
+    return true;
 }
 
 TQ_EXPORT_COMPONENT()

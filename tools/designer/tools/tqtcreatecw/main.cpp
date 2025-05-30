@@ -109,15 +109,15 @@ static void createDescription( const TQValueList<Widget> &l, TQTextStream &ts )
 	indent--;
 	ts << makeIndent( indent ) << "</sizepolicy>" << endl;
 	
-	TQStrList sigs = w.w->metaObject()->signalNames( TRUE );
+	TQStrList sigs = w.w->metaObject()->signalNames( true );
 	if ( !sigs.isEmpty() ) {
 	    for ( int i = 0; i < (int)sigs.count(); ++i )
 		ts << makeIndent( indent ) << "<signal>" << entitize( sigs.at( i ) ) << "</signal>" << endl;
 	}
-	TQStrList slts = w.w->metaObject()->slotNames( TRUE );
+	TQStrList slts = w.w->metaObject()->slotNames( true );
 	if ( !slts.isEmpty() ) {
 	    for ( int i = 0; i < (int)slts.count(); ++i ) {
-		TQMetaData::Access data = w.w->metaObject()->slot( i, TRUE )->access;
+		TQMetaData::Access data = w.w->metaObject()->slot( i, true )->access;
 		if ( data == TQMetaData::Private )
 		    continue;
 		ts << makeIndent( indent ) << "<slot access=\""
@@ -125,12 +125,12 @@ static void createDescription( const TQValueList<Widget> &l, TQTextStream &ts )
 		   << "\">" << entitize( slts.at( i ) ) << "</slot>" << endl;
 	    }
 	}	
-	TQStrList props = w.w->metaObject()->propertyNames( TRUE );
+	TQStrList props = w.w->metaObject()->propertyNames( true );
 	if ( !props.isEmpty() ) {
 	    for ( int i = 0; i < (int)props.count(); ++i ) {
 		const TQMetaProperty *p = w.w->metaObject()->
 					 property( w.w->metaObject()->
-						   findProperty( props.at( i ), TRUE ), TRUE );
+						   findProperty( props.at( i ), true ), true );
 		if ( !p )
 		    continue;
 		if ( !p->writable() || !p->designable( w.w ) )

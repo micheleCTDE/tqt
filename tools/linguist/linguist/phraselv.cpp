@@ -149,14 +149,14 @@ TQString PhraseLVI::makeKey( const TQString& text ) const
 PhraseLV::PhraseLV( TQWidget *parent, const char *name )
     : TQListView( parent, name )
 {
-    setAllColumnsShowFocus( TRUE );
-    setShowSortIndicator( TRUE );
+    setAllColumnsShowFocus( true );
+    setShowSortIndicator( true );
     for ( int i = 0; i < 3; i++ )
 	addColumn( TQString::null, 120 );
     setColumnText( PhraseLVI::SourceTextShown, tr("Source phrase") );
     setColumnText( PhraseLVI::TargetTextShown, tr("Translation") );
     setColumnText( PhraseLVI::DefinitionText, tr("Definition") );
-    header()->setStretchEnabled( TRUE, -1 );
+    header()->setStretchEnabled( true, -1 );
     what = new WhatPhrase( this );
 }
 

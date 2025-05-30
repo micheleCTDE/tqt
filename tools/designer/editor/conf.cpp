@@ -50,7 +50,7 @@ TQMap<TQString, ConfigStyle> Config::defaultStyles()
     s.color = TQt::black;
     styles.insert( "Standard", s );
 
-    s.font = TQFont( commentFamily, normalSize, normalWeight, TRUE );
+    s.font = TQFont( commentFamily, normalSize, normalWeight, true );
     s.color = TQt::red;
     styles.insert( "Comment", s );
 
@@ -88,7 +88,7 @@ TQMap<TQString, ConfigStyle> Config::readStyles( const TQString &path )
 
     TQString family;
     int size = 10;
-    bool bold = FALSE, italic = FALSE, underline = FALSE;
+    bool bold = false, italic = false, underline = false;
     int red = 0, green = 0, blue = 0;
 
     TQString elements[] = {
@@ -105,7 +105,7 @@ TQMap<TQString, ConfigStyle> Config::readStyles( const TQString &path )
 
     for ( int i = 0; elements[ i ] != TQString::null; ++i ) {
 	TQSettings settings;
-	bool ok = TRUE;
+	bool ok = true;
 	for (;;) {
 	    family = settings.readEntry( path + elements[ i ] + "/family", TQString::null, &ok );
 	    if ( !ok )
@@ -113,13 +113,13 @@ TQMap<TQString, ConfigStyle> Config::readStyles( const TQString &path )
 	    size = settings.readNumEntry( path + elements[ i ] + "/size", 10, &ok );
 	    if ( !ok )
 		break;
-	    bold = settings.readBoolEntry( path + elements[ i ] + "/bold", FALSE, &ok );
+	    bold = settings.readBoolEntry( path + elements[ i ] + "/bold", false, &ok );
 	    if ( !ok )
 		break;
-	    italic = settings.readBoolEntry( path + elements[ i ] + "/italic", FALSE, &ok );
+	    italic = settings.readBoolEntry( path + elements[ i ] + "/italic", false, &ok );
 	    if ( !ok )
 		break;
-	    underline = settings.readBoolEntry( path + elements[ i ] + "/underline", FALSE, &ok );
+	    underline = settings.readBoolEntry( path + elements[ i ] + "/underline", false, &ok );
 	    if ( !ok )
 		break;
 	    red = settings.readNumEntry( path + elements[ i ] + "/red", 0, &ok );
@@ -180,21 +180,21 @@ void Config::saveStyles( const TQMap<TQString, ConfigStyle> &styles, const TQStr
 bool Config::completion( const TQString &path )
 {
     TQSettings settings;
-    bool ret = settings.readBoolEntry( path + "/completion", TRUE );
+    bool ret = settings.readBoolEntry( path + "/completion", true );
     return ret;
 }
 
 bool Config::wordWrap( const TQString &path )
 {
     TQSettings settings;
-    bool ret = settings.readBoolEntry( path + "/wordWrap", TRUE );
+    bool ret = settings.readBoolEntry( path + "/wordWrap", true );
     return ret;
 }
 
 bool Config::parenMatching( const TQString &path )
 {
     TQSettings settings;
-    bool ret = settings.readBoolEntry( path + "/parenMatching", TRUE );
+    bool ret = settings.readBoolEntry( path + "/parenMatching", true );
     return ret;
 }
 
@@ -215,14 +215,14 @@ int Config::indentIndentSize( const TQString &path )
 bool Config::indentKeepTabs( const TQString &path )
 {
     TQSettings settings;
-    bool ret = settings.readBoolEntry( path + "/indentKeepTabs", TRUE );
+    bool ret = settings.readBoolEntry( path + "/indentKeepTabs", true );
     return ret;
 }
 
 bool Config::indentAutoIndent( const TQString &path )
 {
     TQSettings settings;
-    bool ret = settings.readBoolEntry( path + "/indentAutoIndent", TRUE );
+    bool ret = settings.readBoolEntry( path + "/indentAutoIndent", true );
     return ret;
 }
 

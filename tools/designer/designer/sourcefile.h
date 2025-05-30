@@ -52,8 +52,8 @@ public:
     void setText( const TQString &s );
     void setModified( bool m );
 
-    bool save( bool ignoreModified = FALSE );
-    bool saveAs( bool ignoreModified = FALSE );
+    bool save( bool ignoreModified = false );
+    bool saveAs( bool ignoreModified = false );
     bool load();
     bool close();
     bool closeEvent();

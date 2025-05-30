@@ -50,7 +50,7 @@ Profile *Profile::createDefaultProfile( const TQString &docPath )
         path = docPath;        
     path = path + "/html/";
     Profile *profile = new Profile;
-    profile->valid = TRUE;
+    profile->valid = true;
     profile->type = DefaultProfile;
     profile->props["name"] = "default";
     profile->props["applicationicon"] = "appicon.png";
@@ -88,7 +88,7 @@ Profile *Profile::createDefaultProfile( const TQString &docPath )
 
 
 Profile::Profile()
-    : valid( TRUE ), dparser( 0 )
+    : valid( true ), dparser( 0 )
 {
 }
 

@@ -46,7 +46,7 @@ OrderIndicator::OrderIndicator( int i, TQWidget* w, FormWindow *fw )
     order = -1;
     widget = w;
     setBackgroundMode( NoBackground );
-    setAutoMask( TRUE );
+    setAutoMask( true );
     setOrder( i, w );
 }
 
@@ -74,7 +74,7 @@ void OrderIndicator::setOrder( int i, TQWidget* wid )
     int w = fontMetrics().width( TQString::number( i ) ) + 10;
     int h = fontMetrics().lineSpacing() * 3 / 2;
     TQFont f( font() );
-    f.setBold( TRUE );
+    f.setBold( true );
     setFont( f );
     resize( TQMAX( w, h ), h );
     update(); // in case the size didn't change

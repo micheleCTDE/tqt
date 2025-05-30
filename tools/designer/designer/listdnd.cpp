@@ -37,10 +37,10 @@
 
 ListDnd::ListDnd( TQScrollView * eventSource, const char * name )
     : TQObject( eventSource, name ),
-      dragInside( FALSE ), dragDelete( TRUE ), dropConfirmed( FALSE ), dMode( Both )
+      dragInside( false ), dragDelete( true ), dropConfirmed( false ), dMode( Both )
 {
     src = eventSource;
-    src->setAcceptDrops( TRUE );
+    src->setAcceptDrops( true );
     src->installEventFilter( this );
     src->viewport()->installEventFilter( this );
 
@@ -78,14 +78,14 @@ bool ListDnd::eventFilter( TQObject *, TQEvent * event )
     default:
 	break;
     }
-    return FALSE;
+    return false;
 }
 
 
 bool ListDnd::dragEnterEvent( TQDragEnterEvent * event )
 {
     if ( dMode == None ) {
-	return TRUE;
+	return true;
     }
 
     bool ok = ( ( ( dMode & Both ) == Both ) ||
@@ -94,20 +94,20 @@ bool ListDnd::dragEnterEvent( TQDragEnterEvent * event )
 
     if ( ok && canDecode( event ) ) {
 	event->accept();
-	dragInside = TRUE;
+	dragInside = true;
 	if ( !( dMode & NullDrop ) ) {
 	    updateLine( event->pos() );
 	    line->show();
 	}
     }
-    return TRUE;
+    return true;
 }
 
 bool ListDnd::dragLeaveEvent( TQDragLeaveEvent * )
 {
-    dragInside = FALSE;
+    dragInside = false;
     line->hide();
-    return TRUE;
+    return true;
 }
 
 bool ListDnd::dragMoveEvent( TQDragMoveEvent * event )
@@ -115,26 +115,26 @@ bool ListDnd::dragMoveEvent( TQDragMoveEvent * event )
     if ( dragInside && dMode && !( dMode & NullDrop ) ) {
 	updateLine( event->pos() );
     }
-    return TRUE;
+    return true;
 }
 
 bool ListDnd::dropEvent( TQDropEvent * )
 {
     // do nothing
-    return FALSE;
+    return false;
 }
 
 bool ListDnd::mousePressEvent( TQMouseEvent * event )
 {
     if ( event->button() == LeftButton )
 	mousePressPos = event->pos();
-    return FALSE;
+    return false;
 }
 
 bool ListDnd::mouseMoveEvent( TQMouseEvent * )
 {
     // do nothing
-    return FALSE;
+    return false;
 }
 
 void ListDnd::updateLine( const TQPoint & )
@@ -145,5 +145,5 @@ void ListDnd::updateLine( const TQPoint & )
 bool ListDnd::canDecode( TQDragEnterEvent * )
 {
     // do nothing
-    return FALSE;
+    return false;
 }

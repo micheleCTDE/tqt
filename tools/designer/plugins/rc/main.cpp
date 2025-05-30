@@ -99,7 +99,7 @@ TQStringList RCFilter::import( const TQString &, const TQString& filename )
 
 bool RCFilter::init()
 {
-    return TRUE;
+    return true;
 }
 
 void RCFilter::cleanup()
@@ -108,7 +108,7 @@ void RCFilter::cleanup()
 
 bool RCFilter::canUnload() const
 {
-    return TRUE;
+    return true;
 }
 
 TQ_EXPORT_COMPONENT()

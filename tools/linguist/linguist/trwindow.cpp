@@ -163,9 +163,9 @@ class Action : public TQAction
 public:
     Action( TQPopupMenu *pop, const TQString& menuText, TQObject *receiver,
 	    const char *member, const TQString &imageName = TQString::null,
-	    int accel = 0, bool toggle = FALSE );
+	    int accel = 0, bool toggle = false );
     Action( TQPopupMenu *pop, const TQString& menuText, int accel = 0,
-	    bool toggle = FALSE );
+	    bool toggle = false );
 
     virtual void setWhatsThis( const TQString& whatsThis );
 
@@ -220,7 +220,7 @@ const TQPixmap TrWindow::pageCurl()
     pixmap = TQPixmap::fromMimeSource( "pagecurl.png" );
     if ( !pixmap.isNull() ) {
 	TQBitmap pageCurlMask( pagecurl_mask_width, pagecurl_mask_height,
-			pagecurl_mask_bits, TRUE );
+			pagecurl_mask_bits, true );
 	pixmap.setMask( pageCurlMask );
     }
 
@@ -244,15 +244,15 @@ TrWindow::TrWindow()
     // Set up the Scope dock window
     TQDockWindow * dwScope = new TQDockWindow( TQDockWindow::InDock, this,
 					     "context");
-    dwScope->setResizeEnabled( TRUE );
+    dwScope->setResizeEnabled( true );
     dwScope->setCloseMode( TQDockWindow::Always );
     addDockWindow( dwScope, tr("Context"), TQt::DockLeft );
     dwScope->setCaption( tr("Context") );
     dwScope->setFixedExtentWidth( 200 );
     lv = new TQListView( dwScope, "context list view" );
-    lv->setShowSortIndicator( TRUE );
-    lv->setAllColumnsShowFocus( TRUE );
-    lv->header()->setStretchEnabled( TRUE, 1 );
+    lv->setShowSortIndicator( true );
+    lv->setAllColumnsShowFocus( true );
+    lv->header()->setStretchEnabled( true, 1 );
     TQFontMetrics fm( font() );
     lv->addColumn( tr("Done"), fm.width( tr("Done") ) + 10 );
     lv->addColumn( tr("Context") );
@@ -263,7 +263,7 @@ TrWindow::TrWindow()
     lv->setHScrollBarMode( TQScrollView::AlwaysOff );
     dwScope->setWidget( lv );
 
-    messageIsShown = FALSE;
+    messageIsShown = false;
     me = new MessageEditor( &tor, this, "message editor" );
     setCentralWidget( me );
     slv = me->sourceTextList();
@@ -273,10 +273,10 @@ TrWindow::TrWindow()
     setupToolBars();
 
     progress = new TQLabel( statusBar(), "progress" );
-    statusBar()->addWidget( progress, 0, TRUE );
+    statusBar()->addWidget( progress, 0, true );
     modified = new TQLabel( TQString(" %1 ").arg(tr("MOD")), statusBar(),
 			   "modified?" );
-    statusBar()->addWidget( modified, 0, TRUE );
+    statusBar()->addWidget( modified, 0, true );
 
     dirtyItem = -1;
     numFinished = 0;
@@ -284,16 +284,16 @@ TrWindow::TrWindow()
     numMessages = 0;
     updateProgress();
 
-    dirty = FALSE;
+    dirty = false;
     updateCaption();
 
-    phraseBooks.setAutoDelete( TRUE );
+    phraseBooks.setAutoDelete( true );
 
-    f = new FindDialog( FALSE, this, "find", FALSE );
+    f = new FindDialog( false, this, "find", false );
     f->setCaption( tr("TQt Linguist") );
-    h = new FindDialog( TRUE, this, "replace", FALSE );
+    h = new FindDialog( true, this, "replace", false );
     h->setCaption( tr("TQt Linguist") );
-    findMatchCase = FALSE;
+    findMatchCase = false;
     findWhere = 0;
     foundItem = 0;
     foundScope = 0;
@@ -355,14 +355,14 @@ void TrWindow::openFile( const TQString& name )
 	    slv->clear();
 	    slv->repaint();
 	    slv->viewport()->repaint();
-	    slv->setUpdatesEnabled( FALSE );
-	    slv->viewport()->setUpdatesEnabled( FALSE );
+	    slv->setUpdatesEnabled( false );
+	    slv->viewport()->setUpdatesEnabled( false );
 	    lv->clear();
 	    lv->repaint();
 	    lv->viewport()->repaint();
-	    lv->setUpdatesEnabled( FALSE );
-	    lv->viewport()->setUpdatesEnabled( FALSE );
-	    setEnabled( FALSE );
+	    lv->setUpdatesEnabled( false );
+	    lv->viewport()->setUpdatesEnabled( false );
+	    setEnabled( false );
 	    numFinished = 0;
 	    numNonobsolete = 0;
 	    numMessages = 0;
@@ -409,22 +409,22 @@ void TrWindow::openFile( const TQString& name )
 		}
 		c->updateStatus();
 	    }
-	    slv->viewport()->setUpdatesEnabled( TRUE );
-	    slv->setUpdatesEnabled( TRUE );
-	    lv->viewport()->setUpdatesEnabled( TRUE );
-	    lv->setUpdatesEnabled( TRUE );
-	    setEnabled( TRUE );
+	    slv->viewport()->setUpdatesEnabled( true );
+	    slv->setUpdatesEnabled( true );
+	    lv->viewport()->setUpdatesEnabled( true );
+	    lv->setUpdatesEnabled( true );
+	    setEnabled( true );
 	    slv->repaint();
 	    slv->viewport()->repaint();
 	    lv->triggerUpdate();
 	    updateProgress();
 	    filename = name;
-	    dirty = FALSE;
+	    dirty = false;
 	    updateCaption();
 	    me->showNothing();
-	    doneAndNextAct->setEnabled( FALSE );
-	    doneAndNextAlt->setEnabled( FALSE );
-	    messageIsShown = FALSE;
+	    doneAndNextAct->setEnabled( false );
+	    doneAndNextAlt->setEnabled( false );
+	    messageIsShown = false;
 	    statusBar()->message(
 		    tr("%1 source phrase(s) loaded.").arg(numMessages),
 		    MessageMS );
@@ -433,10 +433,10 @@ void TrWindow::openFile( const TQString& name )
 	    foundWhere = 0;
 	    foundOffset = 0;
 	    if ( lv->childCount() > 0 ) {
-		findAct->setEnabled( TRUE );
-		findAgainAct->setEnabled( FALSE );
+		findAct->setEnabled( true );
+		findAgainAct->setEnabled( false );
 #ifdef notyet
-		replaceAct->setEnabled( TRUE );
+		replaceAct->setEnabled( true );
 #endif
 		lv->setCurrentItem( lv->firstChild() );
 	    }
@@ -467,7 +467,7 @@ void TrWindow::save()
 	return;
 
     if ( tor.save(filename) ) {
-	dirty = FALSE;
+	dirty = false;
 	updateCaption();
 	statusBar()->message( tr("File saved."), MessageMS );
     } else {
@@ -560,7 +560,7 @@ void TrWindow::print()
 		    pout.addBox( 4 );
 		    pout.addBox( 92, m->comment(), PrintOut::Emphasis );
 		}
-		pout.flushLine( TRUE );
+		pout.flushLine( true );
 
 		if ( pout.pageNum() != pageNum ) {
 		    pageNum = pout.pageNum();
@@ -571,7 +571,7 @@ void TrWindow::print()
 	    }
 	    c = (ContextLVI *) c->nextSibling();
 	}
-	pout.flushLine( TRUE );
+	pout.flushLine( true );
 	TQApplication::restoreOverrideCursor();
 	statusBar()->message( tr("Printing completed"), MessageMS );
     } else {
@@ -607,7 +607,7 @@ void TrWindow::findAgain()
 #else
     foundOffset++;
 #endif
-    slv->setUpdatesEnabled( FALSE );
+    slv->setUpdatesEnabled( false );
     do {
 	// Iterate through every item in all contexts
 	if ( j == 0 ) {
@@ -680,7 +680,7 @@ void TrWindow::findAgain()
 	    setCurrentMessageItem( slv->firstChild() );
     }
 
-    slv->setUpdatesEnabled( TRUE );
+    slv->setUpdatesEnabled( true );
     slv->triggerUpdate();
     tqApp->beep();
     TQMessageBox::warning( this, tr("TQt Linguist"),
@@ -734,13 +734,13 @@ bool TrWindow::searchItem( const TQString & searchWhat, TQListViewItem * j,
 	    foundItem = itemToIndex( slv, k );
 	    foundScope = j;
 	    setCurrentMessageItem( k );
-	    slv->setUpdatesEnabled( TRUE );
+	    slv->setUpdatesEnabled( true );
 	    slv->triggerUpdate();
-	    return TRUE;
+	    return true;
 	}
     }
     foundOffset = 0;
-    return FALSE;
+    return false;
 }
 
 void TrWindow::newPhraseBook()
@@ -800,7 +800,7 @@ void TrWindow::editPhraseBook( int id )
 {
     int index = editPhraseBookp->indexOf( id );
     PhraseBookBox box( phraseBookNames[index], *phraseBooks.at(index), this,
-		       "phrase book box", TRUE );
+		       "phrase book box", true );
     box.setCaption( tr("%1 - %2").arg(tr("TQt Linguist"))
 				 .arg(friendlyPhraseBookName(index)) );
     box.resize( 500, 300 );
@@ -835,9 +835,9 @@ void TrWindow::printPhraseBook( int id )
 				      .arg(pageNum) );
 	    }
 	    pout.setRule( PrintOut::NoRule );
-	    pout.flushLine( TRUE );
+	    pout.flushLine( true );
 	}
-	pout.flushLine( TRUE );
+	pout.flushLine( true );
 	statusBar()->message( tr("Printing completed"), MessageMS );
     } else {
 	statusBar()->message( tr("Printing aborted"), MessageMS );
@@ -858,7 +858,7 @@ void TrWindow::manual()
 
 void TrWindow::about()
 {
-    AboutDialog about( this, 0, TRUE );
+    AboutDialog about( this, 0, true );
     about.versionLabel->setText( tr("Version %1").arg(TQT_VERSION_STR) );
     about.exec();
 }
@@ -895,7 +895,7 @@ bool TrWindow::maybeSave()
 				  TQMessageBox::Cancel | TQMessageBox::Escape ) )
 	{
 	    case TQMessageBox::Cancel:
-		return FALSE;
+		return false;
 	    case TQMessageBox::Yes:
 		save();
                 return !dirty;
@@ -903,7 +903,7 @@ bool TrWindow::maybeSave()
 		break;
 	}
     }
-    return TRUE;
+    return true;
 }
 
 void TrWindow::updateCaption()
@@ -939,14 +939,14 @@ void TrWindow::showNewScope( TQListViewItem *item )
     if( item != 0 ) {
 	ContextLVI * c = (ContextLVI *) item;
 	bool upe = slv->isUpdatesEnabled();
-	slv->setUpdatesEnabled( FALSE );
-	slv->viewport()->setUpdatesEnabled( FALSE );
+	slv->setUpdatesEnabled( false );
+	slv->viewport()->setUpdatesEnabled( false );
 	if ( oldContext != 0 ) {
 	    MessageLVI * tmp;
-	    slv->blockSignals( TRUE );
+	    slv->blockSignals( true );
 	    while ( (tmp = (MessageLVI *) slv->firstChild()) != 0 )
 		oldContext->appendMessageItem( slv, tmp );
-	    slv->blockSignals( FALSE );
+	    slv->blockSignals( false );
 	}
 	MessageLVI * tmp;
 	while ( c->messageItemsInList() ) {
@@ -980,7 +980,7 @@ void TrWindow::showNewCurrent( TQListViewItem *item )
 			 getPhrases(m->sourceText()) );
 	if ( (m->message().type() != MetaTranslatorMessage::Finished) &&
 	     m->danger() )
-	    danger( m->sourceText(), m->translation(), TRUE );
+	    danger( m->sourceText(), m->translation(), true );
 	else
 	    statusBar()->clear();
 
@@ -991,7 +991,7 @@ void TrWindow::showNewCurrent( TQListViewItem *item )
 	    me->showNothing();
 	else
 	    me->showContext( c->fullContext(), c->finished() );
-	doneAndNextAct->setEnabled( FALSE );
+	doneAndNextAct->setEnabled( false );
     }
     doneAndNextAlt->setEnabled( doneAndNextAct->isEnabled() );
 
@@ -1007,16 +1007,16 @@ void TrWindow::updateTranslation( const TQString& translation )
 	    bool dngr;
 	    m->setTranslation( translation );
 	    if ( m->finished() &&
-		 (dngr = danger( m->sourceText(), m->translation(), TRUE )) ) {
+		 (dngr = danger( m->sourceText(), m->translation(), true )) ) {
 		numFinished -= 1;
 		m->setDanger( dngr );
-		m->setFinished( FALSE );
+		m->setFinished( false );
 		m->contextLVI()->updateStatus();
 		updateProgress();
 	    }
 	    tor.insert( m->message() );
 	    if ( !dirty ) {
-		dirty = TRUE;
+		dirty = true;
 		updateCaption();
 	    }
 	    m->updateTranslationText();
@@ -1041,7 +1041,7 @@ void TrWindow::updateFinished( bool finished )
 		tqApp->beep();
 	    tor.insert( m->message() );
 	    if ( !dirty ) {
-		dirty = TRUE;
+		dirty = true;
 		updateCaption();
 	    }
 	}
@@ -1051,10 +1051,10 @@ void TrWindow::updateFinished( bool finished )
 void TrWindow::doneAndNext()
 {
     MessageLVI * m = (MessageLVI *) slv->currentItem();
-    bool dngr = FALSE;
+    bool dngr = false;
 
     if ( !m ) return;
-    dngr = danger( m->sourceText(), m->translation(), TRUE );
+    dngr = danger( m->sourceText(), m->translation(), true );
     if ( !dngr ) {
 	me->finishAndNext();
 	m->contextLVI()->updateStatus();
@@ -1063,7 +1063,7 @@ void TrWindow::doneAndNext()
 	    m->setDanger( dngr );
 	tor.insert( m->message() );
 	if ( !dirty ) {
-	    dirty = TRUE;
+	    dirty = true;
 	    updateCaption();
 	}
 	tqApp->beep();
@@ -1076,10 +1076,10 @@ void TrWindow::toggleFinished( TQListViewItem *item, const TQPoint& /* p */,
 {
     if ( item != 0 && column == 0 ) {
 	MessageLVI *m = (MessageLVI *) item;
-	bool dngr = FALSE;
+	bool dngr = false;
 
 	if ( m->message().type() == MetaTranslatorMessage::Unfinished ) {
-	    dngr = danger( m->sourceText(), m->translation(), TRUE );
+	    dngr = danger( m->sourceText(), m->translation(), true );
 	}
 	if ( !dngr && m->message().type() != MetaTranslatorMessage::Obsolete) {
 	    setCurrentMessageItem( m );
@@ -1093,7 +1093,7 @@ void TrWindow::toggleFinished( TQListViewItem *item, const TQPoint& /* p */,
 		tqApp->beep();
 	    tor.insert( m->message() );
 	    if ( !dirty ) {
-		dirty = TRUE;
+		dirty = true;
 		updateCaption();
 	    }
 	}
@@ -1348,7 +1348,7 @@ void TrWindow::findNext( const TQString& text, int where, bool matchCase )
 	findText = TQString( "magicwordthatyoushouldavoid" );
     findWhere = where;
     findMatchCase = matchCase;
-    findAgainAct->setEnabled( TRUE );
+    findAgainAct->setEnabled( true );
     findAgain();
 }
 
@@ -1357,7 +1357,7 @@ void TrWindow::revalidate()
     ContextLVI *c = (ContextLVI *) lv->firstChild();
     TQListViewItem * oldScope = lv->currentItem();
     int oldItemNo = itemToIndex( slv, slv->currentItem() );
-    slv->setUpdatesEnabled( FALSE );
+    slv->setUpdatesEnabled( false );
 
     while ( c != 0 ) {
 	showNewScope( c );
@@ -1376,7 +1376,7 @@ void TrWindow::revalidate()
 	if( tmp )
 	    setCurrentMessageItem( tmp );
     }
-    slv->setUpdatesEnabled( TRUE );
+    slv->setUpdatesEnabled( true );
     slv->triggerUpdate();
 }
 
@@ -1397,13 +1397,13 @@ void TrWindow::setupMenuBar()
     TQPopupMenu * editp  = new TQPopupMenu( this );
     TQPopupMenu * translationp = new TQPopupMenu( this );
     TQPopupMenu * validationp = new TQPopupMenu( this );
-    validationp->setCheckable( TRUE );
+    validationp->setCheckable( true );
     phrasep = new TQPopupMenu( this );
     closePhraseBookp = new TQPopupMenu( this );
     editPhraseBookp = new TQPopupMenu( this );
     printPhraseBookp = new TQPopupMenu( this );
     TQPopupMenu * viewp = new TQPopupMenu( this );
-    viewp->setCheckable( TRUE );
+    viewp->setCheckable( true );
     TQPopupMenu * helpp = new TQPopupMenu( this );
 
     m->insertItem( tr("&File"), filep );
@@ -1453,40 +1453,40 @@ void TrWindow::setupMenuBar()
     // Edit menu
     undoAct = new Action( editp, tr("&Undo"), me, TQ_SLOT(undo()),
 			  "undo.png", TQAccel::stringToKey(tr("Ctrl+Z")) );
-    undoAct->setEnabled( FALSE );
+    undoAct->setEnabled( false );
     connect( me, TQ_SIGNAL(undoAvailable(bool)), undoAct, TQ_SLOT(setEnabled(bool)) );
     redoAct = new Action( editp, tr("&Redo"), me, TQ_SLOT(redo()),
 			  "redo.png", TQAccel::stringToKey(tr("Ctrl+Y")) );
-    redoAct->setEnabled( FALSE );
+    redoAct->setEnabled( false );
     connect( me, TQ_SIGNAL(redoAvailable(bool)), redoAct, TQ_SLOT(setEnabled(bool)) );
     editp->insertSeparator();
     cutAct = new Action( editp, tr("Cu&t"), me, TQ_SLOT(cut()),
 			 "editcut.png", TQAccel::stringToKey(tr("Ctrl+X")) );
-    cutAct->setEnabled( FALSE );
+    cutAct->setEnabled( false );
     connect( me, TQ_SIGNAL(cutAvailable(bool)), cutAct, TQ_SLOT(setEnabled(bool)) );
     copyAct = new Action( editp, tr("&Copy"), me, TQ_SLOT(copy()),
 			  "editcopy.png", TQAccel::stringToKey(tr("Ctrl+C")) );
-    copyAct->setEnabled( FALSE );
+    copyAct->setEnabled( false );
     connect( me, TQ_SIGNAL(copyAvailable(bool)), copyAct, TQ_SLOT(setEnabled(bool)) );
     pasteAct = new Action( editp, tr("&Paste"), me, TQ_SLOT(paste()),
 			   "editpaste.png", TQAccel::stringToKey(tr("Ctrl+V")) );
-    pasteAct->setEnabled( FALSE );
+    pasteAct->setEnabled( false );
     connect( me, TQ_SIGNAL(pasteAvailable(bool)),
 	     pasteAct, TQ_SLOT(setEnabled(bool)) );
     selectAllAct = new Action( editp, tr("Select &All"), me, TQ_SLOT(selectAll()),
 			       TQString::null, TQAccel::stringToKey(tr("Ctrl+A")) );
-    selectAllAct->setEnabled( FALSE );
+    selectAllAct->setEnabled( false );
     editp->insertSeparator();
     findAct = new Action( editp, tr("&Find..."), this, TQ_SLOT(find()),
 			  "searchfind.png", TQAccel::stringToKey(tr("Ctrl+F")) );
-    findAct->setEnabled( FALSE );
+    findAct->setEnabled( false );
     findAgainAct = new Action( editp, tr("Find &Next"),
 			       this, TQ_SLOT(findAgain()), TQString::null, Key_F3 );
-    findAgainAct->setEnabled( FALSE );
+    findAgainAct->setEnabled( false );
 #ifdef notyet
     replaceAct = new Action( editp, tr("&Replace..."), this, TQ_SLOT(replace()),
 			     TQAccel::stringToKey(tr("Ctrl+H")) );
-    replaceAct->setEnabled( FALSE );
+    replaceAct->setEnabled( false );
 #endif
 
     // Translation menu
@@ -1534,24 +1534,24 @@ void TrWindow::setupMenuBar()
 
     // Validation menu
     acceleratorsAct = new Action( validationp, tr("&Accelerators"),
-				  this, TQ_SLOT(revalidate()), "accelerator.png", 0, TRUE );
-    acceleratorsAct->setOn( TRUE );
+				  this, TQ_SLOT(revalidate()), "accelerator.png", 0, true );
+    acceleratorsAct->setOn( true );
     endingPunctuationAct = new Action( validationp, tr("&Ending Punctuation"),
-				       this, TQ_SLOT(revalidate()), "punctuation.png", 0, TRUE );
-    endingPunctuationAct->setOn( TRUE );
+				       this, TQ_SLOT(revalidate()), "punctuation.png", 0, true );
+    endingPunctuationAct->setOn( true );
     phraseMatchesAct = new Action( validationp, tr("&Phrase Matches"),
-				   this, TQ_SLOT(revalidate()), "phrase.png", 0, TRUE );
-    phraseMatchesAct->setOn( TRUE );
+				   this, TQ_SLOT(revalidate()), "phrase.png", 0, true );
+    phraseMatchesAct->setOn( true );
 
     // View menu
     revertSortingAct = new Action( viewp, tr("&Revert Sorting"),
 				   this, TQ_SLOT(revertSorting()) );
     doGuessesAct = new Action( viewp, tr("&Display guesses"),
 			       this, TQ_SLOT(toggleGuessing()) );
-    doGuessesAct->setToggleAction( TRUE );
-    doGuessesAct->setOn( TRUE );
+    doGuessesAct->setToggleAction( true );
+    doGuessesAct->setOn( true );
     toggleStats = new Action( viewp, tr("&Statistics"), this, TQ_SLOT(toggleStatistics()) );
-    toggleStats->setToggleAction( TRUE );
+    toggleStats->setToggleAction( true );
     viewp->insertSeparator();
     viewp->insertItem( tr("Vie&ws"), createDockWindowMenu( NoToolBars ) );
     viewp->insertItem( tr("&Toolbars"), createDockWindowMenu( OnlyToolBars ) );
@@ -1676,13 +1676,13 @@ void TrWindow::setupToolBars()
 void TrWindow::setCurrentContextItem( TQListViewItem *item )
 {
     lv->ensureItemVisible( item );
-    lv->setSelected( item, TRUE );
+    lv->setSelected( item, true );
 }
 
 void TrWindow::setCurrentMessageItem( TQListViewItem *item )
 {
     slv->ensureItemVisible( item );
-    slv->setSelected( item, TRUE );
+    slv->setSelected( item, true );
 }
 
 TQString TrWindow::friendlyPhraseBookName( int k )
@@ -1697,7 +1697,7 @@ bool TrWindow::openPhraseBook( const TQString& name )
 	TQMessageBox::warning( this, tr("TQt Linguist"),
 			      tr("Cannot read from phrase book '%1'.")
 			      .arg(name) );
-	return FALSE;
+	return false;
     }
 
     int index = (int) phraseBooks.count();
@@ -1712,7 +1712,7 @@ bool TrWindow::openPhraseBook( const TQString& name )
     printPhraseBookp->setWhatsThis( id, tr("Print the entries of the phrase"
 					   " book.") );
     updatePhraseDict();
-    return TRUE;
+    return true;
 }
 
 bool TrWindow::savePhraseBook( TQString& name, const PhraseBook& pb )
@@ -1724,9 +1724,9 @@ bool TrWindow::savePhraseBook( TQString& name, const PhraseBook& pb )
 	TQMessageBox::warning( this, tr("TQt Linguist"),
 			      tr("Cannot create phrase book '%1'.")
 			      .arg(name) );
-	return FALSE;
+	return false;
     }
-    return TRUE;
+    return true;
 }
 
 void TrWindow::updateProgress()
@@ -1796,12 +1796,12 @@ bool TrWindow::danger( const TQString& source, const TQString& translation,
 	    if ( verbose )
 		statusBar()->message( tr("Accelerator possibly superfluous in"
 					 " translation."), ErrorMS );
-	    return TRUE;
+	    return true;
 	} else if ( sk != 0 && tk == 0 ) {
 	    if ( verbose )
 		statusBar()->message( tr("Accelerator possibly missing in"
 					 " translation."), ErrorMS );
-	    return TRUE;
+	    return true;
 	}
     }
     if ( endingPunctuationAct->isOn() ) {
@@ -1810,7 +1810,7 @@ bool TrWindow::danger( const TQString& source, const TQString& translation,
 		statusBar()->message( tr("Translation does not end with the"
 					 " same punctuation as the source"
 					 " text."), ErrorMS );
-	    return TRUE;
+	    return true;
 	}
     }
     if ( phraseMatchesAct->isOn() ) {
@@ -1833,7 +1833,7 @@ bool TrWindow::danger( const TQString& source, const TQString& translation,
 			statusBar()->message( tr("A phrase book suggestion for"
 						 " '%1' was ignored.")
 						 .arg(*w), ErrorMS );
-		    return TRUE;
+		    return true;
 		}
 	    }
 	}
@@ -1841,7 +1841,7 @@ bool TrWindow::danger( const TQString& source, const TQString& translation,
     if ( verbose )
 	statusBar()->clear();
 
-    return FALSE;
+    return false;
 }
 
 void TrWindow::readConfig()
@@ -1855,7 +1855,7 @@ void TrWindow::readConfig()
 
     TQRect r( pos(), size() );
     recentFiles = config.readListEntry( keybase + "RecentlyOpenedFiles" );
-    if ( !config.readBoolEntry( keybase + "Geometry/MainwindowMaximized", FALSE ) ) {
+    if ( !config.readBoolEntry( keybase + "Geometry/MainwindowMaximized", false ) ) {
 	r.setX( config.readNumEntry( keybase + "Geometry/MainwindowX", r.x() ) );
 	r.setY( config.readNumEntry( keybase + "Geometry/MainwindowY", r.y() ) );
 	r.setWidth( config.readNumEntry( keybase + "Geometry/MainwindowWidth", r.width() ) );
@@ -2055,15 +2055,15 @@ void TrWindow::countStats( TQListViewItem* ci, TQListViewItem* mi, int& trW, int
 void TrWindow::doCharCounting( const TQString& text, int& trW, int& trC, int& trCS )
 {
     trCS += text.length();
-    bool inWord = FALSE;
+    bool inWord = false;
     for ( int i = 0; i < (int) text.length(); i++ ) {
 	if ( text[i].isLetterOrNumber() || text[i] == TQChar('_') ) {
 	    if ( !inWord ) {
 		trW++;
-		inWord = TRUE;
+		inWord = true;
 	    }
 	} else {
-	    inWord = FALSE;
+	    inWord = false;
 	}
 	if ( !text[i].isSpace() )
 	    trC++;

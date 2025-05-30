@@ -43,7 +43,7 @@ class PaletteEditorAdvanced : public PaletteEditorAdvancedBase
     TQ_OBJECT
 public:
     PaletteEditorAdvanced( FormWindow *fw, TQWidget * parent=0, const char * name=0,
-			   bool modal=FALSE, WFlags f=0 );
+			   bool modal=false, WFlags f=0 );
     ~PaletteEditorAdvanced();
 
     static TQPalette getPalette( bool *ok, const TQPalette &pal, BackgroundMode mode = PaletteBackground,

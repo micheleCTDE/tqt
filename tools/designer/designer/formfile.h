@@ -79,8 +79,8 @@ public:
 
     bool loadCode();
     void load();
-    bool save( bool withMsgBox = TRUE, bool ignoreModified = FALSE );
-    bool saveAs( bool ignoreModified = FALSE );
+    bool save( bool withMsgBox = true, bool ignoreModified = false );
+    bool saveAs( bool ignoreModified = false );
     bool close();
     bool closeEvent();
     bool isModified( int who = WAnyOrAll );
@@ -95,7 +95,7 @@ public:
     void functionRetTypeChanged( const TQString &fuName, const TQString &oldType, const TQString &newType );
 
     void showFormWindow();
-    SourceEditor *showEditor( bool askForUih = TRUE );
+    SourceEditor *showEditor( bool askForUih = true );
 
     static TQString createUnnamedFileName();
     TQString formName() const;
@@ -112,7 +112,7 @@ public:
     bool hasTempFileName() const { return fileNameTemp; }
     void setCodeFileState( UihState );
     int codeFileState() const;
-    bool setupUihFile( bool askForUih = TRUE );
+    bool setupUihFile( bool askForUih = true );
 
     Project *project() const { return pro; }
 

@@ -82,7 +82,7 @@ public:
     bool load( FormFile *ff, TQIODevice*, Project *defProject = 0 );
     TQString copy();
 
-    bool save( const TQString& filename, bool formCodeOnly = FALSE);
+    bool save( const TQString& filename, bool formCodeOnly = false);
     bool save( TQIODevice* );
     void paste( const TQString &cb, TQWidget *parent );
 

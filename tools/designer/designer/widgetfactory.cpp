@@ -125,9 +125,9 @@ void TQLayoutWidget::paintEvent( TQPaintEvent* )
 
 
 TQDesignerTabWidget::TQDesignerTabWidget( TQWidget *parent, const char *name )
-    : TQTabWidget( parent, name ), dropIndicator( 0 ), dragPage( 0 ), mousePressed( FALSE )
+    : TQTabWidget( parent, name ), dropIndicator( 0 ), dragPage( 0 ), mousePressed( false )
 {
-    tabBar()->setAcceptDrops( TRUE );
+    tabBar()->setAcceptDrops( true );
     tabBar()->installEventFilter( this );
 }
 
@@ -171,11 +171,11 @@ int TQDesignerTabWidget::count() const
 
 bool TQDesignerTabWidget::eventFilter( TQObject *o, TQEvent *e )
 {
-    if ( o != tabBar() ) return FALSE;
+    if ( o != tabBar() ) return false;
 
     switch ( e->type() ) {
     case TQEvent::MouseButtonPress: {
-	mousePressed = TRUE;
+	mousePressed = true;
 	TQMouseEvent *me = (TQMouseEvent*)e;
 	pressPoint = me->pos();
     }
@@ -184,7 +184,7 @@ bool TQDesignerTabWidget::eventFilter( TQObject *o, TQEvent *e )
 	TQMouseEvent *me = (TQMouseEvent*)e;
 	if ( mousePressed && ( pressPoint - me->pos()).manhattanLength() > TQApplication::startDragDistance() ) {
 	    TQTextDrag *drg = new TQTextDrag( TQString::number( (long) this ) , this );
-	    mousePressed = FALSE;
+	    mousePressed = false;
 	    dragPage = TQTabWidget::currentPage();
 	    dragLabel = TQTabWidget::tabLabel( dragPage );
 
@@ -213,7 +213,7 @@ bool TQDesignerTabWidget::eventFilter( TQObject *o, TQEvent *e )
 	    if ( text == TQString::number( (long)this ) )
 		de->accept();
 	    else
-		return FALSE;
+		return false;
 	}
 
 	int index = 0;
@@ -287,7 +287,7 @@ bool TQDesignerTabWidget::eventFilter( TQObject *o, TQEvent *e )
     default:
 	break;
     }
-    return FALSE;
+    return false;
 }
 
 
@@ -295,12 +295,12 @@ TQDesignerWidgetStack::TQDesignerWidgetStack( TQWidget *parent, const char *name
     : TQWidgetStack( parent, name )
 {
     prev = new TQToolButton( TQt::LeftArrow, this, "designer_wizardstack_button" );
-    prev->setAutoRaise( TRUE );
-    prev->setAutoRepeat( TRUE );
+    prev->setAutoRaise( true );
+    prev->setAutoRepeat( true );
     prev->setSizePolicy( TQSizePolicy( TQSizePolicy::Ignored, TQSizePolicy::Ignored ) );
     next = new TQToolButton( TQt::RightArrow, this, "designer_wizardstack_button" );
-    next->setAutoRaise( TRUE );
-    next->setAutoRepeat( TRUE );
+    next->setAutoRaise( true );
+    next->setAutoRepeat( true );
     next->setSizePolicy( TQSizePolicy( TQSizePolicy::Ignored, TQSizePolicy::Ignored ) );
     connect( prev, TQ_SIGNAL( clicked() ), this, TQ_SLOT( prevPage() ) );
     connect( next, TQ_SIGNAL( clicked() ), this, TQ_SLOT( nextPage() ) );
@@ -499,7 +499,7 @@ TQMap< int, TQStringList > *changedProperties = 0;
 void WidgetFactory::saveDefaultProperties( TQObject *w, int id )
 {
     TQMap< TQString, TQVariant> propMap;
-    TQStrList lst = w->metaObject()->propertyNames( TRUE );
+    TQStrList lst = w->metaObject()->propertyNames( true );
     for ( uint i = 0; i < lst.count(); ++i ) {
 	TQVariant var = w->property( lst.at( i ) );
 	if ( !var.isValid() && qstrcmp( "pixmap", lst.at( i ) ) == 0 )
@@ -518,7 +518,7 @@ void WidgetFactory::saveChangedProperties( TQObject *w, int id )
 }
 
 /*!  Creates a widget of the type which is registered as \a id as
-  child of \a parent. The \a name is optional. If \a init is TRUE, the
+  child of \a parent. The \a name is optional. If \a init is true, the
   widget is initialized with some defaults, else the plain widget is
   created.
 */
@@ -680,7 +680,7 @@ void WidgetFactory::deleteLayout( TQWidget *widget )
 /*!  Factory functions for creating a widget of the type \a className
   as child of \a parent with the name \a name.
 
-  If \a init is TRUE, some initial default properties are set. This
+  If \a init is true, some initial default properties are set. This
   has to be in sync with the initChangedProperties() function!
 */
 
@@ -702,9 +702,9 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 	if ( init ) {
 	    TQDesignerToolButton *tb = new TQDesignerToolButton( parent, name );
 	    if ( ::tqt_cast<TQToolBox*>(widgetOfContainer(parent))) {
-		tb->setUsesTextLabel(TRUE);
+		tb->setUsesTextLabel(true);
 		tb->setTextLabel("...");
-		tb->setAutoRaise(TRUE);
+		tb->setAutoRaise(true);
 		tb->setTextPosition(TQToolButton::BesideIcon);
 	    } else {
 		tb->setText( "..." );
@@ -792,17 +792,17 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 	if ( init ) {
 	    l->setText( TQString::fromLatin1( name ) );
 	    MetaDataBase::addEntry( l );
-	    MetaDataBase::setPropertyChanged( l, "text", TRUE );
+	    MetaDataBase::setPropertyChanged( l, "text", true );
 	}
 	return l;
     } else if ( className == "PixmapLabel" ) {
 	TQDesignerLabel *l = new TQDesignerLabel( parent, name );
 	if ( init ) {
 	    l->setPixmap( TQPixmap::fromMimeSource( "designer_qtlogo.png" ) );
-	    l->setScaledContents( TRUE );
+	    l->setScaledContents( true );
 	    MetaDataBase::addEntry( l );
-	    MetaDataBase::setPropertyChanged( l, "pixmap", TRUE );
-	    MetaDataBase::setPropertyChanged( l, "scaledContents", TRUE );
+	    MetaDataBase::setPropertyChanged( l, "pixmap", true );
+	    MetaDataBase::setPropertyChanged( l, "scaledContents", true );
 	}
 	return l;
     } else if ( className == "TQLayoutWidget" )
@@ -831,7 +831,7 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 	}
 	return ws;
     } else if ( className == "TQComboBox" ) {
-	return new TQComboBox( FALSE, parent, name );
+	return new TQComboBox( false, parent, name );
     } else if ( className == "TQWidget" ) {
 	if ( parent &&
 	     ( ::tqt_cast<FormWindow*>(parent) ||
@@ -855,12 +855,12 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 	else
 	    dia = new TQDialog( parent, name );
 	if ( parent )
-	    dia->reparent( parent, TQPoint( 0, 0 ), TRUE );
+	    dia->reparent( parent, TQPoint( 0, 0 ), true );
 	return dia;
     } else if ( className == "TQWizard" ) {
 	TQWizard *wiz = new TQDesignerWizard( parent, name );
 	if ( parent )
-	    wiz->reparent( parent, TQPoint( 0, 0 ), TRUE );
+	    wiz->reparent( parent, TQPoint( 0, 0 ), true );
 	if ( init && ::tqt_cast<FormWindow*>(parent) ) {
 	    TQDesignerWidget *dw = new TQDesignerWidget( (FormWindow*)parent, wiz, "WizardPage" );
 	    MetaDataBase::addEntry( dw );
@@ -871,8 +871,8 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
     } else if ( className == "Spacer" ) {
 	Spacer *s = new Spacer( parent, name );
 	MetaDataBase::addEntry( s );
-	MetaDataBase::setPropertyChanged( s, "orientation", TRUE );
-	MetaDataBase::setPropertyChanged( s, "sizeType", TRUE );
+	MetaDataBase::setPropertyChanged( s, "orientation", true );
+	MetaDataBase::setPropertyChanged( s, "sizeType", true );
 	if ( !r )
 	    return s;
 	if ( !r->isValid() || ( r->width() < 2 && r->height() < 2 ) )
@@ -901,7 +901,7 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 	else if ( r->width() > r->height() )
 	    s->setOrientation( TQt::Horizontal );
 	MetaDataBase::addEntry( s );
-	MetaDataBase::setPropertyChanged( s, "orientation", TRUE );
+	MetaDataBase::setPropertyChanged( s, "orientation", true );
 	return s;
     } else if ( className == "TQScrollBar" ) {
 	TQScrollBar *s = new TQScrollBar( parent, name );
@@ -912,7 +912,7 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 	else if ( r->width() > r->height() )
 	    s->setOrientation( TQt::Horizontal );
 	MetaDataBase::addEntry( s );
-	MetaDataBase::setPropertyChanged( s, "orientation", TRUE );
+	MetaDataBase::setPropertyChanged( s, "orientation", true );
 	return s;
     } else if ( className == "TQFrame" ) {
 	if ( !init )
@@ -923,9 +923,9 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
     } else if ( className == "Line" ) {
 	Line *l = new Line( parent, name );
 	MetaDataBase::addEntry( l );
-	MetaDataBase::setPropertyChanged( l, "orientation", TRUE );
-	MetaDataBase::setPropertyChanged( l, "frameShadow", TRUE );
-	MetaDataBase::setPropertyChanged( l, "frameShape", TRUE );
+	MetaDataBase::setPropertyChanged( l, "orientation", true );
+	MetaDataBase::setPropertyChanged( l, "frameShadow", true );
+	MetaDataBase::setPropertyChanged( l, "frameShape", true );
 	if ( !r )
 	    return l;
 	if ( !r->isValid() || ( r->width() < 2 && r->height() < 2 ) )
@@ -935,9 +935,9 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 	return l;
     } else if ( className == "TQMainWindow" ) {
 	TQMainWindow *mw = new TQMainWindow( parent, name, 0 );
-	mw->setDockEnabled( TQt::DockMinimized, FALSE );
+	mw->setDockEnabled( TQt::DockMinimized, false );
 	TQDesignerWidget *dw = new TQDesignerWidget( (FormWindow*)parent, mw, "central widget" );
-	mw->setDockMenuEnabled( FALSE );
+	mw->setDockMenuEnabled( false );
 	MetaDataBase::addEntry( dw );
 	mw->setCentralWidget( dw );
 	(void)mw->statusBar();
@@ -962,12 +962,12 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
     else if ( className == "TQDataBrowser" ) {
 	TQWidget *w = new TQDesignerDataBrowser( parent, name );
 	if ( parent )
-	    w->reparent( parent, TQPoint( 0, 0 ), TRUE );
+	    w->reparent( parent, TQPoint( 0, 0 ), true );
 	return w;
     } else if ( className == "TQDataView" ) {
 	TQWidget *w = new TQDesignerDataView( parent, name );
 	if ( parent )
-	    w->reparent( parent, TQPoint( 0, 0 ), TRUE );
+	    w->reparent( parent, TQPoint( 0, 0 ), true );
 	return w;
     }
 #endif
@@ -1146,40 +1146,40 @@ TQWidget* WidgetFactory::widgetOfContainer( TQWidget *w )
   Returns whether \a o is a passive interactor or not.
  */
 
-bool WidgetFactory::lastWasAPassiveInteractor = FALSE;
+bool WidgetFactory::lastWasAPassiveInteractor = false;
 TQGuardedPtr<TQObject> *WidgetFactory::lastPassiveInteractor = new TQGuardedPtr<TQObject>();
 
 bool WidgetFactory::isPassiveInteractor( TQObject* o )
 {
     if ( lastPassiveInteractor && *lastPassiveInteractor && (TQObject*)(*lastPassiveInteractor) == o )
 	return lastWasAPassiveInteractor;
-    lastWasAPassiveInteractor = FALSE;
+    lastWasAPassiveInteractor = false;
     (*lastPassiveInteractor) = o;
     if ( TQApplication::activePopupWidget() ) // if a popup is open, we have to make sure that this one is closed, else X might do funny things
-	return ( lastWasAPassiveInteractor = TRUE );
+	return ( lastWasAPassiveInteractor = true );
 
     if ( ::tqt_cast<TQTabBar*>(o) )
-	return ( lastWasAPassiveInteractor = TRUE );
+	return ( lastWasAPassiveInteractor = true );
     else if ( ::tqt_cast<TQSizeGrip*>(o) )
-	return ( lastWasAPassiveInteractor = TRUE );
+	return ( lastWasAPassiveInteractor = true );
     else if ( ::tqt_cast<TQButton*>(o) &&
 	      ( ::tqt_cast<TQTabBar*>(o->parent()) || ::tqt_cast<TQToolBox*>(o->parent()) ) )
-	return ( lastWasAPassiveInteractor = TRUE );
+	return ( lastWasAPassiveInteractor = true );
     else if ( ::tqt_cast<TQPushButton*>(o) && ::tqt_cast<TQWizard*>(o->parent()) )
-	return ( lastWasAPassiveInteractor = TRUE );
+	return ( lastWasAPassiveInteractor = true );
     else if ( ::tqt_cast<TQMenuBar*>(o) && ::tqt_cast<TQMainWindow*>(o->parent()) )
-	return ( lastWasAPassiveInteractor = TRUE );
+	return ( lastWasAPassiveInteractor = true );
 //    else if ( ::tqt_cast<TQDockWindowHandle*>(o) )
     else if ( o->inherits( "TQDockWindowHandle" ) )
-	return ( lastWasAPassiveInteractor = TRUE );
+	return ( lastWasAPassiveInteractor = true );
 //    else if ( ::tqt_cast<TQHideDock*>(o) )
     else if ( o->inherits( "TQHideDock" ) )
-	return ( lastWasAPassiveInteractor = TRUE );
+	return ( lastWasAPassiveInteractor = true );
     else if ( qstrcmp( o->name(), "designer_wizardstack_button" ) == 0 )
-	return ( lastWasAPassiveInteractor = TRUE );
+	return ( lastWasAPassiveInteractor = true );
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
     if ( !o->isWidgetType() )
-	return ( lastWasAPassiveInteractor = FALSE );
+	return ( lastWasAPassiveInteractor = false );
     WidgetInterface *iface = 0;
     TQWidget *w = (TQWidget*)o;
     while ( !iface && w && !::tqt_cast<FormWindow*>(w) ) {
@@ -1187,17 +1187,17 @@ bool WidgetFactory::isPassiveInteractor( TQObject* o )
 	w = w->parentWidget();
     }
     if ( !iface )
-	return ( lastWasAPassiveInteractor = FALSE );
+	return ( lastWasAPassiveInteractor = false );
     TQWidgetContainerInterfacePrivate *iface2 = 0;
     iface->queryInterface( IID_QWidgetContainer, (TQUnknownInterface**)&iface2 );
     if ( !iface2 )
-	return ( lastWasAPassiveInteractor = FALSE );
+	return ( lastWasAPassiveInteractor = false );
     TQWidget *fw = MainWindow::self->isAFormWindowChild( (TQWidget*)o );
     if ( !fw )
-	return ( lastWasAPassiveInteractor = FALSE );
+	return ( lastWasAPassiveInteractor = false );
     TQWidget *dw = ( (FormWindow*)fw )->designerWidget( (TQWidget*)o );
     if ( !dw )
-	return ( lastWasAPassiveInteractor = FALSE );
+	return ( lastWasAPassiveInteractor = false );
     lastWasAPassiveInteractor = iface2->isPassiveInteractor( dw->className(), (TQWidget*)o );
     iface2->release();
     iface->release();
@@ -1299,50 +1299,50 @@ void WidgetFactory::initChangedProperties( TQObject *o )
     if ( MainWindow::self && MainWindow::self->currProject() &&
 	 MainWindow::self->currProject()->fakeFormFileFor( o ) )
 	return;
-    MetaDataBase::setPropertyChanged( o, "name", TRUE );
+    MetaDataBase::setPropertyChanged( o, "name", true );
     if ( !::tqt_cast<TQDesignerToolBar*>(o) && !::tqt_cast<MenuBarEditor*>(o) )
-	MetaDataBase::setPropertyChanged( o, "geometry", TRUE );
+	MetaDataBase::setPropertyChanged( o, "geometry", true );
 
     if ( ::tqt_cast<TQPushButton*>(o) ||
 	 ::tqt_cast<TQRadioButton*>(o) ||
 	 ::tqt_cast<TQCheckBox*>(o) ||
 	 ::tqt_cast<TQToolButton*>(o) ) {
 	if (::tqt_cast<TQToolButton*>(o) && ::tqt_cast<TQToolBox*>(widgetOfContainer((TQWidget*)o->parent()))) {
-	    MetaDataBase::setPropertyChanged( o, "usesTextLabel", TRUE );
-	    MetaDataBase::setPropertyChanged( o, "textLabel", TRUE );
-	    MetaDataBase::setPropertyChanged( o, "autoRaise", TRUE );
-	    MetaDataBase::setPropertyChanged( o, "textPosition", TRUE );
+	    MetaDataBase::setPropertyChanged( o, "usesTextLabel", true );
+	    MetaDataBase::setPropertyChanged( o, "textLabel", true );
+	    MetaDataBase::setPropertyChanged( o, "autoRaise", true );
+	    MetaDataBase::setPropertyChanged( o, "textPosition", true );
 	} else {
-	    MetaDataBase::setPropertyChanged( o, "text", TRUE );
+	    MetaDataBase::setPropertyChanged( o, "text", true );
 	}
     }
     else if ( ::tqt_cast<TQGroupBox*>(o) )
-	MetaDataBase::setPropertyChanged( o, "title", TRUE );
+	MetaDataBase::setPropertyChanged( o, "title", true );
     else if ( o->isA( "TQFrame" ) ) {
-	MetaDataBase::setPropertyChanged( o, "frameShadow", TRUE );
-	MetaDataBase::setPropertyChanged( o, "frameShape", TRUE );
+	MetaDataBase::setPropertyChanged( o, "frameShadow", true );
+	MetaDataBase::setPropertyChanged( o, "frameShape", true );
     } else if ( ::tqt_cast<TQTabWidget*>(o) || ::tqt_cast<TQWizard*>(o) ) {
-	MetaDataBase::setPropertyChanged( o, "pageTitle", TRUE );
-	MetaDataBase::setPropertyChanged( o, "pageName", TRUE );
-	MetaDataBase::setPropertyChanged( o, "currentPage", TRUE );
+	MetaDataBase::setPropertyChanged( o, "pageTitle", true );
+	MetaDataBase::setPropertyChanged( o, "pageName", true );
+	MetaDataBase::setPropertyChanged( o, "currentPage", true );
     } else if ( ::tqt_cast<TQWidgetStack*>(o) ) {
-	MetaDataBase::setPropertyChanged( o, "currentPage", TRUE );
-	MetaDataBase::setPropertyChanged( o, "pageName", TRUE );
+	MetaDataBase::setPropertyChanged( o, "currentPage", true );
+	MetaDataBase::setPropertyChanged( o, "pageName", true );
     } else if ( ::tqt_cast<TQToolBox*>(o) ) {
-	MetaDataBase::setPropertyChanged( o, "currentIndex", TRUE );
-	MetaDataBase::setPropertyChanged( o, "itemName", TRUE );
-	MetaDataBase::setPropertyChanged( o, "itemLabel", TRUE );
-	MetaDataBase::setPropertyChanged( o, "itemIconSet", TRUE );
-	MetaDataBase::setPropertyChanged( o, "itemToolTip", TRUE );
-	MetaDataBase::setPropertyChanged( o, "itemBackgroundMode", TRUE );
+	MetaDataBase::setPropertyChanged( o, "currentIndex", true );
+	MetaDataBase::setPropertyChanged( o, "itemName", true );
+	MetaDataBase::setPropertyChanged( o, "itemLabel", true );
+	MetaDataBase::setPropertyChanged( o, "itemIconSet", true );
+	MetaDataBase::setPropertyChanged( o, "itemToolTip", true );
+	MetaDataBase::setPropertyChanged( o, "itemBackgroundMode", true );
 #ifndef TQT_NO_TABLE
     } else if ( ::tqt_cast<TQTable*>(o) ) {
 #  ifndef TQT_NO_SQL
         if (!::tqt_cast<TQDataTable*>(o) )
 #  endif
         {
-            MetaDataBase::setPropertyChanged( o, "numRows", TRUE );
-            MetaDataBase::setPropertyChanged( o, "numCols", TRUE );
+            MetaDataBase::setPropertyChanged( o, "numRows", true );
+            MetaDataBase::setPropertyChanged( o, "numCols", true );
             TQTable *t = (TQTable*)o;
             for ( int i = 0; i < 3; ++i ) {
                 t->horizontalHeader()->setLabel( i, TQString::number( i + 1 ) );
@@ -1351,13 +1351,13 @@ void WidgetFactory::initChangedProperties( TQObject *o )
         }
 #endif
     } else if ( ::tqt_cast<TQSplitter*>(o)  ) {
-	MetaDataBase::setPropertyChanged( o, "orientation", TRUE );
+	MetaDataBase::setPropertyChanged( o, "orientation", true );
     } else if ( ::tqt_cast<TQDesignerToolBar*>(o)  ) {
-	MetaDataBase::setPropertyChanged( o, "label", TRUE );
+	MetaDataBase::setPropertyChanged( o, "label", true );
     } else if ( ::tqt_cast<MenuBarEditor*>(o)  ) {
-	MetaDataBase::setPropertyChanged( o, "itemName", TRUE );
-	MetaDataBase::setPropertyChanged( o, "itemNumber", TRUE );
-	MetaDataBase::setPropertyChanged( o, "itemText", TRUE );
+	MetaDataBase::setPropertyChanged( o, "itemName", true );
+	MetaDataBase::setPropertyChanged( o, "itemNumber", true );
+	MetaDataBase::setPropertyChanged( o, "itemText", true );
     }
 }
 
@@ -1366,19 +1366,19 @@ bool WidgetFactory::hasSpecialEditor( int id, TQObject *editorWidget )
     TQString className = WidgetDatabase::className( id );
 
     if ( className.contains( "ListBox" ) )
-	return TRUE;
+	return true;
     if ( className.contains( "ComboBox" ) )
-	return TRUE;
+	return true;
     if ( className.contains( "ListView" ) )
-	return TRUE;
+	return true;
     if ( className.contains( "IconView" ) )
-	return TRUE;
+	return true;
     if ( className == "TQTextEdit" || className == "TQMultiLineEdit" )
-	return TRUE;
+	return true;
     if ( ::tqt_cast<TQTable*>(editorWidget) != 0 )
-	return TRUE;
+	return true;
 
-    return FALSE;
+    return false;
 }
 
 bool WidgetFactory::hasItems( int id, TQObject *editorWidget )
@@ -1388,9 +1388,9 @@ bool WidgetFactory::hasItems( int id, TQObject *editorWidget )
     if ( className.contains( "ListBox" ) || className.contains( "ListView" ) ||
 	 className.contains( "IconView" )  || className.contains( "ComboBox" ) ||
 	 ::tqt_cast<TQTable*>(editorWidget) != 0 )
-	return TRUE;
+	return true;
 
-    return FALSE;
+    return false;
 }
 
 void WidgetFactory::editWidget( int id, TQWidget *parent, TQWidget *editWidget, FormWindow *fw )
@@ -1442,7 +1442,7 @@ void WidgetFactory::editWidget( int id, TQWidget *parent, TQWidget *editWidget, 
     }
 
     if ( className == "TQMultiLineEdit" || className == "TQTextEdit" ) {
-	MultiLineEditor *e = new MultiLineEditor( FALSE, TRUE, parent, editWidget, fw );
+	MultiLineEditor *e = new MultiLineEditor( false, true, parent, editWidget, fw );
 	e->exec();
 	delete e;
 	return;
@@ -1460,7 +1460,7 @@ void WidgetFactory::editWidget( int id, TQWidget *parent, TQWidget *editWidget, 
 bool WidgetFactory::canResetProperty( TQObject *w, const TQString &propName )
 {
     if ( propName == "name" || propName == "geometry" )
-	return FALSE;
+	return false;
     TQStringList l = *changedProperties->find( WidgetDatabase::idFromClassName( WidgetFactory::classNameOf( w ) ) );
     return l.findIndex( propName ) == -1;
 }
@@ -1468,9 +1468,9 @@ bool WidgetFactory::canResetProperty( TQObject *w, const TQString &propName )
 bool WidgetFactory::resetProperty( TQObject *w, const TQString &propName )
 {
     const TQMetaProperty *p = w->metaObject()->property( w->metaObject()->
-							findProperty( propName, TRUE ), TRUE );
+							findProperty( propName, true ), true );
     if (!p )
-	return FALSE;
+	return false;
     return p->reset( w );
 }
 
@@ -1495,7 +1495,7 @@ TQVariant WidgetFactory::defaultValue( TQObject *w, const TQString &propName )
 TQString WidgetFactory::defaultCurrentItem( TQObject *w, const TQString &propName )
 {
     const TQMetaProperty *p = w->metaObject()->
-			     property( w->metaObject()->findProperty( propName, TRUE ), TRUE );
+			     property( w->metaObject()->findProperty( propName, true ), true );
     if ( !p ) {
 	int v = defaultValue( w, "alignment" ).toInt();
 	if ( propName == "hAlign" ) {
@@ -1534,8 +1534,8 @@ TQWidget *WidgetFactory::createCustomWidget( TQWidget *parent, const char *name,
 
 TQVariant WidgetFactory::property( TQObject *w, const char *name )
 {
-    int id = w->metaObject()->findProperty( name, TRUE );
-    const TQMetaProperty* p = w->metaObject()->property( id, TRUE );
+    int id = w->metaObject()->findProperty( name, true );
+    const TQMetaProperty* p = w->metaObject()->property( id, true );
     if ( !p || !p->isValid() )
 	return MetaDataBase::fakeProperty( w, name );
     return w->property( name );
@@ -1547,7 +1547,7 @@ void TQDesignerLabel::updateBuddy()
     if ( myBuddy.isEmpty() )
 	return;
 
-    TQObjectList *l = topLevelWidget()->queryList( "TQWidget", myBuddy, FALSE, TRUE );
+    TQObjectList *l = topLevelWidget()->queryList( "TQWidget", myBuddy, false, true );
     if ( !l || !l->first() ) {
 	delete l;
 	return;

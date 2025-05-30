@@ -170,10 +170,10 @@ TQString LanguageInterfaceImpl::createEmptyFunction()
 bool LanguageInterfaceImpl::supports( Support s ) const
 {
     if ( s == ReturnType )
-	return TRUE;
+	return true;
     if ( s == ConnectionsToCustomSlots )
-	return TRUE;
-    return FALSE;
+	return true;
+    return false;
 }
 
 TQStringList LanguageInterfaceImpl::fileFilterList() const
@@ -243,7 +243,7 @@ void LanguageInterfaceImpl::preferedExtensions( TQMap<TQString, TQString> &exten
 TQStrList LanguageInterfaceImpl::signalNames( TQObject *obj ) const
 {
     TQStrList sigs;
-    sigs = obj->metaObject()->signalNames( TRUE );
+    sigs = obj->metaObject()->signalNames( true );
     sigs.remove( "destroyed()" );
     return sigs;
 }

@@ -105,7 +105,7 @@ not.
 
 <p> <pre>        bool  gameOver() const { return gameEnded; }
 </pre>
-<p> This function returns TRUE if the game is over or FALSE if a game
+<p> This function returns true if the game is over or false if a game
 is going on.
 <p> <pre>        void  setGameOver();
         void  restartGame();
@@ -118,13 +118,13 @@ shoot() slot makes sense. We'll use it below to enable/disable the
 Shoot button.
 <p> <pre>        bool gameEnded;
 </pre>
-<p> This private variable contains the game state. TRUE means that the
-game is over, and FALSE means that a game is going on.
+<p> This private variable contains the game state. true means that the
+game is over, and false means that a game is going on.
 <p> <h3> <a href="t13-cannon-cpp.html">t13/cannon.cpp</a>
 </h3>
 <a name="1-4"></a><p> 
 
-<p> <pre>        gameEnded = FALSE;
+<p> <pre>        gameEnded = false;
 </pre>
 <p> This line has been added to the constructor. Initially, the game is not
 over (luckily for the player :-).
@@ -136,7 +136,7 @@ over (luckily for the player :-).
         shoot_ang = ang;
         shoot_f = f;
     <a name="x2407"></a>    autoShootTimer-&gt;<a href="tqtimer.html#start">start</a>( 50 );
-        emit canShoot( FALSE );
+        emit canShoot( false );
     }
 </pre>
 <p> We added a new isShooting() function, so shoot() uses it instead of
@@ -148,7 +148,7 @@ cannot shoot now.
             return;
         if ( isShooting() )
             autoShootTimer-&gt;<a href="tqtimer.html#stop">stop</a>();
-        gameEnded = TRUE;
+        gameEnded = true;
         <a href="tqwidget.html#repaint">repaint</a>();
     }
 </pre>
@@ -165,14 +165,14 @@ widget.
     {
         if ( isShooting() )
     <a name="x2408"></a>        autoShootTimer-&gt;<a href="tqtimer.html#stop">stop</a>();
-        gameEnded = FALSE;
+        gameEnded = false;
         <a href="tqwidget.html#repaint">repaint</a>();
-        emit canShoot( TRUE );
+        emit canShoot( true );
     }
 </pre>
 <p> This slot starts a new game. If a shot is in the air, we stop shooting.
 We then reset the <tt>gameEnded</tt> variable and repaint the widget.
-<p> moveShot() too emits the new canShoot(TRUE) signal at the same time as
+<p> moveShot() too emits the new canShoot(true) signal at the same time as
 either hit() or miss().
 <p> Modifications in CannonField::paintEvent():
 <p> <pre>    void CannonField::<a href="tqwidget.html#paintEvent">paintEvent</a>( <a href="tqpaintevent.html">TQPaintEvent</a> *e )
@@ -187,7 +187,7 @@ either hit() or miss().
         }
 </pre>
 <p> The paint event has been enhanced to display the text "Game Over" if
-the game is over, i.e.,  <tt>gameEnded</tt> is TRUE. We don't bother to
+the game is over, i.e.,  <tt>gameEnded</tt> is true. We don't bother to
 check the update rectangle here because speed is not critical when
 the game is over.
 <p> To draw the text we first set a black pen; the pen color is used

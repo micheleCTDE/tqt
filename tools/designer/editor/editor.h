@@ -73,8 +73,8 @@ public:
     void clearStepSelection();
     void clearSelections();
 
-    virtual bool supportsErrors() const { return TRUE; }
-    virtual bool supportsBreakPoints() const { return TRUE; }
+    virtual bool supportsErrors() const { return true; }
+    virtual bool supportsBreakPoints() const { return true; }
     virtual void makeFunctionVisible( TQTextParagraph * ) {}
 
     void drawCursor( bool b ) { TQTextEdit::drawCursor( b ); }

@@ -457,7 +457,7 @@ exlusive behaviour is achieved by the setExclusive() call.
 Each action in the group is created in the same way as other actions,
 except that the action's parent is the group rather than the form.
 Because our chart type actions have an on/off state we call
-setToggleAction(TRUE) for each of them. Note that we do not connect
+setToggleAction(true) for each of them. Note that we do not connect
 the actions; instead, later on, we will connect the group to a slot
 that will cause the canvas to redraw. 
 
@@ -567,7 +567,7 @@ already have a unique color (which they can change of course).
 \section2 okToClear()
 
 \skipto ::okToClear()
-\printuntil return TRUE;
+\printuntil return true;
 \printline
 
 The okToClear() function is used to prompt the user to save their
@@ -999,7 +999,7 @@ draw the chart and mark it as unchanged.
 \printline
 \printline
 \skipto TQFile
-\printuntil FALSE
+\printuntil false
 \printline
 
 Saving data is equally easy. We open the file and create a text

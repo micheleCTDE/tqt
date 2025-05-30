@@ -24,7 +24,7 @@ class CreditFormBase : public TQDialog
     TQ_OBJECT
 
 public:
-    CreditFormBase( TQWidget* parent = 0, const char* name = 0, bool modal = FALSE, WFlags fl = 0 );
+    CreditFormBase( TQWidget* parent = 0, const char* name = 0, bool modal = false, WFlags fl = 0 );
     ~CreditFormBase();
 
     TQButtonGroup* creditButtonGroup;

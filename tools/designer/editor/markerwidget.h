@@ -58,7 +58,7 @@ signals:
     void showMessage( const TQString &msg );
 
 public slots:
-    void doRepaint() { repaint( FALSE ); }
+    void doRepaint() { repaint( false ); }
 
 protected:
     void paintEvent( TQPaintEvent *e );

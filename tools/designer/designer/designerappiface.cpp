@@ -596,7 +596,7 @@ void DesignerFormWindowImpl::insertWidget( TQWidget * )
 TQWidget *DesignerFormWindowImpl::create( const char *className, TQWidget *parent, const char *name )
 {
     TQWidget *w = WidgetFactory::create( WidgetDatabase::idFromClassName( className ), parent, name );
-    formWindow->insertWidget( w, TRUE );
+    formWindow->insertWidget( w, true );
     formWindow->killAccels( formWindow->mainContainer() );
     return w;
 }
@@ -685,7 +685,7 @@ void DesignerFormWindowImpl::breakLayout()
 
 void DesignerFormWindowImpl::selectWidget( TQWidget * w )
 {
-    formWindow->selectWidget( w, TRUE );
+    formWindow->selectWidget( w, true );
 }
 
 void DesignerFormWindowImpl::selectAll()
@@ -699,7 +699,7 @@ void DesignerFormWindowImpl::clearSelection()
 
 bool DesignerFormWindowImpl::isWidgetSelected( TQWidget * ) const
 {
-    return FALSE;
+    return false;
 }
 
 TQWidgetList DesignerFormWindowImpl::selectedWidgets() const
@@ -747,12 +747,12 @@ void DesignerFormWindowImpl::addAction( TQAction *a )
 	return;
     formWindow->actionList().append( a );
     MetaDataBase::addEntry( a );
-    setPropertyChanged( a, "name", TRUE );
-    setPropertyChanged( a, "text", TRUE );
-    setPropertyChanged( a, "menuText", TRUE );
-    setPropertyChanged( a, "accel", TRUE );
+    setPropertyChanged( a, "name", true );
+    setPropertyChanged( a, "text", true );
+    setPropertyChanged( a, "menuText", true );
+    setPropertyChanged( a, "accel", true );
     if ( !a->iconSet().isNull() && !a->iconSet().pixmap().isNull() )
-	setPropertyChanged( a, "iconSet", TRUE );
+	setPropertyChanged( a, "iconSet", true );
 }
 
 void DesignerFormWindowImpl::removeAction( TQAction *a )
@@ -781,8 +781,8 @@ void DesignerFormWindowImpl::addFunction( const TQCString &function, const TQStr
 
 void DesignerFormWindowImpl::setProperty( TQObject *o, const char *property, const TQVariant &value )
 {
-    int id = o->metaObject()->findProperty( property, TRUE );
-    const TQMetaProperty* p = o->metaObject()->property( id, TRUE );
+    int id = o->metaObject()->findProperty( property, true );
+    const TQMetaProperty* p = o->metaObject()->property( id, true );
     if ( p && p->isValid() )
 	o->setProperty( property, value );
     else
@@ -791,8 +791,8 @@ void DesignerFormWindowImpl::setProperty( TQObject *o, const char *property, con
 
 TQVariant DesignerFormWindowImpl::property( TQObject *o, const char *prop ) const
 {
-    int id = o->metaObject()->findProperty( prop, TRUE );
-    const TQMetaProperty* p = o->metaObject()->property( id, TRUE );
+    int id = o->metaObject()->findProperty( prop, true );
+    const TQMetaProperty* p = o->metaObject()->property( id, true );
     if ( p && p->isValid() )
 	return o->property( prop );
     return MetaDataBase::fakeProperty( o, prop );
@@ -974,7 +974,7 @@ void DesignerFormWindowImpl::addMenu( const TQString &text, const TQString &name
     TQMainWindow *mw = (TQMainWindow*)formWindow->mainContainer();
     PopupMenuEditor *popup = new PopupMenuEditor( formWindow, mw );
     TQString n = name;
-    formWindow->unify( popup, n, TRUE );
+    formWindow->unify( popup, n, true );
     popup->setName( n );
     MenuBarEditor *mb = (MenuBarEditor *)mw->child( 0, "MenuBarEditor" );
     if ( !mb ) {
@@ -1020,7 +1020,7 @@ void DesignerFormWindowImpl::addToolBar( const TQString &text, const TQString &n
     TQMainWindow *mw = (TQMainWindow*)formWindow->mainContainer();
     TQToolBar *tb = new TQDesignerToolBar( mw );
     TQString n = name;
-    formWindow->unify( tb, n, TRUE );
+    formWindow->unify( tb, n, true );
     tb->setName( n );
     mw->addToolBar( tb, text );
 }
@@ -1086,7 +1086,7 @@ void DesignerOutputDockImpl::appendError( const TQString &s, int l )
     ls << s;
     TQValueList<uint> ll;
     ll << l;
-    outWin->setErrorMessages( ls, ll, FALSE, TQStringList(), TQObjectList() );
+    outWin->setErrorMessages( ls, ll, false, TQStringList(), TQObjectList() );
 }
 
 void DesignerOutputDockImpl::clearError()

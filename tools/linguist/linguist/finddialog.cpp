@@ -57,7 +57,7 @@ FindDialog::FindDialog( bool replace, TQWidget *parent, const char *name,
     TQLabel *replaceWith = 0;
     TQPushButton *findNxt = new TQPushButton( tr("&Find Next"), this,
 					    "find next" );
-    findNxt->setDefault( TRUE );
+    findNxt->setDefault( true );
     connect( findNxt, TQ_SIGNAL(clicked()), this, TQ_SLOT(emitFindNext()) );
     TQPushButton *cancel = new TQPushButton( tr("Cancel"), this, "cancel find" );
     connect( cancel, TQ_SIGNAL(clicked()), this, TQ_SLOT(reject()) );
@@ -66,7 +66,7 @@ FindDialog::FindDialog( bool replace, TQWidget *parent, const char *name,
     bl->addWidget( findNxt );
 
     matchCase = new TQCheckBox( tr("&Match case"), this, "find match case" );
-    matchCase->setChecked( FALSE );
+    matchCase->setChecked( false );
 
     if ( replace ) {
 	TQWhatsThis::add( this, tr("This window allows you to search and replace"
@@ -109,12 +109,12 @@ FindDialog::FindDialog( bool replace, TQWidget *parent, const char *name,
 
 	sourceText = new TQCheckBox( tr("&Source texts"), this,
 				    "find in source texts" );
-	sourceText->setChecked( TRUE );
+	sourceText->setChecked( true );
 	translations = new TQCheckBox( tr("&Translations"), this,
 				      "find in translations" );
-	translations->setChecked( TRUE );
+	translations->setChecked( true );
 	comments = new TQCheckBox( tr("&Comments"), this, "find in comments" );
-	comments->setChecked( TRUE );
+	comments->setChecked( true );
 
 	TQWhatsThis::add( sourceText, tr("Source texts are searched when"
 					" checked.") );
@@ -174,10 +174,10 @@ void FindDialog::emitFindNext()
 
 void FindDialog::emitReplace()
 {
-    emit replace( led->text(), red->text(), matchCase->isChecked(), FALSE );
+    emit replace( led->text(), red->text(), matchCase->isChecked(), false );
 }
 
 void FindDialog::emitReplaceAll()
 {
-    emit replace( led->text(), red->text(), matchCase->isChecked(), TRUE );
+    emit replace( led->text(), red->text(), matchCase->isChecked(), true );
 }

@@ -55,8 +55,8 @@ ActionEditor::ActionEditor( TQWidget* parent,  const char* name, WFlags fl )
     explicitlyClosed(false)
 {
     listActions->addColumn( tr( "Actions" ) );
-    setEnabled( FALSE );
-    buttonConnect->setEnabled( FALSE );
+    setEnabled( false );
+    buttonConnect->setEnabled( false );
 
     TQPopupMenu *popup = new TQPopupMenu( this );
     popup->insertItem( tr( "New &Action" ), this, TQ_SLOT( newAction() ) );
@@ -106,21 +106,21 @@ void ActionEditor::setCurrentAction( TQAction *a )
 
 TQAction *ActionEditor::newActionEx()
 {
-    ActionItem *i = new ActionItem( listActions, (bool)FALSE );
+    ActionItem *i = new ActionItem( listActions, (bool)false );
     TQAction *a = i->action();
     TQObject::connect( a, TQ_SIGNAL( destroyed( TQObject * ) ),
 		      this, TQ_SLOT( removeConnections( TQObject* ) ) );
     MetaDataBase::addEntry( i->action() );
     TQString n = "Action";
-    formWindow->unify( i->action(), n, TRUE );
+    formWindow->unify( i->action(), n, true );
     i->setText( 0, n );
     i->action()->setName( n );
     i->action()->setText( i->action()->name() );
-    MetaDataBase::setPropertyChanged( i->action(), "text", TRUE );
-    MetaDataBase::setPropertyChanged( i->action(), "name", TRUE );
+    MetaDataBase::setPropertyChanged( i->action(), "text", true );
+    MetaDataBase::setPropertyChanged( i->action(), "name", true );
     formWindow->actionList().append( i->action() );
     if ( formWindow->formFile() )
-	formWindow->formFile()->setModified( TRUE );
+	formWindow->formFile()->setModified( true );
     return i->action();
 }
 
@@ -146,7 +146,7 @@ void ActionEditor::deleteAction()
     if ( formWindow ) {
 	formWindow->setActiveObject( formWindow->mainContainer() );
 	if ( formWindow->formFile() )
-	    formWindow->formFile()->setModified( TRUE );
+	    formWindow->formFile()->setModified( true );
     }
 }
 
@@ -162,28 +162,28 @@ void ActionEditor::newAction()
     if ( actionParent )
 	i = new ActionItem( actionParent );
     else
-	i = new ActionItem( listActions, (bool)FALSE );
+	i = new ActionItem( listActions, (bool)false );
     TQAction *a = i->action();
     TQObject::connect( a, TQ_SIGNAL( destroyed( TQObject * ) ),
 		      this, TQ_SLOT( removeConnections( TQObject* ) ) );
     MetaDataBase::addEntry( i->action() );
     TQString n = "Action";
-    formWindow->unify( i->action(), n, TRUE );
+    formWindow->unify( i->action(), n, true );
     i->setText( 0, n );
     i->action()->setName( n );
     i->action()->setText( i->action()->name() );
     if ( actionParent && actionParent->actionGroup() &&
 	 actionParent->actionGroup()->usesDropDown() ) {
-	i->action()->setToggleAction( TRUE );
-	MetaDataBase::setPropertyChanged( i->action(), "toggleAction", TRUE );
+	i->action()->setToggleAction( true );
+	MetaDataBase::setPropertyChanged( i->action(), "toggleAction", true );
     }
-    MetaDataBase::setPropertyChanged( i->action(), "text", TRUE );
-    MetaDataBase::setPropertyChanged( i->action(), "name", TRUE );
+    MetaDataBase::setPropertyChanged( i->action(), "text", true );
+    MetaDataBase::setPropertyChanged( i->action(), "name", true );
     listActions->setCurrentItem( i );
     if ( !actionParent )
 	formWindow->actionList().append( i->action() );
     if ( formWindow->formFile() )
-	formWindow->formFile()->setModified( TRUE );
+	formWindow->formFile()->setModified( true );
 }
 
 void ActionEditor::newActionGroup()
@@ -196,33 +196,33 @@ void ActionEditor::newActionGroup()
 
     ActionItem *i = 0;
     if ( actionParent )
-	i = new ActionItem( actionParent, TRUE );
+	i = new ActionItem( actionParent, true );
     else
-	i = new ActionItem( listActions, TRUE );
+	i = new ActionItem( listActions, true );
     TQAction *ag = i->actionGroup();
     TQObject::connect( ag, TQ_SIGNAL( destroyed( TQObject * ) ),
 		      this, TQ_SLOT( removeConnections( TQObject* ) ) );
     MetaDataBase::addEntry( i->actionGroup() );
-    MetaDataBase::setPropertyChanged( i->actionGroup(), "usesDropDown", TRUE );
+    MetaDataBase::setPropertyChanged( i->actionGroup(), "usesDropDown", true );
     TQString n = "ActionGroup";
-    formWindow->unify( i->action(), n, TRUE );
+    formWindow->unify( i->action(), n, true );
     i->setText( 0, n );
     i->actionGroup()->setName( n );
     i->actionGroup()->setText( i->actionGroup()->name() );
-    MetaDataBase::setPropertyChanged( i->actionGroup(), "text", TRUE );
-    MetaDataBase::setPropertyChanged( i->actionGroup(), "name", TRUE );
+    MetaDataBase::setPropertyChanged( i->actionGroup(), "text", true );
+    MetaDataBase::setPropertyChanged( i->actionGroup(), "name", true );
     listActions->setCurrentItem( i );
-    i->setOpen( TRUE );
+    i->setOpen( true );
     if ( !actionParent )
 	formWindow->actionList().append( i->actionGroup() );
     if ( formWindow->formFile() )
-	formWindow->formFile()->setModified( TRUE );
+	formWindow->formFile()->setModified( true );
 }
 
 void ActionEditor::newDropDownActionGroup()
 {
     newActionGroup();
-    ( (ActionItem*)listActions->currentItem() )->actionGroup()->setUsesDropDown( TRUE );
+    ( (ActionItem*)listActions->currentItem() )->actionGroup()->setUsesDropDown( true );
 }
 
 void ActionEditor::setFormWindow( FormWindow *fw )
@@ -231,9 +231,9 @@ void ActionEditor::setFormWindow( FormWindow *fw )
     formWindow = fw;
     if ( !formWindow ||
 	 !::tqt_cast<TQMainWindow*>(formWindow->mainContainer()) ) {
-	setEnabled( FALSE );
+	setEnabled( false );
     } else {
-	setEnabled( TRUE );
+	setEnabled( true );
 	for ( TQAction *a = formWindow->actionList().first(); a; a = formWindow->actionList().next() ) {
 	    ActionItem *i = 0;
 	    if ( ::tqt_cast<TQAction*>(a->parent()) )
@@ -252,7 +252,7 @@ void ActionEditor::setFormWindow( FormWindow *fw )
 	}
 	if ( listActions->firstChild() ) {
 	    listActions->setCurrentItem( listActions->firstChild() );
-	    listActions->setSelected( listActions->firstChild(), TRUE );
+	    listActions->setSelected( listActions->firstChild(), true );
 	}
     }
 }
@@ -269,7 +269,7 @@ void ActionEditor::insertChildActions( ActionItem *i )
 	    continue;
 	TQAction *a = (TQAction*)o;
 	ActionItem *i2 = new ActionItem( (TQListViewItem*)i, a );
-	i->setOpen( TRUE );
+	i->setOpen( true );
 	i2->setText( 0, a->name() );
 	i2->setPixmap( 0, a->iconSet().pixmap() );
 	// make sure we don't duplicate the connection

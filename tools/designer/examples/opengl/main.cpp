@@ -279,7 +279,7 @@ TQString OpenGLWidgetInterface::whatsThis( const TQString &description ) const
 
 bool OpenGLWidgetInterface::isContainer( const TQString& ) const
 {
-    return FALSE;
+    return false;
 }
 
 TQRESULT OpenGLWidgetInterface::queryInterface( const TQUuid& uuid, TQUnknownInterface **iface )

@@ -38,7 +38,7 @@
 class TQTimer;
 
 TimeStamp::TimeStamp( TQObject *parent, const TQString &f )
-    : TQObject( parent ), filename( f ), autoCheck( FALSE )
+    : TQObject( parent ), filename( f ), autoCheck( false )
 {
     timer = new TQTimer( this );
     connect( timer, TQ_SIGNAL( timeout() ), this, TQ_SLOT( autoCheckTimeStamp() ) );
@@ -77,7 +77,7 @@ bool TimeStamp::isUpToDate() const
 {
     TQFile f( filename );
     if ( !f.exists() )
-	return TRUE;
+	return true;
     return lastTimeStamp == TQFileInfo( f ).lastModified();
 }
 

@@ -64,11 +64,11 @@ public:
 #ifndef TQT_NO_SQL
 	conn( 0 ),
 #endif
-	project( p ), loaded( FALSE ), iface( 0 ) {}
+	project( p ), loaded( false ), iface( 0 ) {}
     ~DatabaseConnection();
 
     bool refreshCatalog();
-    bool open( bool suppressDialog = TRUE );
+    bool open( bool suppressDialog = true );
     void close();
     DesignerDatabase *iFace();
 
@@ -122,12 +122,12 @@ class Project : public TQObject
 
 public:
     Project( const TQString &fn, const TQString &pName = TQString::null,
-	     TQPluginManager<ProjectSettingsInterface> *pm = 0, bool isDummy = FALSE,
+	     TQPluginManager<ProjectSettingsInterface> *pm = 0, bool isDummy = false,
 	     const TQString &l = "C++" );
     ~Project();
 
-    void setFileName( const TQString &fn, bool doClear = TRUE );
-    TQString fileName( bool singlePro = FALSE ) const;
+    void setFileName( const TQString &fn, bool doClear = true );
+    TQString fileName( bool singlePro = false ) const;
     TQString projectName() const;
 
     void setDatabaseDescription( const TQString &db );
@@ -142,13 +142,13 @@ public:
 
     bool isValid() const;
 
-    // returns TRUE if this project is the <No Project> project
+    // returns true if this project is the <No Project> project
     bool isDummy() const;
 
     TQString makeAbsolute( const TQString &f );
     TQString makeRelative( const TQString &f );
 
-    void save( bool onlyProjectFile = FALSE );
+    void save( bool onlyProjectFile = false );
 
 #ifndef TQT_NO_SQL
     TQPtrList<DatabaseConnection> databaseConnections() const;
@@ -163,10 +163,10 @@ public:
     void saveConnections();
     void loadConnections();
 
-    bool openDatabase( const TQString &connection, bool suppressDialog = TRUE );
+    bool openDatabase( const TQString &connection, bool suppressDialog = true );
     void closeDatabase( const TQString &connection );
 
-    TQObjectList *formList( bool resolveFakeObjects = FALSE ) const;
+    TQObjectList *formList( bool resolveFakeObjects = false ) const;
 
     DesignerProject *iFace();
 

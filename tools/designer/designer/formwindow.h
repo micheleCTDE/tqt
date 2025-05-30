@@ -110,12 +110,12 @@ public:
 
     virtual void breakLayout( TQWidget *w );
 
-    virtual void selectWidget( TQObject *w, bool select = TRUE );
+    virtual void selectWidget( TQObject *w, bool select = true );
     virtual void selectAll();
     virtual void updateSelection( TQWidget *w );
     virtual void raiseSelection( TQWidget *w );
     virtual void repaintSelection( TQWidget *w );
-    virtual void clearSelection( bool changePropertyDisplay = TRUE );
+    virtual void clearSelection( bool changePropertyDisplay = true );
     virtual void selectWidgets();
     bool isWidgetSelected( TQObject *w );
     virtual void updateChildSelections( TQWidget *w );
@@ -149,7 +149,7 @@ public:
     virtual MainWindow *mainWindow() const { return mainwindow; }
 
     bool checkCustomWidgets();
-    virtual void insertWidget( TQWidget *w, bool checkName = FALSE );
+    virtual void insertWidget( TQWidget *w, bool checkName = false );
     virtual void removeWidget( TQWidget *w );
     virtual void deleteWidgets();
     virtual void editAdjustSize();
@@ -184,7 +184,7 @@ public:
     bool savePixmapInProject() const;
     void setSavePixmapInProject( bool b );
 
-    void setToolFixed() { toolFixed = TRUE; }
+    void setToolFixed() { toolFixed = true; }
 
     void setActiveObject( TQObject *o );
 

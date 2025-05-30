@@ -93,14 +93,14 @@ void HierarchyItem::paintCell( TQPainter *p, const TQColorGroup &cg, int column,
     if ( rtti() == Function &&
 	 MainWindow::self->currProject()->isCpp() &&
 	 ( txt == "init()" || txt == "destroy()" ) ) {
-	listView()->setUpdatesEnabled( FALSE );
+	listView()->setUpdatesEnabled( false );
 	if ( txt == "init()" )
 	    setText( 0, txt + " " + "(Constructor)" );
 	else
 	    setText( 0, txt + " " + "(Destructor)" );
 	TQListViewItem::paintCell( p, g, column, width, align );
 	setText( 0, txt );
-	listView()->setUpdatesEnabled( TRUE );
+	listView()->setUpdatesEnabled( true );
     } else {
 	TQListViewItem::paintCell( p, g, column, width, align );
     }
@@ -181,8 +181,8 @@ HierarchyList::HierarchyList( TQWidget *parent, FormWindow *fw, bool doConnects 
     init_colors();
 
     setDefaultRenameAction( Accept );
-    header()->setMovingEnabled( FALSE );
-    header()->setStretchEnabled( TRUE );
+    header()->setMovingEnabled( false );
+    header()->setStretchEnabled( true );
     normalMenu = 0;
     tabWidgetMenu = 0;
     addColumn( tr( "Name" ) );
@@ -206,31 +206,31 @@ HierarchyList::HierarchyList( TQWidget *parent, FormWindow *fw, bool doConnects 
 	connect( this, TQ_SIGNAL( contextMenuRequested( TQListViewItem *, const TQPoint&, int ) ),
 		 this, TQ_SLOT( showRMBMenu( TQListViewItem *, const TQPoint & ) ) );
     }
-    deselect = TRUE;
+    deselect = true;
     setColumnWidthMode( 1, Manual );
 }
 
 void HierarchyList::keyPressEvent( TQKeyEvent *e )
 {
     if ( e->key() == Key_Shift || e->key() == Key_Control )
-	deselect = FALSE;
+	deselect = false;
     else
-	deselect = TRUE;
+	deselect = true;
     TQListView::keyPressEvent( e );
 }
 
 void HierarchyList::keyReleaseEvent( TQKeyEvent *e )
 {
-    deselect = TRUE;
+    deselect = true;
     TQListView::keyReleaseEvent( e );
 }
 
 void HierarchyList::viewportMousePressEvent( TQMouseEvent *e )
 {
     if ( e->state() & ShiftButton || e->state() & ControlButton )
-	deselect = FALSE;
+	deselect = false;
     else
-	deselect = TRUE;
+	deselect = true;
     TQListView::viewportMousePressEvent( e );
 }
 
@@ -249,7 +249,7 @@ TQObject *HierarchyList::handleObjectClick( TQListViewItem *i )
 	return 0;
     if ( formWindow == o ) {
 	if ( deselect )
-	    formWindow->clearSelection( FALSE );
+	    formWindow->clearSelection( false );
 	formWindow->emitShowProperties( formWindow );
 	return 0;
     }
@@ -281,11 +281,11 @@ TQObject *HierarchyList::handleObjectClick( TQListViewItem *i )
 	}
     } else if ( ::tqt_cast<TQAction*>(o) ) {
 	MainWindow::self->actioneditor()->setCurrentAction( (TQAction*)o );
-	deselect = TRUE;
+	deselect = true;
     }
 
     if ( deselect )
-	formWindow->clearSelection( FALSE );
+	formWindow->clearSelection( false );
 
     return o;
 }
@@ -301,7 +301,7 @@ void HierarchyList::objectDoubleClicked( TQListViewItem *i )
 	if ( !w->parentWidget() ||
 	     WidgetFactory::layoutType( w->parentWidget() ) == WidgetFactory::NoLayout )
 	    w->raise();
-	formWindow->selectWidget( w, TRUE );
+	formWindow->selectWidget( w, true );
     }
 }
 
@@ -312,7 +312,7 @@ void HierarchyList::objectClicked( TQListViewItem *i )
 	return;
     if ( o->isWidgetType() && ( (TQWidget*)o )->isVisibleTo( formWindow ) ) {
 	TQWidget *w = (TQWidget*)o;
-	formWindow->selectWidget( w, TRUE );
+	formWindow->selectWidget( w, true );
     }
 }
 
@@ -399,12 +399,12 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
 {
     if ( TQString( o->name() ).startsWith( "qt_dead_widget_" ) )
 	return;
-    bool fakeMainWindow = FALSE;
+    bool fakeMainWindow = false;
     if ( ::tqt_cast<TQMainWindow*>(o) ) {
 	TQObject *cw = ( (TQMainWindow*)o )->centralWidget();
 	if ( cw ) {
 	    o = cw;
-	    fakeMainWindow = TRUE;
+	    fakeMainWindow = true;
 	}
     }
     TQListViewItem *item = 0;
@@ -452,7 +452,7 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
 	item = new HierarchyItem( HierarchyItem::Widget, this, 0, name, className, dbInfo );
     else
 	item = new HierarchyItem( HierarchyItem::Widget, parent, 0, name, className, dbInfo );
-    item->setOpen( TRUE );
+    item->setOpen( true );
     if ( !parent )
 	item->setPixmap( 0, TQPixmap::fromMimeSource( "designer_form.png" ) );
     else if ( ::tqt_cast<TQLayoutWidget*>(o) )
@@ -489,7 +489,7 @@ void HierarchyList::insertObject( TQObject *o, TQListViewItem *parent )
 		    if ( widgetStacks->findRef( stack ) != -1 )
 			continue;
 		    widgetStacks->append( stack );
-		    TQObjectList *l2 = stack->queryList( "TQWidget", 0, TRUE, FALSE );
+		    TQObjectList *l2 = stack->queryList( "TQWidget", 0, true, false );
 		    for ( obj = l2->last(); obj; obj = l2->prev() ) {
 			if ( qstrcmp( obj->className(),
 				      "TQWidgetStackPrivate::Invisible" ) == 0 ||
@@ -577,10 +577,10 @@ void HierarchyList::setCurrent( TQObject *o )
     TQListViewItemIterator it( this );
     while ( it.current() ) {
 	if ( ( (HierarchyItem*)it.current() )->object() == o ) {
-	    blockSignals( TRUE );
+	    blockSignals( true );
 	    setCurrentItem( it.current() );
 	    ensureItemVisible( it.current() );
-	    blockSignals( FALSE );
+	    blockSignals( false );
 	    return;
 	}
 	++it;
@@ -665,7 +665,7 @@ void HierarchyList::removeTabPage()
 		new DeleteWizardPageCommand( tr( "Delete Page %1 of %2" ).
 					     arg( dw->pageTitle() ).arg( wiz->name() ),
 					     formWindow, wiz,
-					     wiz->indexOf( wiz->currentPage() ), TRUE );
+					     wiz->indexOf( wiz->currentPage() ), true );
 	    formWindow->commandHistory()->addCommand( cmd );
 	    cmd->execute();
 	}
@@ -675,13 +675,13 @@ void HierarchyList::removeTabPage()
 // ------------------------------------------------------------
 
 FormDefinitionView::FormDefinitionView( TQWidget *parent, FormWindow *fw )
-    : HierarchyList( parent, fw, TRUE )
+    : HierarchyList( parent, fw, true )
 {
     header()->hide();
     removeColumn( 1 );
     connect( this, TQ_SIGNAL( itemRenamed( TQListViewItem *, int, const TQString & ) ),
 	     this, TQ_SLOT( renamed( TQListViewItem * ) ) );
-    popupOpen = FALSE;
+    popupOpen = false;
 }
 
 void FormDefinitionView::setup()
@@ -708,14 +708,14 @@ void FormDefinitionView::setup()
 	    HierarchyItem *itemDef = new HierarchyItem( HierarchyItem::DefinitionParent, this, 0,
 							tr( *dit ), TQString::null, TQString::null );
 	    itemDef->setPixmap( 0, TQPixmap::fromMimeSource( "designer_folder.png" ) );
-	    itemDef->setOpen( TRUE );
+	    itemDef->setOpen( true );
 	    TQStringList entries =
 		lIface->definitionEntries( *dit, formWindow->mainWindow()->designerInterface() );
 	    HierarchyItem *item = 0;
 	    for ( TQStringList::Iterator eit = entries.begin(); eit != entries.end(); ++eit ) {
 		item = new HierarchyItem( HierarchyItem::Definition,
 					  itemDef, item, *eit, TQString::null, TQString::null );
-		item->setRenameEnabled( 0, TRUE );
+		item->setRenameEnabled( 0, true );
 	    }
 	}
 	lIface->release();
@@ -727,7 +727,7 @@ void FormDefinitionView::setup()
 void FormDefinitionView::setupVariables()
 {
     bool pubOpen, protOpen, privOpen;
-    pubOpen = protOpen = privOpen = TRUE;
+    pubOpen = protOpen = privOpen = true;
     TQListViewItem *i = firstChild();
     while ( i ) {
 	if ( i->rtti() == HierarchyItem::VarParent ) {
@@ -751,7 +751,7 @@ void FormDefinitionView::setupVariables()
     HierarchyItem *itemVar = new HierarchyItem( HierarchyItem::VarParent, this, 0, tr( "Class Variables" ),
 						TQString::null, TQString::null );
     itemVar->setPixmap( 0, TQPixmap::fromMimeSource( "designer_folder.png" ) );
-    itemVar->setOpen( TRUE );
+    itemVar->setOpen( true );
 
     itemVarPriv = new HierarchyItem( HierarchyItem::VarPrivate, itemVar, 0, tr( "private" ),
 				     TQString::null, TQString::null );
@@ -780,7 +780,7 @@ void FormDefinitionView::setupVariables()
 	    --it;
 	}
     }
-    itemVar->setOpen( TRUE );
+    itemVar->setOpen( true );
     itemVarPriv->setOpen( privOpen );
     itemVarProt->setOpen( protOpen );
     itemVarPubl->setOpen( pubOpen );
@@ -792,7 +792,7 @@ void FormDefinitionView::refresh()
 	return;
 
     bool fuPub, fuProt, fuPriv, slPub, slProt, slPriv;
-    fuPub = fuProt = fuPriv = slPub = slProt = slPriv = TRUE;
+    fuPub = fuProt = fuPriv = slPub = slProt = slPriv = true;
     TQListViewItem *i = firstChild();
     while ( i ) {
         if ( i->rtti() == HierarchyItem::SlotParent ||
@@ -883,12 +883,12 @@ void FormDefinitionView::refresh()
 	}
     }
 
-    itemFunct->setOpen( TRUE );
+    itemFunct->setOpen( true );
     itemFunctPubl->setOpen( fuPub );
     itemFunctProt->setOpen( fuProt );
     itemFunctPriv->setOpen( fuPriv );
 
-    itemSlots->setOpen( TRUE );
+    itemSlots->setOpen( true );
     itemPublic->setOpen( slPub );
     itemProtected->setOpen( slProt );
     itemPrivate->setOpen( slPriv );
@@ -950,7 +950,7 @@ void HierarchyList::insertEntry( TQListViewItem *i, const TQPixmap &pix, const T
 					     TQString::null, TQString::null );
     if ( !pix.isNull() )
 	item->setPixmap( 0, pix );
-    item->setRenameEnabled( 0, TRUE );
+    item->setRenameEnabled( 0, true );
     setCurrentItem( item );
     ensureItemVisible( item );
     tqApp->processEvents();
@@ -975,22 +975,22 @@ void FormDefinitionView::contentsMouseDoubleClickEvent( TQMouseEvent *e )
     if ( formWindow->project()->isCpp() )
 	switch( i->rtti() ) {
 	case HierarchyItem::FunctPublic:
-	    execFunctionDialog( "public", "function", TRUE );
+	    execFunctionDialog( "public", "function", true );
 	    break;
 	case HierarchyItem::FunctProtected:
-	    execFunctionDialog( "protected", "function", TRUE );
+	    execFunctionDialog( "protected", "function", true );
 	    break;
 	case HierarchyItem::FunctPrivate:
-	    execFunctionDialog( "private", "function", TRUE );
+	    execFunctionDialog( "private", "function", true );
 	    break;
 	case HierarchyItem::SlotPublic:
-	    execFunctionDialog( "public", "slot", TRUE );
+	    execFunctionDialog( "public", "slot", true );
 	    break;
 	case HierarchyItem::SlotProtected:
-	    execFunctionDialog( "protected", "slot", TRUE );
+	    execFunctionDialog( "protected", "slot", true );
 	    break;
 	case HierarchyItem::SlotPrivate:
-	    execFunctionDialog( "private", "slot", TRUE );
+	    execFunctionDialog( "private", "slot", true );
 	    break;
 	case HierarchyItem::VarPublic:
 	case HierarchyItem::VarProtected:
@@ -1017,7 +1017,7 @@ void FormDefinitionView::execFunctionDialog( const TQString &access, const TQStr
     // refresh the functions list in the metadatabase
     SourceEditor *editor = formFile->editor();
     if ( editor )
-	editor->refresh( TRUE );
+	editor->refresh( true );
 
     EditFunctions dlg( this, formWindow );
     if ( addFunc )
@@ -1037,7 +1037,7 @@ void FormDefinitionView::showRMBMenu( TQListViewItem *i, const TQPoint &pos )
     const int GOIMPL = 5;
 
     TQPopupMenu menu;
-    bool insertDelete = FALSE;
+    bool insertDelete = false;
 
     if ( i->rtti() == HierarchyItem::FunctParent || i->rtti() == HierarchyItem::SlotParent ||
 	 i->rtti() == HierarchyItem::VarParent ) {
@@ -1053,7 +1053,7 @@ void FormDefinitionView::showRMBMenu( TQListViewItem *i, const TQPoint &pos )
 	    menu.insertItem( TQPixmap::fromMimeSource( "designer_editslots.png" ), tr( "Properties..." ), PROPS );
 	if ( MetaDataBase::hasEditor( formWindow->project()->language() ) )
 	    menu.insertItem( tr( "Goto Implementation" ), GOIMPL );
-	insertDelete = TRUE;
+	insertDelete = true;
     }
     if ( insertDelete || i->rtti() == HierarchyItem::Variable ||
 	 i->rtti() == HierarchyItem::Function || i->rtti() == HierarchyItem::Slot ||
@@ -1061,19 +1061,19 @@ void FormDefinitionView::showRMBMenu( TQListViewItem *i, const TQPoint &pos )
 	menu.insertSeparator();
 	menu.insertItem( TQPixmap::fromMimeSource( "designer_editcut.png" ), tr( "Delete..." ), DEL );
     }
-    popupOpen = TRUE;
+    popupOpen = true;
     int res = menu.exec( pos );
-    popupOpen = FALSE;
+    popupOpen = false;
     if ( res == -1 )
 	return;
 
     if ( res == EDIT ) {
 	switch( i->rtti() ) {
 	case HierarchyItem::FunctParent:
-	    execFunctionDialog( "public", "function", FALSE );
+	    execFunctionDialog( "public", "function", false );
 	    break;
 	case HierarchyItem::SlotParent:
-	    execFunctionDialog( "public", "slot", FALSE );
+	    execFunctionDialog( "public", "slot", false );
 	    break;
 	case HierarchyItem::VarParent:
 	case HierarchyItem::VarPublic:
@@ -1085,7 +1085,7 @@ void FormDefinitionView::showRMBMenu( TQListViewItem *i, const TQPoint &pos )
 	    if ( i )
 		varDia.setCurrentItem( i->text( 0 ) );
 	    if ( varDia.exec() == TQDialog::Accepted )
-		formWindow->commandHistory()->setModified( TRUE );
+		formWindow->commandHistory()->setModified( true );
 	    break;
 	}
 	case HierarchyItem::Definition:
@@ -1095,7 +1095,7 @@ void FormDefinitionView::showRMBMenu( TQListViewItem *i, const TQPoint &pos )
 		return;
 	    if ( i->rtti() == HierarchyItem::Definition )
 		i = i->parent();
-	    ListEditor dia( this, 0, TRUE );
+	    ListEditor dia( this, 0, true );
 	    dia.setCaption( tr( "Edit %1" ).arg( i->text( 0 ) ) );
 	    TQStringList entries = lIface->definitionEntries( i->text( 0 ), MainWindow::self->designerInterface() );
 	    dia.setList( entries );
@@ -1111,22 +1111,22 @@ void FormDefinitionView::showRMBMenu( TQListViewItem *i, const TQPoint &pos )
 	    i = i->parent();
 	switch( i->rtti() ) {
 	case HierarchyItem::SlotPublic:
-	    execFunctionDialog( "public", "slot", TRUE );
+	    execFunctionDialog( "public", "slot", true );
 	    break;
 	case HierarchyItem::SlotProtected:
-	    execFunctionDialog( "protected", "slot", TRUE );
+	    execFunctionDialog( "protected", "slot", true );
 	    break;
 	case HierarchyItem::SlotPrivate:
-	    execFunctionDialog( "private" , "slot", TRUE );
+	    execFunctionDialog( "private" , "slot", true );
 	    break;
 	case HierarchyItem::FunctPublic:
-	    execFunctionDialog( "public", "function", TRUE );
+	    execFunctionDialog( "public", "function", true );
 	    break;
 	case HierarchyItem::FunctProtected:
-	    execFunctionDialog( "protected", "function", TRUE );
+	    execFunctionDialog( "protected", "function", true );
 	    break;
 	case HierarchyItem::FunctPrivate:
-	    execFunctionDialog( "private" , "function", TRUE );
+	    execFunctionDialog( "private" , "function", true );
 	    break;
     	default:
 	    insertEntry( i );
@@ -1184,7 +1184,7 @@ void FormDefinitionView::save( TQListViewItem *p, TQListViewItem *i )
     }
 
     if ( i && i->rtti() == HierarchyItem::Variable ) {
-	i->setRenameEnabled( 0, FALSE );
+	i->setRenameEnabled( 0, false );
 	TQString varName = i->text( 0 );
 	varName = varName.simplifyWhiteSpace();
 	if ( varName[(int)varName.length() - 1] != ';' )
@@ -1262,7 +1262,7 @@ HierarchyView::HierarchyView( TQWidget *parent )
 	    setTabToolTip( cb.lv, tr( "List of all classes and its declarations of the current source file" ) );
 	    ciface->onClick( this, TQ_SLOT( jumpTo( const TQString &, const TQString &, int ) ) );
 	    classBrowsers->insert( *it, cb );
-	    setTabEnabled( cb.lv, FALSE );
+	    setTabEnabled( cb.lv, false );
 	}
     }
 }
@@ -1293,7 +1293,7 @@ void HierarchyView::setFormWindow( FormWindow *fw, TQObject *o )
 	editor = 0;
     }
 
-    setTabEnabled( listview, TRUE );
+    setTabEnabled( listview, true );
     setTabEnabled( fView, fw && fw->project()->isCpp() );
 
     if ( fw == formwindow ) {
@@ -1366,7 +1366,7 @@ void HierarchyView::showClassesTimeout()
     }
 
     setTabEnabled( listview, !!se->formWindow() && !se->formWindow()->isFake() );
-    setTabEnabled( fView, FALSE );
+    setTabEnabled( fView, false );
 
     formwindow = 0;
     listview->setFormWindow( 0 );
@@ -1381,10 +1381,10 @@ void HierarchyView::showClassesTimeout()
 	  it != classBrowsers->end(); ++it ) {
 	if ( it.key() == se->project()->language() ) {
 	    (*it).iface->update( se->text() );
-	    setTabEnabled( (*it).lv, TRUE );
+	    setTabEnabled( (*it).lv, true );
 	    showPage( (*it).lv );
 	} else {
-	    setTabEnabled( (*it).lv, FALSE );
+	    setTabEnabled( (*it).lv, false );
 	    (*it).iface->clear();
 	}
     }

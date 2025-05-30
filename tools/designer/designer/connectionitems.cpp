@@ -90,9 +90,9 @@ static const char* const ignore_slots[] = {
 };
 
 ConnectionItem::ConnectionItem( TQTable *table, FormWindow *fw )
-    : TQComboTableItem( table, TQStringList(), FALSE ), formWindow( fw ), conn( 0 )
+    : TQComboTableItem( table, TQStringList(), false ), formWindow( fw ), conn( 0 )
 {
-    setReplaceable( FALSE );
+    setReplaceable( false );
 }
 
 void ConnectionItem::senderChanged( TQObject * )
@@ -173,7 +173,7 @@ void ConnectionItem::paint( TQPainter *p, const TQColorGroup &cg,
     TQFont f( p->font() );
     TQFont oldf( p->font() );
     if ( conn && conn->isModified() ) {
-	f.setBold( TRUE );
+	f.setBold( true );
 	p->setFont( f );
     }
 
@@ -345,7 +345,7 @@ SignalItem::SignalItem( TQTable *table, FormWindow *fw )
 
 void SignalItem::senderChanged( TQObject *sender )
 {
-    TQStrList sigs = sender->metaObject()->signalNames( TRUE );
+    TQStrList sigs = sender->metaObject()->signalNames( true );
     sigs.remove( "destroyed()" );
     sigs.remove( "destroyed(TQObject*)" );
     sigs.remove( "accessibilityChanged(int)" );
@@ -416,25 +416,25 @@ bool SlotItem::ignoreSlot( const char* slot ) const
 #ifndef TQT_NO_SQL
     if ( qstrcmp( slot, "update()" ) == 0 &&
 	 ::tqt_cast<TQDataBrowser*>(lastReceiver) )
-	return FALSE;
+	return false;
 #endif
 
     for ( int i = 0; ignore_slots[i]; i++ ) {
 	if ( qstrcmp( slot, ignore_slots[i] ) == 0 )
-	    return TRUE;
+	    return true;
     }
 
     if ( !formWindow->isMainContainer( (TQWidget*)lastReceiver ) ) {
 	if ( qstrcmp( slot, "close()" ) == 0  )
-	    return TRUE;
+	    return true;
     }
 
     if ( qstrcmp( slot, "setFocus()" ) == 0  )
 	if ( lastReceiver->isWidgetType() &&
 	     ( (TQWidget*)lastReceiver )->focusPolicy() == TQWidget::NoFocus )
-	    return TRUE;
+	    return true;
 
-    return FALSE;
+    return false;
 }
 
 void SlotItem::updateSlotList()
@@ -448,15 +448,15 @@ void SlotItem::updateSlotList()
     }
 
     TQString signal = MetaDataBase::normalizeFunction( lastSignal );
-    int n = lastReceiver->metaObject()->numSlots( TRUE );
+    int n = lastReceiver->metaObject()->numSlots( true );
     TQStringList slts;
 
     for( int i = 0; i < n; ++i ) {
 	// accept only public slots. For the form window, also accept protected slots
-	const TQMetaData* md = lastReceiver->metaObject()->slot( i, TRUE );
-	if ( ( (lastReceiver->metaObject()->slot( i, TRUE )->access == TQMetaData::Public) ||
+	const TQMetaData* md = lastReceiver->metaObject()->slot( i, true );
+	if ( ( (lastReceiver->metaObject()->slot( i, true )->access == TQMetaData::Public) ||
 	       (formWindow->isMainContainer( (TQWidget*)lastReceiver ) &&
-		lastReceiver->metaObject()->slot(i, TRUE)->access ==
+		lastReceiver->metaObject()->slot(i, true)->access ==
 		TQMetaData::Protected) ) &&
 	     !ignoreSlot( md->name ) &&
 	     checkConnectArgs( signal.latin1(), lastReceiver, md->name ) )

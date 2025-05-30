@@ -77,7 +77,7 @@ void FormItem::insert( Project *pro )
 {
     TQString n = "Form" + TQString::number( ++forms );
     FormWindow *fw = 0;
-    FormFile *ff = new FormFile( FormFile::createUnnamedFileName(), TRUE, pro );
+    FormFile *ff = new FormFile( FormFile::createUnnamedFileName(), true, pro );
     fw = new FormWindow( ff, MainWindow::self, MainWindow::self->qWorkspace(), n );
     fw->setProject( pro );
     MetaDataBase::addEntry( fw );
@@ -116,11 +116,11 @@ void FormItem::insert( Project *pro )
     MainWindow::self->objectHierarchy()->formDefinitionView()->refresh();
     MainWindow::self->objectHierarchy()->rebuild();
     fw->killAccels( fw );
-    fw->project()->setModified( TRUE );
+    fw->project()->setModified( true );
     fw->setFocus();
     if ( !pro->isDummy() ) {
-	fw->setSavePixmapInProject( TRUE );
-	fw->setSavePixmapInline( FALSE );
+	fw->setSavePixmapInProject( true );
+	fw->setSavePixmapInline( false );
     }
 }
 
@@ -158,7 +158,7 @@ void CustomFormItem::insert( Project *pro )
     TQString filename = templateFileName();
     if ( !filename.isEmpty() && TQFile::exists( filename ) ) {
 	Resource resource( MainWindow::self );
-	FormFile *ff = new FormFile( filename, TRUE, pro );
+	FormFile *ff = new FormFile( filename, true, pro );
 	if ( !resource.load( ff ) ) {
 	    TQMessageBox::information( MainWindow::self, MainWindow::tr("Load Template"),
 				      MainWindow::tr("Couldn't load form description from template '" +
@@ -171,8 +171,8 @@ void CustomFormItem::insert( Project *pro )
 	    MainWindow::self->formWindow()->setFileName( TQString::null );
 	    unifyFormName( MainWindow::self->formWindow(), MainWindow::self->qWorkspace() );
 	    if ( !pro->isDummy() ) {
-		MainWindow::self->formWindow()->setSavePixmapInProject( TRUE );
-		MainWindow::self->formWindow()->setSavePixmapInline( FALSE );
+		MainWindow::self->formWindow()->setSavePixmapInProject( true );
+		MainWindow::self->formWindow()->setSavePixmapInline( false );
 	    }
 	}
     }
@@ -181,13 +181,13 @@ void CustomFormItem::insert( Project *pro )
 
 
 SourceFileItem::SourceFileItem( TQIconView *view, const TQString &text )
-    : NewItem( view, text ), visible( TRUE )
+    : NewItem( view, text ), visible( true )
 {
 }
 
 void SourceFileItem::insert( Project *pro )
 {
-    SourceFile *f = new SourceFile( SourceFile::createUnnamedFileName( ext ), TRUE, pro );
+    SourceFile *f = new SourceFile( SourceFile::createUnnamedFileName( ext ), true, pro );
     MainWindow::self->editSource( f );
 }
 
@@ -207,7 +207,7 @@ void SourceFileItem::setProject( Project *pro )
 
 
 SourceTemplateItem::SourceTemplateItem( TQIconView *view, const TQString &text )
-    : NewItem( view, text ), visible( TRUE )
+    : NewItem( view, text ), visible( true )
 {
 }
 
@@ -221,13 +221,13 @@ void SourceTemplateItem::insert( Project *pro )
     if ( src.type == SourceTemplateInterface::Source::Invalid )
 	return;
     if ( src.type == SourceTemplateInterface::Source::FileName )
-	f = new SourceFile( src.filename, FALSE, pro );
+	f = new SourceFile( src.filename, false, pro );
     else
-	f = new SourceFile( SourceFile::createUnnamedFileName( src.extension ), TRUE, pro );
+	f = new SourceFile( SourceFile::createUnnamedFileName( src.extension ), true, pro );
     if ( f->isAccepted()) {
 	f->setText( src.code );
 	MainWindow::self->editSource( f );
-	f->setModified( TRUE );
+	f->setModified( true );
     } else {
 	delete f;
     }
@@ -257,7 +257,7 @@ void NewForm::insertTemplates( TQIconView *tView,
 	    allItems.append( pi );
 	    pi->setLanguage( *it );
 	    pi->setPixmap( TQPixmap::fromMimeSource( "designer_project.png" ) );
-	    pi->setDragEnabled( FALSE );
+	    pi->setDragEnabled( false );
 	}
     }
     TQIconViewItem *cur = 0;
@@ -265,24 +265,24 @@ void NewForm::insertTemplates( TQIconView *tView,
     allItems.append( fi );
     fi->setFormType( FormItem::Dialog );
     fi->setPixmap( TQPixmap::fromMimeSource( "designer_newform.png" ) );
-    fi->setDragEnabled( FALSE );
+    fi->setDragEnabled( false );
     cur = fi;
     if ( !MainWindow::self->singleProjectMode() ) {
 	fi = new FormItem( tView,tr( "Wizard" ) );
 	allItems.append( fi );
 	fi->setFormType( FormItem::Wizard );
 	fi->setPixmap( TQPixmap::fromMimeSource( "designer_newform.png" ) );
-	fi->setDragEnabled( FALSE );
+	fi->setDragEnabled( false );
 	fi = new FormItem( tView, tr( "Widget" ) );
 	allItems.append( fi );
 	fi->setFormType( FormItem::Widget );
 	fi->setPixmap( TQPixmap::fromMimeSource( "designer_newform.png" ) );
-	fi->setDragEnabled( FALSE );
+	fi->setDragEnabled( false );
 	fi = new FormItem( tView, tr( "Main Window" ) );
 	allItems.append( fi );
 	fi->setFormType( FormItem::MainWindow );
 	fi->setPixmap( TQPixmap::fromMimeSource( "designer_newform.png" ) );
-	fi->setDragEnabled( FALSE );
+	fi->setDragEnabled( false );
 
 	TQString templPath = templatePath;
 	TQStringList templRoots;
@@ -313,7 +313,7 @@ void NewForm::insertTemplates( TQIconView *tView,
 		    name = name.replace( '_', ' ' );
 		    CustomFormItem *ci = new CustomFormItem( tView, name );
 		    allItems.append( ci );
-		    ci->setDragEnabled( FALSE );
+		    ci->setDragEnabled( false );
 		    ci->setPixmap( TQPixmap::fromMimeSource( "designer_newform.png" ) );
 		    ci->setTemplateFile( fi->absFilePath() );
 		}
@@ -333,7 +333,7 @@ void NewForm::insertTemplates( TQIconView *tView,
 		si->setExtension( eit.key() );
 		si->setLanguage( *it );
 		si->setPixmap( TQPixmap::fromMimeSource( "designer_filenew.png" ) );
-		si->setDragEnabled( FALSE );
+		si->setDragEnabled( false );
 	    }
 	    iface->release();
 	}
@@ -350,7 +350,7 @@ void NewForm::insertTemplates( TQIconView *tView,
 	    si->setTemplate( *sit );
 	    si->setLanguage( siface->language( *sit ) );
 	    si->setPixmap( TQPixmap::fromMimeSource( "designer_filenew.png" ) );
-	    si->setDragEnabled( FALSE );
+	    si->setDragEnabled( false );
 	    siface->release();
 	}
     }
@@ -370,7 +370,7 @@ NewForm::NewForm( TQIconView *templateView, const TQString &templatePath )
 
 NewForm::NewForm( TQWidget *parent, const TQStringList& projects,
 		  const TQString& currentProject, const TQString &templatePath )
-    : NewFormBase( parent, 0, TRUE )
+    : NewFormBase( parent, 0, true )
 {
     connect( helpButton, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
 
@@ -403,7 +403,7 @@ void NewForm::projectChanged( const TQString &project )
     for ( i = allItems.first(); i; i = allItems.next() )
 	( (NewItem*)i )->setProject( pro );
     templateView->setCurrentItem( templateView->firstItem() );
-    templateView->arrangeItemsInGrid( TRUE );
+    templateView->arrangeItemsInGrid( true );
 }
 
 void NewForm::itemChanged( TQIconViewItem *item )

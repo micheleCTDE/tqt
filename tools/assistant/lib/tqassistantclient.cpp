@@ -47,7 +47,7 @@ class TQAssistantClientPrivate
 
 static TQMap<const TQAssistantClient*,TQAssistantClientPrivate*> *dpointers = 0;
 
-static TQAssistantClientPrivate *data( const TQAssistantClient *client, bool create=FALSE )
+static TQAssistantClientPrivate *data( const TQAssistantClient *client, bool create=false )
 {
     if( !dpointers )
 	dpointers = new TQMap<const TQAssistantClient*,TQAssistantClientPrivate*>;
@@ -71,7 +71,7 @@ static TQAssistantClientPrivate *data( const TQAssistantClient *client, bool cre
 
     The TQAssistantClient instance can open (openAssistant()) or close
     (closeAssistant()) TQt Assistant whenever required. If TQt Assistant
-    is open, isOpen() returns TRUE.
+    is open, isOpen() returns true.
 
     One TQAssistantClient instance interacts with one TQt Assistant
     instance, so every time you call openAssistant(), showPage() or
@@ -157,7 +157,7 @@ TQAssistantClient::TQAssistantClient( const TQString &path, TQObject *parent, co
 	    TQ_SLOT( socketConnectionClosed() ) );
     connect( socket, TQ_SIGNAL( error( int ) ),
 	    TQ_SLOT( socketError( int ) ) );
-    opened = FALSE;
+    opened = false;
     proc = new TQProcess( this );
     port = 0;
     pageBuffer = "";
@@ -290,7 +290,7 @@ bool TQAssistantClient::isOpen() const
 
 void TQAssistantClient::socketConnected()
 {
-    opened = TRUE;
+    opened = true;
     if ( !pageBuffer.isEmpty() )
 	showPage( pageBuffer );
     emit assistantOpened();
@@ -298,7 +298,7 @@ void TQAssistantClient::socketConnected()
 
 void TQAssistantClient::socketConnectionClosed()
 {
-    opened = FALSE;
+    opened = false;
     emit assistantClosed();
 }
 
@@ -329,6 +329,6 @@ void TQAssistantClient::readStdError()
 */
 void TQAssistantClient::setArguments( const TQStringList &args )
 {
-    TQAssistantClientPrivate *d = data( this, TRUE );
+    TQAssistantClientPrivate *d = data( this, true );
     d->arguments = args;
 }
