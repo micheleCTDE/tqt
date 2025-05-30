@@ -102,7 +102,7 @@ TQStringList KDevDlgFilter::import( const TQString &, const TQString& filename )
 
 bool KDevDlgFilter::init()
 {
-    return TRUE;
+    return true;
 }
 
 void KDevDlgFilter::cleanup()
@@ -111,7 +111,7 @@ void KDevDlgFilter::cleanup()
 
 bool KDevDlgFilter::canUnload() const
 {
-    return TRUE;
+    return true;
 }
 
 TQ_EXPORT_COMPONENT()

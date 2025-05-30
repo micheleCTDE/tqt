@@ -63,7 +63,7 @@ body { background: #ffffff; color: black; }
         updateRecentFiles( filename );
 
         drawElements();
-        m_changed = FALSE;
+        m_changed = false;
     }
 </pre>
 <p> Loading a data set is very easy. We open the file and create a text
@@ -90,7 +90,7 @@ draw the chart and mark it as unchanged.
 
         <a href="ntqwidget.html#setCaption">setCaption</a>( TQString( "Chart -- %1" ).arg( m_filename ) );
         <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Saved \'%1\'" ).arg( m_filename ), 2000 );
-        m_changed = FALSE;
+        m_changed = false;
     }
 </pre>
 <p> Saving data is equally easy. We open the file and create a text

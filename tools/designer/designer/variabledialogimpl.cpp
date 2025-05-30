@@ -60,7 +60,7 @@ VariableDialog::VariableDialog( FormWindow *fw, TQWidget *parent )
     if ( varView->firstChild() )
 	varView->setCurrentItem( varView->firstChild() );
     else
-	propBox->setEnabled( FALSE );
+	propBox->setEnabled( false );
 }
 
 VariableDialog::~VariableDialog()
@@ -136,7 +136,7 @@ void VariableDialog::addVariable()
     i->setText( 0, "int newVariable" );
     i->setText( 1, "protected" );
     varView->setCurrentItem( i );
-    varView->setSelected( i, TRUE );
+    varView->setSelected( i, true );
     varName->setFocus();
     varName->selectAll();
 }
@@ -149,7 +149,7 @@ void VariableDialog::deleteVariable()
     delete i;
     i = 0;
     if ( varView->firstChild() )
-	varView->setSelected( varView->firstChild(), TRUE );
+	varView->setSelected( varView->firstChild(), true );
 }
 
 void VariableDialog::currentItemChanged( TQListViewItem *i )
@@ -157,7 +157,7 @@ void VariableDialog::currentItemChanged( TQListViewItem *i )
     if ( !i ) {
 	varName->clear();
 	accessCombo->setCurrentItem( 1 );
-	propBox->setEnabled( FALSE );
+	propBox->setEnabled( false );
 	return;
     }
     varName->setText( i->text( 0 ) );
@@ -167,7 +167,7 @@ void VariableDialog::currentItemChanged( TQListViewItem *i )
 	accessCombo->setCurrentItem( 1 );
     else
 	accessCombo->setCurrentItem( 2 );
-    propBox->setEnabled( TRUE );
+    propBox->setEnabled( true );
 }
 
 void VariableDialog::nameChanged()

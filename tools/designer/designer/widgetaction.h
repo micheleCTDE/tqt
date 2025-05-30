@@ -42,15 +42,15 @@ class WidgetAction : public TQAction
 
 public:
     WidgetAction( const TQString &grp, TQObject* parent,
-		  const char* name = 0, bool toggle = FALSE  )
+		  const char* name = 0, bool toggle = false  )
 	: TQAction( parent, name, toggle ) { init( grp ); }
     WidgetAction( const TQString &grp, const TQString& text,
 		  const TQIconSet& icon, const TQString& menuText, TQKeySequence accel,
-		  TQObject* parent, const char* name = 0, bool toggle = FALSE )
+		  TQObject* parent, const char* name = 0, bool toggle = false )
 	: TQAction( text, icon, menuText, accel, parent, name, toggle ) { init( grp ); }
     WidgetAction( const TQString &grp, const TQString& text,
 		  const TQString& menuText, TQKeySequence accel, TQObject* parent,
-		  const char* name = 0, bool toggle = FALSE )
+		  const char* name = 0, bool toggle = false )
 	: TQAction( text, menuText, accel, parent, name, toggle ) { init( grp ); }
     ~WidgetAction();
 

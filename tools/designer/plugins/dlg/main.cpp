@@ -90,7 +90,7 @@ TQStringList DlgFilter::import( const TQString &, const TQString& filename )
 
 bool DlgFilter::init()
 {
-    return TRUE;
+    return true;
 }
 
 void DlgFilter::cleanup()
@@ -99,7 +99,7 @@ void DlgFilter::cleanup()
 
 bool DlgFilter::canUnload() const
 {
-    return TRUE;
+    return true;
 }
 
 TQ_EXPORT_COMPONENT()

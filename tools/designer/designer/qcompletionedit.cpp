@@ -38,7 +38,7 @@
 #include <ntqvbox.h>
 
 TQCompletionEdit::TQCompletionEdit( TQWidget *parent, const char *name )
-    : TQLineEdit( parent, name ), aAdd( FALSE ), caseSensitive( FALSE )
+    : TQLineEdit( parent, name ), aAdd( false ), caseSensitive( false )
 {
     popup = new TQVBox( 0, 0, WType_Popup );
     popup->setFrameStyle( TQFrame::Box | TQFrame::Plain );
@@ -105,7 +105,7 @@ void TQCompletionEdit::placeListBox()
 	popup->move( p.x(), p.y() - listbox->height() );
     popup->show();
     listbox->setCurrentItem( 0 );
-    listbox->setSelected( 0, TRUE );
+    listbox->setSelected( 0, true );
     setFocus();
 }
 
@@ -130,20 +130,20 @@ bool TQCompletionEdit::eventFilter( TQObject *o, TQEvent *e )
 		if ( ke->key() == Key_Tab && listbox->count() > 1 &&
 		     listbox->currentItem() < (int)listbox->count() - 1 ) {
 		    listbox->setCurrentItem( listbox->currentItem() + 1 );
-		    return TRUE;
+		    return true;
 		}
 		popup->close();
 		setFocus();
-		blockSignals( TRUE );
+		blockSignals( true );
 		setText( listbox->currentText() );
-		blockSignals( FALSE );
+		blockSignals( false );
 		emit chosen( text() );
-		return TRUE;
+		return true;
 	    } else if ( ke->key() == Key_Left || ke->key() == Key_Right ||
 			ke->key() == Key_Up || ke->key() == Key_Down ||
 			ke->key() == Key_Home || ke->key() == Key_End ||
 			ke->key() == Key_Prior || ke->key() == Key_Next ) {
-		return FALSE;
+		return false;
 	    } else if ( ke->key() == Key_Escape ) {
 		popup->close();
 		setFocus();
@@ -155,16 +155,16 @@ bool TQCompletionEdit::eventFilter( TQObject *o, TQEvent *e )
 		    setFocus();
 		}
 		TQApplication::sendEvent( this, e );
-		return TRUE;
+		return true;
 	    }
 	} else if ( e->type() == TQEvent::MouseButtonDblClick ) {
 	    popup->close();
 	    setFocus();
-	    blockSignals( TRUE );
+	    blockSignals( true );
 	    setText( listbox->currentText() );
-	    blockSignals( FALSE );
+	    blockSignals( false );
 	    emit chosen( text() );
-	    return TRUE;
+	    return true;
 	}
     } else if ( o == this ) {
 	if ( e->type() == TQEvent::KeyPress ) {
@@ -178,7 +178,7 @@ bool TQCompletionEdit::eventFilter( TQObject *o, TQEvent *e )
 		 ke->key() == Key_Tab ||
 		 ke->key() ==  Key_Escape ) {
 		TQApplication::sendEvent( listbox, e );
-		return TRUE;
+		return true;
 	    }
 	}
     }

@@ -41,9 +41,9 @@
 
 
 ColorButton::ColorButton(TQWidget *parent, const char *name)
-    : TQButton(parent, name), mousepressed(FALSE)
+    : TQButton(parent, name), mousepressed(false)
 {
-    setAcceptDrops(TRUE);
+    setAcceptDrops(true);
     col = black;
     connect(this, TQ_SIGNAL(clicked()), TQ_SLOT(changeColor()));
 }
@@ -52,7 +52,7 @@ ColorButton::ColorButton(TQWidget *parent, const char *name)
 ColorButton::ColorButton(const TQColor &c, TQWidget *parent, const char *name)
     : TQButton(parent, name)
 {
-    setAcceptDrops(TRUE);
+    setAcceptDrops(true);
     col = c;
     connect(this, TQ_SIGNAL(clicked()), TQ_SLOT(changeColor()));
 }
@@ -150,14 +150,14 @@ void ColorButton::dropEvent(TQDropEvent *e)
 void ColorButton::mousePressEvent(TQMouseEvent *e)
 {
     presspos = e->pos();
-    mousepressed = TRUE;
+    mousepressed = true;
     TQButton::mousePressEvent(e);
 }
 
 
 void ColorButton::mouseReleaseEvent(TQMouseEvent *e)
 {
-    mousepressed = FALSE;
+    mousepressed = false;
     TQButton::mouseReleaseEvent(e);
 }
 
@@ -168,8 +168,8 @@ void ColorButton::mouseMoveEvent(TQMouseEvent *e)
 	return;
 
     if ((presspos - e->pos()).manhattanLength() > TQApplication::startDragDistance()) {
-	mousepressed = FALSE;
-	setDown(FALSE);
+	mousepressed = false;
+	setDown(false);
 
 	TQColorDrag *cd = new TQColorDrag(color(), this);
 	cd->dragCopy();

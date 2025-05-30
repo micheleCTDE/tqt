@@ -161,7 +161,7 @@ class CommandHistory : public TQObject
 public:
     CommandHistory( int s );
 
-    void addCommand( Command *cmd, bool tryCompress = FALSE );
+    void addCommand( Command *cmd, bool tryCompress = false );
     void undo();
     void redo();
 
@@ -262,7 +262,7 @@ public:
 			const TQString &pn, const TQVariant &ov,
 			const TQVariant &nv, const TQString &ncut,
 			const TQString &ocut,
-			bool reset = FALSE );
+			bool reset = false );
 
     void execute();
     void unexecute();
@@ -272,7 +272,7 @@ public:
     bool checkProperty();
 
 private:
-    void setProperty( const TQVariant &v, const TQString &currentItemText, bool select = TRUE );
+    void setProperty( const TQVariant &v, const TQString &currentItemText, bool select = true );
 
     TQGuardedPtr<TQObject> widget;
     PropertyEditor *editor;
@@ -490,7 +490,7 @@ class AddWizardPageCommand : public Command
 {
 public:
     AddWizardPageCommand( const TQString &n, FormWindow *fw,
-			  TQWizard *w, const TQString &label, int index = -1, bool show = TRUE );
+			  TQWizard *w, const TQString &label, int index = -1, bool show = true );
 
     void execute();
     void unexecute();
@@ -509,7 +509,7 @@ class DeleteWizardPageCommand : public Command
 {
 public:
     DeleteWizardPageCommand( const TQString &n, FormWindow *fw,
-			     TQWizard *w, int index, bool show = TRUE );
+			     TQWizard *w, int index, bool show = true );
 
     void execute();
     void unexecute();

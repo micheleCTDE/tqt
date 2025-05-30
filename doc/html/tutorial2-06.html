@@ -320,7 +320,7 @@ and record its position. Otherwise we set there to be no moving item.
     <a name="x2582"></a><a name="x2581"></a>        m_movingItem-&gt;moveBy( offset.<a href="ntqpoint.html#x">x</a>(), offset.<a href="ntqpoint.html#y">y</a>() );
             m_pos = e-&gt;<a href="qmouseevent.html#pos">pos</a>();
             ChartForm *form = (ChartForm*)<a href="ntqobject.html#parent">parent</a>();
-            form-&gt;setChanged( TRUE );
+            form-&gt;setChanged( true );
             int chartType = form-&gt;chartType();
             CanvasText *item = (CanvasText*)m_movingItem;
             int i = item-&gt;index();

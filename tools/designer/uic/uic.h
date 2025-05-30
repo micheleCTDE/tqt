@@ -164,7 +164,7 @@ private:
     static TQString mkBool( bool b );
     static TQString mkBool( const TQString& s );
     bool toBool( const TQString& s );
-    static TQString fixString( const TQString &str, bool encode = FALSE );
+    static TQString fixString( const TQString &str, bool encode = false );
     static bool onlyAscii;
     static TQString mkStdSet( const TQString& prop );
     static TQString getComment( const TQDomNode& n );

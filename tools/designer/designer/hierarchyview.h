@@ -107,7 +107,7 @@ class HierarchyList : public TQListView
     TQ_OBJECT
 
 public:
-    HierarchyList( TQWidget *parent, FormWindow *fw, bool doConnects = TRUE );
+    HierarchyList( TQWidget *parent, FormWindow *fw, bool doConnects = true );
 
     virtual void setup();
     virtual void setCurrent( TQObject *o );
@@ -117,9 +117,9 @@ public:
     void setFormWindow( FormWindow *fw ) { formWindow = fw; }
     void drawContentsOffset( TQPainter *p, int ox, int oy,
 			     int cx, int cy, int cw, int ch ) {
-	setUpdatesEnabled( FALSE );
+	setUpdatesEnabled( false );
 	triggerUpdate();
-	setUpdatesEnabled( TRUE );
+	setUpdatesEnabled( true );
 	TQListView::drawContentsOffset( p, ox, oy, cx, cy, cw, ch );
     }
 

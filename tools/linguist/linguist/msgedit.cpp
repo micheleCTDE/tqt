@@ -148,7 +148,7 @@ void ShadowWidget::setWidget( TQWidget * child )
 {
     childWgt = child;
     if ( childWgt && childWgt->parent() != this ) {
-	childWgt->reparent( this, TQPoint( 0, 0 ), TRUE );
+	childWgt->reparent( this, TQPoint( 0, 0 ), true );
     }
 }
 
@@ -220,7 +220,7 @@ EditorPage::EditorPage( TQWidget * parent, const char * name )
     transLbl   = new TQLabel( tr("Translation"), this, "translation label" );
 
     TQFont fnt = font();
-    fnt.setBold( TRUE );
+    fnt.setBold( true );
     srcTextLbl->setFont( fnt );
     transLbl->setFont( fnt );
 
@@ -381,7 +381,7 @@ void EditorPage::fontChange( const TQFont & )
 {
     TQFont fnt = font();
 
-    fnt.setBold( TRUE );
+    fnt.setBold( true );
     TQFontMetrics fm( fnt );
     srcTextLbl->setFont( fnt );
     srcTextLbl->resize( fm.width( srcTextLbl->text() ), srcTextLbl->height() );
@@ -400,7 +400,7 @@ MessageEditor::MessageEditor( MetaTranslator * t, TQWidget * parent,
     : TQWidget( parent, name ),
       tor( t )
 {
-    doGuesses = TRUE;
+    doGuesses = true;
     v = new TQVBoxLayout( this );
     topDock = new TQDockArea( TQt::Horizontal, TQDockArea::Normal, this,
 			     "top dock area" );
@@ -412,20 +412,20 @@ MessageEditor::MessageEditor( MetaTranslator * t, TQWidget * parent,
 				  "top dock window" );
     TQMainWindow *mw = (TQMainWindow*)topLevelWidget();
     if ( mw ) {
-	mw->setDockEnabled( topDockWnd, TQt::DockTop, TRUE );
-	mw->setDockEnabled( topDockWnd, TQt::DockLeft, TRUE );
-	mw->setDockEnabled( topDockWnd, TQt::DockRight, TRUE );
-	mw->setDockEnabled( topDockWnd, TQt::DockBottom, TRUE );
+	mw->setDockEnabled( topDockWnd, TQt::DockTop, true );
+	mw->setDockEnabled( topDockWnd, TQt::DockLeft, true );
+	mw->setDockEnabled( topDockWnd, TQt::DockRight, true );
+	mw->setDockEnabled( topDockWnd, TQt::DockBottom, true );
     }
 
     topDockWnd->setCaption( tr("Source text") );
     topDockWnd->setCloseMode( TQDockWindow::Always );
-    topDockWnd->setResizeEnabled( TRUE );
+    topDockWnd->setResizeEnabled( true );
     topDockWnd->setFixedExtentHeight( 110 );
 
     srcTextList = new TQListView( topDockWnd, "source text list view" );
-    srcTextList->setShowSortIndicator( TRUE );
-    srcTextList->setAllColumnsShowFocus( TRUE );
+    srcTextList->setShowSortIndicator( true );
+    srcTextList->setAllColumnsShowFocus( true );
     srcTextList->setSorting( 0 );
     TQFontMetrics fm( font() );
     srcTextList->addColumn( tr("Done"), fm.width( tr("Done") ) + 10 );
@@ -433,7 +433,7 @@ MessageEditor::MessageEditor( MetaTranslator * t, TQWidget * parent,
     srcTextList->addColumn( tr("Translation"), 300 );
     srcTextList->setColumnAlignment( 0, TQt::AlignCenter );
     srcTextList->setColumnWidthMode( 1, TQListView::Manual );
-    srcTextList->header()->setStretchEnabled( TRUE, 1 );
+    srcTextList->header()->setStretchEnabled( true, 1 );
     srcTextList->setMinimumSize( TQSize( 50, 50 ) );
     srcTextList->setHScrollBarMode( TQScrollView::AlwaysOff );
     srcTextList->installEventFilter( this );
@@ -463,14 +463,14 @@ MessageEditor::MessageEditor( MetaTranslator * t, TQWidget * parent,
     bottomDockWnd = new TQDockWindow( TQDockWindow::InDock, bottomDock,
 				     "bottom dock window" );
     if ( mw ) {
-	mw->setDockEnabled( bottomDockWnd, TQt::DockTop, TRUE );
-	mw->setDockEnabled( bottomDockWnd, TQt::DockLeft, TRUE );
-	mw->setDockEnabled( bottomDockWnd, TQt::DockRight, TRUE );
-	mw->setDockEnabled( bottomDockWnd, TQt::DockBottom, TRUE );
+	mw->setDockEnabled( bottomDockWnd, TQt::DockTop, true );
+	mw->setDockEnabled( bottomDockWnd, TQt::DockLeft, true );
+	mw->setDockEnabled( bottomDockWnd, TQt::DockRight, true );
+	mw->setDockEnabled( bottomDockWnd, TQt::DockBottom, true );
     }
     bottomDockWnd->setCaption( tr("Phrases") );
     bottomDockWnd->setCloseMode( TQDockWindow::Always );
-    bottomDockWnd->setResizeEnabled( TRUE );
+    bottomDockWnd->setResizeEnabled( true );
 
     TQWidget * w = new TQWidget( bottomDockWnd );
     w->setSizePolicy( TQSizePolicy( TQSizePolicy::Minimum,
@@ -538,9 +538,9 @@ MessageEditor::MessageEditor( MetaTranslator * t, TQWidget * parent,
 void MessageEditor::toggleFinished()
 {
     if ( itemFinished )
-	itemFinished = FALSE;
+	itemFinished = false;
     else
-	itemFinished = TRUE;
+	itemFinished = true;
     emit finished( itemFinished );
 }
 
@@ -558,7 +558,7 @@ bool MessageEditor::eventFilter( TQObject *o, TQEvent *e )
 		// inside the editor
                 if ( k == Key_BackTab ) {
                     emit focusSourceList();
-                    return TRUE;
+                    return true;
                 }
 	    } else if ( e->type() == TQEvent::KeyRelease ) {
 		MED * ed = (MED *) o;
@@ -620,12 +620,12 @@ TQListView * MessageEditor::phraseList() const
 void MessageEditor::showNothing()
 {
     editorPage->srcText->setText( "" );
-    showContext( TQString(""), FALSE );
+    showContext( TQString(""), false );
 }
 
 void MessageEditor::showContext( const TQString& context, bool finished )
 {
-    setEditionEnabled( FALSE );
+    setEditionEnabled( false );
     sourceText = TQString::null;
     guesses.clear();
 
@@ -633,7 +633,7 @@ void MessageEditor::showContext( const TQString& context, bool finished )
 	editorPage->cmtText->setText("");
     else
 	editorPage->cmtText->setText( richText(context.simplifyWhiteSpace()) );
-    setTranslation( TQString(""), FALSE );
+    setTranslation( TQString(""), false );
     setFinished( finished );
     phraseLv->clear();
     editorPage->handleSourceChanges();
@@ -667,7 +667,7 @@ void MessageEditor::showMessage( const TQString& text,
     else
 	editorPage->cmtText->setText( "" );
 
-    setTranslation( translation, FALSE );
+    setTranslation( translation, false );
     setFinished( type != MetaTranslatorMessage::Unfinished );
     TQValueList<Phrase>::ConstIterator p;
     phraseLv->clear();
@@ -706,11 +706,11 @@ void MessageEditor::setTranslation( const TQString& translation, bool emitt )
     // the actual translation.
     editorPage->translationMed->blockSignals( !emitt );
     editorPage->translationMed->setText( translation );
-    editorPage->translationMed->blockSignals( FALSE );
+    editorPage->translationMed->blockSignals( false );
     if ( !emitt )
  	updateButtons();
-    emit cutAvailable( FALSE );
-    emit copyAvailable( FALSE );
+    emit cutAvailable( false );
+    emit copyAvailable( false );
 }
 
 void MessageEditor::setEditionEnabled( bool enabled )
@@ -790,21 +790,21 @@ void MessageEditor::updateButtons()
     bool overwrite = ( !editorPage->translationMed->isReadOnly() &&
 	     (editorPage->translationMed->text().stripWhiteSpace().isEmpty() ||
 	      mayOverwriteTranslation) );
-    mayOverwriteTranslation = FALSE;
+    mayOverwriteTranslation = false;
     emit updateActions( overwrite );
 }
 
 void MessageEditor::beginFromSource()
 {
-    mayOverwriteTranslation = TRUE;
-    setTranslation( sourceText, TRUE );
+    mayOverwriteTranslation = true;
+    setTranslation( sourceText, true );
     if ( !editorPage->hasFocus() )
 	editorPage->setFocus();
 }
 
 void MessageEditor::finishAndNext()
 {
-    setFinished( TRUE );
+    setFinished( true );
     emit nextUnfinished();
     if ( !editorPage->hasFocus() )
 	editorPage->setFocus();

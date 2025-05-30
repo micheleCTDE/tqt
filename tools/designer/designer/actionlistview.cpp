@@ -38,9 +38,9 @@
 ActionListView::ActionListView( TQWidget *parent, const char *name )
     : TQListView( parent, name )
 {
-    setShowSortIndicator( TRUE );
+    setShowSortIndicator( true );
     setResizeMode( LastColumn );
-    setRootIsDecorated( TRUE );
+    setRootIsDecorated( true );
     connect( this, TQ_SIGNAL( contextMenuRequested( TQListViewItem *, const TQPoint &, int ) ),
 	     this, TQ_SLOT( rmbMenu( TQListViewItem *, const TQPoint & ) ) );
 }
@@ -51,7 +51,7 @@ ActionItem::ActionItem( TQListView *lv, TQAction *ac )
     g = ::tqt_cast<TQDesignerActionGroup*>(ac);
     if ( !g )
 	a = ::tqt_cast<TQDesignerAction*>(ac);
-    setDragEnabled( TRUE );
+    setDragEnabled( true );
 }
 
 ActionItem::ActionItem( TQListViewItem *i, TQAction *ac )
@@ -60,7 +60,7 @@ ActionItem::ActionItem( TQListViewItem *i, TQAction *ac )
     g = ::tqt_cast<TQDesignerActionGroup*>(ac);
     if ( !g )
 	a = ::tqt_cast<TQDesignerAction*>(ac);
-    setDragEnabled( TRUE );
+    setDragEnabled( true );
     moveToEnd();
 }
 

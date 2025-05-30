@@ -262,13 +262,13 @@ void SyntaxHighlighter_CPP::process( TQTextDocument *doc, TQTextParagraph *strin
     int state = StateStandard;
     if ( string->prev() ) {
 	if ( string->prev()->endState() == -1 )
-	    process( doc, string->prev(), 0, FALSE );
+	    process( doc, string->prev(), 0, false );
 	state = string->prev()->endState();
     }
     int input = -1;
     int i = 0;
-    bool lastWasBackSlash = FALSE;
-    bool makeLastStandard = FALSE;
+    bool lastWasBackSlash = false;
+    bool makeLastStandard = false;
 
     ParagData *paragData = (ParagData*)string->extraData();
     if ( paragData )
@@ -279,7 +279,7 @@ void SyntaxHighlighter_CPP::process( TQTextDocument *doc, TQTextParagraph *strin
     TQString alphabeth = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
     TQString mathChars = "xXeE";
     TQString numbers = "0123456789";
-    bool questionMark = FALSE;
+    bool questionMark = false;
     TQChar lastChar;
     for (;;) {
 	TQChar c = string->at( i )->c;
@@ -348,13 +348,13 @@ void SyntaxHighlighter_CPP::process( TQTextDocument *doc, TQTextParagraph *strin
 		if ( state == StateStandard && !questionMark && lastChar != ':' && nextChar != ':' ) {
 		    for ( int j = 0; j < i; ++j ) {
 			if ( string->at( j )->format() == formatStandard )
-			    string->setFormat( j, 1, formatLabel, FALSE );
+			    string->setFormat( j, 1, formatLabel, false );
 		    }
 		}
 	    } break;
 	    default: {
 		if ( !questionMark && c == '?' )
-		    questionMark = TRUE;
+		    questionMark = true;
 		if ( c.isLetter() || c == '_' )
 		    input = InputAlpha;
 		else
@@ -373,19 +373,19 @@ void SyntaxHighlighter_CPP::process( TQTextDocument *doc, TQTextParagraph *strin
 	switch ( state ) {
 	case StateStandard: {
 	    int len = buffer.length();
-	    string->setFormat( i, 1, formatStandard, FALSE );
+	    string->setFormat( i, 1, formatStandard, false );
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
 	    if ( buffer.length() > 0 && input != InputAlpha ) {
 		if ( buffer[ 0 ] == 'Q' ) {
-		    string->setFormat( i - buffer.length(), buffer.length(), formatType, FALSE );
+		    string->setFormat( i - buffer.length(), buffer.length(), formatType, false );
 		} else {
 		    TQMap<int, TQMap<TQString, int > >::Iterator it = wordMap->find( len );
 		    if ( it != wordMap->end() ) {
 			TQMap<TQString, int >::Iterator it2 = ( *it ).find( buffer );
 			if ( it2 != ( *it ).end() )
-			    string->setFormat( i - buffer.length(), buffer.length(), format( ( *it2 ) ), FALSE );
+			    string->setFormat( i - buffer.length(), buffer.length(), format( ( *it2 ) ), false );
 		    }
 		}
 		buffer = TQString::null;
@@ -393,102 +393,102 @@ void SyntaxHighlighter_CPP::process( TQTextDocument *doc, TQTextParagraph *strin
 	} break;
 	case StateCommentStart1:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = TRUE;
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = true;
 	    buffer = TQString::null;
 	    break;
 	case StateCCommentStart2:
-	    string->setFormat( i - 1, 2, formatComment, FALSE );
-	    makeLastStandard = FALSE;
+	    string->setFormat( i - 1, 2, formatComment, false );
+	    makeLastStandard = false;
 	    buffer = TQString::null;
 	    break;
 	case StateCppCommentStart2:
-	    string->setFormat( i - 1, 2, formatComment, FALSE );
-	    makeLastStandard = FALSE;
+	    string->setFormat( i - 1, 2, formatComment, false );
+	    makeLastStandard = false;
 	    buffer = TQString::null;
 	    break;
 	case StateCComment:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatComment, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatComment, false );
 	    buffer = TQString::null;
 	    break;
 	case StateCppComment:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatComment, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatComment, false );
 	    buffer = TQString::null;
 	    break;
 	case StateCCommentEnd1:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatComment, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatComment, false );
 	    buffer = TQString::null;
 	    break;
 	case StateCCommentEnd2:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatComment, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatComment, false );
 	    buffer = TQString::null;
 	    break;
 	case StateStringStart:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatStandard, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatStandard, false );
 	    buffer = TQString::null;
 	    break;
 	case StateString:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatString, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatString, false );
 	    buffer = TQString::null;
 	    break;
 	case StateStringEnd:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatStandard, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatStandard, false );
 	    buffer = TQString::null;
 	    break;
 	case StateString2Start:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatStandard, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatStandard, false );
 	    buffer = TQString::null;
 	    break;
 	case StateString2:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatString, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatString, false );
 	    buffer = TQString::null;
 	    break;
 	case StateString2End:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatStandard, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatStandard, false );
 	    buffer = TQString::null;
 	    break;
 	case StateNumber:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatNumber, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatNumber, false );
 	    buffer = TQString::null;
 	    break;
 	case StatePreProcessor:
 	    if ( makeLastStandard )
-		string->setFormat( i - 1, 1, formatStandard, FALSE );
-	    makeLastStandard = FALSE;
-	    string->setFormat( i, 1, formatPreProcessor, FALSE );
+		string->setFormat( i - 1, 1, formatStandard, false );
+	    makeLastStandard = false;
+	    string->setFormat( i, 1, formatPreProcessor, false );
 	    buffer = TQString::null;
 	    break;
 	}
@@ -513,7 +513,7 @@ void SyntaxHighlighter_CPP::process( TQTextDocument *doc, TQTextParagraph *strin
 	string->setEndState( StateStandard );
     }
 
-    string->setFirstPreProcess( FALSE );
+    string->setFirstPreProcess( false );
 
     TQTextParagraph *p = string->next();
     if ( (!!oldEndState || !!string->endState()) && oldEndState != string->endState() &&

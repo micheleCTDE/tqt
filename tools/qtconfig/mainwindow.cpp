@@ -215,7 +215,7 @@ MainWindow::MainWindow()
     : MainWindowBase(0, "main window"),
       editPalette(palette()), previewPalette(palette()), previewstyle(0)
 {
-    modified = TRUE;
+    modified = true;
 
     TQStringList gstyles = TQStyleFactory::keys();
     gstyles.sort();
@@ -373,7 +373,7 @@ MainWindow::MainWindow()
     sublistbox->clear();
     sublistbox->insertStringList(subs);
 
-    rtlExtensions->setChecked( settings.readBoolEntry( "/qt/useRtlExtensions", FALSE ) );
+    rtlExtensions->setChecked( settings.readBoolEntry( "/qt/useRtlExtensions", false ) );
 
 #if defined(TQ_WS_X11)
     inputStyle->setCurrentText( trUtf8(
@@ -443,11 +443,11 @@ MainWindow::MainWindow()
     inputMethodLabel->hide();
 #endif
 
-    fontembeddingcheckbox->setChecked( settings.readBoolEntry("/qt/embedFonts", TRUE) );
+    fontembeddingcheckbox->setChecked( settings.readBoolEntry("/qt/embedFonts", true) );
     fontpaths = settings.readListEntry("/qt/fontPath", ':');
     fontpathlistbox->insertStringList(fontpaths);
 
-    setModified(FALSE);
+    setModified(false);
 }
 
 
@@ -566,7 +566,7 @@ void MainWindow::fileSave()
     TQApplication::x11_apply_settings();
 #endif // TQ_WS_X11
 
-    setModified(FALSE);
+    setModified(false);
     statusBar()->message("Saved changes.");
 }
 
@@ -622,7 +622,7 @@ void MainWindow::buildPalette()
 
     updateColorButtons();
 
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -754,7 +754,7 @@ void MainWindow::tunePalette()
 
     editPalette = pal;
     setPreviewPalette(editPalette);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -774,7 +774,7 @@ void MainWindow::styleSelected(const TQString &stylename)
     delete previewstyle;
     previewstyle = style;
 
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -796,7 +796,7 @@ void MainWindow::buildFont()
 			 stylecombo->currentText(),
 			 psizecombo->currentText().toInt());
     samplelineedit->setFont(font);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -824,7 +824,7 @@ void MainWindow::removeSubstitute()
     sublistbox->setCurrentItem(item);
     TQFont::removeSubstitution(familysubcombo->currentText());
     TQFont::insertSubstitutions(familysubcombo->currentText(), subs);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -836,7 +836,7 @@ void MainWindow::addSubstitute()
         TQStringList subs = TQFont::substitutes(familysubcombo->currentText());
 	sublistbox->clear();
 	sublistbox->insertStringList(subs);
-	setModified(TRUE);
+	setModified(true);
 	return;
     }
 
@@ -846,7 +846,7 @@ void MainWindow::addSubstitute()
     sublistbox->clear();
     sublistbox->insertStringList(subs);
     sublistbox->setCurrentItem(item);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -868,7 +868,7 @@ void MainWindow::downSubstitute()
     sublistbox->setCurrentItem(item + 1);
     TQFont::removeSubstitution(familysubcombo->currentText());
     TQFont::insertSubstitutions(familysubcombo->currentText(), subs);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -889,7 +889,7 @@ void MainWindow::upSubstitute()
     sublistbox->setCurrentItem(item - 1);
     TQFont::removeSubstitution(familysubcombo->currentText());
     TQFont::insertSubstitutions(familysubcombo->currentText(), subs);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -908,7 +908,7 @@ void MainWindow::removeLibpath()
 	item = int(libpathlistbox->count()) - 1;
     libpathlistbox->setCurrentItem(item);
     TQApplication::setLibraryPaths(paths);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -924,7 +924,7 @@ void MainWindow::addLibpath()
 	libpathlistbox->clear();
 	libpathlistbox->insertStringList(paths);
 	TQApplication::setLibraryPaths(paths);
-	setModified(TRUE);
+	setModified(true);
 
 	return;
     }
@@ -937,7 +937,7 @@ void MainWindow::addLibpath()
     libpathlistbox->insertStringList(paths);
     libpathlistbox->setCurrentItem(item);
     TQApplication::setLibraryPaths(paths);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -958,7 +958,7 @@ void MainWindow::downLibpath()
     libpathlistbox->insertStringList(paths);
     libpathlistbox->setCurrentItem(item + 1);
     TQApplication::setLibraryPaths(paths);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -978,7 +978,7 @@ void MainWindow::upLibpath()
     libpathlistbox->insertStringList(paths);
     libpathlistbox->setCurrentItem(item - 1);
     TQApplication::setLibraryPaths(paths);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -1006,7 +1006,7 @@ void MainWindow::removeFontpath()
     if (uint(item) > fontpathlistbox->count())
 	item = int(fontpathlistbox->count()) - 1;
     fontpathlistbox->setCurrentItem(item);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -1020,7 +1020,7 @@ void MainWindow::addFontpath()
 	fontpaths.append(fontpathlineedit->text());
 	fontpathlistbox->clear();
 	fontpathlistbox->insertStringList(fontpaths);
-	setModified(TRUE);
+	setModified(true);
 
 	return;
     }
@@ -1031,7 +1031,7 @@ void MainWindow::addFontpath()
     fontpathlistbox->clear();
     fontpathlistbox->insertStringList(fontpaths);
     fontpathlistbox->setCurrentItem(item);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -1050,7 +1050,7 @@ void MainWindow::downFontpath()
     fontpathlistbox->clear();
     fontpathlistbox->insertStringList(fontpaths);
     fontpathlistbox->setCurrentItem(item + 1);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -1068,7 +1068,7 @@ void MainWindow::upFontpath()
     fontpathlistbox->clear();
     fontpathlistbox->insertStringList(fontpaths);
     fontpathlistbox->setCurrentItem(item - 1);
-    setModified(TRUE);
+    setModified(true);
 }
 
 
@@ -1085,7 +1085,7 @@ void MainWindow::browseFontpath()
 
 void MainWindow::somethingModified()
 {
-    setModified(TRUE);
+    setModified(true);
 }
 
 

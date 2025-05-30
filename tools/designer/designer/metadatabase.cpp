@@ -86,7 +86,7 @@ public:
 
 static TQPtrDict<MetaDataBaseRecord> *db = 0;
 static TQPtrList<MetaDataBase::CustomWidget> *cWidgets = 0;
-static bool doUpdate = TRUE;
+static bool doUpdate = true;
 static TQStringList langList;
 static TQStringList editorLangList;
 static TQPluginManager<LanguageInterface> *languageInterfaceManager = 0;
@@ -108,9 +108,9 @@ inline void setupDataBase()
 {
     if ( !db || !cWidgets ) {
 	db = new TQPtrDict<MetaDataBaseRecord>( 1481 );
-	db->setAutoDelete( TRUE );
+	db->setAutoDelete( true );
 	cWidgets = new TQPtrList<MetaDataBase::CustomWidget>;
-	cWidgets->setAutoDelete( TRUE );
+	cWidgets->setAutoDelete( true );
     }
 }
 
@@ -167,20 +167,20 @@ void MetaDataBase::setPropertyChanged( TQObject *o, const TQString &property, bo
 
     if ( doUpdate &&
 	 ( property == "hAlign" || property == "vAlign" || property == "wordwrap" ) ) {
-	doUpdate = FALSE;
+	doUpdate = false;
 	setPropertyChanged( o, "alignment", changed ||
 			    isPropertyChanged( o, "hAlign" ) ||
 			    isPropertyChanged( o, "vAlign" ) ||
 			    isPropertyChanged( o, "wordwrap" ) );
-	doUpdate = TRUE;
+	doUpdate = true;
     }
 
     if ( doUpdate && property == "alignment" ) {
-	doUpdate = FALSE;
+	doUpdate = false;
 	setPropertyChanged( o, "hAlign", changed );
 	setPropertyChanged( o, "vAlign", changed );
 	setPropertyChanged( o, "wordwrap", changed );
-	doUpdate = TRUE;
+	doUpdate = true;
     }
 }
 
@@ -193,7 +193,7 @@ bool MetaDataBase::isPropertyChanged( TQObject *o, const TQString &property )
     if ( !r ) {
 	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
-	return FALSE;
+	return false;
     }
 
     return r->changedProperties.findIndex( property ) != -1;
@@ -350,13 +350,13 @@ void MetaDataBase::setMargin( TQObject *o, int margin )
     TQLayout * layout = 0;
     WidgetFactory::layoutType( (TQWidget*)o, layout );
 
-    bool isInnerLayout = TRUE;
+    bool isInnerLayout = true;
 
     TQWidget *widget = (TQWidget*)o;
     if ( widget && !::tqt_cast<TQLayoutWidget*>(widget) &&
 	( WidgetDatabase::isContainer( WidgetDatabase::idFromClassName( WidgetFactory::classNameOf( widget ) ) ) ||
 	  ( widget && widget->parentWidget() && ::tqt_cast<FormWindow*>(widget->parentWidget()) ) ) )
-	isInnerLayout = FALSE;
+	isInnerLayout = false;
 
 
     if ( layout ) {
@@ -528,7 +528,7 @@ void MetaDataBase::setupConnections( TQObject *o, const TQValueList<LanguageInte
 				     formfile->formWindow()->mainContainer() :
 				     formfile->project()->objectForFakeFormFile( formfile ),
 				     (*cit).slot.latin1(),
-				     FALSE );
+				     false );
     }
 }
 
@@ -540,7 +540,7 @@ bool MetaDataBase::hasConnection( TQObject *o, TQObject *sender, const TQCString
     if ( !r ) {
 	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
-	return FALSE;
+	return false;
     }
 
     for ( TQValueList<Connection>::Iterator it = r->connections.begin(); it != r->connections.end(); ++it ) {
@@ -549,9 +549,9 @@ bool MetaDataBase::hasConnection( TQObject *o, TQObject *sender, const TQCString
 	     conn.signal == signal &&
 	     conn.receiver == receiver &&
 	     conn.slot == slot )
-	    return TRUE;
+	    return true;
     }
-    return FALSE;
+    return false;
 }
 
 
@@ -629,7 +629,7 @@ void MetaDataBase::doConnections( TQObject *o )
 	if ( qstrcmp( conn.sender->name(), o->name() ) == 0 ) {
 	    sender = o;
 	} else {
-	    l = o->queryList( 0, conn.sender->name(), FALSE );
+	    l = o->queryList( 0, conn.sender->name(), false );
 	    if ( !l || !l->first() ) {
 		delete l;
 		continue;
@@ -640,7 +640,7 @@ void MetaDataBase::doConnections( TQObject *o )
 	if ( qstrcmp( conn.receiver->name(), o->name() ) == 0 ) {
 	    receiver = o;
 	} else {
-	    l = o->queryList( 0, conn.receiver->name(), FALSE );
+	    l = o->queryList( 0, conn.receiver->name(), false );
 	    if ( !l || !l->first() ) {
 		delete l;
 		continue;
@@ -653,8 +653,8 @@ void MetaDataBase::doConnections( TQObject *o )
 	TQString s2 = "1""%1";
 	s2 = s2.arg( conn.slot );
 
-	TQStrList signalList = sender->metaObject()->signalNames( TRUE );
-	TQStrList slotList = receiver->metaObject()->slotNames( TRUE );
+	TQStrList signalList = sender->metaObject()->signalNames( true );
+	TQStrList slotList = receiver->metaObject()->slotNames( true );
 
 	// avoid warnings
 	if ( signalList.find( conn.signal ) == -1 ||
@@ -672,19 +672,19 @@ bool MetaDataBase::hasSlot( TQObject *o, const TQCString &slot, bool onlyCustom 
     if ( !r ) {
 	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
-	return FALSE;
+	return false;
     }
 
     if ( !onlyCustom ) {
-	TQStrList slotList = o->metaObject()->slotNames( TRUE );
+	TQStrList slotList = o->metaObject()->slotNames( true );
 	if ( slotList.find( slot ) != -1 )
-	    return TRUE;
+	    return true;
 
 	if ( ::tqt_cast<FormWindow*>(o) ) {
 	    o = ( (FormWindow*)o )->mainContainer();
-	    slotList = o->metaObject()->slotNames( TRUE );
+	    slotList = o->metaObject()->slotNames( true );
 	    if ( slotList.find( slot ) != -1 )
-		return TRUE;
+		return true;
 	}
 
 	//if ( ::tqt_cast<CustomWidget*>(o) ) {
@@ -695,7 +695,7 @@ bool MetaDataBase::hasSlot( TQObject *o, const TQCString &slot, bool onlyCustom 
 		if ( !s.data() )
 		    continue;
 		if ( s == slot )
-		    return TRUE;
+		    return true;
 	    }
 	}
     }
@@ -703,10 +703,10 @@ bool MetaDataBase::hasSlot( TQObject *o, const TQCString &slot, bool onlyCustom 
     for ( TQValueList<Function>::Iterator it = r->functionList.begin(); it != r->functionList.end(); ++it ) {
 	Function f = *it;
 	if ( normalizeFunction( f.function ) == normalizeFunction( slot ) && f.type == "slot" )
-	    return TRUE;
+	    return true;
     }
 
-    return FALSE;
+    return false;
 }
 
 bool MetaDataBase::isSlotUsed( TQObject *o, const TQCString &slot )
@@ -716,15 +716,15 @@ bool MetaDataBase::isSlotUsed( TQObject *o, const TQCString &slot )
     if ( !r ) {
 	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 	          o, o->name(), o->className() );
-	return FALSE;
+	return false;
     }
 
     TQValueList<Connection> conns = connections( o );
     for ( TQValueList<Connection>::Iterator it = conns.begin(); it != conns.end(); ++it ) {
 	if ( (*it).slot == slot )
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 }
 
 
@@ -902,19 +902,19 @@ bool MetaDataBase::hasFunction( TQObject *o, const TQCString &function, bool onl
     if ( !r ) {
 	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
-	return FALSE;
+	return false;
     }
 
     if ( !onlyCustom ) {
-	TQStrList functionList = o->metaObject()->slotNames( TRUE );
+	TQStrList functionList = o->metaObject()->slotNames( true );
 	if ( functionList.find( function ) != -1 )
-	    return TRUE;
+	    return true;
 
 	if ( ::tqt_cast<FormWindow*>(o) ) {
 	    o = ( (FormWindow*)o )->mainContainer();
-	    functionList = o->metaObject()->slotNames( TRUE );
+	    functionList = o->metaObject()->slotNames( true );
 	    if ( functionList.find( function ) != -1 )
-		return TRUE;
+		return true;
 	}
 
 	//if ( ::tqt_cast<CustomWidget*>(o) ) {
@@ -925,7 +925,7 @@ bool MetaDataBase::hasFunction( TQObject *o, const TQCString &function, bool onl
 		if ( !s.data() )
 		    continue;
 		if ( s == function )
-		    return TRUE;
+		    return true;
 	    }
 	}
     }
@@ -933,10 +933,10 @@ bool MetaDataBase::hasFunction( TQObject *o, const TQCString &function, bool onl
     for ( TQValueList<Function>::Iterator it = r->functionList.begin(); it != r->functionList.end(); ++it ) {
 	Function f = *it;
 	if ( normalizeFunction( f.function ) == normalizeFunction( function ) )
-	    return TRUE;
+	    return true;
     }
 
-    return FALSE;
+    return false;
 }
 
 TQString MetaDataBase::languageOfFunction( TQObject *o, const TQCString &function )
@@ -976,7 +976,7 @@ bool MetaDataBase::addCustomWidget( CustomWidget *wid )
 		    w->lstProperties.append( *it3 );
 	    }
 	    delete wid;
-	    return FALSE;
+	    return false;
 	}
     }
 
@@ -990,7 +990,7 @@ bool MetaDataBase::addCustomWidget( CustomWidget *wid )
     r->isContainer = wid->isContainer;
     wid->id = WidgetDatabase::addCustomWidget( r );
     cWidgets->append( wid );
-    return TRUE;
+    return true;
 }
 
 void MetaDataBase::removeCustomWidget( CustomWidget *w )
@@ -1019,18 +1019,18 @@ bool MetaDataBase::isWidgetNameUsed( CustomWidget *wid )
 	if ( w == wid )
 	    continue;
 	if ( wid->className == w->className )
-	    return TRUE;
+	    return true;
     }
-    return FALSE;
+    return false;
 }
 
 bool MetaDataBase::hasCustomWidget( const TQString &className )
 {
     for ( CustomWidget *w = cWidgets->first(); w; w = cWidgets->next() ) {
 	if ( w->className == className )
-	    return TRUE;
+	    return true;
     }
-    return FALSE;
+    return false;
 }
 
 void MetaDataBase::setTabOrder( TQWidget *w, const TQWidgetList &order )
@@ -1177,15 +1177,15 @@ bool MetaDataBase::hasVariable( TQObject *o, const TQString &name )
     if ( !r ) {
 	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
-	return FALSE;
+	return false;
     }
 
     TQValueList<Variable>::Iterator it = r->variables.begin();
     for ( ; it != r->variables.end(); ++it ) {
 	if ( extractVariableName( name ) == extractVariableName( (*it).varName ) )
-	    return TRUE;
+	    return true;
     }
-    return FALSE;
+    return false;
 }
 
 TQString MetaDataBase::extractVariableName( const TQString &name )
@@ -1282,7 +1282,7 @@ MetaDataBase::CustomWidget::CustomWidget()
     pixmap = new TQPixmap( TQPixmap::fromMimeSource( "designer_customwidget.png" ) );
     id = -1;
     sizePolicy = TQSizePolicy( TQSizePolicy::Preferred, TQSizePolicy::Preferred );
-    isContainer = FALSE;
+    isContainer = false;
 }
 
 MetaDataBase::CustomWidget::CustomWidget( const CustomWidget &w )
@@ -1356,40 +1356,40 @@ MetaDataBase::CustomWidget &MetaDataBase::CustomWidget::operator=( const CustomW
 
 bool MetaDataBase::CustomWidget::hasSignal( const TQCString &signal ) const
 {
-    TQStrList sigList = TQWidget::staticMetaObject()->signalNames( TRUE );
+    TQStrList sigList = TQWidget::staticMetaObject()->signalNames( true );
     if ( sigList.find( signal ) != -1 )
-	return TRUE;
+	return true;
     for ( TQValueList<TQCString>::ConstIterator it = lstSignals.begin(); it != lstSignals.end(); ++it ) {
 	if ( normalizeFunction( *it ) == normalizeFunction( signal ) )
-	    return TRUE;
+	    return true;
     }
-    return FALSE;
+    return false;
 }
 
 bool MetaDataBase::CustomWidget::hasSlot( const TQCString &slot ) const
 {
-    TQStrList slotList = TQWidget::staticMetaObject()->slotNames( TRUE );
+    TQStrList slotList = TQWidget::staticMetaObject()->slotNames( true );
     if ( slotList.find( normalizeFunction( slot ) ) != -1 )
-	return TRUE;
+	return true;
 
     for ( TQValueList<MetaDataBase::Function>::ConstIterator it = lstSlots.begin(); it != lstSlots.end(); ++it ) {
 	if ( normalizeFunction( (*it).function ) == normalizeFunction( slot ) )
-	    return TRUE;
+	    return true;
     }
-    return FALSE;
+    return false;
 }
 
 bool MetaDataBase::CustomWidget::hasProperty( const TQCString &prop ) const
 {
-    TQStrList propList = TQWidget::staticMetaObject()->propertyNames( TRUE );
+    TQStrList propList = TQWidget::staticMetaObject()->propertyNames( true );
     if ( propList.find( prop ) != -1 )
-	return TRUE;
+	return true;
 
     for ( TQValueList<MetaDataBase::Property>::ConstIterator it = lstProperties.begin(); it != lstProperties.end(); ++it ) {
 	if ( (*it).property == prop )
-	    return TRUE;
+	    return true;
     }
-    return FALSE;
+    return false;
 }
 
 void MetaDataBase::setPixmapArgument( TQObject *o, int pixmap, const TQString &arg )

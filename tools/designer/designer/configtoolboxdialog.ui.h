@@ -62,7 +62,7 @@ void ConfigToolboxDialog::init()
 	if ( !parent ) {
 	    parent = new TQListViewItem( listViewTools );
 	    parent->setText( 0, grp );
-	    parent->setOpen( TRUE );
+	    parent->setOpen( true );
 	    groups.insert( grp, parent );
 	}
 	TQListViewItem *i = new TQListViewItem( parent );
@@ -83,14 +83,14 @@ void ConfigToolboxDialog::addTool()
 {
     TQListView *src = listViewTools;
 
-    bool addKids = FALSE;
+    bool addKids = false;
     TQListViewItem *nextSibling = 0;
     TQListViewItem *nextParent = 0;
     TQListViewItemIterator it = src->firstChild();
     for ( ; *it; it++ ) {
 	// Hit the nextSibling, turn of child processing
 	if ( (*it) == nextSibling )
-	    addKids = FALSE;
+	    addKids = false;
 
 	if ( (*it)->isSelected() ) {
 	    if ( (*it)->childCount() == 0 ) {
@@ -104,7 +104,7 @@ void ConfigToolboxDialog::addTool()
 		// Children processing not set, so set it
 		// Also find the item were we shall quit
 		// processing children...if any such item
-		addKids = TRUE;
+		addKids = true;
 		nextSibling = (*it)->nextSibling();
 		nextParent = (*it)->parent();
 		while ( nextParent && !nextSibling ) {
@@ -175,11 +175,11 @@ void ConfigToolboxDialog::moveToolDown()
 
 void ConfigToolboxDialog::currentToolChanged( TQListViewItem *i )
 {
-    bool canAdd = FALSE;
+    bool canAdd = false;
     TQListViewItemIterator it = listViewTools->firstChild();
     for ( ; *it; it++ ) {
 	if ( (*it)->isSelected() ) {
-	    canAdd = TRUE;
+	    canAdd = true;
 	    break;
 	}
     }
@@ -192,11 +192,11 @@ void ConfigToolboxDialog::currentCommonToolChanged( TQListViewItem *i )
     buttonUp->setEnabled( (bool) (i && i->itemAbove()) );
     buttonDown->setEnabled( (bool) (i && i->itemBelow()) );
 
-    bool canRemove = FALSE;
+    bool canRemove = false;
     TQListViewItemIterator it = listViewCommon->firstChild();
     for ( ; *it; it++ ) {
 	if ( (*it)->isSelected() ) {
-	    canRemove = TRUE;
+	    canRemove = true;
 	    break;
 	}
     }

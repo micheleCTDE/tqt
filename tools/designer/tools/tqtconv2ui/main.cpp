@@ -77,12 +77,12 @@ bool Conv2ui::convert( const TQString & filename, const TQDir & dest )
 {
     if ( !importFiltersManager ) {
 	tqWarning( "Conv2ui: no TQPluginManager was found" );
-	return FALSE;
+	return false;
     }
 
     if ( !TQFile::exists( absName( filename ) ) ) {
 	tqWarning( "Conv2ui: can not find file %s", filename.latin1() );
-	return FALSE;
+	return false;
     }
 
     TQString tag = getTag( filename );
@@ -95,7 +95,7 @@ bool Conv2ui::convert( const TQString & filename, const TQDir & dest )
 
 	if ( !interface ) continue;
 
-	if ( (*it).contains( tag, FALSE ) ) {
+	if ( (*it).contains( tag, false ) ) {
 	    // Make sure we output the files in the destination dir
 	    TQString absfile = absName( filename );
 	    TQString current = TQDir::currentDirPath();
@@ -108,7 +108,7 @@ bool Conv2ui::convert( const TQString & filename, const TQDir & dest )
 
     }
 
-    return TRUE;
+    return true;
 }
 
 TQStringList Conv2ui::featureList()
@@ -156,10 +156,10 @@ int main( int argc, char ** argv )
 {
     Conv2ui conv;
 
-    bool help = TRUE;
-    bool silent = FALSE;
-    bool version = FALSE;
-    bool unrecognized = FALSE;
+    bool help = true;
+    bool silent = false;
+    bool version = false;
+    bool unrecognized = false;
 
     // parse options
     int argi = 1;
@@ -168,17 +168,17 @@ int main( int argc, char ** argv )
 	while ( argv[argi][i] != '\0' ) {
 
 	    if ( argv[argi][i] == 's' ) {
-		silent = TRUE;
+		silent = true;
 		break;
 	    } else if ( argv[argi][i] == 'h' ) {
-		help = TRUE;
+		help = true;
 		break;
 	    } else if ( argv[argi][i] == 'v' ) {
-		version = TRUE;
-		silent = TRUE;
+		version = true;
+		silent = true;
 		break;
 	    } else {
-		unrecognized = TRUE;
+		unrecognized = true;
 	    }
 	    i++;
 	}
@@ -195,7 +195,7 @@ int main( int argc, char ** argv )
     TQDir dst;
     if ( argv[argi] ) {
 	dst.setPath( argv[argi++] );
-	help = FALSE;
+	help = false;
     }
 
     if ( !silent ) {

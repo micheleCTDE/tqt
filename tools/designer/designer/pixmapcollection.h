@@ -56,7 +56,7 @@ public:
     PixmapCollection( Project *pro );
     ~PixmapCollection();
 
-    bool addPixmap( const Pixmap &pix, bool force = TRUE );
+    bool addPixmap( const Pixmap &pix, bool force = true );
     void removePixmap( const TQString &name );
     TQPixmap pixmap( const TQString &name );
 

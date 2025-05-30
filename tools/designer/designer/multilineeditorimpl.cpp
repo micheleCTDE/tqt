@@ -86,7 +86,7 @@ TQTextParagraph* TextEdit::paragraph()
 
 MultiLineEditor::MultiLineEditor( bool call_static, bool richtextMode, TQWidget *parent, TQWidget *editWidget,
 				  FormWindow *fw, const TQString &text )
-    : MultiLineEditorBase( parent, 0, WType_Dialog | WShowModal ), formwindow( fw ), doWrap( FALSE )
+    : MultiLineEditorBase( parent, 0, WType_Dialog | WShowModal ), formwindow( fw ), doWrap( false )
 {
     callStatic = call_static;
 
@@ -214,7 +214,7 @@ MultiLineEditor::MultiLineEditor( bool call_static, bool richtextMode, TQWidget 
 
 	optionsToolBar = new TQToolBar( "Options", this, DockTop );
 	wrapAction = new TQAction( this );
-	wrapAction->setToggleAction( TRUE );
+	wrapAction->setToggleAction( true );
 	wrapAction->setIconSet( TQPixmap::fromMimeSource( "designer_wordwrap.png" ) );
 	wrapAction->setText( tr( "Word Wrapping" ) );
 	wrapAction->addTo( optionsToolBar );
@@ -226,22 +226,22 @@ MultiLineEditor::MultiLineEditor( bool call_static, bool richtextMode, TQWidget 
 
 	connect( helpButton, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
 	textEdit->document()->setFormatter( new TQTextFormatterBreakInWords );
-	textEdit->document()->setUseFormatCollection( FALSE );
+	textEdit->document()->setUseFormatCollection( false );
 	textEdit->document()->setPreProcessor( new SyntaxHighlighter_HTML );
 
 	if ( !callStatic && ::tqt_cast<TQTextEdit*>(editWidget) ) {
 	    mlined = (TQTextEdit*)editWidget;
-	    mlined->setReadOnly( TRUE );
+	    mlined->setReadOnly( true );
 
 	    const TQMetaProperty *wordWrap = mlined->metaObject()->property(
-					    mlined->metaObject()->findProperty( "wordWrap", TRUE ), TRUE );
+					    mlined->metaObject()->findProperty( "wordWrap", true ), true );
 	    oldWrapMode = 0;
 	    oldWrapString = "NoWrap";
 	    if ( wordWrap ) {
 		oldWrapMode = mlined->property( "wordWrap" );
 		oldWrapString = TQString( wordWrap->valueToKey( oldWrapMode.toInt() ) );
 		if ( oldWrapString != "NoWrap" )
-		    doWrap = TRUE;
+		    doWrap = true;
 	    }
 	    textEdit->setAlignment( mlined->alignment() );
 	    textEdit->setWordWrap( mlined->wordWrap() );
@@ -298,7 +298,7 @@ void MultiLineEditor::applyClicked()
 					TQVariant( 0 ), "NoWrap", oldWrapString );
 
 	    propcmd->execute();
-	    formwindow->commandHistory()->addCommand( propcmd, TRUE );
+	    formwindow->commandHistory()->addCommand( propcmd, true );
 	}
 	textEdit->setFocus();
     }
@@ -348,11 +348,11 @@ void MultiLineEditor::insertBR()
 
 void MultiLineEditor::showFontDialog()
 {
-    bool selText = FALSE;
+    bool selText = false;
     int pfrom, pto, ifrom, ito;
     if ( textEdit->hasSelectedText() ) {
 	textEdit->getSelection( &pfrom, &ifrom, &pto, &ito );
-	selText = TRUE;
+	selText = true;
     }
     RichTextFontDialog *fd = new RichTextFontDialog( this );
     if ( fd->exec() == TQDialog::Accepted ) {
@@ -382,7 +382,7 @@ TQString MultiLineEditor::getStaticText()
 
 TQString MultiLineEditor::getText( TQWidget *parent, const TQString &text, bool richtextMode, bool *useWrap )
 {
-    MultiLineEditor medit( TRUE, richtextMode, parent, 0, 0, text );
+    MultiLineEditor medit( true, richtextMode, parent, 0, 0, text );
     if ( richtextMode )
 	medit.setUseWrapping( *useWrap );
     if ( medit.exec() == TQDialog::Accepted ) {

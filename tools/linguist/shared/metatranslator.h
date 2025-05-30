@@ -50,7 +50,7 @@ public:
     MetaTranslatorMessage( const char *context, const char *sourceText,
 			   const char *comment,
 			   const TQString& translation = TQString::null,
-			   bool utf8 = FALSE, Type type = Unfinished );
+			   bool utf8 = false, Type type = Unfinished );
     MetaTranslatorMessage( const MetaTranslatorMessage& m );
 
     MetaTranslatorMessage& operator=( const MetaTranslatorMessage& m );
@@ -86,7 +86,7 @@ public:
     void clear();
     bool load( const TQString& filename );
     bool save( const TQString& filename ) const;
-    bool release( const TQString& filename, bool verbose = FALSE,
+    bool release( const TQString& filename, bool verbose = false,
 		  TQTranslator::SaveMode mode = TQTranslator::Stripped ) const;
 
     bool contains( const char *context, const char *sourceText,

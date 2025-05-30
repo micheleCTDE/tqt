@@ -171,7 +171,7 @@ struct DesignerDatabase
     virtual void setTables( const TQStringList & ) = 0;
     virtual TQMap<TQString, TQStringList> fields() const = 0;
     virtual void setFields( const TQMap<TQString, TQStringList> & ) = 0;
-    virtual void open( bool suppressDialog = FALSE ) const = 0;
+    virtual void open( bool suppressDialog = false ) const = 0;
     virtual void close() const = 0;
     virtual TQSqlDatabase* connection() = 0;
 
@@ -228,7 +228,7 @@ struct DesignerFormWindow
     virtual void setCurrentWidget( TQWidget * ) = 0;
     virtual TQPtrList<TQAction> actionList() const = 0;
     virtual TQAction *createAction( const TQString& text, const TQIconSet& icon, const TQString& menuText, int accel,
-				   TQObject* parent, const char* name = 0, bool toggle = FALSE ) = 0;
+				   TQObject* parent, const char* name = 0, bool toggle = false ) = 0;
     virtual void addAction( TQAction * ) = 0;
     virtual void removeAction( TQAction * ) = 0;
     virtual void preview() const = 0;

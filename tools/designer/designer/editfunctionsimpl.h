@@ -47,7 +47,7 @@ class EditFunctions : public EditFunctionsBase
     TQ_OBJECT
 
 public:
-    EditFunctions( TQWidget *parent, FormWindow *fw, bool showOnlySlots = FALSE );
+    EditFunctions( TQWidget *parent, FormWindow *fw, bool showOnlySlots = false );
 
     void setCurrentFunction( const TQString &function );
     void functionAdd( const TQString &access = TQString::null,

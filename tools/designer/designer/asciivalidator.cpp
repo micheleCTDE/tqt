@@ -36,7 +36,7 @@
 #include <ntqstring.h>
 
 AsciiValidator::AsciiValidator( TQObject * parent, const char *name )
-    : TQValidator( parent, name ), functionName( FALSE )
+    : TQValidator( parent, name ), functionName( false )
 {
 }
 
@@ -46,7 +46,7 @@ AsciiValidator::AsciiValidator( bool funcName, TQObject * parent, const char *na
 }
 
 AsciiValidator::AsciiValidator( const TQString &allow, TQObject * parent, const char *name )
-    : TQValidator( parent, name ), functionName( FALSE ), allowedChars( allow )
+    : TQValidator( parent, name ), functionName( false ), allowedChars( allow )
 {
 }
 
@@ -56,8 +56,8 @@ AsciiValidator::~AsciiValidator()
 
 TQValidator::State AsciiValidator::validate( TQString &s, int & ) const
 {
-    bool inParen = FALSE;
-    bool outParen = FALSE;
+    bool inParen = false;
+    bool outParen = false;
     if ( !s.isEmpty() && s[0].row() == 0 && s[0].cell() >= '0' && s[0].cell() <= '9' )
 	s[0] = '_';
     for ( int i = 0, j = 0; i < (int) s.length(); i++ ) {
@@ -82,11 +82,11 @@ TQValidator::State AsciiValidator::validate( TQString &s, int & ) const
 	
 	if ( functionName ) {
 	    if ( c == '(' ) {
-		inParen = TRUE;
+		inParen = true;
 		continue;
 	    }
 	    if ( c == ')' ) {
-		outParen = TRUE;
+		outParen = true;
 		j = i + 1;
 		continue;
 	    }

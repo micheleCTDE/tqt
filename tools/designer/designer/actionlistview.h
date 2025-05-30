@@ -43,13 +43,13 @@ public:
     ActionItem( TQListView *lv, bool group )
 	: TQListViewItem( lv ),
 	  a( group ? 0 : new TQDesignerAction( 0 ) ),
-	  g( group ? new TQDesignerActionGroup( 0 ) : 0 ) { setDragEnabled( TRUE ); }
+	  g( group ? new TQDesignerActionGroup( 0 ) : 0 ) { setDragEnabled( true ); }
     ActionItem( TQListView *lv, TQAction *ac );
     ActionItem( TQListViewItem *i, TQAction *ac );
-    ActionItem( ActionItem *parent, bool group = FALSE )
+    ActionItem( ActionItem *parent, bool group = false )
 	: TQListViewItem( parent ),
 	  a( group ? 0 : new TQDesignerAction( parent->actionGroup() ) ),
-	  g( group ? new TQDesignerActionGroup( parent->actionGroup() ) : 0 ) { setDragEnabled( TRUE ); moveToEnd(); }
+	  g( group ? new TQDesignerActionGroup( parent->actionGroup() ) : 0 ) { setDragEnabled( true ); moveToEnd(); }
 
     TQDesignerAction *action() const { return a; }
     TQDesignerActionGroup *actionGroup() const { return g; }

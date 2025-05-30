@@ -88,7 +88,7 @@ class MainWindow : public TQMainWindow
 public:
     enum LineMode { Error, Step, StackFrame };
 
-    MainWindow( bool asClient, bool single = FALSE, const TQString &plgDir = "/designer" );
+    MainWindow( bool asClient, bool single = false, const TQString &plgDir = "/designer" );
     ~MainWindow();
 
     HierarchyView *objectHierarchy() const;
@@ -115,7 +115,7 @@ public:
     TQPopupMenu *setupNormalHierarchyMenu( TQWidget *parent );
     TQPopupMenu *setupTabWidgetHierarchyMenu( TQWidget *parent, const char *addSlot, const char *removeSlot );
 
-    FormWindow *openFormWindow( const TQString &fn, bool validFileName = TRUE, FormFile *ff = 0 );
+    FormWindow *openFormWindow( const TQString &fn, bool validFileName = true, FormFile *ff = 0 );
     bool isCustomWidgetUsed( MetaDataBase::CustomWidget *w );
 
     void setGrid( const TQPoint &p );
@@ -131,7 +131,7 @@ public:
 
     TQString templatePath() const { return templPath; }
 
-    void editFunction( const TQString &func, bool rereadSource = FALSE );
+    void editFunction( const TQString &func, bool rereadSource = false );
 
     bool isPreviewing() const { return previewing; }
 
@@ -228,7 +228,7 @@ public slots:
     void fileQuit();
     void fileCloseProject(); // not visible in menu, called from fileClose
     void fileOpen();
-    void fileOpen( const TQString &filter, const TQString &extension, const TQString &filename = "" , bool inProject = TRUE );
+    void fileOpen( const TQString &filter, const TQString &extension, const TQString &filename = "" , bool inProject = true );
     bool fileSave();
     bool fileSaveForm(); // not visible in menu, called from fileSave
     bool fileSaveProject(); // not visible in menu, called from fileSaveProject
@@ -265,7 +265,7 @@ public slots:
     SourceEditor *createSourceEditor( TQObject *object, Project *project,
 				      const TQString &lang = TQString::null,
 				      const TQString &func = TQString::null,
-				      bool rereadSource = FALSE );
+				      bool rereadSource = false );
     void editFormSettings();
     void editProjectSettings();
     void editPixmapCollection();

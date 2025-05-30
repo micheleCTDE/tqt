@@ -83,13 +83,13 @@ bool MenuBarEditorItemPtrDrag::decode( TQDropEvent * e, MenuBarEditorItem ** i )
     TQDataStream stream( data, IO_ReadOnly );
 
     if ( !data.size() )
-	return FALSE;
+	return false;
 
     TQ_LONG p = 0;
     stream >> p;
     *i = ( MenuBarEditorItem *) p;
 
-    return TRUE;
+    return true;
 }
 
 // MenuBarEditorItem ---------------------------------------------------
@@ -98,9 +98,9 @@ MenuBarEditorItem::MenuBarEditorItem( MenuBarEditor * bar, TQObject * parent, co
     : TQObject( parent, name ),
       menuBar( bar ),
       popupMenu( 0 ),
-      visible( TRUE ),
-      separator( FALSE ),
-      removable( FALSE )
+      visible( true ),
+      separator( false ),
+      removable( false )
 { }
 
 MenuBarEditorItem::MenuBarEditorItem( PopupMenuEditor * menu, MenuBarEditor * bar,
@@ -108,9 +108,9 @@ MenuBarEditorItem::MenuBarEditorItem( PopupMenuEditor * menu, MenuBarEditor * ba
     : TQObject( parent, name ),
       menuBar( bar ),
       popupMenu( menu ),
-      visible( TRUE ),
-      separator( FALSE ),
-      removable( TRUE )
+      visible( true ),
+      separator( false ),
+      removable( true )
 {
     text = menu->name();
 }
@@ -120,9 +120,9 @@ MenuBarEditorItem::MenuBarEditorItem( TQActionGroup * actionGroup, MenuBarEditor
     : TQObject( parent, name ),
       menuBar( bar ),
       popupMenu( 0 ),
-      visible( TRUE ),
-      separator( FALSE ),
-      removable( TRUE )
+      visible( true ),
+      separator( false ),
+      removable( true )
 {
     text = actionGroup->menuText();
     popupMenu = new PopupMenuEditor( menuBar->formWindow(), menuBar );
@@ -153,10 +153,10 @@ MenuBarEditor::MenuBarEditor( FormWindow * fw, TQWidget * parent, const char * n
       currentIndex( 0 ),
       itemHeight( 0 ),
       separatorWidth( 32 ),
-      hideWhenEmpty( TRUE ),
-      hasSeparator( FALSE )
+      hideWhenEmpty( true ),
+      hasSeparator( false )
 {
-    setAcceptDrops( TRUE );
+    setAcceptDrops( true );
     setFocusPolicy( StrongFocus );
 
     addItem.setMenuText( tr("new menu") );
@@ -179,7 +179,7 @@ MenuBarEditor::MenuBarEditor( FormWindow * fw, TQWidget * parent, const char * n
 
 MenuBarEditor::~MenuBarEditor()
 {
-    itemList.setAutoDelete( TRUE );
+    itemList.setAutoDelete( true );
 }
 
 FormWindow * MenuBarEditor::formWindow()
@@ -243,9 +243,9 @@ void MenuBarEditor::insertSeparator( int index )
 	return;
 
     MenuBarEditorItem * i = createItem( index );
-    i->setSeparator( TRUE );
+    i->setSeparator( true );
     i->setMenuText( "separator" );
-    hasSeparator = TRUE;
+    hasSeparator = true;
 }
 
 void MenuBarEditor::removeItemAt( int index )
@@ -260,7 +260,7 @@ void MenuBarEditor::removeItem( MenuBarEditorItem * item )
 	 itemList.removeRef( item ) ) {
 
 	if ( item->isSeparator() )
-	    hasSeparator = FALSE;
+	    hasSeparator = false;
 
 	if ( hideWhenEmpty && itemList.count() == 0 )
 	    hide();
@@ -623,20 +623,20 @@ void MenuBarEditor::mouseMoveEvent( TQMouseEvent * e )
 {
     if ( e->state() & TQt::LeftButton ) {
 	if ( ( e->pos() - mousePressPos ).manhattanLength() > 3 ) {
-	    bool itemCreated = FALSE;
-	    bool isSeparator = FALSE;
+	    bool itemCreated = false;
+	    bool isSeparator = false;
 	    draggedItem = item( findItem( mousePressPos ) );
 	    if ( draggedItem == &addItem ) {
 		draggedItem = createItem();
-		itemCreated = TRUE;
+		itemCreated = true;
 	    } else if ( draggedItem == &addSeparator ) {
                 if (hasSeparator) // we can only have one separator
                     return;
 		draggedItem = createItem();
-		draggedItem->setSeparator( TRUE );
+		draggedItem->setSeparator( true );
 		draggedItem->setMenuText( "separator" );
-		isSeparator = TRUE;
-		itemCreated = TRUE;
+		isSeparator = true;
+		itemCreated = true;
 	    } else {
 		isSeparator = draggedItem->isSeparator();
 	    }
@@ -645,7 +645,7 @@ void MenuBarEditor::mouseMoveEvent( TQMouseEvent * e )
 		new MenuBarEditorItemPtrDrag( draggedItem, this );
 	    d->setPixmap( createTextPixmap( draggedItem->menuText() ) );
 	    hideItem();
-	    draggedItem->setVisible( FALSE );
+	    draggedItem->setVisible( false );
 	    update();
 
 	    // If the item is dropped in the same list,
@@ -653,21 +653,21 @@ void MenuBarEditor::mouseMoveEvent( TQMouseEvent * e )
 	    // in the list.
 	    itemList.find( draggedItem );
 	    TQLNode * node = itemList.currentNode();
-	    dropConfirmed = FALSE;
+	    dropConfirmed = false;
 	    d->dragCopy(); // dragevents and stuff happens
 	    if ( draggedItem ) { // item was not dropped
 		if ( itemCreated ) {
 		    removeItem( draggedItem );
 		} else {
 		    hideItem();
-		    draggedItem->setVisible( TRUE );
+		    draggedItem->setVisible( true );
 		    draggedItem = 0;
 		    showItem();
 		}
 	    } else if ( dropConfirmed ) { // item was dropped
-		dropConfirmed = FALSE;
+		dropConfirmed = false;
 		hideItem();
-		itemList.takeNode( node )->setVisible( TRUE );
+		itemList.takeNode( node )->setVisible( true );
 		hasSeparator = isSeparator || hasSeparator;
 		showItem();
 	    } else {
@@ -1012,10 +1012,10 @@ void MenuBarEditor::dropInPlace( MenuBarEditorItem * i, const TQPoint & pos )
     int iidx = itemList.findRef( i );
     if ( iidx != -1 ) { // internal dnd
 	cmd = new MoveMenuCommand( "Item Dragged", formWnd, this, iidx, idx );
-	item( iidx )->setVisible( TRUE );
+	item( iidx )->setVisible( true );
     } else {
 	cmd = new AddMenuCommand( "Add Menu", formWnd, this, i, idx );
-	dropConfirmed = TRUE; // let mouseMoveEvent set the item visible
+	dropConfirmed = true; // let mouseMoveEvent set the item visible
     }
     formWnd->commandHistory()->addCommand( cmd );
     cmd->execute();

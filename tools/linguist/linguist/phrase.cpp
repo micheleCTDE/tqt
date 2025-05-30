@@ -99,7 +99,7 @@ bool QphHandler::startElement( const TQString& /* namespaceURI */,
 	definition.truncate( 0 );
     }
     accum.truncate( 0 );
-    return TRUE;
+    return true;
 }
 
 bool QphHandler::endElement( const TQString& /* namespaceURI */,
@@ -114,13 +114,13 @@ bool QphHandler::endElement( const TQString& /* namespaceURI */,
 	definition = accum;
     else if ( qName == TQString("phrase") )
 	pb->append( Phrase(source, target, definition) );
-    return TRUE;
+    return true;
 }
 
 bool QphHandler::characters( const TQString& ch )
 {
     accum += ch;
-    return TRUE;
+    return true;
 }
 
 bool QphHandler::fatalError( const TQXmlParseException& exception )
@@ -133,23 +133,23 @@ bool QphHandler::fatalError( const TQXmlParseException& exception )
 	TQMessageBox::information( tqApp->mainWidget(),
 				  TQObject::tr("TQt Linguist"), msg );
     }
-    return FALSE;
+    return false;
 }
 
 bool PhraseBook::load( const TQString& filename )
 {
     TQFile f( filename );
     if ( !f.open(IO_ReadOnly) )
-	return FALSE;
+	return false;
 
     TQTextStream t( &f );
     TQXmlInputSource in( t );
     TQXmlSimpleReader reader;
     // don't click on these!
-    reader.setFeature( "http://xml.org/sax/features/namespaces", FALSE );
-    reader.setFeature( "http://xml.org/sax/features/namespace-prefixes", TRUE );
+    reader.setFeature( "http://xml.org/sax/features/namespaces", false );
+    reader.setFeature( "http://xml.org/sax/features/namespace-prefixes", true );
     reader.setFeature( "http://trolltech.com/xml/features/report-whitespace"
-		       "-only-CharData", FALSE );
+		       "-only-CharData", false );
     TQXmlDefaultHandler *hand = new QphHandler( this );
     reader.setContentHandler( hand );
     reader.setErrorHandler( hand );
@@ -168,7 +168,7 @@ bool PhraseBook::save( const TQString& filename ) const
 {
     TQFile f( filename );
     if ( !f.open(IO_WriteOnly) )
-	return FALSE;
+	return false;
 
     TQTextStream t( &f );
     t.setEncoding(TQTextStream::UnicodeUTF8);
@@ -185,5 +185,5 @@ bool PhraseBook::save( const TQString& filename ) const
     }
     t << "</TQPH>\n";
     f.close();
-    return TRUE;
+    return true;
 }

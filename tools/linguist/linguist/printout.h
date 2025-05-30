@@ -56,7 +56,7 @@ public:
     void setRule( Rule rule );
     void setGuide( const TQString& guide );
     void vskip();
-    void flushLine( bool mayBreak = FALSE );
+    void flushLine( bool mayBreak = false );
     void addBox( int percent, const TQString& text = TQString::null,
 		 Style style = Normal,
 		 int halign = TQt::AlignLeft | TQt::WordBreak );

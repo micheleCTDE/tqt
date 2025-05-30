@@ -127,7 +127,7 @@ void TabbedBrowser::zoomOut()
 
 void TabbedBrowser::init()
 {
-    tabLinkUnderline = FALSE;
+    tabLinkUnderline = false;
     tabStyleSheet = new TQStyleSheet( TQStyleSheet::defaultSheet() );
     lastCurrentTab = 0;
     while( tab->count() )
@@ -146,7 +146,7 @@ void TabbedBrowser::init()
     connect( tab, TQ_SIGNAL( currentChanged( TQWidget* ) ),
         mainWindow(), TQ_SLOT( browserTabChanged() ) );
 
-    TQTabBar *tabBar = (TQTabBar*)tab->child( 0, "TQTabBar", FALSE );
+    TQTabBar *tabBar = (TQTabBar*)tab->child( 0, "TQTabBar", false );
     int m = ( tabBar ? style().pixelMetric( TQStyle::PM_TabBarTabVSpace, (TQWidget*)tabBar )
 	      + style().pixelMetric( TQStyle::PM_TabBarBaseHeight, (TQWidget*)tabBar ) : 0 );
     int s = tab->height() - m;
@@ -161,7 +161,7 @@ void TabbedBrowser::init()
     newTabButton->setPalette(pal);
     tab->setCornerWidget( newTabButton, TQt::TopLeft );
     newTabButton->setCursor( arrowCursor );
-    newTabButton->setAutoRaise( TRUE );
+    newTabButton->setAutoRaise( true );
     newTabButton->setPixmap( TQPixmap::fromMimeSource( "addtab.png" ) );
     newTabButton->setFixedSize( s, s );
     TQObject::connect( newTabButton, TQ_SIGNAL( clicked() ), this, TQ_SLOT( newTab() ) );
@@ -171,7 +171,7 @@ void TabbedBrowser::init()
     closeTabButton->setPalette(pal);
     tab->setCornerWidget( closeTabButton, TQt::TopRight );
     closeTabButton->setCursor( arrowCursor );
-    closeTabButton->setAutoRaise( TRUE );
+    closeTabButton->setAutoRaise( true );
     TQIconSet is( TQPixmap::fromMimeSource( "closetab.png") );
     TQPixmap disabledPix = TQPixmap::fromMimeSource( "d_closetab.png" );
     is.setPixmap( disabledPix, TQIconSet::Small, TQIconSet::Disabled );
@@ -179,7 +179,7 @@ void TabbedBrowser::init()
     closeTabButton->setFixedSize( s, s );
     TQObject::connect( closeTabButton, TQ_SIGNAL( clicked() ), this, TQ_SLOT( closeTab() ) );
     TQToolTip::add( closeTabButton, tr( "Close page" ) );
-    closeTabButton->setEnabled( FALSE );
+    closeTabButton->setEnabled( false );
 }
 
 void TabbedBrowser::setMimePath( TQStringList lst )

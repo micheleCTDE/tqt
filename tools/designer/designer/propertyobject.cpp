@@ -43,7 +43,7 @@ PropertyObject::PropertyObject( const TQWidgetList &objs )
 {
     TQPtrVector<TQPtrList<TQMetaObject> > v;
     v.resize( objects.count() );
-    v.setAutoDelete( TRUE );
+    v.setAutoDelete( true );
 
     for ( TQObject *o = objects.first(); o; o = objects.next() ) {
 	const TQMetaObject *m = o->metaObject();
@@ -84,7 +84,7 @@ bool PropertyObject::setProperty( const char *name, const TQVariant& value )
     for ( TQObject *o = objects.first(); o; o = objects.next() )
 	o->setProperty( name, value );
 
-    return TRUE;
+    return true;
 }
 
 TQVariant PropertyObject::property( const char *name ) const
@@ -102,9 +102,9 @@ bool PropertyObject::mdIsPropertyChanged( const TQString &property )
 {
     for ( TQObject *o = objects.first(); o; o = objects.next() ) {
 	if ( MetaDataBase::isPropertyChanged( o, property ) )
-	    return TRUE;
+	    return true;
     }
-    return FALSE;
+    return false;
 }
 
 void PropertyObject::mdSetPropertyComment( const TQString &property, const TQString &comment )

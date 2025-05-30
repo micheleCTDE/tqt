@@ -43,10 +43,10 @@ bool isEmpty( const TQString& line )
     int i = 0;
     while ( i < int(line.length()) ) {
 	if ( !line[i].isSpace() )
-	    return FALSE;
+	    return false;
 	i++;
     }
-    return TRUE;
+    return true;
 }
 	
 
@@ -70,7 +70,7 @@ TQString extractContents( const TQString& line )
 {
     TQString contents;
     int pos = 0;
-    bool inStr = FALSE;
+    bool inStr = false;
     while ( pos < int(line.length())  ) {
 	if ( line[pos] == '"' ) {
 	    inStr = !inStr;

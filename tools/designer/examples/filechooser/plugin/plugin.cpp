@@ -88,7 +88,7 @@ TQString CustomWidgetPlugin::whatsThis( const TQString& feature ) const
 
 bool CustomWidgetPlugin::isContainer( const TQString& ) const
 {
-    return FALSE;
+    return false;
 }
 
 

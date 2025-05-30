@@ -78,7 +78,7 @@ TableEditor::TableEditor( TQWidget* parent,  TQWidget *editWidget, FormWindow *f
 	//	TabWidget->removePage( rows_tab );
 	//	rows_tab->hide();
 	// ## do this in the meantime...
-	TabWidget->setTabEnabled( rows_tab, FALSE );
+	TabWidget->setTabEnabled( rows_tab, false );
     }
 
     if ( formWindow->project() && ::tqt_cast<TQDataTable*>(editTable) ) {
@@ -123,9 +123,9 @@ void TableEditor::columnTextChanged( const TQString &s )
 {
     if ( listColumns->currentItem() == -1 )
 	return;
-    listColumns->blockSignals( TRUE );
+    listColumns->blockSignals( true );
     listColumns->changeItem( s, listColumns->currentItem() );
-    listColumns->blockSignals( FALSE );
+    listColumns->blockSignals( false );
 #ifndef TQT_NO_TABLE
     if ( table->horizontalHeader()->iconSet( listColumns->currentItem() ) )
 	table->horizontalHeader()->setLabel( listColumns->currentItem(),
@@ -155,13 +155,13 @@ void TableEditor::currentColumnChanged( TQListBoxItem *i )
 {
     if ( !i )
 	return;
-    editColumnText->blockSignals( TRUE );
+    editColumnText->blockSignals( true );
     editColumnText->setText( i->text() );
     if ( i->pixmap() )
 	labelColumnPixmap->setPixmap( *i->pixmap() );
     else
 	labelColumnPixmap->setText( "" );
-    editColumnText->blockSignals( FALSE );
+    editColumnText->blockSignals( false );
 
 #ifndef TQT_NO_SQL
     if ( ::tqt_cast<TQDataTable*>(editTable) ) {
@@ -182,24 +182,24 @@ void TableEditor::currentFieldChanged( const TQString &s )
 	return;
     fieldMap.remove( listColumns->currentItem() );
     fieldMap.insert( listColumns->currentItem(), s );
-    editColumnText->blockSignals( TRUE ); //## necessary
+    editColumnText->blockSignals( true ); //## necessary
     TQString newColText = s.mid(0,1).upper() + s.mid(1);
     editColumnText->setText( newColText );
     columnTextChanged( newColText );
-    editColumnText->blockSignals( FALSE );
+    editColumnText->blockSignals( false );
 }
 
 void TableEditor::currentRowChanged( TQListBoxItem *i )
 {
     if ( !i )
 	return;
-    editRowText->blockSignals( TRUE );
+    editRowText->blockSignals( true );
     editRowText->setText( i->text() );
     if ( i->pixmap() )
 	labelRowPixmap->setPixmap( *i->pixmap() );
     else
 	labelRowPixmap->setText( "" );
-    editRowText->blockSignals( FALSE );
+    editRowText->blockSignals( false );
 }
 
 void TableEditor::deleteColumnClicked()
@@ -212,7 +212,7 @@ void TableEditor::deleteColumnClicked()
     readColumns();
     if ( listColumns->firstItem() ) {
 	listColumns->setCurrentItem( listColumns->firstItem() );
-	listColumns->setSelected( listColumns->firstItem(), TRUE );
+	listColumns->setSelected( listColumns->firstItem(), true );
     }
 #endif
 }
@@ -227,7 +227,7 @@ void TableEditor::deleteRowClicked()
     readRows();
     if ( listRows->firstItem() ) {
 	listRows->setCurrentItem( listRows->firstItem() );
-	listRows->setSelected( listRows->firstItem(), TRUE );
+	listRows->setSelected( listRows->firstItem(), true );
     }
 #endif
 }
@@ -238,7 +238,7 @@ void TableEditor::newColumnClicked()
     table->setNumCols( table->numCols() + 1 );
     TQMap<TQString, bool> m;
     for ( int i = 0; i < table->numCols() - 1; ++i )
-	m.insert( table->horizontalHeader()->label( i ), TRUE );
+	m.insert( table->horizontalHeader()->label( i ), true );
     int n = table->numCols() - 1;
     TQString t = TQString::number( n );
     while ( m.find( t ) != m.end() )
@@ -247,7 +247,7 @@ void TableEditor::newColumnClicked()
     listColumns->insertItem( t );
     TQListBoxItem *item = listColumns->item( listColumns->count() - 1 );
     listColumns->setCurrentItem( item );
-    listColumns->setSelected( item, TRUE );
+    listColumns->setSelected( item, true );
 #ifndef TQT_NO_SQL
     if ( ::tqt_cast<TQDataTable*>(editTable) ) {
 	comboFields->setFocus();
@@ -266,7 +266,7 @@ void TableEditor::newRowClicked()
     table->setNumRows( table->numRows() + 1 );
     TQMap<TQString, bool> m;
     for ( int i = 0; i < table->numRows() - 1; ++i )
-	m.insert( table->verticalHeader()->label( i ), TRUE );
+	m.insert( table->verticalHeader()->label( i ), true );
     int n = table->numRows() - 1;
     TQString t = TQString::number( n );
     while ( m.find( t ) != m.end() )
@@ -275,7 +275,7 @@ void TableEditor::newRowClicked()
     listRows->insertItem( t );
     TQListBoxItem *item = listRows->item( listRows->count() - 1 );
     listRows->setCurrentItem( item );
-    listRows->setSelected( item, TRUE );
+    listRows->setSelected( item, true );
 #endif
 }
 
@@ -304,9 +304,9 @@ void TableEditor::rowTextChanged( const TQString &s )
     if ( listRows->currentItem() == -1 )
 	return;
 #ifndef TQT_NO_TABLE
-    listRows->blockSignals(TRUE);
+    listRows->blockSignals(true);
     listRows->changeItem( s, listRows->currentItem() );
-    listRows->blockSignals(FALSE);
+    listRows->blockSignals(false);
     if ( table->verticalHeader()->iconSet( listRows->currentItem() ) )
 	table->verticalHeader()->setLabel( listRows->currentItem(),
 					     *table->verticalHeader()->iconSet( listRows->currentItem() ), s );
@@ -436,7 +436,7 @@ void TableEditor::readFromTable()
 
     if ( listColumns->firstItem() ) {
 	listColumns->setCurrentItem( listColumns->firstItem() );
-	listColumns->setSelected( listColumns->firstItem(), TRUE );
+	listColumns->setSelected( listColumns->firstItem(), true );
     }
 
     TQHeader *rows = editTable->verticalHeader();
@@ -455,7 +455,7 @@ void TableEditor::readFromTable()
 
     if ( listRows->firstItem() ) {
 	listRows->setCurrentItem( listRows->firstItem() );
-	listRows->setSelected( listRows->firstItem(), TRUE );
+	listRows->setSelected( listRows->firstItem(), true );
     }
 #endif
 }

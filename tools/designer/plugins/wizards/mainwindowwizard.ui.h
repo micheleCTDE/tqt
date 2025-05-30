@@ -37,10 +37,10 @@ void MainWindowWizardBase::init()
     dIface = 0;
     dfw = 0;
     widget = 0;
-    setHelpEnabled( menuToolbarPage, FALSE );
-    setHelpEnabled( toolbarsPage, FALSE );
-    setHelpEnabled( finishPage, FALSE );
-    setFinishEnabled( finishPage, TRUE );
+    setHelpEnabled( menuToolbarPage, false );
+    setHelpEnabled( toolbarsPage, false );
+    setHelpEnabled( finishPage, false );
+    setFinishEnabled( finishPage, true );
 }
 
 void MainWindowWizardBase::destroy()
@@ -114,7 +114,7 @@ void MainWindowWizardBase::accept()
 	return;
     }
 
-    setFinishEnabled( finishPage, FALSE );
+    setFinishEnabled( finishPage, false );
 
     TQPixmap pix;
 
@@ -297,7 +297,7 @@ void MainWindowWizardBase::getPixmap( const TQString & n, TQPixmap & pix )
     DesignerProject *pro = dIface->currentProject();
     if ( !pro || pro->projectName() == "<No Project>" )
 	return;
-    pro->pixmapCollection()->addPixmap( pix, n, FALSE );
+    pro->pixmapCollection()->addPixmap( pix, n, false );
 }
 
 void MainWindowWizardBase::pageSelected( const TQString & )

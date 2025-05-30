@@ -150,7 +150,7 @@ public:
     void setTables( const TQStringList & );
     TQMap<TQString, TQStringList> fields() const;
     void setFields( const TQMap<TQString, TQStringList> & );
-    void open( bool suppressDialog = TRUE ) const;
+    void open( bool suppressDialog = true ) const;
     void close() const;
     TQSqlDatabase* connection();
 private:
@@ -213,7 +213,7 @@ public:
     void setCurrentWidget( TQWidget * );
     TQPtrList<TQAction> actionList() const;
     TQAction *createAction( const TQString& text, const TQIconSet& icon, const TQString& menuText, int accel,
-			   TQObject* parent, const char* name = 0, bool toggle = FALSE );
+			   TQObject* parent, const char* name = 0, bool toggle = false );
     void addAction( TQAction * );
     void removeAction( TQAction * );
     void preview() const;

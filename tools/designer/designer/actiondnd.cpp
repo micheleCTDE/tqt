@@ -111,12 +111,12 @@ bool TQDesignerAction::addTo( TQWidget *w )
 	return TQAction::addTo( w );
 
     if ( ::tqt_cast<TQPopupMenu*>(w) )
-	return FALSE;
+	return false;
 
-    widgetToInsert->reparent( w, TQPoint( 0, 0 ), FALSE );
+    widgetToInsert->reparent( w, TQPoint( 0, 0 ), false );
     widgetToInsert->show();
     addedTo( widgetToInsert, w );
-    return TRUE;
+    return true;
 }
 
 bool TQDesignerAction::removeFrom( TQWidget *w )
@@ -125,15 +125,15 @@ bool TQDesignerAction::removeFrom( TQWidget *w )
 	return TQAction::removeFrom( w );
 
     remove();
-    return TRUE;
+    return true;
 }
 
 void TQDesignerAction::remove()
 {
     if ( !widgetToInsert )
 	return;
-    MainWindow::self->formWindow()->selectWidget( widgetToInsert, FALSE );
-    widgetToInsert->reparent( 0, TQPoint( 0, 0 ), FALSE );
+    MainWindow::self->formWindow()->selectWidget( widgetToInsert, false );
+    widgetToInsert->reparent( 0, TQPoint( 0, 0 ), false );
 }
 
 class TQDesignerIndicatorWidget : public TQWidget
@@ -204,25 +204,25 @@ bool TQSeparatorAction::addTo( TQWidget *w )
     if ( ::tqt_cast<TQToolBar*>(w) ) {
 	TQToolBar *tb = (TQToolBar*)w;
 	wid = new TQDesignerToolBarSeparator( tb->orientation(), tb );
-	return TRUE;
+	return true;
     } else if ( ::tqt_cast<TQPopupMenu*>(w) ) {
 	idx = ( (TQPopupMenu*)w )->count();
 	( (TQPopupMenu*)w )->insertSeparator( idx );
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 }
 
 bool TQSeparatorAction::removeFrom( TQWidget *w )
 {
     if ( ::tqt_cast<TQToolBar*>(w) ) {
 	delete wid;
-	return TRUE;
+	return true;
     } else if ( ::tqt_cast<TQPopupMenu*>(w) ) {
 	( (TQPopupMenu*)w )->removeItemAt( idx );
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 }
 
 TQWidget *TQSeparatorAction::widget() const
@@ -236,31 +236,31 @@ TQDesignerToolBar::TQDesignerToolBar( TQMainWindow *mw )
     : TQToolBar( mw ), lastIndicatorPos( -1, -1 )
 {
     insertAnchor = 0;
-    afterAnchor = TRUE;
-    setAcceptDrops( TRUE );
+    afterAnchor = true;
+    setAcceptDrops( true );
     MetaDataBase::addEntry( this );
     lastIndicatorPos = TQPoint( -1, -1 );
     indicator = new TQDesignerIndicatorWidget( this );
     indicator->hide();
     installEventFilter( this );
-    widgetInserting = FALSE;
+    widgetInserting = false;
     findFormWindow();
-    mw->setDockEnabled( DockTornOff, FALSE );
+    mw->setDockEnabled( DockTornOff, false );
 }
 
 TQDesignerToolBar::TQDesignerToolBar( TQMainWindow *mw, Dock dock )
     : TQToolBar( TQString::null, mw, dock), lastIndicatorPos( -1, -1 )
 {
     insertAnchor = 0;
-    afterAnchor = TRUE;
-    setAcceptDrops( TRUE );
+    afterAnchor = true;
+    setAcceptDrops( true );
     indicator = new TQDesignerIndicatorWidget( this );
     indicator->hide();
     MetaDataBase::addEntry( this );
     installEventFilter( this );
-    widgetInserting = FALSE;
+    widgetInserting = false;
     findFormWindow();
-    mw->setDockEnabled( DockTornOff, FALSE );
+    mw->setDockEnabled( DockTornOff, false );
 }
 
 void TQDesignerToolBar::findFormWindow()
@@ -304,7 +304,7 @@ bool TQDesignerToolBar::eventFilter( TQObject *o, TQEvent *e )
     if ( o == this && e->type() == TQEvent::MouseButtonPress &&
 	 ( ( TQMouseEvent*)e )->button() == LeftButton ) {
 	mousePressEvent( (TQMouseEvent*)e );
-	return TRUE;
+	return true;
     }
 
     if ( o == this )
@@ -314,30 +314,30 @@ bool TQDesignerToolBar::eventFilter( TQObject *o, TQEvent *e )
 	TQMouseEvent *ke = (TQMouseEvent*)e;
 	fixObject( o );
 	if ( !o )
-	    return FALSE;
+	    return false;
 	buttonMousePressEvent( ke, o );
-	return TRUE;
+	return true;
     } else if(e->type() == TQEvent::ContextMenu ) {
 	TQContextMenuEvent *ce = (TQContextMenuEvent*)e;
 	fixObject( o );
 	if( !o )
-	    return FALSE;
+	    return false;
 	buttonContextMenuEvent( ce, o );
-	return TRUE;
+	return true;
     } else if ( e->type() == TQEvent::MouseMove ) {
 	TQMouseEvent *ke = (TQMouseEvent*)e;
 	fixObject( o );
 	if ( !o )
-	    return FALSE;
+	    return false;
 	buttonMouseMoveEvent( ke, o );
-	return TRUE;
+	return true;
     } else if ( e->type() == TQEvent::MouseButtonRelease ) {
 	TQMouseEvent *ke = (TQMouseEvent*)e;
 	fixObject( o );
 	if ( !o )
-	    return FALSE;
+	    return false;
 	buttonMouseReleaseEvent( ke, o );
-	return TRUE;
+	return true;
     } else if ( e->type() == TQEvent::DragEnter ) {
 	TQDragEnterEvent *de = (TQDragEnterEvent*)e;
 	if (ActionDrag::canDecode(de))
@@ -375,20 +375,20 @@ void TQDesignerToolBar::contextMenuEvent( TQContextMenuEvent *e )
 
 void TQDesignerToolBar::mousePressEvent( TQMouseEvent *e )
 {
-    widgetInserting = FALSE;
+    widgetInserting = false;
     if ( e->button() == LeftButton &&
 	 MainWindow::self->currentTool() != POINTER_TOOL &&
 	 MainWindow::self->currentTool() != ORDER_TOOL &&
 	 MainWindow::self->currentTool() != CONNECT_TOOL &&
 	 MainWindow::self->currentTool() != BUDDY_TOOL )
-	widgetInserting = TRUE;
+	widgetInserting = true;
 }
 
 void TQDesignerToolBar::mouseReleaseEvent( TQMouseEvent *e )
 {
     if ( widgetInserting )
 	doInsertWidget( mapFromGlobal( e->globalPos() ) );
-    widgetInserting = FALSE;
+    widgetInserting = false;
 }
 
 void TQDesignerToolBar::buttonMouseReleaseEvent( TQMouseEvent *e, TQObject *w )
@@ -396,10 +396,10 @@ void TQDesignerToolBar::buttonMouseReleaseEvent( TQMouseEvent *e, TQObject *w )
     if ( widgetInserting )
 	doInsertWidget( mapFromGlobal( e->globalPos() ) );
     else if ( w->isWidgetType() && formWindow->widgets()->find( w ) ) {
-	formWindow->clearSelection( FALSE );
+	formWindow->clearSelection( false );
 	formWindow->selectWidget( w );
     }
-    widgetInserting = FALSE;
+    widgetInserting = false;
 }
 
 void TQDesignerToolBar::buttonContextMenuEvent( TQContextMenuEvent *e, TQObject *o )
@@ -455,7 +455,7 @@ void TQDesignerToolBar::buttonContextMenuEvent( TQContextMenuEvent *e, TQObject 
 
 void TQDesignerToolBar::buttonMousePressEvent( TQMouseEvent *e, TQObject * )
 {
-    widgetInserting = FALSE;
+    widgetInserting = false;
 
     if ( e->button() == MidButton )
 	return;
@@ -465,7 +465,7 @@ void TQDesignerToolBar::buttonMousePressEvent( TQMouseEvent *e, TQObject * )
 	 MainWindow::self->currentTool() != ORDER_TOOL &&
 	 MainWindow::self->currentTool() != CONNECT_TOOL &&
 	 MainWindow::self->currentTool() != BUDDY_TOOL ) {
-	    widgetInserting = TRUE;
+	    widgetInserting = true;
 	    return;
     }
 
@@ -517,7 +517,7 @@ void TQDesignerToolBar::buttonMouseMoveEvent( TQMouseEvent *e, TQObject *o )
     drag->setPixmap( a->iconSet().pixmap() );
     if ( ::tqt_cast<TQDesignerAction*>(a) ) {
 	if ( formWindow->widgets()->find( ( (TQDesignerAction*)a )->widget() ) )
-	    formWindow->selectWidget( ( (TQDesignerAction*)a )->widget(), FALSE );
+	    formWindow->selectWidget( ( (TQDesignerAction*)a )->widget(), false );
     }
     if ( !drag->drag() ) {
 	AddActionToToolBarCommand *cmd = new AddActionToToolBarCommand( tr( "Add Action '%1' to Toolbar '%2'" ).
@@ -534,7 +534,7 @@ void TQDesignerToolBar::buttonMouseMoveEvent( TQMouseEvent *e, TQObject *o )
 
 void TQDesignerToolBar::dragEnterEvent( TQDragEnterEvent *e )
 {
-    widgetInserting = FALSE;
+    widgetInserting = false;
     lastIndicatorPos = TQPoint( -1, -1 );
     if (ActionDrag::canDecode(e))
 	e->accept();
@@ -552,7 +552,7 @@ void TQDesignerToolBar::dragLeaveEvent( TQDragLeaveEvent * )
 {
     indicator->hide();
     insertAnchor = 0;
-    afterAnchor = TRUE;
+    afterAnchor = true;
 }
 
 void TQDesignerToolBar::dropEvent( TQDropEvent *e )
@@ -631,7 +631,7 @@ TQPoint TQDesignerToolBar::calcIndicatorPos( const TQPoint &pos )
     if ( orientation() == Horizontal ) {
 	TQPoint pnt( width() - 2, 0 );
 	insertAnchor = 0;
-	afterAnchor = TRUE;
+	afterAnchor = true;
 	if ( !children() )
 	    return pnt;
 	pnt = TQPoint( 13, 0 );
@@ -645,7 +645,7 @@ TQPoint TQDesignerToolBar::calcIndicatorPos( const TQPoint &pos )
 		if ( w->x() < pos.x() ) {
 		    pnt.setX( w->x() + w->width() + 1 );
 		    insertAnchor = w;
-		    afterAnchor = TRUE;
+		    afterAnchor = true;
 		}
 	    }
 	}
@@ -653,7 +653,7 @@ TQPoint TQDesignerToolBar::calcIndicatorPos( const TQPoint &pos )
     } else {
 	TQPoint pnt( 0, height() - 2 );
 	insertAnchor = 0;
-	afterAnchor = TRUE;
+	afterAnchor = true;
 	if ( !children() )
 	    return pnt;
 	pnt = TQPoint( 0, 13 );
@@ -667,7 +667,7 @@ TQPoint TQDesignerToolBar::calcIndicatorPos( const TQPoint &pos )
 		if ( w->y() < pos.y() ) {
 		    pnt.setY( w->y() + w->height() + 1 );
 		    insertAnchor = w;
-		    afterAnchor = TRUE;
+		    afterAnchor = true;
 		}
 	    }
 	}
@@ -704,9 +704,9 @@ void TQDesignerToolBar::doInsertWidget( const TQPoint &p )
     if ( formWindow != MainWindow::self->formWindow() )
 	return;
     calcIndicatorPos( p );
-    TQWidget *w = WidgetFactory::create( MainWindow::self->currentTool(), this, 0, TRUE );
+    TQWidget *w = WidgetFactory::create( MainWindow::self->currentTool(), this, 0, true );
     installEventFilters( w );
-    MainWindow::self->formWindow()->insertWidget( w, TRUE );
+    MainWindow::self->formWindow()->insertWidget( w, true );
     TQDesignerAction *a = new TQDesignerAction( w, parent() );
     int index = actionList.findRef( *actionMap.find( insertAnchor ) );
     if ( index != -1 && afterAnchor )

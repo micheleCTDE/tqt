@@ -64,9 +64,9 @@ bool PreviewWidget::eventFilter(TQObject *, TQEvent *e)
     case TQEvent::KeyRelease:
     case TQEvent::Enter:
     case TQEvent::Leave:
-	return TRUE; // ignore;
+	return true; // ignore;
     default:
 	break;
     }
-    return FALSE;
+    return false;
 }

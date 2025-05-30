@@ -100,12 +100,12 @@ separate function.
         if ( ang == degrees )
             return;
         ang = degrees;
-        <a href="ntqwidget.html#repaint">repaint</a>( cannonRect(), FALSE );
+        <a href="ntqwidget.html#repaint">repaint</a>( cannonRect(), false );
         emit angleChanged( ang );
     }
 </pre>
 <p> We have made a slight change in the setAngle() function. It repaints
-only the portion of the widget that contains the cannon. The FALSE
+only the portion of the widget that contains the cannon. The false
 argument indicates that the specified rectangle should not be erased
 before a paint event is sent to the widget. This speeds up and smooths
 the drawing a little bit.

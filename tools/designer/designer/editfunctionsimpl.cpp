@@ -52,7 +52,7 @@
 #include <ntqcheckbox.h>
 
 EditFunctions::EditFunctions( TQWidget *parent, FormWindow *fw, bool justSlots )
-    : EditFunctionsBase( parent, 0, TRUE ), formWindow( fw )
+    : EditFunctionsBase( parent, 0, true ), formWindow( fw )
 {
     connect( helpButton, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
 
@@ -97,8 +97,8 @@ EditFunctions::EditFunctions( TQWidget *parent, FormWindow *fw, bool justSlots )
 	}
     }
 
-    boxProperties->setEnabled( FALSE );
-    functionName->setValidator( new AsciiValidator( TRUE, functionName ) );
+    boxProperties->setEnabled( false );
+    functionName->setValidator( new AsciiValidator( true, functionName ) );
 
     if ( functionListView->firstChild() )
 	functionListView->setCurrentItem( functionListView->firstChild() );
@@ -109,7 +109,7 @@ EditFunctions::EditFunctions( TQWidget *parent, FormWindow *fw, bool justSlots )
     // Enable rename for all TQListViewItems
     TQListViewItemIterator lvit = functionListView->firstChild();
     for ( ; *lvit; lvit++ )
-	(*lvit)->setRenameEnabled( 0, TRUE );
+	(*lvit)->setRenameEnabled( 0, true );
     
     // Connect listview signal to signal-relay
     TQObject::connect( functionListView,
@@ -139,12 +139,12 @@ void EditFunctions::okClicked()
     TQValueList<MetaDataBase::Function>::Iterator fit;
     if ( !functionList.isEmpty() ) {
 	for ( fit = functionList.begin(); fit != functionList.end(); ++fit ) {
-	    bool functionFound = FALSE;
+	    bool functionFound = false;
 	    TQValueList<FunctItem>::Iterator it = functList.begin();
 	    for ( ; it != functList.end(); ++it ) {
 		if ( MetaDataBase::normalizeFunction( (*it).oldName ) ==
 		     MetaDataBase::normalizeFunction( (*fit).function ) ) {
-		    functionFound = TRUE;
+		    functionFound = true;
 		    break;
 		}
 	    }
@@ -158,7 +158,7 @@ void EditFunctions::okClicked()
 	}
     }
 
-    bool invalidFunctions = FALSE;
+    bool invalidFunctions = false;
     TQValueList<FunctItem> invalidItems;
 
     if ( !functList.isEmpty() ) {
@@ -181,15 +181,15 @@ void EditFunctions::okClicked()
 	    bool illegalSpace = s.find( ' ' ) != -1 && s.find( ' ' ) < s.find( '(' );
 
 	    if ( startNum || noParens || illegalSpace || lst.find( function.function ) != -1 ) {
-		invalidFunctions = TRUE;
+		invalidFunctions = true;
 		invalidItems.append( (*it) );
 		continue;
 	    }
-	    bool functionFound = FALSE;
+	    bool functionFound = false;
 	    for ( fit = functionList.begin(); fit != functionList.end(); ++fit ) {
 		if ( MetaDataBase::normalizeFunction( (*fit).function ) ==
 		     MetaDataBase::normalizeFunction( (*it).oldName ) ) {
-		    functionFound = TRUE;
+		    functionFound = true;
 		    break;
 		}
 	    }
@@ -220,12 +220,12 @@ void EditFunctions::okClicked()
 				       "Remove these functions?" ), tr( "&Yes" ), tr( "&No" ) ) == 0 ) {
 	    TQValueList<FunctItem>::Iterator it = functList.begin();
 	    while ( it != functList.end() ) {
-		bool found = FALSE;
+		bool found = false;
 		TQValueList<FunctItem>::Iterator vit = invalidItems.begin();
 		for ( ; vit != invalidItems.end(); ++vit ) {
 		    if ( (*vit).newName == (*it).newName ) {
 			invalidItems.remove( vit );
-			found = TRUE;
+			found = true;
 			break;
 		    }
 		}
@@ -239,7 +239,7 @@ void EditFunctions::okClicked()
 			    functionIds.remove( fit );
 			    delete litem;
 			    if ( functionListView->currentItem() )
-				functionListView->setSelected( functionListView->currentItem(), TRUE );
+				functionListView->setSelected( functionListView->currentItem(), true );
 			    currentItemChanged( functionListView->currentItem() );
 			    break;
 			}
@@ -251,7 +251,7 @@ void EditFunctions::okClicked()
 	    }
 	    if ( functionListView->firstChild() ) {
 		functionListView->setCurrentItem( functionListView->firstChild() );
-		functionListView->setSelected( functionListView->firstChild(), TRUE );
+		functionListView->setSelected( functionListView->firstChild(), true );
 	    }
 	}
 	formWindow->mainWindow()->objectHierarchy()->updateFormDefinitionView();
@@ -272,7 +272,7 @@ void EditFunctions::functionAdd( const TQString &access, const TQString &type )
 {
     TQListViewItem *i = new TQListViewItem( functionListView );
     i->setPixmap( 0, TQPixmap::fromMimeSource( "designer_editslots.png" ) );
-    i->setRenameEnabled( 0, TRUE );
+    i->setRenameEnabled( 0, true );
     i->setText( 1, "void" );
     i->setText( 2, "virtual" );
 
@@ -303,7 +303,7 @@ void EditFunctions::functionAdd( const TQString &access, const TQString &type )
     }
     
     functionListView->setCurrentItem( i );
-    functionListView->setSelected( i, TRUE );
+    functionListView->setSelected( i, true );
     functionListView->ensureItemVisible( i );
     functionName->setFocus();
     functionName->selectAll();
@@ -331,7 +331,7 @@ void EditFunctions::functionRemove()
     if ( !functionListView->currentItem() )
 	return;
 
-    functionListView->blockSignals( TRUE );
+    functionListView->blockSignals( true );
     removedFunctions << MetaDataBase::normalizeFunction( functionListView->currentItem()->text( 0 ) );
     int delId = functionIds[ functionListView->currentItem() ];
     TQValueList<FunctItem>::Iterator it = functList.begin();
@@ -345,24 +345,24 @@ void EditFunctions::functionRemove()
     functionIds.remove( functionListView->currentItem() );
     delete functionListView->currentItem();
     if ( functionListView->currentItem() )
-	functionListView->setSelected( functionListView->currentItem(), TRUE );
-    functionListView->blockSignals( FALSE );
+	functionListView->setSelected( functionListView->currentItem(), true );
+    functionListView->blockSignals( false );
     currentItemChanged( functionListView->currentItem() );
 }
 
 void EditFunctions::currentItemChanged( TQListViewItem *i )
 {
-    functionName->blockSignals( TRUE );
+    functionName->blockSignals( true );
     functionName->setText( "" );
     functionAccess->setCurrentItem( 0 );
-    functionName->blockSignals( FALSE );
+    functionName->blockSignals( false );
 
     if ( !i ) {
-	boxProperties->setEnabled( FALSE );
+	boxProperties->setEnabled( false );
 	return;
     }
 
-    functionName->blockSignals( TRUE );
+    functionName->blockSignals( true );
     functionName->setText( i->text( 0 ) );
     editType->setText( i->text( 1 ) );
     TQString specifier = i->text( 2 );
@@ -387,8 +387,8 @@ void EditFunctions::currentItemChanged( TQListViewItem *i )
     else
 	functionType->setCurrentItem( 1 );
 
-    functionName->blockSignals( FALSE );
-    boxProperties->setEnabled( TRUE );
+    functionName->blockSignals( false );
+    boxProperties->setEnabled( true );
 }
 
 void EditFunctions::currentTextChanged( const TQString &txt )
@@ -492,7 +492,7 @@ void EditFunctions::setCurrentFunction( const TQString &function )
     while ( it.current() ) {
 	if ( MetaDataBase::normalizeFunction( it.current()->text( 0 ) ) == function ) {
 	    functionListView->setCurrentItem( it.current() );
-	    functionListView->setSelected( it.current(), TRUE );
+	    functionListView->setSelected( it.current(), true );
 	    currentItemChanged( it.current() );
 	    return;
 	}
@@ -527,7 +527,7 @@ void EditFunctions::displaySlots( bool justSlots )
     }
 
     if ( functionListView->firstChild() )
-	functionListView->setSelected( functionListView->firstChild(), TRUE );
+	functionListView->setSelected( functionListView->firstChild(), true );
 }
 
 void EditFunctions::emitItemRenamed( TQListViewItem *, int, const TQString & text )

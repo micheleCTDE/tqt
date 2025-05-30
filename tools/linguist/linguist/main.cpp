@@ -52,7 +52,7 @@ int main( int argc, char **argv )
     translator.load( TQString( "linguist_" ) + TQTextCodec::locale(), "." );
     app.installTranslator( &translator );
 
-    bool showSplash = TRUE;
+    bool showSplash = true;
 
     TQString keybase("/TQt Linguist/3.1/");
     TQSettings config;
@@ -77,7 +77,7 @@ int main( int argc, char **argv )
     if ( app.argc() > 1 )
 	tw->openFile( TQString(app.argv()[app.argc() - 1]) );
 
-    if ( config.readBoolEntry( keybase + "Geometry/MainwindowMaximized", FALSE ) )
+    if ( config.readBoolEntry( keybase + "Geometry/MainwindowMaximized", false ) )
 	tw->showMaximized();
     else
 	tw->show();

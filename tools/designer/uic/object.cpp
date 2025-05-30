@@ -88,7 +88,7 @@ void Uic::createObjectDecl( const TQDomElement& e )
   \sa createObjectDecl()
  */
 
-static bool createdCentralWidget = FALSE;
+static bool createdCentralWidget = false;
 
 TQString Uic::createObjectImpl( const TQDomElement &e, const TQString& parentClass, const TQString& par, const TQString& layout )
 {
@@ -96,7 +96,7 @@ TQString Uic::createObjectImpl( const TQDomElement &e, const TQString& parentCla
     if ( parent == "this" && isMainWindow ) {
 	if ( !createdCentralWidget )
 	    out << indent << "setCentralWidget( new TQWidget( this, \"qt_central_widget\" ) );" << endl;
-	createdCentralWidget = TRUE;
+	createdCentralWidget = true;
 	parent = "centralWidget()";
     }
     TQDomElement n;
@@ -164,7 +164,7 @@ TQString Uic::createObjectImpl( const TQDomElement &e, const TQString& parentCla
 
     lastItem = "0";
     // set the properties and insert items
-    bool hadFrameShadow = FALSE;
+    bool hadFrameShadow = false;
     for ( n = e.firstChild().toElement(); !n.isNull(); n = n.nextSibling().toElement() ) {
 	if ( n.tagName() == "property" ) {
 	    bool stdset = stdsetdef;
@@ -179,7 +179,7 @@ TQString Uic::createObjectImpl( const TQDomElement &e, const TQString& parentCla
 	    if ( prop == "name" )
 		continue;
 	    if ( isLine && prop == "frameShadow" )
-		hadFrameShadow = TRUE;
+		hadFrameShadow = true;
 	    if ( prop == "buddy" && value.startsWith("\"") && value.endsWith("\"") ) {
 		buddies << Buddy( objName, value.mid(1, value.length() - 2 ) );
 		continue;
@@ -628,12 +628,12 @@ TQString Uic::setObjectProperty( const TQString& objClass, const TQString& obj, 
 	    TQString palette = "pal";
 	    if ( !pal_used ) {
 		out << indent << "TQPalette " << palette << ";" << endl;
-		pal_used = TRUE;
+		pal_used = true;
 	    }
 	    TQString cg = "cg";
 	    if ( !cg_used ) {
 		out << indent << "TQColorGroup " << cg << ";" << endl;
-		cg_used = TRUE;
+		cg_used = true;
 	    }
 	    n = e.firstChild().toElement();
 	    while ( !n.isNull() && n.tagName() != "active" )

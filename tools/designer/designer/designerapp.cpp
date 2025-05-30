@@ -77,7 +77,7 @@ TQ_EXPORT TQSplashScreen *DesignerApplication::showSplash()
 
     TQRect mainRect;
     TQString keybase = settingsKey();
-    bool show = config.readBoolEntry( keybase + "SplashScreen", TRUE );
+    bool show = config.readBoolEntry( keybase + "SplashScreen", true );
     mainRect.setX( config.readNumEntry( keybase + "Geometries/MainwindowX", 0 ) );
     mainRect.setY( config.readNumEntry( keybase + "Geometries/MainwindowY", 0 ) );
     mainRect.setWidth( config.readNumEntry( keybase + "Geometries/MainwindowWidth", 500 ) );
@@ -156,7 +156,7 @@ bool DesignerApplication::winEventFilter( MSG *msg )
 		TQObjectList* l = MainWindow::self->queryList( "FormWindow" );
 		FormWindow* fw = (FormWindow*) l->first();
 		FormWindow* totop = 0;
-		bool haveit = FALSE;
+		bool haveit = false;
 		while ( fw ) {
 		    haveit = haveit || fw->fileName() == arg;
 		    if ( haveit )
@@ -166,7 +166,7 @@ bool DesignerApplication::winEventFilter( MSG *msg )
 		}
 
 		if ( !haveit ) {
-		    FlashWindow( MainWindow::self->winId(), TRUE );
+		    FlashWindow( MainWindow::self->winId(), true );
 		    MainWindow::self->openFormWindow( arg );
 		} else if ( totop ) {
 		    totop->setFocus();
@@ -174,7 +174,7 @@ bool DesignerApplication::winEventFilter( MSG *msg )
 		delete l;
 	    }
 	}
-	return TRUE;
+	return true;
     }
     return TQApplication::winEventFilter( msg );
 }

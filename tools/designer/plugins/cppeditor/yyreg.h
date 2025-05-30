@@ -41,7 +41,7 @@
 class CppFunction
 {
 public:
-    CppFunction() : cnst( FALSE ), lineno1( 0 ), lineno2( 0 ) { }
+    CppFunction() : cnst( false ), lineno1( 0 ), lineno2( 0 ) { }
 
     void setReturnType( const TQString& r ) { ret = r; }
     void setScopedName( const TQString& n ) { nam = n; }
@@ -67,7 +67,7 @@ public:
     int closingBraceLineNum() const { return lineno2; }
 
 #if defined(TQ_FULL_TEMPLATE_INSTANTIATION)
-    bool operator==( const CppFunction& ) const { return FALSE; }
+    bool operator==( const CppFunction& ) const { return false; }
 #endif
 
 private:

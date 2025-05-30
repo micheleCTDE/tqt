@@ -56,8 +56,8 @@
 #endif
 
 HelpWindow::HelpWindow( MainWindow *w, TQWidget *parent, const char *name )
-    : TQTextBrowser( parent, name ), mw( w ), blockScroll( FALSE ),
-      shiftPressed( FALSE ), newWindow( FALSE )
+    : TQTextBrowser( parent, name ), mw( w ), blockScroll( false ),
+      shiftPressed( false ), newWindow( false )
 {
     connect(this, TQ_SIGNAL(forwardAvailable(bool)), this, TQ_SLOT(updateForward(bool)));
     connect(this, TQ_SIGNAL(backwardAvailable(bool)), this, TQ_SLOT(updateBackward(bool)));
@@ -78,7 +78,7 @@ void HelpWindow::setSource( const TQString &name )
 	TQFileInfo linkInfo( name );
 	TQString target = name;
 	if( linkInfo.isRelative() )
-	    target = currentInfo.dirPath( TRUE ) + "/" + name;
+	    target = currentInfo.dirPath( true ) + "/" + name;
 
 	nmw->setup();	
 	nmw->move( mw->geometry().topLeft() );
@@ -170,9 +170,9 @@ void HelpWindow::openLinkInNewWindow()
 {
     if ( lastAnchor.isEmpty() )
 	return;
-    newWindow = TRUE;
+    newWindow = true;
     setSource(lastAnchor);
-    newWindow = FALSE;
+    newWindow = false;
 }
 
 void HelpWindow::openLinkInNewWindow( const TQString &link )

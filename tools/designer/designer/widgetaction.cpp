@@ -46,7 +46,7 @@ void WidgetAction::addedTo( TQWidget *w, TQWidget *container )
 	if ( !windowsStyle )
 	    windowsStyle = TQStyleFactory::create( "windows" );
 	w->setStyle( windowsStyle );
-	( (TQToolButton*)w )->setUsesTextLabel( TRUE );
+	( (TQToolButton*)w )->setUsesTextLabel( true );
 	( (TQToolButton*)w )->setTextPosition( TQToolButton::Right );
 	w->setBackgroundMode( container->backgroundMode() );
     }
