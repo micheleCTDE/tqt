@@ -81,6 +81,7 @@
            events.
     \value WaitForMore - Wait for events if no pending events
            are available.
+    \value ExcludeTimers - Do not process X11 timer events.
 
     \sa processEvents()
 */

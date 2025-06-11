@@ -73,10 +73,11 @@ public:
     ~TQEventLoop();
 
     enum ProcessEvents {
-	AllEvents		= 0x00,
-	ExcludeUserInput	= 0x01,
-	ExcludeSocketNotifiers	= 0x02,
-	WaitForMore		= 0x04
+	AllEvents              = 0x00,
+	ExcludeUserInput       = 0x01,
+	ExcludeSocketNotifiers = 0x02,
+	WaitForMore            = 0x04,
+	ExcludeTimers          = 0x08
     };
     typedef uint ProcessEventsFlags;
 
