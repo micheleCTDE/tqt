@@ -90,14 +90,14 @@ TQThreadStorageData::TQThreadStorageData( void (*func)( void * ) )
 
 TQThreadStorageData::~TQThreadStorageData()
 {
-    // The Gui thread has static storage duration, TQThreadStorage are almost always static (it's
+    // The core thread has static storage duration, TQThreadStorage are almost always static (it's
     // technically possible to allocate those in the heap, but it's quite unusual). It's impossible
     // to predict whichever of those one gets destroyed first, but usually it's a TQThreadStorage.
     // In that case we have to do the cleanup of its storage ourself as it won't be possible after
     // nullifying the destructor below.
-    TQThread *guiThread = TQApplication::guiThread();
-    if (guiThread) {
-	TQThreadInstance *d = guiThread->d;
+    TQThread *coreThread = TQApplication::coreThread();
+    if (coreThread) {
+	TQThreadInstance *d = coreThread->d;
 	TQMutexLocker locker( d->mutex() );
 	if (d->thread_storage && d->thread_storage[id]) {
 	    thread_storage_usage[id].func( d->thread_storage[id] );

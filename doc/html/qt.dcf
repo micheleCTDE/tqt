@@ -152,6 +152,8 @@
     <keyword ref="tqapplication.html#closingDown">closingDown</keyword>
     <keyword ref="tqapplication.html#colorSpec">colorSpec</keyword>
     <keyword ref="tqapplication.html#commitData">commitData</keyword>
+    <keyword ref="tqapplication.html#coreThread">coreThread</keyword>
+    <keyword ref="tqapplication.html#coreThreadAwake">coreThreadAwake</keyword>
     <keyword ref="tqapplication.html#cursorFlashTime">cursorFlashTime</keyword>
     <keyword ref="tqapplication.html#desktop">desktop</keyword>
     <keyword ref="tqapplication.html#desktopSettingsAware">desktopSettingsAware</keyword>
@@ -165,12 +167,12 @@
     <keyword ref="tqapplication.html#font">font</keyword>
     <keyword ref="tqapplication.html#fontMetrics">fontMetrics</keyword>
     <keyword ref="tqapplication.html#globalStrut">globalStrut</keyword>
-    <keyword ref="tqapplication.html#guiThreadAwake">guiThreadAwake</keyword>
     <keyword ref="tqapplication.html#hasGlobalMouseTracking">hasGlobalMouseTracking</keyword>
     <keyword ref="tqapplication.html#hasPendingEvents">hasPendingEvents</keyword>
     <keyword ref="tqapplication.html#horizontalAlignment">horizontalAlignment</keyword>
     <keyword ref="tqapplication.html#initialize">initialize</keyword>
     <keyword ref="tqapplication.html#installTranslator">installTranslator</keyword>
+    <keyword ref="tqapplication.html#isCoreThread">isCoreThread</keyword>
     <keyword ref="tqapplication.html#isEffectEnabled">isEffectEnabled</keyword>
     <keyword ref="tqapplication.html#isSessionRestored">isSessionRestored</keyword>
     <keyword ref="tqapplication.html#lastWindowClosed">lastWindowClosed</keyword>
@@ -224,7 +226,7 @@
     <keyword ref="tqapplication.html#tryLock">tryLock</keyword>
     <keyword ref="tqapplication.html#type">type</keyword>
     <keyword ref="tqapplication.html#unlock">unlock</keyword>
-    <keyword ref="tqapplication.html#wakeUpGuiThread">wakeUpGuiThread</keyword>
+    <keyword ref="tqapplication.html#wakeUpCoreThread">wakeUpCoreThread</keyword>
     <keyword ref="tqapplication.html#wheelScrollLines">wheelScrollLines</keyword>
     <keyword ref="tqapplication.html#widgetAt">widgetAt</keyword>
     <keyword ref="tqapplication.html#winEventFilter">winEventFilter</keyword>

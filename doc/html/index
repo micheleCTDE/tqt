@@ -229,6 +229,8 @@
 "TQApplication::closingDown" tqapplication.html#closingDown
 "TQApplication::colorSpec" tqapplication.html#colorSpec
 "TQApplication::commitData" tqapplication.html#commitData
+"TQApplication::coreThread" tqapplication.html#coreThread
+"TQApplication::coreThreadAwake" tqapplication.html#coreThreadAwake
 "TQApplication::cursorFlashTime" tqapplication.html#cursorFlashTime
 "TQApplication::desktop" tqapplication.html#desktop
 "TQApplication::desktopSettingsAware" tqapplication.html#desktopSettingsAware
@@ -242,12 +244,12 @@
 "TQApplication::font" tqapplication.html#font
 "TQApplication::fontMetrics" tqapplication.html#fontMetrics
 "TQApplication::globalStrut" tqapplication.html#globalStrut
-"TQApplication::guiThreadAwake" tqapplication.html#guiThreadAwake
 "TQApplication::hasGlobalMouseTracking" tqapplication.html#hasGlobalMouseTracking
 "TQApplication::hasPendingEvents" tqapplication.html#hasPendingEvents
 "TQApplication::horizontalAlignment" tqapplication.html#horizontalAlignment
 "TQApplication::initialize" tqapplication.html#initialize
 "TQApplication::installTranslator" tqapplication.html#installTranslator
+"TQApplication::isCoreThread" tqapplication.html#isCoreThread
 "TQApplication::isEffectEnabled" tqapplication.html#isEffectEnabled
 "TQApplication::isSessionRestored" tqapplication.html#isSessionRestored
 "TQApplication::lastWindowClosed" tqapplication.html#lastWindowClosed
@@ -301,7 +303,7 @@
 "TQApplication::tryLock" tqapplication.html#tryLock
 "TQApplication::type" tqapplication.html#type
 "TQApplication::unlock" tqapplication.html#unlock
-"TQApplication::wakeUpGuiThread" tqapplication.html#wakeUpGuiThread
+"TQApplication::wakeUpCoreThread" tqapplication.html#wakeUpCoreThread
 "TQApplication::wheelScrollLines" tqapplication.html#wheelScrollLines
 "TQApplication::widgetAt" tqapplication.html#widgetAt
 "TQApplication::winEventFilter" tqapplication.html#winEventFilter

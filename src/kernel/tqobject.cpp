@@ -184,7 +184,7 @@ void TQObject::setThreadObject_helper(TQThread *targetThread)
     Changes the thread affinity for this object and its children. The
     object cannot be moved if it has a parent. Event processing will
     continue in the \a targetThread. To move an object to the main
-    thread, pass TQApplication::guiThread() as the \a targetThread.
+    thread, pass TQApplication::coreThread() as the \a targetThread.
 
     Note that all active timers for the object will be reset. The
     timers are first stopped in the current thread and restarted (with

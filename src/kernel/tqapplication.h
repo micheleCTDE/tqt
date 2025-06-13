@@ -285,10 +285,10 @@ public:
     void	changeAllInputContext( const TQString & );
     static bool x11_apply_settings();
 #endif
-    void	     wakeUpGuiThread();
+    void	     wakeUpCoreThread();
 #if defined(TQT_THREAD_SUPPORT)
     void	     lock();
-    void	     unlock(bool wakeUpGui = TRUE);
+    void	     unlock(bool wakeUpCore = TRUE);
     bool	     locked();
     bool             tryLock();
 #endif
@@ -296,7 +296,7 @@ public:
 signals:
     void	     lastWindowClosed();
     void	     aboutToQuit();
-    void	     guiThreadAwake();
+    void	     coreThreadAwake();
 
 public slots:
     void	     quit();
@@ -436,10 +436,10 @@ private:
 
 public:
 #ifdef TQT_THREAD_SUPPORT
-    static TQThread* guiThread();
+    static TQThread* coreThread();
     static void threadTerminationHandler( TQThread * );
 #endif
-    static bool isGuiThread();
+    static bool isCoreThread();
 };
 
 inline int TQApplication::argc() const

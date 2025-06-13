@@ -171,7 +171,7 @@ void TQThreadInstance::finish( void * )
     }
 }
 
-void TQThreadInstance::finishGuiThread(TQThreadInstance *d) {
+void TQThreadInstance::finishCoreThread(TQThreadInstance *d) {
     TQThreadStorageData::finish( d->thread_storage );
     d->thread_storage = 0;
 }

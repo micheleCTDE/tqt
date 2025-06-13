@@ -882,13 +882,12 @@ TQWidget::TQWidget( TQWidget *parent, const char *name, WFlags f, NFlags n )
 {
 #if defined(QT_CHECK_STATE) && !defined(TQ_WS_WIN)
     if ( tqApp->type() == TQApplication::Tty ) {
-	tqWarning( "TQWidget: Cannot create a TQWidget when no GUI "
-		  "is being used" );
+	tqFatal( "TQWidget: Cannot create a TQWidget when no GUI is being used" );
     }
 #endif
 
 #if defined(TQT_THREAD_SUPPORT) && defined(QT_CHECK_STATE)
-    if (TQThread::currentThreadObject() != TQApplication::guiThread()) {
+    if (!TQApplication::isCoreThread()) {
 	tqFatal( "TQWidget: Cannot create a TQWidget outside of the main GUI thread" );
     }
 #endif

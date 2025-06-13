@@ -297,10 +297,10 @@ public:
     static void close_xim();
     static bool x11_apply_settings();
 #endif
-    void	     wakeUpGuiThread();
+    void	     wakeUpCoreThread();
 #if defined(TQT_THREAD_SUPPORT)
     void	     lock();
-    void	     unlock(bool wakeUpGui = TRUE);
+    void	     unlock(bool wakeUpCore = TRUE);
     bool	     locked();
     bool             tryLock();
 #endif
@@ -308,7 +308,7 @@ public:
 signals:
     void	     lastWindowClosed();
     void	     aboutToQuit();
-    void	     guiThreadAwake();
+    void	     coreThreadAwake();
 
 public slots:
     void	     quit();

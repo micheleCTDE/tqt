@@ -81,9 +81,9 @@ flow and main settings.
 <li class=fn>TQString <a href="#sessionKey"><b>sessionKey</b></a> () const</li>
 <li class=fn>virtual void <a href="#commitData"><b>commitData</b></a> ( TQSessionManager&nbsp;&amp;&nbsp;sm )</li>
 <li class=fn>virtual void <a href="#saveState"><b>saveState</b></a> ( TQSessionManager&nbsp;&amp;&nbsp;sm )</li>
-<li class=fn>void <a href="#wakeUpGuiThread"><b>wakeUpGuiThread</b></a> ()</li>
+<li class=fn>void <a href="#wakeUpCoreThread"><b>wakeUpCoreThread</b></a> ()</li>
 <li class=fn>void <a href="#lock"><b>lock</b></a> ()</li>
-<li class=fn>void <a href="#unlock"><b>unlock</b></a> ( bool&nbsp;wakeUpGui = TRUE )</li>
+<li class=fn>void <a href="#unlock"><b>unlock</b></a> ( bool&nbsp;wakeUpCore = TRUE )</li>
 <li class=fn>bool <a href="#locked"><b>locked</b></a> ()</li>
 <li class=fn>bool <a href="#tryLock"><b>tryLock</b></a> ()</li>
 </ul>
@@ -97,7 +97,7 @@ flow and main settings.
 <ul>
 <li class=fn>void <a href="#lastWindowClosed"><b>lastWindowClosed</b></a> ()</li>
 <li class=fn>void <a href="#aboutToQuit"><b>aboutToQuit</b></a> ()</li>
-<li class=fn>void <a href="#guiThreadAwake"><b>guiThreadAwake</b></a> ()</li>
+<li class=fn>void <a href="#coreThreadAwake"><b>coreThreadAwake</b></a> ()</li>
 </ul>
 <h2>Static Public Members</h2>
 <ul>
@@ -332,7 +332,7 @@ any overrides after.)
 <td valign="top">Threading
 <td valign="top">
 <a href="#lock">lock</a>(), <a href="#unlock">unlock</a>(), <a href="#locked">locked</a>(), <a href="#tryLock">tryLock</a>(),
-<a href="#wakeUpGuiThread">wakeUpGuiThread</a>()
+<a href="#wakeUpCoreThread">wakeUpCoreThread</a>()
 <tr bgcolor="#f0f0f0">
 <td valign="top">Miscellaneous
 <td valign="top">
@@ -874,12 +874,12 @@ GUI element that the user can interact with should have. For example
 no button should be resized to be smaller than the global strut size.
 <p> <p>See also <a href="#setGlobalStrut">setGlobalStrut</a>().
 
-<h3 class=fn>void <a name="guiThreadAwake"></a>TQApplication::guiThreadAwake ()<tt> [signal]</tt>
+<h3 class=fn>void <a name="coreThreadAwake"></a>TQApplication::coreThreadAwake ()<tt> [signal]</tt>
 </h3>
 
 <p> This signal is emitted after the event loop returns from a function
 that could block.
-<p> <p>See also <a href="#wakeUpGuiThread">wakeUpGuiThread</a>().
+<p> <p>See also <a href="#wakeUpCoreThread">wakeUpCoreThread</a>().
 
 <h3 class=fn>bool <a name="hasGlobalMouseTracking"></a>TQApplication::hasGlobalMouseTracking ()<tt> [static]</tt>
 </h3>
@@ -1656,16 +1656,16 @@ successfully lock it.
 </h3>
 Returns the type of application, Tty, GuiClient or GuiServer.
 
-<h3 class=fn>void <a name="unlock"></a>TQApplication::unlock ( bool&nbsp;wakeUpGui = TRUE )
+<h3 class=fn>void <a name="unlock"></a>TQApplication::unlock ( bool&nbsp;wakeUpCore = TRUE )
 </h3> 
-<p> Unlock the TQt Library Mutex. If <em>wakeUpGui</em> is TRUE (the default),
-then the GUI thread will be woken with <a href="#wakeUpGuiThread">TQApplication::wakeUpGuiThread</a>().
+<p> Unlock the TQt Library Mutex. If <em>wakeUpCore</em> is TRUE (the default),
+then the core application thread will be woken with <a href="#wakeUpCoreThread">TQApplication::wakeUpCoreThread</a>().
 <p> <p>See also <a href="#lock">lock</a>(), <a href="#locked">locked</a>(), and <a href="threads.html">Thread Support in TQt</a>.
 
-<h3 class=fn>void <a name="wakeUpGuiThread"></a>TQApplication::wakeUpGuiThread ()
+<h3 class=fn>void <a name="wakeUpCoreThread"></a>TQApplication::wakeUpCoreThread ()
 </h3>
-<p> Wakes up the GUI thread.
-<p> <p>See also <a href="#guiThreadAwake">guiThreadAwake</a>() and <a href="threads.html">Thread Support in TQt</a>.
+<p> Wakes up the core application thread.
+<p> <p>See also <a href="#coreThreadAwake">coreThreadAwake</a>() and <a href="threads.html">Thread Support in TQt</a>.
 
 <h3 class=fn>int <a name="wheelScrollLines"></a>TQApplication::wheelScrollLines ()<tt> [static]</tt>
 </h3>
