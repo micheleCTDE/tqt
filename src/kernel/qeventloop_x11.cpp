@@ -231,8 +231,11 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 	}
     }
 
+    // Include or exclude SocketNotifiers (by setting or cleaning poll events)
+    // Socket notifier events are only activated in the core application event loop,
+    // so filter them out in other event loops.
     int highest = 0;
-    if ( ! ( flags & ExcludeSocketNotifiers ) ) {
+    if (!(flags & ExcludeSocketNotifiers) && TQApplication::isGuiThread()) {
 	// return the highest fd we can wait for input on
 	if ( d->sn_highest >= 0 ) {			// has socket notifier(s)
 	    if ( d->sn_vec[0].list && ! d->sn_vec[0].list->isEmpty() )
@@ -370,7 +373,8 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
     }
 
     // activate socket notifiers
-    if ( ! ( flags & ExcludeSocketNotifiers ) && nsel > 0 && d->sn_highest >= 0 ) {
+    if (!(flags & ExcludeSocketNotifiers) && nsel > 0 && d->sn_highest >= 0 &&
+	TQApplication::isGuiThread()) {
 	// if select says data is ready on any socket, then set the socket notifier
 	// to pending
 	int i;
