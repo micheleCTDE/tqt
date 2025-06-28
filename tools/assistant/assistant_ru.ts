@@ -412,7 +412,7 @@ Assistant will not work!</source>
         <source>Currently no Web browser is selected.
 Please use the settings dialog to specify one!
 </source>
-        <translation>Не выбран Web-браузер.
+        <translation>Веб-браузер сейчас не выбран.
 Пожалуйста, укажите его в окне настроек!
 </translation>
     </message>
@@ -1010,7 +1010,7 @@ Es müssen zuerst alle Inhalte gelöscht werden.</translation>
     </message>
     <message>
         <source>Web &amp;Browser Application:</source>
-        <translation>Web-&amp;браузер:</translation>
+        <translation>Пр&amp;иложение веб-браузера:</translation>
     </message>
     <message>
         <source>&amp;Home page</source>
