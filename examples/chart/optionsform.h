@@ -20,7 +20,7 @@ class OptionsForm : public TQDialog
     TQ_OBJECT
 public:
     OptionsForm( TQWidget* parent = 0, const char* name = "options form",
-		 bool modal = FALSE, WFlags f = 0 );
+		 bool modal = false, WFlags f = 0 );
     ~OptionsForm() {}
 
     TQFont font() const { return m_font; }

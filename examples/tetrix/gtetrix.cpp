@@ -24,7 +24,7 @@ GenericTetrix::GenericTetrix(int boardWidth,int boardHeight)
             board(j,i) = 0;
     currentLine       = -1;           // -1 if no falling piece.
     currentPos        = 0;
-    showNext          = 0;            // FALSE
+    showNext          = 0;            // false
     nLinesRemoved     = 0;
     nPiecesDropped    = 0;
     score             = 0;

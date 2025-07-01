@@ -8,7 +8,7 @@
 
 void DialogForm::init()
 {
-    extensionShown = FALSE;
+    extensionShown = false;
     setExtension( new Extension( this ) );
     setOrientation( Vertical );
 }

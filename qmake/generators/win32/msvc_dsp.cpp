@@ -43,7 +43,7 @@
 #include <stdlib.h>
 #include <time.h>
 
-DspMakefileGenerator::DspMakefileGenerator(TQMakeProject *p) : Win32MakefileGenerator(p), init_flag(FALSE)
+DspMakefileGenerator::DspMakefileGenerator(TQMakeProject *p) : Win32MakefileGenerator(p), init_flag(false)
 {
 
 }
@@ -55,7 +55,7 @@ DspMakefileGenerator::writeMakefile(TQTextStream &t)
 	/* for now just dump, I need to generated an empty dsp or something.. */
 	fprintf(stderr, "Project file not generated because all requirements not met:\n\t%s\n",
 		var("QMAKE_FAILED_REQUIREMENTS").latin1());
-	return TRUE;
+	return true;
     }
 
     if(project->first("TEMPLATE") == "vcapp" ||
@@ -65,9 +65,9 @@ DspMakefileGenerator::writeMakefile(TQTextStream &t)
     else if(project->first("TEMPLATE") == "subdirs") {
 	writeHeader(t);
 	writeSubDirs(t);
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 }
 
 bool
@@ -86,7 +86,7 @@ DspMakefileGenerator::writeDspParts(TQTextStream &t)
     TQFile file(dspfile_loc);
     if(!file.open(IO_ReadOnly)) {
 	fprintf(stderr, "Cannot open dsp file: %s\n", dspfile.latin1());
-	return FALSE;
+	return false;
     }
     TQTextStream dsp(&file);
 
@@ -374,7 +374,7 @@ DspMakefileGenerator::writeDspParts(TQTextStream &t)
 		f.close();
 
 		// create an output step for images not more than once
-		bool imagesBuildDone = FALSE;
+		bool imagesBuildDone = false;
 		for( it = list.begin(); it != list.end(); ++it ) {
 //		    beginGroupForFile((*it), t);
 		    t << "# Begin Source File\n\nSOURCE=" << (*it) << endl;
@@ -384,7 +384,7 @@ DspMakefileGenerator::writeDspParts(TQTextStream &t)
 		    uicpath = uicpath.replace(TQRegExp("\\..*$"), "") + " ";
 
 		    if ( !imagesBuildDone ) {
-			imagesBuildDone = TRUE;
+			imagesBuildDone = true;
 			TQString build = "\n\n# Begin Custom Build - Creating image collection...\n"
 			    "InputPath=.\\" + base + "\n\n";
 
@@ -577,7 +577,7 @@ DspMakefileGenerator::writeDspParts(TQTextStream &t)
     }
     t << endl;
     file.close();
-    return TRUE;
+    return true;
 }
 
 
@@ -588,7 +588,7 @@ DspMakefileGenerator::init()
     if(init_flag)
 	return;
     TQStringList::Iterator it;
-    init_flag = TRUE;
+    init_flag = true;
 
     const bool thread = project->isActiveConfig("thread");
 
@@ -824,7 +824,7 @@ DspMakefileGenerator::init()
     TQString targetfilename = project->variables()["TARGET"].first();
     project->variables()["TARGET"].first() += project->first("TARGET_EXT");
     if ( project->isActiveConfig("moc") )
-	setMocAware(TRUE);
+	setMocAware(true);
 
     project->variables()["QMAKE_LIBS"] += project->variables()["LIBS"];
     project->variables()["QMAKE_FILETAGS"] += TQStringList::split(' ',
@@ -833,7 +833,7 @@ DspMakefileGenerator::init()
     for(it = l.begin(); it != l.end(); ++it) {
 	TQStringList &gdmf = project->variables()[(*it)];
 	for(TQStringList::Iterator inner = gdmf.begin(); inner != gdmf.end(); ++inner)
-	    (*inner) = Option::fixPathToTargetOS((*inner), FALSE);
+	    (*inner) = Option::fixPathToTargetOS((*inner), false);
     }
 
     MakefileGenerator::init();
@@ -1061,7 +1061,7 @@ DspMakefileGenerator::beginGroupForFile(TQString file, TQTextStream &t,
 {
     if(project->isActiveConfig("flat"))
 	return;
-    fileFixify(file, TQDir::currentDirPath(), TQDir::currentDirPath(), TRUE);
+    fileFixify(file, TQDir::currentDirPath(), TQDir::currentDirPath(), true);
     file = file.section(Option::dir_sep, 0, -2);
     if(file.right(Option::dir_sep.length()) != Option::dir_sep)
 	file += Option::dir_sep;

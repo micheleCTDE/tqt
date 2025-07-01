@@ -17,7 +17,7 @@
 #include <ntqlabel.h>
 #include <ntqpixmap.h>
 
-static void addStuff( TQWidget * parent, bool image, bool secret = FALSE )
+static void addStuff( TQWidget * parent, bool image, bool secret = false )
 {
     TQVBoxLayout * tll = new TQVBoxLayout( parent, 10 );
     DropSite * d = new DropSite( parent );
@@ -54,17 +54,17 @@ int main( int argc, char ** argv )
     TQApplication a( argc, argv );
 
     TQWidget mw;
-    addStuff( &mw, TRUE );
+    addStuff( &mw, true );
     mw.setCaption( "TQt Example - Drag and Drop" );
     mw.show();
 
     TQWidget mw2;
-    addStuff( &mw2, FALSE );
+    addStuff( &mw2, false );
     mw2.setCaption( "TQt Example - Drag and Drop" );
     mw2.show();
 
     TQWidget mw3;
-    addStuff( &mw3, TRUE, TRUE );
+    addStuff( &mw3, true, true );
     mw3.setCaption( "TQt Example - Drag and Drop" );
     mw3.show();
 

@@ -162,7 +162,7 @@ XFormControl::XFormControl( const TQFont &initialFont,
     bg->insert(rb_pic,2);
     rb_txt->setText( tr("Text") );
     rb_img->setText( tr("Image") );
-    rb_img->setChecked(TRUE);
+    rb_img->setChecked(true);
     rb_pic->setText( tr("Picture") );
     connect( bg, TQ_SIGNAL(clicked(int)), TQ_SLOT(changeMode(int)) );
 
@@ -279,13 +279,13 @@ void XFormControl::changeMode(int m)
     newMtx();
     if ( mode == Text ) {
 	optionals->raiseWidget(0);
-	rb_txt->setChecked(TRUE);
+	rb_txt->setChecked(true);
     } else {
 	optionals->raiseWidget(1);
 	if ( mode == Image )
-	    rb_img->setChecked(TRUE);
+	    rb_img->setChecked(true);
 	else
-	    rb_pic->setChecked(TRUE);
+	    rb_pic->setChecked(true);
     }
     tqApp->flushX();
 }
@@ -447,20 +447,20 @@ private:
 
 void XFormCenter::newMode( int m )
 {
-    static bool first_i = TRUE;
-    static bool first_p = TRUE;
+    static bool first_i = true;
+    static bool first_p = true;
 
     if ( sx->mode() == m )
 	return;
     if ( m == Image && first_i ) {
-	first_i = FALSE;
+	first_i = false;
 	TQPixmap pm;
 	if ( pm.load( "image.any" ) )
 	    sx->setPixmap( pm );
 	return;
     }
     if ( m == Picture && first_p ) {
-	first_p = FALSE;
+	first_p = false;
 	TQPicture p;
 	if (p.load( "picture.any" ))
 	    sx->setPicture( p );

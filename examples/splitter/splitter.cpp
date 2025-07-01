@@ -85,10 +85,10 @@ int main( int argc, char ** argv )
 
 #ifdef TQ_WS_QWS
     // TQt/Embedded XOR drawing not yet implemented.
-    s1->setOpaqueResize( TRUE );
+    s1->setOpaqueResize( true );
 #endif
-    s2->setOpaqueResize( TRUE );
-    s3->setOpaqueResize( TRUE );
+    s2->setOpaqueResize( true );
+    s3->setOpaqueResize( true );
 
     a.setMainWidget( s1 );
     s1->setCaption("TQt Example - Splitters");

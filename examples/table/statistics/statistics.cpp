@@ -31,7 +31,7 @@ const char* dirs[] = {
 Table::Table()
     : TQTable( 10, 100, 0, "table" )
 {
-    setSorting( TRUE );
+    setSorting( true );
     horizontalHeader()->setLabel( 0, tr( "File" ) );
     horizontalHeader()->setLabel( 1, tr( "Size (bytes)" ) );
     horizontalHeader()->setLabel( 2, tr( "Use in Sum" ) );
@@ -109,7 +109,7 @@ void Table::sortColumn( int col, bool ascending, bool /*wholeRows*/ )
     clearCell( numRows() - 1, 0 );
     clearCell( numRows() - 1, 1 );
     // do sort
-    TQTable::sortColumn( col, ascending, TRUE );
+    TQTable::sortColumn( col, ascending, true );
     // re-insert sum row
     recalcSum( 0, 1 );
 }
@@ -133,7 +133,7 @@ ComboItem::ComboItem( TQTable *t, EditType et )
     : TQTableItem( t, et, "Yes" ), cb( 0 )
 {
     // we do not want this item to be replaced
-    setReplaceable( FALSE );
+    setReplaceable( false );
 }
 
 TQWidget *ComboItem::createEditor() const

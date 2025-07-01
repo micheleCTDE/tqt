@@ -33,7 +33,7 @@ HelpDemo::HelpDemo( TQWidget *parent, const char *name )
     connect( assistant, TQ_SIGNAL(assistantClosed()), this, TQ_SLOT(assistantClosed()));
     connect( assistant, TQ_SIGNAL(error(const TQString&)),
 	     this, TQ_SLOT(showAssistantErrors(const TQString&)) );
-    closeTQAButton->setEnabled(FALSE);
+    closeTQAButton->setEnabled(false);
 }
 
 HelpDemo::~HelpDemo()
@@ -108,12 +108,12 @@ void HelpDemo::showAssistantErrors( const TQString &err )
 
 void HelpDemo::assistantOpened()
 {
-    closeTQAButton->setEnabled( TRUE );
-    openTQAButton->setEnabled( FALSE );
+    closeTQAButton->setEnabled( true );
+    openTQAButton->setEnabled( false );
 }
 
 void HelpDemo::assistantClosed()
 {
-    closeTQAButton->setEnabled( FALSE );
-    openTQAButton->setEnabled( TRUE );
+    closeTQAButton->setEnabled( false );
+    openTQAButton->setEnabled( true );
 }

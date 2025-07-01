@@ -283,7 +283,7 @@ int main( int argc, char **argv )
     }
 
     if ( argc >= 2 ) {
-	bool ok = TRUE;
+	bool ok = true;
 	timer_interval = TQString::fromLatin1( argv[1] ).toInt( &ok );
 	if ( !ok )
 	    timer_interval = 10;

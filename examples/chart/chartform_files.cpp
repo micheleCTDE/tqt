@@ -52,7 +52,7 @@ void ChartForm::load( const TQString& filename )
     updateRecentFiles( filename );
 
     drawElements();
-    m_changed = FALSE;
+    m_changed = false;
 }
 
 
@@ -78,7 +78,7 @@ void ChartForm::fileSave()
 
     setCaption( TQString( "Chart -- %1" ).arg( m_filename ) );
     statusBar()->message( TQString( "Saved \'%1\'" ).arg( m_filename ), 2000 );
-    m_changed = FALSE;
+    m_changed = false;
 }
 
 
@@ -104,7 +104,7 @@ void ChartForm::filePrint()
     if ( m_printer->setup() ) {
 	TQPainter painter( m_printer );
 	m_canvas->drawArea( TQRect( 0, 0, m_canvas->width(), m_canvas->height() ),
-			    &painter, FALSE );
+			    &painter, false );
 	if ( !m_printer->outputFileName().isEmpty() )
 	    statusBar()->message( TQString( "Printed \'%1\'" ).
 				  arg( m_printer->outputFileName() ), 2000 );

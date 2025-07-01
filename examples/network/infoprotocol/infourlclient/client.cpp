@@ -43,7 +43,7 @@ TQString ClientInfo::getOpenFileName()
 {
     static TQString workingDirectory( "qip://localhost/" );
 
-    TQFileDialog dlg( workingDirectory, TQString::null, 0, 0, TRUE );
+    TQFileDialog dlg( workingDirectory, TQString::null, 0, 0, true );
     dlg.setCaption( TQFileDialog::tr( "Open" ) );
     dlg.setMode( TQFileDialog::ExistingFile );
     TQString result;

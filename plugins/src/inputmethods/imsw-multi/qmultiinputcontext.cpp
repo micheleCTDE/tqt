@@ -54,9 +54,9 @@
 #define TQT_NO_IM_QMULTIINPUTCONTEXT_IMINDEX
 
 TQMultiInputContext::TQMultiInputContext()
-    : TQInputContext(), _slave( 0 ), imIndex( 0 ), cachedFocus( FALSE ),
+    : TQInputContext(), _slave( 0 ), imIndex( 0 ), cachedFocus( false ),
       cachedFocusWidget( 0 ), cachedHolderWidget( 0 ),
-      beIndirectlyConnected( FALSE ), popup( NULL ), currentIMKey( TQString::null )
+      beIndirectlyConnected( false ), popup( NULL ), currentIMKey( TQString::null )
 {
     keyDict.setAutoDelete( true );
     keyDict.clear();
@@ -93,7 +93,7 @@ TQString TQMultiInputContext::language()
 #if defined(TQ_WS_X11)
 bool TQMultiInputContext::x11FilterEvent( TQWidget *keywidget, XEvent *event )
 {
-    return ( slave() ) ? slave()->x11FilterEvent( keywidget, event ) : FALSE;
+    return ( slave() ) ? slave()->x11FilterEvent( keywidget, event ) : false;
 }
 #endif // TQ_WS_X11
 
@@ -111,16 +111,16 @@ bool TQMultiInputContext::filterEvent( const TQEvent *event )
 	     ( keyevent->state() & TQt::AltButton ) ) {
 	    if ( keyevent->key() == TQt::Key_Up ) {
 		changeInputMethod( --imIndex );
-		return TRUE;
+		return true;
 	    } else if ( keyevent->key() == TQt::Key_Down ) {
 		changeInputMethod( ++imIndex );
-		return TRUE;
+		return true;
 	    }
 	}
     }
 #endif
 
-    return ( slave() ) ? slave()->filterEvent( event ) : FALSE;
+    return ( slave() ) ? slave()->filterEvent( event ) : false;
 }
 
 void TQMultiInputContext::reset()
@@ -132,14 +132,14 @@ void TQMultiInputContext::reset()
 
 void TQMultiInputContext::setFocus()
 {
-    cachedFocus = TRUE;
+    cachedFocus = true;
     if ( slave() )
 	slave()->setFocus();
 }
 
 void TQMultiInputContext::unsetFocus()
 {
-    cachedFocus = FALSE;
+    cachedFocus = false;
     if ( slave() )
 	slave()->unsetFocus();
 }
@@ -180,7 +180,7 @@ void TQMultiInputContext::destroyInputContext()
 
 /*!
     This function is a placeholder for future experiment or extension
-    such as commit string snooping. set beIndirectlyConnected = TRUE
+    such as commit string snooping. set beIndirectlyConnected = true
     to activate this virtual function.
 */
 void TQMultiInputContext::postIMEvent( TQObject *receiver, TQIMEvent *event )
@@ -225,12 +225,12 @@ void TQMultiInputContext::releaseComposingWidget( TQWidget *w )
 
 bool TQMultiInputContext::isComposing() const
 {
-    return ( slave() ) ? slave()->isComposing() : FALSE;
+    return ( slave() ) ? slave()->isComposing() : false;
 }
 
 bool TQMultiInputContext::isPreeditRelocationEnabled()
 {
-    return ( slave() ) ? slave()->isPreeditRelocationEnabled() : FALSE;
+    return ( slave() ) ? slave()->isPreeditRelocationEnabled() : false;
 }
 
 TQInputContext *TQMultiInputContext::slave()

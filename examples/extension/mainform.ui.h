@@ -13,16 +13,16 @@
 
 void MainForm::init()
 {
-    sessions = FALSE;
-    logging = FALSE;
+    sessions = false;
+    logging = false;
     log_filename = TQString::null;
-    log_errors = TRUE;
-    log_actions = TRUE;
+    log_errors = true;
+    log_actions = true;
 }
 
 void MainForm::optionsDlg()
 {
-    DialogForm *dlg = new DialogForm( this, "dialog", TRUE );
+    DialogForm *dlg = new DialogForm( this, "dialog", true );
     Extension *ext = (Extension*)dlg->extension()->tqt_cast( "Extension" );
     if ( !ext )
 	return;

@@ -15,15 +15,15 @@ InvoiceItemCursor::InvoiceItemCursor() :
 {
     TQSqlFieldInfo productName( "productname", TQVariant::String );
     append( productName );
-    setCalculated( productName.name(), TRUE );
+    setCalculated( productName.name(), true );
 
     TQSqlFieldInfo productPrice( "price", TQVariant::Double );
     append( productPrice );
-    setCalculated( productPrice.name(), TRUE );
+    setCalculated( productPrice.name(), true );
 
     TQSqlFieldInfo productCost( "cost", TQVariant::Double );
     append( productCost );
-    setCalculated( productCost.name(), TRUE );
+    setCalculated( productCost.name(), true );
 }
 
 

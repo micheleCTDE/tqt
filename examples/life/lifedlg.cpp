@@ -61,7 +61,7 @@ LifeDialog::LifeDialog( int scale, TQWidget * parent, const char * name )
 
     connect( timer, TQ_SIGNAL(timeout()), life, TQ_SLOT(nextGeneration()) );
     pb = new TQPushButton( "Pause", this );
-    pb->setToggleButton( TRUE );
+    pb->setToggleButton( true );
     connect( pb, TQ_SIGNAL(toggled(bool)), timer, TQ_SLOT(pause(bool)) );
     pb->resize( pb->sizeHint().width(), 25 );
     pb->move( width() - SIDEBORDER - pb->width(), SIDEBORDER );
@@ -115,7 +115,7 @@ LifeDialog::LifeDialog( int scale, TQWidget * parent, const char * name )
     cb->insertItem( "Sym Puffer " );
     cb->insertItem( "], Near Ship, Pi Heptomino " );
     cb->insertItem( "R Pentomino " );
-    cb->setAutoResize( FALSE );
+    cb->setAutoResize( false );
     cb->setCurrentItem( sel );
     cb->show();
     connect( cb, TQ_SIGNAL(activated(int)), TQ_SLOT(getPattern(int)) );

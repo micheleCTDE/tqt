@@ -91,7 +91,7 @@ DnDDemo::DnDDemo( TQWidget* parent, const char* name )
         IconItem item = it.data();
 
         TQIconViewItem *iitem = new IconViewItem( iconView, item.name(), *item.pixmap(), it.key() );
-        iitem->setRenameEnabled( TRUE );
+        iitem->setRenameEnabled( true );
         TQListViewItem *litem = new ListViewItem( listView, item.name(), it.key() );
         litem->setPixmap( 0, *item.pixmap() );
     }

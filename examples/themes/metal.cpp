@@ -49,10 +49,10 @@ void MetalStyle::applicationPolish( const TQStyleControlElementData &ceData, Con
 	// pixmaps here and apply to it all widgets
 	
 	TQFont f("times", ceData.font.pointSize() );
-	f.setBold( TRUE );
-	f.setItalic( TRUE );
-	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetFont, TQStyleApplicationActionRequestData(f, TRUE, "TQMenuBar"));
-	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetFont, TQStyleApplicationActionRequestData(f, TRUE, "TQPopupMenu"));
+	f.setBold( true );
+	f.setItalic( true );
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetFont, TQStyleApplicationActionRequestData(f, true, "TQMenuBar"));
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetFont, TQStyleApplicationActionRequestData(f, true, "TQPopupMenu"));
 	
 	//    TQPixmap button( stonedark_xpm );
 	
@@ -93,7 +93,7 @@ void MetalStyle::applicationPolish( const TQStyleControlElementData &ceData, Con
 			);
 	
 	TQPalette newPalette( active, disabled, active );
-	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(newPalette, TRUE));
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(newPalette, true));
 }
 
 /*!
@@ -101,8 +101,8 @@ void MetalStyle::applicationPolish( const TQStyleControlElementData &ceData, Con
  */
 void MetalStyle::applicationUnPolish( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void *ptr )
 {
-	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(oldPalette, TRUE));
-	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetFont, TQStyleApplicationActionRequestData(ceData.font, TRUE));
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(oldPalette, true));
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetFont, TQStyleApplicationActionRequestData(ceData.font, true));
 }
 
 /*!
@@ -160,7 +160,7 @@ void MetalStyle::drawPrimitive( PrimitiveElement pe,
     case PE_ButtonCommand:
 	    drawMetalButton( p, r.x(), r.y(), r.width(), r.height(),
 			     (flags & (Style_Sunken|Style_On|Style_Down)),
-			     TRUE, !(flags & Style_Raised) );
+			     true, !(flags & Style_Raised) );
 	    break;
     case PE_PanelMenuBar:
 	drawMetalFrame( p, r.x(), r.y(), r.width(), r.height() );
@@ -180,7 +180,7 @@ void MetalStyle::drawPrimitive( PrimitiveElement pe,
 
 	
     case PE_ScrollBarSlider:
-	drawMetalButton( p, r.x(), r.y(), r.width(), r.height(), FALSE,
+	drawMetalButton( p, r.x(), r.y(), r.width(), r.height(), false,
 			 flags & Style_Horizontal );
 	break;
     default:
@@ -312,17 +312,17 @@ void MetalStyle::drawComplexControl( ComplexControl cc,
 						   SC_SliderGroove, subActive, opt, widget );
 	    if ( (sub & SC_SliderHandle) && handle.isValid() )
 		drawMetalButton( p, handle.x(), handle.y(), handle.width(),
-				 handle.height(), FALSE,
+				 handle.height(), false,
 				 ceData.orientation == TQSlider::Horizontal);
 	    break;
 	}
     case CC_ComboBox:
 	{
-	    qDrawWinPanel( p, r.x(), r.y(), r.width(), r.height(), cg, TRUE,
+	    qDrawWinPanel( p, r.x(), r.y(), r.width(), r.height(), cg, true,
 			   (elementFlags & CEF_IsEnabled) ? &cg.brush( TQColorGroup::Base ) :
 			                      &cg.brush( TQColorGroup::Background ) );
 	    drawMetalButton( p, r.x() + r.width() - 2 - 16, r.y() + 2, 16, r.height() - 4,
-			     how & Style_Sunken, TRUE );
+			     how & Style_Sunken, true );
 	    drawPrimitive( PE_ArrowDown, p, ceData, elementFlags,
 			   TQRect( r.x() + r.width() - 2 - 16 + 2,
 				  r.y() + 2 + 2, 16 - 4, r.height() - 4 -4 ),
@@ -340,8 +340,8 @@ void MetalStyle::drawComplexControl( ComplexControl cc,
 		
 
 /*!
-  Draw a metallic button, sunken if \a sunken is TRUE, horizontal if
-  /a horz is TRUE.
+  Draw a metallic button, sunken if \a sunken is true, horizontal if
+  /a horz is true.
 */
 
 void MetalStyle::drawMetalButton( TQPainter *p, int x, int y, int w, int h,

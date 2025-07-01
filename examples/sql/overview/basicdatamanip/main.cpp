@@ -17,7 +17,7 @@ bool createConnections();
 
 int main( int argc, char *argv[] )
 {
-    TQApplication app( argc, argv, FALSE );
+    TQApplication app( argc, argv, false );
 
     int rows = 0;
 

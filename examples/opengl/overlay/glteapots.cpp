@@ -71,7 +71,7 @@ GLTeapots::GLTeapots( TQWidget* parent, const char* name )
 		 parent, name )
 {
     teapotList = 0;
-    rubberOn = FALSE;
+    rubberOn = false;
 }
 
 /*!
@@ -288,7 +288,7 @@ void GLTeapots::mousePressEvent( TQMouseEvent* e )
 {
     rubberP1 = e->pos();
     rubberP2 = rubberP1;
-    rubberOn = TRUE;
+    rubberOn = true;
 }
 
 /*!
@@ -311,7 +311,7 @@ void GLTeapots::mouseMoveEvent( TQMouseEvent* e )
 void GLTeapots::mouseReleaseEvent( TQMouseEvent* )
 {
     if ( rubberOn ) {
-	rubberOn = FALSE;
+	rubberOn = false;
 	updateOverlayGL();
     }
 }

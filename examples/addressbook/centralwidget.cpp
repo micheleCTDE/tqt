@@ -175,11 +175,11 @@ void ABCentralWidget::setupTabWidget()
     grid2->addWidget( find, 1, 4 );
     connect( find, TQ_SIGNAL( clicked() ), this, TQ_SLOT( findEntries() ) );
 
-    cFirstName->setChecked( TRUE );
-    sFirstName->setEnabled( TRUE );
-    sLastName->setEnabled( FALSE );
-    sAddress->setEnabled( FALSE );
-    sEMail->setEnabled( FALSE );
+    cFirstName->setChecked( true );
+    sFirstName->setEnabled( true );
+    sLastName->setEnabled( false );
+    sAddress->setEnabled( false );
+    sEMail->setEnabled( false );
 
     tabWidget->addTab( search, "&Search" );
 
@@ -199,7 +199,7 @@ void ABCentralWidget::setupListView()
     connect( listView, TQ_SIGNAL( clicked( TQListViewItem* ) ), this, TQ_SLOT( itemSelected( TQListViewItem* ) ) );
 
     mainGrid->addWidget( listView, 1, 0 );
-    listView->setAllColumnsShowFocus( TRUE );
+    listView->setAllColumnsShowFocus( true );
 }
 
 void ABCentralWidget::addEntry()
@@ -245,7 +245,7 @@ void ABCentralWidget::itemSelected( TQListViewItem *item )
 {
     if ( !item )
 	return;
-    item->setSelected( TRUE );
+    item->setSelected( true );
     item->repaint();
 
     iFirstName->setText( item->text( 0 ) );
@@ -259,11 +259,11 @@ void ABCentralWidget::toggleFirstName()
     sFirstName->setText( "" );
 
     if ( cFirstName->isChecked() ) {
-        sFirstName->setEnabled( TRUE );
+        sFirstName->setEnabled( true );
         sFirstName->setFocus();
     }
     else
-        sFirstName->setEnabled( FALSE );
+        sFirstName->setEnabled( false );
 }
 
 void ABCentralWidget::toggleLastName()
@@ -271,11 +271,11 @@ void ABCentralWidget::toggleLastName()
     sLastName->setText( "" );
 
     if ( cLastName->isChecked() ) {
-        sLastName->setEnabled( TRUE );
+        sLastName->setEnabled( true );
         sLastName->setFocus();
     }
     else
-        sLastName->setEnabled( FALSE );
+        sLastName->setEnabled( false );
 }
 
 void ABCentralWidget::toggleAddress()
@@ -283,11 +283,11 @@ void ABCentralWidget::toggleAddress()
     sAddress->setText( "" );
 
     if ( cAddress->isChecked() ) {
-        sAddress->setEnabled( TRUE );
+        sAddress->setEnabled( true );
         sAddress->setFocus();
     }
     else
-        sAddress->setEnabled( FALSE );
+        sAddress->setEnabled( false );
 }
 
 void ABCentralWidget::toggleEMail()
@@ -295,11 +295,11 @@ void ABCentralWidget::toggleEMail()
     sEMail->setText( "" );
 
     if ( cEMail->isChecked() ) {
-        sEMail->setEnabled( TRUE );
+        sEMail->setEnabled( true );
         sEMail->setFocus();
     }
     else
-        sEMail->setEnabled( FALSE );
+        sEMail->setEnabled( false );
 }
 
 void ABCentralWidget::findEntries()
@@ -315,37 +315,37 @@ void ABCentralWidget::findEntries()
     TQListViewItemIterator it( listView );
 
     for ( ; it.current(); ++it ) {
-        bool select = TRUE;
+        bool select = true;
 
         if ( cFirstName->isChecked() ) {
             if ( select && it.current()->text( 0 ).contains( sFirstName->text() ) )
-                select = TRUE;
+                select = true;
             else
-                select = FALSE;
+                select = false;
         }
         if ( cLastName->isChecked() ) {
             if ( select && it.current()->text( 1 ).contains( sLastName->text() ) )
-                select = TRUE;
+                select = true;
             else
-                select = FALSE;
+                select = false;
         }
         if ( cAddress->isChecked() ) {
             if ( select && it.current()->text( 2 ).contains( sAddress->text() ) )
-                select = TRUE;
+                select = true;
             else
-                select = FALSE;
+                select = false;
         }
         if ( cEMail->isChecked() ) {
             if ( select && it.current()->text( 3 ).contains( sEMail->text() ) )
-                select = TRUE;
+                select = true;
             else
-                select = FALSE;
+                select = false;
         }
 
         if ( select )
-            it.current()->setSelected( TRUE );
+            it.current()->setSelected( true );
         else
-            it.current()->setSelected( FALSE );
+            it.current()->setSelected( false );
         it.current()->repaint();
     }
 }

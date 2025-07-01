@@ -46,7 +46,7 @@ class TQSettings;
 class TQMakeProperty 
 {
     TQSettings *sett;
-    TQString keyBase(bool =TRUE) const;
+    TQString keyBase(bool =true) const;
     bool initSettings();
     TQString value(TQString, bool just_check); 
 public:
@@ -54,7 +54,7 @@ public:
     ~TQMakeProperty();
 
     bool hasValue(TQString);
-    TQString value(TQString v) { return value(v, FALSE); }
+    TQString value(TQString v) { return value(v, false); }
     void setValue(TQString, const TQString &);
 
     bool exec();

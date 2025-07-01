@@ -160,7 +160,7 @@ TQTetrix::TQTetrix( TQWidget *parent, const char *name )
     startButton->setGeometry( 46, 288, 90, 30 );
     quitButton->setGeometry( 370, 265, 90, 30 );
     pauseButton->setGeometry( 370, 310, 90, 30 );
-    board->revealNextPiece(TRUE);
+    board->revealNextPiece(true);
 
     resize( 550, 370 );
 }

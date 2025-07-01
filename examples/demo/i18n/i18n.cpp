@@ -19,7 +19,7 @@
 
 
 static int windowIdNumber = 5000;
-static bool firstShow = TRUE;
+static bool firstShow = true;
 
 
 I18nDemo::I18nDemo(TQWidget *parent, const char *name)
@@ -88,7 +88,7 @@ void I18nDemo::initMenuBar()
     windowMenu = new TQPopupMenu(this);
     connect(windowMenu, TQ_SIGNAL(activated(int)), TQ_SLOT(windowSlot(int)));
 
-    windowMenu->setCheckable(TRUE);
+    windowMenu->setCheckable(true);
 
     actionClose->addTo(windowMenu);
     actionCloseAll->addTo(windowMenu);
@@ -145,7 +145,7 @@ void I18nDemo::newSlot(int id)
     wrapper->show();
 
     windowMenu->insertItem(wrapper->caption(), wrapper->id);
-    windowMenu->setItemChecked(wrapper->id, TRUE);
+    windowMenu->setItemChecked(wrapper->id, true);
     lastwrapper = wrapper;
 
     windowIdNumber++;
@@ -174,7 +174,7 @@ void I18nDemo::windowActivated(TQWidget *w)
 {
     if (lastwrapper) {
 	tqApp->removeTranslator(&lastwrapper->translator);
-	windowMenu->setItemChecked(lastwrapper->id, FALSE);
+	windowMenu->setItemChecked(lastwrapper->id, false);
     }
 
     if (! w) {
@@ -184,7 +184,7 @@ void I18nDemo::windowActivated(TQWidget *w)
 
     Wrapper *wrapper = (Wrapper *) w;
 
-    windowMenu->setItemChecked(wrapper->id, TRUE);
+    windowMenu->setItemChecked(wrapper->id, true);
     lastwrapper = wrapper;
 }
 
@@ -200,7 +200,7 @@ void I18nDemo::closeAllSlot()
 {
     TQWidget *w;
     while ((w = workspace->activeWindow()))
-	w->close(TRUE);
+	w->close(true);
 }
 
 
@@ -233,7 +233,7 @@ void I18nDemo::showEvent(TQShowEvent *)
 {
     if (firstShow) {
 	newSlot(1);
-	firstShow = FALSE;
+	firstShow = false;
 	return;
     }
 

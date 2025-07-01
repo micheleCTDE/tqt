@@ -35,7 +35,7 @@ int main( int*, char**)
     img = new TQImage( "in.png" );
     int w,h;
     int y;
-    img->setAlphaBuffer( TRUE );
+    img->setAlphaBuffer( true );
     *img = img->convertDepth( 32 );
     w = img->width();
     h = img->height();
@@ -72,7 +72,7 @@ int main( int*, char**)
     h = img->height();
     
     TQImage *img2 = new TQImage( w, h, 32 );
-    img2->setAlphaBuffer( TRUE );
+    img2->setAlphaBuffer( true );
     for ( y = 0; y < h; y++ ) {
 	for ( int x = 0; x < w; x++ ) {
 	    TQRgb shader = img->pixel( x, y );

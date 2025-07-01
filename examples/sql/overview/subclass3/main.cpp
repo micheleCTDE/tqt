@@ -15,7 +15,7 @@ InvoiceItemCursor::InvoiceItemCursor() :
 {
     TQSqlFieldInfo productName( "productname", TQVariant::String );
     append( productName );
-    setCalculated( productName.name(), TRUE );
+    setCalculated( productName.name(), true );
 }
 
 

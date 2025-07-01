@@ -67,9 +67,9 @@ public:
 private:
     void drawMetalFrame(  TQPainter *p, int x, int y, int w, int h ) const;
     void drawMetalGradient( TQPainter *p, int x, int y, int w, int h,
-			  bool sunken, bool horz, bool flat=FALSE ) const;
+			  bool sunken, bool horz, bool flat=false ) const;
     void drawMetalButton( TQPainter *p, int x, int y, int w, int h,
-			  bool sunken, bool horz, bool flat=FALSE ) const;
+			  bool sunken, bool horz, bool flat=false ) const;
     TQPalette oldPalette;
 };
 

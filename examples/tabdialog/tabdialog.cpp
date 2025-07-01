@@ -38,7 +38,7 @@ void TabDialog::setupTab1()
     fname->setFocus();
 
     (void)new TQLabel( "Path:", tab1 );
-    TQLabel *path = new TQLabel( fileinfo.dirPath( TRUE ), tab1 );
+    TQLabel *path = new TQLabel( fileinfo.dirPath( true ), tab1 );
     path->setFrameStyle( TQFrame::Panel | TQFrame::Sunken );
 
     (void)new TQLabel( "Size:", tab1 );
@@ -66,15 +66,15 @@ void TabDialog::setupTab2()
 
     TQCheckBox *readable = new TQCheckBox( "Readable", bg );
     if ( fileinfo.isReadable() )
-        readable->setChecked( TRUE );
+        readable->setChecked( true );
 
     TQCheckBox *writable = new TQCheckBox( "Writeable", bg );
     if ( fileinfo.isWritable() )
-        writable->setChecked( TRUE );
+        writable->setChecked( true );
 
     TQCheckBox *executable = new TQCheckBox( "Executable", bg );
     if ( fileinfo.isExecutable() )
-        executable->setChecked( TRUE );
+        executable->setChecked( true );
 
     TQButtonGroup *bg2 = new TQButtonGroup( 2, TQGroupBox::Horizontal, "Owner", tab2 );
 

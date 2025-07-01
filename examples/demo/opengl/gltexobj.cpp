@@ -63,7 +63,7 @@ void GLTexobj::paintGL()
 	glVertex3f( 0.98f, 0.98f, 0.98f );
     }
     glEnd();
-    renderText( 1.0, 1.0, 1.0, "Can", TQFont( "helvetica", 12, TQFont::Bold, TRUE ) );    
+    renderText( 1.0, 1.0, 1.0, "Can", TQFont( "helvetica", 12, TQFont::Bold, true ) );    
     glPopAttrib();
     glPopMatrix();
 }

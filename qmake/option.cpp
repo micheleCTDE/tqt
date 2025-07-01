@@ -89,18 +89,18 @@ Option::TARG_MODE Option::target_mode = Option::TARG_UNIX_MODE;
 TQStringList Option::prop::properties;
 
 //QMAKE_GENERATE_PROJECT stuff
-bool Option::projfile::do_pwd = TRUE;
-bool Option::projfile::do_recursive = TRUE;
+bool Option::projfile::do_pwd = true;
+bool Option::projfile::do_recursive = true;
 TQStringList Option::projfile::project_dirs;
 
 //QMAKE_GENERATE_MAKEFILE stuff
 TQString Option::mkfile::qmakespec;
 int Option::mkfile::cachefile_depth = -1;
-bool Option::mkfile::do_deps = TRUE;
-bool Option::mkfile::do_mocs = TRUE;
-bool Option::mkfile::do_dep_heuristics = TRUE;
-bool Option::mkfile::do_preprocess = FALSE;
-bool Option::mkfile::do_cache = TRUE;
+bool Option::mkfile::do_deps = true;
+bool Option::mkfile::do_mocs = true;
+bool Option::mkfile::do_dep_heuristics = true;
+bool Option::mkfile::do_preprocess = false;
+bool Option::mkfile::do_cache = true;
 TQString Option::mkfile::cachefile;
 TQStringList Option::mkfile::project_files;
 TQString Option::mkfile::qmakespec_commandline;
@@ -168,7 +168,7 @@ bool usage(const char *a0)
 	    ,a0, 
 	    default_mode(a0) == Option::QMAKE_GENERATE_PROJECT  ? " (default)" : "", project_builtin_regx().latin1(),
 	    default_mode(a0) == Option::QMAKE_GENERATE_MAKEFILE ? " (default)" : "");
-    return FALSE;
+    return false;
 }
 
 enum {
@@ -179,19 +179,19 @@ enum {
 int
 Option::internalParseCommandLine(int argc, char **argv, int skip)
 {
-    bool before = TRUE;
+    bool before = true;
     for(int x = skip; x < argc; x++) {
 	if(*argv[x] == '-' && strlen(argv[x]) > 1) { /* options */
 	    TQString opt = argv[x] + 1;
 
 	    //first param is a mode, or we default
 	    if(x == 1) {
-		bool specified = TRUE;
+		bool specified = true;
 		if(opt == "project") {
 		    Option::qmake_mode = Option::QMAKE_GENERATE_PROJECT;
 		} else if(opt == "prl") {
-		    Option::mkfile::do_deps = FALSE;
-		    Option::mkfile::do_mocs = FALSE;
+		    Option::mkfile::do_deps = false;
+		    Option::mkfile::do_mocs = false;
 		    Option::qmake_mode = Option::QMAKE_GENERATE_PRL;
 		} else if(opt == "set") {
 		    Option::qmake_mode = Option::QMAKE_SET_PROPERTY;
@@ -200,7 +200,7 @@ Option::internalParseCommandLine(int argc, char **argv, int skip)
 		} else if(opt == "makefile") {
 		    Option::qmake_mode = Option::QMAKE_GENERATE_MAKEFILE;
 		} else {
-		    specified = FALSE;
+		    specified = false;
 		}
 		if(specified)
 		    continue;
@@ -209,7 +209,7 @@ Option::internalParseCommandLine(int argc, char **argv, int skip)
 	    if(opt == "o" || opt == "output") {
 		Option::output.setName(argv[++x]);
 	    } else if(opt == "after") {
-		before = FALSE;
+		before = false;
 	    } else if(opt == "t" || opt == "template") {
 		Option::user_template = argv[++x];
 	    } else if(opt == "tp" || opt == "template_prefix") {
@@ -242,15 +242,15 @@ Option::internalParseCommandLine(int argc, char **argv, int skip)
 		if(Option::qmake_mode == Option::QMAKE_GENERATE_MAKEFILE ||
 		   Option::qmake_mode == Option::QMAKE_GENERATE_PRL) {
 		    if(opt == "nodepend") {
-			Option::mkfile::do_deps = FALSE;
+			Option::mkfile::do_deps = false;
 		    } else if(opt == "nomoc") {
-			Option::mkfile::do_mocs = FALSE;
+			Option::mkfile::do_mocs = false;
 		    } else if(opt == "nocache") {
-			Option::mkfile::do_cache = FALSE;
+			Option::mkfile::do_cache = false;
 		    } else if(opt == "nodependheuristics") {
-			Option::mkfile::do_dep_heuristics = FALSE;
+			Option::mkfile::do_dep_heuristics = false;
 		    } else if(opt == "E") {
-			Option::mkfile::do_preprocess = TRUE;
+			Option::mkfile::do_preprocess = true;
 		    } else if(opt == "cache") {
 			Option::mkfile::cachefile = argv[++x];
 		    } else if(opt == "platform" || opt == "spec") {
@@ -262,11 +262,11 @@ Option::internalParseCommandLine(int argc, char **argv, int skip)
 		    }
 		} else if(Option::qmake_mode == Option::QMAKE_GENERATE_PROJECT) {
 		    if(opt == "nopwd") {
-			Option::projfile::do_pwd = FALSE;
+			Option::projfile::do_pwd = false;
 		    } else if(opt == "r") {
-			Option::projfile::do_recursive = TRUE;
+			Option::projfile::do_recursive = true;
 		    } else if(opt == "norecursive") {
-			Option::projfile::do_recursive = FALSE;
+			Option::projfile::do_recursive = false;
 		    } else {
 			fprintf(stderr, "***Unknown option -%s\n", opt.latin1());
 			return QMAKE_CMDLINE_SHOW_USAGE;
@@ -281,7 +281,7 @@ Option::internalParseCommandLine(int argc, char **argv, int skip)
 		else
 		    Option::after_user_vars.append(arg);
 	    } else {
-		bool handled = TRUE;
+		bool handled = true;
 		if(Option::qmake_mode == Option::QMAKE_QUERY_PROPERTY ||
 		    Option::qmake_mode == Option::QMAKE_SET_PROPERTY) {
 		    Option::prop::properties.append(arg);
@@ -295,7 +295,7 @@ Option::internalParseCommandLine(int argc, char **argv, int skip)
 		    else if(Option::qmake_mode == Option::QMAKE_GENERATE_PROJECT)
 			Option::projfile::project_dirs.append(arg);
 		    else 
-			handled = FALSE;
+			handled = false;
 		}
 		if(!handled)
 		    return QMAKE_CMDLINE_SHOW_USAGE;
@@ -370,7 +370,7 @@ Option::parseCommandLine(int argc, char **argv)
     {
 	int ret = internalParseCommandLine(argc, argv, 1);
 	if(ret != QMAKE_CMDLINE_SUCCESS) 
-	    return ret == QMAKE_CMDLINE_SHOW_USAGE ? usage(argv[0]) : FALSE;
+	    return ret == QMAKE_CMDLINE_SHOW_USAGE ? usage(argv[0]) : false;
     }
 
     //last chance for defaults
@@ -405,7 +405,7 @@ Option::parseCommandLine(int argc, char **argv)
 	    Option::dir_sep = "/";
 	Option::obj_ext = ".o";
     }
-    return TRUE;
+    return true;
 }
 
 bool Option::postProcessProject(TQMakeProject *project)
@@ -447,14 +447,14 @@ bool Option::postProcessProject(TQMakeProject *project)
 	Option::yacc_mod = project->first("QMAKE_MOD_YACC");
     if(!project->isEmpty("QMAKE_DIR_SEP"))
 	Option::dir_sep = project->first("QMAKE_DIR_SEP");
-    return TRUE;
+    return true;
 }
 
 void fixEnvVariables(TQString &x)
 {
     int rep;
     TQRegExp reg_var("\\$\\(.*\\)");
-    reg_var.setMinimal( TRUE );
+    reg_var.setMinimal( true );
     while((rep = reg_var.search(x)) != -1)
 	x.replace(rep, reg_var.matchedLength(), TQString(getenv(x.mid(rep + 2, reg_var.matchedLength() - 3).latin1())));
 }

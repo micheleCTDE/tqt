@@ -34,7 +34,7 @@ TQStringList JPEGFormat::keys() const
 bool JPEGFormat::loadImage( const TQString &format, const TQString &filename, TQImage *image )
 {
     if ( format != "JPEG" )
-	return FALSE;
+	return false;
 
     TQImageIO io;
     io.setFileName( filename );
@@ -42,13 +42,13 @@ bool JPEGFormat::loadImage( const TQString &format, const TQString &filename, TQ
 
     read_jpeg_image( &io );
 
-    return TRUE;
+    return true;
 }
 
 bool JPEGFormat::saveImage( const TQString &format, const TQString &filename, const TQImage &image )
 {
     if ( format != "JPEG" )
-	return FALSE;
+	return false;
 
     TQImageIO io;
     io.setFileName( filename );
@@ -56,16 +56,16 @@ bool JPEGFormat::saveImage( const TQString &format, const TQString &filename, co
 
     write_jpeg_image( &io );
 
-    return TRUE;
+    return true;
 }
 
 bool JPEGFormat::installIOHandler( const TQString &name )
 {
     if ( name.upper() != "JPEG" )
-	return FALSE;
+	return false;
 
     qInitJpegIO();
-    return TRUE;
+    return true;
 }
 
 TQ_EXPORT_PLUGIN( JPEGFormat )

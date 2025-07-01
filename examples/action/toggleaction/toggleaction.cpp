@@ -13,7 +13,7 @@ int main( int argc, char **argv )
     TQToolBar * toolbar = new TQToolBar( window );
 
     TQAction * labelonoffaction = new TQAction( window, "labelonoff" );
-    labelonoffaction->setToggleAction( TRUE );
+    labelonoffaction->setToggleAction( true );
 
     labelonoffaction->setText( "labels on/off" );
     labelonoffaction->setAccel( TQt::ALT+TQt::Key_L );

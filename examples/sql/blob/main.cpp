@@ -22,7 +22,7 @@
 int main( int argc, char ** argv )
 {
 
-    TQApplication a( argc, argv, FALSE );
+    TQApplication a( argc, argv, false );
     TQSqlDatabase * db = TQSqlDatabase::addDatabase( DRIVER );
     db->setDatabaseName( DATABASE );
     db->setUserName( USER );

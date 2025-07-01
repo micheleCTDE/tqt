@@ -38,19 +38,19 @@ bool StructureParser::startElement( const TQString& namespaceURI,
 	element = new TQListViewItem( table, qName, namespaceURI );
     }
     stack.push( element );
-    element->setOpen( TRUE );
+    element->setOpen( true );
 
     if ( attributes.length() > 0 ) {
 	for ( int i = 0 ; i < attributes.length(); i++ ) {
 	    new TQListViewItem( element, attributes.qName(i), attributes.uri(i) );
 	}
     }
-    return TRUE;
+    return true;
 }
 
 bool StructureParser::endElement( const TQString&, const TQString&,
                                   const TQString& )
 {
     stack.pop();
-    return TRUE;
+    return true;
 }

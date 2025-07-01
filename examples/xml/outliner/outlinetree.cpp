@@ -17,7 +17,7 @@ OutlineTree::OutlineTree( const TQString fileName, TQWidget *parent, const char 
     // div. configuration of the list view
     addColumn( "Outlines" );
     setSorting( -1 );
-    setRootIsDecorated( TRUE );
+    setRootIsDecorated( true );
 
     // read the XML file and create DOM tree
     TQFile opmlFile( fileName );

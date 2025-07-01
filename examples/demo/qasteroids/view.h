@@ -41,7 +41,7 @@ public:
     void brake( bool b );
     void pause( bool p);
 
-    void showText( const TQString &text, const TQColor &color, bool scroll=TRUE );
+    void showText( const TQString &text, const TQColor &color, bool scroll=true );
     void hideText();
 
     int shots() const { return shotsFired; }

@@ -44,8 +44,8 @@ class ProjectGenerator : public MakefileGenerator
 {
     bool init_flag;
     bool addFile(TQString);
-    bool addConfig(const TQString &, bool add=TRUE);
-    TQString getWritableVar(const TQString &, bool fixPath=TRUE);
+    bool addConfig(const TQString &, bool add=true);
+    TQString getWritableVar(const TQString &, bool fixPath=true);
 protected:
     virtual void init();
     virtual bool writeMakefile(TQTextStream &);

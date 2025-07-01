@@ -19,8 +19,8 @@ class MyTable : public TQTable
 {
 public:
     MyTable( int r, int c ) : TQTable( r, c ) {
-	items.setAutoDelete( TRUE );
-	widgets.setAutoDelete( TRUE );
+	items.setAutoDelete( true );
+	widgets.setAutoDelete( true );
 	setCaption( tr( "A 1 Million x 1 Million Cell Table" ) );
 	setLeftMargin( fontMetrics().width( "W999999W" ) );
     }
@@ -31,9 +31,9 @@ public:
     void clearCell( int r, int c ) { items.remove( indexOf( r, c ) ); }
     void takeItem( TQTableItem *item )
     {
-	items.setAutoDelete( FALSE );
+	items.setAutoDelete( false );
 	items.remove( indexOf( item->row(), item->col() ) );
-	items.setAutoDelete( TRUE );
+	items.setAutoDelete( true );
     }
     void insertWidget( int r, int c, TQWidget *w ) { widgets.replace( indexOf( r, c ), w );  }
     TQWidget *cellWidget( int r, int c ) const { return widgets.find( indexOf( r, c ) ); }

@@ -40,7 +40,7 @@ MessageHeader &MessageHeader::operator=( const MessageHeader &mh )
 Folder::Folder( Folder *parent, const TQString &name )
     : TQObject( parent, name ), fName( name )
 {
-    lstMessages.setAutoDelete( TRUE );
+    lstMessages.setAutoDelete( true );
 }
 
 // -----------------------------------------------------------------
@@ -103,16 +103,16 @@ void MessageListItem::paintCell( TQPainter *p, const TQColorGroup &cg,
 ListViews::ListViews( TQWidget *parent, const char *name )
     : TQSplitter( TQt::Horizontal, parent, name )
 {
-    lstFolders.setAutoDelete( TRUE );
+    lstFolders.setAutoDelete( true );
 
     folders = new TQListView( this );
-    folders->header()->setClickEnabled( FALSE );
+    folders->header()->setClickEnabled( false );
     folders->addColumn( "Folder" );
 
     initFolders();
     setupFolders();
 
-    folders->setRootIsDecorated( TRUE );
+    folders->setRootIsDecorated( true );
     setResizeMode( folders, TQSplitter::KeepSize );
 
     TQSplitter *vsplitter = new TQSplitter( TQt::Vertical, this );
@@ -122,8 +122,8 @@ ListViews::ListViews( TQWidget *parent, const char *name )
     messages->addColumn( "Subject" );
     messages->addColumn( "Date" );
     messages->setColumnAlignment( 1, TQt::AlignRight );
-    messages->setAllColumnsShowFocus( TRUE );
-    messages->setShowSortIndicator( TRUE );
+    messages->setAllColumnsShowFocus( true );
+    messages->setShowSortIndicator( true );
     menu = new TQPopupMenu( messages );
     for( int i = 1; i <= 10; i++ )
 	menu->insertItem( TQString( "Context Item %1" ).arg( i ) );
@@ -144,12 +144,12 @@ ListViews::ListViews( TQWidget *parent, const char *name )
 
     messages->setSelectionMode( TQListView::Extended );
     // some preparations
-    folders->firstChild()->setOpen( TRUE );
-    folders->firstChild()->firstChild()->setOpen( TRUE );
+    folders->firstChild()->setOpen( true );
+    folders->firstChild()->firstChild()->setOpen( true );
     folders->setCurrentItem( folders->firstChild()->firstChild()->firstChild() );
-    folders->setSelected( folders->firstChild()->firstChild()->firstChild(), TRUE );
+    folders->setSelected( folders->firstChild()->firstChild()->firstChild(), true );
 
-    messages->setSelected( messages->firstChild(), TRUE );
+    messages->setSelected( messages->firstChild(), true );
     messages->setCurrentItem( messages->firstChild() );
     message->setMargin( 5 );
 

@@ -98,7 +98,7 @@ MyRichText::MyRichText( TQWidget *parent, const char *name )
     bPrev = new TQPushButton( "<< &Prev", buttons );
     bNext = new TQPushButton( "&Next >>", buttons );
 
-    bPrev->setEnabled( FALSE );
+    bPrev->setEnabled( false );
 
     connect( bClose, TQ_SIGNAL( clicked() ), tqApp, TQ_SLOT( quit() ) );
     connect( bPrev, TQ_SIGNAL( clicked() ), this, TQ_SLOT( prev() ) );
@@ -117,9 +117,9 @@ void MyRichText::prev()
     view->setText( sayings[num] );
 
     if ( num == 0 )
-        bPrev->setEnabled( FALSE );
+        bPrev->setEnabled( false );
 
-    bNext->setEnabled( TRUE );
+    bNext->setEnabled( true );
 }
 
 void MyRichText::next()
@@ -130,9 +130,9 @@ void MyRichText::next()
     view->setText( sayings[num] );
 
     if ( !sayings[num + 1] )
-        bNext->setEnabled( FALSE );
+        bNext->setEnabled( false );
 
-    bPrev->setEnabled( TRUE );
+    bPrev->setEnabled( true );
 }
 
 

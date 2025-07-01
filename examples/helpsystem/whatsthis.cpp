@@ -29,7 +29,7 @@ bool WhatsThis::clicked( const TQString &link )
     if ( !link.isEmpty() )
 	emit linkClicked( link );
 
-    return TRUE;
+    return true;
 }
 
 HeaderWhatsThis::HeaderWhatsThis( TQHeader *h ) 

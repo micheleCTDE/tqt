@@ -59,17 +59,17 @@ public:
     BorderLayout( TQWidget *parent, int border = 0, int autoBorder = -1,
 		  const char *name = 0 )
 	: TQLayout( parent, border, autoBorder, name ), cached( 0, 0 ), mcached( 0, 0 ),
-	  sizeDirty( TRUE ), msizeDirty( TRUE )
+	  sizeDirty( true ), msizeDirty( true )
     {}
 
     BorderLayout( TQLayout* parent, int autoBorder = -1, const char *name = 0 )
 	: TQLayout( parent, autoBorder, name  ), cached( 0, 0 ), mcached( 0, 0 ),
-	  sizeDirty( TRUE ), msizeDirty( TRUE )
+	  sizeDirty( true ), msizeDirty( true )
     {}
 
     BorderLayout( int autoBorder = -1, const char *name = 0 )
 	: TQLayout( autoBorder, name ), cached( 0, 0 ), mcached( 0, 0 ),
-	  sizeDirty( TRUE ), msizeDirty( TRUE )
+	  sizeDirty( true ), msizeDirty( true )
     {}
 
     ~BorderLayout();
@@ -92,7 +92,7 @@ protected:
     void setGeometry( const TQRect &rect );
 
 private:
-    void doLayout( const TQRect &rect, bool testonly = FALSE );
+    void doLayout( const TQRect &rect, bool testonly = false );
     void calcSize( SizeType st );
 
     TQPtrList<BorderLayoutStruct> list;

@@ -53,7 +53,7 @@ private slots:
 			emit receivedPixmap( TQPixmap(variant.toImage()) );
 			break;
 		    case TQVariant::Palette:
-			TQApplication::setPalette( variant.toPalette(), TRUE );
+			TQApplication::setPalette( variant.toPalette(), true );
 			break;
 		    default:
 			break;

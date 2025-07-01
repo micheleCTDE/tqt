@@ -50,12 +50,12 @@ Themes::Themes( TQWidget *parent, const char *name, WFlags f )
     setCentralWidget( tabwidget );
 
     TQPopupMenu *style = new TQPopupMenu( this );
-    style->setCheckable( TRUE );
+    style->setCheckable( true );
     menuBar()->insertItem( "&Style" , style );
 
-    style->setCheckable( TRUE );
+    style->setCheckable( true );
     TQActionGroup *ag = new TQActionGroup( this, 0 );
-    ag->setExclusive( TRUE );
+    ag->setExclusive( true );
     TQSignalMapper *styleMapper = new TQSignalMapper( this );
     connect( styleMapper, TQ_SIGNAL( mapped( const TQString& ) ), this, TQ_SLOT( makeStyle( const TQString& ) ) );
     TQStringList list = TQStyleFactory::keys();
@@ -64,7 +64,7 @@ Themes::Themes( TQWidget *parent, const char *name, WFlags f )
     list.insert(list.begin(), "Norwegian Wood");
     list.insert(list.begin(), "Metal");
 #endif
-    TQDict<int> stylesDict( 17, FALSE );
+    TQDict<int> stylesDict( 17, false );
     for ( TQStringList::Iterator it = list.begin(); it != list.end(); ++it ) {
 	TQString styleStr = *it;
 	TQString styleAccel = styleStr;
@@ -113,10 +113,10 @@ void Themes::makeStyle(const TQString &style)
 	tqApp->setStyle(style);
 	if(style == "Platinum") {
 	    TQPalette p( TQColor( 239, 239, 239 ) );
-	    tqApp->setPalette( p, TRUE );
-	    tqApp->setFont( appFont, TRUE );
+	    tqApp->setPalette( p, true );
+	    tqApp->setFont( appFont, true );
 	} else if(style == "Windows") {
-	    tqApp->setFont( appFont, TRUE );
+	    tqApp->setFont( appFont, true );
 	} else if(style == "CDE") {
 	    TQPalette p( TQColor( 75, 123, 130 ) );
 	    p.setColor( TQPalette::Active, TQColorGroup::Base, TQColor( 55, 77, 78 ) );
@@ -137,12 +137,12 @@ void Themes::makeStyle(const TQString &style)
 	    p.setColor( TQPalette::Disabled, TQColorGroup::Foreground, TQt::lightGray );
 	    p.setColor( TQPalette::Disabled, TQColorGroup::Text, TQt::lightGray );
 	    p.setColor( TQPalette::Disabled, TQColorGroup::ButtonText, TQt::lightGray );
-	    tqApp->setPalette( p, TRUE );
-	    tqApp->setFont( TQFont( "times", appFont.pointSize() ), TRUE );
+	    tqApp->setPalette( p, true );
+	    tqApp->setFont( TQFont( "times", appFont.pointSize() ), true );
 	} else if(style == "Motif" || style == "MotifPlus") {
 	    TQPalette p( TQColor( 192, 192, 192 ) );
-	    tqApp->setPalette( p, TRUE );
-	    tqApp->setFont( appFont, TRUE );
+	    tqApp->setPalette( p, true );
+	    tqApp->setFont( appFont, true );
 	}
     }
 }

@@ -14,7 +14,7 @@
 
 int main( int argc, char *argv[] )
 {
-    TQApplication app( argc, argv, FALSE );
+    TQApplication app( argc, argv, false );
 
     TQSqlDatabase *defaultDB = TQSqlDatabase::addDatabase( DB_SALES_DRIVER );
     defaultDB->setDatabaseName( DB_SALES_DBNAME );

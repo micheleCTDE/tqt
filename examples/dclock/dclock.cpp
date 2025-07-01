@@ -18,7 +18,7 @@
 DigitalClock::DigitalClock( TQWidget *parent, const char *name )
     : TQLCDNumber( parent, name )
 {
-    showingColon = FALSE;
+    showingColon = false;
     setFrameStyle( TQFrame::Panel | TQFrame::Raised );
     setLineWidth( 2 );				// set frame line width
     showTime();					// display the current time

@@ -46,7 +46,7 @@ int TQAccessiblePopup::controlAt( int x, int y ) const
 {
     TQPoint p = popupMenu()->mapFromGlobal( TQPoint( x,y ) );
     MyPopupMenu *mp = (MyPopupMenu*)popupMenu();
-    return mp->itemAtPos( p, FALSE ) + 1;
+    return mp->itemAtPos( p, false ) + 1;
 }
 
 int TQAccessiblePopup::navigate( NavDirection direction, int startControl ) const
@@ -142,29 +142,29 @@ TQAccessible::State TQAccessiblePopup::state( int control ) const
 bool TQAccessiblePopup::doDefaultAction( int control )
 {
     if ( !control )
-	return FALSE;
+	return false;
 
     int id = popupMenu()->idAt( control -1 );
     TQMenuItem *item = popupMenu()->findItem( id );
     if ( !item || !item->isEnabled() )
-	return FALSE;
+	return false;
 
     popupMenu()->activateItemAt( control - 1);
-    return TRUE;
+    return true;
 }
 
 bool TQAccessiblePopup::setFocus( int control )
 {
     if ( !control )
-	return FALSE;
+	return false;
 
     int id = popupMenu()->idAt( control -1 );
     TQMenuItem *item = popupMenu()->findItem( id );
     if ( !item || !item->isEnabled() )
-	return FALSE;
+	return false;
 
     popupMenu()->setActiveItem( control - 1 );
-    return TRUE;
+    return true;
 }
 
 
@@ -298,26 +298,26 @@ TQAccessible::State TQAccessibleMenuBar::state( int control ) const
 bool TQAccessibleMenuBar::doDefaultAction( int control )
 {
     if ( !control )
-	return FALSE;
+	return false;
 
     int id = menuBar()->idAt( control -1 );
     TQMenuItem *item = menuBar()->findItem( id );
     if ( !item || !item->isEnabled() )
-	return FALSE;
+	return false;
 
     menuBar()->activateItemAt( control - 1);
-    return TRUE;
+    return true;
 }
 
 bool TQAccessibleMenuBar::setFocus( int control )
 {
     if ( !control )
-	return FALSE;
+	return false;
 
     int id = menuBar()->idAt( control -1 );
     TQMenuItem *item = menuBar()->findItem( id );
     if ( !item || !item->isEnabled() )
-	return FALSE;
+	return false;
 
-    return TRUE;
+    return true;
 }

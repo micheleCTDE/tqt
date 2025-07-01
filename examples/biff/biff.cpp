@@ -40,7 +40,7 @@ Biff::Biff( TQWidget *parent, const char *name )
     hasNewMail.loadFromData( hasmail_bmp_data, hasmail_bmp_len );
     noNewMail.loadFromData( nomail_bmp_data, nomail_bmp_len );
 
-    gotMail = FALSE;
+    gotMail = false;
     lastModified = fi.lastModified();
 }
 
@@ -54,7 +54,7 @@ void Biff::timerEvent( TQTimerEvent * )
 	if ( gotMail )
 	    lastModified = fi.lastModified();
 	gotMail = newState;
-	repaint( FALSE );
+	repaint( false );
     }
 }
     

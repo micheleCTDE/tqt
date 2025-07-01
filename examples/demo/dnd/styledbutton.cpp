@@ -44,10 +44,10 @@
 #include <ntqstyle.h>
 
 StyledButton::StyledButton(TQWidget* parent, const char* name)
-    : TQButton( parent, name ), pix( 0 ), spix( 0 ), edit( ColorEditor ), s( 0 ), mousePressed( FALSE )
+    : TQButton( parent, name ), pix( 0 ), spix( 0 ), edit( ColorEditor ), s( 0 ), mousePressed( false )
 {
     setMinimumSize( minimumSizeHint() );
-    setAcceptDrops( TRUE );
+    setAcceptDrops( true );
 
     connect( this, TQ_SIGNAL(clicked()), TQ_SLOT(onEditor()));
 }
@@ -222,7 +222,7 @@ void StyledButton::onEditor()
 void StyledButton::mousePressEvent(TQMouseEvent* e)
 {
     TQButton::mousePressEvent(e);
-    mousePressed = TRUE;
+    mousePressed = true;
     pressPos = e->pos();
 }
 
@@ -241,7 +241,7 @@ void StyledButton::mouseMoveEvent(TQMouseEvent* e)
 	    p.drawRect( 0, 0, pix.width(), pix.height() );
 	    p.end();
 	    drg->setPixmap( pix );
-	    mousePressed = FALSE;
+	    mousePressed = false;
 	    drg->dragCopy();
 	}
 	else if ( edit == PixmapEditor && pix && !pix->isNull() ) {
@@ -249,7 +249,7 @@ void StyledButton::mouseMoveEvent(TQMouseEvent* e)
 	    TQImageDrag *drg = new TQImageDrag( img, this );
 	    if(spix)
 		drg->setPixmap( *spix );
-	    mousePressed = FALSE;
+	    mousePressed = false;
 	    drg->dragCopy();
 	}
     }

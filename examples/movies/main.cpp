@@ -265,7 +265,7 @@ int main(int argc, char **argv)
     if (argc > 1) {
         // Commandline mode - show movies given on the command line
         //
-	bool gui=TRUE;
+	bool gui=true;
         for (int arg=1; arg<argc; arg++) {
 	    if ( TQString(argv[arg]) == "-i" )
 		gui = !gui;

@@ -44,7 +44,7 @@ View::View()
 	     this, TQ_SLOT( downloadFile() ) );
 
     fileView = new TQMultiLineEdit( this );
-    fileView->setReadOnly( TRUE );
+    fileView->setReadOnly( true );
 
     // if new data comes in, display it
     connect( &op, TQ_SIGNAL( data( const TQByteArray &, TQNetworkOperation * ) ),
@@ -71,7 +71,7 @@ TQString View::getOpenFileName()
     static TQString workingDirectory = TQDir::currentDirPath();
 
     TQFileDialog *dlg = new TQFileDialog( workingDirectory,
-	    TQString::null, 0, 0, TRUE );
+	    TQString::null, 0, 0, true );
     dlg->setCaption( TQFileDialog::tr( "Open" ) );
     dlg->setMode( TQFileDialog::ExistingFile );
     TQString result;

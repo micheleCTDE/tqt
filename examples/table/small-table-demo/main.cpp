@@ -33,7 +33,7 @@ int main( int argc, char **argv )
     header->setLabel( 0, TQObject::tr( "Tiny" ), 40 );
     header->setLabel( 1, TQObject::tr( "Checkboxes" ) );
     header->setLabel( 5, TQObject::tr( "Combos" ) );
-    table.setColumnMovingEnabled(TRUE);
+    table.setColumnMovingEnabled(true);
 
     TQImage img( qtlogo_xpm );
     TQPixmap pix = img.scaleHeight( table.rowHeight(3) );
@@ -44,7 +44,7 @@ int main( int argc, char **argv )
     comboEntries << "one" << "two" << "three" << "four";
 
     for ( int i = 0; i < numRows; ++i ){
-	TQComboTableItem * item = new TQComboTableItem( &table, comboEntries, FALSE );
+	TQComboTableItem * item = new TQComboTableItem( &table, comboEntries, false );
 	item->setCurrentItem( i % 4 );
 	table.setItem( i, 5, item );
     }

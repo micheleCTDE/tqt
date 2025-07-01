@@ -39,7 +39,7 @@ Viewer::Viewer()
 
     italicsButton = new TQPushButton( "Italics", this,
                                                    "pushbutton3" );
-    italicsButton->setFont( TQFont( "lucida", 12, TQFont::Bold, TRUE ) );
+    italicsButton->setFont( TQFont( "lucida", 12, TQFont::Bold, true ) );
     connect( italicsButton, TQ_SIGNAL( clicked() ),
              this, TQ_SLOT( setItalics() ) );
 
@@ -52,7 +52,7 @@ void Viewer::setDefault()
     font.setPointSize( 24 );
 
     font.setWeight( TQFont::Bold );
-    font.setUnderline( TRUE );
+    font.setUnderline( true );
 
     greetings->setFont( font );
 
@@ -73,7 +73,7 @@ void Viewer::setItalics()
     TQFont font( "Tokyo" );
     font.setPointSize( 32 );
     font.setWeight( TQFont::Bold );
-    font.setItalic( TRUE );
+    font.setItalic( true );
 
     greetings->setFont( font );
 

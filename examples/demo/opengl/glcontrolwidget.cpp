@@ -7,7 +7,7 @@
 
 GLControlWidget::GLControlWidget( TQWidget *parent, const char *name, TQGLWidget *share, WFlags f )
 : TQGLWidget( parent, name, share, f ),
-  xRot(0),yRot(0),zRot(0),xTrans(0),yTrans(0),zTrans(-10.0),scale(5.0), animation(TRUE), wasAnimated(FALSE), delay( 50 )
+  xRot(0),yRot(0),zRot(0),xTrans(0),yTrans(0),zTrans(-10.0),scale(5.0), animation(true), wasAnimated(false), delay( 50 )
 {
     setCursor( pointingHandCursor  );
     timer = new TQTimer( this );
@@ -189,7 +189,7 @@ void GLControlWidget::setAnimationDelay( int ms )
     timer->stop();
     delay = ms;
     if ( animation ) {
-	wasAnimated = TRUE;
+	wasAnimated = true;
 	timer->start( delay );
     }
 }

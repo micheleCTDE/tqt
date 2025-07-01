@@ -19,7 +19,7 @@ bool createConnections()
     defaultDB->setHostName( DB_SALES_HOST );
     if ( ! defaultDB->open() ) {
 	tqWarning( "Failed to open sales database: " + defaultDB->lastError().text() );
-	return FALSE;
+	return false;
     }
 
     TQSqlDatabase *oracle = TQSqlDatabase::addDatabase( DB_ORDERS_DRIVER, "ORACLE" );
@@ -29,7 +29,7 @@ bool createConnections()
     oracle->setHostName( DB_ORDERS_HOST );
     if ( ! oracle->open() ) {
 	tqWarning( "Failed to open orders database: " + oracle->lastError().text() );
-	return FALSE;
+	return false;
     }
 
     TQSqlQuery q(TQString::null, defaultDB);
@@ -46,5 +46,5 @@ bool createConnections()
     TQSqlQuery q2(TQString::null, oracle);
     q2.exec("create table people (id integer primary key, name char(40))");
 
-    return TRUE;
+    return true;
 }

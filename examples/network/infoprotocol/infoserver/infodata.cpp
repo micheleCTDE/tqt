@@ -12,10 +12,10 @@
 
 // we hard code all nodes and data in InfoData class
 InfoData::InfoData() :
-    nodes( 17, TRUE ), data( 17, TRUE )
+    nodes( 17, true ), data( 17, true )
 {
-    nodes.setAutoDelete(TRUE);
-    data.setAutoDelete(TRUE);
+    nodes.setAutoDelete(true);
+    data.setAutoDelete(true);
     TQStringList *item;
 
     nodes.insert( "/", item = new TQStringList( ) );
@@ -63,10 +63,10 @@ TQStringList InfoData::list( TQString path, bool *found ) const
 	path = "/" + path;
     TQStringList *list = nodes[ path ];
     if ( list ) {
-	*found = TRUE;
+	*found = true;
 	return *list;
     } else {
-	*found = FALSE;
+	*found = false;
 	TQStringList empty;
 	return empty;
     }
@@ -78,10 +78,10 @@ TQString InfoData::get( TQString path, bool *found ) const
 	path = "/" + path;
     TQString *file = data[ path ];
     if ( file ) {
-	*found = TRUE;
+	*found = true;
 	return *file;
     } else {
-	*found = FALSE;
+	*found = false;
 	TQString empty;
 	return empty;
     }

@@ -868,12 +868,12 @@ void NorwegianWoodStyle::applicationPolish( const TQStyleControlElementData &ceD
 			TQBrush(op.disabled().background(), background)
 			);
 	
-	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(TQPalette(active, disabled, active), TRUE));
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(TQPalette(active, disabled, active), true));
 }
 
 void NorwegianWoodStyle::applicationUnPolish( const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, void *ptr )
 {
-	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(oldPalette, TRUE));
+	applicationActionRequest(ceData, elementFlags, ptr, AAR_SetPalette, TQStyleApplicationActionRequestData(oldPalette, true));
 }
 
 /*!
@@ -960,7 +960,7 @@ void NorwegianWoodStyle::drawPrimitive( PrimitiveElement pe,
 		p->fillRect( r, (flags & Style_Sunken ? TQBrush( cg.light(), *sunkenLight) : cg.brush( TQColorGroup::Dark ) ) );
 	    }
 	    p->setClipRegion( internR );
-	    p->setClipping( FALSE );
+	    p->setClipping( false );
 	    p->setPen( cg.foreground() );
 	    drawroundrect( p, x, y, w, h, d );
 	    p->setPen( oldPen );
@@ -1155,7 +1155,7 @@ void NorwegianWoodStyle::drawComplexControl( ComplexControl cc,
 	    if ( elementFlags & CEF_IsEditable ) {
 		TQRect r( querySubControlMetrics(CC_ComboBox, ceData, elementFlags,
 						SC_ComboBoxEditField, opt, widget) );
-		qDrawShadePanel( p, r, cg, TRUE, 1,
+		qDrawShadePanel( p, r, cg, true, 1,
 				 &cg.brush(TQColorGroup::Button) );
 	    }
 

@@ -6,9 +6,9 @@
 ListView::ListView( TQWidget* parent, const char* name )
     : TQListView( parent, name )
 {
-    setAcceptDrops( TRUE );
-    setSorting( -1, FALSE );
-    dragging = FALSE;
+    setAcceptDrops( true );
+    setSorting( -1, false );
+    dragging = false;
 }
 
 ListView::~ListView()
@@ -40,7 +40,7 @@ void ListView::dropEvent( TQDropEvent *e )
 void ListView::contentsMousePressEvent( TQMouseEvent *e )
 {
     TQListView::contentsMousePressEvent( e );
-    dragging = TRUE;
+    dragging = true;
     pressPos = e->pos();
 }
 
@@ -60,13 +60,13 @@ void ListView::contentsMouseMoveEvent( TQMouseEvent *e )
 	    drg->setPixmap(*p);
         drg->setSubtype( "dragdemotag" );
         drg->dragCopy();
-        dragging = FALSE;
+        dragging = false;
     }
 }
 
 void ListView::contentsMouseReleaseEvent( TQMouseEvent *e )
 {
     TQListView::contentsMouseReleaseEvent( e );
-    dragging = FALSE;
+    dragging = false;
 }
 

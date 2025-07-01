@@ -77,7 +77,7 @@ void Forever::paintEvent( TQPaintEvent * )
 void Forever::timerEvent( TQTimerEvent * )
 {
     for ( int i=0; i<100; i++ ) {
-	repaint( FALSE );			// repaint, don't erase
+	repaint( false );			// repaint, don't erase
 	rectangles++;
     }
 }

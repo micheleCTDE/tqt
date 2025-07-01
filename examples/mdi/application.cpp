@@ -57,7 +57,7 @@ ApplicationWindow::ApplicationWindow()
     TQPixmap openIcon, saveIcon;
 
     fileTools = new TQToolBar( this, "file operations" );
-    addToolBar( fileTools, tr( "File Operations" ), DockTop, TRUE );
+    addToolBar( fileTools, tr( "File Operations" ), DockTop, true );
 
     openIcon = TQPixmap( fileopen );
     TQToolButton * fileOpen
@@ -110,7 +110,7 @@ ApplicationWindow::ApplicationWindow()
     file->insertItem( "&Quit", tqApp, TQ_SLOT( closeAllWindows() ), CTRL+Key_Q );
 
     windowsMenu = new TQPopupMenu( this );
-    windowsMenu->setCheckable( TRUE );
+    windowsMenu->setCheckable( true );
     connect( windowsMenu, TQ_SIGNAL( aboutToShow() ),
 	     this, TQ_SLOT( windowsMenuAboutToShow() ) );
     menuBar()->insertItem( "&Windows", windowsMenu );
@@ -127,7 +127,7 @@ ApplicationWindow::ApplicationWindow()
     TQVBox* vb = new TQVBox( this );
     vb->setFrameStyle( TQFrame::StyledPanel | TQFrame::Sunken );
     ws = new TQWorkspace( vb );
-    ws->setScrollBarsEnabled( TRUE );
+    ws->setScrollBarsEnabled( true );
     setCentralWidget( vb );
 
     statusBar()->message( "Ready", 2000 );
@@ -222,9 +222,9 @@ void ApplicationWindow::windowsMenuAboutToShow()
     int tileId = windowsMenu->insertItem("&Tile", ws, TQ_SLOT(tile() ) );
     int horTileId = windowsMenu->insertItem("Tile &Horizontally", this, TQ_SLOT(tileHorizontal() ) );
     if ( ws->windowList().isEmpty() ) {
-	windowsMenu->setItemEnabled( cascadeId, FALSE );
-	windowsMenu->setItemEnabled( tileId, FALSE );
-	windowsMenu->setItemEnabled( horTileId, FALSE );
+	windowsMenu->setItemEnabled( cascadeId, false );
+	windowsMenu->setItemEnabled( tileId, false );
+	windowsMenu->setItemEnabled( horTileId, false );
     }
     windowsMenu->insertSeparator();
     TQWidgetList windows = ws->windowList();
@@ -398,7 +398,7 @@ void MDIWindow::print( TQPrinter* printer)
     int pageNo = 1;
 
     if ( printer->setup(this) ) {		// printer dialog
-        printer->setFullPage( TRUE );
+        printer->setFullPage( true );
 	emit message( "Printing...", 0 );
 	TQPainter p;
 	if ( !p.begin( printer ) )
@@ -429,7 +429,7 @@ void MDIWindow::print( TQPrinter* printer)
 	    emit message( msg, 0 );
 	    printer->newPage();
 	    page++;
-	} while (TRUE);
+	} while (true);
     }
 #endif
 }

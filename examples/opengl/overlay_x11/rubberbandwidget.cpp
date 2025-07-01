@@ -19,7 +19,7 @@ RubberbandWidget::RubberbandWidget( TQColor transparentColor, TQWidget *parent,
     : TQWidget( parent, name, f )
 {
     setBackgroundColor( transparentColor );
-    on = FALSE;
+    on = false;
 }
 
 
@@ -28,8 +28,8 @@ void RubberbandWidget::mousePressEvent( TQMouseEvent* e )
     p1 = e->pos();
     p2 = p1;
     p3 = p1;
-    on = TRUE;
-    setMouseTracking( TRUE );
+    on = true;
+    setMouseTracking( true );
 }
 
 
@@ -54,6 +54,6 @@ void RubberbandWidget::mouseReleaseEvent( TQMouseEvent* )
 	TQPainter p ( this );
 	p.eraseRect( rect() );
     }
-    on = FALSE;
-    setMouseTracking( FALSE );
+    on = false;
+    setMouseTracking( false );
 }

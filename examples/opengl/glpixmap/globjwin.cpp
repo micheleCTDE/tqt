@@ -35,7 +35,7 @@ GLObjectWindow::GLObjectWindow( TQWidget* parent, const char* name )
 {
     // Create a menu
     file = new TQPopupMenu( this );
-    file->setCheckable( TRUE );
+    file->setCheckable( true );
     file->insertItem( "Grab Frame Buffer", this, TQ_SLOT(grabFrameBuffer()) );
     file->insertItem( "Render Pixmap", this, TQ_SLOT(makePixmap()) );
     file->insertItem( "Render Pixmap Hidden", this, TQ_SLOT(makePixmapHidden()) );
@@ -146,7 +146,7 @@ void GLObjectWindow::makePixmapHidden()
     // Make a TQGLWidget to draw the pixmap. This widget will not be shown.
     GLBox* w = new GLBox( this, "temporary glwidget", c1 );
 
-    bool success = FALSE;
+    bool success = false;
     TQPixmap pm;
 
     if ( w->isValid() ) {
@@ -160,7 +160,7 @@ void GLObjectWindow::makePixmapHidden()
 	pm = w->renderPixmap( sz.width(), sz.height() );
 
 	if ( !pm.isNull() )
-	    success = TRUE;
+	    success = true;
     }
 
     if ( success ) {
@@ -197,11 +197,11 @@ void GLObjectWindow::useFixedPixmapSize()
 {
     if ( pmSz.isValid() ) {
 	pmSz = TQSize();
-	file->setItemChecked( fixMenuItemId, FALSE );
+	file->setItemChecked( fixMenuItemId, false );
     }
     else {
 	pmSz = TQSize( 200, 200 );
-	file->setItemChecked( fixMenuItemId, TRUE );
+	file->setItemChecked( fixMenuItemId, true );
     }
 }
 

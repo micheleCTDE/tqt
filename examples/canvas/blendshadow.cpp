@@ -38,7 +38,7 @@ int main( int*, char**)
     int h = image.height();
 	
     TQImage img( w+dx, h+dy, 32 );
-    img.setAlphaBuffer( TRUE );
+    img.setAlphaBuffer( true );
 
     for ( int y = 0; y < h+dy; y++ ) {
 	for ( int x = 0; x < w+dx; x++ ) {

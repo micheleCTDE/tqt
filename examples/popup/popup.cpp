@@ -17,7 +17,7 @@ FancyPopup::FancyPopup( TQWidget* parent, const char*  name ):
         setAlignment( AlignCenter );
         resize(150,100);
         moves = 0;
-        setMouseTracking( TRUE );
+        setMouseTracking( true );
 }
 
 void FancyPopup::mouseMoveEvent( TQMouseEvent * e){
