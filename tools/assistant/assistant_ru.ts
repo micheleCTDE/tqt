@@ -994,15 +994,15 @@ Es müssen zuerst alle Inhalte gelöscht werden.</translation>
     </message>
     <message>
         <source>&amp;OK</source>
-        <translation>О&amp;К</translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message>
         <source>&amp;Cancel</source>
-        <translation>&amp;Отмена</translation>
+        <translation>О&amp;тмена</translation>
     </message>
     <message>
         <source>&amp;General</source>
-        <translation>&amp;Общее</translation>
+        <translation>О&amp;бщее</translation>
     </message>
     <message>
         <source>&amp;Web</source>
