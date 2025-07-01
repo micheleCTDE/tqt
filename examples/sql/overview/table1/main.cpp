@@ -19,7 +19,7 @@ int main( int argc, char *argv[] )
 
     if ( createConnections() ) {
 	TQSqlCursor staffCursor( "staff" );
-	TQDataTable *staffTable = new TQDataTable( &staffCursor, TRUE );
+	TQDataTable *staffTable = new TQDataTable( &staffCursor, true );
 	app.setMainWidget( staffTable );
 	staffTable->refresh();
 	staffTable->show();

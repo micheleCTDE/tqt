@@ -42,7 +42,7 @@ ListBoxDemo::ListBoxDemo()
                           this );
     bg->insert( b );
     v->addWidget( b );
-    b->setChecked( TRUE );
+    b->setChecked( true );
     connect( b, TQ_SIGNAL(clicked()), this, TQ_SLOT(setNumCols()) );
     TQHBoxLayout * h = new TQHBoxLayout;
     v->addLayout( h );
@@ -75,7 +75,7 @@ ListBoxDemo::ListBoxDemo()
     h->addSpacing( 100 );
     h->addWidget( new TQLabel( "Rows:", this ) );
     rows = new TQSpinBox( this );
-    rows->setEnabled( FALSE );
+    rows->setEnabled( false );
     h->addWidget( rows );
 
     v->addSpacing( 12 );
@@ -90,7 +90,7 @@ ListBoxDemo::ListBoxDemo()
     v->addSpacing( 12 );
 
     TQCheckBox * cb = new TQCheckBox( "Variable-height rows", this );
-    cb->setChecked( TRUE );
+    cb->setChecked( true );
     connect( cb, TQ_SIGNAL(toggled(bool)), this, TQ_SLOT(setVariableHeight(bool)) );
     v->addWidget( cb );
     v->addSpacing( 6 );
@@ -135,32 +135,32 @@ ListBoxDemo::~ListBoxDemo()
 
 void ListBoxDemo::setNumRows()
 {
-    columns->setEnabled( FALSE );
-    rows->setEnabled( TRUE );
+    columns->setEnabled( false );
+    rows->setEnabled( true );
     l->setRowMode( rows->value() );
 }
 
 
 void ListBoxDemo::setNumCols()
 {
-    columns->setEnabled( TRUE );
-    rows->setEnabled( FALSE );
+    columns->setEnabled( true );
+    rows->setEnabled( false );
     l->setColumnMode( columns->value() );
 }
 
 
 void ListBoxDemo::setRowsByHeight()
 {
-    columns->setEnabled( FALSE );
-    rows->setEnabled( FALSE );
+    columns->setEnabled( false );
+    rows->setEnabled( false );
     l->setRowMode( TQListBox::FitToHeight );
 }
 
 
 void ListBoxDemo::setColsByWidth()
 {
-    columns->setEnabled( FALSE );
-    rows->setEnabled( FALSE );
+    columns->setEnabled( false );
+    rows->setEnabled( false );
     l->setColumnMode( TQListBox::FitToWidth );
 }
 
@@ -184,10 +184,10 @@ void ListBoxDemo::setMultiSelection( bool b )
 
 void ListBoxDemo::sortAscending()
 {
-    l->sort( TRUE );
+    l->sort( true );
 }
 
 void ListBoxDemo::sortDescending()
 {
-    l->sort( FALSE );
+    l->sort( false );
 }

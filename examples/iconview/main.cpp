@@ -55,7 +55,7 @@ int main( int argc, char **argv )
 
     for ( unsigned int i = 0; i < 3000; i++ ) {
 	TQIconViewItem *item = new TQIconViewItem( &tqiconview, TQString( "Item %1" ).arg( i + 1 ) );
-	item->setRenameEnabled( TRUE );
+	item->setRenameEnabled( true );
     }
 
     tqiconview.setCaption( "TQt Example - Iconview" );

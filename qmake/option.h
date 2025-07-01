@@ -84,8 +84,8 @@ struct Option
     static bool postProcessProject(TQMakeProject *); 
 
     //and convenience functions    
-    static TQString fixPathToLocalOS(const TQString& in, bool fix_env=TRUE, bool canonical=TRUE);
-    static TQString fixPathToTargetOS(const TQString& in, bool fix_env=TRUE, bool canonical=TRUE);
+    static TQString fixPathToLocalOS(const TQString& in, bool fix_env=true, bool canonical=true);
+    static TQString fixPathToTargetOS(const TQString& in, bool fix_env=true, bool canonical=true);
 
     //global qmake mode, can only be in one mode per invocation!
     enum QMAKE_MODE { QMAKE_GENERATE_NOTHING, QMAKE_GENERATE_PROJECT, QMAKE_GENERATE_MAKEFILE, 

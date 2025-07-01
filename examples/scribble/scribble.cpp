@@ -26,11 +26,11 @@
 #include <tqpopupmenu.h>
 #include <tqintdict.h>
 
-const bool no_writing = FALSE;
+const bool no_writing = false;
 
 Canvas::Canvas( TQWidget *parent, const char *name )
     : TQWidget( parent, name, WStaticContents ), pen( TQt::red, 3 ), polyline(3),
-      mousePressed( FALSE ), buffer( width(), height() )
+      mousePressed( false ), buffer( width(), height() )
 {
 
     if ((tqApp->argc() > 0) && !buffer.load(tqApp->argv()[1]))
@@ -50,18 +50,18 @@ void Canvas::save( const TQString &filename, const TQString &format )
 void Canvas::clearScreen()
 {
     buffer.fill( colorGroup().base() );
-    repaint( FALSE );
+    repaint( false );
 }
 
 void Canvas::mousePressEvent( TQMouseEvent *e )
 {
-    mousePressed = TRUE;
+    mousePressed = true;
     polyline[2] = polyline[1] = polyline[0] = e->pos();
 }
 
 void Canvas::mouseReleaseEvent( TQMouseEvent * )
 {
-    mousePressed = FALSE;
+    mousePressed = false;
 }
 
 void Canvas::mouseMoveEvent( TQMouseEvent *e )
@@ -148,14 +148,14 @@ void Scribble::slotSave()
 {
     TQPopupMenu *menu = new TQPopupMenu( 0 );
     TQIntDict<TQString> formats;
-    formats.setAutoDelete( TRUE );
+    formats.setAutoDelete( true );
 
     for ( unsigned int i = 0; i < TQImageIO::outputFormats().count(); i++ ) {
 	TQString str = TQString( TQImageIO::outputFormats().at( i ) );
 	formats.insert( menu->insertItem( TQString( "%1..." ).arg( str ) ), new TQString( str ) );
     }
 
-    menu->setMouseTracking( TRUE );
+    menu->setMouseTracking( true );
     int id = menu->exec( bSave->mapToGlobal( TQPoint( 0, bSave->height() + 1 ) ) );
 
     if ( id != -1 ) {

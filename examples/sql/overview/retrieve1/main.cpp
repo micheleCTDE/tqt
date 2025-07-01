@@ -14,7 +14,7 @@
 
 int main( int argc, char *argv[] )
 {
-    TQApplication app( argc, argv, FALSE );
+    TQApplication app( argc, argv, false );
 
     if ( createConnections() ) {
 	TQSqlQuery query( "SELECT id, surname FROM staff" );

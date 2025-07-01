@@ -15,7 +15,7 @@
 bool StructureParser::startDocument()
 {
     indent = "";
-    return TRUE;
+    return true;
 }
 
 bool StructureParser::startElement( const TQString&, const TQString&, 
@@ -24,11 +24,11 @@ bool StructureParser::startElement( const TQString&, const TQString&,
 {
     printf( "%s%s\n", (const char*)indent, (const char*)qName );
     indent += "    ";
-    return TRUE;
+    return true;
 }
 
 bool StructureParser::endElement( const TQString&, const TQString&, const TQString& )
 {
     indent.remove( (uint)0, 4 );
-    return TRUE;
+    return true;
 }

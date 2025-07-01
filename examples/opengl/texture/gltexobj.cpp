@@ -33,10 +33,10 @@ GLTexobj::GLTexobj( TQWidget* parent, const char* name )
     xRot = yRot = zRot = 0.0;		// default object rotation
     scale = 5.0;			// default object scale
     object = 0;
-    animation = TRUE;
+    animation = true;
     timer = new TQTimer( this );
     connect( timer, TQ_SIGNAL(timeout()), TQ_SLOT(update()) );
-    timer->start( redrawWait, TRUE );
+    timer->start( redrawWait, true );
 }
 
 
@@ -74,7 +74,7 @@ void GLTexobj::paintGL()
 
     if ( animation ) {
 	glFlush(); // Make sure everything is drawn before restarting timer
-	timer->start( redrawWait, TRUE ); // Wait this many msecs before redraw
+	timer->start( redrawWait, true ); // Wait this many msecs before redraw
     }
 }
 

@@ -43,9 +43,9 @@ SetDataForm::SetDataForm( ElementVector *elements, int decimalPlaces,
     table = new TQTable( this, "data table" );
     table->setNumCols( 5 );
     table->setNumRows( ChartForm::MAX_ELEMENTS );
-    table->setColumnReadOnly( 1, TRUE );
-    table->setColumnReadOnly( 2, TRUE );
-    table->setColumnReadOnly( 4, TRUE );
+    table->setColumnReadOnly( 1, true );
+    table->setColumnReadOnly( 2, true );
+    table->setColumnReadOnly( 4, true );
     table->setColumnWidth( 0, 80 );
     table->setColumnWidth( 1, 60 ); // Columns 1 and 4 must be equal
     table->setColumnWidth( 2, 60 );
@@ -63,7 +63,7 @@ SetDataForm::SetDataForm( ElementVector *elements, int decimalPlaces,
 
     colorPushButton = new TQPushButton( this, "color button" );
     colorPushButton->setText( "&Color..." );
-    colorPushButton->setEnabled( FALSE );
+    colorPushButton->setEnabled( false );
     buttonBox->addWidget( colorPushButton );
 
     TQSpacerItem *spacer = new TQSpacerItem( 0, 0, TQSizePolicy::Expanding,
@@ -72,7 +72,7 @@ SetDataForm::SetDataForm( ElementVector *elements, int decimalPlaces,
 
     okPushButton = new TQPushButton( this, "ok button" );
     okPushButton->setText( "OK" );
-    okPushButton->setDefault( TRUE );
+    okPushButton->setDefault( true );
     buttonBox->addWidget( okPushButton );
 
     cancelPushButton = new TQPushButton( this, "cancel button" );

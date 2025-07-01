@@ -30,7 +30,7 @@ OptionsForm::OptionsForm( TQWidget* parent, const char* name,
     chartTypeTextLabel = new TQLabel( "&Chart Type", this );
     chartTypeLayout->addWidget( chartTypeTextLabel );
 
-    chartTypeComboBox = new TQComboBox( FALSE, this );
+    chartTypeComboBox = new TQComboBox( false, this );
     chartTypeComboBox->insertItem( TQPixmap( options_piechart ), "Pie Chart" );
     chartTypeComboBox->insertItem( TQPixmap( options_verticalbarchart ),
 				   "Vertical Bar Chart" );
@@ -66,7 +66,7 @@ OptionsForm::OptionsForm( TQWidget* parent, const char* name,
     addValuesButtonGroupLayout->setAlignment( TQt::AlignTop );
 
     noRadioButton = new TQRadioButton( "&No", addValuesButtonGroup );
-    noRadioButton->setChecked( TRUE );
+    noRadioButton->setChecked( true );
     addValuesButtonGroupLayout->addWidget( noRadioButton );
 
     yesRadioButton = new TQRadioButton( "&Yes", addValuesButtonGroup );
@@ -97,7 +97,7 @@ OptionsForm::OptionsForm( TQWidget* parent, const char* name,
     buttonsLayout->addItem( spacer );
 
     okPushButton = new TQPushButton( "OK", this );
-    okPushButton->setDefault( TRUE );
+    okPushButton->setDefault( true );
     buttonsLayout->addWidget( okPushButton );
 
     cancelPushButton = new TQPushButton( "Cancel", this );

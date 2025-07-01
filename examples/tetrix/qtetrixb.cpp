@@ -35,9 +35,9 @@ TQTetrixBoard::TQTetrixBoard( TQWidget *p, const char *name )
     blockWidth       = 20;
     yOffset          = 30;
     blockHeight      = 20;
-    noGame           = TRUE;
-    isPaused         = FALSE;
-    waitingAfterLine = FALSE;
+    noGame           = true;
+    isPaused         = false;
+    waitingAfterLine = false;
     updateTimeoutTime();   // Sets timeoutTime
 }
 
@@ -45,7 +45,7 @@ void TQTetrixBoard::startGame(int gameType,int fillRandomLines)
 {
     if ( isPaused )
         return;		// ignore if game is paused
-    noGame = FALSE;
+    noGame = false;
     GenericTetrix::startGame( gameType, fillRandomLines );
     // Note that the timer is started by updateLevel!
 }
@@ -92,7 +92,7 @@ void TQTetrixBoard::drawSquare(int x,int y,int value)
 	tc = colors[value-1].light();
 	bc = colors[value-1].dark();
 	p->drawShadePanel( X, Y, blockWidth, blockHeight,
-			   tc, bc, 1, colors[value-1], TRUE );
+			   tc, bc, 1, colors[value-1], true );
     }
     else
 	p->fillRect( X, Y, blockWidth, blockHeight, backgroundColor() );
@@ -114,7 +114,7 @@ void TQTetrixBoard::updateRemoved( int noOfLines )
     if ( noOfLines > 0 ) {
         timer->stop();
         timer->start( waitAfterLineTime );
-        waitingAfterLine = TRUE;
+        waitingAfterLine = true;
     }
     emit updateRemovedSignal( noOfLines );
 }
@@ -142,7 +142,7 @@ void TQTetrixBoard::pieceDropped(int)
 void TQTetrixBoard::gameOver()
 {
     timer->stop();
-    noGame = TRUE;
+    noGame = true;
     emit gameOverSignal();
 }
 
@@ -150,7 +150,7 @@ void TQTetrixBoard::timeout()
 {
     if ( waitingAfterLine ) {
 	timer->stop();
-	waitingAfterLine = FALSE;
+	waitingAfterLine = false;
 	newPiece();
 	timer->start( timeoutTime );
     } else {
@@ -192,7 +192,7 @@ void TQTetrixBoard::drawContents( TQPainter *p )
     if (y2 >= boardHeight())
         y2 = boardHeight() - 1;
 
-    updateBoard( x1, y1, x2, y2, TRUE );
+    updateBoard( x1, y1, x2, y2, true );
     paint = 0;				// reset widget painter
     return;
 }

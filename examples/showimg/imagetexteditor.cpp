@@ -22,11 +22,11 @@
 
 
 ImageTextEditor::ImageTextEditor( TQImage& i, TQWidget *parent, const char *name, WFlags f ) :
-    TQDialog(parent,name,TRUE,f),
+    TQDialog(parent,name,true,f),
     image(i)
 {
     TQVBoxLayout* vbox = new TQVBoxLayout(this,8);
-    vbox->setAutoAdd(TRUE);
+    vbox->setAutoAdd(true);
 
     TQGrid* controls = new TQGrid(3,TQGrid::Horizontal,this);
     controls->setSpacing(8);

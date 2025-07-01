@@ -74,7 +74,7 @@ class DirectoryView : public TQListView
     TQ_OBJECT
 
 public:
-    DirectoryView( TQWidget *parent = 0, const char *name = 0, bool sdo = FALSE );
+    DirectoryView( TQWidget *parent = 0, const char *name = 0, bool sdo = false );
     bool showDirsOnly() { return dirsOnly; }
 
 public slots:

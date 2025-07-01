@@ -36,7 +36,7 @@ void IconView::slotNewItem( TQDropEvent *e, const TQValueList<TQIconDragItem>& )
     if ( TQTextDrag::decode( e, tag ) ) {
         IconItem item = ((DnDDemo*) parentWidget())->findItem( tag );
         IconViewItem *iitem = new IconViewItem( this, item.name(), *item.pixmap(), tag );
-        iitem->setRenameEnabled( TRUE );
+        iitem->setRenameEnabled( true );
     }
     e->acceptAction();
 }

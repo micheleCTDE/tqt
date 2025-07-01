@@ -39,9 +39,9 @@ bool SecretDrag::decode( TQDropEvent* e, TQString& str )
 	TQString msg;
 	msg.sprintf("The secret number is %d", payload[0] );
 	str = msg;
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 }
 
 

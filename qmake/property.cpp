@@ -60,9 +60,9 @@ TQMakeProperty::~TQMakeProperty()
 bool TQMakeProperty::initSettings()
 {
     if(sett)
-	return TRUE;
+	return true;
     sett = new TQSettings;
-    return TRUE;
+    return true;
 }
 
 TQString
@@ -106,12 +106,12 @@ TQMakeProperty::value(TQString v, bool just_check)
 		version = v.left(slash-1);
 		v = v.mid(slash+1);
 	    }
-	    TQStringList subs = sett->subkeyList(keyBase(FALSE));
+	    TQStringList subs = sett->subkeyList(keyBase(false));
 	    subs.sort();
 	    for(TQStringList::Iterator it = subs.fromLast(); it != subs.end(); --it) {
 		if((*it).isEmpty() || (*it) > version)
 		    continue;
-		ret = sett->readEntry(keyBase(FALSE) + (*it) + "/" + v, TQString::null, &ok);
+		ret = sett->readEntry(keyBase(false) + (*it) + "/" + v, TQString::null, &ok);
 		if(ok) {
 		    if(!just_check)
 			debug_msg(1, "Fell back from %s -> %s for '%s'.", version.latin1(),
@@ -129,8 +129,8 @@ bool
 TQMakeProperty::hasValue(TQString v)
 {
     if(initSettings())
-	return !value(v, TRUE).isNull();
-    return FALSE;
+	return !value(v, true).isNull();
+    return false;
 }
 
 void
@@ -143,30 +143,30 @@ TQMakeProperty::setValue(TQString var, const TQString &val)
 bool
 TQMakeProperty::exec()
 {
-    bool ret = TRUE;
+    bool ret = true;
     if(Option::qmake_mode == Option::QMAKE_QUERY_PROPERTY) {
 	if(Option::prop::properties.isEmpty() && initSettings()) {
-	    TQStringList subs = sett->subkeyList(keyBase(FALSE));
+	    TQStringList subs = sett->subkeyList(keyBase(false));
 	    subs.sort();
 	    for(TQStringList::Iterator it = subs.fromLast(); it != subs.end(); --it) {
 		if((*it).isEmpty())
 		    continue;
-		TQStringList keys = sett->entryList(keyBase(FALSE) + (*it));
+		TQStringList keys = sett->entryList(keyBase(false) + (*it));
 		for(TQStringList::Iterator it2 = keys.begin(); it2 != keys.end(); it2++) {
-		    TQString ret = sett->readEntry(keyBase(FALSE) + (*it) + "/" + (*it2));
+		    TQString ret = sett->readEntry(keyBase(false) + (*it) + "/" + (*it2));
 		    if((*it) != qmake_version())
 			fprintf(stdout, "%s/", (*it).latin1());
 		    fprintf(stdout, "%s:%s\n", (*it2).latin1(), ret.latin1());
 		}
 	    }
-	    return TRUE;
+	    return true;
 	}
 	for(TQStringList::Iterator it = Option::prop::properties.begin(); 
 	    it != Option::prop::properties.end(); it++) {
 	    if(Option::prop::properties.count() > 1)
 		fprintf(stdout, "%s:", (*it).latin1());
 	    if(!hasValue((*it))) {
-		ret = FALSE;
+		ret = false;
 		fprintf(stdout, "**Unknown**\n");
 	    } else {
 		fprintf(stdout, "%s\n", value((*it)).latin1());
@@ -178,7 +178,7 @@ TQMakeProperty::exec()
 	    TQString var = (*it);
 	    it++;
 	    if(it == Option::prop::properties.end()) {
-		ret = FALSE;
+		ret = false;
 		break;
 	    }
 	    if(!var.startsWith("."))

@@ -36,7 +36,7 @@ class CustomTable : public TQDataTable
     TQ_OBJECT
 public:
     CustomTable( 
-	    TQSqlCursor *cursor, bool autoPopulate = FALSE, 
+	    TQSqlCursor *cursor, bool autoPopulate = false, 
 	    TQWidget * parent = 0, const char * name = 0 ) : 
 	TQDataTable( cursor, autoPopulate, parent, name ) {}
     void paintField(

@@ -36,35 +36,35 @@ int main( int argc, char **argv )
                                                  "table_namespace_prefix" );
     handler->setListView( namespacePrefix );
     reader.setFeature( "http://xml.org/sax/features/namespace-prefixes",
-                       TRUE );
+                       true );
     source.reset();
     reader.parse( source );
 
     TQListView * prefix = new TQListView( container, "table_prefix");
     handler->setListView( prefix );
-    reader.setFeature( "http://xml.org/sax/features/namespaces", FALSE );
+    reader.setFeature( "http://xml.org/sax/features/namespaces", false );
     source.reset();
     reader.parse( source );
 
     // namespace label
     (void) new TQLabel(
              "Default:\n"
-             "http://xml.org/sax/features/namespaces: TRUE\n"
-             "http://xml.org/sax/features/namespace-prefixes: FALSE\n",
+             "http://xml.org/sax/features/namespaces: true\n"
+             "http://xml.org/sax/features/namespace-prefixes: false\n",
              container );
 
     // namespace prefix label
     (void) new TQLabel(
              "\n"
-             "http://xml.org/sax/features/namespaces: TRUE\n"
-             "http://xml.org/sax/features/namespace-prefixes: TRUE\n",
+             "http://xml.org/sax/features/namespaces: true\n"
+             "http://xml.org/sax/features/namespace-prefixes: true\n",
              container );
 
     // prefix label
     (void) new TQLabel(
              "\n"
-             "http://xml.org/sax/features/namespaces: FALSE\n"
-             "http://xml.org/sax/features/namespace-prefixes: TRUE\n",
+             "http://xml.org/sax/features/namespaces: false\n"
+             "http://xml.org/sax/features/namespace-prefixes: true\n",
              container );
 
 

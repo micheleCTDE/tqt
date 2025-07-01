@@ -110,8 +110,8 @@ HelpWindow::HelpWindow( const TQString& home_, const TQString& _path,
     menuBar()->insertSeparator();
     menuBar()->insertItem( tr("&Help"), help );
 
-    menuBar()->setItemEnabled( forwardId, FALSE);
-    menuBar()->setItemEnabled( backwardId, FALSE);
+    menuBar()->setItemEnabled( forwardId, false);
+    menuBar()->setItemEnabled( backwardId, false);
     connect( browser, TQ_SIGNAL( backwardAvailable( bool ) ),
 	     this, TQ_SLOT( setBackwardAvailable( bool ) ) );
     connect( browser, TQ_SIGNAL( forwardAvailable( bool ) ),
@@ -124,21 +124,21 @@ HelpWindow::HelpWindow( const TQString& home_, const TQString& _path,
 
     button = new TQToolButton( icon_back, tr("Backward"), "", browser, TQ_SLOT(backward()), toolbar );
     connect( browser, TQ_SIGNAL( backwardAvailable(bool) ), button, TQ_SLOT( setEnabled(bool) ) );
-    button->setEnabled( FALSE );
+    button->setEnabled( false );
     button = new TQToolButton( icon_forward, tr("Forward"), "", browser, TQ_SLOT(forward()), toolbar );
     connect( browser, TQ_SIGNAL( forwardAvailable(bool) ), button, TQ_SLOT( setEnabled(bool) ) );
-    button->setEnabled( FALSE );
+    button->setEnabled( false );
     button = new TQToolButton( icon_home, tr("Home"), "", browser, TQ_SLOT(home()), toolbar );
 
     toolbar->addSeparator();
 
-    pathCombo = new TQComboBox( TRUE, toolbar );
+    pathCombo = new TQComboBox( true, toolbar );
     connect( pathCombo, TQ_SIGNAL( activated( const TQString & ) ),
 	     this, TQ_SLOT( pathSelected( const TQString & ) ) );
     toolbar->setStretchableWidget( pathCombo );
-    setRightJustification( TRUE );
-    setDockEnabled( DockLeft, FALSE );
-    setDockEnabled( DockRight, FALSE );
+    setRightJustification( true );
+    setDockEnabled( DockLeft, false );
+    setDockEnabled( DockRight, false );
 
     pathCombo->insertItem( home_ );
     browser->setFocus();
@@ -165,11 +165,11 @@ void HelpWindow::sourceChanged( const TQString& url )
 	setCaption( "TQt Example - Helpviewer - " + browser->documentTitle() ) ;
 
     if ( !url.isEmpty() && pathCombo ) {
-	bool exists = FALSE;
+	bool exists = false;
 	int i;
 	for ( i = 0; i < pathCombo->count(); ++i ) {
 	    if ( pathCombo->text( i ) == url ) {
-		exists = TRUE;
+		exists = true;
 		break;
 	    }
 	}
@@ -234,7 +234,7 @@ void HelpWindow::print()
 {
 #ifndef TQT_NO_PRINTER
     TQPrinter printer( TQPrinter::HighResolution );
-    printer.setFullPage(TRUE);
+    printer.setFullPage(true);
     if ( printer.setup( this ) ) {
 	TQPainter p( &printer );
 	if( !p.isActive() ) // starting printing failed
@@ -261,7 +261,7 @@ void HelpWindow::print()
 		break;
 	    printer.newPage();
 	    page++;
-	} while (TRUE);
+	} while (true);
     }
 #endif
 }

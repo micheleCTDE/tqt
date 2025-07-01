@@ -18,7 +18,7 @@ public:
     MyWidgetView( TQWidget *parent=0, const char *name=0 )
 	:WidgetView(parent, name), s(0)
     {
-	setToolBarsMovable( TRUE );
+	setToolBarsMovable( true );
     }
 
     void button1Clicked()

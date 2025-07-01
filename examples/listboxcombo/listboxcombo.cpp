@@ -27,7 +27,7 @@ public:
     MyListBoxItem()
 	: TQListBoxItem()
     {
-	setCustomHighlighting( TRUE );
+	setCustomHighlighting( true );
     }
 
 protected:
@@ -98,7 +98,7 @@ ListBoxCombo::ListBoxCombo( TQWidget *parent, const char *name )
     box1->setSpacing( 5 );
 
     // Create a non-editable Combobox and a label below...
-    TQComboBox *cb1 = new TQComboBox( FALSE, box1 );
+    TQComboBox *cb1 = new TQComboBox( false, box1 );
     label1 = new TQLabel( "Current Item: Combobox Item 0", box1 );
     label1->setMaximumHeight( label1->sizeHint().height() * 2 );
     label1->setFrameStyle( TQFrame::Panel | TQFrame::Sunken );
@@ -116,7 +116,7 @@ ListBoxCombo::ListBoxCombo( TQWidget *parent, const char *name )
     box2->setSpacing( 5 );
 
     // Create an editable Combobox and a label below...
-    TQComboBox *cb2 = new TQComboBox( TRUE, box2 );
+    TQComboBox *cb2 = new TQComboBox( true, box2 );
     label2 = new TQLabel( "Current Item: Combobox Item 0", box2 );
     label2->setMaximumHeight( label2->sizeHint().height() * 2 );
     label2->setFrameStyle( TQFrame::Panel | TQFrame::Sunken );

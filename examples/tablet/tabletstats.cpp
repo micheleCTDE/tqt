@@ -90,11 +90,11 @@ void StatsCanvas::tabletEvent( TQTabletEvent *e )
     switch( e->type() ) {
     case TQEvent::TabletPress:
 	tqDebug( "Tablet Press" );
-	mousePressed = TRUE;
+	mousePressed = true;
 	break;
     case TQEvent::TabletRelease:
 	tqDebug( "Tablet Release" );
-	mousePressed = FALSE;
+	mousePressed = false;
 	clearScreen();
 	break;
     default:

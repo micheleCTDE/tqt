@@ -252,9 +252,9 @@ void GearWidget::paintGL()
 {
     tqDebug( "GearWidget: Doing GL rendering." );
 #if defined (Q_GLX)
-    static bool doneIt = FALSE;
+    static bool doneIt = false;
     if ( !doneIt ) {
-	doneIt = TRUE;
+	doneIt = true;
 	// Print out the Visual ID. Access to this will be made
 	// simpler in future versions of TQt!
 	XWindowAttributes a;

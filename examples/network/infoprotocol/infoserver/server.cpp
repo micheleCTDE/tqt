@@ -80,7 +80,7 @@ TQString ClientSocket::processCommand( const TQString& command )
 	    answer += "550 Invalid path\r\n";	
     } else if ( com.startsWith( "GET " ) ) {
 	bool ok;
-	TQStringList data = TQStringList::split( '\n', info->get( com.mid( 4 ), &ok ), TRUE );
+	TQStringList data = TQStringList::split( '\n', info->get( com.mid( 4 ), &ok ), true );
 	if ( ok ) {
 	    for ( TQStringList::Iterator it = data.begin(); it != data.end(); ++it ) 
 		answer += "213+" + *it + "\r\n";

@@ -118,8 +118,8 @@ CursorView::CursorView()			// construct view
 
 
     
-    TQBitmap cb( cb_width, cb_height, cb_bits, TRUE );
-    TQBitmap cm( cm_width, cm_height, cm_bits, TRUE );
+    TQBitmap cb( cb_width, cb_height, cb_bits, true );
+    TQBitmap cm( cm_width, cm_height, cm_bits, true );
     TQCursor custom( cb, cm );			// create bitmap cursor
 
     label = new TQLabel( this );			// create the big label

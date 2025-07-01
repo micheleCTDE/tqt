@@ -258,7 +258,7 @@ void GLGear::paintGL()
 	glVertex3f( 2.98, 2.98, 2.98 );
     }
     glEnd();
-    renderText( 3.0, 3.0, 3.0, "Gears", TQFont( "helvetica", 12, TQFont::Bold, TRUE ) );
+    renderText( 3.0, 3.0, 3.0, "Gears", TQFont( "helvetica", 12, TQFont::Bold, true ) );
     glPopMatrix();
     glPopAttrib();
 }

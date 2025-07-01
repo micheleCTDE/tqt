@@ -83,8 +83,8 @@ int main( int argc, char ** argv )
     t5->setMinimumSize( 80, 50 );
     t5->setBackgroundColor( TQt::yellow );
 
-    s2->setOpaqueResize( TRUE );
-    s3->setOpaqueResize( TRUE );
+    s2->setOpaqueResize( true );
+    s3->setOpaqueResize( true );
 
     a.setMainWidget( s1 );
     s1->setCaption("TQt Example - Splitters");

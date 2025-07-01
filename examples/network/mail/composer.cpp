@@ -47,7 +47,7 @@ Composer::Composer( TQWidget *parent )
 
 void Composer::sendMessage()
 {
-    send->setEnabled( FALSE );
+    send->setEnabled( false );
     sendStatus->setText( tr( "Looking up mail servers" ) );
     Smtp *smtp = new Smtp( from->text(), to->text(),
 			   subject->text(),
@@ -61,5 +61,5 @@ void Composer::sendMessage()
 
 void Composer::enableSend()
 {
-    send->setEnabled( TRUE );
+    send->setEnabled( true );
 }

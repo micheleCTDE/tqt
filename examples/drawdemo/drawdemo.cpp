@@ -191,7 +191,7 @@ DrawView::DrawView()
         maxheight += 30;
 
 	if ( i == 0 )
-            rb->setChecked( TRUE );
+            rb->setChecked( true );
     }
 
     maxheight += 10;                            // maxheight is now 10 pixels upper margin

@@ -17,7 +17,7 @@ class SetDataForm: public TQDialog
 public:
     SetDataForm( ElementVector *elements, int decimalPlaces,
 		 TQWidget *parent = 0, const char *name = "set data form",
-		 bool modal = TRUE, WFlags f = 0 );
+		 bool modal = true, WFlags f = 0 );
     ~SetDataForm() {}
 
 public slots:

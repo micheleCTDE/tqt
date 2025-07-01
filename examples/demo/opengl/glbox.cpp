@@ -68,7 +68,7 @@ void GLBox::paintGL()
 	glVertex3f( 0.98, 0.98, 0.98 );
     }
     glEnd();
-    renderText( 1.0, 1.0, 1.0, "Wirebox", TQFont( "helvetica", 12, TQFont::Bold, TRUE ) );
+    renderText( 1.0, 1.0, 1.0, "Wirebox", TQFont( "helvetica", 12, TQFont::Bold, true ) );
 }
 
 

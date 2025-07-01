@@ -9,7 +9,7 @@
 
 KALedMeter::KALedMeter( TQWidget *parent ) : TQFrame( parent )
 {
-    mCRanges.setAutoDelete( TRUE );
+    mCRanges.setAutoDelete( true );
     mRange = 100;
     mCount = 20;
     mCurrentCount = 0;

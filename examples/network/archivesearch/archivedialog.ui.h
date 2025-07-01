@@ -87,7 +87,7 @@ void ArchiveDialog::searchDone( bool error )
 	TQString result(articleSearcher.readAll());
 	
 	TQRegExp rx("<a href=\"(http://lists\\.trolltech\\.com/qt-interest/.*)\">(.*)</a>");
-	rx.setMinimal(TRUE);
+	rx.setMinimal(true);
 	int pos = 0;
 	while (pos >= 0) {
 	    pos = rx.search(result, pos);

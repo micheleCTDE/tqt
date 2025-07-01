@@ -52,7 +52,7 @@
 
 #ifdef Q_OS_MAC
 // for tqurl
-bool tqt_resolve_symlinks = FALSE;
+bool tqt_resolve_symlinks = false;
 #endif
 
 #if defined(TQ_WS_WIN)
@@ -143,7 +143,7 @@ int main(int argc, char **argv)
 	    }
 	}
 
-	bool using_stdout = FALSE;
+	bool using_stdout = false;
 	MakefileGenerator *mkfile = MakefileGenerator::create(&proj); //figure out generator
 	if(mkfile && (Option::qmake_mode == Option::QMAKE_GENERATE_MAKEFILE ||
 		      Option::qmake_mode == Option::QMAKE_GENERATE_PROJECT)) {
@@ -153,7 +153,7 @@ int main(int argc, char **argv)
 		    Option::output.setName("");
 		    Option::output_dir = TQDir::currentDirPath();
 		    Option::output.open(IO_WriteOnly | IO_Translate, stdout);
-		    using_stdout = TRUE;
+		    using_stdout = true;
 		} else {
 		    if(Option::output.name().isEmpty() && Option::qmake_mode == Option::QMAKE_GENERATE_MAKEFILE)
 			Option::output.setName(proj.first("QMAKE_MAKEFILE"));
@@ -166,7 +166,7 @@ int main(int argc, char **argv)
 		}
 	    }
 	} else {
-	    using_stdout = TRUE; //kind of..
+	    using_stdout = true; //kind of..
 	}
 	if(mkfile && !mkfile->write()) {
 	    if(Option::qmake_mode == Option::QMAKE_GENERATE_PROJECT)

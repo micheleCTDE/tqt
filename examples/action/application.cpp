@@ -178,7 +178,7 @@ void ApplicationWindow::load( const TQString &fileName )
 
     TQTextStream ts( &f );
     e->setText( ts.read() );
-    e->setModified( FALSE );
+    e->setModified( false );
     setCaption( fileName );
     statusBar()->message( "Loaded document " + fileName, 2000 );
 }
@@ -203,7 +203,7 @@ void ApplicationWindow::save()
     t << text;
     f.close();
 
-    e->setModified( FALSE );
+    e->setModified( false );
 
     setCaption( filename );
 
@@ -226,7 +226,7 @@ void ApplicationWindow::saveAs()
 
 void ApplicationWindow::print()
 {
-    printer->setFullPage( TRUE );
+    printer->setFullPage( true );
     if ( printer->setup(this) ) {		// printer dialog
 	statusBar()->message( "Printing..." );
 	TQPainter p;
@@ -257,7 +257,7 @@ void ApplicationWindow::print()
 		break;
 	    printer->newPage();
 	    page++;
-	} while (TRUE);
+	} while (true);
 
 	statusBar()->message( "Printing completed", 2000 );
     } else {

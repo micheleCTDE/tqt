@@ -45,7 +45,7 @@ protected:
     void setGeometry( const TQRect& );
 
 private:
-    int doLayout( const TQRect&, bool testonly = FALSE );
+    int doLayout( const TQRect&, bool testonly = false );
     TQPtrList<TQLayoutItem> list;
     int cached_width;
     int cached_hfw;

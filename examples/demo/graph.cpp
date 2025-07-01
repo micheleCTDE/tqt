@@ -259,7 +259,7 @@ public:
 BouncyText::BouncyText( const TQString& text, TQFont f, TQCanvas* canvas) :
     TQCanvasText(text, f, canvas)
 {
-    setAnimated(TRUE);
+    setAnimated(true);
     initPos();
 }
 
@@ -421,7 +421,7 @@ void FigureEditor::initialize()
 	NodeItem *prev = 0;
 	for ( int c = 0; c < cols; c++ ) {
 	    NodeItem *ni = new NodeItem( graph );
-	    ni->setAnimated( TRUE );
+	    ni->setAnimated( true );
 	    nodecount++;
 	    ni->move(rand()%(graph->canvas->width()-ni->width()),rand()%(graph->canvas->height()-ni->height()));
 

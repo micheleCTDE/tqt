@@ -60,8 +60,8 @@ FormDialog::FormDialog()
     grid->activate();
 
     staffCursor = new TQSqlCursor( "staff" );
-    staffCursor->setTrimmed( "forename", TRUE );
-    staffCursor->setTrimmed( "surname",  TRUE );
+    staffCursor->setTrimmed( "forename", true );
+    staffCursor->setTrimmed( "surname",  true );
     idIndex = staffCursor->index( "id" );
     staffCursor->select( idIndex );
     staffCursor->first();

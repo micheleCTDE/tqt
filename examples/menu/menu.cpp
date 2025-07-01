@@ -143,8 +143,8 @@ MenuExample::MenuExample( TQWidget *parent, const char *name )
     TQ_CHECK_PTR( edit );
     int undoID = edit->insertItem( "&Undo", this, TQ_SLOT(undo()) );
     int redoID = edit->insertItem( "&Redo", this, TQ_SLOT(redo()) );
-    edit->setItemEnabled( undoID, FALSE );
-    edit->setItemEnabled( redoID, FALSE );
+    edit->setItemEnabled( undoID, false );
+    edit->setItemEnabled( redoID, false );
 
     TQPopupMenu* options = new TQPopupMenu( this );
     TQ_CHECK_PTR( options );
@@ -155,19 +155,19 @@ MenuExample::MenuExample( TQWidget *parent, const char *name )
 
     options->polish(); // adjust system settings
     TQFont f = options->font();
-    f.setBold( TRUE );
+    f.setBold( true );
     boldID = options->insertItem( new MyMenuItem( "Bold", f ) );
     options->setAccel( CTRL+Key_B, boldID );
     options->connectItem( boldID, this, TQ_SLOT(bold()) );
     f = font();
-    f.setUnderline( TRUE );
+    f.setUnderline( true );
     underlineID = options->insertItem( new MyMenuItem( "Underline", f ) );
     options->setAccel( CTRL+Key_U, underlineID );
     options->connectItem( underlineID, this, TQ_SLOT(underline()) );
 
-    isBold = FALSE;
-    isUnderline = FALSE;
-    options->setCheckable( TRUE );
+    isBold = false;
+    isUnderline = false;
+    options->setCheckable( true );
 
 
     TQPopupMenu *help = new TQPopupMenu( this );
@@ -268,8 +268,8 @@ void MenuExample::redo()
 
 void MenuExample::normal()
 {
-    isBold = FALSE;
-    isUnderline = FALSE;
+    isBold = false;
+    isUnderline = false;
     TQFont font;
     label->setFont( font );
     menu->setItemChecked( boldID, isBold );

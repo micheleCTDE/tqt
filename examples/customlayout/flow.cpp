@@ -57,7 +57,7 @@ int SimpleFlow::heightForWidth( int w ) const
     if ( cached_width != w ) {
 	//Not all C++ compilers support "mutable" yet:
 	SimpleFlow * mthis = (SimpleFlow*)this;
-	int h = mthis->doLayout( TQRect(0,0,w,0), TRUE );
+	int h = mthis->doLayout( TQRect(0,0,w,0), true );
 	mthis->cached_hfw = h;
 	mthis->cached_width = w;
 	return h;
@@ -72,7 +72,7 @@ void SimpleFlow::addItem( TQLayoutItem *item)
 
 bool SimpleFlow::hasHeightForWidth() const
 {
-    return TRUE;
+    return true;
 }
 
 TQSize SimpleFlow::sizeHint() const

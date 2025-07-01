@@ -13,7 +13,7 @@
 
 int main( int argc, char *argv[] )
 {
-    TQApplication app( argc, argv, FALSE );
+    TQApplication app( argc, argv, false );
 
     if ( createConnections() ) {
 	// Databases successfully opened; get pointers to them:

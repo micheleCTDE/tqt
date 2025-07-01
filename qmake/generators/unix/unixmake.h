@@ -72,7 +72,7 @@ protected:
     virtual void init();
 
     void writeMakeParts(TQTextStream &);
-    void writeSubdirs(TQTextStream &, bool=TRUE);
+    void writeSubdirs(TQTextStream &, bool=true);
     
 private:
     void init2();

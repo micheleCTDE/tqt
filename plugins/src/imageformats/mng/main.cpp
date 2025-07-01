@@ -33,21 +33,21 @@ TQStringList MNGFormat::keys() const
 
 bool MNGFormat::loadImage( const TQString &, const TQString &, TQImage * )
 {
-    return FALSE;
+    return false;
 }
 
 bool MNGFormat::saveImage( const TQString &, const TQString &, const TQImage& )
 {
-    return FALSE;
+    return false;
 }
 
 bool MNGFormat::installIOHandler( const TQString &name )
 {
     if ( name != "MNG" )
-	return FALSE;
+	return false;
 
     qInitMngIO();
-    return TRUE;
+    return true;
 }
 
 TQ_EXPORT_PLUGIN( MNGFormat )

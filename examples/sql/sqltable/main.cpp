@@ -61,7 +61,7 @@ int main( int argc, char ** argv )
     TQDataTable table( &cursor ); /* data table uses our cursor */
     table.addColumn( "name", "Name" );
     table.addColumn( "address", "Address" );
-    table.setSorting( TRUE );
+    table.setSorting( true );
 
     a.setMainWidget( &table );
     table.refresh(); /* load data */

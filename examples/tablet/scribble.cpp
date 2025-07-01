@@ -96,14 +96,14 @@ void Scribble::slotSave()
 {
     TQPopupMenu *menu = new TQPopupMenu( 0 );
     TQIntDict<TQString> formats;
-    formats.setAutoDelete( TRUE );
+    formats.setAutoDelete( true );
 
     for ( unsigned int i = 0; i < TQImageIO::outputFormats().count(); i++ ) {
 	TQString str = TQString( TQImageIO::outputFormats().at( i ) );
 	formats.insert( menu->insertItem( TQString( "%1..." ).arg( str ) ), new TQString( str ) );
     }
 
-    menu->setMouseTracking( TRUE );
+    menu->setMouseTracking( true );
     int id = menu->exec( bSave->mapToGlobal( TQPoint( 0, bSave->height() + 1 ) ) );
 
     if ( id != -1 ) {

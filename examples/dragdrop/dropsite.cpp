@@ -23,7 +23,7 @@
 DropSite::DropSite( TQWidget * parent, const char * name )
     : TQLabel( parent, name )
 {
-    setAcceptDrops(TRUE);
+    setAcceptDrops(true);
 }
 
 

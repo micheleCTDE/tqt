@@ -29,7 +29,7 @@ class YellowThread : public TQThread
 {
 public:
     YellowThread(TQWidget *o)
-	: receiver(o), stopped(FALSE)
+	: receiver(o), stopped(false)
     { ; }
 
     void run();
@@ -57,7 +57,7 @@ void YellowThread::run()
 
 	mutex.lock();
 	if (stopped) {
-	    stopped = FALSE;
+	    stopped = false;
 	    mutex.unlock();
 	    break;
 	}
@@ -76,7 +76,7 @@ void YellowThread::run()
 void YellowThread::stop()
 {
     mutex.lock();
-    stopped = TRUE;
+    stopped = true;
     mutex.unlock();
 }
 
@@ -85,7 +85,7 @@ class GreenThread: public TQThread
 {
 public:
    GreenThread(TQWidget *o)
-	: receiver(o), stopped( FALSE )
+	: receiver(o), stopped( false )
     { ; }
 
     void run();
@@ -113,7 +113,7 @@ void GreenThread::run()
 
 	mutex.lock();
 	if (stopped) {
-	    stopped = FALSE;
+	    stopped = false;
 	    mutex.unlock();
 	    break;
 	}
@@ -133,7 +133,7 @@ void GreenThread::run()
 void GreenThread::stop()
 {
     mutex.lock();
-    stopped = TRUE;
+    stopped = true;
     mutex.unlock();
 }
 

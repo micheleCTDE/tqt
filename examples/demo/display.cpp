@@ -156,7 +156,7 @@ DisplayWidget::DisplayWidget( TQWidget *parent, const char *name )
     TQHBoxLayout *hbox = new TQHBoxLayout( vbox );
     screen = new Screen( this );
     dial = new TQDial( this );
-    dial->setNotchesVisible( TRUE );
+    dial->setNotchesVisible( true );
     dial->setRange( -10, 10 );
     dial->setValue( 1 );
     screen->setStep( dial->value() );

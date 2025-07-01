@@ -92,13 +92,13 @@ void BorderLayout::addWidget( TQWidget *widget, Position pos )
 void BorderLayout::add( TQLayoutItem *item, Position pos )
 {
     list.append( new BorderLayoutStruct( item, pos ) );
-    sizeDirty = TRUE; msizeDirty = TRUE;
+    sizeDirty = true; msizeDirty = true;
     calcSize( SizeHint ); calcSize( Minimum );
 }
 
 bool BorderLayout::hasHeightForWidth() const
 {
-    return FALSE;
+    return false;
 }
 
 TQSize BorderLayout::sizeHint() const
@@ -215,10 +215,10 @@ void BorderLayout::calcSize( SizeType st )
     }
 
     if ( st == Minimum ) {
-	msizeDirty = FALSE;
+	msizeDirty = false;
 	mcached = TQSize( w, h );
     } else {
-	sizeDirty = FALSE;
+	sizeDirty = false;
 	cached = TQSize( w, h );
     }
 

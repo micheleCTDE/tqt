@@ -75,7 +75,7 @@ public:
     TQStringList &values(const TQString &v);
     TQString first(const TQString &v);
     TQMap<TQString, TQStringList> &variables();
-    bool isActiveConfig(const TQString &x, bool regex=FALSE, TQMap<TQString, TQStringList> *place=NULL);
+    bool isActiveConfig(const TQString &x, bool regex=false, TQMap<TQString, TQStringList> *place=NULL);
 
 protected:
     friend class MakefileGenerator;

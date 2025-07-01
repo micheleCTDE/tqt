@@ -29,12 +29,12 @@ int main( int argc, char ** argv )
 	++i;
 	Directory * root = new Directory( &mw, fi->filePath() );
 	if ( roots->count() <= 1 )
-	    root->setOpen( TRUE ); // be interesting
+	    root->setOpen( true ); // be interesting
     }
 
     mw.resize( 400, 400 );
     mw.setCaption( "TQt Example - Directory Browser" );
-    mw.setAllColumnsShowFocus( TRUE );
+    mw.setAllColumnsShowFocus( true );
     a.setMainWidget( &mw );
     mw.show();
 

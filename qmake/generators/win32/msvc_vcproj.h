@@ -65,7 +65,7 @@ public:
     ~VcprojGenerator();
 
     TQString defaultMakefile() const;
-    virtual bool doDepends() const { return FALSE; } //never necesary
+    virtual bool doDepends() const { return false; } //never necesary
     TQString precompH, precompHFilename,
 	    precompObj, precompPch;
     bool usePCH;

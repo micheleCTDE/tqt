@@ -134,9 +134,9 @@ protected:
 
 
     TQString fileFixify(const TQString& file, const TQString &out_dir=TQString::null, 
-		       const TQString &in_dir=TQString::null, bool force_fix=FALSE, bool canon=TRUE) const;
+		       const TQString &in_dir=TQString::null, bool force_fix=false, bool canon=true) const;
     TQStringList fileFixify(const TQStringList& files, const TQString &out_dir=TQString::null, 
-			   const TQString &in_dir=TQString::null, bool force_fix=FALSE, bool canon=TRUE) const;
+			   const TQString &in_dir=TQString::null, bool force_fix=false, bool canon=true) const;
 public:
     MakefileGenerator(TQMakeProject *p);
     virtual ~MakefileGenerator();
@@ -180,7 +180,7 @@ inline TQString MakefileGenerator::defaultInstall(const TQString &)
 { return TQString(""); }
 
 inline bool MakefileGenerator::findLibraries()
-{ return TRUE; }
+{ return true; }
 
 inline TQString MakefileGenerator::findDependency(const TQString &)
 { return TQString(""); }

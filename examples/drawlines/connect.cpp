@@ -35,7 +35,7 @@ private:
     TQPoint     *points;				// point array
     TQColor     *colors;				// color array
     int		count;				// count = number of points
-    bool	down;				// TRUE if mouse down
+    bool	down;				// true if mouse down
 };
 
 
@@ -48,7 +48,7 @@ ConnectWidget::ConnectWidget( TQWidget *parent, const char *name )
 {
     setBackgroundColor( white );		// white background
     count = 0;
-    down = FALSE;
+    down = false;
     points = new TQPoint[MAXPOINTS];
     colors = new TQColor[MAXCOLORS];
     for ( int i=0; i<MAXCOLORS; i++ )		// init color array
@@ -84,7 +84,7 @@ void ConnectWidget::paintEvent( TQPaintEvent * )
 
 void ConnectWidget::mousePressEvent( TQMouseEvent * )
 {
-    down = TRUE;
+    down = true;
     count = 0;					// start recording points
     erase();					// erase widget contents
 }
@@ -96,7 +96,7 @@ void ConnectWidget::mousePressEvent( TQMouseEvent * )
 
 void ConnectWidget::mouseReleaseEvent( TQMouseEvent * )
 {
-    down = FALSE;				// done recording points
+    down = false;				// done recording points
     update();					// draw the lines
 }
 

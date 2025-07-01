@@ -70,8 +70,8 @@ TQThumbWheel::~TQThumbWheel()
 
 void TQThumbWheel::init()
 {
-    track = TRUE;
-    mousePressed = FALSE;
+    track = true;
+    mousePressed = false;
     pressedAt = -1;
     rat = 1.0;
     setFrameStyle( WinPanel | Sunken );
@@ -106,7 +106,7 @@ void TQThumbWheel::setValue( int value )
 
 void TQThumbWheel::valueChange()
 {
-    repaint( FALSE );
+    repaint( false );
     emit valueChanged(value());
 }
 
@@ -166,7 +166,7 @@ void TQThumbWheel::keyPressEvent( TQKeyEvent *e )
 void TQThumbWheel::mousePressEvent( TQMouseEvent *e )
 {
     if ( e->button() == LeftButton ) {
-	mousePressed = TRUE;
+	mousePressed = true;
 	pressedAt = valueFromPosition( e->pos() );
     }
 }

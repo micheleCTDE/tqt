@@ -208,7 +208,7 @@ TQRESULT AccessibleFactory::createAccessibleInterface( const TQString &classname
 
 bool AccessibleFactory::init()
 {
-    return TRUE;
+    return true;
 }
 
 void AccessibleFactory::cleanup()

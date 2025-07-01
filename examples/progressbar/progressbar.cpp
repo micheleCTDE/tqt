@@ -29,7 +29,7 @@ ProgressBar::ProgressBar( TQWidget *parent, const char *name )
 
     TQGridLayout* toplayout = new TQGridLayout( layout(), 2, 2, 5);
 
-    setRadioButtonExclusive( TRUE );
+    setRadioButtonExclusive( true );
 
     // insert three radiobuttons which the user can use
     // to set the speed of the progress and two pushbuttons
@@ -64,7 +64,7 @@ ProgressBar::ProgressBar( TQWidget *parent, const char *name )
     connect( &timer, TQ_SIGNAL( timeout() ), this, TQ_SLOT( slotTimeout() ) );
 
     // Let's start with normal speed...
-    normal->setChecked( TRUE );
+    normal->setChecked( true );
 
 
     // some contraints
@@ -93,9 +93,9 @@ void ProgressBar::slotStart()
             progress->setTotalSteps( 50 );
 
         // disable the speed-radiobuttons
-        slow->setEnabled( FALSE );
-        normal->setEnabled( FALSE );
-        fast->setEnabled( FALSE );
+        slow->setEnabled( false );
+        normal->setEnabled( false );
+        fast->setEnabled( false );
     }
 
     // If the progress is not running...
@@ -126,12 +126,12 @@ void ProgressBar::slotReset()
     // rename the start/pause/continue button to Start...
     start->setText( "&Start" );
     // ...and enable this button
-    start->setEnabled( TRUE );
+    start->setEnabled( true );
 
     // enable the speed-radiobuttons
-    slow->setEnabled( TRUE );
-    normal->setEnabled( TRUE );
-    fast->setEnabled( TRUE );
+    slow->setEnabled( true );
+    normal->setEnabled( true );
+    fast->setEnabled( true );
 
     // reset the progressbar
     progress->reset();
@@ -154,7 +154,7 @@ void ProgressBar::slotTimeout()
         // ...rename the start/pause/continue button to Start...
         start->setText( "&Start" );
         // ...and disable it...
-        start->setEnabled( FALSE );
+        start->setEnabled( false );
         // ...and return
         return;
     }

@@ -24,10 +24,10 @@ void PrintPreview::updatePreview()
 	img.invertPixels();
     }
     if ( checkMirror->isChecked() ) {
-	img = img.mirror( TRUE, FALSE );
+	img = img.mirror( true, false );
     }
     if ( checkFlip->isChecked() ) {
-	img = img.mirror( FALSE, TRUE );
+	img = img.mirror( false, true );
     }
     if ( checkLeft->isEnabled() && checkLeft->isChecked() ) {
     }

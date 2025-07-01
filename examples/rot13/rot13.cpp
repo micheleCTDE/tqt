@@ -36,17 +36,17 @@ Rot13::Rot13()
 
 void Rot13::changeLeft()
 {
-    left->blockSignals( TRUE );
+    left->blockSignals( true );
     left->setText( rot13( right->text() ) );
-    left->blockSignals( FALSE );
+    left->blockSignals( false );
 }
 
 
 void Rot13::changeRight()
 {
-    right->blockSignals( TRUE );
+    right->blockSignals( true );
     right->setText( rot13( left->text() ) );
-    right->blockSignals( FALSE );
+    right->blockSignals( false );
 }
 
 

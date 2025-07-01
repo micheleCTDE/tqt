@@ -605,7 +605,7 @@ public:
     // Functions
     VCLibrarianTool();
     virtual ~VCLibrarianTool(){}
-    bool parseOption( const char* ){ return FALSE; };
+    bool parseOption( const char* ){ return false; };
 
     // Variables
     TQStringList		    AdditionalDependencies;
@@ -626,7 +626,7 @@ public:
     // Functions
     VCCustomBuildTool();
     virtual ~VCCustomBuildTool(){}
-    bool parseOption( const char* ){ return FALSE; };
+    bool parseOption( const char* ){ return false; };
 
     // Variables
     TQStringList		    AdditionalDependencies;
@@ -643,7 +643,7 @@ public:
     // Functions
     VCResourceCompilerTool();
     virtual ~VCResourceCompilerTool(){}
-    bool parseOption( const char* ){ return FALSE; };
+    bool parseOption( const char* ){ return false; };
 
     // Variables
     TQStringList		    AdditionalIncludeDirectories;
@@ -663,7 +663,7 @@ protected:
     // Functions
     VCEventTool() : ExcludedFromBuild( unset ){};
     virtual ~VCEventTool(){}
-    bool parseOption( const char* ){ return FALSE; };
+    bool parseOption( const char* ){ return false; };
 
 public:
     // Variables

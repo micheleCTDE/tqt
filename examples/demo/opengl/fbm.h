@@ -17,9 +17,6 @@
 extern "C" {
 #endif
 
-#define TRUE    1
-#define FALSE   0
-
 typedef struct {
     double x;
     double y;

@@ -12,8 +12,8 @@
 FormDialog::FormDialog()
     : staffCursor( "staff" )
 {
-    staffCursor.setTrimmed( "forename", TRUE );
-    staffCursor.setTrimmed( "surname",  TRUE );
+    staffCursor.setTrimmed( "forename", true );
+    staffCursor.setTrimmed( "surname",  true );
 
     TQLabel	*forenameLabel = new TQLabel( "Forename:", this );
     TQLineEdit	*forenameEdit  = new TQLineEdit( this );

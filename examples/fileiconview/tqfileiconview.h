@@ -97,7 +97,7 @@ protected slots:
     void sortAscending();
     void sortDescending();
     void arrangeItemsInGrid() {
-	TQIconView::arrangeItemsInGrid( TRUE );
+	TQIconView::arrangeItemsInGrid( true );
     }
 
     void slotRightPressed( TQIconViewItem *item );

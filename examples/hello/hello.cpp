@@ -36,7 +36,7 @@ Hello::Hello( const char *text, TQWidget *parent, const char *name )
 void Hello::animate()
 {
     b = (b + 1) & 15;
-    repaint( FALSE );
+    repaint( false );
 }
 
 
