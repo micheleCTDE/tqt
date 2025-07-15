@@ -5,31 +5,32 @@
     <name>AboutDialog</name>
     <message encoding="UTF-8">
         <source>TQt Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>TQt Дизайнер</translation>
     </message>
     <message encoding="UTF-8">
         <source>Version 2.0</source>
-        <translation type="unfinished"></translation>
+        <translation>Версия 2.0</translation>
     </message>
     <message encoding="UTF-8">
         <source>Copyright (C) 2000-2008 Trolltech AS</source>
-        <translation type="unfinished"></translation>
+        <translation>Авторское право (C) 2000-2008 Trolltech AS</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;p&gt;This program is licensed to you under the terms of the GNU General Public License Version 2 as published by the Free Software Foundation. This gives you legal permission to copy, distribute and/or modify this software under certain conditions. For details, see the file &apos;COPYING&apos; that came with this software distribution. If you did not get the file, send email to info@trolltech.com.&lt;/p&gt;
 &lt;p&gt;The program is provided AS IS with NO WARRANTY OF ANY KIND, INCLUDING THE WARRANTY OF DESIGN, MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Данная программа предоставляется вам по лицензии GNU General Public License версии 2, опубликованной Фондом свободного программного обеспечения (Free Software Foundation). Это дает вам законное право копировать, распространять и/или модифицировать данное программное обеспечение при определенных условиях. Более подробную информацию смотрите в файле &quot;LICENSE.GPL&quot;, который поставляется с этим дистрибутивом программного обеспечения. Если вы не получили файл, отправьте электронное письмо по адресу info@trolltech.com.&lt;/p&gt;
+&lt;p&gt; Программа предоставляется КАК ЕСТЬ без КАКИХ-ЛИБО ГАРАНТИЙ, ВКЛЮЧАЯ ГАРАНТИИ ДИЗАЙНА, ТОВАРНОЙ ПРИГОДНОСТИ И ПРИГОДНОСТИ ДЛЯ ОПРЕДЕЛЕННЫХ ЦЕЛЕЙ.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
 </context>
 <context>
     <name>ActionEditor</name>
     <message>
         <source>Actions</source>
-        <translation type="unfinished"></translation>
+        <translation>Действия</translation>
     </message>
     <message>
         <source>New &amp;Action</source>
@@ -48,19 +49,19 @@
     <name>ActionEditorBase</name>
     <message encoding="UTF-8">
         <source>Edit Actions</source>
-        <translation type="unfinished"></translation>
+        <translation>Редактировать действия</translation>
     </message>
     <message encoding="UTF-8">
         <source>Create new Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Создайте новое действие</translation>
     </message>
     <message encoding="UTF-8">
         <source>Delete current Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить текущее действие</translation>
     </message>
     <message encoding="UTF-8">
         <source>Connect current action</source>
-        <translation type="unfinished"></translation>
+        <translation>Подключите текущее действие</translation>
     </message>
 </context>
 <context>
@@ -83,7 +84,7 @@
     </message>
     <message>
         <source>Delete Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить действие</translation>
     </message>
 </context>
 <context>
@@ -98,26 +99,26 @@
     </message>
     <message>
         <source>Remove connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить соединение</translation>
     </message>
     <message>
         <source>Remove connections</source>
-        <translation type="unfinished"></translation>
+        <translation>Удаление соединений</translation>
     </message>
     <message>
         <source>Add connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавить соединение</translation>
     </message>
     <message>
         <source>Add connections</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавление соединений</translation>
     </message>
 </context>
 <context encoding="UTF-8">
     <name>ConnectionEditorBase</name>
     <message encoding="UTF-8">
         <source>Edit Connections</source>
-        <translation type="unfinished"></translation>
+        <translation>Редактировать соединения</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Edit Connections&lt;/b&gt;&lt;p&gt;Add and remove connections in the current form .&lt;/p&gt;&lt;p&gt;Select a signal and a corresponding slot and press the &lt;b&gt;Connect&lt;/b&gt;-button to create a connection.&lt;/p&gt;&lt;p&gt;Select a connection from the list and press the &lt;b&gt;Disconnect&lt;/b&gt;-button to delete the connection.&lt;/p&gt;</source>
@@ -161,7 +162,7 @@
     </message>
     <message encoding="UTF-8">
         <source>Create connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Создать соединение</translation>
     </message>
     <message encoding="UTF-8">
         <source>Create the connection between signal and slot.</source>
@@ -173,23 +174,23 @@
     </message>
     <message encoding="UTF-8">
         <source>Remove selected connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить выбранное соединение</translation>
     </message>
     <message encoding="UTF-8">
         <source>Remove the selected connection.</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалите выбранное соединение.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Help</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Помощь</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Закрыть диалоговое окно и применить все изменения.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Cancel</source>
@@ -197,7 +198,7 @@
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and discard all changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Закрыть диалоговое окно и отменить все изменения.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Edit Slots</source>
@@ -223,7 +224,7 @@
     <name>ConnectionViewerBase</name>
     <message encoding="UTF-8">
         <source>View Connections</source>
-        <translation type="unfinished"></translation>
+        <translation>Просмотр соединений</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;View Connections&lt;/b&gt;&lt;p&gt;Displays all connections in the current form Select a connection from the list and click the &lt;b&gt;Edit&lt;/b&gt;-button to change the connection.&lt;/p&gt;</source>
@@ -231,15 +232,15 @@
     </message>
     <message encoding="UTF-8">
         <source>&amp;Help</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Помощь</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Закрыть</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close the Dialog.</source>
-        <translation type="unfinished"></translation>
+        <translation>Закрыть диалоговое окно.</translation>
     </message>
     <message encoding="UTF-8">
         <source>Sender</source>
@@ -267,7 +268,7 @@
     </message>
     <message encoding="UTF-8">
         <source>Edit connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Редактировать соединение</translation>
     </message>
     <message encoding="UTF-8">
         <source>Opens a dialog to change the selected connection.</source>
@@ -406,11 +407,11 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Help</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Помощь</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Close</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Закрыть</translation>
     </message>
     <message encoding="UTF-8">
         <source>Closes the Dialog.</source>
@@ -451,7 +452,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>...</source>
-        <translation type="unfinished"></translation>
+        <translation>...</translation>
     </message>
     <message encoding="UTF-8">
         <source>Select a Pixmap</source>
@@ -800,7 +801,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Тип</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;The list of properties of the current custom widget.&lt;/b&gt;&lt;p&gt;The properties of the custom widget can be changed in the property editor.&lt;/p&gt;</source>
@@ -870,7 +871,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Connection Details</source>
@@ -1088,7 +1089,7 @@ Remove these slots?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -1115,54 +1116,54 @@ Remove these slots?</source>
     </message>
     <message>
         <source>Remove connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить соединение</translation>
     </message>
     <message>
         <source>Add connection</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавить соединение</translation>
     </message>
 </context>
 <context encoding="UTF-8">
     <name>FindDialog</name>
     <message encoding="UTF-8">
         <source>Find Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Найти текст</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Find:</source>
-        <translation type="unfinished"></translation>
+        <translation>Най&amp;ти:</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Find</source>
-        <translation type="unfinished"></translation>
+        <translation>Най&amp;ти</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Закрыть</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Direction</source>
-        <translation type="unfinished"></translation>
+        <translation>На&amp;правление</translation>
     </message>
     <message encoding="UTF-8">
         <source>Forwar&amp;d</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Вперёд</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Backward</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Назад</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Options</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Опции</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Whole words only</source>
-        <translation type="unfinished"></translation>
+        <translation>Слова &amp;целиком</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Case sensitive</source>
-        <translation type="unfinished"></translation>
+        <translation>Чувствительный к &amp;регистру</translation>
     </message>
     <message encoding="UTF-8">
         <source>Start at &amp;Beginning</source>
@@ -1268,7 +1269,7 @@ Remove these slots?</source>
     </message>
     <message>
         <source>TQt Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>TQt Дизайнер</translation>
     </message>
     <message>
         <source>The file %1 has been changed outside TQt Designer.
@@ -1386,7 +1387,7 @@ filename &apos;%1&apos;. Please choose a new filename.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -1762,7 +1763,7 @@ but they are not known to the designer:</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -1812,7 +1813,7 @@ but they are not known to the designer:</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -1927,7 +1928,7 @@ but they are not known to the designer:</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Add</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Добавить</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Remove</source>
@@ -2193,7 +2194,7 @@ but they are not known to the designer:</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -2519,7 +2520,7 @@ load these files?</source>
     </message>
     <message>
         <source>&amp;Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Удалить</translation>
     </message>
     <message>
         <source>Deletes the selected widgets</source>
@@ -3429,7 +3430,7 @@ load these files?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -3483,7 +3484,7 @@ load these files?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Open a new form using the selected template.</source>
@@ -3697,7 +3698,7 @@ load these files?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -3772,7 +3773,7 @@ load these files?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -3795,15 +3796,15 @@ load these files?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Add...</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Добавить...</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Delete</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Удалить</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Cancel</source>
@@ -3842,7 +3843,7 @@ load these files?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Cancel</source>
@@ -4037,7 +4038,7 @@ load these files?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -4190,7 +4191,7 @@ load these files?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -4458,7 +4459,7 @@ connection information.
     </message>
     <message>
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message>
         <source>&amp;Cancel</source>
@@ -4591,31 +4592,31 @@ An Action can only be added once to the same toolbar.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Find</source>
-        <translation type="unfinished"></translation>
+        <translation>Най&amp;ти</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Replace</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Заменить</translation>
     </message>
     <message encoding="UTF-8">
         <source>Replace &amp;All</source>
-        <translation type="unfinished"></translation>
+        <translation>Заменить &amp;все</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Закрыть</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Options</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Опции</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Whole words only</source>
-        <translation type="unfinished"></translation>
+        <translation>Слова &amp;целиком</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Case sensitive</source>
-        <translation type="unfinished"></translation>
+        <translation>Чувствительный к &amp;регистру</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Start at Beginning</source>
@@ -4680,7 +4681,7 @@ An Action can only be added once to the same toolbar.</source>
     </message>
     <message>
         <source>TQt Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>TQt Дизайнер</translation>
     </message>
     <message>
         <source>The file %1 has been changed outside TQt Designer.
@@ -4728,7 +4729,7 @@ filename &apos;%1&apos;. Please choose a new filename.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -4877,7 +4878,7 @@ filename &apos;%1&apos;. Please choose a new filename.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Add</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Добавить</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Remove</source>
@@ -4897,7 +4898,7 @@ filename &apos;%1&apos;. Please choose a new filename.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
