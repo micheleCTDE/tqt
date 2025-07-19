@@ -233,11 +233,11 @@ Assistant will not work!</source>
     <name>HelpDialogBase</name>
     <message>
         <source>Help</source>
-        <translation>Помощь</translation>
+        <translation>Справка</translation>
     </message>
     <message>
         <source>&lt;b&gt;Help&lt;/b&gt;&lt;p&gt;Choose the topic you need help for from the contents list, or search the index for keywords.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Помощь&lt;/b&gt;&lt;p&gt;Выберите тему, по которой вам нужна помощь, из списка содержимого или выполните поиск по ключевым словам в указателе.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Справка&lt;/b&gt;&lt;p&gt;Выберите тему, по которой вам нужна помощь, из списка содержимого или выполните поиск по ключевым словам в указателе.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Displays help topics organized by category, index or bookmarks</source>
@@ -396,7 +396,7 @@ Assistant will not work!</source>
     </message>
     <message>
         <source>Help</source>
-        <translation>Помощь</translation>
+        <translation>Справка</translation>
     </message>
     <message>
         <source>Can&apos;t load and display non-local file
@@ -626,7 +626,7 @@ the specified location.</source>
     </message>
     <message>
         <source>&amp;Help</source>
-        <translation>&amp;Помощь</translation>
+        <translation>&amp;Справка</translation>
     </message>
     <message>
         <source>Print the currently displayed page.</source>
