@@ -182,11 +182,11 @@
     </message>
     <message encoding="UTF-8">
         <source>&amp;Help</source>
-        <translation>&amp;Помощь</translation>
+        <translation>&amp;Справка</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation>&amp;ОК</translation>
+        <translation>&amp;Хорошо</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -232,7 +232,7 @@
     </message>
     <message encoding="UTF-8">
         <source>&amp;Help</source>
-        <translation>&amp;Помощь</translation>
+        <translation>&amp;Справка</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Close</source>
@@ -407,7 +407,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Help</source>
-        <translation>&amp;Помощь</translation>
+        <translation>&amp;Справка</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Close</source>
