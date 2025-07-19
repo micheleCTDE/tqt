@@ -453,7 +453,7 @@
     </message>
     <message>
         <source>Help</source>
-        <translation>Помошь</translation>
+        <translation>Справка</translation>
     </message>
 </context>
 <context>
@@ -512,7 +512,7 @@
     </message>
     <message>
         <source>Help</source>
-        <translation>Помощь</translation>
+        <translation>Справка</translation>
     </message>
 </context>
 <context>
