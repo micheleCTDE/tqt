@@ -186,7 +186,7 @@
     </message>
     <message encoding="UTF-8">
         <source>&amp;OK</source>
-        <translation>&amp;Хорошо</translation>
+        <translation>&amp;ОК</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and apply all changes.</source>
@@ -1155,15 +1155,15 @@ Remove these slots?</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Options</source>
-        <translation>&amp;Опции</translation>
+        <translation>&amp;Параметры</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Whole words only</source>
-        <translation>Слова &amp;целиком</translation>
+        <translation>Только слова &amp;целиком</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Case sensitive</source>
-        <translation>Чувствительный к &amp;регистру</translation>
+        <translation>С &amp;учётом регистра</translation>
     </message>
     <message encoding="UTF-8">
         <source>Start at &amp;Beginning</source>
@@ -4608,15 +4608,15 @@ An Action can only be added once to the same toolbar.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Options</source>
-        <translation>&amp;Опции</translation>
+        <translation>&amp;Параметры</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Whole words only</source>
-        <translation>Слова &amp;целиком</translation>
+        <translation>Только слова &amp;целиком</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Case sensitive</source>
-        <translation>Чувствительный к &amp;регистру</translation>
+        <translation>С &amp;учётом регистра</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Start at Beginning</source>
