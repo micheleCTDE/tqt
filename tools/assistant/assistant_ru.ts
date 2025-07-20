@@ -55,15 +55,15 @@
     </message>
     <message>
         <source>&amp;Options</source>
-        <translation>&amp;Опции</translation>
+        <translation>&amp;Параметры</translation>
     </message>
     <message>
         <source>&amp;Whole words only</source>
-        <translation>Слова &amp;целиком</translation>
+        <translation>Только слова &amp;целиком</translation>
     </message>
     <message>
         <source>&amp;Case sensitive</source>
-        <translation>Чувствительный к &amp;регистру</translation>
+        <translation>С &amp;учётом регистра</translation>
     </message>
     <message>
         <source>TQt Assistant - Find Text</source>
@@ -602,7 +602,7 @@ the specified location.</source>
     </message>
     <message>
         <source>TQt Reference Documentation</source>
-        <translation>Справочная документация по TQt</translation>
+        <translation>Справочная документация TQt</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -662,7 +662,7 @@ the specified location.</source>
     </message>
     <message>
         <source>Go to the home page. TQt Assistant&apos;s home page is the TQt Reference Documentation.</source>
-        <translation>Перейдите на домашнюю страницу. Домашняя страница TQt Ассистент - это справочная документация по TQt.</translation>
+        <translation>Перейдите на домашнюю страницу. Домашняя страница TQt Ассистент — это справочная документация по TQt.</translation>
     </message>
     <message>
         <source>Ctrl+Home</source>
@@ -694,7 +694,7 @@ the specified location.</source>
     </message>
     <message>
         <source>Display the TQt Reference Documentation.</source>
-        <translation>Отобразить справочную документацию по TQt.</translation>
+        <translation>Отобразить справочную документацию TQt.</translation>
     </message>
     <message>
         <source>Display the TQt Designer manual.</source>
