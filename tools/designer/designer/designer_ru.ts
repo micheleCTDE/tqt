@@ -53,7 +53,7 @@
     </message>
     <message encoding="UTF-8">
         <source>Create new Action</source>
-        <translation>Создайте новое действие</translation>
+        <translation>Создать новое действие</translation>
     </message>
     <message encoding="UTF-8">
         <source>Delete current Action</source>
@@ -61,7 +61,7 @@
     </message>
     <message encoding="UTF-8">
         <source>Connect current action</source>
-        <translation>Подключите текущее действие</translation>
+        <translation>Подключить текущее действие</translation>
     </message>
 </context>
 <context>
@@ -103,7 +103,7 @@
     </message>
     <message>
         <source>Remove connections</source>
-        <translation>Удаление соединений</translation>
+        <translation>Удалить соединения</translation>
     </message>
     <message>
         <source>Add connection</source>
@@ -111,7 +111,7 @@
     </message>
     <message>
         <source>Add connections</source>
-        <translation>Добавление соединений</translation>
+        <translation>Добавить соединения</translation>
     </message>
 </context>
 <context encoding="UTF-8">
