@@ -201,7 +201,7 @@
     </message>
     <message>
         <source>Standby</source>
-        <translation></translation>
+        <translation>Режим остановки</translation>
     </message>
     <message>
         <source>Open URL</source>
