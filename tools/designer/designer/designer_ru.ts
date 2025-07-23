@@ -122,27 +122,27 @@
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Edit Connections&lt;/b&gt;&lt;p&gt;Add and remove connections in the current form .&lt;/p&gt;&lt;p&gt;Select a signal and a corresponding slot and press the &lt;b&gt;Connect&lt;/b&gt;-button to create a connection.&lt;/p&gt;&lt;p&gt;Select a connection from the list and press the &lt;b&gt;Disconnect&lt;/b&gt;-button to delete the connection.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Редактирование соединений&lt;/b&gt;&lt;p&gt;Добавляйте и удаляйте соединения в этой форме.&lt;/p&gt;&lt;p&gt;Выберите сигнал и соответствующий слот и нажмите кнопку &lt;b&gt;Подключить&lt;/b&gt;- для создания соединения.&lt;/p&gt;&lt;p&gt;Выберите соединение из списка и нажмите кнопку &lt;b&gt;Отключить&lt;/b&gt;-, чтобы удалить соединение.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Sender</source>
-        <translation type="unfinished"></translation>
+        <translation>Отправитель</translation>
     </message>
     <message encoding="UTF-8">
         <source>Signal</source>
-        <translation type="unfinished"></translation>
+        <translation>Сигнал</translation>
     </message>
     <message encoding="UTF-8">
         <source>Receiver</source>
-        <translation type="unfinished"></translation>
+        <translation>Получатель</translation>
     </message>
     <message encoding="UTF-8">
         <source>Slot</source>
-        <translation type="unfinished"></translation>
+        <translation>Слот</translation>
     </message>
     <message encoding="UTF-8">
         <source>Displays the connections between the sender and the receiver.</source>
-        <translation type="unfinished"></translation>
+        <translation>Отображает соединения между отправителем и получателем.</translation>
     </message>
     <message encoding="UTF-8">
         <source>Si&amp;gnals:</source>
@@ -150,7 +150,7 @@
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;A list of slots for the receiver.&lt;/b&gt;&lt;p&gt;Only those slots are displayed that have arguments corresponding with the signal selected in the Signal-list.&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Список слотов для приемника.&lt;/b&gt;&lt;p&gt;Отображаются только те слоты, аргументы которых соответствуют сигналу, выбранному в списке сигналов.&lt;/b&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Connec&amp;tions:</source>
@@ -166,7 +166,7 @@
     </message>
     <message encoding="UTF-8">
         <source>Create the connection between signal and slot.</source>
-        <translation type="unfinished"></translation>
+        <translation>Создайте соединение между сигналом и слотом.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Disconnect</source>
@@ -194,7 +194,7 @@
     </message>
     <message encoding="UTF-8">
         <source>&amp;Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>О&amp;тмена</translation>
     </message>
     <message encoding="UTF-8">
         <source>Close dialog and discard all changes.</source>
@@ -206,7 +206,7 @@
     </message>
     <message encoding="UTF-8">
         <source>Displays a list of signals for the emitting widget.</source>
-        <translation type="unfinished"></translation>
+        <translation>Отображает список сигналов для передающего виджета.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Slots:</source>
@@ -228,7 +228,7 @@
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;View Connections&lt;/b&gt;&lt;p&gt;Displays all connections in the current form Select a connection from the list and click the &lt;b&gt;Edit&lt;/b&gt;-button to change the connection.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Просмотр соединений&lt;/b&gt;&lt;p&gt;Отображает все соединения в этой форме Выберите соединение из списка и нажмите кнопку &lt;b&gt;Изменить&lt;/b&gt;-, чтобы изменить соединение.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Help</source>
@@ -244,23 +244,23 @@
     </message>
     <message encoding="UTF-8">
         <source>Sender</source>
-        <translation type="unfinished"></translation>
+        <translation>Отправитель</translation>
     </message>
     <message encoding="UTF-8">
         <source>Signal</source>
-        <translation type="unfinished"></translation>
+        <translation>Сигнал</translation>
     </message>
     <message encoding="UTF-8">
         <source>Receiver</source>
-        <translation type="unfinished"></translation>
+        <translation>Получатель</translation>
     </message>
     <message encoding="UTF-8">
         <source>Slot</source>
-        <translation type="unfinished"></translation>
+        <translation>Слот</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Displays a list of connections.&lt;/b&gt;&lt;p&gt;Select a connection and choose edit, or double-click on an item to change the connection.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Отображает список соединений.&lt;/b&gt;&lt;p&gt;Выберите соединение и выберите &quot;Изменить&quot; или дважды щелкните по элементу, чтобы изменить соединение.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Edit...</source>
@@ -272,7 +272,7 @@
     </message>
     <message encoding="UTF-8">
         <source>Opens a dialog to change the selected connection.</source>
-        <translation type="unfinished"></translation>
+        <translation>Открывает диалоговое окно для изменения выбранного соединения.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Disconnect</source>
@@ -283,7 +283,7 @@
     <name>CreateTemplate</name>
     <message encoding="UTF-8">
         <source>Create Template</source>
-        <translation type="unfinished"></translation>
+        <translation>Создать шаблон</translation>
     </message>
     <message encoding="UTF-8">
         <source>Template &amp;Name:</source>
@@ -291,19 +291,19 @@
     </message>
     <message encoding="UTF-8">
         <source>Name of the new template</source>
-        <translation type="unfinished"></translation>
+        <translation>Название нового шаблона</translation>
     </message>
     <message encoding="UTF-8">
         <source>Enter the name of the new template here</source>
-        <translation type="unfinished"></translation>
+        <translation>Введите здесь название нового шаблона</translation>
     </message>
     <message encoding="UTF-8">
         <source>Class of the new template</source>
-        <translation type="unfinished"></translation>
+        <translation>Класс нового шаблона</translation>
     </message>
     <message encoding="UTF-8">
         <source>Choose the class which should be used as baseclass for the new template here</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите класс, который следует использовать в качестве базового класса для нового шаблона, здесь</translation>
     </message>
     <message encoding="UTF-8">
         <source>C&amp;reate</source>
@@ -311,15 +311,15 @@
     </message>
     <message encoding="UTF-8">
         <source>Creates the new template</source>
-        <translation type="unfinished"></translation>
+        <translation>Создает новый шаблон</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>О&amp;тмена</translation>
     </message>
     <message encoding="UTF-8">
         <source>Closes the Dialog</source>
-        <translation type="unfinished"></translation>
+        <translation>Закрывает диалоговое окно</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Baseclass for Template:</source>
@@ -360,7 +360,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message>
         <source>protected</source>
-        <translation type="unfinished"></translation>
+        <translation>защищенный</translation>
     </message>
     <message>
         <source>Custom-Widget Description (*.cw);;All Files (*)</source>
