@@ -100,7 +100,7 @@ Inherited by TQSqlCursor and TQSqlIndex.
 .BI "virtual void \fBclear\fR ()"
 .br
 .ti -1c
-.BI "virtual void \fBclearValues\fR ( bool nullify = FALSE )"
+.BI "virtual void \fBclearValues\fR ( bool nullify = false )"
 .br
 .ti -1c
 .BI "uint \fBcount\fR () const"
@@ -137,10 +137,10 @@ Removes all the record's fields.
 See also clearValues().
 .PP
 Reimplemented in TQSqlCursor.
-.SH "void TQSqlRecord::clearValues ( bool nullify = FALSE )\fC [virtual]\fR"
-Clears the value of all fields in the record. If \fInullify\fR is TRUE, (the default is FALSE), each field is set to NULL.
+.SH "void TQSqlRecord::clearValues ( bool nullify = false )\fC [virtual]\fR"
+Clears the value of all fields in the record. If \fInullify\fR is true, (the default is false), each field is set to NULL.
 .SH "bool TQSqlRecord::contains ( const TQString & name ) const"
-Returns TRUE if there is a field in the record called \fIname\fR; otherwise returns FALSE.
+Returns true if there is a field in the record called \fIname\fR; otherwise returns false.
 .SH "uint TQSqlRecord::count () const"
 Returns the number of fields in the record.
 .SH "TQSqlField * TQSqlRecord::field ( int i )"
@@ -160,25 +160,25 @@ Returns the name of the field at position \fIi\fR. If the field does not exist, 
 .SH "void TQSqlRecord::insert ( int pos, const TQSqlField & field )\fC [virtual]\fR"
 Insert a copy of \fIfield\fR at position \fIpos\fR. If a field already exists at \fIpos\fR, it is removed.
 .SH "bool TQSqlRecord::isEmpty () const"
-Returns TRUE if there are no fields in the record; otherwise returns FALSE.
+Returns true if there are no fields in the record; otherwise returns false.
 .SH "bool TQSqlRecord::isGenerated ( const TQString & name ) const"
-Returns TRUE if the record has a field called \fIname\fR and this field is to be generated (the default); otherwise returns FALSE.
+Returns true if the record has a field called \fIname\fR and this field is to be generated (the default); otherwise returns false.
 .PP
 See also setGenerated().
 .SH "bool TQSqlRecord::isGenerated ( int i ) const"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
-Returns TRUE if the record has a field at position \fIi\fR and this field is to be generated (the default); otherwise returns FALSE.
+Returns true if the record has a field at position \fIi\fR and this field is to be generated (the default); otherwise returns false.
 .PP
 See also setGenerated().
 .SH "bool TQSqlRecord::isNull ( const TQString & name ) const"
-Returns TRUE if the field called \fIname\fR is NULL or if there is no field called \fIname\fR; otherwise returns FALSE.
+Returns true if the field called \fIname\fR is NULL or if there is no field called \fIname\fR; otherwise returns false.
 .PP
 See also position().
 .SH "bool TQSqlRecord::isNull ( int i ) const"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
-Returns TRUE if the field \fIi\fR is NULL or if there is no field at position \fIi\fR; otherwise returns FALSE.
+Returns true if the field \fIi\fR is NULL or if there is no field at position \fIi\fR; otherwise returns false.
 .PP
 See also fieldName().
 .SH "TQSqlRecord & TQSqlRecord::operator= ( const TQSqlRecord & other )"
@@ -190,7 +190,7 @@ Removes the field at \fIpos\fR. If \fIpos\fR does not exist, nothing happens.
 .PP
 Reimplemented in TQSqlCursor.
 .SH "void TQSqlRecord::setGenerated ( const TQString & name, bool generated )\fC [virtual]\fR"
-Sets the generated flag for the field called \fIname\fR to \fIgenerated\fR. If the field does not exist, nothing happens. Only fields that have \fIgenerated\fR set to TRUE are included in the SQL that is generated, e.g. by TQSqlCursor.
+Sets the generated flag for the field called \fIname\fR to \fIgenerated\fR. If the field does not exist, nothing happens. Only fields that have \fIgenerated\fR set to true are included in the SQL that is generated, e.g. by TQSqlCursor.
 .PP
 See also isGenerated().
 .PP
@@ -227,7 +227,7 @@ Note that fields which are not generated are \fInot\fR included (see isGenerated
 .SH "TQStringList TQSqlRecord::toStringList ( const TQString & prefix = TQString::null ) const\fC [virtual]\fR"
 Returns a list of all the record's field names, each having the prefix \fIprefix\fR.
 .PP
-Note that fields which have generated set to FALSE are \fInot\fR included. (See isGenerated()). If \fIprefix\fR is supplied, e.g. a table name, all fields are prefixed in the form:
+Note that fields which have generated set to false are \fInot\fR included. (See isGenerated()). If \fIprefix\fR is supplied, e.g. a table name, all fields are prefixed in the form:
 .PP"
 \fIprefix\fR.<fieldname>"
 .SH "TQVariant TQSqlRecord::value ( int i ) const\fC [virtual]\fR"

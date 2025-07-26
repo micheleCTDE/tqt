@@ -128,7 +128,7 @@ Note that if you want to iterate over the list, you should iterate over a copy, 
 .SH "void TQXmlNamespaceSupport::processName ( const TQString & qname, bool isAttribute, TQString & nsuri, TQString & localname ) const"
 Processes a raw XML 1.0 name in the current context by removing the prefix and looking it up among the prefixes currently declared.
 .PP
-\fIqname\fR is the raw XML 1.0 name to be processed. \fIisAttribute\fR is TRUE if the name is an attribute name.
+\fIqname\fR is the raw XML 1.0 name to be processed. \fIisAttribute\fR is true if the name is an attribute name.
 .PP
 This function stores the namespace URI in \fInsuri\fR (which will be set to TQString::null if the raw name has an undeclared prefix), and stores the local name (without prefix) in \fIlocalname\fR (which will be set to TQString::null if no namespace is in use).
 .PP

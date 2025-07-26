@@ -61,7 +61,7 @@ Inherits TQScrollView.
 .BI "int \fBcolumnAt\fR ( int x ) const"
 .br
 .ti -1c
-.BI "void \fBrepaintCell\fR ( int row, int column, bool erase = TRUE )"
+.BI "void \fBrepaintCell\fR ( int row, int column, bool erase = true )"
 .br
 .ti -1c
 .BI "void \fBupdateCell\fR ( int row, int column )"
@@ -159,7 +159,7 @@ The painter is not clipped by default in order to get maximum efficiency. If you
 .br
     //... your drawing code
 .br
-    p->setClipping( FALSE );
+    p->setClipping( false );
 .br
 .br
 .fi
@@ -167,10 +167,10 @@ The painter is not clipped by default in order to get maximum efficiency. If you
 This function fills the \fIcw\fR pixels wide and \fIch\fR pixels high rectangle starting at position (\fIcx\fR, \fIcy\fR) with the background color using the painter \fIp\fR.
 .PP
 paintEmptyArea() is invoked by drawContents() to erase or fill unused areas.
-.SH "void TQGridView::repaintCell ( int row, int column, bool erase = TRUE )"
+.SH "void TQGridView::repaintCell ( int row, int column, bool erase = true )"
 Repaints cell (\fIrow\fR, \fIcolumn\fR).
 .PP
-If \fIerase\fR is TRUE, TQt erases the area of the cell before the paintCell() call; otherwise no erasing takes place.
+If \fIerase\fR is true, TQt erases the area of the cell before the paintCell() call; otherwise no erasing takes place.
 .PP
 See also TQWidget::repaint().
 .SH "int TQGridView::rowAt ( int y ) const"

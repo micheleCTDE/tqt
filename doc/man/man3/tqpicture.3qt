@@ -168,9 +168,9 @@ Detaches from shared picture data and makes sure that this picture is the only o
 .PP
 If multiple pictures share common data, this picture makes a copy of the data and detaches itself from the sharing mechanism. Nothing is done if there is just a single reference.
 .SH "bool TQPicture::isNull () const"
-Returns TRUE if the picture contains no data; otherwise returns FALSE.
+Returns true if the picture contains no data; otherwise returns false.
 .SH "bool TQPicture::load ( const TQString & fileName, const char * format = 0 )"
-Loads a picture from the file specified by \fIfileName\fR and returns TRUE if successful; otherwise returns FALSE.
+Loads a picture from the file specified by \fIfileName\fR and returns true if successful; otherwise returns false.
 .PP
 By default, the file will be interpreted as being in the native TQPicture format. Specifying the \fIformat\fR string is optional and is only needed for importing picture data stored in a different format.
 .PP
@@ -195,11 +195,11 @@ A picture has the following hard-coded values: dpi=72, numcolors=16777216 and de
 .SH "TQPicture & TQPicture::operator= ( const TQPicture & p )"
 Assigns a shallow copy of \fIp\fR to this picture and returns a reference to this picture.
 .SH "bool TQPicture::play ( TQPainter * painter )"
-Replays the picture using \fIpainter\fR, and returns TRUE if successful; otherwise returns FALSE.
+Replays the picture using \fIpainter\fR, and returns true if successful; otherwise returns false.
 .PP
 This function does exactly the same as TQPainter::drawPicture() with (x, y) = (0, 0).
 .SH "bool TQPicture::save ( const TQString & fileName, const char * format = 0 )"
-Saves a picture to the file specified by \fIfileName\fR and returns TRUE if successful; otherwise returns FALSE.
+Saves a picture to the file specified by \fIfileName\fR and returns true if successful; otherwise returns false.
 .PP
 Specifying the file \fIformat\fR string is optional. It's not recommended unless you intend to export the picture data for use by a third party reader. By default the data will be saved in the native TQPicture file format.
 .PP

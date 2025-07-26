@@ -496,11 +496,11 @@ Examples:
 .SH "bool TQMenuBar::isDefaultUp () const"
 Returns the popup orientation. See the "defaultUp" property for details.
 .SH "bool TQMenuData::isItemEnabled ( int id ) const"
-Returns TRUE if the item with identifier \fIid\fR is enabled; otherwise returns FALSE
+Returns true if the item with identifier \fIid\fR is enabled; otherwise returns false
 .PP
 See also setItemEnabled() and isItemVisible().
 .SH "bool TQMenuData::isItemVisible ( int id ) const"
-Returns TRUE if the menu item with the id \fIid\fR is visible; otherwise returns FALSE.
+Returns true if the menu item with the id \fIid\fR is visible; otherwise returns false.
 .PP
 See also setItemVisible().
 .SH "void TQMenuBar::menuContentsChanged ()\fC [virtual protected]\fR"
@@ -526,14 +526,14 @@ Returns in which cases a menubar sparator is drawn. See the "separator" property
 .SH "void TQMenuBar::setDefaultUp ( bool )"
 Sets the popup orientation. See the "defaultUp" property for details.
 .SH "void TQMenuData::setItemEnabled ( int id, bool enable )"
-If \fIenable\fR is TRUE, enables the menu item with identifier \fIid\fR; otherwise disables the menu item with identifier \fIid\fR.
+If \fIenable\fR is true, enables the menu item with identifier \fIid\fR; otherwise disables the menu item with identifier \fIid\fR.
 .PP
 See also isItemEnabled().
 .PP
 Examples:
 .)l mdi/application.cpp, menu/menu.cpp, progress/progress.cpp, and showimg/showimg.cpp.
 .SH "void TQMenuData::setItemVisible ( int id, bool visible )"
-If \fIvisible\fR is TRUE, shows the menu item with id \fIid\fR; otherwise hides the menu item with id \fIid\fR.
+If \fIvisible\fR is true, shows the menu item with id \fIid\fR; otherwise hides the menu item with id \fIid\fR.
 .PP
 See also isItemVisible() and isItemEnabled().
 .SH "void TQMenuBar::setSeparator ( Separator when )\fC [virtual]\fR"
@@ -546,7 +546,7 @@ Reimplemented from TQWidget.
 .SH "bool defaultUp"
 This property holds the popup orientation.
 .PP
-The default popup orientation. By default, menus pop "down" the screen. By setting the property to TRUE, the menu will pop "up". You might call this for menus that are \fIbelow\fR the document to which they refer.
+The default popup orientation. By default, menus pop "down" the screen. By setting the property to true, the menu will pop "up". You might call this for menus that are \fIbelow\fR the document to which they refer.
 .PP
 If the menu would not fit on the screen, the other direction is used automatically.
 .PP

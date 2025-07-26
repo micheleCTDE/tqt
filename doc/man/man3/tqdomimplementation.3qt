@@ -82,7 +82,7 @@ The only way you can use a document type that was created this way, is in combin
 .PP
 See also createDocument().
 .SH "bool TQDomImplementation::hasFeature ( const TQString & feature, const TQString & version )\fC [virtual]\fR"
-The function returns TRUE if TQDom implements the requested \fIversion\fR of a \fIfeature\fR; otherwise returns FALSE.
+The function returns true if TQDom implements the requested \fIversion\fR of a \fIfeature\fR; otherwise returns false.
 .PP
 The currently supported features and their versions: <center>.nf
 .TS
@@ -91,14 +91,14 @@ l - l. Feature Version XML
 .fi
 </center>
 .SH "bool TQDomImplementation::isNull ()"
-Returns FALSE if the object was created by TQDomDocument::implementation(); otherwise returns TRUE.
+Returns false if the object was created by TQDomDocument::implementation(); otherwise returns true.
 .SH "bool TQDomImplementation::operator!= ( const TQDomImplementation & x ) const"
-Returns TRUE if \fIx\fR and this DOM implementation object were created from different TQDomDocuments; otherwise returns FALSE.
+Returns true if \fIx\fR and this DOM implementation object were created from different TQDomDocuments; otherwise returns false.
 .SH "TQDomImplementation & TQDomImplementation::operator= ( const TQDomImplementation & x )"
 Assigns \fIx\fR to this DOM implementation.
 .SH "bool TQDomImplementation::operator== ( const TQDomImplementation & x ) const"
-Returns TRUE if \fIx\fR and this DOM implementation object were
-created from the same TQDomDocument; otherwise returns FALSE.
+Returns true if \fIx\fR and this DOM implementation object were
+created from the same TQDomDocument; otherwise returns false.
 
 .SH "SEE ALSO"
 .BR http://doc.trolltech.com/tqdomimplementation.html

@@ -125,7 +125,7 @@ Reimplemented in TQCanvasRectangle, TQCanvasPolygon, and TQCanvasEllipse.
 .SH "void TQCanvasPolygonalItem::invalidate ()\fC [protected]\fR"
 Invalidates all information about the area covered by the canvas item. The item will be updated automatically on the next call that changes the item's status, for example, move() or update(). Call this function if you are going to change the shape of the item (as returned by areaPoints()) while the item is visible.
 .SH "bool TQCanvasPolygonalItem::isValid () const\fC [protected]\fR"
-Returns TRUE if the polygonal item's area information has not been invalidated; otherwise returns FALSE.
+Returns true if the polygonal item's area information has not been invalidated; otherwise returns false.
 .PP
 See also invalidate().
 .SH "TQPen TQCanvasPolygonalItem::pen () const"
@@ -155,13 +155,13 @@ See also setBrush(), pen(), and drawShape().
 Examples:
 .)l canvas/canvas.cpp and chart/chartform_canvas.cpp.
 .SH "void TQCanvasPolygonalItem::setWinding ( bool enable )\fC [protected]\fR"
-If \fIenable\fR is TRUE, the polygonal item will use the winding algorithm to determine the "inside" of the polygon; otherwise the odd-even algorithm will be used.
+If \fIenable\fR is true, the polygonal item will use the winding algorithm to determine the "inside" of the polygon; otherwise the odd-even algorithm will be used.
 .PP
 The default is to use the odd-even algorithm.
 .PP
 See also winding().
 .SH "bool TQCanvasPolygonalItem::winding () const\fC [protected]\fR"
-Returns TRUE if the polygonal item uses the winding algorithm to determine the "inside" of the polygon. Returns FALSE if it uses the odd-even algorithm.
+Returns true if the polygonal item uses the winding algorithm to determine the "inside" of the polygon. Returns false if it uses the odd-even algorithm.
 .PP
 The default is to use the odd-even algorithm.
 .PP

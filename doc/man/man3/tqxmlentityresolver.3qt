@@ -34,7 +34,7 @@ See also the Introduction to SAX2.
 See also TQXmlDTDHandler, TQXmlDeclHandler, TQXmlContentHandler, TQXmlErrorHandler, TQXmlLexicalHandler, and XML.
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "TQString TQXmlEntityResolver::errorString ()\fC [pure virtual]\fR"
-The reader calls this function to get an error string if any of the handler functions returns FALSE.
+The reader calls this function to get an error string if any of the handler functions returns false.
 .SH "bool TQXmlEntityResolver::resolveEntity ( const TQString & publicId, const TQString & systemId, TQXmlInputSource *& ret )\fC [pure virtual]\fR"
 The reader calls this function before it opens any external entity, except the top-level document entity. The application may request the reader to resolve the entity itself (\fIret\fR is 0) or to use an entirely different input source (\fIret\fR points to the input source).
 .PP
@@ -42,7 +42,7 @@ The reader deletes the input source \fIret\fR when it no longer needs it, so you
 .PP
 The argument \fIpublicId\fR is the public identifier of the external entity, \fIsystemId\fR is the system identifier of the external entity and \fIret\fR is the return value of this function. If \fIret\fR is 0 the reader should resolve the entity itself, if it is non-zero it must point to an input source which the reader uses instead.
 .PP
-If this function returns FALSE the reader stops parsing and
+If this function returns false the reader stops parsing and
 reports an error. The reader uses the function errorString() to
 get the error message.
 

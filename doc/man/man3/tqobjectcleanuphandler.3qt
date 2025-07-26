@@ -86,7 +86,7 @@ Example:
 .br
     {
 .br
-        return TRUE;
+        return true;
 .br
     }
 .br
@@ -121,7 +121,7 @@ Adds \fIobject\fR to this cleanup handler and returns the pointer to the object.
 .SH "void TQObjectCleanupHandler::clear ()"
 Deletes all objects in this cleanup handler. The cleanup handler becomes empty.
 .SH "bool TQObjectCleanupHandler::isEmpty () const"
-Returns TRUE if this cleanup handler is empty or if all objects in this cleanup handler have been destroyed; otherwise return FALSE.
+Returns true if this cleanup handler is empty or if all objects in this cleanup handler have been destroyed; otherwise return false.
 .SH "void TQObjectCleanupHandler::remove ( TQObject * object )"
 Removes the \fIobject\fR from this cleanup handler. The object will
 not be destroyed.

@@ -93,13 +93,13 @@ Constructs a copy of \fIfi\fR.
 .SH "TQFontInfo::~TQFontInfo ()"
 Destroys the font info object.
 .SH "bool TQFontInfo::bold () const"
-Returns TRUE if weight() would return a value greater than TQFont::Normal; otherwise returns FALSE.
+Returns true if weight() would return a value greater than TQFont::Normal; otherwise returns false.
 .PP
 See also weight() and TQFont::bold().
 .PP
 Example: qfd/fontdisplayer.cpp.
 .SH "bool TQFontInfo::exactMatch () const"
-Returns TRUE if the matched window system font is exactly the same as the one specified by the font; otherwise returns FALSE.
+Returns true if the matched window system font is exactly the same as the one specified by the font; otherwise returns false.
 .PP
 See also TQFont::exactMatch().
 .SH "TQString TQFontInfo::family () const"
@@ -133,7 +133,7 @@ See also TQFont::pointSize().
 Examples:
 .)l fonts/simple-tqfont-demo/viewer.cpp and qfd/fontdisplayer.cpp.
 .SH "bool TQFontInfo::rawMode () const"
-Returns TRUE if the font is a raw mode font; otherwise returns FALSE.
+Returns true if the font is a raw mode font; otherwise returns false.
 .PP
 If it is a raw mode font, all other functions in TQFontInfo will return the same values set in the TQFont, regardless of the font actually used.
 .PP

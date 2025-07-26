@@ -119,7 +119,7 @@ This is an overloaded member function, provided for convenience. It behaves esse
 .PP
 Constructs a copy of the iterator \fIit\fR.
 .SH "bool TQValueListIterator::operator!= ( const TQValueListIterator<T> & it ) const"
-Compares this iterator and \fIit\fR and returns TRUE if they point to different items; otherwise returns FALSE.
+Compares this iterator and \fIit\fR and returns true if they point to different items; otherwise returns false.
 .SH "T & TQValueListIterator::operator* ()"
 Asterisk operator. Returns a reference to the current iterator item.
 .SH "const T & TQValueListIterator::operator* () const"
@@ -143,8 +143,8 @@ Postfix -- makes the previous item current and returns an iterator pointing to t
 .SH "TQValueListIterator<T> & TQValueListIterator::operator-= ( int j )"
 Postfix -- jumps \fIj\fR steps backward in the list. The iterator cannot check whether it reached the beginning of the list. Jumping past begin() causes undefined results.
 .SH "bool TQValueListIterator::operator== ( const TQValueListIterator<T> & it ) const"
-Compares this iterator and \fIit\fR and returns TRUE if they point to
-the same item; otherwise returns FALSE.
+Compares this iterator and \fIit\fR and returns true if they point to
+the same item; otherwise returns false.
 
 .SH "SEE ALSO"
 .BR http://doc.trolltech.com/tqvaluelistiterator.html

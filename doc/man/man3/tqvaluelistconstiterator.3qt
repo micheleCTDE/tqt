@@ -82,7 +82,7 @@ Constructs a copy of the iterator \fIit\fR.
 .SH "TQValueListConstIterator::TQValueListConstIterator ( const TQValueListIterator<T> & it )"
 Constructs a copy of the iterator \fIit\fR.
 .SH "bool TQValueListConstIterator::operator!= ( const TQValueListConstIterator<T> & it ) const"
-Compares this iterator with \fIit\fR and returns TRUE if they point to different items; otherwise returns FALSE.
+Compares this iterator with \fIit\fR and returns true if they point to different items; otherwise returns false.
 .SH "const T & TQValueListConstIterator::operator* () const"
 Asterisk operator. Returns a reference to the current iterator item.
 .SH "TQValueListConstIterator<T> & TQValueListConstIterator::operator++ ()"
@@ -98,8 +98,8 @@ This is an overloaded member function, provided for convenience. It behaves esse
 .PP
 Postfix -- makes the previous item current and returns an iterator pointing to the new current item. The iterator cannot check whether it reached the beginning of the list. Decrementing the iterator returned by begin() causes undefined results.
 .SH "bool TQValueListConstIterator::operator== ( const TQValueListConstIterator<T> & it ) const"
-Compares this iterator with \fIit\fR and returns TRUE if they point
-to the same item; otherwise returns FALSE.
+Compares this iterator with \fIit\fR and returns true if they point
+to the same item; otherwise returns false.
 
 .SH "SEE ALSO"
 .BR http://doc.trolltech.com/tqvaluelistconstiterator.html

@@ -262,7 +262,7 @@ Returns the alignment of this style. Possible values are AlignAuto, AlignLeft, A
 .PP
 See also setAlignment() and TQt::AlignmentFlags.
 .SH "bool TQStyleSheetItem::allowedInContext ( const TQStyleSheetItem * s ) const"
-Returns TRUE if this style can be nested into an element of style \fIs\fR; otherwise returns FALSE.
+Returns true if this style can be nested into an element of style \fIs\fR; otherwise returns false.
 .PP
 See also contexts() and setContexts().
 .SH "TQColor TQStyleSheetItem::color () const"
@@ -274,15 +274,15 @@ Returns a space-separated list of names of styles that may contain elements of t
 .PP
 See also setContexts().
 .SH "bool TQStyleSheetItem::definesFontItalic () const"
-Returns TRUE if the style defines a font shape; otherwise returns FALSE. A style does not define any shape until setFontItalic() is called.
+Returns true if the style defines a font shape; otherwise returns false. A style does not define any shape until setFontItalic() is called.
 .PP
 See also setFontItalic() and fontItalic().
 .SH "bool TQStyleSheetItem::definesFontStrikeOut () const"
-Returns TRUE if the style defines a setting for the strikeOut property of the font; otherwise returns FALSE. A style does not define this until setFontStrikeOut() is called.
+Returns true if the style defines a setting for the strikeOut property of the font; otherwise returns false. A style does not define this until setFontStrikeOut() is called.
 .PP
 See also setFontStrikeOut() and fontStrikeOut().
 .SH "bool TQStyleSheetItem::definesFontUnderline () const"
-Returns TRUE if the style defines a setting for the underline property of the font; otherwise returns FALSE. A style does not define this until setFontUnderline() is called.
+Returns true if the style defines a setting for the underline property of the font; otherwise returns false. A style does not define this until setFontUnderline() is called.
 .PP
 See also setFontUnderline() and fontUnderline().
 .SH "DisplayMode TQStyleSheetItem::displayMode () const"
@@ -294,7 +294,7 @@ Returns the font family setting of the style. This is either a valid font family
 .PP
 See also setFontFamily(), TQFont::family(), and TQFont::setFamily().
 .SH "bool TQStyleSheetItem::fontItalic () const"
-Returns TRUE if the style sets an italic font; otherwise returns FALSE.
+Returns true if the style sets an italic font; otherwise returns false.
 .PP
 See also setFontItalic() and definesFontItalic().
 .SH "int TQStyleSheetItem::fontSize () const"
@@ -302,11 +302,11 @@ Returns the font size setting of the style. This is either a valid point size or
 .PP
 See also setFontSize(), TQFont::pointSize(), and TQFont::setPointSize().
 .SH "bool TQStyleSheetItem::fontStrikeOut () const"
-Returns TRUE if the style sets a strike out font; otherwise returns FALSE.
+Returns true if the style sets a strike out font; otherwise returns false.
 .PP
 See also setFontStrikeOut() and definesFontStrikeOut().
 .SH "bool TQStyleSheetItem::fontUnderline () const"
-Returns TRUE if the style sets an underlined font; otherwise returns FALSE.
+Returns true if the style sets an underlined font; otherwise returns false.
 .PP
 See also setFontUnderline() and definesFontUnderline().
 .SH "int TQStyleSheetItem::fontWeight () const"
@@ -352,7 +352,7 @@ See also setNumberOfColumns(), displayMode(), and setDisplayMode().
 .SH "TQStyleSheetItem & TQStyleSheetItem::operator= ( const TQStyleSheetItem & other )"
 Assignment. Assings a copy of \fIother\fR that is not bound to any style sheet. Unbounds first from previous style sheet.
 .SH "bool TQStyleSheetItem::selfNesting () const"
-Returns TRUE if this style has self-nesting enabled; otherwise returns FALSE.
+Returns true if this style has self-nesting enabled; otherwise returns false.
 .PP
 See also setSelfNesting().
 .SH "void TQStyleSheetItem::setAlignment ( int f )"
@@ -360,7 +360,7 @@ Sets the alignment to \fIf\fR. This only makes sense for styles with a display m
 .PP
 See also alignment(), displayMode(), and TQt::AlignmentFlags.
 .SH "void TQStyleSheetItem::setAnchor ( bool anc )"
-If \fIanc\fR is TRUE, sets this style to be an anchor (hypertext link); otherwise sets it to not be an anchor. Elements in this style link to other documents or anchors.
+If \fIanc\fR is true, sets this style to be an anchor (hypertext link); otherwise sets it to not be an anchor. Elements in this style link to other documents or anchors.
 .PP
 See also isAnchor().
 .SH "void TQStyleSheetItem::setColor ( const TQColor & c )"
@@ -380,7 +380,7 @@ Sets the font family setting of the style to \fIfam\fR.
 .PP
 See also fontFamily(), TQFont::family(), and TQFont::setFamily().
 .SH "void TQStyleSheetItem::setFontItalic ( bool italic )"
-If \fIitalic\fR is TRUE sets italic for the style; otherwise sets upright.
+If \fIitalic\fR is true sets italic for the style; otherwise sets upright.
 .PP
 See also fontItalic() and definesFontItalic().
 .SH "void TQStyleSheetItem::setFontSize ( int s )"
@@ -388,11 +388,11 @@ Sets the font size setting of the style to \fIs\fR points.
 .PP
 See also fontSize(), TQFont::pointSize(), and TQFont::setPointSize().
 .SH "void TQStyleSheetItem::setFontStrikeOut ( bool strikeOut )"
-If \fIstrikeOut\fR is TRUE, sets strike out for the style; otherwise sets no strike out.
+If \fIstrikeOut\fR is true, sets strike out for the style; otherwise sets no strike out.
 .PP
 See also fontStrikeOut() and definesFontStrikeOut().
 .SH "void TQStyleSheetItem::setFontUnderline ( bool underline )"
-If \fIunderline\fR is TRUE, sets underline for the style; otherwise sets no underline.
+If \fIunderline\fR is true, sets underline for the style; otherwise sets no underline.
 .PP
 See also fontUnderline() and definesFontUnderline().
 .SH "void TQStyleSheetItem::setFontWeight ( int w )"

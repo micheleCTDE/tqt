@@ -27,7 +27,7 @@ Inherited by TQDragMoveEvent.
 .BI "bool \fBisAccepted\fR () const"
 .br
 .ti -1c
-.BI "void \fBaccept\fR ( bool y = TRUE )"
+.BI "void \fBaccept\fR ( bool y = true )"
 .br
 .ti -1c
 .BI "void \fBignore\fR ()"
@@ -36,7 +36,7 @@ Inherited by TQDragMoveEvent.
 .BI "bool \fBisActionAccepted\fR () const"
 .br
 .ti -1c
-.BI "void \fBacceptAction\fR ( bool y = TRUE )"
+.BI "void \fBacceptAction\fR ( bool y = true )"
 .br
 .ti -1c
 .BI "enum \fBAction\fR { Copy, Link, Move, Private, UserAction = 100 }"
@@ -92,14 +92,14 @@ The Link and Move actions only makes sense if the data is a reference, for examp
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "TQDropEvent::TQDropEvent ( const TQPoint & pos, Type typ = Drop )"
 Constructs a drop event that drops a drop of type \fItyp\fR on point \fIpos\fR.
-.SH "void TQDropEvent::accept ( bool y = TRUE )"
-Call this function to indicate whether the event provided data which your widget processed. Set \fIy\fR to TRUE (the default) if your widget could process the data, otherwise set \fIy\fR to FALSE. To get the data, use encodedData(), or preferably, the decode() methods of existing TQDragObject subclasses, such as TQTextDrag::decode(), or your own subclasses.
+.SH "void TQDropEvent::accept ( bool y = true )"
+Call this function to indicate whether the event provided data which your widget processed. Set \fIy\fR to true (the default) if your widget could process the data, otherwise set \fIy\fR to false. To get the data, use encodedData(), or preferably, the decode() methods of existing TQDragObject subclasses, such as TQTextDrag::decode(), or your own subclasses.
 .PP
 See also acceptAction().
 .PP
 Example: iconview/simple_dd/main.cpp.
-.SH "void TQDropEvent::acceptAction ( bool y = TRUE )"
-Call this to indicate that the action described by action() is accepted (i.e. if \fIy\fR is TRUE, which is the default), not merely the default copy action. If you call acceptAction(TRUE), there is no need to also call accept(TRUE).
+.SH "void TQDropEvent::acceptAction ( bool y = true )"
+Call this to indicate that the action described by action() is accepted (i.e. if \fIy\fR is true, which is the default), not merely the default copy action. If you call acceptAction(true), there is no need to also call accept(true).
 .PP
 Examples:
 .)l dirview/dirview.cpp and fileiconview/tqfileiconview.cpp.
@@ -137,15 +137,15 @@ The opposite of accept(), i.e. you have ignored the drop event.
 .PP
 Example: fileiconview/tqfileiconview.cpp.
 .SH "bool TQDropEvent::isAccepted () const"
-Returns TRUE if the drop target accepts the event; otherwise returns FALSE.
+Returns true if the drop target accepts the event; otherwise returns false.
 .SH "bool TQDropEvent::isActionAccepted () const"
-Returns TRUE if the drop action was accepted by the drop site; otherwise returns FALSE.
+Returns true if the drop action was accepted by the drop site; otherwise returns false.
 .SH "const TQPoint & TQDropEvent::pos () const"
 Returns the position where the drop was made.
 .PP
 Example: dirview/dirview.cpp.
 .SH "bool TQDropEvent::provides ( const char * mimeType ) const\fC [virtual]\fR"
-Returns TRUE if this event provides format \fImimeType\fR; otherwise returns FALSE.
+Returns true if this event provides format \fImimeType\fR; otherwise returns false.
 .PP
 See also data().
 .PP

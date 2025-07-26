@@ -24,7 +24,7 @@ The TQHideEvent class provides an event which is sent after a widget is hidden.
 .PP
 This event is sent just before TQWidget::hide() returns, and also when a top-level window has been hidden (iconified) by the user.
 .PP
-If spontaneous() is TRUE the event originated outside the application, i.e. the user hid the window using the window manager controls, either by iconifying the window or by switching to another virtual desktop where the window isn't visible. The window will become hidden but not withdrawn. If the window was iconified, TQWidget::isMinimized() returns TRUE.
+If spontaneous() is true the event originated outside the application, i.e. the user hid the window using the window manager controls, either by iconifying the window or by switching to another virtual desktop where the window isn't visible. The window will become hidden but not withdrawn. If the window was iconified, TQWidget::isMinimized() returns true.
 .PP
 See also TQShowEvent and Event Classes.
 .SH MEMBER FUNCTION DOCUMENTATION

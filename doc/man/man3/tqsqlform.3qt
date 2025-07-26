@@ -64,7 +64,7 @@ Inherits TQObject.
 .BI "virtual void \fBclear\fR ()"
 .br
 .ti -1c
-.BI "virtual void \fBclearValues\fR ( bool nullify = FALSE )"
+.BI "virtual void \fBclearValues\fR ( bool nullify = false )"
 .br
 .in -1c
 .SS "Protected Members"
@@ -162,8 +162,8 @@ Constructs a TQSqlForm with parent \fIparent\fR and called \fIname\fR.
 Destroys the object and frees any allocated resources.
 .SH "void TQSqlForm::clear ()\fC [virtual slot]\fR"
 Removes every widget, and the fields they're mapped to, from the form.
-.SH "void TQSqlForm::clearValues ( bool nullify = FALSE )\fC [virtual slot]\fR"
-Clears the values in all the widgets, and the fields they are mapped to, in the form. If \fInullify\fR is TRUE (the default is FALSE), each field is also set to NULL.
+.SH "void TQSqlForm::clearValues ( bool nullify = false )\fC [virtual slot]\fR"
+Clears the values in all the widgets, and the fields they are mapped to, in the form. If \fInullify\fR is true (the default is false), each field is also set to NULL.
 .SH "uint TQSqlForm::count () const"
 Returns the number of widgets in the form.
 .SH "TQWidget * TQSqlForm::fieldToWidget ( TQSqlField * field ) const"

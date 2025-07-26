@@ -412,7 +412,7 @@ Internal initialization required for TQColor. This function is called from the T
 .PP
 See also cleanup().
 .SH "bool TQColor::isValid () const"
-Returns FALSE if the color is invalid, i.e. it was constructed using the default constructor; otherwise returns TRUE.
+Returns false if the color is invalid, i.e. it was constructed using the default constructor; otherwise returns true.
 .PP
 Examples:
 .)l chart/element.cpp, chart/setdataform.cpp, and scribble/scribble.cpp.
@@ -454,11 +454,11 @@ The returned value is equal to the default pixmap depth.
 .PP
 See also TQPixmap::defaultDepth().
 .SH "bool TQColor::operator!= ( const TQColor & c ) const"
-Returns TRUE if this color has a different RGB value from \fIc\fR; otherwise returns FALSE.
+Returns true if this color has a different RGB value from \fIc\fR; otherwise returns false.
 .SH "TQColor & TQColor::operator= ( const TQColor & c )"
 Assigns a copy of the color \fIc\fR and returns a reference to this color.
 .SH "bool TQColor::operator== ( const TQColor & c ) const"
-Returns TRUE if this color has the same RGB value as \fIc\fR; otherwise returns FALSE.
+Returns true if this color has the same RGB value as \fIc\fR; otherwise returns false.
 .SH "uint TQColor::pixel () const"
 Returns the pixel value.
 .PP

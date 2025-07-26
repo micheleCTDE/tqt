@@ -22,7 +22,7 @@ Inherits TQDialog.
 .BI "\fBTQMessageBox\fR ( TQWidget * parent = 0, const char * name = 0 )"
 .br
 .ti -1c
-.BI "\fBTQMessageBox\fR ( const TQString & caption, const TQString & text, Icon icon, int button0, int button1, int button2, TQWidget * parent = 0, const char * name = 0, bool modal = TRUE, WFlags f = WStyle_DialogBorder )"
+.BI "\fBTQMessageBox\fR ( const TQString & caption, const TQString & text, Icon icon, int button0, int button1, int button2, TQWidget * parent = 0, const char * name = 0, bool modal = true, WFlags f = WStyle_DialogBorder )"
 .br
 .ti -1c
 .BI "\fB~TQMessageBox\fR ()"
@@ -443,7 +443,7 @@ Constructs a message box with no text and a button with the label" OK".
 If \fIparent\fR is 0, the message box becomes an application-global modal dialog box. If \fIparent\fR is a widget, the message box becomes modal relative to \fIparent\fR.
 .PP
 The \fIparent\fR and \fIname\fR arguments are passed to the TQDialog constructor.
-.SH "TQMessageBox::TQMessageBox ( const TQString & caption, const TQString & text, Icon icon, int button0, int button1, int button2, TQWidget * parent = 0, const char * name = 0, bool modal = TRUE, WFlags f = WStyle_DialogBorder )"
+.SH "TQMessageBox::TQMessageBox ( const TQString & caption, const TQString & text, Icon icon, int button0, int button1, int button2, TQWidget * parent = 0, const char * name = 0, bool modal = true, WFlags f = WStyle_DialogBorder )"
 Constructs a message box with a \fIcaption\fR, a \fItext\fR, an \fIicon\fR, and up to three buttons.
 .PP
 The \fIicon\fR must be one of the following:
@@ -510,7 +510,7 @@ Example:
 .PP
 If \fIparent\fR is 0, the message box becomes an application-global modal dialog box. If \fIparent\fR is a widget, the message box becomes modal relative to \fIparent\fR.
 .PP
-If \fImodal\fR is TRUE the message box is modal; otherwise it is modeless.
+If \fImodal\fR is true the message box is modal; otherwise it is modeless.
 .PP
 The \fIparent\fR, \fIname\fR, \fImodal\fR, and \fIf\fR arguments are passed to the TQDialog constructor.
 .PP

@@ -150,9 +150,9 @@ Deletes the event signalling, i.e. wait condition, object.
 .SH "bool TQWaitCondition::wait ( unsigned long time = ULONG_MAX )"
 Wait on the thread event object. The thread calling this will block until either of these conditions is met:
 .TP
-Another thread signals it using wakeOne() or wakeAll(). This function will return TRUE in this case.
+Another thread signals it using wakeOne() or wakeAll(). This function will return true in this case.
 .TP
-\fItime\fR milliseconds has elapsed. If \fItime\fR is ULONG_MAX (the default), then the wait will never timeout (the event must be signalled). This function will return FALSE if the wait timed out.
+\fItime\fR milliseconds has elapsed. If \fItime\fR is ULONG_MAX (the default), then the wait will never timeout (the event must be signalled). This function will return false if the wait timed out.
 .PP
 See also wakeOne() and wakeAll().
 .SH "bool TQWaitCondition::wait ( TQMutex * mutex, unsigned long time = ULONG_MAX )"
@@ -160,9 +160,9 @@ This is an overloaded member function, provided for convenience. It behaves esse
 .PP
 Release the locked \fImutex\fR and wait on the thread event object. The \fImutex\fR must be initially locked by the calling thread. If \fImutex\fR is not in a locked state, this function returns immediately. If \fImutex\fR is a recursive mutex, this function returns immediately. The \fImutex\fR will be unlocked, and the calling thread will block until either of these conditions is met:
 .TP
-Another thread signals it using wakeOne() or wakeAll(). This function will return TRUE in this case.
+Another thread signals it using wakeOne() or wakeAll(). This function will return true in this case.
 .TP
-\fItime\fR milliseconds has elapsed. If \fItime\fR is ULONG_MAX (the default), then the wait will never timeout (the event must be signalled). This function will return FALSE if the wait timed out.
+\fItime\fR milliseconds has elapsed. If \fItime\fR is ULONG_MAX (the default), then the wait will never timeout (the event must be signalled). This function will return false if the wait timed out.
 .PP
 The mutex will be returned to the same locked state. This function is provided to allow the atomic transition from the locked state to the wait state.
 .PP

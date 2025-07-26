@@ -91,9 +91,9 @@ Returns this buffer's byte array.
 .PP
 See also setBuffer().
 .SH "bool TQBuffer::setBuffer ( TQByteArray buf )"
-Replaces the buffer's contents with \fIbuf\fR and returns TRUE.
+Replaces the buffer's contents with \fIbuf\fR and returns true.
 .PP
-Does nothing (and returns FALSE) if isOpen() is TRUE.
+Does nothing (and returns false) if isOpen() is true.
 .PP
 Note that if you open the buffer in write mode (<a href="tqfile.html#open">IO_WriteOnly</a> or IO_ReadWrite) and write something into the buffer, \fIbuf\fR is also modified because TQByteArray is an explicitly shared class.
 .PP

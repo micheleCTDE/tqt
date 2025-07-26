@@ -38,7 +38,7 @@ The TQEvent class is the base class of all event classes. Event objects contain 
 .PP
 Qt's main event loop (TQApplication::exec()) fetches native window system events from the event queue, translates them into TQEvents and sends the translated events to TQObjects.
 .PP
-In general, events come from the underlying window system (spontaneous() returns TRUE) but it is also possible to manually send events using TQApplication::sendEvent() and TQApplication::postEvent() (spontaneous() returns FALSE).
+In general, events come from the underlying window system (spontaneous() returns true) but it is also possible to manually send events using TQApplication::sendEvent() and TQApplication::postEvent() (spontaneous() returns false).
 .PP
 TQObjects receive events by having their TQObject::event() function called. The function can be reimplemented in subclasses to customize event handling and add additional event types; TQWidget::event() is a notable example. By default, events are dispatched to event handlers like TQObject::timerEvent() and TQWidget::mouseMoveEvent(). TQObject::installEventFilter() allows an object to intercept events destined for another object.
 .PP
@@ -208,7 +208,7 @@ Contructs an event object of type \fItype\fR.
 .SH "TQEvent::~TQEvent ()\fC [virtual]\fR"
 Destroys the event. If it was posted, it will be removed from the list of events to be posted.
 .SH "bool TQEvent::spontaneous () const"
-Returns TRUE if the event originated outside the application, i.e. it is a system event; otherwise returns FALSE.
+Returns true if the event originated outside the application, i.e. it is a system event; otherwise returns false.
 .SH "Type TQEvent::type () const"
 Returns the event type.
 
