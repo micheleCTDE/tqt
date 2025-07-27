@@ -3076,7 +3076,7 @@ int TQApplication::exec()
 void TQApplication::exit( int retcode )
 {
 #ifdef TQT_THREAD_SUPPORT
-    TQThread* thread = tqApp->coreThread();
+    TQThread* thread = TQApplication::coreThread();
     if (thread) {
         if (thread->d) {
             if (thread->d->eventLoop) {
@@ -3139,7 +3139,7 @@ int TQApplication::loopLevel() const
 void TQApplication::wakeUpCoreThread()
 {
 #ifdef TQT_THREAD_SUPPORT
-    TQThread* thread = tqApp->coreThread();
+    TQThread* thread = TQApplication::coreThread();
     if (thread) {
         if (thread->d) {
             if (thread->d->eventLoop) {
