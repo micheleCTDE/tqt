@@ -91,7 +91,7 @@
     <name>ConnectionEditor</name>
     <message>
         <source>Signals (%1):</source>
-        <translation type="unfinished"></translation>
+        <translation>Сигналы (%1):</translation>
     </message>
     <message>
         <source>Connect/Disconnect signals and slots of &apos;%1&apos; and &apos;%2&apos;</source>
