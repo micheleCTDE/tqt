@@ -382,7 +382,7 @@ Constructs a QTextCodec, and gives it the highest precedence. The QTextCodec sho
 .PP
 Destroys the QTextCodec. Note that you should not delete codecs yourself: once created they become Qt's responsibility.
 .SH "bool QTextCodec::canEncode ( TQChar ch ) const\fC [virtual]\fR"
-Returns TRUE if the Unicode character \fIch\fR can be fully encoded with this codec; otherwise returns FALSE. The default implementation tests if the result of toUnicode(fromUnicode(ch)) is the original \fIch\fR. Subclasses may be able to improve the efficiency.
+Returns true if the Unicode character \fIch\fR can be fully encoded with this codec; otherwise returns false. The default implementation tests if the result of toUnicode(fromUnicode(ch)) is the original \fIch\fR. Subclasses may be able to improve the efficiency.
 .SH "bool QTextCodec::canEncode ( const TQString & s ) const\fC [virtual]\fR"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP

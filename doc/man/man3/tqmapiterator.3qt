@@ -103,7 +103,7 @@ Returns a const reference to the current item's data.
 .SH "const K & QMapIterator::key () const"
 Returns a const reference to the current item's key.
 .SH "bool QMapIterator::operator!= ( const QMapIterator<K, T> & it ) const"
-Compares the iterator to the \fIit\fR iterator and returns FALSE if they point to the same item; otherwise returns TRUE.
+Compares the iterator to the \fIit\fR iterator and returns false if they point to the same item; otherwise returns true.
 .SH "T & QMapIterator::operator* ()"
 Dereference operator. Returns a reference to the current item's data. The same as data().
 .SH "const T & QMapIterator::operator* () const"
@@ -123,8 +123,8 @@ This is an overloaded member function, provided for convenience. It behaves esse
 .PP
 Postfix -- makes the previous item current and returns an iterator pointing to the new current item. The iterator cannot check whether it reached the beginning of the map. Decrementing the iterator returned by begin() causes undefined results.
 .SH "bool QMapIterator::operator== ( const QMapIterator<K, T> & it ) const"
-Compares the iterator to the \fIit\fR iterator and returns TRUE if
-they point to the same item; otherwise returns FALSE.
+Compares the iterator to the \fIit\fR iterator and returns true if
+they point to the same item; otherwise returns false.
 
 .SH "SEE ALSO"
 .BR http://doc.trolltech.com/qmapiterator.html

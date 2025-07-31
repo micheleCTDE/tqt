@@ -29,7 +29,7 @@ QFont \- Font used for drawing text
 .BI "\fBQFont\fR ()"
 .br
 .ti -1c
-.BI "\fBQFont\fR ( const TQString & family, int pointSize = 12, int weight = Normal, bool italic = FALSE )"
+.BI "\fBQFont\fR ( const TQString & family, int pointSize = 12, int weight = Normal, bool italic = false )"
 .br
 .ti -1c
 .BI "\fBQFont\fR ( const QFont & font )"
@@ -164,7 +164,7 @@ QFont \- Font used for drawing text
 .BI "bool \fBfromString\fR ( const TQString & descrip )"
 .br
 .ti -1c
-.BI "void \fBqwsRenderToDisk\fR ( bool all = TRUE )"
+.BI "void \fBqwsRenderToDisk\fR ( bool all = true )"
 .br
 .ti -1c
 .BI "enum \fBScript\fR { Latin, Greek, Cyrillic, Armenian, Georgian, Runic, Ogham, SpacingModifiers, CombiningMarks, Hebrew, Arabic, Syriac, Thaana, Devanagari, Bengali, Gurmukhi, Gujarati, Oriya, Tamil, Telugu, Kannada, Malayalam, Sinhala, Thai, Lao, Tibetan, Myanmar, Khmer, Han, Hiragana, Katakana, Hangul, Bopomofo, Yi, Ethiopic, Cherokee, CanadianAboriginal, Mongolian, CurrencySymbols, LetterlikeSymbols, NumberForms, MathematicalOperators, TechnicalSymbols, GeometricSymbols, MiscellaneousSymbols, EnclosedAndSquare, Braille, Unicode, Tagalog, Hanunoo, Buhid, Tagbanwa, KatakanaHalfWidth, Limbu, TaiLe }"
@@ -230,7 +230,7 @@ QFont \- Font used for drawing text
 .SH DESCRIPTION
 The QFont class specifies a font used for drawing text.
 .PP
-When you create a QFont object you specify various attributes that you want the font to have. TQt will use the font with the specified attributes, or if no matching font exists, TQt will use the closest matching installed font. The attributes of the font that is actually used are retrievable from a QFontInfo object. If the window system provides an exact match exactMatch() returns TRUE. Use QFontMetrics to get measurements, e.g. the pixel length of a string using QFontMetrics::width().
+When you create a QFont object you specify various attributes that you want the font to have. TQt will use the font with the specified attributes, or if no matching font exists, TQt will use the closest matching installed font. The attributes of the font that is actually used are retrievable from a QFontInfo object. If the window system provides an exact match exactMatch() returns true. Use QFontMetrics to get measurements, e.g. the pixel length of a string using QFontMetrics::width().
 .PP
 Use QApplication::setFont() to set the application's default font.
 .PP
@@ -548,7 +548,7 @@ This enum contains the predefined font weights:
 Constructs a font object that uses the application's default font.
 .PP
 See also QApplication::setFont() and QApplication::font().
-.SH "QFont::QFont ( const TQString & family, int pointSize = 12, int weight = Normal, bool italic = FALSE )"
+.SH "QFont::QFont ( const TQString & family, int pointSize = 12, int weight = Normal, bool italic = false )"
 Constructs a font object with the specified \fIfamily\fR, \fIpointSize\fR, \fIweight\fR and \fIitalic\fR settings.
 .PP
 If \fIpointSize\fR is <= 0 it is set to 1.
@@ -561,7 +561,7 @@ Constructs a font that is a copy of \fIfont\fR.
 .SH "QFont::~QFont ()"
 Destroys the font object and frees all allocated resources.
 .SH "bool QFont::bold () const"
-Returns TRUE if weight() is a value greater than QFont::Normal; otherwise returns FALSE.
+Returns true if weight() is a value greater than QFont::Normal; otherwise returns false.
 .PP
 See also weight(), setBold(), and QFontInfo::bold().
 .PP
@@ -581,9 +581,9 @@ See also StyleHint, styleHint(), and setStyleHint().
 .PP
 Please use QApplication::font() instead.
 .SH "bool QFont::dirty () const\fC [protected]\fR"
-Returns TRUE if the font attributes have been changed and the font has to be (re)loaded; otherwise returns FALSE.
+Returns true if the font attributes have been changed and the font has to be (re)loaded; otherwise returns false.
 .SH "bool QFont::exactMatch () const"
-Returns TRUE if a window system font exactly matching the settings of this font is available.
+Returns true if a window system font exactly matching the settings of this font is available.
 .PP
 See also QFontInfo.
 .SH "TQString QFont::family () const"
@@ -594,7 +594,7 @@ See also setFamily(), substitutes(), and substitute().
 Examples:
 .)l chart/optionsform.cpp and fonts/simple-qfont-demo/viewer.cpp.
 .SH "bool QFont::fixedPitch () const"
-Returns TRUE if fixed pitch has been set; otherwise returns FALSE.
+Returns true if fixed pitch has been set; otherwise returns false.
 .PP
 See also setFixedPitch() and QFontInfo::fixedPitch().
 .SH "bool QFont::fromString ( const TQString & descrip )"
@@ -616,11 +616,11 @@ See also insertSubstitution(), removeSubstitution(), substitutions(), and substi
 .PP
 Example: fonts/simple-qfont-demo/viewer.cpp.
 .SH "bool QFont::isCopyOf ( const QFont & f ) const"
-Returns TRUE if this font and \fIf\fR are copies of each other, i.e. one of them was created as a copy of the other and neither has been modified since. This is much stricter than equality.
+Returns true if this font and \fIf\fR are copies of each other, i.e. one of them was created as a copy of the other and neither has been modified since. This is much stricter than equality.
 .PP
 See also operator=() and operator==().
 .SH "bool QFont::italic () const"
-Returns TRUE if italic has been set; otherwise returns FALSE.
+Returns true if italic has been set; otherwise returns false.
 .PP
 See also setItalic().
 .PP
@@ -644,7 +644,7 @@ It is theoretically possible that there really isn't a lastResortFont() in which
 .PP
 See also lastResortFamily() and rawName().
 .SH "bool QFont::operator!= ( const QFont & f ) const"
-Returns TRUE if this font is different from \fIf\fR; otherwise returns FALSE.
+Returns true if this font is different from \fIf\fR; otherwise returns false.
 .PP
 Two QFonts are considered to be different if their font attributes are different. If rawMode() is enabled for both fonts, only the family fields are compared.
 .PP
@@ -652,13 +652,13 @@ See also operator==().
 .SH "QFont & QFont::operator= ( const QFont & font )"
 Assigns \fIfont\fR to this font and returns a reference to it.
 .SH "bool QFont::operator== ( const QFont & f ) const"
-Returns TRUE if this font is equal to \fIf\fR; otherwise returns FALSE.
+Returns true if this font is equal to \fIf\fR; otherwise returns false.
 .PP
 Two QFonts are considered equal if their font attributes are equal. If rawMode() is enabled for both fonts, only the family fields are compared.
 .PP
 See also operator!=() and isCopyOf().
 .SH "bool QFont::overline () const"
-Returns TRUE if overline has been set; otherwise returns FALSE.
+Returns true if overline has been set; otherwise returns false.
 .PP
 See also setOverline().
 .SH "int QFont::pixelSize () const"
@@ -676,14 +676,14 @@ Examples:
 Returns the point size of the font. Returns -1 if the font size was specified in pixels.
 .PP
 See also pointSize(), setPointSizeFloat(), pixelSize(), QFontInfo::pointSize(), and QFontInfo::pixelSize().
-.SH "void QFont::qwsRenderToDisk ( bool all = TRUE )"
-Saves the glyphs in the font that have previously been accessed as a QPF file. If \fIall\fR is TRUE (the default), then before saving, all glyphs are marked as used.
+.SH "void QFont::qwsRenderToDisk ( bool all = true )"
+Saves the glyphs in the font that have previously been accessed as a QPF file. If \fIall\fR is true (the default), then before saving, all glyphs are marked as used.
 .PP
-If the font is large and you are sure that only a subset of characters will ever be required on the target device, passing FALSE for the \fIall\fR parameter can save a significant amount of disk space.
+If the font is large and you are sure that only a subset of characters will ever be required on the target device, passing false for the \fIall\fR parameter can save a significant amount of disk space.
 .PP
 Note that this function is only applicable on Qt/Embedded.
 .SH "bool QFont::rawMode () const"
-Returns TRUE if raw mode is used for font name matching; otherwise returns FALSE.
+Returns true if raw mode is used for font name matching; otherwise returns false.
 .PP
 See also setRawMode() and rawName().
 .SH "TQString QFont::rawName () const"
@@ -722,18 +722,18 @@ The \fIfamily\fR name may optionally also include a foundry name, e.g. "Helvetic
 .PP
 See also family(), setStyleHint(), and QFontInfo.
 .SH "void QFont::setFixedPitch ( bool enable )"
-If \fIenable\fR is TRUE, sets fixed pitch on; otherwise sets fixed pitch off.
+If \fIenable\fR is true, sets fixed pitch on; otherwise sets fixed pitch off.
 .PP
 See also fixedPitch() and QFontInfo.
 .SH "void QFont::setItalic ( bool enable )"
-If \fIenable\fR is TRUE, italic is set on; otherwise italic is set off.
+If \fIenable\fR is true, italic is set on; otherwise italic is set off.
 .PP
 See also italic() and QFontInfo.
 .PP
 Examples:
 .)l fileiconview/qfileiconview.cpp, fonts/simple-qfont-demo/viewer.cpp, and themes/metal.cpp.
 .SH "void QFont::setOverline ( bool enable )"
-If \fIenable\fR is TRUE, sets overline on; otherwise sets overline off.
+If \fIenable\fR is true, sets overline on; otherwise sets overline off.
 .PP
 See also overline() and QFontInfo.
 .SH "void QFont::setPixelSize ( int pixelSize )"
@@ -759,7 +759,7 @@ Sets the point size to \fIpointSize\fR. The point size must be greater than zero
 .PP
 See also pointSizeFloat(), setPointSize(), and setPixelSize().
 .SH "void QFont::setRawMode ( bool enable )"
-If \fIenable\fR is TRUE, turns raw mode on; otherwise turns raw mode off. This function only has an effect under X11.
+If \fIenable\fR is true, turns raw mode on; otherwise turns raw mode off. This function only has an effect under X11.
 .PP
 If raw mode is enabled, TQt will search for an X font with a complete font name matching the family name, ignoring all other values set for the QFont. If the font name matches several fonts, TQt will use the first font returned by X. QFontInfo \fIcannot\fR be used to fetch information about a QFont using raw mode (it will return the values set in the QFont for all parameters, including the family name).
 .PP
@@ -787,7 +787,7 @@ NOTE: QFont cannot stretch XLFD fonts. When loading XLFD fonts on X11, the stret
 .PP
 See also stretch() and QFont::StyleStrategy.
 .SH "void QFont::setStrikeOut ( bool enable )"
-If \fIenable\fR is TRUE, sets strikeout on; otherwise sets strikeout off.
+If \fIenable\fR is true, sets strikeout on; otherwise sets strikeout off.
 .PP
 See also strikeOut() and QFontInfo.
 .SH "void QFont::setStyleHint ( StyleHint hint, StyleStrategy strategy = PreferDefault )"
@@ -806,7 +806,7 @@ Sets the style strategy for the font to \fIs\fR.
 .PP
 See also QFont::StyleStrategy.
 .SH "void QFont::setUnderline ( bool enable )"
-If \fIenable\fR is TRUE, sets underline on; otherwise sets underline off.
+If \fIenable\fR is true, sets underline on; otherwise sets underline off.
 .PP
 See also underline() and QFontInfo.
 .PP
@@ -823,7 +823,7 @@ Returns the stretch factor for the font.
 .PP
 See also setStretch().
 .SH "bool QFont::strikeOut () const"
-Returns TRUE if strikeout has been set; otherwise returns FALSE.
+Returns true if strikeout has been set; otherwise returns false.
 .PP
 See also setStrikeOut().
 .SH "StyleHint QFont::styleHint () const"
@@ -863,7 +863,7 @@ Returns a description of the font. The description is a comma-separated list of 
 .PP
 See also fromString() and operator<<().
 .SH "bool QFont::underline () const"
-Returns TRUE if underline has been set; otherwise returns FALSE.
+Returns true if underline has been set; otherwise returns false.
 .PP
 See also setUnderline().
 .SH "int QFont::weight () const"

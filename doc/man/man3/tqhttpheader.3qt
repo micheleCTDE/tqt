@@ -124,19 +124,19 @@ Returns the value of the special HTTP header field \fCcontent-type\fR.
 .PP
 See also setContentType() and hasContentType().
 .SH "bool QHttpHeader::hasContentLength () const"
-Returns TRUE if the header has an entry for the special HTTP header field \fCcontent-length\fR; otherwise returns FALSE.
+Returns true if the header has an entry for the special HTTP header field \fCcontent-length\fR; otherwise returns false.
 .PP
 See also contentLength() and setContentLength().
 .SH "bool QHttpHeader::hasContentType () const"
-Returns TRUE if the header has an entry for the the special HTTP header field \fCcontent-type\fR; otherwise returns FALSE.
+Returns true if the header has an entry for the the special HTTP header field \fCcontent-type\fR; otherwise returns false.
 .PP
 See also contentType() and setContentType().
 .SH "bool QHttpHeader::hasKey ( const TQString & key ) const"
-Returns TRUE if the HTTP header has an entry with the given \fIkey\fR; otherwise returns FALSE.
+Returns true if the HTTP header has an entry with the given \fIkey\fR; otherwise returns false.
 .PP
 See also value(), setValue(), and keys().
 .SH "bool QHttpHeader::isValid () const"
-Returns TRUE if the HTTP header is valid; otherwise returns FALSE.
+Returns true if the HTTP header is valid; otherwise returns false.
 .PP
 A QHttpHeader is invalid if it was created by parsing a malformed string.
 .SH "QStringList QHttpHeader::keys () const"

@@ -61,13 +61,13 @@ Constructs a default text drag object. \fIdragSource\fR must be the drag source;
 .SH "QTextDrag::~QTextDrag ()"
 Destroys the text drag object and frees up all allocated resources.
 .SH "bool QTextDrag::canDecode ( const QMimeSource * e )\fC [static]\fR"
-Returns TRUE if the information in \fIe\fR can be decoded into a TQString; otherwise returns FALSE.
+Returns true if the information in \fIe\fR can be decoded into a TQString; otherwise returns false.
 .PP
 See also decode().
 .PP
 Example: iconview/simple_dd/main.cpp.
 .SH "bool QTextDrag::decode ( const QMimeSource * e, TQString & str )\fC [static]\fR"
-Attempts to decode the dropped information in \fIe\fR into \fIstr\fR. Returns TRUE if successful; otherwise returns FALSE.
+Attempts to decode the dropped information in \fIe\fR into \fIstr\fR. Returns true if successful; otherwise returns false.
 .PP
 See also canDecode().
 .PP
@@ -75,7 +75,7 @@ Example: iconview/simple_dd/main.cpp.
 .SH "bool QTextDrag::decode ( const QMimeSource * e, TQString & str, QCString & subtype )\fC [static]\fR"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
-Attempts to decode the dropped information in \fIe\fR into \fIstr\fR. Returns TRUE if successful; otherwise returns FALSE. If \fIsubtype\fR is null, any text subtype is accepted; otherwise only the specified \fIsubtype\fR is accepted.
+Attempts to decode the dropped information in \fIe\fR into \fIstr\fR. Returns true if successful; otherwise returns false. If \fIsubtype\fR is null, any text subtype is accepted; otherwise only the specified \fIsubtype\fR is accepted.
 .PP
 See also canDecode().
 .SH "void QTextDrag::setSubtype ( const QCString & st )\fC [virtual]\fR"

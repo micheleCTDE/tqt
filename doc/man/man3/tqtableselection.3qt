@@ -69,7 +69,7 @@ The selection is a rectangular set of cells in a QTable. One of the rectangle's 
 .PP
 There are various access functions to find out about the area: anchorRow() and anchorCol() return the anchor's position; leftCol(), rightCol(), topRow() and bottomRow() return the rectangle's four edges. All four are part of the selection.
 .PP
-A newly created QTableSelection is inactive -- isActive() returns FALSE. You must use init() and expandTo() to activate it.
+A newly created QTableSelection is inactive -- isActive() returns false. You must use init() and expandTo() to activate it.
 .PP
 See also QTable, QTable::addSelection(), QTable::selection(), QTable::selectCells(), QTable::selectRow(), QTable::selectColumn(), and Advanced Widgets.
 .SH MEMBER FUNCTION DOCUMENTATION
@@ -120,9 +120,9 @@ Returns the number of rows in the selection.
 .PP
 See also numCols().
 .SH "bool QTableSelection::operator!= ( const QTableSelection & s ) const"
-Returns TRUE if \fIs\fR does not include the same cells as the selection; otherwise returns FALSE.
+Returns true if \fIs\fR does not include the same cells as the selection; otherwise returns false.
 .SH "bool QTableSelection::operator== ( const QTableSelection & s ) const"
-Returns TRUE if \fIs\fR includes the same cells as the selection; otherwise returns FALSE.
+Returns true if \fIs\fR includes the same cells as the selection; otherwise returns false.
 .SH "int QTableSelection::rightCol () const"
 Returns the right column of the selection.
 .PP

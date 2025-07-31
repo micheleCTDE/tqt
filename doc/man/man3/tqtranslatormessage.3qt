@@ -50,7 +50,7 @@ QTranslatorMessage \- Translator message and its properties
 .BI "enum \fBPrefix\fR { NoPrefix, Hash, HashContext, HashContextSourceText, HashContextSourceTextComment }"
 .br
 .ti -1c
-.BI "void \fBwrite\fR ( QDataStream & stream, bool strip = FALSE, Prefix prefix = HashContextSourceTextComment ) const"
+.BI "void \fBwrite\fR ( QDataStream & stream, bool strip = false, Prefix prefix = HashContextSourceTextComment ) const"
 .br
 .ti -1c
 .BI "Prefix \fBcommonPrefix\fR ( const QTranslatorMessage & m ) const"
@@ -129,19 +129,19 @@ Returns the hash value used internally to represent the lookup key. This value i
 .PP
 The hashing function is unspecified, but it will remain unchanged in future versions of Qt.
 .SH "bool QTranslatorMessage::operator!= ( const QTranslatorMessage & m ) const"
-Returns TRUE if the extended key of this object is different from that of \fIm\fR; otherwise returns FALSE.
+Returns true if the extended key of this object is different from that of \fIm\fR; otherwise returns false.
 .SH "bool QTranslatorMessage::operator< ( const QTranslatorMessage & m ) const"
-Returns TRUE if the extended key of this object is lexicographically before than that of \fIm\fR; otherwise returns FALSE.
+Returns true if the extended key of this object is lexicographically before than that of \fIm\fR; otherwise returns false.
 .SH "bool QTranslatorMessage::operator<= ( const QTranslatorMessage & m ) const"
-Returns TRUE if the extended key of this object is lexicographically before that of \fIm\fR or if they are equal; otherwise returns FALSE.
+Returns true if the extended key of this object is lexicographically before that of \fIm\fR or if they are equal; otherwise returns false.
 .SH "QTranslatorMessage & QTranslatorMessage::operator= ( const QTranslatorMessage & m )"
 Assigns message \fIm\fR to this translator message and returns a reference to this translator message.
 .SH "bool QTranslatorMessage::operator== ( const QTranslatorMessage & m ) const"
-Returns TRUE if the extended key of this object is equal to that of \fIm\fR; otherwise returns FALSE.
+Returns true if the extended key of this object is equal to that of \fIm\fR; otherwise returns false.
 .SH "bool QTranslatorMessage::operator> ( const QTranslatorMessage & m ) const"
-Returns TRUE if the extended key of this object is lexicographically after that of \fIm\fR; otherwise returns FALSE.
+Returns true if the extended key of this object is lexicographically after that of \fIm\fR; otherwise returns false.
 .SH "bool QTranslatorMessage::operator>= ( const QTranslatorMessage & m ) const"
-Returns TRUE if the extended key of this object is lexicographically after that of \fIm\fR or if they are equal; otherwise returns FALSE.
+Returns true if the extended key of this object is lexicographically after that of \fIm\fR or if they are equal; otherwise returns false.
 .SH "void QTranslatorMessage::setTranslation ( const TQString & translation )"
 Sets the translation of the source text to \fItranslation\fR.
 .PP
@@ -154,8 +154,8 @@ Returns the source text of this message (e.g. "&Save").
 Returns the translation of the source text (e.g., "&Sauvegarder").
 .PP
 See also setTranslation().
-.SH "void QTranslatorMessage::write ( QDataStream & stream, bool strip = FALSE, Prefix prefix = HashContextSourceTextComment ) const"
-Writes this translator message to the \fIstream\fR. If \fIstrip\fR is FALSE (the default), all the information in the message is written. If \fIstrip\fR is TRUE, only the part of the extended key specified by \fIprefix\fR is written with the translation (HashContextSourceTextComment by default).
+.SH "void QTranslatorMessage::write ( QDataStream & stream, bool strip = false, Prefix prefix = HashContextSourceTextComment ) const"
+Writes this translator message to the \fIstream\fR. If \fIstrip\fR is false (the default), all the information in the message is written. If \fIstrip\fR is true, only the part of the extended key specified by \fIprefix\fR is written with the translation (HashContextSourceTextComment by default).
 .PP
 See also commonPrefix().
 

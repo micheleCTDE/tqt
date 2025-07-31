@@ -68,7 +68,7 @@ Takes a QNPInstance \fIin\fR, MIME type \fImt\fR, a pointer to an _NPStream \fIs
 .SH "QNPStream::~QNPStream ()"
 Destroys the stream.
 .SH "bool QNPStream::complete () const"
-Returns TRUE if the stream has received all the data from the source; otherwise returns FALSE.
+Returns true if the stream has received all the data from the source; otherwise returns false.
 .SH "uint QNPStream::end () const"
 Returns the length of the stream in bytes. The function might return 0 for streams of unknown length.
 .SH "QNPInstance * QNPStream::instance ()"
@@ -76,11 +76,11 @@ Returns the QNPInstance for which this stream was created.
 .SH "uint QNPStream::lastModified () const"
 Returns the time when the source of the stream was last modified.
 .SH "bool QNPStream::okay () const"
-Returns TRUE if no errors have occurred on the stream; otherwise returns FALSE.
+Returns true if no errors have occurred on the stream; otherwise returns false.
 .SH "void QNPStream::requestRead ( int offset, uint length )"
 Requests the section of the stream, of \fIlength\fR bytes from \fIoffset\fR, be sent to the QNPInstance::write() function of the instance() of this stream.
 .SH "bool QNPStream::seekable () const"
-Returns TRUE if the stream is seekable; otherwise returns FALSE.
+Returns true if the stream is seekable; otherwise returns false.
 .SH "const char * QNPStream::type () const"
 Returns the MIME type of the stream.
 .SH "const char * QNPStream::url () const"

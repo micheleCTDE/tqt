@@ -23,10 +23,10 @@ QSizePolicy \- Layout attribute describing horizontal and vertical resizing poli
 .BI "\fBQSizePolicy\fR ()"
 .br
 .ti -1c
-.BI "\fBQSizePolicy\fR ( SizeType hor, SizeType ver, bool hfw = FALSE )"
+.BI "\fBQSizePolicy\fR ( SizeType hor, SizeType ver, bool hfw = false )"
 .br
 .ti -1c
-.BI "\fBQSizePolicy\fR ( SizeType hor, SizeType ver, uchar horStretch, uchar verStretch, bool hfw = FALSE )"
+.BI "\fBQSizePolicy\fR ( SizeType hor, SizeType ver, uchar horStretch, uchar verStretch, bool hfw = false )"
 .br
 .ti -1c
 .BI "SizeType \fBhorData\fR () const"
@@ -127,18 +127,18 @@ The per-dimension sizing types used when constructing a QSizePolicy are:
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "QSizePolicy::QSizePolicy ()"
 Constructs a minimally initialized QSizePolicy.
-.SH "QSizePolicy::QSizePolicy ( SizeType hor, SizeType ver, bool hfw = FALSE )"
+.SH "QSizePolicy::QSizePolicy ( SizeType hor, SizeType ver, bool hfw = false )"
 This is the constructor normally used to return a value in the overridden TQWidget::sizePolicy() function of a TQWidget subclass.
 .PP
 It constructs a QSizePolicy with independent horizontal and vertical sizing types, \fIhor\fR and \fIver\fR respectively. These sizing types affect how the widget is treated by the layout engine.
 .PP
-If \fIhfw\fR is TRUE, the preferred height of the widget is dependent on the width of the widget (for example, a QLabel with line wrapping).
+If \fIhfw\fR is true, the preferred height of the widget is dependent on the width of the widget (for example, a QLabel with line wrapping).
 .PP
 See also horData(), verData(), and hasHeightForWidth().
-.SH "QSizePolicy::QSizePolicy ( SizeType hor, SizeType ver, uchar horStretch, uchar verStretch, bool hfw = FALSE )"
+.SH "QSizePolicy::QSizePolicy ( SizeType hor, SizeType ver, uchar horStretch, uchar verStretch, bool hfw = false )"
 Constructs a QSizePolicy with independent horizontal and vertical sizing types \fIhor\fR and \fIver\fR, and stretch factors \fIhorStretch\fR and \fIverStretch\fR.
 .PP
-If \fIhfw\fR is TRUE, the preferred height of the widget is dependent on the width of the widget.
+If \fIhfw\fR is true, the preferred height of the widget is dependent on the width of the widget.
 .PP
 See also horStretch() and verStretch().
 .SH "ExpandData QSizePolicy::expanding () const"
@@ -146,7 +146,7 @@ Returns whether this layout can make use of more space than sizeHint(). A value 
 .PP
 See also mayShrinkHorizontally(), mayGrowHorizontally(), mayShrinkVertically(), and mayGrowVertically().
 .SH "bool QSizePolicy::hasHeightForWidth () const"
-Returns TRUE if the widget's preferred height depends on its width; otherwise returns FALSE.
+Returns true if the widget's preferred height depends on its width; otherwise returns false.
 .PP
 See also setHeightForWidth().
 .SH "SizeType QSizePolicy::horData () const"
@@ -158,27 +158,27 @@ Returns the horizontal stretch factor of the size policy.
 .PP
 See also setHorStretch() and verStretch().
 .SH "bool QSizePolicy::mayGrowHorizontally () const"
-Returns TRUE if the widget can sensibly be wider than its sizeHint(); otherwise returns FALSE.
+Returns true if the widget can sensibly be wider than its sizeHint(); otherwise returns false.
 .PP
 See also mayGrowVertically() and mayShrinkHorizontally().
 .SH "bool QSizePolicy::mayGrowVertically () const"
-Returns TRUE if the widget can sensibly be taller than its sizeHint(); otherwise returns FALSE.
+Returns true if the widget can sensibly be taller than its sizeHint(); otherwise returns false.
 .PP
 See also mayGrowHorizontally() and mayShrinkVertically().
 .SH "bool QSizePolicy::mayShrinkHorizontally () const"
-Returns TRUE if the widget can sensibly be narrower than its sizeHint(); otherwise returns FALSE.
+Returns true if the widget can sensibly be narrower than its sizeHint(); otherwise returns false.
 .PP
 See also mayShrinkVertically() and mayGrowHorizontally().
 .SH "bool QSizePolicy::mayShrinkVertically () const"
-Returns TRUE if the widget can sensibly be shorter than its sizeHint(); otherwise returns FALSE.
+Returns true if the widget can sensibly be shorter than its sizeHint(); otherwise returns false.
 .PP
 See also mayShrinkHorizontally() and mayGrowVertically().
 .SH "bool QSizePolicy::operator!= ( const QSizePolicy & s ) const"
-Returns TRUE if this policy is different from \fIs\fR; otherwise returns FALSE.
+Returns true if this policy is different from \fIs\fR; otherwise returns false.
 .PP
 See also operator==().
 .SH "bool QSizePolicy::operator== ( const QSizePolicy & s ) const"
-Returns TRUE if this policy is equal to \fIs\fR; otherwise returns FALSE.
+Returns true if this policy is equal to \fIs\fR; otherwise returns false.
 .PP
 See also operator!=().
 .SH "void QSizePolicy::setHeightForWidth ( bool b )"

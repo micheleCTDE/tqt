@@ -39,19 +39,19 @@ See also the Introduction to SAX2.
 See also QXmlDeclHandler, QXmlContentHandler, QXmlEntityResolver, QXmlErrorHandler, QXmlLexicalHandler, and XML.
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "TQString QXmlDTDHandler::errorString ()\fC [pure virtual]\fR"
-The reader calls this function to get an error string if any of the handler functions returns FALSE.
+The reader calls this function to get an error string if any of the handler functions returns false.
 .SH "bool QXmlDTDHandler::notationDecl ( const TQString & name, const TQString & publicId, const TQString & systemId )\fC [pure virtual]\fR"
 The reader calls this function when it has parsed a notation declaration.
 .PP
 The argument \fIname\fR is the notation name, \fIpublicId\fR is the notation's public identifier and \fIsystemId\fR is the notation's system identifier.
 .PP
-If this function returns FALSE the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
+If this function returns false the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
 .SH "bool QXmlDTDHandler::unparsedEntityDecl ( const TQString & name, const TQString & publicId, const TQString & systemId, const TQString & notationName )\fC [pure virtual]\fR"
 The reader calls this function when it finds an unparsed entity declaration.
 .PP
 The argument \fIname\fR is the unparsed entity's name, \fIpublicId\fR is the entity's public identifier, \fIsystemId\fR is the entity's system identifier and \fInotationName\fR is the name of the associated notation.
 .PP
-If this function returns FALSE the reader stops parsing and
+If this function returns false the reader stops parsing and
 reports an error. The reader uses the function errorString() to
 get the error message.
 

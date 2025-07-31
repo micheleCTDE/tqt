@@ -286,11 +286,11 @@ Returns whether this layout can make use of more space than sizeHint(). A value 
 .PP
 Reimplemented from QLayout.
 .SH "bool QGridLayout::findWidget ( TQWidget * w, int * row, int * col )\fC [protected]\fR"
-Searches for widget \fIw\fR in this layout (not including child layouts). If \fIw\fR is found, it sets \fC<em>row</em>\fR and \fC<em>col</em>\fR to the row and column and returns TRUE; otherwise returns FALSE.
+Searches for widget \fIw\fR in this layout (not including child layouts). If \fIw\fR is found, it sets \fC<em>row</em>\fR and \fC<em>col</em>\fR to the row and column and returns true; otherwise returns false.
 .PP
 Note: if a widget spans multiple rows/columns, the top-left cell is returned.
 .SH "bool QGridLayout::hasHeightForWidth () const\fC [virtual]\fR"
-Returns TRUE if this layout's preferred height depends on its width; otherwise returns FALSE.
+Returns true if this layout's preferred height depends on its width; otherwise returns false.
 .PP
 Reimplemented from QLayoutItem.
 .SH "int QGridLayout::heightForWidth ( int w ) const\fC [virtual]\fR"

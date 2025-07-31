@@ -208,11 +208,11 @@ The HANDLE type varies with platform; see ntqpaintdevice.h and ntqwindowdefs.h f
 .PP
 See also x11Display().
 .SH "bool QPaintDevice::isExtDev () const"
-Returns TRUE if the device is an external paint device; otherwise returns FALSE.
+Returns true if the device is an external paint device; otherwise returns false.
 .PP
 External paint devices cannot be bitBlt()'ed from. QPicture and QPrinter are external paint devices.
 .SH "bool QPaintDevice::paintingActive () const"
-Returns TRUE if the device is being painted, i.e. someone has called QPainter::begin() but not yet called QPainter::end() for this device; otherwise returns FALSE.
+Returns true if the device is being painted, i.e. someone has called QPainter::begin() but not yet called QPainter::end() for this device; otherwise returns false.
 .PP
 See also QPainter::isActive().
 .SH "int QPaintDevice::x11AppCells ()\fC [static]\fR"
@@ -246,11 +246,11 @@ Returns the default colormap for screen \fIscreen\fR of the X display global to 
 .PP
 See also x11Cells().
 .SH "bool QPaintDevice::x11AppDefaultVisual ()\fC [static]\fR"
-Returns TRUE if the Visual used is the default for the default screen of the X display global to the application (X11 only); otherwise returns FALSE. Using this function is not portable.
+Returns true if the Visual used is the default for the default screen of the X display global to the application (X11 only); otherwise returns false. Using this function is not portable.
 .SH "bool QPaintDevice::x11AppDefaultVisual ( int screen )\fC [static]\fR"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
-Returns TRUE if the Visual used is the default for screen \fIscreen\fR of the X display global to the application (X11 only); otherwise returns FALSE. Using this function is not portable.
+Returns true if the Visual used is the default for screen \fIscreen\fR of the X display global to the application (X11 only); otherwise returns false. Using this function is not portable.
 .SH "int QPaintDevice::x11AppDepth ( int screen )\fC [static]\fR"
 Returns the depth for screen \fIscreen\fR of the X display global to the application (X11 only). Using this function is not portable.
 .PP
@@ -345,7 +345,7 @@ Copies a block of pixels from \fIsrc\fR to \fIdst\fR, perhaps merging each pixel
 .PP
 The most common values for \fIrop\fR are CopyROP and XorROP; the TQt::RasterOp documentation defines all the possible values.
 .PP
-If \fIignoreMask\fR is FALSE (the default) and \fIsrc\fR is a masked QPixmap, the entire blit is masked by \fIsrc\fR->mask().
+If \fIignoreMask\fR is false (the default) and \fIsrc\fR is a masked QPixmap, the entire blit is masked by \fIsrc\fR->mask().
 .PP
 If \fIsrc\fR, \fIdst\fR, \fIsw\fR or \fIsh\fR is 0, bitBlt() does nothing. If \fIsw\fR or \fIsh\fR is negative bitBlt() copies starting at \fIsx\fR (and respectively, \fIsy\fR) and ending at the right end (respectively, bottom) of \fIsrc\fR.
 .PP

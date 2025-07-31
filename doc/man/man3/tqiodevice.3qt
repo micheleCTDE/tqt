@@ -211,13 +211,13 @@ Buffering. Some devices are accessed in raw mode, whereas others are buffered. B
 Synchronicity. Synchronous devices work immediately (for example, files). When you read from a file, the file delivers its data straight away. Other kinds of device, such as a socket connected to a HTTP server, may not deliver the data until seconds after you ask to read it. isSynchronous() and isAsynchronous() tell the user how this device operates.
 .IP
 .TP
-CR/LF translation. For simplicity, applications often like to see just a single CR/LF style, and TQIODevice subclasses can provide this. isTranslated() returns TRUE if this object translates CR/LF to just LF. (This can often be set by the application in the call to open().)
+CR/LF translation. For simplicity, applications often like to see just a single CR/LF style, and TQIODevice subclasses can provide this. isTranslated() returns true if this object translates CR/LF to just LF. (This can often be set by the application in the call to open().)
 .IP
 .TP
 Permissions. Some files cannot be written. For example, isReadable(), isWritable() and isReadWrite() tell the application whether it can read from and write to a given device. (This can often be set by the application in the call to open().)
 .IP
 .TP
-Finally, isOpen() returns TRUE if the device is open, i.e. after an open() call.
+Finally, isOpen() returns true if the device is open, i.e. after an open() call.
 .IP
 .PP
 TQIODevice provides numerous pure virtual functions that you need to implement when subclassing it. Here is a skeleton subclass with all the members you are sure to need and some that you will probably need:
@@ -290,13 +290,13 @@ Example: distributor/distributor.ui.h.
 .PP
 Reimplemented in QSocket.
 .SH "bool TQIODevice::at ( Offset pos )\fC [virtual]\fR"
-Virtual function that sets the I/O device position to \fIpos\fR. Returns TRUE if the position was successfully set, i.e. \fIpos\fR is within range and the seek was successful; otherwise returns FALSE.
+Virtual function that sets the I/O device position to \fIpos\fR. Returns true if the position was successfully set, i.e. \fIpos\fR is within range and the seek was successful; otherwise returns false.
 .PP
 See also size().
 .PP
 Reimplemented in QSocket.
 .SH "bool TQIODevice::atEnd () const\fC [virtual]\fR"
-Virtual function that returns TRUE if the I/O device position is at the end of the input; otherwise returns FALSE.
+Virtual function that returns true if the I/O device position is at the end of the input; otherwise returns false.
 .PP
 Reimplemented in QFile and QSocket.
 .SH "void TQIODevice::close ()\fC [pure virtual]\fR"
@@ -332,61 +332,61 @@ See also putch() and ungetch().
 .PP
 Reimplemented in QFile and QSocket.
 .SH "bool TQIODevice::isAsynchronous () const"
-Returns TRUE if the device is an asynchronous device; otherwise returns FALSE, i.e. if the device is a synchronous device.
+Returns true if the device is an asynchronous device; otherwise returns false, i.e. if the device is a synchronous device.
 .PP
 This mode is currently not in use.
 .PP
 See also isSynchronous().
 .SH "bool TQIODevice::isBuffered () const"
-Returns TRUE if the I/O device is a buffered device; otherwise returns FALSE, i.e. the device is a raw device.
+Returns true if the I/O device is a buffered device; otherwise returns false, i.e. the device is a raw device.
 .PP
 See also isRaw().
 .SH "bool TQIODevice::isCombinedAccess () const"
-Returns TRUE if the I/O device is a combined access (both direct and sequential) device; otherwise returns FALSE.
+Returns true if the I/O device is a combined access (both direct and sequential) device; otherwise returns false.
 .PP
 This access method is currently not in use.
 .SH "bool TQIODevice::isDirectAccess () const"
-Returns TRUE if the I/O device is a direct access device; otherwise returns FALSE, i.e. if the device is a sequential access device.
+Returns true if the I/O device is a direct access device; otherwise returns false, i.e. if the device is a sequential access device.
 .PP
 See also isSequentialAccess().
 .SH "bool TQIODevice::isInactive () const"
-Returns TRUE if the I/O device state is 0, i.e. the device is not open; otherwise returns FALSE.
+Returns true if the I/O device state is 0, i.e. the device is not open; otherwise returns false.
 .PP
 See also isOpen().
 .SH "bool TQIODevice::isOpen () const"
-Returns TRUE if the I/O device has been opened; otherwise returns FALSE.
+Returns true if the I/O device has been opened; otherwise returns false.
 .PP
 See also isInactive().
 .PP
 Example: network/networkprotocol/nntp.cpp.
 .SH "bool TQIODevice::isRaw () const"
-Returns TRUE if the device is a raw device; otherwise returns FALSE, i.e. if the device is a buffered device.
+Returns true if the device is a raw device; otherwise returns false, i.e. if the device is a buffered device.
 .PP
 See also isBuffered().
 .SH "bool TQIODevice::isReadWrite () const"
-Returns TRUE if the I/O device was opened using IO_ReadWrite mode; otherwise returns FALSE.
+Returns true if the I/O device was opened using IO_ReadWrite mode; otherwise returns false.
 .PP
 See also isReadable() and isWritable().
 .SH "bool TQIODevice::isReadable () const"
-Returns TRUE if the I/O device was opened using IO_ReadOnly or IO_ReadWrite mode; otherwise returns FALSE.
+Returns true if the I/O device was opened using IO_ReadOnly or IO_ReadWrite mode; otherwise returns false.
 .PP
 See also isWritable() and isReadWrite().
 .SH "bool TQIODevice::isSequentialAccess () const"
-Returns TRUE if the device is a sequential access device; otherwise returns FALSE, i.e. if the device is a direct access device.
+Returns true if the device is a sequential access device; otherwise returns false, i.e. if the device is a direct access device.
 .PP
 Operations involving size() and at(int) are not valid on sequential devices.
 .PP
 See also isDirectAccess().
 .SH "bool TQIODevice::isSynchronous () const"
-Returns TRUE if the I/O device is a synchronous device; otherwise returns FALSE, i.e. the device is an asynchronous device.
+Returns true if the I/O device is a synchronous device; otherwise returns false, i.e. the device is an asynchronous device.
 .PP
 See also isAsynchronous().
 .SH "bool TQIODevice::isTranslated () const"
-Returns TRUE if the I/O device translates carriage-return and linefeed characters; otherwise returns FALSE.
+Returns true if the I/O device translates carriage-return and linefeed characters; otherwise returns false.
 .PP
 A QFile is translated if it is opened with the IO_Translate mode flag.
 .SH "bool TQIODevice::isWritable () const"
-Returns TRUE if the I/O device was opened using IO_WriteOnly or IO_ReadWrite mode; otherwise returns FALSE.
+Returns true if the I/O device was opened using IO_WriteOnly or IO_ReadWrite mode; otherwise returns false.
 .PP
 See also isReadable() and isReadWrite().
 .SH "int TQIODevice::mode () const"
@@ -396,7 +396,7 @@ These are the flags that were given to the open() function.
 .PP
 The flags are IO_ReadOnly, IO_WriteOnly, IO_ReadWrite, IO_Append, IO_Truncate and IO_Translate.
 .SH "bool TQIODevice::open ( int mode )\fC [pure virtual]\fR"
-Opens the I/O device using the specified \fImode\fR. Returns TRUE if the device was successfully opened; otherwise returns FALSE.
+Opens the I/O device using the specified \fImode\fR. Returns true if the device was successfully opened; otherwise returns false.
 .PP
 The mode parameter \fImode\fR must be an OR'ed combination of the following flags. <center>.nf
 .TS
@@ -483,7 +483,7 @@ Subclasses may define additional flags.
 .SH "int TQIODevice::status () const"
 Returns the I/O device status.
 .PP
-The I/O device status returns an error code. If open() returns FALSE or readBlock() or writeBlock() return -1, this function can be called to find out the reason why the operation failed.
+The I/O device status returns an error code. If open() returns false or readBlock() or writeBlock() return -1, this function can be called to find out the reason why the operation failed.
 .PP
 
 .PP

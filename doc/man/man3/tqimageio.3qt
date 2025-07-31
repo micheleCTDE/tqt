@@ -229,7 +229,7 @@ Returns the quality of the written image, related to the compression ratio.
 .PP
 See also setQuality() and TQImage::save().
 .SH "bool QImageIO::read ()"
-Reads an image into memory and returns TRUE if the image was successfully read; otherwise returns FALSE.
+Reads an image into memory and returns true if the image was successfully read; otherwise returns false.
 .PP
 Before reading an image you must set an IO device or a file name. If both an IO device and a file name have been set, the IO device will be used.
 .PP
@@ -309,7 +309,7 @@ Returns the image's IO status. A non-zero value indicates an error, whereas 0 me
 .PP
 See also setStatus().
 .SH "bool QImageIO::write ()"
-Writes an image to an IO device and returns TRUE if the image was successfully written; otherwise returns FALSE.
+Writes an image to an IO device and returns true if the image was successfully written; otherwise returns false.
 .PP
 Before writing an image you must set an IO device or a file name. If both an IO device and a file name have been set, the IO device will be used.
 .PP
@@ -333,7 +333,7 @@ Example:
 .br
         if ( iio.write() )
 .br
-            // returned TRUE if written successfully
+            // returned true if written successfully
 .br
 .fi
 .PP

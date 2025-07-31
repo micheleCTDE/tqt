@@ -124,7 +124,7 @@ Returns a list of all the functions in this script if the respective script engi
 .PP
 See also QAxScriptEngine::hasIntrospection().
 .SH "bool QAxScript::load ( const TQString & code, const TQString & language = TQString::null )"
-Loads the script source \fIcode\fR written in language \fIlanguage\fR into the script engine. Returns TRUE if \fIcode\fR was successfully entered into the script engine; otherwise returns FALSE.
+Loads the script source \fIcode\fR written in language \fIlanguage\fR into the script engine. Returns true if \fIcode\fR was successfully entered into the script engine; otherwise returns false.
 .PP
 If \fIlanguage\fR is empty (the default) it will be determined heuristically. If \fIcode\fR contains the string \fCEnd Sub\fR it will be interpreted as VBScript, otherwise as JScript. Additional scripting languages can be registered using QAxScript::registerEngine().
 .PP

@@ -18,7 +18,7 @@ Inherited by QColorDialog, QErrorMessage, QFileDialog, QFontDialog, QInputDialog
 .SS "Public Members"
 .in +1c
 .ti -1c
-.BI "explicit \fBQDialog\fR ( TQWidget * parent = 0, const char * name = 0, bool modal = FALSE, WFlags f = 0 )"
+.BI "explicit \fBQDialog\fR ( TQWidget * parent = 0, const char * name = 0, bool modal = false, WFlags f = 0 )"
 .br
 .ti -1c
 .BI "\fB~QDialog\fR ()"
@@ -104,7 +104,7 @@ A \fBmodal\fR dialog is a dialog that blocks input to other visible windows in t
 .PP
 The most common way to display a modal dialog is to call its exec() function. When the user closes the dialog, exec() will provide a useful return value. Typically we connect a default button, e.g. "OK", to the accept() slot and a" Cancel" button to the reject() slot, to get the dialog to close and return the appropriate value. Alternatively you can connect to the done() slot, passing it Accepted or Rejected.
 .PP
-An alternative is to call setModal(TRUE), then show(). Unlike exec(), show() returns control to the caller immediately. Calling setModal(TRUE) is especially useful for progress dialogs, where the user must have the ability to interact with the dialog, e.g. to cancel a long running operation. If you use show() and setModal(TRUE) together you must call QApplication::processEvents() periodically during processing to enable the user to interact with the dialog. (See QProgressDialog.)
+An alternative is to call setModal(true), then show(). Unlike exec(), show() returns control to the caller immediately. Calling setModal(true) is especially useful for progress dialogs, where the user must have the ability to interact with the dialog, e.g. to cancel a long running operation. If you use show() and setModal(true) together you must call QApplication::processEvents() periodically during processing to enable the user to interact with the dialog. (See QProgressDialog.)
 .SH "Modeless Dialogs"
 A \fBmodeless\fR dialog is a dialog that operates independently of other windows in the same application. Find and replace dialogs in word-processors are often modeless to allow the user to interact with both the application's main window and with the dialog.
 .PP
@@ -124,7 +124,7 @@ A modal dialog.
 .br
         QFileDialog *dlg = new QFileDialog( workingDirectory,
 .br
-                TQString::null, 0, 0, TRUE );
+                TQString::null, 0, 0, true );
 .br
         dlg->setCaption( QFileDialog::tr( "Open" ) );
 .br
@@ -189,7 +189,7 @@ The value returned by a modal dialog.
 \fCQDialog::Rejected\fR
 .PP
 .SH MEMBER FUNCTION DOCUMENTATION
-.SH "explicit QDialog::QDialog ( TQWidget * parent = 0, const char * name = 0, bool modal = FALSE, WFlags f = 0 )"
+.SH "explicit QDialog::QDialog ( TQWidget * parent = 0, const char * name = 0, bool modal = false, WFlags f = 0 )"
 Constructs a dialog called \fIname\fR, with parent \fIparent\fR.
 .PP
 A dialog is always a top-level widget, but if it has a parent, its default location is centered on top of the parent. It will also share the parent's taskbar entry.
@@ -228,9 +228,9 @@ Returns the dialog's extension or 0 if no extension has been defined.
 .PP
 See also setExtension().
 .SH "bool QDialog::isModal () const"
-Returns TRUE if show() should pop up the dialog as modal or modeless; otherwise returns FALSE. See the "modal" property for details.
+Returns true if show() should pop up the dialog as modal or modeless; otherwise returns false. See the "modal" property for details.
 .SH "bool QDialog::isSizeGripEnabled () const"
-Returns TRUE if the size grip is enabled; otherwise returns FALSE. See the "sizeGripEnabled" property for details.
+Returns true if the size grip is enabled; otherwise returns false. See the "sizeGripEnabled" property for details.
 .SH "Orientation QDialog::orientation () const"
 Returns the dialog's extension orientation.
 .PP
@@ -271,7 +271,7 @@ Examples:
 .PP
 Reimplemented from TQWidget.
 .SH "void QDialog::showExtension ( bool showIt )\fC [protected slot]\fR"
-If \fIshowIt\fR is TRUE, the dialog's extension is shown; otherwise the extension is hidden.
+If \fIshowIt\fR is true, the dialog's extension is shown; otherwise the extension is hidden.
 .PP
 This slot is usually connected to the QButton::toggled() signal of a QPushButton.
 .PP

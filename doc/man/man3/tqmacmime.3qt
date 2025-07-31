@@ -84,7 +84,7 @@ Destroys a conversion object, removing it from the global list of available conv
 .SH "QPtrList<QMacMime> QMacMime::all ( QMacMimeType t )\fC [static]\fR"
 Returns a list of all currently defined QMacMime objects of type \fIt\fR.
 .SH "bool QMacMime::canConvert ( const char * mime, int flav )\fC [pure virtual]\fR"
-Returns TRUE if the convertor can convert (both ways) between \fImime\fR and \fIflav\fR; otherwise returns FALSE.
+Returns true if the convertor can convert (both ways) between \fImime\fR and \fIflav\fR; otherwise returns false.
 .PP
 All subclasses must reimplement this pure virtual function.
 .SH "QValueList<QByteArray> QMacMime::convertFromMime ( QByteArray data, const char * mime, int flav )\fC [pure virtual]\fR"

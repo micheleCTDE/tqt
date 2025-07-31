@@ -95,9 +95,9 @@ Constructs a tool tip group called \fIname\fR, with parent \fIparent\fR.
 .SH "QToolTipGroup::~QToolTipGroup ()"
 Destroys this tool tip group and all tool tips in it.
 .SH "bool QToolTipGroup::delay () const"
-Returns TRUE if the display of the group text is delayed; otherwise returns FALSE. See the "delay" property for details.
+Returns true if the display of the group text is delayed; otherwise returns false. See the "delay" property for details.
 .SH "bool QToolTipGroup::enabled () const"
-Returns TRUE if tool tips in the group are enabled; otherwise returns FALSE. See the "enabled" property for details.
+Returns true if tool tips in the group are enabled; otherwise returns false. See the "enabled" property for details.
 .SH "void QToolTipGroup::removeTip ()\fC [signal]\fR"
 This signal is emitted when a tool tip in this group is hidden. See the QToolTipGroup documentation for an example of use.
 .PP
@@ -118,13 +118,13 @@ Example: helpsystem/mainwindow.cpp.
 .SH "bool delay"
 This property holds whether the display of the group text is delayed.
 .PP
-If set to TRUE (the default), the group text is displayed at the same time as the tool tip. Otherwise, the group text is displayed immediately when the cursor enters the widget.
+If set to true (the default), the group text is displayed at the same time as the tool tip. Otherwise, the group text is displayed immediately when the cursor enters the widget.
 .PP
 Set this property's value with setDelay() and get this property's value with delay().
 .SH "bool enabled"
 This property holds whether tool tips in the group are enabled.
 .PP
-This property's default is TRUE.
+This property's default is true.
 .PP
 Set this property's value with setEnabled() and get this property's value with enabled().
 

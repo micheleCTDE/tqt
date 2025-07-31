@@ -26,7 +26,7 @@ QRegion \- Clip region for a painter
 .BI "\fBQRegion\fR ( const QRect & r, RegionType t = Rectangle )"
 .br
 .ti -1c
-.BI "\fBQRegion\fR ( const QPointArray & a, bool winding = FALSE )"
+.BI "\fBQRegion\fR ( const QPointArray & a, bool winding = false )"
 .br
 .ti -1c
 .BI "\fBQRegion\fR ( const QRegion & r )"
@@ -192,10 +192,10 @@ Create a region based on the rectange \fIr\fR with region type \fIt\fR.
 If the rectangle is invalid a null region will be created.
 .PP
 See also QRegion::RegionType.
-.SH "QRegion::QRegion ( const QPointArray & a, bool winding = FALSE )"
+.SH "QRegion::QRegion ( const QPointArray & a, bool winding = false )"
 Constructs a polygon region from the point array \fIa\fR.
 .PP
-If \fIwinding\fR is TRUE, the polygon region is filled using the winding algorithm, otherwise the default even-odd fill algorithm is used.
+If \fIwinding\fR is true, the polygon region is filled using the winding algorithm, otherwise the default even-odd fill algorithm is used.
 .PP
 This constructor may create complex regions that will slow down painting when used.
 .SH "QRegion::QRegion ( const QRegion & r )"
@@ -211,11 +211,11 @@ Destroys the region.
 .SH "QRect QRegion::boundingRect () const"
 Returns the bounding rectangle of this region. An empty region gives a rectangle that is QRect::isNull().
 .SH "bool QRegion::contains ( const QPoint & p ) const"
-Returns TRUE if the region contains the point \fIp\fR; otherwise returns FALSE.
+Returns true if the region contains the point \fIp\fR; otherwise returns false.
 .SH "bool QRegion::contains ( const QRect & r ) const"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
-Returns TRUE if the region overlaps the rectangle \fIr\fR; otherwise returns FALSE.
+Returns true if the region overlaps the rectangle \fIr\fR; otherwise returns false.
 .SH "QRegion QRegion::eor ( const QRegion & r ) const"
 Returns a region which is the exclusive or (XOR) of this region and \fIr\fR.
 .PP
@@ -239,7 +239,7 @@ Returns a region which is the intersection of this region and \fIr\fR.
 .PP
 The figure shows the intersection of two elliptical regions.
 .SH "bool QRegion::isEmpty () const"
-Returns TRUE if the region is empty; otherwise returns FALSE. An empty region is a region that contains no points.
+Returns true if the region is empty; otherwise returns false. An empty region is a region that contains no points.
 .PP
 Example:
 .PP
@@ -251,37 +251,37 @@ Example:
 .br
         QRegion r3;
 .br
-        r1.isNull();             // FALSE
+        r1.isNull();             // false
 .br
-        r1.isEmpty();            // FALSE
+        r1.isEmpty();            // false
 .br
-        r3.isNull();             // TRUE
+        r3.isNull();             // true
 .br
-        r3.isEmpty();            // TRUE
+        r3.isEmpty();            // true
 .br
         r3 = r1.intersect( r2 ); // r3 = intersection of r1 and r2
 .br
-        r3.isNull();             // FALSE
+        r3.isNull();             // false
 .br
-        r3.isEmpty();            // TRUE
+        r3.isEmpty();            // true
 .br
         r3 = r1.unite( r2 );     // r3 = union of r1 and r2
 .br
-        r3.isNull();             // FALSE
+        r3.isNull();             // false
 .br
-        r3.isEmpty();            // FALSE
+        r3.isEmpty();            // false
 .br
 .fi
 .PP
 See also isNull().
 .SH "bool QRegion::isNull () const"
-Returns TRUE if the region is a null region; otherwise returns FALSE.
+Returns true if the region is a null region; otherwise returns false.
 .PP
 A null region is a region that has not been initialized. A null region is always empty.
 .PP
 See also isEmpty().
 .SH "bool QRegion::operator!= ( const QRegion & r ) const"
-Returns TRUE if the region is different from \fIr\fR; otherwise returns FALSE.
+Returns true if the region is different from \fIr\fR; otherwise returns false.
 .SH "const QRegion QRegion::operator& ( const QRegion & r ) const"
 Applies the intersect() function to this region and \fIr\fR. \fCr1&r2\fR is equivalent to \fCr1.intersect(r2)\fR
 .PP
@@ -309,7 +309,7 @@ See also subtract().
 .SH "QRegion & QRegion::operator= ( const QRegion & r )"
 Assigns \fIr\fR to this region and returns a reference to the region.
 .SH "bool QRegion::operator== ( const QRegion & r ) const"
-Returns TRUE if the region is equal to \fIr\fR; otherwise returns FALSE.
+Returns true if the region is equal to \fIr\fR; otherwise returns false.
 .SH "const QRegion QRegion::operator^ ( const QRegion & r ) const"
 Applies the eor() function to this region and \fIr\fR. \fCr1^r2\fR is equivalent to \fCr1.eor(r2)\fR
 .PP

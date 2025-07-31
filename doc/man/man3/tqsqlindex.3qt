@@ -80,7 +80,7 @@ Reimplemented from QSqlRecord.
 .SH "void QSqlIndex::append ( const QSqlField & field, bool desc )\fC [virtual]\fR"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
-Appends the field \fIfield\fR to the list of indexed fields. The field is appended with an ascending sort order, unless \fIdesc\fR is TRUE.
+Appends the field \fIfield\fR to the list of indexed fields. The field is appended with an ascending sort order, unless \fIdesc\fR is true.
 .SH "TQString QSqlIndex::cursorName () const"
 Returns the name of the cursor which the index is associated with.
 .SH "QSqlIndex QSqlIndex::fromStringList ( const QStringList & l, const QSqlCursor * cursor )\fC [static]\fR"
@@ -88,7 +88,7 @@ Returns an index based on the field descriptions in \fIl\fR and the cursor \fIcu
 .PP
 See also toStringList().
 .SH "bool QSqlIndex::isDescending ( int i ) const"
-Returns TRUE if field \fIi\fR in the index is sorted in descending order; otherwise returns FALSE.
+Returns true if field \fIi\fR in the index is sorted in descending order; otherwise returns false.
 .SH "TQString QSqlIndex::name () const"
 Returns the name of the index.
 .SH "QSqlIndex & QSqlIndex::operator= ( const QSqlIndex & other )"
@@ -96,7 +96,7 @@ Sets the index equal to \fIother\fR.
 .SH "void QSqlIndex::setCursorName ( const TQString & cursorName )\fC [virtual]\fR"
 Sets the name of the cursor that the index is associated with to \fIcursorName\fR.
 .SH "void QSqlIndex::setDescending ( int i, bool desc )\fC [virtual]\fR"
-If \fIdesc\fR is TRUE, field \fIi\fR is sorted in descending order. Otherwise, field \fIi\fR is sorted in ascending order (the default). If the field does not exist, nothing happens.
+If \fIdesc\fR is true, field \fIi\fR is sorted in descending order. Otherwise, field \fIi\fR is sorted in ascending order (the default). If the field does not exist, nothing happens.
 .SH "void QSqlIndex::setName ( const TQString & name )\fC [virtual]\fR"
 Sets the name of the index to \fIname\fR.
 

@@ -48,17 +48,17 @@ A reader might use this function to report a recoverable error. A recoverable er
 .PP
 The reader must continue to provide normal parsing events after invoking this function.
 .PP
-If this function returns FALSE the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
+If this function returns false the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
 .SH "TQString QXmlErrorHandler::errorString ()\fC [pure virtual]\fR"
-The reader calls this function to get an error string if any of the handler functions returns FALSE.
+The reader calls this function to get an error string if any of the handler functions returns false.
 .SH "bool QXmlErrorHandler::fatalError ( const QXmlParseException & exception )\fC [pure virtual]\fR"
 A reader must use this function to report a non-recoverable error. Details of the error are stored in \fIexception\fR.
 .PP
-If this function returns TRUE the reader might try to go on parsing and reporting further errors; but no regular parsing events are reported.
+If this function returns true the reader might try to go on parsing and reporting further errors; but no regular parsing events are reported.
 .SH "bool QXmlErrorHandler::warning ( const QXmlParseException & exception )\fC [pure virtual]\fR"
 A reader might use this function to report a warning. Warnings are conditions that are not errors or fatal errors as defined by the XML 1.0 specification. Details of the warning are stored in \fIexception\fR.
 .PP
-If this function returns FALSE the reader stops parsing and
+If this function returns false the reader stops parsing and
 reports an error. The reader uses the function errorString() to
 get the error message.
 

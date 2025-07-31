@@ -152,11 +152,11 @@ QPoints can be compared for equality or inequality, and they can be written to a
 See also QPointArray, QSize, QRect, Graphics Classes, and Image Processing Classes.
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "QPoint::QPoint ()"
-Constructs a point with coordinates (0, 0) (isNull() returns TRUE).
+Constructs a point with coordinates (0, 0) (isNull() returns true).
 .SH "QPoint::QPoint ( int xpos, int ypos )"
 Constructs a point with x value \fIxpos\fR and y value \fIypos\fR.
 .SH "bool QPoint::isNull () const"
-Returns TRUE if both the x value and the y value are 0; otherwise returns FALSE.
+Returns true if both the x value and the y value are 0; otherwise returns false.
 .SH "int QPoint::manhattanLength () const"
 Returns the sum of the absolute values of x() and y(), traditionally known as the "Manhattan length" of the vector from the origin to the point. The tradition arises because such distances apply to travelers who can only travel on a rectangular grid, like the streets of Manhattan.
 .PP
@@ -305,7 +305,7 @@ Examples:
 .)l canvas/canvas.cpp, chart/canvasview.cpp, fileiconview/qfileiconview.cpp, helpsystem/tooltip.cpp, life/life.cpp, t14/cannon.cpp, and themes/wood.cpp.
 .SH RELATED FUNCTION DOCUMENTATION
 .SH "bool operator!= ( const QPoint & p1, const QPoint & p2 )"
-Returns TRUE if \fIp1\fR and \fIp2\fR are not equal; otherwise returns FALSE.
+Returns true if \fIp1\fR and \fIp2\fR are not equal; otherwise returns false.
 .SH "const QPoint operator* ( const QPoint & p, int c )"
 Returns the QPoint formed by multiplying both components of \fIp\fR by \fIc\fR.
 .SH "const QPoint operator* ( int c, const QPoint & p )"
@@ -345,7 +345,7 @@ Writes point \fIp\fR to the stream \fIs\fR and returns a reference to the stream
 .PP
 See also Format of the QDataStream operators.
 .SH "bool operator== ( const QPoint & p1, const QPoint & p2 )"
-Returns TRUE if \fIp1\fR and \fIp2\fR are equal; otherwise returns FALSE.
+Returns true if \fIp1\fR and \fIp2\fR are equal; otherwise returns false.
 .SH "QDataStream & operator>> ( QDataStream & s, QPoint & p )"
 Reads a QPoint from the stream \fIs\fR into point \fIp\fR and returns a reference to the stream.
 .PP

@@ -85,13 +85,13 @@ This enum describes the reason the ContextMenuEvent was sent. The values are:
 \fCQContextMenuEvent::Other\fR - The event was sent by some other means (i.e. not by the mouse or keyboard).
 .SH MEMBER FUNCTION DOCUMENTATION
 .SH "QContextMenuEvent::QContextMenuEvent ( Reason reason, const QPoint & pos, const QPoint & globalPos, int state )"
-Constructs a context menu event object with the accept parameter flag set to FALSE.
+Constructs a context menu event object with the accept parameter flag set to false.
 .PP
 The \fIreason\fR parameter must be QContextMenuEvent::Mouse or QContextMenuEvent::Keyboard.
 .PP
 The \fIpos\fR parameter specifies the mouse position relative to the receiving widget. \fIglobalPos\fR is the mouse position in absolute coordinates. \fIstate\fR is the ButtonState at the time of the event.
 .SH "QContextMenuEvent::QContextMenuEvent ( Reason reason, const QPoint & pos, int state )"
-Constructs a context menu event object with the accept parameter flag set to FALSE.
+Constructs a context menu event object with the accept parameter flag set to false.
 .PP
 The \fIreason\fR parameter must be QContextMenuEvent::Mouse or QContextMenuEvent::Keyboard.
 .PP
@@ -135,11 +135,11 @@ The accept flag is not set by default.
 .PP
 See also accept() and consume().
 .SH "bool QContextMenuEvent::isAccepted () const"
-Returns TRUE if the receiver has processed the event; otherwise returns FALSE.
+Returns true if the receiver has processed the event; otherwise returns false.
 .PP
 See also accept(), ignore(), and consume().
 .SH "bool QContextMenuEvent::isConsumed () const"
-Returns TRUE (which stops propagation of the event) if the receiver has blocked the event; otherwise returns FALSE.
+Returns true (which stops propagation of the event) if the receiver has blocked the event; otherwise returns false.
 .PP
 See also accept(), ignore(), and consume().
 .SH "const QPoint & QContextMenuEvent::pos () const"

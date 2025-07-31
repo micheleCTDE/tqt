@@ -159,7 +159,7 @@ The function returns a pointer to the script engine for the code in \fIfile\fR i
 .PP
 The script engine used is determined from the file's extension. By default ".js" files are interpreted as JScript files, and ".vbs" and ".dsm" files are interpreted as VBScript. Additional script engines can be registered using registerEngine().
 .SH "bool QAxScriptManager::registerEngine ( const TQString & name, const TQString & extension, const TQString & code = TQString ( ) )\fC [static]\fR"
-Registers the script engine called \fIname\fR and returns TRUE if the engine was found; otherwise does nothing and returns FALSE.
+Registers the script engine called \fIname\fR and returns true if the engine was found; otherwise does nothing and returns false.
 .PP
 The script engine will be used when loading files with the given \fIextension\fR, or when loading source code that contains the string \fIcode\fR.
 .SH "QAxScript * QAxScriptManager::script ( const TQString & name ) const"

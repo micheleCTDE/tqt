@@ -161,7 +161,7 @@ See also QApplication::quit() and exec().
 .SH "void QEventLoop::exitLoop ()\fC [virtual]\fR"
 This function exits from a recursive call to the main event loop. Do not call it unless you really know what you are doing.
 .SH "bool QEventLoop::hasPendingEvents () const\fC [virtual]\fR"
-Returns TRUE if there is an event waiting, otherwise it returns FALSE.
+Returns true if there is an event waiting, otherwise it returns false.
 .SH "int QEventLoop::loopLevel () const\fC [virtual]\fR"
 Returns the current loop level.
 .SH "void QEventLoop::processEvents ( ProcessEventsFlags flags, int maxTime )"
@@ -192,7 +192,7 @@ If the WaitForMore flag is \fInot\fR set in \fIflags\fR, and no events are avail
 .PP
 NOTE: This function will not process events continuously; it returns after all available events are processed.
 .PP
-This function returns TRUE if an event was processed; otherwise it returns FALSE.
+This function returns true if an event was processed; otherwise it returns false.
 .PP
 See also ProcessEvents and hasPendingEvents().
 .SH "void QEventLoop::registerSocketNotifier ( QSocketNotifier * notifier )\fC [virtual]\fR"

@@ -56,13 +56,13 @@ Constructs a default image drag object. \fIdragSource\fR must be the drag source
 .SH "QImageDrag::~QImageDrag ()"
 Destroys the image drag object and frees up all allocated resources.
 .SH "bool QImageDrag::canDecode ( const QMimeSource * e )\fC [static]\fR"
-Returns TRUE if the information in mime source \fIe\fR can be decoded into an image; otherwise returns FALSE.
+Returns true if the information in mime source \fIe\fR can be decoded into an image; otherwise returns false.
 .PP
 See also decode().
 .PP
 Example: desktop/desktop.cpp.
 .SH "bool QImageDrag::decode ( const QMimeSource * e, TQImage & img )\fC [static]\fR"
-Attempts to decode the dropped information in mime source \fIe\fR into \fIimg\fR. Returns TRUE if successful; otherwise returns FALSE.
+Attempts to decode the dropped information in mime source \fIe\fR into \fIimg\fR. Returns true if successful; otherwise returns false.
 .PP
 See also canDecode().
 .PP
@@ -70,7 +70,7 @@ Example: desktop/desktop.cpp.
 .SH "bool QImageDrag::decode ( const QMimeSource * e, QPixmap & pm )\fC [static]\fR"
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 .PP
-Attempts to decode the dropped information in mime source \fIe\fR into pixmap \fIpm\fR. Returns TRUE if successful; otherwise returns FALSE.
+Attempts to decode the dropped information in mime source \fIe\fR into pixmap \fIpm\fR. Returns true if successful; otherwise returns false.
 .PP
 This is a convenience function that converts to a QPixmap via a TQImage.
 .PP

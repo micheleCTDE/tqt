@@ -60,17 +60,17 @@ See also QXmlDTDHandler, QXmlDeclHandler, QXmlContentHandler, QXmlEntityResolver
 .SH "bool QXmlLexicalHandler::comment ( const TQString & ch )\fC [pure virtual]\fR"
 The reader calls this function to report an XML comment anywhere in the document. It reports the text of the comment in \fIch\fR.
 .PP
-If this function returns FALSE the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
+If this function returns false the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
 .SH "bool QXmlLexicalHandler::endCDATA ()\fC [pure virtual]\fR"
 The reader calls this function to report the end of a CDATA section.
 .PP
-If this function returns FALSE the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
+If this function returns false the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
 .PP
 See also startCDATA() and QXmlContentHandler::characters().
 .SH "bool QXmlLexicalHandler::endDTD ()\fC [pure virtual]\fR"
 The reader calls this function to report the end of a DTD declaration, if any.
 .PP
-If this function returns FALSE the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
+If this function returns false the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
 .PP
 See also startDTD().
 .SH "bool QXmlLexicalHandler::endEntity ( const TQString & name )\fC [pure virtual]\fR"
@@ -78,15 +78,15 @@ The reader calls this function to report the end of an entity called \fIname\fR.
 .PP
 For every startEntity() call, there is a corresponding endEntity() call. The calls to startEntity() and endEntity() are properly nested.
 .PP
-If this function returns FALSE the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
+If this function returns false the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
 .PP
 See also startEntity(), QXmlContentHandler::skippedEntity(), and QXmlSimpleReader::setFeature().
 .SH "TQString QXmlLexicalHandler::errorString ()\fC [pure virtual]\fR"
-The reader calls this function to get an error string if any of the handler functions returns FALSE.
+The reader calls this function to get an error string if any of the handler functions returns false.
 .SH "bool QXmlLexicalHandler::startCDATA ()\fC [pure virtual]\fR"
 The reader calls this function to report the start of a CDATA section. The content of the CDATA section is reported through the QXmlContentHandler::characters() function. This function is intended only to report the boundary.
 .PP
-If this function returns FALSE the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
+If this function returns false the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
 .PP
 See also endCDATA().
 .SH "bool QXmlLexicalHandler::startDTD ( const TQString & name, const TQString & publicId, const TQString & systemId )\fC [pure virtual]\fR"
@@ -96,7 +96,7 @@ If the public identifier is missing, \fIpublicId\fR is set to TQString::null. If
 .PP
 All declarations reported through QXmlDTDHandler or QXmlDeclHandler appear between the startDTD() and endDTD() calls.
 .PP
-If this function returns FALSE the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
+If this function returns false the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
 .PP
 See also endDTD().
 .SH "bool QXmlLexicalHandler::startEntity ( const TQString & name )\fC [pure virtual]\fR"
@@ -104,7 +104,7 @@ The reader calls this function to report the start of an entity called \fIname\f
 .PP
 Note that if the entity is unknown, the reader reports it through QXmlContentHandler::skippedEntity() and not through this function.
 .PP
-If this function returns FALSE the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
+If this function returns false the reader stops parsing and reports an error. The reader uses the function errorString() to get the error message.
 .PP
 See also endEntity() and QXmlSimpleReader::setFeature().
 

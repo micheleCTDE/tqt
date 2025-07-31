@@ -14,13 +14,13 @@ QSqlFieldInfo \- Stores meta data associated with a SQL field
 .SS "Public Members"
 .in +1c
 .ti -1c
-.BI "\fBQSqlFieldInfo\fR ( const TQString & name = TQString::null, QVariant::Type typ = QVariant::Invalid, int required = -1, int len = -1, int prec = -1, const QVariant & defValue = QVariant ( ), int typeID = 0, bool generated = TRUE, bool trim = FALSE, bool calculated = FALSE )"
+.BI "\fBQSqlFieldInfo\fR ( const TQString & name = TQString::null, QVariant::Type typ = QVariant::Invalid, int required = -1, int len = -1, int prec = -1, const QVariant & defValue = QVariant ( ), int typeID = 0, bool generated = true, bool trim = false, bool calculated = false )"
 .br
 .ti -1c
 .BI "\fBQSqlFieldInfo\fR ( const QSqlFieldInfo & other )"
 .br
 .ti -1c
-.BI "\fBQSqlFieldInfo\fR ( const QSqlField & other, bool generated = TRUE )"
+.BI "\fBQSqlFieldInfo\fR ( const QSqlField & other, bool generated = true )"
 .br
 .ti -1c
 .BI "virtual \fB~QSqlFieldInfo\fR ()"
@@ -83,33 +83,33 @@ All values must be set in the constructor, and may be retrieved using isRequired
 .PP
 See also Database Classes.
 .SH MEMBER FUNCTION DOCUMENTATION
-.SH "QSqlFieldInfo::QSqlFieldInfo ( const TQString & name = TQString::null, QVariant::Type typ = QVariant::Invalid, int required = -1, int len = -1, int prec = -1, const QVariant & defValue = QVariant ( ), int typeID = 0, bool generated = TRUE, bool trim = FALSE, bool calculated = FALSE )"
+.SH "QSqlFieldInfo::QSqlFieldInfo ( const TQString & name = TQString::null, QVariant::Type typ = QVariant::Invalid, int required = -1, int len = -1, int prec = -1, const QVariant & defValue = QVariant ( ), int typeID = 0, bool generated = true, bool trim = false, bool calculated = false )"
 Constructs a QSqlFieldInfo with the following parameters: <center>.nf
 .TS
-l - l. \fIname\fR the name of the field. \fItyp\fR the field's type in a QVariant. \fIrequired\fR greater than 0 if the field is required, 0 if its value can be NULL and less than 0 if it cannot be determined whether the field is required or not. \fIlen\fR the length of the field. Note that for non-character types some databases return either the length in bytes or the number of digits. -1 signifies that the length cannot be determined. \fIprec\fR the precision of the field, or -1 if the field has no precision or it cannot be determined. \fIdefValue\fR the default value that is inserted into the table if none is specified by the user. QVariant() if there is no default value or it cannot be determined. \fItypeID\fR the internal typeID of the database system (only useful for low-level programming). 0 if unknown. \fIgenerated\fR TRUE indicates that this field should be included in auto-generated SQL statments, e.g. in QSqlCursor. \fItrim\fR TRUE indicates that widgets should remove trailing whitespace from character fields. This does not affect the field value but only its representation inside widgets. \fIcalculated\fR
+l - l. \fIname\fR the name of the field. \fItyp\fR the field's type in a QVariant. \fIrequired\fR greater than 0 if the field is required, 0 if its value can be NULL and less than 0 if it cannot be determined whether the field is required or not. \fIlen\fR the length of the field. Note that for non-character types some databases return either the length in bytes or the number of digits. -1 signifies that the length cannot be determined. \fIprec\fR the precision of the field, or -1 if the field has no precision or it cannot be determined. \fIdefValue\fR the default value that is inserted into the table if none is specified by the user. QVariant() if there is no default value or it cannot be determined. \fItypeID\fR the internal typeID of the database system (only useful for low-level programming). 0 if unknown. \fIgenerated\fR true indicates that this field should be included in auto-generated SQL statments, e.g. in QSqlCursor. \fItrim\fR true indicates that widgets should remove trailing whitespace from character fields. This does not affect the field value but only its representation inside widgets. \fIcalculated\fR
 .TE
 .fi
 </center>
 .SH "QSqlFieldInfo::QSqlFieldInfo ( const QSqlFieldInfo & other )"
 Constructs a copy of \fIother\fR.
-.SH "QSqlFieldInfo::QSqlFieldInfo ( const QSqlField & other, bool generated = TRUE )"
-Creates a QSqlFieldInfo object with the type and the name of the QSqlField \fIother\fR. If \fIgenerated\fR is TRUE this field will be included in auto-generated SQL statments, e.g. in QSqlCursor.
+.SH "QSqlFieldInfo::QSqlFieldInfo ( const QSqlField & other, bool generated = true )"
+Creates a QSqlFieldInfo object with the type and the name of the QSqlField \fIother\fR. If \fIgenerated\fR is true this field will be included in auto-generated SQL statments, e.g. in QSqlCursor.
 .SH "QSqlFieldInfo::~QSqlFieldInfo ()\fC [virtual]\fR"
 Destroys the object and frees any allocated resources.
 .SH "QVariant QSqlFieldInfo::defaultValue () const"
 Returns the field's default value or an empty QVariant if the field has no default value or the value couldn't be determined. The default value is the value inserted in the database when it is not explicitly specified by the user.
 .SH "bool QSqlFieldInfo::isCalculated () const"
-Returns TRUE if the field is calculated; otherwise returns FALSE.
+Returns true if the field is calculated; otherwise returns false.
 .PP
 See also setCalculated().
 .SH "bool QSqlFieldInfo::isGenerated () const"
-Returns TRUE if the field should be included in auto-generated SQL statments, e.g. in QSqlCursor; otherwise returns FALSE.
+Returns true if the field should be included in auto-generated SQL statments, e.g. in QSqlCursor; otherwise returns false.
 .PP
 See also setGenerated().
 .SH "int QSqlFieldInfo::isRequired () const"
 Returns a value greater than 0 if the field is required (NULL values are not allowed), 0 if it isn't required (NULL values are allowed) or less than 0 if it cannot be determined whether the field is required or not.
 .SH "bool QSqlFieldInfo::isTrim () const"
-Returns TRUE if trailing whitespace should be removed from character fields; otherwise returns FALSE.
+Returns true if trailing whitespace should be removed from character fields; otherwise returns false.
 .PP
 See also setTrim().
 .SH "int QSqlFieldInfo::length () const"
@@ -122,21 +122,21 @@ Examples:
 .SH "QSqlFieldInfo & QSqlFieldInfo::operator= ( const QSqlFieldInfo & other )"
 Assigns \fIother\fR to this field info and returns a reference to it.
 .SH "bool QSqlFieldInfo::operator== ( const QSqlFieldInfo & f ) const"
-Returns TRUE if this fieldinfo is equal to \fIf\fR; otherwise returns FALSE.
+Returns true if this fieldinfo is equal to \fIf\fR; otherwise returns false.
 .PP
 Two field infos are considered equal if all their attributes match.
 .SH "int QSqlFieldInfo::precision () const"
 Returns the field's precision or -1 if the field has no precision or it cannot be determined.
 .SH "void QSqlFieldInfo::setCalculated ( bool calc )\fC [virtual]\fR"
-\fIcalc\fR set to TRUE indicates that this field is a calculated field. The value of calculated fields can by modified by subclassing QSqlCursor and overriding QSqlCursor::calculateField().
+\fIcalc\fR set to true indicates that this field is a calculated field. The value of calculated fields can by modified by subclassing QSqlCursor and overriding QSqlCursor::calculateField().
 .PP
 See also isCalculated().
 .SH "void QSqlFieldInfo::setGenerated ( bool gen )\fC [virtual]\fR"
-\fIgen\fR set to FALSE indicates that this field should not appear in auto-generated SQL statements (for example in QSqlCursor).
+\fIgen\fR set to false indicates that this field should not appear in auto-generated SQL statements (for example in QSqlCursor).
 .PP
 See also isGenerated().
 .SH "void QSqlFieldInfo::setTrim ( bool trim )\fC [virtual]\fR"
-If \fItrim\fR is TRUE widgets should remove trailing whitespace from character fields. This does not affect the field value but only its representation inside widgets.
+If \fItrim\fR is true widgets should remove trailing whitespace from character fields. This does not affect the field value but only its representation inside widgets.
 .PP
 See also isTrim().
 .SH "QSqlField QSqlFieldInfo::toField () const"

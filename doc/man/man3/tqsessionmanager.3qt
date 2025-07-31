@@ -103,7 +103,7 @@ This is similar to allowsInteraction(), but also tells the session manager that 
 .PP
 See also allowsInteraction(), release(), and cancel().
 .SH "bool QSessionManager::allowsInteraction ()"
-Asks the session manager for permission to interact with the user. Returns TRUE if interaction is permitted; otherwise returns FALSE.
+Asks the session manager for permission to interact with the user. Returns true if interaction is permitted; otherwise returns false.
 .PP
 The rationale behind this mechanism is to make it possible to synchronize user interaction during a shutdown. Advanced session managers may ask all applications simultaneously to commit their data, resulting in a much faster shutdown.
 .PP
@@ -198,7 +198,7 @@ See also setDiscardCommand(), restartCommand(), and setRestartCommand().
 .SH "void * QSessionManager::handle () const"
 X11 only: returns a handle to the current \fCSmcConnection\fR.
 .SH "bool QSessionManager::isPhase2 () const"
-Returns TRUE if the session manager is currently performing a second session management phase; otherwise returns FALSE.
+Returns true if the session manager is currently performing a second session management phase; otherwise returns false.
 .PP
 See also requestPhase2().
 .SH "void QSessionManager::release ()"

@@ -16,7 +16,7 @@ All the functions in this class are thread-safe when TQt is built with thread su
 .SS "Public Members"
 .in +1c
 .ti -1c
-.BI "\fBQMutex\fR ( bool recursive = FALSE )"
+.BI "\fBQMutex\fR ( bool recursive = false )"
 .br
 .ti -1c
 .BI "virtual \fB~QMutex\fR ()"
@@ -160,8 +160,8 @@ When you call lock() in a thread, other threads that try to call lock() in the s
 .PP
 See also Environment Classes and Threading.
 .SH MEMBER FUNCTION DOCUMENTATION
-.SH "QMutex::QMutex ( bool recursive = FALSE )"
-Constructs a new mutex. The mutex is created in an unlocked state. A recursive mutex is created if \fIrecursive\fR is TRUE; a normal mutex is created if \fIrecursive\fR is FALSE (the default). With a recursive mutex, a thread can lock the same mutex multiple times and it will not be unlocked until a corresponding number of unlock() calls have been made.
+.SH "QMutex::QMutex ( bool recursive = false )"
+Constructs a new mutex. The mutex is created in an unlocked state. A recursive mutex is created if \fIrecursive\fR is true; a normal mutex is created if \fIrecursive\fR is false (the default). With a recursive mutex, a thread can lock the same mutex multiple times and it will not be unlocked until a corresponding number of unlock() calls have been made.
 .SH "QMutex::~QMutex ()\fC [virtual]\fR"
 Destroys the mutex.
 .PP
@@ -171,13 +171,13 @@ Attempt to lock the mutex. If another thread has locked the mutex then this call
 .PP
 See also unlock() and locked().
 .SH "bool QMutex::locked ()"
-Returns TRUE if the mutex is locked by another thread; otherwise returns FALSE.
+Returns true if the mutex is locked by another thread; otherwise returns false.
 .PP
 \fBWarning:\fR Due to differing implementations of recursive mutexes on various platforms, calling this function from the same thread that previously locked the mutex will return undefined results.
 .PP
 See also lock() and unlock().
 .SH "bool QMutex::tryLock ()"
-Attempt to lock the mutex. If the lock was obtained, this function returns TRUE. If another thread has locked the mutex, this function returns FALSE, instead of waiting for the mutex to become available, i.e. it does not block.
+Attempt to lock the mutex. If the lock was obtained, this function returns true. If another thread has locked the mutex, this function returns false, instead of waiting for the mutex to become available, i.e. it does not block.
 .PP
 If the lock was obtained, the mutex must be unlocked with unlock() before another thread can successfully lock it.
 .PP

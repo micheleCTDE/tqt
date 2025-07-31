@@ -317,7 +317,7 @@ See also editor().
 .SH "int QSpinBox::lineStep () const"
 Returns the line step. See the "lineStep" property for details.
 .SH "int QSpinBox::mapTextToValue ( bool * ok )\fC [virtual protected]\fR"
-This virtual function is used by the spin box whenever it needs to interpret text entered by the user as a value. The text is available as text() and as cleanText(), and this function must parse it if possible. If \fIok\fR is not 0: if it parses the text successfully, \fI*ok\fR is set to TRUE; otherwise \fI*ok\fR is set to FALSE.
+This virtual function is used by the spin box whenever it needs to interpret text entered by the user as a value. The text is available as text() and as cleanText(), and this function must parse it if possible. If \fIok\fR is not 0: if it parses the text successfully, \fI*ok\fR is set to true; otherwise \fI*ok\fR is set to false.
 .PP
 Subclasses that need to display spin box values in a non-numeric way need to reimplement this function.
 .PP
@@ -371,11 +371,11 @@ Sets whether it is possible to step the value from the highest value to the lowe
 .SH "TQString QSpinBox::specialValueText () const"
 Returns the special-value text. See the "specialValueText" property for details.
 .SH "void QSpinBox::stepDown ()\fC [virtual slot]\fR"
-Decreases the spin box's value one lineStep(), wrapping as necessary if wrapping() is TRUE. This is the same as clicking on the pointing-down button and can be used for keyboard accelerators, for example.
+Decreases the spin box's value one lineStep(), wrapping as necessary if wrapping() is true. This is the same as clicking on the pointing-down button and can be used for keyboard accelerators, for example.
 .PP
 See also stepUp(), subtractLine(), lineStep, setSteps(), value, and value.
 .SH "void QSpinBox::stepUp ()\fC [virtual slot]\fR"
-Increases the spin box's value by one lineStep(), wrapping as necessary if wrapping() is TRUE. This is the same as clicking on the pointing-up button and can be used for keyboard accelerators, for example.
+Increases the spin box's value by one lineStep(), wrapping as necessary if wrapping() is true. This is the same as clicking on the pointing-up button and can be used for keyboard accelerators, for example.
 .PP
 See also stepDown(), addLine(), lineStep, setSteps(), value, and value.
 .SH "TQString QSpinBox::suffix () const\fC [virtual]\fR"
@@ -418,7 +418,7 @@ The \fIvalueText\fR parameter is the same string that is displayed in the edit f
 .PP
 See also value, prefix, suffix, and specialValueText.
 .SH "bool QSpinBox::wrapping () const"
-Returns TRUE if it is possible to step the value from the highest value to the lowest value and vice versa; otherwise returns FALSE. See the "wrapping" property for details.
+Returns true if it is possible to step the value from the highest value to the lowest value and vice versa; otherwise returns false. See the "wrapping" property for details.
 .SS "Property Documentation"
 .SH "ButtonSymbols buttonSymbols"
 This property holds the current button symbol mode.

@@ -16,7 +16,7 @@ Inherits QTableItem.
 .SS "Public Members"
 .in +1c
 .ti -1c
-.BI "\fBQComboTableItem\fR ( QTable * table, const QStringList & list, bool editable = FALSE )"
+.BI "\fBQComboTableItem\fR ( QTable * table, const QStringList & list, bool editable = false )"
 .br
 .ti -1c
 .BI "\fB~QComboTableItem\fR ()"
@@ -61,7 +61,7 @@ QComboTableItem items have the edit type WhenCurrent (see EditType). The QComboT
 .PP
 The list of items may be changed using setStringList(). The current item can be set with setCurrentItem() and retrieved with currentItem(). The text of the current item can be obtained with currentText(), and the text of a particular item can be retrieved with text().
 .PP
-If isEditable() is TRUE the QComboTableItem will permit the user to either choose an existing list item, or create a new list item by entering their own text; otherwise the user may only choose one of the existing list items.
+If isEditable() is true the QComboTableItem will permit the user to either choose an existing list item, or create a new list item by entering their own text; otherwise the user may only choose one of the existing list items.
 .PP
 To populate a table cell with a QComboTableItem use QTable::setItem().
 .PP
@@ -77,10 +77,10 @@ QComboTableItems can be distinguished from QTableItems and QCheckTableItems usin
 .PP
 See also QCheckTableItem, QTableItem, QComboBox, and Advanced Widgets.
 .SH MEMBER FUNCTION DOCUMENTATION
-.SH "QComboTableItem::QComboTableItem ( QTable * table, const QStringList & list, bool editable = FALSE )"
-Creates a combo table item for the table \fItable\fR. The combobox's list of items is passed in the \fIlist\fR argument. If \fIeditable\fR is TRUE the user may type in new list items; if \fIeditable\fR is FALSE the user may only select from the list of items provided.
+.SH "QComboTableItem::QComboTableItem ( QTable * table, const QStringList & list, bool editable = false )"
+Creates a combo table item for the table \fItable\fR. The combobox's list of items is passed in the \fIlist\fR argument. If \fIeditable\fR is true the user may type in new list items; if \fIeditable\fR is false the user may only select from the list of items provided.
 .PP
-By default QComboTableItems cannot be replaced by other table items since isReplaceable() returns FALSE by default.
+By default QComboTableItems cannot be replaced by other table items since isReplaceable() returns false by default.
 .PP
 See also QTable::clearCell() and EditType.
 .SH "QComboTableItem::~QComboTableItem ()"
@@ -96,7 +96,7 @@ Returns the text of the combo table item's current list item.
 .PP
 See also currentItem() and text().
 .SH "bool QComboTableItem::isEditable () const"
-Returns TRUE if the user can add their own list items to the combobox's list of items; otherwise returns FALSE.
+Returns true if the user can add their own list items to the combobox's list of items; otherwise returns false.
 .PP
 See also setEditable().
 .SH "int QComboTableItem::rtti () const\fC [virtual]\fR"
@@ -120,7 +120,7 @@ Sets the list item whose text is \fIs\fR to be the combo table item's current li
 .PP
 See also currentItem().
 .SH "void QComboTableItem::setEditable ( bool b )\fC [virtual]\fR"
-If \fIb\fR is TRUE the combo table item can be edited, i.e. the user may enter a new text item themselves. If \fIb\fR is FALSE the user may may only choose one of the existing items.
+If \fIb\fR is true the combo table item can be edited, i.e. the user may enter a new text item themselves. If \fIb\fR is false the user may may only choose one of the existing items.
 .PP
 See also isEditable().
 .SH "void QComboTableItem::setStringList ( const QStringList & l )\fC [virtual]\fR"

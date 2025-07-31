@@ -100,9 +100,9 @@ See also requestPropertyChange().
 .SH "void QAxBindable::reportError ( int code, const TQString & src, const TQString & desc, const TQString & context = TQString::null )\fC [static]\fR"
 Reports an error to the client application. \fIcode\fR is a control-defined error code. \fIdesc\fR is a human-readable description of the error intended for the application user. \fIsrc\fR is the name of the source for the error, typically the ActiveX server name. \fIcontext\fR can be the location of a help file with more information about the error. If \fIcontext\fR ends with a number in brackets, e.g. [12], this number will be interpreted as the context ID in the help file.
 .SH "bool QAxBindable::requestPropertyChange ( const char * property )\fC [protected]\fR"
-Call this function to request permission to change the property \fIproperty\fR from the client that is hosting this ActiveX control. Returns TRUE if the client allows the change; otherwise returns FALSE.
+Call this function to request permission to change the property \fIproperty\fR from the client that is hosting this ActiveX control. Returns true if the client allows the change; otherwise returns false.
 .PP
-This function is usually called first in the write function for \fIproperty\fR, and writing is abandoned if the function returns FALSE.
+This function is usually called first in the write function for \fIproperty\fR, and writing is abandoned if the function returns false.
 .PP
 .nf
 .br

@@ -63,7 +63,7 @@ The QAssistantClient class provides a means of using TQt Assistant as an applica
 .PP
 Using TQt Assistant is simple: Create a QAssistantClient instance, then call showPage() as often as necessary to show your help pages. When you call showPage(), TQt Assistant will be launched if it isn't already running.
 .PP
-The QAssistantClient instance can open (openAssistant()) or close (closeAssistant()) TQt Assistant whenever required. If TQt Assistant is open, isOpen() returns TRUE.
+The QAssistantClient instance can open (openAssistant()) or close (closeAssistant()) TQt Assistant whenever required. If TQt Assistant is open, isOpen() returns true.
 .PP
 One QAssistantClient instance interacts with one TQt Assistant instance, so every time you call openAssistant(), showPage() or closeAssistant() they are applied to the particular TQt Assistant instance associated with the QAssistantClient.
 .PP
@@ -96,7 +96,7 @@ See also assistantClosed().
 .SH "void QAssistantClient::error ( const TQString & msg )\fC [signal]\fR"
 This signal is emitted if TQt Assistant cannot be started or if an error occurs during the initialization of the connection between TQt Assistant and the calling application. The \fImsg\fR provides an explanation of the error.
 .SH "bool QAssistantClient::isOpen () const"
-Returns TRUE if TQt Assistant is open; otherwise returns FALSE. See the "open" property for details.
+Returns true if TQt Assistant is open; otherwise returns false. See the "open" property for details.
 .SH "void QAssistantClient::openAssistant ()\fC [virtual slot]\fR"
 This function opens TQt Assistant and sets up the client-server communiction between the application and TQt Assistant. If it is already open, this function does nothing. If an error occurs, error() is emitted.
 .PP

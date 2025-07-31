@@ -51,7 +51,7 @@ See also QHBoxLayout, QVBox, QGrid, Widget Appearance and Style, Layout Manageme
 .SH "QHBox::QHBox ( TQWidget * parent = 0, const char * name = 0, WFlags f = 0 )"
 Constructs an hbox widget with parent \fIparent\fR, called \fIname\fR. The parent, name and widget flags, \fIf\fR, are passed to the QFrame constructor.
 .SH "QHBox::QHBox ( bool horizontal, TQWidget * parent, const char * name, WFlags f = 0 )\fC [protected]\fR"
-Constructs a horizontal hbox if \fIhorizontal\fR is TRUE, otherwise constructs a vertical hbox (also known as a vbox).
+Constructs a horizontal hbox if \fIhorizontal\fR is true, otherwise constructs a vertical hbox (also known as a vbox).
 .PP
 This constructor is provided for the QVBox class. You should never need to use it directly.
 .PP
@@ -62,7 +62,7 @@ Sets the spacing between the child widgets to \fIspace\fR.
 Examples:
 .)l i18n/mywidget.cpp, listboxcombo/listboxcombo.cpp, qdir/qdir.cpp, tabdialog/tabdialog.cpp, wizard/wizard.cpp, and xform/xform.cpp.
 .SH "bool QHBox::setStretchFactor ( TQWidget * w, int stretch )"
-Sets the stretch factor of widget \fIw\fR to \fIstretch\fR. Returns TRUE if \fIw\fR is found. Otherwise returns FALSE.
+Sets the stretch factor of widget \fIw\fR to \fIstretch\fR. Returns true if \fIw\fR is found. Otherwise returns false.
 .PP
 See also QBoxLayout::setStretchFactor() and Layouts.
 

@@ -58,9 +58,9 @@ Constructs a new input method
 .SH "QWSInputMethod::~QWSInputMethod ()\fC [virtual]\fR"
 Destructs the input method uninstalling it if it is currently installed.
 .SH "bool QWSInputMethod::filter ( int unicode, int keycode, int modifiers, bool isPress, bool autoRepeat )\fC [pure virtual]\fR"
-This function must be implemented in subclasses to handle key input from physical or virtual keyboards. Returning TRUE will block the event from further processing.
+This function must be implemented in subclasses to handle key input from physical or virtual keyboards. Returning true will block the event from further processing.
 .PP
-The Unicode value is given in \fIunicode\fR and the key code in \fIkeycode\fR. Keyboard modifiers are OR-ed together in \fImodifiers\fR. If \fIisPress\fR is TRUE this is a key press; otherwise it is a key release. If \fIautoRepeat\fR is TRUE this is an auto-repeated key press.
+The Unicode value is given in \fIunicode\fR and the key code in \fIkeycode\fR. Keyboard modifiers are OR-ed together in \fImodifiers\fR. If \fIisPress\fR is true this is a key press; otherwise it is a key release. If \fIautoRepeat\fR is true this is an auto-repeated key press.
 .PP
 All normal key events should be blocked while in compose mode (i.e., between \fCIMStart\fR and \fCIMEnd\fR).
 .SH "void QWSInputMethod::reset ()\fC [virtual]\fR"

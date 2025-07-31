@@ -66,7 +66,7 @@ Constructs a QImageDecoder that will send change information to the QImageConsum
 .SH "QImageDecoder::~QImageDecoder ()"
 Destroys a QImageDecoder. The image it built is destroyed. The decoder built by the factory for the file format is destroyed. The consumer for which it decoded the image is \fInot\fR destroyed.
 .SH "int QImageDecoder::decode ( const uchar * buffer, int length )"
-Call this function to decode some data into image changes. The data in \fIbuffer\fR will be decoded, sending change information to the QImageConsumer of this QImageDecoder until one of the change functions of the consumer returns FALSE. The length of the data is given in \fIlength\fR.
+Call this function to decode some data into image changes. The data in \fIbuffer\fR will be decoded, sending change information to the QImageConsumer of this QImageDecoder until one of the change functions of the consumer returns false. The length of the data is given in \fIlength\fR.
 .PP
 Returns the number of bytes consumed: 0 if consumption is complete, and -1 if decoding fails due to invalid data.
 .SH "QImageFormatType * QImageDecoder::format ( const char * name )\fC [static]\fR"

@@ -102,11 +102,11 @@ Copy one guarded pointer from another. The constructed guarded pointer points to
 .SH "QGuardedPtr::~QGuardedPtr ()"
 Destroys the guarded pointer. Just like a normal pointer, destroying a guarded pointer does \fInot\fR destroy the object being pointed to.
 .SH "bool QGuardedPtr::isNull () const"
-Returns \fCTRUE\fR if the referenced object has been destroyed or if there is no referenced object; otherwise returns FALSE.
+Returns \fCTRUE\fR if the referenced object has been destroyed or if there is no referenced object; otherwise returns false.
 .SH "QGuardedPtr::operator T * () const"
 Cast operator; implements pointer semantics. Because of this function you can pass a QGuardedPtr<X> to a function where an X* is required.
 .SH "bool QGuardedPtr::operator!= ( const QGuardedPtr<T> & p ) const"
-Inequality operator; implements pointer semantics, the negation of operator==(). Returns TRUE if \fIp\fR and this guarded pointer are not pointing to the same object; otherwise returns FALSE.
+Inequality operator; implements pointer semantics, the negation of operator==(). Returns true if \fIp\fR and this guarded pointer are not pointing to the same object; otherwise returns false.
 .SH "T & QGuardedPtr::operator* () const"
 Dereference operator; implements pointer semantics. Just use this operator as you would with a normal C++ pointer.
 .SH "T * QGuardedPtr::operator-> () const"
@@ -118,7 +118,7 @@ This is an overloaded member function, provided for convenience. It behaves esse
 .PP
 Assignment operator. This guarded pointer then points to the same object as \fIp\fR points to.
 .SH "bool QGuardedPtr::operator== ( const QGuardedPtr<T> & p ) const"
-Equality operator; implements traditional pointer semantics. Returns TRUE if both \fIp\fR and this guarded pointer are 0, or if both \fIp\fR and this pointer point to the same object; otherwise returns FALSE.
+Equality operator; implements traditional pointer semantics. Returns true if both \fIp\fR and this guarded pointer are 0, or if both \fIp\fR and this pointer point to the same object; otherwise returns false.
 .PP
 See also operator!=().
 
