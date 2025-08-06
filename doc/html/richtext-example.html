@@ -179,7 +179,7 @@ static const char* sayings[] = {
     bPrev = new <a href="tqpushbutton.html">TQPushButton</a>( "&lt;&lt; &amp;Prev", buttons );
     bNext = new <a href="tqpushbutton.html">TQPushButton</a>( "&amp;Next &gt;&gt;", buttons );
 
-<a name="x466"></a>    bPrev-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+<a name="x466"></a>    bPrev-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
 
 <a name="x462"></a>    <a href="tqobject.html#connect">connect</a>( bClose, TQ_SIGNAL( <a href="tqbutton.html#clicked">clicked</a>() ), tqApp, TQ_SLOT( <a href="tqapplication.html#quit">quit</a>() ) );
     <a href="tqobject.html#connect">connect</a>( bPrev, TQ_SIGNAL( <a href="tqbutton.html#clicked">clicked</a>() ), this, TQ_SLOT( prev() ) );
@@ -198,9 +198,9 @@ void <a name="f256"></a>MyRichText::prev()
     view-&gt;<a href="tqtextedit.html#setText">setText</a>( sayings[num] );
 
     if ( num == 0 )
-        bPrev-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+        bPrev-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
 
-    bNext-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
+    bNext-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
 }
 
 void <a name="f257"></a>MyRichText::next()
@@ -211,9 +211,9 @@ void <a name="f257"></a>MyRichText::next()
     view-&gt;<a href="tqtextedit.html#setText">setText</a>( sayings[num] );
 
     if ( !sayings[num + 1] )
-        bNext-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+        bNext-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
 
-    bPrev-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
+    bPrev-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
 }
 
 

@@ -72,7 +72,7 @@ commands. The GUI parts are done in the Designer.
 void FtpMainWindow::init()
 {
     stateFtp = new <a href="tqlabel.html">TQLabel</a>( tr("Unconnected"), statusBar() );
-    statusBar()-&gt;addWidget( stateFtp, 0, TRUE );
+    statusBar()-&gt;addWidget( stateFtp, 0, true );
 
     ftp = new <a href="tqftp.html">TQFtp</a>( this );
 <a name="x748"></a>    connect( ftp, TQ_SIGNAL(<a href="tqftp.html#commandStarted">commandStarted</a>(int)),
@@ -120,7 +120,7 @@ void FtpMainWindow::uploadFile()
             0,
             this,
             "upload progress dialog",
-            TRUE );
+            true );
 <a name="x752"></a>    connect( ftp, TQ_SIGNAL(<a href="tqftp.html#dataTransferProgress">dataTransferProgress</a>(int,int)),
 <a name="x770"></a>            &amp;progress, TQ_SLOT(<a href="tqprogressdialog.html#setProgress">setProgress</a>(int,int)) );
     connect( ftp, TQ_SIGNAL(<a href="tqftp.html#commandFinished">commandFinished</a>(int,bool)),
@@ -166,7 +166,7 @@ void FtpMainWindow::downloadFile()
             0,
             this,
             "download progress dialog",
-            TRUE );
+            true );
     connect( ftp, TQ_SIGNAL(<a href="tqftp.html#dataTransferProgress">dataTransferProgress</a>(int,int)),
             &amp;progress, TQ_SLOT(<a href="tqprogressdialog.html#setProgress">setProgress</a>(int,int)) );
     connect( ftp, TQ_SIGNAL(<a href="tqftp.html#commandFinished">commandFinished</a>(int,bool)),

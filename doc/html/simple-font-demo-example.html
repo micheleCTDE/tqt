@@ -120,7 +120,7 @@ private:
 
     italicsButton = new <a href="tqpushbutton.html">TQPushButton</a>( "Italics", this,
                                                    "pushbutton3" );
-    italicsButton-&gt;<a href="tqwidget.html#setFont">setFont</a>( TQFont( "lucida", 12, TQFont::Bold, TRUE ) );
+    italicsButton-&gt;<a href="tqwidget.html#setFont">setFont</a>( TQFont( "lucida", 12, TQFont::Bold, true ) );
     <a href="tqobject.html#connect">connect</a>( italicsButton, TQ_SIGNAL( <a href="tqbutton.html#clicked">clicked</a>() ),
              this, TQ_SLOT( setItalics() ) );
 
@@ -133,7 +133,7 @@ void <a name="f591"></a>Viewer::setDefault()
 <a name="x2843"></a>    font.<a href="tqfont.html#setPointSize">setPointSize</a>( 24 );
 
 <a name="x2846"></a>    font.<a href="tqfont.html#setWeight">setWeight</a>( TQFont::Bold );
-<a name="x2845"></a>    font.<a href="tqfont.html#setUnderline">setUnderline</a>( TRUE );
+<a name="x2845"></a>    font.<a href="tqfont.html#setUnderline">setUnderline</a>( true );
 
     greetings-&gt;<a href="tqwidget.html#setFont">setFont</a>( font );
 
@@ -154,7 +154,7 @@ void <a name="f593"></a>Viewer::setItalics()
     <a href="tqfont.html">TQFont</a> font( "Tokyo" );
     font.<a href="tqfont.html#setPointSize">setPointSize</a>( 32 );
     font.<a href="tqfont.html#setWeight">setWeight</a>( TQFont::Bold );
-<a name="x2842"></a>    font.<a href="tqfont.html#setItalic">setItalic</a>( TRUE );
+<a name="x2842"></a>    font.<a href="tqfont.html#setItalic">setItalic</a>( true );
 
     greetings-&gt;<a href="tqwidget.html#setFont">setFont</a>( font );
 

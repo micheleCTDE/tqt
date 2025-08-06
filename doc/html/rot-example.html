@@ -117,17 +117,17 @@ private:
 
 void <a name="f433"></a>Rot13::changeLeft()
 {
-<a name="x1371"></a>    left-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( TRUE );
+<a name="x1371"></a>    left-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( true );
 <a name="x1374"></a><a name="x1373"></a>    left-&gt;<a href="tqtextedit.html#setText">setText</a>( rot13( right-&gt;<a href="tqtextedit.html#text">text</a>() ) );
-    left-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( FALSE );
+    left-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( false );
 }
 
 
 void <a name="f434"></a>Rot13::changeRight()
 {
-    right-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( TRUE );
+    right-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( true );
     right-&gt;<a href="tqtextedit.html#setText">setText</a>( rot13( left-&gt;<a href="tqtextedit.html#text">text</a>() ) );
-    right-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( FALSE );
+    right-&gt;<a href="tqobject.html#blockSignals">blockSignals</a>( false );
 }
 
 

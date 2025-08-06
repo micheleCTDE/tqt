@@ -60,7 +60,7 @@ support <tt>INSERT</tt>, <tt>UPDATE</tt> or <tt>DELETE</tt> operations.
     ...
     TQSqlSelectCursor* cur = new TQSqlSelectCursor( "SELECT id, firstname, lastname FROM author" );
     <a href="tqdatatable.html">TQDataTable</a>* table = new <a href="tqdatatable.html">TQDataTable</a>( this );
-    table-&gt;<a href="tqdatatable.html#setSqlCursor">setSqlCursor</a>( cur, TRUE, TRUE );
+    table-&gt;<a href="tqdatatable.html#setSqlCursor">setSqlCursor</a>( cur, true, true );
     table-&gt;<a href="tqdatatable.html#refresh">refresh</a>();
     ...
     cur-&gt;<a href="tqsqlquery.html#exec">exec</a>( "SELECT * FROM books" );

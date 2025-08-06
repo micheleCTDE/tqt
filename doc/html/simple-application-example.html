@@ -259,7 +259,7 @@ void <a name="f462"></a>ApplicationWindow::load( const <a href="tqstring.html">T
 
     <a href="tqtextstream.html">TQTextStream</a> ts( &amp;f );
 <a name="x1589"></a><a name="x1586"></a>    e-&gt;<a href="tqtextedit.html#setText">setText</a>( ts.<a href="tqtextstream.html#read">read</a>() );
-<a name="x1585"></a>    e-&gt;<a href="tqtextedit.html#setModified">setModified</a>( FALSE );
+<a name="x1585"></a>    e-&gt;<a href="tqtextedit.html#setModified">setModified</a>( false );
     <a href="tqwidget.html#setCaption">setCaption</a>( fileName );
     <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( "Loaded document " + fileName, 2000 );
 }
@@ -284,7 +284,7 @@ void <a name="f463"></a>ApplicationWindow::save()
     t &lt;&lt; text;
     f.<a href="tqfile.html#close">close</a>();
 
-    e-&gt;<a href="tqtextedit.html#setModified">setModified</a>( FALSE );
+    e-&gt;<a href="tqtextedit.html#setModified">setModified</a>( false );
 
     <a href="tqwidget.html#setCaption">setCaption</a>( filename );
 
@@ -307,7 +307,7 @@ void <a name="f464"></a>ApplicationWindow::saveAs()
 
 void <a name="f465"></a>ApplicationWindow::print()
 {
-<a name="x1568"></a>    printer-&gt;<a href="tqprinter.html#setFullPage">setFullPage</a>( TRUE );
+<a name="x1568"></a>    printer-&gt;<a href="tqprinter.html#setFullPage">setFullPage</a>( true );
 <a name="x1569"></a>    if ( printer-&gt;<a href="tqprinter.html#setup">setup</a>(this) ) {               // printer dialog
         <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( "Printing..." );
         <a href="tqpainter.html">TQPainter</a> p;
@@ -338,7 +338,7 @@ void <a name="f465"></a>ApplicationWindow::print()
                 break;
 <a name="x1567"></a>            printer-&gt;<a href="tqprinter.html#newPage">newPage</a>();
             page++;
-        } while (TRUE);
+        } while (true);
 
         <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( "Printing completed", 2000 );
     } else {

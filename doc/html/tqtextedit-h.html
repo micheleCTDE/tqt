@@ -266,7 +266,7 @@ public:
 
     void getSelection( int *paraFrom, int *indexFrom,
 		    int *paraTo, int *indexTo, int selNum = 0 ) const;
-    virtual bool find( const TQString &amp;expr, bool cs, bool wo, bool forward = TRUE,
+    virtual bool find( const TQString &amp;expr, bool cs, bool wo, bool forward = true,
 		       int *para = 0, int *index = 0 );
 
     int paragraphs() const;
@@ -362,7 +362,7 @@ public slots:
     virtual void setText( const TQString &amp;txt, const TQString &amp;context );
     virtual void setTextFormat( TextFormat f );
 
-    virtual void selectAll( bool select = TRUE );
+    virtual void selectAll( bool select = true );
     virtual void setTabStopWidth( int ts );
     virtual void zoomIn( int range );
     virtual void zoomIn() { zoomIn( 1 ); }
@@ -417,7 +417,7 @@ public slots:
     void insert( const TQString &amp;text, uint insertionFlags = CheckNewLines | RemoveSelected ); // ## virtual in 4.0
 
     // obsolete
-    virtual void insert( const TQString &amp;text, bool, bool = TRUE, bool = TRUE );
+    virtual void insert( const TQString &amp;text, bool, bool = true, bool = true );
 
     virtual void insertAt( const TQString &amp;text, int para, int index );
     virtual void removeParagraph( int para );
@@ -526,7 +526,7 @@ private:
     void updateCursor( const TQPoint &amp; pos );
     void handleMouseMove( const TQPoint&amp; pos );
     void drawContents( TQPainter * );
-    virtual bool linksEnabled() const { return FALSE; }
+    virtual bool linksEnabled() const { return false; }
     void init();
     void checkUndoRedoInfo( UndoRedoInfo::Type t );
     void updateCurrentFormat();
@@ -546,7 +546,7 @@ private:
     virtual void emitHighlighted( const TQString &amp; ) {}
     virtual void emitLinkClicked( const TQString &amp; ) {}
 
-    void readFormats( TQTextCursor &amp;c1, TQTextCursor &amp;c2, TQTextString &amp;text, bool fillStyles = FALSE );
+    void readFormats( TQTextCursor &amp;c1, TQTextCursor &amp;c2, TQTextString &amp;text, bool fillStyles = false );
     void clearUndoRedo();
     void paintDocument( bool drawAll, TQPainter *p, int cx = -1, int cy = -1, int cw = -1, int ch = -1 );
     void moveCursor( CursorAction action );

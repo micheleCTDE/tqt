@@ -142,12 +142,12 @@ exception event).
 <h3 class=fn>bool <a name="isEnabled"></a>TQSocketNotifier::isEnabled () const
 </h3>
 
-<p> Returns TRUE if the notifier is enabled; otherwise returns FALSE.
+<p> Returns true if the notifier is enabled; otherwise returns false.
 <p> <p>See also <a href="#setEnabled">setEnabled</a>().
 
 <h3 class=fn>void <a name="setEnabled"></a>TQSocketNotifier::setEnabled ( bool&nbsp;enable )<tt> [virtual]</tt>
 </h3>
-Enables the notifier if <em>enable</em> is TRUE or disables it if <em>enable</em> is FALSE.
+Enables the notifier if <em>enable</em> is true or disables it if <em>enable</em> is false.
 <p> The notifier is enabled by default.
 <p> If the notifier is enabled, it emits the <a href="#activated">activated</a>() signal
 whenever a socket event corresponding to its <a href="#type">type</a> occurs. If it is disabled, it ignores socket events

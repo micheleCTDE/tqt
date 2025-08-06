@@ -161,7 +161,7 @@
 /*!
     \fn bool TQIntDict::isEmpty() const
 
-    Returns TRUE if the dictionary is empty; otherwise returns FALSE.
+    Returns true if the dictionary is empty; otherwise returns false.
 
     \sa count()
 */
@@ -207,8 +207,8 @@
     \fn bool TQIntDict::remove( long key )
 
     Removes the item associated with \a key from the dictionary.
-    Returns TRUE if successful, i.e. if the \a key is in the
-    dictionary; otherwise returns FALSE.
+    Returns true if successful, i.e. if the \a key is in the
+    dictionary; otherwise returns false.
 
     If there are two or more items with equal keys, then the most
     recently inserted item will be removed.
@@ -384,7 +384,7 @@
 /*!
     \fn bool TQIntDictIterator::isEmpty() const
 
-    Returns TRUE if the dictionary is empty; otherwise eturns FALSE.
+    Returns true if the dictionary is empty; otherwise eturns false.
 
     \sa count()
 */

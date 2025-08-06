@@ -39,7 +39,7 @@ body { background: #ffffff; color: black; }
 <ul>
 <li class=fn>enum <a href="#Icon-enum"><b>Icon</b></a> { NoIcon = 0, Information = 1, Warning = 2, Critical = 3, Question = 4 }</li>
 <li class=fn><a href="#TQMessageBox"><b>TQMessageBox</b></a> ( TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
-<li class=fn><a href="#TQMessageBox-2"><b>TQMessageBox</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;caption, const&nbsp;TQString&nbsp;&amp;&nbsp;text, Icon&nbsp;icon, int&nbsp;button0, int&nbsp;button1, int&nbsp;button2, TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = TRUE, WFlags&nbsp;f = WStyle_DialogBorder )</li>
+<li class=fn><a href="#TQMessageBox-2"><b>TQMessageBox</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;caption, const&nbsp;TQString&nbsp;&amp;&nbsp;text, Icon&nbsp;icon, int&nbsp;button0, int&nbsp;button1, int&nbsp;button2, TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = true, WFlags&nbsp;f = WStyle_DialogBorder )</li>
 <li class=fn><a href="#~TQMessageBox"><b>~TQMessageBox</b></a> ()</li>
 <li class=fn>TQString <a href="#text"><b>text</b></a> () const</li>
 <li class=fn>void <a href="#setText"><b>setText</b></a> ( const TQString &amp; )</li>
@@ -322,7 +322,7 @@ becomes modal relative to <em>parent</em>.
 <p> The <em>parent</em> and <em>name</em> arguments are passed to the <a href="tqdialog.html">TQDialog</a>
 constructor.
 
-<h3 class=fn><a name="TQMessageBox-2"></a>TQMessageBox::TQMessageBox ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;caption, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, <a href="tqmessagebox.html#Icon-enum">Icon</a>&nbsp;icon, int&nbsp;button0, int&nbsp;button1, int&nbsp;button2, <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = TRUE, WFlags&nbsp;f = WStyle_DialogBorder )
+<h3 class=fn><a name="TQMessageBox-2"></a>TQMessageBox::TQMessageBox ( const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;caption, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, <a href="tqmessagebox.html#Icon-enum">Icon</a>&nbsp;icon, int&nbsp;button0, int&nbsp;button1, int&nbsp;button2, <a href="tqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = true, WFlags&nbsp;f = WStyle_DialogBorder )
 </h3>
 Constructs a message box with a <em>caption</em>, a <em>text</em>, an <em>icon</em>,
 and up to three buttons.
@@ -372,7 +372,7 @@ pressed).
 <p> If <em>parent</em> is 0, the message box becomes an application-global
 modal dialog box. If <em>parent</em> is a widget, the message box
 becomes modal relative to <em>parent</em>.
-<p> If <em>modal</em> is TRUE the message box is modal; otherwise it
+<p> If <em>modal</em> is true the message box is modal; otherwise it
 is modeless.
 <p> The <em>parent</em>, <em>name</em>, <em>modal</em>, and <em>f</em> arguments are passed to
 the <a href="tqdialog.html">TQDialog</a> constructor.

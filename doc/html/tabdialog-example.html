@@ -118,7 +118,7 @@ void <a name="f201"></a>TabDialog::setupTab1()
     fname-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();
 
     (void)new <a href="tqlabel.html">TQLabel</a>( "Path:", tab1 );
-    <a href="tqlabel.html">TQLabel</a> *path = new <a href="tqlabel.html">TQLabel</a>( fileinfo.dirPath( TRUE ), tab1 );
+    <a href="tqlabel.html">TQLabel</a> *path = new <a href="tqlabel.html">TQLabel</a>( fileinfo.dirPath( true ), tab1 );
 <a name="x52"></a>    path-&gt;<a href="tqframe.html#setFrameStyle">setFrameStyle</a>( TQFrame::Panel | TQFrame::Sunken );
 
     (void)new <a href="tqlabel.html">TQLabel</a>( "Size:", tab1 );
@@ -146,15 +146,15 @@ void <a name="f202"></a>TabDialog::setupTab2()
 
     <a href="tqcheckbox.html">TQCheckBox</a> *readable = new <a href="tqcheckbox.html">TQCheckBox</a>( "Readable", bg );
     if ( fileinfo.isReadable() )
-<a name="x51"></a>        readable-&gt;<a href="tqcheckbox.html#setChecked">setChecked</a>( TRUE );
+<a name="x51"></a>        readable-&gt;<a href="tqcheckbox.html#setChecked">setChecked</a>( true );
 
     <a href="tqcheckbox.html">TQCheckBox</a> *writable = new <a href="tqcheckbox.html">TQCheckBox</a>( "Writeable", bg );
     if ( fileinfo.isWritable() )
-        writable-&gt;<a href="tqcheckbox.html#setChecked">setChecked</a>( TRUE );
+        writable-&gt;<a href="tqcheckbox.html#setChecked">setChecked</a>( true );
 
     <a href="tqcheckbox.html">TQCheckBox</a> *executable = new <a href="tqcheckbox.html">TQCheckBox</a>( "Executable", bg );
     if ( fileinfo.isExecutable() )
-        executable-&gt;<a href="tqcheckbox.html#setChecked">setChecked</a>( TRUE );
+        executable-&gt;<a href="tqcheckbox.html#setChecked">setChecked</a>( true );
 
     <a href="tqbuttongroup.html">TQButtonGroup</a> *bg2 = new <a href="tqbuttongroup.html">TQButtonGroup</a>( 2, TQGroupBox::Horizontal, "Owner", tab2 );
 

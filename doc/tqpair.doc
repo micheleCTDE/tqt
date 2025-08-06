@@ -113,7 +113,7 @@
 /*!
     \fn bool operator==( const TQPair<T1, T2>& x, const TQPair<T1, T2>& y )
 
-    Returns TRUE if \a x is equal to \a y; otherwise returns FALSE.
+    Returns true if \a x is equal to \a y; otherwise returns false.
     Two TQPairs are equal if both their \c first and \c second elements
     are equal.
 */
@@ -121,7 +121,7 @@
 /*!
     \fn bool operator<( const TQPair<T1, T2>& x, const TQPair<T1, T2>& y )
 
-    Returns TRUE if \a x is less than \a y; otherwise returns FALSE.
+    Returns true if \a x is less than \a y; otherwise returns false.
     \a x is less than \a y if x.first is less than y.first, or if
     x.second is less than y.second and x.first is the same as y.first.
 

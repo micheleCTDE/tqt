@@ -54,10 +54,10 @@ text will be used as the menu text. There is no default menu text.
     <name>TQAction::on</name>
     <doc href="tqaction.html#on-prop">
 &lt;p&gt;This property holds whether a toggle action is on.
-&lt;p&gt;This property is always on (TRUE) for command actions and
+&lt;p&gt;This property is always on (true) for command actions and
 &lt;a href="tqactiongroup.html"&gt;TQActionGroup&lt;/a&gt;s; &lt;a href="tqaction.html#setOn"&gt;setOn&lt;/a&gt;() has no effect on them. For action's
-where &lt;a href="tqaction.html#isToggleAction"&gt;isToggleAction&lt;/a&gt;() is TRUE, this property's default value is
-off (FALSE).
+where &lt;a href="tqaction.html#isToggleAction"&gt;isToggleAction&lt;/a&gt;() is true, this property's default value is
+off (false).
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqaction.html#toggleAction-prop"&gt;toggleAction&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqaction.html#setOn"&gt;setOn&lt;/a&gt;() and get this property's value with &lt;a href="tqaction.html#isOn"&gt;isOn&lt;/a&gt;().
@@ -80,7 +80,7 @@ toplevel parent widget provides.
     <name>TQAction::text</name>
     <doc href="tqaction.html#text-prop">
 &lt;p&gt;This property holds the action's descriptive text.
-&lt;p&gt;If &lt;a href="tqmainwindow.html#usesTextLabel-prop"&gt;TQMainWindow::usesTextLabel&lt;/a&gt; is TRUE, the text appears as a
+&lt;p&gt;If &lt;a href="tqmainwindow.html#usesTextLabel-prop"&gt;TQMainWindow::usesTextLabel&lt;/a&gt; is true, the text appears as a
 label in the relevant tool button. It also serves as the default
 text in menus and tool tips if these have not been specifically
 defined. There is no default text.
@@ -96,13 +96,13 @@ defined. There is no default text.
 &lt;p&gt;A toggle action is one which has an on/off state. For example a
 Bold toolbar button is either on or off. An action which is not a
 toggle action is a command action; a command action is simply
-executed, e.g. file save. This property's default is FALSE.
+executed, e.g. file save. This property's default is false.
 &lt;p&gt; In some situations, the state of one toggle action should depend
 on the state of others. For example, "Left Align", "Center" and
 "Right Align" toggle actions are mutually exclusive. To achieve
 exclusive toggling, add the relevant toggle actions to a
 &lt;a href="tqactiongroup.html"&gt;TQActionGroup&lt;/a&gt; with the &lt;a href="tqactiongroup.html#exclusive-prop"&gt;TQActionGroup::exclusive&lt;/a&gt; property set to
-TRUE.
+true.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqaction.html#setToggleAction"&gt;setToggleAction&lt;/a&gt;() and get this property's value with &lt;a href="tqaction.html#isToggleAction"&gt;isToggleAction&lt;/a&gt;().
 </doc>
@@ -126,8 +126,8 @@ text.
     <name>TQAction::visible</name>
     <doc href="tqaction.html#visible-prop">
 &lt;p&gt;This property holds whether the action can be seen (e.g. in menus and toolbars).
-&lt;p&gt;If &lt;em&gt;visible&lt;/em&gt; is TRUE the action can be seen (e.g. in menus and
-toolbars) and chosen by the user; if &lt;em&gt;visible&lt;/em&gt; is FALSE the
+&lt;p&gt;If &lt;em&gt;visible&lt;/em&gt; is true the action can be seen (e.g. in menus and
+toolbars) and chosen by the user; if &lt;em&gt;visible&lt;/em&gt; is false the
 action cannot be seen or chosen by the user.
 &lt;p&gt; Actions which are not visible are &lt;em&gt;not&lt;/em&gt; grayed out; they do not
 appear at all.
@@ -152,7 +152,7 @@ action. The text may contain rich text (HTML-like tags -- see
     <name>TQActionGroup::exclusive</name>
     <doc href="tqactiongroup.html#exclusive-prop">
 &lt;p&gt;This property holds whether the action group does exclusive toggling.
-&lt;p&gt;If exclusive is TRUE only one toggle action in the action group
+&lt;p&gt;If exclusive is true only one toggle action in the action group
 can ever be active at any one time. If the user chooses another
 toggle action in the group the one they chose becomes active and
 the one that was active becomes inactive.
@@ -176,7 +176,7 @@ property.
 calls to their &lt;a href="tqaction.html#setVisible"&gt;TQAction::setVisible&lt;/a&gt;(),
 &lt;a href="tqaction.html#setEnabled"&gt;TQAction::setEnabled&lt;/a&gt;(), and
 &lt;a href="tqaction.html#setDisabled"&gt;TQAction::setDisabled&lt;/a&gt;() functions to have no effect.
-&lt;p&gt; This property's default is FALSE.
+&lt;p&gt; This property's default is false.
 &lt;p&gt; 
 &lt;p&gt;Set this property's value with &lt;a href="tqactiongroup.html#setUsesDropDown"&gt;setUsesDropDown&lt;/a&gt;() and get this property's value with &lt;a href="tqactiongroup.html#usesDropDown"&gt;usesDropDown&lt;/a&gt;().
 </doc>
@@ -214,9 +214,9 @@ effect on toggle buttons. autoRepeat is off by default.
     <name>TQButton::down</name>
     <doc href="tqbutton.html#down-prop">
 &lt;p&gt;This property holds whether the button is pressed.
-&lt;p&gt;If this property is TRUE, the button is pressed down. The signals
+&lt;p&gt;If this property is true, the button is pressed down. The signals
 &lt;a href="tqbutton.html#pressed"&gt;pressed&lt;/a&gt;() and &lt;a href="tqbutton.html#clicked"&gt;clicked&lt;/a&gt;() are not emitted if you set this property
-to TRUE. The default is FALSE.
+to true. The default is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqbutton.html#setDown"&gt;setDown&lt;/a&gt;() and get this property's value with &lt;a href="tqbutton.html#isDown"&gt;isDown&lt;/a&gt;().
 </doc>
@@ -225,9 +225,9 @@ to TRUE. The default is FALSE.
     <name>TQButton::exclusiveToggle</name>
     <doc href="tqbutton.html#exclusiveToggle-prop">
 &lt;p&gt;This property holds whether the button is an exclusive toggle.
-&lt;p&gt;If this property is TRUE and the button is in a &lt;a href="tqbuttongroup.html"&gt;TQButtonGroup&lt;/a&gt;, the
+&lt;p&gt;If this property is true and the button is in a &lt;a href="tqbuttongroup.html"&gt;TQButtonGroup&lt;/a&gt;, the
 button can only be toggled off by another one being toggled on.
-The default is FALSE.
+The default is false.
 
 &lt;p&gt;Get this property's value with &lt;a href="tqbutton.html#isExclusiveToggle"&gt;isExclusiveToggle&lt;/a&gt;().
 </doc>
@@ -273,7 +273,7 @@ defined by the text.
     <name>TQButton::toggleButton</name>
     <doc href="tqbutton.html#toggleButton-prop">
 &lt;p&gt;This property holds whether the button is a toggle button.
-&lt;p&gt;The default value is FALSE.
+&lt;p&gt;The default value is false.
 
 &lt;p&gt;Get this property's value with &lt;a href="tqbutton.html#isToggleButton"&gt;isToggleButton&lt;/a&gt;().
 </doc>
@@ -302,9 +302,9 @@ to be repainted.
     <name>TQButtonGroup::exclusive</name>
     <doc href="tqbuttongroup.html#exclusive-prop">
 &lt;p&gt;This property holds whether the button group is exclusive.
-&lt;p&gt;If this property is TRUE, then the buttons in the group are
+&lt;p&gt;If this property is true, then the buttons in the group are
 toggled, and to untoggle a button you must click on another button
-in the group. The default value is FALSE.
+in the group. The default value is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqbuttongroup.html#setExclusive"&gt;setExclusive&lt;/a&gt;() and get this property's value with &lt;a href="tqbuttongroup.html#isExclusive"&gt;isExclusive&lt;/a&gt;().
 </doc>
@@ -313,7 +313,7 @@ in the group. The default value is FALSE.
     <name>TQButtonGroup::radioButtonExclusive</name>
     <doc href="tqbuttongroup.html#radioButtonExclusive-prop">
 &lt;p&gt;This property holds whether the radio buttons in the group are exclusive.
-&lt;p&gt;If this property is TRUE (the default), the &lt;a href="tqradiobutton.html"&gt;radiobuttons&lt;/a&gt; in the group are treated exclusively.
+&lt;p&gt;If this property is true (the default), the &lt;a href="tqradiobutton.html"&gt;radiobuttons&lt;/a&gt; in the group are treated exclusively.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqbuttongroup.html#setRadioButtonExclusive"&gt;setRadioButtonExclusive&lt;/a&gt;() and get this property's value with &lt;a href="tqbuttongroup.html#isRadioButtonExclusive"&gt;isRadioButtonExclusive&lt;/a&gt;().
 </doc>
@@ -336,7 +336,7 @@ off.
     <name>TQCheckBox::checked</name>
     <doc href="tqcheckbox.html#checked-prop">
 &lt;p&gt;This property holds whether the checkbox is checked.
-&lt;p&gt;The default is unchecked, i.e. FALSE.
+&lt;p&gt;The default is unchecked, i.e. false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqcheckbox.html#setChecked"&gt;setChecked&lt;/a&gt;() and get this property's value with &lt;a href="tqcheckbox.html#isChecked"&gt;isChecked&lt;/a&gt;().
 </doc>
@@ -345,7 +345,7 @@ off.
     <name>TQCheckBox::tristate</name>
     <doc href="tqcheckbox.html#tristate-prop">
 &lt;p&gt;This property holds whether the checkbox is a tri-state checkbox.
-&lt;p&gt;The default is two-state, i.e. tri-state is FALSE.
+&lt;p&gt;The default is two-state, i.e. tri-state is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqcheckbox.html#setTristate"&gt;setTristate&lt;/a&gt;() and get this property's value with &lt;a href="tqcheckbox.html#isTristate"&gt;isTristate&lt;/a&gt;().
 </doc>
@@ -355,7 +355,7 @@ off.
     <doc href="tqcombobox.html#autoCompletion-prop">
 &lt;p&gt;This property holds whether auto-completion is enabled.
 &lt;p&gt;This property can only be set for editable comboboxes, for
-non-editable comboboxes it has no effect. It is FALSE by default.
+non-editable comboboxes it has no effect. It is false by default.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setAutoCompletion"&gt;setAutoCompletion&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#autoCompletion"&gt;autoCompletion&lt;/a&gt;().
 </doc>
@@ -364,8 +364,8 @@ non-editable comboboxes it has no effect. It is FALSE by default.
     <name>TQComboBox::autoResize</name>
     <doc href="tqcombobox.html#autoResize-prop"> &lt;p&gt;This property holds whether auto resize is enabled.
 &lt;p&gt;&lt;b&gt;This property is obsolete.&lt;/b&gt; It is provided to keep old source working. We strongly advise against using it in new code.
-&lt;p&gt; If this property is set to TRUE then the combobox will resize itself
-whenever its contents change. The default is FALSE.
+&lt;p&gt; If this property is set to true then the combobox will resize itself
+whenever its contents change. The default is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqcombobox.html#setAutoResize"&gt;setAutoResize&lt;/a&gt;() and get this property's value with &lt;a href="tqcombobox.html#autoResize"&gt;autoResize&lt;/a&gt;().
 </doc>
@@ -406,9 +406,9 @@ combobox's lineedit and presses Enter (and the &lt;a href="tqcombobox.html#inser
 is not &lt;a href="tqcombobox.html#Policy-enum"&gt;NoInsertion&lt;/a&gt;), then what happens is this:
 &lt;ul&gt;
 &lt;li&gt; If the text is not already in the list, the text is inserted.
-&lt;li&gt; If the text is in the list and this property is TRUE (the
+&lt;li&gt; If the text is in the list and this property is true (the
 default), the text is inserted.
-&lt;li&gt; If the text is in the list and this property is FALSE, the text
+&lt;li&gt; If the text is in the list and this property is false, the text
 is &lt;em&gt;not&lt;/em&gt; inserted; instead the item which has matching text becomes
 the current item.
 &lt;/ul&gt;
@@ -423,8 +423,8 @@ setting.
     <name>TQComboBox::editable</name>
     <doc href="tqcombobox.html#editable-prop">
 &lt;p&gt;This property holds whether the combobox is editable.
-&lt;p&gt;This property's default is FALSE. Note that the combobox will be
-cleared if this property is set to TRUE for a 1.x Motif style
+&lt;p&gt;This property's default is false. Note that the combobox will be
+cleared if this property is set to true for a 1.x Motif style
 combobox. To avoid this, use &lt;a href="tqcombobox.html#setEditable"&gt;setEditable&lt;/a&gt;() before inserting any
 items. Also note that the 1.x version of Motif didn't have any
 editable comboboxes, so the combobox will change it's appearance
@@ -466,12 +466,12 @@ than lines, a scrollbar is added.
     <name>TQDataBrowser::autoEdit</name>
     <doc href="tqdatabrowser.html#autoEdit-prop">
 &lt;p&gt;This property holds whether the browser automatically applies edits.
-&lt;p&gt;The default value for this property is TRUE. When the user begins
+&lt;p&gt;The default value for this property is true. When the user begins
 an insertion or an update on a form there are two possible
 outcomes when they navigate to another record:
 &lt;p&gt; &lt;ul&gt;
-&lt;li&gt; the insert or update is is performed -- this occurs if autoEdit is TRUE
-&lt;li&gt; the insert or update is discarded -- this occurs if autoEdit is FALSE
+&lt;li&gt; the insert or update is is performed -- this occurs if autoEdit is true
+&lt;li&gt; the insert or update is discarded -- this occurs if autoEdit is false
 &lt;/ul&gt;
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setAutoEdit"&gt;setAutoEdit&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#autoEdit"&gt;autoEdit&lt;/a&gt;().
@@ -492,10 +492,10 @@ emitted indicating the current position of the default cursor.
     <name>TQDataBrowser::confirmCancels</name>
     <doc href="tqdatabrowser.html#confirmCancels-prop">
 &lt;p&gt;This property holds whether the browser confirms cancel operations.
-&lt;p&gt;If this property is TRUE, all cancels must be confirmed by the
+&lt;p&gt;If this property is true, all cancels must be confirmed by the
 user through a message box (this behavior can be changed by
 overriding the &lt;a href="tqdatabrowser.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;() function), otherwise all cancels
-occur immediately. The default is FALSE.
+occur immediately. The default is false.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt; and &lt;a href="tqdatabrowser.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setConfirmCancels"&gt;setConfirmCancels&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#confirmCancels"&gt;confirmCancels&lt;/a&gt;().
@@ -505,7 +505,7 @@ occur immediately. The default is FALSE.
     <name>TQDataBrowser::confirmDelete</name>
     <doc href="tqdatabrowser.html#confirmDelete-prop">
 &lt;p&gt;This property holds whether the browser confirms deletions.
-&lt;p&gt;If this property is TRUE, the browser confirms deletions,
+&lt;p&gt;If this property is true, the browser confirms deletions,
 otherwise deletions happen immediately.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, and &lt;a href="tqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;().
 
@@ -516,7 +516,7 @@ otherwise deletions happen immediately.
     <name>TQDataBrowser::confirmEdits</name>
     <doc href="tqdatabrowser.html#confirmEdits-prop">
 &lt;p&gt;This property holds whether the browser confirms edits.
-&lt;p&gt;If this property is TRUE, the browser confirms all edit operations
+&lt;p&gt;If this property is true, the browser confirms all edit operations
 (insertions, updates and deletions), otherwise all edit operations
 happen immediately. Confirmation is achieved by presenting the
 user with a message box -- this behavior can be changed by
@@ -530,7 +530,7 @@ reimplementing the &lt;a href="tqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt
     <name>TQDataBrowser::confirmInsert</name>
     <doc href="tqdatabrowser.html#confirmInsert-prop">
 &lt;p&gt;This property holds whether the data browser confirms insertions.
-&lt;p&gt;If this property is TRUE, the browser confirms insertions,
+&lt;p&gt;If this property is true, the browser confirms insertions,
 otherwise insertions happen immediately.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;, and &lt;a href="tqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;().
 
@@ -541,7 +541,7 @@ otherwise insertions happen immediately.
     <name>TQDataBrowser::confirmUpdate</name>
     <doc href="tqdatabrowser.html#confirmUpdate-prop">
 &lt;p&gt;This property holds whether the browser confirms updates.
-&lt;p&gt;If this property is TRUE, the browser confirms updates, otherwise
+&lt;p&gt;If this property is true, the browser confirms updates, otherwise
 updates happen immediately.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatabrowser.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="tqdatabrowser.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;, and &lt;a href="tqdatabrowser.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;().
 
@@ -566,7 +566,7 @@ a SQL WHERE clause without the WHERE keyword, e.g. "id&gt;1000",
     <name>TQDataBrowser::readOnly</name>
     <doc href="tqdatabrowser.html#readOnly-prop">
 &lt;p&gt;This property holds whether the browser is read-only.
-&lt;p&gt;The default is FALSE, i.e. data can be edited. If the data browser
+&lt;p&gt;The default is false, i.e. data can be edited. If the data browser
 is read-only, no database edits will be allowed.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdatabrowser.html#setReadOnly"&gt;setReadOnly&lt;/a&gt;() and get this property's value with &lt;a href="tqdatabrowser.html#isReadOnly"&gt;isReadOnly&lt;/a&gt;().
@@ -600,12 +600,12 @@ over a copy, e.g.
     <name>TQDataTable::autoEdit</name>
     <doc href="tqdatatable.html#autoEdit-prop">
 &lt;p&gt;This property holds whether the data table automatically applies edits.
-&lt;p&gt;The default value for this property is TRUE. When the user begins
+&lt;p&gt;The default value for this property is true. When the user begins
 an insert or update in the table there are two possible outcomes
 when they navigate to another record:
 &lt;p&gt; &lt;ol type=1&gt;
-&lt;li&gt; the insert or update is is performed -- this occurs if autoEdit is TRUE
-&lt;li&gt; the insert or update is abandoned -- this occurs if autoEdit is FALSE
+&lt;li&gt; the insert or update is is performed -- this occurs if autoEdit is true
+&lt;li&gt; the insert or update is abandoned -- this occurs if autoEdit is false
 &lt;/ol&gt;
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setAutoEdit"&gt;setAutoEdit&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#autoEdit"&gt;autoEdit&lt;/a&gt;().
@@ -615,10 +615,10 @@ when they navigate to another record:
     <name>TQDataTable::confirmCancels</name>
     <doc href="tqdatatable.html#confirmCancels-prop">
 &lt;p&gt;This property holds whether the data table confirms cancel operations.
-&lt;p&gt;If the confirmCancel property is TRUE, all cancels must be
+&lt;p&gt;If the confirmCancel property is true, all cancels must be
 confirmed by the user through a message box (this behavior can be
 changed by overriding the &lt;a href="tqdatatable.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;() function), otherwise all
-cancels occur immediately. The default is FALSE.
+cancels occur immediately. The default is false.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatatable.html#confirmEdits-prop"&gt;confirmEdits&lt;/a&gt; and &lt;a href="tqdatatable.html#confirmCancel"&gt;confirmCancel&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdatatable.html#setConfirmCancels"&gt;setConfirmCancels&lt;/a&gt;() and get this property's value with &lt;a href="tqdatatable.html#confirmCancels"&gt;confirmCancels&lt;/a&gt;().
@@ -628,7 +628,7 @@ cancels occur immediately. The default is FALSE.
     <name>TQDataTable::confirmDelete</name>
     <doc href="tqdatatable.html#confirmDelete-prop">
 &lt;p&gt;This property holds whether the data table confirms delete operations.
-&lt;p&gt;If the confirmDelete property is TRUE, all deletions must be
+&lt;p&gt;If the confirmDelete property is true, all deletions must be
 confirmed by the user through a message box (this behaviour can be
 changed by overriding the &lt;a href="tqdatatable.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function), otherwise all
 delete operations occur immediately.
@@ -641,7 +641,7 @@ delete operations occur immediately.
     <name>TQDataTable::confirmEdits</name>
     <doc href="tqdatatable.html#confirmEdits-prop">
 &lt;p&gt;This property holds whether the data table confirms edit operations.
-&lt;p&gt;If the confirmEdits property is TRUE, the data table confirms all
+&lt;p&gt;If the confirmEdits property is true, the data table confirms all
 edit operations (inserts, updates and deletes). Finer control of
 edit confirmation can be achieved using &lt;a href="tqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt; and &lt;a href="tqdatatable.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqdatatable.html#confirmCancels-prop"&gt;confirmCancels&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmInsert-prop"&gt;confirmInsert&lt;/a&gt;, &lt;a href="tqdatatable.html#confirmUpdate-prop"&gt;confirmUpdate&lt;/a&gt;, and &lt;a href="tqdatatable.html#confirmDelete-prop"&gt;confirmDelete&lt;/a&gt;.
@@ -653,7 +653,7 @@ edit confirmation can be achieved using &lt;a href="tqdatatable.html#confirmCanc
     <name>TQDataTable::confirmInsert</name>
     <doc href="tqdatatable.html#confirmInsert-prop">
 &lt;p&gt;This property holds whether the data table confirms insert operations.
-&lt;p&gt;If the confirmInsert property is TRUE, all insertions must be
+&lt;p&gt;If the confirmInsert property is true, all insertions must be
 confirmed by the user through a message box (this behaviour can be
 changed by overriding the &lt;a href="tqdatatable.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function), otherwise all
 insert operations occur immediately.
@@ -666,7 +666,7 @@ insert operations occur immediately.
     <name>TQDataTable::confirmUpdate</name>
     <doc href="tqdatatable.html#confirmUpdate-prop">
 &lt;p&gt;This property holds whether the data table confirms update operations.
-&lt;p&gt;If the confirmUpdate property is TRUE, all updates must be
+&lt;p&gt;If the confirmUpdate property is true, all updates must be
 confirmed by the user through a message box (this behaviour can be
 changed by overriding the &lt;a href="tqdatatable.html#confirmEdit"&gt;confirmEdit&lt;/a&gt;() function), otherwise all
 update operations occur immediately.
@@ -775,9 +775,9 @@ table. The default value is "True".
     <name>TQDateEdit::autoAdvance</name>
     <doc href="tqdateedit.html#autoAdvance-prop">
 &lt;p&gt;This property holds whether the editor automatically advances to the next section.
-&lt;p&gt;If autoAdvance is TRUE, the editor will automatically advance
+&lt;p&gt;If autoAdvance is true, the editor will automatically advance
 focus to the next date section if a user has completed a section.
-The default is FALSE.
+The default is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdateedit.html#setAutoAdvance"&gt;setAutoAdvance&lt;/a&gt;() and get this property's value with &lt;a href="tqdateedit.html#autoAdvance"&gt;autoAdvance&lt;/a&gt;().
 </doc>
@@ -900,7 +900,7 @@ between each notch.
     <name>TQDial::notchesVisible</name>
     <doc href="tqdial.html#notchesVisible-prop">
 &lt;p&gt;This property holds whether the notches are shown.
-&lt;p&gt;If TRUE, the notches are shown. If FALSE (the default) notches are
+&lt;p&gt;If true, the notches are shown. If false (the default) notches are
 not shown.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setNotchesVisible"&gt;setNotchesVisible&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#notchesVisible"&gt;notchesVisible&lt;/a&gt;().
@@ -921,7 +921,7 @@ page step is different from the previous setting.
     <name>TQDial::tracking</name>
     <doc href="tqdial.html#tracking-prop">
 &lt;p&gt;This property holds whether tracking is enabled.
-&lt;p&gt;If TRUE (the default), tracking is enabled. This means that the
+&lt;p&gt;If true (the default), tracking is enabled. This means that the
 arrow can be moved using the mouse; otherwise the arrow cannot be
 moved with the mouse.
 
@@ -943,10 +943,10 @@ moved with the mouse.
     <name>TQDial::wrapping</name>
     <doc href="tqdial.html#wrapping-prop">
 &lt;p&gt;This property holds whether wrapping is enabled.
-&lt;p&gt;If TRUE, wrapping is enabled. This means that the arrow can be
+&lt;p&gt;If true, wrapping is enabled. This means that the arrow can be
 turned around 360°. Otherwise there is some space at the bottom of
 the dial which is skipped by the arrow.
-&lt;p&gt; This property's default is FALSE.
+&lt;p&gt; This property's default is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdial.html#setWrapping"&gt;setWrapping&lt;/a&gt;() and get this property's value with &lt;a href="tqdial.html#wrapping"&gt;wrapping&lt;/a&gt;().
 </doc>
@@ -1024,12 +1024,12 @@ choices are &lt;a href="tqdockwindow.html#CloseMode-enum"&gt;Never&lt;/a&gt;, &l
     <doc href="tqdockwindow.html#horizontallyStretchable-prop">
 &lt;p&gt;This property holds whether the dock window is horizontally stretchable.
 &lt;p&gt;A dock window is horizontally stretchable if you call
-&lt;a href="tqdockwindow.html#setHorizontallyStretchable"&gt;setHorizontallyStretchable&lt;/a&gt;(TRUE) or &lt;a href="tqdockwindow.html#setResizeEnabled"&gt;setResizeEnabled&lt;/a&gt;(TRUE).
+&lt;a href="tqdockwindow.html#setHorizontallyStretchable"&gt;setHorizontallyStretchable&lt;/a&gt;(true) or &lt;a href="tqdockwindow.html#setResizeEnabled"&gt;setResizeEnabled&lt;/a&gt;(true).
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqdockwindow.html#resizeEnabled-prop"&gt;resizeEnabled&lt;/a&gt;.
 
 &lt;p&gt;Bugs and limitations:
 &lt;ul&gt;
-&lt;li&gt; Strecthability is broken. You must call setResizeEnabled(TRUE) to get
+&lt;li&gt; Strecthability is broken. You must call setResizeEnabled(true) to get
 proper behavior and even then TQDockWindow does not limit stretchablilty.
 &lt;/ul&gt;
 &lt;p&gt;Set this property's value with &lt;a href="tqdockwindow.html#setHorizontallyStretchable"&gt;setHorizontallyStretchable&lt;/a&gt;() and get this property's value with &lt;a href="tqdockwindow.html#isHorizontallyStretchable"&gt;isHorizontallyStretchable&lt;/a&gt;().
@@ -1039,7 +1039,7 @@ proper behavior and even then TQDockWindow does not limit stretchablilty.
     <name>TQDockWindow::movingEnabled</name>
     <doc href="tqdockwindow.html#movingEnabled-prop">
 &lt;p&gt;This property holds whether the user can move the dock window within the dock area, move the dock window to another dock area, or float the dock window.
-&lt;p&gt;This property is TRUE by default.
+&lt;p&gt;This property is true by default.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdockwindow.html#setMovingEnabled"&gt;setMovingEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqdockwindow.html#isMovingEnabled"&gt;isMovingEnabled&lt;/a&gt;().
 </doc>
@@ -1048,7 +1048,7 @@ proper behavior and even then TQDockWindow does not limit stretchablilty.
     <name>TQDockWindow::newLine</name>
     <doc href="tqdockwindow.html#newLine-prop">
 &lt;p&gt;This property holds whether the dock window prefers to start a new line in the dock area.
-&lt;p&gt;The default is FALSE, i.e. the dock window doesn't require a new
+&lt;p&gt;The default is false, i.e. the dock window doesn't require a new
 line in the dock area.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdockwindow.html#setNewLine"&gt;setNewLine&lt;/a&gt;() and get this property's value with &lt;a href="tqdockwindow.html#newLine"&gt;newLine&lt;/a&gt;().
@@ -1067,7 +1067,7 @@ line in the dock area.
     <name>TQDockWindow::opaqueMoving</name>
     <doc href="tqdockwindow.html#opaqueMoving-prop">
 &lt;p&gt;This property holds whether the dock window will be shown normally whilst it is being moved.
-&lt;p&gt;If this property is FALSE, (the default), the dock window will be
+&lt;p&gt;If this property is false, (the default), the dock window will be
 represented by an outline rectangle whilst it is being moved.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Currently opaque moving has some problems and we do not
 recommend using it at this time. We expect to fix these problems
@@ -1084,8 +1084,8 @@ in a future release.
 handles inside a dock area and like every other top level window
 when floating.
 &lt;p&gt; A dock window is both horizontally and vertically stretchable if
-you call &lt;a href="tqdockwindow.html#setResizeEnabled"&gt;setResizeEnabled&lt;/a&gt;(TRUE).
-&lt;p&gt; This property is FALSE by default.
+you call &lt;a href="tqdockwindow.html#setResizeEnabled"&gt;setResizeEnabled&lt;/a&gt;(true).
+&lt;p&gt; This property is false by default.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqdockwindow.html#verticallyStretchable-prop"&gt;verticallyStretchable&lt;/a&gt; and &lt;a href="tqdockwindow.html#horizontallyStretchable-prop"&gt;horizontallyStretchable&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqdockwindow.html#setResizeEnabled"&gt;setResizeEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqdockwindow.html#isResizeEnabled"&gt;isResizeEnabled&lt;/a&gt;().
@@ -1101,7 +1101,7 @@ you call &lt;a href="tqdockwindow.html#setResizeEnabled"&gt;setResizeEnabled&lt;
 
 &lt;p&gt;Bugs and limitations:
 &lt;ul&gt;
-&lt;li&gt; Strecthability is broken. You must call setResizeEnabled(TRUE) to get
+&lt;li&gt; Strecthability is broken. You must call setResizeEnabled(true) to get
 proper behavior and even then TQDockWindow does not limit stretchablilty.
 &lt;/ul&gt;
 &lt;p&gt;Get this property's value with &lt;a href="tqdockwindow.html#isStretchable"&gt;isStretchable&lt;/a&gt;().
@@ -1112,12 +1112,12 @@ proper behavior and even then TQDockWindow does not limit stretchablilty.
     <doc href="tqdockwindow.html#verticallyStretchable-prop">
 &lt;p&gt;This property holds whether the dock window is vertically stretchable.
 &lt;p&gt;A dock window is vertically stretchable if you call
-&lt;a href="tqdockwindow.html#setVerticallyStretchable"&gt;setVerticallyStretchable&lt;/a&gt;(TRUE) or &lt;a href="tqdockwindow.html#setResizeEnabled"&gt;setResizeEnabled&lt;/a&gt;(TRUE).
+&lt;a href="tqdockwindow.html#setVerticallyStretchable"&gt;setVerticallyStretchable&lt;/a&gt;(true) or &lt;a href="tqdockwindow.html#setResizeEnabled"&gt;setResizeEnabled&lt;/a&gt;(true).
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqdockwindow.html#resizeEnabled-prop"&gt;resizeEnabled&lt;/a&gt;.
 
 &lt;p&gt;Bugs and limitations:
 &lt;ul&gt;
-&lt;li&gt; Strecthability is broken. You must call setResizeEnabled(TRUE) to get
+&lt;li&gt; Strecthability is broken. You must call setResizeEnabled(true) to get
 proper behavior and even then TQDockWindow does not limit stretchablilty.
 &lt;/ul&gt;
 &lt;p&gt;Set this property's value with &lt;a href="tqdockwindow.html#setVerticallyStretchable"&gt;setVerticallyStretchable&lt;/a&gt;() and get this property's value with &lt;a href="tqdockwindow.html#isVerticallyStretchable"&gt;isVerticallyStretchable&lt;/a&gt;().
@@ -1154,7 +1154,7 @@ proper behavior and even then TQDockWindow does not limit stretchablilty.
     <name>TQFileDialog::contentsPreview</name>
     <doc href="tqfiledialog.html#contentsPreview-prop">
 &lt;p&gt;This property holds whether the file dialog can provide a contents preview of the currently selected file.
-&lt;p&gt;The default is FALSE.
+&lt;p&gt;The default is false.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqfiledialog.html#setContentsPreview"&gt;setContentsPreview&lt;/a&gt;() and &lt;a href="tqfiledialog.html#infoPreview-prop"&gt;infoPreview&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqfiledialog.html#setContentsPreviewEnabled"&gt;setContentsPreviewEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqfiledialog.html#isContentsPreviewEnabled"&gt;isContentsPreviewEnabled&lt;/a&gt;().
@@ -1173,7 +1173,7 @@ proper behavior and even then TQDockWindow does not limit stretchablilty.
     <name>TQFileDialog::infoPreview</name>
     <doc href="tqfiledialog.html#infoPreview-prop">
 &lt;p&gt;This property holds whether the file dialog can provide preview information about the currently selected file.
-&lt;p&gt;The default is FALSE.
+&lt;p&gt;The default is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqfiledialog.html#setInfoPreviewEnabled"&gt;setInfoPreviewEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqfiledialog.html#isInfoPreviewEnabled"&gt;isInfoPreviewEnabled&lt;/a&gt;().
 </doc>
@@ -1250,7 +1250,7 @@ iterate over a copy, e.g.
     <name>TQFileDialog::showHiddenFiles</name>
     <doc href="tqfiledialog.html#showHiddenFiles-prop">
 &lt;p&gt;This property holds whether hidden files are shown in the file dialog.
-&lt;p&gt;The default is FALSE, i.e. don't show hidden files.
+&lt;p&gt;The default is false, i.e. don't show hidden files.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqfiledialog.html#setShowHiddenFiles"&gt;setShowHiddenFiles&lt;/a&gt;() and get this property's value with &lt;a href="tqfiledialog.html#showHiddenFiles"&gt;showHiddenFiles&lt;/a&gt;().
 </doc>
@@ -1422,7 +1422,7 @@ usually to the left.
     <name>TQGroupBox::checkable</name>
     <doc href="tqgroupbox.html#checkable-prop">
 &lt;p&gt;This property holds whether the group box has a checkbox in its title.
-&lt;p&gt;If this property is TRUE, the group box has a checkbox. If the
+&lt;p&gt;If this property is true, the group box has a checkbox. If the
 checkbox is checked (which is the default), the group box's
 children are enabled.
 &lt;p&gt; &lt;a href="tqgroupbox.html#setCheckable"&gt;setCheckable&lt;/a&gt;() controls whether or not the group box has a
@@ -1509,7 +1509,7 @@ This produces "&lt;u&gt;U&lt;/u&gt;ser information"; Alt+U moves the &lt;a href=
     <name>TQHeader::moving</name>
     <doc href="tqheader.html#moving-prop">
 &lt;p&gt;This property holds whether the header sections can be moved.
-&lt;p&gt;If this property is TRUE (the default) the user can move sections.
+&lt;p&gt;If this property is true (the default) the user can move sections.
 If the user moves a section the &lt;a href="tqheader.html#indexChange"&gt;indexChange&lt;/a&gt;() signal is emitted.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqheader.html#setClickEnabled"&gt;setClickEnabled&lt;/a&gt;() and &lt;a href="tqheader.html#setResizeEnabled"&gt;setResizeEnabled&lt;/a&gt;().
 
@@ -1555,7 +1555,7 @@ size parameter otherwise the sizes will be incorrect.
 while the mouse is moved (i.e. when the header is resized),
 otherwise it is only emitted when the mouse button is released at
 the end of resizing.
-&lt;p&gt; Tracking defaults to FALSE.
+&lt;p&gt; Tracking defaults to false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqheader.html#setTracking"&gt;setTracking&lt;/a&gt;() and get this property's value with &lt;a href="tqheader.html#tracking"&gt;tracking&lt;/a&gt;().
 </doc>
@@ -1573,7 +1573,7 @@ the end of resizing.
     <name>TQIconView::autoArrange</name>
     <doc href="tqiconview.html#autoArrange-prop">
 &lt;p&gt;This property holds whether the icon view rearranges its items when a new item is inserted.
-&lt;p&gt;The default is TRUE.
+&lt;p&gt;The default is true.
 &lt;p&gt; Note that if the icon view is not visible at the time of
 insertion, TQIconView defers all position-related work until it is
 shown and then calls &lt;a href="tqiconview.html#arrangeItemsInGrid"&gt;arrangeItemsInGrid&lt;/a&gt;().
@@ -1633,7 +1633,7 @@ normal icon view background is used.
     <name>TQIconView::itemsMovable</name>
     <doc href="tqiconview.html#itemsMovable-prop">
 &lt;p&gt;This property holds whether the user is allowed to move items around in the icon view.
-&lt;p&gt;The default is TRUE.
+&lt;p&gt;The default is true.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqiconview.html#setItemsMovable"&gt;setItemsMovable&lt;/a&gt;() and get this property's value with &lt;a href="tqiconview.html#itemsMovable"&gt;itemsMovable&lt;/a&gt;().
 </doc>
@@ -1681,8 +1681,8 @@ See &lt;a href="tqiconview.html#ResizeMode-enum"&gt;ResizeMode&lt;/a&gt;.
     <name>TQIconView::showToolTips</name>
     <doc href="tqiconview.html#showToolTips-prop">
 &lt;p&gt;This property holds whether the icon view will display a tool tip with the complete text for any truncated item text.
-&lt;p&gt;The default is TRUE. Note that this has no effect if
-&lt;a href="tqiconview.html#setWordWrapIconText"&gt;setWordWrapIconText&lt;/a&gt;() is TRUE, as it is by default.
+&lt;p&gt;The default is true. Note that this has no effect if
+&lt;a href="tqiconview.html#setWordWrapIconText"&gt;setWordWrapIconText&lt;/a&gt;() is true, as it is by default.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqiconview.html#setShowToolTips"&gt;setShowToolTips&lt;/a&gt;() and get this property's value with &lt;a href="tqiconview.html#showToolTips"&gt;showToolTips&lt;/a&gt;().
 </doc>
@@ -1691,8 +1691,8 @@ See &lt;a href="tqiconview.html#ResizeMode-enum"&gt;ResizeMode&lt;/a&gt;.
     <name>TQIconView::sortDirection</name>
     <doc href="tqiconview.html#sortDirection-prop">
 &lt;p&gt;This property holds whether the sort direction for inserting new items is ascending;.
-&lt;p&gt;The default is TRUE (i.e. ascending). This sort direction is only
-meaningful if both &lt;a href="tqiconview.html#sorting"&gt;sorting&lt;/a&gt;() and &lt;a href="tqiconview.html#autoArrange"&gt;autoArrange&lt;/a&gt;() are TRUE.
+&lt;p&gt;The default is true (i.e. ascending). This sort direction is only
+meaningful if both &lt;a href="tqiconview.html#sorting"&gt;sorting&lt;/a&gt;() and &lt;a href="tqiconview.html#autoArrange"&gt;autoArrange&lt;/a&gt;() are true.
 &lt;p&gt; To set the sort direction, use &lt;a href="tqiconview.html#setSorting"&gt;setSorting&lt;/a&gt;()
 
 &lt;p&gt;Get this property's value with &lt;a href="tqiconview.html#sortDirection"&gt;sortDirection&lt;/a&gt;().
@@ -1702,7 +1702,7 @@ meaningful if both &lt;a href="tqiconview.html#sorting"&gt;sorting&lt;/a&gt;() a
     <name>TQIconView::sorting</name>
     <doc href="tqiconview.html#sorting-prop">
 &lt;p&gt;This property holds whether the icon view sorts on insertion.
-&lt;p&gt;The default is FALSE, i.e. no sorting on insertion.
+&lt;p&gt;The default is false, i.e. no sorting on insertion.
 &lt;p&gt; To set the sorting, use &lt;a href="tqiconview.html#setSorting"&gt;setSorting&lt;/a&gt;().
 
 &lt;p&gt;Get this property's value with &lt;a href="tqiconview.html#sorting"&gt;sorting&lt;/a&gt;().
@@ -1722,8 +1722,8 @@ meaningful if both &lt;a href="tqiconview.html#sorting"&gt;sorting&lt;/a&gt;() a
     <name>TQIconView::wordWrapIconText</name>
     <doc href="tqiconview.html#wordWrapIconText-prop">
 &lt;p&gt;This property holds whether the item text will be word-wrapped if it is too long.
-&lt;p&gt;The default is TRUE.
-&lt;p&gt; If this property is FALSE, icon text that is too long is
+&lt;p&gt;The default is true.
+&lt;p&gt; If this property is false, icon text that is too long is
 truncated, and an ellipsis (...) appended to indicate that
 truncation has occurred. The full text can still be seen by the
 user if they hover the mouse because the full text is shown in a
@@ -1780,7 +1780,7 @@ equivalent.
     <name>TQLCDNumber::numDigits</name>
     <doc href="tqlcdnumber.html#numDigits-prop">
 &lt;p&gt;This property holds the current number of digits displayed.
-&lt;p&gt;Corresponds to the current number of digits. If &lt;a href="tqlcdnumber.html#smallDecimalPoint-prop"&gt;TQLCDNumber::smallDecimalPoint&lt;/a&gt; is FALSE, the decimal point occupies
+&lt;p&gt;Corresponds to the current number of digits. If &lt;a href="tqlcdnumber.html#smallDecimalPoint-prop"&gt;TQLCDNumber::smallDecimalPoint&lt;/a&gt; is false, the decimal point occupies
 one digit position.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqlcdnumber.html#smallDecimalPoint-prop"&gt;smallDecimalPoint&lt;/a&gt;.
 
@@ -1811,9 +1811,9 @@ one digit position.
     <name>TQLCDNumber::smallDecimalPoint</name>
     <doc href="tqlcdnumber.html#smallDecimalPoint-prop">
 &lt;p&gt;This property holds the style of the decimal point.
-&lt;p&gt;If TRUE the decimal point is drawn between two digit positions.
+&lt;p&gt;If true the decimal point is drawn between two digit positions.
 Otherwise it occupies a digit position of its own, i.e. is drawn
-in a digit position. The default is FALSE.
+in a digit position. The default is false.
 &lt;p&gt; The inter-digit space is made slightly wider when the decimal
 point is drawn between the digits.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqlcdnumber.html#mode-prop"&gt;mode&lt;/a&gt;.
@@ -1842,7 +1842,7 @@ otherwise they are ignored. The &lt;a href="tqt.html#TextFlags-enum"&gt;DontClip
 ignored. &lt;a href="tqt.html#TextFlags-enum"&gt;WordBreak&lt;/a&gt; applies to both rich text and plain text
 labels. The &lt;a href="tqt.html#TextFlags-enum"&gt;BreakAnywhere&lt;/a&gt; flag is not supported in TQLabel.
 &lt;p&gt; If the label has a buddy, the &lt;a href="tqt.html#TextFlags-enum"&gt;ShowPrefix&lt;/a&gt; flag is forced to
-TRUE.
+true.
 &lt;p&gt; The default alignment is &lt;tt&gt;AlignAuto | AlignVCenter | ExpandTabs&lt;/tt&gt;
 if the label doesn't have a buddy and &lt;tt&gt;AlignAuto | AlignVCenter | ExpandTabs | ShowPrefix&lt;/tt&gt; if the label has a buddy. If the label
 contains rich text, additionally &lt;a href="tqt.html#TextFlags-enum"&gt;WordBreak&lt;/a&gt; is turned on.
@@ -1875,7 +1875,7 @@ of the widget's current &lt;a href="tqwidget.html#font"&gt;font&lt;/a&gt;().
 &lt;p&gt;This property holds the label's pixmap.
 &lt;p&gt;If no pixmap has been set this will return an invalid pixmap.
 &lt;p&gt; Setting the pixmap clears any previous content, and resizes the
-label if &lt;a href="tqlabel.html#autoResize"&gt;TQLabel::autoResize&lt;/a&gt;() is TRUE. The buddy accelerator,
+label if &lt;a href="tqlabel.html#autoResize"&gt;TQLabel::autoResize&lt;/a&gt;() is true. The buddy accelerator,
 if any, is disabled.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqlabel.html#setPixmap"&gt;setPixmap&lt;/a&gt;() and get this property's value with &lt;a href="tqlabel.html#pixmap"&gt;pixmap&lt;/a&gt;().
@@ -1887,7 +1887,7 @@ if any, is disabled.
 &lt;p&gt;This property holds whether the label will scale its contents to fill all available space.
 &lt;p&gt;When enabled and the label shows a pixmap, it will scale the
 pixmap to fill the available space.
-&lt;p&gt; This property's default is FALSE.
+&lt;p&gt; This property's default is false.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqlabel.html#scaledContents-prop"&gt;scaledContents&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqlabel.html#setScaledContents"&gt;setScaledContents&lt;/a&gt;() and get this property's value with &lt;a href="tqlabel.html#hasScaledContents"&gt;hasScaledContents&lt;/a&gt;().
@@ -2049,8 +2049,8 @@ frame.
     <name>TQLineEdit::hasSelectedText</name>
     <doc href="tqlineedit.html#hasSelectedText-prop">
 &lt;p&gt;This property holds whether there is any text selected.
-&lt;p&gt;hasSelectedText() returns TRUE if some or all of the text has been
-selected by the user; otherwise returns FALSE.
+&lt;p&gt;hasSelectedText() returns true if some or all of the text has been
+selected by the user; otherwise returns false.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqlineedit.html#selectedText-prop"&gt;selectedText&lt;/a&gt;.
 
 &lt;p&gt;Get this property's value with &lt;a href="tqlineedit.html#hasSelectedText"&gt;hasSelectedText&lt;/a&gt;().
@@ -2127,16 +2127,16 @@ string length.
     <doc href="tqlineedit.html#modified-prop">
 &lt;p&gt;This property holds whether the line edit's contents has been modified by the user.
 &lt;p&gt;The modified flag is never read by TQLineEdit; it has a default value
-of FALSE and is changed to TRUE whenever the user changes the line
+of false and is changed to true whenever the user changes the line
 edit's contents.
 &lt;p&gt; This is useful for things that need to provide a default value but
 do not start out knowing what the default should be (perhaps it
 depends on other fields on the form). Start the line edit without
 the best default, and when the default is known, if modified()
-returns FALSE (the user hasn't entered any text), insert the
+returns false (the user hasn't entered any text), insert the
 default value.
 &lt;p&gt; Calling &lt;a href="tqlineedit.html#clearModified"&gt;clearModified&lt;/a&gt;() or &lt;a href="tqlineedit.html#setText"&gt;setText&lt;/a&gt;() resets the modified flag to
-FALSE.
+false.
 
 &lt;p&gt;Get this property's value with &lt;a href="tqlineedit.html#isModified"&gt;isModified&lt;/a&gt;().
 </doc>
@@ -2179,7 +2179,7 @@ but cannot edit it.
 &lt;p&gt;This property holds the line edit's text.
 &lt;p&gt;Note that setting this property clears the selection, clears the
 undo/redo history, moves the cursor to the end of the line and
-resets the &lt;a href="tqlineedit.html#modified-prop"&gt;modified&lt;/a&gt; property to FALSE. The text is not
+resets the &lt;a href="tqlineedit.html#modified-prop"&gt;modified&lt;/a&gt; property to false. The text is not
 validated when inserted with &lt;a href="tqlineedit.html#setText"&gt;setText&lt;/a&gt;().
 &lt;p&gt; The text is truncated to &lt;a href="tqlineedit.html#maxLength"&gt;maxLength&lt;/a&gt;() length.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqlineedit.html#insert"&gt;insert&lt;/a&gt;().
@@ -2241,10 +2241,10 @@ and the list box scrolled as necessary.
 &lt;p&gt; &lt;p&gt;This property holds whether or not the list box is in Multi selection mode.
 &lt;p&gt;Consider using the &lt;a href="tqlistbox.html#selectionMode-prop"&gt;TQListBox::selectionMode&lt;/a&gt; property instead of
 this property.
-&lt;p&gt; When setting this property, Multi selection mode is used if set to TRUE and
-to Single selection mode if set to FALSE.
-&lt;p&gt; When getting this property, TRUE is returned if the list box is in
-Multi selection mode or Extended selection mode, and FALSE if it is
+&lt;p&gt; When setting this property, Multi selection mode is used if set to true and
+to Single selection mode if set to false.
+&lt;p&gt; When getting this property, true is returned if the list box is in
+Multi selection mode or Extended selection mode, and false if it is
 in Single selection mode or NoSelection mode.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqlistbox.html#selectionMode-prop"&gt;selectionMode&lt;/a&gt;.
 
@@ -2346,10 +2346,10 @@ in the list box.
     <name>TQListView::allColumnsShowFocus</name>
     <doc href="tqlistview.html#allColumnsShowFocus-prop">
 &lt;p&gt;This property holds whether items should show &lt;a href="focus.html#keyboard-focus"&gt;keyboard focus&lt;/a&gt; using all columns.
-&lt;p&gt;If this property is TRUE all columns will show focus and selection
+&lt;p&gt;If this property is true all columns will show focus and selection
 states, otherwise only column 0 will show focus.
-&lt;p&gt; The default is FALSE.
-&lt;p&gt; Setting this to TRUE if it's not necessary may cause noticeable
+&lt;p&gt; The default is false.
+&lt;p&gt; Setting this to true if it's not necessary may cause noticeable
 flicker.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqlistview.html#setAllColumnsShowFocus"&gt;setAllColumnsShowFocus&lt;/a&gt;() and get this property's value with &lt;a href="tqlistview.html#allColumnsShowFocus"&gt;allColumnsShowFocus&lt;/a&gt;().
@@ -2435,7 +2435,7 @@ undefined.
     <doc href="tqlistview.html#rootIsDecorated-prop">
 &lt;p&gt;This property holds whether the list view shows open/close signs on root items.
 &lt;p&gt;Open/close signs are small &lt;b&gt;+&lt;/b&gt; or &lt;b&gt;-&lt;/b&gt; symbols in windows
-style, or arrows in Motif style. The default is FALSE.
+style, or arrows in Motif style. The default is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqlistview.html#setRootIsDecorated"&gt;setRootIsDecorated&lt;/a&gt;() and get this property's value with &lt;a href="tqlistview.html#rootIsDecorated"&gt;rootIsDecorated&lt;/a&gt;().
 </doc>
@@ -2455,11 +2455,11 @@ style, or arrows in Motif style. The default is FALSE.
     <name>TQListView::showSortIndicator</name>
     <doc href="tqlistview.html#showSortIndicator-prop">
 &lt;p&gt;This property holds whether the list view header should display a sort indicator.
-&lt;p&gt;If this property is TRUE, an arrow is drawn in the header of the
+&lt;p&gt;If this property is true, an arrow is drawn in the header of the
 list view to indicate the sort order of the list view contents.
 The arrow will be drawn in the correct column and will point up or
 down, depending on the current sort direction. The default is
-FALSE (don't show an indicator).
+false (don't show an indicator).
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqheader.html#setSortIndicator"&gt;TQHeader::setSortIndicator&lt;/a&gt;().
 
 &lt;p&gt;Set this property's value with &lt;a href="tqlistview.html#setShowSortIndicator"&gt;setShowSortIndicator&lt;/a&gt;() and get this property's value with &lt;a href="tqlistview.html#showSortIndicator"&gt;showSortIndicator&lt;/a&gt;().
@@ -2469,7 +2469,7 @@ FALSE (don't show an indicator).
     <name>TQListView::showToolTips</name>
     <doc href="tqlistview.html#showToolTips-prop">
 &lt;p&gt;This property holds whether this list view should show tooltips for truncated column texts.
-&lt;p&gt;The default is TRUE.
+&lt;p&gt;The default is true.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqlistview.html#setShowToolTips"&gt;setShowToolTips&lt;/a&gt;() and get this property's value with &lt;a href="tqlistview.html#showToolTips"&gt;showToolTips&lt;/a&gt;().
 </doc>
@@ -2489,14 +2489,14 @@ views.
     <name>TQMainWindow::dockWindowsMovable</name>
     <doc href="tqmainwindow.html#dockWindowsMovable-prop">
 &lt;p&gt;This property holds whether the dock windows are movable.
-&lt;p&gt;If TRUE (the default), the user will be able to move movable dock
+&lt;p&gt;If true (the default), the user will be able to move movable dock
 windows from one TQMainWindow dock area to another, including the
 &lt;tt&gt;TearOff&lt;/tt&gt; area (i.e. where the dock window floats freely as a
 window in its own right), and the &lt;a href="tqt.html#Dock-enum"&gt;Minimized&lt;/a&gt; area (where only
 the dock window's handle is shown below the menu bar). Moveable
 dock windows can also be moved within TQMainWindow dock areas, i.e.
 to rearrange them within a dock area.
-&lt;p&gt; If FALSE the user will not be able to move any dock windows.
+&lt;p&gt; If false the user will not be able to move any dock windows.
 &lt;p&gt; By default dock windows are moved transparently (i.e. only an
 outline rectangle is shown during the drag), but this setting can
 be changed with &lt;a href="tqmainwindow.html#setOpaqueMoving"&gt;setOpaqueMoving&lt;/a&gt;().
@@ -2509,9 +2509,9 @@ be changed with &lt;a href="tqmainwindow.html#setOpaqueMoving"&gt;setOpaqueMovin
     <name>TQMainWindow::opaqueMoving</name>
     <doc href="tqmainwindow.html#opaqueMoving-prop">
 &lt;p&gt;This property holds whether dock windows are moved opaquely.
-&lt;p&gt;If TRUE the dock windows of the main window are shown opaquely
+&lt;p&gt;If true the dock windows of the main window are shown opaquely
 (i.e. it shows the toolbar as it looks when docked) whilst it is
-being moved. If FALSE (the default) they are shown transparently,
+being moved. If false (the default) they are shown transparently,
 (i.e. as an outline rectangle).
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Opaque moving of toolbars and dockwindows is known to
 have several problems. We recommend avoiding the use of this
@@ -2541,7 +2541,7 @@ right-justify its dock windows.
     <name>TQMainWindow::usesBigPixmaps</name>
     <doc href="tqmainwindow.html#usesBigPixmaps-prop">
 &lt;p&gt;This property holds whether big pixmaps are enabled.
-&lt;p&gt;If FALSE (the default), the tool buttons will use small pixmaps;
+&lt;p&gt;If false (the default), the tool buttons will use small pixmaps;
 otherwise big pixmaps will be used.
 &lt;p&gt; Tool buttons and other widgets that wish to respond to this
 setting are responsible for reading the correct state on startup,
@@ -2571,7 +2571,7 @@ and for connecting to the main window's widget's
     <doc href="tqmenubar.html#defaultUp-prop">
 &lt;p&gt;This property holds the popup orientation.
 &lt;p&gt;The default popup orientation. By default, menus pop "down" the
-screen. By setting the property to TRUE, the menu will pop "up".
+screen. By setting the property to true, the menu will pop "up".
 You might call this for menus that are &lt;em&gt;below&lt;/em&gt; the document to
 which they refer.
 &lt;p&gt; If the menu would not fit on the screen, the other direction is
@@ -2719,7 +2719,7 @@ for unnamed objects, you can call name( 0 ).
     <name>TQPopupMenu::checkable</name>
     <doc href="tqpopupmenu.html#checkable-prop">
 &lt;p&gt;This property holds whether the display of check marks on menu items is enabled.
-&lt;p&gt;When TRUE, the display of check marks on menu items is enabled.
+&lt;p&gt;When true, the display of check marks on menu items is enabled.
 Checking is always enabled when in Windows-style.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqmenudata.html#setItemChecked"&gt;TQMenuData::setItemChecked&lt;/a&gt;().
 
@@ -2731,7 +2731,7 @@ Checking is always enabled when in Windows-style.
     <doc href="tqprogressbar.html#centerIndicator-prop">
 &lt;p&gt;This property holds whether the indicator string should be centered.
 &lt;p&gt;Changing this property sets &lt;a href="tqprogressbar.html#indicatorFollowsStyle-prop"&gt;TQProgressBar::indicatorFollowsStyle&lt;/a&gt;
-to FALSE. The default is TRUE.
+to false. The default is true.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqprogressbar.html#setCenterIndicator"&gt;setCenterIndicator&lt;/a&gt;() and get this property's value with &lt;a href="tqprogressbar.html#centerIndicator"&gt;centerIndicator&lt;/a&gt;().
 </doc>
@@ -2740,7 +2740,7 @@ to FALSE. The default is TRUE.
     <name>TQProgressBar::indicatorFollowsStyle</name>
     <doc href="tqprogressbar.html#indicatorFollowsStyle-prop">
 &lt;p&gt;This property holds whether the display of the indicator string should follow the GUI style.
-&lt;p&gt;The default is TRUE.
+&lt;p&gt;The default is true.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqprogressbar.html#centerIndicator-prop"&gt;centerIndicator&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqprogressbar.html#setIndicatorFollowsStyle"&gt;setIndicatorFollowsStyle&lt;/a&gt;() and get this property's value with &lt;a href="tqprogressbar.html#indicatorFollowsStyle"&gt;indicatorFollowsStyle&lt;/a&gt;().
@@ -2750,7 +2750,7 @@ to FALSE. The default is TRUE.
     <name>TQProgressBar::percentageVisible</name>
     <doc href="tqprogressbar.html#percentageVisible-prop">
 &lt;p&gt;This property holds whether the current progress value is displayed.
-&lt;p&gt;The default is TRUE.
+&lt;p&gt;The default is true.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqprogressbar.html#centerIndicator-prop"&gt;centerIndicator&lt;/a&gt; and &lt;a href="tqprogressbar.html#indicatorFollowsStyle-prop"&gt;indicatorFollowsStyle&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqprogressbar.html#setPercentageVisible"&gt;setPercentageVisible&lt;/a&gt;() and get this property's value with &lt;a href="tqprogressbar.html#percentageVisible"&gt;percentageVisible&lt;/a&gt;().
@@ -2788,7 +2788,7 @@ indicator.
     <name>TQProgressDialog::autoClose</name>
     <doc href="tqprogressdialog.html#autoClose-prop">
 &lt;p&gt;This property holds whether the dialog gets hidden by &lt;a href="tqprogressdialog.html#reset"&gt;reset&lt;/a&gt;().
-&lt;p&gt;The default is TRUE.
+&lt;p&gt;The default is true.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqprogressdialog.html#autoReset-prop"&gt;autoReset&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqprogressdialog.html#setAutoClose"&gt;setAutoClose&lt;/a&gt;() and get this property's value with &lt;a href="tqprogressdialog.html#autoClose"&gt;autoClose&lt;/a&gt;().
@@ -2798,7 +2798,7 @@ indicator.
     <name>TQProgressDialog::autoReset</name>
     <doc href="tqprogressdialog.html#autoReset-prop">
 &lt;p&gt;This property holds whether the progress dialog calls &lt;a href="tqprogressdialog.html#reset"&gt;reset&lt;/a&gt;() as soon as &lt;a href="tqprogressdialog.html#progress"&gt;progress&lt;/a&gt;() equals &lt;a href="tqprogressdialog.html#totalSteps"&gt;totalSteps&lt;/a&gt;().
-&lt;p&gt;The default is TRUE.
+&lt;p&gt;The default is true.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqprogressdialog.html#autoClose-prop"&gt;autoClose&lt;/a&gt;.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqprogressdialog.html#setAutoReset"&gt;setAutoReset&lt;/a&gt;() and get this property's value with &lt;a href="tqprogressdialog.html#autoReset"&gt;autoReset&lt;/a&gt;().
@@ -2879,14 +2879,14 @@ don't use a TQProgressDialog inside a &lt;a href="tqwidget.html#paintEvent"&gt;p
     <name>TQPushButton::autoDefault</name>
     <doc href="tqpushbutton.html#autoDefault-prop">
 &lt;p&gt;This property holds whether the push button is the auto default button.
-&lt;p&gt;If this property is set to TRUE then the push button is the auto
+&lt;p&gt;If this property is set to true then the push button is the auto
 default button in a dialog.
 &lt;p&gt; In some GUI styles a default button is drawn with an extra frame
 around it, up to 3 pixels or more. TQt automatically keeps this
 space free around auto-default buttons, i.e. auto-default buttons
 may have a slightly larger size hint.
-&lt;p&gt; This property's default is TRUE for buttons that have a &lt;a href="tqdialog.html"&gt;TQDialog&lt;/a&gt;
-parent; otherwise it defaults to FALSE.
+&lt;p&gt; This property's default is true for buttons that have a &lt;a href="tqdialog.html"&gt;TQDialog&lt;/a&gt;
+parent; otherwise it defaults to false.
 &lt;p&gt; See the &lt;a href="tqpushbutton.html#default-prop"&gt;default&lt;/a&gt; property for details of how &lt;a href="tqpushbutton.html#default-prop"&gt;default&lt;/a&gt; and
 auto-default interact.
 
@@ -2897,7 +2897,7 @@ auto-default interact.
     <name>TQPushButton::default</name>
     <doc href="tqpushbutton.html#default-prop">
 &lt;p&gt;This property holds whether the push button is the default button.
-&lt;p&gt;If this property is set to TRUE then the push button will be
+&lt;p&gt;If this property is set to true then the push button will be
 pressed if the user presses the Enter (or Return) key in a dialog.
 &lt;p&gt; Regardless of focus, if the user presses Enter: If there is a
 default button the default button is pressed; otherwise, if
@@ -2912,7 +2912,7 @@ button. This button is then displayed with an additional frame
 &lt;p&gt; The default button behavior is provided only in dialogs. Buttons
 can always be clicked from the keyboard by pressing Enter (or
 Return) or the Spacebar when the button has focus.
-&lt;p&gt; This property's default is FALSE.
+&lt;p&gt; This property's default is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqpushbutton.html#setDefault"&gt;setDefault&lt;/a&gt;() and get this property's value with &lt;a href="tqpushbutton.html#isDefault"&gt;isDefault&lt;/a&gt;().
 </doc>
@@ -2921,7 +2921,7 @@ Return) or the Spacebar when the button has focus.
     <name>TQPushButton::flat</name>
     <doc href="tqpushbutton.html#flat-prop">
 &lt;p&gt;This property holds whether the border is disabled.
-&lt;p&gt;This property's default is FALSE.
+&lt;p&gt;This property's default is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqpushbutton.html#setFlat"&gt;setFlat&lt;/a&gt;() and get this property's value with &lt;a href="tqpushbutton.html#isFlat"&gt;isFlat&lt;/a&gt;().
 </doc>
@@ -2939,7 +2939,7 @@ Return) or the Spacebar when the button has focus.
     <name>TQPushButton::menuButton</name>
     <doc href="tqpushbutton.html#menuButton-prop"> &lt;p&gt;This property holds whether the push button has a menu button on it.
 &lt;p&gt;&lt;b&gt;This property is obsolete.&lt;/b&gt; It is provided to keep old source working. We strongly advise against using it in new code.
-&lt;p&gt; If this property is set to TRUE, then a down arrow is drawn on the push
+&lt;p&gt; If this property is set to true, then a down arrow is drawn on the push
 button to indicate that a menu will pop up if the user clicks on the
 arrow.
 
@@ -2952,7 +2952,7 @@ arrow.
 &lt;p&gt;This property holds whether the radio button is checked.
 &lt;p&gt;This property will not effect any other radio buttons unless they
 have been placed in the same &lt;a href="tqbuttongroup.html"&gt;TQButtonGroup&lt;/a&gt;. The default value is
-FALSE (unchecked).
+false (unchecked).
 
 &lt;p&gt;Set this property's value with &lt;a href="tqradiobutton.html#setChecked"&gt;setChecked&lt;/a&gt;() and get this property's value with &lt;a href="tqradiobutton.html#isChecked"&gt;isChecked&lt;/a&gt;().
 </doc>
@@ -3078,10 +3078,10 @@ the slider.
     <name>TQScrollView::dragAutoScroll</name>
     <doc href="tqscrollview.html#dragAutoScroll-prop">
 &lt;p&gt;This property holds whether autoscrolling in drag move events is enabled.
-&lt;p&gt;If this property is set to TRUE (the default), the TQScrollView
+&lt;p&gt;If this property is set to true (the default), the TQScrollView
 automatically scrolls the contents in drag move events if the user
 moves the cursor close to a border of the view. Of course this
-works only if the viewport accepts drops. Specifying FALSE
+works only if the viewport accepts drops. Specifying false
 disables this autoscroll feature.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; Enabling this property might not be enough to
 effectively turn on autoscrolling. If you put a custom widget in
@@ -3698,7 +3698,7 @@ frame and the outermost pixel of the pages.
     <name>TQTable::columnMovingEnabled</name>
     <doc href="tqtable.html#columnMovingEnabled-prop">
 &lt;p&gt;This property holds whether columns can be moved by the user.
-&lt;p&gt;The default is FALSE. Columns are moved by dragging whilst holding
+&lt;p&gt;The default is false. Columns are moved by dragging whilst holding
 down the Ctrl key.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; If TQTable is used to move header sections as a result of user
 interaction, the mapping between header indexes and section exposed by
@@ -3763,7 +3763,7 @@ see &lt;a href="tqtableitem.html#wheneditable"&gt;TQTableItem::EditType&lt;/a&gt
     <name>TQTable::rowMovingEnabled</name>
     <doc href="tqtable.html#rowMovingEnabled-prop">
 &lt;p&gt;This property holds whether rows can be moved by the user.
-&lt;p&gt;The default is FALSE. Rows are moved by dragging whilst holding
+&lt;p&gt;The default is false. Rows are moved by dragging whilst holding
 down the Ctrl key.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; If TQTable is used to move header sections as a result of user
 interaction, the mapping between header indexes and section exposed by
@@ -3869,8 +3869,8 @@ if present, otherwise an empty string.
     <name>TQTextEdit::linkUnderline</name>
     <doc href="tqtextedit.html#linkUnderline-prop">
 &lt;p&gt;This property holds whether hypertext links will be underlined.
-&lt;p&gt;If TRUE (the default) hypertext links will be displayed
-underlined. If FALSE links will not be displayed underlined.
+&lt;p&gt;If true (the default) hypertext links will be displayed
+underlined. If false links will not be displayed underlined.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqtextedit.html#setLinkUnderline"&gt;setLinkUnderline&lt;/a&gt;() and get this property's value with &lt;a href="tqtextedit.html#linkUnderline"&gt;linkUnderline&lt;/a&gt;().
 </doc>
@@ -3887,9 +3887,9 @@ underlined. If FALSE links will not be displayed underlined.
     <name>TQTextEdit::overwriteMode</name>
     <doc href="tqtextedit.html#overwriteMode-prop">
 &lt;p&gt;This property holds the text edit's overwrite mode.
-&lt;p&gt;If FALSE (the default) characters entered by the user are inserted
+&lt;p&gt;If false (the default) characters entered by the user are inserted
 with any characters to the right being moved out of the way. If
-TRUE, the editor is in overwrite mode, i.e. characters entered by
+true, the editor is in overwrite mode, i.e. characters entered by
 the user overwrite any characters to the right of the cursor
 position.
 
@@ -3912,7 +3912,7 @@ text edit. The initial setting is an empty brush.
 &lt;p&gt;This property holds whether the text edit is read-only.
 &lt;p&gt;In a read-only text edit the user can only navigate through the
 text and select text; modifying the text is not possible.
-&lt;p&gt; This property's default is FALSE.
+&lt;p&gt; This property's default is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqtextedit.html#setReadOnly"&gt;setReadOnly&lt;/a&gt;() and get this property's value with &lt;a href="tqtextedit.html#isReadOnly"&gt;isReadOnly&lt;/a&gt;().
 </doc>
@@ -3933,7 +3933,7 @@ text and select text; modifying the text is not possible.
     <doc href="tqtextedit.html#tabChangesFocus-prop"> &lt;p&gt;This property holds whether TAB changes focus or is accepted as input.
 &lt;p&gt;In some occasions text edits should not allow the user to input
 tabulators or change indentation using the TAB key, as this breaks
-the focus chain. The default is FALSE.
+the focus chain. The default is false.
 &lt;p&gt; 
 &lt;p&gt;Set this property's value with &lt;a href="tqtextedit.html#setTabChangesFocus"&gt;setTabChangesFocus&lt;/a&gt;() and get this property's value with &lt;a href="tqtextedit.html#tabChangesFocus"&gt;tabChangesFocus&lt;/a&gt;().
 </doc>
@@ -4003,7 +4003,7 @@ is 100.
     <doc href="tqtextedit.html#undoRedoEnabled-prop">
 &lt;p&gt;This property holds whether undo/redo is enabled.
 &lt;p&gt;When changing this property, the undo/redo history is cleared.
-&lt;p&gt; The default is TRUE.
+&lt;p&gt; The default is true.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqtextedit.html#setUndoRedoEnabled"&gt;setUndoRedoEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqtextedit.html#isUndoRedoEnabled"&gt;isUndoRedoEnabled&lt;/a&gt;().
 </doc>
@@ -4051,9 +4051,9 @@ text edit at which text should be wrapped.
     <name>TQTimeEdit::autoAdvance</name>
     <doc href="tqtimeedit.html#autoAdvance-prop">
 &lt;p&gt;This property holds whether the editor automatically advances to the next section.
-&lt;p&gt;If autoAdvance is TRUE, the editor will automatically advance
+&lt;p&gt;If autoAdvance is true, the editor will automatically advance
 focus to the next time section if a user has completed a section.
-The default is FALSE.
+The default is false.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqtimeedit.html#setAutoAdvance"&gt;setAutoAdvance&lt;/a&gt;() and get this property's value with &lt;a href="tqtimeedit.html#autoAdvance"&gt;autoAdvance&lt;/a&gt;().
 </doc>
@@ -4133,7 +4133,7 @@ caption. There is no default label text.
     <name>TQToolButton::autoRaise</name>
     <doc href="tqtoolbutton.html#autoRaise-prop">
 &lt;p&gt;This property holds whether auto-raising is enabled.
-&lt;p&gt;The default is disabled (i.e. FALSE).
+&lt;p&gt;The default is disabled (i.e. false).
 
 &lt;p&gt;Set this property's value with &lt;a href="tqtoolbutton.html#setAutoRaise"&gt;setAutoRaise&lt;/a&gt;() and get this property's value with &lt;a href="tqtoolbutton.html#autoRaise"&gt;autoRaise&lt;/a&gt;().
 </doc>
@@ -4186,7 +4186,7 @@ too. There is no default text.
 &lt;p&gt;TQToolButton automatically connects this property to the relevant
 signal in the &lt;a href="tqmainwindow.html"&gt;TQMainWindow&lt;/a&gt; in which it resides. We strongly
 recommend that you use &lt;a href="tqmainwindow.html#setUsesBigPixmaps"&gt;TQMainWindow::setUsesBigPixmaps&lt;/a&gt;() instead.
-&lt;p&gt; This property's default is TRUE.
+&lt;p&gt; This property's default is true.
 &lt;p&gt; &lt;b&gt;Warning:&lt;/b&gt; If you set some buttons (in a TQMainWindow) to have big
 pixmaps and others to have small pixmaps, TQMainWindow may not get
 the geometry right.
@@ -4198,7 +4198,7 @@ the geometry right.
     <name>TQToolButton::usesTextLabel</name>
     <doc href="tqtoolbutton.html#usesTextLabel-prop">
 &lt;p&gt;This property holds whether the toolbutton displays a text label below the button pixmap.
-&lt;p&gt;The default is FALSE.
+&lt;p&gt;The default is false.
 &lt;p&gt; TQToolButton automatically connects this slot to the relevant
 signal in the &lt;a href="tqmainwindow.html"&gt;TQMainWindow&lt;/a&gt; in which is resides.
 
@@ -4209,7 +4209,7 @@ signal in the &lt;a href="tqmainwindow.html"&gt;TQMainWindow&lt;/a&gt; in which 
     <name>TQToolTipGroup::delay</name>
     <doc href="tqtooltipgroup.html#delay-prop">
 &lt;p&gt;This property holds whether the display of the group text is delayed.
-&lt;p&gt;If set to TRUE (the default), the group text is displayed at the
+&lt;p&gt;If set to true (the default), the group text is displayed at the
 same time as the tool tip. Otherwise, the group text is displayed
 immediately when the cursor enters the widget.
 
@@ -4220,7 +4220,7 @@ immediately when the cursor enters the widget.
     <name>TQToolTipGroup::enabled</name>
     <doc href="tqtooltipgroup.html#enabled-prop">
 &lt;p&gt;This property holds whether tool tips in the group are enabled.
-&lt;p&gt;This property's default is TRUE.
+&lt;p&gt;This property's default is true.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqtooltipgroup.html#setEnabled"&gt;setEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqtooltipgroup.html#enabled"&gt;enabled&lt;/a&gt;().
 </doc>
@@ -4229,7 +4229,7 @@ immediately when the cursor enters the widget.
     <name>TQWidget::acceptDrops</name>
     <doc href="tqwidget.html#acceptDrops-prop">
 &lt;p&gt;This property holds whether drop events are enabled for this widget.
-&lt;p&gt;Setting this property to TRUE announces to the system that this
+&lt;p&gt;Setting this property to true announces to the system that this
 widget &lt;em&gt;may&lt;/em&gt; be able to accept drop events.
 &lt;p&gt; If the widget is the desktop (&lt;a href="tqwidget.html#isDesktop"&gt;TQWidget::isDesktop&lt;/a&gt;()), this may
 fail if another application is using the desktop; you can call
@@ -4246,7 +4246,7 @@ Do not modify this property in a Drag&amp;Drop event handler.
 &lt;p&gt;This property holds whether the auto mask feature is enabled for the widget.
 &lt;p&gt;Transparent widgets use a mask to define their visible region.
 TQWidget has some built-in support to make the task of
-recalculating the mask easier. When setting auto mask to TRUE,
+recalculating the mask easier. When setting auto mask to true,
 &lt;a href="tqwidget.html#updateMask"&gt;updateMask&lt;/a&gt;() will be called whenever the widget is resized or
 changes its focus state. Note that you must reimplement
 updateMask() (which should include a call to &lt;a href="tqwidget.html#setMask"&gt;setMask&lt;/a&gt;()) or nothing
@@ -4410,7 +4410,7 @@ on top-level widgets.
     <name>TQWidget::customWhatsThis</name>
     <doc href="tqwidget.html#customWhatsThis-prop">
 &lt;p&gt;This property holds whether the widget wants to handle What's This help manually.
-&lt;p&gt;The default implementation of &lt;a href="tqwidget.html#customWhatsThis"&gt;customWhatsThis&lt;/a&gt;() returns FALSE,
+&lt;p&gt;The default implementation of &lt;a href="tqwidget.html#customWhatsThis"&gt;customWhatsThis&lt;/a&gt;() returns false,
 which means the widget will not receive any events in Whats This
 mode.
 &lt;p&gt; The widget may leave What's This mode by calling
@@ -4573,7 +4573,7 @@ for an overview of top-level widget geometry.
     <name>TQWidget::hidden</name>
     <doc href="tqwidget.html#hidden-prop">
 &lt;p&gt;This property holds whether the widget is explicitly hidden.
-&lt;p&gt;If FALSE, the widget is visible or would become visible if all its
+&lt;p&gt;If false, the widget is visible or would become visible if all its
 ancestors became visible.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="tqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="tqwidget.html#visible-prop"&gt;visible&lt;/a&gt;, &lt;a href="tqwidget.html#isVisibleTo"&gt;isVisibleTo&lt;/a&gt;(), and &lt;a href="tqwidget.html#shown-prop"&gt;shown&lt;/a&gt;.
 
@@ -4608,7 +4608,7 @@ text has been set, this functions returns &lt;a href="tqstring.html#TQString-nul
 &lt;p&gt;This property holds enables or disables the use of input methods for this widget.
 &lt;p&gt;Most Widgets (as eg. buttons) that do not handle text input should have
 the input method disabled if they have focus. This is the default.
-&lt;p&gt; If a widget handles text input it should set this property to TRUE.
+&lt;p&gt; If a widget handles text input it should set this property to true.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqwidget.html#setInputMethodEnabled"&gt;setInputMethodEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqwidget.html#isInputMethodEnabled"&gt;isInputMethodEnabled&lt;/a&gt;().
 </doc>
@@ -4619,7 +4619,7 @@ the input method disabled if they have focus. This is the default.
 &lt;p&gt;This property holds whether this widget is the active window.
 &lt;p&gt;The active window is the window that contains the widget
 that has &lt;a href="focus.html#keyboard-focus"&gt;keyboard focus&lt;/a&gt;.
-&lt;p&gt; When popup windows are visible, this property is TRUE for both the
+&lt;p&gt; When popup windows are visible, this property is true for both the
 active window &lt;em&gt;and&lt;/em&gt; for the popup.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#setActiveWindow"&gt;setActiveWindow&lt;/a&gt;() and &lt;a href="tqapplication.html#activeWindow"&gt;TQApplication::activeWindow&lt;/a&gt;().
 
@@ -4824,7 +4824,7 @@ events even if no buttons are pressed.
     <name>TQWidget::ownCursor</name>
     <doc href="tqwidget.html#ownCursor-prop">
 &lt;p&gt;This property holds whether the widget uses its own cursor.
-&lt;p&gt;If FALSE, the widget uses its parent widget's cursor.
+&lt;p&gt;If false, the widget uses its parent widget's cursor.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#cursor-prop"&gt;cursor&lt;/a&gt;.
 
 &lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#ownCursor"&gt;ownCursor&lt;/a&gt;().
@@ -4834,7 +4834,7 @@ events even if no buttons are pressed.
     <name>TQWidget::ownFont</name>
     <doc href="tqwidget.html#ownFont-prop">
 &lt;p&gt;This property holds whether the widget uses its own font.
-&lt;p&gt;If FALSE, the widget uses its parent widget's font.
+&lt;p&gt;If false, the widget uses its parent widget's font.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#font-prop"&gt;font&lt;/a&gt;.
 
 &lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#ownFont"&gt;ownFont&lt;/a&gt;().
@@ -4844,7 +4844,7 @@ events even if no buttons are pressed.
     <name>TQWidget::ownPalette</name>
     <doc href="tqwidget.html#ownPalette-prop">
 &lt;p&gt;This property holds whether the widget uses its own palette.
-&lt;p&gt;If FALSE, the widget uses its parent widget's palette.
+&lt;p&gt;If false, the widget uses its parent widget's palette.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#palette-prop"&gt;palette&lt;/a&gt;.
 
 &lt;p&gt;Get this property's value with &lt;a href="tqwidget.html#ownPalette"&gt;ownPalette&lt;/a&gt;().
@@ -4958,7 +4958,7 @@ for an overview of top-level widget geometry.
     <name>TQWidget::shown</name>
     <doc href="tqwidget.html#shown-prop">
 &lt;p&gt;This property holds whether the widget is shown.
-&lt;p&gt;If TRUE, the widget is visible or would become visible if all its
+&lt;p&gt;If true, the widget is visible or would become visible if all its
 ancestors became visible.
 &lt;p&gt; &lt;p&gt;See also &lt;a href="tqwidget.html#hide"&gt;hide&lt;/a&gt;(), &lt;a href="tqwidget.html#show"&gt;show&lt;/a&gt;(), &lt;a href="tqwidget.html#visible-prop"&gt;visible&lt;/a&gt;, &lt;a href="tqwidget.html#isVisibleTo"&gt;isVisibleTo&lt;/a&gt;(), and &lt;a href="tqwidget.html#hidden-prop"&gt;hidden&lt;/a&gt;.
 
@@ -5073,9 +5073,9 @@ short period of time, for instance to avoid screen flicker during
 large changes.
 &lt;p&gt; Example:
 &lt;pre&gt;
-        &lt;a href="tqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;( FALSE );
+        &lt;a href="tqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;( false );
         bigVisualChanges();
-        &lt;a href="tqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;( TRUE );
+        &lt;a href="tqwidget.html#setUpdatesEnabled"&gt;setUpdatesEnabled&lt;/a&gt;( true );
         &lt;a href="tqwidget.html#repaint"&gt;repaint&lt;/a&gt;();
     &lt;/pre&gt;
  
@@ -5186,11 +5186,11 @@ for an overview of top-level widget geometry.
     <name>TQWorkspace::scrollBarsEnabled</name>
     <doc href="tqworkspace.html#scrollBarsEnabled-prop">
 &lt;p&gt;This property holds whether the workspace provides scrollbars.
-&lt;p&gt;If this property is set to TRUE, it is possible to resize child
+&lt;p&gt;If this property is set to true, it is possible to resize child
 windows over the right or the bottom edge out of the visible area
 of the workspace. The workspace shows scrollbars to make it
 possible for the user to access those windows. If this property is
-set to FALSE (the default), resizing windows out of the visible
+set to false (the default), resizing windows out of the visible
 area of the workspace is not permitted.
 
 &lt;p&gt;Set this property's value with &lt;a href="tqworkspace.html#setScrollBarsEnabled"&gt;setScrollBarsEnabled&lt;/a&gt;() and get this property's value with &lt;a href="tqworkspace.html#scrollBarsEnabled"&gt;scrollBarsEnabled&lt;/a&gt;().

@@ -112,8 +112,8 @@ const char* green_icon[]={
 <a name="f2"></a>DDListBox::DDListBox( <a href="tqwidget.html">TQWidget</a> * parent, const char * name, WFlags f ) :
     <a href="tqlistbox.html">TQListBox</a>( parent, name, f )
 {
-    <a href="tqwidget.html#setAcceptDrops">setAcceptDrops</a>( TRUE );
-    dragging = FALSE;
+    <a href="tqwidget.html#setAcceptDrops">setAcceptDrops</a>( true );
+    dragging = false;
 }
 
 
@@ -136,7 +136,7 @@ const char* green_icon[]={
 <a name="x2832"></a>void DDListBox::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( <a href="tqmouseevent.html">TQMouseEvent</a> *evt )
 {
     TQListBox::<a href="tqwidget.html#mousePressEvent">mousePressEvent</a>( evt );
-    dragging = TRUE;
+    dragging = true;
 }
 
 
@@ -145,7 +145,7 @@ const char* green_icon[]={
     if ( dragging ) {
         <a href="tqdragobject.html">TQDragObject</a> *d = new <a href="tqtextdrag.html">TQTextDrag</a>( currentText(), this );
 <a name="x2818"></a>        d-&gt;<a href="tqdragobject.html#dragCopy">dragCopy</a>(); // do NOT delete d.
-        dragging = FALSE;
+        dragging = false;
     }
 }
 
@@ -156,8 +156,8 @@ const char* green_icon[]={
 <a name="x2822"></a>bool DDIconViewItem::<a href="tqiconviewitem.html#acceptDrop">acceptDrop</a>( const <a href="tqmimesource.html">TQMimeSource</a> *mime ) const
 {
 <a name="x2825"></a>    if ( mime-&gt;<a href="tqmimesource.html#provides">provides</a>( "text/plain" ) )
-        return TRUE;
-    return FALSE;
+        return true;
+    return false;
 }
 
 
@@ -183,7 +183,7 @@ void <a name="f1"></a>DDIconView::slotNewItem( <a href="tqdropevent.html">TQDrop
 
     if ( TQTextDrag::<a href="tqtextdrag.html#decode">decode</a>( evt, label ) ) {
         DDIconViewItem *item = new DDIconViewItem( this, label );
-<a name="x2824"></a>        item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
+<a name="x2824"></a>        item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( true );
     }
 }
 
@@ -209,11 +209,11 @@ int main( int argc, char *argv[] )
     // Populate the TQIconView with icons
     DDIconViewItem *item;
     item = new DDIconViewItem( iv, "Red",   TQPixmap( red_icon ) );
-    item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
+    item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( true );
     item = new DDIconViewItem( iv, "Green", TQPixmap( green_icon ) );
-    item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
+    item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( true );
     item = new DDIconViewItem( iv, "Blue",  TQPixmap( blue_icon ) );
-    item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( TRUE );
+    item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( true );
 
     return app.<a href="tqapplication.html#exec">exec</a>();
 }

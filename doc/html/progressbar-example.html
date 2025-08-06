@@ -112,7 +112,7 @@ protected slots:
 
     <a href="tqgridlayout.html">TQGridLayout</a>* toplayout = new <a href="tqgridlayout.html">TQGridLayout</a>( <a href="tqwidget.html#layout">layout</a>(), 2, 2, 5);
 
-    <a href="tqbuttongroup.html#setRadioButtonExclusive">setRadioButtonExclusive</a>( TRUE );
+    <a href="tqbuttongroup.html#setRadioButtonExclusive">setRadioButtonExclusive</a>( true );
 
     // insert three radiobuttons which the user can use
     // to set the speed of the progress and two pushbuttons
@@ -147,7 +147,7 @@ protected slots:
     <a href="tqobject.html#connect">connect</a>( &amp;timer, TQ_SIGNAL( timeout() ), this, TQ_SLOT( slotTimeout() ) );
 
     // Let's start with normal speed...
-<a name="x972"></a>    normal-&gt;<a href="tqradiobutton.html#setChecked">setChecked</a>( TRUE );
+<a name="x972"></a>    normal-&gt;<a href="tqradiobutton.html#setChecked">setChecked</a>( true );
 
 
     // some contraints
@@ -176,9 +176,9 @@ void <a name="f347"></a>ProgressBar::slotStart()
             progress-&gt;<a href="tqprogressbar.html#setTotalSteps">setTotalSteps</a>( 50 );
 
         // disable the speed-radiobuttons
-<a name="x973"></a>        slow-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
-        normal-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
-        fast-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+<a name="x973"></a>        slow-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
+        normal-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
+        fast-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
     }
 
     // If the progress is not running...
@@ -209,12 +209,12 @@ void <a name="f348"></a>ProgressBar::slotReset()
     // rename the start/pause/continue button to Start...
     start-&gt;<a href="tqbutton.html#setText">setText</a>( "&amp;Start" );
     // ...and enable this button
-    start-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
+    start-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
 
     // enable the speed-radiobuttons
-    slow-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
-    normal-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
-    fast-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
+    slow-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
+    normal-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
+    fast-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
 
     // reset the progressbar
 <a name="x967"></a>    progress-&gt;<a href="tqprogressbar.html#reset">reset</a>();
@@ -237,7 +237,7 @@ void <a name="f349"></a>ProgressBar::slotTimeout()
         // ...rename the start/pause/continue button to Start...
         start-&gt;<a href="tqbutton.html#setText">setText</a>( "&amp;Start" );
         // ...and disable it...
-        start-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+        start-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
         // ...and return
         return;
     }

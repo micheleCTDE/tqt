@@ -445,11 +445,11 @@ void <a name="f277"></a>ABCentralWidget::setupTabWidget()
     grid2-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( find, 1, 4 );
     <a href="tqobject.html#connect">connect</a>( find, TQ_SIGNAL( <a href="tqbutton.html#clicked">clicked</a>() ), this, TQ_SLOT( findEntries() ) );
 
-<a name="x574"></a>    cFirstName-&gt;<a href="tqcheckbox.html#setChecked">setChecked</a>( TRUE );
-<a name="x605"></a>    sFirstName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
-    sLastName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
-    sAddress-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
-    sEMail-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+<a name="x574"></a>    cFirstName-&gt;<a href="tqcheckbox.html#setChecked">setChecked</a>( true );
+<a name="x605"></a>    sFirstName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
+    sLastName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
+    sAddress-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
+    sEMail-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
 
     tabWidget-&gt;<a href="tqtabwidget.html#addTab">addTab</a>( search, "&amp;Search" );
 
@@ -469,7 +469,7 @@ void <a name="f278"></a>ABCentralWidget::setupListView()
 <a name="x588"></a>    <a href="tqobject.html#connect">connect</a>( listView, TQ_SIGNAL( <a href="tqlistview.html#clicked">clicked</a>( <a href="tqlistviewitem.html">TQListViewItem</a>* ) ), this, TQ_SLOT( itemSelected( <a href="tqlistviewitem.html">TQListViewItem</a>* ) ) );
 
     mainGrid-&gt;<a href="tqgridlayout.html#addWidget">addWidget</a>( listView, 1, 0 );
-<a name="x591"></a>    listView-&gt;<a href="tqlistview.html#setAllColumnsShowFocus">setAllColumnsShowFocus</a>( TRUE );
+<a name="x591"></a>    listView-&gt;<a href="tqlistview.html#setAllColumnsShowFocus">setAllColumnsShowFocus</a>( true );
 }
 
 void <a name="f279"></a>ABCentralWidget::addEntry()
@@ -515,7 +515,7 @@ void <a name="f282"></a>ABCentralWidget::itemSelected( <a href="tqlistviewitem.h
 {
     if ( !item )
         return;
-<a name="x594"></a>    item-&gt;<a href="tqlistviewitem.html#setSelected">setSelected</a>( TRUE );
+<a name="x594"></a>    item-&gt;<a href="tqlistviewitem.html#setSelected">setSelected</a>( true );
 <a name="x593"></a>    item-&gt;<a href="tqlistviewitem.html#repaint">repaint</a>();
 
 <a name="x596"></a>    iFirstName-&gt;<a href="tqlineedit.html#setText">setText</a>( item-&gt;<a href="tqlistviewitem.html#text">text</a>( 0 ) );
@@ -529,11 +529,11 @@ void <a name="f283"></a>ABCentralWidget::toggleFirstName()
     sFirstName-&gt;<a href="tqlineedit.html#setText">setText</a>( "" );
 
 <a name="x573"></a>    if ( cFirstName-&gt;<a href="tqcheckbox.html#isChecked">isChecked</a>() ) {
-        sFirstName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
+        sFirstName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
 <a name="x606"></a>        sFirstName-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();
     }
     else
-        sFirstName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+        sFirstName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
 }
 
 void <a name="f284"></a>ABCentralWidget::toggleLastName()
@@ -541,11 +541,11 @@ void <a name="f284"></a>ABCentralWidget::toggleLastName()
     sLastName-&gt;<a href="tqlineedit.html#setText">setText</a>( "" );
 
     if ( cLastName-&gt;<a href="tqcheckbox.html#isChecked">isChecked</a>() ) {
-        sLastName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
+        sLastName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
         sLastName-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();
     }
     else
-        sLastName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+        sLastName-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
 }
 
 void <a name="f285"></a>ABCentralWidget::toggleAddress()
@@ -553,11 +553,11 @@ void <a name="f285"></a>ABCentralWidget::toggleAddress()
     sAddress-&gt;<a href="tqlineedit.html#setText">setText</a>( "" );
 
     if ( cAddress-&gt;<a href="tqcheckbox.html#isChecked">isChecked</a>() ) {
-        sAddress-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
+        sAddress-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
         sAddress-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();
     }
     else
-        sAddress-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+        sAddress-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
 }
 
 void <a name="f286"></a>ABCentralWidget::toggleEMail()
@@ -565,11 +565,11 @@ void <a name="f286"></a>ABCentralWidget::toggleEMail()
     sEMail-&gt;<a href="tqlineedit.html#setText">setText</a>( "" );
 
     if ( cEMail-&gt;<a href="tqcheckbox.html#isChecked">isChecked</a>() ) {
-        sEMail-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
+        sEMail-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
         sEMail-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();
     }
     else
-        sEMail-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+        sEMail-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
 }
 
 void <a name="f287"></a>ABCentralWidget::findEntries()
@@ -585,37 +585,37 @@ void <a name="f287"></a>ABCentralWidget::findEntries()
     <a href="tqlistviewitemiterator.html">TQListViewItemIterator</a> it( listView );
 
     for ( ; it.<a href="tqlistviewitemiterator.html#current">current</a>(); ++it ) {
-        bool select = TRUE;
+        bool select = true;
 
         if ( cFirstName-&gt;<a href="tqcheckbox.html#isChecked">isChecked</a>() ) {
             if ( select &amp;&amp; it.<a href="tqlistviewitemiterator.html#current">current</a>()-&gt;text( 0 ).contains( sFirstName-&gt;<a href="tqlineedit.html#text">text</a>() ) )
-                select = TRUE;
+                select = true;
             else
-                select = FALSE;
+                select = false;
         }
         if ( cLastName-&gt;<a href="tqcheckbox.html#isChecked">isChecked</a>() ) {
             if ( select &amp;&amp; it.<a href="tqlistviewitemiterator.html#current">current</a>()-&gt;text( 1 ).contains( sLastName-&gt;<a href="tqlineedit.html#text">text</a>() ) )
-                select = TRUE;
+                select = true;
             else
-                select = FALSE;
+                select = false;
         }
         if ( cAddress-&gt;<a href="tqcheckbox.html#isChecked">isChecked</a>() ) {
             if ( select &amp;&amp; it.<a href="tqlistviewitemiterator.html#current">current</a>()-&gt;text( 2 ).contains( sAddress-&gt;<a href="tqlineedit.html#text">text</a>() ) )
-                select = TRUE;
+                select = true;
             else
-                select = FALSE;
+                select = false;
         }
         if ( cEMail-&gt;<a href="tqcheckbox.html#isChecked">isChecked</a>() ) {
             if ( select &amp;&amp; it.<a href="tqlistviewitemiterator.html#current">current</a>()-&gt;text( 3 ).contains( sEMail-&gt;<a href="tqlineedit.html#text">text</a>() ) )
-                select = TRUE;
+                select = true;
             else
-                select = FALSE;
+                select = false;
         }
 
         if ( select )
-            it.<a href="tqlistviewitemiterator.html#current">current</a>()-&gt;setSelected( TRUE );
+            it.<a href="tqlistviewitemiterator.html#current">current</a>()-&gt;setSelected( true );
         else
-            it.<a href="tqlistviewitemiterator.html#current">current</a>()-&gt;setSelected( FALSE );
+            it.<a href="tqlistviewitemiterator.html#current">current</a>()-&gt;setSelected( false );
         it.<a href="tqlistviewitemiterator.html#current">current</a>()-&gt;repaint();
     }
 }

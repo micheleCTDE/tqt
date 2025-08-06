@@ -251,7 +251,7 @@ MessageHeader &amp;MessageHeader::operator=( const MessageHeader &amp;mh )
 <a name="f208"></a>Folder::Folder( Folder *parent, const <a href="tqstring.html">TQString</a> &amp;name )
     : <a href="tqobject.html">TQObject</a>( parent, name ), fName( name )
 {
-    lstMessages.setAutoDelete( TRUE );
+    lstMessages.setAutoDelete( true );
 }
 
 // -----------------------------------------------------------------
@@ -314,16 +314,16 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
 <a name="f211"></a>ListViews::ListViews( <a href="tqwidget.html">TQWidget</a> *parent, const char *name )
     : <a href="tqsplitter.html">TQSplitter</a>( TQt::Horizontal, parent, name )
 {
-    lstFolders.setAutoDelete( TRUE );
+    lstFolders.setAutoDelete( true );
 
     folders = new <a href="tqlistview.html">TQListView</a>( this );
-<a name="x147"></a>    folders-&gt;<a href="tqlistview.html#header">header</a>()-&gt;setClickEnabled( FALSE );
+<a name="x147"></a>    folders-&gt;<a href="tqlistview.html#header">header</a>()-&gt;setClickEnabled( false );
 <a name="x141"></a>    folders-&gt;<a href="tqlistview.html#addColumn">addColumn</a>( "Folder" );
 
     initFolders();
     setupFolders();
 
-<a name="x152"></a>    folders-&gt;<a href="tqlistview.html#setRootIsDecorated">setRootIsDecorated</a>( TRUE );
+<a name="x152"></a>    folders-&gt;<a href="tqlistview.html#setRootIsDecorated">setRootIsDecorated</a>( true );
     <a href="tqsplitter.html#setResizeMode">setResizeMode</a>( folders, TQSplitter::KeepSize );
 
     <a href="tqsplitter.html">TQSplitter</a> *vsplitter = new <a href="tqsplitter.html">TQSplitter</a>( TQt::Vertical, this );
@@ -333,8 +333,8 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
     messages-&gt;<a href="tqlistview.html#addColumn">addColumn</a>( "Subject" );
     messages-&gt;<a href="tqlistview.html#addColumn">addColumn</a>( "Date" );
 <a name="x150"></a>    messages-&gt;<a href="tqlistview.html#setColumnAlignment">setColumnAlignment</a>( 1, TQt::AlignRight );
-<a name="x149"></a>    messages-&gt;<a href="tqlistview.html#setAllColumnsShowFocus">setAllColumnsShowFocus</a>( TRUE );
-<a name="x155"></a>    messages-&gt;<a href="tqlistview.html#setShowSortIndicator">setShowSortIndicator</a>( TRUE );
+<a name="x149"></a>    messages-&gt;<a href="tqlistview.html#setAllColumnsShowFocus">setAllColumnsShowFocus</a>( true );
+<a name="x155"></a>    messages-&gt;<a href="tqlistview.html#setShowSortIndicator">setShowSortIndicator</a>( true );
     menu = new <a href="tqpopupmenu.html">TQPopupMenu</a>( messages );
     for( int i = 1; i &lt;= 10; i++ )
         menu-&gt;<a href="tqmenudata.html#insertItem">insertItem</a>( TQString( "Context Item %1" ).arg( i ) );
@@ -355,12 +355,12 @@ void <a name="f210"></a>FolderListItem::insertSubFolders( const <a href="tqobjec
 
 <a name="x154"></a>    messages-&gt;<a href="tqlistview.html#setSelectionMode">setSelectionMode</a>( TQListView::Extended );
     // some preparations
-<a name="x146"></a>    folders-&gt;<a href="tqlistview.html#firstChild">firstChild</a>()-&gt;setOpen( TRUE );
-    folders-&gt;<a href="tqlistview.html#firstChild">firstChild</a>()-&gt;firstChild()-&gt;setOpen( TRUE );
+<a name="x146"></a>    folders-&gt;<a href="tqlistview.html#firstChild">firstChild</a>()-&gt;setOpen( true );
+    folders-&gt;<a href="tqlistview.html#firstChild">firstChild</a>()-&gt;firstChild()-&gt;setOpen( true );
 <a name="x151"></a>    folders-&gt;<a href="tqlistview.html#setCurrentItem">setCurrentItem</a>( folders-&gt;<a href="tqlistview.html#firstChild">firstChild</a>()-&gt;firstChild()-&gt;firstChild() );
-<a name="x153"></a>    folders-&gt;<a href="tqlistview.html#setSelected">setSelected</a>( folders-&gt;<a href="tqlistview.html#firstChild">firstChild</a>()-&gt;firstChild()-&gt;firstChild(), TRUE );
+<a name="x153"></a>    folders-&gt;<a href="tqlistview.html#setSelected">setSelected</a>( folders-&gt;<a href="tqlistview.html#firstChild">firstChild</a>()-&gt;firstChild()-&gt;firstChild(), true );
 
-    messages-&gt;<a href="tqlistview.html#setSelected">setSelected</a>( messages-&gt;<a href="tqlistview.html#firstChild">firstChild</a>(), TRUE );
+    messages-&gt;<a href="tqlistview.html#setSelected">setSelected</a>( messages-&gt;<a href="tqlistview.html#firstChild">firstChild</a>(), true );
     messages-&gt;<a href="tqlistview.html#setCurrentItem">setCurrentItem</a>( messages-&gt;<a href="tqlistview.html#firstChild">firstChild</a>() );
     message-&gt;<a href="tqframe.html#setMargin">setMargin</a>( 5 );
 

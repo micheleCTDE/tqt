@@ -108,20 +108,20 @@ public:
 
     void sort();
 
-    static TQStringList split( const TQString &amp;sep, const TQString &amp;str, bool allowEmptyEntries = FALSE );
-    static TQStringList split( const TQChar &amp;sep, const TQString &amp;str, bool allowEmptyEntries = FALSE );
+    static TQStringList split( const TQString &amp;sep, const TQString &amp;str, bool allowEmptyEntries = false );
+    static TQStringList split( const TQChar &amp;sep, const TQString &amp;str, bool allowEmptyEntries = false );
 #ifndef TQT_NO_REGEXP
-    static TQStringList split( const TQRegExp &amp;sep, const TQString &amp;str, bool allowEmptyEntries = FALSE );
+    static TQStringList split( const TQRegExp &amp;sep, const TQString &amp;str, bool allowEmptyEntries = false );
 #endif
     TQString join( const TQString &amp;sep ) const;
 
-    TQStringList grep( const TQString &amp;str, bool cs = TRUE ) const;
+    TQStringList grep( const TQString &amp;str, bool cs = true ) const;
 #ifndef TQT_NO_REGEXP
     TQStringList grep( const TQRegExp &amp;expr ) const;
 #endif
 
     TQStringList&amp; gres( const TQString &amp;before, const TQString &amp;after,
-		       bool cs = TRUE );
+		       bool cs = true );
 #ifndef TQT_NO_REGEXP_CAPTURE
     TQStringList&amp; gres( const TQRegExp &amp;expr, const TQString &amp;after );
 #endif

@@ -84,7 +84,7 @@ references.
 \section1 Dropping
 
 To be able to receive media dropped on a widget, call
-\link TQWidget::setAcceptDrops() setAcceptDrops(TRUE)\endlink
+\link TQWidget::setAcceptDrops() setAcceptDrops(true)\endlink
 for the widget (e.g. in its constructor), and override the
 event handler methods
 \link TQWidget::dragEnterEvent() dragEnterEvent()\endlink and
@@ -100,7 +100,7 @@ MyWidget::MyWidget(...) :
     TQWidget(...)
 {
     ...
-    setAcceptDrops(TRUE);
+    setAcceptDrops(true);
 }
 
 void MyWidget::dragEnterEvent(TQDragEnterEvent* event)

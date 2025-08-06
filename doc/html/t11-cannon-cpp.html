@@ -69,7 +69,7 @@ void <a name="f58"></a>CannonField::setAngle( int degrees )
     if ( ang == degrees )
         return;
     ang = degrees;
-    <a href="tqwidget.html#repaint">repaint</a>( cannonRect(), FALSE );
+    <a href="tqwidget.html#repaint">repaint</a>( cannonRect(), false );
     emit angleChanged( ang );
 }
 

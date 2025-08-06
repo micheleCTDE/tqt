@@ -255,7 +255,7 @@ int main( int argc, char **argv )
     <a href="tqapplication.html">TQApplication</a> a( argc, argv );
     AnalogClock *clock = new AnalogClock;
     if ( argc == 2 &amp;&amp; strcmp( argv[1], "-transparent" ) == 0 )
-<a name="x1213"></a>        clock-&gt;<a href="tqwidget.html#setAutoMask">setAutoMask</a>( TRUE );
+<a name="x1213"></a>        clock-&gt;<a href="tqwidget.html#setAutoMask">setAutoMask</a>( true );
 <a name="x1212"></a>    clock-&gt;<a href="tqwidget.html#resize">resize</a>( 100, 100 );
     a.<a href="tqapplication.html#setMainWidget">setMainWidget</a>( clock );
 <a name="x1214"></a>    clock-&gt;<a href="tqwidget.html#setCaption">setCaption</a>("TQt Example - Analog Clock");

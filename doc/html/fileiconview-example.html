@@ -139,7 +139,7 @@ protected slots:
     void sortAscending();
     void sortDescending();
     void arrangeItemsInGrid() {
-<a name="x807"></a>        TQIconView::<a href="tqiconview.html#arrangeItemsInGrid">arrangeItemsInGrid</a>( TRUE );
+<a name="x807"></a>        TQIconView::<a href="tqiconview.html#arrangeItemsInGrid">arrangeItemsInGrid</a>( true );
     }
 
     void slotRightPressed( <a href="tqiconviewitem.html">TQIconViewItem</a> *item );
@@ -524,7 +524,7 @@ static void cleanup()
 
 <a name="f322"></a>TQtFileIconViewItem::TQtFileIconViewItem( TQtFileIconView *parent, TQFileInfo *fi )
 <a name="x824"></a><a name="x823"></a>    : <a href="tqiconviewitem.html">TQIconViewItem</a>( parent, fi-&gt;<a href="tqfileinfo.html#fileName">fileName</a>() ), itemFileName( fi-&gt;<a href="tqfileinfo.html#filePath">filePath</a>() ),
-      itemFileInfo( fi ), checkSetText( FALSE )
+      itemFileInfo( fi ), checkSetText( false )
 {
     vm = TQtFileIconView::Large;
 
@@ -539,9 +539,9 @@ static void cleanup()
 
     if ( itemFileInfo-&gt;<a href="tqfileinfo.html#fileName">fileName</a>() == "." ||
          itemFileInfo-&gt;<a href="tqfileinfo.html#fileName">fileName</a>() == ".." )
-        <a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( FALSE );
+        <a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( false );
 
-    checkSetText = TRUE;
+    checkSetText = true;
 
     TQObject::<a href="tqobject.html#connect">connect</a>( &amp;timer, TQ_SIGNAL( timeout() ),
                       <a href="tqiconviewitem.html#iconView">iconView</a>(), TQ_SLOT( openFolder() ) );
@@ -551,7 +551,7 @@ static void cleanup()
 {
     if ( itemFileInfo-&gt;<a href="tqfileinfo.html#isSymLink">isSymLink</a>() ) {
 <a name="x861"></a>        <a href="tqfont.html">TQFont</a> f( p-&gt;<a href="tqpainter.html#font">font</a>() );
-<a name="x828"></a>        f.<a href="tqfont.html#setItalic">setItalic</a>( TRUE );
+<a name="x828"></a>        f.<a href="tqfont.html#setItalic">setItalic</a>( true );
         p-&gt;<a href="tqpainter.html#setFont">setFont</a>( f );
     }
 
@@ -611,7 +611,7 @@ TQtFileIconViewItem::~TQtFileIconViewItem()
             return;
 <a name="x821"></a>        <a href="tqdir.html">TQDir</a> dir( itemFileInfo-&gt;<a href="tqfileinfo.html#dir">dir</a>() );
 <a name="x814"></a>        if ( dir.<a href="tqdir.html#rename">rename</a>( itemFileInfo-&gt;<a href="tqfileinfo.html#fileName">fileName</a>(), text ) ) {
-<a name="x822"></a>            itemFileName = itemFileInfo-&gt;<a href="tqfileinfo.html#dirPath">dirPath</a>( TRUE ) + "/" + text;
+<a name="x822"></a>            itemFileName = itemFileInfo-&gt;<a href="tqfileinfo.html#dirPath">dirPath</a>( true ) + "/" + text;
             delete itemFileInfo;
             itemFileInfo = new <a href="tqfileinfo.html">TQFileInfo</a>( itemFileName );
             TQIconViewItem::<a href="tqiconviewitem.html#setText">setText</a>( text );
@@ -625,9 +625,9 @@ TQtFileIconViewItem::~TQtFileIconViewItem()
 {
     if ( type() == Dir &amp;&amp; e-&gt;<a href="tqdropevent.html#provides">provides</a>( "text/uri-list" ) &amp;&amp;
          dropEnabled() )
-        return TRUE;
+        return true;
 
-    return FALSE;
+    return false;
 }
 
 <a name="x839"></a>void TQtFileIconViewItem::<a href="tqiconviewitem.html#dropped">dropped</a>( <a href="tqdropevent.html">TQDropEvent</a> *e, const <a href="tqvaluelist.html">TQValueList</a>&lt;TQIconDragItem&gt; &amp; )
@@ -713,7 +713,7 @@ TQtFileIconViewItem::~TQtFileIconViewItem()
 
     <a href="tqiconview.html#setGridX">setGridX</a>( 75 );
     <a href="tqiconview.html#setResizeMode">setResizeMode</a>( Adjust );
-    <a href="tqiconview.html#setWordWrapIconText">setWordWrapIconText</a>( FALSE );
+    <a href="tqiconview.html#setWordWrapIconText">setWordWrapIconText</a>( false );
 
     <a href="tqobject.html#connect">connect</a>( this, TQ_SIGNAL( <a href="tqiconview.html#doubleClicked">doubleClicked</a>( <a href="tqiconviewitem.html">TQIconViewItem</a> * ) ),
              this, TQ_SLOT( itemDoubleClicked( <a href="tqiconviewitem.html">TQIconViewItem</a> * ) ) );
@@ -727,8 +727,8 @@ TQtFileIconViewItem::~TQtFileIconViewItem()
     <a href="tqscrollview.html#setHScrollBarMode">setHScrollBarMode</a>( AlwaysOff );
     <a href="tqscrollview.html#setVScrollBarMode">setVScrollBarMode</a>( Auto );
 
-    <a href="tqiconview.html#setAutoArrange">setAutoArrange</a>( TRUE );
-    <a href="tqiconview.html#setSorting">setSorting</a>( TRUE );
+    <a href="tqiconview.html#setAutoArrange">setAutoArrange</a>( true );
+    <a href="tqiconview.html#setSorting">setSorting</a>( true );
     openItem = 0;
 }
 
@@ -759,22 +759,22 @@ void TQtFileIconView::setDirectory( const <a href="tqdir.html">TQDir</a> &amp;di
 
 void <a name="f305"></a>TQtFileIconView::newDirectory()
 {
-    <a href="tqiconview.html#setAutoArrange">setAutoArrange</a>( FALSE );
-    <a href="tqiconview.html#selectAll">selectAll</a>( FALSE );
+    <a href="tqiconview.html#setAutoArrange">setAutoArrange</a>( false );
+    <a href="tqiconview.html#selectAll">selectAll</a>( false );
     if ( viewDir.mkdir( TQString( "New Folder %1" ).arg( ++newFolderNum ) ) ) {
         <a href="tqfileinfo.html">TQFileInfo</a> *fi = new <a href="tqfileinfo.html">TQFileInfo</a>( viewDir, TQString( "New Folder %1" ).arg( newFolderNum ) );
         TQtFileIconViewItem *item = new TQtFileIconViewItem( this, new <a href="tqfileinfo.html">TQFileInfo</a>( *fi ) );
 <a name="x847"></a>        item-&gt;<a href="tqiconviewitem.html#setKey">setKey</a>( TQString( "000000%1" ).arg( fi-&gt;<a href="tqfileinfo.html#fileName">fileName</a>() ) );
         delete fi;
-        <a href="tqscrollview.html#repaintContents">repaintContents</a>( <a href="tqscrollview.html#contentsX">contentsX</a>(), contentsY(), contentsWidth(), contentsHeight(), FALSE );
+        <a href="tqscrollview.html#repaintContents">repaintContents</a>( <a href="tqscrollview.html#contentsX">contentsX</a>(), contentsY(), contentsWidth(), contentsHeight(), false );
         <a href="tqiconview.html#ensureItemVisible">ensureItemVisible</a>( item );
-<a name="x849"></a>        item-&gt;<a href="tqiconviewitem.html#setSelected">setSelected</a>( TRUE, TRUE );
+<a name="x849"></a>        item-&gt;<a href="tqiconviewitem.html#setSelected">setSelected</a>( true, true );
         <a href="tqiconview.html#setCurrentItem">setCurrentItem</a>( item );
         <a href="tqiconview.html#repaintItem">repaintItem</a>( item );
 <a name="x808"></a>        tqApp-&gt;<a href="tqapplication.html#processEvents">processEvents</a>();
 <a name="x845"></a>        item-&gt;<a href="tqiconviewitem.html#rename">rename</a>();
     }
-    <a href="tqiconview.html#setAutoArrange">setAutoArrange</a>( TRUE );
+    <a href="tqiconview.html#setAutoArrange">setAutoArrange</a>( true );
 }
 
 TQDir <a name="f306"></a>TQtFileIconView::currentDir()
@@ -786,22 +786,22 @@ static bool isRoot( const <a href="tqstring.html">TQString</a> &amp;s )
 {
 #if defined(Q_OS_UNIX)
     if ( s == "/" )
-        return TRUE;
+        return true;
 #elif defined(Q_OS_WIN32)
     <a href="tqstring.html">TQString</a> p = s;
     if ( p.<a href="tqstring.html#length">length</a>() == 3 &amp;&amp;
 <a name="x871"></a>         p.<a href="tqstring.html#right">right</a>( 2 ) == ":/" )
-        return TRUE;
+        return true;
     if ( p[ 0 ] == '/' &amp;&amp; p[ 1 ] == '/' ) {
 <a name="x867"></a>        int slashes = p.<a href="tqstring.html#contains">contains</a>( '/' );
         if ( slashes &lt;= 3 )
-            return TRUE;
+            return true;
         if ( slashes == 4 &amp;&amp; p[ (int)p.<a href="tqstring.html#length">length</a>() - 1 ] == '/' )
-            return TRUE;
+            return true;
     }
 #endif
 
-    return FALSE;
+    return false;
 }
 
 void <a name="f307"></a>TQtFileIconView::readDir( const <a href="tqdir.html">TQDir</a> &amp;dir )
@@ -824,7 +824,7 @@ void <a name="f307"></a>TQtFileIconView::readDir( const <a href="tqdir.html">TQD
 
     TQFileInfoListIterator it( *filist );
     <a href="tqfileinfo.html">TQFileInfo</a> *fi;
-    bool allowRename = FALSE, allowRenameSet = FALSE;
+    bool allowRename = false, allowRenameSet = false;
     while ( ( fi = it.current() ) != 0 ) {
         ++it;
         if ( fi &amp;&amp; fi-&gt;<a href="tqfileinfo.html#fileName">fileName</a>() == ".." &amp;&amp; ( fi-&gt;<a href="tqfileinfo.html#dirPath">dirPath</a>() == "/" || fi-&gt;<a href="tqfileinfo.html#dirPath">dirPath</a>().isEmpty() ) )
@@ -838,13 +838,13 @@ void <a name="f307"></a>TQtFileIconView::readDir( const <a href="tqdir.html">TQD
         if ( !allowRenameSet ) {
 <a name="x820"></a>            if ( !TQFileInfo( fi-&gt;<a href="tqfileinfo.html#absFilePath">absFilePath</a>() ).isWritable() ||
 <a name="x851"></a>                 item-&gt;<a href="tqiconviewitem.html#text">text</a>() == "." || item-&gt;<a href="tqiconviewitem.html#text">text</a>() == ".." )
-                allowRename = FALSE;
+                allowRename = false;
             else
-                allowRename = TRUE;
+                allowRename = true;
             if ( item-&gt;<a href="tqiconviewitem.html#text">text</a>() == "." || item-&gt;<a href="tqiconviewitem.html#text">text</a>() == ".." )
-                allowRenameSet = FALSE;
+                allowRenameSet = false;
             else
-                allowRenameSet = TRUE;
+                allowRenameSet = true;
         }
 <a name="x848"></a>        item-&gt;<a href="tqiconviewitem.html#setRenameEnabled">setRenameEnabled</a>( allowRename );
     }
@@ -886,11 +886,11 @@ void <a name="f308"></a>TQtFileIconView::itemDoubleClicked( <a href="tqiconviewi
             <a href="tqicondragitem.html">TQIconDragItem</a> id;
 <a name="x833"></a>            id.<a href="tqicondragitem.html#setData">setData</a>( TQCString( item-&gt;filename() ) );
             drag-&gt;<a href="tqicondrag.html#append">append</a>( id,
-<a name="x864"></a><a name="x844"></a>                          TQRect( item-&gt;<a href="tqiconviewitem.html#pixmapRect">pixmapRect</a>( FALSE ).x() - orig.<a href="tqpoint.html#x">x</a>(),
-<a name="x865"></a>                                 item-&gt;<a href="tqiconviewitem.html#pixmapRect">pixmapRect</a>( FALSE ).y() - orig.<a href="tqpoint.html#y">y</a>(),
+<a name="x864"></a><a name="x844"></a>                          TQRect( item-&gt;<a href="tqiconviewitem.html#pixmapRect">pixmapRect</a>( false ).x() - orig.<a href="tqpoint.html#x">x</a>(),
+<a name="x865"></a>                                 item-&gt;<a href="tqiconviewitem.html#pixmapRect">pixmapRect</a>( false ).y() - orig.<a href="tqpoint.html#y">y</a>(),
                                  item-&gt;<a href="tqiconviewitem.html#pixmapRect">pixmapRect</a>().width(), item-&gt;<a href="tqiconviewitem.html#pixmapRect">pixmapRect</a>().height() ),
-<a name="x852"></a>                          TQRect( item-&gt;<a href="tqiconviewitem.html#textRect">textRect</a>( FALSE ).x() - orig.<a href="tqpoint.html#x">x</a>(),
-                                 item-&gt;<a href="tqiconviewitem.html#textRect">textRect</a>( FALSE ).y() - orig.<a href="tqpoint.html#y">y</a>(),
+<a name="x852"></a>                          TQRect( item-&gt;<a href="tqiconviewitem.html#textRect">textRect</a>( false ).x() - orig.<a href="tqpoint.html#x">x</a>(),
+                                 item-&gt;<a href="tqiconviewitem.html#textRect">textRect</a>( false ).y() - orig.<a href="tqpoint.html#y">y</a>(),
                                  item-&gt;<a href="tqiconviewitem.html#textRect">textRect</a>().width(), item-&gt;<a href="tqiconviewitem.html#textRect">textRect</a>().height() ),
                           TQString( item-&gt;filename() ) );
         }
@@ -974,22 +974,22 @@ void <a name="f315"></a>TQtFileIconView::flowSouth()
 
 void <a name="f316"></a>TQtFileIconView::sortAscending()
 {
-    <a href="tqiconview.html#sort">sort</a>( TRUE );
+    <a href="tqiconview.html#sort">sort</a>( true );
 }
 
 void <a name="f317"></a>TQtFileIconView::sortDescending()
 {
-    <a href="tqiconview.html#sort">sort</a>( FALSE );
+    <a href="tqiconview.html#sort">sort</a>( false );
 }
 
 void <a name="f318"></a>TQtFileIconView::itemTextTruncate()
 {
-    <a href="tqiconview.html#setWordWrapIconText">setWordWrapIconText</a>( FALSE );
+    <a href="tqiconview.html#setWordWrapIconText">setWordWrapIconText</a>( false );
 }
 
 void <a name="f319"></a>TQtFileIconView::itemTextWordWrap()
 {
-    <a href="tqiconview.html#setWordWrapIconText">setWordWrapIconText</a>( TRUE );
+    <a href="tqiconview.html#setWordWrapIconText">setWordWrapIconText</a>( true );
 }
 
 void <a name="f320"></a>TQtFileIconView::slotRightPressed( <a href="tqiconviewitem.html">TQIconViewItem</a> *item )
@@ -1014,7 +1014,7 @@ void <a name="f320"></a>TQtFileIconView::slotRightPressed( <a href="tqiconviewit
         menu.<a href="tqmenudata.html#insertItem">insertItem</a>( "Sort &amp;ascending", this, TQ_SLOT( sortAscending() ) );
         menu.<a href="tqmenudata.html#insertItem">insertItem</a>( "Sort &amp;descending", this, TQ_SLOT( sortDescending() ) );
 
-<a name="x875"></a>        menu.<a href="tqwidget.html#setMouseTracking">setMouseTracking</a>( TRUE );
+<a name="x875"></a>        menu.<a href="tqwidget.html#setMouseTracking">setMouseTracking</a>( true );
 <a name="x866"></a>        menu.<a href="tqpopupmenu.html#exec">exec</a>( TQCursor::<a href="tqcursor.html#pos">pos</a>() );
     } else { // on item
         <a href="tqpopupmenu.html">TQPopupMenu</a> menu( this );
@@ -1022,7 +1022,7 @@ void <a name="f320"></a>TQtFileIconView::slotRightPressed( <a href="tqiconviewit
         int RENAME_ITEM = menu.<a href="tqmenudata.html#insertItem">insertItem</a>( "Rename Item" );
         int REMOVE_ITEM = menu.<a href="tqmenudata.html#insertItem">insertItem</a>( "Remove Item" );
 
-        menu.<a href="tqwidget.html#setMouseTracking">setMouseTracking</a>( TRUE );
+        menu.<a href="tqwidget.html#setMouseTracking">setMouseTracking</a>( true );
         int id = menu.<a href="tqpopupmenu.html#exec">exec</a>( TQCursor::<a href="tqcursor.html#pos">pos</a>() );
 
         if ( id == -1 )
@@ -1199,11 +1199,11 @@ void <a name="f325"></a>FileMainWindow::setup()
 {
     <a href="tqsplitter.html">TQSplitter</a> *splitter = new <a href="tqsplitter.html">TQSplitter</a>( this );
 
-    dirlist = new DirectoryView( splitter, "dirlist", TRUE );
+    dirlist = new DirectoryView( splitter, "dirlist", true );
 <a name="x886"></a>    dirlist-&gt;<a href="tqlistview.html#addColumn">addColumn</a>( "Name" );
     dirlist-&gt;<a href="tqlistview.html#addColumn">addColumn</a>( "Type" );
     Directory *root = new Directory( dirlist, "/" );
-<a name="x887"></a>    root-&gt;<a href="tqlistviewitem.html#setOpen">setOpen</a>( TRUE );
+<a name="x887"></a>    root-&gt;<a href="tqlistviewitem.html#setOpen">setOpen</a>( true );
 <a name="x894"></a>    splitter-&gt;<a href="tqsplitter.html#setResizeMode">setResizeMode</a>( dirlist, TQSplitter::KeepSize );
 
     fileview = new TQtFileIconView( "/", splitter );
@@ -1212,12 +1212,12 @@ void <a name="f325"></a>FileMainWindow::setup()
     <a href="tqmainwindow.html#setCentralWidget">setCentralWidget</a>( splitter );
 
     <a href="tqtoolbar.html">TQToolBar</a> *toolbar = new <a href="tqtoolbar.html">TQToolBar</a>( this, "toolbar" );
-    <a href="tqmainwindow.html#setRightJustification">setRightJustification</a>( TRUE );
+    <a href="tqmainwindow.html#setRightJustification">setRightJustification</a>( true );
 
     (void)new <a href="tqlabel.html">TQLabel</a>( <a href="tqobject.html#tr">tr</a>( " Path: " ), toolbar );
 
-    pathCombo = new <a href="tqcombobox.html">TQComboBox</a>( TRUE, toolbar );
-<a name="x880"></a>    pathCombo-&gt;<a href="tqcombobox.html#setAutoCompletion">setAutoCompletion</a>( TRUE );
+    pathCombo = new <a href="tqcombobox.html">TQComboBox</a>( true, toolbar );
+<a name="x880"></a>    pathCombo-&gt;<a href="tqcombobox.html#setAutoCompletion">setAutoCompletion</a>( true );
 <a name="x896"></a>    toolbar-&gt;<a href="tqtoolbar.html#setStretchableWidget">setStretchableWidget</a>( pathCombo );
 <a name="x877"></a>    <a href="tqobject.html#connect">connect</a>( pathCombo, TQ_SIGNAL( <a href="tqcombobox.html#activated">activated</a>( const <a href="tqstring.html">TQString</a> &amp; ) ),
              this, TQ_SLOT ( changePath( const <a href="tqstring.html">TQString</a> &amp; ) ) );
@@ -1245,13 +1245,13 @@ void <a name="f325"></a>FileMainWindow::setup()
     <a href="tqobject.html#connect">connect</a>( fileview, TQ_SIGNAL( readDirDone() ),
              this, TQ_SLOT( slotReadDirDone() ) );
 
-    <a href="tqmainwindow.html#setDockEnabled">setDockEnabled</a>( DockLeft, FALSE );
-    <a href="tqmainwindow.html#setDockEnabled">setDockEnabled</a>( DockRight, FALSE );
+    <a href="tqmainwindow.html#setDockEnabled">setDockEnabled</a>( DockLeft, false );
+    <a href="tqmainwindow.html#setDockEnabled">setDockEnabled</a>( DockRight, false );
 
     label = new <a href="tqlabel.html">TQLabel</a>( <a href="tqmainwindow.html#statusBar">statusBar</a>() );
-    <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;addWidget( label, 2, TRUE );
+    <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;addWidget( label, 2, true );
     progress = new <a href="tqprogressbar.html">TQProgressBar</a>( <a href="tqmainwindow.html#statusBar">statusBar</a>() );
-    <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;addWidget( progress, 1, TRUE );
+    <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;addWidget( progress, 1, true );
 
     <a href="tqobject.html#connect">connect</a>( fileview, TQ_SIGNAL( enableUp() ),
              this, TQ_SLOT( enableUp() ) );
@@ -1267,10 +1267,10 @@ void <a name="f326"></a>FileMainWindow::setPathCombo()
 {
     <a href="tqstring.html">TQString</a> dir = <a href="tqwidget.html#caption">caption</a>();
     int i = 0;
-    bool found = FALSE;
+    bool found = false;
 <a name="x878"></a>    for ( i = 0; i &lt; pathCombo-&gt;<a href="tqcombobox.html#count">count</a>(); ++i ) {
 <a name="x882"></a>        if ( pathCombo-&gt;<a href="tqcombobox.html#text">text</a>( i ) == dir) {
-            found = TRUE;
+            found = true;
             break;
         }
     }
@@ -1331,22 +1331,22 @@ void <a name="f333"></a>FileMainWindow::changePath( const <a href="tqstring.html
 
 void <a name="f334"></a>FileMainWindow::enableUp()
 {
-<a name="x897"></a>    upButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
+<a name="x897"></a>    upButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
 }
 
 void <a name="f335"></a>FileMainWindow::disableUp()
 {
-    upButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+    upButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
 }
 
 void <a name="f336"></a>FileMainWindow::enableMkdir()
 {
-    mkdirButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( TRUE );
+    mkdirButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( true );
 }
 
 void <a name="f337"></a>FileMainWindow::disableMkdir()
 {
-    mkdirButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+    mkdirButton-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
 }
 </pre>
 

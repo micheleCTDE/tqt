@@ -90,7 +90,7 @@ the mouse or keyboard).
 </h3>
 
 <p> Constructs a context menu event object with the accept parameter
-flag set to FALSE.
+flag set to false.
 <p> The <em>reason</em> parameter must be <a href="#Reason-enum">TQContextMenuEvent::Mouse</a> or <a href="#Reason-enum">TQContextMenuEvent::Keyboard</a>.
 <p> The <em>pos</em> parameter specifies the mouse position relative to the
 receiving widget. <em>globalPos</em> is the mouse position in absolute
@@ -100,7 +100,7 @@ coordinates. <em>state</em> is the ButtonState at the time of the event.
 </h3>
 
 <p> Constructs a context menu event object with the accept parameter
-flag set to FALSE.
+flag set to false.
 <p> The <em>reason</em> parameter must be <a href="#Reason-enum">TQContextMenuEvent::Mouse</a> or <a href="#Reason-enum">TQContextMenuEvent::Keyboard</a>.
 <p> The <em>pos</em> parameter specifies the mouse position relative to the
 receiving widget. <em>state</em> is the ButtonState at the time of the
@@ -163,15 +163,15 @@ the consumed flag as well.
 <h3 class=fn>bool <a name="isAccepted"></a>TQContextMenuEvent::isAccepted () const
 </h3>
 
-<p> Returns TRUE if the receiver has processed the event; otherwise
-returns FALSE.
+<p> Returns true if the receiver has processed the event; otherwise
+returns false.
 <p> <p>See also <a href="#accept">accept</a>(), <a href="#ignore">ignore</a>(), and <a href="#consume">consume</a>().
 
 <h3 class=fn>bool <a name="isConsumed"></a>TQContextMenuEvent::isConsumed () const
 </h3>
 
-<p> Returns TRUE (which stops propagation of the event) if the
-receiver has blocked the event; otherwise returns FALSE.
+<p> Returns true (which stops propagation of the event) if the
+receiver has blocked the event; otherwise returns false.
 <p> <p>See also <a href="#accept">accept</a>(), <a href="#ignore">ignore</a>(), and <a href="#consume">consume</a>().
 
 <h3 class=fn>const&nbsp;<a href="tqpoint.html">TQPoint</a>&nbsp;&amp; <a name="pos"></a>TQContextMenuEvent::pos () const

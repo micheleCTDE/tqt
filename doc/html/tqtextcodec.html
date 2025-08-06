@@ -295,8 +295,8 @@ yourself: once created they become TQt's responsibility.
 
 <h3 class=fn>bool <a name="canEncode"></a>TQTextCodec::canEncode ( <a href="tqchar.html">TQChar</a>&nbsp;ch ) const<tt> [virtual]</tt>
 </h3>
-Returns TRUE if the Unicode character <em>ch</em> can be fully encoded
-with this codec; otherwise returns FALSE. The default
+Returns true if the Unicode character <em>ch</em> can be fully encoded
+with this codec; otherwise returns false. The default
 implementation tests if the result of <a href="#toUnicode">toUnicode</a>(fromUnicode(ch))
 is the original <em>ch</em>. Subclasses may be able to improve the
 efficiency.

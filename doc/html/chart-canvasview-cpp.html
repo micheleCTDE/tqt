@@ -73,7 +73,7 @@ void CanvasView::<a href="tqscrollview.html#contentsMouseMoveEvent">contentsMous
         m_movingItem-&gt;moveBy( offset.<a href="tqpoint.html#x">x</a>(), offset.<a href="tqpoint.html#y">y</a>() );
         m_pos = e-&gt;<a href="tqmouseevent.html#pos">pos</a>();
         ChartForm *form = (ChartForm*)<a href="tqobject.html#parent">parent</a>();
-        form-&gt;setChanged( TRUE );
+        form-&gt;setChanged( true );
         int chartType = form-&gt;chartType();
         CanvasText *item = (CanvasText*)m_movingItem;
         int i = item-&gt;index();

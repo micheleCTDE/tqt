@@ -217,8 +217,8 @@ private:
     <a href="tqmainwindow.html#menuBar">menuBar</a>()-&gt;insertSeparator();
     <a href="tqmainwindow.html#menuBar">menuBar</a>()-&gt;insertItem( <a href="tqobject.html#tr">tr</a>("&amp;Help"), help );
 
-    <a href="tqmainwindow.html#menuBar">menuBar</a>()-&gt;setItemEnabled( forwardId, FALSE);
-    <a href="tqmainwindow.html#menuBar">menuBar</a>()-&gt;setItemEnabled( backwardId, FALSE);
+    <a href="tqmainwindow.html#menuBar">menuBar</a>()-&gt;setItemEnabled( forwardId, false);
+    <a href="tqmainwindow.html#menuBar">menuBar</a>()-&gt;setItemEnabled( backwardId, false);
 <a name="x1020"></a>    <a href="tqobject.html#connect">connect</a>( browser, TQ_SIGNAL( <a href="tqtextbrowser.html#backwardAvailable">backwardAvailable</a>( bool ) ),
              this, TQ_SLOT( setBackwardAvailable( bool ) ) );
 <a name="x1022"></a>    <a href="tqobject.html#connect">connect</a>( browser, TQ_SIGNAL( <a href="tqtextbrowser.html#forwardAvailable">forwardAvailable</a>( bool ) ),
@@ -231,21 +231,21 @@ private:
 
     button = new <a href="tqtoolbutton.html">TQToolButton</a>( icon_back, tr("Backward"), "", browser, TQ_SLOT(<a href="tqtextbrowser.html#backward">backward</a>()), toolbar );
 <a name="x1035"></a>    <a href="tqobject.html#connect">connect</a>( browser, TQ_SIGNAL( <a href="tqtextbrowser.html#backwardAvailable">backwardAvailable</a>(bool) ), button, TQ_SLOT( <a href="tqwidget.html#setEnabled">setEnabled</a>(bool) ) );
-    button-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+    button-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
     button = new <a href="tqtoolbutton.html">TQToolButton</a>( icon_forward, tr("Forward"), "", browser, TQ_SLOT(<a href="tqtextbrowser.html#forward">forward</a>()), toolbar );
     <a href="tqobject.html#connect">connect</a>( browser, TQ_SIGNAL( <a href="tqtextbrowser.html#forwardAvailable">forwardAvailable</a>(bool) ), button, TQ_SLOT( <a href="tqwidget.html#setEnabled">setEnabled</a>(bool) ) );
-    button-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( FALSE );
+    button-&gt;<a href="tqwidget.html#setEnabled">setEnabled</a>( false );
     button = new <a href="tqtoolbutton.html">TQToolButton</a>( icon_home, tr("Home"), "", browser, TQ_SLOT(<a href="tqtextbrowser.html#home">home</a>()), toolbar );
 
 <a name="x1033"></a>    toolbar-&gt;<a href="tqtoolbar.html#addSeparator">addSeparator</a>();
 
-    pathCombo = new <a href="tqcombobox.html">TQComboBox</a>( TRUE, toolbar );
+    pathCombo = new <a href="tqcombobox.html">TQComboBox</a>( true, toolbar );
 <a name="x981"></a>    <a href="tqobject.html#connect">connect</a>( pathCombo, TQ_SIGNAL( <a href="tqcombobox.html#activated">activated</a>( const <a href="tqstring.html">TQString</a> &amp; ) ),
              this, TQ_SLOT( pathSelected( const <a href="tqstring.html">TQString</a> &amp; ) ) );
 <a name="x1034"></a>    toolbar-&gt;<a href="tqtoolbar.html#setStretchableWidget">setStretchableWidget</a>( pathCombo );
-    <a href="tqmainwindow.html#setRightJustification">setRightJustification</a>( TRUE );
-    <a href="tqmainwindow.html#setDockEnabled">setDockEnabled</a>( DockLeft, FALSE );
-    <a href="tqmainwindow.html#setDockEnabled">setDockEnabled</a>( DockRight, FALSE );
+    <a href="tqmainwindow.html#setRightJustification">setRightJustification</a>( true );
+    <a href="tqmainwindow.html#setDockEnabled">setDockEnabled</a>( DockLeft, false );
+    <a href="tqmainwindow.html#setDockEnabled">setDockEnabled</a>( DockRight, false );
 
 <a name="x983"></a>    pathCombo-&gt;<a href="tqcombobox.html#insertItem">insertItem</a>( home_ );
     browser-&gt;<a href="tqwidget.html#setFocus">setFocus</a>();
@@ -272,11 +272,11 @@ void <a name="f353"></a>HelpWindow::sourceChanged( const <a href="tqstring.html"
         <a href="tqwidget.html#setCaption">setCaption</a>( "TQt Example - Helpviewer - " + browser-&gt;<a href="tqtextedit.html#documentTitle">documentTitle</a>() ) ;
 
     if ( !url.<a href="tqstring.html#isEmpty">isEmpty</a>() &amp;&amp; pathCombo ) {
-        bool exists = FALSE;
+        bool exists = false;
         int i;
 <a name="x982"></a>        for ( i = 0; i &lt; pathCombo-&gt;<a href="tqcombobox.html#count">count</a>(); ++i ) {
 <a name="x985"></a>            if ( pathCombo-&gt;<a href="tqcombobox.html#text">text</a>( i ) == url ) {
-                exists = TRUE;
+                exists = true;
                 break;
             }
         }
@@ -341,7 +341,7 @@ void <a name="f358"></a>HelpWindow::print()
 {
 #ifndef TQT_NO_PRINTER
     <a href="tqprinter.html">TQPrinter</a> printer( TQPrinter::HighResolution );
-<a name="x1006"></a>    printer.<a href="tqprinter.html#setFullPage">setFullPage</a>(TRUE);
+<a name="x1006"></a>    printer.<a href="tqprinter.html#setFullPage">setFullPage</a>(true);
 <a name="x1007"></a>    if ( printer.<a href="tqprinter.html#setup">setup</a>( this ) ) {
         <a href="tqpainter.html">TQPainter</a> p( &amp;printer );
 <a name="x1002"></a>        if( !p.<a href="tqpainter.html#isActive">isActive</a>() ) // starting printing failed
@@ -368,7 +368,7 @@ void <a name="f358"></a>HelpWindow::print()
                 break;
 <a name="x1005"></a>            printer.<a href="tqprinter.html#newPage">newPage</a>();
             page++;
-        } while (TRUE);
+        } while (true);
     }
 #endif
 }

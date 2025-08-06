@@ -127,7 +127,7 @@ void ArchiveDialog::searchDone( bool error )
         <a href="tqstring.html">TQString</a> result(articleSearcher.readAll());
 
         <a href="tqregexp.html">TQRegExp</a> rx("&lt;a href=\"(http://lists\\.trolltech\\.com/qt-interest/.*)\"&gt;(.*)&lt;/a&gt;");
-<a name="x482"></a>        rx.<a href="tqregexp.html#setMinimal">setMinimal</a>(TRUE);
+<a name="x482"></a>        rx.<a href="tqregexp.html#setMinimal">setMinimal</a>(true);
         int pos = 0;
         while (pos &gt;= 0) {
 <a name="x481"></a>            pos = rx.<a href="tqregexp.html#search">search</a>(result, pos);

@@ -142,8 +142,8 @@ is no previous document.
 </h3>
 
 <p> This signal is emitted when the availability of <a href="#backward">backward</a>()
-changes. <em>available</em> is FALSE when the user is at <a href="#home">home</a>();
-otherwise it is TRUE.
+changes. <em>available</em> is false when the user is at <a href="#home">home</a>();
+otherwise it is true.
 
 <p>Example: <a href="helpviewer-example.html#x1020">helpviewer/helpwindow.cpp</a>.
 <h3 class=fn>void <a name="forward"></a>TQTextBrowser::forward ()<tt> [virtual slot]</tt>
@@ -158,7 +158,7 @@ next document.
 </h3>
 
 <p> This signal is emitted when the availability of <a href="#forward">forward</a>() changes.
-<em>available</em> is TRUE after the user navigates <a href="#backward">backward</a>() and FALSE
+<em>available</em> is true after the user navigates <a href="#backward">backward</a>() and false
 when the user navigates or goes forward().
 
 <p>Example: <a href="helpviewer-example.html#x1022">helpviewer/helpwindow.cpp</a>.

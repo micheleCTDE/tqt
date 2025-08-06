@@ -110,7 +110,7 @@ private:
     void loadConnections( const TQDomElement &amp;e, TQObject *connector );
     void loadTabOrder( const TQDomElement &amp;e );
     TQWidget *createWidgetInternal( const TQDomElement &amp;e, TQWidget *parent, TQLayout* layout, const TQString &amp;classNameArg );
-    TQLayout *createLayout( TQWidget *widget, TQLayout*  layout, LayoutType type, bool isTQLayoutWidget = FALSE );
+    TQLayout *createLayout( TQWidget *widget, TQLayout*  layout, LayoutType type, bool isTQLayoutWidget = false );
     LayoutType layoutType( TQLayout *l ) const;
     void setProperty( TQObject* widget, const TQString &amp;prop, TQVariant value );
     void setProperty( TQObject* widget, const TQString &amp;prop, const TQDomElement &amp;e );

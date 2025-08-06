@@ -116,7 +116,7 @@ public:
     int childX(TQWidget* child);
     int childY(TQWidget* child);
     bool childIsVisible(TQWidget* child) { return child-&gt;isVisible(); } // obsolete functions
-    void showChild(TQWidget* child, bool yes=TRUE) {
+    void showChild(TQWidget* child, bool yes=true) {
 	if ( yes )
 	    child-&gt;show();
 	else
@@ -156,9 +156,9 @@ public:
     void	updateContents( int x, int y, int w, int h );
     void	updateContents( const TQRect&amp; r );
     void 	updateContents();
-    void	repaintContents( int x, int y, int w, int h, bool erase=TRUE );
-    void	repaintContents( const TQRect&amp; r, bool erase=TRUE );
-    void 	repaintContents( bool erase=TRUE );
+    void	repaintContents( int x, int y, int w, int h, bool erase=true );
+    void	repaintContents( const TQRect&amp; r, bool erase=true );
+    void 	repaintContents( bool erase=true );
     void	contentsToViewport( int x, int y, int&amp; vx, int&amp; vy ) const;
     void	viewportToContents( int vx, int vy, int&amp; x, int&amp; y ) const;
     TQPoint	contentsToViewport( const TQPoint&amp; ) const;

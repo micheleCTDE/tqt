@@ -37,7 +37,7 @@ body { background: #ffffff; color: black; }
 <p><a href="tqkeyevent-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
-<li class=fn><a href="#TQKeyEvent"><b>TQKeyEvent</b></a> ( Type&nbsp;type, int&nbsp;key, int&nbsp;ascii, int&nbsp;state, const&nbsp;TQString&nbsp;&amp;&nbsp;text = TQString::null, bool&nbsp;autorep = FALSE, ushort&nbsp;count = 1 )</li>
+<li class=fn><a href="#TQKeyEvent"><b>TQKeyEvent</b></a> ( Type&nbsp;type, int&nbsp;key, int&nbsp;ascii, int&nbsp;state, const&nbsp;TQString&nbsp;&amp;&nbsp;text = TQString::null, bool&nbsp;autorep = false, ushort&nbsp;count = 1 )</li>
 <li class=fn>int <a href="#key"><b>key</b></a> () const</li>
 <li class=fn>int <a href="#ascii"><b>ascii</b></a> () const</li>
 <li class=fn>ButtonState <a href="#state"><b>state</b></a> () const</li>
@@ -70,7 +70,7 @@ mouse and keyboard events for a widget.
 <p> <p>See also <a href="tqfocusevent.html">TQFocusEvent</a>, <a href="tqwidget.html#grabKeyboard">TQWidget::grabKeyboard</a>(), and <a href="events.html">Event Classes</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQKeyEvent"></a>TQKeyEvent::TQKeyEvent ( <a href="tqevent.html#Type-enum">Type</a>&nbsp;type, int&nbsp;key, int&nbsp;ascii, int&nbsp;state, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text = TQString::null, bool&nbsp;autorep = FALSE, ushort&nbsp;count = 1 )
+<h3 class=fn><a name="TQKeyEvent"></a>TQKeyEvent::TQKeyEvent ( <a href="tqevent.html#Type-enum">Type</a>&nbsp;type, int&nbsp;key, int&nbsp;ascii, int&nbsp;state, const&nbsp;<a href="tqstring.html">TQString</a>&nbsp;&amp;&nbsp;text = TQString::null, bool&nbsp;autorep = false, ushort&nbsp;count = 1 )
 </h3>
 
 <p> Constructs a key event object.
@@ -78,9 +78,9 @@ mouse and keyboard events for a widget.
 known key (e.g. it may be the result of a compose sequence or
 keyboard macro). <em>ascii</em> is the ASCII code of the key that was
 pressed or released. <em>state</em> holds the keyboard modifiers. <em>text</em> is the Unicode text that the key generated. If <em>autorep</em> is
-TRUE, <a href="#isAutoRepeat">isAutoRepeat</a>() will be TRUE. <em>count</em> is the number of
+true, <a href="#isAutoRepeat">isAutoRepeat</a>() will be true. <em>count</em> is the number of
 single keys.
-<p> The accept flag is set to TRUE.
+<p> The accept flag is set to true.
 
 <h3 class=fn>void <a name="accept"></a>TQKeyEvent::accept ()
 </h3>
@@ -120,17 +120,17 @@ parent widget.
 <h3 class=fn>bool <a name="isAccepted"></a>TQKeyEvent::isAccepted () const
 </h3>
 
-<p> Returns TRUE if the receiver of the event wants to keep the key;
-otherwise returns FALSE
+<p> Returns true if the receiver of the event wants to keep the key;
+otherwise returns false
 
 <h3 class=fn>bool <a name="isAutoRepeat"></a>TQKeyEvent::isAutoRepeat () const
 </h3>
 
-<p> Returns TRUE if this event comes from an auto-repeating key and
-FALSE if it comes from an initial key press.
+<p> Returns true if this event comes from an auto-repeating key and
+false if it comes from an initial key press.
 <p> Note that if the event is a multiple-key compressed event that is
-partly due to auto-repeat, this function could return either TRUE
-or FALSE indeterminately.
+partly due to auto-repeat, this function could return either true
+or false indeterminately.
 
 <h3 class=fn>int <a name="key"></a>TQKeyEvent::key () const
 </h3>

@@ -94,8 +94,8 @@ TQString <a name="f19"></a>CustomEdit::upperLine() const
     grid-&gt;<a href="tqlayout.html#activate">activate</a>();
 
     staffCursor = new <a href="tqsqlcursor.html">TQSqlCursor</a>( "staff" );
-    staffCursor-&gt;<a href="tqsqlcursor.html#setTrimmed">setTrimmed</a>( "forename", TRUE );
-    staffCursor-&gt;<a href="tqsqlcursor.html#setTrimmed">setTrimmed</a>( "surname",  TRUE );
+    staffCursor-&gt;<a href="tqsqlcursor.html#setTrimmed">setTrimmed</a>( "forename", true );
+    staffCursor-&gt;<a href="tqsqlcursor.html#setTrimmed">setTrimmed</a>( "surname",  true );
     idIndex = staffCursor-&gt;<a href="tqsqlcursor.html#index">index</a>( "id" );
     staffCursor-&gt;<a href="tqsqlcursor.html#select">select</a>( idIndex );
     staffCursor-&gt;<a href="tqsqlquery.html#first">first</a>();

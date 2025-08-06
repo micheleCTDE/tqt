@@ -123,8 +123,8 @@ This is an overloaded member function, provided for convenience. It behaves esse
 
 <h3 class=fn>bool <a name="isVirtualDesktop"></a>TQDesktopWidget::isVirtualDesktop () const
 </h3>
-Returns TRUE if the system manages the available screens in a
-virtual desktop; otherwise returns FALSE.
+Returns true if the system manages the available screens in a
+virtual desktop; otherwise returns false.
 <p> For virtual desktops, <a href="#screen">screen</a>() will always return the same widget.
 The size of the virtual desktop is the size of this desktop
 widget.
@@ -149,7 +149,7 @@ Returns a widget that represents the screen with index <em>screen</em>.
 This widget can be used to draw directly on the desktop, using an
 unclipped painter like this:
 <p> <pre>
-    <a href="tqpainter.html">TQPainter</a> paint( TQApplication::<a href="tqapplication.html#desktop">desktop</a>()-&gt;screen( 0 ), TRUE );
+    <a href="tqpainter.html">TQPainter</a> paint( TQApplication::<a href="tqapplication.html#desktop">desktop</a>()-&gt;screen( 0 ), true );
     paint.draw...
     ...
     paint.<a href="tqpainter.html#end">end</a>();

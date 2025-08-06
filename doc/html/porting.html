@@ -348,9 +348,9 @@ new code.
 <li> <a href="tqlistboxitem.html#selected">TQListBoxItem::selected</a>() const
 <li> <a href="tqlistview.html#removeItem">TQListView::removeItem</a>( <a href="tqlistviewitem.html">TQListViewItem</a> *item )
 <li> <a href="tqlistviewitem.html#removeItem">TQListViewItem::removeItem</a>( TQListViewItem *item )
-<li> <a href="tqmainwindow.html#addToolBar">TQMainWindow::addToolBar</a>( <a href="tqdockwindow.html">TQDockWindow</a> *, Dock = DockTop, bool newLine = FALSE )
-<li> TQMainWindow::addToolBar( TQDockWindow *, const TQString &amp; label, Dock = DockTop, bool newLine = FALSE )
-<li> <a href="tqmainwindow.html#lineUpToolBars">TQMainWindow::lineUpToolBars</a>( bool keepNewLines = FALSE )
+<li> <a href="tqmainwindow.html#addToolBar">TQMainWindow::addToolBar</a>( <a href="tqdockwindow.html">TQDockWindow</a> *, Dock = DockTop, bool newLine = false )
+<li> TQMainWindow::addToolBar( TQDockWindow *, const TQString &amp; label, Dock = DockTop, bool newLine = false )
+<li> <a href="tqmainwindow.html#lineUpToolBars">TQMainWindow::lineUpToolBars</a>( bool keepNewLines = false )
 <li> <a href="tqmainwindow.html#moveToolBar">TQMainWindow::moveToolBar</a>( TQDockWindow *, Dock = DockTop )
 <li> TQMainWindow::moveToolBar( TQDockWindow *, Dock, bool nl, int index, int extraOffset = -1 )
 <li> <a href="tqmainwindow.html#removeToolBar">TQMainWindow::removeToolBar</a>( TQDockWindow *)
@@ -360,9 +360,9 @@ new code.
 <li> <a href="tqmessagebox.html#message">TQMessageBox::message</a>( const <a href="tqstring.html">TQString</a> &amp; caption, const TQString &amp; text, const TQString &amp; buttonText = <a href="tqstring.html#TQString-null">TQString::null</a>, <a href="tqwidget.html">TQWidget</a> *parent = 0, const char *= 0 )
 <li> <a href="tqmessagebox.html#query">TQMessageBox::query</a>( const TQString &amp; caption, const TQString &amp; text, const TQString &amp; yesButtonText = TQString::null, const TQString &amp; noButtonText = TQString::null, TQWidget *parent = 0, const char *= 0 )
 <li> <a href="tqmessagebox.html#standardIcon">TQMessageBox::standardIcon</a>( Icon icon, GUIStyle style )
-<li> <a href="tqregexp.html#match">TQRegExp::match</a>( const TQString &amp; str, int index = 0, int *len = 0, bool indexIsStart = TRUE ) const
+<li> <a href="tqregexp.html#match">TQRegExp::match</a>( const TQString &amp; str, int index = 0, int *len = 0, bool indexIsStart = true ) const
 <li> <a href="tqscrollview.html#childIsVisible">TQScrollView::childIsVisible</a>( TQWidget *child )
-<li> <a href="tqscrollview.html#showChild">TQScrollView::showChild</a>( TQWidget *child, bool show = TRUE )
+<li> <a href="tqscrollview.html#showChild">TQScrollView::showChild</a>( TQWidget *child, bool show = true )
 <li> <a href="tqsimplerichtext.html#draw">TQSimpleRichText::draw</a>( <a href="tqpainter.html">TQPainter</a> *p, int x, int y, const <a href="tqregion.html">TQRegion</a> &amp; clipRegion, const <a href="tqcolorgroup.html">TQColorGroup</a> &amp; cg, const <a href="tqbrush.html">TQBrush</a> *paper = 0 ) const
 <li> <a href="tqstring.html#ascii">TQString::ascii</a>() const
 <li> <a href="tqstring.html#data">TQString::data</a>() const
@@ -375,7 +375,7 @@ new code.
 <li> TQTabDialog::selected( const TQString &amp; tabLabel )
 <li> <a href="tqtabdialog.html#setTabEnabled">TQTabDialog::setTabEnabled</a>( const char *name, bool enable )
 <li> <a href="tqtextstream.html#TQTextStream">TQTextStream::TQTextStream</a>( TQString &amp; str, int filemode )
-<li> <a href="tqtoolbar.html#TQToolBar">TQToolBar::TQToolBar</a>( const TQString &amp; label, <a href="tqmainwindow.html">TQMainWindow</a> *, ToolBarDock = DockTop, bool newLine = FALSE, const char *name = 0 )
+<li> <a href="tqtoolbar.html#TQToolBar">TQToolBar::TQToolBar</a>( const TQString &amp; label, <a href="tqmainwindow.html">TQMainWindow</a> *, ToolBarDock = DockTop, bool newLine = false, const char *name = 0 )
 <li> <a href="tqtooltip.html#enabled">TQToolTip::enabled</a>()
 <li> <a href="tqtooltip.html#setEnabled">TQToolTip::setEnabled</a>( bool enable )
 <li> <a href="tqtranslator.html#find">TQTranslator::find</a>( const char *context, const char *sourceText, const char *comment = 0 ) const
@@ -524,7 +524,7 @@ added that forces the old behaviour, to ease porting from TQt 2.x
 to TQt 3.x. This compatibilty mode can be enabled by passing the
 TQPrinter::Compatible flag to the TQPrinter constructor.
 <p> On X11, TQPrinter used to generate encapsulated postscript when
-fullPage() was TRUE and only one page was printed. This does not
+fullPage() was true and only one page was printed. This does not
 happen by default anymore, providing a more consistent printing output.
 <p> <h2> <a href="tqregexp.html">TQRegExp</a>
 </h2>
@@ -557,12 +557,12 @@ characters, e.g. <tt>|</tt>, but it doesn't hurt.)
 <p> Wildcard patterns need no conversion.  Here are two examples:
 <pre>
     <a href="tqregexp.html">TQRegExp</a> wild( "(*.*)" );
-    wild.<a href="tqregexp.html#setWildcard">setWildcard</a>( TRUE );
+    wild.<a href="tqregexp.html#setWildcard">setWildcard</a>( true );
 </pre>
  
 <pre>
-    // TRUE as third argument means wildcard
-    <a href="tqregexp.html">TQRegExp</a> wild( "(*.*)", FALSE, TRUE );
+    // true as third argument means wildcard
+    <a href="tqregexp.html">TQRegExp</a> wild( "(*.*)", false, true );
 </pre>
  
 However, when they are used, make sure to use <a href="tqregexp.html#exactMatch">TQRegExp::exactMatch</a>()
@@ -576,8 +576,8 @@ string.
 Old code such as
 <pre>
     <a href="tqregexp.html">TQRegExp</a> rx( "alpha" );
-    rx.<a href="tqregexp.html#setCaseSensitive">setCaseSensitive</a>( FALSE );
-    rx.<a href="tqregexp.html#setWildcard">setWildcard</a>( TRUE );
+    rx.<a href="tqregexp.html#setCaseSensitive">setCaseSensitive</a>( false );
+    rx.<a href="tqregexp.html#setWildcard">setWildcard</a>( true );
     rx = "beta";
 </pre>
  
@@ -599,7 +599,7 @@ which is what one expects.
 parameter list and was poorly named:
 <ul>
 <li> bool <a href="tqregexp.html#match">TQRegExp::match</a>( const <a href="tqstring.html">TQString</a> &amp; str, int index = 0,
-int * len = 0, bool indexIsStart = TRUE ) const
+int * len = 0, bool indexIsStart = true ) const
 </ul>
 It will be removed in a future version of TQt. Its <a href="tqregexp.html#match">documentation</a> explains how to replace it.
 <p> <h3> TQRegExp::find()

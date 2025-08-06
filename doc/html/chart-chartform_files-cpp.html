@@ -85,7 +85,7 @@ void <a name="f172"></a>ChartForm::load( const <a href="tqstring.html">TQString<
     updateRecentFiles( filename );
 
     drawElements();
-    m_changed = FALSE;
+    m_changed = false;
 }
 
 
@@ -111,7 +111,7 @@ void <a name="f173"></a>ChartForm::fileSave()
 
     <a href="tqwidget.html#setCaption">setCaption</a>( TQString( "Chart -- %1" ).arg( m_filename ) );
     <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Saved \'%1\'" ).arg( m_filename ), 2000 );
-    m_changed = FALSE;
+    m_changed = false;
 }
 
 
@@ -137,7 +137,7 @@ void <a name="f175"></a>ChartForm::filePrint()
     if ( m_printer-&gt;<a href="tqprinter.html#setup">setup</a>() ) {
         <a href="tqpainter.html">TQPainter</a> painter( m_printer );
         m_canvas-&gt;drawArea( TQRect( 0, 0, m_canvas-&gt;width(), m_canvas-&gt;height() ),
-                            &amp;painter, FALSE );
+                            &amp;painter, false );
         if ( !m_printer-&gt;<a href="tqprinter.html#outputFileName">outputFileName</a>().isEmpty() )
             <a href="tqmainwindow.html#statusBar">statusBar</a>()-&gt;message( TQString( "Printed \'%1\'" ).
                                   arg( m_printer-&gt;<a href="tqprinter.html#outputFileName">outputFileName</a>() ), 2000 );

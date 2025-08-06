@@ -102,8 +102,8 @@ Returns a list of all currently defined TQMacMime objects of type <em>t</em>.
 <h3 class=fn>bool <a name="canConvert"></a>TQMacMime::canConvert ( const&nbsp;char&nbsp;*&nbsp;mime, int&nbsp;flav )<tt> [pure virtual]</tt>
 </h3>
 
-<p> Returns TRUE if the convertor can convert (both ways) between
-<em>mime</em> and <em>flav</em>; otherwise returns FALSE.
+<p> Returns true if the convertor can convert (both ways) between
+<em>mime</em> and <em>flav</em>; otherwise returns false.
 <p> All subclasses must reimplement this pure virtual function.
 
 <h3 class=fn><a href="tqvaluelist.html">TQValueList</a>&lt;TQByteArray&gt; <a name="convertFromMime"></a>TQMacMime::convertFromMime ( <a href="tqbytearray.html">TQByteArray</a>&nbsp;data, const&nbsp;char&nbsp;*&nbsp;mime, int&nbsp;flav )<tt> [pure virtual]</tt>
