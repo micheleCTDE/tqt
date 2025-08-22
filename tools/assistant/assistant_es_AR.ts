@@ -357,7 +357,7 @@ Assistant will not work!</source>
     </message>
     <message>
         <source>&lt;b&gt;Enter search word(s).&lt;/b&gt;&lt;p&gt;Enter here the word(s) you are looking for. The words may contain wildcards (*). For a sequence of words quote them.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Escribí palabra(s) para buscar.&lt;/b&gt;&lt;p&gt;Poné acá lo que estás buscando. Podés usar comodines (*). Si son varias palabras seguidas, ponelas entre comillas.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Escribí palabra(s) para buscar.&lt;/b&gt;&lt;p&gt;Poné acá lo que estás buscando. Podés usar asteriscos (*). Si son varias palabras seguidas, ponelas entre comillas.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>&lt;b&gt;Found documents&lt;/b&gt;&lt;p&gt;This list contains all found documents from the last search. The documents are ordered, i.e. the first document has the most matches.&lt;/p&gt;</source>
