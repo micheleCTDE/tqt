@@ -535,7 +535,7 @@
     </message>
     <message>
         <source>Symlink to Special</source>
-        <translation type="unfinished">Symbolisk länk till special</translation>
+        <translation>Symbolisk länk till special</translation>
     </message>
     <message>
         <source>File</source>
