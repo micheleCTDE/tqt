@@ -15,6 +15,8 @@ TRANSLATIONS	= mywidget.ts \
 		  mywidget_de.ts \
 		  mywidget_el.ts \
 		  mywidget_eo.ts \
+		  mywidget_es.ts \
+		  mywidget_es_AR.ts \
 		  mywidget_fr.ts \
 		  mywidget_it.ts \
 		  mywidget_jp.ts \

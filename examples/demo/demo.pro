@@ -98,6 +98,7 @@ table {
 
 TRANSLATIONS	= translations/demo_ar.ts \
 		  translations/demo_de.ts \
+		  translations/demo_es_AR.ts \
 		  translations/demo_fr.ts \
 		  translations/demo_he.ts
 
