@@ -49,7 +49,7 @@
     <name>ActionEditorBase</name>
     <message encoding="UTF-8">
         <source>Edit Actions</source>
-        <translation>Действие &quot;Изменить&quot;</translation>
+        <translation>Редактировать действия</translation>
     </message>
     <message encoding="UTF-8">
         <source>Create new Action</source>
