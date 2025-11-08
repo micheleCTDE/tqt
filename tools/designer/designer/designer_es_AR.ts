@@ -933,15 +933,15 @@ así que no podés renombrarlo con ese nombre.</translation>
     </message>
     <message>
         <source>Add/Remove slots of &apos;%1&apos;</source>
-        <translation>Agregar/Quitar slots de “%1”</translation>
+        <translation>Agregar/Sacar slots de “%1”</translation>
     </message>
     <message>
         <source>Remove slot</source>
-        <translation>Quitar slot</translation>
+        <translation>Sacar slot</translation>
     </message>
     <message>
         <source>Remove slots</source>
-        <translation>Quitar slots</translation>
+        <translation>Sacar slots</translation>
     </message>
     <message>
         <source>Add slot</source>
@@ -1121,7 +1121,7 @@ Remove these slots?</source>
     </message>
     <message>
         <source>Remove connection</source>
-        <translation>Quitar conexión</translation>
+        <translation>Sacar conexión</translation>
     </message>
     <message>
         <source>Add connection</source>
