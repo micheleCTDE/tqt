@@ -709,7 +709,7 @@ Asegurate de que el ejecutable exista y esté en la ruta especificada.</translat
     </message>
     <message>
         <source>Zoom out on the document, i.e. decrease the font size.</source>
-        <translation>Quitar el Zoom del documento, es decir, disminuir el tamaño de la fuente.</translation>
+        <translation>Sacar el Zoom del documento, es decir, disminuir el tamaño de la fuente.</translation>
     </message>
     <message>
         <source>Ctrl+-</source>
