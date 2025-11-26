@@ -239,7 +239,7 @@ public:
     TQWidget *create(const TQString &amp;key, TQWidget *parent, const char *name)
     {
 	if (key != TQString(T::staticMetaObject()-&gt;className())) return 0;
-	if (!qstrcmp(T::staticMetaObject()-&gt;classInfo("Creatable", TRUE), "no")) return 0;
+	if (!qstrcmp(T::staticMetaObject()-&gt;classInfo("Creatable", true), "no")) return 0;
 	return new T(parent, name);
     }
 };
@@ -253,7 +253,7 @@ public:
 	TQAxFactoryList() \
 	: TQAxFactory(IDApp, IDTypeLib) \
 	{ \
-	    factories.setAutoDelete(TRUE); \
+	    factories.setAutoDelete(true); \
 	    TQAxFactoryInterface *factory = 0; \
 	    TQStringList keys; \
 	    TQStringList::Iterator it; \
@@ -299,11 +299,11 @@ public:
 	} \
 	bool stayTopLevel( const TQString &amp;key ) const { \
 	    TQAxFactoryInterface *f = factories[key]; \
-	    return f ? f-&gt;stayTopLevel(key) : FALSE; \
+	    return f ? f-&gt;stayTopLevel(key) : false; \
 	} \
 	bool hasStockEvents( const TQString &amp;key ) const { \
 	    TQAxFactoryInterface *f = factories[key]; \
-	    return f ? f-&gt;hasStockEvents(key) : FALSE; \
+	    return f ? f-&gt;hasStockEvents(key) : false; \
 	} \
     }; \
     TQUnknownInterface *ucm_instantiate()		\

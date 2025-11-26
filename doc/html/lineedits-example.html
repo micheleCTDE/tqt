@@ -120,7 +120,7 @@ protected slots:
 <a name="x169"></a>    row1-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( label );
 
     // Create a Combobox with three items...
-    combo1 = new <a href="ntqcombobox.html">TQComboBox</a>( FALSE, this );
+    combo1 = new <a href="ntqcombobox.html">TQComboBox</a>( false, this );
     row1-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( combo1 );
 <a name="x171"></a>    combo1-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "Normal" );
     combo1-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "Password" );
@@ -142,7 +142,7 @@ protected slots:
     row2-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( label );
 
     // A second Combobox with again three items...
-    combo2 = new <a href="ntqcombobox.html">TQComboBox</a>( FALSE, this );
+    combo2 = new <a href="ntqcombobox.html">TQComboBox</a>( false, this );
     row2-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( combo2 );
     combo2-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "No Validator" );
     combo2-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "Integer Validator" );
@@ -163,7 +163,7 @@ protected slots:
     row3-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( label );
 
     // A combo box for setting alignment
-    combo3 = new <a href="ntqcombobox.html">TQComboBox</a>( FALSE, this );
+    combo3 = new <a href="ntqcombobox.html">TQComboBox</a>( false, this );
     row3-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( combo3 );
     combo3-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "Left" );
     combo3-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "Centered" );
@@ -184,7 +184,7 @@ protected slots:
     row4-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( label );
 
     // A combo box for choosing an input mask
-    combo4 = new <a href="ntqcombobox.html">TQComboBox</a>( FALSE, this );
+    combo4 = new <a href="ntqcombobox.html">TQComboBox</a>( false, this );
     row4-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( combo4 );
     combo4-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "No mask" );
     combo4-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "Phone number" );
@@ -208,7 +208,7 @@ protected slots:
     (void)new <a href="ntqlabel.html">TQLabel</a>( "Read-Only: ", row5 );
 
     // A combo box for setting alignment
-    combo5 = new <a href="ntqcombobox.html">TQComboBox</a>( FALSE, row5 );
+    combo5 = new <a href="ntqcombobox.html">TQComboBox</a>( false, row5 );
     combo5-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "False" );
     combo5-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( "True" );
     // ...and again the activated() TQ_SIGNAL gets connected with a TQ_SLOT
@@ -342,10 +342,10 @@ void <a name="f224"></a>LineEdits::slotReadOnlyChanged( int i )
 {
     switch ( i ) {
     case 0:
-<a name="x178"></a>        lined5-&gt;<a href="ntqlineedit.html#setReadOnly">setReadOnly</a>( FALSE );
+<a name="x178"></a>        lined5-&gt;<a href="ntqlineedit.html#setReadOnly">setReadOnly</a>( false );
         break;
     case 1:
-        lined5-&gt;<a href="ntqlineedit.html#setReadOnly">setReadOnly</a>( TRUE );
+        lined5-&gt;<a href="ntqlineedit.html#setReadOnly">setReadOnly</a>( true );
         break;
     }
 

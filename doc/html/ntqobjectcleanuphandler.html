@@ -80,7 +80,7 @@ in an application that has been allocated in a shared library.
     // TQLibraryInterface implementation
     bool FactoryComponent::init()
     {
-        return TRUE;
+        return true;
     }
 
     void FactoryComponent::cleanup()
@@ -118,8 +118,8 @@ becomes empty.
 
 <h3 class=fn>bool <a name="isEmpty"></a>TQObjectCleanupHandler::isEmpty () const
 </h3>
-Returns TRUE if this cleanup handler is empty or if all objects in
-this cleanup handler have been destroyed; otherwise return FALSE.
+Returns true if this cleanup handler is empty or if all objects in
+this cleanup handler have been destroyed; otherwise return false.
 
 <h3 class=fn>void <a name="remove"></a>TQObjectCleanupHandler::remove ( <a href="ntqobject.html">TQObject</a>&nbsp;*&nbsp;object )
 </h3>

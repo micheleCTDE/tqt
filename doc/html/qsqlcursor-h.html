@@ -97,7 +97,7 @@ class TQSqlCursorPrivate;
 class TQM_EXPORT_SQL TQSqlCursor : public TQSqlRecord, public TQSqlQuery
 {
 public:
-    TQSqlCursor( const TQString &amp; name = TQString::null, bool autopopulate = TRUE, TQSqlDatabase* db = 0 );
+    TQSqlCursor( const TQString &amp; name = TQString::null, bool autopopulate = true, TQSqlDatabase* db = 0 );
     TQSqlCursor( const TQSqlCursor &amp; other );
     TQSqlCursor&amp; operator=( const TQSqlCursor&amp; other );
     ~TQSqlCursor();
@@ -114,7 +114,7 @@ public:
     TQVariant		value( const TQString&amp; name ) const;
     void         	setValue( int i, const TQVariant&amp; val );
     void         	setValue( const TQString&amp; name, const TQVariant&amp; val );
-    virtual TQSqlIndex	primaryIndex( bool prime = TRUE ) const;
+    virtual TQSqlIndex	primaryIndex( bool prime = true ) const;
     virtual TQSqlIndex	index( const TQStringList&amp; fieldNames ) const;
     TQSqlIndex		index( const TQString&amp; fieldName ) const;
     TQSqlIndex		index( const char* fieldName ) const;
@@ -127,13 +127,13 @@ public:
     void		setGenerated( const TQString&amp; name, bool generated );
     void		setGenerated( int i, bool generated );
 
-    virtual TQSqlRecord*	editBuffer( bool copy = FALSE );
+    virtual TQSqlRecord*	editBuffer( bool copy = false );
     virtual TQSqlRecord*	primeInsert();
     virtual TQSqlRecord*	primeUpdate();
     virtual TQSqlRecord*	primeDelete();
-    virtual int		insert( bool invalidate = TRUE );
-    virtual int		update( bool invalidate = TRUE );
-    virtual int		del( bool invalidate = TRUE );
+    virtual int		insert( bool invalidate = true );
+    virtual int		update( bool invalidate = true );
+    virtual int		del( bool invalidate = true );
 
     virtual void	setMode( int flags );
     int			mode() const;
@@ -156,7 +156,7 @@ public:
     TQSqlIndex		sort() const;
     virtual void	setFilter( const TQString&amp; filter );
     TQString		filter() const;
-    virtual void	setName( const TQString&amp; name, bool autopopulate = TRUE );
+    virtual void	setName( const TQString&amp; name, bool autopopulate = true );
     TQString		name() const;
     TQString		toString( const TQString&amp; prefix = TQString::null,
 				const TQString&amp; sep = "," ) const;
@@ -168,8 +168,8 @@ protected:
     bool		exec( const TQString &amp; sql );
 
     virtual TQVariant	calculateField( const TQString&amp; name );
-    virtual int		update( const TQString &amp; filter, bool invalidate = TRUE );
-    virtual int		del( const TQString &amp; filter, bool invalidate = TRUE );
+    virtual int		update( const TQString &amp; filter, bool invalidate = true );
+    virtual int		del( const TQString &amp; filter, bool invalidate = true );
 
     virtual TQString	toString( const TQString&amp; prefix, TQSqlField* field, const TQString&amp; fieldSep ) const;
     virtual TQString	toString( TQSqlRecord* rec, const TQString&amp; prefix, const TQString&amp; fieldSep,

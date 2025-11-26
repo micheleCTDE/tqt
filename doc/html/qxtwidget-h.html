@@ -82,10 +82,10 @@ class TQXtWidget : public TQWidget {
 				 XSetWindowAttributes* attributes );
 
 public:
-    TQXtWidget(const char* name, Widget parent, bool managed=FALSE);
+    TQXtWidget(const char* name, Widget parent, bool managed=false);
     TQXtWidget(const char* name, WidgetClass widget_class,
 	      TQWidget *parent=0, ArgList args=0, Cardinal num_args=0,
-	      bool managed=FALSE);
+	      bool managed=false);
     ~TQXtWidget();
 
     Widget xtWidget() const { return xtw; }

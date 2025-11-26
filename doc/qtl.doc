@@ -252,7 +252,7 @@ must be valid). For example:
     v2[5] = 5;
 
     bool b = tqEqual( v1.begin(), v2.end(), v2.begin() );
-    // b == TRUE
+    // b == true
 \endcode
 
 \target tqCopy

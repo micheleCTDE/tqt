@@ -136,22 +136,22 @@ own subclasses with <a href="#setEntityResolver">setEntityResolver</a>(), <a hre
 <p> If the reader has the feature called <em>name</em>, the feature's value
 is returned. If no such feature exists the return value is
 undefined.
-<p> If <em>ok</em> is not 0: <em>*ok</em>  is set to TRUE if the reader has the
-feature called <em>name</em>; otherwise <em>*ok</em> is set to FALSE.
+<p> If <em>ok</em> is not 0: <em>*ok</em>  is set to true if the reader has the
+feature called <em>name</em>; otherwise <em>*ok</em> is set to false.
 <p> <p>See also <a href="#setFeature">setFeature</a>() and <a href="#hasFeature">hasFeature</a>().
 
 <h3 class=fn>bool <a name="hasFeature"></a>TQXmlReader::hasFeature ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;name ) const<tt> [pure virtual]</tt>
 </h3>
 
-<p> Returns <tt>TRUE</tt> if the reader has the feature called <em>name</em>;
-otherwise returns FALSE.
+<p> Returns <tt>true</tt> if the reader has the feature called <em>name</em>;
+otherwise returns false.
 <p> <p>See also <a href="#feature">feature</a>() and <a href="#setFeature">setFeature</a>().
 
 <h3 class=fn>bool <a name="hasProperty"></a>TQXmlReader::hasProperty ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;name ) const<tt> [pure virtual]</tt>
 </h3>
 
-<p> Returns TRUE if the reader has the property <em>name</em>; otherwise
-returns FALSE.
+<p> Returns true if the reader has the property <em>name</em>; otherwise
+returns false.
 <p> <p>See also <a href="#property">property</a>() and <a href="#setProperty">setProperty</a>().
 
 <h3 class=fn><a href="qxmllexicalhandler.html">TQXmlLexicalHandler</a>&nbsp;* <a name="lexicalHandler"></a>TQXmlReader::lexicalHandler () const<tt> [pure virtual]</tt>
@@ -163,8 +163,8 @@ returns FALSE.
 <h3 class=fn>bool <a name="parse"></a>TQXmlReader::parse ( const&nbsp;<a href="qxmlinputsource.html">TQXmlInputSource</a>&nbsp;*&nbsp;input )<tt> [pure virtual]</tt>
 </h3>
 
-<p> Reads an XML document from <em>input</em> and parses it. Returns TRUE if
-the parsing was successful; otherwise returns FALSE.
+<p> Reads an XML document from <em>input</em> and parses it. Returns true if
+the parsing was successful; otherwise returns false.
 
 <p>Example: <a href="xml-sax-walkthrough.html#x2139">xml/tagreader/tagreader.cpp</a>.
 <h3 class=fn>bool <a name="parse-2"></a>TQXmlReader::parse ( const&nbsp;<a href="qxmlinputsource.html">TQXmlInputSource</a>&nbsp;&amp;&nbsp;input )<tt> [pure virtual]</tt>
@@ -178,7 +178,7 @@ the parsing was successful; otherwise returns FALSE.
 <p> If the reader has the property <em>name</em>, this function returns the
 value of the property; otherwise the return value is undefined.
 <p> If <em>ok</em> is not 0: if the reader has the <em>name</em> property <em>*ok</em>
-is set to TRUE; otherwise <em>*ok</em> is set to FALSE.
+is set to true; otherwise <em>*ok</em> is set to false.
 <p> <p>See also <a href="#setProperty">setProperty</a>() and <a href="#hasProperty">hasProperty</a>().
 
 <h3 class=fn>void <a name="setContentHandler"></a>TQXmlReader::setContentHandler ( <a href="qxmlcontenthandler.html">TQXmlContentHandler</a>&nbsp;*&nbsp;handler )<tt> [pure virtual]</tt>

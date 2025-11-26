@@ -108,9 +108,9 @@ public:
 
     TQSizePolicy() : data( 0 ) { }
 
-    TQSizePolicy( SizeType hor, SizeType ver, bool hfw = FALSE )
+    TQSizePolicy( SizeType hor, SizeType ver, bool hfw = false )
 	: data( hor | (ver&lt;&lt;HSize) | (hfw ? (TQ_UINT32)(1&lt;&lt;2*HSize) : 0) ) { }
-    TQSizePolicy( SizeType hor, SizeType ver, uchar hors, uchar vers, bool hfw = FALSE );
+    TQSizePolicy( SizeType hor, SizeType ver, uchar hors, uchar vers, bool hfw = false );
 
     SizeType horData() const { return (SizeType)( data &amp; HMask ); }
     SizeType verData() const { return (SizeType)( (data &amp; VMask) &gt;&gt; HSize ); }

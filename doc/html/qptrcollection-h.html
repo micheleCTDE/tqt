@@ -97,11 +97,11 @@ public:
     typedef void *Item;				// generic collection item
 
 protected:
-    TQPtrCollection() { del_item = FALSE; }		// no deletion of objects
-    TQPtrCollection(const TQPtrCollection &amp;) { del_item = FALSE; }
+    TQPtrCollection() { del_item = false; }		// no deletion of objects
+    TQPtrCollection(const TQPtrCollection &amp;) { del_item = false; }
     virtual ~TQPtrCollection() {}
 
-    bool del_item;				// default FALSE
+    bool del_item;				// default false
 
     virtual Item     newItem( Item );		// create object
     virtual void     deleteItem( Item ) = 0;	// delete object

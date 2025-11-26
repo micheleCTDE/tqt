@@ -39,7 +39,7 @@ body { background: #ffffff; color: black; }
 <p><a href="qdialog-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
-<li class=fn>explicit <a href="#TQDialog"><b>TQDialog</b></a> ( TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = FALSE, WFlags&nbsp;f = 0 )</li>
+<li class=fn>explicit <a href="#TQDialog"><b>TQDialog</b></a> ( TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = false, WFlags&nbsp;f = 0 )</li>
 <li class=fn><a href="#~TQDialog"><b>~TQDialog</b></a> ()</li>
 <li class=fn>enum <a href="#DialogCode-enum"><b>DialogCode</b></a> { Rejected, Accepted }</li>
 <li class=fn>int <a href="#result"><b>result</b></a> () const</li>
@@ -107,12 +107,12 @@ connect a default button, e.g. "OK", to the <a href="#accept">accept</a>() slot 
 "Cancel" button to the <a href="#reject">reject</a>() slot, to get the dialog to close
 and return the appropriate value. Alternatively you can connect to
 the <a href="#done">done</a>() slot, passing it <a href="#DialogCode-enum">Accepted</a> or <a href="#DialogCode-enum">Rejected</a>.
-<p> An alternative is to call <a href="#setModal">setModal</a>(TRUE), then <a href="#show">show</a>(). Unlike
+<p> An alternative is to call <a href="#setModal">setModal</a>(true), then <a href="#show">show</a>(). Unlike
 exec(), show() returns control to the caller immediately. Calling
-setModal(TRUE) is especially useful for progress dialogs, where
+setModal(true) is especially useful for progress dialogs, where
 the user must have the ability to interact with the dialog, e.g.
 to cancel a long running operation. If you use show() and
-setModal(TRUE) together you must call
+setModal(true) together you must call
 <a href="ntqapplication.html#processEvents">TQApplication::processEvents</a>() periodically during processing to
 enable the user to interact with the dialog. (See <a href="ntqprogressdialog.html">TQProgressDialog</a>.)
 <p> <a name="modeless"></a>
@@ -172,7 +172,7 @@ dialog is deleted after exec() returns.
 <p> 
 
 <pre>        <a href="ntqfiledialog.html">TQFileDialog</a> *dlg = new <a href="ntqfiledialog.html">TQFileDialog</a>( workingDirectory,
-                <a href="ntqstring.html#TQString-null">TQString::null</a>, 0, 0, TRUE );
+                <a href="ntqstring.html#TQString-null">TQString::null</a>, 0, 0, true );
     <a name="x2130"></a>    dlg-&gt;<a href="ntqwidget.html#setCaption">setCaption</a>( TQFileDialog::<a href="ntqobject.html#tr">tr</a>( "Open" ) );
     <a name="x2128"></a>    dlg-&gt;<a href="ntqfiledialog.html#setMode">setMode</a>( TQFileDialog::ExistingFile );
         <a href="ntqstring.html">TQString</a> result;
@@ -208,7 +208,7 @@ event loop.
 <li><tt>TQDialog::Rejected</tt>
 </ul><p> 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn>explicit <a name="TQDialog"></a>TQDialog::TQDialog ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = FALSE, WFlags&nbsp;f = 0 )
+<h3 class=fn>explicit <a name="TQDialog"></a>TQDialog::TQDialog ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = false, WFlags&nbsp;f = 0 )
 </h3>
 Constructs a dialog called <em>name</em>, with parent <em>parent</em>.
 <p> A dialog is always a top-level widget, but if it has a parent, its
@@ -260,10 +260,10 @@ defined.
 <p> <p>See also <a href="#setExtension">setExtension</a>().
 
 <h3 class=fn>bool <a name="isModal"></a>TQDialog::isModal () const
-</h3><p>Returns TRUE if <a href="#show">show</a>() should pop up the dialog as modal or modeless; otherwise returns FALSE.
+</h3><p>Returns true if <a href="#show">show</a>() should pop up the dialog as modal or modeless; otherwise returns false.
 See the <a href="ntqdialog.html#modal-prop">"modal"</a> property for details.
 <h3 class=fn>bool <a name="isSizeGripEnabled"></a>TQDialog::isSizeGripEnabled () const
-</h3><p>Returns TRUE if the size grip is enabled; otherwise returns FALSE.
+</h3><p>Returns true if the size grip is enabled; otherwise returns false.
 See the <a href="ntqdialog.html#sizeGripEnabled-prop">"sizeGripEnabled"</a> property for details.
 <h3 class=fn><a href="ntqt.html#Orientation-enum">Orientation</a> <a name="orientation"></a>TQDialog::orientation () const
 </h3>
@@ -320,7 +320,7 @@ of the <a href="#modal-prop">modal</a> property.
 <p>Reimplemented from <a href="ntqwidget.html#show">TQWidget</a>.
 <h3 class=fn>void <a name="showExtension"></a>TQDialog::showExtension ( bool&nbsp;showIt )<tt> [protected slot]</tt>
 </h3>
-If <em>showIt</em> is TRUE, the dialog's extension is shown; otherwise the
+If <em>showIt</em> is true, the dialog's extension is shown; otherwise the
 extension is hidden.
 <p> This slot is usually connected to the <a href="ntqbutton.html#toggled">TQButton::toggled</a>() signal
 of a <a href="ntqpushbutton.html">TQPushButton</a>.

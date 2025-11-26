@@ -38,7 +38,7 @@ body { background: #ffffff; color: black; }
 <p><a href="qwizard-members.html">List of all member functions.</a>
 <h2>Public Members</h2>
 <ul>
-<li class=fn><a href="#TQWizard"><b>TQWizard</b></a> ( TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = FALSE, WFlags&nbsp;f = 0 )</li>
+<li class=fn><a href="#TQWizard"><b>TQWizard</b></a> ( TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = false, WFlags&nbsp;f = 0 )</li>
 <li class=fn><a href="#~TQWizard"><b>~TQWizard</b></a> ()</li>
 <li class=fn>virtual void <a href="#addPage"><b>addPage</b></a> ( TQWidget&nbsp;*&nbsp;page, const&nbsp;TQString&nbsp;&amp;&nbsp;title )</li>
 <li class=fn>virtual void <a href="#insertPage"><b>insertPage</b></a> ( TQWidget&nbsp;*&nbsp;page, const&nbsp;TQString&nbsp;&amp;&nbsp;title, int&nbsp;index )</li>
@@ -129,7 +129,7 @@ complex pages.
 </blockquote><p> <p>See also <a href="abstractwidgets.html">Abstract Widget Classes</a>, <a href="dialogs.html">Dialog Classes</a>, and <a href="organizers.html">Organizers</a>.
 
 <hr><h2>Member Function Documentation</h2>
-<h3 class=fn><a name="TQWizard"></a>TQWizard::TQWizard ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = FALSE, WFlags&nbsp;f = 0 )
+<h3 class=fn><a name="TQWizard"></a>TQWizard::TQWizard ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0, bool&nbsp;modal = false, WFlags&nbsp;f = 0 )
 </h3>
 Constructs an empty wizard dialog. The <em>parent</em>, <em>name</em>, <em>modal</em> and <em>f</em> arguments are passed to the <a href="ntqdialog.html">TQDialog</a> constructor.
 
@@ -145,10 +145,10 @@ Adds <em>page</em> to the end of the page sequence, with the title, <em>title</e
 <h3 class=fn>bool <a name="appropriate"></a>TQWizard::appropriate ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;page ) const<tt> [virtual]</tt>
 </h3>
 Called when the Next button is clicked; this virtual function
-returns TRUE if <em>page</em> is relevant for display in the current
-context; otherwise it is ignored by TQWizard and returns FALSE. The
+returns true if <em>page</em> is relevant for display in the current
+context; otherwise it is ignored by TQWizard and returns false. The
 default implementation returns the value set using
-<a href="#setAppropriate">setAppropriate</a>(). The ultimate default is TRUE.
+<a href="#setAppropriate">setAppropriate</a>(). The ultimate default is true.
 <p> <b>Warning:</b> The last page of the wizard will be displayed if no page
 is relevant in the current context.
 
@@ -263,7 +263,7 @@ parameter contains the title of the selected page.
 
 <h3 class=fn>void <a name="setAppropriate"></a>TQWizard::setAppropriate ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;page, bool&nbsp;appropriate )<tt> [virtual]</tt>
 </h3>
-If <em>appropriate</em> is TRUE then page <em>page</em> is considered relevant
+If <em>appropriate</em> is true then page <em>page</em> is considered relevant
 in the current context and should be displayed in the page
 sequence; otherwise <em>page</em> should not be displayed in the page
 sequence.
@@ -271,7 +271,7 @@ sequence.
 
 <h3 class=fn>void <a name="setBackEnabled"></a>TQWizard::setBackEnabled ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;page, bool&nbsp;enable )<tt> [virtual slot]</tt>
 </h3>
-If <em>enable</em> is TRUE, page <em>page</em> has a Back button; otherwise <em>page</em> has no Back button. By default all pages have this button.
+If <em>enable</em> is true, page <em>page</em> has a Back button; otherwise <em>page</em> has no Back button. By default all pages have this button.
 
 <h3 class=fn>void <a name="setFinish"></a>TQWizard::setFinish ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*, bool )<tt> [virtual slot]</tt>
 </h3>
@@ -281,17 +281,17 @@ If <em>enable</em> is TRUE, page <em>page</em> has a Back button; otherwise <em>
 
 <h3 class=fn>void <a name="setFinishEnabled"></a>TQWizard::setFinishEnabled ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;page, bool&nbsp;enable )<tt> [virtual slot]</tt>
 </h3>
-If <em>enable</em> is TRUE, page <em>page</em> has a Finish button; otherwise
+If <em>enable</em> is true, page <em>page</em> has a Finish button; otherwise
 <em>page</em> has no Finish button. By default <em>no</em> page has this
 button.
 
 <h3 class=fn>void <a name="setHelpEnabled"></a>TQWizard::setHelpEnabled ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;page, bool&nbsp;enable )<tt> [virtual slot]</tt>
 </h3>
-If <em>enable</em> is TRUE, page <em>page</em> has a Help button; otherwise <em>page</em> has no Help button. By default all pages have this button.
+If <em>enable</em> is true, page <em>page</em> has a Help button; otherwise <em>page</em> has no Help button. By default all pages have this button.
 
 <h3 class=fn>void <a name="setNextEnabled"></a>TQWizard::setNextEnabled ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;page, bool&nbsp;enable )<tt> [virtual slot]</tt>
 </h3>
-If <em>enable</em> is TRUE, page <em>page</em> has a Next button; otherwise
+If <em>enable</em> is true, page <em>page</em> has a Next button; otherwise
 the Next button on <em>page</em> is disabled. By default all pages have
 this button.
 

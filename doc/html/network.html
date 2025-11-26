@@ -80,7 +80,7 @@ and operate on URLs. For example, downloading a file from an FTP
 server to the local filesystem can be done with following code:
 <p> <pre>
     <a href="ntqurloperator.html">TQUrlOperator</a> op;
-    op.<a href="ntqurloperator.html#copy">copy</a>( "ftp://ftp.trolltech.com/qt/source/qt-2.1.0.tar.gz", "file:/tmp", FALSE );
+    op.<a href="ntqurloperator.html#copy">copy</a>( "ftp://ftp.trolltech.com/qt/source/qt-2.1.0.tar.gz", "file:/tmp", false );
 </pre>
  
 <p> And that's all! Of course an implementation of the FTP protocol has to
@@ -346,9 +346,9 @@ them, your implementation of <tt>supportedOperations()</tt> should do this:
     bool TQNetworkProtocol::checkConnection( <a href="qnetworkoperation.html">TQNetworkOperation</a> *op );
 </pre>
  
-<p> Here you must return TRUE, if the connection is up and okay (this means
+<p> Here you must return true, if the connection is up and okay (this means
 operations on the protocol can be done). If the connection is not okay,
-return FALSE and start to try opening it. If you cannot open the
+return false and start to try opening it. If you cannot open the
 connection at all (e.g. because the host is not found), emit a <tt>finished()</tt>
 signal and set an error code and the <a href="ntqnetworkprotocol.html#State-enum">TQNetworkProtocol::StFailed</a> state to
 the <a href="qnetworkoperation.html">TQNetworkOperation</a> pointer you get here.

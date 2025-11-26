@@ -90,7 +90,7 @@ class TQAsciiDict
 #endif
 {
 public:
-    TQAsciiDict(int size=17, bool caseSensitive=TRUE, bool copyKeys=TRUE )
+    TQAsciiDict(int size=17, bool caseSensitive=true, bool copyKeys=true )
 	: TQGDict(size,AsciiKey,caseSensitive,copyKeys) {}
     TQAsciiDict( const TQAsciiDict&lt;type&gt; &amp;d ) : TQGDict(d) {}
    ~TQAsciiDict()			{ clear(); }

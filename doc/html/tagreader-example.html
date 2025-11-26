@@ -93,7 +93,7 @@ private:
 <a name="x1903"></a>bool StructureParser::<a href="qxmlcontenthandler.html#startDocument">startDocument</a>()
 {
     indent = "";
-    return TRUE;
+    return true;
 }
 
 <a name="x1904"></a>bool StructureParser::<a href="qxmlcontenthandler.html#startElement">startElement</a>( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;,
@@ -102,13 +102,13 @@ private:
 {
     printf( "%s%s\n", (const char*)indent, (const char*)qName );
     indent += "    ";
-    return TRUE;
+    return true;
 }
 
 <a name="x1902"></a>bool StructureParser::<a href="qxmlcontenthandler.html#endElement">endElement</a>( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp; )
 {
     indent.remove( (uint)0, 4 );
-    return TRUE;
+    return true;
 }
 </pre>
 

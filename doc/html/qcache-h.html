@@ -91,8 +91,8 @@ class TQCache
 {
 public:
     TQCache( const TQCache&lt;type&gt; &amp;c ) : TQGCache(c) {}
-    TQCache( int maxCost=100, int size=17, bool caseSensitive=TRUE )
-	: TQGCache( maxCost, size, StringKey, caseSensitive, FALSE ) {}
+    TQCache( int maxCost=100, int size=17, bool caseSensitive=true )
+	: TQGCache( maxCost, size, StringKey, caseSensitive, false ) {}
    ~TQCache()				{ clear(); }
     TQCache&lt;type&gt; &amp;operator=( const TQCache&lt;type&gt; &amp;c )
 			{ return (TQCache&lt;type&gt;&amp;)TQGCache::operator=(c); }
@@ -109,7 +109,7 @@ public:
 			{ return TQGCache::remove_string(k); }
     type *take( const TQString &amp;k )
 			{ return (type *)TQGCache::take_string(k); }
-    type *find( const TQString &amp;k, bool ref=TRUE ) const
+    type *find( const TQString &amp;k, bool ref=true ) const
 			{ return (type *)TQGCache::find_string(k,ref);}
     type *operator[]( const TQString &amp;k ) const
 			{ return (type *)TQGCache::find_string(k);}

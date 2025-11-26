@@ -49,7 +49,7 @@ body { background: #ffffff; color: black; }
 
 int main( int argc, char *argv[] )
 {
-    <a href="ntqapplication.html">TQApplication</a> app( argc, argv, FALSE );
+    <a href="ntqapplication.html">TQApplication</a> app( argc, argv, false );
 
     if ( createConnections() ) {
         <a href="ntqsqlquery.html">TQSqlQuery</a> query( "SELECT id, name FROM people ORDER BY name" );

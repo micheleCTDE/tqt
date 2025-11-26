@@ -108,7 +108,7 @@ information on saving/restoring the state of a particular Qt
 application.)
 
 Restoration is usually done in the application's main()
-function. Check if \l QApplication::isSessionRestored() is \c TRUE. If
+function. Check if \l QApplication::isSessionRestored() is \c true. If
 that's the case, use the session identifier \l
 QApplication::sessionId() again to access your state data and restore
 the state of the application.

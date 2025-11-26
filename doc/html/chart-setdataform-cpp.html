@@ -77,9 +77,9 @@ const int MAX_PATTERNS = 14;
     table = new <a href="ntqtable.html">TQTable</a>( this, "data table" );
     table-&gt;<a href="ntqtable.html#setNumCols">setNumCols</a>( 5 );
     table-&gt;<a href="ntqtable.html#setNumRows">setNumRows</a>( ChartForm::MAX_ELEMENTS );
-    table-&gt;<a href="ntqtable.html#setColumnReadOnly">setColumnReadOnly</a>( 1, TRUE );
-    table-&gt;<a href="ntqtable.html#setColumnReadOnly">setColumnReadOnly</a>( 2, TRUE );
-    table-&gt;<a href="ntqtable.html#setColumnReadOnly">setColumnReadOnly</a>( 4, TRUE );
+    table-&gt;<a href="ntqtable.html#setColumnReadOnly">setColumnReadOnly</a>( 1, true );
+    table-&gt;<a href="ntqtable.html#setColumnReadOnly">setColumnReadOnly</a>( 2, true );
+    table-&gt;<a href="ntqtable.html#setColumnReadOnly">setColumnReadOnly</a>( 4, true );
     table-&gt;<a href="ntqtable.html#setColumnWidth">setColumnWidth</a>( 0, 80 );
     table-&gt;<a href="ntqtable.html#setColumnWidth">setColumnWidth</a>( 1, 60 ); // Columns 1 and 4 must be equal
     table-&gt;<a href="ntqtable.html#setColumnWidth">setColumnWidth</a>( 2, 60 );
@@ -97,7 +97,7 @@ const int MAX_PATTERNS = 14;
 
     colorPushButton = new <a href="ntqpushbutton.html">TQPushButton</a>( this, "color button" );
     colorPushButton-&gt;<a href="ntqbutton.html#setText">setText</a>( "&amp;Color..." );
-    colorPushButton-&gt;<a href="ntqwidget.html#setEnabled">setEnabled</a>( FALSE );
+    colorPushButton-&gt;<a href="ntqwidget.html#setEnabled">setEnabled</a>( false );
     buttonBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( colorPushButton );
 
     <a href="qspaceritem.html">TQSpacerItem</a> *spacer = new <a href="qspaceritem.html">TQSpacerItem</a>( 0, 0, TQSizePolicy::Expanding,
@@ -106,7 +106,7 @@ const int MAX_PATTERNS = 14;
 
     okPushButton = new <a href="ntqpushbutton.html">TQPushButton</a>( this, "ok button" );
     okPushButton-&gt;<a href="ntqbutton.html#setText">setText</a>( "OK" );
-    okPushButton-&gt;<a href="ntqpushbutton.html#setDefault">setDefault</a>( TRUE );
+    okPushButton-&gt;<a href="ntqpushbutton.html#setDefault">setDefault</a>( true );
     buttonBox-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( okPushButton );
 
     cancelPushButton = new <a href="ntqpushbutton.html">TQPushButton</a>( this, "cancel button" );

@@ -66,7 +66,7 @@ const char* dirs[] = {
 <a name="f145"></a>Table::Table()
     : <a href="ntqtable.html">TQTable</a>( 10, 100, 0, "table" )
 {
-    <a href="ntqtable.html#setSorting">setSorting</a>( TRUE );
+    <a href="ntqtable.html#setSorting">setSorting</a>( true );
     <a href="ntqtable.html#horizontalHeader">horizontalHeader</a>()-&gt;setLabel( 0, tr( "File" ) );
     <a href="ntqtable.html#horizontalHeader">horizontalHeader</a>()-&gt;setLabel( 1, tr( "Size (bytes)" ) );
     <a href="ntqtable.html#horizontalHeader">horizontalHeader</a>()-&gt;setLabel( 2, tr( "Use in Sum" ) );
@@ -144,7 +144,7 @@ void <a name="f147"></a>Table::recalcSum( int, int col )
     clearCell( numRows() - 1, 0 );
     clearCell( numRows() - 1, 1 );
     // do sort
-    TQTable::<a href="ntqtable.html#sortColumn">sortColumn</a>( col, ascending, TRUE );
+    TQTable::<a href="ntqtable.html#sortColumn">sortColumn</a>( col, ascending, true );
     // re-insert sum row
     recalcSum( 0, 1 );
 }
@@ -168,7 +168,7 @@ void <a name="f147"></a>Table::recalcSum( int, int col )
     : <a href="qtableitem.html">TQTableItem</a>( t, et, "Yes" ), cb( 0 )
 {
     // we do not want this item to be replaced
-    <a href="qtableitem.html#setReplaceable">setReplaceable</a>( FALSE );
+    <a href="qtableitem.html#setReplaceable">setReplaceable</a>( false );
 }
 
 <a name="x2785"></a>TQWidget *ComboItem::<a href="qtableitem.html#createEditor">createEditor</a>() const

@@ -151,7 +151,7 @@ private:
     void removeAllocation( TQWSRegionManager *, const TQRegion &amp; );
 
     int  allocationIndex() const { return alloc_region_idx; }
-    void setAllocationIndex( int i ) { alloc_region_idx = i; modified = TRUE; }
+    void setAllocationIndex( int i ) { alloc_region_idx = i; modified = true; }
     void updateAllocation();
 
     void setNeedAck( bool n ) { needAck = n; }
@@ -231,7 +231,7 @@ public:
 		       DisableMouse = 0x02 };
 
 
-    enum GUIMode { NoGui = FALSE, NormalGUI = TRUE, Server };
+    enum GUIMode { NoGui = false, NormalGUI = true, Server };
 
     static void sendKeyEvent(int unicode, int keycode, int modifiers, bool isPress,
 			     bool autoRepeat);
@@ -351,7 +351,7 @@ private:
 #ifndef TQT_NO_COP
     static void sendTQCopEvent( TQWSClient *c, const TQCString &amp;ch,
 			       const TQCString &amp;msg, const TQByteArray &amp;data,
-			       bool response = FALSE );
+			       bool response = false );
 #endif
     void move_region( const TQWSRegionMoveCommand * );
     void set_altitude( const TQWSChangeAltitudeCommand * );

@@ -51,9 +51,9 @@ body { background: #ffffff; color: black; }
 <li class=fn>virtual TQString <a href="#absPath"><b>absPath</b></a> () const</li>
 <li class=fn>virtual TQString <a href="#canonicalPath"><b>canonicalPath</b></a> () const</li>
 <li class=fn>virtual TQString <a href="#dirName"><b>dirName</b></a> () const</li>
-<li class=fn>virtual TQString <a href="#filePath"><b>filePath</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = TRUE ) const</li>
-<li class=fn>virtual TQString <a href="#absFilePath"><b>absFilePath</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = TRUE ) const</li>
-<li class=fn>virtual bool <a href="#cd"><b>cd</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = TRUE )</li>
+<li class=fn>virtual TQString <a href="#filePath"><b>filePath</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = true ) const</li>
+<li class=fn>virtual TQString <a href="#absFilePath"><b>absFilePath</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = true ) const</li>
+<li class=fn>virtual bool <a href="#cd"><b>cd</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = true )</li>
 <li class=fn>virtual bool <a href="#cdUp"><b>cdUp</b></a> ()</li>
 <li class=fn>TQString <a href="#nameFilter"><b>nameFilter</b></a> () const</li>
 <li class=fn>virtual void <a href="#setNameFilter"><b>setNameFilter</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;nameFilter )</li>
@@ -71,8 +71,8 @@ body { background: #ffffff; color: black; }
 <li class=fn>virtual TQStringList <a href="#entryList"><b>entryList</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;nameFilter, int&nbsp;filterSpec = DefaultFilter, int&nbsp;sortSpec = DefaultSort ) const</li>
 <li class=fn>virtual const TQFileInfoList * <a href="#entryInfoList-2"><b>entryInfoList</b></a> ( int&nbsp;filterSpec = DefaultFilter, int&nbsp;sortSpec = DefaultSort ) const</li>
 <li class=fn>virtual const TQFileInfoList * <a href="#entryInfoList"><b>entryInfoList</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;nameFilter, int&nbsp;filterSpec = DefaultFilter, int&nbsp;sortSpec = DefaultSort ) const</li>
-<li class=fn>virtual bool <a href="#mkdir"><b>mkdir</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = TRUE ) const</li>
-<li class=fn>virtual bool <a href="#rmdir"><b>rmdir</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = TRUE ) const</li>
+<li class=fn>virtual bool <a href="#mkdir"><b>mkdir</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = true ) const</li>
+<li class=fn>virtual bool <a href="#rmdir"><b>rmdir</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = true ) const</li>
 <li class=fn>virtual bool <a href="#isReadable"><b>isReadable</b></a> () const</li>
 <li class=fn>virtual bool <a href="#exists-2"><b>exists</b></a> () const</li>
 <li class=fn>virtual bool <a href="#isRoot"><b>isRoot</b></a> () const</li>
@@ -80,9 +80,9 @@ body { background: #ffffff; color: black; }
 <li class=fn>virtual void <a href="#convertToAbs"><b>convertToAbs</b></a> ()</li>
 <li class=fn>virtual bool <a href="#operator-eq-eq"><b>operator==</b></a> ( const&nbsp;TQDir&nbsp;&amp;&nbsp;d ) const</li>
 <li class=fn>virtual bool <a href="#operator!-eq"><b>operator!=</b></a> ( const&nbsp;TQDir&nbsp;&amp;&nbsp;d ) const</li>
-<li class=fn>virtual bool <a href="#remove"><b>remove</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = TRUE )</li>
-<li class=fn>virtual bool <a href="#rename"><b>rename</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;oldName, const&nbsp;TQString&nbsp;&amp;&nbsp;newName, bool&nbsp;acceptAbsPaths = TRUE )</li>
-<li class=fn>virtual bool <a href="#exists"><b>exists</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;name, bool&nbsp;acceptAbsPath = TRUE )</li>
+<li class=fn>virtual bool <a href="#remove"><b>remove</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = true )</li>
+<li class=fn>virtual bool <a href="#rename"><b>rename</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;oldName, const&nbsp;TQString&nbsp;&amp;&nbsp;newName, bool&nbsp;acceptAbsPaths = true )</li>
+<li class=fn>virtual bool <a href="#exists"><b>exists</b></a> ( const&nbsp;TQString&nbsp;&amp;&nbsp;name, bool&nbsp;acceptAbsPath = true )</li>
 <li class=fn>void <a href="#refresh"><b>refresh</b></a> () const</li>
 </ul>
 <h2>Static Public Members</h2>
@@ -303,14 +303,14 @@ Constructs a TQDir that is a copy of the directory <em>d</em>.
 </h3>
 Destroys the TQDir frees up its resources.
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="absFilePath"></a>TQDir::absFilePath ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = TRUE ) const<tt> [virtual]</tt>
+<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="absFilePath"></a>TQDir::absFilePath ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = true ) const<tt> [virtual]</tt>
 </h3>
 Returns the absolute path name of a file in the directory. Does <em>not</em> check if the file actually exists in the directory. Redundant
 multiple separators or "." and ".." directories in <em>fileName</em>
 will not be removed (see <a href="#cleanDirPath">cleanDirPath</a>()).
-<p> If <em>acceptAbsPath</em> is TRUE a <em>fileName</em> starting with a
+<p> If <em>acceptAbsPath</em> is true a <em>fileName</em> starting with a
 separator "/" will be returned without change. If <em>acceptAbsPath</em>
-is FALSE an absolute path will be prepended to the fileName and
+is false an absolute path will be prepended to the fileName and
 the resultant string returned.
 <p> <p>See also <a href="#filePath">filePath</a>().
 
@@ -332,15 +332,15 @@ canonical path does not exist (normally due to dangling symbolic
 links) <a href="#canonicalPath">canonicalPath</a>() returns <a href="ntqstring.html#TQString-null">TQString::null</a>.
 <p> <p>See also <a href="#path">path</a>(), <a href="#absPath">absPath</a>(), <a href="#exists">exists</a>(), <a href="#cleanDirPath">cleanDirPath</a>(), <a href="#dirName">dirName</a>(), <a href="#absFilePath">absFilePath</a>(), and <a href="ntqstring.html#isNull">TQString::isNull</a>().
 
-<h3 class=fn>bool <a name="cd"></a>TQDir::cd ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = TRUE )<tt> [virtual]</tt>
+<h3 class=fn>bool <a name="cd"></a>TQDir::cd ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = true )<tt> [virtual]</tt>
 </h3>
 Changes the TQDir's directory to <em>dirName</em>.
-<p> If <em>acceptAbsPath</em> is TRUE a path starting with separator "/"
-will cause the function to change to the absolute directory. If <em>acceptAbsPath</em> is FALSE any number of separators at the beginning
+<p> If <em>acceptAbsPath</em> is true a path starting with separator "/"
+will cause the function to change to the absolute directory. If <em>acceptAbsPath</em> is false any number of separators at the beginning
 of <em>dirName</em> will be removed and the function will descend into
 <em>dirName</em>.
-<p> Returns TRUE if the new directory exists and is readable;
-otherwise returns FALSE. Note that the logical <a href="#cd">cd</a>() operation is
+<p> Returns true if the new directory exists and is readable;
+otherwise returns false. Note that the logical <a href="#cd">cd</a>() operation is
 not performed if the new directory does not exist.
 <p> Calling cd( ".." ) is equivalent to calling <a href="#cdUp">cdUp</a>().
 <p> <p>See also <a href="#cdUp">cdUp</a>(), <a href="#isReadable">isReadable</a>(), <a href="#exists">exists</a>(), and <a href="#path">path</a>().
@@ -350,8 +350,8 @@ not performed if the new directory does not exist.
 </h3>
 Changes directory by moving one directory up from the TQDir's
 current directory.
-<p> Returns TRUE if the new directory exists and is readable;
-otherwise returns FALSE. Note that the logical <a href="#cdUp">cdUp</a>() operation is
+<p> Returns true if the new directory exists and is readable;
+otherwise returns false. Note that the logical <a href="#cdUp">cdUp</a>() operation is
 not performed if the new directory does not exist.
 <p> <p>See also <a href="#cd">cd</a>(), <a href="#isReadable">isReadable</a>(), <a href="#exists">exists</a>(), and <a href="#path">path</a>().
 
@@ -497,34 +497,34 @@ filtered in accordance with <a href="#setFilter">setFilter</a>() and <a href="#s
 exist.
 <p> <p>See also <a href="#entryInfoList">entryInfoList</a>(), <a href="#setNameFilter">setNameFilter</a>(), <a href="#setSorting">setSorting</a>(), and <a href="#setFilter">setFilter</a>().
 
-<h3 class=fn>bool <a name="exists"></a>TQDir::exists ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;name, bool&nbsp;acceptAbsPath = TRUE )<tt> [virtual]</tt>
+<h3 class=fn>bool <a name="exists"></a>TQDir::exists ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;name, bool&nbsp;acceptAbsPath = true )<tt> [virtual]</tt>
 </h3>
 Checks for the existence of the file <em>name</em>.
-<p> If <em>acceptAbsPath</em> is TRUE a path starting with separator "/"
+<p> If <em>acceptAbsPath</em> is true a path starting with separator "/"
 will check the file with the absolute path. If <em>acceptAbsPath</em> is
-FALSE any number of separators at the beginning of <em>name</em> will be
+false any number of separators at the beginning of <em>name</em> will be
 removed and the resultant file name will be checked.
-<p> Returns TRUE if the file exists; otherwise returns FALSE.
+<p> Returns true if the file exists; otherwise returns false.
 <p> <p>See also <a href="ntqfileinfo.html#exists">TQFileInfo::exists</a>() and <a href="ntqfile.html#exists">TQFile::exists</a>().
 
 <h3 class=fn>bool <a name="exists-2"></a>TQDir::exists () const<tt> [virtual]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
-<p> Returns TRUE if the <em>directory</em> exists; otherwise returns FALSE.
+<p> Returns true if the <em>directory</em> exists; otherwise returns false.
 (If a file with the same name is found this function will return
-FALSE).
+false).
 <p> <p>See also <a href="ntqfileinfo.html#exists">TQFileInfo::exists</a>() and <a href="ntqfile.html#exists">TQFile::exists</a>().
 
-<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="filePath"></a>TQDir::filePath ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = TRUE ) const<tt> [virtual]</tt>
+<h3 class=fn><a href="ntqstring.html">TQString</a> <a name="filePath"></a>TQDir::filePath ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = true ) const<tt> [virtual]</tt>
 </h3>
 Returns the path name of a file in the directory. Does <em>not</em>
 check if the file actually exists in the directory. If the TQDir is
 relative the returned path name will also be relative. Redundant
 multiple separators or "." and ".." directories in <em>fileName</em>
 will not be removed (see <a href="#cleanDirPath">cleanDirPath</a>()).
-<p> If <em>acceptAbsPath</em> is TRUE a <em>fileName</em> starting with a
+<p> If <em>acceptAbsPath</em> is true a <em>fileName</em> starting with a
 separator "/" will be returned without change. If <em>acceptAbsPath</em>
-is FALSE an absolute path will be prepended to the fileName and
+is false an absolute path will be prepended to the fileName and
 the resultant string returned.
 <p> <p>See also <a href="#absFilePath">absFilePath</a>(), <a href="#isRelative">isRelative</a>(), and <a href="#canonicalPath">canonicalPath</a>().
 
@@ -553,32 +553,32 @@ variable is used if it exists, otherwise rootDirPath() is used.
 
 <h3 class=fn>bool <a name="isReadable"></a>TQDir::isReadable () const<tt> [virtual]</tt>
 </h3>
-Returns TRUE if the directory is readable <em>and</em> we can open files
-by name; otherwise returns FALSE.
-<p> <b>Warning:</b> A FALSE value from this function is not a guarantee that
+Returns true if the directory is readable <em>and</em> we can open files
+by name; otherwise returns false.
+<p> <b>Warning:</b> A false value from this function is not a guarantee that
 files in the directory are not accessible.
 <p> <p>See also <a href="ntqfileinfo.html#isReadable">TQFileInfo::isReadable</a>().
 
 <p>Examples: <a href="dirview-example.html#x1667">dirview/dirview.cpp</a> and <a href="fileiconview-example.html#x813">fileiconview/qfileiconview.cpp</a>.
 <h3 class=fn>bool <a name="isRelative"></a>TQDir::isRelative () const<tt> [virtual]</tt>
 </h3>
-Returns TRUE if the directory path is relative to the current
-directory and returns FALSE if the path is absolute (e.g. under
+Returns true if the directory path is relative to the current
+directory and returns false if the path is absolute (e.g. under
 UNIX a path is relative if it does not start with a "/").
 <p> <p>See also <a href="#convertToAbs">convertToAbs</a>().
 
 <h3 class=fn>bool <a name="isRelativePath"></a>TQDir::isRelativePath ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;path )<tt> [static]</tt>
 </h3>
-Returns TRUE if <em>path</em> is relative; returns FALSE if it is
+Returns true if <em>path</em> is relative; returns false if it is
 absolute.
 <p> <p>See also <a href="#isRelative">isRelative</a>().
 
 <h3 class=fn>bool <a name="isRoot"></a>TQDir::isRoot () const<tt> [virtual]</tt>
 </h3>
-Returns TRUE if the directory is the root directory; otherwise
-returns FALSE.
+Returns true if the directory is the root directory; otherwise
+returns false.
 <p> Note: If the directory is a symbolic link to the root directory
-this function returns FALSE. If you want to test for this use
+this function returns false. If you want to test for this use
 <a href="#canonicalPath">canonicalPath</a>(), e.g.
 <pre>
     TQDir d( "/tmp/root_link" );
@@ -591,8 +591,8 @@ this function returns FALSE. If you want to test for this use
 
 <h3 class=fn>bool <a name="match"></a>TQDir::match ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;filter, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;fileName )<tt> [static]</tt>
 </h3>
-Returns TRUE if the <em>fileName</em> matches the wildcard (glob)
-pattern <em>filter</em>; otherwise returns FALSE. The <em>filter</em> may
+Returns true if the <em>fileName</em> matches the wildcard (glob)
+pattern <em>filter</em>; otherwise returns false. The <em>filter</em> may
 contain multiple patterns separated by spaces or semicolons.
 <p> (See <a href="ntqregexp.html#wildcard-matching">TQRegExp wildcard
     matching.</a>)
@@ -601,8 +601,8 @@ contain multiple patterns separated by spaces or semicolons.
 <h3 class=fn>bool <a name="match-2"></a>TQDir::match ( const&nbsp;<a href="ntqstringlist.html">TQStringList</a>&nbsp;&amp;&nbsp;filters, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;fileName )<tt> [static]</tt>
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
-<p> Returns TRUE if the <em>fileName</em> matches any of the wildcard (glob)
-patterns in the list of <em>filters</em>; otherwise returns FALSE.
+<p> Returns true if the <em>fileName</em> matches any of the wildcard (glob)
+patterns in the list of <em>filters</em>; otherwise returns false.
 <p> (See <a href="ntqregexp.html#wildcard-matching">TQRegExp wildcard
     matching.</a>)
 <p>See also <a href="ntqregexp.html#match">TQRegExp::match</a>().
@@ -613,14 +613,14 @@ patterns in the list of <em>filters</em>; otherwise returns FALSE.
 <p> Returns the value set by <a href="#setMatchAllDirs">setMatchAllDirs</a>()
 <p> <p>See also <a href="#setMatchAllDirs">setMatchAllDirs</a>().
 
-<h3 class=fn>bool <a name="mkdir"></a>TQDir::mkdir ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = TRUE ) const<tt> [virtual]</tt>
+<h3 class=fn>bool <a name="mkdir"></a>TQDir::mkdir ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = true ) const<tt> [virtual]</tt>
 </h3>
 Creates a directory.
-<p> If <em>acceptAbsPath</em> is TRUE a path starting with a separator ('/')
-will create the absolute directory; if <em>acceptAbsPath</em> is FALSE
+<p> If <em>acceptAbsPath</em> is true a path starting with a separator ('/')
+will create the absolute directory; if <em>acceptAbsPath</em> is false
 any number of separators at the beginning of <em>dirName</em> will be
 removed.
-<p> Returns TRUE if successful; otherwise returns FALSE.
+<p> Returns true if successful; otherwise returns false.
 <p> <p>See also <a href="#rmdir">rmdir</a>().
 
 <h3 class=fn><a href="ntqstring.html">TQString</a> <a name="nameFilter"></a>TQDir::nameFilter () const
@@ -631,9 +631,9 @@ removed.
 <h3 class=fn>bool <a name="operator!-eq"></a>TQDir::operator!= ( const&nbsp;<a href="ntqdir.html">TQDir</a>&nbsp;&amp;&nbsp;d ) const<tt> [virtual]</tt>
 </h3>
 
-<p> Returns TRUE if directory <em>d</em> and this directory have different
+<p> Returns true if directory <em>d</em> and this directory have different
 paths or different sort or filter settings; otherwise returns
-FALSE.
+false.
 <p> Example:
 <pre>
     // The current directory is "/usr/local"
@@ -655,9 +655,9 @@ This is an overloaded member function, provided for convenience. It behaves esse
 
 <h3 class=fn>bool <a name="operator-eq-eq"></a>TQDir::operator== ( const&nbsp;<a href="ntqdir.html">TQDir</a>&nbsp;&amp;&nbsp;d ) const<tt> [virtual]</tt>
 </h3>
-Returns TRUE if directory <em>d</em> and this directory have the same
+Returns true if directory <em>d</em> and this directory have the same
 path and their sort and filter settings are the same; otherwise
-returns FALSE.
+returns false.
 <p> Example:
 <pre>
     // The current directory is "/usr/local"
@@ -690,23 +690,23 @@ contains redundant ".", ".." or multiple separators.
 </h3>
 Refreshes the directory information.
 
-<h3 class=fn>bool <a name="remove"></a>TQDir::remove ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = TRUE )<tt> [virtual]</tt>
+<h3 class=fn>bool <a name="remove"></a>TQDir::remove ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;fileName, bool&nbsp;acceptAbsPath = true )<tt> [virtual]</tt>
 </h3>
 Removes the file, <em>fileName</em>.
-<p> If <em>acceptAbsPath</em> is TRUE a path starting with separator "/"
+<p> If <em>acceptAbsPath</em> is true a path starting with separator "/"
 will remove the file with the absolute path. If <em>acceptAbsPath</em>
-is FALSE any number of separators at the beginning of <em>fileName</em>
+is false any number of separators at the beginning of <em>fileName</em>
 will be removed and the resultant file name will be removed.
-<p> Returns TRUE if the file is removed successfully; otherwise
-returns FALSE.
+<p> Returns true if the file is removed successfully; otherwise
+returns false.
 
-<h3 class=fn>bool <a name="rename"></a>TQDir::rename ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;oldName, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;newName, bool&nbsp;acceptAbsPaths = TRUE )<tt> [virtual]</tt>
+<h3 class=fn>bool <a name="rename"></a>TQDir::rename ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;oldName, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;newName, bool&nbsp;acceptAbsPaths = true )<tt> [virtual]</tt>
 </h3>
 Renames a file or directory.
-<p> If <em>acceptAbsPaths</em> is TRUE a path starting with a separator
-('/') will rename the file with the absolute path; if <em>acceptAbsPaths</em> is FALSE any number of separators at the beginning
+<p> If <em>acceptAbsPaths</em> is true a path starting with a separator
+('/') will rename the file with the absolute path; if <em>acceptAbsPaths</em> is false any number of separators at the beginning
 of the names will be removed.
-<p> Returns TRUE if successful; otherwise returns FALSE.
+<p> Returns true if successful; otherwise returns false.
 <p> On most file systems, <a href="#rename">rename</a>() fails only if <em>oldName</em> does not
 exist or if <em>newName</em> and <em>oldName</em> are not on the same
 partition. On Windows, rename() will fail if <em>newName</em> already
@@ -715,15 +715,15 @@ fail. For example, on at least one file system rename() fails if
 <em>newName</em> points to an open file.
 
 <p>Example: <a href="fileiconview-example.html#x814">fileiconview/qfileiconview.cpp</a>.
-<h3 class=fn>bool <a name="rmdir"></a>TQDir::rmdir ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = TRUE ) const<tt> [virtual]</tt>
+<h3 class=fn>bool <a name="rmdir"></a>TQDir::rmdir ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;dirName, bool&nbsp;acceptAbsPath = true ) const<tt> [virtual]</tt>
 </h3>
 Removes a directory.
-<p> If <em>acceptAbsPath</em> is TRUE a path starting with a separator ('/')
-will remove the absolute directory; if <em>acceptAbsPath</em> is FALSE
+<p> If <em>acceptAbsPath</em> is true a path starting with a separator ('/')
+will remove the absolute directory; if <em>acceptAbsPath</em> is false
 any number of separators at the beginning of <em>dirName</em> will be
 removed.
 <p> The directory must be empty for <a href="#rmdir">rmdir</a>() to succeed.
-<p> Returns TRUE if successful; otherwise returns FALSE.
+<p> Returns true if successful; otherwise returns false.
 <p> <p>See also <a href="#mkdir">mkdir</a>().
 
 <h3 class=fn><a href="ntqdir.html">TQDir</a> <a name="root"></a>TQDir::root ()<tt> [static]</tt>
@@ -749,8 +749,8 @@ underlying operating system.
 <h3 class=fn>bool <a name="setCurrent"></a>TQDir::setCurrent ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;path )<tt> [static]</tt>
 </h3>
 Sets the application's current working directory to <em>path</em>.
-Returns TRUE if the directory was successfully changed; otherwise
-returns FALSE.
+Returns true if the directory was successfully changed; otherwise
+returns false.
 
 <h3 class=fn>void <a name="setFilter"></a>TQDir::setFilter ( int&nbsp;filterSpec )<tt> [virtual]</tt>
 </h3>
@@ -761,9 +761,9 @@ should be returned by entryList() and entryInfoList(). See
 
 <h3 class=fn>void <a name="setMatchAllDirs"></a>TQDir::setMatchAllDirs ( bool&nbsp;enable )<tt> [virtual]</tt>
 </h3>
-If <em>enable</em> is TRUE then all directories are included (e.g. in
+If <em>enable</em> is true then all directories are included (e.g. in
 <a href="#entryList">entryList</a>()), and the <a href="#nameFilter">nameFilter</a>() is only applied to the files.
-If <em>enable</em> is FALSE then the nameFilter() is applied to both
+If <em>enable</em> is false then the nameFilter() is applied to both
 directories and files.
 <p> <p>See also <a href="#matchAllDirs">matchAllDirs</a>().
 

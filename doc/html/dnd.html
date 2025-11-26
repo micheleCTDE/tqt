@@ -86,7 +86,7 @@ references.
 <p> <h2> Dropping
 </h2>
 <a name="2"></a><p> To be able to receive media dropped on a widget, call
-<a href="ntqwidget.html#setAcceptDrops">setAcceptDrops(TRUE)</a>
+<a href="ntqwidget.html#setAcceptDrops">setAcceptDrops(true)</a>
 for the widget (e.g. in its constructor), and override the
 event handler methods
 <a href="ntqwidget.html#dragEnterEvent">dragEnterEvent()</a> and
@@ -101,7 +101,7 @@ MyWidget::MyWidget(...) :
     <a href="ntqwidget.html">TQWidget</a>(...)
 {
     ...
-    setAcceptDrops(TRUE);
+    setAcceptDrops(true);
 }
 
 void MyWidget::dragEnterEvent(TQDragEnterEvent* event)

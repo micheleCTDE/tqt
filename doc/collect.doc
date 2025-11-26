@@ -137,7 +137,7 @@ them out in reverse order:
     int main()
     {
 	QPtrList<Employee> list;	// list of pointers to Employee
-	list.setAutoDelete( TRUE );	// delete items when they are removed
+	list.setAutoDelete( true );	// delete items when they are removed
 
 	list.append( new Employee("Bill", 50000) );
 	list.append( new Employee("Steve",80000) );

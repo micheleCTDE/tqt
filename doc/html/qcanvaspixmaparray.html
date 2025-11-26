@@ -76,7 +76,7 @@ can change this by reading in a separate set of image masks using
 <hr><h2>Member Function Documentation</h2>
 <h3 class=fn><a name="TQCanvasPixmapArray"></a>TQCanvasPixmapArray::TQCanvasPixmapArray ()
 </h3>
-Constructs an invalid array (i.e. <a href="#isValid">isValid</a>() will return FALSE).
+Constructs an invalid array (i.e. <a href="#isValid">isValid</a>() will return false).
 You must call <a href="#readPixmaps">readPixmaps</a>() before being able to use this
 TQCanvasPixmapArray.
 
@@ -94,7 +94,7 @@ filename, and the image contained in this file will be loaded as
 the first (and only) frame.
 <p> If <em>datafilenamepattern</em> does not exist, is not readable, isn't
 an image, or some other error occurs, the array ends up empty and
-<a href="#isValid">isValid</a>() returns FALSE.
+<a href="#isValid">isValid</a>() returns false.
 
 <h3 class=fn><a name="TQCanvasPixmapArray-3"></a>TQCanvasPixmapArray::TQCanvasPixmapArray ( <a href="ntqptrlist.html">TQPtrList</a>&lt;TQPixmap&gt;&nbsp;list, <a href="ntqptrlist.html">TQPtrList</a>&lt;TQPoint&gt;&nbsp;hotspots )
 </h3>
@@ -108,7 +108,7 @@ instead.
 Constructs a TQCanvasPixmapArray from the list of TQPixmaps in the
 <em>list</em>. Each pixmap will get a hotspot according to the <em>hotspots</em> array. If no hotspots are specified, each one is set to
 be at position (0, 0).
-<p> If an error occurs, <a href="#isValid">isValid</a>() will return FALSE.
+<p> If an error occurs, <a href="#isValid">isValid</a>() will return false.
 
 <h3 class=fn><a name="~TQCanvasPixmapArray"></a>TQCanvasPixmapArray::~TQCanvasPixmapArray ()
 </h3>
@@ -127,14 +127,14 @@ than than <a href="#count">count</a>(), and returns an unspecified value otherwi
 
 <h3 class=fn>bool <a name="isValid"></a>TQCanvasPixmapArray::isValid () const
 </h3>
-Returns TRUE if the pixmap array is valid; otherwise returns
-FALSE.
+Returns true if the pixmap array is valid; otherwise returns
+false.
 
 <h3 class=fn>bool <a name="operator!"></a>TQCanvasPixmapArray::operator! ()
 </h3>
 <b>This function is obsolete.</b> It is provided to keep old source working. We strongly advise against using it in new code.
 <p> Use <a href="#isValid">isValid</a>() instead.
-<p> This returns FALSE if the array is valid, and TRUE if it is not.
+<p> This returns false if the array is valid, and true if it is not.
 
 <h3 class=fn>bool <a name="readCollisionMasks"></a>TQCanvasPixmapArray::readCollisionMasks ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;filename )
 </h3>
@@ -149,9 +149,9 @@ be loaded, just like <a href="#readPixmaps">TQCanvasPixmapArray::readPixmaps</a>
 <p> All collision masks must be 1-bit images or this function call
 will fail.
 <p> If the file isn't readable, contains the wrong number of images,
-or there is some other error, this function will return FALSE, and
+or there is some other error, this function will return false, and
 the array will be flagged as invalid; otherwise this function
-returns TRUE.
+returns true.
 <p> <p>See also <a href="#isValid">isValid</a>().
 
 <h3 class=fn>bool <a name="readPixmaps"></a>TQCanvasPixmapArray::readPixmaps ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;filenamepattern, int&nbsp;fc = 0 )
@@ -166,8 +166,8 @@ and the image contained in this file will be loaded as the first
 (and only) frame.
 <p> If <em>filenamepattern</em> does not exist, is not readable, isn't an
 image, or some other error occurs, this function will return
-FALSE, and <a href="#isValid">isValid</a>() will return FALSE; otherwise this function
-will return TRUE.
+false, and <a href="#isValid">isValid</a>() will return false; otherwise this function
+will return true.
 <p> <p>See also <a href="#isValid">isValid</a>().
 
 <h3 class=fn>void <a name="setImage"></a>TQCanvasPixmapArray::setImage ( int&nbsp;i, <a href="qcanvaspixmap.html">TQCanvasPixmap</a>&nbsp;*&nbsp;p )

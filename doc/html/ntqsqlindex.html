@@ -97,7 +97,7 @@ field is appended with an ascending sort order.
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Appends the field <em>field</em> to the list of indexed fields. The
 field is appended with an ascending sort order, unless <em>desc</em> is
-TRUE.
+true.
 
 <h3 class=fn><a href="ntqstring.html">TQString</a> <a name="cursorName"></a>TQSqlIndex::cursorName () const
 </h3>
@@ -115,8 +115,8 @@ in the people table might be in one of these forms: "surname",
 
 <h3 class=fn>bool <a name="isDescending"></a>TQSqlIndex::isDescending ( int&nbsp;i ) const
 </h3>
-Returns TRUE if field <em>i</em> in the index is sorted in descending
-order; otherwise returns FALSE.
+Returns true if field <em>i</em> in the index is sorted in descending
+order; otherwise returns false.
 
 <h3 class=fn><a href="ntqstring.html">TQString</a> <a name="name"></a>TQSqlIndex::name () const
 </h3>
@@ -134,7 +134,7 @@ Sets the name of the cursor that the index is associated with to
 
 <h3 class=fn>void <a name="setDescending"></a>TQSqlIndex::setDescending ( int&nbsp;i, bool&nbsp;desc )<tt> [virtual]</tt>
 </h3>
-If <em>desc</em> is TRUE, field <em>i</em> is sorted in descending order.
+If <em>desc</em> is true, field <em>i</em> is sorted in descending order.
 Otherwise, field <em>i</em> is sorted in ascending order (the default).
 If the field does not exist, nothing happens.
 

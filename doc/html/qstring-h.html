@@ -260,7 +260,7 @@ public:
 
     static bool networkOrdered() {
 	int wordSize;
-	bool bigEndian = FALSE;
+	bool bigEndian = false;
 	tqSysInfo( &amp;wordSize, &amp;bigEndian );
 	return bigEndian;
     }
@@ -396,9 +396,9 @@ inline bool operator&gt;( TQChar c1, TQChar c2 ) { return !(c2&gt;=c1); }
 // internal
 struct TQ_EXPORT TQStringData : public TQShared {
     TQStringData() :
-        TQShared(), unicode(0), ascii(0), len(0), issimpletext(TRUE), maxl(0), islatin1(FALSE) { ref(); }
+        TQShared(), unicode(0), ascii(0), len(0), issimpletext(true), maxl(0), islatin1(false) { ref(); }
     TQStringData(TQChar *u, uint l, uint m) :
-        TQShared(), unicode(u), ascii(0), len(l), issimpletext(FALSE), maxl(m), islatin1(FALSE) { }
+        TQShared(), unicode(u), ascii(0), len(l), issimpletext(false), maxl(m), islatin1(false) { }
     ~TQStringData() { if ( unicode ) delete[] ((char*)unicode);
                      if ( ascii ) delete[] ascii; }
 
@@ -410,7 +410,7 @@ struct TQ_EXPORT TQStringData : public TQShared {
 	    delete [] ascii;
 	    ascii = 0;
 	}
-	issimpletext = FALSE;
+	issimpletext = false;
     }
 #ifdef Q_OS_MAC9
     uint len;
@@ -496,31 +496,31 @@ public:
         ;
 #endif
 
-    int         find( TQChar c, int index=0, bool cs=TRUE ) const;
-    int         find( char c, int index=0, bool cs=TRUE ) const;
-    int         find( const TQString &amp;str, int index=0, bool cs=TRUE ) const;
+    int         find( TQChar c, int index=0, bool cs=true ) const;
+    int         find( char c, int index=0, bool cs=true ) const;
+    int         find( const TQString &amp;str, int index=0, bool cs=true ) const;
 #ifndef TQT_NO_REGEXP
     int         find( const TQRegExp &amp;, int index=0 ) const;
 #endif
 #ifndef TQT_NO_CAST_ASCII
     int         find( const char* str, int index=0 ) const;
 #endif
-    int         findRev( TQChar c, int index=-1, bool cs=TRUE) const;
-    int         findRev( char c, int index=-1, bool cs=TRUE) const;
-    int         findRev( const TQString &amp;str, int index=-1, bool cs=TRUE) const;
+    int         findRev( TQChar c, int index=-1, bool cs=true) const;
+    int         findRev( char c, int index=-1, bool cs=true) const;
+    int         findRev( const TQString &amp;str, int index=-1, bool cs=true) const;
 #ifndef TQT_NO_REGEXP
     int         findRev( const TQRegExp &amp;, int index=-1 ) const;
 #endif
 #ifndef TQT_NO_CAST_ASCII
     int         findRev( const char* str, int index=-1 ) const;
 #endif
-    int         contains( TQChar c, bool cs=TRUE ) const;
-    int         contains( char c, bool cs=TRUE ) const
+    int         contains( TQChar c, bool cs=true ) const;
+    int         contains( char c, bool cs=true ) const
                     { return contains(TQChar(c), cs); }
 #ifndef TQT_NO_CAST_ASCII
-    int         contains( const char* str, bool cs=TRUE ) const;
+    int         contains( const char* str, bool cs=true ) const;
 #endif
-    int         contains( const TQString &amp;str, bool cs=TRUE ) const;
+    int         contains( const TQString &amp;str, bool cs=true ) const;
 #ifndef TQT_NO_REGEXP
     int         contains( const TQRegExp &amp; ) const;
 #endif
@@ -546,8 +546,8 @@ public:
     TQString     right( uint len ) const;
     TQString     mid( uint index, uint len=0xffffffff) const;
 
-    TQString     leftJustify( uint width, TQChar fill=' ', bool trunc=FALSE)const;
-    TQString     rightJustify( uint width, TQChar fill=' ',bool trunc=FALSE)const;
+    TQString     leftJustify( uint width, TQChar fill=' ', bool trunc=false)const;
+    TQString     rightJustify( uint width, TQChar fill=' ',bool trunc=false)const;
 
     TQString     lower() const;
     TQString     upper() const;
@@ -585,7 +585,7 @@ public:
 #endif
     TQString    &amp;remove( uint index, uint len );
 #if defined(Q_QDOC)
-    TQString    &amp;remove( const TQString &amp; str, bool cs = TRUE );
+    TQString    &amp;remove( const TQString &amp; str, bool cs = true );
 #else
     // ### TQt 4.0: merge these two into one, and remove Q_QDOC hack
     TQString    &amp;remove( const TQString &amp; );
@@ -606,10 +606,10 @@ public:
     TQString    &amp;replace( uint index, uint len, char c )
     { return replace( index, len, TQChar(c) ); }
 #if defined(Q_QDOC)
-    TQString    &amp;replace( TQChar c, const TQString &amp; after, bool cs = TRUE );
-    TQString    &amp;replace( char c, const TQString &amp; after, bool cs = TRUE );
+    TQString    &amp;replace( TQChar c, const TQString &amp; after, bool cs = true );
+    TQString    &amp;replace( char c, const TQString &amp; after, bool cs = true );
     TQString    &amp;replace( const TQString &amp; before, const TQString &amp; after,
-			 bool cs = TRUE );
+			 bool cs = true );
 #else
     // ### TQt 4.0: merge these two into one, and remove Q_QDOC hack
     TQString    &amp;replace( TQChar c, const TQString &amp; );
@@ -617,7 +617,7 @@ public:
 
     // ### TQt 4.0: merge these two into one, and remove Q_QDOC hack
     TQString    &amp;replace( char c, const TQString &amp; after )
-    { return replace( TQChar(c), after, TRUE ); }
+    { return replace( TQChar(c), after, true ); }
     TQString    &amp;replace( char c, const TQString &amp; after, bool cs )
     { return replace( TQChar(c), after, cs ); }
 
@@ -733,8 +733,8 @@ public:
 #endif
 
 #if defined(Q_QDOC)
-    bool startsWith( const TQString&amp; str, bool cs = TRUE ) const;
-    bool endsWith( const TQString&amp; str, bool cs = TRUE ) const;
+    bool startsWith( const TQString&amp; str, bool cs = true ) const;
+    bool endsWith( const TQString&amp; str, bool cs = true ) const;
 #else
     // ### TQt 4.0: merge these two into one, and remove Q_QDOC hack
     bool startsWith( const TQString&amp; str ) const;

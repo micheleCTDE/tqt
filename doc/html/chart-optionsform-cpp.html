@@ -64,7 +64,7 @@ body { background: #ffffff; color: black; }
     chartTypeTextLabel = new <a href="ntqlabel.html">TQLabel</a>( "&amp;Chart Type", this );
     chartTypeLayout-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( chartTypeTextLabel );
 
-    chartTypeComboBox = new <a href="ntqcombobox.html">TQComboBox</a>( FALSE, this );
+    chartTypeComboBox = new <a href="ntqcombobox.html">TQComboBox</a>( false, this );
     chartTypeComboBox-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( TQPixmap( options_piechart ), "Pie Chart" );
     chartTypeComboBox-&gt;<a href="ntqcombobox.html#insertItem">insertItem</a>( TQPixmap( options_verticalbarchart ),
                                    "Vertical Bar Chart" );
@@ -100,7 +100,7 @@ body { background: #ffffff; color: black; }
     addValuesButtonGroupLayout-&gt;<a href="qlayoutitem.html#setAlignment">setAlignment</a>( TQt::AlignTop );
 
     noRadioButton = new <a href="ntqradiobutton.html">TQRadioButton</a>( "&amp;No", addValuesButtonGroup );
-    noRadioButton-&gt;<a href="ntqradiobutton.html#setChecked">setChecked</a>( TRUE );
+    noRadioButton-&gt;<a href="ntqradiobutton.html#setChecked">setChecked</a>( true );
     addValuesButtonGroupLayout-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( noRadioButton );
 
     yesRadioButton = new <a href="ntqradiobutton.html">TQRadioButton</a>( "&amp;Yes", addValuesButtonGroup );
@@ -131,7 +131,7 @@ body { background: #ffffff; color: black; }
     buttonsLayout-&gt;<a href="qboxlayout.html#addItem">addItem</a>( spacer );
 
     okPushButton = new <a href="ntqpushbutton.html">TQPushButton</a>( "OK", this );
-    okPushButton-&gt;<a href="ntqpushbutton.html#setDefault">setDefault</a>( TRUE );
+    okPushButton-&gt;<a href="ntqpushbutton.html#setDefault">setDefault</a>( true );
     buttonsLayout-&gt;<a href="qboxlayout.html#addWidget">addWidget</a>( okPushButton );
 
     cancelPushButton = new <a href="ntqpushbutton.html">TQPushButton</a>( "Cancel", this );

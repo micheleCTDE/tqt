@@ -125,7 +125,7 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
     hasNewMail.loadFromData( hasmail_bmp_data, hasmail_bmp_len );
     noNewMail.loadFromData( nomail_bmp_data, nomail_bmp_len );
 
-    gotMail = FALSE;
+    gotMail = false;
 <a name="x1956"></a>    lastModified = fi.<a href="ntqfileinfo.html#lastModified">lastModified</a>();
 }
 
@@ -139,7 +139,7 @@ how two images (<em>hasmail_bmp_data</em> and <em>nomail_bmp_data</em>, both fro
         if ( gotMail )
             lastModified = fi.<a href="ntqfileinfo.html#lastModified">lastModified</a>();
         gotMail = newState;
-        <a href="ntqwidget.html#repaint">repaint</a>( FALSE );
+        <a href="ntqwidget.html#repaint">repaint</a>( false );
     }
 }
 

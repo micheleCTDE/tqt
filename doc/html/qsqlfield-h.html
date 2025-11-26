@@ -112,7 +112,7 @@ public:
     bool		isNull() const;
     virtual void	setReadOnly( bool readOnly );
     bool		isReadOnly() const;
-    void		clear( bool nullify = TRUE );
+    void		clear( bool nullify = true );
     TQVariant::Type	type() const;
 
 private:
@@ -155,11 +155,11 @@ public:
 		   int prec = -1,
 		   const TQVariant&amp; defValue = TQVariant(),
 		   int sqlType = 0,
-		   bool generated = TRUE,
-		   bool trim = FALSE,
-		   bool calculated = FALSE );
+		   bool generated = true,
+		   bool trim = false,
+		   bool calculated = false );
     TQSqlFieldInfo( const TQSqlFieldInfo &amp; other );
-    TQSqlFieldInfo( const TQSqlField &amp; other, bool generated = TRUE );
+    TQSqlFieldInfo( const TQSqlField &amp; other, bool generated = true );
     virtual ~TQSqlFieldInfo();
     TQSqlFieldInfo&amp; operator=( const TQSqlFieldInfo&amp; other );
     bool operator==( const TQSqlFieldInfo&amp; f ) const;

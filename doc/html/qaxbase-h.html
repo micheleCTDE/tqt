@@ -176,13 +176,13 @@ inline TQString TQAxBase::generateDocumentation()
 inline TQDataStream &amp;operator &gt;&gt;( TQDataStream &amp;s, TQAxBase &amp;c )
 {
     TQAxBase::PropertyBag bag;
-    c.qObject()-&gt;blockSignals( TRUE );
+    c.qObject()-&gt;blockSignals( true );
     TQString control;
     s &gt;&gt; control;
     c.setControl( control );
     s &gt;&gt; bag;
     c.setPropertyBag( bag );
-    c.qObject()-&gt;blockSignals( FALSE );
+    c.qObject()-&gt;blockSignals( false );
 
     return s;
 }

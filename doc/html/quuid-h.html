@@ -156,13 +156,13 @@ struct TQ_EXPORT TQUuid
 	uint i;
 	if ( data1 != orig.data1 || data2 != orig.data2 || 
 	     data3 != orig.data3 )
-	    return FALSE;
+	    return false;
 
 	for( i = 0; i &lt; 8; i++ )
 	    if ( data4[i] != orig.data4[i] )
-		return FALSE;
+		return false;
 	
-	return TRUE;
+	return true;
     }
 
     bool operator!=(const TQUuid &amp;orig ) const
@@ -198,13 +198,13 @@ struct TQ_EXPORT TQUuid
 	uint i;
 	if ( data1 != guid.Data1 || data2 != guid.Data2 || 
 	     data3 != guid.Data3 )
-	    return FALSE;
+	    return false;
 
 	for( i = 0; i &lt; 8; i++ )
 	    if ( data4[i] != guid.Data4[i] )
-		return FALSE;
+		return false;
 	
-	return TRUE;
+	return true;
     }
 
     bool operator!=( const GUID &amp;guid ) const

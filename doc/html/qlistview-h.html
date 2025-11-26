@@ -362,7 +362,7 @@ public:
     virtual void setRootIsDecorated( bool );
     bool rootIsDecorated() const;
 
-    virtual void setSorting( int column, bool ascending = TRUE );
+    virtual void setSorting( int column, bool ascending = true );
     int sortColumn() const;
     void setSortColumn( int column );
     SortOrder sortOrder() const;
@@ -488,9 +488,9 @@ private:
     void reconfigureItems();
     void widthChanged(const TQListViewItem*, int c);
     void handleItemChange( TQListViewItem *old, bool shift, bool control );
-    void selectRange( TQListViewItem *from, TQListViewItem *to, bool invert, bool includeFirst, bool clearSel = FALSE );
+    void selectRange( TQListViewItem *from, TQListViewItem *to, bool invert, bool includeFirst, bool clearSel = false );
     bool selectRange( TQListViewItem *newItem, TQListViewItem *oldItem, TQListViewItem *anchorItem );
-    bool clearRange( TQListViewItem *from, TQListViewItem *to, bool includeFirst = TRUE );
+    bool clearRange( TQListViewItem *from, TQListViewItem *to, bool includeFirst = true );
     void doAutoScroll( const TQPoint &amp;cursorPos );
 
     TQListViewPrivate * d;
@@ -565,7 +565,7 @@ private:
     ToggleState storedState( void *key ) const;
     void stateChange( ToggleState s );
     void restoreState( void *key, int depth = 0 );
-    void updateController( bool update = TRUE , bool store = FALSE );
+    void updateController( bool update = true , bool store = false );
     void updateStoredState( void *key );
     void setState( ToggleState s, bool update, bool store );
     void setCurrentState( ToggleState s );

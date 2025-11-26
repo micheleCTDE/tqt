@@ -54,7 +54,7 @@ int main( int argc, char *argv[] )
 
     if ( createConnections() ) {
         <a href="ntqsqlcursor.html">TQSqlCursor</a> staffCursor( "staff" );
-        <a href="ntqdatatable.html">TQDataTable</a> *staffTable = new <a href="ntqdatatable.html">TQDataTable</a>( &amp;staffCursor, TRUE );
+        <a href="ntqdatatable.html">TQDataTable</a> *staffTable = new <a href="ntqdatatable.html">TQDataTable</a>( &amp;staffCursor, true );
         app.<a href="ntqapplication.html#setMainWidget">setMainWidget</a>( staffTable );
         staffTable-&gt;<a href="ntqdatatable.html#refresh">refresh</a>();
         staffTable-&gt;<a href="ntqwidget.html#show">show</a>();

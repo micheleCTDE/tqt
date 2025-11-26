@@ -91,12 +91,12 @@ contain:
           if ( ke-&gt;<a href="qkeyevent.html#key">key</a>() == Key_Tab ) {
               // special tab handling here
               ke-&gt;<a href="qkeyevent.html#accept">accept</a>();
-              return TRUE;
+              return true;
           }
       } else if ( evt-&gt;<a href="ntqevent.html#type">type</a>() &gt;= TQEvent::User ) {
           <a href="qcustomevent.html">TQCustomEvent</a> *ce = (TQCustomEvent*) evt;
           // custom event handling here
-          return TRUE;
+          return true;
       }
       return TQWidget::event( evt );
   }

@@ -41,7 +41,7 @@ presenting status information.
 <ul>
 <li class=fn><a href="#TQStatusBar"><b>TQStatusBar</b></a> ( TQWidget&nbsp;*&nbsp;parent = 0, const&nbsp;char&nbsp;*&nbsp;name = 0 )</li>
 <li class=fn>virtual <a href="#~TQStatusBar"><b>~TQStatusBar</b></a> ()</li>
-<li class=fn>virtual void <a href="#addWidget"><b>addWidget</b></a> ( TQWidget&nbsp;*&nbsp;widget, int&nbsp;stretch = 0, bool&nbsp;permanent = FALSE )</li>
+<li class=fn>virtual void <a href="#addWidget"><b>addWidget</b></a> ( TQWidget&nbsp;*&nbsp;widget, int&nbsp;stretch = 0, bool&nbsp;permanent = false )</li>
 <li class=fn>virtual void <a href="#removeWidget"><b>removeWidget</b></a> ( TQWidget&nbsp;*&nbsp;widget )</li>
 <li class=fn>void <a href="#setSizeGripEnabled"><b>setSizeGripEnabled</b></a> ( bool )</li>
 <li class=fn>bool <a href="#isSizeGripEnabled"><b>isSizeGripEnabled</b></a> () const</li>
@@ -110,7 +110,7 @@ remove widgets.
     </pre>
  
 <p> By default TQStatusBar provides a <a href="ntqsizegrip.html">TQSizeGrip</a> in the lower-right
-corner. You can disable it with <a href="#setSizeGripEnabled">setSizeGripEnabled</a>(FALSE);
+corner. You can disable it with <a href="#setSizeGripEnabled">setSizeGripEnabled</a>(false);
 <p> <img src=qstatusbar-m.png> <img src=qstatusbar-w.png>
 <p> <p>See also <a href="ntqtoolbar.html">TQToolBar</a>, <a href="ntqmainwindow.html">TQMainWindow</a>, <a href="ntqlabel.html">TQLabel</a>, <a href="guibooks.html#fowler">GUI Design Handbook: Status Bar</a>, <a href="application.html">Main Window and Related Classes</a>, and <a href="helpsystem.html">Help System</a>.
 
@@ -126,15 +126,15 @@ with a size grip.
 Destroys the status bar and frees any allocated resources and
 child widgets.
 
-<h3 class=fn>void <a name="addWidget"></a>TQStatusBar::addWidget ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, int&nbsp;stretch = 0, bool&nbsp;permanent = FALSE )<tt> [virtual]</tt>
+<h3 class=fn>void <a name="addWidget"></a>TQStatusBar::addWidget ( <a href="ntqwidget.html">TQWidget</a>&nbsp;*&nbsp;widget, int&nbsp;stretch = 0, bool&nbsp;permanent = false )<tt> [virtual]</tt>
 </h3>
 Adds <em>widget</em> to this status bar. <em>widget</em> is reparented if it
 isn't already a child of the TQStatusBar.
-<p> <em>widget</em> is permanently visible if <em>permanent</em> is TRUE and may
-be obscured by temporary messages if <em>permanent</em> is FALSE. The
-default is FALSE.
-<p> If <em>permanent</em> is TRUE, <em>widget</em> is located at the far right of
-the status bar. If <em>permanent</em> is FALSE (the default), <em>widget</em>
+<p> <em>widget</em> is permanently visible if <em>permanent</em> is true and may
+be obscured by temporary messages if <em>permanent</em> is false. The
+default is false.
+<p> If <em>permanent</em> is true, <em>widget</em> is located at the far right of
+the status bar. If <em>permanent</em> is false (the default), <em>widget</em>
 is located just to the left of the first permanent widget.
 <p> <em>stretch</em> is used to compute a suitable size for <em>widget</em> as the
 status bar grows and shrinks. The default of 0 uses a minimum of
@@ -153,7 +153,7 @@ Ensures that the right widgets are visible. Used by <a href="#message">message</
 <a href="#clear">clear</a>().
 
 <h3 class=fn>bool <a name="isSizeGripEnabled"></a>TQStatusBar::isSizeGripEnabled () const
-</h3><p>Returns TRUE if the <a href="ntqsizegrip.html">TQSizeGrip</a> in the bottom right of the status bar is enabled; otherwise returns FALSE.
+</h3><p>Returns true if the <a href="ntqsizegrip.html">TQSizeGrip</a> in the bottom right of the status bar is enabled; otherwise returns false.
 See the <a href="ntqstatusbar.html#sizeGripEnabled-prop">"sizeGripEnabled"</a> property for details.
 <h3 class=fn>void <a name="message"></a>TQStatusBar::message ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;message )<tt> [slot]</tt>
 </h3>

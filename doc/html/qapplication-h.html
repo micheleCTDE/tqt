@@ -139,18 +139,18 @@ public:
     static void      setColorSpec( int );
 #ifndef TQT_NO_CURSOR
     static TQCursor  *overrideCursor();
-    static void	     setOverrideCursor( const TQCursor &amp;, bool replace=FALSE );
+    static void	     setOverrideCursor( const TQCursor &amp;, bool replace=false );
     static void	     restoreOverrideCursor();
 #endif
     static bool	     hasGlobalMouseTracking();
     static void	     setGlobalMouseTracking( bool enable );
 #ifndef TQT_NO_PALETTE
     static TQPalette  palette( const TQWidget* = 0 );
-    static void	     setPalette( const TQPalette &amp;, bool informWidgets=FALSE,
+    static void	     setPalette( const TQPalette &amp;, bool informWidgets=false,
 				 const char* className = 0 );
 #endif
     static TQFont     font( const TQWidget* = 0 );
-    static void	     setFont( const TQFont &amp;, bool informWidgets=FALSE,
+    static void	     setFont( const TQFont &amp;, bool informWidgets=false,
 			      const char* className = 0 );
     static TQFontMetrics fontMetrics();
 
@@ -171,8 +171,8 @@ public:
     TQWidget	       *focusWidget() const;
     TQWidget	       *activeWindow() const;
 
-    static TQWidget  *widgetAt( int x, int y, bool child=FALSE );
-    static TQWidget  *widgetAt( const TQPoint &amp;, bool child=FALSE );
+    static TQWidget  *widgetAt( int x, int y, bool child=false );
+    static TQWidget  *widgetAt( const TQPoint &amp;, bool child=false );
 
     static TQEventLoop *eventLoop();
 
@@ -226,7 +226,7 @@ public:
     static void      setWinStyleHighlightColor( const TQColor &amp;c ) {
 	TQPalette p( palette() );
 	p.setColor( TQColorGroup::Highlight, c );
-	setPalette( p, TRUE);
+	setPalette( p, true);
     }
     static const TQColor &amp;winStyleHighlightColor() {
 	return palette().active().highlight();
@@ -264,7 +264,7 @@ public:
     static int horizontalAlignment( int align );
 
     static bool	    isEffectEnabled( TQt::UIEffect );
-    static void	    setEffectEnabled( TQt::UIEffect, bool enable = TRUE );
+    static void	    setEffectEnabled( TQt::UIEffect, bool enable = true );
 
 #if defined(TQ_WS_MAC)
     virtual bool     macEventFilter( EventHandlerCallRef, EventRef );
@@ -318,7 +318,7 @@ public:
     void	     wakeUpGuiThread();
 #if defined(TQT_THREAD_SUPPORT)
     void	     lock();
-    void	     unlock(bool wakeUpGui = TRUE);
+    void	     unlock(bool wakeUpGui = true);
     bool	     locked();
     bool             tryLock();
 #endif
@@ -532,10 +532,10 @@ inline TQSize TQApplication::globalStrut()
 }
 
 inline bool TQApplication::sendEvent( TQObject *receiver, TQEvent *event )
-{  if ( event ) event-&gt;spont = FALSE; return tqApp ? tqApp-&gt;notify( receiver, event ) : FALSE; }
+{  if ( event ) event-&gt;spont = false; return tqApp ? tqApp-&gt;notify( receiver, event ) : false; }
 
 inline bool TQApplication::sendSpontaneousEvent( TQObject *receiver, TQEvent *event )
-{ if ( event ) event-&gt;spont = TRUE; return tqApp ? tqApp-&gt;notify( receiver, event ) : FALSE; }
+{ if ( event ) event-&gt;spont = true; return tqApp ? tqApp-&gt;notify( receiver, event ) : false; }
 
 #ifdef TQT_NO_TRANSLATION
 // Simple versions

@@ -212,7 +212,7 @@ bool <a name="f624"></a>ImageItem::hit( const <a href="ntqpoint.html">TQPoint</a
 <a name="x2944"></a>    int ix = p.<a href="ntqpoint.html#x">x</a>()-int(<a href="qcanvasitem.html#x">x</a>());
 <a name="x2945"></a>    int iy = p.<a href="ntqpoint.html#y">y</a>()-int(<a href="qcanvasitem.html#y">y</a>());
 <a name="x2934"></a>    if ( !image.<a href="ntqimage.html#valid">valid</a>( ix , iy ) )
-        return FALSE;
+        return false;
 <a name="x2933"></a>    TQRgb pixel = image.<a href="ntqimage.html#pixel">pixel</a>( ix, iy );
     return tqAlpha( pixel ) != 0;
 }
@@ -344,7 +344,7 @@ void <a name="f622"></a>FigureEditor::clear()
 {
     static TQCanvasPixmapArray logo("qt-trans.xpm");
     <a href="qcanvassprite.html#setSequence">setSequence</a>(&amp;logo);
-    <a href="qcanvasitem.html#setAnimated">setAnimated</a>(TRUE);
+    <a href="qcanvasitem.html#setAnimated">setAnimated</a>(true);
     initPos();
 }
 
@@ -396,7 +396,7 @@ void <a name="f617"></a>BouncyLogo::initSpeed()
             vy = -vy;
 
         for (int bounce=0; bounce&lt;4; bounce++) {
-            <a href="qcanvasitemlist.html">TQCanvasItemList</a> l=collisions(FALSE);
+            <a href="qcanvasitemlist.html">TQCanvasItemList</a> l=collisions(false);
             for (TQCanvasItemList::Iterator it=l.<a href="ntqvaluelist.html#begin">begin</a>(); it!=l.<a href="ntqvaluelist.html#end">end</a>(); ++it) {
                 <a href="qcanvasitem.html">TQCanvasItem</a> *hit = *it;
 <a name="x2917"></a><a name="x2914"></a>                if ( hit-&gt;<a href="qcanvasitem.html#rtti">rtti</a>()==logo_rtti &amp;&amp; hit-&gt;<a href="qcanvasitem.html#collidesWith">collidesWith</a>(this) ) {
@@ -487,14 +487,14 @@ static TQImage *logoimg;
 
     options = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( menu );
     dbf_id = options-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("Double buffer", this, TQ_SLOT(toggleDoubleBuffer()));
-<a name="x2939"></a>    options-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>(dbf_id, TRUE);
+<a name="x2939"></a>    options-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>(dbf_id, true);
     menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Options",options);
 
     menu-&gt;<a href="ntqmenudata.html#insertSeparator">insertSeparator</a>();
 
     <a href="ntqpopupmenu.html">TQPopupMenu</a>* help = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( menu );
     help-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;About", this, TQ_SLOT(help()), Key_F1);
-    help-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>(dbf_id, TRUE);
+    help-&gt;<a href="ntqmenudata.html#setItemChecked">setItemChecked</a>(dbf_id, true);
     menu-&gt;<a href="ntqmenudata.html#insertItem">insertItem</a>("&amp;Help",help);
 
     <a href="ntqmainwindow.html#statusBar">statusBar</a>();
@@ -564,7 +564,7 @@ void <a name="f629"></a>Main::help()
                 "&lt;li&gt; Press ALT-L for some lines."
                 "&lt;li&gt; Drag the objects around."
                 "&lt;li&gt; Read the code!"
-            "&lt;/ul&gt;", TQMessageBox::Information, 1, 0, 0, this, 0, FALSE );
+            "&lt;/ul&gt;", TQMessageBox::Information, 1, 0, 0, this, 0, false );
     about-&gt;setButtonText( 1, "Dismiss" );
     about-&gt;show();
 }
@@ -659,7 +659,7 @@ void <a name="f643"></a>Main::print()
     if ( !printer ) printer = new <a href="ntqprinter.html">TQPrinter</a>;
     if ( printer-&gt;setup(this) ) {
         <a href="ntqpainter.html">TQPainter</a> pp(printer);
-<a name="x2908"></a>        canvas.<a href="ntqcanvas.html#drawArea">drawArea</a>(TQRect(0,0,canvas.<a href="ntqcanvas.html#width">width</a>(),canvas.<a href="ntqcanvas.html#height">height</a>()),&amp;pp,FALSE);
+<a name="x2908"></a>        canvas.<a href="ntqcanvas.html#drawArea">drawArea</a>(TQRect(0,0,canvas.<a href="ntqcanvas.html#width">width</a>(),canvas.<a href="ntqcanvas.html#height">height</a>()),&amp;pp,false);
     }
 }
 
@@ -826,7 +826,7 @@ void <a name="f653"></a>Main::addMesh()
 
 #ifndef TQT_NO_PROGRESSDIALOG
     <a href="ntqprogressdialog.html">TQProgressDialog</a> progress( "Creating mesh...", "Abort", rows,
-                              this, "progress", TRUE );
+                              this, "progress", true );
 #endif
 
     <a href="ntqmemarray.html">TQMemArray</a>&lt;NodeItem*&gt; lastRow(cols);

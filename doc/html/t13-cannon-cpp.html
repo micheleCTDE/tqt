@@ -60,7 +60,7 @@ body { background: #ffffff; color: black; }
     shoot_ang = 0;
     shoot_f = 0;
     target = TQPoint( 0, 0 );
-    gameEnded = FALSE;
+    gameEnded = false;
     <a href="ntqwidget.html#setPalette">setPalette</a>( TQPalette( TQColor( 250, 250, 200) ) );
     newTarget();
 }
@@ -75,7 +75,7 @@ void <a name="f95"></a>CannonField::setAngle( int degrees )
     if ( ang == degrees )
         return;
     ang = degrees;
-    <a href="ntqwidget.html#repaint">repaint</a>( cannonRect(), FALSE );
+    <a href="ntqwidget.html#repaint">repaint</a>( cannonRect(), false );
     emit angleChanged( ang );
 }
 
@@ -99,15 +99,15 @@ void <a name="f97"></a>CannonField::shoot()
     shoot_ang = ang;
     shoot_f = f;
     autoShootTimer-&gt;<a href="ntqtimer.html#start">start</a>( 50 );
-    emit canShoot( FALSE );
+    emit canShoot( false );
 }
 
 
 void  <a name="f98"></a>CannonField::newTarget()
 {
-    static bool first_time = TRUE;
+    static bool first_time = true;
     if ( first_time ) {
-        first_time = FALSE;
+        first_time = false;
         <a href="qtime.html">TQTime</a> midnight( 0, 0, 0 );
         srand( midnight.<a href="qtime.html#secsTo">secsTo</a>(TQTime::<a href="qtime.html#currentTime">currentTime</a>()) );
     }
@@ -123,7 +123,7 @@ void <a name="f99"></a>CannonField::setGameOver()
         return;
     if ( isShooting() )
         autoShootTimer-&gt;<a href="ntqtimer.html#stop">stop</a>();
-    gameEnded = TRUE;
+    gameEnded = true;
     <a href="ntqwidget.html#repaint">repaint</a>();
 }
 
@@ -131,9 +131,9 @@ void <a name="f100"></a>CannonField::restartGame()
 {
     if ( isShooting() )
         autoShootTimer-&gt;<a href="ntqtimer.html#stop">stop</a>();
-    gameEnded = FALSE;
+    gameEnded = false;
     <a href="ntqwidget.html#repaint">repaint</a>();
-    emit canShoot( TRUE );
+    emit canShoot( true );
 }
 
 void <a name="f101"></a>CannonField::moveShot()
@@ -146,11 +146,11 @@ void <a name="f101"></a>CannonField::moveShot()
     if ( shotR.<a href="ntqrect.html#intersects">intersects</a>( targetRect() ) ) {
         autoShootTimer-&gt;<a href="ntqtimer.html#stop">stop</a>();
         emit hit();
-        emit canShoot( TRUE );
+        emit canShoot( true );
     } else if ( shotR.<a href="ntqrect.html#x">x</a>() &gt; width() || shotR.<a href="ntqrect.html#y">y</a>() &gt; height() ) {
         autoShootTimer-&gt;<a href="ntqtimer.html#stop">stop</a>();
         emit missed();
-        emit canShoot( TRUE );
+        emit canShoot( true );
     } else {
         r = r.<a href="ntqrect.html#unite">unite</a>( TQRegion( shotR ) );
     }

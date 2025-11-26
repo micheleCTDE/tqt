@@ -72,7 +72,7 @@ int main( int argc, char **argv )
 <a name="x2798"></a>    header-&gt;<a href="ntqheader.html#setLabel">setLabel</a>( 0, TQObject::tr( "Tiny" ), 40 );
     header-&gt;<a href="ntqheader.html#setLabel">setLabel</a>( 1, TQObject::tr( "Checkboxes" ) );
     header-&gt;<a href="ntqheader.html#setLabel">setLabel</a>( 5, TQObject::tr( "Combos" ) );
-<a name="x2802"></a>    table.<a href="ntqtable.html#setColumnMovingEnabled">setColumnMovingEnabled</a>(TRUE);
+<a name="x2802"></a>    table.<a href="ntqtable.html#setColumnMovingEnabled">setColumnMovingEnabled</a>(true);
 
     <a href="ntqimage.html">TQImage</a> img( qtlogo_xpm );
 <a name="x2801"></a><a name="x2799"></a>    <a href="ntqpixmap.html">TQPixmap</a> pix = img.<a href="ntqimage.html#scaleHeight">scaleHeight</a>( table.<a href="ntqtable.html#rowHeight">rowHeight</a>(3) );
@@ -83,7 +83,7 @@ int main( int argc, char **argv )
     comboEntries &lt;&lt; "one" &lt;&lt; "two" &lt;&lt; "three" &lt;&lt; "four";
 
     for ( int i = 0; i &lt; numRows; ++i ){
-        <a href="qcombotableitem.html">TQComboTableItem</a> * item = new <a href="qcombotableitem.html">TQComboTableItem</a>( &amp;table, comboEntries, FALSE );
+        <a href="qcombotableitem.html">TQComboTableItem</a> * item = new <a href="qcombotableitem.html">TQComboTableItem</a>( &amp;table, comboEntries, false );
 <a name="x2797"></a>        item-&gt;<a href="qcombotableitem.html#setCurrentItem">setCurrentItem</a>( i % 4 );
 <a name="x2803"></a>        table.<a href="ntqtable.html#setItem">setItem</a>( i, 5, item );
     }

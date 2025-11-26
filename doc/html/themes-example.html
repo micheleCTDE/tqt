@@ -1006,13 +1006,13 @@ enum { PointUp, PointDown, PointLeft, PointRight };
                      TQBrush(op.<a href="ntqpalette.html#disabled">disabled</a>().background(), background)
                      );
 
-<a name="x187"></a>   app-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>(TQPalette(active, disabled, active), TRUE );
+<a name="x187"></a>   app-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>(TQPalette(active, disabled, active), true );
 
 }
 
 <a name="x263"></a>void NorwegianWoodStyle::<a href="ntqstyle.html#unPolish">unPolish</a>( <a href="ntqapplication.html">TQApplication</a> *app)
 {
-    app-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>(oldPalette, TRUE);
+    app-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>(oldPalette, true);
 }
 
 /*!
@@ -1029,7 +1029,7 @@ void NorwegianWoodStyle::<a href="ntqstyle.html#polish">polish</a>( <a href="ntq
 <a name="x211"></a>        if ( w-&gt;<a href="ntqobject.html#inherits">inherits</a>("TQPushButton")
              || w-&gt;<a href="ntqobject.html#inherits">inherits</a>("TQToolButton")
              || w-&gt;<a href="ntqobject.html#inherits">inherits</a>("TQComboBox") ) {
-<a name="x255"></a>            w-&gt;<a href="ntqwidget.html#setAutoMask">setAutoMask</a>( TRUE );
+<a name="x255"></a>            w-&gt;<a href="ntqwidget.html#setAutoMask">setAutoMask</a>( true );
             return;
         }
 <a name="x250"></a>        if ( w-&gt;<a href="ntqwidget.html#backgroundPixmap">backgroundPixmap</a>() )
@@ -1046,7 +1046,7 @@ void NorwegianWoodStyle::<a href="ntqstyle.html#unPolish">unPolish</a>( <a href=
         if ( w-&gt;<a href="ntqobject.html#inherits">inherits</a>("TQPushButton")
              || w-&gt;<a href="ntqobject.html#inherits">inherits</a>("TQToolButton")
              || w-&gt;<a href="ntqobject.html#inherits">inherits</a>("TQComboBox") ) {
-            w-&gt;<a href="ntqwidget.html#setAutoMask">setAutoMask</a>( FALSE );
+            w-&gt;<a href="ntqwidget.html#setAutoMask">setAutoMask</a>( false );
             return;
         }
         if ( w-&gt;<a href="ntqwidget.html#backgroundPixmap">backgroundPixmap</a>() )
@@ -1099,7 +1099,7 @@ void NorwegianWoodStyle::<a href="ntqstyle.html#unPolish">unPolish</a>( <a href=
 <a name="x200"></a>                p-&gt;<a href="ntqpainter.html#fillRect">fillRect</a>( r, (flags &amp; Style_Sunken ? TQBrush( cg.<a href="qcolorgroup.html#light">light</a>(), *sunkenLight) : cg.<a href="qcolorgroup.html#brush">brush</a>( TQColorGroup::Dark ) ) );
             }
             p-&gt;<a href="ntqpainter.html#setClipRegion">setClipRegion</a>( internR );
-<a name="x221"></a>            p-&gt;<a href="ntqpainter.html#setClipping">setClipping</a>( FALSE );
+<a name="x221"></a>            p-&gt;<a href="ntqpainter.html#setClipping">setClipping</a>( false );
 <a name="x222"></a><a name="x199"></a>            p-&gt;<a href="ntqpainter.html#setPen">setPen</a>( cg.<a href="qcolorgroup.html#foreground">foreground</a>() );
             drawroundrect( p, x, y, w, h, d );
             p-&gt;<a href="ntqpainter.html#setPen">setPen</a>( oldPen );
@@ -1295,7 +1295,7 @@ void NorwegianWoodStyle::<a href="ntqstyle.html#unPolish">unPolish</a>( <a href=
             if ( cmb-&gt;<a href="ntqcombobox.html#editable">editable</a>() ) {
                 <a href="ntqrect.html">TQRect</a> r( <a href="ntqstyle.html#querySubControlMetrics">querySubControlMetrics</a>(CC_ComboBox, widget,
                                                 SC_ComboBoxEditField, opt) );
-                <a href="ntqpainter.html#qDrawShadePanel">qDrawShadePanel</a>( p, r, cg, TRUE, 1,
+                <a href="ntqpainter.html#qDrawShadePanel">qDrawShadePanel</a>( p, r, cg, true, 1,
                                  &amp;cg.<a href="qcolorgroup.html#brush">brush</a>(TQColorGroup::Button) );
             }
 
@@ -1617,9 +1617,9 @@ public:
 private:
     void drawMetalFrame(  <a href="ntqpainter.html">TQPainter</a> *p, int x, int y, int w, int h ) const;
     void drawMetalGradient( <a href="ntqpainter.html">TQPainter</a> *p, int x, int y, int w, int h,
-                          bool sunken, bool horz, bool flat=FALSE ) const;
+                          bool sunken, bool horz, bool flat=false ) const;
     void drawMetalButton( <a href="ntqpainter.html">TQPainter</a> *p, int x, int y, int w, int h,
-                          bool sunken, bool horz, bool flat=FALSE ) const;
+                          bool sunken, bool horz, bool flat=false ) const;
     <a href="ntqpalette.html">TQPalette</a> oldPalette;
 };
 
@@ -1682,10 +1682,10 @@ private:
     // pixmaps here and apply to it all widgets
 
 <a name="x264"></a>    <a href="ntqfont.html">TQFont</a> f("times", app-&gt;<a href="ntqapplication.html#font">font</a>().pointSize() );
-<a name="x280"></a>    f.<a href="ntqfont.html#setBold">setBold</a>( TRUE );
-<a name="x281"></a>    f.<a href="ntqfont.html#setItalic">setItalic</a>( TRUE );
-<a name="x266"></a>    app-&gt;<a href="ntqapplication.html#setFont">setFont</a>( f, TRUE, "TQMenuBar");
-    app-&gt;<a href="ntqapplication.html#setFont">setFont</a>( f, TRUE, "TQPopupMenu");
+<a name="x280"></a>    f.<a href="ntqfont.html#setBold">setBold</a>( true );
+<a name="x281"></a>    f.<a href="ntqfont.html#setItalic">setItalic</a>( true );
+<a name="x266"></a>    app-&gt;<a href="ntqapplication.html#setFont">setFont</a>( f, true, "TQMenuBar");
+    app-&gt;<a href="ntqapplication.html#setFont">setFont</a>( f, true, "TQPopupMenu");
 
 
 
@@ -1728,7 +1728,7 @@ private:
                      );
 
     <a href="ntqpalette.html">TQPalette</a> newPalette( active, disabled, active );
-<a name="x267"></a>    app-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>( newPalette, TRUE );
+<a name="x267"></a>    app-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>( newPalette, true );
 }
 
 /*!
@@ -1736,8 +1736,8 @@ private:
  */
 <a name="x315"></a>void MetalStyle::<a href="ntqstyle.html#unPolish">unPolish</a>( <a href="ntqapplication.html">TQApplication</a> *app)
 {
-    app-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>(oldPalette, TRUE);
-    app-&gt;<a href="ntqapplication.html#setFont">setFont</a>( app-&gt;<a href="ntqapplication.html#font">font</a>(), TRUE );
+    app-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>(oldPalette, true);
+    app-&gt;<a href="ntqapplication.html#setFont">setFont</a>( app-&gt;<a href="ntqapplication.html#font">font</a>(), true );
 }
 
 /*!
@@ -1794,7 +1794,7 @@ void MetalStyle::<a href="ntqstyle.html#unPolish">unPolish</a>( <a href="ntqwidg
     case PE_ButtonCommand:
 <a name="x303"></a><a name="x302"></a><a name="x301"></a><a name="x298"></a>            drawMetalButton( p, r.<a href="ntqrect.html#x">x</a>(), r.<a href="ntqrect.html#y">y</a>(), r.<a href="ntqrect.html#width">width</a>(), r.<a href="ntqrect.html#height">height</a>(),
                              (flags &amp; (Style_Sunken|Style_On|Style_Down)),
-                             TRUE, !(flags &amp; Style_Raised) );
+                             true, !(flags &amp; Style_Raised) );
             break;
     case PE_PanelMenuBar:
         drawMetalFrame( p, r.<a href="ntqrect.html#x">x</a>(), r.<a href="ntqrect.html#y">y</a>(), r.<a href="ntqrect.html#width">width</a>(), r.<a href="ntqrect.html#height">height</a>() );
@@ -1814,7 +1814,7 @@ void MetalStyle::<a href="ntqstyle.html#unPolish">unPolish</a>( <a href="ntqwidg
 
 
     case PE_ScrollBarSlider:
-        drawMetalButton( p, r.<a href="ntqrect.html#x">x</a>(), r.<a href="ntqrect.html#y">y</a>(), r.<a href="ntqrect.html#width">width</a>(), r.<a href="ntqrect.html#height">height</a>(), FALSE,
+        drawMetalButton( p, r.<a href="ntqrect.html#x">x</a>(), r.<a href="ntqrect.html#y">y</a>(), r.<a href="ntqrect.html#width">width</a>(), r.<a href="ntqrect.html#height">height</a>(), false,
                          flags &amp; Style_Horizontal );
         break;
     default:
@@ -1947,7 +1947,7 @@ void MetalStyle::<a href="ntqstyle.html#unPolish">unPolish</a>( <a href="ntqwidg
                                                    SC_SliderGroove, subActive, opt );
 <a name="x299"></a>            if ( (sub &amp; SC_SliderHandle) &amp;&amp; handle.<a href="ntqrect.html#isValid">isValid</a>() )
                 drawMetalButton( p, handle.<a href="ntqrect.html#x">x</a>(), handle.<a href="ntqrect.html#y">y</a>(), handle.<a href="ntqrect.html#width">width</a>(),
-                                 handle.<a href="ntqrect.html#height">height</a>(), FALSE,
+                                 handle.<a href="ntqrect.html#height">height</a>(), false,
 <a name="x304"></a>                                 slider-&gt;<a href="ntqslider.html#orientation">orientation</a>() == TQSlider::Horizontal);
             break;
         }
@@ -1956,11 +1956,11 @@ void MetalStyle::<a href="ntqstyle.html#unPolish">unPolish</a>( <a href="ntqwidg
             // not exactly correct...
             const <a href="ntqcombobox.html">TQComboBox</a> *cmb = ( const <a href="ntqcombobox.html">TQComboBox</a>* ) widget;
 
-            <a href="ntqpainter.html#qDrawWinPanel">qDrawWinPanel</a>( p, r.<a href="ntqrect.html#x">x</a>(), r.<a href="ntqrect.html#y">y</a>(), r.<a href="ntqrect.html#width">width</a>(), r.<a href="ntqrect.html#height">height</a>(), cg, TRUE,
+            <a href="ntqpainter.html#qDrawWinPanel">qDrawWinPanel</a>( p, r.<a href="ntqrect.html#x">x</a>(), r.<a href="ntqrect.html#y">y</a>(), r.<a href="ntqrect.html#width">width</a>(), r.<a href="ntqrect.html#height">height</a>(), cg, true,
                            cmb-&gt;<a href="ntqwidget.html#isEnabled">isEnabled</a>() ? &amp;cg.<a href="qcolorgroup.html#brush">brush</a>( TQColorGroup::Base ) :
                                               &amp;cg.<a href="qcolorgroup.html#brush">brush</a>( TQColorGroup::Background ) );
             drawMetalButton( p, r.<a href="ntqrect.html#x">x</a>() + r.<a href="ntqrect.html#width">width</a>() - 2 - 16, r.<a href="ntqrect.html#y">y</a>() + 2, 16, r.<a href="ntqrect.html#height">height</a>() - 4,
-                             how &amp; Style_Sunken, TRUE );
+                             how &amp; Style_Sunken, true );
             <a href="ntqstyle.html#drawPrimitive">drawPrimitive</a>( PE_ArrowDown, p,
                            TQRect( r.<a href="ntqrect.html#x">x</a>() + r.<a href="ntqrect.html#width">width</a>() - 2 - 16 + 2,
                                   r.<a href="ntqrect.html#y">y</a>() + 2 + 2, 16 - 4, r.<a href="ntqrect.html#height">height</a>() - 4 -4 ),
@@ -1978,8 +1978,8 @@ void MetalStyle::<a href="ntqstyle.html#unPolish">unPolish</a>( <a href="ntqwidg
 
 
 /*!
-  Draw a metallic button, sunken if \a sunken is TRUE, horizontal if
-  /a horz is TRUE.
+  Draw a metallic button, sunken if \a sunken is true, horizontal if
+  /a horz is true.
 */
 
 void <a name="f228"></a>MetalStyle::drawMetalButton( <a href="ntqpainter.html">TQPainter</a> *p, int x, int y, int w, int h,
@@ -2217,12 +2217,12 @@ private:
     <a href="ntqmainwindow.html#setCentralWidget">setCentralWidget</a>( tabwidget );
 
     <a href="ntqpopupmenu.html">TQPopupMenu</a> *style = new <a href="ntqpopupmenu.html">TQPopupMenu</a>( this );
-<a name="x333"></a>    style-&gt;<a href="ntqpopupmenu.html#setCheckable">setCheckable</a>( TRUE );
+<a name="x333"></a>    style-&gt;<a href="ntqpopupmenu.html#setCheckable">setCheckable</a>( true );
     <a href="ntqmainwindow.html#menuBar">menuBar</a>()-&gt;insertItem( "&amp;Style" , style );
 
-    style-&gt;<a href="ntqpopupmenu.html#setCheckable">setCheckable</a>( TRUE );
+    style-&gt;<a href="ntqpopupmenu.html#setCheckable">setCheckable</a>( true );
     <a href="qactiongroup.html">TQActionGroup</a> *ag = new <a href="qactiongroup.html">TQActionGroup</a>( this, 0 );
-<a name="x320"></a>    ag-&gt;<a href="qactiongroup.html#setExclusive">setExclusive</a>( TRUE );
+<a name="x320"></a>    ag-&gt;<a href="qactiongroup.html#setExclusive">setExclusive</a>( true );
     <a href="ntqsignalmapper.html">TQSignalMapper</a> *styleMapper = new <a href="ntqsignalmapper.html">TQSignalMapper</a>( this );
 <a name="x335"></a>    <a href="ntqobject.html#connect">connect</a>( styleMapper, TQ_SIGNAL( <a href="ntqsignalmapper.html#mapped">mapped</a>( const <a href="ntqstring.html">TQString</a>&amp; ) ), this, TQ_SLOT( makeStyle( const <a href="ntqstring.html">TQString</a>&amp; ) ) );
 <a name="x342"></a>    <a href="ntqstringlist.html">TQStringList</a> list = TQStyleFactory::<a href="ntqstylefactory.html#keys">keys</a>();
@@ -2231,7 +2231,7 @@ private:
 <a name="x346"></a><a name="x344"></a>    list.<a href="ntqvaluelist.html#insert">insert</a>(list.<a href="ntqvaluelist.html#begin">begin</a>(), "Norwegian Wood");
     list.<a href="ntqvaluelist.html#insert">insert</a>(list.<a href="ntqvaluelist.html#begin">begin</a>(), "Metal");
 #endif
-    <a href="ntqdict.html">TQDict</a>&lt;int&gt; stylesDict( 17, FALSE );
+    <a href="ntqdict.html">TQDict</a>&lt;int&gt; stylesDict( 17, false );
 <a name="x345"></a>    for ( TQStringList::Iterator it = list.<a href="ntqvaluelist.html#begin">begin</a>(); it != list.<a href="ntqvaluelist.html#end">end</a>(); ++it ) {
         <a href="ntqstring.html">TQString</a> styleStr = *it;
         <a href="ntqstring.html">TQString</a> styleAccel = styleStr;
@@ -2280,10 +2280,10 @@ void <a name="f232"></a>Themes::makeStyle(const <a href="ntqstring.html">TQStrin
         tqApp-&gt;<a href="ntqapplication.html#setStyle">setStyle</a>(style);
         if(style == "Platinum") {
             <a href="ntqpalette.html">TQPalette</a> p( TQColor( 239, 239, 239 ) );
-<a name="x324"></a>            tqApp-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>( p, TRUE );
-<a name="x323"></a>            tqApp-&gt;<a href="ntqapplication.html#setFont">setFont</a>( appFont, TRUE );
+<a name="x324"></a>            tqApp-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>( p, true );
+<a name="x323"></a>            tqApp-&gt;<a href="ntqapplication.html#setFont">setFont</a>( appFont, true );
         } else if(style == "Windows") {
-            tqApp-&gt;<a href="ntqapplication.html#setFont">setFont</a>( appFont, TRUE );
+            tqApp-&gt;<a href="ntqapplication.html#setFont">setFont</a>( appFont, true );
         } else if(style == "CDE") {
             <a href="ntqpalette.html">TQPalette</a> p( TQColor( 75, 123, 130 ) );
 <a name="x332"></a>            p.<a href="ntqpalette.html#setColor">setColor</a>( TQPalette::Active, TQColorGroup::Base, TQColor( 55, 77, 78 ) );
@@ -2304,12 +2304,12 @@ void <a name="f232"></a>Themes::makeStyle(const <a href="ntqstring.html">TQStrin
             p.<a href="ntqpalette.html#setColor">setColor</a>( TQPalette::Disabled, TQColorGroup::Foreground, TQt::lightGray );
             p.<a href="ntqpalette.html#setColor">setColor</a>( TQPalette::Disabled, TQColorGroup::Text, TQt::lightGray );
             p.<a href="ntqpalette.html#setColor">setColor</a>( TQPalette::Disabled, TQColorGroup::ButtonText, TQt::lightGray );
-            tqApp-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>( p, TRUE );
-            tqApp-&gt;<a href="ntqapplication.html#setFont">setFont</a>( TQFont( "times", appFont.pointSize() ), TRUE );
+            tqApp-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>( p, true );
+            tqApp-&gt;<a href="ntqapplication.html#setFont">setFont</a>( TQFont( "times", appFont.pointSize() ), true );
         } else if(style == "Motif" || style == "MotifPlus") {
             <a href="ntqpalette.html">TQPalette</a> p( TQColor( 192, 192, 192 ) );
-            tqApp-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>( p, TRUE );
-            tqApp-&gt;<a href="ntqapplication.html#setFont">setFont</a>( appFont, TRUE );
+            tqApp-&gt;<a href="ntqapplication.html#setPalette">setPalette</a>( p, true );
+            tqApp-&gt;<a href="ntqapplication.html#setFont">setFont</a>( appFont, true );
         }
     }
 }

@@ -110,7 +110,7 @@ composition up to that point (which may be an empty string).
 <h3 class=fn><a name="TQIMEvent"></a>TQIMEvent::TQIMEvent ( <a href="ntqevent.html#Type-enum">Type</a>&nbsp;type, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;text, int&nbsp;cursorPosition )
 </h3>
 
-<p> Constructs a new TQIMEvent with the accept flag set to FALSE. <em>type</em> can be one of TQEvent::IMStartEvent, TQEvent::IMComposeEvent
+<p> Constructs a new TQIMEvent with the accept flag set to false. <em>type</em> can be one of TQEvent::IMStartEvent, TQEvent::IMComposeEvent
 or TQEvent::IMEndEvent. <em>text</em> contains the current compostion
 string and <em>cursorPosition</em> the current position of the cursor
 inside <em>text</em>.
@@ -142,8 +142,8 @@ does not want the input method event.
 <h3 class=fn>bool <a name="isAccepted"></a>TQIMEvent::isAccepted () const
 </h3>
 
-<p> Returns TRUE if the receiver of the event processed the event;
-otherwise returns FALSE.
+<p> Returns true if the receiver of the event processed the event;
+otherwise returns false.
 
 <h3 class=fn>int <a name="selectionLength"></a>TQIMEvent::selectionLength () const
 </h3>

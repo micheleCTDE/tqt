@@ -74,7 +74,7 @@ void <a name="f75"></a>CannonField::setAngle( int degrees )
     if ( ang == degrees )
         return;
     ang = degrees;
-    <a href="ntqwidget.html#repaint">repaint</a>( cannonRect(), FALSE );
+    <a href="ntqwidget.html#repaint">repaint</a>( cannonRect(), false );
     emit angleChanged( ang );
 }
 
@@ -103,9 +103,9 @@ void <a name="f77"></a>CannonField::shoot()
 
 void  <a name="f78"></a>CannonField::newTarget()
 {
-    static bool first_time = TRUE;
+    static bool first_time = true;
     if ( first_time ) {
-        first_time = FALSE;
+        first_time = false;
         <a href="qtime.html">TQTime</a> midnight( 0, 0, 0 );
         srand( midnight.<a href="qtime.html#secsTo">secsTo</a>(TQTime::<a href="qtime.html#currentTime">currentTime</a>()) );
     }

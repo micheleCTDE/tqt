@@ -61,14 +61,14 @@ it is currently able to provide.
 <hr><h2>Member Function Documentation</h2>
 <h3 class=fn>void <a name="enableRewind"></a>TQDataSource::enableRewind ( bool&nbsp;on )<tt> [virtual]</tt>
 </h3>
-If this function is called with <em>on</em> set to TRUE, and <a href="#rewindable">rewindable</a>()
-is TRUE, then the data source must take measures to allow the <a href="#rewind">rewind</a>()
-function to subsequently operate as described.  If rewindable() is FALSE,
+If this function is called with <em>on</em> set to true, and <a href="#rewindable">rewindable</a>()
+is true, then the data source must take measures to allow the <a href="#rewind">rewind</a>()
+function to subsequently operate as described.  If rewindable() is false,
 the function should call <a href="#enableRewind">TQDataSource::enableRewind</a>(), which aborts with
 a <a href="ntqapplication.html#qFatal">tqFatal</a>() error.
 <p> For example, a network connection may choose to use a disk cache
 of input only if rewinding is enabled before the first buffer-full of
-data is discarded, returning FALSE in rewindable() if that first buffer
+data is discarded, returning false in rewindable() if that first buffer
 is discarded.
 
 <p>Reimplemented in <a href="qiodevicesource.html#enableRewind">TQIODeviceSource</a>.
@@ -88,13 +88,13 @@ able to provide any more data (until after a <a href="#rewind">rewind</a>()), it
 <h3 class=fn>void <a name="rewind"></a>TQDataSource::rewind ()<tt> [virtual]</tt>
 </h3>
 This function rewinds the data source.  This may only be called if
-<a href="#enableRewind">enableRewind</a>(TRUE) has been previously called.
+<a href="#enableRewind">enableRewind</a>(true) has been previously called.
 
 <p>Reimplemented in <a href="qiodevicesource.html#rewind">TQIODeviceSource</a>.
 <h3 class=fn>bool <a name="rewindable"></a>TQDataSource::rewindable () const<tt> [virtual]</tt>
 </h3>
-This function should return TRUE if the data source can be rewound.
-<p> The default returns FALSE.
+This function should return true if the data source can be rewound.
+<p> The default returns false.
 
 <p>Reimplemented in <a href="qiodevicesource.html#rewindable">TQIODeviceSource</a>.
 <h3 class=fn>void <a name="sendTo"></a>TQDataSource::sendTo ( <a href="qdatasink.html">TQDataSink</a>&nbsp;*, int&nbsp;count )<tt> [pure virtual]</tt>

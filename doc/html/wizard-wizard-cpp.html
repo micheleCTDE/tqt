@@ -54,7 +54,7 @@ body { background: #ffffff; color: black; }
 #include &lt;<a href="qapplication-h.html">ntqapplication.h</a>&gt;
 
 <a name="f3"></a>Wizard::Wizard( <a href="ntqwidget.html">TQWidget</a> *parent, const char *name )
-    : <a href="ntqwizard.html">TQWizard</a>( parent, name, TRUE )
+    : <a href="ntqwizard.html">TQWizard</a>( parent, name, true )
 {
     setupPage1();
     setupPage2();
@@ -92,8 +92,8 @@ void <a name="f4"></a>Wizard::setupPage1()
 
     <a href="ntqwizard.html#addPage">addPage</a>( page1, "Personal Key" );
 
-    <a href="ntqwizard.html#setNextEnabled">setNextEnabled</a>( page1, FALSE );
-    <a href="ntqwizard.html#setHelpEnabled">setHelpEnabled</a>( page1, FALSE );
+    <a href="ntqwizard.html#setNextEnabled">setNextEnabled</a>( page1, false );
+    <a href="ntqwizard.html#setHelpEnabled">setHelpEnabled</a>( page1, false );
 }
 
 void <a name="f5"></a>Wizard::setupPage2()
@@ -152,7 +152,7 @@ void <a name="f5"></a>Wizard::setupPage2()
 
     <a href="ntqwizard.html#addPage">addPage</a>( page2, "Personal Data" );
 
-    <a href="ntqwizard.html#setHelpEnabled">setHelpEnabled</a>( page2, FALSE );
+    <a href="ntqwizard.html#setHelpEnabled">setHelpEnabled</a>( page2, false );
 }
 
 void <a name="f6"></a>Wizard::setupPage3()
@@ -211,8 +211,8 @@ void <a name="f6"></a>Wizard::setupPage3()
 
     <a href="ntqwizard.html#addPage">addPage</a>( page3, "Finish" );
 
-    <a href="ntqwizard.html#setFinishEnabled">setFinishEnabled</a>( page3, TRUE );
-    <a href="ntqwizard.html#setHelpEnabled">setHelpEnabled</a>( page3, FALSE );
+    <a href="ntqwizard.html#setFinishEnabled">setFinishEnabled</a>( page3, true );
+    <a href="ntqwizard.html#setHelpEnabled">setHelpEnabled</a>( page3, false );
 }
 
 <a name="x15"></a>void Wizard::<a href="ntqwizard.html#showPage">showPage</a>( <a href="ntqwidget.html">TQWidget</a>* page )
@@ -237,7 +237,7 @@ void <a name="f6"></a>Wizard::setupPage3()
         dataChanged( firstName-&gt;<a href="ntqlineedit.html#text">text</a>() );
         firstName-&gt;<a href="ntqwidget.html#setFocus">setFocus</a>();
     } else if ( page == page3 ) {
-        <a href="ntqwizard.html#finishButton">finishButton</a>()-&gt;setEnabled( TRUE );
+        <a href="ntqwizard.html#finishButton">finishButton</a>()-&gt;setEnabled( true );
         <a href="ntqwizard.html#finishButton">finishButton</a>()-&gt;setFocus();
     }
 }
@@ -255,9 +255,9 @@ void <a name="f8"></a>Wizard::dataChanged( const <a href="ntqstring.html">TQStri
     if ( !firstName-&gt;<a href="ntqlineedit.html#text">text</a>().isEmpty() &amp;&amp;
          !lastName-&gt;<a href="ntqlineedit.html#text">text</a>().isEmpty() &amp;&amp;
          !email-&gt;<a href="ntqlineedit.html#text">text</a>().isEmpty() )
-        <a href="ntqwizard.html#nextButton">nextButton</a>()-&gt;setEnabled( TRUE );
+        <a href="ntqwizard.html#nextButton">nextButton</a>()-&gt;setEnabled( true );
     else
-        <a href="ntqwizard.html#nextButton">nextButton</a>()-&gt;setEnabled( FALSE );
+        <a href="ntqwizard.html#nextButton">nextButton</a>()-&gt;setEnabled( false );
 }
 </pre><!-- eof -->
 <p><address><hr><div align=center>

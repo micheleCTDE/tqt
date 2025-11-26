@@ -87,9 +87,9 @@ and <a href="qaxbindable.html#propertyChanged">TQAxBindable::propertyChanged</a>
             if ( !requestPropertyChange( "text" ) )
                 return;
 
-    <a name="x2525"></a>        edit-&gt;<a href="ntqobject.html#blockSignals">blockSignals</a>( TRUE );
+    <a name="x2525"></a>        edit-&gt;<a href="ntqobject.html#blockSignals">blockSignals</a>( true );
     <a name="x2521"></a>        edit-&gt;<a href="ntqlineedit.html#setText">setText</a>( string );
-            edit-&gt;<a href="ntqobject.html#blockSignals">blockSignals</a>( FALSE );
+            edit-&gt;<a href="ntqobject.html#blockSignals">blockSignals</a>( false );
             emit someSignal();
             emit textChanged( string );
 
@@ -104,9 +104,9 @@ and <a href="qaxbindable.html#propertyChanged">TQAxBindable::propertyChanged</a>
         {
             if ( !requestPropertyChange( "value" ) )
                 return;
-            slider-&gt;<a href="ntqobject.html#blockSignals">blockSignals</a>( TRUE );
+            slider-&gt;<a href="ntqobject.html#blockSignals">blockSignals</a>( true );
     <a name="x2526"></a>        slider-&gt;<a href="ntqslider.html#setValue">setValue</a>( i );
-            slider-&gt;<a href="ntqobject.html#blockSignals">blockSignals</a>( FALSE );
+            slider-&gt;<a href="ntqobject.html#blockSignals">blockSignals</a>( false );
             LCD-&gt;<a href="ntqlcdnumber.html#display">display</a>( i );
             emit valueChanged( i );
 

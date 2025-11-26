@@ -120,21 +120,21 @@ void <a name="f529"></a>StructureParser::setListView( <a href="ntqlistview.html"
         element = new <a href="qlistviewitem.html">TQListViewItem</a>( table, qName, namespaceURI );
     }
     stack.push( element );
-<a name="x1966"></a>    element-&gt;<a href="qlistviewitem.html#setOpen">setOpen</a>( TRUE );
+<a name="x1966"></a>    element-&gt;<a href="qlistviewitem.html#setOpen">setOpen</a>( true );
 
 <a name="x1967"></a>    if ( attributes.<a href="qxmlattributes.html#length">length</a>() &gt; 0 ) {
         for ( int i = 0 ; i &lt; attributes.<a href="qxmlattributes.html#length">length</a>(); i++ ) {
 <a name="x1969"></a><a name="x1968"></a>            new <a href="qlistviewitem.html">TQListViewItem</a>( element, attributes.<a href="qxmlattributes.html#qName">qName</a>(i), attributes.<a href="qxmlattributes.html#uri">uri</a>(i) );
         }
     }
-    return TRUE;
+    return true;
 }
 
 <a name="x1970"></a>bool StructureParser::<a href="qxmlcontenthandler.html#endElement">endElement</a>( const <a href="ntqstring.html">TQString</a>&amp;, const <a href="ntqstring.html">TQString</a>&amp;,
                                   const <a href="ntqstring.html">TQString</a>&amp; )
 {
     stack.pop();
-    return TRUE;
+    return true;
 }
 </pre>
 
@@ -179,35 +179,35 @@ int main( int argc, char **argv )
                                                  "table_namespace_prefix" );
     handler-&gt;setListView( namespacePrefix );
 <a name="x1978"></a>    reader.<a href="qxmlsimplereader.html#setFeature">setFeature</a>( "http://xml.org/sax/features/namespace-prefixes",
-                       TRUE );
+                       true );
 <a name="x1975"></a>    source.<a href="qxmlinputsource.html#reset">reset</a>();
     reader.<a href="qxmlsimplereader.html#parse">parse</a>( source );
 
     <a href="ntqlistview.html">TQListView</a> * prefix = new <a href="ntqlistview.html">TQListView</a>( container, "table_prefix");
     handler-&gt;setListView( prefix );
-    reader.<a href="qxmlsimplereader.html#setFeature">setFeature</a>( "http://xml.org/sax/features/namespaces", FALSE );
+    reader.<a href="qxmlsimplereader.html#setFeature">setFeature</a>( "http://xml.org/sax/features/namespaces", false );
     source.<a href="qxmlinputsource.html#reset">reset</a>();
     reader.<a href="qxmlsimplereader.html#parse">parse</a>( source );
 
     // namespace label
     (void) new <a href="ntqlabel.html">TQLabel</a>(
              "Default:\n"
-             "http://xml.org/sax/features/namespaces: TRUE\n"
-             "http://xml.org/sax/features/namespace-prefixes: FALSE\n",
+             "http://xml.org/sax/features/namespaces: true\n"
+             "http://xml.org/sax/features/namespace-prefixes: false\n",
              container );
 
     // namespace prefix label
     (void) new <a href="ntqlabel.html">TQLabel</a>(
              "\n"
-             "http://xml.org/sax/features/namespaces: TRUE\n"
-             "http://xml.org/sax/features/namespace-prefixes: TRUE\n",
+             "http://xml.org/sax/features/namespaces: true\n"
+             "http://xml.org/sax/features/namespace-prefixes: true\n",
              container );
 
     // prefix label
     (void) new <a href="ntqlabel.html">TQLabel</a>(
              "\n"
-             "http://xml.org/sax/features/namespaces: FALSE\n"
-             "http://xml.org/sax/features/namespace-prefixes: TRUE\n",
+             "http://xml.org/sax/features/namespaces: false\n"
+             "http://xml.org/sax/features/namespace-prefixes: true\n",
              container );
 
 

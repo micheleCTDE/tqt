@@ -132,9 +132,9 @@ public:
     void  clear()			{ TQGList::clear(); }
     void  sort()			{ TQGList::sort(); }
     int	  find( const type *d )		{ return TQGList::find((TQPtrCollection::Item)d); }
-    int	  findNext( const type *d )	{ return TQGList::find((TQPtrCollection::Item)d,FALSE); }
+    int	  findNext( const type *d )	{ return TQGList::find((TQPtrCollection::Item)d,false); }
     int	  findRef( const type *d )	{ return TQGList::findRef((TQPtrCollection::Item)d); }
-    int	  findNextRef( const type *d ){ return TQGList::findRef((TQPtrCollection::Item)d,FALSE);}
+    int	  findNextRef( const type *d ){ return TQGList::findRef((TQPtrCollection::Item)d,false);}
     uint  contains( const type *d ) const { return TQGList::contains((TQPtrCollection::Item)d); }
     uint  containsRef( const type *d ) const
 					{ return TQGList::containsRef((TQPtrCollection::Item)d); }

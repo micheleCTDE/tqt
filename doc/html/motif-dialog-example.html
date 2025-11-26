@@ -172,7 +172,7 @@ static void quitCallback( Widget, XtPointer client_data, XtPointer )
 
 void <a name="f561"></a>MainWindow::showMotifDialog()
 {
-    <a href="qmotifdialog.html">TQMotifDialog</a> dialog( this, "custom dialog", TRUE );
+    <a href="qmotifdialog.html">TQMotifDialog</a> dialog( this, "custom dialog", true );
     dialog.<a href="ntqwidget.html#setCaption">setCaption</a>( <a href="ntqobject.html#tr">tr</a>("Custom <a href="motif-extension.html#Motif">Motif</a> Dialog") );
 
 <a name="x2707"></a>    Widget form = XmCreateForm( dialog.<a href="qmotifdialog.html#shell">shell</a>(), "custom motif dialog", NULL, 0 );
@@ -220,7 +220,7 @@ void <a name="f561"></a>MainWindow::showMotifDialog()
 void <a name="f562"></a>MainWindow::showTQtDialog()
 {
     // custom TQt-based dialog using a Motif-based parent
-    CustomDialog customdialog( <a href="qmotifwidget.html#motifWidget">motifWidget</a>(), "custom dialog", TRUE );
+    CustomDialog customdialog( <a href="qmotifwidget.html#motifWidget">motifWidget</a>(), "custom dialog", true );
     customdialog.<a href="ntqdialog.html#exec">exec</a>();
 }
 </pre>

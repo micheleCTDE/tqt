@@ -491,12 +491,12 @@ public:
     // ### remove in TQt 4.0
     bool operator==( const TQValueVector&lt;T&gt;&amp; x )
     {
-	return size()==x.size() ? tqEqual( constBegin(), constEnd(), x.begin()) : FALSE;
+	return size()==x.size() ? tqEqual( constBegin(), constEnd(), x.begin()) : false;
     }
 
     bool operator==( const TQValueVector&lt;T&gt;&amp; x ) const
     {
-	return size()==x.size() ? tqEqual( begin(), end(), x.begin() ) : FALSE;
+	return size()==x.size() ? tqEqual( begin(), end(), x.begin() ) : false;
     }
 
     typedef T ValueType;

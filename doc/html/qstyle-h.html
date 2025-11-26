@@ -94,26 +94,26 @@ class TQStyleOption {
 public:
     enum StyleOptionDefault { Default };
 
-    TQStyleOption(StyleOptionDefault=Default) : def(TRUE) {}
+    TQStyleOption(StyleOptionDefault=Default) : def(true) {}
 
     // Note: we don't use default arguments since that is unnecessary
     // initialization.
     TQStyleOption(int in1) :
-	def(FALSE), i1(in1) {}
+	def(false), i1(in1) {}
     TQStyleOption(int in1, int in2) :
-	def(FALSE), i1(in1), i2(in2) {}
+	def(false), i1(in1), i2(in2) {}
     TQStyleOption(int in1, int in2, int in3, int in4) :
-	def(FALSE), i1(in1), i2(in2), i3(in3), i4(in4) {}
-    TQStyleOption(TQMenuItem* m) : def(FALSE), mi(m) {}
-    TQStyleOption(TQMenuItem* m, int in1) : def(FALSE), mi(m), i1(in1) {}
-    TQStyleOption(TQMenuItem* m, int in1, int in2) : def(FALSE), mi(m), i1(in1), i2(in2) {}
-    TQStyleOption(const TQColor&amp; c) : def(FALSE), cl(&amp;c) {}
-    TQStyleOption(TQTab* t) : def(FALSE), tb(t) {}
-    TQStyleOption(TQListViewItem* i) : def(FALSE), li(i) {}
-    TQStyleOption(TQCheckListItem* i) : def(FALSE), cli(i) {}
-    TQStyleOption(TQt::ArrowType a) : def(FALSE), i1((int)a) {}
-    TQStyleOption(const TQRect&amp; r) : def(FALSE), i1(r.x()), i2(r.y()), i3(r.width()),i4(r.height()){}
-    TQStyleOption(TQWidget *w) : def(FALSE), p1((void*)w) {}
+	def(false), i1(in1), i2(in2), i3(in3), i4(in4) {}
+    TQStyleOption(TQMenuItem* m) : def(false), mi(m) {}
+    TQStyleOption(TQMenuItem* m, int in1) : def(false), mi(m), i1(in1) {}
+    TQStyleOption(TQMenuItem* m, int in1, int in2) : def(false), mi(m), i1(in1), i2(in2) {}
+    TQStyleOption(const TQColor&amp; c) : def(false), cl(&amp;c) {}
+    TQStyleOption(TQTab* t) : def(false), tb(t) {}
+    TQStyleOption(TQListViewItem* i) : def(false), li(i) {}
+    TQStyleOption(TQCheckListItem* i) : def(false), cli(i) {}
+    TQStyleOption(TQt::ArrowType a) : def(false), i1((int)a) {}
+    TQStyleOption(const TQRect&amp; r) : def(false), i1(r.x()), i2(r.y()), i3(r.width()),i4(r.height()){}
+    TQStyleOption(TQWidget *w) : def(false), p1((void*)w) {}
 
     bool isDefault() const { return def; }
 

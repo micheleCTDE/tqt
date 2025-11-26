@@ -352,10 +352,10 @@ int main( int argc, char **argv )
 <a name="x1724"></a>        app.<a href="ntqapplication.html#setFont">setFont</a>( f );
     }
 
-    bool validOptions = FALSE;
+    bool validOptions = false;
 
     if ( argc == 2 ) {
-        validOptions = TRUE;
+        validOptions = true;
         if ( strcmp(argv[1],"-poly") == 0 )
             poly();
         else if ( strcmp(argv[1],"-rotate") == 0 )
@@ -365,16 +365,16 @@ int main( int argc, char **argv )
         else if ( strcmp(argv[1],"-trollwidget") == 0 )
             desktopWidget();
         else
-            validOptions = FALSE;
+            validOptions = false;
     }
     if ( argc == 3 ) {
-        validOptions = TRUE;
+        validOptions = true;
         if ( strcmp(argv[1],"-shadetext") == 0 )
             desktopText( argv[2] );
         else if ( strcmp(argv[1],"-shadewidget") == 0 )
             desktopWidget( argv[2] );
         else
-            validOptions = FALSE;
+            validOptions = false;
     }
     if ( !validOptions ) {
         fprintf( stderr, "Usage:\n\tdesktop -poly"

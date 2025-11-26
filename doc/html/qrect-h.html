@@ -159,10 +159,10 @@ public:
     TQRect&amp;  operator|=(const TQRect &amp;r);
     TQRect&amp;  operator&amp;=(const TQRect &amp;r);
 
-    bool   contains( const TQPoint &amp;p, bool proper=FALSE ) const;
+    bool   contains( const TQPoint &amp;p, bool proper=false ) const;
     bool   contains( int x, int y ) const; // inline methods, _don't_ merge these
     bool   contains( int x, int y, bool proper ) const;
-    bool   contains( const TQRect &amp;r, bool proper=FALSE ) const;
+    bool   contains( const TQRect &amp;r, bool proper=false ) const;
     TQRect  unite( const TQRect &amp;r ) const;
     TQRect  intersect( const TQRect &amp;r ) const;
     bool   intersects( const TQRect &amp;r ) const;

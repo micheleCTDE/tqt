@@ -60,8 +60,8 @@ body { background: #ffffff; color: black; }
     shoot_ang = 0;
     shoot_f = 0;
     target = TQPoint( 0, 0 );
-    gameEnded = FALSE;
-    barrelPressed = FALSE;
+    gameEnded = false;
+    barrelPressed = false;
     <a href="ntqwidget.html#setPalette">setPalette</a>( TQPalette( TQColor( 250, 250, 200) ) );
     newTarget();
 }
@@ -76,7 +76,7 @@ void <a name="f122"></a>CannonField::setAngle( int degrees )
     if ( ang == degrees )
         return;
     ang = degrees;
-    <a href="ntqwidget.html#repaint">repaint</a>( cannonRect(), FALSE );
+    <a href="ntqwidget.html#repaint">repaint</a>( cannonRect(), false );
     emit angleChanged( ang );
 }
 
@@ -100,15 +100,15 @@ void <a name="f124"></a>CannonField::shoot()
     shoot_ang = ang;
     shoot_f = f;
     autoShootTimer-&gt;<a href="ntqtimer.html#start">start</a>( 50 );
-    emit canShoot( FALSE );
+    emit canShoot( false );
 }
 
 
 void  <a name="f125"></a>CannonField::newTarget()
 {
-    static bool first_time = TRUE;
+    static bool first_time = true;
     if ( first_time ) {
-        first_time = FALSE;
+        first_time = false;
         <a href="qtime.html">TQTime</a> midnight( 0, 0, 0 );
         srand( midnight.<a href="qtime.html#secsTo">secsTo</a>(TQTime::<a href="qtime.html#currentTime">currentTime</a>()) );
     }
@@ -124,7 +124,7 @@ void <a name="f126"></a>CannonField::setGameOver()
         return;
     if ( isShooting() )
         autoShootTimer-&gt;<a href="ntqtimer.html#stop">stop</a>();
-    gameEnded = TRUE;
+    gameEnded = true;
     <a href="ntqwidget.html#repaint">repaint</a>();
 }
 
@@ -132,9 +132,9 @@ void <a name="f127"></a>CannonField::restartGame()
 {
     if ( isShooting() )
         autoShootTimer-&gt;<a href="ntqtimer.html#stop">stop</a>();
-    gameEnded = FALSE;
+    gameEnded = false;
     <a href="ntqwidget.html#repaint">repaint</a>();
-    emit canShoot( TRUE );
+    emit canShoot( true );
 }
 
 void <a name="f128"></a>CannonField::moveShot()
@@ -147,12 +147,12 @@ void <a name="f128"></a>CannonField::moveShot()
     if ( shotR.<a href="ntqrect.html#intersects">intersects</a>( targetRect() ) ) {
         autoShootTimer-&gt;<a href="ntqtimer.html#stop">stop</a>();
         emit hit();
-        emit canShoot( TRUE );
+        emit canShoot( true );
     } else if ( shotR.<a href="ntqrect.html#x">x</a>() &gt; width() || shotR.<a href="ntqrect.html#y">y</a>() &gt; height() ||
                 shotR.<a href="ntqrect.html#intersects">intersects</a>(barrierRect()) ) {
         autoShootTimer-&gt;<a href="ntqtimer.html#stop">stop</a>();
         emit missed();
-        emit canShoot( TRUE );
+        emit canShoot( true );
     } else {
         r = r.<a href="ntqrect.html#unite">unite</a>( TQRegion( shotR ) );
     }
@@ -166,7 +166,7 @@ void CannonField::<a href="ntqwidget.html#mousePressEvent">mousePressEvent</a>( 
     if ( e-&gt;<a href="qmouseevent.html#button">button</a>() != LeftButton )
         return;
     if ( barrelHit( e-&gt;<a href="qmouseevent.html#pos">pos</a>() ) )
-        barrelPressed = TRUE;
+        barrelPressed = true;
 }
 
 
@@ -187,7 +187,7 @@ void CannonField::<a href="ntqwidget.html#mouseMoveEvent">mouseMoveEvent</a>( <a
 void CannonField::<a href="ntqwidget.html#mouseReleaseEvent">mouseReleaseEvent</a>( <a href="qmouseevent.html">TQMouseEvent</a> *e )
 {
     if ( e-&gt;<a href="qmouseevent.html#button">button</a>() == LeftButton )
-        barrelPressed = FALSE;
+        barrelPressed = false;
 }
 
 

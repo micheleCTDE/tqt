@@ -81,7 +81,7 @@ provides a dictionary.
 <li class=fn>TQValueList&lt;Key&gt; <a href="#keys"><b>keys</b></a> () const</li>
 <li class=fn>TQValueList&lt;T&gt; <a href="#values"><b>values</b></a> () const</li>
 <li class=fn>bool <a href="#isEmpty"><b>isEmpty</b></a> () const</li>
-<li class=fn>iterator <a href="#insert"><b>insert</b></a> ( const&nbsp;Key&nbsp;&amp;&nbsp;key, const&nbsp;T&nbsp;&amp;&nbsp;value, bool&nbsp;overwrite = TRUE )</li>
+<li class=fn>iterator <a href="#insert"><b>insert</b></a> ( const&nbsp;Key&nbsp;&amp;&nbsp;key, const&nbsp;T&nbsp;&amp;&nbsp;value, bool&nbsp;overwrite = true )</li>
 <li class=fn>void <a href="#remove"><b>remove</b></a> ( iterator&nbsp;it )</li>
 <li class=fn>void <a href="#remove-2"><b>remove</b></a> ( const&nbsp;Key&nbsp;&amp;&nbsp;k )</li>
 </ul>
@@ -359,8 +359,8 @@ dereferenceable; <a href="ntqsize.html#operator*-4">operator*</a>() will not ret
 <h3 class=fn>bool <a name="contains"></a>TQMap::contains ( const&nbsp;Key&nbsp;&amp;&nbsp;k ) const
 </h3>
 
-<p> Returns TRUE if the map contains an item with key <em>k</em>; otherwise
-returns FALSE.
+<p> Returns true if the map contains an item with key <em>k</em>; otherwise
+returns false.
 
 <h3 class=fn><a href="ntqmap.html#size_type">size_type</a> <a name="count"></a>TQMap::count ( const&nbsp;<a href="ntqmap.html#key_type">key_type</a>&nbsp;&amp;&nbsp;k ) const
 </h3>
@@ -388,8 +388,8 @@ implemented this way.
 <h3 class=fn>bool <a name="empty"></a>TQMap::empty () const
 </h3>
 
-<p> Returns TRUE if the map contains no items; otherwise returns
-FALSE.
+<p> Returns true if the map contains no items; otherwise returns
+false.
 <p> This function is provided for STL compatibility. It is equivalent
 to <a href="#isEmpty">isEmpty</a>().
 <p> <p>See also <a href="#size">size</a>().
@@ -440,13 +440,13 @@ map.
 <p> Returns <a href="#end">end</a>() if no key matched.
 <p> <p>See also <a href="qmapconstiterator.html">TQMapConstIterator</a>.
 
-<h3 class=fn><a href="ntqmap.html#iterator">iterator</a> <a name="insert"></a>TQMap::insert ( const&nbsp;Key&nbsp;&amp;&nbsp;key, const&nbsp;T&nbsp;&amp;&nbsp;value, bool&nbsp;overwrite = TRUE )
+<h3 class=fn><a href="ntqmap.html#iterator">iterator</a> <a name="insert"></a>TQMap::insert ( const&nbsp;Key&nbsp;&amp;&nbsp;key, const&nbsp;T&nbsp;&amp;&nbsp;value, bool&nbsp;overwrite = true )
 </h3>
 
 <p> Inserts a new item with the key, <em>key</em>, and a value of <em>value</em>.
 If there is already an item whose key is <em>key</em>, that item's value
-is replaced with <em>value</em>, unless <em>overwrite</em> is FALSE (it is
-TRUE by default). In this case an iterator to this item is
+is replaced with <em>value</em>, unless <em>overwrite</em> is false (it is
+true by default). In this case an iterator to this item is
 returned, else an iterator to the new item is returned.
 <p> 
 <h3 class=fn><a href="ntqpair.html">TQPair</a>&lt;iterator,&nbsp;bool&gt; <a name="insert-2"></a>TQMap::insert ( const&nbsp;<a href="ntqmap.html#value_type">value_type</a>&nbsp;&amp;&nbsp;x )
@@ -457,16 +457,16 @@ returned, else an iterator to the new item is returned.
 whose <tt>first</tt> element is a key to be inserted and whose <tt>second</tt>
 element is the associated value to be inserted. Returns a pair
 whose <tt>first</tt> element is an iterator pointing to the inserted
-item and whose <tt>second</tt> element is a bool indicating TRUE if <em>x</em>
-was inserted and FALSE if it was not inserted, e.g. because it was
+item and whose <tt>second</tt> element is a bool indicating true if <em>x</em>
+was inserted and false if it was not inserted, e.g. because it was
 already present.
 <p> <p>See also <a href="#replace">replace</a>().
 
 <h3 class=fn>bool <a name="isEmpty"></a>TQMap::isEmpty () const
 </h3>
 
-<p> Returns TRUE if the map contains no items; otherwise returns
-FALSE.
+<p> Returns true if the map contains no items; otherwise returns
+false.
 <p> <p>See also <a href="#count">count</a>().
 
 <h3 class=fn><a href="ntqvaluelist.html">TQValueList</a>&lt;Key&gt; <a name="keys"></a>TQMap::keys () const

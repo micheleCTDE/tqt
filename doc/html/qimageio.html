@@ -241,8 +241,8 @@ compression ratio.
 
 <h3 class=fn>bool <a name="read"></a>TQImageIO::read ()
 </h3>
-Reads an image into memory and returns TRUE if the image was
-successfully read; otherwise returns FALSE.
+Reads an image into memory and returns true if the image was
+successfully read; otherwise returns false.
 <p> Before reading an image you must set an IO device or a file name.
 If both an IO device and a file name have been set, the IO device
 will be used.
@@ -339,8 +339,8 @@ error, whereas 0 means that the IO operation was successful.
 
 <h3 class=fn>bool <a name="write"></a>TQImageIO::write ()
 </h3>
-Writes an image to an IO device and returns TRUE if the image was
-successfully written; otherwise returns FALSE.
+Writes an image to an IO device and returns true if the image was
+successfully written; otherwise returns false.
 <p> Before writing an image you must set an IO device or a file name.
 If both an IO device and a file name have been set, the IO device
 will be used.
@@ -354,7 +354,7 @@ will be used.
         iio.<a href="#setFileName">setFileName</a>( "vegeburger.bmp" );
         iio.<a href="#setFormat">setFormat</a>( "BMP" );
         if ( iio.<a href="#write">write</a>() )
-            // returned TRUE if written successfully
+            // returned true if written successfully
     </pre>
  
 <p> <p>See also <a href="#setIODevice">setIODevice</a>(), <a href="#setFileName">setFileName</a>(), <a href="#setFormat">setFormat</a>(), <a href="#read">read</a>(), and <a href="ntqpixmap.html#save">TQPixmap::save</a>().

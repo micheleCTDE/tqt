@@ -97,7 +97,7 @@ normally be associated with a widget as in the example above.
 
     // match most 'readme' files
     rx.<a href="ntqregexp.html#setPattern">setPattern</a>( "read\\S?me(\.(txt|asc|1st))?" );
-    rx.<a href="ntqregexp.html#setCaseSensitive">setCaseSensitive</a>( FALSE );
+    rx.<a href="ntqregexp.html#setCaseSensitive">setCaseSensitive</a>( false );
     v.<a href="#setRegExp">setRegExp</a>( rx );
     s = "readme";      v.<a href="#validate">validate</a>( s, pos ); // Returns Acceptable
     s = "README.1ST";  v.<a href="#validate">validate</a>( s, pos ); // Returns Acceptable

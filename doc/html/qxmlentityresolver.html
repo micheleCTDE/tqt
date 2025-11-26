@@ -64,7 +64,7 @@ external entities, it must implement this interface, i.e.
 </h3>
 
 <p> The reader calls this function to get an error string if any of
-the handler functions returns FALSE.
+the handler functions returns false.
 
 <h3 class=fn>bool <a name="resolveEntity"></a>TQXmlEntityResolver::resolveEntity ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;publicId, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;systemId, <a href="qxmlinputsource.html">TQXmlInputSource</a>&nbsp;*&amp;&nbsp;ret )<tt> [pure virtual]</tt>
 </h3>
@@ -82,7 +82,7 @@ entity and <em>ret</em> is the return value of this function. If <em>ret</em>
 is 0 the reader should resolve the entity itself, if it is
 non-zero it must point to an input source which the reader uses
 instead.
-<p> If this function returns FALSE the reader stops parsing and
+<p> If this function returns false the reader stops parsing and
 reports an error. The reader uses the function <a href="#errorString">errorString</a>() to
 get the error message.
 

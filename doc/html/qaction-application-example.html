@@ -273,7 +273,7 @@ void <a name="f378"></a>ApplicationWindow::load( const <a href="ntqstring.html">
 
     <a href="ntqtextstream.html">TQTextStream</a> ts( &amp;f );
 <a name="x1171"></a><a name="x1168"></a>    e-&gt;<a href="ntqtextedit.html#setText">setText</a>( ts.<a href="ntqtextstream.html#read">read</a>() );
-<a name="x1167"></a>    e-&gt;<a href="ntqtextedit.html#setModified">setModified</a>( FALSE );
+<a name="x1167"></a>    e-&gt;<a href="ntqtextedit.html#setModified">setModified</a>( false );
     <a href="ntqwidget.html#setCaption">setCaption</a>( fileName );
     <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( "Loaded document " + fileName, 2000 );
 }
@@ -298,7 +298,7 @@ void <a name="f379"></a>ApplicationWindow::save()
     t &lt;&lt; text;
     f.<a href="ntqfile.html#close">close</a>();
 
-    e-&gt;<a href="ntqtextedit.html#setModified">setModified</a>( FALSE );
+    e-&gt;<a href="ntqtextedit.html#setModified">setModified</a>( false );
 
     <a href="ntqwidget.html#setCaption">setCaption</a>( filename );
 
@@ -321,7 +321,7 @@ void <a name="f380"></a>ApplicationWindow::saveAs()
 
 void <a name="f381"></a>ApplicationWindow::print()
 {
-<a name="x1150"></a>    printer-&gt;<a href="ntqprinter.html#setFullPage">setFullPage</a>( TRUE );
+<a name="x1150"></a>    printer-&gt;<a href="ntqprinter.html#setFullPage">setFullPage</a>( true );
 <a name="x1151"></a>    if ( printer-&gt;<a href="ntqprinter.html#setup">setup</a>(this) ) {               // printer dialog
         <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( "Printing..." );
         <a href="ntqpainter.html">TQPainter</a> p;
@@ -352,7 +352,7 @@ void <a name="f381"></a>ApplicationWindow::print()
                 break;
 <a name="x1149"></a>            printer-&gt;<a href="ntqprinter.html#newPage">newPage</a>();
             page++;
-        } while (TRUE);
+        } while (true);
 
         <a href="ntqmainwindow.html#statusBar">statusBar</a>()-&gt;message( "Printing completed", 2000 );
     } else {

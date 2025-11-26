@@ -166,7 +166,7 @@
 /*!
     \fn bool QPtrDict::isEmpty() const
 
-    Returns TRUE if the dictionary is empty; otherwise returns FALSE.
+    Returns true if the dictionary is empty; otherwise returns false.
 
     \sa count()
 */
@@ -212,8 +212,8 @@
     \fn bool QPtrDict::remove( void *key ) 
     
     Removes the item associated with \a key from the dictionary.
-    Returns TRUE if successful, i.e. if \a key is in the dictionary;
-    otherwise returns FALSE.
+    Returns true if successful, i.e. if \a key is in the dictionary;
+    otherwise returns false.
 
     If there are two or more items with equal keys, then the most
     recently inserted item will be removed.
@@ -395,7 +395,7 @@
 /*!
     \fn bool QPtrDictIterator::isEmpty() const
 
-    Returns TRUE if the dictionary is empty; otherwise returns FALSE.
+    Returns true if the dictionary is empty; otherwise returns false.
 
     \sa count()
 */

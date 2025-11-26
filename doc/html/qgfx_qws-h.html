@@ -178,7 +178,7 @@ public:
     TQScreenCursor( );
     virtual ~TQScreenCursor();
 
-    virtual void init(SWCursorData *da, bool init = FALSE);
+    virtual void init(SWCursorData *da, bool init = false);
 
     virtual void set( const TQImage &amp;image, int hotx, int hoty );
     virtual void move( int x, int y );
@@ -239,7 +239,7 @@ public:
     virtual bool initDevice() = 0;
     virtual bool connect( const TQString &amp;displaySpec ) = 0;
     virtual void disconnect() = 0;
-    virtual int initCursor(void *, bool=FALSE);
+    virtual int initCursor(void *, bool=false);
     virtual void shutdownDevice();
     virtual void setMode(int,int,int) = 0;
     virtual bool supportsDepth(int) const;

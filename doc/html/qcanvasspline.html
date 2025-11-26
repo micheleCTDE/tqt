@@ -40,7 +40,7 @@ body { background: #ffffff; color: black; }
 <ul>
 <li class=fn><a href="#TQCanvasSpline"><b>TQCanvasSpline</b></a> ( TQCanvas&nbsp;*&nbsp;canvas )</li>
 <li class=fn><a href="#~TQCanvasSpline"><b>~TQCanvasSpline</b></a> ()</li>
-<li class=fn>void <a href="#setControlPoints"><b>setControlPoints</b></a> ( TQPointArray&nbsp;ctrl, bool&nbsp;close = TRUE )</li>
+<li class=fn>void <a href="#setControlPoints"><b>setControlPoints</b></a> ( TQPointArray&nbsp;ctrl, bool&nbsp;close = true )</li>
 <li class=fn>TQPointArray <a href="#controlPoints"><b>controlPoints</b></a> () const</li>
 <li class=fn>bool <a href="#closed"><b>closed</b></a> () const</li>
 <li class=fn>virtual int <a href="#rtti"><b>rtti</b></a> () const</li>
@@ -81,8 +81,8 @@ Destroy the spline.
 
 <h3 class=fn>bool <a name="closed"></a>TQCanvasSpline::closed () const
 </h3>
-Returns TRUE if the control points are a closed set; otherwise
-returns FALSE.
+Returns true if the control points are a closed set; otherwise
+returns false.
 
 <h3 class=fn><a href="ntqpointarray.html">TQPointArray</a> <a name="controlPoints"></a>TQCanvasSpline::controlPoints () const
 </h3>
@@ -95,12 +95,12 @@ Returns 8 (TQCanvasItem::Rtti_Spline).
 <p> <p>See also <a href="qcanvasitem.html#rtti">TQCanvasItem::rtti</a>().
 
 <p>Reimplemented from <a href="qcanvaspolygon.html#rtti">TQCanvasPolygon</a>.
-<h3 class=fn>void <a name="setControlPoints"></a>TQCanvasSpline::setControlPoints ( <a href="ntqpointarray.html">TQPointArray</a>&nbsp;ctrl, bool&nbsp;close = TRUE )
+<h3 class=fn>void <a name="setControlPoints"></a>TQCanvasSpline::setControlPoints ( <a href="ntqpointarray.html">TQPointArray</a>&nbsp;ctrl, bool&nbsp;close = true )
 </h3>
 Set the spline control points to <em>ctrl</em>.
-<p> If <em>close</em> is TRUE, then the first point in <em>ctrl</em> will be
+<p> If <em>close</em> is true, then the first point in <em>ctrl</em> will be
 re-used as the last point, and the number of control points must
-be a multiple of 3. If <em>close</em> is FALSE, one additional control
+be a multiple of 3. If <em>close</em> is false, one additional control
 point is required, and the number of control points must be one of
 (4, 7, 10, 13, ...).
 <p> If the number of control points doesn't meet the above conditions,

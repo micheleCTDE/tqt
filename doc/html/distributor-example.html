@@ -79,29 +79,29 @@ void Distributor::init()
     timer = new <a href="ntqtimer.html">TQTimer</a>( this );
 <a name="x2672"></a>    connect( timer, TQ_SIGNAL(<a href="ntqtimer.html#timeout">timeout</a>()), TQ_SLOT(checkLibData()) );
 
-    cancelButton()-&gt;setAutoDefault( FALSE );
-    backButton()-&gt;setAutoDefault( FALSE );
+    cancelButton()-&gt;setAutoDefault( false );
+    backButton()-&gt;setAutoDefault( false );
 
-    setNextEnabled( selectLibrary, FALSE );
+    setNextEnabled( selectLibrary, false );
 
-    setHelpEnabled( selectLibrary, FALSE );
-    setHelpEnabled( modifyPaths, FALSE );
-    setHelpEnabled( verifyMods, FALSE );
+    setHelpEnabled( selectLibrary, false );
+    setHelpEnabled( modifyPaths, false );
+    setHelpEnabled( verifyMods, false );
 
-    setFinishEnabled( verifyMods, TRUE );
+    setFinishEnabled( verifyMods, true );
 }
 
 void Distributor::showPage( <a href="ntqwidget.html">TQWidget</a> *page )
 {
     if ( page == selectLibrary ) {
-        nextButton()-&gt;setDefault( TRUE );
+        nextButton()-&gt;setDefault( true );
         libFilename-&gt;setFocus();
     } else if ( page == modifyPaths ) {
-        nextButton()-&gt;setDefault( TRUE );
+        nextButton()-&gt;setDefault( true );
         prefixPath-&gt;selectAll();
         prefixPath-&gt;setFocus();
     } else if ( page == verifyMods ) {
-        finishButton()-&gt;setDefault( TRUE );
+        finishButton()-&gt;setDefault( true );
         finishButton()-&gt;setFocus();
 
         <a href="ntqstring.html">TQString</a> labeltext =
@@ -136,13 +136,13 @@ void Distributor::showPage( <a href="ntqwidget.html">TQWidget</a> *page )
 
 void Distributor::checkLibFilename( const <a href="ntqstring.html">TQString</a> &amp;filename )
 {
-    setNextEnabled( selectLibrary, FALSE );
+    setNextEnabled( selectLibrary, false );
 
     <a href="ntqfileinfo.html">TQFileInfo</a> fileinfo( filename );
 <a name="x2661"></a>    if ( ! filename.<a href="ntqstring.html#isEmpty">isEmpty</a>() &amp;&amp; fileinfo.<a href="ntqfileinfo.html#exists">exists</a>() &amp;&amp;
 <a name="x2665"></a><a name="x2663"></a>         fileinfo.<a href="ntqfileinfo.html#isReadable">isReadable</a>() &amp;&amp; fileinfo.<a href="ntqfileinfo.html#isWritable">isWritable</a>() &amp;&amp;
 <a name="x2664"></a><a name="x2662"></a>         fileinfo.<a href="ntqfileinfo.html#isFile">isFile</a>() &amp;&amp; !fileinfo.<a href="ntqfileinfo.html#isSymLink">isSymLink</a>() )
-<a name="x2671"></a>        timer-&gt;<a href="ntqtimer.html#start">start</a>( 500, TRUE );
+<a name="x2671"></a>        timer-&gt;<a href="ntqtimer.html#start">start</a>( 500, true );
 }
 
 void Distributor::browseLibFilename()
@@ -189,25 +189,25 @@ void Distributor::checkLibData()
     } steps[7];
 
     steps[0].key = "qt_nstpath=";
-    steps[0].done = FALSE;
+    steps[0].done = false;
 
     steps[1].key = "qt_binpath=";
-    steps[1].done = FALSE;
+    steps[1].done = false;
 
     steps[2].key = "qt_docpath=";
-    steps[2].done = FALSE;
+    steps[2].done = false;
 
     steps[3].key = "qt_hdrpath=";
-    steps[3].done = FALSE;
+    steps[3].done = false;
 
     steps[4].key = "qt_libpath=";
-    steps[4].done = FALSE;
+    steps[4].done = false;
 
     steps[5].key = "qt_plgpath=";
-    steps[5].done = FALSE;
+    steps[5].done = false;
 
     steps[6].key = "qt_datpath=";
-    steps[6].done = FALSE;
+    steps[6].done = false;
 
     uint completed = 0;
     uint total_steps = sizeof(steps) / sizeof(step);
@@ -247,7 +247,7 @@ void Distributor::checkLibData()
                     }
 
                     steps[x].value = s;
-                    steps[x].done = TRUE;
+                    steps[x].done = true;
 
                     ++completed;
                 }
@@ -264,7 +264,7 @@ void Distributor::checkLibData()
     }
 
     if ( completed == total_steps ) {
-        setNextEnabled( selectLibrary, TRUE );
+        setNextEnabled( selectLibrary, true );
 
 <a name="x2657"></a>        <a href="ntqstring.html">TQString</a> prefix = TQFile::<a href="ntqfile.html#decodeName">decodeName</a>( steps[0].value );
         prefixPath-&gt;setText( prefix );
@@ -336,31 +336,31 @@ void Distributor::accept()
 
     steps[0].key = "qt_nstpath=";
 <a name="x2658"></a>    steps[0].value = TQFile::<a href="ntqfile.html#encodeName">encodeName</a>( prefixPath-&gt;text() );
-    steps[0].done = FALSE;
+    steps[0].done = false;
 
     steps[1].key = "qt_binpath=";
     steps[1].value = TQFile::<a href="ntqfile.html#encodeName">encodeName</a>( binPath-&gt;text() );
-    steps[1].done = FALSE;
+    steps[1].done = false;
 
     steps[2].key = "qt_docpath=";
     steps[2].value = TQFile::<a href="ntqfile.html#encodeName">encodeName</a>( docPath-&gt;text() );
-    steps[2].done = FALSE;
+    steps[2].done = false;
 
     steps[3].key = "qt_hdrpath=";
     steps[3].value = TQFile::<a href="ntqfile.html#encodeName">encodeName</a>( hdrPath-&gt;text() );
-    steps[3].done = FALSE;
+    steps[3].done = false;
 
     steps[4].key = "qt_libpath=";
     steps[4].value = TQFile::<a href="ntqfile.html#encodeName">encodeName</a>( libPath-&gt;text() );
-    steps[4].done = FALSE;
+    steps[4].done = false;
 
     steps[5].key = "qt_plgpath=";
     steps[5].value = TQFile::<a href="ntqfile.html#encodeName">encodeName</a>( plgPath-&gt;text() );
-    steps[5].done = FALSE;
+    steps[5].done = false;
 
     steps[6].key = "qt_datpath=";
     steps[6].value = TQFile::<a href="ntqfile.html#encodeName">encodeName</a>( datPath-&gt;text() );
-    steps[6].done = FALSE;
+    steps[6].done = false;
 
     uint completed = 0;
     uint total_steps = sizeof(steps) / sizeof(step);
@@ -401,7 +401,7 @@ void Distributor::accept()
                     }
 
                     <a href="ntqcstring.html#qstrcpy">qstrcpy</a>( s, steps[x].value );
-                    steps[x].done = TRUE;
+                    steps[x].done = true;
 
                     ++completed;
                 }

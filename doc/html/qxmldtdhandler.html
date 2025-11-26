@@ -68,7 +68,7 @@ and unparsed entity declarations using <a href="#notationDecl">notationDecl</a>(
 </h3>
 
 <p> The reader calls this function to get an error string if any of
-the handler functions returns FALSE.
+the handler functions returns false.
 
 <h3 class=fn>bool <a name="notationDecl"></a>TQXmlDTDHandler::notationDecl ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;name, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;publicId, const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp;&nbsp;systemId )<tt> [pure virtual]</tt>
 </h3>
@@ -78,7 +78,7 @@ declaration.
 <p> The argument <em>name</em> is the notation name, <em>publicId</em> is the
 notation's public identifier and <em>systemId</em> is the notation's
 system identifier.
-<p> If this function returns FALSE the reader stops parsing and
+<p> If this function returns false the reader stops parsing and
 reports an error. The reader uses the function <a href="#errorString">errorString</a>() to
 get the error message.
 
@@ -91,7 +91,7 @@ declaration.
 the entity's public identifier, <em>systemId</em> is the entity's system
 identifier and <em>notationName</em> is the name of the associated
 notation.
-<p> If this function returns FALSE the reader stops parsing and
+<p> If this function returns false the reader stops parsing and
 reports an error. The reader uses the function <a href="#errorString">errorString</a>() to
 get the error message.
 

@@ -560,7 +560,7 @@ TQ_INLINE_TEMPLATES TQ_TYPENAME TQMapPrivate&lt;Key,T&gt;::Iterator TQMapPrivate
     // Search correct position in the tree
     TQMapNodeBase* y = header;
     TQMapNodeBase* x = header-&gt;parent;
-    bool result = TRUE;
+    bool result = true;
     while ( x != 0 ) {
 	result = ( k &lt; key(x) );
 	y = x;
@@ -760,14 +760,14 @@ public:
 
     bool isEmpty() const { return sh-&gt;node_count == 0; }
 
-    iterator insert( const Key&amp; key, const T&amp; value, bool overwrite = TRUE );
+    iterator insert( const Key&amp; key, const T&amp; value, bool overwrite = true );
     void remove( iterator it ) { detach(); sh-&gt;remove( it ); }
     void remove( const Key&amp; k );
 
 #if defined(TQ_FULL_TEMPLATE_INSTANTIATION)
-    bool operator==( const TQMap&lt;Key,T&gt;&amp; ) const { return FALSE; }
+    bool operator==( const TQMap&lt;Key,T&gt;&amp; ) const { return false; }
 #ifndef TQT_NO_STL
-    bool operator==( const std::map&lt;Key,T&gt;&amp; ) const { return FALSE; }
+    bool operator==( const std::map&lt;Key,T&gt;&amp; ) const { return false; }
 #endif
 #endif
 
@@ -800,9 +800,9 @@ TQ_INLINE_TEMPLATES TQ_TYPENAME TQMap&lt;Key,T&gt;::insert_pair TQMap&lt;Key,T&g
     detach();
     size_type n = size();
     iterator it = sh-&gt;insertSingle( x.first );
-    bool inserted = FALSE;
+    bool inserted = false;
     if ( n &lt; size() ) {
-	inserted = TRUE;
+	inserted = true;
 	it.data() = x.second;
     }
     return TQPair&lt;iterator,bool&gt;( it, inserted );
