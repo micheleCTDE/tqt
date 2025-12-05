@@ -78,7 +78,7 @@ static void create_manager()
     manager =
 	new TQPluginManager<TQTextCodecFactoryInterface>(IID_QTextCodecFactory,
 						       TQApplication::libraryPaths(), "/codecs",
-						       FALSE);
+						       false);
     TQ_CHECK_PTR( manager );
     cleanup_manager.set( &manager );
 }

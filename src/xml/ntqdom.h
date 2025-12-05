@@ -156,7 +156,7 @@ public:
     virtual TQDomNode removeChild( const TQDomNode& oldChild );
     virtual TQDomNode appendChild( const TQDomNode& newChild );
     virtual bool hasChildNodes() const;
-    virtual TQDomNode cloneNode( bool deep = TRUE ) const;
+    virtual TQDomNode cloneNode( bool deep = true ) const;
     virtual void normalize();
     virtual bool isSupported( const TQString& feature, const TQString& version ) const;
 
