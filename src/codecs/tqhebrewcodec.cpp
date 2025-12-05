@@ -82,51 +82,51 @@ static const uchar unicode_to_heb_05[32] = {
 
 static bool to8bit(const TQChar ch, TQCString *rstr)
 {
-    bool converted = FALSE;
+    bool converted = false;
 
-    if( ch.isMark() ) return TRUE; // ignore marks for conversion
+    if( ch.isMark() ) return true; // ignore marks for conversion
 
     if ( ch.row() ) {
 	if ( ch.row() == 0x05 ) {
 	    if ( ch.cell() > 0x91 )
-		converted = TRUE;
+		converted = true;
 	    // 0x0591 - 0x05cf: Hebrew punctuation... dropped
 	    if ( ch.cell() >= 0xD0 )
 		*rstr += (char)unicode_to_heb_05[ch.cell()- 0xD0];
 	} else if ( ch.row() == 0x20 ) {
 	    if ( ch.cell() == 0x3E ) {
 		*rstr += (char)0xAF;
-		converted = TRUE;
+		converted = true;
 	    } else if ( ch.cell() == 0x17 ) {
 		*rstr += (char)0xCF;
-		converted = TRUE;
+		converted = true;
 	    }
 	} else {
-	    converted = FALSE;
+	    converted = false;
 	}
     } else {
 	if ( ch.cell() < 0x80 ) {
 	    *rstr += (char)ch.cell();
-	    converted = TRUE;
+	    converted = true;
 	} else if( ch.cell() < 0xA0 ) {
 	    *rstr += (char)unicode_to_heb_00[ch.cell() - 0x80];
-	    converted = TRUE;
+	    converted = true;
 	}
     }
 
-    if(converted) return TRUE;
+    if(converted) return true;
 
     // couldn't convert the char... lets try its decomposition
     TQString d = ch.decomposition();
     if(d.isNull())
-	return FALSE;
+	return false;
 
     int l = d.length();
     for (int i=0; i<l; i++) {
 	const TQChar ch = d[i];
 
 	if(to8bit(ch, rstr))
-	    converted = TRUE;
+	    converted = true;
     }
 
     return converted;

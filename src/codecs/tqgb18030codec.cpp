@@ -265,11 +265,11 @@ TQString TQGb18030Codec::toUnicode(const char* chars, int len) const
 int TQGb18030Codec::heuristicNameMatch(const char* hint) const
 {
     int score = 0;
-    bool zh = FALSE;
+    bool zh = false;
     //tqDebug("TQGb18030Codec::heuristicNameMatch(const char* hint = \"%s\")", hint);
     if (tqstrnicmp(hint, "zh_CN", 5) == 0){
 	score += 10;
-	zh = TRUE;
+	zh = true;
     }
     const char *p;
     if ( zh ) {
@@ -476,11 +476,11 @@ int TQGbkCodec::heuristicNameMatch(const char* hint) const
 #endif
 
     int score = 0;
-    bool zh = FALSE;
+    bool zh = false;
     //tqDebug("TQGbkCodec::heuristicNameMatch(const char* hint = \"%s\")", hint);
     if (tqstrnicmp(hint, "zh_CN", 5) == 0){
 	score += 10;
-	zh = TRUE;
+	zh = true;
     }
     const char *p;
     if ( zh ) {
@@ -670,11 +670,11 @@ const char* TQGb2312Codec::name() const
 int TQGb2312Codec::heuristicNameMatch(const char* hint) const
 {
     int score = 0;
-    bool zh = FALSE;
+    bool zh = false;
     //tqDebug("TQGb2312Codec::heuristicNameMatch(const char* hint = \"%s\")", hint);
     if (tqstrnicmp(hint, "zh_CN", 5) == 0){
 	score += 10;
-	zh = TRUE;
+	zh = true;
     }
     const char *p;
     if ( zh ) {

@@ -290,12 +290,12 @@ public:
     TQCanvasItemList collisions( const TQPointArray& pa, const TQCanvasItem* item,
 				bool exact) const;
 
-    void drawArea(const TQRect&, TQPainter* p, bool double_buffer=FALSE);
+    void drawArea(const TQRect&, TQPainter* p, bool double_buffer=false);
 
     // These are for TQCanvasView to call
     virtual void addView(TQCanvasView*);
     virtual void removeView(TQCanvasView*);
-    void drawCanvasArea(const TQRect&, TQPainter* p=0, bool double_buffer=TRUE);
+    void drawCanvasArea(const TQRect&, TQPainter* p=0, bool double_buffer=true);
     void drawViewArea( TQCanvasView* view, TQPainter* p, const TQRect& r, bool dbuf );
 
     // These are for TQCanvasItem to call
@@ -670,7 +670,7 @@ public:
     TQCanvasSpline(TQCanvas* canvas);
     ~TQCanvasSpline();
 
-    void setControlPoints(TQPointArray, bool closed=TRUE);
+    void setControlPoints(TQPointArray, bool closed=true);
     TQPointArray controlPoints() const;
     bool closed() const;
 

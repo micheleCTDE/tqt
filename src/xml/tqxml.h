@@ -173,7 +173,7 @@ public:
     static const TQChar EndOfDocument;
 
 protected:
-    virtual TQString fromRawData( const TQByteArray &data, bool beginning = FALSE );
+    virtual TQString fromRawData( const TQByteArray &data, bool beginning = false );
 
 private:
     void init();

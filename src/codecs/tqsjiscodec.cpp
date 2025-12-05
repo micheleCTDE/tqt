@@ -248,13 +248,13 @@ const char* TQSjisCodec::mimeName() const
 int TQSjisCodec::heuristicNameMatch(const char* hint) const
 {
     int score = 0;
-    bool ja = FALSE;
+    bool ja = false;
     if (tqstrnicmp(hint, "ja_JP", 5) == 0 || tqstrnicmp(hint, "japan", 5) == 0) {
 	score += 3;
-	ja = TRUE;
+	ja = true;
     } else if (tqstrnicmp(hint, "ja", 2) == 0) {
 	score += 2;
-	ja = TRUE;
+	ja = true;
     }
     const char *p;
     if (ja) {

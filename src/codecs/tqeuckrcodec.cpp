@@ -211,14 +211,14 @@ const char* TQEucKrCodec::mimeName() const
 int TQEucKrCodec::heuristicNameMatch(const char* hint) const
 {
   int score = 0;
-  bool ko = FALSE;
+  bool ko = false;
   if (tqstrnicmp(hint, "ko_KR", 5) == 0 ||
       tqstrnicmp(hint, "korean", 5) == 0) {
     score += 3;
-    ko = TRUE;
+    ko = true;
   } else if (tqstrnicmp(hint, "ko", 2) == 0) {
     score += 2;
-    ko = TRUE;
+    ko = true;
   }
   const char *p;
   if (ko) {

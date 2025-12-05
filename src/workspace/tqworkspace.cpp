@@ -125,7 +125,7 @@
 
     If you want your users to be able to work with document windows
     larger than the actual workspace, set the scrollBarsEnabled
-    property to TRUE.
+    property to true.
 
     If the top-level window contains a menu bar and a document window
     is maximised, TQWorkspace moves the document window's minimize,
@@ -134,7 +134,7 @@
     menu at the far left of the menu bar.
 */
 
-static bool inCaptionChange = FALSE;
+static bool inCaptionChange = false;
 
 class TQWorkspaceChild : public TQFrame
 {
@@ -251,7 +251,7 @@ public:
 static bool isChildOf( TQWidget * child, TQWidget * parent )
 {
     if ( !parent || !child )
-	return FALSE;
+	return false;
     TQWidget * w = child;
     while( w && w != parent )
 	w = w->parentWidget();
@@ -333,8 +333,8 @@ TQWorkspace::init()
     d->toolPopup->insertItem(tr("&Move"), 2);
     d->toolPopup->insertItem(tr("&Size"), 3);
     d->toolPopup->insertItem(tr("Stay on &Top"), 7);
-    d->toolPopup->setItemChecked( 7, TRUE );
-    d->toolPopup->setCheckable( TRUE );
+    d->toolPopup->setItemChecked( 7, true );
+    d->toolPopup->setCheckable( true );
     d->toolPopup->insertSeparator();
     d->toolPopup->insertItem(TQIconSet(style().stylePixmap(TQStyle::SP_TitleBarShadeButton)), tr("Sh&ade"), 6);
     d->toolPopup->insertItem(TQIconSet(style().stylePixmap(TQStyle::SP_TitleBarCloseButton)),
@@ -504,7 +504,7 @@ void TQWorkspace::activateWindow( TQWidget* w, bool change_focus )
 
     if ( d->active && d->active->windowWidget() == w ) {
 	if ( !isChildOf( focusWidget(), w ) ) // child window does not have focus
-	    d->active->setActive( TRUE );
+	    d->active->setActive( true );
 	return;
     }
 
@@ -520,14 +520,14 @@ void TQWorkspace::activateWindow( TQWidget* w, bool change_focus )
 	if (c->windowWidget() == w)
 	    d->active = c;
 	else
-	    c->setActive( FALSE );
+	    c->setActive( false );
     }
 
     if (!d->active)
 	return;
 
     // Then activate the new one, so the focus is stored correctly
-    d->active->setActive( TRUE );
+    d->active->setActive( true );
 
     if (!d->active)
 	return;
@@ -607,7 +607,7 @@ void TQWorkspace::place( TQWidget* w)
     int x = maxRect.left(), y = maxRect.top();
     TQPoint wpos(maxRect.left(), maxRect.top());
 
-    bool firstPass = TRUE;
+    bool firstPass = true;
 
     do {
 	if ( y + w->height() > maxRect.bottom() ) {
@@ -649,7 +649,7 @@ void TQWorkspace::place( TQWidget* w)
 	}
 
 	if (firstPass) {
-	    firstPass = FALSE;
+	    firstPass = false;
 	    minOverlap = overlap;
 	} else if ( overlap >= 0 && overlap < minOverlap) {
 	    minOverlap = overlap;
@@ -730,7 +730,7 @@ void TQWorkspace::insertIcon( TQWidget* w )
 	return;
     d->icons.append( w );
     if (w->parentWidget() != this )
-	w->reparent( this, 0, TQPoint(0,0), FALSE);
+	w->reparent( this, 0, TQPoint(0,0), false);
     TQRect cr = updateWorkspace();
     int x = 0;
     int y = cr.height() - w->height();
@@ -989,9 +989,9 @@ void TQWorkspace::showEvent( TQShowEvent *e )
 							  w->parentWidget(),
 							  TQString("TQMagicDock_") + w->name());
 			dw->installEventFilter(this);
-			dw->setResizeEnabled(TRUE);
+			dw->setResizeEnabled(true);
 			dw->setCloseMode( TQDockWindow::Always );
-			dw->setResizeEnabled(FALSE);
+			dw->setResizeEnabled(false);
 #ifndef TQT_NO_WIDGET_TOPEXTRA
 			dw->setCaption(o->caption());
 #endif
@@ -1007,7 +1007,7 @@ void TQWorkspace::showEvent( TQShowEvent *e )
 			dw->setSizePolicy(TQSizePolicy(TQSizePolicy::Minimum, TQSizePolicy::Minimum));
 			dw->setGeometry(0, 0, os.width(), os.height() + dw->sizeHint().height());
 			d->newdocks.prepend(dw);
-			((TQDockArea*)w)->setAcceptDockWindow(dw, FALSE);
+			((TQDockArea*)w)->setAcceptDockWindow(dw, false);
 			w->show();
 		    }
 		}
@@ -1030,7 +1030,7 @@ void TQWorkspace::showEvent( TQShowEvent *e )
 //	    TQObject::connect(tqApp, TQ_SIGNAL(lastWindowClosed()), tqApp, TQ_SLOT(quit()));
 	TQDesktopWidget *dw = TQApplication::desktop();
 	w->setGeometry(dw->availableGeometry(dw->screenNumber(o)));
-	o->reparent(w, TQPoint(0, 0), TRUE);
+	o->reparent(w, TQPoint(0, 0), true);
 	{
 	    TQMenuBar *mb = 0;
 	    if(::tqt_cast<TQMainWindow*>(o))
@@ -1070,7 +1070,7 @@ void TQWorkspace::showEvent( TQShowEvent *e )
     // a windows bug as well though.
     for (TQPtrListIterator<TQWorkspaceChild> it( d->windows ); it.current(); ++it ) {
 	TQWorkspaceChild* c = it.current();
-        TQApplication::postEvent(c, new TQPaintEvent(c->rect(), TRUE));
+        TQApplication::postEvent(c, new TQPaintEvent(c->rect(), true));
     }
 
     updateWorkspace();
@@ -1093,24 +1093,24 @@ void TQWorkspace::minimizeWindow( TQWidget* w)
     if ( c ) {
 	TQWorkspace *fake = (TQWorkspace*)w;
 
-	setUpdatesEnabled( FALSE );
-	bool wasMax = FALSE;
+	setUpdatesEnabled( false );
+	bool wasMax = false;
 	if ( c == d->maxWindow ) {
-	    wasMax = TRUE;
+	    wasMax = true;
 	    d->maxWindow = 0;
-	    inCaptionChange = TRUE;
+	    inCaptionChange = true;
 #ifndef TQT_NO_WIDGET_TOPEXTRA
 	    if ( !!d->topCaption )
 		topLevelWidget()->setCaption( d->topCaption );
 #endif
-	    inCaptionChange = FALSE;
+	    inCaptionChange = false;
 	    if ( !style().styleHint(TQStyle::SH_Workspace_FillSpaceOnMaximize, this) )
 		hideMaximizeControls();
 	    for (TQPtrListIterator<TQWorkspaceChild> it( d->windows ); it.current(); ++it ) {
 		TQWorkspaceChild* c = it.current();
 		if ( c->titlebar )
-		    c->titlebar->setMovable( TRUE );
-		c->widgetResizeHandler->setActive( TRUE );
+		    c->titlebar->setMovable( true );
+		c->widgetResizeHandler->setActive( true );
 	    }
 	}
 
@@ -1122,7 +1122,7 @@ void TQWorkspace::minimizeWindow( TQWidget* w)
 
         activateWindow(w);
 
-	setUpdatesEnabled( TRUE );
+	setUpdatesEnabled( true );
 	updateWorkspace();
 
 	fake->clearWState( WState_Maximized );
@@ -1144,9 +1144,9 @@ void TQWorkspace::normalizeWindow( TQWidget* w)
 	    hideMaximizeControls();
 	} else {
 	    if ( w->minimumSize() != w->maximumSize() )
-		c->widgetResizeHandler->setActive( TRUE );
+		c->widgetResizeHandler->setActive( true );
 	    if ( c->titlebar )
-		c->titlebar->setMovable(TRUE);
+		c->titlebar->setMovable(true);
 	}
 	fake->clearWState( WState_Minimized | WState_Maximized );
 	c->clearWState( WState_Minimized | WState_Maximized );
@@ -1155,10 +1155,10 @@ void TQWorkspace::normalizeWindow( TQWidget* w)
 	    c->setGeometry( d->maxRestore );
 	    d->maxWindow = 0;
 #ifndef TQT_NO_WIDGET_TOPEXTRA
-	    inCaptionChange = TRUE;
+	    inCaptionChange = true;
 	    if ( !!d->topCaption )
 		topLevelWidget()->setCaption( d->topCaption );
-	    inCaptionChange = FALSE;
+	    inCaptionChange = false;
 #endif
 	} else {
 	    if ( c->iconw )
@@ -1171,11 +1171,11 @@ void TQWorkspace::normalizeWindow( TQWidget* w)
 	for (TQPtrListIterator<TQWorkspaceChild> it( d->windows ); it.current(); ++it ) {
 	    TQWorkspaceChild* c = it.current();
 	    if ( c->titlebar )
-		c->titlebar->setMovable( TRUE );
+		c->titlebar->setMovable( true );
 	    if ( c->childWidget && c->childWidget->minimumSize() != c->childWidget->maximumSize() )
-		c->widgetResizeHandler->setActive( TRUE );
+		c->widgetResizeHandler->setActive( true );
 	}
-	activateWindow( w, TRUE );
+	activateWindow( w, true );
 	updateWorkspace();
     }
 }
@@ -1188,7 +1188,7 @@ void TQWorkspace::maximizeWindow( TQWidget* w)
 	return;
 
     if ( c ) {
-	setUpdatesEnabled( FALSE );
+	setUpdatesEnabled( false );
 	if (c->iconw && d->icons.contains( c->iconw->parentWidget() ) )
 	    normalizeWindow( w );
 	TQWorkspace *fake = (TQWorkspace*)w;
@@ -1211,18 +1211,18 @@ void TQWorkspace::maximizeWindow( TQWidget* w)
 	if(!style().styleHint(TQStyle::SH_Workspace_FillSpaceOnMaximize, this)) {
 	    showMaximizeControls();
 	} else {
-	    c->widgetResizeHandler->setActive( FALSE );
+	    c->widgetResizeHandler->setActive( false );
 	    if ( c->titlebar )
-		c->titlebar->setMovable( FALSE );
+		c->titlebar->setMovable( false );
 	}
 #ifndef TQT_NO_WIDGET_TOPEXTRA
-	inCaptionChange = TRUE;
+	inCaptionChange = true;
 	if ( !!d->topCaption )
 	    topLevelWidget()->setCaption( tr("%1 - [%2]")
 		.arg(d->topCaption).arg(c->caption()) );
-	inCaptionChange = FALSE;
+	inCaptionChange = false;
 #endif
-	setUpdatesEnabled( TRUE );
+	setUpdatesEnabled( true );
 
 	updateWorkspace();
 
@@ -1317,7 +1317,7 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 	    TQChildEvent *ce = (TQChildEvent*)e;
 	    if(!::tqt_cast<TQDockWindow*>(ce->child())) {
 		tqDebug("No idea what to do..");
-		return FALSE;
+		return false;
 	    }
 	    TQDockWindow *w = (TQDockWindow*)ce->child();
 	    if(d->newdocks.find(w) == -1 && d->dockwindows.find(w) == -1) {
@@ -1358,7 +1358,7 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 		    tc = 0;
 		    closeActiveWindow();
 		}
-		return TRUE;
+		return true;
 	    }
 	default:
 	    break;
@@ -1384,7 +1384,7 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 		    break;
 		}
 		if ( c->isShown() ) {
-		    activateWindow( c->windowWidget(), FALSE );
+		    activateWindow( c->windowWidget(), false );
 		    break;
 		}
 	    }
@@ -1400,17 +1400,17 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 
 		if ( style().styleHint(TQStyle::SH_Workspace_FillSpaceOnMaximize, this)) {
 		    TQWorkspaceChild *wc = (TQWorkspaceChild *)o;
-		    wc->widgetResizeHandler->setActive( TRUE );
+		    wc->widgetResizeHandler->setActive( true );
 		    if ( wc->titlebar )
-			wc->titlebar->setMovable( TRUE );
+			wc->titlebar->setMovable( true );
 		} else {
 		    hideMaximizeControls();
 		}
 #ifndef TQT_NO_WIDGET_TOPEXTRA
-		inCaptionChange = TRUE;
+		inCaptionChange = true;
 		if ( !!d->topCaption )
 		    topLevelWidget()->setCaption( d->topCaption );
-		inCaptionChange = FALSE;
+		inCaptionChange = false;
 #endif
 	    }
 	}
@@ -1426,7 +1426,7 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 	    break;
 
 #ifndef TQT_NO_WIDGET_TOPEXTRA
-	inCaptionChange = TRUE;
+	inCaptionChange = true;
 	if ( o == topLevelWidget() ) {
 	    TQWidget *tlw = (TQWidget*)o;
 	    if ( !d->maxWindow
@@ -1437,7 +1437,7 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 	if ( d->maxWindow && !!d->topCaption )
 	    topLevelWidget()->setCaption( tr("%1 - [%2]")
 		.arg(d->topCaption).arg(d->maxWindow->caption()));
-	inCaptionChange = FALSE;
+	inCaptionChange = false;
 #endif
 
 	break;
@@ -1472,7 +1472,7 @@ void TQWorkspace::showMaximizeControls()
     TQWidget* w = parentWidget();
     TQObjectList * l = 0;
     while ( !l && w ) {
-	l = w->queryList( "TQMenuBar", 0, FALSE, FALSE );
+	l = w->queryList( "TQMenuBar", 0, false, false );
 	w = w->parentWidget();
 	if ( l && !l->count() ) {
 	    delete l;
@@ -1484,7 +1484,7 @@ void TQWorkspace::showMaximizeControls()
     if ( !l || !l->count() ) {
 	if ( l )
 	    delete l;
-	l = topLevelWidget()->queryList( "TQMenuBar", 0, 0, TRUE );
+	l = topLevelWidget()->queryList( "TQMenuBar", 0, 0, true );
     }
     if ( l && l->count() )
 	b = (TQMenuBar *)l->first();
@@ -1544,7 +1544,7 @@ void TQWorkspace::showMaximizeControls()
     }
     if ( !d->active && d->becomeActive ) {
 	d->active = (TQWorkspaceChild*)d->becomeActive->parentWidget();
-	d->active->setActive( TRUE );
+	d->active->setActive( true );
 	d->becomeActive = 0;
 	emit windowActivated( d->active->windowWidget() );
     }
@@ -1604,12 +1604,12 @@ void TQWorkspace::hideMaximizeControls()
 */
 void TQWorkspace::closeActiveWindow()
 {
-    setUpdatesEnabled( FALSE );
+    setUpdatesEnabled( false );
     if ( d->maxWindow && d->maxWindow->windowWidget() )
 	d->maxWindow->windowWidget()->close();
     else if ( d->active && d->active->windowWidget() )
 	d->active->windowWidget()->close();
-    setUpdatesEnabled( TRUE );
+    setUpdatesEnabled( true );
     updateWorkspace();
 }
 
@@ -1623,7 +1623,7 @@ void TQWorkspace::closeActiveWindow()
 */
 void TQWorkspace::closeAllWindows()
 {
-    bool did_close = TRUE;
+    bool did_close = true;
     TQPtrListIterator<TQWorkspaceChild> it( d->windows );
     TQWorkspaceChild *c = 0;
     while ( ( c = it.current() ) && did_close ) {
@@ -1696,15 +1696,15 @@ void TQWorkspace::operationMenuAboutToShow()
     d->popup->setItemEnabled( 5, windowWidget->testWFlags( WStyle_Maximize ) && canResize );
 
     if ( d->active == d->maxWindow ) {
-	d->popup->setItemEnabled( 2, FALSE );
-	d->popup->setItemEnabled( 3, FALSE );
-	d->popup->setItemEnabled( 5, FALSE );
+	d->popup->setItemEnabled( 2, false );
+	d->popup->setItemEnabled( 3, false );
+	d->popup->setItemEnabled( 5, false );
     } else if ( d->active->isVisible() ){
-	d->popup->setItemEnabled( 1, FALSE );
+	d->popup->setItemEnabled( 1, false );
     } else {
-	d->popup->setItemEnabled( 2, FALSE );
-	d->popup->setItemEnabled( 3, FALSE );
-	d->popup->setItemEnabled( 4, FALSE );
+	d->popup->setItemEnabled( 2, false );
+	d->popup->setItemEnabled( 3, false );
+	d->popup->setItemEnabled( 4, false );
     }
 }
 
@@ -1780,7 +1780,7 @@ void TQWorkspace::activateNextWindow()
 	return;
     if ( !d->active ) {
 	if ( d->focus.first() )
-	    activateWindow( d->focus.first()->windowWidget(), FALSE );
+	    activateWindow( d->focus.first()->windowWidget(), false );
 	return;
     }
 
@@ -1789,7 +1789,7 @@ void TQWorkspace::activateNextWindow()
     a = a % d->focus.count();
 
     if ( d->focus.at( a ) )
-	activateWindow( d->focus.at( a )->windowWidget(), FALSE );
+	activateWindow( d->focus.at( a )->windowWidget(), false );
     else
 	activateWindow(0);
 }
@@ -1810,7 +1810,7 @@ void TQWorkspace::activatePrevWindow()
 	return;
     if ( !d->active ) {
 	if ( d->focus.last() )
-	    activateWindow( d->focus.first()->windowWidget(), FALSE );
+	    activateWindow( d->focus.first()->windowWidget(), false );
 	else
 	    activateWindow( 0 );
 
@@ -1822,7 +1822,7 @@ void TQWorkspace::activatePrevWindow()
 	a = d->focus.count()-1;
 
     if ( d->focus.at( a ) )
-	activateWindow( d->focus.at( a )->windowWidget(), FALSE );
+	activateWindow( d->focus.at( a )->windowWidget(), false );
     else
 	activateWindow( 0 );
 }
@@ -1847,17 +1847,17 @@ void TQWorkspace::activatePrevWindow()
 */
 void TQWorkspace::cascade()
 {
-    blockSignals(TRUE);
+    blockSignals(true);
     if  ( d->maxWindow )
 	d->maxWindow->showNormal();
 
     if ( d->vbar ) {
-	d->vbar->blockSignals( TRUE );
+	d->vbar->blockSignals( true );
 	d->vbar->setValue( 0 );
-	d->vbar->blockSignals( FALSE );
-	d->hbar->blockSignals( TRUE );
+	d->vbar->blockSignals( false );
+	d->hbar->blockSignals( true );
 	d->hbar->setValue( 0 );
-	d->hbar->blockSignals( FALSE );
+	d->hbar->blockSignals( false );
 	scrollBarChanged();
     }
 
@@ -1874,12 +1874,12 @@ void TQWorkspace::cascade()
     int x = 0;
     int y = 0;
 
-    setUpdatesEnabled( FALSE );
+    setUpdatesEnabled( false );
     TQPtrListIterator<TQWorkspaceChild> it( widgets );
     while ( it.current () ) {
 	TQWorkspaceChild *child = it.current();
 	++it;
-	child->setUpdatesEnabled( FALSE );
+	child->setUpdatesEnabled( false );
 	TQSize prefSize = child->windowWidget()->sizeHint().expandedTo( child->windowWidget()->minimumSizeHint() );
 
 	if ( !prefSize.isValid() )
@@ -1901,11 +1901,11 @@ void TQWorkspace::cascade()
 	x += xoffset;
 	y += yoffset;
 	child->internalRaise();
-	child->setUpdatesEnabled( TRUE );
+	child->setUpdatesEnabled( true );
     }
-    setUpdatesEnabled( TRUE );
+    setUpdatesEnabled( true );
     updateWorkspace();
-    blockSignals(FALSE);
+    blockSignals(false);
 }
 
 /*!
@@ -1915,18 +1915,18 @@ void TQWorkspace::cascade()
 */
 void TQWorkspace::tile()
 {
-    blockSignals(TRUE);
+    blockSignals(true);
     TQWidget *oldActive = d->active ? d->active->windowWidget() : 0;
     if  ( d->maxWindow )
 	d->maxWindow->showNormal();
 
     if ( d->vbar ) {
-	d->vbar->blockSignals( TRUE );
+	d->vbar->blockSignals( true );
 	d->vbar->setValue( 0 );
-	d->vbar->blockSignals( FALSE );
-	d->hbar->blockSignals( TRUE );
+	d->vbar->blockSignals( false );
+	d->hbar->blockSignals( true );
 	d->hbar->setValue( 0 );
-	d->hbar->blockSignals( FALSE );
+	d->hbar->blockSignals( false );
 	scrollBarChanged();
     }
 
@@ -1955,7 +1955,7 @@ void TQWorkspace::tile()
     int add = cols * rows - n;
     bool* used = new bool[ cols*rows ];
     for ( int i = 0; i < rows*cols; i++ )
-	used[i] = FALSE;
+	used[i] = false;
 
     int row = 0;
     int col = 0;
@@ -1988,7 +1988,7 @@ void TQWorkspace::tile()
 	} else {
 	    c->showNormal();
 	    tqApp->sendPostedEvents( 0, TQEvent::ShowNormal );
-	    used[row*cols+col] = TRUE;
+	    used[row*cols+col] = true;
             TQSize sz(w, h);
             TQSize bsize(c->baseSize());
             sz = sz.expandedTo(c->windowWidget()->minimumSize()).boundedTo(c->windowWidget()->maximumSize());
@@ -1998,7 +1998,7 @@ void TQWorkspace::tile()
                 if (sz.height() == h + bsize.height()) // no relevant constrains
                     sz.rheight() *= 2;
 		c->setGeometry(col*w + col*bsize.width(), row*h + row*bsize.height(), sz.width(), sz.height());
-		used[(row+1)*cols+col] = TRUE;
+		used[(row+1)*cols+col] = true;
 		add--;
 	    } else {
 		c->setGeometry(col*w + col*bsize.width(), row*h + row*bsize.height(), sz.width(), sz.height());
@@ -2016,7 +2016,7 @@ void TQWorkspace::tile()
 
     activateWindow( oldActive );
     updateWorkspace();
-    blockSignals(FALSE);
+    blockSignals(false);
 }
 
 TQWorkspaceChild::TQWorkspaceChild( TQWidget* window, TQWorkspace *parent,
@@ -2026,14 +2026,14 @@ TQWorkspaceChild::TQWorkspaceChild( TQWidget* window, TQWorkspace *parent,
 	       WStyle_NoBorder ) | WStyle_Customize | WDestructiveClose | WNoMousePropagation | WSubWindow )
 {
     statusbar = 0;
-    setMouseTracking( TRUE );
-    act = FALSE;
+    setMouseTracking( true );
+    act = false;
     iconw = 0;
     lastfocusw = 0;
-    shademode = FALSE;
+    shademode = false;
     titlebar = 0;
-    snappedRight = FALSE;
-    snappedDown = FALSE;
+    snappedRight = false;
+    snappedDown = false;
 
     if (window) {
 	switch (window->focusPolicy()) {
@@ -2137,10 +2137,10 @@ TQWorkspaceChild::TQWorkspaceChild( TQWidget* window, TQWorkspace *parent,
 	widgetResizeHandler->setExtraHeight( th + contentsRect().y() - frameWidth() );
     if(parent->windowMode() == TQWorkspace::TopLevel && isTopLevel()) {
 	move(0, 0);
-	widgetResizeHandler->setActive( FALSE );
+	widgetResizeHandler->setActive( false );
     }
     if ( childWidget->minimumSize() == childWidget->maximumSize() )
-	widgetResizeHandler->setActive( TQWidgetResizeHandler::Resize, FALSE );
+	widgetResizeHandler->setActive( TQWidgetResizeHandler::Resize, false );
     setBaseSize( baseSize() );
 }
 
@@ -2173,7 +2173,7 @@ bool TQWorkspaceChild::event( TQEvent *e )
 		if(!windowWidget()->close()) {
 		    if(((TQWorkspace*) parentWidget() )->d->active == this)
 			((TQWorkspace*) parentWidget() )->activatePrevWindow();
-		    return TRUE;
+		    return true;
 		}
 	    }
 	    break;
@@ -2210,7 +2210,7 @@ void TQWorkspaceChild::setStatusBar( TQStatusBar *sb )
 	if(sb) {
 	    sb->show();
 	    if(sb != statusbar) {
-		sb->reparent(this, TQPoint(0, height()), TRUE);
+		sb->reparent(this, TQPoint(0, height()), true);
 		newsize = TQSize(width(), height() + sb->height());
 	    }
 	}
@@ -2317,7 +2317,7 @@ bool TQWorkspaceChild::eventFilter( TQObject * o, TQEvent * e)
     // for all widgets except the window, that's the only thing we
     // process, and if we have no childWidget we skip totally
     if ( o != childWidget || childWidget == 0 )
-	return FALSE;
+	return false;
 
     switch ( e->type() ) {
     case TQEvent::Show:
@@ -2342,7 +2342,7 @@ bool TQWorkspaceChild::eventFilter( TQObject * o, TQEvent * e)
 	    windowWidget()->resize( windowWidget()->maximumSize() );
             ((TQWorkspace*)windowWidget())->clearWState(WState_Maximized);
             if (titlebar)
-                titlebar->repaint(FALSE);
+                titlebar->repaint(false);
 	    break;
 	}
 	if ( windowWidget()->testWFlags( WStyle_Maximize ) && !windowWidget()->testWFlags( WStyle_Tool ) )
@@ -2422,14 +2422,14 @@ bool TQWorkspaceChild::eventFilter( TQObject * o, TQEvent * e)
 
     case TQEvent::WindowDeactivate:
 	if ( titlebar )
-	    titlebar->setActive( FALSE );
-	repaint( FALSE );
+	    titlebar->setActive( false );
+	repaint( false );
 	break;
 
     case TQEvent::WindowActivate:
 	if ( titlebar )
 	    titlebar->setActive( act );
-	repaint( FALSE );
+	repaint( false );
 	break;
 
     default:
@@ -2480,10 +2480,10 @@ bool TQWorkspaceChild::focusNextPrevChild( bool next )
     }
 
     if ( !candidate )
-	return FALSE;
+	return false;
 
     candidate->setFocus();
-    return TRUE;
+    return true;
 }
 
 void TQWorkspaceChild::childEvent( TQChildEvent*  e)
@@ -2562,7 +2562,7 @@ void TQWorkspaceChild::setActive( bool b )
 	titlebar->setActive( act );
     if ( iconw )
 	iconw->setActive( act );
-    repaint( FALSE );
+    repaint( false );
 
     TQObjectList* ol = childWidget->queryList( "TQWidget" );
     if ( act ) {
@@ -2690,7 +2690,7 @@ void TQWorkspaceChild::showShaded()
 	fake->clearWState( WState_Minimized );
 	clearWState( WState_Minimized );
 
-	shademode = FALSE;
+	shademode = false;
 	resize( shadeRestore );
 	setMinimumSize( shadeRestoreMin );
 	style().polish(this);
@@ -2698,7 +2698,7 @@ void TQWorkspaceChild::showShaded()
 	shadeRestore = size();
 	shadeRestoreMin = minimumSize();
 	setMinimumHeight(0);
-	shademode = TRUE;
+	shademode = true;
 	TQWorkspaceChild* fake = (TQWorkspaceChild*)windowWidget();
 	fake->setWState( WState_Minimized );
 	setWState( WState_Minimized );
@@ -2758,13 +2758,13 @@ void TQWorkspaceChild::setCaption( const TQString& cap )
 
 void TQWorkspaceChild::internalRaise()
 {
-    setUpdatesEnabled( FALSE );
+    setUpdatesEnabled( false );
     if ( iconw )
 	iconw->parentWidget()->raise();
     raise();
 
     if ( !windowWidget() || windowWidget()->testWFlags( WStyle_StaysOnTop ) ) {
-	setUpdatesEnabled( TRUE );
+	setUpdatesEnabled( true );
 	return;
     }
 
@@ -2777,7 +2777,7 @@ void TQWorkspaceChild::internalRaise()
 	     c->windowWidget()->testWFlags( WStyle_StaysOnTop ) )
 	     c->raise();
     }
-    setUpdatesEnabled( TRUE );
+    setUpdatesEnabled( true );
 }
 
 void TQWorkspaceChild::move( int x, int y )
@@ -2795,15 +2795,15 @@ void TQWorkspaceChild::move( int x, int y )
 	    ny = 0;
 	if ( TQABS( x + width() - parentWidget()->width() ) < dx ) {
 	    nx = parentWidget()->width() - width();
-	    snappedRight = TRUE;
+	    snappedRight = true;
 	} else
-	    snappedRight = FALSE;
+	    snappedRight = false;
 
 	if ( TQABS( y + height() - parentWidget()->height() ) < dy ) {
 	    ny = parentWidget()->height() - height();
-	    snappedDown = TRUE;
+	    snappedDown = true;
 	} else
-	    snappedDown = FALSE;
+	    snappedDown = false;
     }
     TQFrame::move( nx, ny );
 }
@@ -2817,11 +2817,11 @@ bool TQWorkspace::scrollBarsEnabled() const
     \property TQWorkspace::scrollBarsEnabled
     \brief whether the workspace provides scrollbars
 
-    If this property is set to TRUE, it is possible to resize child
+    If this property is set to true, it is possible to resize child
     windows over the right or the bottom edge out of the visible area
     of the workspace. The workspace shows scrollbars to make it
     possible for the user to access those windows. If this property is
-    set to FALSE (the default), resizing windows out of the visible
+    set to false (the default), resizing windows out of the visible
     area of the workspace is not permitted.
 */
 void TQWorkspace::setScrollBarsEnabled( bool enable )
@@ -2875,8 +2875,8 @@ TQRect TQWorkspace::updateWorkspace()
 	    if ( !child->isHidden() )
 		r = r.unite( child->geometry() );
 	}
-	d->vbar->blockSignals( TRUE );
-	d->hbar->blockSignals( TRUE );
+	d->vbar->blockSignals( true );
+	d->hbar->blockSignals( true );
 
 	int hsbExt = d->hbar->sizeHint().height();
 	int vsbExt = d->vbar->sizeHint().width();
@@ -2922,8 +2922,8 @@ TQRect TQWorkspace::updateWorkspace()
 	    d->corner->hide();
 	}
 
-	d->vbar->blockSignals( FALSE );
-	d->hbar->blockSignals( FALSE );
+	d->vbar->blockSignals( false );
+	d->hbar->blockSignals( false );
 
 	cr.setRect( 0, 0, width() - vsbExt, height() - hsbExt );
     }
@@ -2934,14 +2934,14 @@ TQRect TQWorkspace::updateWorkspace()
 	++ii;
 	int x = w->x();
 	int y = w->y();
-	bool m = FALSE;
+	bool m = false;
 	if ( x+w->width() > cr.width() ) {
-	    m = TRUE;
+	    m = true;
 	    x =  cr.width() - w->width();
 	}
 	if ( y+w->height() >  cr.height() ) {
 	    y =  cr.height() - w->height();
-	    m = TRUE;
+	    m = true;
 	}
 	if ( m )
 	    w->move( x, y );

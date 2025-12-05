@@ -233,7 +233,7 @@ void TQFontGbkCodec::fromUnicode(const TQChar *in, unsigned short *out, int leng
 bool TQFontGbkCodec::canEncode( TQChar ch ) const
 {
     if (ch.unicode() >= 0x4e00 && ch.unicode() <= 0x9fa5)
-        return TRUE;
+        return true;
     uchar buf[4];
     int len = qt_UnicodeToGbk( ch.unicode(), buf );
     //tqDebug("TQFontGbkCodec::canEncode( TQChar ch = %02X%02X )", ch.row(), ch.cell());
