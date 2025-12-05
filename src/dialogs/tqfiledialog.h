@@ -108,8 +108,8 @@ class TQ_EXPORT TQFileDialog : public TQDialog
 
 public:
     TQFileDialog( const TQString& dirName, const TQString& filter = TQString::null,
-		 TQWidget* parent=0, const char* name=0, bool modal = FALSE );
-    TQFileDialog( TQWidget* parent=0, const char* name=0, bool modal = FALSE );
+		 TQWidget* parent=0, const char* name=0, bool modal = false );
+    TQFileDialog( TQWidget* parent=0, const char* name=0, bool modal = false );
     ~TQFileDialog();
 
     // recommended static functions
@@ -119,26 +119,26 @@ public:
 				    TQWidget *parent = 0, const char* name = 0,
 				    const TQString &caption = TQString::null,
 				    TQString *selectedFilter = 0,
-				    bool resolveSymlinks = TRUE);
+				    bool resolveSymlinks = true);
     static TQString getSaveFileName( const TQString &initially = TQString::null,
 				    const TQString &filter = TQString::null,
 				    TQWidget *parent = 0, const char* name = 0,
 				    const TQString &caption = TQString::null,
 				    TQString *selectedFilter = 0,
-				    bool resolveSymlinks = TRUE);
+				    bool resolveSymlinks = true);
     static TQString getExistingDirectory( const TQString &dir = TQString::null,
 					 TQWidget *parent = 0,
 					 const char* name = 0,
 					 const TQString &caption = TQString::null,
-					 bool dirOnly = TRUE,
-					 bool resolveSymlinks = TRUE);
+					 bool dirOnly = true,
+					 bool resolveSymlinks = true);
     static TQStringList getOpenFileNames( const TQString &filter= TQString::null,
 					 const TQString &dir = TQString::null,
 					 TQWidget *parent = 0,
 					 const char* name = 0,
 					 const TQString &caption = TQString::null,
 					 TQString *selectedFilter = 0,
-					 bool resolveSymlinks = TRUE);
+					 bool resolveSymlinks = true);
 
     // other static functions
 
@@ -208,7 +208,7 @@ protected:
     void keyPressEvent( TQKeyEvent * );
 
     void addWidgets( TQLabel *, TQWidget *, TQPushButton * );
-    void addToolButton( TQButton *b, bool separator = FALSE );
+    void addToolButton( TQButton *b, bool separator = false );
     void addLeftWidget( TQWidget *w );
     void addRightWidget( TQWidget *w );
 
@@ -331,7 +331,7 @@ private:
     static TQStringList macGetOpenFileNames( const TQString &, TQString*,
 					    TQWidget *, const char *,
 					    const TQString&, TQString *,
-					    bool = TRUE, bool = FALSE );
+					    bool = true, bool = false );
 #endif
 
 

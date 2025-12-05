@@ -147,7 +147,7 @@ TQServerSocket::TQServerSocket( TQObject *parent, const char *name )
 
 
 /*!
-    Returns TRUE if the construction succeeded; otherwise returns FALSE.
+    Returns true if the construction succeeded; otherwise returns false.
 */
 bool TQServerSocket::ok() const
 {
@@ -166,7 +166,7 @@ void TQServerSocket::init( const TQHostAddress & address, TQ_UINT16 port, int ba
     // same address-port is in TIME_WAIT. Under Windows this is possible anyway
     // -- furthermore, the meaning of reusable is different: it means that you
     // can use the same address-port for multiple listening sockets.
-    d->s->setAddressReusable( TRUE );
+    d->s->setAddressReusable( true );
 #endif
     if ( d->s->bind( address, port )
       && d->s->listen( backlog ) )
@@ -219,7 +219,7 @@ void TQServerSocket::incomingConnection( int )
 /*!
     Returns the port number on which this server socket listens. This
     is always non-zero; if you specify 0 in the constructor,
-    TQServerSocket will pick a non-zero port itself. ok() must be TRUE
+    TQServerSocket will pick a non-zero port itself. ok() must be true
     before calling this function.
 
     \sa address() TQSocketDevice::port()
@@ -245,7 +245,7 @@ int TQServerSocket::socket() const
 
 /*!
     Returns the address on which this object listens, or 0.0.0.0 if
-    this object listens on more than one address. ok() must be TRUE
+    this object listens on more than one address. ok() must be true
     before calling this function.
 
     \sa port() TQSocketDevice::address()

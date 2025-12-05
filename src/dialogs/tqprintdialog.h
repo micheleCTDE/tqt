@@ -61,7 +61,7 @@ public:
     static bool getPrinterSetup( TQPrinter *, TQWidget* = 0 );
     static void setGlobalPrintDialog( TQPrintDialog * );
 
-    void setPrinter( TQPrinter *, bool = FALSE );
+    void setPrinter( TQPrinter *, bool = false );
     TQPrinter * printer() const;
 
     void addButton( TQPushButton *but );

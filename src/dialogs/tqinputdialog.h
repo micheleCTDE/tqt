@@ -61,7 +61,7 @@ private:
     enum Type { LineEdit, SpinBox, ComboBox, EditableComboBox };
 
     TQInputDialog( const TQString &label, TQWidget* parent=0, const char* name=0,
-		 bool modal = TRUE, Type type = LineEdit ); //### 4.0: widget flag!
+		 bool modal = true, Type type = LineEdit ); //### 4.0: widget flag!
     ~TQInputDialog();
 
     TQLineEdit *lineEdit() const;
@@ -83,7 +83,7 @@ public:
 			     double minValue = -2147483647, double maxValue = 2147483647,
 			     int decimals = 1, bool *ok = 0, TQWidget *parent = 0, const char *name = 0 );
     static TQString getItem( const TQString &caption, const TQString &label, const TQStringList &list,
-			    int current = 0, bool editable = TRUE,
+			    int current = 0, bool editable = true,
 			    bool *ok = 0, TQWidget *parent = 0, const char *name = 0 );
 
 private slots:

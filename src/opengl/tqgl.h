@@ -304,12 +304,12 @@ public:
 #ifndef Q_QDOC
     virtual void setContext( TQGLContext* context,
 			     const TQGLContext* shareContext = 0,
-			     bool deleteOldContext = TRUE );
+			     bool deleteOldContext = true );
 #endif
 
     virtual TQPixmap renderPixmap( int w = 0, int h = 0,
-				  bool useContext = FALSE );
-    virtual TQImage grabFrameBuffer( bool withAlpha = FALSE );
+				  bool useContext = false );
+    virtual TQImage grabFrameBuffer( bool withAlpha = false );
 
     virtual void makeOverlayCurrent();
     const TQGLContext* overlayContext() const;
@@ -318,7 +318,7 @@ public:
 
     void setMouseTracking( bool enable );
     virtual void  reparent( TQWidget* parent, WFlags f, const TQPoint& p,
-			    bool showIt = FALSE );
+			    bool showIt = false );
 
     const TQGLColormap & colormap() const;
     void  setColormap( const TQGLColormap & map );
@@ -384,8 +384,8 @@ private:
 
     void macInternalRecreateContext( TQGLContext *ctx,
 				     const TQGLContext* = NULL,
-				     bool update = TRUE );
-    bool macInternalDoubleBuffer( bool fix = TRUE );
+				     bool update = true );
+    bool macInternalDoubleBuffer( bool fix = true );
     virtual void setRegionDirty( bool );
     virtual void macWidgetChangedWindow();
 #endif

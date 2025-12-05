@@ -65,7 +65,7 @@ public:
 
 private:
     ~TQColorDialog();
-    TQColorDialog( TQWidget* parent=0, const char* name=0, bool modal=FALSE );
+    TQColorDialog( TQWidget* parent=0, const char* name=0, bool modal=false );
 
     void setColor( const TQColor& );
     TQColor color() const;
@@ -75,7 +75,7 @@ private:
     void setSelectedAlpha( int );
     int selectedAlpha() const;
 
-    void showCustom( bool=TRUE );
+    void showCustom( bool=true );
 
 private:	// Disabled copy constructor and operator=
     TQColorDialogPrivate *d;
