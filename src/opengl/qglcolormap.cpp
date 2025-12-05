@@ -234,7 +234,7 @@ TQColor TQGLColormap::entryColor( int idx ) const
 }
 
 /*!
-    Returns TRUE if the colormap is empty; otherwise returns FALSE. A
+    Returns true if the colormap is empty; otherwise returns false. A
     colormap with no color values set is considered to be empty.
 */
 bool TQGLColormap::isEmpty() const

@@ -67,7 +67,7 @@ public:
     TQMessageBox( TQWidget* parent=0, const char* name=0 );
     TQMessageBox( const TQString& caption, const TQString &text, Icon icon,
 		 int button0, int button1, int button2,
-		 TQWidget* parent=0, const char* name=0, bool modal=TRUE,
+		 TQWidget* parent=0, const char* name=0, bool modal=true,
 		 WFlags f=WStyle_DialogBorder  );
     ~TQMessageBox();
 

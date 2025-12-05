@@ -51,7 +51,7 @@ class TQ_EXPORT TQSemiModal : public TQDialog
 {
     TQ_OBJECT
 public:
-    TQSemiModal( TQWidget* parent=0, const char* name=0, bool modal=FALSE, WFlags f=0 )
+    TQSemiModal( TQWidget* parent=0, const char* name=0, bool modal=false, WFlags f=0 )
 	: TQDialog( parent, name, modal, f ) { }
 
 private:	// Disabled copy constructor and operator=

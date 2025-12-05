@@ -117,7 +117,7 @@ static void deleteStaticcTQErrorMessage() // post-routine
     }
 }
 
-static bool metFatal = FALSE;
+static bool metFatal = false;
 
 void jump( TQtMsgType t, const char * m )
 {
@@ -169,7 +169,7 @@ TQErrorMessage::TQErrorMessage( TQWidget * parent, const char * name )
     errors = new TQErrorMessageTextView( this, "errors" );
     grid->addWidget( errors, 0, 1 );
     again = new TQCheckBox( tr( "&Show this message again" ), this, "again" );
-    again->setChecked( TRUE );
+    again->setChecked( true );
     grid->addWidget( again, 1, 1, AlignTop + AlignAuto );
     ok = new TQPushButton( tr( "&OK" ), this, "ok" );
     connect( ok, TQ_SIGNAL(clicked()), this, TQ_SLOT(accept()) );
@@ -244,10 +244,10 @@ bool TQErrorMessage::nextPending()
 	pending->remove( pending->begin() );
 	if ( !p.isEmpty() && !doNotShow->find( p ) ) {
 	    errors->setText( p );
-	    return TRUE;
+	    return true;
 	}
     }
-    return FALSE;
+    return false;
 }
 
 
