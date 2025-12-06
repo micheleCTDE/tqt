@@ -963,7 +963,7 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
 	break;
 
     case PE_StatusBarSection:
-	qDrawShadeRect( p, r, cg, TRUE, 1, 0, 0 );
+	qDrawShadeRect( p, r, cg, true, 1, 0, 0 );
 	break;
 
     case PE_ButtonCommand:
@@ -1162,14 +1162,14 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
 	int lw = opt.isDefault() ? pixelMetric(PM_DockWindowFrameWidth, ceData, elementFlags)
 		    : opt.lineWidth();
 
-	qDrawShadePanel(p, r, cg, FALSE, lw);
+	qDrawShadePanel(p, r, cg, false, lw);
 	break; }
 
     case PE_PanelMenuBar: {
 	int lw = opt.isDefault() ? pixelMetric(PM_MenuBarFrameWidth, ceData, elementFlags)
 		    : opt.lineWidth();
 
-	qDrawShadePanel(p, r, cg, FALSE, lw, &cg.brush(TQColorGroup::Button));
+	qDrawShadePanel(p, r, cg, false, lw, &cg.brush(TQColorGroup::Button));
 	break; }
 
     case PE_SizeGrip: {
@@ -1555,7 +1555,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 	}
 #endif // TQT_NO_TOOLBOX
     case CE_ProgressBarGroove:
-	qDrawShadePanel(p, r, cg, TRUE, 1, &cg.brush(TQColorGroup::Background));
+	qDrawShadePanel(p, r, cg, true, 1, &cg.brush(TQColorGroup::Background));
 	break;
 
 #ifndef TQT_NO_PROGRESSBAR
@@ -1726,14 +1726,14 @@ void TQCommonStyle::drawControl( ControlElement element,
 			    pr.addCoords( 0, 1, 0, -fh-3 );
 			    tr.addCoords( 0, pr.bottom(), 0, -3 );
 			    pr.moveBy(shiftX, shiftY);
-			    drawItem( p, pr, AlignCenter, cg, TRUE, &pm, TQString::null );
+			    drawItem( p, pr, AlignCenter, cg, true, &pm, TQString::null );
 			    alignment |= AlignCenter;
 			} else {
 			    pr.setWidth( pm.width() + 8 );
 			    tr.addCoords( pr.right(), 0, 0, 0 );
 			    pr.moveBy(shiftX, shiftY);
 
-			    drawItem( p, pr, AlignCenter, cg, TRUE, &pm, TQString::null );
+			    drawItem( p, pr, AlignCenter, cg, true, &pm, TQString::null );
 			    alignment |= AlignLeft | AlignVCenter;
 			}
 
@@ -1743,7 +1743,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 				  ceData.textLabel.length(), &btext);
 		    } else {
 			rect.moveBy(shiftX, shiftY);
-			drawItem( p, rect, AlignCenter, cg, TRUE, &pm, TQString::null );
+			drawItem( p, rect, AlignCenter, cg, true, &pm, TQString::null );
 		    }
 		}
 	    }
@@ -2330,7 +2330,7 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 	    }
 
 	    TQRect ir;
-	    bool down = FALSE;
+	    bool down = false;
 	    TQPixmap pm;
 
 	    if ( controls & SC_TitleBarCloseButton ) {
@@ -2351,7 +2351,7 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 		if( down )
 		    p->translate( pixelMetric(PM_ButtonShiftHorizontal, ceData, elementFlags, widget),
 				  pixelMetric(PM_ButtonShiftVertical, ceData, elementFlags, widget) );
-		drawItem( p, ir, AlignCenter, ceData.colorGroup, TRUE, &pm, TQString::null );
+		drawItem( p, ir, AlignCenter, ceData.colorGroup, true, &pm, TQString::null );
 		p->restore();
 	    }
 
@@ -2368,7 +2368,7 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 		    if( down )
 			p->translate( pixelMetric(PM_ButtonShiftHorizontal, ceData, elementFlags, widget),
 				      pixelMetric(PM_ButtonShiftVertical, ceData, elementFlags, widget) );
-    		    drawItem( p, ir, AlignCenter, ceData.colorGroup, TRUE, &pm, TQString::null );
+    		    drawItem( p, ir, AlignCenter, ceData.colorGroup, true, &pm, TQString::null );
 		    p->restore();
 		}
 
@@ -2389,7 +2389,7 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 		    if( down )
 			p->translate( pixelMetric(PM_ButtonShiftHorizontal, ceData, elementFlags, widget),
 				      pixelMetric(PM_ButtonShiftVertical, ceData, elementFlags, widget) );
-		    drawItem( p, ir, AlignCenter, ceData.colorGroup, TRUE, &pm, TQString::null );
+		    drawItem( p, ir, AlignCenter, ceData.colorGroup, true, &pm, TQString::null );
 		    p->restore();
 		}
 
@@ -2404,7 +2404,7 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 		    if( down )
 			p->translate( pixelMetric(PM_ButtonShiftHorizontal, ceData, elementFlags, widget),
 				      pixelMetric(PM_ButtonShiftVertical, ceData, elementFlags, widget) );
-		    drawItem( p, ir, AlignCenter, ceData.colorGroup, TRUE, &pm, TQString::null );
+		    drawItem( p, ir, AlignCenter, ceData.colorGroup, true, &pm, TQString::null );
 		    p->restore();
 		}
 
@@ -2419,7 +2419,7 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 		    if( down )
 			p->translate( pixelMetric(PM_ButtonShiftHorizontal, ceData, elementFlags, widget),
 				      pixelMetric(PM_ButtonShiftVertical, ceData, elementFlags, widget) );
-		    drawItem( p, ir, AlignCenter, ceData.colorGroup, TRUE, &pm, TQString::null );
+		    drawItem( p, ir, AlignCenter, ceData.colorGroup, true, &pm, TQString::null );
 		    p->restore();
 		}
 	    }
@@ -2427,7 +2427,7 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 	    if ( controls & SC_TitleBarSysMenu ) {
 		if ( !ceData.icon.isNull() ) {
 		    ir = visualRect( querySubControlMetrics( CC_TitleBar, ceData, elementFlags, SC_TitleBarSysMenu, TQStyleOption::Default, widget ), ceData, elementFlags );
-		    drawItem( p, ir, AlignCenter, ceData.colorGroup, TRUE, (ceData.icon.isNull())?NULL:&ceData.icon, TQString::null );
+		    drawItem( p, ir, AlignCenter, ceData.colorGroup, true, (ceData.icon.isNull())?NULL:&ceData.icon, TQString::null );
 		}
 	    }
 #endif
@@ -2441,7 +2441,7 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 	PrimitiveElement pe;
 
 	if ( controls & SC_SpinWidgetFrame )
-	    qDrawWinPanel( p, r, cg, TRUE ); //cstyle == Sunken );
+	    qDrawWinPanel( p, r, cg, true ); //cstyle == Sunken );
 
 	if ( controls & SC_SpinWidgetUp ) {
 	    flags = Style_Default | Style_Enabled;

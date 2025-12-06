@@ -150,7 +150,7 @@ TQWidget * TQEditorFactory::createEditor( TQWidget * parent, const TQVariant & v
 	case TQVariant::CString:
 	case TQVariant::Double:
 	    w = new TQLineEdit( parent, "qt_editor_double" );
-	    ((TQLineEdit*)w)->setFrame( FALSE );
+	    ((TQLineEdit*)w)->setFrame( false );
 	    break;
 	case TQVariant::Date:
 	    w = new TQDateEdit( parent, "qt_editor_date" );

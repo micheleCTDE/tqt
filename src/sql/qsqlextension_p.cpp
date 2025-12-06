@@ -52,12 +52,12 @@ TQSqlExtension::~TQSqlExtension()
 
 bool TQSqlExtension::prepare( const TQString& /*query*/ )
 {
-    return FALSE;
+    return false;
 }
 
 bool TQSqlExtension::exec()
 {
-    return FALSE;
+    return false;
 }
 
 void TQSqlExtension::bindValue( const TQString& placeholder, const TQVariant& val, TQSql::ParameterType tp )

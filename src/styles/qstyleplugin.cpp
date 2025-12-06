@@ -147,7 +147,7 @@ TQStyle *TQStylePluginPrivate::create( const TQString &key )
 
 bool TQStylePluginPrivate::init()
 {
-    return TRUE;
+    return true;
 }
 
 void TQStylePluginPrivate::cleanup()

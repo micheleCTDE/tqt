@@ -86,7 +86,7 @@ public:
     TQStringList  sort() const;
     virtual void setFilter( const TQString& filter );
     TQString filter() const;
-    virtual void setCursor( TQSqlCursor* cursor, bool autoDelete = FALSE );
+    virtual void setCursor( TQSqlCursor* cursor, bool autoDelete = false );
     TQSqlCursor* cursor() const;
 
     virtual void setAutoDelete( bool enable );

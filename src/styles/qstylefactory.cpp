@@ -85,7 +85,7 @@ TQPluginManager<TQStyleFactoryInterface> *TQStyleFactoryPrivate::manager = 0;
 TQStyleFactoryPrivate::TQStyleFactoryPrivate()
 : TQObject( tqApp )
 {
-    manager = new TQPluginManager<TQStyleFactoryInterface>( IID_QStyleFactory, TQApplication::libraryPaths(), "/styles", FALSE );
+    manager = new TQPluginManager<TQStyleFactoryInterface>( IID_QStyleFactory, TQApplication::libraryPaths(), "/styles", false );
 }
 
 TQStyleFactoryPrivate::~TQStyleFactoryPrivate()

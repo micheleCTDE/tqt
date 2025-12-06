@@ -65,7 +65,7 @@ public:
     bool select() { return TQSqlCursor::select(); }
     
 protected:
-    TQSqlIndex primaryIndex( bool = TRUE ) const { return TQSqlIndex(); }
+    TQSqlIndex primaryIndex( bool = true ) const { return TQSqlIndex(); }
     TQSqlIndex index( const TQStringList& ) const { return TQSqlIndex(); }
     TQSqlIndex index( const TQString& ) const { return TQSqlIndex(); }
     TQSqlIndex index( const char* ) const { return TQSqlIndex(); }
@@ -76,20 +76,20 @@ protected:
     void clear() {}
     void setGenerated( const TQString&, bool ) {}
     void setGenerated( int, bool ) {}
-    TQSqlRecord*	editBuffer( bool = FALSE ) { return 0; }
+    TQSqlRecord*	editBuffer( bool = false ) { return 0; }
     TQSqlRecord*	primeInsert() { return 0; }
     TQSqlRecord*	primeUpdate() { return 0; }
     TQSqlRecord*	primeDelete() { return 0; }
-    int	insert( bool = TRUE ) { return 0; }
-    int	update( bool = TRUE ) { return 0; }
-    int	del( bool = TRUE ) { return 0; }
+    int	insert( bool = true ) { return 0; }
+    int	update( bool = true ) { return 0; }
+    int	del( bool = true ) { return 0; }
     void setMode( int ) {}
 
     void setSort( const TQSqlIndex& ) {}
     TQSqlIndex sort() const { return TQSqlIndex(); }
     void setFilter( const TQString& ) {}
     TQString filter() const { return TQString::null; }
-    void setName( const TQString&, bool = TRUE ) {}
+    void setName( const TQString&, bool = true ) {}
     TQString name() const { return TQString::null; }
     TQString toString( const TQString& = TQString::null, const TQString& = "," ) const { return TQString::null; }
     bool select( const TQString &, const TQSqlIndex& = TQSqlIndex() );

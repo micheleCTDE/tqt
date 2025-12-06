@@ -96,7 +96,7 @@ public:
     virtual bool	exec ( const TQString& query );
     virtual TQVariant    value( int i ) const;
 
-    virtual bool	seek( int i, bool relative = FALSE );
+    virtual bool	seek( int i, bool relative = false );
     virtual bool        next();
     virtual bool        prev();
     virtual bool        first();

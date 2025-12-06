@@ -46,7 +46,7 @@
 class TQSqlSelectCursorPrivate
 {
 public:
-    TQSqlSelectCursorPrivate() : populated( FALSE ) {}
+    TQSqlSelectCursorPrivate() : populated( false ) {}
     TQString query;
     bool populated : 1;
 };
@@ -72,7 +72,7 @@ public:
     ...
     TQSqlSelectCursor* cur = new TQSqlSelectCursor( "SELECT id, firstname, lastname FROM author" );
     TQDataTable* table = new TQDataTable( this );
-    table->setSqlCursor( cur, TRUE, TRUE );
+    table->setSqlCursor( cur, true, true );
     table->refresh();
     ...
     cur->exec( "SELECT * FROM books" );
@@ -85,7 +85,7 @@ public:
     Constructs a read only cursor on database \a db using the query \a query.
  */
 TQSqlSelectCursor::TQSqlSelectCursor( const TQString& query, TQSqlDatabase* db )
-    : TQSqlCursor( TQString::null, FALSE, db )
+    : TQSqlCursor( TQString::null, false, db )
 {
     d = new TQSqlSelectCursorPrivate;
     d->query = query;
@@ -140,7 +140,7 @@ void TQSqlSelectCursor::populateCursor()
     TQSqlRecordInfo inf = driver()->recordInfo( *(TQSqlQuery*)this );
     for ( TQSqlRecordInfo::const_iterator it = inf.begin(); it != inf.end(); ++it )
 	TQSqlCursor::append( *it );
-    d->populated = TRUE;
+    d->populated = true;
 }
 
 /*! \fn TQSqlIndex TQSqlSelectCursor::primaryIndex( bool ) const

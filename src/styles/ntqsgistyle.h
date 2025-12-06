@@ -61,7 +61,7 @@ class TQ_EXPORT_STYLE_SGI TQSGIStyle: public TQMotifStyle
 {
     TQ_OBJECT
 public:
-    TQSGIStyle( bool useHighlightCols = FALSE );
+    TQSGIStyle( bool useHighlightCols = false );
     virtual ~TQSGIStyle();
 
 #if !defined(Q_NO_USING_KEYWORD)

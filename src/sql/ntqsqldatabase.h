@@ -134,7 +134,7 @@ public:
 
     static TQSqlDatabase* addDatabase( const TQString& type, const TQString& connectionName = defaultConnection );
     static TQSqlDatabase* addDatabase( TQSqlDriver* driver, const TQString& connectionName = defaultConnection );
-    static TQSqlDatabase* database( const TQString& connectionName = defaultConnection, bool open = TRUE );
+    static TQSqlDatabase* database( const TQString& connectionName = defaultConnection, bool open = true );
     static void          removeDatabase( const TQString& connectionName );
     static void          removeDatabase( TQSqlDatabase* db );
     static bool          contains( const TQString& connectionName = defaultConnection );

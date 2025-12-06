@@ -80,9 +80,9 @@ public:
 
     TQString          toString( const TQString& prefix = TQString::null,
 			       const TQString& sep = ",",
-			       bool verbose = TRUE ) const;
+			       bool verbose = true ) const;
     TQStringList      toStringList( const TQString& prefix = TQString::null,
-				   bool verbose = TRUE ) const;
+				   bool verbose = true ) const;
 
     static TQSqlIndex fromStringList( const TQStringList& l, const TQSqlCursor* cursor );
 

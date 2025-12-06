@@ -88,7 +88,7 @@ public:
     virtual TQSqlRecordInfo	recordInfo( const TQString& tablename ) const;
     virtual TQSqlRecordInfo	recordInfo( const TQSqlQuery& query ) const;
     virtual TQString		nullText() const;
-    virtual TQString		formatValue( const TQSqlField* field, bool trimStrings = FALSE ) const;
+    virtual TQString		formatValue( const TQSqlField* field, bool trimStrings = false ) const;
     TQSqlError			lastError() const;
 
     virtual bool		hasFeature( DriverFeature f ) const = 0;
