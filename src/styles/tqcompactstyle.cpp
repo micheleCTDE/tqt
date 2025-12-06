@@ -331,9 +331,9 @@ void TQCompactStyle::drawPrimitive( PrimitiveElement pe,
 				int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
 
 				if ( act && !dis ) {
-					qDrawShadePanel( p, x, y, checkcol, h, cg, TRUE, 1, &cg.brush( TQColorGroup::Button ) );
+					qDrawShadePanel( p, x, y, checkcol, h, cg, true, 1, &cg.brush( TQColorGroup::Button ) );
 				} else {
-					qDrawShadePanel( p, x, y, checkcol, h, cg, TRUE, 1, &cg.brush( TQColorGroup::Midlight ) );
+					qDrawShadePanel( p, x, y, checkcol, h, cg, true, 1, &cg.brush( TQColorGroup::Midlight ) );
 				}
 			}
 			break;
@@ -341,7 +341,7 @@ void TQCompactStyle::drawPrimitive( PrimitiveElement pe,
 			{
 				int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
 
-				qDrawShadePanel( p, x, y, checkcol, h, cg, FALSE,  1, &cg.brush( TQColorGroup::Button ) );
+				qDrawShadePanel( p, x, y, checkcol, h, cg, false,  1, &cg.brush( TQColorGroup::Button ) );
 			}
 			break;
 		case PE_MenuItemIndicatorCheck:

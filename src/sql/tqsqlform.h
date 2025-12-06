@@ -87,7 +87,7 @@ public slots:
     virtual void writeFields();
 
     virtual void clear();
-    virtual void clearValues( bool nullify = FALSE );
+    virtual void clearValues( bool nullify = false );
 
 protected:
     virtual void insert( TQWidget * widget, TQSqlField * field );

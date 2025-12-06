@@ -59,7 +59,7 @@ class TQ_EXPORT_STYLE_MOTIFPLUS TQMotifPlusStyle : public TQMotifStyle
     TQ_OBJECT
 
 public:
-    TQMotifPlusStyle(bool hoveringHighlight = TRUE);
+    TQMotifPlusStyle(bool hoveringHighlight = true);
     virtual ~TQMotifPlusStyle();
 
     void polish(TQPalette &pal);

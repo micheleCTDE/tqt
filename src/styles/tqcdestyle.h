@@ -59,7 +59,7 @@ class TQ_EXPORT_STYLE_CDE TQCDEStyle : public TQMotifStyle
     TQ_OBJECT
 public:
 
-    TQCDEStyle( bool useHighlightCols = FALSE );
+    TQCDEStyle( bool useHighlightCols = false );
     virtual ~TQCDEStyle();
 
     int pixelMetric( PixelMetric metric, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget = 0 ) const;

@@ -92,7 +92,7 @@ public:
     TQStringList  sort() const;
     void setFilter( const TQString& filter );
     TQString filter() const;
-    virtual void setSqlCursor( TQSqlCursor* cursor, bool autoDelete = FALSE );
+    virtual void setSqlCursor( TQSqlCursor* cursor, bool autoDelete = false );
     TQSqlCursor* sqlCursor() const;
     virtual void setForm( TQSqlForm* form );
     TQSqlForm* form();
@@ -113,7 +113,7 @@ public:
     virtual void setAutoEdit( bool autoEdit );
     bool autoEdit() const;
 
-    virtual bool seek( int i, bool relative = FALSE );
+    virtual bool seek( int i, bool relative = false );
 
 signals:
     void firstRecordAvailable( bool available );

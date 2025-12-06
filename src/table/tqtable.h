@@ -183,7 +183,7 @@ private:
 class TQM_EXPORT_TABLE TQComboTableItem : public TQTableItem
 {
 public:
-    TQComboTableItem( TQTable *table, const TQStringList &list, bool editable = FALSE );
+    TQComboTableItem( TQTable *table, const TQStringList &list, bool editable = false );
     ~TQComboTableItem();
     virtual TQWidget *createEditor() const;
     virtual void setContentFromEditor( TQWidget *w );
@@ -302,8 +302,8 @@ public:
     void ensureCellVisible( int row, int col );
 
     bool isSelected( int row, int col ) const;
-    bool isRowSelected( int row, bool full = FALSE ) const;
-    bool isColumnSelected( int col, bool full = FALSE ) const;
+    bool isRowSelected( int row, bool full = false ) const;
+    bool isColumnSelected( int col, bool full = false ) const;
     int numSelections() const;
     TQTableSelection selection( int num ) const;
     virtual int addSelection( const TQTableSelection &s );
@@ -320,8 +320,8 @@ public:
     bool columnMovingEnabled() const;
     bool rowMovingEnabled() const;
 
-    virtual void sortColumn( int col, bool ascending = TRUE,
-                             bool wholeRows = FALSE );
+    virtual void sortColumn( int col, bool ascending = true,
+                             bool wholeRows = false );
     bool sorting() const;
 
     virtual void takeItem( TQTableItem *i );
@@ -375,14 +375,14 @@ public slots:
     bool isColumnStretchable( int col ) const;
     bool isRowStretchable( int row ) const;
     virtual void setSorting( bool b );
-    virtual void swapRows( int row1, int row2, bool swapHeader = FALSE );
-    virtual void swapColumns( int col1, int col2, bool swapHeader = FALSE );
+    virtual void swapRows( int row1, int row2, bool swapHeader = false );
+    virtual void swapColumns( int col1, int col2, bool swapHeader = false );
     virtual void swapCells( int row1, int col1, int row2, int col2 );
 
     virtual void setLeftMargin( int m );
     virtual void setTopMargin( int m );
     virtual void setCurrentCell( int row, int col );
-    void clearSelection( bool repaint = TRUE );
+    void clearSelection( bool repaint = true );
     virtual void setColumnMovingEnabled( bool b );
     virtual void setRowMovingEnabled( bool b );
 
@@ -400,7 +400,7 @@ public slots:
     virtual void removeColumn( int col );
     virtual void removeColumns( const TQMemArray<int> &cols );
 
-    virtual void editCell( int row, int col, bool replace = FALSE );
+    virtual void editCell( int row, int col, bool replace = false );
 
     void setRowLabels( const TQStringList &labels );
     void setColumnLabels( const TQStringList &labels );
@@ -476,8 +476,8 @@ private:
     void updateGeometries();
     void repaintSelections( TQTableSelection *oldSelection,
                             TQTableSelection *newSelection,
-                            bool updateVertical = TRUE,
-                            bool updateHorizontal = TRUE );
+                            bool updateVertical = true,
+                            bool updateHorizontal = true );
     TQRect rangeGeometry( int topRow, int leftCol,
                          int bottomRow, int rightCol, bool &optimize );
     void fixRow( int &row, int y );
@@ -494,7 +494,7 @@ private:
     void updateRowWidgets( int row );
     void updateColWidgets( int col );
     bool isSelected( int row, int col, bool includeCurrent ) const;
-    void setCurrentCell( int row, int col, bool updateSelections, bool ensureVisible = FALSE );
+    void setCurrentCell( int row, int col, bool updateSelections, bool ensureVisible = false );
     void fixCell( int &row, int &col, int key );
     void delayedUpdateGeometries();
     struct TableWidget

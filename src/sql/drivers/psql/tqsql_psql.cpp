@@ -70,7 +70,7 @@ TQPtrDict<TQSqlOpenExtension> *tqSqlOpenExtDict();
 class TQPSQLPrivate
 {
 public:
-  TQPSQLPrivate():connection(0), result(0), isUtf8(FALSE) {}
+  TQPSQLPrivate():connection(0), result(0), isUtf8(false) {}
     PGconn	*connection;
     PGresult	*result;
     bool        isUtf8;
@@ -231,21 +231,21 @@ void TQPSQLResult::cleanup()
     d->result = 0;
     setAt( -1 );
     currentSize = 0;
-    setActive( FALSE );
+    setActive( false );
 }
 
 bool TQPSQLResult::fetch( int i )
 {
     if ( !isActive() )
-	return FALSE;
+	return false;
     if ( i < 0 )
-	return FALSE;
+	return false;
     if ( i >= currentSize )
-	return FALSE;
+	return false;
     if ( at() == i )
-	return TRUE;
+	return true;
     setAt( i );
-    return TRUE;
+    return true;
 }
 
 bool TQPSQLResult::fetchFirst()
@@ -460,10 +460,10 @@ bool TQPSQLResult::reset ( const TQString& query )
 {
     cleanup();
     if ( !driver() )
-	return FALSE;
+	return false;
     if ( !driver()->isOpen() || driver()->isOpenError() )
-	return FALSE;
-    setActive( FALSE );
+	return false;
+    setActive( false );
     setAt( TQSql::BeforeFirst );
     if ( d->result )
 	PQclear( d->result );
@@ -475,17 +475,17 @@ bool TQPSQLResult::reset ( const TQString& query )
     int status =  PQresultStatus( d->result );
     if ( status == PGRES_COMMAND_OK || status == PGRES_TUPLES_OK ) {
 	if ( status == PGRES_TUPLES_OK ) {
-	    setSelect( TRUE );
+	    setSelect( true );
 	    currentSize = PQntuples( d->result );
 	} else {
-	    setSelect( FALSE );
+	    setSelect( false );
 	    currentSize = -1;
 	}
-	setActive( TRUE );
-	return TRUE;
+	setActive( true );
+	return true;
     }
     setLastError( qMakeError( "Unable to create query", TQSqlError::Statement, d ) );
-    return FALSE;
+    return false;
 }
 
 int TQPSQLResult::size()
@@ -527,7 +527,7 @@ static TQPSQLDriver::Protocol getPSQLVersion( PGconn* connection )
 	TQString val( PQgetvalue( result, 0, 0 ) );
 	PQclear( result );
 	TQRegExp rx( "(\\d+)\\.(\\d+)" );
-	rx.setMinimal ( TRUE ); // enforce non-greedy RegExp
+	rx.setMinimal ( true ); // enforce non-greedy RegExp
         if ( rx.search( val ) != -1 ) {
 	    int vMaj = rx.cap( 1 ).toInt();
 	    int vMin = rx.cap( 2 ).toInt();
@@ -569,8 +569,8 @@ TQPSQLDriver::TQPSQLDriver( PGconn * conn, TQObject * parent, const char * name 
     d->connection = conn;
     if ( conn ) {
 	pro = getPSQLVersion( d->connection );
-	setOpen( TRUE );
-	setOpenError( FALSE );
+	setOpen( true );
+	setOpenError( false );
     }
 }
 
@@ -607,15 +607,15 @@ bool TQPSQLDriver::hasFeature( DriverFeature f ) const
 {
     switch ( f ) {
     case Transactions:
-	return TRUE;
+	return true;
     case QuerySize:
-	return TRUE;
+	return true;
     case BLOB:
 	return pro >= TQPSQLDriver::Version71;
     case Unicode:
 	return d->isUtf8;
     default:
-	return FALSE;
+	return false;
     }
 }
 
@@ -626,7 +626,7 @@ bool TQPSQLDriver::open( const TQString&,
 			int )
 {
     tqWarning("TQPSQLDriver::open(): This version of open() is no longer supported." );
-    return FALSE;
+    return false;
 }
 
 bool TQPSQLDriver::open( const TQString & db,
@@ -657,17 +657,17 @@ bool TQPSQLDriver::open( const TQString & db,
     d->connection = PQconnectdb( connectString.local8Bit().data() );
     if ( PQstatus( d->connection ) == CONNECTION_BAD ) {
 	setLastError( qMakeError("Unable to connect", TQSqlError::Connection, d ) );
-	setOpenError( TRUE );
-	return FALSE;
+	setOpenError( true );
+	return false;
     }
 
     pro = getPSQLVersion( d->connection );
     d->isUtf8 = setEncodingUtf8( d->connection );
     setDatestyle( d->connection );
 
-    setOpen( TRUE );
-    setOpenError( FALSE );
-    return TRUE;
+    setOpen( true );
+    setOpenError( false );
+    return true;
 }
 
 void TQPSQLDriver::close()
@@ -676,15 +676,15 @@ void TQPSQLDriver::close()
         if (d->connection)
 	    PQfinish( d->connection );
 	d->connection = 0;
-	setOpen( FALSE );
-	setOpenError( FALSE );
+	setOpen( false );
+	setOpenError( false );
     }
 }
 
 bool TQPSQLDriver::ping()
 {
     if ( !isOpen() ) {
-        return FALSE;
+        return false;
     }
 
     PGresult *res = NULL;
@@ -698,10 +698,10 @@ bool TQPSQLDriver::ping()
 	PQreset( d->connection );
 	if ( PQstatus( d->connection ) != CONNECTION_OK ) {
 	    setLastError( qMakeError("Unable to execute ping", TQSqlError::Statement, d ) );
-	    return FALSE;
+	    return false;
 	}
     }
-    return TRUE;
+    return true;
 }
 
 TQSqlQuery TQPSQLDriver::createQuery() const
@@ -715,16 +715,16 @@ bool TQPSQLDriver::beginTransaction()
 #ifdef QT_CHECK_RANGE
 	tqWarning( "TQPSQLDriver::beginTransaction: Database not open" );
 #endif
-	return FALSE;
+	return false;
     }
     PGresult* res = PQexec( d->connection, "BEGIN" );
     if ( !res || PQresultStatus( res ) != PGRES_COMMAND_OK ) {
 	PQclear( res );
 	setLastError( qMakeError( "Could not begin transaction", TQSqlError::Transaction, d ) );
-	return FALSE;
+	return false;
     }
     PQclear( res );
-    return TRUE;
+    return true;
 }
 
 bool TQPSQLDriver::commitTransaction()
@@ -733,16 +733,16 @@ bool TQPSQLDriver::commitTransaction()
 #ifdef QT_CHECK_RANGE
 	tqWarning( "TQPSQLDriver::commitTransaction: Database not open" );
 #endif
-	return FALSE;
+	return false;
     }
     PGresult* res = PQexec( d->connection, "COMMIT" );
     if ( !res || PQresultStatus( res ) != PGRES_COMMAND_OK ) {
 	PQclear( res );
 	setLastError( qMakeError( "Could not commit transaction", TQSqlError::Transaction, d ) );
-	return FALSE;
+	return false;
     }
     PQclear( res );
-    return TRUE;
+    return true;
 }
 
 bool TQPSQLDriver::rollbackTransaction()
@@ -751,16 +751,16 @@ bool TQPSQLDriver::rollbackTransaction()
 #ifdef QT_CHECK_RANGE
 	tqWarning( "TQPSQLDriver::rollbackTransaction: Database not open" );
 #endif
-	return FALSE;
+	return false;
     }
     PGresult* res = PQexec( d->connection, "ROLLBACK" );
     if ( !res || PQresultStatus( res ) != PGRES_COMMAND_OK ) {
 	setLastError( qMakeError( "Could not rollback transaction", TQSqlError::Transaction, d ) );
 	PQclear( res );
-	return FALSE;
+	return false;
     }
     PQclear( res );
-    return TRUE;
+    return true;
 }
 
 TQStringList TQPSQLDriver::tables( const TQString& typeName ) const
@@ -770,7 +770,7 @@ TQStringList TQPSQLDriver::tables( const TQString& typeName ) const
 	return tl;
     int type = typeName.toInt();
     TQSqlQuery t = createQuery();
-    t.setForwardOnly( TRUE );
+    t.setForwardOnly( true );
 
     if ( typeName.isEmpty() || ((type & (int)TQSql::Tables) == (int)TQSql::Tables) ) {
 
@@ -1127,7 +1127,7 @@ TQString TQPSQLDriver::formatValue( const TQSqlField* field,
 		    r += uc;
 		} else {
 		    r += "\\\\";
-		    r += TQString::number( (unsigned char) ba[ i ], 8 ).rightJustify( 3, '0', TRUE );
+		    r += TQString::number( (unsigned char) ba[ i ], 8 ).rightJustify( 3, '0', true );
 		}
 	    }
 	    r += "'";

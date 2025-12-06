@@ -86,7 +86,7 @@ class TQM_EXPORT_SQL TQDataTable : public TQTable
 
 public:
     TQDataTable ( TQWidget* parent=0, const char* name=0 );
-    TQDataTable ( TQSqlCursor* cursor, bool autoPopulate = FALSE, TQWidget* parent=0, const char* name=0 );
+    TQDataTable ( TQSqlCursor* cursor, bool autoPopulate = false, TQWidget* parent=0, const char* name=0 );
     ~TQDataTable();
 
     virtual void addColumn( const TQString& fieldName,
@@ -114,7 +114,7 @@ public:
     TQStringList  sort() const;
 
     virtual void setSqlCursor( TQSqlCursor* cursor = 0,
-			    bool autoPopulate = FALSE, bool autoDelete = FALSE );
+			    bool autoPopulate = false, bool autoDelete = false );
     TQSqlCursor* sqlCursor() const;
 
     virtual void setNullText( const TQString& nullText );
@@ -138,8 +138,8 @@ public:
 	RefreshAll = 3
     };
     void         refresh( Refresh mode );
-    void         sortColumn ( int col, bool ascending = TRUE,
-			      bool wholeRows = FALSE );
+    void         sortColumn ( int col, bool ascending = true,
+			      bool wholeRows = false );
     TQString      text ( int row, int col ) const;
     TQVariant     value ( int row, int col ) const;
     TQSqlRecord*  currentRecord() const;
@@ -174,7 +174,7 @@ public slots:
     void setColumnWidth( int col, int w );
     void adjustColumn( int col );
     void setColumnStretchable( int col, bool stretch );
-    void swapColumns( int col1, int col2, bool swapHeaders = FALSE );
+    void swapColumns( int col1, int col2, bool swapHeaders = false );
 
 protected:
     virtual bool insertCurrent();

@@ -62,21 +62,21 @@ public:
     int defaultFrameWidth() const;
     TQRect pushButtonContentsRect( TQPushButton *btn );
 
-    void drawFocusRect ( TQPainter *, const TQRect &, const TQColorGroup &, const TQColor * bg = 0, bool = FALSE );
+    void drawFocusRect ( TQPainter *, const TQRect &, const TQColorGroup &, const TQColor * bg = 0, bool = false );
     void drawButton( TQPainter *p, int x, int y, int w, int h,
-			     const TQColorGroup &g, bool sunken = FALSE,
+			     const TQColorGroup &g, bool sunken = false,
 			     const TQBrush *fill = 0 );
     void drawButtonMask ( TQPainter * p, int x, int y, int w, int h );
     void drawBevelButton( TQPainter *p, int x, int y, int w, int h,
-			  const TQColorGroup &g, bool sunken = FALSE,
+			  const TQColorGroup &g, bool sunken = false,
 			  const TQBrush *fill = 0 );
 
     void drawPushButton( TQPushButton* btn, TQPainter *p);
     TQSize indicatorSize () const;
-    void drawIndicator ( TQPainter * p, int x, int y, int w, int h, const TQColorGroup & g, int state, bool down = FALSE, bool enabled = TRUE );
+    void drawIndicator ( TQPainter * p, int x, int y, int w, int h, const TQColorGroup & g, int state, bool down = false, bool enabled = true );
     void drawIndicatorMask( TQPainter *p, int x, int y, int w, int h, int );
     TQSize exclusiveIndicatorSize () const;
-    void drawExclusiveIndicator( TQPainter * p, int x, int y, int w, int h, const TQColorGroup & g, bool on, bool down = FALSE, bool enabled = TRUE );
+    void drawExclusiveIndicator( TQPainter * p, int x, int y, int w, int h, const TQColorGroup & g, bool on, bool down = false, bool enabled = true );
     void drawExclusiveIndicatorMask( TQPainter * p, int x, int y, int w, int h, bool );
     TQRect comboButtonRect ( int x, int y, int w, int h );
     void drawComboButton( TQPainter *p, int x, int y, int w, int h, const TQColorGroup &g, bool sunken, bool editable, bool enabled, const TQBrush *fb );

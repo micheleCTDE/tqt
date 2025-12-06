@@ -331,12 +331,12 @@ void TQSQLite3Driver::close()
 bool TQSQLite3Driver::ping()
 {
     if ( !isOpen() ) {
-        return FALSE;
+        return false;
     }
 
     // FIXME
     // Implement ping if available
-    return TRUE;
+    return true;
 }
 
 TQSqlQuery TQSQLite3Driver::createQuery() const
@@ -397,7 +397,7 @@ TQStringList TQSQLite3Driver::tables(const TQString &typeName) const
     int type = typeName.toInt();
 
     TQSqlQuery q = createQuery();
-    q.setForwardOnly(TRUE);
+    q.setForwardOnly(true);
 #if (TQT_VERSION-0 >= 0x030200)
     if ((type & (int)TQSql::Tables) && (type & (int)TQSql::Views))
         q.exec("SELECT name FROM sqlite_master WHERE type='table' OR type='view'");
@@ -433,7 +433,7 @@ TQSqlIndex TQSQLite3Driver::primaryIndex(const TQString &tblname) const
         return TQSqlIndex();
 
     TQSqlQuery q = createQuery();
-    q.setForwardOnly(TRUE);
+    q.setForwardOnly(true);
     // finrst find a UNIQUE INDEX
     q.exec("PRAGMA index_list('" + tblname + "');");
     TQString indexname;
@@ -465,7 +465,7 @@ TQSqlRecordInfo TQSQLite3Driver::recordInfo(const TQString &tbl) const
         return TQSqlRecordInfo();
 
     TQSqlQuery q = createQuery();
-    q.setForwardOnly(TRUE);
+    q.setForwardOnly(true);
     q.exec("SELECT * FROM " + tbl + " LIMIT 1");
     return recordInfo(q);
 }

@@ -98,7 +98,7 @@ public:
     bool                 isEmpty() const;
     bool                 contains( const TQString& name ) const;
     virtual void         clear();
-    virtual void         clearValues( bool nullify = FALSE );
+    virtual void         clearValues( bool nullify = false );
     uint                 count() const;
     virtual TQString      toString( const TQString& prefix = TQString::null,
 				   const TQString& sep = "," ) const;

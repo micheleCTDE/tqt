@@ -65,7 +65,7 @@
 struct TQMotifPlusStylePrivate
 {
     TQMotifPlusStylePrivate()
-        : hovering(FALSE), sliderActive(FALSE), mousePressed(FALSE),
+        : hovering(false), sliderActive(false), mousePressed(false),
           scrollbarElement(0), lastElement(0), ref(1)
     { ; }
 
@@ -144,11 +144,11 @@ static void drawMotifPlusShade(TQPainter *p,
 /*!
     Constructs a TQMotifPlusStyle
 
-    If \a hoveringHighlight is TRUE (the default), then the style will
+    If \a hoveringHighlight is true (the default), then the style will
     not highlight push buttons, checkboxes, radiobuttons, comboboxes,
     scrollbars or sliders.
 */
-TQMotifPlusStyle::TQMotifPlusStyle(bool hoveringHighlight) : TQMotifStyle(TRUE)
+TQMotifPlusStyle::TQMotifPlusStyle(bool hoveringHighlight) : TQMotifStyle(true)
 {
     if ( !singleton )
         singleton = new TQMotifPlusStylePrivate;
@@ -650,7 +650,7 @@ void TQMotifPlusStyle::drawPrimitive( PrimitiveElement pe,
 
 	case PE_PanelScrollBar:
 	    {
-		drawMotifPlusShade(p, r, cg, TRUE, FALSE, &cg.brush(TQColorGroup::Mid));
+		drawMotifPlusShade(p, r, cg, true, false, &cg.brush(TQColorGroup::Mid));
 		break;
 	    }
 
@@ -667,7 +667,7 @@ void TQMotifPlusStyle::drawPrimitive( PrimitiveElement pe,
 
 		TQRect vrect = visualRect( TQRect( x+2, y+2, checkcol, h-2 ), r );
 
-		qDrawShadePanel( p, vrect.x(), y+2, checkcol, h-2*2, cg, TRUE, 1, &cg.brush( TQColorGroup::Midlight ) );
+		qDrawShadePanel( p, vrect.x(), y+2, checkcol, h-2*2, cg, true, 1, &cg.brush( TQColorGroup::Midlight ) );
 		break;
 	    }
 
@@ -717,7 +717,7 @@ void TQMotifPlusStyle::drawControl( ControlElement element,
 
 	    if ((elementFlags & CEF_IsDefault) || (elementFlags & CEF_AutoDefault)) {
 		if (elementFlags & CEF_IsDefault)
-		    drawMotifPlusShade(p, br, cg, TRUE, FALSE,
+		    drawMotifPlusShade(p, br, cg, true, false,
 				       &cg.brush(TQColorGroup::Background));
 
 		br.setCoords(br.left()   + dbi,
@@ -745,7 +745,7 @@ void TQMotifPlusStyle::drawControl( ControlElement element,
 		r -= visualRect(subRect(SR_CheckBoxIndicator, ceData, elementFlags, widget), ceData, elementFlags);
 		p->setClipRegion(r);
 		p->fillRect(ceData.rect, cg.brush(TQColorGroup::Midlight));
-		p->setClipping(FALSE);
+		p->setClipping(false);
 	    }
 
 	    int alignment = TQApplication::reverseLayout() ? AlignRight : AlignLeft;
@@ -768,7 +768,7 @@ void TQMotifPlusStyle::drawControl( ControlElement element,
 		r -= visualRect(subRect(SR_RadioButtonIndicator, ceData, elementFlags, widget), ceData, elementFlags);
 		p->setClipRegion(r);
 		p->fillRect(ceData.rect, cg.brush(TQColorGroup::Midlight));
-		p->setClipping(FALSE);
+		p->setClipping(false);
 	    }
 
 	    int alignment = TQApplication::reverseLayout() ? AlignRight : AlignLeft;
@@ -791,7 +791,7 @@ void TQMotifPlusStyle::drawControl( ControlElement element,
 
 	    TQMenuItem *mi = opt.menuItem();
 	    if ((flags & Style_Enabled) && (flags & Style_Active))
-		drawMotifPlusShade(p, r, cg, FALSE, TRUE);
+		drawMotifPlusShade(p, r, cg, false, true);
 	    else
 		p->fillRect(r, cg.button());
 
@@ -836,7 +836,7 @@ void TQMotifPlusStyle::drawControl( ControlElement element,
 	    }
 
 	    if ( act && !dis )
-		drawMotifPlusShade(p, TQRect(x, y, w, h), cg, FALSE, TRUE);
+		drawMotifPlusShade(p, TQRect(x, y, w, h), cg, false, true);
 	    else
 		p->fillRect(x, y, w, h, cg.brush( TQColorGroup::Button ));
 
@@ -1161,7 +1161,7 @@ void TQMotifPlusStyle::drawComplexControl(ComplexControl control,
 	    first   = querySubControlMetrics(control, ceData, elementFlags, SC_ScrollBarFirst,   opt, widget);
 	    last    = querySubControlMetrics(control, ceData, elementFlags, SC_ScrollBarLast,    opt, widget);
 
-	    bool skipUpdate = FALSE;
+	    bool skipUpdate = false;
 	    if (singleton->hovering) {
 		if (addline.contains(singleton->mousePos)) {
 		    skipUpdate =
@@ -1286,7 +1286,7 @@ void TQMotifPlusStyle::drawComplexControl(ComplexControl control,
 		    editfield.addCoords(-3, -3, 3, 3);
 		    if (elementFlags & CEF_HasFocus)
 			editfield.addCoords(1, 1, -1, -1);
-		    drawMotifPlusShade(p, editfield, cg, TRUE, FALSE,
+		    drawMotifPlusShade(p, editfield, cg, true, false,
 				       ((elementFlags & CEF_IsEnabled) ?
 					&cg.brush(TQColorGroup::Base) :
 					&cg.brush(TQColorGroup::Background)));
@@ -1308,12 +1308,12 @@ void TQMotifPlusStyle::drawComplexControl(ComplexControl control,
 		    editfield.addCoords(-3, -3, 3, 3);
 		    if (elementFlags & CEF_HasFocus)
 			editfield.addCoords(1, 1, -1, -1);
-		    drawMotifPlusShade(p, editfield, cg, FALSE,
+		    drawMotifPlusShade(p, editfield, cg, false,
 				       (flags & Style_MouseOver));
 		}
 
 		if (controls & SC_ComboBoxArrow && arrow.isValid())
-		    drawMotifPlusShade(p, arrow, cg, FALSE, (flags & Style_MouseOver));
+		    drawMotifPlusShade(p, arrow, cg, false, (flags & Style_MouseOver));
 	    }
 
 	    if ((elementFlags & CEF_HasFocus) ||
@@ -1331,7 +1331,7 @@ void TQMotifPlusStyle::drawComplexControl(ComplexControl control,
 	    SFlags flags = Style_Default;
 
 	    if (controls & SC_SpinWidgetFrame)
-		drawMotifPlusShade(p, r, cg, TRUE, FALSE, &cg.brush(TQColorGroup::Base));
+		drawMotifPlusShade(p, r, cg, true, false, &cg.brush(TQColorGroup::Base));
 
 	    if (controls & SC_SpinWidgetUp) {
 		flags = Style_Enabled;
@@ -1379,7 +1379,7 @@ void TQMotifPlusStyle::drawComplexControl(ComplexControl control,
 						  opt, widget);
 
 	    if ((controls & SC_SliderGroove) && groove.isValid()) {
-		drawMotifPlusShade(p, groove, cg, TRUE, FALSE,
+		drawMotifPlusShade(p, groove, cg, true, false,
 				   &cg.brush(TQColorGroup::Mid));
 
 		if ( flags & Style_HasFocus ) {
@@ -1400,12 +1400,12 @@ void TQMotifPlusStyle::drawComplexControl(ComplexControl control,
 		    TQCOORD mid = handle.x() + handle.width() / 2;
 		    qDrawShadeLine( p, mid,  handle.y() + 1, mid ,
 				    handle.y() + handle.height() - 3,
-				    cg, TRUE, 1);
+				    cg, true, 1);
 		} else {
 		    TQCOORD mid = handle.y() + handle.height() / 2;
 		    qDrawShadeLine( p, handle.x() + 1, mid,
 				    handle.x() + handle.width() - 3, mid,
-				    cg, TRUE, 1);
+				    cg, true, 1);
 		}
 	    }
 
@@ -1529,23 +1529,23 @@ bool TQMotifPlusStyle::objectEventHandler( const TQStyleControlElementData &ceDa
     switch(event->type()) {
     case TQEvent::MouseButtonPress:
         {
-	    singleton->mousePressed = TRUE;
+	    singleton->mousePressed = true;
 
             if (!ceData.widgetObjectTypes.contains("TQSlider"))
 		break;
 
-	    singleton->sliderActive = TRUE;
+	    singleton->sliderActive = true;
             break;
         }
 
     case TQEvent::MouseButtonRelease:
         {
-	    singleton->mousePressed = FALSE;
+	    singleton->mousePressed = false;
 
             if (!ceData.widgetObjectTypes.contains("TQSlider"))
 		break;
 
-	    singleton->sliderActive = FALSE;
+	    singleton->sliderActive = false;
 	    widgetActionRequest(ceData, elementFlags, source, WAR_Repaint);
 	    break;
         }
@@ -1578,9 +1578,9 @@ bool TQMotifPlusStyle::objectEventHandler( const TQStyleControlElementData &ceDa
 
 	    singleton->mousePos = ((TQMouseEvent *) event)->pos();
 	    if (! singleton->mousePressed) {
-		singleton->hovering = TRUE;
+		singleton->hovering = true;
 		widgetActionRequest(ceData, elementFlags, source, WAR_Repaint);
-		singleton->hovering = FALSE;
+		singleton->hovering = false;
 	    }
 
 	    break;
