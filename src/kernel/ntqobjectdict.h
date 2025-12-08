@@ -54,7 +54,7 @@
 class TQ_EXPORT TQObjectDictionary : public TQAsciiDict<TQMetaObject>
 {
 public:
-    TQObjectDictionary(int size=17,bool cs=TRUE,bool ck=TRUE)
+    TQObjectDictionary(int size=17,bool cs=true,bool ck=true)
 	: TQAsciiDict<TQMetaObject>(size,cs,ck) {}
     TQObjectDictionary( const TQObjectDictionary &dict )
 	: TQAsciiDict<TQMetaObject>(dict) {}

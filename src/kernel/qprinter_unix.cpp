@@ -121,8 +121,8 @@ TQPrinter::TQPrinter( PrinterMode m )
     printer_name = getenv("PRINTER");
     from_pg = to_pg = min_pg = max_pg = 0;
     state = PST_IDLE;
-    output_file = FALSE;
-    to_edge     = FALSE;
+    output_file = false;
+    to_edge     = false;
     paper_source = OnlyOne;
     switch ( m ) {
 	case ScreenResolution:
@@ -141,10 +141,10 @@ TQPrinter::TQPrinter( PrinterMode m )
     }
 
     d = new TQPrinterUnixPrivate;
-    D->marginsSpecified = FALSE;
+    D->marginsSpecified = false;
     d->printerOptions = 0;
-    setOptionEnabled( PrintToFile, TRUE );
-    setOptionEnabled( PrintPageRange, TRUE );
+    setOptionEnabled( PrintToFile, true );
+    setOptionEnabled( PrintPageRange, true );
     setPrintRange( AllPages );
 }
 
@@ -165,21 +165,21 @@ TQPrinter::~TQPrinter()
 
 
 /*!
-    Advances to a new page on the printer. Returns TRUE if successful;
-    otherwise returns FALSE.
+    Advances to a new page on the printer. Returns true if successful;
+    otherwise returns false.
 */
 
 bool TQPrinter::newPage()
 {
     if ( state == PST_ACTIVE && pdrv )
 	return ((TQPSPrinter*)pdrv)->cmd( TQPSPrinter::NewPage, 0, 0 );
-    return FALSE;
+    return false;
 }
 
 
 /*!
-    Aborts the print job. Returns TRUE if successful; otherwise
-    returns FALSE.
+    Aborts the print job. Returns true if successful; otherwise
+    returns false.
 
     \sa aborted()
 */
@@ -199,8 +199,8 @@ bool TQPrinter::abort()
 }
 
 /*!
-    Returns TRUE if the print job was aborted; otherwise returns
-    FALSE.
+    Returns true if the print job was aborted; otherwise returns
+    false.
 
     \sa abort()
 */
@@ -244,7 +244,7 @@ static void deleteGlobalPrinterDefaults()
     user to specify which printer they wish to use and what settings
     it should have.
 
-    Returns TRUE if the user pressed "OK" to print, or FALSE if the
+    Returns true if the user pressed "OK" to print, or false if the
     user canceled the operation.
 */
 
@@ -253,7 +253,7 @@ bool TQPrinter::setup( TQWidget * parent )
 #ifndef TQT_NO_PRINTDIALOG
     bool result = TQPrintDialog::getPrinterSetup( this, parent  );
 #else
-    bool result = FALSE;
+    bool result = false;
 #endif
     if ( result ) {
 	if ( !globalPrinterDefaults ) {
@@ -333,7 +333,7 @@ bool TQPrinter::cmd( int c, TQPainter *paint, TQPDevCmdParam *p )
 		if ( pipe( fds ) != 0 ) {
 		    tqWarning( "TQPSPrinter: could not open pipe to print" );
 		    state = PST_ERROR;
-		    return FALSE;
+		    return false;
 		}
 
 // ### shouldn't we use TQProcess here????
@@ -457,7 +457,7 @@ bool TQPrinter::cmd( int c, TQPainter *paint, TQPDevCmdParam *p )
 	    // ignore it?  I don't know
 	}
     } else {
-	bool r = FALSE;
+	bool r = false;
 	if ( state == PST_ACTIVE && pdrv ) {
 	    r = ((TQPSPrinter*)pdrv)->cmd( c, paint, p );
 	    if ( c == PdcEnd ) {
@@ -473,7 +473,7 @@ bool TQPrinter::cmd( int c, TQPainter *paint, TQPDevCmdParam *p )
 	    state = PST_IDLE;
 	return r;
     }
-    return TRUE;
+    return true;
 }
 
 
@@ -597,12 +597,12 @@ int TQPrinter::metric( int m ) const
     margin of the printer. On Unix, this is a best-effort guess, not
     based on perfect knowledge.
 
-    If you have called setFullPage( TRUE ), margins().width() may be
+    If you have called setFullPage( true ), margins().width() may be
     treated as the smallest sane left margin you can use, and
     margins().height() as the smallest sane top margin you can
     use.
 
-    If you have called setFullPage( FALSE ) (this is the default),
+    If you have called setFullPage( false ) (this is the default),
     margins() is automatically subtracted from the pageSize() by
     TQPrinter.
 
@@ -626,10 +626,10 @@ TQSize TQPrinter::margins() const
     printer.  On Unix, this is a best-effort guess, not based on
     perfect knowledge.
 
-    If you have called setFullPage( TRUE ), the four values specify
+    If you have called setFullPage( true ), the four values specify
     the smallest sane margins you can use.
 
-    If you have called setFullPage( FALSE ) (this is the default),
+    If you have called setFullPage( false ) (this is the default),
     the margins are automatically subtracted from the pageSize() by
     TQPrinter.
 
@@ -664,7 +664,7 @@ void TQPrinter::setMargins( uint top, uint left, uint bottom, uint right )
     D->leftMargin = left;
     D->bottomMargin = bottom;
     D->rightMargin = right;
-    D->marginsSpecified = TRUE;
+    D->marginsSpecified = true;
 }
 
 #endif

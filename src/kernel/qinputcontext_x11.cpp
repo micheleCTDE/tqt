@@ -55,7 +55,7 @@
     other input methods may use this to implement some special
     features such as distinguishing Shift_L and Shift_R.
 
-    Return TRUE if the \a event has been consumed. Otherwise, the
+    Return true if the \a event has been consumed. Otherwise, the
     unfiltered \a event will be translated into TQEvent and forwarded
     to filterEvent(). Filtering at both x11FilterEvent() and
     filterEvent() in single input method is allowed.
@@ -69,7 +69,7 @@ bool TQInputContext::x11FilterEvent( TQWidget *keywidget, XEvent *event )
 {
     Q_UNUSED(keywidget);
     Q_UNUSED(event);
-    return FALSE;
+    return false;
 }
 
 #endif //Q_NO_IM

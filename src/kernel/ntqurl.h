@@ -55,7 +55,7 @@ public:
     TQUrl();
     TQUrl( const TQString& url );
     TQUrl( const TQUrl& url );
-    TQUrl( const TQUrl& url, const TQString& relUrl, bool checkSlash = FALSE );
+    TQUrl( const TQUrl& url, const TQString& relUrl, bool checkSlash = false );
     virtual ~TQUrl();
 
     TQString protocol() const;
@@ -77,7 +77,7 @@ public:
     virtual void setPort( int port );
     bool hasPort() const;
 
-    TQString path( bool correct = TRUE ) const;
+    TQString path( bool correct = true ) const;
     virtual void setPath( const TQString& path );
     bool hasPath() const;
 
@@ -110,7 +110,7 @@ public:
     static void encode( TQString& url );
 
     operator TQString() const;
-    virtual TQString toString( bool encodedPath = FALSE, bool forcePrependProtocol = TRUE ) const;
+    virtual TQString toString( bool encodedPath = false, bool forcePrependProtocol = true ) const;
 
     virtual bool cdUp();
 

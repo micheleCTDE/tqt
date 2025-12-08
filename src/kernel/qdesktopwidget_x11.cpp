@@ -50,10 +50,10 @@ extern Atom qt_net_workarea;
 extern bool qt_net_supports(Atom atom);
 
 // function to update the workarea of the screen
-static bool qt_desktopwidget_workarea_dirty = TRUE;
+static bool qt_desktopwidget_workarea_dirty = true;
 void qt_desktopwidget_update_workarea()
 {
-    qt_desktopwidget_workarea_dirty = TRUE;
+    qt_desktopwidget_workarea_dirty = true;
 }
 
 
@@ -94,7 +94,7 @@ public:
 };
 
 TQDesktopWidgetPrivate::TQDesktopWidgetPrivate()
-    : use_xinerama(FALSE), defaultScreen(0), screenCount(1),
+    : use_xinerama(false), defaultScreen(0), screenCount(1),
       screens( 0 ), rects( 0 ), workareas( 0 )
 {
 }
@@ -264,7 +264,7 @@ const TQRect& TQDesktopWidget::availableGeometry( int screen ) const
 	// the workareas are dirty, invalidate them
 	for ( int i = 0; i < d->screenCount; ++i )
 	    d->workareas[i] = TQRect();
-	qt_desktopwidget_workarea_dirty = FALSE;
+	qt_desktopwidget_workarea_dirty = false;
     }
 
     if ( screen < 0 || screen >= d->screenCount )
@@ -351,6 +351,6 @@ int TQDesktopWidget::screenNumber( const TQPoint &point ) const
 void TQDesktopWidget::resizeEvent( TQResizeEvent *event )
 {
     d->init();
-    qt_desktopwidget_workarea_dirty = TRUE;
+    qt_desktopwidget_workarea_dirty = true;
     TQWidget::resizeEvent( event );
 }

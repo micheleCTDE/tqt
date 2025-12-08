@@ -50,12 +50,12 @@ class TQ_EXPORT TQBitmap : public TQPixmap
 {
 public:
     TQBitmap();
-    TQBitmap( int w, int h,  bool clear = FALSE,
+    TQBitmap( int w, int h,  bool clear = false,
 	     TQPixmap::Optimization = TQPixmap::DefaultOptim );
-    TQBitmap( const TQSize &, bool clear = FALSE,
+    TQBitmap( const TQSize &, bool clear = false,
 	     TQPixmap::Optimization = TQPixmap::DefaultOptim );
-    TQBitmap( int w, int h,  const uchar *bits, bool isXbitmap=FALSE );
-    TQBitmap( const TQSize &, const uchar *bits, bool isXbitmap=FALSE );
+    TQBitmap( int w, int h,  const uchar *bits, bool isXbitmap=false );
+    TQBitmap( const TQSize &, const uchar *bits, bool isXbitmap=false );
     TQBitmap( const TQBitmap & );
 #ifndef TQT_NO_IMAGEIO
     TQBitmap( const TQString &fileName, const char *format=0 );

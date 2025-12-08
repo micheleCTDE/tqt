@@ -60,7 +60,7 @@ class TQLockData;
 class TQLock
 {
 public:
-    TQLock( const TQString &filename, char id, bool create = FALSE );
+    TQLock( const TQString &filename, char id, bool create = false );
     ~TQLock();
 
     enum Type { Read, Write };

@@ -71,8 +71,8 @@ struct TQLayoutStruct
 	stretch = stretchFactor;
 	minimumSize = sizeHint = spacing;
 	maximumSize = TQLAYOUTSIZE_MAX;
-	expansive = FALSE;
-	empty = TRUE;
+	expansive = false;
+	empty = true;
     }
 
     TQCOORD smartSizeHint() {

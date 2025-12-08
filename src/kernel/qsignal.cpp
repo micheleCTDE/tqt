@@ -114,7 +114,7 @@
 TQSignal::TQSignal( TQObject *parent, const char *name )
     : TQObject( parent, name )
 {
-    isSignal = TRUE;
+    isSignal = true;
 #ifndef TQT_NO_VARIANT
     val = 0;
 #endif
@@ -128,7 +128,7 @@ TQSignal::~TQSignal()
 {
 }
 #ifndef TQT_NO_VARIANT
-// Returns TRUE if it matches ".+(.*int.*"
+// Returns true if it matches ".+(.*int.*"
 static inline bool intSignature( const char *member )
 {
     TQCString s( member );
@@ -178,7 +178,7 @@ bool TQSignal::disconnect( const TQObject *receiver, const char *member )
 /*!
   \fn bool TQSignal::isBlocked() const
   \obsolete
-  Returns TRUE if the signal is blocked, or FALSE if it is not blocked.
+  Returns true if the signal is blocked, or false if it is not blocked.
 
   The signal is not blocked by default.
 
@@ -188,7 +188,7 @@ bool TQSignal::disconnect( const TQObject *receiver, const char *member )
 /*!
   \fn void TQSignal::block( bool b )
   \obsolete
-  Blocks the signal if \a b is TRUE, or unblocks the signal if \a b is FALSE.
+  Blocks the signal if \a b is true, or unblocks the signal if \a b is false.
 
   An activated signal disappears into hyperspace if it is blocked.
 

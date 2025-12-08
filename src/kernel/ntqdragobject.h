@@ -244,7 +244,7 @@ private:
 
     bool drag( TQDragObject *, TQDragObject::DragMode );
 
-    void cancel( bool deleteSource = TRUE );
+    void cancel( bool deleteSource = true );
     void move( const TQPoint & );
     void drop();
     void updatePixmap();

@@ -147,9 +147,9 @@
     \fn bool TQGuardedPtr::operator==( const TQGuardedPtr<T> &p ) const
 
     Equality operator; implements traditional pointer semantics.
-    Returns TRUE if both \a p and this guarded pointer are 0, or if
+    Returns true if both \a p and this guarded pointer are 0, or if
     both \a p and this pointer point to the same object; otherwise
-    returns FALSE.
+    returns false.
 
     \sa operator!=()
 */
@@ -158,15 +158,15 @@
     \fn bool TQGuardedPtr::operator!= ( const TQGuardedPtr<T>& p ) const
 
     Inequality operator; implements pointer semantics, the negation of
-    operator==(). Returns TRUE if \a p and this guarded pointer are
-    not pointing to the same object; otherwise returns FALSE.
+    operator==(). Returns true if \a p and this guarded pointer are
+    not pointing to the same object; otherwise returns false.
 */
 
 /*!
     \fn bool TQGuardedPtr::isNull() const
 
-    Returns \c TRUE if the referenced object has been destroyed or if
-    there is no referenced object; otherwise returns FALSE.
+    Returns \c true if the referenced object has been destroyed or if
+    there is no referenced object; otherwise returns false.
 */
 
 /*!

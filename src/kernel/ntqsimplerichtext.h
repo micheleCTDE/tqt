@@ -64,7 +64,7 @@ public:
     TQSimpleRichText( const TQString& text, const TQFont& fnt,
 		     const TQString& context,  const TQStyleSheet* sheet,
 		     const TQMimeSourceFactory* factory, int pageBreak = -1,
-		     const TQColor& linkColor = TQt::blue, bool linkUnderline = TRUE );
+		     const TQColor& linkColor = TQt::blue, bool linkUnderline = true );
     ~TQSimpleRichText();
 
     void setWidth( int );

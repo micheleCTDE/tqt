@@ -163,7 +163,7 @@ TQThread::TQThread( unsigned int stackSize )
 
     Note that deleting a TQThread object will not stop the execution of
     the thread it represents. Deleting a running TQThread (i.e.
-    finished() returns FALSE) will probably result in a program crash.
+    finished() returns false) will probably result in a program crash.
     You can wait() on a thread to make sure that it has finished.
 */
 TQThread::~TQThread()
@@ -174,7 +174,7 @@ TQThread::~TQThread()
 	tqWarning("TQThread object destroyed while thread is still running.");
 #endif
 
-	d->orphan = TRUE;
+	d->orphan = true;
 	return;
     }
 
@@ -206,7 +206,7 @@ void TQThread::terminate()
 }
 
 /*!
-    Returns TRUE if the thread is finished; otherwise returns FALSE.
+    Returns true if the thread is finished; otherwise returns false.
 */
 bool TQThread::finished() const
 {
@@ -215,7 +215,7 @@ bool TQThread::finished() const
 }
 
 /*!
-    Returns TRUE if the thread is running; otherwise returns FALSE.
+    Returns true if the thread is running; otherwise returns false.
 */
 bool TQThread::running() const
 {
@@ -225,10 +225,10 @@ bool TQThread::running() const
 
 /*!
     Changes the way cross thread signals are handled
-    If disable is FALSE, signals emitted from this thread will be
+    If disable is false, signals emitted from this thread will be
     posted to any other connected threads' event loops (default).
 
-    If disable is TRUE, calls to emit from this thread
+    If disable is true, calls to emit from this thread
     will immediately execute slots in another thread.
     This mode of operation is inherently unsafe and is provided
     solely to support thread management by a third party application.
@@ -239,7 +239,7 @@ void TQThread::setThreadPostedEventsDisabled(bool disable)
 }
 
 /*!
-    Returns TRUE if thread posted events are disabled, FALSE if not
+    Returns true if thread posted events are disabled, false if not
  */
 bool TQThread::threadPostedEventsDisabled() const
 {

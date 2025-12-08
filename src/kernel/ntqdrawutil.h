@@ -59,45 +59,45 @@ class TQPixmap;
 //
 
 TQ_EXPORT void qDrawShadeLine( TQPainter *p, int x1, int y1, int x2, int y2,
-			      const TQColorGroup &g, bool sunken = TRUE,
+			      const TQColorGroup &g, bool sunken = true,
 			      int lineWidth = 1, int midLineWidth = 0 );
 
 TQ_EXPORT void qDrawShadeLine( TQPainter *p, const TQPoint &p1, const TQPoint &p2,
-			      const TQColorGroup &g, bool sunken = TRUE,
+			      const TQColorGroup &g, bool sunken = true,
 			      int lineWidth = 1, int midLineWidth = 0 );
 
 TQ_EXPORT void qDrawShadeRect( TQPainter *p, int x, int y, int w, int h,
-			      const TQColorGroup &, bool sunken=FALSE,
+			      const TQColorGroup &, bool sunken=false,
 			      int lineWidth = 1, int midLineWidth = 0,
 			      const TQBrush *fill = 0 );
 
 TQ_EXPORT void qDrawShadeRect( TQPainter *p, const TQRect &r,
-			      const TQColorGroup &, bool sunken=FALSE,
+			      const TQColorGroup &, bool sunken=false,
 			      int lineWidth = 1, int midLineWidth = 0,
 			      const TQBrush *fill = 0 );
 
 TQ_EXPORT void qDrawShadePanel( TQPainter *p, int x, int y, int w, int h,
-			       const TQColorGroup &, bool sunken=FALSE,
+			       const TQColorGroup &, bool sunken=false,
 			       int lineWidth = 1, const TQBrush *fill = 0 );
 
 TQ_EXPORT void qDrawShadePanel( TQPainter *p, const TQRect &r,
-			       const TQColorGroup &, bool sunken=FALSE,
+			       const TQColorGroup &, bool sunken=false,
 			       int lineWidth = 1, const TQBrush *fill = 0 );
 
 TQ_EXPORT void qDrawWinButton( TQPainter *p, int x, int y, int w, int h,
-			      const TQColorGroup &g, bool sunken = FALSE,
+			      const TQColorGroup &g, bool sunken = false,
 			      const TQBrush *fill = 0 );
 
 TQ_EXPORT void qDrawWinButton( TQPainter *p, const TQRect &r,
-			      const TQColorGroup &g, bool sunken = FALSE,
+			      const TQColorGroup &g, bool sunken = false,
 			      const TQBrush *fill = 0 );
 
 TQ_EXPORT void qDrawWinPanel( TQPainter *p, int x, int y, int w, int h,
-			     const TQColorGroup &, bool sunken=FALSE,
+			     const TQColorGroup &, bool sunken=false,
 			     const TQBrush *fill = 0 );
 
 TQ_EXPORT void qDrawWinPanel( TQPainter *p, const TQRect &r,
-			     const TQColorGroup &, bool sunken=FALSE,
+			     const TQColorGroup &, bool sunken=false,
 			     const TQBrush *fill = 0 );
 
 TQ_EXPORT void qDrawPlainRect( TQPainter *p, int x, int y, int w, int h, const TQColor &,

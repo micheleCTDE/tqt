@@ -152,7 +152,7 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 			// also flushes output buffer
 			while ( XPending( TQPaintDevice::x11AppDisplay() ) ) {
 				if ( d->shortcut ) {
-					return FALSE;
+					return false;
 				}
 		
 				XNextEvent( TQPaintDevice::x11AppDisplay(), &event );
@@ -194,25 +194,25 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 		
 				nevents++;
 				if ( tqApp->x11ProcessEvent( &event ) == 1 )
-				return TRUE;
+				return true;
 			}
 		}
 	}
     }
 
     if ( d->shortcut ) {
-	return FALSE;
+	return false;
     }
 
     TQApplication::sendPostedEvents();
 
     const uint exclude_all = ExcludeSocketNotifiers | ExcludeTimers;
     if ( nevents > 0 && ( flags & exclude_all ) == exclude_all && ( flags & WaitForMore ) ) {
-	return TRUE;
+	return true;
     }
 
     // don't block if exitLoop() or exit()/quit() has been called.
-    bool canWait = d->exitloop || d->quitnow ? FALSE : (flags & WaitForMore);
+    bool canWait = d->exitloop || d->quitnow ? false : (flags & WaitForMore);
 
     // Process timers and socket notifiers - the common UNIX stuff
 
@@ -346,7 +346,7 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 			static const char *t[] = { "Read", "Write", "Exception" };
 			tqWarning("TQSocketNotifier: invalid socket %d and type '%s', disabling...",
 				 sn->fd, t[type]);
-			sn->obj->setEnabled(FALSE);
+			sn->obj->setEnabled(false);
 		    }
 
 		    sn = list->next();

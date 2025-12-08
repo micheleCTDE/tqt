@@ -130,7 +130,7 @@ TQCursor *TQCursor::find_cur( int shape )		// find predefined cursor
 }
 
 
-static bool initialized = FALSE;
+static bool initialized = false;
 
 /*!
     Internal function that deinitializes the predefined cursors.
@@ -149,7 +149,7 @@ void TQCursor::cleanup()
 	    delete cursorTable[shape].data;
 	cursorTable[shape].data = 0;
     }
-    initialized = FALSE;
+    initialized = false;
 }
 
 
@@ -165,7 +165,7 @@ void TQCursor::initialize()
     int shape;
     for( shape = 0; shape <= LastCursor; shape++ )
 	cursorTable[shape].data = new TQCursorData( shape );
-    initialized = TRUE;
+    initialized = true;
     tqAddPostRoutine( cleanup );
 }
 

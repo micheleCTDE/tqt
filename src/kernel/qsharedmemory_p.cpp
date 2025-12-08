@@ -56,14 +56,14 @@ bool TQSharedMemory::create ()
 {
   shmFD = shm_open (shmFile.latin1 (), O_RDWR | O_EXCL | O_CREAT, 0666);
   if (shmFD == -1)
-    return FALSE;
+    return false;
   else if (ftruncate (shmFD, shmSize) == -1)
     {
       close (shmFD);
-      return FALSE;
+      return false;
     }
 
-  return TRUE;
+  return true;
 }
 
 void TQSharedMemory::destroy ()
@@ -76,10 +76,10 @@ bool TQSharedMemory::attach ()
   shmBase = mmap (0, shmSize, PROT_READ | PROT_WRITE, MAP_SHARED, shmFD, 0);
 
   if (shmBase == MAP_FAILED)
-    return FALSE;
+    return false;
 
   close (shmFD);
-  return TRUE;
+  return true;
 }
 
 void TQSharedMemory::detach ()
@@ -111,7 +111,7 @@ TQSharedMemory::TQSharedMemory (int size, TQString filename, char c )
   shmFile = filename;
   character = c;
   key = ftok (shmFile.latin1 (), c);
-  idInitted = FALSE;
+  idInitted = false;
   shmId = -1;
 }
 
@@ -119,9 +119,9 @@ bool TQSharedMemory::create ()
 {
   shmId = shmget (key, shmSize, IPC_CREAT | 0666);
   if (shmId == -1)
-    return FALSE;
+    return false;
   else
-    return TRUE;
+    return true;
 }
 
 void TQSharedMemory::destroy ()
@@ -139,9 +139,9 @@ bool TQSharedMemory::attach ()
 
   shmBase = shmat (shmId, 0, 0);
   if ((int) shmBase == -1 || shmBase == 0)
-    return FALSE;
+    return false;
   else
-    return TRUE;
+    return true;
 }
 
 void TQSharedMemory::detach ()
