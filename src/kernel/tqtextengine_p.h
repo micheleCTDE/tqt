@@ -197,8 +197,8 @@ class TQFontEngine;
 
 struct TQScriptItem
 {
-    inline TQScriptItem() : position( 0 ), isSpace( FALSE ), isTab( FALSE ),
-			   isObject( FALSE ), hasPositioning( FALSE ),
+    inline TQScriptItem() : position( 0 ), isSpace( false ), isTab( false ),
+			   isObject( false ), hasPositioning( false ),
 			   descent( -1 ), ascent( -1 ), width( -1 ),
 			   x( 0 ), y( 0 ), num_glyphs( 0 ), glyph_data_offset( 0 ),
 			   fontEngine( 0 ) { }

@@ -93,7 +93,7 @@ void TQTextEngine::shape( int item ) const
         shaper_item.font = si.fontEngine;
         shaper_item.num_glyphs = TQMAX(int(num_glyphs - used), shaper_item.length);
         shaper_item.flags = si.analysis.bidiLevel % 2 ? RightToLeft : 0;
-        shaper_item.has_positioning = FALSE;
+        shaper_item.has_positioning = false;
 
         while (1) {
             ensureSpace(shaper_item.num_glyphs);

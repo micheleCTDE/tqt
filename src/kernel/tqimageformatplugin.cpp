@@ -168,7 +168,7 @@ bool TQImageFormatPlugin::loadImage( const TQString &format, const TQString &fil
     Q_UNUSED( format )
     Q_UNUSED( filename )
     Q_UNUSED( image )
-    return FALSE;
+    return false;
 }
 
 /*! \internal
@@ -178,7 +178,7 @@ bool TQImageFormatPlugin::saveImage( const TQString &format, const TQString &fil
     Q_UNUSED( format )
     Q_UNUSED( filename )
     Q_UNUSED( image )
-    return FALSE;
+    return false;
 }
 
 #endif // TQT_NO_IMAGEFORMATPLUGIN

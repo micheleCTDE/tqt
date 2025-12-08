@@ -74,7 +74,7 @@ public:
 
     enum Prefix { NoPrefix, Hash, HashContext, HashContextSourceText,
 		  HashContextSourceTextComment };
-    void write( TQDataStream & s, bool strip = FALSE,
+    void write( TQDataStream & s, bool strip = false,
 		Prefix prefix = HashContextSourceTextComment ) const;
     Prefix commonPrefix( const TQTranslatorMessage& ) const;
 

@@ -171,34 +171,34 @@ public:
 
     bool	inherits( const char* clname ) const;
 
-    int	numSlots( bool super = FALSE ) const;
-    int		numSignals( bool super = FALSE ) const;
+    int	numSlots( bool super = false ) const;
+    int		numSignals( bool super = false ) const;
 
-    int		findSlot( const char *, bool super = FALSE ) const;
-    int		findSignal( const char *, bool super = FALSE ) const;
+    int		findSlot( const char *, bool super = false ) const;
+    int		findSignal( const char *, bool super = false ) const;
 
-    const TQMetaData 	*slot( int index, bool super = FALSE ) const;
-    const TQMetaData 	*signal( int index, bool super = FALSE ) const;
+    const TQMetaData 	*slot( int index, bool super = false ) const;
+    const TQMetaData 	*signal( int index, bool super = false ) const;
 
-    TQStrList	slotNames( bool super = FALSE ) const;
-    TQStrList	signalNames( bool super = FALSE ) const;
+    TQStrList	slotNames( bool super = false ) const;
+    TQStrList	signalNames( bool super = false ) const;
 
     int		slotOffset() const;
     int		signalOffset() const;
     int		propertyOffset() const;
 
-    int		numClassInfo( bool super = FALSE ) const;
-    const TQClassInfo	*classInfo( int index, bool super = FALSE ) const;
-    const char	*classInfo( const char* name, bool super = FALSE ) const;
+    int		numClassInfo( bool super = false ) const;
+    const TQClassInfo	*classInfo( int index, bool super = false ) const;
+    const char	*classInfo( const char* name, bool super = false ) const;
 
 #ifndef TQT_NO_PROPERTIES
-    const TQMetaProperty	*property( int index, bool super = FALSE ) const;
-    int findProperty( const char *name, bool super = FALSE ) const;
-    int indexOfProperty( const TQMetaProperty*, bool super = FALSE ) const;
+    const TQMetaProperty	*property( int index, bool super = false ) const;
+    int findProperty( const char *name, bool super = false ) const;
+    int indexOfProperty( const TQMetaProperty*, bool super = false ) const;
     const TQMetaProperty* resolveProperty( const TQMetaProperty* ) const;
     int resolveProperty( int ) const;
-    TQStrList		propertyNames( bool super = FALSE ) const;
-    int		numProperties( bool super = FALSE ) const;
+    TQStrList		propertyNames( bool super = false ) const;
+    int		numProperties( bool super = false ) const;
 #endif
 
     // static wrappers around constructors, necessary to work around a
@@ -220,9 +220,9 @@ public:
 					const TQMetaEnum *const enum_data, int n_enums,
 					 bool (*tqt_static_property)(TQObject*, int, int, TQVariant*),
 					const TQClassInfo *const  class_info, int n_info );
-    TQStrList		enumeratorNames( bool super = FALSE ) const;
-    int numEnumerators( bool super = FALSE ) const;
-    const TQMetaEnum		*enumerator( const char* name, bool super = FALSE ) const;
+    TQStrList		enumeratorNames( bool super = false ) const;
+    int numEnumerators( bool super = false ) const;
+    const TQMetaEnum		*enumerator( const char* name, bool super = false ) const;
 #endif
 
     static TQMetaObject *metaObject( const char *class_name );

@@ -108,9 +108,9 @@ public:
     void reset() {
 	looplevel = 0;
 	quitcode = 0;
-	quitnow = FALSE;
-	exitloop = FALSE;
-	shortcut = FALSE;
+	quitnow = false;
+	exitloop = false;
+	shortcut = false;
     }
 
     int looplevel;

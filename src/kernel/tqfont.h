@@ -101,10 +101,10 @@ public:
     // specific font
 #ifdef Q_QDOC
     TQFont( const TQString &family, int pointSize = 12, int weight = Normal,
-	   bool italic = FALSE );
+	   bool italic = false );
 #else
     TQFont( const TQString &family, int pointSize = -1, int weight = -1,
-	   bool italic = FALSE );
+	   bool italic = false );
 #endif
     // copy constructor
     TQFont( const TQFont & );

@@ -64,7 +64,7 @@ public:
     TQUrlOperator();
     TQUrlOperator( const TQString &urL );
     TQUrlOperator( const TQUrlOperator& url );
-    TQUrlOperator( const TQUrlOperator& url, const TQString& relUrl, bool checkSlash = FALSE );
+    TQUrlOperator( const TQUrlOperator& url, const TQString& relUrl, bool checkSlash = false );
     virtual ~TQUrlOperator();
 
     virtual void setPath( const TQString& path );
@@ -76,8 +76,8 @@ public:
     virtual const TQNetworkOperation *rename( const TQString &oldname, const TQString &newname );
     virtual const TQNetworkOperation *get( const TQString &location = TQString::null );
     virtual const TQNetworkOperation *put( const TQByteArray &data, const TQString &location = TQString::null  );
-    virtual TQPtrList<TQNetworkOperation> copy( const TQString &from, const TQString &to, bool move = FALSE, bool toPath = TRUE );
-    virtual void copy( const TQStringList &files, const TQString &dest, bool move = FALSE );
+    virtual TQPtrList<TQNetworkOperation> copy( const TQString &from, const TQString &to, bool move = false, bool toPath = true );
+    virtual void copy( const TQStringList &files, const TQString &dest, bool move = false );
     virtual bool isDir( bool *ok = 0 );
 
     virtual void setNameFilter( const TQString &nameFilter );

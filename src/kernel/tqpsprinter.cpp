@@ -103,8 +103,8 @@
 extern bool tqt_has_xft;
 #endif
 
-static bool qt_gen_epsf = FALSE;
-static bool embedFonts = TRUE;
+static bool qt_gen_epsf = false;
+static bool embedFonts = true;
 
 TQ_EXPORT void tqt_generate_epsf( bool b )
 {
@@ -1370,7 +1370,7 @@ public:
     void setFont( const TQFont &, int script );
     void drawImage( TQPainter *, float x, float y, float w, float h, const TQImage &img, const TQImage &mask );
     void initPage( TQPainter *paint );
-    void flushPage( bool last = FALSE );
+    void flushPage( bool last = false );
 
     TQPrinter   *printer;
     int         pageCount;
@@ -1449,12 +1449,12 @@ public:
     virtual unsigned short unicode_for_glyph(int glyphindex) { return glyphindex; }
     virtual unsigned short glyph_for_unicode(unsigned short unicode) { return unicode; }
     unsigned short insertIntoSubset( unsigned short unicode );
-    virtual bool embedded() { return FALSE; }
+    virtual bool embedded() { return false; }
 
     bool operator == ( const TQPSPrinterFontPrivate &other ) {
 	return other.psname == psname;
     }
-    inline void setSymbol() { symbol = TRUE; }
+    inline void setSymbol() { symbol = true; }
 
 protected:
     TQString psname;
@@ -1579,7 +1579,7 @@ static void appendReplacements( TQStringList &list, const psfont * const * repla
     }
 }
 
-static TQStringList makePSFontNameList( const TQFontEngine *fe, const TQString &psname = TQString::null, bool useNameForLookup = FALSE )
+static TQStringList makePSFontNameList( const TQFontEngine *fe, const TQString &psname = TQString::null, bool useNameForLookup = false )
 {
     int i;
     int type;
@@ -1643,9 +1643,9 @@ static inline float pointSize( const TQFont &f, float scale )
 
 TQPSPrinterFontPrivate::TQPSPrinterFontPrivate()
 {
-    global_dict = FALSE;
-    downloaded  = FALSE;
-    symbol = FALSE;
+    global_dict = false;
+    downloaded  = false;
+    symbol = false;
     // map 0 to .notdef
     subset.insert( 0, 0 );
     subsetCount = 1;
@@ -1722,9 +1722,9 @@ static inline const char * toInt( int i )
     if ( i == 0 ) {
 	intVal[--pos] = '0';
     } else {
-	bool neg = FALSE;
+	bool neg = false;
 	if ( i < 0 ) {
-	    neg = TRUE;
+	    neg = true;
 	    i = -i;
 	}
 	while ( i ) {
@@ -1800,15 +1800,15 @@ unsigned short TQPSPrinterFontPrivate::mapUnicode( unsigned short unicode )
     TQMap<unsigned short, unsigned short>::iterator res;
     res = subset.find( unicode );
     unsigned short offset = 0;
-    bool found = FALSE;
+    bool found = false;
     if ( res != subset.end() ) {
-        found = TRUE;
+        found = true;
     } else {
         if ( downloaded ) {
             res = page_subset.find( unicode );
             offset = (subsetCount/256 + 1) * 256;
             if ( res != page_subset.end() )
-                found = TRUE;
+                found = true;
         }
     }
     if ( !found ) {
@@ -2117,7 +2117,7 @@ public:
                            const TQString &text, TQPSPrinterPrivate *d, TQPainter *paint);
     //  virtual ~TQPSPrinterFontTTF();
 
-    virtual bool embedded() { return TRUE; }
+    virtual bool embedded() { return true; }
 private:
     TQByteArray     data;
     TQMemArray<ushort> uni2glyph; // to speed up lookups
@@ -2274,7 +2274,7 @@ static const char * const Apple_CharStrings[]={
 TQPSPrinterFontTTF::TQPSPrinterFontTTF(const TQFontEngine *f, TQByteArray& d)
 {
   data = d;
-  defective = FALSE;
+  defective = false;
 
   BYTE *ptr;
 
@@ -2303,7 +2303,7 @@ TQPSPrinterFontTTF::TQPSPrinterFontTTF(const TQFontEngine *f, TQByteArray& d)
   /* Load the "head" table and extract information from it. */
   ptr = getTable("head");
   if ( !ptr ) {
-      defective = TRUE;
+      defective = true;
       return;
   }
   MfrRevision = getFixed( ptr + 4 );            /* font revision number */
@@ -2319,12 +2319,12 @@ TQPSPrinterFontTTF::TQPSPrinterFontTTF(const TQFontEngine *f, TQByteArray& d)
   indexToLocFormat = getSHORT( ptr + 50 );      /* size of 'loca' data */
   if(indexToLocFormat != 0 && indexToLocFormat != 1) {
     tqWarning("TrueType font is unusable because indexToLocFormat != 0");
-    defective = TRUE;
+    defective = true;
     return;
   }
   if( getSHORT(ptr+52) != 0 ) {
     tqWarning("TrueType font is unusable because glyphDataFormat != 0");
-    defective = TRUE;
+    defective = true;
     return;
   }
 
@@ -2339,7 +2339,7 @@ TQPSPrinterFontTTF::TQPSPrinterFontTTF(const TQFontEngine *f, TQByteArray& d)
 
   BYTE* table_ptr = getTable("name");           /* pointer to table */
   if ( !table_ptr ) {
-      defective = TRUE;
+      defective = true;
       tqDebug("couldn't find name table" );
       return;
   }
@@ -2395,13 +2395,13 @@ TQPSPrinterFontTTF::TQPSPrinterFontTTF(const TQFontEngine *f, TQByteArray& d)
           tqWarning("TrueType font does not have a format 2.0 'post' table");
           tqWarning("post format is %d.%d",post_format.whole,post_format.fraction);
           // Sivan Feb 2001: no longer defective.
-          // defective = TRUE;
+          // defective = true;
       }
   }
 #endif
   BYTE *maxp = getTable("maxp");
   if ( !maxp ) {
-      defective = TRUE;
+      defective = true;
       tqDebug("no maxp table in font");
       return;
   }
@@ -2509,7 +2509,7 @@ void TQPSPrinterFontTTF::download(TQTextStream& s,bool global)
     if ( !global )
         subsetDict = &page_subset;
 
-    downloaded  = TRUE;
+    downloaded  = true;
 
     if (defective) {
         s << "% Font ";
@@ -2684,8 +2684,8 @@ void TQPSPrinterFontTTF::download(TQTextStream& s,bool global)
 
     bool glyphset[65536];
     for(int c=0; c < 65536; c++)
-        glyphset[c] = FALSE;
-    glyphset[0] = TRUE; // always output .notdef
+        glyphset[c] = false;
+    glyphset[0] = true; // always output .notdef
 
     TQMap<unsigned short, unsigned short>::iterator it;
     for( it = subsetDict->begin(); it != subsetDict->end(); ++it ) {
@@ -2896,7 +2896,7 @@ void TQPSPrinterFontTTF::uni2glyphSetup()
 
   ULONG offset = 0;
   int map = -1;
-  bool symbol = TRUE;
+  bool symbol = true;
   for (i=0; i<nmaps; i++) {
     USHORT platform = getUSHORT(cmap+pos); pos+=2;
     USHORT encoding = getUSHORT(cmap+pos); pos+=2;
@@ -2904,7 +2904,7 @@ void TQPSPrinterFontTTF::uni2glyphSetup()
            //fprintf(stderr,"[%d] plat %d enc %d\n",i,platform,encoding);
 	   if (platform == 3 && encoding == 1) {
 	       map = i;
-	       symbol = FALSE;
+	       symbol = false;
 	       break; // unicode
 	   }
 	   if (platform == 3 && encoding == 0) {
@@ -3019,7 +3019,7 @@ void TQPSPrinterFontTTF::sfnts_pputBYTE(BYTE n,TQTextStream& s,
     s << "<";
     string_len = 0;
     line_len++;
-    in_string = TRUE;
+    in_string = true;
   }
 
   s << hexdigits[ n / 16 ] ;
@@ -3080,7 +3080,7 @@ void TQPSPrinterFontTTF::sfnts_end_string(TQTextStream& s,
     line_len++;
   }
 
-  in_string=FALSE;
+  in_string=false;
 }
 
 /*
@@ -3143,7 +3143,7 @@ void TQPSPrinterFontTTF::sfnts_glyf_table(ULONG oldoffset,
     */
     if( length % 2 ) {
       tqWarning("TrueType font contains a 'glyf' table without 2 byte padding");
-      defective = TRUE;
+      defective = true;
       return;
     }
 
@@ -3166,7 +3166,7 @@ void TQPSPrinterFontTTF::sfnts_glyf_table(ULONG oldoffset,
   /* Look for unexplainable descrepancies between sizes */
   if( total != correct_total_length ) {
     tqWarning("TQPSPrinterFontTTF::sfnts_glyf_table: total != correct_total_length");
-    defective = TRUE;
+    defective = true;
     return;
   }
 }
@@ -3239,7 +3239,7 @@ void TQPSPrinterFontTTF::download_sfnts(TQTextStream& s)
 
   s << "/sfnts[<";
 
-  bool in_string=TRUE;
+  bool in_string=true;
   int  string_len=0;
   int  line_len=8;
 
@@ -3295,7 +3295,7 @@ void TQPSPrinterFontTTF::download_sfnts(TQTextStream& s)
     } else { // other tables should not exceed 64K (not always true; Sivan)
       if( tables[x].length > 65535 ) {
         tqWarning("TrueType font has a table which is too long");
-        defective = TRUE;
+        defective = true;
         return;
       }
 
@@ -3762,7 +3762,7 @@ void TQPSPrinterFontTTF::subsetGlyph(int charindex,bool* glyphset)
   USHORT glyphIndex;
   charproc_data cd;
 
-  glyphset[charindex] = TRUE;
+  glyphset[charindex] = true;
   //printf("subsetting %s ==> ",glyphName(charindex).latin1());
 
   /* Get a pointer to the data. */
@@ -3786,7 +3786,7 @@ void TQPSPrinterFontTTF::subsetGlyph(int charindex,bool* glyphset)
       glyphIndex = getUSHORT(glyph);    /* read the glyphindex word */
       glyph += 2;
 
-      glyphset[ glyphIndex ] = TRUE;
+      glyphset[ glyphIndex ] = true;
       subsetGlyph( glyphIndex, glyphset );
       //printf("subset contains: %d %s ",glyphIndex, glyphName(glyphIndex).latin1());
 
@@ -4036,7 +4036,7 @@ class TQPSPrinterFontPFA
 public:
     TQPSPrinterFontPFA(const TQFontEngine *f, TQByteArray& data);
     virtual void    download(TQTextStream& s, bool global);
-    virtual bool embedded() { return TRUE; }
+    virtual bool embedded() { return true; }
 private:
     TQByteArray     data;
 };
@@ -4092,7 +4092,7 @@ class TQPSPrinterFontPFB
 public:
     TQPSPrinterFontPFB(const TQFontEngine *f, TQByteArray& data);
     virtual void    download(TQTextStream& s, bool global);
-    virtual bool embedded() { return TRUE; }
+    virtual bool embedded() { return true; }
 private:
     TQByteArray     data;
 };
@@ -4235,7 +4235,7 @@ void TQPSPrinterFontNotFound::download(TQTextStream& s, bool)
     s << "% No embeddable font for ";
     s << psname;
     s << " found\n";
-    TQPSPrinterFontPrivate::download(s, TRUE);
+    TQPSPrinterFontPrivate::download(s, true);
 }
 
 #ifndef TQT_NO_TEXTCODEC
@@ -4855,13 +4855,13 @@ TQPSPrinterFontSimplifiedChinese::TQPSPrinterFontSimplifiedChinese(const TQFontE
     codec = TQTextCodec::codecForMib( 114 ); // GB18030
     int type = getPsFontType( f );
     TQString family = f->fontDef.family.lower();
-    if( family.contains("kai",FALSE) ) {
+    if( family.contains("kai",false) ) {
 	psname = KaiGBK2K[type].psname;
 	appendReplacements( replacementList, KaiGBK2KReplacements, type );
-    } else if( family.contains("fangsong",FALSE) ) {
+    } else if( family.contains("fangsong",false) ) {
 	psname = FangSongGBK2K[type].psname;
 	appendReplacements( replacementList, FangSongGBK2KReplacements, type );
-    } else if( family.contains("hei",FALSE) ) {
+    } else if( family.contains("hei",false) ) {
 	psname = HeiGBK2K[type].psname;
 	appendReplacements( replacementList, HeiGBK2KReplacements, type );
     } else {
@@ -4916,7 +4916,7 @@ TQPSPrinterFont::TQPSPrinterFont(const TQFont &f, int script, TQPSPrinterPrivate
     xfontname = makePSFontName( engine );
 
 #if defined( TQ_WS_X11 )
-    bool xlfd = FALSE;
+    bool xlfd = false;
     //tqDebug("engine = %p name=%s, script=%d", engine, engine ? engine->name() : "(null)", script);
 
 #ifndef TQT_NO_XFTFREETYPE
@@ -4944,7 +4944,7 @@ TQPSPrinterFont::TQPSPrinterFont(const TQFont &f, int script, TQPSPrinterPrivate
             xfontname = rawName.mid(0,index);
             if ( xfontname.endsWith( "*" ) )
                 xfontname.truncate( xfontname.length() - 1 );
-            xlfd = TRUE;
+            xlfd = true;
         }
     }
 #endif // TQ_WS_X11
@@ -5139,17 +5139,17 @@ TQPSPrinterFont::TQPSPrinterFont(const TQFont &f, int script, TQPSPrinterPrivate
 
 
 TQPSPrinterPrivate::TQPSPrinterPrivate( TQPrinter *prt, int filedes )
-    : buffer( 0 ), outDevice( 0 ), fd( filedes ), pageBuffer( 0 ), fonts(27, FALSE), fontBuffer(0), savedImage( 0 ),
-      dirtypen( FALSE ), dirtybrush( FALSE ), dirtyBkColor( FALSE ), bkMode( TQt::TransparentMode ), dirtyBkMode( FALSE ),
+    : buffer( 0 ), outDevice( 0 ), fd( filedes ), pageBuffer( 0 ), fonts(27, false), fontBuffer(0), savedImage( 0 ),
+      dirtypen( false ), dirtybrush( false ), dirtyBkColor( false ), bkMode( TQt::TransparentMode ), dirtyBkMode( false ),
 #ifndef TQT_NO_TEXTCODEC
       currentFontCodec( 0 ),
 #endif
       fm( TQFont() ), textY( 0 )
 {
     printer = prt;
-    headerFontNames.setAutoDelete( TRUE );
-    pageFontNames.setAutoDelete( TRUE );
-    fonts.setAutoDelete( TRUE );
+    headerFontNames.setAutoDelete( true );
+    pageFontNames.setAutoDelete( true );
+    fonts.setAutoDelete( true );
     currentFontFile = 0;
     scale = 1.;
     scriptUsed = -1;
@@ -5157,18 +5157,18 @@ TQPSPrinterPrivate::TQPSPrinterPrivate( TQPrinter *prt, int filedes )
 #ifdef TQ_WS_X11
     // append tqsettings fontpath
     TQSettings settings;
-    embedFonts = settings.readBoolEntry( "/qt/embedFonts", TRUE );
+    embedFonts = settings.readBoolEntry( "/qt/embedFonts", true );
 
     int npaths;
     char** font_path;
     font_path = XGetFontPath( tqt_xdisplay(), &npaths);
-    bool xfsconfig_read = FALSE;
+    bool xfsconfig_read = false;
     for (int i=0; i<npaths; i++) {
         // If we're using xfs, append font paths from /etc/X11/fs/config
         // can't hurt, and chances are we'll get all fonts that way.
         if (((font_path[i])[0] != '/') && !xfsconfig_read) {
             // We're using xfs -> read its config
-            bool finished = FALSE;
+            bool finished = false;
             TQFile f("/etc/X11/fs/config");
             if ( !f.exists() )
                 f.setName("/usr/X11R6/lib/X11/fs/config");
@@ -5182,23 +5182,23 @@ TQPSPrinterPrivate::TQPSPrinterPrivate( TQPrinter *prt, int filedes )
                     fs=fs.stripWhiteSpace();
                     if (fs.left(9)=="catalogue" && fs.contains('=')) {
                         fs=fs.mid(fs.find('=')+1).stripWhiteSpace();
-                        bool end = FALSE;
+                        bool end = false;
                         while( f.status()==IO_Ok && !end ) {
                             if ( fs[int(fs.length())-1] == ',' )
                                 fs = fs.left(fs.length()-1);
                             else
-                                end = TRUE;
+                                end = true;
                             if (fs[0] != '#' && !fs.contains(":unscaled"))
                                 fontpath += fs;
                             f.readLine(fs, 1024);
                             fs=fs.stripWhiteSpace();
                         }
-                        finished = TRUE;
+                        finished = true;
                     }
                 }
                 f.close();
             }
-            xfsconfig_read = TRUE;
+            xfsconfig_read = true;
         } else if(!strstr(font_path[i], ":unscaled")) {
             // Fonts paths marked :unscaled are always bitmapped fonts
             // -> we can as well ignore them now and save time
@@ -5212,7 +5212,7 @@ TQPSPrinterPrivate::TQPSPrinterPrivate( TQPrinter *prt, int filedes )
     if ( !fp.isEmpty() )
         fontpath += fp;
 #else
-    embedFonts = FALSE;
+    embedFonts = false;
 #endif
 }
 
@@ -5560,13 +5560,13 @@ static TQByteArray compress( const TQImage & image, bool gray ) {
                    4 pixels back (an overlap of 6). */
                 if ( start + length > index && length > 0 ) {
                     int d = index-start;
-                    int equal = TRUE;
+                    int equal = true;
                     while( equal && start + length > index &&
                            start > d && start-d >= index-tableSize ) {
                         int i = 0;
                         while( equal && i < d ) {
                             if( pixel[start+i] != pixel[start+i-d] )
-                                equal = FALSE;
+                                equal = false;
                             i++;
                         }
                         if ( equal )
@@ -5825,7 +5825,7 @@ void TQPSPrinterPrivate::drawImage( TQPainter *paint, float x, float y, float w,
 	const char *bits;
 
 	if ( !mask.isNull() ) {
-	    out = ::compress( mask, TRUE );
+	    out = ::compress( mask, true );
 	    size = (width+7)/8*height;
 	    pageStream << "/mask " << size << " string uc\n";
 	    ps_r7( pageStream, out, out.size() );
@@ -5882,7 +5882,7 @@ void TQPSPrinterPrivate::matrixSetup( TQPainter *paint )
            << p.x()    << ' ' << p.y()
            << "]ST\n";
 #endif
-    dirtyMatrix = FALSE;
+    dirtyMatrix = false;
 }
 
 void TQPSPrinterPrivate::orientationSetup()
@@ -6016,7 +6016,7 @@ void TQPSPrinterPrivate::emitHeader( bool finished )
                    << pageCount << "\n";
         TQDictIterator<TQPSPrinterFontPrivate> it(fonts);
         while (it.current()) {
-          it.current()->download(outStream,TRUE); // true means its global
+          it.current()->download(outStream,true); // true means its global
           ++it;
                 }
         outStream.writeRawBytes( fontBuffer->buffer().data(),
@@ -6064,8 +6064,8 @@ void TQPSPrinterPrivate::resetDrawingTools( TQPainter *paint )
         }
     }
 
-    dirtypen = TRUE;
-    dirtybrush = TRUE;
+    dirtypen = true;
+    dirtybrush = true;
 
     if ( paint->hasViewXForm() || paint->hasWorldXForm() )
         matrixSetup( paint );
@@ -6104,7 +6104,7 @@ void TQPSPrinterPrivate::clippingSetup( TQPainter *paint )
                 boundingBox = boundingBox.unite( rects[i] );
         }
         pageStream << "CLEND\n";            // end clipping
-        firstClipOnPage = FALSE;
+        firstClipOnPage = false;
     } else {
         if ( !firstClipOnPage )      // no need to turn off if first on page
             setClippingOff( paint );
@@ -6115,7 +6115,7 @@ void TQPSPrinterPrivate::clippingSetup( TQPainter *paint )
         if ( !boundingBox.isValid() )
             boundingBox.setRect( 0, 0, m.width(), m.height() );
     }
-    dirtyClipping = FALSE;
+    dirtyClipping = false;
 }
 
 void TQPSPrinterPrivate::initPage(TQPainter *paint)
@@ -6144,12 +6144,12 @@ void TQPSPrinterPrivate::initPage(TQPainter *paint)
     delete savedImage;
     savedImage = 0;
     textY = 0;
-    dirtyClipping   = TRUE;
-    firstClipOnPage = TRUE;
+    dirtyClipping   = true;
+    firstClipOnPage = true;
 
 
     resetDrawingTools( paint );
-    dirtyNewPage      = FALSE;
+    dirtyNewPage      = false;
     pageFontNumber = headerFontNumber;
 }
 
@@ -6176,7 +6176,7 @@ void TQPSPrinterPrivate::flushPage( bool last )
             // we have already downloaded the header. Maybe we have page fonts here
             TQDictIterator<TQPSPrinterFontPrivate> it(fonts);
             while (it.current()) {
-                it.current()->download( outStream, FALSE ); // FALSE means its for the page only
+                it.current()->download( outStream, false ); // false means its for the page only
                 ++it;
             }
         }
@@ -6256,17 +6256,17 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
         d->fontStream.setDevice( d->fontBuffer );
         d->headerFontNumber = 0;
         d->pageCount           = 1;                // initialize state
-        d->dirtyMatrix         = TRUE;
-        d->dirtyClipping    = TRUE;
-        d->dirtyNewPage        = TRUE;
-        d->firstClipOnPage  = TRUE;
+        d->dirtyMatrix         = true;
+        d->dirtyClipping    = true;
+        d->dirtyNewPage        = true;
+        d->firstClipOnPage  = true;
         d->boundingBox = TQRect( 0, 0, -1, -1 );
         d->fontsUsed = TQString::fromLatin1("");
 
         TQPaintDeviceMetrics m( d->printer );
         d->scale = 72. / ((float) m.logicalDpiY());
 
-        return TRUE;
+        return true;
     }
 
     if ( c == PdcEnd ) {                        // painting done
@@ -6274,14 +6274,14 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
 
     	// we're writing to lp/lpr through a pipe, we don't want to crash with SIGPIPE
 	// if lp/lpr dies
-	ignoreSigPipe(TRUE);
-        d->flushPage( TRUE );
+	ignoreSigPipe(true);
+        d->flushPage( true );
         d->outStream << "%%Trailer\n";
         if ( pageCountAtEnd )
             d->outStream << "%%Pages: " << d->pageCount - 1 << "\n" <<
 		wrapDSC( "%%DocumentFonts: " + d->fontsUsed );
         d->outStream << "%%EOF\n";
-	ignoreSigPipe(FALSE);
+	ignoreSigPipe(false);
 
         d->outStream.unsetDevice();
 	if ( d->outDevice )
@@ -6295,7 +6295,7 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
 
     if ( c >= PdcDrawFirst && c <= PdcDrawLast ) {
         if ( !paint )
-            return FALSE; // sanity
+            return false; // sanity
         if ( d->dirtyNewPage )
             d->initPage( paint );
         if ( d->dirtyMatrix )
@@ -6314,7 +6314,7 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
                        << ' ' << color( d->cpen.color(), d->printer )
                        << psCap( d->cpen.capStyle() )
                        << psJoin( d->cpen.joinStyle() ) << "PE\n";
-            d->dirtypen = FALSE;
+            d->dirtypen = false;
         }
         if ( d->dirtybrush ) {
             // we special-case for nobrush and solid white, since
@@ -6327,18 +6327,18 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
             else
                 d->pageStream << (int)d->cbrush.style() << ' '
                        << color( d->cbrush.color(), d->printer ) << "BR\n";
-            d->dirtybrush = FALSE;
+            d->dirtybrush = false;
         }
 	if ( d->dirtyBkColor ) {
 	    d->pageStream << color( d->bkColor, d->printer ) << "BC\n";
-	    d->dirtyBkColor = FALSE;
+	    d->dirtyBkColor = false;
 	}
 	if ( d->dirtyBkMode ) {
 	    if ( d->bkMode == TQt::TransparentMode )
 		d->pageStream << "/OMo false d\n";
 	    else
 		d->pageStream << "/OMo true d\n";
-	    d->dirtyBkMode = FALSE;
+	    d->dirtyBkMode = false;
 	}
     }
 
@@ -6442,15 +6442,15 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
         break;
     case PdcDrawText2:
 	// we use drawTextItem instead
-	return TRUE;
+	return true;
     case PdcDrawText2Formatted:
-        return TRUE;
+        return true;
     case PdcDrawTextItem: {
 	const TQTextItem *ti = p[1].textItem;
 	TQScriptItem &si = ti->engine->items[ti->item];
 	int len = ti->engine->length( ti->item );
 	if ( si.isSpace || si.isObject )
-	    return FALSE;
+	    return false;
 
 	if ( d->currentSet != d->currentUsed || d->scriptUsed != si.analysis.script || !d->currentFontFile ) {
 	    d->currentUsed = d->currentSet;
@@ -6459,7 +6459,7 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
 	if( d->currentFontFile ) // better not crash in case somethig goes wrong.
 	    d->currentFontFile->drawText( d->pageStream, *p[0].point, ti->engine, ti->item,
 					  ti->engine->string.mid( si.position, len ), d, paint);
-        return FALSE;
+        return false;
     }
     case PdcDrawPixmap: {
         if ( p[1].pixmap->isNull() )
@@ -6490,7 +6490,7 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
     {
 	if ( d->bkColor != *(p[0].color) ) {
 	    d->bkColor = *(p[0].color);
-	    d->dirtyBkColor = TRUE;
+	    d->dirtyBkColor = true;
 	}
         break;
     }
@@ -6498,7 +6498,7 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
     {
 	if ( d->bkMode != p[0].ival ) {
 	    d->bkMode = (TQt::BGMode) p[0].ival;
-	    d->dirtyBkMode = TRUE;
+	    d->dirtyBkMode = true;
 	}
         break;
     }
@@ -6514,12 +6514,12 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
         d->currentSet = *(p[0].font);
 	d->fm = paint->fontMetrics();
         // turn these off - they confuse the 'avoid font change' logic
-        d->currentSet.setUnderline( FALSE );
-        d->currentSet.setStrikeOut( FALSE );
+        d->currentSet.setUnderline( false );
+        d->currentSet.setStrikeOut( false );
         break;
     case PdcSetPen:
         if ( d->cpen != *(p[0].pen) ) {
-            d->dirtypen = TRUE;
+            d->dirtypen = true;
             d->cpen = *(p[0].pen);
         }
         break;
@@ -6528,16 +6528,16 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
 #if defined(CHECK_RANGE)
             tqWarning( "TQPrinter: Pixmap brush not supported" );
 #endif
-            return FALSE;
+            return false;
         }
         if ( d->cbrush != *(p[0].brush) ) {
-            d->dirtybrush = TRUE;
+            d->dirtybrush = true;
             d->cbrush = *(p[0].brush);
         }
         break;
     case PdcSetTabStops:
     case PdcSetTabArray:
-        return FALSE;
+        return false;
     case PdcSetUnit:
         break;
     case PdcSetVXform:
@@ -6546,29 +6546,29 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
     case PdcSetWXform:
     case PdcSetWMatrix:
     case PdcRestoreWMatrix:
-        d->dirtyMatrix = TRUE;
+        d->dirtyMatrix = true;
         break;
     case PdcSetClip:
-        d->dirtyClipping = TRUE;
+        d->dirtyClipping = true;
         break;
     case PdcSetClipRegion:
-        d->dirtyClipping = TRUE;
+        d->dirtyClipping = true;
         break;
     case NewPage:
     	// we're writing to lp/lpr through a pipe, we don't want to crash with SIGPIPE
 	// if lp/lpr dies
-    	ignoreSigPipe(TRUE);
+    	ignoreSigPipe(true);
         d->flushPage();
-	ignoreSigPipe(FALSE);
+	ignoreSigPipe(false);
 
-        d->dirtyNewPage = TRUE;
+        d->dirtyNewPage = true;
         break;
     case AbortPrinting:
         break;
     default:
         break;
     }
-    return TRUE;
+    return true;
 }
 
 #endif // TQT_NO_PRINTER

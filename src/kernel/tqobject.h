@@ -98,7 +98,7 @@ public:
 
     virtual void setName( const char *name );
     bool	 isWidgetType()	  const { return isWidget; }
-    bool	 highPriority()	  const { return FALSE; }
+    bool	 highPriority()	  const { return false; }
 
     bool	 signalsBlocked()  const { return blockSig; }
     void	 blockSignals( bool b );
@@ -107,7 +107,7 @@ public:
     void	 killTimer( int id );
     void	 killTimers();
 
-    TQObject           *child( const char *objName, const char *inheritsClass = 0, bool recursiveSearch = TRUE ); //### const in 4.0
+    TQObject           *child( const char *objName, const char *inheritsClass = 0, bool recursiveSearch = true ); //### const in 4.0
     const TQObjectList *children() const { return childObjects; }
     TQObjectList childrenListObject();
     const TQObjectList childrenListObject() const;
@@ -117,8 +117,8 @@ public:
 
     TQObjectList	      *queryList( const char *inheritsClass = 0,
 				  const char *objName = 0,
-				  bool regexpMatch = TRUE,
-				  bool recursiveSearch = TRUE ) const;
+				  bool regexpMatch = true,
+				  bool recursiveSearch = true ) const;
 
     virtual void insertChild( TQObject * );
     virtual void removeChild( TQObject * );

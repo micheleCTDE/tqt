@@ -56,9 +56,9 @@ static TQSharedDoubleBuffer* qdb_owner = 0;
 TQCleanupHandler<TQPixmap> qdb_pixmap_cleanup;
 
 #ifdef TQ_WS_MACX
-bool TQSharedDoubleBuffer::dblbufr = FALSE;
+bool TQSharedDoubleBuffer::dblbufr = false;
 #else
-bool TQSharedDoubleBuffer::dblbufr = TRUE;
+bool TQSharedDoubleBuffer::dblbufr = true;
 #endif
 
 
@@ -174,7 +174,7 @@ void TQSharedDoubleBufferCleaner::doCleanup( void )
 bool TQSharedDoubleBufferCleaner::event( TQEvent *e )
 {
     if ( e->type() != TQEvent::Timer )
-	return FALSE;
+	return false;
 
     TQTimerEvent *event = (TQTimerEvent *) e;
     if ( event->timerId() == timer_id ) {
@@ -184,11 +184,11 @@ bool TQSharedDoubleBufferCleaner::event( TQEvent *e )
 #ifdef QT_CHECK_STATE
     else {
 	tqWarning( "TQSharedDoubleBufferCleaner::event: invalid timer event received." );
-	return FALSE;
+	return false;
     }
 #endif // QT_CHECK_STATE
 
-    return TRUE;
+    return true;
 }
 
 // static instance
@@ -338,7 +338,7 @@ bool TQSharedDoubleBuffer::begin( TQPainter* painter, int x, int y, int w, int h
         tqWarning( "TQSharedDoubleBuffer::begin: Buffer is already active."
                   "\n\tYou must end() the buffer before a second begin()" );
 #endif // QT_CHECK_STATE
-        return FALSE;
+        return false;
     }
 
     external_p = painter;
@@ -372,7 +372,7 @@ bool TQSharedDoubleBuffer::begin( TQPainter* painter, int x, int y, int w, int h
 	p = external_p;
     }
 
-    return TRUE;
+    return true;
 }
 
 /* \internal
@@ -393,7 +393,7 @@ bool TQSharedDoubleBuffer::begin( TQWidget* widget, int x, int y, int w, int h )
         tqWarning( "TQSharedDoubleBuffer::begin: Buffer is already active."
                   "\n\tYou must end() the buffer before a second begin()" );
 #endif // QT_CHECK_STATE
-        return FALSE;
+        return false;
     }
 
     state = Active;
@@ -433,7 +433,7 @@ bool TQSharedDoubleBuffer::begin( TQWidget* widget, int x, int y, int w, int h )
 	    wid->erase( rx, ry, rw, rh );
 	}
     }
-    return TRUE;
+    return true;
 }
 
 /* \internal
@@ -450,7 +450,7 @@ bool TQSharedDoubleBuffer::end()
 	tqWarning( "TQSharedDoubleBuffer::end: Buffer is not active."
 		  "\n\tYou must call begin() before calling end()." );
 #endif // QT_CHECK_STATE
-	return FALSE;
+	return false;
     }
 
     if ( ! ( state & ExternalPainter ) ) {
@@ -472,7 +472,7 @@ bool TQSharedDoubleBuffer::end()
     p = external_p = 0;
     pix = 0;
 
-    return TRUE;
+    return true;
 }
 
 /* \internal
@@ -598,13 +598,13 @@ void TQSharedDoubleBuffer::releasePixmap()
 /* \internal
    \fn bool TQSharedDoubleBuffer::isDisabled()
 
-   Returns TRUE if double buffering is disabled globally, FALSE otherwise.
+   Returns true if double buffering is disabled globally, false otherwise.
 */
 
 /* \internal
    \fn void TQSharedDoubleBuffer::setDisabled( bool off )
 
-   Disables global double buffering \a off is TRUE, otherwise global
+   Disables global double buffering \a off is true, otherwise global
    double buffering is enabled.
 */
 
@@ -644,13 +644,13 @@ void TQSharedDoubleBuffer::cleanup()
 /* \internal
    \fn bool TQSharedDoubleBuffer::isActive() const
 
-   Returns TRUE if double buffered painting is active, FALSE otherwise.
+   Returns true if double buffered painting is active, false otherwise.
 */
 
 /* \internal
    \fn bool TQSharedDoubleBuffer::isBuffered() const
 
-   Returns TRUE if painting is double buffered, FALSE otherwise.
+   Returns true if painting is double buffered, false otherwise.
 */
 
 
@@ -666,7 +666,7 @@ void TQSharedDoubleBuffer::cleanup()
 TQMembuf::TQMembuf() : _size(0), _index(0)
 {
     buf = new TQPtrList<TQByteArray>;
-    buf->setAutoDelete( TRUE );
+    buf->setAutoDelete( true );
 }
 
 TQMembuf::~TQMembuf()
@@ -682,7 +682,7 @@ TQMembuf::~TQMembuf()
 bool TQMembuf::consumeBytes( TQ_ULONG nbytes, char *sink )
 {
     if ( nbytes <= 0 || nbytes > _size )
-	return FALSE;
+	return false;
     _size -= nbytes;
     for ( ;; ) {
 	TQByteArray *a = buf->first();
@@ -706,20 +706,20 @@ bool TQMembuf::consumeBytes( TQ_ULONG nbytes, char *sink )
 	    break;
 	}
     }
-    return TRUE;
+    return true;
 }
 
 /*! \internal
     Scans for any occurrence of '\n' in the buffer. If \a store
     is not 0 the text up to the first '\n' (or terminating 0) is
     written to \a store, and a terminating 0 is appended to \a store
-    if necessary. Returns TRUE if a '\n' was found; otherwise returns
-    FALSE.
+    if necessary. Returns true if a '\n' was found; otherwise returns
+    false.
 */
 bool TQMembuf::scanNewline( TQByteArray *store )
 {
     if ( _size == 0 )
-	return FALSE;
+	return false;
     int i = 0; // index into 'store'
     TQByteArray *a = 0;
     char *p;
@@ -728,13 +728,13 @@ bool TQMembuf::scanNewline( TQByteArray *store )
 	if ( !a ) {
 	    a = buf->first();
 	    if ( !a || a->size() == 0 )
-		return FALSE;
+		return false;
 	    p = a->data() + _index;
 	    n = a->size() - _index;
 	} else {
 	    a = buf->next();
 	    if ( !a || a->size() == 0 )
-		return FALSE;
+		return false;
 	    p = a->data();
 	    n = a->size();
 	}
@@ -747,11 +747,11 @@ bool TQMembuf::scanNewline( TQByteArray *store )
 		switch ( *p ) {
 		    case '\0':
 			store->resize( i );
-			return FALSE;
+			return false;
 		    case '\n':
 			*(store->data()+i) = '\0';
 			store->resize( i );
-			return TRUE;
+			return true;
 		}
 		p++;
 	    }
@@ -759,9 +759,9 @@ bool TQMembuf::scanNewline( TQByteArray *store )
 	    while ( n-- > 0 ) {
 		switch ( *p++ ) {
 		    case '\0':
-			return FALSE;
+			return false;
 		    case '\n':
-			return TRUE;
+			return true;
 		}
 	    }
 	}

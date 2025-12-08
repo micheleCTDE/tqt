@@ -83,20 +83,20 @@
 
 /*!
   \fn bool TQSize::isNull() const
-  Returns TRUE if the width is 0 and the height is 0; otherwise
-  returns FALSE.
+  Returns true if the width is 0 and the height is 0; otherwise
+  returns false.
 */
 
 /*!
   \fn bool TQSize::isEmpty() const
-  Returns TRUE if the width is less than or equal to 0, or the height is
-  less than or equal to 0; otherwise returns FALSE.
+  Returns true if the width is less than or equal to 0, or the height is
+  less than or equal to 0; otherwise returns false.
 */
 
 /*!
   \fn bool TQSize::isValid() const
-  Returns TRUE if the width is equal to or greater than 0 and the height is
-  equal to or greater than 0; otherwise returns FALSE.
+  Returns true if the width is equal to or greater than 0 and the height is
+  equal to or greater than 0; otherwise returns false.
 */
 
 /*!
@@ -182,7 +182,7 @@ void TQSize::scale( int w, int h, ScaleMode mode )
 	wd = (TQCOORD)w;
 	ht = (TQCOORD)h;
     } else {
-	bool useHeight = TRUE;
+	bool useHeight = true;
 	int w0 = width();
 	int h0 = height();
 	int rw = h * w0 / h0;
@@ -287,13 +287,13 @@ void TQSize::scale( const TQSize &s, ScaleMode mode )
 /*!
   \fn bool operator==( const TQSize &s1, const TQSize &s2 )
   \relates TQSize
-  Returns TRUE if \a s1 and \a s2 are equal; otherwise returns FALSE.
+  Returns true if \a s1 and \a s2 are equal; otherwise returns false.
 */
 
 /*!
   \fn bool operator!=( const TQSize &s1, const TQSize &s2 )
   \relates TQSize
-  Returns TRUE if \a s1 and \a s2 are different; otherwise returns FALSE.
+  Returns true if \a s1 and \a s2 are different; otherwise returns false.
 */
 
 /*!

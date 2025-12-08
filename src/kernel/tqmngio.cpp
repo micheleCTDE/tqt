@@ -66,13 +66,13 @@ public:
 	// ### We should figure out how many loops an MNG has, but for now always assume infinite.
 	if (consumer)
 	    consumer->setLooping(0);
-	return TRUE;
+	return true;
     }
     bool closestream( )
     {
 	if (consumer)
 	    consumer->end();
-	return TRUE;
+	return true;
     }
     bool readdata( mng_ptr pBuf, mng_uint32 iBuflen, mng_uint32p pRead )
     {
@@ -86,7 +86,7 @@ public:
 	    // enough in buffer
 	    memcpy(pBuf, buffer+ubuffer, iBuflen);
 	    ubuffer += iBuflen;
-	    return TRUE;
+	    return true;
 	}
 	if ( n ) {
 	    // consume buffer
@@ -101,7 +101,7 @@ public:
 	    data += iBuflen;
 	    ndata -= iBuflen;
 	}
-	return TRUE;
+	return true;
     }
     bool errorproc( mng_int32   iErrorcode,
 		   mng_int8    /*iSeverity*/,
@@ -118,18 +118,18 @@ public:
 	    (iChunkname>>8)&0xff,
 	    (iChunkname>>0)&0xff,
 	    iExtra1,iExtra2);
-	return TRUE;
+	return true;
     }
     bool processheader( mng_uint32 iWidth, mng_uint32 iHeight )
     {
 	image->create(iWidth,iHeight,32);
-	image->setAlphaBuffer(TRUE);
+	image->setAlphaBuffer(true);
 	memset(image->bits(),0,iWidth*iHeight*4);
 	consumer->setSize(iWidth,iHeight);
 	mng_set_canvasstyle(handle,
 	    TQImage::systemByteOrder() == TQImage::LittleEndian
 		? MNG_CANVAS_BGRA8 : MNG_CANVAS_ARGB8 );
-	return TRUE;
+	return true;
     }
     mng_ptr getcanvasline( mng_uint32 iLinenr )
     {
@@ -141,7 +141,7 @@ public:
 	consumer->changed(r);
 	consumer->setFramePeriod(0);
 	consumer->frameDone();
-	return TRUE;
+	return true;
     }
     mng_uint32 gettickcount( )
     {
@@ -154,7 +154,7 @@ public:
 	state = Time;
 	losingtimer.start();
 	losttime -= iMsecs;
-	return TRUE;
+	return true;
     }
 
 private:
@@ -440,9 +440,9 @@ void qCleanupMngIO()
 
 void qInitMngIO()
 {
-    static bool done = FALSE;
+    static bool done = false;
     if ( !done ) {
-	done = TRUE;
+	done = true;
 #ifndef TQT_NO_ASYNC_IMAGE_IO
 	globalMngFormatTypeObject = new TQMNGFormatType;
 	tqAddPostRoutine( qCleanupMngIO );

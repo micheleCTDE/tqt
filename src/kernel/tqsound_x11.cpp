@@ -58,22 +58,22 @@ static AuBool eventPred(AuServer *, AuEvent *e, AuPointer p)
 {
     if (e && (e->type == AuEventTypeElementNotify)) {
 	if (e->auelementnotify.flow == *((AuFlowID *)p))
-	    return TRUE;
+	    return true;
     }
-    return FALSE;
+    return false;
 }
 
 class TQAuBucketNAS : public TQAuBucket {
 public:
-    TQAuBucketNAS(AuBucketID b, AuFlowID f = 0) : id(b), flow(f), stopped(TRUE), numplaying(0) { }
+    TQAuBucketNAS(AuBucketID b, AuFlowID f = 0) : id(b), flow(f), stopped(true), numplaying(0) { }
     ~TQAuBucketNAS()
     {
 	if ( nas ) {
-	    AuSync(nas, FALSE);
+	    AuSync(nas, false);
 	    AuDestroyBucket(nas, id, NULL);
 
 	    AuEvent ev;
-	    while (AuScanEvents(nas, AuEventsQueuedAfterFlush, TRUE, eventPred, &flow, &ev))
+	    while (AuScanEvents(nas, AuEventsQueuedAfterFlush, true, eventPred, &flow, &ev))
 		;
         }
     }
@@ -142,7 +142,7 @@ void TQAuServerNAS::soundDestroyed(TQObject *o)
     if (inprogress) {
 	TQSound *so = static_cast<TQSound *>(o);
 	while (inprogress->remove(so))
-	    ; // Loop while remove returns TRUE
+	    ; // Loop while remove returns true
     }
 }
 
@@ -175,11 +175,11 @@ void TQAuServerNAS::setDone(TQSound* s)
     if (nas) {
         decLoop(s);
         if (s->loopsRemaining() && !bucket(s)->stopped) {
-	    bucket(s)->stopped = TRUE;
+	    bucket(s)->stopped = true;
             play(s);
         } else {
 	    if (--(bucket(s)->numplaying) == 0)
-		bucket(s)->stopped = TRUE;
+		bucket(s)->stopped = true;
             inprogress->remove(s);
         }
     }
@@ -193,7 +193,7 @@ void TQAuServerNAS::play(TQSound* s)
 	    stop(s);
 	}
 
-	bucket(s)->stopped = FALSE;
+	bucket(s)->stopped = false;
 	if ( !inprogress )
 	    inprogress = new TQPtrDict<void>;
 	inprogress->insert(s,(void*)this);
@@ -212,7 +212,7 @@ void TQAuServerNAS::play(TQSound* s)
 void TQAuServerNAS::stop(TQSound* s)
 {
     if (nas && !bucket(s)->stopped) {
-	bucket(s)->stopped = TRUE;
+	bucket(s)->stopped = true;
         AuStopFlow(nas, bucket(s)->flow, NULL);
         AuFlush(nas);
 	dataReceived();
@@ -256,7 +256,7 @@ public:
     void play(const TQString&) { }
     void play(TQSound*s) { while(decLoop(s) > 0) /* nothing */ ; }
     void stop(TQSound*) { }
-    bool okay() { return FALSE; }
+    bool okay() { return false; }
 };
 
 TQAuServerNull::TQAuServerNull(TQObject* parent) :

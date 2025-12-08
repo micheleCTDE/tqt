@@ -60,7 +60,7 @@ class TQSignalMapperData {
 public:
     TQSignalMapperData()
     {
-	dict.setAutoDelete( TRUE );
+	dict.setAutoDelete( true );
     }
 
     TQPtrDict<TQSignalMapperRec> dict;

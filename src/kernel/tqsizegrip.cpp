@@ -280,7 +280,7 @@ bool TQSizeGrip::eventFilter( TQObject *o, TQEvent *e )
 	}
  #endif	    
     }
-    return FALSE;
+    return false;
 }
 
 #endif //TQT_NO_SIZEGRIP

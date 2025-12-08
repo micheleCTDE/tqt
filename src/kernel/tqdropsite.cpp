@@ -64,11 +64,11 @@
   Constructs a TQDropSite to handle events for the widget \a self.
 
   Pass \c this as the \a self parameter.
-  This enables dropping by calling TQWidget::setAcceptDrops(TRUE).
+  This enables dropping by calling TQWidget::setAcceptDrops(true).
 */
 TQDropSite::TQDropSite( TQWidget* self )
 {
-    self->setAcceptDrops( TRUE );
+    self->setAcceptDrops( true );
 }
 
 /*!

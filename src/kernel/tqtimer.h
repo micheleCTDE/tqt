@@ -55,7 +55,7 @@ public:
 
     bool	isActive() const;
 
-    int		start( int msec, bool sshot = FALSE );
+    int		start( int msec, bool sshot = false );
     void	changeInterval( int msec );
     void	stop();
 

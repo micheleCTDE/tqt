@@ -320,7 +320,7 @@ private:
     Private* d;
 
 public:
-    void* rawAccess( void* ptr = 0, Type typ = Invalid, bool deepCopy = FALSE );
+    void* rawAccess( void* ptr = 0, Type typ = Invalid, bool deepCopy = false );
 };
 
 inline TQVariant::Type TQVariant::type() const

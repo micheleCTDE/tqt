@@ -5745,7 +5745,7 @@ TQt::SortOrder TQListView::sortOrder() const
 */
 void TQListView::setSortOrder( SortOrder order )
 {
-    setSorting( d->sortcolumn, order == Ascending ? TRUE : FALSE );
+    setSorting( d->sortcolumn, order == Ascending );
 }
 
 /*!
@@ -7901,7 +7901,7 @@ void TQListView::handleItemChange( TQListViewItem *old, bool shift, bool control
     } else if ( d->selectionMode == Extended ) {
 	if ( shift ) {
 	    selectRange( d->selectAnchor ? d->selectAnchor : old,
-			 d->focusItem, FALSE, TRUE, (d->selectAnchor && !control) ? TRUE : FALSE );
+			 d->focusItem, FALSE, TRUE, d->selectAnchor && !control );
 	} else if ( !control ) {
 	    bool block = signalsBlocked();
 	    blockSignals( TRUE );

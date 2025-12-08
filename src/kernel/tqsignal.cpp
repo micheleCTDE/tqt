@@ -114,7 +114,7 @@
 TQSignal::TQSignal( TQObject *parent, const char *name )
     : TQObject( parent, name )
 {
-    isSignal = TRUE;
+    isSignal = true;
 #ifndef TQT_NO_VARIANT
     val = 0;
 #endif
@@ -128,7 +128,7 @@ TQSignal::~TQSignal()
 {
 }
 #ifndef TQT_NO_VARIANT
-// Returns TRUE if it matches ".+(.*int.*"
+// Returns true if it matches ".+(.*int.*"
 static inline bool intSignature( const char *member )
 {
     TQCString s( member );

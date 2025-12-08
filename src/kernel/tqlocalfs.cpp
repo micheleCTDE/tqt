@@ -128,7 +128,7 @@ void TQLocalFs::operationListChildren( TQNetworkOperation *op )
 
     dir = TQDir( url()->path() );
     dir.setNameFilter( url()->nameFilter() );
-    dir.setMatchAllDirs( TRUE );
+    dir.setMatchAllDirs( true );
     if ( !dir.isReadable() ) {
 	TQString msg = tr( "Could not read directory\n%1" ).arg( url()->path() );
 	op->setState( StFailed );
@@ -206,14 +206,14 @@ void TQLocalFs::operationRemove( TQNetworkOperation *op )
 #endif
     op->setState( StInProgress );
     TQString name = TQUrl( op->arg( 0 ) ).path();
-    bool deleted = FALSE;
+    bool deleted = false;
 
     dir = TQDir( url()->path() );
 
     TQFileInfo fi( dir, name );
     if ( fi.isDir() ) {
 	if ( dir.rmdir( name ) )
-	    deleted = TRUE;
+	    deleted = true;
     }
 
     if ( deleted || dir.remove( name ) ) {

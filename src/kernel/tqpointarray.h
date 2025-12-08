@@ -58,7 +58,7 @@ public:
     ~TQPointArray() {}
     TQPointArray( int size ) : TQMemArray<TQPoint>( size ) {}
     TQPointArray( const TQPointArray &a ) : TQMemArray<TQPoint>( a ) {}
-    TQPointArray( const TQRect &r, bool closed=FALSE );
+    TQPointArray( const TQRect &r, bool closed=false );
     TQPointArray( int nPoints, const TQCOORD *points );
 
     TQPointArray	 &operator=( const TQPointArray &a )

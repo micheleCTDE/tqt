@@ -102,7 +102,7 @@ public:
     bool	hasAlpha() const;
     bool	hasAlphaChannel() const;
 #ifndef TQT_NO_IMAGE_HEURISTIC_MASK
-    TQBitmap	createHeuristicMask( bool clipTight = TRUE ) const;
+    TQBitmap	createHeuristicMask( bool clipTight = true ) const;
 #endif
 #ifndef TQT_NO_MIME
     static TQPixmap fromMimeSource( const TQString& abs_name );
@@ -160,7 +160,7 @@ public:
     HBITMAP	multiCellBitmap() const;
     int		multiCellOffset() const;
     int		allocCell();
-    void	freeCell( bool = FALSE );
+    void	freeCell( bool = false );
 #endif
 
 #if defined(TQ_WS_X11)
@@ -197,8 +197,8 @@ protected:
 #if defined(TQ_WS_WIN)
 	TQPixmap *maskpm;
 	union {
-	    HBITMAP hbm;    // if mcp == FALSE
-	    TQMCPI  *mcpi;   // if mcp == TRUE
+	    HBITMAP hbm;    // if mcp == false
+	    TQMCPI  *mcpi;   // if mcp == true
 	} hbm_or_mcpi;
 	uchar *realAlphaBits;
 #ifdef Q_OS_TEMP
@@ -224,10 +224,10 @@ private:
     TQPixmap( int w, int h, int depth, bool, Optimization );
     void	init( int, int, int, bool, Optimization );
     void	deref();
-    TQPixmap	copy( bool ignoreMask = FALSE ) const;
+    TQPixmap	copy( bool ignoreMask = false ) const;
 #if defined(TQ_WS_WIN)
     void initAlphaPixmap( uchar *bytes, int length, struct tagBITMAPINFO *bmi );
-    void convertToAlphaPixmap( bool initAlpha=TRUE );
+    void convertToAlphaPixmap( bool initAlpha=true );
     static void bitBltAlphaPixmap( TQPixmap *dst, int dx, int dy,
 				   const TQPixmap *src, int sx, int sy,
 				   int sw, int sh, bool useDstAlpha );

@@ -749,9 +749,9 @@ bool qt_get_named_rgb( const char *name, TQRgb* rgb )
     free(name_no_space);
     if ( r ) {
 	*rgb = r->value;
-	return TRUE;
+	return true;
     } else {
-	return FALSE;
+	return false;
     }
 }
 
@@ -776,7 +776,7 @@ TQStringList TQColor::colorNames()
 
 bool qt_get_named_rgb( const char *, TQRgb* )
 {
-    return FALSE;
+    return false;
 }
 
 uint qt_get_rgb_val( const char * )
