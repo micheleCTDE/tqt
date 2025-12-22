@@ -65,7 +65,7 @@ public:
     }
 
     bool isEmpty() const {
-	return cleanupObjects ? cleanupObjects->isEmpty() : TRUE;
+	return cleanupObjects ? cleanupObjects->isEmpty() : true;
     }
 
     void clear() {

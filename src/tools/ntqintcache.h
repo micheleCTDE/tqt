@@ -57,7 +57,7 @@ class TQIntCache
 public:
     TQIntCache( const TQIntCache<type> &c ) : TQGCache(c) {}
     TQIntCache( int maxCost=100, int size=17 )
-	: TQGCache( maxCost, size, IntKey, FALSE, FALSE ) {}
+	: TQGCache( maxCost, size, IntKey, false, false ) {}
    ~TQIntCache()		{ clear(); }
     TQIntCache<type> &operator=( const TQIntCache<type> &c )
 			{ return (TQIntCache<type>&)TQGCache::operator=(c); }
@@ -74,7 +74,7 @@ public:
     type *take( long k )
 		{ return (type *)TQGCache::take_other((const char*)k);}
     void  clear()		{ TQGCache::clear(); }
-    type *find( long k, bool ref=TRUE ) const
+    type *find( long k, bool ref=true ) const
 		{ return (type *)TQGCache::find_other( (const char*)k,ref);}
     type *operator[]( long k ) const
 		{ return (type *)TQGCache::find_other( (const char*)k); }

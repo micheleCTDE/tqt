@@ -106,13 +106,13 @@ public:
 
     virtual TQString dirName() const;
     virtual TQString filePath( const TQString &fileName,
-			      bool acceptAbsPath = TRUE ) const;
+			      bool acceptAbsPath = true ) const;
     virtual TQString absFilePath( const TQString &fileName,
-				 bool acceptAbsPath = TRUE ) const;
+				 bool acceptAbsPath = true ) const;
 
     static TQString convertSeparators( const TQString &pathName );
 
-    virtual bool cd( const TQString &dirName, bool acceptAbsPath = TRUE );
+    virtual bool cd( const TQString &dirName, bool acceptAbsPath = true );
     virtual bool cdUp();
 
     TQString	nameFilter() const;
@@ -148,9 +148,9 @@ public:
     static const TQFileInfoList *drives();
 
     virtual bool mkdir( const TQString &dirName,
-			bool acceptAbsPath = TRUE ) const;
+			bool acceptAbsPath = true ) const;
     virtual bool rmdir( const TQString &dirName,
-			bool acceptAbsPath = TRUE ) const;
+			bool acceptAbsPath = true ) const;
 
     virtual bool isReadable() const;
     virtual bool exists()   const;
@@ -163,11 +163,11 @@ public:
     virtual bool operator!=( const TQDir & ) const;
 
     virtual bool remove( const TQString &fileName,
-			 bool acceptAbsPath = TRUE );
+			 bool acceptAbsPath = true );
     virtual bool rename( const TQString &name, const TQString &newName,
-			 bool acceptAbsPaths = TRUE  );
+			 bool acceptAbsPaths = true  );
     virtual bool exists( const TQString &name,
-			 bool acceptAbsPath = TRUE );
+			 bool acceptAbsPath = true );
 
     static char separator();
 

@@ -92,7 +92,7 @@ public:
     TQString	readEntry( const TQString &, const TQString &def = TQString::null, bool * = 0 );
     int		readNumEntry( const TQString &, int def = 0, bool * = 0 );
     double	readDoubleEntry( const TQString &, double def = 0, bool * = 0 );
-    bool	readBoolEntry( const TQString &, bool def = FALSE, bool * = 0 );
+    bool	readBoolEntry( const TQString &, bool def = false, bool * = 0 );
 
     //### make those non-inlined in 4.0
     TQStringList readListEntry( const TQString &key, bool *ok = 0 ) const
@@ -122,7 +122,7 @@ public:
 	TQSettings *that = (TQSettings*)this;
 	return that->readDoubleEntry( key, def, ok );
     }
-    bool	readBoolEntry( const TQString &key, bool def = FALSE, bool *ok = 0 ) const
+    bool	readBoolEntry( const TQString &key, bool def = false, bool *ok = 0 ) const
     {
 	TQSettings *that = (TQSettings*)this;
 	return that->readBoolEntry( key, def, ok );

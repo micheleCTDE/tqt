@@ -56,8 +56,8 @@ class TQAsciiCache
 {
 public:
     TQAsciiCache( const TQAsciiCache<type> &c ) : TQGCache(c) {}
-    TQAsciiCache( int maxCost=100, int size=17, bool caseSensitive=TRUE,
-		 bool copyKeys=TRUE )
+    TQAsciiCache( int maxCost=100, int size=17, bool caseSensitive=true,
+		 bool copyKeys=true )
 	: TQGCache( maxCost, size, AsciiKey, caseSensitive, copyKeys ) {}
    ~TQAsciiCache()			{ clear(); }
     TQAsciiCache<type> &operator=( const TQAsciiCache<type> &c )
@@ -75,7 +75,7 @@ public:
 			{ return TQGCache::remove_other(k); }
     type *take( const char *k )
 			{ return (type *)TQGCache::take_other(k); }
-    type *find( const char *k, bool ref=TRUE ) const
+    type *find( const char *k, bool ref=true ) const
 			{ return (type *)TQGCache::find_other(k,ref);}
     type *operator[]( const char *k ) const
 			{ return (type *)TQGCache::find_other(k);}

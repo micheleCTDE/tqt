@@ -103,8 +103,8 @@ protected:
     void sort();                        	// sort all items;
     void clear();				// remove all items
 
-    int	 findRef( TQPtrCollection::Item, bool = TRUE ); // find exact item in list
-    int	 find( TQPtrCollection::Item, bool = TRUE ); // find equal item in list
+    int	 findRef( TQPtrCollection::Item, bool = true ); // find exact item in list
+    int	 find( TQPtrCollection::Item, bool = true ); // find equal item in list
 
     uint containsRef( TQPtrCollection::Item ) const;	// get number of exact matches
     uint contains( TQPtrCollection::Item ) const;	// get number of equal matches

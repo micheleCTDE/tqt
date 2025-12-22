@@ -156,18 +156,18 @@ public:
 #endif
         ;
 
-    int		find( char c, int index=0, bool cs=TRUE ) const;
-    int		find( const char *str, int index=0, bool cs=TRUE ) const;
+    int		find( char c, int index=0, bool cs=true ) const;
+    int		find( const char *str, int index=0, bool cs=true ) const;
 #ifndef TQT_NO_REGEXP
     int		find( const TQRegExp &, int index=0 ) const;
 #endif
-    int		findRev( char c, int index=-1, bool cs=TRUE) const;
-    int		findRev( const char *str, int index=-1, bool cs=TRUE) const;
+    int		findRev( char c, int index=-1, bool cs=true) const;
+    int		findRev( const char *str, int index=-1, bool cs=true) const;
 #ifndef TQT_NO_REGEXP_CAPTURE
     int		findRev( const TQRegExp &, int index=-1 ) const;
 #endif
-    int		contains( char c, bool cs=TRUE ) const;
-    int		contains( const char *str, bool cs=TRUE ) const;
+    int		contains( char c, bool cs=true ) const;
+    int		contains( const char *str, bool cs=true ) const;
 #ifndef TQT_NO_REGEXP
     int		contains( const TQRegExp & ) const;
 #endif
@@ -175,8 +175,8 @@ public:
     TQCString	right( uint len ) const;
     TQCString	mid( uint index, uint len=0xffffffff) const;
 
-    TQCString	leftJustify( uint width, char fill=' ', bool trunc=FALSE)const;
-    TQCString	rightJustify( uint width, char fill=' ',bool trunc=FALSE)const;
+    TQCString	leftJustify( uint width, char fill=' ', bool trunc=false)const;
+    TQCString	rightJustify( uint width, char fill=' ',bool trunc=false)const;
 
     TQCString	lower() const;
     TQCString	upper() const;

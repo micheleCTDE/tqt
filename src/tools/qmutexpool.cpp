@@ -100,14 +100,14 @@ TQ_EXPORT TQMutexPool *tqt_global_mutexpool = 0;
 
 /*!
     Constructs  a TQMutexPool, reserving space for \a size TQMutexes. If
-    \a recursive is TRUE, all TQMutexes in the pool will be recursive
+    \a recursive is true, all TQMutexes in the pool will be recursive
     mutexes; otherwise they will all be non-recursive (the default).
 
     The TQMutexes are created when needed, and deleted when the
     TQMutexPool is destructed.
 */
 TQMutexPool::TQMutexPool( bool recursive, int size )
-    : mutex( FALSE ), count( size ), recurs( recursive )
+    : mutex( false ), count( size ), recurs( recursive )
 {
     mutexes = new TQMutex*[count];
     for ( int index = 0; index < count; ++index ) {

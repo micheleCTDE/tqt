@@ -82,8 +82,8 @@ protected:
     TQPtrCollection::Item take_string( const TQString &key );
     TQPtrCollection::Item take_other( const char *key );
 
-    TQPtrCollection::Item find_string( const TQString &key, bool ref=TRUE ) const;
-    TQPtrCollection::Item find_other( const char *key, bool ref=TRUE ) const;
+    TQPtrCollection::Item find_string( const TQString &key, bool ref=true ) const;
+    TQPtrCollection::Item find_other( const char *key, bool ref=true ) const;
 
     void    statistics() const;
 

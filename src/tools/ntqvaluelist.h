@@ -474,7 +474,7 @@ public:
     bool operator== ( const std::list<T>& l ) const
     {
 	if ( size() != l.size() )
-	    return FALSE;
+	    return false;
 	const_iterator it2 = begin();
 #if !defined(Q_CC_MIPS)
 	typename
@@ -482,8 +482,8 @@ public:
 	std::list<T>::const_iterator it = l.begin();
 	for ( ; it2 != end(); ++it2, ++it )
 	if ( !((*it2) == (*it)) )
-	    return FALSE;
-	return TRUE;
+	    return false;
+	return true;
     }
 #endif
     bool operator== ( const TQValueList<T>& l ) const;
@@ -599,13 +599,13 @@ template <class T>
 TQ_INLINE_TEMPLATES bool TQValueList<T>::operator== ( const TQValueList<T>& l ) const
 {
     if ( size() != l.size() )
-	return FALSE;
+	return false;
     const_iterator it2 = begin();
     const_iterator it = l.begin();
     for( ; it != l.end(); ++it, ++it2 )
 	if ( !( *it == *it2 ) )
-	    return FALSE;
-    return TRUE;
+	    return false;
+    return true;
 }
 
 template <class T>

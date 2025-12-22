@@ -135,7 +135,7 @@ inline TQIODevice *TQDataStream::device() const
 { return dev; }
 
 inline bool TQDataStream::atEnd() const
-{ return dev ? dev->atEnd() : TRUE; }
+{ return dev ? dev->atEnd() : true; }
 
 inline bool TQDataStream::eof() const
 { return atEnd(); }

@@ -105,7 +105,7 @@
 
     The TQIODevice is set in the constructor, or later using
     setDevice(). If the end of the input is reached atEnd() returns
-    TRUE. Data can be read into variables of the appropriate type
+    true. Data can be read into variables of the appropriate type
     using the operator>>() overloads, or read in its entirety into a
     single string using read(), or read a line at a time using
     readLine(). Whitespace can be skipped over using skipWhiteSpace().
@@ -254,13 +254,13 @@ void TQTextStream::init()
 {
     // ### ungetcBuf = TQEOF;
     dev = 0;
-    owndev = FALSE;
+    owndev = false;
     mapper = 0;
     d = new TQTextStreamPrivate;
-    doUnicodeHeader = TRUE; // autodetect
-    latin1 = TRUE; // should use locale?
+    doUnicodeHeader = true; // autodetect
+    latin1 = true; // should use locale?
     internalOrder = TQChar::networkOrdered();
-    networkOrder = TRUE;
+    networkOrder = true;
 }
 
 /*!
@@ -330,13 +330,13 @@ bool TQStringBuffer::open( int m )
 #if defined(QT_CHECK_STATE)
 	tqWarning( "TQStringBuffer::open: No string" );
 #endif
-	return FALSE;
+	return false;
     }
     if ( isOpen() ) {
 #if defined(QT_CHECK_STATE)
 	tqWarning( "TQStringBuffer::open: Buffer already open" );
 #endif
-	return FALSE;
+	return false;
     }
     setMode( m );
     if ( m & IO_Truncate )
@@ -349,7 +349,7 @@ bool TQStringBuffer::open( int m )
     }
     setState( IO_Open );
     resetStatus();
-    return TRUE;
+    return true;
 }
 
 void TQStringBuffer::close()
@@ -379,7 +379,7 @@ bool TQStringBuffer::at( Offset pos )
 #if defined(QT_CHECK_STATE)
     if ( !isOpen() ) {
 	tqWarning( "TQStringBuffer::at: Buffer is not open" );
-	return FALSE;
+	return false;
     }
 #endif
     if ( pos >= s->length()*2 ) {
@@ -390,10 +390,10 @@ bool TQStringBuffer::at( Offset pos )
 	tqWarning( "TQStringBuffer::at: Index %lu out of range", pos );
 #endif
 #endif
-	return FALSE;
+	return false;
     }
     ioIndex = pos;
-    return TRUE;
+    return true;
 }
 
 
@@ -538,7 +538,7 @@ TQTextStream::TQTextStream( TQString* str, int filemode )
     init();
     dev = new TQStringBuffer( str );
     ((TQStringBuffer *)dev)->open( filemode );
-    owndev = TRUE;
+    owndev = true;
     setEncoding(RawUnicode);
     reset();
     d->sourceType = TQTextStreamPrivate::String;
@@ -555,7 +555,7 @@ TQTextStream::TQTextStream( TQString& str, int filemode )
     init();
     dev = new TQStringBuffer( &str );
     ((TQStringBuffer *)dev)->open( filemode );
-    owndev = TRUE;
+    owndev = true;
     setEncoding(RawUnicode);
     reset();
     d->sourceType = TQTextStreamPrivate::String;
@@ -593,7 +593,7 @@ TQTextStream::TQTextStream( TQByteArray a, int mode )
     init();
     dev = new TQBuffer( a );
     ((TQBuffer *)dev)->open( mode );
-    owndev = TRUE;
+    owndev = true;
     setEncoding( Latin1 ); //### Locale???
     reset();
     d->sourceType = TQTextStreamPrivate::ByteArray;
@@ -616,7 +616,7 @@ TQTextStream::TQTextStream( FILE *fh, int mode )
     setEncoding( Locale ); //###
     dev = new TQFile;
     ((TQFile *)dev)->open( mode, fh );
-    owndev = TRUE;
+    owndev = true;
     reset();
     d->sourceType = TQTextStreamPrivate::File;
 }
@@ -674,21 +674,21 @@ uint TQTextStream::ts_getbuf( TQChar* buf, uint len )
     int ungetHack = EOF;
 
     if ( doUnicodeHeader ) {
-	doUnicodeHeader = FALSE; // only at the top
+	doUnicodeHeader = false; // only at the top
 	int c1 = dev->getch();
 	if ( c1 == EOF )
 	    return rnum;
 	int c2 = dev->getch();
 	if ( c1 == 0xfe && c2 == 0xff ) {
 	    mapper = 0;
-	    latin1 = FALSE;
+	    latin1 = false;
 	    internalOrder = TQChar::networkOrdered();
-	    networkOrder = TRUE;
+	    networkOrder = true;
 	} else if ( c1 == 0xff && c2 == 0xfe ) {
 	    mapper = 0;
-	    latin1 = FALSE;
+	    latin1 = false;
 	    internalOrder = !TQChar::networkOrdered();
-	    networkOrder = FALSE;
+	    networkOrder = false;
 	} else {
 	    if ( c2 != EOF ) {
 	 	dev->ungetch( c2 );
@@ -707,7 +707,7 @@ uint TQTextStream::ts_getbuf( TQChar* buf, uint len )
 
 #ifndef TQT_NO_TEXTCODEC
     if ( mapper ) {
-	bool shortRead = FALSE;
+	bool shortRead = false;
 	if ( !d->decoder )
 	    d->decoder = mapper->makeDecoder();
 	while( rnum < len ) {
@@ -737,7 +737,7 @@ uint TQTextStream::ts_getbuf( TQChar* buf, uint len )
 		    // use buffered reading only for the first time, because we
 		    // have to get the stream synchronous again (this is easier
 		    // with single character reading)
-		    readBlock = FALSE;
+		    readBlock = false;
 		}
 		// get stream (and codec) in sync
 		int c;
@@ -748,7 +748,7 @@ uint TQTextStream::ts_getbuf( TQChar* buf, uint len )
 		    ungetHack = EOF;
 		}
 		if ( c == EOF ) {
-		    shortRead = TRUE;
+		    shortRead = true;
 		    break;
 		}
 		char b = c;
@@ -876,7 +876,7 @@ uint TQTextStream::ts_getbuf( TQChar* buf, uint len )
     use it only for such codecs where this is true!
 
     This function is (almost) a no-op for UTF 16. Don't use it if
-    doUnicodeHeader is TRUE!
+    doUnicodeHeader is true!
 */
 uint TQTextStream::ts_getline( TQChar* buf )
 {
@@ -898,7 +898,7 @@ uint TQTextStream::ts_getline( TQChar* buf )
 	if ( !d->decoder )
 	    d->decoder = mapper->makeDecoder();
 	TQString s;
-	bool readBlock = TRUE;
+	bool readBlock = true;
 	for (;;) {
 	    // for efficiency: try to read a line
 	    if ( readBlock ) {
@@ -907,7 +907,7 @@ uint TQTextStream::ts_getline( TQChar* buf )
 		if ( rlen == -1 )
 		    rlen = 0;
 		s  += d->decoder->toUnicode( cbuf, rlen );
-		readBlock = FALSE;
+		readBlock = false;
 	    }
 	    if ( dev->atEnd()
 		    || s.at( s.length()-1 ) == '\n'
@@ -981,7 +981,7 @@ void TQTextStream::ts_putc( TQChar c )
 	    dev->putch( c.cell() );
     } else {
 	if ( doUnicodeHeader ) {
-	    doUnicodeHeader = FALSE;
+	    doUnicodeHeader = false;
 	    ts_putc( TQChar::byteOrderMark );
 	}
 	if ( internalOrder ) {
@@ -1064,7 +1064,7 @@ TQTextStream &TQTextStream::writeRawBytes( const char* s, uint len )
 TQTextStream &TQTextStream::writeBlock( const char* p, uint len )
 {
     if ( doUnicodeHeader ) {
-	doUnicodeHeader = FALSE;
+	doUnicodeHeader = false;
 	if ( !mapper && !latin1 )
 	    ts_putc( TQChar::byteOrderMark );
     }
@@ -1113,7 +1113,7 @@ TQTextStream &TQTextStream::writeBlock( const TQChar* p, uint len )
 	delete [] str;
     } else if ( internalOrder ) {
 	if ( doUnicodeHeader ) {
-	    doUnicodeHeader = FALSE;
+	    doUnicodeHeader = false;
 	    ts_putc( TQChar::byteOrderMark );
 	}
 	dev->writeBlock( (char*)p, sizeof(TQChar)*len );
@@ -1163,7 +1163,7 @@ void TQTextStream::setDevice( TQIODevice *iod )
 {
     if ( owndev ) {
 	delete dev;
-	owndev = FALSE;
+	owndev = false;
     }
     dev = iod;
     d->sourceType = TQTextStreamPrivate::IODevice;
@@ -1184,9 +1184,9 @@ void TQTextStream::unsetDevice()
 /*!
     \fn bool TQTextStream::atEnd() const
 
-    Returns TRUE if the IO device has reached the end position (end of
+    Returns true if the IO device has reached the end position (end of
     the stream or file) or if there is no IO device set; otherwise
-    returns FALSE.
+    returns false.
 
     \sa TQIODevice::atEnd()
 */
@@ -1592,7 +1592,7 @@ TQTextStream &TQTextStream::operator>>( double &f )
     Reads a "word" from the stream into \a s and returns a reference
     to the stream.
 
-    A word consists of characters for which isspace() returns FALSE.
+    A word consists of characters for which isspace() returns false.
 */
 
 TQTextStream &TQTextStream::operator>>( char *s )
@@ -1621,7 +1621,7 @@ TQTextStream &TQTextStream::operator>>( char *s )
     Reads a "word" from the stream into \a str and returns a reference
     to the stream.
 
-    A word consists of characters for which isspace() returns FALSE.
+    A word consists of characters for which isspace() returns false.
 */
 
 TQTextStream &TQTextStream::operator>>( TQString &str )
@@ -1647,7 +1647,7 @@ TQTextStream &TQTextStream::operator>>( TQString &str )
     Reads a "word" from the stream into \a str and returns a reference
     to the stream.
 
-    A word consists of characters for which isspace() returns FALSE.
+    A word consists of characters for which isspace() returns false.
 */
 
 TQTextStream &TQTextStream::operator>>( TQCString &str )
@@ -1707,24 +1707,24 @@ TQString TQTextStream::readLine()
 	return TQString::null;
     }
 #endif
-    bool readCharByChar = TRUE;
+    bool readCharByChar = true;
     TQString result;
 #if 0
     if ( !doUnicodeHeader && (
 	    (latin1) ||
 	    (mapper != 0 && mapper->mibEnum() == 106 ) // UTF 8
        ) ) {
-	readCharByChar = FALSE;
+	readCharByChar = false;
 	// use optimized read line
 	TQChar c[getline_buf_size];
 	int pos = 0;
-	bool eof = FALSE;
+	bool eof = false;
 
 	for (;;) {
 	    pos = ts_getline( c );
 	    if ( pos == 0 ) {
 		// something went wrong; try fallback
-		readCharByChar = TRUE;
+		readCharByChar = true;
 		//dev->resetStatus();
 		break;
 	    }
@@ -1735,7 +1735,7 @@ TQString TQTextStream::readLine()
 		    result += TQString( c, pos-1 );
 		}
 		if ( pos == 1 && c[pos-1] == TQEOF )
-		    eof = TRUE;
+		    eof = true;
 		break;
 	    } else {
 		result += TQString( c, pos );
@@ -1794,7 +1794,7 @@ TQString TQTextStream::read()
     const uint bufsize = 512;
     TQChar      buf[bufsize];
     uint       i, num, start;
-    bool       skipped_cr = FALSE;
+    bool       skipped_cr = false;
 
     for (;;) {
 	num = ts_getbuf(buf,bufsize);
@@ -1809,7 +1809,7 @@ TQString TQTextStream::read()
 		} else {
 		    result += TQString( &buf[start], i-start );
 		    start = i+1;
-		    skipped_cr = TRUE;
+		    skipped_cr = true;
 		}
 	    } else {
 		if ( skipped_cr ) {
@@ -1817,7 +1817,7 @@ TQString TQTextStream::read()
 			// Should not have skipped it
 			result += '\n';
 		    }
-		    skipped_cr = FALSE;
+		    skipped_cr = false;
 		}
 	    }
 	}
@@ -1988,7 +1988,7 @@ TQTextStream &TQTextStream::operator<<( signed short i )
 
 TQTextStream &TQTextStream::operator<<( unsigned short i )
 {
-    return output_int( I_SHORT | I_UNSIGNED, i, FALSE );
+    return output_int( I_SHORT | I_UNSIGNED, i, false );
 }
 
 
@@ -2014,7 +2014,7 @@ TQTextStream &TQTextStream::operator<<( signed int i )
 
 TQTextStream &TQTextStream::operator<<( unsigned int i )
 {
-    return output_int( I_INT | I_UNSIGNED, i, FALSE );
+    return output_int( I_INT | I_UNSIGNED, i, false );
 }
 
 
@@ -2040,7 +2040,7 @@ TQTextStream &TQTextStream::operator<<( signed long i )
 
 TQTextStream &TQTextStream::operator<<( unsigned long i )
 {
-    return output_int( I_LONG | I_UNSIGNED, i, FALSE );
+    return output_int( I_LONG | I_UNSIGNED, i, false );
 }
 
 /*!
@@ -2065,7 +2065,7 @@ TQTextStream &TQTextStream::operator<<( signed long long i )
 
 TQTextStream &TQTextStream::operator<<( unsigned long long i )
 {
-    return output_int( I_LONGLONG | I_UNSIGNED, i, FALSE );
+    return output_int( I_LONGLONG | I_UNSIGNED, i, false );
 }
 
 
@@ -2221,7 +2221,7 @@ TQTextStream &TQTextStream::operator<<( void *ptr )
     setf( hex, basefield );
     setf( showbase );
     unsetf( uppercase );
-    output_int( I_LONG | I_UNSIGNED, (ulong)ptr, FALSE );
+    output_int( I_LONG | I_UNSIGNED, (ulong)ptr, false );
     flags( f );
     return *this;
 }
@@ -2527,47 +2527,47 @@ void TQTextStream::setEncoding( Encoding e )
     switch ( e ) {
     case Unicode:
 	mapper = 0;
-	latin1 = FALSE;
-	doUnicodeHeader = TRUE;
-	internalOrder = TRUE;
+	latin1 = false;
+	doUnicodeHeader = true;
+	internalOrder = true;
 	networkOrder = TQChar::networkOrdered();
 	break;
     case UnicodeUTF8:
 #ifndef TQT_NO_TEXTCODEC
 	mapper = TQTextCodec::codecForMib( 106 );
-	latin1 = FALSE;
-	doUnicodeHeader = TRUE;
-	internalOrder = TRUE;
+	latin1 = false;
+	doUnicodeHeader = true;
+	internalOrder = true;
 	networkOrder = TQChar::networkOrdered();
 #else
 	mapper = 0;
-	latin1 = TRUE;
-	doUnicodeHeader = TRUE;
+	latin1 = true;
+	doUnicodeHeader = true;
 #endif
 	break;
     case UnicodeNetworkOrder:
 	mapper = 0;
-	latin1 = FALSE;
-	doUnicodeHeader = TRUE;
+	latin1 = false;
+	doUnicodeHeader = true;
 	internalOrder = TQChar::networkOrdered();
-	networkOrder = TRUE;
+	networkOrder = true;
 	break;
     case UnicodeReverse:
 	mapper = 0;
-	latin1 = FALSE;
-	doUnicodeHeader = TRUE;
+	latin1 = false;
+	doUnicodeHeader = true;
 	internalOrder = !TQChar::networkOrdered();
-	networkOrder = FALSE;
+	networkOrder = false;
 	break;
     case RawUnicode:
 	mapper = 0;
-	latin1 = FALSE;
-	doUnicodeHeader = FALSE;
-	internalOrder = TRUE;
+	latin1 = false;
+	doUnicodeHeader = false;
+	internalOrder = true;
 	networkOrder = TQChar::networkOrdered();
 	break;
     case Locale:
-	latin1 = TRUE; // fallback to Latin-1
+	latin1 = true; // fallback to Latin-1
 #ifndef TQT_NO_TEXTCODEC
 	mapper = TQTextCodec::codecForLocale();
 	// optimized Latin-1 processing
@@ -2579,12 +2579,12 @@ void TQTextStream::setEncoding( Encoding e )
 #endif
 	    mapper = 0;
 
-	doUnicodeHeader = TRUE; // If it reads as Unicode, accept it
+	doUnicodeHeader = true; // If it reads as Unicode, accept it
 	break;
     case Latin1:
 	mapper = 0;
-	doUnicodeHeader = FALSE;
-	latin1 = TRUE;
+	doUnicodeHeader = false;
+	latin1 = true;
 	break;
     }
 }
@@ -2609,7 +2609,7 @@ void TQTextStream::setCodec( TQTextCodec *codec )
     latin1 = ( codec->mibEnum() == 4 );
     if ( latin1 )
 	mapper = 0;
-    doUnicodeHeader = FALSE;
+    doUnicodeHeader = false;
 }
 
 /*!

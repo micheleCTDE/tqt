@@ -54,8 +54,8 @@ class TQDict
 #endif
 {
 public:
-    TQDict( int size = 17, bool caseSensitive = TRUE )
-	: TQGDict( size, StringKey, caseSensitive, FALSE ) { }
+    TQDict( int size = 17, bool caseSensitive = true )
+	: TQGDict( size, StringKey, caseSensitive, false ) { }
     TQDict( const TQDict<type> &d ) : TQGDict( d ) { }
     ~TQDict()				{ clear(); }
     TQDict<type> &operator=(const TQDict<type> &d)
