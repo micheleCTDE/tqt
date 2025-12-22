@@ -104,7 +104,7 @@ static void enterNameSpace( const char *name = 0 );
 static void leaveNameSpace();
 static void selectOutsideClassState();
 static void registerClassInNamespace();
-static bool suppress_func_warn = FALSE;
+static bool suppress_func_warn = false;
 static void func_warn( const char *msg );
 static void tqmoc_warn( const char *msg );
 static void tqmoc_err( const char *s );
@@ -135,12 +135,12 @@ bool validUType( TQCString ctype )
     if ( ctype.right(1) == "&" )
 	ctype = ctype.left( ctype.length() - 1 );
     else if ( ctype.right(1) == "*" )
-	return TRUE;
+	return true;
 
     int i = -1;
     while ( utype_map[++i] )
 	if ( ctype == utype_map[i] )
-	    return TRUE;
+	    return true;
 
     return isEnumType( ctype );
 }
@@ -197,12 +197,12 @@ TQCString uType( TQCString ctype )
 bool isInOut( TQCString ctype )
 {
     if ( ctype.left(6) == "const " )
-	return FALSE;
+	return false;
     if ( ctype.right(1) == "&" )
-	return TRUE;
+	return true;
     if ( ctype.right(2) == "**" )
-	return TRUE;
-    return FALSE;
+	return true;
+    return false;
 }
 
 TQCString uTypeExtra( TQCString ctype )
@@ -234,7 +234,7 @@ TQCString uTypeExtra( TQCString ctype )
 	if ( idx >= 0 ) {
 	    typeExtra.sprintf( "&enum_tbl[%d]", enumIndex( ctype ) );
 	} else {
-	    typeExtra.sprintf( "parentObject->enumerator(\"%s\", TRUE )", ctype.data() );
+	    typeExtra.sprintf( "parentObject->enumerator(\"%s\", true )", ctype.data() );
 	}
 	typeExtra =
 	    "\n#ifndef TQT_NO_PROPERTIES\n\t  " + typeExtra +
@@ -300,7 +300,7 @@ int tqvariant_nameToType( const char* name )
 }
 
 /*
-  Returns TRUE if the type is a TQVariant types.
+  Returns true if the type is a TQVariant types.
 */
 bool isVariantType( const char* type )
 {
@@ -325,7 +325,7 @@ enum Access { Private, Protected, Public };
 class Argument					// single arg meta data
 {
 public:
-    Argument( const char *left, const char *right, const char* argName = 0, bool isDefaultArgument = FALSE )
+    Argument( const char *left, const char *right, const char* argName = 0, bool isDefaultArgument = false )
     {
 	leftType = rmWS( left );
 	rightType = rmWS( right );
@@ -372,18 +372,18 @@ public:
 
 class ArgList : public TQPtrList<Argument> {	// member function arg list
 public:
-    ArgList() { setAutoDelete( TRUE ); }
+    ArgList() { setAutoDelete( true ); }
     ~ArgList() { clear(); }
 
     /* the clone has one default argument less, the orignal has all default arguments removed */
     ArgList* magicClone() {
 	ArgList* l = new ArgList;
-	bool firstDefault = FALSE;
+	bool firstDefault = false;
 	for ( first(); current(); next() ) {
 	    bool isDefault = current()->isDefault;
 	    if ( !firstDefault && isDefault ) {
-		isDefault = FALSE;
-		firstDefault = TRUE;
+		isDefault = false;
+		firstDefault = true;
 	    }
 	    l->append( new Argument( current()->leftType, current()->rightType, current()->name, isDefault ) );
 	}
@@ -399,9 +399,9 @@ public:
     bool hasDefaultArguments() {
 	for ( Argument* a = first(); a; a = next() ) {
 	    if ( a->isDefault )
-		return TRUE;
+		return true;
 	}
-	return FALSE;
+	return false;
     }
 
 };
@@ -429,7 +429,7 @@ struct Function					// member function meta data
 
 class FuncList : public TQPtrList<Function> {	// list of member functions
 public:
-    FuncList( bool autoDelete = FALSE ) { setAutoDelete( autoDelete ); }
+    FuncList( bool autoDelete = false ) { setAutoDelete( autoDelete ); }
 
     FuncList find( const char* name )
     {
@@ -451,7 +451,7 @@ public:
 
 class EnumList : public TQPtrList<Enum> {		// list of property enums
 public:
-    EnumList() { setAutoDelete(TRUE); }
+    EnumList() { setAutoDelete(true); }
 };
 
 
@@ -531,7 +531,7 @@ struct Property
 
 class PropList : public TQPtrList<Property> {	// list of properties
 public:
-    PropList() { setAutoDelete( TRUE ); }
+    PropList() { setAutoDelete( true ); }
 };
 
 
@@ -546,7 +546,7 @@ struct ClassInfo
 
 class ClassInfoList : public TQPtrList<ClassInfo> {	// list of class infos
 public:
-    ClassInfoList() { setAutoDelete( TRUE ); }
+    ClassInfoList() { setAutoDelete( true ); }
 };
 
 class parser_reg {
@@ -618,10 +618,10 @@ char	*straddSpc( const char *, const char *,
 		    const char *, const char * );
 
 extern int yydebug;
-bool	   lexDebug	   = FALSE;
+bool	   lexDebug	   = false;
 int	   lineNo;			// current line number
-bool	   errorControl	   = FALSE;	// controled errors
-bool	   displayWarnings = TRUE;
+bool	   errorControl	   = false;	// controled errors
+bool	   displayWarnings = true;
 bool	   skipClass;			// don't generate for class
 bool	   skipFunc;			// don't generate for func
 bool	   templateClass;		// class is a template
@@ -633,9 +633,9 @@ Enum      *tmpEnum;			// current enum
 Access tmpAccess;			// current access permission
 Access subClassPerm;			// current access permission
 
-bool	   TQ_OBJECTdetected;		// TRUE if current class
+bool	   TQ_OBJECTdetected;		// true if current class
 					//  contains the TQ_OBJECT macro
-bool	   TQ_PROPERTYdetected;		// TRUE if current class
+bool	   TQ_PROPERTYdetected;		// true if current class
 					//  contains at least one TQ_PROPERTY,
 					//  TQ_OVERRIDE, TQ_SETS or TQ_ENUMS macro
 bool	   tmpPropOverride;		// current property override setting
@@ -2807,14 +2807,14 @@ yyreduce:
 
 /* Line 1806 of yacc.c  */
 #line 914 "tqmoc.y"
-    { skipFunc = TRUE; (yyval.string) = ""; }
+    { skipFunc = true; (yyval.string) = ""; }
     break;
 
   case 35:
 
 /* Line 1806 of yacc.c  */
 #line 915 "tqmoc.y"
-    { skipFunc = TRUE; (yyval.string) = ""; }
+    { skipFunc = true; (yyval.string) = ""; }
     break;
 
   case 36:
@@ -2856,7 +2856,7 @@ yyreduce:
 
 /* Line 1806 of yacc.c  */
 #line 931 "tqmoc.y"
-    { skipFunc = TRUE; }
+    { skipFunc = true; }
     break;
 
   case 45:
@@ -2999,7 +2999,7 @@ yyreduce:
 /* Line 1806 of yacc.c  */
 #line 971 "tqmoc.y"
     { templateClassOld = templateClass;
-						  templateClass = TRUE;
+						  templateClass = true;
 						}
     break;
 
@@ -3145,7 +3145,7 @@ yyreduce:
 
 /* Line 1806 of yacc.c  */
 #line 1032 "tqmoc.y"
-    { (yyval.arg) = new Argument(straddSpc((yyvsp[(1) - (5)].string),(yyvsp[(2) - (5)].string)),"", 0, TRUE ); }
+    { (yyval.arg) = new Argument(straddSpc((yyvsp[(1) - (5)].string),(yyvsp[(2) - (5)].string)),"", 0, true ); }
     break;
 
   case 88:
@@ -3166,7 +3166,7 @@ yyreduce:
 
 /* Line 1806 of yacc.c  */
 #line 1040 "tqmoc.y"
-    { (yyval.arg) = new Argument(straddSpc((yyvsp[(1) - (7)].string),(yyvsp[(2) - (7)].string)),(yyvsp[(4) - (7)].string), (yyvsp[(3) - (7)].string), TRUE); }
+    { (yyval.arg) = new Argument(straddSpc((yyvsp[(1) - (7)].string),(yyvsp[(2) - (7)].string)),(yyvsp[(4) - (7)].string), (yyvsp[(3) - (7)].string), true); }
     break;
 
   case 91:
@@ -3299,7 +3299,7 @@ yyreduce:
 
 /* Line 1806 of yacc.c  */
 #line 1095 "tqmoc.y"
-    { skipFunc = TRUE; }
+    { skipFunc = true; }
     break;
 
   case 111:
@@ -3313,7 +3313,7 @@ yyreduce:
 
 /* Line 1806 of yacc.c  */
 #line 1098 "tqmoc.y"
-    { skipFunc = TRUE; }
+    { skipFunc = true; }
     break;
 
   case 113:
@@ -3449,7 +3449,7 @@ yyreduce:
 /* Line 1806 of yacc.c  */
 #line 1156 "tqmoc.y"
     { BEGIN QT_DEF;	  /* -- " -- */
-						  skipClass = TRUE; }
+						  skipClass = true; }
     break;
 
   case 137:
@@ -3457,7 +3457,7 @@ yyreduce:
 /* Line 1806 of yacc.c  */
 #line 1158 "tqmoc.y"
     { BEGIN QT_DEF;	  /* -- " -- */
- 						  skipClass = TRUE; }
+ 						  skipClass = true; }
     break;
 
   case 138:
@@ -3465,7 +3465,7 @@ yyreduce:
 /* Line 1806 of yacc.c  */
 #line 1160 "tqmoc.y"
     { BEGIN QT_DEF;	  /* -- " -- */
- 						  skipClass = TRUE; }
+ 						  skipClass = true; }
     break;
 
   case 139:
@@ -3473,14 +3473,14 @@ yyreduce:
 /* Line 1806 of yacc.c  */
 #line 1164 "tqmoc.y"
     { BEGIN QT_DEF; /* catch ';' */
-						  skipClass = TRUE; }
+						  skipClass = true; }
     break;
 
   case 140:
 
 /* Line 1806 of yacc.c  */
 #line 1166 "tqmoc.y"
-    { skipClass = TRUE;
+    { skipClass = true;
 						  BEGIN GIMME_SEMICOLON; }
     break;
 
@@ -3497,7 +3497,7 @@ yyreduce:
 #line 1179 "tqmoc.y"
     { g->className = (yyvsp[(2) - (2)].string);
 						  if ( g->className == "TQObject" )
-						     TQ_OBJECTdetected = TRUE;
+						     TQ_OBJECTdetected = true;
 						}
     break;
 
@@ -3507,7 +3507,7 @@ yyreduce:
 #line 1185 "tqmoc.y"
     { g->className = (yyvsp[(3) - (3)].string);
 						  if ( g->className == "TQObject" )
-						     TQ_OBJECTdetected = TRUE;
+						     TQ_OBJECTdetected = true;
 						}
     break;
 
@@ -3585,7 +3585,7 @@ yyreduce:
 					   " section of the class.\n"
 					   "TQ_OBJECT is a macro that resets"
 					   " access permission to \"private\".");
-			      TQ_OBJECTdetected = TRUE;
+			      TQ_OBJECTdetected = true;
 			  }
     break;
 
@@ -3594,7 +3594,7 @@ yyreduce:
 /* Line 1806 of yacc.c  */
 #line 1255 "tqmoc.y"
     { tmpYYStart = YY_START;
-				       tmpPropOverride = FALSE;
+				       tmpPropOverride = false;
 				       BEGIN IN_PROPERTY; }
     break;
 
@@ -3612,7 +3612,7 @@ yyreduce:
 /* Line 1806 of yacc.c  */
 #line 1262 "tqmoc.y"
     { tmpYYStart = YY_START;
-				       tmpPropOverride = TRUE;
+				       tmpPropOverride = true;
 				       BEGIN IN_PROPERTY; }
     break;
 
@@ -3654,7 +3654,7 @@ yyreduce:
 /* Line 1806 of yacc.c  */
 #line 1277 "tqmoc.y"
     {
-						TQ_PROPERTYdetected = TRUE;
+						TQ_PROPERTYdetected = true;
 						BEGIN tmpYYStart;
 					   }
     break;
@@ -3671,7 +3671,7 @@ yyreduce:
 /* Line 1806 of yacc.c  */
 #line 1283 "tqmoc.y"
     {
-						TQ_PROPERTYdetected = TRUE;
+						TQ_PROPERTYdetected = true;
 						BEGIN tmpYYStart;
 					   }
     break;
@@ -3692,7 +3692,7 @@ yyreduce:
 						  BEGIN QT_DEF;
 					      else
 						  BEGIN IN_CLASS;
-					  suppress_func_warn = TRUE;
+					  suppress_func_warn = true;
 					}
     break;
 
@@ -3701,7 +3701,7 @@ yyreduce:
 /* Line 1806 of yacc.c  */
 #line 1300 "tqmoc.y"
     {
-					  suppress_func_warn = FALSE;
+					  suppress_func_warn = false;
 					}
     break;
 
@@ -3918,7 +3918,7 @@ yyreduce:
 
 /* Line 1806 of yacc.c  */
 #line 1452 "tqmoc.y"
-    { skipFunc = TRUE; }
+    { skipFunc = true; }
     break;
 
   case 276:
@@ -4144,7 +4144,7 @@ yyreduce:
 				    if ( g->propRead.isEmpty() && !g->propOverride )
 					tqmoc_err( "A property must at least feature a read method." );
 				    checkPropertyName( (yyvsp[(2) - (4)].string) );
-				    TQ_PROPERTYdetected = TRUE;
+				    TQ_PROPERTYdetected = true;
 				    // Avoid duplicates
 				    for( TQPtrListIterator<Property> lit( g->props ); lit.current(); ++lit ) {
 					if ( lit.current()->name == (yyvsp[(2) - (4)].string) ) {
@@ -4487,13 +4487,13 @@ TQCString  combinePath( const char *, const char * );
 
 FILE  *out;					// output file
 
-parser_reg::parser_reg() : funcs(TRUE)
+parser_reg::parser_reg() : funcs(true)
 {
     gen_count = 0;
-    noInclude     = FALSE;		// no #include <filename>
-    generatedCode = FALSE;		// no code generated
-    mocError = FALSE;			// moc parsing error occurred
-    hasVariantIncluded = FALSE;
+    noInclude     = false;		// no #include <filename>
+    generatedCode = false;		// no code generated
+    mocError = false;			// moc parsing error occurred
+    hasVariantIncluded = false;
 }
 
 
@@ -4537,7 +4537,7 @@ int main( int argc, char **argv )
 {
     init();
 
-    bool autoInclude = TRUE;
+    bool autoInclude = true;
     const char *error	     = 0;
     g->qtPath = "";
     for ( int n=1; n<argc && error==0; n++ ) {
@@ -4554,11 +4554,11 @@ int main( int argc, char **argv )
 		} else
 		    g->outputFile = &opt[1];
 	    } else if ( opt == "i" ) {		// no #include statement
-		g->noInclude   = TRUE;
-		autoInclude = FALSE;
+		g->noInclude   = true;
+		autoInclude = false;
 	    } else if ( opt[0] == 'f' ) {	// produce #include statement
-		g->noInclude   = FALSE;
-		autoInclude = FALSE;
+		g->noInclude   = false;
+		autoInclude = false;
 		if ( opt[1] )			// -fsomething.h
 		    g->includeFiles.append( &opt[1] );
 	    } else if ( opt == "pch" ) {	// produce #include statement for PCH
@@ -4597,13 +4597,13 @@ int main( int argc, char **argv )
 		cleanup();
 		return 1;
 	    } else if ( opt == "k" ) {		// stop on errors
-		errorControl = TRUE;
+		errorControl = true;
 	    } else if ( opt == "nw" ) {		// don't display warnings
-		displayWarnings = FALSE;
+		displayWarnings = false;
 	    } else if ( opt == "ldbg" ) {	// lex debug output
-		lexDebug = TRUE;
+		lexDebug = true;
 	    } else if ( opt == "ydbg" ) {	// yacc debug output
-		yydebug = TRUE;
+		yydebug = true;
 	    } else {
 		error = "Invalid argument";
 	    }
@@ -4618,9 +4618,9 @@ int main( int argc, char **argv )
     if ( autoInclude ) {
 	int ppos = g->fileName.findRev('.');
 	if ( ppos != -1 && tolower( g->fileName[ppos + 1] ) == 'h' )
-	    g->noInclude = FALSE;
+	    g->noInclude = false;
 	else
-	    g->noInclude = TRUE;
+	    g->noInclude = true;
     }
     setDefaultIncludeFile();
 
@@ -4704,9 +4704,9 @@ TQCString combinePath( const char *infile, const char *outfile )
     int numCommonComponents = 0;
 
     TQStringList inSplitted =
-	TQStringList::split( '/', inFileInfo.dir().canonicalPath(), TRUE );
+	TQStringList::split( '/', inFileInfo.dir().canonicalPath(), true );
     TQStringList outSplitted =
-	TQStringList::split( '/', outFileInfo.dir().canonicalPath(), TRUE );
+	TQStringList::split( '/', outFileInfo.dir().canonicalPath(), true );
 
     while ( !inSplitted.isEmpty() && !outSplitted.isEmpty() &&
 	    inSplitted.first() == outSplitted.first() ) {
@@ -4747,8 +4747,8 @@ void init()					// initialize
 	delete g;
     g = new parser_reg;
     lineNo	 = 1;
-    skipClass	 = FALSE;
-    skipFunc	 = FALSE;
+    skipClass	 = false;
+    skipFunc	 = false;
     tmpArgList	 = new ArgList;
     tmpFunc	 = new Function;
     tmpEnum	 = new Enum;
@@ -4764,10 +4764,10 @@ void initClass()				 // prepare for new class
 {
     tmpAccess      = Private;
     subClassPerm       = Private;
-    TQ_OBJECTdetected   = FALSE;
-    TQ_PROPERTYdetected = FALSE;
-    skipClass	       = FALSE;
-    templateClass      = FALSE;
+    TQ_OBJECTdetected   = false;
+    TQ_PROPERTYdetected = false;
+    skipClass	       = false;
+    templateClass      = false;
     g->slots.clear();
     g->signals.clear();
     g->propfuncs.clear();
@@ -4791,10 +4791,10 @@ TQPtrList<NamespaceInfo> namespaces;
 
 void enterNameSpace( const char *name )	 // prepare for new class
 {
-    static bool first = TRUE;
+    static bool first = true;
     if ( first ) {
-	namespaces.setAutoDelete( TRUE );
-	first = FALSE;
+	namespaces.setAutoDelete( true );
+	first = false;
     }
 
     NamespaceInfo *tmp = new NamespaceInfo;
@@ -4927,7 +4927,7 @@ void addExpressionChar( const char c )
 
 void yyerror( const char *msg )			// print yacc error message
 {
-    g->mocError = TRUE;
+    g->mocError = true;
     fprintf( stderr, ErrorFormatString" Error: %s\n", g->fileName.data(), lineNo, msg );
     if ( errorControl ) {
 	if ( !g->outputFile.isEmpty() && yyin && fclose(yyin) == 0 )
@@ -4966,14 +4966,14 @@ void func_warn( const char *msg )
 {
     if ( !suppress_func_warn )
 	tqmoc_warn( msg );
-    skipFunc = TRUE;
+    skipFunc = true;
 }
 
 void operatorError()
 {
     if ( !suppress_func_warn )
 	tqmoc_warn("Operator functions cannot be signals or slots.");
-    skipFunc = TRUE;
+    skipFunc = true;
 }
 
 #ifndef yywrap
@@ -5183,7 +5183,7 @@ bool isEnumType( const char* type )
 bool isPropertyType( const char* type )
 {
     if ( isVariantType( type ) )
-	return TRUE;
+	return true;
 
     return isEnumType( type );
 }
@@ -5258,10 +5258,10 @@ int generateProps()
 		tmp = tmp.simplifyWhiteSpace();
 		if ( p->type == tmp ) {
 		    // If it is an enum then it may not be a set
-		    bool ok = TRUE;
+		    bool ok = true;
 		    for( TQPtrListIterator<Enum> lit( g->enums ); lit.current(); ++lit )
 			if ( lit.current()->name == p->type && lit.current()->set )
-			    ok = FALSE;
+			    ok = false;
 		    if ( !ok ) continue;
 		    p->gspec = spec;
 		    p->getfunc = f;
@@ -5271,10 +5271,10 @@ int generateProps()
 		else if ( !isVariantType( p->type ) ) {
 		    if ( tmp == "int" || tmp == "uint" || tmp == "unsigned int" ) {
 			// Test whether the enum is really a set (unfortunately we don't know enums of super classes)
-			bool ok = TRUE;
+			bool ok = true;
 			for( TQPtrListIterator<Enum> lit( g->enums ); lit.current(); ++lit )
 			    if ( lit.current()->name == p->type && !lit.current()->set )
-				ok = FALSE;
+				ok = false;
 			if ( !ok ) continue;
 			p->gspec = spec;
 			p->getfunc = f;
@@ -5287,10 +5287,10 @@ int generateProps()
 		if ( displayWarnings ) {
 
 		    // Is the type a set, that means, mentioned in TQ_SETS?
-		    bool set = FALSE;
+		    bool set = false;
 		    for( TQPtrListIterator<Enum> lit( g->enums ); lit.current(); ++lit )
 			if ( lit.current()->name == p->type && lit.current()->set )
-			    set = TRUE;
+			    set = true;
 
 		    fprintf( stderr, ErrorFormatString" Warning: Property '%s' not available.\n",
 			     g->fileName.data(), p->lineNo, (const char*) p->name );
@@ -5373,10 +5373,10 @@ int generateProps()
 		    // If it is an enum then it may not be a set
 		    if ( p->oredEnum == 1 )
 			continue;
-		    bool ok = TRUE;
+		    bool ok = true;
 		    for( TQPtrListIterator<Enum> lit( g->enums ); lit.current(); ++lit )
 			if ( lit.current()->name == p->type && lit.current()->set )
-			    ok = FALSE;
+			    ok = false;
 		    if ( !ok ) continue;
 		    p->sspec = spec;
 		    p->setfunc = f;
@@ -5387,10 +5387,10 @@ int generateProps()
 			if ( p->oredEnum == 0 )
 			    continue;
 			// Test wether the enum is really a set (unfortunately we don't know enums of super classes)
-			bool ok = TRUE;
+			bool ok = true;
 			for( TQPtrListIterator<Enum> lit( g->enums ); lit.current(); ++lit )
 			    if ( lit.current()->name == p->type && !lit.current()->set )
-				ok = FALSE;
+				ok = false;
 			if ( !ok ) continue;
 			p->sspec = spec;
 			p->setfunc = f;
@@ -5403,10 +5403,10 @@ int generateProps()
 		if ( displayWarnings ) {
 
 		    // Is the type a set, that means, mentioned in TQ_SETS ?
-		    bool set = FALSE;
+		    bool set = false;
 		    for( TQPtrListIterator<Enum> lit( g->enums ); lit.current(); ++lit )
 			if ( lit.current()->name == p->type && lit.current()->set )
-			    set = TRUE;
+			    set = true;
 
 		    fprintf( stderr, ErrorFormatString" Warning: Property '%s' not writable.\n",
 			     g->fileName.data(), p->lineNo, (const char*) p->name );
@@ -5590,7 +5590,7 @@ void generateClass()		      // generate C++ source code for a class
 		 "\tsignals, slots or TQ_OBJECT." );
 	return;
     }
-    g->generatedCode = TRUE;
+    g->generatedCode = true;
     g->gen_count++;
 
     if ( g->gen_count == 1 ) {			// first class to be generated
@@ -5655,7 +5655,7 @@ void generateClass()		      // generate C++ source code for a class
 
 	if ( needToIncludeVariant ) {
 	    fprintf( out, "#include <%stqvariant.h>\n", (const char*)g->qtPath );
-	    g->hasVariantIncluded = TRUE;
+	    g->hasVariantIncluded = true;
 	}
     }
 
@@ -5821,7 +5821,7 @@ void generateClass()		      // generate C++ source code for a class
 //
     Function *f;
     f = g->signals.first();			// make internal signal methods
-    static bool included_list_headers = FALSE;
+    static bool included_list_headers = false;
     int sigindex = 0;
     while ( f ) {
 	TQCString argstr;
@@ -5849,7 +5849,7 @@ void generateClass()		      // generate C++ source code for a class
 	    // yes we need it, because otherwise TQT_VERSION may not be defined
 	    fprintf( out, "\n#include <%stqobjectdefs.h>\n", (const char*)g->qtPath );
 	    fprintf( out, "#include <%stqsignalslotimp.h>\n", (const char*)g->qtPath );
-	    included_list_headers = TRUE;
+	    included_list_headers = true;
 	}
 
 	while ( a ) { // argument list
@@ -5982,14 +5982,14 @@ void generateClass()		      // generate C++ source code for a class
 	    }
 
 	    fprintf( out, "    case %d: ", slotindex );
-	    bool hasReturnValue = FALSE;
-	    bool hasVariantReturn = FALSE;
+	    bool hasReturnValue = false;
+	    bool hasVariantReturn = false;
 	    if ( f->type != "void" )  {
 		if (  validUType( f->type )) {
-		    hasReturnValue = TRUE;
+		    hasReturnValue = true;
 		    fprintf( out, "static_QUType_%s.set(_o,", uType(f->type).data() );
 		} else if ( isVariantType( f->type ) ) {
-		    hasReturnValue = hasVariantReturn = TRUE;
+		    hasReturnValue = hasVariantReturn = true;
 		    // do not need special handling for bool since this is handled as utype
 		    fprintf( out, "static_QUType_TQVariant.set(_o,TQVariant(" );
 		}
@@ -6034,16 +6034,16 @@ void generateClass()		      // generate C++ source code for a class
 	    fprintf( out, "\treturn %s::tqt_invoke( _id, _o );\n",
 		     (const char *) purestSuperClassName() );
 	} else {
-	    fprintf( out, "\treturn FALSE;\n" );
+	    fprintf( out, "\treturn false;\n" );
 	}
 	fprintf( out, "    }\n" );
-	fprintf( out, "    return TRUE;\n}\n" );
+	fprintf( out, "    return true;\n}\n" );
     } else {
 	if ( !g->superClassName.isEmpty()  && !isTQObject )
 	    fprintf( out, "    return %s::tqt_invoke(_id,_o);\n}\n",
 		     (const char *) purestSuperClassName() );
 	else
-	    fprintf( out, "    return FALSE;\n}\n" );
+	    fprintf( out, "    return false;\n}\n" );
     }
 
 
@@ -6063,9 +6063,9 @@ void generateClass()		      // generate C++ source code for a class
 	    }
 
 	    fprintf( out, "    case %d: ", signalindex );
-	    bool hasReturnValue = FALSE;
+	    bool hasReturnValue = false;
 	    if ( f->type != "void" && validUType( f->type )) {
-		hasReturnValue = TRUE;
+		hasReturnValue = true;
 		fprintf( out, "static_QUType_%s.set(_o,", uType(f->type).data() );
 	    }
 	    int offset = 0;
@@ -6105,15 +6105,15 @@ void generateClass()		      // generate C++ source code for a class
 	    fprintf( out, "\treturn %s::tqt_emit(_id,_o);\n",
 		     (const char *) purestSuperClassName() );
 	else
-	    fprintf( out, "\treturn FALSE;\n" );
+	    fprintf( out, "\treturn false;\n" );
 	fprintf( out, "    }\n" );
-	fprintf( out, "    return TRUE;\n}\n" );
+	fprintf( out, "    return true;\n}\n" );
     } else {
 	if ( !g->superClassName.isEmpty()  && !isTQObject )
 	    fprintf( out, "    return %s::tqt_emit(_id,_o);\n}\n",
 		     (const char *) purestSuperClassName() );
 	else
-	    fprintf( out, "    return FALSE;\n}\n" );
+	    fprintf( out, "    return false;\n}\n" );
     }
 
 
@@ -6127,7 +6127,7 @@ void generateClass()		      // generate C++ source code for a class
     if ( !g->props.isEmpty() ) {
 	fprintf( out, "    switch ( id - staticMetaObject()->propertyOffset() ) {\n" );
 	int propindex = -1;
-	bool need_resolve = FALSE;
+	bool need_resolve = false;
 
 	for( TQPtrListIterator<Property> it( g->props ); it.current(); ++it ){
 	    propindex ++;
@@ -6215,9 +6215,9 @@ void generateClass()		      // generate C++ source code for a class
 		}
 		if (!g->superClassName.isEmpty() &&  !isTQObject ) {
 		    fprintf( out, "goto resolve;\n" );
-		    need_resolve = TRUE;
+		    need_resolve = true;
 		} else {
-		    fprintf( out, "    return FALSE;\n" );
+		    fprintf( out, "    return false;\n" );
 		}
 	    }
 	    if ( flag_break != 0 ) {
@@ -6229,16 +6229,16 @@ void generateClass()		      // generate C++ source code for a class
 		fprintf( out, "break;\n");
 	    }
 
-	    fprintf( out, "\tdefault: return FALSE;\n    } break;\n" );
+	    fprintf( out, "\tdefault: return false;\n    } break;\n" );
 	}
 	fprintf( out, "    default:\n" );
 	if ( !g->superClassName.isEmpty()  && !isTQObject )
 	    fprintf( out, "\treturn %s::tqt_property( id, f, v );\n",
 		     (const char *) purestSuperClassName() );
 	else
-	    fprintf( out, "\treturn FALSE;\n" );
+	    fprintf( out, "\treturn false;\n" );
 	fprintf( out, "    }\n" );
-	fprintf( out, "    return TRUE;\n" );
+	fprintf( out, "    return true;\n" );
 
 	if ( need_resolve )
 	    fprintf( out, "resolve:\n    return %s::tqt_property( staticMetaObject()->resolveProperty(id), f, v );\n",
@@ -6249,10 +6249,10 @@ void generateClass()		      // generate C++ source code for a class
 	    fprintf( out, "    return %s::tqt_property( id, f, v);\n}\n",
 		     (const char *) purestSuperClassName() );
 	else
-	    fprintf( out, "    return FALSE;\n}\n" );
+	    fprintf( out, "    return false;\n}\n" );
     }
 
-    fprintf( out, "\nbool %s::tqt_static_property( TQObject* , int , int , TQVariant* ){ return FALSE; }\n", qualifiedClassName().data() );
+    fprintf( out, "\nbool %s::tqt_static_property( TQObject* , int , int , TQVariant* ){ return false; }\n", qualifiedClassName().data() );
     fprintf( out, "#endif // TQT_NO_PROPERTIES\n" );
 }
 
@@ -6280,9 +6280,9 @@ void addEnum()
     {
 	g->enums.append( tmpEnum );
 	if ( g->qtSets.contains( tmpEnum->name ) )
-	    tmpEnum->set = TRUE;
+	    tmpEnum->set = true;
 	else
-	    tmpEnum->set = FALSE;
+	    tmpEnum->set = false;
     }
     else
 	delete tmpEnum;
@@ -6296,7 +6296,7 @@ void addMember( Member m )
 	delete tmpFunc;
 	tmpArgList  = new ArgList;   // ugly but works
 	tmpFunc	    = new Function;
-	skipFunc    = FALSE;
+	skipFunc    = false;
 	return;
     }
 
@@ -6324,7 +6324,7 @@ void addMember( Member m )
 	}
     }
 
-    skipFunc = FALSE;
+    skipFunc = false;
     tmpFunc = new Function;
     tmpArgList = new ArgList;
 }

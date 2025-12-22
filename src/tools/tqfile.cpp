@@ -102,7 +102,7 @@ extern bool qt_file_access( const TQString& fn, int t );
     The size of the file is returned by size(). You can get the
     current file position or move to a new file position using the
     at() functions. If you've reached the end of the file, atEnd()
-    returns TRUE. The file handle is returned by handle().
+    returns true. The file handle is returned by handle().
 
     Here is a code fragment that uses TQTextStream to read a text file
     line by line. It prints each line with a line number.
@@ -206,7 +206,7 @@ void TQFile::init()
     fd	   = 0;
     length = 0;
     ioIndex = 0;
-    ext_f  = FALSE;				// not an external file handle
+    ext_f  = false;				// not an external file handle
 }
 
 
@@ -257,7 +257,7 @@ void TQFile::setName( const TQString &name )
 /*!
     \overload
 
-    Returns TRUE if this file exists; otherwise returns FALSE.
+    Returns true if this file exists; otherwise returns false.
 
     \sa name()
 */
@@ -268,8 +268,8 @@ bool TQFile::exists() const
 }
 
 /*!
-    Returns TRUE if the file given by \a fileName exists; otherwise
-    returns FALSE.
+    Returns true if the file given by \a fileName exists; otherwise
+    returns false.
 */
 
 bool TQFile::exists( const TQString &fileName )
@@ -280,7 +280,7 @@ bool TQFile::exists( const TQString &fileName )
 
 /*!
     Removes the file specified by the file name currently set. Returns
-    TRUE if successful; otherwise returns FALSE.
+    true if successful; otherwise returns false.
 
     The file is closed before it is removed.
 */
@@ -326,7 +326,7 @@ void TQFile::flush()
 */
 
 /*!
-    Returns TRUE if the end of file has been reached; otherwise returns FALSE.
+    Returns true if the end of file has been reached; otherwise returns false.
     If TQFile has not been open()'d, then the behavior is undefined.
 
     \sa size()
@@ -338,11 +338,11 @@ bool TQFile::atEnd() const
 #if defined(QT_CHECK_STATE)
 	tqWarning( "TQFile::atEnd: File is not open" );
 #endif
-	return FALSE;
+	return false;
     }
     if ( isDirectAccess() && !isTranslated() ) {
 	if ( at() < size() )
-	    return FALSE;
+	    return false;
     }
     const TQString errorString = d->errorString;
     const bool ret = TQIODevice::atEnd();

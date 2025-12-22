@@ -54,7 +54,7 @@ class TQAsciiDict
 #endif
 {
 public:
-    TQAsciiDict(int size=17, bool caseSensitive=TRUE, bool copyKeys=TRUE )
+    TQAsciiDict(int size=17, bool caseSensitive=true, bool copyKeys=true )
 	: TQGDict(size,AsciiKey,caseSensitive,copyKeys) {}
     TQAsciiDict( const TQAsciiDict<type> &d ) : TQGDict(d) {}
    ~TQAsciiDict()			{ clear(); }

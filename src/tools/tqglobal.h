@@ -554,14 +554,8 @@ typedef const char     *pcchar;
 //
 
 #ifndef TRUE
-const bool FALSE = 0;
-const bool TRUE = !0;
-#endif
-#if defined(__WATCOMC__)
-#  if defined(Q_OS_QNX4)
-const bool false = FALSE;
-const bool true = TRUE;
-#  endif
+const bool FALSE = false;
+const bool TRUE = true;
 #endif
 
 //
@@ -915,7 +909,7 @@ TQ_EXPORT TQtMsgHandler qInstallMsgHandler( TQtMsgHandler );
 typedef TQtMsgHandler msg_handler;
 #endif // TQT_NO_COMPAT
 
-TQ_EXPORT void tqSuppressObsoleteWarnings( bool = TRUE );
+TQ_EXPORT void tqSuppressObsoleteWarnings( bool = true );
 
 TQ_EXPORT void tqObsolete( const char *obj, const char *oldfunc,
 		   const char *newfunc );
@@ -952,7 +946,7 @@ TQ_EXPORT const char *tqInstallPathShare();
 #  define TQ_DUMMY_COMPARISON_OPERATOR(C) \
     bool operator==( const C& ) const { \
         tqWarning( #C"::operator==( const "#C"& ) got called." ); \
-        return FALSE; \
+        return false; \
     }
 #else
 #  define TQ_DUMMY_COMPARISON_OPERATOR(C)

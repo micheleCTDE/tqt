@@ -220,8 +220,8 @@ struct TQ_EXPORT TQUProperty
     int set; // -1 undefined
     int get; // -1 undefined
 
-    int designable; // -1 FALSE, -2 TRUE, else method
-    int stored; // -1 FALSE, -2 TRUE, else method
+    int designable; // -1 false, -2 true, else method
+    int stored; // -1 false, -2 true, else method
 };
 
 // An interface description describes one interface, that is all its
@@ -433,7 +433,7 @@ struct TQ_EXPORT TQUType_charstar : public TQUType
     const TQUuid *uuid() const;
     const char *desc() const;
 
-    void set( TQUObject *, const char*, bool take = FALSE );
+    void set( TQUObject *, const char*, bool take = false );
     char* get( TQUObject *o ){ return o->payload.charstar.ptr; }
     bool canConvertFrom( TQUObject *, TQUType * );
     bool canConvertTo( TQUObject *, TQUType * );

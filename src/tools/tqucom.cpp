@@ -51,10 +51,10 @@
 const TQUuid TID_QUType_Null( 0xde56510e, 0x4e9f, 0x4b76, 0xa3, 0xc2, 0xd1, 0xe2, 0xef, 0x42, 0xf1, 0xac );
 const TQUuid *TQUType_Null::uuid() const { return &TID_QUType_Null; }
 const char *TQUType_Null::desc() const { return "null"; }
-bool TQUType_Null::canConvertFrom( TQUObject *, TQUType * ) { return FALSE; }
-bool TQUType_Null::canConvertTo( TQUObject *, TQUType * ) { return FALSE; }
-bool TQUType_Null::convertFrom( TQUObject *, TQUType * ) { return FALSE; }
-bool TQUType_Null::convertTo( TQUObject *, TQUType * ) { return FALSE; }
+bool TQUType_Null::canConvertFrom( TQUObject *, TQUType * ) { return false; }
+bool TQUType_Null::canConvertTo( TQUObject *, TQUType * ) { return false; }
+bool TQUType_Null::convertFrom( TQUObject *, TQUType * ) { return false; }
+bool TQUType_Null::convertTo( TQUObject *, TQUType * ) { return false; }
 void TQUType_Null::clear( TQUObject *) {}
 int TQUType_Null::serializeTo( TQUObject *, TQUBuffer * ) { return 0; }
 int TQUType_Null::serializeFrom( TQUObject *, TQUBuffer * ) { return 0; }
@@ -75,7 +75,7 @@ void TQUType_enum::set( TQUObject *o, int v )
 bool TQUType_enum::canConvertFrom( TQUObject *o, TQUType *t )
 {
     if ( isEqual( t, &static_QUType_int ) ) // ## todo unsigned int?
-	return TRUE;
+	return true;
 
     return t->canConvertTo( o, this );
 }
@@ -93,16 +93,16 @@ bool TQUType_enum::convertFrom( TQUObject *o, TQUType *t )
 	return t->convertTo( o, this );
 
     o->type = this;
-    return TRUE;
+    return true;
 }
 
 bool TQUType_enum::convertTo( TQUObject *o, TQUType *t )
 {
     if ( isEqual( t,  &static_QUType_int ) ) {
 	o->type = &static_QUType_int;
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 }
 
 int TQUType_enum::serializeTo( TQUObject *, TQUBuffer * )
@@ -134,7 +134,7 @@ bool TQUType_ptr::canConvertFrom( TQUObject *o, TQUType *t )
 
 bool TQUType_ptr::canConvertTo( TQUObject *, TQUType * )
 {
-    return FALSE;
+    return false;
 }
 
 bool TQUType_ptr::convertFrom( TQUObject *o, TQUType *t )
@@ -144,7 +144,7 @@ bool TQUType_ptr::convertFrom( TQUObject *o, TQUType *t )
 
 bool TQUType_ptr::convertTo( TQUObject *, TQUType * )
 {
-    return FALSE;
+    return false;
 }
 
 int TQUType_ptr::serializeTo( TQUObject *, TQUBuffer * )
@@ -176,7 +176,7 @@ bool TQUType_iface::canConvertFrom( TQUObject *o, TQUType *t )
 
 bool TQUType_iface::canConvertTo( TQUObject *, TQUType * )
 {
-    return FALSE;
+    return false;
 }
 
 bool TQUType_iface::convertFrom( TQUObject *o, TQUType *t )
@@ -186,7 +186,7 @@ bool TQUType_iface::convertFrom( TQUObject *o, TQUType *t )
 
 bool TQUType_iface::convertTo( TQUObject *, TQUType * )
 {
-    return FALSE;
+    return false;
 }
 
 int TQUType_iface::serializeTo( TQUObject *, TQUBuffer * )
@@ -232,10 +232,10 @@ bool TQUType_idisp::convertTo( TQUObject *o, TQUType *t )
     if ( isEqual( t, &static_QUType_iface ) ) {
 	o->payload.iface = (TQUnknownInterface*)o->payload.idisp;
 	o->type = &static_QUType_iface;
-	return TRUE;
+	return true;
     }
 #endif
-    return FALSE;
+    return false;
 }
 
 int TQUType_idisp::serializeTo( TQUObject *, TQUBuffer * )
@@ -267,7 +267,7 @@ bool TQUType_bool::canConvertFrom( TQUObject *o, TQUType *t )
 
 bool TQUType_bool::canConvertTo( TQUObject *, TQUType * )
 {
-    return FALSE;
+    return false;
 }
 
 bool TQUType_bool::convertFrom( TQUObject *o, TQUType *t )
@@ -277,7 +277,7 @@ bool TQUType_bool::convertFrom( TQUObject *o, TQUType *t )
 
 bool TQUType_bool::convertTo( TQUObject *, TQUType * )
 {
-    return FALSE;
+    return false;
 }
 
 int TQUType_bool::serializeTo( TQUObject *, TQUBuffer * )
@@ -305,7 +305,7 @@ void TQUType_int::set( TQUObject *o, int v )
 bool TQUType_int::canConvertFrom( TQUObject *o, TQUType *t )
 {
     if ( isEqual( t, &static_QUType_double ) )
-	return TRUE;
+	return true;
 
     return t->canConvertTo( o, this );
 }
@@ -323,7 +323,7 @@ bool TQUType_int::convertFrom( TQUObject *o, TQUType *t )
 	return t->convertTo( o, this );
 
     o->type = this;
-    return TRUE;
+    return true;
 }
 
 bool TQUType_int::convertTo( TQUObject *o, TQUType *t )
@@ -332,8 +332,8 @@ bool TQUType_int::convertTo( TQUObject *o, TQUType *t )
 	o->payload.d = (double)o->payload.i;
 	o->type = &static_QUType_double;
     } else
-	return FALSE;
-    return TRUE;
+	return false;
+    return true;
 }
 
 int TQUType_int::serializeTo( TQUObject *, TQUBuffer * )
@@ -361,7 +361,7 @@ void TQUType_double::set( TQUObject *o, double v )
 bool TQUType_double::canConvertFrom( TQUObject *o, TQUType *t )
 {
     if ( isEqual( t, &static_QUType_int ) )
-	return TRUE;
+	return true;
 
     return t->canConvertTo( o, this );
 }
@@ -379,7 +379,7 @@ bool TQUType_double::convertFrom( TQUObject *o, TQUType *t )
 	return t->convertTo( o, this );
 
     o->type = this;
-    return TRUE;
+    return true;
 }
 
 bool TQUType_double::convertTo( TQUObject *o, TQUType *t )
@@ -391,8 +391,8 @@ bool TQUType_double::convertTo( TQUObject *o, TQUType *t )
 	o->payload.d = (double) o->payload.f;
 	o->type = &static_QUType_double;
     } else
-	return FALSE;
-    return TRUE;
+	return false;
+    return true;
 }
 
 int TQUType_double::serializeTo( TQUObject *, TQUBuffer * )
@@ -420,10 +420,10 @@ void TQUType_charstar::set( TQUObject *o, const char* v, bool take )
 	} else {
 	    o->payload.charstar.ptr = 0;
 	}
-	o->payload.charstar.owner = TRUE;
+	o->payload.charstar.owner = true;
     } else {
 	o->payload.charstar.ptr = (char*) v;
-	o->payload.charstar.owner = FALSE;
+	o->payload.charstar.owner = false;
     }
     o->type = this;
 }
@@ -435,7 +435,7 @@ bool TQUType_charstar::canConvertFrom( TQUObject *o, TQUType *t )
 
 bool TQUType_charstar::canConvertTo( TQUObject *, TQUType * )
 {
-    return FALSE;
+    return false;
 }
 
 bool TQUType_charstar::convertFrom( TQUObject *o, TQUType *t )
@@ -445,7 +445,7 @@ bool TQUType_charstar::convertFrom( TQUObject *o, TQUType *t )
 
 bool TQUType_charstar::convertTo( TQUObject *, TQUType * )
 {
-    return FALSE;
+    return false;
 }
 
 void TQUType_charstar::clear( TQUObject *o )
@@ -485,7 +485,7 @@ bool TQUType_TQString::canConvertFrom( TQUObject *o, TQUType *t )
     if ( isEqual( t, &static_QUType_charstar ) ||
 	 isEqual( t, &static_QUType_double ) ||
 	 isEqual( t, &static_QUType_int ) )
-	return TRUE;
+	return true;
 
     return t->canConvertTo( o, this );
 }
@@ -512,7 +512,7 @@ bool TQUType_TQString::convertFrom( TQUObject *o, TQUType *t )
     o->type->clear( o );
     o->payload.ptr = str;
     o->type = this;
-    return TRUE;
+    return true;
 }
 
 bool TQUType_TQString::convertTo( TQUObject *o, TQUType *t )
@@ -520,7 +520,7 @@ bool TQUType_TQString::convertTo( TQUObject *o, TQUType *t )
     TQString *str = (TQString *)o->payload.ptr;
     if ( isEqual( t, &static_QUType_charstar ) ) {
 	o->payload.charstar.ptr = tqstrdup( str->local8Bit().data() );
-	o->payload.charstar.owner = TRUE;
+	o->payload.charstar.owner = true;
 	o->type = &static_QUType_charstar;
     } else if ( isEqual( t,  &static_QUType_int ) ) {
 	o->payload.l = str->toLong();
@@ -529,10 +529,10 @@ bool TQUType_TQString::convertTo( TQUObject *o, TQUType *t )
 	o->payload.d = str->toDouble();
 	o->type = &static_QUType_double;
     } else {
-        return FALSE;
+        return false;
     }
     delete str;
-    return TRUE;
+    return true;
 }
 
 int TQUType_TQString::serializeTo( TQUObject *, TQUBuffer * )

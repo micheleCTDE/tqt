@@ -61,7 +61,7 @@
 bool TQLibraryPrivate::loadLibrary()
 {
     if ( pHnd )
-	return TRUE;
+	return true;
 
     TQString filename = library->library();
 
@@ -76,17 +76,17 @@ bool TQLibraryPrivate::loadLibrary()
 bool TQLibraryPrivate::freeLibrary()
 {
     if ( !pHnd )
-	return TRUE;
+	return true;
 
     if ( shl_unload( (shl_t)pHnd ) ) {
 #if defined(QT_DEBUG) || defined(QT_DEBUG_COMPONENT)
 	TQString filename = library->library();
 	tqWarning( "%s: Failed to unload library!", filename.latin1() );
 #endif
-	return FALSE;
+	return false;
     }
     pHnd = 0;
-    return TRUE;
+    return true;
 }
 
 void* TQLibraryPrivate::resolveSymbol( const char* symbol )
@@ -113,7 +113,7 @@ void* TQLibraryPrivate::resolveSymbol( const char* symbol )
 bool TQLibraryPrivate::loadLibrary()
 {
     if ( pHnd )
-	return TRUE;
+	return true;
 
     TQString filename = library->library();
 
@@ -128,17 +128,17 @@ bool TQLibraryPrivate::loadLibrary()
 bool TQLibraryPrivate::freeLibrary()
 {
     if ( !pHnd )
-	return TRUE;
+	return true;
 
     if ( DL_PREFIX(dlclose)( pHnd ) ) {
 #if defined(QT_DEBUG) || defined(QT_DEBUG_COMPONENT)
 	tqWarning( "%s", DL_PREFIX(dlerror)() );
 #endif
-	return FALSE;
+	return false;
     }
 
     pHnd = 0;
-    return TRUE;
+    return true;
 }
 
 void* TQLibraryPrivate::resolveSymbol( const char* symbol )

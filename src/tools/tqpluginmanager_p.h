@@ -63,7 +63,7 @@ template<class Type>
 class TQPluginManager : public TQGPluginManager
 {
 public:
-    TQPluginManager( const TQUuid& id, const TQStringList& paths = TQString::null, const TQString &suffix = TQString::null, bool cs = TRUE )
+    TQPluginManager( const TQUuid& id, const TQStringList& paths = TQString::null, const TQString &suffix = TQString::null, bool cs = true )
 	: TQGPluginManager( id, paths, suffix, cs ) {}
     TQRESULT queryInterface(const TQString& feature, Type** iface) const
     {

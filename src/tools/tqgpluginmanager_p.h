@@ -70,7 +70,7 @@
 class TQ_EXPORT TQGPluginManager
 {
 public:
-    TQGPluginManager( const TQUuid& id, const TQStringList& paths = TQString::null, const TQString &suffix = TQString::null, bool cs = TRUE );
+    TQGPluginManager( const TQUuid& id, const TQStringList& paths = TQString::null, const TQString &suffix = TQString::null, bool cs = true );
     ~TQGPluginManager();
 
     void addLibraryPath( const TQString& path );

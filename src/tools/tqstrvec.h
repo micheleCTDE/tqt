@@ -50,8 +50,8 @@
 class TQ_EXPORT TQStrVec : public TQPtrVector<char>
 {
 public:
-    TQStrVec()  { dc = TRUE; }
-    TQStrVec( uint size, bool deepc = TRUE ) : TQPtrVector<char>(size) {dc=deepc;}
+    TQStrVec()  { dc = true; }
+    TQStrVec( uint size, bool deepc = true ) : TQPtrVector<char>(size) {dc=deepc;}
    ~TQStrVec()  { clear(); }
 private:
     Item	 newItem( Item d )	{ return dc ? tqstrdup( (const char*)d ) : d; }
@@ -73,7 +73,7 @@ class TQ_EXPORT TQStrIVec : public TQStrVec	// case insensitive string vec
 {
 public:
     TQStrIVec() {}
-    TQStrIVec( uint size, bool dc = TRUE ) : TQStrVec( size, dc ) {}
+    TQStrIVec( uint size, bool dc = true ) : TQStrVec( size, dc ) {}
    ~TQStrIVec() { clear(); }
 private:
     int	 compareItems( Item s1, Item s2 )

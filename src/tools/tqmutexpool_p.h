@@ -61,7 +61,7 @@
 class TQ_EXPORT TQMutexPool
 {
 public:
-    TQMutexPool( bool recursive = FALSE, int size = 17 );
+    TQMutexPool( bool recursive = false, int size = 17 );
     ~TQMutexPool();
 
     TQMutex *get( void *address );

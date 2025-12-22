@@ -58,7 +58,7 @@ typedef TQPtrListIterator<char> TQStrListIterator;
 class TQ_EXPORT TQStrList : public TQPtrList<char>
 {
 public:
-    TQStrList( bool deepCopies=TRUE ) { dc = deepCopies; del_item = deepCopies; }
+    TQStrList( bool deepCopies=true ) { dc = deepCopies; del_item = deepCopies; }
     TQStrList( const TQStrList & );
     ~TQStrList()			{ clear(); }
     TQStrList& operator=( const TQStrList & );
@@ -81,7 +81,7 @@ private:
 class TQ_EXPORT TQStrIList : public TQStrList	// case insensitive string list
 {
 public:
-    TQStrIList( bool deepCopies=TRUE ) : TQStrList( deepCopies ) {}
+    TQStrIList( bool deepCopies=true ) : TQStrList( deepCopies ) {}
     ~TQStrIList()			{ clear(); }
 private:
     int	  compareItems( TQPtrCollection::Item s1, TQPtrCollection::Item s2 )
@@ -102,7 +102,7 @@ inline TQStrList & TQStrList::operator=( const TQStrList &strList )
 inline TQStrList::TQStrList( const TQStrList &strList )
     : TQPtrList<char>( strList )
 {
-    dc = FALSE;
+    dc = false;
     operator=( strList );
 }
 

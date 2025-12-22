@@ -64,7 +64,7 @@ void TQFileInfo::makeAbs( TQString & )
 }
 
 /*!
-    Returns TRUE if this object points to a file. Returns FALSE if the
+    Returns true if this object points to a file. Returns false if the
     object points to something which isn't a file, e.g. a directory or
     a symlink.
 
@@ -74,12 +74,12 @@ bool TQFileInfo::isFile() const
 {
     if ( !fic || !cache )
 	doStat();
-    return fic ? (fic->st.st_mode & S_IFMT) == S_IFREG : FALSE;
+    return fic ? (fic->st.st_mode & S_IFMT) == S_IFREG : false;
 }
 
 /*!
-    Returns TRUE if this object points to a directory or to a symbolic
-    link to a directory; otherwise returns FALSE.
+    Returns true if this object points to a directory or to a symbolic
+    link to a directory; otherwise returns false.
 
     \sa isFile(), isSymLink()
 */
@@ -87,13 +87,13 @@ bool TQFileInfo::isDir() const
 {
     if ( !fic || !cache )
 	doStat();
-    return fic ? (fic->st.st_mode & S_IFMT) == S_IFDIR : FALSE;
+    return fic ? (fic->st.st_mode & S_IFMT) == S_IFDIR : false;
 }
 
 /*!
-    Returns TRUE if this object points to a symbolic link (or to a
+    Returns true if this object points to a symbolic link (or to a
     shortcut on Windows, or an alias on Mac OS X); otherwise returns
-    FALSE.
+    false.
 
     \sa isFile(), isDir(), readLink()
 */
@@ -103,7 +103,7 @@ bool TQFileInfo::isSymLink() const
     if ( !fic || !cache )
 	doStat();
     if(symLink)
-        return TRUE;
+        return true;
 #if defined(Q_OS_MAC)
     {
         FSRef fref;
@@ -114,7 +114,7 @@ bool TQFileInfo::isSymLink() const
         }
     }
 #endif
-    return FALSE;
+    return false;
 }
 
 /*!
@@ -122,7 +122,7 @@ bool TQFileInfo::isSymLink() const
     a TQString::null if the object isn't a symbolic link.
 
     This name may not represent an existing file; it is only a string.
-    TQFileInfo::exists() returns TRUE if the symlink points to an
+    TQFileInfo::exists() returns true if the symlink points to an
     existing file.
 
     \sa exists(), isSymLink(), isDir(), isFile()
@@ -172,7 +172,7 @@ TQString TQFileInfo::readLink() const
         FSRef fref;
         if(FSPathMakeRef((const UInt8 *)TQFile::encodeName(fn).data(), &fref, NULL) == noErr) {
             Boolean isAlias, isFolder;
-            if(FSResolveAliasFile(&fref, TRUE, &isFolder, &isAlias) == noErr && isAlias) {
+            if(FSResolveAliasFile(&fref, true, &isFolder, &isAlias) == noErr && isAlias) {
                 AliasHandle alias;
                 if(FSNewAlias(0, &fref, &alias) == noErr && alias) {
                     CFStringRef cfstr;
@@ -271,7 +271,7 @@ uint TQFileInfo::groupId() const
     for permission combinations.
 
     On systems where files do not have permissions this function
-    always returns TRUE.
+    always returns true.
 
     Example:
     \code
@@ -321,10 +321,10 @@ bool TQFileInfo::permission( int permissionSpec ) const
 #if defined(QT_CHECK_NULL)
 	   tqWarning( "TQFileInfo::permission: permissionSpec is 0" );
 #endif
-	   return TRUE;
+	   return true;
 	}
     } else {
-	return FALSE;
+	return false;
     }
 }
 
@@ -333,12 +333,12 @@ void TQFileInfo::doStat() const
     TQFileInfo *that = ((TQFileInfo*)this);	// mutable function
     if ( !that->fic )
 	that->fic = new TQFileInfoCache;
-    that->symLink = FALSE;
+    that->symLink = false;
     struct stat *b = &that->fic->st;
 #if defined(Q_OS_UNIX) && defined(S_IFLNK)
     if ( ::lstat( TQFile::encodeName(fn), b ) == 0 ) {
 	if ( S_ISLNK( b->st_mode ) )
-	    that->symLink = TRUE;
+	    that->symLink = true;
 	else
 	    return;
     }
@@ -354,7 +354,7 @@ void TQFileInfo::doStat() const
 /*!
     Returns the file's path.
 
-    If \a absPath is TRUE an absolute path is returned.
+    If \a absPath is true an absolute path is returned.
 
     \sa dir(), filePath(), fileName(), isRelative()
 */

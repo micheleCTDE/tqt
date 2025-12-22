@@ -55,8 +55,8 @@ public:
     enum CaretMode { CaretAtZero, CaretAtOffset, CaretWontMatch };
 
     TQRegExp();
-    TQRegExp( const TQString& pattern, bool caseSensitive = TRUE,
-	     bool wildcard = FALSE );
+    TQRegExp( const TQString& pattern, bool caseSensitive = true,
+	     bool wildcard = false );
     TQRegExp( const TQRegExp& rx );
     ~TQRegExp();
     TQRegExp& operator=( const TQRegExp& rx );
@@ -80,7 +80,7 @@ public:
     bool exactMatch( const TQString& str ) const;
 #ifndef TQT_NO_COMPAT
     int match( const TQString& str, int index = 0, int *len = 0,
-	       bool indexIsStart = TRUE ) const;
+	       bool indexIsStart = true ) const;
 #endif
 
 #if defined(Q_QDOC)

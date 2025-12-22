@@ -163,7 +163,7 @@ inline bool mirrored( const TQChar &c )
     return TQUnicodeTables::direction_info[(pos<<8)+c.cell()] > 128;
 #else
     Q_UNUSED(c);
-    return FALSE;
+    return false;
 #endif
 }
 
@@ -214,7 +214,7 @@ inline unsigned char combiningClass( const TQChar &ch )
 
 inline bool isSpace( const TQChar &ch )
 {
-    if( ch.unicode() >= 9 && ch.unicode() <=13 ) return TRUE;
+    if( ch.unicode() >= 9 && ch.unicode() <=13 ) return true;
     TQChar::Category c = ::category( ch );
     return c >= TQChar::Separator_Space && c <= TQChar::Separator_Paragraph;
 }
@@ -257,7 +257,7 @@ do { 						\
     } else { 					\
         script = (TQFont::Script)scriptForChar( _uc ); 	\
     } 						\
-} while( FALSE )
+} while( false )
 #else
 #define SCRIPT_FOR_CHAR( script, c ) \
     script = (TQFont::Script)scriptForChar( (c).unicode() )

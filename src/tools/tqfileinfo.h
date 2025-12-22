@@ -87,14 +87,14 @@ public:
 #ifndef TQT_NO_DIR //###
     TQString	absFilePath()	const;
 #endif
-    TQString	baseName( bool complete = FALSE ) const;
-    TQString	extension( bool complete = TRUE ) const;
+    TQString	baseName( bool complete = false ) const;
+    TQString	extension( bool complete = true ) const;
 
 #ifndef TQT_NO_DIR //###
-    TQString	dirPath( bool absPath = FALSE ) const;
+    TQString	dirPath( bool absPath = false ) const;
 #endif
 #ifndef TQT_NO_DIR
-    TQDir	dir( bool absPath = FALSE )	const;
+    TQDir	dir( bool absPath = false )	const;
 #endif
     bool	isReadable()	const;
     bool	isWritable()	const;

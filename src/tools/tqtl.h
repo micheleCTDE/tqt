@@ -95,8 +95,8 @@ inline bool tqEqual( InputIterator1 first1, InputIterator1 last1, InputIterator2
     // ### compare using !(*first1 == *first2) in TQt 4.0
     for ( ; first1 != last1; ++first1, ++first2 )
 	if ( *first1 != *first2 )
-	    return FALSE;
-    return TRUE;
+	    return false;
+    return true;
 }
 
 template <class ForwardIterator, class T>
@@ -160,7 +160,7 @@ TQ_INLINE_TEMPLATES void qBubbleSort( InputIterator b, InputIterator e )
 
     // So we have at least two elements in here
     while( b != last ) {
-	bool swapped = FALSE;
+	bool swapped = false;
 	InputIterator swap_pos = b;
 	InputIterator x = e;
 	InputIterator y = x;
@@ -169,7 +169,7 @@ TQ_INLINE_TEMPLATES void qBubbleSort( InputIterator b, InputIterator e )
 	    --x;
 	    --y;
 	    if ( *x < *y ) {
-		swapped = TRUE;
+		swapped = true;
 		tqSwap( *x, *y );
 		swap_pos = y;
 	    }
