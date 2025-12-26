@@ -62,7 +62,7 @@ public:
 
     void    setNoChange();
 
-    void    setTristate(bool y=TRUE);
+    void    setTristate(bool y=true);
     bool    isTristate() const;
 
     TQSize   sizeHint() const;

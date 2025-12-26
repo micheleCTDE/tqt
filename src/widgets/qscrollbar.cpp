@@ -287,10 +287,10 @@ TQScrollBar::~TQScrollBar()
 
 void TQScrollBar::init()
 {
-    track = TRUE;
+    track = true;
     sliderPos = 0;
     pressedControl = TQStyle::SC_None;
-    clickedAt = FALSE;
+    clickedAt = false;
     setFocusPolicy( NoFocus );
 
     repeater = 0;
@@ -458,7 +458,7 @@ void TQScrollBar::doAutoRepeat()
        style().styleHint(TQStyle::SH_ScrollBar_StopMouseOverSlider, this) &&
        style().querySubControl(TQStyle::CC_ScrollBar, this,
                                mapFromGlobal(TQCursor::pos()) ) == TQStyle::SC_ScrollBarSlider)
-        sendRepeat = FALSE;
+        sendRepeat = false;
 #endif
     if ( sendRepeat ){
         if ( repeater )
@@ -484,7 +484,7 @@ void TQScrollBar::startAutoRepeat()
 	connect( repeater, TQ_SIGNAL(timeout()),
 		 this, TQ_SLOT(doAutoRepeat()) );
     }
-    repeater->start( thresholdTime, FALSE );
+    repeater->start( thresholdTime, false );
 }
 
 
@@ -636,7 +636,7 @@ void TQScrollBar::mousePressEvent( TQMouseEvent *e )
     if ( e->state() & MouseButtonMask ) // another button was already pressed
 	return;
 
-    clickedAt	   = TRUE;
+    clickedAt	   = true;
     pressedControl = style().querySubControl(TQStyle::CC_ScrollBar, this, e->pos() );
 
     if ( (pressedControl == TQStyle::SC_ScrollBarAddPage ||
@@ -700,7 +700,7 @@ void TQScrollBar::mouseReleaseEvent( TQMouseEvent *e )
 	return;
 
     TQStyle::SubControl tmp = (TQStyle::SubControl) pressedControl;
-    clickedAt = FALSE;
+    clickedAt = false;
     stopAutoRepeat();
     mouseMoveEvent( e );  // Might have moved since last mouse move event.
     pressedControl = TQStyle::SC_None;
@@ -720,7 +720,7 @@ void TQScrollBar::mouseReleaseEvent( TQMouseEvent *e )
     }
     drawControls( tmp, pressedControl );
     if ( e->button() == MidButton )
-	repaint( FALSE );
+	repaint( false );
 }
 
 
@@ -730,7 +730,7 @@ void TQScrollBar::mouseReleaseEvent( TQMouseEvent *e )
 void TQScrollBar::mouseMoveEvent( TQMouseEvent *e )
 {
     if ( !isVisible() ) {
-	clickedAt = FALSE;
+	clickedAt = false;
 	return;
     }
 
@@ -1065,7 +1065,7 @@ void TQScrollBar::setValue( int i )
 void TQScrollBar::hideEvent( TQHideEvent* )
 {
     pressedControl = TQStyle::SC_None;
-    clickedAt = FALSE;
+    clickedAt = false;
 }
 
 

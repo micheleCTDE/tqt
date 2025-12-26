@@ -61,7 +61,7 @@
 class TQ_EXPORT TQNumberSection
 {
 public:
-    TQNumberSection( int selStart = 0, int selEnd = 0, bool separat = TRUE, int actual = -1 )
+    TQNumberSection( int selStart = 0, int selEnd = 0, bool separat = true, int actual = -1 )
 	: selstart( selStart ), selend( selEnd ), act( actual ), sep( separat )
     {}
     int selectionStart() const { return selstart; }
@@ -81,7 +81,7 @@ private:
 
 static TQString	*lDateSep = 0;
 static TQString	*lTimeSep = 0;
-static bool	lAMPM	  = FALSE;
+static bool	lAMPM	  = false;
 static TQString	*lAM	  = 0;
 static TQString	*lPM	  = 0;
 static TQDateEdit::Order	lOrder = TQDateEdit::YMD;
@@ -218,11 +218,11 @@ class TQDateTimeEditorPrivate
 {
 public:
     TQDateTimeEditorPrivate()
-	: frm( TRUE ),
-	  parag( new TQTextParagraph( 0, 0, 0, FALSE ) ),
+	: frm( true ),
+	  parag( new TQTextParagraph( 0, 0, 0, false ) ),
 	  focusSec(0)
     {
-	parag->formatter()->setWrapEnabled( FALSE );
+	parag->formatter()->setWrapEnabled( false );
 	cursor = new TQTextCursor( 0 );
 	cursor->setParagraph( parag );
 	offset = 0;
@@ -279,13 +279,13 @@ public:
     bool setFocusSection( int idx )
     {
 	if ( idx > (int)sections.count()-1 || idx < 0 )
-	    return FALSE;
+	    return false;
 	if ( idx != focusSec ) {
 	    focusSec = idx;
 	    applyFocusSelection();
-	    return TRUE;
+	    return true;
 	}
-	return FALSE;
+	return false;
     }
 
     bool inSectionSelection( int idx )
@@ -293,9 +293,9 @@ public:
 	for ( uint i = 0; i < sections.count(); ++i ) {
 	    if ( idx >= sections[i].selectionStart() &&
 		 idx <= sections[i].selectionEnd() )
-		return TRUE;
+		return true;
 	}
-	return FALSE;
+	return false;
     }
 
     void paint( const TQString& txt, bool focus, TQPainter& p,
@@ -341,7 +341,7 @@ public:
 	    yoff = 0;
 
 	p.translate( xoff, yoff );
-	parag->paint( p, cg, 0, TRUE );
+	parag->paint( p, cg, 0, true );
 	if ( frm )
 	    p.translate( -xoff, -yoff );
     }
@@ -576,7 +576,7 @@ void TQDateTimeEditor::mousePressEvent( TQMouseEvent *e )
     int sec = sectionAt( p );
     if ( sec != -1 ) {
 	cw->setFocusSection( sec );
-	repaint( rect(), FALSE );
+	repaint( rect(), false );
     }
 }
 
@@ -592,37 +592,37 @@ bool TQDateTimeEditor::eventFilter( TQObject *o, TQEvent *e )
 	    case Key_Right:
 		if ( d->focusSection() < (int)d->sectionCount()-1 ) {
 		    if ( cw->setFocusSection( focusSection()+1 ) )
-			repaint( rect(), FALSE );
+			repaint( rect(), false );
 		}
-		return TRUE;
+		return true;
 	    case Key_Left:
 		if ( d->focusSection() > 0 ) {
 		    if ( cw->setFocusSection( focusSection()-1 ) )
-			repaint( rect(), FALSE );
+			repaint( rect(), false );
 		}
-		return TRUE;
+		return true;
 	    case Key_Up:
 		cw->stepUp();
-		return TRUE;
+		return true;
 	    case Key_Down:
 		cw->stepDown();
-		return TRUE;
+		return true;
 	    case Key_Backspace:
 		if ( ::tqt_cast<TQDateEdit*>(cw) )
 		    ((TQDateEdit*)cw)->removeFirstNumber( d->focusSection() );
 		else if ( ::tqt_cast<TQTimeEdit*>(cw) )
 		    ((TQTimeEdit*)cw)->removeFirstNumber( d->focusSection() );
-		return TRUE;
+		return true;
 	    case Key_Delete:
 		cw->removeLastNumber( d->focusSection() );
-		return TRUE;
+		return true;
 	    case Key_Tab:
 	    case Key_BackTab: {
 		if ( ke->state() == TQt::ControlButton )
-		    return FALSE;
+		    return false;
 
 		TQWidget *w = this;
-		bool hadDateEdit = FALSE;
+		bool hadDateEdit = false;
 		while ( w ) {
 		    if ( ( ::tqt_cast<TQDateTimeSpinWidget*>(w) && qstrcmp( w->name(), "qt_spin_widget" ) != 0 ) ||
 			 ::tqt_cast<TQDateTimeEdit*>(w) )
@@ -638,10 +638,10 @@ bool TQDateTimeEditor::eventFilter( TQObject *o, TQEvent *e )
 			TQDateTimeEdit *ed = (TQDateTimeEdit*)w;
 			if ( hadDateEdit && ke->key() == Key_Tab ) {
 			    ed->timeEdit()->setFocus();
-			    return TRUE;
+			    return true;
 			} else if ( !hadDateEdit && ke->key() == Key_BackTab ) {
 			    ed->dateEdit()->setFocus();
-			    return TRUE;
+			    return true;
 			} else {
 			    while ( w && !::tqt_cast<TQDateTimeEdit*>(w) )
 				w = w->parentWidget();
@@ -649,7 +649,7 @@ bool TQDateTimeEditor::eventFilter( TQObject *o, TQEvent *e )
 		    }
 
 		    tqApp->sendEvent( w, e );
-		    return TRUE;
+		    return true;
 		}
 	    } break;
 	    default:
@@ -658,9 +658,9 @@ bool TQDateTimeEditor::eventFilter( TQObject *o, TQEvent *e )
 		    // do the same thing as KEY_RIGHT when the user presses the separator key
 		    if ( d->focusSection() < 2 ) {
 			if ( cw->setFocusSection( focusSection()+1 ) )
-			    repaint( rect(), FALSE );
+			    repaint( rect(), false );
 		    }
-		    return TRUE;
+		    return true;
 		} else if ( !txt.isEmpty() && ::tqt_cast<TQTimeEdit*>(cw) && focusSection() == (int) d->sectionCount()-1 ) {
 		    // the first character of the AM/PM indicator toggles if the section has focus
 		    TQTimeEdit *te = (TQTimeEdit*)cw;
@@ -679,12 +679,12 @@ bool TQDateTimeEditor::eventFilter( TQObject *o, TQEvent *e )
 		int num = txt[0].digitValue();
 		if ( num != -1 ) {
 		    cw->addNumber( d->focusSection(), num );
-		    return TRUE;
+		    return true;
 		}
 	    }
 	}
     }
-    return FALSE;
+    return false;
 }
 
 
@@ -865,13 +865,13 @@ public:
     dateEdit->setRange( TQDate::currentDate().addDays( -365 ),
 			TQDate::currentDate().addDays(  365 ) );
     dateEdit->setOrder( TQDateEdit::MDY );
-    dateEdit->setAutoAdvance( TRUE );
+    dateEdit->setAutoAdvance( true );
     \endcode
 
     Here we've created a new TQDateEdit object initialised with today's
     date and restricted the valid date range to today plus or minus
     365 days. We've set the order to month, day, year. If the auto
-    advance property is TRUE (as we've set it here) when the user
+    advance property is true (as we've set it here) when the user
     completes a section of the date, e.g. enters two digits for the
     month, they are automatically taken to the next section.
 
@@ -970,13 +970,13 @@ void TQDateEdit::init()
     d->dayCache = 0;
     setOrder( localOrder() );
     setFocusSection( 0 );
-    d->overwrite = TRUE;
-    d->adv = FALSE;
+    d->overwrite = true;
+    d->adv = false;
     d->timerId = 0;
-    d->typing = FALSE;
+    d->typing = false;
     d->min = TQDate( 1752, 9, 14 );
     d->max = TQDate( 8000, 12, 31 );
-    d->changed = FALSE;
+    d->changed = false;
 
     setSizePolicy( TQSizePolicy::Minimum, TQSizePolicy::Fixed );
 
@@ -1250,7 +1250,7 @@ void TQDateEdit::setOrder( TQDateEdit::Order order )
 	break;
     }
     if ( isVisible() )
-	d->ed->repaint( d->ed->rect(), FALSE );
+	d->ed->repaint( d->ed->rect(), false );
 }
 
 
@@ -1266,28 +1266,28 @@ TQDateEdit::Order TQDateEdit::order() const
 void TQDateEdit::stepUp()
 {
     int sec = d->ed->focusSection();
-    bool accepted = FALSE;
+    bool accepted = false;
     if ( sec == d->yearSection ) {
 	if ( !outOfRange( d->y+1, d->m, d->d ) ) {
-	    accepted = TRUE;
+	    accepted = true;
 	    setYear( d->y+1 );
 	}
     } else if ( sec == d->monthSection ) {
 	if ( !outOfRange( d->y, d->m+1, d->d ) ) {
-	    accepted = TRUE;
+	    accepted = true;
 	    setMonth( d->m+1 );
 	}
     } else if ( sec == d->daySection ) {
 	if ( !outOfRange( d->y, d->m, d->d+1 ) ) {
-	    accepted = TRUE;
+	    accepted = true;
 	    setDay( d->d+1 );
 	}
     }
     if ( accepted ) {
-	d->changed = FALSE;
+	d->changed = false;
 	emit valueChanged( date() );
     }
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 
@@ -1299,28 +1299,28 @@ void TQDateEdit::stepUp()
 void TQDateEdit::stepDown()
 {
     int sec = d->ed->focusSection();
-    bool accepted = FALSE;
+    bool accepted = false;
     if ( sec == d->yearSection ) {
 	if ( !outOfRange( d->y-1, d->m, d->d ) ) {
-	    accepted = TRUE;
+	    accepted = true;
 	    setYear( d->y-1 );
 	}
     } else if ( sec == d->monthSection ) {
 	if ( !outOfRange( d->y, d->m-1, d->d ) ) {
-	    accepted = TRUE;
+	    accepted = true;
 	    setMonth( d->m-1 );
 	}
     } else if ( sec == d->daySection ) {
 	if ( !outOfRange( d->y, d->m, d->d-1 ) ) {
-	    accepted = TRUE;
+	    accepted = true;
 	    setDay( d->d-1 );
 	}
     }
     if ( accepted ) {
-	d->changed = FALSE;
+	d->changed = false;
 	emit valueChanged( date() );
     }
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 /*!
@@ -1422,8 +1422,8 @@ void TQDateEdit::setDate( const TQDate& date )
 	d->dayCache = d->d;
 	emit valueChanged( date );
     }
-    d->changed = FALSE;
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->changed = false;
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 TQDate TQDateEdit::date() const
@@ -1435,8 +1435,8 @@ TQDate TQDateEdit::date() const
 
 /*!  \internal
 
-  Returns TRUE if \a y, \a m, \a d is out of range, otherwise returns
-  FALSE.
+  Returns true if \a y, \a m, \a d is out of range, otherwise returns
+  false.
 
   \sa setRange()
 
@@ -1445,15 +1445,10 @@ TQDate TQDateEdit::date() const
 bool TQDateEdit::outOfRange( int y, int m, int d ) const
 {
     if ( TQDate::isValid( y, m, d ) ) {
-	TQDate currentDate( y, m, d );
-	if ( currentDate > maxValue() ||
-	     currentDate < minValue() ) {
-	    //## outOfRange should set overwrite?
-	    return TRUE;
-	}
-	return FALSE;
+        TQDate currentDate( y, m, d );
+        return currentDate < minValue() || currentDate > maxValue();
     }
-    return FALSE; /* assume ok */
+    return false; /* assume ok */
 }
 
 /*!  \reimp
@@ -1465,14 +1460,14 @@ void TQDateEdit::addNumber( int sec, int num )
     if ( sec == -1 )
 	return;
     killTimer( d->timerId );
-    bool overwrite = FALSE;
-    bool accepted = FALSE;
-    d->typing = TRUE;
+    bool overwrite = false;
+    bool accepted = false;
+    d->typing = true;
     TQString txt;
     if ( sec == d->yearSection ) {
 	txt = TQString::number( d->y );
 	if ( d->overwrite || txt.length() == 4 ) {
-	    accepted = TRUE;
+	    accepted = true;
 	    d->y = num;
 	} else {
 	    txt += TQString::number( num );
@@ -1485,22 +1480,22 @@ void TQDateEdit::addNumber( int sec, int num )
 		else if ( outOfRange( val, d->m, d->d ) )
 		    txt = TQString::number( d->y );
 		else {
-		    accepted = TRUE;
+		    accepted = true;
 		    d->y = val;
 		}
 	    } else {
-		accepted = TRUE;
+		accepted = true;
 		d->y = txt.toInt();
 	    }
 	    if ( d->adv && txt.length() == 4 ) {
 		d->ed->setFocusSection( d->ed->focusSection()+1 );
-		overwrite = TRUE;
+		overwrite = true;
 	    }
 	}
     } else if ( sec == d->monthSection ) {
 	txt = TQString::number( d->m );
 	if ( d->overwrite || txt.length() == 2 ) {
-	    accepted = TRUE;
+	    accepted = true;
 	    d->m = num;
 	} else {
 	    txt += TQString::number( num );
@@ -1510,18 +1505,18 @@ void TQDateEdit::addNumber( int sec, int num )
 	    if ( outOfRange( d->y, temp, d->d ) )
 		txt = TQString::number( d->m );
 	    else {
-		accepted = TRUE;
+		accepted = true;
 		d->m = temp;
 	    }
 	    if ( d->adv && txt.length() == 2 ) {
 		d->ed->setFocusSection( d->ed->focusSection()+1 );
-		overwrite = TRUE;
+		overwrite = true;
 	    }
 	}
     } else if ( sec == d->daySection ) {
 	txt = TQString::number( d->d );
 	if ( d->overwrite || txt.length() == 2 ) {
-	    accepted = TRUE;
+	    accepted = true;
 	    d->d = num;
 	    d->dayCache = d->d;
 	} else {
@@ -1532,23 +1527,23 @@ void TQDateEdit::addNumber( int sec, int num )
 	    if ( outOfRange( d->y, d->m, temp ) )
 		txt = TQString::number( d->d );
 	    else {
-		accepted = TRUE;
+		accepted = true;
 		d->d = temp;
 		d->dayCache = d->d;
 	    }
 	    if ( d->adv && txt.length() == 2 ) {
 		d->ed->setFocusSection( d->ed->focusSection()+1 );
-		overwrite = TRUE;
+		overwrite = true;
 	    }
 	}
     }
     if ( accepted ) {
-	d->changed = FALSE;
+	d->changed = false;
 	emit valueChanged( date() );
     }
     d->overwrite = overwrite;
     d->timerId = startTimer( tqApp->doubleClickInterval()*4 );
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 
@@ -1560,8 +1555,8 @@ bool TQDateEdit::setFocusSection( int s )
 {
     if ( s != d->ed->focusSection() ) {
 	killTimer( d->timerId );
-	d->overwrite = TRUE;
-	d->typing = FALSE;
+	d->overwrite = true;
+	d->typing = false;
 	fix(); // will emit valueChanged if necessary
     }
     return d->ed->setFocusSection( s );
@@ -1588,7 +1583,7 @@ bool TQDateEdit::setFocusSection( int s )
 
 void TQDateEdit::fix()
 {
-    bool changed = FALSE;
+    bool changed = false;
     int currentYear = TQDate::currentDate().year();
     int year = d->y;
     if ( year < 100 ) {
@@ -1601,17 +1596,17 @@ void TQDateEdit::fix()
 	    if ( year >= currentYear + 30 )
 		year -= 100;
 	}
-	changed = TRUE;
+	changed = true;
     } else if ( year < 1000 ) {
 	int currentMillennium = currentYear / 10;
 	year += currentMillennium * 10;
-	changed = TRUE;
+	changed = true;
     } else if (d->d == 0) {
 	d->d = 1;
-	changed = TRUE;
+	changed = true;
     } else if (d->m == 0) {
 	d->m = 1;
-	changed = TRUE;
+	changed = true;
     }
     if ( outOfRange( year, d->m, d->d ) ) {
 	if ( minValue().isValid() && date() < minValue() ) {
@@ -1626,12 +1621,12 @@ void TQDateEdit::fix()
 	    d->m = maxValue().month();
 	    d->y = maxValue().year();
 	}
-	changed = TRUE;
+	changed = true;
     } else if ( changed )
 	setYear( year );
     if ( changed ) {
 	emit valueChanged( date() );
-	d->changed = FALSE;
+	d->changed = false;
     }
 }
 
@@ -1643,7 +1638,7 @@ void TQDateEdit::fix()
 bool TQDateEdit::event( TQEvent *e )
 {
     if( e->type() == TQEvent::FocusOut ) {
-	d->typing = FALSE;
+	d->typing = false;
 	fix();
 	// the following can't be done in fix() because fix() called
 	// from all over the place and it will break the old behaviour
@@ -1655,11 +1650,11 @@ bool TQDateEdit::event( TQEvent *e )
 		if ( TQDate::isValid( d->y, d->m, d->d ) )
 		    break;
 	    }
-	    d->changed = TRUE;
+	    d->changed = true;
 	}
 	if ( d->changed ) {
 	    emit valueChanged( date() );
-	    d->changed = FALSE;
+	    d->changed = false;
 	}
     } else if ( e->type() == TQEvent::LocaleChange ) {
 	readLocaleSettings();
@@ -1695,7 +1690,7 @@ void TQDateEdit::removeFirstNumber( int sec )
 	d->d = txt.toInt();
 	d->dayCache = d->d;
     }
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 /*! \reimp
@@ -1721,7 +1716,7 @@ void TQDateEdit::removeLastNumber( int sec )
 	d->d = txt.toInt();
 	d->dayCache = d->d;
     }
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 /*!
@@ -1729,9 +1724,9 @@ void TQDateEdit::removeLastNumber( int sec )
     \brief whether the editor automatically advances to the next
     section
 
-    If autoAdvance is TRUE, the editor will automatically advance
+    If autoAdvance is true, the editor will automatically advance
     focus to the next date section if a user has completed a section.
-    The default is FALSE.
+    The default is false.
 */
 
 void TQDateEdit::setAutoAdvance( bool advance )
@@ -1750,7 +1745,7 @@ bool TQDateEdit::autoAdvance() const
 
 void TQDateEdit::timerEvent( TQTimerEvent * )
 {
-    d->overwrite = TRUE;
+    d->overwrite = true;
 }
 
 /*!
@@ -1857,9 +1852,9 @@ void TQTimeEdit::init()
     connect( d->controls, TQ_SIGNAL( stepUpPressed() ), TQ_SLOT( stepUp() ) );
     connect( d->controls, TQ_SIGNAL( stepDownPressed() ), TQ_SLOT( stepDown() ) );
 
-    d->ed->appendSection( TQNumberSection( 0,0, TRUE, 0 ) );
-    d->ed->appendSection( TQNumberSection( 0,0, TRUE, 1 ) );
-    d->ed->appendSection( TQNumberSection( 0,0, TRUE, 2 ) );
+    d->ed->appendSection( TQNumberSection( 0,0, true, 0 ) );
+    d->ed->appendSection( TQNumberSection( 0,0, true, 1 ) );
+    d->ed->appendSection( TQNumberSection( 0,0, true, 2 ) );
     d->ed->setSeparator( localTimeSep() );
 
     d->h = 0;
@@ -1868,15 +1863,15 @@ void TQTimeEdit::init()
     d->display = Hours | Minutes | Seconds;
     if ( lAMPM ) {
 	d->display |= AMPM;
-	d->ed->appendSection( TQNumberSection( 0,0, FALSE, 3 ) );
+	d->ed->appendSection( TQNumberSection( 0,0, false, 3 ) );
     }
-    d->adv = FALSE;
-    d->overwrite = TRUE;
+    d->adv = false;
+    d->overwrite = true;
     d->timerId = 0;
-    d->typing = FALSE;
+    d->typing = false;
     d->min = TQTime( 0, 0, 0 );
     d->max = TQTime( 23, 59, 59 );
-    d->changed = FALSE;
+    d->changed = false;
 
     setSizePolicy( TQSizePolicy::Minimum, TQSizePolicy::Fixed );
 
@@ -1956,13 +1951,13 @@ void TQTimeEdit::setDisplay( uint display )
     d->ed->clearSections();
     d->display = display;
     if ( d->display & Hours )
-	d->ed->appendSection( TQNumberSection( 0,0, TRUE, 0 ) );
+	d->ed->appendSection( TQNumberSection( 0,0, true, 0 ) );
     if ( d->display & Minutes )
-	d->ed->appendSection( TQNumberSection( 0,0, TRUE, 1 ) );
+	d->ed->appendSection( TQNumberSection( 0,0, true, 1 ) );
     if ( d->display & Seconds )
-	d->ed->appendSection( TQNumberSection( 0,0, TRUE, 2 ) );
+	d->ed->appendSection( TQNumberSection( 0,0, true, 2 ) );
     if ( d->display & AMPM )
-	d->ed->appendSection( TQNumberSection( 0,0, FALSE, 3 ) );
+	d->ed->appendSection( TQNumberSection( 0,0, false, 3 ) );
 
     d->ed->setFocusSection( 0 );
     d->ed->update();
@@ -1995,8 +1990,8 @@ void TQTimeEdit::setTime( const TQTime& time )
 	d->s = time.second();
 	emit valueChanged( time );
     }
-    d->changed = FALSE;
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->changed = false;
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 TQTime TQTimeEdit::time() const
@@ -2011,9 +2006,9 @@ TQTime TQTimeEdit::time() const
     \brief whether the editor automatically advances to the next
     section
 
-    If autoAdvance is TRUE, the editor will automatically advance
+    If autoAdvance is true, the editor will automatically advance
     focus to the next time section if a user has completed a section.
-    The default is FALSE.
+    The default is false.
 */
 
 void TQTimeEdit::setAutoAdvance( bool advance )
@@ -2060,10 +2055,10 @@ TQString TQTimeEdit::separator() const
 bool TQTimeEdit::event( TQEvent *e )
 {
     if ( e->type() == TQEvent::FocusOut ) {
-	d->typing = FALSE;
+	d->typing = false;
 	if ( d->changed ) {
 	    emit valueChanged( time() );
-	    d->changed = FALSE;
+	    d->changed = false;
 	}
     } else if ( e->type() == TQEvent::LocaleChange ) {
 	readLocaleSettings();
@@ -2078,7 +2073,7 @@ bool TQTimeEdit::event( TQEvent *e )
 
 void TQTimeEdit::timerEvent( TQTimerEvent * )
 {
-    d->overwrite = TRUE;
+    d->overwrite = true;
 }
 
 
@@ -2092,7 +2087,7 @@ void TQTimeEdit::stepUp()
         return;
     }
     int sec = d->ed->mapSection( d->ed->focusSection() );
-    bool accepted = TRUE;
+    bool accepted = true;
     switch( sec ) {
     case 0:
         do {
@@ -2116,17 +2111,17 @@ void TQTimeEdit::stepUp()
 	    setHour( d->h-12 );
 	break;
     default:
-	accepted = FALSE;
+	accepted = false;
 #ifdef QT_CHECK_RANGE
 	tqWarning( "TQTimeEdit::stepUp: Focus section out of range!" );
 #endif
 	break;
     }
     if ( accepted ) {
-	d->changed = FALSE;
+	d->changed = false;
 	emit valueChanged( time() );
     }
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 
@@ -2141,7 +2136,7 @@ void TQTimeEdit::stepDown()
     }
 
     int sec = d->ed->mapSection( d->ed->focusSection() );
-    bool accepted = TRUE;
+    bool accepted = true;
     switch( sec ) {
     case 0:
         do {
@@ -2168,17 +2163,17 @@ void TQTimeEdit::stepDown()
 	    setHour( d->h+12 );
 	break;
     default:
-	accepted = FALSE;
+	accepted = false;
 #ifdef QT_CHECK_RANGE
 	tqWarning( "TQTimeEdit::stepDown: Focus section out of range!" );
 #endif
 	break;
     }
     if ( accepted ) {
-	d->changed = FALSE;
+	d->changed = false;
 	emit valueChanged( time() );
     }
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 
@@ -2211,15 +2206,15 @@ bool TQTimeEdit::setFocusSection( int sec )
 {
     if ( sec != d->ed->focusSection() ) {
 	killTimer( d->timerId );
-	d->overwrite = TRUE;
-	d->typing = FALSE;
+	d->overwrite = true;
+	d->typing = false;
 	TQString txt = sectionText( sec );
 	txt = txt.rightJustify( 2, TQDATETIMEEDIT_HIDDEN_CHAR );
 	int offset = sec*2+sec*separator().length() + txt.length();
 	d->ed->setSectionSelection( sec, offset - txt.length(), offset );
 	if ( d->changed ) {
 	    emit valueChanged( time() );
-	    d->changed = FALSE;
+	    d->changed = false;
 	}
     }
     return d->ed->setFocusSection( sec );
@@ -2320,20 +2315,16 @@ TQString TQTimeEdit::sectionText( int sec )
 
 
 /*! \internal
- Returns TRUE if \a h, \a m, and \a s are out of range.
+ Returns true if \a h, \a m, and \a s are out of range.
  */
 
 bool TQTimeEdit::outOfRange( int h, int m, int s ) const
 {
     if ( TQTime::isValid( h, m, s ) ) {
-	TQTime currentTime( h, m, s );
-	if ( currentTime > maxValue() ||
-	     currentTime < minValue() )
-	    return TRUE;
-	else
-	    return FALSE;
+        TQTime currentTime( h, m, s );
+        return currentTime < minValue() || currentTime > maxValue();
     }
-    return TRUE;
+    return true;
 }
 
 /*! \reimp
@@ -2346,9 +2337,9 @@ void TQTimeEdit::addNumber( int sec, int num )
 	return;
     sec = d->ed->mapSection( sec );
     killTimer( d->timerId );
-    bool overwrite = FALSE;
-    bool accepted = FALSE;
-    d->typing = TRUE;
+    bool overwrite = false;
+    bool accepted = false;
+    d->typing = true;
     TQString txt;
 
     switch( sec ) {
@@ -2362,7 +2353,7 @@ void TQTimeEdit::addNumber( int sec, int num )
 	    if ( d->display & AMPM && d->h > 11 )
 		num += 12;
 	    if ( !outOfRange( num, d->m, d->s ) ) {
-		accepted = TRUE;
+		accepted = true;
 		d->h = num;
 	    }
 	} else {
@@ -2374,19 +2365,19 @@ void TQTimeEdit::addNumber( int sec, int num )
 		    if ( d->h < 12 ) {
 			temp = 0;
 		    }
-		    accepted = TRUE;
+		    accepted = true;
 		} else if ( outOfRange( temp + 12, d->m, d->s ) ) {
 		    txt = TQString::number( d->h );
 		} else {
 		    if ( d->h > 11 ) {
 			temp += 12;
 		    }
-		    accepted = TRUE;
+		    accepted = true;
 		}
 	    } else if ( !(d->display & AMPM) && outOfRange( temp, d->m, d->s ) ) {
 		txt = TQString::number( d->h );
 	    } else {
-		accepted = TRUE;
+		accepted = true;
 	    }
 
 	    if ( accepted )
@@ -2394,7 +2385,7 @@ void TQTimeEdit::addNumber( int sec, int num )
 
 	    if ( d->adv && txt.length() == 2 ) {
 		setFocusSection( d->ed->focusSection()+1 );
-		overwrite = TRUE;
+		overwrite = true;
 	    }
 	}
 	break;
@@ -2403,7 +2394,7 @@ void TQTimeEdit::addNumber( int sec, int num )
 	txt = TQString::number( d->m );
 	if ( d->overwrite || txt.length() == 2 ) {
 	    if ( !outOfRange( d->h, num, d->s ) ) {
-		accepted = TRUE;
+		accepted = true;
 		d->m = num;
 	    }
 	} else {
@@ -2414,12 +2405,12 @@ void TQTimeEdit::addNumber( int sec, int num )
 	    if ( outOfRange( d->h, temp, d->s ) )
 		txt = TQString::number( d->m );
 	    else {
-		accepted = TRUE;
+		accepted = true;
 		d->m = temp;
 	    }
 	    if ( d->adv && txt.length() == 2 ) {
 		setFocusSection( d->ed->focusSection()+1 );
-		overwrite = TRUE;
+		overwrite = true;
 	    }
 	}
 	break;
@@ -2428,7 +2419,7 @@ void TQTimeEdit::addNumber( int sec, int num )
 	txt = TQString::number( d->s );
 	if ( d->overwrite || txt.length() == 2 ) {
 	    if ( !outOfRange( d->h, d->m, num ) ) {
-		accepted = TRUE;
+		accepted = true;
 		d->s = num;
 	    }
 	} else {
@@ -2439,12 +2430,12 @@ void TQTimeEdit::addNumber( int sec, int num )
 	    if ( outOfRange( d->h, d->m, temp ) )
 		txt = TQString::number( d->s );
 	    else {
-		accepted = TRUE;
+		accepted = true;
 		d->s = temp;
 	    }
 	    if ( d->adv && txt.length() == 2 ) {
 		setFocusSection( d->ed->focusSection()+1 );
-		overwrite = TRUE;
+		overwrite = true;
 	    }
 	}
 	break;
@@ -2460,7 +2451,7 @@ void TQTimeEdit::addNumber( int sec, int num )
 	emit valueChanged( time() );
     d->overwrite = overwrite;
     d->timerId = startTimer( tqApp->doubleClickInterval()*4 );
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 
@@ -2500,7 +2491,7 @@ void TQTimeEdit::removeFirstNumber( int sec )
 	d->s = txt.toInt();
 	break;
     }
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 /*! \reimp
@@ -2535,7 +2526,7 @@ void TQTimeEdit::removeLastNumber( int sec )
 	d->s = txt.toInt();
 	break;
     }
-    d->ed->repaint( d->ed->rect(), FALSE );
+    d->ed->repaint( d->ed->rect(), false );
 }
 
 /*! \reimp
@@ -2727,7 +2718,7 @@ void TQDateTimeEdit::init()
     d = new TQDateTimeEditPrivate();
     de = new TQDateEdit( this, "qt_datetime_dateedit" );
     te = new TQTimeEdit( this, "qt_datetime_timeedit" );
-    d->adv = FALSE;
+    d->adv = false;
     connect( de, TQ_SIGNAL( valueChanged(const TQDate&) ),
 	     this, TQ_SLOT( newValue(const TQDate&) ) );
     connect( te, TQ_SIGNAL( valueChanged(const TQTime&) ),
@@ -2802,7 +2793,7 @@ void TQDateTimeEdit::newValue( const TQTime& )
 
 /*!
     Sets the auto advance property of the editor to \a advance. If set
-    to TRUE, the editor will automatically advance focus to the next
+    to true, the editor will automatically advance focus to the next
     date or time section if the user has completed a section.
 */
 
@@ -2813,7 +2804,7 @@ void TQDateTimeEdit::setAutoAdvance( bool advance )
 }
 
 /*!
-    Returns TRUE if auto-advance is enabled, otherwise returns FALSE.
+    Returns true if auto-advance is enabled, otherwise returns false.
 
     \sa setAutoAdvance()
 */

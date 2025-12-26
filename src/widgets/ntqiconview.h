@@ -180,8 +180,8 @@ public:
     int height() const;
     TQSize size() const;
     TQPoint pos() const;
-    TQRect textRect( bool relative = TRUE ) const;
-    TQRect pixmapRect( bool relative = TRUE ) const;
+    TQRect textRect( bool relative = true ) const;
+    TQRect pixmapRect( bool relative = true ) const;
     bool contains( const TQPoint& pnt ) const;
     bool intersects( const TQRect& r ) const;
 
@@ -198,8 +198,8 @@ public:
 #ifndef TQT_NO_PICTURE
     virtual void setPicture( const TQPicture &icon );
 #endif
-    virtual void setText( const TQString &text, bool recalc, bool redraw = TRUE );
-    virtual void setPixmap( const TQPixmap &icon, bool recalc, bool redraw = TRUE );
+    virtual void setText( const TQString &text, bool recalc, bool redraw = true );
+    virtual void setPixmap( const TQPixmap &icon, bool recalc, bool redraw = true );
     virtual void setKey( const TQString &k );
 
     virtual int rtti() const;
@@ -322,7 +322,7 @@ public:
     TQIconViewItem *lastItem() const;
     TQIconViewItem *currentItem() const;
     virtual void setCurrentItem( TQIconViewItem *item );
-    virtual void setSelected( TQIconViewItem *item, bool s, bool cb = FALSE );
+    virtual void setSelected( TQIconViewItem *item, bool s, bool cb = false );
 
     uint count() const;
 
@@ -370,7 +370,7 @@ public:
     virtual void setShowToolTips( bool b );
     bool showToolTips() const;
 
-    void setSorting( bool sort, bool ascending = TRUE );
+    void setSorting( bool sort, bool ascending = true );
     bool sorting() const;
     bool sortDirection() const;
 
@@ -384,7 +384,7 @@ public:
     TQSize minimumSizeHint() const;
     TQSize sizeHint() const;
 
-    virtual void sort( bool ascending = TRUE );
+    virtual void sort( bool ascending = true );
 
     virtual void setFont( const TQFont & );
     virtual void setPalette( const TQPalette & );
@@ -392,8 +392,8 @@ public:
     bool isRenaming() const;
 
 public slots:
-    virtual void arrangeItemsInGrid( const TQSize &grid, bool update = TRUE );
-    virtual void arrangeItemsInGrid( bool update = TRUE );
+    virtual void arrangeItemsInGrid( const TQSize &grid, bool update = true );
+    virtual void arrangeItemsInGrid( bool update = true );
     virtual void setContentsPos( int x, int y );
     virtual void updateContents();
 
@@ -478,7 +478,7 @@ private:
     void drawContents( TQPainter* );
     TQIconViewItem* findItemByName( TQIconViewItem *start );
     void handleItemChange( TQIconViewItem *old, bool shift,
-			   bool control, bool homeend = FALSE);
+			   bool control, bool homeend = false);
 
     int calcGridNum( int w, int x ) const;
     TQIconViewItem *rowBegin( TQIconViewItem *item ) const;

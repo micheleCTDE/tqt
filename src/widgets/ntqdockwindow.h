@@ -184,7 +184,7 @@ private:
     void endRectDraw( bool drawRect );
     void updatePosition( const TQPoint &globalPos  );
     TQWidget *areaAt( const TQPoint &gp );
-    void removeFromDock( bool fixNewLines = TRUE );
+    void removeFromDock( bool fixNewLines = true );
     void swapRect( TQRect &r, TQt::Orientation o, const TQPoint &offset, TQDockArea *area );
     void init();
 

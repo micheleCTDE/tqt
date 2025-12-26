@@ -78,7 +78,7 @@ public:
     virtual void setPalette( const TQPalette & );
     virtual TQSize sizeHint() const;
     virtual void setSizePolicy( TQSizePolicy sp );
-    void setSizePolicy( TQSizePolicy::SizeType hor, TQSizePolicy::SizeType ver, bool hfw = FALSE );
+    void setSizePolicy( TQSizePolicy::SizeType hor, TQSizePolicy::SizeType ver, bool hfw = false );
 
     int	 minValue() const;
     int	 maxValue() const;

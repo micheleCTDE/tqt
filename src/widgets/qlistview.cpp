@@ -157,7 +157,7 @@ struct TQListViewPrivate
 
     class ItemColumnInfo {
     public:
-	ItemColumnInfo(): pm( 0 ), next( 0 ), truncated( FALSE ), dirty( FALSE ), allow_rename( FALSE ), width( 0 ) {}
+	ItemColumnInfo(): pm( 0 ), next( 0 ), truncated( false ), dirty( false ), allow_rename( false ), width( 0 ) {}
 	~ItemColumnInfo() { delete pm; delete next; }
 	TQString text, tmpText;
 	TQPixmap * pm;
@@ -170,7 +170,7 @@ struct TQListViewPrivate
 
     class ViewColumnInfo {
     public:
-	ViewColumnInfo(): align(TQt::AlignAuto), sortable(TRUE), next( 0 ) {}
+	ViewColumnInfo(): align(TQt::AlignAuto), sortable(true), next( 0 ) {}
 	~ViewColumnInfo() { delete next; }
 	int align;
 	bool sortable;
@@ -233,9 +233,9 @@ struct TQListViewPrivate
     bool allColumnsShowFocus	:1;
     bool select			:1;
 
-    // TRUE if the widget should take notice of mouseReleaseEvent
+    // true if the widget should take notice of mouseReleaseEvent
     bool buttonDown		:1;
-    // TRUE if the widget should ignore a double-click
+    // true if the widget should ignore a double-click
     bool ignoreDoubleClick	:1;
 
     bool clearing		:1;
@@ -472,8 +472,8 @@ static TQString qEllipsisText( const TQString &org, const TQFontMetrics &fm, int
 	    Space when the item is the current item.
     \endtable
 
-    Some subclasses call setExpandable(TRUE) even when they have no
-    children, and populate themselves when setup() or setOpen(TRUE) is
+    Some subclasses call setExpandable(true) even when they have no
+    children, and populate themselves when setup() or setOpen(true) is
     called. The \c dirview/dirview.cpp example program uses this
     technique to start up quickly: The files and subdirectories in a
     directory aren't inserted into the tree until they're actually
@@ -737,7 +737,7 @@ void TQListViewItem::init()
 {
     ownHeight = 0;
     maybeTotalHeight = -1;
-    open = FALSE;
+    open = false;
 
     nChildren = 0;
     parentItem = 0;
@@ -748,21 +748,21 @@ void TQListViewItem::init()
     selected = 0;
 
     lsc = Unsorted;
-    lso = TRUE; // unsorted in ascending order :)
-    configured = FALSE;
-    expandable = FALSE;
-    selectable = TRUE;
-    is_root = FALSE;
-    allow_drag = FALSE;
-    allow_drop = FALSE;
-    visible = TRUE;
+    lso = true; // unsorted in ascending order :)
+    configured = false;
+    expandable = false;
+    selectable = true;
+    is_root = false;
+    allow_drag = false;
+    allow_drop = false;
+    visible = true;
     renameBox = 0;
-    enabled = TRUE;
-    mlenabled = FALSE;
+    enabled = true;
+    mlenabled = false;
 }
 
 /*!
-    If \a b is TRUE, the item is made visible; otherwise it is hidden.
+    If \a b is true, the item is made visible; otherwise it is hidden.
 
     If the item is not visible, itemAbove() and itemBelow() will never
     return this item, although you still can reach it by using e.g.
@@ -779,7 +779,7 @@ void TQListViewItem::setVisible( bool b )
     if ( b && parent() && !parent()->isVisible() )
 	return;
     visible = b;
-    configured = FALSE;
+    configured = false;
     setHeight( 0 );
     invalidateHeight();
     if ( parent() )
@@ -793,7 +793,7 @@ void TQListViewItem::setVisible( bool b )
 }
 
 /*!
-    Returns TRUE if the item is visible; otherwise returns FALSE.
+    Returns true if the item is visible; otherwise returns false.
 
     \sa setVisible()
 */
@@ -804,7 +804,7 @@ bool TQListViewItem::isVisible() const
 }
 
 /*!
-    If \a b is TRUE, this item can be in-place renamed in the column
+    If \a b is true, this item can be in-place renamed in the column
     \a col by the user; otherwise it cannot be renamed in-place.
 */
 
@@ -827,15 +827,15 @@ void TQListViewItem::setRenameEnabled( int col, bool b )
 }
 
 /*!
-    Returns TRUE if this item can be in-place renamed in column \a
-    col; otherwise returns FALSE.
+    Returns true if this item can be in-place renamed in column \a
+    col; otherwise returns false.
 */
 
 bool TQListViewItem::renameEnabled( int col ) const
 {
     TQListViewPrivate::ItemColumnInfo * l = (TQListViewPrivate::ItemColumnInfo*)columns;
     if ( !l )
-	return FALSE;
+	return false;
 
     while( col && l ) {
 	l = l->next;
@@ -843,12 +843,12 @@ bool TQListViewItem::renameEnabled( int col ) const
     }
 
     if ( !l )
-	return FALSE;
+	return false;
     return (bool)l->allow_rename;
 }
 
 /*!
-    If \a b is TRUE the item is enabled; otherwise it is disabled.
+    If \a b is true the item is enabled; otherwise it is disabled.
     Disabled items are drawn differently (e.g. grayed-out) and are not
     accessible by the user.
 */
@@ -859,7 +859,7 @@ void TQListViewItem::setEnabled( bool b )
 	return;
     enabled = b;
     if ( !enabled )
-	selected = FALSE;
+	selected = false;
     TQListView *lv = listView();
     if ( lv ) {
 	lv->triggerUpdate();
@@ -870,7 +870,7 @@ void TQListViewItem::setEnabled( bool b )
 }
 
 /*!
-    Returns TRUE if this item is enabled; otherwise returns FALSE.
+    Returns true if this item is enabled; otherwise returns false.
 
     \sa setEnabled()
 */
@@ -1048,7 +1048,7 @@ TQListViewItem::~TQListViewItem()
 
 
 /*!
-    If \a b is TRUE each of the item's columns may contain multiple
+    If \a b is true each of the item's columns may contain multiple
     lines of text; otherwise each of them may only contain a single
     line.
 */
@@ -1059,8 +1059,8 @@ void TQListViewItem::setMultiLinesEnabled( bool b )
 }
 
 /*!
-    Returns TRUE if the item can display multiple lines of text in its
-    columns; otherwise returns FALSE.
+    Returns true if the item can display multiple lines of text in its
+    columns; otherwise returns false.
 */
 
 bool TQListViewItem::multiLinesEnabled() const
@@ -1069,7 +1069,7 @@ bool TQListViewItem::multiLinesEnabled() const
 }
 
 /*!
-    If \a allow is TRUE, the list view starts a drag (see
+    If \a allow is true, the list view starts a drag (see
     TQListView::dragObject()) when the user presses and moves the mouse
     on this item.
 */
@@ -1081,7 +1081,7 @@ void TQListViewItem::setDragEnabled( bool allow )
 }
 
 /*!
-    If \a allow is TRUE, the list view accepts drops onto the item;
+    If \a allow is true, the list view accepts drops onto the item;
     otherwise drops are not allowed.
 */
 
@@ -1091,7 +1091,7 @@ void TQListViewItem::setDropEnabled( bool allow )
 }
 
 /*!
-    Returns TRUE if this item can be dragged; otherwise returns FALSE.
+    Returns true if this item can be dragged; otherwise returns false.
 
     \sa setDragEnabled()
 */
@@ -1102,7 +1102,7 @@ bool TQListViewItem::dragEnabled() const
 }
 
 /*!
-    Returns TRUE if this item accepts drops; otherwise returns FALSE.
+    Returns true if this item accepts drops; otherwise returns false.
 
     \sa setDropEnabled(), acceptDrop()
 */
@@ -1113,16 +1113,16 @@ bool TQListViewItem::dropEnabled() const
 }
 
 /*!
-    Returns TRUE if the item can accept drops of type TQMimeSource \a
-    mime; otherwise returns FALSE.
+    Returns true if the item can accept drops of type TQMimeSource \a
+    mime; otherwise returns false.
 
-    The default implementation does nothing and returns FALSE. A
+    The default implementation does nothing and returns false. A
     subclass must reimplement this to accept drops.
 */
 
 bool TQListViewItem::acceptDrop( const TQMimeSource * ) const
 {
-    return FALSE;
+    return false;
 }
 
 #ifndef TQT_NO_DRAGANDDROP
@@ -1197,7 +1197,7 @@ void TQListViewItem::insertItem( TQListViewItem * newChild )
     newChild->parentItem = this;
     lsc = Unsorted;
     newChild->ownHeight = 0;
-    newChild->configured = FALSE;
+    newChild->configured = false;
 
     if ( lv && !lv->d->focusItem ) {
 	lv->d->focusItem = lv->firstChild();
@@ -1254,7 +1254,7 @@ void TQListViewItem::takeItem( TQListViewItem * item )
 	else
 	    lv->currentItem()->okRename( lv->currentItem()->renameCol );
     }
-    bool emit_changed = FALSE;
+    bool emit_changed = false;
     if ( lv && !lv->d->clearing ) {
 	if ( lv->d->oldFocusItem == this )
 	    lv->d->oldFocusItem = 0;
@@ -1292,8 +1292,8 @@ void TQListViewItem::takeItem( TQListViewItem * item )
 		c = c->parentItem;
 	    if ( c == item ) {
 		if ( lv->selectedItem() ) {
-		    // for Single, setSelected( FALSE ) when selectedItem() is taken
-		    lv->selectedItem()->setSelected( FALSE );
+		    // for Single, setSelected( false ) when selectedItem() is taken
+		    lv->selectedItem()->setSelected( false );
 		    // we don't emit selectionChanged( 0 )
 		    emit lv->selectionChanged();
 		}
@@ -1303,7 +1303,7 @@ void TQListViewItem::takeItem( TQListViewItem * item )
 		    lv->d->focusItem = item->itemAbove();
 		else
 		    lv->d->focusItem = 0;
-		emit_changed = TRUE;
+		emit_changed = true;
 	    }
 	}
 
@@ -1346,7 +1346,7 @@ void TQListViewItem::takeItem( TQListViewItem * item )
     item->siblingItem = 0;
     item->ownHeight = 0;
     item->maybeTotalHeight = -1;
-    item->configured = FALSE;
+    item->configured = false;
 
     if ( emit_changed ) {
 	emit lv->currentChanged( lv->d->focusItem );
@@ -1409,8 +1409,8 @@ int TQListViewItem::compare( TQListViewItem *i, int col, bool ascending ) const
 
 /*!
     Sorts this item's children using column \a column. This is done in
-    ascending order if \a ascending is TRUE and in descending order if
-    \a ascending is FALSE.
+    ascending order if \a ascending is true and in descending order if
+    \a ascending is false.
 
     Asks some of the children to sort their children. (TQListView and
     TQListViewItem ensure that all on-screen objects are properly
@@ -1522,9 +1522,9 @@ void TQListViewItem::invalidateHeight()
 /*!
     Opens or closes an item, i.e. shows or hides an item's children.
 
-    If \a o is TRUE all child items are shown initially. The user can
+    If \a o is true all child items are shown initially. The user can
     hide them by clicking the <b>-</b> icon to the left of the item.
-    If \a o is FALSE, the children of this item are initially hidden.
+    If \a o is false, the children of this item are initially hidden.
     The user can show them by clicking the <b>+</b> icon to the left
     of the item.
 
@@ -1563,11 +1563,11 @@ void TQListViewItem::setOpen( bool o )
 		// first invisible child is unconfigured
 		TQListViewItem * c = l->childItem;
 		while( c ) {
-		    c->configured = FALSE;
+		    c->configured = false;
 		    c = c->siblingItem;
 		}
 	    }
-	    l->configured = TRUE;
+	    l->configured = true;
 	    l->setup();
 	    l = (l == this) ? 0 : l->siblingItem;
 	    if ( !l && !s.isEmpty() )
@@ -1664,8 +1664,8 @@ void TQListViewItem::activate()
     behavior is undefined.
 
     If activate() was caused by a mouse press, the function sets \a
-    pos to where the user clicked and returns TRUE; otherwise it
-    returns FALSE and does not change \a pos.
+    pos to where the user clicked and returns true; otherwise it
+    returns false and does not change \a pos.
 
     \a pos is relative to the top-left corner of this item.
 
@@ -1686,16 +1686,16 @@ bool TQListViewItem::activatedPos( TQPoint &pos )
 /*!
     \fn bool TQListViewItem::isSelectable() const
 
-    Returns TRUE if the item is selectable (as it is by default);
-    otherwise returns FALSE
+    Returns true if the item is selectable (as it is by default);
+    otherwise returns false
 
     \sa setSelectable()
 */
 
 
 /*!
-    Sets this item to be selectable if \a enable is TRUE (the
-    default) or not to be selectable if \a enable is FALSE.
+    Sets this item to be selectable if \a enable is true (the
+    default) or not to be selectable if \a enable is false.
 
     The user is not able to select a non-selectable item using either
     the keyboard or the mouse. This also applies for the application
@@ -1713,24 +1713,24 @@ void TQListViewItem::setSelectable( bool enable )
 /*!
     \fn bool TQListViewItem::isExpandable() const
 
-    Returns TRUE if this item is expandable even when it has no
-    children; otherwise returns FALSE.
+    Returns true if this item is expandable even when it has no
+    children; otherwise returns false.
 */
 
 /*!
     Sets this item to be expandable even if it has no children if \a
-    enable is TRUE, and to be expandable only if it has children if \a
-    enable is FALSE (the default).
+    enable is true, and to be expandable only if it has children if \a
+    enable is false (the default).
 
     The dirview example uses this in the canonical fashion. It checks
     whether the directory is empty in setup() and calls
-    setExpandable(TRUE) if not; in setOpen() it reads the contents of
+    setExpandable(true) if not; in setOpen() it reads the contents of
     the directory and inserts items accordingly. This strategy means
     that dirview can display the entire file system without reading
     very much at startup.
 
     Note that root items are not expandable by the user unless
-    TQListView::setRootIsDecorated() is set to TRUE.
+    TQListView::setRootIsDecorated() is set to true.
 
     \sa setSelectable()
 */
@@ -1768,14 +1768,14 @@ void TQListViewItem::enforceSortOrder() const
 /*!
     \fn bool TQListViewItem::isSelected() const
 
-    Returns TRUE if this item is selected; otherwise returns FALSE.
+    Returns true if this item is selected; otherwise returns false.
 
     \sa setSelected() TQListView::setSelected() TQListView::selectionChanged()
 */
 
 
 /*!
-    If \a s is TRUE this item is selected; otherwise it is deselected.
+    If \a s is true this item is selected; otherwise it is deselected.
 
     This function does not maintain any invariants or repaint anything
     -- TQListView::setSelected() does that.
@@ -1789,10 +1789,7 @@ void TQListViewItem::setSelected( bool s )
 
     TQListView *lv = listView();
     if ( lv && lv->selectionMode() != TQListView::NoSelection) {
-	if ( s && isSelectable() )
-	    selected = TRUE;
-	else
-	    selected = FALSE;
+	selected = s && isSelectable();
 
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 	if ( old != (bool)selected ) {
@@ -1827,7 +1824,7 @@ int TQListViewItem::totalHeight() const
 	return maybeTotalHeight;
     TQListViewItem * that = (TQListViewItem *)this;
     if ( !that->configured ) {
-	that->configured = TRUE;
+	that->configured = true;
 	that->setup(); // ### virtual non-const function called in const
     }
     that->maybeTotalHeight = that->ownHeight;
@@ -1903,7 +1900,7 @@ void TQListViewItem::setText( int column, const TQString &text )
 	    newLc = text.contains( TQChar( '\n' ) ) + 1;
     }
 
-    l->dirty = TRUE;
+    l->dirty = true;
     l->text = text;
     if ( column == (int)lsc )
 	lsc = Unsorted;
@@ -1915,7 +1912,7 @@ void TQListViewItem::setText( int column, const TQString &text )
 
     TQListView * lv = listView();
     if ( lv ) {
-	lv->d->useDoubleBuffer = TRUE;
+	lv->d->useDoubleBuffer = true;
 	lv->triggerUpdate();
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 	if ( lv->isVisible() )
@@ -1986,7 +1983,7 @@ void TQListViewItem::setPixmap( int column, const TQPixmap & pm )
     }
     TQListView *lv = listView();
     if ( lv ) {
-	lv->d->useDoubleBuffer = TRUE;
+	lv->d->useDoubleBuffer = true;
 	lv->triggerUpdate();
     }
 }
@@ -2078,23 +2075,23 @@ void TQListViewItem::paintCell( TQPainter * p, const TQColorGroup & cg,
 	// if the column width changed and this item was not painted since this change
 	if ( ci && ( ci->width != width || ci->text != t || ci->dirty ) ) {
 	    ci->text = t;
-	    ci->dirty = FALSE;
+	    ci->dirty = false;
 	    ci->width = width;
-	    ci->truncated = FALSE;
+	    ci->truncated = false;
 	    // if we have to do the ellipsis thingy calc the truncated text
 	    int pw = lv->itemMargin()*2 - lv->d->minLeftBearing - lv->d->minRightBearing;
 	    pw += pixmap( column ) ? pixmap( column )->width() + lv->itemMargin() : 0;
 	    if ( !mlenabled && fm.width( t ) + pw > width ) {
 		// take care of arabic shaping in width calculation (lars)
-		ci->truncated = TRUE;
+		ci->truncated = true;
 		ci->tmpText = qEllipsisText( t, fm, width - pw, align );
 	    } else if ( mlenabled && fm.width( t ) + pw > width ) {
 #ifndef TQT_NO_STRINGLIST
-		TQStringList list = TQStringList::split( TQChar('\n'), t, TRUE );
+		TQStringList list = TQStringList::split( TQChar('\n'), t, true );
 		for ( TQStringList::Iterator it = list.begin(); it != list.end(); ++it ) {
 		    TQString z = *it;
 		    if ( fm.width( z ) + pw > width ) {
-			ci->truncated = TRUE;
+			ci->truncated = true;
 			*it = qEllipsisText( z, fm, width - pw, align );
 		    }
 		}
@@ -2146,7 +2143,7 @@ void TQListViewItem::paintCell( TQPainter * p, const TQColorGroup & cg,
 #if 0
     bool reverse = TQApplication::reverseLayout();
 #else
-    bool reverse = FALSE;
+    bool reverse = false;
 #endif
     int iconWidth = 0;
 
@@ -2299,7 +2296,7 @@ TQListViewPrivate::Root::Root( TQListView * parent )
 {
     lv = parent;
     setHeight( 0 );
-    setOpen( TRUE );
+    setOpen( true );
 }
 
 
@@ -2339,7 +2336,7 @@ void TQListViewItem::ignoreDoubleClick()
 {
     TQListView *lv = listView();
     if ( lv )
-	lv->d->ignoreDoubleClick = TRUE;
+	lv->d->ignoreDoubleClick = true;
 }
 
 
@@ -2471,7 +2468,7 @@ void TQListViewItem::ignoreDoubleClick()
 	    just using column 0.
     \row \i \l setRootIsDecorated()
 	 \i Sets whether root items should show open/close decoration to their left.
-	    The default is FALSE.
+	    The default is false.
     \row \i \l setTreeStepSize()
 	 \i Sets how many pixels an item's children are indented
 	    relative to their parent. The default is 20. This is
@@ -2657,42 +2654,42 @@ void TQListView::init()
     d->margin = 1;
     d->selectionMode = TQListView::Single;
     d->sortcolumn = 0;
-    d->ascending = TRUE;
-    d->allColumnsShowFocus = FALSE;
+    d->ascending = true;
+    d->allColumnsShowFocus = false;
     d->fontMetricsHeight = fontMetrics().height();
-    d->h->setTracking(TRUE);
-    d->buttonDown = FALSE;
-    d->ignoreDoubleClick = FALSE;
-    d->column.setAutoDelete( TRUE );
+    d->h->setTracking(true);
+    d->buttonDown = false;
+    d->ignoreDoubleClick = false;
+    d->column.setAutoDelete( true );
     d->iterators = 0;
     d->scrollTimer = 0;
-    d->sortIndicator = FALSE;
-    d->clearing = FALSE;
+    d->sortIndicator = false;
+    d->clearing = false;
     d->minLeftBearing = fontMetrics().minLeftBearing();
     d->minRightBearing = fontMetrics().minRightBearing();
     d->ellipsisWidth = fontMetrics().width( "..." ) * 2;
     d->highlighted = 0;
     d->pressedItem = 0;
     d->selectAnchor = 0;
-    d->select = TRUE;
-    d->useDoubleBuffer = FALSE;
+    d->select = true;
+    d->useDoubleBuffer = false;
     d->startDragItem = 0;
-    d->toolTips = TRUE;
+    d->toolTips = true;
 #ifndef TQT_NO_TOOLTIP
     d->toolTip = new TQListViewToolTip( viewport(), this );
 #endif
-    d->updateHeader = FALSE;
-    d->fullRepaintOnComlumnChange = FALSE;
+    d->updateHeader = false;
+    d->fullRepaintOnComlumnChange = false;
     d->resizeMode = NoColumn;
     d->defRenameAction = Reject;
-    d->pressedEmptyArea = FALSE;
-    d->startEdit = TRUE;
-    d->ignoreEditAfterFocus = FALSE;
-    d->inMenuMode = FALSE;
-    d->pressedSelected = FALSE;
+    d->pressedEmptyArea = false;
+    d->startEdit = true;
+    d->ignoreEditAfterFocus = false;
+    d->inMenuMode = false;
+    d->pressedSelected = false;
 
-    setMouseTracking( TRUE );
-    viewport()->setMouseTracking( TRUE );
+    setMouseTracking( true );
+    viewport()->setMouseTracking( true );
 
     connect( d->timer, TQ_SIGNAL(timeout()),
 	     this, TQ_SLOT(updateContents()) );
@@ -2720,9 +2717,9 @@ void TQListView::init()
 
     // will access d->r
     TQListViewPrivate::Root * r = new TQListViewPrivate::Root( this );
-    r->is_root = TRUE;
+    r->is_root = true;
     d->r = r;
-    d->r->setSelectable( FALSE );
+    d->r->setSelectable( false );
 
     viewport()->setFocusProxy( this );
     viewport()->setFocusPolicy( WheelFocus );
@@ -2734,11 +2731,11 @@ void TQListView::init()
     \property TQListView::showSortIndicator
     \brief whether the list view header should display a sort indicator.
 
-    If this property is TRUE, an arrow is drawn in the header of the
+    If this property is true, an arrow is drawn in the header of the
     list view to indicate the sort order of the list view contents.
     The arrow will be drawn in the correct column and will point up or
     down, depending on the current sort direction. The default is
-    FALSE (don't show an indicator).
+    false (don't show an indicator).
 
     \sa TQHeader::setSortIndicator()
 */
@@ -2764,7 +2761,7 @@ bool TQListView::showSortIndicator() const
     \property TQListView::showToolTips
     \brief whether this list view should show tooltips for truncated column texts
 
-    The default is TRUE.
+    The default is true.
 */
 
 void TQListView::setShowToolTips( bool b )
@@ -2797,11 +2794,11 @@ void TQListView::setResizeMode( ResizeMode m )
 {
     d->resizeMode = m;
     if ( m == NoColumn )
-	header()->setStretchEnabled( FALSE );
+	header()->setStretchEnabled( false );
     else if ( m == AllColumns )
-	header()->setStretchEnabled( TRUE );
+	header()->setStretchEnabled( true );
     else
-	header()->setStretchEnabled( TRUE, header()->count() - 1 );
+	header()->setStretchEnabled( true, header()->count() - 1 );
 }
 
 TQListView::ResizeMode TQListView::resizeMode() const
@@ -2880,7 +2877,7 @@ void TQListView::drawContentsOffset( TQPainter * p, int ox, int oy,
 	}
 	if ( d->dirtyItems->count() ) {
 	    // there are still items left that need repainting
-	    d->dirtyItemTimer->start( 0, TRUE );
+	    d->dirtyItemTimer->start( 0, true );
 	} else {
 	    // we're painting all items that need to be painted
 	    delete d->dirtyItems;
@@ -3118,7 +3115,7 @@ void TQListView::buildDrawableList() const
     TQPtrList<TQListViewPrivate::DrawableItem> * dl;
 
     dl = new TQPtrList<TQListViewPrivate::DrawableItem>;
-    dl->setAutoDelete( TRUE );
+    dl->setAutoDelete( true );
     if ( d->drawables )
 	delete ((TQListView *)this)->d->drawables;
     ((TQListView *)this)->d->drawables = dl;
@@ -3196,7 +3193,7 @@ void TQListView::setTreeStepSize( int size )
 {
     if ( size != d->levelWidth ) {
 	d->levelWidth = size;
-	viewport()->repaint( FALSE );
+	viewport()->repaint( false );
     }
 }
 
@@ -3226,12 +3223,12 @@ void TQListView::insertItem( TQListViewItem * i )
 void TQListView::clear()
 {
     bool wasUpdatesEnabled = viewport()->isUpdatesEnabled();
-    viewport()->setUpdatesEnabled( FALSE );
+    viewport()->setUpdatesEnabled( false );
     setContentsPos( 0, 0 );
     viewport()->setUpdatesEnabled( wasUpdatesEnabled );
     bool block = signalsBlocked();
-    blockSignals( TRUE );
-    d->clearing = TRUE;
+    blockSignals( true );
+    d->clearing = true;
     clearSelection();
     if ( d->iterators ) {
 	TQListViewItemIterator *i = d->iterators->first();
@@ -3254,7 +3251,7 @@ void TQListView::clear()
     d->startDragItem = 0;
 
     // if it's down its downness makes no sense, so undown it
-    d->buttonDown = FALSE;
+    d->buttonDown = false;
 
     TQListViewItem *c = (TQListViewItem *)d->r->firstChild();
     TQListViewItem *n;
@@ -3267,12 +3264,12 @@ void TQListView::clear()
     delete d->r;
     d->r = 0;
     TQListViewPrivate::Root * r = new TQListViewPrivate::Root( this );
-    r->is_root = TRUE;
+    r->is_root = true;
     d->r = r;
-    d->r->setSelectable( FALSE );
+    d->r->setSelectable( false );
     blockSignals( block );
     triggerUpdate();
-    d->clearing = FALSE;
+    d->clearing = false;
 }
 
 /*!
@@ -3410,7 +3407,7 @@ void TQListView::removeColumn( int index )
 
     d->h->removeLabel( index );
     if (d->resizeMode == LastColumn)
-	d->h->setStretchEnabled( TRUE, d->h->count() - 1 );
+	d->h->setStretchEnabled( true, d->h->count() - 1 );
 
     updateGeometries();
     if ( d->column.count() == 0 )
@@ -3619,10 +3616,10 @@ void TQListView::updateContents()
 {
     if ( d->updateHeader )
 	header()->adjustHeaderSize();
-    d->updateHeader = FALSE;
+    d->updateHeader = false;
     if ( !isVisible() ) {
 	// Not in response to a setText/setPixmap any more.
-	d->useDoubleBuffer = FALSE;
+	d->useDoubleBuffer = false;
 
 	return;
     }
@@ -3630,11 +3627,11 @@ void TQListView::updateContents()
 	delete d->drawables;
 	d->drawables = 0;
     }
-    viewport()->setUpdatesEnabled( FALSE );
+    viewport()->setUpdatesEnabled( false );
     updateGeometries();
-    viewport()->setUpdatesEnabled( TRUE );
-    viewport()->repaint( FALSE );
-    d->useDoubleBuffer = FALSE;
+    viewport()->setUpdatesEnabled( true );
+    viewport()->repaint( false );
+    d->useDoubleBuffer = false;
 }
 
 
@@ -3670,17 +3667,17 @@ void TQListView::updateGeometries()
 void TQListView::handleSizeChange( int section, int os, int ns )
 {
     bool upe = viewport()->isUpdatesEnabled();
-    viewport()->setUpdatesEnabled( FALSE );
+    viewport()->setUpdatesEnabled( false );
     int sx = horizontalScrollBar()->value();
     bool sv = horizontalScrollBar()->isVisible();
     updateGeometries();
     bool fullRepaint = d->fullRepaintOnComlumnChange || sx != horizontalScrollBar()->value()
 		       || sv != horizontalScrollBar()->isVisible();
-    d->fullRepaintOnComlumnChange = FALSE;
+    d->fullRepaintOnComlumnChange = false;
     viewport()->setUpdatesEnabled( upe );
 
     if ( fullRepaint ) {
-	viewport()->repaint( FALSE );
+	viewport()->repaint( false );
 	return;
     }
 
@@ -3692,7 +3689,7 @@ void TQListView::handleSizeChange( int section, int os, int ns )
     if ( left < visibleWidth() )
 	viewport()->scroll( dx, 0, TQRect( left, 0, visibleWidth() - left, visibleHeight() ) );
     viewport()->repaint( left - 4 - d->ellipsisWidth, 0, 4 + d->ellipsisWidth,
-			 visibleHeight(), FALSE ); // border between the items and ellipses width
+			 visibleHeight(), false ); // border between the items and ellipses width
 
     // map auto to left for now. Need to fix this once we support
     // reverse layout on the listview.
@@ -3742,7 +3739,7 @@ void TQListView::updateDirtyItems()
     if ( !ir.isEmpty() )  {		      // rectangle to be repainted
 	if ( ir.x() < 0 )
 	    ir.moveBy( -ir.x(), 0 );
-	viewport()->repaint( ir, FALSE );
+	viewport()->repaint( ir, false );
     }
 }
 
@@ -3762,7 +3759,7 @@ void TQListView::makeVisible()
 void TQListView::resizeEvent( TQResizeEvent *e )
 {
     TQScrollView::resizeEvent( e );
-    d->fullRepaintOnComlumnChange = TRUE;
+    d->fullRepaintOnComlumnChange = true;
     d->h->resize( visibleWidth(), d->h->height() );
 }
 
@@ -3801,12 +3798,12 @@ void TQListView::triggerUpdate()
 {
     if ( !isVisible() || !isUpdatesEnabled() ) {
 	// Not in response to a setText/setPixmap any more.
-	d->useDoubleBuffer = FALSE;
+	d->useDoubleBuffer = false;
 
 	return; // it will update when shown, or something.
     }
 
-    d->timer->start( 0, TRUE );
+    d->timer->start( 0, true );
 }
 
 
@@ -3828,12 +3825,12 @@ bool TQListView::eventFilter( TQObject * o, TQEvent * e )
 	switch( me2.type() ) {
 	case TQEvent::MouseButtonDblClick:
 	    if ( me2.button() == RightButton )
-		return TRUE;
+		return true;
 	    break;
 	case TQEvent::MouseMove:
 	    if ( me2.state() & RightButton ) {
 		viewportMouseMoveEvent( &me2 );
-		return TRUE;
+		return true;
 	    }
 	    break;
 	default:
@@ -3845,10 +3842,10 @@ bool TQListView::eventFilter( TQObject * o, TQEvent * e )
 	switch( e->type() ) {
 	case TQEvent::FocusIn:
 	    focusInEvent( fe );
-	    return TRUE;
+	    return true;
 	case TQEvent::FocusOut:
 	    focusOutEvent( fe );
-	    return TRUE;
+	    return true;
 	default:
 	    // nothing
 	    break;
@@ -3860,23 +3857,23 @@ bool TQListView::eventFilter( TQObject * o, TQEvent * e )
 		if ( ke->key() == Key_Return ||
 		     ke->key() == Key_Enter ) {
 		    currentItem()->okRename( currentItem()->renameCol );
-		    return TRUE;
+		    return true;
 		} else if ( ke->key() == Key_Escape ) {
 		    currentItem()->cancelRename( currentItem()->renameCol );
-		    return TRUE;
+		    return true;
 		}
 	    } else if ( e->type() == TQEvent::FocusOut ) {
 		if ( ( (TQFocusEvent*)e )->reason() != TQFocusEvent::Popup ) {
 		    TQCustomEvent *e = new TQCustomEvent( 9999 );
 		    TQApplication::postEvent( o, e );
-		    return TRUE;
+		    return true;
 		}
 	    } else if ( e->type() == 9999 ) {
 		if ( d->defRenameAction == Reject )
 		    currentItem()->cancelRename( currentItem()->renameCol );
 		else
 		    currentItem()->okRename( currentItem()->renameCol );
-		return TRUE;
+		return true;
 	    }
 	}
     }
@@ -3991,8 +3988,8 @@ TQListViewItem * TQListViewItem::itemBelow()
 /*!
     \fn bool TQListViewItem::isOpen () const
 
-    Returns TRUE if this list view item has children \e and they are
-    not explicitly hidden; otherwise returns FALSE.
+    Returns true if this list view item has children \e and they are
+    not explicitly hidden; otherwise returns false.
 
     \sa setOpen()
 */
@@ -4059,7 +4056,7 @@ int TQListViewItem::height() const
 {
     TQListViewItem * that = (TQListViewItem *)this;
     if ( !that->configured ) {
-	that->configured = TRUE;
+	that->configured = true;
 	that->setup(); // ### virtual non-const function called in const
     }
 
@@ -4260,12 +4257,12 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
 	return;
 
     if ( !d->ignoreEditAfterFocus )
-	d->startEdit = TRUE;
-    d->ignoreEditAfterFocus = FALSE;
+	d->startEdit = true;
+    d->ignoreEditAfterFocus = false;
 
     if ( currentItem() && currentItem()->renameBox &&
 	 !itemRect( currentItem() ).contains( e->pos() ) ) {
-	d->startEdit = FALSE;
+	d->startEdit = false;
 	if ( d->defRenameAction == Reject )
 	    currentItem()->cancelRename( currentItem()->renameCol );
 	else
@@ -4276,15 +4273,15 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
     d->dragStartPos = e->pos();
     TQPoint vp = contentsToViewport( e->pos() );
 
-    d->ignoreDoubleClick = FALSE;
-    d->buttonDown = TRUE;
+    d->ignoreDoubleClick = false;
+    d->buttonDown = true;
 
     TQListViewItem * i = itemAt( vp );
     d->pressedEmptyArea = e->y() > contentsHeight();
     if ( i && !i->isEnabled() )
 	return;
     if ( d->startEdit && ( i != currentItem() || (i && !i->isSelected()) ) )
-	d->startEdit = FALSE;
+	d->startEdit = false;
     TQListViewItem *oldCurrent = currentItem();
 
     if ( e->button() == RightButton && (e->state() & ControlButton ) )
@@ -4317,7 +4314,7 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
 					 TQStyleOption(i) );
 	    if( ctrl == TQStyle::SC_ListViewExpand &&
 		e->type() == style().styleHint(TQStyle::SH_ListViewExpand_SelectMouseType, this)) {
-		d->buttonDown = FALSE;
+		d->buttonDown = false;
 		if ( e->button() == LeftButton ) {
 		    bool close = i->isOpen();
 		    setOpen( i, !close );
@@ -4329,11 +4326,11 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
 			emit currentChanged( d->focusItem );
 		    }
 		    if ( close ) {
-			bool newCurrent = FALSE;
+			bool newCurrent = false;
 			TQListViewItem *ci = d->focusItem;
 			while ( ci ) {
 			    if ( ci->parent() && ci->parent() == i ) {
-				newCurrent = TRUE;
+				newCurrent = true;
 				break;
 			    }
 			    ci = ci->parent();
@@ -4343,17 +4340,17 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
 			}
 		    }
 		}
-		d->ignoreDoubleClick = TRUE;
-		d->buttonDown = FALSE;
+		d->ignoreDoubleClick = true;
+		d->buttonDown = false;
 		goto emit_signals;
 	    }
 	}
     }
 
-    d->select = d->selectionMode == Multi ? !i->isSelected() : TRUE;
+    d->select = d->selectionMode == Multi ? !i->isSelected() : true;
 
     {// calculate activatedP
-	activatedByClick = TRUE;
+	activatedByClick = true;
 	TQPoint topLeft = itemRect( i ).topLeft(); //### inefficient?
 	activatedP = vp - topLeft;
 	int xdepth = treeStepSize() * (i->depth() + (rootIsDecorated() ? 1 : 0))
@@ -4364,7 +4361,7 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
 	activatedP.rx() -= xdepth;
     }
     i->activate();
-    activatedByClick = FALSE;
+    activatedByClick = false;
 
     if ( i != d->focusItem )
 	setCurrentItem( i );
@@ -4375,30 +4372,30 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
 
     if ( i->isSelectable() && selectionMode() != NoSelection ) {
 	if ( selectionMode() == Single )
-	    setSelected( i, TRUE );
+	    setSelected( i, true );
 	else if ( selectionMode() == Multi )
 	    setSelected( i, d->select );
 	else if ( selectionMode() == Extended ) {
-	    bool changed = FALSE;
+	    bool changed = false;
 	    if ( !(e->state() & (ControlButton | ShiftButton)) ) {
 		if ( !i->isSelected() ) {
 		    bool blocked = signalsBlocked();
-		    blockSignals( TRUE );
+		    blockSignals( true );
 		    clearSelection();
 		    blockSignals( blocked );
-		    i->setSelected( TRUE );
-		    changed = TRUE;
+		    i->setSelected( true );
+		    changed = true;
 		}
 	    } else {
 		if ( e->state() & ShiftButton )
-		    d->pressedSelected = FALSE;
+		    d->pressedSelected = false;
 		if ( (e->state() & ControlButton) && !(e->state() & ShiftButton) && i ) {
 		    i->setSelected( !i->isSelected() );
-		    changed = TRUE;
-		    d->pressedSelected = FALSE;
+		    changed = true;
+		    d->pressedSelected = false;
 		} else if ( !oldCurrent || !i || oldCurrent == i ) {
 		    if ( (bool)i->selected != d->select ) {
-			changed = TRUE;
+			changed = true;
 			i->setSelected( d->select );
 		    }
 		// Shift pressed in Extended mode ---
@@ -4407,7 +4404,7 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
 		}
 	    }
 	    if ( changed ) {
-		d->useDoubleBuffer = TRUE;
+		d->useDoubleBuffer = true;
 		triggerUpdate();
 		emit selectionChanged();
 
@@ -4483,7 +4480,7 @@ void TQListView::contentsMouseReleaseEventEx( TQMouseEvent * e )
 {
     d->startDragItem = 0;
     bool emitClicked = !d->pressedItem || d->buttonDown;
-    d->buttonDown = FALSE;
+    d->buttonDown = false;
     // delete and disconnect autoscroll timer, if we have one
     if ( d->scrollTimer ) {
 	disconnect( d->scrollTimer, TQ_SIGNAL(timeout()),
@@ -4501,10 +4498,10 @@ void TQListView::contentsMouseReleaseEventEx( TQMouseEvent * e )
 	 d->pressedSelected && d->focusItem &&
 	 e->button() == LeftButton) {
 	bool block = signalsBlocked();
-	blockSignals( TRUE );
+	blockSignals( true );
 	clearSelection();
 	blockSignals( block );
-	d->focusItem->setSelected( TRUE );
+	d->focusItem->setSelected( true );
 	emit selectionChanged();
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 	TQAccessible::updateAccessibility( viewport(), 0, TQAccessible::Selection );
@@ -4539,18 +4536,18 @@ void TQListView::contentsMouseReleaseEventEx( TQMouseEvent * e )
 		    emit currentChanged( d->focusItem );
 		}
 		if ( close ) {
-		    bool newCurrent = FALSE;
+		    bool newCurrent = false;
 		    TQListViewItem *ci = d->focusItem;
 		    while ( ci ) {
 			if ( ci->parent() && ci->parent() == i ) {
-			    newCurrent = TRUE;
+			    newCurrent = true;
 			    break;
 			}
 			ci = ci->parent();
 		    }
 		    if ( newCurrent )
 			setCurrentItem( i );
-		    d->ignoreDoubleClick = TRUE;
+		    d->ignoreDoubleClick = true;
 		}
 	    }
 	}
@@ -4567,7 +4564,7 @@ void TQListView::contentsMouseReleaseEventEx( TQMouseEvent * e )
 						   ( rootIsDecorated() ? 1 : 0 ) ) * treeStepSize() - 1 );
 	if ( r.contains( e->pos() ) &&
 	     !( e->state() & ( ShiftButton | ControlButton ) ) )
-	    d->renameTimer->start( TQApplication::doubleClickInterval(), TRUE );
+	    d->renameTimer->start( TQApplication::doubleClickInterval(), true );
     }
     // Check if we are clicking at the root decoration.
     int rootColumnPos = d->h->sectionPos( 0 );
@@ -4608,16 +4605,16 @@ void TQListView::contentsMouseReleaseEventEx( TQMouseEvent * e )
 void TQListView::contentsMouseDoubleClickEvent( TQMouseEvent * e )
 {
     d->renameTimer->stop();
-    d->startEdit = FALSE;
+    d->startEdit = false;
     if ( !e || e->button() != LeftButton )
 	return;
 
     // ensure that the following mouse moves and eventual release is
     // ignored.
-    d->buttonDown = FALSE;
+    d->buttonDown = false;
 
     if ( d->ignoreDoubleClick ) {
-	d->ignoreDoubleClick = FALSE;
+	d->ignoreDoubleClick = false;
 	return;
     }
 
@@ -4637,9 +4634,9 @@ void TQListView::contentsMouseDoubleClickEvent( TQMouseEvent * e )
 
     if ( !i->isOpen() ) {
 	if ( i->isExpandable() || i->childCount() )
-	    setOpen( i, TRUE );
+	    setOpen( i, true );
     } else {
-	setOpen( i, FALSE );
+	setOpen( i, false );
     }
 
     // we emit the 'old' obsolete doubleClicked only if the item is not null and enabled
@@ -4655,7 +4652,7 @@ void TQListView::contentsMouseMoveEvent( TQMouseEvent * e )
     if ( !e )
 	return;
 
-    bool needAutoScroll = FALSE;
+    bool needAutoScroll = false;
 
     TQPoint vp = contentsToViewport(e->pos());
 
@@ -4689,11 +4686,11 @@ void TQListView::contentsMouseMoveEvent( TQMouseEvent * e )
 	 d->pressedItem->dragEnabled() ) {
 
 	if ( !d->startDragItem ) {
-	    setSelected( d->pressedItem, TRUE );
+	    setSelected( d->pressedItem, true );
 	    d->startDragItem = d->pressedItem;
 	}
 	if ( ( d->dragStartPos - e->pos() ).manhattanLength() > TQApplication::startDragDistance() ) {
-	    d->buttonDown = FALSE;
+	    d->buttonDown = false;
 #ifndef TQT_NO_DRAGANDDROP
 	    startDrag();
 #endif
@@ -4703,7 +4700,7 @@ void TQListView::contentsMouseMoveEvent( TQMouseEvent * e )
 
     // check, if we need to scroll
     if ( vp.y() > visibleHeight() || vp.y() < 0 )
-	needAutoScroll = TRUE;
+	needAutoScroll = true;
 
     // if we need to scroll and no autoscroll timer is started,
     // connect the timer
@@ -4711,7 +4708,7 @@ void TQListView::contentsMouseMoveEvent( TQMouseEvent * e )
 	d->scrollTimer = new TQTimer( this );
 	connect( d->scrollTimer, TQ_SIGNAL(timeout()),
 		 this, TQ_SLOT(doAutoScroll()) );
-	d->scrollTimer->start( 100, FALSE );
+	d->scrollTimer->start( 100, false );
 	// call it once manually
 	doAutoScroll( vp );
     }
@@ -4745,7 +4742,7 @@ void TQListView::doAutoScroll()
   Handles auto-scrolling when the mouse button is pressed
   and the mouse is outside the widget.
 
-  If cursorPos is (0,0) (isNull == TRUE) it uses the current TQCursor::pos, otherwise it uses cursorPos
+  If cursorPos is (0,0) (isNull == true) it uses the current TQCursor::pos, otherwise it uses cursorPos
 */
 void TQListView::doAutoScroll( const TQPoint &cursorPos )
 {
@@ -4802,7 +4799,7 @@ void TQListView::doAutoScroll( const TQPoint &cursorPos )
 		setSelected( c, d->select );
 	} else if ( d->selectionMode == Extended ) {
 	    if ( selectRange( c, oldCurrent, d->selectAnchor ) ) {
-		d->useDoubleBuffer = TRUE;
+		d->useDoubleBuffer = true;
 		triggerUpdate();
 		emit selectionChanged();
 	    }
@@ -4810,7 +4807,7 @@ void TQListView::doAutoScroll( const TQPoint &cursorPos )
     }
 
     setCurrentItem( c );
-    d->visibleTimer->start( 1, TRUE );
+    d->visibleTimer->start( 1, true );
 }
 
 /*!
@@ -4819,7 +4816,7 @@ void TQListView::doAutoScroll( const TQPoint &cursorPos )
 
 void TQListView::focusInEvent( TQFocusEvent* )
 {
-    d->inMenuMode = FALSE;
+    d->inMenuMode = false;
     if ( d->focusItem ) {
 	repaintItem( d->focusItem );
     } else if ( firstChild() && TQFocusEvent::reason() != TQFocusEvent::Mouse ) {
@@ -4828,22 +4825,22 @@ void TQListView::focusInEvent( TQFocusEvent* )
 	repaintItem( d->focusItem );
     }
     if ( TQFocusEvent::reason() == TQFocusEvent::Mouse ) {
-	d->ignoreEditAfterFocus = TRUE;
-	d->startEdit = FALSE;
+	d->ignoreEditAfterFocus = true;
+	d->startEdit = false;
     }
     if ( style().styleHint( TQStyle::SH_ItemView_ChangeHighlightOnFocus, this ) ) {
 	bool db = d->useDoubleBuffer;
-	d->useDoubleBuffer = TRUE;
-	viewport()->repaint( FALSE );
+	d->useDoubleBuffer = true;
+	viewport()->repaint( false );
 	d->useDoubleBuffer = db;
     }
 
     TQRect mfrect = itemRect( d->focusItem );
     if ( mfrect.isValid() ) {
 	if ( header() && header()->isVisible() )
-	    setMicroFocusHint( mfrect.x(), mfrect.y()+header()->height(), mfrect.width(), mfrect.height(), FALSE );
+	    setMicroFocusHint( mfrect.x(), mfrect.y()+header()->height(), mfrect.width(), mfrect.height(), false );
 	else
-	    setMicroFocusHint( mfrect.x(), mfrect.y(), mfrect.width(), mfrect.height(), FALSE );
+	    setMicroFocusHint( mfrect.x(), mfrect.y(), mfrect.width(), mfrect.height(), false );
     }
 }
 
@@ -4855,15 +4852,15 @@ void TQListView::focusInEvent( TQFocusEvent* )
 void TQListView::focusOutEvent( TQFocusEvent* )
 {
     if ( TQFocusEvent::reason() == TQFocusEvent::Popup && d->buttonDown )
-	d->buttonDown = FALSE;
+	d->buttonDown = false;
     if ( style().styleHint( TQStyle::SH_ItemView_ChangeHighlightOnFocus, this ) ) {
 	d->inMenuMode =
 	    TQFocusEvent::reason() == TQFocusEvent::Popup
 	    || (tqApp->focusWidget() && tqApp->focusWidget()->inherits("TQMenuBar"));
 	if ( !d->inMenuMode ) {
 	    bool db = d->useDoubleBuffer;
-	    d->useDoubleBuffer = TRUE;
-	    viewport()->repaint( FALSE );
+	    d->useDoubleBuffer = true;
+	    viewport()->repaint( false );
 	    d->useDoubleBuffer = db;
 	}
     }
@@ -4890,7 +4887,7 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
     if ( !oldCurrent ) {
 	setCurrentItem( firstChild() );
 	if ( d->selectionMode == Single )
-	    setSelected( firstChild(), TRUE );
+	    setSelected( firstChild(), true );
 	return;
     }
 
@@ -4900,9 +4897,9 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
     TQRect r( itemRect( i ) );
     TQListViewItem * i2;
 
-    bool singleStep = FALSE;
-    bool selectCurrent = TRUE;
-    bool wasNavigation = TRUE;
+    bool singleStep = false;
+    bool selectCurrent = true;
+    bool wasNavigation = true;
 
     switch( e->key() ) {
     case Key_Backspace:
@@ -4924,26 +4921,26 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 	// do NOT accept.  TQDialog.
 	return;
     case Key_Down:
-	selectCurrent = FALSE;
+	selectCurrent = false;
 	i = i->itemBelow();
 	d->currentPrefix.truncate( 0 );
-	singleStep = TRUE;
+	singleStep = true;
 	break;
     case Key_Up:
-	selectCurrent = FALSE;
+	selectCurrent = false;
 	i = i->itemAbove();
 	d->currentPrefix.truncate( 0 );
-	singleStep = TRUE;
+	singleStep = true;
 	break;
     case Key_Home:
-	selectCurrent = FALSE;
+	selectCurrent = false;
 	i = firstChild();
         if (!i->height() || !i->isEnabled())
             i = i->itemBelow();
 	d->currentPrefix.truncate( 0 );
 	break;
     case Key_End:
-	selectCurrent = FALSE;
+	selectCurrent = false;
 	i = firstChild();
         while (i->nextSibling() && i->nextSibling()->height() && i->nextSibling()->isEnabled())
 	    i = i->nextSibling();
@@ -4952,7 +4949,7 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 	d->currentPrefix.truncate( 0 );
 	break;
     case Key_Next:
-	selectCurrent = FALSE;
+	selectCurrent = false;
 	i2 = itemAt( TQPoint( 0, visibleHeight()-1 ) );
 	if ( i2 == i || !r.isValid() ||
 	     visibleHeight() <= itemRect( i ).bottom() ) {
@@ -4975,7 +4972,7 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 	d->currentPrefix.truncate( 0 );
 	break;
     case Key_Prior:
-	selectCurrent = FALSE;
+	selectCurrent = false;
 	i2 = itemAt( TQPoint( 0, 0 ) );
 	if ( i == i2 || !r.isValid() || r.top() <= 0 ) {
 	    if ( i2 )
@@ -4993,7 +4990,7 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
     case Key_Plus:
 	d->currentPrefix.truncate( 0 );
 	if (  !i->isOpen() && (i->isExpandable() || i->childCount()) )
-	    setOpen( i, TRUE );
+	    setOpen( i, true );
 	else
 	    return;
 	break;
@@ -5006,7 +5003,7 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 	    if (childItem)
 		i = childItem;
 	} else if ( !i->isOpen() && (i->isExpandable() || i->childCount()) ) {
-	    setOpen( i, TRUE );
+	    setOpen( i, true );
 	} else if ( contentsX() + visibleWidth() < contentsWidth() ) {
 	    horizontalScrollBar()->addLine();
 	    return;
@@ -5017,14 +5014,14 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
     case Key_Minus:
 	d->currentPrefix.truncate( 0 );
 	if ( i->isOpen() )
-	    setOpen( i, FALSE );
+	    setOpen( i, false );
 	else
 	    return;
 	break;
     case Key_Left:
 	d->currentPrefix.truncate( 0 );
 	if ( i->isOpen() ) {
-	    setOpen( i, FALSE );
+	    setOpen( i, false );
 	} else if ( i->parentItem && i->parentItem != d->r ) {
 	    i = i->parentItem;
 	} else if ( contentsX() ) {
@@ -5035,7 +5032,7 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 	}
 	break;
     case Key_Space:
-	activatedByClick = FALSE;
+	activatedByClick = false;
 	d->currentPrefix.truncate( 0 );
 	if ( currentItem() && !currentItem()->isEnabled() )
 	    break;
@@ -5054,12 +5051,12 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 	    currentItem()->startRename( 0 );
     default:
 	if ( e->text().length() > 0 && e->text()[ 0 ].isPrint() ) {
-	    selectCurrent = FALSE;
-	    wasNavigation = FALSE;
+	    selectCurrent = false;
+	    wasNavigation = false;
 	    TQString input( d->currentPrefix );
 	    TQListViewItem * keyItem = i;
 	    TQTime now( TQTime::currentTime() );
-	    bool tryFirst = TRUE;
+	    bool tryFirst = true;
 	    while( keyItem ) {
 		// try twice, first with the previous string and this char
 		if ( d->currentPrefixTime.msecsTo( now ) <= 400 )
@@ -5069,10 +5066,10 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 		if ( input.length() == e->text().length() ) {
 		    if ( keyItem->itemBelow() ) {
 			keyItem = keyItem->itemBelow();
-			tryFirst = TRUE;
+			tryFirst = true;
 		    } else {
 			keyItem = firstChild();
-			tryFirst = FALSE;
+			tryFirst = false;
 		    }
 		}
                 TQString keyItemKey;
@@ -5095,14 +5092,14 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 				// nonoptimal double-break...
 			    keyItem = 0;
 			    input.truncate( 0 );
-			    tryFirst = FALSE;
+			    tryFirst = false;
 			}
 		    }
 		    if ( keyItem )
 			keyItem = keyItem->itemBelow();
 		    if ( !keyItem && tryFirst ) {
 			keyItem = firstChild();
-			tryFirst = FALSE;
+			tryFirst = false;
 		    }
 		}
 		// then, if appropriate, with just this character
@@ -5117,7 +5114,7 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 		d->currentPrefix = TQString::null;
 		switch ( e->key() ) {
 		case Key_A:
-		    selectAll( TRUE );
+		    selectAll( true );
 		    break;
 		}
 	    }
@@ -5138,10 +5135,10 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 			  wasNavigation && (e->state() & ControlButton) );
 
     if ( d->focusItem && !d->focusItem->isSelected() && d->selectionMode == Single && selectCurrent )
-	setSelected( d->focusItem, TRUE );
+	setSelected( d->focusItem, true );
 
     if ( singleStep )
-	d->visibleTimer->start( 1, TRUE );
+	d->visibleTimer->start( 1, true );
     else
 	ensureItemVisible( i );
 }
@@ -5265,7 +5262,7 @@ void TQListView::setSelectionMode( SelectionMode mode )
 	 ( mode == TQListView::Single || mode == TQListView::NoSelection ) ){
 	clearSelection();
 	if ( ( mode == TQListView::Single ) && currentItem() )
-	    currentItem()->selected = TRUE;
+	    currentItem()->selected = true;
     }
 
     d->selectionMode = mode;
@@ -5278,11 +5275,11 @@ TQListView::SelectionMode TQListView::selectionMode() const
 
 
 /*!
-    If \a selected is TRUE the \a item is selected; otherwise it is
+    If \a selected is true the \a item is selected; otherwise it is
     unselected.
 
     If the list view is in \c Single selection mode and \a selected is
-    TRUE, the currently selected item is unselected and \a item is
+    true, the currently selected item is unselected and \a item is
     made current. Unlike TQListViewItem::setSelected(), this function
     updates the list view as necessary and emits the
     selectionChanged() signals.
@@ -5297,15 +5294,15 @@ void TQListView::setSelected( TQListViewItem * item, bool selected )
 	 !item->isSelectable() || selectionMode() == NoSelection )
 	return;
 
-    bool emitHighlighted = FALSE;
+    bool emitHighlighted = false;
     if ( selectionMode() == Single && d->focusItem != item ) {
 	TQListViewItem *o = d->focusItem;
 	if ( d->focusItem && d->focusItem->selected )
-	    d->focusItem->setSelected( FALSE );
+	    d->focusItem->setSelected( false );
 	d->focusItem = item;
 	if ( o )
 	    repaintItem( o );
-	emitHighlighted = TRUE;
+	emitHighlighted = true;
     }
 
     item->setSelected( selected );
@@ -5347,11 +5344,11 @@ void TQListView::setSelectionAnchor( TQListViewItem *item )
 
 void TQListView::clearSelection()
 {
-    selectAll( FALSE );
+    selectAll( false );
 }
 
 /*!
-    If \a select is TRUE, all the items get selected; otherwise all
+    If \a select is true, all the items get selected; otherwise all
     the items get unselected. This only works in the selection modes \c
     Multi and \c Extended. In \c Single and \c NoSelection mode the
     selection of the current item is just set to \a select.
@@ -5361,21 +5358,21 @@ void TQListView::selectAll( bool select )
 {
     if ( d->selectionMode == Multi || d->selectionMode == Extended ) {
 	bool b = signalsBlocked();
-	blockSignals( TRUE );
-	bool anything = FALSE;
+	blockSignals( true );
+	bool anything = false;
 	TQListViewItemIterator it( this );
 	while ( it.current() ) {
 	    TQListViewItem *i = it.current();
 	    if ( i->isVisible()) {
 		if ( (bool)i->selected != select ) {
 		    i->setSelected( select );
-		    anything = TRUE;
+		    anything = true;
 		}
 	    }
 	    else {
-		if ( (bool)i->selected != FALSE ) {
-		    i->setSelected( FALSE );
-		    anything = TRUE;
+		if ( (bool)i->selected != false ) {
+		    i->setSelected( false );
+		    anything = true;
 		}
 	    }
 	    ++it;
@@ -5383,7 +5380,7 @@ void TQListView::selectAll( bool select )
 	blockSignals( b );
 	if ( anything ) {
 	    emit selectionChanged();
-	    d->useDoubleBuffer = TRUE;
+	    d->useDoubleBuffer = true;
 	    triggerUpdate();
 	}
     } else if ( d->focusItem ) {
@@ -5404,15 +5401,15 @@ void TQListView::invertSelection()
 	return;
 
     bool b = signalsBlocked();
-    blockSignals( TRUE );
+    blockSignals( true );
     TQListViewItemIterator it( this );
     for ( ; it.current(); ++it ) {
         if (it.current()->isVisible()) {
             it.current()->setSelected( !it.current()->isSelected() );
         }
         else {
-            if ( FALSE != it.current()->isSelected() ) {
-                it.current()->setSelected( FALSE );
+            if ( false != it.current()->isSelected() ) {
+                it.current()->setSelected( false );
             }
         }
     }
@@ -5423,15 +5420,15 @@ void TQListView::invertSelection()
 
 
 /*!
-    Returns TRUE if the list view item \a i is selected; otherwise
-    returns FALSE.
+    Returns true if the list view item \a i is selected; otherwise
+    returns false.
 
     \sa TQListViewItem::isSelected()
 */
 
 bool TQListView::isSelected( const TQListViewItem * i ) const
 {
-    return i ? i->isSelected() : FALSE;
+    return i ? i->isSelected() : false;
 }
 
 
@@ -5485,21 +5482,21 @@ void TQListView::setCurrentItem( TQListViewItem * i )
     TQRect mfrect = itemRect( i );
     if ( mfrect.isValid() ) {
 	if ( header() && header()->isVisible() )
-	    setMicroFocusHint( mfrect.x(), mfrect.y()+header()->height(), mfrect.width(), mfrect.height(), FALSE );
+	    setMicroFocusHint( mfrect.x(), mfrect.y()+header()->height(), mfrect.width(), mfrect.height(), false );
 	else
-	    setMicroFocusHint( mfrect.x(), mfrect.y(), mfrect.width(), mfrect.height(), FALSE );
+	    setMicroFocusHint( mfrect.x(), mfrect.y(), mfrect.width(), mfrect.height(), false );
     }
 
     if ( i != prev ) {
 	if ( i && d->selectionMode == Single ) {
-	    bool changed = FALSE;
+	    bool changed = false;
 	    if ( prev && prev->selected ) {
-		changed = TRUE;
-		prev->setSelected( FALSE );
+		changed = true;
+		prev->setSelected( false );
 	    }
 	    if ( i && !i->selected && d->selectionMode != NoSelection && i->isSelectable() ) {
-		i->setSelected( TRUE );
-		changed = TRUE;
+		i->setSelected( true );
+		changed = true;
 		emit selectionChanged( i );
 	    }
 	    if ( changed )
@@ -5619,7 +5616,7 @@ TQRect TQListView::itemRect( const TQListViewItem * i ) const
 
 /*!
     Sets the list view to be sorted by column \a column in ascending
-    order if \a ascending is TRUE or descending order if it is FALSE.
+    order if \a ascending is true or descending order if it is false.
 
     If \a column is -1, sorting is disabled and the user cannot sort
     columns by clicking on the column headers. If \a column is larger
@@ -5678,7 +5675,7 @@ void TQListView::changeSortColumn( int column )
     }
     if ( d->sortcolumn != Unsorted ) {
 	int lcol = d->h->mapToLogical( column );
-	setSorting( lcol, d->sortcolumn == lcol ? !d->ascending : TRUE);
+	setSorting( lcol, d->sortcolumn == lcol ? !d->ascending : true);
     }
 }
 
@@ -5871,9 +5868,9 @@ void TQListView::reconfigureItems()
     d->minLeftBearing = fontMetrics().minLeftBearing();
     d->minRightBearing = fontMetrics().minRightBearing();
     d->ellipsisWidth = fontMetrics().width( "..." ) * 2;
-    d->r->setOpen( FALSE );
-    d->r->configured = FALSE;
-    d->r->setOpen( TRUE );
+    d->r->setOpen( false );
+    d->r->configured = false;
+    d->r->setOpen( true );
 }
 
 /*!
@@ -5904,7 +5901,7 @@ void TQListView::widthChanged( const TQListViewItem* item, int c )
 		w += indent;
 	    }
 	    if ( w > columnWidth( col ) && !d->h->isStretchEnabled() && !d->h->isStretchEnabled( col ) ) {
-		d->updateHeader = TRUE;
+		d->updateHeader = true;
 		setColumnWidth( col, w );
 	    }
 	}
@@ -5916,12 +5913,12 @@ void TQListView::widthChanged( const TQListViewItem* item, int c )
     \property TQListView::allColumnsShowFocus
     \brief whether items should show keyboard focus using all columns
 
-    If this property is TRUE all columns will show focus and selection
+    If this property is true all columns will show focus and selection
     states, otherwise only column 0 will show focus.
 
-    The default is FALSE.
+    The default is false.
 
-    Setting this to TRUE if it's not necessary may cause noticeable
+    Setting this to true if it's not necessary may cause noticeable
     flicker.
 */
 
@@ -5998,7 +5995,7 @@ void TQListView::repaintItem( const TQListViewItem * item ) const
 {
     if ( !item )
 	return;
-    d->dirtyItemTimer->start( 0, TRUE );
+    d->dirtyItemTimer->start( 0, true );
     if ( !d->dirtyItems )
 	d->dirtyItems = new TQPtrDict<void>();
     d->dirtyItems->replace( (void *)item, (void *)item );
@@ -6011,7 +6008,7 @@ struct TQCheckListItemPrivate
 	exclusive( 0 ),
 	currentState( TQCheckListItem::Off ),
 	statesDict( 0 ),
-	tristate( FALSE ) {}
+	tristate( false ) {}
 
     TQCheckListItem *exclusive;
     TQCheckListItem::ToggleState currentState;
@@ -6218,14 +6215,14 @@ TQCheckListItem::TQCheckListItem( TQListViewItem *parent, const TQString &text,
 void TQCheckListItem::init()
 {
     d = new TQCheckListItemPrivate();
-    on = FALSE; // ### remove on ver 4
+    on = false; // ### remove on ver 4
     if ( myType == CheckBoxController || myType == CheckBox ) {
 	d->statesDict = new TQPtrDict<ToggleState>(101);
-	d->statesDict->setAutoDelete( TRUE );
+	d->statesDict->setAutoDelete( true );
     }
-    // CheckBoxControllers by default have tristate set to TRUE
+    // CheckBoxControllers by default have tristate set to true
     if ( myType == CheckBoxController )
-	setTristate( TRUE );
+	setTristate( true );
 }
 
 /*!
@@ -6254,7 +6251,7 @@ TQCheckListItem::~TQCheckListItem()
 /*!
    \fn  bool TQCheckListItem::isOn() const
 
-    Returns TRUE if the item is toggled on; otherwise returns FALSE.
+    Returns true if the item is toggled on; otherwise returns false.
 */
 
 /*!
@@ -6276,7 +6273,7 @@ void TQCheckListItem::setTristate( bool b )
 }
 
 /*!
-   Returns TRUE if the item is tristate; otherwise returns FALSE.
+   Returns true if the item is tristate; otherwise returns false.
 
    \sa setTristate()
 */
@@ -6329,7 +6326,7 @@ void TQCheckListItem::setState( ToggleState s )
 {
     if ( myType == CheckBoxController && state() == NoChange )
 	updateStoredState( (void*) this );
-    setState( s, TRUE, TRUE );
+    setState( s, true, true );
 }
 
 /*
@@ -6360,7 +6357,7 @@ void TQCheckListItem::setState( ToggleState s, bool update, bool store)
 		     ( ((TQCheckListItem*)item)->type() == CheckBox ||
 		       ((TQCheckListItem*)item)->type() == CheckBoxController ) ) {
 		    TQCheckListItem *checkItem = (TQCheckListItem*)item;
-		    checkItem->setState( s, FALSE, FALSE );
+		    checkItem->setState( s, false, false );
 		    childCount++;
 		}
 		item = item->nextSibling();
@@ -6368,7 +6365,7 @@ void TQCheckListItem::setState( ToggleState s, bool update, bool store)
 	    if ( update ) {
 		if ( childCount > 0 ) {
 		    ToggleState oldState = internalState();
-		    updateController( FALSE, FALSE );
+		    updateController( false, false );
 		    if ( oldState != internalState() &&
 			 parent() && parent()->rtti() == 1 &&
 			 ((TQCheckListItem*)parent())->type() == CheckBoxController )
@@ -6416,10 +6413,7 @@ void TQCheckListItem::setCurrentState( ToggleState s )
 {
     ToggleState old = d->currentState;
     d->currentState = s;
-    if (d->currentState == On)
-	on = TRUE;
-    else
-	on = FALSE;
+    on = d->currentState == On;
 
 #if defined(QT_ACCESSIBILITY_SUPPORT)
     if ( old != d->currentState && listView() )
@@ -6471,7 +6465,7 @@ TQCheckListItem::ToggleState TQCheckListItem::storedState( void *key ) const
 void TQCheckListItem::turnOffChild()
 {
     if ( myType == RadioButtonController && d->exclusive )
-	d->exclusive->setOn( FALSE );
+	d->exclusive->setOn( false );
 }
 
 /*!
@@ -6487,10 +6481,10 @@ void TQCheckListItem::activate()
     TQPoint pos;
     int boxsize = lv->style().pixelMetric(TQStyle::PM_CheckListButtonSize, lv);
     if ( activatedPos( pos ) ) {
-	bool parentControl = FALSE;
+	bool parentControl = false;
 	if ( parent() && parent()->rtti() == 1  &&
 	    ((TQCheckListItem*) parent())->type() == RadioButtonController )
-	    parentControl = TRUE;
+	    parentControl = true;
 
 	int x = parentControl ? 0 : 3;
 	int align = lv->columnAlignment( 0 );
@@ -6529,21 +6523,21 @@ void TQCheckListItem::activate()
 	}
 	ignoreDoubleClick();
     } else if ( myType == RadioButton ) {
-	setOn( TRUE );
+	setOn( true );
 	ignoreDoubleClick();
     }
 }
 
 /*!
-    Sets the button on if \a b is TRUE, otherwise sets it off.
+    Sets the button on if \a b is true, otherwise sets it off.
     Maintains radio button exclusivity.
 */
 void TQCheckListItem::setOn( bool b  )
 {
     if ( b )
-	setState( On , TRUE, TRUE );
+	setState( On , true, true );
     else
-	setState( Off , TRUE, TRUE );
+	setState( Off , true, true );
 }
 
 
@@ -6594,12 +6588,12 @@ void TQCheckListItem::restoreState( void *key, int depth )
 	}
 	if ( childCount > 0 ) {
 	    if ( depth == 0 )
-		updateController( TRUE );
+		updateController( true );
 	    else
-		updateController( FALSE );
+		updateController( false );
 	} else {
 	    // if there are no children we retrieve the CheckBoxController state directly.
-	    setState( storedState( key ), TRUE, FALSE );
+	    setState( storedState( key ), true, false );
 	}
     }
 	break;
@@ -6626,7 +6620,7 @@ void TQCheckListItem::updateController( bool update , bool store )
 	controller = (TQCheckListItem*)parent();
 
     ToggleState theState = Off;
-    bool first = TRUE;
+    bool first = true;
     TQListViewItem *item = firstChild();
     while( item && theState != NoChange ) {
 	if ( item->rtti() == 1 &&
@@ -6635,7 +6629,7 @@ void TQCheckListItem::updateController( bool update , bool store )
 	    TQCheckListItem *checkItem = (TQCheckListItem*)item;
 	    if ( first ) {
 		theState = checkItem->internalState();
-		first = FALSE;
+		first = false;
 	    } else {
 		if ( checkItem->internalState() == NoChange ||
 		     theState != checkItem->internalState() )
@@ -6744,10 +6738,10 @@ void TQCheckListItem::paintCell( TQPainter * p, const TQColorGroup & cg,
 	return;
     }
 
-    bool parentControl = FALSE;
+    bool parentControl = false;
     if ( parent() && parent()->rtti() == 1  &&
 	 ((TQCheckListItem*) parent())->type() == RadioButtonController )
-	parentControl = TRUE;
+	parentControl = true;
 
     TQFontMetrics fm( lv->fontMetrics() );
     int boxsize = lv->style().pixelMetric( myType == RadioButtonController ? TQStyle::PM_CheckListControllerSize :
@@ -6821,7 +6815,7 @@ void TQCheckListItem::paintCell( TQPainter * p, const TQColorGroup & cg,
 void TQCheckListItem::paintFocus( TQPainter *p, const TQColorGroup & cg,
 				 const TQRect & r )
 {
-    bool intersect = TRUE;
+    bool intersect = true;
     TQListView *lv = listView();
     if ( lv && lv->header()->mapToActual( 0 ) != 0 ) {
 	int xdepth = lv->treeStepSize() * ( depth() + ( lv->rootIsDecorated() ? 1 : 0) ) + lv->itemMargin();
@@ -6829,10 +6823,10 @@ void TQCheckListItem::paintFocus( TQPainter *p, const TQColorGroup & cg,
 	xdepth += p;
 	intersect = r.intersects( TQRect( p, r.y(), xdepth - p + 1, r.height() ) );
     }
-    bool parentControl = FALSE;
+    bool parentControl = false;
     if ( parent() && parent()->rtti() == 1  &&
 	 ((TQCheckListItem*) parent())->type() == RadioButtonController )
-	parentControl = TRUE;
+	parentControl = true;
     if ( myType != RadioButtonController && intersect &&
 	 (lv->rootIsDecorated() || myType == RadioButton ||
 	  (myType == CheckBox && parentControl) ) ) {
@@ -6902,8 +6896,8 @@ TQSize TQListView::minimumSizeHint() const
 
 
 /*!
-    Sets \a item to be open if \a open is TRUE and \a item is
-    expandable, and to be closed if \a open is FALSE. Repaints
+    Sets \a item to be open if \a open is true and \a item is
+    expandable, and to be closed if \a open is false. Repaints
     accordingly.
 
     \sa TQListViewItem::setOpen() TQListViewItem::setExpandable()
@@ -6925,7 +6919,7 @@ void TQListView::setOpen( TQListViewItem * item, bool open )
     if ( open ) {
 	TQListViewItem* lastChild = item;
 	TQListViewItem* tmp;
-	while ( TRUE ) {
+	while ( true ) {
 	    tmp = lastChild->itemBelow();
 	    if ( !tmp || tmp == nextParent )
 		break;
@@ -6944,7 +6938,7 @@ void TQListView::setOpen( TQListViewItem * item, bool open )
 	c = d->drawables->next();
 
     if ( c && c->i == item ) {
-	d->dirtyItemTimer->start( 0, TRUE );
+	d->dirtyItemTimer->start( 0, true );
 	if ( !d->dirtyItems )
 	    d->dirtyItems = new TQPtrDict<void>();
 	while( c && c->i ) {
@@ -6972,7 +6966,7 @@ bool TQListView::isOpen( const TQListViewItem * item ) const
     \brief whether the list view shows open/close signs on root items
 
     Open/close signs are small <b>+</b> or <b>-</b> symbols in windows
-    style, or arrows in Motif style. The default is FALSE.
+    style, or arrows in Motif style. The default is false.
 */
 
 void TQListView::setRootIsDecorated( bool enable )
@@ -7006,7 +7000,7 @@ void TQListView::ensureItemVisible( const TQListViewItem * i )
     TQListViewItem *parent = i->parent();
     while ( parent ) {
 	if ( !parent->isOpen() )
-	    parent->setOpen( TRUE );
+	    parent->setOpen( true );
 	parent = parent->parent();
     }
 
@@ -7138,7 +7132,7 @@ void TQListView::showEvent( TQShowEvent * )
     delete d->dirtyItems;
     d->dirtyItems = 0;
     d->dirtyItemTimer->stop();
-    d->fullRepaintOnComlumnChange = TRUE;
+    d->fullRepaintOnComlumnChange = true;
 
     updateGeometries();
 }
@@ -7168,7 +7162,7 @@ int TQListViewItem::itemPos() const
 	i = s.pop();
 	if ( p ) {
 	    if ( !p->configured ) {
-		p->configured = TRUE;
+		p->configured = true;
 		p->setup(); // ### virtual non-const function called in const
 	    }
 	    a += p->height();
@@ -7209,7 +7203,7 @@ void TQListView::openFocusItem()
 {
     d->autoopenTimer->stop();
     if ( d->focusItem && !d->focusItem->isOpen() ) {
-	d->focusItem->setOpen( TRUE );
+	d->focusItem->setOpen( true );
 	d->focusItem->repaint();
     }
 }
@@ -7320,7 +7314,7 @@ void TQListView::startDrag()
 	return;
 
     d->startDragItem = 0;
-    d->buttonDown = FALSE;
+    d->buttonDown = false;
 
     TQDragObject *drag = dragObject();
     if ( !drag )
@@ -7353,7 +7347,7 @@ TQListView::RenameAction TQListView::defaultRenameAction() const
 }
 
 /*!
-    Returns TRUE if an item is being renamed; otherwise returns FALSE.
+    Returns true if an item is being renamed; otherwise returns false.
 */
 
 bool TQListView::isRenaming() const
@@ -7791,7 +7785,7 @@ void TQListViewItemIterator::init( int iteratorFlags )
     // makes new global ptrdict if it doesn't exist
     if ( !qt_iteratorprivate_dict ) {
 	qt_iteratorprivate_dict = new TQPtrDict<TQListViewItemIteratorPrivate>;
-	qt_iteratorprivate_dict->setAutoDelete( TRUE );
+	qt_iteratorprivate_dict->setAutoDelete( true );
     }
 
     // sets flag, or inserts new TQListViewItemIteratorPrivate with flag
@@ -7839,59 +7833,59 @@ void TQListViewItemIterator::currentRemoved()
 }
 
 /*
-  returns TRUE if the item \a item matches all of the flags set for the iterator
+  returns true if the item \a item matches all of the flags set for the iterator
 */
 bool TQListViewItemIterator::matchesFlags( const TQListViewItem *item ) const
 {
     if ( !item )
-	return FALSE;
+	return false;
 
     int flags = d() ? d()->flags : 0;
 
     if ( flags == 0 )
-  	return TRUE;
+  	return true;
 
     if ( flags & Visible && !item->isVisible() )
-	return FALSE;
+	return false;
     if ( flags & Invisible && item->isVisible() )
-	return FALSE;
+	return false;
     if ( flags & Selected && !item->isSelected() )
-	return FALSE;
+	return false;
     if ( flags & Unselected && item->isSelected() )
-	return FALSE;
+	return false;
     if ( flags & Selectable && !item->isSelectable() )
-	return FALSE;
+	return false;
     if ( flags & NotSelectable && item->isSelectable() )
-	return FALSE;
+	return false;
     if ( flags & DragEnabled && !item->dragEnabled() )
-	return FALSE;
+	return false;
     if ( flags & DragDisabled && item->dragEnabled() )
-	return FALSE;
+	return false;
     if ( flags & DropEnabled && !item->dropEnabled() )
-	return FALSE;
+	return false;
     if ( flags & DropDisabled && item->dropEnabled() )
-	return FALSE;
+	return false;
     if ( flags & Expandable && !item->isExpandable() )
-	return FALSE;
+	return false;
     if ( flags & NotExpandable && item->isExpandable() )
-	return FALSE;
+	return false;
     if ( flags & Checked && !isChecked( item ) )
-	return FALSE;
+	return false;
     if ( flags & NotChecked && isChecked( item ) )
-	return FALSE;
+	return false;
 
-    return TRUE;
+    return true;
 }
 
 /*
   we want the iterator to check TQCheckListItems as well, so we provide this convenience function
-  that checks if the rtti() is 1 which means TQCheckListItem and if isOn is TRUE, returns FALSE otherwise.
+  that checks if the rtti() is 1 which means TQCheckListItem and if isOn is true, returns false otherwise.
 */
 bool TQListViewItemIterator::isChecked( const TQListViewItem *item ) const
 {
     if ( item->rtti() == 1 )
 	return ((const TQCheckListItem*)item)->isOn();
-    else return FALSE;
+    else return false;
 }
 
 void TQListView::handleItemChange( TQListViewItem *old, bool shift, bool control )
@@ -7901,17 +7895,17 @@ void TQListView::handleItemChange( TQListViewItem *old, bool shift, bool control
     } else if ( d->selectionMode == Extended ) {
 	if ( shift ) {
 	    selectRange( d->selectAnchor ? d->selectAnchor : old,
-			 d->focusItem, FALSE, TRUE, d->selectAnchor && !control );
+			 d->focusItem, false, true, d->selectAnchor && !control );
 	} else if ( !control ) {
 	    bool block = signalsBlocked();
-	    blockSignals( TRUE );
-	    selectAll( FALSE );
+	    blockSignals( true );
+	    selectAll( false );
 	    blockSignals( block );
-	    setSelected( d->focusItem, TRUE );
+	    setSelected( d->focusItem, true );
 	}
     } else if ( d->selectionMode == Multi ) {
 	if ( shift )
-	    selectRange( old, d->focusItem, TRUE, FALSE );
+	    selectRange( old, d->focusItem, true, false );
     }
 }
 
@@ -7920,14 +7914,14 @@ void TQListView::startRename()
     if ( !currentItem() )
 	return;
     currentItem()->startRename( d->pressedColumn );
-    d->buttonDown = FALSE;
+    d->buttonDown = false;
 }
 
-/* unselects items from to, including children, returns TRUE if any items were unselected */
+/* unselects items from to, including children, returns true if any items were unselected */
 bool TQListView::clearRange( TQListViewItem *from, TQListViewItem *to, bool includeFirst )
 {
     if ( !from || !to )
-	return FALSE;
+	return false;
 
     // Swap
     if ( from->itemPos() > to->itemPos() ) {
@@ -7944,13 +7938,13 @@ bool TQListView::clearRange( TQListViewItem *from, TQListViewItem *to, bool incl
     }
 
     // Clear items <from, to>
-    bool changed = FALSE;
+    bool changed = false;
 
     TQListViewItemIterator it( from );
     while ( it.current() ) {
 	if ( it.current()->isSelected() ) {
-	    it.current()->setSelected( FALSE );
-	    changed = TRUE;
+	    it.current()->setSelected( false );
+	    changed = true;
 	}
 	if ( it.current() == to )
 	    break;
@@ -7968,20 +7962,20 @@ void TQListView::selectRange( TQListViewItem *from, TQListViewItem *to, bool inv
 	return;
     if ( from == to && !includeFirst )
 	return;
-    bool swap = FALSE;
+    bool swap = false;
     if ( to == from->itemAbove() )
-	swap = TRUE;
+	swap = true;
     if ( !swap && from != to && from != to->itemAbove() ) {
 	TQListViewItemIterator it( from );
-	bool found = FALSE;
+	bool found = false;
 	for ( ; it.current(); ++it ) {
 	    if ( it.current() == to ) {
-		found = TRUE;
+		found = true;
 		break;
 	    }
 	}
 	if ( !found )
-	    swap = TRUE;
+	    swap = true;
     }
     if ( swap ) {
 	TQListViewItem *i = from;
@@ -7994,20 +7988,20 @@ void TQListView::selectRange( TQListViewItem *from, TQListViewItem *to, bool inv
 	    from = from->itemBelow();
     }
 
-    bool changed = FALSE;
+    bool changed = false;
     if ( clearSel ) {
 	TQListViewItemIterator it( firstChild() );
 	for ( ; it.current(); ++it ) {
 	    if ( it.current()->selected ) {
-		it.current()->setSelected( FALSE );
-		changed = TRUE;
+		it.current()->setSelected( false );
+		changed = true;
 	    }
 	}
 	it = TQListViewItemIterator( to );
 	for ( ; it.current(); ++it ) {
 	    if ( it.current()->selected ) {
-		it.current()->setSelected( FALSE );
-		changed = TRUE;
+		it.current()->setSelected( false );
+		changed = true;
 	    }
 	}
     }
@@ -8015,21 +8009,21 @@ void TQListView::selectRange( TQListViewItem *from, TQListViewItem *to, bool inv
     for ( TQListViewItem *i = from; i; i = i->itemBelow() ) {
 	if ( !invert ) {
 	    if ( !i->selected && i->isSelectable() ) {
-		i->setSelected( TRUE );
-		changed = TRUE;
+		i->setSelected( true );
+		changed = true;
 	    }
 	} else {
 	    bool sel = !i->selected;
 	    if ( ( (bool)i->selected != sel && sel && i->isSelectable() ) || !sel ) {
 		i->setSelected( sel );
-		changed = TRUE;
+		changed = true;
 	    }
 	}
 	if ( i == to )
 	    break;
     }
     if ( changed ) {
-	d->useDoubleBuffer = TRUE;
+	d->useDoubleBuffer = true;
 	triggerUpdate();
 	emit selectionChanged();
     }
@@ -8039,7 +8033,7 @@ void TQListView::selectRange( TQListViewItem *from, TQListViewItem *to, bool inv
 bool TQListView::selectRange( TQListViewItem *newItem, TQListViewItem *oldItem, TQListViewItem *anchorItem )
 {
     if ( !newItem || !oldItem || !anchorItem )
-	return FALSE;
+	return false;
 
     int  anchorPos = anchorItem ? anchorItem->itemPos() : 0,
 	 oldPos    = oldItem ? oldItem->itemPos() : 0,
@@ -8054,7 +8048,7 @@ bool TQListView::selectRange( TQListViewItem *newItem, TQListViewItem *oldItem, 
     }
 
     // removes the parts of the old selection that will no longer be selected
-    bool changed = FALSE;
+    bool changed = false;
     int topPos    = top ? top->itemPos() : 0,
 	bottomPos = bottom ? bottom->itemPos() : 0;
     if ( !(oldPos > topPos && oldPos < bottomPos) ) {
@@ -8069,7 +8063,7 @@ bool TQListView::selectRange( TQListViewItem *newItem, TQListViewItem *oldItem, 
     for ( ; lit.current(); ++lit ) {
 	if ( (bool)lit.current()->selected != d->select ) {
 	    lit.current()->setSelected( d->select );
-	    changed = TRUE;
+	    changed = true;
 	}
 	// Include bottom, then break
 	if ( lit.current() == bottom )
@@ -8159,7 +8153,7 @@ void TQListView::windowActivationChange( bool oldActive )
     function that calls setColumnWidth( \a column, 0 ).
 
     Note: The user may still be able to resize the hidden column using
-    the header handles. To prevent this, call setResizeEnabled(FALSE,
+    the header handles. To prevent this, call setResizeEnabled(false,
     \a column) on the list views header.
 
     \sa setColumnWidth()
@@ -8197,7 +8191,7 @@ void TQListView::adjustColumn( int col )
 
     d->h->adjustHeaderSize( oldw - w );
     if (oldw != w) {
-        d->fullRepaintOnComlumnChange = TRUE;
+        d->fullRepaintOnComlumnChange = true;
         d->h->resizeSection( col, w );
 	emit d->h->sizeChange( col, oldw, w);
     }

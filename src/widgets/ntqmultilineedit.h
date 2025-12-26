@@ -69,12 +69,12 @@ public:
 
     virtual void insertLine( const TQString &s, int line = -1 );
     virtual void insertAt( const TQString &s, int line, int col ) {
-	insertAt( s, line, col, FALSE );
+	insertAt( s, line, col, false );
     }
     virtual void insertAt( const TQString &s, int line, int col, bool mark );
     virtual void removeLine( int line );
     virtual void setCursorPosition( int line, int col ) {
-	setCursorPosition( line, col, FALSE );
+	setCursorPosition( line, col, false );
     }
     virtual void setCursorPosition( int line, int col, bool mark );
     bool atBeginning() const;
@@ -93,7 +93,7 @@ public:
     void cursorWordBackward( bool mark );
 
     // noops
-    bool autoUpdate() const { return TRUE; }
+    bool autoUpdate() const { return true; }
     virtual void setAutoUpdate( bool ) {}
 
     int totalWidth() const { return contentsWidth(); }
@@ -103,7 +103,7 @@ public:
     void setMaxLines( int ) {}
 
 public slots:
-    void deselect() { selectAll( FALSE ); }
+    void deselect() { selectAll( false ); }
 
 protected:
     TQPoint	cursorPoint() const;
@@ -112,15 +112,15 @@ protected:
     virtual void insertAndMark( const TQString&, bool mark );
     virtual void newLine();
     virtual void killLine();
-    virtual void pageUp( bool mark=FALSE );
-    virtual void pageDown( bool mark=FALSE );
-    virtual void cursorLeft( bool mark=FALSE, bool wrap = TRUE );
-    virtual void cursorRight( bool mark=FALSE, bool wrap = TRUE );
-    virtual void cursorUp( bool mark=FALSE );
-    virtual void cursorDown( bool mark=FALSE );
+    virtual void pageUp( bool mark=false );
+    virtual void pageDown( bool mark=false );
+    virtual void cursorLeft( bool mark=false, bool wrap = true );
+    virtual void cursorRight( bool mark=false, bool wrap = true );
+    virtual void cursorUp( bool mark=false );
+    virtual void cursorDown( bool mark=false );
     virtual void backspace();
-    virtual void home( bool mark=FALSE );
-    virtual void end( bool mark=FALSE );
+    virtual void home( bool mark=false );
+    virtual void end( bool mark=false );
 
     bool getMarkedRegion( int *line1, int *col1,
 			  int *line2, int *col2 ) const;

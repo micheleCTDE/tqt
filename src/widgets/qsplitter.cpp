@@ -193,7 +193,7 @@ TQCOORD TQSplitterLayoutStruct::getSizer( Orientation orient )
     resized, or set the stretch component of the \l sizePolicy.
 
     Although TQSplitter normally resizes the children only at the end
-    of a resize operation, if you call setOpaqueResize(TRUE) the
+    of a resize operation, if you call setOpaqueResize(true) the
     widgets are resized as often as possible.
 
     The initial distribution of size between the widgets is determined
@@ -251,7 +251,7 @@ TQSplitter::~TQSplitter()
 void TQSplitter::init()
 {
     d = new TQSplitterPrivate;
-    d->list.setAutoDelete( TRUE );
+    d->list.setAutoDelete( true );
     TQSizePolicy sp( TQSizePolicy::Expanding, TQSizePolicy::Preferred );
     if ( orient == Vertical )
 	sp.transpose();
@@ -358,11 +358,11 @@ TQSplitterLayoutStruct *TQSplitter::findWidget( TQWidget *w )
 
 /*
     Inserts the widget \a w at the end (or at the beginning if \a
-    prepend is TRUE) of the splitter's list of widgets.
+    prepend is true) of the splitter's list of widgets.
 
     It is the responsibility of the caller to make sure that \a w is
     not already in the splitter and to call recalcId() if needed. (If
-    \a prepend is TRUE, then recalcId() is very probably needed.)
+    \a prepend is true, then recalcId() is very probably needed.)
 */
 
 TQSplitterLayoutStruct *TQSplitter::addWidget( TQWidget *w, bool prepend )
@@ -377,7 +377,7 @@ TQSplitterLayoutStruct *TQSplitter::addWidget( TQWidget *w, bool prepend )
 	newHandle = new TQSplitterHandle( orientation(), this, tmp );
 	s->wid = newHandle;
 	newHandle->setId( d->list.count() );
-	s->isHandle = TRUE;
+	s->isHandle = true;
 	s->sizer = pick( newHandle->sizeHint() );
 	if ( prepend )
 	    d->list.prepend( s );
@@ -387,7 +387,7 @@ TQSplitterLayoutStruct *TQSplitter::addWidget( TQWidget *w, bool prepend )
     s = new TQSplitterLayoutStruct;
     s->resizeMode = DefaultResizeMode;
     s->wid = w;
-    s->isHandle = FALSE;
+    s->isHandle = false;
     if ( prepend )
 	d->list.prepend( s );
     else
@@ -485,7 +485,7 @@ bool TQSplitter::event( TQEvent *e )
     case TQEvent::Show:
 	if ( !d->firstShow )
 	    break;
-	d->firstShow = FALSE;
+	d->firstShow = false;
 	// fall through
     case TQEvent::LayoutHint:
 	recalc( isVisible() );
@@ -525,12 +525,12 @@ void TQSplitter::drawSplitter( TQPainter *p,
 int TQSplitter::idAfter( TQWidget* w ) const
 {
     TQSplitterLayoutStruct *s = d->list.first();
-    bool seen_w = FALSE;
+    bool seen_w = false;
     while ( s ) {
 	if ( s->isHandle && seen_w )
 	    return d->list.at();
 	if ( !s->isHandle && s->wid == w )
-	    seen_w = TRUE;
+	    seen_w = true;
 	s = d->list.next();
     }
     return 0;
@@ -561,11 +561,11 @@ void TQSplitter::moveSplitter( TQCOORD p, int id )
 
     if ( TQApplication::reverseLayout() && orient == Horizontal ) {
 	int q = p + s->wid->width();
-	doMove( FALSE, q, id - 1, -1, (q > oldP), (p > max) );
-	doMove( TRUE, q, id, -1, (q > oldP), (p < min) );
+	doMove( false, q, id - 1, -1, (q > oldP), (p > max) );
+	doMove( true, q, id, -1, (q > oldP), (p < min) );
     } else {
-	doMove( FALSE, p, id, +1, (p < oldP), (p > max) );
-	doMove( TRUE, p, id - 1, +1, (p < oldP), (p < min) );
+	doMove( false, p, id, +1, (p < oldP), (p > max) );
+	doMove( true, p, id - 1, +1, (p < oldP), (p < min) );
     }
     storeSizes();
 }
@@ -605,13 +605,13 @@ void TQSplitter::doMove( bool backwards, int pos, int id, int delta, bool upLeft
     int nextId = backwards ? id - delta : id + delta;
 
     if ( w->isHidden() ) {
-	doMove( backwards, pos, nextId, delta, upLeft, TRUE );
+	doMove( backwards, pos, nextId, delta, upLeft, true );
     } else {
 	if ( s->isHandle ) {
 	    int dd = s->getSizer( orient );
 	    int nextPos = backwards ? pos - dd : pos + dd;
 	    int left = backwards ? pos - dd : pos;
-	    setGeo( w, left, dd, TRUE );
+	    setGeo( w, left, dd, true );
 	    doMove( backwards, nextPos, nextId, delta, upLeft, mayCollapse );
 	} else {
 	    int dd = backwards ? pos - pick( topLeft(w) )
@@ -622,9 +622,9 @@ void TQSplitter::doMove( bool backwards, int pos, int id, int delta, bool upLeft
 	    } else {
 		dd = 0;
 	    }
-	    setGeo( w, backwards ? pos - dd : pos, dd, TRUE );
+	    setGeo( w, backwards ? pos - dd : pos, dd, true );
 	    doMove( backwards, backwards ? pos - dd : pos + dd, nextId, delta,
-		    upLeft, TRUE );
+		    upLeft, true );
 	}
     }
 }
@@ -771,7 +771,7 @@ int TQSplitter::adjustPos( int pos, int id, int *farMin, int *min, int *max,
 bool TQSplitter::collapsible( TQSplitterLayoutStruct *s )
 {
     if (pick(qSmartMinSize(s->wid)) == 1)
-        return FALSE;
+        return false;
     if ( s->collapsible != Default ) {
 	return (bool) s->collapsible;
     } else {
@@ -796,7 +796,7 @@ void TQSplitter::doResize()
 		a[i].maximumSize = 0;
 	    } else if ( s->isHandle ) {
 		a[i].sizeHint = a[i].minimumSize = a[i].maximumSize = s->sizer;
-		a[i].empty = FALSE;
+		a[i].empty = false;
 	    } else {
 		int mode = s->resizeMode;
 		int stretch = 1;
@@ -826,7 +826,7 @@ void TQSplitter::doResize()
 
 		a[i].minimumSize = pick( qSmartMinSize(s->wid) );
 		a[i].maximumSize = pick( s->wid->maximumSize() );
-		a[i].empty = FALSE;
+		a[i].empty = false;
 
 		if ( mode == Stretch ) {
 		    if ( s->getSizer(orient) > 1 )
@@ -851,7 +851,7 @@ void TQSplitter::doResize()
 
     for ( int i = 0; i < n; i++ ) {
 	TQSplitterLayoutStruct *s = d->list.at(i);
-	setGeo( s->wid, a[i].pos, a[i].size, FALSE );
+	setGeo( s->wid, a[i].pos, a[i].size, false );
     }
 }
 
@@ -863,7 +863,7 @@ void TQSplitter::recalc( bool update )
     int maxt = TQWIDGETSIZE_MAX;
     int mint = fi;
     int n = d->list.count();
-    bool first = TRUE;
+    bool first = true;
 
     /*
       Splitter handles before the first visible widget or right
@@ -881,15 +881,15 @@ void TQSplitter::recalc( bool update )
 		p->wid->setHidden( first || s->wid->isHidden() );
 
 	    if ( !s->wid->isHidden() )
-		first = FALSE;
+		first = false;
 	}
     }
 
-    bool empty = TRUE;
+    bool empty = true;
     for ( int j = 0; j < n; j++ ) {
 	TQSplitterLayoutStruct *s = d->list.at( j );
 	if ( !s->wid->isHidden() ) {
-	    empty = FALSE;
+	    empty = false;
 	    if ( s->isHandle ) {
 		minl += s->getSizer( orient );
 		maxl += s->getSizer( orient );
@@ -928,7 +928,7 @@ void TQSplitter::recalc( bool update )
     if ( update )
 	doResize();
     else
-	d->firstShow = TRUE;
+	d->firstShow = true;
 }
 
 /*!
@@ -987,11 +987,11 @@ void TQSplitter::setOpaqueResize( bool on )
 void TQSplitter::moveToFirst( TQWidget *w )
 {
     processChildEvents();
-    bool found = FALSE;
+    bool found = false;
     TQSplitterLayoutStruct *s = d->list.first();
     while ( s ) {
 	if ( s->wid == w ) {
-	    found = TRUE;
+	    found = true;
 	    TQSplitterLayoutStruct *p = d->list.prev();
 	    if ( p ) { // not already at first place
 		d->list.take(); // take p
@@ -1004,7 +1004,7 @@ void TQSplitter::moveToFirst( TQWidget *w )
 	s = d->list.next();
     }
     if ( !found )
-	addWidget( w, TRUE );
+	addWidget( w, true );
     recalcId();
 }
 
@@ -1016,11 +1016,11 @@ void TQSplitter::moveToFirst( TQWidget *w )
 void TQSplitter::moveToLast( TQWidget *w )
 {
     processChildEvents();
-    bool found = FALSE;
+    bool found = false;
     TQSplitterLayoutStruct *s = d->list.first();
     while ( s ) {
 	if ( s->wid == w ) {
-	    found = TRUE;
+	    found = true;
 	    d->list.take(); // take s
 	    TQSplitterLayoutStruct *p = d->list.current();
 	    if ( p ) { // the splitter handle after s
@@ -1284,7 +1284,7 @@ void TQSplitter::updateHandles()
 TQTextStream& operator<<( TQTextStream& ts, const TQSplitter& splitter )
 {
     TQSplitterLayoutStruct *s = splitter.d->list.first();
-    bool first = TRUE;
+    bool first = true;
     ts << "[";
 
     while ( s != 0 ) {
@@ -1299,7 +1299,7 @@ TQTextStream& operator<<( TQTextStream& ts, const TQSplitter& splitter )
 	    } else {
 		ts << s->getSizer( splitter.orientation() );
 	    }
-	    first = FALSE;
+	    first = false;
 	}
 	s = splitter.d->list.next();
     }
@@ -1352,7 +1352,7 @@ TQTextStream& operator>>( TQTextStream& ts, TQSplitter& splitter )
 		}
 		s->sizer = dim;
 		if ( dim == 0 )
-		    splitter.setGeo( s->wid, 0, 0, FALSE );
+		    splitter.setGeo( s->wid, 0, 0, false );
 	    }
 	    SKIP_SPACES();
 	    if ( line[i] == ',' ) {

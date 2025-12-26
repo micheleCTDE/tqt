@@ -197,8 +197,8 @@ TQMultiLineEdit::~TQMultiLineEdit()
 
 /*!
   If there is selected text, sets \a line1, \a col1, \a line2 and \a col2
-  to the start and end of the selected region and returns TRUE. Returns
-  FALSE if there is no selected text.
+  to the start and end of the selected region and returns true. Returns
+  false if there is no selected text.
  */
 bool TQMultiLineEdit::getMarkedRegion( int *line1, int *col1,
 				      int *line2, int *col2 ) const
@@ -206,7 +206,7 @@ bool TQMultiLineEdit::getMarkedRegion( int *line1, int *col1,
     int p1,c1, p2, c2;
     getSelection( &p1, &c1, &p2, &c2 );
     if ( p1 == -1 && c1 == -1 && p2 == -1 && c2 == -1 )
-	return FALSE;
+	return false;
     if ( line1 )
 	*line1 = p1;
     if ( col1 )
@@ -215,12 +215,12 @@ bool TQMultiLineEdit::getMarkedRegion( int *line1, int *col1,
 	*line2 = p2;
     if ( col2 )
 	*col2 = c2;
-    return TRUE;
+    return true;
 }
 
 
 /*!
-  Returns TRUE if there is selected text.
+  Returns true if there is selected text.
 */
 
 bool TQMultiLineEdit::hasMarkedText() const
@@ -239,7 +239,7 @@ TQString TQMultiLineEdit::markedText() const
 }
 
 /*!
-  Moves the cursor one page down.  If \a mark is TRUE, the text
+  Moves the cursor one page down.  If \a mark is true, the text
   is selected.
 */
 
@@ -250,7 +250,7 @@ void TQMultiLineEdit::pageDown( bool mark )
 
 
 /*!
-  Moves the cursor one page up.  If \a mark is TRUE, the text
+  Moves the cursor one page up.  If \a mark is true, the text
   is selected.
 */
 
@@ -284,7 +284,7 @@ void TQMultiLineEdit::removeLine( int paragraph )
 }
 
 /*!  Inserts \a str at the current cursor position and selects the
-  text if \a mark is TRUE.
+  text if \a mark is true.
 */
 
 void TQMultiLineEdit::insertAndMark( const TQString& str, bool mark )
@@ -326,7 +326,7 @@ void TQMultiLineEdit::backspace()
 
 
 /*!  Moves the text cursor to the left end of the line. If \a mark is
-  TRUE, text is selected toward the first position. If it is FALSE and the
+  true, text is selected toward the first position. If it is false and the
   cursor is moved, all selected text is unselected.
 
   \sa end()
@@ -338,7 +338,7 @@ void TQMultiLineEdit::home( bool mark )
 }
 
 /*!  Moves the text cursor to the right end of the line. If \a mark is
-  TRUE, text is selected toward the last position.  If it is FALSE and the
+  true, text is selected toward the last position.  If it is false and the
   cursor is moved, all selected text is unselected.
 
   \sa home()
@@ -359,14 +359,14 @@ void TQMultiLineEdit::end( bool mark )
   number \a line.  The parameters are adjusted to lie within the legal
   range.
 
-  If \a mark is FALSE, the selection is cleared. otherwise it is extended.
+  If \a mark is false, the selection is cleared. otherwise it is extended.
 
 */
 
 void TQMultiLineEdit::setCursorPosition( int line, int col, bool mark )
 {
     if ( !mark )
-	selectAll( FALSE );
+	selectAll( false );
     TQTextEdit::setCursorPosition( line, col );
     if ( mark )
 	document()->setSelectionEnd( TQTextDocument::Standard, *textCursor() );
@@ -426,7 +426,7 @@ bool TQMultiLineEdit::edited() const
     return isModified();
 }
 
-/*!  Moves the cursor one word to the right.  If \a mark is TRUE, the text
+/*!  Moves the cursor one word to the right.  If \a mark is true, the text
   is selected.
 
   \sa cursorWordBackward()
@@ -436,7 +436,7 @@ void TQMultiLineEdit::cursorWordForward( bool mark )
     moveCursor( MoveWordForward, mark );
 }
 
-/*!  Moves the cursor one word to the left.  If \a mark is TRUE, the
+/*!  Moves the cursor one word to the left.  If \a mark is true, the
   text is selected.
 
   \sa cursorWordForward()
@@ -454,7 +454,7 @@ void TQMultiLineEdit::cursorWordBackward( bool mark )
 /*!  Inserts string \a s at paragraph number \a line, after character
   number \a col in the paragraph.  If \a s contains newline
   characters, new lines are inserted.
-  If \a mark is TRUE the inserted string will be selected.
+  If \a mark is true the inserted string will be selected.
 
   The cursor position is adjusted.
  */
@@ -477,7 +477,7 @@ void TQMultiLineEdit::killLine()
     doKeyboardAction( ActionKill );
 }
 
-/*!  Moves the cursor one character to the left. If \a mark is TRUE,
+/*!  Moves the cursor one character to the left. If \a mark is true,
   the text is selected.
   The \a wrap parameter is currently ignored.
 
@@ -489,7 +489,7 @@ void TQMultiLineEdit::cursorLeft( bool mark, bool )
     moveCursor( MoveBackward, mark );
 }
 
-/*!  Moves the cursor one character to the right.  If \a mark is TRUE,
+/*!  Moves the cursor one character to the right.  If \a mark is true,
   the text is selected.
   The \a wrap parameter is currently ignored.
 
@@ -501,7 +501,7 @@ void TQMultiLineEdit::cursorRight( bool mark, bool )
     moveCursor( MoveForward, mark );
 }
 
-/*!  Moves the cursor up one line.  If \a mark is TRUE, the text is
+/*!  Moves the cursor up one line.  If \a mark is true, the text is
   selected.
 
   \sa cursorDown() cursorLeft() cursorRight()
@@ -513,7 +513,7 @@ void TQMultiLineEdit::cursorUp( bool mark )
 }
 
 /*!
-  Moves the cursor one line down.  If \a mark is TRUE, the text
+  Moves the cursor one line down.  If \a mark is true, the text
   is selected.
   \sa cursorUp() cursorLeft() cursorRight()
 */

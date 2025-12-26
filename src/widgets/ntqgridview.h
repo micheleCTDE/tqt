@@ -78,7 +78,7 @@ public:
     int rowAt( int y ) const;
     int columnAt( int x ) const;
 
-    void repaintCell( int row, int column, bool erase=TRUE );
+    void repaintCell( int row, int column, bool erase=true );
     void updateCell( int row, int column );
     void ensureCellVisible( int row, int column );
 

@@ -108,9 +108,9 @@ TQProgressBar::TQProgressBar( TQWidget *parent, const char *name, WFlags f )
       total_steps( 100 ),
       progress_val( -1 ),
       percentage( -1 ),
-      center_indicator( TRUE ),
-      auto_indicator( TRUE ),
-      percentage_visible( TRUE ),
+      center_indicator( true ),
+      auto_indicator( true ),
+      percentage_visible( true ),
       d( new TQProgressBarPrivate ),
       m_orientation( Horizontal )
 {
@@ -140,9 +140,9 @@ TQProgressBar::TQProgressBar( int totalSteps,
       total_steps( totalSteps ),
       progress_val( -1 ),
       percentage( -1 ),
-      center_indicator( TRUE ),
-      auto_indicator( TRUE ),
-      percentage_visible( TRUE ),
+      center_indicator( true ),
+      auto_indicator( true ),
+      percentage_visible( true ),
       d( new TQProgressBarPrivate ),
       m_orientation( Horizontal )
 {
@@ -171,7 +171,7 @@ void TQProgressBar::reset()
     progress_val = -1;
     percentage = -1;
     setIndicator(progress_str, progress_val, total_steps);
-    repaint( FALSE );
+    repaint( false );
 }
 
 
@@ -195,7 +195,7 @@ void TQProgressBar::setTotalSteps( int totalSteps )
 
     if ( isVisible() &&
 	 ( setIndicator(progress_str, progress_val, total_steps) || !total_steps ) )
-	repaint( FALSE );
+	repaint( false );
 }
 
 
@@ -217,7 +217,7 @@ void TQProgressBar::setProgress( int progress )
     setIndicator( progress_str, progress_val, total_steps );
 
     if ( isVisible() && repaintRequired() ) {
-        repaint( FALSE );
+        repaint( false );
         d->last_painted_progress = progress;
     }
 
@@ -283,23 +283,23 @@ TQSize TQProgressBar::minimumSizeHint() const
     \brief whether the indicator string should be centered
 
     Changing this property sets \l TQProgressBar::indicatorFollowsStyle
-    to FALSE. The default is TRUE.
+    to false. The default is true.
 */
 
 void TQProgressBar::setCenterIndicator( bool on )
 {
     if ( !auto_indicator && on == center_indicator )
 	return;
-    auto_indicator = FALSE;
+    auto_indicator = false;
     center_indicator = on;
-    repaint( FALSE );
+    repaint( false );
 }
 
 /*!
     \property TQProgressBar::indicatorFollowsStyle
     \brief whether the display of the indicator string should follow the GUI style
 
-    The default is TRUE.
+    The default is true.
 
     \sa centerIndicator
 */
@@ -309,14 +309,14 @@ void TQProgressBar::setIndicatorFollowsStyle( bool on )
     if ( on == auto_indicator )
 	return;
     auto_indicator = on;
-    repaint( FALSE );
+    repaint( false );
 }
 
 /*!
     \property TQProgressBar::percentageVisible
     \brief whether the current progress value is displayed
 
-    The default is TRUE.
+    The default is true.
 
     \sa centerIndicator, indicatorFollowsStyle
 */
@@ -325,7 +325,7 @@ void TQProgressBar::setPercentageVisible( bool on )
     if ( on == percentage_visible )
 	return;
     percentage_visible = on;
-    repaint( FALSE );
+    repaint( false );
 }
 
 /*!
@@ -406,7 +406,7 @@ void TQProgressBar::setOrientation(Orientation orient)
     text if you wish.
 
     To allow efficient repainting of the progress bar, this method
-    should return FALSE if the string is unchanged from the last call
+    should return false if the string is unchanged from the last call
     to this function.
 */
 
@@ -414,10 +414,10 @@ bool TQProgressBar::setIndicator( TQString & indicator, int progress,
 				 int totalSteps )
 {
     if ( !totalSteps )
-	return FALSE;
+	return false;
     if ( progress < 0 ) {
 	indicator = TQString::fromLatin1("");
-	return TRUE;
+	return true;
     } else {
 	// Get the values down to something usable.
 	if ( totalSteps > INT_MAX/1000 ) {
@@ -429,9 +429,9 @@ bool TQProgressBar::setIndicator( TQString & indicator, int progress,
 	if ( np != percentage ) {
 	    percentage = np;
 	    indicator.sprintf( "%d%%", np );
-	    return TRUE;
+	    return true;
 	} else {
-	    return FALSE;
+	    return false;
 	}
     }
 }
@@ -493,7 +493,7 @@ void TQProgressBar::drawContents( TQPainter *p )
 		m.rotate(-90.0);
 		m.translate((bar.height())*(-1.0), 0);
 
-		buffer.painter()->setWorldMatrix(m, TRUE);
+		buffer.painter()->setWorldMatrix(m, true);
 
 		const_cast<TQStyleControlElementData&>(ceData).rect = TQRect(ceData.rect.y(), ceData.rect.x(), ceData.rect.height(), ceData.rect.width());
 	}
@@ -502,7 +502,7 @@ void TQProgressBar::drawContents( TQPainter *p )
 			TQStyle::visualRect(style().subRect(TQStyle::SR_ProgressBarContents, ceData, elementFlags, this), ceData, elementFlags),
 			colorGroup(), flags, TQStyleOption(), this);
 
-	buffer.painter()->setWorldMatrix(oldMatrix, TRUE);
+	buffer.painter()->setWorldMatrix(oldMatrix, true);
 
 	if (percentageVisible()) {
 		style().drawControl(TQStyle::CE_ProgressBarLabel, buffer.painter(), this,

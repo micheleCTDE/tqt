@@ -60,7 +60,7 @@ class TQToolBoxButton : public TQButton
 {
 public:
     TQToolBoxButton( TQWidget *parent, const char *name )
-	: TQButton( parent, name ), selected( FALSE )
+	: TQButton( parent, name ), selected( false )
     {
 	setBackgroundMode(PaletteBackground);
 	setSizePolicy(TQSizePolicy::Preferred, TQSizePolicy::Minimum);
@@ -148,7 +148,7 @@ TQToolBoxPrivate::Page *TQToolBoxPrivate::page( int index )
 void TQToolBoxPrivate::updateTabs()
 {
     TQToolBoxButton *lastButton = currentPage ? currentPage->button : 0;
-    bool after = FALSE;
+    bool after = false;
     for ( PageList::ConstIterator i = pageList.constBegin(); i != pageList.constEnd(); ++i ) {
 	if (after) {
 	    (*i).button->setEraseColor((*i).widget->eraseColor());
@@ -211,7 +211,7 @@ void TQToolBoxButton::drawButton( TQPainter *p )
 
     if ( selected && style().styleHint( TQStyle::SH_ToolBox_SelectedPageTitleBold ) ) {
 	TQFont f( p->font() );
-	f.setBold( TRUE );
+	f.setBold( true );
 	p->setFont( f );
     }
 
@@ -430,10 +430,10 @@ void TQToolBox::setCurrentItem( TQWidget *item )
     if ( !c || d->currentPage == c )
 	return;
 
-    c->button->setSelected( TRUE );
+    c->button->setSelected( true );
     if ( d->currentPage ) {
 	d->currentPage->sv->hide();
-	d->currentPage->button->setSelected(FALSE);
+	d->currentPage->button->setSelected(false);
     }
     d->currentPage = c;
     d->currentPage->sv->show();
@@ -542,7 +542,7 @@ int TQToolBox::indexOf( TQWidget *item ) const
 }
 
 /*!
-    If \a enabled is TRUE then the item at position \a index is enabled; otherwise item
+    If \a enabled is true then the item at position \a index is enabled; otherwise item
     \a index is disabled.
 */
 
@@ -610,7 +610,7 @@ void TQToolBox::setItemToolTip( int index, const TQString &toolTip )
 }
 
 /*!
-    Returns TRUE if the item at position \a index is enabled; otherwise returns FALSE.
+    Returns true if the item at position \a index is enabled; otherwise returns false.
 */
 
 bool TQToolBox::isItemEnabled( int index ) const

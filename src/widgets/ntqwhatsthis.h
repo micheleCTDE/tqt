@@ -65,7 +65,7 @@ public:
     
     static void add( TQWidget *, const TQString &);
     static void remove( TQWidget * );
-    static TQString textFor( TQWidget *, const TQPoint & pos = TQPoint(), bool includeParents = FALSE );
+    static TQString textFor( TQWidget *, const TQPoint & pos = TQPoint(), bool includeParents = false );
 
     static TQToolButton * whatsThisButton( TQWidget * parent );
 

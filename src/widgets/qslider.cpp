@@ -182,7 +182,7 @@ void TQSlider::init()
     sliderVal = 0;
     clickOffset = 0;
     state = Idle;
-    track = TRUE;
+    track = true;
     ticks = NoMarks;
     tickInt = 0;
     setFocusPolicy( TabFocus  );
@@ -395,10 +395,10 @@ void TQSlider::reallyMoveSlider( int newPos )
 
     /* just the one repaint if no background */
     if (backgroundMode() == NoBackground)
-	repaint(newR | oldR, FALSE);
+	repaint(newR | oldR, false);
     else {
 	repaint(oldR.subtract(newR));
-	repaint(newR, FALSE);
+	repaint(newR, false);
     }
 }
 
@@ -462,7 +462,7 @@ void TQSlider::mousePressEvent( TQMouseEvent *e )
 	if ( !timer )
 	    timer = new TQTimer( this );
 	connect( timer, TQ_SIGNAL(timeout()), TQ_SLOT(repeatTimeout()) );
-	timer->start( thresholdTime, TRUE );
+	timer->start( thresholdTime, true );
     } else if ( ( orient == Horizontal && e->pos().x() > r.right() ) //### goodPart
 		|| ( orient == Vertical && e->pos().y() > r.bottom() ) ) {
 	if ( orient == Horizontal && TQApplication::reverseLayout() ) {
@@ -475,7 +475,7 @@ void TQSlider::mousePressEvent( TQMouseEvent *e )
 	if ( !timer )
 	    timer = new TQTimer( this );
 	connect( timer, TQ_SIGNAL(timeout()), TQ_SLOT(repeatTimeout()) );
-	timer->start( thresholdTime, TRUE );
+	timer->start( thresholdTime, true );
     }
     update( sliderRect() );
 }
@@ -716,7 +716,7 @@ void TQSlider::repeatTimeout()
 	connect( timer, TQ_SIGNAL(timeout()), TQ_SLOT(subtractStep()) );
     else if ( state == TimingUp )
 	connect( timer, TQ_SIGNAL(timeout()), TQ_SLOT(addStep()) );
-    timer->start( repeatTime, FALSE );
+    timer->start( repeatTime, false );
 }
 
 

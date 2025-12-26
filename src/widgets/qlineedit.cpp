@@ -125,7 +125,7 @@ struct TQLineEditPrivate : public TQt
     int hscroll;
     TQChar passwordChar; // obsolete
 
-    void finishChange( int validateFromState = -1, bool setModified = TRUE );
+    void finishChange( int validateFromState = -1, bool setModified = true );
 
     const TQValidator* validator;
     struct MaskInputData {
@@ -138,12 +138,12 @@ struct TQLineEditPrivate : public TQt
     TQChar blank;
     MaskInputData *maskData;
     inline int nextMaskBlank( int pos ) {
-	int c = findInMask( pos, TRUE, FALSE );
+	int c = findInMask( pos, true, false );
 	separator |= ( c != pos );
 	return ( c != -1 ?  c : maxLength );
     }
     inline int prevMaskBlank( int pos ) {
-	int c = findInMask( pos, FALSE, FALSE );
+	int c = findInMask( pos, false, false );
 	separator |= ( c != pos );
 	return ( c != -1 ? c : 0 );
     }
@@ -165,10 +165,10 @@ struct TQLineEditPrivate : public TQt
     TQValueVector<Command> history;
     void addCommand( const Command& cmd );
     void insert( const TQString& s );
-    void del( bool wasBackspace = FALSE );
+    void del( bool wasBackspace = false );
     void remove( int pos );
 
-    inline void separate() { separator = TRUE; }
+    inline void separate() { separator = true; }
     inline void undo( int until = -1 ) {
 	if ( !isUndoAvailable() )
 	    return;
@@ -201,7 +201,7 @@ struct TQLineEditPrivate : public TQt
 	    }
 	}
 	modified = ( undoState != 0 );
-	textDirty = TRUE;
+	textDirty = true;
     }
     inline void redo() {
 	if ( !isRedoAvailable() )
@@ -231,7 +231,7 @@ struct TQLineEditPrivate : public TQt
 		    break;
 	    }
 	}
-	textDirty = TRUE;
+	textDirty = true;
     }
     inline bool isUndoAvailable() const { return !readOnly && undoState; }
     inline bool isRedoAvailable() const { return !readOnly && undoState < (int)history.size(); }
@@ -246,16 +246,16 @@ struct TQLineEditPrivate : public TQt
     inline void deselect() { selDirty |= (selend > selstart); selstart = selend = 0; }
     void removeSelectedText();
 #ifndef TQT_NO_CLIPBOARD
-    void copy( bool clipboard = TRUE ) const;
+    void copy( bool clipboard = true ) const;
 #endif
     inline bool inSelection( int x ) const
-    { if ( selstart >= selend ) return FALSE;
+    { if ( selstart >= selend ) return false;
     int pos = xToPos( x, TQTextItem::OnCharacters );  return pos >= selstart && pos < selend; }
 
     // masking
     void parseInputMask( const TQString &maskFields );
     bool isValidInput( TQChar key, TQChar mask ) const;
-    TQString maskString( uint pos, const TQString &str, bool clear = FALSE ) const;
+    TQString maskString( uint pos, const TQString &str, bool clear = false ) const;
     TQString clearString( uint pos, uint len ) const;
     TQString stripString( const TQString &str ) const;
     int findInMask( int pos, bool forward, bool findSeparator, TQChar searchChar = TQChar() ) const;
@@ -270,7 +270,7 @@ struct TQLineEditPrivate : public TQt
     // complex text layout
     TQTextLayout textLayout;
     void updateTextLayout();
-    void moveCursor( int pos, bool mark = FALSE );
+    void moveCursor( int pos, bool mark = false );
     void setText( const TQString& txt );
     int xToPosInternal( int x, TQTextItem::CursorPosition ) const;
     int xToPos( int x, TQTextItem::CursorPosition = TQTextItem::BetweenCharacters ) const;
@@ -323,7 +323,7 @@ struct TQLineEditPrivate : public TQt
 
     By default, TQLineEdits have a frame as specified by the Windows
     and Motif style guides; you can turn it off by calling
-    setFrame(FALSE).
+    setFrame(false).
 
     The default key bindings are described below. The line edit also
     provides a context menu (usually invoked by a right mouse click)
@@ -476,7 +476,7 @@ TQLineEdit::~TQLineEdit()
 
     Note that setting this property clears the selection, clears the
     undo/redo history, moves the cursor to the end of the line and
-    resets the \c modified property to FALSE. The text is not
+    resets the \c modified property to false. The text is not
     validated when inserted with setText().
 
     The text is truncated to maxLength() length.
@@ -495,8 +495,8 @@ void TQLineEdit::setText( const TQString& text)
 {
     resetInputContext();
     d->setText( text );
-    d->modified = FALSE;
-    d->finishChange( -1, FALSE );
+    d->modified = false;
+    d->finishChange( -1, false );
 }
 
 
@@ -757,9 +757,9 @@ bool TQLineEdit::validateAndSet( const TQString &newText, int newPos,
 	d->selend = TQMAX( newMarkAnchor, newMarkDrag );
 	d->updateMicroFocusHint();
 	update();
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 }
 
 
@@ -806,9 +806,9 @@ void TQLineEdit::setAlignment( int flag )
 */
 
 /*!
-    Moves the cursor forward \a steps characters. If \a mark is TRUE
+    Moves the cursor forward \a steps characters. If \a mark is true
     each character moved over is added to the selection; if \a mark is
-    FALSE the selection is cleared.
+    false the selection is cleared.
 
     \sa cursorBackward()
 */
@@ -828,9 +828,9 @@ void TQLineEdit::cursorForward( bool mark, int steps )
 
 
 /*!
-    Moves the cursor back \a steps characters. If \a mark is TRUE each
+    Moves the cursor back \a steps characters. If \a mark is true each
     character moved over is added to the selection; if \a mark is
-    FALSE the selection is cleared.
+    false the selection is cleared.
 
     \sa cursorForward()
 */
@@ -840,7 +840,7 @@ void TQLineEdit::cursorBackward( bool mark, int steps )
 }
 
 /*!
-    Moves the cursor one word forward. If \a mark is TRUE, the word is
+    Moves the cursor one word forward. If \a mark is true, the word is
     also selected.
 
     \sa cursorWordBackward()
@@ -851,7 +851,7 @@ void TQLineEdit::cursorWordForward( bool mark )
 }
 
 /*!
-    Moves the cursor one word backward. If \a mark is TRUE, the word
+    Moves the cursor one word backward. If \a mark is true, the word
     is also selected.
 
     \sa cursorWordForward()
@@ -916,7 +916,7 @@ void TQLineEdit::del()
 
 /*!
     Moves the text cursor to the beginning of the line unless it is
-    already there. If \a mark is TRUE, text is selected towards the
+    already there. If \a mark is true, text is selected towards the
     first position; otherwise, any selected text is unselected if the
     cursor is moved.
 
@@ -930,7 +930,7 @@ void TQLineEdit::home( bool mark )
 
 /*!
     Moves the text cursor to the end of the line unless it is already
-    there. If \a mark is TRUE, text is selected towards the last
+    there. If \a mark is true, text is selected towards the last
     position; otherwise, any selected text is unselected if the cursor
     is moved.
 
@@ -948,18 +948,18 @@ void TQLineEdit::end( bool mark )
     \brief whether the line edit's contents has been modified by the user
 
     The modified flag is never read by TQLineEdit; it has a default value
-    of FALSE and is changed to TRUE whenever the user changes the line
+    of false and is changed to true whenever the user changes the line
     edit's contents.
 
     This is useful for things that need to provide a default value but
     do not start out knowing what the default should be (perhaps it
     depends on other fields on the form). Start the line edit without
     the best default, and when the default is known, if modified()
-    returns FALSE (the user hasn't entered any text), insert the
+    returns false (the user hasn't entered any text), insert the
     default value.
 
     Calling clearModified() or setText() resets the modified flag to
-    FALSE.
+    false.
 */
 
 bool TQLineEdit::isModified() const
@@ -968,13 +968,13 @@ bool TQLineEdit::isModified() const
 }
 
 /*!
-    Resets the modified flag to FALSE.
+    Resets the modified flag to false.
 
     \sa isModified()
 */
 void TQLineEdit::clearModified()
 {
-    d->modified = FALSE;
+    d->modified = false;
     d->history.clear();
     d->undoState = 0;
 }
@@ -997,8 +997,8 @@ void TQLineEdit::setEdited( bool on ) { d->modified = on; }
     \property TQLineEdit::hasSelectedText
     \brief whether there is any text selected
 
-    hasSelectedText() returns TRUE if some or all of the text has been
-    selected by the user; otherwise returns FALSE.
+    hasSelectedText() returns true if some or all of the text has been
+    selected by the user; otherwise returns false.
 
     \sa selectedText()
 */
@@ -1050,9 +1050,9 @@ bool TQLineEdit::getSelection( int *start, int *end )
     if ( d->hasSelectedText() && start && end ) {
 	*start = d->selstart;
 	*end = d->selend;
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 }
 
 
@@ -1127,25 +1127,25 @@ bool TQLineEdit::hasAcceptableInput() const
     TQString text = d->text;
     int cursor = d->cursor;
     if ( d->validator && d->validator->validate( text, cursor ) != TQValidator::Acceptable )
-	return FALSE;
+	return false;
 #endif
 
     if ( !d->maskData )
-	return TRUE;
+	return true;
 
     if ( d->text.length() != (uint)d->maxLength )
- 	return FALSE;
+ 	return false;
 
     for ( uint i=0; i < (uint)d->maxLength; i++) {
 	if ( d->maskData[i].separator ) {
 	    if ( d->text[(int)i] != d->maskData[i].maskChar )
-		return FALSE;
+		return false;
 	} else {
 	    if ( !d->isValidInput( d->text[(int)i], d->maskData[i].maskChar ) )
-		return FALSE;
+		return false;
 	}
     }
-    return TRUE;
+    return true;
 }
 
 
@@ -1228,7 +1228,7 @@ void TQLineEdit::setInputMask( const TQString &inputMask )
 void TQLineEdit::selectAll()
 {
     d->selstart = d->selend = d->cursor = 0;
-    d->moveCursor( d->text.length(), TRUE );
+    d->moveCursor( d->text.length(), true );
 }
 
 /*!
@@ -1291,7 +1291,7 @@ void TQLineEdit::undo()
 {
     resetInputContext();
     d->undo();
-    d->finishChange( -1, FALSE );
+    d->finishChange( -1, false );
 }
 
 /*!
@@ -1462,7 +1462,7 @@ bool TQLineEdit::event( TQEvent * e )
 #ifndef TQT_NO_DRAGANDDROP
 	} else if ( timerId == d->dndTimer ) {
 	    if( !d->drag() )
-                return TRUE;
+                return true;
 #endif
 	} else if ( timerId == d->tripleClickTimer ) {
 	    killTimer( d->tripleClickTimer );
@@ -1528,7 +1528,7 @@ void TQLineEdit::mouseMoveEvent( TQMouseEvent * e )
 	} else
 #endif
 	{
-	    d->moveCursor( d->xToPos( e->pos().x() ), TRUE );
+	    d->moveCursor( d->xToPos( e->pos().x() ), true );
 	}
     }
 }
@@ -1552,7 +1552,7 @@ void TQLineEdit::mouseReleaseEvent( TQMouseEvent* e )
 #ifndef TQT_NO_CLIPBOARD
     if (TQApplication::clipboard()->supportsSelection() ) {
 	if ( e->button() == LeftButton ) {
-	    d->copy( FALSE );
+	    d->copy( false );
 	} else if ( !d->readOnly && e->button() == MidButton ) {
 	    d->deselect();
 	    insert( TQApplication::clipboard()->text( TQClipboard::Selection ) );
@@ -1575,7 +1575,7 @@ void TQLineEdit::mouseDoubleClickEvent( TQMouseEvent* e )
 	int end = d->textLayout.nextCursorPosition( d->cursor, TQTextLayout::SkipWords );
 	while ( end > d->cursor && d->text[end-1].isSpace() )
 	    --end;
-	d->moveCursor( end, TRUE );
+	d->moveCursor( end, true );
 	d->tripleClickTimer = startTimer( TQApplication::doubleClickInterval() );
 	d->tripleClick = e->pos();
     }
@@ -1603,7 +1603,7 @@ void TQLineEdit::mouseDoubleClickEvent( TQMouseEvent* e )
 
 void TQLineEdit::keyPressEvent( TQKeyEvent * e )
 {
-    d->setCursorVisible( TRUE );
+    d->setCursorVisible( true );
     if ( e->key() == Key_Enter || e->key() == Key_Return ) {
 	const TQValidator * v = d->validator;
 	if ( hasAcceptableInput() ) {
@@ -1649,7 +1649,7 @@ void TQLineEdit::keyPressEvent( TQKeyEvent * e )
 	    return;
 	}
     }
-    bool unknown = FALSE;
+    bool unknown = false;
     if ( e->state() & ControlButton ) {
 	switch ( e->key() ) {
 	case Key_A:
@@ -1717,13 +1717,13 @@ void TQLineEdit::keyPressEvent( TQKeyEvent * e )
 #endif
 	case Key_Delete:
 	    if ( !d->readOnly ) {
-		cursorWordForward( TRUE );
+		cursorWordForward( true );
 		del();
 	    }
 	    break;
 	case Key_Backspace:
 	    if ( !d->readOnly ) {
-		cursorWordBackward( TRUE );
+		cursorWordBackward( true );
 		del();
 	    }
 	    break;
@@ -1754,7 +1754,7 @@ void TQLineEdit::keyPressEvent( TQKeyEvent * e )
 		redo();
 	    break;
 	default:
-	    unknown = TRUE;
+	    unknown = true;
 	}
     } else { // ### check for *no* modifier
 	switch ( e->key() ) {
@@ -1800,7 +1800,7 @@ void TQLineEdit::keyPressEvent( TQKeyEvent * e )
 	    if ( !d->readOnly && e->state() & ShiftButton )
 		paste();
 	    else
-		unknown = TRUE;
+		unknown = true;
 	    break;
 #endif
 	case Key_F14: // Undo key on Sun keyboards
@@ -1823,7 +1823,7 @@ void TQLineEdit::keyPressEvent( TQKeyEvent * e )
 	    break;
 #endif
 	default:
-	    unknown = TRUE;
+	    unknown = true;
 	}
     }
     if ( e->key() == Key_Direction_L || e->key() == Key_Direction_R ) {
@@ -1856,10 +1856,10 @@ bool TQLineEdit::sendMouseEventToInputContext( TQMouseEvent *e )
 	    TQWidget::sendMouseEventToInputContext( -1, e->type(),
 						   e->button(), e->state() );
 	}
-	return TRUE;
+	return true;
     }
 #endif
-    return FALSE;
+    return false;
 }
 
 
@@ -1904,7 +1904,7 @@ void TQLineEdit::imEndEvent( TQIMEvent *e )
     }
     d->text.remove( d->imstart, d->imend - d->imstart );
     d->cursor = d->imselstart = d->imselend = d->imend = d->imstart;
-    d->textDirty = TRUE;
+    d->textDirty = true;
     insert( e->text() );
 }
 
@@ -1922,7 +1922,7 @@ void TQLineEdit::focusInEvent( TQFocusEvent* )
 	d->cursorTimer = cft ? startTimer( cft/2 ) : -1;
     }
     if( !hasSelectedText() || style().styleHint( TQStyle::SH_BlinkCursorWhenTextSelected ) )
-	d->setCursorVisible( TRUE );
+	d->setCursorVisible( true );
     if ( d->hasIMSelection() )
 	d->cursor = d->imselstart;
     d->updateMicroFocusHint();
@@ -1936,7 +1936,7 @@ void TQLineEdit::focusOutEvent( TQFocusEvent* )
     if ( TQFocusEvent::reason() != TQFocusEvent::ActiveWindow &&
 	 TQFocusEvent::reason() != TQFocusEvent::Popup )
 	deselect();
-    d->setCursorVisible( FALSE );
+    d->setCursorVisible( false );
     if ( d->cursorTimer > 0 )
 	killTimer( d->cursorTimer );
     d->cursorTimer = 0;
@@ -2088,7 +2088,7 @@ void TQLineEdit::drawContents( TQPainter *p )
 	    p->setPen( paletteBackgroundColor() );
 	    p->drawTextItem( topLeft, ti, textflags );
 	    p->restore();
-            supressCursor = TRUE;
+            supressCursor = true;
 	}
 
 	// overwrite cursor
@@ -2102,7 +2102,7 @@ void TQLineEdit::drawContents( TQPainter *p )
 	    p->setPen( paletteBackgroundColor() );
 	    p->drawTextItem( topLeft, ti, textflags );
 	    p->restore();
-	    supressCursor = TRUE;
+	    supressCursor = true;
 	}
     }
 
@@ -2116,7 +2116,7 @@ void TQLineEdit::drawContents( TQPainter *p )
 	TQPoint to = from + TQPoint( 0, lineRect.height() );
 	p->drawLine( from, to );
 	if ( hasRightToLeft ) {
-	    bool rtl = ci.isValid() ? ci.isRightToLeft() : TRUE;
+	    bool rtl = ci.isValid() ? ci.isRightToLeft() : true;
 	    to = from + TQPoint( (rtl ? -2 : 2), 2 );
 	    p->drawLine( from, to );
 	    from.ry() += 4;
@@ -2135,7 +2135,7 @@ void TQLineEdit::dragMoveEvent( TQDragMoveEvent *e )
     if ( !d->readOnly && TQTextDrag::canDecode(e) ) {
 	e->acceptAction();
 	d->cursor = d->xToPos( e->pos().x() );
-	d->cursorVisible = TRUE;
+	d->cursorVisible = true;
 	update();
     }
 }
@@ -2150,7 +2150,7 @@ void TQLineEdit::dragEnterEvent( TQDragEnterEvent * e )
 void TQLineEdit::dragLeaveEvent( TQDragLeaveEvent *)
 {
     if ( d->cursorVisible ) {
-	d->cursorVisible = FALSE;
+	d->cursorVisible = false;
 	update();
     }
 }
@@ -2173,7 +2173,7 @@ void TQLineEdit::dropEvent( TQDropEvent* e )
 	int selStart = d->cursor;
 	int oldSelStart = d->selstart;
 	int oldSelEnd = d->selend;
-	d->cursorVisible = FALSE;
+	d->cursorVisible = false;
 	e->acceptAction();
 	insert( str );
 	if ( e->source() == this ) {
@@ -2203,7 +2203,7 @@ bool TQLineEditPrivate::drag()
     TQGuardedPtr<TQLineEdit> gptr = q;
     bool r = tdo->drag();
     if ( !gptr )
-        return FALSE;
+        return false;
 
     // ### fix the check TQDragObject::target() != q in TQt4 (should not be needed)
     if ( r && !readOnly && TQDragObject::target() != q ) {
@@ -2214,7 +2214,7 @@ bool TQLineEditPrivate::drag()
 #ifndef TQT_NO_CURSOR
     q->setCursor( readOnly ? arrowCursor : ibeamCursor );
 #endif
-    return TRUE;
+    return true;
 }
 
 #endif // TQT_NO_DRAGANDDROP
@@ -2297,9 +2297,9 @@ TQPopupMenu *TQLineEdit::createPopupMenu()
     popup->setItemEnabled( id - IdCopy, d->hasSelectedText() );
     popup->setItemEnabled( id - IdPaste, !d->readOnly && !TQApplication::clipboard()->text().isEmpty() );
 #else
-    popup->setItemVisible( id - IdCut, FALSE );
-    popup->setItemVisible( id - IdCopy, FALSE );
-    popup->setItemVisible( id - IdPaste, FALSE );
+    popup->setItemVisible( id - IdCut, false );
+    popup->setItemVisible( id - IdCopy, false );
+    popup->setItemVisible( id - IdPaste, false );
 #endif
     popup->setItemEnabled( id - IdClear, !d->readOnly && !d->text.isEmpty() );
     popup->setItemEnabled( id - IdSelectAll, !d->text.isEmpty() && !d->allSelected() );
@@ -2387,15 +2387,15 @@ void TQLineEditPrivate::init( const TQString& txt )
     q->setCursor( readOnly ? arrowCursor : ibeamCursor );
 #endif
     q->setFocusPolicy( TQWidget::StrongFocus );
-    q->setInputMethodEnabled( TRUE );
+    q->setInputMethodEnabled( true );
     //   Specifies that this widget can use more, but is able to survive on
     //   less, horizontal space; and is fixed vertically.
     q->setSizePolicy( TQSizePolicy( TQSizePolicy::Expanding, TQSizePolicy::Fixed ) );
     q->setBackgroundMode( PaletteBase );
-    q->setKeyCompression( TRUE );
-    q->setMouseTracking( TRUE );
-    q->setAcceptDrops( TRUE );
-    q->setFrame( TRUE );
+    q->setKeyCompression( true );
+    q->setMouseTracking( true );
+    q->setAcceptDrops( true );
+    q->setFrame( true );
     text = txt;
     updateTextLayout();
     cursor = text.length();
@@ -2501,15 +2501,15 @@ void TQLineEditPrivate::moveCursor( int pos, bool mark )
 	cursor = pos;
 	q->update();
     } else {
-	setCursorVisible( FALSE );
+	setCursorVisible( false );
 	cursor = pos;
-	setCursorVisible( TRUE );
+	setCursorVisible( true );
     }
     updateMicroFocusHint();
     if ( mark && !q->style().styleHint( TQStyle::SH_BlinkCursorWhenTextSelected ) )
-	setCursorVisible( FALSE );
+	setCursorVisible( false );
     if ( mark || selDirty ) {
-	selDirty = FALSE;
+	selDirty = false;
 	emit q->selectionChanged();
     }
 }
@@ -2520,7 +2520,7 @@ void TQLineEditPrivate::finishChange( int validateFromState, bool setModified )
     if ( textDirty ) {
 	// do validation
 	bool wasValidInput = validInput;
-	validInput = TRUE;
+	validInput = true;
 #ifndef TQT_NO_VALIDATOR
 	if ( validator && validateFromState >= 0 ) {
 	    TQString textCopy = text;
@@ -2539,16 +2539,16 @@ void TQLineEditPrivate::finishChange( int validateFromState, bool setModified )
 	if ( validateFromState >= 0 && wasValidInput && !validInput ) {
 	    undo( validateFromState );
 	    history.resize( undoState );
-	    validInput = TRUE;
-	    textDirty = setModified = FALSE;
+	    validInput = true;
+	    textDirty = setModified = false;
 	}
 	updateTextLayout();
 	updateMicroFocusHint();
 	lineDirty |= textDirty;
 	if ( setModified )
-	    modified = TRUE;
+	    modified = true;
 	if ( textDirty ) {
-	    textDirty = FALSE;
+	    textDirty = false;
 	    emit q->textChanged( maskData ? stripString(text) : text );
 	}
 #if defined(QT_ACCESSIBILITY_SUPPORT)
@@ -2556,7 +2556,7 @@ void TQLineEditPrivate::finishChange( int validateFromState, bool setModified )
 #endif
     }
     if ( selDirty ) {
-	selDirty = FALSE;
+	selDirty = false;
 	emit q->selectionChanged();
     }
     if ( lineDirty || !setModified )
@@ -2568,7 +2568,7 @@ void TQLineEditPrivate::setText( const TQString& txt )
     deselect();
     TQString oldText = text;
     if ( maskData ) {
-	text = maskString( 0, txt, TRUE );
+	text = maskString( 0, txt, true );
 	text += clearString( text.length(), maxLength - text.length() );
     } else {
  	text = txt.isEmpty() ? txt : txt.left( maxLength );
@@ -2601,7 +2601,7 @@ void TQLineEditPrivate::addCommand( const Command& cmd )
     } else {
 	history.resize( undoState + 1);
     }
-    separator = FALSE;
+    separator = false;
     history[ undoState++ ] = cmd;
 }
 
@@ -2622,7 +2622,7 @@ void TQLineEditPrivate::insert( const TQString& s )
 	for ( int i = 0; i < (int) s.left(remaining).length(); ++i )
 	    addCommand( Command( Insert, cursor++, s.at(i) ) );
     }
-    textDirty = TRUE;
+    textDirty = true;
 }
 
 void TQLineEditPrivate::del( bool wasBackspace )
@@ -2635,7 +2635,7 @@ void TQLineEditPrivate::del( bool wasBackspace )
 	} else {
 	    text.remove( cursor, 1 );
 	}
-	textDirty = TRUE;
+	textDirty = true;
     }
 }
 
@@ -2665,7 +2665,7 @@ void TQLineEditPrivate::removeSelectedText()
 	if ( cursor > selstart )
 	    cursor -= TQMIN( cursor, selend ) - selstart;
 	deselect();
-	textDirty = TRUE;
+	textDirty = true;
     }
 }
 
@@ -2709,17 +2709,17 @@ void TQLineEditPrivate::parseInputMask( const TQString &maskFields )
     MaskInputData::Casemode m = MaskInputData::NoCaseMode;
     c = 0;
     bool s;
-    bool escape = FALSE;
+    bool escape = false;
     int index = 0;
     for ( i = 0; i < inputMask.length(); i++ ) {
 	c = inputMask.at(i);
 	if ( escape ) {
-	    s = TRUE;
+	    s = true;
 	    maskData[ index ].maskChar = c;
 	    maskData[ index ].separator = s;
 	    maskData[ index ].caseMode = m;
 	    index++;
-	    escape = FALSE;
+	    escape = false;
 	} else if ( c == '<' || c == '>' || c == '!') {
 	    switch ( c ) {
 	    case '<':
@@ -2745,12 +2745,12 @@ void TQLineEditPrivate::parseInputMask( const TQString &maskFields )
 	    case 'D':
 	    case 'd':
 	    case '#':
-		s = FALSE;
+		s = false;
 		break;
 	    case '\\':
-		escape = TRUE;
+		escape = true;
 	    default:
-		s = TRUE;
+		s = true;
 		break;
 	    }
 
@@ -2772,58 +2772,58 @@ bool TQLineEditPrivate::isValidInput( TQChar key, TQChar mask ) const
     switch ( mask ) {
     case 'A':
 	if ( key.isLetter() && key != blank )
-	    return TRUE;
+	    return true;
 	break;
     case 'a':
 	if ( key.isLetter() || key == blank )
-	    return TRUE;
+	    return true;
 	break;
     case 'N':
 	if ( key.isLetterOrNumber() && key != blank )
-	    return TRUE;
+	    return true;
 	break;
     case 'n':
 	if ( key.isLetterOrNumber() || key == blank )
-	    return TRUE;
+	    return true;
 	break;
     case 'X':
 	if ( key.isPrint() && key != blank )
-	    return TRUE;
+	    return true;
 	break;
     case 'x':
 	if ( key.isPrint() || key == blank )
-	    return TRUE;
+	    return true;
 	break;
     case '9':
 	if ( key.isNumber() && key != blank )
-	    return TRUE;
+	    return true;
 	break;
     case '0':
 	if ( key.isNumber() || key == blank )
-	    return TRUE;
+	    return true;
 	break;
     case 'D':
 	if ( key.isNumber() && key.digitValue() > 0 && key != blank )
-	    return TRUE;
+	    return true;
 	break;
     case 'd':
 	if ( (key.isNumber() && key.digitValue() > 0) || key == blank )
-	    return TRUE;
+	    return true;
 	break;
     case '#':
 	if ( key.isNumber() || key == '+' || key == '-' || key == blank )
-	    return TRUE;
+	    return true;
 	break;
     default:
 	break;
     }
-    return FALSE;
+    return false;
 }
 
 /*
   Applies the inputMask on \a str starting from position \a pos in the mask. \a clear
-  specifies from where characters should be gotten when a separator is met in \a str - TRUE means
-  that blanks will be used, FALSE that previous input is used.
+  specifies from where characters should be gotten when a separator is met in \a str - true means
+  that blanks will be used, false that previous input is used.
   Calling this when no inputMask is set is undefined.
 */
 TQString TQLineEditPrivate::maskString( uint pos, const TQString &str, bool clear) const
@@ -2859,7 +2859,7 @@ TQString TQLineEditPrivate::maskString( uint pos, const TQString &str, bool clea
 		    ++i;
 		} else {
 		    // search for separator first
-		    int n = findInMask( i, TRUE, TRUE, str[(int)strIndex] );
+		    int n = findInMask( i, true, true, str[(int)strIndex] );
 		    if ( n != -1 ) {
 			if ( str.length() != 1 || i == 0 || (i > 0 && (!maskData[i-1].separator || maskData[i-1].maskChar != str[(int)strIndex])) ) {
 			    s += fill.mid( i, n-i+1 );
@@ -2867,7 +2867,7 @@ TQString TQLineEditPrivate::maskString( uint pos, const TQString &str, bool clea
 			}
 		    } else {
 			// search for valid blank if not
-			n = findInMask( i, TRUE, FALSE, str[(int)strIndex] );
+			n = findInMask( i, true, false, str[(int)strIndex] );
 			if ( n != -1 ) {
 			    s += fill.mid( i, n-i );
 			    switch ( maskData[ n ].caseMode ) {

@@ -200,10 +200,10 @@ void TQSyntaxHighlighter::rehighlight()
     while ( s ) {
 	s->invalidate( 0 );
 	s->state = -1;
-	s->needPreProcess = TRUE;
+	s->needPreProcess = true;
 	s = s->next();
     }
-    edit->repaintContents( FALSE );
+    edit->repaintContents( false );
 }
 
 /*!

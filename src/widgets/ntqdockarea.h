@@ -88,7 +88,7 @@ protected:
 
 private:
     void init();
-    int layoutItems( const TQRect&, bool testonly = FALSE );
+    int layoutItems( const TQRect&, bool testonly = false );
     TQt::Orientation orient;
     bool dirty;
     int cached_width, cached_height;
@@ -123,7 +123,7 @@ public:
     ~TQDockArea();
 
     void moveDockWindow( TQDockWindow *w, const TQPoint &globalPos, const TQRect &rect, bool swap );
-    void removeDockWindow( TQDockWindow *w, bool makeFloating, bool swap, bool fixNewLines = TRUE );
+    void removeDockWindow( TQDockWindow *w, bool makeFloating, bool swap, bool fixNewLines = true );
     void moveDockWindow( TQDockWindow *w, int index = -1 );
     bool hasDockWindow( TQDockWindow *w, int *index = 0 );
 

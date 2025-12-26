@@ -73,15 +73,15 @@ class TQMainWindowPrivate
 {
 public:
     TQMainWindowPrivate()
-	:  mb(0), sb(0), ttg(0), mc(0), tll(0), mwl(0), ubp( FALSE ), utl( FALSE ),
-	   justify( FALSE ), movable( TRUE ), opaque( FALSE ), dockMenu( TRUE )
+	:  mb(0), sb(0), ttg(0), mc(0), tll(0), mwl(0), ubp( false ), utl( false ),
+	   justify( false ), movable( true ), opaque( false ), dockMenu( true )
     {
-	docks.insert( TQt::DockTop, TRUE );
-	docks.insert( TQt::DockBottom, TRUE );
-	docks.insert( TQt::DockLeft, TRUE );
-	docks.insert( TQt::DockRight, TRUE );
-	docks.insert( TQt::DockMinimized, FALSE );
-	docks.insert( TQt::DockTornOff, TRUE );
+	docks.insert( TQt::DockTop, true );
+	docks.insert( TQt::DockBottom, true );
+	docks.insert( TQt::DockLeft, true );
+	docks.insert( TQt::DockRight, true );
+	docks.insert( TQt::DockMinimized, false );
+	docks.insert( TQt::DockTornOff, true );
     }
 
     ~TQMainWindowPrivate()
@@ -138,7 +138,7 @@ public:
     void setLeftDock( TQDockArea *l );
     void setRightDock( TQDockArea *r );
     void setCentralWidget( TQWidget *w );
-    bool hasHeightForWidth() const { return FALSE; }
+    bool hasHeightForWidth() const { return false; }
     TQSize sizeHint() const;
     TQSize minimumSize() const;
     TQLayoutIterator iterator();
@@ -152,7 +152,7 @@ protected:
     }
 
 private:
-    int layoutItems( const TQRect&, bool testonly = FALSE );
+    int layoutItems( const TQRect&, bool testonly = false );
     int extraPixels() const;
 
     TQDockArea *left, *right;
@@ -307,8 +307,8 @@ public:
 	setFixedHeight( style().pixelMetric( TQStyle::PM_DockWindowHandleExtent,
 					     this ) + 3 );
 	pressedHandle = -1;
-	pressed = FALSE;
-	setMouseTracking( TRUE );
+	pressed = false;
+	setMouseTracking( true );
 	win = parent;
 #ifndef TQT_NO_TOOLTIP
 	tip = new TQHideToolTip( this );
@@ -351,7 +351,7 @@ protected:
     }
 
     void mousePressEvent( TQMouseEvent *e ) {
-	pressed = TRUE;
+	pressed = true;
 	if ( !children() || children()->isEmpty() )
 	    return;
 	mouseMoveEvent( e );
@@ -385,7 +385,7 @@ protected:
 		    int old = pressedHandle;
 		    pressedHandle = i;
 		    if ( pressedHandle != old )
-			repaint( TRUE );
+			repaint( true );
 		    return;
 		}
 		x += 30;
@@ -394,11 +394,11 @@ protected:
 	int old = pressedHandle;
 	pressedHandle = -1;
 	if ( old != -1 )
-	    repaint( TRUE );
+	    repaint( true );
     }
 
     void mouseReleaseEvent( TQMouseEvent *e ) {
-	pressed = FALSE;
+	pressed = false;
 	if ( pressedHandle == -1 )
 	    return;
 	if ( !children() || children()->isEmpty() )
@@ -414,7 +414,7 @@ protected:
 	    }
 	}
 	pressedHandle = -1;
-	repaint( FALSE );
+	repaint( false );
     }
 
     bool eventFilter( TQObject *o, TQEvent *e ) {
@@ -428,9 +428,9 @@ protected:
     }
 
     void updateState() {
-	bool visible = TRUE;
+	bool visible = true;
 	if ( !children() || children()->isEmpty() ) {
-	    visible = FALSE;
+	    visible = false;
 	} else {
 	    TQObjectListIt it( *children() );
 	    TQObject *o;
@@ -440,12 +440,12 @@ protected:
 		if ( !dw )
 		    continue;
 		if ( dw->isHidden() ) {
-		    visible = FALSE;
+		    visible = false;
 		    continue;
 		}
 		if ( !dw->isVisible() )
 		    continue;
-		visible = TRUE;
+		visible = true;
 		break;
 	    }
 	}
@@ -454,7 +454,7 @@ protected:
 	    show();
 	else
 	    hide();
-	win->triggerLayout( FALSE );
+	win->triggerLayout( false );
 	update();
     }
 
@@ -719,7 +719,7 @@ void TQHideToolTip::maybeTip( const TQPoint &pos )
     lineUpDockWindows(). Pointers to the dock areas are available from
     topDock(), leftDock(), rightDock() and bottomDock(). A customize
     menu item is added to the pop up dock window menu if
-    isCustomizable() returns TRUE; it returns FALSE by default.
+    isCustomizable() returns true; it returns false by default.
     Reimplement isCustomizable() and customize() if you want to offer
     this extra menu item, for example, to allow the user to change
     settings relating to the main window and its toolbars and dock
@@ -732,12 +732,12 @@ void TQHideToolTip::maybeTip( const TQPoint &pos )
 
     \code
     TQToolBar *tb = new TQToolBar( this );
-    addDockWindow( tb, tr( "Menubar" ), Top, FALSE );
+    addDockWindow( tb, tr( "Menubar" ), Top, false );
     TQMenuBar *mb = new TQMenuBar( tb );
     mb->setFrameStyle( TQFrame::NoFrame );
     tb->setStretchableWidget( mb );
-    setDockEnabled( tb, Left, FALSE );
-    setDockEnabled( tb, Right, FALSE );
+    setDockEnabled( tb, Left, false );
+    setDockEnabled( tb, Right, false );
     \endcode
 
     An application with multiple dock windows can choose to save the
@@ -836,12 +836,12 @@ void TQHideToolTip::maybeTip( const TQPoint &pos )
 
 /*!
     \obsolete
-    \fn void TQMainWindow::addToolBar( TQDockWindow *, Dock = Top, bool newLine = FALSE );
+    \fn void TQMainWindow::addToolBar( TQDockWindow *, Dock = Top, bool newLine = false );
 */
 
 /*!
     \obsolete
-    \overload void TQMainWindow::addToolBar( TQDockWindow *, const TQString &label, Dock = Top, bool newLine = FALSE );
+    \overload void TQMainWindow::addToolBar( TQDockWindow *, const TQString &label, Dock = Top, bool newLine = false );
 */
 
 /*!
@@ -861,7 +861,7 @@ void TQHideToolTip::maybeTip( const TQPoint &pos )
 
 /*!
     \obsolete
-    \fn void TQMainWindow::lineUpToolBars( bool keepNewLines = FALSE );
+    \fn void TQMainWindow::lineUpToolBars( bool keepNewLines = false );
 */
 
 /*!
@@ -894,9 +894,9 @@ TQMainWindow::TQMainWindow( TQWidget * parent, const char * name, WFlags f )
 {
     d = new TQMainWindowPrivate;
 #ifdef TQ_WS_MACX
-    d->opaque = TRUE;
+    d->opaque = true;
 #else
-    d->opaque = FALSE;
+    d->opaque = false;
 #endif
     installEventFilter( this );
     d->topDock = new TQDockArea( Horizontal, TQDockArea::Normal, this, "qt_top_dock" );
@@ -956,7 +956,7 @@ TQMenuBar * TQMainWindow::menuBar() const
 	return d->mb;
 
     TQObjectList * l
-	= ((TQObject*)this)->queryList( "TQMenuBar", 0, FALSE, FALSE );
+	= ((TQObject*)this)->queryList( "TQMenuBar", 0, false, false );
     TQMenuBar * b;
     if ( l && l->count() ) {
 	b = (TQMenuBar *)l->first();
@@ -1019,7 +1019,7 @@ TQStatusBar * TQMainWindow::statusBar() const
 	return d->sb;
 
     TQObjectList * l
-	= ((TQObject*)this)->queryList( "TQStatusBar", 0, FALSE, FALSE );
+	= ((TQObject*)this)->queryList( "TQStatusBar", 0, false, false );
     TQStatusBar * s;
     if ( l && l->count() ) {
 	s = (TQStatusBar *)l->first();
@@ -1029,7 +1029,7 @@ TQStatusBar * TQMainWindow::statusBar() const
     }
     delete l;
     ((TQMainWindow *)this)->setStatusBar( s );
-    ((TQMainWindow *)this)->triggerLayout( TRUE );
+    ((TQMainWindow *)this)->triggerLayout( true );
     return s;
 }
 
@@ -1082,8 +1082,8 @@ TQToolTipGroup * TQMainWindow::toolTipGroup() const
 
 
 /*!
-    If \a enable is TRUE then users can dock windows in the \a dock
-    area. If \a enable is FALSE users cannot dock windows in the \a
+    If \a enable is true then users can dock windows in the \a dock
+    area. If \a enable is false users cannot dock windows in the \a
     dock dock area.
 
     Users can dock (drag) dock windows into any enabled dock area.
@@ -1096,8 +1096,8 @@ void TQMainWindow::setDockEnabled( Dock dock, bool enable )
 
 
 /*!
-    Returns TRUE if the \a dock dock area is enabled, i.e. it can
-    accept user dragged dock windows; otherwise returns FALSE.
+    Returns true if the \a dock dock area is enabled, i.e. it can
+    accept user dragged dock windows; otherwise returns false.
 
     \sa setDockEnabled()
 */
@@ -1110,8 +1110,8 @@ bool TQMainWindow::isDockEnabled( Dock dock ) const
 /*!
     \overload
 
-    Returns TRUE if dock area \a area is enabled, i.e. it can accept
-    user dragged dock windows; otherwise returns FALSE.
+    Returns true if dock area \a area is enabled, i.e. it can accept
+    user dragged dock windows; otherwise returns false.
 
     \sa setDockEnabled()
 */
@@ -1127,14 +1127,14 @@ bool TQMainWindow::isDockEnabled( TQDockArea *area ) const
 	return d->docks[ DockTop ];
     if ( area == d->bottomDock )
 	return d->docks[ DockBottom ];
-    return FALSE;
+    return false;
 }
 
 /*!
     \overload
 
-    If \a enable is TRUE then users can dock the \a dw dock window in
-    the \a dock area. If \a enable is FALSE users cannot dock the \a
+    If \a enable is true then users can dock the \a dw dock window in
+    the \a dock area. If \a enable is false users cannot dock the \a
     dw dock window in the \a dock area.
 
     In general users can dock (drag) dock windows into any enabled
@@ -1178,8 +1178,8 @@ void TQMainWindow::setDockEnabled( TQDockWindow *dw, Dock dock, bool enable )
 /*!
     \overload
 
-    Returns TRUE if dock area \a area is enabled for the dock window
-    \a dw; otherwise returns FALSE.
+    Returns true if dock area \a area is enabled for the dock window
+    \a dw; otherwise returns false.
 
     \sa setDockEnabled()
 */
@@ -1187,7 +1187,7 @@ void TQMainWindow::setDockEnabled( TQDockWindow *dw, Dock dock, bool enable )
 bool TQMainWindow::isDockEnabled( TQDockWindow *dw, TQDockArea *area ) const
 {
     if ( !isDockEnabled( area ) )
-	return FALSE;
+	return false;
     Dock dock;
     if ( area == d->leftDock )
 	dock = DockLeft;
@@ -1198,15 +1198,15 @@ bool TQMainWindow::isDockEnabled( TQDockWindow *dw, TQDockArea *area ) const
     else if ( area == d->bottomDock )
 	dock = DockBottom;
     else
-	return FALSE;
+	return false;
     return isDockEnabled( dw, dock );
 }
 
 /*!
     \overload
 
-    Returns TRUE if dock area \a dock is enabled for the dock window
-    \a tb; otherwise returns FALSE.
+    Returns true if dock area \a dock is enabled for the dock window
+    \a tb; otherwise returns false.
 
     \sa setDockEnabled()
 */
@@ -1214,7 +1214,7 @@ bool TQMainWindow::isDockEnabled( TQDockWindow *dw, TQDockArea *area ) const
 bool TQMainWindow::isDockEnabled( TQDockWindow *tb, Dock dock ) const
 {
     if ( !isDockEnabled( dock ) )
-	return FALSE;
+	return false;
     TQString s;
     s.sprintf( "%p_%d", (void*)tb, (int)dock );
     return d->disabledDocks.find( s ) == d->disabledDocks.end();
@@ -1225,10 +1225,10 @@ bool TQMainWindow::isDockEnabled( TQDockWindow *tb, Dock dock ) const
 /*!
     Adds \a dockWindow to the \a edge dock area.
 
-    If \a newLine is FALSE (the default) then the \a dockWindow is
+    If \a newLine is false (the default) then the \a dockWindow is
     added at the end of the \a edge. For vertical edges the end is at
     the bottom, for horizontal edges (including \c Minimized) the end
-    is at the right. If \a newLine is TRUE a new line of dock windows
+    is at the right. If \a newLine is true a new line of dock windows
     is started with \a dockWindow as the first (left-most and
     top-most) dock window.
 
@@ -1260,10 +1260,10 @@ void TQMainWindow::addDockWindow( TQDockWindow *dockWindow,
 
     Adds \a dockWindow to the dock area with label \a label.
 
-    If \a newLine is FALSE (the default) the \a dockWindow is added at
+    If \a newLine is false (the default) the \a dockWindow is added at
     the end of the \a edge. For vertical edges the end is at the
     bottom, for horizontal edges (including \c Minimized) the end is
-    at the right. If \a newLine is TRUE a new line of dock windows is
+    at the right. If \a newLine is true a new line of dock windows is
     started with \a dockWindow as the first (left-most and top-most)
     dock window.
 
@@ -1298,25 +1298,25 @@ void TQMainWindow::moveDockWindow( TQDockWindow * dockWindow, Dock edge )
     switch ( edge ) {
     case DockTop:
 	if ( dockWindow->area() != d->topDock )
-	    dockWindow->removeFromDock( FALSE );
+	    dockWindow->removeFromDock( false );
 	d->topDock->moveDockWindow( dockWindow );
 	emit dockWindowPositionChanged( dockWindow );
 	break;
     case DockBottom:
 	if ( dockWindow->area() != d->bottomDock )
-	    dockWindow->removeFromDock( FALSE );
+	    dockWindow->removeFromDock( false );
 	d->bottomDock->moveDockWindow( dockWindow );
 	emit dockWindowPositionChanged( dockWindow );
 	break;
     case DockRight:
 	if ( dockWindow->area() != d->rightDock )
-	    dockWindow->removeFromDock( FALSE );
+	    dockWindow->removeFromDock( false );
 	d->rightDock->moveDockWindow( dockWindow );
 	emit dockWindowPositionChanged( dockWindow );
 	break;
     case DockLeft:
 	if ( dockWindow->area() != d->leftDock )
-	    dockWindow->removeFromDock( FALSE );
+	    dockWindow->removeFromDock( false );
 	d->leftDock->moveDockWindow( dockWindow );
 	emit dockWindowPositionChanged( dockWindow );
 	break;
@@ -1344,7 +1344,7 @@ void TQMainWindow::moveDockWindow( TQDockWindow * dockWindow, Dock edge )
     position number incremented and any of these on the same line are
     moved right (down for vertical dock areas) to make room.
 
-    If \a nl is TRUE, a new dock window line is created below the line
+    If \a nl is true, a new dock window line is created below the line
     in which the moved dock window appears and the moved dock window,
     with any others with higher positions on the same line, is moved
     to this new line.
@@ -1367,22 +1367,22 @@ void TQMainWindow::moveDockWindow( TQDockWindow * dockWindow, Dock edge, bool nl
     switch ( edge ) {
     case DockTop:
 	if ( dockWindow->area() != d->topDock )
-	    dockWindow->removeFromDock( FALSE );
+	    dockWindow->removeFromDock( false );
 	d->topDock->moveDockWindow( dockWindow, index );
 	break;
     case DockBottom:
 	if ( dockWindow->area() != d->bottomDock )
-	    dockWindow->removeFromDock( FALSE );
+	    dockWindow->removeFromDock( false );
 	d->bottomDock->moveDockWindow( dockWindow, index );
 	break;
     case DockRight:
 	if ( dockWindow->area() != d->rightDock )
-	    dockWindow->removeFromDock( FALSE );
+	    dockWindow->removeFromDock( false );
 	d->rightDock->moveDockWindow( dockWindow, index );
 	break;
     case DockLeft:
 	if ( dockWindow->area() != d->leftDock )
-	    dockWindow->removeFromDock( FALSE );
+	    dockWindow->removeFromDock( false );
 	d->leftDock->moveDockWindow( dockWindow, index );
 	break;
     case DockTornOff:
@@ -1430,7 +1430,7 @@ void TQMainWindow::setUpLayout()
     if ( !d->mb ) {
 	// slightly evil hack here.  reconsider this
 	TQObjectList * l
-	    = ((TQObject*)this)->queryList( "TQMenuBar", 0, FALSE, FALSE );
+	    = ((TQObject*)this)->queryList( "TQMenuBar", 0, false, false );
 	if ( l && l->count() )
 	    d->mb = menuBar();
 	delete l;
@@ -1439,7 +1439,7 @@ void TQMainWindow::setUpLayout()
     if ( !d->sb ) {
 	// as above.
 	TQObjectList * l
-	    = ((TQObject*)this)->queryList( "TQStatusBar", 0, FALSE, FALSE );
+	    = ((TQObject*)this)->queryList( "TQStatusBar", 0, false, false );
 	if ( l && l->count() )
 	    d->sb = statusBar();
 	delete l;
@@ -1607,12 +1607,12 @@ bool TQMainWindow::dockMainWindow( TQObject *dock )
 {
     while ( dock ) {
 	if ( dock->parent() && dock->parent() == this )
-	    return TRUE;
+	    return true;
 	if ( ::tqt_cast<TQMainWindow*>(dock->parent()) )
-	    return FALSE;
+	    return false;
 	dock = dock->parent();
     }
-    return FALSE;
+    return false;
 }
 
 /*!
@@ -1629,7 +1629,7 @@ bool TQMainWindow::eventFilter( TQObject* o, TQEvent *e )
 	( ( ::tqt_cast<TQDockArea*>(o) && dockMainWindow( o ) ) || o == d->hideDock || o == d->mb ) ) {
 	if ( showDockMenu( ( (TQMouseEvent*)e )->globalPos() ) ) {
 	    ( (TQContextMenuEvent*)e )->accept();
-	    return TRUE;
+	    return true;
 	}
     }
 
@@ -1695,7 +1695,7 @@ bool TQMainWindow::event( TQEvent * e )
     \property TQMainWindow::usesBigPixmaps
     \brief whether big pixmaps are enabled
 
-    If FALSE (the default), the tool buttons will use small pixmaps;
+    If false (the default), the tool buttons will use small pixmaps;
     otherwise big pixmaps will be used.
 
     Tool buttons and other widgets that wish to respond to this
@@ -1801,7 +1801,7 @@ void TQMainWindow::setRightJustification( bool enable )
     if ( enable == (bool)d->justify )
 	return;
     d->justify = enable;
-    triggerLayout( TRUE );
+    triggerLayout( true );
 }
 
 
@@ -1870,13 +1870,13 @@ void TQMainWindow::styleChange( TQStyle& old )
     Finds the location of the dock window \a dw.
 
     If the \a dw dock window is found in the main window the function
-    returns TRUE and populates the \a dock variable with the dw's dock
+    returns true and populates the \a dock variable with the dw's dock
     area and the \a index with the dw's position within the dock area.
-    It also sets \a nl to TRUE if the \a dw begins a new line
-    (otherwise FALSE), and \a extraOffset with the dock window's offset.
+    It also sets \a nl to true if the \a dw begins a new line
+    (otherwise false), and \a extraOffset with the dock window's offset.
 
     If the \a dw dock window is not found then the function returns
-    FALSE and the state of \a dock, \a index, \a nl and \a extraOffset
+    false and the state of \a dock, \a index, \a nl and \a extraOffset
     is undefined.
 
     If you want to save and restore dock window positions then use
@@ -1904,7 +1904,7 @@ bool TQMainWindow::getLocation( TQDockWindow *dw, Dock &dock, int &index, bool &
     }
     nl = dw->newLine();
     extraOffset = dw->offset();
-    return TRUE;
+    return true;
 }
 
 #ifndef TQT_NO_TOOLBAR
@@ -2007,7 +2007,7 @@ void TQMainWindow::setDockWindowsMovable( bool enable )
     \property TQMainWindow::dockWindowsMovable
     \brief whether the dock windows are movable
 
-    If TRUE (the default), the user will be able to move movable dock
+    If true (the default), the user will be able to move movable dock
     windows from one TQMainWindow dock area to another, including the
     \c TearOff area (i.e. where the dock window floats freely as a
     window in its own right), and the \c Minimized area (where only
@@ -2015,7 +2015,7 @@ void TQMainWindow::setDockWindowsMovable( bool enable )
     dock windows can also be moved within TQMainWindow dock areas, i.e.
     to rearrange them within a dock area.
 
-    If FALSE the user will not be able to move any dock windows.
+    If false the user will not be able to move any dock windows.
 
     By default dock windows are moved transparently (i.e. only an
     outline rectangle is shown during the drag), but this setting can
@@ -2044,9 +2044,9 @@ void TQMainWindow::setOpaqueMoving( bool b )
     \property TQMainWindow::opaqueMoving
     \brief whether dock windows are moved opaquely
 
-    If TRUE the dock windows of the main window are shown opaquely
+    If true the dock windows of the main window are shown opaquely
     (i.e. it shows the toolbar as it looks when docked) whilst it is
-    being moved. If FALSE (the default) they are shown transparently,
+    being moved. If false (the default) they are shown transparently,
     (i.e. as an outline rectangle).
 
     \warning Opaque moving of toolbars and dockwindows is known to
@@ -2065,11 +2065,11 @@ bool TQMainWindow::opaqueMoving() const
     areas (\c Top, \c Left, \c Right and \c Bottom) as compactly as
     possible.
 
-    If \a keepNewLines is TRUE, all dock windows stay on their
-    original lines. If \a keepNewLines is FALSE then newlines may be
+    If \a keepNewLines is true, all dock windows stay on their
+    original lines. If \a keepNewLines is false then newlines may be
     removed to achieve the most compact layout possible.
 
-    The method only works if dockWindowsMovable() returns TRUE.
+    The method only works if dockWindowsMovable() returns true.
 */
 
 void TQMainWindow::lineUpDockWindows( bool keepNewLines )
@@ -2083,13 +2083,13 @@ void TQMainWindow::lineUpDockWindows( bool keepNewLines )
 }
 
 /*!
-    Returns TRUE, if the dock window menu is enabled; otherwise
-    returns FALSE.
+    Returns true, if the dock window menu is enabled; otherwise
+    returns false.
 
     The menu lists the (appropriate()) dock windows (which may be
     shown or hidden), and has a "Line Up Dock Windows" menu item. It
     will also have a "Customize" menu item if isCustomizable() returns
-    TRUE.
+    true.
 
     \sa setDockEnabled(), lineUpDockWindows() appropriate()
     setAppropriate()
@@ -2101,14 +2101,14 @@ bool TQMainWindow::isDockMenuEnabled() const
 }
 
 /*!
-    If \a b is TRUE, then right clicking on a dock window or dock area
-    will pop up the dock window menu. If \a b is FALSE, right clicking
+    If \a b is true, then right clicking on a dock window or dock area
+    will pop up the dock window menu. If \a b is false, right clicking
     a dock window or dock area will not pop up the menu.
 
     The menu lists the (appropriate()) dock windows (which may be
     shown or hidden), and has a "Line Up Dock Windows" item. It will
     also have a "Customize" menu item if isCustomizable() returns
-    TRUE.
+    true.
 
     \sa lineUpDockWindows(), isDockMenuEnabled()
 */
@@ -2126,7 +2126,7 @@ void TQMainWindow::setDockMenuEnabled( bool b )
 
     This function is called internally when necessary, e.g. when the
     user right clicks a dock area (providing isDockMenuEnabled()
-    returns TRUE).
+    returns true).
 \omit
 ### TQt 4.0
     You can reimplement this function if you wish to customize the
@@ -2145,9 +2145,9 @@ void TQMainWindow::setDockMenuEnabled( bool b )
 
     The menu also has a menu item for lining up the dock windows.
 
-    If isCustomizable() returns TRUE, a Customize menu item is added
+    If isCustomizable() returns true, a Customize menu item is added
     to the menu, which if clicked will call customize(). The
-    isCustomizable() function we provide returns FALSE and customize()
+    isCustomizable() function we provide returns false and customize()
     does nothing, so they must be reimplemented in a subclass to be
     useful.
 */
@@ -2162,7 +2162,7 @@ TQPopupMenu *TQMainWindow::createDockWindowMenu( DockWindows dockWindows ) const
     delete l;
 
     TQPopupMenu *menu = new TQPopupMenu( (TQMainWindow*)this, "qt_customize_menu" );
-    menu->setCheckable( TRUE );
+    menu->setCheckable( true );
     d->dockWindowModes.replace( menu, dockWindows );
     connect( menu, TQ_SIGNAL( aboutToShow() ), this, TQ_SLOT( menuAboutToShow() ) );
     return menu;
@@ -2192,7 +2192,7 @@ void TQMainWindow::menuAboutToShow()
 
     TQObjectList *l = queryList( "TQDockWindow" );
 
-    bool empty = TRUE;
+    bool empty = true;
     if ( l && !l->isEmpty() ) {
 
 	TQObject *o = 0;
@@ -2205,14 +2205,14 @@ void TQMainWindow::menuAboutToShow()
 		if ( !label.isEmpty() ) {
 		    int id = menu->insertItem( label, dw, TQ_SLOT( toggleVisible() ) );
 		    menu->setItemChecked( id, dw->isVisible() );
-		    empty = FALSE;
+		    empty = false;
 		}
 	    }
 	    if ( !empty )
 		menu->insertSeparator();
 	}
 
-	empty = TRUE;
+	empty = true;
 
 #ifndef TQT_NO_TOOLBAR
 	if ( dockWindows == AllDockWindows || dockWindows == OnlyToolBars ) {
@@ -2224,7 +2224,7 @@ void TQMainWindow::menuAboutToShow()
 		if ( !label.isEmpty() ) {
 		    int id = menu->insertItem( label, tb, TQ_SLOT( toggleVisible() ) );
 		    menu->setItemChecked( id, tb->isVisible() );
-		    empty = FALSE;
+		    empty = false;
 		}
 	    }
 	}
@@ -2246,8 +2246,8 @@ void TQMainWindow::menuAboutToShow()
 /*!
     Shows the dock menu at the position \a globalPos. The menu lists
     the dock windows so that they can be shown (or hidden), lined up,
-    and possibly customized. Returns TRUE if the menu is shown;
-    otherwise returns FALSE.
+    and possibly customized. Returns true if the menu is shown;
+    otherwise returns false.
 
     If you want a custom menu, reimplement this function. You can
     create the menu from scratch or call createDockWindowMenu() and
@@ -2264,14 +2264,14 @@ void TQMainWindow::menuAboutToShow()
 bool TQMainWindow::showDockMenu( const TQPoint &globalPos )
 {
     if ( !d->dockMenu )
-	return FALSE;
+	return false;
     if ( !d->rmbMenu )
 	d->rmbMenu = createDockWindowMenu();
     if ( !d->rmbMenu )
-	return FALSE;
+	return false;
 
     d->rmbMenu->exec( globalPos );
-    return TRUE;
+    return true;
 }
 
 void TQMainWindow::slotPlaceChanged()
@@ -2308,8 +2308,8 @@ TQDockArea *TQMainWindow::dockingArea( const TQPoint &p )
 }
 
 /*!
-    Returns TRUE if \a dw is a dock window known to the main window;
-    otherwise returns FALSE.
+    Returns true if \a dw is a dock window known to the main window;
+    otherwise returns false.
 */
 
 bool TQMainWindow::hasDockWindow( TQDockWindow *dw )
@@ -2366,7 +2366,7 @@ TQDockArea *TQMainWindow::bottomDock() const
     item on the dock window menu.
 
     The customize menu item will only appear if isCustomizable()
-    returns TRUE (it returns FALSE by default).
+    returns true (it returns false by default).
 
     The function is intended, for example, to provide the user with a
     means of telling the application that they wish to customize the
@@ -2375,7 +2375,7 @@ TQDockArea *TQMainWindow::bottomDock() const
     The default implementation does nothing and the Customize menu
     item is not shown on the right-click menu by default. If you want
     the item to appear then reimplement isCustomizable() to return
-    TRUE, and reimplement this function to do whatever you want.
+    true, and reimplement this function to do whatever you want.
 
     \sa isCustomizable()
 */
@@ -2385,11 +2385,11 @@ void TQMainWindow::customize()
 }
 
 /*!
-    Returns TRUE if the dock area dock window menu includes the
+    Returns true if the dock area dock window menu includes the
     Customize menu item (which calls customize() when clicked).
-    Returns FALSE by default, i.e. the popup menu will not contain a
+    Returns false by default, i.e. the popup menu will not contain a
     Customize menu item. You will need to reimplement this function
-    and set it to return TRUE if you wish the user to be able to see
+    and set it to return true if you wish the user to be able to see
     the dock window menu.
 
     \sa customize()
@@ -2397,13 +2397,13 @@ void TQMainWindow::customize()
 
 bool TQMainWindow::isCustomizable() const
 {
-    return FALSE;
+    return false;
 }
 
 /*!
-    Returns TRUE if it is appropriate to include a menu item for the
+    Returns true if it is appropriate to include a menu item for the
     \a dw dock window in the dock window menu; otherwise returns
-    FALSE.
+    false.
 
     The user is able to change the state (show or hide) a dock window
     that has a menu item by clicking the item.
@@ -2418,7 +2418,7 @@ bool TQMainWindow::appropriate( TQDockWindow *dw ) const
 {
     TQMap<TQDockWindow*, bool>::ConstIterator it = d->appropriate.find( dw );
     if ( it == d->appropriate.end() )
-	return TRUE;
+	return true;
     return *it;
 }
 
@@ -2427,11 +2427,11 @@ bool TQMainWindow::appropriate( TQDockWindow *dw ) const
     window's caption should appear as a menu item on the dock window
     menu that lists the dock windows.
 
-    If \a a is TRUE then the \a dw will appear as a menu item on the
+    If \a a is true then the \a dw will appear as a menu item on the
     dock window menu. The user is able to change the state (show or
     hide) a dock window that has a menu item by clicking the item;
     depending on the state of your application, this may or may not be
-    appropriate. If \a a is FALSE the \a dw will not appear on the
+    appropriate. If \a a is false the \a dw will not appear on the
     popup menu.
 
     \sa showDockMenu() isCustomizable() customize()

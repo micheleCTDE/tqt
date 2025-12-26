@@ -51,19 +51,19 @@
 
 #define RANGE 4
 
-static bool resizeHorizontalDirectionFixed = FALSE;
-static bool resizeVerticalDirectionFixed = FALSE;
+static bool resizeHorizontalDirectionFixed = false;
+static bool resizeVerticalDirectionFixed = false;
 
 TQWidgetResizeHandler::TQWidgetResizeHandler( TQWidget *parent, TQWidget *cw, const char *name )
     : TQObject( parent, name ), widget( parent ), childWidget( cw ? cw : parent ),
-      extrahei( 0 ), buttonDown( FALSE ), moveResizeMode( FALSE ), sizeprotect( TRUE ), moving( TRUE )
+      extrahei( 0 ), buttonDown( false ), moveResizeMode( false ), sizeprotect( true ), moving( true )
 {
     mode = Nowhere;
-    widget->setMouseTracking( TRUE );
+    widget->setMouseTracking( true );
     TQFrame *frame = ::tqt_cast<TQFrame*>(widget);
     range = frame ? frame->frameWidth() : RANGE;
     range = TQMAX( RANGE, range );
-    activeForMove = activeForResize = TRUE;
+    activeForMove = activeForResize = true;
     tqApp->installEventFilter( this );
 }
 
@@ -80,7 +80,7 @@ void TQWidgetResizeHandler::setActive( Action ac, bool b )
 
 bool TQWidgetResizeHandler::isActive( Action ac ) const
 {
-    bool b = FALSE;
+    bool b = false;
     if ( ac & Move ) b = activeForMove;
     if ( ac & Resize ) b |= activeForResize;
 
@@ -102,14 +102,14 @@ static TQWidget *childOf( TQWidget *w, TQWidget *child )
 bool TQWidgetResizeHandler::eventFilter( TQObject *o, TQEvent *ee )
 {
     if ( !isActive() || !o->isWidgetType() || !ee->spontaneous())
-	return FALSE;
+	return false;
 
     if ( ee->type() != TQEvent::MouseButtonPress &&
 	 ee->type() != TQEvent::MouseButtonRelease &&
 	 ee->type() != TQEvent::MouseMove &&
 	 ee->type() != TQEvent::KeyPress &&
 	 ee->type() != TQEvent::AccelOverride )
-	return FALSE;
+	return false;
 
     TQWidget *w = childOf( widget, (TQWidget*)o );
     if ( !w
@@ -118,8 +118,8 @@ bool TQWidgetResizeHandler::eventFilter( TQObject *o, TQEvent *ee )
 #endif
 	 || tqApp->activePopupWidget() ) {
 	if ( buttonDown && ee->type() == TQEvent::MouseButtonRelease )
-	    buttonDown = FALSE;
-	return FALSE;
+	    buttonDown = false;
+	return false;
     }
 
     TQMouseEvent *e = (TQMouseEvent*)ee;
@@ -128,14 +128,14 @@ bool TQWidgetResizeHandler::eventFilter( TQObject *o, TQEvent *ee )
 	if ( w->isMaximized() )
 	    break;
 	if ( !widget->rect().contains( widget->mapFromGlobal( e->globalPos() ) ) )
-	    return FALSE;
+	    return false;
 	if ( e->button() == LeftButton ) {
 	    emit activate();
 	    bool me = isMovingEnabled();
 	    setMovingEnabled( me && o == widget );
 	    mouseMoveEvent( e );
 	    setMovingEnabled( me );
-	    buttonDown = TRUE;
+	    buttonDown = true;
 	    moveOffset = widget->mapFromGlobal( e->globalPos() );
 	    invertedMoveOffset = widget->rect().bottomRight() - moveOffset;
 	}
@@ -144,8 +144,8 @@ bool TQWidgetResizeHandler::eventFilter( TQObject *o, TQEvent *ee )
 	if ( w->isMaximized() )
 	    break;
 	if ( e->button() == LeftButton ) {
-	    moveResizeMode = FALSE;
-	    buttonDown = FALSE;
+	    moveResizeMode = false;
+	    buttonDown = false;
 	    widget->releaseMouse();
 	    widget->releaseKeyboard();
 	}
@@ -158,7 +158,7 @@ bool TQWidgetResizeHandler::eventFilter( TQObject *o, TQEvent *ee )
 	mouseMoveEvent( e );
 	setMovingEnabled( me );
 	if ( buttonDown && mode != Center )
-	    return TRUE;
+	    return true;
     } break;
     case TQEvent::KeyPress:
 	keyPressEvent( (TQKeyEvent*)e );
@@ -166,13 +166,13 @@ bool TQWidgetResizeHandler::eventFilter( TQObject *o, TQEvent *ee )
     case TQEvent::AccelOverride:
 	if ( buttonDown ) {
 	    ((TQKeyEvent*)ee)->accept();
-	    return TRUE;
+	    return true;
 	}
 	break;
     default:
 	break;
     }
-    return FALSE;
+    return false;
 }
 
 void TQWidgetResizeHandler::mouseMoveEvent( TQMouseEvent *e )
@@ -212,9 +212,9 @@ void TQWidgetResizeHandler::mouseMoveEvent( TQMouseEvent *e )
     if ( widget->testWState( WState_ConfigPending ) )
  	return;
 
-    TQPoint globalPos = widget->parentWidget( TRUE ) ?
-		       widget->parentWidget( TRUE )->mapFromGlobal( e->globalPos() ) : e->globalPos();
-    if ( widget->parentWidget( TRUE ) && !widget->parentWidget( TRUE )->rect().contains( globalPos ) ) {
+    TQPoint globalPos = widget->parentWidget( true ) ?
+		       widget->parentWidget( true )->mapFromGlobal( e->globalPos() ) : e->globalPos();
+    if ( widget->parentWidget( true ) && !widget->parentWidget( true )->rect().contains( globalPos ) ) {
 	if ( globalPos.x() < 0 )
 	    globalPos.rx() = 0;
 	if ( globalPos.y() < 0 )
@@ -360,7 +360,7 @@ void TQWidgetResizeHandler::keyPressEvent( TQKeyEvent * e )
 	    }
 	}
 	if ( isResize() && !resizeHorizontalDirectionFixed ) {
-	    resizeHorizontalDirectionFixed = TRUE;
+	    resizeHorizontalDirectionFixed = true;
 	    if ( mode == BottomRight )
 		mode = BottomLeft;
 	    else if ( mode == TopRight )
@@ -385,7 +385,7 @@ void TQWidgetResizeHandler::keyPressEvent( TQKeyEvent * e )
 	    }
 	}
 	if ( isResize() && !resizeHorizontalDirectionFixed ) {
-	    resizeHorizontalDirectionFixed = TRUE;
+	    resizeHorizontalDirectionFixed = true;
 	    if ( mode == BottomLeft )
 		mode = BottomRight;
 	    else if ( mode == TopLeft )
@@ -410,7 +410,7 @@ void TQWidgetResizeHandler::keyPressEvent( TQKeyEvent * e )
 	    }
 	}
 	if ( isResize() && !resizeVerticalDirectionFixed ) {
-	    resizeVerticalDirectionFixed = TRUE;
+	    resizeVerticalDirectionFixed = true;
 	    if ( mode == BottomLeft )
 		mode = TopLeft;
 	    else if ( mode == BottomRight )
@@ -435,7 +435,7 @@ void TQWidgetResizeHandler::keyPressEvent( TQKeyEvent * e )
 	    }
 	}
 	if ( isResize() && !resizeVerticalDirectionFixed ) {
-	    resizeVerticalDirectionFixed = TRUE;
+	    resizeVerticalDirectionFixed = true;
 	    if ( mode == TopLeft )
 		mode = BottomLeft;
 	    else if ( mode == TopRight )
@@ -452,10 +452,10 @@ void TQWidgetResizeHandler::keyPressEvent( TQKeyEvent * e )
     case Key_Return:
     case Key_Enter:
     case Key_Escape:
-	moveResizeMode = FALSE;
+	moveResizeMode = false;
 	widget->releaseMouse();
 	widget->releaseKeyboard();
-	buttonDown = FALSE;
+	buttonDown = false;
 	break;
     default:
 	return;
@@ -469,8 +469,8 @@ void TQWidgetResizeHandler::doResize()
     if ( !activeForResize )
 	return;
 
-    moveResizeMode = TRUE;
-    buttonDown = TRUE;
+    moveResizeMode = true;
+    buttonDown = true;
     moveOffset = widget->mapFromGlobal( TQCursor::pos() );
     if ( moveOffset.x() < widget->width()/2) {
 	if ( moveOffset.y() < widget->height()/2)
@@ -491,8 +491,8 @@ void TQWidgetResizeHandler::doResize()
     widget->grabMouse();
 #endif
     widget->grabKeyboard();
-    resizeHorizontalDirectionFixed = FALSE;
-    resizeVerticalDirectionFixed = FALSE;
+    resizeHorizontalDirectionFixed = false;
+    resizeVerticalDirectionFixed = false;
 }
 
 void TQWidgetResizeHandler::doMove()
@@ -501,8 +501,8 @@ void TQWidgetResizeHandler::doMove()
 	return;
 
     mode = Center;
-    moveResizeMode = TRUE;
-    buttonDown = TRUE;
+    moveResizeMode = true;
+    buttonDown = true;
     moveOffset = widget->mapFromGlobal( TQCursor::pos() );
     invertedMoveOffset = widget->rect().bottomRight() - moveOffset;
 #ifndef TQT_NO_CURSOR

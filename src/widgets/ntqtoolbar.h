@@ -60,9 +60,9 @@ class TQ_EXPORT TQToolBar: public TQDockWindow
 public:
     TQToolBar( const TQString &label,
 	      TQMainWindow *, ToolBarDock = DockTop,
-	      bool newLine = FALSE, const char* name=0 );
+	      bool newLine = false, const char* name=0 );
     TQToolBar( const TQString &label, TQMainWindow *, TQWidget *,
-	      bool newLine = FALSE, const char* name=0, WFlags f = 0 );
+	      bool newLine = false, const char* name=0, WFlags f = 0 );
     TQToolBar( TQMainWindow* parent=0, const char* name=0 );
     ~TQToolBar();
 

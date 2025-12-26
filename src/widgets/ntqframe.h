@@ -70,7 +70,7 @@ public:
     TQRect       contentsRect()  const;
 
 #ifndef Q_QDOC
-    bool        lineShapesOk()  const { return TRUE; }
+    bool        lineShapesOk()  const { return true; }
 #endif
 
     TQSize       sizeHint() const;
@@ -121,7 +121,7 @@ protected:
     void        styleChange( TQStyle& );
 
 private:
-    void        updateFrameWidth(bool=FALSE);
+    void        updateFrameWidth(bool=false);
     TQRect       frect;
     int         fstyle;
     short       lwidth;

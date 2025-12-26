@@ -116,7 +116,7 @@ protected:
 
     bool	focusNextPrevChild( bool next );
 
-    int		itemAtPos( const TQPoint &, bool ignoreSeparator = TRUE ) const;
+    int		itemAtPos( const TQPoint &, bool ignoreSeparator = true ) const;
 
 private slots:
     void	subActivated( int itemId );
@@ -145,7 +145,7 @@ private:
     void	menuDelPopup( TQPopupMenu * );
     void	frameChanged();
 
-    void	actSig( int, bool = FALSE );
+    void	actSig( int, bool = false );
     void	hilitSig( int );
     virtual void setFirstItemActive();
     void	hideAllPopups();
@@ -153,7 +153,7 @@ private:
     bool	tryMenuBar( TQMouseEvent * );
     void	byeMenuBar();
 
-    TQSize	updateSize(bool force_recalc=FALSE, bool do_resize=TRUE);
+    TQSize	updateSize(bool force_recalc=false, bool do_resize=true);
     void	updateRow( int row );
     TQRect       screenRect(const TQPoint& pos);
 #ifndef TQT_NO_ACCEL

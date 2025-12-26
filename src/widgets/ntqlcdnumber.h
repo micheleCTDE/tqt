@@ -111,11 +111,11 @@ private:
     void    internalDisplay( const TQString &);
     void    internalSetString( const TQString& s );
     void    drawString( const TQString& s, TQPainter &, TQBitArray * = 0,
-			bool = TRUE );
+			bool = true );
     //void    drawString( const TQString &, TQPainter &, TQBitArray * = 0 ) const;
     void    drawDigit( const TQPoint &, TQPainter &, int, char,
 		       char = ' ' );
-    void    drawSegment( const TQPoint &, char, TQPainter &, int, bool = FALSE );
+    void    drawSegment( const TQPoint &, char, TQPainter &, int, bool = false );
 
     int	    ndigits;
     double  val;

@@ -99,7 +99,7 @@
     \endcode
 
     By default TQStatusBar provides a TQSizeGrip in the lower-right
-    corner. You can disable it with setSizeGripEnabled(FALSE);
+    corner. You can disable it with setSizeGripEnabled(false);
 
     <img src=qstatusbar-m.png> <img src=qstatusbar-w.png>
 
@@ -145,13 +145,13 @@ TQStatusBar::TQStatusBar( TQWidget * parent, const char *name )
     : TQWidget( parent, name )
 {
     d = new TQStatusBarPrivate;
-    d->items.setAutoDelete( TRUE );
+    d->items.setAutoDelete( true );
     d->box = 0;
     d->timer = 0;
 
 #ifndef TQT_NO_SIZEGRIP
     d->resizer = 0;
-    setSizeGripEnabled(TRUE); // causes reformat()
+    setSizeGripEnabled(true); // causes reformat()
 #else
     reformat();
 #endif
@@ -173,12 +173,12 @@ TQStatusBar::~TQStatusBar()
     Adds \a widget to this status bar. \a widget is reparented if it
     isn't already a child of the TQStatusBar.
 
-    \a widget is permanently visible if \a permanent is TRUE and may
-    be obscured by temporary messages if \a permanent is FALSE. The
-    default is FALSE.
+    \a widget is permanently visible if \a permanent is true and may
+    be obscured by temporary messages if \a permanent is false. The
+    default is false.
 
-    If \a permanent is TRUE, \a widget is located at the far right of
-    the status bar. If \a permanent is FALSE (the default), \a widget
+    If \a permanent is true, \a widget is located at the far right of
+    the status bar. If \a permanent is false (the default), \a widget
     is located just to the left of the first permanent widget.
 
     \a stretch is used to compute a suitable size for \a widget as the
@@ -200,7 +200,7 @@ void TQStatusBar::addWidget( TQWidget * widget, int stretch, bool permanent )
     }
 
     if ( widget->parentWidget() != this )
-	widget->reparent( this, TQPoint(0, 0), TRUE );
+	widget->reparent( this, TQPoint(0, 0), true );
 
     TQStatusBarPrivate::SBItem* item
 	= new TQStatusBarPrivate::SBItem( widget, stretch, permanent );
@@ -232,12 +232,12 @@ void TQStatusBar::removeWidget( TQWidget* widget )
 {
     if ( !widget )
 	return;
-    bool found = FALSE;
+    bool found = false;
     TQStatusBarPrivate::SBItem* item = d->items.first();
     while ( item && !found ) {
 	if ( item->w == widget ) {
 	    d->items.remove();
-	    found = TRUE;
+	    found = true;
 	}
 	item = d->items.next();
     }
@@ -261,7 +261,7 @@ void TQStatusBar::removeWidget( TQWidget* widget )
 bool TQStatusBar::isSizeGripEnabled() const
 {
 #ifdef TQT_NO_SIZEGRIP
-    return FALSE;
+    return false;
 #else
     return !!d->resizer;
 #endif

@@ -92,7 +92,7 @@ public:
     bool eventFilter( TQObject *o, TQEvent * e ) {
 	if ( e->type() == TQEvent::LayoutHint && o->isWidgetType() )
 	    ((TQWidget*)o)->updateGeometry();
-	return FALSE;
+	return false;
     }
 };
 
@@ -235,7 +235,7 @@ int TQWidgetStack::addWidget( TQWidget * w, int id )
 
     w->hide();
     if ( w->parent() != this )
-	w->reparent( this, contentsRect().topLeft(), FALSE );
+	w->reparent( this, contentsRect().topLeft(), false );
     w->setGeometry( contentsRect() );
     updateGeometry();
     return id;
@@ -285,7 +285,7 @@ static bool isChildOf( TQWidget* child, TQWidget *parent )
 {
     const TQObjectList *list = parent->children();
     if ( !child || !list )
-	return FALSE;
+	return false;
     TQObjectListIt it(*list);
     TQObject *obj;
     while ( (obj = it.current()) ) {
@@ -294,9 +294,9 @@ static bool isChildOf( TQWidget* child, TQWidget *parent )
 	    continue;
 	TQWidget *widget = (TQWidget *)obj;
 	if ( widget == child || isChildOf( child, widget ) )
-	    return TRUE;
+	    return true;
     }
-    return FALSE;
+    return false;
 }
 
 /*!
