@@ -147,7 +147,7 @@ private slots:
 
 private:
     TQTabWidgetData *d;
-    void setUpLayout( bool = FALSE );
+    void setUpLayout( bool = false );
     friend class TQTabDialog;
 
 private:	// Disabled copy constructor and operator=

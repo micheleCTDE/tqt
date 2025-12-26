@@ -429,9 +429,9 @@ TQValidator::State TQDoubleValidator::validate( TQString & input, int & ) const
 	return Invalid;
     if ( empty.exactMatch(input) )
 	return Intermediate;
-    bool ok = TRUE;
+    bool ok = true;
     double entered = input.toDouble( &ok );
-    int nume = input.contains( 'e', FALSE );
+    int nume = input.contains( 'e', false );
     if ( !ok ) {
 	// explicit exponent regexp
 	TQRegExp expexpexp( TQString::fromLatin1("[Ee][+-]?\\d*$") );
@@ -574,7 +574,7 @@ void TQDoubleValidator::setDecimals( int decimals )
 
     // match most 'readme' files
     rx.setPattern( "read\\S?me(\.(txt|asc|1st))?" );
-    rx.setCaseSensitive( FALSE );
+    rx.setCaseSensitive( false );
     v.setRegExp( rx );
     s = "readme";      v.validate( s, pos ); // Returns Acceptable
     s = "README.1ST";  v.validate( s, pos ); // Returns Acceptable

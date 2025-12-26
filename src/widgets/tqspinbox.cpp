@@ -98,7 +98,7 @@ TQValidator::State TQSpinBoxValidator::validate( TQString& str, int& pos ) const
     if ( overhead == 0 ) {
 	state = TQIntValidator::validate( str, pos );
     } else {
-	bool stripedVersion = FALSE;
+	bool stripedVersion = false;
 	if ( str.length() >= overhead && str.startsWith(pref)
 	     && (str.endsWith(suff)
 		 || (stripedVersion = str.endsWith(suffStriped))) ) {
@@ -270,16 +270,16 @@ void TQSpinBox::initSpinBox()
     connect( d->controls, TQ_SIGNAL( stepUpPressed() ), TQ_SLOT( stepUp() ) );
     connect( d->controls, TQ_SIGNAL( stepDownPressed() ), TQ_SLOT( stepDown() ) );
 
-    wrap = FALSE;
-    edited = FALSE;
-    d->selreq = FALSE;
+    wrap = false;
+    edited = false;
+    d->selreq = false;
 
     validate = new TQSpinBoxValidator( this, "validator" );
     vi = new TQLineEdit( this, "qt_spinbox_edit" );
     d->controls->setEditWidget( vi );
     vi->setValidator( validate );
     vi->installEventFilter( this );
-    vi->setFrame( FALSE );
+    vi->setFrame( false );
     setFocusProxy( vi );
 
     setSizePolicy( TQSizePolicy( TQSizePolicy::Minimum, TQSizePolicy::Fixed ) );
@@ -546,7 +546,7 @@ void TQSpinBox::arrangeWidgets()
 
 void TQSpinBox::setValue( int value )
 {
-    edited = FALSE; // we ignore anything entered and not yet interpreted
+    edited = false; // we ignore anything entered and not yet interpreted
     TQRangeControl::setValue( value );
     updateDisplay();
 }
@@ -555,7 +555,7 @@ int TQSpinBox::value() const
 {
     TQSpinBox * that = (TQSpinBox *) this;
     if ( edited ) {
-	that->edited = FALSE;  // avoid recursion
+	that->edited = false;  // avoid recursion
 	that->interpretText();
     }
     return TQRangeControl::value();
@@ -564,7 +564,7 @@ int TQSpinBox::value() const
 
 /*!
     Increases the spin box's value by one lineStep(), wrapping as
-    necessary if wrapping() is TRUE. This is the same as clicking on
+    necessary if wrapping() is true. This is the same as clicking on
     the pointing-up button and can be used for keyboard accelerators,
     for example.
 
@@ -585,7 +585,7 @@ void TQSpinBox::stepUp()
 
 /*!
     Decreases the spin box's value one lineStep(), wrapping as
-    necessary if wrapping() is TRUE. This is the same as clicking on
+    necessary if wrapping() is true. This is the same as clicking on
     the pointing-down button and can be used for keyboard
     accelerators, for example.
 
@@ -653,23 +653,23 @@ bool TQSpinBox::eventFilter( TQObject* o, TQEvent* ev )
     if ( ev->type() == TQEvent::KeyPress ) {
 	TQKeyEvent* k = (TQKeyEvent*)ev;
 
-	bool retval = FALSE; // workaround for MSVC++ optimization bug
+	bool retval = false; // workaround for MSVC++ optimization bug
 	if( (k->key() == Key_Tab) || (k->key() == Key_BackTab) ){
 	    if ( k->state() & TQt::ControlButton )
-		return FALSE;
+		return false;
 	    if ( edited )
 		interpretText();
 	    tqApp->sendEvent( this, ev );
-	    retval = TRUE;
+	    retval = true;
 	} if ( k->key() == Key_Up ) {
 	    stepUp();
-	    retval = TRUE;
+	    retval = true;
 	} else if ( k->key() == Key_Down ) {
 	    stepDown();
-	    retval = TRUE;
+	    retval = true;
 	} else if ( k->key() == Key_Enter || k->key() == Key_Return ) {
 	    interpretText();
-	    return FALSE;
+	    return false;
 	}
 	if ( retval )
 	    return retval;
@@ -677,9 +677,9 @@ bool TQSpinBox::eventFilter( TQObject* o, TQEvent* ev )
 	if ( edited ) {
 	    interpretText();
 	}
-	return FALSE;
+	return false;
     }
-    return FALSE;
+    return false;
 }
 
 /*!
@@ -743,7 +743,7 @@ void TQSpinBox::valueChange()
 {
     d->selreq = hasFocus();
     updateDisplay();
-    d->selreq = FALSE;
+    d->selreq = false;
     emit valueChanged( value() );
     emit valueChanged( currentValueText() );
 #if defined(QT_ACCESSIBILITY_SUPPORT)
@@ -802,7 +802,7 @@ const TQValidator * TQSpinBox::validator() const
 */
 void TQSpinBox::updateDisplay()
 {
-    vi->setUpdatesEnabled( FALSE );
+    vi->setUpdatesEnabled( false );
     vi->setText( currentValueText() );
     if ( d->selreq && isVisible() && ( hasFocus() || vi->hasFocus() ) ) {
 	selectAll();
@@ -810,9 +810,9 @@ void TQSpinBox::updateDisplay()
 	if ( !suffix().isEmpty() && vi->text().endsWith(suffix()) )
 	     vi->setCursorPosition( vi->text().length() - suffix().length() );
     }
-    vi->setUpdatesEnabled( TRUE );
-    vi->repaint( FALSE ); // immediate repaint needed for some reason
-    edited = FALSE;
+    vi->setUpdatesEnabled( true );
+    vi->repaint( false ); // immediate repaint needed for some reason
+    edited = false;
 
     bool upEnabled = isEnabled() && ( wrapping() || value() < maxValue() );
     bool downEnabled = isEnabled() && ( wrapping() || value() > minValue() );
@@ -820,7 +820,7 @@ void TQSpinBox::updateDisplay()
     d->controls->setUpEnabled( upEnabled );
     d->controls->setDownEnabled( downEnabled );
     vi->setEnabled( isEnabled() );
-    repaint( FALSE );
+    repaint( false );
 }
 
 
@@ -838,15 +838,15 @@ void TQSpinBox::updateDisplay()
 
 void TQSpinBox::interpretText()
 {
-    bool ok = TRUE;
-    bool done = FALSE;
+    bool ok = true;
+    bool done = false;
     int newVal = 0;
     if ( !specialValueText().isEmpty() ) {
 	TQString s = text().stripWhiteSpace();
 	TQString t = specialValueText().stripWhiteSpace();
 	if ( s == t ) {
 	    newVal = minValue();
-	    done = TRUE;
+	    done = true;
 	}
     }
     if ( !done )
@@ -893,7 +893,7 @@ TQLineEdit* TQSpinBox::editor() const
 
 void TQSpinBox::textChanged()
 {
-    edited = TRUE; // this flag is cleared in updateDisplay()
+    edited = true; // this flag is cleared in updateDisplay()
 }
 
 
@@ -926,8 +926,8 @@ TQString TQSpinBox::mapValueToText( int v )
     interpret text entered by the user as a value. The text is
     available as text() and as cleanText(), and this function must
     parse it if possible. If \a ok is not 0: if it parses the text
-    successfully, \a *ok is set to TRUE; otherwise \a *ok is set to
-    FALSE.
+    successfully, \a *ok is set to true; otherwise \a *ok is set to
+    false.
 
     Subclasses that need to display spin box values in a non-numeric
     way need to reimplement this function.
@@ -1020,7 +1020,7 @@ void TQSpinBox::setButtonSymbols( ButtonSymbols newSymbols )
 	d->controls->setButtonSymbols( TQSpinWidget::PlusMinus );
 	break;
     }
-    //    repaint( FALSE );
+    //    repaint( false );
 }
 
 TQSpinBox::ButtonSymbols TQSpinBox::buttonSymbols() const

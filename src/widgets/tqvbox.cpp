@@ -65,7 +65,7 @@
     widget flags \a f.
  */
 TQVBox::TQVBox( TQWidget *parent, const char *name, WFlags f )
-    :TQHBox( FALSE, parent, name, f )
+    :TQHBox( false, parent, name, f )
 {
 }
 #endif

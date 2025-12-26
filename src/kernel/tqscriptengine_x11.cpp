@@ -1835,7 +1835,7 @@ static bool indic_shape(TQShaperItem *item)
         bool invalid;
         int send = indic_nextSyllableBoundary(item->script, *item->string, sstart, end, &invalid);
         IDEBUG("syllable from %d, length %d, invalid=%s", sstart, send-sstart,
-               invalid ? "TRUE" : "FALSE");
+               invalid ? "true" : "false");
         syllable.from = sstart;
         syllable.length = send-sstart;
         syllable.glyphs = item->glyphs + first_glyph;
@@ -2151,7 +2151,7 @@ static bool tibetan_shape(TQShaperItem *item)
         bool invalid;
         int send = tibetan_nextSyllableBoundary(*(item->string), sstart, end, &invalid);
         IDEBUG("syllable from %d, length %d, invalid=%s", sstart, send-sstart,
-               invalid ? "TRUE" : "FALSE");
+               invalid ? "true" : "false");
         syllable.from = sstart;
         syllable.length = send-sstart;
         syllable.glyphs = item->glyphs + first_glyph;
@@ -2781,7 +2781,7 @@ static bool khmer_shape(TQShaperItem *item)
         bool invalid;
         int send = khmer_nextSyllableBoundary(*item->string, sstart, end, &invalid);
         KHDEBUG("syllable from %d, length %d, invalid=%s", sstart, send-sstart,
-               invalid ? "TRUE" : "FALSE");
+               invalid ? "true" : "false");
         syllable.from = sstart;
         syllable.length = send-sstart;
         syllable.glyphs = item->glyphs + first_glyph;
@@ -3288,7 +3288,7 @@ static bool myanmar_shape(TQShaperItem *item)
         bool invalid;
         int send = myanmar_nextSyllableBoundary(*item->string, sstart, end, &invalid);
         MMDEBUG("syllable from %d, length %d, invalid=%s", sstart, send-sstart,
-               invalid ? "TRUE" : "FALSE");
+               invalid ? "true" : "false");
         syllable.from = sstart;
         syllable.length = send-sstart;
         syllable.glyphs = item->glyphs + first_glyph;

@@ -151,7 +151,7 @@ bool TQDockAreaLayout::hasHeightForWidth() const
 
 void TQDockAreaLayout::init()
 {
-    dirty = TRUE;
+    dirty = true;
     cached_width = 0;
     cached_height = 0;
     cached_hfw = -1;
@@ -160,7 +160,7 @@ void TQDockAreaLayout::init()
 
 void TQDockAreaLayout::invalidate()
 {
-    dirty = TRUE;
+    dirty = true;
     cached_width = 0;
     cached_height = 0;
 }
@@ -225,12 +225,12 @@ static void set_geometry( TQDockWindow *w, int pos, int sectionpos, int extent, 
 	w->setGeometry( sectionpos, pos, strut, extent );
 }
 
-static int size_extent( const TQSize &s, TQt::Orientation o, bool swap = FALSE )
+static int size_extent( const TQSize &s, TQt::Orientation o, bool swap = false )
 {
     return o == TQt::Horizontal ? ( swap ? s.height() : s.width() ) : ( swap ? s.width() :  s.height() );
 }
 
-static int point_pos( const TQPoint &p, TQt::Orientation o, bool swap = FALSE )
+static int point_pos( const TQPoint &p, TQt::Orientation o, bool swap = false )
 {
     return o == TQt::Horizontal ? ( swap ? p.y() : p.x() ) : ( swap ? p.x() : p.y() );
 }
@@ -322,7 +322,7 @@ int TQDockAreaLayout::layoutItems( const TQRect &rect, bool testonly )
     if ( !dockWindows || !dockWindows->first() )
 	return 0;
 
-    dirty = FALSE;
+    dirty = false;
 
     // some corrections
     TQRect r = rect;
@@ -410,7 +410,7 @@ int TQDockAreaLayout::layoutItems( const TQRect &rect, bool testonly )
 	lines.remove( lines.at( lines.count() - 1 ) );
 
     it.toFirst();
-    bool hadResizable = FALSE;
+    bool hadResizable = false;
     while ( ( dw = it.current() ) != 0 ) {
 	++it;
 	if ( !dw->isVisibleTo( parentWidget ) )
@@ -429,7 +429,7 @@ int TQDockAreaLayout::heightForWidth( int w ) const
     if ( cached_width != w ) {
 	TQDockAreaLayout * mthis = (TQDockAreaLayout*)this;
 	mthis->cached_width = w;
-	int h = mthis->layoutItems( TQRect( 0, 0, w, 0 ), TRUE );
+	int h = mthis->layoutItems( TQRect( 0, 0, w, 0 ), true );
 	mthis->cached_hfw = h;
 	return h;
     }
@@ -442,7 +442,7 @@ int TQDockAreaLayout::widthForHeight( int h ) const
     if ( cached_height != h ) {
 	TQDockAreaLayout * mthis = (TQDockAreaLayout*)this;
 	mthis->cached_height = h;
-	int w = mthis->layoutItems( TQRect( 0, 0, 0, h ), TRUE );
+	int w = mthis->layoutItems( TQRect( 0, 0, 0, h ), true );
 	mthis->cached_wfh = w;
 	return w;
     }
@@ -580,7 +580,7 @@ TQDockArea::TQDockArea( Orientation o, HandlePosition h, TQWidget *parent, const
 
 TQDockArea::~TQDockArea()
 {
-    dockWindows->setAutoDelete( TRUE );
+    dockWindows->setAutoDelete( true );
     delete dockWindows;
     dockWindows = 0;
 }
@@ -599,7 +599,7 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, int index )
     int dockWindowIndex = findDockWindow( w );
     if ( dockWindowIndex == -1 ) {
 	dockWindow = w;
-	dockWindow->reparent( this, TQPoint( 0, 0 ), TRUE );
+	dockWindow->reparent( this, TQPoint( 0, 0 ), true );
 	w->installEventFilter( this );
 	updateLayout();
 	setSizePolicy( TQSizePolicy( orientation() == Horizontal ? TQSizePolicy::Expanding : TQSizePolicy::Minimum,
@@ -607,7 +607,7 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, int index )
 	dockWindows->append( w );
     } else {
         if ( w->parent() != this )
-	    w->reparent( this, TQPoint( 0, 0 ), TRUE );
+	    w->reparent( this, TQPoint( 0, 0 ), true );
         if ( index == - 1 ) {
 	    dockWindows->removeRef( w );
 	    dockWindows->append( w );
@@ -625,8 +625,8 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, int index )
 }
 
 /*!
-    Returns TRUE if the dock area contains the dock window \a w;
-    otherwise returns FALSE. If \a index is not 0 it will be set as
+    Returns true if the dock area contains the dock window \a w;
+    otherwise returns false. If \a index is not 0 it will be set as
     follows: if the dock area contains the dock window \a *index is
     set to \a w's index position; otherwise \a *index is set to -1.
 */
@@ -666,12 +666,12 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 {
     invalidateFixedSizes();
     int mse = -10;
-    bool hasResizable = FALSE;
+    bool hasResizable = false;
     for ( TQDockWindow *dw = dockWindows->first(); dw; dw = dockWindows->next() ) {
 	if ( dw->isHidden() )
 	    continue;
 	if ( dw->isResizeEnabled() )
-	    hasResizable = TRUE;
+	    hasResizable = true;
 	if ( orientation() != TQt::Horizontal )
 	    mse = TQMAX( TQMAX( dw->fixedExtent().width(), dw->width() ), mse );
 	else
@@ -688,23 +688,23 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
     int dockWindowIndex = findDockWindow( w );
     TQPtrList<TQDockWindow> lineStarts = layout->lineStarts();
     TQValueList<TQRect> lines = layout->lineList();
-    bool wasAloneInLine = FALSE;
+    bool wasAloneInLine = false;
     TQPoint pos = mapFromGlobal( p );
     TQRect lr = *lines.at( lineOf( dockWindowIndex ) );
     if ( dockWindowIndex != -1 ) {
 	if ( lineStarts.find( w ) != -1 &&
 	     ( ( dockWindowIndex < (int)dockWindows->count() - 1 && lineStarts.find( dockWindows->at( dockWindowIndex + 1 ) ) != -1 ) ||
 	       dockWindowIndex == (int)dockWindows->count() - 1 ) )
-	    wasAloneInLine = TRUE;
+	    wasAloneInLine = true;
 	dockWindow = dockWindows->take( dockWindowIndex );
 	if ( !wasAloneInLine ) { // only do the pre-layout if the widget isn't the only one in its line
 	    if ( lineStarts.findRef( dockWindow ) != -1 && dockWindowIndex < (int)dockWindows->count() )
-		dockWindows->at( dockWindowIndex )->setNewLine( TRUE );
-	    layout->layoutItems( TQRect( 0, 0, width(), height() ), TRUE );
+		dockWindows->at( dockWindowIndex )->setNewLine( true );
+	    layout->layoutItems( TQRect( 0, 0, width(), height() ), true );
 	}
     } else {
 	dockWindow = w;
-	dockWindow->reparent( this, TQPoint( 0, 0 ), TRUE );
+	dockWindow->reparent( this, TQPoint( 0, 0 ), true );
 	if ( swap )
 	    dockWindow->resize( dockWindow->height(), dockWindow->width() );
 	w->installEventFilter( this );
@@ -733,39 +733,39 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 	dockWindows->append( dockWindow );
     } else {
 	int dockLine = -1;
-	bool insertLine = FALSE;
+	bool insertLine = false;
 	int i = 0;
 	TQRect lineRect;
 	// find the line which we touched with the mouse
 	for ( TQValueList<TQRect>::Iterator it = lines.begin(); it != lines.end(); ++it, ++i ) {
-	    if ( point_pos( pos, orientation(), TRUE ) >= point_pos( (*it).topLeft(), orientation(), TRUE ) &&
-		 point_pos( pos, orientation(), TRUE ) <= point_pos( (*it).topLeft(), orientation(), TRUE ) +
-		 size_extent( (*it).size(), orientation(), TRUE ) ) {
+	    if ( point_pos( pos, orientation(), true ) >= point_pos( (*it).topLeft(), orientation(), true ) &&
+		 point_pos( pos, orientation(), true ) <= point_pos( (*it).topLeft(), orientation(), true ) +
+		 size_extent( (*it).size(), orientation(), true ) ) {
 		dockLine = i;
 		lineRect = *it;
 		break;
 	    }
 	}
 	if ( dockLine == -1 ) { // outside the dock...
-	    insertLine = TRUE;
-	    if ( point_pos( pos, orientation(), TRUE ) < 0 ) // insert as first line
+	    insertLine = true;
+	    if ( point_pos( pos, orientation(), true ) < 0 ) // insert as first line
 		dockLine = 0;
 	    else
 		dockLine = (int)lines.count(); // insert after the last line ### size_t/int cast
 	} else { // inside the dock (we have found a dockLine)
-	    if ( point_pos( pos, orientation(), TRUE ) <
-		 point_pos( lineRect.topLeft(), orientation(), TRUE ) + 4 ) {	// mouse was at the very beginning of the line
-		insertLine = TRUE;					// insert a new line before that with the docking widget
-	    } else if ( point_pos( pos, orientation(), TRUE ) >
-			point_pos( lineRect.topLeft(), orientation(), TRUE ) +
-			size_extent( lineRect.size(), orientation(), TRUE ) - 4 ) {	// mouse was at the very and of the line
-		insertLine = TRUE;						// insert a line after that with the docking widget
+	    if ( point_pos( pos, orientation(), true ) <
+		 point_pos( lineRect.topLeft(), orientation(), true ) + 4 ) {	// mouse was at the very beginning of the line
+		insertLine = true;					// insert a new line before that with the docking widget
+	    } else if ( point_pos( pos, orientation(), true ) >
+			point_pos( lineRect.topLeft(), orientation(), true ) +
+			size_extent( lineRect.size(), orientation(), true ) - 4 ) {	// mouse was at the very and of the line
+		insertLine = true;						// insert a line after that with the docking widget
 		dockLine++;
 	    }
 	}
 
 	if ( !insertLine && wasAloneInLine && lr.contains( pos ) ) // if we are alone in a line and just moved in there, re-insert it
-	    insertLine = TRUE;
+	    insertLine = true;
 
 #if defined(TQDOCKAREA_DEBUG)
 	tqDebug( "insert in line %d, and insert that line: %d", dockLine, insertLine );
@@ -774,20 +774,20 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 	TQDockWindow *dw = 0;
 	if ( dockLine >= (int)lines.count() ) { // insert after last line
 	    dockWindows->append( dockWindow );
-	    dockWindow->setNewLine( TRUE );
+	    dockWindow->setNewLine( true );
 #if defined(TQDOCKAREA_DEBUG)
 	    tqDebug( "insert at the end" );
 #endif
 	} else if ( dockLine == 0 && insertLine ) { // insert before first line
 	    dockWindows->insert( 0, dockWindow );
-	    dockWindows->at( 1 )->setNewLine( TRUE );
+	    dockWindows->at( 1 )->setNewLine( true );
 #if defined(TQDOCKAREA_DEBUG)
 	    tqDebug( "insert at the begin" );
 #endif
 	} else { // insert somewhere in between
 	    // make sure each line start has a new line
 	    for ( dw = lineStarts.first(); dw; dw = lineStarts.next() )
-		dw->setNewLine( TRUE );
+		dw->setNewLine( true );
 
 	    // find the index of the first widget in the search line
 	    int searchLine = dockLine;
@@ -809,8 +809,8 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 #endif
 	    if ( !insertLine ) { // if we insert the docking widget in the existing line
 		// find the index for the widget
-		bool inc = TRUE;
-		bool firstTime = TRUE;
+		bool inc = true;
+		bool firstTime = true;
 		for ( dw = dockWindows->current(); dw; dw = dockWindows->next() ) {
 		    if ( orientation() == Horizontal )
 			dw->setFixedExtentWidth( -1 );
@@ -820,11 +820,11 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 			break;
 		    if ( point_pos( pos, orientation() ) <
 			 point_pos( fix_pos( dw ), orientation() ) + size_extent( dw->size(), orientation() ) / 2 ) {
-			inc = FALSE;
+			inc = false;
 		    }
 		    if ( inc )
 			index++;
-		    firstTime = FALSE;
+		    firstTime = false;
 		}
 #if defined(TQDOCKAREA_DEBUG)
 		tqDebug( "insert at index: %d", index );
@@ -837,12 +837,12 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 #if defined(TQDOCKAREA_DEBUG)
 		    tqDebug( "get rid of the old newline and get me one" );
 #endif
-		    dockWindows->at( index )->setNewLine( FALSE );
-		    dockWindow->setNewLine( TRUE );
+		    dockWindows->at( index )->setNewLine( false );
+		    dockWindow->setNewLine( true );
 		} else if ( wasAloneInLine && lr.contains( pos ) ) {
-		    dockWindow->setNewLine( TRUE );
+		    dockWindow->setNewLine( true );
 		} else { // if we are somewhere in a line, get rid of the newline
-		    dockWindow->setNewLine( FALSE );
+		    dockWindow->setNewLine( false );
 		}
 	    } else { // insert in a new line, so make sure the dock widget and the widget which will be after it have a newline
 #if defined(TQDOCKAREA_DEBUG)
@@ -854,12 +854,12 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 #endif
 		    TQDockWindow* nldw = dockWindows->at( index );
 		    if ( nldw )
-			nldw->setNewLine( TRUE );
+			nldw->setNewLine( true );
 		}
 #if defined(TQDOCKAREA_DEBUG)
 		tqDebug( "give me a newline" );
 #endif
-		dockWindow->setNewLine( TRUE );
+		dockWindow->setNewLine( true );
 	    }
 	    // finally insert the widget
 	    dockWindows->insert( index, dockWindow );
@@ -880,8 +880,8 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 
 /*!
     Removes the dock window \a w from the dock area. If \a
-    makeFloating is TRUE, \a w gets floated, and if \a swap is TRUE,
-    the orientation of \a w gets swapped. If \a fixNewLines is TRUE
+    makeFloating is true, \a w gets floated, and if \a swap is true,
+    the orientation of \a w gets swapped. If \a fixNewLines is true
     (the default) newlines in the area will be fixed.
 
     You should never need to call this function yourself. Use
@@ -899,10 +899,10 @@ void TQDockArea::removeDockWindow( TQDockWindow *w, bool makeFloating, bool swap
     dockWindows->remove( i );
     TQPtrList<TQDockWindow> lineStarts = layout->lineStarts();
     if ( fixNewLines && lineStarts.findRef( dockWindow ) != -1 && i < (int)dockWindows->count() )
-	dockWindows->at( i )->setNewLine( TRUE );
+	dockWindows->at( i )->setNewLine( true );
     if ( makeFloating ) {
 	TQWidget *p = parentWidget() ? parentWidget() : topLevelWidget();
-	dockWindow->reparent( p, WType_Dialog | WStyle_Customize | WStyle_NoBorder | WStyle_Tool, TQPoint( 0, 0 ), FALSE );
+	dockWindow->reparent( p, WType_Dialog | WStyle_Customize | WStyle_NoBorder | WStyle_Tool, TQPoint( 0, 0 ), false );
     }
     if ( swap )
 	dockWindow->resize( dockWindow->height(), dockWindow->width() );
@@ -932,11 +932,11 @@ bool TQDockArea::eventFilter( TQObject *o, TQEvent *e )
 	    o->removeEventFilter( this );
 	    TQApplication::sendEvent( o, e );
 	    if ( ( (TQCloseEvent*)e )->isAccepted() )
-		removeDockWindow( (TQDockWindow*)o, FALSE, FALSE );
-	    return TRUE;
+		removeDockWindow( (TQDockWindow*)o, false, false );
+	    return true;
 	}
     }
-    return FALSE;
+    return false;
 }
 
 /*! \internal
@@ -984,8 +984,8 @@ TQPtrList<TQDockWindow> TQDockArea::dockWindowList() const
 
 /*!
     Lines up the dock windows in this dock area to minimize wasted
-    space. If \a keepNewLines is TRUE, only space within lines is
-    cleaned up. If \a keepNewLines is FALSE the number of lines might
+    space. If \a keepNewLines is true, only space within lines is
+    cleaned up. If \a keepNewLines is false the number of lines might
     be changed.
 */
 
@@ -994,7 +994,7 @@ void TQDockArea::lineUp( bool keepNewLines )
     for ( TQDockWindow *dw = dockWindows->first(); dw; dw = dockWindows->next() ) {
 	dw->setOffset( 0 );
 	if ( !keepNewLines )
-	    dw->setNewLine( FALSE );
+	    dw->setNewLine( false );
     }
     layout->activate();
 }
@@ -1027,7 +1027,7 @@ void TQDockArea::dockWindow( TQDockWindow *dockWindow, DockWindowData *data )
     if ( !data )
 	return;
 
-    dockWindow->reparent( this, TQPoint( 0, 0 ), FALSE );
+    dockWindow->reparent( this, TQPoint( 0, 0 ), false );
     dockWindow->installEventFilter( this );
     dockWindow->dockArea = this;
     dockWindow->updateGui();
@@ -1043,7 +1043,7 @@ void TQDockArea::dockWindow( TQDockWindow *dockWindow, DockWindowData *data )
 	    index = 0;
 	    (void)dockWindows->at( index );
 	}
-	bool firstTime = TRUE;
+	bool firstTime = true;
 	int offset = data->offset;
 	for ( TQDockWindow *dw = dockWindows->current(); dw; dw = dockWindows->next() ) {
 	    if ( !firstTime && lineStarts.find( dw ) != -1 )
@@ -1052,14 +1052,14 @@ void TQDockArea::dockWindow( TQDockWindow *dockWindow, DockWindowData *data )
 		 point_pos( fix_pos( dw ), orientation() ) + size_extent( dw->size(), orientation() ) / 2 )
 		break;
 	    index++;
-	    firstTime = FALSE;
+	    firstTime = false;
 	}
 	if ( index >= 0 && index < (int)dockWindows->count() &&
 	     dockWindows->at( index )->newLine() && lineOf( index ) == data->line ) {
-	    dockWindows->at( index )->setNewLine( FALSE );
-	    dockWindow->setNewLine( TRUE );
+	    dockWindows->at( index )->setNewLine( false );
+	    dockWindow->setNewLine( true );
 	} else {
-	    dockWindow->setNewLine( FALSE );
+	    dockWindow->setNewLine( false );
 	}
 
 	dockWindows->insert( index, dockWindow );
@@ -1076,8 +1076,8 @@ void TQDockArea::dockWindow( TQDockWindow *dockWindow, DockWindowData *data )
 }
 
 /*!
-    Returns TRUE if dock window \a dw could be docked into the dock
-    area; otherwise returns FALSE.
+    Returns true if dock window \a dw could be docked into the dock
+    area; otherwise returns false.
 
     \sa setAcceptDockWindow()
 */
@@ -1085,25 +1085,25 @@ void TQDockArea::dockWindow( TQDockWindow *dockWindow, DockWindowData *data )
 bool TQDockArea::isDockWindowAccepted( TQDockWindow *dw )
 {
     if ( !dw )
-	return FALSE;
+	return false;
     if ( forbiddenWidgets.findRef( dw ) != -1 )
-	return FALSE;
+	return false;
 
     TQMainWindow *mw = ::tqt_cast<TQMainWindow*>(parentWidget());
     if ( !mw )
-	return TRUE;
+	return true;
     if ( !mw->hasDockWindow( dw ) )
-	return FALSE;
+	return false;
     if ( !mw->isDockEnabled( this ) )
-	return FALSE;
+	return false;
     if ( !mw->isDockEnabled( dw, this ) )
-	return FALSE;
-    return TRUE;
+	return false;
+    return true;
 }
 
 /*!
-    If \a accept is TRUE, dock window \a dw can be docked in the dock
-    area. If \a accept is FALSE, dock window \a dw cannot be docked in
+    If \a accept is true, dock window \a dw can be docked in the dock
+    area. If \a accept is false, dock window \a dw cannot be docked in
     the dock area.
 
     \sa isDockWindowAccepted()
@@ -1208,17 +1208,17 @@ bool TQDockArea::isLastDockWindow( TQDockWindow *dw )
 {
     int i = dockWindows->find( dw );
     if ( i == -1 || i >= (int)dockWindows->count() - 1 )
-	return TRUE;
+	return true;
     TQDockWindow *w = 0;
     if ( ( w = dockWindows->at( ++i ) ) ) {
 	if ( orientation() == Horizontal && dw->y() < w->y() )
-	    return TRUE;
+	    return true;
 	if ( orientation() == Vertical && dw->x() < w->x() )
-	    return TRUE;
+	    return true;
     } else {
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 }
 
 #ifndef TQT_NO_TEXTSTREAM

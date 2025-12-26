@@ -116,7 +116,7 @@
 class TQTextBrowserData
 {
 public:
-    TQTextBrowserData():textOrSourceChanged(FALSE) {}
+    TQTextBrowserData():textOrSourceChanged(false) {}
 
     TQValueStack<TQString> stack;
     TQValueStack<TQString> forwardStack;
@@ -138,10 +138,10 @@ public:
 TQTextBrowser::TQTextBrowser(TQWidget *parent, const char *name)
     : TQTextEdit( parent, name )
 {
-    setReadOnly( TRUE );
+    setReadOnly( true );
     d = new TQTextBrowserData;
 
-    viewport()->setMouseTracking( TRUE );
+    viewport()->setMouseTracking( true );
 }
 
 /*!
@@ -231,7 +231,7 @@ void TQTextBrowser::setSource(const TQString& name)
     if ( isVisible() )
 	tqApp->setOverrideCursor( waitCursor );
 #endif
-    d->textOrSourceChanged = TRUE;
+    d->textOrSourceChanged = true;
     TQString source = name;
     TQString mark;
     int hash = name.find('#');
@@ -245,7 +245,7 @@ void TQTextBrowser::setSource(const TQString& name)
 
     TQString url = mimeSourceFactory()->makeAbsolute( source, context() );
     TQString txt;
-    bool dosettext = FALSE;
+    bool dosettext = false;
 
     if ( !source.isEmpty() && url != d->curmain ) {
 	const TQMimeSource* m =
@@ -270,7 +270,7 @@ void TQTextBrowser::setSource(const TQString& name)
 	}
 
 	d->curmain = url;
-	dosettext = TRUE;
+	dosettext = true;
     }
 
     d->curmark = mark;
@@ -314,15 +314,15 @@ void TQTextBrowser::setSource(const TQString& name)
     \fn void TQTextBrowser::backwardAvailable(bool available)
 
     This signal is emitted when the availability of backward()
-    changes. \a available is FALSE when the user is at home();
-    otherwise it is TRUE.
+    changes. \a available is false when the user is at home();
+    otherwise it is true.
 */
 
 /*!
     \fn void TQTextBrowser::forwardAvailable(bool available)
 
     This signal is emitted when the availability of forward() changes.
-    \a available is TRUE after the user navigates backward() and FALSE
+    \a available is true after the user navigates backward() and false
     when the user navigates or goes forward().
 */
 
@@ -380,7 +380,7 @@ void TQTextBrowser::backward()
 	return;
     d->forwardStack.push( d->stack.pop() );
     setSource( d->stack.pop() );
-    emit forwardAvailable( TRUE );
+    emit forwardAvailable( true );
 }
 
 /*!
@@ -533,7 +533,7 @@ void TQTextBrowser::popupDetail( const TQString& contents, const TQPoint& pos )
 
 void TQTextBrowser::setText( const TQString &txt, const TQString &context )
 {
-    d->textOrSourceChanged = TRUE;
+    d->textOrSourceChanged = true;
     d->curmark = "";
     d->curmain = "";
     TQTextEdit::setText( txt, context );
@@ -546,7 +546,7 @@ void TQTextBrowser::emitHighlighted( const TQString &s )
 
 void TQTextBrowser::emitLinkClicked( const TQString &s ) 
 { 
-    d->textOrSourceChanged = FALSE;
+    d->textOrSourceChanged = false;
     emit linkClicked( s );
     if ( !d->textOrSourceChanged )
 	setSource( s );

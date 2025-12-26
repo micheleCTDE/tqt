@@ -246,7 +246,7 @@ void TQFrame::setFrameStyle( int style )
 	clearWState( WState_OwnSizePolicy );
     }
     fstyle = (short)style;
-    updateFrameWidth( TRUE );
+    updateFrameWidth( true );
 }
 
 /*!
@@ -747,7 +747,7 @@ void TQFrame::frameChanged()
  */
 void  TQFrame::styleChange( TQStyle& old )
 {
-    updateFrameWidth( TRUE );
+    updateFrameWidth( true );
     TQWidget::styleChange( old );
 }
 

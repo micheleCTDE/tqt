@@ -233,7 +233,7 @@ public:
 
     void getSelection( int *paraFrom, int *indexFrom,
 		    int *paraTo, int *indexTo, int selNum = 0 ) const;
-    virtual bool find( const TQString &expr, bool cs, bool wo, bool forward = TRUE,
+    virtual bool find( const TQString &expr, bool cs, bool wo, bool forward = true,
 		       int *para = 0, int *index = 0 );
 
     int paragraphs() const;
@@ -329,7 +329,7 @@ public slots:
     virtual void setText( const TQString &txt, const TQString &context );
     virtual void setTextFormat( TextFormat f );
 
-    virtual void selectAll( bool select = TRUE );
+    virtual void selectAll( bool select = true );
     virtual void setTabStopWidth( int ts );
     virtual void zoomIn( int range );
     virtual void zoomIn() { zoomIn( 1 ); }
@@ -384,7 +384,7 @@ public slots:
     void insert( const TQString &text, uint insertionFlags = CheckNewLines | RemoveSelected ); // ## virtual in 4.0
 
     // obsolete
-    virtual void insert( const TQString &text, bool, bool = TRUE, bool = TRUE );
+    virtual void insert( const TQString &text, bool, bool = true, bool = true );
 
     virtual void insertAt( const TQString &text, int para, int index );
     virtual void removeParagraph( int para );
@@ -494,7 +494,7 @@ private:
     void updateCursor( const TQPoint & pos );
     void handleMouseMove( const TQPoint& pos );
     void drawContents( TQPainter * );
-    virtual bool linksEnabled() const { return FALSE; }
+    virtual bool linksEnabled() const { return false; }
     void init();
     void checkUndoRedoInfo( UndoRedoInfo::Type t );
     void updateCurrentFormat();
@@ -514,7 +514,7 @@ private:
     virtual void emitHighlighted( const TQString & ) {}
     virtual void emitLinkClicked( const TQString & ) {}
 
-    void readFormats( TQTextCursor &c1, TQTextCursor &c2, TQTextString &text, bool fillStyles = FALSE );
+    void readFormats( TQTextCursor &c1, TQTextCursor &c2, TQTextString &text, bool fillStyles = false );
     void clearUndoRedo();
     void paintDocument( bool drawAll, TQPainter *p, int cx = -1, int cy = -1, int cw = -1, int ch = -1 );
     void moveCursor( CursorAction action );

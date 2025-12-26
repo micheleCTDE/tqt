@@ -85,7 +85,7 @@ TQGrid::TQGrid( int n, Orientation orient, TQWidget *parent, const char *name,
 	nRows = n;
     }
     lay = new TQGridLayout( this, nRows, nCols, 0, 0, name );
-    lay->setAutoAdd( TRUE );
+    lay->setAutoAdd( true );
 }
 
 
@@ -99,7 +99,7 @@ TQGrid::TQGrid( int n, TQWidget *parent, const char *name, WFlags f )
     : TQFrame( parent, name, f )
 {
     lay = new TQGridLayout( this, -1, n, 0, 0, name );
-    lay->setAutoAdd( TRUE );
+    lay->setAutoAdd( true );
 }
 
 

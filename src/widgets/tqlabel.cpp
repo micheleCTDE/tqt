@@ -229,8 +229,8 @@ void TQLabel::init()
 #endif
     align = AlignAuto | AlignVCenter | ExpandTabs;
     extraMargin = -1;
-    autoresize = FALSE;
-    scaledcontents = FALSE;
+    autoresize = false;
+    scaledcontents = false;
     textformat = TQt::AutoText;
 #ifndef TQT_NO_RICHTEXT
     doc = 0;
@@ -282,7 +282,7 @@ void TQLabel::setText( const TQString &text )
     bool useRichText = (textformat == RichText ||
       ( ( textformat == AutoText ) && TQStyleSheet::mightBeRichText(ltext) ) );
 #else
-    bool useRichText = TRUE;
+    bool useRichText = true;
 #endif
 #ifndef TQT_NO_ACCEL
     // ### Setting accelerators for rich text labels will not work.
@@ -333,7 +333,7 @@ void TQLabel::clear()
     If no pixmap has been set this will return an invalid pixmap.
 
     Setting the pixmap clears any previous content, and resizes the
-    label if \l TQLabel::autoResize() is TRUE. The buddy accelerator,
+    label if \l TQLabel::autoResize() is true. The buddy accelerator,
     if any, is disabled.
 */
 void TQLabel::setPixmap( const TQPixmap &pixmap )
@@ -425,7 +425,7 @@ void TQLabel::setNum( double num )
     labels. The \c BreakAnywhere flag is not supported in TQLabel.
 
     If the label has a buddy, the \c ShowPrefix flag is forced to
-    TRUE.
+    true.
 
     The default alignment is \c{AlignAuto | AlignVCenter | ExpandTabs}
     if the label doesn't have a buddy and \c{AlignAuto | AlignVCenter
@@ -489,7 +489,7 @@ void TQLabel::setIndent( int indent )
 
   \obsolete
 
-  Returns TRUE if auto-resizing is enabled, or FALSE if auto-resizing
+  Returns true if auto-resizing is enabled, or false if auto-resizing
   is disabled.
 
   Auto-resizing is disabled by default.
@@ -498,8 +498,8 @@ void TQLabel::setIndent( int indent )
 */
 
 /*! \obsolete
-  Enables auto-resizing if \a enable is TRUE, or disables it if \a
-  enable is FALSE.
+  Enables auto-resizing if \a enable is true, or disables it if \a
+  enable is false.
 
   When auto-resizing is enabled the label will resize itself to fit
   the contents whenever the contents change. The top-left corner is
@@ -670,7 +670,7 @@ void TQLabel::resizeEvent( TQResizeEvent* e )
     TQFrame::resizeEvent( e );
 
 #ifdef TQT_NO_RICHTEXT
-    static const bool doc = FALSE;
+    static const bool doc = false;
 #endif
 
     // optimize for standard labels
@@ -1154,7 +1154,7 @@ void TQLabel::fontChange( const TQFont & )
     When enabled and the label shows a pixmap, it will scale the
     pixmap to fill the available space.
 
-    This property's default is FALSE.
+    This property's default is false.
 
     \sa setScaledContents()
 */

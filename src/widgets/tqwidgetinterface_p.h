@@ -103,9 +103,9 @@ public:
       what's this help for the widget \a widget. */
     virtual TQString whatsThis( const TQString &widget ) const = 0;
 
-    /*! In the implementation return TRUE here, of the \a widget
+    /*! In the implementation return true here, of the \a widget
       should be able to contain other widget in the TQt Designer, else
-      FALSE. */
+      false. */
     virtual bool isContainer( const TQString &widget ) const = 0;
 };
 

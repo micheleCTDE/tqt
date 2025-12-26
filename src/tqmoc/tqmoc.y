@@ -2339,7 +2339,7 @@ int generateEnums()
 		 (const char*)it2.current()->name,
 		 it2.current()->count(),
 		 i,
-		 it2.current()->set ? "TRUE" : "FALSE" );
+		 it2.current()->set ? "true" : "false" );
     }
     fprintf( out, "\n    };\n" );
     fprintf( out, "#endif // TQT_NO_PROPERTIES\n" );

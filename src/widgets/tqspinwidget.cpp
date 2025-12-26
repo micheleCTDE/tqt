@@ -49,8 +49,8 @@ class TQSpinWidgetPrivate
 {
 public:
     TQSpinWidgetPrivate()
-	: upEnabled( TRUE ),
-	  downEnabled( TRUE ),
+	: upEnabled( true ),
+	  downEnabled( true ),
 	  theButton( 0 ),
 	  buttonDown( 0 ),
 	  timerUp( 0 ),
@@ -66,7 +66,7 @@ public:
     TQTimer auRepTimer;
     TQSpinWidget::ButtonSymbols bsyms;
     TQWidget *ed;
-    void startTimer( int msec ) { auRepTimer.start( msec, TRUE ); }
+    void startTimer( int msec ) { auRepTimer.start( msec, true ); }
     void startTimer( bool up, int msec ) { timerUp = up; startTimer( msec ); }
     void stopTimer() { auRepTimer.stop(); }
 };
@@ -135,7 +135,7 @@ void TQSpinWidget::mousePressEvent( TQMouseEvent *e )
 	d->stopTimer();
 	d->buttonDown = 0;
 	d->theButton = 0;
-	repaint( d->down.unite( d->up ), FALSE );
+	repaint( d->down.unite( d->up ), false );
 	return;
     }
 
@@ -151,15 +151,15 @@ void TQSpinWidget::mousePressEvent( TQMouseEvent *e )
     d->theButton = d->buttonDown;
     if ( oldButtonDown != d->buttonDown ) {
 	if ( !d->buttonDown ) {
-	    repaint( d->down.unite( d->up ), FALSE );
+	    repaint( d->down.unite( d->up ), false );
 	} else if ( d->buttonDown & 1 ) {
-	    repaint( d->down, FALSE );
+	    repaint( d->down, false );
 	    stepDown();
-	    d->startTimer( FALSE, 300 );
+	    d->startTimer( false, 300 );
 	} else if ( d->buttonDown & 2 ) {
-	    repaint( d->up, FALSE );
+	    repaint( d->up, false );
 	    stepUp();
-	    d->startTimer( TRUE, 300 );
+	    d->startTimer( true, 300 );
 	}
     }
 }
@@ -250,9 +250,9 @@ void TQSpinWidget::mouseReleaseEvent( TQMouseEvent *e )
     d->theButton = 0;
     if ( oldButtonDown != d->theButton ) {
 	if ( oldButtonDown & 1 )
-	    repaint( d->down, FALSE );
+	    repaint( d->down, false );
 	else if ( oldButtonDown & 2 )
-	    repaint( d->up, FALSE );
+	    repaint( d->up, false );
     }
     d->stopTimer();
     d->buttonDown = 0;
@@ -272,19 +272,19 @@ void TQSpinWidget::mouseMoveEvent( TQMouseEvent *e )
     if ( oldButtonDown & 1 && !d->down.contains( e->pos() ) ) {
 	d->stopTimer();
 	d->theButton = 0;
-	repaint( d->down, FALSE );
+	repaint( d->down, false );
     } else if ( oldButtonDown & 2 && !d->up.contains( e->pos() ) ) {
 	d->stopTimer();
 	d->theButton = 0;
-	repaint( d->up, FALSE );
+	repaint( d->up, false );
     } else if ( !oldButtonDown && d->up.contains( e->pos() ) && d->buttonDown & 2 ) {
 	d->startTimer( 500 );
 	d->theButton = 2;
-	repaint( d->up, FALSE );
+	repaint( d->up, false );
     } else if ( !oldButtonDown && d->down.contains( e->pos() ) && d->buttonDown & 1 ) {
 	d->startTimer( 500 );
 	d->theButton = 1;
-	repaint( d->down, FALSE );
+	repaint( d->down, false );
     }
 }
 
@@ -379,8 +379,8 @@ TQRect TQSpinWidget::downRect() const
 void TQSpinWidget::updateDisplay()
 {
     if ( !isEnabled() ) {
-	d->upEnabled = FALSE;
-	d->downEnabled = FALSE;
+	d->upEnabled = false;
+	d->downEnabled = false;
     }
     if ( d->theButton & 1 && ( d->downEnabled ) == 0 ) {
 	d->theButton &= ~1;
@@ -391,7 +391,7 @@ void TQSpinWidget::updateDisplay()
 	d->theButton &= ~2;
 	d->buttonDown &= ~2;
     }
-    repaint( FALSE );
+    repaint( false );
 }
 
 

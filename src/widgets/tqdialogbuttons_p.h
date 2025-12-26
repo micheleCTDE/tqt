@@ -55,7 +55,7 @@ TQDialogButtons : public TQWidget
 public:
     enum Button { None=0, Accept=0x01, Reject=0x02, Help=0x04, Apply=0x08, All=0x10, Abort=0x20, Retry=0x40, Ignore=0x80 };
 #ifndef TQT_NO_DIALOG
-    TQDialogButtons(TQDialog *parent, bool autoConnect = TRUE, TQ_UINT32 buttons = Accept | Reject,
+    TQDialogButtons(TQDialog *parent, bool autoConnect = true, TQ_UINT32 buttons = Accept | Reject,
 		   Orientation orient = Horizontal, const char *name = NULL);
 #endif // TQT_NO_DIALOG
     TQDialogButtons(TQWidget *parent, TQ_UINT32 buttons = Accept | Reject, 
@@ -68,8 +68,8 @@ public:
     void setButtonEnabled(Button button, bool enabled);
     bool isButtonEnabled(Button) const;
 
-    inline void showButton(Button b) { setButtonVisible(b, TRUE) ; }
-    inline void hideButton(Button b) { setButtonVisible(b, FALSE); }
+    inline void showButton(Button b) { setButtonVisible(b, true) ; }
+    inline void hideButton(Button b) { setButtonVisible(b, false); }
     virtual void setButtonVisible(Button, bool visible);
     bool isButtonVisible(Button) const;
     TQ_UINT32 visibleButtons() const;

@@ -82,9 +82,9 @@ public:
 	     TQObject* parent, const char* name = 0 );
 
     TQAction( const TQString& text, const TQIconSet& icon, const TQString& menuText, TQKeySequence accel,
-	     TQObject* parent, const char* name = 0, bool toggle = FALSE ); // obsolete
+	     TQObject* parent, const char* name = 0, bool toggle = false ); // obsolete
     TQAction( const TQString& text, const TQString& menuText, TQKeySequence accel, TQObject* parent,
-	     const char* name = 0, bool toggle = FALSE ); // obsolete
+	     const char* name = 0, bool toggle = false ); // obsolete
 #endif
     TQAction( TQObject* parent, const char* name , bool toggle ); // obsolete
     ~TQAction();

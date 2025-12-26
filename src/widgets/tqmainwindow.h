@@ -88,9 +88,9 @@ public:
     bool isDockEnabled( TQDockWindow *tb, Dock dock ) const;
     bool isDockEnabled( TQDockWindow *tb, TQDockArea *area ) const;
 
-    virtual void addDockWindow( TQDockWindow *, Dock = DockTop, bool newLine = FALSE );
+    virtual void addDockWindow( TQDockWindow *, Dock = DockTop, bool newLine = false );
     virtual void addDockWindow( TQDockWindow *, const TQString &label,
-				Dock = DockTop, bool newLine = FALSE );
+				Dock = DockTop, bool newLine = false );
     virtual void moveDockWindow( TQDockWindow *, Dock = DockTop );
     virtual void moveDockWindow( TQDockWindow *, Dock, bool nl, int index, int extraOffset = -1 );
     virtual void removeDockWindow( TQDockWindow * );
@@ -112,23 +112,23 @@ public:
 
     TQPtrList<TQDockWindow> dockWindows( Dock dock ) const;
     TQPtrList<TQDockWindow> dockWindows() const;
-    void lineUpDockWindows( bool keepNewLines = FALSE );
+    void lineUpDockWindows( bool keepNewLines = false );
 
     bool isDockMenuEnabled() const;
 
     // compatibility stuff
     bool hasDockWindow( TQDockWindow *dw );
 #ifndef TQT_NO_TOOLBAR
-    void addToolBar( TQDockWindow *, Dock = DockTop, bool newLine = FALSE );
+    void addToolBar( TQDockWindow *, Dock = DockTop, bool newLine = false );
     void addToolBar( TQDockWindow *, const TQString &label,
-		     Dock = DockTop, bool newLine = FALSE );
+		     Dock = DockTop, bool newLine = false );
     void moveToolBar( TQDockWindow *, Dock = DockTop );
     void moveToolBar( TQDockWindow *, Dock, bool nl, int index, int extraOffset = -1 );
     void removeToolBar( TQDockWindow * );
 
     bool toolBarsMovable() const;
     TQPtrList<TQToolBar> toolBars( Dock dock ) const;
-    void lineUpToolBars( bool keepNewLines = FALSE );
+    void lineUpToolBars( bool keepNewLines = false );
 #endif
 
     virtual TQDockArea *dockingArea( const TQPoint &p );
@@ -181,11 +181,11 @@ protected:
 
 private slots:
     void slotPlaceChanged();
-    void doLineUp() { lineUpDockWindows( TRUE ); }
+    void doLineUp() { lineUpDockWindows( true ); }
 
 private:
     TQMainWindowPrivate * d;
-    void triggerLayout( bool deleteLayout = TRUE);
+    void triggerLayout( bool deleteLayout = true);
     bool dockMainWindow( TQObject *dock );
 
 #ifndef TQT_NO_MENUBAR

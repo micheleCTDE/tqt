@@ -88,7 +88,7 @@ TQDialogButtons::init(TQ_UINT32 buttons, Orientation orient)
 	buttons = None;
     }
     d = new TQDialogButtonsPrivate;
-    d->questionMode = FALSE;
+    d->questionMode = false;
     d->orient = orient;
     d->def = (Button)style().styleHint(TQStyle::SH_DialogButtons_DefaultButton, this);
     d->enabled = d->visible = buttons;
@@ -171,7 +171,7 @@ TQDialogButtons::addWidget(TQWidget *w)
 	lay = (TQBoxLayout*)d->custom->layout();
     }
     if(w->parent() != d->custom)
-	w->reparent(d->custom, 0, TQPoint(0, 0), TRUE);
+	w->reparent(d->custom, 0, TQPoint(0, 0), true);
     lay->addWidget(w);
 }
 

@@ -90,7 +90,7 @@ protected:
 
 private:
     void popupDetail( const TQString& contents, const TQPoint& pos );
-    bool linksEnabled() const { return TRUE; }
+    bool linksEnabled() const { return true; }
     void emitHighlighted( const TQString &s );
     void emitLinkClicked( const TQString &s );
     TQTextBrowserData *d;

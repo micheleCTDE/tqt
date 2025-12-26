@@ -61,7 +61,7 @@ public:
     TQSyntaxHighlighterInternal( TQSyntaxHighlighter *h ) : highlighter( h ) {}
     void process( TQTextDocument *doc, TQTextParagraph *p, int, bool invalidate ) {
 	if ( p->prev() && p->prev()->endState() == -1 )
-	    process( doc, p->prev(), 0, FALSE );
+	    process( doc, p->prev(), 0, false );
 
 	highlighter->para = p;
 	TQString text = p->string()->toString();
@@ -72,7 +72,7 @@ public:
 	highlighter->d->currentParagraph = -1;
 	highlighter->para = 0;
 
-	p->setFirstPreProcess( FALSE );
+	p->setFirstPreProcess( false );
 	TQTextParagraph *op = p;
 	p = p->next();
 	if ( (!!oldEndState || !!op->endState()) && oldEndState != op->endState() &&

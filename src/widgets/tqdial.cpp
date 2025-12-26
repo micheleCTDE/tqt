@@ -65,11 +65,11 @@ class TQDialPrivate
 public:
     TQDialPrivate()
     {
-	wrapping = FALSE;
-	tracking = TRUE;
-	doNotEmit = FALSE;
+	wrapping = false;
+	tracking = true;
+	doNotEmit = false;
 	target = 3.7;
-	mousePressed = FALSE;
+	mousePressed = false;
     }
 
     bool wrapping;
@@ -100,7 +100,7 @@ public:
     widget.
 
     Both API- and UI-wise, the dial is very similar to a \link TQSlider
-    slider. \endlink Indeed, when wrapping() is FALSE (the default)
+    slider. \endlink Indeed, when wrapping() is false (the default)
     there is no real difference between a slider and a dial. They
     have the same signals, slots and member functions, all of which do
     the same things. Which one you use depends only on your taste
@@ -108,8 +108,8 @@ public:
 
     The dial initially emits valueChanged() signals continuously while
     the slider is being moved; you can make it emit the signal less
-    often by calling setTracking(FALSE). dialMoved() is emitted
-    continuously even when tracking() is FALSE.
+    often by calling setTracking(false). dialMoved() is emitted
+    continuously even when tracking() is false.
 
     The slider also emits dialPressed() and dialReleased() signals
     when the mouse button is pressed and released. But note that the
@@ -152,9 +152,9 @@ TQDial::TQDial( TQWidget *parent, const char *name, WFlags f )
     : TQWidget( parent, name, f | WNoAutoErase ), TQRangeControl()
 {
     d = new TQDialPrivate;
-    d->eraseAreaValid = FALSE;
-    d->showNotches = FALSE;
-    d->onlyOutside = FALSE;
+    d->eraseAreaValid = false;
+    d->showNotches = false;
+    d->onlyOutside = false;
     setFocusPolicy( TQWidget::WheelFocus );
 }
 
@@ -175,9 +175,9 @@ TQDial::TQDial( int minValue, int maxValue, int pageStep, int value,
       TQRangeControl( minValue, maxValue, 1, pageStep, value )
 {
     d = new TQDialPrivate;
-    d->eraseAreaValid = FALSE;
-    d->showNotches = FALSE;
-    d->onlyOutside = FALSE;
+    d->eraseAreaValid = false;
+    d->showNotches = false;
+    d->onlyOutside = false;
     setFocusPolicy( TQWidget::WheelFocus );
 }
 
@@ -200,14 +200,14 @@ void TQDial::setTracking( bool enable )
     \property TQDial::tracking
     \brief whether tracking is enabled
 
-    If TRUE (the default), tracking is enabled. This means that the
+    If true (the default), tracking is enabled. This means that the
     arrow can be moved using the mouse; otherwise the arrow cannot be
     moved with the mouse.
 */
 
 bool TQDial::tracking() const
 {
-    return d ? d->tracking : TRUE;
+    return d ? d->tracking : true;
 }
 
 void TQDial::setValue( int newValue )
@@ -263,7 +263,7 @@ void TQDial::repaintScreen( const TQRect *cr )
     TQPainter p;
     p.begin( this );
 
-    bool resetClipping = FALSE;
+    bool resetClipping = false;
 
     // calculate clip-region for erasing background
     if ( cr ) {
@@ -273,7 +273,7 @@ void TQDial::repaintScreen( const TQRect *cr )
 	double a;
 	reg = reg.subtract( calcArrow( a ) );
 	p.setClipRegion( reg );
-	resetClipping = TRUE;
+	resetClipping = true;
     }
 
     TQRect br( calcDial() );
@@ -329,7 +329,7 @@ void TQDial::repaintScreen( const TQRect *cr )
     TQPointArray arrow( calcArrow( a ) );
     TQRect ea( arrow.boundingRect() );
     d->eraseArea = ea;
-    d->eraseAreaValid = TRUE;
+    d->eraseAreaValid = true;
 
     p.setPen( NoPen );
     p.setBrush( colorGroup().brush( TQColorGroup::Button ) );
@@ -368,7 +368,7 @@ void TQDial::repaintScreen( const TQRect *cr )
 
     // draw focus rect around the dial
     if ( hasFocus() ) {
-	p.setClipping( FALSE );
+	p.setClipping( false );
 	br.setWidth( br.width() + 2 );
 	br.setHeight( br.height() + 2 );
 	if ( d->showNotches ) {
@@ -429,7 +429,7 @@ void TQDial::keyPressEvent( TQKeyEvent * e )
 
 void TQDial::mousePressEvent( TQMouseEvent * e )
 {
-    d->mousePressed = TRUE;
+    d->mousePressed = true;
     setValue( valueFromPoint( e->pos() ) );
     emit dialPressed();
 }
@@ -441,7 +441,7 @@ void TQDial::mousePressEvent( TQMouseEvent * e )
 
 void TQDial::mouseReleaseEvent( TQMouseEvent * e )
 {
-    d->mousePressed = FALSE;
+    d->mousePressed = false;
     setValue( valueFromPoint( e->pos() ) );
     emit dialReleased();
 }
@@ -457,10 +457,10 @@ void TQDial::mouseMoveEvent( TQMouseEvent * e )
 	return;
     if ( !d->tracking || (e->state() & LeftButton) == 0 )
 	return;
-    d->doNotEmit = TRUE;
+    d->doNotEmit = true;
     setValue( valueFromPoint( e->pos() ) );
     emit dialMoved( value() );
-    d->doNotEmit = FALSE;
+    d->doNotEmit = false;
 }
 
 
@@ -480,9 +480,9 @@ void TQDial::wheelEvent( TQWheelEvent *e )
 
 void TQDial::focusInEvent( TQFocusEvent * )
 {
-    d->onlyOutside = TRUE;
+    d->onlyOutside = true;
     repaintScreen();
-    d->onlyOutside = FALSE;
+    d->onlyOutside = false;
 }
 
 
@@ -492,9 +492,9 @@ void TQDial::focusInEvent( TQFocusEvent * )
 
 void TQDial::focusOutEvent( TQFocusEvent * )
 {
-    d->onlyOutside = TRUE;
+    d->onlyOutside = true;
     repaintScreen();
-    d->onlyOutside = FALSE;
+    d->onlyOutside = false;
 }
 
 /*!
@@ -604,7 +604,7 @@ void TQDial::setWrapping( bool enable )
 	return;
     d->lines.resize( 0 );
     d->wrapping = enable;
-    d->eraseAreaValid = FALSE;
+    d->eraseAreaValid = false;
     repaintScreen();
 }
 
@@ -613,11 +613,11 @@ void TQDial::setWrapping( bool enable )
     \property TQDial::wrapping
     \brief whether wrapping is enabled
 
-    If TRUE, wrapping is enabled. This means that the arrow can be
+    If true, wrapping is enabled. This means that the arrow can be
     turned around 360°. Otherwise there is some space at the bottom of
     the dial which is skipped by the arrow.
 
-    This property's default is FALSE.
+    This property's default is false.
 */
 
 bool TQDial::wrapping() const
@@ -662,10 +662,10 @@ void TQDial::setNotchTarget( double target )
 {
     d->lines.resize( 0 );
     d->target = target;
-    d->eraseAreaValid = FALSE;
-    d->onlyOutside = TRUE;
+    d->eraseAreaValid = false;
+    d->onlyOutside = true;
     repaintScreen();
-    d->onlyOutside = FALSE;
+    d->onlyOutside = false;
 }
 
 
@@ -742,17 +742,17 @@ void TQDial::subtractPage()
 void TQDial::setNotchesVisible( bool b )
 {
     d->showNotches = b;
-    d->eraseAreaValid = FALSE;
-    d->onlyOutside = TRUE;
+    d->eraseAreaValid = false;
+    d->onlyOutside = true;
     repaintScreen();
-    d->onlyOutside = FALSE;
+    d->onlyOutside = false;
 }
 
 /*!
     \property TQDial::notchesVisible
     \brief whether the notches are shown
 
-    If TRUE, the notches are shown. If FALSE (the default) notches are
+    If true, the notches are shown. If false (the default) notches are
     not shown.
 */
 bool TQDial::notchesVisible() const

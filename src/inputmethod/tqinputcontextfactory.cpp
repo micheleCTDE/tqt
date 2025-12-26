@@ -74,7 +74,7 @@ static void create_manager()
         return;
 #endif
 
-    manager = new TQPluginManager<TQInputContextFactoryInterface>( IID_QInputContextFactory, TQApplication::libraryPaths(), "/inputmethods", FALSE );
+    manager = new TQPluginManager<TQInputContextFactoryInterface>( IID_QInputContextFactory, TQApplication::libraryPaths(), "/inputmethods", false );
 
     TQ_CHECK_PTR( manager );
     cleanup_manager.set( &manager );

@@ -278,10 +278,10 @@ TQTextStream &operator<<( TQTextStream &strm, const TPair &prop )
 {
     switch( prop.value ) {
     case _False:
-	strm << prop.name << "FALSE\"";
+	strm << prop.name << "false\"";
 	break;
     case _True:
-	strm << prop.name << "TRUE\"";
+	strm << prop.name << "true\"";
 	break;
     case unset:
     default:

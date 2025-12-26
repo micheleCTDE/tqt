@@ -74,12 +74,12 @@ TQHBox::TQHBox( TQWidget *parent, const char *name, WFlags f )
     :TQFrame( parent, name, f )
 {
     lay = new TQHBoxLayout( this, frameWidth(), frameWidth(), name );
-    lay->setAutoAdd( TRUE );
+    lay->setAutoAdd( true );
 }
 
 
 /*!
-    Constructs a horizontal hbox if \a horizontal is TRUE, otherwise
+    Constructs a horizontal hbox if \a horizontal is true, otherwise
     constructs a vertical hbox (also known as a vbox).
 
     This constructor is provided for the TQVBox class. You should never
@@ -95,7 +95,7 @@ TQHBox::TQHBox( bool horizontal, TQWidget *parent , const char *name, WFlags f )
     lay = new TQBoxLayout( this,
 		       horizontal ? TQBoxLayout::LeftToRight : TQBoxLayout::Down,
 			  frameWidth(), frameWidth(), name );
-    lay->setAutoAdd( TRUE );
+    lay->setAutoAdd( true );
 }
 
 /*!\reimp
@@ -131,8 +131,8 @@ TQSize TQHBox::sizeHint() const
 }
 
 /*!
-    Sets the stretch factor of widget \a w to \a stretch. Returns TRUE if
-    \a w is found. Otherwise returns FALSE.
+    Sets the stretch factor of widget \a w to \a stretch. Returns true if
+    \a w is found. Otherwise returns false.
 
     \sa TQBoxLayout::setStretchFactor() \link layout.html Layouts\endlink
 */

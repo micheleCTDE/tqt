@@ -170,9 +170,9 @@ public:
     void viewportPaintEvent( TQPaintEvent * );
 
 #ifndef TQT_NO_COMPAT
-    bool dragSelect() const { return TRUE; }
+    bool dragSelect() const { return true; }
     void setDragSelect( bool ) {}
-    bool autoScroll() const { return TRUE; }
+    bool autoScroll() const { return true; }
     void setAutoScroll( bool ) {}
     bool autoScrollBar() const { return vScrollBarMode() == Auto; }
     void setAutoScrollBar( bool enable ) { setVScrollBarMode( enable ? Auto : AlwaysOff ); }
@@ -182,9 +182,9 @@ public:
     void setAutoBottomScrollBar( bool enable ) { setHScrollBarMode( enable ? Auto : AlwaysOff ); }
     bool bottomScrollBar() const { return hScrollBarMode() != AlwaysOff; }
     void setBottomScrollBar( bool enable ) { setHScrollBarMode( enable ? AlwaysOn : AlwaysOff ); }
-    bool smoothScrolling() const { return FALSE; }
+    bool smoothScrolling() const { return false; }
     void setSmoothScrolling( bool ) {}
-    bool autoUpdate() const { return TRUE; }
+    bool autoUpdate() const { return true; }
     void setAutoUpdate( bool ) {}
     void setFixedVisibleLines( int lines ) { setRowMode( lines ); }
     int inSort( const TQListBoxItem * );
@@ -203,7 +203,7 @@ public:
 
     TQListBoxItem *firstItem() const;
 
-    void sort( bool ascending = TRUE );
+    void sort( bool ascending = true );
 
 public slots:
     void clear();
@@ -296,7 +296,7 @@ private:
     void drawRubber();
     void doRubberSelection( const TQRect &old, const TQRect &rubber );
     void handleItemChange( TQListBoxItem *old, bool shift, bool control );
-    void selectRange( TQListBoxItem *from, TQListBoxItem *to, bool invert, bool includeFirst, bool clearSel = FALSE );
+    void selectRange( TQListBoxItem *from, TQListBoxItem *to, bool invert, bool includeFirst, bool clearSel = false );
 
     void emitChangedSignal( bool );
 

@@ -59,7 +59,7 @@ class TQSplitterPrivate
 {
 public:
     TQSplitterPrivate()
-	: opaque( FALSE ), firstShow( TRUE ), childrenCollapsible( TRUE ),
+	: opaque( false ), firstShow( true ), childrenCollapsible( true ),
 	  handleWidth( 0 ) { }
 
     TQPtrList<TQSplitterLayoutStruct> list;
@@ -109,13 +109,13 @@ public:
 
     void setCollapsible( TQWidget *w, bool );
     virtual void setResizeMode( TQWidget *w, ResizeMode );
-    virtual void setOpaqueResize( bool = TRUE );
+    virtual void setOpaqueResize( bool = true );
     bool opaqueResize() const;
 
     void moveToFirst( TQWidget * );
     void moveToLast( TQWidget * );
 
-    void refresh() { recalc( TRUE ); }
+    void refresh() { recalc( true ); }
     TQSize sizeHint() const;
     TQSize minimumSizeHint() const;
 
@@ -145,7 +145,7 @@ public: //private:
     enum { DefaultResizeMode = 3 };
 
     void init();
-    void recalc( bool update = FALSE );
+    void recalc( bool update = false );
     void doResize();
     void storeSizes();
     void getRange( int id, int *, int *, int *, int * );
@@ -154,7 +154,7 @@ public: //private:
     bool collapsible( TQSplitterLayoutStruct * );
     void processChildEvents();
     TQSplitterLayoutStruct *findWidget( TQWidget * );
-    TQSplitterLayoutStruct *addWidget( TQWidget *, bool prepend = FALSE );
+    TQSplitterLayoutStruct *addWidget( TQWidget *, bool prepend = false );
     void recalcId();
     void doMove( bool backwards, int pos, int id, int delta, bool upLeft,
 		 bool mayCollapse );

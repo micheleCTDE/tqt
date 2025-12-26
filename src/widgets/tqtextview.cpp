@@ -48,7 +48,7 @@
   \obsolete
 
   This class wraps a read-only \l TQTextEdit.
-  Use a \l TQTextEdit instead, and call setReadOnly(TRUE)
+  Use a \l TQTextEdit instead, and call setReadOnly(true)
   to disable editing.
 */
 
@@ -58,7 +58,7 @@ TQTextView::TQTextView( const TQString& text, const TQString& context,
 		      TQWidget *parent, const char *name )
     : TQTextEdit( text, context, parent, name )
 {
-    setReadOnly( TRUE );
+    setReadOnly( true );
 }
 
 /*! \reimp */
@@ -66,7 +66,7 @@ TQTextView::TQTextView( const TQString& text, const TQString& context,
 TQTextView::TQTextView( TQWidget *parent, const char *name )
     : TQTextEdit( parent, name )
 {
-    setReadOnly( TRUE );
+    setReadOnly( true );
 }
 
 /*! \reimp */
