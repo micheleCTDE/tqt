@@ -2033,7 +2033,7 @@ void TQListBox::mousePressEventEx( TQMouseEvent *e )
 	 && !( e->state() & ControlButton ) )
 	clearSelection();
 
-    d->select = d->selectionMode != Multi || ( i && !i->isSelected())
+    d->select = d->selectionMode != Multi || ( i && !i->isSelected());
     d->pressedSelected = i && i->s;
 
     if ( i )
