@@ -113,7 +113,7 @@ Graph::Graph( GraphModel& mdl ) :
     //
     menubar = new TQMenuBar( this );
     stylemenu = new TQPopupMenu;
-    stylemenu->setCheckable(TRUE);
+    stylemenu->setCheckable(true);
     for ( Style s = Pie; styleName[s]; s = Style(s+1)) {
 	stylemenu->insertItem(styleName[s], s+100);
     }
@@ -140,20 +140,20 @@ void Graph::setStyle(Style s)
     if (style != s) {
 	if (pieRotationTimer)
 	    killTimer(pieRotationTimer);
-	stylemenu->setItemChecked(100+style, FALSE);
+	stylemenu->setItemChecked(100+style, false);
 	style = s;
 	if ( style == Pie )
 	    pieRotationTimer = startTimer( 80 );
 	else
 	    pieRotationTimer = 0;
-	stylemenu->setItemChecked(100+style, TRUE);
+	stylemenu->setItemChecked(100+style, true);
 	update();
     }
 }
 
 void Graph::timerEvent(TQTimerEvent*)
 {
-    pieRotation = ( pieRotation + 6 ) % 360; repaint(FALSE);
+    pieRotation = ( pieRotation + 6 ) % 360; repaint(false);
 }
 
 void Graph::setStyle(const char* stext)
@@ -417,7 +417,7 @@ private slots:
 
 Grapher::Grapher()
 {
-    data.setAutoDelete(TRUE);
+    data.setAutoDelete(true);
     ncols = 0;
     line.open(IO_WriteOnly|IO_Truncate);
 }
@@ -475,7 +475,7 @@ void Grapher::consumeLine()
     if (ncols == 0 ) {
 	ncols=0;
 	TQPtrList<ColType> typelist;
-	typelist.setAutoDelete(TRUE);
+	typelist.setAutoDelete(true);
 	do {
 	    TQString typestr;
 	    ts >> typestr >> ws;

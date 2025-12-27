@@ -54,12 +54,12 @@
 //   - timers:
 //    if ( msg.message == WM_TIMER ) {            // timer message received
 //        activateTimer( msg.wParam );
-//        return TRUE;
+//        return true;
 //    }
 //    if ( msg.message == WM_KEYDOWN || msg.message == WM_KEYUP ) {
 //        if ( translateKeyCode(msg.wParam) == 0 ) {
 //            TranslateMessage( &msg );           // translate to WM_CHAR
-//            return TRUE;
+//            return true;
 //        }
 //    }
 //   - qWinProcessConfigRequests?
@@ -603,12 +603,12 @@ NPP_DestroyStream(NPP instance, NPStream *stream, NPError reason)
 	if ( qnps )
 	    switch (reason) {
 		case NPRES_DONE:
-		    qnps->setComplete(TRUE);
+		    qnps->setComplete(true);
 		    break;
 		case NPRES_USER_BREAK:
 		    break;
 		case NPRES_NETWORK_ERR:
-		    qnps->setOkay(FALSE);
+		    qnps->setOkay(false);
 		    break;
 	    }
 
@@ -824,7 +824,7 @@ TQNPWidget::TQNPWidget() :
 TQNPWidget::~TQNPWidget()
 {
 #ifdef TQ_WS_X11
-    destroy( FALSE, FALSE ); // X has destroyed all windows
+    destroy( false, false ); // X has destroyed all windows
 #endif
 }
 
@@ -980,7 +980,7 @@ TQNPWidget* TQNPInstance::widget()
     \fn bool TQNPInstance::newStreamCreated(TQNPStream*, StreamMode& smode)
 
     This function is called when a new stream has been created. The
-    instance should return TRUE if it accepts the processing of the
+    instance should return true if it accepts the processing of the
     stream. If the instance requires the stream as a file, it should
     set \a smode to \c AsFileOnly, in which case the data will be
     delivered some time later to the streamAsFile() function.
@@ -995,7 +995,7 @@ TQNPWidget* TQNPInstance::widget()
 */
 bool TQNPInstance::newStreamCreated(TQNPStream*, StreamMode&)
 {
-    return TRUE;
+    return true;
 }
 
 /*!
@@ -1112,7 +1112,7 @@ void TQNPInstance::getURLNotify(const char* url, const char* window, void*data)
 */
 bool TQNPInstance::printFullPage()
 {
-    return FALSE;
+    return false;
 }
 
 /*!
@@ -1295,8 +1295,8 @@ TQNPStream::TQNPStream(TQNPInstance* in,const char* mt, _NPStream* st, bool se) 
     mtype(mt),
     seek(se)
 {
-    isokay = TRUE;
-    iscomplete = FALSE;
+    isokay = true;
+    iscomplete = false;
 }
 
 /*!
@@ -1351,7 +1351,7 @@ const char* TQNPStream::type() const
 }
 
 /*!
-    Returns TRUE if the stream is seekable; otherwise returns FALSE.
+    Returns true if the stream is seekable; otherwise returns false.
 */
 bool TQNPStream::seekable() const
 {
@@ -1375,8 +1375,8 @@ void TQNPStream::setComplete(bool y)
 }
 
 /*!
-    Returns TRUE if no errors have occurred on the stream; otherwise
-    returns FALSE.
+    Returns true if no errors have occurred on the stream; otherwise
+    returns false.
 */
 bool TQNPStream::okay() const
 {
@@ -1384,8 +1384,8 @@ bool TQNPStream::okay() const
 }
 
 /*!
-    Returns TRUE if the stream has received all the data from the
-    source; otherwise returns FALSE.
+    Returns true if the stream has received all the data from the
+    source; otherwise returns false.
 */
 bool TQNPStream::complete() const
 {
@@ -1626,9 +1626,9 @@ bool TQNPXt::redeliverEvent( XEvent *event )
     // redeliver the event to Xt, NOT through TQt
     if ( static_d->dispatchers[ event->type ]( event ) ) {
 	// tqDebug( "Xt: redelivered event" );
-	return TRUE;
+	return true;
     }
-    return FALSE;
+    return false;
 };
 
 
@@ -1640,7 +1640,7 @@ XEvent* TQNPXt::lastEvent()
 
 TQNPXtPrivate::TQNPXtPrivate()
     : appContext(NULL), ownContext(NULL),
-      pending_socknots(0), activate_timers(FALSE), timerid(-1)
+      pending_socknots(0), activate_timers(false), timerid(-1)
 {
 }
 
@@ -1683,7 +1683,7 @@ void TQNPXtPrivate::unhook()
 extern bool tqt_try_modal( TQWidget *, XEvent * ); // defined in qapplication_x11.cpp
 Boolean qnpxt_event_dispatcher( XEvent *event )
 {
-    static bool grabbed = FALSE;
+    static bool grabbed = false;
 
     TQApplication::sendPostedEvents();
 
@@ -1710,11 +1710,11 @@ Boolean qnpxt_event_dispatcher( XEvent *event )
 	    if ( !grabbed && ( event->type        == XFocusIn &&
 			       event->xfocus.mode == NotifyGrab ) ) {
 		// tqDebug( "Xt: grab started" );
-		grabbed = TRUE;
+		grabbed = true;
 	    } else if ( grabbed && ( event->type        == XFocusOut &&
 				     event->xfocus.mode == NotifyUngrab ) ) {
 		// tqDebug( "Xt: grab ended" );
-		grabbed = FALSE;
+		grabbed = false;
 	    }
 	}
     }
@@ -1725,13 +1725,13 @@ Boolean qnpxt_event_dispatcher( XEvent *event )
       intercept the event that ends the mouse grab that Xt/Motif
       started.
     */
-    bool do_deliver = TRUE;
+    bool do_deliver = true;
     if ( grabbed && ( event->type == ButtonPress   ||
 		      event->type == ButtonRelease ||
 		      event->type == MotionNotify  ||
 		      event->type == EnterNotify   ||
 		      event->type == LeaveNotify ) )
-	do_deliver = FALSE;
+	do_deliver = false;
 
     last_xevent = event;
     bool delivered = do_deliver && ( tqApp->x11ProcessEvent( event ) != -1 );
@@ -1741,18 +1741,18 @@ Boolean qnpxt_event_dispatcher( XEvent *event )
 	case EnterNotify:
 	case LeaveNotify:
 	    event->xcrossing.focus = False;
-	    delivered = FALSE;
+	    delivered = false;
 	    break;
 	case XKeyPress:
 	case XKeyRelease:
-	    delivered = TRUE;
+	    delivered = true;
 	    break;
 	case XFocusIn:
 	case XFocusOut:
-	    delivered = FALSE;
+	    delivered = false;
 	    break;
 	default:
-	    delivered = FALSE;
+	    delivered = false;
 	    break;
 	}
     }
@@ -1875,13 +1875,13 @@ void TQNPXt::appStartingUp()
       context does not contain the TQApplication display
     */
 
-    bool display_found = FALSE;
+    bool display_found = false;
     Display **displays;
     Cardinal x, count;
     XtGetDisplays( d->appContext, &displays, &count );
     for ( x = 0; x < count && ! display_found; ++x ) {
 	if ( displays[x] == TQPaintDevice::x11AppDisplay() )
-	    display_found = TRUE;
+	    display_found = true;
     }
     if ( displays )
 	XtFree( (char *) displays );
@@ -2017,11 +2017,11 @@ void qnpxt_timeout_handler( XtPointer, XtIntervalId * )
 	  timers still work with an Xt keep-alive timer
 	*/
 	TQApplication::eventLoop()->activateTimers();
-	static_d->activate_timers = FALSE;
+	static_d->activate_timers = false;
 
 	qnpxt_keep_alive();
     } else {
-	static_d->activate_timers = TRUE;
+	static_d->activate_timers = true;
     }
 }
 
@@ -2062,7 +2062,7 @@ bool TQNPXt::processEvents( ProcessEventsFlags flags )
     if ( d->activate_timers ) {
 	nevents += activateTimers();
     }
-    d->activate_timers = FALSE;
+    d->activate_timers = false;
 
     return ( canWait || ( pendingmask != 0 ) || nevents > 0 );
 }

@@ -91,7 +91,7 @@ public:
     {
 	font = TQFont(family,pointSize,weight,italic);
 #ifdef TQ_WS_QWS
-	memorymanager->savePrerenderedFont((TQMemoryManager::FontID)font.handle(),FALSE);
+	memorymanager->savePrerenderedFont((TQMemoryManager::FontID)font.handle(),false);
 #endif
 	setHeight(TQFontMetrics(font).lineSpacing());
 	repaint();

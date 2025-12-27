@@ -64,7 +64,7 @@ TQVFb::TQVFb( int display_id, int w, int h, int d, const TQString &skin, TQWidge
 	setIcon( pix );
     }
 
-    imagesave = new TQFileDialog( this, 0, TRUE );
+    imagesave = new TQFileDialog( this, 0, true );
 
     rateDlg = 0;
     view = 0;
@@ -107,7 +107,7 @@ void TQVFb::init( int display_id, int w, int h, int d, const TQString &skin_name
     } else {
 	if ( !currentSkin.isEmpty() ) {
 	    clearMask();
-	    reparent( 0, 0, pos(), TRUE );
+	    reparent( 0, 0, pos(), true );
 	}
 	menuBar()->show();
 	view = new TQVFbView( display_id, w, h, d, this );
@@ -140,9 +140,9 @@ void TQVFb::createMenu(TQMenuData *menu)
     menu->insertItem( "&File", file );
 
     viewMenu = new TQPopupMenu( this );
-    viewMenu->setCheckable( TRUE );
+    viewMenu->setCheckable( true );
     cursorId = viewMenu->insertItem( "Show &Cursor", this, TQ_SLOT(toggleCursor()) );
-    enableCursor(TRUE);
+    enableCursor(true);
     viewMenu->insertItem( "&Refresh Rate...", this, TQ_SLOT(changeRate()) );
     viewMenu->insertSeparator();
     viewMenu->insertItem( "Zoom scale &1", this, TQ_SLOT(setZoom1()) );
@@ -263,20 +263,20 @@ void TQVFb::aboutTQt()
 
 void TQVFb::configure()
 {
-    config = new Config(this,0,TRUE);
+    config = new Config(this,0,true);
 
     int w = view->displayWidth();
     int h = view->displayHeight();
     TQString skin;
     config->size_width->setValue(w);
     config->size_height->setValue(h);
-    config->size_custom->setChecked(TRUE); // unless changed by settings below
+    config->size_custom->setChecked(true); // unless changed by settings below
     config->size_240_320->setChecked(w==240&&h==320);
     config->size_320_240->setChecked(w==320&&h==240);
     config->size_640_480->setChecked(w==640&&h==480);
-    config->skin->setEditable(TRUE);
+    config->skin->setEditable(true);
     if (!currentSkin.isNull()) {
-	config->size_skin->setChecked(TRUE);
+	config->size_skin->setChecked(true);
 	config->skin->setEditText(currentSkin);
     }
     config->touchScreen->setChecked(view->touchScreenEmulation());

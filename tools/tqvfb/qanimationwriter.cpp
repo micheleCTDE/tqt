@@ -47,7 +47,7 @@ public:
     void setFrameRate(int d) { framerate = d; }
     virtual ~TQAnimationWriterData() { }
     virtual void setImage(const TQImage& src)=0;
-    virtual bool canCompose() const { return FALSE; }
+    virtual bool canCompose() const { return false; }
     virtual void composeImage(const TQImage&, const TQPoint& ) { }
 
 protected:
@@ -63,7 +63,7 @@ class TQAnimationWriterMNG : public TQAnimationWriterData {
 public:
     TQAnimationWriterMNG(TQIODevice* d) : TQAnimationWriterData(d)
     {
-	first = TRUE;
+	first = true;
 	begin_png();
     }
 
@@ -239,13 +239,13 @@ should be able to comment this out.
     void setImage(const TQImage& src)
     {
 	if ( first ) {
-	    first = FALSE;
+	    first = false;
 	    writeMHDR(src.size(),framerate);
 	}
 	composeImage(src,TQPoint(0,0));
     }
 
-    bool canCompose() const { return TRUE; }
+    bool canCompose() const { return true; }
 
     void composeImage(const TQImage& src, const TQPoint& offset)
     {
@@ -302,11 +302,11 @@ void TQAnimationWriter::appendFrame(const TQImage& frm, const TQPoint& offset)
 	    TQRgb** pjt = (TQRgb**)prev.jumpTable() + offset.y();
 
 	    // Find left edge of change
-	    done = FALSE;
+	    done = false;
 	    for (minx = 0; minx < w && !done; minx++) {
 		for (int ty = 0; ty < h; ty++) {
 		    if ( jt[ty][minx] != pjt[ty][minx+offset.x()] ) {
-			done = TRUE;
+			done = true;
 			break;
 		    }
 		}
@@ -314,11 +314,11 @@ void TQAnimationWriter::appendFrame(const TQImage& frm, const TQPoint& offset)
 	    minx--;
 
 	    // Find right edge of change
-	    done = FALSE;
+	    done = false;
 	    for (maxx = w-1; maxx >= 0 && !done; maxx--) {
 		for (int ty = 0; ty < h; ty++) {
 		    if ( jt[ty][maxx] != pjt[ty][maxx+offset.x()] ) {
-			done = TRUE;
+			done = true;
 			break;
 		    }
 		}
@@ -326,11 +326,11 @@ void TQAnimationWriter::appendFrame(const TQImage& frm, const TQPoint& offset)
 	    maxx++;
 
 	    // Find top edge of change
-	    done = FALSE;
+	    done = false;
 	    for (miny = 0; miny < h && !done; miny++) {
 		for (int tx = 0; tx < w; tx++) {
 		    if ( jt[miny][tx] != pjt[miny][tx+offset.x()] ) {
-			done = TRUE;
+			done = true;
 			break;
 		    }
 		}
@@ -338,11 +338,11 @@ void TQAnimationWriter::appendFrame(const TQImage& frm, const TQPoint& offset)
 	    miny--;
 
 	    // Find right edge of change
-	    done = FALSE;
+	    done = false;
 	    for (maxy = h-1; maxy >= 0 && !done; maxy--) {
 		for (int tx = 0; tx < w; tx++) {
 		    if ( jt[maxy][tx] != pjt[maxy][tx+offset.x()] ) {
-			done = TRUE;
+			done = true;
 			break;
 		    }
 		}
@@ -362,7 +362,7 @@ void TQAnimationWriter::appendFrame(const TQImage& frm, const TQPoint& offset)
 
 	    TQImage diff(dw, dh, 32);
 
-	    diff.setAlphaBuffer(TRUE);
+	    diff.setAlphaBuffer(true);
 	    int x, y;
 	    for (y = 0; y < dh; y++) {
 		TQRgb* li = (TQRgb*)frame.scanLine(y+miny)+minx;
@@ -415,7 +415,7 @@ void TQAnimationWriter::appendFrame(const TQImage& frm)
 void TQAnimationWriter::appendBlankFrame()
 {
     TQImage i(1,1,32);
-    i.setAlphaBuffer(TRUE);
+    i.setAlphaBuffer(true);
     i.fill(0);
     d->composeImage(i,TQPoint(0,0));
 }

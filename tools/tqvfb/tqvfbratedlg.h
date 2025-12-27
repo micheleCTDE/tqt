@@ -41,7 +41,7 @@ class TQVFbRateDialog : public TQDialog
     TQ_OBJECT
 public:
     TQVFbRateDialog( int value, TQWidget *parent=0, const char *name=0,
-		    bool modal=FALSE );
+		    bool modal=false );
 
 signals:
     void updateRate( int r );

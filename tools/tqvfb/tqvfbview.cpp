@@ -67,10 +67,10 @@
 
 TQVFbView::TQVFbView( int display_id, int w, int h, int d, TQWidget *parent,
 		    const char *name, uint flags )
-    : TQScrollView( parent, name, flags ), emulateTouchscreen(FALSE), qwslock(NULL)
+    : TQScrollView( parent, name, flags ), emulateTouchscreen(false), qwslock(NULL)
 {
     displayid = display_id;
-    viewport()->setMouseTracking( TRUE );
+    viewport()->setMouseTracking( true );
     viewport()->setFocusPolicy( StrongFocus );
     zm = 1;
     animation = 0;
@@ -154,7 +154,7 @@ TQVFbView::TQVFbView( int display_id, int w, int h, int d, TQWidget *parent,
 TQVFbView::~TQVFbView()
 {
     stopAnimation();
-    sendKeyboardData( 0, 0, 0, TRUE, FALSE ); // magic die key
+    sendKeyboardData( 0, 0, 0, true, false ); // magic die key
     delete qwslock;
     struct shmid_ds shm;
     shmdt( (char*)data );
@@ -316,7 +316,7 @@ void TQVFbView::initLock()
     if ( logname )
 	username = logname;
     qwslock = new TQLock(qws_dataDir() + TQString( TQTE_PIPE ).arg( displayid ),
-			'd', TRUE);
+			'd', true);
 }
 
 void TQVFbView::lock()
@@ -483,7 +483,7 @@ void TQVFbView::drawScreen()
 
     lock();
     TQRect r( hdr->update );
-    hdr->dirty = FALSE;
+    hdr->dirty = false;
     hdr->update = TQRect();
     // tqDebug( "update %d, %d, %dx%d", r.y(), r.x(), r.width(), r.height() );
     r = r.intersect( TQRect(0, 0, hdr->width, hdr->height ) );
@@ -523,7 +523,7 @@ bool TQVFbView::eventFilter( TQObject *obj, TQEvent *e )
 {
     if ( obj == viewport() &&
 	 (e->type() == TQEvent::FocusIn || e->type() == TQEvent::FocusOut) )
-	return TRUE;
+	return true;
 
     return TQScrollView::eventFilter( obj, e );
 }
@@ -542,7 +542,7 @@ void TQVFbView::setDirty( const TQRect& r )
 {
     lock();
     hdr->update |= r;
-    hdr->dirty = TRUE;
+    hdr->dirty = true;
     unlock();
 }
 
@@ -573,14 +573,14 @@ void TQVFbView::keyPressEvent( TQKeyEvent *e )
 {
     sendKeyboardData(e->text()[0].unicode(), e->key(),
 		     e->stateAfter()&(ShiftButton|ControlButton|AltButton),
-		     TRUE, e->isAutoRepeat());
+		     true, e->isAutoRepeat());
 }
 
 void TQVFbView::keyReleaseEvent( TQKeyEvent *e )
 {
     sendKeyboardData(e->ascii(), e->key(),
 		     e->stateAfter()&(ShiftButton|ControlButton|AltButton),
-		     FALSE, e->isAutoRepeat());
+		     false, e->isAutoRepeat());
 }
 
 

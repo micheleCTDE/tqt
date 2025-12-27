@@ -52,16 +52,6 @@ typedef long int32;
 #endif /* __alpha */
 #endif
 
-#ifndef FALSE
-#define FALSE (0)
-#endif
-#ifndef TRUE
-#define TRUE (1)
-#endif
-#ifndef NULL
-#define NULL (0L)
-#endif
-
 typedef unsigned char	NPBool;
 typedef void*			NPEvent;
 typedef int16			NPError;
@@ -186,9 +176,9 @@ typedef struct _NPWindow
 
 typedef struct _NPFullPrint
 {
-    NPBool	pluginPrinted;	/* Set TRUE if plugin handled fullscreen */
+    NPBool	pluginPrinted;	/* Set true if plugin handled fullscreen */
 							/*	printing							 */
-    NPBool	printOne;		/* TRUE if plugin should print one copy  */
+    NPBool	printOne;		/* true if plugin should print one copy  */
 							/*	to default printer					 */
     void*	platformPrint;	/* Platform-specific printing info */
 } NPFullPrint;
