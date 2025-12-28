@@ -164,11 +164,7 @@ public:
   Internal dictionary for fast access to class members
  *****************************************************************************/
 
-#if defined(Q_CANNOT_DELETE_CONSTANT)
-typedef TQMetaData TQConstMetaData;
-#else
 typedef const TQMetaData TQConstMetaData;
-#endif
 
 class TQ_EXPORT TQMemberDict : public TQAsciiDict<TQConstMetaData>
 {
