@@ -125,11 +125,9 @@ private:
 	void  deleteItem( Item d );
 };
 
-#if !defined(Q_BROKEN_TEMPLATE_SPECIALIZATION)
 template&lt;&gt; inline void TQDict&lt;void&gt;::deleteItem( Item )
 {
 }
-#endif
 
 template&lt;class type&gt; inline void TQDict&lt;type&gt;::deleteItem( TQPtrCollection::Item d )
 {

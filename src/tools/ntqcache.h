@@ -82,11 +82,9 @@ private:
     void  deleteItem( Item d );
 };
 
-#if !defined(Q_BROKEN_TEMPLATE_SPECIALIZATION)
 template<> inline void TQCache<void>::deleteItem( TQPtrCollection::Item )
 {
 }
-#endif
 
 template<class type> inline void TQCache<type>::deleteItem( TQPtrCollection::Item d )
 {

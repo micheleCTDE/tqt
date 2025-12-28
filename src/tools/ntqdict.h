@@ -89,11 +89,9 @@ private:
 	void  deleteItem( Item d );
 };
 
-#if !defined(Q_BROKEN_TEMPLATE_SPECIALIZATION)
 template<> inline void TQDict<void>::deleteItem( Item )
 {
 }
-#endif
 
 template<class type> inline void TQDict<type>::deleteItem( TQPtrCollection::Item d )
 {
