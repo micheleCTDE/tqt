@@ -116,9 +116,7 @@ public:
     void	sysInit();
     void	sysClear();
 
-#if !defined(Q_NO_BOOL_TYPE)
     bool	sysWriteEntry( const TQString &, bool );
-#endif
     bool	sysWriteEntry( const TQString &, double );
     bool	sysWriteEntry( const TQString &, int );
     bool	sysWriteEntry( const TQString &, const TQString & );

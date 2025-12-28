@@ -108,9 +108,7 @@ public:
 
     ~TQSettings();
 
-#if !defined(Q_NO_BOOL_TYPE)
     bool	writeEntry( const TQString &amp;, bool );
-#endif
     bool	writeEntry( const TQString &amp;, double );
     bool	writeEntry( const TQString &amp;, int );
     bool	writeEntry( const TQString &amp;, const char * );

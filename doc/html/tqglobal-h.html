@@ -251,7 +251,6 @@ body { background: #ffffff; color: black; }
 
 #elif defined(applec)
 #  define Q_CC_MPW
-#  define Q_NO_BOOL_TYPE
 #  define Q_NO_EXPLICIT_KEYWORD
 #  define Q_NO_USING_KEYWORD
 
@@ -282,7 +281,6 @@ body { background: #ffffff; color: black; }
 #  if defined(Q_OS_QNX4)
 /* compiler flags */
 #    define TQ_TYPENAME
-#    define Q_NO_BOOL_TYPE
 #    define Q_CANNOT_DELETE_CONSTANT
 #    define mutable
 /* no template classes in TQVariant */
@@ -352,7 +350,6 @@ body { background: #ffffff; color: black; }
 #  define Q_CC_XLC
 #  define TQ_FULL_TEMPLATE_INSTANTIATION
 #  if __xlC__ &lt; 0x400
-#    define Q_NO_BOOL_TYPE
 #    define Q_NO_EXPLICIT_KEYWORD
 #    define Q_NO_USING_KEYWORD
 #    define TQ_TYPENAME
@@ -365,16 +362,6 @@ body { background: #ffffff; color: black; }
    __EDG__ documented in EDG online docs, observed on Compaq C++ V6.3-002 */
 #elif defined(__EDG) || defined(__EDG__)
 #  define Q_CC_EDG
-/* From the EDG documentation (does not seem to apply to Compaq C++):
-   _BOOL
-    	Defined in C++ mode when bool is a keyword. The name of this
-	predefined macro is specified by a configuration flag. _BOOL
-	is the default.
-   __BOOL_DEFINED
-   	Defined in Microsoft C++ mode when bool is a keyword. */
-#  if !defined(_BOOL) &amp;&amp; !defined(__BOOL_DEFINED)
-#    define Q_NO_BOOL_TYPE
-#  endif
 
 /* The Comeau compiler is based on EDG and does define __EDG__ */
 #  if defined(__COMO__)
@@ -445,7 +432,6 @@ body { background: #ffffff; color: black; }
 #elif defined(__USLC__)
 #  define Q_CC_USLC
 #  define TQ_TYPENAME
-#  define Q_NO_BOOL_TYPE
 #  define Q_NO_EXPLICIT_KEYWORD
 #  define Q_NO_USING_KEYWORD
 #  define TQ_INLINE_TEMPLATES inline
@@ -456,21 +442,13 @@ body { background: #ffffff; color: black; }
 
 #elif defined(__SUNPRO_CC) || defined(__SUNPRO_C)
 #  define Q_CC_SUN
-/* 5.0 compiler or better
-    'bool' is enabled by default but can be disabled using -features=nobool
-    in which case _BOOL is not defined
-        this is the default in 4.2 compatibility mode triggered by -compat=4 */
 #  if __SUNPRO_CC &gt;= 0x500
-#    if !defined(_BOOL)
-#      define Q_NO_BOOL_TYPE
-#    endif
 #    if defined(__SUNPRO_CC_COMPAT) &amp;&amp; (__SUNPRO_CC_COMPAT &lt;= 4)
 #      define Q_NO_USING_KEYWORD
 #    endif
 #    define Q_C_CALLBACKS
 /* 4.2 compiler or older */
 #  else
-#    define Q_NO_BOOL_TYPE
 #    define Q_NO_EXPLICIT_KEYWORD
 #    define Q_NO_USING_KEYWORD
 #  endif
@@ -481,7 +459,6 @@ body { background: #ffffff; color: black; }
 #    define Q_CC_HPACC
 #  else
 #    define Q_CC_HP
-#    define Q_NO_BOOL_TYPE
 #    define TQ_FULL_TEMPLATE_INSTANTIATION
 #    define Q_NO_EXPLICIT_KEYWORD
 #  endif
@@ -558,15 +535,6 @@ body { background: #ffffff; color: black; }
 // Useful type definitions for TQt
 //
 
-#if defined(Q_NO_BOOL_TYPE)
-#if defined(Q_CC_HP)
-// bool is an unsupported reserved keyword in later versions
-#define bool int
-#else
-typedef int bool;
-#endif
-#endif
-
 typedef unsigned char   uchar;
 typedef unsigned short  ushort;
 typedef unsigned	uint;
@@ -575,29 +543,6 @@ typedef char	       *pchar;
 typedef uchar	       *puchar;
 typedef const char     *pcchar;
 
-
-//
-// Constant bool values
-//
-
-#ifndef true
-const bool false = 0;
-const bool true = !0;
-#endif
-#if defined(__WATCOMC__)
-#  if defined(Q_OS_QNX4)
-const bool false = false;
-const bool true = true;
-#  endif
-#endif
-
-//
-// Proper for-scoping
-// ### turn on in 4.0
-
-#if 0 &amp;&amp; defined(Q_CC_MSVC) &amp;&amp; !defined(Q_CC_MSVC_NET)
-#  define for if(0){}else for
-#endif
 
 //
 // Use the "explicit" keyword on platforms that support it.
