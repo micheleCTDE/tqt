@@ -285,7 +285,7 @@ template <class Container>
 class TQBackInsertIterator
 {
 public:
-    Q_EXPLICIT TQBackInsertIterator( Container &c )
+    explicit TQBackInsertIterator( Container &c )
 	: container( &c )
     {
     }
