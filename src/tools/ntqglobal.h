@@ -218,7 +218,6 @@
 
 #elif defined(applec)
 #  define Q_CC_MPW
-#  define Q_NO_BOOL_TYPE
 #  define Q_NO_EXPLICIT_KEYWORD
 #  define Q_NO_USING_KEYWORD
 
@@ -249,7 +248,6 @@
 #  if defined(Q_OS_QNX4)
 /* compiler flags */
 #    define TQ_TYPENAME
-#    define Q_NO_BOOL_TYPE
 #    define Q_CANNOT_DELETE_CONSTANT
 #    define mutable
 /* no template classes in TQVariant */
@@ -322,7 +320,6 @@
 #  define Q_CC_XLC
 #  define TQ_FULL_TEMPLATE_INSTANTIATION
 #  if __xlC__ < 0x400
-#    define Q_NO_BOOL_TYPE
 #    define Q_NO_EXPLICIT_KEYWORD
 #    define Q_NO_USING_KEYWORD
 #    define TQ_TYPENAME
@@ -335,16 +332,6 @@
    __EDG__ documented in EDG online docs, observed on Compaq C++ V6.3-002 */
 #elif defined(__EDG) || defined(__EDG__)
 #  define Q_CC_EDG
-/* From the EDG documentation (does not seem to apply to Compaq C++):
-   _BOOL
-    	Defined in C++ mode when bool is a keyword. The name of this
-	predefined macro is specified by a configuration flag. _BOOL
-	is the default.
-   __BOOL_DEFINED
-   	Defined in Microsoft C++ mode when bool is a keyword. */
-#  if !defined(_BOOL) && !defined(__BOOL_DEFINED)
-#    define Q_NO_BOOL_TYPE
-#  endif
 
 /* The Comeau compiler is based on EDG and does define __EDG__ */
 #  if defined(__COMO__)
@@ -415,7 +402,6 @@
 #elif defined(__USLC__)
 #  define Q_CC_USLC
 #  define TQ_TYPENAME
-#  define Q_NO_BOOL_TYPE
 #  define Q_NO_EXPLICIT_KEYWORD
 #  define Q_NO_USING_KEYWORD
 #  define TQ_INLINE_TEMPLATES inline
@@ -426,21 +412,13 @@
 
 #elif defined(__SUNPRO_CC) || defined(__SUNPRO_C)
 #  define Q_CC_SUN
-/* 5.0 compiler or better
-    'bool' is enabled by default but can be disabled using -features=nobool
-    in which case _BOOL is not defined
-        this is the default in 4.2 compatibility mode triggered by -compat=4 */
 #  if __SUNPRO_CC >= 0x500
-#    if !defined(_BOOL)
-#      define Q_NO_BOOL_TYPE
-#    endif
 #    if defined(__SUNPRO_CC_COMPAT) && (__SUNPRO_CC_COMPAT <= 4)
 #      define Q_NO_USING_KEYWORD
 #    endif
 #    define Q_C_CALLBACKS
 /* 4.2 compiler or older */
 #  else
-#    define Q_NO_BOOL_TYPE
 #    define Q_NO_EXPLICIT_KEYWORD
 #    define Q_NO_USING_KEYWORD
 #  endif
@@ -451,7 +429,6 @@
 #    define Q_CC_HPACC
 #  else
 #    define Q_CC_HP
-#    define Q_NO_BOOL_TYPE
 #    define TQ_FULL_TEMPLATE_INSTANTIATION
 #    define Q_NO_EXPLICIT_KEYWORD
 #  endif
@@ -531,15 +508,6 @@
 //
 // Useful type definitions for TQt
 //
-
-#if defined(Q_NO_BOOL_TYPE)
-#if defined(Q_CC_HP)
-// bool is an unsupported reserved keyword in later versions
-#define bool int
-#else
-typedef int bool;
-#endif
-#endif
 
 typedef unsigned char   uchar;
 typedef unsigned short  ushort;
