@@ -290,8 +290,8 @@ class TQM_EXPORT_DOM TQDomDocument : public TQDomNode
 {
 public:
     TQDomDocument();
-    Q_EXPLICIT TQDomDocument( const TQString& name );
-    Q_EXPLICIT TQDomDocument( const TQDomDocumentType& doctype );
+    explicit TQDomDocument( const TQString& name );
+    explicit TQDomDocument( const TQDomDocumentType& doctype );
     TQDomDocument( const TQDomDocument& x );
     TQDomDocument& operator= ( const TQDomDocument& );
     ~TQDomDocument();

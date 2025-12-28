@@ -74,7 +74,7 @@ class TQ_EXPORT TQSqlQuery
 public:
     TQSqlQuery( TQSqlResult * r );
     TQSqlQuery( const TQString& query = TQString::null, TQSqlDatabase* db = 0 );
-    Q_EXPLICIT TQSqlQuery( TQSqlDatabase* db );
+    explicit TQSqlQuery( TQSqlDatabase* db );
     TQSqlQuery( const TQSqlQuery& other );
     TQSqlQuery& operator=( const TQSqlQuery& other );
     virtual ~TQSqlQuery();

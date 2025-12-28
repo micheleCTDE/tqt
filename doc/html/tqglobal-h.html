@@ -240,10 +240,6 @@ body { background: #ffffff; color: black; }
 /* Symantec C++ is now Digital Mars */
 #if defined(__DMC__) || defined(__SC__)
 #  define Q_CC_SYM
-/* "explicit" semantics implemented in 8.1e but keyword recognized since 7.5 */
-#  if defined(__SC__) &amp;&amp; __SC__ &lt; 0x750
-#    define Q_NO_EXPLICIT_KEYWORD
-#  endif
 #  define Q_NO_USING_KEYWORD
 #  if !defined(_CPPUNWIND)
 #    define Q_NO_EXCEPTIONS
@@ -251,7 +247,6 @@ body { background: #ffffff; color: black; }
 
 #elif defined(applec)
 #  define Q_CC_MPW
-#  define Q_NO_EXPLICIT_KEYWORD
 #  define Q_NO_USING_KEYWORD
 
 #elif defined(_MSC_VER)
@@ -350,7 +345,6 @@ body { background: #ffffff; color: black; }
 #  define Q_CC_XLC
 #  define TQ_FULL_TEMPLATE_INSTANTIATION
 #  if __xlC__ &lt; 0x400
-#    define Q_NO_EXPLICIT_KEYWORD
 #    define Q_NO_USING_KEYWORD
 #    define TQ_TYPENAME
 #    define TQ_INLINE_TEMPLATES inline
@@ -417,7 +411,6 @@ body { background: #ffffff; color: black; }
 #    define Q_CC_MIPS
 #    if defined(_MIPS_SIM) &amp;&amp; (_MIPS_SIM == _ABIO32) /* o32 ABI */
 #      define TQ_TYPENAME
-#      define Q_NO_EXPLICIT_KEYWORD
 #      define TQ_INLINE_TEMPLATES inline
 #    elif defined(_COMPILER_VERSION) &amp;&amp; (_COMPILER_VERSION &lt; 730) /* 7.2 */
 #      define TQ_TYPENAME
@@ -432,7 +425,6 @@ body { background: #ffffff; color: black; }
 #elif defined(__USLC__)
 #  define Q_CC_USLC
 #  define TQ_TYPENAME
-#  define Q_NO_EXPLICIT_KEYWORD
 #  define Q_NO_USING_KEYWORD
 #  define TQ_INLINE_TEMPLATES inline
 
@@ -449,7 +441,6 @@ body { background: #ffffff; color: black; }
 #    define Q_C_CALLBACKS
 /* 4.2 compiler or older */
 #  else
-#    define Q_NO_EXPLICIT_KEYWORD
 #    define Q_NO_USING_KEYWORD
 #  endif
 
@@ -460,7 +451,6 @@ body { background: #ffffff; color: black; }
 #  else
 #    define Q_CC_HP
 #    define TQ_FULL_TEMPLATE_INSTANTIATION
-#    define Q_NO_EXPLICIT_KEYWORD
 #  endif
 #  define Q_NO_USING_KEYWORD /* ### check "using" status */
 
@@ -542,17 +532,6 @@ typedef unsigned long   ulong;
 typedef char	       *pchar;
 typedef uchar	       *puchar;
 typedef const char     *pcchar;
-
-
-//
-// Use the "explicit" keyword on platforms that support it.
-//
-
-#if !defined(Q_NO_EXPLICIT_KEYWORD)
-#  define Q_EXPLICIT explicit
-#else
-#  define Q_EXPLICIT
-#endif
 
 
 //

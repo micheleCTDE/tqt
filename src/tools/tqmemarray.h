@@ -59,7 +59,7 @@ protected:
 
 public:
     TQMemArray() {}
-    TQMemArray( int size ) : TQGArray(size*sizeof(type)) {} // ### 4.0 Q_EXPLICIT
+    TQMemArray( int size ) : TQGArray(size*sizeof(type)) {} // ### 4.0 explicit
     TQMemArray( const TQMemArray<type> &a ) : TQGArray(a) {}
    ~TQMemArray() {}
     TQMemArray<type> &operator=(const TQMemArray<type> &a)
