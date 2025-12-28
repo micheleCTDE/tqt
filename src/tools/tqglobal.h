@@ -218,8 +218,6 @@
 
 #elif defined(_MSC_VER)
 #  define Q_CC_MSVC
-/* proper support of bool for _MSC_VER >= 1100 */
-#  define Q_CANNOT_DELETE_CONSTANT
 #  define TQ_INLINE_TEMPLATES inline
 /* Visual C++.Net issues for _MSC_VER >= 1300 */
 #  if _MSC_VER >= 1300
@@ -243,7 +241,6 @@
 #  if defined(Q_OS_QNX4)
 /* compiler flags */
 #    define TQ_TYPENAME
-#    define Q_CANNOT_DELETE_CONSTANT
 #    define mutable
 /* no template classes in TQVariant */
 #    define TQT_NO_TEMPLATE_VARIANT
@@ -315,7 +312,6 @@
 #    define Q_NO_USING_KEYWORD
 #    define TQ_TYPENAME
 #    define TQ_INLINE_TEMPLATES inline
-#    define Q_CANNOT_DELETE_CONSTANT
 #  endif
 
 /* Compilers with EDG front end are similar. To detect them we test:
