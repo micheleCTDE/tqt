@@ -2201,7 +2201,7 @@ fi
 # Check C++ standard support
 # Note: the commands work for both g++ and clang
 # -----------------------------------------------------------------------------
-COMPILER=`sed -n '/^\s*QMAKE_CXX\s*=\s*/{s///;s/\s*$//;p;q}' $QMAKESPEC/qmake.conf`
+COMPILER=`sed -n '/^[[:space:]]*QMAKE_CXX[[:space:]]*=[[:space:]]*/ { s,,,; s,[[:space:]]*$,,; p; q; }' $QMAKESPEC/qmake.conf`
 CXX_REQ_STD=17
 CXX_REQ_STD_MACRO=201703L
 CXX_STD_FLAG=""
