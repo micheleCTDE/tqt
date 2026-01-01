@@ -832,8 +832,6 @@ TQ_EXPORT const char *tqInstallPathShare();
 
 #endif /* __cplusplus */
 
-#define TQ_DUMMY_COMPARISON_OPERATOR(C)
-
 #endif /* TQGLOBAL_H */
 
 /*
