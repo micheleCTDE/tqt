@@ -128,7 +128,6 @@ private:
     {
 	TQString header;
 	TQString location;
-	TQ_DUMMY_COMPARISON_OPERATOR(CustomInclude)
     };
     TQValueList<Buddy> buddies;
 

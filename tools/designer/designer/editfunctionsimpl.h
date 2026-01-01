@@ -83,8 +83,6 @@ private:
 	TQString oldAccess;
 	TQString type;
 	TQString oldType;
-
-	TQ_DUMMY_COMPARISON_OPERATOR( FunctItem )
     };
 
     void changeItem( TQListViewItem *item, Attribute a, const TQString &nV );

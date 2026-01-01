@@ -47,8 +47,6 @@ struct Paren
     Type type;
     TQChar chr;
     int pos;
-
-    TQ_DUMMY_COMPARISON_OPERATOR( Paren )
 };
 
 typedef TQValueList<Paren> ParenList;

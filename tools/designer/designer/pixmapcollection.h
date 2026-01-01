@@ -50,7 +50,6 @@ public:
 	TQPixmap pix;
 	TQString name;
 	TQString absname;
-	TQ_DUMMY_COMPARISON_OPERATOR( Pixmap )
     };
 
     PixmapCollection( Project *pro );

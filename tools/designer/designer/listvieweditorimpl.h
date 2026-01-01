@@ -87,7 +87,6 @@ private:
 	TQString text;
 	TQPixmap pixmap;
 	bool clickable, resizable;
-	TQ_DUMMY_COMPARISON_OPERATOR( Column )
     };
 
 private:

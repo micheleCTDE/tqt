@@ -25,9 +25,6 @@ public:
     int salary() const { return s; }
     void setSalary( int salary ) { s = salary; }
 
-    // this is here to support very old compilers
-    TQ_DUMMY_COMPARISON_OPERATOR( Employee )
-
 private:
     TQString n;
     int s;

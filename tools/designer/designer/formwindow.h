@@ -62,12 +62,7 @@ class TQSizeGrip;
 class Project;
 struct DesignerFormWindow;
 class FormFile;
-
-#if defined(Q_CC_MSVC) || defined(TQ_FULL_TEMPLATE_INSTANTIATION)
-#include "orderindicator.h"
-#else
 class OrderIndicator;
-#endif
 
 class FormWindow : public TQWidget
 {

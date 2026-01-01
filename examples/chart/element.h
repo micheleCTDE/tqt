@@ -57,14 +57,6 @@ public:
     void setProX( int index, double value );
     void setProY( int index, double value );
 
-#ifdef TQ_FULL_TEMPLATE_INSTANTIATION
-    // xlC 3.x workaround
-    TQ_DUMMY_COMPARISON_OPERATOR(Element)
-    bool operator!=( const Element& e) const {
-	return ( !(e == *this) );
-    }
-#endif
-
 private:
     void init( double value, TQColor valueColor, int valuePattern,
 	       const TQString& label, TQColor labelColor );

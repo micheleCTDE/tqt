@@ -66,10 +66,6 @@ public:
     int openingBraceLineNum() const { return lineno1; }
     int closingBraceLineNum() const { return lineno2; }
 
-#if defined(TQ_FULL_TEMPLATE_INSTANTIATION)
-    bool operator==( const CppFunction& ) const { return false; }
-#endif
-
 private:
     TQString ret;
     TQString nam;

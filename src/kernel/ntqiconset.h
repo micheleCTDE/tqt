@@ -89,10 +89,6 @@ public:
     static void setIconSize( Size which, const TQSize& size );
     static const TQSize& iconSize( Size which );
 
-#ifndef Q_QDOC
-    TQ_DUMMY_COMPARISON_OPERATOR(TQIconSet)
-#endif
-
 private:
     void normalize( Size& which, const TQSize& pixSize );
     TQPixmap *createScaled( Size size, const TQPixmap *suppliedPix ) const;

@@ -47,12 +47,6 @@ struct DlgConnection
     TQString sender;
     TQString signal;
     TQString slot;
-
-#if defined(TQ_FULL_TEMPLATE_INSTANTIATION)
-    bool operator==( const DlgConnection& ) const {
-        return sender == sender && signal == signal && slot == slot;
-    }
-#endif
 };
 
 class Dlg2Ui

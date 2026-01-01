@@ -185,7 +185,6 @@ public:
 	int column;
 	int rowspan;
 	int colspan;
-	TQ_DUMMY_COMPARISON_OPERATOR( Item )
     };
 
     TQMap<TQWidget*, Item> items;

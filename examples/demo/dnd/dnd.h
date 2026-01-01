@@ -13,8 +13,6 @@ public:
     TQString name() { return _name; }
     TQPixmap *pixmap() { return &_pixmap; }
 
-    TQ_DUMMY_COMPARISON_OPERATOR( IconItem )
-
 protected:
     TQPixmap loadPixmap( const TQString& name );
 
