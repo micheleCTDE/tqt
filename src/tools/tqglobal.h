@@ -243,11 +243,6 @@
 #    define mutable
 /* no template classes in TQVariant */
 #    define TQT_NO_TEMPLATE_VARIANT
-/* Wcc does not fill in functions needed by valuelists, maps, and
-   valuestacks implicitly */
-#    define TQ_FULL_TEMPLATE_INSTANTIATION
-/* can we just compare the structures? */
-#    define TQ_FULL_TEMPLATE_INSTANTIATION_MEMCMP
 /* these are not useful to our customers */
 #    define TQT_NO_SQL
 #  endif
@@ -255,9 +250,6 @@
 #elif defined(__GNUC__)
 #  define Q_CC_GNU
 #  define Q_C_CALLBACKS
-#  if __GNUC__ == 2 && __GNUC_MINOR__ <= 7
-#    define TQ_FULL_TEMPLATE_INSTANTIATION
-#  endif
 /* GCC 2.95 knows "using" but does not support it correctly */
 #  if __GNUC__ == 2 && __GNUC_MINOR__ <= 95
 #    define Q_NO_USING_KEYWORD
@@ -306,7 +298,6 @@
               but it is not defined on older compilers like C Set 3.1 */
 #elif defined(__xlC__)
 #  define Q_CC_XLC
-#  define TQ_FULL_TEMPLATE_INSTANTIATION
 #  if __xlC__ < 0x400
 #    define Q_NO_USING_KEYWORD
 #    define TQ_TYPENAME
@@ -405,7 +396,6 @@
 #    define Q_CC_HPACC
 #  else
 #    define Q_CC_HP
-#    define TQ_FULL_TEMPLATE_INSTANTIATION
 #  endif
 #  define Q_NO_USING_KEYWORD /* ### check "using" status */
 
@@ -842,23 +832,7 @@ TQ_EXPORT const char *tqInstallPathShare();
 
 #endif /* __cplusplus */
 
-/*
- compilers which follow outdated template instantiation rules
- require a class to have a comparison operator to exist when
- a TQValueList of this type is instantiated. It's not actually
- used in the list, though. Hence the dummy implementation.
- Just in case other code relies on it we better trigger a warning
- mandating a real implementation.
-*/
-#ifdef TQ_FULL_TEMPLATE_INSTANTIATION
-#  define TQ_DUMMY_COMPARISON_OPERATOR(C) \
-    bool operator==( const C& ) const { \
-        tqWarning( #C"::operator==( const "#C"& ) got called." ); \
-        return false; \
-    }
-#else
-#  define TQ_DUMMY_COMPARISON_OPERATOR(C)
-#endif
+#define TQ_DUMMY_COMPARISON_OPERATOR(C)
 
 #endif /* TQGLOBAL_H */
 

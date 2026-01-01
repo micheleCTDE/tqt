@@ -48,7 +48,6 @@ struct ContentItem {
     TQString title;
     TQString reference;
     int depth;
-    TQ_DUMMY_COMPARISON_OPERATOR(ContentItem)
 };
 
 TQDataStream &operator>>( TQDataStream &s, ContentItem &ci );

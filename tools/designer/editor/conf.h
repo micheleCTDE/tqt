@@ -42,8 +42,6 @@ struct ConfigStyle
 {
     TQFont font;
     TQColor color;
-
-    TQ_DUMMY_COMPARISON_OPERATOR( ConfigStyle )
 };
 
 struct Config

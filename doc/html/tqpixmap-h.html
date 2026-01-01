@@ -203,10 +203,6 @@ public:
     void x11SetScreen( int screen );
 #endif
 
-#ifndef Q_QDOC
-    TQ_DUMMY_COMPARISON_OPERATOR(TQPixmap)
-#endif
-
 protected:
     TQPixmap( int w, int h, const uchar *data, bool isXbitmap );
     int metric( int ) const;

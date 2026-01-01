@@ -1567,8 +1567,6 @@ struct TQ_EXPORT TQTextDocumentTag {
 	liststyle = t.liststyle;
 	return *this;
     }
-
-    TQ_DUMMY_COMPARISON_OPERATOR(TQTextDocumentTag)
 };
 
 
@@ -6584,7 +6582,6 @@ struct TQPixmapInt
     TQPixmapInt() : ref( 0 ) {}
     TQPixmap pm;
     int	    ref;
-    TQ_DUMMY_COMPARISON_OPERATOR(TQPixmapInt)
 };
 
 static TQMap<TQString, TQPixmapInt> *pixmap_map = 0;

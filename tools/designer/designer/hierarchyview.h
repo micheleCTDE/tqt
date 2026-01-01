@@ -235,8 +235,6 @@ private:
 	~ClassBrowser();
 	TQListView *lv;
 	TQInterfacePtr<ClassBrowserInterface> iface;
-
-	TQ_DUMMY_COMPARISON_OPERATOR( ClassBrowser )
     };
     FormWindow *formwindow;
     HierarchyList *listview;

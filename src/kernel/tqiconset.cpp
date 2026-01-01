@@ -156,8 +156,6 @@ public:
 	    delete factory;
 	factory = newFactory;
     }
-
-    TQ_DUMMY_COMPARISON_OPERATOR( TQIconSetPrivate )
 };
 
 TQIconSetIcon *TQIconSetPrivate::icon( const TQIconSet *iconSet,

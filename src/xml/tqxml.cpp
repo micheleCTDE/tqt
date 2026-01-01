@@ -2248,8 +2248,6 @@ private:
 	    : publicId(p), systemId(s) {}
 	TQString publicId;
 	TQString systemId;
-
-	TQ_DUMMY_COMPARISON_OPERATOR(ExternParameterEntity)
     };
     struct ExternEntity
     {
@@ -2259,7 +2257,6 @@ private:
 	TQString publicId;
 	TQString systemId;
 	TQString notation;
-	TQ_DUMMY_COMPARISON_OPERATOR(ExternEntity)
     };
     TQMap<TQString,ExternParameterEntity> externParameterEntities;
     TQMap<TQString,TQString> parameterEntities;

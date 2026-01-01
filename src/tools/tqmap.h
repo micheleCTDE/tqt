@@ -733,13 +733,6 @@ public:
     void remove( iterator it ) { detach(); sh->remove( it ); }
     void remove( const Key& k );
 
-#if defined(TQ_FULL_TEMPLATE_INSTANTIATION)
-    bool operator==( const TQMap<Key,T>& ) const { return false; }
-#ifndef TQT_NO_STL
-    bool operator==( const std::map<Key,T>& ) const { return false; }
-#endif
-#endif
-
 protected:
     /**
      * Helpers

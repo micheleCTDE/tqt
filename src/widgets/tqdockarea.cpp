@@ -58,8 +58,6 @@ struct TQ_EXPORT DockData
     DockData( TQDockWindow *dw, const TQRect &r ) : w( dw ), rect( r ) {}
     TQDockWindow *w;
     TQRect rect;
-
-    TQ_DUMMY_COMPARISON_OPERATOR( DockData )
 };
 
 static int fix_x( TQDockWindow* w, int width = -1 ) {

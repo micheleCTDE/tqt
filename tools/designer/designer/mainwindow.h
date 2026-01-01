@@ -73,12 +73,7 @@ class GotoLineDialog;
 class SourceFile;
 class FormFile;
 class TQAssistantClient;
-
-#if defined(TQ_FULL_TEMPLATE_INSTANTIATION)
-#include <tqtoolbar.h>
-#else
 class TQToolBar;
-#endif
 class Preferences;
 
 class MainWindow : public TQMainWindow
@@ -373,7 +368,6 @@ private:
 	TQString title;
 	TQObject *receiver;
 	const char *init_slot, *accept_slot;
-	TQ_DUMMY_COMPARISON_OPERATOR( Tab )
     };
 
 private:
