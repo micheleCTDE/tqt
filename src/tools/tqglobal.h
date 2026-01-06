@@ -184,7 +184,6 @@
      SYM	- Symantec C++ for both PC and Macintosh
      MPW	- MPW C++
      MSVC	- Microsoft Visual C/C++, Intel C++ for Windows
-     WAT	- Watcom C++
      GNU	- GNU C++
      COMEAU	- Comeau C++
      EDG	- Edison Design Group C++
@@ -233,18 +232,6 @@
 #    endif
 #  else
 #    define Q_NO_USING_KEYWORD /* ### check "using" status */
-#  endif
-
-#elif defined(__WATCOMC__)
-#  define Q_CC_WAT
-#  if defined(Q_OS_QNX4)
-/* compiler flags */
-#    define TQ_TYPENAME
-#    define mutable
-/* no template classes in TQVariant */
-#    define TQT_NO_TEMPLATE_VARIANT
-/* these are not useful to our customers */
-#    define TQT_NO_SQL
 #  endif
 
 #elif defined(__GNUC__)
