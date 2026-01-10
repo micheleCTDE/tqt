@@ -360,7 +360,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message>
         <source>protected</source>
-        <translation>защищенный</translation>
+        <translation>защищённый</translation>
     </message>
     <message>
         <source>Custom-Widget Description (*.cw);;All Files (*)</source>
@@ -665,7 +665,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>protected</source>
-        <translation>защищенный</translation>
+        <translation>защищённый</translation>
     </message>
     <message encoding="UTF-8">
         <source>Change slot access</source>
@@ -1182,7 +1182,7 @@ Remove these slots?</source>
     </message>
     <message>
         <source>protected</source>
-        <translation>защищенные</translation>
+        <translation>защищённые</translation>
     </message>
     <message>
         <source>public</source>
