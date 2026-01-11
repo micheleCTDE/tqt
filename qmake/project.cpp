@@ -253,8 +253,8 @@ TQMakeProject::parse(const TQString &t, TQMap<TQString, TQStringList> &place)
 		    const char *k = d + 1;
 		    SKIP_WS(k);
 		    if(*k == '=') {
-			TQString msg;
-			qmake_error_msg(*d + "must be followed immediately by =");
+			TQString msg(TQString("%1 must be followed immediately by =").arg(*d));
+			qmake_error_msg(msg.local8Bit().data());
 			return false;
 		    }
 		}
