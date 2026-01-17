@@ -196,7 +196,7 @@ void TQUic::createFormDecl( const TQDomElement &e )
     out << "#ifndef " << protector << endl;
     out << "#define " << protector << endl;
     out << endl;
-    out << "#include <tqvariant.h>" << endl; // for broken HP-UX compilers
+    out << "#include <tqvariant.h>" << endl;
 
     if ( !imageMembers.isEmpty() )
 	out << "#include <tqpixmap.h>" << endl;

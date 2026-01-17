@@ -487,10 +487,6 @@ void TQDataStream::setByteOrder( int bo )
   TQDataStream read functions
  *****************************************************************************/
 
-#if defined(Q_OS_HPUX) && !defined(__LP64__)
-extern "C" long long __strtoll( const char *, char**, int );
-#endif
-
 static TQ_INT64 read_int_ascii( TQDataStream *s )
 {
     int n = 0;
@@ -511,8 +507,6 @@ static TQ_INT64 read_int_ascii( TQDataStream *s )
     return strtol( buf, (char**)0, 10 );
 #  elif defined(Q_OS_WIN)
     return _atoi64( buf );
-#  elif defined(Q_OS_HPUX)
-    return __strtoll( buf, (char**)0, 10 );
 #  elif defined(Q_OS_MACX) && defined(QT_MACOSX_VERSION) && QT_MACOSX_VERSION < 0x1020
     return strtoq( buf, (char**)0, 10 );
 #  else

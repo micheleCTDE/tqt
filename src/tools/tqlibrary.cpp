@@ -407,8 +407,6 @@ TQString TQLibrary::library() const
     filters << ".so";
     filters << ".bundle";
     filters << ".dylib"; //the last one is also the default one..
-#elif defined(Q_OS_HPUX)
-    filters << ".sl";
 #else
     filters << ".so";
 #endif

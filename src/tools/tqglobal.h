@@ -59,7 +59,6 @@
      WIN32	- Win32 (Windows 95/98/ME and Windows NT/2000/XP)
      CYGWIN	- Cygwin
      SOLARIS	- Sun Solaris
-     HPUX	- HP-UX
      ULTRIX	- DEC Ultrix
      LINUX	- Linux
      FREEBSD	- FreeBSD
@@ -103,8 +102,6 @@
 #  define Q_OS_WIN32
 #elif defined(__sun) || defined(sun)
 #  define Q_OS_SOLARIS
-#elif defined(hpux) || defined(__hpux)
-#  define Q_OS_HPUX
 #elif defined(__ultrix) || defined(ultrix)
 #  define Q_OS_ULTRIX
 #elif defined(__GNU__)
@@ -191,8 +188,6 @@
      SUN	- Sun WorkShop, Forte Developer, or Sun ONE Studio C++
      MIPS	- MIPSpro C++
      DEC	- DEC C++
-     HP		- HPUX C++
-     HPACC	- HPUX ANSI C++
      USLC	- UDK, and UnixWare 2.X C++
      KAI	- KAI C++
      INTEL	- Intel C++ for Linux, Intel C++ for Windows
@@ -240,10 +235,6 @@
 /* GCC 2.95 knows "using" but does not support it correctly */
 #  if __GNUC__ == 2 && __GNUC_MINOR__ <= 95
 #    define Q_NO_USING_KEYWORD
-#  endif
-/* GCC 3.1 and GCC 3.2 wrongly define _SB_CTYPE_MACROS on HP-UX */
-#  if defined(Q_OS_HPUX) && __GNUC__ == 3 && __GNUC_MINOR__ >= 1
-#    define Q_WRONG_SB_CTYPE_MACROS
 #  endif
 
 /* ARM gcc pads structs to 32 bits, even when they contain a single
@@ -376,15 +367,6 @@
 #  else
 #    define Q_NO_USING_KEYWORD
 #  endif
-
-#elif defined(Q_OS_HPUX)
-/* __HP_aCC was not defined in first aCC releases */
-#  if defined(__HP_aCC) || __cplusplus >= 199707L
-#    define Q_CC_HPACC
-#  else
-#    define Q_CC_HP
-#  endif
-#  define Q_NO_USING_KEYWORD /* ### check "using" status */
 
 #else
 #  error "TQt has not been tested with this compiler - talk to qt-bugs@trolltech.com"

@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <tqvariant.h> // HP-UX compiler need this here
+#include <tqvariant.h>
 
 #include "orderindicator.h"
 #include "formwindow.h"

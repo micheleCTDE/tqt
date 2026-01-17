@@ -299,19 +299,14 @@ UnixMakefileGenerator::writeMakeParts(TQTextStream &t)
 	t << "TARGETD   = " << var("TARGET") << endl;
     } else if (!project->isActiveConfig("staticlib") && project->variables()["QMAKE_APP_FLAG"].isEmpty()) {
 	t << "TARGETA	= " << var("TARGETA") << endl;
-	if (project->isEmpty("QMAKE_HPUX_SHLIB")) {
-  	    if (!project->isEmpty("QMAKE_OPENBSD_SHLIBS")) {
-		t << "LIB"+var("OBSD_TARGET_NAME")+"_VERSION = " << var("OBSD_TARGET_VERSION") << endl;
-  		t << "TARGETD	= " << var("TARGET_x.y") << endl;
- 	    } else {
-		t << "TARGETD	= " << var("TARGET_x.y.z") << endl;
-		t << "TARGET0	= " << var("TARGET_") << endl;
-		t << "TARGET1	= " << var("TARGET_x") << endl;
-		t << "TARGET2	= " << var("TARGET_x.y") << endl;
-	    }
+	if (!project->isEmpty("QMAKE_OPENBSD_SHLIBS")) {
+	    t << "LIB"+var("OBSD_TARGET_NAME")+"_VERSION = " << var("OBSD_TARGET_VERSION") << endl;
+	    t << "TARGETD	= " << var("TARGET_x.y") << endl;
 	} else {
-	    t << "TARGETD	= " << var("TARGET_x") << endl;
+	    t << "TARGETD	= " << var("TARGET_x.y.z") << endl;
 	    t << "TARGET0	= " << var("TARGET_") << endl;
+	    t << "TARGET1	= " << var("TARGET_x") << endl;
+	    t << "TARGET2	= " << var("TARGET_x.y") << endl;
 	}
     }
     writeExtraVariables(t);
@@ -572,7 +567,7 @@ UnixMakefileGenerator::writeMakeParts(TQTextStream &t)
 	    if(!project->isEmpty("QMAKE_POST_LINK"))
 		t << "\n\t" << var("QMAKE_POST_LINK") << "\n\t";
 	    t << endl << endl;
-	} else if(project->isEmpty("QMAKE_HPUX_SHLIB")) {
+	} else {
 	    t << "\n\t"
 	      << "-$(DEL_FILE) $(TARGET) $(TARGET0) $(TARGET1) $(TARGET2)" << "\n\t"
 	      << var("QMAKE_LINK_SHLIB_CMD") << "\n\t";
@@ -586,19 +581,6 @@ UnixMakefileGenerator::writeMakeParts(TQTextStream &t)
 		  << "-$(DEL_FILE) " << var("DESTDIR") << "$(TARGET1)\n\t"
 		  << "-$(DEL_FILE) " << var("DESTDIR") << "$(TARGET2)\n\t"
 		  << "-$(MOVE) $(TARGET) $(TARGET0) $(TARGET1) $(TARGET2) " << var("DESTDIR");
-	    if(!project->isEmpty("QMAKE_POST_LINK"))
-		t << "\n\t" << var("QMAKE_POST_LINK");
-	    t << endl << endl;
-	} else {
-	    t << "\n\t"
-	      << "-$(DEL_FILE) $(TARGET) $(TARGET0)" << "\n\t"
-	      << var("QMAKE_LINK_SHLIB_CMD") << "\n\t";
-	    t << varGlue("QMAKE_LN_SHLIB",""," "," $(TARGET) $(TARGET0)");
-	    if(!destdir.isEmpty())
-		t  << "\n\t"
-		   << "-$(DEL_FILE) " << var("DESTDIR") << "$(TARGET)\n\t"
-		   << "-$(DEL_FILE) " << var("DESTDIR") << "$(TARGET0)\n\t"
-		   << "-$(MOVE) $(TARGET) $(TARGET0) " << var("DESTDIR");
 	    if(!project->isEmpty("QMAKE_POST_LINK"))
 		t << "\n\t" << var("QMAKE_POST_LINK");
 	    t << endl << endl;
@@ -1245,15 +1227,6 @@ void UnixMakefileGenerator::init2()
 	    project->variables()["TARGET"] = project->variables()["TARGET_x.y.z"];
 	    if(project->isActiveConfig("qt"))
 		project->variables()["DEFINES"].append("QT_PLUGIN");
-	} else if ( !project->isEmpty("QMAKE_HPUX_SHLIB") ) {
-	    project->variables()["TARGET_"].append("lib" + project->first("TARGET") + ".sl");
-	    if(project->isActiveConfig("lib_version_first"))
-		project->variables()["TARGET_x"].append("lib" + project->first("VER_MAJ") + "." +
-							project->first("TARGET"));
-	    else
-		project->variables()["TARGET_x"].append("lib" + project->first("TARGET") + "." +
-							project->first("VER_MAJ"));
-	    project->variables()["TARGET"] = project->variables()["TARGET_x"];
 	} else if ( !project->isEmpty("QMAKE_AIX_SHLIB") ) {
 	    project->variables()["TARGET_"].append("lib" + project->first("TARGET") + ".a");
 	    if(project->isActiveConfig("lib_version_first")) {
@@ -1450,9 +1423,8 @@ UnixMakefileGenerator::writeLibtoolFile()
     if(project->isActiveConfig("plugin")) {
 	t << var("TARGET");
     } else {
-    	if (project->isEmpty("QMAKE_HPUX_SHLIB"))
-	    t << var("TARGET_x.y.z") << " " << var("TARGET_x.y") << " ";
-    	t << var("TARGET_x") << " " << var("TARGET_");
+	t << var("TARGET_x.y.z") << " " << var("TARGET_x.y") << " ";
+	t << var("TARGET_x") << " " << var("TARGET_");
     }
     t << "'\n\n";
 

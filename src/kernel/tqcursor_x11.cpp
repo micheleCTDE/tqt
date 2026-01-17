@@ -83,7 +83,7 @@ TQCursorData::~TQCursorData()
 {
     Display *dpy = TQPaintDevice::x11AppDisplay();
 
-    // Add in checking for the display too as on HP-UX
+    // Add in checking for the display too as
     // we seem to get a core dump as the cursor data is
     // deleted again from main() on exit...
     if ( hcurs && dpy )

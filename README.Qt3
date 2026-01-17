@@ -24,8 +24,6 @@ aix-xlc
 aix-xlc-64
 freebsd-g++
 freebsd-icc
-hpux-acc
-hpux-g++
 irix-cc
 irix-cc-64
 irix-g++

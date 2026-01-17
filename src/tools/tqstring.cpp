@@ -702,7 +702,7 @@ TQStringData* TQString::makeSharedNull()
     }
 
     TQString::shared_null = new TQStringData;
-#if defined( Q_OS_MAC ) || defined(Q_OS_SOLARIS) || defined(Q_OS_HPUX) || defined(Q_OS_AIX)
+#if defined( Q_OS_MAC ) || defined(Q_OS_SOLARIS) || defined(Q_OS_AIX)
     TQString *that = const_cast<TQString *>(&TQString::null);
     that->d = TQString::shared_null;
 #endif

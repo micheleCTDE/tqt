@@ -470,10 +470,6 @@ case $basic_machine in
 		basic_machine=m68k-hp
 		os=-bsd
 		;;
-	hp300hpux)
-		basic_machine=m68k-hp
-		os=-hpux
-		;;
 	hp3k9[0-9][0-9] | hp9[0-9][0-9])
 		basic_machine=hppa1.0-hp
 		;;
@@ -1025,7 +1021,7 @@ case $os in
 	# -sysv* is not here because it comes later, after sysvr4.
 	-gnu* | -bsd* | -mach* | -minix* | -genix* | -ultrix* | -irix* \
 	      | -*vms* | -esix* | -isc* | -aix* | -sunos | -sunos[34]*\
-	      | -hpux* | -unos* | -luna* | -solaris* | -sym* \
+	      | -unos* | -luna* | -solaris* | -sym* \
 	      | -amigaos* | -amigados* | -msdos* | -newsos* | -unicos* | -aof* \
 	      | -aos* \
 	      | -nindy* | -vxsim* | -vxworks* | -ebmon* | -hms* | -mvs* \
@@ -1210,9 +1206,6 @@ case $basic_machine in
 	*-oki)
 		os=-proelf
 		;;
-	*-hp)
-		os=-hpux
-		;;
 	*-hitachi)
 		os=-hiux
 		;;
@@ -1305,9 +1298,6 @@ case $basic_machine in
 				;;
 			-beos*)
 				vendor=be
-				;;
-			-hpux*)
-				vendor=hp
 				;;
 			-mpeix*)
 				vendor=hp

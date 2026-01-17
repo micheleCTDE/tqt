@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <tqvariant.h>  // HP-UX compiler needs this here
+#include <tqvariant.h>
 #include "workspace.h"
 #include "formwindow.h"
 #include "mainwindow.h"

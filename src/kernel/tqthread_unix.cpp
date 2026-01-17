@@ -410,12 +410,6 @@ void TQThread::start(Priority priority)
     d->args[0] = this;
     d->args[1] = d;
     ret = pthread_create( &d->thread_id, &attr, (TQtThreadCallback)TQThreadInstance::start, d->args );
-#if defined (Q_OS_HPUX)
-    if (ret == EPERM) {
-        pthread_attr_setinheritsched(&attr, PTHREAD_INHERIT_SCHED);
-	ret = pthread_create(&d->thread_id, &attr, (TQtThreadCallback)TQThreadInstance::start, d->args);
-    }
-#endif
     pthread_attr_destroy( &attr );
 
     if ( ret ) {

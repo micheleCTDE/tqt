@@ -416,15 +416,7 @@ table {
 }
 
 INCLUDEPATH	+= ../shared ../uilib
-LIBS            += -L$$QT_BUILD_TREE/lib -ltqui
-
-hpux-acc* {
-	LIBS            += $$QT_BUILD_TREE/lib/libtqassistantclient.a
-}
-
-!hpux-acc* {
-	LIBS		+= -ltqassistantclient
-}
+LIBS            += -L$$QT_BUILD_TREE/lib -ltqui -ltqassistantclient
 
 TRANSLATIONS	= designer_de.ts designer_fr.ts
 

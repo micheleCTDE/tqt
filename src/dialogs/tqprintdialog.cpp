@@ -618,7 +618,6 @@ static char *parseNsswitchConf( TQListView * printers )
     return defaultPrinter;
 }
 
-// HP-UX
 static void parseEtcLpMember( TQListView * printers )
 {
     TQDir lp( TQString::fromLatin1("/etc/lp/member") );
