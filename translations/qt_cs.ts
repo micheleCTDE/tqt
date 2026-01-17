@@ -1270,7 +1270,7 @@ na(new line)
 &lt;p&gt;Tento program používá knihovnu TQt verze %1.&lt;/p&gt;
 &lt;p&gt;TQt je multiplatformní C++  knihovna pro návrh grafických aplikací od 
 firmy Trolltech. TQt umožňuje jednoduchou přenositelnost aplikací mezi 
-Windows 95/98/NT/2000, Linuxem, Solarisem, Mac OS X, HP-UX a mnoha 
+Windows 95/98/NT/2000, Linuxem, Solarisem, Mac OS X a mnoha 
 dalšími verzemi Unixu s grafickým prostředím X11. 
 &lt;br&gt;Dostupná je také podpora pro mobilní zařízení.&lt;/p&gt;
 &lt;p&gt;Více informací naleznete na &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt;.&lt;/p&gt;</translation>

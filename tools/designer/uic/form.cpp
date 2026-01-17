@@ -196,7 +196,7 @@ void Uic::createFormDecl( const TQDomElement &e )
     out << "#ifndef " << protector << endl;
     out << "#define " << protector << endl;
     out << endl;
-    out << "#include <ntqvariant.h>" << endl; // for broken HP-UX compilers
+    out << "#include <ntqvariant.h>" << endl;
 
     if ( !imageMembers.isEmpty() )
 	out << "#include <ntqpixmap.h>" << endl;

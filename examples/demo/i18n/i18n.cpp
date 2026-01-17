@@ -134,8 +134,8 @@ void I18nDemo::newSlot(int id)
 	setText(tr("<h3>About TQt</h3>"
 		   "<p>This program uses TQt version %1, a multiplatform C++ "
 		   "GUI toolkit from Trolltech. TQt provides single-source "
-		   "portability across Windows 95/98/NT/2000, Mac OS X, Linux, Solaris, "
-		   "HP-UX and many other versions of Unix with X11.</p>"
+		   "portability across Windows 95/98/NT/2000, Mac OS X, Linux, Solaris "
+		   "and many other versions of Unix with X11.</p>"
 		   "<p>See <tt>http://www.trolltech.com/qt/</tt> for more "
 		   "information.</p>").arg(TQT_VERSION_STR));
 

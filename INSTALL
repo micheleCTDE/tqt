@@ -34,7 +34,7 @@ the directories where you choose to install Qt.
     LD_LIBRARY64_PATH variables are used for specifying library
     search paths. Set the variable that matches your configuration, or
     see the rld(5) man page for more information.
-    On AIX set LIBPATH and on HP-UX set SHLIB_PATH instead of LD_LIBRARY_PATH.
+    On AIX set LIBPATH instead of LD_LIBRARY_PATH.
 
     This is done like this:
 

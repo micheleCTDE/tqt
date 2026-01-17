@@ -13,8 +13,6 @@ OUTDIR=$4
 #   Xsun on Solaris 2.5.1:
 #   	Patches are available for Solaris 2.6, 7, and 8 but
 #   	not for Solaris 2.5.1.
-#   HP-UX:
-#   	Patches are available for HP-UX 10.20, 11.00, and 11.11.
 #   AIX 4.3.3 and AIX 5.1:
 #   	Headers are clearly broken on all AIX versions, and we
 #   	don't know of any patches. The strange thing is that we
@@ -23,7 +21,7 @@ OUTDIR=$4
 #   	work for us with gcc 2.95.2.
 NOTYPE=no
 
-if [ $XPLATFORM = "solaris-g++" -o $XPLATFORM = "hpux-g++" -o $XPLATFORM = "aix-g++" -o $XPLATFORM = "aix-g++-64" ]; then
+if [ $XPLATFORM = "solaris-g++" -o $XPLATFORM = "aix-g++" -o $XPLATFORM = "aix-g++-64" ]; then
     NOTYPE=yes
 
     test -d $OUTDIR/config.tests/x11/notype || mkdir -p $OUTDIR/config.tests/x11/notype

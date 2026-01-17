@@ -31,7 +31,7 @@
 **
 **********************************************************************/
 
-#include <ntqvariant.h> // HP-UX compiler needs this here
+#include <ntqvariant.h>
 
 #include "pixmapchooser.h"
 #include "formwindow.h"

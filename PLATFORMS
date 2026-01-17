@@ -5,12 +5,28 @@ system and compiler you are using.
 
 Supported platforms and compilers:
 
-  aix-g++       hpux-g++       linux-g++       solaris-cc-64    win32-g++
-  aix-xlc       hpux-g++-64    linux-g++-64    solaris-g++      win32-icc
-  aix-xlc-64    irix-cc        linux-icc       solaris-g++-64   win32-msvc
-  freebsd-g++   irix-cc-64     macx-g++        tru64-cxx        win32-msvc.net
-  freebsd-icc   irix-g++       macx-pbuilder   tru64-g++
-  hpux-acc      linux-ecc-64   solaris-cc
+aix-g++
+aix-xlc
+aix-xlc-64
+freebsd-g++
+freebsd-icc
+irix-cc
+irix-cc-64
+irix-g++
+linux-ecc-64
+linux-g++
+linux-g++-64
+linux-icc
+macx-g++
+macx-pbuilder
+solaris-cc
+solaris-cc-64
+solaris-g++
+solaris-g++-64
+win32-g++
+win32-icc
+win32-msvc
+win32-msvc.net
 
 Example:
 

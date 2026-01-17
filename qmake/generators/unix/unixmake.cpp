@@ -806,10 +806,7 @@ UnixMakefileGenerator::defaultInstall(const TQString &t)
 	}
 	if ( project->isEmpty("QMAKE_CYGWIN_SHLIB") && project->isEmpty("QMAKE_OPENBSD_SHLIBS") ) {
 	    if ( !project->isActiveConfig("staticlib") && !project->isActiveConfig("plugin") ) {
-		if ( project->isEmpty("QMAKE_HPUX_SHLIB") ) {
-		    links << "$(TARGET0)" << "$(TARGET1)" << "$(TARGET2)";
-		} else {
-		    links << "$(TARGET0)";
+		links << "$(TARGET0)" << "$(TARGET1)" << "$(TARGET2)";
 	        }
 	    }
 	}

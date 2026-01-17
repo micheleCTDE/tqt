@@ -117,7 +117,7 @@ where you choose to install Qt.
     is set.  The installation will give an error message and not
     proceed otherwise.
 
-    On AIX set LIBPATH and on HP-UX set SHLIB_PATH instead of LD_LIBRARY_PATH.
+    On AIX set LIBPATH instead of LD_LIBRARY_PATH.
 
     Note that the SGI MIPSpro o32 and Sun WorkShop 5.0 targets are no
     longer supported as of TQt 3.3.
