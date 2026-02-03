@@ -65,7 +65,6 @@
      NETBSD	- NetBSD
      OPENBSD	- OpenBSD
      BSDI	- BSD/OS
-     IRIX	- SGI Irix
      UNIXWARE	- UnixWare 7, Open UNIX 8
      AIX	- AIX
      HURD	- GNU Hurd
@@ -120,8 +119,6 @@
 #elif defined(__bsdi__)
 #  define Q_OS_BSDI
 #  define Q_OS_BSD4
-#elif defined(__sgi)
-#  define Q_OS_IRIX
 #elif defined(_AIX)
 #  define Q_OS_AIX
 #elif defined(__Lynx__)
@@ -331,19 +328,6 @@
 #    define Q_CC_OC
 #    define Q_NO_USING_KEYWORD
 
-/* The MIPSpro compiler in o32 mode is based on EDG but disables features
-   such as template specialization nevertheless */
-#  elif defined(__sgi)
-#    define Q_CC_MIPS
-#    if defined(_MIPS_SIM) && (_MIPS_SIM == _ABIO32) /* o32 ABI */
-#      define TQ_TYPENAME
-#    elif defined(_COMPILER_VERSION) && (_COMPILER_VERSION < 730) /* 7.2 */
-#      define TQ_TYPENAME
-#    endif
-#    define Q_NO_USING_KEYWORD /* ### check "using" status */
-#    if defined(_COMPILER_VERSION) && (_COMPILER_VERSION >= 740)
-#      pragma set woff 3624,3625, 3649 /* turn off some harmless warnings */
-#    endif
 #  endif
 
 /* The older UnixWare 2.X compiler? */

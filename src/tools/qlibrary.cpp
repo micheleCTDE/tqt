@@ -57,8 +57,7 @@
 #endif
 
 #if (defined(TQ_WS_WIN) && !defined(QT_MAKEDLL)) \
-    || (defined(Q_OS_FREEBSD) && defined(Q_CC_INTEL)) \
-    || (defined(Q_OS_IRIX) && defined(Q_CC_GNU))
+    || (defined(Q_OS_FREEBSD) && defined(Q_CC_INTEL))
 #define TQT_NO_LIBRARY_UNLOAD
 #endif
 

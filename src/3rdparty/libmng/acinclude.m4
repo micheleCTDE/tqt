@@ -43,8 +43,8 @@ AC_DEFUN(AC_SYS_LARGEFILE,
        ac_cv_sys_largefile_CC,
        [ac_cv_sys_largefile_CC=no
         if test "$GCC" != yes; then
-	  # IRIX 6.2 and later do not support large files by default,
-	  # so use the C compiler's -n32 option if that helps.
+	  # If the OS does not support large files by default,
+	  # use the C compiler's -n32 option if that helps.
 	  AC_TRY_COMPILE(AC_SYS_LARGEFILE_TEST_INCLUDES, , ,
 	    [ac_save_CC="$CC"
 	     CC="$CC -n32"

@@ -28,10 +28,6 @@ aix-xlc
 bsdi-g++
 freebsd-g++
 hurd-g++
-irix-032
-irix-64
-irix-g++
-irix-n32
 linux-cxx
 linux-g++
 linux-icc

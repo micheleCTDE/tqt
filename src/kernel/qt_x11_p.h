@@ -88,9 +88,6 @@
 // the wacom tablet (currently just the IRIX version)
 #if defined (QT_TABLET_SUPPORT)
 #  include <X11/extensions/XInput.h>
-#if defined (Q_OS_IRIX)
-#  include <wacom.h>  // wacom driver defines for IRIX (quite handy)
-#endif
 #endif // QT_TABLET_SUPPORT
 
 
@@ -189,10 +186,6 @@ typedef char *XPointer;
 #define TQT_NO_XIM
 #elif defined(Q_OS_AIX)
 // broken in Xlib up to what version of AIX?
-#define TQT_NO_XIM
-#elif defined(TQT_NO_DEBUG) && defined(Q_OS_IRIX)
-// XmbLookupString broken on IRIX
-// XCreateIC broken when compiling -64 on IRIX 6.5.2
 #define TQT_NO_XIM
 #endif // TQT_NO_XIM
 

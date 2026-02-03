@@ -10,9 +10,6 @@ aix-xlc
 aix-xlc-64
 freebsd-g++
 freebsd-icc
-irix-cc
-irix-cc-64
-irix-g++
 linux-ecc-64
 linux-g++
 linux-g++-64
@@ -30,7 +27,7 @@ win32-msvc.net
 
 Example:
 
-  ./configure -platform irix-cc-64 -shared -debug
+  ./configure -platform linux-g++-64 -shared -debug
 
 Customization:
 
