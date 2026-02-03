@@ -1970,9 +1970,6 @@ TQContextMenuEvent::TQContextMenuEvent( Reason reason, const TQPoint &pos, int s
   \a device's degree of tilt from the X and Y axis respectively.  The \a uId contains an
   event id.
 
-  On Irix, \a globalPos will contain the high-resolution coordinates received from the
-  tablet device driver, instead of from the windowing system.
-
   \sa pos(), globalPos(), device(), pressure(), xTilt(), yTilt()
 */
 
@@ -2001,10 +1998,6 @@ TQTabletEvent::TQTabletEvent( Type t, const TQPoint &pos, const TQPoint &globalP
     contains the pressure exerted on the \a device, \a xTilt and \a
     yTilt contain the \a device's degrees of tilt from the X and Y
     axis respectively. The \a uId contains an event id.
-
-    On Irix, \a globalPos will contain the high-resolution coordinates
-    received from the tablet device driver, instead of from the
-    windowing system.
 
   \sa pos(), globalPos(), device(), pressure(), xTilt(), yTilt()
 */

@@ -138,11 +138,5 @@ tools {
 		  $$TOOLS_CPP/tqunicodetables.cpp \
 		  $$TOOLS_CPP/tqucom.cpp \
 		  $$TOOLS_CPP/tquuid.cpp
-
-        irix-cc* {
-                CXXFLAGS_PRELINK = $$QMAKE_CXXFLAGS
-                CXXFLAGS_PRELINK -= -O2
-                QMAKE_PRE_LINK          = $(CXX) -c $$CXXFLAGS_PRELINK -O1 $(INCPATH) -o $(OBJECTS_DIR)/tqlocale.o tools/tqlocale.cpp
-        }
 }
 

@@ -1434,8 +1434,6 @@ TQStyle& TQApplication::style()
 		style = "Windows";		// default styles for Windows
 #elif defined(TQ_WS_X11) && defined(Q_OS_SOLARIS)
 	    style = "CDE";			// default style for X11 on Solaris
-#elif defined(TQ_WS_X11) && defined(Q_OS_IRIX)
-	    style = "SGI";			// default style for X11 on IRIX
 #elif defined(TQ_WS_X11)
 		style = "Motif";		// default style for X11
 #elif defined(TQ_WS_MAC)
