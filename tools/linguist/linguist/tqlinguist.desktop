@@ -1,5 +1,4 @@
 [Desktop Entry]
-Exec=tqlinguist
 Name=TQt3 Linguist
 Name[de]=TQt3-Linguist
 Name[eo]=TQt3-Lingvisto
@@ -14,6 +13,7 @@ Name[nb]=TQt3-Linguist
 Name[pa]=TQt3 ਅਨੁਵਾਦਕ
 Name[pl]=Lingwista TQt3
 Name[zh_TW]=TQt3 語言專家
+
 GenericName=Translation Tool
 GenericName[af]=Vertaling Program
 GenericName[ar]=أداة للترجمة
@@ -82,6 +82,7 @@ GenericName[xx]=xxTranslation Toolxx
 GenericName[zh_CN]=翻译工具
 GenericName[zh_TW]=翻譯工具
 GenericName[zu]=Ithuluzi Lokuguqulela
+
 Comment=Tool for translating message catalogues of TQt3 based programs
 Comment[da]=Redskab til at oversætte TQt3 baserede programmer
 Comment[de]=Dienstprogramm zur Übersetzung von Programmen, die auf TQt3 basieren
@@ -95,8 +96,9 @@ Comment[lv]=Rīks ziņojumu katalogu tulkošanai uz TQt3 bāzētās programmās
 Comment[pt]=Ferramenta para traduzir os catálogos de mensagens de programas do TQt3
 Comment[pt_BR]=Ferramenta para traduzir os catálogos de mensagens de programas do TQt3
 Comment[sv]=Verktyg för att översätta meddelandekataloger från TQt3-baserade program
-MimeType=application/x-linguist;
-Terminal=false
-Icon=tqlinguist
+
 Type=Application
+Exec=tqlinguist
+Icon=tqlinguist
+Terminal=false
 Categories=Qt;Development;Translation;

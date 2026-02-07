@@ -1,6 +1,4 @@
 [Desktop Entry]
-Encoding=UTF-8
-Exec=tqdesigner
 Name=TQt3 Designer
 Name[bg]=TQt3 Дизайнер
 Name[br]=Ergrafer TQt3
@@ -27,6 +25,7 @@ Name[ta]=TQt3 À¨¼ôÀ¡Ç÷
 Name[uk]=Дизайнер TQt3
 Name[zh_CN.GB2312]=TQt3 设计者
 Name[zh_TW.Big5]=TQt3 設計器
+
 GenericName=Interface Designer
 GenericName[af]=Koppelvlak Ontwerper
 GenericName[ar]=أداة لتصميم واجهة البرامج
@@ -95,6 +94,7 @@ GenericName[xx]=xxInterface Designerxx
 GenericName[zh_CN]=界面设计器
 GenericName[zh_TW]=界面設計師
 GenericName[zu]=Umakhi Womxhumanisi
+
 Comment=TQt3 interface designer
 Comment[az]=TQt3 axtar üz dizayn proqramı
 Comment[bg]=TQt3 interface дизайнер
@@ -138,8 +138,9 @@ Comment[tr]=TQt3 arayüz tasarım programı
 Comment[uk]=Редактор інтерфейсу для TQt3
 Comment[zh_CN.GB2312]=TQt3 界面设计程序
 Comment[zh_TW.Big5]=TQt3 介面編輯器
-MimeType=application/x-designer;
+
+Type=Application
+Exec=tqdesigner
 Icon=tqdesigner
 Terminal=false
-Type=Application
 Categories=Qt;Development;
