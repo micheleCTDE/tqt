@@ -514,11 +514,11 @@ the specified location.</source>
     </message>
     <message>
         <source>Next</source>
-        <translation>Вперед</translation>
+        <translation>Далее</translation>
     </message>
     <message>
         <source>&amp;Next</source>
-        <translation>В&amp;перед</translation>
+        <translation>В&amp;перёд</translation>
     </message>
     <message>
         <source>About</source>
