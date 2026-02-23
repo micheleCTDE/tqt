@@ -25,11 +25,11 @@
     </message>
     <message>
         <source>Return</source>
-        <translation>Return</translation>
+        <translation>Ввод</translation>
     </message>
     <message>
         <source>Enter</source>
-        <translation>Ввод</translation>
+        <translation>Enter</translation>
     </message>
     <message>
         <source>Ins</source>
