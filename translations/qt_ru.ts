@@ -5,7 +5,7 @@
     <name>TQAccel</name>
     <message>
         <source>Space</source>
-        <translation>Space</translation>
+        <translation>Пробел</translation>
     </message>
     <message>
         <source>Esc</source>
@@ -25,11 +25,11 @@
     </message>
     <message>
         <source>Return</source>
-        <translation></translation>
+        <translation>Return</translation>
     </message>
     <message>
         <source>Enter</source>
-        <translation></translation>
+        <translation>Ввод</translation>
     </message>
     <message>
         <source>Ins</source>
@@ -1091,7 +1091,7 @@ Check path and filename.</source>
     </message>
     <message>
         <source>&amp;Underline</source>
-        <translation>П&amp;одчеркивать</translation>
+        <translation>По&amp;дчёркнутый</translation>
     </message>
     <message>
         <source>&amp;Color</source>
@@ -1320,7 +1320,7 @@ Check path and filename.</source>
     </message>
     <message>
         <source>&amp;Redo</source>
-        <translation>&amp;Восстановить</translation>
+        <translation>&amp;Повторить</translation>
     </message>
     <message>
         <source>Cu&amp;t</source>
@@ -1856,7 +1856,7 @@ to
     </message>
     <message>
         <source>&amp;Redo</source>
-        <translation>&amp;Восстановить</translation>
+        <translation>&amp;Повторить</translation>
     </message>
     <message>
         <source>Cu&amp;t</source>
@@ -2144,7 +2144,7 @@ to
     </message>
     <message>
         <source>Redo</source>
-        <translation>Восстановить</translation>
+        <translation>Повторить</translation>
     </message>
     <message>
         <source>Cut</source>
