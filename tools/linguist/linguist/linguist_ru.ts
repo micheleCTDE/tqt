@@ -517,7 +517,7 @@ All files (*)</source>
     </message>
     <message>
         <source>&amp;Print...</source>
-        <translation>&amp;Печать...</translation>
+        <translation>Печа&amp;ть…</translation>
     </message>
     <message>
         <source>Ctrl+P</source>
@@ -889,11 +889,11 @@ All files (*)</source>
     </message>
     <message>
         <source>Undo</source>
-        <translation>Назад</translation>
+        <translation>Отменить</translation>
     </message>
     <message>
         <source>Redo</source>
-        <translation>Восстановить</translation>
+        <translation>Повторить</translation>
     </message>
     <message>
         <source>Cut</source>
