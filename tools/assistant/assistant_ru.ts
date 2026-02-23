@@ -470,7 +470,7 @@ the specified location.</source>
     </message>
     <message>
         <source>&amp;Print...</source>
-        <translation>&amp;Печать...</translation>
+        <translation>Печа&amp;ть…</translation>
     </message>
     <message>
         <source>Exit</source>
