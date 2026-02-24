@@ -357,7 +357,8 @@ so it is not possible to add another one with this name.</source>
     <message>
         <source>The name &apos;%1&apos; is already use by another custom widget,
 so it is not possible to rename it to this name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Имя «%1» уже используется другим пользовательским виджетом,
+поэтому переименовать его в это имя невозможно.</translation>
     </message>
     <message>
         <source>protected</source>
@@ -376,11 +377,11 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Edit Custom Widgets&lt;/b&gt;&lt;p&gt;Add and remove custom widgets to the designer&apos;s database, and change the properties of existing widgets.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Изменить пользовательские виджеты&lt;/b&gt;&lt;p&gt;Добавляйте и удаляйте пользовательские виджеты из базы данных конструктора, а также изменяйте свойства существующих виджетов.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>The list of all custom widgets known to the designer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Список всех пользовательских виджетов, известных дизайнеру.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;New Widget</source>
@@ -392,7 +393,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Create an empty custom widget and add it to the list.&lt;/b&gt;&lt;p&gt;New custom widgets have a default name and header-file, which must both be provided.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Создать пустой пользовательский виджет и добавить его в список.&lt;/b&gt;&lt;p&gt;Новые пользовательские виджеты имеют имя и заголовочный файл по умолчанию, которые должны быть указаны.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Delete Widget</source>
@@ -429,7 +430,8 @@ so it is not possible to rename it to this name.</source>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Load Descriptions&lt;/b&gt;&lt;p&gt;Loads a file which contains descriptions of custom widgets, so that these custom widgets can be used in the TQt Designer.&lt;/p&gt;
 &lt;p&gt;As it is a lot of work to type in all the information for custom widgets, you should check the tool tqtcreatecw which you can find in $TQTDIR/tools/designer/tools/tqtcreatecw. Using that tool you can create custom widget description files for your custom widgets without the need of typing in all that information. For more information about that see the README file in that directory&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Загрузить описания&lt;/b&gt;&lt;p&gt;Загружает файл, содержащий описания пользовательских виджетов, чтобы эти пользовательские виджеты можно было использовать в TQt Designer.&lt;/p&gt;
+&lt;p&gt;Поскольку ввод всей информации для пользовательских виджетов требует много времени, рекомендуется воспользоваться инструментом tqtcreatecw, который находится в $TQTDIR/tools/designer/tools/tqtcreatecw. С помощью этого инструмента можно создавать файлы описаний пользовательских виджетов без необходимости ввода всей информации. Дополнительные сведения об этом см. в файле README в этом каталоге&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Save Descriptions...</source>
@@ -441,11 +443,11 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Save Descriptions&lt;/b&gt;&lt;p&gt;Saves all descriptions of the shown custom widgets to file which can be used to import these custom widgets somewhere else.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Сохранить описания&lt;/b&gt;&lt;p&gt;Сохраняет все описания отображаемых пользовательских виджетов в файл, который можно использовать для импорта этих пользовательских виджетов в другое место.</translation>
     </message>
     <message encoding="UTF-8">
         <source>Change properties for the selected custom widget.</source>
-        <translation type="unfinished"></translation>
+        <translation>Изменить свойства выбранного пользовательского виджета.</translation>
     </message>
     <message encoding="UTF-8">
         <source>De&amp;finition</source>
@@ -461,7 +463,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Select a pixmap-file.&lt;/b&gt;&lt;p&gt;The pixmap will be used to represent the widget in forms.&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Выберите файл pixmap.&lt;/b&gt;&lt;p&gt;Pixmap будет использоваться для отображения виджета в формах.&lt;/b&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Enter filename</source>
@@ -469,7 +471,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Change the headerfile&apos;s name for the selected custom widget.&lt;/b&gt;&lt;p&gt;The headerfile will be included by forms using the widget.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Изменить имя заголовочного файла для выбранного пользовательского виджета.&lt;/b&gt;&lt;p&gt;Заголовочный файл будет включён в формы, использующие виджет.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Choose headerfile</source>
@@ -477,7 +479,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>Look for the headerfile in a filedialog.</source>
-        <translation type="unfinished"></translation>
+        <translation>Искать заголовочный файл через диалог выбора файлов.</translation>
     </message>
     <message encoding="UTF-8">
         <source>Global</source>
@@ -493,7 +495,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Change how the include file will be included.&lt;/b&gt;&lt;p&gt;Global include-files will be included using &amp;lt;&amp;gt;-brackets, while local files will included using quotation marks.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Сменить способ включения файла.&lt;/b&gt;&lt;p&gt;Глобальные включаемые файлы включаются используя символы &amp;lt;&amp;gt;, тогда как локальные используют обыкновенные кавычки.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Change classname</source>
@@ -501,7 +503,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Enter the classname for the selected customwidget.&lt;/b&gt;&lt;p&gt;A class of that name has to be defined in the headerfile.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Введите имя класса для выбранного пользовательского виджета.&lt;/b&gt;&lt;p&gt;Класс с таким именем должен быть определён в заголовочном файле.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Heade&amp;rfile:</source>
@@ -553,7 +555,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>Choose the horizontal sizepolicy here</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите здесь правила изменения размера горизонтально</translation>
     </message>
     <message encoding="UTF-8">
         <source>Size hint width</source>
@@ -561,7 +563,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Set the sizehint for the selected widget.&lt;/b&gt;&lt;p&gt;The sizehint provides the recommended size for the widget. Enter a sizehint of -1/-1 if no size is recommended.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Подсказка размера для пользовательского виджета.&lt;/b&gt;&lt;p&gt;Обеспечивает рекомендуемый размер виджета. Введите -1/-1 для отключения этой функциональности.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Size hint height</source>
@@ -573,7 +575,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>Choose the verical sizepolicy for the widget here</source>
-        <translation type="unfinished"></translation>
+        <translation>Выберите здесь правила изменения размера вертикально</translation>
     </message>
     <message encoding="UTF-8">
         <source>Con&amp;tainer Widget</source>
@@ -586,7 +588,8 @@ so it is not possible to rename it to this name.</source>
     <message encoding="UTF-8">
         <source>&lt;p&gt;&lt;b&gt;Container Widget&lt;/b&gt;&lt;/p&gt;
 &lt;p&gt;If this customwidget should be able to contain other widgets (children), check this checkbox.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;&lt;b&gt;Контейнерный виджет&lt;/b&gt;&lt;/p&gt;
+&lt;p&gt;Если этот пользовательский виджет должен содержать другие виджеты (дочерние), установите этот флажок.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Si&amp;gnals</source>
@@ -594,7 +597,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>The list of all signals the selected widget can emit.</source>
-        <translation type="unfinished"></translation>
+        <translation>Список всех сигналов, которые может генерировать выбранный виджет.</translation>
     </message>
     <message encoding="UTF-8">
         <source>N&amp;ew Signal</source>
@@ -606,7 +609,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Add a new signal for the current custom widget.&lt;/b&gt;&lt;p&gt;An argument list should be provided in the signal&apos;s name, and the name has to be unique.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Добавить новый сигнал для текущего пользовательского виджета.&lt;/b&gt;&lt;p&gt;Список аргументов должен быть указан в имени сигнала, а имя должно быть уникальным.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Dele&amp;te Signal</source>
@@ -618,7 +621,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Delete the signal.&lt;/b&gt;&lt;p&gt;All connections using this signal will be deleted, too.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Удалить сигнал.&lt;/b&gt;&lt;p&gt;Все соединения, использующие этот сигнал, также будут удалены.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>S&amp;ignal:</source>
@@ -630,7 +633,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Change the name of the selected slot.&lt;/b&gt;&lt;p&gt;An argument list should be provided in the signal&apos;s name, and the name has to be unique.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Изменить имя выбранного слота.&lt;/b&gt;&lt;p&gt;В имени сигнала должен быть указан список аргументов, а имя должно быть уникальным.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>S&amp;lots</source>
@@ -646,7 +649,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>The list of all slots of the selected custom widget.</source>
-        <translation type="unfinished"></translation>
+        <translation>Список всех слотов выбранного пользовательского виджета.</translation>
     </message>
     <message encoding="UTF-8">
         <source>Sl&amp;ot:</source>
@@ -674,7 +677,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Change the access policy of the slot.&lt;/b&gt;&lt;p&gt;You can only connect to public slots of the widget.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Изменить политику доступа к слоту.&lt;/b&gt;&lt;p&gt;Вы можете подключаться только к общедоступным слотам виджета.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>N&amp;ew Slot</source>
@@ -686,7 +689,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Add a new slot to the current custom widget.&lt;/b&gt;&lt;p&gt;An argument list should be provided in the signal&apos;s name, and the name has to be unique.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Добавить новый слот в текущий пользовательский виджет.&lt;/b&gt;&lt;p&gt;Список аргументов должен быть указан в имени сигнала, а имя должно быть уникальным.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Dele&amp;te Slot</source>
@@ -698,7 +701,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Delete the slot.&lt;/b&gt;&lt;p&gt;All connections using this slot will be deleted, too.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Удалить слот.&lt;/b&gt;&lt;p&gt;Все соединения, использующие этот слот, также будут удалены.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Properties</source>
@@ -714,7 +717,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Add a new property to the current customwidget.&lt;/b&gt;&lt;p&gt;The properties have to be implemented in the class using the property system of Qt.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Добавление нового свойства в текущий пользовательский виджет.&lt;/b&gt;&lt;p&gt;Свойства должны быть реализованы в классе с использованием системы свойств Qt.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Dele&amp;te Property</source>
@@ -794,7 +797,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Select the type of the property.&lt;/b&gt;&lt;p&gt;The propertiy has to be implemented in the class using the property system of Qt.&lt;/p&gt;&lt;p&gt;You can use integer types to support enumeration properties in the property editor.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Выбор типа свойства.&lt;/b&gt;&lt;p&gt;Свойство должно быть реализовано в классе с использованием системы свойств Qt.&lt;/p&gt;&lt;p&gt;Вы можете использовать целочисленные типы для поддержки свойств перечисления в редакторе свойств.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Property</source>
@@ -806,7 +809,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;The list of properties of the current custom widget.&lt;/b&gt;&lt;p&gt;The properties of the custom widget can be changed in the property editor.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Список свойств текущего настраиваемого виджета.&lt;/b&gt;&lt;p&gt;Свойства настраиваемого виджета можно изменить в редакторе свойств.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Change property name</source>
@@ -814,7 +817,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Enter a name for the property.&lt;/b&gt;&lt;p&gt;The properties have to be implemented in the class using the property system of Qt.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Введите имя свойства.&lt;/b&gt;&lt;p&gt;Свойства должны быть реализованы в классе с использованием системы свойств Qt.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>P&amp;roperty Name:</source>
@@ -853,7 +856,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>Conn&amp;ection</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Соединение</translation>
     </message>
     <message encoding="UTF-8">
         <source>Connec&amp;t</source>
@@ -930,59 +933,60 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message>
         <source>Add/Remove slots of &apos;%1&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавить/удалить слоты «%1»</translation>
     </message>
     <message>
         <source>Remove slot</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить слот</translation>
     </message>
     <message>
         <source>Remove slots</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить слоты</translation>
     </message>
     <message>
         <source>Add slot</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавить слот</translation>
     </message>
     <message>
         <source>Add slots</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавить слоты</translation>
     </message>
     <message>
         <source>Edit Slots</source>
-        <translation type="unfinished"></translation>
+        <translation>Изменить слоты</translation>
     </message>
     <message>
         <source>Some syntatically wrong slots defined.
 Remove these slots?</source>
-        <translation type="unfinished"></translation>
+        <translation>Определены некоторые синтаксически неверные слоты.
+Удалить эти слоты?</translation>
     </message>
     <message>
         <source>&amp;Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Да</translation>
     </message>
     <message>
         <source>&amp;No</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Нет</translation>
     </message>
 </context>
 <context encoding="UTF-8">
     <name>EditSlotsBase</name>
     <message encoding="UTF-8">
         <source>Edit Slots</source>
-        <translation type="unfinished"></translation>
+        <translation>Изменить слоты</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Edit Slots&lt;/b&gt;&lt;p&gt;Add, change and remove slots of the current form.&lt;/p&gt;&lt;p&gt;Press the &lt;b&gt;Add Slot&lt;/b&gt;-button to create a new slot, enter a slot name and choose an access mode.&lt;/p&gt;&lt;p&gt;Select an entry from the list and press the &lt;b&gt;Delete Slot&lt;/b&gt;-button to remove a slot. All connections using this slot will be removed, too.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Изменение слотов&lt;/b&gt;&lt;p&gt;Добавление, изменение и удаление слотов текущей формы.&lt;/p&gt;&lt;p&gt;Нажмите кнопку &lt;b&gt;Добавить слот&lt;/b&gt;, чтобы создать новый слот, введите название слота и выберите режим доступа.&lt;/p&gt;&lt;p&gt;Выберите запись из списка и нажмите кнопку &lt;b&gt;Удалить слот&lt;/b&gt;, чтобы удалить слот. Все соединения, использующие этот слот, также будут удалены.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Slot</source>
-        <translation type="unfinished"></translation>
+        <translation>Слот</translation>
     </message>
     <message encoding="UTF-8">
         <source>Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Тип</translation>
     </message>
     <message encoding="UTF-8">
         <source>Specifier</source>
@@ -998,11 +1002,11 @@ Remove these slots?</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;This form&apos;s slots.&lt;/b&gt;&lt;p&gt;Select the slot you want to change or delete.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Слоты этой формы.&lt;/b&gt;&lt;p&gt;Выберите слот, который хотите изменить или удалить.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;New Slot</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Новый слот</translation>
     </message>
     <message encoding="UTF-8">
         <source>Add new slot</source>
