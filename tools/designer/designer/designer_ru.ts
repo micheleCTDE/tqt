@@ -1301,11 +1301,11 @@ filename &apos;%1&apos;. Please choose a new filename.</source>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Form Settings&lt;/b&gt;&lt;p&gt;Change settings for the form. Settings like &lt;b&gt;Comment&lt;/b&gt; and &lt;b&gt;Author&lt;/b&gt; are for personal use and not required.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Настройки формы&lt;/b&gt;&lt;p&gt;Изменить настройки формы. Настройки, такие как &lt;b&gt;Комментарий&lt;/b&gt; и &lt;b&gt;Автор&lt;/b&gt;, предназначены для личного использования и не являются обязательными.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Pixmaps</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Значки</translation>
     </message>
     <message encoding="UTF-8">
         <source>Save In&amp;line</source>
@@ -1313,7 +1313,7 @@ filename &apos;%1&apos;. Please choose a new filename.</source>
     </message>
     <message encoding="UTF-8">
         <source>Save pixmaps into the .ui files</source>
-        <translation type="unfinished"></translation>
+        <translation>Сохранить значки в файлах .ui</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Save Inline&lt;/b&gt;&lt;p&gt;Saves the pixmaps you choose as binary data into the .ui files. Pixmaps are not shared between forms. We recommend using Project Imagefiles instead.</source>
