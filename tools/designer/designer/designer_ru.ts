@@ -515,7 +515,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>Pixmap:</source>
-        <translation>Значок:</translation>
+        <translation>Пиксельное изображение:</translation>
     </message>
     <message encoding="UTF-8">
         <source>Si&amp;ze Hint:</source>
@@ -777,7 +777,7 @@ so it is not possible to rename it to this name.</source>
     </message>
     <message encoding="UTF-8">
         <source>Pixmap</source>
-        <translation>Pixmap</translation>
+        <translation>Пиксельное изображение</translation>
     </message>
     <message encoding="UTF-8">
         <source>Palette</source>
@@ -1305,7 +1305,7 @@ filename &apos;%1&apos;. Please choose a new filename.</source>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Pixmaps</source>
-        <translation>&amp;Значки</translation>
+        <translation>Пиксельные и&amp;зображения</translation>
     </message>
     <message encoding="UTF-8">
         <source>Save In&amp;line</source>
@@ -1313,11 +1313,11 @@ filename &apos;%1&apos;. Please choose a new filename.</source>
     </message>
     <message encoding="UTF-8">
         <source>Save pixmaps into the .ui files</source>
-        <translation>Сохранить значки в файлах .ui</translation>
+        <translation>Сохранить изображения в файлах .ui</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Save Inline&lt;/b&gt;&lt;p&gt;Saves the pixmaps you choose as binary data into the .ui files. Pixmaps are not shared between forms. We recommend using Project Imagefiles instead.</source>
-        <translation>&lt;b&gt;Сохранять в интерфейсе&lt;/b&gt;&lt;p&gt;Сохраняет выбранные пиктограммы как двоичные данные в файлы .ui. Пиктограммы не являются общими для разных форм. Вместо этого мы рекомендуем использовать файлы изображений проекта.</translation>
+        <translation>&lt;b&gt;Сохранять в интерфейсе&lt;/b&gt;&lt;p&gt;Сохраняет выбранные пиксельные изображения как двоичные данные в файлы .ui. Пиксельные изображения не являются общими для разных форм. Вместо этого мы рекомендуем использовать файлы изображений проекта.</translation>
     </message>
     <message encoding="UTF-8">
         <source>Project &amp;Imagefile</source>
