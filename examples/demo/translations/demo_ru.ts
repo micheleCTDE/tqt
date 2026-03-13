@@ -1065,7 +1065,7 @@ contact Trolltech if you want to upgrade to the Enterprise Edition.</source>
     </message>
     <message encoding="UTF-8">
         <source>Pixmap item</source>
-        <translation>Элемент Pixmap</translation>
+        <translation>Элемент пиксельного изображения</translation>
     </message>
     <message encoding="UTF-8">
         <source>Nothing</source>
