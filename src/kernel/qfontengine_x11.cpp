@@ -2428,7 +2428,7 @@ bool TQOpenType::shape(TQShaperItem *item, const unsigned int *properties)
     return true;
 }
 
-bool TQOpenType::positionAndAdd(TQShaperItem *item, bool doLogClusters)
+bool TQOpenType::positionAndAdd(TQShaperItem *item, int availableGlyphs, bool doLogClusters)
 {
     if (gpos) {
 #ifdef TQ_WS_X11
@@ -2444,7 +2444,7 @@ bool TQOpenType::positionAndAdd(TQShaperItem *item, bool doLogClusters)
     }
 
     // make sure we have enough space to write everything back
-    if (item->num_glyphs < (int)otl_buffer->in_length) {
+    if (availableGlyphs < (int)otl_buffer->in_length) {
         item->num_glyphs = otl_buffer->in_length;
         return false;
     }
