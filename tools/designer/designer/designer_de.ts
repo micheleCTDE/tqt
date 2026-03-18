@@ -3255,7 +3255,7 @@ load these files?</source>
     </message>
     <message>
         <source>What&apos;s This?</source>
-        <translation type="unfinished"></translation>
+        <translation>Direkthilfe</translation>
     </message>
     <message>
         <source>&quot;What&apos;s This?&quot; context sensitive help</source>
