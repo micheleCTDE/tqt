@@ -434,7 +434,7 @@ public:
     void selectScript(unsigned int script, const Features *features = 0);
 
     bool shape(TQShaperItem *item, const unsigned int *properties = 0);
-    bool positionAndAdd(TQShaperItem *item, bool doLogClusters = true);
+    bool positionAndAdd(TQShaperItem *item, int availableGlyphs, bool doLogClusters = true);
 
     OTL_GlyphItem glyphs() const { return otl_buffer->in_string; }
     int len() const { return otl_buffer->in_length; }
