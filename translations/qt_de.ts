@@ -60,7 +60,7 @@
     </message>
     <message>
         <source>SysReq</source>
-        <translation>SysReq</translation>
+        <translation>S-Abf</translation>
     </message>
     <message>
         <source>Home</source>
