@@ -1,4 +1,6 @@
-<!DOCTYPE TS><TS>
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS>
 <context>
     <name>AboutDialog</name>
     <message>
@@ -943,7 +945,7 @@ All files (*)</source>
     </message>
     <message>
         <source>What&apos;s This?</source>
-        <translation type="unfinished"></translation>
+        <translation>Direkthilfe</translation>
     </message>
     <message>
         <source>Cannot read from phrase book &apos;%1&apos;.</source>
