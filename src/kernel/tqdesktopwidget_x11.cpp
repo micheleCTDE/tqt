@@ -94,7 +94,7 @@ public:
 };
 
 TQDesktopWidgetPrivate::TQDesktopWidgetPrivate()
-    : use_xinerama(false), defaultScreen(0), screenCount(1),
+    : use_xinerama(false), defaultScreen(0), screenCount(0),
       screens( 0 ), rects( 0 ), workareas( 0 )
 {
 }
