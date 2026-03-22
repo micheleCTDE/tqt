@@ -82,6 +82,7 @@ public:
 signals:
     void resized( int );
     void workAreaResized( int );
+    void screenCountChanged( int );
 
 protected:
     void resizeEvent( TQResizeEvent *e );
