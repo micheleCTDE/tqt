@@ -359,8 +359,12 @@ int TQDesktopWidget::screenNumber( TQWidget *widget ) const
 
 int TQDesktopWidget::screenNumber( const TQPoint &point ) const
 {
+    // check the default screen first
+    if ( d->rects[d->defaultScreen].contains( point ) )
+        return d->defaultScreen;
+
     for ( int i = 0; i < d->screenCount; ++i ) {
-        if ( d->rects[i].contains( point ) )
+        if ( i != d->defaultScreen && d->rects[i].contains( point ) )
             return i;
     }
     return -1;
