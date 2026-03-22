@@ -43,17 +43,17 @@
 #include <cstdlib>
 
 // defined in qwidget_x11.cpp
-extern int qt_x11_create_desktop_on_screen;
+extern int tqt_x11_create_desktop_on_screen;
 
 // defined in qapplication_x11.cpp
-extern Atom qt_net_workarea;
-extern bool qt_net_supports(Atom atom);
+extern Atom tqt_net_workarea;
+extern bool tqt_net_supports(Atom atom);
 
 // function to update the workarea of the screen
-static bool qt_desktopwidget_workarea_dirty = true;
-void qt_desktopwidget_update_workarea()
+static bool tqt_desktopwidget_workarea_dirty = true;
+void tqt_desktopwidget_update_workarea()
 {
-    qt_desktopwidget_workarea_dirty = true;
+    tqt_desktopwidget_workarea_dirty = true;
 }
 
 
@@ -199,7 +199,7 @@ void TQDesktopWidgetPrivate::init()
 }
 
 // the TQDesktopWidget itself will be created on the default screen
-// as qt_x11_create_desktop_on_screen defaults to -1
+// as tqt_x11_create_desktop_on_screen defaults to -1
 TQDesktopWidget::TQDesktopWidget()
     : TQWidget( 0, "desktop", WType_Desktop )
 {
@@ -251,9 +251,9 @@ TQWidget *TQDesktopWidget::screen( int screen )
     if ( ! d->screens[screen] ||            // not created yet
          ! d->screens[screen]->isDesktop()  // reparented away
        ) {
-        qt_x11_create_desktop_on_screen = screen;
+        tqt_x11_create_desktop_on_screen = screen;
         d->screens[screen] = new TQSingleDesktopWidget;
-        qt_x11_create_desktop_on_screen = -1;
+        tqt_x11_create_desktop_on_screen = -1;
     }
 
     return d->screens[screen];
@@ -261,11 +261,11 @@ TQWidget *TQDesktopWidget::screen( int screen )
 
 const TQRect& TQDesktopWidget::availableGeometry( int screen ) const
 {
-    if ( qt_desktopwidget_workarea_dirty ) {
+    if ( tqt_desktopwidget_workarea_dirty ) {
         // the workareas are dirty, invalidate them
         for ( int i = 0; i < d->screenCount; ++i )
             d->workareas[i] = TQRect();
-        qt_desktopwidget_workarea_dirty = false;
+        tqt_desktopwidget_workarea_dirty = false;
     }
 
     if ( screen < 0 || screen >= d->screenCount )
@@ -274,7 +274,7 @@ const TQRect& TQDesktopWidget::availableGeometry( int screen ) const
     if ( d->workareas[screen].isValid() )
         return d->workareas[screen];
 
-    if ( ! isVirtualDesktop() && qt_net_supports( qt_net_workarea ) ) {
+    if ( ! isVirtualDesktop() && tqt_net_supports( tqt_net_workarea ) ) {
         Atom ret;
         int format, e;
         unsigned char *data = 0;
@@ -282,7 +282,7 @@ const TQRect& TQDesktopWidget::availableGeometry( int screen ) const
 
         e = XGetWindowProperty( TQPaintDevice::x11AppDisplay(),
                                 TQPaintDevice::x11AppRootWindow( screen ),
-                                qt_net_workarea, 0, 4, False, XA_CARDINAL,
+                                tqt_net_workarea, 0, 4, False, XA_CARDINAL,
                                 &ret, &format, &nitems, &after, &data );
 
         if ( e == Success && ret == XA_CARDINAL &&
@@ -353,6 +353,6 @@ int TQDesktopWidget::screenNumber( const TQPoint &point ) const
 void TQDesktopWidget::resizeEvent( TQResizeEvent *event )
 {
     d->init();
-    qt_desktopwidget_workarea_dirty = true;
+    tqt_desktopwidget_workarea_dirty = true;
     TQWidget::resizeEvent( event );
 }
