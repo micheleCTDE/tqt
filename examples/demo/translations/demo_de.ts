@@ -454,7 +454,7 @@
     </message>
     <message>
         <source>Home</source>
-        <translation>Nach Hause</translation>
+        <translation type="unfinished">Nach Hause</translation>
     </message>
 </context>
 <context>
