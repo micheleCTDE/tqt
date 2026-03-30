@@ -194,9 +194,6 @@ void TQDesktopWidgetPrivate::init()
     screenCount = j;
 
 #ifndef TQT_NO_XINERAMA
-    if (use_xinerama && screenCount == 1)
-        use_xinerama = false;
-
     if (xinerama_screeninfo)
         XFree(xinerama_screeninfo);
 #endif // TQT_NO_XINERAMA
@@ -227,7 +224,7 @@ TQDesktopWidget::~TQDesktopWidget()
 
 bool TQDesktopWidget::isVirtualDesktop() const
 {
-    return d->use_xinerama;
+    return d->use_xinerama && d->screenCount != 1;
 }
 
 int TQDesktopWidget::primaryScreen() const
