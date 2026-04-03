@@ -481,7 +481,7 @@ long TQScrollInProgress::serial=0;
 static TQPtrList<TQScrollInProgress> *sip_list = 0;
 
 
-// stuff in qt_xdnd.cpp
+// stuff in tqdnd_x11.cpp
 // setup
 extern void qt_xdnd_setup();
 // x event handling

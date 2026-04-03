@@ -137,7 +137,7 @@ kernel {
 		          $$KERNEL_CPP/tqclipboard_x11.cpp \
 			  $$KERNEL_CPP/tqcolor_x11.cpp \
 			  $$KERNEL_CPP/tqcursor_x11.cpp \
-			  $$KERNEL_CPP/qdnd_x11.cpp \
+			  $$KERNEL_CPP/tqdnd_x11.cpp \
 			  $$KERNEL_CPP/tqdesktopwidget_x11.cpp \
 			  $$KERNEL_CPP/tqfont_x11.cpp \
 			  $$KERNEL_CPP/tqinputcontext.cpp \

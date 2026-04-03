@@ -562,7 +562,7 @@ bool qt_xclb_wait_for_event( Display *dpy, Window win, int type, XEvent *event,
 static inline int maxSelectionIncr( Display *dpy )
 { return XMaxRequestSize(dpy) > 65536 ? 65536*4 : XMaxRequestSize(dpy)*4 - 100; }
 
-// uglyhack: externed into qt_xdnd.cpp. qt is really not designed for
+// uglyhack: externed into tqdnd_x11.cpp. qt is really not designed for
 // single-platform, multi-purpose blocks of code...
 bool qt_xclb_read_property( Display *dpy, Window win, Atom property,
 			   bool deleteProperty,
@@ -690,7 +690,7 @@ bool qt_xclb_read_property( Display *dpy, Window win, Atom property,
 }
 
 
-// this is externed into qt_xdnd.cpp too.
+// this is externed into tqdnd_x11.cpp too.
 TQByteArray qt_xclb_read_incremental_property( Display *dpy, Window win,
 					      Atom property, int nbytes,
 					      bool nullterm )
