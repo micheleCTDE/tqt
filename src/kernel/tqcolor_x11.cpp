@@ -278,7 +278,7 @@ void TQColor::initialize()
 	if ( spec == (int)TQApplication::ManyColor ) {
 	    screendata[scr]->color_reduce = true;
 
-	    switch ( qt_ncols_option ) {
+	    switch ( tqt_ncols_option ) {
 	    case 216:
 		// 6:6:6
 		screendata[scr]->col_div_r = screendata[scr]->col_div_g =
@@ -286,21 +286,21 @@ void TQColor::initialize()
 		break;
 	    default: {
 		// 2:3:1 proportions, solved numerically
-		if ( qt_ncols_option > 255 ) qt_ncols_option = 255;
-		if ( qt_ncols_option < 1 ) qt_ncols_option = 1;
+		if ( tqt_ncols_option > 255 ) tqt_ncols_option = 255;
+		if ( tqt_ncols_option < 1 ) tqt_ncols_option = 1;
 		int nr = 2;
 		int ng = 2;
 		int nb = 2;
 		for (;;) {
-		    if ( nb*2 < nr && (nb+1)*nr*ng < qt_ncols_option )
+		    if ( nb*2 < nr && (nb+1)*nr*ng < tqt_ncols_option )
 			nb++;
-		    else if ( nr*3 < ng*2 && nb*(nr+1)*ng < qt_ncols_option )
+		    else if ( nr*3 < ng*2 && nb*(nr+1)*ng < tqt_ncols_option )
 			nr++;
-		    else if ( nb*nr*(ng+1) < qt_ncols_option )
+		    else if ( nb*nr*(ng+1) < tqt_ncols_option )
 			ng++;
 		    else break;
 		}
-		qt_ncols_option = nr*ng*nb;
+		tqt_ncols_option = nr*ng*nb;
 		screendata[scr]->col_div_r = (255/(nr-1));
 		screendata[scr]->col_div_g = (255/(ng-1));
 		screendata[scr]->col_div_b = (255/(nb-1));

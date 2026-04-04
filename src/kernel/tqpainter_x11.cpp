@@ -61,7 +61,7 @@
 static TQRegion* paintEventClipRegion = 0;
 static TQPaintDevice* paintEventDevice = 0;
 
-void qt_set_paintevent_clipping( TQPaintDevice* dev, const TQRegion& region)
+void tqt_set_paintevent_clipping( TQPaintDevice* dev, const TQRegion& region)
 {
     if ( !paintEventClipRegion )
         paintEventClipRegion = new TQRegion( region );
@@ -70,7 +70,7 @@ void qt_set_paintevent_clipping( TQPaintDevice* dev, const TQRegion& region)
     paintEventDevice = dev;
 }
 
-void qt_clear_paintevent_clipping()
+void tqt_clear_paintevent_clipping()
 {
     delete paintEventClipRegion;
     paintEventClipRegion = 0;

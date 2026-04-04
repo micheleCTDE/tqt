@@ -58,7 +58,7 @@
 #endif // QT_H 
 
 #if defined (TQ_WS_X11)
-extern int qt_widget_tlw_gravity;
+extern int tqt_widget_tlw_gravity;
 #endif
 
 #endif

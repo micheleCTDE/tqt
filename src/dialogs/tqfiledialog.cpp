@@ -2670,7 +2670,7 @@ void TQFileDialog::init()
 
     d->previewContents = new TQToolButton( this, "preview info view" );
 #if defined(TQ_WS_WIN) && !defined(Q_OS_TEMP)
-    if ( (qt_winver & WV_NT_based) > TQt::WV_NT )
+    if ( (tqt_winver & WV_NT_based) > TQt::WV_NT )
 #else
     if ( !qstrcmp(style().className(), "TQWindowsStyle") )
 #endif

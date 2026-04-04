@@ -317,26 +317,26 @@ static int _DndIndexToTargets(Display * display,
 			      int index,
 			      Atom ** targets);
 
-extern void qt_x11_intern_atom( const char *, Atom * );
+extern void tqt_x11_intern_atom( const char *, Atom * );
 
 /////////////////////////////////////////////////////////////////
 
-void qt_x11_motifdnd_init()
+void tqt_x11_motifdnd_init()
 {
     /* Init atoms used in the com */
 
-    qt_x11_intern_atom( "_MOTIF_DRAG_AND_DROP_MESSAGE", &atom_message_type );
-    qt_x11_intern_atom( "_MOTIF_DRAG_INITIATOR_INFO", &atom_src_property_type );
-    qt_x11_intern_atom( "_MOTIF_DRAG_RECEIVER_INFO", &atom_receiver_info );
-    qt_x11_intern_atom( "_MOTIF_DRAG_WINDOW", &atom_motif_window );
-    qt_x11_intern_atom( "_MOTIF_DRAG_TARGETS", &atom_target_list );
+    tqt_x11_intern_atom( "_MOTIF_DRAG_AND_DROP_MESSAGE", &atom_message_type );
+    tqt_x11_intern_atom( "_MOTIF_DRAG_INITIATOR_INFO", &atom_src_property_type );
+    tqt_x11_intern_atom( "_MOTIF_DRAG_RECEIVER_INFO", &atom_receiver_info );
+    tqt_x11_intern_atom( "_MOTIF_DRAG_WINDOW", &atom_motif_window );
+    tqt_x11_intern_atom( "_MOTIF_DRAG_TARGETS", &atom_target_list );
 
-    qt_x11_intern_atom( "XmTRANSFER_SUCCESS", &Dnd_transfer_success );
-    qt_x11_intern_atom( "XmTRANSFER_FAILURE", &Dnd_transfer_failure );
+    tqt_x11_intern_atom( "XmTRANSFER_SUCCESS", &Dnd_transfer_success );
+    tqt_x11_intern_atom( "XmTRANSFER_FAILURE", &Dnd_transfer_failure );
 
     char my_dnd_selection_name[30];  // 11-digit number should be enough
     sprintf(my_dnd_selection_name, "_MY_DND_SELECTION_%d", (int)getpid());
-    qt_x11_intern_atom( my_dnd_selection_name, &Dnd_selection );
+    tqt_x11_intern_atom( my_dnd_selection_name, &Dnd_selection );
 }
 
 static unsigned char DndByteOrder ()
@@ -804,7 +804,7 @@ void qt_motifdnd_enable( TQWidget *widget, bool )
 }
 
 
-void qt_motifdnd_handle_msg( TQWidget * /* w */ , const XEvent * xe, bool /* passive */ )
+void tqt_motifdnd_handle_msg( TQWidget * /* w */ , const XEvent * xe, bool /* passive */ )
 {
 
     XEvent event = *xe;
