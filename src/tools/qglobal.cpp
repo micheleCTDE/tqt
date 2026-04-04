@@ -231,7 +231,7 @@ int qMacVersion()
     }
     return macver;
 }
-TQt::MacintoshVersion qt_macver = (TQt::MacintoshVersion)qMacVersion();
+TQt::MacintoshVersion tqt_macver = (TQt::MacintoshVersion)qMacVersion();
 
 // HFS+ filesystems use decomposing unicode for certain layers in unicode
 // In general these don't look great as a user visible string.
@@ -254,7 +254,7 @@ TQString qt_mac_precomposeFileName(const TQString &str)
 #elif defined(Q_OS_WIN32) || defined(Q_OS_CYGWIN) || defined(Q_OS_TEMP)
 bool qt_winunicode;
 # ifdef Q_OS_TEMP
-  DWORD qt_cever = 0;
+  DWORD tqt_cever = 0;
 # endif // Q_OS_TEMP
 
 #include "qt_windows.h"
@@ -286,8 +286,8 @@ int qWinVersion()
 	OSVERSIONINFOW osver;
 	osver.dwOSVersionInfoSize = sizeof(osver);
 	GetVersionEx( &osver );
-	qt_cever = osver.dwMajorVersion * 100;
-	qt_cever += osver.dwMinorVersion * 10;
+	tqt_cever = osver.dwMajorVersion * 100;
+	tqt_cever += osver.dwMinorVersion * 10;
 #endif
 	switch ( osver.dwPlatformId ) {
 	case VER_PLATFORM_WIN32s:
@@ -304,7 +304,7 @@ int qWinVersion()
 	    break;
 	case VER_PLATFORM_WIN32_CE:
 #ifdef Q_OS_TEMP
-	    if ( qt_cever >= 400 )
+	    if ( tqt_cever >= 400 )
 		winver = TQt::WV_CENET;
 	    else
 #endif
@@ -338,7 +338,7 @@ int qWinVersion()
     return winver;
 }
 
-TQt::WindowsVersion qt_winver = (TQt::WindowsVersion)qWinVersion();
+TQt::WindowsVersion tqt_winver = (TQt::WindowsVersion)qWinVersion();
 #endif
 
 

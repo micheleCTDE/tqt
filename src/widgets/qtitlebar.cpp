@@ -216,7 +216,7 @@ void TQTitleBar::readColors()
 	pal.setColor( TQPalette::Inactive, TQColorGroup::Highlight, qt_colorref2qrgb(GetSysColor(COLOR_INACTIVECAPTION)) );
 	pal.setColor( TQPalette::Active, TQColorGroup::HighlightedText, qt_colorref2qrgb(GetSysColor(COLOR_CAPTIONTEXT)) );
 	pal.setColor( TQPalette::Inactive, TQColorGroup::HighlightedText, qt_colorref2qrgb(GetSysColor(COLOR_INACTIVECAPTIONTEXT)) );
-	if ( qt_winver != TQt::WV_95 && qt_winver != WV_NT ) {
+	if ( tqt_winver != TQt::WV_95 && tqt_winver != WV_NT ) {
 	    colorsInitialized = true;
 	    BOOL gradient;
 	    QT_WA( {

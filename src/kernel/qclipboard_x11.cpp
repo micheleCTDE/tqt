@@ -88,12 +88,12 @@ typedef int (*QX11EventFilter) (XEvent*);
 extern QX11EventFilter tqt_set_x11_event_filter (QX11EventFilter filter);
 
 extern Time tqt_x_time;			// def. in qapplication_x11.cpp
-extern Time qt_x_incr;			// def. in qapplication_x11.cpp
-extern Atom qt_xa_clipboard;
-extern Atom qt_selection_property;
+extern Time tqt_x_incr;			// def. in qapplication_x11.cpp
+extern Atom tqt_xa_clipboard;
+extern Atom tqt_selection_property;
 extern Atom tqt_clipboard_sentinel;
-extern Atom qt_selection_sentinel;
-extern Atom qt_utf8_string;
+extern Atom tqt_selection_sentinel;
+extern Atom tqt_utf8_string;
 
 // from qdnd_x11.cpp
 extern Atom* qt_xdnd_str_to_atom( const char *mimeType );
@@ -460,9 +460,9 @@ static int qt_xclb_event_filter(XEvent *event)
 static Bool checkForClipboardEvents(Display *, XEvent *e, XPointer)
 {
     return ((e->type == SelectionRequest && (e->xselectionrequest.selection == XA_PRIMARY
-                                             || e->xselectionrequest.selection == qt_xa_clipboard))
+                                             || e->xselectionrequest.selection == tqt_xa_clipboard))
             || (e->type == SelectionClear && (e->xselectionclear.selection == XA_PRIMARY
-                                              || e->xselectionclear.selection == qt_xa_clipboard)));
+                                              || e->xselectionclear.selection == tqt_xa_clipboard)));
 }
 
 static bool selection_request_pending = false;
@@ -784,7 +784,7 @@ static Atom send_targets_selection(TQClipboardData *d, Window window, Atom prope
     if (d->source()->provides("image/pbm"))
 	atarget[n++] = XA_BITMAP;
     if (d->source()->provides("text/plain")) {
-	atarget[n++] = qt_utf8_string;
+	atarget[n++] = tqt_utf8_string;
 	atarget[n++] = xa_text;
 	atarget[n++] = xa_compound_text;
 	atarget[n++] = XA_STRING;
@@ -855,10 +855,10 @@ static Atom send_string_selection(TQClipboardData *d, Atom target, Window window
 	// see section 2.6.2
 	fmt = "text/plain;charset=ISO-8859-1";
 	xtarget = XA_STRING;
-    } else if (target == qt_utf8_string) {
+    } else if (target == tqt_utf8_string) {
 	// proposed UTF8_STRING conversion type
 	fmt = "text/plain;charset=UTF-8";
-	xtarget = qt_utf8_string;
+	xtarget = tqt_utf8_string;
     }
 
     if (xtarget == None) // should not happen
@@ -927,10 +927,10 @@ static Atom send_selection(TQClipboardData *d, Atom target, Window window, Atom 
     if (data.size() > increment && allow_incr) {
 	long bytes = data.size();
 	XChangeProperty(TQPaintDevice::x11AppDisplay(), window, property,
-			qt_x_incr, 32, PropModeReplace, (uchar *) &bytes, 1);
+			tqt_x_incr, 32, PropModeReplace, (uchar *) &bytes, 1);
 
 	(void)new TQClipboardINCRTransaction(window, property, target, format, data, increment);
-	return qt_x_incr;
+	return tqt_x_incr;
     }
 
     // make sure we can perform the XChangeProperty in a single request
@@ -1040,7 +1040,7 @@ bool TQClipboard::event( TQEvent *e )
 		if ( ! pending_timer_id )
 		    pending_timer_id = TQApplication::clipboard()->startTimer( 0 );
 	    }
-	} else if (xevent->xselectionclear.selection == qt_xa_clipboard) {
+	} else if (xevent->xselectionclear.selection == tqt_xa_clipboard) {
 	    TQClipboardData *d = clipboardData();
 
 	    // ignore the event if it was generated before we gained selection ownership
@@ -1048,7 +1048,7 @@ bool TQClipboard::event( TQEvent *e )
 		break;
 
 	    TQDEBUG("TQClipboard: new clipboard owner 0x%lx at time %lx (%lx)",
-		  XGetSelectionOwner(dpy, qt_xa_clipboard),
+		  XGetSelectionOwner(dpy, tqt_xa_clipboard),
 		  xevent->xselectionclear.time, d->timestamp);
 
 	    if ( ! waiting_for_data ) {
@@ -1106,7 +1106,7 @@ bool TQClipboard::event( TQEvent *e )
 
 	    if ( req->selection == XA_PRIMARY ) {
 		d = selectionData();
-	    } else if ( req->selection == qt_xa_clipboard ) {
+	    } else if ( req->selection == tqt_xa_clipboard ) {
 		d = clipboardData();
 	    } else {
 #ifdef QT_CHECK_RANGE
@@ -1198,7 +1198,7 @@ bool TQClipboard::event( TQEvent *e )
 		} else if (target == XA_STRING
 			   || target == xa_text
 			   || target == xa_compound_text
-			   || target == qt_utf8_string) {
+			   || target == tqt_utf8_string) {
 		    ret = send_string_selection(d, target, req->requestor, property);
 		} else if (target == XA_PIXMAP
 			   || target == XA_BITMAP) {
@@ -1257,7 +1257,7 @@ TQClipboardWatcher::TQClipboardWatcher( TQClipboard::Mode mode )
 	break;
 
     case TQClipboard::Clipboard:
-	atom = qt_xa_clipboard;
+	atom = tqt_xa_clipboard;
 	break;
 
 #ifdef QT_CHECK_RANGE
@@ -1318,7 +1318,7 @@ const char* TQClipboardWatcher::format( int n ) const
 	    memset( target, 0, (size+4) * sizeof(Atom) );
 
 	    for ( i = 0; i < size; ++i ) {
-		if ( unsorted_target[i] == qt_utf8_string )
+		if ( unsorted_target[i] == tqt_utf8_string )
 		    target[0] = unsorted_target[i];
 		else if ( unsorted_target[i] == xa_compound_text )
 		    target[1] = unsorted_target[i];
@@ -1339,7 +1339,7 @@ const char* TQClipboardWatcher::format( int n ) const
 		    formatList.append("image/ppm");
 		else if ( target[i] == XA_STRING )
 		    formatList.append( "text/plain;charset=ISO-8859-1" );
-		else if ( target[i] == qt_utf8_string )
+		else if ( target[i] == tqt_utf8_string )
 		    formatList.append( "text/plain;charset=UTF-8" );
 		else if ( target[i] == xa_text ||
 			  target[i] == xa_compound_text )
@@ -1430,8 +1430,8 @@ TQByteArray TQClipboardWatcher::getDataInFormat(Atom fmtatom) const
 
     XSelectInput(dpy, win, NoEventMask); // don't listen for any events
 
-    XDeleteProperty(dpy, win, qt_selection_property);
-    XConvertSelection(dpy, atom, fmtatom, qt_selection_property, win, tqt_x_time);
+    XDeleteProperty(dpy, win, tqt_selection_property);
+    XConvertSelection(dpy, atom, fmtatom, tqt_selection_property, win, tqt_x_time);
     XSync(dpy, false);
 
     VTQDEBUG("TQClipboardWatcher::getDataInFormat: waiting for SelectionNotify event");
@@ -1448,12 +1448,12 @@ TQByteArray TQClipboardWatcher::getDataInFormat(Atom fmtatom) const
     Atom   type;
     XSelectInput(dpy, win, PropertyChangeMask);
 
-    if ( qt_xclb_read_property(dpy,win,qt_selection_property,true,
+    if ( qt_xclb_read_property(dpy,win,tqt_selection_property,true,
 			       &buf,0,&type,0,false) ) {
-	if ( type == qt_x_incr ) {
+	if ( type == tqt_x_incr ) {
 	    int nbytes = buf.size() >= 4 ? *((int*)buf.data()) : 0;
 	    buf = qt_xclb_read_incremental_property( dpy, win,
-						     qt_selection_property,
+						     tqt_selection_property,
 						     nbytes, false );
 	}
     }
@@ -1513,12 +1513,12 @@ void TQClipboard::setData( TQMimeSource* src, Mode mode )
     switch ( mode ) {
     case Selection:
 	atom = XA_PRIMARY;
-	sentinel_atom = qt_selection_sentinel;
+	sentinel_atom = tqt_selection_sentinel;
 	d = selectionData();
 	break;
 
     case Clipboard:
-	atom = qt_xa_clipboard;
+	atom = tqt_xa_clipboard;
 	sentinel_atom = tqt_clipboard_sentinel;
 	d = clipboardData();
 	break;
@@ -1581,7 +1581,7 @@ void TQClipboard::setData( TQMimeSource* src, Mode mode )
   TQClipBoard dataChanged() signal should be emitted.
 */
 
-bool qt_check_selection_sentinel()
+bool tqt_check_selection_sentinel()
 {
     bool doIt = true;
     if ( owner ) {
@@ -1604,7 +1604,7 @@ bool qt_check_selection_sentinel()
 
 	if (XGetWindowProperty(TQPaintDevice::x11AppDisplay(),
 			       TQApplication::desktop()->screen(0)->winId(),
-			       qt_selection_sentinel, 0, 2, False, XA_WINDOW,
+			       tqt_selection_sentinel, 0, 2, False, XA_WINDOW,
 			       &actualType, &actualFormat, &nitems,
 			       &bytesLeft, (unsigned char**)&owners) == Success) {
 	    if ( actualType == XA_WINDOW && actualFormat == 32 && nitems == 2 ) {
@@ -1632,7 +1632,7 @@ bool qt_check_selection_sentinel()
 }
 
 
-bool qt_check_clipboard_sentinel()
+bool tqt_check_clipboard_sentinel()
 {
     bool doIt = true;
     if (owner) {

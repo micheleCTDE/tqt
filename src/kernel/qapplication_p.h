@@ -75,17 +75,17 @@ extern TQClipboard *tqt_clipboard;
 #endif
 
 #if defined (Q_OS_WIN32) || defined (Q_OS_CYGWIN)
-extern TQt::WindowsVersion qt_winver;
+extern TQt::WindowsVersion tqt_winver;
 const int QT_TABLET_NPACKETQSIZE = 128;
 # ifdef Q_OS_TEMP
-  extern DWORD qt_cever;
+  extern DWORD tqt_cever;
 # endif
 #elif defined (Q_OS_MAC)
-extern TQt::MacintoshVersion qt_macver;
+extern TQt::MacintoshVersion tqt_macver;
 #endif
 
 #if defined (TQ_WS_X11)
-extern int qt_ncols_option;
+extern int tqt_ncols_option;
 #endif
 
 

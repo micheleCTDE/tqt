@@ -56,14 +56,14 @@
 // NOT REVISED
 
 // defined in qapplication_x11.cpp
-extern Window qt_x11_wm_client_leader;
-extern void qt_x11_create_wm_client_leader();
+extern Window tqt_x11_wm_client_leader;
+extern void tqt_x11_create_wm_client_leader();
 
 // defined in qapplication_x11.cpp
-void qt_insert_sip( TQWidget*, int, int );
-int  qt_sip_count( TQWidget* );
-bool qt_wstate_iconified( WId );
-void qt_updated_rootinfo();
+void tqt_insert_sip( TQWidget*, int, int );
+int  tqt_sip_count( TQWidget* );
+bool tqt_wstate_iconified( WId );
+void tqt_updated_rootinfo();
 
 #ifndef TQT_NO_IM
 #include "ntqinputcontext.h"
@@ -71,16 +71,16 @@ void qt_updated_rootinfo();
 #endif
 
 // Paint event clipping magic
-extern void qt_set_paintevent_clipping( TQPaintDevice* dev, const TQRegion& region);
-extern void qt_clear_paintevent_clipping();
+extern void tqt_set_paintevent_clipping( TQPaintDevice* dev, const TQRegion& region);
+extern void tqt_clear_paintevent_clipping();
 
 extern bool qt_dnd_enable( TQWidget* w, bool on );
-extern bool qt_nograb();
+extern bool tqt_nograb();
 
 // defined in qapplication_x11.cpp
-extern void qt_deferred_map_add( TQWidget* );
-extern void qt_deferred_map_take( TQWidget* );
-extern bool qt_deferred_map_contains(TQWidget *);
+extern void tqt_deferred_map_add( TQWidget* );
+extern void tqt_deferred_map_take( TQWidget* );
+extern bool tqt_deferred_map_contains(TQWidget *);
 
 static TQWidget *mouseGrb    = 0;
 static TQWidget *keyboardGrb = 0;
@@ -92,7 +92,7 @@ extern Time tqt_x_user_time;
 #ifndef TQT_NO_XSYNC
 extern Atom tqt_net_wm_sync_request_counter;
 extern Atom tqt_net_wm_sync_request;
-extern bool qt_use_xsync;
+extern bool tqt_use_xsync;
 #endif
 
 // defined in qfont_x11.cpp
@@ -106,16 +106,16 @@ int tqt_x11_create_desktop_on_screen = -1;
 
 // defined in qapplication_x11.cpp
 extern Atom tqt_wm_state;
-extern Atom qt_wm_change_state;
+extern Atom tqt_wm_change_state;
 extern Atom tqt_wm_delete_window;
 extern Atom tqt_wm_take_focus;
-extern Atom qt_wm_client_leader;
+extern Atom tqt_wm_client_leader;
 extern Atom tqt_window_role;
 extern Atom tqt_sm_client_id;
-extern Atom qt_utf8_string;
+extern Atom tqt_utf8_string;
 extern Atom tqt_net_wm_context_help;
 extern Atom tqt_net_wm_ping;
-extern Atom qt_xa_motif_wm_hints;
+extern Atom tqt_xa_motif_wm_hints;
 extern Atom tqt_net_wm_name;
 extern Atom tqt_net_wm_icon_name;
 extern Atom tqt_net_wm_state;
@@ -153,9 +153,9 @@ extern Atom tqt_net_wm_window_type_dnd;
 extern Atom tqt_net_wm_window_type_tooltip;
 extern Atom tqt_net_wm_pid;
 extern Atom tqt_net_wm_user_time;
-extern Atom qt_enlightenment_desktop;
+extern Atom tqt_enlightenment_desktop;
 extern Atom tqt_net_virtual_roots;
-extern bool qt_broken_wm;
+extern bool tqt_broken_wm;
 
 // defined in qapplication_x11.cpp
 extern bool tqt_net_supports(Atom);
@@ -166,8 +166,8 @@ extern XDevice *devStylus;
 extern XDevice *devEraser;
 extern XEventClass event_list_stylus[7];
 extern XEventClass event_list_eraser[7];
-extern int qt_curr_events_stylus;
-extern int qt_curr_events_eraser;
+extern int tqt_curr_events_stylus;
+extern int tqt_curr_events_eraser;
 #endif
 
 const uint stdWidgetEventMask =			// X event mask
@@ -664,10 +664,10 @@ void TQWidget::create( WId window, bool initializeWindow, bool destroyOldWindow)
 	wm_hints.input = True;
 	wm_hints.initial_state = NormalState;
 	wm_hints.flags = InputHint | StateHint;
-	if ( !qt_x11_wm_client_leader )
-	    qt_x11_create_wm_client_leader();
+	if ( !tqt_x11_wm_client_leader )
+	    tqt_x11_create_wm_client_leader();
 
-	wm_hints.window_group = qt_x11_wm_client_leader;
+	wm_hints.window_group = tqt_x11_wm_client_leader;
 	wm_hints.flags |= WindowGroupHint;
 
 	XClassHint class_hint;
@@ -692,10 +692,10 @@ void TQWidget::create( WId window, bool initializeWindow, bool destroyOldWindow)
 
         // set mwm hints
         if ( mwmhints.flags != 0l )
-            XChangeProperty(dpy, id, qt_xa_motif_wm_hints, qt_xa_motif_wm_hints, 32,
+            XChangeProperty(dpy, id, tqt_xa_motif_wm_hints, tqt_xa_motif_wm_hints, 32,
                             PropModeReplace, (unsigned char *) &mwmhints, 5);
         else
-            XDeleteProperty(dpy, id, qt_xa_motif_wm_hints);
+            XDeleteProperty(dpy, id, tqt_xa_motif_wm_hints);
 
 	// set _NET_WM_WINDOW_STATE
 	if (curr_winstate > 0)
@@ -742,11 +742,11 @@ void TQWidget::create( WId window, bool initializeWindow, bool destroyOldWindow)
 			 (unsigned char *)name(), tqstrlen( name() ) );
 
 	// set client leader property
-	if ( !qt_x11_wm_client_leader )
-	    qt_x11_create_wm_client_leader();
-	XChangeProperty( dpy, id, qt_wm_client_leader,
+	if ( !tqt_x11_wm_client_leader )
+	    tqt_x11_create_wm_client_leader();
+	XChangeProperty( dpy, id, tqt_wm_client_leader,
 			 XA_WINDOW, 32, PropModeReplace,
-			 (unsigned char *)&qt_x11_wm_client_leader, 1 );
+			 (unsigned char *)&tqt_x11_wm_client_leader, 1 );
     }
 
     if ( initializeWindow ) {
@@ -807,7 +807,7 @@ void TQWidget::destroy( bool destroyWindow, bool destroySubWindows )
 	if ( keyboardGrb == this )
 	    releaseKeyboard();
 	if ( isTopLevel() )
-	    qt_deferred_map_take( this );
+	    tqt_deferred_map_take( this );
 	if ( testWFlags(WShowModal) )		// just be sure we leave modal
 	    tqt_leave_modal( this );
 	else if ( testWFlags(WType_Popup) )
@@ -1186,7 +1186,7 @@ void TQWidget::setBackgroundPixmapDirect( const TQPixmap &pixmap )
 	extra->bg_pix->x11SetScreen( x11Screen() );
 	XSetWindowBackgroundPixmap( x11Display(), winId(), extra->bg_pix->handle() );
 	if ( testWFlags(WType_Desktop) )	// save rootinfo later
-	    qt_updated_rootinfo();
+	    tqt_updated_rootinfo();
     }
 }
 
@@ -1295,7 +1295,7 @@ void TQWidget::setCaption( const TQString &caption )
     XSetWMName( x11Display(), winId(), qstring_to_xtp(caption) );
 
     TQCString net_wm_name = caption.utf8();
-    XChangeProperty(x11Display(), winId(), tqt_net_wm_name, qt_utf8_string, 8,
+    XChangeProperty(x11Display(), winId(), tqt_net_wm_name, tqt_utf8_string, 8,
 		    PropModeReplace, (unsigned char *)net_wm_name.data(),
 		    net_wm_name.length());
 
@@ -1380,7 +1380,7 @@ void TQWidget::setIconText( const TQString &iconText )
     XSetWMIconName( x11Display(), winId(), qstring_to_xtp(iconText) );
 
     TQCString net_wm_icon_name = iconText.utf8();
-    XChangeProperty(x11Display(), winId(), tqt_net_wm_icon_name, qt_utf8_string, 8, PropModeReplace,
+    XChangeProperty(x11Display(), winId(), tqt_net_wm_icon_name, tqt_utf8_string, 8, PropModeReplace,
 		    (unsigned char *) net_wm_icon_name.data(), net_wm_icon_name.length());
 }
 
@@ -1407,11 +1407,11 @@ void TQWidget::setMouseTracking( bool enable )
 #if defined (QT_TABLET_SUPPORT)
  	if ( devStylus != NULL ) {
  	    XSelectExtensionEvent( x11Display(), winId(), event_list_stylus,
- 				   qt_curr_events_stylus );
+ 				   tqt_curr_events_stylus );
  	}
 	if ( devEraser != NULL ) {
 	    XSelectExtensionEvent( x11Display(), winId(), event_list_eraser,
-				   qt_curr_events_eraser );
+				   tqt_curr_events_eraser );
 	}
 #endif
     }
@@ -1445,7 +1445,7 @@ void TQWidget::setMouseTracking( bool enable )
 
 void TQWidget::grabMouse()
 {
-    if ( isVisible() && !qt_nograb() ) {
+    if ( isVisible() && !tqt_nograb() ) {
 	if ( mouseGrb )
 	    mouseGrb->releaseMouse();
 #if defined(QT_CHECK_STATE)
@@ -1488,7 +1488,7 @@ void TQWidget::grabMouse()
 
 void TQWidget::grabMouse( const TQCursor &cursor )
 {
-    if ( !qt_nograb() ) {
+    if ( !tqt_nograb() ) {
 	if ( mouseGrb != this ) {
 	    if ( mouseGrb ) {
 		mouseGrb->releaseMouse();
@@ -1525,7 +1525,7 @@ void TQWidget::grabMouse( const TQCursor &cursor )
 
 void TQWidget::releaseMouse()
 {
-    if ( !qt_nograb() && mouseGrb == this ) {
+    if ( !tqt_nograb() && mouseGrb == this ) {
 	XUngrabPointer( x11Display(),  tqt_x_time );
 	XFlush( x11Display() );
 	mouseGrb = 0;
@@ -1552,7 +1552,7 @@ void TQWidget::releaseMouse()
 
 void TQWidget::grabKeyboard()
 {
-    if ( !qt_nograb() ) {
+    if ( !tqt_nograb() ) {
 	if ( keyboardGrb != this ) {
 	    if ( keyboardGrb ) {
 		keyboardGrb->releaseKeyboard();
@@ -1571,7 +1571,7 @@ void TQWidget::grabKeyboard()
 
 void TQWidget::releaseKeyboard()
 {
-    if ( !qt_nograb() && keyboardGrb == this ) {
+    if ( !tqt_nograb() && keyboardGrb == this ) {
 	XUngrabKeyboard( x11Display(), tqt_x_time );
 	keyboardGrb = 0;
     }
@@ -1632,7 +1632,7 @@ TQWidget *TQWidget::keyboardGrabber()
 void TQWidget::setActiveWindow()
 {
     TQWidget *tlw = topLevelWidget();
-    if ( tlw->isVisible() && !tlw->topData()->embedded && !qt_deferred_map_contains(tlw) ) {
+    if ( tlw->isVisible() && !tlw->topData()->embedded && !tqt_deferred_map_contains(tlw) ) {
 	XSetInputFocus( x11Display(), tlw->winId(), RevertToNone, tqt_x_time);
 	focusInputContext();
     }
@@ -1768,7 +1768,7 @@ void TQWidget::repaint( int x, int y, int w, int h, bool erase )
 	    return; // nothing to do
 	TQPaintEvent e( r, erase );
 	if ( r != rect() )
-	    qt_set_paintevent_clipping( this, r );
+	    tqt_set_paintevent_clipping( this, r );
 	if ( erase && w != 0 && h != 0 ) {
 	    if ( backgroundOrigin() == WidgetOrigin )
 		XClearArea( x11Display(), winId(), x, y, w, h, False );
@@ -1776,7 +1776,7 @@ void TQWidget::repaint( int x, int y, int w, int h, bool erase )
 		this->erase( x, y, w, h);
 	}
 	TQApplication::sendEvent( this, &e );
-	qt_clear_paintevent_clipping();
+	tqt_clear_paintevent_clipping();
     }
 }
 
@@ -1804,11 +1804,11 @@ void TQWidget::repaint( const TQRegion& reg, bool erase )
 {
     if ( (widget_state & (WState_Visible|WState_BlockUpdates)) == WState_Visible ) {
 	TQPaintEvent e( reg, erase );
-	qt_set_paintevent_clipping( this, reg );
+	tqt_set_paintevent_clipping( this, reg );
 	if ( erase )
 	    this->erase(reg);
 	TQApplication::sendEvent( this, &e );
-	qt_clear_paintevent_clipping();
+	tqt_clear_paintevent_clipping();
     }
 }
 
@@ -1904,7 +1904,7 @@ void TQWidget::setWindowState(uint newstate)
 		if (newstate & WindowMinimized) {
 		    XEvent e;
 		    e.xclient.type = ClientMessage;
-		    e.xclient.message_type = qt_wm_change_state;
+		    e.xclient.message_type = tqt_wm_change_state;
 		    e.xclient.display = x11Display();
 		    e.xclient.window = winid;
 		    e.xclient.format = 32;
@@ -1972,7 +1972,7 @@ void TQWidget::showWindow()
 	    topData()->parentWinId &&
 	    topData()->parentWinId != TQPaintDevice::x11AppRootWindow(x11Screen()) &&
 	    !isMinimized() ) {
-	    qt_deferred_map_add( this );
+	    tqt_deferred_map_add( this );
 	    return;
 	}
 
@@ -2022,7 +2022,7 @@ void TQWidget::hideWindow()
     clearWState( WState_Exposed );
     deactivateWidgetCleanup();
     if ( isTopLevel() ) {
-	qt_deferred_map_take( this );
+	tqt_deferred_map_take( this );
 	if ( winId() ) // in nsplugin, may be 0
 	    XWithdrawWindow( x11Display(), winId(), x11Screen() );
 
@@ -2100,13 +2100,13 @@ void TQWidget::stackUnder( TQWidget* w)
 
 
 /*
-  The global variable qt_widget_tlw_gravity defines the window gravity of
+  The global variable tqt_widget_tlw_gravity defines the window gravity of
   the next top level window to be created. We do this when setting the
   main widget's geometry and the "-geometry" command line option contains
   a negative position.
 */
 
-int qt_widget_tlw_gravity = NorthWestGravity;
+int tqt_widget_tlw_gravity = NorthWestGravity;
 
 static void do_size_hints( TQWidget* widget, TQWExtra *x )
 {
@@ -2147,9 +2147,9 @@ static void do_size_hints( TQWidget* widget, TQWExtra *x )
 	}
     }
     s.flags |= PWinGravity;
-    s.win_gravity = qt_widget_tlw_gravity;	// usually NorthWest
+    s.win_gravity = tqt_widget_tlw_gravity;	// usually NorthWest
     // reset in case it was set
-    qt_widget_tlw_gravity =
+    tqt_widget_tlw_gravity =
         TQApplication::reverseLayout() ? NorthEastGravity : NorthWestGravity;
     XSetWMNormalHints( widget->x11Display(), widget->winId(), &s );
 }
@@ -2205,7 +2205,7 @@ void TQWidget::internalSetGeometry( int x, int y, int w, int h, bool isMove )
     }
 
     if ( isMove ) {
-	if (! qt_broken_wm)
+	if (! tqt_broken_wm)
 	    // pos() is right according to ICCCM 4.1.5
 	    XMoveResizeWindow( dpy, winid, pos().x(), pos().y(), w, h );
 	else
@@ -2216,7 +2216,7 @@ void TQWidget::internalSetGeometry( int x, int y, int w, int h, bool isMove )
 
     if ( isVisible() ) {
 	if ( isMove && pos() != oldPos ) {
-	    if ( ! qt_broken_wm ) {
+	    if ( ! tqt_broken_wm ) {
 		// pos() is right according to ICCCM 4.1.5
 		TQMoveEvent e( pos(), oldPos );
 		TQApplication::sendEvent( this, &e );
@@ -2236,7 +2236,7 @@ void TQWidget::internalSetGeometry( int x, int y, int w, int h, bool isMove )
 	}
     } else {
 	if ( isMove && pos() != oldPos ) {
-	    if ( ! qt_broken_wm )
+	    if ( ! tqt_broken_wm )
 		// pos() is right according to ICCCM 4.1.5
 		TQApplication::postEvent( this, new TQMoveEvent( pos(), oldPos ) );
 	    else
@@ -2498,7 +2498,7 @@ void TQWidget::scroll( int dx, int dy, const TQRect& r )
 	return;
 
     // Don't let the server be bogged-down with repaint events
-    bool repaint_immediately = qt_sip_count( this ) < 3;
+    bool repaint_immediately = tqt_sip_count( this ) < 3;
 
     if ( dx ) {
 	int x = x2 == sr.x() ? sr.x()+w : sr.x();
@@ -2515,7 +2515,7 @@ void TQWidget::scroll( int dx, int dy, const TQRect& r )
 	    XClearArea( dpy, winid, sr.x(), y, sr.width(), TQABS(dy), True );
     }
 
-    qt_insert_sip( this, dx, dy ); // #### ignores r
+    tqt_insert_sip( this, dx, dy ); // #### ignores r
 }
 
 
@@ -2674,7 +2674,7 @@ void TQWidget::checkChildrenDnd()
 // create a window's XSyncCounter
 void TQWidget::createSyncCounter()
 {
-    if( !qt_use_xsync || !isTopLevel() || topData()->syncCounter )
+    if( !tqt_use_xsync || !isTopLevel() || topData()->syncCounter )
         return;
     XSyncValue zero;
     XSyncIntToValue( &zero, 0 );
@@ -2684,7 +2684,7 @@ void TQWidget::createSyncCounter()
 // destroy a window's XSyncCounter
 void TQWidget::destroySyncCounter()
 {
-    if( !qt_use_xsync || !extra || !extra->topextra
+    if( !tqt_use_xsync || !extra || !extra->topextra
         || !extra->topextra->syncCounter )
         return;
     XSyncDestroyCounter( x11Display(), extra->topextra->syncCounter );
@@ -2694,7 +2694,7 @@ void TQWidget::destroySyncCounter()
 // increment a window's XSyncCounter
 void TQWidget::incrementSyncCounter()
 {
-    if( qt_use_xsync && topData()->syncCounter &&
+    if( tqt_use_xsync && topData()->syncCounter &&
         !(topData()->syncRequestValue[0] == 0 &&
          topData()->syncRequestValue[1] == 0) ) {
         XSyncValue val;
@@ -2857,7 +2857,7 @@ void TQWidget::updateFrameStrut() const
 	data_ret = 0;
 	if (p == r ||
 	    (XGetWindowProperty(TQPaintDevice::x11AppDisplay(), p,
-				qt_enlightenment_desktop, 0, 1, False, XA_CARDINAL,
+				tqt_enlightenment_desktop, 0, 1, False, XA_CARDINAL,
 				&type_ret, &i_unused, &l_unused, &l_unused,
 				&data_ret) == Success &&
 	     type_ret == XA_CARDINAL)) {

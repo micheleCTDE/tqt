@@ -72,7 +72,7 @@ static bool inMenu = false;
 #endif
 
 #if defined(TQ_WS_X11)
-extern int qt_xfocusout_grab_counter; // defined in qapplication_x11.cpp
+extern int tqt_xfocusout_grab_counter; // defined in qapplication_x11.cpp
 #endif
 
 /*!
@@ -581,7 +581,7 @@ bool TQMenuBar::eventFilter( TQObject *object, TQEvent *event )
 	    } else if ( ke->stateAfter() == AltButton ) {
 		waitforalt = 1;
 #if defined(TQ_WS_X11)
-		TQMenuData::d->aInt = qt_xfocusout_grab_counter;
+		TQMenuData::d->aInt = tqt_xfocusout_grab_counter;
 #endif
 		if ( f && f != object )
 		    f->installEventFilter( this );
@@ -607,7 +607,7 @@ bool TQMenuBar::eventFilter( TQObject *object, TQEvent *event )
 	if ( waitforalt && event->type() == TQEvent::KeyRelease &&
 	    ( ke->key() == Key_Alt || ke->key() == Key_Meta )
 #if defined(TQ_WS_X11)
-		&& TQMenuData::d->aInt == qt_xfocusout_grab_counter
+		&& TQMenuData::d->aInt == tqt_xfocusout_grab_counter
 #endif
 	    ) {
 	    setAltMode( true );

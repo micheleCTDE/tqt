@@ -337,14 +337,14 @@ private:
     bool do_mouse_down(Point *, bool *);
     static TQMAC_PASCAL OSStatus globalEventProcessor(EventHandlerCallRef,  EventRef, void *);
     static TQMAC_PASCAL OSStatus globalAppleEventProcessor(const AppleEvent *, AppleEvent *, long);
-    static TQMAC_PASCAL void qt_context_timer_callbk(EventLoopTimerRef, void *);
-    static TQMAC_PASCAL void qt_select_timer_callbk(EventLoopTimerRef, void *);
-    static bool qt_mac_apply_settings();
+    static TQMAC_PASCAL void tqt_context_timer_callbk(EventLoopTimerRef, void *);
+    static TQMAC_PASCAL void tqt_select_timer_callbk(EventLoopTimerRef, void *);
+    static bool tqt_mac_apply_settings();
     friend class TQMacInputMethod;
-    friend TQMAC_PASCAL OSStatus qt_window_event(EventHandlerCallRef, EventRef, void *);
-    friend void qt_mac_update_os_settings();
-    friend bool qt_set_socket_handler( int, int, TQObject *, bool);
-    friend void qt_mac_destroy_widget(TQWidget *);
+    friend TQMAC_PASCAL OSStatus tqt_window_event(EventHandlerCallRef, EventRef, void *);
+    friend void tqt_mac_update_os_settings();
+    friend bool tqt_set_socket_handler( int, int, TQObject *, bool);
+    friend void tqt_mac_destroy_widget(TQWidget *);
     friend void tqt_init(int *, char **, TQApplication::Type);
 #endif
 
@@ -443,7 +443,7 @@ private:
     friend class TQEventLoop;
     friend TQ_EXPORT void tqt_ucm_initialize( TQApplication * );
 #if defined(TQ_WS_WIN)
-    friend bool qt_sendSpontaneousEvent( TQObject*, TQEvent* );
+    friend bool tqt_sendSpontaneousEvent( TQObject*, TQEvent* );
 #endif
 #if defined(TQ_WS_QWS)
     friend class TQInputContext;

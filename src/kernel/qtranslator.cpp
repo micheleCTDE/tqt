@@ -169,7 +169,7 @@ static uint elfHash( const char * name )
     return h;
 }
 
-extern bool qt_detectRTLLanguage();
+extern bool tqt_detectRTLLanguage();
 
 class TQTranslatorPrivate {
 public:
@@ -371,7 +371,7 @@ TQTranslator::~TQTranslator()
 }
 
 
-extern bool qt_detectRTLLanguage();
+extern bool tqt_detectRTLLanguage();
 
 /*!
     Loads \a filename, which may be an absolute file name or relative
@@ -597,7 +597,7 @@ bool TQTranslator::do_load( const uchar *data, int len )
     array.resetRawData( (const char *) data, len );
 
     if ( tqApp && tqApp->translators && tqApp->translators->contains(this) )
-	tqApp->setReverseLayout( qt_detectRTLLanguage() );
+	tqApp->setReverseLayout( tqt_detectRTLLanguage() );
     return ok;
 }
 
@@ -690,7 +690,7 @@ void TQTranslator::clear()
 #endif
 
     if ( tqApp ) {
-	tqApp->setReverseLayout( qt_detectRTLLanguage() );
+	tqApp->setReverseLayout( tqt_detectRTLLanguage() );
 
 	TQWidgetList *list = TQApplication::topLevelWidgets();
 	TQWidgetListIt it( *list );

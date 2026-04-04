@@ -48,7 +48,7 @@
 
 #if defined(TQ_WS_X11)
 #include "qt_x11_p.h"
-extern Atom qt_sizegrip;			// defined in qapplication_x11.cpp
+extern Atom tqt_sizegrip;			// defined in qapplication_x11.cpp
 #elif defined (TQ_WS_WIN )
 #include "ntqobjectlist.h"
 #include "qt_windows.h"
@@ -124,7 +124,7 @@ TQSizeGrip::TQSizeGrip( TQWidget * parent, const char* name )
     if ( !qt_sizegrip_workspace( this ) ) {
 	WId id = winId();
 	XChangeProperty(tqt_xdisplay(), topLevelWidget()->winId(),
-			qt_sizegrip, XA_WINDOW, 32, PropModeReplace,
+			tqt_sizegrip, XA_WINDOW, 32, PropModeReplace,
 			(unsigned char *)&id, 1);
     }
 #endif
@@ -144,7 +144,7 @@ TQSizeGrip::~TQSizeGrip()
     if ( !TQApplication::closingDown() && parentWidget() ) {
 	WId id = None;
  	XChangeProperty(tqt_xdisplay(), topLevelWidget()->winId(),
- 			qt_sizegrip, XA_WINDOW, 32, PropModeReplace,
+ 			tqt_sizegrip, XA_WINDOW, 32, PropModeReplace,
  			(unsigned char *)&id, 1);
     }
 #endif

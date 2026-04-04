@@ -260,7 +260,7 @@ static const char * const link_xpm[] = {
 #ifndef TQT_NO_DRAGANDDROP
 
 // the universe's only drag manager
-TQDragManager * qt_dnd_manager = 0;
+TQDragManager * tqt_dnd_manager = 0;
 
 
 TQDragManager::TQDragManager()
@@ -277,8 +277,8 @@ TQDragManager::TQDragManager()
     object = 0;
     dragSource = 0;
     dropWidget = 0;
-    if ( !qt_dnd_manager )
-	qt_dnd_manager = this;
+    if ( !tqt_dnd_manager )
+	tqt_dnd_manager = this;
     beingCancelled = false;
     restoreCursor = false;
     willDrop = false;
@@ -291,7 +291,7 @@ TQDragManager::~TQDragManager()
     if ( restoreCursor )
 	TQApplication::restoreOverrideCursor();
 #endif
-    qt_dnd_manager = 0;
+    tqt_dnd_manager = 0;
     delete [] pm_cursor;
 }
 
@@ -312,7 +312,7 @@ TQDragObject::TQDragObject( TQWidget * dragSource, const char * name )
     d = new TQDragObjectData();
     d->pm_cursor = 0;
 #ifndef TQT_NO_DRAGANDDROP
-    if ( !qt_dnd_manager && tqApp )
+    if ( !tqt_dnd_manager && tqApp )
 	(void)new TQDragManager();
 #endif
 }
@@ -326,11 +326,11 @@ TQDragObject::TQDragObject( TQWidget * dragSource, const char * name )
 TQDragObject::~TQDragObject()
 {
 #ifndef TQT_NO_DRAGANDDROP
-    if ( qt_dnd_manager && qt_dnd_manager->object == this )
-	qt_dnd_manager->cancel( false );
+    if ( tqt_dnd_manager && tqt_dnd_manager->object == this )
+	tqt_dnd_manager->cancel( false );
     if ( d->pm_cursor ) {
-	for ( int i = 0; i < qt_dnd_manager->n_cursor; i++ )
-	    qt_dnd_manager->pm_cursor[i] = d->pm_cursor[i];
+	for ( int i = 0; i < tqt_dnd_manager->n_cursor; i++ )
+	    tqt_dnd_manager->pm_cursor[i] = d->pm_cursor[i];
 	delete [] d->pm_cursor;
     }
 #endif
@@ -358,8 +358,8 @@ void TQDragObject::setPixmap(TQPixmap pm, const TQPoint& hotspot)
 {
     d->pixmap = pm;
     d->hot = hotspot;
-    if ( qt_dnd_manager && qt_dnd_manager->object == this )
-	qt_dnd_manager->updatePixmap();
+    if ( tqt_dnd_manager && tqt_dnd_manager->object == this )
+	tqt_dnd_manager->updatePixmap();
 }
 
 /*!
@@ -401,9 +401,9 @@ void TQDragObject::setCursor( DragMode m, const TQPixmap &cursor )
 {
     if ( d->pm_cursor == 0 ) {
 	// safe default cursors
-	d->pm_cursor = new TQPixmap[qt_dnd_manager->n_cursor];
-	for ( int i = 0; i < qt_dnd_manager->n_cursor; i++ )
-	    d->pm_cursor[i] = qt_dnd_manager->pm_cursor[i];
+	d->pm_cursor = new TQPixmap[tqt_dnd_manager->n_cursor];
+	for ( int i = 0; i < tqt_dnd_manager->n_cursor; i++ )
+	    d->pm_cursor[i] = tqt_dnd_manager->pm_cursor[i];
     }
 
     int index;
@@ -420,8 +420,8 @@ void TQDragObject::setCursor( DragMode m, const TQPixmap &cursor )
     }
 
     // override default cursor
-    for ( index = 0; index < qt_dnd_manager->n_cursor; index++ )
-	qt_dnd_manager->pm_cursor[index] = cursor;
+    for ( index = 0; index < tqt_dnd_manager->n_cursor; index++ )
+	tqt_dnd_manager->pm_cursor[index] = cursor;
 }
 
 /*!
@@ -446,7 +446,7 @@ TQPixmap *TQDragObject::cursor( DragMode m ) const
 	break;
     }
 
-    return qt_dnd_manager->pm_cursor+index;
+    return tqt_dnd_manager->pm_cursor+index;
 }
 
 #endif // 0
@@ -546,8 +546,8 @@ void TQDragObject::dragLink()
 */
 bool TQDragObject::drag( DragMode mode )
 {
-    if ( qt_dnd_manager )
-	return qt_dnd_manager->drag( this, mode );
+    if ( tqt_dnd_manager )
+	return tqt_dnd_manager->drag( this, mode );
     else
 	return false;
 }
@@ -1698,7 +1698,7 @@ bool TQUriDrag::decodeToUnicodeUris( const TQMimeSource* e, TQStringList& l )
 */
 TQWidget* TQDropEvent::source() const
 {
-    return qt_dnd_manager ? qt_dnd_manager->dragSource : 0;
+    return tqt_dnd_manager ? tqt_dnd_manager->dragSource : 0;
 }
 #endif
 

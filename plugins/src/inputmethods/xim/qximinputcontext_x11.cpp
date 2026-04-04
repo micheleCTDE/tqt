@@ -64,15 +64,15 @@ const int XKeyRelease = KeyRelease;
 // #define QT_XIM_DEBUG
 
 // from qapplication_x11.cpp
-static XIM	qt_xim = 0;
-extern XIMStyle	qt_xim_style;
-extern XIMStyle	qt_xim_preferred_style;
-extern char    *qt_ximServer;
+static XIM	tqt_xim = 0;
+extern XIMStyle	tqt_xim_style;
+extern XIMStyle	tqt_xim_preferred_style;
+extern char    *tqt_ximServer;
 static bool isInitXIM = false;
 static TQPtrList<TQXIMInputContext> *ximContextList = 0;
 #endif
-extern int qt_ximComposingKeycode;
-extern TQTextCodec * qt_input_mapper;
+extern int tqt_ximComposingKeycode;
+extern TQTextCodec * tqt_input_mapper;
 
 
 #if !defined(TQT_NO_XIM)
@@ -362,7 +362,7 @@ void TQXIMInputContext::setHolderWidget( TQWidget *widget )
     TQInputContext::setHolderWidget( widget );
 
 #if !defined(TQT_NO_XIM)
-    if (! qt_xim) {
+    if (! tqt_xim) {
 	tqWarning("TQInputContext: no input method context available");
 	return;
     }
@@ -380,7 +380,7 @@ void TQXIMInputContext::setHolderWidget( TQWidget *widget )
     font = widget->font();
     fontset = getFontSet( font );
 
-    if (qt_xim_style & XIMPreeditArea) {
+    if (tqt_xim_style & XIMPreeditArea) {
 	rect.x = 0;
 	rect.y = 0;
 	rect.width = widget->width();
@@ -390,7 +390,7 @@ void TQXIMInputContext::setHolderWidget( TQWidget *widget )
 					   XNArea, &rect,
 					   XNFontSet, fontset,
 					   (char *) 0);
-    } else if (qt_xim_style & XIMPreeditPosition) {
+    } else if (tqt_xim_style & XIMPreeditPosition) {
 	spot.x = 1;
 	spot.y = 1;
 
@@ -398,7 +398,7 @@ void TQXIMInputContext::setHolderWidget( TQWidget *widget )
 					   XNSpotLocation, &spot,
 					   XNFontSet, fontset,
 					   (char *) 0);
-    } else if (qt_xim_style & XIMPreeditCallbacks) {
+    } else if (tqt_xim_style & XIMPreeditCallbacks) {
 	startcallback.client_data = (XPointer) this;
 	startcallback.callback = (XIMProc) xic_start_callback;
 	drawcallback.client_data = (XPointer) this;
@@ -414,15 +414,15 @@ void TQXIMInputContext::setHolderWidget( TQWidget *widget )
     }
 
     if (preedit_attr) {
-	ic = XCreateIC(qt_xim,
-		       XNInputStyle, qt_xim_style,
+	ic = XCreateIC(tqt_xim,
+		       XNInputStyle, tqt_xim_style,
 		       XNClientWindow, widget->winId(),
 		       XNPreeditAttributes, preedit_attr,
 		       (char *) 0);
 	XFree(preedit_attr);
     } else
-	ic = XCreateIC(qt_xim,
-		       XNInputStyle, qt_xim_style,
+	ic = XCreateIC(tqt_xim,
+		       XNInputStyle, tqt_xim_style,
 		       XNClientWindow, widget->winId(),
 		       (char *) 0);
 
@@ -456,10 +456,10 @@ TQXIMInputContext::~TQXIMInputContext()
 	ximContextList->remove( this );
 	if(ximContextList->isEmpty()) {
 	    // Calling XCloseIM gives a Purify FMR error
-	    // XCloseIM( qt_xim );
+	    // XCloseIM( tqt_xim );
 	    // We prefer a less serious memory leak
-	    if( qt_xim ) {
-		qt_xim = 0;
+	    if( tqt_xim ) {
+		tqt_xim = 0;
 		isInitXIM = false;
 	    }
 
@@ -478,9 +478,9 @@ void TQXIMInputContext::init_xim()
     if(!isInitXIM)
 	isInitXIM = true;
 
-    qt_xim = 0;
-    TQString ximServerName(qt_ximServer);
-    if (qt_ximServer)
+    tqt_xim = 0;
+    TQString ximServerName(tqt_ximServer);
+    if (tqt_ximServer)
 	ximServerName.prepend("@im=");
     else
 	ximServerName = "";
@@ -517,50 +517,50 @@ void TQXIMInputContext::create_xim()
 {
 #ifndef TQT_NO_XIM
     Display *appDpy = TQPaintDevice::x11AppDisplay();
-    qt_xim = XOpenIM( appDpy, 0, 0, 0 );
-    if ( qt_xim ) {
+    tqt_xim = XOpenIM( appDpy, 0, 0, 0 );
+    if ( tqt_xim ) {
 
 #ifdef USE_X11R6_XIM
 	XIMCallback destroy;
 	destroy.callback = (XIMProc) xim_destroy_callback;
 	destroy.client_data = 0;
-	if ( XSetIMValues( qt_xim, XNDestroyCallback, &destroy, (char *) 0 ) != 0 )
+	if ( XSetIMValues( tqt_xim, XNDestroyCallback, &destroy, (char *) 0 ) != 0 )
 	    tqWarning( "Xlib doesn't support destroy callback");
 #endif // USE_X11R6_XIM
 
 	XIMStyles *styles = 0;
-	XGetIMValues(qt_xim, XNQueryInputStyle, &styles, (char *) 0, (char *) 0);
+	XGetIMValues(tqt_xim, XNQueryInputStyle, &styles, (char *) 0, (char *) 0);
 	if ( styles ) {
 	    int i;
-	    for ( i = 0; !qt_xim_style && i < styles->count_styles; i++ ) {
-		if ( styles->supported_styles[i] == qt_xim_preferred_style ) {
-		    qt_xim_style = qt_xim_preferred_style;
+	    for ( i = 0; !tqt_xim_style && i < styles->count_styles; i++ ) {
+		if ( styles->supported_styles[i] == tqt_xim_preferred_style ) {
+		    tqt_xim_style = tqt_xim_preferred_style;
 		    break;
 		}
 	    }
 	    // if the preferred input style couldn't be found, look for
 	    // Nothing
-	    for ( i = 0; !qt_xim_style && i < styles->count_styles; i++ ) {
+	    for ( i = 0; !tqt_xim_style && i < styles->count_styles; i++ ) {
 		if ( styles->supported_styles[i] == (XIMPreeditNothing |
 						     XIMStatusNothing) ) {
-		    qt_xim_style = XIMPreeditNothing | XIMStatusNothing;
+		    tqt_xim_style = XIMPreeditNothing | XIMStatusNothing;
 		    break;
 		}
 	    }
 	    // ... and failing that, None.
-	    for ( i = 0; !qt_xim_style && i < styles->count_styles; i++ ) {
+	    for ( i = 0; !tqt_xim_style && i < styles->count_styles; i++ ) {
 		if ( styles->supported_styles[i] == (XIMPreeditNone |
 						     XIMStatusNone) ) {
-		    qt_xim_style = XIMPreeditNone | XIMStatusNone;
+		    tqt_xim_style = XIMPreeditNone | XIMStatusNone;
 		    break;
 		}
 	    }
 
-	    // tqDebug("TQApplication: using im style %lx", qt_xim_style);
+	    // tqDebug("TQApplication: using im style %lx", tqt_xim_style);
 	    XFree( (char *)styles );
 	}
 
-	if ( qt_xim_style ) {
+	if ( tqt_xim_style ) {
 
 #ifdef USE_X11R6_XIM
 	    XUnregisterIMInstantiateCallback(appDpy, 0, 0, 0,
@@ -587,10 +587,10 @@ void TQXIMInputContext::close_xim()
     TQString errMsg( "TQXIMInputContext::close_xim() has been called" );
 
     // Calling XCloseIM gives a Purify FMR error
-    // XCloseIM( qt_xim );
+    // XCloseIM( tqt_xim );
     // We prefer a less serious memory leak
 
-    qt_xim = 0;
+    tqt_xim = 0;
     if( ximContextList ) {
 	TQPtrList<TQXIMInputContext> contexts( *ximContextList );
 	TQPtrList<TQXIMInputContext>::Iterator it = contexts.begin();
@@ -609,12 +609,12 @@ bool TQXIMInputContext::x11FilterEvent( TQWidget *keywidget, XEvent *event )
 #ifndef TQT_NO_XIM
     int xkey_keycode = event->xkey.keycode;
     if ( XFilterEvent( event, keywidget->topLevelWidget()->winId() ) ) {
-	qt_ximComposingKeycode = xkey_keycode; // ### not documented in xlib
+	tqt_ximComposingKeycode = xkey_keycode; // ### not documented in xlib
 
 	// Cancel of the composition is realizable even if
 	// follwing codes don't exist
 #if 0
-	if ( event->type != XKeyPress || ! (qt_xim_style & XIMPreeditCallbacks) )
+	if ( event->type != XKeyPress || ! (tqt_xim_style & XIMPreeditCallbacks) )
 	    return true;
 
 	/*
@@ -684,9 +684,9 @@ bool TQXIMInputContext::x11FilterEvent( TQWidget *keywidget, XEvent *event )
 	    TQString inputText;
 	    int count = lookupString( &(event->xkey), data, &sym, &status );
 	    if ( count > 0 )
-	        inputText = qt_input_mapper->toUnicode( data, count );
+	        inputText = tqt_input_mapper->toUnicode( data, count );
 
-	    if ( ! ( qt_xim_style & XIMPreeditCallbacks ) || ! isComposing() ) {
+	    if ( ! ( tqt_xim_style & XIMPreeditCallbacks ) || ! isComposing() ) {
 		// there is no composing state
 		sendIMEvent( TQEvent::IMStart );
 	    }
@@ -759,7 +759,7 @@ bool TQXIMInputContext::hasFocus() const
 void TQXIMInputContext::setMicroFocus(int x, int y, int, int h, TQFont *f)
 {
     TQWidget *widget = focusWidget();
-    if ( qt_xim && widget ) {
+    if ( tqt_xim && widget ) {
 	TQPoint p( x, y );
 	TQPoint p2 = widget->mapTo( widget->topLevelWidget(), TQPoint( 0, 0 ) );
 	p = widget->topLevelWidget()->mapFromGlobal( p );
@@ -789,7 +789,7 @@ void TQXIMInputContext::mouseHandler( int , TQEvent::Type type,
 void TQXIMInputContext::setComposePosition(int x, int y)
 {
 #if !defined(TQT_NO_XIM)
-    if (qt_xim && ic) {
+    if (tqt_xim && ic) {
 	XPoint point;
 	point.x = x;
 	point.y = y;
@@ -809,7 +809,7 @@ void TQXIMInputContext::setComposePosition(int x, int y)
 void TQXIMInputContext::setComposeArea(int x, int y, int w, int h)
 {
 #if !defined(TQT_NO_XIM)
-    if (qt_xim && ic) {
+    if (tqt_xim && ic) {
 	XRectangle rect;
 	rect.x = x;
 	rect.y = y;
@@ -852,7 +852,7 @@ int TQXIMInputContext::lookupString(XKeyEvent *event, TQCString &chars,
     int count = 0;
 
 #if !defined(TQT_NO_XIM)
-    if (qt_xim && ic) {
+    if (tqt_xim && ic) {
 	count = XmbLookupString((XIC) ic, event, chars.data(),
 				chars.size(), key, status);
 
@@ -871,7 +871,7 @@ int TQXIMInputContext::lookupString(XKeyEvent *event, TQCString &chars,
 void TQXIMInputContext::setFocus()
 {
 #if !defined(TQT_NO_XIM)
-    if ( qt_xim && ic )
+    if ( tqt_xim && ic )
 	XSetICFocus((XIC) ic);
 #endif // !TQT_NO_XIM
 }
@@ -879,7 +879,7 @@ void TQXIMInputContext::setFocus()
 void TQXIMInputContext::unsetFocus()
 {
 #if !defined(TQT_NO_XIM)
-    if (qt_xim && ic)
+    if (tqt_xim && ic)
 	XUnsetICFocus((XIC) ic);
 #endif // !TQT_NO_XIM
 
@@ -915,8 +915,8 @@ TQString TQXIMInputContext::identifierName()
 TQString TQXIMInputContext::language()
 {
 #if !defined(TQT_NO_XIM)
-    if ( qt_xim ) {
-	TQString locale( XLocaleOfIM( qt_xim ) );
+    if ( tqt_xim ) {
+	TQString locale( XLocaleOfIM( tqt_xim ) );
 
 	if ( locale.startsWith( "zh" ) ) {
 	    // Chinese language should be formed as "zh_CN", "zh_TW", "zh_HK"

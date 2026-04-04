@@ -342,10 +342,10 @@ bool TQEventLoop::processX11Events()
 								// from qapplication_x11.cpp
 								extern Atom tqt_wm_protocols;
 								extern Atom tqt_wm_take_focus;
-								extern Atom qt_qt_scrolldone;
+								extern Atom tqt_scrolldone;
 
 								// only keep the wm_take_focus and
-								// qt_qt_scrolldone protocols, discard all
+								// tqt_scrolldone protocols, discard all
 								// other client messages
 								if ( event.xclient.format != 32 )
 									continue;
@@ -353,7 +353,7 @@ bool TQEventLoop::processX11Events()
 								if ( event.xclient.message_type == tqt_wm_protocols ||
 									(Atom) event.xclient.data.l[0] == tqt_wm_take_focus )
 									break;
-								if ( event.xclient.message_type == qt_qt_scrolldone )
+								if ( event.xclient.message_type == tqt_scrolldone )
 									break;
 								}
 

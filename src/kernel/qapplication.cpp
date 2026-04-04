@@ -1271,8 +1271,8 @@ TQApplication::~TQApplication()
 #endif
 
 #ifndef TQT_NO_DRAGANDDROP
-    extern TQDragManager *qt_dnd_manager;
-    delete qt_dnd_manager;
+    extern TQDragManager *tqt_dnd_manager;
+    delete tqt_dnd_manager;
 #endif
 
     tqt_cleanup();
@@ -1405,7 +1405,7 @@ TQApplication::~TQApplication()
 
 #ifndef TQT_NO_STYLE
 
-static TQString *qt_style_override = 0;
+static TQString *tqt_style_override = 0;
 
 /*!
   Returns the application's style object.
@@ -1421,17 +1421,17 @@ TQStyle& TQApplication::style()
 	tqFatal( "No style available in non-gui applications!" );
 
 #if defined(TQ_WS_X11)
-    if(!qt_style_override)
+    if(!tqt_style_override)
 	x11_initialize_style(); // run-time search for default style
 #endif
     if ( !app_style ) {
 	// Compile-time search for default style
 	//
 	TQString style;
-	if ( qt_style_override ) {
-	    style = *qt_style_override;
-	    delete qt_style_override;
-	    qt_style_override = 0;
+	if ( tqt_style_override ) {
+	    style = *tqt_style_override;
+	    delete tqt_style_override;
+	    tqt_style_override = 0;
 	} else {
 #  if defined(TQ_WS_WIN) && defined(Q_OS_TEMP)
 	    style = "PocketPC";
@@ -1587,10 +1587,10 @@ TQStyle* TQApplication::setStyle( const TQString& style )
 #endif // TQ_WS_X11
 
     if ( startingUp() ) {
-	if(qt_style_override)
-	    *qt_style_override = style;
+	if(tqt_style_override)
+	    *tqt_style_override = style;
 	else
-	    qt_style_override = new TQString(style);
+	    tqt_style_override = new TQString(style);
 	return 0;
     }
     TQStyle *s = TQStyleFactory::create( style );
@@ -3211,13 +3211,13 @@ void TQApplication::syncX()	{}		// do nothing
 #if defined(Q_OS_CYGWIN)
 TQt::WindowsVersion TQApplication::winVersion()
 {
-    return qt_winver;
+    return tqt_winver;
 }
 #endif
 
 #ifndef TQT_NO_TRANSLATION
 
-bool qt_detectRTLLanguage()
+bool tqt_detectRTLLanguage()
 {
     return TQApplication::tr( "QT_LAYOUT_DIRECTION",
 	    "Translate this string to the string 'LTR' in left-to-right"
@@ -3252,7 +3252,7 @@ void TQApplication::installTranslator( TQTranslator * mf )
 #endif
 
     // hook to set the layout direction of dialogs
-    setReverseLayout( qt_detectRTLLanguage() );
+    setReverseLayout( tqt_detectRTLLanguage() );
 
     TQWidgetList *list = topLevelWidgets();
     TQWidgetListIt it( *list );
@@ -3279,7 +3279,7 @@ void TQApplication::removeTranslator( TQTranslator * mf )
 	return;
 
     if ( translators->remove( mf ) && ! tqApp->closingDown() ) {
-	setReverseLayout( qt_detectRTLLanguage() );
+	setReverseLayout( tqt_detectRTLLanguage() );
 
 	TQWidgetList *list = topLevelWidgets();
 	TQWidgetListIt it( *list );
@@ -4859,11 +4859,11 @@ public:
     TQSessionManager::RestartHint restartHint;
 };
 
-TQSessionManager* qt_session_manager_self = 0;
+TQSessionManager* tqt_session_manager_self = 0;
 TQSessionManager::TQSessionManager( TQApplication * app, TQString &id, TQString &key )
-    : TQObject( app, "qt_sessionmanager" )
+    : TQObject( app, "tqt_sessionmanager" )
 {
-    qt_session_manager_self = this;
+    tqt_session_manager_self = this;
     d = new TQSessionManagerData;
 #if defined(TQ_WS_WIN) && !defined(Q_OS_TEMP)
     wchar_t guidstr[40];
@@ -4883,7 +4883,7 @@ TQSessionManager::TQSessionManager( TQApplication * app, TQString &id, TQString 
 TQSessionManager::~TQSessionManager()
 {
     delete d;
-    qt_session_manager_self = 0;
+    tqt_session_manager_self = 0;
 }
 
 TQString TQSessionManager::sessionId() const

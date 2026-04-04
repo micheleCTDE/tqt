@@ -1250,12 +1250,12 @@ void TQWidget::deactivateWidgetCleanup()
 	tqApp->setActiveWindow( 0 );
     // If the is the active mouse press widget, reset it
 #ifdef TQ_WS_MAC
-    extern TQGuardedPtr<TQWidget> qt_button_down;
+    extern TQGuardedPtr<TQWidget> tqt_button_down;
 #else
-    extern TQWidget *qt_button_down;
+    extern TQWidget *tqt_button_down;
 #endif
-    if ( this == (TQWidget *)qt_button_down )
-	qt_button_down = 0;
+    if ( this == (TQWidget *)tqt_button_down )
+	tqt_button_down = 0;
 }
 
 
