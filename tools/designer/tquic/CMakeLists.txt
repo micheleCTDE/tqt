@@ -17,7 +17,7 @@ set( target tquic )
 
 tde_add_executable( ${target}
   SOURCES
-    main.cpp uic.cpp form.cpp object.cpp
+    main.cpp tquic.cpp form.cpp object.cpp
     subclassing.cpp embed.cpp
     ../shared/widgetdatabase.cpp
     ../shared/domtool.cpp
@@ -34,7 +34,7 @@ set_property(
   TARGET ${target}
   APPEND PROPERTY COMPILE_DEFINITIONS
     QT_INTERNAL_XML
-    UIC
+    TQUIC
 )
 
 tqt_automoc( ${target} )

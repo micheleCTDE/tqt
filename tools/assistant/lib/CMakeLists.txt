@@ -12,7 +12,7 @@ link_directories()
 
 ##### prepare includes
 
-tqt_install_includes( ntqassistantclient.h )
+tqt_install_includes( tqassistantclient.h )
 
 
 ##### tqassistantclient (shared)
@@ -22,7 +22,7 @@ add_definitions( -DQT_INTERNAL_NETWORK )
 tde_add_library( tqassistantclient SHARED
 
   SOURCES
-    qassistantclient.cpp
+    tqassistantclient.cpp
 
   LINK
     tqt-mt-shared

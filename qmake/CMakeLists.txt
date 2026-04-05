@@ -19,7 +19,7 @@ remove_definitions( -DTQT_THREAD_SUPPORT )
 ##### tqmake-kernel (static)
 
 set( target tqmake-kernel )
-set( _SRC_ ${CMAKE_SOURCE_DIR}/src/kernel/qurl.cpp )
+set( _SRC_ ${CMAKE_SOURCE_DIR}/src/kernel/tqurl.cpp )
 
 tde_add_library( ${target} STATIC_PIC
 

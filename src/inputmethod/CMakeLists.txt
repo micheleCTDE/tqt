@@ -11,8 +11,8 @@ link_directories()
 ##### inputmethod (static)
 
 set( target inputmethod )
-set( _SRC_ qinputcontextfactory.cpp
-           qinputcontextplugin.cpp
+set( _SRC_ tqinputcontextfactory.cpp
+           tqinputcontextplugin.cpp
 )
 
 

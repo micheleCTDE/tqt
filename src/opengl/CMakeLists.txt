@@ -16,9 +16,9 @@ link_directories()
 ##### opengl (static)
 
 set( target opengl )
-set( _SRC_ qgl.cpp
-           qgl_x11.cpp
-           qglcolormap.cpp
+set( _SRC_ tqgl.cpp
+           tqgl_x11.cpp
+           tqglcolormap.cpp
 )
 
 tde_add_library( ${target} STATIC_PIC

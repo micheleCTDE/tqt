@@ -16,35 +16,36 @@ remove_definitions( -DTQT_THREAD_SUPPORT )
 ##### tqmake-tools (static)
 
 set( target tqmake-tools )
-set( _SRC_ ${CMAKE_SOURCE_DIR}/src/tools/qstring.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qtextstream.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qiodevice.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qglobal.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qgdict.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qcstring.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qdatastream.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qgarray.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qbuffer.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qglist.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qptrcollection.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qfile.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qfile_unix.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qregexp.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qgvector.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qgcache.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qbitarray.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qdir.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/quuid.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qfileinfo_unix.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qdir_unix.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qfileinfo.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qdatetime.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qstringlist.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qmap.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qsettings.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qlocale.cpp
-           ${CMAKE_BINARY_DIR}/src/tools/qconfig.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qunicodetables.cpp
+set( _SRC_ ${CMAKE_SOURCE_DIR}/src/tools/tqstring.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqchar.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqtextstream.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqiodevice.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqglobal.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqgdict.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqcstring.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqdatastream.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqgarray.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqbuffer.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqglist.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqptrcollection.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqfile.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqfile_unix.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqregexp.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqgvector.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqgcache.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqbitarray.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqdir.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tquuid.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqfileinfo_unix.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqdir_unix.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqfileinfo.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqdatetime.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqstringlist.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqmap.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqsettings.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqlocale.cpp
+           ${CMAKE_BINARY_DIR}/src/tools/tqconfig.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqunicodetables.cpp
 )
 
 tde_add_library( tqmake-tools STATIC_PIC
@@ -67,7 +68,6 @@ set_property( TARGET ${target}-static
 
 set( target win32-generator )
 set( _SRC_ msvc_nmake.cpp
-           borland_bmake.cpp
            winmakefile.cpp
            msvc_objectmodel.cpp
            mingw_make.cpp

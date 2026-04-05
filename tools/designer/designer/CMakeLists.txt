@@ -58,7 +58,7 @@ set( ${target}_SOURCES
     paletteeditoradvancedimpl.cpp
     sourcefile.cpp
     wizardeditorimpl.cpp
-    qcompletionedit.cpp
+    tqcompletionedit.cpp
     timestamp.cpp
     formfile.cpp
     widgetaction.cpp

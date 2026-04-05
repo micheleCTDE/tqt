@@ -15,17 +15,17 @@ link_directories()
 ##### dialogs (static)
 
 set( target dialogs )
-set( _SRC_ qprintdialog.cpp
-           qcolordialog.cpp
-           qdialog.cpp
-           qerrormessage.cpp
-           qfiledialog.cpp
-           qfontdialog.cpp
-           qmessagebox.cpp
-           qprogressdialog.cpp
-           qtabdialog.cpp
-           qwizard.cpp
-           qinputdialog.cpp
+set( _SRC_ tqprintdialog.cpp
+           tqcolordialog.cpp
+           tqdialog.cpp
+           tqerrormessage.cpp
+           tqfiledialog.cpp
+           tqfontdialog.cpp
+           tqmessagebox.cpp
+           tqprogressdialog.cpp
+           tqtabdialog.cpp
+           tqwizard.cpp
+           tqinputdialog.cpp
 )
 
 

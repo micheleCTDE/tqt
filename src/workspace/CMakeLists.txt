@@ -11,7 +11,7 @@ link_directories()
 ##### workspace (static)
 
 set( target workspace )
-set( _SRC_ qworkspace.cpp
+set( _SRC_ tqworkspace.cpp
 )
 
 

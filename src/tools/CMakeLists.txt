@@ -13,47 +13,48 @@ link_directories()
 ##### tools (static)
 
 set( target tools )
-set( _SRC_ qdir_unix.cpp
-           qfile_unix.cpp
-           qfileinfo_unix.cpp
-           qmutex_unix.cpp
-           qthreadstorage_unix.cpp
-           qwaitcondition_unix.cpp
-           qlibrary_unix.cpp
-           qbitarray.cpp
-           qbuffer.cpp
-           qcomponentfactory.cpp
-           qcomlibrary.cpp
-           qcstring.cpp
-           qdatastream.cpp
-           qdatetime.cpp
-           qdeepcopy.cpp
-           qdir.cpp
-           qfile.cpp
-           qfileinfo.cpp
-           qgarray.cpp
-           qgcache.cpp
-           qgdict.cpp
-           qglist.cpp
-           qglobal.cpp
-           qgpluginmanager.cpp
-           qgvector.cpp
-           qiodevice.cpp
-           qlibrary.cpp
-           qlocale.cpp
-           qmap.cpp
-           qmutexpool.cpp
-           qptrcollection.cpp
-           qregexp.cpp
-           qstring.cpp
-           qsemaphore.cpp
-           qsettings.cpp
-           qstringlist.cpp
-           qtextstream.cpp
-           qunicodetables.cpp
-           qucom.cpp
-           quuid.cpp
-           ${CMAKE_BINARY_DIR}/src/tools/qconfig.cpp
+set( _SRC_ tqdir_unix.cpp
+           tqfile_unix.cpp
+           tqfileinfo_unix.cpp
+           tqmutex_unix.cpp
+           tqthreadstorage_unix.cpp
+           tqwaitcondition_unix.cpp
+           tqlibrary_unix.cpp
+           tqbitarray.cpp
+           tqbuffer.cpp
+           tqchar.cpp
+           tqcomponentfactory.cpp
+           tqcomlibrary.cpp
+           tqcstring.cpp
+           tqdatastream.cpp
+           tqdatetime.cpp
+           tqdeepcopy.cpp
+           tqdir.cpp
+           tqfile.cpp
+           tqfileinfo.cpp
+           tqgarray.cpp
+           tqgcache.cpp
+           tqgdict.cpp
+           tqglist.cpp
+           tqglobal.cpp
+           tqgpluginmanager.cpp
+           tqgvector.cpp
+           tqiodevice.cpp
+           tqlibrary.cpp
+           tqlocale.cpp
+           tqmap.cpp
+           tqmutexpool.cpp
+           tqptrcollection.cpp
+           tqregexp.cpp
+           tqstring.cpp
+           tqsemaphore.cpp
+           tqsettings.cpp
+           tqstringlist.cpp
+           tqtextstream.cpp
+           tqunicodetables.cpp
+           tqucom.cpp
+           tquuid.cpp
+           ${CMAKE_CURRENT_BINARY_DIR}/tqconfig.cpp
 )
 
 tde_add_library( ${target} STATIC_PIC

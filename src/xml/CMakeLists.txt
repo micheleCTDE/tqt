@@ -11,9 +11,9 @@ link_directories()
 ##### xml (static)
 
 set( target xml )
-set( _SRC_ qxml.cpp
-           qdom.cpp
-           qsvgdevice.cpp
+set( _SRC_ tqxml.cpp
+           tqdom.cpp
+           tqsvgdevice.cpp
 )
 
 

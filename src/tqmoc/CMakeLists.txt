@@ -10,36 +10,36 @@ link_directories()
 
 remove_definitions( -DTQT_THREAD_SUPPORT )
 
+##### tqmoc-tools (static)
 
-##### tmoc-tools (static)
-
-set( target tmoc-tools )
-set( _SRC_ ${CMAKE_SOURCE_DIR}/src/tools/qbuffer.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qptrcollection.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qcstring.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qdatastream.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qdatetime.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qfile.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qdir.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qfileinfo.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qgarray.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qgdict.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qglist.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qglobal.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qgvector.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qiodevice.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qregexp.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qstring.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qlocale.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qunicodetables.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qstringlist.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qtextstream.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qbitarray.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qmap.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qgcache.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qfile_unix.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qdir_unix.cpp
-           ${CMAKE_SOURCE_DIR}/src/tools/qfileinfo_unix.cpp
+set( target tqmoc-tools )
+set( _SRC_ ${CMAKE_SOURCE_DIR}/src/tools/tqbuffer.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqptrcollection.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqchar.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqcstring.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqdatastream.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqdatetime.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqfile.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqdir.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqfileinfo.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqgarray.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqgdict.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqglist.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqglobal.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqgvector.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqiodevice.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqregexp.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqstring.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqlocale.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqunicodetables.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqstringlist.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqtextstream.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqbitarray.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqmap.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqgcache.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqfile_unix.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqdir_unix.cpp
+           ${CMAKE_SOURCE_DIR}/src/tools/tqfileinfo_unix.cpp
 )
 
 tde_add_library( ${target} STATIC_PIC
@@ -56,11 +56,11 @@ set_property( TARGET ${target}-static
 )
 
 
-##### tmoc-codecs (static)
+##### tqmoc-codecs (static)
 
-set( target tmoc-codecs )
-set( _SRC_ ${CMAKE_SOURCE_DIR}/src/codecs/qtextcodec.cpp
-           ${CMAKE_SOURCE_DIR}/src/codecs/qutfcodec.cpp
+set( target tqmoc-codecs )
+set( _SRC_ ${CMAKE_SOURCE_DIR}/src/codecs/tqtextcodec.cpp
+           ${CMAKE_SOURCE_DIR}/src/codecs/tqutfcodec.cpp
 )
 
 tde_add_library( ${target} STATIC_PIC
@@ -77,22 +77,22 @@ set_property( TARGET ${target}-static
 )
 
 
-##### tmoc (executable)
+##### tqmoc (executable)
 
-set( target tmoc )
-set( _SRC_ moc_yacc.cpp )
+set( target tqmoc )
+set( _SRC_ tqmoc_yacc.cpp )
 
 tde_add_executable( ${target}
 
   SOURCES
         ${_SRC_}
   LINK
-     tmoc-tools-static
-     tmoc-codecs-static
+     tqmoc-tools-static
+     tqmoc-codecs-static
 
   DEPENDENCIES
-     tmoc-tools-static
-     tmoc-codecs-static
+     tqmoc-tools-static
+     tqmoc-codecs-static
 
   DESTINATION ${BIN_INSTALL_DIR}
 )

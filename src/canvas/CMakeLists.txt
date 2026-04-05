@@ -11,7 +11,7 @@ link_directories()
 ##### canvas (static)
 
 set( target canvas )
-set( _SRC_ qcanvas.cpp )
+set( _SRC_ tqcanvas.cpp )
 
 
 tde_add_library( ${target} STATIC_PIC

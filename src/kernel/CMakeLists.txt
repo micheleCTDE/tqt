@@ -32,116 +32,115 @@ link_directories()
 ##### kernel (static)
 
 set( target kernel )
-set( _SRC_ qtaddons_x11.cpp
-           tqttdeintegration_x11.cpp
-           qapplication_x11.cpp
-           qclipboard_x11.cpp
-           qcolor_x11.cpp
-           qcursor_x11.cpp
-           qdnd_x11.cpp
-           qdesktopwidget_x11.cpp
-           qfont_x11.cpp
-           qmotifdnd_x11.cpp
-           qpixmap_x11.cpp
-           qpaintdevice_x11.cpp
-           qpainter_x11.cpp
-           qregion_x11.cpp
-           qwidget_x11.cpp
-           qwidgetcreate_x11.cpp
-           qfontengine_x11.cpp
-           qprinter_unix.cpp
-           qpsprinter.cpp
-           qprocess_unix.cpp
-           qthread_unix.cpp
-           qabstractlayout.cpp
-           qucomextra.cpp
-           qaccel.cpp
-           qapplication.cpp
-           qasyncimageio.cpp
-           qasyncio.cpp
-           qbitmap.cpp
-           qclipboard.cpp
-           qcolor.cpp
-           qcolor_p.cpp
-           qconnection.cpp
-           qcursor.cpp
-           qdragobject.cpp
-           qdrawutil.cpp
-           qdropsite.cpp
-           qevent.cpp
-           qeventloop.cpp
-           qfocusdata.cpp
-           qfont.cpp
-           qfontdatabase.cpp
-           qguardedptr.cpp
-           qiconset.cpp
-           qimage.cpp
-           qimageformatplugin.cpp
-           qkeysequence.cpp
-           qlayout.cpp
-           qlayoutengine.cpp
-           qtranslator.cpp
-           qmetaobject.cpp
-           qmime.cpp
-           qmovie.cpp
-           qnetworkprotocol.cpp
-           qobject.cpp
-           qobjectcleanuphandler.cpp
-           qpainter.cpp
-           qpalette.cpp
-           qpaintdevicemetrics.cpp
-           qpicture.cpp
-           qpixmap.cpp
-           qpixmapcache.cpp
-           qpointarray.cpp
-           qpoint.cpp
-           qpolygonscanner.cpp
-           qprinter.cpp
-           qprocess.cpp
-           qrect.cpp
-           qregion.cpp
-           qsignal.cpp
-           qsignalmapper.cpp
-           qsize.cpp
-           qsizegrip.cpp
-           qstyle.cpp
-           qsocketnotifier.cpp
-           qstylesheet.cpp
-           qthread.cpp
-           qtimer.cpp
-           qurl.cpp
-           qlocalfs.cpp
-           qurloperator.cpp
-           qurlinfo.cpp
-           qwidget.cpp
-           qwmatrix.cpp
-           qvariant.cpp
-           qrichtext.cpp
-           qinternal.cpp
-           qrichtext_p.cpp
-           qgplugin.cpp
-           qsimplerichtext.cpp
-           qscriptengine.cpp
-           qtextlayout.cpp
-           qtextengine.cpp
-           qaccessible.cpp
+set( _SRC_ tqttdeintegration_x11.cpp
+           tqapplication_x11.cpp
+           tqclipboard_x11.cpp
+           tqcolor_x11.cpp
+           tqcursor_x11.cpp
+           tqdnd_x11.cpp
+           tqdesktopwidget_x11.cpp
+           tqfont_x11.cpp
+           tqmotifdnd_x11.cpp
+           tqpixmap_x11.cpp
+           tqpaintdevice_x11.cpp
+           tqpainter_x11.cpp
+           tqregion_x11.cpp
+           tqwidget_x11.cpp
+           tqwidgetcreate_x11.cpp
+           tqfontengine_x11.cpp
+           tqprinter_unix.cpp
+           tqpsprinter.cpp
+           tqprocess_unix.cpp
+           tqthread_unix.cpp
+           tqabstractlayout.cpp
+           tqucomextra.cpp
+           tqaccel.cpp
+           tqapplication.cpp
+           tqasyncimageio.cpp
+           tqasyncio.cpp
+           tqbitmap.cpp
+           tqclipboard.cpp
+           tqcolor.cpp
+           tqcolor_p.cpp
+           tqconnection.cpp
+           tqcursor.cpp
+           tqdragobject.cpp
+           tqdrawutil.cpp
+           tqdropsite.cpp
+           tqevent.cpp
+           tqeventloop.cpp
+           tqfocusdata.cpp
+           tqfont.cpp
+           tqfontdatabase.cpp
+           tqguardedptr.cpp
+           tqiconset.cpp
+           tqimage.cpp
+           tqimageformatplugin.cpp
+           tqkeysequence.cpp
+           tqlayout.cpp
+           tqlayoutengine.cpp
+           tqtranslator.cpp
+           tqmetaobject.cpp
+           tqmime.cpp
+           tqmovie.cpp
+           tqnetworkprotocol.cpp
+           tqobject.cpp
+           tqobjectcleanuphandler.cpp
+           tqpainter.cpp
+           tqpalette.cpp
+           tqpaintdevicemetrics.cpp
+           tqpicture.cpp
+           tqpixmap.cpp
+           tqpixmapcache.cpp
+           tqpointarray.cpp
+           tqpoint.cpp
+           tqpolygonscanner.cpp
+           tqprinter.cpp
+           tqprocess.cpp
+           tqrect.cpp
+           tqregion.cpp
+           tqsignal.cpp
+           tqsignalmapper.cpp
+           tqsize.cpp
+           tqsizegrip.cpp
+           tqstyle.cpp
+           tqsocketnotifier.cpp
+           tqstylesheet.cpp
+           tqthread.cpp
+           tqtimer.cpp
+           tqurl.cpp
+           tqlocalfs.cpp
+           tqurloperator.cpp
+           tqurlinfo.cpp
+           tqwidget.cpp
+           tqwmatrix.cpp
+           tqvariant.cpp
+           tqrichtext.cpp
+           tqinternal.cpp
+           tqrichtext_p.cpp
+           tqgplugin.cpp
+           tqsimplerichtext.cpp
+           tqscriptengine.cpp
+           tqtextlayout.cpp
+           tqtextengine.cpp
+           tqaccessible.cpp
 )
 
 if( WITH_MODULE_INPUTMETHOD )
     list( APPEND _SRC_
-        qinputcontext.cpp
-        qinputcontext_x11.cpp
+        tqinputcontext.cpp
+        tqinputcontext_x11.cpp
     )
 endif()
 
 if( WITH_SOUND )
-    list( APPEND _SRC_ qsound.cpp qsound_x11.cpp )
+    list( APPEND _SRC_ tqsound.cpp tqsound_x11.cpp )
 endif()
 
 if( WITH_GLIBMAINLOOP )
-    list( APPEND _SRC_ qeventloop_x11_glib.cpp qeventloop_unix_glib.cpp )
+    list( APPEND _SRC_ tqeventloop_x11_glib.cpp tqeventloop_unix_glib.cpp )
  else()
-    list( APPEND _SRC_ qeventloop_x11.cpp qeventloop_unix.cpp )
+    list( APPEND _SRC_ tqeventloop_x11.cpp tqeventloop_unix.cpp )
 endif()
 
 if( WITH_XFT )
@@ -149,8 +148,8 @@ if( WITH_XFT )
 endif()
 
 set( _EXTRA_HEADERS_
-    ntqdesktopwidget.h
-    ntqsessionmanager.h
+    tqdesktopwidget.h
+    tqsessionmanager.h
 )
 
 # Setup optional image formats support
@@ -165,7 +164,7 @@ foreach( _imgfmt PNG JPEG MNG )
     if( BUILD_IMGFMT_PLUGIN_${_imgfmt} )
         string( TOLOWER "plugins/src/imageformats/${_imgfmt}/main.cpp" _plugin_main_src )
         set( _plugin_main_src ${CMAKE_SOURCE_DIR}/${_plugin_main_src} )
-        string( TOLOWER "q${_imgfmt}" _plugin_lib )
+        string( TOLOWER "tq${_imgfmt}" _plugin_lib )
         tde_add_library( ${_plugin_lib} SHARED
           SOURCES ${_plugin_main_src}
           LINK tqt-mt-shared ${_${_imgfmt}_libraries}
@@ -173,7 +172,7 @@ foreach( _imgfmt PNG JPEG MNG )
         )
         tqt_automoc( ${_plugin_lib}-shared )
      elseif( WITH_IMGFMT_${_imgfmt} )
-        string( TOLOWER "q${_imgfmt}io.cpp" _imgfmt_io_src )
+        string( TOLOWER "tq${_imgfmt}io.cpp" _imgfmt_io_src )
         list( APPEND _SRC_ ${_imgfmt_io_src} )
         list( APPEND _img_libraries ${_${_imgfmt}_libraries} )
     endif()

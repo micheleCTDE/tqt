@@ -95,7 +95,7 @@ option( WITH_IMMODULE_EXTENSIONS "Enable immodule extensions support" OFF ) # br
 option( BUILD_ALL           "Build all"                        ON )
 option( BUILD_LIB           "Build the tqt library itself"     ${BUILD_ALL} )
 option( BUILD_TQMAKE        "Build the tqmake executable"      ${BUILD_ALL} )
-option( BUILD_TMOC          "Build the tmoc executable"        ${BUILD_ALL} )
+option( BUILD_TQMOC         "Build the tqmoc executable"       ${BUILD_ALL} )
 option( BUILD_TOOLS         "Build various other tools"        ${BUILD_ALL} )
 option( BUILD_TUTORIAL      "Build the tutorials"              ${BUILD_ALL} )
 option( BUILD_EXAMPLE       "Build the examples"               ${BUILD_ALL} )
@@ -255,7 +255,7 @@ set( CMAKE_MODULE_LINKER_FLAGS "${CMAKE_MODULE_LINKER_FLAGS} -Wl,--no-undefined"
 
 add_subdirectory( src )
 tde_conditional_add_subdirectory( BUILD_TQMAKE       qmake        )
-tde_conditional_add_subdirectory( BUILD_TMOC         src/moc      )
+tde_conditional_add_subdirectory( BUILD_TQMOC        src/tqmoc    )
 tde_conditional_add_subdirectory( BUILD_TOOLS        tools        )
 tde_conditional_add_subdirectory( BUILD_TUTORIAL     tutorial     )
 tde_conditional_add_subdirectory( BUILD_EXAMPLE      examples     )
@@ -268,9 +268,9 @@ endif()
 
 ##### write configure files
 
-configure_file( src/tools/qconfig.cpp.cmake src/tools/qconfig.cpp @ONLY )
-configure_file( include/ntqconfig.h.cmake   include/ntqconfig.h   @ONLY )
-configure_file( include/ntqmodules.h.cmake  include/ntqmodules.h  @ONLY )
+configure_file( src/tools/tqconfig.cpp.cmake src/tools/tqconfig.cpp @ONLY )
+configure_file( include/tqconfig.h.cmake   include/tqconfig.h   @ONLY )
+configure_file( include/tqmodules.h.cmake  include/tqmodules.h  @ONLY )
 
 
 ##### install mkspecs

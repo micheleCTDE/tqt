@@ -11,7 +11,7 @@ link_directories()
 ##### table (static)
 
 set( target table )
-set( _SRC_ qtable.cpp
+set( _SRC_ tqtable.cpp
 )
 
 

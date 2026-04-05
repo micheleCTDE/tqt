@@ -3,7 +3,7 @@
 
 // Get TQt defines/settings
 
-#include "ntqglobal.h"
+#include "tqglobal.h"
 
 // This will make gcc much happier with our code
 #if defined(__gnu_linux__) && !defined(_DEFAULT_SOURCE)

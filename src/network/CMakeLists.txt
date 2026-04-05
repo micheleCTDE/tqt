@@ -13,15 +13,15 @@ link_directories()
 ##### network (static)
 
 set( target network )
-set( _SRC_ qdns.cpp
-           qftp.cpp
-           qhostaddress.cpp
-           qhttp.cpp
-           qnetwork.cpp
-           qserversocket.cpp
-           qsocket.cpp
-           qsocketdevice.cpp
-           qsocketdevice_unix.cpp
+set( _SRC_ tqdns.cpp
+           tqftp.cpp
+           tqhostaddress.cpp
+           tqhttp.cpp
+           tqnetwork.cpp
+           tqserversocket.cpp
+           tqsocket.cpp
+           tqsocketdevice.cpp
+           tqsocketdevice_unix.cpp
 )
 
 tde_add_library( ${target} STATIC_PIC

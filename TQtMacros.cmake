@@ -242,9 +242,9 @@ macro( tqt_automoc )
     tde_message_fatal( "The specified target does not exists." )
   endif()
 
-  # check tmoc executable
-  if( NOT TMOC_EXECUTABLE )
-    tde_message_fatal( "tmoc is required but not found" )
+  # check tqmoc executable
+  if( NOT TQMOC_EXECUTABLE )
+    tde_message_fatal( "tqmoc is required but not found" )
   endif()
 
   # get list of sources of specified target
@@ -270,7 +270,7 @@ macro( tqt_automoc )
         set( _moc_file_relative "${_src_path_relative}/${_src_filename}.moc" )
         set( _moc_file "${CMAKE_BINARY_DIR}/${_moc_file_relative}" )
         add_custom_command( OUTPUT "${_moc_file}"
-          COMMAND "${TMOC_EXECUTABLE}" "${_src_file}" -o "${_moc_file}"
+          COMMAND "${TQMOC_EXECUTABLE}" "${_src_file}" -o "${_moc_file}"
           COMMENT "Generating ${_moc_file_relative}"
           DEPENDS "${_src_file}" )
         set_property( SOURCE "${_src_file}" APPEND PROPERTY OBJECT_DEPENDS "${_moc_file}" )
@@ -294,7 +294,7 @@ macro( tqt_automoc )
 
     # moc-ing source
     add_custom_command( OUTPUT ${_moc_file}
-      COMMAND "${TMOC_EXECUTABLE}" "${_inc}" -o "${_moc_file}"
+      COMMAND "${TQMOC_EXECUTABLE}" "${_inc}" -o "${_moc_file}"
       COMMENT "Generating ${_moc_file_relative}"
       DEPENDS "${_inc}"
     )
@@ -381,8 +381,8 @@ function(tqt_uic_embed)
     tde_message_fatal( "The specified target does not exists." )
    elseif( NOT _files )
     tde_message_fatal( "At least one file to embed must be specified" )
-   elseif( NOT TMOC_EXECUTABLE )
-    tde_message_fatal( "tmoc is required but not found" )
+   elseif( NOT TQMOC_EXECUTABLE )
+    tde_message_fatal( "tqmoc is required but not found" )
   endif( )
 
   # default for _project
@@ -399,7 +399,7 @@ function(tqt_uic_embed)
   get_filename_component( _output ${_output} ABSOLUTE )
 
   add_custom_command( OUTPUT "${_output}"
-    COMMAND "${UIC_EXECUTABLE}"
+    COMMAND "${TQUIC_EXECUTABLE}"
       -embed "${_project}" ${_files}
       -o "${_output}"
     WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}

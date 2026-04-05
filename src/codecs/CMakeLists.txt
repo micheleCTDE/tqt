@@ -12,26 +12,26 @@ link_directories()
 ##### codecs (static)
 
 set( target codecs )
-set( _SRC_ qbig5codec.cpp
-           qeucjpcodec.cpp
-           qeuckrcodec.cpp
-           qisciicodec.cpp
-           qgb18030codec.cpp
-           qjiscodec.cpp
-           qjpunicode.cpp
-           qrtlcodec.cpp
-           qsjiscodec.cpp
-           qtextcodec.cpp
-           qtsciicodec.cpp
-           qutfcodec.cpp
-           qtextcodecfactory.cpp
-           qtextcodecplugin.cpp
-           qfontcncodec.cpp
-           qfonthkcodec.cpp
-           qfontjpcodec.cpp
-           qfontkrcodec.cpp
-           qfontlaocodec.cpp
-           qfonttwcodec.cpp
+set( _SRC_ tqbig5codec.cpp
+           tqeucjpcodec.cpp
+           tqeuckrcodec.cpp
+           tqisciicodec.cpp
+           tqgb18030codec.cpp
+           tqjiscodec.cpp
+           tqjpunicode.cpp
+           tqhebrewcodec.cpp
+           tqsjiscodec.cpp
+           tqtextcodec.cpp
+           tqtsciicodec.cpp
+           tqutfcodec.cpp
+           tqtextcodecfactory.cpp
+           tqtextcodecplugin.cpp
+           tqfontcncodec.cpp
+           tqfonthkcodec.cpp
+           tqfontjpcodec.cpp
+           tqfontkrcodec.cpp
+           tqfontlaocodec.cpp
+           tqfonttwcodec.cpp
 )
 
 

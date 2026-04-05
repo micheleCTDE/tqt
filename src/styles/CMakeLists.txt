@@ -12,19 +12,19 @@ link_directories()
 ##### styles (static)
 
 set( target styles )
-set( _SRC_ qcommonstyle.cpp
-           qstyleplugin.cpp
-           qstylefactory.cpp
+set( _SRC_ tqcommonstyle.cpp
+           tqstyleplugin.cpp
+           tqstylefactory.cpp
 )
 
-set( _STYLE_MOTIF_SRC_     qmotifstyle.cpp     )
-set( _STYLE_WINDOWS_SRC_   qwindowsstyle.cpp   )
-set( _STYLE_CDE_SRC_       qcdestyle.cpp       )
-set( _STYLE_MOTIFPLUS_SRC_ qmotifplusstyle.cpp )
-set( _STYLE_SGI_SRC_       qsgistyle.cpp       )
-set( _STYLE_COMPACT_SRC_   qcompactstyle.cpp   )
-set( _STYLE_INTERLACE_SRC_ qinterlacestyle.cpp )
-set( _STYLE_PLATINUM_SRC_  qplatinumstyle.cpp  )
+set( _STYLE_MOTIF_SRC_     tqmotifstyle.cpp     )
+set( _STYLE_WINDOWS_SRC_   tqwindowsstyle.cpp   )
+set( _STYLE_CDE_SRC_       tqcdestyle.cpp       )
+set( _STYLE_MOTIFPLUS_SRC_ tqmotifplusstyle.cpp )
+set( _STYLE_SGI_SRC_       tqsgistyle.cpp       )
+set( _STYLE_COMPACT_SRC_   tqcompactstyle.cpp   )
+set( _STYLE_INTERLACE_SRC_ tqinterlacestyle.cpp )
+set( _STYLE_PLATINUM_SRC_  tqplatinumstyle.cpp  )
 
 # setup style dependencies
 set( _STYLE_CDE_DEPEND_       MOTIF   )

@@ -13,7 +13,7 @@ link_directories()
 
 ##### prepare includes
 
-tqt_install_includes( ntqwidgetfactory.h )
+tqt_install_includes( tqwidgetfactory.h )
 
 
 ##### tqui (shared)
@@ -21,7 +21,7 @@ tqt_install_includes( ntqwidgetfactory.h )
 set( target tqui )
 
 set( ${target}_SOURCES
-    qwidgetfactory.cpp
+    tqwidgetfactory.cpp
     ../shared/domtool.cpp
     ../shared/uib.cpp
 )

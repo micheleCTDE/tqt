@@ -302,7 +302,7 @@ if( TQT_PLATFORM STREQUAL "local" )
 endif()
 
 
-##### variables to generate <ntqconfig.h> (include folder)
+##### variables to generate <tqconfig.h> (include folder)
 
 set( _TQT_CONFIG_STRING "${TQT_CONFIG}-config" )
 set( _HOST_SYSTEM_PROCESSOR ${CMAKE_HOST_SYSTEM_PROCESSOR} )
@@ -331,16 +331,16 @@ endif()
 
 ##### build utilities
 
-if( BUILD_TMOC )
-    set( TMOC_EXECUTABLE $<TARGET_FILE:tmoc> CACHE INTERNAL "" )
-    set( MOC_EXECUTABLE $<TARGET_FILE:tmoc> CACHE INTERNAL "" )
+if( BUILD_TQMOC )
+    set( TQMOC_EXECUTABLE $<TARGET_FILE:tqmoc> CACHE INTERNAL "" )
+    set( MOC_EXECUTABLE $<TARGET_FILE:tqmoc> CACHE INTERNAL "" )
 else()
-    find_program( TMOC_EXECUTABLE NAMES tmoc tqmoc REQUIRED )
-    set( MOC_EXECUTABLE "${TMOC_EXECUTABLE}" CACHE INTERNAL "" )
+    find_program( TQMOC_EXECUTABLE NAMES tqmoc REQUIRED )
+    set( MOC_EXECUTABLE "${TQMOC_EXECUTABLE}" CACHE INTERNAL "" )
 endif()
 
 if( BUILD_TOOLS )
-    set( UIC_EXECUTABLE $<TARGET_FILE:tquic> CACHE INTERNAL "" )
+    set( TQUIC_EXECUTABLE $<TARGET_FILE:tquic> CACHE INTERNAL "" )
 endif()
 
 

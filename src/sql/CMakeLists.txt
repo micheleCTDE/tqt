@@ -18,35 +18,35 @@ link_directories()
 ##### sql (static)
 
 set( target sql )
-set( _SRC_ qsqlquery.cpp
-           qsqldatabase.cpp
-           qsqlfield.cpp
-           qsqlrecord.cpp
-           qsqlform.cpp
-           qsqlcursor.cpp
-           qeditorfactory.cpp
-           qsqleditorfactory.cpp
-           qsqldriver.cpp
-           qsqlextension_p.cpp
-           qsqldriverplugin.cpp
-           qsqlerror.cpp
-           qsqlresult.cpp
-           qsqlindex.cpp
-           qsqlpropertymap.cpp
-           qsqlmanager_p.cpp
-           qdatatable.cpp
-           qdataview.cpp
-           qdatabrowser.cpp
-           qsqlselectcursor.cpp
-           ./drivers/cache/qsqlcachedresult.cpp
+set( _SRC_ tqsqlquery.cpp
+           tqsqldatabase.cpp
+           tqsqlfield.cpp
+           tqsqlrecord.cpp
+           tqsqlform.cpp
+           tqsqlcursor.cpp
+           tqeditorfactory.cpp
+           tqsqleditorfactory.cpp
+           tqsqldriver.cpp
+           tqsqlextension_p.cpp
+           tqsqldriverplugin.cpp
+           tqsqlerror.cpp
+           tqsqlresult.cpp
+           tqsqlindex.cpp
+           tqsqlpropertymap.cpp
+           tqsqlmanager_p.cpp
+           tqdatatable.cpp
+           tqdataview.cpp
+           tqdatabrowser.cpp
+           tqsqlselectcursor.cpp
+           ./drivers/cache/tqsqlcachedresult.cpp
 )
 
-set( _PSQL_src    drivers/psql/qsql_psql.cpp       )
-set( _MYSQL_src   drivers/mysql/qsql_mysql.cpp     )
-set( _ODBC_src    drivers/odbc/qsql_odbc.cpp       )
-set( _IBASE_src   drivers/ibase/qsql_ibase.cpp     )
-set( _SQLITE_src  drivers/sqlite/qsql_sqlite.cpp   )
-set( _SQLITE3_src drivers/sqlite3/qsql_sqlite3.cpp )
+set( _PSQL_src    drivers/psql/tqsql_psql.cpp       )
+set( _MYSQL_src   drivers/mysql/tqsql_mysql.cpp     )
+set( _ODBC_src    drivers/odbc/tqsql_odbc.cpp       )
+set( _IBASE_src   drivers/ibase/tqsql_ibase.cpp     )
+set( _SQLITE_src  drivers/sqlite/tqsql_sqlite.cpp   )
+set( _SQLITE3_src drivers/sqlite3/tqsql_sqlite3.cpp )
 
 set( _PSQL_libraries    ${PostgreSQL_LIBRARIES} )
 set( _MYSQL_libraries   ${MYSQL_LIBRARIES}      )

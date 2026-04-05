@@ -88,8 +88,8 @@ install(
 
 install(
     FILES
-      ${CMAKE_BINARY_DIR}/include/ntqconfig.h
-      ${CMAKE_BINARY_DIR}/include/ntqmodules.h
+      ${CMAKE_BINARY_DIR}/include/tqconfig.h
+      ${CMAKE_BINARY_DIR}/include/tqmodules.h
 
     DESTINATION
       ${QT_INSTALL_HEADERS}

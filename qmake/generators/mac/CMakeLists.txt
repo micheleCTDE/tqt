@@ -14,7 +14,7 @@ link_directories()
 ##### mac-generator (static)
 
 set( target mac-generator )
-set( _SRC_ metrowerks_xml.cpp pbuilder_pbx.cpp )
+set( _SRC_ pbuilder_pbx.cpp )
 
 tde_add_library( ${target} STATIC_PIC
 
