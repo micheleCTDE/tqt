@@ -2687,9 +2687,7 @@ static GC create_gc( int scrn, bool monochrome )
 GC tqt_xget_readonly_gc( int scrn, bool monochrome )	// get read-only GC
 {
     if ( scrn < 0 || scrn >= appScreenCount ) {
-	tqDebug("invalid screen %d %d", scrn, appScreenCount );
-	TQWidget* bla = 0;
-	bla->setName("hello");
+	tqFatal("invalid screen %d %d", scrn, appScreenCount );
     }
     GC gc;
     if ( monochrome ) {
@@ -2711,9 +2709,7 @@ GC tqt_xget_readonly_gc( int scrn, bool monochrome )	// get read-only GC
 GC tqt_xget_temp_gc( int scrn, bool monochrome )		// get temporary GC
 {
     if ( scrn < 0 || scrn >= appScreenCount ) {
-	tqDebug("invalid screen (tmp) %d %d", scrn, appScreenCount );
-	TQWidget* bla = 0;
-	bla->setName("hello");
+	tqFatal("invalid screen (tmp) %d %d", scrn, appScreenCount );
     }
     GC gc;
     if ( monochrome ) {
