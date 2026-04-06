@@ -67,7 +67,7 @@ class TQString;
 #endif
 
 #ifdef TQ_WS_WIN
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #endif
 
 class TQInputContext

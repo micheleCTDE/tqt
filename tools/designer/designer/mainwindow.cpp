@@ -825,7 +825,7 @@ void MainWindow::helpAboutTQt()
 }
 
 #if defined(_WS_WIN_)
-#include <qt_windows.h>
+#include <tqt_windows.h>
 #include <tqprocess.h>
 #endif
 

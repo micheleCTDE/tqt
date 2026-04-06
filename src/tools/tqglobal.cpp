@@ -167,7 +167,7 @@ bool tqSysInfo( int *wordSize, bool *bigEndian )
 
 #if defined(Q_OS_MAC)
 
-#include "qt_mac.h"
+#include "tqt_mac.h"
 
 // This function has descended from Apple Source Code (FSpLocationFromFullPath),
 // but changes have been made. [Creates a minimal alias from the full pathname]
@@ -257,7 +257,7 @@ bool qt_winunicode;
   DWORD tqt_cever = 0;
 # endif // Q_OS_TEMP
 
-#include "qt_windows.h"
+#include "tqt_windows.h"
 
 int qWinVersion()
 {

@@ -42,7 +42,7 @@
 #include <tqsplashscreen.h>
 
 #ifdef TQ_WS_WIN
-#include <qt_windows.h>
+#include <tqt_windows.h>
 #include <process.h>
 #endif
 

@@ -56,7 +56,7 @@
 #include "tqaccessible.h"
 #endif
 #if defined( Q_OS_TEMP )
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #endif
 
 /*!

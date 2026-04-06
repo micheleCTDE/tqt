@@ -38,7 +38,7 @@
 
 #if defined(TQT_THREAD_SUPPORT)
 
-#include "qt_windows.h"
+#include "tqt_windows.h"
 
 #include <private/tqcriticalsection_p.h>
 

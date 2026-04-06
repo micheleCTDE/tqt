@@ -62,7 +62,7 @@ TQM_EXPORT_OPENGL inline const char *qGLVersion() {
 #endif
 
 #if defined(TQ_WS_WIN)
-# include "qt_windows.h"
+# include "tqt_windows.h"
 #endif
 
 #if defined(TQ_WS_MAC)

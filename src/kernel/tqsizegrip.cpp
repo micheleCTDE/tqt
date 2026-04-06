@@ -51,7 +51,7 @@
 extern Atom tqt_sizegrip;			// defined in tqapplication_x11.cpp
 #elif defined (TQ_WS_WIN )
 #include "tqobjectlist.h"
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #elif defined(TQ_WS_MAC)
 bool qt_mac_update_sizer(TQWidget *, int); //tqwidget_mac.cpp
 #endif

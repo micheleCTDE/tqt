@@ -48,7 +48,7 @@
 #ifndef Q_OS_TEMP
 #include <locale.h>
 #else
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #endif
 
 /*!

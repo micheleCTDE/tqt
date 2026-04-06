@@ -111,7 +111,7 @@ static void restoreCursors( TQWidget *start, FormWindow *fw )
 }
 
 #if defined(TQ_WS_WIN32) // #### needed for the workaround for repaint problem on windows
-#include <qt_windows.h>
+#include <tqt_windows.h>
 static void flickerfree_update( TQWidget *w )
 {
     InvalidateRect( w->winId(), 0, false );

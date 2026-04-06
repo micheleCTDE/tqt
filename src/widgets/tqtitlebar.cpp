@@ -59,7 +59,7 @@
 #include "tqworkspace.h"
 #endif
 #if defined(TQ_WS_WIN)
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #endif
 
 #ifndef TQT_NO_TOOLTIP

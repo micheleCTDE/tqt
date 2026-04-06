@@ -63,7 +63,7 @@
 #include "tqaccessible.h"
 #endif
 #if defined(TQ_WS_WIN)
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #include "tqinputcontext_p.h"
 #endif
 #include "tqfontdata_p.h"

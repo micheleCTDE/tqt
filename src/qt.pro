@@ -118,8 +118,8 @@ include($$KERNEL_CPP/qt_compat.pri)
 
 #platforms
 x11:include($$KERNEL_CPP/tqt_x11.pri)
-mac:include($$KERNEL_CPP/qt_mac.pri)
-win32:include($$KERNEL_CPP/qt_win.pri)
+mac:include($$KERNEL_CPP/tqt_mac.pri)
+win32:include($$KERNEL_CPP/tqt_win.pri)
 
 #modules
 include($$KERNEL_CPP/qt_kernel.pri)

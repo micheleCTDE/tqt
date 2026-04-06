@@ -114,7 +114,7 @@
 #include <ctype.h>
 
 #ifdef TQ_WS_MAC
-#include "qt_mac.h"
+#include "tqt_mac.h"
 extern TQString qt_mac_precomposeFileName(const TQString &); // tqglobal.cpp
 #undef check
 #endif

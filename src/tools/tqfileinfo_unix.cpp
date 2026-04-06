@@ -46,7 +46,7 @@
 
 #include <limits.h>
 #if defined(Q_OS_MAC)
-# include <qt_mac.h>
+# include <tqt_mac.h>
 #endif
 #if defined(Q_OS_HURD)
 # include <stdlib.h>

@@ -53,7 +53,7 @@
 #include "tqstyle.h"
 #include "tqlistview.h"
 #ifdef TQ_WS_MAC
-# include "qt_mac.h"
+# include "tqt_mac.h"
 #endif
 
 static const int coord_limit = 4000;

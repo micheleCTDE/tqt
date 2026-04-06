@@ -69,7 +69,7 @@
 #include <locale.h>
 #endif
 #if defined(TQ_WS_WIN)
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #endif
 #if defined(Q_OS_LINUX)
 #include <sys/mman.h>

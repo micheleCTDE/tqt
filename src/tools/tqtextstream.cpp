@@ -53,7 +53,7 @@
 #endif
 
 #if defined(Q_OS_WIN32)
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #endif
 
 /*!

@@ -48,7 +48,7 @@
 #include <signal.h>
 
 #if defined(TQ_WS_WIN)
-#include <qt_windows.h>
+#include <tqt_windows.h>
 #include <process.h>
 #endif
 

@@ -41,7 +41,7 @@
 #include "tqglobal.h"
 #if defined(TQ_WS_WIN)
     // needed for bsearch on some platforms
-#   include "qt_windows.h"
+#   include "tqt_windows.h"
 #endif
 
 #define	 TQGARRAY_CPP

@@ -75,7 +75,7 @@ class TQTextFormatCollection;
 const int border_tolerance = 2;
 
 #ifdef TQ_WS_WIN
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #endif
 
 #define TQChar_linesep TQChar(0x2028U)

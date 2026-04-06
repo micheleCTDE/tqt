@@ -63,7 +63,7 @@
 #include "tqstringlist.h"
 #include "tqstyle.h"
 #ifdef TQ_WS_MACX
-#  include "qt_mac.h"
+#  include "tqt_mac.h"
 #endif
 
 class TQHideDock;

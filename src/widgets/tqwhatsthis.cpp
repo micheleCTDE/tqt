@@ -55,7 +55,7 @@
 #include "tqaccessible.h"
 #endif
 #if defined(TQ_WS_WIN)
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #ifndef SPI_GETDROPSHADOW
 #define SPI_GETDROPSHADOW                   0x1024
 #endif

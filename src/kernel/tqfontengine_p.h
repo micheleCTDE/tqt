@@ -42,7 +42,7 @@
 #endif // QT_H
 
 #ifdef TQ_WS_WIN
-#include "qt_windows.h"
+#include "tqt_windows.h"
 #include "tqptrdict.h"
 #endif
 
@@ -462,7 +462,7 @@ private:
 #endif // TQT_NO_XFTFREETYPE
 
 #elif defined( TQ_WS_MAC )
-#include "qt_mac.h"
+#include "tqt_mac.h"
 #include <tqmap.h>
 #include <tqcache.h>
 
