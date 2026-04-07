@@ -229,7 +229,8 @@ void TQGridView::ensureCellVisible( int row, int column )
 
 void TQGridView::paintEmptyArea( TQPainter *p, int cx ,int cy, int cw, int ch)
 {
-    if ( gridSize().width() >= contentsWidth() && gridSize().height() >= contentsHeight() )
+    // If the redrawn area is fully contained within the table there is no empty area to redraw
+    if ( cx+cw <= gridSize().width() && cy+ch <= gridSize().height() )
 	return;
     // Region of the rect we should draw
     contentsToViewport( cx, cy, cx, cy );
