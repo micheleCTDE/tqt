@@ -57,10 +57,10 @@
 #ifndef QT_H
 #endif // QT_H 
 
-extern void qt_format_text( const TQFont& f, const TQRect &r,
-			    int tf, const TQString& str, int len, TQRect *brect,
-			    int tabstops, int* tabarray, int tabarraylen,
-			    TQTextParag **internal, TQPainter* painter );
+extern void tqt_format_text( const TQFont& f, const TQRect &r,
+			     int tf, const TQString& str, int len, TQRect *brect,
+			     int tabstops, int* tabarray, int tabarraylen,
+			     TQTextParag **internal, TQPainter* painter );
 
 
 #endif

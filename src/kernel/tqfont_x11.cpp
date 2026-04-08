@@ -72,7 +72,7 @@
 TQ_EXPORT bool tqt_has_xft = false;
 
 #ifndef TQT_NO_XFTFREETYPE
-TQt::HANDLE qt_xft_handle(const TQFont &font)
+TQt::HANDLE tqt_xft_handle(const TQFont &font)
 {
     TQFontEngine *engine = font.d->engineForScript( TQFontPrivate::defaultScript );
     if (engine->type() != TQFontEngine::Xft)

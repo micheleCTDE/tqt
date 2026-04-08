@@ -48,7 +48,7 @@
 #include <stdlib.h>
 
 // inline TQRect::setCoords
-inline void qt_setCoords( TQRect *r, int xp1, int yp1, int xp2, int yp2 )
+inline void tqt_setCoords( TQRect *r, int xp1, int yp1, int xp2, int yp2 )
 {
     r->x1 = (TQCOORD)xp1;
     r->y1 = (TQCOORD)yp1;
@@ -339,7 +339,7 @@ miSetExtents (TQRegionPrivate *pReg)
 
     if (pReg->numRects == 0)
     {
-	qt_setCoords(&pReg->extents, 0, 0, 0, 0);
+	tqt_setCoords(&pReg->extents, 0, 0, 0, 0);
 	return;
     }
 
@@ -445,7 +445,7 @@ miIntersectO (TQRegionPrivate *pReg, TQRect *r1, TQRect *r1End,
 	    Q_ASSERT(y1<=y2);
 
 	    MEMCHECK(pReg, pNextRect, pReg->rects)
-	    qt_setCoords( pNextRect, x1, y1, x2, y2 );
+	    tqt_setCoords( pNextRect, x1, y1, x2, y2 );
 	    pReg->numRects++;
 	    pNextRect++;
 	}
@@ -964,7 +964,7 @@ miUnionNonO (TQRegionPrivate *pReg, TQRect * r,
     {
 	Q_ASSERT(r->left() <= r->right());
 	MEMCHECK(pReg, pNextRect, pReg->rects)
-	qt_setCoords( pNextRect, r->left(), y1, r->right(), y2 );
+	tqt_setCoords( pNextRect, r->left(), y1, r->right(), y2 );
 	pReg->numRects++;
 	pNextRect++;
 
@@ -1011,7 +1011,7 @@ miUnionO (TQRegionPrivate *pReg, TQRect *r1, TQRect *r1End,
 	}  \
     } else { \
 	MEMCHECK(pReg, pNextRect, pReg->rects)  \
-	qt_setCoords( pNextRect, r->left(), y1, r->right(), y2 ); \
+	tqt_setCoords( pNextRect, r->left(), y1, r->right(), y2 ); \
 	pReg->numRects++;  \
         pNextRect++;  \
     }  \
@@ -1091,11 +1091,11 @@ static void UnionRegion(TQRegionPrivate *reg1, TQRegionPrivate *reg2, TQRegionPr
     miRegionOp (newReg, reg1, reg2, (voidProcp) miUnionO,
     		(voidProcp) miUnionNonO, (voidProcp) miUnionNonO);
 
-    qt_setCoords( &newReg->extents,
-		  TQMIN(reg1->extents.left(), reg2->extents.left()),
-		  TQMIN(reg1->extents.top(), reg2->extents.top()),
-		  TQMAX(reg1->extents.right(), reg2->extents.right()),
-		  TQMAX(reg1->extents.bottom(), reg2->extents.bottom()) );
+    tqt_setCoords( &newReg->extents,
+		   TQMIN(reg1->extents.left(), reg2->extents.left()),
+		   TQMIN(reg1->extents.top(), reg2->extents.top()),
+		   TQMAX(reg1->extents.right(), reg2->extents.right()),
+		   TQMAX(reg1->extents.bottom(), reg2->extents.bottom()) );
 
     return;
 }
@@ -1134,7 +1134,7 @@ miSubtractNonO1 (TQRegionPrivate *pReg, TQRect *r,
     {
 	Q_ASSERT(r->left()<=r->right());
 	MEMCHECK(pReg, pNextRect, pReg->rects)
-	qt_setCoords( pNextRect, r->left(), y1, r->right(), y2 );
+	tqt_setCoords( pNextRect, r->left(), y1, r->right(), y2 );
 	pReg->numRects++;
 	pNextRect++;
 
@@ -1213,7 +1213,7 @@ miSubtractO (TQRegionPrivate *pReg, TQRect *r1, TQRect *r1End,
 	     */
 	    Q_ASSERT(x1<r2->left());
 	    MEMCHECK(pReg, pNextRect, pReg->rects)
-	    qt_setCoords( pNextRect, x1, y1, r2->left() - 1, y2 );
+	    tqt_setCoords( pNextRect, x1, y1, r2->left() - 1, y2 );
 	    pReg->numRects++;
 	    pNextRect++;
 
@@ -1243,7 +1243,7 @@ miSubtractO (TQRegionPrivate *pReg, TQRect *r1, TQRect *r1End,
 	    if (r1->right() >= x1)
 	    {
 		MEMCHECK(pReg, pNextRect, pReg->rects)
-		qt_setCoords( pNextRect, x1, y1, r1->right(), y2 );
+		tqt_setCoords( pNextRect, x1, y1, r1->right(), y2 );
 		pReg->numRects++;
 		pNextRect++;
 	    }
@@ -1260,7 +1260,7 @@ miSubtractO (TQRegionPrivate *pReg, TQRect *r1, TQRect *r1End,
     {
 	Q_ASSERT(x1<=r1->right());
 	MEMCHECK(pReg, pNextRect, pReg->rects)
-	qt_setCoords( pNextRect, x1, y1, r1->right(), y2 );
+	tqt_setCoords( pNextRect, x1, y1, r1->right(), y2 );
 	pReg->numRects++;
 	pNextRect++;
 
@@ -2149,7 +2149,7 @@ static int PtsToRegion(int numFullPtBlocks, int iCurPtBlock,
 	    }
 	    numRects++;
 	    rects++;
-	    qt_setCoords( rects, pts->x(), pts->y(), pts[1].x() - 1, pts[1].y() );
+	    tqt_setCoords( rects, pts->x(), pts->y(), pts[1].x() - 1, pts[1].y() );
 	    if (rects->left() < extents->left())
 		extents->setLeft( rects->left() );
 	    if (rects->right() > extents->right())
@@ -2162,7 +2162,7 @@ static int PtsToRegion(int numFullPtBlocks, int iCurPtBlock,
 	extents->setTop( reg->rects[0].top() );
 	extents->setBottom( rects->bottom() );
     } else {
-	qt_setCoords(extents, 0, 0, 0, 0);
+	tqt_setCoords(extents, 0, 0, 0, 0);
     }
     reg->numRects = numRects;
 
@@ -2350,7 +2350,7 @@ TQRegionPrivate *qt_bitmapToRegion(const TQBitmap& bitmap)
 
 #define AddSpan \
 	{ \
-	    qt_setCoords( &xr, prev1, y, x-1, y ); \
+	    tqt_setCoords( &xr, prev1, y, x-1, y ); \
 	    UnionRectWithRegion( &xr, region, region ); \
 	}
 

@@ -1536,7 +1536,7 @@ void TQODBCDriver::cleanup()
 void TQODBCPrivate::checkUnicode()
 {
 #if defined(TQ_WS_WIN)
-    if ( !qt_winunicode ) {
+    if ( !tqt_winunicode ) {
 	unicode = false;
 	return;
     }

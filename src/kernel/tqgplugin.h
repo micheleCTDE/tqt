@@ -80,7 +80,7 @@
 // backwards compatibility as well (no old plugins will be loaded).
 #ifndef Q_PLUGIN_VERIFICATION_DATA
 #  define Q_PLUGIN_VERIFICATION_DATA \
-	static const char *qt_ucm_verification_data =			\
+	static const char *tqt_ucm_verification_data =			\
             "pattern=" "QT_UCM_VERIFICATION_DATA" "\n"			\
             "version=" TQT_VERSION_STR "\n"				\
             "flags=" Q_PLUGIN_FLAGS_STRING "\n"				\
@@ -98,8 +98,8 @@
 #define TQ_EXPORT_PLUGIN(PLUGIN) \
 	    Q_PLUGIN_VERIFICATION_DATA \
 	    TQ_EXTERN_C TQ_EXPORT \
-            const char * Q_STDCALL qt_ucm_query_verification_data() \
-            { return qt_ucm_verification_data; } \
+            const char * Q_STDCALL tqt_ucm_query_verification_data() \
+            { return tqt_ucm_verification_data; } \
 	    TQ_EXTERN_C TQ_EXPORT TQUnknownInterface* Q_STDCALL ucm_instantiate() \
             Q_PLUGIN_INSTANTIATE( PLUGIN )
 #endif

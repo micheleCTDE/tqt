@@ -1374,7 +1374,7 @@ TQDataStream &operator>>( TQDataStream &s, TQPixmap &pixmap )
 			trigx += m11;						      \
 			trigy += m12;
 	// END OF MACRO
-bool qt_xForm_helper( const TQWMatrix &trueMat, int xoffset,
+bool tqt_xForm_helper( const TQWMatrix &trueMat, int xoffset,
 	int type, int depth,
 	uchar *dptr, int dbpl, int p_inc, int dHeight,
 	uchar *sptr, int sbpl, int sWidth, int sHeight

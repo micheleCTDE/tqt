@@ -331,7 +331,7 @@ private:
     friend class TQTextItem;
     friend class TQGLContext;
 #if defined(TQ_WS_X11) && !defined(TQT_NO_XFTFREETYPE)
-    friend TQt::HANDLE qt_xft_handle(const TQFont &font);
+    friend TQt::HANDLE tqt_xft_handle(const TQFont &font);
 #endif
 #ifndef TQT_NO_DATASTREAM
     friend TQ_EXPORT TQDataStream &operator<<( TQDataStream &, const TQFont & );

@@ -104,7 +104,7 @@ public:
 
     // Text formatting flags for TQPainter::drawText and TQLabel
     // the following four enums can be combined to one integer which
-    // is passed as textflag to drawText and qt_format_text.
+    // is passed as textflag to drawText and tqt_format_text.
 
     // documented in tqpainter.cpp
     enum AlignmentFlags {

@@ -442,7 +442,7 @@ void TQComLibrary::createInstanceInternal()
 	typedef const char * (*UCMQueryVerificationDataProc)();
 	UCMQueryVerificationDataProc ucmQueryVerificationdataProc;
 	ucmQueryVerificationdataProc =
-	    (UCMQueryVerificationDataProc) resolve( "qt_ucm_query_verification_data" );
+	    (UCMQueryVerificationDataProc) resolve( "tqt_ucm_query_verification_data" );
 
 	if ( !ucmQueryVerificationdataProc ||
 	     !qt_parse_pattern( ucmQueryVerificationdataProc(),

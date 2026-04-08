@@ -602,17 +602,17 @@ TQString TQWindowsLocalCodec::toUnicode(const char* chars, int len) const
 	char c[2];
 	c[0] = *chars;
 	c[1] = 0;
-	return qt_winMB2TQString( c, 2 );
+	return tqt_winMB2TQString( c, 2 );
     }
     if ( len < 0 )
-	return qt_winMB2TQString( chars );
+	return tqt_winMB2TQString( chars );
     TQCString s(chars,len+1);
-    return qt_winMB2TQString(s);
+    return tqt_winMB2TQString(s);
 }
 
 TQCString TQWindowsLocalCodec::fromUnicode(const TQString& uc, int& lenInOut ) const
 {
-    TQCString r = qt_winTQString2MB( uc, lenInOut );
+    TQCString r = tqt_winTQString2MB( uc, lenInOut );
     lenInOut = r.length();
     return r;
 }

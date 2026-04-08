@@ -817,11 +817,11 @@ TQ_EXPORT inline const TQString operator+(const std::string& s1, const TQString&
 
 
 #if defined(Q_OS_WIN32)
-extern TQ_EXPORT TQString qt_winTQString(void*);
-extern TQ_EXPORT const void* qt_winTchar(const TQString& str, bool addnul);
-extern TQ_EXPORT void* qt_winTchar_new(const TQString& str);
-extern TQ_EXPORT TQCString qt_winTQString2MB( const TQString& s, int len=-1 );
-extern TQ_EXPORT TQString qt_winMB2TQString( const char* mb, int len=-1 );
+extern TQ_EXPORT TQString tqt_winTQString(void*);
+extern TQ_EXPORT const void* tqt_winTchar(const TQString& str, bool addnul);
+extern TQ_EXPORT void* tqt_winTchar_new(const TQString& str);
+extern TQ_EXPORT TQCString tqt_winTQString2MB( const TQString& s, int len=-1 );
+extern TQ_EXPORT TQString tqt_winMB2TQString( const char* mb, int len=-1 );
 #endif
 
 #define Q_DEFINED_QSTRING

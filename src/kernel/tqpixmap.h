@@ -326,7 +326,7 @@ TQ_EXPORT TQDataStream &operator>>( TQDataStream &, TQPixmap & );
 #  if defined(TQ_WS_WIN)
 #    define QT_XFORM_TYPE_WINDOWSPIXMAP 2
 #  endif
-bool qt_xForm_helper( const TQWMatrix&, int, int, int, uchar*, int, int, int, uchar*, int, int, int );
+bool tqt_xForm_helper( const TQWMatrix&, int, int, int, uchar*, int, int, int, uchar*, int, int, int );
 #endif
 
 TQ_EXPORT void copyBlt( TQPixmap *dst, int dx, int dy,

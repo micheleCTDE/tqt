@@ -845,11 +845,11 @@ void MainWindow::helpRegister()
 	res = RegOpenKeyExW( HKEY_CLASSES_ROOT, NULL, 0, KEY_READ, &key );
 	res = RegOpenKeyExW( key, (TCHAR*)sub.ucs2(), 0, KEY_READ, &subkey );
 	res = RegQueryValueExW( subkey, NULL, NULL, &type, data, &size );
-	command = qt_winTQString( data ) + "\\command";
+	command = tqt_winTQString( data ) + "\\command";
 	size = 255;
 	res = RegOpenKeyExW( subkey, (TCHAR*)command.ucs2(), 0, KEY_READ, &subkey );
 	res = RegQueryValueExW( subkey, NULL, NULL, &type, data, &size );
-	command = qt_winTQString( data );
+	command = tqt_winTQString( data );
     } else
 #endif
     {

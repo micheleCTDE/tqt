@@ -2185,7 +2185,7 @@ TQPixmap TQPixmap::xForm( const TQWMatrix &matrix ) const
 #endif
     }
 
-    if ( !qt_xForm_helper( mat, xi->xoffset, type, bpp, dptr, xbpl, p_inc, h, sptr, sbpl, ws, hs ) ){
+    if ( !tqt_xForm_helper( mat, xi->xoffset, type, bpp, dptr, xbpl, p_inc, h, sptr, sbpl, ws, hs ) ){
 #if defined(QT_CHECK_RANGE)
 	tqWarning( "TQPixmap::xForm: display not supported (bpp=%d)",bpp);
 #endif
@@ -2249,7 +2249,7 @@ TQPixmap TQPixmap::xForm( const TQWMatrix &matrix ) const
 		else
 		    type = QT_XFORM_TYPE_LSBFIRST;
 
-		if (qt_xForm_helper( mat, axi->xoffset, type, bpp, dptr, w,
+		if (tqt_xForm_helper( mat, axi->xoffset, type, bpp, dptr, w,
 				     0, h, sptr, sbpl, ws, hs )) {
 		    delete pm.data->alphapm;
 		    pm.data->alphapm = new TQPixmap; // create a null pixmap

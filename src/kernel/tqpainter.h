@@ -402,12 +402,12 @@ protected:
     friend class TQFontMetrics;
     friend class TQFontInfo;
     friend class TQTextLayout;
-    friend void qt_format_text( const TQFont &, const TQRect &r,
+    friend void tqt_format_text( const TQFont &, const TQRect &r,
 		     int tf, const TQString& str, int len, TQRect *brect,
 		     int tabstops, int* tabarray, int tabarraylen,
 		     TQTextParag **internal, TQPainter* painter );
-    friend void qt_draw_background( TQPainter *p, int x, int y, int w,  int h );
-    friend void qt_draw_transformed_rect( TQPainter *p,  int x, int y, int w,  int h, bool fill );
+    friend void tqt_draw_background( TQPainter *p, int x, int y, int w,  int h );
+    friend void tqt_draw_transformed_rect( TQPainter *p,  int x, int y, int w,  int h, bool fill );
     friend class TQPrinter;
 
 private:	// Disabled copy constructor and operator=

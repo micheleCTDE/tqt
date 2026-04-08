@@ -668,7 +668,7 @@ TQCanvas::TQCanvas( TQPixmap p,
     setTiles( p, h, v, tilewidth, tileheight );
 }
 
-void qt_unview(TQCanvas* c)
+void tqt_unview(TQCanvas* c)
 {
     for (TQCanvasView* view=c->d->viewList.first(); view != 0; view=c->d->viewList.next()) {
 	view->viewing = 0;
@@ -680,7 +680,7 @@ void qt_unview(TQCanvas* c)
 */
 TQCanvas::~TQCanvas()
 {
-    qt_unview(this);
+    tqt_unview(this);
     TQCanvasItemList all = allItems();
     for (TQCanvasItemList::Iterator it=all.begin(); it!=all.end(); ++it)
 	delete *it;
@@ -2320,7 +2320,7 @@ void TQCanvasItem::setActive(bool yes)
     }
 }
 
-bool qt_testCollision(const TQCanvasSprite* s1, const TQCanvasSprite* s2)
+bool tqt_testCollision(const TQCanvasSprite* s1, const TQCanvasSprite* s2)
 {
     const TQImage* s2image = s2->imageAdvanced()->collision_mask;
     TQRect s2area = s2->boundingRectAdvanced();
@@ -2443,7 +2443,7 @@ static bool collision_double_dispatch( const TQCanvasSprite* s1,
 
     if ( s1 && s2 ) {
 	// a
-	return qt_testCollision(s1,s2);
+	return tqt_testCollision(s1,s2);
     } else if ( (r1 || t1 || s1) && (r2 || t2 || s2) ) {
 	// b
 	TQRect rc1 = i1->boundingRectAdvanced();

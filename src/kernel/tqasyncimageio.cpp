@@ -650,7 +650,7 @@ TQImageFormatType::~TQImageFormatType()
     Returns true if TQt was compiled with built-in GIF reading support;
     otherwise returns false.
 */
-bool qt_builtin_gif_reader()
+bool tqt_builtin_gif_reader()
 {
 #if defined(QT_BUILTIN_GIF_READER)
     return QT_BUILTIN_GIF_READER == 1;

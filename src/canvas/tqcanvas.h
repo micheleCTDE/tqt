@@ -351,7 +351,7 @@ private:
     bool debug_redraw_areas;
     bool dblbuf;
 
-    friend void qt_unview(TQCanvas* c);
+    friend void tqt_unview(TQCanvas* c);
 
 #if defined(TQ_DISABLE_COPY) // Disabled copy constructor and operator=
     TQCanvas( const TQCanvas & );
@@ -386,7 +386,7 @@ private:
     void drawContents( TQPainter* );
     TQCanvas* viewing;
     TQCanvasViewData* d;
-    friend void qt_unview(TQCanvas* c);
+    friend void tqt_unview(TQCanvas* c);
 
 private slots:
     void cMoving(int,int);
@@ -426,7 +426,7 @@ private:
 
     friend class TQCanvasSprite;
     friend class TQCanvasPixmapArray;
-    friend bool qt_testCollision(const TQCanvasSprite* s1, const TQCanvasSprite* s2);
+    friend bool tqt_testCollision(const TQCanvasSprite* s1, const TQCanvasSprite* s2);
 
     int hotx,hoty;
 
@@ -547,8 +547,8 @@ private:
 		       const TQCanvasEllipse*,
 		       const TQCanvasText* ) const;
 
-    friend bool qt_testCollision( const TQCanvasSprite* s1,
-				  const TQCanvasSprite* s2 );
+    friend bool tqt_testCollision( const TQCanvasSprite* s1,
+				   const TQCanvasSprite* s2 );
 
     TQCanvasPixmapArray* images;
 };

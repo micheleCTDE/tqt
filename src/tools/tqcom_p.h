@@ -295,7 +295,7 @@ public:		   \
 // backwards compatibility as well (no old plugins will be loaded).
 #ifndef Q_UCM_VERIFICATION_DATA
 #  define Q_UCM_VERIFICATION_DATA \
-	static const char *qt_ucm_verification_data =			\
+	static const char *tqt_ucm_verification_data =			\
             "pattern=" "QT_UCM_VERIFICATION_DATA" "\n"			\
             "version=" TQT_VERSION_STR "\n"				\
             "flags=" Q_UCM_FLAGS_STRING "\n"				\
@@ -315,15 +315,15 @@ public:		   \
 #	    define TQ_EXPORT_COMPONENT() \
 	        Q_UCM_VERIFICATION_DATA \
 		TQ_EXTERN_C __declspec(dllexport) \
-                const char *qt_ucm_query_verification_data() \
-                { return qt_ucm_verification_data; } \
+                const char *tqt_ucm_query_verification_data() \
+                { return tqt_ucm_verification_data; } \
 		TQ_EXTERN_C TQ_EXPORT __declspec(dllexport) TQUnknownInterface* ucm_instantiate()
 #    else
 #	define TQ_EXPORT_COMPONENT() \
 	    Q_UCM_VERIFICATION_DATA \
 	    TQ_EXTERN_C \
-            const char *qt_ucm_query_verification_data() \
-            { return qt_ucm_verification_data; } \
+            const char *tqt_ucm_query_verification_data() \
+            { return tqt_ucm_verification_data; } \
 	    TQ_EXTERN_C TQ_EXPORT TQUnknownInterface* ucm_instantiate()
 #    endif
 #    define TQ_EXPORT_INTERFACE() TQ_EXPORT_COMPONENT()

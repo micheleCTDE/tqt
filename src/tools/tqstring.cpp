@@ -5491,7 +5491,7 @@ TQCString TQString::local8Bit() const
     return *d->cString;
 #endif
 #ifdef TQ_WS_WIN
-    *d->cString = isNull() ? TQCString("") : qt_winTQString2MB( *this );
+    *d->cString = isNull() ? TQCString("") : tqt_winTQString2MB( *this );
     return *d->cString;
 #endif
 #endif
@@ -5536,9 +5536,9 @@ TQString TQString::fromLocal8Bit( const char* local8Bit, int len )
 #ifdef TQ_WS_WIN
     if ( len >= 0 ) {
 	TQCString s(local8Bit,len+1);
-	return qt_winMB2TQString(s);
+	return tqt_winMB2TQString(s);
     }
-    return qt_winMB2TQString( local8Bit );
+    return tqt_winMB2TQString( local8Bit );
 #endif
 #endif // TQT_NO_TEXTCODEC
 }
@@ -6626,7 +6626,7 @@ bool TQString::endsWith( const TQString& s ) const
 
   Use ucs2() instead.
 */
-const void* qt_winTchar(const TQString& str, bool)
+const void* tqt_winTchar(const TQString& str, bool)
 {
     // So that the return value lives long enough.
     static TQString str_cache;
@@ -6641,7 +6641,7 @@ const void* qt_winTchar(const TQString& str, bool)
 /*!
     Makes a new '\0'-terminated Windows TCHAR* from a TQString.
 */
-void* qt_winTchar_new(const TQString& str)
+void* tqt_winTchar_new(const TQString& str)
 {
     if ( str.isNull() )
 	return 0;
@@ -6658,7 +6658,7 @@ void* qt_winTchar_new(const TQString& str)
 /*!
     Makes a TQString from a Windows TCHAR*.
 */
-TQString qt_winTQString(void* tc)
+TQString tqt_winTQString(void* tc)
 {
 #ifdef UNICODE
     return TQString::fromUcs2( (ushort*)tc );
@@ -6667,7 +6667,7 @@ TQString qt_winTQString(void* tc)
 #endif
 }
 
-TQCString qt_winTQString2MB( const TQString& s, int uclen )
+TQCString tqt_winTQString2MB( const TQString& s, int uclen )
 {
     if ( uclen < 0 )
 	uclen = s.length();
@@ -6701,7 +6701,7 @@ TQCString qt_winTQString2MB( const TQString& s, int uclen )
 }
 
 // WATCH OUT: mblen must include the NUL (or just use -1)
-TQString qt_winMB2TQString( const char* mb, int mblen )
+TQString tqt_winMB2TQString( const char* mb, int mblen )
 {
     if ( !mb || !mblen )
 	return TQString::null;

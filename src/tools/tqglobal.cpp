@@ -252,7 +252,7 @@ TQString qt_mac_precomposeFileName(const TQString &str)
     return newStr;
 }
 #elif defined(Q_OS_WIN32) || defined(Q_OS_CYGWIN) || defined(Q_OS_TEMP)
-bool qt_winunicode;
+bool tqt_winunicode;
 # ifdef Q_OS_TEMP
   DWORD tqt_cever = 0;
 # endif // Q_OS_TEMP
@@ -330,10 +330,10 @@ int qWinVersion()
 
 #if defined(UNICODE)
     if ( winver & TQt::WV_NT_based )
-	qt_winunicode = true;
+	tqt_winunicode = true;
     else
 #endif
-	qt_winunicode = false;
+	tqt_winunicode = false;
 
     return winver;
 }

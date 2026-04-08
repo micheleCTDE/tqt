@@ -56,6 +56,6 @@
 #define QT_BUILTIN_GIF_READER 0
 #endif
 
-bool qt_builtin_gif_reader();
+bool tqt_builtin_gif_reader();
 
 #endif // TQGIF_H

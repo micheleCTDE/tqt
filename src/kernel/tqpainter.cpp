@@ -2750,7 +2750,7 @@ void TQPainter::drawText( const TQRect &r, int tf,
 	}
     }
 
-    qt_format_text(font(), r, tf, str, len, brect,
+    tqt_format_text(font(), r, tf, str, len, brect,
 		   tabstops, tabarray, tabarraylen, internal, this);
 }
 
@@ -2758,10 +2758,10 @@ void TQPainter::drawText( const TQRect &r, int tf,
 
 #define TQChar_linesep TQChar(0x2028U)
 
-void qt_format_text( const TQFont& font, const TQRect &_r,
-		     int tf, const TQString& str, int len, TQRect *brect,
-		     int tabstops, int* tabarray, int tabarraylen,
-		     TQTextParag **, TQPainter* painter )
+void tqt_format_text( const TQFont& font, const TQRect &_r,
+		      int tf, const TQString& str, int len, TQRect *brect,
+		      int tabstops, int* tabarray, int tabarraylen,
+		      TQTextParag **, TQPainter* painter )
 {
     // we need to copy r here to protect against the case (&r == brect).
     TQRect r( _r );
@@ -2993,7 +2993,7 @@ void qt_format_text( const TQFont& font, const TQRect &_r,
                 if (ti.y() + h < height)
                     // don't add leading to last line
                     h += fm.leading();
-		qt_draw_background( painter, r.x()+lb + ti.x(), r.y() + yoff + ti.y() - ti.ascent(),
+		tqt_draw_background( painter, r.x()+lb + ti.x(), r.y() + yoff + ti.y() - ti.ascent(),
 				    ti.width(), h);
             }
 #endif

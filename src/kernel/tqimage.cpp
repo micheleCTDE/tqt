@@ -2959,7 +2959,7 @@ TQImage TQImage::xForm( const TQWMatrix &matrix ) const
     else
 	type = QT_XFORM_TYPE_LSBFIRST;
     int dbpl = dImage.bytesPerLine();
-    qt_xForm_helper( mat, 0, type, bpp, dImage.bits(), dbpl, 0, hd, sptr, sbpl,
+    tqt_xForm_helper( mat, 0, type, bpp, dImage.bits(), dbpl, 0, hd, sptr, sbpl,
 		     ws, hs );
     return dImage;
 }

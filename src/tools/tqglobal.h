@@ -630,7 +630,7 @@ class TQString;
 //
 
 #if defined(TQ_WS_WIN)
-extern TQ_EXPORT bool qt_winunicode;
+extern TQ_EXPORT bool tqt_winunicode;
 #endif
 
 
@@ -646,8 +646,8 @@ int qMacVersion();
 #elif defined(TQ_WS_WIN)
 TQ_EXPORT int qWinVersion();
 #if defined(UNICODE)
-#define QT_WA( uni, ansi ) if ( qt_winunicode ) { uni } else { ansi }
-#define QT_WA_INLINE( uni, ansi ) ( qt_winunicode ? uni : ansi )
+#define QT_WA( uni, ansi ) if ( tqt_winunicode ) { uni } else { ansi }
+#define QT_WA_INLINE( uni, ansi ) ( tqt_winunicode ? uni : ansi )
 #else
 #define QT_WA( uni, ansi ) ansi
 #define QT_WA_INLINE( uni, ansi ) ansi

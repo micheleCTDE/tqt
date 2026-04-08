@@ -118,7 +118,7 @@ private:
 #if defined(TQ_WS_X11)
     void updateX11Region() const;
     void *clipRectangles( int &num ) const;
-    friend void *qt_getClipRects( const TQRegion &, int & );
+    friend void *tqt_getClipRects( const TQRegion &, int & );
 #endif
     void    exec( const TQByteArray &, int ver = 0 );
     struct TQRegionData : public TQShared {

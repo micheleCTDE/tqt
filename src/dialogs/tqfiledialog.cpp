@@ -543,7 +543,7 @@ static void resolveLibs()
 	}
 #endif
 	triedResolve = true;
-	if ( qt_winunicode ) {
+	if ( tqt_winunicode ) {
 	    TQLibrary lib("shell32");
 	    lib.setAutoUnload( false );
 	    ptrExtractIconEx = (PtrExtractIconEx) lib.resolve( "ExtractIconExW" );

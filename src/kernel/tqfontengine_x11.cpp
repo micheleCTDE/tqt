@@ -64,24 +64,24 @@
 extern int qt_mib_for_xlfd_encoding( const char *encoding );
 extern int qt_xlfd_encoding_id( const char *encoding );
 
-extern void qt_draw_transformed_rect( TQPainter *p, int x, int y, int w, int h, bool fill );
+extern void tqt_draw_transformed_rect( TQPainter *p, int x, int y, int w, int h, bool fill );
 
 static void drawLines( TQPainter *p, TQFontEngine *fe, int baseline, int x1, int w, int textFlags )
 {
     int lw = fe->lineThickness();
     if ( textFlags & TQt::Underline ) {
     	int pos = fe->underlinePosition();
-	qt_draw_transformed_rect( p, x1, baseline+pos, w, lw, true );
+	tqt_draw_transformed_rect( p, x1, baseline+pos, w, lw, true );
     }
     if ( textFlags & TQt::Overline ) {
 	int pos = fe->ascent()+1;
 	if ( !pos ) pos = 1;
-	qt_draw_transformed_rect( p, x1, baseline-pos, w, lw, true );
+	tqt_draw_transformed_rect( p, x1, baseline-pos, w, lw, true );
     }
     if ( textFlags & TQt::StrikeOut ) {
 	int pos = fe->ascent()/3;
 	if ( !pos ) pos = 1;
-	qt_draw_transformed_rect( p, x1, baseline-pos, w, lw, true );
+	tqt_draw_transformed_rect( p, x1, baseline-pos, w, lw, true );
     }
 }
 
@@ -95,10 +95,10 @@ inline static void qSafeXDestroyImage( XImage *x )
     XDestroyImage( x );
 }
 
-extern bool qt_xForm_helper( const TQWMatrix &trueMat, int xoffset,
-                             int type, int depth,
-                             uchar *dptr, int dbpl, int p_inc, int dHeight,
-                             uchar *sptr, int sbpl, int sWidth, int sHeight
+extern bool tqt_xForm_helper( const TQWMatrix &trueMat, int xoffset,
+                              int type, int depth,
+                              uchar *dptr, int dbpl, int p_inc, int dHeight,
+                              uchar *sptr, int sbpl, int sWidth, int sHeight
     );
 
 static TQBitmap transform(Display *dpy, const TQBitmap &source, int xoff,  int yoff, int w, int h, const TQWMatrix &matrix)
@@ -132,7 +132,7 @@ static TQBitmap transform(Display *dpy, const TQBitmap &source, int xoff,  int y
     xbpl  = (w+7)/8;
     p_inc = dbpl - xbpl;
 
-    bool ok = qt_xForm_helper( mat, xi->xoffset, type, 1, dptr, xbpl, p_inc, h, sptr, sbpl, ws, hs );
+    bool ok = tqt_xForm_helper( mat, xi->xoffset, type, 1, dptr, xbpl, p_inc, h, sptr, sbpl, ws, hs );
     qSafeXDestroyImage(xi);
     TQBitmap bm;
     if (ok) {
@@ -280,7 +280,7 @@ void TQFontEngineBox::draw( TQPainter *p, int x, int y, const TQTextEngine *engi
 	int s = _size - 3;
 	for (int k = 0; k < si->num_glyphs; k++) {
 	    if (!glyphAttributes[k].zeroWidth)
-    	        qt_draw_transformed_rect( p, xp, yp, s, s, false );
+    	        tqt_draw_transformed_rect( p, xp, yp, s, s, false );
 	    xp += _size;
 	}
     } else {

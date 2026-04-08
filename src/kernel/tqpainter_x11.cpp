@@ -138,7 +138,7 @@ static const TQt::HANDLE rendhd = 0;
 
 // hack, so we don't have to make TQRegion::clipRectangles() public or include
 // X11 headers in tqregion.h
-inline void *qt_getClipRects( const TQRegion &r, int &num )
+inline void *tqt_getClipRects( const TQRegion &r, int &num )
 {
     return r.clipRectangles( num );
 }
@@ -146,7 +146,7 @@ inline void *qt_getClipRects( const TQRegion &r, int &num )
 static inline void x11SetClipRegion(Display *dpy, GC gc, GC gc2, TQt::HANDLE draw, const TQRegion &r)
 {
     int num;
-    XRectangle *rects = (XRectangle *)qt_getClipRects( r, num );
+    XRectangle *rects = (XRectangle *)tqt_getClipRects( r, num );
 
     if (gc)
         XSetClipRectangles( dpy, gc, 0, 0, rects, num, YXBanded );
@@ -2712,7 +2712,7 @@ void TQPainter::drawPixmap( int x, int y, const TQPixmap &pixmap,
         XSetBackground( dpy, cgc, 0 );
         XSetForeground( dpy, cgc, 1 );
 	int num;
-	XRectangle *rects = (XRectangle *)qt_getClipRects( rgn, num );
+	XRectangle *rects = (XRectangle *)tqt_getClipRects( rgn, num );
         XSetClipRectangles( dpy, cgc, -x, -y, rects, num, YXBanded );
         XSetFillStyle( dpy, cgc, FillOpaqueStippled );
         XSetStipple( dpy, cgc, mask->handle() );
@@ -2966,7 +2966,7 @@ static void ins_text_bitmap( const TQString &key, TQBitmap *bm )
 }
 #endif
 
-void qt_draw_transformed_rect( TQPainter *p,  int x, int y, int w,  int h, bool fill )
+void tqt_draw_transformed_rect( TQPainter *p,  int x, int y, int w,  int h, bool fill )
 {
     XPoint points[5];
     int xp = x,  yp = y;
@@ -2993,7 +2993,7 @@ void qt_draw_transformed_rect( TQPainter *p,  int x, int y, int w,  int h, bool 
 	XDrawLines( p->dpy, p->hd, p->gc, points, 5, CoordModeOrigin );
 }
 
-void qt_draw_background( TQPainter *p, int x, int y, int w,  int h )
+void tqt_draw_background( TQPainter *p, int x, int y, int w,  int h )
 {
     if (p->testf(TQPainter::ExtDev)) {
 	if (p->pdev->devType() == TQInternal::Printer)
@@ -3001,7 +3001,7 @@ void qt_draw_background( TQPainter *p, int x, int y, int w,  int h )
 	return;
     }
     XSetForeground( p->dpy, p->gc, p->bg_col.pixel(p->scrn) );
-    qt_draw_transformed_rect( p, x, y, w, h, true);
+    tqt_draw_transformed_rect( p, x, y, w, h, true);
     XSetForeground( p->dpy, p->gc, p->cpen.color().pixel(p->scrn) );
 }
 
@@ -3112,7 +3112,7 @@ void TQPainter::drawText( int x, int y, const TQString &str, int pos, int len, T
     if ( cfont.d->strikeOut ) textFlags |= TQt::StrikeOut;
 
     if ( bg_mode == OpaqueMode )
-	qt_draw_background( this, x, y-ascent, right-left, ascent+descent+1);
+	tqt_draw_background( this, x, y-ascent, right-left, ascent+descent+1);
 
     for ( int i = start; i < end; i++ ) {
 	TQTextItem ti;
@@ -3129,7 +3129,7 @@ void TQPainter::drawText( int x, int y, const TQString &str, int pos, int len, T
     Draws the text item \a ti at position \a (x, y ).
 
     This method ignores the painters background mode and
-    color. drawText and qt_format_text have to do it themselves, as
+    color. drawText and tqt_format_text have to do it themselves, as
     only they know the extents of the complete string.
 
     It ignores the font set on the painter as the text item has one of its own.

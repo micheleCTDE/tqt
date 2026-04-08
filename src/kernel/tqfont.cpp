@@ -2477,7 +2477,7 @@ TQRect TQFontMetrics::boundingRect( int x, int y, int w, int h, int flgs,
 
     TQRect rb;
     TQRect r(x, y, w, h);
-    qt_format_text( TQFont( d, d->paintdevice ), r, flgs|TQt::DontPrint, str, len, &rb,
+    tqt_format_text( TQFont( d, d->paintdevice ), r, flgs|TQt::DontPrint, str, len, &rb,
 		    tabstops, tabarray, tabarraylen, intern, 0 );
 
     return rb;
