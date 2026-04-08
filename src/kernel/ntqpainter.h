@@ -407,7 +407,7 @@ protected:
 #elif defined(TQ_WS_MAC)
     TQt::HANDLE	hd;				// handle to drawable
     void initPaintDevice(bool force=false, TQPoint *off=NULL, TQRegion *rgn=NULL);
-    friend const TQRegion &qt_mac_update_painter(TQPainter *, bool);
+    friend const TQRegion &tqt_mac_update_painter(TQPainter *, bool);
     friend class TQFontEngineMac;
     friend class TQMacPainter;
 #elif defined(TQ_WS_QWS)

@@ -199,15 +199,15 @@ private:
 #if defined(TQ_WS_MAC) &amp;&amp; !defined(TQMAC_QMENUBAR_NO_NATIVE)
     friend class TQWidget;
     friend class TQApplication;
-    friend void qt_mac_set_modal_state(bool, TQMenuBar *);
+    friend void tqt_mac_set_modal_state(bool, TQMenuBar *);
 
     void macCreateNativeMenubar();
     void macRemoveNativeMenubar();
     void macDirtyNativeMenubar();
 
 #if !defined(TQMAC_QMENUBAR_NO_EVENT)
-    static void qt_mac_install_menubar_event(MenuRef);
-    static OSStatus qt_mac_menubar_event(EventHandlerCallRef, EventRef, void *);
+    static void tqt_mac_install_menubar_event(MenuRef);
+    static OSStatus tqt_mac_menubar_event(EventHandlerCallRef, EventRef, void *);
 #endif
     virtual void macWidgetChangedWindow();
     bool syncPopups(MenuRef ret, TQPopupMenu *d);
