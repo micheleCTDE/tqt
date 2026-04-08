@@ -77,52 +77,52 @@ extern "C" {
 #include "tqlibrary.h"
 
 extern "C" {
-_glCallLists qt_glCallLists;
-_glClearColor qt_glClearColor;
-_glClearIndex qt_glClearIndex;
-_glColor3ub qt_glColor3ub;
-_glDeleteLists qt_glDeleteLists;
-_glDrawBuffer qt_glDrawBuffer;
-_glFlush qt_glFlush;
-_glIndexi qt_glIndexi;
-_glListBase qt_glListBase;
-_glLoadIdentity qt_glLoadIdentity;
-_glMatrixMode qt_glMatrixMode;
-_glOrtho qt_glOrtho;
-_glPopAttrib qt_glPopAttrib;
-_glPopMatrix qt_glPopMatrix;
-_glPushAttrib qt_glPushAttrib;
-_glPushMatrix qt_glPushMatrix;
-_glRasterPos2i qt_glRasterPos2i;
-_glRasterPos3d qt_glRasterPos3d;
-_glReadPixels qt_glReadPixels;
-_glViewport qt_glViewport;
-_glPixelStorei qt_glPixelStorei;
-_glBitmap qt_glBitmap;
-_glDrawPixels qt_glDrawPixels;
-_glNewList qt_glNewList;
-_glGetFloatv qt_glGetFloatv;
-_glGetIntegerv qt_glGetIntegerv;
-_glEndList qt_glEndList;
+_glCallLists tqt_glCallLists;
+_glClearColor tqt_glClearColor;
+_glClearIndex tqt_glClearIndex;
+_glColor3ub tqt_glColor3ub;
+_glDeleteLists tqt_glDeleteLists;
+_glDrawBuffer tqt_glDrawBuffer;
+_glFlush tqt_glFlush;
+_glIndexi tqt_glIndexi;
+_glListBase tqt_glListBase;
+_glLoadIdentity tqt_glLoadIdentity;
+_glMatrixMode tqt_glMatrixMode;
+_glOrtho tqt_glOrtho;
+_glPopAttrib tqt_glPopAttrib;
+_glPopMatrix tqt_glPopMatrix;
+_glPushAttrib tqt_glPushAttrib;
+_glPushMatrix tqt_glPushMatrix;
+_glRasterPos2i tqt_glRasterPos2i;
+_glRasterPos3d tqt_glRasterPos3d;
+_glReadPixels tqt_glReadPixels;
+_glViewport tqt_glViewport;
+_glPixelStorei tqt_glPixelStorei;
+_glBitmap tqt_glBitmap;
+_glDrawPixels tqt_glDrawPixels;
+_glNewList tqt_glNewList;
+_glGetFloatv tqt_glGetFloatv;
+_glGetIntegerv tqt_glGetIntegerv;
+_glEndList tqt_glEndList;
 
-_glXChooseVisual qt_glXChooseVisual;
-_glXCreateContext qt_glXCreateContext;
-_glXCreateGLXPixmap qt_glXCreateGLXPixmap;
-_glXDestroyContext qt_glXDestroyContext;
-_glXDestroyGLXPixmap qt_glXDestroyGLXPixmap;
-_glXGetClientString qt_glXGetClientString;
-_glXGetConfig qt_glXGetConfig;
-_glXIsDirect qt_glXIsDirect;
-_glXMakeCurrent qt_glXMakeCurrent;
-_glXQueryExtension qt_glXQueryExtension;
-_glXQueryExtensionsString qt_glXQueryExtensionsString;
-_glXQueryServerString qt_glXQueryServerString;
-_glXSwapBuffers qt_glXSwapBuffers;
-_glXUseXFont qt_glXUseXFont;
-_glXWaitX qt_glXWaitX;
+_glXChooseVisual tqt_glXChooseVisual;
+_glXCreateContext tqt_glXCreateContext;
+_glXCreateGLXPixmap tqt_glXCreateGLXPixmap;
+_glXDestroyContext tqt_glXDestroyContext;
+_glXDestroyGLXPixmap tqt_glXDestroyGLXPixmap;
+_glXGetClientString tqt_glXGetClientString;
+_glXGetConfig tqt_glXGetConfig;
+_glXIsDirect tqt_glXIsDirect;
+_glXMakeCurrent tqt_glXMakeCurrent;
+_glXQueryExtension tqt_glXQueryExtension;
+_glXQueryExtensionsString tqt_glXQueryExtensionsString;
+_glXQueryServerString tqt_glXQueryServerString;
+_glXSwapBuffers tqt_glXSwapBuffers;
+_glXUseXFont tqt_glXUseXFont;
+_glXWaitX tqt_glXWaitX;
 };
 
-bool qt_resolve_gl_symbols(bool fatal)
+bool tqt_resolve_gl_symbols(bool fatal)
 {
     static bool gl_syms_resolved = false;
     if (gl_syms_resolved)
@@ -131,56 +131,56 @@ bool qt_resolve_gl_symbols(bool fatal)
     TQLibrary gl("GL.so.1");
     gl.setAutoUnload(false);
 
-    qt_glCallLists = (_glCallLists) gl.resolve("glCallLists");
+    tqt_glCallLists = (_glCallLists) gl.resolve("glCallLists");
 
-    if (!qt_glCallLists) { // if this fails the rest will surely fail
+    if (!tqt_glCallLists) { // if this fails the rest will surely fail
 	if (fatal)
 	    tqFatal("Unable to resolve GL/GLX symbols - please check your GL library installation.");
 	return false;
     }
 
-    qt_glClearColor = (_glClearColor) gl.resolve("glClearColor");
-    qt_glClearIndex = (_glClearIndex) gl.resolve("glClearIndex");
-    qt_glColor3ub = (_glColor3ub) gl.resolve("glColor3ub");
-    qt_glDeleteLists = (_glDeleteLists) gl.resolve("glDeleteLists");
-    qt_glDrawBuffer = (_glDrawBuffer) gl.resolve("glDrawBuffer");
-    qt_glFlush = (_glFlush) gl.resolve("glFlush");
-    qt_glIndexi = (_glIndexi) gl.resolve("glIndexi");
-    qt_glListBase = (_glListBase) gl.resolve("glListBase");
-    qt_glLoadIdentity = (_glLoadIdentity) gl.resolve("glLoadIdentity");
-    qt_glMatrixMode = (_glMatrixMode) gl.resolve("glMatrixMode");
-    qt_glOrtho = (_glOrtho) gl.resolve("glOrtho");
-    qt_glPopAttrib = (_glPopAttrib) gl.resolve("glPopAttrib");
-    qt_glPopMatrix = (_glPopMatrix) gl.resolve("glPopMatrix");
-    qt_glPushAttrib = (_glPushAttrib) gl.resolve("glPushAttrib");
-    qt_glPushMatrix = (_glPushMatrix) gl.resolve("glPushMatrix");
-    qt_glRasterPos2i = (_glRasterPos2i) gl.resolve("glRasterPos2i");
-    qt_glRasterPos3d = (_glRasterPos3d) gl.resolve("glRasterPos3d");
-    qt_glReadPixels = (_glReadPixels) gl.resolve("glReadPixels");
-    qt_glViewport = (_glViewport) gl.resolve("glViewport");
-    qt_glPixelStorei = (_glPixelStorei) gl.resolve("glPixelStorei");
-    qt_glBitmap = (_glBitmap) gl.resolve("glBitmap");
-    qt_glDrawPixels = (_glDrawPixels) gl.resolve("glDrawPixels");
-    qt_glNewList = (_glNewList) gl.resolve("glNewList");
-    qt_glGetFloatv = (_glGetFloatv) gl.resolve("glGetFloatv");
-    qt_glGetIntegerv = (_glGetIntegerv) gl.resolve("glGetIntegerv");
-    qt_glEndList = (_glEndList) gl.resolve("glEndList");
+    tqt_glClearColor = (_glClearColor) gl.resolve("glClearColor");
+    tqt_glClearIndex = (_glClearIndex) gl.resolve("glClearIndex");
+    tqt_glColor3ub = (_glColor3ub) gl.resolve("glColor3ub");
+    tqt_glDeleteLists = (_glDeleteLists) gl.resolve("glDeleteLists");
+    tqt_glDrawBuffer = (_glDrawBuffer) gl.resolve("glDrawBuffer");
+    tqt_glFlush = (_glFlush) gl.resolve("glFlush");
+    tqt_glIndexi = (_glIndexi) gl.resolve("glIndexi");
+    tqt_glListBase = (_glListBase) gl.resolve("glListBase");
+    tqt_glLoadIdentity = (_glLoadIdentity) gl.resolve("glLoadIdentity");
+    tqt_glMatrixMode = (_glMatrixMode) gl.resolve("glMatrixMode");
+    tqt_glOrtho = (_glOrtho) gl.resolve("glOrtho");
+    tqt_glPopAttrib = (_glPopAttrib) gl.resolve("glPopAttrib");
+    tqt_glPopMatrix = (_glPopMatrix) gl.resolve("glPopMatrix");
+    tqt_glPushAttrib = (_glPushAttrib) gl.resolve("glPushAttrib");
+    tqt_glPushMatrix = (_glPushMatrix) gl.resolve("glPushMatrix");
+    tqt_glRasterPos2i = (_glRasterPos2i) gl.resolve("glRasterPos2i");
+    tqt_glRasterPos3d = (_glRasterPos3d) gl.resolve("glRasterPos3d");
+    tqt_glReadPixels = (_glReadPixels) gl.resolve("glReadPixels");
+    tqt_glViewport = (_glViewport) gl.resolve("glViewport");
+    tqt_glPixelStorei = (_glPixelStorei) gl.resolve("glPixelStorei");
+    tqt_glBitmap = (_glBitmap) gl.resolve("glBitmap");
+    tqt_glDrawPixels = (_glDrawPixels) gl.resolve("glDrawPixels");
+    tqt_glNewList = (_glNewList) gl.resolve("glNewList");
+    tqt_glGetFloatv = (_glGetFloatv) gl.resolve("glGetFloatv");
+    tqt_glGetIntegerv = (_glGetIntegerv) gl.resolve("glGetIntegerv");
+    tqt_glEndList = (_glEndList) gl.resolve("glEndList");
 
-    qt_glXChooseVisual = (_glXChooseVisual) gl.resolve("glXChooseVisual");
-    qt_glXCreateContext = (_glXCreateContext) gl.resolve("glXCreateContext");
-    qt_glXCreateGLXPixmap = (_glXCreateGLXPixmap) gl.resolve("glXCreateGLXPixmap");
-    qt_glXDestroyContext = (_glXDestroyContext) gl.resolve("glXDestroyContext");
-    qt_glXDestroyGLXPixmap = (_glXDestroyGLXPixmap) gl.resolve("glXDestroyGLXPixmap");
-    qt_glXGetClientString = (_glXGetClientString) gl.resolve("glXGetClientString");
-    qt_glXGetConfig = (_glXGetConfig) gl.resolve("glXGetConfig");
-    qt_glXIsDirect = (_glXIsDirect) gl.resolve("glXIsDirect");
-    qt_glXMakeCurrent = (_glXMakeCurrent) gl.resolve("glXMakeCurrent");
-    qt_glXQueryExtension = (_glXQueryExtension) gl.resolve("glXQueryExtension");
-    qt_glXQueryExtensionsString = (_glXQueryExtensionsString) gl.resolve("glXQueryExtensionsString");
-    qt_glXQueryServerString = (_glXQueryServerString) gl.resolve("glXQueryServerString");
-    qt_glXSwapBuffers = (_glXSwapBuffers) gl.resolve("glXSwapBuffers");
-    qt_glXUseXFont = (_glXUseXFont) gl.resolve("glXUseXFont");
-    qt_glXWaitX = (_glXWaitX) gl.resolve("glXWaitX");
+    tqt_glXChooseVisual = (_glXChooseVisual) gl.resolve("glXChooseVisual");
+    tqt_glXCreateContext = (_glXCreateContext) gl.resolve("glXCreateContext");
+    tqt_glXCreateGLXPixmap = (_glXCreateGLXPixmap) gl.resolve("glXCreateGLXPixmap");
+    tqt_glXDestroyContext = (_glXDestroyContext) gl.resolve("glXDestroyContext");
+    tqt_glXDestroyGLXPixmap = (_glXDestroyGLXPixmap) gl.resolve("glXDestroyGLXPixmap");
+    tqt_glXGetClientString = (_glXGetClientString) gl.resolve("glXGetClientString");
+    tqt_glXGetConfig = (_glXGetConfig) gl.resolve("glXGetConfig");
+    tqt_glXIsDirect = (_glXIsDirect) gl.resolve("glXIsDirect");
+    tqt_glXMakeCurrent = (_glXMakeCurrent) gl.resolve("glXMakeCurrent");
+    tqt_glXQueryExtension = (_glXQueryExtension) gl.resolve("glXQueryExtension");
+    tqt_glXQueryExtensionsString = (_glXQueryExtensionsString) gl.resolve("glXQueryExtensionsString");
+    tqt_glXQueryServerString = (_glXQueryServerString) gl.resolve("glXQueryServerString");
+    tqt_glXSwapBuffers = (_glXSwapBuffers) gl.resolve("glXSwapBuffers");
+    tqt_glXUseXFont = (_glXUseXFont) gl.resolve("glXUseXFont");
+    tqt_glXWaitX = (_glXWaitX) gl.resolve("glXWaitX");
     gl_syms_resolved = true;
     return true;
 }
@@ -285,11 +285,11 @@ static Colormap choose_cmap( Display *dpy, XVisualInfo *vi )
 #ifdef QT_DLOPEN_OPENGL
 	typedef Status (*_XmuLookupStandardColormap)( Display *dpy, int screen, VisualID visualid, unsigned int depth,
 						      Atom property, Bool replace, Bool retain );
-	_XmuLookupStandardColormap qt_XmuLookupStandardColormap;
-	qt_XmuLookupStandardColormap = (_XmuLookupStandardColormap) TQLibrary::resolve("Xmu.so.6", "XmuLookupStandardColormap");
-	if (!qt_XmuLookupStandardColormap)
+	_XmuLookupStandardColormap tqt_XmuLookupStandardColormap;
+	tqt_XmuLookupStandardColormap = (_XmuLookupStandardColormap) TQLibrary::resolve("Xmu.so.6", "XmuLookupStandardColormap");
+	if (!tqt_XmuLookupStandardColormap)
 	    tqFatal("Unable to resolve Xmu symbols - please check your Xmu library installation.");
-#define XmuLookupStandardColormap qt_XmuLookupStandardColormap
+#define XmuLookupStandardColormap tqt_XmuLookupStandardColormap
 
 #endif
 
@@ -397,7 +397,7 @@ static void find_trans_colors()
 
 bool TQGLFormat::hasOpenGL()
 {
-    if (!qt_resolve_gl_symbols(false))
+    if (!tqt_resolve_gl_symbols(false))
 	return false;
     return glXQueryExtension(tqt_xdisplay(),0,0) != 0;
 }
@@ -405,7 +405,7 @@ bool TQGLFormat::hasOpenGL()
 
 bool TQGLFormat::hasOpenGLOverlays()
 {
-    qt_resolve_gl_symbols();
+    tqt_resolve_gl_symbols();
     if ( !trans_colors_init )
 	find_trans_colors();
     return trans_colors.size() > 0;
@@ -1030,7 +1030,7 @@ void TQGLOverlayWidget::paintGL()
  *****************************************************************************/
 void TQGLWidget::init( TQGLContext *context, const TQGLWidget *shareWidget )
 {
-    qt_resolve_gl_symbols();
+    tqt_resolve_gl_symbols();
 
     glcx = 0;
     olw = 0;
