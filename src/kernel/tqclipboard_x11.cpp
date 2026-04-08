@@ -96,8 +96,8 @@ extern Atom tqt_selection_sentinel;
 extern Atom tqt_utf8_string;
 
 // from qdnd_x11.cpp
-extern Atom* qt_xdnd_str_to_atom( const char *mimeType );
-extern const char* qt_xdnd_atom_to_str( Atom );
+extern Atom* tqt_xdnd_str_to_atom( const char *mimeType );
+extern const char* tqt_xdnd_atom_to_str( Atom );
 
 
 static int clipboard_timeout = 5000; // 5s timeout on clipboard operations
@@ -114,7 +114,7 @@ static bool pending_selection_changed = false;
 
 TQ_EXPORT bool tqt_qclipboard_bailout_hack = false;
 
-// event capture mechanism for qt_xclb_wait_for_event
+// event capture mechanism for tqt_xclb_wait_for_event
 static bool waiting_for_data = false;
 static bool has_captured_event = false;
 static Window capture_event_win = None;
@@ -287,7 +287,7 @@ static TransactionMap *transactions = 0;
 static QX11EventFilter prev_x11_event_filter = 0;
 static int incr_timer_id = 0;
 
-static int qt_xclb_transation_event_handler(XEvent *event)
+static int tqt_xclb_transation_event_handler(XEvent *event)
 {
     TransactionMap::Iterator it = transactions->find(event->xany.window);
     if (it != transactions->end()) {
@@ -304,7 +304,7 @@ static int qt_xclb_transation_event_handler(XEvent *event)
   milliseconds... we assume that all unfinished transactions have
   timed out and remove everything from the transaction map
 */
-static void qt_xclb_incr_timeout(void)
+static void tqt_xclb_incr_timeout(void)
 {
     tqWarning("TQClipboard: timed out while sending data");
 
@@ -323,7 +323,7 @@ TQClipboardINCRTransaction::TQClipboardINCRTransaction(Window w, Atom p, Atom t,
     if (! transactions) {
 	VTQDEBUG("TQClipboard: created INCR transaction map");
 	transactions = new TransactionMap;
-	prev_x11_event_filter = tqt_set_x11_event_filter(qt_xclb_transation_event_handler);
+	prev_x11_event_filter = tqt_set_x11_event_filter(tqt_xclb_transation_event_handler);
 
 	incr_timer_id = TQApplication::clipboard()->startTimer(clipboard_timeout);
     }
@@ -443,8 +443,8 @@ bool TQClipboard::selectionModeEnabled() const
 
 
 // event filter function... captures interesting events while
-// qt_xclb_wait_for_event is running the event loop
-static int qt_xclb_event_filter(XEvent *event)
+// tqt_xclb_wait_for_event is running the event loop
+static int tqt_xclb_event_filter(XEvent *event)
 {
     if (event->xany.type == capture_event_type &&
 	event->xany.window == capture_event_win) {
@@ -474,7 +474,7 @@ static Bool check_selection_request_pending( Display*, XEvent* e, XPointer )
     return False;
     }
 
-bool qt_xclb_wait_for_event( Display *dpy, Window win, int type, XEvent *event,
+bool tqt_xclb_wait_for_event( Display *dpy, Window win, int type, XEvent *event,
 			     int timeout )
 {
     TQTime started = TQTime::currentTime();
@@ -482,14 +482,14 @@ bool qt_xclb_wait_for_event( Display *dpy, Window win, int type, XEvent *event,
 
     if (tqApp->eventLoop()->inherits("TQMotif")) { // yes yes, evil hack, we know
         if ( waiting_for_data )
-            tqFatal( "TQClipboard: internal error, qt_xclb_wait_for_event recursed" );
+            tqFatal( "TQClipboard: internal error, tqt_xclb_wait_for_event recursed" );
 
         waiting_for_data = true;
         has_captured_event = false;
         capture_event_win = win;
         capture_event_type = type;
 
-        QX11EventFilter old_event_filter = tqt_set_x11_event_filter(qt_xclb_event_filter);
+        QX11EventFilter old_event_filter = tqt_set_x11_event_filter(tqt_xclb_event_filter);
 
         do {
             if ( XCheckTypedWindowEvent(dpy,win,type,event) ) {
@@ -564,7 +564,7 @@ static inline int maxSelectionIncr( Display *dpy )
 
 // uglyhack: externed into tqdnd_x11.cpp. qt is really not designed for
 // single-platform, multi-purpose blocks of code...
-bool qt_xclb_read_property( Display *dpy, Window win, Atom property,
+bool tqt_xclb_read_property( Display *dpy, Window win, Atom property,
 			   bool deleteProperty,
 			   TQByteArray *buffer, int *size, Atom *type,
 			   int *format, bool nullterm )
@@ -648,7 +648,7 @@ bool qt_xclb_read_property( Display *dpy, Window win, Atom property,
 	    XFree( (char*)data );
 	}
 
- 	static Atom xa_compound_text = *qt_xdnd_str_to_atom( "COMPOUND_TEXT" );
+	static Atom xa_compound_text = *tqt_xdnd_str_to_atom( "COMPOUND_TEXT" );
  	if ( *format == 8 && *type == xa_compound_text ) {
 	    // convert COMPOUND_TEXT to a multibyte string
  	    XTextProperty textprop;
@@ -691,9 +691,9 @@ bool qt_xclb_read_property( Display *dpy, Window win, Atom property,
 
 
 // this is externed into tqdnd_x11.cpp too.
-TQByteArray qt_xclb_read_incremental_property( Display *dpy, Window win,
-					      Atom property, int nbytes,
-					      bool nullterm )
+TQByteArray tqt_xclb_read_incremental_property( Display *dpy, Window win,
+					        Atom property, int nbytes,
+					        bool nullterm )
 {
     XEvent event;
 
@@ -712,12 +712,12 @@ TQByteArray qt_xclb_read_incremental_property( Display *dpy, Window win,
 
     for (;;) {
 	XFlush( dpy );
-	if ( !qt_xclb_wait_for_event(dpy,win,PropertyNotify,&event,clipboard_timeout) )
+	if ( !tqt_xclb_wait_for_event(dpy,win,PropertyNotify,&event,clipboard_timeout) )
 	    break;
 	if ( event.xproperty.atom != property ||
 	     event.xproperty.state != PropertyNewValue )
 	    continue;
-	if ( qt_xclb_read_property(dpy, win, property, true, &tmp_buf,
+	if ( tqt_xclb_read_property(dpy, win, property, true, &tmp_buf,
 				   &length,0, 0, false) ) {
 	    if ( length == 0 ) {		// no more data, we're done
 		if ( nullterm ) {
@@ -771,13 +771,13 @@ static Atom send_targets_selection(TQClipboardData *d, Window window, Atom prope
     const char *fmt;
     int n = 0;
     while ((fmt=d->source()->format(n)) && n < atoms)
-	atarget[n++] = *qt_xdnd_str_to_atom(fmt);
+	atarget[n++] = *tqt_xdnd_str_to_atom(fmt);
 
-    static Atom xa_text = *qt_xdnd_str_to_atom("TEXT");
-    static Atom xa_compound_text = *qt_xdnd_str_to_atom("COMPOUND_TEXT");
-    static Atom xa_targets = *qt_xdnd_str_to_atom("TARGETS");
-    static Atom xa_multiple = *qt_xdnd_str_to_atom("MULTIPLE");
-    static Atom xa_timestamp = *qt_xdnd_str_to_atom("TIMESTAMP");
+    static Atom xa_text = *tqt_xdnd_str_to_atom("TEXT");
+    static Atom xa_compound_text = *tqt_xdnd_str_to_atom("COMPOUND_TEXT");
+    static Atom xa_targets = *tqt_xdnd_str_to_atom("TARGETS");
+    static Atom xa_multiple = *tqt_xdnd_str_to_atom("MULTIPLE");
+    static Atom xa_timestamp = *tqt_xdnd_str_to_atom("TIMESTAMP");
 
     if (d->source()->provides("image/ppm"))
 	atarget[n++] = XA_PIXMAP;
@@ -797,7 +797,7 @@ static Atom send_targets_selection(TQClipboardData *d, Window window, Atom prope
 #if defined(TQCLIPBOARD_DEBUG_VERBOSE)
     for (int index = 0; index < n; index++) {
 	VTQDEBUG("    atom %d: 0x%lx (%s)", index, atarget[index],
-	       qt_xdnd_atom_to_str(atarget[index]));
+	       tqt_xdnd_atom_to_str(atarget[index]));
     }
 #endif
 
@@ -808,13 +808,13 @@ static Atom send_targets_selection(TQClipboardData *d, Window window, Atom prope
 
 static Atom send_string_selection(TQClipboardData *d, Atom target, Window window, Atom property)
 {
-    static Atom xa_text = *qt_xdnd_str_to_atom("TEXT");
-    static Atom xa_compound_text = *qt_xdnd_str_to_atom("COMPOUND_TEXT");
+    static Atom xa_text = *tqt_xdnd_str_to_atom("TEXT");
+    static Atom xa_compound_text = *tqt_xdnd_str_to_atom("COMPOUND_TEXT");
 
     TQDEBUG("TQClipboard: send_string_selection():\n"
 	  "    property type %lx\n"
 	  "    property name '%s'",
-	  target, qt_xdnd_atom_to_str(target));
+	  target, tqt_xdnd_atom_to_str(target));
 
     if (target == xa_text || target == xa_compound_text) {
 	// the ICCCM states that TEXT and COMPOUND_TEXT are in the
@@ -834,7 +834,7 @@ static Atom send_string_selection(TQClipboardData *d, Atom target, Window window
 		  "    textprop name '%s'\n"
 		  "    format %d\n"
 		  "    %ld items",
-		  textprop.encoding, qt_xdnd_atom_to_str(textprop.encoding),
+		  textprop.encoding, tqt_xdnd_atom_to_str(textprop.encoding),
 		  textprop.format, textprop.nitems);
 
 	    int sz = sizeof_format(textprop.format);
@@ -903,7 +903,7 @@ static Atom send_selection(TQClipboardData *d, Atom target, Window window, Atom 
     if (format == 0) format = 8;
 
     if (data.isEmpty()) {
-	const char *fmt = qt_xdnd_atom_to_str(target);
+	const char *fmt = tqt_xdnd_atom_to_str(target);
 	TQDEBUG("TQClipboard: send_selection(): converting to type '%s'", fmt);
 	if (fmt && !d->source()->provides(fmt)) // Not a MIME type we can produce
 	    return None;
@@ -915,11 +915,11 @@ static Atom send_selection(TQClipboardData *d, Atom target, Window window, Atom 
 	  "    property name '%s'\n"
 	  "    format %d\n"
 	  "    %d bytes",
-	  target, qt_xdnd_atom_to_str(target), format, data.size());
+	  target, tqt_xdnd_atom_to_str(target), format, data.size());
 
     // don't allow INCR transfers when using MULTIPLE or to
     // Motif clients (since Motif doesn't support INCR)
-    static Atom motif_clip_temporary = *qt_xdnd_str_to_atom("CLIP_TEMPORARY");
+    static Atom motif_clip_temporary = *tqt_xdnd_str_to_atom("CLIP_TEMPORARY");
     bool allow_incr = property != motif_clip_temporary;
 
     // X_ChangeProperty protocol request is 24 bytes
@@ -1001,7 +1001,7 @@ bool TQClipboard::event( TQEvent *e )
 	    killTimer(incr_timer_id);
 	    incr_timer_id = 0;
 
-	    qt_xclb_incr_timeout();
+	    tqt_xclb_incr_timeout();
 
 	    return true;
 	} else {
@@ -1098,9 +1098,9 @@ bool TQClipboard::event( TQEvent *e )
 		  "    selection 0x%lx (%s) target 0x%lx (%s)",
 		  req->requestor,
 		  req->selection,
-		  qt_xdnd_atom_to_str(req->selection),
+		  tqt_xdnd_atom_to_str(req->selection),
 		  req->target,
-		  qt_xdnd_atom_to_str(req->target));
+		  tqt_xdnd_atom_to_str(req->target));
 
 	    TQClipboardData *d;
 
@@ -1136,11 +1136,11 @@ bool TQClipboard::event( TQEvent *e )
 		break;
 	    }
 
-	    static Atom xa_text = *qt_xdnd_str_to_atom("TEXT");
-	    static Atom xa_compound_text = *qt_xdnd_str_to_atom("COMPOUND_TEXT");
-	    static Atom xa_targets = *qt_xdnd_str_to_atom("TARGETS");
-	    static Atom xa_multiple = *qt_xdnd_str_to_atom("MULTIPLE");
-	    static Atom xa_timestamp = *qt_xdnd_str_to_atom("TIMESTAMP");
+	    static Atom xa_text = *tqt_xdnd_str_to_atom("TEXT");
+	    static Atom xa_compound_text = *tqt_xdnd_str_to_atom("COMPOUND_TEXT");
+	    static Atom xa_targets = *tqt_xdnd_str_to_atom("TARGETS");
+	    static Atom xa_multiple = *tqt_xdnd_str_to_atom("MULTIPLE");
+	    static Atom xa_timestamp = *tqt_xdnd_str_to_atom("TIMESTAMP");
 
 	    struct AtomPair { Atom target; Atom property; } *multi = 0;
 	    Atom multi_type = None;
@@ -1152,7 +1152,7 @@ bool TQClipboard::event( TQEvent *e )
 	    if ( req->target == xa_multiple ) {
 		TQByteArray multi_data;
 		if (req->property == None
-		    || !qt_xclb_read_property(dpy, req->requestor, req->property,
+		    || !tqt_xclb_read_property(dpy, req->requestor, req->property,
 					      false, &multi_data, 0, &multi_type, &multi_format, 0)
 		    || multi_format != 32) {
 		    // MULTIPLE property not formatted correctly
@@ -1236,7 +1236,7 @@ bool TQClipboard::event( TQEvent *e )
 	    TQDEBUG("TQClipboard: SelectionNotify to 0x%lx\n"
 		  "    property 0x%lx (%s)",
 		  req->requestor, event.xselection.property,
-		  qt_xdnd_atom_to_str(event.xselection.property));
+		  tqt_xdnd_atom_to_str(event.xselection.property));
 	}
 	break;
     }
@@ -1302,13 +1302,13 @@ const char* TQClipboardWatcher::format( int n ) const
 	// get the list of targets from the current clipboard owner - we do this
 	// once so that multiple calls to this function don't require multiple
 	// server round trips...
-	static Atom xa_targets = *qt_xdnd_str_to_atom( "TARGETS" );
+	static Atom xa_targets = *tqt_xdnd_str_to_atom( "TARGETS" );
 
 	TQByteArray ba = getDataInFormat(xa_targets);
 	if (ba.size() > 0) {
 	    Atom *unsorted_target = (Atom *) ba.data();
-	    static Atom xa_text = *qt_xdnd_str_to_atom( "TEXT" );
-	    static Atom xa_compound_text = *qt_xdnd_str_to_atom( "COMPOUND_TEXT" );
+	    static Atom xa_text = *tqt_xdnd_str_to_atom( "TEXT" );
+	    static Atom xa_compound_text = *tqt_xdnd_str_to_atom( "COMPOUND_TEXT" );
 	    int i, size = ba.size() / sizeof(Atom);
 
 	    // sort TARGETS to prefer some types over others.  some apps
@@ -1333,7 +1333,7 @@ const char* TQClipboardWatcher::format( int n ) const
 	    for (i = 0; i < size + 4; ++i) {
 		if ( target[i] == 0 ) continue;
 
-		VTQDEBUG("    format: %s", qt_xdnd_atom_to_str(target[i]));
+		VTQDEBUG("    format: %s", tqt_xdnd_atom_to_str(target[i]));
 
 		if ( target[i] == XA_PIXMAP )
 		    formatList.append("image/ppm");
@@ -1345,7 +1345,7 @@ const char* TQClipboardWatcher::format( int n ) const
 			  target[i] == xa_compound_text )
 		    formatList.append( "text/plain" );
 		else
-		    formatList.append(qt_xdnd_atom_to_str(target[i]));
+		    formatList.append(tqt_xdnd_atom_to_str(target[i]));
 	    }
 	    delete []target;
 
@@ -1375,9 +1375,9 @@ TQByteArray TQClipboardWatcher::encodedData( const char* fmt ) const
 	fmtatom = XA_STRING;
     } else if ( 0==tqstricmp(fmt,"text/plain;charset=utf-8") ) {
 	// proprosed UTF8_STRING conversion type
-	fmtatom = *qt_xdnd_str_to_atom( "UTF8_STRING" );
+	fmtatom = *tqt_xdnd_str_to_atom( "UTF8_STRING" );
     } else if ( 0==qstrcmp(fmt,"text/plain") ) {
-   	fmtatom = *qt_xdnd_str_to_atom( "COMPOUND_TEXT" );
+	fmtatom = *tqt_xdnd_str_to_atom( "COMPOUND_TEXT" );
     } else if ( 0==qstrcmp(fmt,"image/ppm") ) {
 	fmtatom = XA_PIXMAP;
 	TQByteArray pmd = getDataInFormat(fmtatom);
@@ -1410,10 +1410,10 @@ TQByteArray TQClipboardWatcher::encodedData( const char* fmt ) const
 	    iio.write();
 	    return buf.buffer();
 	} else {
-	    fmtatom = *qt_xdnd_str_to_atom(fmt);
+	    fmtatom = *tqt_xdnd_str_to_atom(fmt);
 	}
     } else {
-	fmtatom = *qt_xdnd_str_to_atom(fmt);
+	fmtatom = *tqt_xdnd_str_to_atom(fmt);
     }
     return getDataInFormat(fmtatom);
 }
@@ -1426,7 +1426,7 @@ TQByteArray TQClipboardWatcher::getDataInFormat(Atom fmtatom) const
     Window   win = requestor->winId();
 
     TQDEBUG("TQClipboardWatcher::getDataInFormat: selection '%s' format '%s'",
-	  qt_xdnd_atom_to_str(atom), qt_xdnd_atom_to_str(fmtatom));
+	  tqt_xdnd_atom_to_str(atom), tqt_xdnd_atom_to_str(fmtatom));
 
     XSelectInput(dpy, win, NoEventMask); // don't listen for any events
 
@@ -1437,7 +1437,7 @@ TQByteArray TQClipboardWatcher::getDataInFormat(Atom fmtatom) const
     VTQDEBUG("TQClipboardWatcher::getDataInFormat: waiting for SelectionNotify event");
 
     XEvent xevent;
-    if ( !qt_xclb_wait_for_event(dpy,win,SelectionNotify,&xevent,clipboard_timeout) ||
+    if ( !tqt_xclb_wait_for_event(dpy,win,SelectionNotify,&xevent,clipboard_timeout) ||
 	 xevent.xselection.property == None ) {
 	TQDEBUG("TQClipboardWatcher::getDataInFormat: format not available");
 	return buf;
@@ -1448,11 +1448,11 @@ TQByteArray TQClipboardWatcher::getDataInFormat(Atom fmtatom) const
     Atom   type;
     XSelectInput(dpy, win, PropertyChangeMask);
 
-    if ( qt_xclb_read_property(dpy,win,tqt_selection_property,true,
+    if ( tqt_xclb_read_property(dpy,win,tqt_selection_property,true,
 			       &buf,0,&type,0,false) ) {
 	if ( type == tqt_x_incr ) {
 	    int nbytes = buf.size() >= 4 ? *((int*)buf.data()) : 0;
-	    buf = qt_xclb_read_incremental_property( dpy, win,
+	    buf = tqt_xclb_read_incremental_property( dpy, win,
 						     tqt_selection_property,
 						     nbytes, false );
 	}
@@ -1557,7 +1557,7 @@ void TQClipboard::setData( TQMimeSource* src, Mode mode )
     if (XGetSelectionOwner(dpy, atom) != newOwner) {
 #ifdef QT_CHECK_STATE
 	tqWarning("TQClipboard::setData: Cannot set X11 selection owner for %s",
-		 qt_xdnd_atom_to_str(atom));
+		 tqt_xdnd_atom_to_str(atom));
 #endif // QT_CHECK_STATE
 
 	d->clear();

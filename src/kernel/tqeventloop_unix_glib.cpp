@@ -108,8 +108,8 @@ static TimerList  *timerList = 0;		// timer list
 static void initTimers();
 void cleanupTimers();
 static timeval watchtime;			// watch if time is turned back
-timeval *qt_wait_timer();
-timeval *qt_wait_timer_max = 0;
+timeval *tqt_wait_timer();
+timeval *tqt_wait_timer_max = 0;
 
 //
 // Internal operator functions for timevals
@@ -253,10 +253,10 @@ static void repairTimer( const timeval &time )				// repair broken timer
   Returns the time to wait for the next timer, or null if no timers are
   waiting.
 
-  The result is bounded to qt_wait_timer_max if this exists.
+  The result is bounded to tqt_wait_timer_max if this exists.
 */
 
-timeval *qt_wait_timer()
+timeval *tqt_wait_timer()
 {
 #if defined(TQT_THREAD_SUPPORT)
 	tqt_timerListMutex->lock();
@@ -281,16 +281,16 @@ timeval *qt_wait_timer()
 			tm.tv_sec  = 0;					// no time to wait
 			tm.tv_usec = 0;
 		}
-		if ( qt_wait_timer_max && *qt_wait_timer_max < tm ) {
-			tm = *qt_wait_timer_max;
+		if ( tqt_wait_timer_max && *tqt_wait_timer_max < tm ) {
+			tm = *tqt_wait_timer_max;
 		}
 #if defined(TQT_THREAD_SUPPORT)
 		tqt_timerListMutex->unlock();
 #endif
 		return &tm;
 	}
-	if ( qt_wait_timer_max ) {
-		tm = *qt_wait_timer_max;
+	if ( tqt_wait_timer_max ) {
+		tm = *tqt_wait_timer_max;
 #if defined(TQT_THREAD_SUPPORT)
 		tqt_timerListMutex->unlock();
 #endif
@@ -621,7 +621,7 @@ void TQEventLoop::wakeUp()
 
 int TQEventLoop::timeToWait() const
 {
-	timeval *tm = qt_wait_timer();
+	timeval *tm = tqt_wait_timer();
 	if ( !tm ) {			// no active timers
 		return -1;
 	}

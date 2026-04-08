@@ -74,7 +74,7 @@ void tqt_updated_rootinfo();
 extern void tqt_set_paintevent_clipping( TQPaintDevice* dev, const TQRegion& region);
 extern void tqt_clear_paintevent_clipping();
 
-extern bool qt_dnd_enable( TQWidget* w, bool on );
+extern bool tqt_dnd_enable( TQWidget* w, bool on );
 extern bool tqt_nograb();
 
 // defined in tqapplication_x11.cpp
@@ -825,7 +825,7 @@ void TQWidget::destroy( bool destroyWindow, bool destroySubWindows )
 
 	if ( testWFlags(WType_Desktop) ) {
 	    if ( acceptDrops() )
-		qt_dnd_enable( this, false );
+		tqt_dnd_enable( this, false );
 	} else {
 	    if ( destroyWindow )
 		qt_XDestroyWindow( this, x11Display(), winid );
@@ -991,7 +991,7 @@ void TQWidget::reparentSys( TQWidget *parent, WFlags f, const TQPoint &p, bool s
     else {
 	checkChildrenDnd();
 	topData()->dnd = 0;
-	qt_dnd_enable(this, (extra && extra->children_use_dnd));
+	tqt_dnd_enable(this, (extra && extra->children_use_dnd));
     }
 
     // re-enable mouse tracking
@@ -2736,7 +2736,7 @@ bool TQWidget::acceptDrops() const
 void TQWidget::setAcceptDrops( bool on )
 {
     if ( testWState(WState_DND) != on ) {
-	if ( qt_dnd_enable( this, on ) ) {
+	if ( tqt_dnd_enable( this, on ) ) {
 	    if ( on )
 		setWState( WState_DND );
 	    else

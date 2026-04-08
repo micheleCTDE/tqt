@@ -88,15 +88,15 @@ extern Time tqt_x_user_time;
 
 // this stuff is copied from qclb_x11.cpp
 
-extern bool qt_xclb_wait_for_event( Display *dpy, Window win, int type,
-				    XEvent *event, int timeout );
-extern bool qt_xclb_read_property( Display *dpy, Window win, Atom property,
-				   bool deleteProperty,
-				   TQByteArray *buffer, int *size, Atom *type,
-				   int *format, bool nullterm );
-extern TQByteArray qt_xclb_read_incremental_property( Display *dpy, Window win,
-						     Atom property,
-						     int nbytes, bool nullterm );
+extern bool tqt_xclb_wait_for_event( Display *dpy, Window win, int type,
+				     XEvent *event, int timeout );
+extern bool tqt_xclb_read_property( Display *dpy, Window win, Atom property,
+				    bool deleteProperty,
+				    TQByteArray *buffer, int *size, Atom *type,
+				    int *format, bool nullterm );
+extern TQByteArray tqt_xclb_read_incremental_property( Display *dpy, Window win,
+						       Atom property,
+						       int nbytes, bool nullterm );
 // and all this stuff is copied -into- qapp_x11.cpp
 
 void tqt_xdnd_setup();
@@ -115,8 +115,8 @@ Atom tqt_xdnd_status;
 Atom tqt_xdnd_leave;
 Atom tqt_xdnd_drop;
 Atom tqt_xdnd_finished;
-Atom qt_xdnd_type_list;
-const int qt_xdnd_version = 4;
+Atom tqt_xdnd_type_list;
+const int tqt_xdnd_version = 4;
 
 extern int tqt_x11_translateButtonState( int s );
 
@@ -125,18 +125,18 @@ extern int tqt_x11_translateButtonState( int s );
 // The Xdnd spec allows for user-defined actions. This could be implemented
 // with a registration process in TQt. WE SHOULD do that later.
 //
-Atom qt_xdnd_action_copy;
-Atom qt_xdnd_action_link;
-Atom qt_xdnd_action_move;
-Atom qt_xdnd_action_private;
+Atom tqt_xdnd_action_copy;
+Atom tqt_xdnd_action_link;
+Atom tqt_xdnd_action_move;
+Atom tqt_xdnd_action_private;
 static
 TQDropEvent::Action xdndaction_to_qtaction(Atom atom)
 {
-    if ( atom == qt_xdnd_action_copy || atom == 0 )
+    if ( atom == tqt_xdnd_action_copy || atom == 0 )
 	return TQDropEvent::Copy;
-    if ( atom == qt_xdnd_action_link )
+    if ( atom == tqt_xdnd_action_link )
 	return TQDropEvent::Link;
-    if ( atom == qt_xdnd_action_move )
+    if ( atom == tqt_xdnd_action_move )
 	return TQDropEvent::Move;
     return TQDropEvent::Private;
 }
@@ -145,81 +145,81 @@ int qtaction_to_xdndaction(TQDropEvent::Action a)
 {
     switch ( a ) {
       case TQDropEvent::Copy:
-	return qt_xdnd_action_copy;
+	return tqt_xdnd_action_copy;
       case TQDropEvent::Link:
-	return qt_xdnd_action_link;
+	return tqt_xdnd_action_link;
       case TQDropEvent::Move:
-	return qt_xdnd_action_move;
+	return tqt_xdnd_action_move;
       case TQDropEvent::Private:
-	return qt_xdnd_action_private;
+	return tqt_xdnd_action_private;
       default:
-	return qt_xdnd_action_copy;
+	return tqt_xdnd_action_copy;
     }
 }
 
 // clean up the stuff used.
-static void qt_xdnd_cleanup();
+static void tqt_xdnd_cleanup();
 
-static void qt_xdnd_send_leave();
+static void tqt_xdnd_send_leave();
 
 // XDND selection
 Atom tqt_xdnd_selection;
 // other selection
 static Atom tqt_selection_property;
 // INCR
-static Atom qt_incr_atom;
+static Atom tqt_incr_atom;
 
 // properties for XDND drop sites
-Atom qt_xdnd_aware;
-Atom qt_xdnd_proxy;
+Atom tqt_xdnd_aware;
+Atom tqt_xdnd_proxy;
 
 // real variables:
 // xid of current drag source
-static Atom qt_xdnd_dragsource_xid = 0;
+static Atom tqt_xdnd_dragsource_xid = 0;
 
 // the types in this drop. 100 is no good, but at least it's big.
-const int qt_xdnd_max_type = 100;
-static Atom qt_xdnd_types[qt_xdnd_max_type];
+const int tqt_xdnd_max_type = 100;
+static Atom tqt_xdnd_types[tqt_xdnd_max_type];
 
-static TQIntDict<TQCString> * qt_xdnd_drag_types = 0;
-static TQDict<Atom> * qt_xdnd_atom_numbers = 0;
+static TQIntDict<TQCString> * tqt_xdnd_drag_types = 0;
+static TQDict<Atom> * tqt_xdnd_atom_numbers = 0;
 
 // timer used when target wants "continuous" move messages (eg. scroll)
 static int heartbeat = -1;
 // rectangle in which the answer will be the same
-static TQRect qt_xdnd_source_sameanswer;
-//static TQRect qt_xdnd_target_sameanswer;
-static bool qt_xdnd_target_answerwas;
+static TQRect tqt_xdnd_source_sameanswer;
+//static TQRect tqt_xdnd_target_sameanswer;
+static bool tqt_xdnd_target_answerwas;
 // top-level window we sent position to last.
-static Window qt_xdnd_current_target;
-// window to send events to (always valid if qt_xdnd_current_target)
-static Window qt_xdnd_current_proxy_target;
+static Window tqt_xdnd_current_target;
+// window to send events to (always valid if tqt_xdnd_current_target)
+static Window tqt_xdnd_current_proxy_target;
 // widget we forwarded position to last, and local position
-static TQGuardedPtr<TQWidget> qt_xdnd_current_widget;
-static TQPoint qt_xdnd_current_position;
+static TQGuardedPtr<TQWidget> tqt_xdnd_current_widget;
+static TQPoint tqt_xdnd_current_position;
 // time of this drop, as type Atom to save on casts
-static Atom qt_xdnd_source_current_time;
+static Atom tqt_xdnd_source_current_time;
 // timestamp from the XdndPosition and XdndDrop
-static Time qt_xdnd_target_current_time;
+static Time tqt_xdnd_target_current_time;
 // screen number containing the pointer... -1 means default
-static int qt_xdnd_current_screen = -1;
+static int tqt_xdnd_current_screen = -1;
 // state of dragging... true if dragging, false if not
 bool tqt_xdnd_dragging = false;
 // need to check state of keyboard modifiers
 static bool need_modifiers_check = false;
 
 // dict of payload data, sorted by type atom
-static TQIntDict<TQByteArray> * qt_xdnd_target_data = 0;
+static TQIntDict<TQByteArray> * tqt_xdnd_target_data = 0;
 
 // first drag object, or 0
-static TQDragObject * qt_xdnd_source_object = 0;
+static TQDragObject * tqt_xdnd_source_object = 0;
 
 // Motif dnd
-extern void qt_motifdnd_enable( TQWidget *, bool );
-extern TQByteArray qt_motifdnd_obtain_data( const char *format );
-extern const char *qt_motifdnd_format( int n );
+extern void tqt_motifdnd_enable( TQWidget *, bool );
+extern TQByteArray tqt_motifdnd_obtain_data( const char *format );
+extern const char *tqt_motifdnd_format( int n );
 
-bool qt_motifdnd_active = false;
+bool tqt_motifdnd_active = false;
 static bool dndCancelled = false;
 
 // Shift/Ctrl handling, and final drop status
@@ -306,7 +306,7 @@ private:
     TQPoint oldhot;
 };
 
-static TQShapedPixmapWidget * qt_xdnd_deco = 0;
+static TQShapedPixmapWidget * tqt_xdnd_deco = 0;
 
 static TQWidget* desktop_proxy = 0;
 
@@ -318,7 +318,7 @@ public:
 };
 
 
-static bool qt_xdnd_enable( TQWidget* w, bool on )
+static bool tqt_xdnd_enable( TQWidget* w, bool on )
 {
     if ( on ) {
 	TQWidget * xdnd_widget = 0;
@@ -333,7 +333,7 @@ static bool qt_xdnd_enable( TQWidget* w, bool on )
 	    unsigned long n, a;
 	    WId *proxy_id_ptr;
 	    XGetWindowProperty( w->x11Display(), w->winId(),
-		qt_xdnd_proxy, 0, 1, False,
+		tqt_xdnd_proxy, 0, 1, False,
 		XA_WINDOW, &type, &f,&n,&a,(uchar**)&proxy_id_ptr );
 	    WId proxy_id = 0;
 	    if ( type == XA_WINDOW && proxy_id_ptr ) {
@@ -343,7 +343,7 @@ static bool qt_xdnd_enable( TQWidget* w, bool on )
 		// Already exists. Real?
 		tqt_ignore_badwindow();
 		XGetWindowProperty( w->x11Display(), proxy_id,
-		    qt_xdnd_proxy, 0, 1, False,
+		    tqt_xdnd_proxy, 0, 1, False,
 		    XA_WINDOW, &type, &f,&n,&a,(uchar**)&proxy_id_ptr );
 		if ( tqt_badwindow() || type != XA_WINDOW || !proxy_id_ptr || *proxy_id_ptr != proxy_id ) {
 		    // Bogus - we will overwrite.
@@ -357,11 +357,11 @@ static bool qt_xdnd_enable( TQWidget* w, bool on )
 		xdnd_widget = desktop_proxy = new TQWidget;
 		proxy_id = desktop_proxy->winId();
 		XChangeProperty ( w->x11Display(),
-		    w->winId(), qt_xdnd_proxy,
+		    w->winId(), tqt_xdnd_proxy,
 		    XA_WINDOW, 32, PropModeReplace,
 		    (unsigned char *)&proxy_id, 1 );
 		XChangeProperty ( w->x11Display(),
-		    proxy_id, qt_xdnd_proxy,
+		    proxy_id, tqt_xdnd_proxy,
 		    XA_WINDOW, 32, PropModeReplace,
 		    (unsigned char *)&proxy_id, 1 );
 	    }
@@ -371,9 +371,9 @@ static bool qt_xdnd_enable( TQWidget* w, bool on )
 	    xdnd_widget = w->topLevelWidget();
 	}
 	if ( xdnd_widget ) {
-	    Atom atm = (Atom)qt_xdnd_version;
+	    Atom atm = (Atom)tqt_xdnd_version;
 	    XChangeProperty ( xdnd_widget->x11Display(), xdnd_widget->winId(),
-			      qt_xdnd_aware, XA_ATOM, 32, PropModeReplace,
+			      tqt_xdnd_aware, XA_ATOM, 32, PropModeReplace,
 			      (unsigned char *)&atm, 1 );
 	    return true;
 	} else {
@@ -382,7 +382,7 @@ static bool qt_xdnd_enable( TQWidget* w, bool on )
     } else {
 	if ( w->isDesktop() ) {
 	    XDeleteProperty( w->x11Display(), w->winId(),
-			     qt_xdnd_proxy );
+			     tqt_xdnd_proxy );
 	    delete desktop_proxy;
 	    desktop_proxy = 0;
 	}
@@ -390,47 +390,47 @@ static bool qt_xdnd_enable( TQWidget* w, bool on )
     }
 }
 
-const char* qt_xdnd_atom_to_str( Atom a )
+const char* tqt_xdnd_atom_to_str( Atom a )
 {
     if ( !a ) return 0;
 
     if ( a == XA_STRING )
 	return "text/plain"; // some Xdnd clients are dumb
 
-    if ( !qt_xdnd_drag_types ) {
-	qt_xdnd_drag_types = new TQIntDict<TQCString>( 17 );
-	qt_xdnd_drag_types->setAutoDelete( true );
+    if ( !tqt_xdnd_drag_types ) {
+	tqt_xdnd_drag_types = new TQIntDict<TQCString>( 17 );
+	tqt_xdnd_drag_types->setAutoDelete( true );
     }
     TQCString* result;
-    if ( !(result=qt_xdnd_drag_types->find( a )) ) {
+    if ( !(result=tqt_xdnd_drag_types->find( a )) ) {
 	const char* mimeType = XGetAtomName( TQPaintDevice::x11AppDisplay(), a );
 	if ( !mimeType )
 	    return 0; // only happens on protocol error
 	result = new TQCString( mimeType );
-	qt_xdnd_drag_types->insert( (long)a, result );
+	tqt_xdnd_drag_types->insert( (long)a, result );
 	XFree((void*)mimeType);
     }
     return *result;
 }
 
-Atom* qt_xdnd_str_to_atom( const char *mimeType )
+Atom* tqt_xdnd_str_to_atom( const char *mimeType )
 {
     if ( !mimeType || !*mimeType )
 	return 0;
-    if ( !qt_xdnd_atom_numbers ) {
-	qt_xdnd_atom_numbers = new TQDict<Atom>( 17 );
-	qt_xdnd_atom_numbers->setAutoDelete( true );
+    if ( !tqt_xdnd_atom_numbers ) {
+	tqt_xdnd_atom_numbers = new TQDict<Atom>( 17 );
+	tqt_xdnd_atom_numbers->setAutoDelete( true );
     }
 
     Atom * result;
-    if ( (result = qt_xdnd_atom_numbers->find( mimeType )) )
+    if ( (result = tqt_xdnd_atom_numbers->find( mimeType )) )
 	return result;
 
     result = new Atom;
     *result = 0;
     tqt_x11_intern_atom( mimeType, result );
-    qt_xdnd_atom_numbers->insert( mimeType, result );
-    qt_xdnd_atom_to_str( *result );
+    tqt_xdnd_atom_numbers->insert( mimeType, result );
+    tqt_xdnd_atom_to_str( *result );
 
     return result;
 }
@@ -444,34 +444,34 @@ void tqt_xdnd_setup() {
     tqt_x11_intern_atom( "XdndLeave", &tqt_xdnd_leave );
     tqt_x11_intern_atom( "XdndDrop", &tqt_xdnd_drop );
     tqt_x11_intern_atom( "XdndFinished", &tqt_xdnd_finished );
-    tqt_x11_intern_atom( "XdndTypeList", &qt_xdnd_type_list );
+    tqt_x11_intern_atom( "XdndTypeList", &tqt_xdnd_type_list );
 
     tqt_x11_intern_atom( "XdndSelection", &tqt_xdnd_selection );
 
-    tqt_x11_intern_atom( "XdndAware", &qt_xdnd_aware );
-    tqt_x11_intern_atom( "XdndProxy", &qt_xdnd_proxy );
+    tqt_x11_intern_atom( "XdndAware", &tqt_xdnd_aware );
+    tqt_x11_intern_atom( "XdndProxy", &tqt_xdnd_proxy );
 
 
-    tqt_x11_intern_atom( "XdndActionCopy", &qt_xdnd_action_copy );
-    tqt_x11_intern_atom( "XdndActionLink", &qt_xdnd_action_link );
-    tqt_x11_intern_atom( "XdndActionMove", &qt_xdnd_action_move );
-    tqt_x11_intern_atom( "XdndActionPrivate", &qt_xdnd_action_private );
+    tqt_x11_intern_atom( "XdndActionCopy", &tqt_xdnd_action_copy );
+    tqt_x11_intern_atom( "XdndActionLink", &tqt_xdnd_action_link );
+    tqt_x11_intern_atom( "XdndActionMove", &tqt_xdnd_action_move );
+    tqt_x11_intern_atom( "XdndActionPrivate", &tqt_xdnd_action_private );
 
     tqt_x11_intern_atom( "QT_SELECTION", &tqt_selection_property );
-    tqt_x11_intern_atom( "INCR", &qt_incr_atom );
+    tqt_x11_intern_atom( "INCR", &tqt_incr_atom );
 
-    tqAddPostRoutine( qt_xdnd_cleanup );
+    tqAddPostRoutine( tqt_xdnd_cleanup );
 }
 
 
-void qt_xdnd_cleanup()
+void tqt_xdnd_cleanup()
 {
-    delete qt_xdnd_drag_types;
-    qt_xdnd_drag_types = 0;
-    delete qt_xdnd_atom_numbers;
-    qt_xdnd_atom_numbers = 0;
-    delete qt_xdnd_target_data;
-    qt_xdnd_target_data = 0;
+    delete tqt_xdnd_drag_types;
+    tqt_xdnd_drag_types = 0;
+    delete tqt_xdnd_atom_numbers;
+    tqt_xdnd_atom_numbers = 0;
+    delete tqt_xdnd_target_data;
+    tqt_xdnd_target_data = 0;
     delete noDropCursor;
     noDropCursor = 0;
     delete copyCursor;
@@ -526,11 +526,11 @@ static bool checkEmbedded(TQWidget* w, const XEvent* xe)
 	return false;
 
     if (current_embedding_widget != 0 && current_embedding_widget != w) {
-	qt_xdnd_current_target = ((TQExtraWidget*)current_embedding_widget)->extraData()->xDndProxy;
-	qt_xdnd_current_proxy_target = qt_xdnd_current_target;
-	qt_xdnd_send_leave();
-	qt_xdnd_current_target = 0;
-	qt_xdnd_current_proxy_target = 0;
+	tqt_xdnd_current_target = ((TQExtraWidget*)current_embedding_widget)->extraData()->xDndProxy;
+	tqt_xdnd_current_proxy_target = tqt_xdnd_current_target;
+	tqt_xdnd_send_leave();
+	tqt_xdnd_current_target = 0;
+	tqt_xdnd_current_proxy_target = 0;
 	current_embedding_widget = 0;
     }
 
@@ -548,7 +548,7 @@ static bool checkEmbedded(TQWidget* w, const XEvent* xe)
 	((XEvent*)xe)->xany.window = extra->xDndProxy;
 	XSendEvent( TQPaintDevice::x11AppDisplay(), extra->xDndProxy, False, NoEventMask,
 		    (XEvent*)xe );
-	qt_xdnd_current_widget = w;
+	tqt_xdnd_current_widget = w;
 	return true;
     }
     current_embedding_widget = 0;
@@ -560,19 +560,19 @@ void tqt_handle_xdnd_enter( TQWidget *, const XEvent * xe, bool /*passive*/ )
     //if ( !w->neveHadAChildWithDropEventsOn() )
 	//return; // haven't been set up for dnd
 
-    qt_motifdnd_active = false;
+    tqt_motifdnd_active = false;
 
     last_enter_event.xclient = xe->xclient;
 
-    qt_xdnd_target_answerwas = false;
+    tqt_xdnd_target_answerwas = false;
 
     const long *l = xe->xclient.data.l;
     int version = (int)(((unsigned long)(l[1])) >> 24);
 
-    if ( version > qt_xdnd_version )
+    if ( version > tqt_xdnd_version )
 	return;
 
-    qt_xdnd_dragsource_xid = l[0];
+    tqt_xdnd_dragsource_xid = l[0];
 
     int j = 0;
     if ( l[1] & 1 ) {
@@ -581,11 +581,11 @@ void tqt_handle_xdnd_enter( TQWidget *, const XEvent * xe, bool /*passive*/ )
 	int f;
 	unsigned long n, a;
 	Atom *data;
-	XGetWindowProperty( TQPaintDevice::x11AppDisplay(), qt_xdnd_dragsource_xid,
-		    qt_xdnd_type_list, 0,
-		    qt_xdnd_max_type, False, XA_ATOM, &type, &f,&n,&a,(uchar**)&data );
-	for ( ; j<qt_xdnd_max_type && j < (int)n; j++ ) {
-	    qt_xdnd_types[j] = data[j];
+	XGetWindowProperty( TQPaintDevice::x11AppDisplay(), tqt_xdnd_dragsource_xid,
+		    tqt_xdnd_type_list, 0,
+		    tqt_xdnd_max_type, False, XA_ATOM, &type, &f,&n,&a,(uchar**)&data );
+	for ( ; j<tqt_xdnd_max_type && j < (int)n; j++ ) {
+	    tqt_xdnd_types[j] = data[j];
 	}
 	if ( data )
 	    XFree( (uchar*)data );
@@ -593,10 +593,10 @@ void tqt_handle_xdnd_enter( TQWidget *, const XEvent * xe, bool /*passive*/ )
 	// get the types from the message
 	int i;
 	for( i=2; i < 5; i++ ) {
-	    qt_xdnd_types[j++] = l[i];
+	    tqt_xdnd_types[j++] = l[i];
 	}
     }
-    qt_xdnd_types[j] = 0;
+    tqt_xdnd_types[j] = 0;
 }
 
 
@@ -615,20 +615,20 @@ void tqt_handle_xdnd_position( TQWidget *w, const XEvent * xe, bool passive )
 	return;
     }
 
-    if ( l[0] != qt_xdnd_dragsource_xid ) {
+    if ( l[0] != tqt_xdnd_dragsource_xid ) {
 	//tqDebug( "xdnd drag position from unexpected source (%08lx not %08lx)",
-	//     l[0], qt_xdnd_dragsource_xid );
+	//     l[0], tqt_xdnd_dragsource_xid );
 	return;
     }
 
     if (l[3] != 0) {
         // timestamp from the source
-        qt_xdnd_target_current_time = tqt_x_user_time = l[3];
+        tqt_xdnd_target_current_time = tqt_x_user_time = l[3];
     }
 
     XClientMessageEvent response;
     response.type = ClientMessage;
-    response.window = qt_xdnd_dragsource_xid;
+    response.window = tqt_xdnd_dragsource_xid;
     response.format = 32;
     response.message_type = tqt_xdnd_status;
     response.data.l[0] = w->winId();
@@ -649,15 +649,15 @@ void tqt_handle_xdnd_position( TQWidget *w, const XEvent * xe, bool passive )
 	TQDropEvent::Action accepted_action = xdndaction_to_qtaction(l[4]);
 	me.setAction(accepted_action);
 
-	if ( c != qt_xdnd_current_widget ) {
-	    qt_xdnd_target_answerwas = false;
-	    if ( qt_xdnd_current_widget ) {
+	if ( c != tqt_xdnd_current_widget ) {
+	    tqt_xdnd_target_answerwas = false;
+	    if ( tqt_xdnd_current_widget ) {
 		TQDragLeaveEvent e;
-		TQApplication::sendEvent( qt_xdnd_current_widget, &e );
+		TQApplication::sendEvent( tqt_xdnd_current_widget, &e );
 	    }
 	    if ( c->acceptDrops() ) {
-		qt_xdnd_current_widget = c;
-		qt_xdnd_current_position = p;
+		tqt_xdnd_current_widget = c;
+		tqt_xdnd_current_position = p;
 
 		TQDragEnterEvent de( p );
 		de.setAction(accepted_action);
@@ -673,21 +673,21 @@ void tqt_handle_xdnd_position( TQWidget *w, const XEvent * xe, bool passive )
 		}
 	    }
 	} else {
-	    if ( qt_xdnd_target_answerwas ) {
+	    if ( tqt_xdnd_target_answerwas ) {
 		me.accept();
 		me.acceptAction(global_requested_action == global_accepted_action);
 	    }
 	}
 
 	if ( !c->acceptDrops() ) {
-	    qt_xdnd_current_widget = 0;
+	    tqt_xdnd_current_widget = 0;
 	    answerRect = TQRect( p, TQSize( 1, 1 ) );
 	} else if ( xdndaction_to_qtaction(l[4]) < TQDropEvent::Private ) {
-	    qt_xdnd_current_widget = c;
-	    qt_xdnd_current_position = p;
+	    tqt_xdnd_current_widget = c;
+	    tqt_xdnd_current_position = p;
 
 	    TQApplication::sendEvent( c, &me );
-	    qt_xdnd_target_answerwas = me.isAccepted();
+	    tqt_xdnd_target_answerwas = me.isAccepted();
 	    if ( me.isAccepted() ) {
 		response.data.l[1] = 1; // yes
 		if ( !me.isActionAccepted() ) // only as a copy (move if we del)
@@ -723,9 +723,9 @@ void tqt_handle_xdnd_position( TQWidget *w, const XEvent * xe, bool passive )
     }
 
     // reset
-    qt_xdnd_target_current_time = CurrentTime;
+    tqt_xdnd_target_current_time = CurrentTime;
 
-    TQWidget * source = TQWidget::find( qt_xdnd_dragsource_xid );
+    TQWidget * source = TQWidget::find( tqt_xdnd_dragsource_xid );
 
     if ( source && source->isDesktop() && !source->acceptDrops() )
 	source = 0;
@@ -733,7 +733,7 @@ void tqt_handle_xdnd_position( TQWidget *w, const XEvent * xe, bool passive )
     if ( source )
 	tqt_handle_xdnd_status( source, (const XEvent *)&response, passive );
     else
-	XSendEvent( TQPaintDevice::x11AppDisplay(), qt_xdnd_dragsource_xid, False,
+	XSendEvent( TQPaintDevice::x11AppDisplay(), tqt_xdnd_dragsource_xid, False,
 		    NoEventMask, (XEvent*)&response );
 }
 
@@ -749,12 +749,12 @@ void tqt_handle_xdnd_status( TQWidget * w, const XEvent * xe, bool /*passive*/ )
     if ( (int)(l[1] & 2) == 0 ) {
 	TQPoint p( (l[2] & 0xffff0000) >> 16, l[2] & 0x0000ffff );
 	TQSize s( (l[3] & 0xffff0000) >> 16, l[3] & 0x0000ffff );
-	qt_xdnd_source_sameanswer = TQRect( p, s );
-	if ( qt_xdnd_source_sameanswer.isNull() ) {
+	tqt_xdnd_source_sameanswer = TQRect( p, s );
+	if ( tqt_xdnd_source_sameanswer.isNull() ) {
 	    // Application wants "coninutous" move events
 	}
     } else {
-	qt_xdnd_source_sameanswer = TQRect();
+	tqt_xdnd_source_sameanswer = TQRect();
     }
 }
 
@@ -762,53 +762,53 @@ void tqt_handle_xdnd_status( TQWidget * w, const XEvent * xe, bool /*passive*/ )
 void tqt_handle_xdnd_leave( TQWidget *w, const XEvent * xe, bool /*passive*/ )
 {
     //tqDebug( "xdnd leave" );
-    if ( !qt_xdnd_current_widget ||
-	 w->topLevelWidget() != qt_xdnd_current_widget->topLevelWidget() ) {
+    if ( !tqt_xdnd_current_widget ||
+	 w->topLevelWidget() != tqt_xdnd_current_widget->topLevelWidget() ) {
 	return; // sanity
     }
 
     if (checkEmbedded(current_embedding_widget, xe)) {
 	current_embedding_widget = 0;
-	qt_xdnd_current_widget = 0;
+	tqt_xdnd_current_widget = 0;
 	return;
     }
 
     const unsigned long *l = (const unsigned long *)xe->xclient.data.l;
 
     TQDragLeaveEvent e;
-    TQApplication::sendEvent( qt_xdnd_current_widget, &e );
+    TQApplication::sendEvent( tqt_xdnd_current_widget, &e );
 
-    if ( l[0] != qt_xdnd_dragsource_xid ) {
+    if ( l[0] != tqt_xdnd_dragsource_xid ) {
 	// This often happens - leave other-process window quickly
 	//tqDebug( "xdnd drag leave from unexpected source (%08lx not %08lx",
-	       //l[0], qt_xdnd_dragsource_xid );
-	qt_xdnd_current_widget = 0;
+	       //l[0], tqt_xdnd_dragsource_xid );
+	tqt_xdnd_current_widget = 0;
 	return;
     }
 
-    qt_xdnd_dragsource_xid = 0;
-    qt_xdnd_types[0] = 0;
-    qt_xdnd_current_widget = 0;
+    tqt_xdnd_dragsource_xid = 0;
+    tqt_xdnd_types[0] = 0;
+    tqt_xdnd_current_widget = 0;
 }
 
 
-void qt_xdnd_send_leave()
+void tqt_xdnd_send_leave()
 {
-    if ( !qt_xdnd_current_target )
+    if ( !tqt_xdnd_current_target )
 	return;
 
     XClientMessageEvent leave;
     leave.type = ClientMessage;
-    leave.window = qt_xdnd_current_target;
+    leave.window = tqt_xdnd_current_target;
     leave.format = 32;
     leave.message_type = tqt_xdnd_leave;
-    leave.data.l[0] = qt_xdnd_dragsource_xid;
+    leave.data.l[0] = tqt_xdnd_dragsource_xid;
     leave.data.l[1] = 0; // flags
     leave.data.l[2] = 0; // x, y
     leave.data.l[3] = 0; // w, h
     leave.data.l[4] = 0; // just null
 
-    TQWidget * w = TQWidget::find( qt_xdnd_current_proxy_target );
+    TQWidget * w = TQWidget::find( tqt_xdnd_current_proxy_target );
 
     if ( w && w->isDesktop() && !w->acceptDrops() )
 	w = 0;
@@ -816,49 +816,49 @@ void qt_xdnd_send_leave()
     if ( w )
 	tqt_handle_xdnd_leave( w, (const XEvent *)&leave, false );
     else
-	XSendEvent( TQPaintDevice::x11AppDisplay(), qt_xdnd_current_proxy_target, False,
+	XSendEvent( TQPaintDevice::x11AppDisplay(), tqt_xdnd_current_proxy_target, False,
 		    NoEventMask, (XEvent*)&leave );
-    qt_xdnd_current_target = 0;
-    qt_xdnd_current_proxy_target = 0;
+    tqt_xdnd_current_target = 0;
+    tqt_xdnd_current_proxy_target = 0;
 }
 
 
 
 void tqt_handle_xdnd_drop( TQWidget *, const XEvent * xe, bool passive )
 {
-    if ( !qt_xdnd_current_widget ) {
-	qt_xdnd_dragsource_xid = 0;
+    if ( !tqt_xdnd_current_widget ) {
+	tqt_xdnd_dragsource_xid = 0;
 	return; // sanity
     }
 
-    if (!passive && checkEmbedded(qt_xdnd_current_widget, xe)){
+    if (!passive && checkEmbedded(tqt_xdnd_current_widget, xe)){
 	current_embedding_widget = 0;
-	qt_xdnd_dragsource_xid = 0;
-	qt_xdnd_current_widget = 0;
+	tqt_xdnd_dragsource_xid = 0;
+	tqt_xdnd_current_widget = 0;
 	return;
     }
     const unsigned long *l = (const unsigned long *)xe->xclient.data.l;
 
     //tqDebug( "xdnd drop" );
 
-    if ( l[0] != qt_xdnd_dragsource_xid ) {
+    if ( l[0] != tqt_xdnd_dragsource_xid ) {
 	//tqDebug( "xdnd drop from unexpected source (%08lx not %08lx",
-	//       l[0], qt_xdnd_dragsource_xid );
+	//       l[0], tqt_xdnd_dragsource_xid );
 	return;
     }
 
     if (l[2] != 0) {
         // update the "user time" from the timestamp in the event.
-        qt_xdnd_target_current_time = tqt_x_user_time = l[2];
+        tqt_xdnd_target_current_time = tqt_x_user_time = l[2];
     }
 
-    if ( qt_xdnd_source_object )
-	qt_xdnd_source_object->setTarget( qt_xdnd_current_widget );
+    if ( tqt_xdnd_source_object )
+	tqt_xdnd_source_object->setTarget( tqt_xdnd_current_widget );
 
     if ( !passive ) {
-	TQDropEvent de( qt_xdnd_current_position );
+	TQDropEvent de( tqt_xdnd_current_position );
 	de.setAction( global_accepted_action );
-	TQApplication::sendEvent( qt_xdnd_current_widget, &de );
+	TQApplication::sendEvent( tqt_xdnd_current_widget, &de );
 	if ( !de.isAccepted() ) {
 	    // Ignore a failed drag
 	    global_accepted_action = TQDropEvent::Copy;
@@ -866,22 +866,22 @@ void tqt_handle_xdnd_drop( TQWidget *, const XEvent * xe, bool passive )
 	}
 	XClientMessageEvent finished;
 	finished.type = ClientMessage;
-	finished.window = qt_xdnd_dragsource_xid;
+	finished.window = tqt_xdnd_dragsource_xid;
 	finished.format = 32;
 	finished.message_type = tqt_xdnd_finished;
-	finished.data.l[0] = qt_xdnd_current_widget?qt_xdnd_current_widget->topLevelWidget()->winId():0;
+	finished.data.l[0] = tqt_xdnd_current_widget?tqt_xdnd_current_widget->topLevelWidget()->winId():0;
 	finished.data.l[1] = 0; // flags
-	XSendEvent( TQPaintDevice::x11AppDisplay(), qt_xdnd_dragsource_xid, False,
+	XSendEvent( TQPaintDevice::x11AppDisplay(), tqt_xdnd_dragsource_xid, False,
 		    NoEventMask, (XEvent*)&finished );
     } else {
 	TQDragLeaveEvent e;
-	TQApplication::sendEvent( qt_xdnd_current_widget, &e );
+	TQApplication::sendEvent( tqt_xdnd_current_widget, &e );
     }
-    qt_xdnd_dragsource_xid = 0;
-    qt_xdnd_current_widget = 0;
+    tqt_xdnd_dragsource_xid = 0;
+    tqt_xdnd_current_widget = 0;
 
     // reset
-    qt_xdnd_target_current_time = CurrentTime;
+    tqt_xdnd_target_current_time = CurrentTime;
 }
 
 
@@ -889,16 +889,16 @@ void tqt_handle_xdnd_finished( TQWidget *, const XEvent * xe, bool passive )
 {
     const unsigned long *l = (const unsigned long *)xe->xclient.data.l;
 
-    if ( l[0] && (l[0] == qt_xdnd_current_target
-	    || l[0] == qt_xdnd_current_proxy_target) ) {
+    if ( l[0] && (l[0] == tqt_xdnd_current_target
+	    || l[0] == tqt_xdnd_current_proxy_target) ) {
 	//
 	if ( !passive )
-	    (void ) checkEmbedded( qt_xdnd_current_widget, xe);
+	    (void ) checkEmbedded( tqt_xdnd_current_widget, xe);
 	current_embedding_widget = 0;
-	qt_xdnd_current_target = 0;
-	qt_xdnd_current_proxy_target = 0;
-	delete qt_xdnd_source_object;
-	qt_xdnd_source_object = 0;
+	tqt_xdnd_current_target = 0;
+	tqt_xdnd_current_proxy_target = 0;
+	delete tqt_xdnd_source_object;
+	tqt_xdnd_source_object = 0;
     }
 }
 
@@ -910,19 +910,19 @@ void TQDragManager::timerEvent( TQTimerEvent* e )
             Window root, child;
             int root_x, root_y, win_x, win_y;
             unsigned int mask;
-            XQueryPointer( tqt_xdisplay(), tqt_xrootwin( qt_xdnd_current_screen ),
+            XQueryPointer( tqt_xdisplay(), tqt_xrootwin( tqt_xdnd_current_screen ),
                 &root, &child, &root_x, &root_y, &win_x, &win_y, &mask );
             if( updateMode( (ButtonState)tqt_x11_translateButtonState( mask )))
-                qt_xdnd_source_sameanswer = TQRect(); // force move
+                tqt_xdnd_source_sameanswer = TQRect(); // force move
         }
         need_modifiers_check = true;
-        if( qt_xdnd_source_sameanswer.isNull() )
+        if( tqt_xdnd_source_sameanswer.isNull() )
 	    move( TQCursor::pos() );
     }
 }
 
-static bool qt_xdnd_was_move = false;
-static bool qt_xdnd_found = false;
+static bool tqt_xdnd_was_move = false;
+static bool tqt_xdnd_found = false;
 // check whole incoming X queue for move events
 // checking whole queue is done by always returning False in the predicate
 // if there's another move event in the queue, and there's not a mouse button
@@ -931,33 +931,33 @@ static bool qt_xdnd_found = false;
 // this helps avoiding being overloaded by being flooded from many events
 // from the XServer
 static
-Bool qt_xdnd_predicate( Display*, XEvent* ev, XPointer )
+Bool tqt_xdnd_predicate( Display*, XEvent* ev, XPointer )
 {
-    if( qt_xdnd_found )
+    if( tqt_xdnd_found )
 	return False;
     if( ev->type == MotionNotify )
     {
-	qt_xdnd_was_move = true;
-	qt_xdnd_found = true;
+	tqt_xdnd_was_move = true;
+	tqt_xdnd_found = true;
     }
     if( ev->type == ButtonPress || ev->type == ButtonRelease
 	|| ev->type == XKeyPress || ev->type == XKeyRelease
 	|| ev->type == ClientMessage )
     {
-	qt_xdnd_was_move = false;
-	qt_xdnd_found = true;
+	tqt_xdnd_was_move = false;
+	tqt_xdnd_found = true;
     }
     return False;
 }
 
 static
-bool qt_xdnd_another_movement()
+bool tqt_xdnd_another_movement()
 {
-    qt_xdnd_was_move = false;
-    qt_xdnd_found = false;
+    tqt_xdnd_was_move = false;
+    tqt_xdnd_found = false;
     XEvent dummy;
-    XCheckIfEvent( tqt_xdisplay(), &dummy, qt_xdnd_predicate, NULL );
-    return qt_xdnd_was_move;
+    XCheckIfEvent( tqt_xdisplay(), &dummy, tqt_xdnd_predicate, NULL );
+    return tqt_xdnd_was_move;
 }
 
 bool TQDragManager::eventFilter( TQObject * o, TQEvent * e)
@@ -982,7 +982,7 @@ bool TQDragManager::eventFilter( TQObject * o, TQEvent * e)
 
     if ( e->type() == TQEvent::MouseMove ) {
 	TQMouseEvent* me = (TQMouseEvent *)e;
-	if( !qt_xdnd_another_movement()) {
+	if( !tqt_xdnd_another_movement()) {
 	    updateMode(me->stateAfter());
 	    move( me->globalPos() );
 	}
@@ -1026,7 +1026,7 @@ bool TQDragManager::eventFilter( TQObject * o, TQEvent * e)
 	    tqApp->exit_loop();
 	} else {
 	    if( updateMode(ke->stateAfter())) {
-	        qt_xdnd_source_sameanswer = TQRect(); // force move
+	        tqt_xdnd_source_sameanswer = TQRect(); // force move
 	        move( TQCursor::pos() );
             }
             need_modifiers_check = false;
@@ -1064,7 +1064,7 @@ bool TQDragManager::updateMode( ButtonState newstate )
     if ( (newstate & both) == both ) {
 	global_requested_action = TQDropEvent::Link;
     } else {
-	bool local = qt_xdnd_source_object != 0;
+	bool local = tqt_xdnd_source_object != 0;
 	if ( drag_mode == TQDragObject::DragMove )
 	    global_requested_action = TQDropEvent::Move;
 	else if ( drag_mode == TQDragObject::DragCopy )
@@ -1114,14 +1114,14 @@ void TQDragManager::updateCursor()
 	} else {
 	    c = moveCursor;
 	}
-	if ( qt_xdnd_deco ) {
-	    qt_xdnd_deco->show();
-	    qt_xdnd_deco->raise();
+	if ( tqt_xdnd_deco ) {
+	    tqt_xdnd_deco->show();
+	    tqt_xdnd_deco->raise();
 	}
     } else {
 	c = noDropCursor;
-	//if ( qt_xdnd_deco )
-	//    qt_xdnd_deco->hide();
+	//if ( tqt_xdnd_deco )
+	//    tqt_xdnd_deco->hide();
     }
 #ifndef TQT_NO_CURSOR
     if ( c )
@@ -1139,8 +1139,8 @@ void TQDragManager::cancel( bool deleteSource )
 	object = 0;
     }
 
-    if ( qt_xdnd_current_target ) {
-	qt_xdnd_send_leave();
+    if ( tqt_xdnd_current_target ) {
+	tqt_xdnd_send_leave();
     }
 
 #ifndef TQT_NO_CURSOR
@@ -1151,10 +1151,10 @@ void TQDragManager::cancel( bool deleteSource )
 #endif
 
     if ( deleteSource )
-	delete qt_xdnd_source_object;
-    qt_xdnd_source_object = 0;
-    delete qt_xdnd_deco;
-    qt_xdnd_deco = 0;
+	delete tqt_xdnd_source_object;
+    tqt_xdnd_source_object = 0;
+    delete tqt_xdnd_deco;
+    tqt_xdnd_deco = 0;
 
     dndCancelled = true;
 }
@@ -1162,7 +1162,7 @@ void TQDragManager::cancel( bool deleteSource )
 static
 Window findRealWindow( const TQPoint & pos, Window w, int md )
 {
-    if ( qt_xdnd_deco && w == qt_xdnd_deco->winId() )
+    if ( tqt_xdnd_deco && w == tqt_xdnd_deco->winId() )
 	return 0;
 
     if ( md ) {
@@ -1182,7 +1182,7 @@ Window findRealWindow( const TQPoint & pos, Window w, int md )
 		unsigned long n, a;
 		unsigned char *data;
 
-		XGetWindowProperty( TQPaintDevice::x11AppDisplay(), w, qt_xdnd_aware, 0,
+		XGetWindowProperty( TQPaintDevice::x11AppDisplay(), w, tqt_xdnd_aware, 0,
 		    0, False, AnyPropertyType, &type, &f,&n,&a,&data );
 		if ( data ) XFree(data);
 		if ( type ) return w;
@@ -1220,26 +1220,26 @@ void TQDragManager::move( const TQPoint & globalPos )
     }
 
     int screen = TQCursor::x11Screen();
-    if ( ( qt_xdnd_current_screen == -1 && screen != TQPaintDevice::x11AppScreen() ) ||
-	 ( screen != qt_xdnd_current_screen ) ) {
+    if ( ( tqt_xdnd_current_screen == -1 && screen != TQPaintDevice::x11AppScreen() ) ||
+	 ( screen != tqt_xdnd_current_screen ) ) {
 	// recreate the pixmap on the new screen...
-	delete qt_xdnd_deco;
-	qt_xdnd_deco = new TQShapedPixmapWidget( screen );
-        qt_xdnd_deco->x11SetWindowTransient( dragSource->topLevelWidget());
+	delete tqt_xdnd_deco;
+	tqt_xdnd_deco = new TQShapedPixmapWidget( screen );
+        tqt_xdnd_deco->x11SetWindowTransient( dragSource->topLevelWidget());
 	if (!TQWidget::mouseGrabber()) {
 	    updatePixmap();
-	    qt_xdnd_deco->grabMouse();
+	    tqt_xdnd_deco->grabMouse();
 	}
     }
     updatePixmap( globalPos );
 
-    if ( qt_xdnd_source_sameanswer.contains( globalPos ) &&
-	 qt_xdnd_source_sameanswer.isValid() ) {
+    if ( tqt_xdnd_source_sameanswer.contains( globalPos ) &&
+	 tqt_xdnd_source_sameanswer.isValid() ) {
 	return;
     }
 
-    qt_xdnd_current_screen = screen;
-    Window rootwin = TQPaintDevice::x11AppRootWindow( qt_xdnd_current_screen );
+    tqt_xdnd_current_screen = screen;
+    Window rootwin = TQPaintDevice::x11AppRootWindow( tqt_xdnd_current_screen );
     Window target = 0;
     int lx = 0, ly = 0;
     if ( !XTranslateCoordinates( TQPaintDevice::x11AppDisplay(), rootwin, rootwin,
@@ -1271,7 +1271,7 @@ void TQDragManager::move( const TQPoint & globalPos )
 	    int f;
 	    unsigned long n, a;
 	    unsigned char *data = 0;
-	    XGetWindowProperty(TQPaintDevice::x11AppDisplay(), target, qt_xdnd_aware, 0, 0, False,
+	    XGetWindowProperty(TQPaintDevice::x11AppDisplay(), target, tqt_xdnd_aware, 0, 0, False,
                                AnyPropertyType, &type, &f,&n,&a,&data);
 	    if (data)
                 XFree(data);
@@ -1285,7 +1285,7 @@ void TQDragManager::move( const TQPoint & globalPos )
                 break;
             }
         }
-	if ( qt_xdnd_deco && (!target || target == qt_xdnd_deco->winId()) ) {
+	if ( tqt_xdnd_deco && (!target || target == tqt_xdnd_deco->winId()) ) {
 	    target = findRealWindow(globalPos,rootwin,6);
 	}
     }
@@ -1309,7 +1309,7 @@ void TQDragManager::move( const TQPoint & globalPos )
 	unsigned long n, a;
 	WId *proxy_id;
 	tqt_ignore_badwindow();
-	r = XGetWindowProperty( tqt_xdisplay(), target, qt_xdnd_proxy, 0,
+	r = XGetWindowProperty( tqt_xdisplay(), target, tqt_xdnd_proxy, 0,
 				1, False, XA_WINDOW, &type, &f,&n,&a,(uchar**)&proxy_id );
 	if ( ( r != Success ) || tqt_badwindow() ) {
 	    proxy_target = target = 0;
@@ -1317,7 +1317,7 @@ void TQDragManager::move( const TQPoint & globalPos )
 	    proxy_target = *proxy_id;
 	    XFree(proxy_id);
 	    proxy_id = 0;
-	    r = XGetWindowProperty( tqt_xdisplay(), proxy_target, qt_xdnd_proxy, 0,
+	    r = XGetWindowProperty( tqt_xdisplay(), proxy_target, tqt_xdnd_proxy, 0,
 				    1, False, XA_WINDOW, &type, &f,&n,&a,(uchar**)&proxy_id );
 	    if ( ( r != Success ) || tqt_badwindow() || !type || !proxy_id || *proxy_id != proxy_target ) {
 		// Bogus
@@ -1330,12 +1330,12 @@ void TQDragManager::move( const TQPoint & globalPos )
 	if ( proxy_target ) {
 	    int *tv;
 	    tqt_ignore_badwindow();
-	    r = XGetWindowProperty( tqt_xdisplay(), proxy_target, qt_xdnd_aware, 0,
+	    r = XGetWindowProperty( tqt_xdisplay(), proxy_target, tqt_xdnd_aware, 0,
 				    1, False, AnyPropertyType, &type, &f,&n,&a,(uchar**)&tv );
 	    if ( r != Success ) {
 		target = 0;
 	    } else {
-		target_version = TQMIN(qt_xdnd_version,tv ? *tv : 1);
+		target_version = TQMIN(tqt_xdnd_version,tv ? *tv : 1);
 		if ( tv )
 		    XFree( tv );
 		if (!(!tqt_badwindow() && type))
@@ -1344,12 +1344,12 @@ void TQDragManager::move( const TQPoint & globalPos )
 	}
     }
 
-    if ( target != qt_xdnd_current_target ) {
-	if ( qt_xdnd_current_target )
-	    qt_xdnd_send_leave();
+    if ( target != tqt_xdnd_current_target ) {
+	if ( tqt_xdnd_current_target )
+	    tqt_xdnd_send_leave();
 
-	qt_xdnd_current_target = target;
-	qt_xdnd_current_proxy_target = proxy_target;
+	tqt_xdnd_current_target = target;
+	tqt_xdnd_current_proxy_target = proxy_target;
 	if ( target ) {
 	    TQMemArray<Atom> type;
 	    int flags = target_version << 24;
@@ -1357,11 +1357,11 @@ void TQDragManager::move( const TQPoint & globalPos )
 	    int nfmt=0;
 	    for (nfmt=0; (fmt=object->format(nfmt)); nfmt++) {
 		type.resize(nfmt+1);
-		type[nfmt] = *qt_xdnd_str_to_atom( fmt );
+		type[nfmt] = *tqt_xdnd_str_to_atom( fmt );
 	    }
 	    if ( nfmt >= 3 ) {
 		XChangeProperty( TQPaintDevice::x11AppDisplay(),
-				 object->source()->winId(), qt_xdnd_type_list,
+				 object->source()->winId(), tqt_xdnd_type_list,
 				 XA_ATOM, 32, PropModeReplace,
 				 (unsigned char *)type.data(),
 				 type.size() );
@@ -1378,7 +1378,7 @@ void TQDragManager::move( const TQPoint & globalPos )
 	    enter.data.l[3] = type.size()>1 ? type[1] : 0;
 	    enter.data.l[4] = type.size()>2 ? type[2] : 0;
 	    // provisionally set the rectangle to 5x5 pixels...
-	    qt_xdnd_source_sameanswer = TQRect( globalPos.x() - 2,
+	    tqt_xdnd_source_sameanswer = TQRect( globalPos.x() - 2,
 					       globalPos.y() -2 , 5, 5 );
 
 	    if ( w ) {
@@ -1421,15 +1421,15 @@ void TQDragManager::drop()
 {
     killTimer( heartbeat );
     heartbeat = -1;
-    if ( !qt_xdnd_current_target )
+    if ( !tqt_xdnd_current_target )
 	return;
 
-    delete qt_xdnd_deco;
-    qt_xdnd_deco = 0;
+    delete tqt_xdnd_deco;
+    tqt_xdnd_deco = 0;
 
     XClientMessageEvent drop;
     drop.type = ClientMessage;
-    drop.window = qt_xdnd_current_target;
+    drop.window = tqt_xdnd_current_target;
     drop.format = 32;
     drop.message_type = tqt_xdnd_drop;
     drop.data.l[0] = object->source()->winId();
@@ -1438,7 +1438,7 @@ void TQDragManager::drop()
     drop.data.l[3] = 0;
     drop.data.l[4] = 0;
 
-    TQWidget * w = TQWidget::find( qt_xdnd_current_proxy_target );
+    TQWidget * w = TQWidget::find( tqt_xdnd_current_proxy_target );
 
     if ( w && w->isDesktop() && !w->acceptDrops() )
 	w = 0;
@@ -1446,7 +1446,7 @@ void TQDragManager::drop()
     if ( w )
 	tqt_handle_xdnd_drop( w, (const XEvent *)&drop, false );
     else
-	XSendEvent( TQPaintDevice::x11AppDisplay(), qt_xdnd_current_proxy_target, False,
+	XSendEvent( TQPaintDevice::x11AppDisplay(), tqt_xdnd_current_proxy_target, False,
 		    NoEventMask, (XEvent*)&drop );
 
 #ifndef TQT_NO_CURSOR
@@ -1461,21 +1461,21 @@ void TQDragManager::drop()
 
 bool tqt_xdnd_handle_badwindow()
 {
-    if ( qt_xdnd_source_object && qt_xdnd_current_target ) {
-	qt_xdnd_current_target = 0;
-	qt_xdnd_current_proxy_target = 0;
-	delete qt_xdnd_source_object;
-	qt_xdnd_source_object = 0;
-	delete qt_xdnd_deco;
-	qt_xdnd_deco = 0;
+    if ( tqt_xdnd_source_object && tqt_xdnd_current_target ) {
+	tqt_xdnd_current_target = 0;
+	tqt_xdnd_current_proxy_target = 0;
+	delete tqt_xdnd_source_object;
+	tqt_xdnd_source_object = 0;
+	delete tqt_xdnd_deco;
+	tqt_xdnd_deco = 0;
 	return true;
     }
-    if ( qt_xdnd_dragsource_xid ) {
-	qt_xdnd_dragsource_xid = 0;
-	if ( qt_xdnd_current_widget ) {
+    if ( tqt_xdnd_dragsource_xid ) {
+	tqt_xdnd_dragsource_xid = 0;
+	if ( tqt_xdnd_current_widget ) {
 	    TQDragLeaveEvent e;
-	    TQApplication::sendEvent( qt_xdnd_current_widget, &e );
-	    qt_xdnd_current_widget = 0;
+	    TQApplication::sendEvent( tqt_xdnd_current_widget, &e );
+	    tqt_xdnd_current_widget = 0;
 	}
 	return true;
     }
@@ -1509,7 +1509,7 @@ bool tqt_xdnd_handle_badwindow()
 
 bool TQDropEvent::provides( const char *mimeType ) const
 {
-    if ( qt_motifdnd_active && tqstrnicmp( mimeType, "text/", 5 ) == 0 )
+    if ( tqt_motifdnd_active && tqstrnicmp( mimeType, "text/", 5 ) == 0 )
 	return true;
 
     int n=0;
@@ -1535,10 +1535,10 @@ void tqt_xdnd_handle_selection_request( const XSelectionRequestEvent * req )
     evt.xselection.target = req->target;
     evt.xselection.property = None;
     evt.xselection.time = req->time;
-    const char* format = qt_xdnd_atom_to_str( req->target );
-    if ( format && qt_xdnd_source_object &&
-	 qt_xdnd_source_object->provides( format ) ) {
-	TQByteArray a = qt_xdnd_source_object->encodedData(format);
+    const char* format = tqt_xdnd_atom_to_str( req->target );
+    if ( format && tqt_xdnd_source_object &&
+	 tqt_xdnd_source_object->provides( format ) ) {
+	TQByteArray a = tqt_xdnd_source_object->encodedData(format);
 	XChangeProperty ( TQPaintDevice::x11AppDisplay(), req->requestor, req->property,
 			  req->target, 8, PropModeReplace,
 			  (unsigned char *)a.data(), a.size() );
@@ -1557,38 +1557,38 @@ void tqt_xdnd_handle_selection_request( const XSelectionRequestEvent * req )
 	evt.xselection.property = req->property;
 */
 
-static TQByteArray qt_xdnd_obtain_data( const char *format )
+static TQByteArray tqt_xdnd_obtain_data( const char *format )
 {
     TQByteArray result;
 
     TQWidget* w;
-    if ( qt_xdnd_dragsource_xid && qt_xdnd_source_object &&
-	 (w=TQWidget::find( qt_xdnd_dragsource_xid ))
+    if ( tqt_xdnd_dragsource_xid && tqt_xdnd_source_object &&
+	 (w=TQWidget::find( tqt_xdnd_dragsource_xid ))
 	   && (!w->isDesktop() || w->acceptDrops()) )
     {
-	TQDragObject * o = qt_xdnd_source_object;
+	TQDragObject * o = tqt_xdnd_source_object;
 	if ( o->provides( format ) )
 	    result = o->encodedData(format);
 	return result;
     }
 
-    Atom * a = qt_xdnd_str_to_atom( format );
+    Atom * a = tqt_xdnd_str_to_atom( format );
     if ( !a || !*a )
 	return result;
 
-    if ( !qt_xdnd_target_data )
-	qt_xdnd_target_data = new TQIntDict<TQByteArray>( 17 );
+    if ( !tqt_xdnd_target_data )
+	tqt_xdnd_target_data = new TQIntDict<TQByteArray>( 17 );
 
-    if ( qt_xdnd_target_data->find( (int)*a ) ) {
-	result = *(qt_xdnd_target_data->find( (int)*a ));
+    if ( tqt_xdnd_target_data->find( (int)*a ) ) {
+	result = *(tqt_xdnd_target_data->find( (int)*a ));
     } else {
 	if ( XGetSelectionOwner( TQPaintDevice::x11AppDisplay(),
 				 tqt_xdnd_selection ) == None )
 	    return result; // should never happen?
 
-	TQWidget* tw = qt_xdnd_current_widget;
-	if ( !qt_xdnd_current_widget ||
-	     qt_xdnd_current_widget->isDesktop() ) {
+	TQWidget* tw = tqt_xdnd_current_widget;
+	if ( !tqt_xdnd_current_widget ||
+	     tqt_xdnd_current_widget->isDesktop() ) {
 	    tw = new TQWidget;
 	}
 	XConvertSelection( TQPaintDevice::x11AppDisplay(),
@@ -1596,23 +1596,23 @@ static TQByteArray qt_xdnd_obtain_data( const char *format )
                            *a,
 			   tqt_xdnd_selection,
 			   tw->winId(),
-                           qt_xdnd_target_current_time );
+                           tqt_xdnd_target_current_time );
 	XFlush( TQPaintDevice::x11AppDisplay() );
 
 	XEvent xevent;
-	bool got=qt_xclb_wait_for_event( TQPaintDevice::x11AppDisplay(),
+	bool got=tqt_xclb_wait_for_event( TQPaintDevice::x11AppDisplay(),
 				      tw->winId(),
 				      SelectionNotify, &xevent, 5000);
 	if ( got ) {
 	    Atom type;
 
-	    if ( qt_xclb_read_property( TQPaintDevice::x11AppDisplay(),
+	    if ( tqt_xclb_read_property( TQPaintDevice::x11AppDisplay(),
 					tw->winId(),
 					tqt_xdnd_selection, true,
 					&result, 0, &type, 0, false ) ) {
-		if ( type == qt_incr_atom ) {
+		if ( type == tqt_incr_atom ) {
 		    int nbytes = result.size() >= 4 ? *((int*)result.data()) : 0;
-		    result = qt_xclb_read_incremental_property( TQPaintDevice::x11AppDisplay(),
+		    result = tqt_xclb_read_incremental_property( TQPaintDevice::x11AppDisplay(),
 								tw->winId(),
 								tqt_xdnd_selection,
 								nbytes, false );
@@ -1620,16 +1620,16 @@ static TQByteArray qt_xdnd_obtain_data( const char *format )
 		    // (includes None) tqDebug( "TQt clipboard: unknown atom %ld", type);
 		}
 #if 0
-		// this needs to be matched by a qt_xdnd_target_data->clear()
+		// this needs to be matched by a tqt_xdnd_target_data->clear()
 		// when each drag is finished. for 2.0, we do the safe thing
 		// and disable the entire caching.
 		if ( type != None )
-		    qt_xdnd_target_data->insert( (int)((long)a), new TQByteArray(result) );
+		    tqt_xdnd_target_data->insert( (int)((long)a), new TQByteArray(result) );
 #endif
 	    }
 	}
-	if ( !qt_xdnd_current_widget ||
-	     qt_xdnd_current_widget->isDesktop() ) {
+	if ( !tqt_xdnd_current_widget ||
+	     tqt_xdnd_current_widget->isDesktop() ) {
 	    delete tw;
 	}
     }
@@ -1642,7 +1642,7 @@ static TQByteArray qt_xdnd_obtain_data( const char *format )
   Enable drag and drop for widget w by installing the proper
   properties on w's toplevel widget.
 */
-bool qt_dnd_enable( TQWidget* w, bool on )
+bool tqt_dnd_enable( TQWidget* w, bool on )
 {
     w = w->topLevelWidget();
 
@@ -1652,8 +1652,8 @@ bool qt_dnd_enable( TQWidget* w, bool on )
 	((TQExtraWidget*)w)->topData()->dnd  = 1;
     }
 
-    qt_motifdnd_enable( w, on );
-    return qt_xdnd_enable( w, on );
+    tqt_motifdnd_enable( w, on );
+    return tqt_xdnd_enable( w, on );
 }
 
 
@@ -1696,9 +1696,9 @@ bool qt_dnd_enable( TQWidget* w, bool on )
 
 TQByteArray TQDropEvent::encodedData( const char *format ) const
 {
-    if ( qt_motifdnd_active )
-	return qt_motifdnd_obtain_data( format );
-    return qt_xdnd_obtain_data( format );
+    if ( tqt_motifdnd_active )
+	return tqt_motifdnd_obtain_data( format );
+    return tqt_xdnd_obtain_data( format );
 }
 
 /*!
@@ -1715,16 +1715,16 @@ TQByteArray TQDropEvent::encodedData( const char *format ) const
 
 const char* TQDropEvent::format( int n ) const
 {
-    if ( qt_motifdnd_active )
-	return qt_motifdnd_format( n );
+    if ( tqt_motifdnd_active )
+	return tqt_motifdnd_format( n );
 
     int i = 0;
-    while( i<n && qt_xdnd_types[i] )
+    while( i<n && tqt_xdnd_types[i] )
 	i++;
     if ( i < n )
 	return 0;
 
-    const char* name = qt_xdnd_atom_to_str( qt_xdnd_types[i] );
+    const char* name = tqt_xdnd_atom_to_str( tqt_xdnd_types[i] );
     if ( !name )
 	return 0; // should never happen
 
@@ -1742,7 +1742,7 @@ bool TQDragManager::drag( TQDragObject * o, TQDragObject::DragMode mode )
 	beingCancelled = false;
     }
 
-    if ( qt_xdnd_source_object ) {
+    if ( tqt_xdnd_source_object ) {
 	// the last drag and drop operation hasn't finished, so we are going to wait
 	// for one second to see if it does... if the finish message comes after this,
 	// then we could still have problems, but this is highly unlikely
@@ -1765,12 +1765,12 @@ bool TQDragManager::drag( TQDragObject * o, TQDragObject::DragMode mode )
 	    usleep_tv.tv_sec = 0;
 	    usleep_tv.tv_usec = 50000;
 	    select(0, 0, 0, 0, &usleep_tv);
-	} while ( qt_xdnd_source_object && started.msecsTo(now) < 1000 );
+	} while ( tqt_xdnd_source_object && started.msecsTo(now) < 1000 );
     }
 
-    qt_xdnd_source_object = o;
-    qt_xdnd_source_object->setTarget( 0 );
-    qt_xdnd_deco = new TQShapedPixmapWidget();
+    tqt_xdnd_source_object = o;
+    tqt_xdnd_source_object->setTarget( 0 );
+    tqt_xdnd_deco = new TQShapedPixmapWidget();
 
     willDrop = false;
 
@@ -1779,17 +1779,17 @@ bool TQDragManager::drag( TQDragObject * o, TQDragObject::DragMode mode )
 
     dragSource = (TQWidget *)(object->parent());
 
-    qt_xdnd_deco->x11SetWindowTransient( dragSource->topLevelWidget());
+    tqt_xdnd_deco->x11SetWindowTransient( dragSource->topLevelWidget());
     tqApp->installEventFilter( this );
-    qt_xdnd_source_current_time = tqt_x_time;
+    tqt_xdnd_source_current_time = tqt_x_time;
     XSetSelectionOwner( TQPaintDevice::x11AppDisplay(), tqt_xdnd_selection,
 			dragSource->topLevelWidget()->winId(),
-			qt_xdnd_source_current_time );
+			tqt_xdnd_source_current_time );
     oldstate = ButtonState(-1); // #### Should use state that caused the drag
     drag_mode = mode;
     global_accepted_action = TQDropEvent::Copy;
     updateMode(ButtonState(0));
-    qt_xdnd_source_sameanswer = TQRect();
+    tqt_xdnd_source_sameanswer = TQRect();
     move(TQCursor::pos());
     heartbeat = startTimer(200);
     need_modifiers_check = false;
@@ -1804,7 +1804,7 @@ bool TQDragManager::drag( TQDragObject * o, TQDragObject::DragMode mode )
     tqt_xdnd_dragging = true;
 
     if (!TQWidget::mouseGrabber())
-	qt_xdnd_deco->grabMouse();
+	tqt_xdnd_deco->grabMouse();
 
     tqApp->enter_loop(); // Do the DND.
 
@@ -1812,23 +1812,23 @@ bool TQDragManager::drag( TQDragObject * o, TQDragObject::DragMode mode )
     tqApp->restoreOverrideCursor();
 #endif
 
-    delete qt_xdnd_deco;
-    qt_xdnd_deco = 0;
+    delete tqt_xdnd_deco;
+    tqt_xdnd_deco = 0;
     killTimer( heartbeat );
     heartbeat = -1;
-    qt_xdnd_current_screen = -1;
+    tqt_xdnd_current_screen = -1;
     tqt_xdnd_dragging = false;
 
     return ((! dndCancelled) && // source del?
 	    (global_accepted_action == TQDropEvent::Copy &&
 	     global_requested_action == TQDropEvent::Move));
 
-    // qt_xdnd_source_object persists until we get an xdnd_finish message
+    // tqt_xdnd_source_object persists until we get an xdnd_finish message
 }
 
 void TQDragManager::updatePixmap( const TQPoint& cursorPos )
 {
-    if ( qt_xdnd_deco ) {
+    if ( tqt_xdnd_deco ) {
 	TQPixmap pm;
 	TQPoint pm_hot(default_pm_hotx,default_pm_hoty);
 	if ( object ) {
@@ -1841,12 +1841,12 @@ void TQDragManager::updatePixmap( const TQPoint& cursorPos )
 		defaultPm = new TQPixmap(default_pm);
 	    pm = *defaultPm;
 	}
-	qt_xdnd_deco->setPixmap(pm, pm_hot);
-	qt_xdnd_deco->move(cursorPos-pm_hot);
+	tqt_xdnd_deco->setPixmap(pm, pm_hot);
+	tqt_xdnd_deco->move(cursorPos-pm_hot);
 	    //if ( willDrop ) {
-	    qt_xdnd_deco->show();
+	    tqt_xdnd_deco->show();
 	    //} else {
-	    //    qt_xdnd_deco->hide();
+	    //    tqt_xdnd_deco->hide();
 	    //}
     }
 }

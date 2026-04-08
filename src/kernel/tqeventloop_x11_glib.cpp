@@ -65,14 +65,14 @@ typedef struct {
 	TQEventLoop * tqeventLoop;
 } TQtGSource;
 
-static gboolean qt_gsource_prepare  ( GSource *source, gint *timeout );
-static gboolean qt_gsource_check    ( GSource *source );
-static gboolean qt_gsource_dispatch ( GSource *source, GSourceFunc  callback, gpointer user_data );
+static gboolean tqt_gsource_prepare  ( GSource *source, gint *timeout );
+static gboolean tqt_gsource_check    ( GSource *source );
+static gboolean tqt_gsource_dispatch ( GSource *source, GSourceFunc  callback, gpointer user_data );
 
-static GSourceFuncs qt_gsource_funcs = {
-	qt_gsource_prepare,
-	qt_gsource_check,
-	qt_gsource_dispatch,
+static GSourceFuncs tqt_gsource_funcs = {
+	tqt_gsource_prepare,
+	tqt_gsource_check,
+	tqt_gsource_dispatch,
 	NULL,
 	NULL,
 	NULL
@@ -80,7 +80,7 @@ static GSourceFuncs qt_gsource_funcs = {
 
 // forward main loop callbacks to TQEventLoop methods!
 
-static gboolean qt_gsource_prepare ( GSource *source, gint *timeout )
+static gboolean tqt_gsource_prepare ( GSource *source, gint *timeout )
 {
 	TQtGSource * qtGSource = (TQtGSource*) source;
 	TQEventLoop* candidateEventLoop = qtGSource->tqeventLoop;
@@ -95,7 +95,7 @@ static gboolean qt_gsource_prepare ( GSource *source, gint *timeout )
 	}
 }
 
-static gboolean qt_gsource_check ( GSource *source )
+static gboolean tqt_gsource_check ( GSource *source )
 {
 	TQtGSource * qtGSource = (TQtGSource*) source;
 	TQEventLoop* candidateEventLoop = qtGSource->tqeventLoop;
@@ -110,7 +110,7 @@ static gboolean qt_gsource_check ( GSource *source )
 	}
 }
 
-static gboolean qt_gsource_dispatch ( GSource *source, GSourceFunc callback, gpointer user_data )
+static gboolean tqt_gsource_dispatch ( GSource *source, GSourceFunc callback, gpointer user_data )
 {
 	Q_UNUSED(callback);
 	Q_UNUSED(user_data);
@@ -144,51 +144,51 @@ static const int XKeyRelease = KeyRelease;
 extern bool tqt_is_gui_used;
 
 // from tqeventloop_unix.cpp
-extern timeval *qt_wait_timer();
+extern timeval *tqt_wait_timer();
 extern void cleanupTimers();
 
 // ### this needs to go away at some point...
 typedef void (*VFPTR)();
 typedef TQValueList<VFPTR> TQVFuncList;
-void qt_install_preselect_handler( VFPTR );
-void qt_remove_preselect_handler( VFPTR );
-static TQVFuncList *qt_preselect_handler = 0;
-void qt_install_postselect_handler( VFPTR );
-void qt_remove_postselect_handler( VFPTR );
-static TQVFuncList *qt_postselect_handler = 0;
+void tqt_install_preselect_handler( VFPTR );
+void tqt_remove_preselect_handler( VFPTR );
+static TQVFuncList *tqt_preselect_handler = 0;
+void tqt_install_postselect_handler( VFPTR );
+void tqt_remove_postselect_handler( VFPTR );
+static TQVFuncList *tqt_postselect_handler = 0;
 
-void qt_install_preselect_handler( VFPTR handler )
+void tqt_install_preselect_handler( VFPTR handler )
 {
-	if ( !qt_preselect_handler ) {
-		qt_preselect_handler = new TQVFuncList;
+	if ( !tqt_preselect_handler ) {
+		tqt_preselect_handler = new TQVFuncList;
 	}
-	qt_preselect_handler->append( handler );
+	tqt_preselect_handler->append( handler );
 }
 
-void qt_remove_preselect_handler( VFPTR handler )
+void tqt_remove_preselect_handler( VFPTR handler )
 {
-	if ( qt_preselect_handler ) {
-		TQVFuncList::Iterator it = qt_preselect_handler->find( handler );
-		if ( it != qt_preselect_handler->end() ) {
-			qt_preselect_handler->remove( it );
+	if ( tqt_preselect_handler ) {
+		TQVFuncList::Iterator it = tqt_preselect_handler->find( handler );
+		if ( it != tqt_preselect_handler->end() ) {
+			tqt_preselect_handler->remove( it );
 		}
 	}
 }
 
-void qt_install_postselect_handler( VFPTR handler )
+void tqt_install_postselect_handler( VFPTR handler )
 {
-	if ( !qt_postselect_handler ) {
-		qt_postselect_handler = new TQVFuncList;
+	if ( !tqt_postselect_handler ) {
+		tqt_postselect_handler = new TQVFuncList;
 	}
-	qt_postselect_handler->prepend( handler );
+	tqt_postselect_handler->prepend( handler );
 }
 
-void qt_remove_postselect_handler( VFPTR handler )
+void tqt_remove_postselect_handler( VFPTR handler )
 {
-	if ( qt_postselect_handler ) {
-		TQVFuncList::Iterator it = qt_postselect_handler->find( handler );
-		if ( it != qt_postselect_handler->end() ) {
-			qt_postselect_handler->remove( it );
+	if ( tqt_postselect_handler ) {
+		TQVFuncList::Iterator it = tqt_postselect_handler->find( handler );
+		if ( it != tqt_postselect_handler->end() ) {
+			tqt_postselect_handler->remove( it );
 		}
 	}
 }
@@ -217,7 +217,7 @@ void TQEventLoop::init()
 	d->ctx_is_default = true;
 
 	// new GSource
-	TQtGSource * qtGSource = (TQtGSource*) g_source_new(&qt_gsource_funcs, sizeof(TQtGSource));
+	TQtGSource * qtGSource = (TQtGSource*) g_source_new(&tqt_gsource_funcs, sizeof(TQtGSource));
 	g_source_set_can_recurse ((GSource*)qtGSource, TRUE);
 	qtGSource->tqeventLoop = this;
 
@@ -408,7 +408,7 @@ bool TQEventLoop::gsourcePrepare(GSource *gs, int * timeout)
 	timeval *tm = 0;
 	if ( ! ( flags & ExcludeTimers ) ) {
 		if (TQApplication::isCoreThread()) {
-			tm = qt_wait_timer();				// wait for TQt timers
+			tm = tqt_wait_timer();				// wait for TQt timers
 			if ( !canWait ) {
 				if ( !tm ) {
 					tm = &zerotm;
@@ -447,9 +447,9 @@ bool TQEventLoop::gsourcePrepare(GSource *gs, int * timeout)
 		emit aboutToBlock();
 	}
 
-	if ( qt_preselect_handler ) {
-		TQVFuncList::Iterator it, end = qt_preselect_handler->end();
-		for ( it = qt_preselect_handler->begin(); it != end; ++it )
+	if ( tqt_preselect_handler ) {
+		TQVFuncList::Iterator it, end = tqt_preselect_handler->end();
+		for ( it = tqt_preselect_handler->begin(); it != end; ++it )
 			(**it)();
 	}
 
@@ -532,7 +532,7 @@ bool TQEventLoop::gsourceCheck(GSource *gs) {
 
 	// check if we have timers to activate?
 	if (TQApplication::isCoreThread()) {
-		timeval *tm = qt_wait_timer();
+		timeval *tm = tqt_wait_timer();
 		if (tm && (tm->tv_sec == 0 && tm->tv_usec == 0 )) {
 #ifdef DEBUG_QT_GLIBMAINLOOP
 			printf("inside gsourceCheck(2) qtwaittimer!\n");
@@ -583,9 +583,9 @@ bool TQEventLoop::gsourceDispatch(GSource *gs) {
 		}
 	}
 
-	if ( qt_postselect_handler ) {
-		TQVFuncList::Iterator it, end = qt_postselect_handler->end();
-		for ( it = qt_postselect_handler->begin(); it != end; ++it )
+	if ( tqt_postselect_handler ) {
+		TQVFuncList::Iterator it, end = tqt_postselect_handler->end();
+		for ( it = tqt_postselect_handler->begin(); it != end; ++it )
 			(**it)();
 	}
 

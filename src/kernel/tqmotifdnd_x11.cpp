@@ -93,19 +93,19 @@ static Time Dnd_selection_time;
 static Atom * src_targets ;
 static ushort num_src_targets ;
 
-extern bool qt_motifdnd_active;
+extern bool tqt_motifdnd_active;
 
 // this stuff is copied from tqclipboard_x11.cpp
 
-extern bool qt_xclb_wait_for_event( Display *dpy, Window win, int type,
+extern bool tqt_xclb_wait_for_event( Display *dpy, Window win, int type,
 				    XEvent *event, int timeout );
-extern bool qt_xclb_read_property( Display *dpy, Window win, Atom property,
+extern bool tqt_xclb_read_property( Display *dpy, Window win, Atom property,
 				   bool deleteProperty,
 				   TQByteArray *buffer, int *size, Atom *type,
 				   int *format, bool nullterm );
 
-extern Atom* qt_xdnd_str_to_atom( const char *mimeType );
-extern const char* qt_xdnd_atom_to_str( Atom );
+extern Atom* tqt_xdnd_str_to_atom( const char *mimeType );
+extern const char* tqt_xdnd_atom_to_str( Atom );
 
 
 // Motif definitions
@@ -688,9 +688,9 @@ static int _DndIndexToTargets(Display * display,
 }
 
 
-const char *qt_motifdnd_format( int n )
+const char *tqt_motifdnd_format( int n )
 {
-    if ( ! qt_motifdnd_active )
+    if ( ! tqt_motifdnd_active )
 	return 0; // should not happen
 
     if ( n == 0 )
@@ -705,9 +705,9 @@ const char *qt_motifdnd_format( int n )
     Atom target = src_targets[n];
 
     // duplicated from tqclipboard_x11.cpp - not the best solution
-    static Atom xa_utf8_string = *qt_xdnd_str_to_atom( "UTF8_STRING" );
-    static Atom xa_text = *qt_xdnd_str_to_atom( "TEXT" );
-    static Atom xa_compound_text = *qt_xdnd_str_to_atom( "COMPOUND_TEXT" );
+    static Atom xa_utf8_string = *tqt_xdnd_str_to_atom( "UTF8_STRING" );
+    static Atom xa_text = *tqt_xdnd_str_to_atom( "TEXT" );
+    static Atom xa_compound_text = *tqt_xdnd_str_to_atom( "COMPOUND_TEXT" );
 
     if ( target == XA_STRING )
 	return "text/plain;charset=ISO-8859-1";
@@ -717,11 +717,11 @@ const char *qt_motifdnd_format( int n )
 	 target == xa_compound_text )
 	return "text/plain";
 
-    return qt_xdnd_atom_to_str( target );
+    return tqt_xdnd_atom_to_str( target );
 }
 
 
-TQByteArray qt_motifdnd_obtain_data( const char *mimeType )
+TQByteArray tqt_motifdnd_obtain_data( const char *mimeType )
 {
     TQByteArray result;
 
@@ -731,7 +731,7 @@ TQByteArray qt_motifdnd_obtain_data( const char *mimeType )
     int n=0;
     const char* f;
     do {
-	f = qt_motifdnd_format( n );
+	f = tqt_motifdnd_format( n );
 	if ( !f )
 	    return result;
 	n++;
@@ -745,9 +745,9 @@ TQByteArray qt_motifdnd_obtain_data( const char *mimeType )
 	// prior TQt versions
 	conversion_type = XA_STRING;
     } else {
-	conversion_type = *qt_xdnd_str_to_atom( f );
+	conversion_type = *tqt_xdnd_str_to_atom( f );
 	// tqDebug( "found format '%s' 0x%lx '%s'", f, conversion_type,
-	// qt_xdnd_atom_to_str( conversion_type ) );
+	// tqt_xdnd_atom_to_str( conversion_type ) );
     }
 
     if ( XGetSelectionOwner( tqt_xdisplay(),
@@ -767,13 +767,13 @@ TQByteArray qt_motifdnd_obtain_data( const char *mimeType )
     XFlush( tqt_xdisplay() );
 
     XEvent xevent;
-    bool got=qt_xclb_wait_for_event( tqt_xdisplay(),
+    bool got=tqt_xclb_wait_for_event( tqt_xdisplay(),
 				     tw->winId(),
 				     SelectionNotify, &xevent, 5000);
     if ( got ) {
 	Atom type;
 
-	if ( qt_xclb_read_property( tqt_xdisplay(),
+	if ( tqt_xclb_read_property( tqt_xdisplay(),
 				    tw->winId(),
 				    Dnd_selection, true,
 				    &result, 0, &type, 0, true ) ) {
@@ -785,7 +785,7 @@ TQByteArray qt_motifdnd_obtain_data( const char *mimeType )
 		       Dnd_selection, tw->winId(), Dnd_selection_time);
 
     // wait again for SelectionNotify event
-    qt_xclb_wait_for_event( tqt_xdisplay(),
+    tqt_xclb_wait_for_event( tqt_xdisplay(),
 			    tw->winId(),
 			    SelectionNotify, &xevent, 5000);
 
@@ -797,7 +797,7 @@ TQByteArray qt_motifdnd_obtain_data( const char *mimeType )
 }
 
 
-void qt_motifdnd_enable( TQWidget *widget, bool )
+void tqt_motifdnd_enable( TQWidget *widget, bool )
 {
     DndWriteReceiverProperty( widget->x11Display(), widget->winId(),
 			      DND_DRAG_DYNAMIC);
@@ -918,7 +918,7 @@ void tqt_motifdnd_handle_msg( TQWidget * /* w */ , const XEvent * xe, bool /* pa
 	/* get the size of our drop site for later use */
 
 	cur_window = dnd_data.src_window ;
-	qt_motifdnd_active = true;
+	tqt_motifdnd_active = true;
 
 	/* no answer needed, just read source property */
 	DndReadSourceProperty (event.xclient.display,
