@@ -63,45 +63,45 @@ static const int XKeyRelease = KeyRelease;
 extern bool tqt_is_gui_used;
 
 // from qeventloop_unix.cpp
-extern timeval *qt_wait_timer();
+extern timeval *tqt_wait_timer();
 extern void cleanupTimers();
 
 // ### this needs to go away at some point...
 typedef void (*VFPTR)();
 typedef TQValueList<VFPTR> TQVFuncList;
-void qt_install_preselect_handler( VFPTR );
-void qt_remove_preselect_handler( VFPTR );
-static TQVFuncList *qt_preselect_handler = 0;
-void qt_install_postselect_handler( VFPTR );
-void qt_remove_postselect_handler( VFPTR );
-static TQVFuncList *qt_postselect_handler = 0;
+void tqt_install_preselect_handler( VFPTR );
+void tqt_remove_preselect_handler( VFPTR );
+static TQVFuncList *tqt_preselect_handler = 0;
+void tqt_install_postselect_handler( VFPTR );
+void tqt_remove_postselect_handler( VFPTR );
+static TQVFuncList *tqt_postselect_handler = 0;
 
-void qt_install_preselect_handler( VFPTR handler )
+void tqt_install_preselect_handler( VFPTR handler )
 {
-    if ( !qt_preselect_handler )
-	qt_preselect_handler = new TQVFuncList;
-    qt_preselect_handler->append( handler );
+    if ( !tqt_preselect_handler )
+	tqt_preselect_handler = new TQVFuncList;
+    tqt_preselect_handler->append( handler );
 }
-void qt_remove_preselect_handler( VFPTR handler )
+void tqt_remove_preselect_handler( VFPTR handler )
 {
-    if ( qt_preselect_handler ) {
-	TQVFuncList::Iterator it = qt_preselect_handler->find( handler );
-	if ( it != qt_preselect_handler->end() )
-		qt_preselect_handler->remove( it );
+    if ( tqt_preselect_handler ) {
+	TQVFuncList::Iterator it = tqt_preselect_handler->find( handler );
+	if ( it != tqt_preselect_handler->end() )
+		tqt_preselect_handler->remove( it );
     }
 }
-void qt_install_postselect_handler( VFPTR handler )
+void tqt_install_postselect_handler( VFPTR handler )
 {
-    if ( !qt_postselect_handler )
-	qt_postselect_handler = new TQVFuncList;
-    qt_postselect_handler->prepend( handler );
+    if ( !tqt_postselect_handler )
+	tqt_postselect_handler = new TQVFuncList;
+    tqt_postselect_handler->prepend( handler );
 }
-void qt_remove_postselect_handler( VFPTR handler )
+void tqt_remove_postselect_handler( VFPTR handler )
 {
-    if ( qt_postselect_handler ) {
-	TQVFuncList::Iterator it = qt_postselect_handler->find( handler );
-	if ( it != qt_postselect_handler->end() )
-		qt_postselect_handler->remove( it );
+    if ( tqt_postselect_handler ) {
+	TQVFuncList::Iterator it = tqt_postselect_handler->find( handler );
+	if ( it != tqt_postselect_handler->end() )
+		tqt_postselect_handler->remove( it );
     }
 }
 
@@ -221,7 +221,7 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
     timeval *tm = 0;
     if ( ! ( flags & ExcludeTimers ) ) {
 	if (TQApplication::isGuiThread()) {
-	    tm = qt_wait_timer();			// wait for TQt timers
+	    tm = tqt_wait_timer();			// wait for TQt timers
 	    if ( !canWait ) {
 		if ( !tm )
 		    tm = &zerotm;
@@ -278,9 +278,9 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
     if ( canWait )
 	emit aboutToBlock();
 
-    if ( qt_preselect_handler ) {
-	TQVFuncList::Iterator it, end = qt_preselect_handler->end();
-	for ( it = qt_preselect_handler->begin(); it != end; ++it )
+    if ( tqt_preselect_handler ) {
+	TQVFuncList::Iterator it, end = tqt_preselect_handler->end();
+	for ( it = tqt_preselect_handler->begin(); it != end; ++it )
 	    (**it)();
     }
 
@@ -366,9 +366,9 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 	::read( d->thread_pipe[0], &c, 1 );
     }
 
-    if ( qt_postselect_handler ) {
-	TQVFuncList::Iterator it, end = qt_postselect_handler->end();
-	for ( it = qt_postselect_handler->begin(); it != end; ++it )
+    if ( tqt_postselect_handler ) {
+	TQVFuncList::Iterator it, end = tqt_postselect_handler->end();
+	for ( it = tqt_postselect_handler->begin(); it != end; ++it )
 	    (**it)();
     }
 

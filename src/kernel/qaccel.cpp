@@ -206,11 +206,11 @@ bool TQ_EXPORT tqt_tryComposeUnicode( TQWidget* w, TQKeyEvent*  e){
 }
 
 #ifdef TQ_WS_MAC
-static bool qt_accel_no_shortcuts = true;
+static bool tqt_accel_no_shortcuts = true;
 #else
-static bool qt_accel_no_shortcuts = false;
+static bool tqt_accel_no_shortcuts = false;
 #endif
-void TQ_EXPORT tqt_setAccelAutoShortcuts(bool b) { qt_accel_no_shortcuts = b; }
+void TQ_EXPORT tqt_setAccelAutoShortcuts(bool b) { tqt_accel_no_shortcuts = b; }
 
 /*
     \internal
@@ -865,7 +865,7 @@ void TQAccelPrivate::activateAmbiguously( TQAccelItem* item )
 
 TQKeySequence TQAccel::shortcutKey( const TQString &str )
 {
-    if(qt_accel_no_shortcuts)
+    if(tqt_accel_no_shortcuts)
 	return TQKeySequence();
 
     int p = 0;

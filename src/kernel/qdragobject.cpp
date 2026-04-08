@@ -749,7 +749,7 @@ const char * TQTextDrag::format(int i) const
     return d->fmt[i];
 }
 
-TQTextCodec* qt_findcharset(const TQCString& mimetype)
+TQTextCodec* tqt_findcharset(const TQCString& mimetype)
 {
     int i=mimetype.find("charset=");
     if ( i >= 0 ) {
@@ -818,7 +818,7 @@ TQTextCodec* findcodec(const TQMimeSource* e)
 	if (html)
 	    r = codecForHTML(TQCString(e->encodedData(f)));
 	if (!r)
-	    r = qt_findcharset(TQCString(f).lower());
+	    r = tqt_findcharset(TQCString(f).lower());
 	if (r)
 	    return r;
     }
@@ -836,7 +836,7 @@ TQByteArray TQTextDrag::encodedData(const char* mime) const
     if ( 0==tqstrnicmp(mime,"text/",5) ) {
 	TQCString m(mime);
 	m = m.lower();
-	TQTextCodec *codec = qt_findcharset(m);
+	TQTextCodec *codec = tqt_findcharset(m);
 	if ( !codec )
 	    return r;
 	TQString text( d->txt );
@@ -928,7 +928,7 @@ bool TQTextDrag::decode( const TQMimeSource* e, TQString& str, TQCString& subtyp
 		    codec = codecForHTML(TQCString(bytes.data(), bytes.size()));
                 }
 		if (!codec)
-		    codec = qt_findcharset(m);
+		    codec = tqt_findcharset(m);
 		if ( codec ) {
 		    TQByteArray payload;
 
