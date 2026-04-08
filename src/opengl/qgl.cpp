@@ -887,7 +887,7 @@ void TQGLContext::init( TQPaintDevice *dev )
     d = new Private;
     d->valid = false;
 #if defined(TQ_WS_X11)
-    qt_resolve_gl_symbols();
+    tqt_resolve_gl_symbols();
     gpm = 0;
 #endif
     setDevice( dev );
