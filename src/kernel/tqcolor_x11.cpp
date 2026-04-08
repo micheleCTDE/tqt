@@ -53,7 +53,7 @@
   When there are no more colors, TQColor::alloc() will set the colors_avail
   flag to false and try to find the nearest color.
   NOTE: From deep within the event loop, the colors_avail flag is reset to
-  true (calls the function qt_reset_color_avail()), because some other
+  true (calls the function tqt_reset_color_avail()), because some other
   application might free its colors, thereby making them available for
   this TQt application.
  *****************************************************************************/
@@ -114,7 +114,7 @@ static TQColorScreenData **screendata = 0; // array of screendata pointers
   approximation when there are no more colors left to allocate.
 */
 
-void qt_reset_color_avail()
+void tqt_reset_color_avail()
 {
     int i;
     for ( i = 0; i < screencount; i++ ) {
@@ -633,9 +633,9 @@ void TQColor::setSystemNamedColor( const TQString& name )
     // the window system's interface for translating names to rgb values...
     // we do this so that things like tquic can load an XPM file with named colors
     // and convert it to a png without having to use window system functions...
-    d.argb = qt_get_rgb_val( name.latin1() );
+    d.argb = tqt_get_rgb_val( name.latin1() );
     TQRgb rgb;
-    if ( qt_get_named_rgb( name.latin1(), &rgb ) ) {
+    if ( tqt_get_named_rgb( name.latin1(), &rgb ) ) {
 	setRgb( tqRed(rgb), tqGreen(rgb), tqBlue(rgb) );
 	if ( colormodel == d8 ) {
 	    d.d8.invalid = false;

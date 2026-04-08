@@ -60,7 +60,7 @@
 
 
 TQComLibrary::TQComLibrary( const TQString &filename )
-    : TQLibrary( filename ), entry( 0 ), libiface( 0 ), qt_version( 0 )
+    : TQLibrary( filename ), entry( 0 ), libiface( 0 ), tqt_version( 0 )
 {
 }
 
@@ -413,7 +413,7 @@ void TQComLibrary::createInstanceInternal()
     if ( reg.count() == 4 ) {
 	// check timestamp
 	if ( lastModified == reg[3] ) {
-	    qt_version = reg[0].toUInt(0, 16);
+	    tqt_version = reg[0].toUInt(0, 16);
 	    flags = reg[1].toUInt(0, 16);
 	    key = reg[2].latin1();
 
@@ -425,7 +425,7 @@ void TQComLibrary::createInstanceInternal()
 #if defined(Q_OS_UNIX)
     if ( ! query_done ) {
 	// get the query information directly from the plugin without loading
-	if ( qt_unix_query( library(), &qt_version, &flags, &key ) ) {
+	if ( qt_unix_query( library(), &tqt_version, &flags, &key ) ) {
  	    // info read succesfully from library
  	    query_done = true;
 	}
@@ -446,8 +446,8 @@ void TQComLibrary::createInstanceInternal()
 
 	if ( !ucmQueryVerificationdataProc ||
 	     !qt_parse_pattern( ucmQueryVerificationdataProc(),
-				&qt_version, &flags, &key ) ) {
-	    qt_version = flags = 0;
+				&tqt_version, &flags, &key ) ) {
+	    tqt_version = flags = 0;
 	    key = "unknown";
 	} else {
 	    query_done = true;
@@ -456,7 +456,7 @@ void TQComLibrary::createInstanceInternal()
 #endif // Q_OS_UNIX
 
     TQStringList queried;
-    queried << TQString::number( qt_version,16 )
+    queried << TQString::number( tqt_version,16 )
 	    << TQString::number( flags, 16 )
 	    <<  key
 	    << lastModified;
@@ -477,7 +477,7 @@ void TQComLibrary::createInstanceInternal()
 	return;
     }
 
-    if ( ! qt_verify( library(), qt_version, flags, key, warn_mismatch ) ) {
+    if ( ! qt_verify( library(), tqt_version, flags, key, warn_mismatch ) ) {
 	unload();
 	return;
     } else if ( !isLoaded() ) {
@@ -523,7 +523,7 @@ uint TQComLibrary::qtVersion()
 {
     if ( !entry )
 	createInstanceInternal();
-    return entry ? qt_version : 0;
+    return entry ? tqt_version : 0;
 }
 
 

@@ -402,7 +402,7 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
     }
 
     // color approx. optimization - only on X11
-    qt_reset_color_avail();
+    tqt_reset_color_avail();
 
     // return true if we handled events, false otherwise
     return (nevents > 0);

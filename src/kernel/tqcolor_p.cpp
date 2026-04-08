@@ -730,7 +730,7 @@ static int rgb_cmp( const void *d1, const void *d2 )
 }
 #endif
 
-bool qt_get_named_rgb( const char *name, TQRgb* rgb )
+bool tqt_get_named_rgb( const char *name, TQRgb* rgb )
 {
     TQ_LONG len = strlen(name)+1;
     char *name_no_space = (char *)malloc(len);
@@ -755,10 +755,10 @@ bool qt_get_named_rgb( const char *name, TQRgb* rgb )
     }
 }
 
-uint qt_get_rgb_val( const char *name )
+uint tqt_get_rgb_val( const char *name )
 {
     TQRgb r = 0;
-    qt_get_named_rgb(name,&r);
+    tqt_get_named_rgb(name,&r);
     return r;
 }
 #ifndef TQT_NO_STRINGLIST
@@ -774,12 +774,12 @@ TQStringList TQColor::colorNames()
 #endif
 #else
 
-bool qt_get_named_rgb( const char *, TQRgb* )
+bool tqt_get_named_rgb( const char *, TQRgb* )
 {
     return false;
 }
 
-uint qt_get_rgb_val( const char * )
+uint tqt_get_rgb_val( const char * )
 {
     return 0;
 }

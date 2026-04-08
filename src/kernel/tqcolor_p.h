@@ -59,8 +59,8 @@
 #ifndef QT_H
 #endif // QT_H 
 
-extern uint qt_get_rgb_val( const char *name );
-extern bool qt_get_named_rgb( const char *, TQRgb* );
-extern void qt_reset_color_avail();
+extern uint tqt_get_rgb_val( const char *name );
+extern bool tqt_get_named_rgb( const char *, TQRgb* );
+extern void tqt_reset_color_avail();
 
 #endif

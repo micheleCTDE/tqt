@@ -219,7 +219,7 @@ bool TQDir::readDirEntries( const TQString &nameFilter,
 	fiList->clear();
     }
 
-    TQValueList<TQRegExp> filters = qt_makeFilterList( nameFilter );
+    TQValueList<TQRegExp> filters = tqt_makeFilterList( nameFilter );
 
     bool doDirs	    = (filterSpec & Dirs)	!= 0;
     bool doFiles    = (filterSpec & Files)	!= 0;
@@ -250,7 +250,7 @@ bool TQDir::readDirEntries( const TQString &nameFilter,
     {
 	TQString fn = TQFile::decodeName(file->d_name);
 	fi.setFile( *this, fn );
-	if ( !qt_matchFilterList(filters, fn) && !(allDirs && fi.isDir()) )
+	if ( !tqt_matchFilterList(filters, fn) && !(allDirs && fi.isDir()) )
 	     continue;
 	if  ( (doDirs && fi.isDir()) || (doFiles && fi.isFile()) ||
 	      (doSystem && (!fi.isFile() && !fi.isDir())) ) {
@@ -282,8 +282,8 @@ bool TQDir::readDirEntries( const TQString &nameFilter,
 	i=0;
 	for (itm = fiList->first(); itm; itm = fiList->next())
 	    si[i++].item = itm;
-	qt_cmp_si_sortSpec = sortSpec;
-	qsort( si, i, sizeof(si[0]), qt_cmp_si );
+	tqt_cmp_si_sortSpec = sortSpec;
+	qsort( si, i, sizeof(si[0]), tqt_cmp_si );
 	// put them back in the list
 	fiList->setAutoDelete( false );
 	fiList->clear();

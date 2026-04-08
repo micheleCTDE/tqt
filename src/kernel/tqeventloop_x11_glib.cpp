@@ -625,7 +625,7 @@ bool TQEventLoop::gsourceDispatch(GSource *gs) {
 
 	if (hasPendingEvents()) {
 		// color approx. optimization - only on X11
-		qt_reset_color_avail();
+		tqt_reset_color_avail();
 
 #if defined(TQT_THREAD_SUPPORT)
 		if (locker.mutex()) locker.mutex()->unlock();

@@ -73,7 +73,7 @@ private:
 
     TQUnknownInterface *entry;
     TQLibraryInterface *libiface;
-    uint qt_version;
+    uint tqt_version;
 
 };
 
