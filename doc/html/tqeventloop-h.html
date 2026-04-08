@@ -137,7 +137,7 @@ signals:
 
 private:
 #if defined(TQ_WS_MAC)
-    friend TQMAC_PASCAL void qt_mac_select_timer_callbk(EventLoopTimerRef, void *);
+    friend TQMAC_PASCAL void tqt_mac_select_timer_callbk(EventLoopTimerRef, void *);
     int macHandleSelect(timeval *);
     void macHandleTimer(TimerInfo *);
 #endif // TQ_WS_MAC

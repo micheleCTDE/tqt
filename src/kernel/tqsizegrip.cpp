@@ -53,7 +53,7 @@ extern Atom tqt_sizegrip;			// defined in tqapplication_x11.cpp
 #include "tqobjectlist.h"
 #include "tqt_windows.h"
 #elif defined(TQ_WS_MAC)
-bool qt_mac_update_sizer(TQWidget *, int); //tqwidget_mac.cpp
+bool tqt_mac_update_sizer(TQWidget *, int); //tqwidget_mac.cpp
 #endif
 
 
@@ -271,7 +271,7 @@ bool TQSizeGrip::eventFilter( TQObject *o, TQEvent *e )
 	    if(!TQApplication::closingDown() && parentWidget() && !qt_sizegrip_workspace(this)) {
 		if(TQWidget *w = qt_sizegrip_topLevelWidget(this)) {
 		    if(w->isTopLevel()) 
-			qt_mac_update_sizer(w, e->type() == TQEvent::Hide ? -1 : 1);
+			tqt_mac_update_sizer(w, e->type() == TQEvent::Hide ? -1 : 1);
 		}
 	    }
 	    break;

@@ -616,15 +616,15 @@ private:
     void    propagateUpdates(bool update_rgn=true);
     void    update( const TQRegion& );
     //friends, way too many - fix this immediately!
-    friend void qt_clean_root_win();
-    friend bool qt_recreate_root_win();
+    friend void tqt_clean_root_win();
+    friend bool tqt_recreate_root_win();
     friend TQPoint posInWindow(TQWidget *);
-    friend bool qt_mac_update_sizer(TQWidget *, int);
-    friend TQWidget *qt_recursive_match(TQWidget *widg, int x, int y);
-    friend bool qt_paint_children(TQWidget *,TQRegion &, uchar ops);
+    friend bool tqt_mac_update_sizer(TQWidget *, int);
+    friend TQWidget *tqt_recursive_match(TQWidget *widg, int x, int y);
+    friend bool tqt_paint_children(TQWidget *,TQRegion &, uchar ops);
     friend TQMAC_PASCAL OSStatus tqt_window_event(EventHandlerCallRef er, EventRef event, void *);
-    friend void qt_event_request_updates(TQWidget *, const TQRegion &, bool subtract);
-    friend bool qt_window_rgn(WId, short, RgnHandle, bool);
+    friend void tqt_event_request_updates(TQWidget *, const TQRegion &, bool subtract);
+    friend bool tqt_window_rgn(WId, short, RgnHandle, bool);
     friend class TQDragManager;
 #endif
 

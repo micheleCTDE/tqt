@@ -136,9 +136,9 @@ private:
 	bool   is_null;
     } *data;
 #if defined(TQ_WS_MAC)
-    friend struct qt_mac_rgn_data_cache;
-    friend TQRegionData *qt_mac_get_rgn_data();
-    friend void qt_mac_free_rgn_data(TQRegionData *);
+    friend struct tqt_mac_rgn_data_cache;
+    friend TQRegionData *tqt_mac_get_rgn_data();
+    friend void tqt_mac_free_rgn_data(TQRegionData *);
     void rectifyRegion();
 #elif defined(TQ_WS_WIN)
     friend class TQETWidget;
