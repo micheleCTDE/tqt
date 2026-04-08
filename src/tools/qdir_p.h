@@ -59,19 +59,19 @@
 #include "ntqvaluelist.h"
 #endif // QT_H
 
-extern TQValueList<TQRegExp> qt_makeFilterList( const TQString & );
-extern bool qt_matchFilterList( const TQValueList<TQRegExp> &, const TQString & );
+extern TQValueList<TQRegExp> tqt_makeFilterList( const TQString & );
+extern bool tqt_matchFilterList( const TQValueList<TQRegExp> &, const TQString & );
 
-extern int qt_cmp_si_sortSpec;
+extern int tqt_cmp_si_sortSpec;
 
 #if defined(Q_C_CALLBACKS)
 extern "C" {
 #endif
 
 #ifdef Q_OS_TEMP
-extern int __cdecl qt_cmp_si( const void *, const void * );
+extern int __cdecl tqt_cmp_si( const void *, const void * );
 #else
-extern int qt_cmp_si( const void *, const void * );
+extern int tqt_cmp_si( const void *, const void * );
 #endif
 
 #if defined(Q_C_CALLBACKS)

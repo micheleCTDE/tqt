@@ -63,9 +63,9 @@
 #if defined(_XLIB_H_) // crude hack, but...
 #error "cannot include <X11/Xlib.h> before this file"
 #endif
-#define XRegisterIMInstantiateCallback qt_XRegisterIMInstantiateCallback
-#define XUnregisterIMInstantiateCallback qt_XUnregisterIMInstantiateCallback
-#define XSetIMValues qt_XSetIMValues
+#define XRegisterIMInstantiateCallback tqt_XRegisterIMInstantiateCallback
+#define XUnregisterIMInstantiateCallback tqt_XUnregisterIMInstantiateCallback
+#define XSetIMValues tqt_XSetIMValues
 #include <X11/Xlib.h>
 #undef XRegisterIMInstantiateCallback
 #undef XUnregisterIMInstantiateCallback

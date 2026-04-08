@@ -1159,7 +1159,7 @@ TQDir TQDir::root()
     \sa home()
 */
 
-TQValueList<TQRegExp> qt_makeFilterList( const TQString &filter )
+TQValueList<TQRegExp> tqt_makeFilterList( const TQString &filter )
 {
     TQValueList<TQRegExp> regExps;
     if ( filter.isEmpty() )
@@ -1179,7 +1179,7 @@ TQValueList<TQRegExp> qt_makeFilterList( const TQString &filter )
     return regExps;
 }
 
-bool qt_matchFilterList( const TQValueList<TQRegExp>& filters,
+bool tqt_matchFilterList( const TQValueList<TQRegExp>& filters,
 			 const TQString &fileName )
 {
     TQValueList<TQRegExp>::ConstIterator rit = filters.begin();
@@ -1227,7 +1227,7 @@ bool TQDir::match( const TQStringList &filters, const TQString &fileName )
 
 bool TQDir::match( const TQString &filter, const TQString &fileName )
 {
-    return qt_matchFilterList( qt_makeFilterList(filter), fileName );
+    return tqt_matchFilterList( tqt_makeFilterList(filter), fileName );
 }
 
 
@@ -1301,16 +1301,16 @@ TQString TQDir::cleanDirPath( const TQString &filePath )
     return newPath;
 }
 
-int qt_cmp_si_sortSpec;
+int tqt_cmp_si_sortSpec;
 
 #if defined(Q_C_CALLBACKS)
 extern "C" {
 #endif
 
 #ifdef Q_OS_TEMP
-int __cdecl qt_cmp_si( const void *n1, const void *n2 )
+int __cdecl tqt_cmp_si( const void *n1, const void *n2 )
 #else
-int qt_cmp_si( const void *n1, const void *n2 )
+int tqt_cmp_si( const void *n1, const void *n2 )
 #endif
 {
     if ( !n1 || !n2 )
@@ -1319,12 +1319,12 @@ int qt_cmp_si( const void *n1, const void *n2 )
     TQDirSortItem* f1 = (TQDirSortItem*)n1;
     TQDirSortItem* f2 = (TQDirSortItem*)n2;
 
-    if ( qt_cmp_si_sortSpec & TQDir::DirsFirst )
+    if ( tqt_cmp_si_sortSpec & TQDir::DirsFirst )
 	if ( f1->item->isDir() != f2->item->isDir() )
 	    return f1->item->isDir() ? -1 : 1;
 
     int r = 0;
-    int sortBy = qt_cmp_si_sortSpec & TQDir::SortByMask;
+    int sortBy = tqt_cmp_si_sortSpec & TQDir::SortByMask;
 
     switch ( sortBy ) {
       case TQDir::Time:
@@ -1339,7 +1339,7 @@ int qt_cmp_si( const void *n1, const void *n2 )
 
     if ( r == 0 && sortBy != TQDir::Unsorted ) {
 	// Still not sorted - sort by name
-	bool ic = qt_cmp_si_sortSpec & TQDir::IgnoreCase;
+	bool ic = tqt_cmp_si_sortSpec & TQDir::IgnoreCase;
 
 	if ( f1->filename_cache.isNull() )
 	    f1->filename_cache = ic ? f1->item->fileName().lower()
@@ -1348,7 +1348,7 @@ int qt_cmp_si( const void *n1, const void *n2 )
 	    f2->filename_cache = ic ? f2->item->fileName().lower()
 				    : f2->item->fileName();
 
-	r = qt_cmp_si_sortSpec & TQDir::LocaleAware
+	r = tqt_cmp_si_sortSpec & TQDir::LocaleAware
             ? f1->filename_cache.localeAwareCompare(f2->filename_cache)
             : f1->filename_cache.compare(f2->filename_cache);
     }
@@ -1358,7 +1358,7 @@ int qt_cmp_si( const void *n1, const void *n2 )
 	r = (char*)n1 - (char*)n2;
     }
 
-    if ( qt_cmp_si_sortSpec & TQDir::Reversed )
+    if ( tqt_cmp_si_sortSpec & TQDir::Reversed )
 	return -r;
     else
 	return r;
