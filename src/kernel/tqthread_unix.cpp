@@ -52,7 +52,7 @@ typedef pthread_mutex_t Q_MUTEX_T;
 #include <errno.h>
 #include <sched.h>
 
-static TQMutexPool *qt_thread_mutexpool = 0;
+static TQMutexPool *tqt_thread_mutexpool = 0;
 
 #if defined(Q_C_CALLBACKS)
 extern "C" {
@@ -110,7 +110,7 @@ void TQThreadInstance::init(unsigned int stackSize)
     cleanupType = TQThread::CleanupMergeObjects;
 
     // threads have not been initialized yet, do it now
-    if (! qt_thread_mutexpool) TQThread::initialize();
+    if (! tqt_thread_mutexpool) TQThread::initialize();
 }
 
 void TQThreadInstance::deinit()
@@ -178,7 +178,7 @@ void TQThreadInstance::finishCoreThread(TQThreadInstance *d) {
 
 TQMutex *TQThreadInstance::mutex() const
 {
-    return qt_thread_mutexpool ? qt_thread_mutexpool->get( (void *) this ) : 0;
+    return tqt_thread_mutexpool ? tqt_thread_mutexpool->get( (void *) this ) : 0;
 }
 
 void TQThreadInstance::terminate()
@@ -211,8 +211,8 @@ void TQThread::initialize()
 {
     if ( ! tqt_global_mutexpool )
 	tqt_global_mutexpool = new TQMutexPool( true, 73 );
-    if ( ! qt_thread_mutexpool )
-	qt_thread_mutexpool = new TQMutexPool( false, 127 );
+    if ( ! tqt_thread_mutexpool )
+	tqt_thread_mutexpool = new TQMutexPool( false, 127 );
 }
 
 /*! \internal
@@ -221,9 +221,9 @@ void TQThread::initialize()
 void TQThread::cleanup()
 {
     delete tqt_global_mutexpool;
-    delete qt_thread_mutexpool;
+    delete tqt_thread_mutexpool;
     tqt_global_mutexpool = 0;
-    qt_thread_mutexpool = 0;
+    tqt_thread_mutexpool = 0;
 }
 
 /*!

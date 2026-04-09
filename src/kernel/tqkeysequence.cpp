@@ -387,8 +387,8 @@ int TQKeySequence::assign( TQString keyseq )
 
 struct ModifKeyName {
     ModifKeyName() { }
-    ModifKeyName(int q, TQString n) : qt_key(q), name(n) { }
-    int qt_key;
+    ModifKeyName(int q, TQString n) : tqt_key(q), name(n) { }
+    int tqt_key;
     TQString name;
 };
 
@@ -420,7 +420,7 @@ int TQKeySequence::decodeString( const TQString& str )
     TQString sl = accel.lower();
     for( TQValueList<ModifKeyName>::iterator it = modifs.begin(); it != modifs.end(); ++it ) {
 	if ( sl.contains( (*it).name ) ) {
-	    ret |= (*it).qt_key;
+	    ret |= (*it).tqt_key;
 #ifndef TQT_NO_REGEXP
 	    accel.remove( TQRegExp(TQRegExp::escape((*it).name), false) );
 #else

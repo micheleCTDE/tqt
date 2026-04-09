@@ -128,7 +128,7 @@ static void tqt_cleanup_mitshm()
 }
 
 
-static bool qt_create_mitshm_buffer( const TQPaintDevice* dev, int w, int h )
+static bool tqt_create_mitshm_buffer( const TQPaintDevice* dev, int w, int h )
 {
     static int major, minor;
     static Bool pixmaps_ok;
@@ -182,7 +182,7 @@ static bool qt_create_mitshm_buffer( const TQPaintDevice* dev, int w, int h )
 
 // If extern, need a dummy.
 //
-// static bool qt_create_mitshm_buffer( TQPaintDevice*, int, int )
+// static bool tqt_create_mitshm_buffer( TQPaintDevice*, int, int )
 // {
 //     return false;
 // }
@@ -191,14 +191,14 @@ static bool qt_create_mitshm_buffer( const TQPaintDevice* dev, int w, int h )
 
 #ifdef QT_MITSHM_CONVERSIONS
 
-static bool qt_mitshm_error = false;
-static int qt_mitshm_errorhandler( Display*, XErrorEvent* )
+static bool tqt_mitshm_error = false;
+static int tqt_mitshm_errorhandler( Display*, XErrorEvent* )
 {
-    qt_mitshm_error = true;
+    tqt_mitshm_error = true;
     return 0;
 }
 
-static XImage* qt_XShmCreateImage( Display* dpy, Visual* visual, unsigned int depth,
+static XImage* tqt_XShmCreateImage( Display* dpy, Visual* visual, unsigned int depth,
     int format, int /*offset*/, char* /*data*/, unsigned int width, unsigned int height,
     int /*bitmap_pad*/, int /*bytes_per_line*/, XShmSegmentInfo* shminfo )
 {
@@ -237,12 +237,12 @@ static XImage* qt_XShmCreateImage( Display* dpy, Visual* visual, unsigned int de
     shmctl( shminfo->shmid, IPC_RMID, 0 );
 #endif
     if( shm_inited == 1 ) { // first time
-        XErrorHandler old_h = XSetErrorHandler( qt_mitshm_errorhandler );
+        XErrorHandler old_h = XSetErrorHandler( tqt_mitshm_errorhandler );
         XShmAttach( dpy, shminfo );
         shm_inited = 2;
         XSync( dpy, False );
         XSetErrorHandler( old_h );
-        if( qt_mitshm_error ) { // oops ... perhaps we are remote?
+        if( tqt_mitshm_error ) { // oops ... perhaps we are remote?
             shm_inited = 0;
             XDestroyImage( xi );
             shmdt( shminfo->shmaddr );
@@ -256,7 +256,7 @@ static XImage* qt_XShmCreateImage( Display* dpy, Visual* visual, unsigned int de
     return xi;
 }
 
-static void qt_XShmDestroyImage( XImage* xi, XShmSegmentInfo* shminfo )
+static void tqt_XShmDestroyImage( XImage* xi, XShmSegmentInfo* shminfo )
 {
     XShmDetach( TQPaintDevice::x11AppDisplay(), shminfo );
     XDestroyImage( xi );
@@ -266,15 +266,15 @@ static void qt_XShmDestroyImage( XImage* xi, XShmSegmentInfo* shminfo )
 #endif    
 }
 
-static XImage* qt_XShmGetImage( const TQPixmap* pix, int format,
+static XImage* tqt_XShmGetImage( const TQPixmap* pix, int format,
     XShmSegmentInfo* shminfo )
 {
-    XImage* xi = qt_XShmCreateImage( pix->x11Display(), (Visual*)pix->x11Visual(),
+    XImage* xi = tqt_XShmCreateImage( pix->x11Display(), (Visual*)pix->x11Visual(),
         pix->depth(), format, 0, 0, pix->width(), pix->height(), 32, 0, shminfo );
     if( xi == NULL )
         return NULL;
     if( XShmGetImage( pix->x11Display(), pix->handle(), xi, 0, 0, AllPlanes ) == False ) {
-        qt_XShmDestroyImage( xi, shminfo );
+        tqt_XShmDestroyImage( xi, shminfo );
         return NULL;
     }
     return xi;
@@ -286,7 +286,7 @@ static XImage* qt_XShmGetImage( const TQPixmap* pix, int format,
   Internal functions
  *****************************************************************************/
 
-extern const uchar *qt_get_bitflip_array();		// defined in tqimage.cpp
+extern const uchar *tqt_get_bitflip_array();		// defined in tqimage.cpp
 
 static uchar *flip_bits( const uchar *bits, int len )
 {
@@ -294,7 +294,7 @@ static uchar *flip_bits( const uchar *bits, int len )
     const uchar *end = p + len;
     uchar *newdata = new uchar[len];
     uchar *b = newdata;
-    const uchar *f = qt_get_bitflip_array();
+    const uchar *f = tqt_get_bitflip_array();
     while ( p < end )
 	*b++ = f[*p++];
     return newdata;
@@ -732,7 +732,7 @@ TQImage TQPixmap::convertToImage() const
 #endif
     if ( !xi ) {				// fetch data from X server
 #ifdef QT_MITSHM_CONVERSIONS
-        xi = qt_XShmGetImage( this, mono ? XYPixmap : ZPixmap, &shminfo );
+        xi = tqt_XShmGetImage( this, mono ? XYPixmap : ZPixmap, &shminfo );
         if( xi ) {
             mitshm_ximage = true;
         } else
@@ -753,7 +753,7 @@ TQImage TQPixmap::convertToImage() const
     if ( image.isNull() ) {			// could not create image
 #ifdef QT_MITSHM_CONVERSIONS
         if( mitshm_ximage )
-            qt_XShmDestroyImage( xi, &shminfo );
+            tqt_XShmDestroyImage( xi, &shminfo );
         else
 #endif
         qSafeXDestroyImage( xi );
@@ -770,7 +770,7 @@ TQImage TQPixmap::convertToImage() const
 #ifdef QT_MITSHM_CONVERSIONS
         bool mitshm_aximage = false;
         XShmSegmentInfo ashminfo;
-        axi = qt_XShmGetImage( alf, ZPixmap, &ashminfo );
+        axi = tqt_XShmGetImage( alf, ZPixmap, &ashminfo );
         if( axi ) {
             mitshm_aximage = true;
         } else
@@ -791,7 +791,7 @@ TQImage TQPixmap::convertToImage() const
 
 #ifdef QT_MITSHM_CONVERSIONS
             if( mitshm_aximage )
-                qt_XShmDestroyImage( axi, &ashminfo );
+                tqt_XShmDestroyImage( axi, &ashminfo );
             else
 #endif
 	    qSafeXDestroyImage( axi );
@@ -938,7 +938,7 @@ TQImage TQPixmap::convertToImage() const
 	image.reset();
 #ifdef QT_MITSHM_CONVERSIONS
         if( mitshm_ximage )
-            qt_XShmDestroyImage( xi, &shminfo );
+            tqt_XShmDestroyImage( xi, &shminfo );
         else
 #endif
 	qSafeXDestroyImage( xi );
@@ -1050,7 +1050,7 @@ TQImage TQPixmap::convertToImage() const
     if ( data->optim != BestOptim ) {		// throw away image data
 #ifdef QT_MITSHM_CONVERSIONS
         if( mitshm_ximage )
-            qt_XShmDestroyImage( xi, &shminfo );
+            tqt_XShmDestroyImage( xi, &shminfo );
         else
 #endif
 	qSafeXDestroyImage( xi );
@@ -1058,7 +1058,7 @@ TQImage TQPixmap::convertToImage() const
     } else {					// keep ximage data
 #ifdef QT_MITSHM_CONVERSIONS
         if( mitshm_ximage ) { // copy the XImage?
-            qt_XShmDestroyImage( xi, &shminfo );
+            tqt_XShmDestroyImage( xi, &shminfo );
             xi = 0;
         }
 #endif
@@ -1180,7 +1180,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 	    uchar *p, *b, *end;
 	    uint y, count;
 	    if ( image.bitOrder() == TQImage::BigEndian ) {
-		const uchar *f = qt_get_bitflip_array();
+		const uchar *f = tqt_get_bitflip_array();
 		b = tmp_bits;
 		for ( y=0; y<h; y++ ) {
 		    p = image.scanLine( y );
@@ -1270,7 +1270,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 	}
 
 #ifdef QT_MITSHM_CONVERSIONS
-	xi = qt_XShmCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0, &shminfo );
+	xi = tqt_XShmCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0, &shminfo );
 	if( xi != NULL ) {
 	    mitshm_ximage = true;
 	    newbits = (uchar*)xi->data;
@@ -1729,7 +1729,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 
     if ( !xi ) {				// X image not created
 #ifdef QT_MITSHM_CONVERSIONS
-        xi = qt_XShmCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0, &shminfo );
+        xi = tqt_XShmCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0, &shminfo );
         if( xi != NULL )
             mitshm_ximage = true;
         else
@@ -1854,7 +1854,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 		(HANDLE) XftDrawCreateAlpha( x11Display(), data->alphapm->hd, 8 );
 
 #ifdef QT_MITSHM_CONVERSIONS
-	    axi = qt_XShmCreateImage( x11Display(), (Visual*)x11Visual(),
+	    axi = tqt_XShmCreateImage( x11Display(), (Visual*)x11Visual(),
 		    8, ZPixmap, 0, 0, w, h, 8, 0, &ashminfo );
 	    if( axi != NULL )
 		mitshm_aximage = true;
@@ -1915,7 +1915,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
     if ( data->optim != BestOptim ) {       // throw away image
 #ifdef QT_MITSHM_CONVERSIONS
         if( mitshm_ximage )
-            qt_XShmDestroyImage( xi, &shminfo );
+            tqt_XShmDestroyImage( xi, &shminfo );
         else
 #endif
      qSafeXDestroyImage( xi );
@@ -1923,7 +1923,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
     } else {      // keep ximage that we created
 #ifdef QT_MITSHM_CONVERSIONS
         if( mitshm_ximage ) { // copy the XImage?
-            qt_XShmDestroyImage( xi, &shminfo );
+            tqt_XShmDestroyImage( xi, &shminfo );
             xi = 0;
         }
 #endif
@@ -1932,7 +1932,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
     if( axi ) {
 #ifdef QT_MITSHM_CONVERSIONS
         if( mitshm_aximage )
-            qt_XShmDestroyImage( axi, &ashminfo );
+            tqt_XShmDestroyImage( axi, &ashminfo );
         else
 #endif
         qSafeXDestroyImage(axi);
@@ -2104,7 +2104,7 @@ TQPixmap TQPixmap::xForm( const TQWMatrix &matrix ) const
     if (try_once) {
 	try_once = false;
 	if ( !xshminit )
-	    qt_create_mitshm_buffer( this, 800, 600 );
+	    tqt_create_mitshm_buffer( this, 800, 600 );
     }
 
     bool use_mitshm = xshmimg && !depth1 &&

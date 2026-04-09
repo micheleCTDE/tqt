@@ -316,7 +316,7 @@ static const uchar bitflip[256] = {
     15, 143, 79, 207, 47, 175, 111, 239, 31, 159, 95, 223, 63, 191, 127, 255
 };
 
-const uchar *qt_get_bitflip_array()			// called from TQPixmap code
+const uchar *tqt_get_bitflip_array()			// called from TQPixmap code
 {
     return bitflip;
 }
@@ -2011,7 +2011,7 @@ static bool convert_16_to_32( const TQImage *src, TQImage *dst )
 	ushort  *s = (ushort*)src->scanLine(y);
 	uint *end = p + dst->width();
 	while ( p < end )
-	    *p++ = qt_conv16ToRgb( *s++ );
+	    *p++ = tqt_conv16ToRgb( *s++ );
     }
     return true;
 }
@@ -2027,7 +2027,7 @@ static bool convert_32_to_16( const TQImage *src, TQImage *dst )
 	uint  *s = (uint*)src->scanLine(y);
 	ushort *end = p + dst->width();
 	while ( p < end )
-	    *p++ = qt_convRgbTo16( *s++ );
+	    *p++ = tqt_convRgbTo16( *s++ );
     }
     return true;
 }
@@ -2187,7 +2187,7 @@ TQRgb TQImage::pixel( int x, int y ) const
 	return color( (int)s[x] );
 #ifndef TQT_NO_IMAGE_16_BIT
     case 16:
-	return qt_conv16ToRgb(((ushort*)s)[x]);
+	return tqt_conv16ToRgb(((ushort*)s)[x]);
 #endif
 #ifndef TQT_NO_IMAGE_TRUECOLOR
     case 32:
@@ -2251,7 +2251,7 @@ void TQImage::setPixel( int x, int y, uint index_or_rgb )
 #ifndef TQT_NO_IMAGE_16_BIT
     } else if ( depth() == 16 ) {
 	ushort * s = (ushort*)scanLine( y );
-	s[x] = qt_convRgbTo16(index_or_rgb);
+	s[x] = tqt_convRgbTo16(index_or_rgb);
 #endif
 #ifndef TQT_NO_IMAGE_TRUECOLOR
     } else if ( depth() == 32 ) {
@@ -4854,7 +4854,7 @@ bool read_dib( TQDataStream& s, int offset, int startpos, TQImage& image )
     return true;
 }
 
-bool qt_read_dib( TQDataStream& s, TQImage& image )
+bool tqt_read_dib( TQDataStream& s, TQImage& image )
 {
     return read_dib(s,-1,-BMP_FILEHDR_SIZE,image);
 }
@@ -4880,7 +4880,7 @@ static void read_bmp_image( TQImageIO *iio )
     }
 }
 
-bool qt_write_dib( TQDataStream& s, TQImage image )
+bool tqt_write_dib( TQDataStream& s, TQImage image )
 {
     int	nbits;
     int	bpl_bmp;
@@ -4986,7 +4986,7 @@ static void write_bmp_image( TQImageIO *iio )
     int		bpl_bmp;
     int		bpl = image.bytesPerLine();
 
-    // Code partially repeated in qt_write_dib
+    // Code partially repeated in tqt_write_dib
     if ( image.depth() == 8 && image.numColors() <= 16 ) {
 	bpl_bmp = (((bpl+1)/2+3)/4)*4;
     } else if ( image.depth() == 32 ) {
@@ -5003,7 +5003,7 @@ static void write_bmp_image( TQImageIO *iio )
     bf.bfSize	   = bf.bfOffBits + bpl_bmp*image.height();
     s << bf;					// write file header
 
-    if ( !qt_write_dib( s, image ) )
+    if ( !tqt_write_dib( s, image ) )
 	iio->setStatus( 1 );
 
 }

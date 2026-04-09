@@ -81,7 +81,7 @@ TQt::HANDLE tqt_xft_handle(const TQFont &font)
 }
 #endif
 
-double qt_pixelSize(double pointSize, TQPaintDevice *paintdevice, int scr)
+double tqt_pixelSize(double pointSize, TQPaintDevice *paintdevice, int scr)
 {
     if (pointSize < 0) return -1.;
 
@@ -94,7 +94,7 @@ double qt_pixelSize(double pointSize, TQPaintDevice *paintdevice, int scr)
     return result;
 }
 
-double qt_pointSize(double pixelSize, TQPaintDevice *paintdevice, int scr)
+double tqt_pointSize(double pixelSize, TQPaintDevice *paintdevice, int scr)
 {
     if (pixelSize < 0) return -1.;
 
@@ -111,7 +111,7 @@ static inline double pixelSize( const TQFontDef &request, TQPaintDevice *paintde
 				int scr )
 {
     return ((request.pointSize != -1) ?
-	    qt_pixelSize(request.pointSize / 10., paintdevice, scr) :
+	    tqt_pixelSize(request.pointSize / 10., paintdevice, scr) :
 	    (double)request.pixelSize);
 }
 
@@ -119,7 +119,7 @@ static inline double pointSize( const TQFontDef &request, TQPaintDevice *paintde
 				int scr )
 {
     return ((request.pixelSize != -1) ?
-	    qt_pointSize(request.pixelSize, paintdevice, scr) * 10.:
+	    tqt_pointSize(request.pixelSize, paintdevice, scr) * 10.:
 	    (double)request.pointSize);
 }
 
@@ -130,7 +130,7 @@ static inline double pointSize( const TQFontDef &request, TQPaintDevice *paintde
   Returns \a xlfd with all wildcards removed if a match for \a xlfd is
   found, otherwise it returns \a xlfd.
 */
-static TQCString qt_fixXLFD( const TQCString &xlfd )
+static TQCString tqt_fixXLFD( const TQCString &xlfd )
 {
     TQCString ret = xlfd;
     int count = 0;
@@ -144,17 +144,17 @@ static TQCString qt_fixXLFD( const TQCString &xlfd )
 
 typedef TQMap<TQFont::Script,TQString> FallbackMap;
 static FallbackMap *fallbackMap = 0;
-static TQSingleCleanupHandler<FallbackMap> qt_fallback_font_family_cleanup;
+static TQSingleCleanupHandler<FallbackMap> tqt_fallback_font_family_cleanup;
 
 static void ensure_fallback_map()
 {
     if ( fallbackMap ) return;
     fallbackMap = new FallbackMap;
-    qt_fallback_font_family_cleanup.set( &fallbackMap );
+    tqt_fallback_font_family_cleanup.set( &fallbackMap );
 }
 
 // Returns the user-configured fallback family for the specified script.
-TQString qt_fallback_font_family( TQFont::Script script )
+TQString tqt_fallback_font_family( TQFont::Script script )
 {
     TQString ret;
 
@@ -169,7 +169,7 @@ TQString qt_fallback_font_family( TQFont::Script script )
 }
 
 // Sets the fallback family for the specified script.
-void qt_set_fallback_font_family( TQFont::Script script, const TQString &family )
+void tqt_set_fallback_font_family( TQFont::Script script, const TQString &family )
 {
     ensure_fallback_map();
 
@@ -213,7 +213,7 @@ void TQFont::initialize()
 #endif // TQT_NO_BIG_CODECS
 #endif // TQT_NO_CODECS
 
-    extern int qt_encoding_id_for_mib( int mib ); // from tqfontdatabase_x11.cpp
+    extern int tqt_encoding_id_for_mib( int mib ); // from tqfontdatabase_x11.cpp
     TQTextCodec *codec = TQTextCodec::codecForLocale();
     // determine the default encoding id using the locale, otherwise
     // fallback to latin1 ( mib == 4 )
@@ -256,7 +256,7 @@ void TQFont::initialize()
     }
 
     // get the default encoding id for the locale encoding...
-    TQFontPrivate::defaultEncodingID = qt_encoding_id_for_mib( mib );
+    TQFontPrivate::defaultEncodingID = tqt_encoding_id_for_mib( mib );
 
     // get some sample text based on the users locale. we use this to determine the
     // default script for the font system
@@ -499,9 +499,9 @@ void TQFont::setRawName( const TQString &name )
     detach();
 
     // from tqfontdatabase_x11.cpp
-    extern bool qt_fillFontDef( const TQCString &xlfd, TQFontDef *fd, int screen );
+    extern bool tqt_fillFontDef( const TQCString &xlfd, TQFontDef *fd, int screen );
 
-    if ( ! qt_fillFontDef( qt_fixXLFD( name.latin1() ), &d->request, d->screen ) ) {
+    if ( ! tqt_fillFontDef( tqt_fixXLFD( name.latin1() ), &d->request, d->screen ) ) {
 #ifdef QT_CHECK_STATE
 	tqWarning("TQFont::setRawName(): Invalid XLFD: \"%s\"", name.latin1());
 #endif // QT_CHECK_STATE

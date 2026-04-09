@@ -55,7 +55,7 @@ public:
 };
 
 // Pull this private function in from tqglobal.cpp
-extern unsigned int qt_int_sqrt( unsigned int n );
+extern unsigned int tqt_int_sqrt( unsigned int n );
 
 void TQSimpleRichTextData::adjustSize(TQPainter *p) {
     TQFontMetrics fm( font );
@@ -63,11 +63,11 @@ void TQSimpleRichTextData::adjustSize(TQPainter *p) {
     int w = mw;
     doc->doLayout(p, w);
     if ( doc->widthUsed() != 0 ) {
-	w = qt_int_sqrt( 5 * doc->height() * doc->widthUsed() / 3 );
+	w = tqt_int_sqrt( 5 * doc->height() * doc->widthUsed() / 3 );
 	doc->doLayout(p, TQMIN(w, mw));
 
 	if ( w*3 < 5*doc->height() ) {
-	    w = qt_int_sqrt( 2 * doc->height() * doc->widthUsed() );
+	    w = tqt_int_sqrt( 2 * doc->height() * doc->widthUsed() );
 	    doc->doLayout(p, TQMIN(w, mw));
 	}
     }

@@ -56,14 +56,14 @@ bool tqt_resolve_symlinks = false;
 #endif
 
 #if defined(TQ_WS_WIN)
-extern TQ_EXPORT int qt_ntfs_permission_lookup;
+extern TQ_EXPORT int tqt_ntfs_permission_lookup;
 #endif
 
 int main(int argc, char **argv)
 {
 #if defined(TQ_WS_WIN)
     // Workaround for TQFileInfo::isReadable() failing for certain users. See task: 54320
-    qt_ntfs_permission_lookup = 0;
+    tqt_ntfs_permission_lookup = 0;
 #endif
 
     /* parse command line */

@@ -135,8 +135,8 @@ enum Flags  {
     StoredOverride 	= 0x00020000
 };
 
-static TQAsciiDict<void> *qt_metaobjects = 0;
-static int qt_metaobjects_count = 0;
+static TQAsciiDict<void> *tqt_metaobjects = 0;
+static int tqt_metaobjects_count = 0;
 
 class TQMetaObjectPrivate
 {
@@ -280,13 +280,13 @@ TQMetaObject::~TQMetaObject()
     delete d;
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker( tqt_global_mutexpool ?
-		  tqt_global_mutexpool->get( &qt_metaobjects ) : 0 );
+		   tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
 #endif // TQT_THREAD_SUPPORT
-    if ( qt_metaobjects ) {
-	qt_metaobjects->remove( classname );
-	if ( qt_metaobjects->isEmpty() ) {
-	    delete qt_metaobjects;
-	    qt_metaobjects = 0;
+    if ( tqt_metaobjects ) {
+	tqt_metaobjects->remove( classname );
+	if ( tqt_metaobjects->isEmpty() ) {
+	    delete tqt_metaobjects;
+	    tqt_metaobjects = 0;
 	}
     }
 
@@ -793,13 +793,13 @@ bool TQMetaObject::inherits( const char* clname ) const
 
 TQMetaObject *TQMetaObject::metaObject( const char *class_name )
 {
-    if ( !qt_metaobjects )
+    if ( !tqt_metaobjects )
 	return 0;
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker( tqt_global_mutexpool ?
-		  tqt_global_mutexpool->get( &qt_metaobjects ) : 0 );
+		   tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
 #endif // TQT_THREAD_SUPPORT
-    TQtStaticMetaObjectFunction func = (TQtStaticMetaObjectFunction)qt_metaobjects->find( class_name );
+    TQtStaticMetaObjectFunction func = (TQtStaticMetaObjectFunction)tqt_metaobjects->find( class_name );
     if ( func )
 	return func();
     return 0;
@@ -808,13 +808,13 @@ TQMetaObject *TQMetaObject::metaObject( const char *class_name )
 /*! \internal */
 bool TQMetaObject::hasMetaObject( const char *class_name )
 {
-    if ( !qt_metaobjects )
+    if ( !tqt_metaobjects )
 	return false;
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker( tqt_global_mutexpool ?
-		  tqt_global_mutexpool->get( &qt_metaobjects ) : 0 );
+		   tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
 #endif // TQT_THREAD_SUPPORT
-    return !!qt_metaobjects->find( class_name );
+    return !!tqt_metaobjects->find( class_name );
 }
 
 #ifndef TQT_NO_PROPERTIES
@@ -1202,13 +1202,13 @@ TQMetaObjectCleanUp::TQMetaObjectCleanUp( const char *mo_name, TQtStaticMetaObje
 {
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker( tqt_global_mutexpool ?
-		  tqt_global_mutexpool->get( &qt_metaobjects ) : 0 );
+		   tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
 #endif // TQT_THREAD_SUPPORT
-    if ( !qt_metaobjects )
-	qt_metaobjects = new TQAsciiDict<void>( 257 );
-    qt_metaobjects->insert( mo_name, (void*)func );
+    if ( !tqt_metaobjects )
+	tqt_metaobjects = new TQAsciiDict<void>( 257 );
+    tqt_metaobjects->insert( mo_name, (void*)func );
 
-    qt_metaobjects_count++;
+    tqt_metaobjects_count++;
 }
 
 TQMetaObjectCleanUp::TQMetaObjectCleanUp()
@@ -1224,11 +1224,11 @@ TQMetaObjectCleanUp::~TQMetaObjectCleanUp()
 {
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker( tqt_global_mutexpool ?
-		  tqt_global_mutexpool->get( &qt_metaobjects ) : 0 );
+		  tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
 #endif // TQT_THREAD_SUPPORT
-    if ( !--qt_metaobjects_count ) {
-	delete qt_metaobjects;
-	qt_metaobjects = 0;
+    if ( !--tqt_metaobjects_count ) {
+	delete tqt_metaobjects;
+	tqt_metaobjects = 0;
     }
     if ( metaObject ) {
 	delete *metaObject;

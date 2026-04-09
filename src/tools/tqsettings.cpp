@@ -42,7 +42,7 @@
 #include <stdlib.h>
 
 // POSIX Large File Support redefines open -> open64
-static inline int qt_open( const char *pathname, int flags, mode_t mode )
+static inline int tqt_open( const char *pathname, int flags, mode_t mode )
 { return ::open( pathname, flags, mode ); }
 #if defined(open)
 # undef open
@@ -278,7 +278,7 @@ static HANDLE openlock( const TQString &name, int type )
     TQString lockfile = info.dirPath() + "/." + info.fileName() + ".lock";
 
     // open the lockfile
-    HANDLE fd = qt_open( TQFile::encodeName( lockfile ),
+    HANDLE fd = tqt_open( TQFile::encodeName( lockfile ),
 			 O_RDWR | O_CREAT, S_IRUSR | S_IWUSR );
 
     if ( fd < 0 ) {

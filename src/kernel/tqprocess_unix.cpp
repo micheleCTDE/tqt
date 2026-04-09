@@ -78,7 +78,7 @@
 extern "C" {
 #endif // Q_C_CALLBACKS
 
-    QT_SIGNAL_RETTYPE qt_C_sigchldHnd(QT_SIGNAL_ARGS);
+    QT_SIGNAL_RETTYPE tqt_C_sigchldHnd(QT_SIGNAL_ARGS);
 
 #ifdef Q_C_CALLBACKS
 }
@@ -288,7 +288,7 @@ TQProcessManager::TQProcessManager() : sn(0)
 #if defined(QT_QPROCESS_DEBUG)
     tqDebug( "TQProcessManager: install a SIGCHLD handler" );
 #endif
-    act.sa_handler = qt_C_sigchldHnd;
+    act.sa_handler = tqt_C_sigchldHnd;
     sigemptyset( &(act.sa_mask) );
     sigaddset( &(act.sa_mask), SIGCHLD );
     act.sa_flags = SA_NOCLDSTOP;
@@ -556,7 +556,7 @@ void TQProcessPrivate::newProc( pid_t pid, TQProcess *process )
  * sigchld handler callback
  *
  **********************************************************************/
-QT_SIGNAL_RETTYPE qt_C_sigchldHnd( QT_SIGNAL_ARGS )
+QT_SIGNAL_RETTYPE tqt_C_sigchldHnd( QT_SIGNAL_ARGS )
 {
     if ( TQProcessPrivate::procManager == 0 )
 	return;

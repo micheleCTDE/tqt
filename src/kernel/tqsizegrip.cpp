@@ -57,7 +57,7 @@ bool tqt_mac_update_sizer(TQWidget *, int); //tqwidget_mac.cpp
 #endif
 
 
-static TQWidget *qt_sizegrip_topLevelWidget( TQWidget* w)
+static TQWidget *tqt_sizegrip_topLevelWidget( TQWidget* w)
 {
     TQWidget *p = w->parentWidget();
     while ( !w->isTopLevel() && p && !p->inherits("TQWorkspace") ) {
@@ -67,7 +67,7 @@ static TQWidget *qt_sizegrip_topLevelWidget( TQWidget* w)
     return w;
 }
 
-static TQWidget* qt_sizegrip_workspace( TQWidget* w )
+static TQWidget *tqt_sizegrip_workspace( TQWidget* w )
 {
     while ( w && !w->inherits("TQWorkspace" ) ) {
 	if ( w->isTopLevel() )
@@ -121,14 +121,14 @@ TQSizeGrip::TQSizeGrip( TQWidget * parent, const char* name )
 #endif
     setSizePolicy( TQSizePolicy( TQSizePolicy::Minimum, TQSizePolicy::Fixed ) );
 #if defined(TQ_WS_X11)
-    if ( !qt_sizegrip_workspace( this ) ) {
+    if ( !tqt_sizegrip_workspace( this ) ) {
 	WId id = winId();
 	XChangeProperty(tqt_xdisplay(), topLevelWidget()->winId(),
 			tqt_sizegrip, XA_WINDOW, 32, PropModeReplace,
 			(unsigned char *)&id, 1);
     }
 #endif
-    tlw = qt_sizegrip_topLevelWidget( this );
+    tlw = tqt_sizegrip_topLevelWidget( this );
     if ( tlw )
 	tlw->installEventFilter( this );
     installEventFilter( this ); //for binary compatibility fix in 4.0 with an event() ###
@@ -177,7 +177,7 @@ void TQSizeGrip::paintEvent( TQPaintEvent *e )
 void TQSizeGrip::mousePressEvent( TQMouseEvent * e )
 {
     p = e->globalPos();
-    s = qt_sizegrip_topLevelWidget(this)->size();
+    s = tqt_sizegrip_topLevelWidget(this)->size();
 }
 
 
@@ -190,13 +190,13 @@ void TQSizeGrip::mouseMoveEvent( TQMouseEvent * e )
     if ( e->state() != LeftButton )
 	return;
 
-    TQWidget* tlw = qt_sizegrip_topLevelWidget(this);
+    TQWidget* tlw = tqt_sizegrip_topLevelWidget(this);
     if ( tlw->testWState(WState_ConfigPending) )
 	return;
 
     TQPoint np( e->globalPos() );
 
-    TQWidget* ws = qt_sizegrip_workspace( this );
+    TQWidget* ws = tqt_sizegrip_workspace( this );
     if ( ws ) {
 	TQPoint tmp( ws->mapFromGlobal( np ) );
 	if ( tmp.x() > ws->width() )
@@ -268,8 +268,8 @@ bool TQSizeGrip::eventFilter( TQObject *o, TQEvent *e )
 	switch(e->type()) {
 	case TQEvent::Hide:
 	case TQEvent::Show:
-	    if(!TQApplication::closingDown() && parentWidget() && !qt_sizegrip_workspace(this)) {
-		if(TQWidget *w = qt_sizegrip_topLevelWidget(this)) {
+	    if(!TQApplication::closingDown() && parentWidget() && !tqt_sizegrip_workspace(this)) {
+		if(TQWidget *w = tqt_sizegrip_topLevelWidget(this)) {
 		    if(w->isTopLevel()) 
 			tqt_mac_update_sizer(w, e->type() == TQEvent::Hide ? -1 : 1);
 		}

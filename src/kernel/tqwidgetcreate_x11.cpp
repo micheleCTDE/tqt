@@ -48,7 +48,7 @@
   custom versions.
 */
 
-Window qt_XCreateWindow( const TQWidget*, Display *display, Window parent,
+Window tqt_XCreateWindow( const TQWidget*, Display *display, Window parent,
 			 int x, int y, uint w, uint h,
 			 int borderwidth, int depth,
 			 uint windowclass, Visual *visual,
@@ -59,7 +59,7 @@ Window qt_XCreateWindow( const TQWidget*, Display *display, Window parent,
 }
 
 
-Window qt_XCreateSimpleWindow( const TQWidget*, Display *display, Window parent,
+Window tqt_XCreateSimpleWindow( const TQWidget*, Display *display, Window parent,
 			       int x, int y, uint w, uint h, int borderwidth,
 			       ulong border, ulong background )
 {
@@ -68,7 +68,7 @@ Window qt_XCreateSimpleWindow( const TQWidget*, Display *display, Window parent,
 }
 
 
-void qt_XDestroyWindow( const TQWidget*, Display *display, Window window )
+void tqt_XDestroyWindow( const TQWidget*, Display *display, Window window )
 {
     XDestroyWindow( display, window );
 }

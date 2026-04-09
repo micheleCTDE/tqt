@@ -41,7 +41,7 @@
 #include "qplatformdefs.h"
 
 // POSIX Large File Support redefines open -> open64
-static inline int qt_open(const char *pathname, int flags, mode_t mode)
+static inline int tqt_open(const char *pathname, int flags, mode_t mode)
 { return ::open(pathname, flags, mode); }
 #if defined(open)
 # undef open
@@ -340,7 +340,7 @@ public:
 */
 
 #if defined(TQ_WS_WIN)
-extern int qt_ntfs_permission_lookup;
+extern int tqt_ntfs_permission_lookup;
 #endif
 
 /*!
@@ -353,7 +353,7 @@ TQTranslator::TQTranslator( TQObject * parent, const char * name )
 {
     d = new TQTranslatorPrivate;
 #if defined(TQ_WS_WIN)
-    d->oldPermissionLookup = qt_ntfs_permission_lookup;
+    d->oldPermissionLookup = tqt_ntfs_permission_lookup;
 #endif
 }
 
@@ -438,7 +438,7 @@ bool TQTranslator::load( const TQString & filename, const TQString & directory,
 	     TQString::fromLatin1( "_." ) : search_delimiters;
 
 #if defined(TQ_WS_WIN)
-    qt_ntfs_permission_lookup--;
+    tqt_ntfs_permission_lookup--;
 #endif
     for ( ;; ) {
 	TQFileInfo fi;
@@ -463,8 +463,8 @@ bool TQTranslator::load( const TQString & filename, const TQString & directory,
 	// no truncations? fail
         if ( rightmost == 0 ) {
 #if defined(TQ_WS_WIN)
-            if (d->oldPermissionLookup != qt_ntfs_permission_lookup)
-                qt_ntfs_permission_lookup++;
+            if (d->oldPermissionLookup != tqt_ntfs_permission_lookup)
+                tqt_ntfs_permission_lookup++;
 #endif
 	    return false;
         }
@@ -472,8 +472,8 @@ bool TQTranslator::load( const TQString & filename, const TQString & directory,
 	fname.truncate( rightmost );
     }
 #if defined(TQ_WS_WIN)
-    if (d->oldPermissionLookup != qt_ntfs_permission_lookup)
-        qt_ntfs_permission_lookup++;
+    if (d->oldPermissionLookup != tqt_ntfs_permission_lookup)
+        tqt_ntfs_permission_lookup++;
 #endif
 
     // realname is now the fully qualified name of a readable file.
@@ -489,7 +489,7 @@ bool TQTranslator::load( const TQString & filename, const TQString & directory,
 
     int f;
 
-    f = qt_open( TQFile::encodeName(realname), O_RDONLY, 0666 );
+    f = tqt_open( TQFile::encodeName(realname), O_RDONLY, 0666 );
     if ( f < 0 ) {
 	// tqDebug( "can't open %s: %s", realname.ascii(), strerror( errno ) );
 	return false;

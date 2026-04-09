@@ -229,7 +229,7 @@ TQColorGroup& TQColorGroup::operator =(const TQColorGroup& other)
     return *this;
 }
 
-static TQColor qt_mix_colors( TQColor a, TQColor b)
+static TQColor tqt_mix_colors( TQColor a, TQColor b)
 {
     return TQColor( (a.red() + b.red()) / 2, (a.green() + b.green()) / 2, (a.blue() + b.blue()) / 2 );
 }
@@ -260,7 +260,7 @@ static TQColor qt_mix_colors( TQColor a, TQColor b)
     br[ButtonText]	= text;
     br[Base]		= base;
     br[Background]	= background;
-    br[Midlight]	= qt_mix_colors( br[Button].color(), br[Light].color() );
+    br[Midlight]	= tqt_mix_colors( br[Button].color(), br[Light].color() );
     br[Shadow]          = TQt::black;
     br[Highlight]       = TQt::darkBlue;
     br[HighlightedText] = TQt::white;
@@ -292,7 +292,7 @@ TQColorGroup::TQColorGroup( const TQColor &foreground, const TQColor &background
     br[ButtonText]      = br[Text];
     br[Base]            = TQBrush(base);
     br[Background]      = TQBrush(background);
-    br[Midlight]	= qt_mix_colors( br[Button].color(), br[Light].color() );
+    br[Midlight]	= tqt_mix_colors( br[Button].color(), br[Light].color() );
     br[Shadow]          = TQt::black;
     br[Highlight]       = TQt::darkBlue;
     br[HighlightedText] = TQt::white;

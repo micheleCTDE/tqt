@@ -71,11 +71,11 @@ void TQAuServer::play(const TQString& filename)
     play(&s);
 }
 
-extern TQAuServer* qt_new_audio_server();
+extern TQAuServer* tqt_new_audio_server();
 
 static TQAuServer& server()
 {
-    if (!servers) qt_new_audio_server();
+    if (!servers) tqt_new_audio_server();
     return *servers->first();
 }
 

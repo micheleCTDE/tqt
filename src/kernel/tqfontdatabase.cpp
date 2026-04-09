@@ -1232,7 +1232,7 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
     if ( fp ) {
 #if defined(TQ_WS_X11)
         fe->fontDef.pointSize =
-            tqRound(10. * qt_pointSize(fe->fontDef.pixelSize, fp->paintdevice, fp->screen));
+            tqRound(10. * tqt_pointSize(fe->fontDef.pixelSize, fp->paintdevice, fp->screen));
 #elif defined(TQ_WS_WIN)
         fe->fontDef.pointSize     = int( double( fe->fontDef.pixelSize ) * 720.0 /
                                          GetDeviceCaps(shared_dc,LOGPIXELSY) );
@@ -1720,7 +1720,7 @@ TQValueList<int> TQFontDatabase::pointSizes( const TQString &family,
 
 		if (size->pixelSize != 0 && size->pixelSize != USHRT_MAX) {
 #ifdef TQ_WS_X11
-		    const uint pointSize = tqRound(qt_pointSize(size->pixelSize, 0, -1));
+		    const uint pointSize = tqRound(tqt_pointSize(size->pixelSize, 0, -1));
 #else
 		    const uint pointSize = size->pixelSize; // embedded uses 72dpi
 #endif
@@ -1821,7 +1821,7 @@ TQValueList<int> TQFontDatabase::smoothSizes( const TQString &family,
 
 		if ( size->pixelSize != 0 && size->pixelSize != USHRT_MAX ) {
 #ifdef TQ_WS_X11
-		    const uint pointSize = tqRound(qt_pointSize(size->pixelSize, 0, -1));
+		    const uint pointSize = tqRound(tqt_pointSize(size->pixelSize, 0, -1));
 #else
 		    const uint pointSize = size->pixelSize; // embedded uses 72dpi
 #endif
