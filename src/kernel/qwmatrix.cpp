@@ -157,7 +157,7 @@ double qsincos( double, bool calcCos );		// defined in qpainter_x11.cpp
     \sa TQPainter::setWorldMatrix(), TQPixmap::xForm()
 */
 
-bool qt_old_transformations = true;
+bool tqt_old_transformations = true;
 
 /*!
     \enum TQWMatrix::TransformationMode
@@ -216,9 +216,9 @@ bool qt_old_transformations = true;
 void TQWMatrix::setTransformationMode( TQWMatrix::TransformationMode m )
 {
     if ( m == TQWMatrix::Points )
-	qt_old_transformations = true;
+	tqt_old_transformations = true;
     else
-	qt_old_transformations = false;
+	tqt_old_transformations = false;
 }
 
 
@@ -229,7 +229,7 @@ void TQWMatrix::setTransformationMode( TQWMatrix::TransformationMode m )
 */
 TQWMatrix::TransformationMode TQWMatrix::transformationMode()
 {
-    return (qt_old_transformations ? TQWMatrix::Points : TQWMatrix::Areas );
+    return (tqt_old_transformations ? TQWMatrix::Points : TQWMatrix::Areas );
 }
 
 
@@ -437,7 +437,7 @@ void TQWMatrix::map( int x, int y, int *tx, int *ty ) const
 TQRect TQWMatrix::mapRect( const TQRect &rect ) const
 {
     TQRect result;
-    if( qt_old_transformations ) {
+    if( tqt_old_transformations ) {
 	if ( _m12 == 0.0F && _m21 == 0.0F ) {
 	    result = TQRect( map(rect.topLeft()), map(rect.bottomRight()) ).normalize();
 	} else {
@@ -520,7 +520,7 @@ struct TQWMDoublePoint {
 */
 TQPointArray TQWMatrix::operator *( const TQPointArray &a ) const
 {
-    if( qt_old_transformations ) {
+    if( tqt_old_transformations ) {
 	TQPointArray result = a.copy();
 	int x, y;
 	for ( int i=0; i<(int)result.size(); i++ ) {
@@ -596,7 +596,7 @@ TQRegion TQWMatrix::operator * (const TQRect &rect ) const
     if ( isIdentity() ) {
 	result = rect;
     } else if ( _m12 == 0.0F && _m21 == 0.0F ) {
-	if( qt_old_transformations ) {
+	if( tqt_old_transformations ) {
 	    result = TQRect( map(rect.topLeft()), map(rect.bottomRight()) ).normalize();
 	} else {
 	    int x = tqRound( _m11*rect.x() + _dx );
@@ -631,7 +631,7 @@ TQRegion TQWMatrix::operator * (const TQRect &rect ) const
 TQPointArray TQWMatrix::mapToPolygon( const TQRect &rect ) const
 {
     TQPointArray a( 4 );
-    if ( qt_old_transformations ) {
+    if ( tqt_old_transformations ) {
 	a = TQPointArray( rect );
 	return operator *( a );
     }

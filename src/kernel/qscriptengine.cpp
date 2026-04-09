@@ -263,7 +263,7 @@ static inline void positionCluster(TQShaperItem *item, int gfrom,  int glast)
 }
 
 
-void qt_heuristicPosition(TQShaperItem *item)
+void tqt_heuristicPosition(TQShaperItem *item)
 {
     int cEnd = -1;
     int i = item->num_glyphs;
@@ -398,7 +398,7 @@ static bool basic_shape(TQShaperItem *item)
         return false;
 
     heuristicSetGlyphAttributes(item);
-    qt_heuristicPosition(item);
+    tqt_heuristicPosition(item);
     return true;
 }
 
@@ -553,7 +553,7 @@ static bool hebrew_shape(TQShaperItem *item)
         if (item->attributes[i].mark)
             item->advances[i] = 0;
     }
-    qt_heuristicPosition(item);
+    tqt_heuristicPosition(item);
 
     if (item->length > 256)
         ::free(shapedChars);
@@ -1618,7 +1618,7 @@ static bool arabic_shape(TQShaperItem *item)
     for (int i = 0; i < slen; ++i)
         if (item->attributes[i].mark)
             item->advances[i] = 0;
-    qt_heuristicPosition(item);
+    tqt_heuristicPosition(item);
     return true;
 }
 

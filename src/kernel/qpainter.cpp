@@ -1683,7 +1683,7 @@ void TQPainter::resetXForm()
 #endif // TQT_NO_TRANSFORMATIONS
 
 
-extern bool qt_old_transformations;
+extern bool tqt_old_transformations;
 
 /*!
   \internal
@@ -1693,7 +1693,7 @@ extern bool qt_old_transformations;
 void TQPainter::map( int x, int y, int *rx, int *ry ) const
 {
 #ifndef TQT_NO_TRANSFORMATIONS
-    if ( qt_old_transformations ) {
+    if ( tqt_old_transformations ) {
 	switch ( txop ) {
 	    case TxNone:
 		*rx = x;  *ry = y;
@@ -1752,7 +1752,7 @@ void TQPainter::map( int x, int y, int w, int h,
 		    int *rx, int *ry, int *rw, int *rh ) const
 {
 #ifndef TQT_NO_TRANSFORMATIONS
-    if ( qt_old_transformations ) {
+    if ( tqt_old_transformations ) {
 	switch ( txop ) {
 	    case TxNone:
 		*rx = x;  *ry = y;
@@ -1823,7 +1823,7 @@ void TQPainter::mapInv( int x, int y, int *rx, int *ry ) const
     if ( !txinv )
 	tqWarning( "TQPainter::mapInv: Internal error" );
 #endif
-    if ( qt_old_transformations ) {
+    if ( tqt_old_transformations ) {
 	double tx = im11()*x + im21()*y+idx();
 	double ty = im12()*x + im22()*y+idy();
 	*rx = tx >= 0 ? int(tx + 0.5) : int(tx - 0.5);
@@ -1852,7 +1852,7 @@ void TQPainter::mapInv( int x, int y, int w, int h,
     if ( !txinv || txop == TxRotShear )
 	tqWarning( "TQPainter::mapInv: Internal error" );
 #endif
-    if ( qt_old_transformations ) {
+    if ( tqt_old_transformations ) {
 	double tx = im11()*x + idx();
 	double ty = im22()*y + idy();
 	double tw = im11()*w;

@@ -86,7 +86,7 @@ public:
     void clearWFlags( WFlags f )        { TQWidget::clearWFlags(f); }
 };
 
-void qt_erase_region( TQWidget* w, const TQRegion& region)
+void tqt_erase_region( TQWidget* w, const TQRegion& region)
 {
     TQRegion reg = region;
 
@@ -122,11 +122,11 @@ void qt_erase_region( TQWidget* w, const TQRegion& region)
     }
 }
 
-void qt_erase_rect( TQWidget* w, const TQRect& r)
+void tqt_erase_rect( TQWidget* w, const TQRect& r)
 {
     if ( TQPainter::redirect(w) || w == paintEventDevice
          || w->backgroundOrigin() != TQWidget::WidgetOrigin )
-        qt_erase_region( w, r );
+        tqt_erase_region( w, r );
     else
         XClearArea( w->x11Display(), w->winId(), r.x(), r.y(), r.width(), r.height(), False );
 

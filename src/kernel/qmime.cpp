@@ -64,7 +64,7 @@
 	    IANA list of MIME media types\endlink
 */
 
-static int qt_mime_serial_number = 0;
+static int tqt_mime_serial_number = 0;
 static TQMimeSourceFactory* defaultfactory = 0;
 static TQSingleCleanupHandler<TQMimeSourceFactory> qmime_cleanup_factory;
 
@@ -77,7 +77,7 @@ static TQSingleCleanupHandler<TQMimeSourceFactory> qmime_cleanup_factory;
 
 TQMimeSource::TQMimeSource()
 {
-    ser_no = qt_mime_serial_number++;
+    ser_no = tqt_mime_serial_number++;
     cacheType = NoCache;
 }
 

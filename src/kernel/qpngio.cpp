@@ -307,7 +307,7 @@ void setup_qt( TQImage& image, png_structp png_ptr, png_infop info_ptr, float sc
 #if defined(Q_C_CALLBACKS)
 extern "C" {
 #endif
-static void CALLBACK_CALL_TYPE qt_png_warning(png_structp /*png_ptr*/, png_const_charp message)
+static void CALLBACK_CALL_TYPE tqt_png_warning(png_structp /*png_ptr*/, png_const_charp message)
 {
     tqWarning("libpng warning: %s", message);
 }
@@ -331,7 +331,7 @@ void read_png_image(TQImageIO* iio)
 	return;
     }
 
-    png_set_error_fn(png_ptr, 0, 0, qt_png_warning);
+    png_set_error_fn(png_ptr, 0, 0, tqt_png_warning);
 
     info_ptr = png_create_info_struct(png_ptr);
     if (!info_ptr) {
@@ -534,7 +534,7 @@ bool TQPNGImageWriter::writeImage(const TQImage& image, int quality_in, int off_
 	return false;
     }
 
-    png_set_error_fn(png_ptr, 0, 0, qt_png_warning);
+    png_set_error_fn(png_ptr, 0, 0, tqt_png_warning);
 
     info_ptr = png_create_info_struct(png_ptr);
     if (!info_ptr) {
@@ -1120,7 +1120,7 @@ int TQPNGFormat::decode(TQImage& img, TQImageConsumer* cons,
 		return -1;
 	}
 
-	png_set_error_fn(png_ptr, 0, 0, qt_png_warning);
+	png_set_error_fn(png_ptr, 0, 0, tqt_png_warning);
 	png_set_compression_level(png_ptr, 9);
 
 	info_ptr = png_create_info_struct(png_ptr);
@@ -1342,7 +1342,7 @@ void qInitPngIO()
     }
 }
 
-void qt_zlib_compression_hack()
+void tqt_zlib_compression_hack()
 {
     compress(0,0,0,0);
     uncompress(0,0,0,0);

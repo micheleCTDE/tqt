@@ -2460,7 +2460,7 @@ TQFileDialog::TQFileDialog( const TQString& dirName, const TQString & filter,
 
 
 #if defined(TQ_WS_WIN)
-extern int qt_ntfs_permission_lookup;
+extern int tqt_ntfs_permission_lookup;
 #endif
 
 /*!
@@ -2488,7 +2488,7 @@ void TQFileDialog::init()
     d->mimeTypeTimer = new TQTimer( this );
     d->cursorOverride = false;
 #if defined(TQ_WS_WIN)
-    d->oldPermissionLookup = qt_ntfs_permission_lookup;
+    d->oldPermissionLookup = tqt_ntfs_permission_lookup;
 #endif
     connect( d->mimeTypeTimer, TQ_SIGNAL( timeout() ),
 	     this, TQ_SLOT( doMimeTypeLookup() ) );
@@ -5802,7 +5802,7 @@ void TQFileDialog::urlStart( TQNetworkOperation *op )
 	return;
 
 #if defined(TQ_WS_WIN)
-    qt_ntfs_permission_lookup--;
+    tqt_ntfs_permission_lookup--;
 #endif
     if ( op->operation() == TQNetworkProtocol::OpListChildren ) {
 #ifndef TQT_NO_CURSOR
@@ -5923,8 +5923,8 @@ void TQFileDialog::urlFinished( TQNetworkOperation *op )
     }
 
 #if defined(TQ_WS_WIN)
-    if (d->oldPermissionLookup != qt_ntfs_permission_lookup)
-        qt_ntfs_permission_lookup++;
+    if (d->oldPermissionLookup != tqt_ntfs_permission_lookup)
+        tqt_ntfs_permission_lookup++;
 #endif
 }
 

@@ -2341,7 +2341,7 @@ static TQRegionPrivate *PolygonRegion(TQPoint *Pts, int Count, int rule)
 }
 // END OF PolyReg.c extract
 
-TQRegionPrivate *qt_bitmapToRegion(const TQBitmap& bitmap)
+TQRegionPrivate *tqt_bitmapToRegion(const TQBitmap& bitmap)
 {
     TQImage image = bitmap.convertToImage();
 
@@ -2563,7 +2563,7 @@ TQRegion::TQRegion( const TQBitmap & bm )
 	data->is_null = false;
 	data->rgn = 0;
 	data->xrectangles = 0;
-	data->region = qt_bitmapToRegion(bm);
+	data->region = tqt_bitmapToRegion(bm);
     }
 }
 

@@ -65,8 +65,8 @@
 #endif // TQFONTDATABASE_DEBUG
 
 // from qfont_x11.cpp
-extern double qt_pointSize(double pixelSize, TQPaintDevice *paintdevice, int screen);
-extern double qt_pixelSize(double pointSize, TQPaintDevice *paintdevice, int screen);
+extern double tqt_pointSize(double pixelSize, TQPaintDevice *paintdevice, int screen);
+extern double tqt_pixelSize(double pointSize, TQPaintDevice *paintdevice, int screen);
 
 
 static inline void capitalize ( char *s )
@@ -442,7 +442,7 @@ static const char scripts_for_xlfd_encoding[37][61] = {
 
 const int numEncodings = sizeof( xlfd_encoding ) / sizeof( XlfdEncoding ) - 1;
 
-int qt_xlfd_encoding_id( const char *encoding )
+int tqt_xlfd_encoding_id( const char *encoding )
 {
     // tqDebug("looking for encoding id for '%s'", encoding );
     int len = strlen( encoding );
@@ -486,14 +486,14 @@ int qt_xlfd_encoding_id( const char *encoding )
     return -1;
 }
 
-int qt_mib_for_xlfd_encoding( const char *encoding )
+int tqt_mib_for_xlfd_encoding( const char *encoding )
 {
-    int id = qt_xlfd_encoding_id( encoding );
+    int id = tqt_xlfd_encoding_id( encoding );
     if ( id != -1 ) return xlfd_encoding[id].mib;
     return 0;
 }
 
-int qt_encoding_id_for_mib( int mib )
+int tqt_encoding_id_for_mib( int mib )
 {
     const XlfdEncoding *enc = xlfd_encoding;
     for ( ; enc->name; ++enc ) {
@@ -596,7 +596,7 @@ static inline bool isFixedPitch( char **tokens )
   Returns true if the the given xlfd is valid.  The fields lbearing
   and rbearing are not given any values.
 */
-bool qt_fillFontDef( const TQCString &xlfd, TQFontDef *fd, int screen )
+bool tqt_fillFontDef( const TQCString &xlfd, TQFontDef *fd, int screen )
 {
     char *tokens[NFontFields];
     TQCString buffer = xlfd.copy();
@@ -632,10 +632,10 @@ bool qt_fillFontDef( const TQCString &xlfd, TQFontDef *fd, int screen )
     if ( r && fd->pixelSize && TQPaintDevice::x11AppDpiY( screen ) &&
 	 r != TQPaintDevice::x11AppDpiY( screen ) ) {
 	// calculate actual pointsize for display DPI
-	fd->pointSize = tqRound(qt_pointSize(fd->pixelSize, 0, screen) * 10.);
+	fd->pointSize = tqRound(tqt_pointSize(fd->pixelSize, 0, screen) * 10.);
     } else if ( fd->pixelSize == 0 && fd->pointSize ) {
 	// calculate pixel size from pointsize/dpi
-	fd->pixelSize = tqRound(qt_pixelSize(fd->pointSize / 10., 0, screen));
+	fd->pixelSize = tqRound(tqt_pixelSize(fd->pointSize / 10., 0, screen));
     }
 
     return true;
@@ -649,7 +649,7 @@ bool qt_fillFontDef( const TQCString &xlfd, TQFontDef *fd, int screen )
   the XFontStruct.  The fields lbearing and rbearing are not given any
   values.
 */
-static bool qt_fillFontDef( XFontStruct *fs, TQFontDef *fd, int screen )
+static bool tqt_fillFontDef( XFontStruct *fs, TQFontDef *fd, int screen )
 {
     unsigned long value;
     if ( fs && !XGetFontProperty( fs, XA_FONT, &value ) )
@@ -659,7 +659,7 @@ static bool qt_fillFontDef( XFontStruct *fs, TQFontDef *fd, int screen )
     TQCString xlfd( n );
     if ( n )
 	XFree( n );
-    return qt_fillFontDef( xlfd.lower(), fd, screen );
+    return tqt_fillFontDef( xlfd.lower(), fd, screen );
 }
 
 
@@ -738,7 +738,7 @@ static void loadXlfds( const char *reqFamily, int encoding_id )
 	// here, since we can pass -1 to this function to do full
 	// database population
 	*(tokens[CharsetEncoding]-1) = '-';
-	int encoding_id = qt_xlfd_encoding_id( tokens[CharsetRegistry] );
+	int encoding_id = tqt_xlfd_encoding_id( tokens[CharsetRegistry] );
 	if ( encoding_id == -1 )
 	    continue;
 
@@ -1306,8 +1306,8 @@ TQFontEngine *loadEngine( TQFont::Script script,
 	    return 0;
 
 	TQFontEngine *fe = new TQFontEngineXLFD( xfs, xlfd.data(), 0 );
-	if ( ! qt_fillFontDef( xfs, &fe->fontDef, TQPaintDevice::x11AppScreen() ) &&
-	     ! qt_fillFontDef( xlfd, &fe->fontDef, TQPaintDevice::x11AppScreen() ) )
+	if ( ! tqt_fillFontDef( xfs, &fe->fontDef, TQPaintDevice::x11AppScreen() ) &&
+	     ! tqt_fillFontDef( xlfd, &fe->fontDef, TQPaintDevice::x11AppScreen() ) )
 	    fe->fontDef = TQFontDef();
 
 	return fe;
@@ -1551,8 +1551,8 @@ static TQFontEngine *loadFontConfigFont(const TQFontPrivate *fp, const TQFontDef
 
 	// these should only get added to the pattern _after_ substitution
 	// append the default fallback font for the specified script
-	extern TQString qt_fallback_font_family( TQFont::Script );
-	TQString fallback = qt_fallback_font_family( script );
+	extern TQString tqt_fallback_font_family( TQFont::Script );
+	TQString fallback = tqt_fallback_font_family( script );
 	if ( ! fallback.isEmpty() && ! family_list.contains( fallback ) ) {
 	    TQCString cs = fallback.utf8();
 	    value.u.s = (const FcChar8 *)cs.data();

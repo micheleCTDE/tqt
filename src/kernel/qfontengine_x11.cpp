@@ -61,8 +61,8 @@
 #include <limits.h>
 
 // defined in qfontdatbase_x11.cpp
-extern int qt_mib_for_xlfd_encoding( const char *encoding );
-extern int qt_xlfd_encoding_id( const char *encoding );
+extern int tqt_mib_for_xlfd_encoding( const char *encoding );
+extern int tqt_xlfd_encoding_id( const char *encoding );
 
 extern void qt_draw_transformed_rect( TQPainter *p, int x, int y, int w, int h, bool fill );
 
@@ -1028,7 +1028,7 @@ void TQFontEngineLatinXLFD::findEngine( const TQChar &ch )
     int which = -1;
     int i;
     for ( i = 0; i < mib_count; ++i ) {
-	const int mib = qt_mib_for_xlfd_encoding( alternate_encodings[i] );
+	const int mib = tqt_mib_for_xlfd_encoding( alternate_encodings[i] );
 	bool skip = false;
 	for ( int e = 0; e < _count; ++e ) {
 	    if ( _engines[e]->cmap() == mib ) {
@@ -1048,7 +1048,7 @@ void TQFontEngineLatinXLFD::findEngine( const TQChar &ch )
     if ( ! codec || which == -1 )
 	return;
 
-    const int enc_id = qt_xlfd_encoding_id( alternate_encodings[which] );
+    const int enc_id = tqt_xlfd_encoding_id( alternate_encodings[which] );
     TQFontDef req = fontDef;
     TQFontEngine *engine = TQFontDatabase::findFont( TQFont::Latin, 0, req, enc_id );
     if ( ! engine ) {
@@ -2379,7 +2379,7 @@ static void dump_string(OTL_Buffer buffer)
 }
 #endif
 
-extern void qt_heuristicPosition(TQShaperItem *item);
+extern void tqt_heuristicPosition(TQShaperItem *item);
 
 bool TQOpenType::shape(TQShaperItem *item, const unsigned int *properties)
 {
@@ -2521,7 +2521,7 @@ bool TQOpenType::positionAndAdd(TQShaperItem *item, int availableGlyphs, bool do
         }
         item->has_positioning = true;
     } else {
-        qt_heuristicPosition(item);
+        tqt_heuristicPosition(item);
     }
 
 #ifdef OT_DEBUG

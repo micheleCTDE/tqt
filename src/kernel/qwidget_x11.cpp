@@ -195,17 +195,17 @@ const uint stdDesktopEventMask =			// X event mask
   The qt_ functions below are implemented in qwidgetcreate_x11.cpp.
 */
 
-Window qt_XCreateWindow( const TQWidget *creator,
+Window tqt_XCreateWindow( const TQWidget *creator,
 			 Display *display, Window parent,
 			 int x, int y, uint w, uint h,
 			 int borderwidth, int depth,
 			 uint windowclass, Visual *visual,
 			 ulong valuemask, XSetWindowAttributes *attributes );
-Window qt_XCreateSimpleWindow( const TQWidget *creator,
+Window tqt_XCreateSimpleWindow( const TQWidget *creator,
 			       Display *display, Window parent,
 			       int x, int y, uint w, uint h, int borderwidth,
 			       ulong border, ulong background );
-void qt_XDestroyWindow( const TQWidget *destroyer,
+void tqt_XDestroyWindow( const TQWidget *destroyer,
 			Display *display, Window window );
 
 TQ_EXPORT void tqt_x11_enforce_cursor( TQWidget * w )
@@ -441,7 +441,7 @@ void TQWidget::create( WId window, bool initializeWindow, bool destroyOldWindow)
 	}
     } else {
 	if ( x11DefaultVisual() && x11DefaultColormap() ) {
-	    id = (WId)qt_XCreateSimpleWindow( this, dpy, parentw,
+	    id = (WId)tqt_XCreateSimpleWindow( this, dpy, parentw,
 					      crect.left(), crect.top(),
 					      crect.width(), crect.height(),
 					      0,
@@ -451,7 +451,7 @@ void TQWidget::create( WId window, bool initializeWindow, bool destroyOldWindow)
 	    wsa.background_pixel = bg_col.pixel(x11Screen());
 	    wsa.border_pixel = black.pixel(x11Screen());
 	    wsa.colormap = (Colormap)x11Colormap();
-	    id = (WId)qt_XCreateWindow( this, dpy, parentw,
+	    id = (WId)tqt_XCreateWindow( this, dpy, parentw,
 					crect.left(), crect.top(),
 					crect.width(), crect.height(),
 					0, x11Depth(), InputOutput,
@@ -767,7 +767,7 @@ void TQWidget::create( WId window, bool initializeWindow, bool destroyOldWindow)
     }
 
     if ( destroyw )
-	qt_XDestroyWindow( this, dpy, destroyw );
+	tqt_XDestroyWindow( this, dpy, destroyw );
 
 #if !defined(TQT_NO_IM_EXTENSIONS)
     ic = 0;
@@ -828,7 +828,7 @@ void TQWidget::destroy( bool destroyWindow, bool destroySubWindows )
 		tqt_dnd_enable( this, false );
 	} else {
 	    if ( destroyWindow )
-		qt_XDestroyWindow( this, x11Display(), winid );
+		tqt_XDestroyWindow( this, x11Display(), winid );
 	}
 #ifndef TQT_NO_XSYNC
         destroySyncCounter();
@@ -976,7 +976,7 @@ void TQWidget::reparentSys( TQWidget *parent, WFlags f, const TQPoint &p, bool s
     if ( showIt )
 	show();
     if ( old_winid )
-	qt_XDestroyWindow( this, dpy, old_winid );
+	tqt_XDestroyWindow( this, dpy, old_winid );
     if ( setcurs )
 	setCursor(oldcurs);
 
@@ -2385,13 +2385,13 @@ void TQWidget::setBaseSize( int basew, int baseh )
 
 void TQWidget::erase( int x, int y, int w, int h )
 {
-    extern void qt_erase_rect( TQWidget*, const TQRect& ); // in qpainer_x11.cpp
+    extern void tqt_erase_rect( TQWidget*, const TQRect& ); // in qpainer_x11.cpp
     if ( w < 0 )
 	w = crect.width()  - x;
     if ( h < 0 )
 	h = crect.height() - y;
     if ( w != 0 && h != 0 )
-	qt_erase_rect( this, TQRect(x, y, w, h ) );
+	tqt_erase_rect( this, TQRect(x, y, w, h ) );
 }
 
 /*!
@@ -2405,8 +2405,8 @@ void TQWidget::erase( int x, int y, int w, int h )
 
 void TQWidget::erase( const TQRegion& reg )
 {
-    extern void qt_erase_region( TQWidget*, const TQRegion& ); // in qpainer_x11.cpp
-    qt_erase_region( this, reg );
+    extern void tqt_erase_region( TQWidget*, const TQRegion& ); // in qpainer_x11.cpp
+    tqt_erase_region( this, reg );
 }
 
 /*!

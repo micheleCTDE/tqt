@@ -519,7 +519,7 @@ inline bool TQWidgetMapper::remove( WId id )
   TQWidget utility functions
  *****************************************************************************/
 
-static TQFont qt_naturalWidgetFont( TQWidget* w ) {
+static TQFont tqt_naturalWidgetFont( TQWidget* w ) {
     TQFont naturalfont = TQApplication::font( w );
     if ( ! w->isTopLevel() ) {
 	if ( ! naturalfont.isCopyOf( TQApplication::font() ) )
@@ -531,7 +531,7 @@ static TQFont qt_naturalWidgetFont( TQWidget* w ) {
 }
 
 #ifndef TQT_NO_PALETTE
-static TQPalette qt_naturalWidgetPalette( TQWidget* w ) {
+static TQPalette tqt_naturalWidgetPalette( TQWidget* w ) {
     TQPalette naturalpalette = TQApplication::palette( w );
     if ( !w->isTopLevel() && naturalpalette.isCopyOf( TQApplication::palette() ) )
 	naturalpalette = w->parentWidget()->palette();
@@ -539,7 +539,7 @@ static TQPalette qt_naturalWidgetPalette( TQWidget* w ) {
 }
 #endif
 
-TQSize qt_naturalWidgetSize( TQWidget *w ) {
+TQSize tqt_naturalWidgetSize( TQWidget *w ) {
     TQSize s = w->sizeHint();
     TQSizePolicy::ExpandData exp;
 #ifndef TQT_NO_LAYOUT
@@ -2944,7 +2944,7 @@ void TQWidget::setPalette( const TQPalette &palette )
 void TQWidget::unsetPalette()
 {
     // reset the palette
-    setPalette( qt_naturalWidgetPalette( this ) );
+    setPalette( tqt_naturalWidgetPalette( this ) );
     own_palette = false;
 }
 
@@ -3002,7 +3002,7 @@ void TQWidget::setFont( const TQFont &font )
     if ( fnt == font && fnt.d->mask == font.d->mask )
 	return;
     TQFont old = fnt;
-    fnt = font.resolve( qt_naturalWidgetFont( this ) );
+    fnt = font.resolve( tqt_naturalWidgetFont( this ) );
 #if defined(TQ_WS_X11)
     // make sure the font set on this widget is associated with the correct screen
     fnt.x11SetScreen( x11Screen() );
@@ -3025,7 +3025,7 @@ void TQWidget::setFont( const TQFont &font )
 void TQWidget::unsetFont()
 {
     // reset the font
-    setFont( qt_naturalWidgetFont( this ) );
+    setFont( tqt_naturalWidgetFont( this ) );
     own_font = false;
 }
 
@@ -3801,7 +3801,7 @@ TQSize TQWidget::frameSize() const
     Recursive function that updates \a widget and all its children,
     if they have some parent background origin.
 */
-static void qt_update_bg_recursive( TQWidget *widget )
+static void tqt_update_bg_recursive( TQWidget *widget )
 {
     if ( !widget || widget->isHidden() || widget->backgroundOrigin() == TQWidget::WidgetOrigin || !widget->backgroundPixmap() )
 	return;
@@ -3814,7 +3814,7 @@ static void qt_update_bg_recursive( TQWidget *widget )
 	while ( (widget = (TQWidget*)it.current()) ) {
 	    ++it;
 	    if ( widget->isWidgetType() && !widget->isHidden() && !widget->isTopLevel() && !widget->testWFlags(TQt::WSubWindow) )
-		    qt_update_bg_recursive( widget );
+		    tqt_update_bg_recursive( widget );
 	}
     }
     TQApplication::postEvent( widget, new TQPaintEvent( widget->clipRegion(), !widget->testWFlags(TQt::WRepaintNoErase) ) );
@@ -3833,7 +3833,7 @@ void TQWidget::move( int x, int y )
 			 y + geometry().y() - TQWidget::y(),
 			 width(), height(), true );
     if ( isVisible() && oldp != pos() )
-	qt_update_bg_recursive( this );
+	tqt_update_bg_recursive( this );
 }
 
 /*!
@@ -3858,7 +3858,7 @@ void TQWidget::setGeometry( int x, int y, int w, int h )
     internalSetGeometry( x, y, w, h, true );
     setWState( WState_Resized );
     if ( isVisible() && oldp != pos() )
-	qt_update_bg_recursive( this );
+	tqt_update_bg_recursive( this );
 }
 
 /*!
@@ -4005,7 +4005,7 @@ void TQWidget::show()
 	// do this before sending the posted resize events. Otherwise
 	// the layout would catch the resize event and may expand the
 	// minimum size.
-	TQSize s = qt_naturalWidgetSize( this );
+	TQSize s = tqt_naturalWidgetSize( this );
 	if ( !s.isEmpty() )
 	    resize( s );
     }
@@ -4913,7 +4913,7 @@ bool TQWidget::event( TQEvent *e )
 	    // fall through
 	case TQEvent::ApplicationFontChange:
 	    if ( own_font )
-		setFont( fnt.resolve( qt_naturalWidgetFont( this ) ) );
+		setFont( fnt.resolve( tqt_naturalWidgetFont( this ) ) );
 	    else
 		unsetFont();
 	    break;
@@ -6029,7 +6029,7 @@ void TQWidget::reparent( TQWidget *parent, WFlags f, const TQPoint &p,
     if (!own_font)
 	unsetFont();
     else
-	setFont( fnt.resolve( qt_naturalWidgetFont( this ) ) );
+	setFont( fnt.resolve( tqt_naturalWidgetFont( this ) ) );
 #ifndef TQT_NO_PALETTE
     if (!own_palette)
 	unsetPalette();

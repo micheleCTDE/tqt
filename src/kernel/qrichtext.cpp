@@ -6845,7 +6845,7 @@ bool TQTextDocument::hasPrefix( const TQChar* doc, int length, int pos, const TQ
 }
 
 #ifndef TQT_NO_TEXTCUSTOMITEM
-static bool qt_is_cell_in_use( TQPtrList<TQTextTableCell>& cells, int row, int col )
+static bool tqt_is_cell_in_use( TQPtrList<TQTextTableCell>& cells, int row, int col )
 {
     for ( TQTextTableCell* c = cells.first(); c; c = cells.next() ) {
 	if ( row >= c->row() && row < c->row() + c->rowspan()
@@ -6890,7 +6890,7 @@ TQTextCustomItem* TQTextDocument::parseTable( const TQMap<TQString, TQString> &a
 		}
 		else if ( tagname == "td" || tagname == "th" ) {
 		    col++;
-		    while ( qt_is_cell_in_use( multicells, row, col ) ) {
+		    while ( tqt_is_cell_in_use( multicells, row, col ) ) {
 			col++;
 		    }
 

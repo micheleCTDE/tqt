@@ -41,7 +41,7 @@
 #include "qplatformdefs.h"
 
 // POSIX Large File Support redefines open -> open64
-static inline int qt_open(const char *pathname, int flags, mode_t mode)
+static inline int tqt_open(const char *pathname, int flags, mode_t mode)
 { return ::open(pathname, flags, mode); }
 #if defined(open)
 # undef open
@@ -317,7 +317,7 @@ bool TQPrinter::cmd( int c, TQPainter *paint, TQPDevCmdParam *p )
 	if ( state == PST_IDLE ) {
 	    if ( output_file ) {
 		int fd = 0;
-		fd = qt_open( output_filename.local8Bit(),
+		fd = tqt_open( output_filename.local8Bit(),
 		             O_CREAT | O_NOCTTY | O_TRUNC | O_WRONLY,
 		             0666 );
 		if ( fd >= 0 ) {

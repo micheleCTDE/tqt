@@ -265,7 +265,7 @@ TQAuServerNull::TQAuServerNull(TQObject* parent) :
 }
 
 
-TQAuServer* qt_new_audio_server()
+TQAuServer* tqt_new_audio_server()
 {
 #ifdef QT_NAS_SUPPORT
     TQAuServer* s=new TQAuServerNAS(tqApp);

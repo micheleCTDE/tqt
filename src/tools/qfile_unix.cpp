@@ -41,7 +41,7 @@
 #include "qplatformdefs.h"
 
 // POSIX Large File Support redefines open -> open64
-static inline int qt_open(const char *pathname, int flags, mode_t mode)
+static inline int tqt_open(const char *pathname, int flags, mode_t mode)
 { return ::open(pathname, flags, mode); }
 #if defined(open)
 # undef open
@@ -216,7 +216,7 @@ bool TQFile::open( int m )
 	if ( isAsynchronous() )
 	    oflags |= OPEN_ASYNC;
 #endif
-	fd = qt_open( TQFile::encodeName(fn), oflags, 0666 );
+	fd = tqt_open( TQFile::encodeName(fn), oflags, 0666 );
 
 	if ( fd != -1 ) {			// open successful
 	    ::fstat( fd, &st );			// get the stat for later usage

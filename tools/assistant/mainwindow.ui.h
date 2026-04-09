@@ -47,7 +47,7 @@
 TQPtrList<MainWindow> *MainWindow::windows = 0;
 
 #if defined(TQ_WS_WIN)
-extern TQ_EXPORT int qt_ntfs_permission_lookup;
+extern TQ_EXPORT int tqt_ntfs_permission_lookup;
 #endif
 
 void MainWindow::init()
@@ -55,7 +55,7 @@ void MainWindow::init()
 #if defined(TQ_WS_WIN)
     // Workaround for TQMimeSourceFactory failing in TQFileInfo::isReadable() for
     // certain user configs. See task: 34372
-    qt_ntfs_permission_lookup = 0;
+    tqt_ntfs_permission_lookup = 0;
 #endif
     setupCompleted = false;
 

@@ -846,11 +846,11 @@ TQtMsgHandler qInstallMsgHandler( TQtMsgHandler h )
     Deliberately not exported as part of the TQt API, but used in both
     qsimplerichtext.cpp and qgfxraster_qws.cpp
 */
-unsigned int qt_int_sqrt( unsigned int n )
+unsigned int tqt_int_sqrt( unsigned int n )
 {
     // n must be in the range 0...UINT_MAX/2-1
     if ( n >= ( UINT_MAX>>2 ) ) {
-	unsigned int r = 2 * qt_int_sqrt( n / 4 );
+	unsigned int r = 2 * tqt_int_sqrt( n / 4 );
 	unsigned int r2 = r + 1;
 	return ( n >= r2 * r2 ) ? r2 : r;
     }

@@ -421,7 +421,7 @@ static inline bool isSpace( char x )
     return isspace( (uchar) x );
 }
 
-static TQCString qt_rmWS( const char *s )
+static TQCString tqt_rmWS( const char *s )
 {
     TQCString result( tqstrlen(s)+1 );
     char *d = result.data();
@@ -520,9 +520,9 @@ TQThread* TQObject::contextThreadObject() const
   Preliminary signal spy
  */
 TQ_EXPORT TQObject* tqt_preliminary_signal_spy = 0;
-static TQObject* qt_spy_signal_sender = 0;
+static TQObject* tqt_spy_signal_sender = 0;
 
-static void qt_spy_signal( TQObject* sender, int signal, TQUObject* o )
+static void tqt_spy_signal( TQObject* sender, int signal, TQUObject* o )
 {
     TQMetaObject* mo = sender->metaObject();
     while ( mo && signal - mo->signalOffset() < 0 )
@@ -539,16 +539,16 @@ static void qt_spy_signal( TQObject* sender, int signal, TQUObject* o )
 	int slot = tqt_preliminary_signal_spy->metaObject()->findSlot( s, true );
 	if ( slot >= 0 ) {
 #ifdef TQT_THREAD_SUPPORT
-	    // protect access to qt_spy_signal_sender
-	    void * const address = &qt_spy_signal_sender;
+	    // protect access to tqt_spy_signal_sender
+	    void * const address = &tqt_spy_signal_sender;
 	    TQMutexLocker locker( tqt_global_mutexpool ?
 				 tqt_global_mutexpool->get( address ) : 0 );
 #endif // TQT_THREAD_SUPPORT
 
-	    TQObject* old_sender = qt_spy_signal_sender;
-	    qt_spy_signal_sender = sender;
+	    TQObject* old_sender = tqt_spy_signal_sender;
+	    tqt_spy_signal_sender = sender;
 	    tqt_preliminary_signal_spy->tqt_invoke( slot, o );
-	    qt_spy_signal_sender = old_sender;
+	    tqt_spy_signal_sender = old_sender;
 	    break;
 	}
 	mo = mo->superClass();
@@ -1598,7 +1598,7 @@ TQConnectionList *TQObject::receivers( const char* signal ) const
 {
     if ( connections && signal ) {
 	if ( *signal == '2' ) {			// tag == 2, i.e. signal
-	    TQCString s = qt_rmWS( signal+1 );
+	    TQCString s = tqt_rmWS( signal+1 );
 	    return receivers( metaObject()->findSignal( (const char*)s, true ) );
 	} else {
 	    return receivers( metaObject()->findSignal(signal, true ) );
@@ -1936,12 +1936,12 @@ const TQObject *TQObject::sender()
 #ifndef TQT_NO_PRELIMINARY_SIGNAL_SPY
     if ( this == tqt_preliminary_signal_spy ) {
 #  ifdef TQT_THREAD_SUPPORT
-	// protect access to qt_spy_signal_sender
-	void * const address = &qt_spy_signal_sender;
+	// protect access to tqt_spy_signal_sender
+	void * const address = &tqt_spy_signal_sender;
 	TQMutexLocker locker( tqt_global_mutexpool ?
 			     tqt_global_mutexpool->get( address ) : 0 );
 #  endif // TQT_THREAD_SUPPORT
-	return qt_spy_signal_sender;
+	return tqt_spy_signal_sender;
     }
 #endif
     if ( senderObjects &&
@@ -2042,7 +2042,7 @@ TQCString TQObject::normalizeSignalSlot( const char *signalSlot )
 {
     if ( !signalSlot )
 	return TQCString();
-    return  qt_rmWS( signalSlot );
+    return  tqt_rmWS( signalSlot );
 }
 
 
@@ -2149,7 +2149,7 @@ bool TQObject::connect( const TQObject *sender,	const char *signal,
 
     int signal_index = smeta->findSignal( signal, true );
     if ( signal_index < 0 ) {			// normalize and retry
-	nw_signal = qt_rmWS( signal-1 );	// remove whitespace
+	nw_signal = tqt_rmWS( signal-1 );	// remove whitespace
 	signal = nw_signal.data()+1;		// skip member type code
 	signal_index = smeta->findSignal( signal, true );
     }
@@ -2183,7 +2183,7 @@ bool TQObject::connect( const TQObject *sender,	const char *signal,
 	case TQ_SLOT_CODE:
 	    member_index = rmeta->findSlot( member, true );
 	    if ( member_index < 0 ) {		// normalize and retry
-		nw_member = qt_rmWS(member);	// remove whitespace
+		nw_member = tqt_rmWS(member);	// remove whitespace
 		member = nw_member;
 		member_index = rmeta->findSlot( member, true );
 	    }
@@ -2191,7 +2191,7 @@ bool TQObject::connect( const TQObject *sender,	const char *signal,
 	case TQ_SIGNAL_CODE:
 	    member_index = rmeta->findSignal( member, true );
 	    if ( member_index < 0 ) {		// normalize and retry
-		nw_member = qt_rmWS(member);	// remove whitespace
+		nw_member = tqt_rmWS(member);	// remove whitespace
 		member = nw_member;
 		member_index = rmeta->findSignal( member, true );
 	    }
@@ -2280,7 +2280,7 @@ void TQObject::connectInternal( const TQObject *sender, int signal_index, const 
 	    break;
     }
 
-    TQConnection *c = new TQConnection( r, member_index, rm ? rm->name : "qt_invoke", membcode );
+    TQConnection *c = new TQConnection( r, member_index, rm ? rm->name : "tqt_invoke", membcode );
     TQ_CHECK_PTR( c );
     clist->append( c );
     if ( !r->senderObjects ) {			// create list of senders
@@ -2411,7 +2411,7 @@ bool TQObject::disconnect( const TQObject *sender,   const char *signal,
 	case TQ_SLOT_CODE:
 	    member_index = rmeta->findSlot( member, true );
 	    if ( member_index < 0 ) {		// normalize and retry
-		nw_member = qt_rmWS(member);	// remove whitespace
+		nw_member = tqt_rmWS(member);	// remove whitespace
 		member = nw_member;
 		member_index = rmeta->findSlot( member, true );
 	    }
@@ -2419,7 +2419,7 @@ bool TQObject::disconnect( const TQObject *sender,   const char *signal,
 	case TQ_SIGNAL_CODE:
 	    member_index = rmeta->findSignal( member, true );
 	    if ( member_index < 0 ) {		// normalize and retry
-		nw_member = qt_rmWS(member);	// remove whitespace
+		nw_member = tqt_rmWS(member);	// remove whitespace
 		member = nw_member;
 		member_index = rmeta->findSignal( member, true );
 	    }
@@ -2453,7 +2453,7 @@ bool TQObject::disconnect( const TQObject *sender,   const char *signal,
 	    return false;
 	int signal_index = smeta->findSignal( signal, true );
 	if ( signal_index < 0 ) {		// normalize and retry
-	    nw_signal = qt_rmWS( signal-1 );	// remove whitespace
+	    nw_signal = tqt_rmWS( signal-1 );	// remove whitespace
 	    signal = nw_signal.data()+1;	// skip member type code
 	    signal_index = smeta->findSignal( signal, true );
 	}
@@ -2761,7 +2761,7 @@ void TQObject::activate_signal( int signal )
 	     ( !connections || !connections->at( signal ) ) ) {
 	    TQUObject o[1];
 	    o[0].isLastObject = true;
-	    qt_spy_signal( this, signal, o );
+	    tqt_spy_signal( this, signal, o );
 	    return;
 	}
     }
@@ -2789,7 +2789,7 @@ void TQObject::activate_signal( TQConnectionList *clist, TQUObject *o )
 
 #ifndef TQT_NO_PRELIMINARY_SIGNAL_SPY
     if ( tqt_preliminary_signal_spy ) {
-	qt_spy_signal( this, connections->findRef( clist), o );
+	tqt_spy_signal( this, connections->findRef( clist), o );
     }
 #endif
 
@@ -2980,7 +2980,7 @@ void TQObject::FNAME( int signal, TYPE param )					\
 	    TQUObject o[2];							\
 	    o[1].isLastObject = true;						\
 	    static_QUType_##TYPE.set( o+1, param );				\
-	    qt_spy_signal( this, signal, o );					\
+	    tqt_spy_signal( this, signal, o );					\
 	    return;								\
 	}									\
     }										\

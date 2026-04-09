@@ -106,7 +106,7 @@ void tqt_init_source(j_decompress_ptr)
 }
 
 static
-boolean qt_fill_input_buffer(j_decompress_ptr cinfo)
+boolean tqt_fill_input_buffer(j_decompress_ptr cinfo)
 {
     int num_read;
     my_jpeg_source_mgr* src = (my_jpeg_source_mgr*)cinfo->src;
@@ -129,7 +129,7 @@ boolean qt_fill_input_buffer(j_decompress_ptr cinfo)
 }
 
 static
-void qt_skip_input_data(j_decompress_ptr cinfo, long num_bytes)
+void tqt_skip_input_data(j_decompress_ptr cinfo, long num_bytes)
 {
     my_jpeg_source_mgr* src = (my_jpeg_source_mgr*)cinfo->src;
 
@@ -142,8 +142,8 @@ void qt_skip_input_data(j_decompress_ptr cinfo, long num_bytes)
     if (num_bytes > 0) {
 	while (num_bytes > (long) src->bytes_in_buffer) {
 	    num_bytes -= (long) src->bytes_in_buffer;
-	    (void) qt_fill_input_buffer(cinfo);
-	    /* note we assume that qt_fill_input_buffer will never return false,
+	    (void) tqt_fill_input_buffer(cinfo);
+	    /* note we assume that tqt_fill_input_buffer will never return false,
 	    * so suspension need not be handled.
 	    */
 	}
@@ -153,7 +153,7 @@ void qt_skip_input_data(j_decompress_ptr cinfo, long num_bytes)
 }
 
 static
-void qt_term_source(j_decompress_ptr)
+void tqt_term_source(j_decompress_ptr)
 {
 }
 
@@ -165,10 +165,10 @@ void qt_term_source(j_decompress_ptr)
 inline my_jpeg_source_mgr::my_jpeg_source_mgr(TQImageIO* iioptr)
 {
     jpeg_source_mgr::init_source = tqt_init_source;
-    jpeg_source_mgr::fill_input_buffer = qt_fill_input_buffer;
-    jpeg_source_mgr::skip_input_data = qt_skip_input_data;
+    jpeg_source_mgr::fill_input_buffer = tqt_fill_input_buffer;
+    jpeg_source_mgr::skip_input_data = tqt_skip_input_data;
     jpeg_source_mgr::resync_to_restart = jpeg_resync_to_restart;
-    jpeg_source_mgr::term_source = qt_term_source;
+    jpeg_source_mgr::term_source = tqt_term_source;
     iio = iioptr;
     bytes_in_buffer = 0;
     next_input_byte = buffer;
@@ -377,7 +377,7 @@ void tqt_init_destination(j_compress_ptr)
 }
 
 static
-void qt_exit_on_error(j_compress_ptr cinfo, TQIODevice* dev)
+void tqt_exit_on_error(j_compress_ptr cinfo, TQIODevice* dev)
 {
     if (dev->status() == IO_Ok) {
 	return;
@@ -388,13 +388,13 @@ void qt_exit_on_error(j_compress_ptr cinfo, TQIODevice* dev)
 }
 
 static
-boolean qt_empty_output_buffer(j_compress_ptr cinfo)
+boolean tqt_empty_output_buffer(j_compress_ptr cinfo)
 {
     my_jpeg_destination_mgr* dest = (my_jpeg_destination_mgr*)cinfo->dest;
     TQIODevice* dev = dest->iio->ioDevice();
 
     if ( dev->writeBlock( (char*)dest->buffer, max_buf ) != max_buf )
-	qt_exit_on_error(cinfo, dev);
+	tqt_exit_on_error(cinfo, dev);
 
     dest->next_output_byte = dest->buffer;
     dest->free_in_buffer = max_buf;
@@ -407,18 +407,18 @@ boolean qt_empty_output_buffer(j_compress_ptr cinfo)
 }
 
 static
-void qt_term_destination(j_compress_ptr cinfo)
+void tqt_term_destination(j_compress_ptr cinfo)
 {
     my_jpeg_destination_mgr* dest = (my_jpeg_destination_mgr*)cinfo->dest;
     TQIODevice* dev = dest->iio->ioDevice();
     TQ_LONG n = max_buf - dest->free_in_buffer;
 
     if ( dev->writeBlock( (char*)dest->buffer, n ) != n )
-	qt_exit_on_error(cinfo, dev);
+	tqt_exit_on_error(cinfo, dev);
 
     dev->flush();
 
-    qt_exit_on_error(cinfo, dev);
+    tqt_exit_on_error(cinfo, dev);
 }
 
 #if defined(Q_C_CALLBACKS)
@@ -430,8 +430,8 @@ inline
 my_jpeg_destination_mgr::my_jpeg_destination_mgr(TQImageIO* iioptr)
 {
     jpeg_destination_mgr::init_destination = tqt_init_destination;
-    jpeg_destination_mgr::empty_output_buffer = qt_empty_output_buffer;
-    jpeg_destination_mgr::term_destination = qt_term_destination;
+    jpeg_destination_mgr::empty_output_buffer = tqt_empty_output_buffer;
+    jpeg_destination_mgr::term_destination = tqt_term_destination;
     iio = iioptr;
     next_output_byte = buffer;
     free_in_buffer = max_buf;

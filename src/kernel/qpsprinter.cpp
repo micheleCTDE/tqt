@@ -103,12 +103,12 @@
 extern bool tqt_has_xft;
 #endif
 
-static bool qt_gen_epsf = false;
+static bool tqt_gen_epsf = false;
 static bool embedFonts = true;
 
 TQ_EXPORT void tqt_generate_epsf( bool b )
 {
-    qt_gen_epsf = b;
+    tqt_gen_epsf = b;
 }
 
 static const char *const ps_header =
@@ -5914,7 +5914,7 @@ void TQPSPrinterPrivate::emitHeader( bool finished )
     int height = m.height();
     bool fullPage = printer->fullPage();
     if ( finished && pageCount == 1 && printer->numCopies() == 1 &&
-         ( ( printer->fullPage() && qt_gen_epsf ) ||
+         ( ( printer->fullPage() && tqt_gen_epsf ) ||
 	   ( printer->outputToFile() && printer->outputFileName().endsWith( ".eps" ) ) )
 	) {
         if ( !boundingBox.isValid() )
