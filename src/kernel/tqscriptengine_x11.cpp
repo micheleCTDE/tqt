@@ -3689,7 +3689,7 @@ const q_scriptEngine scriptEngines[] = {
 	// Thai,
     { basic_shape, thai_attributes },
 	// Lao,
-    { basic_shape, thai_attributes },
+    { basic_shape, 0 },
 	// Tibetan,
     { tibetan_shape, tibetan_attributes },
 	// Myanmar,
