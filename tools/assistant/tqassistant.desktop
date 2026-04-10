@@ -88,6 +88,6 @@ Comment[fr]=Centre d'aide de TQt3
 
 Type=Application
 Exec=tqassistant
-Icon=tqassistant.png
+Icon=tqassistant
 Terminal=false
 Categories=Qt;Development;Documentation;
