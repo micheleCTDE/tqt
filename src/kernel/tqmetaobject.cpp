@@ -279,8 +279,8 @@ TQMetaObject::~TQMetaObject()
     delete signalDict;
     delete d;
 #ifdef TQT_THREAD_SUPPORT
-    TQMutexLocker( tqt_global_mutexpool ?
-		   tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
+    TQMutexLocker locker( tqt_global_mutexpool ?
+                          tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
 #endif // TQT_THREAD_SUPPORT
     if ( tqt_metaobjects ) {
 	tqt_metaobjects->remove( classname );
@@ -796,8 +796,8 @@ TQMetaObject *TQMetaObject::metaObject( const char *class_name )
     if ( !tqt_metaobjects )
 	return 0;
 #ifdef TQT_THREAD_SUPPORT
-    TQMutexLocker( tqt_global_mutexpool ?
-		   tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
+    TQMutexLocker locker( tqt_global_mutexpool ?
+                          tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
 #endif // TQT_THREAD_SUPPORT
     TQtStaticMetaObjectFunction func = (TQtStaticMetaObjectFunction)tqt_metaobjects->find( class_name );
     if ( func )
@@ -811,8 +811,8 @@ bool TQMetaObject::hasMetaObject( const char *class_name )
     if ( !tqt_metaobjects )
 	return false;
 #ifdef TQT_THREAD_SUPPORT
-    TQMutexLocker( tqt_global_mutexpool ?
-		   tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
+    TQMutexLocker locker( tqt_global_mutexpool ?
+                          tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
 #endif // TQT_THREAD_SUPPORT
     return !!tqt_metaobjects->find( class_name );
 }
@@ -1201,8 +1201,8 @@ TQMetaObjectCleanUp::TQMetaObjectCleanUp( const char *mo_name, TQtStaticMetaObje
     : metaObject( 0 )
 {
 #ifdef TQT_THREAD_SUPPORT
-    TQMutexLocker( tqt_global_mutexpool ?
-		   tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
+    TQMutexLocker locker( tqt_global_mutexpool ?
+                          tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
 #endif // TQT_THREAD_SUPPORT
     if ( !tqt_metaobjects )
 	tqt_metaobjects = new TQAsciiDict<void>( 257 );
@@ -1223,8 +1223,8 @@ TQMetaObjectCleanUp::TQMetaObjectCleanUp()
 TQMetaObjectCleanUp::~TQMetaObjectCleanUp()
 {
 #ifdef TQT_THREAD_SUPPORT
-    TQMutexLocker( tqt_global_mutexpool ?
-		  tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
+    TQMutexLocker locker( tqt_global_mutexpool ?
+                          tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
 #endif // TQT_THREAD_SUPPORT
     if ( !--tqt_metaobjects_count ) {
 	delete tqt_metaobjects;
