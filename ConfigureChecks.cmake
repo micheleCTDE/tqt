@@ -8,7 +8,7 @@
 
 # required stuff
 
-tde_setup_architecture_flags()
+tde_setup_compiler_flags()
 
 
 ##### check for gcc visibility support
