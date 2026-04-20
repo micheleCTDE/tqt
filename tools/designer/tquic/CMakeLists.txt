@@ -24,7 +24,7 @@ tde_add_executable( ${target}
     ../shared/parser.cpp
 
   LINK
-    tqt-mt-shared
+    tqt-mt-lib
 
   DESTINATION
     ${BIN_INSTALL_DIR}

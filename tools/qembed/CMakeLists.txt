@@ -6,6 +6,6 @@ include_directories(
 
 tde_add_executable( tqembed
   SOURCES qembed.cpp
-  LINK tqt-mt-shared
+  LINK tqt-mt-lib
   DESTINATION ${BIN_INSTALL_DIR}
 )

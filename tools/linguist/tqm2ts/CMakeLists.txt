@@ -21,7 +21,7 @@ tde_add_executable( ${target}
     ../shared/metatranslator.cpp
 
   LINK
-    tqt-mt-shared
+    tqt-mt-lib
 
   DESTINATION ${BIN_INSTALL_DIR}
 )

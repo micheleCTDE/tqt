@@ -13,7 +13,7 @@ tde_add_executable( t7
         main.cpp
         lcdrange.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( t7 )

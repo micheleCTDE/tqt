@@ -17,7 +17,7 @@ set( ${target}_SOURCES
 
 tde_add_executable( ${target}
   SOURCES ${${target}_SOURCES}
-  LINK tqt-mt-shared
+  LINK tqt-mt-lib
   DESTINATION ${BIN_INSTALL_DIR}
   DEPENDENCIES tquic
 )

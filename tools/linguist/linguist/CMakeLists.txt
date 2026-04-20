@@ -41,7 +41,7 @@ list( SORT ${target}_IMAGES )
 
 tde_add_executable( ${target}
   SOURCES ${${target}_SOURCES}
-  LINK tqt-mt-shared tqassistantclient-shared
+  LINK tqt-mt-lib tqassistantclient-lib
   DESTINATION ${BIN_INSTALL_DIR}
   DEPENDENCIES tquic
 )

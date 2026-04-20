@@ -12,7 +12,7 @@ tde_add_executable( t1
   SOURCES
         main.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( t1 )

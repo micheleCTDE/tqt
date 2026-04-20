@@ -21,7 +21,7 @@ tde_add_executable( ${target}
     mainwindow.cpp
 
   LINK
-    tqt-mt-shared
+    tqt-mt-lib
 )
 
 tqt_automoc( ${target} )

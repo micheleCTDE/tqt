@@ -8,6 +8,6 @@ set( target msg2tqm )
 
 tde_add_executable( ${target}
   SOURCES ${target}.cpp
-  LINK tqt-mt-shared
+  LINK tqt-mt-lib
   DESTINATION ${BIN_INSTALL_DIR}
 )

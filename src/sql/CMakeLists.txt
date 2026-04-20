@@ -68,12 +68,12 @@ unset( _sql_driver_flags )
 foreach(_driver PSQL MYSQL ODBC IBASE SQLITE SQLITE3)
     if( BUILD_SQL_PLUGIN_${_driver} )
         string( TOLOWER "q${_driver}" _plugin_lib )
-        tde_add_library( ${_plugin_lib} SHARED
+        tde_add_library( ${_plugin_lib} MODULE
           SOURCES ${_${_driver}_src}
-          LINK tqt-mt-shared ${_${_driver}_libraries}
+          LINK tqt-mt-lib ${_${_driver}_libraries}
           DESTINATION "${QT_INSTALL_PLUGINS}/sqldrivers"
         )
-        tqt_automoc( ${_plugin_lib}-shared )
+        tqt_automoc( ${_plugin_lib}-module )
     elseif( WITH_SQL_DRIVER_${_driver})
         list( APPEND _SRC_ ${_${_driver}_src} )
         list( APPEND _sql_driver_flags ${_${_driver}_flag} )

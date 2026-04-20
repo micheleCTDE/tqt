@@ -13,7 +13,7 @@ tde_add_executable( toggleaction
   SOURCES
         toggleaction.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( toggleaction )

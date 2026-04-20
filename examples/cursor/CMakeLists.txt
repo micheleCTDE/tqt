@@ -13,7 +13,7 @@ tde_add_executable( cursor
   SOURCES
         cursor.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( cursor )

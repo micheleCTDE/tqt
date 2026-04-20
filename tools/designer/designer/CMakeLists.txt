@@ -127,16 +127,16 @@ file(
 )
 list( SORT ${target}_IMAGES )
 
-tde_add_library( ${target} SHARED
+tde_add_library( ${target}
   SOURCES ${${target}_SOURCES}
-  LINK tqt-mt-shared tqassistantclient-shared tqui-shared
+  LINK tqt-mt-lib tqassistantclient-lib tqui-lib
   VERSION 1.0.0
   DESTINATION ${LIB_INSTALL_DIR}
   DEPENDENCIES tquic
 )
 
 set_property(
-  TARGET ${target}-shared
+  TARGET ${target}-lib
   APPEND PROPERTY COMPILE_DEFINITIONS
     DESIGNER
     QT_INTERNAL_XML
@@ -144,8 +144,8 @@ set_property(
     QT_INTERNAL_TABLE
 )
 
-tqt_automoc( ${target}-shared )
-tqt_uic_embed( ${target}-shared PROJECT ${target} FILES ${${target}_IMAGES} )
+tqt_automoc( ${target}-lib )
+tqt_uic_embed( ${target}-lib PROJECT ${target} FILES ${${target}_IMAGES} )
 
 
 ##### other data

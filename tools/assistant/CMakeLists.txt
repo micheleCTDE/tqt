@@ -46,8 +46,8 @@ tde_add_executable( ${target}
     tabbedbrowser.ui
 
   LINK
-    tqt-mt-shared
-    tqassistantclient-shared
+    tqt-mt-lib
+    tqassistantclient-lib
 
   DESTINATION
     ${BIN_INSTALL_DIR}

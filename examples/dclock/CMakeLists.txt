@@ -14,7 +14,7 @@ tde_add_executable( dclock
         dclock.cpp
         main.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( dclock )

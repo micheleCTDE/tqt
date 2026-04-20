@@ -58,8 +58,7 @@ tde_conditional_add_subdirectory( WITH_MODULE_SQL         sql         )
 
 configure_file( ${TDE_CMAKE_TEMPLATES}/tde_dummy_cpp.cmake dummy.cpp COPYONLY )
 
-tde_add_library( tqt-mt SHARED
-
+tde_add_library( tqt-mt
   SOURCES
         dummy.cpp
   EMBED

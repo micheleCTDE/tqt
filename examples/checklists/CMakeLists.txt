@@ -14,7 +14,7 @@ tde_add_executable( checklists
         main.cpp
         checklists.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( checklists )

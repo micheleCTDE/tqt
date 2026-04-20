@@ -165,12 +165,12 @@ foreach( _imgfmt PNG JPEG MNG )
         string( TOLOWER "plugins/src/imageformats/${_imgfmt}/main.cpp" _plugin_main_src )
         set( _plugin_main_src ${CMAKE_SOURCE_DIR}/${_plugin_main_src} )
         string( TOLOWER "tq${_imgfmt}" _plugin_lib )
-        tde_add_library( ${_plugin_lib} SHARED
+        tde_add_library( ${_plugin_lib} MODULE
           SOURCES ${_plugin_main_src}
-          LINK tqt-mt-shared ${_${_imgfmt}_libraries}
+          LINK tqt-mt-lib ${_${_imgfmt}_libraries}
           DESTINATION "${QT_INSTALL_PLUGINS}/imageformats"
         )
-        tqt_automoc( ${_plugin_lib}-shared )
+        tqt_automoc( ${_plugin_lib}-module )
      elseif( WITH_IMGFMT_${_imgfmt} )
         string( TOLOWER "tq${_imgfmt}io.cpp" _imgfmt_io_src )
         list( APPEND _SRC_ ${_imgfmt_io_src} )

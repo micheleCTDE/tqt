@@ -16,7 +16,7 @@ tde_add_executable( action
         application.cpp
         main.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( action )

@@ -14,7 +14,7 @@ tde_add_executable( canvas
         main.cpp
         canvas.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( canvas )

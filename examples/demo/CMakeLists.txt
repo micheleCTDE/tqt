@@ -42,7 +42,7 @@ tde_add_executable( demo
         sql/sqlex.ui
         widgets/widgetsbase.ui
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( demo )

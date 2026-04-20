@@ -14,7 +14,7 @@ tde_add_executable( t10
         cannon.cpp
         lcdrange.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( t10 )

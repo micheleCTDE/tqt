@@ -16,7 +16,7 @@ set( target tqtcreatecw )
 
 tde_add_executable( ${target}
   SOURCES main.cpp
-  LINK tqt-mt-shared
+  LINK tqt-mt-lib
   DESTINATION ${BIN_INSTALL_DIR}
 )
 

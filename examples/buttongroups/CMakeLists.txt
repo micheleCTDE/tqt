@@ -14,7 +14,7 @@ tde_add_executable( buttongroups
         main.cpp
         buttongroups.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( buttongroups )

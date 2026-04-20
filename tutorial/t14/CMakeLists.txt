@@ -15,7 +15,7 @@ tde_add_executable( t14
         gamebrd.cpp
         lcdrange.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( t14 )

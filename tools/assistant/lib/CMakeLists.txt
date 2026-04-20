@@ -19,23 +19,19 @@ tqt_install_includes( tqassistantclient.h )
 
 add_definitions( -DQT_INTERNAL_NETWORK )
 
-tde_add_library( tqassistantclient SHARED
-
+tde_add_library( tqassistantclient
   SOURCES
     tqassistantclient.cpp
-
   LINK
-    tqt-mt-shared
-
+    tqt-mt-lib
   VERSION 1.0.0
-
   DESTINATION ${LIB_INSTALL_DIR}
 )
 
 set_property(
-  TARGET tqassistantclient-shared
+  TARGET tqassistantclient-lib
   APPEND PROPERTY COMPILE_DEFINITIONS
     QT_INTERNAL_NETWORK
 )
 
-tqt_automoc( tqassistantclient-shared )
+tqt_automoc( tqassistantclient-lib )

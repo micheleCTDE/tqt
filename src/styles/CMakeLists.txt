@@ -70,11 +70,13 @@ foreach( _style MOTIF WINDOWS CDE MOTIFPLUS SGI COMPACT INTERLACE PLATINUM )
             endif( )
         endif( )
 
+        # Note: use SHARED instead of MODULE because the styles are getting linked into each other
         string( TOLOWER "q${_style}style" _style_lib )
         tde_add_library( ${_style_lib} SHARED
           SOURCES ${_STYLE_${_style}_SRC_}
-          LINK tqt-mt-shared ${_style_depend_lib}
+          LINK tqt-mt-lib ${_style_depend_lib}
           DESTINATION "${QT_INSTALL_PLUGINS}/styles"
+          NO_EXPORT
         )
         tqt_automoc( ${_style_lib}-shared )
 

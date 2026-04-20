@@ -18,7 +18,7 @@ set( target tqdesigner )
 
 tde_add_executable( ${target}
   SOURCES main.cpp
-  LINK tqt-mt-shared tqassistantclient-shared tqui-shared tqtdesignercore-shared
+  LINK tqt-mt-lib tqassistantclient-lib tqui-lib tqtdesignercore-lib
   DESTINATION ${BIN_INSTALL_DIR}
 )
 

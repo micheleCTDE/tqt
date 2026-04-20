@@ -26,7 +26,7 @@ tde_add_executable( ${target}
     ../shared/proparser.cpp
 
   LINK
-    tqt-mt-shared
+    tqt-mt-lib
 
   DESTINATION ${BIN_INSTALL_DIR}
 )

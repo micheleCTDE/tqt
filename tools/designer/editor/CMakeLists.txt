@@ -29,12 +29,12 @@ set( ${target}_SOURCES
     preferences.ui
 )
 
-tde_add_library( ${target} SHARED
+tde_add_library( ${target}
   SOURCES ${${target}_SOURCES}
-  LINK tqt-mt-shared
+  LINK tqt-mt-lib
   VERSION 1.0.0
   DESTINATION ${LIB_INSTALL_DIR}
   DEPENDENCIES tquic
 )
 
-tqt_automoc( ${target}-shared )
+tqt_automoc( ${target}-lib )

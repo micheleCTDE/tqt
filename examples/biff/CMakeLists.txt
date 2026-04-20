@@ -14,7 +14,7 @@ tde_add_executable( biff
         main.cpp
         biff.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( biff )

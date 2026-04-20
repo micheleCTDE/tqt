@@ -16,7 +16,7 @@ tde_add_executable( customlayout
         flow.cpp
         main.cpp
   LINK
-     tqt-mt-shared
+     tqt-mt-lib
 )
 
 tqt_automoc( customlayout )
