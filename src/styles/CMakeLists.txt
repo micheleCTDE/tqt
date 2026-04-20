@@ -49,7 +49,15 @@ foreach( _style MOTIF WINDOWS CDE MOTIFPLUS SGI COMPACT INTERLACE PLATINUM )
         if( DEFINED _STYLE_${_style}_DEPEND_ )
             set( _depend ${_STYLE_${_style}_DEPEND_} )
             if( NOT WITH_STYLE_${_depend} )
-                tde_message_fatal( "style ${_style} requires ${_depend} to build" )
+                tde_message_fatal( "Style ${_style} requires ${_depend} to build" )
+            elseif( BUILD_STYLE_PLUGIN_${_depend} )
+                tde_message_fatal(
+                    "Style ${_style} is getting build into TQt, but it requires style"
+                    "${_depend} which is built as module. Please specify either"
+                    "-DBUILD_STYLE_PLUGIN_${_style}=ON to build ${_style} as a module or"
+                    "-DBUILD_STYLE_PLUGIN_${_depend}=OFF to compile ${_depend} directly"
+                    "into the TQt."
+                )
             endif( )
         endif( )
         list( APPEND _SRC_ ${_STYLE_${_style}_SRC_} )
