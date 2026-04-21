@@ -21,6 +21,7 @@ set( PACKAGE_VERSION 3.5.0   )
 #### include essential cmake modules
 
 include( FindPkgConfig           )
+include( CMakePushCheckState     )
 include( CheckFunctionExists     )
 include( CheckIncludeFile        )
 include( CheckLibraryExists      )
@@ -73,6 +74,7 @@ option( WITH_IPV6                "Enable IPv6 support"                ${WITH_ALL
 option( WITH_CUPS                "Enable cups support"                ${WITH_ALL_OPTIONS}  )
 option( WITH_GLIBMAINLOOP        "Enable Glib support"                ${WITH_ALL_OPTIONS}  )
 option( WITH_SOUND               "Enable sound support with Nas"      ${WITH_ALL_OPTIONS}  )
+option( WITH_NIS                 "Enable NIS/YP network support"      ${WITH_ALL_OPTIONS}  )
 
 
 ##### X11-related options

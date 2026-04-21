@@ -235,14 +235,36 @@ if( WITH_SOUND )
 endif( WITH_SOUND )
 
 
-##### check for libtirpc
+##### check for NIS networking support
 
-check_include_file( "rpcsvc/ypclnt.h" HAVE_YPCLN_H )
+if( WITH_NIS )
 
-if( HAVE_YPCLN_H )
-    pkg_search_module( TIRPC libtirpc )
+    # We don't need to link to the library as we load it dinamically, so try to
+    # avoid using pkg-config first and just look if the headers are functional
+
+    check_include_file( "rpcsvc/ypclnt.h" HAVE_YPCLN_H )
+    check_include_file( "rpcsvc/yp_prot.h" HAVE_YP_PROT_H )
+
+    if( NOT ( HAVE_YPCLN_H AND HAVE_YP_PROT_H) )
+        pkg_search_module( NIS libnsl )
+
+        if( NOT NIS_FOUND )
+            tde_message_fatal( "NIS support has been requested but neither the appropriate headers nor libnsl was not found on your system" )
+        endif()
+
+        cmake_push_check_state( RESET )
+          set( CMAKE_REQUIRED_INCLUDES ${NIS_INCLUDE_DIRS} )
+          check_include_file( "rpcsvc/ypclnt.h" HAVE_NSL_YPCLN_H )
+          check_include_file( "rpcsvc/yp_prot.h" HAVE_NSL_YP_PROT_H )
+        cmake_pop_check_state()
+
+        if( NOT ( HAVE_NSL_YPCLN_H AND HAVE_NSL_YP_PROT_H) )
+            tde_message_fatal( "NIS support has been requested but libnsl's headers are not seem to be functional" )
+        endif()
+    endif()
+
  else()
-    tde_message_fatal( "libtirpc headers are required, but were not found on your system" )
+    set( NO_NIS TQT_NO_NIS )
 endif()
 
 

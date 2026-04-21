@@ -4,12 +4,10 @@ include_directories(
   ${CMAKE_CURRENT_SOURCE_DIR}
   ${CMAKE_BINARY_DIR}/include
   ${TQT_PLATFORM_INCLUDE_DIRS}
-  ${TIRPC_INCLUDE_DIRS}
   ${FREETYPE_INCLUDE_DIRS}
-  ${CUPS_INCLUDE_DIR}
+  ${CUPS_INCLUDE_DIRS}
+  ${NIS_INCLUDE_DIRS}
 )
-
-link_directories()
 
 
 ##### dialogs (static)
@@ -45,5 +43,5 @@ set( tqtlib_embed ${tqtlib_embed} PARENT_SCOPE )
 
 set_property( TARGET ${target}-static
               APPEND PROPERTY COMPILE_DEFINITIONS
-              ${NO_CUPS}
+              ${NO_CUPS} ${NO_NIS}
 )
