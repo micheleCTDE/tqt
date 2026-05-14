@@ -13156,7 +13156,7 @@ const unsigned char TQUnicodeTables::otherScripts [128] = {
 #define SCRIPTS_19 52
     0x4f, Limbu, 0x7f, TaiLe, 0xdf, Unicode, 0xff, Khmer,
 #define SCRIPTS_20 60
-    0x0a, Unicode, 0x0d, UnknownScript, 0x6f, Unicode, 0x9f, NumberForms,
+    0x0b, Unicode, 0x0d, CombiningMarks, 0x6f, Unicode, 0x9f, NumberForms,
     0xab, CurrencySymbols, 0xac, Latin,
     0xcf, CurrencySymbols, 0xff, CombiningMarks,		// row 0x20, index 50
 #define SCRIPTS_21 76
