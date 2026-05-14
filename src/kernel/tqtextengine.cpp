@@ -193,7 +193,7 @@ static void appendItems(TQTextEngine *engine, int &start, int &stop, BidiControl
 	    unsigned short uc = text[i].unicode();
 	    TQFont::Script s = (TQFont::Script)scriptForChar( uc );
 	    if (s == TQFont::UnknownScript || s == TQFont::CombiningMarks)
-		s = script;
+		s = script != TQFont::NoScript ? script : TQFont::Unicode;
 
 	    if (s != script) {
 		item.analysis.script = s;
@@ -209,7 +209,7 @@ static void appendItems(TQTextEngine *engine, int &start, int &stop, BidiControl
 	    unsigned short uc = text[i].unicode();
 	    TQFont::Script s = (TQFont::Script)scriptForChar( uc );
 	    if (s == TQFont::UnknownScript || s == TQFont::CombiningMarks)
-		s = script;
+		s = script != TQFont::NoScript ? script : TQFont::Unicode;
 
 	    TQChar::Category category = ::category( uc );
 	    if ( uc == 0xfffcU || uc == 0x2028U ) {
