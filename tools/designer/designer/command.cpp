@@ -632,6 +632,11 @@ void SetPropertyCommand::setProperty( const TQVariant &v, const TQString &curren
 	TQVariant ov;
 	if ( propName == "name" || propName == "itemName" )
 	    ov = widget->property( propName );
+	TQVariant originalAccel;
+	if ( propName == "text" && ::tqt_cast<TQButton*>(widget) ) {
+	    // a hack to prevent resetting keyboard accelerator
+	    originalAccel = widget->property( "accel" );
+	}
 	int oldSerNum = -1;
 	if ( v.type() == TQVariant::Pixmap )
 	    oldSerNum = v.toPixmap().serialNumber();
@@ -642,6 +647,9 @@ void SetPropertyCommand::setProperty( const TQVariant &v, const TQString &curren
 					MetaDataBase::pixmapKey( formWindow(), oldSerNum ) );
 	if ( propName == "cursor" ) {
 	    MetaDataBase::setCursor( (TQWidget*)((TQObject *)widget), v.toCursor() );
+	}
+	if ( originalAccel.isValid() ) {
+	    widget->setProperty( "accel", originalAccel );
 	}
 	if ( propName == "name" && widget->isWidgetType() ) {
 	    formWindow()->mainWindow()->objectHierarchy()->namePropertyChanged( ((TQWidget*)(TQObject *)widget), ov );
