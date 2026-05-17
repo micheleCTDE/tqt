@@ -2362,6 +2362,14 @@ void Resource::setObjectProperty( TQObject* obj, const TQString &prop, const TQD
 	}
     }
 
+    if ( prop == "text" && ::tqt_cast<TQButton*>(obj) ) {
+	// a hack to prevent resetting keyboard accelerator
+	TQVariant originalAccel = obj->property( "accel" );
+	obj->setProperty( prop, v );
+	obj->setProperty( "accel", originalAccel );
+	return;
+    }
+
     if ( prop == "sizePolicy" ) {
 	TQSizePolicy sp = v.toSizePolicy();
 	sp.setHeightForWidth( ( (TQWidget*)obj )->sizePolicy().hasHeightForWidth() );
