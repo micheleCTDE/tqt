@@ -543,7 +543,7 @@
     </message>
     <message>
         <source>Dir</source>
-        <translation>Dir</translation>
+        <translation>Directorio</translation>
     </message>
     <message>
         <source>Special</source>
@@ -1492,7 +1492,7 @@ a
     </message>
     <message>
         <source>Legal (8.5x14 inches, 216x356 mm)</source>
-        <translation>Legal (8.5x14 inches, 216x356 mm)</translation>
+        <translation>Legal (8,5 x 14 pulgadas, 216 x 356 mm)</translation>
     </message>
     <message>
         <source>Letter (8.5x11 inches, 216x279 mm)</source>
