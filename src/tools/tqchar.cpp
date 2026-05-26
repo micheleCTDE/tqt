@@ -641,18 +641,10 @@ bool TQChar::isSymbol() const
 */
 int TQChar::digitValue() const
 {
-#ifndef TQT_NO_UNICODETABLES
     int pos = TQUnicodeTables::decimal_info[row()];
     if( !pos )
 	return -1;
     return TQUnicodeTables::decimal_info[(pos<<8) + cell()];
-#else
-    // ##### just latin1
-    if ( ucs < '0' || ucs > '9' )
-	return -1;
-    else
-	return ucs - '0';
-#endif
 }
 
 /*!
@@ -707,10 +699,8 @@ TQChar TQChar::mirroredChar() const
     return ::mirroredChar( *this );
 }
 
-#ifndef TQT_NO_UNICODETABLES
 // ### REMOVE ME 4.0
 static TQString shared_decomp;
-#endif
 /*!
     \nonreentrant
 
@@ -719,7 +709,6 @@ static TQString shared_decomp;
 */
 const TQString &TQChar::decomposition() const
 {
-#ifndef TQT_NO_UNICODETABLES
     int pos = TQUnicodeTables::decomposition_info[row()];
     if(!pos) return TQString::null;
 
@@ -735,9 +724,6 @@ const TQString &TQChar::decomposition() const
     // prevents this function from being reentrant.
     shared_decomp = s;
     return shared_decomp;
-#else
-    return TQString::null;
-#endif
 }
 
 /*!
@@ -746,7 +732,6 @@ const TQString &TQChar::decomposition() const
 */
 TQChar::Decomposition TQChar::decompositionTag() const
 {
-#ifndef TQT_NO_UNICODETABLES
     int pos = TQUnicodeTables::decomposition_info[row()];
     if(!pos) return TQChar::Single;
 
@@ -754,9 +739,6 @@ TQChar::Decomposition TQChar::decompositionTag() const
     if(!pos) return TQChar::Single;
 
     return (TQChar::Decomposition) TQUnicodeTables::decomposition_map[pos];
-#else
-    return Single; // ########### FIX eg. just latin1
-#endif
 }
 
 /*!

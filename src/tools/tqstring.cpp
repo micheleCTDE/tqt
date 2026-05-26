@@ -167,8 +167,6 @@ static char qToLower(char c)
     	return c;
 }
 
-#ifndef TQT_NO_UNICODETABLES
-
 // small class used internally in TQString::Compose()
 class TQLigature
 {
@@ -240,7 +238,6 @@ int TQLigature::match(TQString & str, unsigned int index)
     return 0;
 }
 
-
 // this function is just used in TQString::compose()
 static inline bool format(TQChar::Decomposition tag, TQString & str,
 			  int index, int len)
@@ -272,7 +269,6 @@ static inline bool format(TQChar::Decomposition tag, TQString & str,
 	return (!right && !left);
     }
 } // format()
-#endif
 
 TQStringData::TQStringData() : TQShared(),
 	unicode(0),
@@ -357,7 +353,6 @@ void TQStringData::setDirty() {
 */
 void TQString::compose()
 {
-#ifndef TQT_NO_UNICODETABLES
     unsigned int index=0, len;
     unsigned int cindex = 0;
 
@@ -399,9 +394,7 @@ void TQString::compose()
 	index++;
     }
     *this = composed;
-#endif
 }
-
 
 // These macros are used for efficient allocation of TQChar strings.
 // IMPORTANT! If you change these, make sure you also change the

@@ -347,12 +347,6 @@ Requires: CODECS COMPLEXTEXT
 Name: Hebrew Codec
 SeeAlso: ???
 
-Feature: UNICODETABLES
-Section: Internationalization
-Requires:
-Name: Unicode property tables
-SeeAlso: ???
-
 Feature: MIME
 Section: File I/O
 Requires: DIR IMAGEIO TEXTCODEC

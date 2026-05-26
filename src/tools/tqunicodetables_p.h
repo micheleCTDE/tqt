@@ -55,14 +55,9 @@
 #include "tqstring.h"
 #endif // QT_H
 
-#ifdef TQT_NO_UNICODETABLES
-# include <ctype.h>
-#endif
-
 class TQUnicodeTables {
 public:
     static const TQ_UINT8 unicode_info[];
-#ifndef TQT_NO_UNICODETABLES
     static const TQ_UINT16 decomposition_map[];
     static const TQ_UINT16 decomposition_info[];
     static const TQ_UINT16 ligature_map[];
@@ -74,9 +69,6 @@ public:
     static const TQ_UINT16 symmetricPairs[];
     static const int symmetricPairsSize;
     static const TQ_UINT8 line_break_info[];
-#else
-    static const TQ_UINT8 latin1_line_break_info[];
-#endif
     static const unsigned char otherScripts[];
     static const unsigned char indicScripts[];
     static const unsigned char scriptTable[];
@@ -97,19 +89,13 @@ public:
 
 inline TQChar::Category category( const TQChar &c )
 {
-#ifdef TQT_NO_UNICODETABLES
-    if ( c.unicode() > 0xff ) return TQChar::Letter_Uppercase; //########
-    return (TQChar::Category)TQUnicodeTables::unicode_info[c.unicode()];
-#else
     int uc = ((int)TQUnicodeTables::unicode_info[c.row()]) << 8;
     uc += c.cell();
     return (TQChar::Category)TQUnicodeTables::unicode_info[uc];
-#endif // TQT_NO_UNICODETABLES
 }
 
 inline TQChar lower( const TQChar &c )
 {
-#ifndef TQT_NO_UNICODETABLES
     int row = c.row();
     int cell = c.cell();
     int ci = TQUnicodeTables::case_info[row];
@@ -119,16 +105,10 @@ inline TQChar lower( const TQChar &c )
 	return c;
     TQ_UINT16 lower = TQUnicodeTables::case_info[(ci<<8)+cell];
     return lower ? TQChar(lower) : c;
-#else
-    if ( c.row() )
-	return c;
-    return TQChar( tolower((uchar) c.latin1()) );
-#endif
 }
 
 inline TQChar upper( const TQChar &c )
 {
-#ifndef TQT_NO_UNICODETABLES
     int row = c.row();
     int cell = c.cell();
     int ci = TQUnicodeTables::case_info[row];
@@ -138,39 +118,23 @@ inline TQChar upper( const TQChar &c )
 	return c;
     TQ_UINT16 upper = TQUnicodeTables::case_info[(ci<<8)+cell];
     return upper ? TQChar(upper) : c;
-#else
-    if ( c.row() )
-	return c;
-    return TQChar( toupper((uchar) c.latin1()) );
-#endif
 }
 
 inline TQChar::Direction direction( const TQChar &c )
 {
-#ifndef TQT_NO_UNICODETABLES
     int pos = TQUnicodeTables::direction_info[c.row()];
     return (TQChar::Direction) (TQUnicodeTables::direction_info[(pos<<8)+c.cell()] & 0x1f);
-#else
-    Q_UNUSED(c);
-    return TQChar::DirL;
-#endif
 }
 
 inline bool mirrored( const TQChar &c )
 {
-#ifndef TQT_NO_UNICODETABLES
     int pos = TQUnicodeTables::direction_info[c.row()];
     return TQUnicodeTables::direction_info[(pos<<8)+c.cell()] > 128;
-#else
-    Q_UNUSED(c);
-    return false;
-#endif
 }
 
 
 inline TQChar mirroredChar( const TQChar &ch )
 {
-#ifndef TQT_NO_UNICODETABLES
     if(!::mirrored( ch ))
 	return ch;
 
@@ -180,19 +144,13 @@ inline TQChar mirroredChar( const TQChar &ch )
 	if (TQUnicodeTables::symmetricPairs[i] == c)
 	    return TQUnicodeTables::symmetricPairs[(i%2) ? (i-1) : (i+1)];
     }
-#endif
     return ch;
 }
 
 inline TQChar::Joining joining( const TQChar &ch )
 {
-#ifndef TQT_NO_UNICODETABLES
     int pos = TQUnicodeTables::direction_info[ch.row()];
     return (TQChar::Joining) ((TQUnicodeTables::direction_info[(pos<<8)+ch.cell()] >> 5) &0x3);
-#else
-    Q_UNUSED(ch);
-    return TQChar::OtherJoining;
-#endif
 }
 
 inline bool isMark( const TQChar &ch )
@@ -203,13 +161,8 @@ inline bool isMark( const TQChar &ch )
 
 inline unsigned char combiningClass( const TQChar &ch )
 {
-#ifndef TQT_NO_UNICODETABLES
     const int pos = TQUnicodeTables::combining_info[ch.row()];
     return TQUnicodeTables::combining_info[(pos<<8) + ch.cell()];
-#else
-    Q_UNUSED(ch);
-    return 0;
-#endif
 }
 
 inline bool isSpace( const TQChar &ch )
@@ -221,13 +174,8 @@ inline bool isSpace( const TQChar &ch )
 
 inline int lineBreakClass( const TQChar &ch )
 {
-#ifdef TQT_NO_UNICODETABLES
-    return ch.row() ? TQUnicodeTables::LineBreak_AL
-	: TQUnicodeTables::latin1_line_break_info[ch.cell()];
-#else
     int pos = ((int)TQUnicodeTables::line_break_info[ch.row()] << 8) + ch.cell();
     return TQUnicodeTables::line_break_info[pos];
-#endif
 }
 
 inline int scriptForChar( ushort uc )

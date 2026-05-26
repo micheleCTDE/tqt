@@ -80,9 +80,6 @@
 // TQTextStream
 //#define TQT_NO_TEXTSTREAM
 
-// Unicode property tables
-//#define TQT_NO_UNICODETABLES
-
 // Input validators
 //#define TQT_NO_VALIDATOR
 

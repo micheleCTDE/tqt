@@ -3,7 +3,6 @@
 #ifndef TQT_NO_CODECS
 #define TQT_NO_CODECS
 #endif
-#define TQT_NO_UNICODETABLES
 #define TQT_NO_IMAGEIO_BMP
 #define TQT_NO_IMAGEIO_PPM
 #define TQT_NO_ASYNC_IO

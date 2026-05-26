@@ -92,10 +92,6 @@ The available options are:
 \row \i TQT_NO_I18N
      \i Conversions between Unicode and 8-bit encodings.
      \i &nbsp;
-\row \i TQT_NO_UNICODETABLES
-     \i Large tables defining such things as upper and lowercase conversions
-	for all Unicode characters.
-     \i &nbsp;
 
 \header \i31 MIME
 \row \i TQT_NO_MIME
