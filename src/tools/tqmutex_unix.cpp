@@ -65,7 +65,7 @@ public:
 
     void lock();
     void unlock();
-    bool locked();
+    bool locked() const;
     bool trylock();
     int type() const;
     int level();
@@ -130,7 +130,7 @@ void TQRealMutexPrivate::unlock()
     }
 }
 
-bool TQRealMutexPrivate::locked()
+bool TQRealMutexPrivate::locked() const
 {
     return count > 0;
 }
@@ -314,7 +314,7 @@ void TQMutex::unlock()
 
     \sa lock(), unlock()
 */
-bool TQMutex::locked()
+bool TQMutex::locked() const
 {
     return d->locked();
 }

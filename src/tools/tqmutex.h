@@ -64,7 +64,7 @@ public:
 
     void lock();
     void unlock();
-    bool locked();
+    bool locked() const;
     bool tryLock();
 
 private:

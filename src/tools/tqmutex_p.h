@@ -64,7 +64,7 @@ public:
 
     virtual void lock() = 0;
     virtual void unlock() = 0;
-    virtual bool locked() = 0;
+    virtual bool locked() const = 0;
     virtual bool trylock() = 0;
     virtual int type() const = 0;
     virtual int level() = 0;
