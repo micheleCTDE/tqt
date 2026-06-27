@@ -79,15 +79,15 @@ public:
     SizeType horData() const { return (SizeType)( data & HMask ); }
     SizeType verData() const { return (SizeType)( (data & VMask) >> HSize ); }
 
-    bool mayShrinkHorizontally() const { return horData() & MayShrink || horData() == Ignored; }
-    bool mayShrinkVertically() const { return verData() & MayShrink || verData() == Ignored; }
-    bool mayGrowHorizontally() const { return horData() & MayGrow || horData() == Ignored; }
-    bool mayGrowVertically() const { return verData() & MayGrow || verData() == Ignored; }
+    bool mayShrinkHorizontally() const { return (horData() & static_cast<SizeType>(MayShrink)) || (horData() == Ignored); }
+    bool mayShrinkVertically()   const { return (verData() & static_cast<SizeType>(MayShrink)) || (verData() == Ignored); }
+    bool mayGrowHorizontally()   const { return (horData() & static_cast<SizeType>(MayGrow))   || (horData() == Ignored); }
+    bool mayGrowVertically()     const { return (verData() & static_cast<SizeType>(MayGrow))   || (verData() == Ignored); }
 
     ExpandData expanding() const
     {
-	return (ExpandData)( (int)(verData() & ExpMask ? Vertically : 0) |
-			     (int)(horData() & ExpMask ? Horizontally : 0) );
+	return static_cast<ExpandData>( ((verData() & static_cast<SizeType>(ExpMask)) ? Vertically : 0) |
+					((horData() & static_cast<SizeType>(ExpMask)) ? Horizontally : 0) );
     }
 
     void setHorData( SizeType d ) { data = (TQ_UINT32)(data & ~HMask) | d; }
