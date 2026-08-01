@@ -2106,20 +2106,15 @@ TQCString &TQCString::setStr( const char *str )
 TQCString &TQCString::setNum( long n )
 {
     detach();
-    char buf[20];
-    char *p = &buf[19];
-    bool neg;
-    if ( n < 0 ) {
-	neg = true;
-	n = -n;
-    } else {
-	neg = false;
-    }
+    char buf[21];
+    char *p = &buf[20];
+    bool neg = ( n < 0 );
+    ulong m = neg ? (ulong)(-(n+1)) + 1 : (ulong)n;
     *p = '\0';
     do {
-	*--p = ((int)(n%10)) + '0';
-	n /= 10;
-    } while ( n );
+	*--p = ((int)(m%10)) + '0';
+	m /= 10;
+    } while ( m );
     if ( neg )
 	*--p = '-';
     store( p, tqstrlen(p)+1 );
@@ -2136,8 +2131,8 @@ TQCString &TQCString::setNum( long n )
 TQCString &TQCString::setNum( ulong n )
 {
     detach();
-    char buf[20];
-    char *p = &buf[19];
+    char buf[21];
+    char *p = &buf[20];
     *p = '\0';
     do {
 	*--p = ((int)(n%10)) + '0';
