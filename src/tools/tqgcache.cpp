@@ -386,7 +386,7 @@ bool TQGCache::insert_string( const TQString &key, TQPtrCollection::Item data,
     if ( priority < -32768 )
 	priority = -32768;
     else if ( priority > 32767 )
-	priority = 32677;
+	priority = 32767;
     TQCacheItem *ci = new TQCacheItem( new TQString(key), newItem(data),
 				     cost, (short)priority );
     TQ_CHECK_PTR( ci );
@@ -417,7 +417,7 @@ bool TQGCache::insert_other( const char *key, TQPtrCollection::Item data,
     if ( priority < -32768 )
 	priority = -32768;
     else if ( priority > 32767 )
-	priority = 32677;
+	priority = 32767;
     TQCacheItem *ci = new TQCacheItem( (void*)key, newItem(data), cost,
 				     (short)priority );
     TQ_CHECK_PTR( ci );
