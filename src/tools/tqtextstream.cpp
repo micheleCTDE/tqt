@@ -1875,7 +1875,7 @@ TQTextStream &TQTextStream::output_int( int format, unsigned long long n, bool n
 	    switch ( format & I_TYPE_MASK ) {
 		case I_SHORT: len=16; break;
 		case I_INT:   len=sizeof(int)*8; break;
-		case I_LONG:  len=32; break;
+		case I_LONG:  len=sizeof(long)*8; break;
 		case I_LONGLONG: len=64; break;
 		default:      len = 0;
 	    }
