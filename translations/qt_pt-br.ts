@@ -1266,7 +1266,7 @@ para
     </message>
     <message>
         <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;Qt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;Qt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;/p&gt;&lt;p&gt;See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Sobre o Qt&lt;/h3&gt;&lt;p&gt;Este programa usa a versão %1 do Qt.&lt;/p&gt;&lt;p&gt;O TQt é um conjunto de ferramentas C++ multiplataforma para desenvolvimento de &amp;aplicativos GUI (Graphical User Interface - Interface Gráfica de Usuário).&lt;/p&gt;&lt;p&gt;O TQt oferece portabilidade de fonte única no MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux e todas as principais variantes comerciais do Unix.&lt;/p&gt;&lt;p&gt;Consulte &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; para obter mais informações.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Sobre o Qt&lt;/h3&gt;&lt;p&gt;Este programa usa a versão %1 do Qt.&lt;/p&gt;&lt;p&gt;O TQt é um conjunto de ferramentas C++ multiplataforma para desenvolvimento de &amp;amp; aplicativos GUI (Graphical User Interface - Interface Gráfica de Usuário).&lt;/p&gt;&lt;p&gt;O TQt oferece portabilidade de fonte única no MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux e todas as principais variantes comerciais do Unix.&lt;/p&gt;&lt;p&gt;Consulte &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; para obter mais informações.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
