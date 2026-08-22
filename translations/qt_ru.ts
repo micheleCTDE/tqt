@@ -345,7 +345,7 @@
     </message>
     <message>
         <source>Executable &apos;%1&apos; requires TQt %2, found TQt %3.</source>
-        <translation>Программный модуль &apos;%1&apos; требует TQt %2, найдена версия TQt %3.</translation>
+        <translation>Программный модуль «%1» требует TQt %2, найдена версия TQt %3.</translation>
     </message>
     <message>
         <source>Incompatible TQt Library Error</source>
@@ -1829,7 +1829,7 @@ to
     <name>TQTabDialog</name>
     <message>
         <source>OK</source>
-        <translation>OK</translation>
+        <translation>ОК</translation>
     </message>
     <message>
         <source>Apply</source>
