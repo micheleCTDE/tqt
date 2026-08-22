@@ -638,7 +638,7 @@ the specified location.</source>
     </message>
     <message>
         <source>Quit TQt Assistant.</source>
-        <translation>Выйти из TQt Ассистент.</translation>
+        <translation>Выйти из TQt Ассистента.</translation>
     </message>
     <message>
         <source>Ctrl+Q</source>
