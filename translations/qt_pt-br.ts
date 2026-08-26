@@ -129,7 +129,7 @@
     </message>
     <message>
         <source>Forward</source>
-        <translation>Encaminhar</translation>
+        <translation>Avançar</translation>
     </message>
     <message>
         <source>Stop</source>
@@ -297,7 +297,7 @@
     </message>
     <message>
         <source>Incompatible TQt Library Error</source>
-        <translation>Erro de Incompatibilidade de Biblioteca do Qt</translation>
+        <translation>Erro de incompatibilidade da biblioteca TQt</translation>
     </message>
 </context>
 <context>
@@ -319,11 +319,11 @@
     </message>
     <message>
         <source>&amp;Sat:</source>
-        <translation>&amp;Sat:</translation>
+        <translation>&amp;Sat.:</translation>
     </message>
     <message>
         <source>&amp;Val:</source>
-        <translation>&amp;Val:</translation>
+        <translation>&amp;Valor:</translation>
     </message>
     <message>
         <source>&amp;Red:</source>
@@ -351,7 +351,7 @@
     </message>
     <message>
         <source>&amp;Define Custom Colors &gt;&gt;</source>
-        <translation>&amp;Definir Cores Personalizadas &gt;&gt;</translation>
+        <translation>&amp;Definir cores personalizadas &gt;&gt;</translation>
     </message>
     <message>
         <source>OK</source>
@@ -363,7 +363,7 @@
     </message>
     <message>
         <source>&amp;Add to Custom Colors</source>
-        <translation>&amp;Adicionar a Cores Personalizadas</translation>
+        <translation>&amp;Adicionar às cores personalizadas</translation>
     </message>
     <message>
         <source>Select color</source>
@@ -443,7 +443,7 @@
     </message>
     <message>
         <source>All Files (*)</source>
-        <translation>Todos os Arquivos (*)</translation>
+        <translation>Todos os arquivos (*)</translation>
     </message>
     <message>
         <source>Name</source>
@@ -471,7 +471,7 @@
     </message>
     <message>
         <source>Look &amp;in:</source>
-        <translation>Pes&amp;tquisar em:</translation>
+        <translation>&amp;Procurar em:</translation>
     </message>
     <message>
         <source>File &amp;name:</source>
@@ -491,27 +491,27 @@
     </message>
     <message>
         <source>Create New Folder</source>
-        <translation>Criar Nova Pasta</translation>
+        <translation>Criar nova pasta</translation>
     </message>
     <message>
         <source>List View</source>
-        <translation>Visão em Lista</translation>
+        <translation>Visualização em lista</translation>
     </message>
     <message>
         <source>Detail View</source>
-        <translation>Visão Detalhada</translation>
+        <translation>Visualização detalhada</translation>
     </message>
     <message>
         <source>Preview File Info</source>
-        <translation>Visualizar Informações do Arquivo</translation>
+        <translation>Visualizar informações do arquivo</translation>
     </message>
     <message>
         <source>Preview File Contents</source>
-        <translation>Visualizar Conteúdo do Arquivo</translation>
+        <translation>Visualizar conteúdo do arquivo</translation>
     </message>
     <message>
         <source>Read-write</source>
-        <translation>Leitura-gravação</translation>
+        <translation>Leitura e gravação</translation>
     </message>
     <message>
         <source>Read-only</source>
@@ -519,7 +519,7 @@
     </message>
     <message>
         <source>Write-only</source>
-        <translation>Apenas gravação</translation>
+        <translation>Somente gravação</translation>
     </message>
     <message>
         <source>Inaccessible</source>
@@ -527,15 +527,15 @@
     </message>
     <message>
         <source>Symlink to File</source>
-        <translation>Symlink para Arquivo</translation>
+        <translation>Link simbólico para arquivo</translation>
     </message>
     <message>
         <source>Symlink to Directory</source>
-        <translation>Symlink para Diretório</translation>
+        <translation>Link simbólico para diretório</translation>
     </message>
     <message>
         <source>Symlink to Special</source>
-        <translation>Symlink para Especial</translation>
+        <translation>Link simbólico para arquivo especial</translation>
     </message>
     <message>
         <source>File</source>
@@ -555,7 +555,7 @@
     </message>
     <message>
         <source>Save As</source>
-        <translation>Gravar como</translation>
+        <translation>Salvar como</translation>
     </message>
     <message>
         <source>&amp;Open</source>
@@ -563,7 +563,7 @@
     </message>
     <message>
         <source>&amp;Save</source>
-        <translation>&amp;Gravar</translation>
+        <translation>&amp;Salvar</translation>
     </message>
     <message>
         <source>&amp;Rename</source>
@@ -571,7 +571,7 @@
     </message>
     <message>
         <source>&amp;Delete</source>
-        <translation>A&amp;pagar</translation>
+        <translation>&amp;Excluir</translation>
     </message>
     <message>
         <source>R&amp;eload</source>
@@ -615,11 +615,11 @@
     </message>
     <message>
         <source>Delete %1</source>
-        <translation>Apagar %1</translation>
+        <translation>Excluir %1</translation>
     </message>
     <message>
         <source>&lt;qt&gt;Are you sure you wish to delete %1 &quot;%2&quot;?&lt;/qt&gt;</source>
-        <translation>&lt;qt&gt;Tem certeza de que deseja apagar %1 &quot;%2&quot;?&lt;/qt&gt;</translation>
+        <translation>&lt;qt&gt;Tem certeza de que deseja excluir %1 &quot;%2&quot;?&lt;/qt&gt;</translation>
     </message>
     <message>
         <source>&amp;Yes</source>
@@ -631,19 +631,19 @@
     </message>
     <message>
         <source>New Folder 1</source>
-        <translation>Nova Pasta 1</translation>
+        <translation>Nova pasta 1</translation>
     </message>
     <message>
         <source>New Folder</source>
-        <translation>Nova Pasta</translation>
+        <translation>Nova pasta</translation>
     </message>
     <message>
         <source>New Folder %1</source>
-        <translation>Nova Pasta %1</translation>
+        <translation>Nova pasta %1</translation>
     </message>
     <message>
         <source>Find Directory</source>
-        <translation>Localizar Diretório</translation>
+        <translation>Localizar diretório</translation>
     </message>
     <message>
         <source>Directories</source>
@@ -651,7 +651,7 @@
     </message>
     <message>
         <source>Save</source>
-        <translation>Gravar</translation>
+        <translation>Salvar</translation>
     </message>
     <message>
         <source>Error</source>
@@ -667,7 +667,7 @@ Verificar caminho e nome do arquivo.</translation>
     </message>
     <message>
         <source>All Files (*.*)</source>
-        <translation>Todos os Arquivos (*.*)</translation>
+        <translation>Todos os arquivos (*.*)</translation>
     </message>
     <message>
         <source>Open </source>
@@ -905,7 +905,7 @@ Verificar caminho e nome do arquivo.</translation>
     </message>
     <message>
         <source>Scr&amp;ipt</source>
-        <translation>Scr&amp;ipt</translation>
+        <translation>Escr&amp;ita</translation>
     </message>
     <message>
         <source>OK</source>
@@ -925,7 +925,7 @@ Verificar caminho e nome do arquivo.</translation>
     </message>
     <message>
         <source>Select Font</source>
-        <translation>Selecionar Fonte</translation>
+        <translation>Selecionar fonte</translation>
     </message>
 </context>
 <context>
@@ -1048,11 +1048,11 @@ Verificar caminho e nome do arquivo.</translation>
     </message>
     <message>
         <source>Wrong content length</source>
-        <translation>Extensão de conteúdo incorreta</translation>
+        <translation>Tamanho do conteúdo incorreto</translation>
     </message>
     <message>
         <source>HTTP request failed</source>
-        <translation>Falha na solicitação de HTTP</translation>
+        <translation>Falha na solicitação HTTP</translation>
     </message>
     <message>
         <source>Host %1 found</source>
@@ -1088,7 +1088,7 @@ Verificar caminho e nome do arquivo.</translation>
     </message>
     <message>
         <source>No server set to connect to</source>
-        <translation>Nenhum servidor definido para conexão com</translation>
+        <translation>Nenhum servidor definido para conexão</translation>
     </message>
     <message>
         <source>Server closed connection unexpectedly</source>
@@ -1096,11 +1096,11 @@ Verificar caminho e nome do arquivo.</translation>
     </message>
     <message>
         <source>Invalid HTTP response header</source>
-        <translation>Cabeçalho de respostas HTTP inválido</translation>
+        <translation>Cabeçalho de resposta HTTP inválido</translation>
     </message>
     <message>
         <source>Invalid HTTP chunked body</source>
-        <translation>Item em pacote HTTP inválido</translation>
+        <translation>Corpo HTTP segmentado inválido</translation>
     </message>
 </context>
 <context>
@@ -1266,7 +1266,7 @@ para
     </message>
     <message>
         <source>&lt;h3&gt;About Qt&lt;/h3&gt;&lt;p&gt;This program uses TQt version %1.&lt;/p&gt;&lt;p&gt;Qt is a C++ toolkit for multiplatform GUI &amp;amp; application development.&lt;/p&gt;&lt;p&gt;Qt provides single-source portability across MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux, and all major commercial Unix variants.&lt;/p&gt;&lt;p&gt;See &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; for more information.&lt;/p&gt;</source>
-        <translation>&lt;h3&gt;Sobre o Qt&lt;/h3&gt;&lt;p&gt;Este programa usa a versão %1 do Qt.&lt;/p&gt;&lt;p&gt;O TQt é um conjunto de ferramentas C++ multiplataforma para desenvolvimento de &amp;amp; aplicativos GUI (Graphical User Interface - Interface Gráfica de Usuário).&lt;/p&gt;&lt;p&gt;O TQt oferece portabilidade de fonte única no MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux e todas as principais variantes comerciais do Unix.&lt;/p&gt;&lt;p&gt;Consulte &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; para obter mais informações.&lt;/p&gt;</translation>
+        <translation>&lt;h3&gt;Sobre o TQt&lt;/h3&gt;&lt;p&gt;Este programa usa o TQt versão %1.&lt;/p&gt;&lt;p&gt;O TQt é um kit de ferramentas C++ para desenvolvimento multiplataforma de interfaces gráficas e aplicativos.&lt;/p&gt;&lt;p&gt;O TQt oferece portabilidade a partir de um único código-fonte entre MS&amp;nbsp;Windows, Mac&amp;nbsp;OS&amp;nbsp;X, Linux e as principais variantes comerciais do Unix.&lt;/p&gt;&lt;p&gt;Consulte &lt;tt&gt;https://trinitydesktop.org/docs/qt3/&lt;/tt&gt; para obter mais informações.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -1284,7 +1284,7 @@ para
     </message>
     <message>
         <source>Aliases: %1</source>
-        <translation>Álias: %1</translation>
+        <translation>Aliases: %1</translation>
     </message>
     <message>
         <source>unknown</source>
@@ -1292,7 +1292,7 @@ para
     </message>
     <message>
         <source>Unknown Location</source>
-        <translation>Localização Desconhecida</translation>
+        <translation>Localização desconhecida</translation>
     </message>
     <message>
         <source>OK</source>
@@ -1304,7 +1304,7 @@ para
     </message>
     <message>
         <source>Printer settings</source>
-        <translation>Configurações de impressora</translation>
+        <translation>Configurações da impressora</translation>
     </message>
     <message>
         <source>Print in color if available</source>
@@ -1316,7 +1316,7 @@ para
     </message>
     <message>
         <source>Print destination</source>
-        <translation>Imprimir destino</translation>
+        <translation>Destino da impressão</translation>
     </message>
     <message>
         <source>Print to printer:</source>
@@ -1340,7 +1340,7 @@ para
     </message>
     <message>
         <source>Browse...</source>
-        <translation>Pestquisar...</translation>
+        <translation>Procurar...</translation>
     </message>
     <message>
         <source>Options</source>
@@ -1404,7 +1404,7 @@ para
     </message>
     <message>
         <source>A4 (210x297 mm, 8.26x11.7 inches)</source>
-        <translation>A4 (210 x 297 mm)</translation>
+        <translation>A4 (210 x 297 mm, 8,26 x 11,7 polegadas)</translation>
     </message>
     <message>
         <source>A5 (148 x 210 mm)</source>
@@ -1448,7 +1448,7 @@ para
     </message>
     <message>
         <source>B5 (176 x 250 mm, 6.93x9.84 inches)</source>
-        <translation>B5 (176 x 250 mm)</translation>
+        <translation>B5 (176 x 250 mm, 6,93 x 9,84 polegadas)</translation>
     </message>
     <message>
         <source>B6 (125 x 176 mm)</source>
@@ -1480,7 +1480,7 @@ para
     </message>
     <message>
         <source>Executive (7.5x10 inches, 191x254 mm)</source>
-        <translation>Executivo (191 x 254 mm)</translation>
+        <translation>Executivo (7,5 x 10 polegadas, 191 x 254 mm)</translation>
     </message>
     <message>
         <source>Folio (210 x 330 mm)</source>
@@ -1492,11 +1492,11 @@ para
     </message>
     <message>
         <source>Legal (8.5x14 inches, 216x356 mm)</source>
-        <translation>Ofício (216 x 356 mm)</translation>
+        <translation>Ofício (8,5 x 14 polegadas, 216 x 356 mm)</translation>
     </message>
     <message>
         <source>Letter (8.5x11 inches, 216x279 mm)</source>
-        <translation>Carta (216 x 279 mm)</translation>
+        <translation>Carta (8,5 x 11 polegadas, 216 x 279 mm)</translation>
     </message>
     <message>
         <source>Tabloid (279 x 432 mm)</source>
@@ -1508,11 +1508,11 @@ para
     </message>
     <message>
         <source>Setup Printer</source>
-        <translation>Configurar Impressora</translation>
+        <translation>Configurar impressora</translation>
     </message>
     <message>
         <source>PostScript Files (*.ps);;All Files (*)</source>
-        <translation>Arquivos PostScript (*.ps);;Todos os Arquivos(*)</translation>
+        <translation>Arquivos PostScript (*.ps);;Todos os arquivos (*)</translation>
     </message>
 </context>
 <context>
@@ -1704,31 +1704,31 @@ para
     </message>
     <message>
         <source>The protocol `%1&apos; does not support listing directories</source>
-        <translation>O protocolo `%1&apos; não aceita diretórios de listagens</translation>
+        <translation>O protocolo `%1&apos; não oferece suporte à listagem de diretórios</translation>
     </message>
     <message>
         <source>The protocol `%1&apos; does not support creating new directories</source>
-        <translation>O protocolo `%1&apos; não aceita a criação de novos diretórios</translation>
+        <translation>O protocolo `%1&apos; não oferece suporte à criação de novos diretórios</translation>
     </message>
     <message>
         <source>The protocol `%1&apos; does not support removing files or directories</source>
-        <translation>O protocolo `%1&apos; não aceita a remoção de arquivos ou diretórios</translation>
+        <translation>O protocolo `%1&apos; não oferece suporte à remoção de arquivos ou diretórios</translation>
     </message>
     <message>
         <source>The protocol `%1&apos; does not support renaming files or directories</source>
-        <translation>O protocolo `%1&apos; não aceita a renomeação de arquivos ou diretórios</translation>
+        <translation>O protocolo `%1&apos; não oferece suporte à renomeação de arquivos ou diretórios</translation>
     </message>
     <message>
         <source>The protocol `%1&apos; does not support getting files</source>
-        <translation>O protocolo `%1&apos; não aceita a obtenção de arquivos</translation>
+        <translation>O protocolo `%1&apos; não oferece suporte ao recebimento de arquivos</translation>
     </message>
     <message>
         <source>The protocol `%1&apos; does not support putting files</source>
-        <translation>O protocolo `%1&apos; não aceita a inserção de arquivos</translation>
+        <translation>O protocolo `%1&apos; não oferece suporte ao envio de arquivos</translation>
     </message>
     <message>
         <source>The protocol `%1&apos; does not support copying or moving files or directories</source>
-        <translation>O protocolo `%1&apos; não aceita a cópia ou movimentação de arquivos ou diretórios</translation>
+        <translation>O protocolo `%1&apos; não oferece suporte à cópia ou movimentação de arquivos ou diretórios</translation>
     </message>
     <message>
         <source>(unknown)</source>
