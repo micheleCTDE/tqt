@@ -224,11 +224,11 @@
     <name>ConnectionViewerBase</name>
     <message encoding="UTF-8">
         <source>View Connections</source>
-        <translation>Visualizar conexões</translation>
+        <translation>Exibir conexões</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;View Connections&lt;/b&gt;&lt;p&gt;Displays all connections in the current form Select a connection from the list and click the &lt;b&gt;Edit&lt;/b&gt;-button to change the connection.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Visualizar conexões&lt;/b&gt;&lt;p&gt;Exibe todas as conexões do formulário atual. Selecione uma conexão na lista e clique no botão &lt;b&gt;Editar&lt;/b&gt; para alterá-la.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Exibir conexões&lt;/b&gt;&lt;p&gt;Exibe todas as conexões do formulário atual. Selecione uma conexão na lista e clique no botão &lt;b&gt;Editar&lt;/b&gt; para alterá-la.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Help</source>
@@ -1242,7 +1242,7 @@ Deseja remover esses slots?</translation>
     </message>
     <message>
         <source>All Files (*)</source>
-        <translation>Todos os Arquivos (*)</translation>
+        <translation>Todos os arquivos (*)</translation>
     </message>
     <message>
         <source>Save form &apos;%1&apos; as ....</source>
@@ -1351,7 +1351,7 @@ nome de arquivo &apos;%1&apos;. Escolha um novo nome de arquivo.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Use a defined function to open pixmaps&lt;/b&gt;&lt;p&gt;If you choose this option you must define a function in the line edit at the right which will be used in the generated code for loading pixmaps. When choosing a pixmap in &lt;i&gt;Qt Designer&lt;/i&gt; you will be asked to specify the arguments which will be passed to the function in the generated code.&lt;p&gt; This approach makes it possible to use your own icon-loader function for loading pixmaps.  &lt;i&gt;Qt Designer&lt;/i&gt; can&apos;t preview the correct image if you use your own function.</source>
-        <translation>&lt;b&gt;Usar uma função definida para abrir pixmaps&lt;/b&gt;&lt;p&gt;Ao escolher esta opção, defina no campo à direita a função que será usada pelo código gerado para carregar pixmaps. Ao escolher um pixmap no &lt;i&gt;TQt Designer&lt;/i&gt;, você deverá informar os argumentos que serão passados à função no código gerado.&lt;p&gt;Isso permite usar sua própria função de carregamento de ícones para carregar pixmaps. O &lt;i&gt;TQt Designer&lt;/i&gt; não consegue visualizar a imagem correta quando uma função personalizada é usada.</translation>
+        <translation>&lt;b&gt;Usar uma função definida para abrir pixmaps&lt;/b&gt;&lt;p&gt;Ao escolher esta opção, defina no campo à direita a função que será usada pelo código gerado para carregar pixmaps. Ao escolher um pixmap no &lt;i&gt;TQt Designer&lt;/i&gt;, você deverá informar os argumentos que serão passados à função no código gerado.&lt;p&gt;Isso permite usar sua própria função de carregamento de ícones para carregar pixmaps. O &lt;i&gt;TQt Designer&lt;/i&gt; não consegue pré-visualizar corretamente a imagem quando uma função personalizada é usada.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Settings</source>
@@ -1663,7 +1663,7 @@ mas não são conhecidos pelo Designer:</translation>
     </message>
     <message>
         <source>Source</source>
-        <translation>Fonte</translation>
+        <translation>Código-fonte</translation>
     </message>
     <message>
         <source> Classes</source>
@@ -1685,15 +1685,15 @@ mas não são conhecidos pelo Designer:</translation>
     <name>IconViewEditorBase</name>
     <message encoding="UTF-8">
         <source>Edit Iconview</source>
-        <translation>Editar visualização de ícones</translation>
+        <translation>Editar exibição de ícones</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Edit Iconview&lt;/b&gt;&lt;p&gt;Add, change and remove items in the icon view.&lt;/p&gt;&lt;p&gt;Press the &lt;b&gt;New Item&lt;/b&gt;-button to create a new entry, and enter a text or choose a pixmap.&lt;/p&gt;&lt;p&gt;Select an item from the view and press the &lt;b&gt;Delete Item&lt;/b&gt;-button to remove the item from the view.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Editar visualização de ícones&lt;/b&gt;&lt;p&gt;Adicione, altere e remova itens da visualização de ícones.&lt;/p&gt;&lt;p&gt;Pressione &lt;b&gt;Novo item&lt;/b&gt; para criar uma entrada e informe um texto ou escolha um pixmap.&lt;/p&gt;&lt;p&gt;Selecione um item e pressione &lt;b&gt;Excluir item&lt;/b&gt; para removê-lo.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Editar exibição de ícones&lt;/b&gt;&lt;p&gt;Adicione, altere e remova itens da exibição de ícones.&lt;/p&gt;&lt;p&gt;Pressione &lt;b&gt;Novo item&lt;/b&gt; para criar uma entrada e informe um texto ou escolha um pixmap.&lt;/p&gt;&lt;p&gt;Selecione um item e pressione &lt;b&gt;Excluir item&lt;/b&gt; para removê-lo.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>All items in the view.</source>
-        <translation>Todos os itens da visualização.</translation>
+        <translation>Todos os itens da exibição.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;New Item</source>
@@ -1705,7 +1705,7 @@ mas não são conhecidos pelo Designer:</translation>
     </message>
     <message encoding="UTF-8">
         <source>Create a new item for the view.</source>
-        <translation>Cria um novo item para a visualização.</translation>
+        <translation>Cria um novo item para a exibição.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Delete Item</source>
@@ -1976,11 +1976,11 @@ mas não são conhecidos pelo Designer:</translation>
     <name>ListViewEditorBase</name>
     <message encoding="UTF-8">
         <source>Edit Listview</source>
-        <translation>Editar visualização de lista</translation>
+        <translation>Editar exibição em lista</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Edit Listview&lt;/b&gt;&lt;p&gt;Use the controls on the &lt;b&gt;Items&lt;/b&gt;-tab to add, change and remove items in the listview. Change the column configuration of the view using the controls on the &lt;b&gt;Columns&lt;/b&gt;-tab.&lt;/p&gt;Press the &lt;b&gt;New Item&lt;/b&gt;-button to create a new item and enter a text or provide a pixmap.&lt;/p&gt;&lt;p&gt;Select an item from the list and press the &lt;b&gt;Delete Item&lt;/b&gt;-button to remove the item from the list.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Editar visualização de lista&lt;/b&gt;&lt;p&gt;Use os controles da aba &lt;b&gt;Itens&lt;/b&gt; para adicionar, alterar e remover itens da visualização. Altere a configuração das colunas na aba &lt;b&gt;Colunas&lt;/b&gt;.&lt;/p&gt;Pressione &lt;b&gt;Novo item&lt;/b&gt; para criar um item e informar um texto ou pixmap.&lt;/p&gt;&lt;p&gt;Selecione um item e pressione &lt;b&gt;Excluir item&lt;/b&gt; para removê-lo.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Editar exibição em lista&lt;/b&gt;&lt;p&gt;Use os controles da aba &lt;b&gt;Itens&lt;/b&gt; para adicionar, alterar e remover itens da exibição em lista. Altere a configuração das colunas da exibição usando os controles da aba &lt;b&gt;Colunas&lt;/b&gt;.&lt;/p&gt;Pressione &lt;b&gt;Novo item&lt;/b&gt; para criar um item e informar um texto ou pixmap.&lt;/p&gt;&lt;p&gt;Selecione um item da lista e pressione &lt;b&gt;Excluir item&lt;/b&gt; para removê-lo.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Items</source>
@@ -2132,7 +2132,7 @@ mas não são conhecidos pelo Designer:</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Select a pixmap-file for the selected column.&lt;/b&gt;&lt;p&gt;The pixmap will be displayed in the header of the listview.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Selecione um arquivo de pixmap para a coluna selecionada.&lt;/b&gt;&lt;p&gt;O pixmap será exibido no cabeçalho da visualização de lista.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Selecione um arquivo de pixmap para a coluna selecionada.&lt;/b&gt;&lt;p&gt;O pixmap será exibido no cabeçalho da exibição em lista.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Enter column text</source>
@@ -2140,7 +2140,7 @@ mas não são conhecidos pelo Designer:</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Enter the text for the selected column.&lt;/b&gt;&lt;p&gt;The text will be displayed in the header of the listview.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Digite o texto da coluna selecionada.&lt;/b&gt;&lt;p&gt;O texto será exibido no cabeçalho da visualização de lista.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Digite o texto da coluna selecionada.&lt;/b&gt;&lt;p&gt;O texto será exibido no cabeçalho da exibição em lista.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Clicka&amp;ble</source>
@@ -2289,7 +2289,7 @@ Defina o caminho correto da documentação na caixa de diálogo Preferências.</
     </message>
     <message>
         <source>&lt;b&gt;The Form Window&lt;/b&gt;&lt;p&gt;Use the different tools to add widgets or to change the layout and behaviour of the components in your form. Select one or multiple widgets and move them, or resize a single widget using the handles.&lt;/p&gt;&lt;p&gt;Changes in the &lt;b&gt;Property Editor&lt;/b&gt; can be seen at design time, and you can open a preview of your form in different styles.&lt;/p&gt;&lt;p&gt;You can change the grid resolution, or turn the grid off in the &lt;b&gt;Preferences&lt;/b&gt; dialog in the &lt;b&gt;Edit&lt;/b&gt; menu.&lt;p&gt;You can have several forms open, and all open forms are listed in the &lt;b&gt;Form List&lt;/b&gt;.</source>
-        <translation>&lt;b&gt;A janela do formulário&lt;/b&gt;&lt;p&gt;Use as diferentes ferramentas para adicionar widgets ou alterar o layout e o comportamento dos componentes do formulário. Selecione um ou vários widgets para movê-los, ou redimensione um widget usando as alças.&lt;/p&gt;&lt;p&gt;As alterações no &lt;b&gt;Editor de propriedades&lt;/b&gt; podem ser vistas durante o projeto, e você pode visualizar o formulário em diferentes estilos.&lt;/p&gt;&lt;p&gt;É possível alterar a resolução da grade ou desativá-la em &lt;b&gt;Preferências&lt;/b&gt;, no menu &lt;b&gt;Editar&lt;/b&gt;.&lt;p&gt;Vários formulários podem permanecer abertos; todos são listados na &lt;b&gt;Lista de formulários&lt;/b&gt;.</translation>
+        <translation>&lt;b&gt;A janela do formulário&lt;/b&gt;&lt;p&gt;Use as diferentes ferramentas para adicionar widgets ou alterar o layout e o comportamento dos componentes do formulário. Selecione um ou vários widgets para movê-los, ou redimensione um widget usando as alças.&lt;/p&gt;&lt;p&gt;As alterações no &lt;b&gt;Editor de propriedades&lt;/b&gt; podem ser vistas durante o projeto, e você pode abrir uma pré-visualização do formulário em diferentes estilos.&lt;/p&gt;&lt;p&gt;É possível alterar a resolução da grade ou desativá-la em &lt;b&gt;Preferências&lt;/b&gt;, no menu &lt;b&gt;Editar&lt;/b&gt;.&lt;p&gt;Vários formulários podem permanecer abertos; todos são listados na &lt;b&gt;Lista de formulários&lt;/b&gt;.</translation>
     </message>
     <message>
         <source>New Project</source>
@@ -2616,7 +2616,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message>
         <source>Source</source>
-        <translation>Fonte</translation>
+        <translation>Código-fonte</translation>
     </message>
     <message>
         <source>&amp;Source...</source>
@@ -3072,47 +3072,47 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message>
         <source>&amp;Preview</source>
-        <translation>&amp;Visualização</translation>
+        <translation>&amp;Pré-visualização</translation>
     </message>
     <message>
         <source>Preview Form</source>
-        <translation>Visualizar formulário</translation>
+        <translation>Pré-visualizar formulário</translation>
     </message>
     <message>
         <source>Preview &amp;Form</source>
-        <translation>Visualizar &amp;formulário</translation>
+        <translation>Pré-visualizar &amp;formulário</translation>
     </message>
     <message>
         <source>Opens a preview</source>
-        <translation>Abre uma visualização</translation>
+        <translation>Abre uma pré-visualização</translation>
     </message>
     <message>
         <source>The preview will use the Motif Look&amp;Feel used as the default style on most UNIX-Systems.</source>
-        <translation>A visualização usará a aparência Motif, estilo padrão na maioria dos sistemas UNIX.</translation>
+        <translation>A pré-visualização usará a aparência Motif, estilo padrão na maioria dos sistemas UNIX.</translation>
     </message>
     <message>
         <source>The preview will use the Windows Look&amp;Feel used as the default style on Windows-Systems.</source>
-        <translation>A visualização usará a aparência Windows, estilo padrão nos sistemas Windows.</translation>
+        <translation>A pré-visualização usará a aparência Windows, estilo padrão nos sistemas Windows.</translation>
     </message>
     <message>
         <source>The preview will use the Platinum Look&amp;Feel resembling a Macinosh-like GUI style.</source>
-        <translation>A visualização usará a aparência Platinum, semelhante à interface gráfica do Macintosh.</translation>
+        <translation>A pré-visualização usará a aparência Platinum, semelhante à interface gráfica do Macintosh.</translation>
     </message>
     <message>
         <source>The preview will use the CDE Look&amp;Feel which is similar to some versions of the Common Desktop Environment.</source>
-        <translation>A visualização usará a aparência CDE, semelhante a algumas versões do Common Desktop Environment.</translation>
+        <translation>A pré-visualização usará a aparência CDE, semelhante a algumas versões do Common Desktop Environment.</translation>
     </message>
     <message>
         <source>The preview will use the Motif Look&amp;Feel used as the default style on SGI-systems.</source>
-        <translation>A visualização usará a aparência Motif, estilo padrão nos sistemas SGI.</translation>
+        <translation>A pré-visualização usará a aparência Motif, estilo padrão nos sistemas SGI.</translation>
     </message>
     <message>
         <source>The preview will use an advanced Motif Look&amp;Feel as used by the GIMP toolkit (GTK) on Linux.</source>
-        <translation>A visualização usará uma aparência Motif avançada, como a utilizada pelo toolkit GTK no Linux.</translation>
+        <translation>A pré-visualização usará uma aparência Motif avançada, como a utilizada pelo toolkit GTK no Linux.</translation>
     </message>
     <message>
         <source>Preview Form in %1 Style</source>
-        <translation>Visualizar formulário no estilo %1</translation>
+        <translation>Pré-visualizar formulário no estilo %1</translation>
     </message>
     <message>
         <source>... in %1 Style</source>
@@ -3120,11 +3120,11 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message>
         <source>Opens a preview in %1 style</source>
-        <translation>Abre uma visualização no estilo %1</translation>
+        <translation>Abre uma pré-visualização no estilo %1</translation>
     </message>
     <message>
         <source>&lt;b&gt;Open a preview in %1 style.&lt;/b&gt;&lt;p&gt;Use the preview to test the design and signal-slot connections of the current form. %2&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Abra uma visualização no estilo %1.&lt;/b&gt;&lt;p&gt;Use-a para testar o projeto e as conexões sinal-slot do formulário atual. %2&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Abra uma pré-visualização no estilo %1.&lt;/b&gt;&lt;p&gt;Use-a para testar o projeto e as conexões sinal-slot do formulário atual. %2&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Tile</source>
@@ -3304,7 +3304,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message>
         <source>All Files (*)</source>
-        <translation>Todos os Arquivos (*)</translation>
+        <translation>Todos os arquivos (*)</translation>
     </message>
     <message>
         <source>Add</source>
@@ -3546,7 +3546,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Edit Palette&lt;/b&gt;&lt;p&gt;Change the palette of the current widget or form.&lt;/p&gt;&lt;p&gt;Use a generated palette or select colors for each color group and each color role.&lt;/p&gt;&lt;p&gt;The palette can be tested with different widget layouts in the preview section.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Editar paleta&lt;/b&gt;&lt;p&gt;Altere a paleta do widget ou formulário atual.&lt;/p&gt;&lt;p&gt;Use uma paleta gerada ou selecione cores para cada grupo e função de cor.&lt;/p&gt;&lt;p&gt;A paleta pode ser testada com diferentes layouts de widgets na área de visualização.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Editar paleta&lt;/b&gt;&lt;p&gt;Altere a paleta do widget ou formulário atual.&lt;/p&gt;&lt;p&gt;Use uma paleta gerada ou selecione cores para cada grupo e função de cor.&lt;/p&gt;&lt;p&gt;A paleta pode ser testada com diferentes layouts de widgets na área de pré-visualização.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Select &amp;Palette:</source>
@@ -3765,7 +3765,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message encoding="UTF-8">
         <source>Preview</source>
-        <translation>Visualização</translation>
+        <translation>Pré-visualização</translation>
     </message>
     <message encoding="UTF-8">
         <source>Select &amp;Palette:</source>
@@ -3926,15 +3926,15 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message encoding="UTF-8">
         <source>Show &amp;Grid</source>
-        <translation>Mostrar &amp;grade</translation>
+        <translation>Exibir &amp;grade</translation>
     </message>
     <message encoding="UTF-8">
         <source>Show Grid</source>
-        <translation>Mostrar grade</translation>
+        <translation>Exibir grade</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Customize the grid appearance for all forms.&lt;/b&gt;&lt;p&gt;When &lt;b&gt;Show Grid&lt;/b&gt; is checked, all forms show a grid.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Personalize a aparência da grade em todos os formulários.&lt;/b&gt;&lt;p&gt;Quando &lt;b&gt;Mostrar grade&lt;/b&gt; estiver marcado, todos os formulários exibirão uma grade.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Personalize a aparência da grade em todos os formulários.&lt;/b&gt;&lt;p&gt;Quando &lt;b&gt;Exibir grade&lt;/b&gt; estiver marcado, todos os formulários exibirão uma grade.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Gr&amp;id</source>
@@ -3958,7 +3958,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Customize the grid-settings for all forms.&lt;/b&gt;&lt;p&gt;When &lt;b&gt;Show Grid&lt;/b&gt; is checked, a grid is shown on all forms using the X/Y resolution.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Personalize as configurações da grade em todos os formulários.&lt;/b&gt;&lt;p&gt;Quando &lt;b&gt;Mostrar grade&lt;/b&gt; estiver marcado, uma grade será exibida em todos os formulários usando a resolução X/Y.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Personalize as configurações da grade em todos os formulários.&lt;/b&gt;&lt;p&gt;Quando &lt;b&gt;Exibir grade&lt;/b&gt; estiver marcado, uma grade será exibida em todos os formulários usando a resolução X/Y.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>Grid-&amp;X:</source>
@@ -3990,15 +3990,15 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message encoding="UTF-8">
         <source>Show &amp;Splash Screen on Startup</source>
-        <translation>Mostrar tela de &amp;abertura ao iniciar</translation>
+        <translation>Exibir tela de &amp;abertura ao iniciar</translation>
     </message>
     <message encoding="UTF-8">
         <source>Show Splashscreen</source>
-        <translation>Mostrar tela de abertura</translation>
+        <translation>Exibir tela de abertura</translation>
     </message>
     <message encoding="UTF-8">
         <source>Disable Data&amp;base Auto-Edit in Preview</source>
-        <translation>Desativar edição automática do &amp;banco de dados na visualização</translation>
+        <translation>Desativar edição automática do &amp;banco de dados na pré-visualização</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Documentation Path:</source>
@@ -4026,7 +4026,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message encoding="UTF-8">
         <source>Show &amp;Big Icons</source>
-        <translation>Mostrar ícones &amp;grandes</translation>
+        <translation>Exibir ícones &amp;grandes</translation>
     </message>
     <message encoding="UTF-8">
         <source>Big Icons</source>
@@ -4038,7 +4038,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message encoding="UTF-8">
         <source>Show Text Lab&amp;els</source>
-        <translation>Mostrar &amp;rótulos de texto</translation>
+        <translation>Exibir &amp;rótulos de texto</translation>
     </message>
     <message encoding="UTF-8">
         <source>Text Labels</source>
@@ -4046,7 +4046,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message encoding="UTF-8">
         <source>Shows textlabels in the toolbars when checked.</source>
-        <translation>Quando marcado, mostra rótulos de texto nas barras de ferramentas.</translation>
+        <translation>Quando marcado, exibe rótulos de texto nas barras de ferramentas.</translation>
     </message>
     <message encoding="UTF-8">
         <source>&amp;Help</source>
@@ -4073,7 +4073,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     <name>PreviewWidgetBase</name>
     <message encoding="UTF-8">
         <source>Preview Window</source>
-        <translation>Janela de visualização</translation>
+        <translation>Janela de pré-visualização</translation>
     </message>
     <message encoding="UTF-8">
         <source>ButtonGroup</source>
@@ -4354,11 +4354,11 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     <name>PropertyEditor</name>
     <message>
         <source>Reset property to its default value</source>
-        <translation>Restaurar propriedade para o valor padrão</translation>
+        <translation>Redefinir propriedade para o valor padrão</translation>
     </message>
     <message>
         <source>Click this button to reset the property to its default value</source>
-        <translation>Clique neste botão para restaurar a propriedade para o valor padrão</translation>
+        <translation>Clique neste botão para redefinir a propriedade para o valor padrão</translation>
     </message>
     <message>
         <source>Property Editor</source>
@@ -4428,7 +4428,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message>
         <source>Reset &apos;%1&apos; of &apos;%2&apos;</source>
-        <translation>Restaurar &apos;%1&apos; de &apos;%2&apos;</translation>
+        <translation>Redefinir &apos;%1&apos; de &apos;%2&apos;</translation>
     </message>
     <message>
         <source>&lt;p&gt;&lt;b&gt;TQWidget::%1&lt;/b&gt;&lt;/p&gt;&lt;p&gt;There is no documentation available for this property.&lt;/p&gt;</source>
@@ -4988,7 +4988,7 @@ nome &apos;%1&apos;. Escolha um novo nome de arquivo.</translation>
     </message>
     <message>
         <source>All Files (*)</source>
-        <translation>Todos os Arquivos (*)</translation>
+        <translation>Todos os arquivos (*)</translation>
     </message>
     <message>
         <source>Choose Images...</source>
