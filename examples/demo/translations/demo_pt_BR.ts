@@ -21,7 +21,7 @@
     </message>
     <message encoding="UTF-8">
         <source>forename</source>
-        <translation>nome</translation>
+        <translation>prenome</translation>
     </message>
     <message encoding="UTF-8">
         <source>surname ASC</source>
@@ -550,11 +550,11 @@ com a Trolltech se quiser atualizar para a edição Enterprise.</translation>
     <name>PrintPreview</name>
     <message encoding="UTF-8">
         <source>Print Preview</source>
-        <translation>Visualização de impressão</translation>
+        <translation>Pré-visualização de impressão</translation>
     </message>
     <message encoding="UTF-8">
         <source>Preview</source>
-        <translation>Visualização</translation>
+        <translation>Pré-visualização</translation>
     </message>
     <message encoding="UTF-8">
         <source>TextLabel1</source>
