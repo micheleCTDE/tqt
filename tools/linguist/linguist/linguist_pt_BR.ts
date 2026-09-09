@@ -169,15 +169,15 @@
     </message>
     <message>
         <source>This whole panel allows you to view and edit the translation of some source text.</source>
-        <translation>Este painel permite visualizar e editar a tradução de um texto-fonte.</translation>
+        <translation>Este painel permite exibir e editar a tradução de um texto-fonte.</translation>
     </message>
     <message>
         <source>This area shows the source text.</source>
-        <translation>Esta área mostra o texto-fonte.</translation>
+        <translation>Esta área exibe o texto-fonte.</translation>
     </message>
     <message>
         <source>This area shows a comment that may guide you, and the context in which the text occurs.</source>
-        <translation>Esta área mostra um comentário que pode orientar a tradução e o contexto em que o texto ocorre.</translation>
+        <translation>Esta área exibe um comentário que pode orientar a tradução e o contexto em que o texto ocorre.</translation>
     </message>
     <message>
         <source>This is where you can enter or modify the translation of some source text.</source>
