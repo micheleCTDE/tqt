@@ -75,6 +75,8 @@ TQ_EXPORT bool tqt_has_xft = false;
 TQt::HANDLE tqt_xft_handle(const TQFont &font)
 {
     TQFontEngine *engine = font.d->engineForScript( TQFontPrivate::defaultScript );
+    if (engine->type() == TQFontEngine::Multi)
+	engine = ((TQFontEngineMulti *)engine)->engine( 0 );
     if (engine->type() != TQFontEngine::Xft)
         return 0;
     return (long)static_cast<TQFontEngineXft *>(engine)->font();

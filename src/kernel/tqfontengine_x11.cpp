@@ -273,6 +273,22 @@ bool TQFontEngineMulti::addEngine( TQFontEngine *engine )
     return true;
 }
 
+TQFontEngine *TQFontEngineMulti::engineForString( const TQChar *string, int len,
+						  int *engineIndex )
+{
+    for ( int i = 0; i < _engineCount; ++i ) {
+	if ( _engines[i]->canRender( string, len ) ) {
+	    if ( engineIndex )
+		*engineIndex = i;
+	    return _engines[i];
+	}
+    }
+
+    if ( engineIndex )
+	*engineIndex = 0;
+    return _engineCount ? _engines[0] : 0;
+}
+
 void TQFontEngineMulti::draw( TQPainter *p, int x, int y, const TQTextEngine *textEngine,
 			      const TQScriptItem *si, int textFlags )
 {
@@ -1790,6 +1806,236 @@ static uint getCodepoint(const TQChar *str, int &i, const int len)
     return str[i].unicode();
 }
 
+// Store the fallback engine index in the high byte, leaving the remaining
+// bits for the glyph index. This mirrors the multi-engine XLFD approach.
+static glyph_t getXftGlyphIndex( TQFontEngineXft *engine, uint ucs4 )
+{
+    glyph_t glyph = 0;
+    if ( XftCharExists( 0, engine->font(), ucs4 ) )
+	glyph = XftCharIndex( 0, engine->font(), ucs4 );
+    if ( !glyph && engine->cmap() != -1 )
+	glyph = getAdobeCharIndex( engine->font(), engine->cmap(), ucs4 );
+    return glyph;
+}
+
+TQFontEngineMultiXft::TQFontEngineMultiXft( TQFontEngineXft *primary )
+    : TQFontEngineMulti( primary ), _fallbackMisses( 0 )
+{
+}
+
+TQFontEngineMultiXft::~TQFontEngineMultiXft()
+{
+    if ( _fallbackMisses )
+	FcCharSetDestroy( _fallbackMisses );
+}
+
+TQFontEngineXft *TQFontEngineMultiXft::fallbackEngine( uint ucs4, int *engineIndex )
+{
+    for ( int i = 1; i < engineCount(); ++i ) {
+	TQFontEngineXft *xft = (TQFontEngineXft *)engine( i );
+	if ( getXftGlyphIndex( xft, ucs4 ) ) {
+	    if ( engineIndex )
+		*engineIndex = i;
+	    return xft;
+	}
+    }
+
+    if ( _fallbackMisses && FcCharSetHasChar( _fallbackMisses, ucs4 ) )
+	return 0;
+
+    if ( engineCount() >= MaxEngines )
+	return 0;
+
+    TQFontEngineXft *primary = (TQFontEngineXft *)engine( 0 );
+    FcPattern *pattern = FcPatternDuplicate( primary->pattern() );
+    FcPatternDel( pattern, FC_FILE );
+    FcPatternDel( pattern, FC_INDEX );
+    FcPatternDel( pattern, FC_CHARSET );
+
+    FcCharSet *charset = FcCharSetCreate();
+    FcCharSetAddChar( charset, ucs4 );
+    FcPatternAddCharSet( pattern, FC_CHARSET, charset );
+    FcCharSetDestroy( charset );
+
+    FcConfigSubstitute( 0, pattern, FcMatchPattern );
+    FcDefaultSubstitute( pattern );
+
+    FcResult result;
+    FcFontSet *fonts = FcFontSort( 0, pattern, FcFalse, 0, &result );
+    if ( !fonts ) {
+	FcPatternDestroy( pattern );
+	return 0;
+    }
+
+    FcPattern *match = 0;
+    int passes = fontDef.fixedPitch ? 2 : 1;
+    for ( int pass = 0; pass < passes && !match; ++pass ) {
+	for ( int i = 0; i < fonts->nfont; ++i ) {
+	    FcCharSet *fontCharset = 0;
+	    if ( FcPatternGetCharSet( fonts->fonts[i], FC_CHARSET, 0,
+				      &fontCharset ) != FcResultMatch ||
+		 !FcCharSetHasChar( fontCharset, ucs4 ) )
+		continue;
+
+	    // Prefer a fixed-pitch fallback for a fixed-pitch primary font.
+	    // Fall back to any suitable font only if no such font is available.
+	    if ( fontDef.fixedPitch && pass == 0 ) {
+		int spacing = FC_PROPORTIONAL;
+		if ( FcPatternGetInteger( fonts->fonts[i], FC_SPACING, 0,
+				  &spacing ) != FcResultMatch ||
+		     spacing == FC_PROPORTIONAL )
+		    continue;
+	    }
+
+	    match = FcFontRenderPrepare( 0, pattern, fonts->fonts[i] );
+	    if ( match )
+		break;
+	}
+    }
+
+    FcFontSetDestroy( fonts );
+    FcPatternDestroy( pattern );
+    if ( !match ) {
+	if ( !_fallbackMisses )
+	    _fallbackMisses = FcCharSetCreate();
+	if ( _fallbackMisses )
+	    FcCharSetAddChar( _fallbackMisses, ucs4 );
+	return 0;
+    }
+
+    XftPattern *fontPattern = XftPatternDuplicate( match );
+    XftFont *font = XftFontOpenPattern( TQPaintDevice::x11AppDisplay(),
+				       fontPattern );
+    if ( !font ) {
+	FcPatternDestroy( match );
+	return 0;
+    }
+
+    TQFontEngineXft *fallback = new TQFontEngineXft( font, match, 0 );
+    fallback->fontDef = fontDef;
+    fallback->setScale( scale() );
+
+    glyph_t glyph = getXftGlyphIndex( fallback, ucs4 );
+    if ( !glyph || glyph > GlyphIndexMask ) {
+	delete fallback;
+	return 0;
+    }
+
+    if ( !addEngine( fallback ) ) {
+	delete fallback;
+	return 0;
+    }
+
+    if ( engineIndex )
+	*engineIndex = engineCount() - 1;
+    return fallback;
+}
+
+TQFontEngine *TQFontEngineMultiXft::engineForString( const TQChar *string, int len,
+						     int *engineIndex )
+{
+    for ( int i = 0; i < engineCount(); ++i ) {
+	if ( engine( i )->canRender( string, len ) ) {
+	    if ( engineIndex )
+		*engineIndex = i;
+	    return engine( i );
+	}
+    }
+
+    if ( engineCount() >= MaxEngines ) {
+	if ( engineIndex )
+	    *engineIndex = 0;
+	return engine( 0 );
+    }
+
+    TQFontEngineXft *primary = (TQFontEngineXft *)engine( 0 );
+    FcPattern *pattern = FcPatternDuplicate( primary->pattern() );
+    FcPatternDel( pattern, FC_FILE );
+    FcPatternDel( pattern, FC_INDEX );
+    FcPatternDel( pattern, FC_CHARSET );
+
+    FcCharSet *charset = FcCharSetCreate();
+    for ( int i = 0; i < len; ++i ) {
+	uint uc = getCodepoint( string, i, len );
+	if ( uc == 0xa0 )
+	    uc = 0x20;
+	FcCharSetAddChar( charset, uc );
+    }
+    FcPatternAddCharSet( pattern, FC_CHARSET, charset );
+
+    FcConfigSubstitute( 0, pattern, FcMatchPattern );
+    FcDefaultSubstitute( pattern );
+
+    FcResult result;
+    FcFontSet *fonts = FcFontSort( 0, pattern, FcFalse, 0, &result );
+    if ( !fonts ) {
+	FcCharSetDestroy( charset );
+	FcPatternDestroy( pattern );
+	if ( engineIndex )
+	    *engineIndex = 0;
+	return engine( 0 );
+    }
+
+    FcPattern *match = 0;
+    int passes = fontDef.fixedPitch ? 2 : 1;
+    for ( int pass = 0; pass < passes && !match; ++pass ) {
+	for ( int i = 0; i < fonts->nfont; ++i ) {
+	    FcCharSet *fontCharset = 0;
+	    if ( FcPatternGetCharSet( fonts->fonts[i], FC_CHARSET, 0,
+				      &fontCharset ) != FcResultMatch ||
+		 !FcCharSetIsSubset( charset, fontCharset ) )
+		continue;
+
+	    if ( fontDef.fixedPitch && pass == 0 ) {
+		int spacing = FC_PROPORTIONAL;
+		if ( FcPatternGetInteger( fonts->fonts[i], FC_SPACING, 0,
+					  &spacing ) != FcResultMatch ||
+		     spacing == FC_PROPORTIONAL )
+		    continue;
+	    }
+
+	    match = FcFontRenderPrepare( 0, pattern, fonts->fonts[i] );
+	    if ( match )
+		break;
+	}
+    }
+
+    FcFontSetDestroy( fonts );
+    FcPatternDestroy( pattern );
+    FcCharSetDestroy( charset );
+
+    if ( !match ) {
+	if ( engineIndex )
+	    *engineIndex = 0;
+	return engine( 0 );
+    }
+
+    XftPattern *fontPattern = XftPatternDuplicate( match );
+    XftFont *font = XftFontOpenPattern( TQPaintDevice::x11AppDisplay(),
+				       fontPattern );
+    if ( !font ) {
+	FcPatternDestroy( match );
+	if ( engineIndex )
+	    *engineIndex = 0;
+	return engine( 0 );
+    }
+
+    TQFontEngineXft *fallback = new TQFontEngineXft( font, match, 0 );
+    fallback->fontDef = fontDef;
+    fallback->setScale( scale() );
+
+    if ( !fallback->canRender( string, len ) || !addEngine( fallback ) ) {
+	delete fallback;
+	if ( engineIndex )
+	    *engineIndex = 0;
+	return engine( 0 );
+    }
+
+    if ( engineIndex )
+	*engineIndex = engineCount() - 1;
+    return fallback;
+}
+
 TQFontEngine::Error TQFontEngineXft::stringToCMap( const TQChar *str, int len, glyph_t *glyphs, advance_t *advances, int *nglyphs, bool mirrored ) const
 {
     if ( *nglyphs < len ) {
@@ -1806,13 +2052,7 @@ TQFontEngine::Error TQFontEngineXft::stringToCMap( const TQChar *str, int len, g
 	    uc = ::mirroredChar(uc).unicode();
 	glyphs[glyph_pos] = uc < cmapCacheSize ? cmapCache[uc] : 0;
 	if ( !glyphs[glyph_pos] ) {
-	    glyph_t glyph = 0;
-	    if (XftCharExists(nullptr, _font, uc)) {
-		glyph = XftCharIndex(nullptr, _font, uc);
-	    }
-	    if ( !glyph && _cmap != -1 ) {
-		glyph = getAdobeCharIndex(_font, _cmap, uc);
-	    }
+	    glyph_t glyph = getXftGlyphIndex( (TQFontEngineXft *)this, uc );
 	    if ( glyph ) {
 		glyphs[glyph_pos] = glyph;
 		if ( uc < cmapCacheSize ) {
@@ -1832,22 +2072,90 @@ TQFontEngine::Error TQFontEngineXft::stringToCMap( const TQChar *str, int len, g
     return NoError;
 }
 
+TQFontEngine::Error TQFontEngineMultiXft::stringToCMap( const TQChar *str, int len,
+        glyph_t *glyphs, advance_t *advances, int *nglyphs, bool mirrored ) const
+{
+    if ( *nglyphs < len ) {
+	*nglyphs = len;
+	return OutOfMemory;
+    }
+
+    TQFontEngineXft *primary = (TQFontEngineXft *)engine( 0 );
+    int glyph_pos = 0;
+    for ( int i = 0; i < len; ++i ) {
+	uint uc = getCodepoint(str, i, len);
+	if ( uc == 0xa0 )
+	    uc = 0x20;
+	if ( mirrored )
+	    uc = ::mirroredChar(uc).unicode();
+
+	glyph_t glyph = getXftGlyphIndex( primary, uc );
+	int engineIndex = 0;
+	if ( !glyph ) {
+	    TQFontEngineXft *fallback =
+		((TQFontEngineMultiXft *)this)->fallbackEngine( uc, &engineIndex );
+	    if ( fallback )
+		glyph = getXftGlyphIndex( fallback, uc );
+	}
+
+	glyphs[glyph_pos] = glyph ? encodeGlyph( engineIndex, glyph ) : 0;
+	++glyph_pos;
+    }
+
+    if ( advances ) {
+	int start = 0;
+	while ( start < glyph_pos ) {
+	    int which = engineIndex( glyphs[start] );
+	    if ( which >= engineCount() )
+		which = 0;
+	    int end = start + 1;
+	    while ( end < glyph_pos ) {
+		int next = engineIndex( glyphs[end] );
+		if ( next >= engineCount() )
+		    next = 0;
+		if ( next != which )
+		    break;
+		++end;
+	    }
+
+	    glyph_t saved[256];
+	    glyph_t *plain = saved;
+	    if ( end - start > 256 )
+		plain = (glyph_t *)malloc( (end - start) * sizeof( glyph_t ) );
+	    if ( !plain )
+		return OutOfMemory;
+	    for ( int j = start; j < end; ++j )
+		plain[j - start] = plainGlyph( glyphs[j] );
+	    ((TQFontEngineXft *)engine( which ))->recalcAdvances( end - start, plain, advances + start );
+	    if ( plain != saved )
+		free( plain );
+
+	    start = end;
+	}
+    }
+
+    *nglyphs = glyph_pos;
+    return NoError;
+}
+
 void TQFontEngineXft::recalcAdvances( int len, glyph_t *glyphs, advance_t *advances ) const
 {
     for ( int i = 0; i < len; i++ ) {
-	FT_UInt glyph = *(glyphs + i);
-	advances[i] = (glyph < widthCacheSize) ? widthCache[glyph] : 0;
+	glyph_t plainGlyph = glyphs[i];
+	advances[i] = (plainGlyph < widthCacheSize) ? widthCache[plainGlyph] : 0;
 	if ( !advances[i] ) {
 	    XGlyphInfo gi;
-	    XftGlyphExtents( TQPaintDevice::x11AppDisplay(), _font, &glyph, 1, &gi );
+	    FT_UInt ftGlyph = plainGlyph;
+	    XftGlyphExtents( TQPaintDevice::x11AppDisplay(), _font,
+			     &ftGlyph, 1, &gi );
 	    advances[i] = gi.xOff;
-	    if ( glyph < widthCacheSize && gi.xOff > 0 && gi.xOff < 0x100 )
-		((TQFontEngineXft *)this)->widthCache[glyph] = gi.xOff;
+	    if ( plainGlyph < widthCacheSize && gi.xOff > 0 && gi.xOff < 0x100 )
+		((TQFontEngineXft *)this)->widthCache[plainGlyph] = gi.xOff;
 	}
-	if ( _scale != 1. ) {
-	    for ( int i = 0; i < len; i++ )
-		advances[i] = tqRound(advances[i]*_scale);
-	}
+    }
+    if ( _scale != 1. ) {
+	for ( int i = 0; i < len; i++ )
+	    advances[i] = tqRound(advances[i]*_scale);
     }
 }
 
@@ -2249,6 +2557,32 @@ bool TQFontEngineXft::canRender( const TQChar *string, int len )
 	    }
 	}
     }
+
+    return allExist;
+}
+
+bool TQFontEngineMultiXft::canRender( const TQChar *string, int len )
+{
+    glyph_t glyphs[256];
+    int nglyphs = 255;
+    glyph_t *g = glyphs;
+    if ( stringToCMap( string, len, g, 0, &nglyphs, false ) == OutOfMemory ) {
+	g = (glyph_t *)malloc( nglyphs * sizeof( glyph_t ) );
+	if ( !g )
+	    return false;
+	stringToCMap( string, len, g, 0, &nglyphs, false );
+    }
+
+    bool allExist = true;
+    for ( int i = 0; i < nglyphs; ++i ) {
+	if ( !g[i] ) {
+	    allExist = false;
+	    break;
+	}
+    }
+
+    if ( g != glyphs )
+	free( g );
 
     return allExist;
 }

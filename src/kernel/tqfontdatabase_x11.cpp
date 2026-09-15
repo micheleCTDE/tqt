@@ -1387,7 +1387,8 @@ TQFontEngine *loadEngine( TQFont::Script script,
 	if ( ! xftfs ) // Xft couldn't find a font?
 	    return nullptr;
 
-	TQFontEngine *fe = new TQFontEngineXft( xftfs, result, symbol ? 1 : 0 );
+	TQFontEngine *fe = new TQFontEngineMultiXft(
+	        new TQFontEngineXft( xftfs, result, symbol ? 1 : 0 ) );
 	if (fp->paintdevice
 	    && TQPaintDeviceMetrics(fp->paintdevice).logicalDpiY() != TQPaintDevice::x11AppDpiY()) {
 	    double px;
@@ -1682,24 +1683,26 @@ static TQFontEngine *loadFontConfigFont(const TQFontPrivate *fp, const TQFontDef
 	    // Xft couldn't find a font?
 	    tqDebug("couldn't open fontconfigs chosen font with Xft!!!");
 	} else {
-	    fe = new TQFontEngineXft( xftfs, result, 0 );
+	    TQFontEngineXft *xft = new TQFontEngineXft( xftfs, result, 0 );
 	    if (fp->paintdevice
 		&& TQPaintDeviceMetrics(fp->paintdevice).logicalDpiY() != TQPaintDevice::x11AppDpiY()) {
 		double px;
 		XftPatternGetDouble(result, XFT_PIXEL_SIZE, 0, &px);
 		scale = request.pixelSize/px;
 	    }
-	    fe->setScale( scale );
-	    fe->fontDef = request;
-	    if ( script != TQFont::Unicode && !canRender(fe, script) ) {
+	    xft->setScale( scale );
+	    xft->fontDef = request;
+	    if ( script != TQFont::Unicode && !canRender(xft, script) ) {
 		FM_DEBUG( "  WARN: font loaded cannot render samples" );
-		delete fe;
-		fe = nullptr;
+		delete xft;
+		xft = nullptr;
 	    }else
-		FM_DEBUG( "  USE: %s", fe->fontDef.family.latin1() );
+		FM_DEBUG( "  USE: %s", xft->fontDef.family.latin1() );
+	    if ( xft )
+		fe = new TQFontEngineMultiXft( xft );
 	}
 	if (fe) {
-            TQFontEngineXft *xft = (TQFontEngineXft *)fe;
+            TQFontEngineXft *xft = (TQFontEngineXft *)((TQFontEngineMulti *)fe)->engine( 0 );
             char *family;
             if (XftPatternGetString(xft->pattern(), XFT_FAMILY, 0, &family) == XftResultMatch)
                 xft->fontDef.family = TQString::fromUtf8(family);
@@ -1721,6 +1724,7 @@ static TQFontEngine *loadFontConfigFont(const TQFontPrivate *fp, const TQFontDef
 	    xft->fontDef.fixedPitch = spacing != XFT_PROPORTIONAL;
 
             xft->fontDef.ignorePitch = false;
+            fe->fontDef = xft->fontDef;
 	    break;
         }
     }

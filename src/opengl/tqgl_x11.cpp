@@ -948,6 +948,9 @@ void TQGLContext::generateFontDisplayLists( const TQFont & fnt, int listBase )
     TQFontEngine *engine = f.d->engineForScript(TQFont::Latin);
 
 #ifndef TQT_NO_XFTFREETYPE
+    if(engine->type() == TQFontEngine::Multi)
+	engine = ((TQFontEngineMulti *) engine)->engine(0);
+
     if(engine->type() == TQFontEngine::Xft) {
 	qgl_use_font((TQFontEngineXft *) engine, 0, 256, listBase);
 	return;

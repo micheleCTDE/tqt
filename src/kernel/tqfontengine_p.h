@@ -175,6 +175,8 @@ public:
     int engineCount() const { return _engineCount; }
     TQFontEngine *engine( int at ) const;
     bool addEngine( TQFontEngine *engine );
+    virtual TQFontEngine *engineForString( const TQChar *string, int len,
+					   int *engineIndex );
 
     static glyph_t encodeGlyph( int engine, glyph_t glyph )
     {
@@ -377,6 +379,25 @@ private:
     enum { widthCacheSize = 0x800, cmapCacheSize = 0x500 };
     unsigned char widthCache[widthCacheSize];
     glyph_t cmapCache[cmapCacheSize];
+};
+
+class TQFontEngineMultiXft : public TQFontEngineMulti
+{
+public:
+    TQFontEngineMultiXft( TQFontEngineXft *primary );
+    ~TQFontEngineMultiXft();
+
+    Error stringToCMap( const TQChar *str, int len, glyph_t *glyphs,
+			advance_t *advances, int *nglyphs, bool mirrored ) const;
+
+    bool canRender( const TQChar *string,  int len );
+    TQFontEngine *engineForString( const TQChar *string, int len,
+				   int *engineIndex );
+
+private:
+    TQFontEngineXft *fallbackEngine( uint ucs4, int *engineIndex );
+
+    FcCharSet *_fallbackMisses;
 };
 #endif
 
