@@ -82,6 +82,8 @@ public:
 
 	// Apple MacOS types
 	Mac,
+
+	Multi
     };
 
     TQFontEngine() {
@@ -160,6 +162,81 @@ public:
 #ifdef TQ_WS_X11
     TransformedFont *transformed_fonts;
 #endif
+};
+#endif // WIN || X11 || MAC
+
+#if defined( TQ_WS_X11 ) || defined( TQ_WS_WIN ) || defined( TQ_WS_MAC )
+class TQFontEngineMulti : public TQFontEngine
+{
+public:
+    TQFontEngineMulti( TQFontEngine *primary );
+    virtual ~TQFontEngineMulti();
+
+    int engineCount() const { return _engineCount; }
+    TQFontEngine *engine( int at ) const;
+    bool addEngine( TQFontEngine *engine );
+
+    static glyph_t encodeGlyph( int engine, glyph_t glyph )
+    {
+	if ( engine <= 0 )
+	    return glyph & GlyphIndexMask;
+	if ( engine >= MaxEngines )
+	    return 0;
+	if ( glyph > GlyphIndexMask )
+	    return 0;
+	return ( (glyph_t)engine << EngineIndexShift ) | glyph;
+    }
+    static void decodeGlyph( glyph_t glyph, int *engine, glyph_t *plainGlyph )
+    {
+	if ( engine )
+	    *engine = engineIndex( glyph );
+	if ( plainGlyph )
+	    *plainGlyph = glyph & GlyphIndexMask;
+    }
+    static int engineIndex( glyph_t glyph )
+    { return glyph >> EngineIndexShift; }
+    static glyph_t plainGlyph( glyph_t glyph )
+    { return glyph & GlyphIndexMask; }
+
+    void draw( TQPainter *p, int x, int y, const TQTextEngine *engine,
+	       const TQScriptItem *si, int textFlags );
+
+    virtual glyph_metrics_t boundingBox( const glyph_t *glyphs,
+					 const advance_t *advances,
+					 const qoffset_t *offsets, int numGlyphs );
+    glyph_metrics_t boundingBox( glyph_t glyph );
+
+    int ascent() const;
+    int descent() const;
+    int leading() const;
+    int lineThickness() const;
+    int underlinePosition() const;
+    int maxCharWidth() const;
+    int minLeftBearing() const;
+    int minRightBearing() const;
+
+#ifdef TQ_WS_X11
+    int cmap() const;
+#endif
+    const char *name() const;
+
+    bool canRender( const TQChar *string,  int len );
+
+    void setScale( double scale );
+    double scale() const;
+    Type type() const { return Multi; }
+
+protected:
+    enum {
+	EngineArrayInc = 4,
+	GlyphIndexMask = 0x00ffffff,
+	EngineIndexShift = 24,
+	MaxEngines = 256
+    };
+
+    TQFontEngine **_engines;
+    int _engineCount;
+    int _engineAlloc;
 };
 #endif // WIN || X11 || MAC
 

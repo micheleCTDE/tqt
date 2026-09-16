@@ -223,6 +223,255 @@ int TQFontEngine::underlinePosition() const
 }
 
 // ------------------------------------------------------------------
+// The multi font engine
+// ------------------------------------------------------------------
+
+TQFontEngineMulti::TQFontEngineMulti( TQFontEngine *primary )
+{
+    _engineAlloc = EngineArrayInc;
+    _engines = new TQFontEngine*[_engineAlloc];
+    _engines[0] = primary;
+    _engineCount = primary ? 1 : 0;
+    cache_cost = primary ? primary->cache_cost : 0;
+    if ( primary )
+	fontDef = primary->fontDef;
+}
+
+TQFontEngineMulti::~TQFontEngineMulti()
+{
+    for ( int i = 0; i < _engineCount; ++i ) {
+	delete _engines[i];
+	_engines[i] = 0;
+    }
+    delete [] _engines;
+    _engines = 0;
+}
+
+TQFontEngine *TQFontEngineMulti::engine( int at ) const
+{
+    if ( at < 0 || at >= _engineCount )
+	return 0;
+    return _engines[at];
+}
+
+bool TQFontEngineMulti::addEngine( TQFontEngine *engine )
+{
+    if ( !engine || _engineCount >= MaxEngines )
+	return false;
+
+    if ( _engineCount == _engineAlloc ) {
+	_engineAlloc += EngineArrayInc;
+	TQFontEngine **engines = new TQFontEngine*[_engineAlloc];
+	for ( int i = 0; i < _engineCount; ++i )
+	    engines[i] = _engines[i];
+	delete [] _engines;
+	_engines = engines;
+    }
+
+    _engines[_engineCount++] = engine;
+    cache_cost += engine->cache_cost;
+    return true;
+}
+
+void TQFontEngineMulti::draw( TQPainter *p, int x, int y, const TQTextEngine *textEngine,
+			      const TQScriptItem *si, int textFlags )
+{
+    if ( !si->num_glyphs || !_engineCount )
+	return;
+
+    glyph_t *glyphs = textEngine->glyphs( si );
+    advance_t *advances = textEngine->advances( si );
+    if ( textFlags != 0 )
+	drawLines( p, _engines[0], y, x, si->width, textFlags );
+
+    if ( si->isSpace )
+	return;
+
+    bool rtl = si->analysis.bidiLevel % 2;
+    int pos = rtl ? si->num_glyphs : 0;
+    while ( rtl ? pos > 0 : pos < si->num_glyphs ) {
+	int start;
+	int end;
+	int which;
+	if ( rtl ) {
+	    end = pos;
+	    start = end - 1;
+	    which = engineIndex( glyphs[start] );
+	    if ( which >= _engineCount )
+		which = 0;
+	    while ( start > 0 ) {
+		int next = engineIndex( glyphs[start - 1] );
+		if ( next >= _engineCount )
+		    next = 0;
+		if ( next != which )
+		    break;
+		--start;
+	    }
+	    pos = start;
+	} else {
+	    start = pos;
+	    which = engineIndex( glyphs[start] );
+	    if ( which >= _engineCount )
+		which = 0;
+	    end = start + 1;
+	    while ( end < si->num_glyphs ) {
+		int next = engineIndex( glyphs[end] );
+		if ( next >= _engineCount )
+		    next = 0;
+		if ( next != which )
+		    break;
+		++end;
+	    }
+	    pos = end;
+	}
+
+	for ( int i = start; i < end; ++i )
+	    glyphs[i] = plainGlyph( glyphs[i] );
+
+	TQScriptItem run = *si;
+	run.glyph_data_offset = si->glyph_data_offset + start;
+	run.num_glyphs = end - start;
+	_engines[which]->draw( p, x, y, textEngine, &run, 0 );
+
+	for ( int i = start; i < end; ++i ) {
+	    glyphs[i] = encodeGlyph( which, glyphs[i] );
+	    x += advances[i];
+	}
+    }
+}
+
+glyph_metrics_t TQFontEngineMulti::boundingBox( const glyph_t *glyphs,
+						const advance_t *advances,
+						const qoffset_t *offsets, int numGlyphs )
+{
+    if ( numGlyphs <= 0 || !_engineCount )
+	return glyph_metrics_t();
+
+    glyph_metrics_t overall;
+    int xmax = 0;
+    int ymax = 0;
+    glyph_t *plainGlyphs = (glyph_t *)malloc( numGlyphs * sizeof( glyph_t ) );
+    if ( !plainGlyphs )
+	return overall;
+
+    int start = 0;
+    while ( start < numGlyphs ) {
+	int which = engineIndex( glyphs[start] );
+	if ( which >= _engineCount )
+	    which = 0;
+	int end = start + 1;
+	plainGlyphs[start] = plainGlyph( glyphs[start] );
+	while ( end < numGlyphs ) {
+	    int next = engineIndex( glyphs[end] );
+	    if ( next >= _engineCount )
+		next = 0;
+	    if ( next != which )
+		break;
+	    plainGlyphs[end] = plainGlyph( glyphs[end] );
+	    ++end;
+	}
+
+	glyph_metrics_t gm =
+	    _engines[which]->boundingBox( plainGlyphs + start,
+					  advances + start,
+					  offsets + start,
+					  end - start );
+	int x = overall.xoff + gm.x;
+	int y = overall.yoff + gm.y;
+	overall.x = TQMIN( overall.x, x );
+	overall.y = TQMIN( overall.y, y );
+	xmax = TQMAX( xmax, overall.xoff + gm.x + gm.width );
+	ymax = TQMAX( ymax, overall.yoff + gm.y + gm.height );
+	overall.xoff += gm.xoff;
+	overall.yoff += gm.yoff;
+
+	start = end;
+    }
+
+    free( plainGlyphs );
+
+    overall.height = ymax - overall.y;
+    overall.width = xmax - overall.x;
+    return overall;
+}
+
+glyph_metrics_t TQFontEngineMulti::boundingBox( glyph_t glyph )
+{
+    int which = engineIndex( glyph );
+    if ( which >= _engineCount )
+	which = 0;
+    return _engines[which]->boundingBox( plainGlyph( glyph ) );
+}
+
+int TQFontEngineMulti::ascent() const
+{
+    return _engineCount ? _engines[0]->ascent() : 0;
+}
+
+int TQFontEngineMulti::descent() const
+{
+    return _engineCount ? _engines[0]->descent() : 0;
+}
+
+int TQFontEngineMulti::leading() const
+{
+    return _engineCount ? _engines[0]->leading() : 0;
+}
+
+int TQFontEngineMulti::lineThickness() const
+{
+    return _engineCount ? _engines[0]->lineThickness() : TQFontEngine::lineThickness();
+}
+
+int TQFontEngineMulti::underlinePosition() const
+{
+    return _engineCount ? _engines[0]->underlinePosition() : TQFontEngine::underlinePosition();
+}
+
+int TQFontEngineMulti::maxCharWidth() const
+{
+    return _engineCount ? _engines[0]->maxCharWidth() : 0;
+}
+
+int TQFontEngineMulti::minLeftBearing() const
+{
+    return _engineCount ? _engines[0]->minLeftBearing() : 0;
+}
+
+int TQFontEngineMulti::minRightBearing() const
+{
+    return _engineCount ? _engines[0]->minRightBearing() : 0;
+}
+
+#ifdef TQ_WS_X11
+int TQFontEngineMulti::cmap() const
+{
+    return _engineCount ? _engines[0]->cmap() : -1;
+}
+#endif
+
+const char *TQFontEngineMulti::name() const
+{
+    return _engineCount ? _engines[0]->name() : "null";
+}
+
+bool TQFontEngineMulti::canRender( const TQChar *string, int len )
+{
+    return _engineCount ? _engines[0]->canRender( string, len ) : false;
+}
+
+void TQFontEngineMulti::setScale( double scale )
+{
+    for ( int i = 0; i < _engineCount; ++i )
+	_engines[i]->setScale( scale );
+}
+
+double TQFontEngineMulti::scale() const
+{
+    return _engineCount ? _engines[0]->scale() : 1.;
+}
+
+// ------------------------------------------------------------------
 // The box font engine
 // ------------------------------------------------------------------
 
