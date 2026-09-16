@@ -2620,7 +2620,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message>
         <source>&amp;Source...</source>
-        <translation>&amp;Fonte...</translation>
+        <translation>&amp;Código-fonte...</translation>
     </message>
     <message>
         <source>Opens an editor to edit the source of the form</source>
@@ -4184,7 +4184,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message encoding="UTF-8">
         <source>For&amp;ms and Sources:</source>
-        <translation>For&amp;mulários e fontes:</translation>
+        <translation>For&amp;mulários e códigos-fonte:</translation>
     </message>
     <message encoding="UTF-8">
         <source>Filename</source>
@@ -4965,7 +4965,7 @@ nome &apos;%1&apos;. Escolha um novo nome de arquivo.</translation>
     </message>
     <message>
         <source>&amp;Open form source...</source>
-        <translation>&amp;Abrir fonte do formulário...</translation>
+        <translation>&amp;Abrir código-fonte do formulário...</translation>
     </message>
 </context>
 <context>
