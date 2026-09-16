@@ -85,6 +85,47 @@ void TQTextEngine::shape( int item ) const
     si.num_glyphs = 0;
 
     if ( si.fontEngine && si.fontEngine != (TQFontEngine*)-1 ) {
+	if ( si.fontEngine->type() == TQFontEngine::Multi &&
+	     scriptEngines[script].shape != scriptEngines[TQFont::Latin].shape ) {
+	    TQFontEngineMulti *multi = (TQFontEngineMulti *)si.fontEngine;
+	    int which = 0;
+	    TQFontEngine *engine =
+		multi->engineForString( string.unicode() + si.position,
+					length( item ), &which );
+	    if ( !engine )
+		engine = multi->engine( 0 );
+
+	    TQShaperItem shaper_item;
+	    shaper_item.script = si.analysis.script;
+	    shaper_item.string = &string;
+	    shaper_item.from = si.position;
+	    shaper_item.length = length(item);
+	    shaper_item.font = engine;
+	    shaper_item.num_glyphs = TQMAX(int(num_glyphs - used), shaper_item.length);
+	    shaper_item.flags = si.analysis.bidiLevel % 2 ? RightToLeft : 0;
+	    shaper_item.has_positioning = false;
+
+	    while (1) {
+		ensureSpace(shaper_item.num_glyphs);
+		shaper_item.num_glyphs = num_glyphs - used;
+		shaper_item.glyphs = glyphs(&si);
+		shaper_item.advances = advances(&si);
+		shaper_item.offsets = offsets(&si);
+		shaper_item.attributes = glyphAttributes(&si);
+		shaper_item.log_clusters = logClusters(&si);
+		if (scriptEngines[shaper_item.script].shape(&shaper_item))
+		    break;
+	    }
+
+	    for ( int g = 0; g < shaper_item.num_glyphs; ++g )
+		shaper_item.glyphs[g] =
+		    TQFontEngineMulti::encodeGlyph( which, shaper_item.glyphs[g] );
+
+	    si.num_glyphs = shaper_item.num_glyphs;
+	    si.hasPositioning = shaper_item.has_positioning;
+	    goto shaped;
+	}
+
         TQShaperItem shaper_item;
         shaper_item.script = si.analysis.script;
         shaper_item.string = &string;
@@ -111,6 +152,7 @@ void TQTextEngine::shape( int item ) const
         si.num_glyphs = shaper_item.num_glyphs;
         si.hasPositioning = shaper_item.has_positioning;
     }
+shaped:
     ((TQTextEngine *)this)->used += si.num_glyphs;
 
     si.width = 0;
@@ -123,4 +165,3 @@ void TQTextEngine::shape( int item ) const
 
     return;
 }
-
