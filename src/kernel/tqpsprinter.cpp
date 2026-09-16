@@ -2411,6 +2411,9 @@ TQPSPrinterFontTTF::TQPSPrinterFontTTF(const TQFontEngine *f, TQByteArray& d)
   uni2glyphSetup();
 }
 
+static void drawMultiEngineTTF( TQTextStream &stream, const TQPoint &p,
+        TQTextEngine *engine, int item, const TQString &text,
+        TQPSPrinterPrivate *d, TQPainter *paint );
 
 void TQPSPrinterFontTTF::drawText( TQTextStream &stream, const TQPoint &p, TQTextEngine *engine, int item,
 				  const TQString &text, TQPSPrinterPrivate *d, TQPainter *paint)
@@ -2418,6 +2421,10 @@ void TQPSPrinterFontTTF::drawText( TQTextStream &stream, const TQPoint &p, TQTex
     // we draw glyphs here to get correct shaping of arabic and indic
     TQScriptItem &si = engine->items[item];
     engine->shape( item );
+    if ( si.fontEngine && si.fontEngine->type() == TQFontEngine::Multi ) {
+	drawMultiEngineTTF( stream, p, engine, item, text, d, paint );
+	return;
+    }
     int len = si.num_glyphs;
 
     int x = p.x() + si.x;
@@ -4884,6 +4891,8 @@ TQString TQPSPrinterFontSimplifiedChinese::extension() const
 class TQPSPrinterFont {
 public:
   TQPSPrinterFont(const TQFont& f, int script, TQPSPrinterPrivate *priv);
+  TQPSPrinterFont(const TQFont& f, const TQFontEngine *engine, int script,
+          TQPSPrinterPrivate *priv);
   ~TQPSPrinterFont();
   TQString postScriptFontName()     { return p->postScriptFontName(); }
     TQString defineFont( TQTextStream &stream, const TQString &ps, const TQFont &f, const TQString &key,
@@ -4893,6 +4902,7 @@ public:
     TQPSPrinterFontPrivate *handle() { return p; }
     TQString xfontname;
 private:
+  void init(const TQFont& f, const TQFontEngine *engine, int script, TQPSPrinterPrivate *priv);
   TQByteArray       data;
   TQPSPrinterFontPrivate* p;
 };
@@ -4907,12 +4917,29 @@ TQPSPrinterFont::~TQPSPrinterFont()
 TQPSPrinterFont::TQPSPrinterFont(const TQFont &f, int script, TQPSPrinterPrivate *priv)
     : p(nullptr)
 {
+    init( f, f.d->engineForScript( (TQFont::Script) script ), script, priv );
+}
+
+TQPSPrinterFont::TQPSPrinterFont(const TQFont &f, const TQFontEngine *engine,
+        int script, TQPSPrinterPrivate *priv)
+    : p(nullptr)
+{
+    init( f, engine, script, priv );
+}
+
+void TQPSPrinterFont::init(const TQFont &f, const TQFontEngine *engine,
+        int script, TQPSPrinterPrivate *priv)
+{
+    Q_UNUSED( f );
+
+    if ( engine && engine->type() == TQFontEngine::Multi )
+	engine = ((const TQFontEngineMulti *)engine)->engine( 0 );
+
     TQString fontfilename;
     TQString fontname;
 
     enum { NONE, PFB, PFA, TTF } type = NONE;
 
-    TQFontEngine *engine = f.d->engineForScript( (TQFont::Script) script );
     xfontname = makePSFontName( engine );
 
 #if defined( TQ_WS_X11 )
@@ -4921,7 +4948,7 @@ TQPSPrinterFont::TQPSPrinterFont(const TQFont &f, int script, TQPSPrinterPrivate
 
 #ifndef TQT_NO_XFTFREETYPE
     if ( tqt_has_xft && engine && engine->type() == TQFontEngine::Xft ) {
-        XftPattern *pattern = static_cast<TQFontEngineXft *>( engine )->pattern();
+        XftPattern *pattern = static_cast<const TQFontEngineXft *>( engine )->pattern();
         char *filename = nullptr;
         XftPatternGetString (pattern, XFT_FILE, 0, &filename);
         //tqDebug("filename for font is '%s'", filename);
@@ -5136,6 +5163,145 @@ TQPSPrinterFont::TQPSPrinterFont(const TQFont &f, int script, TQPSPrinterPrivate
 }
 
 // ================= END OF PS FONT METHODS ============
+
+static TQPSPrinterFontPrivate *setEngineFont( TQTextStream &stream, const TQFont &f,
+        const TQFontEngine *engine, int script, TQPSPrinterPrivate *d )
+{
+    TQPSPrinterFont ff( f, engine, script, d );
+    TQString ps = ff.postScriptFontName();
+
+    TQString key = ff.xfontname;
+    if ( f.pointSize() != -1 )
+	key += " " + toString( f.pointSize() );
+    else
+	key += " px" + toString( f.pixelSize() );
+
+    TQString *tmp;
+    if ( !d->buffer )
+	tmp = d->pageFontNames.find( key );
+    else
+	tmp = d->headerFontNames.find( key );
+
+    TQString fontName;
+    if ( tmp )
+	fontName = *tmp;
+    if ( fontName.isEmpty() )
+	fontName = ff.defineFont( d->pageStream, ps, f, key, d );
+    stream << fontName << " F\n";
+
+    ps.append( ' ' );
+    ps.prepend( ' ' );
+    if ( !d->fontsUsed.contains( ps ) )
+	d->fontsUsed += ps;
+
+    d->currentFontFile = ff.handle();
+    return d->currentFontFile;
+}
+
+static void drawMultiEngineTTF( TQTextStream &stream, const TQPoint &p,
+        TQTextEngine *engine, int item, const TQString &,
+        TQPSPrinterPrivate *d, TQPainter *paint )
+{
+    TQScriptItem &si = engine->items[item];
+    TQFontEngineMulti *multi = (TQFontEngineMulti *)si.fontEngine;
+    glyph_t *glyphs = engine->glyphs( &si );
+    advance_t *advances = engine->advances( &si );
+    qoffset_t *offsets = engine->offsets( &si );
+
+    int y = p.y() + si.y;
+    if ( y != d->textY || d->textY == 0 )
+	stream << y << " Y\n";
+    d->textY = y;
+
+    int runX = 0;
+    int pos = si.analysis.bidiLevel % 2 ? si.num_glyphs : 0;
+    while ( si.analysis.bidiLevel % 2 ? pos > 0 : pos < si.num_glyphs ) {
+	int start;
+	int end;
+	int which;
+	if ( si.analysis.bidiLevel % 2 ) {
+	    end = pos;
+	    start = end - 1;
+	    which = TQFontEngineMulti::engineIndex( glyphs[start] );
+	    if ( which >= multi->engineCount() )
+		which = 0;
+	    while ( start > 0 ) {
+		int next = TQFontEngineMulti::engineIndex( glyphs[start - 1] );
+		if ( next >= multi->engineCount() )
+		    next = 0;
+		if ( next != which )
+		    break;
+		--start;
+	    }
+	    pos = start;
+	} else {
+	    start = pos;
+	    which = TQFontEngineMulti::engineIndex( glyphs[start] );
+	    if ( which >= multi->engineCount() )
+		which = 0;
+	    end = start + 1;
+	    while ( end < si.num_glyphs ) {
+		int next = TQFontEngineMulti::engineIndex( glyphs[end] );
+		if ( next >= multi->engineCount() )
+		    next = 0;
+		if ( next != which )
+		    break;
+		++end;
+	    }
+	    pos = end;
+	}
+
+	TQPSPrinterFontPrivate *fontFile =
+	    setEngineFont( stream, paint->font(), multi->engine( which ), si.analysis.script, d );
+
+	TQCString xyarray;
+	int xo = 0;
+	int yo = 0;
+	int width = 0;
+	for ( int i = start; i < end; ++i )
+	    width += advances[i];
+
+	stream << "<";
+	if ( si.analysis.bidiLevel % 2 ) {
+	    for ( int i = end - 1; i >= start; --i ) {
+		stream << toHex(fontFile->mapUnicode(TQFontEngineMulti::plainGlyph(glyphs[i])));
+		if ( i != end - 1 ) {
+		    xyarray += toInt( xo + offsets[i].x + advances[i + 1] );
+		    xyarray += " ";
+		    xyarray += toInt( yo + offsets[i].y );
+		    xyarray += " ";
+		    xo = -offsets[i].x;
+		    yo = -offsets[i].y;
+		}
+	    }
+	} else {
+	    for ( int i = start; i < end; ++i ) {
+		stream << toHex(fontFile->mapUnicode(TQFontEngineMulti::plainGlyph(glyphs[i])));
+		if ( i != start ) {
+		    xyarray += toInt( xo + offsets[i].x + advances[i - 1] );
+		    xyarray += " ";
+		    xyarray += toInt( yo + offsets[i].y );
+		    xyarray += " ";
+		    xo = -offsets[i].x;
+		    yo = -offsets[i].y;
+		}
+	    }
+	}
+	stream << ">";
+	stream << "[" << xyarray << "0 0]";
+	stream << width << " " << p.x() + si.x + runX;
+	if ( paint->font().underline() )
+	    stream << ' ' << y + d->fm.underlinePos() + d->fm.lineWidth()
+		   << " " << d->fm.lineWidth() << " Tl";
+	if ( paint->font().strikeOut() )
+	    stream << ' ' << y + d->fm.strikeOutPos()
+		   << " " << d->fm.lineWidth() << " Tl";
+	stream << " XYT\n";
+
+	for ( int i = start; i < end; ++i )
+	    runX += advances[i];
+    }
+}
 
 
 TQPSPrinterPrivate::TQPSPrinterPrivate( TQPrinter *prt, int filedes )
