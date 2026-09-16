@@ -1211,7 +1211,7 @@ Deseja remover esses slots?</translation>
     </message>
     <message>
         <source>Delete</source>
-        <translation>Apagar</translation>
+        <translation>Excluir</translation>
     </message>
     <message>
         <source>Edit...<byte value="x9"></byte>Alt+V</source>
@@ -1512,7 +1512,7 @@ precisa ser desfeito. Deseja desfazer o layout ou cancelar a operação?</transl
     </message>
     <message>
         <source>Delete</source>
-        <translation>Apagar</translation>
+        <translation>Excluir</translation>
     </message>
     <message>
         <source>Adjust Size</source>
@@ -2532,7 +2532,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message>
         <source>Delete</source>
-        <translation>Apagar</translation>
+        <translation>Excluir</translation>
     </message>
     <message>
         <source>&amp;Delete</source>
@@ -2628,7 +2628,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message>
         <source>Form Settings</source>
-        <translation>Configurações do formulário.</translation>
+        <translation>Configurações do formulário</translation>
     </message>
     <message>
         <source>&amp;Form Settings...</source>
@@ -2948,7 +2948,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message>
         <source>&amp;Save</source>
-        <translation>&amp;Gravar</translation>
+        <translation>&amp;Salvar</translation>
     </message>
     <message>
         <source>Saves the current project or document</source>
