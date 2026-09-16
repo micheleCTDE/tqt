@@ -390,14 +390,14 @@
     </message>
     <message>
         <source>Delete</source>
-        <translation>Apagar</translation>
+        <translation>Excluir</translation>
     </message>
 </context>
 <context>
     <name>TQDialog</name>
     <message>
         <source>What&apos;s This?</source>
-        <translation>O Que é Isso?</translation>
+        <translation>O que é isto?</translation>
     </message>
 </context>
 <context>
@@ -1565,11 +1565,11 @@ para
     <name>TQSql</name>
     <message>
         <source>Delete</source>
-        <translation>Apagar</translation>
+        <translation>Excluir</translation>
     </message>
     <message>
         <source>Delete this record?</source>
-        <translation>Deseja apagar este registro?</translation>
+        <translation>Deseja excluir este registro?</translation>
     </message>
     <message>
         <source>Yes</source>
@@ -1927,7 +1927,7 @@ para
     </message>
     <message>
         <source>Cut</source>
-        <translation>Cortar</translation>
+        <translation>Recortar</translation>
     </message>
     <message>
         <source>Copy</source>
