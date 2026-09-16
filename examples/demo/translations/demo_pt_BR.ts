@@ -17,7 +17,7 @@
     </message>
     <message encoding="UTF-8">
         <source>Forename</source>
-        <translation>Nome</translation>
+        <translation>Prenome</translation>
     </message>
     <message encoding="UTF-8">
         <source>forename</source>
@@ -29,7 +29,7 @@
     </message>
     <message encoding="UTF-8">
         <source>forename ASC</source>
-        <translation>nome ASC</translation>
+        <translation>prenome ASC</translation>
     </message>
     <message encoding="UTF-8">
         <source>(default)</source>
