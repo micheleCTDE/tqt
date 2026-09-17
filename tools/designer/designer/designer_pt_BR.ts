@@ -4006,7 +4006,7 @@ a última falha do programa. Deseja carregar esses arquivos?</translation>
     </message>
     <message encoding="UTF-8">
         <source>&lt;b&gt;Enter the path to the documentation.&lt;/b&gt;&lt;p&gt;You may provide an $environment variable as first part of your pathname.&lt;/p&gt;</source>
-        <translation>&lt;b&gt;Digite o caminho da documentação.&lt;/b&gt;&lt;p&gt;Você pode usar uma variável de $ambiente como primeira parte do caminho.&lt;/p&gt;</translation>
+        <translation>&lt;b&gt;Digite o caminho da documentação.&lt;/b&gt;&lt;p&gt;Você pode usar uma variável de ambiente, precedida por $, como primeira parte do caminho.&lt;/p&gt;</translation>
     </message>
     <message encoding="UTF-8">
         <source>...</source>
