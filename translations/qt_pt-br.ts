@@ -1284,7 +1284,7 @@ para
     </message>
     <message>
         <source>Aliases: %1</source>
-        <translation>Aliases: %1</translation>
+        <translation>Nomes alternativos: %1</translation>
     </message>
     <message>
         <source>unknown</source>
@@ -1530,7 +1530,7 @@ para
     </message>
     <message>
         <source>disabled feature used</source>
-        <translation>recurso desativado usado</translation>
+        <translation>recurso desativado em uso</translation>
     </message>
     <message>
         <source>bad char class syntax</source>
