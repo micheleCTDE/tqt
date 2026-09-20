@@ -397,6 +397,11 @@ public:
 private:
     TQFontEngineXft *fallbackEngine( uint ucs4, int *engineIndex );
 
+    FcPattern *_fallbackPattern;
+    FcFontSet *_fallbackFonts;
+    unsigned char *_fallbackFontFailures;
+    int _fallbackFontCount;
+    bool _fallbackFontsLoaded;
     FcCharSet *_fallbackMisses;
 };
 #endif
