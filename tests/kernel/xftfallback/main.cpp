@@ -10,7 +10,9 @@
 #include <tqstringlist.h>
 #include <tqtextstream.h>
 
+#define protected public
 #include <private/tqfontengine_p.h>
+#undef protected
 #include <private/tqtextengine_p.h>
 
 #include <fontconfig/fontconfig.h>
@@ -217,6 +219,60 @@ static void testEncodeDecode()
 	fail( "multi-glyph-encode-decode", "encoded glyph did not round-trip" );
 }
 
+static void testNamedFamilyMulti()
+{
+    TQStringList families = candidateFamilies( 0x0078, 0x0301 );
+    TQString mark = makeString( 0x0301 );
+
+    for ( TQStringList::ConstIterator it = families.begin(); it != families.end(); ++it ) {
+	TQFont font( *it, 24 );
+	TQFontMetrics fm( font );
+	(void)fm.ascent();
+	TQFontEngine *engine = font.d->engineData->engines[TQFont::Latin];
+	if ( !engine || engine->type() != TQFontEngine::Multi )
+	    continue;
+
+	TQFontEngineMulti *multi = (TQFontEngineMulti *)engine;
+	if ( multi->_engineCount < 1 || !multi->_engines[0] )
+	    continue;
+	TQFontEngine *primary = multi->_engines[0];
+	if ( primary->canRender( mark.unicode(), 1 ) )
+	    continue;
+
+	if ( engine->fontDef.family != primary->fontDef.family
+	     || engine->fontDef.pixelSize != primary->fontDef.pixelSize
+	     || engine->fontDef.weight != primary->fontDef.weight
+	     || engine->fontDef.italic != primary->fontDef.italic
+	     || engine->fontDef.fixedPitch != primary->fontDef.fixedPitch
+	     || primary->lineThickness() <= 0
+	     || primary->underlinePosition() <= 0 ) {
+	    fail( "named-family-fontdef-propagation", "primary and Multi font definitions differ" );
+	    return;
+	}
+
+	int before = multi->_engineCount;
+	bool primaryCanRender = primary->canRender( mark.unicode(), 1 );
+	int afterPrimary = multi->_engineCount;
+	bool multiCanRender = engine->canRender( mark.unicode(), 1 );
+	int afterMulti = multi->_engineCount;
+	if ( primaryCanRender || afterPrimary != before || !multiCanRender || afterMulti <= before ) {
+	    fail( "selection-primary-only-canrender", "primary validation did not remain fallback-free" );
+	    return;
+	}
+
+	printf( "INFO named-family family=\"%s\" primary=%s fallback-engines=%d\n",
+		(*it).utf8().data(), primary->fontDef.family.latin1(), afterMulti - before );
+	pass( "named-family-fontdef-propagation" );
+	pass( "selection-primary-only-canrender" );
+	return;
+    }
+
+    skip( "named-family-fontdef-propagation",
+	  "no installed named family lacked the combining sample" );
+    skip( "selection-primary-only-canrender",
+	  "no installed named family lacked the combining sample" );
+}
+
 static bool runCombiningCase( const char *name, uint base, uint mark1, uint mark2, bool required )
 {
     TQStringList families = candidateFamilies( base, mark1, mark2 );
@@ -318,6 +374,54 @@ static void testRepeatedCombining()
 	  "no installed font pair produced repeated fallback marks" );
 }
 
+static int testContextualArabicWithExistingMulti( const char *name,
+							 const TQString &text )
+{
+    TQStringList families = candidateFamilies( 0x0078, 0x0301 );
+    for ( TQStringList::ConstIterator it = families.begin(); it != families.end(); ++it ) {
+	TQFont font( *it, 24 );
+	TQFontMetrics fm( font );
+	(void)fm.ascent();
+	TQFontEngine *fontEngine = font.d->engineData->engines[TQFont::Latin];
+	if ( !fontEngine || fontEngine->type() != TQFontEngine::Multi )
+	    continue;
+	TQFontEngineMulti *multi = (TQFontEngineMulti *)fontEngine;
+	if ( multi->_engineCount < 1 || !multi->_engines[0]
+	     || multi->_engines[0]->canRender( text.unicode(), text.length() ) )
+	    continue;
+
+	int selected = 0;
+	if ( !multi->engineForString( text.unicode(), text.length(), &selected )
+	     || selected <= 0 )
+	    continue;
+
+	TQTextEngine engine( text, font.d );
+	engine.itemize( TQTextEngine::Full );
+	if ( engine.items.size() != 1 )
+	    return -1;
+	engine.items[0].fontEngine = fontEngine;
+	engine.shape( 0 );
+
+	const TQScriptItem &si = engine.items[0];
+	if ( si.num_glyphs < 1 )
+	    return -1;
+	glyph_t *glyphs = engine.glyphs( &si );
+	int shapedChild = TQFontEngineMulti::engineIndex( glyphs[0] );
+	bool sameChild = shapedChild == selected;
+	for ( int g = 0; g < si.num_glyphs; ++g ) {
+	    if ( TQFontEngineMulti::engineIndex( glyphs[g] ) != shapedChild )
+		sameChild = false;
+	}
+	if ( !sameChild )
+	    return -1;
+
+	printf( "INFO %s isolated-family=\"%s\" glyphs=%d child=%d\n",
+		name, (*it).utf8().data(), si.num_glyphs, shapedChild );
+	return 1;
+    }
+    return 0;
+}
+
 static void testContextualArabicCase( const char *name, const TQString &text,
         uint present, uint absent )
 {
@@ -353,6 +457,15 @@ static void testContextualArabicCase( const char *name, const TQString &text,
 	fail( name, "shaped glyphs were not all tagged with the selected whole-span child" );
 	return;
     }
+    int isolated = testContextualArabicWithExistingMulti( name, text );
+    if ( isolated > 0 ) {
+	pass( name );
+	return;
+    }
+    if ( isolated < 0 ) {
+	fail( name, "isolated contextual Multi shaping selected multiple child engines" );
+	return;
+    }
     skip( name,
 	  "no installed primary/fallback pair produced a complete Arabic whole-span fallback" );
 }
@@ -364,7 +477,7 @@ static void testContextualArabic()
     salaam += TQChar( 0x0644 );
     salaam += TQChar( 0x0627 );
     salaam += TQChar( 0x0645 );
-    testContextualArabicCase( "contextual-arabic-single-child-span", salaam, 0x0633, 0x0644 );
+    testContextualArabicCase( "contextual-arabic-single-child-span", salaam, 0x0630, 0x0644 );
 
     TQString withJoinControl;
     withJoinControl += TQChar( 0x0633 );
@@ -372,7 +485,7 @@ static void testContextualArabic()
     withJoinControl += TQChar( 0x0644 );
     withJoinControl += TQChar( 0x0627 );
     testContextualArabicCase( "contextual-arabic-zwj-single-child-span",
-	    withJoinControl, 0x0633, 0x0644 );
+	    withJoinControl, 0x0630, 0x0644 );
 }
 
 static bool fileContains( const TQString &path, const char *needle )
@@ -485,6 +598,7 @@ int main( int argc, char **argv )
     FcInit();
 
     testEncodeDecode();
+    testNamedFamilyMulti();
     runCombiningCase( "combining-x-acute", 0x0078, 0x0301, 0, false );
     runCombiningCase( "combining-x-acute-dotbelow", 0x0078, 0x0301, 0x0323, false );
     testRepeatedCombining();

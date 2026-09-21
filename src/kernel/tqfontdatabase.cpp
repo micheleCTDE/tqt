@@ -613,6 +613,10 @@ static inline bool canRender( TQFontEngine *fe, TQFont::Script script )
 {
     if ( !fe ) return false;
 
+    if ( fe->type() == TQFontEngine::Multi )
+	fe = ((TQFontEngineMulti *)fe)->engine( 0 );
+    if ( !fe ) return false;
+
     bool hasChar = true;
 
     if (!sample_chars[script][0])
@@ -1169,6 +1173,8 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
 	    fe->fontDef.fixedPitch    = best_family->fixedPitch;
 	    fe->fontDef.stretch       = best_style->key.stretch;
 	    fe->fontDef.ignorePitch   = false;
+	    if ( fe->type() == TQFontEngine::Multi )
+		((TQFontEngineMulti *)fe)->engine( 0 )->fontDef = fe->fontDef;
 	}
     }
 
