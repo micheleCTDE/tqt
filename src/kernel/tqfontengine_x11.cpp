@@ -1811,8 +1811,8 @@ static uint getCodepoint(const TQChar *str, int &i, const int len)
 static glyph_t getXftGlyphIndex( TQFontEngineXft *engine, uint ucs4 )
 {
     glyph_t glyph = 0;
-    if ( XftCharExists( 0, engine->font(), ucs4 ) )
-	glyph = XftCharIndex( 0, engine->font(), ucs4 );
+    if ( XftCharExists( nullptr, engine->font(), ucs4 ) )
+	glyph = XftCharIndex( nullptr, engine->font(), ucs4 );
     if ( !glyph && engine->cmap() != -1 )
 	glyph = getAdobeCharIndex( engine->font(), engine->cmap(), ucs4 );
     return glyph;
@@ -1936,6 +1936,7 @@ TQFontEngineXft *TQFontEngineMultiXft::fallbackEngine( uint ucs4, int *engineInd
 	    XftFont *font = XftFontOpenPattern( TQPaintDevice::x11AppDisplay(),
 					       fontPattern );
 	    if ( !font ) {
+		XftPatternDestroy( fontPattern );
 		FcPatternDestroy( match );
 		if ( _fallbackFontFailures )
 		    _fallbackFontFailures[i] = 1;
@@ -2056,6 +2057,7 @@ TQFontEngine *TQFontEngineMultiXft::engineForString( const TQChar *string, int l
     XftFont *font = XftFontOpenPattern( TQPaintDevice::x11AppDisplay(),
 				       fontPattern );
     if ( !font ) {
+	XftPatternDestroy( fontPattern );
 	FcPatternDestroy( match );
 	if ( engineIndex )
 	    *engineIndex = 0;
