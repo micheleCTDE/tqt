@@ -515,7 +515,7 @@ public:
 
     enum { WIDTH=0x01, DRAW=0x02, EXISTS=0x04 };
     int doTextTask(const TQChar *s, int pos, int use_len, int len, uchar task, int =-1, int y=-1,
-		   TQPaintDevice *dev=NULL, const TQRegion *rgn=NULL) const;
+		   TQPaintDevice *dev=nullptr, const TQRegion *rgn=nullptr) const;
 };
 
 #elif defined( TQ_WS_WIN )

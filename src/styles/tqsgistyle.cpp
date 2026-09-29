@@ -910,7 +910,7 @@ void TQSGIStyle::drawPrimitive( PrimitiveElement pe,
 	{
 	    int x, y, w, h;
 	    r.rect(&x, &y, &w, &h);
-	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 	    drawPanel( p, x+sgiItemFrame, y+sgiItemFrame, checkcol, h-2*sgiItemFrame, cg, true, 1, &cg.brush( TQColorGroup::Light ) );
 	}

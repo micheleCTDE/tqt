@@ -482,7 +482,7 @@ IntersectRegion(TQRegionPrivate *reg1, TQRegionPrivate *reg2, TQRegionPrivate *n
         newReg->numRects = 0;
     else
 	miRegionOp (newReg, reg1, reg2,
-    		(voidProcp) miIntersectO, (voidProcp) NULL, (voidProcp) NULL);
+    		(voidProcp) miIntersectO, (voidProcp) nullptr, (voidProcp) nullptr);
 
     /*
      * Can't alter newReg's extents before we call miRegionOp because
@@ -794,7 +794,7 @@ miRegionOp(TQRegionPrivate *newReg, TQRegionPrivate *reg1, TQRegionPrivate *reg2
 	    top = TQMAX(r1->top(),ybot+1);
 	    bot = TQMIN(r1->bottom(),r2->top()-1);
 
-	    if ((nonOverlap1Func != (voidProcp)NULL) && bot >= top)
+	    if (nonOverlap1Func && bot >= top)
 	    {
 		(* nonOverlap1Func) (newReg, r1, r1BandEnd, top, bot);
 	    }
@@ -806,7 +806,7 @@ miRegionOp(TQRegionPrivate *newReg, TQRegionPrivate *reg1, TQRegionPrivate *reg2
 	    top = TQMAX(r2->top(),ybot+1);
 	    bot = TQMIN(r2->bottom(),r1->top()-1);
 
-	    if ((nonOverlap2Func != (voidProcp)NULL) && bot >= top)
+	    if (nonOverlap2Func && bot >= top)
 	    {
 		(* nonOverlap2Func) (newReg, r2, r2BandEnd, top, bot);
 	    }
@@ -866,7 +866,7 @@ miRegionOp(TQRegionPrivate *newReg, TQRegionPrivate *reg1, TQRegionPrivate *reg2
     curBand = newReg->numRects;
     if (r1 != r1End)
     {
-	if (nonOverlap1Func != (voidProcp)NULL)
+	if (nonOverlap1Func)
 	{
 	    do
 	    {
@@ -881,7 +881,7 @@ miRegionOp(TQRegionPrivate *newReg, TQRegionPrivate *reg1, TQRegionPrivate *reg2
 	    } while (r1 != r1End);
 	}
     }
-    else if ((r2 != r2End) && (nonOverlap2Func != (voidProcp)NULL))
+    else if ((r2 != r2End) && nonOverlap2Func)
     {
 	do
 	{
@@ -1296,7 +1296,7 @@ static void SubtractRegion(TQRegionPrivate *regM, TQRegionPrivate *regS, TQRegio
     }
 
     miRegionOp (regD, regM, regS, (voidProcp) miSubtractO,
-    		(voidProcp) miSubtractNonO1, (voidProcp) NULL);
+    		(voidProcp) miSubtractNonO1, (voidProcp) nullptr);
 
     /*
      * Can't alter newReg's extents before we call miRegionOp because
@@ -1825,14 +1825,14 @@ InsertEdgeInET(EdgeTable *ET, EdgeTableEntry *ETE, int scanline,
             tmpSLLBlock =
 		  (ScanLineListBlock *)malloc(sizeof(ScanLineListBlock));
             (*SLLBlock)->next = tmpSLLBlock;
-            tmpSLLBlock->next = (ScanLineListBlock *)NULL;
+            tmpSLLBlock->next = (ScanLineListBlock *)nullptr;
             *SLLBlock = tmpSLLBlock;
             *iSLLBlock = 0;
         }
         pSLL = &((*SLLBlock)->SLLs[(*iSLLBlock)++]);
 
         pSLL->next = pPrevSLL->next;
-        pSLL->edgelist = (EdgeTableEntry *)NULL;
+        pSLL->edgelist = (EdgeTableEntry *)nullptr;
         pPrevSLL->next = pSLL;
     }
     pSLL->scanline = scanline;
@@ -1840,7 +1840,7 @@ InsertEdgeInET(EdgeTable *ET, EdgeTableEntry *ETE, int scanline,
     /*
      * now insert the edge in the right bucket
      */
-    prev = (EdgeTableEntry *)NULL;
+    prev = (EdgeTableEntry *)nullptr;
     start = pSLL->edgelist;
     while (start && (start->bres.minor_axis < ETE->bres.minor_axis))
     {
@@ -1895,18 +1895,18 @@ CreateETandAET(int count, TQPoint *pts,
     /*
      *  initialize the Active Edge Table
      */
-    AET->next = (EdgeTableEntry *)NULL;
-    AET->back = (EdgeTableEntry *)NULL;
-    AET->nextWETE = (EdgeTableEntry *)NULL;
+    AET->next = (EdgeTableEntry *)nullptr;
+    AET->back = (EdgeTableEntry *)nullptr;
+    AET->nextWETE = (EdgeTableEntry *)nullptr;
     AET->bres.minor_axis = SMALL_COORDINATE;
 
     /*
      *  initialize the Edge Table.
      */
-    ET->scanlines.next = (ScanLineList *)NULL;
+    ET->scanlines.next = (ScanLineList *)nullptr;
     ET->ymax = SMALL_COORDINATE;
     ET->ymin = LARGE_COORDINATE;
-    pSLLBlock->next = (ScanLineListBlock *)NULL;
+    pSLLBlock->next = (ScanLineListBlock *)nullptr;
 
     PrevPt = &pts[count-1];
 
@@ -2022,7 +2022,7 @@ computeWAET(EdgeTableEntry *AET)
     int inside = 1;
     int isInside = 0;
 
-    AET->nextWETE = (EdgeTableEntry *)NULL;
+    AET->nextWETE = (EdgeTableEntry *)nullptr;
     pWETE = AET;
     AET = AET->next;
     while (AET)
@@ -2041,7 +2041,7 @@ computeWAET(EdgeTableEntry *AET)
         }
         AET = AET->next;
     }
-    pWETE->nextWETE = (EdgeTableEntry *)NULL;
+    pWETE->nextWETE = (EdgeTableEntry *)nullptr;
 }
 
 /*
@@ -2244,7 +2244,7 @@ static TQRegionPrivate *PolygonRegion(TQPoint *Pts, int Count, int rule)
              *  Add a new edge to the active edge table when we
              *  get to the next edge.
              */
-            if (pSLL != NULL && y == pSLL->scanline) {
+            if (pSLL && y == pSLL->scanline) {
                 loadAET(&AET, pSLL->edgelist);
                 pSLL = pSLL->next;
             }
@@ -2283,7 +2283,7 @@ static TQRegionPrivate *PolygonRegion(TQPoint *Pts, int Count, int rule)
              *  Add a new edge to the active edge table when we
              *  get to the next edge.
              */
-            if (pSLL != NULL && y == pSLL->scanline) {
+            if (pSLL && y == pSLL->scanline) {
                 loadAET(&AET, pSLL->edgelist);
                 computeWAET(&AET);
                 pSLL = pSLL->next;

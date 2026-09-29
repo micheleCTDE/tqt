@@ -2892,7 +2892,7 @@ TQIconView::~TQIconView()
     d->toolTip = 0;
 #endif
     delete d;
-    d = NULL;
+    d = nullptr;
 }
 
 /*!
@@ -3160,7 +3160,7 @@ TQIconViewItem *TQIconView::firstItem() const
         return d->firstItem;
     }
     else {
-        return NULL;
+        return nullptr;
     }
 }
 
@@ -3177,7 +3177,7 @@ TQIconViewItem *TQIconView::lastItem() const
         return d->lastItem;
     }
     else {
-        return NULL;
+        return nullptr;
     }
 }
 
@@ -3194,7 +3194,7 @@ TQIconViewItem *TQIconView::currentItem() const
         return d->currentItem;
     }
     else {
-        return NULL;
+        return nullptr;
     }
 }
 
@@ -5317,7 +5317,7 @@ void TQIconView::keyPressEvent( TQKeyEvent *e )
 */
 TQIconViewItem* TQIconView::findItem(Direction dir, const TQIconViewItem *fromItem) const
 {
-    TQIconViewItem *closestItem=NULL;
+    TQIconViewItem *closestItem=nullptr;
     int distPri=0, distSec=0;
     int itemDistancePri=0, itemDistanceSec=0;
 
@@ -6097,7 +6097,7 @@ TQIconViewItem *TQIconView::makeRowLayout( TQIconViewItem *begin, int &y, bool &
 
 	    // now move the items
 	    item = begin;
-	    TQIconViewItem *prevVisibleItem = NULL;
+	    TQIconViewItem *prevVisibleItem = nullptr;
 	    for (;;) {
 		item->dirty = false;
 		if ( d->itemTextPos == Bottom ) {

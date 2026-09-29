@@ -401,7 +401,7 @@ TQEventLoop* TQApplication::currentEventLoop() {
 			return thread->d->eventLoop;
 		}
 	}
-	return NULL;
+	return nullptr;
 #else
 	return TQApplication::eventloop;
 #endif
@@ -558,7 +558,7 @@ public:
         // of the application (even if TQCoreApplication goes away)
         d->running = true;
         d->finished = false;
-        d->eventLoop = NULL;
+        d->eventLoop = nullptr;
     }
 
     inline ~TQCoreApplicationThread()

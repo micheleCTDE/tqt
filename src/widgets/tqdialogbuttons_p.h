@@ -56,10 +56,10 @@ public:
     enum Button { None=0, Accept=0x01, Reject=0x02, Help=0x04, Apply=0x08, All=0x10, Abort=0x20, Retry=0x40, Ignore=0x80 };
 #ifndef TQT_NO_DIALOG
     TQDialogButtons(TQDialog *parent, bool autoConnect = true, TQ_UINT32 buttons = Accept | Reject,
-		   Orientation orient = Horizontal, const char *name = NULL);
+		   Orientation orient = Horizontal, const char *name = nullptr);
 #endif // TQT_NO_DIALOG
     TQDialogButtons(TQWidget *parent, TQ_UINT32 buttons = Accept | Reject, 
-		   Orientation orient = Horizontal, const char *name = NULL);
+		   Orientation orient = Horizontal, const char *name = nullptr);
     ~TQDialogButtons();
 
     void setQuestionMode(bool);

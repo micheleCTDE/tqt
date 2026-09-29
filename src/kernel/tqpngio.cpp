@@ -130,15 +130,15 @@ void setup_qt( TQImage& image, png_structp png_ptr, png_infop info_ptr, float sc
 	0, 0, 0);
 
 #if PNG_LIBPNG_VER>=10500
-    png_colorp info_ptr_palette = NULL;
+    png_colorp info_ptr_palette = nullptr;
     int info_ptr_num_palette = 0;
     if (png_get_valid(png_ptr, info_ptr, PNG_INFO_PLTE)) {
 	png_get_PLTE(png_ptr, info_ptr, &info_ptr_palette, &info_ptr_num_palette);
     }
 
-    png_bytep info_ptr_trans_alpha = NULL;
+    png_bytep info_ptr_trans_alpha = nullptr;
     int info_ptr_num_trans = 0;
-    png_color_16p info_ptr_trans_color = NULL;
+    png_color_16p info_ptr_trans_color = nullptr;
 
     if (png_get_valid(png_ptr, info_ptr, PNG_INFO_tRNS)) {
 	png_get_tRNS(png_ptr, info_ptr, &info_ptr_trans_alpha, &info_ptr_num_trans, &info_ptr_trans_color);
@@ -602,7 +602,7 @@ bool TQPNGImageWriter::writeImage(const TQImage& image, int quality_in, int off_
 	int* trans = new int[num_palette];
 	int num_trans = 0;
 #if PNG_LIBPNG_VER>=10500
-	png_colorp info_ptr_palette = NULL;
+	png_colorp info_ptr_palette = nullptr;
 	int tmp;
 	png_get_PLTE(png_ptr, info_ptr, &info_ptr_palette, &tmp);
 #endif /* LIBPNG 1.5 */

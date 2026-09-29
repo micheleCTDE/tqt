@@ -394,7 +394,7 @@ protected:
     uint	clip_serial;			// clipping serial number
 #elif defined(TQ_WS_MAC)
     TQt::HANDLE	hd;				// handle to drawable
-    void initPaintDevice(bool force=false, TQPoint *off=NULL, TQRegion *rgn=NULL);
+    void initPaintDevice(bool force=false, TQPoint *off=nullptr, TQRegion *rgn=nullptr);
     friend const TQRegion &tqt_mac_update_painter(TQPainter *, bool);
     friend class TQFontEngineMac;
     friend class TQMacPainter;

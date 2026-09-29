@@ -168,7 +168,7 @@ TQMakeMetaInfo::readLibtoolFile(const TQString &f)
 		    dep = dep.mid(1, dep.length() - 2);
 		lst = TQStringList::split(" ", dep.stripWhiteSpace());
 	    }
-	    TQMakeProject *conf = NULL;
+	    TQMakeProject *conf = nullptr;
 	    for(TQStringList::Iterator lit = lst.begin(); lit != lst.end(); ++lit) {
 		if((*lit).startsWith("-R")) {
 		    if(!conf) {

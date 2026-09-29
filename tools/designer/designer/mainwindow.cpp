@@ -842,25 +842,25 @@ void MainWindow::helpRegister()
 #if defined(UNICODE)
     if ( TQApplication::winVersion() & TQt::WV_NT_based ) {
 	unsigned char data[256];
-	res = RegOpenKeyExW( HKEY_CLASSES_ROOT, NULL, 0, KEY_READ, &key );
+	res = RegOpenKeyExW( HKEY_CLASSES_ROOT, nullptr, 0, KEY_READ, &key );
 	res = RegOpenKeyExW( key, (TCHAR*)sub.ucs2(), 0, KEY_READ, &subkey );
-	res = RegQueryValueExW( subkey, NULL, NULL, &type, data, &size );
+	res = RegQueryValueExW( subkey, nullptr, nullptr, &type, data, &size );
 	command = tqt_winTQString( data ) + "\\command";
 	size = 255;
 	res = RegOpenKeyExW( subkey, (TCHAR*)command.ucs2(), 0, KEY_READ, &subkey );
-	res = RegQueryValueExW( subkey, NULL, NULL, &type, data, &size );
+	res = RegQueryValueExW( subkey, nullptr, nullptr, &type, data, &size );
 	command = tqt_winTQString( data );
     } else
 #endif
     {
 	unsigned char data[256];
-	res = RegOpenKeyExA( HKEY_CLASSES_ROOT, NULL, 0, KEY_READ, &key );
+	res = RegOpenKeyExA( HKEY_CLASSES_ROOT, nullptr, 0, KEY_READ, &key );
 	res = RegOpenKeyExA( key, sub.local8Bit(), 0, KEY_READ, &subkey );
-	res = RegQueryValueExA( subkey, NULL, NULL, &type, data, &size );
+	res = RegQueryValueExA( subkey, nullptr, nullptr, &type, data, &size );
 	command = TQString::fromLocal8Bit( (const char*) data ) + "\\command";
 	size = 255;
 	res = RegOpenKeyExA( subkey, command.local8Bit(), 0, KEY_READ, &subkey );
-	res = RegQueryValueExA( subkey, NULL, NULL, &type, data, &size );
+	res = RegQueryValueExA( subkey, nullptr, nullptr, &type, data, &size );
 	command = TQString::fromLocal8Bit( (const char*) data );
     }
 

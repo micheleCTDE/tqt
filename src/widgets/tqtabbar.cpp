@@ -335,7 +335,7 @@ private:
 */
 
 TQTabBar::TQTabBar( TQWidget * parent, const char *name )
-    : TQWidget( parent, name, WNoAutoErase | WNoMousePropagation  ), l(NULL), hoverTab( 0 )
+    : TQWidget( parent, name, WNoAutoErase | WNoMousePropagation  ), l(nullptr), hoverTab( 0 )
 {
     d = new TQTabPrivate;
     d->pressed = 0;

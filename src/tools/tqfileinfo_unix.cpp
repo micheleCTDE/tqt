@@ -107,7 +107,7 @@ bool TQFileInfo::isSymLink() const
 #if defined(Q_OS_MAC)
     {
         FSRef fref;
-        if(FSPathMakeRef((const UInt8 *)TQFile::encodeName(fn).data(), &fref, NULL) == noErr) {
+        if(FSPathMakeRef((const UInt8 *)TQFile::encodeName(fn).data(), &fref, nullptr) == noErr) {
             Boolean isAlias, isFolder;
             if(FSIsAliasFile(&fref, &isAlias, &isFolder) == noErr)
                 return isAlias;
@@ -135,12 +135,12 @@ TQString TQFileInfo::readLink() const
 #if defined(Q_OS_UNIX) && !defined(Q_OS_OS2EMX)
 #if !defined(PATH_MAX)
     int size = 256;
-    char *s = NULL, *s2;
+    char *s = nullptr, *s2;
 
     while (1)
     {
         s2 = (char *) realloc (s, size);
-        if (s2 == NULL) {
+        if (!s2) {
             free( s );
             return TQString();
         }
@@ -170,7 +170,7 @@ TQString TQFileInfo::readLink() const
 #if defined(Q_OS_MAC)
     {
         FSRef fref;
-        if(FSPathMakeRef((const UInt8 *)TQFile::encodeName(fn).data(), &fref, NULL) == noErr) {
+        if(FSPathMakeRef((const UInt8 *)TQFile::encodeName(fn).data(), &fref, nullptr) == noErr) {
             Boolean isAlias, isFolder;
             if(FSResolveAliasFile(&fref, true, &isFolder, &isAlias) == noErr && isAlias) {
                 AliasHandle alias;

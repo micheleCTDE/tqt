@@ -164,7 +164,7 @@ static TQString TQTabWidget_static_string("TQTabWidget");
 static TQString TQFrame_static_string("TQFrame");
 static TQString TQWidget_static_string("TQWidget");
 
-static TQStyleControlElementData* TQStyleControlElementData_null = NULL;
+static TQStyleControlElementData* TQStyleControlElementData_null = nullptr;
 static void tqt_style_control_element_data_null_cleanup() {
     delete TQStyleControlElementData_null;
     TQStyleControlElementData_null =0;
@@ -1409,7 +1409,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 #endif //TQT_NO_ICONSET
 		tf |= AlignHCenter;
 	    drawItem(p, ir, tf, cg,
-		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap, ceData.text,
+		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?nullptr:&ceData.fgPixmap, ceData.text,
 		     ceData.text.length(), &(cg.buttonText()) );
 
 	    if (flags & Style_HasFocus)
@@ -1431,7 +1431,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 		alignment |= NoAccel;
 
 	    drawItem(p, r, alignment | AlignVCenter | ShowPrefix, cg,
-		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap, ceData.text);
+		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?nullptr:&ceData.fgPixmap, ceData.text);
 
 	    if (flags & Style_HasFocus) {
 		TQRect fr = visualRect(subRect(SR_CheckBoxFocusRect, ceData, elementFlags, widget), ceData, elementFlags);
@@ -1452,7 +1452,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, 0, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, 0, widget)) && (!acceleratorsShown())))
 		alignment |= NoAccel;
 	    drawItem(p, r, alignment | AlignVCenter | ShowPrefix, cg,
-		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap, ceData.text);
+		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?nullptr:&ceData.fgPixmap, ceData.text);
 
 	    if (flags & Style_HasFocus) {
 		TQRect fr = visualRect(subRect(SR_RadioButtonFocusRect, ceData, elementFlags, widget), ceData, elementFlags);
@@ -1971,7 +1971,7 @@ TQRect TQCommonStyle::subRect(SubRect r, const TQStyleControlElementData &ceData
 	    rect = itemRect((activePainter ? activePainter : p),
 			    cr, AlignLeft | AlignVCenter | ShowPrefix,
 			    (elementFlags & CEF_IsEnabled),
-			    (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap,
+			    (ceData.fgPixmap.isNull())?nullptr:&ceData.fgPixmap,
 			    ceData.text);
 
 	    delete p;
@@ -2015,7 +2015,7 @@ TQRect TQCommonStyle::subRect(SubRect r, const TQStyleControlElementData &ceData
 	    rect = itemRect((activePainter ? activePainter : p),
 			    cr, AlignLeft | AlignVCenter | ShowPrefix,
 			    (elementFlags & CEF_IsEnabled),
-			    (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap,
+			    (ceData.fgPixmap.isNull())?nullptr:&ceData.fgPixmap,
 			    ceData.text);
 	    delete p;
 
@@ -2427,7 +2427,7 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 	    if ( controls & SC_TitleBarSysMenu ) {
 		if ( !ceData.icon.isNull() ) {
 		    ir = visualRect( querySubControlMetrics( CC_TitleBar, ceData, elementFlags, SC_TitleBarSysMenu, TQStyleOption::Default, widget ), ceData, elementFlags );
-		    drawItem( p, ir, AlignCenter, ceData.colorGroup, true, (ceData.icon.isNull())?NULL:&ceData.icon, TQString::null );
+		    drawItem( p, ir, AlignCenter, ceData.colorGroup, true, (ceData.icon.isNull())?nullptr:&ceData.icon, TQString::null );
 		}
 	    }
 #endif

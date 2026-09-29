@@ -70,7 +70,7 @@ public:
     {
 	if ( nas ) {
 	    AuSync(nas, false);
-	    AuDestroyBucket(nas, id, NULL);
+	    AuDestroyBucket(nas, id, nullptr);
 
 	    AuEvent ev;
 	    while (AuScanEvents(nas, AuEventsQueuedAfterFlush, true, eventPred, &flow, &ev))
@@ -114,9 +114,9 @@ private:
 TQAuServerNAS::TQAuServerNAS(TQObject* parent) :
     TQAuServer(parent,"Network Audio System")
 {
-    nas = AuOpenServer(NULL, 0, NULL, 0, NULL, NULL);
+    nas = AuOpenServer(nullptr, 0, nullptr, 0, nullptr, nullptr);
     if (nas) {
-	AuSetCloseDownMode(nas, AuCloseDownDestroy, NULL);
+	AuSetCloseDownMode(nas, AuCloseDownDestroy, nullptr);
 	// Ask TQt for async messages...
 	sn=new TQSocketNotifier(AuServerConnectionNumber(nas),
 		TQSocketNotifier::Read);
@@ -151,7 +151,7 @@ void TQAuServerNAS::play(const TQString& filename)
     if (nas) {
 	int iv=100;
 	AuFixedPoint volume=AuFixedPointFromFraction(iv,100);
-	AuSoundPlayFromFile(nas, filename, AuNone, volume, NULL, NULL, NULL, NULL, NULL, NULL);
+	AuSoundPlayFromFile(nas, filename, AuNone, volume, nullptr, nullptr, nullptr, nullptr, nullptr, nullptr);
 	AuFlush(nas);
 	dataReceived();
 	AuFlush(nas);
@@ -201,7 +201,7 @@ void TQAuServerNAS::play(TQSound* s)
 	AuFixedPoint volume=AuFixedPointFromFraction(iv,100);
         TQAuBucketNAS *b = bucket(s);
         AuSoundPlayFromBucket(nas, b->id, AuNone, volume,
-                              callback, s, 0, &b->flow, NULL, NULL, NULL);
+                              callback, s, 0, &b->flow, nullptr, nullptr, nullptr);
 	AuFlush(nas);
 	dataReceived();
 	AuFlush(nas);
@@ -213,7 +213,7 @@ void TQAuServerNAS::stop(TQSound* s)
 {
     if (nas && !bucket(s)->stopped) {
 	bucket(s)->stopped = true;
-        AuStopFlow(nas, bucket(s)->flow, NULL);
+        AuStopFlow(nas, bucket(s)->flow, nullptr);
         AuFlush(nas);
 	dataReceived();
 	AuFlush(nas);
@@ -229,7 +229,7 @@ void TQAuServerNAS::init(TQSound* s)
     if ( nas ) {
         AuBucketID b_id =
             AuSoundCreateBucketFromFile(nas, s->fileName(),
-                                        0 /*AuAccessAllMasks*/, NULL, NULL);
+                                        0 /*AuAccessAllMasks*/, nullptr, nullptr);
 	setBucket(s, new TQAuBucketNAS(b_id));
     }
 }

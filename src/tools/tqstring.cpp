@@ -317,7 +317,7 @@ TQStringData::~TQStringData() {
 #if defined(TQT_THREAD_SUPPORT) && defined(MAKE_QSTRING_THREAD_SAFE)
 	if ( mutex ) {
 		delete mutex;
-		mutex = NULL;
+		mutex = nullptr;
 	}
 #endif // TQT_THREAD_SUPPORT && MAKE_QSTRING_THREAD_SAFE
 }
@@ -910,7 +910,7 @@ TQString::~TQString()
 		d->mutex->unlock();
 #endif // TQT_THREAD_SUPPORT && MAKE_QSTRING_THREAD_SAFE
 		d->deleteSelf();
-		d = NULL;
+		d = nullptr;
 	}
 	else {
 #if defined(TQT_THREAD_SUPPORT) && defined(MAKE_QSTRING_THREAD_SAFE)

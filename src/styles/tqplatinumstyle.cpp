@@ -912,7 +912,7 @@ void TQPlatinumStyle::drawControl( ControlElement element,
 	    drawItem( p, TQRect( x, y, w, h ),
 		      AlignCenter | ShowPrefix,
 		      ceData.colorGroup, ( elementFlags & CEF_IsEnabled ),
-		      (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap, ceData.text, -1,
+		      (ceData.fgPixmap.isNull())?nullptr:&ceData.fgPixmap, ceData.text, -1,
 		      on ? &ceData.colorGroup.brightText()
 		      : &ceData.colorGroup.buttonText() );
 	    if ( elementFlags & CEF_HasFocus )

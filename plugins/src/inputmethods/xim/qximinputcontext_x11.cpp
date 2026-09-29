@@ -236,7 +236,7 @@ extern "C" {
 	if (text) {
 	    char *str = 0;
 	    if (text->encoding_is_wchar) {
-		int l = wcstombs(NULL, text->string.wide_char, text->length);
+		int l = wcstombs(nullptr, text->string.wide_char, text->length);
 		if (l != -1) {
 		    str = new char[l + 1];
 		    wcstombs(str, text->string.wide_char, l);

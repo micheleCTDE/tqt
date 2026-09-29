@@ -1599,7 +1599,7 @@ TQString TQUriDrag::uriToLocalFile(const char* uri)
     if ( !local && uri[0] == '/' && uri[2] != '/' ) {
 	// then move the pointer to after the 'hostname/' part of the uri
 	const char* hostname_end = strchr( uri+1, '/' );
-	if ( hostname_end != NULL ) {
+	if ( hostname_end ) {
 	    char hostname[ 257 ];
 	    if ( gethostname( hostname, 255 ) == 0 ) {
 		hostname[ 256 ] = '\0';

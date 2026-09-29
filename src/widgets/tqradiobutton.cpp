@@ -261,7 +261,7 @@ void TQRadioButton::drawButton( TQPainter *paint )
 #if defined(SAVE_RADIOBUTTON_PIXMAPS)
     if ( use_pm ) {
 	pmpaint.end();
-	TQPainter::redirect(this, NULL);
+	TQPainter::redirect(this, nullptr);
 	if ( backgroundPixmap() || backgroundMode() == X11ParentRelative ) {
 	    TQBitmap bm( pm->size() );
 	    bm.fill( color0 );

@@ -688,7 +688,7 @@ static TQtFontStyle *bestStyle(TQtFontFoundry *foundry, const TQtFontStyle::Key 
 
     FM_DEBUG( "          best style has distance 0x%x", dist );
     if (!foundry->count) {
-        TQtFontStyle *temp = NULL;
+        TQtFontStyle *temp = nullptr;
         return temp;
     }
     return foundry->styles[best];
@@ -966,7 +966,7 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
     if (script == TQFont::Han) {
         // modify script according to locale
         static TQFont::Script defaultHan;
-        TQCString locale = setlocale(LC_ALL, NULL);
+        TQCString locale = setlocale(LC_ALL, nullptr);
 
         if (locale.contains("ko"))
             defaultHan = TQFont::Han_Korean;

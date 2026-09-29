@@ -178,8 +178,8 @@ void TQMYSQLResult::cleanup()
     if ( d->result ) {
 	mysql_free_result( d->result );
     }
-    d->result = NULL;
-    d->row = NULL;
+    d->result = nullptr;
+    d->row = nullptr;
     setAt( -1 );
     setActive( false );
 }
@@ -291,7 +291,7 @@ TQVariant TQMYSQLResult::data( int field )
 
 bool TQMYSQLResult::isNull( int field )
 {
-    if ( d->row[field] == NULL )
+    if ( !d->row[field] )
 	return true;
     return false;
 }
@@ -557,7 +557,7 @@ bool TQMYSQLDriver::open( const TQString& db,
 				password,
 				db.isNull() ? TQString("") : db,
 				(port > -1) ? port : 0,
-				NULL,
+				nullptr,
 				clientOptionFlags ) )
     {
 	if ( !db.isEmpty() && mysql_select_db( d->mysql, db )) {
@@ -614,7 +614,7 @@ TQStringList TQMYSQLDriver::tables( const TQString& typeName ) const
     if ( !typeName.isEmpty() && !(typeName.toInt() & (int)TQSql::Tables) )
 	return tl;
 
-    MYSQL_RES* tableRes = mysql_list_tables( d->mysql, NULL );
+    MYSQL_RES* tableRes = mysql_list_tables( d->mysql, nullptr );
     MYSQL_ROW	row;
     int i = 0;
     while ( tableRes ) {

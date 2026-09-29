@@ -336,7 +336,7 @@ TQObject *TQAccessible::queryAccessibleObject(TQAccessibleInterface *o)
 		return (TQObject*)it.currentKey();
 	}
     }
-    return NULL;
+    return nullptr;
 }
 #endif
 

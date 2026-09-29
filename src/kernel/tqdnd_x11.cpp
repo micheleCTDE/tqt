@@ -956,7 +956,7 @@ bool tqt_xdnd_another_movement()
     tqt_xdnd_was_move = false;
     tqt_xdnd_found = false;
     XEvent dummy;
-    XCheckIfEvent( tqt_xdisplay(), &dummy, tqt_xdnd_predicate, NULL );
+    XCheckIfEvent( tqt_xdisplay(), &dummy, tqt_xdnd_predicate, nullptr );
     return tqt_xdnd_was_move;
 }
 

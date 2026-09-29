@@ -175,9 +175,9 @@ OSErr qt_mac_create_fsspec(const TQString &file, FSSpec *spec)
 {
     FSRef fref;
     TQCString utfs = file.utf8();
-    OSErr ret = FSPathMakeRef((const UInt8 *)utfs.data(), &fref, NULL);
+    OSErr ret = FSPathMakeRef((const UInt8 *)utfs.data(), &fref, nullptr);
     if(ret == noErr)
-	ret = FSGetCatalogInfo(&fref, kFSCatInfoNone, NULL, NULL, spec, NULL);
+	ret = FSGetCatalogInfo(&fref, kFSCatInfoNone, nullptr, nullptr, spec, nullptr);
     return ret;
 }
 
@@ -603,22 +603,22 @@ void tqSystemWarning( const char* msg, int code )
     unsigned short *string;
     QT_WA( {
 	FormatMessage( FORMAT_MESSAGE_ALLOCATE_BUFFER|FORMAT_MESSAGE_FROM_SYSTEM,
-		       NULL,
+		       nullptr,
 		       code,
 		       MAKELANGID(LANG_NEUTRAL, SUBLANG_DEFAULT),
 		       (LPTSTR)&string,
 		       0,
-		       NULL );
+		       nullptr );
 
 	tqWarning( "%s\n\tError code %d - %s", msg, code, TQString::fromUcs2(string).latin1() );
     }, {
 	FormatMessageA( FORMAT_MESSAGE_ALLOCATE_BUFFER|FORMAT_MESSAGE_FROM_SYSTEM,
-			NULL,
+			nullptr,
 			code,
 			MAKELANGID(LANG_NEUTRAL, SUBLANG_DEFAULT),
 			(char*)&string,
 			0,
-			NULL );
+			nullptr );
 
 	tqWarning( "%s\n\tError code %d - %s", msg, code, (const char*)string );
     } );

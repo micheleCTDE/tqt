@@ -1080,7 +1080,7 @@ void NorwegianWoodStyle::drawControl( ControlElement element,
 	    drawItem( p, TQRect( x, y, w, h ),
 		      AlignCenter | ShowPrefix,
 		      cg, (elementFlags & CEF_IsEnabled),
-		      (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap, ceData.text, -1,
+		      (ceData.fgPixmap.isNull())?nullptr:&ceData.fgPixmap, ceData.text, -1,
 		      ((elementFlags & CEF_IsDown) || (elementFlags & CEF_IsOn)) ? &cg.brightText()
 		      : &cg.buttonText() );
 	    if ( dx || dy )

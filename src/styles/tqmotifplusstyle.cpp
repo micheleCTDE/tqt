@@ -663,7 +663,7 @@ void TQMotifPlusStyle::drawPrimitive( PrimitiveElement pe,
 	    {
 		int x, y, w, h;
 		r.rect(&x, &y, &w, &h);
-		int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+		int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 		TQRect vrect = visualRect( TQRect( x+2, y+2, checkcol, h-2 ), r );
 
@@ -675,7 +675,7 @@ void TQMotifPlusStyle::drawPrimitive( PrimitiveElement pe,
 	    {
 		int x, y, w, h;
 		r.rect(&x, &y, &w, &h);
-		int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+		int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 		TQRect vrect = visualRect( TQRect( x+2, y+2, checkcol, h-2 ), r );
 
@@ -750,7 +750,7 @@ void TQMotifPlusStyle::drawControl( ControlElement element,
 
 	    int alignment = TQApplication::reverseLayout() ? AlignRight : AlignLeft;
 	    drawItem(p, r, alignment | AlignVCenter | ShowPrefix, cg,
-		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap, ceData.text);
+		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?nullptr:&ceData.fgPixmap, ceData.text);
 
 	    if (elementFlags & CEF_HasFocus) {
 		TQRect fr = visualRect(subRect(SR_CheckBoxFocusRect, ceData, elementFlags, widget), ceData, elementFlags);
@@ -773,7 +773,7 @@ void TQMotifPlusStyle::drawControl( ControlElement element,
 
 	    int alignment = TQApplication::reverseLayout() ? AlignRight : AlignLeft;
 	    drawItem(p, r, alignment | AlignVCenter | ShowPrefix, cg,
-		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?NULL:&ceData.fgPixmap, ceData.text);
+		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?nullptr:&ceData.fgPixmap, ceData.text);
 
 	    if (elementFlags & CEF_HasFocus) {
 		TQRect fr = visualRect(subRect(SR_RadioButtonFocusRect, ceData, elementFlags, widget), ceData, elementFlags);

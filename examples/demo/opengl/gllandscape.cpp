@@ -331,7 +331,7 @@ void GLLandscape::createGrid( int size )
 
 void GLLandscape::destroyGrid()
 {
-    if ( landscape != NULL ) {
+    if ( landscape ) {
 	for( int i = 0; i < gridSize; i++ ) {
 	    delete[] landscape[i];
 	    delete[] normals[i];

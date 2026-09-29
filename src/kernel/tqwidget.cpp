@@ -1187,7 +1187,7 @@ void TQWidget::createExtra()
 	extra->size_policy = TQSizePolicy( TQSizePolicy::Preferred,
 					  TQSizePolicy::Preferred );
 
-	extra->m_ceData = NULL;
+	extra->m_ceData = nullptr;
 
 	createSysExtra();
     }
@@ -3602,7 +3602,7 @@ bool TQWidget::isActiveWindow() const
     extra->m_ceData->widgetObjectTypes.clear();
     extra->m_ceData->allDataPopulated = false;
     //if(style().styleHint(TQStyle::SH_Widget_ShareActivation, *extra->m_ceData, getControlElementFlagsForObject(this, extra->m_ceData->widgetObjectTypes, TQStyleOption(), false), TQStyleOption(), NULL, this)) {
-    if(style().styleHint(TQStyle::SH_Widget_ShareActivation, *extra->m_ceData, TQStyle::CEF_None, TQStyleOption(), NULL, this)) {
+    if(style().styleHint(TQStyle::SH_Widget_ShareActivation, *extra->m_ceData, TQStyle::CEF_None, TQStyleOption(), nullptr, this)) {
         if((tlw->isDialog() || (tlw->testWFlags(TQt::WStyle_Tool) && !tlw->isPopup())) &&
            !tlw->testWFlags(TQt::WShowModal) &&
            (!tlw->parentWidget() || tlw->parentWidget()->isActiveWindow()))
