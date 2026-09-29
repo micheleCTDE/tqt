@@ -46,14 +46,14 @@
 
 TQStringList qmake_mkspec_paths(); //project.cpp
 
-TQMakeProperty::TQMakeProperty() : sett(NULL)
+TQMakeProperty::TQMakeProperty() : sett(nullptr)
 {
 }
 
 TQMakeProperty::~TQMakeProperty()
 {
     delete sett;;
-    sett = NULL;
+    sett = nullptr;
 }
 
 

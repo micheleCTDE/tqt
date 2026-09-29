@@ -190,7 +190,7 @@ static TQStringList split_value_list(const TQString &vals, bool do_semicolon=fal
 
 TQMakeProject::TQMakeProject()
 {
-    prop = NULL;
+    prop = nullptr;
 }
 
 TQMakeProject::TQMakeProject(TQMakeProperty *p)
@@ -721,7 +721,7 @@ TQMakeProject::isActiveConfig(const TQString &x, bool regex, TQMap<TQString, TQS
 	return true;
 #ifdef Q_OS_UNIX
     else if(spec == "default") {
-	static char *buffer = NULL;
+	static char *buffer = nullptr;
 	if(!buffer)
 	    buffer = (char *)malloc(1024);
 	int l = readlink(Option::mkfile::qmakespec, buffer, 1023);

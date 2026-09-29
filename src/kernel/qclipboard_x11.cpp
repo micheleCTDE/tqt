@@ -528,8 +528,8 @@ bool tqt_xclb_wait_for_event( Display *dpy, Window win, int type, XEvent *event,
         if( tqt_qclipboard_bailout_hack ) {
             XEvent dummy;
             selection_request_pending = false;
-            if ( owner != NULL )
-                XCheckIfEvent(dpy,&dummy,check_selection_request_pending,NULL);
+            if ( owner )
+                XCheckIfEvent(dpy,&dummy,check_selection_request_pending,nullptr);
             if( selection_request_pending )
 	        return true;
         }
@@ -822,12 +822,12 @@ static Atom send_string_selection(TQClipboardData *d, Atom target, Window window
 	TQByteArray data = d->source()->encodedData("text/plain");
 	if(data.resize(data.size() + 1))
 	    data[int(data.size() - 1)] = '\0';
-	char *list[] = { data.data(), NULL };
+	char *list[] = { data.data(), nullptr };
 
 	XICCEncodingStyle style =
 	    (target == xa_compound_text) ? XCompoundTextStyle : XStdICCTextStyle;
 	XTextProperty textprop;
-	if (list[0] != NULL
+	if (list[0]
 	    && XmbTextListToTextProperty(TQPaintDevice::x11AppDisplay(),
 					 list, 1, style, &textprop) == Success) {
 	    TQDEBUG("    textprop type %lx\n"

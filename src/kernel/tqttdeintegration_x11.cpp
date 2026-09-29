@@ -23,7 +23,7 @@ bool TQTDEIntegration::enabled()
 
 static TQCString findLibrary()
     {
-    if( getenv( "TQT_NO_TDE_INTEGRATION" ) == NULL
+    if( !getenv( "TQT_NO_TDE_INTEGRATION" )
         || getenv( "TQT_NO_TDE_INTEGRATION" )[ 0 ] == '0' )
         {
         return TQCString() + tqInstallPathPlugins() + "/integration/libtqttde";
@@ -33,12 +33,12 @@ static TQCString findLibrary()
 
 inline static long widgetToWinId( const TQWidget* w )
     {
-    return w != NULL ? w->winId() : 0;
+    return w ? w->winId() : 0;
     }
 
 inline static TQFont fontPtrToFontRef( const TQFont* f )
     {
-    return f != NULL ? *f : TQFont();
+    return f ? *f : TQFont();
     }
 
 // ---
@@ -74,7 +74,7 @@ void TQTDEIntegration::initLibrary()
             bool (*)( )
             )
             lib.resolve("initializeIntegration");
-        if( tqttde_initializeIntegration == NULL )
+        if( !tqttde_initializeIntegration )
             return;
         tqttde_getOpenFileNames = (
             TQStringList (*)( const TQString& filter, TQString* workingDirectory, long parent,
@@ -82,40 +82,40 @@ void TQTDEIntegration::initLibrary()
                 bool multiple )
             )
             lib.resolve("getOpenFileNames");
-        if( tqttde_getOpenFileNames == NULL )
+        if( !tqttde_getOpenFileNames )
             return;
         tqttde_getSaveFileName = (
             TQString (*)( const TQString& initialSelection, const TQString& filter, TQString* workingDirectory,
                 long parent, const TQCString& name, const TQString& caption, TQString* selectedFilter )
             )
             lib.resolve("getSaveFileName");
-        if( tqttde_getSaveFileName == NULL )
+        if( !tqttde_getSaveFileName )
             return;
         tqttde_getExistingDirectory = (
             TQString (*)( const TQString& initialDirectory, long parent, const TQCString& name,
                 const TQString& caption )
             )
             lib.resolve("getExistingDirectory");
-        if( tqttde_getExistingDirectory == NULL )
+        if( !tqttde_getExistingDirectory )
             return;
         tqttde_getColor = (
             TQColor (*)( const TQColor& color, long parent, const TQCString& name )
             )
             lib.resolve("getColor");
-        if( tqttde_getColor == NULL )
+        if( !tqttde_getColor )
             return;
         tqttde_getFont = (
             TQFont (*)( bool* ok, const TQFont& def, long parent, const TQCString& name )
             )
             lib.resolve("getFont");
-        if( tqttde_getFont == NULL )
+        if( !tqttde_getFont )
             return;
         tqttde_messageBox1 = (
             int (*)( int type, long parent, const TQString& caption, const TQString& text,
                 int button0, int button1, int button2 )
             )
             lib.resolve("messageBox1");
-        if( tqttde_messageBox1 == NULL )
+        if( !tqttde_messageBox1 )
             return;
         tqttde_messageBox2 = (
             int (*)( int type, long parent, const TQString& caption, const TQString& text,
@@ -123,7 +123,7 @@ void TQTDEIntegration::initLibrary()
                 int defaultButton, int escapeButton )
             )
             lib.resolve("messageBox2");
-        if( tqttde_messageBox2 == NULL )
+        if( !tqttde_messageBox2 )
             return;
         enable = tqttde_initializeIntegration();
         }

@@ -103,7 +103,7 @@ public:
     TQRect rect() const { return TQRect( i1, i2, i3, i4 ); }
     TQWidget* widget() const { return (TQWidget*)p1; }
 
-    TQStyleOption(TQTab* t, TQTab* h) : def(false), tb(t), cli(NULL), tbh(h) {}
+    TQStyleOption(TQTab* t, TQTab* h) : def(false), tb(t), cli(nullptr), tbh(h) {}
     TQTab* hoverTab() const { return tbh; }
 
 private:

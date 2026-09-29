@@ -583,12 +583,12 @@ void TQPopupMenu::popup( const TQPoint &pos, int indexAtPoint )
         x11SetWindowTransient( static_cast< TQPopupMenu* >( parentMenu ));
     if( !parentMenu ) {
         // hackish ... try to find the main window related to this popup
-        TQWidget* parent = parentWidget() ? parentWidget()->topLevelWidget() : NULL;
-        if( parent == NULL )
+        TQWidget* parent = parentWidget() ? parentWidget()->topLevelWidget() : nullptr;
+        if( !parent )
             parent = TQApplication::widgetAt( pos );
-        if( parent == NULL )
+        if( !parent )
             parent = tqApp->activeWindow();
-        if( parent != NULL )
+        if( parent )
             x11SetWindowTransient( parent );
     }
 #endif
@@ -631,7 +631,7 @@ void TQPopupMenu::popup( const TQPoint &pos, int indexAtPoint )
             h = height();
 	    if(indexAtPoint >= 0) { 
 		if(off_top) { //scroll to it
-		    TQMenuItem *mi = NULL;
+		    TQMenuItem *mi = nullptr;
 		    TQMenuItemListIt it(*mitems);
 		    for(int tmp_y = 0; tmp_y < off_top && (mi=it.current()); ) {
 			TQSize sz = style().sizeFromContents(TQStyle::CT_PopupMenuItem, this,

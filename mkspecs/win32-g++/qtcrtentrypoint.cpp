@@ -213,7 +213,7 @@ int TQtWinMainCRTStartup()
         }
     }
     
-    nRet = WinMain (GetModuleHandle (NULL), NULL, szCmd,
+    nRet = WinMain (GetModuleHandle (nullptr), nullptr, szCmd,
                     (startinfo.dwFlags & STARTF_USESHOWWINDOW) ?
                      startinfo.wShowWindow : SW_SHOWDEFAULT);
     

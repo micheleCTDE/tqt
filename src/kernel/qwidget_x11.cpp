@@ -1313,7 +1313,7 @@ void TQWidget::setIcon( const TQPixmap &pixmap )
     }
     Pixmap icon_pixmap = 0;
     Pixmap mask_pixmap = 0;
-    TQPixmap* pm = NULL;
+    TQPixmap* pm = nullptr;
     if ( !pixmap.isNull() ) {
 	if (pixmap.depth() == 24) {
 	    pm = new TQPixmap( pixmap );
@@ -1405,11 +1405,11 @@ void TQWidget::setMouseTracking( bool enable )
 	XSelectInput( x11Display(), winId(),
 		      m | stdWidgetEventMask );
 #if defined (QT_TABLET_SUPPORT)
- 	if ( devStylus != NULL ) {
+ 	if ( devStylus ) {
  	    XSelectExtensionEvent( x11Display(), winId(), event_list_stylus,
  				   tqt_curr_events_stylus );
  	}
-	if ( devEraser != NULL ) {
+	if ( devEraser ) {
 	    XSelectExtensionEvent( x11Display(), winId(), event_list_eraser,
 				   tqt_curr_events_eraser );
 	}

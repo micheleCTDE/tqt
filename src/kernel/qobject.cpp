@@ -98,12 +98,12 @@ public:
 #ifndef TQT_NO_USERDATA
     TQObjectPrivate( uint s ) : TQPtrVector<TQObjectUserData>(s) {
 #ifdef TQT_THREAD_SUPPORT
-        ownThread = NULL;
+        ownThread = nullptr;
         disableThreadPostedEvents = false;
 #endif
         setAutoDelete( true );
-        controlElementData = NULL;
-        controlElementDataPrivate = NULL;
+        controlElementData = nullptr;
+        controlElementDataPrivate = nullptr;
     }
     ~TQObjectPrivate() {
         delete controlElementData;
@@ -2865,7 +2865,7 @@ void TQObject::activate_signal( TQConnectionList *clist, TQUObject *o )
 	        sol->listMutex->unlock();
 #endif // TQT_THREAD_SUPPORT
 		delete sol;
-		sol = NULL;
+		sol = nullptr;
 	    }
 	}
 #ifdef TQT_THREAD_SUPPORT
@@ -2940,7 +2940,7 @@ void TQObject::activate_signal( TQConnectionList *clist, TQUObject *o )
 		    sol->listMutex->unlock();
 #endif // TQT_THREAD_SUPPORT
 		    delete sol;
-		    sol = NULL;
+		    sol = nullptr;
 		}
 	    }
 #ifdef TQT_THREAD_SUPPORT

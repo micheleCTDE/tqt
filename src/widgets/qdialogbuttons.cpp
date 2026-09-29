@@ -159,7 +159,7 @@ TQDialogButtons::visibleButtons() const
 void
 TQDialogButtons::addWidget(TQWidget *w)
 {
-    TQBoxLayout *lay = NULL;
+    TQBoxLayout *lay = nullptr;
     if(!d->custom) {
 	d->custom = new TQWidget(this, "dialog_custom_area");
 	if(orientation() == Horizontal)
@@ -375,7 +375,7 @@ TQDialogButtons::layoutButtons()
         TQStyle::SR_DialogButtonRetry,  TQStyle::SR_DialogButtonIgnore,
         TQStyle::SR_DialogButtonAbort };
     for(unsigned int i = 0; i < (sizeof(rects) / sizeof(rects[0])); i++) {
-	TQWidget *w = NULL;
+	TQWidget *w = nullptr;
 	if(rects[i] == TQStyle::SR_DialogButtonCustom) {
 	    w = d->custom;
 	} else {
@@ -441,7 +441,7 @@ TQDialogButtons::sizeHint() const
 TQSize
 TQDialogButtons::sizeHint(TQDialogButtons::Button button) const
 {
-    TQWidget *w = NULL;
+    TQWidget *w = nullptr;
     if(d->visible & button) {
 	if(!d->buttons.contains(button)) {
 	    TQDialogButtons *that = (TQDialogButtons*)this; //ick, constness..

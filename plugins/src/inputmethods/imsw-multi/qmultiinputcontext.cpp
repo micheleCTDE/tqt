@@ -56,7 +56,7 @@
 TQMultiInputContext::TQMultiInputContext()
     : TQInputContext(), _slave( 0 ), imIndex( 0 ), cachedFocus( false ),
       cachedFocusWidget( 0 ), cachedHolderWidget( 0 ),
-      beIndirectlyConnected( false ), popup( NULL ), currentIMKey( TQString::null )
+      beIndirectlyConnected( false ), popup( nullptr ), currentIMKey( TQString::null )
 {
     keyDict.setAutoDelete( true );
     keyDict.clear();

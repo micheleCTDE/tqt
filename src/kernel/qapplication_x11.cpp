@@ -376,8 +376,8 @@ int tqt_xfocusout_grab_counter = 0;
 const int INVALID_EVENT = -1;
 const int TOTAL_XINPUT_EVENTS = 7;
 
-XDevice *devStylus = NULL;
-XDevice *devEraser = NULL;
+XDevice *devStylus = nullptr;
+XDevice *devEraser = nullptr;
 XEventClass event_list_stylus[TOTAL_XINPUT_EVENTS];
 XEventClass event_list_eraser[TOTAL_XINPUT_EVENTS];
 
@@ -2257,11 +2257,11 @@ void tqt_init_internal( int *argcptr, char **argv,
 	const TQString XFREENAMEERASER = "eraser";
 
 	devices = XListInputDevices( appDpy, &ndev);
-	if ( devices == NULL ) {
+	if ( !devices ) {
 	    tqWarning( "Failed to get list of devices" );
 	    ndev = -1;
 	}
-	dev = NULL;
+	dev = nullptr;
 	for ( devs = devices, i = 0; i < ndev; i++, devs++ ) {
 	    gotEraser = false;
 	    TQString devName = devs->name;
@@ -2284,7 +2284,7 @@ void tqt_init_internal( int *argcptr, char **argv,
 		    dev = devEraser;
 		    ev_class = event_list_eraser;
 		}
-		if ( dev == NULL ) {
+		if ( !dev ) {
 		    tqWarning( "Failed to open device" );
 		} else {
 		    if ( dev->num_classes > 0 ) {
@@ -2340,7 +2340,7 @@ void tqt_init_internal( int *argcptr, char **argv,
 		}
 		// at this point we are assuming there is only one
 		// wacom device...
-		    if ( devStylus != NULL && devEraser != NULL ) {
+		    if ( devStylus && devEraser ) {
 			break;
 		    }
 		}
@@ -2466,9 +2466,9 @@ void tqt_cleanup()
 #endif
 
 #if defined (QT_TABLET_SUPPORT)
-    if ( devStylus != NULL )
+    if ( devStylus )
 	XCloseDevice( appDpy, devStylus );
-    if ( devEraser != NULL )
+    if ( devEraser )
 	XCloseDevice( appDpy, devEraser );
 #endif
 

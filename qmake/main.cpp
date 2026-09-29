@@ -178,7 +178,7 @@ int main(int argc, char **argv)
 	    exit_val = 6;
 	}
 	delete mkfile;
-	mkfile = NULL;
+	mkfile = nullptr;
 
 	/* debugging */
 	if(Option::debug_level) {

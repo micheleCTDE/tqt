@@ -68,7 +68,7 @@ static pthread_once_t storage_key_once = PTHREAD_ONCE_INIT;
 static pthread_key_t storage_key;
 static void create_storage_key()
 {
-    pthread_key_create( &storage_key, NULL );
+    pthread_key_create( &storage_key, nullptr );
 }
 
 #if defined(Q_C_CALLBACKS)
@@ -88,7 +88,7 @@ void TQThreadInstance::setCurrentThread(TQThread *thread)
 
 TQThreadInstance *TQThreadInstance::current()
 {
-    TQThreadInstance *ret = NULL;
+    TQThreadInstance *ret = nullptr;
     pthread_once( &storage_key_once, create_storage_key );
     TQThread *thread = (TQThread *) pthread_getspecific( storage_key );
     if (thread) {

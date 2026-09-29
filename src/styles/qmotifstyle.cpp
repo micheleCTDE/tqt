@@ -780,7 +780,7 @@ void TQMotifStyle::drawPrimitive( PrimitiveElement pe,
 	{
 	    int x, y, w, h;
 	    r.rect( &x, &y, &w, &h );
-	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 	    TQRect vrect = visualRect( TQRect( x+motifItemFrame, y+motifItemFrame, checkcol, h-2*motifItemFrame ), r );
 	    int xvis = vrect.x();
@@ -793,7 +793,7 @@ void TQMotifStyle::drawPrimitive( PrimitiveElement pe,
 	{
 	    int x, y, w, h;
 	    r.rect( &x, &y, &w, &h );
-	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 	    TQRect vrect = visualRect( TQRect( x+motifItemFrame, y+motifItemFrame, checkcol, h-2*motifItemFrame ), r );
 	    int xvis = vrect.x();

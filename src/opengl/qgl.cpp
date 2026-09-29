@@ -1411,7 +1411,7 @@ TQGLWidget::~TQGLWidget()
 #if defined(TQ_WS_MAC)
     if(gl_pix) {
 	delete gl_pix;
-	gl_pix = NULL;
+	gl_pix = nullptr;
     }
 #endif
     cleanupColormaps();
@@ -2217,7 +2217,7 @@ void TQGLWidget::renderText( int x, int y, const TQString & str, const TQFont & 
     glLoadIdentity();
 
     glRasterPos2i( 0, 0 );
-    glBitmap(0, 0, 0, 0, x, -y, NULL);
+    glBitmap(0, 0, 0, 0, x, -y, nullptr);
     glListBase( displayListBase( fnt, listBase ) );
     const char *cstr = str.latin1();
     glCallLists( tqstrlen(cstr), GL_UNSIGNED_BYTE, cstr );

@@ -819,7 +819,7 @@ void TQWorkspace::handleUndock(TQDockWindow *w)
 		}
 	    }
 
-	    TQDockWindow *l, *nearest = NULL, *furthest;
+	    TQDockWindow *l, *nearest = nullptr, *furthest;
 	    for ( it.toFirst(); it.current(); ++it ) {
 		l = it.current();
 		if ( l != w && y == l->y() ) {
@@ -842,7 +842,7 @@ void TQWorkspace::handleUndock(TQDockWindow *w)
 		break;
 	    }
 
-	    TQDockWindow *o = NULL;
+	    TQDockWindow *o = nullptr;
 	    int overlap = 0;
 	    for( it.toFirst(); it.current(); ++it ) {
 		l = it.current();
@@ -1024,7 +1024,7 @@ void TQWorkspace::showEvent( TQShowEvent *e )
 	}
 	dockWindowsShow(); //now place and undock windows discovered
 
-	TQWidget *w = new TQWidget(NULL, "TQDoesNotExist",
+	TQWidget *w = new TQWidget(nullptr, "TQDoesNotExist",
 				 WType_Dialog | WStyle_Customize | WStyle_NoBorder);
 //	if(tqApp->mainWidget() == o)
 //	    TQObject::connect(tqApp, TQ_SIGNAL(lastWindowClosed()), tqApp, TQ_SLOT(quit()));
@@ -1036,7 +1036,7 @@ void TQWorkspace::showEvent( TQShowEvent *e )
 	    if(::tqt_cast<TQMainWindow*>(o))
 		mb = ((TQMainWindow *)o)->menuBar();
 	    if(!mb)
-		mb = (TQMenuBar*)o->child(NULL, "TQMenuBar");
+		mb = (TQMenuBar*)o->child(nullptr, "TQMenuBar");
 	    if(mb)
 		mb->reparent(w, TQPoint(0, 0));
 	}

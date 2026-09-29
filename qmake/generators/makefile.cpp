@@ -101,7 +101,7 @@ MakefileGenerator::MakefileGenerator(TQMakeProject *p) : init_opath_already(fals
 
 static char *gimme_buffer(off_t s)
 {
-    static char *big_buffer = NULL;
+    static char *big_buffer = nullptr;
     static int big_buffer_size = 0;
     if(!big_buffer || big_buffer_size < s)
 	big_buffer = (char *)realloc(big_buffer, s);
@@ -2500,7 +2500,7 @@ MakefileGenerator::create(TQMakeProject *proj)
     if(Option::qmake_mode == Option::QMAKE_GENERATE_PROJECT)
 	return new ProjectGenerator(proj);
 
-    MakefileGenerator *mkfile = NULL;
+    MakefileGenerator *mkfile = nullptr;
     TQString gen = proj->first("MAKEFILE_GENERATOR");
     if(gen.isEmpty()) {
 	fprintf(stderr, "No generator specified in config file: %s\n",

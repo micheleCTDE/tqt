@@ -203,7 +203,7 @@ static XImage* tqt_XShmCreateImage( Display* dpy, Visual* visual, unsigned int d
     int /*bitmap_pad*/, int /*bytes_per_line*/, XShmSegmentInfo* shminfo )
 {
     if( width * height * depth < 100*100*32 )
-        return NULL;
+        return nullptr;
     static int shm_inited = -1;
     if( shm_inited == -1 ) {
         if( XShmQueryExtension( dpy ))
@@ -212,23 +212,23 @@ static XImage* tqt_XShmCreateImage( Display* dpy, Visual* visual, unsigned int d
             shm_inited = 0;
     }
     if( shm_inited == 0 )
-        return NULL;
-    XImage* xi = XShmCreateImage( dpy, visual, depth, format, NULL, shminfo, width,
+        return nullptr;
+    XImage* xi = XShmCreateImage( dpy, visual, depth, format, nullptr, shminfo, width,
         height );
-    if( xi == NULL )
-        return NULL;
+    if( !xi )
+        return nullptr;
     shminfo->shmid = shmget( IPC_PRIVATE, xi->bytes_per_line * xi->height,
         IPC_CREAT|0600);
     if( shminfo->shmid < 0 ) {
         XDestroyImage( xi );
-        return NULL;
+        return nullptr;
     }
     shminfo->readOnly = False;
     shminfo->shmaddr = (char*)shmat( shminfo->shmid, 0, 0 );
     if( shminfo->shmaddr == (char*)-1 ) {
         XDestroyImage( xi );
         shmctl( shminfo->shmid, IPC_RMID, 0 );
-        return NULL;
+        return nullptr;
     }
     xi->data = shminfo->shmaddr;
 #ifndef QT_MITSHM_RMID_IGNORES_REFCOUNT
@@ -249,7 +249,7 @@ static XImage* tqt_XShmCreateImage( Display* dpy, Visual* visual, unsigned int d
 #ifdef QT_MITSHM_RMID_IGNORES_REFCOUNT
             shmctl( shminfo->shmid, IPC_RMID, 0 );
 #endif    
-            return NULL;
+            return nullptr;
         }
     } else
         XShmAttach( dpy, shminfo );
@@ -271,11 +271,11 @@ static XImage* tqt_XShmGetImage( const TQPixmap* pix, int format,
 {
     XImage* xi = tqt_XShmCreateImage( pix->x11Display(), (Visual*)pix->x11Visual(),
         pix->depth(), format, 0, 0, pix->width(), pix->height(), 32, 0, shminfo );
-    if( xi == NULL )
-        return NULL;
+    if( !xi )
+        return nullptr;
     if( XShmGetImage( pix->x11Display(), pix->handle(), xi, 0, 0, AllPlanes ) == False ) {
         tqt_XShmDestroyImage( xi, shminfo );
-        return NULL;
+        return nullptr;
     }
     return xi;
 }
@@ -1271,7 +1271,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 
 #ifdef QT_MITSHM_CONVERSIONS
 	xi = tqt_XShmCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0, &shminfo );
-	if( xi != NULL ) {
+	if( xi ) {
 	    mitshm_ximage = true;
 	    newbits = (uchar*)xi->data;
 	}
@@ -1280,7 +1280,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 	xi = XCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0 );
         if (!xi)
             return false;
-	if( newbits == NULL )
+	if( !newbits )
 	newbits = (uchar *)malloc( xi->bytes_per_line*h );
 	TQ_CHECK_PTR( newbits );
 	if ( !newbits )				// no memory
@@ -1730,7 +1730,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
     if ( !xi ) {				// X image not created
 #ifdef QT_MITSHM_CONVERSIONS
         xi = tqt_XShmCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0, &shminfo );
-        if( xi != NULL )
+        if( xi )
             mitshm_ximage = true;
         else
 #endif
@@ -1813,7 +1813,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
     data->h = h;
     data->d = dd;
 
-    XImage* axi = NULL;
+    XImage* axi = nullptr;
 #ifdef QT_MITSHM_CONVERSIONS
     bool mitshm_aximage = false;
     XShmSegmentInfo ashminfo;
@@ -1856,7 +1856,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 #ifdef QT_MITSHM_CONVERSIONS
 	    axi = tqt_XShmCreateImage( x11Display(), (Visual*)x11Visual(),
 		    8, ZPixmap, 0, 0, w, h, 8, 0, &ashminfo );
-	    if( axi != NULL )
+	    if( axi )
 		mitshm_aximage = true;
 	    else
 #endif
@@ -1864,7 +1864,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 				       8, ZPixmap, 0, 0, w, h, 8, 0);
 
 	    if (axi) {
-		if( axi->data==NULL ) {
+		if( !axi->data ) {
 		// the data is deleted by qSafeXDestroyImage
                 axi->data = (char *) malloc(h * axi->bytes_per_line);
 		TQ_CHECK_PTR( axi->data );

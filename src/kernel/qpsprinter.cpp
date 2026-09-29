@@ -2541,7 +2541,7 @@ void TQPSPrinterFontTTF::download(TQTextStream& s,bool global)
         s << "%!PS-Adobe-3.0 Resource-Font\n";
     }     /* See RBIIp 641 */
 
-    if( Copyright != (char*)NULL ) {
+    if( Copyright ) {
         s << wrapDSC( "%%Copyright: " + Copyright );
     }
 
@@ -3773,7 +3773,7 @@ void TQPSPrinterFontTTF::subsetGlyph(int charindex,bool* glyphset)
 
   /* If the character is blank, it has no bounding box, */
   /* otherwise read the bounding box. */
-  if( glyph == (BYTE*)NULL ) {
+  if( !glyph ) {
     cd.num_ctr=0;
   } else {
     cd.num_ctr = getSHORT(glyph);
@@ -3952,7 +3952,7 @@ BYTE* TQPSPrinterFontTTF::charprocFindGlyphData(int charindex)
   if(length > 0)
     return glyf_table + off;
   else
-    return (BYTE*)NULL;
+    return (BYTE*)nullptr;
 }
 
 void TQPSPrinterFontTTF::charproc(int charindex, TQTextStream& s, bool *glyphSet )
@@ -3972,7 +3972,7 @@ void TQPSPrinterFontTTF::charproc(int charindex, TQTextStream& s, bool *glyphSet
 
   /* If the character is blank, it has no bounding box, */
   /* otherwise read the bounding box. */
-  if( glyph == (BYTE*)NULL ) {
+  if( !glyph ) {
     llx=lly=urx=ury=0;  /* A blank char has an all zero BoundingBox */
     cd.num_ctr=0;               /* Set this for later if()s */
   } else {
@@ -4058,7 +4058,7 @@ TQPSPrinterFontPFA::TQPSPrinterFontPFA(const TQFontEngine *f, TQByteArray& d)
   }
 
   char* fontnameptr = strstr(p+pos,"/FontName");
-  if (fontnameptr == NULL)
+  if (!fontnameptr)
     return;
 
   fontnameptr += strlen("/FontName") + 1;
@@ -4125,7 +4125,7 @@ TQPSPrinterFontPFB::TQPSPrinterFontPFB(const TQFontEngine *f, TQByteArray& d)
   //printf("font block type %d len %d\n",typ,len);
 
   char* fontnameptr = strstr((char*)p+pos,"/FontName");
-  if (fontnameptr == NULL)
+  if (!fontnameptr)
     return;
 
   fontnameptr += strlen("/FontName") + 1;

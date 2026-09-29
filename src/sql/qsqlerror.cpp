@@ -221,7 +221,7 @@ TQString TQSqlError::text() const
 void TQSqlError::showMessage( const TQString& msg ) const
 {
 #ifndef TQT_NO_MESSAGEBOX
-    TQMessageBox::warning( NULL, "SQL Error", msg + text(), 
+    TQMessageBox::warning( nullptr, "SQL Error", msg + text(), 
 			  TQMessageBox::Ok, TQMessageBox::NoButton ); 
 #endif // TQT_NO_MESSAGEBOX
 }

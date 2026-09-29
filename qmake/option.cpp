@@ -329,7 +329,7 @@ Option::parseCommandLine(int argc, char **argv)
 	Option::qmake_mode = default_mode(argv[0]);
     if(const char *envflags = getenv("QMAKEFLAGS")) {
 	int env_argc = 0, env_size = 0, currlen=0;
-	char quote = 0, **env_argv = NULL;
+	char quote = 0, **env_argv = nullptr;
 	for(int i = 0; envflags[i]; i++) {
 	    if(!quote && (envflags[i] == '\'' || envflags[i] == '"')) {
 		quote = envflags[i];
@@ -345,7 +345,7 @@ Option::parseCommandLine(int argc, char **argv)
 		if(!env_argv || env_argc > env_size) {
 		    env_argv = (char **)realloc(env_argv, sizeof(char *)*(env_size+=10));
 		    for(int i2 = env_argc; i2 < env_size; i2++)
-			env_argv[i2] = NULL;
+			env_argv[i2] = nullptr;
 		}
 		if(!env_argv[env_argc]) {
 		    currlen = 0;
@@ -511,7 +511,7 @@ Option::fixPathToLocalOS(const TQString& in, bool fix_env, bool canonical)
 
 const char *qmake_version()
 {
-    static char *ret = NULL;
+    static char *ret = nullptr;
     if(ret)
 	return ret;
     ret = (char *)malloc(15);

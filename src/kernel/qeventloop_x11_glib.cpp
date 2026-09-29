@@ -73,9 +73,9 @@ static GSourceFuncs tqt_gsource_funcs = {
 	tqt_gsource_prepare,
 	tqt_gsource_check,
 	tqt_gsource_dispatch,
-	NULL,
-	NULL,
-	NULL
+	nullptr,
+	nullptr,
+	nullptr
 };
 
 // forward main loop callbacks to TQEventLoop methods!

@@ -225,9 +225,9 @@ void read_jpeg_image(TQImageIO* iio)
 
 	    // Create TQImage's without allocating the data
 	    if ( cinfo.output_components == 3 || cinfo.output_components == 4) {
-		image = TQImage( NULL, cinfo.output_width, cinfo.output_height, 32, NULL, 0, TQImage::IgnoreEndian );
+		image = TQImage( nullptr, cinfo.output_width, cinfo.output_height, 32, nullptr, 0, TQImage::IgnoreEndian );
 	    } else if ( cinfo.output_components == 1 ) {
-		image = TQImage( NULL, cinfo.output_width, cinfo.output_height, 8, NULL, 0, TQImage::IgnoreEndian );
+		image = TQImage( nullptr, cinfo.output_width, cinfo.output_height, 8, nullptr, 0, TQImage::IgnoreEndian );
 	    } else {
 		// Unsupported format
 	    }

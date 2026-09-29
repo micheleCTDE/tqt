@@ -687,7 +687,7 @@ bool TQPSQLDriver::ping()
         return false;
     }
 
-    PGresult *res = NULL;
+    PGresult *res = nullptr;
 
     // Send ping
     res = PQexec( d->connection, "" );

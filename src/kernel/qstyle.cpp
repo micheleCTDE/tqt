@@ -64,109 +64,109 @@ public:
 
 TQStyleOption::TQStyleOption(StyleOptionDefault) :
 	def(true),
-	tb(NULL),
+	tb(nullptr),
 	i1(-1),
 	i2(-1),
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(int in1) :
 	def(false),
-	tb(NULL),
+	tb(nullptr),
 	i1(in1),
 	i2(-1),
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(int in1, int in2) :
 	def(false),
-	tb(NULL),
+	tb(nullptr),
 	i1(in1),
 	i2(in2),
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(int in1, int in2, int in3, int in4) :
 	def(false),
-	tb(NULL),
+	tb(nullptr),
 	i1(in1),
 	i2(in2),
 	i3(in3),
 	i4(in4),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(TQMenuItem* m) :
 	def(false),
 	mi(m),
-	tb(NULL),
+	tb(nullptr),
 	i1(-1),
 	i2(-1),
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(TQMenuItem* m, int in1) :
 	def(false),
 	mi(m),
-	tb(NULL),
+	tb(nullptr),
 	i1(in1),
 	i2(-1),
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(TQMenuItem* m, int in1, int in2) :
 	def(false),
 	mi(m),
-	tb(NULL),
+	tb(nullptr),
 	i1(in1),
 	i2(in2),
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(const TQColor& c) :
 	def(false),
-	tb(NULL),
+	tb(nullptr),
 	cl(&c),
 	i1(-1),
 	i2(-1),
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
@@ -178,75 +178,75 @@ TQStyleOption::TQStyleOption(TQTab* t) :
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(TQListViewItem* i) :
 	def(false),
-	tb(NULL),
+	tb(nullptr),
 	li(i),
 	i1(-1),
 	i2(-1),
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(TQCheckListItem* i) :
 	def(false),
-	tb(NULL),
+	tb(nullptr),
 	i1(-1),
 	i2(-1),
 	i3(-1),
 	i4(-1),
 	i5(-1),
 	cli(i),
-	tbh(NULL) {
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(TQt::ArrowType a) :
 	def(false),
-	tb(NULL),
+	tb(nullptr),
 	i1((int)a),
 	i2(-1),
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(const TQRect& r) :
 	def(false),
-	tb(NULL),
+	tb(nullptr),
 	i1(r.x()),
 	i2(r.y()),
 	i3(r.width()),
 	i4(r.height()),
 	i5(-1),
-	cli(NULL),
-	tbh(NULL) {
+	cli(nullptr),
+	tbh(nullptr) {
 	//
 }
 
 TQStyleOption::TQStyleOption(TQWidget *w) :
 	def(false),
-	tb(NULL),
+	tb(nullptr),
 	i1(-1),
 	i2(-1),
 	i3(-1),
 	i4(-1),
 	i5(-1),
-	cli(NULL),
+	cli(nullptr),
 	p1((void*)w),
-	tbh(NULL) {
+	tbh(nullptr) {
 	//
 }
 
@@ -588,10 +588,10 @@ TQStyleOption::TQStyleOption(TQWidget *w) :
 */
 TQStyle::TQStyle()
 {
-    m_eventHandlerInstallationHook = NULL;
-    m_eventHandlerRemovalHook = NULL;
-    m_widgetActionRequestHook = NULL;
-    m_applicationActionRequestHook = NULL;
+    m_eventHandlerInstallationHook = nullptr;
+    m_eventHandlerRemovalHook = nullptr;
+    m_widgetActionRequestHook = nullptr;
+    m_applicationActionRequestHook = nullptr;
     conditionalAcceleratorsEnabled = false;
     d = new TQStylePrivate;
 }
@@ -2559,7 +2559,7 @@ bool TQStyle::applicationActionRequest( const TQStyleControlElementData &ceData,
 }
 
 void TQStyle::acceleratorKeypressEventMonitor( TQObject *o, TQEvent *e ) {
-	if (styleHint(SH_HideUnderlineAcceleratorWhenAltUp, TQStyleControlElementData(), CEF_None, TQStyleOption::Default, NULL, NULL) != 0) {
+	if (styleHint(SH_HideUnderlineAcceleratorWhenAltUp, TQStyleControlElementData(), CEF_None, TQStyleOption::Default, nullptr, nullptr) != 0) {
 		TQWidget *widget = dynamic_cast<TQWidget*>(o);
 		if (widget) {
 			switch(e->type()) {
@@ -2586,7 +2586,7 @@ void TQStyle::acceleratorKeypressEventMonitor( TQObject *o, TQEvent *e ) {
 }
 
 bool TQStyle::acceleratorsShown() const {
-	if (styleHint(SH_HideUnderlineAcceleratorWhenAltUp, TQStyleControlElementData(), CEF_None, TQStyleOption::Default, NULL, NULL) != 0) {
+	if (styleHint(SH_HideUnderlineAcceleratorWhenAltUp, TQStyleControlElementData(), CEF_None, TQStyleOption::Default, nullptr, nullptr) != 0) {
 			return conditionalAcceleratorsEnabled;
 	}
 	else {

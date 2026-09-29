@@ -383,7 +383,7 @@ private:
     TQGLFormat req_format;
 
     void macInternalRecreateContext( TQGLContext *ctx,
-				     const TQGLContext* = NULL,
+				     const TQGLContext* = nullptr,
 				     bool update = true );
     bool macInternalDoubleBuffer( bool fix = true );
     virtual void setRegionDirty( bool );

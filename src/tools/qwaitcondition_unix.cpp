@@ -149,7 +149,7 @@ TQWaitCondition::TQWaitCondition()
 {
     d = new TQWaitConditionPrivate;
 
-    int ret = pthread_cond_init(&d->cond, NULL);
+    int ret = pthread_cond_init(&d->cond, nullptr);
 
 #ifdef QT_CHECK_RANGE
     if (ret)

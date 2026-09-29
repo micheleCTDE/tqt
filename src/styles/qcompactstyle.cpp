@@ -328,7 +328,7 @@ void TQCompactStyle::drawPrimitive( PrimitiveElement pe,
 	switch (pe) {
 		case PE_MenuItemIndicatorFrame:
 			{
-				int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+				int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 				if ( act && !dis ) {
 					qDrawShadePanel( p, x, y, checkcol, h, cg, true, 1, &cg.brush( TQColorGroup::Button ) );
@@ -339,14 +339,14 @@ void TQCompactStyle::drawPrimitive( PrimitiveElement pe,
 			break;
 		case PE_MenuItemIndicatorIconFrame:
 			{
-				int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+				int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 				qDrawShadePanel( p, x, y, checkcol, h, cg, false,  1, &cg.brush( TQColorGroup::Button ) );
 			}
 			break;
 		case PE_MenuItemIndicatorCheck:
 			{
-				int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+				int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 				int mw = checkcol + motifItemFrame;
 				int mh = h - 2*motifItemFrame;

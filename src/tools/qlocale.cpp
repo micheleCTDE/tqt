@@ -1849,7 +1849,7 @@ const char* TQLocalePrivate::systemLocaleName()
         return lang;
 
     char mac_ret[255];
-    if(!LocaleRefGetPartString(NULL, kLocaleLanguageMask | kLocaleRegionMask, 255, mac_ret))
+    if(!LocaleRefGetPartString(nullptr, kLocaleLanguageMask | kLocaleRegionMask, 255, mac_ret))
         lang = mac_ret;
 #endif
 
@@ -4998,7 +4998,7 @@ static double qstrtod(CONST char *s00, CONST char **se, bool *ok)
     Long L;
     ULong y, z;
     Bigint *bb1, *bd0;
-    Bigint *bb = NULL, *bd = NULL, *bs = NULL, *delta = NULL;/* pacify gcc */
+    Bigint *bb = nullptr, *bd = nullptr, *bs = nullptr, *delta = nullptr;/* pacify gcc */
 
     /*
       #ifndef KR_headers
@@ -5757,7 +5757,7 @@ static char *_qdtoa( NEEDS_VOLATILE double d, int mode, int ndigits, int *decpt,
     ULong x;
 #endif
     Bigint *b, *b1, *delta, *mhi, *S;
-    Bigint *mlo = NULL; /* pacify gcc */
+    Bigint *mlo = nullptr; /* pacify gcc */
     double d2;
     double ds, eps;
     char *s, *s0;

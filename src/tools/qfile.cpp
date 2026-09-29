@@ -732,12 +732,12 @@ void TQFile::setErrorStringErrno( int errnum )
 	    {
 		unsigned short *string;
 		FormatMessage( FORMAT_MESSAGE_ALLOCATE_BUFFER|FORMAT_MESSAGE_FROM_SYSTEM,
-			       NULL,
+			       nullptr,
 			       errnum,
 			       MAKELANGID(LANG_NEUTRAL, SUBLANG_DEFAULT),
 			       (LPTSTR)&string,
 			       0,
-			       NULL );
+			       nullptr );
 		d->errorString = TQString::fromUcs2( string );
 	        LocalFree( (HLOCAL)string );
 	    }

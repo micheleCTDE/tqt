@@ -1105,7 +1105,7 @@ bool TQODBCResult::exec()
 					  0,
 					  (void *) dt,
 					  (TQSQLLEN)0,
-					  *ind == SQL_NULL_DATA ? ind : NULL );
+					  *ind == SQL_NULL_DATA ? ind : nullptr );
 		    break; }
 		case TQVariant::Time: {
 		    TIME_STRUCT * dt = new TIME_STRUCT;
@@ -1123,7 +1123,7 @@ bool TQODBCResult::exec()
 					  0,
 					  (void *) dt,
 					  (TQSQLLEN)0,
-	        			  *ind == SQL_NULL_DATA ? ind : NULL );
+	        			  *ind == SQL_NULL_DATA ? ind : nullptr );
 		    break; }
 		case TQVariant::DateTime: {
 		    TIMESTAMP_STRUCT * dt = new TIMESTAMP_STRUCT;
@@ -1145,7 +1145,7 @@ bool TQODBCResult::exec()
 					  0,
 					  (void *) dt,
 					  (TQSQLLEN)0,
-					  *ind == SQL_NULL_DATA ? ind : NULL );
+					  *ind == SQL_NULL_DATA ? ind : nullptr );
 		    break; }
 	        case TQVariant::Int: {
 		    int * v = new int( val.toInt() );
@@ -1159,7 +1159,7 @@ bool TQODBCResult::exec()
 					  0,
 					  (void *) v,
 					  (TQSQLLEN)0,
-					  *ind == SQL_NULL_DATA ? ind : NULL );
+					  *ind == SQL_NULL_DATA ? ind : nullptr );
 		    break; }
 	        case TQVariant::Double: {
 		    double * v = new double( val.toDouble() );
@@ -1173,7 +1173,7 @@ bool TQODBCResult::exec()
 					  0,
 					  (void *) v,
 					  (TQSQLLEN)0,
-					  *ind == SQL_NULL_DATA ? ind : NULL );
+					  *ind == SQL_NULL_DATA ? ind : nullptr );
 		    break; }
 	        case TQVariant::ByteArray: {
 		    if ( *ind != SQL_NULL_DATA ) {
@@ -1452,7 +1452,7 @@ bool TQODBCDriver::open( const TQString & db,
     SQLSMALLINT cb;
     SQLTCHAR connOut[1024];
     r = SQLDriverConnect( d->hDbc,
-			  NULL,
+			  nullptr,
 #ifdef UNICODE
 			  (SQLWCHAR*)connTQStr.unicode(),
 #else
@@ -1549,7 +1549,7 @@ void TQODBCPrivate::checkUnicode()
 		    SQL_CONVERT_CHAR,
 		    (SQLPOINTER)&fFunc,
 		    sizeof(fFunc),
-		    NULL );
+		    nullptr );
     if ( ( r == SQL_SUCCESS || r == SQL_SUCCESS_WITH_INFO ) && ( fFunc & SQL_CVT_WCHAR ) ) {
 	sql_char_type = TQVariant::String;
 	unicode = true;
@@ -1559,7 +1559,7 @@ void TQODBCPrivate::checkUnicode()
 		    SQL_CONVERT_VARCHAR,
 		    (SQLPOINTER)&fFunc,
 		    sizeof(fFunc),
-		    NULL );
+		    nullptr );
     if ( ( r == SQL_SUCCESS || r == SQL_SUCCESS_WITH_INFO ) && ( fFunc & SQL_CVT_WVARCHAR ) ) {
 	sql_varchar_type = TQVariant::String;
 	unicode = true;
@@ -1569,7 +1569,7 @@ void TQODBCPrivate::checkUnicode()
 		    SQL_CONVERT_LONGVARCHAR,
 		    (SQLPOINTER)&fFunc,
 		    sizeof(fFunc),
-		    NULL );
+		    nullptr );
     if ( ( r == SQL_SUCCESS || r == SQL_SUCCESS_WITH_INFO ) && ( fFunc & SQL_CVT_WLONGVARCHAR ) ) {
 	sql_longvarchar_type = TQVariant::String;
 	unicode = true;
@@ -1648,7 +1648,7 @@ void TQODBCPrivate::checkSchemaUsage()
 		   SQL_SCHEMA_USAGE,
 		   (SQLPOINTER) &val,
 		   sizeof(val),
-		   NULL);
+		   nullptr);
     if (r == SQL_SUCCESS || r == SQL_SUCCESS_WITH_INFO)
 	useSchema = (val != 0);
 }
@@ -1761,11 +1761,11 @@ TQStringList TQODBCDriver::tables( const TQString& typeName ) const
     tableType.truncate( tableType.length() - 1 );
 
     r = SQLTables( hStmt,
-		   NULL,
+		   nullptr,
 		   0,
-		   NULL,
+		   nullptr,
 		   0,
-		   NULL,
+		   nullptr,
 		   0,
 #ifdef UNICODE
 		   (SQLWCHAR*)tableType.unicode(),
@@ -1822,15 +1822,15 @@ TQSqlIndex TQODBCDriver::primaryIndex( const TQString& tablename ) const
 			SQL_IS_UINTEGER );
     r = SQLPrimaryKeys( hStmt,
 #ifdef UNICODE
-			catalog.length() == 0 ? NULL : (SQLWCHAR*)catalog.unicode(),
+			catalog.length() == 0 ? nullptr : (SQLWCHAR*)catalog.unicode(),
 #else
-			catalog.length() == 0 ? NULL : (SQLCHAR*)catalog.latin1(),
+			catalog.length() == 0 ? nullptr : (SQLCHAR*)catalog.latin1(),
 #endif
 			catalog.length(),
 #ifdef UNICODE
-			schema.length() == 0 ? NULL : (SQLWCHAR*)schema.unicode(),
+			schema.length() == 0 ? nullptr : (SQLWCHAR*)schema.unicode(),
 #else
-			schema.length() == 0 ? NULL : (SQLCHAR*)schema.latin1(),
+			schema.length() == 0 ? nullptr : (SQLCHAR*)schema.latin1(),
 #endif
 			schema.length(),
 #ifdef UNICODE
@@ -1847,15 +1847,15 @@ TQSqlIndex TQODBCDriver::primaryIndex( const TQString& tablename ) const
 	    r = SQLSpecialColumns( hStmt,
 				   SQL_BEST_ROWID,
 #ifdef UNICODE
-				   catalog.length() == 0 ? NULL : (SQLWCHAR*)catalog.unicode(),
+				   catalog.length() == 0 ? nullptr : (SQLWCHAR*)catalog.unicode(),
 #else
-				   catalog.length() == 0 ? NULL : (SQLCHAR*)catalog.latin1(),
+				   catalog.length() == 0 ? nullptr : (SQLCHAR*)catalog.latin1(),
 #endif
 				   catalog.length(),
 #ifdef UNICODE
-				   schema.length() == 0 ? NULL : (SQLWCHAR*)schema.unicode(),
+				   schema.length() == 0 ? nullptr : (SQLWCHAR*)schema.unicode(),
 #else
-				   schema.length() == 0 ? NULL : (SQLCHAR*)schema.latin1(),
+				   schema.length() == 0 ? nullptr : (SQLCHAR*)schema.latin1(),
 #endif
 				   schema.length(),
 #ifdef UNICODE
@@ -1939,15 +1939,15 @@ TQSqlRecordInfo TQODBCDriver::recordInfo( const TQString& tablename ) const
 			SQL_IS_UINTEGER );
     r =  SQLColumns( hStmt,
 #ifdef UNICODE
-		     catalog.length() == 0 ? NULL : (SQLWCHAR*)catalog.unicode(),
+		     catalog.length() == 0 ? nullptr : (SQLWCHAR*)catalog.unicode(),
 #else
-		     catalog.length() == 0 ? NULL : (SQLCHAR*)catalog.latin1(),
+		     catalog.length() == 0 ? nullptr : (SQLCHAR*)catalog.latin1(),
 #endif
 		     catalog.length(),
 #ifdef UNICODE
-		     schema.length() == 0 ? NULL : (SQLWCHAR*)schema.unicode(),
+		     schema.length() == 0 ? nullptr : (SQLWCHAR*)schema.unicode(),
 #else
-		     schema.length() == 0 ? NULL : (SQLCHAR*)schema.latin1(),
+		     schema.length() == 0 ? nullptr : (SQLCHAR*)schema.latin1(),
 #endif
 		     schema.length(),
 #ifdef UNICODE
@@ -1956,7 +1956,7 @@ TQSqlRecordInfo TQODBCDriver::recordInfo( const TQString& tablename ) const
 		     (SQLCHAR*)table.latin1(),
 #endif
 		     table.length(),
-		     NULL,
+		     nullptr,
 		     0 );
 #ifdef QT_CHECK_RANGE
     if ( r != SQL_SUCCESS )

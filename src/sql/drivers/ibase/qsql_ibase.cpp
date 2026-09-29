@@ -373,7 +373,7 @@ bool TQIBaseResultPrivate::transaction()
     }
     localTransaction = true;
     
-    isc_start_transaction(status, &trans, 1, &ibase, 0, NULL);
+    isc_start_transaction(status, &trans, 1, &ibase, 0, nullptr);
     if (isError("Could not start transaction", TQSqlError::Statement))
 	return false;
     
@@ -871,7 +871,7 @@ bool TQIBaseDriver::beginTransaction()
     if (d->trans)
 	return false;
     
-    isc_start_transaction(d->status, &d->trans, 1, &d->ibase, 0, NULL);    
+    isc_start_transaction(d->status, &d->trans, 1, &d->ibase, 0, nullptr);    
     return !d->isError("Could not start transaction", TQSqlError::Transaction);
 }
 

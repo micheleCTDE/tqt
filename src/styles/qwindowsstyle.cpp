@@ -575,7 +575,7 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 	{
 	    int x, y, w, h;
 	    r.rect( &x, &y, &w, &h );
-	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 	    TQRect vrect = visualRect( TQRect( x, y, checkcol, h ), r );
 	    int xvis = vrect.x();
@@ -601,7 +601,7 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 	{
 	    int x, y, w, h;
 	    r.rect( &x, &y, &w, &h );
-	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 	    TQRect vrect = visualRect( TQRect( x, y, checkcol, h ), r );
 	    int xvis = vrect.x();
@@ -614,7 +614,7 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 	{
 	    int x, y, w, h;
 	    r.rect( &x, &y, &w, &h );
-	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, NULL, NULL);
+	    int checkcol = styleHint(SH_MenuIndicatorColumnWidth, ceData, elementFlags, opt, nullptr, nullptr);
 
 	    int xp = x + windowsItemFrame;
 
